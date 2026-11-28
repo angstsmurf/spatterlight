@@ -303,3 +303,190 @@ type8 *st_disk_read(const type8 *image, size_t size, const char *path,
 	free(owned);
 	return data;
 }
+
+/* IPF images.
+
+   The file is a row of records, each with a four letter name, its length
+   and a checksum, all big-endian. An IMGE record describes one track and
+   names a DATA record by a key; the DATA record is followed by the
+   track's data: a descriptor of 32 bytes for each block of the track
+   (here a block is a sector), and then for each block a list of elements.
+   An element is a byte with a type in its low five bits and in the high
+   three the size of the count that follows, then the count, then that
+   much data. Type 1 is sync words as they are on the disk, in MFM; type 2
+   is data bytes, decoded; 3 is gap, 4 raw MFM and 5 weak bits, which have
+   no data. The count is in bits if the block's flags say so. */
+
+#define IPF_HEADER 12
+#define IPF_SYNC 0x4489 /* an A1 with a missing clock bit: the mark */
+
+static type32 be32(const type8 *p)
+{
+	return (be16(p) << 16) | be16(p + 2);
+}
+
+struct ipf_reader
+{
+	st_disk_ipf_visitor visit;
+	void *context;
+	int track, side;
+	int after_mark; /* the last thing was a sync mark */
+	int collecting; /* 1: an address mark's bytes, 2: a sector's */
+	int have_id, stopped;
+	type32 wanted, got;
+	type8 id[4];
+	type8 data[1024];
+};
+
+static void ipf_break(struct ipf_reader *r)
+{
+	r->after_mark = 0;
+	r->collecting = 0;
+}
+
+static void ipf_byte(struct ipf_reader *r, type8 byte)
+{
+	if (r->collecting)
+	{
+		r->data[r->got++] = byte;
+		if (r->got < r->wanted)
+			return;
+		if (r->collecting == 1)
+		{
+			memcpy(r->id, r->data, 4);
+			r->have_id = 1;
+		}
+		else
+		{
+			r->have_id = 0;
+			if (!r->visit(r->context, r->track, r->side, r->id, r->data, r->wanted))
+				r->stopped = 1;
+		}
+		r->collecting = 0;
+	}
+	else if (r->after_mark)
+	{
+		r->after_mark = 0;
+		r->got = 0;
+		if (byte == 0xFE)
+		{
+			r->collecting = 1;
+			r->wanted = 4;
+		}
+		else if ((byte == 0xFB || byte == 0xF8) && r->have_id)
+		{
+			r->collecting = 2;
+			r->wanted = 128u << (r->id[3] & 3);
+		}
+	}
+}
+
+/* Goes through the elements of a track's blocks. */
+static void ipf_track(struct ipf_reader *r, const type8 *extra, type32 length,
+	type32 blocks)
+{
+	type32 block, at, count, i;
+	int type, width, in_bits;
+
+	ipf_break(r);
+	r->have_id = 0;
+	for (block = 0; block < blocks && !r->stopped; block++)
+	{
+		if (block * 32 + 32 > length)
+			return;
+		in_bits = be32(extra + block * 32 + 20) & 4;
+		at = be32(extra + block * 32 + 28);
+		while (at < length && extra[at] && !r->stopped)
+		{
+			type = extra[at] & 31;
+			width = extra[at] >> 5;
+			at++;
+			if (width > 4 || (type32)width > length - at)
+				return;
+			for (count = 0; width; width--)
+				count = count << 8 | extra[at++];
+			if (in_bits)
+				count = count / 8 + (count % 8 != 0);
+			if (type == 5)
+			{
+				ipf_break(r);
+				continue;
+			}
+			if (count > length - at)
+				return;
+			if (type == 1)
+				for (i = 0; i + 1 < count; i += 2)
+				{
+					ipf_break(r);
+					r->after_mark = be16(extra + at + i) == IPF_SYNC;
+				}
+			else if (type == 2)
+				for (i = 0; i < count; i++)
+					ipf_byte(r, extra[at + i]);
+			else
+				ipf_break(r);
+			at += count;
+		}
+	}
+}
+
+/* Steps to the next record. Gives its name's place, and for a DATA record
+   the data after it. Returns 0 at the end or if the record doesn't fit. */
+static int ipf_record(const type8 *ipf, size_t size, size_t *pos,
+	const type8 **record, type32 *extra)
+{
+	type32 length;
+
+	if (size - *pos < IPF_HEADER)
+		return 0;
+	*record = ipf + *pos;
+	length = be32(*record + 4);
+	if (length < IPF_HEADER || length > size - *pos)
+		return 0;
+	*pos += length;
+	*extra = 0;
+	if (!memcmp(*record, "DATA", 4))
+	{
+		if (length < IPF_HEADER + 16 || be32(*record + IPF_HEADER) > size - *pos)
+			return 0;
+		*extra = be32(*record + IPF_HEADER);
+		*pos += *extra;
+	}
+	return 1;
+}
+
+int st_disk_ipf_sectors(const type8 *ipf, size_t size,
+	st_disk_ipf_visitor visit, void *context)
+{
+	struct ipf_reader r;
+	size_t pos = 0, image_pos;
+	const type8 *record, *image;
+	type32 extra, unused;
+
+	if (size < IPF_HEADER || memcmp(ipf, "CAPS", 4))
+		return 0;
+	memset(&r, 0, sizeof(r));
+	r.visit = visit;
+	r.context = context;
+	while (ipf_record(ipf, size, &pos, &record, &extra))
+	{
+		if (memcmp(record, "DATA", 4))
+			continue;
+		/* The track this is the data of: fields 0, 1, 10 and 13 of the
+		   IMGE record are the track, the side, the number of blocks and
+		   the key. */
+		image_pos = 0;
+		while (ipf_record(ipf, size, &image_pos, &image, &unused))
+			if (!memcmp(image, "IMGE", 4) && be32(image + 4) >= IPF_HEADER + 56 &&
+				be32(image + IPF_HEADER + 52) == be32(record + IPF_HEADER + 12))
+			{
+				r.track = (int)be32(image + IPF_HEADER);
+				r.side = (int)be32(image + IPF_HEADER + 4);
+				ipf_track(&r, ipf + pos - extra, extra, be32(image + IPF_HEADER + 40));
+				break;
+			}
+		if (r.stopped)
+			return 0;
+	}
+	return pos == size;
+}

@@ -58,7 +58,7 @@ void InitializeConstants(void) {
         @"z6",  @"z7",  @"z8",   @"cas",  @"asl",   @"saga",  @"jacl",
         @"j2",  @"ulx", @"blb",  @"zlb",  @"blorb", @"glb",   @"gblorb",
         @"d64", @"t64", @"fiad", @"dsk",  @"quill", @"zblorb",@"atr",
-        @"st",  @"msa", @"woz",  @"adf",  @"sag",  @"plus",  @"plu",   @"tay",
+        @"st",  @"msa", @"woz",  @"adf",  @"ipf",  @"sag",  @"plus",  @"plu",   @"tay",
         @"taylor", @"rpk", @"cart", @"zip", @"acx", @"exe",
         @"quest", @"aslx", @"rsc", @"pix"
     ];

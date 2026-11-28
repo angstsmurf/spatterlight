@@ -4,7 +4,8 @@
  * .msa for the ST, .dsk, .img or .image for the Mac. The Mac's files are
  * taken loose as well.
  *
- * Only Jinxter so far. The Amiga disk has a small program (j1) that shows
+ * Jinxter, and Corruption for the Amiga, the Atari ST and the Macintosh. The Amiga disk of Jinxter has a
+ * small program (j1) that shows
  * the title picture, loads the game (j31) and undoes its scrambling: five
  * passes over the file, each replacing every byte with itself XOR the
  * byte after it. Cracked disks have the file already unscrambled.
@@ -44,9 +45,32 @@
  * picture file is built in that order. On the ST the file's name is the
  * number, two hexadecimal digits.
  *
- * The Mac game (Jinxter 1.2) is an application and two data files. The
+ * Corruption 1.11 for the Amiga comes in three parts. The program that is
+ * started (c1) shows the title and plays the music, then reads the game
+ * (c2), unscrambles it and copies it over itself from offset 0x60C on,
+ * reads another file (c15) to right after it, and jumps to 0x60C. The
+ * loader builds the same thing, so an address here is one in c1 as it is
+ * in memory by then, header included. The game's code is that of Jinxter
+ * with the Amiga's side barely changed, and the places to patch were found
+ * by matching against it. Its pictures are c16 to c41.
+ *
+ * Corruption for the ST (the disk says 1.9, the game 1.0) is on a disk of
+ * its own layout that only an .ipf image holds: see ms_disk_files(). Its
+ * program is Huffman coded, with a second file after it as on the Amiga,
+ * and is otherwise like Jinxter's; the pictures are the Amiga's.
+ *
+ * Fish! 1.03 for the Amiga is put together like Corruption: f1 is the
+ * program that is started, the game (f3) goes over it from offset 0x5BC
+ * on and another file (f4) behind that. f3 is a whole program with a
+ * header of its own once unscrambled, and cracked disks carry it plain;
+ * f4 is read over its last ten bytes. The game asks for a word from the
+ * documentation when it has been played for a while; that routine is cut
+ * short. Its pictures are f14 to f40.
+ *
+ * A Mac game (Jinxter 1.2, Corruption 1.11) is an application and two
+ * data files; the names here are Jinxter's, Corruption's are alike. The
  * program is in jinxter.ovr, behind 0x8C bytes that hold the code to
- * unscramble it (the same five passes) and with two parts of it inverted,
+ * unscramble it (the same five passes) and with parts of it inverted,
  * every byte XOR 0xFF; the program lists them and turns them back when it
  * starts, and the loader does that here. The application is not needed:
  * the program reaches it through a table of routines for the file dialogs,
@@ -100,6 +124,17 @@ struct amiga_game
 	size_t patch_count;
 	const char *const *pictures; /* file names in the game's order */
 	size_t picture_count;
+	/* For a program in parts: the file whose first bytes come before the
+	   program, how many of them, and the file that comes after it. */
+	const char *front;
+	type32 front_size, front_kept;
+	const char *back;
+	type32 back_size;
+	int packed;              /* the program's file is Huffman coded */
+	type32 back_overlap;     /* bytes of the program's end that the back
+	                            file is put over */
+	int own_header;          /* the game's file has a header of its own
+	                            once unscrambled, though it has a front */
 };
 
 /* Jinxter 1.0. The calls are A100 and up; A0FE and A0FF are emu.c's random
@@ -231,19 +266,191 @@ static const struct patch jinxter_mac_patches[] = {
 /* One file with all the pictures. */
 static const char *const jinxter_mac_pictures[] = { "jinxter.pic" };
 
+/* Corruption 1.11 for the Amiga, the same calls. */
+static const struct patch corruption_patches[] = {
+	/* Print the character in d1 */
+	{ 0x9AF8, 4, {0x60, 0x00, 0x01, 0x3A}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x9AFC, 4, {0x60, 0x00, 0xA9, 0x7E}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x44E6, 4, {0x61, 0x00, 0x57, 0x46}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0x972A, 4, {0x61, 0x00, 0xFE, 0xBC}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0x9744, 4, {0x61, 0x00, 0xFF, 0x38}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0x8864, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The last message and the endless loop after a quit */
+	{ 0xA654, 2, {0x4E, 0xAC}, {0xA1, 0x06} },
+	/* Switching between the text and the picture screen, and the
+	   printer: nothing to do */
+	{ 0x30B2, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x310A, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x3128, 2, {0x2F, 0x00}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0xC4FE, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0xA640, 4, {0x4E, 0xAC, 0xC9, 0x7C}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0xA69A, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* A random number below d1 */
+	{ 0xE784, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0xBC0E, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const corruption_pictures[] = {
+	"c16", "c17", "c18", "c19", "c20", "c21", "c22", "c23", "c24", "c25",
+	"c26", "c27", "c28", "c29", "c30", "c31", "c32", "c33", "c34", "c35",
+	"c36", "c37", "c41", "c38", "c39", "c40",
+};
+
+/* Corruption 1.11 for the Macintosh, as Jinxter there. It has no random
+   number call of the second kind and asks for no word. */
+static const struct patch corruption_mac_patches[] = {
+	/* Print the character in d1 */
+	{ 0x7BB2, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x26C0, 4, {0x48, 0xE7, 0xFF, 0xBC}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x2724, 4, {0x61, 0x00, 0x54, 0x86}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0x1E34, 2, {0x48, 0xE7}, {0x91, 0xC8} },
+	{ 0x1E36, 4, {0xFE, 0xFE, 0x61, 0x00}, {0xA1, 0x03, 0x02, 0x3C} },
+	{ 0x1E3A, 4, {0x5D, 0x72, 0x61, 0x00}, {0x00, 0xEF, 0x4E, 0x75} },
+	{ 0x1DEA, 2, {0x48, 0xE7}, {0x91, 0xC8} },
+	{ 0x1DEC, 4, {0xFE, 0xFE, 0x61, 0x00}, {0xA1, 0x04, 0x02, 0x3C} },
+	{ 0x1DF0, 4, {0x5D, 0xBC, 0x61, 0x00}, {0x00, 0xEF, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0x6AA8, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The ends of the routines that switch modes */
+	{ 0x0CFC, 4, {0x4A, 0x2E, 0x96, 0x23}, {0x4C, 0xDF, 0x7F, 0xFF} },
+	{ 0x0D00, 2, {0x66, 0x0C}, {0x4E, 0x75} },
+	/* Back to the application: the end */
+	{ 0x1DD0, 4, {0x61, 0x00, 0x5D, 0xDA}, {0xA1, 0x06, 0x4E, 0x75} },
+	/* Line breaks */
+	{ 0xA316, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0x84A2, 4, {0x4E, 0xAC, 0xB1, 0xCC}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0x8500, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers */
+	{ 0xC59E, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0x9A26, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const corruption_mac_pictures[] = { "Corruption.pic" };
+
+/* Corruption 1.9 for the Atari ST, as Jinxter there. */
+static const struct patch corruption_st_patches[] = {
+	/* Print the character in d1 */
+	{ 0x89CA, 4, {0x60, 0x00, 0x01, 0x3A}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x89CE, 4, {0x60, 0x00, 0xAA, 0xCE}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x3502, 4, {0x61, 0x00, 0x55, 0xFC}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0x864A, 4, {0x61, 0x00, 0xFF, 0x48}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0x8664, 4, {0x61, 0x00, 0xFF, 0x4A}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0x78AE, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The call after a quit that does not return */
+	{ 0x9614, 2, {0x4E, 0xAC}, {0xA1, 0x06} },
+	/* The ends of the routines that switch modes */
+	{ 0x1012, 4, {0x4A, 0x2E, 0x99, 0xA3}, {0x4C, 0xDF, 0x7F, 0xFF} },
+	{ 0x1016, 2, {0x66, 0x0C}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0xB51E, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0x9600, 4, {0x4E, 0xAC, 0xBF, 0xAA}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0x965A, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers */
+	{ 0xD7B4, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0xAC2E, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+/* The disk has numbers for names: see ms_disk_files(). */
+static const char *const corruption_st_pictures[] = {
+	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
+	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
+	"27",
+};
+
+/* Fish! 1.03 for the Amiga. */
+static const struct patch fish_patches[] = {
+	/* Print the character in d1 */
+	{ 0xD9BA, 4, {0x60, 0x00, 0x01, 0x86}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0xD9BE, 4, {0x60, 0x00, 0xE8, 0xAC}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0xC2D6, 4, {0x61, 0x00, 0x14, 0x80}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0xD2B6, 4, {0x61, 0x00, 0xFE, 0xBC}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0xD2D0, 4, {0x61, 0x00, 0xFF, 0x38}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0xCAEC, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The last message and the endless loop after a quit */
+	{ 0xF824, 2, {0x4E, 0xAC}, {0xA1, 0x06} },
+	/* Switching between the text and the picture screen, and the
+	   printer: nothing to do */
+	{ 0x8B6E, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x8BC6, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x8BE4, 2, {0x2F, 0x00}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0x10868, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0xF810, 4, {0x4E, 0xAC, 0x4F, 0xD6}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0xE402, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers: one below d1, and a word */
+	{ 0x11EE0, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0x11AB4, 4, {0x61, 0x00, 0x03, 0xD2}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* The word from the documentation */
+	{ 0xE464, 2, {0x4A, 0x2C}, {0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0xF966, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const fish_pictures[] = {
+	"f14", "f15", "f16", "f17", "f18", "f19", "f20", "f21", "f22", "f23", "f24",
+	"f25", "f26", "f27", "f28", "f29", "f30", "f31", "f32", "f33", "f34",
+	"f35", "f36", "f37", "f38", "f39", "f40",
+};
+
 static const struct amiga_game amiga_games[] = {
 	{ "Jinxter", "MAGNETIC-3", AMIGA, "j31", 197800,
 	  0xE822, 0x701C, 0x701C + 0x32AA, 0x701C - 0x66D6, 0x701C + 0x638E, 2, 0,
 	  jinxter_patches, sizeof(jinxter_patches) / sizeof(jinxter_patches[0]),
-	  jinxter_pictures, sizeof(jinxter_pictures) / sizeof(jinxter_pictures[0]) },
+	  jinxter_pictures, sizeof(jinxter_pictures) / sizeof(jinxter_pictures[0]),
+	  0, 0, 0, 0, 0, 0, 0, 0 },
 	{ "Jinxter", "MAGNETIC-3", ATARI_ST, "JINXTER.REL", 209234,
 	  0xB074, 0x701C, 0x701C - 0x53E, 0x701C - 0x6484, 0x701C + 0x2C8E, 1, 0,
 	  jinxter_st_patches, sizeof(jinxter_st_patches) / sizeof(jinxter_st_patches[0]),
-	  jinxter_st_pictures, sizeof(jinxter_st_pictures) / sizeof(jinxter_st_pictures[0]) },
+	  jinxter_st_pictures, sizeof(jinxter_st_pictures) / sizeof(jinxter_st_pictures[0]),
+	  0, 0, 0, 0, 0, 0, 0, 0 },
 	{ "Jinxter", "MAGNETIC-3", MAC, "jinxter.ovr", 182140,
 	  0xA9CA, 0x701C, 0x701C - 0x86C, 0x701C - 0x672C, 0x701C + 0x2882, 2, 0x701C - 0x6706,
 	  jinxter_mac_patches, sizeof(jinxter_mac_patches) / sizeof(jinxter_mac_patches[0]),
-	  jinxter_mac_pictures, 1 },
+	  jinxter_mac_pictures, 1,
+	  0, 0, 0, 0, 0, 0, 0, 0 },
+	{ "Corruption", "MAGNETIC-4", AMIGA, "c2", 160000,
+	  0xA26A, 0x7628, 0x7628 - 0x112C, 0x7628 - 0x5BE8, 0x7628 + 0x17F6, 2, 0,
+	  corruption_patches, sizeof(corruption_patches) / sizeof(corruption_patches[0]),
+	  corruption_pictures, sizeof(corruption_pictures) / sizeof(corruption_pictures[0]),
+	  "c1", 41608, 0x60C, "c15", 34220, 0, 0, 0 },
+	{ "Corruption", "MAGNETIC-4", MAC, "Corruption.ovr", 200140,
+	  0x813C, 0x701C, 0x701C - 0x28DC, 0x701C - 0x6708, 0x701C + 0x76, 2, 0x701C - 0x66E2,
+	  corruption_mac_patches, sizeof(corruption_mac_patches) / sizeof(corruption_mac_patches[0]),
+	  corruption_mac_pictures, 1,
+	  0, 0, 0, 0, 0, 0, 0, 0 },
+	{ "Corruption", "MAGNETIC-4", ATARI_ST, "1", 96632,
+	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
+	  corruption_st_patches, sizeof(corruption_st_patches) / sizeof(corruption_st_patches[0]),
+	  corruption_st_pictures, sizeof(corruption_st_pictures) / sizeof(corruption_st_pictures[0]),
+	  0, 0, 0, "29", 81536, 1, 0, 0 },
+	{ "Fish!", "MAGNETIC-5", AMIGA, "f3", 160000,
+	  0xCD42, 0x75D8, 0x75D8 + 0x2144, 0x75D8 - 0x4150, 0x75D8 + 0x4B90, 2, 0,
+	  fish_patches, sizeof(fish_patches) / sizeof(fish_patches[0]),
+	  fish_pictures, sizeof(fish_pictures) / sizeof(fish_pictures[0]),
+	  "f1", 37120, 0x5BC, "f4", 41600, 0, 10, 1 },
 };
 #define GAME_COUNT (sizeof(amiga_games) / sizeof(amiga_games[0]))
 
@@ -313,6 +520,123 @@ static type8 *loose_read(const struct ldr_buf *disk, const char *name, type32 *l
 	return 0;
 }
 
+/* Corruption for the ST is not on a disk the ST's system can read. Track
+   0 is: a small volume with a program that reads the rest. Tracks 79
+   down to 1 of side 0 each have five sectors of 1024 bytes, numbered
+   from the track's number plus 172, and together, in that order, they
+   are one run of bytes. It starts with a table of 64 offsets into itself,
+   as many as are in use and then -1: file n is what is between offset n
+   and the next. The program on track 0 loads file 0 and starts it, and
+   that loads the game, files 1 and 29. The rest are the pictures. */
+#define MS_TRACKS 79
+#define MS_SECTORS 5
+#define MS_SECTOR_SIZE 1024
+#define MS_FIRST_ID 172
+#define MS_SIZE (MS_TRACKS * MS_SECTORS * MS_SECTOR_SIZE)
+#define MS_TABLE 64
+
+struct ms_tracks
+{
+	type8 *bytes;
+	type8 have[MS_TRACKS * MS_SECTORS];
+};
+
+static int ms_sector(void *context, int track, int side, const type8 *id,
+	const type8 *data, size_t length)
+{
+	struct ms_tracks *t = context;
+	int number = id[2] - (track + MS_FIRST_ID);
+
+	if (side == 0 && track >= 1 && track <= MS_TRACKS && length == MS_SECTOR_SIZE &&
+		number >= 0 && number < MS_SECTORS)
+	{
+		number += (MS_TRACKS - track) * MS_SECTORS;
+		memcpy(t->bytes + number * MS_SECTOR_SIZE, data, length);
+		t->have[number] = 1;
+	}
+	return 1;
+}
+
+/* If the buffer holds an .ipf image of such a disk, puts its files there
+   instead, as loose files named by their numbers, and returns 1. */
+static int ms_disk_files(struct ldr_buf *disk)
+{
+	struct ms_tracks t;
+	struct ldr_buf files;
+	type32 n, from, to;
+	char name[12];
+	int complete;
+
+	memset(&t, 0, sizeof(t));
+	memset(&files, 0, sizeof(files));
+	if (!(t.bytes = malloc(MS_SIZE)))
+		return 0;
+	complete = st_disk_ipf_sectors(disk->p, disk->len, ms_sector, &t);
+	for (n = 0; n < MS_TRACKS * MS_SECTORS; n++)
+		complete = complete && t.have[n];
+	if (complete)
+	{
+		ldr_buf_add(&files, loose_mark, sizeof(loose_mark));
+		for (n = 0; n + 1 < MS_TABLE; n++)
+		{
+			from = be32(t.bytes + 4 * n);
+			to = be32(t.bytes + 4 * n + 4);
+			if (from < 4 * MS_TABLE || from >= to || to > MS_SIZE)
+				break;
+			snprintf(name, sizeof(name), "%u", (unsigned)n);
+			ldr_buf_add(&files, name, (type32)strlen(name) + 1);
+			ldr_buf_add_be32(&files, to - from);
+			ldr_buf_add(&files, t.bytes + from, to - from);
+		}
+		complete = n > 0 && !files.failed;
+	}
+	free(t.bytes);
+	if (!complete)
+	{
+		ldr_buf_free(&files);
+		return 0;
+	}
+	ldr_buf_free(disk);
+	*disk = files;
+	return 1;
+}
+
+/* The program of that disk is Huffman coded: the number of the tree's
+   root, the length of what comes out, a tree of 256 nodes, the bits. A
+   node is two words, where to go for a 1 and for a 0: a node's number,
+   or a byte with 0x100 added. Frees what it is given. */
+#define TREE_NODES 256
+
+static type8 *unpack_program(type8 *packed, type32 *length)
+{
+	const type8 *tree = packed + 6, *bits = tree + 4 * TREE_NODES;
+	type32 size = *length, out_size, at = 0, bit = 0, node;
+	type8 *out = 0;
+
+	if (size > 6 + 4 * TREE_NODES && (out_size = be32(packed + 2)) <= 0x100000 &&
+		(out = malloc(out_size ? out_size : 1)))
+	{
+		size = (size - 6 - 4 * TREE_NODES) * 8;
+		while (at < out_size)
+		{
+			for (node = be16(packed); node < TREE_NODES && bit < size; bit++)
+				node = be16(tree + 4 * node +
+					(bits[bit / 8] & (0x80 >> bit % 8) ? 0 : 2)) & 0x1FF;
+			if (node < TREE_NODES)
+				break;
+			out[at++] = (type8)node;
+		}
+		if (at < out_size)
+		{
+			free(out);
+			out = 0;
+		}
+		*length = out_size;
+	}
+	free(packed);
+	return out;
+}
+
 static int is_loose(const struct ldr_buf *disk)
 {
 	return disk->len >= sizeof(loose_mark) &&
@@ -326,7 +650,8 @@ static type8 *disk_read(const struct ldr_buf *disk, const struct amiga_game *g,
 		return is_loose(disk) ? loose_read(disk, name, length) :
 			mac_disk_read(disk->p, disk->len, name, length);
 	if (g->machine == ATARI_ST)
-		return st_disk_read(disk->p, disk->len, name, length);
+		return is_loose(disk) ? loose_read(disk, name, length) :
+			st_disk_read(disk->p, disk->len, name, length);
 	return amiga_disk_read(disk->p, disk->len, name, length);
 }
 
@@ -351,6 +676,55 @@ static int invert_parts(type8 *p, type32 length, const struct amiga_game *g)
 
 /* Reads the game's program from the disk, unscrambled. Returns 0 if the
    disk hasn't got one that every patch fits. */
+/* Puts the start of the front file before the program and the back file
+   after it, as the front file, which is the program that is started, does
+   in memory. The header is the front file's, changed to count all of it.
+   Frees the program if that fails. */
+static type8 *join_parts(const struct ldr_buf *disk, const struct amiga_game *g,
+	type8 *program, type32 *length)
+{
+	type32 front_length = 0, back_length = 0, memory, total;
+	type8 *front = g->front ? disk_read(disk, g, g->front, &front_length) : 0;
+	type8 *back = disk_read(disk, g, g->back, &back_length);
+	type8 *all = 0;
+
+	if (g->back_overlap > *length)
+	{
+		free(program);
+		return 0;
+	}
+	*length -= g->back_overlap;
+	total = g->front_kept + *length + g->back_size;
+	if (!g->front)
+	{
+		/* Only something after it, which its own header counts. */
+		if (back && back_length == g->back_size && (all = malloc(total)))
+		{
+			memcpy(all, program, *length);
+			memcpy(all + *length, back, back_length);
+			*length = total;
+		}
+	}
+	else if (front && back && front_length == g->front_size &&
+		back_length == g->back_size && be16(front) == 0x601A &&
+		g->front_kept >= PROGRAM_HEADER && g->front_kept <= front_length &&
+		be32(front + 10) <= 0x100000 && (all = malloc(total)))
+	{
+		memory = PROGRAM_HEADER + be32(front + 2) + be32(front + 6) + be32(front + 10);
+		memcpy(all, front, g->front_kept);
+		memcpy(all + g->front_kept, program, *length);
+		memcpy(all + g->front_kept + *length, back, back_length);
+		put_be32(all + 2, total - PROGRAM_HEADER);
+		put_be32(all + 6, 0);
+		put_be32(all + 10, memory > total ? memory - total : 0);
+		*length = total;
+	}
+	free(front);
+	free(back);
+	free(program);
+	return all;
+}
+
 static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *g)
 {
 	type32 length, i;
@@ -371,10 +745,14 @@ static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *
 		length -= MAC_PREFIX;
 		memmove(p, p + MAC_PREFIX, length);
 	}
-	if (be16(p) != 0x601A)
+	if (g->packed && !(p = unpack_program(p, &length)))
+		return 0;
+	if (be16(p) != 0x601A || (g->front && !g->own_header))
 		for (pass = 0; pass < 5; pass++)
 			for (i = 0; i + 1 < length; i++)
 				p[i] ^= p[i + 1];
+	if (g->back && !(p = join_parts(disk, g, p, &length)))
+		return 0;
 	if (be16(p) != 0x601A || be32(p + 2) + be32(p + 6) > length - PROGRAM_HEADER ||
 		be32(p + 10) > 0x100000)
 	{
@@ -407,7 +785,7 @@ static const struct
 	const char *extension;
 	int machine;
 } kinds[] = {
-	{ "adf", AMIGA }, { "st", ATARI_ST }, { "msa", ATARI_ST },
+	{ "adf", AMIGA }, { "st", ATARI_ST }, { "msa", ATARI_ST }, { "ipf", ATARI_ST },
 	{ "dsk", MAC }, { "img", MAC }, { "image", MAC }, { "ovr", MAC },
 };
 #define KIND_COUNT (sizeof(kinds) / sizeof(kinds[0]))
@@ -458,7 +836,15 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 			}
 		free(dir);
 	}
-	if (machine == ATARI_ST)
+	else if (is_loose(disk))
+		/* A file that only looks like what is built here. */
+		disk->failed = 1;
+	if (ldr_has_extension(path, "ipf"))
+	{
+		if (disk->failed || !ms_disk_files(disk))
+			disk->failed = 1;
+	}
+	else if (machine == ATARI_ST)
 	{
 		size_t length;
 		type8 *sectors = st_disk_unpack_msa(disk->p, disk->len, &length);
@@ -473,7 +859,7 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 	}
 	valid = disk->failed ? 0 :
 		machine == MAC ? is_loose(disk) || mac_disk_valid(disk->p, disk->len) :
-		machine == ATARI_ST ? st_disk_valid(disk->p, disk->len) :
+		machine == ATARI_ST ? is_loose(disk) || st_disk_valid(disk->p, disk->len) :
 		amiga_disk_valid(disk->p, disk->len);
 	if (valid)
 		for (i = 0; i < GAME_COUNT; i++)

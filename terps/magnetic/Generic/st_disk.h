@@ -3,6 +3,8 @@
  *
  * An ST floppy is a FAT12 volume, as on MS-DOS. This reads the plain
  * sector images (.st) and unpacks the Magic Shadow Archiver ones (.msa).
+ * For a disk that is not laid out that way, it can also give the sectors
+ * of an Interchangeable Preservation Format image (.ipf) one by one.
  * The image is only read, never changed, and stays the caller's.
  */
 
@@ -34,5 +36,17 @@ int st_disk_list(const type8 *image, size_t size, const char *path,
    file isn't there or the disk is damaged. */
 type8 *st_disk_read(const type8 *image, size_t size, const char *path,
 	type32 *length);
+
+/* Calls visit() for every sector with an address mark and a data mark in
+   an .ipf image, track by track in the order of the image: the track and
+   side the sector is on, the four bytes of its address mark (track, side,
+   number, size code) and its contents. Parts of a track that are weak or
+   not ordinary MFM data are passed over. visit() returns 0 to stop early.
+   Returns 0 if the data is not an .ipf image, is damaged, or visit()
+   stopped it. */
+typedef int (*st_disk_ipf_visitor)(void *context, int track, int side,
+	const type8 *id, const type8 *data, size_t length);
+int st_disk_ipf_sectors(const type8 *ipf, size_t size,
+	st_disk_ipf_visitor visit, void *context);
 
 #endif

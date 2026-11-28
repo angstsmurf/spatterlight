@@ -148,7 +148,7 @@ marked *(unverified)* are guesses to be checked first.
   | `loader_d64.c` | C64 `.d64` |
   | `loader_dsk.c` | Amstrad CPC and Spectrum +3 `.dsk` |
   | `loader_archimedes.c` | Archimedes `.adf` |
-  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter) |
+  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter; Corruption, also from an ST `.ipf`) |
   | `loader_atarixl.c` | Atari XL `.atr` |
   | `loader_appleii.c` | Apple II |
 
@@ -460,8 +460,68 @@ marked *(unverified)* are guesses to be checked first.
     - Only `.dsk` reaches the loader from the app's library; `.img`,
       `.image` and `.ovr` are not registered file types there.
     - Not seen in the app yet, only in `magtest`.
-  - Open: the other Amiga/ST/Mac originals (Pawn, Guild, Fish!,
-    Corruption, Myth) each need their own table of addresses.
+  - **Done 2026-11-28 for Corruption 1.11, Amiga** (same loader): the
+    program is in three files. `c1` (title, music) unscrambles `c2` over
+    itself from offset 0x60C and puts `c15` after it; the loader joins
+    them the same way (`join_parts()`). Same engine as Jinxter: the call
+    sites were found by matching code against `j31`. No protection check
+    was met. Pictures `c16`-`c41` (26). `Corrupt.rec` wins with 200 of
+    200; status line, save, restore, undo, restart and quit checked in
+    `magtest`. Manifest: `corruption-amiga`,
+    `corruption-amiga-supervisors` (a cracked disk with identical game
+    files).
+    - Against the MS-DOS 1.11 transcript: a capital after a closing quote
+      (`"..." He enquires`), `I'll need,the`, one missing line ("There is
+      a telephone on it.") and one different random remark. Not compared
+      with a real Amiga, so whether these are the release's own is open.
+    - Not seen in the app yet, only in `magtest`.
+  - **Done 2026-11-28 for Corruption 1.11, Macintosh**: as Jinxter for
+    the Mac (`Corruption.ovr` and `Corruption.pic`, on the HFS image or
+    loose), one inverted part, base 0x701C. Call sites matched against
+    Jinxter Mac and Corruption Amiga. `Corrupt.rec` wins with 200 of 200
+    and the output is that of the Amiga game but for the title picture
+    (shown here before the introduction). Save, restore, undo and quit
+    checked in `magtest`. Manifest: `corruption-mac-disk`,
+    `corruption-mac-files`. Not seen in the app yet.
+  - **Done 2026-11-28 for Corruption, Atari ST** (disk labelled 1.9, the
+    game prints "Version 1.0"), from an `.ipf` image. The disk is not a
+    GEMDOS one: track 0 is a 9-sector FAT volume with `GAME.TOS`, a
+    1 KB loader; tracks 79 down to 1 have five 1024-byte sectors with IDs
+    track+172.., one byte stream with a table of 64 offsets at its start.
+    File 0 is a second loader, file 1 the program (Huffman coded), file
+    29 goes right after it, files 2-27 are the pictures (bit-identical
+    to the Amiga's, same order), 28 the title picture.
+    `st_disk_ipf_sectors()` in `st_disk.c` decodes the IPF sectors;
+    `ms_disk_files()` in `loader_amiga.c` rebuilds the files. The
+    program is not scrambled. `Corrupt.rec` wins with 200 of 200, output
+    as the Amiga's but for the version line. Status line, save, restore,
+    undo, restart and quit checked in `magtest`. Manifest:
+    `corruption-st-ipf`.
+    - `.ipf` is registered in the app as `.adf` is (`gGameFileTypes`,
+      `GameImporter.m`, `Info.plist`); not yet tried in the app itself.
+    - Only this layout is read from an `.ipf`. An ordinary GEMDOS disk
+      as `.ipf` (Jinxter, the Magnetic Windows games) is not: no such
+      image to test with.
+  - **Fish! 1.03 Amiga** (`Fish! v1.03 (1988)(Rainbird).adf` and its five
+    cracked or alternate dumps), done 2026-11-28. Built like Corruption:
+    `f1` front program, `f3` the game (a whole `601a` program once
+    unscrambled; plain on the cracked disks), `f4` behind it, overlapping
+    its last 10 bytes. Pictures `f14`..`f40`, the same 27 as the
+    Archimedes release, hash for hash. The "tell Panchax this word"
+    documentation check is patched out.
+    - `Scripts/FishAmiga.rec` wins with 501 of 501 on all six images. It
+      is its own script because the random events differ: combination
+      692, train waits, Simon Tench as the host (password "eggs"), the
+      Shutdown values. The dimensions maze is a lights-out puzzle on the
+      eight compass exits (taking a diagonal exit toggles it and its two
+      neighbours, a straight one it and two each side); route `Ne N E N W N Sw`.
+      Shutdown: move i of five adds the value to the cell and 4, 3, 2,
+      1, 0 to both neighbours.
+    - Status line, save, restore, undo, restart and quit checked in
+      `magtest`. Manifest: `fish-amiga`, `fish-amiga-qtx`.
+    - Not tried in the app.
+  - Open: the other Amiga/ST/Mac originals (Pawn, Guild, Myth, and Fish!
+    for the ST and Mac) each need their own table of addresses.
 - [x] **C64 `.d64`** (`loader_c64.c`, from dMagnetic `loader_d64.c` and gfx5,
       with its own sector code). Done 2026-11-28.
   - The Pawn, Guild, Jinxter, Corruption and Fish! load from their two disk
