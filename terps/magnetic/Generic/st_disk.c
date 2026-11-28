@@ -327,7 +327,7 @@ static type32 be32(const type8 *p)
 
 struct ipf_reader
 {
-	st_disk_ipf_visitor visit;
+	st_disk_sector_visitor visit;
 	void *context;
 	int track, side;
 	int after_mark; /* the last thing was a sync mark */
@@ -456,7 +456,7 @@ static int ipf_record(const type8 *ipf, size_t size, size_t *pos,
 }
 
 int st_disk_ipf_sectors(const type8 *ipf, size_t size,
-	st_disk_ipf_visitor visit, void *context)
+	st_disk_sector_visitor visit, void *context)
 {
 	struct ipf_reader r;
 	size_t pos = 0, image_pos;
@@ -489,4 +489,81 @@ int st_disk_ipf_sectors(const type8 *ipf, size_t size,
 			return 0;
 	}
 	return pos == size;
+}
+
+/* Pasti images.
+
+   Little-endian. After a header of 16 bytes ("RSY", and the number of
+   tracks in byte 10) comes a record for each track: 16 bytes with the
+   record's length, the length of its mask of weak bits, the number of
+   sectors, flags, and the track's number with the side in its top bit.
+   If bit 0 of the flags is set, a descriptor of 16 bytes for each sector
+   follows: where its contents are, counted from the end of the weak bit
+   mask, then four bytes of timing, the address mark with its checksum,
+   and the status the disk controller gave when it was read. Otherwise the
+   track is plain sectors of 512 bytes, numbered from 1, and they follow
+   the track's 16 bytes. */
+
+#define STX_HEADER 16
+#define STX_RECORD 16
+#define STX_NO_DATA 0x18 /* status: record not found, or checksum error */
+
+int st_disk_stx_sectors(const type8 *stx, size_t size,
+	st_disk_sector_visitor visit, void *context)
+{
+	size_t pos = STX_HEADER;
+	int tracks, n;
+
+	if (size < STX_HEADER || memcmp(stx, "RSY", 4))
+		return 0;
+	for (tracks = stx[10]; tracks > 0; tracks--)
+	{
+		const type8 *record = stx + pos, *sector;
+		type32 length, weak, count, flags, data, at, bytes;
+		type8 id[4];
+
+		if (size - pos < STX_RECORD)
+			return 0;
+		length = le32(record);
+		weak = le32(record + 4);
+		count = le16(record + 8);
+		flags = le16(record + 10);
+		if (length < STX_RECORD || length > size - pos)
+			return 0;
+		id[0] = record[14] & 0x7F;
+		id[1] = record[14] >> 7;
+		if (!(flags & 1))
+		{
+			if (count * 512 > length - STX_RECORD)
+				return 0;
+			for (n = 0; n < (int)count; n++)
+			{
+				id[2] = (type8)(n + 1);
+				id[3] = 2;
+				if (!visit(context, id[0], id[1], id, record + STX_RECORD + n * 512, 512))
+					return 0;
+			}
+		}
+		else
+		{
+			data = STX_RECORD + count * STX_RECORD;
+			if (data > length || weak > length - data)
+				return 0;
+			data += weak;
+			for (n = 0; n < (int)count; n++)
+			{
+				sector = record + STX_RECORD + n * STX_RECORD;
+				at = le32(sector);
+				bytes = (type32)128 << (sector[11] & 3);
+				if (sector[14] & STX_NO_DATA)
+					continue;
+				if (at > length - data || bytes > length - data - at)
+					return 0;
+				if (!visit(context, id[0], id[1], sector + 8, record + data + at, bytes))
+					return 0;
+			}
+		}
+		pos += length;
+	}
+	return 1;
 }

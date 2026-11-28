@@ -46,7 +46,10 @@
  *   (loader_archimedes.c)
  *
  *   Corruption for the Amiga (.adf), the Atari ST (.ipf) and the
- *   Macintosh, Fish! for the Amiga (.adf), and
+ *   Macintosh, Fish! for the Amiga (.adf) and the Atari ST (.stx), The
+ *   Guild of Thieves for the Amiga (.adf) and the Atari ST (.stx), The
+ *   Pawn for the Amiga (.adf) and the Atari ST (.st), Myth for the
+ *   Amiga (.adf), and
  *   Jinxter as it was before Magnetic Windows for the Amiga (.adf), the
  *   Atari ST (.st or .msa) and the Macintosh (a disk image, .dsk, .img or
  *   .image, or the game's .ovr file with its .pic file beside it). These

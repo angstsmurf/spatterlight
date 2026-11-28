@@ -148,7 +148,7 @@ marked *(unverified)* are guesses to be checked first.
   | `loader_d64.c` | C64 `.d64` |
   | `loader_dsk.c` | Amstrad CPC and Spectrum +3 `.dsk` |
   | `loader_archimedes.c` | Archimedes `.adf` |
-  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter; Corruption, also from an ST `.ipf`) |
+  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter; Corruption, also from an ST `.ipf`; Fish!, Amiga and an ST `.stx`; Guild, Amiga and ST `.stx`; Pawn, Amiga and ST; Myth, Amiga) |
   | `loader_atarixl.c` | Atari XL `.atr` |
   | `loader_appleii.c` | Apple II |
 
@@ -520,8 +520,122 @@ marked *(unverified)* are guesses to be checked first.
     - Status line, save, restore, undo, restart and quit checked in
       `magtest`. Manifest: `fish-amiga`, `fish-amiga-qtx`.
     - Not tried in the app.
-  - Open: the other Amiga/ST/Mac originals (Pawn, Guild, Myth, and Fish!
-    for the ST and Mac) each need their own table of addresses.
+  - **Fish! 1.00 Atari ST** (`Fish! v1.00 (1988)(Rainbird)[!].stx`), done
+    2026-11-28, from a Pasti image. The disk is laid out like Corruption
+    ST's (track 0 a small FAT volume, tracks 79 down to 1 five 1024-byte
+    sectors with IDs track+172..): file 1 the program (Huffman coded, not
+    scrambled), file 30 right after it, files 2-28 the 27 pictures (hash
+    for hash the Amiga's), 29 presumably the title picture (not used).
+    `st_disk_stx_sectors()` in `st_disk.c` reads the Pasti sectors, with
+    or without sector descriptors; fuzzy masks and track images are
+    ignored. The game code is the Amiga's, so the patches are the same
+    ones at other addresses, the documentation check included.
+    - `Scripts/FishAmiga.rec` wins with 501 of 501: the random events are
+      the Amiga's, and the output differs from it only in the version
+      line. Status line, save, restore, undo, restart and quit checked in
+      `magtest`. Manifest: `fish-st-stx`.
+    - `.stx` is registered in the app as `.ipf` is; not tried in the app.
+      Only this layout is read from an `.stx`, not a GEMDOS disk.
+  - **The Guild of Thieves 1.0 Atari ST**
+    (`Guild of Thieves, The (1987)(Magnetic Scrolls)[!].stx`), done
+    2026-11-28. The same disk layout again: file 1 the program (Huffman
+    coded, a whole `601a` program, nothing joined after it), files 2-30
+    the 29 pictures, 31 presumably the title picture (not used). The code
+    is an older build of the same engine: base register = address 0x1C,
+    and the patch sites were found by matching against Fish! ST. It has
+    the "type in a word from this magazine" check; patched out.
+    - `Scripts/GuildST.rec` wins with 501 of 501. Own script because the
+      random events differ from DOS: the rat race starts later (16 waits
+      in the courtyard), and the cards in the box leave diamonds as the
+      missing suit, so the exit after the signpost is `NE`.
+    - Pictures compared by eye with the DOS release's for numbers 0-5,
+      27, 28: the same scenes except number 0. Picture 27 is stored 200
+      rows high with 65 blank rows on top and 28 with 23 blank columns on
+      the left; they are shown as stored.
+    - The text has this release's own quirks: no space before an opening
+      quote after a comma or full stop (`says,"I'm hungry`), "apparant".
+      Not checked against the game on an ST.
+    - Status line, save, restore, undo, restart and quit checked in
+      `magtest`. Manifest: `guild-st-stx`. Not tried in the app.
+  - **The Guild of Thieves Amiga** (`The-Guild-of-Thieves_Amiga_EN`, six
+    `.adf`), done 2026-11-28. Two releases among the six disks: one whose
+    startup script says "Version 1.01" (the plain dump and `[a2]`) and
+    an earlier one without a version (`[a]`, `[a3]`, both Byte Bandit
+    dumps). The game is `The Guild Of Thieves/guild3`, scrambled like
+    Jinxter's, a whole `601a` program; `guild1` is the loader, `guild2`
+    is not needed (not looked into; likely the title screen), `guild4`
+    to `guild32` are the 29 pictures, the same as the ST's hash for
+    hash. Patch sites found by matching against the ST program, plus
+    three Amiga ones as in Fish! (screen switching, pointer colour:
+    without them save and restore crash).
+    - `Scripts/GuildST.rec` wins on all six. The earlier release's
+      output is identical to the ST's; 1.01 titles itself "The Guild of
+      Thieves", indents the introduction by a space and spells
+      "apparent".
+    - Status line, save, restore, undo, restart and quit checked in
+      `magtest` for both. Manifest: `guild-amiga-101`, `guild-amiga`
+      (run the suite with the folder as one of its arguments). Not tried
+      in the app.
+  - **The Pawn 2.2 Amiga** (`The-Pawn_Amiga_EN`, six `.adf`), done
+    2026-11-28. The game is `ThePawn/Pawn22`, scrambled, a whole `601a`
+    program whose first part is the startup code (the game proper starts
+    at 0x7350); `Pawn16` is the loader, `Pawn26` and `Pawn31` are not
+    needed (not looked into), the other 30 `PawnN` files are the
+    pictures, in the order of the name table at 0x1D20 of the program.
+    The same patch sites as Guild. One table serves all six disks: the
+    cracked ones differ in bytes the patches don't touch.
+    - The Taiffun crack keeps the drawer's files in the root, so
+      `disk_file` now falls back to the bare file name. Its picture 21 is
+      a line taller (the "AGA fix"). The plain dump has an empty `Pawn1`:
+      it plays, without the first picture.
+    - `Scripts/PawnAmiga.rec` (350/350 on all six) is `Pawn.rec` with one
+      line split in three: 2.2 answers "I don't understand AND in that
+      context" to `Nw, U, Climb Rocks, U, U, S, W`. Otherwise the output
+      differs from DOS 2.3 only in wording and punctuation that 2.3
+      corrected.
+    - Status line, save, restore (also from the quit prompt), undo,
+      restart and quit checked in `magtest`. Manifest: `pawn-amiga` (the
+      `[a]` dump; run the suite with the folder as one of its
+      arguments). Not tried in the app.
+  - **The Pawn 2.0 Atari ST** (`The-Pawn_Atari-ST_EN`, four `.st`),
+    done 2026-11-28. Both readable disks are cracks with the same
+    program: `THE_PAWN.TOS` plain on `[a]`, and on the plain dump packed
+    with Pack-Ice as `AUTO/PAWN.PRG` (`unpack_ice`, written from the
+    unpacking code in front of the data; byte-identical result; fuzzed
+    under ASan). Older code than the Amiga's: other addresses, a byte
+    for the column, no question for a word from the documentation.
+    - Pictures are `MOUSI/AP.DAT`..`ZP.DAT`, then `AQ`..`DQ`: the
+      Amiga's 30, hash for hash. The routine that shows them deciphers
+      its own second half first (the name table is in there), so the
+      order was taken from matching the files against the Amiga's.
+      `EQ.DAT` is the title picture, not in the game's list.
+    - `Scripts/PawnAmiga.rec` wins 350/350 on both. Status line, save,
+      restore, undo, restart and quit checked in `magtest`. Manifest:
+      `pawn-st`, `pawn-st-ice`. Not tried in the app.
+    - `[b]` and `[b][a]` are bad dumps (no cluster size in the boot
+      sector; with one filled in, the picture folder is garbage and the
+      program differs): not identified.
+  - **Myth 1.0 Amiga** (`Myth_Amiga_EN`, five `.adf`), done
+    2026-11-28. One plain file, `m1`, with Fish!'s code at other
+    addresses; pictures `m16`..`m19`, the game's 0..3. No question for a
+    word from the documentation. As it starts it deciphers part of
+    itself with its own random numbers from a fixed seed; that runs
+    untouched, only "one below d1" is replaced.
+    - `Scripts/Myth.rec` does not win here: the blackjack hands are
+      dealt differently, and after them the ferry's timing is off.
+      `Scripts/MythAmiga.rec` is that script with the hands replayed for
+      this version (found by search, hand by hand) and the six keys
+      ferried over anew: one key a crossing, the large bronze one left
+      on the deck. Wins, 200 points. First game on this branch to play
+      Myth at all.
+    - Status line, save, restore, undo, restart and quit checked in
+      `magtest`. Manifest: `myth-amiga`. Not tried in the app.
+    - `[a2]` and `[cr Defjam][t +4 DC]` are not AmigaDOS disks (their
+      own loader in the boot block, nothing readable on them): not
+      identified.
+  - Open: the other Amiga/ST/Mac originals (Pawn for the Mac, Myth for
+    the ST, Guild and Fish! for the Mac) each need their own table of
+    addresses.
 - [x] **C64 `.d64`** (`loader_c64.c`, from dMagnetic `loader_d64.c` and gfx5,
       with its own sector code). Done 2026-11-28.
   - The Pawn, Guild, Jinxter, Corruption and Fish! load from their two disk
@@ -651,7 +765,8 @@ marked *(unverified)* are guesses to be checked first.
   - `--gfx-off` clears `ms_graphics_at_start` (see the graphics flag item
     above): `Wonder.rec` and `GuildColl.rec` type `graphics` to switch
     pictures on, which would switch them off otherwise.
-  - Not covered: `Myth.rec` (no DOS Myth fixture), `Fish103.rec`,
+  - Not covered: `Myth.rec` (no DOS Myth fixture; the Amiga disk has
+    `MythAmiga.rec`), `Fish103.rec`,
     `Jinxter13.rec` (no matching releases).
 
 ---

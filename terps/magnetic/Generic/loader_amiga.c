@@ -57,7 +57,17 @@
  * Corruption for the ST (the disk says 1.9, the game 1.0) is on a disk of
  * its own layout that only an .ipf image holds: see ms_disk_files(). Its
  * program is Huffman coded, with a second file after it as on the Amiga,
- * and is otherwise like Jinxter's; the pictures are the Amiga's.
+ * and is otherwise like Jinxter's; the pictures are the Amiga's. Fish!
+ * 1.0 for the ST, from a Pasti (.stx) image, is on such a disk too, and
+ * its game is the Amiga's: the same patches at other addresses. So is
+ * The Guild of Thieves 1.0 for the ST, older code of the same kind: one
+ * packed program with nothing after it, its variables at offsets from
+ * its first instruction, and a question for a word from the
+ * documentation that is cut short as in Fish!. The Amiga has the same
+ * game in two releases, each one scrambled file in a drawer. The Pawn
+ * 2.2 for the Amiga is laid out the same way, with the code that starts
+ * the game in front of it in the one file. The Pawn 2.0 for the ST is
+ * one plain program, THE_PAWN.TOS, with its pictures in a folder.
  *
  * Fish! 1.03 for the Amiga is put together like Corruption: f1 is the
  * program that is started, the game (f3) goes over it from offset 0x5BC
@@ -100,6 +110,7 @@
 #define MAC_PREFIX 0x8C  /* what is before the program in the Mac's file */
 
 enum { AMIGA, ATARI_ST, MAC };
+enum { PACK_ICE = 2 };
 
 /* A place in the program that is changed: where, what must be there,
    what goes there instead. A cracked disk may have made the same change
@@ -130,7 +141,8 @@ struct amiga_game
 	type32 front_size, front_kept;
 	const char *back;
 	type32 back_size;
-	int packed;              /* the program's file is Huffman coded */
+	int packed;              /* the program's file is Huffman coded (1)
+	                            or packed with Pack-Ice (PACK_ICE) */
 	type32 back_overlap;     /* bytes of the program's end that the back
 	                            file is put over */
 	int own_header;          /* the game's file has a header of its own
@@ -415,6 +427,280 @@ static const char *const fish_pictures[] = {
 	"f35", "f36", "f37", "f38", "f39", "f40",
 };
 
+/* Myth 1.0 for the Amiga: Fish!'s code, in one plain file. It has no
+   question for a word from the documentation, and its only other use of
+   the random numbers is to decipher part of itself as it starts, which
+   is left to run. */
+static const struct patch myth_patches[] = {
+	/* Print the character in d1 */
+	{ 0xBAFA, 4, {0x60, 0x00, 0x01, 0x88}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0xBAFE, 4, {0x60, 0x00, 0xE8, 0xD0}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0xA43A, 4, {0x61, 0x00, 0x13, 0xE8}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0xB33A, 4, {0x61, 0x00, 0xFE, 0xBC}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0xB354, 4, {0x61, 0x00, 0xFF, 0x38}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0xAC4C, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The last message and the endless loop after a quit */
+	{ 0xDBC4, 2, {0x4E, 0xAC}, {0xA1, 0x06} },
+	/* Switching between the text and the picture screen, and the
+	   printer: nothing to do */
+	{ 0x7912, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x796A, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x7988, 2, {0x2F, 0x00}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0xE982, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0xDBB0, 4, {0x4E, 0xAC, 0x36, 0xF8}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0xC5EE, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers: one below d1 */
+	{ 0xFEBC, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0xDCD6, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const myth_pictures[] = { "m16", "m17", "m18", "m19" };
+
+/* Fish! 1.0 for the Atari ST, on a disk like Corruption's. */
+static const struct patch fish_st_patches[] = {
+	/* Print the character in d1 */
+	{ 0x9D4A, 4, {0x60, 0x00, 0xF9, 0xD0}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x9D4E, 4, {0x60, 0x00, 0x07, 0x6C}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0xA520, 4, {0x61, 0x00, 0xF1, 0xF2}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0x94A8, 4, {0x61, 0x00, 0xFF, 0x48}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0x94C2, 4, {0x61, 0x00, 0xFF, 0x4A}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0x88C2, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The call after a quit that does not return */
+	{ 0xBC20, 2, {0x4E, 0xAC}, {0xA1, 0x06} },
+	/* The ends of the routines that switch modes */
+	{ 0x25A8, 4, {0x4A, 0x2E, 0x99, 0x83}, {0x4C, 0xDF, 0x7F, 0xFF} },
+	{ 0x25AC, 2, {0x66, 0x0C}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0xCBC6, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0xBC0C, 4, {0x4E, 0xAC, 0xCD, 0xF0}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0xA466, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers */
+	{ 0xE26C, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xDE38, 4, {0x61, 0x00, 0x03, 0xDA}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* The question for a word from the documentation */
+	{ 0xA792, 2, {0x4A, 0x2C}, {0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0xBD5E, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const fish_st_pictures[] = {
+	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
+	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
+	"27", "28",
+};
+
+/* The Pawn 2.2 for the Amiga. The game and the code that starts it are
+   one scrambled file; the game begins further in. */
+static const struct patch pawn_patches[] = {
+	/* Print the character in d1 */
+	{ 0x3F4A, 4, {0x60, 0x00, 0xD3, 0x7C}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x3F4E, 4, {0x60, 0x00, 0xD8, 0x3C}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x17F2, 4, {0x4D, 0xFA, 0xE8, 0x28}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0x7C1E, 4, {0x61, 0x00, 0xFF, 0x2E}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0x7C36, 4, {0x61, 0x00, 0xFF, 0x42}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0x73BC, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The call after a quit, before an endless loop */
+	{ 0x7EC4, 2, {0x61, 0x00}, {0xA1, 0x06} },
+	/* Switching between the text and the picture screen, and the
+	   colour of the pointer: nothing to do */
+	{ 0x426, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x47E, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x49C, 2, {0x2F, 0x00}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0x8672, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0x7EA8, 4, {0x61, 0x00, 0x07, 0xE4}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0x7FBA, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers: one below d1, and a word */
+	{ 0x7340, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xBF3E, 4, {0x61, 0x00, 0xB3, 0xA8}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* The word from the documentation */
+	{ 0x88AE, 2, {0x4A, 0x2C}, {0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0xB4BE, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+#define PAWN_DIR "ThePawn/"
+static const char *const pawn_pictures[] = {
+	PAWN_DIR "Pawn1", PAWN_DIR "Pawn2", PAWN_DIR "Pawn3", PAWN_DIR "Pawn4",
+	PAWN_DIR "Pawn5", PAWN_DIR "Pawn6", PAWN_DIR "Pawn7", PAWN_DIR "Pawn8",
+	PAWN_DIR "Pawn9", PAWN_DIR "Pawn10", PAWN_DIR "Pawn11", PAWN_DIR "Pawn12",
+	PAWN_DIR "Pawn13", PAWN_DIR "Pawn14", PAWN_DIR "Pawn15",
+	PAWN_DIR "Pawn17", PAWN_DIR "Pawn18", PAWN_DIR "Pawn19",
+	PAWN_DIR "Pawn20", PAWN_DIR "Pawn21", PAWN_DIR "Pawn23",
+	PAWN_DIR "Pawn24", PAWN_DIR "Pawn25", PAWN_DIR "Pawn27",
+	PAWN_DIR "Pawn28", PAWN_DIR "Pawn29", PAWN_DIR "Pawn30",
+	PAWN_DIR "Pawn32", PAWN_DIR "Pawn33", PAWN_DIR "Pawn34",
+};
+
+/* The Pawn for the Atari ST: older code than the Amiga's 2.2, one plain
+   program. Its picture routine deciphers part of itself before it runs;
+   it is replaced whole. EQ.DAT, the title picture, is not one the game
+   shows. One cracked disk has the same program packed with Pack-Ice. */
+static const struct patch pawn_st_patches[] = {
+	/* Print the character in d1 */
+	{ 0x3F40, 4, {0x60, 0x00, 0xC2, 0x52}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x3F44, 4, {0x60, 0x00, 0xE3, 0x36}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x22DC, 4, {0x4D, 0xFA, 0xDD, 0x3E}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0x718E, 4, {0x61, 0x00, 0xFF, 0x48}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0x71A4, 4, {0x61, 0x00, 0xFF, 0x4E}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0xDC8, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* What is done after a quit */
+	{ 0x827A, 2, {0x4D, 0xEC}, {0xA1, 0x06} },
+	/* Line breaks */
+	{ 0x7E4A, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0x8266, 4, {0x61, 0x00, 0xFB, 0xFE}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0x8402, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers: one below d1, and a word */
+	{ 0x7414, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xBC1E, 4, {0x61, 0x00, 0xB7, 0x9C}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* Where the game reads a command */
+	{ 0xB19E, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+#define PAWN_ST_DIR "MOUSI/"
+static const char *const pawn_st_pictures[] = {
+	PAWN_ST_DIR "AP.DAT", PAWN_ST_DIR "BP.DAT", PAWN_ST_DIR "CP.DAT",
+	PAWN_ST_DIR "DP.DAT", PAWN_ST_DIR "EP.DAT", PAWN_ST_DIR "FP.DAT",
+	PAWN_ST_DIR "GP.DAT", PAWN_ST_DIR "HP.DAT", PAWN_ST_DIR "IP.DAT",
+	PAWN_ST_DIR "JP.DAT", PAWN_ST_DIR "KP.DAT", PAWN_ST_DIR "LP.DAT",
+	PAWN_ST_DIR "MP.DAT", PAWN_ST_DIR "NP.DAT", PAWN_ST_DIR "OP.DAT",
+	PAWN_ST_DIR "PP.DAT", PAWN_ST_DIR "QP.DAT", PAWN_ST_DIR "RP.DAT",
+	PAWN_ST_DIR "SP.DAT", PAWN_ST_DIR "TP.DAT", PAWN_ST_DIR "UP.DAT",
+	PAWN_ST_DIR "VP.DAT", PAWN_ST_DIR "WP.DAT", PAWN_ST_DIR "XP.DAT",
+	PAWN_ST_DIR "YP.DAT", PAWN_ST_DIR "ZP.DAT", PAWN_ST_DIR "AQ.DAT",
+	PAWN_ST_DIR "BQ.DAT", PAWN_ST_DIR "CQ.DAT", PAWN_ST_DIR "DQ.DAT",
+};
+
+/* The Guild of Thieves for the Amiga: the ST's game, in one scrambled
+   file. This is the release whose disk calls itself version 1.01. */
+static const struct patch guild_patches[] = {
+	/* Print the character in d1 */
+	{ 0x7696, 4, {0x60, 0x00, 0x0F, 0x94}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x769A, 4, {0x60, 0x00, 0x11, 0xCC}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x88D2, 4, {0x61, 0x00, 0xF5, 0x0C}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0xAF0A, 4, {0x61, 0x00, 0xFF, 0x2E}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0xAF22, 4, {0x61, 0x00, 0xFF, 0x42}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0xBA30, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The call after a quit that does not return */
+	{ 0xA942, 2, {0x61, 0x00}, {0xA1, 0x06} },
+	/* Switching between the text and the picture screen, and the
+	   colour of the pointer: nothing to do */
+	{ 0x7088, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x70E0, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x70FE, 2, {0x2F, 0x00}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0xB9D0, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0xA92E, 4, {0x61, 0x00, 0x10, 0xBC}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0xAA28, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers: one below d1, and a word */
+	{ 0xB018, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xE80C, 4, {0x61, 0x00, 0xC7, 0xB2}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* The word from the documentation */
+	{ 0x855A, 2, {0x4A, 0x2C}, {0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0x10BF0, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+/* The release before it, whose disk has no version. */
+static const struct patch guild_old_patches[] = {
+	{ 0x768A, 4, {0x60, 0x00, 0x0F, 0xE0}, {0xA1, 0x00, 0x4E, 0x75} },
+	{ 0x768E, 4, {0x60, 0x00, 0x12, 0x18}, {0xA1, 0x01, 0x4E, 0x75} },
+	{ 0x8912, 4, {0x61, 0x00, 0xF4, 0xC0}, {0xA1, 0x02, 0x4E, 0x75} },
+	{ 0xAF4A, 4, {0x61, 0x00, 0xFF, 0x2E}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0xAF62, 4, {0x61, 0x00, 0xFF, 0x42}, {0xA1, 0x04, 0x4E, 0x75} },
+	{ 0xBA70, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	{ 0xA982, 2, {0x61, 0x00}, {0xA1, 0x06} },
+	{ 0x707A, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x70D2, 2, {0x48, 0xE7}, {0x4E, 0x75} },
+	{ 0x70F0, 2, {0x2F, 0x00}, {0x4E, 0x75} },
+	{ 0xBA10, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	{ 0xA96E, 4, {0x61, 0x00, 0x10, 0xBC}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0xAA68, 2, {0x67, 0x04}, {0x60, 0x04} },
+	{ 0xB058, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xE84C, 4, {0x61, 0x00, 0xC7, 0xB2}, {0xA0, 0xFE, 0x4E, 0x71} },
+	{ 0x859A, 2, {0x4A, 0x2C}, {0x4E, 0x75} },
+	{ 0x10C30, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+#define GUILD_DIR "The Guild Of Thieves/"
+static const char *const guild_pictures[] = {
+	GUILD_DIR "guild4", GUILD_DIR "guild5", GUILD_DIR "guild6",
+	GUILD_DIR "guild7", GUILD_DIR "guild8", GUILD_DIR "guild9",
+	GUILD_DIR "guild10", GUILD_DIR "guild11", GUILD_DIR "guild12",
+	GUILD_DIR "guild13", GUILD_DIR "guild14", GUILD_DIR "guild15",
+	GUILD_DIR "guild16", GUILD_DIR "guild17", GUILD_DIR "guild18",
+	GUILD_DIR "guild19", GUILD_DIR "guild20", GUILD_DIR "guild21",
+	GUILD_DIR "guild22", GUILD_DIR "guild23", GUILD_DIR "guild24",
+	GUILD_DIR "guild25", GUILD_DIR "guild26", GUILD_DIR "guild27",
+	GUILD_DIR "guild28", GUILD_DIR "guild29", GUILD_DIR "guild30",
+	GUILD_DIR "guild31", GUILD_DIR "guild32",
+};
+
+/* The Guild of Thieves 1.0 for the Atari ST, on a disk like Corruption's. */
+static const struct patch guild_st_patches[] = {
+	/* Print the character in d1 */
+	{ 0x6776, 4, {0x60, 0x00, 0x1C, 0xFC}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x677A, 4, {0x60, 0x00, 0x20, 0x60}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x8840, 4, {0x61, 0x00, 0xF2, 0x62}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0xAE6C, 4, {0x61, 0x00, 0xFF, 0x48}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0xAE82, 4, {0x61, 0x00, 0xFF, 0x4E}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0xB966, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* The message and the endless loop after a quit */
+	{ 0xA3B2, 2, {0x61, 0x00}, {0xA1, 0x06} },
+	/* The ends of the routines that switch modes */
+	{ 0x7190, 4, {0x4A, 0x2E, 0x00, 0xDF}, {0x4C, 0xDF, 0x7F, 0xFF} },
+	{ 0x7194, 2, {0x66, 0x0C}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0xB8E4, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0xA39E, 4, {0x61, 0x00, 0x15, 0x60}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0xA50C, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers */
+	{ 0xAF2C, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xE7B4, 4, {0x61, 0x00, 0xC7, 0x1E}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* The question for a word from the documentation */
+	{ 0x8D52, 2, {0x4A, 0x2C}, {0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0x10BA4, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const guild_st_pictures[] = {
+	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
+	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
+	"27", "28", "29", "30",
+};
+
 static const struct amiga_game amiga_games[] = {
 	{ "Jinxter", "MAGNETIC-3", AMIGA, "j31", 197800,
 	  0xE822, 0x701C, 0x701C + 0x32AA, 0x701C - 0x66D6, 0x701C + 0x638E, 2, 0,
@@ -451,6 +737,46 @@ static const struct amiga_game amiga_games[] = {
 	  fish_patches, sizeof(fish_patches) / sizeof(fish_patches[0]),
 	  fish_pictures, sizeof(fish_pictures) / sizeof(fish_pictures[0]),
 	  "f1", 37120, 0x5BC, "f4", 41600, 0, 10, 1 },
+	{ "Myth", "MAGNETIC-6", AMIGA, "m1", 140288,
+	  0xAE08, 0x701C, 0x701C + 0x138E, 0x701C - 0x41D6, 0x701C + 0x32AE, 2, 0,
+	  myth_patches, sizeof(myth_patches) / sizeof(myth_patches[0]),
+	  myth_pictures, sizeof(myth_pictures) / sizeof(myth_pictures[0]),
+	  0, 0, 0, 0, 0, 0, 0, 0 },
+	{ "Fish!", "MAGNETIC-5", ATARI_ST, "1", 98386,
+	  0xA1A8, 0x701C, 0x701C - 0xDEC, 0x701C - 0x6484, 0x701C + 0x1EC2, 1, 0,
+	  fish_st_patches, sizeof(fish_st_patches) / sizeof(fish_st_patches[0]),
+	  fish_st_pictures, sizeof(fish_st_pictures) / sizeof(fish_st_pictures[0]),
+	  0, 0, 0, "30", 75392, 1, 0, 0 },
+	{ "The Guild of Thieves", "MAGNETIC-2", ATARI_ST, "1", 143914,
+	  0x7F44, 0x1C, 0x1C + 0x2A3A, 0x1C + 0x32E, 0x1C + 0x5F7E, 1, 0,
+	  guild_st_patches, sizeof(guild_st_patches) / sizeof(guild_st_patches[0]),
+	  guild_st_pictures, sizeof(guild_st_pictures) / sizeof(guild_st_pictures[0]),
+	  0, 0, 0, 0, 0, 1, 0, 0 },
+	{ "The Pawn", "MAGNETIC-1", AMIGA, PAWN_DIR "Pawn22", 142080,
+	  0x7350, 0x1C, 0x1C + 0x42CC, 0x1C + 0x1EB4, 0x1C + 0x6BB0, 2, 0,
+	  pawn_patches, sizeof(pawn_patches) / sizeof(pawn_patches[0]),
+	  pawn_pictures, sizeof(pawn_pictures) / sizeof(pawn_pictures[0]),
+	  0, 0, 0, 0, 0, 0, 0, 0 },
+	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "THE_PAWN.TOS", 124256,
+	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
+	  pawn_st_patches, sizeof(pawn_st_patches) / sizeof(pawn_st_patches[0]),
+	  pawn_st_pictures, sizeof(pawn_st_pictures) / sizeof(pawn_st_pictures[0]),
+	  0, 0, 0, 0, 0, 0, 0, 0 },
+	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "AUTO/PAWN.PRG", 92468,
+	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
+	  pawn_st_patches, sizeof(pawn_st_patches) / sizeof(pawn_st_patches[0]),
+	  pawn_st_pictures, sizeof(pawn_st_pictures) / sizeof(pawn_st_pictures[0]),
+	  0, 0, 0, 0, 0, PACK_ICE, 0, 0 },
+	{ "The Guild of Thieves", "MAGNETIC-2", AMIGA, GUILD_DIR "guild3", 168064,
+	  0x8228, 0x1C, 0x1C + 0x2F00, 0x1C + 0x38E, 0x1C + 0x6446, 2, 0,
+	  guild_patches, sizeof(guild_patches) / sizeof(guild_patches[0]),
+	  guild_pictures, sizeof(guild_pictures) / sizeof(guild_pictures[0]),
+	  0, 0, 0, 0, 0, 0, 0, 0 },
+	{ "The Guild of Thieves", "MAGNETIC-2", AMIGA, GUILD_DIR "guild3", 168064,
+	  0x821C, 0x1C, 0x1C + 0x2EFE, 0x1C + 0x38E, 0x1C + 0x6442, 2, 0,
+	  guild_old_patches, sizeof(guild_old_patches) / sizeof(guild_old_patches[0]),
+	  guild_pictures, sizeof(guild_pictures) / sizeof(guild_pictures[0]),
+	  0, 0, 0, 0, 0, 0, 0, 0 },
 };
 #define GAME_COUNT (sizeof(amiga_games) / sizeof(amiga_games[0]))
 
@@ -557,7 +883,7 @@ static int ms_sector(void *context, int track, int side, const type8 *id,
 	return 1;
 }
 
-/* If the buffer holds an .ipf image of such a disk, puts its files there
+/* If the buffer holds an .ipf or .stx image of such a disk, puts its files there
    instead, as loose files named by their numbers, and returns 1. */
 static int ms_disk_files(struct ldr_buf *disk)
 {
@@ -571,7 +897,8 @@ static int ms_disk_files(struct ldr_buf *disk)
 	memset(&files, 0, sizeof(files));
 	if (!(t.bytes = malloc(MS_SIZE)))
 		return 0;
-	complete = st_disk_ipf_sectors(disk->p, disk->len, ms_sector, &t);
+	complete = st_disk_ipf_sectors(disk->p, disk->len, ms_sector, &t) ||
+		st_disk_stx_sectors(disk->p, disk->len, ms_sector, &t);
 	for (n = 0; n < MS_TRACKS * MS_SECTORS; n++)
 		complete = complete && t.have[n];
 	if (complete)
@@ -637,6 +964,140 @@ static type8 *unpack_program(type8 *packed, type32 *length)
 	return out;
 }
 
+/* A cracked ST disk has its program packed with Pack-Ice: a program
+   that unpacks what follows it, from the end backwards, over itself.
+   What follows is bits, read a byte at a time, of runs of bytes as they
+   are and of copies of what is already out; the tables for the lengths
+   and distances are in the unpacking code. Frees what it is given. */
+#define ICE_FIRST 0x1C6      /* where the packed bytes start */
+#define ICE_DATA 0x232       /* what their length is counted from: where
+                                the program is unpacked to */
+#define ICE_RUNS 0x192       /* the end of the table of run lengths */
+#define ICE_LENGTHS 0x1A6    /* the tables of copy lengths and distances */
+#define ICE_DISTANCES 0x1B0
+
+struct ice
+{
+	const type8 *p;
+	type32 at, bits;
+	int bad;
+};
+
+static type32 ice_byte(struct ice *s)
+{
+	if (s->at <= ICE_FIRST)
+	{
+		s->bad = 1;
+		return 0;
+	}
+	return s->p[--s->at];
+}
+
+static type32 ice_bit(struct ice *s)
+{
+	type32 bit = s->bits >> 7, next;
+
+	s->bits = (s->bits << 1) & 0xFF;
+	if (!s->bits)
+	{
+		next = ice_byte(s);
+		s->bits = ((next << 1) | bit) & 0xFF;
+		bit = next >> 7;
+	}
+	return bit;
+}
+
+/* One bit more than the count: the code's loops are like that. */
+static type32 ice_bits(struct ice *s, int count)
+{
+	type32 value = 0;
+
+	for (; count >= 0; count--)
+		value = (value << 1 | ice_bit(s)) & 0xFFFF;
+	return value;
+}
+
+static type8 *unpack_ice(type8 *packed, type32 *length)
+{
+	type32 size = *length, in_size, out_size = 0, at, count, entry, from;
+	type8 *out = 0;
+	struct ice s;
+	long distance;
+	int pick, ok = 0;
+
+	if (size > ICE_DATA && memcmp(packed + 0x1E, "Pack-Ice", 8) == 0 &&
+		(in_size = be32(packed + 0x2E)) <= size - ICE_DATA &&
+		(out_size = be32(packed + 0x36)) - 1 < 0x100000 && (out = malloc(out_size)))
+	{
+		s.p = packed;
+		s.at = ICE_DATA + in_size;
+		s.bad = 0;
+		s.bits = ice_byte(&s);
+		at = out_size;
+		while (!s.bad)
+		{
+			if (ice_bit(&s))
+			{
+				count = 0;
+				if (ice_bit(&s))
+				{
+					entry = ICE_RUNS;
+					pick = 4;
+					do
+					{
+						entry -= 4;
+						count = ice_bits(&s, (int)be16(packed + entry + 2));
+					}
+					while (count == be16(packed + entry) && pick-- > 0);
+					count += be32(packed + entry + 0x14);
+				}
+				if (++count > at)
+					break;
+				while (count--)
+					out[--at] = (type8)ice_byte(&s);
+			}
+			if (!at)
+			{
+				ok = !s.bad;
+				break;
+			}
+			for (pick = 3; ice_bit(&s) && pick-- > 0;)
+				;
+			count = 0;
+			if (!(packed[ICE_LENGTHS + 1 + pick] & 0x80))
+				count = ice_bits(&s, packed[ICE_LENGTHS + 1 + pick]);
+			count += packed[ICE_LENGTHS + 6 + pick];
+			if (!count)
+				distance = ice_bit(&s) ? (long)ice_bits(&s, 8) + 0x3F
+					: (long)ice_bits(&s, 5) - 1;
+			else
+			{
+				for (pick = 1; ice_bit(&s) && pick-- > 0;)
+					;
+				distance = (long)ice_bits(&s, packed[ICE_DISTANCES + 1 + pick] & 0x7F);
+				distance += (short)be16(packed + ICE_DISTANCES + 6 + 2 * pick);
+				if (distance < 0)
+					distance -= count;
+			}
+			count += 2;
+			if (count > at || distance + (long)count < 1 ||
+				distance + (long)count > (long)(out_size - at))
+				break;
+			from = at + count + (type32)distance;
+			while (count--)
+				out[--at] = out[--from];
+		}
+		if (!ok)
+		{
+			free(out);
+			out = 0;
+		}
+		*length = out_size;
+	}
+	free(packed);
+	return out;
+}
+
 static int is_loose(const struct ldr_buf *disk)
 {
 	return disk->len >= sizeof(loose_mark) &&
@@ -646,13 +1107,20 @@ static int is_loose(const struct ldr_buf *disk)
 static type8 *disk_read(const struct ldr_buf *disk, const struct amiga_game *g,
 	const char *name, type32 *length)
 {
+	const char *slash;
+	type8 *p;
+
 	if (g->machine == MAC)
 		return is_loose(disk) ? loose_read(disk, name, length) :
 			mac_disk_read(disk->p, disk->len, name, length);
 	if (g->machine == ATARI_ST)
 		return is_loose(disk) ? loose_read(disk, name, length) :
 			st_disk_read(disk->p, disk->len, name, length);
-	return amiga_disk_read(disk->p, disk->len, name, length);
+	p = amiga_disk_read(disk->p, disk->len, name, length);
+	/* A cracked disk may have the drawer's files in its root. */
+	if (!p && (slash = strrchr(name, '/')))
+		p = amiga_disk_read(disk->p, disk->len, slash + 1, length);
+	return p;
 }
 
 /* Parts of the Mac program are stored with every bit inverted, and the
@@ -745,7 +1213,8 @@ static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *
 		length -= MAC_PREFIX;
 		memmove(p, p + MAC_PREFIX, length);
 	}
-	if (g->packed && !(p = unpack_program(p, &length)))
+	if (g->packed && !(p = g->packed == PACK_ICE ? unpack_ice(p, &length)
+			: unpack_program(p, &length)))
 		return 0;
 	if (be16(p) != 0x601A || (g->front && !g->own_header))
 		for (pass = 0; pass < 5; pass++)
@@ -785,7 +1254,7 @@ static const struct
 	const char *extension;
 	int machine;
 } kinds[] = {
-	{ "adf", AMIGA }, { "st", ATARI_ST }, { "msa", ATARI_ST }, { "ipf", ATARI_ST },
+	{ "adf", AMIGA }, { "st", ATARI_ST }, { "msa", ATARI_ST }, { "ipf", ATARI_ST }, { "stx", ATARI_ST },
 	{ "dsk", MAC }, { "img", MAC }, { "image", MAC }, { "ovr", MAC },
 };
 #define KIND_COUNT (sizeof(kinds) / sizeof(kinds[0]))
@@ -839,7 +1308,7 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 	else if (is_loose(disk))
 		/* A file that only looks like what is built here. */
 		disk->failed = 1;
-	if (ldr_has_extension(path, "ipf"))
+	if (ldr_has_extension(path, "ipf") || ldr_has_extension(path, "stx"))
 	{
 		if (disk->failed || !ms_disk_files(disk))
 			disk->failed = 1;

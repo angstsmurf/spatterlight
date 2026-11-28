@@ -392,6 +392,7 @@ void ReportImportFailure(NSString *title, NSString *info) {
             @"woz": [NSSet setWithObjects:@"scott", @"sagaplus", @"comprehend", @"zcode", @"magscrolls", nil],
             @"adf": [NSSet setWithObjects:@"magscrolls", nil],
             @"ipf": [NSSet setWithObjects:@"magscrolls", nil],
+            @"stx": [NSSet setWithObjects:@"magscrolls", nil],
             @"exe": [NSSet setWithObjects:@"comprehend", nil],
         };
     });
@@ -479,7 +480,8 @@ void ReportImportFailure(NSString *title, NSString *info) {
     if ([extension isEqualToString:@"d64"] || [extension isEqualToString:@"dsk"] ||
         [extension isEqualToString:@"atr"] || [extension isEqualToString:@"woz"] ||
         [extension isEqualToString:@"adf"] || [extension isEqualToString:@"st"] ||
-        [extension isEqualToString:@"msa"] || [extension isEqualToString:@"ipf"]) {
+        [extension isEqualToString:@"msa"] || [extension isEqualToString:@"ipf"] ||
+        [extension isEqualToString:@"stx"]) {
         NSString *memberPath = path;
         NSString *magneticIfid = [GameImporter identifyMagneticScrollsFile:&path title:&knownTitle];
         if (magneticIfid) {
