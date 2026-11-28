@@ -385,6 +385,7 @@ const type8s undo_ok[] = "\n[Previous turn undone.]";
 const type8s undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
 type32 undo_regs[2][18], undo_pc, undo_size;
 type8 *undo[2] = {0, 0}, undo_stat[2] = {0, 0};
+static void item_reset(void);
 type16 gfxtable = 0, table_dist = 0;
 type16 v4_id = 0, next_table = 1;
 
@@ -869,6 +870,7 @@ static type8 ms_restart(void)
 		return 0;
 	memcpy(code, restart, undo_size);
 	undo_stat[0] = undo_stat[1] = 0;
+	item_reset();
 	ms_showpic(0, 0);
 
 	for (i = 0; i < 8; i++)
@@ -958,6 +960,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 
 	ms_stop();
 	undo_stat[0] = undo_stat[1] = 0;
+	item_reset();
 	ms_seed((type32)time(0));
 
 	if ((ms_stream_read(fp, header, 42) != 42) || (read_l(header) != 0x4d615363) ||
@@ -1527,48 +1530,138 @@ type8 *ms_extract2(type8s * name, type16 * w, type16 * h, type16 * pal, type8 * 
 }
 
 /*
- * Object records of a Magnetic Windows game are 14 bytes each. Byte 6 says
- * how the object is placed and bytes 8-9 where:
- *   0x00  simply there: in room N, or carried when N is 0
- *   0x01  related to (on, or a fixture of) object N; rooms are the first
- *         objects, so for them object N is room N
- *   0x02  hidden          0x04  worn by the player
- *   0x08, 0x10  part of the player or of another object
- *   0x20  inside object N 0x40  is a room        0x80  not in the game
- * (Verified against the INVENTORY text along the Wonderland walkthrough.)
+ * The item windows of a Magnetic Windows game. The game tells its
+ * interpreter when the things carried or the things in the room have
+ * changed, and the interpreter then asks for the list, with requests that
+ * the game reads in place of a line:
+ *   4, 3      choose the things carried or the things in the room
+ *   0x26      send the list chosen: the game answers with command packet 9
+ *             (the number of things) and a packet 8 for each (the object
+ *             and the name of its icon)
+ *   0x22      print a format, here "%n" and an object for its name, such
+ *             as "grey dress"; the text comes on the channel for window
+ *             titles
+ * The same is done here, before the front end is asked for a line, and the
+ * answers are kept for ms_items() and ms_item_name().
  */
-type16 ms_items(type8 list, type16 room, type16 *items, type16 max)
+#define ITEM_LIST_MAX 64
+
+static struct
 {
-	type16 obj, count = 0;
+	type16 object;
+	char name[48];
+} item_list[2][ITEM_LIST_MAX];
+static type16 item_count[2] = {0, 0}, item_asked = 0, item_name_length = 0;
+static type8 item_stale = 3, item_step = 0, item_which = 0, item_naming = 0;
 
-	if (version != 4 || !sd || !properties || !fp_size)
-		return 0;
-	for (obj = 1; obj <= fp_size && count < max; obj++)
+static void item_reset(void)
+{
+	item_count[0] = item_count[1] = 0;
+	item_stale = 3;
+	item_step = 0;
+	item_naming = 0;
+}
+
+/* A character of the name asked for */
+static void item_name_char(type8 c)
+{
+	if (item_naming && c >= 0x20 && item_name_length + 1 < sizeof(item_list[0][0].name))
+		item_list[item_which][item_asked - 1].name[item_name_length++] = (char)c;
+}
+
+/* The game sends a list: count things are to follow, or here is one */
+static void item_packet(int first, type16 value)
+{
+	if (item_step != 2)
+		return;
+	if (first)
+		item_count[item_which] = 0;
+	else if (item_count[item_which] < ITEM_LIST_MAX)
 	{
-		type32 offset = (type32)properties + 14 * (type32)obj;
-		type8 flags;
-		type16 where;
+		item_list[item_which][item_count[item_which]].object = value;
+		item_list[item_which][item_count[item_which]++].name[0] = 0;
+	}
+}
 
-		if (offset + 14 > mem_size)
-			break;
-		flags = code[offset + 6];
-		where = read_w(code + offset + 8);
-		switch (list)
+/* The next request to make of the game before it gets its line, with its
+   data and length; 0 when the lists are up to date. */
+static type8 item_request(type8 *data, type16 *length)
+{
+	*length = 0;
+	/* Only a Magnetic Windows game knows of requests */
+	if (version < 4 || native_amiga)
+		return 0;
+	if (item_naming)
+	{
+		char *name = item_list[item_which][item_asked - 1].name;
+
+		while (item_name_length && name[item_name_length - 1] == ' ')
+			item_name_length--;
+		name[item_name_length] = 0;
+		item_naming = 0;
+	}
+	for (;;)
+	{
+		if (item_step == 0)
 		{
-		case MS_ITEMS_CARRIED:
-			if (flags != 0 || where != 0)
+			if (!item_stale)
+				return 0;
+			item_which = (type8)((item_stale & 1) ? 0 : 1);
+			item_stale &= (type8)~(1 << item_which);
+			item_step = 1;
+			return (type8)(item_which ? 3 : 4);
+		}
+		if (item_step == 1)
+		{
+			item_count[item_which] = 0;
+			item_asked = 0;
+			item_step = 2;
+			return 0x26;
+		}
+		if (item_asked < item_count[item_which])
+		{
+			type16 object = item_list[item_which][item_asked++].object;
+
+			data[0] = '%';
+			data[1] = 'n';
+			data[2] = (type8)(object >> 8);
+			data[3] = (type8)object;
+			data[4] = 0;
+			*length = 5;
+			item_name_length = 0;
+			item_naming = 1;
+			return 0x22;
+		}
+		item_step = 0;
+	}
+}
+
+/*
+ * The things the game lists as carried include the clothes worn. To tell
+ * them apart the object's record is read: records are 14 bytes each, and
+ * byte 6 says how the object is placed (0x04: worn by the player). Where
+ * the game is a program for the Amiga or the Atari ST the records haven't
+ * been found, and everything counts as carried.
+ */
+type16 ms_items(type8 list, type16 *items, type16 max)
+{
+	type16 i, count = 0;
+	int which = list == MS_ITEMS_ROOM;
+
+	if (version < 4 || list > MS_ITEMS_ROOM)
+		return 0;
+	for (i = 0; i < item_count[which] && count < max; i++)
+	{
+		type16 obj = item_list[which][i].object;
+
+		if (!which)
+		{
+			type32 offset = (type32)properties + 14 * (type32)obj;
+			int worn = properties && obj <= fp_size && offset + 14 <= mem_size
+				&& code[offset + 6] == 0x04;
+
+			if (worn != (list == MS_ITEMS_WORN))
 				continue;
-			break;
-		case MS_ITEMS_WORN:
-			if (flags != 0x04 || where != 0)
-				continue;
-			break;
-		case MS_ITEMS_ROOM:
-			if ((flags & ~0x01) != 0 || where != room || room == 0)
-				continue;
-			break;
-		default:
-			return 0;
 		}
 		items[count++] = obj;
 	}
@@ -1576,17 +1669,34 @@ type16 ms_items(type8 list, type16 room, type16 *items, type16 max)
 }
 
 /*
- * The dictionary is a run of sections that each end with 0x82. A word ends
- * with a character that has bit 7 set; 0x81 stands for a missing word.
- * Section 6 has the nouns, in object order.
+ * The name the game gave for a listed thing. Anything else, such as a room
+ * of the map, gets its noun from the dictionary, which is a run of sections
+ * that each end with 0x82. A word ends with a character that has bit 7 set;
+ * 0x81 stands for a missing word. Section 6 has the nouns, in object order.
  */
 type8 ms_item_name(type16 item, char *name, type16 size)
 {
 	type32 i = 0;
 	type16 section = 0, word = 1, length = 0;
 
-	if (version != 4 || !dict || item == 0 || size < 2)
+	if (version < 4 || item == 0 || size < 2)
 		return 0;
+	for (i = 0; i < 2; i++)
+	{
+		for (word = 0; word < item_count[i]; word++)
+		{
+			if (item_list[i][word].object == item && item_list[i][word].name[0])
+			{
+				strncpy(name, item_list[i][word].name, size - 1);
+				name[size - 1] = 0;
+				return 1;
+			}
+		}
+	}
+	if (!dict)
+		return 0;
+	i = 0;
+	word = 1;
 	while (i < dict_length && section < 6)
 	{
 		if (dict[i++] == 0x82)
@@ -1939,6 +2049,7 @@ type8 ms_undo(void)
 	if (!undo_stat[0])
 		return 0;
 
+	item_stale = 3;
 	undo_stat[0] = undo_stat[1] = 0;
 	memcpy(code, undo[0], undo_size);
 	if (version == 5)
@@ -2078,6 +2189,8 @@ void char_out(type8 c)
 	{
 		if (c == 0x5f || c == 0x40)
 			c = 0x20;
+		if (version >= 4)
+			item_name_char(c);
 		if ((c >= 'a') && (c <= 'z'))
 			c &= 0xdf;
 		if (version < 4)
@@ -3324,15 +3437,31 @@ void do_line_a(void)
 			   the room items window is out of date (d0 = the object that
 			   moved). */
 			if (version == 4 && (read_reg(1, 2) == 2 || read_reg(1, 2) == 3))
+			{
+				item_stale |= (type8)(read_reg(1, 2) == 2 ? 1 : 2);
 				ms_itemschanged((type8)(read_reg(1, 2) == 2 ?
 					MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
+			}
 			break;
 
 		case 4:	/* A0E1 Read from keyboard to (A1), status in D1 (0 for ok) */
-			ms_flush();
-			rand_emu();
 			tmp32 = read_reg(8 + 1, 2);
 			str = (type8s*)effective(tmp32);
+			{
+				/* First the questions about the item lists */
+				type8 data[16], kind;
+
+				if ((kind = item_request(data, &tmp16)) != 0)
+				{
+					if (tmp16)
+						memcpy(str, data, tmp16);
+					write_reg(8 + 1, 2, tmp32 + tmp16);
+					write_reg(1, 2, kind);
+					break;
+				}
+			}
+			ms_flush();
+			rand_emu();
 			tmp16 = 0;
 			do
 			{
@@ -3516,6 +3645,7 @@ void do_line_a(void)
 			str = (version < 4) ? (type8s*)effective(read_reg(8 + 0, 1)) : 0;
 			write_reg(7, 0, ms_load_file(str, effective(read_reg(8 + 1, 1)),
 				(type16)read_reg(1, 1)));
+			item_stale = 3;
 			break;
 
 		case 25: /* D1=Random(0..D1-1) [3748] A0F6 */
@@ -3689,6 +3819,14 @@ static void command_packet(type32 a1reg)
 				count = 2 * MS_DIR_COUNT;
 			ms_exits(code + a1reg + 5, count, (code+a1reg+3)[0]);
 		}
+		break;
+
+	case 9: /* A list of things follows: how many */
+		item_packet(1, 0);
+		break;
+
+	case 8: /* A thing of the list: the object, then the name of its icon */
+		item_packet(0, read_w(code + a1reg + 4));
 		break;
 
 	case 10: /* Open window commands */
@@ -3967,6 +4105,18 @@ static int native_get_line(type8 line[256], type32 *line_length, type32 *line_ki
 	type32 length = 0, kind = 0;
 	type8 c;
 
+	if (command)
+	{
+		/* First the questions about the item lists */
+		type16 size;
+
+		if ((kind = item_request(line, &size)) != 0)
+		{
+			*line_length = size;
+			*line_kind = kind;
+			return 1;
+		}
+	}
 	ms_flush();
 	rand_emu();
 	/* The state to come back to is that of the game about to ask for
@@ -4075,7 +4225,10 @@ static int native_call(int number)
 		if (address >= mem_size || length > mem_size - address)
 			result = 1;
 		else if (number == 2)
+		{
 			result = ms_load_file(0, code + address, (type16)length);
+			item_stale = 3;
+		}
 		else
 			result = ms_save_file(0, code + address, (type16)length);
 		block[0x51] = result ? 0xff : 0;
@@ -4102,8 +4255,11 @@ static int native_call(int number)
 
 	case 8:	/* A side window is out of date */
 		if (native_long(0x38) == 2 || native_long(0x38) == 3)
+		{
+			item_stale |= (type8)(native_long(0x38) == 2 ? 1 : 2);
 			ms_itemschanged((type8)(native_long(0x38) == 2 ?
 				MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
+		}
 		break;
 
 	case 9:	/* Command packet */
@@ -4273,7 +4429,10 @@ static int native_amiga_call(struct m68k *cpu, int number)
 			type8s *file = name && code[name] ? (type8s *)(code + name) : 0;
 
 			if (number == 3)
+			{
 				failed = ms_load_file(file, code + address, (type16)length);
+				item_stale = 3;
+			}
 			else
 				failed = ms_save_file(file, code + address, (type16)length);
 		}

@@ -686,7 +686,13 @@ marked *(unverified)* are guesses to be checked first.
       with its own sector code). Done 2026-11-28.
   - The Pawn, Guild, Jinxter, Corruption and Fish! load from their two disk
     sides, play their walkthroughs to the end and are pinned in the manifest.
-  - Not tested: Myth (no disk image at hand).
+  - Myth (one side; `Myth_1989_Magnetic_Scrolls.d64` and the `cr_MDT`
+    crack, tested 2026-11-28): both load with three pictures,
+    `Scripts/Myth.rec` wins on both with the same output (the DOS
+    blackjack hands, unlike the Amiga), and undo, save, restore, restart
+    and quit work. Manifest: `myth-c64`, `myth-c64-mdt`.
+  - A second Corruption pair (`..._Side_A/B_cr_HTL.d64`) loads with 32
+    pictures and wins 200/200; not in the manifest.
   - The protection patch is always applied.
   - Pictures: MaPi palettes are 3 bits a channel, so the C64 colours are
     rounded to that.
@@ -783,6 +789,12 @@ marked *(unverified)* are guesses to be checked first.
     did nothing in CPC Jinxter. Both now have
     patterns of their own (`undo_at`); CPC Jinxter is in the manifest
     with its walkthrough.
+- Sweep of every disk image in the downloads folder with
+  `magtest --identify`, 2026-11-28: 79 images, 72 identified. The seven
+  that are not are all accounted for: the two Myth Amiga images that are
+  not AmigaDOS disks, disk 1 of the Amiga and of the ST Collection (no
+  game on it), the two bad dumps of The Pawn for the ST, and `PAWN2.D64`
+  (a cracker's documentation and hints disk).
 - [x] **Copy protection.** `xtractmw.c` patches the password check
       (`Protection` offset). `emu.c` A0DE also "removes the manual check". Make
       sure every loader path ends with the same patched code as the `.mag` path
@@ -870,8 +882,32 @@ tracing build of `emu.c`:
     four Magnetic Windows games.
 - **A0E0** is only a notice: d1 = 2 says the carried items window is out of
   date, d1 = 3 the room items window (d0 = the object that moved, a0 = its
-  record). It carries no list; the front end reads the object table.
-  `emu.c` passes it on as `ms_itemschanged()`.
+  record). It carries no list. `emu.c` passes it on as `ms_itemschanged()`
+  and then asks the game for the list, as the original did (next point).
+- **Requests**, worked out 2026-11-29 from the Amiga interpreter in Ghidra
+  (`req2_read_line`, the queue function at 0x1e7a2, delivery at 0x1e34e) and
+  by sending them to DOS Wonderland in the emulator. A request reaches the
+  game in place of a line: its data lands in the line buffer with the last
+  byte cleared, the kind in D1 (0 = a line). Kinds:
+
+  | Kind | Data | What the game does |
+  |---|---|---|
+  | 3, 4 | none | choose the room list (3) or the carried list (4) for 0x26. With 2 or more data bytes the list comes back empty |
+  | 0x22 | `%`, letter, object word, 0 | prints a format on the window-title channel (D3 set; block 0x55 = 2): `%n` "grey dress", `%t` "the grey dress" (title of the detail window), `%i` the examine text (body of the detail window) |
+  | 0x23 | | sends the map again (packets 2 and 1) |
+  | 0x25 | text | a line for the main window |
+  | 0x26 | none | sends the chosen list: packet 9 (pad byte, count word), then one packet 8 per thing (pad byte, object word, icon name string, e.g. Emily 0x78 `ic322`, grey dress 0x97 `ic168`, book 0x9b `ic307`) |
+  | 0x27 | room word, 0 | shows the room's picture (used by the map) |
+  | 0x29 | object word, 0 | writes a 2-byte little-endian mask of the verbs that apply at the start of the line buffer, in menu order (examine, open, close, get, wear, drop, remove, drink, eat, search): book 0x0009, Emily 0x0001 |
+  | 0x2a | | marks the hints as used |
+  | 0x2b | strings | answers with packet 11 (a list of objects) |
+  | 0x20, 0x21 | | print "Whoops - hit do ev dummy!!!" |
+  | 0x24 | | *(unknown)* |
+
+  The original queued 4 or 3 and then 0x26 at the next line read after an
+  A0E0 notice. The game decides what is listed: the worn clothes are in the
+  carried list, and the room list has scenery that can be acted on (doors,
+  the paw prints) but nothing that is hidden.
 - **Object table**, decoded 2026-11-28. Records are 14 bytes at
   `properties + 14 × object`, objects 1 to `fp_size` (484 in Wonderland).
   Byte 6 is how the object is placed, bytes 8–9 where:
@@ -896,9 +932,10 @@ tracing build of `emu.c`:
   commands (`MAP`, `COMPASS`, `CARRIED`, `ROOM_ITEMS`, `TIDY`, `REFRESH`,
   `EXPLODE`, `SOUND`...). Sections 29–30 look like per-noun adjective lists
   *(not decoded)*.
-- **Icon numbers are object numbers**: `ic164` is the pear (object 0xa4),
-  `ic120` Emily, `ic114` the rabbit. Only 207 of the 484 objects have one
-  (the apron, cup and wedge do not).
+- **Icon numbers are not object numbers.** The game names the icon of each
+  listed thing in packet 8: Emily is object 120 with `ic322`, the grey dress
+  151 with `ic168`, the apron 153 with `ic99`. (An earlier note here said
+  the opposite.)
 
 ### What the data contains (DOS Wonderland, verified 2026-10-20)
 
@@ -924,8 +961,8 @@ tracing build of `emu.c`:
     Rabbit.
   - The DOS `.RSC` set and the Amiga `more*` set have the same 207 names with
     byte-identical data.
-  - NNN is probably the game's object number *(unverified)*. Check against
-    the object table: the icon for an object the player holds should match.
+  - NNN is not the object number; packet 8 pairs objects with icon names
+    (see the requests above).
 - The `I*` UI icons:
   - 32×32 pixels, 1 bit per pixel. Each record is a 6-byte header
     (`xx xx 20 00 80 00`), then 128 bytes of bitmap (`Ifold`/`Ifile` are
@@ -944,16 +981,31 @@ tracing build of `emu.c`:
     the 320 type-5 images and the cursors.
   - Loaders must read both sets. The earlier note that the Amiga lacked types
     3/5/9 was wrong: they are in the `more` set.
-- Still worth a DOSBox look (the `dosbox` MCP is available) at the original
-  item, map and compass windows before building anything, to copy their
-  layout and click behaviour.
+- **The original windows in DOSBox-X** (DOS Wonderland, `game -disp e`,
+  looked at 2026-11-29):
+  - Item windows show each thing as its icon with the `%n` name under it
+    (adjective and noun). The inventory mixes carried and worn. River Bank
+    lists Emily, book, grey dress; Pear Grove luscious pears, pear tree.
+  - A double click on an icon opens a window with the examine text. The
+    right button gives a verb menu (examine, open, close, get, wear, drop,
+    remove, drink, eat, search) with the verbs that don't apply greyed.
+  - On a picture the left button does nothing; the right button gives a
+    menu headed `NAME =>` with the same verbs.
+  - A compass arrow types `Go East.` and so on. The map agrees with ours.
 
 ### Tasks
 
 - [x] **Item windows (carried / room items)**, done 2026-11-28 as one text
       window, without the icons.
-  - `emu.c`: `ms_items()` lists the things carried, worn or in a room from
-    the object table, `ms_item_name()` gives the dictionary noun.
+  - `emu.c`: before a line is read the game is asked for the lists that are
+    out of date and for the name of each thing (requests 4/3, 0x26, 0x22
+    `%n`; `item_request()`), without flushing, reseeding or saving an undo
+    state. `ms_items()` and `ms_item_name()` give the answers. Since
+    2026-11-29; before that the lists were guessed from the object table
+    and the names were bare dictionary nouns.
+  - Also on for the Amiga and Atari ST programs (they had no lists before).
+    There the object records aren't located, so worn things count as
+    carried and the Glk window leaves the Wearing heading out.
   - `glk.c`: a 20-column text grid at the right of the main window with the
     headings Carrying, Wearing and Here, redrawn before every input line.
     Each name is a hyperlink that types `examine NAME`
@@ -967,16 +1019,12 @@ tracing build of `emu.c`:
     - **Icons.** Glk can only draw them as rectangles in a graphics window
       (`glk_image_draw` needs Blorb resources). The format is known (see
       above); the DOS loader does not carry the type-5 `icNNN` yet.
-    - Things in or on other things are left out. Listing what is inside a
-      closed container would give puzzles away, and where the open/closed
-      state lives is not decoded.
-    - Names are bare nouns: two keys both read `key`, and `examine key` may
-      make the game ask which. The adjective lists would fix that.
-    - The room list is not hidden in the dark *(untested)*.
-    - `glk undo` does not make the game report the room again, so the room
-      list and the compass can be one room behind until the next move.
-      Restoring a saved game does report it.
-    - What the original windows listed was never checked in DOSBox.
+      Packet 8 names the icon of each thing; `emu.c` drops it for now.
+    - A verb menu like the original's: request 0x29 gives the verbs that
+      apply. Glk has no menus; a second row of links would do.
+    - `glk undo` does not make the game report the exits again, so the
+      compass can be one room behind until the next move (the item lists
+      are asked for again). Restoring a saved game does report them.
 - [x] **Clickable pictures** (hotspots), done 2026-11-28.
   - Wonderland only: 113 of its pictures have a type-4 resource of the same
     name. The Collection games have none.
@@ -1003,8 +1051,9 @@ tracing build of `emu.c`:
   - Open:
     - A click always types the primary name, never the alias. Picking the
       alias needs the game state (which name is current).
-    - What a click did in the original was never checked in DOSBox. `examine`
-      is a guess.
+    - In the original the left button did nothing on a picture and the
+      right button gave a verb menu (see the DOSBox notes above); `examine`
+      on a click is our own choice.
 - [x] **Compass**, done 2026-11-28 as text in the status window.
   - The game reports the exits itself (A0DF type 3, see above) through
     `ms_exits()`.
@@ -1166,7 +1215,8 @@ tracing build of `emu.c`:
 
 1. ~~In-memory init + MW DOS loader~~ (done 2026-11-27) (Wonderland and the Collection get pictures
    with animation without a converter).
-2. DOSBox check of the original item/map/compass windows.
+2. ~~DOSBox check of the original item/map/compass windows~~ (done
+   2026-11-29).
 3. ~~Clickable pictures, compass, item windows~~ (done 2026-11-28).
 4. ~~Remaining platform loaders~~ (original DOS done 2026-11-27, C64,
    CPC, Spectrum +3, Atari 8-bit, Apple II and Archimedes 2026-11-28).

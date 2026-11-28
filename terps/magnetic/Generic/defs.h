@@ -470,14 +470,14 @@ const char *ms_picture_name(type32 c);
 * Function: ms_items
 *
 * Purpose: Lists the things the player carries or wears, or the things in
-*          a room, for the item windows of a Magnetic Windows game. The
-*          list is read from the game's object table, the way the original
-*          front end did: the game only says when a window is out of date.
-*          Things inside or on other things are left out.
+*          the room, for the item windows of a Magnetic Windows game. The
+*          lists are the game's own: the interpreter asks the game for
+*          them before each line it reads, as the original did when the
+*          game said that a window was out of date. The game lists what is
+*          worn with what is carried; they are told apart here, except
+*          for the Amiga and Atari ST programs, where all are carried.
 *
 * Parameter:    type8   list            MS_ITEMS_*
-*               type16  room            the room, for MS_ITEMS_ROOM (the
-*                                       one last given to ms_exits)
 *               type16  *items          receives the object numbers
 *               type16  max             room in items
 *
@@ -489,15 +489,17 @@ const char *ms_picture_name(type32 c);
 #define MS_ITEMS_WORN    1
 #define MS_ITEMS_ROOM    2
 
-type16 ms_items(type8 list, type16 room, type16 * items, type16 max);
+type16 ms_items(type8 list, type16 * items, type16 max);
 
 /****************************************************************************\
 * Function: ms_item_name
 *
-* Purpose: Gives the noun the game's dictionary has for an object, such as
-*          "pear". It is the word a command can use for the object.
+* Purpose: Gives the name of an object. For one that ms_items lists it is
+*          the name the game gave for its window, such as "grey dress";
+*          for any other, such as a room, the noun the game's dictionary
+*          has. A command can use either for the object.
 *
-* Parameter:    type16  item            object number, from ms_items
+* Parameter:    type16  item            object number
 *               char    *name           receives the name
 *               type16  size            room in name
 *
@@ -510,7 +512,8 @@ type8 ms_item_name(type16 item, char * name, type16 size);
 * Function: ms_itemschanged
 *
 * Purpose: The game reports that the item list of a window has changed
-*          (optional; the lists can also be read again before each prompt)
+*          (optional; ms_items has the new list by the time the next line
+*          is read)
 *
 * Parameter:    type8   window          MS_WINDOW_INVENTORY or MS_WINDOW_ROOM
 \****************************************************************************/

@@ -3057,7 +3057,9 @@ gms_items_arrange (void)
  * gms_items_list()
  *
  * Print one list of the items window under a heading, starting at the
- * given row.  Returns the row after the list.
+ * given row.  Returns the row after the list.  The list of things worn is
+ * left out when it is empty: the game lists them with the things carried,
+ * and the interpreter can't always tell them apart.
  */
 static glui32
 gms_items_list (const char *heading, type8 list,
@@ -3065,6 +3067,10 @@ gms_items_list (const char *heading, type8 list,
 {
   type16 items[GMS_ITEMS_MAX], count, index;
   int links = gms_compass_links_possible ();
+
+  count = ms_items (list, items, GMS_ITEMS_MAX);
+  if (count == 0 && list == MS_ITEMS_WORN)
+    return row;
 
   if (row > 0)
     row++;
@@ -3076,7 +3082,6 @@ gms_items_list (const char *heading, type8 list,
   glk_put_string ((char *) heading);
   glk_set_style (style_Normal);
 
-  count = ms_items (list, gms_items_room, items, GMS_ITEMS_MAX);
   if (count == 0 && row < height)
     {
       glk_window_move_cursor (gms_items_window, 1, row++);

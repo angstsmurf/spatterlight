@@ -214,7 +214,7 @@ static void show_items(void)
 	{
 		char line[2048], name[64];
 		size_t used = 0;
-		type16 i, count = ms_items((type8)list, current_room, items, 64);
+		type16 i, count = ms_items((type8)list, items, 64);
 
 		line[0] = 0;
 		for (i = 0; i < count && used + 80 < sizeof(line); i++)
