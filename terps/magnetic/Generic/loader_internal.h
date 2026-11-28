@@ -141,5 +141,6 @@ extern const struct ms_loader ms_loader_cpc;
 extern const struct ms_loader ms_loader_atari8;
 extern const struct ms_loader ms_loader_apple2;
 extern const struct ms_loader ms_loader_archimedes;
+extern const struct ms_loader ms_loader_amiga;
 
 #endif

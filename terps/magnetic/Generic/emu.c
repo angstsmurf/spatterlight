@@ -445,6 +445,7 @@ type32 read_reg(int, int);
 void write_reg(int, int, type32);
 static void command_packet(type32 a1reg);
 static void native_setup(void);
+static int native_amiga_setup(void);
 static void native_reset(void);
 static type8 native_run(void);
 
@@ -452,6 +453,7 @@ static type8 native_run(void);
    undo: they go with the copies of memory in undo[]. */
 static struct m68k native_cpu;
 static type8 native_started;
+static type8 native_amiga; /* see native_amiga_call() */
 
 static struct
 {
@@ -631,7 +633,9 @@ type8 ms_is_running(void)
 
 type8 ms_is_magwin(void)
 {
-	return (version >= 4) ? 1 : 0;
+	/* Not a version 5 game that is one of the earlier ones run from its
+	   Amiga program: see native_amiga_call(). */
+	return (version >= 4 && !native_amiga) ? 1 : 0;
 }
 
 void ms_stop(void)
@@ -912,6 +916,8 @@ static void ms_graphics_on_at_start(type8 have_gfx)
 
 	if (!have_gfx || !ms_graphics_at_start || version < 4)
 		return;
+	if (version == 5 && native_amiga)
+		return; /* it shows its pictures unasked */
 	if (version == 5)
 	{
 		/* The 68000 code has its variables at a4, 0x7000 into the code.
@@ -959,6 +965,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 		goto fail;
 
 	ms_freemem();
+	native_amiga = 0;
 	version = header[13];
 	code_size = read_l(header + 14);
 	string_size = read_l(header + 18);
@@ -1092,9 +1099,9 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 		return 1;
 	}
 
-	if (version < 4 && read_l(header2) == 0x4D615069) /* MaPi */
+	if (!ms_is_magwin() && read_l(header2) == 0x4D615069) /* MaPi */
 		return init_gfx1(header2);
-	else if (version >= 4 && read_l(header2) == 0x4D615032) /* MaP2 */
+	else if (ms_is_magwin() && read_l(header2) == 0x4D615032) /* MaP2 */
 		return init_gfx2(header2);
 	ms_stream_close(&gfx_stream);
 	return 1;
@@ -3914,6 +3921,8 @@ static void native_setup(void)
 {
 	type32 i;
 
+	if (native_amiga_setup())
+		return;
 	native_find_shift();
 	for (i = 0; i < NATIVE_CALLS - native_shift / 4; i++)
 	{
@@ -3946,21 +3955,24 @@ static void native_save_undo(void)
 	undo_stat[1] = 1;
 }
 
-/* Reads a line for the game, or hands it a request that takes a line's
-   place. Returns 0 if the game must stop where it is, with the call still
-   to be made: either the interface wants to leave, or an undo has taken
-   the game back to an earlier call of this. */
-static int native_read_line(void)
+/* Reads a line for the game, or a request that takes a line's place: then
+   kind isn't 0. The length counts the end of a line. Returns 0 if the game
+   must stop where it is, with the call still to be made: either the
+   interface wants to leave, or an undo has taken the game back to an
+   earlier call of this. Without command the line is no command, a file's
+   name for one: no turn starts there for an undo to come back to. */
+static int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
+	int command)
 {
-	type8 line[256];
-	type32 buffer = native_long(0x34), length = 0, kind = 0;
+	type32 length = 0, kind = 0;
 	type8 c;
 
 	ms_flush();
 	rand_emu();
 	/* The state to come back to is that of the game about to ask for
 	   the line before this one. */
-	native_save_undo();
+	if (command)
+		native_save_undo();
 	for (;;)
 	{
 		c = ms_getchar(1);
@@ -3970,7 +3982,7 @@ static int native_read_line(void)
 			return 0;
 		if (c == 0)
 		{
-			if (ms_undo())
+			if (command && ms_undo())
 			{
 				output_text(undo_ok);
 				output_text("\n>");
@@ -3983,7 +3995,7 @@ static int native_read_line(void)
 		}
 		if (c == '\n')
 			break;
-		if (length < sizeof(line) - 1)
+		if (length < 255)
 			line[length++] = c;
 	}
 	if (request_code)
@@ -3995,7 +4007,18 @@ static int native_read_line(void)
 	}
 	else
 		length++; /* the end of the line */
+	*line_length = length;
+	*line_kind = kind;
+	return 1;
+}
 
+static int native_read_line(void)
+{
+	type8 line[256];
+	type32 buffer = native_long(0x34), length, kind;
+
+	if (!native_get_line(line, &length, &kind, 1))
+		return 0;
 	/* The data with its last byte cleared; the pointer is moved past it. */
 	if (buffer >= mem_size || length > mem_size - buffer)
 	{
@@ -4100,11 +4123,204 @@ static int native_call(int number)
 	return 1;
 }
 
+/*
+ * The Amiga and Atari ST releases from before Magnetic Windows
+ * (loader_amiga.c) are one program, the game and the machine's side of it
+ * together, and have no block of functions. The loader has put opcodes
+ * 0xA100 and up where the game calls for the machine, each followed by a
+ * return, and a block at the program's start that says where the game
+ * begins, where three of its variables are and whether the column counter
+ * is a byte (the ST) or a word:
+ *
+ *   A100  print the character in d1. The game has done its own
+ *         capitals and spacing by then, as char_out() does for the
+ *         others. While the status flag is set the character belongs to
+ *         the status line: the room, spaces up to a column the game
+ *         compares with the column counter, the score and a new line
+ *         (the Amiga) or spaces up to the screen's width (the ST).
+ *         The counter is kept, and the spaces become the tab that the
+ *         interface puts the score to the right with
+ *   A101  read a line into the line buffer, end it with a zero and leave
+ *         a1 past that
+ *   A102  wait for a key and give it in d1: a line is read and its first
+ *         character is the key
+ *   A103  load d1 bytes at a1 from the file named at a0; d7 is 0 if that
+ *         worked. A104 saves them. With a0 zero there is no name and the
+ *         interface asks for one (the Mac)
+ *   A105  show picture d0
+ *   A106  the game is over
+ *   A107  in place of the first word of the BSR to the game's line input
+ *         where it reads a command: the call is made, and the line that
+ *         A101 reads next is one that an undo can come back to
+ */
+#define NATIVE_AMIGA_MAGIC 0x4D53414F /* MSAO */
+
+static type32 amiga_status_flag, amiga_column, amiga_line_buffer;
+static type8 amiga_column_byte, amiga_status_open;
+static type8 amiga_spaces, amiga_key, amiga_command;
+
+/* Reads the block. Returns 0 if this isn't such a game. */
+static int native_amiga_setup(void)
+{
+	type8 *block = code + NATIVE_BASE;
+	type32 size = mem_size - NATIVE_BASE - NATIVE_SPARE;
+
+	native_amiga = 0;
+	if (size < 0x400 || read_l(block) != NATIVE_AMIGA_MAGIC)
+		return 0;
+	amiga_status_flag = read_l(block + 12);
+	amiga_column = read_l(block + 16);
+	amiga_line_buffer = read_l(block + 20);
+	amiga_column_byte = read_l(block + 24) == 1;
+	if (read_l(block + 4) >= size || read_l(block + 8) >= size ||
+		amiga_status_flag >= size || amiga_column >= size - 1 ||
+		amiga_line_buffer >= size - 0x100)
+		return 0;
+	amiga_status_flag += NATIVE_BASE;
+	amiga_column += NATIVE_BASE;
+	amiga_line_buffer += NATIVE_BASE;
+	native_amiga = 1;
+	/* Its random numbers come from here: see native_hook(). */
+	native_random_patched = 1;
+	return 1;
+}
+
+/* The Atari ST's status line has no new line at its end: it is over when
+   something else is printed or read. */
+static void amiga_end_status(void)
+{
+	if (amiga_status_open)
+		ms_statuschar('\n');
+	amiga_status_open = 0;
+}
+
+/* Returns 0 if the call is to be made again when the game next runs. */
+static int native_amiga_call(struct m68k *cpu, int number)
+{
+	type8 line[256];
+	type32 length, kind, name, address;
+	type8 c, failed;
+
+	switch (number)
+	{
+	case 0:
+		c = (type8)(cpu->d[1] & 0x7f);
+		if (code[amiga_status_flag])
+		{
+			if (c >= ' ' && amiga_column_byte)
+				code[amiga_column]++;
+			else if (c >= ' ')
+				write_w(code + amiga_column, (type16)(read_w(code + amiga_column) + 1));
+			if (c == ' ')
+			{
+				if (amiga_spaces < 2)
+					amiga_spaces++;
+				break;
+			}
+			if (amiga_spaces && c != '\n')
+				ms_statuschar((type8)(amiga_spaces > 1 ? '\t' : ' '));
+			amiga_spaces = 0;
+			if (c >= ' ' || c == '\n')
+			{
+				ms_statuschar(c);
+				amiga_status_open = c != '\n';
+			}
+			break;
+		}
+		amiga_end_status();
+		if (c >= ' ' || c == '\n' || c == 8)
+			ms_putchar(c);
+		break;
+
+	case 1:
+		amiga_end_status();
+		if (!native_get_line(line, &length, &kind, amiga_command))
+			return 0;
+		amiga_command = 0;
+		if (kind)
+			length = 1; /* a request for the Magnetic Windows games */
+		memcpy(code + amiga_line_buffer, line, length);
+		code[amiga_line_buffer + length - 1] = 0;
+		cpu->a[1] = amiga_line_buffer + length;
+		break;
+
+	case 2:
+		amiga_end_status();
+		ms_flush();
+		for (;;)
+		{
+			c = ms_getchar(1);
+			if (c == 1)
+				return 0;
+			if (c == '\n')
+				break;
+			if (c && !amiga_key)
+				amiga_key = c;
+		}
+		cpu->d[1] = (cpu->d[1] & 0xffffff00) | (amiga_key ? amiga_key : '\n');
+		amiga_key = 0;
+		break;
+
+	case 3:
+	case 4:
+		name = cpu->a[0];
+		address = cpu->a[1];
+		length = cpu->d[1] & 0xffff;
+		failed = 1;
+		if (name < mem_size && memchr(code + name, 0, mem_size - name) &&
+			address < mem_size && length <= mem_size - address)
+		{
+			type8s *file = name && code[name] ? (type8s *)(code + name) : 0;
+
+			if (number == 3)
+				failed = ms_load_file(file, code + address, (type16)length);
+			else
+				failed = ms_save_file(file, code + address, (type16)length);
+		}
+		cpu->d[7] = failed ? 0xffffffff : 0;
+		break;
+
+	case 5:
+		ms_showpic(cpu->d[0] & 0xffff, 1);
+		break;
+
+	case 6:
+		ms_flush();
+		ms_stop();
+		break;
+
+	case 7:
+		amiga_command = 1;
+		cpu->a[7] -= 4;
+		m68k_poke32(cpu, cpu->a[7], cpu->pc + 4);
+		cpu->pc += (type32)(type16s)m68k_peek16(cpu, cpu->pc + 2);
+		break;
+
+	default:
+		return -1;
+	}
+	return 1;
+}
+
 static int native_hook(struct m68k *cpu, int vector)
 {
 	type32 number = (cpu->pc - NATIVE_STUBS) / 4;
 
-	if (vector == M68K_LINE_A && cpu->pc >= NATIVE_STUBS &&
+	if (native_amiga && vector == M68K_LINE_A && (cpu->opcode & 0xff00) == 0xA100)
+	{
+		int done = native_amiga_call(cpu, cpu->opcode & 0xff);
+
+		if (done >= 0)
+		{
+			if (done)
+				cpu->pc += 2;
+			/* As below, but not for every character. */
+			if (cpu->opcode != 0xA100 && cpu->opcode != 0xA107)
+				m68k_stop(cpu);
+			return 1;
+		}
+	}
+	if (!native_amiga && vector == M68K_LINE_A && cpu->pc >= NATIVE_STUBS &&
 		number < NATIVE_CALLS && !(cpu->pc & 3))
 	{
 		if (native_call((int)number))
@@ -4160,6 +4376,13 @@ static void native_reset(void)
 	write_l(code + NATIVE_STACK - 4, NATIVE_BLOCK);
 	native_cpu.pc = NATIVE_BASE;
 	native_started = 0;
+	if (native_amiga)
+	{
+		native_cpu.a[7] = NATIVE_STACK;
+		native_cpu.pc = NATIVE_BASE + read_l(code + NATIVE_BASE + 4);
+		native_cpu.a[4] = native_cpu.a[6] = NATIVE_BASE + read_l(code + NATIVE_BASE + 8);
+		amiga_spaces = amiga_key = amiga_command = amiga_status_open = 0;
+	}
 }
 
 static type8 native_run(void)

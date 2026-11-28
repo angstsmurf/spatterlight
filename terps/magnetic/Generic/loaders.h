@@ -44,6 +44,13 @@
  *   The Acorn Archimedes releases, as .adf disk images: Corruption and
  *   Fish!; The Pawn, The Guild of Thieves and Jinxter are untested.
  *   (loader_archimedes.c)
+ *
+ *   Jinxter as it was before Magnetic Windows for the Amiga (.adf), the
+ *   Atari ST (.st or .msa) and the Macintosh (a disk image, .dsk, .img or
+ *   .image, or the file jinxter.ovr with jinxter.pic beside it). These
+ *   carry no story for an interpreter: the game is 68000 code in one
+ *   program with the machine's side of it, and that program is what
+ *   runs. (loader_amiga.c)
  */
 
 #ifndef MAGNETIC_LOADERS_H

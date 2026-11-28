@@ -363,8 +363,10 @@
 		4D57444F53000000000000F1 /* loader_atari8.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000F2 /* loader_atari8.c */; };
 		4D57444F5300000000000101 /* loader_apple2.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000102 /* loader_apple2.c */; };
 		4D57444F5300000000000111 /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
+		4D57444F5300000000000115 /* loader_amiga.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000116 /* loader_amiga.c */; };
 		4D57444F5300000000000121 /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
 		4D57444F5300000000000141 /* st_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000142 /* st_disk.c */; };
+		4D57444F5300000000000151 /* mac_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000152 /* mac_disk.c */; };
 		4D57444F5300000000000131 /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		9650381509F2A4910083E64E /* glk.c in Sources */ = {isa = PBXBuildFile; fileRef = 965032C409F29EE20083E64E /* glk.c */; };
 		9650381B09F2A4AE0083E64E /* level9 in Copy Interpreter Files */ = {isa = PBXBuildFile; fileRef = 965037CE09F2A4120083E64E /* level9 */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
@@ -616,8 +618,10 @@
 		4D57444F53000000000000F4 /* loader_atari8.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000F2 /* loader_atari8.c */; };
 		4D57444F5300000000000104 /* loader_apple2.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000102 /* loader_apple2.c */; };
 		4D57444F5300000000000114 /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
+		4D57444F5300000000000117 /* loader_amiga.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000116 /* loader_amiga.c */; };
 		4D57444F5300000000000124 /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
 		4D57444F5300000000000144 /* st_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000142 /* st_disk.c */; };
+		4D57444F5300000000000154 /* mac_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000152 /* mac_disk.c */; };
 		4D57444F5300000000000134 /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		AC710000000000000000B002 /* agtread.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C109F29EE10083E64E /* agtread.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
 		AC710000000000000000B003 /* agxfile.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C209F29EE10083E64E /* agxfile.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
@@ -2562,10 +2566,13 @@
 		4D57444F53000000000000F2 /* loader_atari8.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_atari8.c; path = Generic/loader_atari8.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000102 /* loader_apple2.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_apple2.c; path = Generic/loader_apple2.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000112 /* loader_archimedes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_archimedes.c; path = Generic/loader_archimedes.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F5300000000000116 /* loader_amiga.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_amiga.c; path = Generic/loader_amiga.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000122 /* amiga_disk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = amiga_disk.c; path = Generic/amiga_disk.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000142 /* st_disk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = st_disk.c; path = Generic/st_disk.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F5300000000000152 /* mac_disk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = mac_disk.c; path = Generic/mac_disk.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000123 /* amiga_disk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = amiga_disk.h; path = Generic/amiga_disk.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000143 /* st_disk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = st_disk.h; path = Generic/st_disk.h; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F5300000000000153 /* mac_disk.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = mac_disk.h; path = Generic/mac_disk.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000132 /* m68k.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = m68k.c; path = Generic/m68k.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F5300000000000133 /* m68k.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = m68k.h; path = Generic/m68k.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000000A3 /* loaders.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = loaders.h; path = Generic/loaders.h; sourceTree = "<group>"; usesTabs = 1; };
@@ -5276,10 +5283,13 @@
 				4D57444F53000000000000F2 /* loader_atari8.c */,
 				4D57444F5300000000000102 /* loader_apple2.c */,
 				4D57444F5300000000000112 /* loader_archimedes.c */,
+				4D57444F5300000000000116 /* loader_amiga.c */,
 				4D57444F5300000000000122 /* amiga_disk.c */,
 				4D57444F5300000000000142 /* st_disk.c */,
+				4D57444F5300000000000152 /* mac_disk.c */,
 				4D57444F5300000000000123 /* amiga_disk.h */,
 				4D57444F5300000000000143 /* st_disk.h */,
+				4D57444F5300000000000153 /* mac_disk.h */,
 				4D57444F5300000000000132 /* m68k.c */,
 				4D57444F5300000000000133 /* m68k.h */,
 				4D57444F53000000000000A3 /* loaders.h */,
@@ -8630,8 +8640,10 @@
 				4D57444F53000000000000F4 /* loader_atari8.c in Sources */,
 				4D57444F5300000000000104 /* loader_apple2.c in Sources */,
 				4D57444F5300000000000114 /* loader_archimedes.c in Sources */,
+				4D57444F5300000000000117 /* loader_amiga.c in Sources */,
 				4D57444F5300000000000124 /* amiga_disk.c in Sources */,
 				4D57444F5300000000000144 /* st_disk.c in Sources */,
+				4D57444F5300000000000154 /* mac_disk.c in Sources */,
 				4D57444F5300000000000134 /* m68k.c in Sources */,
 				AC710000000000000000B002 /* agtread.c in Sources */,
 				AC710000000000000000B003 /* agxfile.c in Sources */,
@@ -8737,8 +8749,10 @@
 				4D57444F53000000000000F1 /* loader_atari8.c in Sources */,
 				4D57444F5300000000000101 /* loader_apple2.c in Sources */,
 				4D57444F5300000000000111 /* loader_archimedes.c in Sources */,
+				4D57444F5300000000000115 /* loader_amiga.c in Sources */,
 				4D57444F5300000000000121 /* amiga_disk.c in Sources */,
 				4D57444F5300000000000141 /* st_disk.c in Sources */,
+				4D57444F5300000000000151 /* mac_disk.c in Sources */,
 				4D57444F5300000000000131 /* m68k.c in Sources */,
 				9650381509F2A4910083E64E /* glk.c in Sources */,
 			);

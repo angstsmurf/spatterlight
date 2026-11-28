@@ -16,6 +16,7 @@
 static const struct ms_loader *const loaders[] = {
 	&ms_loader_mw,
 	&ms_loader_mw_amiga,
+	&ms_loader_amiga,
 	&ms_loader_msdos,
 	&ms_loader_c64, &ms_loader_cpc, &ms_loader_atari8, &ms_loader_apple2, &ms_loader_archimedes,
 };

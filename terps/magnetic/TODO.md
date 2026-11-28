@@ -148,6 +148,7 @@ marked *(unverified)* are guesses to be checked first.
   | `loader_d64.c` | C64 `.d64` |
   | `loader_dsk.c` | Amstrad CPC and Spectrum +3 `.dsk` |
   | `loader_archimedes.c` | Archimedes `.adf` |
+  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter) |
   | `loader_atarixl.c` | Atari XL `.atr` |
   | `loader_appleii.c` | Apple II |
 
@@ -408,9 +409,59 @@ marked *(unverified)* are guesses to be checked first.
     0x6c9a-0x8018, 0xad22-0xaef6 and 0x15b92-0x15cc2, plus the text
     renderer below 0x6c74) found and replaced by host calls, per game and
     per release. A project of its own; not started.
-  - The Atari ST and Mac originals, 68000 machines too, are presumably the
-    same (not checked). The 8-bit, Archimedes and DOS releases are the ones
-    known to carry an interpreted story.
+  - The Atari ST original is the same (Jinxter checked, see below); the Mac
+    ones presumably too (not checked). The 8-bit, Archimedes and DOS
+    releases are the ones known to carry an interpreted story.
+  - **Done 2026-11-28 for Jinxter 1.0, Amiga** (`loader_amiga.c`): the
+    program `j31` is unscrambled and run on `m68k.c` as a version 5 game.
+    The loader patches unimplemented opcodes `A100`-`A107` over the places
+    where the game reaches the machine (print a character, read a line,
+    wait for a key, load, save, show a picture, quit; `A107` marks the
+    command read so that undo only returns to commands) and
+    `native_amiga_call()` in emu.c does the work. The documentation-word
+    check is made to return. Status line, pictures (28 + title), save,
+    restore, undo, restart and quit work in `magtest`;
+    `Scripts/JinxterAmiga.rec` (Jinxter.rec with seed 4: the weather is
+    random) wins. Three cracked disks load too (the patch check accepts
+    bytes a crack already changed). Manifest: `jinxter-amiga`,
+    `jinxter-amiga-jazzcat`.
+    - Text quirks that are the 1.0 program's own (its formatter at 0x10dbe
+      puts no space before a quote after a full stop or comma; hard spaces
+      in lists: "a keyring,    and a bus ticket"). Read from the code, not
+      compared with a real Amiga.
+    - "graphics off" only stops new pictures; the one on screen stays.
+    - Not seen in the app yet, only in `magtest`.
+  - **Done 2026-11-28 for Jinxter, Atari ST** (same loader, `.st`/`.msa`):
+    `JINXTER.REL` is the same game at other addresses with ST screen and
+    disk code; same calls, found by matching code against the Amiga
+    program. Its column counter is a byte and its status line ends with
+    spaces, not a new line (`amiga_end_status()`). The whole file is kept:
+    `JINXTER.TOS` loads it raw and the program has data past its header's
+    text size. Tested with one cracked disk only ("TUC", one disk): four
+    pictures (5, 9, 20, 27) are missing from it and its game doesn't ask
+    for them. `JinxterAmiga.rec` wins with text equal to the Amiga's but
+    for trailing spaces and those pictures. Manifest: `jinxter-st-tuc`.
+    An uncracked ST disk is untested and may not match the patch bytes.
+  - **Done 2026-11-28 for Jinxter 1.2, Macintosh** (same loader; HFS
+    images through `mac_disk.c`, or a loose `jinxter.ovr` with
+    `jinxter.pic` beside it): the program is in `jinxter.ovr` behind a
+    0x8C byte prefix, scrambled like the Amiga's and with two ranges
+    inverted, which the loader undoes. The application (resource fork) is
+    not needed. Save and load pass no file name (the Mac application
+    asked), so the interface asks; the X flag is cleared after them, since
+    the game's save scrambler depends on it. `JinxterAmiga.rec` wins;
+    status line, save, restore, undo, restart and quit checked in
+    `magtest`. 29 pictures; the walkthrough shows 25, and never the three
+    (9, 20, 27) the Amiga shows on top, so the ST disk's "missing"
+    pictures may be the later version rather than the crack. Manifest:
+    `jinxter-mac-disk`, `jinxter-mac-files`.
+    - `.sit` archives are not read: unpack them first.
+    - `mac_disk.c` reads only a file's first three extents.
+    - Only `.dsk` reaches the loader from the app's library; `.img`,
+      `.image` and `.ovr` are not registered file types there.
+    - Not seen in the app yet, only in `magtest`.
+  - Open: the other Amiga/ST/Mac originals (Pawn, Guild, Fish!,
+    Corruption, Myth) each need their own table of addresses.
 - [x] **C64 `.d64`** (`loader_c64.c`, from dMagnetic `loader_d64.c` and gfx5,
       with its own sector code). Done 2026-11-28.
   - The Pawn, Guild, Jinxter, Corruption and Fish! load from their two disk
