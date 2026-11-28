@@ -1,5 +1,6 @@
 /*
- * loader_cpc.c -- the Amstrad CPC releases, from .dsk disk images.
+ * loader_cpc.c -- the Amstrad CPC and Spectrum +3 releases, from .dsk
+ * disk images.
  *
  * The games came on two disk sides in the CPC's own CP/M-like format.
  * Their files are named as on MS-DOS, a prefix and a number: PAWN0 to
@@ -15,8 +16,15 @@
  *                                 7  more pictures
  *                                 8  dictionary, scrambled (not in Guild)
  *
- * File 0 is the interpreter. Only The Pawn and The Guild of Thieves have
- * been tried; for the others there were no disks to test with.
+ * File 0 is the interpreter. The Pawn, The Guild of Thieves and Jinxter
+ * have been tried; for the others there were no disks to test with.
+ *
+ * The Spectrum +3 releases are in the same kind of image, one disk a
+ * game, with the same file names and no pictures: 1 is the code, 2 the
+ * second string section and 4 the dictionary, all packed like The Pawn's
+ * code above, and 3 the first string section. The Pawn's file 4 and file
+ * 5 of the others are not used. The Pawn, Jinxter, Corruption and Fish!
+ * have been tried.
  *
  * What the files are, the scrambling and the picture format are from
  * dMagnetic 0.36 (loader_dsk.c, gfx1loader.c), Copyright 2023,
@@ -62,24 +70,28 @@ struct cpc_game
 	/* Where undo snapshots are taken and where the question about a word
 	   of the documentation is asked. The code differs from that of every
 	   other release, so both are found by what the code looks like there:
-	   hex digits, ?? for any byte. The patterns of Jinxter, Corruption
-	   and Fish! are those of the Commodore 64 release and are guesses. */
+	   hex digits, ?? for any byte. Snapshots are taken 42 bytes past
+	   the first pattern, or at undo_at where there is one. Corruption
+	   and Fish! are untested on the CPC. */
 	const char *undo_pc;
 	const char *protection;
 	type8 protection_at; /* offset of the two bytes to patch out */
+	const char *undo_at;
 };
 
 static const struct cpc_game cpc_games[] = {
 	{ "The Pawn", "MAGNETIC-1", "PAWN", 0,
-	  "ffb2397cffff", "0c40????6cf2a406aadf7fff", 6 },
+	  "ffb2397cffff", "0c40????6cf2a406aadf7fff", 6, 0 },
 	{ "The Guild of Thieves", "MAGNETIC-2", "GUILD", 1,
-	  "a4003e??f3??303c0003", "a8e7fffe41ec????a406aadf7fff", 8 },
+	  "a4003e??f3??303c0003", "a8e7fffe41ec????a406aadf7fff", 8, 0 },
 	{ "Jinxter", "MAGNETIC-3", "JINX", 2,
-	  "2f1e700010186710b06c", "a8e7fffe41ec????a406aadf7fff", 8 },
+	  0, "a8e7fffe41ec????a406aadf7fff", 8,
+	  "a400????f7bff1fba62c" },
 	{ "Corruption", "MAGNETIC-4", "CORR", 3,
-	  "62400c4100146308", 0, 0 },
+	  "62400c4100146308", 0, 0, 0 },
 	{ "Fish!", "MAGNETIC-5", "FILE", 3,
-	  "6608f055225f225f", "a8e7fffe41ec????a406aadf7fff", 8 },
+	  0, "a8e7fffe41ec????a406aadf7fff", 8,
+	  "294f????a400????f7bef1fba62c" },
 };
 #define CPC_GAME_COUNT (sizeof(cpc_games) / sizeof(cpc_games[0]))
 
@@ -106,6 +118,7 @@ struct cpc_disk
 	type32 *sector;      /* offsets of the sectors, in the order of their
 	                        numbers, from the first of the directory on */
 	type32 sector_count;
+	int spectrum;        /* a Spectrum +3 disk */
 };
 
 static void free_disk(struct cpc_disk *d)
@@ -136,31 +149,48 @@ static int map_sectors(struct cpc_disk *d)
 		type32 size = extended ? image[0x34 + t] * 0x100u : le16(image + 0x32);
 		const type8 *head = image + pos;
 		type8 order[MAX_TRACK_SECTORS];
-		type32 count, i, j;
+		type32 at[MAX_TRACK_SECTORS];
+		type32 count, i, j, next = pos + 0x100;
 
 		if (!size)
 			continue;
 		if (pos + 0x100 > d->size || memcmp(head, "Track-Info", 10))
 			return 0;
 		count = head[0x15];
-		if (head[0x14] != 2 || count > MAX_TRACK_SECTORS ||
-			pos + 0x100 + count * SECTOR > d->size)
+		if (head[0x14] != 2 || count > MAX_TRACK_SECTORS)
 			return 0;
 		for (i = 0; i < count; i++)
 		{
+			/* An extended image gives each sector's stored length. */
+			type32 stored = extended ? le16(head + 0x18 + 8 * i + 6) : SECTOR;
+
+			at[i] = next;
+			next += stored;
+			if (stored < SECTOR || next > d->size)
+				return 0;
 			for (j = i; j > 0 && head[0x18 + 8 * order[j - 1] + 2] > head[0x18 + 8 * i + 2]; j--)
 				order[j] = order[j - 1];
 			order[j] = (type8)i;
 		}
-		/* A data disk has sectors C1 to C9 and starts with its
+		/* A CPC data disk has sectors C1 to C9 and starts with its
 		   directory; a system disk has 41 to 49 and two tracks before
-		   it. */
+		   it. A Spectrum +3 disk has 1 to 9; its first sector says how
+		   it is laid out, and only the layout the games came on (one
+		   track before the directory, blocks of 1024 bytes, 64
+		   directory entries) is read. */
 		if (t == 0 && count)
 		{
 			type8 first = head[0x18 + 8 * order[0] + 2];
+			const type8 *spec = image + at[order[0]];
 
 			if (first == 0x41)
 				reserved = 2 * count;
+			else if (first == 0x01 && spec[3] == count && spec[4] == 2 &&
+				spec[5] == 1 && spec[6] == 3 && spec[7] == 2)
+			{
+				reserved = count;
+				d->spectrum = 1;
+			}
 			else if (first != 0xC1)
 				return 0;
 		}
@@ -169,7 +199,7 @@ static int map_sectors(struct cpc_disk *d)
 			if (reserved)
 				reserved--;
 			else
-				d->sector[d->sector_count++] = pos + 0x100 + order[i] * SECTOR;
+				d->sector[d->sector_count++] = at[order[i]];
 		}
 		pos += size;
 	}
@@ -307,7 +337,7 @@ static int find_disks(const char *path, struct cpc_set *s)
 			for (k = 0; k < s->disks; k++)
 				same |= d->size == s->disk[k].size &&
 					!memcmp(d->image, s->disk[k].image, d->size);
-			if (game != s->game || same)
+			if (game != s->game || same || d->spectrum != s->disk[0].spectrum)
 				free_disk(d);
 			else
 				s->disks++;
@@ -414,6 +444,82 @@ static type32 find_pattern(const type8 *code, type32 len, const char *pattern)
 	return found;
 }
 
+/* Sets the address undo snapshots are taken at and takes out the
+   question about the documentation. */
+static void patch_mag(const struct cpc_game *g, struct ldr_buf *mag, type32 code_size)
+{
+	type8 *code = mag->p + 42;
+	type32 at;
+
+	if (g->undo_at && (at = find_pattern(code, code_size, g->undo_at)))
+		put_be32(mag->p + 38, at);
+	else if (g->undo_pc && (at = find_pattern(code, code_size, g->undo_pc)))
+		put_be32(mag->p + 38, at + 42);
+	if (g->protection && (at = find_pattern(code, code_size, g->protection)))
+	{
+		code[at + g->protection_at] = 0x4E; /* NOP */
+		code[at + g->protection_at + 1] = 0x71;
+	}
+}
+
+/* Appends a file of the game, unpacked if it is packed. */
+static int add_file(const struct cpc_set *s, int number, int packed, struct ldr_buf *out)
+{
+	struct ldr_buf raw = {0, 0, 0, 0};
+	int ok;
+
+	if (!packed)
+		return read_file(s, number, out);
+	ok = read_file(s, number, &raw) && ldr_unpack(raw.p, raw.len, out);
+	ldr_buf_free(&raw);
+	return ok;
+}
+
+/* The Spectrum +3 story: all of one disk, the code in one piece. */
+static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err,
+	size_t err_size)
+{
+	const struct cpc_game *g = s->game;
+	type32 code_size, string1_size, string2_size, dict_size, start;
+	int ok;
+
+	ok = add_file(s, 1, 1, mag);
+	code_size = mag->len - 42;
+	start = mag->len;
+	ok = ok && add_file(s, 3, 0, mag);
+	string1_size = mag->len - start;
+	start = mag->len;
+	ok = ok && add_file(s, 2, 1, mag);
+	string2_size = mag->len - start;
+	start = mag->len;
+	/* The Pawn keeps its dictionary in its code; its fourth file is
+	   something else. */
+	if (g->version > 1)
+		ok = ok && add_file(s, 4, 1, mag);
+	dict_size = mag->len - start;
+	if (!ok || mag->failed || code_size < 4 || mag->p[42] != 0x49 || mag->p[43] != 0xFA)
+	{
+		ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
+			"The disk image of %s is damaged", g->title);
+		return 0;
+	}
+	put_be32(mag->p + 0, 0x4D615363); /* MaSc */
+	put_be32(mag->p + 4, mag->len);
+	put_be32(mag->p + 8, 42);
+	mag->p[13] = g->version;
+	put_be32(mag->p + 14, code_size);
+	/* As on the CPC, strings past 64K count as part of the second
+	   section. */
+	put_be32(mag->p + 18, string1_size < 0x10000 ? string1_size : 0x10000);
+	put_be32(mag->p + 22, string1_size < 0x10000 ? string2_size :
+		string1_size - 0x10000 + string2_size);
+	put_be32(mag->p + 26, dict_size);
+	put_be32(mag->p + 30, string1_size);
+	put_be32(mag->p + 34, code_size);
+	patch_mag(g, mag, code_size);
+	return 1;
+}
+
 /* The .mag layout: header, code, string section 1, string section 2,
    dictionary. Strings past 64K of the first section count as part of the
    second, whose file starts with the decoding table. */
@@ -421,11 +527,13 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 {
 	const struct cpc_game *g = s->game;
 	struct ldr_buf packed = {0, 0, 0, 0};
-	type32 code_size, undo_size, string1_size, string2_size, dict_size = 0, start, i, at;
+	type32 code_size, undo_size, string1_size, string2_size, dict_size = 0, start, i;
 	int ok, missing = 0;
 
 	ldr_buf_add_zeros(mag, 42);
 
+	if (s->disk[0].spectrum)
+		return build_spectrum_mag(s, mag, err, err_size);
 	if (g->version == 0)
 	{
 		ok = (missing = !read_file(s, 1, &packed)) == 0 && ldr_unpack(packed.p, packed.len, mag);
@@ -493,13 +601,7 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	put_be32(mag->p + 26, dict_size);
 	put_be32(mag->p + 30, string1_size); /* start of the decoding table */
 	put_be32(mag->p + 34, undo_size);
-	if ((at = find_pattern(mag->p + 42, code_size, g->undo_pc)))
-		put_be32(mag->p + 38, at + 42);
-	if (g->protection && (at = find_pattern(mag->p + 42, code_size, g->protection)))
-	{
-		mag->p[42 + at + g->protection_at] = 0x4E; /* NOP */
-		mag->p[42 + at + g->protection_at + 1] = 0x71;
-	}
+	patch_mag(g, mag, code_size);
 	return 1;
 }
 
@@ -652,7 +754,7 @@ static int cpc_load(const char *path, struct ms_loaded_game *game,
 		return -1;
 	if ((ok = build_mag(&s, &mag, err, err_size)))
 	{
-		if (build_gfx(&s, &gfx))
+		if (!s.disk[0].spectrum && build_gfx(&s, &gfx))
 		{
 			game->gfx = gfx.p;
 			game->gfx_size = gfx.len;

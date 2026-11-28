@@ -28,8 +28,9 @@
  *   folder. (loader_c64.c)
  *
  *   The Amstrad CPC releases, as .dsk disk images of the two disk sides:
- *   The Pawn and The Guild of Thieves; Jinxter, Corruption and Fish! are
- *   untested. (loader_cpc.c)
+ *   The Pawn, The Guild of Thieves and Jinxter; Corruption and Fish! are
+ *   untested. The Spectrum +3 releases, one .dsk each and text only: The
+ *   Pawn, Jinxter, Corruption and Fish!. (loader_cpc.c)
  *
  *   The Atari 8-bit releases, as .atr disk images of the two disk sides:
  *   The Pawn; The Guild of Thieves and Jinxter are untested.
@@ -45,10 +46,11 @@
  *   Fish!; The Pawn, The Guild of Thieves and Jinxter are untested.
  *   (loader_archimedes.c)
  *
- *   Corruption for the Amiga (.adf), the Atari ST (.ipf) and the
+ *   Corruption for the Amiga (.adf), the Atari ST (.ipf or .stx) and the
  *   Macintosh, Fish! for the Amiga (.adf) and the Atari ST (.stx), The
  *   Guild of Thieves for the Amiga (.adf) and the Atari ST (.stx), The
- *   Pawn for the Amiga (.adf) and the Atari ST (.st), Myth for the
+ *   Pawn for the Amiga (.adf), the Atari ST (.st or .stx) and the Macintosh,
+ *   Myth for the
  *   Amiga (.adf), and
  *   Jinxter as it was before Magnetic Windows for the Amiga (.adf), the
  *   Atari ST (.st or .msa) and the Macintosh (a disk image, .dsk, .img or

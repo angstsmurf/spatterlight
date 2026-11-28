@@ -67,7 +67,10 @@
  * game in two releases, each one scrambled file in a drawer. The Pawn
  * 2.2 for the Amiga is laid out the same way, with the code that starts
  * the game in front of it in the one file. The Pawn 2.0 for the ST is
- * one plain program, THE_PAWN.TOS, with its pictures in a folder.
+ * one plain program, THE_PAWN.TOS, with its pictures in a folder; 2.1
+ * is nearly the same program, Huffman coded on a disk like Corruption's
+ * (.stx). A second release of Corruption for the ST (the game says 1.11,
+ * .stx) has the same interpreter and its own game data.
  *
  * Fish! 1.03 for the Amiga is put together like Corruption: f1 is the
  * program that is started, the game (f3) goes over it from offset 0x5BC
@@ -91,6 +94,10 @@
  * The disk is an HFS volume (mac_disk.c). A jinxter.ovr outside an image
  * is the game too, with jinxter.pic from the same folder. The archives
  * the game is passed around in (.sit) are not read.
+ *
+ * The Pawn 2.3 for the Mac is older: Pawn.Ovr is packed, not scrambled
+ * (unpack_mac), has no inverted parts, and is the Amiga's code at other
+ * addresses. pawn.pic is as Jinxter's, the Amiga's pictures.
  */
 
 #include <ctype.h>
@@ -110,7 +117,7 @@
 #define MAC_PREFIX 0x8C  /* what is before the program in the Mac's file */
 
 enum { AMIGA, ATARI_ST, MAC };
-enum { PACK_ICE = 2 };
+enum { PACK_ICE = 2, PACK_MAC };
 
 /* A place in the program that is changed: where, what must be there,
    what goes there instead. A cracked disk may have made the same change
@@ -142,7 +149,8 @@ struct amiga_game
 	const char *back;
 	type32 back_size;
 	int packed;              /* the program's file is Huffman coded (1)
-	                            or packed with Pack-Ice (PACK_ICE) */
+	                            or packed with Pack-Ice (PACK_ICE) or
+	                            as the Mac's Pawn is (PACK_MAC) */
 	type32 back_overlap;     /* bytes of the program's end that the back
 	                            file is put over */
 	int own_header;          /* the game's file has a header of its own
@@ -593,6 +601,48 @@ static const char *const pawn_st_pictures[] = {
 	PAWN_ST_DIR "BQ.DAT", PAWN_ST_DIR "CQ.DAT", PAWN_ST_DIR "DQ.DAT",
 };
 
+/* The Pawn 2.3 for the Macintosh: the Amiga's code with the Mac's
+   screen under it, and calls to the application for files and to end,
+   as in Jinxter there. The program's file is packed in a way of its
+   own, see unpack_mac(). */
+static const struct patch pawn_mac_patches[] = {
+	/* Print the character in d1 */
+	{ 0x34CA, 4, {0x60, 0x00, 0xD1, 0x38}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x34CE, 4, {0x60, 0x00, 0xDB, 0x34}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x1068, 4, {0x4D, 0xFA, 0xEF, 0xB2}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file, as Jinxter for the Mac does: the application
+	   asks for the name */
+	{ 0x753C, 2, {0x48, 0xE7}, {0x91, 0xC8} },
+	{ 0x753E, 4, {0xFE, 0xFE, 0x4D, 0xFA}, {0xA1, 0x03, 0x02, 0x3C} },
+	{ 0x7542, 4, {0x8A, 0xDA, 0x61, 0x00}, {0x00, 0xEF, 0x4E, 0x75} },
+	{ 0x74F2, 2, {0x48, 0xE7}, {0x91, 0xC8} },
+	{ 0x74F4, 4, {0xFE, 0xFE, 0x4D, 0xFA}, {0xA1, 0x04, 0x02, 0x3C} },
+	{ 0x74F8, 4, {0x8B, 0x24, 0x61, 0x00}, {0x00, 0xEF, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0x6888, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* Back to the application: the end */
+	{ 0x70E4, 4, {0x60, 0x00, 0x03, 0xDE}, {0xA1, 0x06, 0x4E, 0x75} },
+	/* The ends of the routines that switch modes */
+	{ 0x09C6, 4, {0x61, 0x00, 0x00, 0x42}, {0x4C, 0xDF, 0x7F, 0xFF} },
+	{ 0x09CA, 2, {0x30, 0x2E}, {0x4E, 0x75} },
+	/* Line breaks */
+	{ 0x7A32, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0x70C8, 4, {0x61, 0x00, 0x09, 0x84}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0x7216, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers: one below d1, and a word */
+	{ 0x680C, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xCF5A, 4, {0x61, 0x00, 0x98, 0x58}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* The word from the documentation */
+	{ 0x7BBE, 2, {0x4A, 0x2C}, {0x4E, 0x75} },
+	/* Where the game reads a command */
+	{ 0xA7FA, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const pawn_mac_pictures[] = { "pawn.pic" };
+
 /* The Guild of Thieves for the Amiga: the ST's game, in one scrambled
    file. This is the release whose disk calls itself version 1.01. */
 static const struct patch guild_patches[] = {
@@ -701,6 +751,40 @@ static const char *const guild_st_pictures[] = {
 	"27", "28", "29", "30",
 };
 
+/* The Pawn 2.1 for the Atari ST on a disk like Corruption's: a later
+   build, with four more bytes of code before the last of these. */
+static const struct patch pawn_st_disk_patches[] = {
+	/* Print the character in d1 */
+	{ 0x3F40, 4, {0x60, 0x00, 0xC2, 0x52}, {0xA1, 0x00, 0x4E, 0x75} },
+	/* Read a line */
+	{ 0x3F44, 4, {0x60, 0x00, 0xE3, 0x36}, {0xA1, 0x01, 0x4E, 0x75} },
+	/* Wait for a key */
+	{ 0x22DC, 4, {0x4D, 0xFA, 0xDD, 0x3E}, {0xA1, 0x02, 0x4E, 0x75} },
+	/* Load and save a file */
+	{ 0x718E, 4, {0x61, 0x00, 0xFF, 0x48}, {0xA1, 0x03, 0x4E, 0x75} },
+	{ 0x71A4, 4, {0x61, 0x00, 0xFF, 0x4E}, {0xA1, 0x04, 0x4E, 0x75} },
+	/* Show picture d0 */
+	{ 0xDC8, 4, {0x48, 0xE7, 0xFF, 0xFE}, {0xA1, 0x05, 0x4E, 0x75} },
+	/* What is done after a quit */
+	{ 0x827E, 2, {0x4D, 0xEC}, {0xA1, 0x06} },
+	/* Line breaks */
+	{ 0x7E4A, 2, {0x6D, 0x04}, {0x60, 0x04} },
+	/* The echo of a key */
+	{ 0x826A, 4, {0x61, 0x00, 0xFB, 0xFA}, {0x4E, 0x71, 0x4E, 0x71} },
+	{ 0x8406, 2, {0x67, 0x04}, {0x60, 0x04} },
+	/* Random numbers: one below d1, and a word */
+	{ 0x7414, 4, {0x3F, 0x00, 0x61, 0xA4}, {0xA0, 0xFF, 0x4E, 0x75} },
+	{ 0xBC22, 4, {0x61, 0x00, 0xB7, 0x98}, {0xA0, 0xFE, 0x4E, 0x71} },
+	/* Where the game reads a command */
+	{ 0xB1A2, 2, {0x61, 0x00}, {0xA1, 0x07} },
+};
+
+static const char *const pawn_st_disk_pictures[] = {
+	"2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14",
+	"15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26",
+	"27", "28", "29", "30", "31",
+};
+
 static const struct amiga_game amiga_games[] = {
 	{ "Jinxter", "MAGNETIC-3", AMIGA, "j31", 197800,
 	  0xE822, 0x701C, 0x701C + 0x32AA, 0x701C - 0x66D6, 0x701C + 0x638E, 2, 0,
@@ -728,6 +812,12 @@ static const struct amiga_game amiga_games[] = {
 	  corruption_mac_pictures, 1,
 	  0, 0, 0, 0, 0, 0, 0, 0 },
 	{ "Corruption", "MAGNETIC-4", ATARI_ST, "1", 96632,
+	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
+	  corruption_st_patches, sizeof(corruption_st_patches) / sizeof(corruption_st_patches[0]),
+	  corruption_st_pictures, sizeof(corruption_st_pictures) / sizeof(corruption_st_pictures[0]),
+	  0, 0, 0, "29", 81536, 1, 0, 0 },
+	/* The release that calls itself 1.11: the same interpreter. */
+	{ "Corruption", "MAGNETIC-4", ATARI_ST, "1", 96634,
 	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
 	  corruption_st_patches, sizeof(corruption_st_patches) / sizeof(corruption_st_patches[0]),
 	  corruption_st_pictures, sizeof(corruption_st_pictures) / sizeof(corruption_st_pictures[0]),
@@ -767,6 +857,16 @@ static const struct amiga_game amiga_games[] = {
 	  pawn_st_patches, sizeof(pawn_st_patches) / sizeof(pawn_st_patches[0]),
 	  pawn_st_pictures, sizeof(pawn_st_pictures) / sizeof(pawn_st_pictures[0]),
 	  0, 0, 0, 0, 0, PACK_ICE, 0, 0 },
+	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "1", 109738,
+	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
+	  pawn_st_disk_patches, sizeof(pawn_st_disk_patches) / sizeof(pawn_st_disk_patches[0]),
+	  pawn_st_disk_pictures, sizeof(pawn_st_disk_pictures) / sizeof(pawn_st_disk_pictures[0]),
+	  0, 0, 0, 0, 0, 1, 0, 0 },
+	{ "The Pawn", "MAGNETIC-1", MAC, "Pawn.ovr", 107392,
+	  0x681C, 0x1C, 0x1C + 0x364E, 0x1C + 0x1806, 0x1C + 0x5F5C, 2, 0,
+	  pawn_mac_patches, sizeof(pawn_mac_patches) / sizeof(pawn_mac_patches[0]),
+	  pawn_mac_pictures, 1,
+	  0, 0, 0, 0, 0, PACK_MAC, 0, 0 },
 	{ "The Guild of Thieves", "MAGNETIC-2", AMIGA, GUILD_DIR "guild3", 168064,
 	  0x8228, 0x1C, 0x1C + 0x2F00, 0x1C + 0x38E, 0x1C + 0x6446, 2, 0,
 	  guild_patches, sizeof(guild_patches) / sizeof(guild_patches[0]),
@@ -959,6 +1059,76 @@ static type8 *unpack_program(type8 *packed, type32 *length)
 			out = 0;
 		}
 		*length = out_size;
+	}
+	free(packed);
+	return out;
+}
+
+/* The Pawn's program for the Macintosh is packed by code at its start.
+   After that code: a count of bytes, the size of two tables, the tables,
+   that many bytes of bits, and the rest of the program as it is. A bit
+   picks a table, the one for a 1 first, and the table gives the next
+   place in it or, below 0x80, six bits. Four of those make three bytes,
+   the fourth holding the top two bits of each. That gives the program's
+   first 64K. Frees what it is given. */
+#define PM_START 0x118       /* where the count is, and where the program
+                                is unpacked to */
+#define PM_FIRST 0x10000     /* how much of the program is packed */
+#define PM_REST 0xF001       /* how much the code copies after that, more
+                                than the file has */
+
+static type8 *unpack_mac(type8 *packed, type32 *length)
+{
+	type32 size = *length, count, nodes, i, at = 0, node = 0;
+	const type8 *ones, *zeros, *bits;
+	type8 six[4], *out = 0;
+	int bit, k = 0;
+
+	if (size > PM_START + 6)
+	{
+		count = be32(packed + PM_START);
+		nodes = be16(packed + PM_START + 4);
+		ones = packed + PM_START + 6;
+		zeros = ones + nodes;
+		bits = zeros + nodes;
+		/* A place in a table is below 0x80, which may be past its end. */
+		if (nodes <= 0x80 && count < size &&
+			PM_START + 6 + 2 * 0x80 + count <= size &&
+			(out = calloc(1, PM_FIRST + PM_REST)))
+		{
+			for (i = 0; i < count; i++)
+				for (bit = 7; bit >= 0 && at < PM_FIRST; bit--)
+				{
+					node = (bits[i] >> bit & 1 ? ones : zeros)[node];
+					if (node < 0x80)
+					{
+						six[k++] = (type8)node;
+						node = 0;
+						if (k == 4)
+						{
+							out[at++] = six[0] | (six[3] & 0x30) << 2;
+							out[at++] = six[1] | (six[3] & 0x0C) << 4;
+							out[at++] = six[2] | (six[3] & 0x03) << 6;
+							k = 0;
+						}
+					}
+					else
+						node &= 0x7F;
+				}
+			/* The last byte comes from an unfinished four, whose
+			   missing part is whatever was in memory: taken as 0. */
+			if (k > 0 && at < PM_FIRST)
+				out[at++] = six[0];
+			size -= (type32)(bits + count - packed);
+			if (at < PM_FIRST)
+			{
+				free(out);
+				out = 0;
+			}
+			else
+				memcpy(out + PM_FIRST, bits + count, size < PM_REST ? size : PM_REST);
+			*length = PM_FIRST + PM_REST;
+		}
 	}
 	free(packed);
 	return out;
@@ -1207,13 +1377,14 @@ static type8 *read_program(const struct ldr_buf *disk, const struct amiga_game *
 		free(p);
 		return 0;
 	}
-	if (g->machine == MAC && length > MAC_PREFIX)
+	if (g->machine == MAC && g->packed != PACK_MAC && length > MAC_PREFIX)
 	{
 		/* A header and the code that unscrambles the rest. */
 		length -= MAC_PREFIX;
 		memmove(p, p + MAC_PREFIX, length);
 	}
 	if (g->packed && !(p = g->packed == PACK_ICE ? unpack_ice(p, &length)
+			: g->packed == PACK_MAC ? unpack_mac(p, &length)
 			: unpack_program(p, &length)))
 		return 0;
 	if (be16(p) != 0x601A || (g->front && !g->own_header))

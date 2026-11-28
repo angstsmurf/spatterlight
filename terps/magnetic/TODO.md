@@ -148,7 +148,7 @@ marked *(unverified)* are guesses to be checked first.
   | `loader_d64.c` | C64 `.d64` |
   | `loader_dsk.c` | Amstrad CPC and Spectrum +3 `.dsk` |
   | `loader_archimedes.c` | Archimedes `.adf` |
-  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter; Corruption, also from an ST `.ipf`; Fish!, Amiga and an ST `.stx`; Guild, Amiga and ST `.stx`; Pawn, Amiga and ST; Myth, Amiga) |
+  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter; Corruption, also from an ST `.ipf` or `.stx`; Fish!, Amiga and an ST `.stx`; Guild, Amiga and ST `.stx`; Pawn, Amiga, ST (also `.stx`) and Mac; Myth, Amiga) |
   | `loader_atarixl.c` | Atari XL `.atr` |
   | `loader_appleii.c` | Apple II |
 
@@ -536,6 +536,27 @@ marked *(unverified)* are guesses to be checked first.
       `magtest`. Manifest: `fish-st-stx`.
     - `.stx` is registered in the app as `.ipf` is; not tried in the app.
       Only this layout is read from an `.stx`, not a GEMDOS disk.
+  - **Corruption 1.11 Atari ST** (`Corruption - Rainbird (UK).stx`) and
+    **The Pawn 2.1 Atari ST** (`pawn_(the)_firebird_(usa).stx`), done
+    2026-11-28. Both are disks of the same layout that the Pasti reader
+    already handled; only the games were unknown.
+    - Corruption: the packed program is two bytes longer than the `.ipf`
+      release's (96634), the interpreter is byte for byte the same at all
+      patch sites and only the game data differs, so it is a second table
+      entry with the same patches. `Scripts/Corrupt.rec` wins with 200 of
+      200; the output differs from the `.ipf` release's only in the
+      version line ("Version 1.11" for "1.0"). 26 pictures, the same
+      hashes. Manifest: `corruption-st-stx`.
+    - The Pawn: file 1 is the Huffman-coded program, 124256 bytes
+      unpacked like `THE_PAWN.TOS` of 2.0 but a later build with four
+      more bytes of code after 0x7E8C, so the five patches behind that
+      sit four bytes on (`pawn_st_disk_patches`); files 2-31 are the 30
+      pictures (the same hashes as 2.0's `MOUSI` folder), 32 looks like
+      the title picture and 33 is text, both unused.
+      `Scripts/PawnAmiga.rec` reaches 350 of 350, output as 2.0's but for
+      "Version 2.1". Manifest: `pawn-st-stx`.
+    - Status line, save, restore, undo, restart and quit checked in
+      `magtest` for both. Not tried in the app.
   - **The Guild of Thieves 1.0 Atari ST**
     (`Guild of Thieves, The (1987)(Magnetic Scrolls)[!].stx`), done
     2026-11-28. The same disk layout again: file 1 the program (Huffman
@@ -633,9 +654,34 @@ marked *(unverified)* are guesses to be checked first.
     - `[a2]` and `[cr Defjam][t +4 DC]` are not AmigaDOS disks (their
       own loader in the boot block, nothing readable on them): not
       identified.
-  - Open: the other Amiga/ST/Mac originals (Pawn for the Mac, Myth for
-    the ST, Guild and Fish! for the Mac) each need their own table of
-    addresses.
+  - **The Pawn 2.3 Macintosh** (`The-Pawn_Mac_EN.sit`, unpacked by
+    hand to `Pawn.dsk`, an HFS volume), done 2026-11-28. `Pawn.Ovr` is
+    not scrambled like Jinxter's and Corruption's but packed by code at
+    its start (`unpack_mac`: two tables walked bit by bit give six bits
+    at a time, four of them make three bytes; that is the first 64K, the
+    rest is plain). Unpacked it is the Amiga's code at other addresses,
+    with the application's calls for files and quitting as in Jinxter
+    Mac. No inverted parts. The last packed byte (0xFFFF) comes from an
+    unfinished group and is taken as its low six bits.
+    - `pawn.pic` holds the Amiga's pictures, hash for hash, and one
+      more as number 0.
+    - `Scripts/PawnAmiga.rec` and `Scripts/Pawn.rec` both win 350/350,
+      from the image and from the two files loose. Status line, save,
+      restore, restart and quit checked in `magtest` (this version has
+      no undo). Manifest: `pawn-mac-disk`, `pawn-mac-files`. Not tried
+      in the app.
+  - Open: the other Amiga/ST/Mac originals (Myth for the ST, Guild and
+    Fish! for the Mac) each need their own table of addresses.
+  - Myth for the ST: the one image at hand ("Myth & Zork I", a cracked
+    compilation, tried 2026-11-28) is a damaged dump and cannot be used.
+    It is 333 bytes short of its 1640 sectors, with bytes missing here
+    and there: two inside `M4`, four inside `MYTH.TOS` (so the program
+    no longer starts on its cluster), most in the Zork half. No pattern
+    to what is missing was found. `MYTH.TOS` is packed (ByteKiller
+    style, read from the end, behind an "M.C.A." loader); its top
+    quarter unpacks, below the first gap it is garbage, and the packed
+    stream gives too little to say where the gaps are or what was in
+    them. Needs another dump, the original disk for preference.
 - [x] **C64 `.d64`** (`loader_c64.c`, from dMagnetic `loader_d64.c` and gfx5,
       with its own sector code). Done 2026-11-28.
   - The Pawn, Guild, Jinxter, Corruption and Fish! load from their two disk
@@ -649,9 +695,9 @@ marked *(unverified)* are guesses to be checked first.
     one of the games falls through to the other importers.
 - [x] **Amstrad CPC `.dsk`** (`loader_cpc.c`, from dMagnetic `loader_dsk.c`
       and gfx6). Done 2026-11-28.
-  - The Pawn and Guild are tested (walkthroughs, manifest). Standard and
-    extended images, data-format disks.
-  - Not tested: Jinxter, Corruption, Fish! (no disk images). Their undo and
+  - The Pawn, Guild and Jinxter are tested (walkthroughs, manifest).
+    Standard and extended images, data-format disks.
+  - Not tested: Corruption, Fish! (no disk images). Their undo and
     protection points are looked up by patterns taken from the C64 code and
     may not match; then the game plays, but without undo and with the
     question about the documentation.
@@ -716,8 +762,27 @@ marked *(unverified)* are guesses to be checked first.
     of the string file read as zeros.
   - The Corruption undo pattern of the CPC, Apple II and Archimedes tables
     found an address 4 bytes early; corrected.
-- [ ] **Spectrum +3 `.dsk`**: port the matching dMagnetic loader once
-      there are disk images to test with.
+- [x] **Spectrum +3 `.dsk`** (in `loader_cpc.c`, from dMagnetic
+      `loader_dsk.c`). Done 2026-11-28.
+  - The Pawn 2.4, Jinxter, Corruption and Fish! are tested: all four
+    walkthroughs play to the end, undo, save, restore, restart and quit
+    work, and each is in the manifest. Text only: the +3 releases have no
+    pictures.
+  - One disk per game, +3DOS format (sector IDs 1 to 9, one reserved
+    track; the layout is checked against the disk's first sector).
+    Extended images with sectors of odd stored sizes are read.
+  - Files: 1 code, 2 second strings, 4 dictionary (all packed), 3 first
+    strings. The Pawn's file 4 and file 5 of the others unpack to a block
+    of the interpreter's own data (not a picture, not the dictionary: The
+    Pawn stops after one command if it is used as one, as dMagnetic's
+    loader would have it). File 0 is the interpreter.
+  - Not tested: Guild and Myth (no disk images). A Myth disk would be
+    taken for Fish!, since both name their files FILE0 and up.
+  - Found on the way: the C64-derived undo patterns for Jinxter and Fish!
+    were wrong (no match in Jinxter, the wrong address in Fish!), so undo
+    did nothing in CPC Jinxter. Both now have
+    patterns of their own (`undo_at`); CPC Jinxter is in the manifest
+    with its walkthrough.
 - [x] **Copy protection.** `xtractmw.c` patches the password check
       (`Protection` offset). `emu.c` A0DE also "removes the manual check". Make
       sure every loader path ends with the same patched code as the `.mag` path
@@ -1103,8 +1168,8 @@ tracing build of `emu.c`:
    with animation without a converter).
 2. DOSBox check of the original item/map/compass windows.
 3. ~~Clickable pictures, compass, item windows~~ (done 2026-11-28).
-4. Remaining platform loaders (Spectrum +3; original DOS done
-   2026-11-27, C64, CPC, Atari 8-bit, Apple II and Archimedes 2026-11-28).
+4. ~~Remaining platform loaders~~ (original DOS done 2026-11-27, C64,
+   CPC, Spectrum +3, Atari 8-bit, Apple II and Archimedes 2026-11-28).
 5. ~~Map~~ (done 2026-11-28). Amiga/ST story extraction; music (needs more
    than the Glk spec).
 
