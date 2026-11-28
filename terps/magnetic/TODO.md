@@ -15,7 +15,106 @@ marked *(unverified)* are guesses to be checked first.
 
 ## Part 1 — Running games from original media
 
-### Where we are
+### Done (2026-11-27)
+
+- `emu.c` `ms_init_mem()` beside `ms_init()`; both share `ms_init_streams()`.
+  The `.gfx`/`.snd` readers go through `struct ms_stream` (file or memory).
+  Old and new `emu.c` give identical transcripts and picture checks for
+  Wonderland, Pawn and a MaPi game, with and without `SAVEMEM`.
+- `Generic/loader_mw.c` + `loaders.h`: MW DOS loader for Wonderland 1.21 and
+  the Collection (Corruption, Fish!, Guild). It takes any `.RSC` member or a
+  folder with one set, and builds `.mag`, MaP2 `.gfx` (VGA pictures and
+  animations) and `.hnt`. The Collection hints come from the shell set `S`.
+  - `.mag` byte-identical to `xtractmw` output for all four games.
+  - Every picture/animation identical to `mw2gfx.py`'s.
+- `glk.c` runs a game from an `.RSC` path via `ms_load_original()`.
+- App: `rsc` is in `gGameFileTypes`; `GameImporter` identifies a set
+  in-process with `ms_identify_original()` (no babel) and stores it as its
+  `TWO` file. `loader_mw.c` is linked into the app target.
+- `test/magtest.c`: headless harness. `--orig PATH`, `--dump DIR`,
+  `--identify PATH`, `--gfxcheck`, `--hints`, `--mem`; plays `.rec`
+  walkthroughs. Build: `cc -O2 -I../Generic -o mt magtest.c ../Generic/emu.c
+  ../Generic/loaders.c ../Generic/loader_mw.c ../Generic/loader_msdos.c`.
+  - The `.rec` walkthroughs play to the end from the original files; see
+    the transcript tests under Tests.
+
+- Loader layout: `loaders.c` holds the `loaders.h` entry points and tries
+  each loader in turn (`struct ms_loader` in `loader_internal.h`: name
+  match, load, identify; a loader returns -1 for "not mine"). The shared
+  buffer and path helpers are there too. A new loader is one more file and
+  one line in the table.
+- `Generic/loader_msdos.c`: the original MS-DOS releases (Pawn 2.3, Guild
+  1.1, Jinxter 1.05/1.10, Corruption 1.11, Fish! 1.02, Myth 1.0). It takes
+  any file of the game (`PAWN1` ..., `DISK1.PIX`) or its folder.
+  - Story as `xtractpc.c` builds it, password patches and Jinxter fix
+    applied. `.mag` byte-identical to `xtractpc` output for Corruption and
+    Fish!.
+  - The Pawn, Guild and Jinxter fixtures have **unpacked** code files
+    (they start `49 FA`, a LEA), which `xtractpc` can't read; the loader
+    takes both. The patch offsets land on the same instructions, so they
+    are the same versions.
+  - `xtractpc`'s eight header bytes are only the start of the unpacking
+    table and several games share them (Corruption's code file starts like
+    The Pawn's, Fish!'s dictionary like Jinxter's), so the loader matches
+    the file prefix as well. A cracked Fish! with repacked code is known by
+    its dictionary file.
+  - Pictures: the EGA "stipple" format of `DISK1.PIX`/`DISK2.PIX`, decoded
+    after dMagnetic's `gfxloader_gfx3` (BSD-2 notice kept) and packed again
+    as MaPi, so `emu.c` needs no new picture path. Only `MAX_PICTURE_SIZE`
+    grew (0xC800 → 0x40000): the DOS pictures are twice the Amiga size
+    each way, up to 640x350 (Fish! title). Picture numbers without a
+    picture get a 1x1 black one.
+  - Every picture compared, pixels and palette, with an independent Python
+    decoder; all five games play from the original files in `magtest`;
+    clean under ASan/UBSan.
+  - **Myth is untested**: no fixture. dMagnetic notes it has no
+    `DISK2.PIX`, which the loader allows for.
+  - The pictures are shown with square pixels. EGA 640x350 pixels were
+    taller than wide (about 1.37:1), so they look a little squat. Decide
+    whether the Glk port should stretch them.
+- App: `pix` is in `gGameFileTypes`; a DOS release is stored as its
+  `DISK1.PIX`. The numbered game files have no extension, so they can't be
+  added themselves; adding the folder or a `.PIX` file works. `loaders.c`
+  and `loader_msdos.c` are in both targets.
+- `test/run_tests.sh` + `test/manifest.tsv`: finds releases by the sha256 of
+  one pinned file (under `$MAGNETIC_FIXTURES` or `~/Downloads`), loads each
+  and compares the sha256 of the `.mag` and of the `--gfxcheck` report.
+  `--update` re-pins. 10 releases pinned, all pass.
+
+- [x] Import and launch in the app, both kinds, checked 2026-11-27 in a copy
+  of the Debug build signed ad hoc with the sandbox entitlements (own bundle
+  id, test library): The Pawn from `DISK1.PIX`, Wonderland from `TWO.RSC`
+  and Corruption from the Collection's `CTWO.RSC` were added through File >
+  Add to Library, got the right IFID, and played with their pictures.
+  - The sibling files are reached through the folder bookmark the app
+    already asks for ("Spatterlight would like to access files in this
+    folder"), at the add and at a launch without a stored bookmark. It also
+    came up after a quit and relaunch, but only because the test copy has no
+    app group and so cannot save `Bookmarks.dict`; the real app stores it.
+  - Magnetic windows are not restorable (`GameLauncher.m`), so there is no
+    autorestore to check.
+  - The library title used to fall back to the file name, `DISK1.PIX` or
+    `TWO.RSC` for every game. `ms_identify_original()` now also returns the
+    game's name, and the importer uses it as the title until metadata
+    arrives.
+  - [x] Wonderland started with its picture hidden until `graphics` was
+    typed. Not a loader fault: a converted `wonder.mag` does the same, and so
+    do the three Collection games. The Magnetic Windows games keep a
+    "graphics on" byte in game memory that is clear in the story file and
+    that nothing in the game code sets at start (startup sends two unknown
+    A0DF messages, types 2 and 3, each followed by the stubbed A0E0; the
+    original interpreter presumably set the flag in reply). `emu.c`
+    `ms_graphics_on_at_start()` now sets the byte at load when a graphics
+    file is present, from a table keyed on undo size and undo pc: Corruption
+    0x876, Fish 0x92c, Guild 0x9e6, Wonderland 0xb86. The addresses were
+    found by diffing game memory around `graphics`. `GRAPHICS` still
+    toggles, and a restart keeps the flag. `run_tests.sh` now also fails a
+    release that opens without a picture. The global `ms_graphics_at_start`
+    (default 1) turns this off.
+    - Wonderland v1.27 (Archimedes, undo pc 0x75f8) is not in the table: no
+      fixture to find its address with.
+
+### Where we were
 
 - Spatterlight only accepts `.mag` (`application/Constants.m` `gGameFileTypes`).
   `babel/magscrolls.c` claims a file only if it starts with `MaSc`, and maps it
@@ -56,14 +155,15 @@ marked *(unverified)* are guesses to be checked first.
 
 ### Design
 
-- [ ] **In-memory init.** Add `ms_init_mem(mag, mag_len, gfx, gfx_len, hnt,
+- [x] **In-memory init.** Add `ms_init_mem(mag, mag_len, gfx, gfx_len, hnt,
       hnt_len, snd, snd_len)` next to `ms_init()`. Factor the parsing out of
       `ms_init()` so the two share it.
   - `ms_init(0,…)` (restart) must still work.
   - `init_gfx1/2` and `init_snd` currently read from `FILE *`. Give them
     buffer readers.
   - Keep `ms_init()` for the existing `.mag` path.
-- [ ] **Loader layer** `Generic/loaders/` (new). Each loader takes a path and
+- [x] **Loader layer**: `Generic/loader_*.c` behind `loaders.h` (MW DOS
+      done; further loaders join it). Each loader takes a path and
       returns `{mag, gfx, hnt, snd}` buffers in the formats `emu.c` already
       understands: `MaSc` story, MaP1/MaP2 graphics.
   - Emitting MaP2 means the emulator, animation code and Glk port stay as they
@@ -71,7 +171,9 @@ marked *(unverified)* are guesses to be checked first.
   - Port dMagnetic's loaders but convert their output to MaP2 rather than
     importing MaP3/MaP4. `emu.c` would otherwise need a second picture path.
   - Keep dMagnetic's copyright notice (BSD-2).
-- [ ] **Game identification** in `babel/magscrolls.c`.
+- [ ] **Game identification** in `babel/magscrolls.c`. MW DOS is identified
+      in-process instead (`ms_identify_original()`), as AGT is. Disk images
+      may need the same.
   - Today it is header-only. It needs to claim:
     - disk images by content: `.d64`, `.dsk`, `.adf`, `.st`, `.msa`, `.atr`;
     - a DOS folder by its `.RSC`/`.RDF` files.
@@ -82,19 +184,20 @@ marked *(unverified)* are guesses to be checked first.
     `GameImporter.m` (~364). Claim only on a positive content match, never on
     the extension alone.
 - [ ] **Which file is "the game"** for a multi-file release.
-  - MW DOS: import `TWO.RSC`, as dMagnetic does (`loader_mw_substituteTwoRsc`
+  - [x] MW DOS: import `TWO.RSC`, as dMagnetic does (`loader_mw_substituteTwoRsc`
     finds the siblings).
   - Multi-disk images: import disk 1 and find the others by name pattern. See
     `terps/plus/companionfile.c` for how Plus finds companion files.
   - Sandbox: siblings must be readable. `FolderAccess` already grants the
     folder on import. Check that autorestore re-opens the siblings.
-- [ ] **Cache, don't re-extract on every launch?** Extraction is fast
-      (milliseconds), so probably not needed. Decide after measuring the MW
-      Huffman decode of ~120 pictures.
+- [x] **Cache, don't re-extract on every launch?** No cache. Measured
+      2026-11-27 with `mt` (process start to first prompt, -O2): Wonderland
+      45 ms, Collection Corruption 21 ms, The Pawn 63 ms (the EGA pictures
+      are converted at load). Identifying a release takes 3 to 4 ms.
 
 ### Per platform
 
-- [ ] **MW DOS** (Wonderland 1.21; Collection: Corruption 1.12, Fish 1.10,
+- [x] **MW DOS** (Wonderland 1.21; Collection: Corruption 1.12, Fish 1.10,
       Guild 1.3).
   - Story: port `xtractmw.c`'s section table. Resolve `.RDF` entries by
     basename, case-insensitively, next to the `.RDF`, and ignore the
@@ -116,8 +219,9 @@ marked *(unverified)* are guesses to be checked first.
       "animation position array too short".
     - So the type-11 pixel layout is not MaP2 planar. Either work it out or
       ignore `USER.RSC` and use types 6/7, which is simpler.
-  - Hints: the `helpee`/`helpxt` type-4 resources *(unverified: these are the
-    hint text)*. Compare with dMagnetic's handling.
+  - Done without `USER.RSC`: types 6/7, lowercase names (uppercase =
+    full-screen stills, capitalised = EGA, skipped).
+  - Hints: `helpee`/`helpxt` are the hint tree (verified 2026-11-27).
 - [ ] **MW Amiga / Atari ST** (Wonderland 1.27f; Collection Amiga). Verified
       2026-10-20:
   - Pictures: resources concatenated in disk order (`all.1` … `all.5`; the
@@ -133,42 +237,200 @@ marked *(unverified)* are guesses to be checked first.
       1.27f.
     - Until then, an Amiga/ST import needs the DOS story. Not acceptable for
       users who own only the Amiga version.
+    - **Probe of the Atari ST Collection v1.02, 2026-11-27** (four `.st`
+      disks, FAT12, read with a scratch Python lister):
+      - The layout is the DOS one: `CORR.1/.2/.3`, `FISH.*`, `GUILD.*`,
+        `MORE1.*` and `.RDF` files naming the disks (`One:\fish.1`), plus
+        `ALL.RSC`, `BOOT.RSC`, `WIN` and `GAME.PRG`. `.3` is the directory
+        (`fcode`, `findex`, `ftext`, …), `.2` the data, on disks Two (Fish),
+        Three (Guild) and Four (Corruption).
+      - Fish and Guild: `ftext`/`gtext` and the dictionary are byte-identical
+        to the DOS Collection's. Corruption's text matches in 89 of 93
+        sampled blocks; its dictionary was not found (`CORR.2` has another
+        resource order and does not start with the code).
+      - The code is a different program, not a different packing. `fcode`
+        is a GEMDOS executable (`60 1A`, text 0x186A4 against 0x124C4 on
+        DOS). It begins like the DOS code (`bra.b $12`, a table of longs)
+        but then saves a parameter block from the stack and calls the host
+        through a table of function pointers in it
+        (`move.l (a0,d0.l),-(a7)` / `rts` at 0x77D0), with `a4` at
+        code + 0x7000. It does not use the A0xx line-A calls `emu.c`
+        implements, nor the DOS code's compact A4xx/A6xx opcodes; `emu.c`
+        stops with "Outside memory experience" within a few instructions.
+      - So running the ST or Amiga story means implementing that host call
+        table (and the parameter block) in `emu.c`, a second interpreter
+        interface, not an extraction. Needs the `GAME.PRG`/`WIN` side
+        disassembled to name the table entries. Large; not started.
+      - What would work today: an ST/Amiga set supplies pictures, text,
+        index and dictionary, and the DOS release supplies `code`. Only
+        useful to someone who has both.
   - Containers:
-    - `.adf` needs an OFS/FFS reader (the scratch `adf.py` works; port it to
-      C).
+    - `.adf`: `Generic/amiga_disk.c` reads OFS and FFS images (2026-11-28).
+      Checked against every file of the Guild, Pawn, Fish!, Jinxter,
+      Collection and Wonderland disks, all OFS; the FFS path has had no
+      disk to test on. Not in the Xcode project yet: nothing uses it.
     - `.st` needs FAT12; `.msa` needs unpacking first. `terps/plus/stdetect.c`
       already has `DecodeMsaImageToRawImage()` and a FAT boot-sector parser;
       share them rather than copy.
-- [ ] **Original DOS releases** (Pawn 2.x, Guild 1.1, Jinxter, Corruption 1.11,
-      Fish 1.02, Myth): `xtractpc.c` covers the story. Port dMagnetic's
-      `loader_msdos.c` for the pictures, including its copy-protection
-      patches. `games.txt` lists the patch offsets.
-- [ ] **C64 `.d64`**: port `xtract64.c`.
-  - Use `terps/c64diskimage` for directory and file access instead of its own
-    sector code.
-  - Apply `myth.c`'s ungarbling for Myth.
-  - Pictures come from dMagnetic `loader_d64.c` (gfx5).
-- [ ] **Amstrad CPC / Spectrum +3 `.dsk`, Archimedes `.adf`, Atari XL `.atr`,
-      Apple II**: port the matching dMagnetic loaders.
-  - Apple II: check how dMagnetic's input relates to `terps/readwoz` before
-    adding a second WOZ/NIB reader.
-- [ ] **Copy protection.** `xtractmw.c` patches the password check
+- [x] **Original DOS releases** (Pawn 2.3, Guild 1.1, Jinxter, Corruption 1.11,
+      Fish 1.02, Myth): `loader_msdos.c`, see Done. Myth needs a fixture.
+- [ ] **Original Amiga releases** (Pawn 2.2, Guild 1.0, Jinxter 1.0, Fish!
+      1.03, Myth). Looked at 2026-11-28: **there is no story to extract.**
+  - Guild's disk has `guild1` (boot program, an Atari-style `601a` image),
+    `guild2` (title picture), `guild3` (the game) and `guild4`..`guild32`
+    (the pictures, in the format `.gfx` wraps), next to the player's saved
+    games. Fish! (`f1`..) and Jinxter (`j31`) are built the same way.
+  - `guild3` is encrypted: five passes of `b[i] ^= b[i+1]` over the first
+    0x29040 bytes (the loop at 0xbc of `guild1`, entered five times through
+    four `pea`). The result is another `601a` program, text 0x28d2c, bss
+    0x1ef6c, no relocations, entry 0x6c74.
+  - That program is the game **as native 68000 code**, linked with its own
+    screen, keyboard, disk and menu code. It has no line-A or line-F traps:
+    where the DOS story has `A2xx`/`A4xx`, it has `bsr $f772` followed by
+    the message number (478 calls). Its data tables match the DOS story's
+    in long runs; its code does not. The strings are in it too; no run of
+    the DOS string sections turns up in it.
+  - So `.mag` conversion is out. Playing it means running the program
+    itself: a complete 68000 core (emu.c is neither complete nor exact: it
+    copies quirks of the 8-bit interpreters by version), with the routines
+    that touch AmigaDOS, Intuition and the custom chips (calls at
+    0x6c9a-0x8018, 0xad22-0xaef6 and 0x15b92-0x15cc2, plus the text
+    renderer below 0x6c74) found and replaced by host calls, per game and
+    per release. A project of its own; not started.
+  - The Atari ST and Mac originals, 68000 machines too, are presumably the
+    same (not checked). The 8-bit, Archimedes and DOS releases are the ones
+    known to carry an interpreted story.
+- [x] **C64 `.d64`** (`loader_c64.c`, from dMagnetic `loader_d64.c` and gfx5,
+      with its own sector code). Done 2026-11-28.
+  - The Pawn, Guild, Jinxter, Corruption and Fish! load from their two disk
+    sides, play their walkthroughs to the end and are pinned in the manifest.
+  - Not tested: Myth (no disk image at hand).
+  - The protection patch is always applied.
+  - Pictures: MaPi palettes are 3 bits a channel, so the C64 colours are
+    rounded to that.
+  - The library stores a game as the image whose name comes first; the other
+    side must be in the same folder. A `.d64`, `.dsk` or `.atr` that isn't
+    one of the games falls through to the other importers.
+- [x] **Amstrad CPC `.dsk`** (`loader_cpc.c`, from dMagnetic `loader_dsk.c`
+      and gfx6). Done 2026-11-28.
+  - The Pawn and Guild are tested (walkthroughs, manifest). Standard and
+    extended images, data-format disks.
+  - Not tested: Jinxter, Corruption, Fish! (no disk images). Their undo and
+    protection points are looked up by patterns taken from the C64 code and
+    may not match; then the game plays, but without undo and with the
+    question about the documentation.
+  - A file's length comes from the record counts of its directory entries;
+    dMagnetic reads whole blocks, which picks up stale ones on the Pawn disk.
+- [x] **Atari 8-bit `.atr`** (`loader_atari8.c`, from dMagnetic
+      `loader_atarixl.c` and gfx7). Done 2026-11-28.
+  - The Pawn is tested (walkthrough, manifest; the fixture is only found if
+    the zipped images in `~/Downloads/The-Pawn_Atari-8-bit_EN` are unpacked).
+  - Not tested: Guild and Jinxter (no disk images). Their packed first code
+    part is ported from dMagnetic by reading; undo and protection points are
+    pattern guesses as for the CPC.
+  - dMagnetic's offset of Pawn picture 26 (0x18600) is a typo for 0x18690.
+  - Everything is found by fixed offsets, so only 133136 byte images of
+    these exact releases load.
+- [x] **Apple II `.woz` / `.nib`** (`loader_apple2.c`, done 2026-11-28, from
+      dMagnetic's `loader_appleii.c`). The Pawn 2.3 and The Guild of Thieves
+      load from their first disk side and play to the end (`Pawn.rec`,
+      `Guild.rec`; in `test/manifest.tsv`). Corruption 1.11 loads from two
+      sides and plays to the end (`Corrupt.rec`, 200/200; `corruption-apple2`).
+      Jinxter 1.0 loads from two sides and plays through `Jinxter.rec`
+      with the same text as the C64 release (`jinxter-apple2`); no pictures.
+  - Apple II Jinxter has no pictures to decode (checked 2026-11-28): the
+    release is one disk of two sides for a 64K machine. Side A holds only
+    the program, dictionary and first code part (tracks 0-3 and 6-10, the
+    rest formatted and empty); side B is filled by the rest of the code
+    and the strings. The program has no picture loader and only ever asks
+    for disk 1.
+  - Jinxter's text was garbled at first: the header's first string size
+    must be the length of the first string section (0xE000), since the
+    table counts the later strings from there, not 64K. Corruption has
+    the same layout and now gets the same split. Jinxter's undo pattern
+    had a byte that differs in this build; made a wildcard.
+  - Pictures: Corruption only (2026-11-28, from dMagnetic's
+    `loader_appleii_mkgfx` and `gfxloader_gfx8`). 26 double high resolution
+    pictures, 140 x 160 shown twice as wide, some on the third disk side:
+    without that side those slots are blank. The bits of a picture start
+    right after its tree, which has (size byte / 2) + 1 nodes; every
+    picture then unpacks to exactly 16384 bytes, so dMagnetic's per-picture
+    "hotfix" offsets are not needed. The Pawn and Guild are text-only
+    like Jinxter: 64K releases whose single side is filled by the story
+    (their woz-a-day sets hold one image each, going by the archive sizes).
+  - The game and disk side are told by the volume number in the sector
+    headers (0x68 Pawn, 0x69 Guild, 0x70/71 Jinxter, 0x72-74 Corruption),
+    so only nibble images work, not `.dsk`/`.do`/`.2mg` sector images.
+  - Has its own small WOZ 1/2 and 6-and-2 decoder rather than linking
+    `terps/readwoz`: `woz2nib()` drops nothing we need, but `ciderpress.c`
+    does not give out the volume number, and the magnetic target and the
+    importer would both have to link the library for some 150 lines.
+- [x] **Archimedes `.adf`** (`loader_archimedes.c`, done 2026-11-28, from
+      dMagnetic's `loader_archimedes.c`). Corruption and Fish! 1.10 load with
+      all their pictures and play to the end (`Corrupt.rec`, `FishArc.rec`;
+      in `test/manifest.tsv`). The Pawn, Guild and Jinxter are ported but
+      untested. `.adf` is a file type of the app.
+  - Old map (Hugo) and new map (Nick, single zone) ADFS images.
+  - The picture file is file 10 or 11, whichever starts with a picture; a
+    picture runs from its header to the next one.
+  - Fish! 1.10 differs from the other releases (book and wheel instead of
+    a page number, another password, other Shutdown values, random maze
+    and trains), hence its own script with `#seed` lines.
+  - The Corruption image here, marked [b], is cut short: the last 195 bytes
+    of the string file read as zeros.
+  - The Corruption undo pattern of the CPC, Apple II and Archimedes tables
+    found an address 4 bytes early; corrected.
+- [ ] **Spectrum +3 `.dsk`**: port the matching dMagnetic loader once
+      there are disk images to test with.
+- [x] **Copy protection.** `xtractmw.c` patches the password check
       (`Protection` offset). `emu.c` A0DE also "removes the manual check". Make
       sure every loader path ends with the same patched code as the `.mag` path
       the game list already expects (`games.txt`).
+  - Checked 2026-11-27 for both loaders, all ten fixtures: the header's undo
+    size and undo pc name the right `games.txt` row, and every patch listed
+    there (protection, and Jinxter's crash fix) is in the `.mag` the loader
+    builds. Corruption 1.11 and the three Collection games have none listed.
+    The manifest pins those `.mag` hashes, so a regression shows up there.
+  - Each new loader has to repeat this for its rows (C64 Guild, Jinxter,
+    Myth and Pawn have extra ones).
 
 ### Tests
 
-- [ ] A headless test in the style of the scratch `gfxcheck.c`.
+- [x] A headless test in the style of the scratch `gfxcheck.c`
+      (`test/magtest.c --gfxcheck`, run by `test/run_tests.sh`).
   - Link `emu.c` with stub callbacks.
   - For every loader and fixture: init, extract every picture, run every
     animation to the end.
   - Expect 0 failures. For Wonderland expect 121 pictures, 32 animated
     (`rablan` has 0 frames in the original data).
-- [ ] Byte-compare each loader's `.mag` with the converter-produced `.mag` for
-      the same release. Compare decoded pictures as PPM.
-- [ ] Fixtures can't be committed (commercial). Use a manifest with sha256
-      pins and a fetch/locate script, as `terps/scarier` does.
+- [x] Byte-compare each loader's `.mag` with the converter-produced `.mag` for
+      the same release (done by hand where the converter can read the
+      release; the manifest pins the result).
+- [x] Fixtures can't be committed (commercial). `test/manifest.tsv` pins
+      them by sha256 and `run_tests.sh` locates them.
+- [x] Transcript tests: play the `.rec` walkthroughs from each release and
+      pin a hash of the transcript (2026-11-27). `manifest.tsv` has two more
+      columns, the script and the transcript's sha256; `run_tests.sh` plays
+      the script with `mt --gfx-off` and compares.
+  - The RNG drift was one step. The interpreter that recorded the scripts
+    seeded before the input call stirred the generator; `emu.c` calls
+    `rand_emu()` and then asks for input, so a `#seed` line read inside
+    `ms_getchar()` lands one step late. `magtest.c` now steps once after
+    seeding. Proof: Fish's cabinet combination comes out as the 361 that
+    `Fish.rec` types and the 921 of `FishColl.rec`.
+  - `Fish.rec` and `Guild.rec` have a second `#seed` after `restart`.
+  - Results from the original files: Pawn 350/350, Guild 1.1 won,
+    Corruption 1.11 and 1.12 200/200, Fish 1.02 (both dumps) and 1.10
+    501/501, Collection Guild won, Wonderland completed with 480/501.
+  - Jinxter 1.05 DOS does not complete with any of the three Jinxter
+    scripts: `Unlock Box With Plastic Key` picks the match box rather than
+    the mailbox, so the scripts were written for another release. The
+    transcript is pinned all the same.
+  - `--gfx-off` clears `ms_graphics_at_start` (see the graphics flag item
+    above): `Wonder.rec` and `GuildColl.rec` type `graphics` to switch
+    pictures on, which would switch them off otherwise.
+  - Not covered: `Myth.rec` (no DOS Myth fixture), `Fish103.rec`,
+    `Jinxter13.rec` (no matching releases).
 
 ---
 
@@ -182,12 +444,59 @@ Today:
 | Type | Sub | Meaning | Status |
 |---|---|---|---|
 | 7 | — | show picture | works (`ms_showpic`) |
-| 10 | 0 | open **carried items** window | prints "[This function is not supported.]" |
-| 10 | 1 | open **room items** window | same |
-| 10 | 2 | open **map** window | same |
-| 10 | 3 | open **compass** window | same |
+| 1 | — | exits of the room being left, d1 = direction moved (same record as type 3; for the automap) | ignored |
+| 2 | — | sent once at startup *(unknown)* | ignored |
+| 3 | — | **exits of the current room**, sent on entering a room and when exits change | `ms_exits()` (2026-11-28) |
+| 10 | 0 | open **carried items** window (game command `CARRIED`) | `ms_openwindow()` toggles the Glk items window (2026-11-28) |
+| 10 | 1 | open **room items** window (`ROOM_ITEMS`) | same |
+| 10 | 2 | open **map** window (`MAP`) | `ms_openwindow()` toggles the Glk map window (2026-11-28; Wonderland only, else "[This function is not supported.]") |
+| 10 | 3 | open **compass** window | `ms_openwindow()` toggles the Glk compass (2026-11-28) |
 | 10 | 4 | help/hints | works (`ms_showhints`) |
 | 13 | 0 / name | stop / play music | `ms_playmusic()` is an empty stub in `glk.c` (~4022) |
+
+The record is at a1: u16 length, type byte, data. Verified 2026-11-28 with a
+tracing build of `emu.c`:
+
+- **Type 3 / type 1 data**: `room, count, (direction, destination room) ×
+  count`. Directions: 0 N, 1 NE, 2 E, 3 SE, 4 S, 5 SW, 6 W, 7 NW, 8 up,
+  9 down, 10 in, 11 out (`MS_DIR_*` in `defs.h`; in and out confirmed by
+  typing them at the River Bank).
+  - A destination equal to the room itself is a direction the game answers
+    with a message, not an exit: all ten while falling down the well, and
+    the Fish goldfish bowl. The Glk compass leaves those out.
+  - The Collection games send the same records, so the compass works in all
+    four Magnetic Windows games.
+- **A0E0** is only a notice: d1 = 2 says the carried items window is out of
+  date, d1 = 3 the room items window (d0 = the object that moved, a0 = its
+  record). It carries no list; the front end reads the object table.
+  `emu.c` passes it on as `ms_itemschanged()`.
+- **Object table**, decoded 2026-11-28. Records are 14 bytes at
+  `properties + 14 × object`, objects 1 to `fp_size` (484 in Wonderland).
+  Byte 6 is how the object is placed, bytes 8–9 where:
+
+  | Byte 6 | Meaning |
+  |---|---|
+  | 0x00 | simply there: in room N, or carried when N is 0 |
+  | 0x01 | related to (on, a fixture of) object N. Rooms are the first objects, so for them object N is room N: Emily "on" the bank |
+  | 0x02 | hidden |
+  | 0x04 | worn by the player (N = 0) |
+  | 0x08, 0x10 | part of the player (0x18: hands, head) or of object N (0x11: a label) |
+  | 0x20 | inside object N |
+  | 0x40 | is a room (N = itself) |
+  | 0x80 | not in the game (yet) |
+
+  Checked against the INVENTORY text at four points of the Wonderland
+  walkthrough and at the start of the three Collection games.
+- **Object names**: the dictionary is a run of sections ending in 0x82;
+  words end with a bit-7 character; 0x81 is a missing word. Section 6 holds
+  the nouns in object order (623 in Wonderland, the ones past `fp_size` are
+  words only), section 5 the adjectives, 7 the directions, 8 the system
+  commands (`MAP`, `COMPASS`, `CARRIED`, `ROOM_ITEMS`, `TIDY`, `REFRESH`,
+  `EXPLODE`, `SOUND`...). Sections 29–30 look like per-noun adjective lists
+  *(not decoded)*.
+- **Icon numbers are object numbers**: `ic164` is the pear (object 0xa4),
+  `ic120` Emily, `ic114` the rabbit. Only 207 of the 484 objects have one
+  (the apron, cup and wedge do not).
 
 ### What the data contains (DOS Wonderland, verified 2026-10-20)
 
@@ -239,57 +548,207 @@ Today:
 
 ### Tasks
 
-- [ ] **Item windows (carried / room items).**
-  - Decide where the list comes from:
-    - (a) The game code builds it and the A0DF request only opens the window.
-      Find where the item list is written: trace the A-line calls made right
-      after a type-10 request.
-    - (b) The original front end walks the object table itself. `emu.c`
-      already has `do_findprop()` and the A0F2 object-property walk; work out
-      the "carried by player" and "in room" tests from them.
-  - Map object → `icNNN`: confirm that NNN is the object number (see above);
-    otherwise find the lookup table in `code` or the type-3/4 data.
-  - Icons into Glk: the loader decodes each `icNNN` to an image and hands it
-    to `glk.c` as a picture resource, the same way pictures are handed over
-    now. Use a separate number range so they don't collide with room
-    pictures. Scale them up 2–3×, nearest-neighbour, so they stay crisp.
-  - Glk presentation:
-    - A pane (side or below) refreshed every turn, showing each object's icon
-      with its name: either a graphics window with a grid of icons, or inline
-      images in a text-buffer window, one line per object.
-    - Clicking an object types `examine <object>`: mouse events in a graphics
-      window, or hyperlinks in a buffer window.
-    - Objects without an icon get their name only.
-  - Options:
-    - Glk command `glk items on|off`, alongside `glk animations`.
-    - Off by default for the old (non-MW) games.
-- [ ] **Clickable pictures** (hotspots), verified 2026-10-20.
-  - Every room picture has a type-4 resource of the same name.
-  - Each entry is: u16 name length, name, u16 *(unknown, values 2–16)*, u16 0,
-    u16 rectangle count, then that many rectangles of four u16 values
-    (x1, y1, x2, y2) in picture pixels. `0xFFFF` appears in place of a
-    coordinate in some rectangles. A zero name length ends the list.
-  - Example `bed`: shelf, heart, crown, pillow, quilt.
-  - Work out the unknown u16 and what `0xFFFF` means, then map Glk mouse events
-    on the graphics window to the word, e.g. type `examine shelf`.
-  - Picture scaling in the Glk port (`ad3123db5`) means click coordinates must
-    be scaled back.
-  - Hotspot tables are type 4, so the picture loaders above must carry them.
-    Add a side table to the `.gfx`, or a separate buffer handed to `glk.c`.
-- [ ] **Compass.**
-  - The Amiga/ST `more` set has the original art (`bcomp`/`mcomp`/`scomp` and
-    the `*ptr` direction pointers, type 5). Use it where present; otherwise
-    draw an 8-way + up/down rose from the current room's exits.
-  - Work out how the game reports exits; the compass request may carry them.
-  - Clicks type the direction.
-- [ ] **Map.**
-  - MW drew an automap from the `map*` resources: tables in types 3, 4 and 9,
-    and the 78-byte `mapN` tiles in type 5.
-  - Formats are unknown. Start by dumping `maplev`/`mapdat` against the room
-    list, then decide between a faithful tile map and a simple generated
-    graph.
-  - Low priority: Spatterlight users have the game's `map`-free text.
-- [ ] **Music.**
+- [x] **Item windows (carried / room items)**, done 2026-11-28 as one text
+      window, without the icons.
+  - `emu.c`: `ms_items()` lists the things carried, worn or in a room from
+    the object table, `ms_item_name()` gives the dictionary noun.
+  - `glk.c`: a 20-column text grid at the right of the main window with the
+    headings Carrying, Wearing and Here, redrawn before every input line.
+    Each name is a hyperlink that types `examine NAME`
+    (`gms_items_update()`, `gms_click_item()`).
+  - Off at the start. `glk items on|off`, or the game's own `CARRIED` and
+    `ROOM_ITEMS` commands, toggle it. Works in all four Magnetic Windows
+    games.
+  - `magtest --items` prints the lists when they change; pinned in the
+    walkthrough transcripts of the manifest.
+  - Open:
+    - **Icons.** Glk can only draw them as rectangles in a graphics window
+      (`glk_image_draw` needs Blorb resources). The format is known (see
+      above); the DOS loader does not carry the type-5 `icNNN` yet.
+    - Things in or on other things are left out. Listing what is inside a
+      closed container would give puzzles away, and where the open/closed
+      state lives is not decoded.
+    - Names are bare nouns: two keys both read `key`, and `examine key` may
+      make the game ask which. The adjective lists would fix that.
+    - The room list is not hidden in the dark *(untested)*.
+    - `glk undo` does not make the game report the room again, so the room
+      list and the compass can be one room behind until the next move.
+      Restoring a saved game does report it.
+    - What the original windows listed was never checked in DOSBox.
+- [x] **Clickable pictures** (hotspots), done 2026-11-28.
+  - Wonderland only: 113 of its pictures have a type-4 resource of the same
+    name. The Collection games have none.
+  - Entry: u16 name length (0 ends the list), name, u16 **priority**, u16
+    **alias**, u16 rectangle count, then rectangles of four s16 (left, top,
+    right, bottom) in picture pixels. Right and bottom are exclusive; left is
+    -1 where the area starts at the picture edge.
+    - Priority: where rectangles overlap the highest wins, e.g. bottle 9 over
+      glass table 8 over doors 5.
+    - Alias: 0, or the 1-based index of the entry whose rectangles this name
+      shares (then priority and count are 0), e.g. `lantern` for the pears
+      once they have become lanterns.
+  - `loader_mw.c` `build_hotspots()` collects the tables into
+    `ms_loaded_game.hot`; `ms_hotspot_at()` in `loaders.c` does the lookup;
+    `ms_picture_name()` in `emu.c` gives the name of a picture.
+  - `glk.c`: a mouse click on the graphics window is mapped back through the
+    centring offset and pixel scale, and types `examine NAME` at the prompt
+    (`gms_click_picture()`, `gms_read_line()`). Plain Glk: mouse input in the
+    graphics window, `glk_cancel_line_event`, and manual echo where
+    `gestalt_LineInputEcho` allows.
+  - Tested headless with glkdrive plus a scratch `mouse:X,Y` entry
+    (`examine river`, `examine trees`, `examine pear`); `magtest --hotspots`
+    is pinned in the test manifest.
+  - Open:
+    - A click always types the primary name, never the alias. Picking the
+      alias needs the game state (which name is current).
+    - What a click did in the original was never checked in DOSBox. `examine`
+      is a guess.
+- [x] **Compass**, done 2026-11-28 as text in the status window.
+  - The game reports the exits itself (A0DF type 3, see above) through
+    `ms_exits()`.
+  - `glk.c` grows the status window to three rows and draws at its right edge
+
+        NW N NE  U In
+        W  +  E
+        SW S SE  D Out
+
+    with a dot for a compass point that has no exit, and up, down, in and out
+    shown only when they exist. Each direction is a hyperlink that types the
+    direction (`gms_compass_draw()`, `gms_click_compass()`). Without
+    hyperlink support in grid windows the compass still shows, unclickable.
+  - `glk compass on|off`; the game's own `compass` command toggles it too.
+  - `magtest --exits` prints the reports; pinned in the walkthrough
+    transcripts of the manifest.
+  - Open: the original art (`bcomp`/`mcomp`/`scomp` and the `*ptr` pointers)
+    is only in the Amiga/ST `more` set, which has no loader yet. The DOS set
+    has one `cpass` image *(not looked at)*.
+- [x] **Map**, done 2026-11-28 for DOS Wonderland as a graphics window at
+  the right of the main window (40 %), drawn from the game's own tables with
+  `glk_window_fill_rect` only: the map is painted into a surface of the
+  shared rasteriser `common_utils/rgbsurface.h` (as the Scarier and Quest 5
+  maps are) and the rows that changed are sent as rectangles.
+  - Formats (documented in `loaders.h`; the meanings were confirmed on
+    2026-11-28 from the Atari ST host program, see below). Rooms are
+    numbered from 1; room n has entry n - 1. Words little-endian.
+    - `maporg` (type 9): per room u16 x, y of its tile on one sheet shared
+      by all levels; rooms 36 apart, tiles 24 square; 0xffff = not on the
+      map.
+    - `maplev`: per room, its level (0-8). Level 1 spans the whole sheet
+      and is the main map window; every other level is a small pane laid
+      over it around its rooms while the player is on that level. `mapltr`
+      has names "Level 0" to "Level 5", which the original never loads
+      (see below).
+    - `maplca`: "level change actions", per level a list of (action, level)
+      pairs ending 0xff, run on the level panes when the player changes
+      level: 1 show, 2 show all but, 3 hide, 4 hide all but (never the main
+      window), 5-9 window messages. Wonderland: `04 01 ..` on most levels,
+      `04 02 05 00` on levels 2 and 3, so pane 2 stays up under pane 3.
+    - `maptok`: per room, the number of its `mapN` tile; 0xff none.
+    - `mapdat`: per room 8 bytes, N NE E SE S SW W NW: the number of the
+      `mapexi` record that draws that exit (record 0 = none). The original
+      draws an exit only after the game has listed it in an exits message
+      for that room.
+    - `mapexi`: records to -1: record 0 is the word 3; a line `0, flags, n,
+      n+1 points`; or a mark `kind, flags, x, y`, a picture built into the
+      host program: kind 1 12x19 (arrow down a hole, at room 78), kind 2
+      15x23 (arrow up a slope, below the river bank), kind 4 12x5 (arrow
+      right, between rooms 13 and 30). The bitmaps were lifted from the ST
+      program (data at 0x36900, 0x36926, 0x36954 of the loaded image).
+    - `mapsir`: "stairs in room". A room the game reports an exit up or
+      down for is drawn with tile 2 (up), 6 (down) or 5 (both) instead of
+      its own, unless it is in this list (its own tile shows the stairs).
+    - `mapcdt`/`mapcdr`/`mapcdo`: area names ("By the River", "Palace"...),
+      the rooms that make each appear, and where it is written.
+    - Visited: byte 4 bit 4 of a room's object record (only for records
+      whose byte 6 has 0x40; the bit means something else for things).
+      It is in game memory, so saves and undo keep it. `ms_room_visited()`.
+  - `loader_mw.c` `build_map()` passes every `map*` resource on behind its
+    name and length; `ms_map_table()` finds one. The Collection has `mapN`
+    tiles but no tables, so no map there.
+  - `glk.c`: `gms_map_*`, following the original: the whole sheet with the
+    visited rooms of the base level, and over it the bordered pane of the
+    current level (and of the level `maplca` keeps up, if visited). Exit
+    lines are drawn once the game has reported the exit (`ms_exits()`
+    keeps a mask per room; that is interpreter state, not saved, so after
+    a restore rooms without a report show all their exits). Stairs tiles
+    and the three marks as above. A red frame is around the current room
+    (the original outlines and blinks it). Area names are `mapcdt` at the
+    `mapcdo` positions in the rasteriser's 5x7 font, shown once one of the
+    area's `mapcdr` rooms is drawn (the original attaches them to those
+    rooms too). The sheet is centred if it fits, else the current room is,
+    clamped to the sheet's edges. Toggled by the game's `MAP` command or
+    `glk map on|off`. Redrawn at every prompt and on arrange/redraw events.
+  - Ghidra pass, 2026-11-28: the map code is in `WIN` on disk 1 of the
+    Atari ST Wonderland (a.out-like header of 0x20 bytes, text 0x35f3c,
+    linked at 0; strings `%slev`, `%slca`, `%ssir`, "execLevelChangeActions",
+    "getExitImage"). Loader 0x2213c, exits message 0x1e858 (subtype 0x11),
+    update 0x1e5d8, per-room exits and stairs 0x1edf4, level change 0x21582
+    and its actions 0x218dc, marks 0x20110, level rectangle 0x20b16. Per
+    game constants at 0x360aa: 113 rooms, sheet 600 x 456, 9 levels.
+  - Checked headlessly by capturing the fill calls of a driven session and
+    rendering them (start, 150 moves in, end of `Wonder.rec`): tiles, lines
+    and frame come out right. `magtest --hotspots` lists the tables with
+    checksums and `--items` prints `[visited: N]`; both are in the pinned
+    transcripts.
+  - Clicks, traced 2026-11-28 (ST `WIN`, map window handler 0x1e858). A
+    click on a drawn room (hit test 0x20faa: its 24x24 tile, on the level
+    of the pane clicked) flashes the room and sends "Go to"; the other
+    mouse button pops up a menu "Go to" / "View graphic" (strings at
+    0x1e840). "Go to" is greyed for the player's own room, "View graphic"
+    unless the room has flag 0x20, which is the last byte of the game's
+    exits message for it (so: "this room has a picture").
+    - "Go to" (0x1537c) queues a command for the game in parsed form: bytes
+      06 06, verb word 0x107c (per game, at 0x360b4), -1, the room number,
+      0, -1, and the text "go to %s.\n"; the text window (0x13798) has the
+      game expand the room's name into it, echoes it, and passes it on as
+      request 0x25. Done here as a typed `go to <name>` with the room's
+      dictionary word (`ms_item_name()`; rooms are objects 1-113), on a
+      plain click: `gms_click_map()`. Checked headlessly: clicking the
+      River Bank tile from the Pear Grove gives "go to bank" / "O. K.
+      You're there!".
+    - "View graphic" (0x153ea) sends the game request 0x27 with the room
+      number as a word and a third byte. Done 2026-11-28: a click on the
+      player's own room, where "Go to" means nothing, asks for its picture
+      if the exits message said it has one. Checked headlessly: in the
+      Pear Grove (the game puts the picture away on entering) the click
+      brings up `grove`; a click on another room still sends `go to`.
+    - How a request reaches the game (ST `WIN`): 0x142d2(code, data,
+      length, ...) queues it (0 = typed line, 0x25 = parsed command, 0x27
+      = view graphic) and 0x13e7e delivers it: the code goes to the
+      window context + 0x4c and to 0x3839c, the data (at most 0x100 bytes)
+      to the buffer at *0x38398, then 0x454 resumes the 68000 emulator
+      (0x1ce), whose exits 1 to 12 are host calls dispatched through the
+      table at 0x4a4. So every request is the answer to the game's one
+      "read a line" call, A0E1: the data is in the line buffer at (A1),
+      and D1, which is 0 for a typed line, has the code. `ms_request()`
+      in `emu.c` does that: the interface calls it while the game waits in
+      `ms_getchar()` and returns a newline. That D1 carries the code was
+      settled by trying it (the game answers 0x27 by showing the picture),
+      not by reading the game's code at its A0E1 (0x6f04 in the DOS
+      `code`). Request 0x25 is not used here: "Go to" is typed text.
+    - `mapltr` is not used, traced 2026-11-28. Neither program asks for
+      it: the ST `WIN` builds only `%slev`, `%stok`, `%sorg`, `%sdat`,
+      `%s%d`, `%scdt`, `%scdo`, `%sexi`, `%scdr`, `%slca`, `%ssir`, and the
+      only "ltr" on the four ST disks or in the DOS files is the resource's
+      own directory entry. Its six names for nine levels are a leftover.
+      The word "Level" that the program does show is fixed text: the map
+      window (titled "Map") has one menu, "Level", with "View next" and
+      "Normalise" (strings at 0x1e298; built in 0x1e2b6, handler 0x205fa).
+      "View next" brings up the pane of the next level that has one and
+      scrolls the map to it; "Normalise" (0x21d46) puts that pane away and
+      scrolls back to where the player is. Both are greyed while there is
+      no other pane. No level is ever named.
+  - Open: no "View next" for the panes of other levels; fixed scale of one Glk pixel per map pixel; "View
+    graphic" only for the player's own room; no menu, so no flash and no
+    greyed items; a room whose
+    dictionary word is shared with another may send an ambiguous `go to`
+    *(not checked for all 113 rooms)*; the reported-exit masks are not in
+    saves or autosaves; not yet looked at in the real app or compared with
+    the original running.
+- [ ] **Music.** Not possible within the Glk spec: `glk_schannel_play()`
+  takes a resource number from a Blorb file and there is no call that plays
+  a buffer. It needs either a Spatterlight extension or a Blorb built on the
+  fly, so it was left out of the 2026-11-28 pass, which kept to the spec.
   - Wonderland has `t-*` scores plus instrument samples (`Piano`, `Violin`,
     `Tuba`, …) as type-4 resources.
   - `emu.c` `sound_extract()` builds MIDI from a `.snd` file (`init_snd`),
@@ -303,13 +762,14 @@ Today:
 
 ### Ordering suggestion
 
-1. In-memory init + MW DOS loader (Wonderland and the Collection get pictures
+1. ~~In-memory init + MW DOS loader~~ (done 2026-11-27) (Wonderland and the Collection get pictures
    with animation without a converter).
 2. DOSBox check of the original item/map/compass windows.
-3. Item windows + clickable pictures.
-4. Remaining platform loaders (D64, DSK, Archimedes, original DOS, Atari XL,
-   Apple II).
-5. Amiga/ST story extraction, music, compass, map.
+3. ~~Clickable pictures, compass, item windows~~ (done 2026-11-28).
+4. Remaining platform loaders (Spectrum +3; original DOS done
+   2026-11-27, C64, CPC, Atari 8-bit, Apple II and Archimedes 2026-11-28).
+5. ~~Map~~ (done 2026-11-28). Amiga/ST story extraction; music (needs more
+   than the Glk spec).
 
 ### Reference: scratch tools from the 2026-10-20 Wonderland conversion
 

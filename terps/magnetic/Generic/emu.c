@@ -289,14 +289,96 @@ type8 *arg1, *arg2, is_reversible, running = 0, tmparg[4] = {0, 0, 0, 0};
 type8 lastchar = 0, version = 0, sd = 0;
 type8 *decode_table, *restart = 0, *code = 0, *string = 0, *string2 = 0;
 type8 *string3 = 0, *dict = 0;
+static type32 dict_length = 0;
 type8 quick_flag = 0, gfx_ver = 0, *gfx_buf = 0, *gfx_data = 0;
 type8 *gfx2_hdr = 0, *gfx2_buf = 0;
 type8s *gfx2_name = 0;
 type16 gfx2_hsize = 0;
-FILE *gfx_fp = 0;
 type8 *snd_buf = 0, *snd_hdr = 0;
 type16 snd_hsize = 0;
-FILE *snd_fp = 0;
+
+/* A data source that is either an open file or a block of memory. The
+   graphics and sound sources stay open while the game runs, since pictures
+   and music are read from them on demand. Memory sources come from
+   ms_init_mem(); an owned buffer is freed when the stream is closed. */
+struct ms_stream
+{
+	FILE *fp;
+	type8 *mem;
+	type32 size;
+	type32 pos;
+	type8 owned;
+};
+
+struct ms_stream gfx_stream = {0, 0, 0, 0, 0};
+struct ms_stream snd_stream = {0, 0, 0, 0, 0};
+
+static type8 ms_stream_is_open(const struct ms_stream *s)
+{
+	return (type8)(s->fp != 0 || s->mem != 0);
+}
+
+static type8 ms_stream_open_file(struct ms_stream *s, const type8s *name)
+{
+	memset(s, 0, sizeof(*s));
+	if (name)
+		s->fp = fopen((const char *)name, "rb");
+	return ms_stream_is_open(s);
+}
+
+/* Wrap a memory block. With copy set, the stream keeps its own copy, so the
+   caller's buffer need not outlive the call. */
+static type8 ms_stream_open_mem(struct ms_stream *s, const type8 *data, type32 size, type8 copy)
+{
+	memset(s, 0, sizeof(*s));
+	if (!data || !size)
+		return 0;
+	if (copy)
+	{
+		if (!(s->mem = malloc(size)))
+			return 0;
+		memcpy(s->mem, data, size);
+		s->owned = 1;
+	}
+	else
+		s->mem = (type8 *)data;
+	s->size = size;
+	return 1;
+}
+
+static void ms_stream_close(struct ms_stream *s)
+{
+	if (s->fp)
+		fclose(s->fp);
+	if (s->mem && s->owned)
+		free(s->mem);
+	memset(s, 0, sizeof(*s));
+}
+
+/* Returns the number of bytes read, like fread(buf, 1, n, fp). */
+static type32 ms_stream_read(struct ms_stream *s, void *buf, type32 n)
+{
+	if (s->fp)
+		return (type32)fread(buf, 1, n, s->fp);
+	if (!s->mem || s->pos >= s->size)
+		return 0;
+	if (n > s->size - s->pos)
+		n = s->size - s->pos;
+	memcpy(buf, s->mem + s->pos, n);
+	s->pos += n;
+	return n;
+}
+
+/* Returns 0 on success, like fseek(fp, offset, SEEK_SET). */
+static int ms_stream_seek(struct ms_stream *s, type32 offset)
+{
+	if (s->fp)
+		return fseek(s->fp, offset, SEEK_SET);
+	if (!s->mem || offset > s->size)
+		return -1;
+	s->pos = offset;
+	return 0;
+}
 
 const type8s undo_ok[] = "\n[Previous turn undone.]";
 const type8s undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
@@ -366,7 +448,8 @@ type32 spatterlight_rseed(type32 seed);
 #endif
 
 #define MAX_STRING_SIZE	 0xFF00
-#define MAX_PICTURE_SIZE 0xC800
+/* Room for an MS-DOS picture (640x400), the largest there is */
+#define MAX_PICTURE_SIZE 0x40000
 #define MAX_MUSIC_SIZE	 0x4E20
 
 #ifdef LOGEMU
@@ -490,11 +573,9 @@ void ms_freemem(void)
 		free(gfx2_hdr);
 	if (gfx2_buf)
 		free(gfx2_buf);
-	if (gfx_fp)
-		fclose(gfx_fp);
+	ms_stream_close(&gfx_stream);
 	gfx_data = gfx_buf = gfx2_hdr = gfx2_buf = 0;
 	gfx2_name = 0;
-	gfx_fp = 0;
 	gfx_ver = 0;
 	gfxtable = table_dist = 0;
 #ifndef NO_ANIMATION
@@ -518,6 +599,7 @@ void ms_freemem(void)
 	snd_hdr = 0;
 	snd_hsize = 0;
 	snd_buf = 0;
+	ms_stream_close(&snd_stream);
 }
 
 type8 ms_is_running(void)
@@ -543,8 +625,7 @@ type8 init_gfx1(type8* header)
 
 	if (!(gfx_buf = malloc(MAX_PICTURE_SIZE)))
 	{
-		fclose(gfx_fp);
-		gfx_fp = 0;
+		ms_stream_close(&gfx_stream);
 		return 1;
 	}
 #ifdef SAVEMEM
@@ -555,23 +636,21 @@ type8 init_gfx1(type8* header)
 	{
 #endif
 		free(gfx_buf);
-		fclose(gfx_fp);
+		ms_stream_close(&gfx_stream);
 		gfx_buf = 0;
-		gfx_fp = 0;
 		return 1;
 	}
 #ifdef SAVEMEM
-	if (!fread(gfx_data, 128, 1, gfx_fp))
+	if (ms_stream_read(&gfx_stream, gfx_data, 128) != 128)
 	{
 #else
-	if (!fread(gfx_data, read_l(header + 4) - 8, 1, gfx_fp))
+	if (ms_stream_read(&gfx_stream, gfx_data, read_l(header + 4) - 8) != read_l(header + 4) - 8)
 	{
 #endif
 		free(gfx_data);
 		free(gfx_buf);
-		fclose(gfx_fp);
+		ms_stream_close(&gfx_stream);
 		gfx_data = gfx_buf = 0;
-		gfx_fp = 0;
 		return 1;
 	}
 
@@ -580,8 +659,7 @@ type8 init_gfx1(type8* header)
 		if (!read_l(gfx_data + i))
 			write_l(gfx_data + i, read_l(header + 4));
 #else
-	fclose(gfx_fp);
-	gfx_fp = 0;
+	ms_stream_close(&gfx_stream);
 #endif
 
 	gfx_ver = 1;
@@ -592,8 +670,7 @@ type8 init_gfx2(type8* header)
 {
 	if (!(gfx_buf = malloc(MAX_PICTURE_SIZE)))
 	{
-		fclose(gfx_fp);
-		gfx_fp = 0;
+		ms_stream_close(&gfx_stream);
 		return 1;
 	}
 
@@ -601,21 +678,19 @@ type8 init_gfx2(type8* header)
 	if (!(gfx2_hdr = malloc(gfx2_hsize)))
 	{
 		free(gfx_buf);
-		fclose(gfx_fp);
+		ms_stream_close(&gfx_stream);
 		gfx_buf = 0;
-		gfx_fp = 0;
 		return 1;
 	}
 
-	fseek(gfx_fp, 6, SEEK_SET);
-	if (!fread(gfx2_hdr, gfx2_hsize, 1, gfx_fp))
+	if (ms_stream_seek(&gfx_stream, 6) != 0 ||
+		ms_stream_read(&gfx_stream, gfx2_hdr, gfx2_hsize) != gfx2_hsize)
 	{
 		free(gfx_buf);
 		free(gfx2_hdr);
-		fclose(gfx_fp);
+		ms_stream_close(&gfx_stream);
 		gfx_buf = 0;
 		gfx2_hdr = 0;
-		gfx_fp = 0;
 		return 1;
 	}
 
@@ -627,8 +702,7 @@ type8 init_snd(type8* header)
 {
 	if (!(snd_buf = malloc(MAX_MUSIC_SIZE)))
 	{
-		fclose(snd_fp);
-		snd_fp = 0;
+		ms_stream_close(&snd_stream);
 		return 1;
 	}
 
@@ -636,175 +710,278 @@ type8 init_snd(type8* header)
 	if (!(snd_hdr = malloc(snd_hsize)))
 	{
 		free(snd_buf);
-		fclose(snd_fp);
+		ms_stream_close(&snd_stream);
 		snd_buf = 0;
-		snd_fp = 0;
 		return 1;
 	}
 
-	fseek(snd_fp, 6, SEEK_SET);
-	if (!fread(snd_hdr, snd_hsize, 1, snd_fp))
+	if (ms_stream_seek(&snd_stream, 6) != 0 ||
+		ms_stream_read(&snd_stream, snd_hdr, snd_hsize) != snd_hsize)
 	{
 		free(snd_buf);
 		free(snd_hdr);
-		fclose(snd_fp);
+		ms_stream_close(&snd_stream);
 		snd_buf = 0;
 		snd_hdr = 0;
-		snd_fp = 0;
 		return 1;
 	}
 
 	return 2;
 }
 
-/* zero all registers and flags and load the game */
-
-type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndname)
+/* Reads a MaHt hint file into hints[] and hint_contents. */
+static void init_hints(struct ms_stream *hnt)
 {
-	FILE *fp;
-	type8 header[42], header2[8],header3[4];
-	type32 i, dict_size, string2_size, code_size, dec;
+	type8 header3[4], buf[8];
+	type16 i, j, blkcnt, elcnt, ntype, elsize, conidx;
 
-#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
-	dbg_log = fopen(LOG_FILE, "wt");
-#endif
-	ms_stop();
-	if (!name)
+	if (ms_stream_read(hnt, header3, 4) != 4 || read_l(header3) != 0x4D614874)
+		return;
+
+	/* Allocate memory for hints */
+	hints = malloc(MAX_HINTS * sizeof(struct ms_hint));
+	hint_contents = malloc(MAX_HCONTENTS);
+	if ((hints == 0) || (hint_contents == 0))
 	{
-		if (!restart)
-			return 0;
+		if (hints)
+			free(hints);
+		if (hint_contents)
+			free(hint_contents);
+		hints = 0;
+		hint_contents = 0;
+		return;
+	}
+
+	/* Read number of blocks */
+	ms_stream_read(hnt, buf, 2);
+	blkcnt = read_w2(buf);
+#ifdef LOGHNT
+	out2("Blocks: %d\n",blkcnt);
+#endif
+	conidx = 0;
+	for (i = 0; i < blkcnt && i < MAX_HINTS; i++)
+	{
+#ifdef LOGHNT
+		out2("\nBlock No. %d\n",i);
+#endif
+		/* Read number of elements */
+		ms_stream_read(hnt, buf, 2);
+		elcnt = read_w2(buf);
+#ifdef LOGHNT
+		out2("Elements: %d\n",elcnt);
+#endif
+		hints[i].elcount = elcnt;
+
+		/* Read node type */
+		ms_stream_read(hnt, buf, 2);
+		ntype = read_w2(buf);
+#ifdef LOGHNT
+		if (ntype == 1)
+			out2("Type: Node\n");
 		else
+			out2("Type: Leaf\n");
+#endif
+		hints[i].nodetype = ntype;
+		hints[i].content = hint_contents+conidx;
+#ifdef LOGHNT
+		out2("Elements:\n");
+#endif
+		for (j = 0; j < elcnt; j++)
 		{
-			memcpy(code, restart, undo_size);
-			undo_stat[0] = undo_stat[1] = 0;
-			ms_showpic(0, 0);
+			ms_stream_read(hnt, buf, 2);
+			elsize = read_w2(buf);
+			if (elsize == 0 || (type32)conidx + elsize > MAX_HCONTENTS)
+			{
+				/* Corrupt or oversized hint data: drop the hints. */
+				free(hints);
+				free(hint_contents);
+				hints = 0;
+				hint_contents = 0;
+				return;
+			}
+			ms_stream_read(hnt, hint_contents+conidx, elsize);
+			hint_contents[conidx+elsize-1] = '\0';
+#ifdef LOGHNT
+			out2("%s\n",hint_contents+conidx);
+#endif
+			conidx += elsize;
 		}
+
+		/* Do we need a jump table? */
+		if (ntype == 1)
+		{
+#ifdef LOGHNT
+			out2("Jump to block:\n");
+#endif
+			for (j = 0; j < elcnt; j++)
+			{
+				ms_stream_read(hnt, buf, 2);
+				if (j < MAX_HITEMS)
+					hints[i].links[j] = read_w2(buf);
+#ifdef LOGHNT
+				out2("%d\n",hints[i].links[j]);
+#endif
+			}
+		}
+
+		/* Read the parent block */
+		ms_stream_read(hnt, buf, 2);
+		hints[i].parent = read_w2(buf);
+#ifdef LOGHNT
+		out2("Parent: %d\n",hints[i].parent);
+#endif
+	}
+}
+
+/* Restart the loaded game. Returns 0 if no game is loaded. */
+static type8 ms_restart(void)
+{
+	type32 i;
+
+	ms_stop();
+	if (!restart)
+		return 0;
+	memcpy(code, restart, undo_size);
+	undo_stat[0] = undo_stat[1] = 0;
+	ms_showpic(0, 0);
+
+	for (i = 0; i < 8; i++)
+		dreg[i] = areg[i] = 0;
+	write_reg(8 + 7, 2, 0xfffe);	/* Stack-pointer, -2 due to MS-DOS segments */
+	pc = 0;
+	zflag = nflag = cflag = vflag = 0;
+	i_count = 0;
+	running = 1;
+	return (type8) (gfx_buf ? 2 : 1);	/* Restarted */
+}
+
+/* Loads a game from its story, graphics, hint and sound sources and resets
+   the emulator. Takes ownership of all four streams: the story and hint
+   streams are closed before returning, and the graphics and sound streams
+   become gfx_stream and snd_stream (or are closed if unusable). Streams
+   that are not open are skipped. Returns as ms_init(). */
+/* The Magnetic Windows games keep a "graphics on" flag in game memory,
+   which the GRAPHICS command toggles and which is clear in the story file.
+   Nothing in the game code sets it at start, so left alone the first
+   picture only appears after the player types GRAPHICS. The original
+   interpreter evidently set it; do the same when there are pictures to
+   show. The flag was found by diffing game memory around GRAPHICS.
+   Entries are keyed on the header's undo size and undo pc. */
+static const struct
+{
+	type32 undo_size, undo_pc, flag;
+} gfx_flags[] =
+{
+	{ 0x2500, 0x6624, 0x876 },	/* Corruption v1.12 (Magnetic Windows) */
+	{ 0x2a00, 0x583a, 0x92c },	/* Fish v1.10 (Magnetic Windows) */
+	{ 0x3400, 0x6528, 0x9e6 },	/* Guild v1.3 (Magnetic Windows) */
+	{ 0x3900, 0x75f2, 0xb86 },	/* Wonderland v1.21 (Magnetic Windows) */
+};
+
+/* Clear this before ms_init() to leave the flag as the story file has it.
+   Scripts/ *.rec were recorded that way and type GRAPHICS themselves. */
+type8 ms_graphics_at_start = 1;
+
+static void ms_graphics_on_at_start(type8 have_gfx)
+{
+	size_t i;
+
+	if (!have_gfx || !ms_graphics_at_start || version < 4)
+		return;
+	for (i = 0; i < sizeof(gfx_flags) / sizeof(gfx_flags[0]); i++)
+	{
+		if (gfx_flags[i].undo_size == undo_size &&
+			gfx_flags[i].undo_pc == undo_pc &&
+			gfx_flags[i].flag < undo_size)
+			code[gfx_flags[i].flag] = 0xff;
+	}
+}
+
+static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
+	struct ms_stream *hnt, struct ms_stream *snd)
+{
+	type8 header[42], header2[8];
+	type32 i, dict_size, string2_size, code_size, dec;
+	type8 ok = 0;
+
+	ms_stop();
+	undo_stat[0] = undo_stat[1] = 0;
+	ms_seed((type32)time(0));
+
+	if ((ms_stream_read(fp, header, 42) != 42) || (read_l(header) != 0x4d615363) ||
+		(read_l(header + 8) != 42))
+		goto fail;
+
+	ms_freemem();
+	version = header[13];
+	code_size = read_l(header + 14);
+	string_size = read_l(header + 18);
+	string2_size = read_l(header + 22);
+	dict_size = read_l(header + 26);
+	undo_size = read_l(header + 34);
+	undo_pc = read_l(header + 38);
+
+	if ((version < 4) && (code_size < 65536))
+		mem_size = 65536;
+	else
+		mem_size = code_size;
+
+	/* Some C libraries don't like malloc(0), so make
+	   sure that undo_size is always positive. */
+	if (undo_size == 0)
+		undo_size = 8;
+
+	sd = (type8)((dict_size != 0L) ? 1 : 0); /* if (sd) => separate dict */
+
+	if (!(code = malloc(mem_size)) || !(string2 = malloc(string2_size)) ||
+			!(restart = malloc(undo_size)) || (sd &&
+			!(dict = malloc(dict_size))))
+		goto fail_free;
+	if (string_size > MAX_STRING_SIZE)
+	{
+		if (!(string = malloc(MAX_STRING_SIZE)) ||
+			!(string3 = malloc(string_size - MAX_STRING_SIZE)))
+			goto fail_free;
 	}
 	else
 	{
-		undo_stat[0] = undo_stat[1] = 0;
-		ms_seed((type32)time(0));
-		if (!(fp = fopen(name, "rb")))
-			return 0;
-		if ((fread(header, 1, 42, fp) != 42) || (read_l(header) != 0x4d615363))
-		{
-			fclose(fp);
-			return 0;
-		}
-		if (read_l(header + 8) != 42)
-		{
-			fclose(fp);
-			return 0;
-		}
-		ms_freemem();
-		version = header[13];
-		code_size = read_l(header + 14);
-		string_size = read_l(header + 18);
-		string2_size = read_l(header + 22);
-		dict_size = read_l(header + 26);
-		undo_size = read_l(header + 34);
-		undo_pc = read_l(header + 38);
-
-		if ((version < 4) && (code_size < 65536))
-			mem_size = 65536;
-		else
-			mem_size = code_size;
-
-		/* Some C libraries don't like malloc(0), so make
-		   sure that undo_size is always positive. */
-		if (undo_size == 0)
-			undo_size = 8;
-
-		sd = (type8)((dict_size != 0L) ? 1 : 0); /* if (sd) => separate dict */ 
-
-		if (!(code = malloc(mem_size)) || !(string2 = malloc(string2_size)) ||
-				!(restart = malloc(undo_size)) || (sd && 
-				!(dict = malloc(dict_size)))) 
-		{
-			ms_freemem();
-			fclose(fp);
-			return 0;
-		}
-		if (string_size > MAX_STRING_SIZE)
-		{
-			if (!(string = malloc(MAX_STRING_SIZE)) ||
-				!(string3 = malloc(string_size - MAX_STRING_SIZE)))
-			{
-				ms_freemem();
-				fclose(fp);
-				return 0;
-			}
-		}
-		else
-		{
-			if (!(string = malloc(string_size)))
-			{
-				ms_freemem();
-				fclose(fp);
-				return 0;
-			}
-		}
-		if (!(undo[0] = malloc(undo_size)) || !(undo[1] = malloc(undo_size)))
-		{
-			ms_freemem();
-			fclose(fp);
-			return 0;
-		}
-		if (fread(code, 1, code_size, fp) != code_size)
-		{
-			ms_freemem();
-			fclose(fp);
-			return 0;
-		}
-		memcpy(restart, code, undo_size);	/* fast restarts */
-		if (string_size > MAX_STRING_SIZE)
-		{
-			if (fread(string, 1, MAX_STRING_SIZE, fp) != MAX_STRING_SIZE)
-			{
-				ms_freemem();
-				fclose(fp);
-				return 0;
-			}
-			if (fread(string3, 1, string_size - MAX_STRING_SIZE, fp) != string_size - MAX_STRING_SIZE)
-			{
-				ms_freemem();
-				fclose(fp);
-				return 0;
-			}
-		}
-		else
-		{
-			if (fread(string, 1, string_size, fp) != string_size)
-			{
-				ms_freemem();
-				fclose(fp);
-				return 0;
-			}
-		}
-		if (fread(string2, 1, string2_size, fp) != string2_size)
-		{
-			ms_freemem();
-			fclose(fp);
-			return 0;
-		}
-		if (sd && fread(dict, 1, dict_size, fp) != dict_size) 
-		{
-			ms_freemem();
-			fclose(fp);
-			return 0;
-		}
-		dec = read_l(header + 30);
-		if (dec >= string_size)
-			decode_table = string2 + dec - string_size;
-		else
-		{
-			if (dec >= MAX_STRING_SIZE)
-				decode_table = string3 + dec - MAX_STRING_SIZE;
-			else
-				decode_table = string + dec;
-		}
-		fclose(fp);
+		if (!(string = malloc(string_size)))
+			goto fail_free;
 	}
+	if (!(undo[0] = malloc(undo_size)) || !(undo[1] = malloc(undo_size)))
+		goto fail_free;
+	if (ms_stream_read(fp, code, code_size) != code_size)
+		goto fail_free;
+	ms_graphics_on_at_start(ms_stream_is_open(gfx));
+	memcpy(restart, code, undo_size);	/* fast restarts */
+	if (string_size > MAX_STRING_SIZE)
+	{
+		if (ms_stream_read(fp, string, MAX_STRING_SIZE) != MAX_STRING_SIZE)
+			goto fail_free;
+		if (ms_stream_read(fp, string3, string_size - MAX_STRING_SIZE) != string_size - MAX_STRING_SIZE)
+			goto fail_free;
+	}
+	else
+	{
+		if (ms_stream_read(fp, string, string_size) != string_size)
+			goto fail_free;
+	}
+	if (ms_stream_read(fp, string2, string2_size) != string2_size)
+		goto fail_free;
+	if (sd && ms_stream_read(fp, dict, dict_size) != dict_size)
+		goto fail_free;
+	dict_length = sd ? dict_size : 0;
+	dec = read_l(header + 30);
+	if (dec >= string_size)
+		decode_table = string2 + dec - string_size;
+	else
+	{
+		if (dec >= MAX_STRING_SIZE)
+			decode_table = string3 + dec - MAX_STRING_SIZE;
+		else
+			decode_table = string + dec;
+	}
+	ms_stream_close(fp);
 
 	for (i = 0; i < 8; i++)
 		dreg[i] = areg[i] = 0;
@@ -814,135 +991,38 @@ type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndnam
 	i_count = 0;
 	running = 1;
 
-	if (!name)
-		return (type8) (gfx_buf ? 2 : 1);	/* Restarted */
-
 	if (version == 4)
 	{
-		/* Try loading a hint file */
-		FILE *hnt_fp;
-		if (hntname && (hnt_fp = fopen(hntname, "rb")))
+		/* Try loading the hints */
+		if (ms_stream_is_open(hnt))
+			init_hints(hnt);
+
+		/* Try loading the music */
+		if (ms_stream_is_open(snd))
 		{
-			if ((fread(&header3, 1, 4, hnt_fp) == 4) && (read_l(header3) == 0x4D614874))
+			snd_stream = *snd;
+			memset(snd, 0, sizeof(*snd));
+			if (ms_stream_read(&snd_stream, header2, 8) != 8)
+				ms_stream_close(&snd_stream);
+			else if (read_l(header2) == 0x4D615364) /* MaSd */
 			{
-				type8 buf[8];
-				type16 i,j,blkcnt,elcnt,ntype,elsize,conidx;
-
-				/* Allocate memory for hints */
-				hints = malloc(MAX_HINTS * sizeof(struct ms_hint));
-				hint_contents = malloc(MAX_HCONTENTS);
-				if ((hints != 0) && (hint_contents != 0))
-				{
-					/* Read number of blocks */
-					fread(&buf, 1, 2, hnt_fp);
-					blkcnt = read_w2(buf);
-#ifdef LOGHNT
-					out2("Blocks: %d\n",blkcnt);
-#endif
-					conidx = 0;
-					for (i = 0; i < blkcnt; i++)
-					{
-#ifdef LOGHNT
-						out2("\nBlock No. %d\n",i);
-#endif
-						/* Read number of elements */
-						fread(&buf, 1, 2, hnt_fp);
-						elcnt = read_w2(buf);
-#ifdef LOGHNT
-						out2("Elements: %d\n",elcnt);
-#endif
-						hints[i].elcount = elcnt;
-
-						/* Read node type */
-						fread(&buf, 1, 2, hnt_fp);
-						ntype = read_w2(buf);
-#ifdef LOGHNT
-						if (ntype == 1)
-							out2("Type: Node\n");
-						else
-							out2("Type: Leaf\n");
-#endif
-						hints[i].nodetype = ntype;
-						hints[i].content = hint_contents+conidx;
-#ifdef LOGHNT
-						out2("Elements:\n");
-#endif
-						for (j = 0; j < elcnt; j++)
-						{
-							fread(&buf, 1, 2, hnt_fp);
-							elsize = read_w2(buf);
-							fread(hint_contents+conidx, 1, elsize, hnt_fp);
-							hint_contents[conidx+elsize-1] = '\0';
-#ifdef LOGHNT
-							out2("%s\n",hint_contents+conidx);
-#endif
-							conidx += elsize;
-						}
-
-						/* Do we need a jump table? */
-						if (ntype == 1)
-						{
-#ifdef LOGHNT
-							out2("Jump to block:\n");
-#endif
-							for (j = 0; j < elcnt; j++)
-							{
-								fread(&buf, 1, 2, hnt_fp);
-								hints[i].links[j] = read_w2(buf);
-#ifdef LOGHNT
-								out2("%d\n",hints[i].links[j]);
-#endif
-							}
-						}
-
-						/* Read the parent block */
-						fread(&buf, 1, 2, hnt_fp);
-						hints[i].parent = read_w2(buf);
-#ifdef LOGHNT
-						out2("Parent: %d\n",hints[i].parent);
-#endif
-					}
-				}
-				else
-				{
-					if (hints)
-						free(hints);
-					if (hint_contents)
-						free(hint_contents);
-					hints = 0;
-					hint_contents = 0;
-				}
-			}
-			fclose(hnt_fp);
-		}
-
-		/* Try loading a music file */
-		if (sndname && (snd_fp = fopen(sndname, "rb")))
-		{
-			if (fread(&header2, 1, 8, snd_fp) != 8)
-			{
-				fclose(snd_fp);
-				snd_fp = 0;
-			}
-			else
-			{
-				if (read_l(header2) == 0x4D615364) /* MaSd */
-				{
-					init_snd(header2);
+				init_snd(header2);
 #ifdef LOGSND
-					out2("Sound file loaded.\n");
+				out2("Sound file loaded.\n");
 #endif
-				}
 			}
 		}
 	}
+	ms_stream_close(hnt);
+	ms_stream_close(snd);
 
-	if (!gfxname || !(gfx_fp = fopen(gfxname, "rb")))
+	if (!ms_stream_is_open(gfx))
 		return 1;
-	if (fread(&header2, 1, 8, gfx_fp) != 8)
+	gfx_stream = *gfx;
+	memset(gfx, 0, sizeof(*gfx));
+	if (ms_stream_read(&gfx_stream, header2, 8) != 8)
 	{
-		fclose(gfx_fp);
-		gfx_fp = 0;
+		ms_stream_close(&gfx_stream);
 		return 1;
 	}
 
@@ -950,9 +1030,60 @@ type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndnam
 		return init_gfx1(header2);
 	else if (version == 4 && read_l(header2) == 0x4D615032) /* MaP2 */
 		return init_gfx2(header2);
-	fclose(gfx_fp);
-	gfx_fp = 0;
+	ms_stream_close(&gfx_stream);
 	return 1;
+
+fail_free:
+	ms_freemem();
+fail:
+	ms_stream_close(fp);
+	ms_stream_close(gfx);
+	ms_stream_close(hnt);
+	ms_stream_close(snd);
+	return ok;
+}
+
+/* zero all registers and flags and load the game */
+
+type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndname)
+{
+	struct ms_stream fp, gfx, hnt, snd;
+
+#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
+	dbg_log = fopen(LOG_FILE, "wt");
+#endif
+	if (!name)
+		return ms_restart();
+
+	ms_stop();
+	if (!ms_stream_open_file(&fp, name))
+		return 0;
+	ms_stream_open_file(&gfx, gfxname);
+	ms_stream_open_file(&hnt, hntname);
+	ms_stream_open_file(&snd, sndname);
+	return ms_init_streams(&fp, &gfx, &hnt, &snd);
+}
+
+/* As ms_init(), but the four files are given as memory blocks, which the
+   emulator copies where it needs to keep them. mag == 0 restarts. */
+type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfxdata, type32 gfx_size,
+	const type8 * hntdata, type32 hnt_size, const type8 * snddata, type32 snd_size)
+{
+	struct ms_stream fp, gfx, hnt, snd;
+
+#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
+	dbg_log = fopen(LOG_FILE, "wt");
+#endif
+	if (!mag)
+		return ms_restart();
+
+	ms_stop();
+	if (!ms_stream_open_mem(&fp, mag, mag_size, 0))
+		return 0;
+	ms_stream_open_mem(&gfx, gfxdata, gfx_size, 1);
+	ms_stream_open_mem(&hnt, hntdata, hnt_size, 0);
+	ms_stream_open_mem(&snd, snddata, snd_size, 1);
+	return ms_init_streams(&fp, &gfx, &hnt, &snd);
 }
 
 type8 is_blank(type16 line, type16 width)
@@ -999,12 +1130,12 @@ type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 #ifdef SAVEMEM
 	/* In SAVEMEM mode, seek to the picture in the file and read it
 	   into a temporary buffer rather than keeping all graphics in memory */
-	if (fseek(gfx_fp, pic_offset, SEEK_SET) < 0)
+	if (ms_stream_seek(&gfx_stream, pic_offset) != 0)
 		return 0;
 	datasize = read_l(gfx_data + 4 * (pic + 1)) - pic_offset;
 	if (!(pic_buffer = malloc(datasize)))
 		return 0;
-	if (fread(pic_buffer, 1, datasize, gfx_fp) != datasize)
+	if (ms_stream_read(&gfx_stream, pic_buffer, datasize) != datasize)
 	{
 		free(pic_buffer);
 		return 0;
@@ -1193,14 +1324,14 @@ type8 *ms_extract2(type8s * name, type16 * w, type16 * h, type16 * pal, type8 * 
 		if (!gfx2_buf)
 			return 0;
 
-		if (fseek(gfx_fp, offset, SEEK_SET) < 0)
+		if (ms_stream_seek(&gfx_stream, offset) != 0)
 		{
 			free(gfx2_buf);
 			gfx2_buf = 0;
 			return 0;
 		}
 
-		if (!fread(gfx2_buf, length, 1, gfx_fp))
+		if (ms_stream_read(&gfx_stream, gfx2_buf, length) != length)
 		{
 			free(gfx2_buf);
 			gfx2_buf = 0;
@@ -1319,6 +1450,129 @@ type8 *ms_extract2(type8s * name, type16 * w, type16 * h, type16 * pal, type8 * 
 #endif
 		return gfx_buf;
 	}
+	return 0;
+}
+
+/*
+ * Object records of a Magnetic Windows game are 14 bytes each. Byte 6 says
+ * how the object is placed and bytes 8-9 where:
+ *   0x00  simply there: in room N, or carried when N is 0
+ *   0x01  related to (on, or a fixture of) object N; rooms are the first
+ *         objects, so for them object N is room N
+ *   0x02  hidden          0x04  worn by the player
+ *   0x08, 0x10  part of the player or of another object
+ *   0x20  inside object N 0x40  is a room        0x80  not in the game
+ * (Verified against the INVENTORY text along the Wonderland walkthrough.)
+ */
+type16 ms_items(type8 list, type16 room, type16 *items, type16 max)
+{
+	type16 obj, count = 0;
+
+	if (version != 4 || !sd || !properties || !fp_size)
+		return 0;
+	for (obj = 1; obj <= fp_size && count < max; obj++)
+	{
+		type32 offset = (type32)properties + 14 * (type32)obj;
+		type8 flags;
+		type16 where;
+
+		if (offset + 14 > mem_size)
+			break;
+		flags = code[offset + 6];
+		where = read_w(code + offset + 8);
+		switch (list)
+		{
+		case MS_ITEMS_CARRIED:
+			if (flags != 0 || where != 0)
+				continue;
+			break;
+		case MS_ITEMS_WORN:
+			if (flags != 0x04 || where != 0)
+				continue;
+			break;
+		case MS_ITEMS_ROOM:
+			if ((flags & ~0x01) != 0 || where != room || room == 0)
+				continue;
+			break;
+		default:
+			return 0;
+		}
+		items[count++] = obj;
+	}
+	return count;
+}
+
+/*
+ * The dictionary is a run of sections that each end with 0x82. A word ends
+ * with a character that has bit 7 set; 0x81 stands for a missing word.
+ * Section 6 has the nouns, in object order.
+ */
+type8 ms_item_name(type16 item, char *name, type16 size)
+{
+	type32 i = 0;
+	type16 section = 0, word = 1, length = 0;
+
+	if (version != 4 || !dict || item == 0 || size < 2)
+		return 0;
+	while (i < dict_length && section < 6)
+	{
+		if (dict[i++] == 0x82)
+			section++;
+	}
+	for (; i < dict_length && dict[i] != 0x82; i++)
+	{
+		type8 c = dict[i];
+
+		if (word == item)
+		{
+			if (c == 0x81)
+				return 0;
+			if (length + 1 < size)
+				name[length++] = (char)((c & 0x7f) == '_' ? ' ' : (c & 0x7f));
+			if (c & 0x80)
+			{
+				name[length] = 0;
+				return 1;
+			}
+		}
+		else if (c & 0x80)
+			word++;
+	}
+	return 0;
+}
+
+/* Byte 4 of a room's record has bit 4 set once the player has been there.
+   The bit means something else for other things, so byte 6 is checked to
+   see that it is a room. */
+/* A request for the game that is not a line of text: see ms_request() in
+   defs.h. It is handed over by the next read of the keyboard. */
+static type8 request_code = 0, request_data[16];
+static type16 request_length = 0;
+
+type8 ms_request(type8 code, const type8 *data, type16 length)
+{
+	if (version != 4 || !code || length > sizeof(request_data))
+		return 0;
+	request_code = code;
+	request_length = length;
+	if (length)
+		memcpy(request_data, data, length);
+	return 1;
+}
+
+type8 ms_room_visited(type16 room)
+{
+	type32 p = properties + 14UL * room;
+
+	if (version != 4 || !properties || !room || room > fp_size || p + 6 >= mem_size)
+		return 0;
+	return (type8)((code[p + 6] & 0x40) && (code[p + 4] & 0x10));
+}
+
+const char *ms_picture_name(type32 pic)
+{
+	if (gfx_buf && gfx_ver == 2 && pic < mem_size)
+		return (const char *)(code + pic);
 	return 0;
 }
 
@@ -1565,9 +1819,10 @@ type8 *sound_extract(type8s * name, type32 * length, type16 * tempo)
 	{
 		if (!snd_buf)
 			return 0;
-		if (fseek(snd_fp, offset, SEEK_SET) < 0)
+		if (ms_stream_seek(&snd_stream, offset) != 0)
 			return 0;
-		if (!fread(snd_buf, (int)(*length), 1, snd_fp))
+		if (*length > MAX_MUSIC_SIZE ||
+			ms_stream_read(&snd_stream, snd_buf, *length) != *length)
 			return 0;
 		return snd_buf;
 	}
@@ -2967,6 +3222,16 @@ void do_line_a(void)
 				ms_showpic(a1reg + 3, 2);
 				break;
 
+			case 3: /* Exits: room, count, then pairs of direction and
+			           the room it leads to */
+				{
+					type8 count = (code+a1reg+4)[0];
+					if (count > 2 * MS_DIR_COUNT)
+						count = 2 * MS_DIR_COUNT;
+					ms_exits(code + a1reg + 5, count, (code+a1reg+3)[0]);
+				}
+				break;
+
 			case 10: /* Open window commands */
 				switch ((code+a1reg+3)[0])
 				{
@@ -2983,7 +3248,8 @@ void do_line_a(void)
 				case 1: /* Room items */
 				case 2: /* Map */
 				case 3: /* Compass */
-					output_text(not_supported);
+					if (!ms_openwindow((code+a1reg+3)[0]))
+						output_text(not_supported);
 					break;
 				}
 				break;
@@ -3012,7 +3278,12 @@ void do_line_a(void)
 			break;
 
 		case 3:	/* A0E0 */
-			/* printf("A0E0 stubbed\n"); */
+			/* Magnetic Windows: d1 = 2 or 3 says that the carried items or
+			   the room items window is out of date (d0 = the object that
+			   moved). */
+			if (version == 4 && (read_reg(1, 2) == 2 || read_reg(1, 2) == 3))
+				ms_itemschanged((type8)(read_reg(1, 2) == 2 ?
+					MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
 			break;
 
 		case 4:	/* A0E1 Read from keyboard to (A1), status in D1 (0 for ok) */
@@ -3023,7 +3294,10 @@ void do_line_a(void)
 			tmp16 = 0;
 			do
 			{
-				if (!(l1c = ms_getchar(1)))
+				l1c = ms_getchar(1);
+				if (request_code)
+					break;
+				if (!l1c)
 				{
 					if ((l1c = ms_undo()) != 0)
 						output_text(undo_ok);
@@ -3053,6 +3327,21 @@ void do_line_a(void)
 				}
 			}
 			while (l1c != '\n' && tmp16 < 256);
+			if (request_code)
+			{
+				/* As the original interpreters do it: the data goes to
+				   (A1) with its last byte cleared, A1 is moved past it
+				   and D1 has the kind of request, where 0 is a line. */
+				if (request_length)
+				{
+					memcpy(str, request_data, request_length);
+					str[request_length - 1] = 0;
+				}
+				write_reg(8 + 1, 2, tmp32 + request_length);
+				write_reg(1, 2, request_code);
+				request_code = 0;
+				break;
+			}
 			write_reg(8 + 1, 2, tmp32 + tmp16 - 1);
 			if (tmp16 != 256 && tmp16 != 1)
 				write_reg(1, 1, 0);

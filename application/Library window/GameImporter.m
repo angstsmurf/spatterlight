@@ -50,6 +50,15 @@ extern NSArray *gGameFileTypes;
 // the caller frees, or NULL if the file set is not a readable AGT game.
 extern char *agt_copy_ifid_for_file(const char *path);
 
+// Identifies a Magnetic Scrolls game on its original media from any of its
+// files: the MS-DOS resource files of a Magnetic Windows game (Wonderland,
+// the Magnetic Scrolls Collection), the picture files of an earlier MS-DOS
+// release or a Commodore 64 disk image. Implemented in terps/magnetic/Generic/loaders.c (linked into the
+// app). Writes the IFID and the path of the file that stands for the whole
+// set: its TWO file, DISK1.PIX or the first disk image.
+extern int ms_identify_original(const char *path, char *ifid, size_t ifid_size,
+                                char *game_path, size_t game_path_size, const char **title);
+
 @implementation GameImporter
 
 // agt_copy_ifid_for_file() runs the AGT reader, which uses global state and is
@@ -64,6 +73,21 @@ extern char *agt_copy_ifid_for_file(const char *path);
         free(raw);
         return ifid.length ? ifid : nil;
     }
+}
+
+//! For a file of a Magnetic Scrolls game on its original media, the game's
+//! IFID, with path changed to the file that stands for the whole set, and
+//! title set to the game's name: the file is named the same for every game.
++ (nullable NSString *)identifyMagneticScrollsFile:(NSString * _Nonnull * _Nonnull)path title:(NSString * _Nullable * _Nonnull)title {
+    char ifid[32];
+    char gamePath[PATH_MAX];
+    const char *name = NULL;
+    if (!ms_identify_original((*path).fileSystemRepresentation, ifid, sizeof(ifid), gamePath, sizeof(gamePath), &name))
+        return nil;
+    if (name)
+        *title = @(name);
+    *path = [[NSFileManager defaultManager] stringWithFileSystemRepresentation:gamePath length:strlen(gamePath)];
+    return @(ifid);
 }
 
 - (instancetype)initWithTableViewController:(TableViewController *)tableViewController {
@@ -363,9 +387,10 @@ void ReportImportFailure(NSString *title, NSString *info) {
             @"gam": [NSSet setWithObjects:@"tads2", nil],
             @"msa": [NSSet setWithObjects:@"sagaplus", nil],
             @"st":  [NSSet setWithObjects:@"sagaplus", nil],
-            @"d64": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", nil],
-            @"dsk": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"comprehend", nil],
-            @"woz": [NSSet setWithObjects:@"scott", @"sagaplus", @"comprehend", @"zcode", nil],
+            @"d64": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"magscrolls", nil],
+            @"dsk": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"comprehend", @"magscrolls", nil],
+            @"woz": [NSSet setWithObjects:@"scott", @"sagaplus", @"comprehend", @"zcode", @"magscrolls", nil],
+            @"adf": [NSSet setWithObjects:@"magscrolls", nil],
             @"exe": [NSSet setWithObjects:@"comprehend", nil],
         };
     });
@@ -388,6 +413,8 @@ void ReportImportFailure(NSString *title, NSString *info) {
 - (nullable Game *)importGame:(NSString*)path inContext:(NSManagedObjectContext *)context reportFailure:(BOOL)report hide:(BOOL)hide {
     NSString *ifid = nil;
     NSString *formatStr = nil;
+    // A game's name, where the importer knows it and the file name says nothing
+    NSString *knownTitle = nil;
 
     NSString *extension = path.pathExtension.lowercaseString;
 
@@ -396,8 +423,9 @@ void ReportImportFailure(NSString *title, NSString *info) {
     // path pointing at the original .D$$ -- the agility terp loads the file
     // set in place (its siblings are reachable through the folder-level
     // sandbox access granted at launch). babel only understands AGX, so for
-    // the direct path we skip the babel identification below.
-    BOOL directAGT = NO;
+    // the direct path we skip the babel identification below. The same goes
+    // for Magnetic Windows resource files.
+    BOOL identifiedInProcess = NO;
 
     if ([extension isEqualToString: @"d$$"]) {
         ifid = [GameImporter identifyAGTFile:path];
@@ -411,7 +439,54 @@ void ReportImportFailure(NSString *title, NSString *info) {
             return nil;
         }
         formatStr = @"agt";
-        directAGT = YES;
+        identifiedInProcess = YES;
+    }
+
+    // Magnetic Windows games (Wonderland and the Magnetic Scrolls Collection
+    // for MS-DOS) are likewise played from their original resource files,
+    // which the magnetic terp converts in memory. A game is a set of files
+    // (ONE, TWO.RSC, THREE.RSC ... or CONE.RSC, CTWO.RSC ...), stored in the
+    // library as its TWO file whichever member was added. The earlier
+    // MS-DOS releases (The Pawn to Myth) keep their pictures in DISK1.PIX
+    // and DISK2.PIX next to numbered game files without extensions (PAWN1,
+    // PAWN2 ...); they are stored as DISK1.PIX.
+    if ([extension isEqualToString:@"rsc"] || [extension isEqualToString:@"pix"]) {
+        NSString *memberPath = path;
+        ifid = [GameImporter identifyMagneticScrollsFile:&path title:&knownTitle];
+        if (!ifid) {
+            if (report) {
+                ReportImportFailure(NSLocalizedString(@"Could not read game.", @"Could not read game."),
+                                    NSLocalizedString(@"This file is not part of a known Magnetic Scrolls game.", @"This file is not part of a known Magnetic Scrolls game."));
+            } else {
+                NSLog(@"%@ is not part of a known Magnetic Scrolls game.", memberPath.lastPathComponent);
+            }
+            return nil;
+        }
+        // When a whole folder is added, its other members would only add
+        // the same game again.
+        if (!report && ![path isEqualToString:memberPath])
+            return nil;
+        formatStr = @"magscrolls";
+        identifiedInProcess = YES;
+    }
+
+    // The Commodore 64, Amstrad CPC, Atari 8-bit and Apple II releases are
+    // played from their disk images. Many other games come as such images too, so
+    // the file is only claimed if it holds one of the games. A game on two
+    // disk sides is stored as the image whose name comes first; both must
+    // be in the same folder.
+    if ([extension isEqualToString:@"d64"] || [extension isEqualToString:@"dsk"] ||
+        [extension isEqualToString:@"atr"] || [extension isEqualToString:@"woz"] ||
+        [extension isEqualToString:@"adf"]) {
+        NSString *memberPath = path;
+        NSString *magneticIfid = [GameImporter identifyMagneticScrollsFile:&path title:&knownTitle];
+        if (magneticIfid) {
+            if (!report && ![path isEqualToString:memberPath])
+                return nil;
+            ifid = magneticIfid;
+            formatStr = @"magscrolls";
+            identifiedInProcess = YES;
+        }
     }
 
     if (![gGameFileTypes containsObject:extension]) {
@@ -442,7 +517,7 @@ void ReportImportFailure(NSString *title, NSString *info) {
         // the IFmd chunk, and the scarier terp plays the Blorb directly.
     }
 
-    if (!directAGT && ![self identifyWithBabel:path report:report format:&formatStr ifid:&ifid])
+    if (!identifiedInProcess && ![self identifyWithBabel:path report:report format:&formatStr ifid:&ifid])
         return nil;
 
     if (![self isSupportedFormat:formatStr extension:extension data:fileData]) {
@@ -461,7 +536,7 @@ void ReportImportFailure(NSString *title, NSString *info) {
 
     Game __block *game;
     [context performBlockAndWait:^{
-        game = [self insertGameAtPath:path ifid:ifid format:formatStr hash:hash data:fileData blorb:blorb hide:hide inContext:context];
+        game = [self insertGameAtPath:path ifid:ifid format:formatStr title:knownTitle hash:hash data:fileData blorb:blorb hide:hide inContext:context];
     }];
 
     return game;
@@ -469,7 +544,7 @@ void ReportImportFailure(NSString *title, NSString *info) {
 
 //! Creates or updates the Game and Metadata objects of an identified game
 //! file. Runs on the context's queue.
-- (Game *)insertGameAtPath:(NSString *)path ifid:(NSString *)ifid format:(NSString *)formatStr hash:(NSString *)hash data:(NSData *)fileData blorb:(nullable Blorb *)blorb hide:(BOOL)hide inContext:(NSManagedObjectContext *)context {
+- (Game *)insertGameAtPath:(NSString *)path ifid:(NSString *)ifid format:(NSString *)formatStr title:(nullable NSString *)knownTitle hash:(NSString *)hash data:(NSData *)fileData blorb:(nullable Blorb *)blorb hide:(BOOL)hide inContext:(NSManagedObjectContext *)context {
     // We really should check if there is a game-less metadata object that we can use here
     // but we skip this for now.
     Metadata *metadata = [Fetches fetchMetadataForHash:hash inContext:context];
@@ -493,7 +568,7 @@ void ReportImportFailure(NSString *title, NSString *info) {
     if (!metadata.format)
         metadata.format = formatStr;
     if (metadata.title.length == 0) {
-        metadata.title = path.lastPathComponent;
+        metadata.title = knownTitle.length ? knownTitle : path.lastPathComponent;
     }
 
     if (blorb.metaData) {

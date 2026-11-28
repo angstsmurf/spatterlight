@@ -399,6 +399,160 @@ type8 ms_showhints(struct ms_hint * hints);
 void ms_playmusic(type8 * midi_data, type32 length, type16 tempo);
 
 /****************************************************************************\
+* The Magnetic Windows games (Wonderland and the Collection) drove a
+* front end with separate windows for a compass, a map and the objects
+* carried and in the room. The game tells the front end what it needs to
+* know to draw them; the functions below pass that on to the port.
+\****************************************************************************/
+
+/****************************************************************************\
+* Function: ms_exits
+*
+* Purpose: Reports the exits of the room the player is in. Called when the
+*          player enters a room and when the exits of the room change.
+*
+* Parameter:    type8 * exits           count pairs of bytes: a direction
+*                                       (MS_DIR_*) and the number of the
+*                                       room it leads to. One more byte follows
+*                                       the pairs: not 0 if the room has
+*                                       a picture
+*               type8   count           the number of pairs
+*               type8   room            the number of the room
+\****************************************************************************/
+
+#define MS_DIR_N   0
+#define MS_DIR_NE  1
+#define MS_DIR_E   2
+#define MS_DIR_SE  3
+#define MS_DIR_S   4
+#define MS_DIR_SW  5
+#define MS_DIR_W   6
+#define MS_DIR_NW  7
+#define MS_DIR_UP  8
+#define MS_DIR_DOWN 9
+#define MS_DIR_IN  10
+#define MS_DIR_OUT 11
+#define MS_DIR_COUNT 12
+
+void ms_exits(const type8 * exits, type8 count, type8 room);
+
+/****************************************************************************\
+* Function: ms_openwindow
+*
+* Purpose: The player asked for one of the Magnetic Windows windows.
+*
+* Parameter:    type8   window          MS_WINDOW_*
+*
+* Return value: 0 if the port has no such window; the emulator then prints
+*               a message saying so
+\****************************************************************************/
+
+#define MS_WINDOW_INVENTORY 0
+#define MS_WINDOW_ROOM      1
+#define MS_WINDOW_MAP       2
+#define MS_WINDOW_COMPASS   3
+
+type8 ms_openwindow(type8 window);
+
+/****************************************************************************\
+* Function: ms_picture_name
+*
+* Purpose: Gives the name of a picture of a Magnetic Windows game.
+*
+* Parameter:    type32  c               the number passed to ms_showpic
+*
+* Return value: the name, or 0 for a game with numbered pictures
+\****************************************************************************/
+
+const char *ms_picture_name(type32 c);
+
+/****************************************************************************\
+* Function: ms_items
+*
+* Purpose: Lists the things the player carries or wears, or the things in
+*          a room, for the item windows of a Magnetic Windows game. The
+*          list is read from the game's object table, the way the original
+*          front end did: the game only says when a window is out of date.
+*          Things inside or on other things are left out.
+*
+* Parameter:    type8   list            MS_ITEMS_*
+*               type16  room            the room, for MS_ITEMS_ROOM (the
+*                                       one last given to ms_exits)
+*               type16  *items          receives the object numbers
+*               type16  max             room in items
+*
+* Return value: the number of objects written, 0 if the game has no such
+*               lists
+\****************************************************************************/
+
+#define MS_ITEMS_CARRIED 0
+#define MS_ITEMS_WORN    1
+#define MS_ITEMS_ROOM    2
+
+type16 ms_items(type8 list, type16 room, type16 * items, type16 max);
+
+/****************************************************************************\
+* Function: ms_item_name
+*
+* Purpose: Gives the noun the game's dictionary has for an object, such as
+*          "pear". It is the word a command can use for the object.
+*
+* Parameter:    type16  item            object number, from ms_items
+*               char    *name           receives the name
+*               type16  size            room in name
+*
+* Return value: 1 if there is a name, otherwise 0
+\****************************************************************************/
+
+type8 ms_item_name(type16 item, char * name, type16 size);
+
+/****************************************************************************\
+* Function: ms_itemschanged
+*
+* Purpose: The game reports that the item list of a window has changed
+*          (optional; the lists can also be read again before each prompt)
+*
+* Parameter:    type8   window          MS_WINDOW_INVENTORY or MS_WINDOW_ROOM
+\****************************************************************************/
+
+void ms_itemschanged(type8 window);
+
+/****************************************************************************\
+* Function: ms_room_visited
+*
+* Purpose: Tell whether the player has been in a room (Magnetic Windows
+*          games), going by the game's own record, which saved games keep
+*
+* Parameter:    type16  room            Room number, as given to ms_exits
+*
+* Return value: 1 if the player has been there, otherwise 0
+\****************************************************************************/
+
+type8 ms_room_visited(type16 room);
+
+/****************************************************************************\
+* Function: ms_request
+*
+* Purpose: Give a Magnetic Windows game a request that is not a line of
+*          text, as its windows do. The interface calls this while the game
+*          waits in ms_getchar() and then returns '\n' from it; the request
+*          takes the place of the line.
+*
+* Parameters:   type8   code            Kind of request, MS_REQUEST_*
+*               type8*  data            Its data
+*               type16  length          Length of the data, at most 16; the
+*                                       last byte is replaced by a zero
+*
+* Return value: 1 if the request was taken, otherwise 0
+\****************************************************************************/
+
+/* Show the picture of a room of the map: the room number as a big-endian
+   word and a third byte. */
+#define MS_REQUEST_VIEW_GRAPHIC 0x27
+
+type8 ms_request(type8 code, const type8 * data, type16 length);
+
+/****************************************************************************\
 * Function: ms_init
 *
 * Purpose: Loads the interpreter with a game
@@ -416,6 +570,21 @@ void ms_playmusic(type8 * midi_data, type32 length, type16 tempo);
 \****************************************************************************/
 
 type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndname);
+
+/****************************************************************************\
+* Function: ms_init_mem
+*
+* Purpose: As ms_init, but the game is given as memory blocks in the .mag,
+*          .gfx, .hnt and .snd formats, for example built by a loader for
+*          original disk images. The emulator copies what it keeps, so the
+*          caller may free the blocks afterwards. Any block except mag may
+*          be 0. mag == 0 restarts the current game, like ms_init(0, ...).
+*
+* Return:       as ms_init
+\****************************************************************************/
+
+type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfx, type32 gfx_size,
+	const type8 * hnt, type32 hnt_size, const type8 * snd, type32 snd_size);
 
 /****************************************************************************\
 * Function: ms_rungame

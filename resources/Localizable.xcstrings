@@ -2464,6 +2464,9 @@
         }
       }
     },
+    "This file is not part of a known Magnetic Scrolls game." : {
+      "comment" : "This file is not part of a known Magnetic Scrolls game."
+    },
     "This game is in Trash." : {
       "comment" : "This game is in Trash.",
       "localizations" : {

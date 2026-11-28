@@ -46,6 +46,8 @@
 #include <stddef.h>
 
 #include "defs.h"
+#include "loaders.h"
+#include "../../common_utils/rgbsurface.h"
 
 #include "glk.h"
 
@@ -465,6 +467,27 @@ gms_gameid_read_uint32 (int offset, FILE *stream)
 
 
 /*
+ * gms_gameid_identify_header()
+ *
+ * As gms_gameid_identify_game(), but from the first 42 bytes of the game
+ * text, for games built in memory from original media.
+ */
+static void
+gms_gameid_identify_header (const type8 *header)
+{
+  type32 undo_size, undo_pc;
+  gms_game_tableref_t game;
+
+  undo_size = (type32) header[0x22] << 24 | header[0x23] << 16
+              | header[0x24] << 8 | header[0x25];
+  undo_pc = (type32) header[0x26] << 24 | header[0x27] << 16
+            | header[0x28] << 8 | header[0x29];
+  game = gms_gameid_lookup_game (undo_size, undo_pc);
+  gms_gameid_game_name = game ? game->name : NULL;
+}
+
+
+/*
  * gms_gameid_identify_game()
  *
  * Identify a game from its text file header, and cache the game's name for
@@ -690,6 +713,7 @@ static type16 gms_graphics_width = 0,
               gms_graphics_palette[GMS_PALETTE_SIZE]; /* = { 0, ... }; */
 static type8 gms_graphics_animated = FALSE;
 static type32 gms_graphics_picture = 0;
+static char gms_graphics_picture_name[16] = "";
 
 /*
  * Flags set on new picture, and on resize or arrange events, and a flag
@@ -2372,6 +2396,17 @@ ms_showpic (type32 picture, type8 mode)
   /* Note the last thing passed to ms_extract, in case of graphics restarts. */
   gms_graphics_picture = picture;
 
+  /*
+   * Keep the name of a Magnetic Windows picture for looking up clicks on
+   * it.  The game reuses the memory the name is in for its next request.
+   */
+  {
+    const char *name = ms_picture_name (picture);
+
+    snprintf (gms_graphics_picture_name, sizeof (gms_graphics_picture_name),
+              "%s", name ? name : "");
+  }
+
   /* Calculate the picture size, and the CRC for the bitmap data. */
   picture_bytes = width * height * sizeof (*bitmap);
   crc = gms_get_buffer_crc (bitmap, picture_bytes);
@@ -2605,6 +2640,12 @@ ms_statuschar (type8 c)
 }
 
 
+/* The compass shares the status window; see the compass functions below. */
+enum { GMS_COMPASS_ROWS = 3, GMS_COMPASS_WIDTH = 14 };
+static int gms_compass_is_shown (void);
+static void gms_compass_draw (glui32 width, glui32 height);
+static void gms_hint_redraw (void);
+
 /*
  * gms_status_update()
  *
@@ -2627,8 +2668,11 @@ gms_status_update (void)
 
 #ifdef GARGLK
       glk_set_style(style_User1);
-      for (glui32 index = 0; index < width; index++) {
-        glk_put_char (' ');
+      for (glui32 row = 0; row < height; row++) {
+        glk_window_move_cursor (gms_status_window, 0, row);
+        for (glui32 index = 0; index < width; index++) {
+          glk_put_char (' ');
+        }
       }
       glk_window_move_cursor (gms_status_window, 1, 0);
 #endif
@@ -2664,6 +2708,8 @@ gms_status_update (void)
           glk_put_string (game_name ? (char *) game_name
                                     : "Glk Magnetic version 2.3.1");
         }
+
+      gms_compass_draw (width, height);
 
       glk_set_window (gms_main_window);
     }
@@ -2778,10 +2824,1455 @@ gms_status_redraw (void)
        */
       parent = glk_window_get_parent (gms_status_window);
       glk_window_set_arrangement (parent,
-                                  winmethod_Above | winmethod_Fixed, 1, NULL);
+                                  winmethod_Above | winmethod_Fixed,
+                                  gms_compass_is_shown ()
+                                  ? GMS_COMPASS_ROWS : 1, NULL);
 
       gms_status_update ();
     }
+}
+
+
+/*---------------------------------------------------------------------*/
+/*  Glk port compass and picture click functions                       */
+/*---------------------------------------------------------------------*/
+
+/*
+ * The Magnetic Windows games tell the interpreter the exits of the room the
+ * player is in, for the compass window of the original front end.  Here the
+ * compass is three rows at the right of the status window:
+ *
+ *   NW N NE  U In
+ *    W + E
+ *   SW S SE  D Out
+ *
+ * Directions that lead nowhere show as dots, or for up, down, in and out,
+ * not at all.  Where the Glk library has hyperlinks, the directions can be
+ * clicked to go that way.
+ *
+ * Wonderland also lists the things in each picture and where they are; a
+ * click on one examines it, where the library reports mouse clicks in
+ * graphics windows.
+ */
+typedef struct {
+  int direction;            /* MS_DIR_* */
+  int row, column;          /* Position in the compass */
+  const char *label;
+  int dot_column;           /* Where the dot goes if no exit, -1 for none */
+  const char *command;      /* What a click types */
+} gms_compass_cell_t;
+
+static const gms_compass_cell_t GMS_COMPASS_CELLS[] = {
+  {MS_DIR_NW,   0,  0, "NW",   1, "northwest"},
+  {MS_DIR_N,    0,  3, "N",    3, "north"},
+  {MS_DIR_NE,   0,  5, "NE",   5, "northeast"},
+  {MS_DIR_UP,   0,  9, "U",   -1, "up"},
+  {MS_DIR_IN,   0, 11, "In",  -1, "in"},
+  {MS_DIR_W,    1,  1, "W",    1, "west"},
+  {MS_DIR_E,    1,  5, "E",    5, "east"},
+  {MS_DIR_SW,   2,  0, "SW",   1, "southwest"},
+  {MS_DIR_S,    2,  3, "S",    3, "south"},
+  {MS_DIR_SE,   2,  5, "SE",   5, "southeast"},
+  {MS_DIR_DOWN, 2,  9, "D",   -1, "down"},
+  {MS_DIR_OUT,  2, 11, "Out", -1, "out"}
+};
+enum { GMS_COMPASS_CELL_COUNT
+         = sizeof (GMS_COMPASS_CELLS) / sizeof (GMS_COMPASS_CELLS[0]) };
+
+/* Whether the player wants the compass, and what the game last reported. */
+static int gms_compass_enabled = TRUE,
+           gms_compass_known = FALSE,
+           gms_compass_exits[MS_DIR_COUNT];
+
+/* The game's picture hotspots, from the loader; NULL if none. */
+static type8 *gms_hotspots = NULL;
+static type32 gms_hotspots_size = 0;
+
+
+/*
+ * gms_compass_is_shown()
+ *
+ * Return TRUE if the status window should have room for the compass: the
+ * player has it on and the game has reported exits.
+ */
+static int
+gms_compass_is_shown (void)
+{
+  return gms_compass_enabled && gms_compass_known && gms_status_window;
+}
+
+
+/*
+ * gms_compass_links_possible()
+ *
+ * Return TRUE if the compass directions can be hyperlinks.
+ */
+static int
+gms_compass_links_possible (void)
+{
+  return glk_gestalt (gestalt_Hyperlinks, 0)
+         && glk_gestalt (gestalt_HyperlinkInput, wintype_TextGrid);
+}
+
+
+/*
+ * gms_compass_arrange()
+ *
+ * Give the status window the height it needs with or without the compass.
+ */
+static void
+gms_compass_arrange (void)
+{
+  glui32 width, height, wanted;
+
+  if (!gms_status_window)
+    return;
+
+  wanted = gms_compass_is_shown () ? GMS_COMPASS_ROWS : 1;
+  glk_window_get_size (gms_status_window, &width, &height);
+  if (height != wanted)
+    {
+      glk_window_set_arrangement (glk_window_get_parent (gms_status_window),
+                                  winmethod_Above | winmethod_Fixed,
+                                  wanted, gms_status_window);
+    }
+}
+
+
+/*
+ * gms_compass_draw()
+ *
+ * Draw the compass at the right of the status window, which is the current
+ * output stream and has the given size.  Does nothing if the compass is off
+ * or the window is too small for it and the status text.
+ */
+static void
+gms_compass_draw (glui32 width, glui32 height)
+{
+  int index, links;
+  glui32 left;
+
+  if (!gms_compass_is_shown ()
+      || height < GMS_COMPASS_ROWS || width < 3 * GMS_COMPASS_WIDTH)
+    return;
+
+  left = width - GMS_COMPASS_WIDTH - 1;
+  links = gms_compass_links_possible ();
+
+  glk_window_move_cursor (gms_status_window, left + 3, 1);
+  glk_put_char ('+');
+
+  for (index = 0; index < GMS_COMPASS_CELL_COUNT; index++)
+    {
+      const gms_compass_cell_t *cell = GMS_COMPASS_CELLS + index;
+
+      if (gms_compass_exits[cell->direction])
+        {
+          glk_window_move_cursor (gms_status_window,
+                                  left + cell->column, cell->row);
+          if (links)
+            glk_set_hyperlink (cell->direction + 1);
+          glk_put_string ((char *) cell->label);
+          if (links)
+            glk_set_hyperlink (0);
+        }
+      else if (cell->dot_column >= 0)
+        {
+          glk_window_move_cursor (gms_status_window,
+                                  left + cell->dot_column, cell->row);
+          glk_put_char ('.');
+        }
+    }
+}
+
+
+/*
+ * The items window is a text grid at the right of the main window that
+ * lists what the player carries and wears and what is in the room, in place
+ * of the two icon windows of Magnetic Windows.  The interpreter reads the
+ * lists from the game's object table.  Each name is a hyperlink, where the
+ * library has them, that examines the thing.
+ */
+enum { GMS_ITEMS_WIDTH = 20, GMS_ITEMS_MAX = 64 };
+
+static winid_t gms_items_window = NULL;
+static int gms_items_enabled = FALSE;
+static type16 gms_items_room = 0;
+
+/*
+ * The exits the game has reported for each room, for the map, which like
+ * the original only draws an exit once the game has listed it: a bit for
+ * each direction (MS_DIR_*), and GMS_MAP_EXITS_KNOWN once there has been a
+ * report at all, and GMS_MAP_HAS_PICTURE if the report said that the room
+ * has a picture (the byte after the exits).  This lives outside the game, so after a restore the
+ * rooms visited before it have no report; the map then draws all of their
+ * exits.
+ */
+#define GMS_MAP_EXITS_KNOWN 0x8000
+#define GMS_MAP_HAS_PICTURE 0x4000
+static type16 gms_map_exits[256];
+
+
+/*
+ * gms_items_possible()
+ *
+ * Return TRUE if the game is one that has item lists: a Magnetic Windows
+ * game, which is also the only kind that reports exits.
+ */
+static int
+gms_items_possible (void)
+{
+  return gms_compass_known && gms_main_window;
+}
+
+
+/*
+ * gms_items_arrange()
+ *
+ * Open or close the items window to match the setting.
+ */
+static void
+gms_items_arrange (void)
+{
+  if (gms_items_enabled && gms_items_possible ())
+    {
+      if (!gms_items_window)
+        {
+          gms_items_window = glk_window_open (gms_main_window,
+                                              winmethod_Right
+                                              | winmethod_Fixed,
+                                              GMS_ITEMS_WIDTH,
+                                              wintype_TextGrid, 0);
+        }
+    }
+  else if (gms_items_window)
+    {
+      glk_window_close (gms_items_window, NULL);
+      gms_items_window = NULL;
+    }
+}
+
+
+/*
+ * gms_items_list()
+ *
+ * Print one list of the items window under a heading, starting at the
+ * given row.  Returns the row after the list.
+ */
+static glui32
+gms_items_list (const char *heading, type8 list,
+                glui32 row, glui32 width, glui32 height)
+{
+  type16 items[GMS_ITEMS_MAX], count, index;
+  int links = gms_compass_links_possible ();
+
+  if (row > 0)
+    row++;
+  if (row >= height)
+    return row;
+
+  glk_window_move_cursor (gms_items_window, 0, row++);
+  glk_set_style (style_Subheader);
+  glk_put_string ((char *) heading);
+  glk_set_style (style_Normal);
+
+  count = ms_items (list, gms_items_room, items, GMS_ITEMS_MAX);
+  if (count == 0 && row < height)
+    {
+      glk_window_move_cursor (gms_items_window, 1, row++);
+      glk_put_string ("nothing");
+    }
+  for (index = 0; index < count && row < height; index++)
+    {
+      char name[64];
+
+      if (!ms_item_name (items[index], name, sizeof (name)))
+        continue;
+      if (width > 1 && strlen (name) > width - 1)
+        name[width - 1] = '\0';
+
+      glk_window_move_cursor (gms_items_window, 1, row++);
+      if (links)
+        glk_set_hyperlink (items[index]);
+      glk_put_string (name);
+      if (links)
+        glk_set_hyperlink (0);
+    }
+  return row;
+}
+
+
+/*
+ * gms_items_update()
+ *
+ * Redraw the items window, if it is open.
+ */
+static void
+gms_items_update (void)
+{
+  glui32 width, height, row = 0;
+
+  if (!gms_items_window)
+    return;
+
+  glk_window_get_size (gms_items_window, &width, &height);
+  glk_set_window (gms_items_window);
+  glk_window_clear (gms_items_window);
+
+  row = gms_items_list ("Carrying", MS_ITEMS_CARRIED, row, width, height);
+  row = gms_items_list ("Wearing", MS_ITEMS_WORN, row, width, height);
+  gms_items_list ("Here", MS_ITEMS_ROOM, row, width, height);
+
+  glk_set_window (gms_main_window);
+}
+
+
+/*
+ * gms_click_item()
+ *
+ * Turn a click on a name in the items window into a command.  Return TRUE
+ * if the command buffer, of the given size, was filled.
+ */
+static int
+gms_click_item (glui32 link, char *command, size_t size)
+{
+  char name[64];
+
+  if (link == 0 || link > 0xffff
+      || !ms_item_name ((type16) link, name, sizeof (name)))
+    return FALSE;
+
+  snprintf (command, size, "examine %s", name);
+  return TRUE;
+}
+
+
+/*
+ * ms_itemschanged()
+ *
+ * The game reports that an item list changed.  Nothing to do: the items
+ * window is redrawn before every input line.
+ */
+void
+ms_itemschanged (type8 window)
+{
+  (void) window;
+}
+
+
+/*
+ * ms_exits()
+ *
+ * The game reports the exits of the room the player is in.
+ */
+void
+ms_exits (const type8 *exits, type8 count, type8 room)
+{
+  int index;
+
+  memset (gms_compass_exits, 0, sizeof (gms_compass_exits));
+  for (index = 0; index < count; index++)
+    {
+      /*
+       * A direction that leads back to the room itself is one the game
+       * answers with a message, such as every direction while falling down
+       * Wonderland's well; it isn't a way out.
+       */
+      if (exits[2 * index] < MS_DIR_COUNT && exits[2 * index + 1] != room)
+        gms_compass_exits[exits[2 * index]] = TRUE;
+    }
+  gms_compass_known = TRUE;
+  gms_items_room = room;
+
+  /*
+   * For the map the exits to the sides add up over the visits, and up and
+   * down are those of the latest report, as in the original.
+   */
+  gms_map_exits[room] &= 0xff;
+  gms_map_exits[room] |= GMS_MAP_EXITS_KNOWN;
+  if (exits[2 * count])
+    gms_map_exits[room] |= GMS_MAP_HAS_PICTURE;
+  for (index = 0; index < count; index++)
+    {
+      if (exits[2 * index] <= MS_DIR_DOWN)
+        gms_map_exits[room] |= 1 << exits[2 * index];
+    }
+
+  /* The status window is redrawn before the next input. */
+  gms_compass_arrange ();
+}
+
+
+/*
+ * The map is a graphics window at the right of the main window that draws
+ * Wonderland's map from the game's own tables and room tiles; see loaders.h
+ * for their layout.  It follows the original, as read from the Atari ST
+ * program: all levels share one sheet, the level that covers the whole
+ * sheet is the base, and any other level is a pane laid over the base
+ * around its rooms while the player is on it.  It shows the rooms the
+ * player has been to, the exits the game has reported for them, a frame
+ * around the current room, and the names of the areas reached so far.
+ *
+ * Glk can only fill rectangles, so the map is drawn into a surface of the
+ * shared rasteriser (common_utils/rgbsurface.h), which also has the font
+ * for the names, and the rows that changed are sent to the window.
+ */
+enum {
+  GMS_MAP_TILE = 24, GMS_MAP_STEP = 36,
+  GMS_MAP_PERCENT = 40, GMS_MAP_FRAME = 3, GMS_MAP_NOWHERE = 0xffff,
+  GMS_MAP_ROOMS = 256,
+
+  /* The tiles for a room with stairs up, both ways, and down. */
+  GMS_MAP_TILE_UP = 2, GMS_MAP_TILE_BOTH = 5, GMS_MAP_TILE_DOWN = 6,
+
+  /* The level change action that hides all panes but the one it names. */
+  GMS_MAP_ACTION_KEEP = 4
+};
+static const glui32 GMS_MAP_PAPER = 0x00ffffff,
+                    GMS_MAP_INK = 0x00000000,
+                    GMS_MAP_HERE = 0x00d00000;
+
+static type8 *gms_map = NULL;
+static type32 gms_map_size = 0;
+
+static winid_t gms_map_window = NULL;
+static int gms_map_enabled = FALSE;
+
+/* Where the sheet's origin falls in the window, and the window's size. */
+/*
+ * The levels drawn, from the bottom up, for finding the room at a click:
+ * the base level and the panes over it.
+ */
+static int gms_map_layers[3], gms_map_layer_count = 0;
+
+static int gms_map_x = 0, gms_map_y = 0,
+           gms_map_width = 0, gms_map_height = 0;
+
+/*
+ * The surface being drawn, and the one the window shows.  The second has no
+ * pixels when the window may have lost its contents.
+ */
+static rgbsurf_t gms_map_surface = { 0, 0, NULL },
+                 gms_map_shown = { 0, 0, NULL };
+
+
+/*
+ * gms_map_possible()
+ *
+ * Return TRUE if the game has a map and the library can draw it.
+ */
+static int
+gms_map_possible (void)
+{
+  return gms_map && gms_main_window
+         && glk_gestalt (gestalt_Graphics, 0);
+}
+
+
+/*
+ * gms_map_arrange()
+ *
+ * Open or close the map window to match the setting.
+ */
+static void
+gms_map_arrange (void)
+{
+  if (gms_map_enabled && gms_map_possible ())
+    {
+      if (!gms_map_window)
+        {
+          gms_map_window = glk_window_open (gms_main_window,
+                                            winmethod_Right
+                                            | winmethod_Proportional,
+                                            GMS_MAP_PERCENT,
+                                            wintype_Graphics, 0);
+          if (!gms_map_window)
+            gms_map_enabled = FALSE;
+        }
+    }
+  else if (gms_map_window)
+    {
+      glk_window_close (gms_map_window, NULL);
+      gms_map_window = NULL;
+
+      free (gms_map_surface.px);
+      free (gms_map_shown.px);
+      gms_map_surface.px = gms_map_shown.px = NULL;
+    }
+}
+
+
+/*
+ * gms_map_word()
+ *
+ * Read a little-endian word of a map table.
+ */
+static int
+gms_map_word (const type8 *table)
+{
+  return table[0] | table[1] << 8;
+}
+
+
+/*
+ * gms_map_fill()
+ *
+ * Fill a rectangle given in sheet coordinates.
+ */
+static void
+gms_map_fill (int x, int y, int width, int height, glui32 color)
+{
+  x += gms_map_x;
+  y += gms_map_y;
+  rgbsurf_fill_rect (&gms_map_surface, x, y, x + width, y + height,
+                     color, 255);
+}
+
+
+/*
+ * gms_map_text()
+ *
+ * Write a string of the given length with its top left at x, y of the
+ * sheet, each letter as wide as its shape, on a patch of paper so that it
+ * stays readable across a line.
+ */
+static void
+gms_map_text (const char *text, size_t length, int x, int y)
+{
+  /* The names are placed for letters about 6 pixels wide. */
+  const rgbsurf_font_t *font = &rgbsurf_font5x7;
+  size_t index;
+  int width = 0;
+
+  for (index = 0; index < length; index++)
+    {
+      int columns = rgbsurf_glyph_cols (font, (unsigned char) text[index]);
+
+      width += (columns ? columns : font->w / 2) + 1;
+    }
+  gms_map_fill (x - 1, y - 1, width + 1, font->h + 2, GMS_MAP_PAPER);
+
+  x += gms_map_x;
+  y += gms_map_y;
+  for (index = 0; index < length; index++)
+    {
+      unsigned char c = (unsigned char) text[index];
+      int columns = rgbsurf_glyph_cols (font, c);
+
+      rgbsurf_draw_glyph (&gms_map_surface, font, c, x, y, GMS_MAP_INK, 255);
+      x += (columns ? columns : font->w / 2) + 1;
+    }
+}
+
+
+/*
+ * gms_map_line()
+ *
+ * Draw a line between two points of the sheet.  The map's lines are
+ * horizontal, vertical or at 45 degrees.
+ */
+static void
+gms_map_line (int x1, int y1, int x2, int y2)
+{
+  int dx = abs (x2 - x1), dy = abs (y2 - y1);
+  int steps = dx > dy ? dx : dy, index;
+
+  if (dy == 0)
+    gms_map_fill (x1 < x2 ? x1 : x2, y1, dx + 1, 1, GMS_MAP_INK);
+  else if (dx == 0)
+    gms_map_fill (x1, y1 < y2 ? y1 : y2, 1, dy + 1, GMS_MAP_INK);
+  else
+    {
+      for (index = 0; index <= steps; index++)
+        {
+          gms_map_fill (x1 + (x2 - x1) * index / steps,
+                        y1 + (y2 - y1) * index / steps, 1, 1, GMS_MAP_INK);
+        }
+    }
+}
+
+
+/*
+ * gms_map_mark()
+ *
+ * Draw the mark of an exit that leaves the sheet, with its top left at x, y.
+ * The pictures are those built into the original program, two bytes a row
+ * with the leftmost pixel in the lowest bit: kind 1 is an arrow down a
+ * hole, kind 2 an arrow up a slope and kind 4 an arrow to the right.
+ */
+static void
+gms_map_mark (int kind, int x, int y)
+{
+  static const type8 hole[] = {
+    0x40, 0x00, 0x40, 0x00, 0x40, 0x00, 0x40, 0x00, 0x40, 0x00, 0xfe, 0x0f,
+    0xfc, 0x07, 0xf8, 0x03, 0xfe, 0x0f, 0xe0, 0x00, 0xfc, 0x07, 0x40, 0x00,
+    0xf8, 0x03, 0x40, 0x00, 0xf0, 0x01, 0x40, 0x00, 0xe0, 0x00, 0x40, 0x00,
+    0x00, 0x00
+  };
+  static const type8 slope[] = {
+    0x00, 0x00, 0x02, 0x00, 0x0c, 0x00, 0x4c, 0x00, 0x30, 0x02, 0x30, 0x09,
+    0xc8, 0x04, 0xc0, 0x7f, 0xa0, 0x3f, 0x90, 0x1f, 0xc0, 0x0f, 0xa0, 0x0f,
+    0x80, 0x13, 0x80, 0x09, 0x80, 0x04, 0x00, 0x02, 0x00, 0x01, 0x80, 0x00,
+    0x40, 0x00, 0x20, 0x00, 0x10, 0x00, 0x08, 0x00, 0x04, 0x00
+  };
+  static const type8 right[] = {
+    0x00, 0x03, 0x00, 0x06, 0xff, 0x0f, 0x00, 0x06, 0x00, 0x03
+  };
+  const type8 *bits;
+  int width, height, row, column;
+
+  switch (kind)
+    {
+    case 1: bits = hole; width = 12; height = 19; break;
+    case 2: bits = slope; width = 15; height = 23; break;
+    case 4: bits = right; width = 12; height = 5; break;
+    default: return;
+    }
+
+  for (row = 0; row < height; row++)
+    {
+      int line = bits[2 * row] | bits[2 * row + 1] << 8;
+
+      for (column = 0; column < width; column++)
+        {
+          int start = column;
+
+          while (column < width && (line >> column & 1))
+            column++;
+          if (column > start)
+            gms_map_fill (x + start, y + row, column - start, 1, GMS_MAP_INK);
+        }
+    }
+}
+
+
+/*
+ * gms_map_exit()
+ *
+ * Draw the given record, counted from 1, of the table of exits.
+ */
+static void
+gms_map_exit (const type8 *exits, type32 length, int number)
+{
+  type32 pos = 2;
+
+  while (length - pos >= 8 && length >= 10)
+    {
+      int kind = gms_map_word (exits + pos);
+      type32 points = 0, index;
+
+      if (kind == 0xffff)
+        return;
+      if (kind == 0)
+        {
+          points = (type32) gms_map_word (exits + pos + 4) + 1;
+          if (points > (length - pos - 6) / 4)
+            return;
+        }
+
+      if (--number == 0)
+        {
+          const type8 *point = exits + pos + 6;
+
+          if (kind != 0)
+            {
+              gms_map_mark (kind, (short) gms_map_word (exits + pos + 4),
+                            (short) gms_map_word (exits + pos + 6));
+              return;
+            }
+          for (index = 0; index + 1 < points; index++, point += 4)
+            {
+              gms_map_line ((short) gms_map_word (point),
+                            (short) gms_map_word (point + 2),
+                            (short) gms_map_word (point + 4),
+                            (short) gms_map_word (point + 6));
+            }
+          return;
+        }
+
+      pos += kind == 0 ? 6 + 4 * points : 8;
+    }
+}
+
+
+/*
+ * gms_map_tile()
+ *
+ * Draw the tile of a room with its top left at x, y of the sheet, with a
+ * frame around it for the room the player is in.  A room without a tile
+ * gets an empty box.
+ */
+static void
+gms_map_tile (int tile, int x, int y, int here)
+{
+  const glui32 paper = GMS_MAP_PAPER, ink = GMS_MAP_INK;
+  const type8 *data;
+  type32 length;
+  char name[9];
+  int row, column;
+
+  if (x + gms_map_x - GMS_MAP_FRAME >= gms_map_width
+      || x + gms_map_x + GMS_MAP_TILE + GMS_MAP_FRAME <= 0
+      || y + gms_map_y - GMS_MAP_FRAME >= gms_map_height
+      || y + gms_map_y + GMS_MAP_TILE + GMS_MAP_FRAME <= 0)
+    return;
+
+  if (here)
+    {
+      gms_map_fill (x - GMS_MAP_FRAME, y - GMS_MAP_FRAME,
+                    GMS_MAP_TILE + 2 * GMS_MAP_FRAME,
+                    GMS_MAP_TILE + 2 * GMS_MAP_FRAME, GMS_MAP_HERE);
+    }
+
+  snprintf (name, sizeof (name), "map%d", tile);
+  data = ms_map_table (gms_map, gms_map_size, name, &length);
+  if (!data || length < 6 + 3 * GMS_MAP_TILE
+      || gms_map_word (data) != GMS_MAP_TILE
+      || gms_map_word (data + 2) != GMS_MAP_TILE)
+    {
+      gms_map_fill (x, y, GMS_MAP_TILE, GMS_MAP_TILE, GMS_MAP_INK);
+      gms_map_fill (x + 1, y + 1, GMS_MAP_TILE - 2, GMS_MAP_TILE - 2, paper);
+      return;
+    }
+
+  /* Paint the paper, then each run of ink in each row. */
+  gms_map_fill (x, y, GMS_MAP_TILE, GMS_MAP_TILE, paper);
+  for (row = 0; row < GMS_MAP_TILE; row++)
+    {
+      const type8 *bits = data + 6 + 3 * row;
+      glui32 line = bits[0] | bits[1] << 8 | (glui32) bits[2] << 16;
+
+      for (column = 0; column < GMS_MAP_TILE; column++)
+        {
+          int start = column;
+
+          while (column < GMS_MAP_TILE && (line >> column & 1))
+            column++;
+          if (column > start)
+            gms_map_fill (x + start, y + row, column - start, 1, ink);
+        }
+    }
+}
+
+
+/*
+ * gms_map_areas()
+ *
+ * Write the names of the areas of the given level that the player has
+ * reached: those with a visited room among the rooms listed for them.
+ */
+static void
+gms_map_areas (const type8 *levels, int rooms, int room, int level)
+{
+  const type8 *names, *lists, *places;
+  type32 names_length, lists_length, places_length, pos = 0;
+
+  names = ms_map_table (gms_map, gms_map_size, "mapcdt", &names_length);
+  lists = ms_map_table (gms_map, gms_map_size, "mapcdr", &lists_length);
+  places = ms_map_table (gms_map, gms_map_size, "mapcdo", &places_length);
+  if (!names || !lists || !places)
+    return;
+
+  /* Each list is the area's number, its rooms, and -1. */
+  while (lists_length - pos >= 4 && lists_length >= 4)
+    {
+      int area = gms_map_word (lists + pos), reached = FALSE, index;
+      type32 start = 0, end;
+
+      if (area == 0xffff)
+        break;
+      for (pos += 2; lists_length - pos >= 2; pos += 2)
+        {
+          int listed = gms_map_word (lists + pos);
+
+          if (listed == 0xffff)
+            break;
+          if (listed >= 1 && listed <= rooms && levels[listed - 1] == level
+              && (listed == room || ms_room_visited (listed)))
+            reached = TRUE;
+        }
+      pos += 2;
+      if (!reached || (type32) area * 4 + 4 > places_length)
+        continue;
+
+      /* Find the area's name among the NUL separated ones. */
+      for (index = 0; index < area && start < names_length; start++)
+        {
+          if (names[start] == 0)
+            index++;
+        }
+      for (end = start; end < names_length && names[end]; end++)
+        ;
+      if (end > start)
+        {
+          gms_map_text ((const char *) names + start, end - start,
+                        gms_map_word (places + 4 * area),
+                        gms_map_word (places + 4 * area + 2));
+        }
+    }
+}
+
+
+/*
+ * gms_map_extent()
+ *
+ * Find the rectangle around the rooms of a level, or of all levels if level
+ * is -1, with a tile's width of margin, as the original sizes its panes.
+ * Returns FALSE if there are no such rooms.
+ */
+static int
+gms_map_extent (const type8 *origins, const type8 *levels, int rooms,
+                int level, int *left, int *top, int *right, int *bottom)
+{
+  int index, found = FALSE;
+
+  for (index = 1; index <= rooms; index++)
+    {
+      int x = gms_map_word (origins + 4 * (index - 1)),
+          y = gms_map_word (origins + 4 * (index - 1) + 2);
+
+      if ((level != -1 && levels[index - 1] != level)
+          || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE)
+        continue;
+      if (!found || x - GMS_MAP_TILE < *left)
+        *left = x - GMS_MAP_TILE;
+      if (!found || y - GMS_MAP_TILE < *top)
+        *top = y - GMS_MAP_TILE;
+      if (!found || x + 2 * GMS_MAP_TILE > *right)
+        *right = x + 2 * GMS_MAP_TILE;
+      if (!found || y + 2 * GMS_MAP_TILE > *bottom)
+        *bottom = y + 2 * GMS_MAP_TILE;
+      found = TRUE;
+    }
+  return found;
+}
+
+
+/*
+ * gms_map_kept()
+ *
+ * Return the level whose pane stays up while the player is on the given
+ * level, or -1.  The table of level change actions has a list for each
+ * level, of pairs of an action and a level, ending with 0xff.  The original
+ * runs them on its windows; the one that matters here hides all panes but
+ * the one it names.
+ */
+static int
+gms_map_kept (int level)
+{
+  const type8 *actions;
+  type32 length, pos = 0;
+
+  actions = ms_map_table (gms_map, gms_map_size, "maplca", &length);
+  if (!actions)
+    return -1;
+
+  for (; level > 0 && pos < length; pos++)
+    {
+      if (actions[pos] == 0xff)
+        level--;
+    }
+  for (; length - pos >= 2 && pos < length && actions[pos] != 0xff; pos += 2)
+    {
+      if (actions[pos] == GMS_MAP_ACTION_KEEP)
+        return actions[pos + 1];
+    }
+  return -1;
+}
+
+
+/*
+ * gms_map_stairs()
+ *
+ * Return the tile for a room.  A room the game reports a way up or down
+ * for is drawn with a tile of stairs in place of its own, unless it is one
+ * of those listed as having the stairs in their own tile.
+ */
+static int
+gms_map_stairs (int room, int tile)
+{
+  const type8 *drawn;
+  type32 length, index;
+  int up = gms_map_exits[room] >> MS_DIR_UP & 1,
+      down = gms_map_exits[room] >> MS_DIR_DOWN & 1;
+
+  if (!up && !down)
+    return tile;
+
+  drawn = ms_map_table (gms_map, gms_map_size, "mapsir", &length);
+  for (index = 0; drawn && index < length && drawn[index] != 0xff; index++)
+    {
+      if (drawn[index] == room)
+        return tile;
+    }
+  return up && down ? GMS_MAP_TILE_BOTH
+                    : up ? GMS_MAP_TILE_UP : GMS_MAP_TILE_DOWN;
+}
+
+
+/*
+ * gms_map_layer()
+ *
+ * Draw the visited rooms of a level, the exits reported for them and the
+ * names of its areas.  If pane is TRUE the level first gets a bordered
+ * sheet of its own over what is there.
+ */
+static void
+gms_map_layer (int level, int room, int rooms, int pane)
+{
+  const type8 *origins, *levels, *tiles, *directions, *exits;
+  type32 length, directions_length, exits_length;
+  int index, left = 0, top = 0, right = 0, bottom = 0;
+
+  origins = ms_map_table (gms_map, gms_map_size, "maporg", &length);
+  levels = ms_map_table (gms_map, gms_map_size, "maplev", &length);
+  tiles = ms_map_table (gms_map, gms_map_size, "maptok", &length);
+  directions = ms_map_table (gms_map, gms_map_size, "mapdat",
+                             &directions_length);
+  exits = ms_map_table (gms_map, gms_map_size, "mapexi", &exits_length);
+
+  if (pane && gms_map_extent (origins, levels, rooms, level,
+                              &left, &top, &right, &bottom))
+    {
+      gms_map_fill (left, top, right - left, bottom - top, GMS_MAP_INK);
+      gms_map_fill (left + 1, top + 1, right - left - 2, bottom - top - 2,
+                    GMS_MAP_PAPER);
+    }
+
+  for (index = 1; index <= rooms; index++)
+    {
+      int x = gms_map_word (origins + 4 * (index - 1)),
+          y = gms_map_word (origins + 4 * (index - 1) + 2), direction;
+      int seen = gms_map_exits[index];
+
+      if (levels[index - 1] != level
+          || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
+          || !(index == room || ms_room_visited (index)))
+        continue;
+
+      gms_map_tile (gms_map_stairs (index, tiles[index - 1]),
+                    x, y, index == room);
+
+      if (!directions || !exits
+          || (type32) index * 8 > directions_length)
+        continue;
+      for (direction = 0; direction < 8; direction++)
+        {
+          int number = directions[8 * (index - 1) + direction];
+
+          if (number
+              && (!(seen & GMS_MAP_EXITS_KNOWN) || (seen >> direction & 1)))
+            gms_map_exit (exits, exits_length, number);
+        }
+    }
+
+  gms_map_areas (levels, rooms, room, level);
+}
+
+
+/*
+ * gms_map_paint()
+ *
+ * Draw the map on the surface, which has been cleared.
+ */
+static void
+gms_map_paint (void)
+{
+  const type8 *origins, *levels, *tiles;
+  type32 origins_length, levels_length, tiles_length;
+  int rooms, room = gms_items_room, level, base = -1, kept, index;
+  int left = 0, top = 0, right = 0, bottom = 0;
+  int room_x, room_y;
+
+  gms_map_layer_count = 0;
+
+  origins = ms_map_table (gms_map, gms_map_size, "maporg", &origins_length);
+  levels = ms_map_table (gms_map, gms_map_size, "maplev", &levels_length);
+  tiles = ms_map_table (gms_map, gms_map_size, "maptok", &tiles_length);
+  if (!origins || !levels || !tiles)
+    return;
+
+  rooms = origins_length / 4;
+  if ((type32) rooms > levels_length)
+    rooms = levels_length;
+  if ((type32) rooms > tiles_length)
+    rooms = tiles_length;
+  if (rooms >= GMS_MAP_ROOMS)
+    rooms = GMS_MAP_ROOMS - 1;
+  if (room < 1 || room > rooms)
+    return;
+
+  room_x = gms_map_word (origins + 4 * (room - 1));
+  room_y = gms_map_word (origins + 4 * (room - 1) + 2);
+  if (room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE)
+    return;
+  level = levels[room - 1];
+
+  /*
+   * If the sheet fits in the window it is centered there; otherwise the
+   * player's room is, as far as the sheet's edges allow.
+   */
+  if (!gms_map_extent (origins, levels, rooms, -1,
+                       &left, &top, &right, &bottom))
+    return;
+
+  if (right - left <= gms_map_width)
+    gms_map_x = (gms_map_width - (right - left)) / 2 - left;
+  else
+    {
+      gms_map_x = gms_map_width / 2 - (room_x + GMS_MAP_TILE / 2);
+      if (gms_map_x > -left)
+        gms_map_x = -left;
+      if (gms_map_x < gms_map_width - right)
+        gms_map_x = gms_map_width - right;
+    }
+  if (bottom - top <= gms_map_height)
+    gms_map_y = (gms_map_height - (bottom - top)) / 2 - top;
+  else
+    {
+      gms_map_y = gms_map_height / 2 - (room_y + GMS_MAP_TILE / 2);
+      if (gms_map_y > -top)
+        gms_map_y = -top;
+      if (gms_map_y < gms_map_height - bottom)
+        gms_map_y = gms_map_height - bottom;
+    }
+
+  /* The base is the first level that covers all of the sheet. */
+  for (index = 0; index <= 0xfe && base == -1; index++)
+    {
+      int l = 0, t = 0, r = 0, b = 0;
+
+      if (gms_map_extent (origins, levels, rooms, index, &l, &t, &r, &b)
+          && l == left && t == top && r == right && b == bottom)
+        base = index;
+    }
+  if (base != -1)
+    {
+      gms_map_layer (base, room, rooms, FALSE);
+      gms_map_layers[gms_map_layer_count++] = base;
+    }
+
+  /*
+   * Then the pane that stays up on this level, if the player has been on
+   * its level, and the pane of this level itself.
+   */
+  kept = gms_map_kept (level);
+  if (kept != -1 && kept != base && kept != level)
+    {
+      for (index = 1; index <= rooms; index++)
+        {
+          if (levels[index - 1] == kept && ms_room_visited (index))
+            {
+              gms_map_layer (kept, room, rooms, TRUE);
+              gms_map_layers[gms_map_layer_count++] = kept;
+              break;
+            }
+        }
+    }
+  if (level != base)
+    {
+      gms_map_layer (level, room, rooms, base != -1);
+      gms_map_layers[gms_map_layer_count++] = level;
+    }
+}
+
+
+/*
+ * gms_click_map()
+ *
+ * Turn a click on a room of the map into a command to go there, as a click
+ * does in the original.  That also has a menu on the other mouse button,
+ * with "Go to" and "View graphic", where "Go to" is greyed for the player's
+ * room; Glk has neither, so a click on the player's room is "View graphic",
+ * which has the game show the room's picture.  That is a request to the
+ * game and not a command, so the command is then empty.  Return TRUE if
+ * the command buffer, of the given size, was filled.
+ *
+ * The original passes the game the number of the room, and the game fills
+ * its name into "go to %s."; here the name is the room's word in the
+ * dictionary.
+ */
+static int
+gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
+{
+  const type8 *origins, *levels;
+  type32 origins_length, levels_length;
+  int rooms, layer;
+  char name[64];
+
+  origins = ms_map_table (gms_map, gms_map_size, "maporg", &origins_length);
+  levels = ms_map_table (gms_map, gms_map_size, "maplev", &levels_length);
+  if (!origins || !levels)
+    return FALSE;
+  rooms = origins_length / 4;
+  if ((type32) rooms > levels_length)
+    rooms = levels_length;
+  if (rooms >= GMS_MAP_ROOMS)
+    rooms = GMS_MAP_ROOMS - 1;
+
+  x -= gms_map_x;
+  y -= gms_map_y;
+
+  for (layer = gms_map_layer_count - 1; layer >= 0; layer--)
+    {
+      int level = gms_map_layers[layer], index;
+      int left = 0, top = 0, right = 0, bottom = 0;
+
+      for (index = 1; index <= rooms; index++)
+        {
+          int room_x = gms_map_word (origins + 4 * (index - 1)),
+              room_y = gms_map_word (origins + 4 * (index - 1) + 2);
+
+          if (levels[index - 1] != level
+              || room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE
+              || x < room_x || x >= room_x + GMS_MAP_TILE
+              || y < room_y || y >= room_y + GMS_MAP_TILE
+              || !(index == gms_items_room || ms_room_visited (index)))
+            continue;
+
+          if (index == gms_items_room)
+            {
+              type8 data[3];
+
+              if (!(gms_map_exits[index] & GMS_MAP_HAS_PICTURE))
+                return FALSE;
+
+              data[0] = index >> 8;
+              data[1] = index & 0xff;
+              data[2] = 0;
+              if (!ms_request (MS_REQUEST_VIEW_GRAPHIC, data, sizeof (data)))
+                return FALSE;
+              command[0] = '\0';
+              return TRUE;
+            }
+          if (!ms_item_name ((type16) index, name, sizeof (name)))
+            return FALSE;
+          snprintf (command, size, "go to %s", name);
+          return TRUE;
+        }
+
+      /* A pane hides what is under it. */
+      if (layer > 0
+          && gms_map_extent (origins, levels, rooms, level,
+                             &left, &top, &right, &bottom)
+          && x >= left && x < right && y >= top && y < bottom)
+        return FALSE;
+    }
+  return FALSE;
+}
+
+
+/*
+ * gms_map_span()
+ *
+ * Send a rectangle of the surface to the map window.
+ */
+static void
+gms_map_span (void *context, unsigned int color, int x, int y,
+              int width, int height)
+{
+  (void) context;
+  glk_window_fill_rect (gms_map_window, color, x, y, width, height);
+}
+
+
+/*
+ * gms_map_update()
+ *
+ * Draw the map window, if it is open.  If lost is TRUE the window may no
+ * longer hold what was drawn before, as after a resize, and all of the map
+ * is sent; otherwise only the rows that changed.
+ */
+static void
+gms_map_update (int lost)
+{
+  glui32 width, height;
+  unsigned int *pixels;
+  size_t count, index;
+
+  if (!gms_map_window)
+    return;
+
+  glk_window_get_size (gms_map_window, &width, &height);
+  if (width == 0 || height == 0 || width > 0x4000 || height > 0x4000)
+    return;
+  count = (size_t) width * height;
+
+  pixels = malloc (count * sizeof (*pixels));
+  if (!pixels)
+    return;
+  for (index = 0; index < count; index++)
+    pixels[index] = GMS_MAP_PAPER;
+  gms_map_surface.w = gms_map_width = width;
+  gms_map_surface.h = gms_map_height = height;
+  gms_map_surface.px = pixels;
+
+  gms_map_paint ();
+
+  rgbsurf_send_rects (&gms_map_surface,
+                      lost || !gms_map_shown.px ? NULL : &gms_map_shown,
+                      gms_map_span, NULL);
+
+  free (gms_map_shown.px);
+  gms_map_shown = gms_map_surface;
+  gms_map_surface.px = NULL;
+}
+
+
+/*
+ * ms_openwindow()
+ *
+ * The player asked the game for one of the Magnetic Windows windows.  There
+ * is a compass, and one items window for both the things carried and the
+ * things in the room, and a map if the game has one; asking for one turns it
+ * on or off.
+ */
+type8
+ms_openwindow (type8 window)
+{
+  const char *message;
+
+  if (window == MS_WINDOW_COMPASS && gms_status_window)
+    {
+      gms_compass_enabled = !gms_compass_enabled;
+      gms_compass_arrange ();
+
+      message = gms_compass_enabled ? "[The compass is now on.]\n"
+                                    : "[The compass is now off.]\n";
+    }
+  else if ((window == MS_WINDOW_INVENTORY || window == MS_WINDOW_ROOM)
+           && gms_items_possible ())
+    {
+      gms_items_enabled = !gms_items_enabled;
+      gms_items_arrange ();
+
+      message = gms_items_enabled ? "[The items window is now on.]\n"
+                                  : "[The items window is now off.]\n";
+    }
+  else if (window == MS_WINDOW_MAP && gms_map_possible ())
+    {
+      gms_map_enabled = !gms_map_enabled;
+      gms_map_arrange ();
+
+      message = gms_map_enabled ? "[The map is now on.]\n"
+                                : "[The map is now off.]\n";
+    }
+  else
+    return 0;
+
+  for (; *message; message++)
+    ms_putchar (*message);
+  return 1;
+}
+
+
+/*
+ * gms_click_picture()
+ *
+ * Turn a mouse click at x, y in the graphics window into a command, if
+ * there is something in the picture there.  Return TRUE if the command
+ * buffer, of the given size, was filled.
+ */
+static int
+gms_click_picture (glsi32 x, glsi32 y, char *command, size_t size)
+{
+  glui32 window_width, window_height;
+  char name[64];
+  int pixel = gms_graphics_pixel;
+
+  if (!gms_hotspots || !gms_graphics_window || !gms_graphics_are_displayed ()
+      || gms_graphics_width == 0 || gms_graphics_height == 0 || pixel < 1
+      || !gms_graphics_picture_name[0])
+    return FALSE;
+
+  /* The picture is centered in the window, each pixel a square. */
+  glk_window_get_size (gms_graphics_window, &window_width, &window_height);
+  x -= ((int) window_width - gms_graphics_width * pixel) / 2;
+  y -= ((int) window_height - gms_graphics_height * pixel) / 2;
+  if (x < 0 || y < 0
+      || x >= gms_graphics_width * pixel || y >= gms_graphics_height * pixel)
+    return FALSE;
+
+  if (!ms_hotspot_at (gms_hotspots, gms_hotspots_size,
+                      gms_graphics_picture_name,
+                      x / pixel, y / pixel, name, sizeof (name)))
+    return FALSE;
+
+  snprintf (command, size, "examine %s", name);
+  return TRUE;
+}
+
+
+/*
+ * gms_click_compass()
+ *
+ * Turn a click on a compass hyperlink into a command.  Return TRUE if the
+ * command buffer, of the given size, was filled.
+ */
+static int
+gms_click_compass (glui32 link, char *command, size_t size)
+{
+  int index;
+
+  for (index = 0; index < GMS_COMPASS_CELL_COUNT; index++)
+    {
+      if ((glui32) GMS_COMPASS_CELLS[index].direction + 1 == link)
+        {
+          snprintf (command, size, "%s", GMS_COMPASS_CELLS[index].command);
+          return TRUE;
+        }
+    }
+  return FALSE;
+}
+
+
+/*
+ * gms_read_line()
+ *
+ * Read a line from the main window into the buffer, which gets a
+ * terminating NUL.  A click on the compass, on a name in the items window
+ * or on something in the picture ends the input with the command for it instead, replacing anything typed.
+ *
+ * So that a clicked command shows at the prompt like a typed one, the
+ * library's echo of the line is turned off and the line printed here, if
+ * the library can do that; otherwise the command follows on a new line.
+ */
+static void
+gms_read_line (char *buffer, size_t size)
+{
+  int mouse, links, items, echo;
+  int mouse_requested = FALSE, link_requested = FALSE;
+  int item_requested = FALSE, clicked = FALSE;
+  int map = FALSE, map_requested = FALSE;
+  event_t event;
+
+  gms_items_arrange ();
+  gms_items_update ();
+  gms_map_arrange ();
+  gms_map_update (FALSE);
+
+  mouse = gms_hotspots && gms_graphics_window
+          && gms_graphics_are_displayed ()
+          && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
+  links = gms_compass_is_shown () && gms_compass_links_possible ();
+  items = gms_items_window && gms_compass_links_possible ();
+  map = gms_map_window != NULL
+        && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
+  echo = (mouse || links || items || map)
+         && glk_gestalt (gestalt_LineInputEcho, 0);
+
+  if (echo)
+    glk_set_echo_line_event (gms_main_window, 0);
+  glk_request_line_event (gms_main_window, buffer, size - 1, 0);
+
+  for (;;)
+    {
+      if (mouse && !mouse_requested)
+        {
+          glk_request_mouse_event (gms_graphics_window);
+          mouse_requested = TRUE;
+        }
+      if (map && !map_requested)
+        {
+          glk_request_mouse_event (gms_map_window);
+          map_requested = TRUE;
+        }
+      if (links && !link_requested)
+        {
+          glk_request_hyperlink_event (gms_status_window);
+          link_requested = TRUE;
+        }
+      if (items && !item_requested)
+        {
+          glk_request_hyperlink_event (gms_items_window);
+          item_requested = TRUE;
+        }
+
+      glk_select (&event);
+
+      switch (event.type)
+        {
+        case evtype_Arrange:
+        case evtype_Redraw:
+          gms_status_redraw ();
+          gms_hint_redraw ();
+          gms_graphics_paint ();
+          gms_items_update ();
+          gms_map_update (TRUE);
+          break;
+
+        case evtype_Timer:
+          gms_graphics_timeout ();
+          break;
+
+        case evtype_MouseInput:
+          if (event.win == gms_map_window && map)
+            {
+              map_requested = FALSE;
+              clicked = gms_click_map (event.val1, event.val2, buffer, size);
+            }
+          else if (event.win == gms_graphics_window)
+            {
+              mouse_requested = FALSE;
+              clicked = gms_click_picture (event.val1, event.val2,
+                                           buffer, size);
+            }
+          break;
+
+        case evtype_Hyperlink:
+          if (event.win == gms_status_window)
+            {
+              link_requested = FALSE;
+              clicked = gms_click_compass (event.val1, buffer, size);
+            }
+          else if (event.win == gms_items_window)
+            {
+              item_requested = FALSE;
+              clicked = gms_click_item (event.val1, buffer, size);
+            }
+          break;
+        }
+
+      if (clicked || event.type == evtype_LineInput)
+        break;
+    }
+
+  if (clicked)
+    {
+      /*
+       * Cancelling stores what was typed so far in the buffer, so the
+       * command is built in a second one and copied over afterwards.
+       */
+      char command[80];
+
+      snprintf (command, sizeof (command), "%s", buffer);
+      glk_cancel_line_event (gms_main_window, NULL);
+      snprintf (buffer, size, "%s", command);
+    }
+  else
+    {
+      assert (event.val1 <= size - 1);
+      buffer[event.val1] = '\0';
+    }
+
+  if (mouse_requested)
+    glk_cancel_mouse_event (gms_graphics_window);
+  if (map_requested)
+    glk_cancel_mouse_event (gms_map_window);
+  if (link_requested)
+    glk_cancel_hyperlink_event (gms_status_window);
+  if (item_requested)
+    glk_cancel_hyperlink_event (gms_items_window);
+
+  if (echo || clicked)
+    {
+      glk_set_style (style_Input);
+      glk_put_string (buffer);
+      glk_set_style (style_Normal);
+      glk_put_char ('\n');
+    }
+  if (echo)
+    glk_set_echo_line_event (gms_main_window, 1);
 }
 
 
@@ -4559,6 +6050,174 @@ gms_command_gamma (const char *argument)
 
 
 /*
+ * gms_command_compass()
+ *
+ * Show or hide the compass in the status window.
+ */
+static void
+gms_command_compass (const char *argument)
+{
+  assert (argument);
+
+  if (!gms_status_window)
+    {
+      gms_normal_string ("The Glk compass is not available.\n");
+      return;
+    }
+
+  if (gms_strcasecmp (argument, "on") == 0
+      || gms_strcasecmp (argument, "off") == 0)
+    {
+      int enable = gms_strcasecmp (argument, "on") == 0;
+
+      if (gms_compass_enabled == enable)
+        {
+          gms_normal_string ("The Glk compass is already ");
+          gms_normal_string (enable ? "on.\n" : "off.\n");
+          return;
+        }
+
+      gms_compass_enabled = enable;
+      gms_compass_arrange ();
+
+      gms_normal_string ("The Glk compass is now ");
+      gms_normal_string (enable ? "on.\n" : "off.\n");
+      if (enable && !gms_compass_known)
+        {
+          gms_normal_string ("It appears once the game reports a room's"
+                             " exits; only Wonderland and the Magnetic"
+                             " Scrolls Collection games do.\n");
+        }
+    }
+
+  else if (strlen (argument) == 0)
+    {
+      gms_normal_string ("The Glk compass is ");
+      gms_normal_string (gms_compass_enabled ? "on" : "off");
+      gms_normal_string (".\n");
+    }
+
+  else
+    {
+      gms_normal_string ("The Glk compass can be ");
+      gms_standout_string ("on");
+      gms_normal_string (", or ");
+      gms_standout_string ("off");
+      gms_normal_string (".\n");
+    }
+}
+
+
+/*
+ * gms_command_items()
+ *
+ * Show or hide the items window.
+ */
+static void
+gms_command_items (const char *argument)
+{
+  assert (argument);
+
+  if (!gms_items_possible ())
+    {
+      gms_normal_string ("The Glk items window is not available; only"
+                         " Wonderland and the Magnetic Scrolls Collection"
+                         " games have one.\n");
+      return;
+    }
+
+  if (gms_strcasecmp (argument, "on") == 0
+      || gms_strcasecmp (argument, "off") == 0)
+    {
+      int enable = gms_strcasecmp (argument, "on") == 0;
+
+      if (gms_items_enabled == enable)
+        {
+          gms_normal_string ("The Glk items window is already ");
+          gms_normal_string (enable ? "on.\n" : "off.\n");
+          return;
+        }
+
+      gms_items_enabled = enable;
+      gms_items_arrange ();
+
+      gms_normal_string ("The Glk items window is now ");
+      gms_normal_string (enable ? "on.\n" : "off.\n");
+    }
+
+  else if (strlen (argument) == 0)
+    {
+      gms_normal_string ("The Glk items window is ");
+      gms_normal_string (gms_items_enabled ? "on" : "off");
+      gms_normal_string (".\n");
+    }
+
+  else
+    {
+      gms_normal_string ("The Glk items window can be ");
+      gms_standout_string ("on");
+      gms_normal_string (", or ");
+      gms_standout_string ("off");
+      gms_normal_string (".\n");
+    }
+}
+
+
+/*
+ * gms_command_map()
+ *
+ * Show or hide the map.
+ */
+static void
+gms_command_map (const char *argument)
+{
+  assert (argument);
+
+  if (!gms_map_possible ())
+    {
+      gms_normal_string ("The Glk map is not available; only Wonderland"
+                         " has one, and it needs graphics.\n");
+      return;
+    }
+
+  if (gms_strcasecmp (argument, "on") == 0
+      || gms_strcasecmp (argument, "off") == 0)
+    {
+      int enable = gms_strcasecmp (argument, "on") == 0;
+
+      if (gms_map_enabled == enable)
+        {
+          gms_normal_string ("The Glk map is already ");
+          gms_normal_string (enable ? "on.\n" : "off.\n");
+          return;
+        }
+
+      gms_map_enabled = enable;
+      gms_map_arrange ();
+
+      gms_normal_string ("The Glk map is now ");
+      gms_normal_string (enable ? "on.\n" : "off.\n");
+    }
+
+  else if (strlen (argument) == 0)
+    {
+      gms_normal_string ("The Glk map is ");
+      gms_normal_string (gms_map_enabled ? "on" : "off");
+      gms_normal_string (".\n");
+    }
+
+  else
+    {
+      gms_normal_string ("The Glk map can be ");
+      gms_standout_string ("on");
+      gms_normal_string (", or ");
+      gms_standout_string ("off");
+      gms_normal_string (".\n");
+    }
+}
+
+
+/*
  * gms_command_animations()
  *
  * Enable or disable picture animations.
@@ -4830,6 +6489,9 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
   {"graphics",       gms_command_graphics,       TRUE,  FALSE},
   {"gamma",          gms_command_gamma,          TRUE,  FALSE},
   {"animations",     gms_command_animations,     TRUE,  FALSE},
+  {"compass",        gms_command_compass,        TRUE,  FALSE},
+  {"items",          gms_command_items,          TRUE,  FALSE},
+  {"map",            gms_command_map,            TRUE,  FALSE},
   {"prompts",        gms_command_prompts,        TRUE,  FALSE},
   {"version",        gms_command_version,        FALSE, FALSE},
   {"commands",       gms_command_commands,       TRUE,  FALSE},
@@ -5014,6 +6676,46 @@ gms_command_help (const char *command)
                          " or ");
       gms_standout_string ("glk gamma off");
       gms_normal_string (" to turn off all automatic gamma correction.\n");
+    }
+
+  else if (matched->handler == gms_command_items)
+    {
+      gms_normal_string ("Shows or hides the items window.\n\nUse ");
+      gms_standout_string ("glk items on");
+      gms_normal_string (" to list what you carry and wear and what is in"
+                         " the room in a window at the right, or ");
+      gms_standout_string ("glk items off");
+      gms_normal_string (" to close it.  The game's own CARRIED and"
+                         " ROOM_ITEMS commands do the same.  Only Wonderland"
+                         " and the games of the Magnetic Scrolls Collection"
+                         " have item lists.  Where the Glk library allows,"
+                         " clicking a name examines the thing.\n");
+    }
+
+  else if (matched->handler == gms_command_map)
+    {
+      gms_normal_string ("Shows or hides the map.\n\nUse ");
+      gms_standout_string ("glk map on");
+      gms_normal_string (" to open a window at the right that draws the"
+                         " rooms you have been to on the current level and"
+                         " their exits, with a frame around the room you"
+                         " are in and the names of the areas, or ");
+      gms_standout_string ("glk map off");
+      gms_normal_string (" to close it.  The game's own MAP command does"
+                         " the same.  Only Wonderland has a map.\n");
+    }
+
+  else if (matched->handler == gms_command_compass)
+    {
+      gms_normal_string ("Shows or hides the compass.\n\nUse ");
+      gms_standout_string ("glk compass on");
+      gms_normal_string (" to show the exits of the current room at the"
+                         " right of the status line, or ");
+      gms_standout_string ("glk compass off");
+      gms_normal_string (" to hide them.  Only Wonderland and the games of"
+                         " the Magnetic Scrolls Collection report their"
+                         " exits.  Where the Glk library allows, clicking a"
+                         " direction goes that way.\n");
     }
 
   else if (matched->handler == gms_command_animations)
@@ -5317,8 +7019,6 @@ gms_expand_abbreviations (char *buffer, int size)
 static void
 gms_buffer_input (void)
 {
-  event_t event;
-
   /*
    * Update the current status line display, and flush any pending buffered
    * output.
@@ -5374,13 +7074,7 @@ gms_buffer_input (void)
    * No input log being read, or we just hit the end of file on one.  Revert
    * to normal line input; start by getting a new line from Glk.
    */
-  glk_request_line_event (gms_main_window,
-                          gms_input_buffer, sizeof (gms_input_buffer) - 1, 0);
-  gms_event_wait (evtype_LineInput, &event);
-
-  /* Terminate the input line with a NUL. */
-  assert (event.val1 <= sizeof (gms_input_buffer) - 1);
-  gms_input_buffer[event.val1] = '\0';
+  gms_read_line (gms_input_buffer, sizeof (gms_input_buffer));
 
   /* Special handling for "undo" commands. */
   if (gms_command_undo_special (gms_input_buffer))
@@ -5595,6 +7289,8 @@ gms_event_wait (glui32 wait_type, event_t * event)
           gms_status_redraw ();
           gms_hint_redraw ();
           gms_graphics_paint ();
+          gms_items_update ();
+          gms_map_update (TRUE);
           break;
 
         case evtype_Timer:
@@ -6072,6 +7768,10 @@ gms_main (void)
 {
   char *text_file = NULL, *graphics_file = NULL, *hints_file = NULL;
   int ms_init_status, is_running;
+  struct ms_loaded_game original;
+  int is_original = FALSE;
+
+  memset (&original, 0, sizeof (original));
 
   /* Ensure Magnetic Scrolls internal types have the right sizes. */
   if (!(sizeof (type8) == 1 && sizeof (type8s) == 1
@@ -6104,14 +7804,35 @@ gms_main (void)
     }
 
   /*
+   * A game in its original form, such as the resource files of a Magnetic
+   * Windows game, is converted in memory.  Anything else is a .mag file,
+   * with optional .gfx and .hnt files next to it.
+   */
+  if (ms_original_name_matches (gms_gamefile))
+    {
+      char message[256];
+
+      if (!ms_load_original (gms_gamefile, &original,
+                             message, sizeof (message)))
+        {
+          gms_header_string ("Glk Magnetic Error\n\n");
+          gms_normal_string (message);
+          gms_normal_char ('\n');
+          glk_exit ();
+        }
+      is_original = TRUE;
+    }
+
+  /*
    * Given the basic game name, try to come up with usable text, graphics,
    * and hints filenames.  The graphics and hints files may be null, but the
    * text file may not.
    */
   errno = 0;
-  gms_establish_filenames (gms_gamefile,
-                           &text_file, &graphics_file, &hints_file);
-  if (!text_file)
+  if (!is_original)
+    gms_establish_filenames (gms_gamefile,
+                             &text_file, &graphics_file, &hints_file);
+  if (!text_file && !is_original)
     {
       assert (!graphics_file && !hints_file);
       gms_header_string ("Glk Magnetic Error\n\n");
@@ -6128,7 +7849,7 @@ gms_main (void)
     }
 
   /* Set the possibility of pictures depending on graphics file. */
-  if (graphics_file)
+  if (graphics_file || original.gfx)
     {
       /*
        * Check Glk library capabilities, and note pictures are impossible if
@@ -6166,7 +7887,26 @@ gms_main (void)
    * ms_init() runs a game without graphics.
    */
   errno = 0;
-  if (gms_graphics_possible)
+  if (is_original)
+    {
+      ms_init_status = ms_init_mem (original.mag, original.mag_size,
+                                    gms_graphics_possible ? original.gfx : NULL,
+                                    original.gfx_size,
+                                    original.hnt, original.hnt_size,
+                                    original.snd, original.snd_size);
+
+      /* ms_init_mem() copied what it keeps; the header is all we need. */
+      if (ms_init_status != 0 && original.mag_size >= 42)
+        gms_gameid_identify_header (original.mag);
+      gms_map = original.map;
+      gms_map_size = original.map_size;
+      gms_hotspots = original.hot;
+      gms_hotspots_size = original.hot_size;
+      original.hot = NULL;
+      original.map = NULL;
+      ms_free_loaded_game (&original);
+    }
+  else if (gms_graphics_possible)
     {
       assert (graphics_file);
       ms_init_status = ms_init (text_file, graphics_file, hints_file, NULL);
@@ -6202,7 +7942,8 @@ gms_main (void)
     }
 
   /* Try to identify the game from its text file header. */
-  gms_gameid_identify_game (text_file);
+  if (!is_original)
+    gms_gameid_identify_game (text_file);
 
   /* Print out a short banner. */
   gms_header_string ("\nMagnetic Scrolls Interpreter, version 2.3.1\n");

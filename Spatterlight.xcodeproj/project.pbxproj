@@ -355,6 +355,14 @@
 		9650380C09F2A4430083E64E /* libglkmain.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 961CCEB709F2396500528FF9 /* libglkmain.a */; };
 		9650381309F2A4870083E64E /* level9.c in Sources */ = {isa = PBXBuildFile; fileRef = 965032BC09F29EE20083E64E /* level9.c */; };
 		9650381409F2A4910083E64E /* emu.c in Sources */ = {isa = PBXBuildFile; fileRef = 965032C309F29EE20083E64E /* emu.c */; };
+		4D57444F53000000000000A1 /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
+		4D57444F53000000000000B1 /* loaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000B2 /* loaders.c */; };
+		4D57444F53000000000000C1 /* loader_msdos.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000C2 /* loader_msdos.c */; };
+		4D57444F53000000000000D1 /* loader_c64.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000D2 /* loader_c64.c */; };
+		4D57444F53000000000000E1 /* loader_cpc.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000E2 /* loader_cpc.c */; };
+		4D57444F53000000000000F1 /* loader_atari8.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000F2 /* loader_atari8.c */; };
+		4D57444F5300000000000101 /* loader_apple2.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000102 /* loader_apple2.c */; };
+		4D57444F5300000000000111 /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
 		9650381509F2A4910083E64E /* glk.c in Sources */ = {isa = PBXBuildFile; fileRef = 965032C409F29EE20083E64E /* glk.c */; };
 		9650381B09F2A4AE0083E64E /* level9 in Copy Interpreter Files */ = {isa = PBXBuildFile; fileRef = 965037CE09F2A4120083E64E /* level9 */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		9650381C09F2A4AE0083E64E /* magnetic in Copy Interpreter Files */ = {isa = PBXBuildFile; fileRef = 965037EF09F2A41F0083E64E /* magnetic */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
@@ -597,6 +605,14 @@
 		A779492B7BDFEE8953B25EED /* CoverImageStore.m in Sources */ = {isa = PBXBuildFile; fileRef = 4F7E770FC98130124C99BD8C /* CoverImageStore.m */; };
 		AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11US7A09F29EE60083E64E /* illustrator.c */; };
 		AC710000000000000000B001 /* agtifid.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A001 /* agtifid.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
+		4D57444F53000000000000A4 /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
+		4D57444F53000000000000B4 /* loaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000B2 /* loaders.c */; };
+		4D57444F53000000000000C4 /* loader_msdos.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000C2 /* loader_msdos.c */; };
+		4D57444F53000000000000D4 /* loader_c64.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000D2 /* loader_c64.c */; };
+		4D57444F53000000000000E4 /* loader_cpc.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000E2 /* loader_cpc.c */; };
+		4D57444F53000000000000F4 /* loader_atari8.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000F2 /* loader_atari8.c */; };
+		4D57444F5300000000000104 /* loader_apple2.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000102 /* loader_apple2.c */; };
+		4D57444F5300000000000114 /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
 		AC710000000000000000B002 /* agtread.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C109F29EE10083E64E /* agtread.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
 		AC710000000000000000B003 /* agxfile.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C209F29EE10083E64E /* agxfile.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
 		AC710000000000000000B004 /* auxfile.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031C309F29EE10083E64E /* auxfile.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
@@ -2532,6 +2548,16 @@
 		965032BF09F29EE20083E64E /* porting.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = porting.txt; path = terps/level9/porting.txt; sourceTree = SOURCE_ROOT; };
 		965032C109F29EE20083E64E /* COPYING */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = COPYING; sourceTree = "<group>"; };
 		965032C309F29EE20083E64E /* emu.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu.c; path = Generic/emu.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000A2 /* loader_mw.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_mw.c; path = Generic/loader_mw.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000B2 /* loaders.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loaders.c; path = Generic/loaders.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000C2 /* loader_msdos.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_msdos.c; path = Generic/loader_msdos.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000D2 /* loader_c64.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_c64.c; path = Generic/loader_c64.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000E2 /* loader_cpc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_cpc.c; path = Generic/loader_cpc.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000F2 /* loader_atari8.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_atari8.c; path = Generic/loader_atari8.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F5300000000000102 /* loader_apple2.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_apple2.c; path = Generic/loader_apple2.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F5300000000000112 /* loader_archimedes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_archimedes.c; path = Generic/loader_archimedes.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000A3 /* loaders.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = loaders.h; path = Generic/loaders.h; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000000B3 /* loader_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = loader_internal.h; path = Generic/loader_internal.h; sourceTree = "<group>"; usesTabs = 1; };
 		965032C409F29EE20083E64E /* glk.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk.c; path = terps/magnetic/Glk/glk.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
 		965032F609F29EE20083E64E /* 437la1.tcs */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = 437la1.tcs; sourceTree = "<group>"; };
 		965032F709F29EE20083E64E /* adv.t */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = adv.t; sourceTree = "<group>"; };
@@ -5230,6 +5256,16 @@
 				965032C109F29EE20083E64E /* COPYING */,
 				C3D155671EDC4C820072D259 /* defs.h */,
 				965032C309F29EE20083E64E /* emu.c */,
+				4D57444F53000000000000A2 /* loader_mw.c */,
+				4D57444F53000000000000B2 /* loaders.c */,
+				4D57444F53000000000000C2 /* loader_msdos.c */,
+				4D57444F53000000000000D2 /* loader_c64.c */,
+				4D57444F53000000000000E2 /* loader_cpc.c */,
+				4D57444F53000000000000F2 /* loader_atari8.c */,
+				4D57444F5300000000000102 /* loader_apple2.c */,
+				4D57444F5300000000000112 /* loader_archimedes.c */,
+				4D57444F53000000000000A3 /* loaders.h */,
+				4D57444F53000000000000B3 /* loader_internal.h */,
 				965032C409F29EE20083E64E /* glk.c */,
 			);
 			path = magnetic;
@@ -8568,6 +8604,14 @@
 				CF3A8CBE88A4FA1432E6940B /* GameImporter+Migrations.m in Sources */,
 				FA11B0010000000000000003 /* LibraryOrganizer.m in Sources */,
 				AC710000000000000000B001 /* agtifid.c in Sources */,
+				4D57444F53000000000000A4 /* loader_mw.c in Sources */,
+				4D57444F53000000000000B4 /* loaders.c in Sources */,
+				4D57444F53000000000000C4 /* loader_msdos.c in Sources */,
+				4D57444F53000000000000D4 /* loader_c64.c in Sources */,
+				4D57444F53000000000000E4 /* loader_cpc.c in Sources */,
+				4D57444F53000000000000F4 /* loader_atari8.c in Sources */,
+				4D57444F5300000000000104 /* loader_apple2.c in Sources */,
+				4D57444F5300000000000114 /* loader_archimedes.c in Sources */,
 				AC710000000000000000B002 /* agtread.c in Sources */,
 				AC710000000000000000B003 /* agxfile.c in Sources */,
 				AC710000000000000000B004 /* auxfile.c in Sources */,
@@ -8664,6 +8708,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				9650381409F2A4910083E64E /* emu.c in Sources */,
+				4D57444F53000000000000A1 /* loader_mw.c in Sources */,
+				4D57444F53000000000000B1 /* loaders.c in Sources */,
+				4D57444F53000000000000C1 /* loader_msdos.c in Sources */,
+				4D57444F53000000000000D1 /* loader_c64.c in Sources */,
+				4D57444F53000000000000E1 /* loader_cpc.c in Sources */,
+				4D57444F53000000000000F1 /* loader_atari8.c in Sources */,
+				4D57444F5300000000000101 /* loader_apple2.c in Sources */,
+				4D57444F5300000000000111 /* loader_archimedes.c in Sources */,
 				9650381509F2A4910083E64E /* glk.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
