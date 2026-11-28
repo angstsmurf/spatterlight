@@ -259,16 +259,127 @@ marked *(unverified)* are guesses to be checked first.
         stops with "Outside memory experience" within a few instructions.
       - So running the ST or Amiga story means implementing that host call
         table (and the parameter block) in `emu.c`, a second interpreter
-        interface, not an extraction. Needs the `GAME.PRG`/`WIN` side
-        disassembled to name the table entries. Large; not started.
-      - What would work today: an ST/Amiga set supplies pictures, text,
-        index and dictionary, and the DOS release supplies `code`. Only
-        useful to someone who has both.
+        interface, not an extraction.
+      - The table, mapped 2026-11-28 from the Amiga `game` program (Ghidra
+        project `magnetic`, program `mw_amiga_game`, a flat image loaded at
+        0x10000; `mw_start_adventure` at 0x3FD80 fills the block at
+        0x49118 and calls the code with a pointer to it on the stack).
+        The code calls an entry with its offset in d0; each host entry
+        switches back to the host's own stack (setjmp/longjmp) with a
+        request number, and `mw_host_dispatch` (0x3FF94) acts on it. All
+        arguments and results go through the block:
+          0x00 print character: 0x53 char, 0x54 and 0x55 flags (one of them
+               picks the output routine: 2 collects into a buffer, 0xFF
+               and the rest go to two others, not yet told apart)
+          0x04 print message: 0x4C number (below 0x800 the host decodes
+               it from `text`/`index` itself; else a character), 0x50
+               "continue the last one" in, "stopped at ` @`" out
+          0x08 load game, 0x0C save game: 0x3C address, 0x40 length; 0x51
+               result, 0 done, 0xFF failed (the host asks for the name,
+               and checks a 3-byte tag and a byte sum)
+          0x10 reload: 0x3C address, 0x40 length, 0x44 offset into the
+               `code` resource; reads the initial data again for restart
+          0x14 quit
+          0x18 poll: only called when 0x52 is set, gives the host a turn
+          0x1C read line: 0x34 buffer in, 0x34 and 0x38 (length) out
+          0x20 0x38 = 2 or 3: asks for a side window to be redrawn before
+               the next input
+          0x24 command packet at 0x34: little-endian length word, command
+               byte, data (in commands 9, 11 and 12 the command byte is
+               doubled and the data is big-endian words, which the host
+               swaps):
+                 1  a room for the map: room, n, n pairs of direction
+                    (0 to 11) and where it leads, then a byte, non-zero
+                    if the room has a picture
+                 2  count: that many command 1 packets follow (the rooms
+                    seen so far, to rebuild the map)
+                 3  as 1, for the room the player is now in; the host
+                    passes it to the Map and Compass windows
+                 7  name of the picture for the current room, shown in
+                    the graphics window (opened if it isn't)
+                 9  count: start of a list of objects that have icons
+                 8  one entry of that list: 8, object word, icon name
+                 10 a byte: 0 to 5 open the Inventory, Room items, Map,
+                    Compass, Help or Preferences window before the next
+                    input; 0xFF tidies the windows, 0xFE redraws the
+                    screen, 0xFD is a debugging crash ("Bang!")
+                 11 count and object words: the answer to a list the
+                    host asked for
+                 13 name of a tune for the Music window; empty stops it
+                    (Fish! has one, "t-crt", for room 0x24)
+                 4, 5, 6 and 12 are ignored
+               In 0x20, 2 means the inventory changed and 3 the items in
+               the room; the game then sends the lists with 9 and 8.
+          0x28 toggle, flag in and out at 0x56; 0x2C and 0x30 return a
+               byte at 0x57
+          0x48 a word the host supplies at start
+        Thirteen entries and nine packet commands.
+      - Done 2026-11-28 for the Amiga Collection. `Generic/m68k.c` is a
+        whole 68000 (checked with `test/m68ktest.c` against the
+        SingleStepTests vectors: 818234 pass, the rest are address errors
+        and 3739 vectors known to be wrong). `emu.c` loads the code at
+        0x10000 as a version 5 game and answers the table (`native_call`).
+        The three games play to the end from the .adf images and match the
+        DOS transcripts line for line, apart from what is listed below.
+        - Random numbers: the game's own generator is found by signature at
+          load and replaced, so it draws from `rand_emu()` as the DOS code
+          does and `#seed` works. A restart draws differently from DOS, so
+          a script that restarts needs its own seed:
+          `Scripts/GuildCollAmiga.rec`, `Scripts/FishCollAmiga.rec`.
+        - Fish!: `wait` gives up after 15 turns, not DOS's 30
+          (`move.w #15,d6` against `move.w #30,d6`), and the Amiga script
+          waits one turn at a time. A difference between the releases.
+        - Corruption reads the exits of room 0 from far outside its memory
+          when the player leaves the ambulance. Data reads outside memory
+          give 0 for these games (`empty_reads`).
+        - Graphics are switched on at start by finding the GRAPHICS verb's
+          flag, as `gfx_flags[]` does for DOS.
+        - Open: Amiga Corruption doesn't list the telephone in "examine
+          desk" in Hughes' office (DOS: "There is a telephone on it").
+          Not known whether the release or the emulation differs.
+        - Open: yes/no prompts echo "Y"; no `[carried/room]` item lists.
+      - Done 2026-11-28 for the Atari ST Collection v1.02 too (`.st` and
+        `.msa`, read by `Generic/st_disk.c`; same loader as the Amiga).
+        - The three programs are the Amiga ones byte for byte, except for
+          18 bytes: the ST asks for a word from the manual a few moves in,
+          and the Amiga code has nops there. `native_patch_password()` in
+          `emu.c` finds the routine by signature and writes the same nops.
+          After that the transcripts of the Amiga scripts are identical,
+          so the Amiga notes above (wait limit, telephone) hold for the ST.
+        - Fish is on Two, Guild on Three, Corruption on Four. Corruption's
+          `ccode` and `cindex` are not in `corr.2` but in `ALL.RSC` on
+          disk One; the loader looks in both.
+        - `.msa` unpacking is tested only with images packed here from the
+          `.st` files, not with one found in the wild.
+        - The app's importer passes `.st` and `.msa` to the loader.
+      - Done 2026-11-28 for Wonderland 1.27, Amiga and Atari ST.
+        - Its block is an older one: eleven host functions, not thirteen
+          (no 0x2C and 0x30), so every argument is 8 bytes lower (line
+          buffer at 0x2C, seed at 0x40, message number at 0x44, character
+          at 0x4B). `native_find_shift()` in `emu.c` tells the two apart
+          by the offset the game fetches its seed from at entry.
+        - Set `all` = `all.1` + `all.2` + `all.3` + `all.4` + `all.5`
+          (parts 1 and 5 on disk One, 2 to 4 on disks Two to Four); `text`
+          is in the set `more1` (`more1.2` is on each of disks Two to
+          Four). Open disk Two; all four must be in the folder.
+        - The code is the same on both machines (199502 bytes). It asks
+          for a word from the manual once the score passes 100
+          (`cmpi.w #100,score` / `bhi`); `native_patch_password()` removes
+          the `bhi`, as the BBC crack of the ST disks does. The other
+          cracks (Hotline on the ST; CSL, Defjam on the Amiga) change a
+          few other bytes of the same routine and need nothing.
+        - `Scripts/Wonder.rec`, the DOS 1.21 walkthrough, wins 501/501
+          on both. Apart from the version number, the item lists and one
+          stray space ("in the cup .") the transcript is the DOS one.
+          Hints (`helpee`/`helpxt`) and all 121 pictures load.
+        - Tested with the uncracked Amiga disk Two (disks One and Four
+          uncracked, Three from the `[a]` set) and the `[cr BBC]` ST set.
+          No uncracked ST set was at hand.
   - Containers:
     - `.adf`: `Generic/amiga_disk.c` reads OFS and FFS images (2026-11-28).
       Checked against every file of the Guild, Pawn, Fish!, Jinxter,
       Collection and Wonderland disks, all OFS; the FFS path has had no
-      disk to test on. Not in the Xcode project yet: nothing uses it.
+      disk to test on.
     - `.st` needs FAT12; `.msa` needs unpacking first. `terps/plus/stdetect.c`
       already has `DecodeMsaImageToRawImage()` and a FAT boot-sector parser;
       share them rather than copy.

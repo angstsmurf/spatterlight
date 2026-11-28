@@ -385,8 +385,8 @@ void ReportImportFailure(NSString *title, NSString *info) {
         allowedFormatsByExtension = @{
             @"dat": [NSSet setWithObjects:@"zcode", @"level9", @"advsys", @"sagaplus", @"scott", nil],
             @"gam": [NSSet setWithObjects:@"tads2", nil],
-            @"msa": [NSSet setWithObjects:@"sagaplus", nil],
-            @"st":  [NSSet setWithObjects:@"sagaplus", nil],
+            @"msa": [NSSet setWithObjects:@"sagaplus", @"magscrolls", nil],
+            @"st":  [NSSet setWithObjects:@"sagaplus", @"magscrolls", nil],
             @"d64": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"magscrolls", nil],
             @"dsk": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"comprehend", @"magscrolls", nil],
             @"woz": [NSSet setWithObjects:@"scott", @"sagaplus", @"comprehend", @"zcode", @"magscrolls", nil],
@@ -470,14 +470,15 @@ void ReportImportFailure(NSString *title, NSString *info) {
         identifiedInProcess = YES;
     }
 
-    // The Commodore 64, Amstrad CPC, Atari 8-bit and Apple II releases are
-    // played from their disk images. Many other games come as such images too, so
+    // The Commodore 64, Amstrad CPC, Atari 8-bit, Apple II, Archimedes, Amiga
+    // and Atari ST releases are played from their disk images. Many other games come as such images too, so
     // the file is only claimed if it holds one of the games. A game on two
     // disk sides is stored as the image whose name comes first; both must
     // be in the same folder.
     if ([extension isEqualToString:@"d64"] || [extension isEqualToString:@"dsk"] ||
         [extension isEqualToString:@"atr"] || [extension isEqualToString:@"woz"] ||
-        [extension isEqualToString:@"adf"]) {
+        [extension isEqualToString:@"adf"] || [extension isEqualToString:@"st"] ||
+        [extension isEqualToString:@"msa"]) {
         NSString *memberPath = path;
         NSString *magneticIfid = [GameImporter identifyMagneticScrollsFile:&path title:&knownTitle];
         if (magneticIfid) {

@@ -267,6 +267,7 @@
 #include <stdarg.h>
 #include <time.h>
 #include "defs.h"
+#include "m68k.h"
 
 #if defined(__MSDOS__) && defined(__BORLANDC__)
 
@@ -442,6 +443,22 @@ FILE *dbg_log;
 /* prototypes */
 type32 read_reg(int, int);
 void write_reg(int, int, type32);
+static void command_packet(type32 a1reg);
+static void native_setup(void);
+static void native_reset(void);
+static type8 native_run(void);
+
+/* The processor of a game in 68000 machine code, and its registers for
+   undo: they go with the copies of memory in undo[]. */
+static struct m68k native_cpu;
+static type8 native_started;
+
+static struct
+{
+	type32 d[8], a[8], pc, other_sp;
+	type16 sr;
+} native_undo[2];
+
 
 #if defined (SPATTERLIGHT)
 type32 spatterlight_rseed(type32 seed);
@@ -451,6 +468,11 @@ type32 spatterlight_rseed(type32 seed);
 /* Room for an MS-DOS picture (640x400), the largest there is */
 #define MAX_PICTURE_SIZE 0x40000
 #define MAX_MUSIC_SIZE	 0x4E20
+
+/* Where the code of a game in 68000 machine code (version 5) is put in
+   memory, and how much is left free after it. */
+#define NATIVE_BASE	 0x10000
+#define NATIVE_SPARE	 0x100
 
 #ifdef LOGEMU
 void out(char *format,...)
@@ -609,7 +631,7 @@ type8 ms_is_running(void)
 
 type8 ms_is_magwin(void)
 {
-	return (version == 4) ? 1 : 0;
+	return (version >= 4) ? 1 : 0;
 }
 
 void ms_stop(void)
@@ -852,6 +874,8 @@ static type8 ms_restart(void)
 	zflag = nflag = cflag = vflag = 0;
 	i_count = 0;
 	running = 1;
+	if (version == 5)
+		native_reset();
 	return (type8) (gfx_buf ? 2 : 1);	/* Restarted */
 }
 
@@ -888,6 +912,28 @@ static void ms_graphics_on_at_start(type8 have_gfx)
 
 	if (!have_gfx || !ms_graphics_at_start || version < 4)
 		return;
+	if (version == 5)
+	{
+		/* The 68000 code has its variables at a4, 0x7000 into the code.
+		   Its GRAPHICS command is "pea ...(pc); jsr print(a4); message
+		   number; lea flag(a4),a0; bsr ...; tst.b (a0); beq". */
+		type8 *start = code + NATIVE_BASE, *verb;
+		type32 size = mem_size - NATIVE_BASE - NATIVE_SPARE, flag;
+
+		for (i = 10; i + 12 <= size; i += 2)
+		{
+			verb = start + i;
+			if (read_w(verb) != 0x41EC || read_w(verb + 4) != 0x6100 ||
+				read_w(verb + 8) != 0x4A10 || verb[10] != 0x67 ||
+				read_w(verb - 10) != 0x487A || read_w(verb - 6) != 0x4EAC)
+				continue;
+			flag = 0x7000 + (type16s)read_w(verb + 2);
+			if (flag < size)
+				start[flag] = 0xff;
+			return;
+		}
+		return;
+	}
 	for (i = 0; i < sizeof(gfx_flags) / sizeof(gfx_flags[0]); i++)
 	{
 		if (gfx_flags[i].undo_size == undo_size &&
@@ -921,10 +967,21 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	undo_size = read_l(header + 34);
 	undo_pc = read_l(header + 38);
 
+	if (version > 5)
+		goto fail;
 	if ((version < 4) && (code_size < 65536))
 		mem_size = 65536;
 	else
 		mem_size = code_size;
+	if (version == 5)
+	{
+		/* 68000 code that runs on m68k.c: see native_setup(). All of its
+		   memory is kept for undo and restart. */
+		if (code_size > 0x800000)
+			goto fail;
+		mem_size = NATIVE_BASE + code_size + NATIVE_SPARE;
+		undo_size = mem_size;
+	}
 
 	/* Some C libraries don't like malloc(0), so make
 	   sure that undo_size is always positive. */
@@ -950,7 +1007,14 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	}
 	if (!(undo[0] = malloc(undo_size)) || !(undo[1] = malloc(undo_size)))
 		goto fail_free;
-	if (ms_stream_read(fp, code, code_size) != code_size)
+	if (version == 5)
+	{
+		memset(code, 0, mem_size);
+		if (ms_stream_read(fp, code + NATIVE_BASE, code_size) != code_size)
+			goto fail_free;
+		native_setup();
+	}
+	else if (ms_stream_read(fp, code, code_size) != code_size)
 		goto fail_free;
 	ms_graphics_on_at_start(ms_stream_is_open(gfx));
 	memcpy(restart, code, undo_size);	/* fast restarts */
@@ -990,8 +1054,10 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	zflag = nflag = cflag = vflag = 0;
 	i_count = 0;
 	running = 1;
+	if (version == 5)
+		native_reset();
 
-	if (version == 4)
+	if (version >= 4)
 	{
 		/* Try loading the hints */
 		if (ms_stream_is_open(hnt))
@@ -1028,7 +1094,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 
 	if (version < 4 && read_l(header2) == 0x4D615069) /* MaPi */
 		return init_gfx1(header2);
-	else if (version == 4 && read_l(header2) == 0x4D615032) /* MaP2 */
+	else if (version >= 4 && read_l(header2) == 0x4D615032) /* MaP2 */
 		return init_gfx2(header2);
 	ms_stream_close(&gfx_stream);
 	return 1;
@@ -1551,7 +1617,7 @@ static type16 request_length = 0;
 
 type8 ms_request(type8 code, const type8 *data, type16 length)
 {
-	if (version != 4 || !code || length > sizeof(request_data))
+	if (version < 4 || !code || length > sizeof(request_data))
 		return 0;
 	request_code = code;
 	request_length = length;
@@ -1868,6 +1934,18 @@ type8 ms_undo(void)
 
 	undo_stat[0] = undo_stat[1] = 0;
 	memcpy(code, undo[0], undo_size);
+	if (version == 5)
+	{
+		for (i = 0; i < 8; i++)
+		{
+			native_cpu.d[i] = native_undo[0].d[i];
+			native_cpu.a[i] = native_undo[0].a[i];
+		}
+		native_cpu.pc = native_undo[0].pc;
+		native_cpu.other_sp = native_undo[0].other_sp;
+		native_cpu.sr = native_undo[0].sr;
+		return 1;
+	}
 	for (i = 0; i < 8; i++)
 	{
 		dreg[i] = undo_regs[0][i];
@@ -2996,6 +3074,28 @@ void write_string(void)
 	cflag = c ? 0xff : 0;
 	if (c)
 	{
+		if (version == 5)
+		{
+			/* The Amiga and Atari ST interpreters read one more
+			   character before they stop. */
+			c = 0;
+			while (c < 0x80)
+			{
+				if (offset >= string_size)
+					b = string2[offset - string_size];
+				else if (offset >= MAX_STRING_SIZE)
+					b = string3[offset - MAX_STRING_SIZE];
+				else
+					b = string[offset];
+				c = decode_table[(b & mask) ? 0x80 + c : c];
+				mask <<= 1;
+				if (!mask)
+				{
+					mask = 1;
+					offset++;
+				}
+			}
+		}
 		offset_bak = offset;
 		mask_bak = mask;
 	}
@@ -3167,8 +3267,8 @@ void do_line_a(void)
 {
 	type8 l1c;
 	type8s *str;
-	type16 ptr, ptr2, tmp16, dtype;
-	type32 a1reg, tmp32;
+	type16 ptr, ptr2, tmp16;
+	type32 tmp32;
 
 #ifdef LOGGFX
 /*
@@ -3209,72 +3309,7 @@ void do_line_a(void)
 			break;
 
 		case 2:	/* A0DF */
-			a1reg = (type32)read_reg(9,2);
-			dtype = (code+a1reg+2)[0];
-
-			switch (dtype)
-			{
-			case 7: /* Picture */
-#ifdef LOGGFX
-				out2("PICTURE IS %s\n", code + a1reg + 3);
-#endif
-				/* gfx mode = normal, df is not called if graphics are off */
-				ms_showpic(a1reg + 3, 2);
-				break;
-
-			case 3: /* Exits: room, count, then pairs of direction and
-			           the room it leads to */
-				{
-					type8 count = (code+a1reg+4)[0];
-					if (count > 2 * MS_DIR_COUNT)
-						count = 2 * MS_DIR_COUNT;
-					ms_exits(code + a1reg + 5, count, (code+a1reg+3)[0]);
-				}
-				break;
-
-			case 10: /* Open window commands */
-				switch ((code+a1reg+3)[0])
-				{
-				case 4: /* Help/Hints */
-					if (hints != 0)
-					{
-						if (ms_showhints(hints) == 0)
-							show_hints_text(hints,0);
-					}
-					else
-						output_text(no_hints);
-					break;
-				case 0: /* Carried items */
-				case 1: /* Room items */
-				case 2: /* Map */
-				case 3: /* Compass */
-					if (!ms_openwindow((code+a1reg+3)[0]))
-						output_text(not_supported);
-					break;
-				}
-				break;
-
-			case 13: /* Music */
-				switch ((code+a1reg+3)[0])
-				{
-				case 0: /* stop music */
-					ms_playmusic(0,0,0);
-					break;
-				default: /* play music */
-#ifdef LOGSND
-					out2("MUSIC IS %s\n", code + a1reg + 3);
-#endif
-					{
-						type32 length = 0;
-						type16 tempo = 0;
-						type8* midi = sound_extract(code + a1reg + 3,&length,&tempo);
-						if (midi != NULL)
-							ms_playmusic(midi,length,tempo);
-					}
-					break;
-				}
-				break;
-			}
+			command_packet((type32)read_reg(9,2));
 			break;
 
 		case 3:	/* A0E0 */
@@ -3619,6 +3654,535 @@ void do_line_a(void)
 
 /* emulate an instruction [1b7e] */
 
+/* A command packet from the game to its windows: at a1reg a length word,
+   then the kind of packet and its data. */
+static void command_packet(type32 a1reg)
+{
+	type8 dtype;
+
+	if (a1reg + 5 >= mem_size)
+		return;
+	dtype = (code+a1reg+2)[0];
+
+	switch (dtype)
+	{
+	case 7: /* Picture */
+#ifdef LOGGFX
+		out2("PICTURE IS %s\n", code + a1reg + 3);
+#endif
+		/* gfx mode = normal, df is not called if graphics are off */
+		ms_showpic(a1reg + 3, 2);
+		break;
+
+	case 3: /* Exits: room, count, then pairs of direction and
+	           the room it leads to */
+		{
+			type8 count = (code+a1reg+4)[0];
+			if (count > 2 * MS_DIR_COUNT)
+				count = 2 * MS_DIR_COUNT;
+			ms_exits(code + a1reg + 5, count, (code+a1reg+3)[0]);
+		}
+		break;
+
+	case 10: /* Open window commands */
+		switch ((code+a1reg+3)[0])
+		{
+		case 4: /* Help/Hints */
+			if (hints != 0)
+			{
+				if (ms_showhints(hints) == 0)
+					show_hints_text(hints,0);
+			}
+			else
+				output_text(no_hints);
+			break;
+		case 0: /* Carried items */
+		case 1: /* Room items */
+		case 2: /* Map */
+		case 3: /* Compass */
+			if (!ms_openwindow((code+a1reg+3)[0]))
+				output_text(not_supported);
+			break;
+		}
+		break;
+
+	case 13: /* Music */
+		switch ((code+a1reg+3)[0])
+		{
+		case 0: /* stop music */
+			ms_playmusic(0,0,0);
+			break;
+		default: /* play music */
+#ifdef LOGSND
+			out2("MUSIC IS %s\n", code + a1reg + 3);
+#endif
+			{
+				type32 length = 0;
+				type16 tempo = 0;
+				type8* midi = sound_extract(code + a1reg + 3,&length,&tempo);
+				if (midi != NULL)
+					ms_playmusic(midi,length,tempo);
+			}
+			break;
+		}
+		break;
+	}
+}
+
+/*
+ * Magnetic Windows on the Amiga and the Atari ST.
+ *
+ * There the game is not the subset of 68000 code that the rest of this
+ * file interprets but an ordinary program for the machine's processor
+ * (m68k.c runs it), and it doesn't reach its interpreter through line A
+ * opcodes. Instead it is called with a pointer to a block on the stack.
+ * The block starts with the addresses of thirteen functions of the
+ * interpreter, which the game calls with every register saved; arguments
+ * and results are passed in the rest of the block:
+ *
+ *   0x34 long  address of a line buffer or a command packet
+ *   0x38 long  kind of request read; which side window is out of date
+ *   0x3c long  address  \
+ *   0x40 long  length    > of memory to save, load or read again
+ *   0x44 long  offset in the code, for reading again
+ *   0x48 long  seed for the random numbers, set before the game starts
+ *   0x4c long  message number
+ *   0x50 byte  0xff to go on with the last message; set to 0xff if the
+ *              message stopped at " @"
+ *   0x51 byte  result of saving or loading: 0 done, 0xff failed
+ *   0x53 byte  character to print
+ *   0x54 byte  not 0 to leave out the plural "s" that "@" stands for
+ *   0x55 byte  where the output goes
+ *   0x56, 0x57 bytes  flags, see native_call()
+ *
+ * This was read from the Amiga interpreter of the Magnetic Scrolls
+ * Collection (the file "game"). Here the functions are single line A
+ * opcodes, placed below the game, which the hook catches.
+ *
+ * Wonderland is older and knows only the first eleven functions, so
+ * everything after them is 8 bytes nearer the start of its block: its
+ * line buffer is at 0x2c and its seed at 0x40. native_shift is that
+ * distance, and native_block() is the block's address less it, so that
+ * the offsets above hold for both.
+ */
+
+#define NATIVE_BLOCK	0x400	/* the block */
+#define NATIVE_STUBS	0x500	/* the functions: an opcode and rts each */
+#define NATIVE_STACK	0xF000	/* top of the stack */
+#define NATIVE_CALLS	13
+
+static type32 native_shift;
+
+/* Where the offsets of the Collection's block are counted from. */
+static type8 *native_block(void)
+{
+	return code + NATIVE_BLOCK - native_shift;
+}
+
+static type32 native_long(type32 offset)
+{
+	return read_l(native_block() + offset);
+}
+
+/* Which block the game expects is told from where it fetches the seed as
+   it starts: `movea.l -$6fe4(a4),a0` / `move.l $48(a0),...`, or $40 in
+   Wonderland. */
+static void native_find_shift(void)
+{
+	static const type8 fetch[] = {0x20, 0x6c, 0x90, 0x1c, 0x29, 0x68, 0x00};
+	type32 i;
+
+	native_shift = 0;
+	for (i = NATIVE_BASE; i + 8 <= mem_size - NATIVE_SPARE; i += 2)
+	{
+		if (memcmp(code + i, fetch, sizeof(fetch)) == 0)
+		{
+			if (code[i + 7] == 0x40)
+				native_shift = 8;
+			return;
+		}
+	}
+}
+
+/* The game makes its own random numbers, from the seed in the block. The
+   games in the subset of 68000 code ask the interpreter for them instead,
+   with the opcodes A0F6 and A0F7, and so does this game once its two
+   routines are replaced by an opcode each: the same game with the same
+   seed and commands then goes the same way whichever release it is played
+   from, which is what makes one script of commands test them all.
+
+   There are three routines. In the other releases they are
+
+     first:   rts                    stirs the seed: nothing to do
+     second:  A0F7 / asl.w #8,d0 / A0F7 / rts     a random word in D0
+     third:   A0F6 / rts             D1 = a number from 0 to D1 - 1
+
+   The routines are found by the third one, which is the same in every
+   game: it calls the second and scales the number to the range in D1.
+
+     move.w d0,-(sp) / bsr.s second / mulu d0,d1 / swap d1 /
+     andi.w #$ff,d1 / move.w (sp)+,d0 / rts
+
+   The first is the code before the second that takes the address of the
+   same variables. */
+#define NATIVE_RANDOM_WORD	0xA0FE
+#define NATIVE_RANDOM_RANGE	0xA0FF
+
+static type8 native_random_patched;
+
+static void native_patch_random(void)
+{
+	static const type8 range[] = {0xc2, 0xc0, 0x48, 0x41, 0x02, 0x41,
+		0x00, 0xff, 0x30, 0x1f, 0x4e, 0x75};
+	type32 i, j, word, variables;
+
+	native_random_patched = 0;
+	for (i = NATIVE_BASE; i + 16 <= mem_size - NATIVE_SPARE; i += 2)
+	{
+		if (read_w(code + i) != 0x3f00 || code[i + 2] != 0x61 ||
+			!(code[i + 3] & 0x80) || (code[i + 3] & 1) ||
+			memcmp(code + i + 4, range, sizeof(range)))
+			continue;
+		word = i + 4 - (0x100 - code[i + 3]);
+		/* The first routine begins by saving registers. */
+		if (word < NATIVE_BASE || read_w(code + word) != 0x48e7)
+			continue;
+		if (read_w(code + word + 4) != 0x4dfa) /* lea variables(pc),a6 */
+			continue;
+		variables = word + 6 + read_w(code + word + 6);
+		for (j = word - 2; j >= NATIVE_BASE && j + 0x80 > word; j -= 2)
+			if (read_w(code + j) == 0x4dfa &&
+				j + 2 + read_w(code + j + 2) == variables)
+				break;
+		if (j < NATIVE_BASE || j + 0x80 <= word)
+			continue;
+		write_w(code + j, 0x4E75);
+		write_w(code + word, NATIVE_RANDOM_WORD);
+		write_w(code + word + 2, 0x4E75);
+		write_w(code + i, NATIVE_RANDOM_RANGE);
+		write_w(code + i + 2, 0x4E75);
+		native_random_patched = 1;
+		return;
+	}
+}
+
+/* The Atari ST release asks for a word from the manual a few moves into
+   the game; the Amiga release is the same code with the question taken
+   out. This takes it out the same way, as the loaders do for the other
+   releases that ask. The routine is
+
+     tst.b asked(a4) / bne.s done / movem.l d0-d7/a0-a6,-(sp) /
+     bsr check / tst.b d1 / bne.s right / lea place(a4),a0 /
+     bsr.s print / bsr ask / right: st asked(a4) / ...
+
+   and the Amiga one has nops from the first bsr up to the st. */
+static void native_patch_password(void)
+{
+	static const type8 ask[] = {0x4a, 0x01, 0x66, 0x0a, 0x41, 0xec};
+	type32 i, j;
+
+	for (i = NATIVE_BASE; i + 24 <= mem_size - NATIVE_SPARE; i += 2)
+	{
+		if (read_l(code + i) != 0x48e7fffe || read_w(code + i + 4) != 0x6100 ||
+			memcmp(code + i + 8, ask, sizeof(ask)) ||
+			read_w(code + i + 16) != 0x610e || read_w(code + i + 18) != 0x6100 ||
+			read_w(code + i + 22) != 0x50ec)
+			continue;
+		for (j = i + 4; j < i + 22; j += 2)
+			write_w(code + j, 0x4E71);
+		return;
+	}
+	/* Wonderland asks once, when the score first passes 100:
+	   `cmpi.w #100,score` / `bhi.b` over an `rts` / `tst.b asked` /
+	   `bne.b` back to the rts / `st asked`. Without the first branch it
+	   never does, which is how the cracked copies were made. */
+	for (i = NATIVE_BASE; i + 20 <= mem_size - NATIVE_SPARE; i += 2)
+	{
+		if (read_l(code + i) == 0x0c6c0064 && read_l(code + i + 6) == 0x62024e75 &&
+			read_w(code + i + 10) == 0x4a2c && read_w(code + i + 14) == 0x66f8 &&
+			read_w(code + i + 16) == 0x50ec)
+		{
+			write_w(code + i + 6, 0x4E71);
+			return;
+		}
+	}
+}
+
+/* Writes the block and the functions into memory. Done once, before the
+   copy of memory for restarting is taken. */
+static void native_setup(void)
+{
+	type32 i;
+
+	native_find_shift();
+	for (i = 0; i < NATIVE_CALLS - native_shift / 4; i++)
+	{
+		write_l(code + NATIVE_BLOCK + 4 * i, NATIVE_STUBS + 4 * i);
+		write_w(code + NATIVE_STUBS + 4 * i, (type16)(0xA000 + i));
+		write_w(code + NATIVE_STUBS + 4 * i + 2, 0x4E75);
+	}
+	native_patch_random();
+	native_patch_password();
+}
+
+static void native_save_undo(void)
+{
+	type8 *tmp = undo[0];
+	int i;
+
+	undo[0] = undo[1];
+	undo[1] = tmp;
+	native_undo[0] = native_undo[1];
+	memcpy(undo[1], code, undo_size);
+	for (i = 0; i < 8; i++)
+	{
+		native_undo[1].d[i] = native_cpu.d[i];
+		native_undo[1].a[i] = native_cpu.a[i];
+	}
+	native_undo[1].pc = native_cpu.pc;
+	native_undo[1].other_sp = native_cpu.other_sp;
+	native_undo[1].sr = native_cpu.sr;
+	undo_stat[0] = undo_stat[1];
+	undo_stat[1] = 1;
+}
+
+/* Reads a line for the game, or hands it a request that takes a line's
+   place. Returns 0 if the game must stop where it is, with the call still
+   to be made: either the interface wants to leave, or an undo has taken
+   the game back to an earlier call of this. */
+static int native_read_line(void)
+{
+	type8 line[256];
+	type32 buffer = native_long(0x34), length = 0, kind = 0;
+	type8 c;
+
+	ms_flush();
+	rand_emu();
+	/* The state to come back to is that of the game about to ask for
+	   the line before this one. */
+	native_save_undo();
+	for (;;)
+	{
+		c = ms_getchar(1);
+		if (request_code)
+			break;
+		if (c == 1)
+			return 0;
+		if (c == 0)
+		{
+			if (ms_undo())
+			{
+				output_text(undo_ok);
+				output_text("\n>");
+				return 0;
+			}
+			output_text(undo_fail);
+			output_text("\n>");
+			length = 0;
+			continue;
+		}
+		if (c == '\n')
+			break;
+		if (length < sizeof(line) - 1)
+			line[length++] = c;
+	}
+	if (request_code)
+	{
+		kind = request_code;
+		length = request_length;
+		memcpy(line, request_data, length);
+		request_code = 0;
+	}
+	else
+		length++; /* the end of the line */
+
+	/* The data with its last byte cleared; the pointer is moved past it. */
+	if (buffer >= mem_size || length > mem_size - buffer)
+	{
+		ms_fatal("Line buffer outside memory");
+		return 1;
+	}
+	if (length)
+	{
+		memcpy(code + buffer, line, length);
+		code[buffer + length - 1] = 0;
+	}
+	write_l(native_block() + 0x34, buffer + length);
+	write_l(native_block() + 0x38, kind);
+	return 1;
+}
+
+/* One of the thirteen functions. Returns 0 if the call is to be made
+   again when the game next runs. */
+static int native_call(int number)
+{
+	type8 *block = native_block();
+	type32 address = native_long(0x3c), length = native_long(0x40);
+	type32 offset, d2 = read_reg(2, 2), d3 = read_reg(3, 2);
+	type8 c, result;
+
+	switch (number)
+	{
+	case 0:	/* Print a character */
+	case 1:	/* Print a message */
+		/* Output to 2 is collected for a window's title and 0xff is
+		   thrown away; anything else is the text window. */
+		write_reg(2, 0, block[0x54]);
+		write_reg(3, 0, block[0x55] == 2 || block[0x55] == 0xff);
+		if (number == 0 || native_long(0x4c) >= 0x800)
+		{
+			c = number ? block[0x4f] : block[0x53];
+			/* 0x7f: the next letter is a capital */
+			char_out((type8)((c & 0x7f) == 0x7f ? 0xff : c));
+		}
+		else
+		{
+			write_reg(0, 1, native_long(0x4c));
+			cflag = block[0x50] ? 0xff : 0;
+			write_string();
+			block[0x50] = cflag;
+		}
+		write_reg(2, 2, d2);
+		write_reg(3, 2, d3);
+		break;
+
+	case 2:	/* Load a saved game */
+	case 3:	/* Save the game */
+		length &= 0xffff;
+		if (address >= mem_size || length > mem_size - address)
+			result = 1;
+		else if (number == 2)
+			result = ms_load_file(0, code + address, (type16)length);
+		else
+			result = ms_save_file(0, code + address, (type16)length);
+		block[0x51] = result ? 0xff : 0;
+		break;
+
+	case 4:	/* Read part of the code again as it was at the start */
+		offset = native_long(0x44);
+		if (address < mem_size && length <= mem_size - address &&
+			offset < mem_size - NATIVE_BASE &&
+			length <= mem_size - NATIVE_BASE - offset)
+			memcpy(code + address, restart + NATIVE_BASE + offset, length);
+		break;
+
+	case 5:	/* Quit */
+		ms_flush();
+		ms_stop();
+		break;
+
+	case 6:	/* Give the interpreter time: only asked for with 0x52 set */
+		break;
+
+	case 7:	/* Read a line */
+		return native_read_line();
+
+	case 8:	/* A side window is out of date */
+		if (native_long(0x38) == 2 || native_long(0x38) == 3)
+			ms_itemschanged((type8)(native_long(0x38) == 2 ?
+				MS_WINDOW_INVENTORY : MS_WINDOW_ROOM));
+		break;
+
+	case 9:	/* Command packet */
+		command_packet(native_long(0x34));
+		break;
+
+	case 10: /* Switch something of the interpreter's on or off, and say
+	            how it is now: there is no such thing here */
+		block[0x56] = 0;
+		break;
+
+	case 11: /* Two questions about the interpreter */
+	case 12:
+		block[0x57] = 0;
+		break;
+	}
+	return 1;
+}
+
+static int native_hook(struct m68k *cpu, int vector)
+{
+	type32 number = (cpu->pc - NATIVE_STUBS) / 4;
+
+	if (vector == M68K_LINE_A && cpu->pc >= NATIVE_STUBS &&
+		number < NATIVE_CALLS && !(cpu->pc & 3))
+	{
+		if (native_call((int)number))
+			cpu->pc += 2;
+		/* Leave m68k_run(): the game may have ended, been replaced by
+		   another or been taken back by an undo. */
+		m68k_stop(cpu);
+		return 1;
+	}
+	if (vector == M68K_LINE_A && native_random_patched &&
+		cpu->pc >= NATIVE_BASE)
+	{
+		/* As A0F7 and A0F6 in ms_rungame() */
+		if (cpu->opcode == NATIVE_RANDOM_WORD)
+		{
+			type32 high = rand_emu(), low;
+
+			high = (high + (high >> 8)) & 0xff;
+			low = rand_emu();
+			low = (low + (low >> 8)) & 0xff;
+			cpu->d[0] = (cpu->d[0] & 0xffff0000) | high << 8 | low;
+			cpu->pc += 2;
+			return 1;
+		}
+		if (cpu->opcode == NATIVE_RANDOM_RANGE)
+		{
+			type32 range = cpu->d[1] & 0xff;
+
+			cpu->d[1] = (cpu->d[1] & 0xffff0000) |
+				rand_emu() % (range ? range : 1);
+			cpu->pc += 2;
+			return 1;
+		}
+	}
+	ms_fatal("The game's code went wrong");
+	ms_stop();
+	m68k_stop(cpu);
+	return 1;
+}
+
+/* Starts the game from its beginning. */
+static void native_reset(void)
+{
+	m68k_init(&native_cpu, code, mem_size);
+	native_cpu.hook = native_hook;
+	/* Corruption asks for the exits of room 0 when the player leaves the
+	   ambulance, and reads them from far outside its memory. */
+	native_cpu.empty_reads = 1;
+	/* The game is entered at its first byte with a return address, which
+	   it throws away, and the address of the block on the stack. */
+	native_cpu.a[7] = NATIVE_STACK - 8;
+	write_l(code + NATIVE_STACK - 8, NATIVE_STUBS + 4 * 5);
+	write_l(code + NATIVE_STACK - 4, NATIVE_BLOCK);
+	native_cpu.pc = NATIVE_BASE;
+	native_started = 0;
+}
+
+static type8 native_run(void)
+{
+	if (!native_started)
+	{
+		/* Not sooner: the interface may set the seed after ms_init().
+		   A game that gets its random numbers from here makes no use
+		   of it. */
+		if (!native_random_patched)
+			write_l(native_block() + 0x48, rand_emu());
+		native_started = 1;
+	}
+	native_cpu.state = M68K_RUNNING;
+	if (m68k_run(&native_cpu, 2000) == M68K_HALTED && running)
+	{
+		ms_fatal("The game's code went wrong");
+		ms_stop();
+	}
+	i_count++;
+	return running;
+}
+
 type8 ms_rungame(void)
 {
 	type8 l1c;
@@ -3630,6 +4194,8 @@ type8 ms_rungame(void)
 
 	if (!running)
 		return running;
+	if (version == 5)
+		return native_run();
 	if (pc == undo_pc)
 		save_undo();
 

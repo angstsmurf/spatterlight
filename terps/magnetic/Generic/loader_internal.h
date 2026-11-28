@@ -134,6 +134,7 @@ struct ms_loader
 };
 
 extern const struct ms_loader ms_loader_mw;
+extern const struct ms_loader ms_loader_mw_amiga;
 extern const struct ms_loader ms_loader_msdos;
 extern const struct ms_loader ms_loader_c64;
 extern const struct ms_loader ms_loader_cpc;

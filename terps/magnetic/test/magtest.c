@@ -28,8 +28,9 @@
  *                as the interpreter that recorded Scripts/ *.rec did; those
  *                scripts type GRAPHICS themselves.
  *
- * Without --gfxcheck/--hints the game runs with a fixed random seed. Input
- * lines come from stdin; a line "#seed N" reseeds, other '#' lines are
+ * Without --gfxcheck/--hints the game runs with a fixed random seed, or the
+ * one given with --seed N. Input lines come from stdin; a line "#seed N"
+ * reseeds, a line "#undo" takes back a turn, and other '#' lines are
  * ignored. Game text goes to stdout; every ms_showpic() call prints a
  * "[pic NAME]" line so picture changes show up in transcript diffs.
  */
@@ -125,6 +126,12 @@ type8 ms_getchar(type8 trans)
 				   events repeat (Fish's cabinet combination, say). */
 				ms_seed((type32)seed);
 				rand_emu();
+			}
+			else if (trans && !strcmp(buf, "#undo"))
+			{
+				len = pos = 0;
+				puts("#undo");
+				return 0;
 			}
 			len = 0;
 			continue;
@@ -515,11 +522,14 @@ int main(int argc, char **argv)
 {
 	const char *files[3] = {NULL, NULL, NULL}, *orig = NULL, *dump = NULL;
 	int i, nfiles = 0, gfxcheck = 0, showhints = 0, mem = 0, hotspots = 0;
+	unsigned long seed = 1234;
 	type8 status;
 
 	for (i = 1; i < argc; i++)
 	{
-		if (!strcmp(argv[i], "--gfxcheck"))
+		if (!strcmp(argv[i], "--seed") && i + 1 < argc)
+			seed = strtoul(argv[++i], NULL, 10);
+		else if (!strcmp(argv[i], "--gfxcheck"))
 			gfxcheck = 1;
 		else if (!strcmp(argv[i], "--exits"))
 			print_exits = 1;
@@ -556,7 +566,7 @@ int main(int argc, char **argv)
 	}
 	if (!orig && !files[0])
 	{
-		fprintf(stderr, "usage: magtest [--gfxcheck] [--hints] "
+		fprintf(stderr, "usage: magtest [--gfxcheck] [--hints] [--seed N] "
 		        "(game.mag [gfx [hnt]] | --orig PATH [--dump DIR])\n");
 		return 2;
 	}
@@ -622,7 +632,7 @@ int main(int argc, char **argv)
 		return rv;
 	}
 
-	ms_seed(1234);
+	ms_seed(seed);
 	while (ms_rungame())
 		;
 	ms_freemem();
