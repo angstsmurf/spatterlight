@@ -728,10 +728,26 @@ marked *(unverified)* are guesses to be checked first.
       `loader_atarixl.c` and gfx7). Done 2026-11-28.
   - The Pawn is tested (walkthrough, manifest; the fixture is only found if
     the zipped images in `~/Downloads/The-Pawn_Atari-8-bit_EN` are unpacked).
-  - Not tested: Guild and Jinxter (no disk images). Their packed first code
-    part is ported from dMagnetic by reading; undo and protection points are
-    pattern guesses as for the CPC.
-  - dMagnetic's offset of Pawn picture 26 (0x18600) is a typo for 0x18690.
+  - Jinxter 1.22 is tested (walkthrough, manifest) since 2026-11-29. Its
+    pictures are greyscale on the disk, and the original shows them so
+    (checked in MAME, a800xl). Side A holds 24 pictures one after another;
+    5, 6, 9, 19, 27 and 29 are not on the disks at all. Its undo pattern
+    has a wildcard for the byte where 1.22 differs from the C64's 1.0
+    (2f70 for 2f1e); without it there was no undo.
+  - The Guild of Thieves 1.0 is tested (walkthrough, manifest) since
+    2026-11-29; its transcript matches the Apple II one but for one typo
+    the Atari text fixes. The "[a]" dump of disk 1 has three sectors of
+    zeros in the middle of picture 20 (from 0xB390); the plain one is
+    whole.
+  - dMagnetic's offset of Pawn picture 26 (0x18600) is a typo for 0x18690,
+    and those of Jinxter pictures 7 (0x0D840) and 25 (0x1B910) for 0x0D890
+    and 0x1B190.
+  - The string_size of the .mag is the length of the first run of strings
+    on the disk, which the emulator adds to the offsets of messages in the
+    second. It used to be the place of the decoding table, capped at 64K:
+    right for The Pawn and the Guild, whose tables start their second
+    runs, but in Jinxter it garbled the later messages ("Uhb", endless
+    "Eeee").
   - Everything is found by fixed offsets, so only 133136 byte images of
     these exact releases load.
 - [x] **Apple II `.woz` / `.nib`** (`loader_apple2.c`, done 2026-11-28, from

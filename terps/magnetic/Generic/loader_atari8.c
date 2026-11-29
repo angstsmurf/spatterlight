@@ -7,8 +7,7 @@
  * does the table here. The code is scrambled in blocks of 256 bytes the
  * way the Commodore 64 release's is.
  *
- * Only The Pawn has been tried; for the others there were no disks to
- * test with.
+ * All three have been tried.
  *
  * Where things are on the disks, the scrambling and the picture format
  * are from dMagnetic 0.36 (loader_atarixl.c, loader_common.c,
@@ -96,14 +95,14 @@ static const struct atari_game atari_games[] = {
 	    D1 | 0x14D90, 0 } },
 	{ "Jinxter", "MAGNETIC-3", 2,
 	  D1 | 0x3790, D2 | 0x10, D2 | 0xC710, D2 | 0x1A710, D1 | 0x6490, 0,
-	  "2f1e700010186710b06c", "a8e7fffe41ec????a406aadf7fff", 8,
+	  "2f??700010186710b06c", "a8e7fffe41ec????a406aadf7fff", 8,
 	  { D1 | 0x08690, D1 | 0x09990, D1 | 0x0A690, D1 | 0x0B390,
-	    D1 | 0x0C490, 0, 0, D1 | 0x0D840,
+	    D1 | 0x0C490, 0, 0, D1 | 0x0D890,
 	    D1 | 0x0E690, 0, D1 | 0x0F210, D1 | 0x10090,
 	    D1 | 0x10F10, D1 | 0x11D10, D1 | 0x12C10, D1 | 0x13910,
 	    D1 | 0x14590, D1 | 0x15290, D1 | 0x15D10, 0,
 	    D1 | 0x16D90, D1 | 0x17F90, D1 | 0x18810, D1 | 0x19590,
-	    D1 | 0x1A410, D1 | 0x1B910, D1 | 0x1C510, 0,
+	    D1 | 0x1A410, D1 | 0x1B190, D1 | 0x1C510, 0,
 	    D1 | 0x1CE90, 0 } },
 };
 #define ATARI_GAME_COUNT (sizeof(atari_games) / sizeof(atari_games[0]))
@@ -536,12 +535,13 @@ static int add_code(const struct atari_set *s, struct ldr_buf *mag, type32 *undo
 }
 
 /* The .mag layout: header, code, string section 1, string section 2,
-   dictionary. Strings past 64K of the first section count as part of the
-   second. */
+   dictionary. The sections are the two runs of strings on the disk: the
+   emulator adds the length of the first to the offsets of the messages
+   kept in the second. */
 static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, size_t err_size)
 {
 	const struct atari_game *g = s->game;
-	type32 code_size, undo_size = 0, strings_size, decode_at, dict_size = 0;
+	type32 code_size, undo_size = 0, strings_size, string1_size = 0, decode_at, dict_size = 0;
 	type32 left = 0, left2 = 0, start, number = 0, i, found;
 	const type8 *p, *p2;
 	int ok;
@@ -556,15 +556,17 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	ok = add_code(s, mag, &undo_size);
 	code_size = mag->len - 42;
 
-	/* The first string section ends where the second begins, which is
-	   the decoding table. */
+	/* The first string section ends where the second begins. The
+	   Pawn's second starts with the decoding table; in the later games
+	   the table is found by its first bytes. */
 	start = mag->len;
 	p = at(s, g->string1, &left);
 	p2 = at(s, g->string2, &left2);
 	ok = ok && p && p2 && left > left2;
 	if (ok)
 	{
-		ldr_buf_add(mag, p, left - left2);
+		string1_size = left - left2;
+		ldr_buf_add(mag, p, string1_size);
 		ldr_buf_add(mag, p2, g->string2_size && g->string2_size < left2 ? g->string2_size : left2);
 	}
 	strings_size = mag->len - start;
@@ -596,8 +598,8 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	put_be32(mag->p + 8, 42);
 	mag->p[13] = g->version;
 	put_be32(mag->p + 14, code_size);
-	put_be32(mag->p + 18, decode_at < 0x10000 ? decode_at : 0x10000);
-	put_be32(mag->p + 22, strings_size - (decode_at < 0x10000 ? decode_at : 0x10000));
+	put_be32(mag->p + 18, string1_size);
+	put_be32(mag->p + 22, strings_size - string1_size);
 	put_be32(mag->p + 26, dict_size);
 	put_be32(mag->p + 30, decode_at);
 	put_be32(mag->p + 34, undo_size);
