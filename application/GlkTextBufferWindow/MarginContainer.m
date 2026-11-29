@@ -167,6 +167,22 @@ static const CGFloat kMinLineFragmentWidth = 50;
     [self invalidateLayoutFrom:pos];
 }
 
+// Flow breaks are appended in pos order, so a binary search finds one.
+- (BOOL)hasFlowBreakAt:(NSUInteger)pos {
+    NSUInteger low = 0, high = flowbreaks.count;
+    while (low < high) {
+        NSUInteger middle = low + (high - low) / 2;
+        NSUInteger found = flowbreaks[middle].pos;
+        if (found == pos)
+            return YES;
+        if (found < pos)
+            low = middle + 1;
+        else
+            high = middle;
+    }
+    return NO;
+}
+
 - (BOOL)isSimpleRectangularTextContainer {
     return _marginImages.count == 0;
 }
@@ -180,6 +196,10 @@ static const CGFloat kMinLineFragmentWidth = 50;
 // A margin image is always anchored at the start of a line, but a flow break
 // may follow text on its line. We don't know yet where this line will end, so
 // flow breaks are only skipped when they are past the end of the paragraph.
+// The marks of flow breaks may stand between the start of the line and the
+// anchor of its margin image (a list of pictures, each with a flow break
+// after its caption), so the line counts as starting after them. Otherwise
+// the image would be skipped and its caption would run underneath it.
 - (NSRect)lineFragmentRectForProposedRect:(NSRect)proposedRect
                                   atIndex:(NSUInteger)characterIndex
                          writingDirection:(NSWritingDirection)baseWritingDirection
@@ -192,6 +212,8 @@ static const CGFloat kMinLineFragmentWidth = 50;
         NSString *string = self.layoutManager.textStorage.string;
         if (characterIndex < string.length)
             layoutParagraphEnd = NSMaxRange([string paragraphRangeForRange:NSMakeRange(characterIndex, 0)]);
+        while ([self hasFlowBreakAt:layoutCharIndex])
+            layoutCharIndex++;
     }
     NSRect rect = [super lineFragmentRectForProposedRect:proposedRect
                                                  atIndex:characterIndex

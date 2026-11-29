@@ -293,6 +293,36 @@
     XCTAssertEqualWithAccuracy(NSMinX(line), 0, 0.5, @"The line gets the full width back");
 }
 
+// A list of pictures, each with its caption beside it and a flow break after
+// the caption, so that the next picture starts below (the items window of
+// the Magnetic Windows games). The mark of the flow break is the first
+// character of the next picture's line, in front of its anchor, and the
+// container once took that to mean the picture was further down: the
+// caption of every picture but the first ran underneath it.
+- (void)testCaptionFlowsBesideAnImageThatFollowsAFlowBreak {
+    FlowBreakRig *rig = [[FlowBreakRig alloc] initWithWidth:500];
+    [rig print:@"Heading\n"];
+    NSMutableArray<MarginImage *> *images = [NSMutableArray array];
+    NSMutableArray<NSNumber *> *captions = [NSMutableArray array];
+    for (int i = 0; i < 4; i++) {
+        [images addObject:[rig marginImageOfSize:NSMakeSize(48, 48) alignment:imagealign_MarginLeft]];
+        [captions addObject:@(rig.storage.length)];
+        [rig print:@"A caption\n"];
+        [rig flowBreak];
+    }
+    [rig print:@"\nAfter the list.\n"];
+
+    for (NSUInteger i = 0; i < images.count; i++) {
+        NSRect line = [rig lineAt:captions[i].unsignedIntegerValue];
+        NSRect bounds = images[i].bounds;
+        XCTAssertEqualWithAccuracy(NSMinX(line), NSMaxX(bounds), 0.5, @"caption %lu", i);
+        XCTAssertEqualWithAccuracy(NSMinY(line), NSMinY(bounds), 0.5, @"caption %lu", i);
+        if (i > 0)
+            XCTAssertGreaterThanOrEqual(NSMinY(bounds), NSMaxY(images[i - 1].bounds), @"image %lu", i);
+    }
+    XCTAssertNil([rig firstFault]);
+}
+
 // A flow break does not have to be at the start of a line. The speed-up that
 // made MarginContainer skip flow breaks anchored past the start of the line
 // being laid out once made it ignore these altogether.
