@@ -829,93 +829,100 @@ static const struct amiga_game amiga_games[] = {
 	  0xE822, 0x701C, 0x701C + 0x32AA, 0x701C - 0x66D6, 0x701C + 0x638E, 2, 0,
 	  jinxter_patches, sizeof(jinxter_patches) / sizeof(jinxter_patches[0]),
 	  jinxter_pictures, sizeof(jinxter_pictures) / sizeof(jinxter_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &jinxter_title },
+	  .packed = 0, .amiga_title = &jinxter_title },
 	{ "Jinxter", "MAGNETIC-3", ATARI_ST, "JINXTER.REL", 209234,
 	  0xB074, 0x701C, 0x701C - 0x53E, 0x701C - 0x6484, 0x701C + 0x2C8E, 1, 0,
 	  jinxter_st_patches, sizeof(jinxter_st_patches) / sizeof(jinxter_st_patches[0]),
 	  jinxter_st_pictures, sizeof(jinxter_st_pictures) / sizeof(jinxter_st_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0, "1D", 0x2CB18 },
+	  .packed = 0, .title_picture = "1D", .title_palettes = 0x2CB18 },
 	{ "Jinxter", "MAGNETIC-3", MAC, "jinxter.ovr", 182140,
 	  0xA9CA, 0x701C, 0x701C - 0x86C, 0x701C - 0x672C, 0x701C + 0x2882, 2, 0x701C - 0x6706,
 	  jinxter_mac_patches, sizeof(jinxter_mac_patches) / sizeof(jinxter_mac_patches[0]),
 	  jinxter_mac_pictures, 1,
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  .packed = 0 },
 	{ "Corruption", "MAGNETIC-4", AMIGA, "c2", 160000,
 	  0xA26A, 0x7628, 0x7628 - 0x112C, 0x7628 - 0x5BE8, 0x7628 + 0x17F6, 2, 0,
 	  corruption_patches, sizeof(corruption_patches) / sizeof(corruption_patches[0]),
 	  corruption_pictures, sizeof(corruption_pictures) / sizeof(corruption_pictures[0]),
-	  "c1", 41608, 0x60C, "c15", 34220, 0, 0, 0, 0, 0, &corruption_title },
+	  .front = "c1", .front_size = 41608, .front_kept = 0x60C, .back = "c15",
+	  .back_size = 34220, .packed = 0, .amiga_title = &corruption_title },
 	{ "Corruption", "MAGNETIC-4", MAC, "Corruption.ovr", 200140,
 	  0x813C, 0x701C, 0x701C - 0x28DC, 0x701C - 0x6708, 0x701C + 0x76, 2, 0x701C - 0x66E2,
 	  corruption_mac_patches, sizeof(corruption_mac_patches) / sizeof(corruption_mac_patches[0]),
 	  corruption_mac_pictures, 1,
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  .packed = 0 },
 	{ "Corruption", "MAGNETIC-4", ATARI_ST, "1", 96632,
 	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
 	  corruption_st_patches, sizeof(corruption_st_patches) / sizeof(corruption_st_patches[0]),
 	  corruption_st_pictures, sizeof(corruption_st_pictures) / sizeof(corruption_st_pictures[0]),
-	  0, 0, 0, "29", 81536, 1, 0, 0, "28", 0x1AC2C },
+	  .back = "29", .back_size = 81536, .packed = 1, .title_picture = "28",
+	  .title_palettes = 0x1AC2C },
 	/* The release that calls itself 1.11: the same interpreter. */
 	{ "Corruption", "MAGNETIC-4", ATARI_ST, "1", 96634,
 	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
 	  corruption_st_patches, sizeof(corruption_st_patches) / sizeof(corruption_st_patches[0]),
 	  corruption_st_pictures, sizeof(corruption_st_pictures) / sizeof(corruption_st_pictures[0]),
-	  0, 0, 0, "29", 81536, 1, 0, 0, "28", 0x1AC3E },
+	  .back = "29", .back_size = 81536, .packed = 1, .title_picture = "28",
+	  .title_palettes = 0x1AC3E },
 	{ "Fish!", "MAGNETIC-5", AMIGA, "f3", 160000,
 	  0xCD42, 0x75D8, 0x75D8 + 0x2144, 0x75D8 - 0x4150, 0x75D8 + 0x4B90, 2, 0,
 	  fish_patches, sizeof(fish_patches) / sizeof(fish_patches[0]),
 	  fish_pictures, sizeof(fish_pictures) / sizeof(fish_pictures[0]),
-	  "f1", 37120, 0x5BC, "f4", 41600, 0, 10, 1, 0, 0, &fish_title },
+	  .front = "f1", .front_size = 37120, .front_kept = 0x5BC, .back = "f4",
+	  .back_size = 41600, .packed = 0, .back_overlap = 10, .own_header = 1,
+	  .amiga_title = &fish_title },
 	{ "Myth", "MAGNETIC-6", AMIGA, "m1", 140288,
 	  0xAE08, 0x701C, 0x701C + 0x138E, 0x701C - 0x41D6, 0x701C + 0x32AE, 2, 0,
 	  myth_patches, sizeof(myth_patches) / sizeof(myth_patches[0]),
 	  myth_pictures, sizeof(myth_pictures) / sizeof(myth_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  .packed = 0 },
 	{ "Fish!", "MAGNETIC-5", ATARI_ST, "1", 98386,
 	  0xA1A8, 0x701C, 0x701C - 0xDEC, 0x701C - 0x6484, 0x701C + 0x1EC2, 1, 0,
 	  fish_st_patches, sizeof(fish_st_patches) / sizeof(fish_st_patches[0]),
 	  fish_st_pictures, sizeof(fish_st_pictures) / sizeof(fish_st_pictures[0]),
-	  0, 0, 0, "30", 75392, 1, 0, 0, "29", 0x2DD68 },
+	  .back = "30", .back_size = 75392, .packed = 1, .title_picture = "29",
+	  .title_palettes = 0x2DD68 },
 	{ "The Guild of Thieves", "MAGNETIC-2", ATARI_ST, "1", 143914,
 	  0x7F44, 0x1C, 0x1C + 0x2A3A, 0x1C + 0x32E, 0x1C + 0x5F7E, 1, 0,
 	  guild_st_patches, sizeof(guild_st_patches) / sizeof(guild_st_patches[0]),
 	  guild_st_pictures, sizeof(guild_st_pictures) / sizeof(guild_st_pictures[0]),
-	  0, 0, 0, 0, 0, 1, 0, 0, "31", 0x23F00 },
+	  .packed = 1, .title_picture = "31", .title_palettes = 0x23F00 },
 	{ "The Pawn", "MAGNETIC-1", AMIGA, PAWN_DIR "Pawn22", 142080,
 	  0x7350, 0x1C, 0x1C + 0x42CC, 0x1C + 0x1EB4, 0x1C + 0x6BB0, 2, 0,
 	  pawn_patches, sizeof(pawn_patches) / sizeof(pawn_patches[0]),
 	  pawn_pictures, sizeof(pawn_pictures) / sizeof(pawn_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &pawn_title },
+	  .packed = 0, .amiga_title = &pawn_title },
 	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "THE_PAWN.TOS", 124256,
 	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
 	  pawn_st_patches, sizeof(pawn_st_patches) / sizeof(pawn_st_patches[0]),
 	  pawn_st_pictures, sizeof(pawn_st_pictures) / sizeof(pawn_st_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0, PAWN_ST_DIR "EQ.DAT", 0x1CC5C },
+	  .packed = 0, .title_picture = PAWN_ST_DIR "EQ.DAT", .title_palettes = 0x1CC5C },
 	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "AUTO/PAWN.PRG", 92468,
 	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
 	  pawn_st_patches, sizeof(pawn_st_patches) / sizeof(pawn_st_patches[0]),
 	  pawn_st_pictures, sizeof(pawn_st_pictures) / sizeof(pawn_st_pictures[0]),
-	  0, 0, 0, 0, 0, PACK_ICE, 0, 0, PAWN_ST_DIR "EQ.DAT", 0x1CC5C },
+	  .packed = PACK_ICE, .title_picture = PAWN_ST_DIR "EQ.DAT",
+	  .title_palettes = 0x1CC5C },
 	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "1", 109738,
 	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
 	  pawn_st_disk_patches, sizeof(pawn_st_disk_patches) / sizeof(pawn_st_disk_patches[0]),
 	  pawn_st_disk_pictures, sizeof(pawn_st_disk_pictures) / sizeof(pawn_st_disk_pictures[0]),
-	  0, 0, 0, 0, 0, 1, 0, 0, "32", 0x1CC60 },
+	  .packed = 1, .title_picture = "32", .title_palettes = 0x1CC60 },
 	{ "The Pawn", "MAGNETIC-1", MAC, "Pawn.ovr", 107392,
 	  0x681C, 0x1C, 0x1C + 0x364E, 0x1C + 0x1806, 0x1C + 0x5F5C, 2, 0,
 	  pawn_mac_patches, sizeof(pawn_mac_patches) / sizeof(pawn_mac_patches[0]),
 	  pawn_mac_pictures, 1,
-	  0, 0, 0, 0, 0, PACK_MAC, 0, 0 },
+	  .packed = PACK_MAC },
 	{ "The Guild of Thieves", "MAGNETIC-2", AMIGA, GUILD_DIR "guild3", 168064,
 	  0x8228, 0x1C, 0x1C + 0x2F00, 0x1C + 0x38E, 0x1C + 0x6446, 2, 0,
 	  guild_patches, sizeof(guild_patches) / sizeof(guild_patches[0]),
 	  guild_pictures, sizeof(guild_pictures) / sizeof(guild_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &guild_title },
+	  .packed = 0, .amiga_title = &guild_title },
 	{ "The Guild of Thieves", "MAGNETIC-2", AMIGA, GUILD_DIR "guild3", 168064,
 	  0x821C, 0x1C, 0x1C + 0x2EFE, 0x1C + 0x38E, 0x1C + 0x6442, 2, 0,
 	  guild_old_patches, sizeof(guild_old_patches) / sizeof(guild_old_patches[0]),
 	  guild_pictures, sizeof(guild_pictures) / sizeof(guild_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &guild_title },
+	  .packed = 0, .amiga_title = &guild_title },
 };
 #define GAME_COUNT (sizeof(amiga_games) / sizeof(amiga_games[0]))
 
@@ -1606,6 +1613,7 @@ static int build_mag(const struct amiga_game *g, type8 *program, struct ldr_buf 
 	type32 size = g->program_size - (g->machine == MAC ? MAC_PREFIX : 0);
 	type32 extra = g->machine != AMIGA && size > image ? size - image : 0;
 	type8 header[42];
+	struct ldr_mag_header h = {0};
 	size_t k;
 
 	for (k = 0; k < g->patch_count; k++)
@@ -1619,14 +1627,12 @@ static int build_mag(const struct amiga_game *g, type8 *program, struct ldr_buf 
 	put_be32(program + 20, g->line_buffer);
 	put_be32(program + 24, g->column_bytes);
 
-	memset(header, 0, sizeof(header));
-	put_be32(header + 0, 0x4D615363); /* MaSc */
-	put_be32(header + 4, 42 + image + bss + 4);
-	put_be32(header + 8, 42);
-	header[13] = 5;
-	put_be32(header + 14, image + bss);
-	put_be32(header + 18, 2);
-	put_be32(header + 22, 2);
+	h.version = 5;
+	h.total = 42 + image + bss + 4;
+	h.code = image + bss;
+	h.string1 = 2;
+	h.string2 = 2;
+	ldr_put_mag_header(header, &h);
 
 	ldr_buf_add(out, header, 42);
 	ldr_buf_add(out, program, image + extra);
@@ -1901,22 +1907,14 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 		return -1;
 	if ((ok = build_mag(g, program, &mag)))
 	{
-		game->mag = mag.p;
-		game->mag_size = mag.len;
-		game->title = g->title;
-		game->ifid = g->ifid;
-		if (build_gfx(g, &disk, program, &gfx))
+		int have_gfx = build_gfx(g, &disk, program, &gfx);
+
+		ldr_set_game(game, &mag, &gfx, have_gfx, g->title, g->ifid);
+		if (have_gfx && g->title_picture)
 		{
-			game->gfx = gfx.p;
-			game->gfx_size = gfx.len;
-			if (g->title_picture)
-			{
-				game->has_title_picture = 1;
-				game->title_picture = (type32)g->picture_count;
-			}
+			game->has_title_picture = 1;
+			game->title_picture = (type32)g->picture_count;
 		}
-		else
-			ldr_buf_free(&gfx);
 		if (g->amiga_title)
 		{
 			type32 front_length, picture_length;

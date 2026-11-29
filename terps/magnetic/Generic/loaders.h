@@ -16,7 +16,7 @@
  *   Scrolls Collection Volume 1, as images of their four disks (.adf for
  *   the Amiga, .st or .msa for the ST), which must be in the same folder.
  *   The game is a program for the 68000 and becomes a version 5 .mag file,
- *   which emu.c runs with the processor in m68k.c. (loader_mw.c)
+ *   which emu_native.c runs with the processor in m68k.c. (loader_mw.c)
  *
  *   The earlier MS-DOS releases: The Pawn, The Guild of Thieves, Jinxter,
  *   Corruption, Fish! and Myth. These are numbered files PAWN1, PAWN2 ...

@@ -249,6 +249,22 @@ int ldr_append_file(struct ldr_buf *b, const char *path)
 	return !b->failed;
 }
 
+void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_buf *gfx,
+	int have_gfx, const char *title, const char *ifid)
+{
+	game->mag = mag->p;
+	game->mag_size = mag->len;
+	if (have_gfx)
+	{
+		game->gfx = gfx->p;
+		game->gfx_size = gfx->len;
+	}
+	else
+		ldr_buf_free(gfx);
+	game->title = title;
+	game->ifid = ifid;
+}
+
 void ldr_set_error(char *err, size_t err_size, const char *fmt, ...)
 {
 	va_list ap;
@@ -605,4 +621,76 @@ int ldr_unpack(const type8 *in, type32 in_len, struct ldr_buf *out)
 		ldr_buf_add(out, sym, 3);
 	}
 	return !out->failed;
+}
+
+/* The story file */
+
+void ldr_put_mag_header(type8 *p, const struct ldr_mag_header *h)
+{
+	memset(p, 0, 42);
+	put_be32(p + 0, 0x4D615363); /* MaSc */
+	put_be32(p + 4, h->total);
+	put_be32(p + 8, 42);
+	p[13] = h->version;
+	put_be32(p + 14, h->code);
+	put_be32(p + 18, h->string1);
+	put_be32(p + 22, h->string2);
+	put_be32(p + 26, h->dict);
+	put_be32(p + 30, h->decode);
+	put_be32(p + 34, h->undo_size);
+	put_be32(p + 38, h->undo_pc);
+}
+
+void ldr_split_strings(type32 string1_size, type32 string2_size, type32 *string1,
+	type32 *string2)
+{
+	*string1 = string1_size < 0x10000 ? string1_size : 0x10000;
+	*string2 = string2_size + (string1_size - *string1);
+}
+
+static int hex_digit(char c)
+{
+	return c <= '9' ? c - '0' : c - 'a' + 10;
+}
+
+type32 ldr_find_pattern(const type8 *code, type32 len, const char *pattern)
+{
+	type32 n = (type32)strlen(pattern) / 2, i, j, found = 0;
+
+	for (i = 1; i + n <= len; i++)
+	{
+		for (j = 0; j < n; j++)
+			if (pattern[2 * j] != '?' &&
+				code[i + j] != hex_digit(pattern[2 * j]) * 16 + hex_digit(pattern[2 * j + 1]))
+				break;
+		if (j < n)
+			continue;
+		if (found)
+			return 0;
+		found = i;
+	}
+	return found;
+}
+
+void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32 at)
+{
+	type32 found;
+
+	if (pattern && (found = ldr_find_pattern(code, len, pattern)))
+	{
+		code[found + at] = 0x4E; /* NOP */
+		code[found + at + 1] = 0x71;
+	}
+}
+
+void ldr_descramble(const type8 *in, type8 *out, type32 size, type32 number)
+{
+	type32 pivot = number % 8, i;
+
+	for (i = 0; i < size; i++)
+		out[i] = in[size - 1 - i];
+	for (i = 0; i < pivot; i++)
+		out[i] ^= out[pivot];
+	for (i = pivot + 1; i < size; i++)
+		out[i] ^= out[i - (1 + pivot)];
 }

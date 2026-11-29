@@ -355,6 +355,9 @@
 		9650380C09F2A4430083E64E /* libglkmain.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 961CCEB709F2396500528FF9 /* libglkmain.a */; };
 		9650381309F2A4870083E64E /* level9.c in Sources */ = {isa = PBXBuildFile; fileRef = 965032BC09F29EE20083E64E /* level9.c */; };
 		9650381409F2A4910083E64E /* emu.c in Sources */ = {isa = PBXBuildFile; fileRef = 965032C309F29EE20083E64E /* emu.c */; };
+		4D57444F53000000000001B1 /* emu_items.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B0 /* emu_items.c */; };
+		4D57444F53000000000001B3 /* emu_undo.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B2 /* emu_undo.c */; };
+		4D57444F53000000000001B5 /* emu_native.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B4 /* emu_native.c */; };
 		4D57444F53000000000000A1 /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
 		4D57444F53000000000000B1 /* loaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000B2 /* loaders.c */; };
 		4D57444F53000000000000C1 /* loader_msdos.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000C2 /* loader_msdos.c */; };
@@ -370,6 +373,12 @@
 		4D57444F5300000000000151 /* mac_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000152 /* mac_disk.c */; };
 		4D57444F5300000000000131 /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		9650381509F2A4910083E64E /* glk.c in Sources */ = {isa = PBXBuildFile; fileRef = 965032C409F29EE20083E64E /* glk.c */; };
+		4D57444F530000000000001B8 /* glk_graphics.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001B7 /* glk_graphics.c */; };
+		4D57444F530000000000001BA /* glk_compass.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001B9 /* glk_compass.c */; };
+		4D57444F530000000000001BC /* glk_items.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001BB /* glk_items.c */; };
+		4D57444F530000000000001BE /* glk_map.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001BD /* glk_map.c */; };
+		4D57444F530000000000001C0 /* glk_hints.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001BF /* glk_hints.c */; };
+		4D57444F530000000000001C2 /* glk_commands.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F530000000000001C1 /* glk_commands.c */; };
 		9650381B09F2A4AE0083E64E /* level9 in Copy Interpreter Files */ = {isa = PBXBuildFile; fileRef = 965037CE09F2A4120083E64E /* level9 */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		9650381C09F2A4AE0083E64E /* magnetic in Copy Interpreter Files */ = {isa = PBXBuildFile; fileRef = 965037EF09F2A41F0083E64E /* magnetic */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		9650384F09F2AF280083E64E /* libglkimp.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 961CCE7B09F237E700528FF9 /* libglkimp.dylib */; };
@@ -2560,6 +2569,10 @@
 		965032BF09F29EE20083E64E /* porting.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = porting.txt; path = terps/level9/porting.txt; sourceTree = SOURCE_ROOT; };
 		965032C109F29EE20083E64E /* COPYING */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = COPYING; sourceTree = "<group>"; };
 		965032C309F29EE20083E64E /* emu.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu.c; path = Generic/emu.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001B0 /* emu_items.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_items.c; path = Generic/emu_items.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001B2 /* emu_undo.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_undo.c; path = Generic/emu_undo.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001B4 /* emu_native.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_native.c; path = Generic/emu_native.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001B6 /* emu_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = emu_internal.h; path = Generic/emu_internal.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000000A2 /* loader_mw.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_mw.c; path = Generic/loader_mw.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000000B2 /* loaders.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loaders.c; path = Generic/loaders.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000000C2 /* loader_msdos.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = loader_msdos.c; path = Generic/loader_msdos.c; sourceTree = "<group>"; usesTabs = 1; };
@@ -2582,6 +2595,13 @@
 		4D57444F53000000000000A3 /* loaders.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = loaders.h; path = Generic/loaders.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000000B3 /* loader_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = loader_internal.h; path = Generic/loader_internal.h; sourceTree = "<group>"; usesTabs = 1; };
 		965032C409F29EE20083E64E /* glk.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk.c; path = terps/magnetic/Glk/glk.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F530000000000001B7 /* glk_graphics.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_graphics.c; path = terps/magnetic/Glk/glk_graphics.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F530000000000001B9 /* glk_compass.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_compass.c; path = terps/magnetic/Glk/glk_compass.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F530000000000001BB /* glk_items.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_items.c; path = terps/magnetic/Glk/glk_items.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F530000000000001BD /* glk_map.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_map.c; path = terps/magnetic/Glk/glk_map.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F530000000000001BF /* glk_hints.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_hints.c; path = terps/magnetic/Glk/glk_hints.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F530000000000001C1 /* glk_commands.c */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.c; name = glk_commands.c; path = terps/magnetic/Glk/glk_commands.c; sourceTree = SOURCE_ROOT; tabWidth = 2; };
+		4D57444F530000000000001C3 /* glk_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.c.h; name = glk_internal.h; path = terps/magnetic/Glk/glk_internal.h; sourceTree = SOURCE_ROOT; tabWidth = 2; };
 		965032F609F29EE20083E64E /* 437la1.tcs */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = 437la1.tcs; sourceTree = "<group>"; };
 		965032F709F29EE20083E64E /* adv.t */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = adv.t; sourceTree = "<group>"; };
 		965032F809F29EE20083E64E /* appctx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = appctx.h; sourceTree = "<group>"; };
@@ -5279,6 +5299,10 @@
 				965032C109F29EE20083E64E /* COPYING */,
 				C3D155671EDC4C820072D259 /* defs.h */,
 				965032C309F29EE20083E64E /* emu.c */,
+				4D57444F53000000000001B0 /* emu_items.c */,
+				4D57444F53000000000001B2 /* emu_undo.c */,
+				4D57444F53000000000001B4 /* emu_native.c */,
+				4D57444F53000000000001B6 /* emu_internal.h */,
 				4D57444F53000000000000A2 /* loader_mw.c */,
 				4D57444F53000000000000B2 /* loaders.c */,
 				4D57444F53000000000000C2 /* loader_msdos.c */,
@@ -5301,6 +5325,13 @@
 				4D57444F53000000000000A3 /* loaders.h */,
 				4D57444F53000000000000B3 /* loader_internal.h */,
 				965032C409F29EE20083E64E /* glk.c */,
+				4D57444F530000000000001B7 /* glk_graphics.c */,
+				4D57444F530000000000001B9 /* glk_compass.c */,
+				4D57444F530000000000001BB /* glk_items.c */,
+				4D57444F530000000000001BD /* glk_map.c */,
+				4D57444F530000000000001BF /* glk_hints.c */,
+				4D57444F530000000000001C1 /* glk_commands.c */,
+				4D57444F530000000000001C3 /* glk_internal.h */,
 			);
 			path = magnetic;
 			sourceTree = "<group>";
@@ -8748,6 +8779,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				9650381409F2A4910083E64E /* emu.c in Sources */,
+				4D57444F53000000000001B1 /* emu_items.c in Sources */,
+				4D57444F53000000000001B3 /* emu_undo.c in Sources */,
+				4D57444F53000000000001B5 /* emu_native.c in Sources */,
 				4D57444F53000000000000A1 /* loader_mw.c in Sources */,
 				4D57444F53000000000000B1 /* loaders.c in Sources */,
 				4D57444F53000000000000C1 /* loader_msdos.c in Sources */,
@@ -8763,6 +8797,12 @@
 				4D57444F5300000000000151 /* mac_disk.c in Sources */,
 				4D57444F5300000000000131 /* m68k.c in Sources */,
 				9650381509F2A4910083E64E /* glk.c in Sources */,
+				4D57444F530000000000001B8 /* glk_graphics.c in Sources */,
+				4D57444F530000000000001BA /* glk_compass.c in Sources */,
+				4D57444F530000000000001BC /* glk_items.c in Sources */,
+				4D57444F530000000000001BE /* glk_map.c in Sources */,
+				4D57444F530000000000001C0 /* glk_hints.c in Sources */,
+				4D57444F530000000000001C2 /* glk_commands.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

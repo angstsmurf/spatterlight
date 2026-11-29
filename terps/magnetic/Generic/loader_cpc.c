@@ -418,32 +418,6 @@ static void descramble(type8 *p, type32 len, type32 start)
 	}
 }
 
-static int hex_digit(char c)
-{
-	return c <= '9' ? c - '0' : c - 'a' + 10;
-}
-
-/* Finds the one place where the code matches a pattern. Returns its
-   offset, or 0 if there is none or more than one. */
-static type32 find_pattern(const type8 *code, type32 len, const char *pattern)
-{
-	type32 n = (type32)strlen(pattern) / 2, i, j, found = 0;
-
-	for (i = 1; i + n <= len; i++)
-	{
-		for (j = 0; j < n; j++)
-			if (pattern[2 * j] != '?' &&
-				code[i + j] != hex_digit(pattern[2 * j]) * 16 + hex_digit(pattern[2 * j + 1]))
-				break;
-		if (j < n)
-			continue;
-		if (found)
-			return 0;
-		found = i;
-	}
-	return found;
-}
-
 /* Sets the address undo snapshots are taken at and takes out the
    question about the documentation. */
 static void patch_mag(const struct cpc_game *g, struct ldr_buf *mag, type32 code_size)
@@ -451,15 +425,11 @@ static void patch_mag(const struct cpc_game *g, struct ldr_buf *mag, type32 code
 	type8 *code = mag->p + 42;
 	type32 at;
 
-	if (g->undo_at && (at = find_pattern(code, code_size, g->undo_at)))
+	if (g->undo_at && (at = ldr_find_pattern(code, code_size, g->undo_at)))
 		put_be32(mag->p + 38, at);
-	else if (g->undo_pc && (at = find_pattern(code, code_size, g->undo_pc)))
+	else if (g->undo_pc && (at = ldr_find_pattern(code, code_size, g->undo_pc)))
 		put_be32(mag->p + 38, at + 42);
-	if (g->protection && (at = find_pattern(code, code_size, g->protection)))
-	{
-		code[at + g->protection_at] = 0x4E; /* NOP */
-		code[at + g->protection_at + 1] = 0x71;
-	}
+	ldr_nop_pattern(code, code_size, g->protection, g->protection_at);
 }
 
 /* Appends a file of the game, unpacked if it is packed. */
@@ -481,6 +451,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 {
 	const struct cpc_game *g = s->game;
 	type32 code_size, string1_size, string2_size, dict_size, start;
+	struct ldr_mag_header h = {0};
 	int ok;
 
 	ok = add_file(s, 1, 1, mag);
@@ -503,19 +474,16 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 			"The disk image of %s is damaged", g->title);
 		return 0;
 	}
-	put_be32(mag->p + 0, 0x4D615363); /* MaSc */
-	put_be32(mag->p + 4, mag->len);
-	put_be32(mag->p + 8, 42);
-	mag->p[13] = g->version;
-	put_be32(mag->p + 14, code_size);
+	h.version = g->version;
+	h.total = mag->len;
+	h.code = code_size;
 	/* As on the CPC, strings past 64K count as part of the second
 	   section. */
-	put_be32(mag->p + 18, string1_size < 0x10000 ? string1_size : 0x10000);
-	put_be32(mag->p + 22, string1_size < 0x10000 ? string2_size :
-		string1_size - 0x10000 + string2_size);
-	put_be32(mag->p + 26, dict_size);
-	put_be32(mag->p + 30, string1_size);
-	put_be32(mag->p + 34, code_size);
+	ldr_split_strings(string1_size, string2_size, &h.string1, &h.string2);
+	h.dict = dict_size;
+	h.decode = string1_size;
+	h.undo_size = code_size;
+	ldr_put_mag_header(mag->p, &h);
 	patch_mag(g, mag, code_size);
 	return 1;
 }
@@ -528,6 +496,7 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	const struct cpc_game *g = s->game;
 	struct ldr_buf packed = {0, 0, 0, 0};
 	type32 code_size, undo_size, string1_size, string2_size, dict_size = 0, start, i;
+	struct ldr_mag_header h = {0};
 	int ok, missing = 0;
 
 	ldr_buf_add_zeros(mag, 42);
@@ -583,24 +552,14 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 		return 0;
 	}
 
-	put_be32(mag->p + 0, 0x4D615363); /* MaSc */
-	put_be32(mag->p + 4, mag->len);
-	put_be32(mag->p + 8, 42);
-	mag->p[13] = g->version;
-	put_be32(mag->p + 14, code_size);
-	if (string1_size < 0x10000)
-	{
-		put_be32(mag->p + 18, string1_size);
-		put_be32(mag->p + 22, string2_size);
-	}
-	else
-	{
-		put_be32(mag->p + 18, 0x10000);
-		put_be32(mag->p + 22, string1_size - 0x10000 + string2_size);
-	}
-	put_be32(mag->p + 26, dict_size);
-	put_be32(mag->p + 30, string1_size); /* start of the decoding table */
-	put_be32(mag->p + 34, undo_size);
+	h.version = g->version;
+	h.total = mag->len;
+	h.code = code_size;
+	ldr_split_strings(string1_size, string2_size, &h.string1, &h.string2);
+	h.dict = dict_size;
+	h.decode = string1_size; /* start of the decoding table */
+	h.undo_size = undo_size;
+	ldr_put_mag_header(mag->p, &h);
 	patch_mag(g, mag, code_size);
 	return 1;
 }
@@ -753,19 +712,7 @@ static int cpc_load(const char *path, struct ms_loaded_game *game,
 	if (!find_disks(path, &s))
 		return -1;
 	if ((ok = build_mag(&s, &mag, err, err_size)))
-	{
-		if (!s.disk[0].spectrum && build_gfx(&s, &gfx))
-		{
-			game->gfx = gfx.p;
-			game->gfx_size = gfx.len;
-		}
-		else
-			ldr_buf_free(&gfx);
-		game->mag = mag.p;
-		game->mag_size = mag.len;
-		game->title = s.game->title;
-		game->ifid = s.game->ifid;
-	}
+		ldr_set_game(game, &mag, &gfx, !s.disk[0].spectrum && build_gfx(&s, &gfx), s.game->title, s.game->ifid);
 	else
 		ldr_buf_free(&mag);
 	free_set(&s);

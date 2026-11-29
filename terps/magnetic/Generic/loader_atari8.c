@@ -111,22 +111,6 @@ static const struct atari_game atari_games[] = {
    during play. */
 #define PAWN_UNDO_SIZE 0x3C00
 
-/* Undoes the scrambling of a block, which depends on the block's number:
-   the bytes are in reverse order, those before the pivot are XORed with
-   it and those after it with the plain byte pivot + 1 places before
-   them. */
-static void descramble(const type8 *in, type8 *out, type32 number)
-{
-	type32 pivot = number % 8, i;
-
-	for (i = 0; i < BLOCK; i++)
-		out[i] = in[BLOCK - 1 - i];
-	for (i = 0; i < pivot; i++)
-		out[i] ^= out[pivot];
-	for (i = pivot + 1; i < BLOCK; i++)
-		out[i] ^= out[i - (1 + pivot)];
-}
-
 /* Pictures */
 
 #define ATARI_WIDTH 160
@@ -325,7 +309,7 @@ static const struct atari_game *game_of_first_disk(const type8 *image)
 
 	for (g = 0; g < ATARI_GAME_COUNT; g++)
 	{
-		descramble(image + (atari_games[g].code1 & OFFSET_MASK), block, 0);
+		ldr_descramble(image + (atari_games[g].code1 & OFFSET_MASK), block, BLOCK, 0);
 		if (!memcmp(block, "\x49\xFA\xFF\xFE", 4) || !memcmp(block + 2, "\x49\xFA\xFF\xFE", 4))
 			return &atari_games[g];
 	}
@@ -446,33 +430,6 @@ static const type8 *at(const struct atari_set *s, type32 where, type32 *left)
 
 /* The story */
 
-static int hex_digit(char c)
-{
-	return c <= '9' ? c - '0' : c - 'a' + 10;
-}
-
-/* Finds the one place where the code matches a pattern of hex digits,
-   ?? for any byte. Returns its offset, or 0 if there is none or more
-   than one. */
-static type32 find_pattern(const type8 *code, type32 len, const char *pattern)
-{
-	type32 n = (type32)strlen(pattern) / 2, i, j, found = 0;
-
-	for (i = 1; i + n <= len; i++)
-	{
-		for (j = 0; j < n; j++)
-			if (pattern[2 * j] != '?' &&
-				code[i + j] != hex_digit(pattern[2 * j]) * 16 + hex_digit(pattern[2 * j + 1]))
-				break;
-		if (j < n)
-			continue;
-		if (found)
-			return 0;
-		found = i;
-	}
-	return found;
-}
-
 /* Appends blocks descrambled, numbered from *number on. Returns 0 if
    they aren't all on the disk. */
 static int add_blocks(struct ldr_buf *out, const type8 *p, type32 left, type32 blocks,
@@ -484,7 +441,7 @@ static int add_blocks(struct ldr_buf *out, const type8 *p, type32 left, type32 b
 		return 0;
 	for (; blocks; blocks--, p += BLOCK)
 	{
-		descramble(p, block, (*number)++);
+		ldr_descramble(p, block, BLOCK, (*number)++);
 		ldr_buf_add(out, block, BLOCK);
 	}
 	return !out->failed;
@@ -543,6 +500,7 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	const struct atari_game *g = s->game;
 	type32 code_size, undo_size = 0, strings_size, string1_size = 0, decode_at, dict_size = 0;
 	type32 left = 0, left2 = 0, start, number = 0, i, found;
+	struct ldr_mag_header h = {0};
 	const type8 *p, *p2;
 	int ok;
 
@@ -593,23 +551,18 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 		return 0;
 	}
 
-	put_be32(mag->p + 0, 0x4D615363); /* MaSc */
-	put_be32(mag->p + 4, mag->len);
-	put_be32(mag->p + 8, 42);
-	mag->p[13] = g->version;
-	put_be32(mag->p + 14, code_size);
-	put_be32(mag->p + 18, string1_size);
-	put_be32(mag->p + 22, strings_size - string1_size);
-	put_be32(mag->p + 26, dict_size);
-	put_be32(mag->p + 30, decode_at);
-	put_be32(mag->p + 34, undo_size);
-	if ((found = find_pattern(mag->p + 42, code_size, g->undo_pc)))
-		put_be32(mag->p + 38, found + 42);
-	if (g->protection && (found = find_pattern(mag->p + 42, code_size, g->protection)))
-	{
-		mag->p[42 + found + g->protection_at] = 0x4E; /* NOP */
-		mag->p[42 + found + g->protection_at + 1] = 0x71;
-	}
+	h.version = g->version;
+	h.total = mag->len;
+	h.code = code_size;
+	h.string1 = string1_size;
+	h.string2 = strings_size - string1_size;
+	h.dict = dict_size;
+	h.decode = decode_at;
+	h.undo_size = undo_size;
+	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
+		h.undo_pc = found + 42;
+	ldr_put_mag_header(mag->p, &h);
+	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
 	return 1;
 }
 
@@ -658,19 +611,7 @@ static int atari_load(const char *path, struct ms_loaded_game *game,
 	if (!find_disks(path, &s))
 		return -1;
 	if ((ok = build_mag(&s, &mag, err, err_size)))
-	{
-		if (build_gfx(&s, &gfx))
-		{
-			game->gfx = gfx.p;
-			game->gfx_size = gfx.len;
-		}
-		else
-			ldr_buf_free(&gfx);
-		game->mag = mag.p;
-		game->mag_size = mag.len;
-		game->title = s.game->title;
-		game->ifid = s.game->ifid;
-	}
+		ldr_set_game(game, &mag, &gfx, build_gfx(&s, &gfx), s.game->title, s.game->ifid);
 	else
 		ldr_buf_free(&mag);
 	free_set(&s);

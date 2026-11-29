@@ -292,7 +292,7 @@ static int gfx_check(void)
 		   0 or junk (0 is replaced by the file size under SAVEMEM), and
 		   ms_extract1 doesn't check them, so stop at the first offset that
 		   isn't larger than the one before. */
-		type32 pic, prev = 0;
+		type32 pic, prev = 0, last;
 
 		for (pic = 0; pic < 32; pic++)
 		{
@@ -302,7 +302,8 @@ static int gfx_check(void)
 				break;
 			prev = off;
 		}
-		for (type32 last = pic, pic = 0; pic < last; pic++)
+		last = pic;
+		for (pic = 0; pic < last; pic++)
 		{
 			type16 w, h, pal[16];
 			type8 is_anim = 0, *pix = ms_extract(pic, &w, &h, pal, &is_anim);

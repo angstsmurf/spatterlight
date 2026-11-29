@@ -27,6 +27,10 @@ void ldr_buf_free(struct ldr_buf *b);
 /* Appends the contents of a file. Returns 0 if it can't be read. */
 int ldr_append_file(struct ldr_buf *b, const char *path);
 
+/* Hands a built game over: mag, and gfx if have_gfx, else frees gfx. */
+void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_buf *gfx,
+	int have_gfx, const char *title, const char *ifid);
+
 void ldr_set_error(char *err, size_t err_size, const char *fmt, ...);
 const char *ldr_base_name(const char *path);
 
@@ -122,6 +126,40 @@ void ldr_add_mapi_blank(struct ldr_buf *out);
    at the very end of the picture (see ms_line_palettes()). */
 void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 	type32 height);
+
+/* The 42-byte header of a .mag file ("MaSc"). Sizes are in bytes;
+   decode is where the decoding table starts in the strings, undo_size how
+   much of the code changes during play, and undo_pc the code offset (from
+   the start of the file) at which the game saves its undo state, or 0. */
+struct ldr_mag_header
+{
+	type8 version;
+	type32 total, code, string1, string2, dict, decode, undo_size, undo_pc;
+};
+
+void ldr_put_mag_header(type8 *p, const struct ldr_mag_header *h);
+
+/* The emulator only takes 64K in the first string section: whatever is
+   past that is counted as the start of the second. */
+void ldr_split_strings(type32 string1_size, type32 string2_size, type32 *string1,
+	type32 *string2);
+
+/* Finds the one place where the code matches a pattern of hex digits
+   (lower case), ?? for any byte. Returns its offset, or 0 if there is
+   none or more than one. */
+type32 ldr_find_pattern(const type8 *code, type32 len, const char *pattern);
+
+/* If pattern (which may be 0) is found once, turns the two bytes at
+   offset at from it into a NOP: how the loaders take out the copy
+   protection. */
+void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32 at);
+
+/* Undoes the scrambling of a block of size bytes, which depends on the
+   block's number: the bytes are in reverse order, those before the pivot
+   (number % 8) are XORed with it and those after it with the plain byte
+   pivot + 1 places before them. The Apple II, Atari 8-bit and C64
+   releases use it with 256-byte sectors. */
+void ldr_descramble(const type8 *in, type8 *out, type32 size, type32 number);
 
 /*
  * One loader per kind of original media.

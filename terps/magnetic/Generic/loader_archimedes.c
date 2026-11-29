@@ -303,33 +303,6 @@ static int find_disk(const char *path, struct arc_disk *d)
 
 /* The story */
 
-static int hex_digit(char c)
-{
-	return c <= '9' ? c - '0' : c - 'a' + 10;
-}
-
-/* Finds the one place where the code matches a pattern of hex digits,
-   ?? for any byte. Returns its offset, or 0 if there is none or more
-   than one. */
-static type32 find_pattern(const type8 *code, type32 len, const char *pattern)
-{
-	type32 n = (type32)strlen(pattern) / 2, i, j, found = 0;
-
-	for (i = 1; i + n <= len; i++)
-	{
-		for (j = 0; j < n; j++)
-			if (pattern[2 * j] != '?' &&
-				code[i + j] != hex_digit(pattern[2 * j]) * 16 + hex_digit(pattern[2 * j + 1]))
-				break;
-		if (j < n)
-			continue;
-		if (found)
-			return 0;
-		found = i;
-	}
-	return found;
-}
-
 /* Appends a file of the game to the story, unpacking it if asked.
    Returns 0 if it can't be read. */
 static int add_file(struct arc_disk *d, int number, int packed, struct ldr_buf *mag)
@@ -353,6 +326,7 @@ static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t 
 {
 	const struct arc_game *g = d->game;
 	type32 code_size, string1_size, string2_size, dict_size = 0, start, found;
+	struct ldr_mag_header h = {0};
 	int ok;
 
 	ldr_buf_add_zeros(mag, 42);
@@ -376,23 +350,17 @@ static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t 
 		return 0;
 	}
 
-	put_be32(mag->p + 0, 0x4D615363); /* MaSc */
-	put_be32(mag->p + 4, mag->len);
-	put_be32(mag->p + 8, 42);
-	mag->p[13] = g->version;
-	put_be32(mag->p + 14, code_size);
-	put_be32(mag->p + 18, string1_size < 0x10000 ? string1_size : 0x10000);
-	put_be32(mag->p + 22, string2_size + (string1_size < 0x10000 ? 0 : string1_size - 0x10000));
-	put_be32(mag->p + 26, dict_size);
-	put_be32(mag->p + 30, string1_size); /* start of the decoding table */
-	put_be32(mag->p + 34, g->undo_size);
-	if ((found = find_pattern(mag->p + 42, code_size, g->undo_pc)))
-		put_be32(mag->p + 38, found + 42);
-	if (g->protection && (found = find_pattern(mag->p + 42, code_size, g->protection)))
-	{
-		mag->p[42 + found + g->protection_at] = 0x4E; /* NOP */
-		mag->p[42 + found + g->protection_at + 1] = 0x71;
-	}
+	h.version = g->version;
+	h.total = mag->len;
+	h.code = code_size;
+	ldr_split_strings(string1_size, string2_size, &h.string1, &h.string2);
+	h.dict = dict_size;
+	h.decode = string1_size; /* start of the decoding table */
+	h.undo_size = g->undo_size;
+	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
+		h.undo_pc = found + 42;
+	ldr_put_mag_header(mag->p, &h);
+	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
 	return 1;
 }
 
@@ -477,19 +445,7 @@ static int arc_load(const char *path, struct ms_loaded_game *game,
 	if (!find_disk(path, &d))
 		return -1;
 	if ((ok = build_mag(&d, &mag, err, err_size)))
-	{
-		game->mag = mag.p;
-		game->mag_size = mag.len;
-		game->title = d.game->title;
-		game->ifid = d.game->ifid;
-		if (build_gfx(&d, &gfx))
-		{
-			game->gfx = gfx.p;
-			game->gfx_size = gfx.len;
-		}
-		else
-			ldr_buf_free(&gfx);
-	}
+		ldr_set_game(game, &mag, &gfx, build_gfx(&d, &gfx), d.game->title, d.game->ifid);
 	else
 		ldr_buf_free(&mag);
 	ldr_buf_free(&d.image);

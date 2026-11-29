@@ -238,22 +238,6 @@ static void next_sector(type32 *track, type32 *sector)
 		++*track;
 }
 
-/* Undoes the scrambling of a sector, which depends on the sector's
-   number in its file: the bytes are in reverse order, those before the
-   pivot are XORed with it and those after it with the plain byte
-   pivot + 1 places before them. */
-static void descramble(const type8 *in, type8 *out, type32 number)
-{
-	type32 pivot = number % 8, i;
-
-	for (i = 0; i < SECTOR; i++)
-		out[i] = in[SECTOR - 1 - i];
-	for (i = 0; i < pivot; i++)
-		out[i] ^= out[pivot];
-	for (i = pivot + 1; i < SECTOR; i++)
-		out[i] ^= out[i - (1 + pivot)];
-}
-
 /* An entry of the file list: where it starts, its length in sectors and
    which sides have it: 0 for both, else 1 or 2. */
 struct c64_file
@@ -289,7 +273,7 @@ static int add_file(const struct c64_files *files, type32 number, long scramble_
 			return 0;
 		if (scramble_from >= 0)
 		{
-			descramble(data, plain, (type32)scramble_from + i);
+			ldr_descramble(data, plain, SECTOR, (type32)scramble_from + i);
 			data = plain;
 		}
 		ldr_buf_add(out, data, SECTOR);
@@ -332,7 +316,7 @@ static int read_files(const struct c64_disks *d, struct c64_files *files)
 				continue;
 			if (data[0] != 0x49 || data[1] != 0xFA)
 			{
-				descramble(data, plain, 0);
+				ldr_descramble(data, plain, SECTOR, 0);
 				if ((plain[0] != 0x49 || plain[1] != 0xFA) &&
 					(plain[2] != 0x49 || plain[3] != 0xFA))
 					continue;
@@ -370,6 +354,7 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	const struct c64_game *g = d->game;
 	struct ldr_buf packed = {0, 0, 0, 0};
 	type32 code1_size, code_size, string1_size, string2_size, dict_size = 0, start;
+	struct ldr_mag_header h = {0};
 	type32 decode, i;
 	int ok;
 
@@ -427,17 +412,16 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 				decode = i;
 		}
 
-	put_be32(mag->p + 0, 0x4D615363); /* MaSc */
-	put_be32(mag->p + 4, mag->len);
-	put_be32(mag->p + 8, 42);
-	mag->p[13] = g->version;
-	put_be32(mag->p + 14, code_size);
-	put_be32(mag->p + 18, string1_size);
-	put_be32(mag->p + 22, string2_size);
-	put_be32(mag->p + 26, dict_size);
-	put_be32(mag->p + 30, decode);
-	put_be32(mag->p + 34, code1_size);
-	put_be32(mag->p + 38, g->undo_pc);
+	h.version = g->version;
+	h.total = mag->len;
+	h.code = code_size;
+	h.string1 = string1_size;
+	h.string2 = string2_size;
+	h.dict = dict_size;
+	h.decode = decode;
+	h.undo_size = code1_size;
+	h.undo_pc = g->undo_pc;
+	ldr_put_mag_header(mag->p, &h);
 	return 1;
 }
 
@@ -718,17 +702,8 @@ static int c64_load(const char *path, struct ms_loaded_game *game,
 	if ((ok = build_mag(&d, &files, &mag, err, err_size)))
 	{
 		fix_mag(d.game, &mag);
-		if (build_gfx(&d, &files, &gfx))
-		{
-			game->gfx = gfx.p;
-			game->gfx_size = gfx.len;
-		}
-		else
-			ldr_buf_free(&gfx);
-		game->mag = mag.p;
-		game->mag_size = mag.len;
-		game->title = d.game->title;
-		game->ifid = d.game->ifid;
+		ldr_set_game(game, &mag, &gfx, build_gfx(&d, &files, &gfx), d.game->title,
+			d.game->ifid);
 	}
 	else
 		ldr_buf_free(&mag);

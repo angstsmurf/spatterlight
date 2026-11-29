@@ -309,20 +309,19 @@ static int build_mag(const struct rset *r, const struct mw_game *g,
 	const struct rsc_entry **parts, struct ldr_buf *out)
 {
 	type8 header[42];
+	struct ldr_mag_header h = {0};
 	type32 code_start, prot;
 
-	memset(header, 0, sizeof(header));
-	put_be32(header + 0, 0x4D615363); /* MaSc */
-	put_be32(header + 4, 42 + g->code_size + g->text_size + g->index_size + g->dict_size);
-	put_be32(header + 8, 42);
-	header[13] = 4;
-	put_be32(header + 14, g->code_size);
-	put_be32(header + 18, g->string_split);
-	put_be32(header + 22, g->text_size + g->index_size - g->string_split);
-	put_be32(header + 26, g->dict_size);
-	put_be32(header + 30, g->text_size);
-	put_be32(header + 34, g->undo_size);
-	put_be32(header + 38, g->undo_pc);
+	h.version = 4;
+	h.total = 42 + g->code_size + g->text_size + g->index_size + g->dict_size;
+	h.code = g->code_size;
+	h.string1 = g->string_split;
+	h.string2 = g->text_size + g->index_size - g->string_split;
+	h.dict = g->dict_size;
+	h.decode = g->text_size;
+	h.undo_size = g->undo_size;
+	h.undo_pc = g->undo_pc;
+	ldr_put_mag_header(header, &h);
 
 	ldr_buf_add(out, header, 42);
 	code_start = out->len;
@@ -1130,17 +1129,17 @@ const struct ms_loader ms_loader_mw = { mw_name_matches, mw_load, mw_identify };
  * and emu.c takes that out as well.
  */
 
-static const struct amiga_game
+static const struct mw_amiga_game
 {
 	const char *set;
 	const struct mw_game *game;
-} amiga_games[] = {
+} mw_amiga_games[] = {
 	{ "all", &mw_games[0] },
 	{ "corr", &mw_games[1] },
 	{ "guild", &mw_games[2] },
 	{ "fish", &mw_games[3] },
 };
-#define AMIGA_GAME_COUNT (sizeof(amiga_games) / sizeof(amiga_games[0]))
+#define AMIGA_GAME_COUNT (sizeof(mw_amiga_games) / sizeof(mw_amiga_games[0]))
 
 #define ADF_SIZE 901120
 #define MAX_DISK_SIZE 2000000
@@ -1228,7 +1227,7 @@ static int read_disk(const char *path, struct ldr_buf *disk)
    left in *disk if there is one. Each of the four disks of Wonderland
    counts as the game; disk One of the Collection, which is shared by its
    three games, does not: see collection_game_disk(). */
-static const struct amiga_game *amiga_game_of(const char *path, struct ldr_buf *disk)
+static const struct mw_amiga_game *mw_amiga_game_of(const char *path, struct ldr_buf *disk)
 {
 	char name[16];
 	size_t i;
@@ -1237,13 +1236,13 @@ static const struct amiga_game *amiga_game_of(const char *path, struct ldr_buf *
 		return 0;
 	for (i = 0; i < AMIGA_GAME_COUNT; i++)
 	{
-		snprintf(name, sizeof(name), "%s.2", amiga_games[i].set);
+		snprintf(name, sizeof(name), "%s.2", mw_amiga_games[i].set);
 		if (disk_has_file(disk, name))
-			return &amiga_games[i];
+			return &mw_amiga_games[i];
 	}
 	if (!disk_has_file(disk, "fish.3") && (disk_has_file(disk, "all.5") ||
 		disk_has_file(disk, "all.3") || disk_has_file(disk, "all.4")))
-		return &amiga_games[0];
+		return &mw_amiga_games[0];
 	ldr_buf_free(disk);
 	return 0;
 }
@@ -1309,6 +1308,7 @@ static int build_native_mag(const struct rset *r, const struct rset *shell,
 	const type8 *text = game_part(r, shell, g->text, 0, &text_size);
 	const type8 *index = game_part(r, shell, g->index, 0, &index_size);
 	type8 header[42];
+	struct ldr_mag_header h = {0};
 	type32 image, bss;
 
 	if (!program || !text || !index || code_length < 0x1C ||
@@ -1330,15 +1330,13 @@ static int build_native_mag(const struct rset *r, const struct rset *shell,
 		return 0;
 	}
 
-	memset(header, 0, sizeof(header));
-	put_be32(header + 0, 0x4D615363); /* MaSc */
-	put_be32(header + 4, 42 + image + bss + text_size + index_size);
-	put_be32(header + 8, 42);
-	header[13] = 5;
-	put_be32(header + 14, image + bss);
-	put_be32(header + 18, g->string_split);
-	put_be32(header + 22, text_size + index_size - g->string_split);
-	put_be32(header + 30, text_size);
+	h.version = 5;
+	h.total = 42 + image + bss + text_size + index_size;
+	h.code = image + bss;
+	h.string1 = g->string_split;
+	h.string2 = text_size + index_size - g->string_split;
+	h.decode = text_size;
+	ldr_put_mag_header(header, &h);
 
 	ldr_buf_add(out, header, 42);
 	ldr_buf_add(out, program + 0x1C, image);
@@ -1495,21 +1493,21 @@ static char *collection_game_disk(const char *path)
 	return result;
 }
 
-static int amiga_load(const char *path, struct ms_loaded_game *game,
+static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
 	struct ldr_buf disk, others[4], set = {0, 0, 0, 0}, more = {0, 0, 0, 0};
 	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
 	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
 	struct ldr_buf snd = {0, 0, 0, 0};
-	const struct amiga_game *ag;
+	const struct mw_amiga_game *ag;
 	const struct ldr_buf *one = &others[0], *two = &disk;
 	struct rset r, shell;
 	char name[16];
 	const char *names[4];
 	int have_shell, wonderland, count, i, ok;
 
-	if (!(ag = amiga_game_of(path, &disk)))
+	if (!(ag = mw_amiga_game_of(path, &disk)))
 	{
 		/* The Collection's program disk on its own is no game. */
 		if (read_disk(path, &disk))
@@ -1524,7 +1522,7 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 
 				if (other)
 				{
-					int result = amiga_load(other, game, err, err_size);
+					int result = mw_amiga_load(other, game, err, err_size);
 
 					free(other);
 					return result;
@@ -1636,11 +1634,11 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	return 1;
 }
 
-static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
+static int mw_amiga_identify(const char *path, char *ifid, size_t ifid_size,
 	char *game_path, size_t game_path_size, const char **title)
 {
 	struct ldr_buf disk;
-	const struct amiga_game *ag = amiga_game_of(path, &disk);
+	const struct mw_amiga_game *ag = mw_amiga_game_of(path, &disk);
 
 	if (!ag)
 	{
@@ -1651,7 +1649,7 @@ static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
 
 		if (other)
 		{
-			result = amiga_identify(other, ifid, ifid_size, game_path,
+			result = mw_amiga_identify(other, ifid, ifid_size, game_path,
 				game_path_size, title);
 			free(other);
 		}
@@ -1665,9 +1663,11 @@ static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
 	return strlen(ag->game->ifid) < ifid_size && strlen(path) < game_path_size;
 }
 
-static int amiga_name_matches(const char *path)
+static int mw_amiga_name_matches(const char *path)
 {
 	return is_disk_name(path);
 }
 
-const struct ms_loader ms_loader_mw_amiga = { amiga_name_matches, amiga_load, amiga_identify };
+const struct ms_loader ms_loader_mw_amiga = {
+	mw_amiga_name_matches, mw_amiga_load, mw_amiga_identify
+};

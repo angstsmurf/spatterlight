@@ -38,18 +38,21 @@ OPTIMIZE	= -O2
 # Get the definitions for Glk LINKLIBS and GLKLIB.
 include $(GLKMAKEINC)
 
-CFLAGS	= -fPIC -ansi -I$(GLKINCDIR) $(WARNINGS) $(DEBUG) $(OPTIMIZE)
-# CFLAGS= -I$(GLKINCDIR) $(WARNINGS) $(DEBUG) $(OPTIMIZE)
+CFLAGS	= -fPIC -I../Generic -I$(GLKINCDIR) $(WARNINGS) $(DEBUG) $(OPTIMIZE)
 LDFLAGS	= $(DEBUG)
 
-OBJS	= emu.o glk.o
+# The interpreter's sources are built from ../Generic in place; the list
+# is the one in ../test/Makefile, and the Xcode project's.
+vpath %.c ../Generic
+OBJS	= emu.o emu_items.o emu_undo.o emu_native.o m68k.o		\
+	  amiga_disk.o amiga_music.o st_disk.o mac_disk.o loaders.o	\
+	  loader_mw.o loader_amiga.o loader_msdos.o loader_c64.o	\
+	  loader_cpc.o loader_atari8.o loader_apple2.o			\
+	  loader_archimedes.o glk.o glk_graphics.o glk_compass.o	\
+	  glk_items.o glk_map.o glk_hints.o glk_commands.o
 OS_LIB	= $(LINKLIBS) -L$(GLKLIBDIR) $(GLKLIB)
 
 all:glkmagnetic magnetic-$(VERSION).so
-
-# Stuff copied from the generic interpreter.
-defs.h emu.c: ../Generic/defs.h ../Generic/emu.c
-	cp ../Generic/$@ $@
 
 # Build the standalone Magnetic Scrolls interpreter.
 # See glk.c comments for details on the -Wl,--wrap... options.
@@ -70,7 +73,7 @@ magnetic-$(VERSION).so: $(OBJS) $(IFPHDR)
 
 # Directory cleanup.
 clean:
-	rm -f $(OBJS) emu.c defs.h *.o glkmagnetic magnetic-$(VERSION).so
+	rm -f $(OBJS) *.o glkmagnetic magnetic-$(VERSION).so
 	rm -f magnetic_plugin.c core
 	rm -rf distribution binaries
 
@@ -101,6 +104,5 @@ dist: distclean
 	cd binaries; zip ../distribution/Magnetic22LinuxGlk.zip *
 
 # Dependencies.
-emu.o: emu.c defs.h
-glk.o: glk.c defs.h
+$(OBJS): ../Generic/defs.h glk_internal.h
  

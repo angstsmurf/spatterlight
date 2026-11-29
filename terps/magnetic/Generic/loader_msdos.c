@@ -298,6 +298,7 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 {
 	struct ldr_buf packed = {0, 0, 0, 0};
 	type32 code_size, string1_size, string2_size, dict_size = 0, start;
+	struct ldr_mag_header h = {0};
 	int ok;
 
 	ldr_buf_add_zeros(mag, 42);
@@ -342,25 +343,15 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 		return 0;
 	}
 
-	put_be32(mag->p + 0, 0x4D615363); /* MaSc */
-	put_be32(mag->p + 4, mag->len);
-	put_be32(mag->p + 8, 42);
-	mag->p[13] = g->version;
-	put_be32(mag->p + 14, code_size);
-	if (string1_size < 0x10000)
-	{
-		put_be32(mag->p + 18, string1_size);
-		put_be32(mag->p + 22, string2_size);
-	}
-	else
-	{
-		put_be32(mag->p + 18, 0x10000);
-		put_be32(mag->p + 22, string1_size - 0x10000 + string2_size);
-	}
-	put_be32(mag->p + 26, dict_size);
-	put_be32(mag->p + 30, string1_size); /* start of the decoding table */
-	put_be32(mag->p + 34, g->undo_size);
-	put_be32(mag->p + 38, g->undo_pc);
+	h.version = g->version;
+	h.total = mag->len;
+	h.code = code_size;
+	ldr_split_strings(string1_size, string2_size, &h.string1, &h.string2);
+	h.dict = dict_size;
+	h.decode = string1_size; /* start of the decoding table */
+	h.undo_size = g->undo_size;
+	h.undo_pc = g->undo_pc;
+	ldr_put_mag_header(mag->p, &h);
 
 	apply_patch(mag, &g->protection);
 	apply_patch(mag, &g->fix);
@@ -605,18 +596,8 @@ static int msdos_load(const char *path, struct ms_loaded_game *game,
 		free(dir);
 		return 0;
 	}
-	if (build_gfx(dir, g->prefix, &gfx))
-	{
-		game->gfx = gfx.p;
-		game->gfx_size = gfx.len;
-	}
-	else
-		ldr_buf_free(&gfx);
+	ldr_set_game(game, &mag, &gfx, build_gfx(dir, g->prefix, &gfx), g->title, g->ifid);
 	free(dir);
-	game->mag = mag.p;
-	game->mag_size = mag.len;
-	game->title = g->title;
-	game->ifid = g->ifid;
 	return 1;
 }
 

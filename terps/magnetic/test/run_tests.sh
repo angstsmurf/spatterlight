@@ -22,6 +22,10 @@
 #
 #   run_tests.sh [--update] [folder ...]
 #
+# The releases are checked in parallel, $MAGNETIC_JOBS at a time (default:
+# the number of CPUs); the report keeps the manifest's order. magtest is
+# built with the Makefile beside this script.
+#
 # Folders are searched five levels deep. Without any, $MAGNETIC_FIXTURES
 # (colon-separated) is used, or ~/Downloads. --update rewrites the hashes
 # in the manifest from what the loaders give now.
@@ -32,6 +36,77 @@
 
 cd "$(dirname "$0")" || exit 2
 manifest=manifest.tsv
+tab=$(printf '\t')
+sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
+
+# One release: run_tests.sh --row update work line-file folder ...
+# Writes the report line to line-file.out, the manifest line to
+# line-file.man and PASS/FAIL/SKIP to line-file.status.
+if [ "$1" = "--row" ]; then
+	update=$2 work=$3 row=$4
+	shift 4
+	IFS=$tab read -r name file filesum magsum gfxsum script playsum < "$row"
+	out=$row.dir
+	report() { echo "$2" > "$row.out"; echo "$1" > "$row.status"; }
+	finish() {
+		printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$name" "$file" "$filesum" "$magsum" "$gfxsum" "$script" "$playsum" > "$row.man"
+		rm -rf "$out"
+		exit 0
+	}
+	found=
+	# The name is a pattern to find: keep its brackets from being one.
+	pattern=$(printf '%s' "$file" | sed 's/[][*?\\]/\\&/g')
+	find "$@" -maxdepth 5 -iname "$pattern" -type f 2>/dev/null > "$row.candidates"
+	while IFS= read -r path; do
+		if [ "$(sha "$path")" = "$filesum" ]; then
+			found=$path
+			break
+		fi
+	done < "$row.candidates"
+	if [ -z "$found" ]; then
+		report SKIP "SKIP $name ($file not found)"
+		finish
+	fi
+	mkdir "$out"
+	# A release without pictures fails the picture check; that it has none
+	# is part of what the manifest's checksum of the output records.
+	if ! ./mt --orig "$found" --dump "$out" --gfxcheck > "$row.gfxcheck" 2>&1 &&
+		[ "$(tail -1 "$row.gfxcheck")" != "gfxcheck: no graphics loaded" ]; then
+		report FAIL "FAIL $name: magtest failed: $(tail -1 "$row.gfxcheck")"
+		finish
+	fi
+	newmag=$(sha "$out/game.mag")
+	newgfx=$(sha "$row.gfxcheck")
+	summary=$(tail -1 "$row.gfxcheck")
+	newplay=-
+	if [ -n "$script" ] && [ "$script" != - ]; then
+		newplay=$({ ./mt --gfx-off --exits --items --orig "$found" < "../Scripts/$script"
+			./mt --hotspots --orig "$found"; } 2> /dev/null | sha)
+		summary="$summary; $script played"
+	fi
+	if [ "$update" = 1 ]; then
+		report SET "SET  $name: $summary"
+		magsum=$newmag
+		gfxsum=$newgfx
+		playsum=$newplay
+	elif [ "$newmag" != "$magsum" ]; then
+		report FAIL "FAIL $name: .mag differs"
+	elif [ "$newgfx" != "$gfxsum" ]; then
+		report FAIL "FAIL $name: pictures differ ($summary)"
+	elif [ "$newplay" != "${playsum:--}" ]; then
+		report FAIL "FAIL $name: transcript of $script differs"
+	elif [ "$summary" = "${summary#gfxcheck: no graphics}" ] &&
+		! ./mt --orig "$found" < /dev/null 2> /dev/null | grep -q '^.*\[pic '; then
+		# Every release with pictures shows one with its first room. The
+		# Magnetic Windows ones only do so because emu.c sets their
+		# graphics flag.
+		report FAIL "FAIL $name: no picture at the start of the game"
+	else
+		report PASS "PASS $name: $summary"
+	fi
+	finish
+fi
+
 update=0
 if [ "$1" = "--update" ]; then
 	update=1
@@ -44,86 +119,41 @@ if [ $# -eq 0 ]; then
 	IFS=$oldifs
 fi
 
-cc -O2 -w -I../Generic -o mt magtest.c ../Generic/emu.c ../Generic/m68k.c ../Generic/amiga_disk.c ../Generic/amiga_music.c ../Generic/st_disk.c ../Generic/mac_disk.c ../Generic/loaders.c \
-	../Generic/loader_mw.c ../Generic/loader_amiga.c ../Generic/loader_msdos.c ../Generic/loader_c64.c ../Generic/loader_cpc.c ../Generic/loader_atari8.c ../Generic/loader_apple2.c ../Generic/loader_archimedes.c || exit 2
-
-sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
+make -s mt || exit 2
 
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-pass=0 fail=0 skip=0
-tab=$(printf '\t')
 
-: > "$tmp/manifest"
-while IFS=$tab read -r name file filesum magsum gfxsum script playsum; do
-	case $name in
+# One file per line of the manifest; comments are kept as they are.
+n=0
+while IFS= read -r line; do
+	n=$((n + 1))
+	row=$tmp/$(printf '%04d' $n)
+	case $line in
 	''|'#'*)
-		printf '%s\n' "$name${file:+$tab$file}" >> "$tmp/manifest"
-		continue ;;
+		printf '%s\n' "$line" > "$row.man" ;;
+	*)
+		printf '%s\n' "$line" > "$row"
+		echo "$row" >> "$tmp/rows" ;;
 	esac
-	found=
-	# The name is a pattern to find: keep its brackets from being one.
-	pattern=$(printf '%s' "$file" | sed 's/[][*?\\]/\\&/g')
-	find "$@" -maxdepth 5 -iname "$pattern" -type f 2>/dev/null > "$tmp/candidates"
-	while IFS= read -r path; do
-		if [ "$(sha "$path")" = "$filesum" ]; then
-			found=$path
-			break
-		fi
-	done < "$tmp/candidates"
-	if [ -z "$found" ]; then
-		echo "SKIP $name ($file not found)"
-		skip=$((skip + 1))
-		printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$name" "$file" "$filesum" "$magsum" "$gfxsum" "$script" "$playsum" >> "$tmp/manifest"
-		continue
-	fi
-	rm -rf "$tmp/out"
-	mkdir "$tmp/out"
-	# A release without pictures fails the picture check; that it has none
-	# is part of what the manifest's checksum of the output records.
-	if ! ./mt --orig "$found" --dump "$tmp/out" --gfxcheck > "$tmp/gfxcheck" 2>&1 &&
-		[ "$(tail -1 "$tmp/gfxcheck")" != "gfxcheck: no graphics loaded" ]; then
-		echo "FAIL $name: magtest failed: $(tail -1 "$tmp/gfxcheck")"
-		fail=$((fail + 1))
-		printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$name" "$file" "$filesum" "$magsum" "$gfxsum" "$script" "$playsum" >> "$tmp/manifest"
-		continue
-	fi
-	newmag=$(sha "$tmp/out/game.mag")
-	newgfx=$(sha "$tmp/gfxcheck")
-	summary=$(tail -1 "$tmp/gfxcheck")
-	newplay=-
-	if [ -n "$script" ] && [ "$script" != - ]; then
-		newplay=$({ ./mt --gfx-off --exits --items --orig "$found" < "../Scripts/$script"
-			./mt --hotspots --orig "$found"; } 2> /dev/null | sha)
-		summary="$summary; $script played"
-	fi
-	if [ $update = 1 ]; then
-		echo "SET  $name: $summary"
-		magsum=$newmag
-		gfxsum=$newgfx
-		playsum=$newplay
-	elif [ "$newmag" != "$magsum" ]; then
-		echo "FAIL $name: .mag differs"
-		fail=$((fail + 1))
-	elif [ "$newgfx" != "$gfxsum" ]; then
-		echo "FAIL $name: pictures differ ($summary)"
-		fail=$((fail + 1))
-	elif [ "$newplay" != "${playsum:--}" ]; then
-		echo "FAIL $name: transcript of $script differs"
-		fail=$((fail + 1))
-	elif [ "$summary" = "${summary#gfxcheck: no graphics}" ] &&
-		! ./mt --orig "$found" < /dev/null 2> /dev/null | grep -q '^.*\[pic '; then
-		# Every release with pictures shows one with its first room. The
-		# Magnetic Windows ones only do so because emu.c sets their
-		# graphics flag.
-		echo "FAIL $name: no picture at the start of the game"
-		fail=$((fail + 1))
-	else
-		echo "PASS $name: $summary"
-		pass=$((pass + 1))
-	fi
-	printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$name" "$file" "$filesum" "$magsum" "$gfxsum" "$script" "$playsum" >> "$tmp/manifest"
 done < "$manifest"
+
+jobs=${MAGNETIC_JOBS:-$(sysctl -n hw.ncpu 2>/dev/null || nproc 2>/dev/null || echo 4)}
+[ -s "$tmp/rows" ] && xargs -P "$jobs" -I{} sh "./$(basename "$0")" --row "$update" "$tmp" {} "$@" < "$tmp/rows"
+
+pass=0 fail=0 skip=0
+: > "$tmp/manifest"
+for man in "$tmp"/*.man; do
+	cat "$man" >> "$tmp/manifest"
+	row=${man%.man}
+	[ -f "$row.out" ] || continue
+	cat "$row.out"
+	case $(cat "$row.status") in
+	PASS) pass=$((pass + 1)) ;;
+	FAIL) fail=$((fail + 1)) ;;
+	SKIP) skip=$((skip + 1)) ;;
+	esac
+done
 
 if [ $update = 1 ]; then
 	cp "$tmp/manifest" "$manifest"
