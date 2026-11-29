@@ -105,12 +105,32 @@ static int parse_set_name(const char *base, char *prefix, int *number)
 	return 0;
 }
 
+/* BOOT.RSC and USER.RSC are the program's own resources, outside the
+   numbered sets: one of each beside Wonderland's set, and one BOOT.RSC
+   for the three games of the Collection. They stand for the game, or the
+   first game, in their folder. */
+static int is_program_resource(const char *base)
+{
+	static const char *const names[2] = { "BOOT.RSC", "USER.RSC" };
+	size_t i, j;
+
+	for (i = 0; i < 2; i++)
+	{
+		for (j = 0; base[j] && toupper((unsigned char)base[j]) == names[i][j]; j++)
+			;
+		if (!base[j] && !names[i][j])
+			return 1;
+	}
+	return 0;
+}
+
 static int mw_name_matches(const char *path)
 {
 	char prefix[8];
 	int number;
+	const char *base = ldr_base_name(path);
 
-	return parse_set_name(ldr_base_name(path), prefix, &number);
+	return parse_set_name(base, prefix, &number) || is_program_resource(base);
 }
 
 /* Finds the file in dir that is number in the set named by prefix,
@@ -757,8 +777,11 @@ static int hints_from_set(const struct rset *r, struct ldr_buf *out)
 /* Entry points */
 
 /* For a folder, picks the one set in it that holds a game. Returns -1 if
-   there is none. */
-static int prefix_for_folder(const char *dir, char *prefix, char *err, size_t err_size)
+   there is none. With several, as in the Collection, it is an error,
+   unless first is set: then it is the first on the program's menu, The
+   Guild of Thieves (G), Corruption (C), Fish! (F). */
+static int prefix_for_folder(const char *dir, char *prefix, int first,
+	char *err, size_t err_size)
 {
 	DIR *d;
 	struct dirent *de;
@@ -788,6 +811,21 @@ static int prefix_for_folder(const char *dir, char *prefix, char *err, size_t er
 	}
 	if (!count)
 		return -1;
+	if (first)
+	{
+		static const char *const order[3] = { "G", "C", "F" };
+		int k;
+
+		for (k = 0; k < 3; k++)
+			for (i = 0; i < count; i++)
+				if (!strcmp(found[i], order[k]))
+				{
+					strcpy(prefix, found[i]);
+					return 1;
+				}
+		strcpy(prefix, found[0]);
+		return 1;
+	}
 	ldr_set_error(err, err_size, "%s holds more than one game; open one of its .RSC files", dir);
 	return 0;
 }
@@ -802,7 +840,9 @@ static int resolve_set(const char *path, char **dir, char *prefix, char *err, si
 	if (!(*dir = ldr_folder_of(path, &is_dir)))
 		return -1;
 	if (is_dir)
-		result = prefix_for_folder(path, prefix, err, err_size);
+		result = prefix_for_folder(path, prefix, 0, err, err_size);
+	else if (is_program_resource(ldr_base_name(path)))
+		result = prefix_for_folder(*dir, prefix, 1, err, err_size);
 	else if (!parse_set_name(ldr_base_name(path), prefix, &number))
 		result = -1;
 	if (result != 1)

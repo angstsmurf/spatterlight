@@ -27,6 +27,10 @@ marked *(unverified)* are guesses to be checked first.
   animations) and `.hnt`. The Collection hints come from the shell set `S`.
   - `.mag` byte-identical to `xtractmw` output for all four games.
   - Every picture/animation identical to `mw2gfx.py`'s.
+- `BOOT.RSC` and `USER.RSC`, the program's own resources outside the
+  numbered sets, are taken too (2026-11-29): they stand for the game in their
+  folder, and in the Collection's folder for the first on its menu (Guild,
+  then Corruption, then Fish!). The library entry is the game's `TWO` file.
 - `glk.c` runs a game from an `.RSC` path via `ms_load_original()`.
 - App: `rsc` is in `gGameFileTypes`; `GameImporter` identifies a set
   in-process with `ms_identify_original()` (no babel) and stores it as its
