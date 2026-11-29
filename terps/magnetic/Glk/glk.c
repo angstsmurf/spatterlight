@@ -3676,8 +3676,8 @@ static int gms_map_center_x = 0, gms_map_center_y = 0;
 /*
  * The pan and zoom buttons, as Scarier's map has them (see
  * terps/scarier/map/map_layout.cpp, where these are drawn the same way): a
- * row at the top right of the window, over a strip of it the map is kept
- * out of.  There are no buttons, and no strip, where the library has no
+ * row at the bottom left of the window, over a strip of it the map is
+ * kept out of.  There are no buttons, and no strip, where the library has no
  * mouse input for the window.
  */
 enum {
@@ -3689,6 +3689,10 @@ enum {
   GMS_MAP_CHROME_H = 20
 };
 static int gms_map_chrome_h = 0;
+
+/* The top of the row of buttons, in the strip at the bottom. */
+#define GMS_MAP_BTN_TOP \
+  (gms_map_height - GMS_MAP_BTN_PAD - GMS_MAP_BTN_SIZE)
 static unsigned int gms_map_chrome_enabled = 0;
 
 /*
@@ -4824,11 +4828,10 @@ gms_map_paint (void)
   gms_map_x = gms_map_frame_axis (left, right, gms_map_width,
                                   &gms_map_center_x,
                                   GMS_MAP_BTN_PAN_L, GMS_MAP_BTN_PAN_R);
-  gms_map_y = gms_map_chrome_h
-              + gms_map_frame_axis (top, bottom,
-                                    gms_map_height - gms_map_chrome_h,
-                                    &gms_map_center_y,
-                                    GMS_MAP_BTN_PAN_U, GMS_MAP_BTN_PAN_D);
+  gms_map_y = gms_map_frame_axis (top, bottom,
+                                  gms_map_height - gms_map_chrome_h,
+                                  &gms_map_center_y,
+                                  GMS_MAP_BTN_PAN_U, GMS_MAP_BTN_PAN_D);
 
   /*
    * The panes that are up, from the bottom one: of this level, and of the
@@ -4863,29 +4866,27 @@ enum { GMS_MAP_ZOOM_COUNT = sizeof (GMS_MAP_ZOOMS) / sizeof (GMS_MAP_ZOOMS[0]) }
 /*
  * gms_map_buttons()
  *
- * Lay out the row of buttons, right-aligned at the top of the window: the
- * four pan buttons, left out while the whole sheet fits, then zoom in and
- * out.  Fill in the buttons' kinds and the left edge of each, and return
- * how many there are; neighbours share a column of border.
+ * Lay out the row of buttons, at the bottom left of the window: zoom in
+ * and out in the corner, then the four pan buttons, left out while the
+ * whole sheet fits, so that the zoom buttons stay put.  Fill in the
+ * buttons' kinds and the left edge of each, and return how many there are;
+ * neighbours share a column of border.
  */
 static int
 gms_map_buttons (int kinds[GMS_MAP_BTN_COUNT], int lefts[GMS_MAP_BTN_COUNT])
 {
-  int first, count, index, x;
+  static const int order[GMS_MAP_BTN_COUNT] = {
+    GMS_MAP_BTN_ZOOM_IN, GMS_MAP_BTN_ZOOM_OUT, GMS_MAP_BTN_PAN_L,
+    GMS_MAP_BTN_PAN_R, GMS_MAP_BTN_PAN_U, GMS_MAP_BTN_PAN_D
+  };
+  int count, index, x = GMS_MAP_BTN_PAD;
 
   if (gms_map_chrome_h == 0)
     return 0;
-  first = gms_map_chrome_enabled & GMS_MAP_PAN_BITS
-          ? GMS_MAP_BTN_PAN_L : GMS_MAP_BTN_ZOOM_IN;
-  count = GMS_MAP_BTN_COUNT - first;
-
-  x = gms_map_width - GMS_MAP_BTN_PAD
-      - (count * GMS_MAP_BTN_SIZE - (count - 1));
-  if (x < GMS_MAP_BTN_PAD)
-    x = GMS_MAP_BTN_PAD;
+  count = gms_map_chrome_enabled & GMS_MAP_PAN_BITS ? GMS_MAP_BTN_COUNT : 2;
   for (index = 0; index < count; index++)
     {
-      kinds[index] = first + index;
+      kinds[index] = order[index];
       lefts[index] = x;
       x += GMS_MAP_BTN_SIZE - 1;
     }
@@ -4945,11 +4946,11 @@ gms_map_draw_button (int kind, int x, int enabled)
                              enabled ? 0.12 : 0.06),
          ink = gms_map_button_ink (enabled);
   int mid = (GMS_MAP_BTN_SIZE - 2) / 2, alpha = enabled ? 255 : 140;
-  int left = x + 1, top = GMS_MAP_BTN_PAD + 1, along, across, step;
+  int left = x + 1, top = GMS_MAP_BTN_TOP + 1, along, across, step;
 
   /* Inside the border only, so that a shared border is not blended twice. */
   rgbsurf_fill_rect (surface, left, top, x + GMS_MAP_BTN_SIZE - 1,
-                     GMS_MAP_BTN_PAD + GMS_MAP_BTN_SIZE - 1,
+                     GMS_MAP_BTN_TOP + GMS_MAP_BTN_SIZE - 1,
                      face, GMS_MAP_BTN_ALPHA);
 
   if (kind == GMS_MAP_BTN_ZOOM_IN || kind == GMS_MAP_BTN_ZOOM_OUT)
@@ -5007,7 +5008,7 @@ static void
 gms_map_draw_buttons (void)
 {
   int kinds[GMS_MAP_BTN_COUNT], lefts[GMS_MAP_BTN_COUNT], count, index;
-  const int top = GMS_MAP_BTN_PAD, bottom = top + GMS_MAP_BTN_SIZE - 1;
+  const int top = GMS_MAP_BTN_TOP, bottom = top + GMS_MAP_BTN_SIZE - 1;
 
   count = gms_map_buttons (kinds, lefts);
   for (index = 0; index < count; index++)
@@ -5046,7 +5047,7 @@ gms_map_button_at (glsi32 x, glsi32 y)
   for (index = 0; index < count; index++)
     {
       if (x >= lefts[index] && x < lefts[index] + GMS_MAP_BTN_SIZE
-          && y >= GMS_MAP_BTN_PAD && y < GMS_MAP_BTN_PAD + GMS_MAP_BTN_SIZE)
+          && y >= GMS_MAP_BTN_TOP && y < GMS_MAP_BTN_TOP + GMS_MAP_BTN_SIZE)
         return kinds[index];
     }
   return GMS_MAP_BTN_NONE;

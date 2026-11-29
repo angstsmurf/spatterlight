@@ -1291,8 +1291,8 @@ tracing build of `emu.c`:
     rooms forced visited (a temporary hook, not in the tree): whole sheets
     of Guild, Corruption and Fish!, the thin and fancy panes, the stacked
     floors of Corruption, the picture labels.
-  - Map controls as in Scarier's map: a row of buttons at the top right
-    pans by a quarter of the window and zooms between 4 and 48 pixels a
+  - Map controls as in Scarier's map: a row of buttons at the bottom
+    left, zoom first (moved from the top right 2026-11-29) pans by a quarter of the window and zooms between 4 and 48 pixels a
     room (24 is the original layout; 48, added 2026-11-29, doubles each of
     its pixels, tiles, pictures, names and tile outlines alike). Zoomed
     out, rooms are empty boxes, with no tiles, exit pictures or names. The view moves
