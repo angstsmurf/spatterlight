@@ -11,7 +11,7 @@
  *                animation to the end, print one line per picture with
  *                hashes of the pixels, palette and every animation frame.
  *   --hints      print the hint tree.
- *   --dump DIR   with --orig: write the extracted game.mag/.gfx/.hnt to DIR.
+ *   --dump DIR   with --orig: write the extracted game.mag/.gfx/.hnt/.snd to DIR.
  *   --identify PATH  print the IFID and game file of original media.
  *   --mem        read the files into memory and load them with ms_init_mem().
  *   --exits      print an "[exits ROOM: n e ...]" line whenever a Magnetic
@@ -258,9 +258,13 @@ static void show_items(void)
 
 void ms_playmusic(type8 *midi_data, type32 length, type16 tempo)
 {
-	(void)tempo;
+	static int playing = 0;
+
 	if (midi_data)
-		printf("[music %u bytes]\n", (unsigned)length);
+		printf("[music %u bytes, tempo %u]\n", (unsigned)length, (unsigned)tempo);
+	else if (playing)
+		printf("[music off]\n");
+	playing = midi_data != NULL;
 }
 
 static type32 read_be32(const type8 *p)
@@ -626,7 +630,8 @@ int main(int argc, char **argv)
 		}
 		if (dump && (write_file(dump, "game.mag", game.mag, game.mag_size) ||
 		             write_file(dump, "game.gfx", game.gfx, game.gfx_size) ||
-		             write_file(dump, "game.hnt", game.hnt, game.hnt_size)))
+		             write_file(dump, "game.hnt", game.hnt, game.hnt_size) ||
+		             write_file(dump, "game.snd", game.snd, game.snd_size)))
 			return 1;
 		if (game.title_rgb && (gfxcheck || dump))
 		{
@@ -640,6 +645,20 @@ int main(int argc, char **argv)
 				       game.title_height, (unsigned long)(sum & 0xffffffff));
 			if (dump && write_ppm(dump, "title.ppm", &game))
 				return 1;
+		}
+		if (game.music_disk && (gfxcheck || dump))
+		{
+			type32 length, repeat, k, sum = 0;
+			type8 *wav = ms_title_music(&game, &length, &repeat);
+
+			for (k = 0; k < length; k++)
+				sum = sum * 31 + wav[k];
+			if (gfxcheck)
+				printf("title music %u bytes, repeats from %u, %08lx\n",
+				       length, repeat, (unsigned long)(sum & 0xffffffff));
+			if (dump && wav && write_file(dump, "title.wav", wav, length))
+				return 1;
+			free(wav);
 		}
 		if (hotspots)
 		{

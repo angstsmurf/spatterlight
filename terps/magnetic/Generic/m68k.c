@@ -151,6 +151,8 @@ static uint32_t read8(struct m68k *cpu, uint32_t address)
 	address &= 0xffffff;
 	if (address >= cpu->mem_size)
 	{
+		if (cpu->io)
+			return cpu->io(cpu, address, 1, 0, 0) & 0xff;
 		if (cpu->empty_reads)
 			return 0;
 		fault(cpu, M68K_BUS_ERROR, address, 0);
@@ -167,6 +169,8 @@ static uint32_t read16(struct m68k *cpu, uint32_t address)
 	address &= 0xffffff;
 	if (address >= cpu->mem_size || cpu->mem_size - address < 2)
 	{
+		if (cpu->io)
+			return cpu->io(cpu, address, 2, 0, 0) & 0xffff;
 		if (cpu->empty_reads)
 			return m68k_peek16(cpu, address);
 		fault(cpu, M68K_BUS_ERROR, address, 0);
@@ -184,6 +188,8 @@ static uint32_t read32(struct m68k *cpu, uint32_t address)
 	address &= 0xffffff;
 	if (address >= cpu->mem_size || cpu->mem_size - address < 4)
 	{
+		if (cpu->io)
+			return cpu->io(cpu, address, 4, 0, 0) & 0xffffffff;
 		if (cpu->empty_reads)
 			return m68k_peek32(cpu, address);
 		fault(cpu, M68K_BUS_ERROR, address, 0);
@@ -196,7 +202,14 @@ static void write8(struct m68k *cpu, uint32_t address, uint32_t value)
 {
 	address &= 0xffffff;
 	if (address >= cpu->mem_size)
+	{
+		if (cpu->io)
+		{
+			cpu->io(cpu, address, 1, value & 0xff, 1);
+			return;
+		}
 		fault(cpu, M68K_BUS_ERROR, address, 1);
+	}
 	cpu->mem[address] = (uint8_t)value;
 }
 
@@ -208,7 +221,14 @@ static void write16(struct m68k *cpu, uint32_t address, uint32_t value)
 		fault(cpu, M68K_ADDRESS_ERROR, address, 1);
 	address &= 0xffffff;
 	if (address >= cpu->mem_size || cpu->mem_size - address < 2)
+	{
+		if (cpu->io)
+		{
+			cpu->io(cpu, address, 2, value & 0xffff, 1);
+			return;
+		}
 		fault(cpu, M68K_BUS_ERROR, address, 1);
+	}
 	p = cpu->mem + address;
 	p[0] = (uint8_t)(value >> 8);
 	p[1] = (uint8_t)value;
@@ -222,7 +242,14 @@ static void write32(struct m68k *cpu, uint32_t address, uint32_t value)
 		fault(cpu, M68K_ADDRESS_ERROR, address, 1);
 	address &= 0xffffff;
 	if (address >= cpu->mem_size || cpu->mem_size - address < 4)
+	{
+		if (cpu->io)
+		{
+			cpu->io(cpu, address, 4, value & 0xffffffff, 1);
+			return;
+		}
 		fault(cpu, M68K_BUS_ERROR, address, 1);
+	}
 	p = cpu->mem + address;
 	p[0] = (uint8_t)(value >> 24);
 	p[1] = (uint8_t)(value >> 16);
@@ -1667,6 +1694,8 @@ int m68k_run(struct m68k *cpu, long count)
 	{
 		left--;
 		step(cpu);
+		if (cpu->after)
+			cpu->after(cpu);
 	}
 	cpu->abort = outer;
 	return cpu->state;

@@ -121,6 +121,7 @@
 #include <sys/stat.h>
 
 #include "amiga_disk.h"
+#include "amiga_music.h"
 #include "st_disk.h"
 #include "mac_disk.h"
 #include "loader_internal.h"
@@ -147,6 +148,7 @@ struct amiga_title
 {
 	const char *front, *picture;
 	type16 skip;
+	int music;      /* the program plays a tune: see amiga_music.h */
 };
 
 struct amiga_game
@@ -814,13 +816,13 @@ static const char *const pawn_st_disk_pictures[] = {
 /* The Amiga's titles: the program that shows one, the picture and how
    many bytes of each of its rows of a plane go unshown. See
    amiga_ham_title(). */
-static const struct amiga_title jinxter_title = { "j1", "j2", 0 };
-static const struct amiga_title corruption_title = { "c1", "c14", 0 };
-static const struct amiga_title fish_title = { "f1", "f2", 0 };
+static const struct amiga_title jinxter_title = { "j1", "j2", 0, 1 };
+static const struct amiga_title corruption_title = { "c1", "c14", 0, 1 };
+static const struct amiga_title fish_title = { "f1", "f2", 0, 1 };
 static const struct amiga_title guild_title =
-	{ GUILD_DIR "guild1", GUILD_DIR "guild2", 10 };
+	{ GUILD_DIR "guild1", GUILD_DIR "guild2", 10, 0 };
 static const struct amiga_title pawn_title =
-	{ PAWN_DIR "Pawn16", PAWN_DIR "Pawn26", 10 };
+	{ PAWN_DIR "Pawn16", PAWN_DIR "Pawn26", 10, 1 };
 
 static const struct amiga_game amiga_games[] = {
 	{ "Jinxter", "MAGNETIC-3", AMIGA, "j31", 197800,
@@ -1929,6 +1931,15 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 					&game->title_width, &game->title_height);
 			free(front);
 			free(picture);
+			if (front && g->amiga_title->music)
+			{
+				/* The disk is kept, for ms_title_music(). */
+				game->music_disk = disk.p;
+				game->music_disk_size = (type32)disk.len;
+				game->music_program = g->amiga_title->front;
+				disk.p = 0;
+				disk.len = 0;
+			}
 		}
 	}
 	else
@@ -1956,6 +1967,38 @@ static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
 	if (title)
 		*title = g->title;
 	return strlen(g->ifid) < ifid_size && strlen(game_path) < game_path_size;
+}
+
+type8 *ms_title_music(const struct ms_loaded_game *game, type32 *length,
+	type32 *repeat)
+{
+	char folder[32];
+	const char *name = game->music_program, *slash;
+	type8 *front, *music;
+	type32 front_length;
+
+	*length = *repeat = 0;
+	if (!game->music_disk || !name)
+		return 0;
+	front = amiga_disk_read(game->music_disk, game->music_disk_size, name,
+		&front_length);
+	/* A cracked disk may have the drawer's files in its root. */
+	slash = strrchr(name, '/');
+	if (!front && slash)
+		front = amiga_disk_read(game->music_disk, game->music_disk_size,
+			slash + 1, &front_length);
+	if (!front)
+		return 0;
+	folder[0] = 0;
+	if (slash && (size_t)(slash - name) < sizeof(folder))
+	{
+		memcpy(folder, name, (size_t)(slash - name));
+		folder[slash - name] = 0;
+	}
+	music = amiga_title_music(game->music_disk, game->music_disk_size, folder,
+		front, front_length, length, repeat);
+	free(front);
+	return music;
 }
 
 const struct ms_loader ms_loader_amiga = { amiga_name_matches, amiga_load, amiga_identify };

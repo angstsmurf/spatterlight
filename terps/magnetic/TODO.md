@@ -923,7 +923,7 @@ Today:
 | 10 | 2 | open **map** window (`MAP`) | `ms_openwindow()` toggles the Glk map window (2026-11-28; Wonderland only, else "[This function is not supported.]") |
 | 10 | 3 | open **compass** window | `ms_openwindow()` toggles the Glk compass (2026-11-28) |
 | 10 | 4 | help/hints | works (`ms_showhints`) |
-| 13 | 0 / name | stop / play music | `ms_playmusic()` is an empty stub in `glk.c` (~4022) |
+| 13 | 0 / name | stop / play music | `ms_playmusic()` in `glk.c` plays the MIDI file on a Glk sound channel |
 
 The record is at a1: u16 length, type byte, data. Verified 2026-11-28 with a
 tracing build of `emu.c`:
@@ -1393,18 +1393,57 @@ tracing build of `emu.c`:
     *(not checked for all 113 rooms)*; the reported-exit masks are not in
     saves or autosaves; not yet looked at in the real app or compared with
     the original running.
-- [ ] **Music.** Not possible within the Glk spec: `glk_schannel_play()`
-  takes a resource number from a Blorb file and there is no call that plays
-  a buffer. It needs either a Spatterlight extension or a Blorb built on the
-  fly, so it was left out of the 2026-11-28 pass, which kept to the spec.
-  - Wonderland has `t-*` scores plus instrument samples (`Piano`, `Violin`,
-    `Tuba`, …) as type-4 resources.
-  - `emu.c` `sound_extract()` builds MIDI from a `.snd` file (`init_snd`),
-    but `glk.c` passes no sound file, and `ms_playmusic()` does nothing.
-  1. Have the loader build the `.snd` buffer from the resources.
-  2. Implement `ms_playmusic()` with Glk sound (Spatterlight plays MIDI; see
-     the Sounds pass).
-  - The instrument samples are a later refinement.
+- [x] **Music** (done 2026-11-29). Wonderland's six tunes play in the app.
+  - The `t-*` type-4 resources are already MIDI files (format 0, one track,
+    96 ticks a beat): `t-mus`, `t-cat`, `t-croq`, `t-crt`, `t-pal`, `t-madt`.
+    `build_snd()` in `loader_mw.c` puts them in a MaSd `.snd` buffer for
+    `emu.c` `sound_extract()`, for MS-DOS, Amiga and ST alike. `t-pal` and
+    `t-madt` in the MS-DOS files run on past the end of the track; the
+    length comes from the track header.
+  - The files carry no tempo. The ones used are SndLink's (Stefan Meier,
+    set by ear): 180, 95, 120, 100, 120, 120 in the order above.
+  - `glk.c` `ms_playmusic()` writes the tune, with a set-tempo event put
+    first in the track, to a temporary file, registers it with
+    `gli_add_resource_from_path()` (a Spatterlight extension; outside it the
+    function does nothing) and plays it once on a sound channel. A `.snd`
+    file beside a `.mag` is picked up too.
+  - `magtest` prints `[music N bytes, tempo T]`; `Wonder.rec` sets off all
+    six. `--dump` writes `game.snd`.
+  - Fish! in the Collection asks for `t-crt` in the courtroom, but the
+    Collection has no tune: there is no `MThd` in its MS-DOS files or on
+    any of its four Amiga or four ST disks (the same search finds six on
+    disk 2 of Wonderland). The name is only in Fish!'s code and in the
+    shell program's list of Wonderland's six tune names. So it stays
+    silent, as it must have in the original.
+  - Limits: *not yet heard in the app*, only built; whether the originals
+    repeat a tune was not looked into (it plays once); the tempos are
+    SndLink's guesses, not read from the original programs; the instrument
+    samples (`Piano`, `Violin`, `Tuba`, …) are not used, the app's MIDI
+    synthesizer plays the tunes; a tune does not resume after an
+    autorestore; the temporary file is not removed.
+  - The title music of the early Amiga releases is another thing: a player
+    of its own in the front program (`c1`, `j1`, `f1`, `Pawn16`; not in
+    `guild1` or Myth's `m1`), "Title music by John Molloy", with a
+    byte-coded score of up to 15 tracks in the program and the instruments
+    as headerless signed 8-bit samples in files of their own (`c3`-`c13`).
+    **Done** (`Generic/amiga_music.c`): the front program is run on
+    `m68k.c` under a stand-in exec and dos, its vertical blank server is
+    called fifty times a second and its four audio interrupt routines when
+    a channel asks, and a model of Paula's sound channels writes a WAV
+    file (22050 Hz stereo, a third of each side mixed into the other).
+    Nothing of the score's format is known to the code. All four tunes go
+    round for ever; the render stops when the program's memory is as it
+    was at an earlier frame (Corruption 219 s, back to 0.4 s; Jinxter
+    209 s, to 11.8 s; Fish! 126 s, to 9.3 s; The Pawn 211 s, to 1.8 s).
+    `glk.c` plays the part before that point once and the rest repeating,
+    under the title picture, and stops on the key. Making a tune takes
+    about a second, after the picture is up. `magtest --gfxcheck` pins a
+    checksum of each. Limits: not yet heard in the app, and not compared
+    with a real Amiga or an emulator; an instruction is counted as 12
+    cycles whatever it is (NOP 4, DBRA 10), which sets how long the
+    player's fade loops last; no filter; a short gap is possible where
+    the repeating part takes over, since that waits for Glk's sound
+    notification.
 - [ ] **Fonts and cursors** (types 8, 10): not needed. The Glk styles replace
       them.
 
@@ -1417,8 +1456,8 @@ tracing build of `emu.c`:
 3. ~~Clickable pictures, compass, item windows~~ (done 2026-11-28).
 4. ~~Remaining platform loaders~~ (original DOS done 2026-11-27, C64,
    CPC, Spectrum +3, Atari 8-bit, Apple II and Archimedes 2026-11-28).
-5. ~~Map~~ (done 2026-11-28). Amiga/ST story extraction; music (needs more
-   than the Glk spec).
+5. ~~Map~~ (done 2026-11-28). ~~Music~~ (done 2026-11-29). Amiga/ST story
+   extraction.
 
 ### Reference: scratch tools from the 2026-10-20 Wonderland conversion
 

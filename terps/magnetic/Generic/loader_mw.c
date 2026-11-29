@@ -734,6 +734,87 @@ static void build_map(const struct rset *r, struct ldr_buf *out)
 	}
 }
 
+/* Music */
+
+/* The tunes are type 4 resources named "t-...", each a MIDI file of one
+   track. Only Wonderland has any, six of them: Fish! in the Collection
+   asks for "t-crt" in its courtroom, but no file of it holds the tune.
+   They go into a MaSd file as SndLink builds it: "MaSd", the length of the table
+   as a big-endian word, then for each tune its name in 8 bytes, a tempo
+   in beats a minute, and the place and length of the MIDI file as
+   big-endian longs.
+
+   The files say nothing about tempo; the ones here are SndLink's, set by
+   ear by Stefan Meier. Some of the MS-DOS resources run on past the end of
+   the track, so the length is taken from the track's header. */
+static type32 tune_length(const type8 *p, type32 length)
+{
+	type32 track;
+
+	if (length < 22 || memcmp(p, "MThd", 4) || be32(p + 4) != 6 || memcmp(p + 14, "MTrk", 4))
+		return 0;
+	track = be32(p + 18);
+	return track < length - 22 ? 22 + track : length;
+}
+
+static type32 tune_tempo(const char *name)
+{
+	static const struct { const char *name; type32 tempo; } tempos[] = {
+		{ "t-mus", 180 }, { "t-cat", 95 }, { "t-croq", 120 },
+		{ "t-crt", 100 }, { "t-pal", 120 }, { "t-madt", 120 }
+	};
+	size_t i;
+
+	for (i = 0; i < sizeof(tempos) / sizeof(tempos[0]); i++)
+		if (!strcmp(name, tempos[i].name))
+			return tempos[i].tempo;
+	return 120;
+}
+
+static int is_tune(const struct rset *r, const struct rsc_entry *e)
+{
+	return e->type == 4 && e->name[0] == 't' && e->name[1] == '-' &&
+		tune_length(r->data + e->offset, e->length);
+}
+
+static void build_snd(const struct rset *r, struct ldr_buf *out)
+{
+	type32 i, count = 0, offset;
+
+	for (i = 0; i < r->count; i++)
+		count += is_tune(r, &r->entries[i]);
+	if (!count || count > 0xffff / 18)
+		return;
+	ldr_buf_add(out, "MaSd", 4);
+	ldr_buf_add_be16(out, 18 * count);
+	offset = 6 + 18 * count;
+	for (i = 0; i < r->count; i++)
+	{
+		const struct rsc_entry *e = &r->entries[i];
+		type8 name[8];
+		type32 length;
+
+		if (!is_tune(r, e))
+			continue;
+		length = tune_length(r->data + e->offset, e->length);
+		memset(name, 0, sizeof(name));
+		memcpy(name, e->name, strlen(e->name));
+		ldr_buf_add(out, name, 8);
+		ldr_buf_add_be16(out, tune_tempo(e->name));
+		ldr_buf_add_be32(out, offset);
+		ldr_buf_add_be32(out, length);
+		offset += length;
+	}
+	for (i = 0; i < r->count; i++)
+	{
+		const struct rsc_entry *e = &r->entries[i];
+
+		if (is_tune(r, e))
+			ldr_buf_add(out, r->data + e->offset,
+				tune_length(r->data + e->offset, e->length));
+	}
+}
+
 /* Hints: a MaHt file is "MaHt" followed by the helpee index with the
    helpxt strings put in place of their offsets, all little-endian:
 
@@ -890,6 +971,7 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 	struct rset r, shell;
 	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
 	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
+	struct ldr_buf snd = {0, 0, 0, 0};
 	const struct rsc_entry *parts[4];
 	const struct mw_game *g;
 	char *dir, prefix[8];
@@ -921,6 +1003,7 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 	build_gfx(&r, &gfx);
 	build_hotspots(&r, &hot);
 	build_map(&r, &map);
+	build_snd(&r, &snd);
 
 	/* The Collection keeps its hints in the shell. */
 	if (!hints_from_set(&r, &hnt) && prefix[0] &&
@@ -962,6 +1045,13 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 	}
 	else
 		ldr_buf_free(&map);
+	if (!snd.failed && snd.len)
+	{
+		game->snd = snd.p;
+		game->snd_size = snd.len;
+	}
+	else
+		ldr_buf_free(&snd);
 	game->title = g->title;
 	game->ifid = g->ifid;
 	return 1;
@@ -1411,6 +1501,7 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	struct ldr_buf disk, others[4], set = {0, 0, 0, 0}, more = {0, 0, 0, 0};
 	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
 	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
+	struct ldr_buf snd = {0, 0, 0, 0};
 	const struct amiga_game *ag;
 	const struct ldr_buf *one = &others[0], *two = &disk;
 	struct rset r, shell;
@@ -1526,6 +1617,9 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	/* The hints are with the program. */
 	if (!hints_from_set(&r, &hnt) && have_shell)
 		hints_from_set(&shell, &hnt);
+	build_snd(&r, &snd);
+	if (!snd.len && have_shell)
+		build_snd(&shell, &snd);
 	if (have_shell)
 		rset_free(&shell);
 	rset_free(&r);
@@ -1536,6 +1630,7 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	keep(&hnt, &game->hnt, &game->hnt_size);
 	keep(&hot, &game->hot, &game->hot_size);
 	keep(&map, &game->map, &game->map_size);
+	keep(&snd, &game->snd, &game->snd_size);
 	game->title = ag->game->title;
 	game->ifid = ag->game->ifid;
 	return 1;

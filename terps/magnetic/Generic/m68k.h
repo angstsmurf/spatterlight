@@ -10,7 +10,7 @@
  * count cycles and has no interrupts.
  *
  * Memory is one block that starts at address 0. Addresses are 24 bits. An
- * access outside the block is a bus error (but see empty_reads) and a word
+ * access outside the block is a bus error (but see empty_reads and io) and a word
  * or long access at an odd address is an address error, as on the chip.
  *
  * Every exception is first offered to the hook. That is how a program's
@@ -68,6 +68,13 @@ struct m68k;
    take the exception as the chip does, through the vector in memory. */
 typedef int (*m68k_hook)(struct m68k *cpu, int vector);
 
+/* Called, if set, for a data access outside memory, in place of the bus
+   error: the registers of the machine's chips. size is 1, 2 or 4 bytes.
+   For a write, value is what is written; for a read, return what is
+   there. */
+typedef uint32_t (*m68k_io)(struct m68k *cpu, uint32_t address, int size,
+	uint32_t value, int write);
+
 struct m68k
 {
 	uint32_t d[8];
@@ -84,6 +91,9 @@ struct m68k
 	int state;
 	m68k_hook hook;
 	void *user;             /* for the hook's use */
+	m68k_io io;
+	/* Called, if set, after every instruction. It may call m68k_run. */
+	void (*after)(struct m68k *cpu);
 	int empty_reads;        /* if set, reading data from outside memory
 	                           gives 0 and is no bus error: a program
 	                           that reads through a stray pointer went

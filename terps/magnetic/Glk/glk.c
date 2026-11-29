@@ -7042,8 +7042,336 @@ gms_hints_cleanup (void)
 }
 
 
+/*---------------------------------------------------------------------*/
+/*  Glk port music functions                                           */
+/*---------------------------------------------------------------------*/
+
+#if defined (SPATTERLIGHT)
+
+/*
+ * Wonderland has six tunes.  Each is a
+ * MIDI file, and Glk plays sounds from files, so a tune is written, the
+ * first time the game asks for it, to the end of one temporary file that
+ * is kept for the session.
+ *
+ * A tune is played once.  Whether the original programs repeated it has
+ * not been looked into.
+ */
+enum { GMS_MUSIC_CACHE = 16 };
+
+static struct {
+  type32 length, sum;
+  glui32 sound;
+} gms_music_cache[GMS_MUSIC_CACHE];
+static int gms_music_count = 0;
+static char gms_music_path[1024];
+static schanid_t gms_music_channel = NULL;
+
+
+/*
+ * gms_music_write()
+ *
+ * Add a tune to the temporary file.  The MIDI file says nothing about how
+ * fast it is to be played, so the tempo, in beats a minute, is put in as
+ * the first event of the track.  Returns the place and the length of the
+ * tune in the file, or FALSE.
+ */
+static int
+gms_music_write (const type8 *midi_data, type32 length, type16 tempo,
+                 glui32 *offset, glui32 *file_length)
+{
+  type8 header[22], event[7];
+  type32 track, beat;
+  size_t extra = 0;
+  long start;
+  FILE *stream;
+
+  if (length < sizeof (header) || memcmp (midi_data, "MThd", 4) != 0
+      || memcmp (midi_data + 14, "MTrk", 4) != 0)
+    return FALSE;
+
+  if (!gms_music_path[0])
+    {
+      const char *folder = getenv ("TMPDIR");
+      int descriptor;
+
+      if (!folder || !folder[0])
+        folder = "/tmp";
+      snprintf (gms_music_path, sizeof (gms_music_path),
+                "%s%smagneticmusicXXXXXX.mid", folder,
+                folder[strlen (folder) - 1] == '/' ? "" : "/");
+      descriptor = mkstemps (gms_music_path, 4);
+      if (descriptor < 0)
+        {
+          gms_music_path[0] = '\0';
+          return FALSE;
+        }
+      close (descriptor);
+    }
+
+  memcpy (header, midi_data, sizeof (header));
+  if (tempo > 0)
+    {
+      /* Set tempo: the length of a beat in microseconds. */
+      beat = 60000000 / tempo;
+      event[0] = 0x00;
+      event[1] = 0xff;
+      event[2] = 0x51;
+      event[3] = 0x03;
+      event[4] = (beat >> 16) & 0xff;
+      event[5] = (beat >> 8) & 0xff;
+      event[6] = beat & 0xff;
+      extra = sizeof (event);
+
+      track = ((type32) header[18] << 24 | (type32) header[19] << 16
+               | (type32) header[20] << 8 | header[21]) + extra;
+      header[18] = (track >> 24) & 0xff;
+      header[19] = (track >> 16) & 0xff;
+      header[20] = (track >> 8) & 0xff;
+      header[21] = track & 0xff;
+    }
+
+  stream = fopen (gms_music_path, "ab");
+  if (!stream)
+    return FALSE;
+  fseek (stream, 0, SEEK_END);
+  start = ftell (stream);
+  if (start < 0
+      || fwrite (header, 1, sizeof (header), stream) != sizeof (header)
+      || fwrite (event, 1, extra, stream) != extra
+      || fwrite (midi_data + sizeof (header), 1, length - sizeof (header),
+                 stream) != length - sizeof (header))
+    {
+      fclose (stream);
+      return FALSE;
+    }
+  if (fclose (stream) != 0)
+    return FALSE;
+
+  *offset = (glui32) start;
+  *file_length = length + (glui32) extra;
+  return TRUE;
+}
+
+
+/*
+ * gms_music_sound()
+ *
+ * Return the Glk sound for a tune, making it if this is the first time
+ * the tune is asked for, or 0 if there is none to be had.
+ */
+static glui32
+gms_music_sound (const type8 *midi_data, type32 length, type16 tempo)
+{
+  type32 sum = tempo, index;
+  glui32 offset, file_length, sound;
+  int entry;
+
+  for (index = 0; index < length; index++)
+    sum = sum * 31 + midi_data[index];
+
+  for (entry = 0; entry < gms_music_count; entry++)
+    {
+      if (gms_music_cache[entry].length == length
+          && gms_music_cache[entry].sum == sum)
+        return gms_music_cache[entry].sound;
+    }
+
+  if (!gms_music_write (midi_data, length, tempo, &offset, &file_length))
+    return 0;
+  sound = gli_add_resource_from_path (giblorb_ID_Snd, gms_music_path,
+                                      offset, file_length);
+  if (sound != 0 && gms_music_count < GMS_MUSIC_CACHE)
+    {
+      gms_music_cache[gms_music_count].length = length;
+      gms_music_cache[gms_music_count].sum = sum;
+      gms_music_cache[gms_music_count].sound = sound;
+      gms_music_count++;
+    }
+  return sound;
+}
+
+
+/*
+ * The Amiga's title music: the tune that The Pawn, Jinxter, Corruption and
+ * Fish! play while their title picture is up.  The loader makes a WAV file
+ * of it, by running the program that played it.  The tunes have no end:
+ * each plays up to some point and then goes back, not always to the start.
+ * So the file is written out as two, one after the other: what comes
+ * before the place the tune goes back to, played once, and the rest,
+ * played round and round after it until the key is pressed.
+ */
+enum { GMS_TITLE_MUSIC_NOTIFY = 0x7469746c, GMS_WAV_HEADER = 44 };
+
+static char gms_title_music_path[1024];
+static glui32 gms_title_music_round = 0;
+static int gms_title_music_playing = FALSE;
+
+
+/*
+ * gms_title_music_part()
+ *
+ * Write a part of the sound of a WAV file as a WAV file of its own, and
+ * make a Glk sound of it.
+ */
+static glui32
+gms_title_music_part (FILE *stream, const type8 *wav, type32 from, type32 to)
+{
+  type8 header[GMS_WAV_HEADER];
+  type32 length = to - from, riff = length + GMS_WAV_HEADER - 8;
+  long start = ftell (stream);
+  int index;
+
+  memcpy (header, wav, sizeof (header));
+  for (index = 0; index < 4; index++)
+    {
+      header[4 + index] = (type8) (riff >> (8 * index));
+      header[40 + index] = (type8) (length >> (8 * index));
+    }
+  if (start < 0 || fwrite (header, 1, sizeof (header), stream) != sizeof (header)
+      || fwrite (wav + from, 1, length, stream) != length
+      || fflush (stream) != 0)
+    return 0;
+  return gli_add_resource_from_path (giblorb_ID_Snd, gms_title_music_path,
+                                     (glui32) start,
+                                     length + GMS_WAV_HEADER);
+}
+
+
+/*
+ * gms_title_music_start()
+ *
+ * Start the title music of the game, if it has any.  Making it takes a
+ * second or so.
+ */
+static void
+gms_title_music_start (const struct ms_loaded_game *game)
+{
+  const char *folder = getenv ("TMPDIR");
+  type32 length, repeat;
+  type8 *wav;
+  glui32 once = 0, round = 0;
+  int descriptor;
+  FILE *stream;
+
+  if (!game->music_disk || !glk_gestalt (gestalt_Sound, 0)
+      || !glk_gestalt (gestalt_Sound2, 0))
+    return;
+  wav = ms_title_music (game, &length, &repeat);
+  if (!wav)
+    return;
+  if (length <= GMS_WAV_HEADER || (repeat != 0 && repeat < GMS_WAV_HEADER)
+      || repeat >= length)
+    {
+      free (wav);
+      return;
+    }
+
+  if (!folder || !folder[0])
+    folder = "/tmp";
+  snprintf (gms_title_music_path, sizeof (gms_title_music_path),
+            "%s%smagnetictitleXXXXXX.wav", folder,
+            folder[strlen (folder) - 1] == '/' ? "" : "/");
+  descriptor = mkstemps (gms_title_music_path, 4);
+  stream = descriptor < 0 ? NULL : fdopen (descriptor, "wb");
+  if (!stream)
+    {
+      if (descriptor >= 0)
+        close (descriptor);
+      gms_title_music_path[0] = '\0';
+      free (wav);
+      return;
+    }
+
+  if (repeat == 0)
+    once = gms_title_music_part (stream, wav, GMS_WAV_HEADER, length);
+  else
+    {
+      if (repeat > GMS_WAV_HEADER)
+        once = gms_title_music_part (stream, wav, GMS_WAV_HEADER, repeat);
+      round = gms_title_music_part (stream, wav, repeat, length);
+    }
+  fclose (stream);
+  free (wav);
+
+  if (!gms_music_channel)
+    gms_music_channel = glk_schannel_create (0);
+  if (!gms_music_channel || (once == 0 && round == 0))
+    return;
+  gms_title_music_round = round;
+  gms_title_music_playing = TRUE;
+  if (once != 0)
+    glk_schannel_play_ext (gms_music_channel, once, 1,
+                           round != 0 ? GMS_TITLE_MUSIC_NOTIFY : 0);
+  else
+    glk_schannel_play_ext (gms_music_channel, round, (glui32) -1, 0);
+}
+
+
+/*
+ * gms_title_music_notify()
+ *
+ * A sound has ended.  If it is the first part of the title music, go on
+ * with the part that goes round.
+ */
+static void
+gms_title_music_notify (const event_t *event)
+{
+  if (event->val2 == GMS_TITLE_MUSIC_NOTIFY && gms_title_music_playing
+      && gms_title_music_round != 0)
+    glk_schannel_play_ext (gms_music_channel, gms_title_music_round,
+                           (glui32) -1, 0);
+}
+
+
+/*
+ * gms_title_music_stop()
+ *
+ * Stop the title music and remove its file.
+ */
+static void
+gms_title_music_stop (void)
+{
+  if (gms_title_music_playing)
+    glk_schannel_stop (gms_music_channel);
+  gms_title_music_playing = FALSE;
+  gms_title_music_round = 0;
+  if (gms_title_music_path[0])
+    remove (gms_title_music_path);
+  gms_title_music_path[0] = '\0';
+}
+
+#endif
+
+
+/*
+ * ms_playmusic()
+ *
+ * Play a tune, or with no tune stop the one that is playing.
+ */
 void ms_playmusic(type8 * midi_data, type32 length, type16 tempo)
 {
+#if defined (SPATTERLIGHT)
+  glui32 sound;
+
+  if (!glk_gestalt (gestalt_Sound, 0))
+    return;
+
+  if (!midi_data)
+    {
+      if (gms_music_channel)
+        glk_schannel_stop (gms_music_channel);
+      return;
+    }
+
+  sound = gms_music_sound (midi_data, length, tempo);
+  if (sound == 0)
+    return;
+  if (!gms_music_channel)
+    gms_music_channel = glk_schannel_create (0);
+  if (gms_music_channel)
+    glk_schannel_play (gms_music_channel, sound);
+#endif
 }
 
 
@@ -8884,6 +9212,12 @@ gms_event_wait (glui32 wait_type, event_t * event)
           /* Do background graphics updates on timeout. */
           gms_graphics_timeout ();
           break;
+
+#if defined (SPATTERLIGHT)
+        case evtype_SoundNotify:
+          gms_title_music_notify (event);
+          break;
+#endif
         }
     }
   while (event->type != wait_type);
@@ -9232,6 +9566,43 @@ gms_establish_filenames (char *name, char **text, char **graphics, char **hints)
 
 
 /*
+ * gms_sound_filename()
+ *
+ * Return the path of the music file that goes with a game file, X.SND or
+ * X.snd beside X.MAG, or NULL if there is none.  The caller frees it.
+ */
+static char *
+gms_sound_filename (const char *text_file)
+{
+  static const char *const EXTENSIONS[] = { ".SND", ".snd", NULL };
+  size_t length = strlen (text_file);
+  char *sound_file;
+  int index;
+
+  if (length < 4 || text_file[length - 4] != '.')
+    return NULL;
+
+  sound_file = gms_malloc (length + 1);
+  for (index = 0; EXTENSIONS[index]; index++)
+    {
+      FILE *stream;
+
+      memcpy (sound_file, text_file, length + 1);
+      memcpy (sound_file + length - 4, EXTENSIONS[index], 4);
+      stream = fopen (sound_file, "rb");
+      if (stream)
+        {
+          fclose (stream);
+          return sound_file;
+        }
+    }
+
+  free (sound_file);
+  return NULL;
+}
+
+
+/*
  * gms_startup_code()
  * gms_main()
  *
@@ -9452,10 +9823,12 @@ gms_title_paint (void)
  *
  * Show a title that is no picture of the graphics file, as the Amiga's,
  * and wait for a key before the game starts.  Takes the pixels, and frees
- * them.
+ * them.  The title music, if music is the game the title came with and has
+ * any, plays the while.
  */
 static void
-gms_show_title_image (unsigned int *rgb, type16 width, type16 height)
+gms_show_title_image (unsigned int *rgb, type16 width, type16 height,
+                      const struct ms_loaded_game *music)
 {
   event_t event;
 
@@ -9470,8 +9843,14 @@ gms_show_title_image (unsigned int *rgb, type16 width, type16 height)
   gms_title_paint ();
   gms_normal_string ("[Press any key to begin.]\n");
   gms_output_flush ();
+#if defined (SPATTERLIGHT)
+  gms_title_music_start (music);
+#endif
   glk_request_char_event (gms_main_window);
   gms_event_wait (evtype_CharInput, &event);
+#if defined (SPATTERLIGHT)
+  gms_title_music_stop ();
+#endif
   gms_title_surface.px = NULL;
   free (rgb);
   glk_window_clear (gms_main_window);
@@ -9494,8 +9873,10 @@ gms_main (void)
   type32 title_picture = 0;
   unsigned int *title_rgb = NULL;
   type16 title_width = 0, title_height = 0;
+  struct ms_loaded_game title_music;
 
   memset (&original, 0, sizeof (original));
+  memset (&title_music, 0, sizeof (title_music));
 
   /* Ensure Magnetic Scrolls internal types have the right sizes. */
   if (!(sizeof (type8) == 1 && sizeof (type8s) == 1
@@ -9634,15 +10015,23 @@ gms_main (void)
       title_width = original.title_width;
       title_height = original.title_height;
       original.title_rgb = NULL;
+      /* The disk the title music is on is kept until the title is over. */
+      title_music.music_disk = original.music_disk;
+      title_music.music_disk_size = original.music_disk_size;
+      title_music.music_program = original.music_program;
+      original.music_disk = NULL;
       ms_free_loaded_game (&original);
     }
-  else if (gms_graphics_possible)
-    {
-      assert (graphics_file);
-      ms_init_status = ms_init (text_file, graphics_file, hints_file, NULL);
-    }
   else
-    ms_init_status = ms_init (text_file, NULL, hints_file, NULL);
+    {
+      char *sound_file = gms_sound_filename (text_file);
+
+      assert (!gms_graphics_possible || graphics_file);
+      ms_init_status = ms_init (text_file,
+                                gms_graphics_possible ? graphics_file : NULL,
+                                hints_file, sound_file);
+      free (sound_file);
+    }
 
   /* Look for a complete failure to load the game. */
   if (ms_init_status == 0)
@@ -9697,9 +10086,10 @@ gms_main (void)
   if (has_title_picture && gms_graphics_possible && gms_graphics_enabled)
     gms_show_title_picture (title_picture);
   if (title_rgb && gms_graphics_possible && gms_graphics_enabled)
-    gms_show_title_image (title_rgb, title_width, title_height);
+    gms_show_title_image (title_rgb, title_width, title_height, &title_music);
   else
     free (title_rgb);
+  ms_free_loaded_game (&title_music);
 
   /* Run the game opcodes -- ms_rungame() returns FALSE on game end. */
   do

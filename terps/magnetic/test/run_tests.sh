@@ -44,7 +44,7 @@ if [ $# -eq 0 ]; then
 	IFS=$oldifs
 fi
 
-cc -O2 -w -I../Generic -o mt magtest.c ../Generic/emu.c ../Generic/m68k.c ../Generic/amiga_disk.c ../Generic/st_disk.c ../Generic/mac_disk.c ../Generic/loaders.c \
+cc -O2 -w -I../Generic -o mt magtest.c ../Generic/emu.c ../Generic/m68k.c ../Generic/amiga_disk.c ../Generic/amiga_music.c ../Generic/st_disk.c ../Generic/mac_disk.c ../Generic/loaders.c \
 	../Generic/loader_mw.c ../Generic/loader_amiga.c ../Generic/loader_msdos.c ../Generic/loader_c64.c ../Generic/loader_cpc.c ../Generic/loader_atari8.c ../Generic/loader_apple2.c ../Generic/loader_archimedes.c || exit 2
 
 sha() { shasum -a 256 "$@" | cut -d' ' -f1; }

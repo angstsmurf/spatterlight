@@ -74,6 +74,7 @@ void ms_free_loaded_game(struct ms_loaded_game *game)
 	free(game->hot);
 	free(game->map);
 	free(game->title_rgb);
+	free(game->music_disk);
 	memset(game, 0, sizeof(*game));
 }
 

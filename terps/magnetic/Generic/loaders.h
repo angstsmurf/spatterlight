@@ -86,6 +86,11 @@ struct ms_loaded_game
 	   is as wide as two rows are high. */
 	unsigned int *title_rgb;
 	type16 title_width, title_height;
+	/* What ms_title_music() plays the Amiga's title music from: the disk
+	   and the path on it of the program that plays it, or 0 */
+	type8 *music_disk;
+	type32 music_disk_size;
+	const char *music_program;
 };
 
 /* Returns 1 if path looks like a file this module can load from, going by
@@ -98,6 +103,15 @@ int ms_original_name_matches(const char *path);
    writes a message to err. Free the result with ms_free_loaded_game(). */
 int ms_load_original(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size);
+
+/* The tune that The Pawn, Jinxter, Corruption and Fish! for the Amiga play
+   under their title picture, as a WAV file in a malloc'ed buffer, or 0 if
+   the game has none. It takes a second or so to make: see amiga_music.h.
+   The tunes have no end. The file ends where the tune first goes back, and
+   repeat is the offset in the file of the sound it goes back to, 44 if
+   that is the start, or 0 if the tune ends after all. */
+type8 *ms_title_music(const struct ms_loaded_game *game, type32 *length,
+	type32 *repeat);
 
 void ms_free_loaded_game(struct ms_loaded_game *game);
 
