@@ -264,12 +264,16 @@
 - (IBAction)openDocument:(id)sender {
     NSLog(@"appdel: openDocument");
 
-    NSArray *windows = NSApp.windows;
-    for (NSWindow *window in windows) {
-        if ([window isKindOfClass:[NSOpenPanel class]]) {
-            [window makeKeyAndOrderFront:nil];
-            return;
-        }
+    // If the Open Game panel is already showing, bring it forward. Only that
+    // panel will do: any other NSOpenPanel in NSApp.windows may be a sheet on
+    // a game window (a game asking for a file to restore), a folder access
+    // prompt, or one that has been dismissed but not yet released, and
+    // ordering such a panel front leaves a dialog whose buttons do nothing.
+    static __weak NSOpenPanel *openGamePanel = nil;
+    NSOpenPanel *showing = openGamePanel;
+    if (showing.visible && !showing.sheet) {
+        [showing makeKeyAndOrderFront:nil];
+        return;
     }
 
     NSString *directoryPath = [[NSUserDefaults standardUserDefaults] stringForKey:@"GameDirectory"];
@@ -290,6 +294,8 @@
     NSButton *addToLibraryCheckBox = (NSButton *)panel.accessoryView;
     addToLibraryCheckBox.state = [[NSUserDefaults standardUserDefaults]
                       boolForKey:kAddToLibraryKey];
+
+    openGamePanel = panel;
 
     [panel beginWithCompletionHandler:^(NSInteger result) {
         NSButton *blockAddToLibraryCheckBox = (NSButton*)panel.accessoryView;
