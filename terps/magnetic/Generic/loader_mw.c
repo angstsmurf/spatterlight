@@ -942,7 +942,9 @@ const struct ms_loader ms_loader_mw = { mw_name_matches, mw_load, mw_identify };
  * (the directory) on disk One, and all.2, all.3 and all.4 on disks Two,
  * Three and Four. The game's text is in a second set, more1: more1.1 and
  * more1.3 on disk One and more1.2, of which each of the other disks has
- * a copy. Disk Two stands for the game, and all four must be in the same
+ * a copy. The map's tables and tiles are in more1 as well, and the
+ * hotspots of the pictures in all, as in the MS-DOS release; both come out
+ * the same as there. Disk Two stands for the game, and all four must be in the same
  * folder; when the folder holds several copies of a disk, the one whose
  * name is most like that of the opened image is used. This game asks for
  * a word from the manual on both machines, once the score passes 100,
@@ -1251,6 +1253,7 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 {
 	struct ldr_buf disk, others[3], set = {0, 0, 0, 0}, more = {0, 0, 0, 0};
 	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
+	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
 	const struct amiga_game *ag;
 	const struct ldr_buf *one = &others[0];
 	struct rset r, shell;
@@ -1349,6 +1352,11 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 		return 0;
 	}
 	build_gfx(&r, &gfx);
+	build_hotspots(&r, &hot);
+	/* Wonderland's map is with the program, in more1. */
+	build_map(&r, &map);
+	if (!map.len && have_shell)
+		build_map(&shell, &map);
 	/* The hints are with the program. */
 	if (!hints_from_set(&r, &hnt) && have_shell)
 		hints_from_set(&shell, &hnt);
@@ -1360,6 +1368,8 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	game->mag_size = mag.len;
 	keep(&gfx, &game->gfx, &game->gfx_size);
 	keep(&hnt, &game->hnt, &game->hnt_size);
+	keep(&hot, &game->hot, &game->hot_size);
+	keep(&map, &game->map, &game->map_size);
 	game->title = ag->game->title;
 	game->ifid = ag->game->ifid;
 	return 1;
