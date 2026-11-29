@@ -944,8 +944,9 @@ const struct ms_loader ms_loader_mw = { mw_name_matches, mw_load, mw_identify };
  * more1.3 on disk One and more1.2, of which each of the other disks has
  * a copy. The map's tables and tiles are in more1 as well, and the
  * hotspots of the pictures in all, as in the MS-DOS release; both come out
- * the same as there. Disk Two stands for the game, and all four must be in the same
- * folder; when the folder holds several copies of a disk, the one whose
+ * the same as there. Any of the four disks opens the game, and all four
+ * must be in the same folder; when the folder holds several copies of a
+ * disk, the one whose
  * name is most like that of the opened image is used. This game asks for
  * a word from the manual on both machines, once the score passes 100,
  * and emu.c takes that out as well.
@@ -1046,7 +1047,9 @@ static int read_disk(const char *path, struct ldr_buf *disk)
 }
 
 /* Which game the disk at path holds the resources of, or 0. The disk is
-   left in *disk if there is one. */
+   left in *disk if there is one. Each of the four disks of Wonderland
+   counts as the game; disk One of the Collection, which is shared by its
+   three games, does not. */
 static const struct amiga_game *amiga_game_of(const char *path, struct ldr_buf *disk)
 {
 	char name[16];
@@ -1060,6 +1063,9 @@ static const struct amiga_game *amiga_game_of(const char *path, struct ldr_buf *
 		if (disk_has_file(disk, name))
 			return &amiga_games[i];
 	}
+	if (!disk_has_file(disk, "fish.3") && (disk_has_file(disk, "all.5") ||
+		disk_has_file(disk, "all.3") || disk_has_file(disk, "all.4")))
+		return &amiga_games[0];
 	ldr_buf_free(disk);
 	return 0;
 }
@@ -1251,48 +1257,47 @@ static int find_disks(const char *path, const char *const *names, int count,
 static int amiga_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf disk, others[3], set = {0, 0, 0, 0}, more = {0, 0, 0, 0};
+	struct ldr_buf disk, others[4], set = {0, 0, 0, 0}, more = {0, 0, 0, 0};
 	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
 	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
 	const struct amiga_game *ag;
-	const struct ldr_buf *one = &others[0];
+	const struct ldr_buf *one = &others[0], *two = &disk;
 	struct rset r, shell;
 	char name[16];
-	const char *names[3];
+	const char *names[4];
 	int have_shell, wonderland, count, i, ok;
 
 	if (!(ag = amiga_game_of(path, &disk)))
 	{
-		/* Another disk on its own is no game. */
+		/* The Collection's program disk on its own is no game. */
 		if (read_disk(path, &disk))
 		{
 			int collection = disk_has_file(&disk, "fish.3");
-			int other = collection || disk_has_file(&disk, "all.5") ||
-				disk_has_file(&disk, "all.3") || disk_has_file(&disk, "all.4");
 
 			ldr_buf_free(&disk);
 			if (collection)
+			{
 				ldr_set_error(err, err_size, "This is the program disk of the "
 					"Magnetic Scrolls Collection. Open the disk of a game: "
 					"Two, Three or Four");
-			else if (other)
-				ldr_set_error(err, err_size, "This is not the first data disk "
-					"of Wonderland. Open disk Two");
-			if (other)
 				return 0;
+			}
 		}
 		return -1;
 	}
 	wonderland = ag->game == &mw_games[0];
 
 	/* Disk One is the one with the set's directory. Wonderland's
-	   resources go on over disks Three and Four. */
+	   resources go on over disks Three and Four, and the disk opened may
+	   be any of the four, so disk Two is looked for as well. */
 	if (wonderland)
 	{
 		names[0] = "all.5";
 		names[1] = "all.3";
 		names[2] = "all.4";
-		count = 3;
+		names[3] = "all.2";
+		count = 4;
+		two = &others[3];
 	}
 	else
 	{
@@ -1311,7 +1316,7 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	}
 
 	if (wonderland)
-		ok = add_disk_file(&set, one, "all", 1) && add_disk_file(&set, &disk, "all", 2) &&
+		ok = add_disk_file(&set, one, "all", 1) && add_disk_file(&set, two, "all", 2) &&
 			add_disk_file(&set, &others[1], "all", 3) &&
 			add_disk_file(&set, &others[2], "all", 4) &&
 			add_disk_file(&set, one, "all", 5);
@@ -1333,7 +1338,7 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 	   has the game's text. */
 	if (wonderland)
 		have_shell = add_disk_file(&more, one, "more1", 1) &&
-			add_disk_file(&more, &disk, "more1", 2) &&
+			add_disk_file(&more, two, "more1", 2) &&
 			add_disk_file(&more, one, "more1", 3) && rset_parse(&more, &shell);
 	else
 		have_shell = rset_from_disk(one, "all.rsc", &shell);
