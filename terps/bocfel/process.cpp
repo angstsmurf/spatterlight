@@ -4,6 +4,7 @@
 
 #include <array>
 #include <functional>
+#include <utility>
 
 #ifdef ZTERP_GLK_TICK
 extern "C" {
@@ -323,6 +324,17 @@ void setup_opcodes()
     setup_single_opcode(5, 6, Opcount::Ext, 0x83, zprint_timer);
 #endif
 
+    // Upstream refuses to build with both the Zoom opcodes and Arcturus,
+    // since @arc_image and @start_timer are both EXT:0x80. Spatterlight
+    // enables the Zoom opcodes in debug builds, so instead let
+    // @arc_image win for the games that ask for it (those whose Blorb
+    // has an ARCI chunk).
+#ifndef ZTERP_NO_ARCTURUS
+    if (is_game(Game::ArcturusImage)) {
+        setup_single_opcode(5, 5, Opcount::Ext, 0x80, zarc_image);
+    }
+#endif
+
 #ifndef SPATTERLIGHT
 #ifndef ZTERP_NO_V6
     // V6 hacks.
@@ -432,8 +444,14 @@ void process_loop()
     while (true) {
         try {
             if (synthetic_call != nullptr) {
-                synthetic_call();
-                synthetic_call = nullptr;
+                // Reset both the processing level and synthetic_call
+                // before calling: no matter what level the restore came
+                // from, it must be 1 now; and if the call throws
+                // Operation::Restart, the next pass through this loop
+                // shouldn’t make the call again.
+                auto call = std::exchange(synthetic_call, nullptr);
+                processing_level = 1;
+                call();
             }
 
             processing_level = 0;
@@ -441,6 +459,8 @@ void process_loop()
         } catch (const Operation::Restart &) {
             start_story();
         } catch (const Operation::Restore &restore) {
+            screen_on_restore();
+
             switch (restore.saveopcode) {
             case SaveOpcode::None:
                 synthetic_call = nullptr;

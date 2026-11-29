@@ -3,6 +3,7 @@
 ## Unreleased
 
 ### Bocfel (Z-code)
+- Updated to Bocfel 2.7. Z-code games built with the Arcturus graphics extension show their pictures in a band above the text, scaled to the width of the window, and keep them through an autosave. The `v6_hack_max_scale` setting is now called `graphics_max_scale`; the old name still works. In the earliest release of *Zork I* (release 2), taking something implicitly, as in READ LEAFLET with the leaflet still in the mailbox, no longer fails with a stack error. An object with an empty name prints nothing, instead of whatever follows it in memory. A transcript set to overwrite an old one no longer overwrites its own start when it is turned off and on again.
 - The text grid windows of the Infocom V6 games are made big enough for their text. The app's character cells are seldom a whole number of pixels, and the windows came out a cell short, so the *Zork Zero* status line wrapped its last column and a three-row window held two rows. The Fanucci "Your Score" window in *Zork Zero* was too narrow at any size.
 - *Zork Zero*: The region and score window no longer stays on top of the DEFINE screen. Typed commands keep the theme's input colour unless you have picked colours with COLOR.
 - *Arthur*: The compass rose of the first map is drawn inside the scroll, not over its right pole.

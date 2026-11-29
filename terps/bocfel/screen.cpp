@@ -63,9 +63,15 @@ extern "C" {
 static bool internal_read_char_hack = false;
 #endif
 
+#if defined(GLK_MODULE_IMAGE) && defined(ZTERP_GLK_BLORB) && !defined(ZTERP_NO_ARCTURUS)
+#define ZTERP_ARCTURUS_GRAPHICS
+#endif
+
 #if defined(GLK_MODULE_IMAGE) && defined(ZTERP_GLK_BLORB) && !defined(ZTERP_NO_V6)
 #define ZTERP_GLK_GRAPHICS
+#endif
 
+#if defined(ZTERP_ARCTURUS_GRAPHICS) || defined(ZTERP_GLK_GRAPHICS)
 extern "C" {
 #include <gi_blorb.h>
 }
@@ -215,8 +221,177 @@ enum class WindowRock : glui32 {
     // windows[2-7] are going to be copies of mainwin if they are used at all
     StatusWin = 3,
     ErrorWin = 4,
-    // graphics windows are not managed by this scheme
+    // V6 graphics windows are not managed by this scheme
+    ArcWin = 14,
 };
+
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+// The picture window of Arcturus’ @arc_image opcode: a strip above the
+// main window, as wide as the screen, showing one picture scaled from a
+// 320-pixel-wide original.
+class ArcturusWindow {
+public:
+    void create();
+    void hide();
+    void destroy();
+    void draw(uint16_t pic, uint16_t mode);
+    void redraw();
+
+    // After a Glk autorestore the window survives but the picture
+    // drawn in it is not known.
+    void forget();
+    void recover(winid_t win);
+
+    [[nodiscard]] bool is_open() const { return m_id != nullptr; }
+
+#ifdef SPATTERLIGHT
+    // Spatterlight's autosaves keep the window and its picture, and
+    // also which picture it is, so that it can be redrawn at a new
+    // size after the autorestore.
+    void stash(library_state_data *dat) const;
+    void recover(const library_state_data *dat);
+#endif
+
+private:
+    struct ArcImage {
+        uint16_t pic;
+        uint16_t mode;
+    };
+
+    winid_t m_id = nullptr;
+    std::optional<ArcImage> m_current_image;
+};
+
+// The height of the whole display, which the picture must not exceed.
+static std::optional<glui32> arc_full_window_height()
+{
+#ifdef SPATTERLIGHT
+    if (gscreenh > 0) {
+        return gscreenh;
+    }
+    return std::nullopt;
+#else
+    auto gwin = glk_window_open(glk_window_get_root(), winmethod_Above | winmethod_Proportional | winmethod_NoBorder, 100, wintype_Graphics, 0);
+    if (gwin == nullptr) {
+        return std::nullopt;
+    }
+    glui32 h;
+    glk_window_get_size(gwin, nullptr, &h);
+    glk_window_close(gwin, nullptr);
+    return h;
+#endif
+}
+
+void ArcturusWindow::create()
+{
+    if (m_id == nullptr) {
+        m_id = glk_window_open(mainwin->id, winmethod_Above | winmethod_Fixed | winmethod_NoBorder, 0, wintype_Graphics, static_cast<glui32>(WindowRock::ArcWin));
+    }
+}
+
+void ArcturusWindow::hide()
+{
+    if (m_id != nullptr) {
+        glk_window_clear(m_id);
+        glk_window_set_arrangement(glk_window_get_parent(m_id), winmethod_Above | winmethod_Fixed | winmethod_NoBorder, 0, m_id);
+    }
+}
+
+void ArcturusWindow::destroy()
+{
+    hide();
+    m_current_image.reset();
+}
+
+void ArcturusWindow::draw(uint16_t pic, uint16_t mode)
+{
+    if (m_id == nullptr) {
+        return;
+    }
+
+    destroy();
+
+    // For now pin to 9 and 12 but the design of @arc_image clearly
+    // allows for arbitrary modes, each of which scales by an assumed
+    // font-height of 8. The code below handles this properly, so the
+    // only thing needed for arbitrary mode support is to remove these
+    // checks here.
+    if (pic == 0 || !glk_image_get_info(pic, nullptr, nullptr) || (mode != 9 && mode != 12)) {
+        return;
+    }
+
+    auto full_window_height = arc_full_window_height();
+    if (!full_window_height.has_value()) {
+        return;
+    }
+
+    m_current_image = ArcImage { pic, mode };
+
+    glui32 window_width;
+    glk_window_get_size(m_id, &window_width, nullptr);
+    auto ratio = std::min(window_width / 320.0, options.graphics_max_scale);
+
+    glui32 height = std::round((8UL * mode) * ratio);
+
+    // If the picture would be taller than the window, don’t show it.
+    // This isn’t perfect as, in the edge case, it _will_ wind up
+    // covering the screen, but for now we’re accepting that and not
+    // doing the work to try to ensure that the status line as well as
+    // at least one line in the main window are visible.
+    if (height > *full_window_height) {
+        return;
+    }
+
+    auto x = std::round((window_width - (ratio * 320)) / 2);
+
+    glk_window_set_arrangement(glk_window_get_parent(m_id), winmethod_Above | winmethod_Fixed | winmethod_NoBorder, height, m_id);
+
+    glk_image_draw_scaled(m_id, pic, x, 0, std::round(320 * ratio), height);
+}
+
+void ArcturusWindow::redraw()
+{
+    if (m_current_image.has_value()) {
+        draw(m_current_image->pic, m_current_image->mode);
+    }
+}
+
+void ArcturusWindow::forget()
+{
+    m_id = nullptr;
+    m_current_image.reset();
+}
+
+void ArcturusWindow::recover(winid_t win)
+{
+    m_id = win;
+}
+
+#ifdef SPATTERLIGHT
+void ArcturusWindow::stash(library_state_data *dat) const
+{
+    dat->arc_window_tag = m_id != nullptr ? m_id->tag : 0;
+    dat->arc_pic = m_current_image.has_value() ? m_current_image->pic : 0;
+    dat->arc_mode = m_current_image.has_value() ? m_current_image->mode : 0;
+}
+
+void ArcturusWindow::recover(const library_state_data *dat)
+{
+    m_id = dat->arc_window_tag != 0 ? gli_window_for_tag(dat->arc_window_tag) : nullptr;
+    if (m_id != nullptr && dat->arc_pic != 0) {
+        m_current_image = ArcImage { static_cast<uint16_t>(dat->arc_pic), static_cast<uint16_t>(dat->arc_mode) };
+    } else {
+        m_current_image.reset();
+    }
+}
+
+// Set by an autorestore, so that the Operation::Restore it throws
+// doesn't take the picture away again (see screen_on_restore()).
+static bool arc_window_autorestored = false;
+#endif
+
+static ArcturusWindow arc_window;
+#endif
 
 void screen_recover_glk_windows()
 {
@@ -227,6 +402,10 @@ void screen_recover_glk_windows()
     for (auto &win : windows) {
         win.id = nullptr;
     }
+
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+    arc_window.forget();
+#endif
 
     glui32 rock = 0;
     for (auto win = glk_window_iterate(nullptr, &rock); win != nullptr; win = glk_window_iterate(win, &rock)) {
@@ -247,6 +426,11 @@ void screen_recover_glk_windows()
             break;
         case WindowRock::ErrorWin:
             errorwin = win;
+            break;
+        case WindowRock::ArcWin:
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+            arc_window.recover(win);
+#endif
             break;
         }
     }
@@ -531,12 +715,22 @@ void screen_clean_up_glk_streams()
 
 #endif
 
+// Whether the transcript has been opened this session. Only the first
+// open should truncate (if overwrite_transcript is set). With library
+// autosaves, the transcript is closed when the game turns it off, so
+// turning it back on must append, or everything before is lost.
+static bool transcript_opened = false;
+
 #ifdef ZTERP_GLK
 
 void screen_recover_glk_streams()
 {
     transio = nullptr;
     streams.reset(OSTREAM_TRANSCRIPT);
+
+    // An autorestore continues the previous session, so the transcript
+    // may already have been written to, even if it isn’t open now.
+    transcript_opened = true;
 
     glui32 rock = 0;
     for (auto str = glk_stream_iterate(nullptr, &rock); str != nullptr; str = glk_stream_iterate(str, &rock)) {
@@ -1539,7 +1733,7 @@ void screen_message_prompt(const std::string &message)
 // Deselecting a stream is always successful.
 static bool output_stream(int16_t number, uint16_t table, bool formatted)
 {
-    ZASSERT(std::labs(number) <= (zversion >= 3 ? 4 : 2), "invalid output stream selected: %ld", static_cast<long>(number));
+    ZASSERT(std::labs(number) <= 4, "invalid output stream selected: %ld", static_cast<long>(number));
 
 #ifdef SPATTERLIGHT
     flush_held_newlines();
@@ -1561,7 +1755,9 @@ static bool output_stream(int16_t number, uint16_t table, bool formatted)
             try {
                 // If autosave_librarystate, we open this as a Glk stream so
                 // that it will be part of the librarystate.
-                transio = std::make_unique<IO>(options.transcript_name, options.overwrite_transcript ? IO::Mode::WriteOnly : IO::Mode::Append, IO::Purpose::Transcript, options.autosave_librarystate ? StreamRock::TranscriptStream : StreamRock::None);
+                auto mode = options.overwrite_transcript && !transcript_opened ? IO::Mode::WriteOnly : IO::Mode::Append;
+                transio = std::make_unique<IO>(options.transcript_name, mode, IO::Purpose::Transcript, options.autosave_librarystate ? StreamRock::TranscriptStream : StreamRock::None);
+                transcript_opened = true;
             } catch (const IO::OpenError &) {
                 store_word(0x10, word(0x10) & ~FLAGS2_TRANSCRIPT);
                 streams.reset(OSTREAM_TRANSCRIPT);
@@ -1758,7 +1954,7 @@ static void v6_clear_panel(Window *win)
 #endif
 #endif
 
-static void resize_upper_window(uint32_t nlines, bool from_game)
+static void resize_upper_window(uint32_t nlines, bool allow_delay)
 {
 #ifdef ZTERP_GLK
     if (upperwin->id == nullptr) {
@@ -1773,7 +1969,7 @@ static void resize_upper_window(uint32_t nlines, bool from_game)
 
     glui32 previous_height = upper_window_height;
 
-    if (from_game) {
+    if (allow_delay) {
         delayed_window_shrink = nlines;
         if (upper_window_height <= nlines || saw_input) {
             update_delayed();
@@ -1815,11 +2011,14 @@ static void resize_upper_window(uint32_t nlines, bool from_game)
 #endif
 }
 
+// Close the upper window immediately. This bypasses the “delayed shrink” code
+// used for (mostly) quote boxes, so it should not be called unless the window
+// needs to close _right now_.
 void close_upper_window()
 {
     // The upper window is never destroyed; rather, when it’s closed, it
     // shrinks to zero height.
-    resize_upper_window(0, true);
+    resize_upper_window(0, false);
 
 #ifdef ZTERP_GLK
     delayed_window_shrink = -1;
@@ -2181,7 +2380,7 @@ bool GraphicsWindow::resize(Type type)
 
         const auto &size = window_sizes.at(type);
 
-        m_ratio = std::min(window_width / size.width, options.v6_hack_max_scale);
+        m_ratio = std::min(window_width / size.width, options.graphics_max_scale);
         m_width = window_width;
         m_base_width = size.width;
 
@@ -3154,10 +3353,10 @@ void zsplit_window()
     }
 #endif
 
+    resize_upper_window(zargs[0], true);
+
     if (zargs[0] == 0) {
-        close_upper_window();
-    } else {
-        resize_upper_window(zargs[0], true);
+        set_current_window(mainwin);
     }
 }
 
@@ -3201,6 +3400,10 @@ static
 #endif
 void window_change()
 {
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+    arc_window.hide();
+#endif
+
 #ifdef ZTERP_GLK_GRAPHICS
 #ifdef SPATTERLIGHT
     if (!(is_spatterlight_v6 && !is_spatterlight_journey))
@@ -3224,6 +3427,9 @@ void window_change()
     find_window_size(mainwin->id);
 #endif
 
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+    arc_window.redraw();
+#endif
 
     // Track the new size of the upper window. This has to come after
     // the Shogun/Zork Zero redraws above to ensure the window size is
@@ -4261,6 +4467,33 @@ uint8_t internal_read_char(void) {
 }
 #endif
 
+#ifdef ZTERP_GLK
+// These track the position of the cursor in the upper window at the
+// beginning of a @read or @read_char call so that the cursor can be
+// replaced in case of a meta-command. They are also stored in the Scrn
+// chunk of any meta-saves and autosaves. They are in Z-machine
+// coordinate format, not Glk, which means they are 1-based.
+static long starting_x, starting_y;
+#endif
+
+// Record the cursor before autosaving, since the autosave stores it.
+static void prepare_for_input(SaveOpcode saveopcode)
+{
+#ifdef ZTERP_GLK
+    starting_x = upperwin->x + 1;
+    starting_y = upperwin->y + 1;
+#endif
+
+    if (options.autosave && !in_interrupt()) {
+#ifdef SPATTERLIGHT
+        spatterlight_do_autosave(saveopcode);
+#else
+        SaveType savetype = options.autosave_librarystate ? SaveType::AutosaveLib : SaveType::Autosave;
+        do_save(savetype, saveopcode);
+#endif
+    }
+}
+
 void zread_char()
 {
     uint16_t timer = 0;
@@ -4291,13 +4524,7 @@ void zread_char()
         return;
     }
 #endif
-    if (options.autosave && !in_interrupt()) {
-#ifdef SPATTERLIGHT
-        spatterlight_do_autosave(SaveOpcode::ReadChar);
-#else
-        do_save(SaveType::Autosave, SaveOpcode::ReadChar);
-#endif
-    }
+    prepare_for_input(SaveOpcode::ReadChar);
 
     if (zversion >= 4 && znargs > 1) {
         timer = zargs[1];
@@ -4407,15 +4634,6 @@ void zshow_status()
 #endif
 }
 
-#ifdef ZTERP_GLK
-// These track the position of the cursor in the upper window at the
-// beginning of a @read call so that the cursor can be replaced in case
-// of a meta-command. They are also stored in the Scrn chunk of any
-// meta-saves. They are in Z-machine coordinate format, not Glk, which
-// means they are 1-based.
-static long starting_x, starting_y;
-#endif
-
 // Attempt to read and parse a line of input. On success, return true.
 // Otherwise, return false to indicate that input should be requested
 // again.
@@ -4436,19 +4654,7 @@ static bool read_handler()
     flush_image_buffer();
 #endif
 
-    if (options.autosave && !in_interrupt()) {
-#ifdef SPATTERLIGHT
-        spatterlight_do_autosave(SaveOpcode::Read);
-#else
-        SaveType savetype = options.autosave_librarystate ? SaveType::AutosaveLib : SaveType::Autosave;
-        do_save(savetype, SaveOpcode::Read);
-#endif
-    }
-
-#ifdef ZTERP_GLK
-    starting_x = upperwin->x + 1;
-    starting_y = upperwin->y + 1;
-#endif
+    prepare_for_input(SaveOpcode::Read);
 
     if (zversion <= 3) {
         zshow_status();
@@ -5639,14 +5845,14 @@ void zget_wind_prop()
         break;
     case 4:  // y cursor
 #ifdef ZTERP_GLK
-        val = curwin->y + 1;
+        val = win->y + 1;
 #else
         val = 1;
 #endif
         break;
     case 5:  // x cursor
 #ifdef ZTERP_GLK
-        val = curwin->x + 1;
+        val = win->x + 1;
 #else
         val = 1;
 #endif
@@ -6526,9 +6732,13 @@ void screen_show_persistent_transcript() {
     }
 }
 
-void create_graphicswin()
+void create_v6_graphicswin()
 {
 #ifdef ZTERP_GLK_GRAPHICS
+    if (options.disable_v6_hacks) {
+        return;
+    }
+
     graphics_window.destroy();
     if (glk_gestalt(gestalt_DrawImage, wintype_Graphics)) {
         if ((is_game(Game::Arthur) ||
@@ -6570,6 +6780,67 @@ void create_graphicswin()
         options.redirect_v6_windows = false;
     }
 #endif
+}
+
+void create_arc_graphicswin()
+{
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+    if (!is_game(Game::ArcturusImage)) {
+        return;
+    }
+
+    if (zversion == 5 && glk_gestalt(gestalt_Graphics, 0) && glk_gestalt(gestalt_DrawImage, wintype_Graphics)) {
+        arc_window.create();
+    }
+#endif
+}
+
+bool have_arc_graphicswin()
+{
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+    return arc_window.is_open();
+#else
+    return false;
+#endif
+}
+
+#ifndef ZTERP_NO_ARCTURUS
+void zarc_image()
+{
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+    if (znargs != 2) {
+        return;
+    }
+
+    arc_window.draw(zargs[0], zargs[1]);
+#endif
+}
+#endif
+
+void screen_on_restore()
+{
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+#ifdef SPATTERLIGHT
+    // An autorestore puts back the picture that was showing, as if the
+    // game had never stopped; any other restore leaves it to the game
+    // to draw a picture again.
+    if (arc_window_autorestored) {
+        arc_window_autorestored = false;
+        return;
+    }
+#endif
+    arc_window.destroy();
+#endif
+}
+
+void screen_wait_for_enter()
+{
+    Input input;
+    input.type = Input::Type::Char;
+
+    do {
+        get_input(0, 0, input);
+    } while (input.key != ZSCII_NEWLINE);
 }
 
 #ifdef SPATTERLIGHT
@@ -6754,6 +7025,10 @@ void init_screen(bool first_run)
     build_palette_map();
 #endif
 
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+    arc_window.destroy();
+#endif
+
 #else
     have_unicode = true;
 #endif
@@ -6936,6 +7211,10 @@ void stash_library_state(library_state_data *dat)
 
         v6_stash_layout(dat);
 
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+        arc_window.stash(dat);
+#endif
+
 #ifdef ZTERP_GLK_GRAPHICS
         dat->mysterious_canvas = mysterious_canvas.runs();
 #endif
@@ -7018,6 +7297,13 @@ void recover_library_state(library_state_data *dat)
             margin_images[i] = dat->margin_images[i];
 
         v6_recover_layout(dat);
+
+#ifdef ZTERP_ARCTURUS_GRAPHICS
+        // The window made at start-up was closed by the autorestore,
+        // which brought back the one from the autosave, if any.
+        arc_window.recover(dat);
+        arc_window_autorestored = true;
+#endif
 
 #ifdef ZTERP_GLK_GRAPHICS
         if (mysterious_inline) {

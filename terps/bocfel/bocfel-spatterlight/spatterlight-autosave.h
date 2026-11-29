@@ -122,6 +122,12 @@ typedef struct library_state_data_struct {
     // draw them themselves, as pairs of a colour and a pixel count.
     std::vector<uint32_t> mysterious_canvas;
 
+    // The Arcturus picture window, and the picture and mode last
+    // drawn in it, if any.
+    int arc_window_tag;
+    int arc_pic;
+    int arc_mode;
+
 } library_state_data;
 
 void recover_library_state(library_state_data *dat);

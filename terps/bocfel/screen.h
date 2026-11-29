@@ -51,7 +51,9 @@ struct Color {
 void init_screen(bool first_run);
 
 bool create_mainwin();
-void create_graphicswin();
+void create_v6_graphicswin();
+void create_arc_graphicswin();
+bool have_arc_graphicswin();
 void create_statuswin();
 bool have_statuswin();
 void create_upperwin();
@@ -80,6 +82,7 @@ void screen_printf(const char *fmt, ...);
 void screen_puts(const std::string &s);
 void screen_message_prompt(const std::string &message);
 void screen_flush();
+void screen_wait_for_enter();
 
 #ifdef ZTERP_GLK
 
@@ -130,6 +133,8 @@ void screen_save_persistent_transcript();
 void screen_show_persistent_transcript();
 
 bool screen_toggle_force_fixed();
+
+void screen_on_restore();
 
 void zoutput_stream();
 void zinput_stream();
@@ -252,5 +257,7 @@ void update_monochrome_colours(void);
 
 void zjourney_dial();
 void zshogun_menu();
+
+void zarc_image();
 
 #endif

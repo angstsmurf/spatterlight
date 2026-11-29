@@ -203,6 +203,10 @@ static void spatterlight_library_archive(TempLibrary *library, NSCoder *encoder)
     [encoder encodeInt32:(int32_t)library_state.shogun_menu_selection forKey:@"bocfel_shogun_menu_selection"];
     [encoder encodeInt32:(int32_t)library_state.define_line forKey:@"bocfel_define_line"];
 
+    [encoder encodeInt32:(int32_t)library_state.arc_window_tag forKey:@"bocfel_arc_window_tag"];
+    [encoder encodeInt32:(int32_t)library_state.arc_pic forKey:@"bocfel_arc_pic"];
+    [encoder encodeInt32:(int32_t)library_state.arc_mode forKey:@"bocfel_arc_mode"];
+
     [encoder encodeInt32:(int32_t)library_state.internal_read_char_hack forKey:@"internal_read_char_hack"];
 
     if (library_state.number_of_journey_words > 0) {
@@ -281,6 +285,10 @@ static void spatterlight_library_unarchive(TempLibrary *library, NSCoder *decode
     library_state.shogun_menu = [decoder decodeInt32ForKey:@"bocfel_shogun_menu"];
     library_state.shogun_menu_selection = [decoder decodeInt32ForKey:@"bocfel_shogun_menu_selection"];
     library_state.define_line = [decoder decodeInt32ForKey:@"bocfel_define_line"];
+
+    library_state.arc_window_tag = [decoder decodeInt32ForKey:@"bocfel_arc_window_tag"];
+    library_state.arc_pic = [decoder decodeInt32ForKey:@"bocfel_arc_pic"];
+    library_state.arc_mode = [decoder decodeInt32ForKey:@"bocfel_arc_mode"];
 
     library_state.internal_read_char_hack = [decoder decodeInt32ForKey:@"internal_read_char_hack"];
 
