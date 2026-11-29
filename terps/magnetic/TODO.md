@@ -1031,7 +1031,10 @@ tracing build of `emu.c`:
       map tables (`build_map()`). The names are a letter, `c` and a number:
       `ic` in Wonderland (207), and in the Collection `fc` for Fish! (143),
       `gc` for Guild (217) and `ac` for Corruption (176). All are 24×24.
-      Every icon a walkthrough names has a resource.
+      Every icon a walkthrough names has a resource. The length word of
+      an icon counts the rows in Wonderland and the whole icon in the
+      Collection; `gms_item_icon()` took it for the rows until 2026-11-29,
+      so the Collection's icons were all turned down.
     - `gms_item_icon()` writes each icon, the first time it is wanted, as
       a one-bit BMP (black on white, 96×96) to the end of one temp file,
       and registers that chunk with `gli_add_resource_from_path()`. It is
@@ -1099,7 +1102,8 @@ tracing build of `emu.c`:
   - Open: the original art (`bcomp`/`mcomp`/`scomp` and the `*ptr` pointers)
     is only in the Amiga/ST `more` set, which has no loader yet. The DOS set
     has one `cpass` image *(not looked at)*.
-- [x] **Map**, done 2026-11-28 for DOS Wonderland as a graphics window at
+- [x] **Map**, done 2026-11-28 for DOS Wonderland, and 2026-11-29 for the
+  games of the Collection (see "The Collection" below), as a graphics window at
   the right of the main window (40 %), drawn from the game's own tables with
   `glk_window_fill_rect` only: the map is painted into a surface of the
   shared rasteriser `common_utils/rgbsurface.h` (as the Scarier and Quest 5
@@ -1110,16 +1114,18 @@ tracing build of `emu.c`:
     - `maporg` (type 9): per room u16 x, y of its tile on one sheet shared
       by all levels; rooms 36 apart, tiles 24 square; 0xffff = not on the
       map.
-    - `maplev`: per room, its level (0-8). Level 1 spans the whole sheet
-      and is the main map window; every other level is a small pane laid
-      over it around its rooms while the player is on that level. `mapltr`
-      has names "Level 0" to "Level 5", which the original never loads
-      (see below).
+    - `maplev`: per room, its level (0-8). Each level is a pane, a window
+      on the sheet around its rooms and area names plus a tile's width,
+      made when the player first comes to the level and put in front each
+      time they do. `mapltr` has names "Level 0" to "Level 5", which the
+      original never loads (see below).
     - `maplca`: "level change actions", per level a list of (action, level)
       pairs ending 0xff, run on the level panes when the player changes
-      level: 1 show, 2 show all but, 3 hide, 4 hide all but (never the main
-      window), 5-9 window messages. Wonderland: `04 01 ..` on most levels,
-      `04 02 05 00` on levels 2 and 3, so pane 2 stays up under pane 3.
+      level: 1 show, 2 show all but, 3 hide, 4 hide all but, 5 fancy
+      border, 6 thin border, 7 no border, 8 to front, 9 to back.
+      Wonderland: `04 01 ..` on most levels, so level 1 stays up under the
+      pane of the current one; `04 02 05 00` on levels 2 and 3, so pane 2
+      stays up under pane 3 and level 1 is put away.
     - `maptok`: per room, the number of its `mapN` tile; 0xff none.
     - `mapdat`: per room 8 bytes, N NE E SE S SW W NW: the number of the
       `mapexi` record that draws that exit (record 0 = none). The original
@@ -1150,12 +1156,46 @@ tracing build of `emu.c`:
       `lea table(a4),a0`; Wonderland 1.27: 0x3ef0 into the code, 0x1e4
       records). Before 2026-11-29 it wasn't found, so the map showed only
       the current room and worn clothes were listed as carried.
+      Guild in the Collection (Amiga/ST) has the routine without the
+      comparison (`andi.l #$3fff,d0` / `mulu.w #14,d0` ...); found that
+      way since 2026-11-29, before which its map would have shown one room.
   - `loader_mw.c` `build_map()` passes every `map*` resource on behind its
-    name and length; `ms_map_table()` finds one. The Collection has `mapN`
-    tiles but no tables, so no map there.
-  - `glk.c`: `gms_map_*`, following the original: the whole sheet with the
-    visited rooms of the base level, and over it the pane of the
-    current level (a blank sheet, no border line) (and of the level `maplca` keeps up, if visited). Exit
+    name and length; `ms_map_table()` finds one.
+  - The Collection, 2026-11-29 (DOS sets G, C, F and the Amiga disks; read
+    from the Amiga program). Same code as Wonderland's with these
+    differences, all in `loaders.h`:
+    - The tables are named after the game: `gui`, `ass` (Corruption) and
+      `fis` + `org`, `lev`, `lca`, `tok`, `dat`, `exi`, `sir`, `cdt`, `cdr`,
+      `cdo`. `build_map()` finds the prefix from the `???org` resource and
+      passes them on under Wonderland's names. No `ltr`.
+    - `maptok` is a word per room. Tiles: Guild 500-597, Corruption
+      300-407, Fish! 100-207; stairs 900 up, 901 down, 902 both. Rooms:
+      Guild 125, Corruption 45, Fish! 100. `maplev` 0xff = on no level
+      (three rooms of Fish!).
+    - `mapexi` has kind 5, `5, flags, n, x, y`: draw picture `map<n>`
+      there. Pictures need not be 24 x 24. Guild's one names `map600`,
+      which is not in the set.
+    - An area name that begins with byte 1 names a picture to draw at the
+      area's place: the streets and the duck of Corruption, the railway of
+      Fish!.
+    - `maplca` matters here. Guild: every level `04 00` and a border for
+      itself, so level 0 lies under one pane. Corruption: levels 1 and 2
+      (and 4) stack as fancy panes with level 0 put away; level 3 is a
+      thin pane over level 0. Fish!: levels 0, 1, 2, 3, 5, 13 and 14 are
+      whole sheets without a border, shown one at a time; the others are
+      panes over one of them.
+    - Borders (window kinds of the original): fancy = an 11 pixel band of
+      paper with frames 11, 7, 4, 2 and 1 pixels out; thin = a line with a
+      2 pixel shadow right and below. A pane has the thin one until an
+      action says otherwise, so Wonderland's panes have it too (they had
+      no border here before).
+  - `glk.c`: `gms_map_*`, following the original: every level the player has been
+    on has a pane (a blank sheet around its rooms and area names, with its
+    border); `maplca` says which are up and how they are stacked, and the
+    pane of the current level is in front. The pane state is interpreter
+    state, not saved: after a restore every visited level's pane is up
+    until the actions of the current level have run, with the borders
+    their own actions give them. Exit
     lines are drawn once the game has reported the exit (`ms_exits()`
     keeps a mask per room; that is interpreter state, not saved, so after
     a restore rooms without a report show all their exits). Stairs tiles
@@ -1228,7 +1268,13 @@ tracing build of `emu.c`:
       scrolls the map to it; "Normalise" (0x21d46) puts that pane away and
       scrolls back to where the player is. Both are greyed while there is
       no other pane. No level is ever named.
-  - Open: no "View next" for the panes of other levels; fixed scale of one Glk pixel per map pixel; "View
+  - The Collection's maps were checked headlessly the same way, with all
+    rooms forced visited (a temporary hook, not in the tree): whole sheets
+    of Guild, Corruption and Fish!, the thin and fancy panes, the stacked
+    floors of Corruption, the picture labels.
+  - Open: the Collection's maps were not compared with the original
+    running, and the Amiga/ST Collection only through the loader's table
+    list; no "View next" for the panes of other levels; fixed scale of one Glk pixel per map pixel; "View
     graphic" only for the player's own room; no menu, so no flash and no
     greyed items; a room whose
     dictionary word is shared with another may send an ambiguous `go to`

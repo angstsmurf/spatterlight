@@ -662,44 +662,75 @@ static void build_hotspots(const struct rset *r, struct ldr_buf *out)
 
 /* Map */
 
-/* Wonderland's map is a set of resources whose names begin with "map":
-   tables and the 24x24 tiles of the rooms. They are passed on as they are,
-   each behind its name and length as for the hotspots; see loaders.h. The
-   Collection has tiles but no tables, and so no map.
+/* The map is a set of resources: tables, and the tiles of the rooms, whose
+   names begin with "map". They are passed on as they are, each behind its
+   name and length as for the hotspots; see loaders.h.
 
    The icons of the things in the item windows go into the same buffer in
    the same way, whether there is a map or not. Their names are a letter,
    "c" and a number: "ic" in Wonderland, and in the Collection "fc", "gc"
    and "ac" for Fish!, The Guild of Thieves and Corruption. */
-static void build_map_add(const struct rsc_entry *e, const struct rset *r,
+static void build_map_add(const struct rsc_entry *e, const char *as, const struct rset *r,
 	struct ldr_buf *out)
 {
 	type8 name[8];
 
 	memset(name, 0, sizeof(name));
-	memcpy(name, e->name, strlen(e->name));
+	memcpy(name, as, strlen(as));
 	ldr_buf_add(out, name, 8);
 	ldr_buf_add_be32(out, e->length);
 	ldr_buf_add(out, r->data + e->offset, e->length);
 }
 
+/* The tables of the map have a prefix of three letters that the program
+   knows for each game: "map" in Wonderland, and in the Collection "ass" for
+   Corruption, "fis" for Fish! and "gui" for The Guild of Thieves. They are
+   passed on as map* whatever the game. The tiles are map<n> in all four. */
 static void build_map(const struct rset *r, struct ldr_buf *out)
 {
-	int map = rset_find(r, "maporg", 9) != 0;
+	static const char *const tables[] = {
+		"org", "lev", "lca", "tok", "dat", "exi", "sir", "cdt", "cdr", "cdo", 0
+	};
+	char prefix[4] = "";
 	type32 i;
+	int j;
+
+	for (i = 0; i < r->count && !prefix[0]; i++)
+	{
+		const struct rsc_entry *e = &r->entries[i];
+
+		if (e->type == 9 && strlen(e->name) == 6 && !strcmp(e->name + 3, "org"))
+			memcpy(prefix, e->name, 3);
+	}
 
 	for (i = 0; i < r->count; i++)
 	{
 		const struct rsc_entry *e = &r->entries[i];
+		int is_map = prefix[0] && (e->type == 3 || e->type == 4 || e->type == 5 || e->type == 9);
 
 		if (strlen(e->name) > 8)
 			continue;
-		if (map && !strncmp(e->name, "map", 3) &&
-			(e->type == 3 || e->type == 4 || e->type == 5 || e->type == 9))
-			build_map_add(e, r, out);
+		if (is_map && strlen(e->name) == 6 && !strncmp(e->name, prefix, 3))
+		{
+			for (j = 0; tables[j]; j++)
+			{
+				if (!strcmp(e->name + 3, tables[j]))
+				{
+					char as[8];
+
+					snprintf(as, sizeof(as), "map%s", tables[j]);
+					build_map_add(e, as, r, out);
+					break;
+				}
+			}
+			if (tables[j])
+				continue;
+		}
+		if (is_map && !strncmp(e->name, "map", 3))
+			build_map_add(e, e->name, r, out);
 		else if (e->type == 5 && e->name[0] >= 'a' && e->name[0] <= 'z' &&
 			e->name[1] == 'c' && e->name[2] >= '0' && e->name[2] <= '9')
-			build_map_add(e, r, out);
+			build_map_add(e, e->name, r, out);
 	}
 }
 

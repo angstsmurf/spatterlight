@@ -114,37 +114,50 @@ void ms_free_loaded_game(struct ms_loaded_game *game);
 int ms_hotspot_at(const type8 *hot, type32 hot_size, const char *picture,
 	int x, int y, char *name, size_t name_size);
 
-/* The map. Wonderland is the only game that has one. The buffer is a run of
-   records like the hotspots': a resource's name in 8 bytes, NUL padded, its
-   length as a big-endian long, and the resource as the game has it.
-   ms_map_table() finds one by name and returns it, or 0.
+/* The map. Wonderland and the games of the Collection have one. The buffer
+   is a run of records like the hotspots': a resource's name in 8 bytes, NUL
+   padded, its length as a big-endian long, and the resource as the game has
+   it. ms_map_table() finds one by name and returns it, or 0.
+
+   The Collection names its tables after the game, "guiorg", "assorg" and
+   "fisorg" for "maporg" and so on; the loader gives them Wonderland's
+   names. Its tiles are "map<n>" as in Wonderland.
 
    Rooms are numbered from 1 and room n has entry n - 1 of each table. Words
    are little-endian. Positions are in pixels of one large sheet that all
    levels share; rooms stand 36 apart and are 24 square. What the tables
-   mean was read from the Atari ST program of Wonderland (file WIN).
+   mean was read from the Atari ST program of Wonderland (file WIN) and the
+   Amiga one of the Collection.
 
      maporg  per room: u16 x, u16 y of the top left of its tile; 0xffff for
              a room that isn't on the map
-     maplev  per room: a byte, its level. The level whose rooms span the
-             whole sheet (1 in Wonderland) is the map's main window. Each
-             other level is a pane the size of the rectangle around its
-             rooms plus a tile's width, laid over the main window at that
-             place when the player enters the level
+     maplev  per room: a byte, its level; 0xff for a room on none. Each
+             level is a window on the sheet, a pane, the size of the
+             rectangle around its rooms and the names of its areas plus a
+             tile's width. It is made when the player first comes to the
+             level, and put in front of the others each time they do
      maplca  the level change actions: for each level a list of pairs of an
              action and a level, ending with 0xff, run when the player
-             comes to that level. 1 shows the pane of the level named, 2
-             all but it, 3 hides it, 4 hides all but it (and never the main
-             window), 5 to 9 send it window messages (redraw, to front and
-             so on). Wonderland only uses 4 with 5, 6 or 7, so that level
-             2's pane stays up under level 3's, and every other pane goes
-             once the player leaves its level
-     maptok  per room: a byte n, the tile "map<n>" drawn for it; 0xff none
-     map<n>  a tile: u16 width (24), u16 height (24), u16 data length, then
-             rows of 3 bytes, the leftmost pixel in bit 0 of the first; a
-             set bit is ink. Tiles 2, 5 and 6 are stairs up, both ways and
-             down: a room for which the game reports an exit up or down is
-             drawn with one of them in place of its own tile
+             comes to that level, before its own pane is put up. 1 shows
+             the pane of the level named, 2 all but it, 3 hides it, 4 hides
+             all but it; 5 gives it the fancy border (five frames, closer
+             together towards the pane), 6 the thin one (a line with a
+             shadow; what a pane has to begin with), 7 none; 8 puts it in
+             front of the others, 9 behind them. Guild keeps level 0
+             without a border under the pane of whichever other level the
+             player is on, Wonderland level 1 (and level 2 under level
+             3's); Corruption stacks the floors of a building; Fish! shows
+             one world at a time, with panes for the places in it
+     maptok  per room: the number n of the tile "map<n>" drawn for it, a
+             byte in Wonderland (0xff none) and a word in the Collection
+     map<n>  a picture: u16 width, u16 height, u16 length (of the rows in
+             Wonderland, of the whole picture in the Collection), then rows of
+             (width + 7) / 8 bytes, the leftmost pixel in bit 0 of the
+             first; a set bit is ink. The tiles of rooms are 24 x 24. Tiles
+             2, 5 and 6 in Wonderland, and 900, 902 and 901 in the
+             Collection, are stairs up, both ways and down: a room for
+             which the game reports an exit up or down is drawn with one of
+             them in place of its own tile
      mapsir  "stairs in room": rooms, ending with 0xff, whose own tile
              shows the stairs and is therefore kept
      mapdat  per room: 8 bytes, one for each of N NE E SE S SW W NW: the
@@ -158,14 +171,19 @@ int ms_hotspot_at(const type8 *hot, type32 hot_size, const char *picture,
              flags, x, y of the top left of a picture built into the
              program (1: 15 x 23, an arrow away to the north-east; 2:
              12 x 19, a stem with shortening bars, a way that goes on for
-             ever; 4: 12 x 5, an arrow to the right). 5 would
-             be kind, flags, n, x, y with the picture "map<n>"; unused
-     mapcdt  names of the areas, NUL separated
+             ever; 4: 12 x 5, an arrow to the right). One that begins with
+             5 is kind, flags, n, x, y and draws the picture "map<n>" at
+             x, y; only the Collection has these (Guild's one names a
+             picture that isn't there)
+     mapcdt  names of the areas, NUL separated. In the Collection a name
+             that begins with the byte 1 is the name of a picture to draw
+             in place of text: the streets of Corruption, the railway of
+             Fish!
      mapcdr  per area: s16 area number, the rooms that have its name drawn
              with them, -1; a further -1 ends the list
      mapcdo  per area: u16 x, u16 y of where its name is written
      mapltr  names of levels ("Level 0" to "Level 5"), NUL separated. A
-             leftover: the original programs never load it */
+             leftover in Wonderland: the original programs never load it */
 const type8 *ms_map_table(const type8 *map, type32 map_size, const char *name,
 	type32 *length);
 

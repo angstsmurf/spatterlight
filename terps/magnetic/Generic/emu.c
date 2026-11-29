@@ -4296,7 +4296,9 @@ static void native_patch_password(void)
 
 /* The table of object records is found from the routine that looks one
    up: `cmp.w #count,d0` ... `mulu.w #14,d0` / `lea table(a4),a0` /
-   `adda.l d0,a0`, where a4 is 0x7000 past the start of the code. */
+   `adda.l d0,a0`, where a4 is 0x7000 past the start of the code. Guild in
+   the Collection has no comparison, only the `andi.l #$3fff,d0` that goes
+   before the multiplication, so there any number that fits counts. */
 static void native_find_properties(void)
 {
 	type32 i, j;
@@ -4316,6 +4318,13 @@ static void native_find_properties(void)
 					(type32)(type16s)read_w(code + i + 6);
 				return;
 			}
+		}
+		if (read_l(code + i - 6) == 0x02800000 && read_w(code + i - 2) == 0x3fff)
+		{
+			fp_size = 0x3fff;
+			native_properties = NATIVE_BASE + 0x7000 +
+				(type32)(type16s)read_w(code + i + 6);
+			return;
 		}
 	}
 }

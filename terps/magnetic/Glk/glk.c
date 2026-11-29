@@ -3320,14 +3320,18 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
         }
     }
 
-  /* An icon is a width, a height and a length, then rows of bits. */
+  /*
+   * An icon is a width, a height and a length, then rows of bits.  The
+   * length is that of the rows in Wonderland and of the whole icon in the
+   * Collection, so it is not used.
+   */
   data = ms_map_table (gms_map, gms_map_size, name, &size);
   if (data && size >= 6)
     {
       *width = data[0] | (glui32) data[1] << 8;
       *height = data[2] | (glui32) data[3] << 8;
-      bits_size = data[4] | (glui32) data[5] << 8;
-      row_bytes = *height ? bits_size / *height : 0;
+      row_bytes = (*width + 7) / 8;
+      bits_size = row_bytes * *height;
       if (*width > 0 && *width <= GMS_ICON_MAX_SIDE
           && *height > 0 && *height <= GMS_ICON_MAX_SIDE
           && bits_size <= size - 6 && row_bytes * 8 >= *width
@@ -3556,14 +3560,18 @@ ms_exits (const type8 *exits, type8 count, type8 room)
 
 /*
  * The map is a graphics window at the right of the main window that draws
- * Wonderland's map from the game's own tables and room tiles; see loaders.h
- * for their layout.  It follows the original, as read from the Atari ST
- * program: all levels share one sheet, the level that covers the whole
- * sheet is the base, and any other level is a pane laid over the base
- * around its rooms while the player is on it.  It shows the rooms the
- * player has been to, the exits the game has reported for them, and the
- * names of the areas reached so far.  The outline of the current room
- * blinks while the game waits for a command.
+ * the map of a Magnetic Windows game from the game's own tables and room
+ * tiles; see loaders.h for their layout.  It follows the original, as read
+ * from the Atari ST program of Wonderland and the Amiga one of the
+ * Collection: all levels share one sheet, and each level is a pane on it,
+ * around its rooms and the names of its areas, put up in front of the
+ * others when the player comes to it.  Which panes then stay up, how they
+ * are stacked and what border each has is for the game's table of level
+ * change actions to say: most games keep one level without a border under
+ * the pane of another, and Fish! shows one world at a time.  It shows the rooms the player has been to, the exits
+ * the game has reported for them, and the names of the areas reached so
+ * far.  The outline of the current room blinks while the game waits for a
+ * command.
  *
  * Glk can only fill rectangles, so the map is drawn into a surface of the
  * shared rasteriser (common_utils/rgbsurface.h), which also has the font
@@ -3572,13 +3580,25 @@ ms_exits (const type8 *exits, type8 count, type8 room)
 enum {
   GMS_MAP_TILE = 24, GMS_MAP_STEP = 36,
   GMS_MAP_PERCENT = 40, GMS_MAP_NOWHERE = 0xffff,
-  GMS_MAP_ROOMS = 256,
+  GMS_MAP_ROOMS = 256, GMS_MAP_LEVELS = 255,
 
-  /* The tiles for a room with stairs up, both ways, and down. */
+  /*
+   * The tiles for a room with stairs up, both ways, and down: in
+   * Wonderland, and in the games of the Collection.
+   */
   GMS_MAP_TILE_UP = 2, GMS_MAP_TILE_BOTH = 5, GMS_MAP_TILE_DOWN = 6,
+  GMS_MAP_WIDE_TILE_UP = 900, GMS_MAP_WIDE_TILE_DOWN = 901,
+  GMS_MAP_WIDE_TILE_BOTH = 902,
 
-  /* The level change action that hides all panes but the one it names. */
-  GMS_MAP_ACTION_KEEP = 4
+  /* The level change actions. */
+  GMS_MAP_ACTION_SHOW = 1, GMS_MAP_ACTION_SHOW_OTHERS = 2,
+  GMS_MAP_ACTION_HIDE = 3, GMS_MAP_ACTION_HIDE_OTHERS = 4,
+  GMS_MAP_ACTION_BORDER_FANCY = 5, GMS_MAP_ACTION_BORDER_THIN = 6,
+  GMS_MAP_ACTION_BORDER_NONE = 7,
+  GMS_MAP_ACTION_TO_FRONT = 8, GMS_MAP_ACTION_TO_BACK = 9,
+
+  /* How far the fancy border of a pane reaches outside it. */
+  GMS_MAP_BORDER_FANCY = 11
 };
 /*
  * The map is drawn in the colours of the main window's text, so that it is
@@ -3595,9 +3615,20 @@ static int gms_map_enabled = FALSE;
 /* Where the sheet's origin falls in the window, and the window's size. */
 /*
  * The levels drawn, from the bottom up, for finding the room at a click:
- * the base level and the panes over it.
+ * the panes that are up.
  */
-static int gms_map_layers[3], gms_map_layer_count = 0;
+static int gms_map_layers[GMS_MAP_LEVELS + 1], gms_map_layer_count = 0;
+
+/*
+ * The panes: for each level whether its pane is up, and its border (one of
+ * the GMS_MAP_ACTION_BORDER_* actions); the levels in the order their panes
+ * are stacked, from the bottom up; and the level the player was on when the
+ * level change actions last ran, -1 before the first time.
+ */
+static type8 gms_map_pane_shown[GMS_MAP_LEVELS],
+             gms_map_pane_border[GMS_MAP_LEVELS],
+             gms_map_pane_order[GMS_MAP_LEVELS];
+static int gms_map_pane_level = -1;
 
 static int gms_map_x = 0, gms_map_y = 0,
            gms_map_width = 0, gms_map_height = 0;
@@ -3687,6 +3718,14 @@ gms_map_fill (int x, int y, int width, int height, glui32 color)
 
 
 /*
+ * The size of the area name or picture last drawn, and whether the drawing
+ * of names and pictures is only to measure them; see gms_map_areas().
+ */
+static int gms_map_area_width = 0, gms_map_area_height = 0,
+           gms_map_measuring = FALSE;
+
+
+/*
  * gms_map_text()
  *
  * Write a string of the given length with its top left at x, y of the
@@ -3701,12 +3740,20 @@ gms_map_text (const char *text, size_t length, int x, int y)
   size_t index;
   int width = 0;
 
+  /*
+   * With no surface to draw on this only measures: gms_map_area_width and
+   * gms_map_area_height are set to the size of the patch.
+   */
   for (index = 0; index < length; index++)
     {
       int columns = rgbsurf_glyph_cols (font, (unsigned char) text[index]);
 
       width += (columns ? columns : font->w / 2) + 1;
     }
+  gms_map_area_width = width;
+  gms_map_area_height = font->h + 1;
+  if (gms_map_measuring)
+    return;
   gms_map_fill (x - 1, y - 1, width + 1, font->h + 2, gms_map_paper);
 
   x += gms_map_x;
@@ -3806,50 +3853,120 @@ gms_map_mark (int kind, int x, int y)
 
 
 /*
+ * gms_map_bitmap()
+ *
+ * Draw a picture of the map's resources, a room's tile or any other, with
+ * its top left at x, y of the sheet: each set bit in the given colour.
+ * Return FALSE if there is no such picture.
+ */
+static int
+gms_map_bitmap (const char *name, int x, int y, glui32 color)
+{
+  const type8 *data;
+  type32 length;
+  int width, height, stride, row, column;
+
+  data = ms_map_table (gms_map, gms_map_size, name, &length);
+  if (!data || length < 6)
+    return FALSE;
+  width = gms_map_word (data);
+  height = gms_map_word (data + 2);
+  stride = (width + 7) / 8;
+  if (width == 0 || height == 0 || width > 1024 || height > 1024
+      || (type32) stride * height > length - 6)
+    return FALSE;
+  gms_map_area_width = width;
+  gms_map_area_height = height;
+  if (gms_map_measuring)
+    return TRUE;
+
+  /* Each run of set bits in each row. */
+  for (row = 0; row < height; row++)
+    {
+      const type8 *bits = data + 6 + stride * row;
+
+      for (column = 0; column < width; column++)
+        {
+          int start = column;
+
+          while (column < width && (bits[column >> 3] >> (column & 7) & 1))
+            column++;
+          if (column > start)
+            gms_map_fill (x + start, y + row, column - start, 1, color);
+        }
+    }
+  return TRUE;
+}
+
+
+/*
  * gms_map_exit()
  *
- * Draw the given record, counted from 1, of the table of exits.
+ * Draw the given record, counted from 0, of the table of exits.  A record
+ * is a line through some points, a mark built into the program, a picture
+ * among the resources, or nothing at all, as record 0 is.
  */
 static void
 gms_map_exit (const type8 *exits, type32 length, int number)
 {
-  type32 pos = 2;
+  type32 pos = 0;
 
-  while (length - pos >= 8 && length >= 10)
+  while (length >= 2 && pos <= length - 2)
     {
       int kind = gms_map_word (exits + pos);
-      type32 points = 0, index;
+      type32 points = 0, size, index;
 
       if (kind == 0xffff)
         return;
-      if (kind == 0)
+      switch (kind)
         {
-          points = (type32) gms_map_word (exits + pos + 4) + 1;
-          if (points > (length - pos - 6) / 4)
+        case 0:
+          if (length - pos < 6)
             return;
+          points = (type32) gms_map_word (exits + pos + 4) + 1;
+          size = 6 + 4 * points;
+          break;
+        case 3: size = 2; break;
+        case 5: size = 10; break;
+        default: size = 8; break;
         }
+      if (size > length - pos)
+        return;
 
-      if (--number == 0)
+      if (number-- == 0)
         {
           const type8 *point = exits + pos + 6;
+          char name[16];
 
-          if (kind != 0)
+          switch (kind)
             {
+            case 0:
+              for (index = 0; index + 1 < points; index++, point += 4)
+                {
+                  gms_map_line ((short) gms_map_word (point),
+                                (short) gms_map_word (point + 2),
+                                (short) gms_map_word (point + 4),
+                                (short) gms_map_word (point + 6));
+                }
+              break;
+            case 3:
+              break;
+            case 5:
+              snprintf (name, sizeof (name), "map%d",
+                        gms_map_word (exits + pos + 4));
+              gms_map_bitmap (name, (short) gms_map_word (exits + pos + 6),
+                              (short) gms_map_word (exits + pos + 8),
+                              gms_map_ink);
+              break;
+            default:
               gms_map_mark (kind, (short) gms_map_word (exits + pos + 4),
                             (short) gms_map_word (exits + pos + 6));
-              return;
-            }
-          for (index = 0; index + 1 < points; index++, point += 4)
-            {
-              gms_map_line ((short) gms_map_word (point),
-                            (short) gms_map_word (point + 2),
-                            (short) gms_map_word (point + 4),
-                            (short) gms_map_word (point + 6));
+              break;
             }
           return;
         }
 
-      pos += kind == 0 ? 6 + 4 * points : 8;
+      pos += size;
     }
 }
 
@@ -3873,8 +3990,8 @@ gms_map_tile (int tile, int x, int y, int here)
   const glui32 paper = 0x00ffffff, ink = 0x00000000;
   const type8 *data;
   type32 length;
-  char name[9];
-  int row, column, dark;
+  char name[16];
+  int dark;
 
   /*
    * On a dark map the black outline of a tile can't be seen, and neither
@@ -3910,23 +4027,8 @@ gms_map_tile (int tile, int x, int y, int here)
       return;
     }
 
-  /* Paint the paper, then each run of ink in each row. */
   gms_map_fill (x, y, GMS_MAP_TILE, GMS_MAP_TILE, paper);
-  for (row = 0; row < GMS_MAP_TILE; row++)
-    {
-      const type8 *bits = data + 6 + 3 * row;
-      glui32 line = bits[0] | bits[1] << 8 | (glui32) bits[2] << 16;
-
-      for (column = 0; column < GMS_MAP_TILE; column++)
-        {
-          int start = column;
-
-          while (column < GMS_MAP_TILE && (line >> column & 1))
-            column++;
-          if (column > start)
-            gms_map_fill (x + start, y + row, column - start, 1, ink);
-        }
-    }
+  gms_map_bitmap (name, x, y, ink);
 
   if (here && !gms_map_blink_on)
     {
@@ -3942,10 +4044,17 @@ gms_map_tile (int tile, int x, int y, int here)
  * gms_map_areas()
  *
  * Write the names of the areas of the given level that the player has
- * reached: those with a visited room among the rooms listed for them.
+ * reached: those with a visited room among the rooms listed for them.  A
+ * name that begins with the byte 1 is that of a picture to draw there
+ * instead, which is how the Collection furnishes its maps.
+ *
+ * If bounds is not NULL nothing is drawn: it is four numbers, the left, top,
+ * right and bottom of a rectangle, which is widened to hold all the names
+ * and pictures of the level, reached or not.
  */
 static void
-gms_map_areas (const type8 *levels, int rooms, int room, int level)
+gms_map_areas (const type8 *levels, int rooms, int room, int level,
+               int *bounds)
 {
   const type8 *names, *lists, *places;
   type32 names_length, lists_length, places_length, pos = 0;
@@ -3971,7 +4080,7 @@ gms_map_areas (const type8 *levels, int rooms, int room, int level)
           if (listed == 0xffff)
             break;
           if (listed >= 1 && listed <= rooms && levels[listed - 1] == level
-              && (listed == room || ms_room_visited (listed)))
+              && (bounds || listed == room || ms_room_visited (listed)))
             reached = TRUE;
         }
       pos += 2;
@@ -3988,9 +4097,35 @@ gms_map_areas (const type8 *levels, int rooms, int room, int level)
         ;
       if (end > start)
         {
-          gms_map_text ((const char *) names + start, end - start,
-                        gms_map_word (places + 4 * area),
-                        gms_map_word (places + 4 * area + 2));
+          int x = gms_map_word (places + 4 * area),
+              y = gms_map_word (places + 4 * area + 2);
+
+          gms_map_measuring = bounds != NULL;
+          gms_map_area_width = gms_map_area_height = 0;
+          if (names[start] == 1)
+            {
+              char name[16];
+
+              snprintf (name, sizeof (name), "%.*s",
+                        (int) (end - start - 1 < 8 ? end - start - 1 : 8),
+                        (const char *) names + start + 1);
+              gms_map_bitmap (name, x, y, gms_map_ink);
+            }
+          else
+            gms_map_text ((const char *) names + start, end - start, x, y);
+          gms_map_measuring = FALSE;
+
+          if (bounds && gms_map_area_width > 0)
+            {
+              if (x < bounds[0])
+                bounds[0] = x;
+              if (y < bounds[1])
+                bounds[1] = y;
+              if (x + gms_map_area_width > bounds[2])
+                bounds[2] = x + gms_map_area_width;
+              if (y + gms_map_area_height > bounds[3])
+                bounds[3] = y + gms_map_area_height;
+            }
         }
     }
 }
@@ -4015,6 +4150,7 @@ gms_map_extent (const type8 *origins, const type8 *levels, int rooms,
           y = gms_map_word (origins + 4 * (index - 1) + 2);
 
       if ((level != -1 && levels[index - 1] != level)
+          || levels[index - 1] >= GMS_MAP_LEVELS
           || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE)
         continue;
       if (!found || x - GMS_MAP_TILE < *left)
@@ -4032,35 +4168,244 @@ gms_map_extent (const type8 *origins, const type8 *levels, int rooms,
 
 
 /*
- * gms_map_kept()
+ * gms_map_pane_extent()
  *
- * Return the level whose pane stays up while the player is on the given
- * level, or -1.  The table of level change actions has a list for each
- * level, of pairs of an action and a level, ending with 0xff.  The original
- * runs them on its windows; the one that matters here hides all panes but
- * the one it names.
+ * Find the rectangle of the pane of a level: that around its rooms and the
+ * names and pictures of its areas, with a tile's width of margin.  Returns
+ * FALSE if the level has no rooms.
  */
 static int
-gms_map_kept (int level)
+gms_map_pane_extent (const type8 *origins, const type8 *levels, int rooms,
+                     int level, int *left, int *top, int *right, int *bottom)
+{
+  int bounds[4];
+
+  if (!gms_map_extent (origins, levels, rooms, level,
+                       left, top, right, bottom))
+    return FALSE;
+
+  bounds[0] = *left + GMS_MAP_TILE;
+  bounds[1] = *top + GMS_MAP_TILE;
+  bounds[2] = *right - GMS_MAP_TILE;
+  bounds[3] = *bottom - GMS_MAP_TILE;
+  gms_map_areas (levels, rooms, 0, level, bounds);
+  *left = bounds[0] - GMS_MAP_TILE;
+  *top = bounds[1] - GMS_MAP_TILE;
+  *right = bounds[2] + GMS_MAP_TILE;
+  *bottom = bounds[3] + GMS_MAP_TILE;
+  return TRUE;
+}
+
+
+/*
+ * gms_map_pane_exists()
+ *
+ * The original makes the pane of a level when the player first comes to
+ * the level, and the actions only reach panes that have been made.  Return
+ * TRUE if the level has one: if the player is on it or has been.
+ */
+static int
+gms_map_pane_exists (const type8 *levels, int rooms, int room, int level)
+{
+  int index;
+
+  for (index = 1; index <= rooms; index++)
+    {
+      if (levels[index - 1] == level
+          && (index == room || ms_room_visited (index)))
+        return TRUE;
+    }
+  return FALSE;
+}
+
+
+/*
+ * gms_map_pane_restack()
+ *
+ * Move the pane of a level to the front of the others, or behind them.
+ */
+static void
+gms_map_pane_restack (int level, int front)
+{
+  int from, to;
+
+  for (from = 0; from < GMS_MAP_LEVELS; from++)
+    {
+      if (gms_map_pane_order[from] == level)
+        break;
+    }
+  if (from == GMS_MAP_LEVELS)
+    return;
+
+  to = front ? GMS_MAP_LEVELS - 1 : 0;
+  for (; from < to; from++)
+    gms_map_pane_order[from] = gms_map_pane_order[from + 1];
+  for (; from > to; from--)
+    gms_map_pane_order[from] = gms_map_pane_order[from - 1];
+  gms_map_pane_order[to] = level;
+}
+
+
+/*
+ * gms_map_level_actions()
+ *
+ * Run the level change actions of a level on the panes, as the original
+ * does on its windows when the player comes to the level.  The table has a
+ * list for each level, of pairs of an action and a level, ending with 0xff.
+ * If borders is TRUE only the actions that set a border are run.
+ */
+static void
+gms_map_level_actions (const type8 *levels, int rooms, int room, int level,
+                       int borders)
 {
   const type8 *actions;
   type32 length, pos = 0;
+  int index;
 
   actions = ms_map_table (gms_map, gms_map_size, "maplca", &length);
   if (!actions)
-    return -1;
-
-  for (; level > 0 && pos < length; pos++)
+    length = 0;
+  for (index = level; index > 0 && pos < length; pos++)
     {
       if (actions[pos] == 0xff)
-        level--;
+        index--;
     }
   for (; length - pos >= 2 && pos < length && actions[pos] != 0xff; pos += 2)
     {
-      if (actions[pos] == GMS_MAP_ACTION_KEEP)
-        return actions[pos + 1];
+      int action = actions[pos], target = actions[pos + 1];
+
+      if (target >= GMS_MAP_LEVELS
+          || (borders && (action < GMS_MAP_ACTION_BORDER_FANCY
+                          || action > GMS_MAP_ACTION_BORDER_NONE)))
+        continue;
+      switch (action)
+        {
+        case GMS_MAP_ACTION_SHOW:
+        case GMS_MAP_ACTION_HIDE:
+          gms_map_pane_shown[target] = action == GMS_MAP_ACTION_SHOW;
+          break;
+        case GMS_MAP_ACTION_SHOW_OTHERS:
+        case GMS_MAP_ACTION_HIDE_OTHERS:
+          for (index = 0; index < GMS_MAP_LEVELS; index++)
+            {
+              if (index != target)
+                gms_map_pane_shown[index] = action == GMS_MAP_ACTION_SHOW_OTHERS;
+            }
+          break;
+        case GMS_MAP_ACTION_BORDER_FANCY:
+        case GMS_MAP_ACTION_BORDER_THIN:
+        case GMS_MAP_ACTION_BORDER_NONE:
+          if (gms_map_pane_exists (levels, rooms, room, target))
+            gms_map_pane_border[target] = action;
+          break;
+        case GMS_MAP_ACTION_TO_FRONT:
+        case GMS_MAP_ACTION_TO_BACK:
+          gms_map_pane_restack (target, action == GMS_MAP_ACTION_TO_FRONT);
+          break;
+        }
     }
-  return -1;
+}
+
+
+/*
+ * gms_map_enter_level()
+ *
+ * The player has come to a level: run its level change actions and then
+ * put its own pane up, in front.
+ */
+static void
+gms_map_enter_level (const type8 *levels, int rooms, int room, int level)
+{
+  int index;
+
+  if (gms_map_pane_level == -1)
+    {
+      /*
+       * A pane is up, and has the thin border, until an action says
+       * otherwise.  The levels the player has been on, as after a restore,
+       * get the borders that coming to them would have set.
+       */
+      for (index = 0; index < GMS_MAP_LEVELS; index++)
+        {
+          gms_map_pane_shown[index] = TRUE;
+          gms_map_pane_border[index] = GMS_MAP_ACTION_BORDER_THIN;
+          gms_map_pane_order[index] = index;
+        }
+      for (index = 0; index < GMS_MAP_LEVELS; index++)
+        {
+          if (index != level
+              && gms_map_pane_exists (levels, rooms, room, index))
+            gms_map_level_actions (levels, rooms, room, index, TRUE);
+        }
+    }
+  gms_map_pane_level = level;
+
+  gms_map_level_actions (levels, rooms, room, level, FALSE);
+  gms_map_pane_shown[level] = TRUE;
+  gms_map_pane_restack (level, TRUE);
+}
+
+
+/*
+ * gms_map_frame()
+ *
+ * Draw a frame one pixel thick, out pixels outside the given rectangle of
+ * the sheet, right and bottom not included.
+ */
+static void
+gms_map_frame (int left, int top, int right, int bottom, int out)
+{
+  left -= out;
+  top -= out;
+  right += out;
+  bottom += out;
+  gms_map_fill (left, top, right - left, 1, gms_map_ink);
+  gms_map_fill (left, bottom - 1, right - left, 1, gms_map_ink);
+  gms_map_fill (left, top, 1, bottom - top, gms_map_ink);
+  gms_map_fill (right - 1, top, 1, bottom - top, gms_map_ink);
+}
+
+
+/*
+ * gms_map_border()
+ *
+ * Draw the border of a pane around the given rectangle.  The fancy one is
+ * a band of paper with five frames in it, closer together towards the
+ * pane; the thin one a line with a shadow to the right and below.
+ */
+static void
+gms_map_border (int border, int left, int top, int right, int bottom)
+{
+  static const int frames[] = { 11, 7, 4, 2, 1 };
+  size_t index;
+
+  if (border == GMS_MAP_ACTION_BORDER_FANCY)
+    {
+      gms_map_fill (left - GMS_MAP_BORDER_FANCY, top - GMS_MAP_BORDER_FANCY,
+                    right - left + 2 * GMS_MAP_BORDER_FANCY,
+                    bottom - top + 2 * GMS_MAP_BORDER_FANCY, gms_map_paper);
+      for (index = 0; index < sizeof (frames) / sizeof (frames[0]); index++)
+        gms_map_frame (left, top, right, bottom, frames[index]);
+    }
+  else if (border == GMS_MAP_ACTION_BORDER_THIN)
+    {
+      gms_map_fill (right + 1, top + 1, 2, bottom - top + 2, gms_map_ink);
+      gms_map_fill (left + 1, bottom + 1, right - left + 2, 2, gms_map_ink);
+      gms_map_frame (left, top, right, bottom, 1);
+    }
+}
+
+
+/*
+ * gms_map_token()
+ *
+ * Return the number of the tile of a room.  The table has a byte for each
+ * room in Wonderland and a word in the Collection; wide says which.
+ */
+static int
+gms_map_token (const type8 *tiles, int wide, int room)
+{
+  return wide ? gms_map_word (tiles + 2 * (room - 1)) : tiles[room - 1];
 }
 
 
@@ -4072,7 +4417,7 @@ gms_map_kept (int level)
  * of those listed as having the stairs in their own tile.
  */
 static int
-gms_map_stairs (int room, int tile)
+gms_map_stairs (int room, int tile, int wide)
 {
   const type8 *drawn;
   type32 length, index;
@@ -4088,6 +4433,9 @@ gms_map_stairs (int room, int tile)
       if (drawn[index] == room)
         return tile;
     }
+  if (wide)
+    return up && down ? GMS_MAP_WIDE_TILE_BOTH
+                      : up ? GMS_MAP_WIDE_TILE_UP : GMS_MAP_WIDE_TILE_DOWN;
   return up && down ? GMS_MAP_TILE_BOTH
                     : up ? GMS_MAP_TILE_UP : GMS_MAP_TILE_DOWN;
 }
@@ -4097,11 +4445,11 @@ gms_map_stairs (int room, int tile)
  * gms_map_layer()
  *
  * Draw the visited rooms of a level, the exits reported for them and the
- * names of its areas.  If pane is TRUE the level first gets a blank sheet
- * of its own over what is there.
+ * names of its areas, on a pane: a blank sheet of its own over what is
+ * there, with its border.  wide is as for gms_map_token().
  */
 static void
-gms_map_layer (int level, int room, int rooms, int pane)
+gms_map_layer (int level, int room, int rooms, int wide)
 {
   const type8 *origins, *levels, *tiles, *directions, *exits;
   type32 length, directions_length, exits_length;
@@ -4114,9 +4462,12 @@ gms_map_layer (int level, int room, int rooms, int pane)
                              &directions_length);
   exits = ms_map_table (gms_map, gms_map_size, "mapexi", &exits_length);
 
-  if (pane && gms_map_extent (origins, levels, rooms, level,
+  if (gms_map_pane_extent (origins, levels, rooms, level,
                               &left, &top, &right, &bottom))
-    gms_map_fill (left, top, right - left, bottom - top, gms_map_paper);
+    {
+      gms_map_border (gms_map_pane_border[level], left, top, right, bottom);
+      gms_map_fill (left, top, right - left, bottom - top, gms_map_paper);
+    }
 
   for (index = 1; index <= rooms; index++)
     {
@@ -4129,7 +4480,9 @@ gms_map_layer (int level, int room, int rooms, int pane)
           || !(index == room || ms_room_visited (index)))
         continue;
 
-      gms_map_tile (gms_map_stairs (index, tiles[index - 1]),
+      gms_map_tile (gms_map_stairs (index,
+                                    gms_map_token (tiles, wide, index),
+                                    wide),
                     x, y, index == room);
 
       if (!directions || !exits
@@ -4145,7 +4498,7 @@ gms_map_layer (int level, int room, int rooms, int pane)
         }
     }
 
-  gms_map_areas (levels, rooms, room, level);
+  gms_map_areas (levels, rooms, room, level, NULL);
 }
 
 
@@ -4159,7 +4512,7 @@ gms_map_paint (void)
 {
   const type8 *origins, *levels, *tiles;
   type32 origins_length, levels_length, tiles_length;
-  int rooms, room = gms_items_room, level, base = -1, kept, index;
+  int rooms, room = gms_items_room, level, index, wide;
   int left = 0, top = 0, right = 0, bottom = 0;
   int room_x, room_y;
 
@@ -4174,8 +4527,9 @@ gms_map_paint (void)
   rooms = origins_length / 4;
   if ((type32) rooms > levels_length)
     rooms = levels_length;
-  if ((type32) rooms > tiles_length)
-    rooms = tiles_length;
+  wide = rooms > 0 && tiles_length >= 2 * (origins_length / 4);
+  if ((type32) rooms > tiles_length / (wide ? 2 : 1))
+    rooms = tiles_length / (wide ? 2 : 1);
   if (rooms >= GMS_MAP_ROOMS)
     rooms = GMS_MAP_ROOMS - 1;
   if (room < 1 || room > rooms)
@@ -4186,6 +4540,10 @@ gms_map_paint (void)
   if (room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE)
     return;
   level = levels[room - 1];
+  if (level >= GMS_MAP_LEVELS)
+    return;
+  if (level != gms_map_pane_level)
+    gms_map_enter_level (levels, rooms, room, level);
 
   /*
    * If the sheet fits in the window it is centered there; otherwise the
@@ -4216,42 +4574,19 @@ gms_map_paint (void)
         gms_map_y = gms_map_height - bottom;
     }
 
-  /* The base is the first level that covers all of the sheet. */
-  for (index = 0; index <= 0xfe && base == -1; index++)
-    {
-      int l = 0, t = 0, r = 0, b = 0;
-
-      if (gms_map_extent (origins, levels, rooms, index, &l, &t, &r, &b)
-          && l == left && t == top && r == right && b == bottom)
-        base = index;
-    }
-  if (base != -1)
-    {
-      gms_map_layer (base, room, rooms, FALSE);
-      gms_map_layers[gms_map_layer_count++] = base;
-    }
-
   /*
-   * Then the pane that stays up on this level, if the player has been on
-   * its level, and the pane of this level itself.
+   * The panes that are up, from the bottom one: of this level, and of the
+   * levels the player has been on that the actions have left up.
    */
-  kept = gms_map_kept (level);
-  if (kept != -1 && kept != base && kept != level)
+  for (index = 0; index < GMS_MAP_LEVELS; index++)
     {
-      for (index = 1; index <= rooms; index++)
-        {
-          if (levels[index - 1] == kept && ms_room_visited (index))
-            {
-              gms_map_layer (kept, room, rooms, TRUE);
-              gms_map_layers[gms_map_layer_count++] = kept;
-              break;
-            }
-        }
-    }
-  if (level != base)
-    {
-      gms_map_layer (level, room, rooms, base != -1);
-      gms_map_layers[gms_map_layer_count++] = level;
+      int pane = gms_map_pane_order[index];
+
+      if (!gms_map_pane_shown[pane]
+          || !gms_map_pane_exists (levels, rooms, room, pane))
+        continue;
+      gms_map_layer (pane, room, rooms, wide);
+      gms_map_layers[gms_map_layer_count++] = pane;
     }
 }
 
@@ -4331,9 +4666,8 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
         }
 
       /* A pane hides what is under it. */
-      if (layer > 0
-          && gms_map_extent (origins, levels, rooms, level,
-                             &left, &top, &right, &bottom)
+      if (gms_map_pane_extent (origins, levels, rooms, level,
+                                  &left, &top, &right, &bottom)
           && x >= left && x < right && y >= top && y < bottom)
         return FALSE;
     }
@@ -6489,14 +6823,26 @@ gms_command_gamma (const char *argument)
 
 
 /*
+ * Set while "glk summary" asks each command for its setting by giving it
+ * an empty argument.  The compass, items and map commands otherwise take a missing
+ * argument for "on".
+ */
+static int gms_summarising = FALSE;
+
+
+/*
  * gms_command_compass()
  *
- * Show or hide the compass in the status window.
+ * Show or hide the compass in the status window.  With no argument, show
+ * it.
  */
 static void
 gms_command_compass (const char *argument)
 {
   assert (argument);
+
+  if (strlen (argument) == 0 && !gms_summarising)
+    argument = "on";
 
   if (!gms_status_window)
     {
@@ -6550,12 +6896,15 @@ gms_command_compass (const char *argument)
 /*
  * gms_command_items()
  *
- * Show or hide the items window.
+ * Show or hide the items window.  With no argument, show it.
  */
 static void
 gms_command_items (const char *argument)
 {
   assert (argument);
+
+  if (strlen (argument) == 0 && !gms_summarising)
+    argument = "on";
 
   if (!gms_items_possible ())
     {
@@ -6605,17 +6954,21 @@ gms_command_items (const char *argument)
 /*
  * gms_command_map()
  *
- * Show or hide the map.
+ * Show or hide the map.  With no argument, show it.
  */
 static void
 gms_command_map (const char *argument)
 {
   assert (argument);
 
+  if (strlen (argument) == 0 && !gms_summarising)
+    argument = "on";
+
   if (!gms_map_possible ())
     {
       gms_normal_string ("The Glk map is not available; only Wonderland"
-                         " has one, and it needs graphics.\n");
+                         " and the games of the Magnetic Scrolls Collection"
+                         " have one, and it needs graphics.\n");
       return;
     }
 
@@ -6963,7 +7316,9 @@ gms_command_summary (const char *argument)
             || entry->handler == gms_command_help)
         continue;
 
+      gms_summarising = TRUE;
       entry->handler ("");
+      gms_summarising = FALSE;
     }
 }
 
@@ -7122,7 +7477,9 @@ gms_command_help (const char *command)
     {
       gms_normal_string ("Shows or hides the items window.\n\nUse ");
       gms_standout_string ("glk items on");
-      gms_normal_string (" to list what you carry and wear and what is in"
+      gms_normal_string (", or just ");
+      gms_standout_string ("glk items");
+      gms_normal_string (", to list what you carry and wear and what is in"
                          " the room in a window at the right, or ");
       gms_standout_string ("glk items off");
       gms_normal_string (" to close it.  The game's own CARRIED and"
@@ -7136,20 +7493,25 @@ gms_command_help (const char *command)
     {
       gms_normal_string ("Shows or hides the map.\n\nUse ");
       gms_standout_string ("glk map on");
-      gms_normal_string (" to open a window at the right that draws the"
+      gms_normal_string (", or just ");
+      gms_standout_string ("glk map");
+      gms_normal_string (", to open a window at the right that draws the"
                          " rooms you have been to on the current level and"
                          " their exits, with a frame around the room you"
                          " are in and the names of the areas, or ");
       gms_standout_string ("glk map off");
       gms_normal_string (" to close it.  The game's own MAP command does"
-                         " the same.  Only Wonderland has a map.\n");
+                         " the same.  Only Wonderland and the games of the"
+                         " Magnetic Scrolls Collection have a map.\n");
     }
 
   else if (matched->handler == gms_command_compass)
     {
       gms_normal_string ("Shows or hides the compass.\n\nUse ");
       gms_standout_string ("glk compass on");
-      gms_normal_string (" to show the exits of the current room at the"
+      gms_normal_string (", or just ");
+      gms_standout_string ("glk compass");
+      gms_normal_string (", to show the exits of the current room at the"
                          " right of the status line, or ");
       gms_standout_string ("glk compass off");
       gms_normal_string (" to hide them.  Only Wonderland and the games of"
