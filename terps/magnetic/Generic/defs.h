@@ -437,6 +437,18 @@ void ms_playmusic(type8 * midi_data, type32 length, type16 tempo);
 void ms_exits(const type8 * exits, type8 count, type8 room);
 
 /****************************************************************************\
+* Function: ms_mapexits
+*
+* Purpose: Reports the exits of a room for the map only, as ms_exits does
+*          for the player's room. The game sends this when the exits of a
+*          room change while the player is not moving: in Wonderland the
+*          field gets its way west when the rabbit goes into its hole.
+*          The parameters are those of ms_exits.
+\****************************************************************************/
+
+void ms_mapexits(const type8 * exits, type8 count, type8 room);
+
+/****************************************************************************\
 * Function: ms_openwindow
 *
 * Purpose: The player asked for one of the Magnetic Windows windows.

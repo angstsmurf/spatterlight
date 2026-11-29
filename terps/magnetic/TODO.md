@@ -376,10 +376,14 @@ marked *(unverified)* are guesses to be checked first.
           Four). Open disk Two; all four must be in the folder.
         - The code is the same on both machines (199502 bytes). It asks
           for a word from the manual once the score passes 100
-          (`cmpi.w #100,score` / `bhi`); `native_patch_password()` removes
-          the `bhi`, as the BBC crack of the ST disks does. The other
-          cracks (Hotline on the ST; CSL, Defjam on the Amiga) change a
-          few other bytes of the same routine and need nothing.
+          (`cmpi.w #100,score` / `bhi`). The BBC crack of the ST disks
+          removes the `bhi`, but restoring a game calls the routine after
+          it, at `tst.b asked` / `bne`, and so asked on the uncracked
+          Amiga disk (found 2026-11-29). `native_patch_password()` turns
+          that `bne` into a `bra`, so neither way asks; checked with save
+          and restore on the Amiga and ST disks, DOS and the Collection.
+          The other cracks (Hotline on the ST; CSL, Defjam on the Amiga)
+          change a few other bytes of the same routine and need nothing.
         - `Scripts/Wonder.rec`, the DOS 1.21 walkthrough, wins 501/501
           on both. Apart from the version number and one
           stray space ("in the cup .") the transcript is the DOS one.
@@ -1276,9 +1280,12 @@ tracing build of `emu.c`:
     pans by a quarter of the window and zooms between 4 and 24 pixels a
     room (24 is the original layout and the most). Zoomed out, rooms are
     empty boxes, with no tiles, exit pictures or names. The view moves
-    only over what is shown: the seen rooms with a tile of margin, the
-    reached area names, and a bordered pane whole; while that fits it is
-    centered and the pan buttons are left out. A pan stops the
+    only over what is shown: the seen rooms with a tile of margin and the
+    reached area names, plus a pane's border where they come near it (not
+    the whole bordered pane, which let the view go out over the blank part
+    where the rooms not yet seen are, as far as the border and its shadow
+    on the right and below); while that fits it is centered and the pan
+    buttons are left out. A pan stops the
     map following the player until the room changes. A click within one
     room step outside the player's room types the direction that way
     (above = `north`, up and right = `northeast`, ...) when the room has
@@ -1307,6 +1314,16 @@ tracing build of `emu.c`:
     walkthroughs of the Magnetic Windows games have the same text, exits
     and item lists as before, with 13 (Guild) to 162 (Wonderland) more
     `[pic ...]` lines; their transcript hashes were updated.
+  - Packet 1 (a room's exits for the map) was ignored until 2026-11-29.
+    The game sends it when a room's exits change with the player staying:
+    in Wonderland the field gets w>6 when the rabbit goes into its hole
+    (`01 05 04 02 02 06 06 0a 02 0b 02 ff`), and the original draws the
+    way west then. `emu.c` passes it to `ms_mapexits()`, which is the map
+    half of `ms_exits()`; it doesn't touch the compass, as in the
+    original, where only packet 3 reaches the Compass window. magtest
+    ignores it, so the transcript hashes are unchanged. Checked
+    headlessly: the field's tile has its exit west once the rabbit has
+    gone.
   - Open: the Collection's maps were not compared with the original
     running, and the Amiga/ST Collection only through the loader's table
     list; no "View next" for the panes of other levels; the map controls

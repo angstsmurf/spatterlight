@@ -3545,6 +3545,26 @@ ms_exits (const type8 *exits, type8 count, type8 room)
   gms_compass_known = TRUE;
   gms_items_room = room;
 
+  ms_mapexits (exits, count, room);
+
+  /* The status window is redrawn before the next input. */
+  gms_compass_arrange ();
+}
+
+
+/*
+ * ms_mapexits()
+ *
+ * The game reports the exits of a room for the map: of the player's room
+ * through ms_exits(), and of a room whose exits change while the player
+ * stays, such as Wonderland's field when the rabbit goes into its hole.
+ * The map is redrawn at the next input.
+ */
+void
+ms_mapexits (const type8 *exits, type8 count, type8 room)
+{
+  int index;
+
   /*
    * For the map the exits to the sides add up over the visits, and up and
    * down are those of the latest report, as in the original.
@@ -3558,9 +3578,6 @@ ms_exits (const type8 *exits, type8 count, type8 room)
       if (exits[2 * index] <= MS_DIR_DOWN)
         gms_map_exits[room] |= 1 << exits[2 * index];
     }
-
-  /* The status window is redrawn before the next input. */
-  gms_compass_arrange ();
 }
 
 
@@ -4614,9 +4631,10 @@ gms_map_layer (int level, int room, int rooms, int wide)
  *
  * Find the rectangle around what the panes that are up show: the rooms the
  * player has seen, with a tile's width of margin for the exits drawn out of
- * them, and the names of the areas reached.  A pane with a border shows all
- * of itself, border and all.  This, not the whole sheet, is what the view
- * can be moved over.  Returns FALSE if nothing is shown.
+ * them, and the names of the areas reached; and the border of a pane where
+ * they come near it.  The rest of a pane, where the rooms not yet seen
+ * are, is blank.  This, not the whole sheet, is what the view can be moved
+ * over.  Returns FALSE if nothing is shown.
  */
 static int
 gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
@@ -4626,52 +4644,58 @@ gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
 
   for (pane = 0; pane < GMS_MAP_LEVELS; pane++)
     {
-      int bounds[4], have = FALSE;
+      int bounds[4], edges[4], have = FALSE;
 
       if (!gms_map_pane_shown[pane]
           || !gms_map_pane_exists (levels, rooms, room, pane))
         continue;
 
-      if (gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_FANCY
-          || gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_THIN)
+      for (index = 1; index <= rooms; index++)
+        {
+          int x = gms_map_word (origins + 4 * (index - 1)),
+              y = gms_map_word (origins + 4 * (index - 1) + 2);
+
+          if (levels[index - 1] != pane
+              || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
+              || !(index == room || ms_room_visited (index)))
+            continue;
+          if (!have || x - GMS_MAP_TILE < bounds[0])
+            bounds[0] = x - GMS_MAP_TILE;
+          if (!have || y - GMS_MAP_TILE < bounds[1])
+            bounds[1] = y - GMS_MAP_TILE;
+          if (!have || x + 2 * GMS_MAP_TILE > bounds[2])
+            bounds[2] = x + 2 * GMS_MAP_TILE;
+          if (!have || y + 2 * GMS_MAP_TILE > bounds[3])
+            bounds[3] = y + 2 * GMS_MAP_TILE;
+          have = TRUE;
+        }
+      if (!have)
+        continue;
+      gms_map_areas (levels, rooms, room, pane, bounds, FALSE);
+
+      /*
+       * A border is in the view only where what is shown comes near it:
+       * the margin added for it is cut back to the pane and its border.
+       */
+      if ((gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_FANCY
+           || gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_THIN)
+          && gms_map_pane_extent (origins, levels, rooms, pane, &edges[0],
+                                  &edges[1], &edges[2], &edges[3]))
         {
           int margin = gms_map_pane_border[pane]
                        == GMS_MAP_ACTION_BORDER_FANCY
                        ? GMS_MAP_BORDER_FANCY : 3;
 
-          if (!gms_map_pane_extent (origins, levels, rooms, pane, &bounds[0],
-                                    &bounds[1], &bounds[2], &bounds[3]))
-            continue;
-          bounds[0] -= margin;
-          bounds[1] -= margin;
-          bounds[2] += margin;
-          bounds[3] += margin;
-          have = TRUE;
-        }
-      else
-        {
-          for (index = 1; index <= rooms; index++)
+          for (index = 0; index < 4; index++)
             {
-              int x = gms_map_word (origins + 4 * (index - 1)),
-                  y = gms_map_word (origins + 4 * (index - 1) + 2);
+              int out = index < 2 ? -margin : margin;
 
-              if (levels[index - 1] != pane
-                  || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
-                  || !(index == room || ms_room_visited (index)))
-                continue;
-              if (!have || x - GMS_MAP_TILE < bounds[0])
-                bounds[0] = x - GMS_MAP_TILE;
-              if (!have || y - GMS_MAP_TILE < bounds[1])
-                bounds[1] = y - GMS_MAP_TILE;
-              if (!have || x + 2 * GMS_MAP_TILE > bounds[2])
-                bounds[2] = x + 2 * GMS_MAP_TILE;
-              if (!have || y + 2 * GMS_MAP_TILE > bounds[3])
-                bounds[3] = y + 2 * GMS_MAP_TILE;
-              have = TRUE;
+              bounds[index] += out;
+              edges[index] += out;
+              if (index < 2 ? bounds[index] < edges[index]
+                            : bounds[index] > edges[index])
+                bounds[index] = edges[index];
             }
-          if (!have)
-            continue;
-          gms_map_areas (levels, rooms, room, pane, bounds, FALSE);
         }
 
       if (!found || bounds[0] < *left)

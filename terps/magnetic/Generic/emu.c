@@ -4129,6 +4129,16 @@ static void command_packet(type32 a1reg)
 		}
 		break;
 
+	case 1: /* A room's exits for the map, laid out as in 3 */
+		{
+			type8 count = (code+a1reg+4)[0];
+			if (count > 2 * MS_DIR_COUNT)
+				count = 2 * MS_DIR_COUNT;
+			if (a1reg + 5 + 2 * (type32)count < mem_size)
+				ms_mapexits(code + a1reg + 5, count, (code+a1reg+3)[0]);
+		}
+		break;
+
 	case 9: /* A list of things follows: how many */
 		item_packet(1, 0, 0);
 		break;
@@ -4347,15 +4357,17 @@ static void native_patch_password(void)
 	}
 	/* Wonderland asks once, when the score first passes 100:
 	   `cmpi.w #100,score` / `bhi.b` over an `rts` / `tst.b asked` /
-	   `bne.b` back to the rts / `st asked`. Without the first branch it
-	   never does, which is how the cracked copies were made. */
+	   `bne.b` back to the rts / `st asked`. The cracked copies take out
+	   the first branch, but restoring a game comes in after it, at the
+	   `tst.b`, and asks if this game hasn't yet. So the `bne.b` becomes a
+	   `bra.b`: neither way asks. */
 	for (i = NATIVE_BASE; i + 20 <= mem_size - NATIVE_SPARE; i += 2)
 	{
 		if (read_l(code + i) == 0x0c6c0064 && read_l(code + i + 6) == 0x62024e75 &&
 			read_w(code + i + 10) == 0x4a2c && read_w(code + i + 14) == 0x66f8 &&
 			read_w(code + i + 16) == 0x50ec)
 		{
-			write_w(code + i + 6, 0x4E71);
+			write_w(code + i + 14, 0x60f8);
 			return;
 		}
 	}
