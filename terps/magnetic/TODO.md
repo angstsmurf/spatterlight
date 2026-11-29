@@ -350,6 +350,13 @@ marked *(unverified)* are guesses to be checked first.
         - Fish is on Two, Guild on Three, Corruption on Four. Corruption's
           `ccode` and `cindex` are not in `corr.2` but in `ALL.RSC` on
           disk One; the loader looks in both.
+        - Disk One (the program, shared by the three games) opens the first
+          game whose disk is in its folder, in the order of the program's
+          menu: Guild, Corruption, Fish! (`collection_game_disk()`, both
+          machines, since 2026-11-29). The library gets that game with its
+          own disk as its file, so it is one entry however it was opened.
+          A menu of the three was considered and left out: a library entry
+          is one game, with one IFID, cover and autosave.
         - `.msa` unpacking is tested only with images packed here from the
           `.st` files, not with one found in the wild.
         - The app's importer passes `.st` and `.msa` to the loader.

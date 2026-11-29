@@ -938,7 +938,9 @@ const struct ms_loader ms_loader_mw = { mw_name_matches, mw_load, mw_identify };
  * of its own: guild.2 on Two, corr.2 on Three and fish.2 on Four (on the
  * ST fish.2 on Two, guild.2 on Three and corr.2 on Four). So the
  * disk with the .2 file stands for the game, and disk One must be in the
- * same folder. The ST's Corruption disk had no room for the game's code
+ * same folder. Disk One opens the first of the games whose disk is in its
+ * folder, in the order of the program's menu: The Guild of Thieves,
+ * Corruption, Fish!. The ST's Corruption disk had no room for the game's code
  * and index: they are in all.rsc on disk One, with the program's own
  * resources.
  *
@@ -1064,7 +1066,7 @@ static int read_disk(const char *path, struct ldr_buf *disk)
 /* Which game the disk at path holds the resources of, or 0. The disk is
    left in *disk if there is one. Each of the four disks of Wonderland
    counts as the game; disk One of the Collection, which is shared by its
-   three games, does not. */
+   three games, does not: see collection_game_disk(). */
 static const struct amiga_game *amiga_game_of(const char *path, struct ldr_buf *disk)
 {
 	char name[16];
@@ -1269,6 +1271,69 @@ static int find_disks(const char *path, const char *const *names, int count,
 	return all;
 }
 
+/* For disk One of the Collection, which has the program and belongs to
+   all three games: the path of the disk of a game in the same folder, to
+   be freed, or 0. It is that of the first game on the program's menu that
+   is there, The Guild of Thieves, then Corruption, then Fish!; of several
+   copies, the one named most like path. 0 as well if path is no such
+   disk. */
+static char *collection_game_disk(const char *path)
+{
+	static const char *const kinds[3] = { "adf", "st", "msa" };
+	static const char *const wanted[3] = { "guild.2", "corr.2", "fish.2" };
+	struct ldr_buf disk;
+	char *found[3] = {0, 0, 0}, *dir, **list = 0, *result = 0;
+	size_t best[3] = {0, 0, 0}, files, i;
+	const char *base = ldr_base_name(path);
+	int is_dir, kind, n;
+
+	if (!read_disk(path, &disk))
+		return 0;
+	n = disk_has_file(&disk, "fish.3") && !disk_has_file(&disk, "fish.2") &&
+		!disk_has_file(&disk, "guild.2") && !disk_has_file(&disk, "corr.2");
+	ldr_buf_free(&disk);
+	if (!n)
+		return 0;
+
+	dir = ldr_folder_of(path, &is_dir);
+	for (kind = 0; dir && kind < 3; kind++)
+	{
+		files = ldr_list_files(dir, kinds[kind], &list);
+		for (i = 0; i < files; i++)
+		{
+			size_t likeness = name_likeness(base, ldr_base_name(list[i])) + 1;
+
+			if ((likeness <= best[0] && likeness <= best[1] && likeness <= best[2]) ||
+				!read_disk(list[i], &disk))
+				continue;
+			for (n = 0; n < 3; n++)
+			{
+				char *copy;
+
+				if (likeness <= best[n] || !disk_has_file(&disk, wanted[n]) ||
+					!(copy = malloc(strlen(list[i]) + 1)))
+					continue;
+				strcpy(copy, list[i]);
+				free(found[n]);
+				found[n] = copy;
+				best[n] = likeness;
+			}
+			ldr_buf_free(&disk);
+		}
+		ldr_free_list(list, files);
+		list = 0;
+	}
+	free(dir);
+	for (n = 0; n < 3; n++)
+	{
+		if (!result)
+			result = found[n];
+		else
+			free(found[n]);
+	}
+	return result;
+}
+
 static int amiga_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
@@ -1292,9 +1357,19 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 			ldr_buf_free(&disk);
 			if (collection)
 			{
+				/* It opens the first of the games in its folder. */
+				char *other = collection_game_disk(path);
+
+				if (other)
+				{
+					int result = amiga_load(other, game, err, err_size);
+
+					free(other);
+					return result;
+				}
 				ldr_set_error(err, err_size, "This is the program disk of the "
-					"Magnetic Scrolls Collection. Open the disk of a game: "
-					"Two, Three or Four");
+					"Magnetic Scrolls Collection. The image of the disk of a "
+					"game, Two, Three or Four, must be in the same folder");
 				return 0;
 			}
 		}
@@ -1402,7 +1477,20 @@ static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
 	const struct amiga_game *ag = amiga_game_of(path, &disk);
 
 	if (!ag)
-		return -1;
+	{
+		/* Disk One of the Collection stands for the first of its games:
+		   the library gets that game, with its own disk as its file. */
+		char *other = collection_game_disk(path);
+		int result = -1;
+
+		if (other)
+		{
+			result = amiga_identify(other, ifid, ifid_size, game_path,
+				game_path_size, title);
+			free(other);
+		}
+		return result;
+	}
 	ldr_buf_free(&disk);
 	snprintf(ifid, ifid_size, "%s", ag->game->ifid);
 	snprintf(game_path, game_path_size, "%s", path);
