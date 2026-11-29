@@ -1,0 +1,42 @@
+! A test of Bocfel's support for the @arc_image opcode of the Arcturus
+! graphics extension (EXT:128 in version 5, enabled by an ARCI chunk in
+! the Blorb).  Each step draws a picture, or none, and waits for a key.
+! mkblorb.py puts it in arctest.zblorb with three pictures, 320 pixels
+! wide as Arcturus pictures are: 1 is 96 pixels high, 2 is 72, 3 is 56.
+!
+!   inform6 -v5 arctest.inf arctest.z5
+!   python3 mkblorb.py arctest.z5 arctest.zblorb
+
+Release 1; Serial "261129";
+
+[ Wait k;
+  print "Press a key.^";
+  @read_char 1 -> k;
+];
+
+[ Main r;
+  print "Flags1 pictures bit: ", (0->1 & 2) ~= 0, "^";
+  @"EXT:128" 1 12;
+  print "Step 1: picture 1, mode 12. "; Wait();
+  @"EXT:128" 2 9;
+  print "Step 2: picture 2, mode 9. "; Wait();
+  @"EXT:128" 3 7;
+  print "Step 3: picture 3, mode 7, which is unsupported: no picture. ";
+  Wait();
+  @"EXT:128" 99 12;
+  print "Step 4: picture 99, which doesn't exist: no picture. "; Wait();
+  @"EXT:128" 1 12;
+  @save_undo -> r;
+  if (r == 2) {
+    print "Step 6: after the undo: no picture until the game draws one. ";
+    Wait();
+  } else {
+    print "Step 5: picture 1 again, undo saved. "; Wait();
+    @restore_undo -> r;
+    print "The undo failed.^";
+  }
+  @"EXT:128" 3 9;
+  print "Step 7: picture 3, mode 9. "; Wait();
+  @"EXT:128" 0 0;
+  print "Step 8: picture 0: no picture. "; Wait();
+];

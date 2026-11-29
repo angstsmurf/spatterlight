@@ -25,7 +25,8 @@ repository; the paths below are where they live on the machine this was
 written on, and so are the saved games the minigame cases start from
 (SAVES).  A case whose files are missing is skipped.  The only cases that
 need nothing from outside the repository are the "tracked" ones, which run
-the .zblorb files of SpatterlightTests.
+the .zblorb files of SpatterlightTests, and the "arcturus" ones, which run
+the test story of arcturus/ (check_arcturus.py checks what they draw).
 
     --build DIR     where bocfel, libglkimp.dylib and libreadwoz.dylib are
                     (default build/Debug)
@@ -54,6 +55,7 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 sys.path.insert(0, HERE)
 import v6screens  # noqa: E402
 import v6trace  # noqa: E402
+import check_arcturus as arcturus  # noqa: E402
 
 HOME = os.path.expanduser("~")
 SUPPORT = os.path.join(REPO, "SpatterlightTests", "Supporting Files")
@@ -261,9 +263,8 @@ def minigames(width):
             "fanucci": ("fanucci sit at table.qzl", fanucci)}
 
 
-def stage(work, build):
-    """The interpreter where it expects to find its libraries, and each game
-    in a directory of its own with every graphics format beside it."""
+def stage_app(work, build):
+    """The interpreter where it expects to find its libraries."""
     app = os.path.join(work, "app")
     os.makedirs(os.path.join(app, "MacOS"))
     os.makedirs(os.path.join(app, "Frameworks"))
@@ -272,6 +273,13 @@ def stage(work, build):
     for lib in ("libglkimp.dylib", "libreadwoz.dylib"):
         shutil.copy2(os.path.join(build, lib),
                      os.path.join(app, "Frameworks", lib))
+    return terp
+
+
+def stage(work, build):
+    """The interpreter where it expects to find its libraries, and each game
+    in a directory of its own with every graphics format beside it."""
+    terp = stage_app(work, build)
     for name, game in GAMES.items():
         dest = os.path.join(work, "games", name)
         os.makedirs(dest)
@@ -454,6 +462,9 @@ def cases():
             out.append((name + "-small", None, story,
                         [(script, dict(graphics=BLORB, width=480,
                                        height=320))]))
+    # The picture band of the Arcturus extension (V5, see arcturus/), which
+    # is in the repository and always runs.
+    out += arcturus.cases()
     # The Zork Zero minigames by mouse, from saved games.
     game = GAMES["zork0"]
     if game["main"] in game["revisions"]:

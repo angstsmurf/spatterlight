@@ -8,7 +8,7 @@ goldens: take a baseline before a change, compare after. Each script's
 docstring has the options.
 
 - `run_v6_traces.py --out DIR [--compare DIR] [PATTERN...]` drives the
-  Spatterlight build of bocfel (`build/Debug`) through 540 scripted
+  Spatterlight build of bocfel (`build/Debug`) through 559 scripted
   sessions: the four walkthroughs in `SpatterlightTests/Supporting Files/`,
   hint / define / resize / graphics-switch / mouse scripts, every graphics
   type and interpreter number, and every release in
@@ -17,8 +17,8 @@ docstring has the options.
   file) goes to `DIR/<case>.trace`, the interpreter's stderr to
   `DIR/<case>.err`, the pictures to `DIR/pictures`. A case whose story,
   graphics files or saved games are missing is skipped; only the "tracked"
-  cases, which run the `.zblorb` files of SpatterlightTests, need nothing
-  from outside the repository.
+  cases, which run the `.zblorb` files of SpatterlightTests, and the
+  "arcturus" ones need nothing from outside the repository.
 - The twelve `zork0-mouse-*` cases restore a saved game inside each Zork
   Zero minigame at three window sizes and click the first pixel, the last
   pixel and the pixel just outside every hit box. They need the saved games
@@ -29,6 +29,15 @@ docstring has the options.
   nobody could see, `SHIFTED PIXELS` a picture scaled a fraction of a pixel
   differently, `SCREENS DIFFER` a change to look at, with old | new |
   difference montages in `DIR/montages`.
+- `check_arcturus.py [--build DIR]` is the one check here with expected
+  results: it runs the test story of `arcturus/` (`arctest.inf`, built into
+  `arctest.zblorb` by `mkblorb.py`; both built files are checked in) through
+  six sessions of the `@arc_image` picture band of Bocfel 2.7, one picture
+  to a key press, with resizes, a window too short for the band, a scale
+  capped at `graphics_max_scale`, an undo, two autorestores and the story
+  without its Blorb, and checks the band's height and the pictures drawn
+  at every event. `run_v6_traces.py` runs the same six cases as traces to
+  compare.
 - `v6_epdump.py --out DIR [--compare DIR]` runs the headless build
   (`make -f Makefile.headless` in `terps/bocfel`, with `BOCFEL_EP_DUMP`
   set) on 64 story files and dumps every entrypoint it hooks, the per-game
@@ -146,7 +155,7 @@ thing the traces show is on record:
   A `false` return falls through to the upstream code in `zdraw_picture`.
 - The upstream `hack == Hack::*` paths in `screen.cpp` (`draw_arthur`,
   `draw_journey`, `GraphicsWindow`, ...) look dead but are not:
-  `create_graphicswin()` sets `hack` for the Infocom games and `zdraw_picture`
+  `create_v6_graphicswin()` sets `hack` for the Infocom games and `zdraw_picture`
   falls through to them. `journey_window` is live too; `init_screen` and
   autorestore assign it. Only regions the preprocessor proves absent from
   both the app and the headless build were deleted.
