@@ -707,9 +707,12 @@ static const int GMS_GRAPHICS_UNUSED_PIXEL = 0xff;
 
 /*
  * The current picture bitmap being displayed, its width, height, palette,
- * animation flag, and picture id.
+ * animation flag, and picture id.  A picture has 16 colours, but one with a
+ * palette for each line (see ms_line_palettes()) is given a palette of all
+ * the colours of its lines, so there is room for 256; not all of them can
+ * be used, since GMS_GRAPHICS_UNUSED_PIXEL must stay unused.
  */
-enum { GMS_PALETTE_SIZE = 16 };
+enum { GMS_PALETTE_SIZE = 256, GMS_PICTURE_PALETTE_SIZE = 16 };
 static type8 *gms_graphics_bitmap = NULL;
 static type16 gms_graphics_width = 0,
               gms_graphics_height = 0,
@@ -717,6 +720,14 @@ static type16 gms_graphics_width = 0,
 static type8 gms_graphics_animated = FALSE;
 static type32 gms_graphics_picture = 0;
 static char gms_graphics_picture_name[16] = "";
+
+/*
+ * A title shown before the game that is no picture of the graphics file,
+ * as the Amiga's, in 0x00RRGGBB pixels each as wide as two rows are high
+ * (ms_loaded_game's title_rgb), while it is shown; px is NULL otherwise.
+ */
+static rgbsurf_t gms_title_surface = { 0, 0, NULL };
+static void gms_title_paint (void);
 
 /*
  * Flags set on new picture, and on resize or arrange events, and a flag
@@ -893,6 +904,11 @@ gms_graphics_are_displayed (void)
 static void
 gms_graphics_paint (void)
 {
+  if (gms_title_surface.px)
+    {
+      gms_title_paint ();
+      return;
+    }
   if (gms_graphics_enabled && gms_graphics_are_displayed ())
     {
       /* Set the repaint flag, and start graphics. */
@@ -1429,6 +1445,66 @@ gms_graphics_convert_palette (type16 ms_palette[], gms_gammaref_t gamma,
 
 
 /*
+ * gms_graphics_merge_line_palettes()
+ *
+ * Turn a picture with a palette for each line into one with a single
+ * palette: every colour of the lines gets an entry, and the pixels are
+ * changed to index it.  The title of Jinxter for the Atari ST, the one such
+ * picture, has 189 colours.  Should a picture have more than there is room
+ * for, the rest are drawn in the nearest that has an entry.
+ */
+static void
+gms_graphics_merge_line_palettes (type8 bitmap[], type16 width,
+                                  type16 height, const type16 lines[],
+                                  type16 palette[])
+{
+  static const int limit = GMS_GRAPHICS_UNUSED_PIXEL;
+  short entry[0x800];  /* Entry for each colour 0x0RGB, or -1 */
+  int count = 0, x, y;
+  assert (bitmap && lines && palette);
+
+  memset (entry, 0xff, sizeof (entry));
+  memset (palette, 0, GMS_PALETTE_SIZE * sizeof (*palette));
+  for (y = 0; y < height; y++)
+    {
+      for (x = 0; x < width; x++)
+        {
+          type8 *pixel = bitmap + (long) y * width + x;
+          int color = lines[y * GMS_PICTURE_PALETTE_SIZE
+                            + (*pixel & 0x0f)] & 0x777;
+
+          if (entry[color] < 0 && count < limit)
+            {
+              palette[count] = (type16) color;
+              entry[color] = (short) count++;
+            }
+          else if (entry[color] < 0)
+            {
+              /* No room: the nearest colour with an entry. */
+              int best = 0, best_distance = INT_MAX, index;
+
+              for (index = 0; index < count; index++)
+                {
+                  int red = ((palette[index] >> 8) & 7) - ((color >> 8) & 7),
+                      green = ((palette[index] >> 4) & 7) - ((color >> 4) & 7),
+                      blue = (palette[index] & 7) - (color & 7);
+                  int distance = red * red + green * green + blue * blue;
+
+                  if (distance < best_distance)
+                    {
+                      best = index;
+                      best_distance = distance;
+                    }
+                }
+              entry[color] = (short) best;
+            }
+          *pixel = (type8) entry[color];
+        }
+    }
+}
+
+
+/*
  * gms_graphics_position_picture()
  *
  * Given a picture width and height, return the x and y offsets to center
@@ -1507,6 +1583,29 @@ gms_graphics_position_picture (winid_t glk_window,
               target_height = (target_height > shrink) ? target_height - shrink : 0;
             }
           glk_window_get_size (gms_graphics_window, &window_width, &window_height);
+
+          /* A picture too tall for the room left, as the title of Jinxter
+           * for the Atari ST in a short window, gets smaller pixels rather
+           * than lose its top and bottom. */
+          if (!gms_graphics_pixel_user_set && height > 0)
+            {
+              int extra = GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING
+                          + GMS_VERTICAL_PADDING;
+              int fit = ((int) window_height - extra) / height;
+
+              if (fit < 1)
+                fit = 1;
+              if (fit < pixel_size)
+                {
+                  gms_graphics_pixel = pixel_size = fit;
+                  glk_window_set_arrangement (glk_window_get_parent (gms_graphics_window),
+                                              winmethod_Above | winmethod_Fixed,
+                                              height * pixel_size + extra,
+                                              gms_graphics_window);
+                  glk_window_get_size (gms_graphics_window,
+                                       &window_width, &window_height);
+                }
+            }
         }
     }
 #endif
@@ -2495,7 +2594,13 @@ ms_showpic (type32 picture, type8 mode)
   memcpy (gms_graphics_bitmap, bitmap, picture_bytes);
   gms_graphics_width = width;
   gms_graphics_height = height;
-  memcpy (gms_graphics_palette, palette, sizeof (palette));
+  memset (gms_graphics_palette, 0, sizeof (gms_graphics_palette));
+  memcpy (gms_graphics_palette, palette,
+          GMS_PICTURE_PALETTE_SIZE * sizeof (*palette));
+  if (ms_line_palettes ())
+    gms_graphics_merge_line_palettes (gms_graphics_bitmap, width, height,
+                                      ms_line_palettes (),
+                                      gms_graphics_palette);
   gms_graphics_animated = animated;
 
   /* Retain the new picture CRC. */
@@ -9245,6 +9350,139 @@ gms_startup_code (int argc, char *argv[])
   return TRUE;
 }
 
+/*
+ * gms_show_title_picture()
+ *
+ * Show the title picture of a game that has one it doesn't show itself, as
+ * Jinxter for the Atari ST, and wait for a key before the game starts.  The
+ * game's own first picture replaces it.
+ */
+static void
+gms_show_title_picture (type32 picture)
+{
+  event_t event;
+
+  ms_showpic (picture, 2);
+  if (!gms_graphics_are_displayed ())
+    return;
+  gms_normal_string ("[Press any key to begin.]\n");
+  gms_output_flush ();
+  glk_request_char_event (gms_main_window);
+  gms_event_wait (evtype_CharInput, &event);
+  glk_window_clear (gms_main_window);
+}
+
+/*
+ * gms_title_rect()
+ * gms_title_paint()
+ *
+ * Paint the title in gms_title_surface into the graphics window, sized as
+ * a picture half as many rows high would be, its pairs of rows averaged
+ * when the pixels are too small to show each.
+ */
+static void
+gms_title_rect (void *context, unsigned int color, int x, int y,
+                int width, int height)
+{
+  const int *offset = context;
+
+  glk_window_fill_rect (gms_graphics_window, color, offset[0] + x,
+                        offset[1] + y, width, height);
+}
+
+static void
+gms_title_paint (void)
+{
+  const rgbsurf_t *title = &gms_title_surface;
+  type16 height = (type16) ((title->h + 1) / 2);
+  int offset[2], pixel, x, y;
+  rgbsurf_t scaled;
+
+  if (!gms_graphics_window || !title->px)
+    return;
+  gms_graphics_position_picture (gms_graphics_window, gms_graphics_pixel,
+                                 (type16) title->w, height,
+                                 &offset[0], &offset[1]);
+  pixel = gms_graphics_pixel;
+  gms_graphics_clear_and_border (gms_graphics_window, offset[0], offset[1],
+                                 pixel, (type16) title->w, height);
+
+  scaled.w = title->w * pixel;
+  scaled.h = height * pixel;
+  scaled.px = malloc ((size_t) scaled.w * scaled.h * sizeof (*scaled.px));
+  if (!scaled.px)
+    return;
+  for (y = 0; y < scaled.h; y++)
+    {
+      /* The rows of the title that this row of the window covers. */
+      int first = 2 * y / pixel, last = (2 * y + 2) / pixel;
+      unsigned int *out = scaled.px + (size_t) y * scaled.w;
+
+      if (last <= first)
+        last = first + 1;
+      if (last > title->h)
+        last = title->h;
+      if (first >= last)
+        first = last - 1;
+      for (x = 0; x < title->w; x++)
+        {
+          unsigned int red = 0, green = 0, blue = 0, color;
+          int row, count = last - first, repeat;
+
+          for (row = first; row < last; row++)
+            {
+              unsigned int c = title->px[(size_t) row * title->w + x];
+
+              red += c >> 16 & 0xff;
+              green += c >> 8 & 0xff;
+              blue += c & 0xff;
+            }
+          color = (red / count) << 16 | (green / count) << 8 | blue / count;
+          for (repeat = 0; repeat < pixel; repeat++)
+            out[x * pixel + repeat] = color;
+        }
+    }
+  rgbsurf_send_rects (&scaled, NULL, gms_title_rect, offset);
+  free (scaled.px);
+}
+
+
+/*
+ * gms_show_title_image()
+ *
+ * Show a title that is no picture of the graphics file, as the Amiga's,
+ * and wait for a key before the game starts.  Takes the pixels, and frees
+ * them.
+ */
+static void
+gms_show_title_image (unsigned int *rgb, type16 width, type16 height)
+{
+  event_t event;
+
+  if (!gms_graphics_open ())
+    {
+      free (rgb);
+      return;
+    }
+  gms_title_surface.w = width;
+  gms_title_surface.h = height;
+  gms_title_surface.px = rgb;
+  gms_title_paint ();
+  gms_normal_string ("[Press any key to begin.]\n");
+  gms_output_flush ();
+  glk_request_char_event (gms_main_window);
+  gms_event_wait (evtype_CharInput, &event);
+  gms_title_surface.px = NULL;
+  free (rgb);
+  glk_window_clear (gms_main_window);
+
+  /* The game opens the window again for its first picture. */
+  if (!gms_graphics_picture_is_available ())
+    gms_graphics_close ();
+  else
+    gms_graphics_restart ();
+}
+
 static void
 gms_main (void)
 {
@@ -9252,6 +9490,10 @@ gms_main (void)
   int ms_init_status, is_running;
   struct ms_loaded_game original;
   int is_original = FALSE;
+  int has_title_picture = FALSE;
+  type32 title_picture = 0;
+  unsigned int *title_rgb = NULL;
+  type16 title_width = 0, title_height = 0;
 
   memset (&original, 0, sizeof (original));
 
@@ -9386,6 +9628,12 @@ gms_main (void)
       gms_hotspots_size = original.hot_size;
       original.hot = NULL;
       original.map = NULL;
+      has_title_picture = original.has_title_picture;
+      title_picture = original.title_picture;
+      title_rgb = original.title_rgb;
+      title_width = original.title_width;
+      title_height = original.title_height;
+      original.title_rgb = NULL;
       ms_free_loaded_game (&original);
     }
   else if (gms_graphics_possible)
@@ -9444,6 +9692,14 @@ gms_main (void)
 
       gms_graphics_possible = FALSE;
     }
+
+  /* Show a title picture that the game doesn't show itself. */
+  if (has_title_picture && gms_graphics_possible && gms_graphics_enabled)
+    gms_show_title_picture (title_picture);
+  if (title_rgb && gms_graphics_possible && gms_graphics_enabled)
+    gms_show_title_image (title_rgb, title_width, title_height);
+  else
+    free (title_rgb);
 
   /* Run the game opcodes -- ms_rungame() returns FALSE on game end. */
   do

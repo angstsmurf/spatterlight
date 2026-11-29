@@ -45,6 +45,20 @@
  * picture file is built in that order. On the ST the file's name is the
  * number, two hexadecimal digits.
  *
+ * The ST disk has one picture more, the last (1D), the title the ST
+ * shows before the game; the game itself never asks for it. Its palette
+ * is a dummy: the ST shows it with a palette of its own on each of its
+ * 200 lines, which are in JINXTER.REL at 0x2CB18. Every ST game has such
+ * a title, shown by the same code (Timer B, a movem.l to 0xFF8240 on each
+ * line), with the table at the end of its program as it is in memory:
+ * The Pawn's EQ.DAT (32 on the later disk), the Guild's 31, Corruption's
+ * 28 and Fish!'s 29. The loader puts the palettes behind the picture
+ * (ldr_add_mapi_line_palettes()), in the slot after the game's pictures,
+ * and the interface shows it before the game starts.
+ *
+ * The Amiga's titles are HAM pictures, with more colours than the picture
+ * file can hold; the loader gives them as RGB (amiga_ham_title()).
+ *
  * Corruption 1.11 for the Amiga comes in three parts. The program that is
  * started (c1) shows the title and plays the music, then reads the game
  * (c2), unscrambles it and copies it over itself from offset 0x60C on,
@@ -129,6 +143,12 @@ struct patch
 	type8 old[4], new[4];
 };
 
+struct amiga_title
+{
+	const char *front, *picture;
+	type16 skip;
+};
+
 struct amiga_game
 {
 	const char *title, *ifid;
@@ -155,6 +175,12 @@ struct amiga_game
 	                            file is put over */
 	int own_header;          /* the game's file has a header of its own
 	                            once unscrambled, though it has a front */
+	/* The ST's title picture, which the game shows before it starts,
+	   never with the others, and where in the program the palettes of
+	   its lines are; or 0. It comes after the game's pictures. */
+	const char *title_picture;
+	type32 title_palettes;
+	const struct amiga_title *amiga_title;
 };
 
 /* Jinxter 1.0. The calls are A100 and up; A0FE and A0FF are emu.c's random
@@ -238,7 +264,7 @@ static const struct patch jinxter_st_patches[] = {
 static const char *const jinxter_st_pictures[] = {
 	"00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "0A", "0B",
 	"0C", "0D", "0E", "0F", "10", "11", "12", "13", "14", "15", "16", "17",
-	"18", "19", "1A", "1B", "1C", "1D",
+	"18", "19", "1A", "1B", "1C",
 };
 
 /* Jinxter 1.2 for the Macintosh. Here the machine's side is not all in
@@ -785,17 +811,28 @@ static const char *const pawn_st_disk_pictures[] = {
 	"27", "28", "29", "30", "31",
 };
 
+/* The Amiga's titles: the program that shows one, the picture and how
+   many bytes of each of its rows of a plane go unshown. See
+   amiga_ham_title(). */
+static const struct amiga_title jinxter_title = { "j1", "j2", 0 };
+static const struct amiga_title corruption_title = { "c1", "c14", 0 };
+static const struct amiga_title fish_title = { "f1", "f2", 0 };
+static const struct amiga_title guild_title =
+	{ GUILD_DIR "guild1", GUILD_DIR "guild2", 10 };
+static const struct amiga_title pawn_title =
+	{ PAWN_DIR "Pawn16", PAWN_DIR "Pawn26", 10 };
+
 static const struct amiga_game amiga_games[] = {
 	{ "Jinxter", "MAGNETIC-3", AMIGA, "j31", 197800,
 	  0xE822, 0x701C, 0x701C + 0x32AA, 0x701C - 0x66D6, 0x701C + 0x638E, 2, 0,
 	  jinxter_patches, sizeof(jinxter_patches) / sizeof(jinxter_patches[0]),
 	  jinxter_pictures, sizeof(jinxter_pictures) / sizeof(jinxter_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &jinxter_title },
 	{ "Jinxter", "MAGNETIC-3", ATARI_ST, "JINXTER.REL", 209234,
 	  0xB074, 0x701C, 0x701C - 0x53E, 0x701C - 0x6484, 0x701C + 0x2C8E, 1, 0,
 	  jinxter_st_patches, sizeof(jinxter_st_patches) / sizeof(jinxter_st_patches[0]),
 	  jinxter_st_pictures, sizeof(jinxter_st_pictures) / sizeof(jinxter_st_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  0, 0, 0, 0, 0, 0, 0, 0, "1D", 0x2CB18 },
 	{ "Jinxter", "MAGNETIC-3", MAC, "jinxter.ovr", 182140,
 	  0xA9CA, 0x701C, 0x701C - 0x86C, 0x701C - 0x672C, 0x701C + 0x2882, 2, 0x701C - 0x6706,
 	  jinxter_mac_patches, sizeof(jinxter_mac_patches) / sizeof(jinxter_mac_patches[0]),
@@ -805,7 +842,7 @@ static const struct amiga_game amiga_games[] = {
 	  0xA26A, 0x7628, 0x7628 - 0x112C, 0x7628 - 0x5BE8, 0x7628 + 0x17F6, 2, 0,
 	  corruption_patches, sizeof(corruption_patches) / sizeof(corruption_patches[0]),
 	  corruption_pictures, sizeof(corruption_pictures) / sizeof(corruption_pictures[0]),
-	  "c1", 41608, 0x60C, "c15", 34220, 0, 0, 0 },
+	  "c1", 41608, 0x60C, "c15", 34220, 0, 0, 0, 0, 0, &corruption_title },
 	{ "Corruption", "MAGNETIC-4", MAC, "Corruption.ovr", 200140,
 	  0x813C, 0x701C, 0x701C - 0x28DC, 0x701C - 0x6708, 0x701C + 0x76, 2, 0x701C - 0x66E2,
 	  corruption_mac_patches, sizeof(corruption_mac_patches) / sizeof(corruption_mac_patches[0]),
@@ -815,18 +852,18 @@ static const struct amiga_game amiga_games[] = {
 	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
 	  corruption_st_patches, sizeof(corruption_st_patches) / sizeof(corruption_st_patches[0]),
 	  corruption_st_pictures, sizeof(corruption_st_pictures) / sizeof(corruption_st_pictures[0]),
-	  0, 0, 0, "29", 81536, 1, 0, 0 },
+	  0, 0, 0, "29", 81536, 1, 0, 0, "28", 0x1AC2C },
 	/* The release that calls itself 1.11: the same interpreter. */
 	{ "Corruption", "MAGNETIC-4", ATARI_ST, "1", 96634,
 	  0x9274, 0x701C, 0x701C - 0x1AF8, 0x701C - 0x6424, 0x701C + 0xEAC, 1, 0,
 	  corruption_st_patches, sizeof(corruption_st_patches) / sizeof(corruption_st_patches[0]),
 	  corruption_st_pictures, sizeof(corruption_st_pictures) / sizeof(corruption_st_pictures[0]),
-	  0, 0, 0, "29", 81536, 1, 0, 0 },
+	  0, 0, 0, "29", 81536, 1, 0, 0, "28", 0x1AC3E },
 	{ "Fish!", "MAGNETIC-5", AMIGA, "f3", 160000,
 	  0xCD42, 0x75D8, 0x75D8 + 0x2144, 0x75D8 - 0x4150, 0x75D8 + 0x4B90, 2, 0,
 	  fish_patches, sizeof(fish_patches) / sizeof(fish_patches[0]),
 	  fish_pictures, sizeof(fish_pictures) / sizeof(fish_pictures[0]),
-	  "f1", 37120, 0x5BC, "f4", 41600, 0, 10, 1 },
+	  "f1", 37120, 0x5BC, "f4", 41600, 0, 10, 1, 0, 0, &fish_title },
 	{ "Myth", "MAGNETIC-6", AMIGA, "m1", 140288,
 	  0xAE08, 0x701C, 0x701C + 0x138E, 0x701C - 0x41D6, 0x701C + 0x32AE, 2, 0,
 	  myth_patches, sizeof(myth_patches) / sizeof(myth_patches[0]),
@@ -836,32 +873,32 @@ static const struct amiga_game amiga_games[] = {
 	  0xA1A8, 0x701C, 0x701C - 0xDEC, 0x701C - 0x6484, 0x701C + 0x1EC2, 1, 0,
 	  fish_st_patches, sizeof(fish_st_patches) / sizeof(fish_st_patches[0]),
 	  fish_st_pictures, sizeof(fish_st_pictures) / sizeof(fish_st_pictures[0]),
-	  0, 0, 0, "30", 75392, 1, 0, 0 },
+	  0, 0, 0, "30", 75392, 1, 0, 0, "29", 0x2DD68 },
 	{ "The Guild of Thieves", "MAGNETIC-2", ATARI_ST, "1", 143914,
 	  0x7F44, 0x1C, 0x1C + 0x2A3A, 0x1C + 0x32E, 0x1C + 0x5F7E, 1, 0,
 	  guild_st_patches, sizeof(guild_st_patches) / sizeof(guild_st_patches[0]),
 	  guild_st_pictures, sizeof(guild_st_pictures) / sizeof(guild_st_pictures[0]),
-	  0, 0, 0, 0, 0, 1, 0, 0 },
+	  0, 0, 0, 0, 0, 1, 0, 0, "31", 0x23F00 },
 	{ "The Pawn", "MAGNETIC-1", AMIGA, PAWN_DIR "Pawn22", 142080,
 	  0x7350, 0x1C, 0x1C + 0x42CC, 0x1C + 0x1EB4, 0x1C + 0x6BB0, 2, 0,
 	  pawn_patches, sizeof(pawn_patches) / sizeof(pawn_patches[0]),
 	  pawn_pictures, sizeof(pawn_pictures) / sizeof(pawn_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &pawn_title },
 	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "THE_PAWN.TOS", 124256,
 	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
 	  pawn_st_patches, sizeof(pawn_st_patches) / sizeof(pawn_st_patches[0]),
 	  pawn_st_pictures, sizeof(pawn_st_pictures) / sizeof(pawn_st_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  0, 0, 0, 0, 0, 0, 0, 0, PAWN_ST_DIR "EQ.DAT", 0x1CC5C },
 	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "AUTO/PAWN.PRG", 92468,
 	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
 	  pawn_st_patches, sizeof(pawn_st_patches) / sizeof(pawn_st_patches[0]),
 	  pawn_st_pictures, sizeof(pawn_st_pictures) / sizeof(pawn_st_pictures[0]),
-	  0, 0, 0, 0, 0, PACK_ICE, 0, 0 },
+	  0, 0, 0, 0, 0, PACK_ICE, 0, 0, PAWN_ST_DIR "EQ.DAT", 0x1CC5C },
 	{ "The Pawn", "MAGNETIC-1", ATARI_ST, "1", 109738,
 	  0x7424, 0x1C, 0x1C + 0x42C4, 0x1C + 0x1B70, 0x1C + 0x6B9C, 1, 0,
 	  pawn_st_disk_patches, sizeof(pawn_st_disk_patches) / sizeof(pawn_st_disk_patches[0]),
 	  pawn_st_disk_pictures, sizeof(pawn_st_disk_pictures) / sizeof(pawn_st_disk_pictures[0]),
-	  0, 0, 0, 0, 0, 1, 0, 0 },
+	  0, 0, 0, 0, 0, 1, 0, 0, "32", 0x1CC60 },
 	{ "The Pawn", "MAGNETIC-1", MAC, "Pawn.ovr", 107392,
 	  0x681C, 0x1C, 0x1C + 0x364E, 0x1C + 0x1806, 0x1C + 0x5F5C, 2, 0,
 	  pawn_mac_patches, sizeof(pawn_mac_patches) / sizeof(pawn_mac_patches[0]),
@@ -871,12 +908,12 @@ static const struct amiga_game amiga_games[] = {
 	  0x8228, 0x1C, 0x1C + 0x2F00, 0x1C + 0x38E, 0x1C + 0x6446, 2, 0,
 	  guild_patches, sizeof(guild_patches) / sizeof(guild_patches[0]),
 	  guild_pictures, sizeof(guild_pictures) / sizeof(guild_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &guild_title },
 	{ "The Guild of Thieves", "MAGNETIC-2", AMIGA, GUILD_DIR "guild3", 168064,
 	  0x821C, 0x1C, 0x1C + 0x2EFE, 0x1C + 0x38E, 0x1C + 0x6442, 2, 0,
 	  guild_old_patches, sizeof(guild_old_patches) / sizeof(guild_old_patches[0]),
 	  guild_pictures, sizeof(guild_pictures) / sizeof(guild_pictures[0]),
-	  0, 0, 0, 0, 0, 0, 0, 0 },
+	  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, &guild_title },
 };
 #define GAME_COUNT (sizeof(amiga_games) / sizeof(amiga_games[0]))
 
@@ -891,6 +928,17 @@ static int same_name(const char *a, const char *b)
 	while (*a && tolower((unsigned char)*a) == tolower((unsigned char)*b))
 		a++, b++;
 	return !*a && !*b;
+}
+
+/* Whether the n bytes at p are name, but for case. */
+static int same_name_n(const type8 *p, const char *name, size_t n)
+{
+	size_t i;
+
+	for (i = 0; i < n; i++)
+		if (tolower(p[i]) != tolower((unsigned char)name[i]))
+			return 0;
+	return 1;
 }
 
 /* Adds the file of that name in the folder, whatever its case. */
@@ -1595,12 +1643,14 @@ static int is_picture(const type8 *p, type32 length)
 /* Builds a MaPi file: "MaPi", the file size, an offset for each of the 32
    picture numbers and a zero, then the pictures. A number without a
    picture gets a single black pixel, since the emulator doesn't check.
-   Returns 0 if there are no pictures. */
+   The title, if there is one, gets the palettes of its lines from the
+   program. Returns 0 if there are no pictures. */
 static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
-	struct ldr_buf *out)
+	const type8 *program, struct ldr_buf *out)
 {
 	type32 slot, length, pictures = 0;
 	type32 all_length = 0, count = 0;
+	type32 image = PROGRAM_HEADER + be32(program + 2) + be32(program + 6);
 	type8 *file, *all = 0;
 
 	if (g->machine == MAC)
@@ -1628,11 +1678,17 @@ static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
 		}
 		else if (slot < g->picture_count)
 			file = disk_read(disk, g, g->pictures[slot], &length);
+		else if (slot == g->picture_count && g->title_picture)
+			file = disk_read(disk, g, g->title_picture, &length);
 		if (file && is_picture(file, length))
 		{
 			ldr_buf_add(out, file, length);
 			/* The emulator looks one byte ahead. */
 			ldr_buf_add_zeros(out, 1);
+			if (g->title_picture && slot == g->picture_count &&
+				g->title_palettes + 32 * be16(file + 6) <= image)
+				ldr_add_mapi_line_palettes(out, program + g->title_palettes,
+					be16(file + 6));
 			pictures++;
 		}
 		else
@@ -1644,6 +1700,189 @@ static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
 		return 0;
 	put_be32(out->p + 4, out->len);
 	return 1;
+}
+
+/* The Amiga's titles
+ *
+ * The program the Amiga starts first (j1, c1, f1, the Guild's guild1, the
+ * Pawn's Pawn16) shows a title while it loads the game: a picture of its
+ * own (j2, c14, f2, guild2, Pawn26), named in the program after "Nu".
+ * It is in hold-and-modify (HAM), six planes, interlaced, of lines 240
+ * pixels wide (Fish!'s 320), each row of the file the six planes of a
+ * line in turn. The Guild and the Pawn read the first 10 bytes of each
+ * plane's row over by the next 30, so their left 80 pixels go unshown.
+ *
+ * Each line has a palette of its own, set by the copper: two lists in the
+ * program, one for the even rows and one for the odd, each a WAIT for a
+ * line of the display and then COLOR00 to COLOR15. A HAM pixel is one of
+ * those colours, or the pixel to its left with its red, green or blue
+ * changed; a line starts from its COLOR00.
+ *
+ * Where the lists and the rest are is read from the code that sets them
+ * up, found by the LEA of the picture's name, since the cracked copies
+ * have it in other places: 24 moves of plane pointers into the lists
+ * (move.w d7,d16(a6)), the last into each list 0x12 bytes past its start
+ * counted from the program's first hunk, at 0x1C in its file; the count
+ * of rows less one (move.w #n,d6); and the bytes of a plane's row
+ * (moveq #n,d1, then moveq #5,d7). The display starts at the line in the
+ * DIWSTRT that the first list sets and ends at line 256, which leaves out
+ * the last rows of some pictures. */
+
+#define TITLE_DISPLAY_LINES 256
+
+/* Finds the code that shows the title named name in the program front.
+   Returns 0 if it isn't there. */
+static int find_title_code(const type8 *front, type32 length,
+	const char *name, type32 list[2], type32 *rows, type32 *row_bytes)
+{
+	size_t name_length = strlen(name);
+	type32 at, name_at = 0, code, end, moves[24];
+	type32 move_count = 0, found_rows = 0, found_bytes = 0;
+
+	if (length < name_length + 3)
+		return 0;
+	for (at = 2; at + name_length < length && !name_at; at++)
+		if (front[at - 2] == 'N' && front[at - 1] == 'u' &&
+			!front[at + name_length] && same_name_n(front + at, name, name_length))
+			name_at = at;
+	if (!name_at)
+		return 0;
+	for (code = 0; code + 4 <= length; code += 2)
+		if (be16(front + code) == 0x41FA &&
+			code + 2 + (type32)(int)(short)be16(front + code + 2) == name_at)
+			break;
+	if (code + 4 > length)
+		return 0;
+	end = code + 0x120 < length ? code + 0x120 : length;
+	for (at = code; at + 4 <= end; at += 2)
+	{
+		type32 op = be16(front + at);
+
+		if (op == 0x3D47 && move_count < 24)
+			moves[move_count++] = be16(front + at + 2);
+		else if (op == 0x3C3C && !found_rows)
+			found_rows = be16(front + at + 2) + 1;
+		else if ((op & 0xFF00) == 0x7200 && be16(front + at + 2) == 0x7E05 &&
+			!found_bytes)
+			found_bytes = op & 0xFF;
+	}
+	if (move_count < 24 || !found_rows || !found_bytes)
+		return 0;
+	list[0] = moves[23] + 0x1C - 0x12;
+	list[1] = moves[11] + 0x1C - 0x12;
+	*rows = found_rows;
+	*row_bytes = found_bytes;
+	return list[0] < length && list[1] < length;
+}
+
+/* Walks a copper list from at, filling in the 16 colours of each line of
+   the display, 0x0RGB, until the list ends or goes back up the display. */
+static void title_copper(const type8 *front, type32 length, type32 at,
+	type16 palettes[TITLE_DISPLAY_LINES][16])
+{
+	type16 colours[16] = {0};
+	char set[TITLE_DISPLAY_LINES] = {0};
+	int line = -1, wait;
+
+	for (; at + 4 <= length; at += 4)
+	{
+		type32 reg = be16(front + at), value = be16(front + at + 2);
+
+		if (reg == 0xFFFF && value == 0xFFFE)
+			break;
+		if (reg & 1)
+		{
+			wait = reg >> 8;
+			if (wait < line)
+				break;
+			if (line >= 0)
+			{
+				memcpy(palettes[line], colours, sizeof(colours));
+				set[line] = 1;
+			}
+			line = wait;
+		}
+		else if (reg >= 0x180 && reg <= 0x19E)
+			colours[(reg - 0x180) / 2] = value & 0xFFF;
+	}
+	if (line >= 0)
+	{
+		memcpy(palettes[line], colours, sizeof(colours));
+		set[line] = 1;
+	}
+	/* A line without a WAIT of its own keeps the colours above it. */
+	for (line = 1; line < TITLE_DISPLAY_LINES; line++)
+		if (!set[line])
+			memcpy(palettes[line], palettes[line - 1], sizeof(colours));
+}
+
+/* Shows the Amiga's title in 0x00RRGGBB pixels, from the program front
+   and the picture. Returns 0 if it can't. */
+static unsigned int *amiga_ham_title(const type8 *front, type32 front_length,
+	const type8 *picture, type32 picture_length, const struct amiga_title *t,
+	type16 *width, type16 *height)
+{
+	const char *name = strrchr(t->picture, '/');
+	type16 (*palettes)[TITLE_DISPLAY_LINES][16];
+	type32 list[2], rows, row_bytes, stride, at, x, y;
+	unsigned int *rgb;
+	int top = -1;
+
+	if (!find_title_code(front, front_length, name ? name + 1 : t->picture,
+		list, &rows, &row_bytes))
+		return 0;
+	for (at = list[1]; at + 4 <= front_length && at < list[1] + 200; at += 4)
+		if (be16(front + at) == 0x8E)
+		{
+			top = be16(front + at + 2) >> 8;
+			break;
+		}
+	if (top < 0 || top >= TITLE_DISPLAY_LINES)
+		return 0;
+	stride = 6 * (row_bytes + t->skip);
+	if (rows > picture_length / stride)
+		rows = picture_length / stride;
+	if (rows > 2 * (type32)(TITLE_DISPLAY_LINES - top))
+		rows = 2 * (TITLE_DISPLAY_LINES - top);
+	if (!rows || !(palettes = calloc(2, sizeof(*palettes))))
+		return 0;
+	if (!(rgb = malloc(row_bytes * 8 * rows * sizeof(*rgb))))
+	{
+		free(palettes);
+		return 0;
+	}
+	title_copper(front, front_length, list[0], palettes[0]);
+	title_copper(front, front_length, list[1], palettes[1]);
+
+	for (y = 0; y < rows; y++)
+	{
+		const type16 *colours = palettes[y & 1][top + y / 2];
+		const type8 *row = picture + y * stride + t->skip;
+		unsigned int *out = rgb + y * row_bytes * 8;
+		type16 colour = colours[0];
+
+		for (x = 0; x < row_bytes * 8; x++)
+		{
+			unsigned int pixel = 0, plane;
+
+			for (plane = 0; plane < 6; plane++)
+				if (row[plane * (row_bytes + t->skip) + x / 8] & (0x80 >> (x % 8)))
+					pixel |= 1 << plane;
+			switch (pixel >> 4)
+			{
+			case 0: colour = colours[pixel & 15]; break;
+			case 1: colour = (colour & 0xFF0) | (pixel & 15); break;
+			case 2: colour = (colour & 0x0FF) | ((pixel & 15) << 8); break;
+			default: colour = (colour & 0xF0F) | ((pixel & 15) << 4); break;
+			}
+			out[x] = ((colour >> 8 & 15) * 0x11) << 16 |
+				((colour >> 4 & 15) * 0x11) << 8 | (colour & 15) * 0x11;
+		}
+	}
+	free(palettes);
+	*width = (type16)(row_bytes * 8);
+	*height = (type16)rows;
+	return rgb;
 }
 
 /* Entry points */
@@ -1664,13 +1903,33 @@ static int amiga_load(const char *path, struct ms_loaded_game *game,
 		game->mag_size = mag.len;
 		game->title = g->title;
 		game->ifid = g->ifid;
-		if (build_gfx(g, &disk, &gfx))
+		if (build_gfx(g, &disk, program, &gfx))
 		{
 			game->gfx = gfx.p;
 			game->gfx_size = gfx.len;
+			if (g->title_picture)
+			{
+				game->has_title_picture = 1;
+				game->title_picture = (type32)g->picture_count;
+			}
 		}
 		else
 			ldr_buf_free(&gfx);
+		if (g->amiga_title)
+		{
+			type32 front_length, picture_length;
+			type8 *front = disk_read(&disk, g, g->amiga_title->front,
+				&front_length);
+			type8 *picture = disk_read(&disk, g, g->amiga_title->picture,
+				&picture_length);
+
+			if (front && picture)
+				game->title_rgb = amiga_ham_title(front, front_length,
+					picture, picture_length, g->amiga_title,
+					&game->title_width, &game->title_height);
+			free(front);
+			free(picture);
+		}
 	}
 	else
 	{

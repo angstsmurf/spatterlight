@@ -306,9 +306,14 @@ static int gfx_check(void)
 			if (!pix)
 				continue;
 			pictures++;
-			printf("%2u %3ux%-3u pic %08x\n", (unsigned)pic, w, h,
+			printf("%2u %3ux%-3u pic %08x", (unsigned)pic, w, h,
 			       (unsigned)fnv((type8 *)pal, sizeof(pal),
 			                     fnv(pix, (type32)w * h, 2166136261u)));
+			if (ms_line_palettes())
+				printf(" lines %08x",
+				       (unsigned)fnv((type8 *)ms_line_palettes(),
+				                     32 * (type32)h, 2166136261u));
+			printf("\n");
 		}
 		printf("%d pictures\n", pictures);
 		return pictures ? 0 : 1;
@@ -453,6 +458,33 @@ static int write_file(const char *dir, const char *name, const type8 *p,
 }
 
 #ifndef MAGTEST_NO_LOADER
+/* Writes the title of a game whose title is RGB to dir/name, a PPM. */
+static int write_ppm(const char *dir, const char *name,
+                     const struct ms_loaded_game *game)
+{
+	char path[1024];
+	FILE *f;
+	type32 k, n = (type32)game->title_width * game->title_height;
+
+	snprintf(path, sizeof(path), "%s/%s", dir, name);
+	if (!(f = fopen(path, "wb")))
+	{
+		perror(path);
+		return 1;
+	}
+	fprintf(f, "P6\n%u %u\n255\n", game->title_width, game->title_height);
+	for (k = 0; k < n; k++)
+	{
+		unsigned int c = game->title_rgb[k];
+
+		putc(c >> 16 & 0xff, f);
+		putc(c >> 8 & 0xff, f);
+		putc(c & 0xff, f);
+	}
+	fclose(f);
+	return 0;
+}
+
 /* Lists the map's tables and tiles with their lengths and a checksum. */
 static void map_check(const struct ms_loaded_game *game)
 {
@@ -596,6 +628,19 @@ int main(int argc, char **argv)
 		             write_file(dump, "game.gfx", game.gfx, game.gfx_size) ||
 		             write_file(dump, "game.hnt", game.hnt, game.hnt_size)))
 			return 1;
+		if (game.title_rgb && (gfxcheck || dump))
+		{
+			type32 n = (type32)game.title_width * game.title_height, k;
+			type32 sum = 0;
+
+			for (k = 0; k < n; k++)
+				sum = sum * 31 + game.title_rgb[k];
+			if (gfxcheck)
+				printf("title %ux%u rgb %08lx\n", game.title_width,
+				       game.title_height, (unsigned long)(sum & 0xffffffff));
+			if (dump && write_ppm(dump, "title.ppm", &game))
+				return 1;
+		}
 		if (hotspots)
 		{
 			hotspot_check(&game);

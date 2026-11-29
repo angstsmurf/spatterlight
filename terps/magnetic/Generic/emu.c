@@ -295,6 +295,12 @@ type8 *decode_table, *restart = 0, *code = 0, *string = 0, *string2 = 0;
 type8 *string3 = 0, *dict = 0;
 static type32 dict_length = 0;
 type8 quick_flag = 0, gfx_ver = 0, *gfx_buf = 0, *gfx_data = 0;
+/* The length of a MaPi file, and the palettes of the lines of the picture
+   last extracted, if it has them: see ms_line_palettes(). */
+static type32 gfx1_size = 0;
+static type16 *line_palettes = 0;
+static type8 line_palettes_valid = 0;
+static type16 line_palettes_top = 0;
 type8 *gfx2_hdr = 0, *gfx2_buf = 0;
 type8s *gfx2_name = 0;
 type16 gfx2_hsize = 0;
@@ -647,6 +653,10 @@ void ms_freemem(void)
 		free(gfx2_buf);
 	ms_stream_close(&gfx_stream);
 	gfx_data = gfx_buf = gfx2_hdr = gfx2_buf = 0;
+	free(line_palettes);
+	line_palettes = 0;
+	line_palettes_valid = 0;
+	gfx1_size = 0;
 	gfx2_name = 0;
 	gfx_ver = 0;
 	gfxtable = table_dist = 0;
@@ -736,6 +746,7 @@ type8 init_gfx1(type8* header)
 	ms_stream_close(&gfx_stream);
 #endif
 
+	gfx1_size = read_l(header + 4);
 	gfx_ver = 1;
 	return 2;
 }
@@ -1239,23 +1250,31 @@ type8 is_blank(type16 line, type16 width)
      +0x1C: 16-word palette (32 bytes)
      +0x3C: Huffman tree size (number of interior nodes)
      +0x42: Huffman decode table (tablesize * 2 bytes)
-     After table: compressed bitstream data */
+     After table: compressed bitstream data
+
+   A picture may end with a palette for each of its lines, as height times
+   16 words, followed by the four bytes "LPal". It is then drawn with those
+   in place of the one at 0x1C; see ms_line_palettes(). */
 type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 {
 	type8 *decode_table, *bitstream, *pic_buffer;
 	type8 bit_position, color_index, tree_node, leaf_value;
 	type16 tree_root, remaining_runs;
 	type32 pixel_index, byte_offset, datasize, pixel_count, pic_offset;
-	type32 i;
+	type32 pic_end, i;
 
-	/* Look up this picture's offset in the graphics data index table */
+	/* Look up this picture's offset in the graphics data index table, and
+	   where it ends: at the next one's, or at the end of the file */
 	pic_offset = read_l(gfx_data + 4 * pic);
+	pic_end = pic + 1 < 32 ? read_l(gfx_data + 4 * (pic + 1)) : 0;
+	if (pic_end <= pic_offset || pic_end > gfx1_size)
+		pic_end = gfx1_size;
 #ifdef SAVEMEM
 	/* In SAVEMEM mode, seek to the picture in the file and read it
 	   into a temporary buffer rather than keeping all graphics in memory */
 	if (ms_stream_seek(&gfx_stream, pic_offset) != 0)
 		return 0;
-	datasize = read_l(gfx_data + 4 * (pic + 1)) - pic_offset;
+	datasize = pic_end - pic_offset;
 	if (!(pic_buffer = malloc(datasize)))
 		return 0;
 	if (ms_stream_read(&gfx_stream, pic_buffer, datasize) != datasize)
@@ -1267,6 +1286,7 @@ type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	/* Otherwise, point directly into the in-memory graphics data.
 	   The -8 accounts for the 8-byte "MaPi" file header. */
 	pic_buffer = gfx_data + pic_offset - 8;
+	datasize = pic_end - pic_offset;
 #endif
 
 	/* Read the 16-entry palette from the picture header */
@@ -1333,6 +1353,22 @@ type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	for (pixel_index = w[0]; pixel_index < pixel_count; pixel_index++)
 		gfx_buf[pixel_index] ^= gfx_buf[pixel_index - w[0]];
 
+	/* Palettes for the lines, at the end */
+	if (datasize >= 0x42 + 32 * (type32)h[0] + 4 &&
+		!memcmp(pic_buffer + datasize - 4, "LPal", 4))
+	{
+		type8 *from = pic_buffer + datasize - 4 - 32 * h[0];
+		type16 *to = realloc(line_palettes, 32 * h[0]);
+
+		if (to)
+		{
+			line_palettes = to;
+			for (i = 0; i < 16 * (type32)h[0]; i++)
+				line_palettes[i] = read_w(from + 2 * i);
+			line_palettes_valid = 1;
+		}
+	}
+
 #ifdef SAVEMEM
 	free(pic_buffer);
 #endif
@@ -1341,6 +1377,7 @@ type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	   leading blank rows. */
 	for (; h[0] > 0 && is_blank((type16)(h[0] - 1), w[0]); h[0]--);
 	for (i = 0; h[0] > 0 && is_blank((type16)i, w[0]); h[0]--, i++);
+	line_palettes_top = (type16)i;
 	return gfx_buf + i * w[0];
 }
 
@@ -1922,10 +1959,18 @@ const char *ms_picture_name(type32 pic)
 	return 0;
 }
 
+const type16 *ms_line_palettes(void)
+{
+	if (!line_palettes_valid)
+		return 0;
+	return line_palettes + 16 * line_palettes_top;
+}
+
 type8 *ms_extract(type32 pic, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
 {
 	if (is_anim)
 		*is_anim = 0;
+	line_palettes_valid = 0;
 
 	if (gfx_buf)
 	{

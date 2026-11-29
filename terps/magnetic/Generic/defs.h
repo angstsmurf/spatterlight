@@ -241,6 +241,22 @@ void ms_fatal(type8s * txt);
 type8 *ms_extract(type32 c, type16 * w, type16 * h, type16 * pal, type8 * is_anim);
 
 /****************************************************************************\
+* Function: ms_line_palettes
+*
+* Purpose: Gives the palettes of the lines of the picture ms_extract gave
+*          last, for one that has a palette of its own on every line, as
+*          the title of Jinxter for the Atari ST does. The pixels of a line
+*          are then indexes into its palette, not into the one ms_extract
+*          filled in.
+*
+* Return value: 16 colours for each line of the bitmap, from the top, as
+*               ms_extract's palette; or 0 if the picture has one palette.
+*               Good until the next call to ms_extract.
+\****************************************************************************/
+
+const type16 *ms_line_palettes(void);
+
+/****************************************************************************\
 * Magnetic animated pictures support
 *
 * Note: Some of the pictures for Wonderland and the Collection Volume 1 games

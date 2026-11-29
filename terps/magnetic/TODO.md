@@ -457,6 +457,32 @@ marked *(unverified)* are guesses to be checked first.
     for them. `JinxterAmiga.rec` wins with text equal to the Amiga's but
     for trailing spaces and those pictures. Manifest: `jinxter-st-tuc`.
     An uncracked ST disk is untested and may not match the patch bytes.
+    - **ST title pictures, done 2026-11-29**: every ST game shows a title
+      the game itself never asks for (Jinxter `1D`, Pawn `EQ.DAT` or `32`,
+      Guild `31`, Corruption `28`, Fish! `29`). Its header palette is a
+      dummy; the same Timer B code in each game loads a new 16-colour
+      palette on every line from a 200x32-byte table at the end of the
+      program as it is in memory (`title_palettes` in `amiga_games`). The
+      loader puts the title in the slot after the game's pictures with
+      its line palettes behind it (`ldr_add_mapi_line_palettes()`, read
+      by `ms_line_palettes()`), and the Glk interface shows it before
+      the game, merged into one palette of up to 255 colours, until a
+      key is pressed. Checked against renders of each table and in the
+      app's Glk code through `mapdrive.py`; not compared with an ST.
+    - **Amiga title pictures, done 2026-11-29**: the program the Amiga
+      starts first (`j1`, `c1`, `f1`, `guild1`, `Pawn16`) shows a HAM
+      title, six planes, interlaced (`j2`, `c14`, `f2`, `guild2`,
+      `Pawn26`; Myth has none), with 16 colours per display line from
+      two copper lists, one per field. `amiga_ham_title()` finds the
+      lists, row count and row width from the code that loads the
+      picture (the cracked fronts have it elsewhere) and gives the title
+      as RGB in `ms_loaded_game.title_rgb`; Glk sizes it like a picture
+      half its rows high and sends it with `rgbsurf_send_rects()`
+      (around 36,000 rects at 800 pixels wide, 60,000 at 1400; not
+      timed in the app). The Guild's and the Pawn's rows have 10 unshown
+      bytes per plane. `--gfxcheck` prints a `title WxH rgb HASH` line.
+      Checked against the earlier Python renders, pixel for pixel, and
+      through `mapdrive.py`; not compared with an Amiga.
   - **Done 2026-11-28 for Jinxter 1.2, Macintosh** (same loader; HFS
     images through `mac_disk.c`, or a loose `jinxter.ovr` with
     `jinxter.pic` beside it): the program is in `jinxter.ovr` behind a
@@ -540,7 +566,7 @@ marked *(unverified)* are guesses to be checked first.
     ST's (track 0 a small FAT volume, tracks 79 down to 1 five 1024-byte
     sectors with IDs track+172..): file 1 the program (Huffman coded, not
     scrambled), file 30 right after it, files 2-28 the 27 pictures (hash
-    for hash the Amiga's), 29 presumably the title picture (not used).
+    for hash the Amiga's), 29 the title picture (shown before the game).
     `st_disk_stx_sectors()` in `st_disk.c` reads the Pasti sectors, with
     or without sector descriptors; fuzzy masks and track images are
     ignored. The game code is the Amiga's, so the patches are the same

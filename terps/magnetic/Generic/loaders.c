@@ -73,6 +73,7 @@ void ms_free_loaded_game(struct ms_loaded_game *game)
 	free(game->snd);
 	free(game->hot);
 	free(game->map);
+	free(game->title_rgb);
 	memset(game, 0, sizeof(*game));
 }
 
@@ -475,6 +476,13 @@ void ldr_add_mapi_blank(struct ldr_buf *out)
 	pic.width = pic.height = 1;
 	pic.pixels = &pixel;
 	ldr_add_mapi_picture(out, &pic);
+}
+
+void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
+	type32 height)
+{
+	ldr_buf_add(out, palettes, 32 * height);
+	ldr_buf_add(out, "LPal", 4);
 }
 
 /* Disk images in a folder */

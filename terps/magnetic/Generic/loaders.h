@@ -77,6 +77,15 @@ struct ms_loaded_game
 	type32 map_size;
 	const char *title;            /* static string, e.g. "Wonderland" */
 	const char *ifid;             /* static string, e.g. "MAGNETIC-7" */
+	/* A title picture that the game doesn't show itself, to show before
+	   it starts, if has_title_picture is 1 */
+	int has_title_picture;
+	type32 title_picture;
+	/* A title that is no picture of the graphics file, as the Amiga's,
+	   which are HAM: 0x00RRGGBB per pixel, row by row, or 0. Each pixel
+	   is as wide as two rows are high. */
+	unsigned int *title_rgb;
+	type16 title_width, title_height;
 };
 
 /* Returns 1 if path looks like a file this module can load from, going by
