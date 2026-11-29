@@ -29,10 +29,12 @@ static struct undo_level
 	type32 size;
 	struct undo_cpu cpu;
 	struct undo_exits exits;
+	type16 room_exits[256];
 } undo_levels[UNDO_LEVELS];
 type8 *undo_top = 0;
 static type8 undo_have_top = 0;
 static struct undo_cpu undo_top_cpu;
+static type16 undo_top_room_exits[256];
 static int undo_first = 0, undo_count = 0;
 static type32 undo_bytes = 0;
 
@@ -179,6 +181,8 @@ void save_undo(void)
 			level->size = size;
 			level->cpu = undo_top_cpu;
 			level->exits = exits_top;
+			memcpy(level->room_exits, undo_top_room_exits,
+				sizeof(level->room_exits));
 			undo_count++;
 			undo_bytes += size;
 			while (undo_count > 1 && undo_bytes > UNDO_BYTES)
@@ -188,6 +192,7 @@ void save_undo(void)
 	memcpy(undo_top, code, undo_size);
 	undo_top_cpu = cpu;
 	exits_top = exits_last;
+	memcpy(undo_top_room_exits, room_exits, sizeof(room_exits));
 	undo_have_top = 1;
 }
 
@@ -213,6 +218,7 @@ type8 ms_undo(void)
 	undo_count--;
 	undo_have_top = 0;
 	exits_last = level->exits;
+	memcpy(room_exits, level->room_exits, sizeof(room_exits));
 	picture_wanted = picture_shown = 0;
 	if (exits_last.have)
 	{

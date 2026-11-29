@@ -885,6 +885,7 @@ static type8 ms_restart(void)
 	memcpy(code, restart, undo_size);
 	undo_clear();
 	item_reset();
+	room_exits_clear();
 	ms_showpic(0, 0);
 
 	reset_cpu();
@@ -967,6 +968,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	ms_stop();
 	undo_clear();
 	item_reset();
+	room_exits_clear();
 	ms_seed((type32)time(0));
 
 	if ((ms_stream_read(fp, header, 42) != 42) || (read_l(header) != 0x4d615363) ||
@@ -3433,8 +3435,11 @@ void do_line_a(void)
 
 		case 24: /* D7=Load_(filename A0) D1 bytes starting from A1  A0F5 */
 			str = (version < 4) ? (type8s*)effective(read_reg(8 + 0, 1)) : 0;
-			write_reg(7, 0, ms_load_file(str, effective(read_reg(8 + 1, 1)),
-				(type16)read_reg(1, 1)));
+			l1c = ms_load_file(str, effective(read_reg(8 + 1, 1)),
+				(type16)read_reg(1, 1));
+			if (!l1c)
+				room_exits_clear();	/* they were of the game left */
+			write_reg(7, 0, l1c);
 			item_stale = 3;
 			break;
 
@@ -3618,6 +3623,7 @@ void command_packet(type32 a1reg)
 				if (exits_last.room != picture_room)
 					picture_wanted = (code+a1reg+5)[2 * count] ? exits_last.room : 0;
 				picture_room = exits_last.room;
+				room_exits_report(code + a1reg + 5, count, exits_last.room);
 			}
 			ms_exits(code + a1reg + 5, count, (code+a1reg+3)[0]);
 		}
@@ -3629,7 +3635,7 @@ void command_packet(type32 a1reg)
 			if (count > 2 * MS_DIR_COUNT)
 				count = 2 * MS_DIR_COUNT;
 			if (a1reg + 5 + 2 * (type32)count < mem_size)
-				ms_mapexits(code + a1reg + 5, count, (code+a1reg+3)[0]);
+				room_exits_report(code + a1reg + 5, count, (code+a1reg+3)[0]);
 		}
 		break;
 

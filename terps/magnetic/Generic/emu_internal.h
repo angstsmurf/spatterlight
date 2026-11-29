@@ -59,6 +59,9 @@ void item_reset(void);
 void item_name_char(type8 c);
 void item_packet(int first, type16 value, const type8 *icon);
 type8 game_request(type8 *data, type16 *length);
+extern type16 room_exits[256];
+void room_exits_clear(void);
+void room_exits_report(const type8 *exits, type8 count, type8 room);
 
 /* emu_undo.c */
 extern type8 *undo_top;

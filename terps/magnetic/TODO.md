@@ -1196,6 +1196,26 @@ tracing build of `emu.c`:
     - Visited: byte 4 bit 4 of a room's object record (only for records
       whose byte 6 has 0x40; the bit means something else for things).
       It is in game memory, so saves and undo keep it. `ms_room_visited()`.
+      The game only sets it when it describes the room, so a room entered
+      without a light ("It's too dark to see") never gets it: Guild's
+      Junction Chamber, entered dark, vanished from the map once the player
+      left (fixed 2026-11-30). The original doesn't use this bit to draw:
+      the Collection's Amiga `game` program keeps a 0x34-byte record per
+      room (cleared at map load, 0x29ff0), and the exits message handler
+      (0x28ce4, reached from subtype 0x11 in 0x28f60) sets bit 0x80 of
+      byte 0x2e of the reported room's record, lit or not; the redraw
+      (0x28f60 case 0) draws the rooms of the level with that bit set. The
+      record is front-end state, not saved. `gms_map_room_seen()` draws a
+      room that has either the game's bit or an exits report
+      (`ms_room_exits()`, `MS_EXITS_KNOWN`), so after a restore the game's
+      bit still brings back the lit rooms visited before it. The exit
+      reports are kept by the emulator (`room_exits[]` in emu_items.c,
+      moved out of the Glk front end 2026-11-30): cleared on a new game, a
+      restart (`ms_restart()`, and native call 4, the reread of the
+      starting data that Wonderland and the Amiga Collection ask for only
+      on RESTART) and a successful restore (the three `ms_load_file()`
+      calls), and copied with each undo level, so an undo puts back the
+      reports of the turn it returns to.
       In the Amiga/ST programs (version 5) the same table is in the
       program's data; `native_find_properties()` in `emu.c` finds it from
       the lookup routine (`cmp.w #count,d0` ... `mulu.w #14,d0` /
@@ -1376,8 +1396,9 @@ tracing build of `emu.c`:
     The game sends it when a room's exits change with the player staying:
     in Wonderland the field gets w>6 when the rabbit goes into its hole
     (`01 05 04 02 02 06 06 0a 02 0b 02 ff`), and the original draws the
-    way west then. `emu.c` passes it to `ms_mapexits()`, which is the map
-    half of `ms_exits()`; it doesn't touch the compass, as in the
+    way west then. `emu.c` adds it to the exit reports `ms_room_exits()`
+    answers from (until 2026-11-30 a callback, `ms_mapexits()`, did that in
+    the front end); it doesn't touch the compass, as in the
     original, where only packet 3 reaches the Compass window. magtest
     ignores it, so the transcript hashes are unchanged. Checked
     headlessly: the field's tile has its exit west once the rabbit has

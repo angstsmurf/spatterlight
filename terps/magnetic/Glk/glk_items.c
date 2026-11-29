@@ -34,17 +34,6 @@ static glui32 gms_items_width = 0;
 /* What the items window shows, so that it is only redrawn on a change. */
 static glui32 gms_items_shown = 0;
 
-/*
- * The exits the game has reported for each room, for the map, which like
- * the original only draws an exit once the game has listed it: a bit for
- * each direction (MS_DIR_*), and GMS_MAP_EXITS_KNOWN once there has been a
- * report at all, and GMS_MAP_HAS_PICTURE if the report said that the room
- * has a picture (the byte after the exits).  This lives outside the game, so after a restore the
- * rooms visited before it have no report; the map then draws all of their
- * exits.
- */
-type16 gms_map_exits[256];
-
 
 /*
  * gms_items_possible()

@@ -174,39 +174,8 @@ ms_exits (const type8 *exits, type8 count, type8 room)
   gms_compass_known = TRUE;
   gms_items_room = room;
 
-  ms_mapexits (exits, count, room);
-
   /* The status window is redrawn before the next input. */
   gms_compass_arrange ();
-}
-
-
-/*
- * ms_mapexits()
- *
- * The game reports the exits of a room for the map: of the player's room
- * through ms_exits(), and of a room whose exits change while the player
- * stays, such as Wonderland's field when the rabbit goes into its hole.
- * The map is redrawn at the next input.
- */
-void
-ms_mapexits (const type8 *exits, type8 count, type8 room)
-{
-  int index;
-
-  /*
-   * For the map the exits to the sides add up over the visits, and up and
-   * down are those of the latest report, as in the original.
-   */
-  gms_map_exits[room] &= 0xff;
-  gms_map_exits[room] |= GMS_MAP_EXITS_KNOWN;
-  if (exits[2 * count])
-    gms_map_exits[room] |= GMS_MAP_HAS_PICTURE;
-  for (index = 0; index < count; index++)
-    {
-      if (exits[2 * index] <= MS_DIR_DOWN)
-        gms_map_exits[room] |= 1 << exits[2 * index];
-    }
 }
 
 

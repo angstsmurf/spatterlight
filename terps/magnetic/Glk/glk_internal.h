@@ -62,9 +62,6 @@ typedef struct {
   const char *command;      /* What a click types */
 } gms_compass_cell_t;
 
-/* The bits of gms_map_exits[] besides the directions; see glk_items.c. */
-#define GMS_MAP_EXITS_KNOWN 0x8000
-#define GMS_MAP_HAS_PICTURE 0x4000
 
 /* glk.c */
 extern const glui32 GMS_PORT_VERSION;
@@ -182,7 +179,6 @@ extern int gms_items_enabled;
 extern type16 gms_items_room;
 extern type8 *gms_map;
 extern type32 gms_map_size;
-extern type16 gms_map_exits[256];
 int
 gms_items_possible (void);
 void

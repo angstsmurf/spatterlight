@@ -294,3 +294,36 @@ type8 ms_room_visited(type16 room)
 	return (type8)((code[p + 6] & 0x40) && (code[p + 4] & 0x10));
 }
 
+/* What the game's exits packets (command packets 3 and 1) have said of
+   each room since the game started or was restored; see ms_room_exits().
+   It is not in the game's memory, so the undo levels keep copies of it. */
+type16 room_exits[256];
+
+void room_exits_clear(void)
+{
+	memset(room_exits, 0, sizeof(room_exits));
+}
+
+/* Adds an exits packet: count pairs of a direction and a room, then the
+   picture byte. The exits to the sides add up over the visits, and up and
+   down are those of the latest packet, as in the original front end. */
+void room_exits_report(const type8 *exits, type8 count, type8 room)
+{
+	int i;
+
+	room_exits[room] &= 0xff;
+	room_exits[room] |= MS_EXITS_KNOWN;
+	if (exits[2 * count])
+		room_exits[room] |= MS_EXITS_PICTURE;
+	for (i = 0; i < count; i++)
+	{
+		if (exits[2 * i] <= MS_DIR_DOWN)
+			room_exits[room] |= 1 << exits[2 * i];
+	}
+}
+
+type16 ms_room_exits(type16 room)
+{
+	return room < 256 ? room_exits[room] : 0;
+}
+

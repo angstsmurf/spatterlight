@@ -191,6 +191,23 @@ gms_map_word (const type8 *table)
 
 
 /*
+ * gms_map_room_seen()
+ *
+ * Return TRUE if the map is to show a room: one the game has marked as
+ * visited, or one it has reported exits for.  The game only marks a room
+ * when it describes it, so a room the player has only been in without a
+ * light, which is "too dark to see", has no mark; the original front end
+ * still draws it once the player has been there, from the exits.
+ */
+static int
+gms_map_room_seen (int room)
+{
+  return ms_room_visited ((type16) room)
+         || (room >= 0 && (ms_room_exits ((type16) room) & MS_EXITS_KNOWN));
+}
+
+
+/*
  * gms_map_scale()
  *
  * Return a length of the sheet in pixels at the zoom, rounded down.
@@ -639,7 +656,7 @@ gms_map_areas (const type8 *levels, int rooms, int room, int level,
           if (listed == 0xffff)
             break;
           if (listed >= 1 && listed <= rooms && levels[listed - 1] == level
-              && (all || listed == room || ms_room_visited (listed)))
+              && (all || listed == room || gms_map_room_seen (listed)))
             reached = TRUE;
         }
       pos += 2;
@@ -771,7 +788,7 @@ gms_map_pane_exists (const type8 *levels, int rooms, int room, int level)
   for (index = 1; index <= rooms; index++)
     {
       if (levels[index - 1] == level
-          && (index == room || ms_room_visited (index)))
+          && (index == room || gms_map_room_seen (index)))
         return TRUE;
     }
   return FALSE;
@@ -980,8 +997,9 @@ gms_map_stairs (int room, int tile, int wide)
 {
   const type8 *drawn;
   type32 length, index;
-  int up = gms_map_exits[room] >> MS_DIR_UP & 1,
-      down = gms_map_exits[room] >> MS_DIR_DOWN & 1;
+  type16 reported = ms_room_exits ((type16) room);
+  int up = reported >> MS_DIR_UP & 1,
+      down = reported >> MS_DIR_DOWN & 1;
 
   if (!up && !down)
     return tile;
@@ -1032,11 +1050,11 @@ gms_map_layer (int level, int room, int rooms, int wide)
     {
       int x = gms_map_word (origins + 4 * (index - 1)),
           y = gms_map_word (origins + 4 * (index - 1) + 2), direction;
-      int seen = gms_map_exits[index];
+      int seen = ms_room_exits ((type16) index);
 
       if (levels[index - 1] != level
           || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
-          || !(index == room || ms_room_visited (index)))
+          || !(index == room || gms_map_room_seen (index)))
         continue;
 
       gms_map_tile (gms_map_stairs (index,
@@ -1052,7 +1070,7 @@ gms_map_layer (int level, int room, int rooms, int wide)
           int number = directions[8 * (index - 1) + direction];
 
           if (number
-              && (!(seen & GMS_MAP_EXITS_KNOWN) || (seen >> direction & 1)))
+              && (!(seen & MS_EXITS_KNOWN) || (seen >> direction & 1)))
             gms_map_exit (exits, exits_length, number);
         }
     }
@@ -1092,7 +1110,7 @@ gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
 
           if (levels[index - 1] != pane
               || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
-              || !(index == room || ms_room_visited (index)))
+              || !(index == room || gms_map_room_seen (index)))
             continue;
           if (!have || x - GMS_MAP_TILE < bounds[0])
             bounds[0] = x - GMS_MAP_TILE;
@@ -1601,8 +1619,8 @@ gms_map_direction (const type8 *origins, int rooms, glsi32 x, glsi32 y)
   down = y < top ? 0 : y >= bottom ? 2 : 1;
   direction = directions[down][across];
   if (direction == -1
-      || ((gms_map_exits[room] & GMS_MAP_EXITS_KNOWN)
-          && !(gms_map_exits[room] >> direction & 1)))
+      || ((ms_room_exits ((type16) room) & MS_EXITS_KNOWN)
+          && !(ms_room_exits ((type16) room) >> direction & 1)))
     return -1;
   return direction;
 }
@@ -1668,14 +1686,14 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
               || x >= gms_map_px (room_x + GMS_MAP_TILE)
               || y < gms_map_py (room_y)
               || y >= gms_map_py (room_y + GMS_MAP_TILE)
-              || !(index == gms_items_room || ms_room_visited (index)))
+              || !(index == gms_items_room || gms_map_room_seen (index)))
             continue;
 
           if (index == gms_items_room)
             {
               type8 data[3];
 
-              if (!(gms_map_exits[index] & GMS_MAP_HAS_PICTURE))
+              if (!(ms_room_exits ((type16) index) & MS_EXITS_PICTURE))
                 return FALSE;
 
               data[0] = index >> 8;

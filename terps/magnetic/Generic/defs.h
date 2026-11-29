@@ -453,18 +453,6 @@ void ms_playmusic(type8 * midi_data, type32 length, type16 tempo);
 void ms_exits(const type8 * exits, type8 count, type8 room);
 
 /****************************************************************************\
-* Function: ms_mapexits
-*
-* Purpose: Reports the exits of a room for the map only, as ms_exits does
-*          for the player's room. The game sends this when the exits of a
-*          room change while the player is not moving: in Wonderland the
-*          field gets its way west when the rabbit goes into its hole.
-*          The parameters are those of ms_exits.
-\****************************************************************************/
-
-void ms_mapexits(const type8 * exits, type8 count, type8 room);
-
-/****************************************************************************\
 * Function: ms_openwindow
 *
 * Purpose: The player asked for one of the Magnetic Windows windows.
@@ -592,6 +580,32 @@ void ms_itemschanged(type8 window);
 \****************************************************************************/
 
 type8 ms_room_visited(type16 room);
+
+/****************************************************************************\
+* Function: ms_room_exits
+*
+* Purpose: Tell what the game has reported of a room's exits, for a map
+*          (Magnetic Windows games). The game reports the exits of the
+*          player's room, lit or not (see ms_exits), and of a room whose
+*          exits change while the player stays: in Wonderland the field
+*          gets its way west when the rabbit goes into its hole. The exits
+*          to the sides add up over the visits; up and down are those of
+*          the latest report. The reports are not in the game's memory or
+*          in saved games: they start again on a restart or a restore, and
+*          an undo takes them back to where they were.
+*
+* Parameter:    type16  room            Room number, as given to ms_exits
+*
+* Return value: bit MS_DIR_N to MS_DIR_DOWN for each exit reported,
+*               MS_EXITS_KNOWN if there has been a report, and
+*               MS_EXITS_PICTURE if the latest said the room has a picture;
+*               0 if there has been none
+\****************************************************************************/
+
+#define MS_EXITS_KNOWN   0x8000
+#define MS_EXITS_PICTURE 0x4000
+
+type16 ms_room_exits(type16 room);
 
 /****************************************************************************\
 * Function: ms_request

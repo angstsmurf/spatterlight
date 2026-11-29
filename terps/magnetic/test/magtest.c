@@ -170,13 +170,6 @@ type8 ms_showhints(struct ms_hint *h)
 static int print_exits;
 static type8 current_room;
 
-void ms_mapexits(const type8 *exits, type8 count, type8 room)
-{
-	(void)exits;
-	(void)count;
-	(void)room;
-}
-
 void ms_exits(const type8 *exits, type8 count, type8 room)
 {
 	static const char *const names[MS_DIR_COUNT] = {

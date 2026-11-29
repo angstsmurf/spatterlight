@@ -430,6 +430,8 @@ static int native_call(int number)
 		else if (number == 2)
 		{
 			result = ms_load_file(0, code + address, (type16)length);
+			if (!result)
+				room_exits_clear();
 			item_stale = 3;
 		}
 		else
@@ -437,12 +439,14 @@ static int native_call(int number)
 		block[0x51] = result ? 0xff : 0;
 		break;
 
-	case 4:	/* Read part of the code again as it was at the start */
+	case 4:	/* Read part of the code again as it was at the start: the
+		   games ask for this only to restart */
 		offset = native_long(0x44);
 		if (address < mem_size && length <= mem_size - address &&
 			offset < mem_size - NATIVE_BASE &&
 			length <= mem_size - NATIVE_BASE - offset)
 			memcpy(code + address, restart + NATIVE_BASE + offset, length);
+		room_exits_clear();
 		break;
 
 	case 5:	/* Quit */
@@ -634,6 +638,8 @@ static int native_amiga_call(struct m68k *cpu, int number)
 			if (number == 3)
 			{
 				failed = ms_load_file(file, code + address, (type16)length);
+				if (!failed)
+					room_exits_clear();
 				item_stale = 3;
 			}
 			else
