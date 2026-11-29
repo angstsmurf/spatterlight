@@ -22,7 +22,22 @@
 ### Comprehend
 - The room description window no longer grows so tall that the command line disappears in a small window. As in the Scott Adams, Plus and TaylorMade games, it keeps three rows for the command line, and the description loses its last lines instead.
 
+### Magnetic Scrolls
+- Updated to Magnetic 2.4.0.
+- The games can be played from the files and disk images they were sold on, with no conversion to .mag and .gfx first. Open any file or disk of a game:
+  - MS-DOS releases, including the Magnetic Windows resource files of *Wonderland* and the *Magnetic Scrolls Collection*. BOOT.RSC and USER.RSC open the game in their folder.
+  - Amiga (.adf) and Atari ST (.st, .msa, .stx, .ipf) disks of every game, both the early releases and the Magnetic Windows ones. These run the games' own 68000 programs. Disk One of the *Collection* opens its first game whose disk is in the same folder, and any of *Wonderland*'s four disks opens it.
+  - *Jinxter*, *Corruption* and *The Pawn* for the Macintosh, from a disk image or from their own files.
+  - Commodore 64 (.d64), Amstrad CPC and Spectrum +3 (.dsk, the Spectrum without pictures), Atari 8-bit (.atr), Apple II (.woz, .nib) and Acorn Archimedes (.adf) disks. *Corruption*'s Apple II pictures are in double high resolution.
+- The Atari ST and Amiga releases show their title pictures before the game starts, as the originals did, until you press a key.
+- A map window for *Wonderland* and the three games of the *Collection*, showing the rooms you have seen, with zoom and pan buttons. Clicking a room goes there, and clicking just outside your room goes that way. The map takes the colours of the text, so it is light on dark in a dark theme.
+- An items window lists what you carry, wear and see, with the game's own names and, in the Magnetic Windows games, their icons. Click a thing to examine it. Things in *Wonderland*'s pictures can be clicked too, and there is a compass.
+- Undo goes back any number of turns, up to 100. A room you have visited before shows its picture again, and so does the room undo takes you back to.
+- The pictures of a Magnetic Windows game share one pixel size, so small pictures no longer get coarse pixels and a very tall window.
+
 ### General
+- Text now flows beside a margin image drawn right after a flow break, instead of running underneath it.
+- Command-O no longer brings forward a file dialog or an old panel whose buttons do nothing. It reuses only an Open Game panel that is showing.
 - Themes can have a light side and a dark side. With the new Light and dark mode check box on the Global tab of Preferences, Spatterlight follows the side for the system's appearance, and the small symbol before each tab title switches all of Spatterlight between light and dark mode. The colours a game takes from the theme, and the Infocom V6 screens, follow a switch while the game is running. The MS-DOS and DOSBox themes look the same in both modes, so their separate automatic versions are gone.
 - New Atari ST theme: the look of Infocom's Atari ST interpreters in medium resolution, with the system font of the EmuTOS operating system and a block cursor.
 - The DOSBox theme no longer has the CRT glow and scanlines. The MS-DOS theme keeps them.
