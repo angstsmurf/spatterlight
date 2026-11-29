@@ -342,7 +342,7 @@ main(int argc, char **argv)
 	}
 	if (!gamename)
 	{
-		printf("Magnetic 2.3.1 - a Magnetic Scrolls interpreter\n\n");
+		printf("Magnetic 2.4.0 - a Magnetic Scrolls interpreter\n\n");
 		printf("Usage: %s [options] game [gfxfile] [hintfile]\n\n"
 			"Where the options are:\n"
 			" -dn    activate register dump (after n instructions)\n"

@@ -19,7 +19,7 @@
  */
 
 /*
- * Glk interface for Magnetic Scrolls 2.3.1
+ * Glk interface for Magnetic Scrolls 2.4.0
  * ----------------------------------------
  *
  * This module contains the the Glk porting layer for the Magnetic
@@ -2763,7 +2763,7 @@ gms_status_update (void)
            */
           game_name = gms_gameid_get_game_name ();
           glk_put_string (game_name ? (char *) game_name
-                                    : "Glk Magnetic version 2.3.1");
+                                    : "Glk Magnetic version 2.4.0");
         }
 
       gms_compass_draw (width, height);
@@ -9428,7 +9428,7 @@ gms_main (void)
     gms_gameid_identify_game (text_file);
 
   /* Print out a short banner. */
-  gms_header_string ("\nMagnetic Scrolls Interpreter, version 2.3.1\n");
+  gms_header_string ("\nMagnetic Scrolls Interpreter, version 2.4.0\n");
   gms_banner_string ("Written by Niclas Karlsson\n"
                      "Glk interface by Simon Baldwin\n\n");
 

@@ -258,6 +258,9 @@
 *
 * 2.3.1 181223 : [DK] Fixed a buffer over-run problem.
 *
+* 2.4.0 261129 : Spatterlight: Magnetic Windows maps, item icons and
+*                room pictures; the native dictionary of 68000 games.
+*
 \****************************************************************************/
 
 #include <ctype.h>
