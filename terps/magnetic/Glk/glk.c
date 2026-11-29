@@ -3028,7 +3028,7 @@ gms_compass_draw (glui32 width, glui32 height)
  * the icon stands in the margin with the name beside it; both are a
  * hyperlink, where the library has them, that examines the thing.
  */
-enum { GMS_ITEMS_WIDTH = 24, GMS_ITEMS_MAX = 64 };
+enum { GMS_ITEMS_WIDTH = 20, GMS_ITEMS_MAX = 64 };
 
 static winid_t gms_items_window = NULL;
 static int gms_items_enabled = FALSE;
@@ -3040,6 +3040,9 @@ static type16 gms_items_room = 0;
  */
 static type8 *gms_map = NULL;
 static type32 gms_map_size = 0;
+
+/* The width the items window was last given, in characters. */
+static glui32 gms_items_width = 0;
 
 /* What the items window shows, so that it is only redrawn on a change. */
 static glui32 gms_items_shown = 0;
@@ -3072,6 +3075,43 @@ gms_items_possible (void)
 
 
 /*
+ * gms_items_fit()
+ *
+ * Keep the items window to a third of the width it shares with the main
+ * window, and to GMS_ITEMS_WIDTH characters when a third is more than that.
+ * Called when the window opens and when the windows are rearranged.
+ */
+static void
+gms_items_fit (void)
+{
+  glui32 main_width, items_width, width;
+
+  if (!gms_items_window)
+    return;
+
+  glk_window_get_size (gms_main_window, &main_width, NULL);
+  glk_window_get_size (gms_items_window, &items_width, NULL);
+  width = (main_width + items_width) / 3;
+  if (width > GMS_ITEMS_WIDTH)
+    width = GMS_ITEMS_WIDTH;
+  if (width < 1)
+    width = 1;
+
+  /*
+   * The sizes read back are rounded, so a difference of one character is
+   * left alone; otherwise the width could go back and forth.
+   */
+  if (width + 1 < gms_items_width || width > gms_items_width + 1)
+    {
+      gms_items_width = width;
+      glk_window_set_arrangement (glk_window_get_parent (gms_items_window),
+                                  winmethod_Right | winmethod_Fixed,
+                                  width, gms_items_window);
+    }
+}
+
+
+/*
  * gms_items_arrange()
  *
  * Open or close the items window to match the setting.
@@ -3083,10 +3123,19 @@ gms_items_arrange (void)
     {
       if (!gms_items_window)
         {
+          glui32 width;
+
+          glk_window_get_size (gms_main_window, &width, NULL);
+          width /= 3;
+          if (width > GMS_ITEMS_WIDTH)
+            width = GMS_ITEMS_WIDTH;
+          if (width < 1)
+            width = 1;
+          gms_items_width = width;
           gms_items_window = glk_window_open (gms_main_window,
                                               winmethod_Right
                                               | winmethod_Fixed,
-                                              GMS_ITEMS_WIDTH,
+                                              width,
                                               wintype_TextBuffer, 0);
           gms_items_shown = 0;
         }
@@ -4525,6 +4574,7 @@ gms_read_line (char *buffer, size_t size)
           gms_status_redraw ();
           gms_hint_redraw ();
           gms_graphics_paint ();
+          gms_items_fit ();
           gms_items_update ();
           gms_map_update (TRUE);
           break;
@@ -7620,6 +7670,7 @@ gms_event_wait (glui32 wait_type, event_t * event)
           gms_status_redraw ();
           gms_hint_redraw ();
           gms_graphics_paint ();
+          gms_items_fit ();
           gms_items_update ();
           gms_map_update (TRUE);
           break;
