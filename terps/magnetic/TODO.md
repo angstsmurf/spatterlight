@@ -1240,12 +1240,27 @@ tracing build of `emu.c`:
       plain click: `gms_click_map()`. Checked headlessly: clicking the
       River Bank tile from the Pear Grove gives "go to bank" / "O. K.
       You're there!".
+      The games run as native 68000 code (Wonderland on the Amiga and ST,
+      the Collection on the Amiga and ST) have no dictionary file, so
+      until 2026-11-29 a click there sent nothing. The dictionary is among
+      their program's data: `native_find_dictionary()` in `emu.c` takes
+      the longest run of bytes that could all be dictionary (at least 1024
+      bytes, 6 sections); in Wonderland Amiga (0x510 in the code) and the
+      three Amiga Collection games there is one, starting "THE A SOME".
+      Checked headlessly on Wonderland Amiga and ST: "go to bank" from the
+      field.
     - "View graphic" (0x153ea) sends the game request 0x27 with the room
       number as a word and a third byte. Done 2026-11-28: a click on the
       player's own room, where "Go to" means nothing, asks for its picture
       if the exits message said it has one. Checked headlessly: in the
       Pear Grove (the game puts the picture away on entering) the click
       brings up `grove`; a click on another room still sends `go to`.
+      Since 2026-11-29 the click leaves no trace in the text: as the
+      request answers the game's read of a line, it printed an empty
+      command, a blank line and a new prompt. Now nothing is echoed, the
+      game's answer is dropped if it is only a blank line and a prompt,
+      and what was typed at the prompt is given back to the next read
+      (`gms_quiet_request`, `gms_held_input` in `glk.c`).
     - How a request reaches the game (ST `WIN`): 0x142d2(code, data,
       length, ...) queues it (0 = typed line, 0x25 = parsed command, 0x27
       = view graphic) and 0x13e7e delivers it: the code goes to the
@@ -1277,9 +1292,10 @@ tracing build of `emu.c`:
     of Guild, Corruption and Fish!, the thin and fancy panes, the stacked
     floors of Corruption, the picture labels.
   - Map controls as in Scarier's map: a row of buttons at the top right
-    pans by a quarter of the window and zooms between 4 and 24 pixels a
-    room (24 is the original layout and the most). Zoomed out, rooms are
-    empty boxes, with no tiles, exit pictures or names. The view moves
+    pans by a quarter of the window and zooms between 4 and 48 pixels a
+    room (24 is the original layout; 48, added 2026-11-29, doubles each of
+    its pixels, tiles, pictures, names and tile outlines alike). Zoomed
+    out, rooms are empty boxes, with no tiles, exit pictures or names. The view moves
     only over what is shown: the seen rooms with a tile of margin and the
     reached area names, plus a pane's border where they come near it (not
     the whole bordered pane, which let the view go out over the blank part

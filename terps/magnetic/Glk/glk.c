@@ -3655,9 +3655,10 @@ static int gms_map_pane_level = -1;
 /*
  * Where the sheet's origin falls in the window, in pixels, and the window's
  * size.  A point u of the sheet is at gms_map_x + u * gms_map_zoom /
- * GMS_MAP_TILE: gms_map_zoom is how many pixels wide a tile is drawn, the
- * original's GMS_MAP_TILE at the most, where the map is as the original
- * draws it.  Zoomed out the tiles are empty boxes; see gms_map_tile().
+ * GMS_MAP_TILE: gms_map_zoom is how many pixels wide a tile is drawn.  At
+ * GMS_MAP_TILE the map is as the original draws it, and at twice that each
+ * of its pixels is doubled.  Zoomed out the tiles are empty boxes; see
+ * gms_map_tile().
  */
 static int gms_map_x = 0, gms_map_y = 0,
            gms_map_width = 0, gms_map_height = 0;
@@ -3853,7 +3854,7 @@ gms_map_text (const char *text, size_t length, int x, int y)
   gms_map_area_height = font->h + 1;
 
   /* Zoomed out, letters would be a smudge: the map shows only the boxes. */
-  if (gms_map_measuring || gms_map_zoom != GMS_MAP_TILE)
+  if (gms_map_measuring || gms_map_zoom < GMS_MAP_TILE)
     return;
   gms_map_fill (x - 1, y - 1, width + 1, font->h + 2, gms_map_paper);
 
@@ -3988,7 +3989,7 @@ gms_map_bitmap (const char *name, int x, int y, glui32 color)
   gms_map_area_height = height;
 
   /* Zoomed out, the pictures can't be made smaller and stay readable. */
-  if (gms_map_measuring || gms_map_zoom != GMS_MAP_TILE)
+  if (gms_map_measuring || gms_map_zoom < GMS_MAP_TILE)
     return TRUE;
 
   /* Each run of set bits in each row. */
@@ -4105,12 +4106,14 @@ gms_map_tile (int tile, int x, int y, int here)
   int dark;
 
   /*
-   * The tile in pixels.  The outlines are a pixel wide at any zoom, so they
-   * are drawn in pixels; at the full size that is the same as on the sheet.
+   * The tile in pixels.  The outlines are a pixel wide zoomed out, so they
+   * are drawn in pixels: at the full size that is a pixel of the sheet, and
+   * zoomed in as wide as a pixel of the sheet is.
    */
   int left = gms_map_px (x), top = gms_map_py (y),
       right = gms_map_px (x + GMS_MAP_TILE),
-      bottom = gms_map_py (y + GMS_MAP_TILE);
+      bottom = gms_map_py (y + GMS_MAP_TILE),
+      line = gms_map_zoom > GMS_MAP_TILE ? gms_map_zoom / GMS_MAP_TILE : 1;
   const rgbsurf_t *surface = &gms_map_surface;
 
   /*
@@ -4124,8 +4127,8 @@ gms_map_tile (int tile, int x, int y, int here)
   if (here && dark)
     {
       if (gms_map_blink_on)
-        rgbsurf_fill_rect (surface, left - 1, top - 1, right + 1, bottom + 1,
-                           gms_map_ink, 255);
+        rgbsurf_fill_rect (surface, left - line, top - line, right + line,
+                           bottom + line, gms_map_ink, 255);
       here = FALSE;
     }
 
@@ -4138,7 +4141,7 @@ gms_map_tile (int tile, int x, int y, int here)
    * room is an empty box, as one without a tile is.
    */
   snprintf (name, sizeof (name), "map%d", tile);
-  if (gms_map_zoom == GMS_MAP_TILE)
+  if (gms_map_zoom >= GMS_MAP_TILE)
     data = ms_map_table (gms_map, gms_map_size, name, &length);
   if (!data || length < 6 + 3 * GMS_MAP_TILE
       || gms_map_word (data) != GMS_MAP_TILE
@@ -4146,8 +4149,8 @@ gms_map_tile (int tile, int x, int y, int here)
     {
       rgbsurf_fill_rect (surface, left, top, right, bottom,
                          here && !gms_map_blink_on ? paper : ink, 255);
-      rgbsurf_fill_rect (surface, left + 1, top + 1, right - 1, bottom - 1,
-                         paper, 255);
+      rgbsurf_fill_rect (surface, left + line, top + line, right - line,
+                         bottom - line, paper, 255);
       return;
     }
 
@@ -4156,10 +4159,12 @@ gms_map_tile (int tile, int x, int y, int here)
 
   if (here && !gms_map_blink_on)
     {
-      rgbsurf_fill_rect (surface, left, top, right, top + 1, paper, 255);
-      rgbsurf_fill_rect (surface, left, bottom - 1, right, bottom, paper, 255);
-      rgbsurf_fill_rect (surface, left, top, left + 1, bottom, paper, 255);
-      rgbsurf_fill_rect (surface, right - 1, top, right, bottom, paper, 255);
+      rgbsurf_fill_rect (surface, left, top, right, top + line, paper, 255);
+      rgbsurf_fill_rect (surface, left, bottom - line, right, bottom, paper,
+                         255);
+      rgbsurf_fill_rect (surface, left, top, left + line, bottom, paper, 255);
+      rgbsurf_fill_rect (surface, right - line, top, right, bottom, paper,
+                         255);
     }
 }
 
@@ -4843,10 +4848,11 @@ gms_map_paint (void)
 
 
 /*
- * The zooms, as the width of a tile in pixels: the original's size at the
- * most.  Below 4 a room is too small to click.
+ * The zooms, as the width of a tile in pixels: up to the original's size,
+ * then that with each pixel doubled.  Below 4 a room is too small to click.
  */
-static const int GMS_MAP_ZOOMS[] = { 4, 6, 8, 12, 18, GMS_MAP_TILE };
+static const int GMS_MAP_ZOOMS[] = { 4, 6, 8, 12, 18, GMS_MAP_TILE,
+                                     2 * GMS_MAP_TILE };
 enum { GMS_MAP_ZOOM_COUNT = sizeof (GMS_MAP_ZOOMS) / sizeof (GMS_MAP_ZOOMS[0]) };
 
 #define GMS_MAP_PAN_BITS \
@@ -5347,7 +5353,7 @@ gms_map_update (int lost)
   gms_map_chrome_h = glk_gestalt (gestalt_MouseInput, wintype_Graphics)
                      && height > GMS_MAP_CHROME_H ? GMS_MAP_CHROME_H : 0;
   gms_map_chrome_enabled = 0;
-  if (gms_map_zoom < GMS_MAP_TILE)
+  if (gms_map_zoom < GMS_MAP_ZOOMS[GMS_MAP_ZOOM_COUNT - 1])
     gms_map_chrome_enabled |= 1u << GMS_MAP_BTN_ZOOM_IN;
   if (gms_map_zoom > GMS_MAP_ZOOMS[0])
     gms_map_chrome_enabled |= 1u << GMS_MAP_BTN_ZOOM_OUT;
@@ -5526,6 +5532,17 @@ gms_click_compass (glui32 link, char *command, size_t size)
  * library's echo of the line is turned off and the line printed here, if
  * the library can do that; otherwise the command follows on a new line.
  */
+/*
+ * A click that is a request to the game and not a command, such as on the
+ * player's own room on the map, still has to answer the game's read of a
+ * line, but should leave no trace: no empty line is echoed, and the game's
+ * answer, a blank line and its prompt, is dropped (see gms_buffer_input()),
+ * so the prompt already on the screen stays.  What was typed at it is held
+ * here and given back to the next line read.
+ */
+static int gms_quiet_request = FALSE;
+static char gms_held_input[256] = "";
+
 static void
 gms_read_line (char *buffer, size_t size)
 {
@@ -5553,7 +5570,9 @@ gms_read_line (char *buffer, size_t size)
 
   if (echo)
     glk_set_echo_line_event (gms_main_window, 0);
-  glk_request_line_event (gms_main_window, buffer, size - 1, 0);
+  snprintf (buffer, size, "%s", gms_held_input);
+  gms_held_input[0] = '\0';
+  glk_request_line_event (gms_main_window, buffer, size - 1, strlen (buffer));
 
   for (;;)
     {
@@ -5638,9 +5657,22 @@ gms_read_line (char *buffer, size_t size)
        * command is built in a second one and copied over afterwards.
        */
       char command[80];
+      event_t cancelled;
 
       snprintf (command, sizeof (command), "%s", buffer);
-      glk_cancel_line_event (gms_main_window, NULL);
+      glk_cancel_line_event (gms_main_window, &cancelled);
+      if (!command[0] && echo)
+        {
+          size_t typed = cancelled.val1 < size - 1 ? cancelled.val1 : size - 1;
+
+          if (typed >= sizeof (gms_held_input))
+            typed = sizeof (gms_held_input) - 1;
+          memcpy (gms_held_input, buffer, typed);
+          gms_held_input[typed] = '\0';
+          gms_quiet_request = TRUE;
+          clicked = FALSE;
+          echo = FALSE;
+        }
       snprintf (buffer, size, "%s", command);
     }
   else
@@ -5665,7 +5697,7 @@ gms_read_line (char *buffer, size_t size)
       glk_set_style (style_Normal);
       glk_put_char ('\n');
     }
-  if (echo)
+  if (echo || gms_quiet_request)
     glk_set_echo_line_event (gms_main_window, 1);
 }
 
@@ -8447,6 +8479,31 @@ gms_buffer_input (void)
    * output.
    */
   gms_status_notify ();
+
+  /*
+   * After a quiet request the game's blank line and prompt are dropped, so
+   * that the prompt it answered stays; anything more it says is printed.
+   */
+  if (gms_quiet_request)
+    {
+      int index, prompts = 0;
+
+      gms_quiet_request = FALSE;
+      for (index = 0; index < gms_output_length; index++)
+        {
+          char c = gms_output_buffer[index];
+
+          if (c == '>')
+            prompts++;
+          else if (c != ' ' && c != '\n')
+            break;
+        }
+      if (index == gms_output_length && prompts <= 1)
+        {
+          gms_output_delete ();
+          gms_output_prompt = TRUE;
+        }
+    }
   gms_output_flush ();
 
   /*

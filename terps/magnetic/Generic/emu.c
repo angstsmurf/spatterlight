@@ -1612,6 +1612,11 @@ static void item_reset(void)
    has its table where native_find_properties() found it. */
 static type32 native_properties;
 
+/* Where a version 5 game, native 68000 code, has its dictionary: it isn't
+   in a file of its own but among the program's data. 0 if not found; see
+   native_find_dictionary(). */
+static type32 native_dictionary;
+
 static type32 object_record(type16 obj)
 {
 	type32 table = version == 5 ? native_properties : properties;
@@ -1783,8 +1788,9 @@ type8 ms_item_icon(type16 item, char *name, type16 size)
 
 type8 ms_item_name(type16 item, char *name, type16 size)
 {
-	type32 i = 0;
+	type32 i = 0, words_length = dict_length;
 	type16 section = 0, word = 1, length = 0;
+	const type8 *words = dict;
 
 	if (version < 4 || item == 0 || size < 2)
 		return 0;
@@ -1800,18 +1806,23 @@ type8 ms_item_name(type16 item, char *name, type16 size)
 			}
 		}
 	}
-	if (!dict)
+	if (version == 5 && native_dictionary)
+	{
+		words = code + native_dictionary;
+		words_length = mem_size - NATIVE_SPARE - native_dictionary;
+	}
+	if (!words)
 		return 0;
 	i = 0;
 	word = 1;
-	while (i < dict_length && section < 6)
+	while (i < words_length && section < 6)
 	{
-		if (dict[i++] == 0x82)
+		if (words[i++] == 0x82)
 			section++;
 	}
-	for (; i < dict_length && dict[i] != 0x82; i++)
+	for (; i < words_length && words[i] != 0x82; i++)
 	{
-		type8 c = dict[i];
+		type8 c = words[i];
 
 		if (word == item)
 		{
@@ -4408,6 +4419,40 @@ static void native_find_properties(void)
 	}
 }
 
+/* The dictionary, for the names of the rooms on the map (ms_item_name()),
+   is found by its look: the longest run of the program's bytes that could
+   all be in it, letters with or without bit 7 set (which ends a word),
+   0x81 (no word) and 0x82 (end of a section), at least 1024 bytes long
+   with at least 6 sections. In Wonderland (Amiga and ST) and the Amiga
+   games of the Collection there is one such run, which starts with the
+   first section, "THE A SOME AN FEW MOST THIS". */
+static void native_find_dictionary(void)
+{
+	type32 i = NATIVE_BASE, end = mem_size - NATIVE_SPARE, best = 0,
+		best_length = 0;
+
+	native_dictionary = 0;
+	while (i < end)
+	{
+		type32 start = i, sections = 0;
+
+		while (i < end && (((code[i] & 0x7f) >= 0x20 && (code[i] & 0x7f) < 0x7f) ||
+			code[i] == 0x81 || code[i] == 0x82))
+		{
+			if (code[i++] == 0x82)
+				sections++;
+		}
+		if (i - start >= 1024 && sections >= 6 && i - start > best_length)
+		{
+			best = start;
+			best_length = i - start;
+		}
+		if (i == start)
+			i++;
+	}
+	native_dictionary = best;
+}
+
 /* Writes the block and the functions into memory. Done once, before the
    copy of memory for restarting is taken. */
 static void native_setup(void)
@@ -4415,6 +4460,7 @@ static void native_setup(void)
 	type32 i;
 
 	native_properties = 0;
+	native_find_dictionary();
 	if (native_amiga_setup())
 		return;
 	native_find_shift();
