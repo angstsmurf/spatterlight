@@ -212,7 +212,7 @@ static void show_items(void)
 
 	for (list = 0; list < 3; list++)
 	{
-		char line[2048], name[64];
+		char line[2048], name[64], icon[16];
 		size_t used = 0;
 		type16 i, count = ms_items((type8)list, items, 64);
 
@@ -223,6 +223,9 @@ static void show_items(void)
 				strcpy(name, "?");
 			used += (size_t)snprintf(line + used, sizeof(line) - used,
 			                         " %u=%s", items[i], name);
+			if (ms_item_icon(items[i], icon, sizeof(icon)))
+				used += (size_t)snprintf(line + used, sizeof(line) - used,
+				                         " (%s)", icon);
 		}
 		if (strcmp(line, last[list]))
 		{

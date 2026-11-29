@@ -509,6 +509,24 @@ type16 ms_items(type8 list, type16 * items, type16 max);
 type8 ms_item_name(type16 item, char * name, type16 size);
 
 /****************************************************************************\
+* Function: ms_item_icon
+*
+* Purpose: Gives the name of the icon the game shows for an object that
+*          ms_items lists, such as "ic168". The icon is a resource of that
+*          name in the map buffer of the loaded game: u16 width, u16
+*          height, u16 data length, all little-endian, then rows of bits,
+*          the leftmost pixel in bit 0 of the first byte; a set bit is ink.
+*
+* Parameter:    type16  item            object number
+*               char    *name           receives the name
+*               type16  size            room in name
+*
+* Return value: 1 if the object has an icon, otherwise 0
+\****************************************************************************/
+
+type8 ms_item_icon(type16 item, char * name, type16 size);
+
+/****************************************************************************\
 * Function: ms_itemschanged
 *
 * Purpose: The game reports that the item list of a window has changed

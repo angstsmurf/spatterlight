@@ -338,7 +338,7 @@ marked *(unverified)* are guesses to be checked first.
         - Open: Amiga Corruption doesn't list the telephone in "examine
           desk" in Hughes' office (DOS: "There is a telephone on it").
           Not known whether the release or the emulation differs.
-        - Open: yes/no prompts echo "Y"; no `[carried/room]` item lists.
+        - Open: yes/no prompts echo "Y".
       - Done 2026-11-28 for the Atari ST Collection v1.02 too (`.st` and
         `.msa`, read by `Generic/st_disk.c`; same loader as the Amiga).
         - The three programs are the Amiga ones byte for byte, except for
@@ -370,7 +370,7 @@ marked *(unverified)* are guesses to be checked first.
           cracks (Hotline on the ST; CSL, Defjam on the Amiga) change a
           few other bytes of the same routine and need nothing.
         - `Scripts/Wonder.rec`, the DOS 1.21 walkthrough, wins 501/501
-          on both. Apart from the version number, the item lists and one
+          on both. Apart from the version number and one
           stray space ("in the cup .") the transcript is the DOS one.
           Hints (`helpee`/`helpxt`) and all 121 pictures load.
         - Tested with the uncracked Amiga disk Two (disks One and Four
@@ -996,7 +996,7 @@ tracing build of `emu.c`:
 ### Tasks
 
 - [x] **Item windows (carried / room items)**, done 2026-11-28 as one text
-      window, without the icons.
+      window; with the icons since 2026-11-29.
   - `emu.c`: before a line is read the game is asked for the lists that are
     out of date and for the name of each thing (requests 4/3, 0x26, 0x22
     `%n`; `item_request()`), without flushing, reseeding or saving an undo
@@ -1006,20 +1006,35 @@ tracing build of `emu.c`:
   - Also on for the Amiga and Atari ST programs (they had no lists before).
     There the object records aren't located, so worn things count as
     carried and the Glk window leaves the Wearing heading out.
-  - `glk.c`: a 20-column text grid at the right of the main window with the
-    headings Carrying, Wearing and Here, redrawn before every input line.
-    Each name is a hyperlink that types `examine NAME`
-    (`gms_items_update()`, `gms_click_item()`).
+  - `glk.c`: a text buffer window, 24 characters wide, at the right of the
+    main window with the headings Carrying, Wearing and Here. It is checked
+    before every input line and redrawn when a list has changed
+    (`gms_items_signature()`). Each name is a hyperlink that types
+    `examine NAME` (`gms_items_update()`, `gms_click_item()`).
+  - **Icons** (Spatterlight only): each thing's icon is a margin image at
+    the left of its name, inside the same hyperlink, so a click on the
+    picture examines the thing too. A flow break after each name puts the
+    next icon below.
+    - `emu.c` keeps the icon name of packet 8 (`ms_item_icon()`).
+    - The loaders put the icon resources into the map buffer beside the
+      map tables (`build_map()`). The names are a letter, `c` and a number:
+      `ic` in Wonderland (207), and in the Collection `fc` for Fish! (143),
+      `gc` for Guild (217) and `ac` for Corruption (176). All are 24×24.
+      Every icon a walkthrough names has a resource.
+    - `gms_item_icon()` writes each icon, the first time it is wanted, as
+      a one-bit BMP (black on white, 96×96) to the end of one temp file,
+      and registers that chunk with `gli_add_resource_from_path()`. It is
+      drawn at 48×48 points. With pictures off (`glk graphics off`) the
+      window lists names only.
+    - Not looked at in the app window yet: the size, and what a list
+      longer than the window does.
   - Off at the start. `glk items on|off`, or the game's own `CARRIED` and
     `ROOM_ITEMS` commands, toggle it. Works in all four Magnetic Windows
     games.
-  - `magtest --items` prints the lists when they change; pinned in the
+  - `magtest --items` prints the lists when they change, each thing with
+    the name of its icon, and `--hotspots` lists the icon resources; pinned in the
     walkthrough transcripts of the manifest.
   - Open:
-    - **Icons.** Glk can only draw them as rectangles in a graphics window
-      (`glk_image_draw` needs Blorb resources). The format is known (see
-      above); the DOS loader does not carry the type-5 `icNNN` yet.
-      Packet 8 names the icon of each thing; `emu.c` drops it for now.
     - A verb menu like the original's: request 0x29 gives the verbs that
       apply. Glk has no menus; a second row of links would do.
     - `glk undo` does not make the game report the exits again, so the
@@ -1113,17 +1128,25 @@ tracing build of `emu.c`:
     - Visited: byte 4 bit 4 of a room's object record (only for records
       whose byte 6 has 0x40; the bit means something else for things).
       It is in game memory, so saves and undo keep it. `ms_room_visited()`.
+      In the Amiga/ST programs (version 5) the same table is in the
+      program's data; `native_find_properties()` in `emu.c` finds it from
+      the lookup routine (`cmp.w #count,d0` ... `mulu.w #14,d0` /
+      `lea table(a4),a0`; Wonderland 1.27: 0x3ef0 into the code, 0x1e4
+      records). Before 2026-11-29 it wasn't found, so the map showed only
+      the current room and worn clothes were listed as carried.
   - `loader_mw.c` `build_map()` passes every `map*` resource on behind its
     name and length; `ms_map_table()` finds one. The Collection has `mapN`
     tiles but no tables, so no map there.
   - `glk.c`: `gms_map_*`, following the original: the whole sheet with the
-    visited rooms of the base level, and over it the bordered pane of the
-    current level (and of the level `maplca` keeps up, if visited). Exit
+    visited rooms of the base level, and over it the pane of the
+    current level (a blank sheet, no border line) (and of the level `maplca` keeps up, if visited). Exit
     lines are drawn once the game has reported the exit (`ms_exits()`
     keeps a mask per room; that is interpreter state, not saved, so after
     a restore rooms without a report show all their exits). Stairs tiles
-    and the three marks as above. A red frame is around the current room
-    (the original outlines and blinks it). Area names are `mapcdt` at the
+    and the three marks as above. The outline of the current room (the
+    outermost pixels of its tile) blinks every half second while a line is
+    read, as in the original; `gms_timer_arrange()` shares the Glk timer
+    with the picture updates. Area names are `mapcdt` at the
     `mapcdo` positions in the rasteriser's 5x7 font, shown once one of the
     area's `mapcdr` rooms is drawn (the original attaches them to those
     rooms too). The sheet is centred if it fits, else the current room is,

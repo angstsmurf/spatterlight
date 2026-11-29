@@ -53,6 +53,9 @@
 
 #if defined (SPATTERLIGHT)
 
+#include <unistd.h>
+#include "gi_blorb.h"
+
 extern glui32 gli_determinism;
 
 #endif
@@ -727,6 +730,16 @@ static int gms_graphics_new_picture = FALSE,
 static int gms_graphics_interpreter = FALSE;
 
 /*
+ * The map blinks the outline of the player's room while a line is read, so
+ * it wants timer events too, but slower ones.  gms_map_blinking is TRUE
+ * while it does, gms_map_blink_on while the outline shows, and
+ * gms_timer_interval is the interval asked of Glk, 0 for no timer.
+ */
+static const glui32 GMS_MAP_BLINK_TIMEOUT = 500;
+static int gms_map_blinking = FALSE, gms_map_blink_on = TRUE;
+static glui32 gms_timer_interval = 0, gms_map_blink_elapsed = 0;
+
+/*
  * Pointer to the two graphics buffers, one the off-screen representation
  * of pixels, and the other tracking on-screen data.  These are temporary
  * graphics malloc'ed memory, and should be free'd on exit.
@@ -801,6 +814,27 @@ gms_graphics_close (void)
 
 
 /*
+ * gms_timer_arrange()
+ *
+ * Ask Glk for the timer events that the picture updates and the map need
+ * between them: the fast ones while a picture is being painted or
+ * animated, else the slow ones while the map blinks, else none.
+ */
+static void
+gms_timer_arrange (void)
+{
+  glui32 interval = gms_graphics_active ? GMS_GRAPHICS_TIMEOUT
+                    : gms_map_blinking ? GMS_MAP_BLINK_TIMEOUT : 0;
+
+  if (interval != gms_timer_interval)
+    {
+      glk_request_timer_events (interval);
+      gms_timer_interval = interval;
+    }
+}
+
+
+/*
  * gms_graphics_start()
  *
  * If graphics enabled, start any background picture update processing.
@@ -813,8 +847,8 @@ gms_graphics_start (void)
       /* If not running, start the updating "thread". */
       if (!gms_graphics_active)
         {
-          glk_request_timer_events (GMS_GRAPHICS_TIMEOUT);
           gms_graphics_active = TRUE;
+          gms_timer_arrange ();
         }
     }
 }
@@ -831,8 +865,8 @@ gms_graphics_stop (void)
   /* If running, stop the updating "thread". */
   if (gms_graphics_active)
     {
-      glk_request_timer_events (0);
       gms_graphics_active = FALSE;
+      gms_timer_arrange ();
     }
 }
 
@@ -2987,17 +3021,28 @@ gms_compass_draw (glui32 width, glui32 height)
 
 
 /*
- * The items window is a text grid at the right of the main window that
+ * The items window is a text buffer at the right of the main window that
  * lists what the player carries and wears and what is in the room, in place
- * of the two icon windows of Magnetic Windows.  The interpreter reads the
- * lists from the game's object table.  Each name is a hyperlink, where the
- * library has them, that examines the thing.
+ * of the two icon windows of Magnetic Windows.  The game gives the lists,
+ * and with each thing the name of its icon.  Where the library can draw it,
+ * the icon stands in the margin with the name beside it; both are a
+ * hyperlink, where the library has them, that examines the thing.
  */
-enum { GMS_ITEMS_WIDTH = 20, GMS_ITEMS_MAX = 64 };
+enum { GMS_ITEMS_WIDTH = 24, GMS_ITEMS_MAX = 64 };
 
 static winid_t gms_items_window = NULL;
 static int gms_items_enabled = FALSE;
 static type16 gms_items_room = 0;
+
+/*
+ * The map tables and the icons of the items window, as the loader gave
+ * them; see loaders.h.
+ */
+static type8 *gms_map = NULL;
+static type32 gms_map_size = 0;
+
+/* What the items window shows, so that it is only redrawn on a change. */
+static glui32 gms_items_shown = 0;
 
 /*
  * The exits the game has reported for each room, for the map, which like
@@ -3042,7 +3087,8 @@ gms_items_arrange (void)
                                               winmethod_Right
                                               | winmethod_Fixed,
                                               GMS_ITEMS_WIDTH,
-                                              wintype_TextGrid, 0);
+                                              wintype_TextBuffer, 0);
+          gms_items_shown = 0;
         }
     }
   else if (gms_items_window)
@@ -3053,80 +3099,314 @@ gms_items_arrange (void)
 }
 
 
+#if defined (SPATTERLIGHT)
+
+/*
+ * The icons are 24 pixels square and one bit deep, which is small on a
+ * modern display.  They are drawn at twice that size, from pictures of
+ * four times the size so that they stay sharp on a display with two pixels
+ * to the point.  Glk draws pictures from files, so each icon is written as
+ * a BMP, the first time it is wanted, to the end of one temporary file that
+ * is kept for the session.
+ */
+enum {
+  GMS_ICON_ZOOM = 2, GMS_ICON_OVERSAMPLE = 2, GMS_ICON_CACHE = 512,
+  GMS_ICON_MAX_SIDE = 64
+};
+
+static struct {
+  char name[9];
+  glui32 image, width, height;
+} gms_icon_cache[GMS_ICON_CACHE];
+static int gms_icon_count = 0;
+static char gms_icon_path[1024];
+
+extern glui32 gli_add_resource_from_path (glui32 usage, const char *path,
+                                          glui32 offset, glui32 length);
+
+
+/*
+ * gms_icon_write()
+ *
+ * Add an icon to the temporary file as a one-bit BMP, black on white,
+ * each pixel of it a square of scale pixels.  Returns the place and the
+ * length of the BMP in the file, or FALSE.
+ */
+static int
+gms_icon_write (const type8 *bits, glui32 width, glui32 height,
+                glui32 row_bytes, glui32 scale,
+                glui32 *offset, glui32 *length)
+{
+  static const type8 palette[8] = { 0xff, 0xff, 0xff, 0, 0, 0, 0, 0 };
+  glui32 out_width = width * scale, out_height = height * scale;
+  glui32 out_row = ((out_width + 31) / 32) * 4;
+  glui32 image_size = out_row * out_height;
+  glui32 file_size = 62 + image_size, x, y;
+  type8 header[54], *row;
+  long start;
+  FILE *stream;
+
+  if (!gms_icon_path[0])
+    {
+      const char *folder = getenv ("TMPDIR");
+      int descriptor;
+
+      if (!folder || !folder[0])
+        folder = "/tmp";
+      snprintf (gms_icon_path, sizeof (gms_icon_path),
+                "%s%smagneticiconsXXXXXX.bmp", folder,
+                folder[strlen (folder) - 1] == '/' ? "" : "/");
+      descriptor = mkstemps (gms_icon_path, 4);
+      if (descriptor < 0)
+        {
+          gms_icon_path[0] = '\0';
+          return FALSE;
+        }
+      close (descriptor);
+    }
+
+  stream = fopen (gms_icon_path, "ab");
+  if (!stream)
+    return FALSE;
+  fseek (stream, 0, SEEK_END);
+  start = ftell (stream);
+  row = calloc (1, out_row);
+  if (start < 0 || !row)
+    {
+      free (row);
+      fclose (stream);
+      return FALSE;
+    }
+
+  memset (header, 0, sizeof (header));
+  header[0] = 'B';
+  header[1] = 'M';
+  header[2] = file_size & 0xff;
+  header[3] = (file_size >> 8) & 0xff;
+  header[4] = (file_size >> 16) & 0xff;
+  header[10] = 62;                      /* where the bitmap starts */
+  header[14] = 40;                      /* size of the info header */
+  header[18] = out_width & 0xff;
+  header[19] = (out_width >> 8) & 0xff;
+  header[22] = out_height & 0xff;
+  header[23] = (out_height >> 8) & 0xff;
+  header[26] = 1;                       /* planes */
+  header[28] = 1;                       /* bits per pixel */
+  header[34] = image_size & 0xff;
+  header[35] = (image_size >> 8) & 0xff;
+  header[36] = (image_size >> 16) & 0xff;
+  header[46] = 2;                       /* colours */
+  fwrite (header, 1, sizeof (header), stream);
+  fwrite (palette, 1, sizeof (palette), stream);
+
+  /* A BMP has its rows from the bottom up and the leftmost pixel on top. */
+  for (y = out_height; y-- > 0;)
+    {
+      const type8 *source = bits + (y / scale) * row_bytes;
+
+      memset (row, 0, out_row);
+      for (x = 0; x < out_width; x++)
+        {
+          glui32 pixel = x / scale;
+
+          if (source[pixel >> 3] & (1 << (pixel & 7)))
+            row[x >> 3] |= 0x80 >> (x & 7);
+        }
+      fwrite (row, 1, out_row, stream);
+    }
+  free (row);
+
+  if (fclose (stream) != 0)
+    return FALSE;
+  *offset = (glui32) start;
+  *length = file_size;
+  return TRUE;
+}
+
+
+/*
+ * gms_item_icon()
+ *
+ * Return the Glk image of the icon of a thing and the size to draw it at,
+ * or 0 if it has none or pictures are off.
+ */
+static glui32
+gms_item_icon (type16 item, glui32 *width, glui32 *height)
+{
+  char name[9];
+  const type8 *data;
+  type32 size;
+  glui32 bits_size, row_bytes, offset, length, image = 0;
+  int index;
+
+  if (!gms_graphics_enabled
+      || !glk_gestalt (gestalt_DrawImage, wintype_TextBuffer)
+      || !ms_item_icon (item, name, sizeof (name)))
+    return 0;
+
+  for (index = 0; index < gms_icon_count; index++)
+    {
+      if (strcmp (gms_icon_cache[index].name, name) == 0)
+        {
+          *width = gms_icon_cache[index].width;
+          *height = gms_icon_cache[index].height;
+          return gms_icon_cache[index].image;
+        }
+    }
+
+  /* An icon is a width, a height and a length, then rows of bits. */
+  data = ms_map_table (gms_map, gms_map_size, name, &size);
+  if (data && size >= 6)
+    {
+      *width = data[0] | (glui32) data[1] << 8;
+      *height = data[2] | (glui32) data[3] << 8;
+      bits_size = data[4] | (glui32) data[5] << 8;
+      row_bytes = *height ? bits_size / *height : 0;
+      if (*width > 0 && *width <= GMS_ICON_MAX_SIDE
+          && *height > 0 && *height <= GMS_ICON_MAX_SIDE
+          && bits_size <= size - 6 && row_bytes * 8 >= *width
+          && gms_icon_write (data + 6, *width, *height, row_bytes,
+                             GMS_ICON_ZOOM * GMS_ICON_OVERSAMPLE,
+                             &offset, &length))
+        image = gli_add_resource_from_path (giblorb_ID_Pict, gms_icon_path,
+                                            offset, length);
+      *width *= GMS_ICON_ZOOM;
+      *height *= GMS_ICON_ZOOM;
+    }
+
+  /* A failure is remembered too, so that it isn't tried again each turn. */
+  if (gms_icon_count < GMS_ICON_CACHE)
+    {
+      strcpy (gms_icon_cache[gms_icon_count].name, name);
+      gms_icon_cache[gms_icon_count].image = image;
+      gms_icon_cache[gms_icon_count].width = *width;
+      gms_icon_cache[gms_icon_count].height = *height;
+      gms_icon_count++;
+    }
+  return image;
+}
+
+#endif
+
+
 /*
  * gms_items_list()
  *
- * Print one list of the items window under a heading, starting at the
- * given row.  Returns the row after the list.  The list of things worn is
- * left out when it is empty: the game lists them with the things carried,
- * and the interpreter can't always tell them apart.
+ * Print one list of the items window under a heading.  The list of things
+ * worn is left out when it is empty: the game lists them with the things
+ * carried, and the interpreter can't always tell them apart.
  */
-static glui32
-gms_items_list (const char *heading, type8 list,
-                glui32 row, glui32 width, glui32 height)
+static void
+gms_items_list (const char *heading, type8 list)
 {
   type16 items[GMS_ITEMS_MAX], count, index;
   int links = gms_compass_links_possible ();
 
   count = ms_items (list, items, GMS_ITEMS_MAX);
   if (count == 0 && list == MS_ITEMS_WORN)
-    return row;
+    return;
 
-  if (row > 0)
-    row++;
-  if (row >= height)
-    return row;
-
-  glk_window_move_cursor (gms_items_window, 0, row++);
   glk_set_style (style_Subheader);
   glk_put_string ((char *) heading);
   glk_set_style (style_Normal);
+  glk_put_char ('\n');
 
-  if (count == 0 && row < height)
-    {
-      glk_window_move_cursor (gms_items_window, 1, row++);
-      glk_put_string ("nothing");
-    }
-  for (index = 0; index < count && row < height; index++)
+  if (count == 0)
+    glk_put_string ("nothing\n");
+  for (index = 0; index < count; index++)
     {
       char name[64];
+      int icon = FALSE;
 
       if (!ms_item_name (items[index], name, sizeof (name)))
         continue;
-      if (width > 1 && strlen (name) > width - 1)
-        name[width - 1] = '\0';
 
-      glk_window_move_cursor (gms_items_window, 1, row++);
       if (links)
         glk_set_hyperlink (items[index]);
+#if defined (SPATTERLIGHT)
+      {
+        glui32 image, width, height;
+
+        /*
+         * The icon has to be the first thing of its line, and the name
+         * goes beside it; the next line starts below the icon.
+         */
+        image = gms_item_icon (items[index], &width, &height);
+        icon = image
+               && glk_image_draw_scaled (gms_items_window, image,
+                                         imagealign_MarginLeft, 0,
+                                         width, height);
+      }
+#endif
       glk_put_string (name);
       if (links)
         glk_set_hyperlink (0);
+      glk_put_char ('\n');
+      if (icon)
+        glk_window_flow_break (gms_items_window);
     }
-  return row;
+  glk_put_char ('\n');
+}
+
+
+/*
+ * gms_items_signature()
+ *
+ * Return a number that changes when the lists of the items window do.
+ */
+static glui32
+gms_items_signature (void)
+{
+  glui32 hash = 2166136261u;
+  type8 list;
+
+  for (list = 0; list < 3; list++)
+    {
+      type16 items[GMS_ITEMS_MAX], count, index;
+
+      count = ms_items (list, items, GMS_ITEMS_MAX);
+      hash = (hash ^ count ^ 0x100) * 16777619u;
+      for (index = 0; index < count; index++)
+        {
+          char name[64];
+          const char *letter;
+
+          hash = (hash ^ items[index]) * 16777619u;
+          if (!ms_item_name (items[index], name, sizeof (name)))
+            continue;
+          for (letter = name; *letter; letter++)
+            hash = (hash ^ (unsigned char) *letter) * 16777619u;
+        }
+    }
+  hash ^= gms_graphics_enabled ? 1 : 0;
+  return hash ? hash : 1;
 }
 
 
 /*
  * gms_items_update()
  *
- * Redraw the items window, if it is open.
+ * Redraw the items window, if it is open and what it lists has changed.
  */
 static void
 gms_items_update (void)
 {
-  glui32 width, height, row = 0;
+  glui32 signature;
 
   if (!gms_items_window)
     return;
 
-  glk_window_get_size (gms_items_window, &width, &height);
+  signature = gms_items_signature ();
+  if (signature == gms_items_shown)
+    return;
+  gms_items_shown = signature;
+
   glk_set_window (gms_items_window);
   glk_window_clear (gms_items_window);
 
-  row = gms_items_list ("Carrying", MS_ITEMS_CARRIED, row, width, height);
-  row = gms_items_list ("Wearing", MS_ITEMS_WORN, row, width, height);
-  gms_items_list ("Here", MS_ITEMS_ROOM, row, width, height);
+  gms_items_list ("Carrying", MS_ITEMS_CARRIED);
+  gms_items_list ("Wearing", MS_ITEMS_WORN);
+  gms_items_list ("Here", MS_ITEMS_ROOM);
 
   glk_set_window (gms_main_window);
 }
@@ -3215,8 +3495,9 @@ ms_exits (const type8 *exits, type8 count, type8 room)
  * program: all levels share one sheet, the level that covers the whole
  * sheet is the base, and any other level is a pane laid over the base
  * around its rooms while the player is on it.  It shows the rooms the
- * player has been to, the exits the game has reported for them, a frame
- * around the current room, and the names of the areas reached so far.
+ * player has been to, the exits the game has reported for them, and the
+ * names of the areas reached so far.  The outline of the current room
+ * blinks while the game waits for a command.
  *
  * Glk can only fill rectangles, so the map is drawn into a surface of the
  * shared rasteriser (common_utils/rgbsurface.h), which also has the font
@@ -3224,7 +3505,7 @@ ms_exits (const type8 *exits, type8 count, type8 room)
  */
 enum {
   GMS_MAP_TILE = 24, GMS_MAP_STEP = 36,
-  GMS_MAP_PERCENT = 40, GMS_MAP_FRAME = 3, GMS_MAP_NOWHERE = 0xffff,
+  GMS_MAP_PERCENT = 40, GMS_MAP_NOWHERE = 0xffff,
   GMS_MAP_ROOMS = 256,
 
   /* The tiles for a room with stairs up, both ways, and down. */
@@ -3234,11 +3515,7 @@ enum {
   GMS_MAP_ACTION_KEEP = 4
 };
 static const glui32 GMS_MAP_PAPER = 0x00ffffff,
-                    GMS_MAP_INK = 0x00000000,
-                    GMS_MAP_HERE = 0x00d00000;
-
-static type8 *gms_map = NULL;
-static type32 gms_map_size = 0;
+                    GMS_MAP_INK = 0x00000000;
 
 static winid_t gms_map_window = NULL;
 static int gms_map_enabled = FALSE;
@@ -3269,8 +3546,11 @@ static rgbsurf_t gms_map_surface = { 0, 0, NULL },
 static int
 gms_map_possible (void)
 {
-  return gms_map && gms_main_window
-         && glk_gestalt (gestalt_Graphics, 0);
+  type32 length;
+
+  /* The buffer has the icons of the item windows too, in every game. */
+  return ms_map_table (gms_map, gms_map_size, "maporg", &length)
+         && gms_main_window && glk_gestalt (gestalt_Graphics, 0);
 }
 
 
@@ -3503,9 +3783,10 @@ gms_map_exit (const type8 *exits, type32 length, int number)
 /*
  * gms_map_tile()
  *
- * Draw the tile of a room with its top left at x, y of the sheet, with a
- * frame around it for the room the player is in.  A room without a tile
- * gets an empty box.
+ * Draw the tile of a room with its top left at x, y of the sheet.  A room
+ * without a tile gets an empty box.  The outline of a tile is its outermost
+ * pixels; for the room the player is in, it is left out while the blink is
+ * in its off half.
  */
 static void
 gms_map_tile (int tile, int x, int y, int here)
@@ -3516,18 +3797,11 @@ gms_map_tile (int tile, int x, int y, int here)
   char name[9];
   int row, column;
 
-  if (x + gms_map_x - GMS_MAP_FRAME >= gms_map_width
-      || x + gms_map_x + GMS_MAP_TILE + GMS_MAP_FRAME <= 0
-      || y + gms_map_y - GMS_MAP_FRAME >= gms_map_height
-      || y + gms_map_y + GMS_MAP_TILE + GMS_MAP_FRAME <= 0)
+  if (x + gms_map_x >= gms_map_width
+      || x + gms_map_x + GMS_MAP_TILE <= 0
+      || y + gms_map_y >= gms_map_height
+      || y + gms_map_y + GMS_MAP_TILE <= 0)
     return;
-
-  if (here)
-    {
-      gms_map_fill (x - GMS_MAP_FRAME, y - GMS_MAP_FRAME,
-                    GMS_MAP_TILE + 2 * GMS_MAP_FRAME,
-                    GMS_MAP_TILE + 2 * GMS_MAP_FRAME, GMS_MAP_HERE);
-    }
 
   snprintf (name, sizeof (name), "map%d", tile);
   data = ms_map_table (gms_map, gms_map_size, name, &length);
@@ -3535,7 +3809,8 @@ gms_map_tile (int tile, int x, int y, int here)
       || gms_map_word (data) != GMS_MAP_TILE
       || gms_map_word (data + 2) != GMS_MAP_TILE)
     {
-      gms_map_fill (x, y, GMS_MAP_TILE, GMS_MAP_TILE, GMS_MAP_INK);
+      gms_map_fill (x, y, GMS_MAP_TILE, GMS_MAP_TILE,
+                    here && !gms_map_blink_on ? paper : ink);
       gms_map_fill (x + 1, y + 1, GMS_MAP_TILE - 2, GMS_MAP_TILE - 2, paper);
       return;
     }
@@ -3556,6 +3831,14 @@ gms_map_tile (int tile, int x, int y, int here)
           if (column > start)
             gms_map_fill (x + start, y + row, column - start, 1, ink);
         }
+    }
+
+  if (here && !gms_map_blink_on)
+    {
+      gms_map_fill (x, y, GMS_MAP_TILE, 1, paper);
+      gms_map_fill (x, y + GMS_MAP_TILE - 1, GMS_MAP_TILE, 1, paper);
+      gms_map_fill (x, y, 1, GMS_MAP_TILE, paper);
+      gms_map_fill (x + GMS_MAP_TILE - 1, y, 1, GMS_MAP_TILE, paper);
     }
 }
 
@@ -3719,8 +4002,8 @@ gms_map_stairs (int room, int tile)
  * gms_map_layer()
  *
  * Draw the visited rooms of a level, the exits reported for them and the
- * names of its areas.  If pane is TRUE the level first gets a bordered
- * sheet of its own over what is there.
+ * names of its areas.  If pane is TRUE the level first gets a blank sheet
+ * of its own over what is there.
  */
 static void
 gms_map_layer (int level, int room, int rooms, int pane)
@@ -3738,11 +4021,7 @@ gms_map_layer (int level, int room, int rooms, int pane)
 
   if (pane && gms_map_extent (origins, levels, rooms, level,
                               &left, &top, &right, &bottom))
-    {
-      gms_map_fill (left, top, right - left, bottom - top, GMS_MAP_INK);
-      gms_map_fill (left + 1, top + 1, right - left - 2, bottom - top - 2,
-                    GMS_MAP_PAPER);
-    }
+    gms_map_fill (left, top, right - left, bottom - top, GMS_MAP_PAPER);
 
   for (index = 1; index <= rooms; index++)
     {
@@ -4025,6 +4304,49 @@ gms_map_update (int lost)
 
 
 /*
+ * gms_map_blink()
+ *
+ * Start or stop blinking the outline of the player's room.  The outline is
+ * left showing when the blinking stops.
+ */
+static void
+gms_map_blink (int blinking)
+{
+  gms_map_blinking = blinking && gms_map_window
+                     && glk_gestalt (gestalt_Timer, 0);
+  gms_map_blink_elapsed = 0;
+  if (!gms_map_blink_on)
+    {
+      gms_map_blink_on = TRUE;
+      gms_map_update (FALSE);
+    }
+  gms_timer_arrange ();
+}
+
+
+/*
+ * gms_map_timeout()
+ *
+ * Called on a timer event: turn the outline of the player's room on or
+ * off if it is time to.
+ */
+static void
+gms_map_timeout (void)
+{
+  if (!gms_map_blinking)
+    return;
+
+  gms_map_blink_elapsed += gms_timer_interval;
+  if (gms_map_blink_elapsed >= GMS_MAP_BLINK_TIMEOUT)
+    {
+      gms_map_blink_elapsed = 0;
+      gms_map_blink_on = !gms_map_blink_on;
+      gms_map_update (FALSE);
+    }
+}
+
+
+/*
  * ms_openwindow()
  *
  * The player asked the game for one of the Magnetic Windows windows.  There
@@ -4155,6 +4477,7 @@ gms_read_line (char *buffer, size_t size)
   gms_items_update ();
   gms_map_arrange ();
   gms_map_update (FALSE);
+  gms_map_blink (TRUE);
 
   mouse = gms_hotspots && gms_graphics_window
           && gms_graphics_are_displayed ()
@@ -4208,6 +4531,7 @@ gms_read_line (char *buffer, size_t size)
 
         case evtype_Timer:
           gms_graphics_timeout ();
+          gms_map_timeout ();
           break;
 
         case evtype_MouseInput:
@@ -4241,6 +4565,8 @@ gms_read_line (char *buffer, size_t size)
       if (clicked || event.type == evtype_LineInput)
         break;
     }
+
+  gms_map_blink (FALSE);
 
   if (clicked)
     {

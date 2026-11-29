@@ -1550,6 +1550,7 @@ static struct
 {
 	type16 object;
 	char name[48];
+	char icon[9];
 } item_list[2][ITEM_LIST_MAX];
 static type16 item_count[2] = {0, 0}, item_asked = 0, item_name_length = 0;
 static type8 item_stale = 3, item_step = 0, item_which = 0, item_naming = 0;
@@ -1562,6 +1563,21 @@ static void item_reset(void)
 	item_naming = 0;
 }
 
+/* Where the record of an object or a room is in memory, or 0. Records are
+   14 bytes each. A game that is a program for the Amiga or the Atari ST
+   has its table where native_find_properties() found it. */
+static type32 native_properties;
+
+static type32 object_record(type16 obj)
+{
+	type32 table = version == 5 ? native_properties : properties;
+	type32 offset = table + 14 * (type32)obj;
+
+	if (!table || !obj || obj > fp_size || offset + 14 > mem_size)
+		return 0;
+	return offset;
+}
+
 /* A character of the name asked for */
 static void item_name_char(type8 c)
 {
@@ -1570,7 +1586,7 @@ static void item_name_char(type8 c)
 }
 
 /* The game sends a list: count things are to follow, or here is one */
-static void item_packet(int first, type16 value)
+static void item_packet(int first, type16 value, const type8 *icon)
 {
 	if (item_step != 2)
 		return;
@@ -1578,6 +1594,12 @@ static void item_packet(int first, type16 value)
 		item_count[item_which] = 0;
 	else if (item_count[item_which] < ITEM_LIST_MAX)
 	{
+		char *name = item_list[item_which][item_count[item_which]].icon;
+		int i;
+
+		for (i = 0; i < 8 && icon[i] > 0x20 && icon[i] < 0x7f; i++)
+			name[i] = (char)icon[i];
+		name[i] = 0;
 		item_list[item_which][item_count[item_which]].object = value;
 		item_list[item_which][item_count[item_which]++].name[0] = 0;
 	}
@@ -1639,9 +1661,8 @@ static type8 item_request(type8 *data, type16 *length)
 /*
  * The things the game lists as carried include the clothes worn. To tell
  * them apart the object's record is read: records are 14 bytes each, and
- * byte 6 says how the object is placed (0x04: worn by the player). Where
- * the game is a program for the Amiga or the Atari ST the records haven't
- * been found, and everything counts as carried.
+ * byte 6 says how the object is placed (0x04: worn by the player). If
+ * the records can't be found, everything counts as carried.
  */
 type16 ms_items(type8 list, type16 *items, type16 max)
 {
@@ -1656,8 +1677,8 @@ type16 ms_items(type8 list, type16 *items, type16 max)
 
 		if (!which)
 		{
-			type32 offset = (type32)properties + 14 * (type32)obj;
-			int worn = properties && obj <= fp_size && offset + 14 <= mem_size
+			type32 offset = object_record(obj);
+			int worn = offset
 				&& code[offset + 6] == 0x04;
 
 			if (worn != (list == MS_ITEMS_WORN))
@@ -1674,6 +1695,27 @@ type16 ms_items(type8 list, type16 *items, type16 max)
  * that each end with 0x82. A word ends with a character that has bit 7 set;
  * 0x81 stands for a missing word. Section 6 has the nouns, in object order.
  */
+type8 ms_item_icon(type16 item, char *name, type16 size)
+{
+	type16 i, j;
+
+	if (size < 2)
+		return 0;
+	for (i = 0; i < 2; i++)
+	{
+		for (j = 0; j < item_count[i]; j++)
+		{
+			if (item_list[i][j].object == item && item_list[i][j].icon[0])
+			{
+				strncpy(name, item_list[i][j].icon, size - 1);
+				name[size - 1] = 0;
+				return 1;
+			}
+		}
+	}
+	return 0;
+}
+
 type8 ms_item_name(type16 item, char *name, type16 size)
 {
 	type32 i = 0;
@@ -1745,9 +1787,9 @@ type8 ms_request(type8 code, const type8 *data, type16 length)
 
 type8 ms_room_visited(type16 room)
 {
-	type32 p = properties + 14UL * room;
+	type32 p = object_record(room);
 
-	if (version != 4 || !properties || !room || room > fp_size || p + 6 >= mem_size)
+	if (version < 4 || !p)
 		return 0;
 	return (type8)((code[p + 6] & 0x40) && (code[p + 4] & 0x10));
 }
@@ -3822,11 +3864,11 @@ static void command_packet(type32 a1reg)
 		break;
 
 	case 9: /* A list of things follows: how many */
-		item_packet(1, 0);
+		item_packet(1, 0, 0);
 		break;
 
 	case 8: /* A thing of the list: the object, then the name of its icon */
-		item_packet(0, read_w(code + a1reg + 4));
+		item_packet(0, read_w(code + a1reg + 4), code + a1reg + 6);
 		break;
 
 	case 10: /* Open window commands */
@@ -4053,12 +4095,39 @@ static void native_patch_password(void)
 	}
 }
 
+/* The table of object records is found from the routine that looks one
+   up: `cmp.w #count,d0` ... `mulu.w #14,d0` / `lea table(a4),a0` /
+   `adda.l d0,a0`, where a4 is 0x7000 past the start of the code. */
+static void native_find_properties(void)
+{
+	type32 i, j;
+
+	native_properties = 0;
+	for (i = NATIVE_BASE + 32; i + 8 <= mem_size - NATIVE_SPARE; i += 2)
+	{
+		if (read_l(code + i) != 0xc0fc000e || read_w(code + i + 4) != 0x41ec ||
+			read_w(code + i + 8) != 0xd1c0)
+			continue;
+		for (j = i - 4; j >= i - 32; j -= 2)
+		{
+			if (read_w(code + j) == 0xb07c)
+			{
+				fp_size = read_w(code + j + 2);
+				native_properties = NATIVE_BASE + 0x7000 +
+					(type32)(type16s)read_w(code + i + 6);
+				return;
+			}
+		}
+	}
+}
+
 /* Writes the block and the functions into memory. Done once, before the
    copy of memory for restarting is taken. */
 static void native_setup(void)
 {
 	type32 i;
 
+	native_properties = 0;
 	if (native_amiga_setup())
 		return;
 	native_find_shift();
@@ -4070,6 +4139,7 @@ static void native_setup(void)
 	}
 	native_patch_random();
 	native_patch_password();
+	native_find_properties();
 }
 
 static void native_save_undo(void)
