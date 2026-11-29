@@ -383,8 +383,36 @@ static int ms_stream_seek(struct ms_stream *s, type32 offset)
 
 const type8s undo_ok[] = "\n[Previous turn undone.]";
 const type8s undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
-type32 undo_regs[2][18], undo_pc, undo_size;
-type8 *undo[2] = {0, 0}, undo_stat[2] = {0, 0};
+type32 undo_pc, undo_size;
+
+/* Undo goes back any number of turns, up to UNDO_LEVELS of them and
+   UNDO_BYTES of storage. undo_top is a copy of the game's memory as it was
+   when the game last asked for a command, if undo_have_top. Each level
+   under it is kept as the parts of memory that differed from the state
+   that came after it (see undo_diff()), which is little for most turns,
+   with the registers that go with it. The levels are a ring: undo_first is
+   the oldest of undo_count. */
+enum { UNDO_LEVELS = 100 };
+#define UNDO_BYTES (16L * 1024 * 1024)
+
+struct undo_cpu
+{
+	type32 d[8], a[8], pc, i_count; /* i_count: versions before 5 */
+	type32 other_sp;                /* this and sr: version 5 */
+	type16 sr;
+};
+
+static struct undo_level
+{
+	type8 *diff;
+	type32 size;
+	struct undo_cpu cpu;
+} undo_levels[UNDO_LEVELS];
+static type8 *undo_top = 0, undo_have_top = 0;
+static struct undo_cpu undo_top_cpu;
+static int undo_first = 0, undo_count = 0;
+static type32 undo_bytes = 0;
+static void undo_clear(void);
 static void item_reset(void);
 type16 gfxtable = 0, table_dist = 0;
 type16 v4_id = 0, next_table = 1;
@@ -451,16 +479,11 @@ static void native_reset(void);
 static type8 native_run(void);
 
 /* The processor of a game in 68000 machine code, and its registers for
-   undo: they go with the copies of memory in undo[]. */
+   undo are in struct undo_cpu. */
 static struct m68k native_cpu;
 static type8 native_started;
 static type8 native_amiga; /* see native_amiga_call() */
 
-static struct
-{
-	type32 d[8], a[8], pc, other_sp;
-	type16 sr;
-} native_undo[2];
 
 
 #if defined (SPATTERLIGHT)
@@ -583,13 +606,12 @@ void ms_freemem(void)
 		free(string3);
 	if (dict)
 		free(dict);
-	if (undo[0])
-		free(undo[0]);
-	if (undo[1])
-		free(undo[1]);
+	undo_clear();
+	if (undo_top)
+		free(undo_top);
 	if (restart)
 		free(restart);
-	code = string = string2 = string3 = dict = undo[0] = undo[1] = restart = 0;
+	code = string = string2 = string3 = dict = undo_top = restart = 0;
 	if (gfx_data)
 		free(gfx_data);
 	if (gfx_buf)
@@ -869,7 +891,7 @@ static type8 ms_restart(void)
 	if (!restart)
 		return 0;
 	memcpy(code, restart, undo_size);
-	undo_stat[0] = undo_stat[1] = 0;
+	undo_clear();
 	item_reset();
 	ms_showpic(0, 0);
 
@@ -959,7 +981,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 	type8 ok = 0;
 
 	ms_stop();
-	undo_stat[0] = undo_stat[1] = 0;
+	undo_clear();
 	item_reset();
 	ms_seed((type32)time(0));
 
@@ -1015,7 +1037,7 @@ static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
 		if (!(string = malloc(string_size)))
 			goto fail_free;
 	}
-	if (!(undo[0] = malloc(undo_size)) || !(undo[1] = malloc(undo_size)))
+	if (!(undo_top = malloc(undo_size)))
 		goto fail_free;
 	if (version == 5)
 	{
@@ -1794,6 +1816,48 @@ type8 ms_room_visited(type16 room)
 	return (type8)((code[p + 6] & 0x40) && (code[p + 4] & 0x10));
 }
 
+/* The width that the pictures of a Magnetic Windows game are scaled for,
+   read from the header of each picture; 0 for other games, or if none can
+   be read. In Wonderland it is that of the picture of the first room, the
+   river bank (262; most are narrower and a few wider, up to 289). The
+   games of the Collection have nearly all their pictures at one width, 256
+   or a few pixels more, and there it is that of the widest. */
+type16 ms_picture_standard_width(void)
+{
+	type32 pos;
+	type16 widest = 0;
+	int i;
+
+	if (gfx_ver != 2 || !gfx2_hdr)
+		return 0;
+	for (pos = 0; pos + 16 <= gfx2_hsize; pos += 16)
+	{
+		type32 offset = read_l(gfx2_hdr + pos + 8);
+		type32 length = read_l(gfx2_hdr + pos + 12);
+		type8 size[4];
+		type16 width;
+
+		if (offset == 0 || length < 48)
+			continue;
+		if (ms_stream_seek(&gfx_stream, offset + 42) != 0 ||
+			ms_stream_read(&gfx_stream, size, 4) != 4)
+			continue;
+		width = read_w2(size);
+		if (width == 0 || width > 1024 || read_w2(size + 2) == 0)
+			continue;
+		for (i = 0; i < 5; i++)
+		{
+			if (tolower(gfx2_hdr[pos + i]) != "bank"[i])
+				break;
+		}
+		if (i == 5)
+			return width;
+		if (width > widest)
+			widest = width;
+	}
+	return widest;
+}
+
 const char *ms_picture_name(type32 pic)
 {
 	if (gfx_buf && gfx_ver == 2 && pic < mem_size)
@@ -2054,65 +2118,200 @@ type8 *sound_extract(type8s * name, type32 * length, type16 * tempo)
 	return 0;
 }
 
-void save_undo(void)
+/* Forgets every state kept for undo. */
+static void undo_clear(void)
 {
-	type8 *tmp, i;
-	type32 tmp32;
-
-	tmp = undo[0];	/* swap buffers */
-	undo[0] = undo[1];
-	undo[1] = tmp;
-
-	for (i = 0; i < 18; i++)
+	while (undo_count)
 	{
-		tmp32 = undo_regs[0][i];
-		undo_regs[0][i] = undo_regs[1][i];
-		undo_regs[1][i] = tmp32;
+		free(undo_levels[undo_first].diff);
+		undo_levels[undo_first].diff = 0;
+		undo_first = (undo_first + 1) % UNDO_LEVELS;
+		undo_count--;
 	}
-
-	memcpy(undo[1], code, undo_size);
-	for (i = 0; i < 8; i++)
-	{
-		undo_regs[1][i] = dreg[i];
-		undo_regs[1][8 + i] = areg[i];
-	}
-	undo_regs[1][16] = i_count;
-	undo_regs[1][17] = pc;	/* status flags intentionally omitted */
-
-	undo_stat[0] = undo_stat[1];
-	undo_stat[1] = 1;
+	undo_first = 0;
+	undo_bytes = 0;
+	undo_have_top = 0;
 }
 
-type8 ms_undo(void)
+/* Forgets the oldest state. */
+static void undo_drop(void)
 {
-	type8 i;
+	free(undo_levels[undo_first].diff);
+	undo_levels[undo_first].diff = 0;
+	undo_bytes -= undo_levels[undo_first].size;
+	undo_first = (undo_first + 1) % UNDO_LEVELS;
+	undo_count--;
+}
 
-	ms_flush();
-	if (!undo_stat[0])
-		return 0;
+/* Writes to out what it takes to make the older of two copies of memory
+   from the newer: for each stretch that differs, the count of bytes before
+   it that are the same, its length, and its bytes in the older copy. A
+   stretch runs on over fewer than eight equal bytes, so that the result is
+   never much larger than the memory. Returns the size; without out only
+   that. */
+static type32 undo_diff(const type8 *older, const type8 *newer, type8 *out)
+{
+	type32 pos = 0, size = 0;
 
-	item_stale = 3;
-	undo_stat[0] = undo_stat[1] = 0;
-	memcpy(code, undo[0], undo_size);
+	while (pos < undo_size)
+	{
+		type32 same = pos, start, end, length;
+
+		while (pos < undo_size && older[pos] == newer[pos])
+			pos++;
+		if (pos == undo_size)
+			break;
+		same = pos - same;
+		start = end = pos;
+		while (pos < undo_size)
+		{
+			type32 run = pos;
+
+			if (older[pos] != newer[pos])
+			{
+				end = ++pos;
+				continue;
+			}
+			while (run < undo_size && run - pos < 8 && older[run] == newer[run])
+				run++;
+			if (run - pos >= 8 || run == undo_size)
+				break;
+			pos = run;
+		}
+		length = end - start;
+		if (out)
+		{
+			memcpy(out + size, &same, 4);
+			memcpy(out + size + 4, &length, 4);
+			memcpy(out + size + 8, older + start, length);
+		}
+		size += 8 + length;
+		pos = end;
+	}
+	return size;
+}
+
+/* Turns a copy of memory into the older one that a diff was made from. */
+static void undo_patch(type8 *memory, const type8 *diff, type32 size)
+{
+	type32 pos = 0, at = 0;
+
+	while (size - pos >= 8)
+	{
+		type32 same, length;
+
+		memcpy(&same, diff + pos, 4);
+		memcpy(&length, diff + pos + 4, 4);
+		at += same;
+		if (length > size - pos - 8 || at > undo_size || length > undo_size - at)
+			return;
+		memcpy(memory + at, diff + pos + 8, length);
+		at += length;
+		pos += 8 + length;
+	}
+}
+
+/* Keeps the state of the game, which is about to ask for a command, for
+   undo to come back to. */
+void save_undo(void)
+{
+	struct undo_cpu cpu;
+	int i;
+
+	memset(&cpu, 0, sizeof cpu);
 	if (version == 5)
 	{
 		for (i = 0; i < 8; i++)
 		{
-			native_cpu.d[i] = native_undo[0].d[i];
-			native_cpu.a[i] = native_undo[0].a[i];
+			cpu.d[i] = native_cpu.d[i];
+			cpu.a[i] = native_cpu.a[i];
 		}
-		native_cpu.pc = native_undo[0].pc;
-		native_cpu.other_sp = native_undo[0].other_sp;
-		native_cpu.sr = native_undo[0].sr;
+		cpu.pc = native_cpu.pc;
+		cpu.other_sp = native_cpu.other_sp;
+		cpu.sr = native_cpu.sr;
+	}
+	else
+	{
+		for (i = 0; i < 8; i++)
+		{
+			cpu.d[i] = dreg[i];
+			cpu.a[i] = areg[i];
+		}
+		cpu.i_count = i_count;
+		cpu.pc = pc;	/* status flags intentionally omitted */
+	}
+
+	if (undo_have_top)
+	{
+		/* The state before this one goes under it. */
+		type32 size = undo_diff(undo_top, code, 0);
+		type8 *diff = malloc(size ? size : 1);
+
+		if (!diff)
+			undo_clear();
+		else
+		{
+			struct undo_level *level;
+
+			if (undo_count == UNDO_LEVELS)
+				undo_drop();
+			undo_diff(undo_top, code, diff);
+			level = &undo_levels[(undo_first + undo_count) % UNDO_LEVELS];
+			level->diff = diff;
+			level->size = size;
+			level->cpu = undo_top_cpu;
+			undo_count++;
+			undo_bytes += size;
+			while (undo_count > 1 && undo_bytes > UNDO_BYTES)
+				undo_drop();
+		}
+	}
+	memcpy(undo_top, code, undo_size);
+	undo_top_cpu = cpu;
+	undo_have_top = 1;
+}
+
+/* Takes the game back to where it asked for the command before the last
+   one. It asks again from there, which keeps that state anew, so the state
+   is taken off here and each further undo goes one turn further back. */
+type8 ms_undo(void)
+{
+	struct undo_level *level;
+	int i;
+
+	ms_flush();
+	if (!undo_have_top || !undo_count)
+		return 0;
+
+	item_stale = 3;
+	level = &undo_levels[(undo_first + undo_count - 1) % UNDO_LEVELS];
+	undo_patch(undo_top, level->diff, level->size);
+	memcpy(code, undo_top, undo_size);
+	free(level->diff);
+	level->diff = 0;
+	undo_bytes -= level->size;
+	undo_count--;
+	undo_have_top = 0;
+
+	if (version == 5)
+	{
+		for (i = 0; i < 8; i++)
+		{
+			native_cpu.d[i] = level->cpu.d[i];
+			native_cpu.a[i] = level->cpu.a[i];
+		}
+		native_cpu.pc = level->cpu.pc;
+		native_cpu.other_sp = level->cpu.other_sp;
+		native_cpu.sr = level->cpu.sr;
 		return 1;
 	}
 	for (i = 0; i < 8; i++)
 	{
-		dreg[i] = undo_regs[0][i];
-		areg[i] = undo_regs[0][8 + i];
+		dreg[i] = level->cpu.d[i];
+		areg[i] = level->cpu.a[i];
 	}
-	i_count = undo_regs[0][16];
-	pc = undo_regs[0][17];	/* status flags intentionally omitted */
+	i_count = level->cpu.i_count;
+	pc = level->cpu.pc;	/* status flags intentionally omitted */
 	return 1;
 }
 
@@ -4142,27 +4341,6 @@ static void native_setup(void)
 	native_find_properties();
 }
 
-static void native_save_undo(void)
-{
-	type8 *tmp = undo[0];
-	int i;
-
-	undo[0] = undo[1];
-	undo[1] = tmp;
-	native_undo[0] = native_undo[1];
-	memcpy(undo[1], code, undo_size);
-	for (i = 0; i < 8; i++)
-	{
-		native_undo[1].d[i] = native_cpu.d[i];
-		native_undo[1].a[i] = native_cpu.a[i];
-	}
-	native_undo[1].pc = native_cpu.pc;
-	native_undo[1].other_sp = native_cpu.other_sp;
-	native_undo[1].sr = native_cpu.sr;
-	undo_stat[0] = undo_stat[1];
-	undo_stat[1] = 1;
-}
-
 /* Reads a line for the game, or a request that takes a line's place: then
    kind isn't 0. The length counts the end of a line. Returns 0 if the game
    must stop where it is, with the call still to be made: either the
@@ -4192,7 +4370,7 @@ static int native_get_line(type8 line[256], type32 *line_length, type32 *line_ki
 	/* The state to come back to is that of the game about to ask for
 	   the line before this one. */
 	if (command)
-		native_save_undo();
+		save_undo();
 	for (;;)
 	{
 		c = ms_getchar(1);

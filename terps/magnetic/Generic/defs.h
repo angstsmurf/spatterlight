@@ -455,6 +455,20 @@ void ms_exits(const type8 * exits, type8 count, type8 room);
 type8 ms_openwindow(type8 window);
 
 /****************************************************************************\
+* Function: ms_picture_standard_width
+*
+* Purpose: Gives the width to scale the pictures of a Magnetic Windows game
+*          for. They come in many sizes, and a port can show them all at
+*          the scale at which a picture of this width fits, but for the few
+*          wider ones. It is the width of Wonderland's first picture, and
+*          of the widest picture in the other games.
+*
+* Return value: the width in pixels, or 0 for a game with numbered pictures
+\****************************************************************************/
+
+type16 ms_picture_standard_width(void);
+
+/****************************************************************************\
 * Function: ms_picture_name
 *
 * Purpose: Gives the name of a picture of a Magnetic Windows game.

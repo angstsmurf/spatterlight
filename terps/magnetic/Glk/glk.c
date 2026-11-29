@@ -1449,10 +1449,27 @@ gms_graphics_position_picture (winid_t glk_window,
   /* Pick the largest integer scale that still fits the image horizontally —
    * same idea as OptimalPictureSize() in scott_display.c, but width-only
    * since the height is what we're resizing the window to match. Skip if the
-   * user pinned the scale with -sc. */
+   * user pinned the scale with -sc.
+   *
+   * The pictures of a Magnetic Windows game come in many sizes (Wonderland's
+   * are from 68 to 289 pixels wide). They get the scale at which a picture
+   * of the game's standard width fits, that of Wonderland's first room; a
+   * small picture blown up to the width of the window would have coarser
+   * pixels than the others, and be so tall as to leave little room for the
+   * text. Only a picture wider than the standard gets smaller pixels. */
   if (!gms_graphics_pixel_user_set)
     {
-      int optimal_pixel = window_width / width;
+      static type16 standard = 0;
+      static int standard_known = FALSE;
+      int optimal_pixel;
+
+      /* Ask once: the answer is read from the graphics file. */
+      if (!standard_known)
+        {
+          standard = ms_picture_standard_width ();
+          standard_known = TRUE;
+        }
+      optimal_pixel = window_width / (standard > width ? standard : width);
       if (optimal_pixel < 1)
         optimal_pixel = 1;
       gms_graphics_pixel = optimal_pixel;
@@ -7018,7 +7035,8 @@ gms_command_help (const char *command)
 
   else if (matched->handler == gms_command_undo)
     {
-      gms_normal_string ("Undoes a single game turn.\n\nEquivalent to the"
+      gms_normal_string ("Undoes a single game turn; give it again to go"
+                         " back further.\n\nEquivalent to the"
                          " standalone game 'undo' command.\n");
     }
 
