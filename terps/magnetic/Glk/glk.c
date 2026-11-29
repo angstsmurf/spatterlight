@@ -2296,6 +2296,13 @@ gms_graphics_timeout (void)
   gms_graphics_paint_everything (gms_graphics_window, palette, off_screen,
        x_offset, y_offset,
                                  gms_graphics_width, gms_graphics_height);
+
+  /*
+   * The whole picture is now on screen.  Keep the on-screen buffer in step,
+   * as the region painter does: when an animation ends it becomes the final
+   * frame, and left at the unused value it would repaint black.
+   */
+  memcpy (on_screen, off_screen, picture_size * sizeof (*on_screen));
 #endif
 
   /*
@@ -2412,7 +2419,6 @@ ms_showpic (type32 picture, type8 mode)
   type16 width, height, palette[GMS_PALETTE_SIZE];
   long picture_bytes;
   glui32 crc;
-
   /* See if the mode indicates no graphics. */
   if (mode == 0)
     {
@@ -3612,7 +3618,6 @@ static glui32 gms_map_paper = 0x00ffffff,
 static winid_t gms_map_window = NULL;
 static int gms_map_enabled = FALSE;
 
-/* Where the sheet's origin falls in the window, and the window's size. */
 /*
  * The levels drawn, from the bottom up, for finding the room at a click:
  * the panes that are up.
@@ -3630,8 +3635,43 @@ static type8 gms_map_pane_shown[GMS_MAP_LEVELS],
              gms_map_pane_order[GMS_MAP_LEVELS];
 static int gms_map_pane_level = -1;
 
+/*
+ * Where the sheet's origin falls in the window, in pixels, and the window's
+ * size.  A point u of the sheet is at gms_map_x + u * gms_map_zoom /
+ * GMS_MAP_TILE: gms_map_zoom is how many pixels wide a tile is drawn, the
+ * original's GMS_MAP_TILE at the most, where the map is as the original
+ * draws it.  Zoomed out the tiles are empty boxes; see gms_map_tile().
+ */
 static int gms_map_x = 0, gms_map_y = 0,
            gms_map_width = 0, gms_map_height = 0;
+static int gms_map_zoom = GMS_MAP_TILE;
+
+/*
+ * The view: while following, the player's room is kept in the middle (as
+ * far as the sheet's edges allow); a pan stops that until the player goes
+ * to another room.  The point of the sheet in the middle of the view, and
+ * the room the view last followed.
+ */
+static int gms_map_follow = TRUE, gms_map_followed = 0;
+static int gms_map_center_x = 0, gms_map_center_y = 0;
+
+/*
+ * The pan and zoom buttons, as Scarier's map has them (see
+ * terps/scarier/map/map_layout.cpp, where these are drawn the same way): a
+ * row at the top right of the window, over a strip of it the map is kept
+ * out of.  There are no buttons, and no strip, where the library has no
+ * mouse input for the window.
+ */
+enum {
+  GMS_MAP_BTN_PAN_L, GMS_MAP_BTN_PAN_R, GMS_MAP_BTN_PAN_U, GMS_MAP_BTN_PAN_D,
+  GMS_MAP_BTN_ZOOM_IN, GMS_MAP_BTN_ZOOM_OUT, GMS_MAP_BTN_COUNT,
+  GMS_MAP_BTN_NONE = -1,
+
+  GMS_MAP_BTN_SIZE = 14, GMS_MAP_BTN_PAD = 3, GMS_MAP_BTN_ALPHA = 230,
+  GMS_MAP_CHROME_H = 20
+};
+static int gms_map_chrome_h = 0;
+static unsigned int gms_map_chrome_enabled = 0;
 
 /*
  * The surface being drawn, and the one the window shows.  The second has no
@@ -3703,17 +3743,59 @@ gms_map_word (const type8 *table)
 
 
 /*
+ * gms_map_scale()
+ *
+ * Return a length of the sheet in pixels at the zoom, rounded down.
+ */
+static int
+gms_map_scale (int length)
+{
+  long scaled = (long) length * gms_map_zoom;
+
+  /* Rounded down for negative lengths too, so that no pixel is drawn twice. */
+  if (scaled < 0)
+    return (int) -((-scaled + GMS_MAP_TILE - 1) / GMS_MAP_TILE);
+  return (int) (scaled / GMS_MAP_TILE);
+}
+
+
+/*
+ * gms_map_px()
+ * gms_map_py()
+ *
+ * Return where a point of the sheet is in the window.
+ */
+static int
+gms_map_px (int x)
+{
+  return gms_map_x + gms_map_scale (x);
+}
+
+static int
+gms_map_py (int y)
+{
+  return gms_map_y + gms_map_scale (y);
+}
+
+
+/*
  * gms_map_fill()
  *
- * Fill a rectangle given in sheet coordinates.
+ * Fill a rectangle given in sheet coordinates.  Zoomed out, a rectangle
+ * that is not empty still gets at least a pixel each way, so that lines
+ * and the pixels of pictures do not vanish.
  */
 static void
 gms_map_fill (int x, int y, int width, int height, glui32 color)
 {
-  x += gms_map_x;
-  y += gms_map_y;
-  rgbsurf_fill_rect (&gms_map_surface, x, y, x + width, y + height,
-                     color, 255);
+  int x0 = gms_map_px (x), y0 = gms_map_py (y),
+      x1 = gms_map_px (x + width), y1 = gms_map_py (y + height);
+
+  if (width > 0 && x1 <= x0)
+    x1 = x0 + 1;
+  if (height > 0 && y1 <= y0)
+    y1 = y0 + 1;
+  rgbsurf_fill_rect (&gms_map_surface, x0, y0, x1, y1, color, 255);
 }
 
 
@@ -3752,18 +3834,28 @@ gms_map_text (const char *text, size_t length, int x, int y)
     }
   gms_map_area_width = width;
   gms_map_area_height = font->h + 1;
-  if (gms_map_measuring)
+
+  /* Zoomed out, letters would be a smudge: the map shows only the boxes. */
+  if (gms_map_measuring || gms_map_zoom != GMS_MAP_TILE)
     return;
   gms_map_fill (x - 1, y - 1, width + 1, font->h + 2, gms_map_paper);
 
-  x += gms_map_x;
-  y += gms_map_y;
+  /* Pixel by pixel, as rgbsurf_draw_glyph() does, but scaled with the map. */
   for (index = 0; index < length; index++)
     {
       unsigned char c = (unsigned char) text[index];
-      int columns = rgbsurf_glyph_cols (font, c);
+      int columns = rgbsurf_glyph_cols (font, c), row, column;
 
-      rgbsurf_draw_glyph (&gms_map_surface, font, c, x, y, gms_map_ink, 255);
+      for (row = 0; c >= 32 && c <= 126 && row < font->h; row++)
+        {
+          unsigned char bits = font->rows[(c - 32) * font->h + row];
+
+          for (column = 0; column < font->w; column++)
+            {
+              if (bits & (1 << column))
+                gms_map_fill (x + column, y + row, 1, 1, gms_map_ink);
+            }
+        }
       x += (columns ? columns : font->w / 2) + 1;
     }
 }
@@ -3877,7 +3969,9 @@ gms_map_bitmap (const char *name, int x, int y, glui32 color)
     return FALSE;
   gms_map_area_width = width;
   gms_map_area_height = height;
-  if (gms_map_measuring)
+
+  /* Zoomed out, the pictures can't be made smaller and stay readable. */
+  if (gms_map_measuring || gms_map_zoom != GMS_MAP_TILE)
     return TRUE;
 
   /* Each run of set bits in each row. */
@@ -3988,10 +4082,19 @@ gms_map_tile (int tile, int x, int y, int here)
    * colours of the rest of the map.
    */
   const glui32 paper = 0x00ffffff, ink = 0x00000000;
-  const type8 *data;
+  const type8 *data = NULL;
   type32 length;
   char name[16];
   int dark;
+
+  /*
+   * The tile in pixels.  The outlines are a pixel wide at any zoom, so they
+   * are drawn in pixels; at the full size that is the same as on the sheet.
+   */
+  int left = gms_map_px (x), top = gms_map_py (y),
+      right = gms_map_px (x + GMS_MAP_TILE),
+      bottom = gms_map_py (y + GMS_MAP_TILE);
+  const rgbsurf_t *surface = &gms_map_surface;
 
   /*
    * On a dark map the black outline of a tile can't be seen, and neither
@@ -4004,38 +4107,42 @@ gms_map_tile (int tile, int x, int y, int here)
   if (here && dark)
     {
       if (gms_map_blink_on)
-        gms_map_fill (x - 1, y - 1, GMS_MAP_TILE + 2, GMS_MAP_TILE + 2,
-                      gms_map_ink);
+        rgbsurf_fill_rect (surface, left - 1, top - 1, right + 1, bottom + 1,
+                           gms_map_ink, 255);
       here = FALSE;
     }
 
-  if (x + gms_map_x >= gms_map_width
-      || x + gms_map_x + GMS_MAP_TILE <= 0
-      || y + gms_map_y >= gms_map_height
-      || y + gms_map_y + GMS_MAP_TILE <= 0)
+  if (left >= gms_map_width || right <= 0
+      || top >= gms_map_height || bottom <= 0)
     return;
 
+  /*
+   * The pictures can't be made smaller and stay readable, so zoomed out a
+   * room is an empty box, as one without a tile is.
+   */
   snprintf (name, sizeof (name), "map%d", tile);
-  data = ms_map_table (gms_map, gms_map_size, name, &length);
+  if (gms_map_zoom == GMS_MAP_TILE)
+    data = ms_map_table (gms_map, gms_map_size, name, &length);
   if (!data || length < 6 + 3 * GMS_MAP_TILE
       || gms_map_word (data) != GMS_MAP_TILE
       || gms_map_word (data + 2) != GMS_MAP_TILE)
     {
-      gms_map_fill (x, y, GMS_MAP_TILE, GMS_MAP_TILE,
-                    here && !gms_map_blink_on ? paper : ink);
-      gms_map_fill (x + 1, y + 1, GMS_MAP_TILE - 2, GMS_MAP_TILE - 2, paper);
+      rgbsurf_fill_rect (surface, left, top, right, bottom,
+                         here && !gms_map_blink_on ? paper : ink, 255);
+      rgbsurf_fill_rect (surface, left + 1, top + 1, right - 1, bottom - 1,
+                         paper, 255);
       return;
     }
 
-  gms_map_fill (x, y, GMS_MAP_TILE, GMS_MAP_TILE, paper);
+  rgbsurf_fill_rect (surface, left, top, right, bottom, paper, 255);
   gms_map_bitmap (name, x, y, ink);
 
   if (here && !gms_map_blink_on)
     {
-      gms_map_fill (x, y, GMS_MAP_TILE, 1, paper);
-      gms_map_fill (x, y + GMS_MAP_TILE - 1, GMS_MAP_TILE, 1, paper);
-      gms_map_fill (x, y, 1, GMS_MAP_TILE, paper);
-      gms_map_fill (x + GMS_MAP_TILE - 1, y, 1, GMS_MAP_TILE, paper);
+      rgbsurf_fill_rect (surface, left, top, right, top + 1, paper, 255);
+      rgbsurf_fill_rect (surface, left, bottom - 1, right, bottom, paper, 255);
+      rgbsurf_fill_rect (surface, left, top, left + 1, bottom, paper, 255);
+      rgbsurf_fill_rect (surface, right - 1, top, right, bottom, paper, 255);
     }
 }
 
@@ -4049,12 +4156,12 @@ gms_map_tile (int tile, int x, int y, int here)
  * instead, which is how the Collection furnishes its maps.
  *
  * If bounds is not NULL nothing is drawn: it is four numbers, the left, top,
- * right and bottom of a rectangle, which is widened to hold all the names
- * and pictures of the level, reached or not.
+ * right and bottom of a rectangle, which is widened to hold the names and
+ * pictures of the level, all of them if all is TRUE or else the reached ones.
  */
 static void
 gms_map_areas (const type8 *levels, int rooms, int room, int level,
-               int *bounds)
+               int *bounds, int all)
 {
   const type8 *names, *lists, *places;
   type32 names_length, lists_length, places_length, pos = 0;
@@ -4080,7 +4187,7 @@ gms_map_areas (const type8 *levels, int rooms, int room, int level,
           if (listed == 0xffff)
             break;
           if (listed >= 1 && listed <= rooms && levels[listed - 1] == level
-              && (bounds || listed == room || ms_room_visited (listed)))
+              && (all || listed == room || ms_room_visited (listed)))
             reached = TRUE;
         }
       pos += 2;
@@ -4188,7 +4295,7 @@ gms_map_pane_extent (const type8 *origins, const type8 *levels, int rooms,
   bounds[1] = *top + GMS_MAP_TILE;
   bounds[2] = *right - GMS_MAP_TILE;
   bounds[3] = *bottom - GMS_MAP_TILE;
-  gms_map_areas (levels, rooms, 0, level, bounds);
+  gms_map_areas (levels, rooms, 0, level, bounds, TRUE);
   *left = bounds[0] - GMS_MAP_TILE;
   *top = bounds[1] - GMS_MAP_TILE;
   *right = bounds[2] + GMS_MAP_TILE;
@@ -4498,7 +4605,126 @@ gms_map_layer (int level, int room, int rooms, int wide)
         }
     }
 
-  gms_map_areas (levels, rooms, room, level, NULL);
+  gms_map_areas (levels, rooms, room, level, NULL, FALSE);
+}
+
+
+/*
+ * gms_map_shown_extent()
+ *
+ * Find the rectangle around what the panes that are up show: the rooms the
+ * player has seen, with a tile's width of margin for the exits drawn out of
+ * them, and the names of the areas reached.  A pane with a border shows all
+ * of itself, border and all.  This, not the whole sheet, is what the view
+ * can be moved over.  Returns FALSE if nothing is shown.
+ */
+static int
+gms_map_shown_extent (const type8 *origins, const type8 *levels, int rooms,
+                      int room, int *left, int *top, int *right, int *bottom)
+{
+  int index, pane, found = FALSE;
+
+  for (pane = 0; pane < GMS_MAP_LEVELS; pane++)
+    {
+      int bounds[4], have = FALSE;
+
+      if (!gms_map_pane_shown[pane]
+          || !gms_map_pane_exists (levels, rooms, room, pane))
+        continue;
+
+      if (gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_FANCY
+          || gms_map_pane_border[pane] == GMS_MAP_ACTION_BORDER_THIN)
+        {
+          int margin = gms_map_pane_border[pane]
+                       == GMS_MAP_ACTION_BORDER_FANCY
+                       ? GMS_MAP_BORDER_FANCY : 3;
+
+          if (!gms_map_pane_extent (origins, levels, rooms, pane, &bounds[0],
+                                    &bounds[1], &bounds[2], &bounds[3]))
+            continue;
+          bounds[0] -= margin;
+          bounds[1] -= margin;
+          bounds[2] += margin;
+          bounds[3] += margin;
+          have = TRUE;
+        }
+      else
+        {
+          for (index = 1; index <= rooms; index++)
+            {
+              int x = gms_map_word (origins + 4 * (index - 1)),
+                  y = gms_map_word (origins + 4 * (index - 1) + 2);
+
+              if (levels[index - 1] != pane
+                  || x == GMS_MAP_NOWHERE || y == GMS_MAP_NOWHERE
+                  || !(index == room || ms_room_visited (index)))
+                continue;
+              if (!have || x - GMS_MAP_TILE < bounds[0])
+                bounds[0] = x - GMS_MAP_TILE;
+              if (!have || y - GMS_MAP_TILE < bounds[1])
+                bounds[1] = y - GMS_MAP_TILE;
+              if (!have || x + 2 * GMS_MAP_TILE > bounds[2])
+                bounds[2] = x + 2 * GMS_MAP_TILE;
+              if (!have || y + 2 * GMS_MAP_TILE > bounds[3])
+                bounds[3] = y + 2 * GMS_MAP_TILE;
+              have = TRUE;
+            }
+          if (!have)
+            continue;
+          gms_map_areas (levels, rooms, room, pane, bounds, FALSE);
+        }
+
+      if (!found || bounds[0] < *left)
+        *left = bounds[0];
+      if (!found || bounds[1] < *top)
+        *top = bounds[1];
+      if (!found || bounds[2] > *right)
+        *right = bounds[2];
+      if (!found || bounds[3] > *bottom)
+        *bottom = bounds[3];
+      found = TRUE;
+    }
+  return found;
+}
+
+
+/*
+ * gms_map_frame_axis()
+ *
+ * Place the sheet along one axis of the view, which is size pixels long,
+ * and return where the sheet's origin falls in it.  lo and hi are the ends
+ * of the sheet.  A sheet that fits is centered; one that does not has the
+ * point center in the middle, as far as its ends allow, and the pan button
+ * back or forward is enabled if the sheet goes on that way.  center is
+ * moved to where the ends stopped it, so that a pan does not pile up past
+ * an end.
+ */
+static int
+gms_map_frame_axis (int lo, int hi, int size, int *center, int back, int fwd)
+{
+  int span = gms_map_scale (hi) - gms_map_scale (lo);
+  int first = -gms_map_scale (lo), last = size - gms_map_scale (hi), offset;
+
+  if (span <= size)
+    return (size - span) / 2 + first;
+
+  offset = size / 2 - gms_map_scale (*center);
+  if (offset >= first)
+    offset = first;
+  else
+    gms_map_chrome_enabled |= 1u << back;
+  if (offset <= last)
+    offset = last;
+  else
+    gms_map_chrome_enabled |= 1u << fwd;
+
+  /*
+   * Only when an end stopped it: turning pixels back into the sheet's
+   * units rounds, and would otherwise creep at each drawing.
+   */
+  if (offset == first || offset == last)
+    *center = (size / 2 - offset) * GMS_MAP_TILE / gms_map_zoom;
+  return offset;
 }
 
 
@@ -4546,33 +4772,34 @@ gms_map_paint (void)
     gms_map_enter_level (levels, rooms, room, level);
 
   /*
-   * If the sheet fits in the window it is centered there; otherwise the
-   * player's room is, as far as the sheet's edges allow.
+   * If what the panes show fits in the window, under the strip of the
+   * buttons, it is centered there; otherwise the player's room is, as far
+   * as the edges of what is shown allow, or after a pan the point the pan
+   * left in the middle.  Going to another room follows the player again.
    */
-  if (!gms_map_extent (origins, levels, rooms, -1,
-                       &left, &top, &right, &bottom))
+  if (!gms_map_shown_extent (origins, levels, rooms, room,
+                             &left, &top, &right, &bottom))
     return;
 
-  if (right - left <= gms_map_width)
-    gms_map_x = (gms_map_width - (right - left)) / 2 - left;
-  else
+  if (room != gms_map_followed)
     {
-      gms_map_x = gms_map_width / 2 - (room_x + GMS_MAP_TILE / 2);
-      if (gms_map_x > -left)
-        gms_map_x = -left;
-      if (gms_map_x < gms_map_width - right)
-        gms_map_x = gms_map_width - right;
+      gms_map_followed = room;
+      gms_map_follow = TRUE;
     }
-  if (bottom - top <= gms_map_height)
-    gms_map_y = (gms_map_height - (bottom - top)) / 2 - top;
-  else
+  if (gms_map_follow)
     {
-      gms_map_y = gms_map_height / 2 - (room_y + GMS_MAP_TILE / 2);
-      if (gms_map_y > -top)
-        gms_map_y = -top;
-      if (gms_map_y < gms_map_height - bottom)
-        gms_map_y = gms_map_height - bottom;
+      gms_map_center_x = room_x + GMS_MAP_TILE / 2;
+      gms_map_center_y = room_y + GMS_MAP_TILE / 2;
     }
+
+  gms_map_x = gms_map_frame_axis (left, right, gms_map_width,
+                                  &gms_map_center_x,
+                                  GMS_MAP_BTN_PAN_L, GMS_MAP_BTN_PAN_R);
+  gms_map_y = gms_map_chrome_h
+              + gms_map_frame_axis (top, bottom,
+                                    gms_map_height - gms_map_chrome_h,
+                                    &gms_map_center_y,
+                                    GMS_MAP_BTN_PAN_U, GMS_MAP_BTN_PAN_D);
 
   /*
    * The panes that are up, from the bottom one: of this level, and of the
@@ -4592,6 +4819,340 @@ gms_map_paint (void)
 
 
 /*
+ * The zooms, as the width of a tile in pixels: the original's size at the
+ * most.  Below 4 a room is too small to click.
+ */
+static const int GMS_MAP_ZOOMS[] = { 4, 6, 8, 12, 18, GMS_MAP_TILE };
+enum { GMS_MAP_ZOOM_COUNT = sizeof (GMS_MAP_ZOOMS) / sizeof (GMS_MAP_ZOOMS[0]) };
+
+#define GMS_MAP_PAN_BITS \
+  (1u << GMS_MAP_BTN_PAN_L | 1u << GMS_MAP_BTN_PAN_R \
+   | 1u << GMS_MAP_BTN_PAN_U | 1u << GMS_MAP_BTN_PAN_D)
+
+
+/*
+ * gms_map_buttons()
+ *
+ * Lay out the row of buttons, right-aligned at the top of the window: the
+ * four pan buttons, left out while the whole sheet fits, then zoom in and
+ * out.  Fill in the buttons' kinds and the left edge of each, and return
+ * how many there are; neighbours share a column of border.
+ */
+static int
+gms_map_buttons (int kinds[GMS_MAP_BTN_COUNT], int lefts[GMS_MAP_BTN_COUNT])
+{
+  int first, count, index, x;
+
+  if (gms_map_chrome_h == 0)
+    return 0;
+  first = gms_map_chrome_enabled & GMS_MAP_PAN_BITS
+          ? GMS_MAP_BTN_PAN_L : GMS_MAP_BTN_ZOOM_IN;
+  count = GMS_MAP_BTN_COUNT - first;
+
+  x = gms_map_width - GMS_MAP_BTN_PAD
+      - (count * GMS_MAP_BTN_SIZE - (count - 1));
+  if (x < GMS_MAP_BTN_PAD)
+    x = GMS_MAP_BTN_PAD;
+  for (index = 0; index < count; index++)
+    {
+      kinds[index] = first + index;
+      lefts[index] = x;
+      x += GMS_MAP_BTN_SIZE - 1;
+    }
+  return count;
+}
+
+
+/*
+ * gms_map_mix()
+ *
+ * Return the colour the given fraction of the way from one to another.
+ */
+static glui32
+gms_map_mix (glui32 from, glui32 to, double fraction)
+{
+  glui32 mixed = 0;
+  int shift;
+
+  for (shift = 0; shift <= 16; shift += 8)
+    {
+      int a = from >> shift & 0xff, b = to >> shift & 0xff;
+
+      mixed |= (glui32) (a + (b - a) * fraction + 0.5) << shift;
+    }
+  return mixed;
+}
+
+
+/*
+ * gms_map_button_ink()
+ *
+ * Return the colour of the border and mark of a button, greyed if it is
+ * not enabled.
+ */
+static glui32
+gms_map_button_ink (int enabled)
+{
+  return enabled ? gms_map_ink : gms_map_mix (gms_map_ink, gms_map_paper, 0.55);
+}
+
+
+/*
+ * gms_map_draw_button()
+ *
+ * Draw the face and mark of a button with its left edge at x.  A greyed
+ * button stays in its place, so that the row does not shuffle about under
+ * the pointer as the view moves.  The marks are drawn by hand so that each
+ * is an even number of pixels across and sits with the same gap either
+ * side: an arrow is a triangle 4 deep and 8 wide, a plus 6 square with
+ * strokes 2 thick.
+ */
+static void
+gms_map_draw_button (int kind, int x, int enabled)
+{
+  const rgbsurf_t *surface = &gms_map_surface;
+  glui32 face = gms_map_mix (gms_map_paper, gms_map_ink,
+                             enabled ? 0.12 : 0.06),
+         ink = gms_map_button_ink (enabled);
+  int mid = (GMS_MAP_BTN_SIZE - 2) / 2, alpha = enabled ? 255 : 140;
+  int left = x + 1, top = GMS_MAP_BTN_PAD + 1, along, across, step;
+
+  /* Inside the border only, so that a shared border is not blended twice. */
+  rgbsurf_fill_rect (surface, left, top, x + GMS_MAP_BTN_SIZE - 1,
+                     GMS_MAP_BTN_PAD + GMS_MAP_BTN_SIZE - 1,
+                     face, GMS_MAP_BTN_ALPHA);
+
+  if (kind == GMS_MAP_BTN_ZOOM_IN || kind == GMS_MAP_BTN_ZOOM_OUT)
+    {
+      for (along = -3; along < 3; along++)
+        for (across = -1; across < 1; across++)
+          {
+            rgbsurf_blend (surface, left + mid + along, top + mid + across,
+                           ink, alpha);
+            if (kind == GMS_MAP_BTN_ZOOM_IN && (along < -1 || along >= 1))
+              rgbsurf_blend (surface, left + mid + across,
+                             top + mid + along, ink, alpha);
+          }
+      return;
+    }
+
+  /* step goes from the base of the arrow towards its tip. */
+  for (step = 0; step < 4; step++)
+    for (across = -(4 - step); across < 4 - step; across++)
+      {
+        along = kind == GMS_MAP_BTN_PAN_R || kind == GMS_MAP_BTN_PAN_D
+                ? mid - 2 + step : mid + 1 - step;
+        if (kind == GMS_MAP_BTN_PAN_L || kind == GMS_MAP_BTN_PAN_R)
+          rgbsurf_blend (surface, left + along, top + mid + across,
+                         ink, alpha);
+        else
+          rgbsurf_blend (surface, left + mid + across, top + along,
+                         ink, alpha);
+      }
+}
+
+
+/*
+ * gms_map_button_edge()
+ *
+ * Draw a line of a button's border, x0 to x1 and y0 to y1 inclusive.
+ */
+static void
+gms_map_button_edge (int x0, int y0, int x1, int y1, int enabled)
+{
+  rgbsurf_fill_rect (&gms_map_surface, x0, y0, x1 + 1, y1 + 1,
+                     gms_map_button_ink (enabled),
+                     enabled ? GMS_MAP_BTN_ALPHA : GMS_MAP_BTN_ALPHA / 2);
+}
+
+
+/*
+ * gms_map_draw_buttons()
+ *
+ * Draw the row of buttons over the map.  Each pixel of a border is painted
+ * once, so that the see-through ink is even all round: a button's left edge
+ * is the right edge of the one before, drawn live if either is enabled.
+ */
+static void
+gms_map_draw_buttons (void)
+{
+  int kinds[GMS_MAP_BTN_COUNT], lefts[GMS_MAP_BTN_COUNT], count, index;
+  const int top = GMS_MAP_BTN_PAD, bottom = top + GMS_MAP_BTN_SIZE - 1;
+
+  count = gms_map_buttons (kinds, lefts);
+  for (index = 0; index < count; index++)
+    gms_map_draw_button (kinds[index], lefts[index],
+                         gms_map_chrome_enabled >> kinds[index] & 1);
+  for (index = 0; index < count; index++)
+    {
+      int on = gms_map_chrome_enabled >> kinds[index] & 1;
+      int next_on = index + 1 < count
+                    && (gms_map_chrome_enabled >> kinds[index + 1] & 1);
+      int x0 = lefts[index], x1 = x0 + GMS_MAP_BTN_SIZE - 1;
+      int from = index > 0 ? x0 + 1 : x0;
+
+      gms_map_button_edge (from, top, x1 - 1, top, on);
+      gms_map_button_edge (from, bottom, x1 - 1, bottom, on);
+      if (index == 0)
+        gms_map_button_edge (x0, top + 1, x0, bottom - 1, on);
+      gms_map_button_edge (x1, top, x1, bottom, on || next_on);
+    }
+}
+
+
+/*
+ * gms_map_button_at()
+ *
+ * Return the button at x, y of the window, or GMS_MAP_BTN_NONE.  A greyed
+ * button answers too, so that a click on it does nothing rather than reach
+ * the map underneath.
+ */
+static int
+gms_map_button_at (glsi32 x, glsi32 y)
+{
+  int kinds[GMS_MAP_BTN_COUNT], lefts[GMS_MAP_BTN_COUNT], count, index;
+
+  count = gms_map_buttons (kinds, lefts);
+  for (index = 0; index < count; index++)
+    {
+      if (x >= lefts[index] && x < lefts[index] + GMS_MAP_BTN_SIZE
+          && y >= GMS_MAP_BTN_PAD && y < GMS_MAP_BTN_PAD + GMS_MAP_BTN_SIZE)
+        return kinds[index];
+    }
+  return GMS_MAP_BTN_NONE;
+}
+
+
+/*
+ * gms_map_zoom_by()
+ *
+ * Move the zoom the given number of steps in, or out if it is negative.
+ * Return TRUE if it changed.
+ */
+static int
+gms_map_zoom_by (int steps)
+{
+  int index, zoom;
+
+  for (index = 0; index < GMS_MAP_ZOOM_COUNT - 1; index++)
+    {
+      if (GMS_MAP_ZOOMS[index] >= gms_map_zoom)
+        break;
+    }
+  index += steps;
+  if (index < 0)
+    index = 0;
+  if (index > GMS_MAP_ZOOM_COUNT - 1)
+    index = GMS_MAP_ZOOM_COUNT - 1;
+  zoom = GMS_MAP_ZOOMS[index];
+  if (zoom == gms_map_zoom)
+    return FALSE;
+  gms_map_zoom = zoom;
+  return TRUE;
+}
+
+
+static void gms_map_update (int lost);
+
+/*
+ * gms_map_press()
+ *
+ * Act on a click on a button and draw the map again.  A pan moves the view
+ * a quarter of the window at a time, but never less than 16 pixels, and
+ * stops it following the player.  A greyed button does nothing.
+ */
+static void
+gms_map_press (int button)
+{
+  int dx = gms_map_width / 4,
+      dy = (gms_map_height - gms_map_chrome_h) / 4;
+
+  if (!(gms_map_chrome_enabled >> button & 1))
+    return;
+  if (dx < 16)
+    dx = 16;
+  if (dy < 16)
+    dy = 16;
+  dx = dx * GMS_MAP_TILE / gms_map_zoom;
+  dy = dy * GMS_MAP_TILE / gms_map_zoom;
+
+  switch (button)
+    {
+    case GMS_MAP_BTN_ZOOM_IN:
+      gms_map_zoom_by (1);
+      break;
+    case GMS_MAP_BTN_ZOOM_OUT:
+      gms_map_zoom_by (-1);
+      break;
+    case GMS_MAP_BTN_PAN_L:
+    case GMS_MAP_BTN_PAN_R:
+    case GMS_MAP_BTN_PAN_U:
+    case GMS_MAP_BTN_PAN_D:
+      gms_map_follow = FALSE;
+      if (button == GMS_MAP_BTN_PAN_L)
+        gms_map_center_x -= dx;
+      else if (button == GMS_MAP_BTN_PAN_R)
+        gms_map_center_x += dx;
+      else if (button == GMS_MAP_BTN_PAN_U)
+        gms_map_center_y -= dy;
+      else
+        gms_map_center_y += dy;
+      break;
+    }
+  gms_map_update (FALSE);
+}
+
+
+/*
+ * gms_map_direction()
+ *
+ * Return the direction (MS_DIR_*) of a click at x, y of the window just
+ * off a side or corner of the tile of the player's room, as a click there
+ * goes that way in Scarier's map, or -1.  "Just off" is within a room's
+ * pitch on the sheet, the gap between two rooms and the next room's tile:
+ * so a click on that room's place goes there even before it is drawn.
+ * A direction the game has said has no way out is -1 too.
+ */
+static int
+gms_map_direction (const type8 *origins, int rooms, glsi32 x, glsi32 y)
+{
+  /* The directions, by where the click is: -1, 0 or 1 across and down. */
+  static const int directions[3][3] = {
+    {MS_DIR_NW, MS_DIR_N, MS_DIR_NE},
+    {MS_DIR_W, -1, MS_DIR_E},
+    {MS_DIR_SW, MS_DIR_S, MS_DIR_SE}
+  };
+  int room = gms_items_room, room_x, room_y, left, top, right, bottom;
+  int reach, across, down, direction;
+
+  if (room < 1 || room > rooms)
+    return -1;
+  room_x = gms_map_word (origins + 4 * (room - 1));
+  room_y = gms_map_word (origins + 4 * (room - 1) + 2);
+  if (room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE)
+    return -1;
+
+  left = gms_map_px (room_x);
+  top = gms_map_py (room_y);
+  right = gms_map_px (room_x + GMS_MAP_TILE);
+  bottom = gms_map_py (room_y + GMS_MAP_TILE);
+  reach = gms_map_scale (GMS_MAP_STEP);
+  if (x < left - reach || x >= right + reach
+      || y < top - reach || y >= bottom + reach)
+    return -1;
+
+  across = x < left ? 0 : x >= right ? 2 : 1;
+  down = y < top ? 0 : y >= bottom ? 2 : 1;
+  direction = directions[down][across];
+  if (direction == -1
+      || ((gms_map_exits[room] & GMS_MAP_EXITS_KNOWN)
+          && !(gms_map_exits[room] >> direction & 1)))
+    return -1;
+  return direction;
+}
+
+
+/*
  * gms_click_map()
  *
  * Turn a click on a room of the map into a command to go there, as a click
@@ -4605,14 +5166,25 @@ gms_map_paint (void)
  * The original passes the game the number of the room, and the game fills
  * its name into "go to %s."; here the name is the room's word in the
  * dictionary.
+ *
+ * A click beside the player's room that is not on another room goes that
+ * way, as in Scarier's map; see gms_map_direction().  A click on a pan or
+ * zoom button moves the view and is no command.
  */
 static int
 gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
 {
   const type8 *origins, *levels;
   type32 origins_length, levels_length;
-  int rooms, layer;
+  int rooms, layer, button, direction, cell;
   char name[64];
+
+  button = gms_map_button_at (x, y);
+  if (button != GMS_MAP_BTN_NONE)
+    {
+      gms_map_press (button);
+      return FALSE;
+    }
 
   origins = ms_map_table (gms_map, gms_map_size, "maporg", &origins_length);
   levels = ms_map_table (gms_map, gms_map_size, "maplev", &levels_length);
@@ -4623,9 +5195,6 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
     rooms = levels_length;
   if (rooms >= GMS_MAP_ROOMS)
     rooms = GMS_MAP_ROOMS - 1;
-
-  x -= gms_map_x;
-  y -= gms_map_y;
 
   for (layer = gms_map_layer_count - 1; layer >= 0; layer--)
     {
@@ -4639,8 +5208,10 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
 
           if (levels[index - 1] != level
               || room_x == GMS_MAP_NOWHERE || room_y == GMS_MAP_NOWHERE
-              || x < room_x || x >= room_x + GMS_MAP_TILE
-              || y < room_y || y >= room_y + GMS_MAP_TILE
+              || x < gms_map_px (room_x)
+              || x >= gms_map_px (room_x + GMS_MAP_TILE)
+              || y < gms_map_py (room_y)
+              || y >= gms_map_py (room_y + GMS_MAP_TILE)
               || !(index == gms_items_room || ms_room_visited (index)))
             continue;
 
@@ -4667,9 +5238,22 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
 
       /* A pane hides what is under it. */
       if (gms_map_pane_extent (origins, levels, rooms, level,
-                                  &left, &top, &right, &bottom)
-          && x >= left && x < right && y >= top && y < bottom)
-        return FALSE;
+                               &left, &top, &right, &bottom)
+          && x >= gms_map_px (left) && x < gms_map_px (right)
+          && y >= gms_map_py (top) && y < gms_map_py (bottom))
+        break;
+    }
+
+  direction = gms_map_direction (origins, rooms, x, y);
+  if (direction < 0)
+    return FALSE;
+  for (cell = 0; cell < GMS_COMPASS_CELL_COUNT; cell++)
+    {
+      if (GMS_COMPASS_CELLS[cell].direction == direction)
+        {
+          snprintf (command, size, "%s", GMS_COMPASS_CELLS[cell].command);
+          return TRUE;
+        }
     }
   return FALSE;
 }
@@ -4732,7 +5316,20 @@ gms_map_update (int lost)
   gms_map_surface.h = gms_map_height = height;
   gms_map_surface.px = pixels;
 
+  /*
+   * The buttons and their strip, where they can be clicked; gms_map_paint()
+   * adds the pan buttons that have somewhere to go.
+   */
+  gms_map_chrome_h = glk_gestalt (gestalt_MouseInput, wintype_Graphics)
+                     && height > GMS_MAP_CHROME_H ? GMS_MAP_CHROME_H : 0;
+  gms_map_chrome_enabled = 0;
+  if (gms_map_zoom < GMS_MAP_TILE)
+    gms_map_chrome_enabled |= 1u << GMS_MAP_BTN_ZOOM_IN;
+  if (gms_map_zoom > GMS_MAP_ZOOMS[0])
+    gms_map_chrome_enabled |= 1u << GMS_MAP_BTN_ZOOM_OUT;
+
   gms_map_paint ();
+  gms_map_draw_buttons ();
 
   rgbsurf_send_rects (&gms_map_surface,
                       lost || !gms_map_shown.px ? NULL : &gms_map_shown,

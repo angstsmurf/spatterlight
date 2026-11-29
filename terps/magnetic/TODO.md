@@ -1272,9 +1272,46 @@ tracing build of `emu.c`:
     rooms forced visited (a temporary hook, not in the tree): whole sheets
     of Guild, Corruption and Fish!, the thin and fancy panes, the stacked
     floors of Corruption, the picture labels.
+  - Map controls as in Scarier's map: a row of buttons at the top right
+    pans by a quarter of the window and zooms between 4 and 24 pixels a
+    room (24 is the original layout and the most). Zoomed out, rooms are
+    empty boxes, with no tiles, exit pictures or names. The view moves
+    only over what is shown: the seen rooms with a tile of margin, the
+    reached area names, and a bordered pane whole; while that fits it is
+    centered and the pan buttons are left out. A pan stops the
+    map following the player until the room changes. A click within one
+    room step outside the player's room types the direction that way
+    (above = `north`, up and right = `northeast`, ...) when the room has
+    that exit. Checked headlessly on DOS *Wonderland* with a glkdrive
+    variant that paints FILLRECTs and sends clicks: zoom out, pan, follow
+    after `east`, a north click with no exit doing nothing, an east click
+    typing `east`.
+  - Room pictures and undo, 2026-11-29. A room's picture comes with its
+    description, so in brief mode a room visited before kept the last
+    room's picture up. Now `emu.c` notes a room entered (an exits packet
+    for a room other than the last, with the picture flag) for which no
+    picture came by the next line read, and asks the game for it with
+    request 0x27 before the line, as the map's "View graphic" does
+    (`game_request()`, after the item list requests). The game answers
+    with the picture only: the transcript gets no extra text or prompt.
+    Undo went back to an earlier turn without the game sending its exits
+    packet again, so the map kept the room before the undo as the
+    player's. Each undo level now keeps the exits packet that was current
+    then; `ms_undo()` reports it again and asks for that room's picture.
+    In Spatterlight (GARGLK) the whole picture is painted in one go, and
+    `on_screen` was left as it was; it is the last frame for a repaint,
+    so resizing the window gave a black picture. It is now copied from
+    `off_screen` after the paint. Checked headlessly on DOS *Wonderland*:
+    `east`, `west` brings back `bank`, `east` again `grove`, `undo` `bank`
+    with River Bank's box blinking, and a resize keeps the picture. The
+    walkthroughs of the Magnetic Windows games have the same text, exits
+    and item lists as before, with 13 (Guild) to 162 (Wonderland) more
+    `[pic ...]` lines; their transcript hashes were updated.
   - Open: the Collection's maps were not compared with the original
     running, and the Amiga/ST Collection only through the loader's table
-    list; no "View next" for the panes of other levels; fixed scale of one Glk pixel per map pixel; "View
+    list; no "View next" for the panes of other levels; the map controls
+    not yet tried in the real app or on the stacked levels of Corruption;
+    "View
     graphic" only for the player's own room; no menu, so no flash and no
     greyed items; a room whose
     dictionary word is shared with another may send an ambiguous `go to`

@@ -402,11 +402,31 @@ struct undo_cpu
 	type16 sr;
 };
 
+/* The exits packet the game last sent: the room, how many exits, then a
+   direction and a room for each and the byte after them. Undo takes the
+   game back to a turn without its sending the packet again, so each level
+   keeps the one that was current then and undo reports it anew. */
+struct undo_exits
+{
+	type8 have, room, count, data[4 * MS_DIR_COUNT + 1];
+};
+static struct undo_exits exits_last, exits_top;
+
+/* A room's picture comes with its description, so going back to a room the
+   game no longer describes (brief mode), or undoing a move, leaves the
+   picture of the room before up. Then the game is asked for the room's
+   picture before the next line, as the map's "View graphic" does:
+   picture_room is the room of the last exits packet, picture_wanted one
+   entered whose picture is still to come, picture_shown says that a
+   picture came since the last line. */
+static type8 picture_room, picture_wanted, picture_shown;
+
 static struct undo_level
 {
 	type8 *diff;
 	type32 size;
 	struct undo_cpu cpu;
+	struct undo_exits exits;
 } undo_levels[UNDO_LEVELS];
 static type8 *undo_top = 0, undo_have_top = 0;
 static struct undo_cpu undo_top_cpu;
@@ -607,6 +627,8 @@ void ms_freemem(void)
 	if (dict)
 		free(dict);
 	undo_clear();
+	exits_last.have = exits_top.have = 0;
+	picture_room = picture_wanted = picture_shown = 0;
 	if (undo_top)
 		free(undo_top);
 	if (restart)
@@ -1680,6 +1702,27 @@ static type8 item_request(type8 *data, type16 *length)
 	}
 }
 
+/* The request to make before the next line: first the item lists, then the
+   picture of a room entered without one (see picture_room). */
+static type8 game_request(type8 *data, type16 *length)
+{
+	type8 kind = item_request(data, length), room = picture_wanted;
+
+	if (kind)
+		return kind;
+	picture_wanted = 0;
+	if (picture_shown || !room || version < 4 || native_amiga)
+	{
+		picture_shown = 0;
+		return 0;
+	}
+	data[0] = 0;
+	data[1] = room;
+	data[2] = 0;
+	*length = 3;
+	return MS_REQUEST_VIEW_GRAPHIC;
+}
+
 /*
  * The things the game lists as carried include the clothes worn. To tell
  * them apart the object's record is read: records are 14 bytes each, and
@@ -2260,6 +2303,7 @@ void save_undo(void)
 			level->diff = diff;
 			level->size = size;
 			level->cpu = undo_top_cpu;
+			level->exits = exits_top;
 			undo_count++;
 			undo_bytes += size;
 			while (undo_count > 1 && undo_bytes > UNDO_BYTES)
@@ -2268,6 +2312,7 @@ void save_undo(void)
 	}
 	memcpy(undo_top, code, undo_size);
 	undo_top_cpu = cpu;
+	exits_top = exits_last;
 	undo_have_top = 1;
 }
 
@@ -2292,6 +2337,15 @@ type8 ms_undo(void)
 	undo_bytes -= level->size;
 	undo_count--;
 	undo_have_top = 0;
+	exits_last = level->exits;
+	picture_wanted = picture_shown = 0;
+	if (exits_last.have)
+	{
+		ms_exits(exits_last.data, exits_last.count, exits_last.room);
+		picture_room = exits_last.room;
+		if (exits_last.data[2 * exits_last.count])
+			picture_wanted = exits_last.room;
+	}
 
 	if (version == 5)
 	{
@@ -3689,10 +3743,10 @@ void do_line_a(void)
 			tmp32 = read_reg(8 + 1, 2);
 			str = (type8s*)effective(tmp32);
 			{
-				/* First the questions about the item lists */
+				/* First the questions about the item lists and the picture */
 				type8 data[16], kind;
 
-				if ((kind = item_request(data, &tmp16)) != 0)
+				if ((kind = game_request(data, &tmp16)) != 0)
 				{
 					if (tmp16)
 						memcpy(str, data, tmp16);
@@ -3839,6 +3893,7 @@ void do_line_a(void)
 			break;
 		case 19:
 			ms_showpic(read_reg(0, 0), (type8)read_reg(1, 0));	/* Do_picture(D0) A0F0 */
+			picture_shown = 1;
 			break;
 		case 20:
 			ptr = (type16)read_reg(8 + 1, 1);	/* A1=nth_string(A1,D0) A0F1 */
@@ -4050,6 +4105,7 @@ static void command_packet(type32 a1reg)
 #endif
 		/* gfx mode = normal, df is not called if graphics are off */
 		ms_showpic(a1reg + 3, 2);
+		picture_shown = 1;
 		break;
 
 	case 3: /* Exits: room, count, then pairs of direction and
@@ -4058,6 +4114,17 @@ static void command_packet(type32 a1reg)
 			type8 count = (code+a1reg+4)[0];
 			if (count > 2 * MS_DIR_COUNT)
 				count = 2 * MS_DIR_COUNT;
+			if (a1reg + 5 + 2 * (type32)count < mem_size)
+			{
+				exits_last.have = 1;
+				exits_last.room = (code+a1reg+3)[0];
+				exits_last.count = count;
+				memcpy(exits_last.data, code + a1reg + 5, 2 * (size_t)count + 1);
+				/* A room entered that has a picture */
+				if (exits_last.room != picture_room)
+					picture_wanted = (code+a1reg+5)[2 * count] ? exits_last.room : 0;
+				picture_room = exits_last.room;
+			}
 			ms_exits(code + a1reg + 5, count, (code+a1reg+3)[0]);
 		}
 		break;
@@ -4364,10 +4431,10 @@ static int native_get_line(type8 line[256], type32 *line_length, type32 *line_ki
 
 	if (command)
 	{
-		/* First the questions about the item lists */
+		/* First the questions about the item lists and the picture */
 		type16 size;
 
-		if ((kind = item_request(line, &size)) != 0)
+		if ((kind = game_request(line, &size)) != 0)
 		{
 			*line_length = size;
 			*line_kind = kind;
