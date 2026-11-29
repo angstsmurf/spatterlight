@@ -3563,8 +3563,14 @@ enum {
   /* The level change action that hides all panes but the one it names. */
   GMS_MAP_ACTION_KEEP = 4
 };
-static const glui32 GMS_MAP_PAPER = 0x00ffffff,
-                    GMS_MAP_INK = 0x00000000;
+/*
+ * The map is drawn in the colours of the main window's text, so that it is
+ * light on dark where the text is; black on white if the library won't say.
+ * The tiles of the rooms are black on white always; see gms_map_tile().
+ * gms_map_update() sets them before each drawing.
+ */
+static glui32 gms_map_paper = 0x00ffffff,
+              gms_map_ink = 0x00000000;
 
 static winid_t gms_map_window = NULL;
 static int gms_map_enabled = FALSE;
@@ -3684,7 +3690,7 @@ gms_map_text (const char *text, size_t length, int x, int y)
 
       width += (columns ? columns : font->w / 2) + 1;
     }
-  gms_map_fill (x - 1, y - 1, width + 1, font->h + 2, GMS_MAP_PAPER);
+  gms_map_fill (x - 1, y - 1, width + 1, font->h + 2, gms_map_paper);
 
   x += gms_map_x;
   y += gms_map_y;
@@ -3693,7 +3699,7 @@ gms_map_text (const char *text, size_t length, int x, int y)
       unsigned char c = (unsigned char) text[index];
       int columns = rgbsurf_glyph_cols (font, c);
 
-      rgbsurf_draw_glyph (&gms_map_surface, font, c, x, y, GMS_MAP_INK, 255);
+      rgbsurf_draw_glyph (&gms_map_surface, font, c, x, y, gms_map_ink, 255);
       x += (columns ? columns : font->w / 2) + 1;
     }
 }
@@ -3712,15 +3718,15 @@ gms_map_line (int x1, int y1, int x2, int y2)
   int steps = dx > dy ? dx : dy, index;
 
   if (dy == 0)
-    gms_map_fill (x1 < x2 ? x1 : x2, y1, dx + 1, 1, GMS_MAP_INK);
+    gms_map_fill (x1 < x2 ? x1 : x2, y1, dx + 1, 1, gms_map_ink);
   else if (dx == 0)
-    gms_map_fill (x1, y1 < y2 ? y1 : y2, 1, dy + 1, GMS_MAP_INK);
+    gms_map_fill (x1, y1 < y2 ? y1 : y2, 1, dy + 1, gms_map_ink);
   else
     {
       for (index = 0; index <= steps; index++)
         {
           gms_map_fill (x1 + (x2 - x1) * index / steps,
-                        y1 + (y2 - y1) * index / steps, 1, 1, GMS_MAP_INK);
+                        y1 + (y2 - y1) * index / steps, 1, 1, gms_map_ink);
         }
     }
 }
@@ -3731,19 +3737,21 @@ gms_map_line (int x1, int y1, int x2, int y2)
  *
  * Draw the mark of an exit that leaves the sheet, with its top left at x, y.
  * The pictures are those built into the original program, two bytes a row
- * with the leftmost pixel in the lowest bit: kind 1 is an arrow down a
- * hole, kind 2 an arrow up a slope and kind 4 an arrow to the right.
+ * with the leftmost pixel in the lowest bit: kind 1 is an arrow away to
+ * the north-east, kind 2 a way south that goes on for ever (a stem with
+ * bars that get shorter) and kind 4 an arrow to the right.  The first two
+ * are in the program in the other order.
  */
 static void
 gms_map_mark (int kind, int x, int y)
 {
-  static const type8 hole[] = {
+  static const type8 forever[] = {
     0x40, 0x00, 0x40, 0x00, 0x40, 0x00, 0x40, 0x00, 0x40, 0x00, 0xfe, 0x0f,
     0xfc, 0x07, 0xf8, 0x03, 0xfe, 0x0f, 0xe0, 0x00, 0xfc, 0x07, 0x40, 0x00,
     0xf8, 0x03, 0x40, 0x00, 0xf0, 0x01, 0x40, 0x00, 0xe0, 0x00, 0x40, 0x00,
     0x00, 0x00
   };
-  static const type8 slope[] = {
+  static const type8 away[] = {
     0x00, 0x00, 0x02, 0x00, 0x0c, 0x00, 0x4c, 0x00, 0x30, 0x02, 0x30, 0x09,
     0xc8, 0x04, 0xc0, 0x7f, 0xa0, 0x3f, 0x90, 0x1f, 0xc0, 0x0f, 0xa0, 0x0f,
     0x80, 0x13, 0x80, 0x09, 0x80, 0x04, 0x00, 0x02, 0x00, 0x01, 0x80, 0x00,
@@ -3757,8 +3765,8 @@ gms_map_mark (int kind, int x, int y)
 
   switch (kind)
     {
-    case 1: bits = hole; width = 12; height = 19; break;
-    case 2: bits = slope; width = 15; height = 23; break;
+    case 1: bits = away; width = 15; height = 23; break;
+    case 2: bits = forever; width = 12; height = 19; break;
     case 4: bits = right; width = 12; height = 5; break;
     default: return;
     }
@@ -3774,7 +3782,7 @@ gms_map_mark (int kind, int x, int y)
           while (column < width && (line >> column & 1))
             column++;
           if (column > start)
-            gms_map_fill (x + start, y + row, column - start, 1, GMS_MAP_INK);
+            gms_map_fill (x + start, y + row, column - start, 1, gms_map_ink);
         }
     }
 }
@@ -3840,11 +3848,32 @@ gms_map_exit (const type8 *exits, type32 length, int number)
 static void
 gms_map_tile (int tile, int x, int y, int here)
 {
-  const glui32 paper = GMS_MAP_PAPER, ink = GMS_MAP_INK;
+  /*
+   * The tiles are little pictures made to be black on white, and hard to
+   * read the other way round, so they keep those colours whatever the
+   * colours of the rest of the map.
+   */
+  const glui32 paper = 0x00ffffff, ink = 0x00000000;
   const type8 *data;
   type32 length;
   char name[9];
-  int row, column;
+  int row, column, dark;
+
+  /*
+   * On a dark map the black outline of a tile can't be seen, and neither
+   * could its blinking.  There the room the player is in gets a frame in
+   * the colour of the text around its tile, which blinks instead, and the
+   * tile is left as it is.
+   */
+  dark = (gms_map_paper >> 16 & 0xff) * 3 + (gms_map_paper >> 8 & 0xff) * 6
+         + (gms_map_paper & 0xff) < 1275;
+  if (here && dark)
+    {
+      if (gms_map_blink_on)
+        gms_map_fill (x - 1, y - 1, GMS_MAP_TILE + 2, GMS_MAP_TILE + 2,
+                      gms_map_ink);
+      here = FALSE;
+    }
 
   if (x + gms_map_x >= gms_map_width
       || x + gms_map_x + GMS_MAP_TILE <= 0
@@ -4070,7 +4099,7 @@ gms_map_layer (int level, int room, int rooms, int pane)
 
   if (pane && gms_map_extent (origins, levels, rooms, level,
                               &left, &top, &right, &bottom))
-    gms_map_fill (left, top, right - left, bottom - top, GMS_MAP_PAPER);
+    gms_map_fill (left, top, right - left, bottom - top, gms_map_paper);
 
   for (index = 1; index <= rooms; index++)
     {
@@ -4319,7 +4348,7 @@ gms_map_span (void *context, unsigned int color, int x, int y,
 static void
 gms_map_update (int lost)
 {
-  glui32 width, height;
+  glui32 width, height, paper, ink;
   unsigned int *pixels;
   size_t count, index;
 
@@ -4334,8 +4363,20 @@ gms_map_update (int lost)
   pixels = malloc (count * sizeof (*pixels));
   if (!pixels)
     return;
+
+  if (!glk_style_measure (gms_main_window,
+                          style_Normal, stylehint_BackColor, &paper)
+      || !glk_style_measure (gms_main_window,
+                             style_Normal, stylehint_TextColor, &ink))
+    {
+      paper = 0x00ffffff;
+      ink = 0x00000000;
+    }
+  gms_map_paper = paper & 0x00ffffff;
+  gms_map_ink = ink & 0x00ffffff;
+
   for (index = 0; index < count; index++)
-    pixels[index] = GMS_MAP_PAPER;
+    pixels[index] = gms_map_paper;
   gms_map_surface.w = gms_map_width = width;
   gms_map_surface.h = gms_map_height = height;
   gms_map_surface.px = pixels;

@@ -156,8 +156,9 @@ int ms_hotspot_at(const type8 *hot, type32 hot_size, const char *picture,
              line: 0, flags, n, then n + 1 points of s16 x, s16 y, joined
              in turn. One that begins with 1, 2 or 4 is a mark: kind,
              flags, x, y of the top left of a picture built into the
-             program (1: 12 x 19, an arrow down a hole; 2: 15 x 23, an
-             arrow up a slope; 4: 12 x 5, an arrow to the right). 5 would
+             program (1: 15 x 23, an arrow away to the north-east; 2:
+             12 x 19, a stem with shortening bars, a way that goes on for
+             ever; 4: 12 x 5, an arrow to the right). 5 would
              be kind, flags, n, x, y with the picture "map<n>"; unused
      mapcdt  names of the areas, NUL separated
      mapcdr  per area: s16 area number, the rooms that have its name drawn

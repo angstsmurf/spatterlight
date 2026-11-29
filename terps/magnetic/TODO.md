@@ -1116,10 +1116,15 @@ tracing build of `emu.c`:
       for that room.
     - `mapexi`: records to -1: record 0 is the word 3; a line `0, flags, n,
       n+1 points`; or a mark `kind, flags, x, y`, a picture built into the
-      host program: kind 1 12x19 (arrow down a hole, at room 78), kind 2
-      15x23 (arrow up a slope, below the river bank), kind 4 12x5 (arrow
-      right, between rooms 13 and 30). The bitmaps were lifted from the ST
-      program (data at 0x36900, 0x36926, 0x36954 of the loaded image).
+      host program: kind 1 15x23 (arrow away to the north-east, at room
+      78), kind 2 12x19 (a stem with shortening bars, a way that goes on
+      for ever, below the river bank), kind 4 12x5 (arrow right, between
+      rooms 13 and 30). The bitmaps were lifted from the ST program (data
+      at 0x36926, 0x36900, 0x36954 of the loaded image, in that order of
+      kind). Kinds 1 and 2 were the wrong way round until 2026-11-29; the
+      positions settle it: the stem of kind 2 at (246,228) is under the
+      middle of room 3's tile, and the tail of kind 1 at (478,146) ends at
+      the top right corner of room 78's.
     - `mapsir`: "stairs in room". A room the game reports an exit up or
       down for is drawn with tile 2 (up), 6 (down) or 5 (both) instead of
       its own, unless it is in this list (its own tile shows the stairs).
