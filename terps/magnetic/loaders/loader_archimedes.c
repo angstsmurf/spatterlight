@@ -411,7 +411,7 @@ static int build_gfx(struct arc_disk *d, struct ldr_buf *out)
 		}
 	starts[count] = file.len;
 	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * SLOTS);
+	ldr_buf_add_zeros(out, 4 + 4 * (SLOTS + 1));
 	for (slot = 0; slot < SLOTS && !out->failed; slot++)
 	{
 		for (k = 0; k < count && (g->order[1] ? g->order[k] : k) != slot; k++)
