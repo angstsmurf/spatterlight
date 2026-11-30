@@ -350,7 +350,7 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	type32 decode, i;
 	int ok;
 
-	ldr_buf_add_zeros(mag, 42);
+	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 
 	ok = add_file(files, files->code, files->scrambled ? 0 : -1, &packed);
 	if (ok && (packed.p[0] != 0x49 || packed.p[1] != 0xFA))
@@ -364,16 +364,16 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 				ldr_buf_add(mag, packed.p + i, 1);
 			else if (++i < end)
 				ldr_buf_add_zeros(mag, packed.p[i]);
-		ldr_buf_add_zeros(mag, (SECTOR - (mag->len - 42) % SECTOR) % SECTOR);
+		ldr_buf_add_zeros(mag, (SECTOR - (mag->len - MS_MAG_HEADER_SIZE) % SECTOR) % SECTOR);
 	}
 	else if (ok)
 		ldr_buf_add(mag, packed.p, packed.len);
 	ldr_buf_free(&packed);
-	code1_size = mag->len - 42;
+	code1_size = mag->len - MS_MAG_HEADER_SIZE;
 
 	ok = ok && add_file(files, 1,
 		files->scrambled ? (long)files->file[files->code].length : -1, mag);
-	code_size = mag->len - 42;
+	code_size = mag->len - MS_MAG_HEADER_SIZE;
 	start = mag->len;
 	ok = ok && add_file(files, 2, -1, mag);
 	string1_size = mag->len - start;
@@ -386,8 +386,7 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	}
 	if (!ok)
 	{
-		ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
-			"The disk image of %s is damaged", g->title);
+		ldr_error_damaged(err, err_size, mag, g->title);
 		return 0;
 	}
 
@@ -675,8 +674,7 @@ static int c64_load(const char *path, struct ms_loaded_game *game,
 		return -1;
 	if (d.game->sides > 1 && !d.image[1])
 	{
-		ldr_set_error(err, err_size, "Can't find the other disk of %s. Both disk images "
-			"must be in the same folder", d.game->title);
+		ldr_error_other_disk(err, err_size, d.game->title);
 		free_disks(&d);
 		return 0;
 	}

@@ -106,10 +106,6 @@ static const struct atari_game atari_games[] = {
 };
 #define ATARI_GAME_COUNT (sizeof(atari_games) / sizeof(atari_games[0]))
 
-/* The Pawn's code is one piece; this much of it is data that changes
-   during play. */
-#define PAWN_UNDO_SIZE 0x3C00
-
 /* Pictures */
 
 #define ATARI_WIDTH 160
@@ -495,20 +491,19 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 {
 	const struct atari_game *g = s->game;
 	type32 code_size, undo_size = 0, strings_size, string1_size = 0, decode_at, dict_size = 0;
-	type32 left = 0, left2 = 0, start, number = 0, i, found;
+	type32 left = 0, left2 = 0, start, number = 0, i;
 	struct ms_mag_header h = {0};
 	const type8 *p, *p2;
 	int ok;
 
 	if (!s->disk[0] || !s->disk[1])
 	{
-		ldr_set_error(err, err_size, "Can't find the other disk of %s. Both disk images "
-			"must be in the same folder", g->title);
+		ldr_error_other_disk(err, err_size, g->title);
 		return 0;
 	}
-	ldr_buf_add_zeros(mag, 42);
+	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 	ok = add_code(s, mag, &undo_size);
-	code_size = mag->len - 42;
+	code_size = mag->len - MS_MAG_HEADER_SIZE;
 
 	/* The first string section ends where the second begins. The
 	   Pawn's second starts with the decoding table; in the later games
@@ -542,8 +537,7 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	}
 	if (!ok || mag->failed)
 	{
-		ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
-			"The disk image of %s is damaged", g->title);
+		ldr_error_damaged(err, err_size, mag, g->title);
 		return 0;
 	}
 
@@ -555,10 +549,7 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	h.dict = dict_size;
 	h.decode = decode_at;
 	h.undo_size = undo_size;
-	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
-		h.undo_pc = found + 42;
-	ms_put_mag_header(mag->p, &h);
-	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
+	ldr_finish_mag(mag, &h, g->undo_pc, g->protection, g->protection_at);
 	return 1;
 }
 

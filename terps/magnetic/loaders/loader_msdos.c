@@ -303,7 +303,7 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 	struct ms_mag_header h = {0};
 	int ok;
 
-	ldr_buf_add_zeros(mag, 42);
+	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 
 	if (!read_member(dir, prefix, '1', &packed, err, err_size))
 		return 0;
@@ -314,7 +314,7 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 		ldr_set_error(err, err_size, "The game file %s1 is damaged", prefix);
 		return 0;
 	}
-	code_size = mag->len - 42;
+	code_size = mag->len - MS_MAG_HEADER_SIZE;
 
 	start = mag->len;
 	if (!read_member(dir, prefix, '3', mag, err, err_size))

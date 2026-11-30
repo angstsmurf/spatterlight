@@ -95,10 +95,6 @@ static const struct cpc_game cpc_games[] = {
 };
 #define CPC_GAME_COUNT (sizeof(cpc_games) / sizeof(cpc_games[0]))
 
-/* The Pawn's code is one file; this much of it is data that changes
-   during play. */
-#define PAWN_UNDO_SIZE 0x3C00
-
 /* Disk images */
 
 #define MAX_IMAGE_SIZE 0x100000
@@ -415,18 +411,13 @@ static void descramble(type8 *p, type32 len, type32 start)
 	}
 }
 
-/* Sets the address undo snapshots are taken at and takes out the
-   question about the documentation. */
-static void patch_mag(const struct cpc_game *g, struct ldr_buf *mag, type32 code_size)
+/* Writes the header, with the address undo snapshots are taken at, and
+   takes out the question about the documentation. */
+static void finish_mag(const struct cpc_game *g, struct ldr_buf *mag, struct ms_mag_header *h)
 {
-	type8 *code = mag->p + 42;
-	type32 at;
-
-	if (g->undo_at && (at = ldr_find_pattern(code, code_size, g->undo_at)))
-		put_be32(mag->p + 38, at);
-	else if (g->undo_pc && (at = ldr_find_pattern(code, code_size, g->undo_pc)))
-		put_be32(mag->p + 38, at + 42);
-	ldr_nop_pattern(code, code_size, g->protection, g->protection_at);
+	if (g->undo_at)
+		h->undo_pc = ldr_find_pattern(mag->p + MS_MAG_HEADER_SIZE, h->code, g->undo_at);
+	ldr_finish_mag(mag, h, h->undo_pc ? 0 : g->undo_pc, g->protection, g->protection_at);
 }
 
 /* Appends a file of the game, unpacked if it is packed. */
@@ -452,7 +443,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 	int ok;
 
 	ok = add_file(s, 1, 1, mag);
-	code_size = mag->len - 42;
+	code_size = mag->len - MS_MAG_HEADER_SIZE;
 	start = mag->len;
 	ok = ok && add_file(s, 3, 0, mag);
 	string1_size = mag->len - start;
@@ -465,10 +456,9 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 	if (g->version > 1)
 		ok = ok && add_file(s, 4, 1, mag);
 	dict_size = mag->len - start;
-	if (!ok || mag->failed || code_size < 4 || mag->p[42] != 0x49 || mag->p[43] != 0xFA)
+	if (!ok || mag->failed || code_size < 4 || !ldr_mag_code_starts_ok(mag))
 	{
-		ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
-			"The disk image of %s is damaged", g->title);
+		ldr_error_damaged(err, err_size, mag, g->title);
 		return 0;
 	}
 	h.version = g->version;
@@ -480,8 +470,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 	h.dict = dict_size;
 	h.decode = string1_size;
 	h.undo_size = code_size;
-	ms_put_mag_header(mag->p, &h);
-	patch_mag(g, mag, code_size);
+	finish_mag(g, mag, &h);
 	return 1;
 }
 
@@ -496,7 +485,7 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	struct ms_mag_header h = {0};
 	int ok, missing = 0;
 
-	ldr_buf_add_zeros(mag, 42);
+	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 
 	if (s->disk[0].spectrum)
 		return build_spectrum_mag(s, mag, err, err_size);
@@ -509,9 +498,9 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	else
 	{
 		ok = (missing = !read_file(s, 1, mag)) == 0;
-		undo_size = mag->len - 42;
+		undo_size = mag->len - MS_MAG_HEADER_SIZE;
 		if (ok)
-			descramble(mag->p + 42, undo_size, 0x1803);
+			descramble(mag->p + MS_MAG_HEADER_SIZE, undo_size, 0x1803);
 		/* The second part has a sequence of its own for every 128
 		   bytes. */
 		start = mag->len;
@@ -520,8 +509,8 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 				descramble(mag->p + i, mag->len - i < 128 ? mag->len - i : 128,
 					undo_size + (i - start));
 	}
-	code_size = mag->len - 42;
-	ok = ok && code_size > undo_size && mag->p[42] == 0x49 && mag->p[43] == 0xFA;
+	code_size = mag->len - MS_MAG_HEADER_SIZE;
+	ok = ok && code_size > undo_size && ldr_mag_code_starts_ok(mag);
 
 	start = mag->len;
 	ok = ok && (missing = !read_file(s, 3, mag)) == 0;
@@ -543,9 +532,10 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	}
 	if (!ok || mag->failed)
 	{
-		ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
-			missing ? "Can't find the other disk of %s. Both disk images must be in "
-			"the same folder" : "The disk image of %s is damaged", g->title);
+		if (missing && !mag->failed)
+			ldr_error_other_disk(err, err_size, g->title);
+		else
+			ldr_error_damaged(err, err_size, mag, g->title);
 		return 0;
 	}
 
@@ -556,8 +546,7 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	h.dict = dict_size;
 	h.decode = string1_size; /* start of the decoding table */
 	h.undo_size = undo_size;
-	ms_put_mag_header(mag->p, &h);
-	patch_mag(g, mag, code_size);
+	finish_mag(g, mag, &h);
 	return 1;
 }
 

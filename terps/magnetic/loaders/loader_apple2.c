@@ -105,10 +105,6 @@ static const struct apple_game apple_games[] = {
 };
 #define APPLE_GAME_COUNT (sizeof(apple_games) / sizeof(apple_games[0]))
 
-/* The Pawn's code is one piece; this much of it is data that changes
-   during play. */
-#define PAWN_UNDO_SIZE 0x3C00
-
 /* Disk images */
 
 /* The 6 bit value of a disk byte from 0x96 on; 0xFF for one that never
@@ -488,27 +484,25 @@ static int add_section(const struct apple_set *s, const struct section *sec, typ
 static int build_mag(const struct apple_set *s, struct ldr_buf *mag, char *err, size_t err_size)
 {
 	const struct apple_game *g = s->game;
-	type32 code_size, undo_size = 0, strings, strings_size, decode_at = 0, dict_size, i, found;
+	type32 code_size, undo_size = 0, strings, strings_size, decode_at = 0, dict_size, i;
 	struct ms_mag_header h = {0};
 	int ok, side;
 
 	for (side = 0; side < g->disks; side++)
 		if (!s->disk[side])
 		{
-			ldr_set_error(err, err_size, "Can't find the other disk of %s. Both disk "
-				"images must be in the same folder", g->title);
+			ldr_error_other_disk(err, err_size, g->title);
 			return 0;
 		}
-	ldr_buf_add_zeros(mag, 42);
+	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 	ok = add_section(s, &g->code, 0, mag, &undo_size);
 	if (g->version == 0)
 		undo_size = PAWN_UNDO_SIZE;
 	else if (g->code2.length)
-		undo_size = mag->len - 42;
+		undo_size = mag->len - MS_MAG_HEADER_SIZE;
 	ok = ok && add_section(s, &g->code2, g->code2_pivot, mag, 0);
-	code_size = mag->len - 42;
-	ok = ok && code_size > undo_size && undo_size &&
-		mag->p[42] == 0x49 && mag->p[43] == 0xFA;
+	code_size = mag->len - MS_MAG_HEADER_SIZE;
+	ok = ok && code_size > undo_size && undo_size && ldr_mag_code_starts_ok(mag);
 
 	strings = mag->len;
 	ok = ok && add_section(s, &g->string1, 0, mag, 0) && add_section(s, &g->string2, 0, mag, 0);
@@ -526,8 +520,7 @@ static int build_mag(const struct apple_set *s, struct ldr_buf *mag, char *err, 
 	dict_size = mag->len - dict_size;
 	if (!ok || mag->failed)
 	{
-		ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
-			"The disk image of %s is damaged", g->title);
+		ldr_error_damaged(err, err_size, mag, g->title);
 		return 0;
 	}
 
@@ -542,10 +535,7 @@ static int build_mag(const struct apple_set *s, struct ldr_buf *mag, char *err, 
 	h.dict = dict_size;
 	h.decode = decode_at;
 	h.undo_size = undo_size;
-	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
-		h.undo_pc = found + 42;
-	ms_put_mag_header(mag->p, &h);
-	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
+	ldr_finish_mag(mag, &h, g->undo_pc, g->protection, g->protection_at);
 	return 1;
 }
 

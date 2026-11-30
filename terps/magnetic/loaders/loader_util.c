@@ -399,6 +399,37 @@ type32 ldr_find_pattern(const type8 *code, type32 len, const char *pattern)
 	return found;
 }
 
+int ldr_mag_code_starts_ok(const struct ldr_buf *mag)
+{
+	return mag->len >= MS_MAG_HEADER_SIZE + 2 && mag->p[MS_MAG_HEADER_SIZE] == 0x49 &&
+		mag->p[MS_MAG_HEADER_SIZE + 1] == 0xFA;
+}
+
+void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
+	const char *protection, type32 protection_at)
+{
+	type8 *code = mag->p + MS_MAG_HEADER_SIZE;
+	type32 found;
+
+	if (undo_pc && (found = ldr_find_pattern(code, h->code, undo_pc)))
+		h->undo_pc = found + MS_MAG_HEADER_SIZE;
+	ms_put_mag_header(mag->p, h);
+	ldr_nop_pattern(code, h->code, protection, protection_at);
+}
+
+void ldr_error_damaged(char *err, size_t err_size, const struct ldr_buf *mag,
+	const char *title)
+{
+	ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
+		"The disk image of %s is damaged", title);
+}
+
+void ldr_error_other_disk(char *err, size_t err_size, const char *title)
+{
+	ldr_set_error(err, err_size, "Can't find the other disk of %s. Both disk images "
+		"must be in the same folder", title);
+}
+
 void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32 at)
 {
 	type32 found;

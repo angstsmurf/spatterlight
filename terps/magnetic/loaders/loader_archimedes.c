@@ -324,14 +324,14 @@ static int add_file(struct arc_disk *d, int number, int packed, struct ldr_buf *
 static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t err_size)
 {
 	const struct arc_game *g = d->game;
-	type32 code_size, string1_size, string2_size, dict_size = 0, start, found;
+	type32 code_size, string1_size, string2_size, dict_size = 0, start;
 	struct ms_mag_header h = {0};
 	int ok;
 
-	ldr_buf_add_zeros(mag, 42);
+	ldr_buf_add_zeros(mag, MS_MAG_HEADER_SIZE);
 	ok = add_file(d, FILE_CODE, 1, mag);
-	code_size = mag->len - 42;
-	ok = ok && code_size > g->undo_size && mag->p[42] == 0x49 && mag->p[43] == 0xFA;
+	code_size = mag->len - MS_MAG_HEADER_SIZE;
+	ok = ok && code_size > g->undo_size && ldr_mag_code_starts_ok(mag);
 	start = mag->len;
 	ok = ok && add_file(d, FILE_STRING1, 0, mag);
 	string1_size = mag->len - start;
@@ -344,8 +344,7 @@ static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t 
 	dict_size = mag->len - start;
 	if (!ok || mag->failed)
 	{
-		ldr_set_error(err, err_size, mag->failed ? "Out of memory" :
-			"The disk image of %s is damaged", g->title);
+		ldr_error_damaged(err, err_size, mag, g->title);
 		return 0;
 	}
 
@@ -356,10 +355,7 @@ static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t 
 	h.dict = dict_size;
 	h.decode = string1_size; /* start of the decoding table */
 	h.undo_size = g->undo_size;
-	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
-		h.undo_pc = found + 42;
-	ms_put_mag_header(mag->p, &h);
-	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
+	ldr_finish_mag(mag, &h, g->undo_pc, g->protection, g->protection_at);
 	return 1;
 }
 

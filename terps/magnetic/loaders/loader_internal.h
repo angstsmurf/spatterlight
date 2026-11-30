@@ -149,6 +149,27 @@ void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 /* The header of the .mag file is written with ms_put_mag_header() (see
    ms_bytes.h). */
 
+/* The Pawn's code is one piece on the 8-bit machines; this much of it is
+   data that changes during play. */
+#define PAWN_UNDO_SIZE 0x3C00
+
+/* Whether the code of the .mag being built in mag, after its header,
+   starts as every game's does: with LEA (PC). */
+int ldr_mag_code_starts_ok(const struct ldr_buf *mag);
+
+/* Finishes a .mag: sets h->undo_pc from where undo_pc (if not 0) is found
+   in the code, writes the header and takes out the copy protection (see
+   ldr_nop_pattern). h->code must be set. */
+void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
+	const char *protection, type32 protection_at);
+
+/* The errors of a game on disk images: "Out of memory" if mag has
+   failed, else that the image of the game titled title is damaged; and
+   that the other disk of a game on two is missing. */
+void ldr_error_damaged(char *err, size_t err_size, const struct ldr_buf *mag,
+	const char *title);
+void ldr_error_other_disk(char *err, size_t err_size, const char *title);
+
 /* The emulator only takes 64K in the first string section: whatever is
    past that is counted as the start of the second. */
 void ldr_split_strings(type32 string1_size, type32 string2_size, type32 *string1,
