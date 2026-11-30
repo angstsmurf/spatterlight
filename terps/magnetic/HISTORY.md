@@ -1526,3 +1526,246 @@ tracing build of `emu.c`:
     and playback script that follow are already in MaP2 layout.
   - MaP2 frame: 2-byte pad, `read_l2` size, w, h, 0, planar data, then an
     optional mask (`((w-1)/8+2)&~1` bytes per row; a set bit = transparent).
+
+## The interpreter's change history (from `emu.c`)
+
+The version history that headed `emu/emu.c` until 2026-11-30, as it was. The initials are those of the authors named
+in `emu.c`'s header.
+
+```
+0.1  123096 : Making the 68000 emulation work. Converting C64 6510 code to
+    -010297   C isn't all that much fun. Don't mention the word "BUG".
+
+0.2  010397 : Debugging, debugging, debugging... Probably quite a lot left
+              as well. Haven't tried it out in practice yet.
+
+0.3  010497 : String decoding now works. Trying out on the real thing - more
+              bugs, modest success. Implementing some very specialized
+              instructions. 0xA0FF gives the word nightmare a whole new
+              meaning.
+
+0.4  010597 : Getting better... More specialized instructions coming up. The
+              output routines are up and running as well. Occasional
+              emulation bugs still show up due to my MS-style program
+              developing techniques ;-) First playable version [The Pawn].
+
+0.5  010697 : Trying out with Jinxter. Sigh... Back to reverse engineering
+              (10+ new instructions, separate dictionary and two string
+              banks - these guys sure had some space problems).
+
+0.6  010997 : Guild of Thieves seems to work now as well. Jinxter still has
+              a small problem with the parsing (I know of _one_ different
+              reaction) - probably due to the not-so-nice dict_lookup2().
+              Load/Save implemented.
+
+0.7  011097 : The last (major) bug is now fixed (an 8-bit variable instead
+              of a 16-bit one messed up the adjectives). Small cleanup.
+
+0.8  011397 : Now also runs Fish and Corruption. Small status-bar fix.
+
+0.9  011497 : New single-file format. Improved user friendliness.
+
+0.91 011597 : More cleaning. Random number range fixed. Other minor bugfixes.
+
+0.92 011897 : Major dict_lookup() overhaul. Minor cleanups. <= 64K memory
+              blocks. Seems like the file format wasn't that great after all
+              (most suitable for one big block).
+
+0.93 012097 : New file format. Fast restarts (no loading). UNDO implemented.
+              Subtle but fatal bug in Write_string() removed [Corruption].
+
+0.94 012397 : Emulation bug (rotations) fixed. Prng slightly improved, or
+              at least changed. :-) Admode $xx(PC,[A|D]x) implemented.
+
+0.95 012597 : Another one bites the dust - bit operations with register
+              source were broken. __MSDOS__ ifdef inserted (changes by
+              David Kinder). Error reporting improved (initiative by
+              Paul David Doherty).
+
+0.96 012697 : No flag changes after MOVE xx,Ax (version>1) - Duhh...
+
+0.97 020497 : Small output handling bug (0x7E-handling) for version>=3
+
+0.98 040497 : Pain, agony... Another bit operation bug spotted and removed.
+              A difference between version 0 and the rest (MOVEM.W) caused
+              problems with Myth. Also, findproperties behaved badly with
+              bit 14 set (version 3 only?). dict_lookup() didn't recognise
+              composite words properly.
+
+0.99 041697 : ADDQ/SUBQ xx,Ax doesn't set flags for (version>=3) [corruption]
+              Small dict_lookup() fix (must be checked thoroughly once more).
+              Difference between versions in findproperties caused problems
+              with Jinxter. [light match/unicorn]. Integrated gfx-handling.
+
+0.9A 050397 : = instead of == caused problems. Sign error in do_findprop()
+              Stupid A0F1 quirk removed. SAVEMEM flag added.
+
+0.9B 050997 : Small ms_showpic() modification.
+
+0.9C 051297 : Fixes for running Magnetic Windows games.
+
+0.9D 080297 : Minor improvements to save some memory. Bug fix: Last picture
+              couldn't be extracted when SAVEMEM was set. Use time() to get
+              initial random seed.
+
+1.0  082897 : First public release.
+
+2.0  081599 : [DK] Fixed Wonderland bug: ADDA and SUBA don't change
+              the condition codes.
+              [DK] Changed the A0EF line A opcode to do nothing, rather
+              than exit the interpreter. This opcode is used by the
+              PRINTER command available in some games.
+
+2.0  082799 : [DK] Merged in Stefan Jokisch's MS-DOS changes.
+            : [DK] Changed MS-DOS ifdefs to also depend on __BORLANDC__.
+
+2.0  092699 : [DK] ADDA and SUBA always operate on the entire address
+            : register, rather than using the opcode size.
+
+2.0  101699 : [DK] Changed handling of string buffer to cope with
+            : MS-DOS limitations.
+
+2.0  102399 : [DK] Fixed spurious capitalization and leading white
+              space problems.
+
+2.0  102499 : [DK] Hopefully fixed problem in dict_lookup() with
+              dictionary words ending with a space character.
+
+2.0  102699 : [SM] Added code to line_a DF for displaying pictures
+              in version 4 games. Also modified line_a E1 (readline)
+              for additional security check to avoid false DF actions
+
+2.0  102799 : [SM] Changed line_a DF for game locations where the
+              picture request is not the first DF after keyboard input.
+
+2.0  102999 : [SM] Another slight modification of DF for Collection games
+              compatibility
+
+2.0  103099 : [DK] Fixed "#undo" for version 4 games.
+
+2.0  110299 : [SM] One more fix to DF code for image indexing
+
+2.0  110799 : [DK] Disabled calls to ms_statuschar() for version 4 games.
+              Disabled printing of spurious '@' characters to the status
+              bar (Spectrum Pawn 2.3)
+
+2.0  110999 : [DK] Added an extra allowed return code to ms_getchar()
+              of 1, which means that the calling opcode should be
+              terminated immediately. This is needed to prevent possible
+              corruption of the game's memory in interpreters which
+              allow a new game to be loaded without restarting
+              (e.g. the Windows version).
+
+2.0  112099 : [DK] Allowed all games to have a code segment greater than
+              65536 bytes. This is needed for Acorn Jinxter 1.3 to run.
+
+2.0  112199 : [NK] Fixed dictionary code for Guild of Thieves 1.3.
+
+2.0  112199 : [PDD] Made whether or not a game has a separate dictionary
+              independant of the version number.
+
+2.0  121399 : [DK] Changed fix for spurious capitalization to apply to
+              all game versions.
+
+2.0  011500 : [DK] Added support for a new graphics format for the
+              Magnetic Windows games.
+
+2.0  012900 : [DK] Fixed a bug in ms_extract2 and tidied up ms_showpic
+              and ms_extract.
+
+2.0  020500 : [DK] For v4, ms_showpic() is only called if pic_index > 0.
+
+2.0  021100 : [DK] Updated #define for MSDOS to include lfopen().
+
+2.0  022700 : [DK] A0E3 appears to be used to turn windows on and off.
+              If it is called with d1 == 0 then graphics are turned off.
+              [DK] Fixed a problem with v4 graphics not showing after
+              loading a new .mag file into the interpreter.
+
+2.0  040900 : [DK] Completely changed the graphics format for v4 games.
+
+2.0  041500 : [DK] ms_get_anim_frame() now returns a masking flag.
+
+2.0  041700 : [SM] ms_get_anim_frame() now returns the frame mask. One bug
+              removed that messed up the frame sequence.
+
+2.0  042200 : [DK] More animation work.
+
+2.0  050400 : [SM] Even more animation work.
+
+2.0  050500 : [SM] Oh no, more animation work.
+
+2.0  050700 : [DK] A little tidying up.
+
+2.0  060300 : [DK] More tidying and adding type casts to prevent
+              compiler warnings.
+
+2.0  061800 : [DK] Merged in Stefan's latest animation changes.
+
+2.0  070900 : [DK] Figured out what the final argument to the animation
+              command 0x01 means, with the result that nearly all the
+              animations in Wonderland play correctly.
+
+2.0  072300 : [DK] Added an extra check to A0E3 to stop graphics being
+              accidentally turned off in the Collection Vol. 1 games.
+              Added animation command 0x00 (stop) for Corruption.
+
+2.0  080600 : [SM] Minor change to A0DF code for preventing mysterious
+              crash in MW-Fish!
+
+2.0  081700 : [SM] Adjusted lower code offsets for A0DF, now the missing 
+              Wonderland image comes up correctly.
+
+2.0  081700 : [SM] Changed 03 animation command to act as "repeat comannd"
+              with Collection games and "Stop" for Wonderland.
+
+2.0  081700 : [SM] Changes to the 0x05 animation command for "outpal"
+              picture.
+
+2.0  082800 : [DK] Added ms_anim_is_repeating(), plus a few more minor
+              corrections.
+
+2.0  092300 : [DK] Added a workaround for problems with Wonderland's
+              "catter" animation.
+
+2.1  032002 : [SM] Added support for Magnetic Windows' online hints.
+
+2.1  040202 : [SM] Added small A0DF workaround for non-supported functions.
+
+2.1  042002 : [DK] Reset hint variables in ms_freemem().
+
+2.2  020303 : [DK] Cleaned up hint code.
+
+2.2  022303 : [DK] Added fallback hint support if ms_showhints() returns 0.
+              [DK] Added argument to ms_getchar() to indicate if #undo
+              should be translated.
+
+2.2  022503 : [DK] Memory for hints is only allocated when needed.
+
+2.2  031203 : [DK] Reduced the memory used for hints to about 45k, which
+              seems to be small enough for MS-DOS.
+
+2.3  080722 : [SM] Added support for Wonderland music scores. The scores 
+              are identified by the accompanying picture name.
+
+2.3  080723 : [SM] Added #sound control command to toggle sound support 
+              on interpreter level
+
+2.3  080725 : [SM] Added isSoundEnabled to check sound status on game level
+
+2.3  080804 : [SM] line_A DF code completely rewritten. SoundEnabled,
+              basetable and gfx_table removed 
+
+2.3  080811 : [DK] Changed prototype for ms_sndextract and removed
+              memory leaks.
+
+2.3  080811 : [SM] line_A DF rewrite broke hints support. Fixed.
+
+2.3  080812 : [DK] Changed prototype for ms_playmusic and removed the
+              need for ms_sndextract as an externally visible function.
+
+2.3.1 181223 : [DK] Fixed a buffer over-run problem.
+
+2.4.0 261129 : Spatterlight: Magnetic Windows maps, item icons and
+               room pictures; the native dictionary of 68000 games.
+```
