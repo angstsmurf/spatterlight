@@ -5,6 +5,7 @@
  */
 
 #include "glk_internal.h"
+#include "gi_blorb.h"
 
 
 /*
@@ -111,15 +112,25 @@ gms_items_arrange (void)
 }
 
 
-#if defined (SPATTERLIGHT)
+/*
+ * Item icons need a way to make a picture into a Glk image: the temporary
+ * files of Spatterlight, or Gargoyle's garglk_add_resource_from_memory().
+ * Without one, the items window lists names only.
+ */
+#if defined (SPATTERLIGHT) || defined (GLK_MODULE_GARGLK_MEMORY_RESOURCES)
+#define GMS_ITEM_ICONS
+#endif
+
+#if defined (GMS_ITEM_ICONS)
 
 /*
  * The icons are 24 pixels square and one bit deep, which is small on a
  * modern display.  They are drawn at twice that size, from pictures of
  * four times the size so that they stay sharp on a display with two pixels
- * to the point.  Glk draws pictures from files, so each icon is written as
- * a BMP, the first time it is wanted, to the end of one temporary file that
- * is kept for the session.
+ * to the point.  Each icon is made into a PNG the first time it is wanted.
+ * Gargoyle takes the PNG from memory; Spatterlight draws pictures from
+ * files, so there it goes to the end of one temporary file that is kept
+ * for the session.
  */
 enum {
   GMS_ICON_ZOOM = 2, GMS_ICON_OVERSAMPLE = 2, GMS_ICON_CACHE = 512,
@@ -131,29 +142,161 @@ static struct {
   glui32 image, width, height;
 } gms_icon_cache[GMS_ICON_CACHE];
 static int gms_icon_count = 0;
-static char gms_icon_path[1024];
 
 
 /*
- * gms_icon_write()
+ * gms_png_put32()
  *
- * Add an icon to the temporary file as a one-bit BMP, black on white,
- * each pixel of it a square of scale pixels.  Returns the place and the
- * length of the BMP in the file, or FALSE.
+ * Write a number to a PNG, most significant byte first.
  */
-static int
-gms_icon_write (const type8 *bits, glui32 width, glui32 height,
-                glui32 row_bytes, glui32 scale,
-                glui32 *offset, glui32 *length)
+static void
+gms_png_put32 (type8 *out, glui32 value)
 {
-  static const type8 palette[8] = { 0xff, 0xff, 0xff, 0, 0, 0, 0, 0 };
+  out[0] = (value >> 24) & 0xff;
+  out[1] = (value >> 16) & 0xff;
+  out[2] = (value >> 8) & 0xff;
+  out[3] = value & 0xff;
+}
+
+
+/*
+ * gms_png_chunk()
+ *
+ * Finish the PNG chunk at out, whose type and data of the given length are
+ * in place after the room left for the length: write the length and the
+ * CRC.  Returns the size of the whole chunk.
+ */
+static glui32
+gms_png_chunk (type8 *out, glui32 length)
+{
+  glui32 crc = 0xffffffffu, index;
+  int bit;
+
+  gms_png_put32 (out, length);
+  for (index = 4; index < 8 + length; index++)
+    {
+      crc ^= out[index];
+      for (bit = 0; bit < 8; bit++)
+        crc = (crc >> 1) ^ (0xedb88320u & (0u - (crc & 1)));
+    }
+  gms_png_put32 (out + 8 + length, crc ^ 0xffffffffu);
+  return 12 + length;
+}
+
+
+/*
+ * gms_icon_png()
+ *
+ * Make an icon into a one-bit grey PNG, black on white, each pixel of it
+ * a square of scale pixels.  The image data is stored, not compressed: an
+ * icon is small.  Returns the PNG, to be freed, and its length, or NULL.
+ */
+static type8 *
+gms_icon_png (const type8 *bits, glui32 width, glui32 height,
+              glui32 row_bytes, glui32 scale, glui32 *length)
+{
+  static const type8 signature[8] = {
+    0x89, 'P', 'N', 'G', '\r', '\n', 0x1a, '\n'
+  };
   glui32 out_width = width * scale, out_height = height * scale;
-  glui32 out_row = ((out_width + 31) / 32) * 4;
-  glui32 image_size = out_row * out_height;
-  glui32 file_size = 62 + image_size, x, y;
-  type8 header[54], *row;
+  glui32 out_row = 1 + (out_width + 7) / 8;
+  glui32 raw_size = out_row * out_height;
+  glui32 blocks = (raw_size + 0xfffe) / 0xffff;
+  glui32 idat_size = 2 + 5 * blocks + raw_size + 4;
+  glui32 adler_low = 1, adler_high = 0, x, y, done, position;
+  type8 *png, *raw;
+
+  png = malloc (8 + 25 + 12 + idat_size + 12);
+  if (!png)
+    return NULL;
+  memcpy (png, signature, sizeof (signature));
+  position = sizeof (signature);
+
+  /* The header: one bit to the pixel, grey, no interlacing. */
+  memcpy (png + position + 4, "IHDR", 4);
+  gms_png_put32 (png + position + 8, out_width);
+  gms_png_put32 (png + position + 12, out_height);
+  png[position + 16] = 1;
+  png[position + 17] = 0;
+  png[position + 18] = 0;
+  png[position + 19] = 0;
+  png[position + 20] = 0;
+  position += gms_png_chunk (png + position, 13);
+
+  /*
+   * The rows, each after a byte for no filter, go to the end of the IDAT
+   * chunk, to be moved down into stored blocks.  A set bit is white in a
+   * grey PNG, and a set bit of an icon is black.
+   */
+  raw = png + position + 8 + idat_size - raw_size;
+  for (y = 0; y < out_height; y++)
+    {
+      const type8 *source = bits + (y / scale) * row_bytes;
+      type8 *row = raw + y * out_row;
+
+      row[0] = 0;
+      memset (row + 1, 0xff, out_row - 1);
+      for (x = 0; x < out_width; x++)
+        {
+          glui32 pixel = x / scale;
+
+          if (source[pixel >> 3] & (1 << (pixel & 7)))
+            row[1 + (x >> 3)] &= ~(0x80 >> (x & 7));
+        }
+    }
+  for (x = 0; x < raw_size; x++)
+    {
+      adler_low = (adler_low + raw[x]) % 65521;
+      adler_high = (adler_high + adler_low) % 65521;
+    }
+
+  /* A zlib stream of stored blocks.  The data only ever moves down. */
+  memcpy (png + position + 4, "IDAT", 4);
+  {
+    type8 *out = png + position + 8;
+
+    *out++ = 0x78;
+    *out++ = 0x01;
+    for (done = 0; done < raw_size;)
+      {
+        glui32 size = raw_size - done > 0xffff ? 0xffff : raw_size - done;
+
+        out[0] = done + size == raw_size ? 1 : 0;
+        out[1] = size & 0xff;
+        out[2] = size >> 8;
+        out[3] = ~size & 0xff;
+        out[4] = (~size >> 8) & 0xff;
+        memmove (out + 5, raw + done, size);
+        out += 5 + size;
+        done += size;
+      }
+    gms_png_put32 (out, adler_high << 16 | adler_low);
+  }
+  position += gms_png_chunk (png + position, idat_size);
+
+  memcpy (png + position + 4, "IEND", 4);
+  position += gms_png_chunk (png + position, 0);
+
+  *length = position;
+  return png;
+}
+
+
+#if defined (SPATTERLIGHT)
+
+static char gms_icon_path[1024];
+
+/*
+ * gms_icon_register()
+ *
+ * Add a PNG to the temporary file, and return its Glk image, or 0.
+ */
+static glui32
+gms_icon_register (const type8 *png, glui32 length)
+{
   long start;
   FILE *stream;
+  int written;
 
   if (!gms_icon_path[0])
     {
@@ -163,74 +306,43 @@ gms_icon_write (const type8 *bits, glui32 width, glui32 height,
       if (!folder || !folder[0])
         folder = "/tmp";
       snprintf (gms_icon_path, sizeof (gms_icon_path),
-                "%s%smagneticiconsXXXXXX.bmp", folder,
+                "%s%smagneticiconsXXXXXX.png", folder,
                 folder[strlen (folder) - 1] == '/' ? "" : "/");
       descriptor = mkstemps (gms_icon_path, 4);
       if (descriptor < 0)
         {
           gms_icon_path[0] = '\0';
-          return FALSE;
+          return 0;
         }
       close (descriptor);
     }
 
   stream = fopen (gms_icon_path, "ab");
   if (!stream)
-    return FALSE;
+    return 0;
   fseek (stream, 0, SEEK_END);
   start = ftell (stream);
-  row = calloc (1, out_row);
-  if (start < 0 || !row)
-    {
-      free (row);
-      fclose (stream);
-      return FALSE;
-    }
-
-  memset (header, 0, sizeof (header));
-  header[0] = 'B';
-  header[1] = 'M';
-  header[2] = file_size & 0xff;
-  header[3] = (file_size >> 8) & 0xff;
-  header[4] = (file_size >> 16) & 0xff;
-  header[10] = 62;                      /* where the bitmap starts */
-  header[14] = 40;                      /* size of the info header */
-  header[18] = out_width & 0xff;
-  header[19] = (out_width >> 8) & 0xff;
-  header[22] = out_height & 0xff;
-  header[23] = (out_height >> 8) & 0xff;
-  header[26] = 1;                       /* planes */
-  header[28] = 1;                       /* bits per pixel */
-  header[34] = image_size & 0xff;
-  header[35] = (image_size >> 8) & 0xff;
-  header[36] = (image_size >> 16) & 0xff;
-  header[46] = 2;                       /* colours */
-  fwrite (header, 1, sizeof (header), stream);
-  fwrite (palette, 1, sizeof (palette), stream);
-
-  /* A BMP has its rows from the bottom up and the leftmost pixel on top. */
-  for (y = out_height; y-- > 0;)
-    {
-      const type8 *source = bits + (y / scale) * row_bytes;
-
-      memset (row, 0, out_row);
-      for (x = 0; x < out_width; x++)
-        {
-          glui32 pixel = x / scale;
-
-          if (source[pixel >> 3] & (1 << (pixel & 7)))
-            row[x >> 3] |= 0x80 >> (x & 7);
-        }
-      fwrite (row, 1, out_row, stream);
-    }
-  free (row);
-
-  if (fclose (stream) != 0)
-    return FALSE;
-  *offset = (glui32) start;
-  *length = file_size;
-  return TRUE;
+  written = start >= 0 && fwrite (png, 1, length, stream) == length;
+  if (fclose (stream) != 0 || !written)
+    return 0;
+  return gli_add_resource_from_path (giblorb_ID_Pict, gms_icon_path,
+                                     (glui32) start, length);
 }
+
+#else
+
+/*
+ * gms_icon_register()
+ *
+ * Give a PNG to Gargoyle, and return its Glk image, or 0.
+ */
+static glui32
+gms_icon_register (const type8 *png, glui32 length)
+{
+  return garglk_add_resource_from_memory (giblorb_ID_Pict, png, length);
+}
+
+#endif
 
 
 /*
@@ -245,7 +357,7 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
   char name[9];
   const type8 *data;
   type32 size;
-  glui32 bits_size, row_bytes, offset, length, image = 0;
+  glui32 bits_size, row_bytes, length, image = 0;
   int index;
 
   if (!gms_option.graphics
@@ -277,12 +389,18 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
       bits_size = row_bytes * *height;
       if (*width > 0 && *width <= GMS_ICON_MAX_SIDE
           && *height > 0 && *height <= GMS_ICON_MAX_SIDE
-          && bits_size <= size - 6 && row_bytes * 8 >= *width
-          && gms_icon_write (data + 6, *width, *height, row_bytes,
-                             GMS_ICON_ZOOM * GMS_ICON_OVERSAMPLE,
-                             &offset, &length))
-        image = gli_add_resource_from_path (giblorb_ID_Pict, gms_icon_path,
-                                            offset, length);
+          && bits_size <= size - 6 && row_bytes * 8 >= *width)
+        {
+          type8 *png = gms_icon_png (data + 6, *width, *height, row_bytes,
+                                     GMS_ICON_ZOOM * GMS_ICON_OVERSAMPLE,
+                                     &length);
+
+          if (png)
+            {
+              image = gms_icon_register (png, length);
+              free (png);
+            }
+        }
       *width *= GMS_ICON_ZOOM;
       *height *= GMS_ICON_ZOOM;
     }
@@ -336,7 +454,7 @@ gms_items_list (const char *heading, type8 list)
 
       if (links)
         glk_set_hyperlink (items[index]);
-#if defined (SPATTERLIGHT)
+#if defined (GMS_ITEM_ICONS)
       {
         glui32 image, width, height;
 
