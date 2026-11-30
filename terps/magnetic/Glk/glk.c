@@ -874,6 +874,160 @@ gms_expand_abbreviations (char *buffer, int size)
 
 
 /*
+ * gms_drop_quiet_prompt()
+ *
+ * After a quiet request the game's blank line and prompt are dropped, so
+ * that the prompt it answered stays; anything more it says is printed.
+ */
+static void
+gms_drop_quiet_prompt (void)
+{
+  int index, prompts = 0;
+
+  gms_quiet_request = FALSE;
+  for (index = 0; index < gms_output_length; index++)
+    {
+      char c = gms_output_buffer[index];
+
+      if (c == '>')
+        prompts++;
+      else if (c != ' ' && c != '\n')
+        break;
+    }
+  if (index == gms_output_length && prompts <= 1)
+    {
+      gms_output_delete ();
+      gms_output_prompt = TRUE;
+    }
+}
+
+
+/*
+ * gms_read_from_log()
+ *
+ * Read the next line of the input log being read, if any, and echo it in
+ * input style. On end of file, close the stream so that input resumes from
+ * line requests. Returns TRUE if a line was read.
+ */
+static int
+gms_read_from_log (void)
+{
+  glui32 chars;
+
+  if (!gms_stream.readlog)
+    return FALSE;
+
+  chars = glk_get_line_stream (gms_stream.readlog,
+                               gms_input_buffer, sizeof (gms_input_buffer));
+  if (chars > 0)
+    {
+      glk_set_style (style_Input);
+      glk_put_buffer (gms_input_buffer, chars);
+      glk_set_style (style_Normal);
+
+      gms_input_length = chars;
+      return TRUE;
+    }
+
+  glk_stream_close (gms_stream.readlog, NULL);
+  gms_stream.readlog = NULL;
+  return FALSE;
+}
+
+
+/*
+ * gms_log_input()
+ *
+ * Write the line in the input buffer, which has no newline yet, to any
+ * input log being written.
+ */
+static void
+gms_log_input (void)
+{
+  if (gms_stream.inputlog)
+    {
+      glk_put_string_stream (gms_stream.inputlog, gms_input_buffer);
+      glk_put_char_stream (gms_stream.inputlog, '\n');
+    }
+}
+
+
+/*
+ * gms_empty_input()
+ *
+ * Replace the line in the input buffer with an empty one, for input the
+ * game is not to see.
+ */
+static void
+gms_empty_input (void)
+{
+  gms_input_buffer[0] = '\n';
+  gms_input_length = 1;
+}
+
+
+/*
+ * gms_is_help_request()
+ *
+ * TRUE if the line is "help" on its own, ignoring case and spaces.
+ */
+static int
+gms_is_help_request (const char *line)
+{
+  int posn;
+
+  posn = strspn (line, "\t ");
+  if (gms_strncasecmp (line + posn, "help", strlen ("help")) != 0)
+    return FALSE;
+
+  line += posn + strlen ("help");
+  return strspn (line, "\t ") == strlen (line);
+}
+
+
+/*
+ * gms_local_input()
+ *
+ * Abbreviations and Glk port commands in the line in the input buffer. A
+ * first non-space character that is a quote turns both off for the line,
+ * and is deleted. Otherwise abbreviations are expanded, a standalone "help"
+ * is noted, and a Glk command is run. Returns TRUE if the line was a Glk
+ * command, which the game is not to see.
+ */
+static int
+gms_local_input (void)
+{
+  char *command;
+
+  if (!gms_option.abbreviations && !gms_option.commands)
+    return FALSE;
+
+  command = gms_input_buffer + strspn (gms_input_buffer, "\t ");
+  if (command[0] == '\'')
+    {
+      memmove (command, command + 1, strlen (command));
+      return FALSE;
+    }
+
+  if (gms_option.abbreviations)
+    gms_expand_abbreviations (gms_input_buffer, sizeof (gms_input_buffer));
+
+  if (!gms_option.commands)
+    return FALSE;
+
+  if (gms_is_help_request (gms_input_buffer))
+    gms_output_register_help_request ();
+
+  if (gms_command_escape (gms_input_buffer, &gms_undo_notification))
+    {
+      gms_output_silence_help_hints ();
+      return TRUE;
+    }
+  return FALSE;
+}
+
+
+/*
  * gms_buffer_input
  *
  * Read and buffer a line of input.  If there is an input log active, then
@@ -893,31 +1047,8 @@ gms_buffer_input (void)
    * output.
    */
   gms_status_notify ();
-
-  /*
-   * After a quiet request the game's blank line and prompt are dropped, so
-   * that the prompt it answered stays; anything more it says is printed.
-   */
   if (gms_quiet_request)
-    {
-      int index, prompts = 0;
-
-      gms_quiet_request = FALSE;
-      for (index = 0; index < gms_output_length; index++)
-        {
-          char c = gms_output_buffer[index];
-
-          if (c == '>')
-            prompts++;
-          else if (c != ' ' && c != '\n')
-            break;
-        }
-      if (index == gms_output_length && prompts <= 1)
-        {
-          gms_output_delete ();
-          gms_output_prompt = TRUE;
-        }
-    }
+    gms_drop_quiet_prompt ();
   gms_output_flush ();
 
   /*
@@ -933,131 +1064,32 @@ gms_buffer_input (void)
       gms_normal_string (GMS_INPUT_PROMPT);
     }
 
-  /*
-   * If we have an input log to read from, use that until it is exhausted.  On
-   * end of file, close the stream and resume input from line requests.
-   */
-  if (gms_stream.readlog)
-    {
-      glui32 chars;
+  /* An input log being read is used until it is exhausted. */
+  if (gms_read_from_log ())
+    return;
 
-      /* Get the next line from the log stream. */
-      chars = glk_get_line_stream (gms_stream.readlog,
-                                   gms_input_buffer, sizeof (gms_input_buffer));
-      if (chars > 0)
-        {
-          /* Echo the line just read in input style. */
-          glk_set_style (style_Input);
-          glk_put_buffer (gms_input_buffer, chars);
-          glk_set_style (style_Normal);
-
-          /* Note how many characters buffered, and return. */
-          gms_input_length = chars;
-          return;
-        }
-
-      /*
-       * We're at the end of the log stream.  Close it, and then continue
-       * on to request a line from Glk.
-       */
-      glk_stream_close (gms_stream.readlog, NULL);
-      gms_stream.readlog = NULL;
-    }
-
-  /*
-   * No input log being read, or we just hit the end of file on one.  Revert
-   * to normal line input; start by getting a new line from Glk.
-   */
   gms_read_line (gms_input_buffer, sizeof (gms_input_buffer));
 
-  /* Special handling for "undo" commands. */
+  /* An "undo" is logged, and the game sees an empty line. */
   if (gms_command_undo_special (gms_input_buffer))
     {
-      /* Write the "undo" to any input log. */
-      if (gms_stream.inputlog)
-        {
-          glk_put_string_stream (gms_stream.inputlog, gms_input_buffer);
-          glk_put_char_stream (gms_stream.inputlog, '\n');
-        }
-
-      /* Overwrite buffer with an empty line if we saw "undo". */
-      gms_input_buffer[0] = '\n';
-      gms_input_length = 1;
-
+      gms_log_input ();
+      gms_empty_input ();
       gms_undo_notification = TRUE;
       return;
     }
 
-  /*
-   * If neither abbreviations nor local commands are enabled, use the data
-   * read above without further massaging.
-   */
-  if (gms_option.abbreviations || gms_option.commands)
+  if (gms_local_input ())
     {
-      char *command;
-
-      /*
-       * If the first non-space input character is a quote, bypass all
-       * abbreviation expansion and local command recognition, and use the
-       * unadulterated input, less introductory quote.
-       */
-      command = gms_input_buffer + strspn (gms_input_buffer, "\t ");
-      if (command[0] == '\'')
-        {
-          /* Delete the quote with memmove(). */
-          memmove (command, command + 1, strlen (command));
-        }
-      else
-        {
-          /* Check for, and expand, any abbreviated commands. */
-          if (gms_option.abbreviations)
-            {
-              gms_expand_abbreviations (gms_input_buffer,
-                                        sizeof (gms_input_buffer));
-            }
-
-          /*
-           * Check for standalone "help", then for Glk port special commands;
-           * suppress the interpreter's use of this input for Glk commands
-           * by overwriting the line with a single newline character.
-           */
-          if (gms_option.commands)
-            {
-              int posn;
-
-              posn = strspn (gms_input_buffer, "\t ");
-              if (gms_strncasecmp (gms_input_buffer + posn,
-                                   "help", strlen ("help"))== 0)
-                {
-                  if (strspn (gms_input_buffer + posn + strlen ("help"), "\t ")
-                      == strlen (gms_input_buffer + posn + strlen ("help")))
-                    {
-                      gms_output_register_help_request ();
-                    }
-                }
-
-              if (gms_command_escape (gms_input_buffer,
-                                      &gms_undo_notification))
-                {
-                  gms_output_silence_help_hints ();
-                  gms_input_buffer[0] = '\n';
-                  gms_input_length = 1;
-                  return;
-                }
-            }
-        }
+      gms_empty_input ();
+      return;
     }
 
   /*
-   * If there is an input log active, log this input string to it.  Note that
-   * by logging here we get any abbreviation expansions but we won't log glk
-   * special commands, nor any input read from a current open input log.
+   * Log the line, with any abbreviations expanded; Glk commands and lines
+   * read from an input log are not logged.
    */
-  if (gms_stream.inputlog)
-    {
-      glk_put_string_stream (gms_stream.inputlog, gms_input_buffer);
-      glk_put_char_stream (gms_stream.inputlog, '\n');
-    }
+  gms_log_input ();
 
   /*
    * Now append a newline to the buffer, since Glk line input doesn't provide
