@@ -37,6 +37,9 @@
 - Undo goes back any number of turns, up to 100. A room you have visited before shows its picture again, and so does the room undo takes you back to.
 - The pictures of a Magnetic Windows game share one pixel size, so small pictures no longer get coarse pixels and a very tall window.
 
+### TADS
+- A damaged TADS 3 game file or saved game can no longer make the interpreter write outside its memory while it loads code that the game compiled while running. It reports the file as invalid instead. From TADS Runner.
+
 ### General
 - Text now flows beside a margin image drawn right after a flow break, instead of running underneath it.
 - Command-O no longer brings forward a file dialog or an old panel whose buttons do nothing. It reuses only an Open Game panel that is showing.

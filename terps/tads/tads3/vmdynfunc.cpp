@@ -415,6 +415,19 @@ void CVmDynamicFunc::reload_from_image(VMG_ vm_obj_id_t self,
 void CVmDynamicFunc::load_image_data(VMG_ vm_obj_id_t self,
                                      const char *ptr, size_t siz)
 {
+    /* make sure we have the bytecode length and object reference count */
+    if (siz < 4)
+        err_throw(VMERR_INVAL_METACLASS_DATA);
+
+    /*
+     *   make sure the data block holds everything the header says follows:
+     *   the method context and source values, the byte code, and the
+     *   object reference offsets
+     */
+    if (siz - 4 < 2*VMB_DATAHOLDER + (size_t)osrp2(ptr)
+                  + 2*(size_t)osrp2(ptr + 2))
+        err_throw(VMERR_INVAL_METACLASS_DATA);
+
     /* free our existing extension, if we have one */
     if (ext_ != 0)
         G_mem->get_var_heap()->free_mem(ext_);
@@ -447,9 +460,27 @@ void CVmDynamicFunc::load_image_data(VMG_ vm_obj_id_t self,
     memcpy(ext->get_bytecode_ptr(), ptr, bytecode_len);
     ptr += bytecode_len;
 
-    /* load the object reference offsets */
+    /*
+     *   load the object reference offsets, making sure each one leaves
+     *   room for a full OBJECT_ID within the byte code
+     */
     for (int i = 0 ; i < obj_ref_cnt ; ++i, ptr += 2)
-        ext->obj_refs[i] = osrp2(ptr);
+    {
+        uint ofs = osrp2(ptr);
+        if (ofs + VMB_OBJECT_ID > bytecode_len)
+        {
+            /*
+             *   Drop the extension rather than trimming obj_ref_cnt, since
+             *   the prefix and byte code are located after obj_refs[] by
+             *   obj_ref_cnt.  mark_refs() and notify_delete() handle a
+             *   null extension.
+             */
+            G_mem->get_var_heap()->free_mem(ext_);
+            ext_ = 0;
+            err_throw(VMERR_INVAL_METACLASS_DATA);
+        }
+        ext->obj_refs[i] = ofs;
+    }
 }
 
 
@@ -524,10 +555,28 @@ void CVmDynamicFunc::restore_from_file(VMG_ vm_obj_id_t self,
     /* read the object references, fixing each one up in the bytecode */
     for (int i = 0 ; i < obj_ref_cnt ; ++i)
     {
-        /* read and save the offset of this reference */
-        uint ofs = ext->obj_refs[i] = fp->read_uint2();
+        /* read the offset of this reference */
+        uint ofs = fp->read_uint2();
 
-        /* fix up the object ID in the bytecode data */
+        /*
+         *   make sure the reference leaves room for a full OBJECT_ID within
+         *   the byte code; otherwise the fixup would write out of bounds
+         */
+        if (ofs + VMB_OBJECT_ID > bytecode_len)
+        {
+            /*
+             *   Drop the extension rather than trimming obj_ref_cnt, since
+             *   the prefix and byte code are located after obj_refs[] by
+             *   obj_ref_cnt.  mark_refs() and notify_delete() handle a
+             *   null extension.
+             */
+            G_mem->get_var_heap()->free_mem(ext_);
+            ext_ = 0;
+            err_throw(VMERR_BAD_SAVED_STATE);
+        }
+
+        /* save the offset and fix up the object ID in the bytecode data */
+        ext->obj_refs[i] = ofs;
         fixups->fix_vmb_obj(vmg_ bc + ofs);
     }
 }
