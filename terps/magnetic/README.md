@@ -86,6 +86,6 @@ Spatterlight and Gargoyle.
 
 `test/` has the headless test suite: `make -C test check`, or
 `test/run_tests.sh`; `make -C test check-sources` checks that the Xcode
-project and `test/Makefile` list every source. `HISTORY.md` is the
-history of the work on the loaders; `TODO.md` lists what is left to do
-to the structure of the code.
+project and `test/Makefile` list every source; `make -C test appcheck`
+compares what the Glk front end sends to the app before and after a
+commit. `HISTORY.md` is the history of the work on the loaders.
