@@ -666,7 +666,7 @@ static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
 static int amiga_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf disk, mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
+	struct ldr_buf disk, mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
 	const struct amiga_game *g;
 	type8 *program;
 	int ok;

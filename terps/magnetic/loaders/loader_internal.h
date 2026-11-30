@@ -17,6 +17,10 @@ struct ldr_buf
 	int failed;
 };
 
+/* An empty buffer, as ldr_buf_free leaves one:
+   struct ldr_buf b = LDR_BUF_INIT; */
+#define LDR_BUF_INIT {0, 0, 0, 0}
+
 void ldr_buf_reserve(struct ldr_buf *b, type32 n);
 void ldr_buf_add(struct ldr_buf *b, const void *data, type32 n);
 void ldr_buf_add_zeros(struct ldr_buf *b, type32 n);

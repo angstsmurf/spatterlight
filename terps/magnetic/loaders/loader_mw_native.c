@@ -117,13 +117,15 @@ static int is_disk_name(const char *path)
 		ldr_has_extension(path, "msa");
 }
 
+static const struct ldr_buf empty = LDR_BUF_INIT;
+
 /* Reads a disk image: an Amiga .adf, or an Atari ST .st or .msa. */
 static int read_disk(const char *path, struct ldr_buf *disk)
 {
 	struct stat st;
 	int ok = 0;
 
-	memset(disk, 0, sizeof(*disk));
+	*disk = empty;
 	if (!is_disk_name(path) || stat(path, &st) || st.st_size > MAX_DISK_SIZE ||
 		!ldr_append_file(disk, path))
 	{
@@ -140,7 +142,6 @@ static int read_disk(const char *path, struct ldr_buf *disk)
 		if (sectors)
 		{
 			ldr_buf_free(disk);
-			memset(disk, 0, sizeof(*disk));
 			ldr_buf_add(disk, sectors, length);
 			free(sectors);
 		}
@@ -193,7 +194,7 @@ static int add_disk_file(struct ldr_buf *out, const struct ldr_buf *disk,
 /* A set of one file. */
 static int rset_from_disk(const struct ldr_buf *disk, const char *name, struct rset *r)
 {
-	struct ldr_buf b = {0, 0, 0, 0};
+	struct ldr_buf b = LDR_BUF_INIT;
 	type8 *data;
 	type32 length;
 
@@ -327,7 +328,7 @@ static int find_disks(const char *path, const char *const *names, int count,
 					continue;
 				if (have[n])
 					ldr_buf_free(&out[n]);
-				memset(&out[n], 0, sizeof(out[n]));
+				out[n] = empty;
 				ldr_buf_add(&out[n], disk.p, disk.len);
 				have[n] = !out[n].failed;
 				best[n] = likeness;
@@ -413,8 +414,8 @@ static char *collection_game_disk(const char *path)
 static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf disk, others[4], set = {0, 0, 0, 0}, more = {0, 0, 0, 0};
-	struct ldr_buf mag = {0, 0, 0, 0};
+	struct ldr_buf disk, others[4], set = LDR_BUF_INIT, more = LDR_BUF_INIT;
+	struct ldr_buf mag = LDR_BUF_INIT;
 	const struct mw_amiga_game *ag;
 	const struct ldr_buf *one = &others[0], *two = &disk;
 	struct rset r, shell;

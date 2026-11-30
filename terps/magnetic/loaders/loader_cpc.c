@@ -423,7 +423,7 @@ static void finish_mag(const struct cpc_game *g, struct ldr_buf *mag, struct ms_
 /* Appends a file of the game, unpacked if it is packed. */
 static int add_file(const struct cpc_set *s, int number, int packed, struct ldr_buf *out)
 {
-	struct ldr_buf raw = {0, 0, 0, 0};
+	struct ldr_buf raw = LDR_BUF_INIT;
 	int ok;
 
 	if (!packed)
@@ -480,7 +480,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, size_t err_size)
 {
 	const struct cpc_game *g = s->game;
-	struct ldr_buf packed = {0, 0, 0, 0};
+	struct ldr_buf packed = LDR_BUF_INIT;
 	type32 code_size, undo_size, string1_size, string2_size, dict_size = 0, start, i;
 	struct ms_mag_header h = {0};
 	int ok, missing = 0;
@@ -630,7 +630,7 @@ static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic
    top byte is set and else into file 7. */
 static int build_gfx(const struct cpc_set *s, struct ldr_buf *out)
 {
-	struct ldr_buf file[3] = { {0, 0, 0, 0}, {0, 0, 0, 0}, {0, 0, 0, 0} };
+	struct ldr_buf file[3] = {LDR_BUF_INIT, LDR_BUF_INIT, LDR_BUF_INIT};
 	type32 slot, slots, pictures = 0;
 	int pawn = s->game->version == 0;
 
@@ -686,7 +686,7 @@ static int cpc_name_matches(const char *path)
 static int cpc_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
+	struct ldr_buf mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
 	struct cpc_set s;
 	int ok;
 

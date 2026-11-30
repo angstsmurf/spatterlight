@@ -298,7 +298,7 @@ static int read_member(const char *dir, const char *prefix, char digit,
 static int build_mag(const char *dir, const char *prefix, const struct dos_game *g,
 	struct ldr_buf *mag, char *err, size_t err_size)
 {
-	struct ldr_buf packed = {0, 0, 0, 0};
+	struct ldr_buf packed = LDR_BUF_INIT;
 	type32 code_size, string1_size, string2_size, dict_size = 0, start;
 	struct ms_mag_header h = {0};
 	int ok;
@@ -521,7 +521,7 @@ static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic
 static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
 	int *has_title)
 {
-	struct ldr_buf index = {0, 0, 0, 0}, disk[2] = {{0, 0, 0, 0}, {0, 0, 0, 0}};
+	struct ldr_buf index = LDR_BUF_INIT, disk[2] = {LDR_BUF_INIT, LDR_BUF_INIT};
 	char *path;
 	type32 slot, i, pictures = 0;
 	int title_at_start = 1;
@@ -591,7 +591,7 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
 static int msdos_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
+	struct ldr_buf mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
 	const struct dos_game *g;
 	char *dir;
 	int has_title;

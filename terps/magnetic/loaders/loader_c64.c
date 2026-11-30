@@ -344,7 +344,7 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	struct ldr_buf *mag, char *err, size_t err_size)
 {
 	const struct c64_game *g = d->game;
-	struct ldr_buf packed = {0, 0, 0, 0};
+	struct ldr_buf packed = LDR_BUF_INIT;
 	type32 code1_size, code_size, string1_size, string2_size, dict_size = 0, start;
 	struct ms_mag_header h = {0};
 	type32 decode, i;
@@ -631,7 +631,7 @@ static int build_gfx(const struct c64_disks *d, const struct c64_files *files,
 	ldr_mapi_begin(out);
 	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
-		struct ldr_buf data = {0, 0, 0, 0};
+		struct ldr_buf data = LDR_BUF_INIT;
 		struct ldr_picture pic;
 		int which = d->game->order[slot], ok = 0;
 
@@ -665,7 +665,7 @@ static int c64_name_matches(const char *path)
 static int c64_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
+	struct ldr_buf mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
 	struct c64_disks d;
 	struct c64_files files;
 	int ok;

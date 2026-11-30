@@ -214,7 +214,7 @@ static type32 bits_to_bytes(const type8 *bits, type32 bit_count, type8 *out, typ
    sector tracks or if sectors of its first tracks can't be read. */
 static type8 *read_image(const char *path, int *volume)
 {
-	struct ldr_buf b = {0, 0, 0, 0};
+	struct ldr_buf b = LDR_BUF_INIT;
 	type8 *disk = 0, *nib = 0;
 	const type8 *tmap = 0, *trks = 0;
 	type32 track, pos, trks_size = 0, tmap_size = 0;
@@ -737,7 +737,7 @@ static int apple_name_matches(const char *path)
 static int apple_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
+	struct ldr_buf mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
 	struct apple_set s;
 	int ok;
 

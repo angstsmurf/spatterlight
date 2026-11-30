@@ -159,7 +159,7 @@ static char *find_member(const char *dir, const char *prefix, int number)
 static int rset_load(const char *dir, const char *prefix, struct rset *r,
 	char *err, size_t err_size)
 {
-	struct ldr_buf b = {0, 0, 0, 0};
+	struct ldr_buf b = LDR_BUF_INIT;
 	int number, found = 0;
 
 	memset(r, 0, sizeof(*r));
@@ -564,8 +564,8 @@ static int is_ega_name(const char *name)
 
 int mw_build_gfx(const struct rset *r, struct ldr_buf *out)
 {
-	struct ldr_buf body = {0, 0, 0, 0};
-	struct ldr_buf head = {0, 0, 0, 0};
+	struct ldr_buf body = LDR_BUF_INIT;
+	struct ldr_buf head = LDR_BUF_INIT;
 	type32 i, count = 0, hsize;
 
 	for (i = 0; i < r->count; i++)
@@ -890,9 +890,9 @@ void mw_keep(struct ldr_buf *b, type8 **data, type32 *size)
 void mw_build_all(const struct rset *r, const struct rset *shell,
 	struct ms_loaded_game *game)
 {
-	struct ldr_buf gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
-	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
-	struct ldr_buf snd = {0, 0, 0, 0};
+	struct ldr_buf gfx = LDR_BUF_INIT, hnt = LDR_BUF_INIT;
+	struct ldr_buf hot = LDR_BUF_INIT, map = LDR_BUF_INIT;
+	struct ldr_buf snd = LDR_BUF_INIT;
 
 	mw_build_gfx(r, &gfx);
 	mw_build_hotspots(r, &hot);
@@ -997,7 +997,7 @@ static int resolve_set(const char *path, char **dir, char *prefix, char *err, si
 static void read_title(const char *dir, struct ms_title_screen *title)
 {
 	enum { WIDTH = 320, HEIGHT = 200, HEADER = 5, PALETTE = 768 };
-	struct ldr_buf b = {0, 0, 0, 0};
+	struct ldr_buf b = LDR_BUF_INIT;
 	char *path = 0;
 	DIR *d;
 	struct dirent *de;
@@ -1048,7 +1048,7 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
 	struct rset r, shell;
-	struct ldr_buf mag = {0, 0, 0, 0};
+	struct ldr_buf mag = LDR_BUF_INIT;
 	const struct rsc_entry *parts[4];
 	const struct mw_game *g;
 	char *dir, prefix[8];

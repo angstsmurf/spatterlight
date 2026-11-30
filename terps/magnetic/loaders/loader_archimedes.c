@@ -185,7 +185,7 @@ static int read_object(struct arc_disk *d, type32 indicator, type32 length, stru
    of which bit 3 is set for a directory. */
 static void scan_directory(struct arc_disk *d, type32 indicator, const char *name, int depth)
 {
-	struct ldr_buf dir = {0, 0, 0, 0};
+	struct ldr_buf dir = LDR_BUF_INIT;
 	struct arc_file files[FILE_NUMBERS];
 	unsigned found = 0;
 	type32 i;
@@ -306,7 +306,7 @@ static int find_disk(const char *path, struct arc_disk *d)
    Returns 0 if it can't be read. */
 static int add_file(struct arc_disk *d, int number, int packed, struct ldr_buf *mag)
 {
-	struct ldr_buf raw = {0, 0, 0, 0};
+	struct ldr_buf raw = LDR_BUF_INIT;
 	int ok;
 
 	if (!d->files[number].length)
@@ -379,7 +379,7 @@ static int picture_at(const type8 *p, type32 left)
 static int build_gfx(struct arc_disk *d, struct ldr_buf *out)
 {
 	const struct arc_game *g = d->game;
-	struct ldr_buf file = {0, 0, 0, 0};
+	struct ldr_buf file = LDR_BUF_INIT;
 	type32 starts[LDR_MAPI_SLOTS + 1], i, k, slot, count = 0;
 	int number;
 
@@ -430,7 +430,7 @@ static int arc_name_matches(const char *path)
 static int arc_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
+	struct ldr_buf mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
 	struct arc_disk d;
 	int ok;
 

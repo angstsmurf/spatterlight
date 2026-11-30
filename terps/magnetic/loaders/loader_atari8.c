@@ -446,7 +446,7 @@ static int add_blocks(struct ldr_buf *out, const type8 *p, type32 left, type32 b
 static int add_code(const struct atari_set *s, struct ldr_buf *mag, type32 *undo_size)
 {
 	const struct atari_game *g = s->game;
-	struct ldr_buf raw = {0, 0, 0, 0};
+	struct ldr_buf raw = LDR_BUF_INIT;
 	type32 left = 0, number = 0, length, i, start = mag->len;
 	const type8 *p = at(s, g->code1, &left);
 	int ok;
@@ -587,7 +587,7 @@ static int atari_name_matches(const char *path)
 static int atari_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
+	struct ldr_buf mag = LDR_BUF_INIT, gfx = LDR_BUF_INIT;
 	struct atari_set s;
 	int ok;
 
