@@ -63,23 +63,83 @@ typedef struct {
 } gms_compass_cell_t;
 
 
+/*
+ * The Glk windows.  The main window is always there.  The status and the
+ * graphics window may be NULL, by the player's choice or for what the Glk
+ * library can do; the hints windows are NULL except in the hints, and the
+ * items and map windows unless they are shown.
+ */
+struct gms_windows {
+  winid_t main, status, graphics, hint_menu, hint_text, items, map;
+};
+
+/* The transcript and the input log being written, and the input log being
+   read back; NULL when there is none. */
+struct gms_streams {
+  strid_t transcript, inputlog, readlog;
+};
+
+/* What the player can turn on and off, by command line flags or with the
+   "glk" commands. */
+struct gms_options {
+  int graphics;
+  enum gms_gamma gamma;
+  int animation, prompt, abbreviations, commands;
+  int compass, items, map;
+};
+
+/* The map tables and the icons of the items window, and the picture
+   hotspots, as the loader gave them (see loaders.h); NULL if none. */
+struct gms_loaded_tables {
+  type8 *map;
+  type32 map_size;
+  type8 *hotspots;
+  type32 hotspots_size;
+};
+
+/* Whether pictures can be shown, and how big. */
+struct gms_graphics_size {
+  int possible;
+  /* Pixel size multiplier for scaling the pictures. Recomputed for each
+     picture in gms_graphics_position_picture() unless the player set it
+     with -sc, when pixel_user_set is TRUE. */
+  int pixel, pixel_user_set;
+  glui32 proportion;        /* of the display to give the pictures */
+  glui32 height_pixels;     /* of the graphics window; if not 0, takes
+                               precedence over pixel */
+};
+
+/* The picture shown: its size and its name. */
+struct gms_picture_shown {
+  type16 width, height;
+  char name[16];
+};
+
+/*
+ * The timer.  interval is what was asked of Glk, 0 for no timer.  The map
+ * blinks the outline of the player's room while a line is read:
+ * map_blinking is TRUE while it does, map_blink_on while the outline shows.
+ */
+struct gms_timers {
+  glui32 interval;
+  int map_blinking, map_blink_on;
+  glui32 map_blink_elapsed;
+};
+
+/* What the game last reported of the player's room: its number, and
+   whether its exits are known (only Magnetic Windows games report them). */
+struct gms_reported_room {
+  type16 number;
+  int exits_known;
+};
+
+
 /* glk.c */
 extern const glui32 GMS_PORT_VERSION;
-extern winid_t gms_main_window;
-extern winid_t gms_status_window;
-extern winid_t gms_graphics_window;
-extern winid_t gms_hint_menu_window;
-extern winid_t gms_hint_text_window;
-extern strid_t gms_transcript_stream;
-extern strid_t gms_inputlog_stream;
-extern strid_t gms_readlog_stream;
-extern int gms_graphics_possible;
-extern int gms_graphics_enabled;
-extern enum gms_gamma gms_gamma_mode;
-extern int gms_animation_enabled;
-extern int gms_prompt_enabled;
-extern int gms_abbreviations_enabled;
-extern int gms_commands_enabled;
+extern struct gms_windows gms_window;
+extern struct gms_streams gms_stream;
+extern struct gms_options gms_option;
+extern struct gms_loaded_tables gms_tables;
 void
 gms_fatal (const char *string);
 void *
@@ -104,19 +164,11 @@ void
 gms_title_paint (void);
 
 /* glk_graphics.c */
-extern int gms_graphics_pixel;
-extern int gms_graphics_pixel_user_set;
-extern glui32 gms_graphics_proportion;
-extern glui32 gms_graphics_height_pixels;
-extern type16 gms_graphics_width;
-extern type16 gms_graphics_height;
-extern char gms_graphics_picture_name[16];
+extern struct gms_graphics_size gms_graphics;
+extern struct gms_picture_shown gms_picture;
+extern struct gms_timers gms_timer;
 extern rgbsurf_t gms_title_surface;
 extern const glui32 GMS_MAP_BLINK_TIMEOUT;
-extern int gms_map_blinking;
-extern int gms_map_blink_on;
-extern glui32 gms_timer_interval;
-extern glui32 gms_map_blink_elapsed;
 int
 gms_graphics_open (void);
 void
@@ -153,11 +205,8 @@ void
 gms_graphics_cleanup (void);
 
 /* glk_compass.c */
+extern struct gms_reported_room gms_room;
 extern const gms_compass_cell_t GMS_COMPASS_CELLS[12];
-extern int gms_compass_enabled;
-extern int gms_compass_known;
-extern type8 *gms_hotspots;
-extern type32 gms_hotspots_size;
 enum { GMS_COMPASS_CELL_COUNT
          = sizeof (GMS_COMPASS_CELLS) / sizeof (GMS_COMPASS_CELLS[0]) };
 int
@@ -174,11 +223,6 @@ int
 gms_click_compass (glui32 link, char *command, size_t size);
 
 /* glk_items.c */
-extern winid_t gms_items_window;
-extern int gms_items_enabled;
-extern type16 gms_items_room;
-extern type8 *gms_map;
-extern type32 gms_map_size;
 int
 gms_items_possible (void);
 void
@@ -191,8 +235,6 @@ int
 gms_click_item (glui32 link, char *command, size_t size);
 
 /* glk_map.c */
-extern winid_t gms_map_window;
-extern int gms_map_enabled;
 int
 gms_map_possible (void);
 void

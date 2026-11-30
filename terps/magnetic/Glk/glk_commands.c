@@ -38,7 +38,7 @@ gms_command_script (const char *argument)
     {
       frefid_t fileref;
 
-      if (gms_transcript_stream)
+      if (gms_stream.transcript)
         {
           gms_normal_string ("Glk transcript is already on.\n");
           return;
@@ -53,32 +53,32 @@ gms_command_script (const char *argument)
           return;
         }
 
-      gms_transcript_stream = glk_stream_open_file (fileref,
+      gms_stream.transcript = glk_stream_open_file (fileref,
                                                      filemode_WriteAppend, 0);
       glk_fileref_destroy (fileref);
-      if (!gms_transcript_stream)
+      if (!gms_stream.transcript)
         {
           gms_standout_string ("Glk transcript failed.\n");
           return;
         }
 
-      glk_window_set_echo_stream (gms_main_window, gms_transcript_stream);
+      glk_window_set_echo_stream (gms_window.main, gms_stream.transcript);
 
       gms_normal_string ("Glk transcript is now on.\n");
     }
 
   else if (gms_strcasecmp (argument, "off") == 0)
     {
-      if (!gms_transcript_stream)
+      if (!gms_stream.transcript)
         {
           gms_normal_string ("Glk transcript is already off.\n");
           return;
         }
 
-      glk_stream_close (gms_transcript_stream, NULL);
-      gms_transcript_stream = NULL;
+      glk_stream_close (gms_stream.transcript, NULL);
+      gms_stream.transcript = NULL;
 
-      glk_window_set_echo_stream (gms_main_window, NULL);
+      glk_window_set_echo_stream (gms_window.main, NULL);
 
       gms_normal_string ("Glk transcript is now off.\n");
     }
@@ -86,7 +86,7 @@ gms_command_script (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk transcript is ");
-      gms_normal_string (gms_transcript_stream ? "on" : "off");
+      gms_normal_string (gms_stream.transcript ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -115,7 +115,7 @@ gms_command_inputlog (const char *argument)
     {
       frefid_t fileref;
 
-      if (gms_inputlog_stream)
+      if (gms_stream.inputlog)
         {
           gms_normal_string ("Glk input logging is already on.\n");
           return;
@@ -130,10 +130,10 @@ gms_command_inputlog (const char *argument)
           return;
         }
 
-      gms_inputlog_stream = glk_stream_open_file (fileref,
+      gms_stream.inputlog = glk_stream_open_file (fileref,
                                                    filemode_WriteAppend, 0);
       glk_fileref_destroy (fileref);
-      if (!gms_inputlog_stream)
+      if (!gms_stream.inputlog)
         {
           gms_standout_string ("Glk input logging failed.\n");
           return;
@@ -144,14 +144,14 @@ gms_command_inputlog (const char *argument)
 
   else if (gms_strcasecmp (argument, "off") == 0)
     {
-      if (!gms_inputlog_stream)
+      if (!gms_stream.inputlog)
         {
           gms_normal_string ("Glk input logging is already off.\n");
           return;
         }
 
-      glk_stream_close (gms_inputlog_stream, NULL);
-      gms_inputlog_stream = NULL;
+      glk_stream_close (gms_stream.inputlog, NULL);
+      gms_stream.inputlog = NULL;
 
       gms_normal_string ("Glk input log is now off.\n");
     }
@@ -159,7 +159,7 @@ gms_command_inputlog (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk input logging is ");
-      gms_normal_string (gms_inputlog_stream ? "on" : "off");
+      gms_normal_string (gms_stream.inputlog ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -188,7 +188,7 @@ gms_command_readlog (const char *argument)
     {
       frefid_t fileref;
 
-      if (gms_readlog_stream)
+      if (gms_stream.readlog)
         {
           gms_normal_string ("Glk read log is already on.\n");
           return;
@@ -210,9 +210,9 @@ gms_command_readlog (const char *argument)
           return;
         }
 
-      gms_readlog_stream = glk_stream_open_file (fileref, filemode_Read, 0);
+      gms_stream.readlog = glk_stream_open_file (fileref, filemode_Read, 0);
       glk_fileref_destroy (fileref);
-      if (!gms_readlog_stream)
+      if (!gms_stream.readlog)
         {
           gms_standout_string ("Glk read log failed.\n");
           return;
@@ -223,14 +223,14 @@ gms_command_readlog (const char *argument)
 
   else if (gms_strcasecmp (argument, "off") == 0)
     {
-      if (!gms_readlog_stream)
+      if (!gms_stream.readlog)
         {
           gms_normal_string ("Glk read log is already off.\n");
           return;
         }
 
-      glk_stream_close (gms_readlog_stream, NULL);
-      gms_readlog_stream = NULL;
+      glk_stream_close (gms_stream.readlog, NULL);
+      gms_stream.readlog = NULL;
 
       gms_normal_string ("Glk read log is now off.\n");
     }
@@ -238,7 +238,7 @@ gms_command_readlog (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk read log is ");
-      gms_normal_string (gms_readlog_stream ? "on" : "off");
+      gms_normal_string (gms_stream.readlog ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -265,32 +265,32 @@ gms_command_abbreviations (const char *argument)
 
   if (gms_strcasecmp (argument, "on") == 0)
     {
-      if (gms_abbreviations_enabled)
+      if (gms_option.abbreviations)
         {
           gms_normal_string ("Glk abbreviation expansions are already on.\n");
           return;
         }
 
-      gms_abbreviations_enabled = TRUE;
+      gms_option.abbreviations = TRUE;
       gms_normal_string ("Glk abbreviation expansions are now on.\n");
     }
 
   else if (gms_strcasecmp (argument, "off") == 0)
     {
-      if (!gms_abbreviations_enabled)
+      if (!gms_option.abbreviations)
         {
           gms_normal_string ("Glk abbreviation expansions are already off.\n");
           return;
         }
 
-      gms_abbreviations_enabled = FALSE;
+      gms_option.abbreviations = FALSE;
       gms_normal_string ("Glk abbreviation expansions are now off.\n");
     }
 
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk abbreviation expansions are ");
-      gms_normal_string (gms_abbreviations_enabled ? "on" : "off");
+      gms_normal_string (gms_option.abbreviations ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -317,7 +317,7 @@ gms_command_graphics (const char *argument)
 {
   assert (argument);
 
-  if (!gms_graphics_possible)
+  if (!gms_graphics.possible)
     {
       gms_normal_string ("Glk graphics are not available.\n");
       return;
@@ -325,13 +325,13 @@ gms_command_graphics (const char *argument)
 
   if (gms_strcasecmp (argument, "on") == 0)
     {
-      if (gms_graphics_enabled)
+      if (gms_option.graphics)
         {
           gms_normal_string ("Glk graphics are already on.\n");
           return;
         }
 
-      gms_graphics_enabled = TRUE;
+      gms_option.graphics = TRUE;
 
       /* If a picture is loaded, call the restart function to repaint it. */
       if (gms_graphics_picture_is_available ())
@@ -349,7 +349,7 @@ gms_command_graphics (const char *argument)
 
   else if (gms_strcasecmp (argument, "off") == 0)
     {
-      if (!gms_graphics_enabled)
+      if (!gms_option.graphics)
         {
           gms_normal_string ("Glk graphics are already off.\n");
           return;
@@ -359,7 +359,7 @@ gms_command_graphics (const char *argument)
        * Set graphics to disabled, and stop any graphics processing.  Close
        * the graphics window.
        */
-      gms_graphics_enabled = FALSE;
+      gms_option.graphics = FALSE;
       gms_graphics_stop ();
       gms_graphics_close ();
 
@@ -369,7 +369,7 @@ gms_command_graphics (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk graphics are available,");
-      gms_normal_string (gms_graphics_enabled
+      gms_normal_string (gms_option.graphics
                          ? " and enabled.\n" : " but disabled.\n");
 
       if (gms_graphics_picture_is_available ())
@@ -398,7 +398,7 @@ gms_command_graphics (const char *argument)
       if (!gms_graphics_interpreter_enabled ())
         gms_normal_string ("Interpreter graphics are disabled.\n");
 
-      if (gms_graphics_enabled && gms_graphics_are_displayed ())
+      if (gms_option.graphics && gms_graphics_are_displayed ())
         {
           int color_count, is_active;
           const char *gamma;
@@ -415,7 +415,7 @@ gms_command_graphics (const char *argument)
               gms_normal_string (buffer);
               gms_normal_string (" colours");
 
-              if (gms_gamma_mode == GAMMA_OFF)
+              if (gms_option.gamma == GAMMA_OFF)
                 gms_normal_string (", without gamma correction");
               else
                 {
@@ -429,7 +429,7 @@ gms_command_graphics (const char *argument)
             gms_normal_string ("Graphics are being displayed.\n");
         }
 
-      if (gms_graphics_enabled && !gms_graphics_are_displayed ())
+      if (gms_option.graphics && !gms_graphics_are_displayed ())
         gms_normal_string ("Graphics are not being displayed.\n");
     }
 
@@ -454,7 +454,7 @@ gms_command_gamma (const char *argument)
 {
   assert (argument);
 
-  if (!gms_graphics_possible)
+  if (!gms_graphics.possible)
     {
       gms_normal_string ("Glk automatic gamma correction is not available.\n");
       return;
@@ -462,14 +462,14 @@ gms_command_gamma (const char *argument)
 
   if (gms_strcasecmp (argument, "high") == 0)
     {
-      if (gms_gamma_mode == GAMMA_HIGH)
+      if (gms_option.gamma == GAMMA_HIGH)
         {
           gms_normal_string ("Glk automatic gamma correction mode is"
                              " already 'high'.\n");
           return;
         }
 
-      gms_gamma_mode = GAMMA_HIGH;
+      gms_option.gamma = GAMMA_HIGH;
       gms_graphics_restart ();
 
       gms_normal_string ("Glk automatic gamma correction mode is"
@@ -479,14 +479,14 @@ gms_command_gamma (const char *argument)
   else if (gms_strcasecmp (argument, "normal") == 0
            || gms_strcasecmp (argument, "on") == 0)
     {
-      if (gms_gamma_mode == GAMMA_NORMAL)
+      if (gms_option.gamma == GAMMA_NORMAL)
         {
           gms_normal_string ("Glk automatic gamma correction mode is"
                              " already 'normal'.\n");
           return;
         }
 
-      gms_gamma_mode = GAMMA_NORMAL;
+      gms_option.gamma = GAMMA_NORMAL;
       gms_graphics_restart ();
 
       gms_normal_string ("Glk automatic gamma correction mode is"
@@ -496,14 +496,14 @@ gms_command_gamma (const char *argument)
   else if (gms_strcasecmp (argument, "none") == 0
            || gms_strcasecmp (argument, "off") == 0)
     {
-      if (gms_gamma_mode == GAMMA_OFF)
+      if (gms_option.gamma == GAMMA_OFF)
         {
           gms_normal_string ("Glk automatic gamma correction mode is"
                              " already 'off'.\n");
           return;
         }
 
-      gms_gamma_mode = GAMMA_OFF;
+      gms_option.gamma = GAMMA_OFF;
       gms_graphics_restart ();
 
       gms_normal_string ("Glk automatic gamma correction mode is"
@@ -513,7 +513,7 @@ gms_command_gamma (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk automatic gamma correction mode is '");
-      switch (gms_gamma_mode)
+      switch (gms_option.gamma)
         {
         case GAMMA_OFF:
           gms_normal_string ("off");
@@ -563,7 +563,7 @@ gms_command_compass (const char *argument)
   if (strlen (argument) == 0 && !gms_summarising)
     argument = "on";
 
-  if (!gms_status_window)
+  if (!gms_window.status)
     {
       gms_normal_string ("The Glk compass is not available.\n");
       return;
@@ -574,19 +574,19 @@ gms_command_compass (const char *argument)
     {
       int enable = gms_strcasecmp (argument, "on") == 0;
 
-      if (gms_compass_enabled == enable)
+      if (gms_option.compass == enable)
         {
           gms_normal_string ("The Glk compass is already ");
           gms_normal_string (enable ? "on.\n" : "off.\n");
           return;
         }
 
-      gms_compass_enabled = enable;
+      gms_option.compass = enable;
       gms_compass_arrange ();
 
       gms_normal_string ("The Glk compass is now ");
       gms_normal_string (enable ? "on.\n" : "off.\n");
-      if (enable && !gms_compass_known)
+      if (enable && !gms_room.exits_known)
         {
           gms_normal_string ("It appears once the game reports a room's"
                              " exits; only Wonderland and the Magnetic"
@@ -597,7 +597,7 @@ gms_command_compass (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("The Glk compass is ");
-      gms_normal_string (gms_compass_enabled ? "on" : "off");
+      gms_normal_string (gms_option.compass ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -638,14 +638,14 @@ gms_command_items (const char *argument)
     {
       int enable = gms_strcasecmp (argument, "on") == 0;
 
-      if (gms_items_enabled == enable)
+      if (gms_option.items == enable)
         {
           gms_normal_string ("The Glk items window is already ");
           gms_normal_string (enable ? "on.\n" : "off.\n");
           return;
         }
 
-      gms_items_enabled = enable;
+      gms_option.items = enable;
       gms_items_arrange ();
 
       gms_normal_string ("The Glk items window is now ");
@@ -655,7 +655,7 @@ gms_command_items (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("The Glk items window is ");
-      gms_normal_string (gms_items_enabled ? "on" : "off");
+      gms_normal_string (gms_option.items ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -696,14 +696,14 @@ gms_command_map (const char *argument)
     {
       int enable = gms_strcasecmp (argument, "on") == 0;
 
-      if (gms_map_enabled == enable)
+      if (gms_option.map == enable)
         {
           gms_normal_string ("The Glk map is already ");
           gms_normal_string (enable ? "on.\n" : "off.\n");
           return;
         }
 
-      gms_map_enabled = enable;
+      gms_option.map = enable;
       gms_map_arrange ();
 
       gms_normal_string ("The Glk map is now ");
@@ -713,7 +713,7 @@ gms_command_map (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("The Glk map is ");
-      gms_normal_string (gms_map_enabled ? "on" : "off");
+      gms_normal_string (gms_option.map ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -738,7 +738,7 @@ gms_command_animations (const char *argument)
 {
   assert (argument);
 
-  if (!gms_graphics_possible)
+  if (!gms_graphics.possible)
     {
       gms_normal_string ("Glk graphics animations are not available.\n");
       return;
@@ -748,7 +748,7 @@ gms_command_animations (const char *argument)
     {
       int is_animated;
 
-      if (gms_animation_enabled)
+      if (gms_option.animation)
         {
           gms_normal_string ("Glk graphics animations are already on.\n");
           return;
@@ -759,7 +759,7 @@ gms_command_animations (const char *argument)
        * is animated; if it isn't, we can leave it displayed as is, since
        * changing animation mode doesn't affect this picture.
        */
-      gms_animation_enabled = TRUE;
+      gms_option.animation = TRUE;
       if (gms_graphics_get_picture_details (NULL, NULL, &is_animated))
         {
           if (is_animated)
@@ -773,13 +773,13 @@ gms_command_animations (const char *argument)
     {
       int is_animated;
 
-      if (!gms_animation_enabled)
+      if (!gms_option.animation)
         {
           gms_normal_string ("Glk graphics animations are already off.\n");
           return;
         }
 
-      gms_animation_enabled = FALSE;
+      gms_option.animation = FALSE;
       if (gms_graphics_get_picture_details (NULL, NULL, &is_animated))
         {
           if (is_animated)
@@ -792,7 +792,7 @@ gms_command_animations (const char *argument)
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk graphics animations are ");
-      gms_normal_string (gms_animation_enabled ? "on" : "off");
+      gms_normal_string (gms_option.animation ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -819,13 +819,13 @@ gms_command_prompts (const char *argument)
 
   if (gms_strcasecmp (argument, "on") == 0)
     {
-      if (gms_prompt_enabled)
+      if (gms_option.prompt)
         {
           gms_normal_string ("Glk extra prompts are already on.\n");
           return;
         }
 
-      gms_prompt_enabled = TRUE;
+      gms_option.prompt = TRUE;
       gms_normal_string ("Glk extra prompts are now on.\n");
 
       /* Check for a game prompt to clear the flag. */
@@ -834,20 +834,20 @@ gms_command_prompts (const char *argument)
 
   else if (gms_strcasecmp (argument, "off") == 0)
     {
-      if (!gms_prompt_enabled)
+      if (!gms_option.prompt)
         {
           gms_normal_string ("Glk extra prompts are already off.\n");
           return;
         }
 
-      gms_prompt_enabled = FALSE;
+      gms_option.prompt = FALSE;
       gms_normal_string ("Glk extra prompts are now off.\n");
     }
 
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk extra prompts are ");
-      gms_normal_string (gms_prompt_enabled ? "on" : "off");
+      gms_normal_string (gms_option.prompt ? "on" : "off");
       gms_normal_string (".\n");
     }
 
@@ -919,14 +919,14 @@ gms_command_commands (const char *argument)
 
   else if (gms_strcasecmp (argument, "off") == 0)
     {
-      gms_commands_enabled = FALSE;
+      gms_option.commands = FALSE;
       gms_normal_string ("Glk commands are now off.\n");
     }
 
   else if (strlen (argument) == 0)
     {
       gms_normal_string ("Glk commands are ");
-      gms_normal_string (gms_commands_enabled ? "on" : "off");
+      gms_normal_string (gms_option.commands ? "on" : "off");
       gms_normal_string (".\n");
     }
 

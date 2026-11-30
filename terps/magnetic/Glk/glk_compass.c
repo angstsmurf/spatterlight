@@ -43,14 +43,9 @@ const gms_compass_cell_t GMS_COMPASS_CELLS[] = {
   {MS_DIR_OUT,  2, 11, "Out", -1, "out"}
 };
 
-/* Whether the player wants the compass, and what the game last reported. */
-int gms_compass_enabled = TRUE,
-           gms_compass_known = FALSE,
-           gms_compass_exits[MS_DIR_COUNT];
-
-/* The game's picture hotspots, from the loader; NULL if none. */
-type8 *gms_hotspots = NULL;
-type32 gms_hotspots_size = 0;
+/* The exits the game last reported, and its room; see glk_internal.h. */
+static int gms_compass_exits[MS_DIR_COUNT];
+struct gms_reported_room gms_room = { 0, FALSE };
 
 
 /*
@@ -62,7 +57,7 @@ type32 gms_hotspots_size = 0;
 int
 gms_compass_is_shown (void)
 {
-  return gms_compass_enabled && gms_compass_known && gms_status_window;
+  return gms_option.compass && gms_room.exits_known && gms_window.status;
 }
 
 
@@ -89,16 +84,16 @@ gms_compass_arrange (void)
 {
   glui32 width, height, wanted;
 
-  if (!gms_status_window)
+  if (!gms_window.status)
     return;
 
   wanted = gms_compass_is_shown () ? GMS_COMPASS_ROWS : 1;
-  glk_window_get_size (gms_status_window, &width, &height);
+  glk_window_get_size (gms_window.status, &width, &height);
   if (height != wanted)
     {
-      glk_window_set_arrangement (glk_window_get_parent (gms_status_window),
+      glk_window_set_arrangement (glk_window_get_parent (gms_window.status),
                                   winmethod_Above | winmethod_Fixed,
-                                  wanted, gms_status_window);
+                                  wanted, gms_window.status);
     }
 }
 
@@ -123,7 +118,7 @@ gms_compass_draw (glui32 width, glui32 height)
   left = width - GMS_COMPASS_WIDTH - 1;
   links = gms_compass_links_possible ();
 
-  glk_window_move_cursor (gms_status_window, left + 3, 1);
+  glk_window_move_cursor (gms_window.status, left + 3, 1);
   glk_put_char ('+');
 
   for (index = 0; index < GMS_COMPASS_CELL_COUNT; index++)
@@ -132,7 +127,7 @@ gms_compass_draw (glui32 width, glui32 height)
 
       if (gms_compass_exits[cell->direction])
         {
-          glk_window_move_cursor (gms_status_window,
+          glk_window_move_cursor (gms_window.status,
                                   left + cell->column, cell->row);
           if (links)
             glk_set_hyperlink (cell->direction + 1);
@@ -142,7 +137,7 @@ gms_compass_draw (glui32 width, glui32 height)
         }
       else if (cell->dot_column >= 0)
         {
-          glk_window_move_cursor (gms_status_window,
+          glk_window_move_cursor (gms_window.status,
                                   left + cell->dot_column, cell->row);
           glk_put_char ('.');
         }
@@ -171,8 +166,8 @@ ms_exits (const type8 *exits, type8 count, type8 room)
       if (exits[2 * index] < MS_DIR_COUNT && exits[2 * index + 1] != room)
         gms_compass_exits[exits[2 * index]] = TRUE;
     }
-  gms_compass_known = TRUE;
-  gms_items_room = room;
+  gms_room.exits_known = TRUE;
+  gms_room.number = room;
 
   /* The status window is redrawn before the next input. */
   gms_compass_arrange ();
@@ -191,23 +186,23 @@ gms_click_picture (glsi32 x, glsi32 y, char *command, size_t size)
 {
   glui32 window_width, window_height;
   char name[64];
-  int pixel = gms_graphics_pixel;
+  int pixel = gms_graphics.pixel;
 
-  if (!gms_hotspots || !gms_graphics_window || !gms_graphics_are_displayed ()
-      || gms_graphics_width == 0 || gms_graphics_height == 0 || pixel < 1
-      || !gms_graphics_picture_name[0])
+  if (!gms_tables.hotspots || !gms_window.graphics || !gms_graphics_are_displayed ()
+      || gms_picture.width == 0 || gms_picture.height == 0 || pixel < 1
+      || !gms_picture.name[0])
     return FALSE;
 
   /* The picture is centered in the window, each pixel a square. */
-  glk_window_get_size (gms_graphics_window, &window_width, &window_height);
-  x -= ((int) window_width - gms_graphics_width * pixel) / 2;
-  y -= ((int) window_height - gms_graphics_height * pixel) / 2;
+  glk_window_get_size (gms_window.graphics, &window_width, &window_height);
+  x -= ((int) window_width - gms_picture.width * pixel) / 2;
+  y -= ((int) window_height - gms_picture.height * pixel) / 2;
   if (x < 0 || y < 0
-      || x >= gms_graphics_width * pixel || y >= gms_graphics_height * pixel)
+      || x >= gms_picture.width * pixel || y >= gms_picture.height * pixel)
     return FALSE;
 
-  if (!ms_hotspot_at (gms_hotspots, gms_hotspots_size,
-                      gms_graphics_picture_name,
+  if (!ms_hotspot_at (gms_tables.hotspots, gms_tables.hotspots_size,
+                      gms_picture.name,
                       x / pixel, y / pixel, name, sizeof (name)))
     return FALSE;
 

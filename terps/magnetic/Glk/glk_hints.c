@@ -188,32 +188,32 @@ gms_get_hint_topic (const struct ms_hint hints[], type16 node)
 static int
 gms_hint_open (void)
 {
-  if (!gms_hint_menu_window)
+  if (!gms_window.hint_menu)
     {
-      assert (!gms_hint_text_window);
+      assert (!gms_window.hint_text);
 
       /*
        * Open the hint menu window.  The initial size is two lines, but we'll
        * change this later to suit the hint.
        */
-      gms_hint_menu_window = glk_window_open (gms_main_window,
+      gms_window.hint_menu = glk_window_open (gms_window.main,
                                               winmethod_Above | winmethod_Fixed,
                                               2, wintype_TextGrid, 0);
-      if (!gms_hint_menu_window)
+      if (!gms_window.hint_menu)
         return FALSE;
 
       /*
        * Now open the hints text window.  This is set to be 100% of the size
        * of the main window, so should cover what remains of it completely.
        */
-      gms_hint_text_window = glk_window_open (gms_main_window,
+      gms_window.hint_text = glk_window_open (gms_window.main,
                                               winmethod_Above
                                                 | winmethod_Proportional,
                                               100, wintype_TextBuffer, 0);
-      if (!gms_hint_text_window)
+      if (!gms_window.hint_text)
         {
-          glk_window_close (gms_hint_menu_window, NULL);
-          gms_hint_menu_window = NULL;
+          glk_window_close (gms_window.hint_menu, NULL);
+          gms_window.hint_menu = NULL;
           return FALSE;
         }
     }
@@ -230,14 +230,14 @@ gms_hint_open (void)
 static void
 gms_hint_close (void)
 {
-  if (gms_hint_menu_window)
+  if (gms_window.hint_menu)
     {
-      assert (gms_hint_text_window);
+      assert (gms_window.hint_text);
 
-      glk_window_close (gms_hint_menu_window, NULL);
-      gms_hint_menu_window = NULL;
-      glk_window_close (gms_hint_text_window, NULL);
-      gms_hint_text_window = NULL;
+      glk_window_close (gms_window.hint_menu, NULL);
+      gms_window.hint_menu = NULL;
+      glk_window_close (gms_window.hint_text, NULL);
+      gms_window.hint_text = NULL;
     }
 }
 
@@ -251,7 +251,7 @@ gms_hint_close (void)
 static int
 gms_hint_windows_available (void)
 {
-  return (gms_hint_menu_window && gms_hint_text_window);
+  return (gms_window.hint_menu && gms_window.hint_text);
 }
 
 
@@ -281,8 +281,8 @@ gms_hint_menu_print (int line, int column, const char *string,
         {
           int posn, index;
 
-          glk_window_move_cursor (gms_hint_menu_window, column, line);
-          glk_set_window (gms_hint_menu_window);
+          glk_window_move_cursor (gms_window.hint_menu, column, line);
+          glk_set_window (gms_window.hint_menu);
 
           /* Write until the end of the string, or the end of the window. */
           for (posn = column, index = 0;
@@ -291,7 +291,7 @@ gms_hint_menu_print (int line, int column, const char *string,
               glk_put_char (string[index]);
             }
 
-          glk_set_window (gms_main_window);
+          glk_set_window (gms_window.main);
         }
       else
         {
@@ -376,9 +376,9 @@ gms_hint_text_print (const char *string)
 
   if (gms_hint_windows_available ())
     {
-      glk_set_window (gms_hint_text_window);
+      glk_set_window (gms_window.hint_text);
       glk_put_string ((char *) string);
-      glk_set_window (gms_main_window);
+      glk_set_window (gms_window.main);
     }
   else
     gms_normal_string (string);
@@ -433,19 +433,19 @@ gms_hint_menutext_char_event (event_t * event)
 
   if (gms_hint_windows_available ())
     {
-      glk_request_char_event (gms_hint_menu_window);
-      glk_request_char_event (gms_hint_text_window);
+      glk_request_char_event (gms_window.hint_menu);
+      glk_request_char_event (gms_window.hint_text);
 
       gms_event_wait (evtype_CharInput, event);
-      assert (event->win == gms_hint_menu_window
-              || event->win == gms_hint_text_window);
+      assert (event->win == gms_window.hint_menu
+              || event->win == gms_window.hint_text);
 
-      glk_cancel_char_event (gms_hint_menu_window);
-      glk_cancel_char_event (gms_hint_text_window);
+      glk_cancel_char_event (gms_window.hint_menu);
+      glk_cancel_char_event (gms_window.hint_text);
     }
   else
     {
-      glk_request_char_event (gms_main_window);
+      glk_request_char_event (gms_window.main);
       gms_event_wait (evtype_CharInput, event);
     }
 }
@@ -466,17 +466,17 @@ gms_hint_arrange_windows (int requested_lines, glui32 * width, glui32 * height)
       winid_t parent;
 
       /* Resize the hint menu window to fit the current hint. */
-      parent = glk_window_get_parent (gms_hint_menu_window);
+      parent = glk_window_get_parent (gms_window.hint_menu);
       glk_window_set_arrangement (parent,
                                   winmethod_Above | winmethod_Fixed,
                                   requested_lines, NULL);
 
       /* Measure, and return the size of the hint menu window. */
-      glk_window_get_size (gms_hint_menu_window, width, height);
+      glk_window_get_size (gms_window.hint_menu, width, height);
 
       /* Clear both the hint menu and the hint text window. */
-      glk_window_clear (gms_hint_menu_window);
-      glk_window_clear (gms_hint_text_window);
+      glk_window_clear (gms_window.hint_menu);
+      glk_window_clear (gms_window.hint_text);
     }
   else
     {

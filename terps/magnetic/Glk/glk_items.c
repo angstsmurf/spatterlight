@@ -17,17 +17,6 @@
  */
 enum { GMS_ITEMS_WIDTH = 20, GMS_ITEMS_MAX = 64 };
 
-winid_t gms_items_window = NULL;
-int gms_items_enabled = FALSE;
-type16 gms_items_room = 0;
-
-/*
- * The map tables and the icons of the items window, as the loader gave
- * them; see loaders.h.
- */
-type8 *gms_map = NULL;
-type32 gms_map_size = 0;
-
 /* The width the items window was last given, in characters. */
 static glui32 gms_items_width = 0;
 
@@ -44,7 +33,7 @@ static glui32 gms_items_shown = 0;
 int
 gms_items_possible (void)
 {
-  return gms_compass_known && gms_main_window;
+  return gms_room.exits_known && gms_window.main;
 }
 
 
@@ -60,11 +49,11 @@ gms_items_fit (void)
 {
   glui32 main_width, items_width, width;
 
-  if (!gms_items_window)
+  if (!gms_window.items)
     return;
 
-  glk_window_get_size (gms_main_window, &main_width, NULL);
-  glk_window_get_size (gms_items_window, &items_width, NULL);
+  glk_window_get_size (gms_window.main, &main_width, NULL);
+  glk_window_get_size (gms_window.items, &items_width, NULL);
   width = (main_width + items_width) / 3;
   if (width > GMS_ITEMS_WIDTH)
     width = GMS_ITEMS_WIDTH;
@@ -78,9 +67,9 @@ gms_items_fit (void)
   if (width + 1 < gms_items_width || width > gms_items_width + 1)
     {
       gms_items_width = width;
-      glk_window_set_arrangement (glk_window_get_parent (gms_items_window),
+      glk_window_set_arrangement (glk_window_get_parent (gms_window.items),
                                   winmethod_Right | winmethod_Fixed,
-                                  width, gms_items_window);
+                                  width, gms_window.items);
     }
 }
 
@@ -93,20 +82,20 @@ gms_items_fit (void)
 void
 gms_items_arrange (void)
 {
-  if (gms_items_enabled && gms_items_possible ())
+  if (gms_option.items && gms_items_possible ())
     {
-      if (!gms_items_window)
+      if (!gms_window.items)
         {
           glui32 width;
 
-          glk_window_get_size (gms_main_window, &width, NULL);
+          glk_window_get_size (gms_window.main, &width, NULL);
           width /= 3;
           if (width > GMS_ITEMS_WIDTH)
             width = GMS_ITEMS_WIDTH;
           if (width < 1)
             width = 1;
           gms_items_width = width;
-          gms_items_window = glk_window_open (gms_main_window,
+          gms_window.items = glk_window_open (gms_window.main,
                                               winmethod_Right
                                               | winmethod_Fixed,
                                               width,
@@ -114,10 +103,10 @@ gms_items_arrange (void)
           gms_items_shown = 0;
         }
     }
-  else if (gms_items_window)
+  else if (gms_window.items)
     {
-      glk_window_close (gms_items_window, NULL);
-      gms_items_window = NULL;
+      glk_window_close (gms_window.items, NULL);
+      gms_window.items = NULL;
     }
 }
 
@@ -259,7 +248,7 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
   glui32 bits_size, row_bytes, offset, length, image = 0;
   int index;
 
-  if (!gms_graphics_enabled
+  if (!gms_option.graphics
       || !glk_gestalt (gestalt_DrawImage, wintype_TextBuffer)
       || !ms_item_icon (item, name, sizeof (name)))
     return 0;
@@ -279,7 +268,7 @@ gms_item_icon (type16 item, glui32 *width, glui32 *height)
    * length is that of the rows in Wonderland and of the whole icon in the
    * Collection, so it is not used.
    */
-  data = ms_map_table (gms_map, gms_map_size, name, &size);
+  data = ms_map_table (gms_tables.map, gms_tables.map_size, name, &size);
   if (data && size >= 6)
     {
       *width = data[0] | (glui32) data[1] << 8;
@@ -357,7 +346,7 @@ gms_items_list (const char *heading, type8 list)
          */
         image = gms_item_icon (items[index], &width, &height);
         icon = image
-               && glk_image_draw_scaled (gms_items_window, image,
+               && glk_image_draw_scaled (gms_window.items, image,
                                          imagealign_MarginLeft, 0,
                                          width, height);
       }
@@ -367,7 +356,7 @@ gms_items_list (const char *heading, type8 list)
         glk_set_hyperlink (0);
       glk_put_char ('\n');
       if (icon)
-        glk_window_flow_break (gms_items_window);
+        glk_window_flow_break (gms_window.items);
     }
   glk_put_char ('\n');
 }
@@ -402,7 +391,7 @@ gms_items_signature (void)
             hash = (hash ^ (unsigned char) *letter) * 16777619u;
         }
     }
-  hash ^= gms_graphics_enabled ? 1 : 0;
+  hash ^= gms_option.graphics ? 1 : 0;
   return hash ? hash : 1;
 }
 
@@ -417,7 +406,7 @@ gms_items_update (void)
 {
   glui32 signature;
 
-  if (!gms_items_window)
+  if (!gms_window.items)
     return;
 
   signature = gms_items_signature ();
@@ -425,14 +414,14 @@ gms_items_update (void)
     return;
   gms_items_shown = signature;
 
-  glk_set_window (gms_items_window);
-  glk_window_clear (gms_items_window);
+  glk_set_window (gms_window.items);
+  glk_window_clear (gms_window.items);
 
   gms_items_list ("Carrying", MS_ITEMS_CARRIED);
   gms_items_list ("Wearing", MS_ITEMS_WORN);
   gms_items_list ("Here", MS_ITEMS_ROOM);
 
-  glk_set_window (gms_main_window);
+  glk_set_window (gms_window.main);
 }
 
 

@@ -45,39 +45,18 @@
 /* Glk Magnetic Scrolls port version number. */
 const glui32 GMS_PORT_VERSION = 0x00010601;
 
-/*
- * We use a maximum of five Glk windows, one for status, one for pictures,
- * two for hints, and one for everything else.  The status and pictures
- * windows may be NULL, depending on user selections and the capabilities
- * of the Glk library.  The hints windows will normally be NULL, except
- * when in the hints subsystem.
- */
-winid_t gms_main_window = NULL,
-               gms_status_window = NULL,
-               gms_graphics_window = NULL,
-               gms_hint_menu_window = NULL,
-               gms_hint_text_window = NULL;
+/* The Glk windows, the streams and the options; see glk_internal.h. */
+struct gms_windows gms_window = { NULL, NULL, NULL, NULL, NULL, NULL, NULL };
+struct gms_streams gms_stream = { NULL, NULL, NULL };
+struct gms_options gms_option = {
+  .graphics = TRUE, .gamma = GAMMA_NORMAL, .animation = TRUE,
+  .prompt = TRUE, .abbreviations = TRUE, .commands = TRUE,
+  .compass = TRUE, .items = FALSE, .map = FALSE
+};
 
-/*
- * Transcript stream and input log.  These are NULL if there is no current
- * collection of these strings.
- */
-strid_t gms_transcript_stream = NULL,
-               gms_inputlog_stream = NULL;
-
-/* Input read log stream, for reading back an input log. */
-strid_t gms_readlog_stream = NULL;
-
-/* Note about whether graphics is possible, or not. */
-int gms_graphics_possible = TRUE;
-
-/* Options that may be turned off or set by command line flags. */
-int gms_graphics_enabled = TRUE;
-enum gms_gamma gms_gamma_mode = GAMMA_NORMAL;
-int gms_animation_enabled = TRUE,
-           gms_prompt_enabled = TRUE,
-           gms_abbreviations_enabled = TRUE,
-           gms_commands_enabled = TRUE;
+/* The map tables, the item icons and the picture hotspots, as the loader
+   gave them; see loaders.h. */
+struct gms_loaded_tables gms_tables = { NULL, 0, NULL, 0 };
 
 /* Magnetic Scrolls standard input prompt string. */
 static const char * const GMS_INPUT_PROMPT = ">";
@@ -102,7 +81,7 @@ gms_fatal (const char *string)
    * If the failure happens too early for us to have a window, print
    * the message to stderr.
    */
-  if (!gms_main_window)
+  if (!gms_window.main)
     {
       fprintf (stderr, "\n\nINTERNAL ERROR: %s\n", string);
 
@@ -113,21 +92,21 @@ gms_fatal (const char *string)
     }
 
   /* Cancel all possible pending window input events. */
-  glk_cancel_line_event (gms_main_window, NULL);
-  glk_cancel_char_event (gms_main_window);
-  if (gms_hint_menu_window)
+  glk_cancel_line_event (gms_window.main, NULL);
+  glk_cancel_char_event (gms_window.main);
+  if (gms_window.hint_menu)
     {
-      glk_cancel_char_event (gms_hint_menu_window);
-      glk_window_close (gms_hint_menu_window, NULL);
+      glk_cancel_char_event (gms_window.hint_menu);
+      glk_window_close (gms_window.hint_menu, NULL);
     }
-  if (gms_hint_text_window)
+  if (gms_window.hint_text)
     {
-      glk_cancel_char_event (gms_hint_text_window);
-      glk_window_close (gms_hint_text_window, NULL);
+      glk_cancel_char_event (gms_window.hint_text);
+      glk_window_close (gms_window.hint_text, NULL);
     }
 
   /* Print a message indicating the error. */
-  glk_set_window (gms_main_window);
+  glk_set_window (gms_window.main);
   glk_set_style (style_Normal);
   glk_put_string ("\n\nINTERNAL ERROR: ");
   glk_put_string ((char *) string);
@@ -560,24 +539,24 @@ static void
 gms_status_update (void)
 {
   glui32 width, height;
-  assert (gms_status_window);
+  assert (gms_window.status);
 
-  glk_window_get_size (gms_status_window, &width, &height);
+  glk_window_get_size (gms_window.status, &width, &height);
   if (height > 0)
     {
-      glk_window_clear (gms_status_window);
-      glk_window_move_cursor (gms_status_window, 0, 0);
-      glk_set_window (gms_status_window);
+      glk_window_clear (gms_window.status);
+      glk_window_move_cursor (gms_window.status, 0, 0);
+      glk_set_window (gms_window.status);
 
 #ifdef GARGLK
       glk_set_style(style_User1);
       for (glui32 row = 0; row < height; row++) {
-        glk_window_move_cursor (gms_status_window, 0, row);
+        glk_window_move_cursor (gms_window.status, 0, row);
         for (glui32 index = 0; index < width; index++) {
           glk_put_char (' ');
         }
       }
-      glk_window_move_cursor (gms_status_window, 1, 0);
+      glk_window_move_cursor (gms_window.status, 1, 0);
 #endif
 
       if (gms_status_length > 0)
@@ -592,7 +571,7 @@ gms_status_update (void)
           for (index = 0; index < gms_status_length; index++)
             {
               if (gms_status_buffer[index] == '\t')
-                glk_window_move_cursor (gms_status_window, width - 11, 0);
+                glk_window_move_cursor (gms_window.status, width - 11, 0);
               else
                 glk_put_char (gms_status_buffer[index]);
             }
@@ -614,7 +593,7 @@ gms_status_update (void)
 
       gms_compass_draw (width, height);
 
-      glk_set_window (gms_main_window);
+      glk_set_window (gms_window.main);
     }
 }
 
@@ -694,7 +673,7 @@ gms_status_print (void)
 static void
 gms_status_notify (void)
 {
-  if (gms_status_window)
+  if (gms_window.status)
     gms_status_update ();
   else
     gms_status_print ();
@@ -711,7 +690,7 @@ gms_status_notify (void)
 static void
 gms_status_redraw (void)
 {
-  if (gms_status_window)
+  if (gms_window.status)
     {
       winid_t parent;
 
@@ -725,7 +704,7 @@ gms_status_redraw (void)
        * libraries other than Xglk, moreover, we're careful to activate it
        * only on resize and arrange events.
        */
-      parent = glk_window_get_parent (gms_status_window);
+      parent = glk_window_get_parent (gms_window.status);
       glk_window_set_arrangement (parent,
                                   winmethod_Above | winmethod_Fixed,
                                   gms_compass_is_shown ()
@@ -749,29 +728,29 @@ ms_openwindow (type8 window)
 {
   const char *message;
 
-  if (window == MS_WINDOW_COMPASS && gms_status_window)
+  if (window == MS_WINDOW_COMPASS && gms_window.status)
     {
-      gms_compass_enabled = !gms_compass_enabled;
+      gms_option.compass = !gms_option.compass;
       gms_compass_arrange ();
 
-      message = gms_compass_enabled ? "[The compass is now on.]\n"
+      message = gms_option.compass ? "[The compass is now on.]\n"
                                     : "[The compass is now off.]\n";
     }
   else if ((window == MS_WINDOW_INVENTORY || window == MS_WINDOW_ROOM)
            && gms_items_possible ())
     {
-      gms_items_enabled = !gms_items_enabled;
+      gms_option.items = !gms_option.items;
       gms_items_arrange ();
 
-      message = gms_items_enabled ? "[The items window is now on.]\n"
+      message = gms_option.items ? "[The items window is now on.]\n"
                                   : "[The items window is now off.]\n";
     }
   else if (window == MS_WINDOW_MAP && gms_map_possible ())
     {
-      gms_map_enabled = !gms_map_enabled;
+      gms_option.map = !gms_option.map;
       gms_map_arrange ();
 
-      message = gms_map_enabled ? "[The map is now on.]\n"
+      message = gms_option.map ? "[The map is now on.]\n"
                                 : "[The map is now off.]\n";
     }
   else
@@ -848,42 +827,42 @@ gms_read_line (char *buffer, size_t size)
   gms_map_update (FALSE);
   gms_map_blink (TRUE);
 
-  mouse = gms_hotspots && gms_graphics_window
+  mouse = gms_tables.hotspots && gms_window.graphics
           && gms_graphics_are_displayed ()
           && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
   links = gms_compass_is_shown () && gms_compass_links_possible ();
-  items = gms_items_window && gms_compass_links_possible ();
-  map = gms_map_window != NULL
+  items = gms_window.items && gms_compass_links_possible ();
+  map = gms_window.map != NULL
         && glk_gestalt (gestalt_MouseInput, wintype_Graphics);
   echo = (mouse || links || items || map)
          && glk_gestalt (gestalt_LineInputEcho, 0);
 
   if (echo)
-    glk_set_echo_line_event (gms_main_window, 0);
+    glk_set_echo_line_event (gms_window.main, 0);
   snprintf (buffer, size, "%s", gms_held_input);
   gms_held_input[0] = '\0';
-  glk_request_line_event (gms_main_window, buffer, size - 1, strlen (buffer));
+  glk_request_line_event (gms_window.main, buffer, size - 1, strlen (buffer));
 
   for (;;)
     {
       if (mouse && !mouse_requested)
         {
-          glk_request_mouse_event (gms_graphics_window);
+          glk_request_mouse_event (gms_window.graphics);
           mouse_requested = TRUE;
         }
       if (map && !map_requested)
         {
-          glk_request_mouse_event (gms_map_window);
+          glk_request_mouse_event (gms_window.map);
           map_requested = TRUE;
         }
       if (links && !link_requested)
         {
-          glk_request_hyperlink_event (gms_status_window);
+          glk_request_hyperlink_event (gms_window.status);
           link_requested = TRUE;
         }
       if (items && !item_requested)
         {
-          glk_request_hyperlink_event (gms_items_window);
+          glk_request_hyperlink_event (gms_window.items);
           item_requested = TRUE;
         }
 
@@ -901,12 +880,12 @@ gms_read_line (char *buffer, size_t size)
           break;
 
         case evtype_MouseInput:
-          if (event.win == gms_map_window && map)
+          if (event.win == gms_window.map && map)
             {
               map_requested = FALSE;
               clicked = gms_click_map (event.val1, event.val2, buffer, size);
             }
-          else if (event.win == gms_graphics_window)
+          else if (event.win == gms_window.graphics)
             {
               mouse_requested = FALSE;
               clicked = gms_click_picture (event.val1, event.val2,
@@ -915,12 +894,12 @@ gms_read_line (char *buffer, size_t size)
           break;
 
         case evtype_Hyperlink:
-          if (event.win == gms_status_window)
+          if (event.win == gms_window.status)
             {
               link_requested = FALSE;
               clicked = gms_click_compass (event.val1, buffer, size);
             }
-          else if (event.win == gms_items_window)
+          else if (event.win == gms_window.items)
             {
               item_requested = FALSE;
               clicked = gms_click_item (event.val1, buffer, size);
@@ -944,7 +923,7 @@ gms_read_line (char *buffer, size_t size)
       event_t cancelled;
 
       snprintf (command, sizeof (command), "%s", buffer);
-      glk_cancel_line_event (gms_main_window, &cancelled);
+      glk_cancel_line_event (gms_window.main, &cancelled);
       if (!command[0] && echo)
         {
           size_t typed = cancelled.val1 < size - 1 ? cancelled.val1 : size - 1;
@@ -966,13 +945,13 @@ gms_read_line (char *buffer, size_t size)
     }
 
   if (mouse_requested)
-    glk_cancel_mouse_event (gms_graphics_window);
+    glk_cancel_mouse_event (gms_window.graphics);
   if (map_requested)
-    glk_cancel_mouse_event (gms_map_window);
+    glk_cancel_mouse_event (gms_window.map);
   if (link_requested)
-    glk_cancel_hyperlink_event (gms_status_window);
+    glk_cancel_hyperlink_event (gms_window.status);
   if (item_requested)
-    glk_cancel_hyperlink_event (gms_items_window);
+    glk_cancel_hyperlink_event (gms_window.items);
 
   if (echo || clicked)
     {
@@ -982,7 +961,7 @@ gms_read_line (char *buffer, size_t size)
       glk_put_char ('\n');
     }
   if (echo || gms_quiet_request)
-    glk_set_echo_line_event (gms_main_window, 1);
+    glk_set_echo_line_event (gms_window.main, 1);
 }
 
 
@@ -1784,7 +1763,7 @@ gms_buffer_input (void)
    * To slightly improve things, if it looks like we didn't get a prompt from
    * the game, do our own.
    */
-  if (gms_prompt_enabled && !gms_game_prompted ())
+  if (gms_option.prompt && !gms_game_prompted ())
     {
       gms_normal_char ('\n');
       gms_normal_string (GMS_INPUT_PROMPT);
@@ -1794,12 +1773,12 @@ gms_buffer_input (void)
    * If we have an input log to read from, use that until it is exhausted.  On
    * end of file, close the stream and resume input from line requests.
    */
-  if (gms_readlog_stream)
+  if (gms_stream.readlog)
     {
       glui32 chars;
 
       /* Get the next line from the log stream. */
-      chars = glk_get_line_stream (gms_readlog_stream,
+      chars = glk_get_line_stream (gms_stream.readlog,
                                    gms_input_buffer, sizeof (gms_input_buffer));
       if (chars > 0)
         {
@@ -1817,8 +1796,8 @@ gms_buffer_input (void)
        * We're at the end of the log stream.  Close it, and then continue
        * on to request a line from Glk.
        */
-      glk_stream_close (gms_readlog_stream, NULL);
-      gms_readlog_stream = NULL;
+      glk_stream_close (gms_stream.readlog, NULL);
+      gms_stream.readlog = NULL;
     }
 
   /*
@@ -1831,10 +1810,10 @@ gms_buffer_input (void)
   if (gms_command_undo_special (gms_input_buffer))
     {
       /* Write the "undo" to any input log. */
-      if (gms_inputlog_stream)
+      if (gms_stream.inputlog)
         {
-          glk_put_string_stream (gms_inputlog_stream, gms_input_buffer);
-          glk_put_char_stream (gms_inputlog_stream, '\n');
+          glk_put_string_stream (gms_stream.inputlog, gms_input_buffer);
+          glk_put_char_stream (gms_stream.inputlog, '\n');
         }
 
       /* Overwrite buffer with an empty line if we saw "undo". */
@@ -1849,7 +1828,7 @@ gms_buffer_input (void)
    * If neither abbreviations nor local commands are enabled, use the data
    * read above without further massaging.
    */
-  if (gms_abbreviations_enabled || gms_commands_enabled)
+  if (gms_option.abbreviations || gms_option.commands)
     {
       char *command;
 
@@ -1867,7 +1846,7 @@ gms_buffer_input (void)
       else
         {
           /* Check for, and expand, any abbreviated commands. */
-          if (gms_abbreviations_enabled)
+          if (gms_option.abbreviations)
             {
               gms_expand_abbreviations (gms_input_buffer,
                                         sizeof (gms_input_buffer));
@@ -1878,7 +1857,7 @@ gms_buffer_input (void)
            * suppress the interpreter's use of this input for Glk commands
            * by overwriting the line with a single newline character.
            */
-          if (gms_commands_enabled)
+          if (gms_option.commands)
             {
               int posn;
 
@@ -1910,10 +1889,10 @@ gms_buffer_input (void)
    * by logging here we get any abbreviation expansions but we won't log glk
    * special commands, nor any input read from a current open input log.
    */
-  if (gms_inputlog_stream)
+  if (gms_stream.inputlog)
     {
-      glk_put_string_stream (gms_inputlog_stream, gms_input_buffer);
-      glk_put_char_stream (gms_inputlog_stream, '\n');
+      glk_put_string_stream (gms_stream.inputlog, gms_input_buffer);
+      glk_put_char_stream (gms_stream.inputlog, '\n');
     }
 
   /*
@@ -1995,7 +1974,7 @@ gms_confirm (const char *prompt)
   response = ' ';
   do
     {
-      glk_request_char_event (gms_main_window);
+      glk_request_char_event (gms_window.main);
       gms_event_wait (evtype_CharInput, &event);
 
       if (event.val1 <= UCHAR_MAX)
@@ -2452,32 +2431,32 @@ gms_startup_code (int argc, char *argv[])
     {
       if (strcmp (argv[argv_index], "-nc") == 0)
         {
-          gms_commands_enabled = FALSE;
+          gms_option.commands = FALSE;
           continue;
         }
       if (strcmp (argv[argv_index], "-na") == 0)
         {
-          gms_abbreviations_enabled = FALSE;
+          gms_option.abbreviations = FALSE;
           continue;
         }
       if (strcmp (argv[argv_index], "-np") == 0)
         {
-          gms_graphics_enabled = FALSE;
+          gms_option.graphics = FALSE;
           continue;
         }
       if (strcmp (argv[argv_index], "-ng") == 0)
         {
-          gms_gamma_mode = GAMMA_OFF;
+          gms_option.gamma = GAMMA_OFF;
           continue;
         }
       if (strcmp (argv[argv_index], "-nx") == 0)
         {
-          gms_animation_enabled = FALSE;
+          gms_option.animation = FALSE;
           continue;
         }
       if (strcmp (argv[argv_index], "-ne") == 0)
         {
-          gms_prompt_enabled = FALSE;
+          gms_option.prompt = FALSE;
           continue;
         }
 #ifdef GARGLK
@@ -2487,8 +2466,8 @@ gms_startup_code (int argc, char *argv[])
           long scale = strtol(argv[++argv_index], &endptr, 10);
           if (scale >= 1 && scale <= 8 && *endptr == 0)
             {
-              gms_graphics_pixel = scale;
-              gms_graphics_pixel_user_set = TRUE;
+              gms_graphics.pixel = scale;
+              gms_graphics.pixel_user_set = TRUE;
             }
           continue;
         }
@@ -2498,7 +2477,7 @@ gms_startup_code (int argc, char *argv[])
           long proportion = strtol(argv[++argv_index], &endptr, 10);
           if (proportion >= 1 && proportion <= 100 && *endptr == 0)
             {
-              gms_graphics_proportion = proportion;
+              gms_graphics.proportion = proportion;
             }
           continue;
         }
@@ -2508,7 +2487,7 @@ gms_startup_code (int argc, char *argv[])
           long pixels = strtol(argv[++argv_index], &endptr, 10);
           if (pixels > 0 && *endptr == 0)
             {
-              gms_graphics_height_pixels = pixels;
+              gms_graphics.height_pixels = pixels;
             }
           continue;
         }
@@ -2568,9 +2547,9 @@ gms_show_title_picture (type32 picture)
     return;
   gms_normal_string ("[Press any key to begin.]\n");
   gms_output_flush ();
-  glk_request_char_event (gms_main_window);
+  glk_request_char_event (gms_window.main);
   gms_event_wait (evtype_CharInput, &event);
-  glk_window_clear (gms_main_window);
+  glk_window_clear (gms_window.main);
 }
 
 /*
@@ -2587,7 +2566,7 @@ gms_title_rect (void *context, unsigned int color, int x, int y,
 {
   const int *offset = context;
 
-  glk_window_fill_rect (gms_graphics_window, color, offset[0] + x,
+  glk_window_fill_rect (gms_window.graphics, color, offset[0] + x,
                         offset[1] + y, width, height);
 }
 
@@ -2599,13 +2578,13 @@ gms_title_paint (void)
   int offset[2], pixel, x, y;
   rgbsurf_t scaled;
 
-  if (!gms_graphics_window || !title->px)
+  if (!gms_window.graphics || !title->px)
     return;
-  gms_graphics_position_picture (gms_graphics_window, gms_graphics_pixel,
+  gms_graphics_position_picture (gms_window.graphics, gms_graphics.pixel,
                                  (type16) title->w, height,
                                  &offset[0], &offset[1]);
-  pixel = gms_graphics_pixel;
-  gms_graphics_clear_and_border (gms_graphics_window, offset[0], offset[1],
+  pixel = gms_graphics.pixel;
+  gms_graphics_clear_and_border (gms_window.graphics, offset[0], offset[1],
                                  pixel, (type16) title->w, height);
 
   scaled.w = title->w * pixel;
@@ -2687,14 +2666,14 @@ gms_show_title_image (unsigned int *rgb, type16 width, type16 height,
 #endif
   gms_normal_string ("[Press any key to begin.]\n");
   gms_output_flush ();
-  glk_request_char_event (gms_main_window);
+  glk_request_char_event (gms_window.main);
   gms_event_wait (evtype_CharInput, &event);
 #if defined (SPATTERLIGHT)
   gms_title_music_stop ();
 #endif
   gms_title_surface.px = NULL;
   free (rgb);
-  glk_window_clear (gms_main_window);
+  glk_window_clear (gms_window.main);
 
   /* The game opens the window again for its first picture. */
   if (!gms_graphics_picture_is_available ())
@@ -2729,14 +2708,14 @@ gms_main (void)
     }
 
   /* Create the main Glk window, and set its stream as current. */
-  gms_main_window = glk_window_open (0, 0, 0, wintype_TextBuffer, 0);
-  if (!gms_main_window)
+  gms_window.main = glk_window_open (0, 0, 0, wintype_TextBuffer, 0);
+  if (!gms_window.main)
     {
       gms_fatal ("GLK: Can't open main window");
       glk_exit ();
     }
-  glk_window_clear (gms_main_window);
-  glk_set_window (gms_main_window);
+  glk_window_clear (gms_window.main);
+  glk_set_window (gms_window.main);
   glk_set_style (style_Normal);
 
   /* If there's a problem with the game file, complain now. */
@@ -2802,11 +2781,11 @@ gms_main (void)
        * the library can't offer both graphics and timers.  We need timers to
        * create the background "thread" for picture updates.
        */
-      gms_graphics_possible = glk_gestalt (gestalt_Graphics, 0)
+      gms_graphics.possible = glk_gestalt (gestalt_Graphics, 0)
                               && glk_gestalt (gestalt_Timer, 0);
     }
   else
-    gms_graphics_possible = FALSE;
+    gms_graphics.possible = FALSE;
 
 
   /*
@@ -2814,14 +2793,14 @@ gms_main (void)
    * as if -np was given on the command line, even though it may not have
    * been.  If pictures are impossible, they can never be enabled.
    */
-  if (!gms_graphics_possible)
-    gms_graphics_enabled = FALSE;
+  if (!gms_graphics.possible)
+    gms_option.graphics = FALSE;
 
   /* Try to create a one-line status window.  We can live without it. */
 #ifdef GARGLK
   glk_stylehint_set (wintype_TextGrid, style_User1, stylehint_ReverseColor, 1);
 #endif
-  gms_status_window = glk_window_open (gms_main_window,
+  gms_window.status = glk_window_open (gms_window.main,
                                        winmethod_Above | winmethod_Fixed,
                                        1, wintype_TextGrid, 0);
 
@@ -2836,7 +2815,7 @@ gms_main (void)
   if (is_original)
     {
       ms_init_status = ms_init_mem (original.mag, original.mag_size,
-                                    gms_graphics_possible ? original.gfx : NULL,
+                                    gms_graphics.possible ? original.gfx : NULL,
                                     original.gfx_size,
                                     original.hnt, original.hnt_size,
                                     original.snd, original.snd_size);
@@ -2844,10 +2823,10 @@ gms_main (void)
       /* ms_init_mem() copied what it keeps; the header is all we need. */
       if (ms_init_status != 0 && original.mag_size >= 42)
         gms_gameid_identify_header (original.mag);
-      gms_map = original.map;
-      gms_map_size = original.map_size;
-      gms_hotspots = original.hot;
-      gms_hotspots_size = original.hot_size;
+      gms_tables.map = original.map;
+      gms_tables.map_size = original.map_size;
+      gms_tables.hotspots = original.hot;
+      gms_tables.hotspots_size = original.hot_size;
       original.hot = NULL;
       original.map = NULL;
       has_title_picture = original.has_title_picture;
@@ -2867,9 +2846,9 @@ gms_main (void)
     {
       char *sound_file = gms_sound_filename (text_file);
 
-      assert (!gms_graphics_possible || graphics_file);
+      assert (!gms_graphics.possible || graphics_file);
       ms_init_status = ms_init (text_file,
-                                gms_graphics_possible ? graphics_file : NULL,
+                                gms_graphics.possible ? graphics_file : NULL,
                                 hints_file, sound_file);
       free (sound_file);
     }
@@ -2877,8 +2856,8 @@ gms_main (void)
   /* Look for a complete failure to load the game. */
   if (ms_init_status == 0)
     {
-      if (gms_status_window)
-        glk_window_close (gms_status_window, NULL);
+      if (gms_window.status)
+        glk_window_close (gms_window.status, NULL);
       gms_header_string ("Glk Magnetic Error\n\n");
       gms_normal_string ("Can't load game '");
       gms_normal_string (gms_gamefile);
@@ -2911,7 +2890,7 @@ gms_main (void)
                      "Glk interface by Simon Baldwin\n\n");
 
   /* Look for failure to load just game graphics. */
-  if (gms_graphics_possible && ms_init_status == 1)
+  if (gms_graphics.possible && ms_init_status == 1)
     {
       /*
        * Output a warning if graphics failed, but the main game text
@@ -2920,13 +2899,13 @@ gms_main (void)
       gms_standout_string ("Error: Unable to open graphics file\n"
                            "Continuing without pictures...\n\n");
 
-      gms_graphics_possible = FALSE;
+      gms_graphics.possible = FALSE;
     }
 
   /* Show a title picture that the game doesn't show itself. */
-  if (has_title_picture && gms_graphics_possible && gms_graphics_enabled)
+  if (has_title_picture && gms_graphics.possible && gms_option.graphics)
     gms_show_title_picture (title_picture);
-  if (title_rgb && gms_graphics_possible && gms_graphics_enabled)
+  if (title_rgb && gms_graphics.possible && gms_option.graphics)
     gms_show_title_image (title_rgb, title_width, title_height, &title_music);
   else
     free (title_rgb);
@@ -2957,20 +2936,20 @@ gms_main (void)
   gms_hints_cleanup ();
 
   /* Close any open transcript, input log, and/or read log. */
-  if (gms_transcript_stream)
+  if (gms_stream.transcript)
     {
-      glk_stream_close (gms_transcript_stream, NULL);
-      gms_transcript_stream = NULL;
+      glk_stream_close (gms_stream.transcript, NULL);
+      gms_stream.transcript = NULL;
     }
-  if (gms_inputlog_stream)
+  if (gms_stream.inputlog)
     {
-      glk_stream_close (gms_inputlog_stream, NULL);
-      gms_inputlog_stream = NULL;
+      glk_stream_close (gms_stream.inputlog, NULL);
+      gms_stream.inputlog = NULL;
     }
-  if (gms_readlog_stream)
+  if (gms_stream.readlog)
     {
-      glk_stream_close (gms_readlog_stream, NULL);
-      gms_readlog_stream = NULL;
+      glk_stream_close (gms_stream.readlog, NULL);
+      gms_stream.readlog = NULL;
     }
 
   /* Free the text file path, and any graphics/hints file path. */

@@ -58,8 +58,6 @@ enum {
 static glui32 gms_map_paper = 0x00ffffff,
               gms_map_ink = 0x00000000;
 
-winid_t gms_map_window = NULL;
-int gms_map_enabled = FALSE;
 
 /*
  * The levels drawn, from the bottom up, for finding the room at a click:
@@ -140,8 +138,8 @@ gms_map_possible (void)
   type32 length;
 
   /* The buffer has the icons of the item windows too, in every game. */
-  return ms_map_table (gms_map, gms_map_size, "maporg", &length)
-         && gms_main_window && glk_gestalt (gestalt_Graphics, 0);
+  return ms_map_table (gms_tables.map, gms_tables.map_size, "maporg", &length)
+         && gms_window.main && glk_gestalt (gestalt_Graphics, 0);
 }
 
 
@@ -153,23 +151,23 @@ gms_map_possible (void)
 void
 gms_map_arrange (void)
 {
-  if (gms_map_enabled && gms_map_possible ())
+  if (gms_option.map && gms_map_possible ())
     {
-      if (!gms_map_window)
+      if (!gms_window.map)
         {
-          gms_map_window = glk_window_open (gms_main_window,
+          gms_window.map = glk_window_open (gms_window.main,
                                             winmethod_Right
                                             | winmethod_Proportional,
                                             GMS_MAP_PERCENT,
                                             wintype_Graphics, 0);
-          if (!gms_map_window)
-            gms_map_enabled = FALSE;
+          if (!gms_window.map)
+            gms_option.map = FALSE;
         }
     }
-  else if (gms_map_window)
+  else if (gms_window.map)
     {
-      glk_window_close (gms_map_window, NULL);
-      gms_map_window = NULL;
+      glk_window_close (gms_window.map, NULL);
+      gms_window.map = NULL;
 
       free (gms_map_surface.px);
       free (gms_map_shown.px);
@@ -423,7 +421,7 @@ gms_map_bitmap (const char *name, int x, int y, glui32 color)
   type32 length;
   int width, height, stride, row, column;
 
-  data = ms_map_table (gms_map, gms_map_size, name, &length);
+  data = ms_map_table (gms_tables.map, gms_tables.map_size, name, &length);
   if (!data || length < 6)
     return FALSE;
   width = gms_map_word (data);
@@ -573,7 +571,7 @@ gms_map_tile (int tile, int x, int y, int here)
          + (gms_map_paper & 0xff) < 1275;
   if (here && dark)
     {
-      if (gms_map_blink_on)
+      if (gms_timer.map_blink_on)
         rgbsurf_fill_rect (surface, left - line, top - line, right + line,
                            bottom + line, gms_map_ink, 255);
       here = FALSE;
@@ -589,13 +587,13 @@ gms_map_tile (int tile, int x, int y, int here)
    */
   snprintf (name, sizeof (name), "map%d", tile);
   if (gms_map_zoom >= GMS_MAP_TILE)
-    data = ms_map_table (gms_map, gms_map_size, name, &length);
+    data = ms_map_table (gms_tables.map, gms_tables.map_size, name, &length);
   if (!data || length < 6 + 3 * GMS_MAP_TILE
       || gms_map_word (data) != GMS_MAP_TILE
       || gms_map_word (data + 2) != GMS_MAP_TILE)
     {
       rgbsurf_fill_rect (surface, left, top, right, bottom,
-                         here && !gms_map_blink_on ? paper : ink, 255);
+                         here && !gms_timer.map_blink_on ? paper : ink, 255);
       rgbsurf_fill_rect (surface, left + line, top + line, right - line,
                          bottom - line, paper, 255);
       return;
@@ -604,7 +602,7 @@ gms_map_tile (int tile, int x, int y, int here)
   rgbsurf_fill_rect (surface, left, top, right, bottom, paper, 255);
   gms_map_bitmap (name, x, y, ink);
 
-  if (here && !gms_map_blink_on)
+  if (here && !gms_timer.map_blink_on)
     {
       rgbsurf_fill_rect (surface, left, top, right, top + line, paper, 255);
       rgbsurf_fill_rect (surface, left, bottom - line, right, bottom, paper,
@@ -635,9 +633,9 @@ gms_map_areas (const type8 *levels, int rooms, int room, int level,
   const type8 *names, *lists, *places;
   type32 names_length, lists_length, places_length, pos = 0;
 
-  names = ms_map_table (gms_map, gms_map_size, "mapcdt", &names_length);
-  lists = ms_map_table (gms_map, gms_map_size, "mapcdr", &lists_length);
-  places = ms_map_table (gms_map, gms_map_size, "mapcdo", &places_length);
+  names = ms_map_table (gms_tables.map, gms_tables.map_size, "mapcdt", &names_length);
+  lists = ms_map_table (gms_tables.map, gms_tables.map_size, "mapcdr", &lists_length);
+  places = ms_map_table (gms_tables.map, gms_tables.map_size, "mapcdo", &places_length);
   if (!names || !lists || !places)
     return;
 
@@ -838,7 +836,7 @@ gms_map_level_actions (const type8 *levels, int rooms, int room, int level,
   type32 length, pos = 0;
   int index;
 
-  actions = ms_map_table (gms_map, gms_map_size, "maplca", &length);
+  actions = ms_map_table (gms_tables.map, gms_tables.map_size, "maplca", &length);
   if (!actions)
     length = 0;
   for (index = level; index > 0 && pos < length; pos++)
@@ -1004,7 +1002,7 @@ gms_map_stairs (int room, int tile, int wide)
   if (!up && !down)
     return tile;
 
-  drawn = ms_map_table (gms_map, gms_map_size, "mapsir", &length);
+  drawn = ms_map_table (gms_tables.map, gms_tables.map_size, "mapsir", &length);
   for (index = 0; drawn && index < length && drawn[index] != 0xff; index++)
     {
       if (drawn[index] == room)
@@ -1032,12 +1030,12 @@ gms_map_layer (int level, int room, int rooms, int wide)
   type32 length, directions_length, exits_length;
   int index, left = 0, top = 0, right = 0, bottom = 0;
 
-  origins = ms_map_table (gms_map, gms_map_size, "maporg", &length);
-  levels = ms_map_table (gms_map, gms_map_size, "maplev", &length);
-  tiles = ms_map_table (gms_map, gms_map_size, "maptok", &length);
-  directions = ms_map_table (gms_map, gms_map_size, "mapdat",
+  origins = ms_map_table (gms_tables.map, gms_tables.map_size, "maporg", &length);
+  levels = ms_map_table (gms_tables.map, gms_tables.map_size, "maplev", &length);
+  tiles = ms_map_table (gms_tables.map, gms_tables.map_size, "maptok", &length);
+  directions = ms_map_table (gms_tables.map, gms_tables.map_size, "mapdat",
                              &directions_length);
-  exits = ms_map_table (gms_map, gms_map_size, "mapexi", &exits_length);
+  exits = ms_map_table (gms_tables.map, gms_tables.map_size, "mapexi", &exits_length);
 
   if (gms_map_pane_extent (origins, levels, rooms, level,
                               &left, &top, &right, &bottom))
@@ -1215,15 +1213,15 @@ gms_map_paint (void)
 {
   const type8 *origins, *levels, *tiles;
   type32 origins_length, levels_length, tiles_length;
-  int rooms, room = gms_items_room, level, index, wide;
+  int rooms, room = gms_room.number, level, index, wide;
   int left = 0, top = 0, right = 0, bottom = 0;
   int room_x, room_y;
 
   gms_map_layer_count = 0;
 
-  origins = ms_map_table (gms_map, gms_map_size, "maporg", &origins_length);
-  levels = ms_map_table (gms_map, gms_map_size, "maplev", &levels_length);
-  tiles = ms_map_table (gms_map, gms_map_size, "maptok", &tiles_length);
+  origins = ms_map_table (gms_tables.map, gms_tables.map_size, "maporg", &origins_length);
+  levels = ms_map_table (gms_tables.map, gms_tables.map_size, "maplev", &levels_length);
+  tiles = ms_map_table (gms_tables.map, gms_tables.map_size, "maptok", &tiles_length);
   if (!origins || !levels || !tiles)
     return;
 
@@ -1596,7 +1594,7 @@ gms_map_direction (const type8 *origins, int rooms, glsi32 x, glsi32 y)
     {MS_DIR_W, -1, MS_DIR_E},
     {MS_DIR_SW, MS_DIR_S, MS_DIR_SE}
   };
-  int room = gms_items_room, room_x, room_y, left, top, right, bottom;
+  int room = gms_room.number, room_x, room_y, left, top, right, bottom;
   int reach, across, down, direction;
 
   if (room < 1 || room > rooms)
@@ -1660,8 +1658,8 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
       return FALSE;
     }
 
-  origins = ms_map_table (gms_map, gms_map_size, "maporg", &origins_length);
-  levels = ms_map_table (gms_map, gms_map_size, "maplev", &levels_length);
+  origins = ms_map_table (gms_tables.map, gms_tables.map_size, "maporg", &origins_length);
+  levels = ms_map_table (gms_tables.map, gms_tables.map_size, "maplev", &levels_length);
   if (!origins || !levels)
     return FALSE;
   rooms = origins_length / 4;
@@ -1686,10 +1684,10 @@ gms_click_map (glsi32 x, glsi32 y, char *command, size_t size)
               || x >= gms_map_px (room_x + GMS_MAP_TILE)
               || y < gms_map_py (room_y)
               || y >= gms_map_py (room_y + GMS_MAP_TILE)
-              || !(index == gms_items_room || gms_map_room_seen (index)))
+              || !(index == gms_room.number || gms_map_room_seen (index)))
             continue;
 
-          if (index == gms_items_room)
+          if (index == gms_room.number)
             {
               type8 data[3];
 
@@ -1743,7 +1741,7 @@ gms_map_span (void *context, unsigned int color, int x, int y,
               int width, int height)
 {
   (void) context;
-  glk_window_fill_rect (gms_map_window, color, x, y, width, height);
+  glk_window_fill_rect (gms_window.map, color, x, y, width, height);
 }
 
 
@@ -1761,10 +1759,10 @@ gms_map_update (int lost)
   unsigned int *pixels;
   size_t count, index;
 
-  if (!gms_map_window)
+  if (!gms_window.map)
     return;
 
-  glk_window_get_size (gms_map_window, &width, &height);
+  glk_window_get_size (gms_window.map, &width, &height);
   if (width == 0 || height == 0 || width > 0x4000 || height > 0x4000)
     return;
   count = (size_t) width * height;
@@ -1773,9 +1771,9 @@ gms_map_update (int lost)
   if (!pixels)
     return;
 
-  if (!glk_style_measure (gms_main_window,
+  if (!glk_style_measure (gms_window.main,
                           style_Normal, stylehint_BackColor, &paper)
-      || !glk_style_measure (gms_main_window,
+      || !glk_style_measure (gms_window.main,
                              style_Normal, stylehint_TextColor, &ink))
     {
       paper = 0x00ffffff;
@@ -1824,12 +1822,12 @@ gms_map_update (int lost)
 void
 gms_map_blink (int blinking)
 {
-  gms_map_blinking = blinking && gms_map_window
+  gms_timer.map_blinking = blinking && gms_window.map
                      && glk_gestalt (gestalt_Timer, 0);
-  gms_map_blink_elapsed = 0;
-  if (!gms_map_blink_on)
+  gms_timer.map_blink_elapsed = 0;
+  if (!gms_timer.map_blink_on)
     {
-      gms_map_blink_on = TRUE;
+      gms_timer.map_blink_on = TRUE;
       gms_map_update (FALSE);
     }
   gms_timer_arrange ();
@@ -1845,14 +1843,14 @@ gms_map_blink (int blinking)
 void
 gms_map_timeout (void)
 {
-  if (!gms_map_blinking)
+  if (!gms_timer.map_blinking)
     return;
 
-  gms_map_blink_elapsed += gms_timer_interval;
-  if (gms_map_blink_elapsed >= GMS_MAP_BLINK_TIMEOUT)
+  gms_timer.map_blink_elapsed += gms_timer.interval;
+  if (gms_timer.map_blink_elapsed >= GMS_MAP_BLINK_TIMEOUT)
     {
-      gms_map_blink_elapsed = 0;
-      gms_map_blink_on = !gms_map_blink_on;
+      gms_timer.map_blink_elapsed = 0;
+      gms_timer.map_blink_on = !gms_timer.map_blink_on;
       gms_map_update (FALSE);
     }
 }

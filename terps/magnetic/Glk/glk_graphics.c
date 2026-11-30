@@ -144,19 +144,11 @@ static const glui32 GMS_GRAPHICS_TIMEOUT = 50;
 static const int GMS_GRAPHICS_ANIMATION_WAIT = 2,
                  GMS_GRAPHICS_REPAINT_WAIT = 10;
 
-/* Pixel size multiplier for image size scaling.
- * Recomputed per picture in gms_graphics_position_picture() unless the user
- * pinned it via -sc, in which case gms_graphics_pixel_user_set is TRUE. */
-int gms_graphics_pixel = 2;
-int gms_graphics_pixel_user_set = FALSE;
-
-/* Proportion of the display to use for graphics. */
-glui32 gms_graphics_proportion = 60;
-
-/* Height, in pixels, of the graphics window. Takes precendence over
- * gms_graphics_pixel. If 0, ignore.
- */
-glui32 gms_graphics_height_pixels = 0;
+/* Whether pictures can be shown, and how big; see glk_internal.h. */
+struct gms_graphics_size gms_graphics = {
+  .possible = TRUE, .pixel = 2, .pixel_user_set = FALSE,
+  .proportion = 60, .height_pixels = 0
+};
 
 /*
  * Border and shading control.  For cases where we can't detect the back-
@@ -187,12 +179,10 @@ static const int GMS_GRAPHICS_UNUSED_PIXEL = 0xff;
  */
 enum { GMS_PALETTE_SIZE = 256, GMS_PICTURE_PALETTE_SIZE = 16 };
 static type8 *gms_graphics_bitmap = NULL;
-type16 gms_graphics_width = 0,
-              gms_graphics_height = 0,
-              gms_graphics_palette[GMS_PALETTE_SIZE]; /* = { 0, ... }; */
+struct gms_picture_shown gms_picture = { 0, 0, "" };
+static type16 gms_graphics_palette[GMS_PALETTE_SIZE]; /* = { 0, ... }; */
 static type8 gms_graphics_animated = FALSE;
 static type32 gms_graphics_picture = 0;
-char gms_graphics_picture_name[16] = "";
 
 /*
  * A title shown before the game that is no picture of the graphics file,
@@ -214,13 +204,13 @@ static int gms_graphics_interpreter = FALSE;
 
 /*
  * The map blinks the outline of the player's room while a line is read, so
- * it wants timer events too, but slower ones.  gms_map_blinking is TRUE
- * while it does, gms_map_blink_on while the outline shows, and
- * gms_timer_interval is the interval asked of Glk, 0 for no timer.
+ * it wants timer events too, but slower ones; see glk_internal.h.
  */
 const glui32 GMS_MAP_BLINK_TIMEOUT = 500;
-int gms_map_blinking = FALSE, gms_map_blink_on = TRUE;
-glui32 gms_timer_interval = 0, gms_map_blink_elapsed = 0;
+struct gms_timers gms_timer = {
+  .interval = 0, .map_blinking = FALSE, .map_blink_on = TRUE,
+  .map_blink_elapsed = 0
+};
 
 /*
  * Pointer to the two graphics buffers, one the off-screen representation
@@ -256,27 +246,27 @@ static int gms_graphics_color_count = GMS_PALETTE_SIZE;
 int
 gms_graphics_open (void)
 {
-  if (!gms_graphics_window)
+  if (!gms_window.graphics)
     {
-      if (gms_graphics_height_pixels > 0)
+      if (gms_graphics.height_pixels > 0)
         {
-      gms_graphics_window = glk_window_open (gms_main_window,
+      gms_window.graphics = glk_window_open (gms_window.main,
                                              winmethod_Above
                                                 | winmethod_Fixed,
-                                                gms_graphics_height_pixels,
+                                                gms_graphics.height_pixels,
                                                 wintype_Graphics, 0);
         }
       else
         {
-          gms_graphics_window = glk_window_open (gms_main_window,
+          gms_window.graphics = glk_window_open (gms_window.main,
                                                  winmethod_Above
                                              | winmethod_Proportional,
-                                             gms_graphics_proportion,
+                                             gms_graphics.proportion,
                                              wintype_Graphics, 0);
     }
     }
 
-  return gms_graphics_window != NULL;
+  return gms_window.graphics != NULL;
 }
 
 
@@ -288,10 +278,10 @@ gms_graphics_open (void)
 void
 gms_graphics_close (void)
 {
-  if (gms_graphics_window)
+  if (gms_window.graphics)
     {
-      glk_window_close (gms_graphics_window, NULL);
-      gms_graphics_window = NULL;
+      glk_window_close (gms_window.graphics, NULL);
+      gms_window.graphics = NULL;
     }
 }
 
@@ -307,12 +297,12 @@ void
 gms_timer_arrange (void)
 {
   glui32 interval = gms_graphics_active ? GMS_GRAPHICS_TIMEOUT
-                    : gms_map_blinking ? GMS_MAP_BLINK_TIMEOUT : 0;
+                    : gms_timer.map_blinking ? GMS_MAP_BLINK_TIMEOUT : 0;
 
-  if (interval != gms_timer_interval)
+  if (interval != gms_timer.interval)
     {
       glk_request_timer_events (interval);
-      gms_timer_interval = interval;
+      gms_timer.interval = interval;
     }
 }
 
@@ -325,7 +315,7 @@ gms_timer_arrange (void)
 static void
 gms_graphics_start (void)
 {
-  if (gms_graphics_enabled)
+  if (gms_option.graphics)
     {
       /* If not running, start the updating "thread". */
       if (!gms_graphics_active)
@@ -362,7 +352,7 @@ gms_graphics_stop (void)
 int
 gms_graphics_are_displayed (void)
 {
-  return gms_graphics_window != NULL;
+  return gms_window.graphics != NULL;
 }
 
 
@@ -381,7 +371,7 @@ gms_graphics_paint (void)
       gms_title_paint ();
       return;
     }
-  if (gms_graphics_enabled && gms_graphics_are_displayed ())
+  if (gms_option.graphics && gms_graphics_are_displayed ())
     {
       /* Set the repaint flag, and start graphics. */
       gms_graphics_repaint = TRUE;
@@ -401,7 +391,7 @@ gms_graphics_paint (void)
 void
 gms_graphics_restart (void)
 {
-  if (gms_graphics_enabled && gms_graphics_are_displayed ())
+  if (gms_option.graphics && gms_graphics_are_displayed ())
     {
       /*
        * If the picture is animated, we'll need to be able to re-get the
@@ -744,7 +734,7 @@ gms_graphics_select_gamma (type8 bitmap[], type16 width, type16 height,
    * Check to see if automated correction is turned off; if it is, return
    * the linear gamma.
    */
-  if (gms_gamma_mode == GAMMA_OFF)
+  if (gms_option.gamma == GAMMA_OFF)
     return linear_gamma;
 
   /*
@@ -765,11 +755,11 @@ gms_graphics_select_gamma (type8 bitmap[], type16 width, type16 height,
    * For normal automated correction, return a gamma value half way between
    * the linear gamma and the equal contrast gamma.
    */
-  if (gms_gamma_mode == GAMMA_NORMAL)
+  if (gms_option.gamma == GAMMA_NORMAL)
     return linear_gamma + (contrast_gamma - linear_gamma) / 2;
 
   /* Correction must be high; return the equal contrast gamma. */
-  assert (gms_gamma_mode == GAMMA_HIGH);
+  assert (gms_option.gamma == GAMMA_HIGH);
   return contrast_gamma;
 }
 
@@ -796,7 +786,7 @@ gms_graphics_clear_and_border (winid_t glk_window, int x_offset, int y_offset,
    * background color).  If we can get it, we'll match the graphics window
    * background to it.  If we can't, we'll default the color to white.
    */
-  if (!glk_style_measure (gms_main_window,
+  if (!glk_style_measure (gms_window.main,
                           style_Normal, stylehint_BackColor, &background))
     {
       /*
@@ -1005,7 +995,7 @@ gms_graphics_position_picture (winid_t glk_window,
    * small picture blown up to the width of the window would have coarser
    * pixels than the others, and be so tall as to leave little room for the
    * text. Only a picture wider than the standard gets smaller pixels. */
-  if (!gms_graphics_pixel_user_set)
+  if (!gms_graphics.pixel_user_set)
     {
       static type16 standard = 0;
       static int standard_known = FALSE;
@@ -1020,17 +1010,17 @@ gms_graphics_position_picture (winid_t glk_window,
       optimal_pixel = window_width / (standard > width ? standard : width);
       if (optimal_pixel < 1)
         optimal_pixel = 1;
-      gms_graphics_pixel = optimal_pixel;
+      gms_graphics.pixel = optimal_pixel;
       pixel_size = optimal_pixel;
     }
 
   /* Honour a user-pinned window height (-gx) by skipping the resize. */
-  if (gms_graphics_height_pixels == 0)
+  if (gms_graphics.height_pixels == 0)
     {
       glui32 target_height = height * pixel_size + GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING + GMS_VERTICAL_PADDING;
       if (window_height != target_height)
         {
-          winid_t parent = glk_window_get_parent (gms_graphics_window);
+          winid_t parent = glk_window_get_parent (gms_window.graphics);
 
           /* Resize, then verify the text buffer kept at least 4 rows. Glk has
            * no "pixels per line" query, so if the text buffer came out too
@@ -1041,11 +1031,11 @@ gms_graphics_position_picture (winid_t glk_window,
               glk_window_set_arrangement (parent,
                                           winmethod_Above | winmethod_Fixed,
                                           target_height,
-                                          gms_graphics_window);
-              if (!gms_main_window)
+                                          gms_window.graphics);
+              if (!gms_window.main)
                 break;
               glui32 main_cols, main_rows;
-              glk_window_get_size (gms_main_window, &main_cols, &main_rows);
+              glk_window_get_size (gms_window.main, &main_cols, &main_rows);
               if (main_rows >= 4 || target_height == 0)
                 break;
               /* Shrink proportionally to how many rows short we are. */
@@ -1054,12 +1044,12 @@ gms_graphics_position_picture (winid_t glk_window,
                 shrink = 1;
               target_height = (target_height > shrink) ? target_height - shrink : 0;
             }
-          glk_window_get_size (gms_graphics_window, &window_width, &window_height);
+          glk_window_get_size (gms_window.graphics, &window_width, &window_height);
 
           /* A picture too tall for the room left, as the title of Jinxter
            * for the Atari ST in a short window, gets smaller pixels rather
            * than lose its top and bottom. */
-          if (!gms_graphics_pixel_user_set && height > 0)
+          if (!gms_graphics.pixel_user_set && height > 0)
             {
               int extra = GMS_GRAPHICS_BORDER * 2 + GMS_GRAPHICS_SHADING
                           + GMS_VERTICAL_PADDING;
@@ -1069,12 +1059,12 @@ gms_graphics_position_picture (winid_t glk_window,
                 fit = 1;
               if (fit < pixel_size)
                 {
-                  gms_graphics_pixel = pixel_size = fit;
-                  glk_window_set_arrangement (glk_window_get_parent (gms_graphics_window),
+                  gms_graphics.pixel = pixel_size = fit;
+                  glk_window_set_arrangement (glk_window_get_parent (gms_window.graphics),
                                               winmethod_Above | winmethod_Fixed,
                                               height * pixel_size + extra,
-                                              gms_graphics_window);
-                  glk_window_get_size (gms_graphics_window,
+                                              gms_window.graphics);
+                  glk_window_get_size (gms_window.graphics,
                                        &window_width, &window_height);
                 }
             }
@@ -1564,9 +1554,9 @@ gms_graphics_paint_everything (winid_t glk_window, glui32 palette[],
         pixel = off_screen[ y * width + x ];
         glk_window_fill_rect (glk_window,
                               palette[ pixel ],
-                              x * gms_graphics_pixel + x_offset,
-                              y * gms_graphics_pixel + y_offset,
-                              gms_graphics_pixel, gms_graphics_pixel);
+                              x * gms_graphics.pixel + x_offset,
+                              y * gms_graphics.pixel + y_offset,
+                              gms_graphics.pixel, gms_graphics.pixel);
       }
   }
 }
@@ -1616,7 +1606,7 @@ gms_graphics_timeout (void)
   /* Ignore the call if the current graphics state is inactive. */
   if (!gms_graphics_active)
     return;
-  assert (gms_graphics_window);
+  assert (gms_window.graphics);
 
   /*
    * On detecting a repaint request, note the flag in a local static variable,
@@ -1650,7 +1640,7 @@ gms_graphics_timeout (void)
     }
 
   /* Calculate the picture size, and synchronize screen buffer pointers. */
-  picture_size = gms_graphics_width * gms_graphics_height;
+  picture_size = gms_picture.width * gms_picture.height;
   off_screen = gms_graphics_off_screen;
   on_screen = gms_graphics_on_screen;
 
@@ -1679,7 +1669,7 @@ gms_graphics_timeout (void)
       if (gms_graphics_animated)
         {
           gms_graphics_animate (off_screen,
-                                gms_graphics_width, gms_graphics_height);
+                                gms_picture.width, gms_picture.height);
         }
 
       /*
@@ -1688,8 +1678,8 @@ gms_graphics_timeout (void)
        */
       gms_graphics_current_gamma =
           gms_graphics_select_gamma (off_screen,
-                                     gms_graphics_width,
-                                     gms_graphics_height,
+                                     gms_picture.width,
+                                     gms_picture.height,
                                      gms_graphics_palette);
 
       /*
@@ -1701,7 +1691,7 @@ gms_graphics_timeout (void)
 
       /* Save the color count for possible queries later. */
       gms_graphics_count_colors (off_screen,
-                                 gms_graphics_width, gms_graphics_height,
+                                 gms_picture.width, gms_picture.height,
                                  &gms_graphics_color_count, NULL);
     }
 
@@ -1719,9 +1709,9 @@ gms_graphics_timeout (void)
        * Calculate the x and y offset to center the picture in the graphics
        * window.
        */
-      gms_graphics_position_picture (gms_graphics_window,
-                                     gms_graphics_pixel,
-                                     gms_graphics_width, gms_graphics_height,
+      gms_graphics_position_picture (gms_window.graphics,
+                                     gms_graphics.pixel,
+                                     gms_picture.width, gms_picture.height,
                                      &x_offset, &y_offset);
 
       /*
@@ -1745,15 +1735,15 @@ gms_graphics_timeout (void)
        */
 #ifndef GARGLK
       gms_graphics_assign_layers (off_screen, on_screen,
-                                  gms_graphics_width, gms_graphics_height,
+                                  gms_picture.width, gms_picture.height,
                                   layers, layer_usage);
 #endif
 
       /* Clear the graphics window. */
-      gms_graphics_clear_and_border (gms_graphics_window,
+      gms_graphics_clear_and_border (gms_window.graphics,
                                      x_offset, y_offset,
-                                     gms_graphics_pixel,
-                                     gms_graphics_width, gms_graphics_height);
+                                     gms_graphics.pixel,
+                                     gms_picture.width, gms_picture.height);
 
       /* Start a fresh picture rendering pass. */
       yield_counter = 0;
@@ -1793,10 +1783,10 @@ gms_graphics_timeout (void)
        * As an optimization to avoid multiplications in the loop, maintain a
        * separate index row.
        */
-      index_row = saved_y * gms_graphics_width;
-      for (y = saved_y; y < gms_graphics_height; y++)
+      index_row = saved_y * gms_picture.width;
+      for (y = saved_y; y < gms_picture.height; y++)
         {
-          for (x = saved_x; x < gms_graphics_width; x++)
+          for (x = saved_x; x < gms_picture.width; x++)
             {
               long index;
 
@@ -1817,13 +1807,13 @@ gms_graphics_timeout (void)
                    * paint the maximal region we can for the layer of the
                    * given pixel.
                    */
-                  gms_graphics_paint_region (gms_graphics_window,
+                  gms_graphics_paint_region (gms_window.graphics,
                                              palette, layers,
                                              off_screen, on_screen,
                                              x, y, x_offset, y_offset,
                                              GMS_GRAPHICS_PIXEL,
-                                             gms_graphics_width,
-                                             gms_graphics_height);
+                                             gms_picture.width,
+                                             gms_picture.height);
 
                   /*
                    * Increment count of regions handled, and yield, by
@@ -1848,7 +1838,7 @@ gms_graphics_timeout (void)
           saved_x = 0;
 
           /* Update the index row on change of y. */
-          index_row += gms_graphics_width;
+          index_row += gms_picture.width;
         }
 
       /* Reset the saved y coordinate on layer change. */
@@ -1864,9 +1854,9 @@ gms_graphics_timeout (void)
   total_regions += regions;
 
 #else
-  gms_graphics_paint_everything (gms_graphics_window, palette, off_screen,
+  gms_graphics_paint_everything (gms_window.graphics, palette, off_screen,
        x_offset, y_offset,
-                                 gms_graphics_width, gms_graphics_height);
+                                 gms_picture.width, gms_picture.height);
 
   /*
    * The whole picture is now on screen.  Keep the on-screen buffer in step,
@@ -1880,7 +1870,7 @@ gms_graphics_timeout (void)
    * If animated, and if animations are enabled, handle further animation
    * frames, if any.
    */
-  if (gms_animation_enabled && gms_graphics_animated)
+  if (gms_option.animation && gms_graphics_animated)
     {
       int more_animation;
 
@@ -1897,8 +1887,8 @@ gms_graphics_timeout (void)
        * restarts us.
        */
       more_animation = gms_graphics_animate (off_screen,
-                                             gms_graphics_width,
-                                             gms_graphics_height);
+                                             gms_picture.width,
+                                             gms_picture.height);
       if (!more_animation)
         {
           /*
@@ -1923,7 +1913,7 @@ gms_graphics_timeout (void)
        */
 #ifndef GARGLK
       gms_graphics_assign_layers (off_screen, on_screen,
-                                  gms_graphics_width, gms_graphics_height,
+                                  gms_picture.width, gms_picture.height,
                                   layers, layer_usage);
 #endif
 
@@ -2000,7 +1990,7 @@ ms_showpic (type32 picture, type8 mode)
        * If we are currently displaying the graphics window, stop any update
        * "thread" and turn off graphics.
        */
-      if (gms_graphics_enabled && gms_graphics_are_displayed ())
+      if (gms_option.graphics && gms_graphics_are_displayed ())
         {
           gms_graphics_stop ();
           gms_graphics_close ();
@@ -2031,7 +2021,7 @@ ms_showpic (type32 picture, type8 mode)
   {
     const char *name = ms_picture_name (picture);
 
-    snprintf (gms_graphics_picture_name, sizeof (gms_graphics_picture_name),
+    snprintf (gms_picture.name, sizeof (gms_picture.name),
               "%s", name ? name : "");
   }
 
@@ -2044,10 +2034,10 @@ ms_showpic (type32 picture, type8 mode)
    * call.  Check for a change, and if we don't see one, and if graphics are
    * enabled and being displayed, we can safely ignore the call.
    */
-  if (width == gms_graphics_width
-      && height == gms_graphics_height
+  if (width == gms_picture.width
+      && height == gms_picture.height
       && crc == current_crc
-      && gms_graphics_enabled && gms_graphics_are_displayed ())
+      && gms_option.graphics && gms_graphics_are_displayed ())
     return;
 
   /*
@@ -2064,8 +2054,8 @@ ms_showpic (type32 picture, type8 mode)
   free (gms_graphics_bitmap);
   gms_graphics_bitmap = gms_malloc (picture_bytes);
   memcpy (gms_graphics_bitmap, bitmap, picture_bytes);
-  gms_graphics_width = width;
-  gms_graphics_height = height;
+  gms_picture.width = width;
+  gms_picture.height = height;
   memset (gms_graphics_palette, 0, sizeof (gms_graphics_palette));
   memcpy (gms_graphics_palette, palette,
           GMS_PICTURE_PALETTE_SIZE * sizeof (*palette));
@@ -2084,7 +2074,7 @@ ms_showpic (type32 picture, type8 mode)
    * the picture details will simply stick around in module variables until
    * they are required.
    */
-  if (gms_graphics_enabled)
+  if (gms_option.graphics)
     {
       /*
        * Ensure graphics on, then set the new picture flag and start the
@@ -2125,9 +2115,9 @@ gms_graphics_get_picture_details (int *width, int *height, int *is_animated)
   if (gms_graphics_picture_is_available ())
     {
       if (width)
-        *width = gms_graphics_width;
+        *width = gms_picture.width;
       if (height)
-        *height = gms_graphics_height;
+        *height = gms_picture.height;
       if (is_animated)
         *is_animated = gms_graphics_animated;
 
@@ -2156,7 +2146,7 @@ int
 gms_graphics_get_rendering_details (const char **gamma, int *color_count,
                                     int *is_active)
 {
-  if (gms_graphics_enabled && gms_graphics_are_displayed ())
+  if (gms_option.graphics && gms_graphics_are_displayed ())
     {
       /*
        * Return the string representing the gamma correction.  If racing
