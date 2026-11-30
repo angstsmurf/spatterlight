@@ -1373,9 +1373,9 @@ gms_map_button_ink (int enabled)
 /*
  * gms_map_draw_button()
  *
- * Draw the face and mark of a button with its left edge at x.  A greyed
- * button stays in its place, so that the row does not shuffle about under
- * the pointer as the view moves.  The marks are drawn by hand so that each
+ * Draw the face, in the colour of the paper, and mark of a button with its
+ * left edge at x.  A greyed button stays in its place, so that the row does
+ * not shuffle about under the pointer as the view moves.  The marks are drawn by hand so that each
  * is an even number of pixels across and sits with the same gap either
  * side: an arrow is a triangle 4 deep and 8 wide, a plus 6 square with
  * strokes 2 thick.
@@ -1384,9 +1384,7 @@ static void
 gms_map_draw_button (int kind, int x, int enabled)
 {
   const rgbsurf_t *surface = &gms_map_surface;
-  glui32 face = gms_map_mix (gms_map_paper, gms_map_ink,
-                             enabled ? 0.12 : 0.06),
-         ink = gms_map_button_ink (enabled);
+  glui32 face = gms_map_paper, ink = gms_map_button_ink (enabled);
   int mid = (GMS_MAP_BTN_SIZE - 2) / 2, alpha = enabled ? 255 : 140;
   int left = x + 1, top = GMS_MAP_BTN_TOP + 1, along, across, step;
 
