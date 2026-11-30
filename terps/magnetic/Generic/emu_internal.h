@@ -16,6 +16,9 @@
 
 /* Where the code of a game in 68000 machine code (version 5) is put in
    memory, and how much is left free after it. */
+/* The longest block of strings read in one piece */
+#define MAX_STRING_SIZE	 0xFF00
+
 #define NATIVE_BASE	 0x10000
 #define NATIVE_SPARE	 0x100
 
@@ -28,18 +31,59 @@ struct undo_exits
 	type8 have, room, count, data[4 * MS_DIR_COUNT + 1];
 };
 
-/* emu.c: the state of the game and of the interpreter's processor */
-extern type32 dreg[8], areg[8], i_count, pc, mem_size;
-extern type16 properties, fp_size;
-extern type8 cflag, running, version;
-extern type8 *restart, *code, *dict;
-extern type32 dict_length;
-extern type32 undo_pc, undo_size;
-extern const type8s undo_ok[], undo_fail[];
-extern struct undo_exits exits_last, exits_top;
-extern type8 picture_room, picture_wanted, picture_shown;
+/* emu.c: the interpreter's processor. The registers, the instruction
+   count, the four flags, and whether the game is running. */
+struct emu_cpu
+{
+	type32 dreg[8], areg[8], pc, i_count;
+	type8 zflag, nflag, cflag, vflag;
+	type8 running;
+};
+
+/* emu.c: the game as loaded (see ms_init_streams()) */
+struct emu_game
+{
+	type8 version;
+	/* Its memory, of mem_size bytes, of which the first undo_size are
+	   kept for undo and restart; restart holds them as loaded */
+	type8 *code, *restart;
+	type32 mem_size, undo_size;
+	/* Where the game ends a turn, to save the undo state */
+	type32 undo_pc;
+	/* The text: string (and string3 past MAX_STRING_SIZE) of
+	   string_size bytes, string2, and the decoding table in it */
+	type8 *string, *string2, *string3, *decode_table;
+	type32 string_size;
+	/* The dictionary, if the game has a separate one */
+	type8 separate_dict, *dict;
+	type32 dict_length;
+	/* The object property table, as the game gives it with line A */
+	type16 properties, fp_size;
+};
+
+/* emu.c: what the front end was told of the player's room */
+struct emu_room
+{
+	/* The exits packet the game last sent, and the one of the undo level
+	   at the top */
+	struct undo_exits exits_last, exits_top;
+	/* A room's picture comes with its description, so going back to a
+	   room the game no longer describes (brief mode), or undoing a move,
+	   leaves the picture of the room before up. Then the game is asked
+	   for the room's picture before the next line, as the map's "View
+	   graphic" does: picture_room is the room of the last exits packet,
+	   picture_wanted one entered whose picture is still to come,
+	   picture_shown says that a picture came since the last line. */
+	type8 picture_room, picture_wanted, picture_shown;
+};
+
+extern struct emu_cpu emu_cpu;
+extern struct emu_game emu_game;
+extern struct emu_room emu_room;
 
 type32 read_l(type8 *ptr);
+type32 read_l2(type8 *ptr);
+type16 read_w2(type8 *ptr);
 type16 read_w(type8 *ptr);
 void write_l(type8 *ptr, type32 val);
 void write_w(type8 *ptr, type16 val);
@@ -49,6 +93,9 @@ void write_reg(int i, int s, type32 val);
 void char_out(type8 c);
 void write_string(void);
 type16 output_text(const type8 *text);
+void output_number(type16 number);
+void char_out_reset(void);
+void undo_report(type8 done);
 void command_packet(type32 a1reg);
 
 /* emu_items.c */
@@ -76,5 +123,53 @@ extern type32 native_properties, native_dictionary;
 void native_setup(void);
 void native_reset(void);
 type8 native_run(void);
+
+/* emu_load.c: a data source that is either an open file or a block of
+   memory. The graphics and sound sources stay open while the game runs,
+   since pictures and music are read from them on demand. Memory sources
+   come from ms_init_mem(); an owned buffer is freed when the stream is
+   closed. */
+struct ms_stream
+{
+	FILE *fp;
+	type8 *mem;
+	type32 size;
+	type32 pos;
+	type8 owned;
+};
+
+type8 ms_stream_is_open(const struct ms_stream *s);
+void ms_stream_close(struct ms_stream *s);
+type32 ms_stream_read(struct ms_stream *s, void *buf, type32 n);
+int ms_stream_seek(struct ms_stream *s, type32 offset);
+void reset_cpu(void);
+
+/* emu_media.c */
+void media_open_snd(struct ms_stream *snd);
+type8 media_open_gfx(struct ms_stream *gfx);
+type8 media_have_pictures(void);
+type8 *sound_extract(type8s *name, type32 *length, type16 *tempo);
+void media_free(void);
+
+/* emu_hints.c */
+void init_hints(struct ms_stream *hnt);
+void hints_free(void);
+void hints_show(void);
+
+/* Debugging logs, when built with LOGEMU, LOGGFX or LOGHNT */
+#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
+extern FILE *dbg_log;
+#endif
+/* LOG((format, ...)) writes to the log of a LOGEMU build and is nothing
+   in any other. */
+#ifdef LOGEMU
+void out(char *format,...);
+#define LOG(args) out args
+#else
+#define LOG(args) ((void) 0)
+#endif
+#if defined(LOGGFX) || defined(LOGHNT)
+void out2(char *format,...);
+#endif
 
 #endif

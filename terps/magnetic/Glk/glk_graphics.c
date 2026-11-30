@@ -1,5 +1,5 @@
 /*
- * glk_graphics.c -- pictures: decoding, gamma, layering, animation and the title picture.
+ * glk_graphics.c -- pictures: decoding, gamma, painting, animation and the title picture.
  *
  * Split out of glk.c; see glk_internal.h.
  */
@@ -107,20 +107,7 @@ typedef gms_rgb_t *gms_rgbref_t;
 static const gms_rgb_t GMS_LUMINANCE_WEIGHTS = { 299, 587, 114 };
 
 /*
- * Maximum number of regions to consider in a single repaint pass.  A
- * couple of hundred seems to strike the right balance between not too
- * sluggardly picture updates, and responsiveness to input during graphics
- * rendering, when combined with short timeouts.
- */
-static const int GMS_REPAINT_LIMIT = 256;
-
-/*
- * Graphics timeout; we like an update call after this period (ms).  In
- * practice, this timeout may actually be shorter than the time taken
- * to reach the limit on repaint regions, but because Glk guarantees that
- * user interactions (in this case, line events) take precedence over
- * timeouts, this should be okay; we'll still see a game that responds to
- * input each time the background repaint function yields.
+ * Graphics timeout; we like an update call after this period (ms).
  *
  * Setting this value is tricky.  We'd like it to be the shortest possible
  * consistent with getting other stuff done, say 10ms.  However, Xglk has
@@ -164,18 +151,17 @@ static const int GMS_GRAPHICS_BORDER = 1,
                  GMS_VERTICAL_PADDING = 20;
 
 /*
- * Guaranteed unused pixel value.  This value is used to fill the on-screen
- * buffer on new pictures or repaints, resulting in a full paint of all
- * pixels since no off-screen, real picture, pixel will match it.
+ * The most colours a picture merged from line palettes gets (see
+ * gms_graphics_merge_line_palettes()).
  */
-static const int GMS_GRAPHICS_UNUSED_PIXEL = 0xff;
+static const int GMS_GRAPHICS_MERGED_COLOURS = 0xff;
 
 /*
  * The current picture bitmap being displayed, its width, height, palette,
  * animation flag, and picture id.  A picture has 16 colours, but one with a
  * palette for each line (see ms_line_palettes()) is given a palette of all
- * the colours of its lines, so there is room for 256; not all of them can
- * be used, since GMS_GRAPHICS_UNUSED_PIXEL must stay unused.
+ * the colours of its lines, so there is room for 256 (of which it uses at
+ * most GMS_GRAPHICS_MERGED_COLOURS).
  */
 enum { GMS_PALETTE_SIZE = 256, GMS_PICTURE_PALETTE_SIZE = 16 };
 static type8 *gms_graphics_bitmap = NULL;
@@ -213,9 +199,9 @@ struct gms_timers gms_timer = {
 };
 
 /*
- * Pointer to the two graphics buffers, one the off-screen representation
- * of pixels, and the other tracking on-screen data.  These are temporary
- * graphics malloc'ed memory, and should be free'd on exit.
+ * Pointer to the two graphics buffers, one the frame to paint and the
+ * other the frame last painted (see gms_graphics_timeout()).  These are
+ * temporary graphics malloc'ed memory, and should be free'd on exit.
  */
 static type8 *gms_graphics_off_screen = NULL,
              *gms_graphics_on_screen = NULL;
@@ -920,7 +906,7 @@ gms_graphics_merge_line_palettes (type8 bitmap[], type16 width,
                                   type16 height, const type16 lines[],
                                   type16 palette[])
 {
-  static const int limit = GMS_GRAPHICS_UNUSED_PIXEL;
+  static const int limit = GMS_GRAPHICS_MERGED_COLOURS;
   short entry[0x800];  /* Entry for each colour 0x0RGB, or -1 */
   int count = 0, x, y;
   assert (bitmap && lines && palette);
@@ -1229,316 +1215,11 @@ gms_graphics_animate (type8 off_screen[], type16 width, type16 height)
 
 
 /*
- * gms_graphics_is_vertex()
+ * gms_graphics_paint_everything()
  *
- * Given a point, return TRUE if that point is the vertex of a fillable
- * region.  This is a helper function for layering pictures.  When assign-
- * ing layers, we want to weight the colors that have the most complex
- * shapes, or the largest count of isolated areas, heavier than simpler
- * areas.
- *
- * By painting the colors with the largest number of isolated areas or
- * the most complex shapes first, we help to minimize the number of fill
- * regions needed to render the complete picture.
+ * Paint the whole off-screen buffer into the graphics window, one Glk
+ * rectangle fill for each picture pixel.
  */
-static int
-gms_graphics_is_vertex (type8 off_screen[], type16 width, type16 height,
-                        int x, int y)
-{
-  type8 pixel;
-  int above, below, left, right;
-  long index_row;
-  assert (off_screen);
-
-  /* Use an index row to cut down on multiplications. */
-  index_row = y * width;
-
-  /* Find the color of the reference pixel. */
-  pixel = off_screen[index_row + x];
-  assert (pixel < GMS_PALETTE_SIZE);
-
-  /*
-   * Detect differences between the reference pixel and its upper, lower, left
-   * and right neighbors.  Mark as different if the neighbor doesn't exist,
-   * that is, at the edge of the picture.
-   */
-  above = (y == 0 || off_screen[index_row - width + x] != pixel);
-  below = (y == height - 1 || off_screen[index_row + width + x] != pixel);
-  left  = (x == 0 || off_screen[index_row + x - 1] != pixel);
-  right = (x == width - 1 || off_screen[index_row + x + 1] != pixel);
-
-  /*
-   * Return TRUE if this pixel lies at the vertex of a rectangular, fillable,
-   * area.  That is, if two adjacent neighbors aren't the same color (or if
-   * absent -- at the edge of the picture).
-   */
-  return ((above || below) && (left || right));
-}
-
-
-/*
- * gms_graphics_compare_layering_inverted()
- * gms_graphics_assign_layers()
- *
- * Given two sets of image bitmaps, and a palette, this function will
- * assign layers palette colors.
- *
- * Layers are assigned by first counting the number of vertices in the
- * color plane, to get a measure of the complexity of shapes displayed in
- * this color, and also the raw number of times each palette color is
- * used.  This is then sorted, so that layers are assigned to colors, with
- * the lowest layer being the color with the most complex shapes, and
- * within this (or where the count of vertices is zero, as it could be
- * in some animation frames) the most used color.
- *
- * The function compares pixels in the two image bitmaps given, these
- * being the off-screen and on-screen buffers, and generates counts only
- * where these bitmaps differ.  This ensures that only pixels not yet
- * painted are included in layering.
- *
- * As well as assigning layers, this function returns a set of layer usage
- * flags, to help the rendering loop to terminate as early as possible.
- *
- * By painting lower layers first, the paint can take in larger areas if
- * it's permitted to include not-yet-validated higher levels.  This helps
- * minimize the amount of Glk areas fills needed to render a picture.
- */
-typedef struct {
-  long complexity;  /* Count of vertices for this color. */
-  long usage;       /* Color usage count. */
-  int color;        /* Color index into palette. */
-} gms_layering_t;
-
-static int
-gms_graphics_compare_layering_inverted (const void *void_first,
-                                        const void *void_second)
-{
-  gms_layering_t * first = (gms_layering_t *) void_first;
-  gms_layering_t * second = (gms_layering_t *) void_second;
-
-  /*
-   * Order by complexity first, then by usage, putting largest first.  Some
-   * colors may have no vertices at all when doing animation frames, but
-   * rendering optimization relies on the first layer that contains no areas
-   * to fill halting the rendering loop.  So it's important here that we order
-   * indexes so that colors that render complex shapes come first, non-empty,
-   * but simpler shaped colors next, and finally all genuinely empty layers.
-   */
-  return second->complexity > first->complexity ? 1 :
-         first->complexity > second->complexity ? -1 :
-         second->usage > first->usage ? 1 :
-         first->usage > second->usage ? -1 : 0;
-}
-
-static void
-gms_graphics_assign_layers (type8 off_screen[], type8 on_screen[],
-                            type16 width, type16 height,
-                            int layers[], long layer_usage[])
-{
-  int index, x, y;
-  long index_row;
-  gms_layering_t layering[GMS_PALETTE_SIZE];
-  assert (off_screen && on_screen && layers && layer_usage);
-
-  /* Clear initial complexity and usage counts, and set initial colors. */
-  for (index = 0; index < GMS_PALETTE_SIZE; index++)
-    {
-      layering[index].complexity = 0;
-      layering[index].usage = 0;
-      layering[index].color = index;
-    }
-
-  /*
-   * Traverse the image, counting vertices and pixel usage where the pixels
-   * differ between the off-screen and on-screen buffers.  Optimize by
-   * maintaining an index row to avoid multiplications.
-   */
-  for (y = 0, index_row = 0; y < height; y++, index_row += width)
-    {
-      for (x = 0; x < width; x++)
-        {
-          long index;
-
-          /*
-           * Get the index for this pixel, and update complexity and usage
-           * if off-screen and on-screen pixels differ.
-           */
-          index = index_row + x;
-          if (on_screen[index] != off_screen[index])
-            {
-              if (gms_graphics_is_vertex (off_screen, width, height, x, y))
-                layering[off_screen[index]].complexity++;
-
-              layering[off_screen[index]].usage++;
-            }
-        }
-    }
-
-  /*
-   * Sort counts to form color indexes.  The primary sort is on the shape
-   * complexity, and within this, on color usage.
-   */
-  qsort (layering, GMS_PALETTE_SIZE,
-         sizeof (*layering), gms_graphics_compare_layering_inverted);
-
-  /*
-   * Assign a layer to each palette color, and also return the layer usage
-   * for each layer.
-   */
-  for (index = 0; index < GMS_PALETTE_SIZE; index++)
-    {
-      layers[layering[index].color] = index;
-      layer_usage[index] = layering[index].usage;
-    }
-}
-
-
-/*
- * gms_graphics_paint_region()
- *
- * This is a partially optimized point plot.  Given a point in the graphics
- * bitmap, it tries to extend the point to a color region, and fill a number
- * of pixels in a single Glk rectangle fill.  The goal here is to reduce the
- * number of Glk rectangle fills, which tend to be extremely inefficient
- * operations for generalized point plotting.
- *
- * The extension works in image layers; each palette color is assigned a
- * layer, and we paint each layer individually, starting at the lowest.  So,
- * the region is free to fill any invalidated pixel in a higher layer, and
- * all pixels, invalidated or already validated, in the same layer.  In
- * practice, it is good enough to look for either invalidated pixels or pixels
- * in the same layer, and construct a region as large as possible from these,
- * then on marking points as validated, mark only those in the same layer as
- * the initial point.
- *
- * The optimization here is not the best possible, but is reasonable.  What
- * we do is to try and stretch the region horizontally first, then vertically.
- * In practice, we might find larger areas by stretching vertically and then
- * horizontally, or by stretching both dimensions at the same time.  In
- * mitigation, the number of colors in a picture is small (16), and the
- * aspect ratio of pictures makes them generally wider than they are tall.
- *
- * Once we've found the region, we render it with a single Glk rectangle fill,
- * and mark all the pixels in this region that match the layer of the initial
- * given point as validated.
- */
-static void
-gms_graphics_paint_region (winid_t glk_window, glui32 palette[], int layers[],
-                           type8 off_screen[], type8 on_screen[],
-                           int x, int y, int x_offset, int y_offset,
-                           int pixel_size, type16 width, type16 height)
-{
-  type8 pixel;
-  int layer, x_min, x_max, y_min, y_max, x_index, y_index;
-  long index_row;
-  assert (glk_window && palette && layers && off_screen && on_screen);
-
-  /* Find the color and layer for the initial pixel. */
-  pixel = off_screen[y * width + x];
-  layer = layers[pixel];
-  assert (pixel < GMS_PALETTE_SIZE);
-
-  /*
-   * Start by finding the extent to which we can pull the x coordinate and
-   * still find either invalidated pixels, or pixels in this layer.
-   *
-   * Use an index row to remove multiplications from the loops.
-   */
-  index_row = y * width;
-  for (x_min = x; x_min - 1 >= 0; x_min--)
-    {
-      long index = index_row + x_min - 1;
-
-      if (on_screen[index] == off_screen[index]
-          && layers[off_screen[index]] != layer)
-        break;
-    }
-  for (x_max = x; x_max + 1 < width; x_max++)
-    {
-      long index = index_row + x_max + 1;
-
-      if (on_screen[index] == off_screen[index]
-          && layers[off_screen[index]] != layer)
-        break;
-    }
-
-  /*
-   * Now try to stretch the height of the region, by extending the y
-   * coordinate as much as possible too.  Again, we're looking for pixels
-   * that are invalidated or ones in the same layer.  We need to check
-   * across the full width of the current region.
-   *
-   * As above, an index row removes multiplications from the loops.
-   */
-  for (y_min = y, index_row = (y - 1) * width;
-       y_min - 1 >= 0; y_min--, index_row -= width)
-    {
-      for (x_index = x_min; x_index <= x_max; x_index++)
-        {
-          long index = index_row + x_index;
-
-          if (on_screen[index] == off_screen[index]
-              && layers[off_screen[index]] != layer)
-            goto break_y_min;
-        }
-    }
-break_y_min:
-
-  for (y_max = y, index_row = (y + 1) * width;
-       y_max + 1 < height; y_max++, index_row += width)
-    {
-      for (x_index = x_min; x_index <= x_max; x_index++)
-        {
-          long index = index_row + x_index;
-
-          if (on_screen[index] == off_screen[index]
-              && layers[off_screen[index]] != layer)
-            goto break_y_max;
-        }
-    }
-break_y_max:
-
-  /* Fill the region using Glk's rectangle fill. */
-  glk_window_fill_rect (glk_window, palette[pixel],
-                        x_min * pixel_size + x_offset,
-                        y_min * pixel_size + y_offset,
-                        (x_max - x_min + 1) * pixel_size,
-                        (y_max - y_min + 1) * pixel_size);
-
-  /*
-   * Validate each pixel in the reference layer that was rendered by the
-   * rectangle fill.  We don't validate pixels that are not in this layer
-   * (and are by definition in higher layers, as we've validated all lower
-   * layers), since although we colored them, we did it for optimization
-   * reasons, and they're not yet colored correctly.
-   *
-   * Maintain an index row as an optimization to avoid multiplication.
-   */
-  index_row = y_min * width;
-  for (y_index = y_min; y_index <= y_max; y_index++)
-    {
-      for (x_index = x_min; x_index <= x_max; x_index++)
-        {
-          long index;
-
-          /*
-           * Get the index for x_index,y_index.  If the layers match, update
-           * the on-screen buffer.
-           */
-          index = index_row + x_index;
-          if (layers[off_screen[index]] == layer)
-            {
-              assert (off_screen[index] == pixel);
-              on_screen[index] = off_screen[index];
-            }
-        }
-
-      /* Update row index component on change of y. */
-      index_row += width;
-    }
-}
-
-#ifdef GARGLK
 static void
 gms_graphics_paint_everything (winid_t glk_window, glui32 palette[],
                               type8 off_screen[], int x_offset,
@@ -1560,48 +1241,139 @@ gms_graphics_paint_everything (winid_t glk_window, glui32 palette[],
       }
   }
 }
-#endif
+
+/*
+ * The state gms_graphics_timeout() keeps between calls: the picture's
+ * palette converted to Glk colours, where the picture sits in the window,
+ * whether a repaint is waiting for a resize to settle, and how many more
+ * timeouts to let pass before painting again.
+ */
+static struct {
+  glui32 palette[GMS_PALETTE_SIZE];
+  int x_offset, y_offset;
+  int deferred_repaint;
+  int ignore_counter;
+} gms_paint = { { 0 }, 0, 0, FALSE, 0 };
+
+/*
+ * gms_graphics_prepare_picture()
+ *
+ * For a new picture: make the off-screen buffer a copy of it with its first
+ * animation frames applied, choose a gamma for it, convert its palette, and
+ * count its colours.
+ */
+static void
+gms_graphics_prepare_picture (long picture_size)
+{
+  type8 *off_screen;
+
+  free (gms_graphics_off_screen);
+  off_screen = gms_malloc (picture_size * sizeof (*off_screen));
+  memcpy (off_screen, gms_graphics_bitmap,
+          picture_size * sizeof (*off_screen));
+  gms_graphics_off_screen = off_screen;
+
+  /*
+   * If the picture is animated, apply the first animation frames now.
+   * This is important, since they form an intrinsic part of the first
+   * displayed image (in type2 animation cases, perhaps _all_ of the
+   * first displayed image).
+   */
+  if (gms_graphics_animated)
+    gms_graphics_animate (off_screen, gms_picture.width, gms_picture.height);
+
+  /*
+   * Select a suitable gamma for the picture, taking care to use the
+   * off-screen buffer, and pre-convert all the picture palette colors into
+   * their corresponding Glk colors.
+   */
+  gms_graphics_current_gamma =
+      gms_graphics_select_gamma (off_screen,
+                                 gms_picture.width, gms_picture.height,
+                                 gms_graphics_palette);
+  gms_graphics_convert_palette (gms_graphics_palette,
+                                gms_graphics_current_gamma, gms_paint.palette);
+
+  /* Save the color count for possible queries later. */
+  gms_graphics_count_colors (off_screen,
+                             gms_picture.width, gms_picture.height,
+                             &gms_graphics_color_count, NULL);
+}
+
+/*
+ * gms_graphics_start_paint()
+ *
+ * For a new picture, or a repaint of the one shown: centre the picture in
+ * the graphics window, make sure there is an on-screen buffer for it, and
+ * clear the window.
+ */
+static void
+gms_graphics_start_paint (long picture_size)
+{
+  gms_graphics_position_picture (gms_window.graphics, gms_graphics.pixel,
+                                 gms_picture.width, gms_picture.height,
+                                 &gms_paint.x_offset, &gms_paint.y_offset);
+
+  free (gms_graphics_on_screen);
+  gms_graphics_on_screen =
+      gms_malloc (picture_size * sizeof (*gms_graphics_on_screen));
+
+  gms_graphics_clear_and_border (gms_window.graphics,
+                                 gms_paint.x_offset, gms_paint.y_offset,
+                                 gms_graphics.pixel,
+                                 gms_picture.width, gms_picture.height);
+}
+
+/*
+ * gms_graphics_next_frame()
+ *
+ * Put the next animation frame in the off-screen buffer and return TRUE,
+ * or, if the animation has ended, leave its last frame there and return
+ * FALSE.
+ */
+static int
+gms_graphics_next_frame (long picture_size)
+{
+  type8 *off_screen = gms_graphics_off_screen;
+
+  /*
+   * Reset the off-screen buffer to a copy of the base picture.  This is
+   * the correct state for applying animation frames.
+   */
+  memcpy (off_screen, gms_graphics_bitmap,
+          picture_size * sizeof (*off_screen));
+  if (gms_graphics_animate (off_screen, gms_picture.width, gms_picture.height))
+    return TRUE;
+
+  /*
+   * The base picture just put into the off-screen buffer isn't really
+   * complete (and for type2 animations, might be pure garbage), so a repaint
+   * after the animation has ended would show the wrong thing.  Put back the
+   * final frame, which the on-screen buffer still holds.
+   */
+  memcpy (off_screen, gms_graphics_on_screen,
+          picture_size * sizeof (*off_screen));
+  return FALSE;
+}
 
 /*
  * gms_graphics_timeout()
  *
  * This is a background function, called on Glk timeouts.  Its job is to
- * repaint some of the current graphics image.  On successive calls, it
- * does a part of the repaint, then yields to other processing.  This is
- * useful since the Glk primitive to plot points in graphical windows is
- * extremely slow; this way, the repaint doesn't block game play.
+ * paint the current picture, and then each frame of its animation.
  *
- * The function should be called on Glk timeout events.  When the repaint
- * is complete, the function will turn off Glk timers.
+ * The function should be called on Glk timeout events.  When the picture
+ * is painted and the animation, if any, has ended, the function will turn
+ * off Glk timers.
  *
- * The function uses double-buffering to track how much of the graphics
- * buffer has been rendered.  This helps to minimize the amount of point
- * plots required, as only the differences between the two buffers need
- * to be rendered.
+ * The off-screen buffer holds the frame to paint; the on-screen buffer
+ * holds the frame last painted, from which the final frame is restored when
+ * an animation ends.
  */
 void
 gms_graphics_timeout (void)
 {
-  static glui32 palette[GMS_PALETTE_SIZE];   /* Precomputed Glk palette */
-  static int layers[GMS_PALETTE_SIZE];       /* Assigned image layers */
-  static long layer_usage[GMS_PALETTE_SIZE]; /* Image layer occupancies */
-
-  static int deferred_repaint = FALSE;       /* Local delayed repaint flag */
-  static int ignore_counter;                 /* Count of calls ignored */
-
-  static int x_offset, y_offset;             /* Point plot offsets */
-  static int yield_counter;                  /* Yields in rendering */
-  static int saved_layer;                    /* Saved current layer */
-  static int saved_x, saved_y;               /* Saved x,y coord */
-
-  static int total_regions;                  /* Debug statistic */
-
-  type8 *on_screen;                          /* On-screen image buffer */
-  type8 *off_screen;                         /* Off-screen image buffer */
-  long picture_size;                         /* Picture size in pixels */
-  int layer;                                 /* Image layer iterator */
-  int x, y;                                  /* Image iterators */
-  int regions;                               /* Count of regions painted */
+  long picture_size;
 
   /* Ignore the call if the current graphics state is inactive. */
   if (!gms_graphics_active)
@@ -1609,17 +1381,17 @@ gms_graphics_timeout (void)
   assert (gms_window.graphics);
 
   /*
-   * On detecting a repaint request, note the flag in a local static variable,
-   * then set up a graphics delay to wait until, hopefully, the resize, if
-   * that's what caused it, is complete, and return.  This makes resizing the
-   * window a lot smoother, since it prevents unnecessary region paints where
-   * we are receiving consecutive Glk arrange or redraw events.
+   * On detecting a repaint request, note the flag, then set up a graphics
+   * delay to wait until, hopefully, the resize, if that's what caused it, is
+   * complete, and return.  This makes resizing the window a lot smoother,
+   * since it prevents unnecessary paints where we are receiving consecutive
+   * Glk arrange or redraw events.
    */
   if (gms_graphics_repaint)
     {
-      deferred_repaint = TRUE;
+      gms_paint.deferred_repaint = TRUE;
       gms_graphics_repaint = FALSE;
-      ignore_counter = GMS_GRAPHICS_REPAINT_WAIT - 1;
+      gms_paint.ignore_counter = GMS_GRAPHICS_REPAINT_WAIT - 1;
       return;
     }
 
@@ -1632,321 +1404,40 @@ gms_graphics_timeout (void)
    * Note -- to wait for N timeouts, set the count of timeouts to be ignored
    * to N-1.
    */
-  assert (ignore_counter >= 0);
-  if (ignore_counter > 0)
+  assert (gms_paint.ignore_counter >= 0);
+  if (gms_paint.ignore_counter > 0)
     {
-      ignore_counter--;
+      gms_paint.ignore_counter--;
       return;
     }
 
-  /* Calculate the picture size, and synchronize screen buffer pointers. */
   picture_size = gms_picture.width * gms_picture.height;
-  off_screen = gms_graphics_off_screen;
-  on_screen = gms_graphics_on_screen;
-
-  /*
-   * If we received a new picture, set up the local static variables for that
-   * picture -- decide on gamma correction, convert the color palette, and
-   * initialize the off_screen buffer to be the base picture.
-   */
   if (gms_graphics_new_picture)
+    gms_graphics_prepare_picture (picture_size);
+  if (gms_graphics_new_picture || gms_paint.deferred_repaint)
     {
-      /* Initialize the off_screen buffer to be a copy of the base picture. */
-      free (off_screen);
-      off_screen = gms_malloc (picture_size * sizeof (*off_screen));
-      memcpy (off_screen, gms_graphics_bitmap,
-              picture_size * sizeof (*off_screen));
-
-      /* Note the buffer for freeing on cleanup. */
-      gms_graphics_off_screen = off_screen;
-
-      /*
-       * If the picture is animated, apply the first animation frames now.
-       * This is important, since they form an intrinsic part of the first
-       * displayed image (in type2 animation cases, perhaps _all_ of the
-       * first displayed image).
-       */
-      if (gms_graphics_animated)
-        {
-          gms_graphics_animate (off_screen,
-                                gms_picture.width, gms_picture.height);
-        }
-
-      /*
-       * Select a suitable gamma for the picture, taking care to use the
-       * off-screen buffer.
-       */
-      gms_graphics_current_gamma =
-          gms_graphics_select_gamma (off_screen,
-                                     gms_picture.width,
-                                     gms_picture.height,
-                                     gms_graphics_palette);
-
-      /*
-       * Pre-convert all the picture palette colors into their corresponding
-       * Glk colors.
-       */
-      gms_graphics_convert_palette (gms_graphics_palette,
-                                    gms_graphics_current_gamma, palette);
-
-      /* Save the color count for possible queries later. */
-      gms_graphics_count_colors (off_screen,
-                                 gms_picture.width, gms_picture.height,
-                                 &gms_graphics_color_count, NULL);
-    }
-
-  /*
-   * For a new picture, or a repaint of a prior one, calculate new values for
-   * the x and y offsets used to draw image points, and set the on-screen
-   * buffer to an unused pixel value, in effect invalidating all on-screen
-   * data.  Also, reset the saved image scan coordinates so that we scan for
-   * unpainted pixels from top left starting at layer zero, and clear the
-   * graphics window.
-   */
-  if (gms_graphics_new_picture || deferred_repaint)
-    {
-      /*
-       * Calculate the x and y offset to center the picture in the graphics
-       * window.
-       */
-      gms_graphics_position_picture (gms_window.graphics,
-                                     gms_graphics.pixel,
-                                     gms_picture.width, gms_picture.height,
-                                     &x_offset, &y_offset);
-
-      /*
-       * Reset all on-screen pixels to an unused value, guaranteed not to
-       * match any in a real picture.  This forces all pixels to be repainted
-       * on a buffer/on-screen comparison.
-       */
-      free (on_screen);
-      on_screen = gms_malloc (picture_size * sizeof (*on_screen));
-      memset (on_screen, GMS_GRAPHICS_UNUSED_PIXEL,
-              picture_size * sizeof (*on_screen));
-
-      /* Note the buffer for freeing on cleanup. */
-      gms_graphics_on_screen = on_screen;
-
-      /*
-       * Assign new layers to the current image.  This sorts colors by usage
-       * and puts the most used colors in the lower layers.  It also hands us
-       * a count of pixels in each layer, useful for knowing when to stop
-       * scanning for layers in the rendering loop.
-       */
-#ifndef GARGLK
-      gms_graphics_assign_layers (off_screen, on_screen,
-                                  gms_picture.width, gms_picture.height,
-                                  layers, layer_usage);
-#endif
-
-      /* Clear the graphics window. */
-      gms_graphics_clear_and_border (gms_window.graphics,
-                                     x_offset, y_offset,
-                                     gms_graphics.pixel,
-                                     gms_picture.width, gms_picture.height);
-
-      /* Start a fresh picture rendering pass. */
-      yield_counter = 0;
-      saved_layer = 0;
-      saved_x = 0;
-      saved_y = 0;
-      total_regions = 0;
-
-      /* Clear the new picture and deferred repaint flags. */
+      gms_graphics_start_paint (picture_size);
       gms_graphics_new_picture = FALSE;
-      deferred_repaint = FALSE;
+      gms_paint.deferred_repaint = FALSE;
     }
 
-#ifndef GARGLK
-  /*
-   * Make a portion of an image pass, from lower to higher image layers,
-   * scanning for invalidated pixels that are in the current image layer we
-   * are painting.  Each invalidated pixel gives rise to a region paint,
-   * which equates to one Glk rectangle fill.
-   *
-   * When the limit on regions is reached, save the current image pass layer
-   * and coordinates, and yield control to the main game playing code by
-   * returning.  On the next call, pick up where we left off.
-   *
-   * As an optimization, we can leave the loop on the first empty layer we
-   * encounter.  Since layers are ordered by complexity and color usage, all
-   * layers higher than the first unused one will also be empty, so we don't
-   * need to scan them.
-   */
-  regions = 0;
-  for (layer = saved_layer;
-       layer < GMS_PALETTE_SIZE && layer_usage[layer] > 0; layer++)
-    {
-      long index_row;
-
-      /*
-       * As an optimization to avoid multiplications in the loop, maintain a
-       * separate index row.
-       */
-      index_row = saved_y * gms_picture.width;
-      for (y = saved_y; y < gms_picture.height; y++)
-        {
-          for (x = saved_x; x < gms_picture.width; x++)
-            {
-              long index;
-
-              /* Get the index for this pixel. */
-              index = index_row + x;
-              assert (index < picture_size * sizeof (*off_screen));
-
-              /*
-               * Ignore pixels not in the current layer, and pixels not
-               * currently invalid (that is, ones whose on-screen represen-
-               * tation matches the off-screen buffer).
-               */
-              if (layers[off_screen[index]] == layer
-                  && on_screen[index] != off_screen[index])
-                {
-                  /*
-                   * Rather than painting just one pixel, here we try to
-                   * paint the maximal region we can for the layer of the
-                   * given pixel.
-                   */
-                  gms_graphics_paint_region (gms_window.graphics,
-                                             palette, layers,
-                                             off_screen, on_screen,
-                                             x, y, x_offset, y_offset,
-                                             GMS_GRAPHICS_PIXEL,
-                                             gms_picture.width,
-                                             gms_picture.height);
-
-                  /*
-                   * Increment count of regions handled, and yield, by
-                   * returning, if the limit on paint regions is reached.
-                   * Before returning, save the current layer and scan
-                   * coordinates, so we can pick up here on the next call.
-                   */
-                  regions++;
-                  if (regions >= GMS_REPAINT_LIMIT)
-                    {
-                      yield_counter++;
-                      saved_layer = layer;
-                      saved_x = x;
-                      saved_y = y;
-                      total_regions += regions;
-                      return;
-                    }
-                }
-            }
-
-          /* Reset the saved x coordinate on y increment. */
-          saved_x = 0;
-
-          /* Update the index row on change of y. */
-          index_row += gms_picture.width;
-        }
-
-      /* Reset the saved y coordinate on layer change. */
-      saved_y = 0;
-    }
-
-  /*
-   * If we reach this point, then we didn't get to the limit on regions
-   * painted on this pass.  In that case, we've finished rendering the
-   * image.
-   */
-  assert (regions < GMS_REPAINT_LIMIT);
-  total_regions += regions;
-
-#else
-  gms_graphics_paint_everything (gms_window.graphics, palette, off_screen,
-       x_offset, y_offset,
+  gms_graphics_paint_everything (gms_window.graphics, gms_paint.palette,
+                                 gms_graphics_off_screen,
+                                 gms_paint.x_offset, gms_paint.y_offset,
                                  gms_picture.width, gms_picture.height);
+  memcpy (gms_graphics_on_screen, gms_graphics_off_screen,
+          picture_size * sizeof (*gms_graphics_on_screen));
 
   /*
-   * The whole picture is now on screen.  Keep the on-screen buffer in step,
-   * as the region painter does: when an animation ends it becomes the final
-   * frame, and left at the unused value it would repaint black.
+   * If animated, and if animations are enabled, wait for the next frame;
+   * otherwise there's no more to be done until something restarts us.
    */
-  memcpy (on_screen, off_screen, picture_size * sizeof (*on_screen));
-#endif
-
-  /*
-   * If animated, and if animations are enabled, handle further animation
-   * frames, if any.
-   */
-  if (gms_option.animation && gms_graphics_animated)
-    {
-      int more_animation;
-
-      /*
-       * Reset the off-screen buffer to a copy of the base picture.  This is
-       * the correct state for applying animation frames.
-       */
-      memcpy (off_screen, gms_graphics_bitmap,
-              picture_size * sizeof (*off_screen));
-
-      /*
-       * Apply any further animations.  If none, then stop the graphics
-       * "thread" and return.  There's no more to be done until something
-       * restarts us.
-       */
-      more_animation = gms_graphics_animate (off_screen,
-                                             gms_picture.width,
-                                             gms_picture.height);
-      if (!more_animation)
-        {
-          /*
-           * There's one extra wrinkle here.  The base picture we've just put
-           * into the off-screen buffer isn't really complete (and for type2
-           * animations, might be pure garbage), so if we happen to get a
-           * repaint after an animation has ended, the off-screen data we'll
-           * be painting could well look wrong.
-           *
-           * So... here we want to set the off-screen buffer to contain the
-           * final animation frame.  Fortunately, we still have it in the
-           * on-screen buffer.
-           */
-          memcpy (off_screen, on_screen, picture_size * sizeof (*off_screen));
-          gms_graphics_stop ();
-          return;
-        }
-
-      /*
-       * Re-assign layers based on animation changes to the off-screen
-       * buffer.
-       */
-#ifndef GARGLK
-      gms_graphics_assign_layers (off_screen, on_screen,
-                                  gms_picture.width, gms_picture.height,
-                                  layers, layer_usage);
-#endif
-
-      /*
-       * Set up an animation wait, adjusted here by the number of times we
-       * had to yield while rendering, as we're now that late with animations,
-       * and capped at zero, as we can't do anything to compensate for being
-       * too late.  In practice, we're running too close to the edge to have
-       * much of an effect here, but nevertheless...
-       */
-      ignore_counter = GMS_GRAPHICS_ANIMATION_WAIT - 1;
-      if (yield_counter > ignore_counter)
-        ignore_counter = 0;
-      else
-        ignore_counter -= yield_counter;
-
-      /* Start a fresh picture rendering pass. */
-      yield_counter = 0;
-      saved_layer = 0;
-      saved_x = 0;
-      saved_y = 0;
-      total_regions = 0;
-    }
+  if (gms_option.animation && gms_graphics_animated
+      && gms_graphics_next_frame (picture_size))
+    gms_paint.ignore_counter = GMS_GRAPHICS_ANIMATION_WAIT - 1;
   else
-    {
-      /*
-       * Not an animated picture, so just stop graphics, as again, there's
-       * no more to be done until something restarts us.
-       */
-      gms_graphics_stop ();
-    }
+    gms_graphics_stop ();
 }
-
 
 /*
  * ms_showpic()

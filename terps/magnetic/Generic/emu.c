@@ -271,187 +271,24 @@
 #include <time.h>
 #include "emu_internal.h"
 
-#if defined(__MSDOS__) && defined(__BORLANDC__)
+struct emu_cpu emu_cpu;
+struct emu_game emu_game;
+struct emu_room emu_room;
 
-#include <alloc.h>
+/* The instruction being run: its two bytes after the opcode, the fields
+   decoded from them, and its operands (see get_arg() and set_arg1()). */
+static type8 byte1, byte2, regnr, admode, opsize;
+static type8 *arg1, *arg2, is_reversible, tmparg[4] = {0, 0, 0, 0};
+static type32 arg1i;
 
-#define fread(p,s,n,f) lfread(p,s,n,f)
-#define fopen(f,m)	   lfopen(f,m)
-#define malloc(s)	   farmalloc(s)
-#define free(p)		   farfree(p)
+static type32 rseed = 0;
+static type16 fl_sub, fl_tab, fl_size, fp_tab;
+static type8 lastchar = 0;
+static type8 quick_flag = 0;
 
-extern long lfread(void far *, long, long, FILE far *);
-extern FILE far * lfopen(const char far *, const char far *);
-
-#endif
-
-type32 dreg[8], areg[8], i_count, string_size, rseed = 0, pc, arg1i, mem_size;
-type16 properties, fl_sub, fl_tab, fl_size, fp_tab, fp_size;
-type8 zflag, nflag, cflag, vflag, byte1, byte2, regnr, admode, opsize;
-type8 *arg1, *arg2, is_reversible, running = 0, tmparg[4] = {0, 0, 0, 0};
-type8 lastchar = 0, version = 0, sd = 0;
-type8 *decode_table, *restart = 0, *code = 0, *string = 0, *string2 = 0;
-type8 *string3 = 0, *dict = 0;
-type32 dict_length = 0;
-type8 quick_flag = 0, gfx_ver = 0, *gfx_buf = 0, *gfx_data = 0;
-/* The length of a MaPi file, and the palettes of the lines of the picture
-   last extracted, if it has them: see ms_line_palettes(). */
-static type32 gfx1_size = 0;
-static type16 *line_palettes = 0;
-static type8 line_palettes_valid = 0;
-static type16 line_palettes_top = 0;
-type8 *gfx2_hdr = 0, *gfx2_buf = 0;
-type8s *gfx2_name = 0;
-type16 gfx2_hsize = 0;
-type8 *snd_buf = 0, *snd_hdr = 0;
-type16 snd_hsize = 0;
-
-/* A data source that is either an open file or a block of memory. The
-   graphics and sound sources stay open while the game runs, since pictures
-   and music are read from them on demand. Memory sources come from
-   ms_init_mem(); an owned buffer is freed when the stream is closed. */
-struct ms_stream
-{
-	FILE *fp;
-	type8 *mem;
-	type32 size;
-	type32 pos;
-	type8 owned;
-};
-
-struct ms_stream gfx_stream = {0, 0, 0, 0, 0};
-struct ms_stream snd_stream = {0, 0, 0, 0, 0};
-
-static type8 ms_stream_is_open(const struct ms_stream *s)
-{
-	return (type8)(s->fp != 0 || s->mem != 0);
-}
-
-static type8 ms_stream_open_file(struct ms_stream *s, const type8s *name)
-{
-	memset(s, 0, sizeof(*s));
-	if (name)
-		s->fp = fopen((const char *)name, "rb");
-	return ms_stream_is_open(s);
-}
-
-/* Wrap a memory block. With copy set, the stream keeps its own copy, so the
-   caller's buffer need not outlive the call. */
-static type8 ms_stream_open_mem(struct ms_stream *s, const type8 *data, type32 size, type8 copy)
-{
-	memset(s, 0, sizeof(*s));
-	if (!data || !size)
-		return 0;
-	if (copy)
-	{
-		if (!(s->mem = malloc(size)))
-			return 0;
-		memcpy(s->mem, data, size);
-		s->owned = 1;
-	}
-	else
-		s->mem = (type8 *)data;
-	s->size = size;
-	return 1;
-}
-
-static void ms_stream_close(struct ms_stream *s)
-{
-	if (s->fp)
-		fclose(s->fp);
-	if (s->mem && s->owned)
-		free(s->mem);
-	memset(s, 0, sizeof(*s));
-}
-
-/* Returns the number of bytes read, like fread(buf, 1, n, fp). */
-static type32 ms_stream_read(struct ms_stream *s, void *buf, type32 n)
-{
-	if (s->fp)
-		return (type32)fread(buf, 1, n, s->fp);
-	if (!s->mem || s->pos >= s->size)
-		return 0;
-	if (n > s->size - s->pos)
-		n = s->size - s->pos;
-	memcpy(buf, s->mem + s->pos, n);
-	s->pos += n;
-	return n;
-}
-
-/* Returns 0 on success, like fseek(fp, offset, SEEK_SET). */
-static int ms_stream_seek(struct ms_stream *s, type32 offset)
-{
-	if (s->fp)
-		return fseek(s->fp, offset, SEEK_SET);
-	if (!s->mem || offset > s->size)
-		return -1;
-	s->pos = offset;
-	return 0;
-}
-
-const type8s undo_ok[] = "\n[Previous turn undone.]";
-const type8s undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
-type32 undo_pc, undo_size;
-
-/* The exits packet the game last sent (see struct undo_exits) */
-struct undo_exits exits_last, exits_top;
-
-/* A room's picture comes with its description, so going back to a room the
-   game no longer describes (brief mode), or undoing a move, leaves the
-   picture of the room before up. Then the game is asked for the room's
-   picture before the next line, as the map's "View graphic" does:
-   picture_room is the room of the last exits packet, picture_wanted one
-   entered whose picture is still to come, picture_shown says that a
-   picture came since the last line. */
-type8 picture_room, picture_wanted, picture_shown;
-
-type16 gfxtable = 0, table_dist = 0;
-type16 v4_id = 0, next_table = 1;
-
-struct picture
-{
-	type8 * data;
-	type32 data_size;
-	type16 width;
-	type16 height;
-	type16 wbytes;
-	type16 plane_step;
-	type8 * mask;
-};
-
-#ifndef NO_ANIMATION
-
-struct lookup
-{
-	type16s flag;
-	type16s count;
-};
-
-#define MAX_POSITIONS 20
-#define MAX_ANIMS 200
-#define MAX_FRAMES 20
-
-struct picture anim_frame_table[MAX_ANIMS];
-type16 pos_table_size = 0;
-type16 pos_table_count[MAX_POSITIONS];
-struct ms_position pos_table[MAX_POSITIONS][MAX_ANIMS];
-type8 * command_table = 0;
-type16s command_index = -1;
-struct lookup anim_table[MAX_POSITIONS];
-type16s pos_table_index = -1;
-type16s pos_table_max = -1;
-struct ms_position pos_array[MAX_FRAMES];
-type8 anim_repeat = 0;
-
-#endif
-
-/* Hint support */
-#define MAX_HINTS 260
-#define MAX_HCONTENTS 30000
-struct ms_hint* hints = 0;
-type8* hint_contents = 0;
-const type8s no_hints[] = "[Hints are not available.]\n";
-const type8s not_supported[] = "[This function is not supported.]\n";
+static const type8s undo_ok[] = "\n[Previous turn undone.]";
+static const type8s undo_fail[] = "\n[You can't \"undo\" what hasn't been done!]";
+static const type8s not_supported[] = "[This function is not supported.]\n";
 
 #if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
 FILE *dbg_log;
@@ -464,10 +301,6 @@ FILE *dbg_log;
 type32 spatterlight_rseed(type32 seed);
 #endif
 
-#define MAX_STRING_SIZE	 0xFF00
-/* Room for an MS-DOS picture (640x400), the largest there is */
-#define MAX_PICTURE_SIZE 0x40000
-#define MAX_MUSIC_SIZE	 0x4E20
 
 #ifdef LOGEMU
 void out(char *format,...)
@@ -492,20 +325,16 @@ void out2(char *format,...)
 #endif
 
 /* Convert virtual pointer to effective pointer */
-type8 *effective(type32 ptr)
+static type8 *effective(type32 ptr)
 {
-	if ((version < 4) && (mem_size == 0x10000))
-		return &(code[ptr & 0xffff]);
-	if (ptr >= mem_size)
+	if ((emu_game.version < 4) && (emu_game.mem_size == 0x10000))
+		return &(emu_game.code[ptr & 0xffff]);
+	if (ptr >= emu_game.mem_size)
 	{
 		ms_fatal("Outside memory experience");
-		return code;
+		return emu_game.code;
 	}
-#if defined(__MSDOS__) && defined(__BORLANDC__)
-	return (type8 *) (((type8 huge *) code) + ptr);
-#else
-	return &(code[ptr]);
-#endif
+	return &(emu_game.code[ptr]);
 }
 
 type32 read_l(type8 * ptr)
@@ -563,1307 +392,44 @@ type32 rand_emu(void)
 	return rseed & 0x7fffffffL;
 }
 
-void ms_freemem(void)
-{
-	if (code)
-		free(code);
-	if (string)
-		free(string);
-	if (string2)
-		free(string2);
-	if (string3)
-		free(string3);
-	if (dict)
-		free(dict);
-	undo_clear();
-	exits_last.have = exits_top.have = 0;
-	picture_room = picture_wanted = picture_shown = 0;
-	if (undo_top)
-		free(undo_top);
-	if (restart)
-		free(restart);
-	code = string = string2 = string3 = dict = undo_top = restart = 0;
-	if (gfx_data)
-		free(gfx_data);
-	if (gfx_buf)
-		free(gfx_buf);
-	if (gfx2_hdr)
-		free(gfx2_hdr);
-	if (gfx2_buf)
-		free(gfx2_buf);
-	ms_stream_close(&gfx_stream);
-	gfx_data = gfx_buf = gfx2_hdr = gfx2_buf = 0;
-	free(line_palettes);
-	line_palettes = 0;
-	line_palettes_valid = 0;
-	gfx1_size = 0;
-	gfx2_name = 0;
-	gfx_ver = 0;
-	gfxtable = table_dist = 0;
-#ifndef NO_ANIMATION
-	pos_table_size = 0;
-	command_index = 0;
-	anim_repeat = 0;
-	pos_table_index = -1;
-	pos_table_max = -1;
-#endif
-	lastchar = 0;
-	if (hints)
-		free(hints);
-	if (hint_contents)
-		free(hint_contents);
-	hints = 0;
-	hint_contents = 0;
-	if (snd_hdr)
-		free(snd_hdr);
-	if (snd_buf)
-		free(snd_buf);
-	snd_hdr = 0;
-	snd_hsize = 0;
-	snd_buf = 0;
-	ms_stream_close(&snd_stream);
-}
 
 type8 ms_is_running(void)
 {
-	return running;
+	return emu_cpu.running;
 }
 
 type8 ms_is_magwin(void)
 {
 	/* Not a version 5 game that is one of the earlier ones run from its
 	   Amiga program: see native_amiga_call(). */
-	return (version >= 4 && !native_amiga) ? 1 : 0;
+	return (emu_game.version >= 4 && !native_amiga) ? 1 : 0;
 }
 
 void ms_stop(void)
 {
-	running = 0;
+	emu_cpu.running = 0;
 }
 
-type8 init_gfx1(type8* header)
-{
-#ifdef SAVEMEM
-	type32 i;
-#endif
-
-	if (!(gfx_buf = malloc(MAX_PICTURE_SIZE)))
-	{
-		ms_stream_close(&gfx_stream);
-		return 1;
-	}
-#ifdef SAVEMEM
-	if (!(gfx_data = malloc(128)))
-	{
-#else
-	if (!(gfx_data = malloc(read_l(header + 4) - 8)))
-	{
-#endif
-		free(gfx_buf);
-		ms_stream_close(&gfx_stream);
-		gfx_buf = 0;
-		return 1;
-	}
-#ifdef SAVEMEM
-	if (ms_stream_read(&gfx_stream, gfx_data, 128) != 128)
-	{
-#else
-	if (ms_stream_read(&gfx_stream, gfx_data, read_l(header + 4) - 8) != read_l(header + 4) - 8)
-	{
-#endif
-		free(gfx_data);
-		free(gfx_buf);
-		ms_stream_close(&gfx_stream);
-		gfx_data = gfx_buf = 0;
-		return 1;
-	}
-
-#ifdef SAVEMEM
-	for (i = 0; i < 128; i += 4)
-		if (!read_l(gfx_data + i))
-			write_l(gfx_data + i, read_l(header + 4));
-#else
-	ms_stream_close(&gfx_stream);
-#endif
-
-	gfx1_size = read_l(header + 4);
-	gfx_ver = 1;
-	return 2;
-}
-
-type8 init_gfx2(type8* header)
-{
-	if (!(gfx_buf = malloc(MAX_PICTURE_SIZE)))
-	{
-		ms_stream_close(&gfx_stream);
-		return 1;
-	}
-
-	gfx2_hsize = read_w(header + 4);
-	if (!(gfx2_hdr = malloc(gfx2_hsize)))
-	{
-		free(gfx_buf);
-		ms_stream_close(&gfx_stream);
-		gfx_buf = 0;
-		return 1;
-	}
-
-	if (ms_stream_seek(&gfx_stream, 6) != 0 ||
-		ms_stream_read(&gfx_stream, gfx2_hdr, gfx2_hsize) != gfx2_hsize)
-	{
-		free(gfx_buf);
-		free(gfx2_hdr);
-		ms_stream_close(&gfx_stream);
-		gfx_buf = 0;
-		gfx2_hdr = 0;
-		return 1;
-	}
-
-	gfx_ver = 2;
-	return 2;
-}
-
-type8 init_snd(type8* header)
-{
-	if (!(snd_buf = malloc(MAX_MUSIC_SIZE)))
-	{
-		ms_stream_close(&snd_stream);
-		return 1;
-	}
-
-	snd_hsize = read_w(header + 4);
-	if (!(snd_hdr = malloc(snd_hsize)))
-	{
-		free(snd_buf);
-		ms_stream_close(&snd_stream);
-		snd_buf = 0;
-		return 1;
-	}
-
-	if (ms_stream_seek(&snd_stream, 6) != 0 ||
-		ms_stream_read(&snd_stream, snd_hdr, snd_hsize) != snd_hsize)
-	{
-		free(snd_buf);
-		free(snd_hdr);
-		ms_stream_close(&snd_stream);
-		snd_buf = 0;
-		snd_hdr = 0;
-		return 1;
-	}
-
-	return 2;
-}
-
-/* Reads a MaHt hint file into hints[] and hint_contents. */
-static void init_hints(struct ms_stream *hnt)
-{
-	type8 header3[4], buf[8];
-	type16 i, j, blkcnt, elcnt, ntype, elsize, conidx;
-
-	if (ms_stream_read(hnt, header3, 4) != 4 || read_l(header3) != 0x4D614874)
-		return;
-
-	/* Allocate memory for hints */
-	hints = malloc(MAX_HINTS * sizeof(struct ms_hint));
-	hint_contents = malloc(MAX_HCONTENTS);
-	if ((hints == 0) || (hint_contents == 0))
-	{
-		if (hints)
-			free(hints);
-		if (hint_contents)
-			free(hint_contents);
-		hints = 0;
-		hint_contents = 0;
-		return;
-	}
-
-	/* Read number of blocks */
-	ms_stream_read(hnt, buf, 2);
-	blkcnt = read_w2(buf);
-#ifdef LOGHNT
-	out2("Blocks: %d\n",blkcnt);
-#endif
-	conidx = 0;
-	for (i = 0; i < blkcnt && i < MAX_HINTS; i++)
-	{
-#ifdef LOGHNT
-		out2("\nBlock No. %d\n",i);
-#endif
-		/* Read number of elements */
-		ms_stream_read(hnt, buf, 2);
-		elcnt = read_w2(buf);
-#ifdef LOGHNT
-		out2("Elements: %d\n",elcnt);
-#endif
-		hints[i].elcount = elcnt;
-
-		/* Read node type */
-		ms_stream_read(hnt, buf, 2);
-		ntype = read_w2(buf);
-#ifdef LOGHNT
-		if (ntype == 1)
-			out2("Type: Node\n");
-		else
-			out2("Type: Leaf\n");
-#endif
-		hints[i].nodetype = ntype;
-		hints[i].content = hint_contents+conidx;
-#ifdef LOGHNT
-		out2("Elements:\n");
-#endif
-		for (j = 0; j < elcnt; j++)
-		{
-			ms_stream_read(hnt, buf, 2);
-			elsize = read_w2(buf);
-			if (elsize == 0 || (type32)conidx + elsize > MAX_HCONTENTS)
-			{
-				/* Corrupt or oversized hint data: drop the hints. */
-				free(hints);
-				free(hint_contents);
-				hints = 0;
-				hint_contents = 0;
-				return;
-			}
-			ms_stream_read(hnt, hint_contents+conidx, elsize);
-			hint_contents[conidx+elsize-1] = '\0';
-#ifdef LOGHNT
-			out2("%s\n",hint_contents+conidx);
-#endif
-			conidx += elsize;
-		}
-
-		/* Do we need a jump table? */
-		if (ntype == 1)
-		{
-#ifdef LOGHNT
-			out2("Jump to block:\n");
-#endif
-			for (j = 0; j < elcnt; j++)
-			{
-				ms_stream_read(hnt, buf, 2);
-				if (j < MAX_HITEMS)
-					hints[i].links[j] = read_w2(buf);
-#ifdef LOGHNT
-				out2("%d\n",hints[i].links[j]);
-#endif
-			}
-		}
-
-		/* Read the parent block */
-		ms_stream_read(hnt, buf, 2);
-		hints[i].parent = read_w2(buf);
-#ifdef LOGHNT
-		out2("Parent: %d\n",hints[i].parent);
-#endif
-	}
-}
 
 /* Clears the registers and flags, points the stack at the top of memory
    and the program counter at the start of the code, as at the start of a
    game. */
-static void reset_cpu(void)
+void reset_cpu(void)
 {
 	type32 i;
 
 	for (i = 0; i < 8; i++)
-		dreg[i] = areg[i] = 0;
+		emu_cpu.dreg[i] = emu_cpu.areg[i] = 0;
 	write_reg(8 + 7, 2, 0xfffe);	/* Stack-pointer, -2 due to MS-DOS segments */
-	pc = 0;
-	zflag = nflag = cflag = vflag = 0;
-	i_count = 0;
-	running = 1;
-	if (version == 5)
+	emu_cpu.pc = 0;
+	emu_cpu.zflag = emu_cpu.nflag = emu_cpu.cflag = emu_cpu.vflag = 0;
+	emu_cpu.i_count = 0;
+	emu_cpu.running = 1;
+	if (emu_game.version == 5)
 		native_reset();
 }
 
-/* Restart the loaded game. Returns 0 if no game is loaded. */
-static type8 ms_restart(void)
-{
-	ms_stop();
-	if (!restart)
-		return 0;
-	memcpy(code, restart, undo_size);
-	undo_clear();
-	item_reset();
-	room_exits_clear();
-	ms_showpic(0, 0);
 
-	reset_cpu();
-	return (type8) (gfx_buf ? 2 : 1);	/* Restarted */
-}
-
-/* Loads a game from its story, graphics, hint and sound sources and resets
-   the emulator. Takes ownership of all four streams: the story and hint
-   streams are closed before returning, and the graphics and sound streams
-   become gfx_stream and snd_stream (or are closed if unusable). Streams
-   that are not open are skipped. Returns as ms_init(). */
-/* The Magnetic Windows games keep a "graphics on" flag in game memory,
-   which the GRAPHICS command toggles and which is clear in the story file.
-   Nothing in the game code sets it at start, so left alone the first
-   picture only appears after the player types GRAPHICS. The original
-   interpreter evidently set it; do the same when there are pictures to
-   show. The flag was found by diffing game memory around GRAPHICS.
-   Entries are keyed on the header's undo size and undo pc. */
-static const struct
-{
-	type32 undo_size, undo_pc, flag;
-} gfx_flags[] =
-{
-	{ 0x2500, 0x6624, 0x876 },	/* Corruption v1.12 (Magnetic Windows) */
-	{ 0x2a00, 0x583a, 0x92c },	/* Fish v1.10 (Magnetic Windows) */
-	{ 0x3400, 0x6528, 0x9e6 },	/* Guild v1.3 (Magnetic Windows) */
-	{ 0x3900, 0x75f2, 0xb86 },	/* Wonderland v1.21 (Magnetic Windows) */
-};
-
-/* Clear this before ms_init() to leave the flag as the story file has it.
-   Scripts/ *.rec were recorded that way and type GRAPHICS themselves. */
-type8 ms_graphics_at_start = 1;
-
-static void ms_graphics_on_at_start(type8 have_gfx)
-{
-	size_t i;
-
-	if (!have_gfx || !ms_graphics_at_start || version < 4)
-		return;
-	if (version == 5 && native_amiga)
-		return; /* it shows its pictures unasked */
-	if (version == 5)
-	{
-		/* The 68000 code has its variables at a4, 0x7000 into the code.
-		   Its GRAPHICS command is "pea ...(pc); jsr print(a4); message
-		   number; lea flag(a4),a0; bsr ...; tst.b (a0); beq". */
-		type8 *start = code + NATIVE_BASE, *verb;
-		type32 size = mem_size - NATIVE_BASE - NATIVE_SPARE, flag;
-
-		for (i = 10; i + 12 <= size; i += 2)
-		{
-			verb = start + i;
-			if (read_w(verb) != 0x41EC || read_w(verb + 4) != 0x6100 ||
-				read_w(verb + 8) != 0x4A10 || verb[10] != 0x67 ||
-				read_w(verb - 10) != 0x487A || read_w(verb - 6) != 0x4EAC)
-				continue;
-			flag = 0x7000 + (type16s)read_w(verb + 2);
-			if (flag < size)
-				start[flag] = 0xff;
-			return;
-		}
-		return;
-	}
-	for (i = 0; i < sizeof(gfx_flags) / sizeof(gfx_flags[0]); i++)
-	{
-		if (gfx_flags[i].undo_size == undo_size &&
-			gfx_flags[i].undo_pc == undo_pc &&
-			gfx_flags[i].flag < undo_size)
-			code[gfx_flags[i].flag] = 0xff;
-	}
-}
-
-static type8 ms_init_streams(struct ms_stream *fp, struct ms_stream *gfx,
-	struct ms_stream *hnt, struct ms_stream *snd)
-{
-	type8 header[42], header2[8];
-	type32 dict_size, string2_size, code_size, dec;
-	type8 ok = 0;
-
-	ms_stop();
-	undo_clear();
-	item_reset();
-	room_exits_clear();
-	ms_seed((type32)time(0));
-
-	if ((ms_stream_read(fp, header, 42) != 42) || (read_l(header) != 0x4d615363) ||
-		(read_l(header + 8) != 42))
-		goto fail;
-
-	ms_freemem();
-	native_amiga = 0;
-	version = header[13];
-	code_size = read_l(header + 14);
-	string_size = read_l(header + 18);
-	string2_size = read_l(header + 22);
-	dict_size = read_l(header + 26);
-	undo_size = read_l(header + 34);
-	undo_pc = read_l(header + 38);
-
-	if (version > 5)
-		goto fail;
-	if ((version < 4) && (code_size < 65536))
-		mem_size = 65536;
-	else
-		mem_size = code_size;
-	if (version == 5)
-	{
-		/* 68000 code that runs on m68k.c: see native_setup(). All of its
-		   memory is kept for undo and restart. */
-		if (code_size > 0x800000)
-			goto fail;
-		mem_size = NATIVE_BASE + code_size + NATIVE_SPARE;
-		undo_size = mem_size;
-	}
-
-	/* Some C libraries don't like malloc(0), so make
-	   sure that undo_size is always positive. */
-	if (undo_size == 0)
-		undo_size = 8;
-
-	sd = (type8)((dict_size != 0L) ? 1 : 0); /* if (sd) => separate dict */
-
-	if (!(code = malloc(mem_size)) || !(string2 = malloc(string2_size)) ||
-			!(restart = malloc(undo_size)) || (sd &&
-			!(dict = malloc(dict_size))))
-		goto fail_free;
-	if (string_size > MAX_STRING_SIZE)
-	{
-		if (!(string = malloc(MAX_STRING_SIZE)) ||
-			!(string3 = malloc(string_size - MAX_STRING_SIZE)))
-			goto fail_free;
-	}
-	else
-	{
-		if (!(string = malloc(string_size)))
-			goto fail_free;
-	}
-	if (!(undo_top = malloc(undo_size)))
-		goto fail_free;
-	if (version == 5)
-	{
-		memset(code, 0, mem_size);
-		if (ms_stream_read(fp, code + NATIVE_BASE, code_size) != code_size)
-			goto fail_free;
-		native_setup();
-	}
-	else if (ms_stream_read(fp, code, code_size) != code_size)
-		goto fail_free;
-	ms_graphics_on_at_start(ms_stream_is_open(gfx));
-	memcpy(restart, code, undo_size);	/* fast restarts */
-	if (string_size > MAX_STRING_SIZE)
-	{
-		if (ms_stream_read(fp, string, MAX_STRING_SIZE) != MAX_STRING_SIZE)
-			goto fail_free;
-		if (ms_stream_read(fp, string3, string_size - MAX_STRING_SIZE) != string_size - MAX_STRING_SIZE)
-			goto fail_free;
-	}
-	else
-	{
-		if (ms_stream_read(fp, string, string_size) != string_size)
-			goto fail_free;
-	}
-	if (ms_stream_read(fp, string2, string2_size) != string2_size)
-		goto fail_free;
-	if (sd && ms_stream_read(fp, dict, dict_size) != dict_size)
-		goto fail_free;
-	dict_length = sd ? dict_size : 0;
-	dec = read_l(header + 30);
-	if (dec >= string_size)
-		decode_table = string2 + dec - string_size;
-	else
-	{
-		if (dec >= MAX_STRING_SIZE)
-			decode_table = string3 + dec - MAX_STRING_SIZE;
-		else
-			decode_table = string + dec;
-	}
-	ms_stream_close(fp);
-
-	reset_cpu();
-
-	if (version >= 4)
-	{
-		/* Try loading the hints */
-		if (ms_stream_is_open(hnt))
-			init_hints(hnt);
-
-		/* Try loading the music */
-		if (ms_stream_is_open(snd))
-		{
-			snd_stream = *snd;
-			memset(snd, 0, sizeof(*snd));
-			if (ms_stream_read(&snd_stream, header2, 8) != 8)
-				ms_stream_close(&snd_stream);
-			else if (read_l(header2) == 0x4D615364) /* MaSd */
-			{
-				init_snd(header2);
-#ifdef LOGSND
-				out2("Sound file loaded.\n");
-#endif
-			}
-		}
-	}
-	ms_stream_close(hnt);
-	ms_stream_close(snd);
-
-	if (!ms_stream_is_open(gfx))
-		return 1;
-	gfx_stream = *gfx;
-	memset(gfx, 0, sizeof(*gfx));
-	if (ms_stream_read(&gfx_stream, header2, 8) != 8)
-	{
-		ms_stream_close(&gfx_stream);
-		return 1;
-	}
-
-	if (!ms_is_magwin() && read_l(header2) == 0x4D615069) /* MaPi */
-		return init_gfx1(header2);
-	else if (ms_is_magwin() && read_l(header2) == 0x4D615032) /* MaP2 */
-		return init_gfx2(header2);
-	ms_stream_close(&gfx_stream);
-	return 1;
-
-fail_free:
-	ms_freemem();
-fail:
-	ms_stream_close(fp);
-	ms_stream_close(gfx);
-	ms_stream_close(hnt);
-	ms_stream_close(snd);
-	return ok;
-}
-
-/* zero all registers and flags and load the game */
-
-type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndname)
-{
-	struct ms_stream fp, gfx, hnt, snd;
-
-#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
-	dbg_log = fopen(LOG_FILE, "wt");
-#endif
-	if (!name)
-		return ms_restart();
-
-	ms_stop();
-	if (!ms_stream_open_file(&fp, name))
-		return 0;
-	ms_stream_open_file(&gfx, gfxname);
-	ms_stream_open_file(&hnt, hntname);
-	ms_stream_open_file(&snd, sndname);
-	return ms_init_streams(&fp, &gfx, &hnt, &snd);
-}
-
-/* As ms_init(), but the four files are given as memory blocks, which the
-   emulator copies where it needs to keep them. mag == 0 restarts. */
-type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfxdata, type32 gfx_size,
-	const type8 * hntdata, type32 hnt_size, const type8 * snddata, type32 snd_size)
-{
-	struct ms_stream fp, gfx, hnt, snd;
-
-#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
-	dbg_log = fopen(LOG_FILE, "wt");
-#endif
-	if (!mag)
-		return ms_restart();
-
-	ms_stop();
-	if (!ms_stream_open_mem(&fp, mag, mag_size, 0))
-		return 0;
-	ms_stream_open_mem(&gfx, gfxdata, gfx_size, 1);
-	ms_stream_open_mem(&hnt, hntdata, hnt_size, 0);
-	ms_stream_open_mem(&snd, snddata, snd_size, 1);
-	return ms_init_streams(&fp, &gfx, &hnt, &snd);
-}
-
-type8 is_blank(type16 line, type16 width)
-{
-	type32s i;
-
-	for (i = line * width; i < (line + 1) * width; i++)
-		if (gfx_buf[i])
-			return 0;
-	return 1;
-}
-
-/* Extracts and decompresses a version 1-3 (MaPi format) picture.
-   The image data uses Huffman-coded run-length encoding with vertical
-   XOR delta obfuscation — the same scheme used by Infocom's V6 graphics
-   (see bocfel/z6/decompress_amiga.cpp for a closely related implementation).
-
-   Parameters:
-     pic - picture number (index into the graphics offset table)
-     w   - receives the image width in pixels
-     h   - receives the image height in pixels (trimmed of blank rows)
-     pal - receives the 16-entry RGB palette (each entry is a type16)
-
-   Returns a pointer into gfx_buf containing the decompressed pixel data,
-   offset past any leading blank scanlines. Returns 0 on failure.
-
-   The picture's binary layout (at the offset found in gfx_data):
-     +0x02: left edge       +0x04: right edge (width = right - left)
-     +0x06: height
-     +0x1C: 16-word palette (32 bytes)
-     +0x3C: Huffman tree size (number of interior nodes)
-     +0x42: Huffman decode table (tablesize * 2 bytes)
-     After table: compressed bitstream data
-
-   A picture may end with a palette for each of its lines, as height times
-   16 words, followed by the four bytes "LPal". It is then drawn with those
-   in place of the one at 0x1C; see ms_line_palettes(). */
-type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
-{
-	type8 *tree, *bitstream, *pic_buffer;
-	type8 bit_position, color_index, tree_node, leaf_value;
-	type16 tree_root, remaining_runs;
-	type32 pixel_index, byte_offset, datasize, pixel_count, pic_offset;
-	type32 pic_end, i;
-
-	/* Look up this picture's offset in the graphics data index table, and
-	   where it ends: at the next one's, or at the end of the file */
-	pic_offset = read_l(gfx_data + 4 * pic);
-	pic_end = pic + 1 < 32 ? read_l(gfx_data + 4 * (pic + 1)) : 0;
-	if (pic_end <= pic_offset || pic_end > gfx1_size)
-		pic_end = gfx1_size;
-#ifdef SAVEMEM
-	/* In SAVEMEM mode, seek to the picture in the file and read it
-	   into a temporary buffer rather than keeping all graphics in memory */
-	if (ms_stream_seek(&gfx_stream, pic_offset) != 0)
-		return 0;
-	datasize = pic_end - pic_offset;
-	if (!(pic_buffer = malloc(datasize)))
-		return 0;
-	if (ms_stream_read(&gfx_stream, pic_buffer, datasize) != datasize)
-	{
-		free(pic_buffer);
-		return 0;
-	}
-#else
-	/* Otherwise, point directly into the in-memory graphics data.
-	   The -8 accounts for the 8-byte "MaPi" file header. */
-	pic_buffer = gfx_data + pic_offset - 8;
-	datasize = pic_end - pic_offset;
-#endif
-
-	/* Read the 16-entry palette from the picture header */
-	for (i = 0; i < 16; i++)
-		pal[i] = read_w(pic_buffer + 0x1c + 2 * i);
-	w[0] = (type16)(read_w(pic_buffer + 4) - read_w(pic_buffer + 2));
-	h[0] = read_w(pic_buffer + 6);
-
-	/* Locate the Huffman decode table and the compressed bitstream that
-	   follows it. Each interior node has two children (2 bytes each). */
-	tree_root = read_w(pic_buffer + 0x3c);
-	tree = pic_buffer + 0x42;
-	bitstream = tree + tree_root * 2 + 2;
-	pixel_count = h[0] * w[0];
-
-	if (pixel_count > MAX_PICTURE_SIZE)
-	{
-#ifdef SAVEMEM
-		free(pic_buffer);
-#endif
-		return 0;
-	}
-
-	/* Decode the Huffman/RLE bitstream into palette-indexed pixels.
-	   Walk the Huffman tree bit by bit: a 1-bit follows the left child
-	   (tree[2*node]), a 0-bit follows the right child
-	   (tree[2*node+1]). Leaf nodes have bit 7 set (>= 0x80).
-	   Leaf values >= 0x10 encode a run length (repeat current color),
-	   values < 0x10 set a new color index with an implicit count of 1. */
-	remaining_runs = 0;
-	color_index = 0;
-	bit_position = 7;
-	byte_offset = 0;
-
-	for (pixel_index = 0; pixel_index < pixel_count; pixel_index++, remaining_runs--)
-	{
-		if (!remaining_runs)
-		{
-			tree_node = (type8)tree_root;
-			while (tree_node < 0x80)
-			{
-				if (bitstream[byte_offset] & (1 << bit_position))
-					tree_node = tree[2 * tree_node];
-				else
-					tree_node = tree[2 * tree_node + 1];
-				if (!bit_position)
-					byte_offset++;
-				bit_position = (type8)(bit_position ? bit_position - 1 : 7);
-			}
-			leaf_value = tree_node & 0x7f;
-			if (leaf_value >= 0x10)
-				remaining_runs = leaf_value - 0x10;
-			else
-			{
-				color_index = (type8)leaf_value;
-				remaining_runs = 1;
-			}
-		}
-		gfx_buf[pixel_index] = color_index;
-	}
-
-	/* Delta decode: XOR each pixel with the one directly above it.
-	   The first scanline is stored literally. */
-	for (pixel_index = w[0]; pixel_index < pixel_count; pixel_index++)
-		gfx_buf[pixel_index] ^= gfx_buf[pixel_index - w[0]];
-
-	/* Palettes for the lines, at the end */
-	if (datasize >= 0x42 + 32 * (type32)h[0] + 4 &&
-		!memcmp(pic_buffer + datasize - 4, "LPal", 4))
-	{
-		type8 *from = pic_buffer + datasize - 4 - 32 * h[0];
-		type16 *to = realloc(line_palettes, 32 * h[0]);
-
-		if (to)
-		{
-			line_palettes = to;
-			for (i = 0; i < 16 * (type32)h[0]; i++)
-				line_palettes[i] = read_w(from + 2 * i);
-			line_palettes_valid = 1;
-		}
-	}
-
-#ifdef SAVEMEM
-	free(pic_buffer);
-#endif
-	/* Trim blank (all-zero) scanlines from the bottom and top of the
-	   image, adjusting the height and returning a pointer past any
-	   leading blank rows. */
-	for (; h[0] > 0 && is_blank((type16)(h[0] - 1), w[0]); h[0]--);
-	for (i = 0; h[0] > 0 && is_blank((type16)i, w[0]); h[0]--, i++);
-	line_palettes_top = (type16)i;
-	return gfx_buf + i * w[0];
-}
-
-type16s find_name_in_header(type8s * name, type8 upper)
-{
-	type16s header_pos = 0;
-	type8s pic_name[8];
-	type8 i;
-
-	for (i = 0; i < 8; i++)
-		pic_name[i] = 0;
-	strncpy(pic_name,name,6);
-	if (upper)
-	{
-		for (i = 0; i < 8; i++)
-			pic_name[i] = (type8s)toupper(pic_name[i]);
-	}
-
-	while (header_pos < gfx2_hsize)
-	{
-		type8s* hname = (type8s*)(gfx2_hdr + header_pos);
-		if (strncmp(hname,pic_name,6) == 0)
-			return header_pos;
-		header_pos += 16;
-	}
-	return -1;
-}
-
-void extract_frame(struct picture * pic)
-{
-	type32 i, x, y, bit_x, mask, ywb, yw, value, values[4];
-
-	if (pic->width * pic->height > MAX_PICTURE_SIZE)
-	{
-		ms_fatal("picture too large");
-		return;
-	}
-
-	for (y = 0; y < pic->height; y++)
-	{
-		ywb = y * pic->wbytes;
-		yw = y * pic->width;
-
-		for (x = 0; x < pic->width; x++)
-		{
-			if ((x % 8) == 0)
-			{
-				for (i = 0; i < 4; i++)
-					values[i] = pic->data[ywb + (x / 8) + (pic->plane_step * i)];
-			}
-
-			bit_x = 7 - (x & 7);
-			mask = 1 << bit_x;
-			value = ((values[0] & mask) >> bit_x) << 0|
-					((values[1] & mask) >> bit_x) << 1|
-					((values[2] & mask) >> bit_x) << 2|
-					((values[3] & mask) >> bit_x) << 3;
-			value &= 15;
-
-			gfx_buf[yw + x] = (type8)value;
-		}
-	}
-}
-
-type8 *ms_extract2(type8s * name, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
-{
-	struct picture main_pic;
-	type32 offset = 0, length = 0, i;
-	type16s header_pos = -1;
-#ifndef NO_ANIMATION
-	type8* anim_data;
-	type32 j;
-#endif
-
-	if (is_anim != 0)
-		*is_anim = 0;
-	gfx2_name = name;
-
-#ifndef NO_ANIMATION
-	pos_table_size = 0;
-#endif
-
-#ifdef NO_ANIMATION
-	/* Find the uppercase (no animation) version of the picture first. */
-	header_pos = find_name_in_header(name,1);
-#endif
-	if (header_pos < 0)
-		header_pos = find_name_in_header(name,0);
-	if (header_pos < 0)
-		return 0;
-
-	offset = read_l(gfx2_hdr + header_pos + 8);
-	length = read_l(gfx2_hdr + header_pos + 12);
-
-	if (offset != 0)
-	{
-		if (gfx2_buf)
-		{
-			free(gfx2_buf);
-			gfx2_buf = 0;
-		}
-
-		gfx2_buf = malloc(length);
-		if (!gfx2_buf)
-			return 0;
-
-		if (ms_stream_seek(&gfx_stream, offset) != 0)
-		{
-			free(gfx2_buf);
-			gfx2_buf = 0;
-			return 0;
-		}
-
-		if (ms_stream_read(&gfx_stream, gfx2_buf, length) != length)
-		{
-			free(gfx2_buf);
-			gfx2_buf = 0;
-			return 0;
-		}
-
-		for (i = 0; i < 16; i++)
-			pal[i] = read_w2(gfx2_buf + 4 + (2 * i));
-
-		main_pic.data = gfx2_buf + 48;
-		main_pic.data_size = read_l2(gfx2_buf + 38);
-		main_pic.width = read_w2(gfx2_buf + 42);
-		main_pic.height = read_w2(gfx2_buf + 44);
-		main_pic.wbytes = (type16)(main_pic.data_size / main_pic.height);
-		main_pic.plane_step = (type16)(main_pic.wbytes / 4);
-		main_pic.mask = (type8*)0;
-		extract_frame(&main_pic);
-
-		*w = main_pic.width;
-		*h = main_pic.height;
-
-#ifndef NO_ANIMATION
-		/* Check for an animation */
-		anim_data = gfx2_buf + 48 + main_pic.data_size;
-		if ((anim_data[0] != 0xD0) || (anim_data[1] != 0x5E))
-		{
-			type8 *current;
-			type16 frame_count;
-			type16 value1, value2;
-
-			if (is_anim != 0)
-				*is_anim = 1;
-
-			current = anim_data + 6;
-			frame_count = read_w2(anim_data + 2);
-			if (frame_count > MAX_ANIMS)
-			{
-				ms_fatal("animation frame array too short");
-				return 0;
-			}
-
-			/* Loop through each animation frame */
-			for (i = 0; i < frame_count; i++)
-			{
-				anim_frame_table[i].data = current + 10;
-				anim_frame_table[i].data_size = read_l2(current);
-				anim_frame_table[i].width = read_w2(current + 4);
-				anim_frame_table[i].height = read_w2(current + 6);
-				anim_frame_table[i].wbytes = (type16)(anim_frame_table[i].data_size / anim_frame_table[i].height);
-				anim_frame_table[i].plane_step = (type16)(anim_frame_table[i].wbytes / 4);
-				anim_frame_table[i].mask = (type8*)0;
-
-				current += anim_frame_table[i].data_size + 12;
-				value1 = read_w2(current - 2);
-				value2 = read_w2(current);
-
-				/* Get the mask */
-				if ((value1 == anim_frame_table[i].width) && (value2 == anim_frame_table[i].height))
-				{
-					type16 skip;
-
-					anim_frame_table[i].mask = (type8*)(current + 4);
-					skip = read_w2(current + 2);
-					current += skip + 6;
-				}
-			}
-
-			/* Get the positioning tables */
-			pos_table_size = read_w2(current - 2);
-			if (pos_table_size > MAX_POSITIONS)
-			{
-				ms_fatal("animation position array too short");
-				return 0;
-			}
-
-#ifdef LOGGFX_EXT
-			out2("POSITION TABLE DUMP\n");
-#endif
-			for (i = 0; i < pos_table_size; i++)
-			{
-				pos_table_count[i] = read_w2(current + 2);
-				current += 4;
-
-				if (pos_table_count[i] > MAX_ANIMS)
-				{
-					ms_fatal("animation position array too short");
-					return 0;
-				}
-
-				for (j = 0; j < pos_table_count[i]; j++)
-				{
-					pos_table[i][j].x = read_w2(current);
-					pos_table[i][j].y = read_w2(current + 2);
-					pos_table[i][j].number = read_w2(current + 4) - 1;
-					current += 8;
-#ifdef LOGGFX_EXT
-					out2("Position entry: Table: %d  Entry: %d  X: %d Y: %d Frame: %d\n",
-						i,j,pos_table[i][j].x,pos_table[i][j].y,pos_table[i][j].number);
-#endif
-				}
-			}
-
-			/* Get the command sequence table */
-			command_table = current + 2;
-
-			for (i = 0; i < MAX_POSITIONS; i++)
-			{
-				anim_table[i].flag = -1;
-				anim_table[i].count = -1;
-			}
-			command_index = 0;
-			anim_repeat = 0;
-			pos_table_index = -1;
-			pos_table_max = -1;
-		}
-#endif
-		return gfx_buf;
-	}
-	return 0;
-}
-
-/* The width that the pictures of a Magnetic Windows game are scaled for,
-   read from the header of each picture; 0 for other games, or if none can
-   be read. In Wonderland it is that of the picture of the first room, the
-   river bank (262; most are narrower and a few wider, up to 289). The
-   games of the Collection have nearly all their pictures at one width, 256
-   or a few pixels more, and there it is that of the widest. */
-type16 ms_picture_standard_width(void)
-{
-	type32 pos;
-	type16 widest = 0;
-	int i;
-
-	if (gfx_ver != 2 || !gfx2_hdr)
-		return 0;
-	for (pos = 0; pos + 16 <= gfx2_hsize; pos += 16)
-	{
-		type32 offset = read_l(gfx2_hdr + pos + 8);
-		type32 length = read_l(gfx2_hdr + pos + 12);
-		type8 size[4];
-		type16 width;
-
-		if (offset == 0 || length < 48)
-			continue;
-		if (ms_stream_seek(&gfx_stream, offset + 42) != 0 ||
-			ms_stream_read(&gfx_stream, size, 4) != 4)
-			continue;
-		width = read_w2(size);
-		if (width == 0 || width > 1024 || read_w2(size + 2) == 0)
-			continue;
-		for (i = 0; i < 5; i++)
-		{
-			if (tolower(gfx2_hdr[pos + i]) != "bank"[i])
-				break;
-		}
-		if (i == 5)
-			return width;
-		if (width > widest)
-			widest = width;
-	}
-	return widest;
-}
-
-const char *ms_picture_name(type32 pic)
-{
-	if (gfx_buf && gfx_ver == 2 && pic < mem_size)
-		return (const char *)(code + pic);
-	return 0;
-}
-
-const type16 *ms_line_palettes(void)
-{
-	if (!line_palettes_valid)
-		return 0;
-	return line_palettes + 16 * line_palettes_top;
-}
-
-type8 *ms_extract(type32 pic, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
-{
-	if (is_anim)
-		*is_anim = 0;
-	line_palettes_valid = 0;
-
-	if (gfx_buf)
-	{
-		switch (gfx_ver)
-		{
-		case 1:
-			return ms_extract1((type8)pic,w,h,pal);
-		case 2:
-			return ms_extract2((type8s*)(code + pic),w,h,pal,is_anim);
-		}
-	}
-	return 0;
-}
-
-type8 ms_animate(struct ms_position ** positions, type16 * count)
-{
-#ifndef NO_ANIMATION
-	type8 got_anim = 0;
-	type16 i, j, ttable;
-
-	if ((gfx_buf == 0) || (gfx2_buf == 0) || (gfx_ver != 2))
-		return 0;
-	if ((pos_table_size == 0) || (command_index < 0))
-		return 0;
-
-	*count = 0;
-	*positions = (struct ms_position*)0;
-
-	while (got_anim == 0)
-	{
-		if (pos_table_max >= 0)
-		{
-			if (pos_table_index < pos_table_max)
-			{
-				for (i = 0; i < pos_table_size; i++)
-				{
-					if (anim_table[i].flag > -1)
-					{
-						if (*count >= MAX_FRAMES)
-						{
-							ms_fatal("returned animation array too short");
-							return 0;
-						}
-
-						pos_array[*count] = pos_table[i][anim_table[i].flag];
-#ifdef LOGGFX_EXT
-						out2("Adding frame %d to buffer\n",pos_array[*count].number);
-#endif
-						(*count)++;
-
-						if (anim_table[i].flag < (pos_table_count[i]-1))
-							anim_table[i].flag++;
-						if (anim_table[i].count > 0)
-							anim_table[i].count--;
-						else
-							anim_table[i].flag = -1;
-					}
-				}
-				if (*count > 0)
-				{
-					*positions = pos_array;
-					got_anim = 1;
-				}
-				pos_table_index++;
-			}
-		}
-
-		if (got_anim == 0)
-		{
-			type8 command = command_table[command_index];
-			command_index++;
-
-			pos_table_max = -1;
-			pos_table_index = -1;
-
-			switch (command)
-			{
-			case 0x00:
-				command_index = -1;
-				return 0;
-			case 0x01:
-#ifdef LOGGFX_EXT
-				out2("Load Frame Table: %d  Start at: %d  Count: %d\n",
-					command_table[command_index],command_table[command_index+1],
-					command_table[command_index+2]);
-#endif
-				ttable = command_table[command_index];
-				command_index++;
-
-				if (ttable-1 >= MAX_POSITIONS)
-				{
-					ms_fatal("animation table too short");
-					return 0;
-				}
-
-				anim_table[ttable-1].flag = (type16s)(command_table[command_index]-1);
-				command_index++;
-				anim_table[ttable-1].count = (type16s)(command_table[command_index]-1);
-				command_index++;
-
-				/* Workaround for Wonderland "catter" animation */
-				if (v4_id == 0)
-				{
-					if (strcmp(gfx2_name,"catter") == 0)
-					{
-						if (command_index == 96)
-							anim_table[ttable-1].count = 9;
-						if (command_index == 108)
-							anim_table[ttable-1].flag = -1;
-						if (command_index == 156)
-							anim_table[ttable-1].flag = -1;
-					}
-				}
-				break;
-			case 0x02:
-#ifdef LOGGFX_EXT
-				out2("Animate: %d\n", command_table[command_index]);
-#endif
-				pos_table_max = command_table[command_index];
-				pos_table_index = 0;
-				command_index++;
-				break;
-			case 0x03:
-#ifdef LOGGFX_EXT
-				out2("Stop/Repeat Param: %d\n", command_table[command_index]);
-				command_index = -1;
-				return 0;
-#else
-				if (v4_id == 0)
-				{
-					command_index = -1;
-					return 0;
-				}
-				else
-				{
-					command_index = 0;
-					anim_repeat = 1;
-					pos_table_index = -1;
-					pos_table_max = -1;
-					for (j = 0; j < MAX_POSITIONS; j++)
-					{
-						anim_table[j].flag = -1;
-						anim_table[j].count = -1;
-					}
-				}
-				break;
-#endif
-			case 0x04:
-#ifdef LOGGFX_EXT
-				out2("Unknown Command: %d Prop1: %d  Prop2: %d WARNING:not parsed\n", command,
-					command_table[command_index],command_table[command_index+1]);
-#endif
-				command_index += 3;
-				return 0;
-			case 0x05:
-				ttable = next_table;
-				command_index++;
-
-				anim_table[ttable-1].flag = 0;
-				anim_table[ttable-1].count = command_table[command_index];
-
-				pos_table_max = command_table[command_index];
-				pos_table_index = 0;
-				command_index++;
-				command_index++;
-				next_table++;
-				break;
-			default:
-				ms_fatal("unknown animation command");
-				command_index = -1;
-				return 0;
-			}
-		}
-	}
-#ifdef LOGGFX_EXT
-	out2("ms_animate() returning %d frames\n",*count);
-#endif
-	return got_anim;
-#else
-	return 0;
-#endif
-}
-
-type8 * ms_get_anim_frame(type16s number, type16 * width, type16 * height, type8 ** mask)
-{
-#ifndef NO_ANIMATION
-	if (number >= 0)
-	{
-		extract_frame(anim_frame_table + number);
-		*width = anim_frame_table[number].width;
-		*height = anim_frame_table[number].height;
-		*mask = anim_frame_table[number].mask;
-		return gfx_buf;
-	}
-#endif
-	return 0;
-}
-
-type8 ms_anim_is_repeating(void)
-{
-#ifndef NO_ANIMATION
-	return anim_repeat;
-#else
-	return 0;
-#endif
-}
-
-type16s find_name_in_sndheader(type8s * name)
-{
-	type16s header_pos = 0;
-
-	while (header_pos < snd_hsize)
-	{
-		type8s* hname = (type8s*)(snd_hdr + header_pos);
-		if (strcmp(hname,name) == 0)
-			return header_pos;
-		header_pos += 18;
-	}
-	return -1;
-}
-
-type8 *sound_extract(type8s * name, type32 * length, type16 * tempo)
-{
-	type32 offset = 0;
-	type16s header_pos = -1;
-
-	if (header_pos < 0)
-		header_pos = find_name_in_sndheader(name);
-	if (header_pos < 0)
-		return 0;
-
-	*tempo = read_w(snd_hdr + header_pos + 8);
-	offset = read_l(snd_hdr + header_pos + 10);
-	*length = read_l(snd_hdr + header_pos + 14);
-
-	if (offset != 0)
-	{
-		if (!snd_buf)
-			return 0;
-		if (ms_stream_seek(&snd_stream, offset) != 0)
-			return 0;
-		if (*length > MAX_MUSIC_SIZE ||
-			ms_stream_read(&snd_stream, snd_buf, *length) != *length)
-			return 0;
-		return snd_buf;
-	}
-	return 0;
-}
 
 #ifdef LOGEMU
 void log_status(void)
@@ -1877,7 +443,7 @@ void log_status(void)
 	for (j = 0; j < 8; j++)
 		fprintf(dbg_log, " %8.8x", read_reg(8 + j, 3));
 	fprintf(dbg_log, "\nPC=%5.5x (%8.8x) ZCNV=%d%d%d%d - %d instructions\n\n",
-		pc, code, zflag & 1, cflag & 1, nflag & 1, vflag & 1, i_count);
+		emu_cpu.pc, emu_game.code, emu_cpu.zflag & 1, emu_cpu.cflag & 1, emu_cpu.nflag & 1, emu_cpu.vflag & 1, emu_cpu.i_count);
 }
 #endif
 
@@ -1892,17 +458,17 @@ void ms_status(void)
 	for (j = 0; j < 8; j++)
 		fprintf(stderr, " %8.8lx", (long) read_reg(8 + j, 3));
 	fprintf(stderr, "\nPC=%5.5lx ZCNV=%d%d%d%d - %ld instructions\n",
-		(long) pc, zflag & 1, cflag & 1, nflag & 1, vflag & 1, (long) i_count);
+		(long) emu_cpu.pc, emu_cpu.zflag & 1, emu_cpu.cflag & 1, emu_cpu.nflag & 1, emu_cpu.vflag & 1, (long) emu_cpu.i_count);
 }
 
 type32 ms_count(void)
 {
-	return i_count;
+	return emu_cpu.i_count;
 }
 
 /* align register pointer for word/byte accesses */
 
-type8 *reg_align(type8 * ptr, type8 size)
+static type8 *reg_align(type8 * ptr, type8 size)
 {
 	if (size == 1)
 		ptr += 2;
@@ -1921,9 +487,9 @@ type32 read_reg(int i, int s)
 		return 0;
 	}
 	if (i < 8)
-		ptr = (type8 *) & dreg[i];
+		ptr = (type8 *) & emu_cpu.dreg[i];
 	else
-		ptr = (type8 *) & areg[i - 8];
+		ptr = (type8 *) & emu_cpu.areg[i - 8];
 
 	switch (s)
 	{
@@ -1946,9 +512,9 @@ void write_reg(int i, int s, type32 val)
 		return;
 	}
 	if (i < 8)
-		ptr = (type8 *) & dreg[i];
+		ptr = (type8 *) & emu_cpu.dreg[i];
 	else
-		ptr = (type8 *) & areg[i - 8];
+		ptr = (type8 *) & emu_cpu.areg[i - 8];
 
 	switch (s)
 	{
@@ -1962,6 +528,12 @@ void write_reg(int i, int s, type32 val)
 		write_l(ptr, val);
 		break;
 	}
+}
+
+/* Forget the last character written, as for a new game. */
+void char_out_reset(void)
+{
+	lastchar = 0;
 }
 
 /* [35c4] */
@@ -1980,11 +552,11 @@ void char_out(type8 c)
 	{
 		if (c == 0x5f || c == 0x40)
 			c = 0x20;
-		if (version >= 4)
+		if (emu_game.version >= 4)
 			item_name_char(c);
 		if ((c >= 'a') && (c <= 'z'))
 			c &= 0xdf;
-		if (version < 4)
+		if (emu_game.version < 4)
 			ms_statuschar(c);
 		return;
 	}
@@ -1997,7 +569,7 @@ void char_out(type8 c)
 		else
 			c = 0x73;
 	}
-	if (version < 3 && c == 0x7e)
+	if (emu_game.version < 3 && c == 0x7e)
 	{
 		lastchar = 0x7e;
 		c = 0x0a;
@@ -2013,7 +585,7 @@ void char_out(type8 c)
 			char_out(0x20);
 	}
 	period = 0;
-	if (version < 4)
+	if (emu_game.version < 4)
 	{
 		if ((c == 0x2e) || (c == 0x3f) || (c == 0x21) || (c == 0x0a))
 			big = 1;
@@ -2031,7 +603,7 @@ void char_out(type8 c)
 	}
 	if (((c == 0x20) || (c == 0x0a)) && (c == lastchar))
 		return;
-	if (version < 3)
+	if (emu_game.version < 3)
 	{
 		if (pipe)
 		{
@@ -2064,7 +636,7 @@ void char_out(type8 c)
 
 /* extract addressing mode information [1c6f] */
 
-void set_info(type8 b)
+static void set_info(type8 b)
 {
 	regnr = (type8)(b & 0x07);
 	admode = (type8)((b >> 3) & 0x07);
@@ -2073,19 +645,19 @@ void set_info(type8 b)
 
 /* read a word and increase pc */
 
-void read_word(void)
+static void read_word(void)
 {
 	type8 *epc;
 
-	epc = effective(pc);
+	epc = effective(emu_cpu.pc);
 	byte1 = epc[0];
 	byte2 = epc[1];
-	pc += 2;
+	emu_cpu.pc += 2;
 }
 
 /* get addressing mode and set arg1 [1c84] */
 
-void set_arg1(void)
+static void set_arg1(void)
 {
 	type8 tmp[2], l1c;
 
@@ -2093,56 +665,42 @@ void set_arg1(void)
 	switch (admode)
 	{
 	case 0:
-		arg1 = reg_align((type8 *) & dreg[regnr], opsize);	/* Dx */
+		arg1 = reg_align((type8 *) & emu_cpu.dreg[regnr], opsize);	/* Dx */
 		is_reversible = 0;
-#ifdef LOGEMU
-		out(" d%.1d", regnr);
-#endif
+		LOG((" d%.1d", regnr));
 		break;
 	case 1:
-		arg1 = reg_align((type8 *) & areg[regnr], opsize);	/* Ax */
+		arg1 = reg_align((type8 *) & emu_cpu.areg[regnr], opsize);	/* Ax */
 		is_reversible = 0;
-#ifdef LOGEMU
-		out(" a%.1d", regnr);
-#endif
+		LOG((" a%.1d", regnr));
 		break;
 	case 2:
 		arg1i = read_reg(8 + regnr, 2);		/* (Ax) */
-#ifdef LOGEMU
-		out(" (a%.1d)", regnr);
-#endif
+		LOG((" (a%.1d)", regnr));
 		break;
 	case 3:
 		arg1i = read_reg(8 + regnr, 2);		/* (Ax)+ */
 		write_reg(8 + regnr, 2, read_reg(8 + regnr, 2) + (1 << opsize));
-#ifdef LOGEMU
-		out(" (a%.1d)+", regnr);
-#endif
+		LOG((" (a%.1d)+", regnr));
 		break;
 	case 4:
 		write_reg(8 + regnr, 2, read_reg(8 + regnr, 2) - (1 << opsize));
 		arg1i = read_reg(8 + regnr, 2);		/* -(Ax) */
-#ifdef LOGEMU
-		out(" -(a%.1d)", regnr);
-#endif
+		LOG((" -(a%.1d)", regnr));
 		break;
 	case 5:
 		{
-			type16s i = (type16s) read_w(effective(pc));
+			type16s i = (type16s) read_w(effective(emu_cpu.pc));
 			arg1i = read_reg(8 + regnr, 2) + i;
-			pc += 2;	/* offset.w(Ax) */
-#ifdef LOGEMU
-			out(" %X(a%.1d)", i, regnr);
-#endif
+			emu_cpu.pc += 2;	/* offset.w(Ax) */
+			LOG((" %X(a%.1d)", i, regnr));
 		}
 		break;
 	case 6:
 		tmp[0] = byte1;
 		tmp[1] = byte2;
 		read_word();	/* offset.b(Ax, Dx/Ax) [1d1c] */
-#ifdef LOGEMU
-		out(" %.2X(a%.1d,", (int) byte2, regnr);
-#endif
+		LOG((" %.2X(a%.1d,", (int) byte2, regnr));
 		arg1i = read_reg(regnr + 8, 2) + (type8s) byte2;
 #ifdef LOGEMU
 		if ((byte1 >> 4) > 8)
@@ -2152,16 +710,12 @@ void set_arg1(void)
 #endif
 		if (byte1 & 0x08)
 		{
-#ifdef LOGEMU
-			out(".l)");
-#endif
+			LOG((".l)"));
 			arg1i += (type32s) read_reg((byte1 >> 4), 2);
 		}
 		else
 		{
-#ifdef LOGEMU
-			out(".w)");
-#endif
+			LOG((".w)"));
 			arg1i += (type16s) read_reg((byte1 >> 4), 1);
 		}
 		byte1 = tmp[0];
@@ -2171,49 +725,39 @@ void set_arg1(void)
 		switch (regnr)
 		{
 		case 0:
-			arg1i = read_w(effective(pc));	/* $xxxx.W */
-			pc += 2;
-#ifdef LOGEMU
-			out(" %.4X.w", arg1i);
-#endif
+			arg1i = read_w(effective(emu_cpu.pc));	/* $xxxx.W */
+			emu_cpu.pc += 2;
+			LOG((" %.4X.w", arg1i));
 			break;
 		case 1:
-			arg1i = read_l(effective(pc));	/* $xxxx */
-			pc += 4;
-#ifdef LOGEMU
-			out(" %.4X", arg1i);
-#endif
+			arg1i = read_l(effective(emu_cpu.pc));	/* $xxxx */
+			emu_cpu.pc += 4;
+			LOG((" %.4X", arg1i));
 			break;
 		case 2:
-			arg1i = (type16s) read_w(effective(pc)) + pc;	/* $xxxx(PC) */
-			pc += 2;
-#ifdef LOGEMU
-			out(" %.4X(pc)", arg1i);
-#endif
+			arg1i = (type16s) read_w(effective(emu_cpu.pc)) + emu_cpu.pc;	/* $xxxx(PC) */
+			emu_cpu.pc += 2;
+			LOG((" %.4X(pc)", arg1i));
 			break;
 		case 3:
-			l1c = effective(pc)[0];		/* $xx(PC,A/Dx) */
-#ifdef LOGEMU
-			out(" ???2", arg1i);
-#endif
+			l1c = effective(emu_cpu.pc)[0];		/* $xx(PC,A/Dx) */
+			LOG((" ???2", arg1i));
 			if (l1c & 0x08)
-				arg1i = pc + (type32s) read_reg((l1c >> 4), 2);
+				arg1i = emu_cpu.pc + (type32s) read_reg((l1c >> 4), 2);
 			else
-				arg1i = pc + (type16s) read_reg((l1c >> 4), 1);
-			l1c = effective(pc)[1];
-			pc += 2;
+				arg1i = emu_cpu.pc + (type16s) read_reg((l1c >> 4), 1);
+			l1c = effective(emu_cpu.pc)[1];
+			emu_cpu.pc += 2;
 			arg1i += (type8s) l1c;
 			break;
 		case 4:
-			arg1i = pc;	/* #$xxxx */
+			arg1i = emu_cpu.pc;	/* #$xxxx */
 			if (opsize == 0)
 				arg1i += 1;
-			pc += 2;
+			emu_cpu.pc += 2;
 			if (opsize == 2)
-				pc += 2;
-#ifdef LOGEMU
-			out(" #%.4X", arg1i);
-#endif
+				emu_cpu.pc += 2;
+			LOG((" #%.4X", arg1i));
 			break;
 		}
 		break;
@@ -2224,16 +768,16 @@ void set_arg1(void)
 
 /* get addressing mode and set arg2 [1bc5] */
 
-void set_arg2_nosize(int use_dx, type8 b)
+static void set_arg2_nosize(int use_dx, type8 b)
 {
 	if (use_dx)
-		arg2 = (type8 *) dreg;
+		arg2 = (type8 *) emu_cpu.dreg;
 	else
-		arg2 = (type8 *) areg;
+		arg2 = (type8 *) emu_cpu.areg;
 	arg2 += (b & 0x0e) << 1;
 }
 
-void set_arg2(int use_dx, type8 b)
+static void set_arg2(int use_dx, type8 b)
 {
 	set_arg2_nosize(use_dx, b);
 	arg2 = reg_align(arg2, opsize);
@@ -2241,7 +785,7 @@ void set_arg2(int use_dx, type8 b)
 
 /* [1b9e] */
 
-void swap_args(void)
+static void swap_args(void)
 {
 	type8 *tmp;
 
@@ -2252,7 +796,7 @@ void swap_args(void)
 
 /* [1cdc] */
 
-void push(type32 c)
+static void push(type32 c)
 {
 	write_reg(15, 2, read_reg(15, 2) - 4);
 	write_l(effective(read_reg(15, 2)), c);
@@ -2260,7 +804,7 @@ void push(type32 c)
 
 /* [1cd1] */
 
-type32 pop(void)
+static type32 pop(void)
 {
 	type32 c;
 
@@ -2271,55 +815,53 @@ type32 pop(void)
 
 /* check addressing mode and get argument [2e85] */
 
-void get_arg(void)
+static void get_arg(void)
 {
-#ifdef LOGEMU
-	out(" %.4X", pc);
-#endif
+	LOG((" %.4X", emu_cpu.pc));
 	set_info(byte2);
-	arg2 = effective(pc);
-	pc += 2;
+	arg2 = effective(emu_cpu.pc);
+	emu_cpu.pc += 2;
 	if (opsize == 2)
-		pc += 2;
+		emu_cpu.pc += 2;
 	if (opsize == 0)
 		arg2 += 1;
 	set_arg1();
 }
 
-void set_flags(void)
+static void set_flags(void)
 {
 	type16 i;
 	type32 j;
 
-	zflag = nflag = 0;
+	emu_cpu.zflag = emu_cpu.nflag = 0;
 	switch (opsize)
 	{
 	case 0:
 		if (arg1[0] > 127)
-			nflag = 0xff;
+			emu_cpu.nflag = 0xff;
 		if (arg1[0] == 0)
-			zflag = 0xff;
+			emu_cpu.zflag = 0xff;
 		break;
 	case 1:
 		i = read_w(arg1);
 		if (i == 0)
-			zflag = 0xff;
+			emu_cpu.zflag = 0xff;
 		if ((i >> 15) > 0)
-			nflag = 0xff;
+			emu_cpu.nflag = 0xff;
 		break;
 	case 2:
 		j = read_l(arg1);
 		if (j == 0)
-			zflag = 0xff;
+			emu_cpu.zflag = 0xff;
 		if ((j >> 31) > 0)
-			nflag = 0xff;
+			emu_cpu.nflag = 0xff;
 		break;
 	}
 }
 
 /* [263a] */
 
-int condition(type8 b)
+static int condition(type8 b)
 {
 	switch (b & 0x0f)
 	{
@@ -2328,51 +870,49 @@ int condition(type8 b)
 	case 1:
 		return 0x00;
 	case 2:
-		return (zflag | cflag) ^ 0xff;
+		return (emu_cpu.zflag | emu_cpu.cflag) ^ 0xff;
 	case 3:
-		return (zflag | cflag);
+		return (emu_cpu.zflag | emu_cpu.cflag);
 	case 4:
-		return cflag ^ 0xff;
+		return emu_cpu.cflag ^ 0xff;
 	case 5:
-		return cflag;
+		return emu_cpu.cflag;
 	case 6:
-		return zflag ^ 0xff;
+		return emu_cpu.zflag ^ 0xff;
 	case 7:
-		return zflag;
+		return emu_cpu.zflag;
 	case 8:
-		return vflag ^ 0xff;
+		return emu_cpu.vflag ^ 0xff;
 	case 9:
-		return vflag;
+		return emu_cpu.vflag;
 	case 10:
 	case 12:
-		return nflag ^ 0xff;
+		return emu_cpu.nflag ^ 0xff;
 	case 11:
 	case 13:
-		return nflag;
+		return emu_cpu.nflag;
 	case 14:
-		return (zflag | nflag) ^ 0xff;
+		return (emu_cpu.zflag | emu_cpu.nflag) ^ 0xff;
 	case 15:
-		return (zflag | nflag);
+		return (emu_cpu.zflag | emu_cpu.nflag);
 	}
 	return 0x00;
 }
 
 /* [26dc] */
 
-void branch(type8 b)
+static void branch(type8 b)
 {
 	if (b == 0)
-		pc += (type16s) read_w(effective(pc));
+		emu_cpu.pc += (type16s) read_w(effective(emu_cpu.pc));
 	else
-		pc += (type8s) b;
-#ifdef LOGEMU
-	out(" %.4X", pc);
-#endif
+		emu_cpu.pc += (type8s) b;
+	LOG((" %.4X", emu_cpu.pc));
 }
 
 /* [2869] */
 
-void do_add(type8 adda)
+static void do_add(type8 adda)
 {
 	if (adda)
 	{
@@ -2385,29 +925,29 @@ void do_add(type8 adda)
 	}
 	else
 	{
-		cflag = 0;
+		emu_cpu.cflag = 0;
 		if (opsize == 0)
 		{
 			arg1[0] += arg2[0];
 			if (arg2[0] > arg1[0])
-				cflag = 0xff;
+				emu_cpu.cflag = 0xff;
 		}
 		if (opsize == 1)
 		{
 			write_w(arg1, (type16)(read_w(arg1) + read_w(arg2)));
 			if (read_w(arg2) > read_w(arg1))
-				cflag = 0xff;
+				emu_cpu.cflag = 0xff;
 		}
 		if (opsize == 2)
 		{
 			write_l(arg1, read_l(arg1) + read_l(arg2));
 			if (read_l(arg2) > read_l(arg1))
-				cflag = 0xff;
+				emu_cpu.cflag = 0xff;
 		}
-		if (version < 3 || !quick_flag)
+		if (emu_game.version < 3 || !quick_flag)
 		{
 			/* Corruption onwards */
-			vflag = 0;
+			emu_cpu.vflag = 0;
 			set_flags();
 		}
 	}
@@ -2415,7 +955,7 @@ void do_add(type8 adda)
 
 /* [2923] */
 
-void do_sub(type8 suba)
+static void do_sub(type8 suba)
 {
 	if (suba)
 	{
@@ -2428,29 +968,29 @@ void do_sub(type8 suba)
 	}
 	else
 	{
-		cflag = 0;
+		emu_cpu.cflag = 0;
 		if (opsize == 0)
 		{
 			if (arg2[0] > arg1[0])
-				cflag = 0xff;
+				emu_cpu.cflag = 0xff;
 			arg1[0] -= arg2[0];
 		}
 		if (opsize == 1)
 		{
 			if (read_w(arg2) > read_w(arg1))
-				cflag = 0xff;
+				emu_cpu.cflag = 0xff;
 			write_w(arg1, (type16)(read_w(arg1) - read_w(arg2)));
 		}
 		if (opsize == 2)
 		{
 			if (read_l(arg2) > read_l(arg1))
-				cflag = 0xff;
+				emu_cpu.cflag = 0xff;
 			write_l(arg1, read_l(arg1) - read_l(arg2));
 		}
-		if (version < 3 || !quick_flag)
+		if (emu_game.version < 3 || !quick_flag)
 		{
 			/* Corruption onwards */
-			vflag = 0;
+			emu_cpu.vflag = 0;
 			set_flags();
 		}
 	}
@@ -2458,7 +998,7 @@ void do_sub(type8 suba)
 
 /* [283b] */
 
-void do_eor(void)
+static void do_eor(void)
 {
 	if (opsize == 0)
 		arg1[0] ^= arg2[0];
@@ -2466,13 +1006,13 @@ void do_eor(void)
 		write_w(arg1, (type16)(read_w(arg1) ^ read_w(arg2)));
 	if (opsize == 2)
 		write_l(arg1, read_l(arg1) ^ read_l(arg2));
-	cflag = vflag = 0;
+	emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_flags();
 }
 
 /* [280d] */
 
-void do_and(void)
+static void do_and(void)
 {
 	if (opsize == 0)
 		arg1[0] &= arg2[0];
@@ -2480,13 +1020,13 @@ void do_and(void)
 		write_w(arg1, (type16)(read_w(arg1) & read_w(arg2)));
 	if (opsize == 2)
 		write_l(arg1, read_l(arg1) & read_l(arg2));
-	cflag = vflag = 0;
+	emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_flags();
 }
 
 /* [27df] */
 
-void do_or(void)
+static void do_or(void)
 {
 	if (opsize == 0)
 		arg1[0] |= arg2[0];
@@ -2494,13 +1034,13 @@ void do_or(void)
 		write_w(arg1, (type16)(read_w(arg1) | read_w(arg2)));
 	if (opsize == 2)
 		write_l(arg1, read_l(arg1) | read_l(arg2));
-	cflag = vflag = 0;
+	emu_cpu.cflag = emu_cpu.vflag = 0;
 	set_flags();	/* [1c2b] */
 }
 
 /* [289f] */
 
-void do_cmp(void)
+static void do_cmp(void)
 {
 	type8 *tmp;
 
@@ -2521,7 +1061,7 @@ void do_cmp(void)
 
 /* [2973] */
 
-void do_move(void)
+static void do_move(void)
 {
 
 	if (opsize == 0)
@@ -2530,15 +1070,15 @@ void do_move(void)
 		write_w(arg1, read_w(arg2));
 	if (opsize == 2)
 		write_l(arg1, read_l(arg2));
-	if (version < 2 || admode != 1)
+	if (emu_game.version < 2 || admode != 1)
 	{
 		/* Jinxter: no flags if destination Ax */
-		cflag = vflag = 0;
+		emu_cpu.cflag = emu_cpu.vflag = 0;
 		set_flags();
 	}
 }
 
-type8 do_btst(type8 a)
+static type8 do_btst(type8 a)
 {
 	a &= admode ? 0x7 : 0x1f;
 	while (admode == 0 && a >= 8)
@@ -2546,19 +1086,17 @@ type8 do_btst(type8 a)
 		a -= 8;
 		arg1 -= 1;
 	}
-	zflag = 0;
+	emu_cpu.zflag = 0;
 	if ((arg1[0] & (1 << a)) == 0)
-		zflag = 0xff;
+		emu_cpu.zflag = 0xff;
 	return a;
 }
 
 /* bit operation entry point [307c] */
 
-void do_bop(type8 b, type8 a)
+static void do_bop(type8 b, type8 a)
 {
-#ifdef LOGEMU
-	out("bop (%.2x,%.2x) ", (int) b, (int) a);
-#endif
+	LOG(("bop (%.2x,%.2x) ", (int) b, (int) a));
 	b = b & 0xc0;
 	a = do_btst(a);
 #ifdef LOGEMU
@@ -2568,42 +1106,32 @@ void do_bop(type8 b, type8 a)
 	if (b == 0x40)
 	{
 		arg1[0] ^= (1 << a);	/* bchg */
-#ifdef LOGEMU
-		out("bchg");
-#endif
+		LOG(("bchg"));
 	}
 	if (b == 0x80)
 	{
 		arg1[0] &= ((1 << a) ^ 0xff);	/* bclr */
-#ifdef LOGEMU
-		out("bclr");
-#endif
+		LOG(("bclr"));
 	}
 	if (b == 0xc0)
 	{
 		arg1[0] |= (1 << a);	/* bset */
-#ifdef LOGEMU
-		out("bset");
-#endif
+		LOG(("bset"));
 	}
 }
 
-void check_btst(void)
+static void check_btst(void)
 {
-#ifdef LOGEMU
-	out("btst");
-#endif
+	LOG(("btst"));
 	set_info((type8)(byte2 & 0x3f));
 	set_arg1();
 	set_arg2(1, byte1);
 	do_bop(byte2, arg2[0]);
 }
 
-void check_lea(void)
+static void check_lea(void)
 {
-#ifdef LOGEMU
-	out("lea");
-#endif
+	LOG(("lea"));
 	if ((byte2 & 0xc0) == 0xc0)
 	{
 		set_info(byte2);
@@ -2624,13 +1152,11 @@ void check_lea(void)
 
 /* [33cc] */
 
-void check_movem(void)
+static void check_movem(void)
 {
 	type8 l1c;
 
-#ifdef LOGEMU
-	out("movem");
-#endif
+	LOG(("movem"));
 	set_info((type8)(byte2 - 0x40));
 	read_word();
 	for (l1c = 0; l1c < 8; l1c++)
@@ -2659,13 +1185,11 @@ void check_movem(void)
 
 /* [3357] */
 
-void check_movem2(void)
+static void check_movem2(void)
 {
 	type8 l1c;
 
-#ifdef LOGEMU
-	out("movem (2)");
-#endif
+	LOG(("movem (2)"));
 	set_info((type8)(byte2 - 0x40));
 	read_word();
 	for (l1c = 0; l1c < 8; l1c++)
@@ -2695,7 +1219,7 @@ void check_movem2(void)
 /* [30e4] in Jinxter, ~540 lines of 6510 spaghetti-code */
 /* The mother of all bugs, but hey - no gotos used :-) */
 
-void dict_lookup(void)
+static void dict_lookup(void)
 {
 	type16 dtab, doff, output, output_bak, bank, word, output2;
 	type16 tmp16, i, obj_adj, adjlist, adjlist_bak;
@@ -2723,7 +1247,7 @@ void dict_lookup(void)
 	longest = 0;		/* 30e2 */
 	write_reg(0, 1, 0);	/* apostroph */
 
-	while ((c = sd ? dict[doff] : effective(doff)[0]) != 0x81)
+	while ((c = emu_game.separate_dict ? emu_game.dict[doff] : effective(doff)[0]) != 0x81)
 	{
 		if (c >= 0x80)
 		{
@@ -2743,20 +1267,20 @@ void dict_lookup(void)
 			{
 				write_reg(8 + 6, 1, read_reg(8 + 6, 1) + 1);
 				c = effective(read_reg(8 + 6, 1))[0];
-				if ((!c) || (c == 0x20) || (c == 0x27) || (!version && (matchlen > 6)))
+				if ((!c) || (c == 0x20) || (c == 0x27) || (!emu_game.version && (matchlen > 6)))
 				{
 					if (c == 0x27)
 					{
 						write_reg(8 + 6, 1, read_reg(8 + 6, 1) + 1);
 						write_reg(0, 1, 0x200 + effective(read_reg(8 + 6, 1))[0]);
 					}
-					if ((version < 4) || (c3 != 0xa0))
+					if ((emu_game.version < 4) || (c3 != 0xa0))
 						accept = 1;
 				}
 				else
 					restart_word = 1;
 			}
-			else if (!version && matchlen > 6 && !c2)
+			else if (!emu_game.version && matchlen > 6 && !c2)
 				accept = 1;
 			else
 				restart_word = 1;
@@ -2765,22 +1289,22 @@ void dict_lookup(void)
 		{
 			c &= 0x5f;
 			c2 = effective(read_reg(8 + 6, 1))[0] & 0x5f;
-			if ((c2 == c && c) || (version && !c2 && (c == 0x5f)))
+			if ((c2 == c && c) || (emu_game.version && !c2 && (c == 0x5f)))
 			{
-				if (version && !c2 && (c == 0x5f))
+				if (emu_game.version && !c2 && (c == 0x5f))
 					flag = 0x80;
 				matchlen++;
 				write_reg(8 + 6, 1, read_reg(8 + 6, 1) + 1);
 				doff++;
 			}
-			else if (!version && matchlen > 6 && !c2)
+			else if (!emu_game.version && matchlen > 6 && !c2)
 				accept = 1;
 			else
 				restart_word = 1;
 		}
 		if (accept)
 		{
-			effective(read_reg(8 + 2, 1))[0] = (version) ? flag : 0;
+			effective(read_reg(8 + 2, 1))[0] = (emu_game.version) ? flag : 0;
 			effective(read_reg(8 + 2, 1))[1] = (type8)bank;
 			write_w(effective(read_reg(8 + 2, 1) + 2), word);
 			write_reg(8 + 2, 1, read_reg(8 + 2, 1) + 4);
@@ -2794,8 +1318,8 @@ void dict_lookup(void)
 			write_reg(8 + 6, 1, read_reg(8 + 5, 1));
 			flag = matchlen = 0;
 			word++;
-			if (sd)
-				while (dict[doff++] < 0x80);
+			if (emu_game.separate_dict)
+				while (emu_game.dict[doff++] < 0x80);
 			else
 				while (effective(doff++)[0] < 0x80);
 			restart_word = 0;
@@ -2803,7 +1327,7 @@ void dict_lookup(void)
 	}
 	write_w(effective(read_reg(8 + 2, 1)), 0xffff);
 
-	if (version)
+	if (emu_game.version)
 	{
 		/* version > 0 */
 		output_bak = output;	/* check synonyms */
@@ -2811,8 +1335,8 @@ void dict_lookup(void)
 		{
 			if (c == 0x0b)
 			{
-				if (sd)
-					tmp16 = read_w(&dict[dtab + read_w(effective(output + 2)) * 2]);
+				if (emu_game.separate_dict)
+					tmp16 = read_w(&emu_game.dict[dtab + read_w(effective(output + 2)) * 2]);
 				else
 					tmp16 = read_w(effective(dtab + read_w(effective(output + 2)) * 2));
 				effective(output)[1] = tmp16 & 0x1f;
@@ -2900,26 +1424,26 @@ void dict_lookup(void)
 
 /* A0=findproperties(D0) [2b86], properties_ptr=[2b78] A0FE */
 
-void do_findprop(void)
+static void do_findprop(void)
 {
 	type16 tmp;
 
-	if ((version > 2) && ((read_reg(0, 1) & 0x3fff) > fp_size))
+	if ((emu_game.version > 2) && ((read_reg(0, 1) & 0x3fff) > emu_game.fp_size))
 	{
-		tmp = (type16)(((fp_size - (read_reg(0, 1) & 0x3fff)) ^ 0xffff) << 1);
+		tmp = (type16)(((emu_game.fp_size - (read_reg(0, 1) & 0x3fff)) ^ 0xffff) << 1);
 		tmp += fp_tab;
 		tmp = read_w(effective(tmp));
 	}
 	else
 	{
-		if (version < 2)
+		if (emu_game.version < 2)
 			write_reg(0, 2, read_reg(0, 2) & 0x7fff);
 		else
 			write_reg(0, 1, read_reg(0, 1) & 0x7fff);
 		tmp = (type16)read_reg(0, 1);
 	}
 	tmp &= 0x3fff;
-	write_reg(8 + 0, 2, tmp * 14 + properties);
+	write_reg(8 + 0, 2, tmp * 14 + emu_game.properties);
 }
 
 void write_string(void)
@@ -2930,7 +1454,7 @@ void write_string(void)
 	type16 ptr;
 	type32 offset;
 
-	if (!cflag)
+	if (!emu_cpu.cflag)
 	{
 		/* new string */
 		ptr = (type16)read_reg(0, 1);
@@ -2938,11 +1462,11 @@ void write_string(void)
 			offset = 0;
 		else
 		{
-			offset = read_w(&decode_table[0x100 + 2 * ptr]);
-			if (read_w(&decode_table[0x100]))
+			offset = read_w(&emu_game.decode_table[0x100 + 2 * ptr]);
+			if (read_w(&emu_game.decode_table[0x100]))
 			{
-				if (ptr >= read_w(&decode_table[0x100]))
-					offset += string_size;
+				if (ptr >= read_w(&emu_game.decode_table[0x100]))
+					offset += emu_game.string_size;
 			}
 		}
 		mask = 1;
@@ -2957,19 +1481,19 @@ void write_string(void)
 		c = 0;
 		while (c < 0x80)
 		{
-			if (offset >= string_size)
-				b = string2[offset - string_size];
+			if (offset >= emu_game.string_size)
+				b = emu_game.string2[offset - emu_game.string_size];
 			else
 			{
 				if (offset >= MAX_STRING_SIZE)
-					b = string3[offset - MAX_STRING_SIZE];
+					b = emu_game.string3[offset - MAX_STRING_SIZE];
 				else
-					b = string[offset];
+					b = emu_game.string[offset];
 			}
 			if (b & mask)
-				c = decode_table[0x80 + c];
+				c = emu_game.decode_table[0x80 + c];
 			else
-				c = decode_table[c];
+				c = emu_game.decode_table[c];
 			mask <<= 1;
 			if (!mask)
 			{
@@ -2982,23 +1506,23 @@ void write_string(void)
 			char_out(c);
 	}
 	while (c && ((c != 0x40) || (lastchar != 0x20)));
-	cflag = c ? 0xff : 0;
+	emu_cpu.cflag = c ? 0xff : 0;
 	if (c)
 	{
-		if (version == 5)
+		if (emu_game.version == 5)
 		{
 			/* The Amiga and Atari ST interpreters read one more
 			   character before they stop. */
 			c = 0;
 			while (c < 0x80)
 			{
-				if (offset >= string_size)
-					b = string2[offset - string_size];
+				if (offset >= emu_game.string_size)
+					b = emu_game.string2[offset - emu_game.string_size];
 				else if (offset >= MAX_STRING_SIZE)
-					b = string3[offset - MAX_STRING_SIZE];
+					b = emu_game.string3[offset - MAX_STRING_SIZE];
 				else
-					b = string[offset];
-				c = decode_table[(b & mask) ? 0x80 + c : c];
+					b = emu_game.string[offset];
+				c = emu_game.decode_table[(b & mask) ? 0x80 + c : c];
 				mask <<= 1;
 				if (!mask)
 				{
@@ -3010,6 +1534,12 @@ void write_string(void)
 		offset_bak = offset;
 		mask_bak = mask;
 	}
+}
+
+/* Say whether an undo was done. */
+void undo_report(type8 done)
+{
+	output_text(done ? undo_ok : undo_fail);
 }
 
 void output_number(type16 number)
@@ -3031,150 +1561,210 @@ type16 output_text(const type8* text)
 	return i;
 }
 
-type16s hint_input(void)
+
+/* A0E1: read a line from the keyboard to (A1), with the status in D1 (0
+   for a line, else the kind of request; see game_request()). */
+static void line_a_read_line(void)
 {
-	type8 c1, c2, c3;
+	type8 l1c;
+	type8s *str;
+	type16 tmp16;
+	type32 tmp32;
 
-	output_text(">>");
+	tmp32 = read_reg(8 + 1, 2);
+	str = (type8s*)effective(tmp32);
+	{
+		/* First the questions about the item lists and the picture */
+		type8 data[16], kind;
+
+		if ((kind = game_request(data, &tmp16)) != 0)
+		{
+			if (tmp16)
+				memcpy(str, data, tmp16);
+			write_reg(8 + 1, 2, tmp32 + tmp16);
+			write_reg(1, 2, kind);
+			return;
+		}
+	}
 	ms_flush();
-
+	rand_emu();
+	tmp16 = 0;
 	do
 	{
-		c1 = ms_getchar(0);
-	}
-	while (c1 == '\n');
-	if (c1 == 1)
-		return -1; /* New game loaded, abort hints */
-
-	c2 = ms_getchar(0);
-	if (c2 == 1)
-		return -1;
-
-	/* Get and discard any remaining characters */
-	c3 = c2;
-	while (c3 != '\n')
-	{
-		c3 = ms_getchar(0);
-		if (c3 == 1)
-			return -1;
-	}
-	ms_putchar('\n');
-
-	if ((c1 >= '0') && (c1 <= '9'))
-	{
-		type16 number = c1 - '0';
-		if ((c2 >= '0') && (c2 <= '9'))
-		{
-			number *= 10;
-			number += c2 - '0';
-		}
-		return number;
-	}
-
-	if ((c1 >= 'A') && (c1 <= 'Z'))
-		c1 = 'a' + (c1 - 'A');
-	if ((c1 >= 'a') && (c1 <= 'z'))
-	{
-		switch (c1)
-		{
-		case 'e':
-			return -2; /* End hints */
-		case 'n':
-			return -3; /* Next hint */
-		case 'p':
-			return -4; /* Show parent hint list */
-		}
-	}
-	return 0;
-}
-
-type16 show_hints_text(struct ms_hint* hint_list, type16 index)
-{
-	type16 i = 0, j = 0;
-	type16s input;
-	struct ms_hint* hint = hint_list+index;
-
-	while (1)
-	{
-		switch (hint->nodetype)
-		{
-
-		case 1: /* folders */
-			output_text("Hint categories:\n");
-			for (i = 0, j = 0; i < hint->elcount; i++)
-			{
-				output_number(i+1);
-				output_text(". ");
-				j += output_text(hint->content+j)+1;
-				ms_putchar('\n');
-			}
-			output_text("Enter hint category number, ");
-			if (hint->parent != 0xffff)
-				output_text("P for the parent hint menu, ");
-			output_text("or E to end hints.\n");
-
-			input = hint_input();
-			switch (input)
-			{
-			case -1: /* A new game is being loaded */
-				return 1;
-			case -2: /* End hints */
-				return 1;
-			case -4: /* Show parent hint list */
-				if (hint->parent != 0xffff)
-					return 0;
-			default:
-				if ((input > 0) && (input <= hint->elcount))
-				{
-					if (show_hints_text(hint_list,hint->links[input-1]) == 1)
-						return 1;
-				}
-				break;
-			}
+		l1c = ms_getchar(1);
+		if (request_code)
 			break;
-
-		case 2: /* hints */
-			if (i < hint->elcount)
+		if (!l1c)
+		{
+			l1c = ms_undo();
+			undo_report(l1c != 0);
+			if (!l1c)
 			{
-				output_number(i+1);
-				output_text(". ");
-				j += output_text(hint->content+j)+1;
-
-				if (i == hint->elcount-1)
-				{
-					output_text("\nNo more hints.\n");
-					return 0; /* Last hint */
-				}
-				else
-				{
-					output_text("\nEnter N for the next hint, ");
-					output_text("P for the parent hint menu, ");
-					output_text("or E to end hints.\n");
-				}
-
-				input = hint_input();
-				switch (input)
-				{
-				case -1: /* A new game is being loaded */
-					return 1;
-				case -2: /* End hints */
-					return 1;
-				case -3:
-					i++;
-					break;
-				case -4: /* Show parent hint list */
-					return 0;
-				}
+				tmp16 = 0;
+				str[tmp16++] = '\n';
+				l1c = '\n';
+				output_text("\n>");
 			}
 			else
-				return 0;
-			break;
+			{
+				ms_putchar('\n');
+				return;
+			}
+		}
+		else
+		{
+			if (l1c == 1)
+				return;
+			str[tmp16++] = l1c;
+#ifdef LOGGFX
+			out2("%c",l1c);
+#endif
 		}
 	}
-	return 0;
+	while (l1c != '\n' && tmp16 < 256);
+	if (request_code)
+	{
+		/* As the original interpreters do it: the data goes to
+		   (A1) with its last byte cleared, A1 is moved past it
+		   and D1 has the kind of request, where 0 is a line. */
+		if (request_length)
+		{
+			memcpy(str, request_data, request_length);
+			str[request_length - 1] = 0;
+		}
+		write_reg(8 + 1, 2, tmp32 + request_length);
+		write_reg(1, 2, request_code);
+		request_code = 0;
+		return;
+	}
+	write_reg(8 + 1, 2, tmp32 + tmp16 - 1);
+	if (tmp16 != 256 && tmp16 != 1)
+		write_reg(1, 1, 0);
+	else
+		write_reg(1, 1, 1);
 }
 
-void do_line_a(void)
+/* A0F9 [2a9e]: Z,D0 = Get_inventory_item(D0). */
+static void line_a_inventory_item(void)
+{
+	type8 l1c;
+	type16 ptr, ptr2, tmp16;
+
+	emu_cpu.zflag = 0;
+	ptr = (type16)read_reg(0, 1);
+	do
+	{
+		write_reg(0, 1, ptr);
+		do
+		{
+			do_findprop();
+			ptr2 = (type16)read_reg(8 + 0, 1);	/* object properties */
+			if ((effective(ptr2)[5]) & 1)
+				break;	/* is_described or so */
+			l1c = effective(ptr2)[6];	/* some_flags */
+			tmp16 = read_w(effective(ptr2 + 8));	/* parent_object */
+			if (!l1c)
+			{
+				/* ordinary object? */
+				if (!tmp16)
+					emu_cpu.zflag = 0xff;	/* return if parent()=player */
+				break;	/* otherwise try next */
+			}
+			if (l1c & 0xcc)
+				break;	/* skip worn, bodypart, room, hidden */
+			if (tmp16 == 0)
+			{
+				/* return if parent()=player? */
+				emu_cpu.zflag = 0xff;
+				break;
+			}
+			write_reg(0, 1, tmp16);	/* else look at parent() */
+		}
+		while (1);
+		ptr--;
+	}
+	while ((!emu_cpu.zflag) && ptr);
+	write_reg(0, 1, ptr + 1);
+}
+
+/* A0FA [2b18]: search the 14-byte entries from A0, counting D3 up to D4,
+   for one that starts with D2 (a byte, or with D5 a word of 14 bits). */
+static void line_a_search_table(void)
+{
+	type8 l1c;
+	type16 ptr;
+
+	ptr = (type16)read_reg(8, 1);
+	do
+	{
+		if (read_reg(5, 0))
+		{
+			l1c = ((type32)((read_w(effective(ptr)) & 0x3fff)) == read_reg(2, 1));
+		}
+		else
+		{
+			l1c = (effective(ptr)[0] == read_reg(2, 0));
+		}
+		if (read_reg(3, 1) == read_reg(4, 1))
+		{
+			emu_cpu.cflag = 0;
+			write_reg(8, 1, ptr);
+		}
+		else
+		{
+			write_reg(3, 1, read_reg(3, 1) + 1);
+			ptr += 0x0e;
+			if (l1c)
+			{
+				emu_cpu.cflag = 0xff;
+				write_reg(8, 1, ptr);
+			}
+		}
+	}
+	while ((!l1c) && (read_reg(3, 1) != read_reg(4, 1)));
+}
+
+/* A0FB [2bd1]: move A1 past D2 words of the dictionary. */
+static void line_a_skip_words(void)
+{
+	type16 ptr;
+
+	ptr = (type16)read_reg(8 + 1, 1);
+	do
+	{
+		if (emu_game.dict)
+			while (emu_game.dict[ptr++] < 0x80);
+		else
+			while (effective(ptr++)[0] < 0x80);
+		write_reg(2, 1, read_reg(2, 1) - 1);
+	}
+	while (read_reg(2, 1));
+	write_reg(8 + 1, 1, ptr);
+}
+
+/* A0FC [2c3b]: move A0 past D0 words of the dictionary, and A1 past as
+   many strings. */
+static void line_a_skip_word_pairs(void)
+{
+	type16 ptr, ptr2;
+
+	ptr = (type16)read_reg(8 + 0, 1);
+	ptr2 = (type16)read_reg(8 + 1, 1);
+	do
+	{
+		if (emu_game.dict)
+			while (emu_game.dict[ptr++] < 0x80);
+		else
+			while (effective(ptr++)[0] < 0x80);
+		while (effective(ptr2++)[0]);
+		write_reg(0, 1, read_reg(0, 1) - 1);
+	}
+	while (read_reg(0, 1));
+	write_reg(8 + 0, 1, ptr);
+	write_reg(8 + 1, 1, ptr2);
+}
+
+static void do_line_a(void)
 {
 	type8 l1c;
 	type8s *str;
@@ -3189,7 +1779,7 @@ void do_line_a(void)
 		out2("LINE A %d\n",byte2-0xdd);
  */
 #endif
-	if ((byte2 < 0xdd) || (version < 4 && byte2 < 0xe4) || (version < 2 && byte2 < 0xed))
+	if ((byte2 < 0xdd) || (emu_game.version < 4 && byte2 < 0xe4) || (emu_game.version < 2 && byte2 < 0xed))
 	{
 		ms_flush();	/* flush output-buffer */
 		rand_emu();	/* Increase game randomness */
@@ -3200,10 +1790,8 @@ void do_line_a(void)
 			write_reg(1, 2, l1c);	/* d1=getkey() */
 		else
 		{
-			if ((l1c = ms_undo()) != 0)
-				output_text(undo_ok);
-			else
-				output_text(undo_fail);
+			l1c = ms_undo();
+			undo_report(l1c != 0);
 			if (!l1c)
 				write_reg(1, 2, '\n');
 		}
@@ -3227,7 +1815,7 @@ void do_line_a(void)
 			/* Magnetic Windows: d1 = 2 or 3 says that the carried items or
 			   the room items window is out of date (d0 = the object that
 			   moved). */
-			if (version == 4 && (read_reg(1, 2) == 2 || read_reg(1, 2) == 3))
+			if (emu_game.version == 4 && (read_reg(1, 2) == 2 || read_reg(1, 2) == 3))
 			{
 				item_stale |= (type8)(read_reg(1, 2) == 2 ? 1 : 2);
 				ms_itemschanged((type8)(read_reg(1, 2) == 2 ?
@@ -3236,79 +1824,7 @@ void do_line_a(void)
 			break;
 
 		case 4:	/* A0E1 Read from keyboard to (A1), status in D1 (0 for ok) */
-			tmp32 = read_reg(8 + 1, 2);
-			str = (type8s*)effective(tmp32);
-			{
-				/* First the questions about the item lists and the picture */
-				type8 data[16], kind;
-
-				if ((kind = game_request(data, &tmp16)) != 0)
-				{
-					if (tmp16)
-						memcpy(str, data, tmp16);
-					write_reg(8 + 1, 2, tmp32 + tmp16);
-					write_reg(1, 2, kind);
-					break;
-				}
-			}
-			ms_flush();
-			rand_emu();
-			tmp16 = 0;
-			do
-			{
-				l1c = ms_getchar(1);
-				if (request_code)
-					break;
-				if (!l1c)
-				{
-					if ((l1c = ms_undo()) != 0)
-						output_text(undo_ok);
-					else
-						output_text(undo_fail);
-					if (!l1c)
-					{
-						tmp16 = 0;
-						str[tmp16++] = '\n';
-						l1c = '\n';
-						output_text("\n>");
-					}
-					else
-					{
-						ms_putchar('\n');
-						return;
-					}
-				}
-				else
-				{
-					if (l1c == 1)
-						return;
-					str[tmp16++] = l1c;
-#ifdef LOGGFX
-					out2("%c",l1c);
-#endif
-				}
-			}
-			while (l1c != '\n' && tmp16 < 256);
-			if (request_code)
-			{
-				/* As the original interpreters do it: the data goes to
-				   (A1) with its last byte cleared, A1 is moved past it
-				   and D1 has the kind of request, where 0 is a line. */
-				if (request_length)
-				{
-					memcpy(str, request_data, request_length);
-					str[request_length - 1] = 0;
-				}
-				write_reg(8 + 1, 2, tmp32 + request_length);
-				write_reg(1, 2, request_code);
-				request_code = 0;
-				break;
-			}
-			write_reg(8 + 1, 2, tmp32 + tmp16 - 1);
-			if (tmp16 != 256 && tmp16 != 1)
-				write_reg(1, 1, 0);
-			else
-				write_reg(1, 1, 1);
+			line_a_read_line();
 			break;
 
 		case 5:	/* A0E2 */
@@ -3318,7 +1834,7 @@ void do_line_a(void)
 		case 6:	/* A0E3 */
 			if (read_reg(1, 2) == 0)
 			{
-				if ((version < 4) || (read_reg(6, 2) == 0))
+				if ((emu_game.version < 4) || (read_reg(6, 2) == 0))
 					ms_showpic(0, 0);
 			}
 			/* printf("\nMoves: %u\n",read_reg(0,1)); */
@@ -3326,21 +1842,21 @@ void do_line_a(void)
 
 		case 7:	/* A0E4 sp+=4, RTS */
 			write_reg(8 + 7, 1, read_reg(8 + 7, 1) + 4);
-			pc = pop();
+			emu_cpu.pc = pop();
 			break;
 
 		case 8:	/* A0E5 set z, RTS */
 		case 9:	/* A0E6 clear z, RTS */
-			pc = pop();
-			zflag = (byte2 == 0xe5) ? 0xff : 0;
+			emu_cpu.pc = pop();
+			emu_cpu.zflag = (byte2 == 0xe5) ? 0xff : 0;
 			break;
 
 		case 10: /* A0E7 set z */
-			zflag = 0xff;
+			emu_cpu.zflag = 0xff;
 			break;
 
 		case 11: /* A0E8 clear z */
-			zflag = 0;
+			emu_cpu.zflag = 0;
 			break;
 
 		case 12: /* A0E9 [3083 - j] */
@@ -3348,7 +1864,7 @@ void do_line_a(void)
 			ptr2 = (type16)read_reg(8 + 1, 1);
 			do
 			{
-				l1c = dict[ptr2++];
+				l1c = emu_game.dict[ptr2++];
 				effective(ptr++)[0] = l1c;
 			}
 			while ((l1c & 0x80) == 0);
@@ -3362,7 +1878,7 @@ void do_line_a(void)
 			write_reg(3, 0, read_reg(1, 0));
 			do
 			{
-				l1c = dict[ptr++];
+				l1c = emu_game.dict[ptr++];
 				char_out(l1c);
 			}
 			while (l1c < 0x80);
@@ -3371,11 +1887,11 @@ void do_line_a(void)
 			break;
 
 		case 14: /* A0EB [3037 - j] */
-			dict[read_reg(8 + 1, 1)] = (type8)read_reg(1, 0);
+			emu_game.dict[read_reg(8 + 1, 1)] = (type8)read_reg(1, 0);
 			break;
 
 		case 15: /* A0EC */
-			write_reg(1, 0, dict[read_reg(8 + 1, 1)]);
+			write_reg(1, 0, emu_game.dict[read_reg(8 + 1, 1)]);
 			break;
 
 		case 16:
@@ -3389,7 +1905,7 @@ void do_line_a(void)
 			break;
 		case 19:
 			ms_showpic(read_reg(0, 0), (type8)read_reg(1, 0));	/* Do_picture(D0) A0F0 */
-			picture_shown = 1;
+			emu_room.picture_shown = 1;
 			break;
 		case 20:
 			ptr = (type16)read_reg(8 + 1, 1);	/* A1=nth_string(A1,D0) A0F1 */
@@ -3402,7 +1918,7 @@ void do_line_a(void)
 			break;
 
 		case 21: /* [2a43] A0F2 */
-			cflag = 0;
+			emu_cpu.cflag = 0;
 			write_reg(0, 1, read_reg(2, 1));
 			do_findprop();
 			ptr = (type16)read_reg(8 + 0, 1);
@@ -3410,12 +1926,12 @@ void do_line_a(void)
 			{
 				if (read_w(effective(ptr + 12)) & 0x3fff)
 				{
-					cflag = 0xff;
+					emu_cpu.cflag = 0xff;
 					break;
 				}
 				if (read_reg(2, 1) == (read_reg(4, 1) & 0x7fff))
 				{
-					cflag = 0xff;
+					emu_cpu.cflag = 0xff;
 					break;
 				}
 				ptr -= 0x0e;
@@ -3428,13 +1944,13 @@ void do_line_a(void)
 			break;
 
 		case 23: /* D7=Save_(filename A0) D1 bytes starting from A1  A0F4 */
-			str = (version < 4) ? (type8s*)effective(read_reg(8 + 0, 1)) : 0;
+			str = (emu_game.version < 4) ? (type8s*)effective(read_reg(8 + 0, 1)) : 0;
 			write_reg(7, 0, ms_save_file(str, effective(read_reg(8 + 1, 1)),
 				(type16)read_reg(1, 1)));
 			break;
 
 		case 24: /* D7=Load_(filename A0) D1 bytes starting from A1  A0F5 */
-			str = (version < 4) ? (type8s*)effective(read_reg(8 + 0, 1)) : 0;
+			str = (emu_game.version < 4) ? (type8s*)effective(read_reg(8 + 0, 1)) : 0;
 			l1c = ms_load_file(str, effective(read_reg(8 + 1, 1)),
 				(type16)read_reg(1, 1));
 			if (!l1c)
@@ -3458,119 +1974,35 @@ void do_line_a(void)
 			break;
 
 		case 28: /* Z,D0=Get_inventory_item(D0) [2a9e] A0F9 */
-			zflag = 0;
-			ptr = (type16)read_reg(0, 1);
-			do
-			{
-				write_reg(0, 1, ptr);
-				do
-				{
-					do_findprop();
-					ptr2 = (type16)read_reg(8 + 0, 1);	/* object properties */
-					if ((effective(ptr2)[5]) & 1)
-						break;	/* is_described or so */
-					l1c = effective(ptr2)[6];	/* some_flags */
-					tmp16 = read_w(effective(ptr2 + 8));	/* parent_object */
-					if (!l1c)
-					{
-						/* ordinary object? */
-						if (!tmp16)
-							zflag = 0xff;	/* return if parent()=player */
-						break;	/* otherwise try next */
-					}
-					if (l1c & 0xcc)
-						break;	/* skip worn, bodypart, room, hidden */
-					if (tmp16 == 0)
-					{
-						/* return if parent()=player? */
-						zflag = 0xff;
-						break;
-					}
-					write_reg(0, 1, tmp16);	/* else look at parent() */
-				}
-				while (1);
-				ptr--;
-			}
-			while ((!zflag) && ptr);
-			write_reg(0, 1, ptr + 1);
+			line_a_inventory_item();
 			break;
 
 		case 29: /* [2b18] A0FA */
-			ptr = (type16)read_reg(8, 1);
-			do
-			{
-				if (read_reg(5, 0))
-				{
-					l1c = ((type32)((read_w(effective(ptr)) & 0x3fff)) == read_reg(2, 1));
-				}
-				else
-				{
-					l1c = (effective(ptr)[0] == read_reg(2, 0));
-				}
-				if (read_reg(3, 1) == read_reg(4, 1))
-				{
-					cflag = 0;
-					write_reg(8, 1, ptr);
-				}
-				else
-				{
-					write_reg(3, 1, read_reg(3, 1) + 1);
-					ptr += 0x0e;
-					if (l1c)
-					{
-						cflag = 0xff;
-						write_reg(8, 1, ptr);
-					}
-				}
-			}
-			while ((!l1c) && (read_reg(3, 1) != read_reg(4, 1)));
+			line_a_search_table();
 			break;
 
 		case 30: /* [2bd1] A0FB */
-			ptr = (type16)read_reg(8 + 1, 1);
-			do
-			{
-				if (dict)
-					while (dict[ptr++] < 0x80);
-				else
-					while (effective(ptr++)[0] < 0x80);
-				write_reg(2, 1, read_reg(2, 1) - 1);
-			}
-			while (read_reg(2, 1));
-			write_reg(8 + 1, 1, ptr);
+			line_a_skip_words();
 			break;
 
 		case 31: /* [2c3b] A0FC */
-			ptr = (type16)read_reg(8 + 0, 1);
-			ptr2 = (type16)read_reg(8 + 1, 1);
-			do
-			{
-				if (dict)
-					while (dict[ptr++] < 0x80);
-				else
-					while (effective(ptr++)[0] < 0x80);
-				while (effective(ptr2++)[0]);
-				write_reg(0, 1, read_reg(0, 1) - 1);
-			}
-			while (read_reg(0, 1));
-			write_reg(8 + 0, 1, ptr);
-			write_reg(8 + 1, 1, ptr2);
+			line_a_skip_word_pairs();
 			break;
 
 		case 32: /* Set properties pointer from A0 [2b7b] A0FD */
-			properties = (type16)read_reg(8 + 0, 1);
-			if (version > 0)
+			emu_game.properties = (type16)read_reg(8 + 0, 1);
+			if (emu_game.version > 0)
 				fl_sub = (type16)read_reg(8 + 3, 1);
-			if (version > 1)
+			if (emu_game.version > 1)
 			{
 				fl_tab = (type16)read_reg(8 + 5, 1);
 				fl_size = (type16)read_reg(7, 1) + 1;
 				/* A3 [routine], A5 [table] and D7 [table-size] */
 			}
-			if (version > 2)
+			if (emu_game.version > 2)
 			{
 				fp_tab = (type16)read_reg(8 + 6, 1);
-				fp_size = (type16)read_reg(6, 1);
+				emu_game.fp_size = (type16)read_reg(6, 1);
 			}
 			break;
 
@@ -3592,50 +2024,50 @@ void command_packet(type32 a1reg)
 {
 	type8 dtype;
 
-	if (a1reg + 5 >= mem_size)
+	if (a1reg + 5 >= emu_game.mem_size)
 		return;
-	dtype = (code+a1reg+2)[0];
+	dtype = (emu_game.code+a1reg+2)[0];
 
 	switch (dtype)
 	{
 	case 7: /* Picture */
 #ifdef LOGGFX
-		out2("PICTURE IS %s\n", code + a1reg + 3);
+		out2("PICTURE IS %s\n", emu_game.code + a1reg + 3);
 #endif
 		/* gfx mode = normal, df is not called if graphics are off */
 		ms_showpic(a1reg + 3, 2);
-		picture_shown = 1;
+		emu_room.picture_shown = 1;
 		break;
 
 	case 3: /* Exits: room, count, then pairs of direction and
 	           the room it leads to */
 		{
-			type8 count = (code+a1reg+4)[0];
+			type8 count = (emu_game.code+a1reg+4)[0];
 			if (count > 2 * MS_DIR_COUNT)
 				count = 2 * MS_DIR_COUNT;
-			if (a1reg + 5 + 2 * (type32)count < mem_size)
+			if (a1reg + 5 + 2 * (type32)count < emu_game.mem_size)
 			{
-				exits_last.have = 1;
-				exits_last.room = (code+a1reg+3)[0];
-				exits_last.count = count;
-				memcpy(exits_last.data, code + a1reg + 5, 2 * (size_t)count + 1);
+				emu_room.exits_last.have = 1;
+				emu_room.exits_last.room = (emu_game.code+a1reg+3)[0];
+				emu_room.exits_last.count = count;
+				memcpy(emu_room.exits_last.data, emu_game.code + a1reg + 5, 2 * (size_t)count + 1);
 				/* A room entered that has a picture */
-				if (exits_last.room != picture_room)
-					picture_wanted = (code+a1reg+5)[2 * count] ? exits_last.room : 0;
-				picture_room = exits_last.room;
-				room_exits_report(code + a1reg + 5, count, exits_last.room);
+				if (emu_room.exits_last.room != emu_room.picture_room)
+					emu_room.picture_wanted = (emu_game.code+a1reg+5)[2 * count] ? emu_room.exits_last.room : 0;
+				emu_room.picture_room = emu_room.exits_last.room;
+				room_exits_report(emu_game.code + a1reg + 5, count, emu_room.exits_last.room);
 			}
-			ms_exits(code + a1reg + 5, count, (code+a1reg+3)[0]);
+			ms_exits(emu_game.code + a1reg + 5, count, (emu_game.code+a1reg+3)[0]);
 		}
 		break;
 
 	case 1: /* A room's exits for the map, laid out as in 3 */
 		{
-			type8 count = (code+a1reg+4)[0];
+			type8 count = (emu_game.code+a1reg+4)[0];
 			if (count > 2 * MS_DIR_COUNT)
 				count = 2 * MS_DIR_COUNT;
-			if (a1reg + 5 + 2 * (type32)count < mem_size)
-				room_exits_report(code + a1reg + 5, count, (code+a1reg+3)[0]);
+			if (a1reg + 5 + 2 * (type32)count < emu_game.mem_size)
+				room_exits_report(emu_game.code + a1reg + 5, count, (emu_game.code+a1reg+3)[0]);
 		}
 		break;
 
@@ -3644,45 +2076,39 @@ void command_packet(type32 a1reg)
 		break;
 
 	case 8: /* A thing of the list: the object, then the name of its icon */
-		item_packet(0, read_w(code + a1reg + 4), code + a1reg + 6);
+		item_packet(0, read_w(emu_game.code + a1reg + 4), emu_game.code + a1reg + 6);
 		break;
 
 	case 10: /* Open window commands */
-		switch ((code+a1reg+3)[0])
+		switch ((emu_game.code+a1reg+3)[0])
 		{
 		case 4: /* Help/Hints */
-			if (hints != 0)
-			{
-				if (ms_showhints(hints) == 0)
-					show_hints_text(hints,0);
-			}
-			else
-				output_text(no_hints);
+			hints_show();
 			break;
 		case 0: /* Carried items */
 		case 1: /* Room items */
 		case 2: /* Map */
 		case 3: /* Compass */
-			if (!ms_openwindow((code+a1reg+3)[0]))
+			if (!ms_openwindow((emu_game.code+a1reg+3)[0]))
 				output_text(not_supported);
 			break;
 		}
 		break;
 
 	case 13: /* Music */
-		switch ((code+a1reg+3)[0])
+		switch ((emu_game.code+a1reg+3)[0])
 		{
 		case 0: /* stop music */
 			ms_playmusic(0,0,0);
 			break;
 		default: /* play music */
 #ifdef LOGSND
-			out2("MUSIC IS %s\n", code + a1reg + 3);
+			out2("MUSIC IS %s\n", emu_game.code + a1reg + 3);
 #endif
 			{
 				type32 length = 0;
 				type16 tempo = 0;
-				type8* midi = sound_extract(code + a1reg + 3,&length,&tempo);
+				type8* midi = sound_extract(emu_game.code + a1reg + 3,&length,&tempo);
 				if (midi != NULL)
 					ms_playmusic(midi,length,tempo);
 			}
@@ -3692,39 +2118,17 @@ void command_packet(type32 a1reg)
 	}
 }
 
-type8 ms_rungame(void)
-{
-	type8 l1c;
-	type16 ptr;
-	type32 tmp32;
-#ifdef LOGEMU
-	static int stat = 0;
-#endif
-
-	if (!running)
-		return running;
-	if (version == 5)
-		return native_run();
-	if (pc == undo_pc)
-		save_undo();
-
-#ifdef LOGEMU
-	if (pc == 0x0000)
-		stat = 0;
-	if (stat)
-	{
-		log_status();
-		fflush(dbg_log);
-	}
-
-	fprintf(dbg_log, "%.8X: ", pc);
-#endif
-	i_count++;
-	read_word();
-	switch (byte1 >> 1)
-	{
+/* The instructions, in groups by the high four bits of the first byte of
+   the opcode as the comments of upstream's single switch had them; each
+   group's cases are on the high seven bits. */
 
 /* 00-0F */
+static void ops_00_0f(void)
+{
+	type8 l1c;
+
+	switch (byte1 >> 1)
+	{
 	case 0x00:
 		if (byte1 == 0x00)
 		{
@@ -3732,24 +2136,20 @@ type8 ms_rungame(void)
 			{
 				/* OR immediate to CCR (30D9) */
 				read_word();
-#ifdef LOGEMU
-				out("or_ccr #%.2x", byte2);
-#endif
+				LOG(("or_ccr #%.2x", byte2));
 				if (byte2 & 0x01)
-					cflag = 0xff;
+					emu_cpu.cflag = 0xff;
 				if (byte2 & 0x02)
-					vflag = 0xff;
+					emu_cpu.vflag = 0xff;
 				if (byte2 & 0x04)
-					zflag = 0xff;
+					emu_cpu.zflag = 0xff;
 				if (byte2 & 0x08)
-					nflag = 0xff;
+					emu_cpu.nflag = 0xff;
 			}
 			else
 			{
 				/* OR [27df] */
-#ifdef LOGEMU
-				out("or");
-#endif
+				LOG(("or"));
 				get_arg();
 				do_or();
 			}
@@ -3765,24 +2165,20 @@ type8 ms_rungame(void)
 			{
 				/* AND immediate to CCR */
 				read_word();
-#ifdef LOGEMU
-				out("and_ccr #%.2x", byte2);
-#endif
+				LOG(("and_ccr #%.2x", byte2));
 				if (!(byte2 & 0x01))
-					cflag = 0;
+					emu_cpu.cflag = 0;
 				if (!(byte2 & 0x02))
-					vflag = 0;
+					emu_cpu.vflag = 0;
 				if (!(byte2 & 0x04))
-					zflag = 0;
+					emu_cpu.zflag = 0;
 				if (!(byte2 & 0x08))
-					nflag = 0;
+					emu_cpu.nflag = 0;
 			}
 			else
 			{
 				/* AND */
-#ifdef LOGEMU
-				out("and");
-#endif
+				LOG(("and"));
 				get_arg();
 				do_and();
 			}
@@ -3795,9 +2191,7 @@ type8 ms_rungame(void)
 		if (byte1 == 0x04)
 		{
 			/* SUB */
-#ifdef LOGEMU
-			out("sub");
-#endif
+			LOG(("sub"));
 			get_arg();
 			do_sub(0);
 		}
@@ -3809,9 +2203,7 @@ type8 ms_rungame(void)
 		if (byte1 == 0x06)
 		{
 			/* ADD */
-#ifdef LOGEMU
-			out("addi");
-#endif
+			LOG(("addi"));
 			get_arg();
 			do_add(0);
 		}
@@ -3824,8 +2216,8 @@ type8 ms_rungame(void)
 		{
 			/* bit operations (immediate) */
 			set_info((type8)(byte2 & 0x3f));
-			l1c = (effective(pc))[1];
-			pc += 2;
+			l1c = (effective(emu_cpu.pc))[1];
+			emu_cpu.pc += 2;
 			set_arg1();
 			do_bop(byte2, l1c);
 		}
@@ -3840,24 +2232,20 @@ type8 ms_rungame(void)
 			{
 				/* EOR immediate to CCR */
 				read_word();
-#ifdef LOGEMU
-				out("eor_ccr #%.2X", byte2);
-#endif
+				LOG(("eor_ccr #%.2X", byte2));
 				if (byte2 & 0x01)
-					cflag ^= 0xff;
+					emu_cpu.cflag ^= 0xff;
 				if (byte2 & 0x02)
-					vflag ^= 0xff;
+					emu_cpu.vflag ^= 0xff;
 				if (byte2 & 0x04)
-					zflag ^= 0xff;
+					emu_cpu.zflag ^= 0xff;
 				if (byte2 & 0x08)
-					nflag ^= 0xff;
+					emu_cpu.nflag ^= 0xff;
 			}
 			else
 			{
 				/* EOR */
-#ifdef LOGEMU
-				out("eor");
-#endif
+				LOG(("eor"));
 				get_arg();
 				do_eor();
 			}
@@ -3870,9 +2258,7 @@ type8 ms_rungame(void)
 		if (byte1 == 0x0c)
 		{
 			/* CMP */
-#ifdef LOGEMU
-			out("cmp");
-#endif
+			LOG(("cmp"));
 			get_arg();
 			do_cmp();
 		}
@@ -3884,13 +2270,23 @@ type8 ms_rungame(void)
 		check_btst();
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* 10-1F [3327] MOVE.B */
+static void ops_10_1f(void)
+{
+	type8 l1c;
+
+	switch (byte1 >> 1)
+	{
 	case 0x08: case 0x09: case 0x0a: case 0x0b:
 	case 0x0c: case 0x0d: case 0x0e: case 0x0f:
 
-#ifdef LOGEMU
-		out("move.b");
-#endif
+		LOG(("move.b"));
 		set_info((type8)(byte2 & 0x3f));
 		set_arg1();
 		swap_args();
@@ -3900,13 +2296,23 @@ type8 ms_rungame(void)
 		do_move();
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* 20-2F [32d1] MOVE.L */
+static void ops_20_2f(void)
+{
+	type8 l1c;
+
+	switch (byte1 >> 1)
+	{
 	case 0x10: case 0x11: case 0x12: case 0x13:
 	case 0x14: case 0x15: case 0x16: case 0x17:
 
-#ifdef LOGEMU
-		out("move.l");
-#endif
+		LOG(("move.l"));
 		set_info((type8)((byte2 & 0x3f) | 0x80));
 		set_arg1();
 		swap_args();
@@ -3916,13 +2322,23 @@ type8 ms_rungame(void)
 		do_move();
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* 30-3F [3327] MOVE.W */
+static void ops_30_3f(void)
+{
+	type8 l1c;
+
+	switch (byte1 >> 1)
+	{
 	case 0x18: case 0x19: case 0x1a: case 0x1b:
 	case 0x1c: case 0x1d: case 0x1e: case 0x1f:
 
-#ifdef LOGEMU
-		out("move.w");
-#endif
+		LOG(("move.w"));
 		set_info((type8)((byte2 & 0x3f) | 0x40));
 		set_arg1();
 		swap_args();
@@ -3932,8 +2348,19 @@ type8 ms_rungame(void)
 		do_move();
 		break;
 
-/* 40-4F various commands */
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
 
+/* 40-4F various commands */
+static void ops_40_4f(void)
+{
+	type32 tmp32;
+
+	switch (byte1 >> 1)
+	{
 	case 0x20:
 		if (byte1 == 0x40)
 		{
@@ -3955,9 +2382,7 @@ type8 ms_rungame(void)
 			else
 			{
 				/* CLR */
-#ifdef LOGEMU
-				out("clr");
-#endif
+				LOG(("clr"));
 				set_info(byte2);
 				set_arg1();
 				if (opsize == 0)
@@ -3966,8 +2391,8 @@ type8 ms_rungame(void)
 					write_w(arg1, 0);
 				if (opsize == 2)
 					write_l(arg1, 0);
-				nflag = cflag = 0;
-				zflag = 0xff;
+				emu_cpu.nflag = emu_cpu.cflag = 0;
+				emu_cpu.zflag = 0xff;
 			}
 		}
 		else
@@ -3981,46 +2406,42 @@ type8 ms_rungame(void)
 			if ((byte2 & 0xc0) == 0xc0)
 			{
 				/* MOVE to CCR */
-#ifdef LOGEMU
-				out("move_ccr");
-#endif
-				zflag = nflag = cflag = vflag = 0;
+				LOG(("move_ccr"));
+				emu_cpu.zflag = emu_cpu.nflag = emu_cpu.cflag = emu_cpu.vflag = 0;
 				set_info((type8)(byte2 & 0x7f));
 				set_arg1();
 				byte2 = arg1[1];
 				if (byte2 & 0x01)
-					cflag = 0xff;
+					emu_cpu.cflag = 0xff;
 				if (byte2 & 0x02)
-					vflag = 0xff;
+					emu_cpu.vflag = 0xff;
 				if (byte2 & 0x04)
-					zflag = 0xff;
+					emu_cpu.zflag = 0xff;
 				if (byte2 & 0x08)
-					nflag = 0xff;
+					emu_cpu.nflag = 0xff;
 			}
 			else
 			{
-#ifdef LOGEMU
-				out("neg");
-#endif
+				LOG(("neg"));
 				set_info(byte2);	/* NEG */
 				set_arg1();
-				cflag = 0xff;
+				emu_cpu.cflag = 0xff;
 				if (opsize == 0)
 				{
 					arg1[0] = (-arg1[0]);
-					cflag = arg1[0] ? 0xff : 0;
+					emu_cpu.cflag = arg1[0] ? 0xff : 0;
 				}
 				if (opsize == 1)
 				{
 					write_w(arg1, (type16)(-1 * read_w(arg1)));
-					cflag = read_w(arg1) ? 0xff : 0;
+					emu_cpu.cflag = read_w(arg1) ? 0xff : 0;
 				}
 				if (opsize == 2)
 				{
 					write_l(arg1, -1 * read_l(arg1));
-					cflag = read_l(arg1) ? 0xff : 0;
+					emu_cpu.cflag = read_l(arg1) ? 0xff : 0;
 				}
-				vflag = 0;
+				emu_cpu.vflag = 0;
 				set_flags();
 			}
 		}
@@ -4037,9 +2458,7 @@ type8 ms_rungame(void)
 			}
 			else
 			{
-#ifdef LOGEMU
-				out("not");
-#endif
+				LOG(("not"));
 				set_info(byte2);	/* NOT */
 				set_arg1();
 				tmparg[0] = tmparg[1] = tmparg[2] = tmparg[3] = 0xff;
@@ -4056,9 +2475,7 @@ type8 ms_rungame(void)
 		{
 			if ((byte2 & 0xf8) == 0x40)
 			{
-#ifdef LOGEMU
-				out("swap");
-#endif
+				LOG(("swap"));
 				opsize = 2;	/* SWAP */
 				admode = 0;
 				regnr = byte2 & 0x07;
@@ -4070,9 +2487,7 @@ type8 ms_rungame(void)
 			}
 			else if ((byte2 & 0xf8) == 0x80)
 			{
-#ifdef LOGEMU
-				out("ext.w");
-#endif
+				LOG(("ext.w"));
 				opsize = 1;	/* EXT.W */
 				admode = 0;
 				regnr = byte2 & 0x07;
@@ -4085,9 +2500,7 @@ type8 ms_rungame(void)
 			}
 			else if ((byte2 & 0xf8) == 0xc0)
 			{
-#ifdef LOGEMU
-				out("ext.l");
-#endif
+				LOG(("ext.l"));
 				opsize = 2;	/* EXT.L */
 				admode = 0;
 				regnr = byte2 & 0x07;
@@ -4100,9 +2513,7 @@ type8 ms_rungame(void)
 			}
 			else if ((byte2 & 0xc0) == 0x40)
 			{
-#ifdef LOGEMU
-				out("pea");
-#endif
+				LOG(("pea"));
 				set_info((type8)((byte2 & 0x3f) | 0x80));	/* PEA */
 				set_arg1();
 				if (is_reversible)
@@ -4129,12 +2540,10 @@ type8 ms_rungame(void)
 			}
 			else
 			{
-#ifdef LOGEMU
-				out("tst");
-#endif
+				LOG(("tst"));
 				set_info(byte2);
 				set_arg1();
-				cflag = vflag = 0;
+				emu_cpu.cflag = emu_cpu.vflag = 0;
 				set_flags();
 			}
 		}
@@ -4156,41 +2565,33 @@ type8 ms_rungame(void)
 			if (byte2 == 0x75)
 			{
 				/* RTS */
-#ifdef LOGEMU
-				out("rts\n");
-#endif
-				pc = pop();
+				LOG(("rts\n"));
+				emu_cpu.pc = pop();
 			}
 			else if (byte2 == 0x71)
 			{
 				/* NOP */
-#ifdef LOGEMU
-				out("nop");
-#endif
+				LOG(("nop"));
 			}
 			else if ((byte2 & 0xc0) == 0xc0)
 			{
 				/* indir JMP */
-#ifdef LOGEMU
-				out("jmp");
-#endif
+				LOG(("jmp"));
 				set_info((type8)(byte2 | 0xc0));
 				set_arg1();
 				if (is_reversible)
-					pc = arg1i;
+					emu_cpu.pc = arg1i;
 				else
 					ms_fatal("illegal addressing mode for JMP");
 			}
 			else if ((byte2 & 0xc0) == 0x80)
 			{
-#ifdef LOGEMU
-				out("jsr");
-#endif
+				LOG(("jsr"));
 				set_info((type8)(byte2 | 0xc0));		/* indir JSR */
 				set_arg1();
-				push(pc);
+				push(emu_cpu.pc);
 				if (is_reversible)
-					pc = arg1i;
+					emu_cpu.pc = arg1i;
 				else
 					ms_fatal("illegal addressing mode for JSR");
 			}
@@ -4203,7 +2604,19 @@ type8 ms_rungame(void)
 			check_lea();	/* LEA */
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* 50-5F [2ed5] ADDQ/SUBQ/Scc/DBcc */
+static void ops_50_5f(void)
+{
+	type8 l1c;
+
+	switch (byte1 >> 1)
+	{
 	case 0x28: case 0x29: case 0x2a: case 0x2b:
 	case 0x2c: case 0x2d: case 0x2e: case 0x2f:
 
@@ -4214,27 +2627,23 @@ type8 ms_rungame(void)
 			if (admode == 1)
 			{
 				/* DBcc */
-#ifdef LOGEMU
-				out("dbcc");
-#endif
+				LOG(("dbcc"));
 				if (condition(byte1) == 0)
 				{
-					arg1 = (arg1 - (type8 *) areg) + (type8 *) dreg - 1;
+					arg1 = (arg1 - (type8 *) emu_cpu.areg) + (type8 *) emu_cpu.dreg - 1;
 					write_w(arg1, (type16)(read_w(arg1) - 1));
 					if (read_w(arg1) != 0xffff)
 						branch(0);
 					else
-						pc += 2;
+						emu_cpu.pc += 2;
 				}
 				else
-					pc += 2;
+					emu_cpu.pc += 2;
 			}
 			else
 			{
 				/* Scc */
-#ifdef LOGEMU
-				out("scc");
-#endif
+				LOG(("scc"));
 				arg1[0] = condition(byte1) ? 0xff : 0;
 			}
 		}
@@ -4265,35 +2674,38 @@ type8 ms_rungame(void)
 #endif
 				if ((byte1 & 0x01) == 1)
 				{
-#ifdef LOGEMU
-					out("subq #%.8X", outnum);
-#endif
+					LOG(("subq #%.8X", outnum));
 					do_sub(0);	/* SUBQ */
 				}
 				else
 				{
-#ifdef LOGEMU
-					out("addq #%.8X", outnum);
-#endif
+					LOG(("addq #%.8X", outnum));
 					do_add(0);	/* ADDQ */
 				}
 			}
 		}
 		break;
 
-/* 60-6F [26ba] Bcc */
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
 
+/* 60-6F [26ba] Bcc */
+static void ops_60_6f(void)
+{
+	switch (byte1 >> 1)
+	{
 	case 0x30:
 		if (byte1 == 0x61)
 		{
 			/* BRA, BSR */
-#ifdef LOGEMU
-			out("bsr");
-#endif
+			LOG(("bsr"));
 			if (byte2 == 0)
-				push(pc + 2);
+				push(emu_cpu.pc + 2);
 			else
-				push(pc);
+				push(emu_cpu.pc);
 		}
 #ifdef LOGEMU
 		else
@@ -4312,38 +2724,52 @@ type8 ms_rungame(void)
 
 		if (condition(byte1) == 0)
 		{
-#ifdef LOGEMU
-			out("beq.s");
-#endif
+			LOG(("beq.s"));
 			if (byte2 == 0)
-				pc += 2;
+				emu_cpu.pc += 2;
 		}
 		else
 		{
-#ifdef LOGEMU
-			out("bra");
-#endif
+			LOG(("bra"));
 			branch(byte2);
 		}
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* 70-7F [260a] MOVEQ */
+static void ops_70_7f(void)
+{
+	switch (byte1 >> 1)
+	{
 	case 0x38: case 0x39: case 0x3a: case 0x3b:
 	case 0x3c: case 0x3d: case 0x3e: case 0x3f:
 
-#ifdef LOGEMU
-		out("moveq");
-#endif
-		arg1 = (type8 *) & dreg[byte1 >> 1 & 0x07];
+		LOG(("moveq"));
+		arg1 = (type8 *) & emu_cpu.dreg[byte1 >> 1 & 0x07];
 		if (byte2 > 127)
-			nflag = arg1[0] = arg1[1] = arg1[2] = 0xff;
+			emu_cpu.nflag = arg1[0] = arg1[1] = arg1[2] = 0xff;
 		else
-			nflag = arg1[0] = arg1[1] = arg1[2] = 0;
+			emu_cpu.nflag = arg1[0] = arg1[1] = arg1[2] = 0;
 		arg1[3] = byte2;
-		zflag = byte2 ? 0 : 0xff;
+		emu_cpu.zflag = byte2 ? 0 : 0xff;
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* 80-8F [2f36] */
+static void ops_80_8f(void)
+{
+	switch (byte1 >> 1)
+	{
 	case 0x40: case 0x41: case 0x42: case 0x43:
 	case 0x44: case 0x45: case 0x46: case 0x47:
 
@@ -4357,9 +2783,7 @@ type8 ms_rungame(void)
 		}
 		else
 		{
-#ifdef LOGEMU
-			out("or?");
-#endif
+			LOG(("or?"));
 			set_info(byte2);
 			set_arg1();
 			set_arg2(1, byte1);
@@ -4369,13 +2793,21 @@ type8 ms_rungame(void)
 		}
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* 90-9F [3005] SUB */
+static void ops_90_9f(void)
+{
+	switch (byte1 >> 1)
+	{
 	case 0x48: case 0x49: case 0x4a: case 0x4b:
 	case 0x4c: case 0x4d: case 0x4e: case 0x4f:
 
-#ifdef LOGEMU
-		out("sub");
-#endif
+		LOG(("sub"));
 		quick_flag = 0;
 		if ((byte2 & 0xc0) == 0xc0)
 		{
@@ -4399,30 +2831,33 @@ type8 ms_rungame(void)
 		}
 		break;
 
-/* A0-AF various special commands [LINE_A] */
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
 
+/* A0-AF various special commands [LINE_A] */
+static void ops_a0_af(void)
+{
+	switch (byte1 >> 1)
+	{
 	case 0x50: case 0x56: case 0x57:		/* [2521] */
 		do_line_a();
-#ifdef LOGEMU
-		out("LINE_A A0%.2X", byte2);
-#endif
+		LOG(("LINE_A A0%.2X", byte2));
 		break;
 
 	case 0x51:
-#ifdef LOGEMU
-		out("rts\n");
-#endif
-		pc = pop();	/* RTS */
+		LOG(("rts\n"));
+		emu_cpu.pc = pop();	/* RTS */
 		break;
 
 	case 0x52:
-#ifdef LOGEMU
-		out("bsr");
-#endif
+		LOG(("bsr"));
 		if (byte2 == 0)
-			push(pc + 2);	/* BSR */
+			push(emu_cpu.pc + 2);	/* BSR */
 		else
-			push(pc);
+			push(emu_cpu.pc);
 		branch(byte2);
 		break;
 
@@ -4434,12 +2869,10 @@ type8 ms_rungame(void)
 		}
 		else
 		{
-#ifdef LOGEMU
-			out("tst");
-#endif
+			LOG(("tst"));
 			set_info(byte2);
 			set_arg1();
-			cflag = vflag = 0;
+			emu_cpu.cflag = emu_cpu.vflag = 0;
 			set_flags();
 		}
 		break;
@@ -4452,15 +2885,23 @@ type8 ms_rungame(void)
 		check_movem2();
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* B0-BF [2fe4] */
+static void ops_b0_bf(void)
+{
+	switch (byte1 >> 1)
+	{
 	case 0x58: case 0x59: case 0x5a: case 0x5b:
 	case 0x5c: case 0x5d: case 0x5e: case 0x5f:
 
 		if ((byte2 & 0xc0) == 0xc0)
 		{
-#ifdef LOGEMU
-			out("cmp");
-#endif
+			LOG(("cmp"));
 			if ((byte1 & 0x01) == 1)
 				set_info((type8)(byte2 & 0xbf));
 			else
@@ -4474,9 +2915,7 @@ type8 ms_rungame(void)
 		{
 			if ((byte1 & 0x01) == 0)
 			{
-#ifdef LOGEMU
-				out("cmp");
-#endif
+				LOG(("cmp"));
 				set_info(byte2);
 				set_arg1();
 				set_arg2(1, byte1);
@@ -4485,9 +2924,7 @@ type8 ms_rungame(void)
 			}
 			else
 			{
-#ifdef LOGEMU
-				out("eor");
-#endif
+				LOG(("eor"));
 				set_info(byte2);
 				set_arg1();
 				set_arg2(1, byte1);
@@ -4496,7 +2933,19 @@ type8 ms_rungame(void)
 		}
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* C0-CF [2f52] EXG, AND */
+static void ops_c0_cf(void)
+{
+	type32 tmp32;
+
+	switch (byte1 >> 1)
+	{
 	case 0x60: case 0x61: case 0x62: case 0x63:
 	case 0x64: case 0x65: case 0x66: case 0x67:
 
@@ -4509,9 +2958,7 @@ type8 ms_rungame(void)
 			else
 			{
 				/* AND */
-#ifdef LOGEMU
-				out("and");
-#endif
+				LOG(("and"));
 				set_info(byte2);
 				set_arg1();
 				set_arg2(1, byte1);
@@ -4524,9 +2971,7 @@ type8 ms_rungame(void)
 		{
 			if ((byte2 & 0xf8) == 0x40)
 			{
-#ifdef LOGEMU
-				out("exg (dx)");
-#endif
+				LOG(("exg (dx)"));
 				opsize = 2;	/* EXG Dx,Dx */
 				set_arg2(1, (type8)(byte2 << 1));
 				swap_args();
@@ -4538,9 +2983,7 @@ type8 ms_rungame(void)
 			else if ((byte2 & 0xf8) == 0x48)
 			{
 				opsize = 2;	/* EXG Ax,Ax */
-#ifdef LOGEMU
-				out("exg (ax)");
-#endif
+				LOG(("exg (ax)"));
 				set_arg2(0, (type8)(byte2 << 1));
 				swap_args();
 				set_arg2(0, byte1);
@@ -4551,9 +2994,7 @@ type8 ms_rungame(void)
 			else if ((byte2 & 0xf8) == 0x88)
 			{
 				opsize = 2;	/* EXG Dx,Ax */
-#ifdef LOGEMU
-				out("exg (dx,ax)");
-#endif
+				LOG(("exg (dx,ax)"));
 				set_arg2(0, (type8)(byte2 << 1));
 				swap_args();
 				set_arg2(1, byte1);
@@ -4580,13 +3021,21 @@ type8 ms_rungame(void)
 		}
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* D0-DF [2fc8] ADD */
+static void ops_d0_df(void)
+{
+	switch (byte1 >> 1)
+	{
 	case 0x68: case 0x69: case 0x6a: case 0x6b:
 	case 0x6c: case 0x6d: case 0x6e: case 0x6f:
 
-#ifdef LOGEMU
-		out("add");
-#endif
+		LOG(("add"));
 		quick_flag = 0;
 		if ((byte2 & 0xc0) == 0xc0)
 		{
@@ -4610,13 +3059,23 @@ type8 ms_rungame(void)
 		}
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* E0-EF [3479] LSR ASL ROR ROL */
+static void ops_e0_ef(void)
+{
+	type8 l1c;
+
+	switch (byte1 >> 1)
+	{
 	case 0x70: case 0x71: case 0x72: case 0x73:
 	case 0x74: case 0x75: case 0x76: case 0x77:
 
-#ifdef LOGEMU
-		out("lsr,asl,ror,rol");
-#endif
+		LOG(("lsr,asl,ror,rol"));
 		if ((byte2 & 0xc0) == 0xc0)
 		{
 			set_info((type8)(byte2 & 0xbf));		/* OP Dx */
@@ -4648,23 +3107,23 @@ type8 ms_rungame(void)
 			{
 				if (opsize == 0)
 				{
-					cflag = arg1[0] & 0x01 ? 0xff : 0;
+					emu_cpu.cflag = arg1[0] & 0x01 ? 0xff : 0;
 					arg1[0] >>= 1;
-					if (cflag && (byte2 == 3))
+					if (emu_cpu.cflag && (byte2 == 3))
 						arg1[0] |= 0x80;
 				}
 				if (opsize == 1)
 				{
-					cflag = read_w(arg1) & 0x01 ? 0xff : 0;
+					emu_cpu.cflag = read_w(arg1) & 0x01 ? 0xff : 0;
 					write_w(arg1, (type16)(read_w(arg1) >> 1));
-					if (cflag && (byte2 == 3))
+					if (emu_cpu.cflag && (byte2 == 3))
 						write_w(arg1, (type16)(read_w(arg1) | ((type16) 1 << 15)));
 				}
 				if (opsize == 2)
 				{
-					cflag = read_l(arg1) & 0x01 ? 0xff : 0;
+					emu_cpu.cflag = read_l(arg1) & 0x01 ? 0xff : 0;
 					write_l(arg1, read_l(arg1) >> 1);
-					if (cflag && (byte2 == 3))
+					if (emu_cpu.cflag && (byte2 == 3))
 						write_l(arg1, read_l(arg1) | ((type32) 1 << 31));
 				}
 			}
@@ -4676,23 +3135,23 @@ type8 ms_rungame(void)
 			{
 				if (opsize == 0)
 				{
-					cflag = arg1[0] & 0x80 ? 0xff : 0;	/* [3527] */
+					emu_cpu.cflag = arg1[0] & 0x80 ? 0xff : 0;	/* [3527] */
 					arg1[0] <<= 1;
-					if (cflag && (byte2 == 3))
+					if (emu_cpu.cflag && (byte2 == 3))
 						arg1[0] |= 0x01;
 				}
 				if (opsize == 1)
 				{
-					cflag = read_w(arg1) & ((type16) 1 << 15) ? 0xff : 0;
+					emu_cpu.cflag = read_w(arg1) & ((type16) 1 << 15) ? 0xff : 0;
 					write_w(arg1, (type16)(read_w(arg1) << 1));
-					if (cflag && (byte2 == 3))
+					if (emu_cpu.cflag && (byte2 == 3))
 						write_w(arg1, (type16)(read_w(arg1) | 0x01));
 				}
 				if (opsize == 2)
 				{
-					cflag = read_l(arg1) & ((type32) 1 << 31) ? 0xff : 0;
+					emu_cpu.cflag = read_l(arg1) & ((type32) 1 << 31) ? 0xff : 0;
 					write_l(arg1, read_l(arg1) << 1);
-					if (cflag && (byte2 == 3))
+					if (emu_cpu.cflag && (byte2 == 3))
 						write_l(arg1, read_l(arg1) | 0x01);
 				}
 			}
@@ -4700,40 +3159,50 @@ type8 ms_rungame(void)
 		set_flags();
 		break;
 
+	default:
+		ms_fatal("Constants aren't and variables don't");
+		break;
+	}
+}
+
 /* F0-FF [24f3] LINE_F */
+static void ops_f0_ff(void)
+{
+	type16 ptr;
+
+	switch (byte1 >> 1)
+	{
 	case 0x78: case 0x79: case 0x7a: case 0x7b:
 	case 0x7c: case 0x7d: case 0x7e: case 0x7f:
 
-		if (version == 0)
+		if (emu_game.version == 0)
 		{
 			/* hardcoded jump */
 			char_out((type8)read_reg(1, 0));
 		}
-		else if (version == 1)
+		else if (emu_game.version == 1)
 		{
 			/* single programmable shortcut */
-			push(pc);
-			pc = fl_sub;
+			push(emu_cpu.pc);
+			emu_cpu.pc = fl_sub;
 		}
 		else
 		{
 			/* programmable shortcuts from table */
-#ifdef LOGEMU
-			out("LINK: %.2X,%.2X", byte1, byte2);
-#endif
+			LOG(("LINK: %.2X,%.2X", byte1, byte2));
 			ptr = (byte1 & 7) << 8 | byte2;
 			if (ptr >= fl_size)
 			{
 				if ((byte1 & 8) == 0)
-					push(pc);
+					push(emu_cpu.pc);
 				ptr = byte1 << 8 | byte2 | 0x0800;
 				ptr = fl_tab + 2 * (ptr ^ 0xffff);
-				pc = (type32) ptr + (type16s) read_w(effective(ptr));
+				emu_cpu.pc = (type32) ptr + (type16s) read_w(effective(ptr));
 			}
 			else
 			{
-				push(pc);
-				pc = fl_sub;
+				push(emu_cpu.pc);
+				emu_cpu.pc = fl_sub;
 			}
 		}
 		break;
@@ -4742,8 +3211,87 @@ type8 ms_rungame(void)
 		ms_fatal("Constants aren't and variables don't");
 		break;
 	}
+}
+
+type8 ms_rungame(void)
+{
+#ifdef LOGEMU
+	static int stat = 0;
+#endif
+
+	if (!emu_cpu.running)
+		return emu_cpu.running;
+	if (emu_game.version == 5)
+		return native_run();
+	if (emu_cpu.pc == emu_game.undo_pc)
+		save_undo();
+
+#ifdef LOGEMU
+	if (emu_cpu.pc == 0x0000)
+		stat = 0;
+	if (stat)
+	{
+		log_status();
+		fflush(dbg_log);
+	}
+
+	fprintf(dbg_log, "%.8X: ", emu_cpu.pc);
+#endif
+	emu_cpu.i_count++;
+	read_word();
+	switch (byte1 >> 4)
+	{
+	case 0x0:
+		ops_00_0f();
+		break;
+	case 0x1:
+		ops_10_1f();
+		break;
+	case 0x2:
+		ops_20_2f();
+		break;
+	case 0x3:
+		ops_30_3f();
+		break;
+	case 0x4:
+		ops_40_4f();
+		break;
+	case 0x5:
+		ops_50_5f();
+		break;
+	case 0x6:
+		ops_60_6f();
+		break;
+	case 0x7:
+		ops_70_7f();
+		break;
+	case 0x8:
+		ops_80_8f();
+		break;
+	case 0x9:
+		ops_90_9f();
+		break;
+	case 0xa:
+		ops_a0_af();
+		break;
+	case 0xb:
+		ops_b0_bf();
+		break;
+	case 0xc:
+		ops_c0_cf();
+		break;
+	case 0xd:
+		ops_d0_df();
+		break;
+	case 0xe:
+		ops_e0_ef();
+		break;
+	case 0xf:
+		ops_f0_ff();
+		break;
+	}
 #ifdef LOGEMU
 	fprintf(dbg_log, "\n");
 #endif
-	return running;
+	return emu_cpu.running;
 }

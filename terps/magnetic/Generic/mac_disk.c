@@ -5,11 +5,11 @@
  * Written from the description of HFS in Inside Macintosh: Files.
  */
 
-#include <ctype.h>
 #include <stdlib.h>
 #include <string.h>
 
 #include "mac_disk.h"
+#include "ms_bytes.h"
 
 #define SECTOR 512
 #define NODE 512
@@ -17,16 +17,6 @@
 #define DISK_COPY_HEADER 84
 #define LEAF_NODE 0xFF
 #define FILE_RECORD 2
-
-static type32 be16(const type8 *p)
-{
-	return (type32)p[0] << 8 | p[1];
-}
-
-static type32 be32(const type8 *p)
-{
-	return be16(p) << 16 | be16(p + 2);
-}
 
 struct volume
 {
@@ -95,18 +85,6 @@ static int read_fork(const struct volume *v, const type8 *extents, type32 at,
 	return !length;
 }
 
-static int same_name(const type8 *name, type32 length, const char *other)
-{
-	type32 i;
-
-	if (strlen(other) != length)
-		return 0;
-	for (i = 0; i < length; i++)
-		if (tolower(name[i]) != tolower((unsigned char)other[i]))
-			return 0;
-	return 1;
-}
-
 /* Finds a file's record in the catalog: goes through the leaf nodes, which
    are chained, from the first one that the header node names. */
 static int find_file(const struct volume *v, const char *name, type8 *record)
@@ -138,7 +116,7 @@ static int find_file(const struct volume *v, const char *name, type8 *record)
 			if (key < 6 || node[at + 6] > key - 6 || data + 102 > NODE ||
 				node[data] != FILE_RECORD)
 				continue;
-			if (same_name(node + at + 7, node[at + 6], name))
+			if (ms_same_name(node + at + 7, node[at + 6], name, strlen(name)))
 			{
 				memcpy(record, node + data, 102);
 				return 1;

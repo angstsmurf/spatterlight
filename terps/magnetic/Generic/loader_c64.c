@@ -103,17 +103,12 @@ static const struct c64_game *game_of_image(const type8 *image)
    D64_SIZE bytes, or 0. */
 static type8 *read_image(const char *path, const struct c64_game **game)
 {
-	struct ldr_buf b = {0, 0, 0, 0};
-	FILE *f;
-	long size;
+	struct ldr_buf b;
 
-	if (!ldr_has_extension(path, "d64") || !(f = fopen(path, "rb")))
+	if (!ldr_has_extension(path, "d64") ||
+		!ldr_read_file(path, D64_SIZE, D64_SIZE_WITH_ERRORS, &b))
 		return 0;
-	fseek(f, 0, SEEK_END);
-	size = ftell(f);
-	fclose(f);
-	if ((size != D64_SIZE && size != D64_SIZE_WITH_ERRORS) ||
-		!ldr_append_file(&b, path) || b.len < D64_SIZE || !(*game = game_of_image(b.p)))
+	if ((b.len != D64_SIZE && b.len != D64_SIZE_WITH_ERRORS) || !(*game = game_of_image(b.p)))
 	{
 		ldr_buf_free(&b);
 		return 0;
@@ -140,60 +135,58 @@ static void free_disks(struct c64_disks *d)
 	memset(d, 0, sizeof(*d));
 }
 
+/* The callbacks of find_disks(). */
+static int take_first(void *ctx, const char *path, int given)
+{
+	struct c64_disks *d = ctx;
+
+	(void)given;
+	if (!(d->image[0] = read_image(path, &d->game)))
+		return 0;
+	d->path[0] = strdup(path);
+	return 1;
+}
+
+static int want_more(void *ctx)
+{
+	const struct c64_disks *d = ctx;
+
+	return d->game->sides > 1 && !d->image[1];
+}
+
+/* The other side is a different disk of the same game. */
+static void take_other(void *ctx, const char *path)
+{
+	struct c64_disks *d = ctx;
+	const struct c64_game *other_game;
+	type8 *image = read_image(path, &other_game);
+
+	if (!image || other_game != d->game || !memcmp(image, d->image[0], D64_SIZE))
+	{
+		free(image);
+		return;
+	}
+	d->image[1] = image;
+	d->path[1] = strdup(path);
+}
+
 /* Finds the disks of the game path belongs to: path is a .d64 file or a
    folder with one. Returns 0 if there is no game. */
 static int find_disks(const char *path, struct c64_disks *d)
 {
-	const struct c64_game *other_game;
-	char *dir, **list = 0;
-	size_t count, i;
-	int is_dir, best = 0;
+	static const char *const extensions[] = { "d64", 0 };
+	static const struct ldr_disk_search search =
+		{ extensions, take_first, want_more, take_other };
 
 	memset(d, 0, sizeof(*d));
-	if (!(dir = ldr_folder_of(path, &is_dir)))
-		return 0;
-	count = ldr_list_files(dir, "d64", &list);
-	free(dir);
-
-	if (is_dir)
+	if (!ldr_find_disks(path, &search, d) || !d->path[0] ||
+		(d->image[1] && !d->path[1]))
 	{
-		for (i = 0; i < count && !d->image[0]; i++)
-			if ((d->image[0] = read_image(list[i], &d->game)))
-				d->path[0] = strdup(list[i]);
-	}
-	else if ((d->image[0] = read_image(path, &d->game)))
-		d->path[0] = strdup(path);
-	if (!d->image[0] || !d->path[0])
-	{
-		ldr_free_list(list, count);
 		free_disks(d);
 		return 0;
 	}
 
-	/* The other side is a different disk of the same game, by
-	   preference one with a name like this one's. */
-	for (i = 0; i < count && d->game->sides > 1; i++)
-	{
-		const char *name = ldr_base_name(d->path[0]), *other = ldr_base_name(list[i]);
-		int fit = ldr_name_fit(name, other);
-		type8 *image;
-
-		if (!strcmp(name, other) || fit <= best || !(image = read_image(list[i], &other_game)))
-			continue;
-		if (other_game != d->game || !memcmp(image, d->image[0], D64_SIZE))
-		{
-			free(image);
-			continue;
-		}
-		free(d->image[1]);
-		free(d->path[1]);
-		d->image[1] = image;
-		d->path[1] = strdup(list[i]);
-		best = fit;
-	}
-	ldr_free_list(list, count);
-
-	if (d->path[1] && strcasecmp(ldr_base_name(d->path[1]), ldr_base_name(d->path[0])) < 0)
+	if (d->path[1] && ldr_first_name(d->path[0], d->path[1]) == d->path[1])
 	{
 		type8 *image = d->image[0];
 		char *name = d->path[0];
@@ -354,7 +347,7 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	const struct c64_game *g = d->game;
 	struct ldr_buf packed = {0, 0, 0, 0};
 	type32 code1_size, code_size, string1_size, string2_size, dict_size = 0, start;
-	struct ldr_mag_header h = {0};
+	struct ms_mag_header h = {0};
 	type32 decode, i;
 	int ok;
 
@@ -421,7 +414,7 @@ static int build_mag(const struct c64_disks *d, const struct c64_files *files,
 	h.decode = decode;
 	h.undo_size = code1_size;
 	h.undo_pc = g->undo_pc;
-	ldr_put_mag_header(mag->p, &h);
+	ms_put_mag_header(mag->p, &h);
 	return 1;
 }
 

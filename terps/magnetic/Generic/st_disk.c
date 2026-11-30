@@ -3,26 +3,11 @@
  * See st_disk.h.
  */
 
-#include <ctype.h>
 #include <stdlib.h>
 #include <string.h>
 
 #include "st_disk.h"
-
-static type32 le16(const type8 *p)
-{
-	return p[0] | (type32)p[1] << 8;
-}
-
-static type32 le32(const type8 *p)
-{
-	return le16(p) | le16(p + 2) << 16;
-}
-
-static type32 be16(const type8 *p)
-{
-	return (type32)p[0] << 8 | p[1];
-}
+#include "ms_bytes.h"
 
 /* An .msa file: the word 0x0E0F, sectors per track, sides - 1, first and
    last track, then every track of every side as a length word and its
@@ -198,18 +183,6 @@ static void entry_name(const type8 *entry, char *name)
 	name[n] = 0;
 }
 
-static int same_name(const char *a, const char *b, size_t b_length)
-{
-	size_t i;
-
-	if (strlen(a) != b_length)
-		return 0;
-	for (i = 0; i < b_length; i++)
-		if (toupper((unsigned char)a[i]) != toupper((unsigned char)b[i]))
-			return 0;
-	return 1;
-}
-
 /* Finds the entry called name in a folder's data. */
 static const type8 *find_entry(const type8 *folder, type32 length,
 	const char *name, size_t name_length)
@@ -222,7 +195,7 @@ static const type8 *find_entry(const type8 *folder, type32 length,
 		if (folder[i] == 0xE5 || (folder[i + 11] & 0x08))
 			continue;
 		entry_name(folder + i, found);
-		if (same_name(found, name, name_length))
+		if (ms_same_name(found, strlen(found), name, name_length))
 			return folder + i;
 	}
 	return 0;
@@ -319,11 +292,6 @@ type8 *st_disk_read(const type8 *image, size_t size, const char *path,
 
 #define IPF_HEADER 12
 #define IPF_SYNC 0x4489 /* an A1 with a missing clock bit: the mark */
-
-static type32 be32(const type8 *p)
-{
-	return (be16(p) << 16) | be16(p + 2);
-}
 
 struct ipf_reader
 {

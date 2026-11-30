@@ -1,0 +1,177 @@
+/*
+ * glk_title.c -- the title pictures some games show before they start.
+ *
+ * Split out of glk.c; see glk_internal.h.
+ */
+
+#include "glk_internal.h"
+
+
+/*---------------------------------------------------------------------*/
+/*  Glk port title pictures                                            */
+/*---------------------------------------------------------------------*/
+
+/*
+ * gms_show_title_picture()
+ *
+ * Show the title picture of a game that has one it doesn't show itself, as
+ * Jinxter for the Atari ST, and wait for a key before the game starts.  The
+ * game's own first picture replaces it.
+ */
+static void
+gms_show_title_picture (type32 picture)
+{
+  event_t event;
+
+  ms_showpic (picture, 2);
+  if (!gms_graphics_are_displayed ())
+    return;
+  gms_normal_string ("[Press any key to begin.]\n");
+  gms_output_flush ();
+  glk_request_char_event (gms_window.main);
+  gms_event_wait (evtype_CharInput, &event);
+  glk_window_clear (gms_window.main);
+}
+
+/*
+ * gms_title_rect()
+ * gms_title_paint()
+ *
+ * Paint the title in gms_title_surface into the graphics window, sized as
+ * a picture half as many rows high would be, its pairs of rows averaged
+ * when the pixels are too small to show each.
+ */
+static void
+gms_title_rect (void *context, unsigned int color, int x, int y,
+                int width, int height)
+{
+  const int *offset = context;
+
+  glk_window_fill_rect (gms_window.graphics, color, offset[0] + x,
+                        offset[1] + y, width, height);
+}
+
+void
+gms_title_paint (void)
+{
+  const rgbsurf_t *title = &gms_title_surface;
+  type16 height = (type16) ((title->h + 1) / 2);
+  int offset[2], pixel, x, y;
+  rgbsurf_t scaled;
+
+  if (!gms_window.graphics || !title->px)
+    return;
+  gms_graphics_position_picture (gms_window.graphics, gms_graphics.pixel,
+                                 (type16) title->w, height,
+                                 &offset[0], &offset[1]);
+  pixel = gms_graphics.pixel;
+  gms_graphics_clear_and_border (gms_window.graphics, offset[0], offset[1],
+                                 pixel, (type16) title->w, height);
+
+  scaled.w = title->w * pixel;
+  scaled.h = height * pixel;
+  scaled.px = malloc ((size_t) scaled.w * scaled.h * sizeof (*scaled.px));
+  if (!scaled.px)
+    return;
+  for (y = 0; y < scaled.h; y++)
+    {
+      /* The rows of the title that this row of the window covers. */
+      int first = 2 * y / pixel, last = (2 * y + 2) / pixel;
+      unsigned int *out = scaled.px + (size_t) y * scaled.w;
+
+      if (last <= first)
+        last = first + 1;
+      if (last > title->h)
+        last = title->h;
+      if (first >= last)
+        first = last - 1;
+      for (x = 0; x < title->w; x++)
+        {
+          unsigned int red = 0, green = 0, blue = 0, color;
+          int row, count = last - first, repeat;
+
+          for (row = first; row < last; row++)
+            {
+              unsigned int c = title->px[(size_t) row * title->w + x];
+
+              red += c >> 16 & 0xff;
+              green += c >> 8 & 0xff;
+              blue += c & 0xff;
+            }
+          color = (red / count) << 16 | (green / count) << 8 | blue / count;
+          for (repeat = 0; repeat < pixel; repeat++)
+            out[x * pixel + repeat] = color;
+        }
+    }
+  rgbsurf_send_rects (&scaled, NULL, gms_title_rect, offset);
+  free (scaled.px);
+}
+
+
+/*
+ * gms_show_title_image()
+ *
+ * Show a title that is no picture of the graphics file, as the Amiga's,
+ * and wait for a key before the game starts.  The title music, if there is
+ * any, plays the while.
+ */
+static void
+gms_show_title_image (const struct ms_title_screen *title,
+                      const struct ms_title_tune *tune)
+{
+  event_t event;
+
+  if (!gms_graphics_open ())
+    return;
+  gms_title_surface.w = title->width;
+  gms_title_surface.h = title->height;
+  gms_title_surface.px = title->rgb;
+  gms_title_paint ();
+#if defined (SPATTERLIGHT)
+  /* Making the music is a pause, so say what it is. Spatterlight shows
+     what was printed when the interpreter looks for events: a poll does
+     that and carries on. */
+  if (gms_title_music_wanted (tune))
+    {
+      gms_normal_string ("[Making the Amiga title music...]\n");
+      gms_output_flush ();
+      glk_select_poll (&event);
+      if (event.type == evtype_Arrange || event.type == evtype_Redraw)
+        gms_redraw_all ();
+      gms_title_music_start (tune);
+    }
+#endif
+  gms_normal_string ("[Press any key to begin.]\n");
+  gms_output_flush ();
+  glk_request_char_event (gms_window.main);
+  gms_event_wait (evtype_CharInput, &event);
+#if defined (SPATTERLIGHT)
+  gms_title_music_stop ();
+#endif
+  gms_title_surface.px = NULL;
+  glk_window_clear (gms_window.main);
+
+  /* The game opens the window again for its first picture. */
+  if (!gms_graphics_picture_is_available ())
+    gms_graphics_close ();
+  else
+    gms_graphics_restart ();
+}
+
+
+/*
+ * gms_show_titles()
+ *
+ * Show the title a game doesn't show itself, if pictures are shown.
+ */
+void
+gms_show_titles (const struct ms_title_screen *title,
+                 const struct ms_title_tune *tune)
+{
+  if (!gms_graphics.possible || !gms_option.graphics)
+    return;
+  if (title->has_picture)
+    gms_show_title_picture (title->picture);
+  if (title->rgb)
+    gms_show_title_image (title, tune);
+}

@@ -223,18 +223,11 @@ static type8 *read_image(const char *path, int *volume)
 	const type8 *tmap = 0, *trks = 0;
 	type32 track, pos, trks_size = 0, tmap_size = 0;
 	int woz = 0, ok = 1;
-	FILE *f;
-	long size;
 
 	*volume = -1;
 	if (!(ldr_has_extension(path, "woz") || ldr_has_extension(path, "nib")) ||
-		!(f = fopen(path, "rb")))
+		!ldr_read_file(path, 0x200, MAX_IMAGE_SIZE, &b))
 		return 0;
-	fseek(f, 0, SEEK_END);
-	size = ftell(f);
-	fclose(f);
-	if (size < 0x200 || size > MAX_IMAGE_SIZE || !ldr_append_file(&b, path) || b.len < 0x200)
-		goto fail;
 	if (!memcmp(b.p, "WOZ1\xFF\n\r\n", 8) || !memcmp(b.p, "WOZ2\xFF\n\r\n", 8))
 	{
 		/* Chunks: a name, a length, the data. TMAP has, for every
@@ -373,51 +366,53 @@ static int add_disk(struct apple_set *s, const char *path)
 	return 1;
 }
 
+/* The callbacks of find_disks(). */
+static int take_first(void *ctx, const char *path, int given)
+{
+	struct apple_set *s = ctx;
+	int side;
+
+	(void)given;
+	if (!add_disk(s, path))
+		return 0;
+	for (side = 0; side < MAX_DISKS; side++)
+		if (s->path[side])
+			s->first_path = s->path[side];
+	return 1;
+}
+
+static int want_more(void *ctx)
+{
+	const struct apple_set *s = ctx;
+	int side, have = 0;
+
+	for (side = 0; side < MAX_DISKS; side++)
+		have += s->disk[side] != 0;
+	return have < s->game->disks + s->game->extra;
+}
+
+static void take_other(void *ctx, const char *path)
+{
+	add_disk(ctx, path);
+}
+
 /* Finds the disks of the game path belongs to: path is a .woz or .nib
    file or a folder with one. The other side is looked for in the same
    folder, among images with a name like the first one's before the
    rest. Returns 0 if there is no game. */
 static int find_disks(const char *path, struct apple_set *s)
 {
-	static const char *const extensions[2] = { "woz", "nib" };
-	char *dir, **list[2] = { 0, 0 };
-	size_t count[2], i;
-	int is_dir, fit, e, have = 0, side;
+	static const char *const extensions[] = { "woz", "nib", 0 };
+	static const struct ldr_disk_search search =
+		{ extensions, take_first, want_more, take_other };
+	int side;
 
 	memset(s, 0, sizeof(*s));
-	if (!(dir = ldr_folder_of(path, &is_dir)))
+	if (!ldr_find_disks(path, &search, s))
 		return 0;
-	for (e = 0; e < 2; e++)
-		count[e] = ldr_list_files(dir, extensions[e], &list[e]);
-	free(dir);
-	if (is_dir)
-	{
-		for (e = 0; e < 2; e++)
-			for (i = 0; i < count[e] && !have; i++)
-				have = add_disk(s, list[e][i]);
-	}
-	else
-		have = add_disk(s, path);
-	for (side = 0; have && side < MAX_DISKS; side++)
-		if (s->path[side])
-			s->first_path = s->path[side];
-	for (fit = 2; fit >= 1 && have && have < s->game->disks + s->game->extra; fit--)
-		for (e = 0; e < 2; e++)
-			for (i = 0; i < count[e] && have < s->game->disks + s->game->extra; i++)
-			{
-				const char *name = ldr_base_name(s->first_path);
-				const char *other = ldr_base_name(list[e][i]);
-
-				if (strcmp(name, other) && ldr_name_fit(name, other) == fit)
-					have += add_disk(s, list[e][i]);
-			}
-	for (e = 0; e < 2; e++)
-		ldr_free_list(list[e], count[e]);
-	for (side = 0; have && side < MAX_DISKS; side++)
-		if (s->path[side] &&
-			strcasecmp(ldr_base_name(s->path[side]), ldr_base_name(s->first_path)) < 0)
-			s->first_path = s->path[side];
-	return have > 0;
+	for (side = 0; side < MAX_DISKS; side++)
+		s->first_path = ldr_first_name(s->first_path, s->path[side]);
+	return 1;
 }
 
 /* The story */
@@ -494,7 +489,7 @@ static int build_mag(const struct apple_set *s, struct ldr_buf *mag, char *err, 
 {
 	const struct apple_game *g = s->game;
 	type32 code_size, undo_size = 0, strings, strings_size, decode_at = 0, dict_size, i, found;
-	struct ldr_mag_header h = {0};
+	struct ms_mag_header h = {0};
 	int ok, side;
 
 	for (side = 0; side < g->disks; side++)
@@ -549,7 +544,7 @@ static int build_mag(const struct apple_set *s, struct ldr_buf *mag, char *err, 
 	h.undo_size = undo_size;
 	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
 		h.undo_pc = found + 42;
-	ldr_put_mag_header(mag->p, &h);
+	ms_put_mag_header(mag->p, &h);
 	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
 	return 1;
 }

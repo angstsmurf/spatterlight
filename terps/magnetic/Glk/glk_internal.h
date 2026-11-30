@@ -6,6 +6,15 @@
 #ifndef GLK_INTERNAL_H
 #define GLK_INTERNAL_H
 
+/*
+ * The front end uses Gargoyle's Glk extensions (garglk_set_story_name(),
+ * style_User1 for the status line, ...), as Spatterlight and Gargoyle
+ * both provide.
+ */
+#ifndef GARGLK
+#error "The Magnetic Glk front end builds only with GARGLK defined."
+#endif
+
 #include <assert.h>
 #include <errno.h>
 #include <stdio.h>
@@ -18,6 +27,7 @@
 
 #include "defs.h"
 #include "loaders.h"
+#include "ms_bytes.h"
 #include "../../common_utils/rgbsurface.h"
 
 #include "glk.h"
@@ -89,7 +99,7 @@ struct gms_options {
 };
 
 /* The map tables and the icons of the items window, and the picture
-   hotspots, as the loader gave them (see loaders.h); NULL if none. */
+   hotspots, as the loader gave them (see Generic/tables.c); NULL if none. */
 struct gms_loaded_tables {
   type8 *map;
   type32 map_size;
@@ -148,8 +158,6 @@ int
 gms_strncasecmp (const char *s1, const char *s2, size_t n);
 int
 gms_strcasecmp (const char *s1, const char *s2);
-glui32
-gms_get_buffer_crc (const void *void_buffer, size_t length);
 int
 gms_game_prompted (void);
 void
@@ -161,7 +169,52 @@ gms_normal_char (char c);
 void
 gms_event_wait (glui32 wait_type, event_t * event);
 void
+gms_output_flush (void);
+void
+gms_redraw_all (void);
+int
+gms_confirm (const char *prompt);
+
+/* glk_gameid.c */
+glui32
+gms_get_buffer_crc (const void *void_buffer, size_t length);
+void
+gms_gameid_identify_header (const type8 *header);
+void
+gms_gameid_identify_game (const char *text_file);
+const char *
+gms_gameid_get_game_name (void);
+
+/* glk_status.c */
+void
+gms_status_notify (void);
+void
+gms_status_redraw (void);
+
+/* glk_music.c */
+#if defined (SPATTERLIGHT)
+void
+gms_title_music_notify (const event_t *event);
+int
+gms_title_music_wanted (const struct ms_title_tune *tune);
+void
+gms_title_music_start (const struct ms_title_tune *tune);
+void
+gms_title_music_stop (void);
+#endif
+
+/* glk_files.c */
+char *
+gms_sound_filename (const char *text_file);
+void
+gms_establish_filenames (char *name, char **text, char **graphics, char **hints);
+
+/* glk_title.c */
+void
 gms_title_paint (void);
+void
+gms_show_titles (const struct ms_title_screen *title,
+                 const struct ms_title_tune *tune);
 
 /* glk_graphics.c */
 extern struct gms_graphics_size gms_graphics;

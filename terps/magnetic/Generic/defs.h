@@ -66,26 +66,6 @@ typedef signed   long  type32s;
 #endif
 
 /****************************************************************************\
-* Compile time switches 
-\****************************************************************************/
-
-/* Switch:  SAVEMEM
-   Purpose: Magnetic loads a complete graphics file into memory by default.
-            Setting this switch you tell Magnetic to load images on request
-            (saving memory, wasting load time)
-
-#define SAVEMEM
-*/
-
-/* Switch:  NO_ANIMATION
-   Purpose: By default Magnetic plays animated graphics.
-            Setting this switch to ignore animations, Magnetic shows the
-            static parts of the images anyway!
-
-#define NO_ANIMATION
-*/
-
-/****************************************************************************\
 * Abstract functions
 *
 * Note: These functions MUST be implemented by each port of Magnetic! 
@@ -291,7 +271,6 @@ const type16 *ms_line_palettes(void);
 * which holds an an animation frame number and x and y co-ordinates. To
 * display the animation, decode all the animation frames (discussed below)
 * from a single call to ms_animate() and display each one over the main picture.
-* If your port does not support animations, define NO_ANIMATION.
 \****************************************************************************/
 
 struct ms_position

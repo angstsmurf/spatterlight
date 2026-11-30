@@ -71,7 +71,7 @@ static type32 native_shift;
 /* Where the offsets of the Collection's block are counted from. */
 static type8 *native_block(void)
 {
-	return code + NATIVE_BLOCK - native_shift;
+	return emu_game.code + NATIVE_BLOCK - native_shift;
 }
 
 static type32 native_long(type32 offset)
@@ -88,11 +88,11 @@ static void native_find_shift(void)
 	type32 i;
 
 	native_shift = 0;
-	for (i = NATIVE_BASE; i + 8 <= mem_size - NATIVE_SPARE; i += 2)
+	for (i = NATIVE_BASE; i + 8 <= emu_game.mem_size - NATIVE_SPARE; i += 2)
 	{
-		if (memcmp(code + i, fetch, sizeof(fetch)) == 0)
+		if (memcmp(emu_game.code + i, fetch, sizeof(fetch)) == 0)
 		{
-			if (code[i + 7] == 0x40)
+			if (emu_game.code[i + 7] == 0x40)
 				native_shift = 8;
 			return;
 		}
@@ -132,30 +132,30 @@ static void native_patch_random(void)
 	type32 i, j, word, variables;
 
 	native_random_patched = 0;
-	for (i = NATIVE_BASE; i + 16 <= mem_size - NATIVE_SPARE; i += 2)
+	for (i = NATIVE_BASE; i + 16 <= emu_game.mem_size - NATIVE_SPARE; i += 2)
 	{
-		if (read_w(code + i) != 0x3f00 || code[i + 2] != 0x61 ||
-			!(code[i + 3] & 0x80) || (code[i + 3] & 1) ||
-			memcmp(code + i + 4, range, sizeof(range)))
+		if (read_w(emu_game.code + i) != 0x3f00 || emu_game.code[i + 2] != 0x61 ||
+			!(emu_game.code[i + 3] & 0x80) || (emu_game.code[i + 3] & 1) ||
+			memcmp(emu_game.code + i + 4, range, sizeof(range)))
 			continue;
-		word = i + 4 - (0x100 - code[i + 3]);
+		word = i + 4 - (0x100 - emu_game.code[i + 3]);
 		/* The first routine begins by saving registers. */
-		if (word < NATIVE_BASE || read_w(code + word) != 0x48e7)
+		if (word < NATIVE_BASE || read_w(emu_game.code + word) != 0x48e7)
 			continue;
-		if (read_w(code + word + 4) != 0x4dfa) /* lea variables(pc),a6 */
+		if (read_w(emu_game.code + word + 4) != 0x4dfa) /* lea variables(pc),a6 */
 			continue;
-		variables = word + 6 + read_w(code + word + 6);
+		variables = word + 6 + read_w(emu_game.code + word + 6);
 		for (j = word - 2; j >= NATIVE_BASE && j + 0x80 > word; j -= 2)
-			if (read_w(code + j) == 0x4dfa &&
-				j + 2 + read_w(code + j + 2) == variables)
+			if (read_w(emu_game.code + j) == 0x4dfa &&
+				j + 2 + read_w(emu_game.code + j + 2) == variables)
 				break;
 		if (j < NATIVE_BASE || j + 0x80 <= word)
 			continue;
-		write_w(code + j, 0x4E75);
-		write_w(code + word, NATIVE_RANDOM_WORD);
-		write_w(code + word + 2, 0x4E75);
-		write_w(code + i, NATIVE_RANDOM_RANGE);
-		write_w(code + i + 2, 0x4E75);
+		write_w(emu_game.code + j, 0x4E75);
+		write_w(emu_game.code + word, NATIVE_RANDOM_WORD);
+		write_w(emu_game.code + word + 2, 0x4E75);
+		write_w(emu_game.code + i, NATIVE_RANDOM_RANGE);
+		write_w(emu_game.code + i + 2, 0x4E75);
 		native_random_patched = 1;
 		return;
 	}
@@ -176,15 +176,15 @@ static void native_patch_password(void)
 	static const type8 ask[] = {0x4a, 0x01, 0x66, 0x0a, 0x41, 0xec};
 	type32 i, j;
 
-	for (i = NATIVE_BASE; i + 24 <= mem_size - NATIVE_SPARE; i += 2)
+	for (i = NATIVE_BASE; i + 24 <= emu_game.mem_size - NATIVE_SPARE; i += 2)
 	{
-		if (read_l(code + i) != 0x48e7fffe || read_w(code + i + 4) != 0x6100 ||
-			memcmp(code + i + 8, ask, sizeof(ask)) ||
-			read_w(code + i + 16) != 0x610e || read_w(code + i + 18) != 0x6100 ||
-			read_w(code + i + 22) != 0x50ec)
+		if (read_l(emu_game.code + i) != 0x48e7fffe || read_w(emu_game.code + i + 4) != 0x6100 ||
+			memcmp(emu_game.code + i + 8, ask, sizeof(ask)) ||
+			read_w(emu_game.code + i + 16) != 0x610e || read_w(emu_game.code + i + 18) != 0x6100 ||
+			read_w(emu_game.code + i + 22) != 0x50ec)
 			continue;
 		for (j = i + 4; j < i + 22; j += 2)
-			write_w(code + j, 0x4E71);
+			write_w(emu_game.code + j, 0x4E71);
 		return;
 	}
 	/* Wonderland asks once, when the score first passes 100:
@@ -193,13 +193,13 @@ static void native_patch_password(void)
 	   the first branch, but restoring a game comes in after it, at the
 	   `tst.b`, and asks if this game hasn't yet. So the `bne.b` becomes a
 	   `bra.b`: neither way asks. */
-	for (i = NATIVE_BASE; i + 20 <= mem_size - NATIVE_SPARE; i += 2)
+	for (i = NATIVE_BASE; i + 20 <= emu_game.mem_size - NATIVE_SPARE; i += 2)
 	{
-		if (read_l(code + i) == 0x0c6c0064 && read_l(code + i + 6) == 0x62024e75 &&
-			read_w(code + i + 10) == 0x4a2c && read_w(code + i + 14) == 0x66f8 &&
-			read_w(code + i + 16) == 0x50ec)
+		if (read_l(emu_game.code + i) == 0x0c6c0064 && read_l(emu_game.code + i + 6) == 0x62024e75 &&
+			read_w(emu_game.code + i + 10) == 0x4a2c && read_w(emu_game.code + i + 14) == 0x66f8 &&
+			read_w(emu_game.code + i + 16) == 0x50ec)
 		{
-			write_w(code + i + 14, 0x60f8);
+			write_w(emu_game.code + i + 14, 0x60f8);
 			return;
 		}
 	}
@@ -215,26 +215,26 @@ static void native_find_properties(void)
 	type32 i, j;
 
 	native_properties = 0;
-	for (i = NATIVE_BASE + 32; i + 8 <= mem_size - NATIVE_SPARE; i += 2)
+	for (i = NATIVE_BASE + 32; i + 8 <= emu_game.mem_size - NATIVE_SPARE; i += 2)
 	{
-		if (read_l(code + i) != 0xc0fc000e || read_w(code + i + 4) != 0x41ec ||
-			read_w(code + i + 8) != 0xd1c0)
+		if (read_l(emu_game.code + i) != 0xc0fc000e || read_w(emu_game.code + i + 4) != 0x41ec ||
+			read_w(emu_game.code + i + 8) != 0xd1c0)
 			continue;
 		for (j = i - 4; j >= i - 32; j -= 2)
 		{
-			if (read_w(code + j) == 0xb07c)
+			if (read_w(emu_game.code + j) == 0xb07c)
 			{
-				fp_size = read_w(code + j + 2);
+				emu_game.fp_size = read_w(emu_game.code + j + 2);
 				native_properties = NATIVE_BASE + 0x7000 +
-					(type32)(type16s)read_w(code + i + 6);
+					(type32)(type16s)read_w(emu_game.code + i + 6);
 				return;
 			}
 		}
-		if (read_l(code + i - 6) == 0x02800000 && read_w(code + i - 2) == 0x3fff)
+		if (read_l(emu_game.code + i - 6) == 0x02800000 && read_w(emu_game.code + i - 2) == 0x3fff)
 		{
-			fp_size = 0x3fff;
+			emu_game.fp_size = 0x3fff;
 			native_properties = NATIVE_BASE + 0x7000 +
-				(type32)(type16s)read_w(code + i + 6);
+				(type32)(type16s)read_w(emu_game.code + i + 6);
 			return;
 		}
 	}
@@ -249,7 +249,7 @@ static void native_find_properties(void)
    first section, "THE A SOME AN FEW MOST THIS". */
 static void native_find_dictionary(void)
 {
-	type32 i = NATIVE_BASE, end = mem_size - NATIVE_SPARE, best = 0,
+	type32 i = NATIVE_BASE, end = emu_game.mem_size - NATIVE_SPARE, best = 0,
 		best_length = 0;
 
 	native_dictionary = 0;
@@ -257,10 +257,10 @@ static void native_find_dictionary(void)
 	{
 		type32 start = i, sections = 0;
 
-		while (i < end && (((code[i] & 0x7f) >= 0x20 && (code[i] & 0x7f) < 0x7f) ||
-			code[i] == 0x81 || code[i] == 0x82))
+		while (i < end && (((emu_game.code[i] & 0x7f) >= 0x20 && (emu_game.code[i] & 0x7f) < 0x7f) ||
+			emu_game.code[i] == 0x81 || emu_game.code[i] == 0x82))
 		{
-			if (code[i++] == 0x82)
+			if (emu_game.code[i++] == 0x82)
 				sections++;
 		}
 		if (i - start >= 1024 && sections >= 6 && i - start > best_length)
@@ -287,9 +287,9 @@ void native_setup(void)
 	native_find_shift();
 	for (i = 0; i < NATIVE_CALLS - native_shift / 4; i++)
 	{
-		write_l(code + NATIVE_BLOCK + 4 * i, NATIVE_STUBS + 4 * i);
-		write_w(code + NATIVE_STUBS + 4 * i, (type16)(0xA000 + i));
-		write_w(code + NATIVE_STUBS + 4 * i + 2, 0x4E75);
+		write_l(emu_game.code + NATIVE_BLOCK + 4 * i, NATIVE_STUBS + 4 * i);
+		write_w(emu_game.code + NATIVE_STUBS + 4 * i, (type16)(0xA000 + i));
+		write_w(emu_game.code + NATIVE_STUBS + 4 * i + 2, 0x4E75);
 	}
 	native_patch_random();
 	native_patch_password();
@@ -337,11 +337,11 @@ static int native_get_line(type8 line[256], type32 *line_length, type32 *line_ki
 		{
 			if (command && ms_undo())
 			{
-				output_text(undo_ok);
+				undo_report(1);
 				output_text("\n>");
 				return 0;
 			}
-			output_text(undo_fail);
+			undo_report(0);
 			output_text("\n>");
 			length = 0;
 			continue;
@@ -373,15 +373,15 @@ static int native_read_line(void)
 	if (!native_get_line(line, &length, &kind, 1))
 		return 0;
 	/* The data with its last byte cleared; the pointer is moved past it. */
-	if (buffer >= mem_size || length > mem_size - buffer)
+	if (buffer >= emu_game.mem_size || length > emu_game.mem_size - buffer)
 	{
 		ms_fatal("Line buffer outside memory");
 		return 1;
 	}
 	if (length)
 	{
-		memcpy(code + buffer, line, length);
-		code[buffer + length - 1] = 0;
+		memcpy(emu_game.code + buffer, line, length);
+		emu_game.code[buffer + length - 1] = 0;
 	}
 	write_l(native_block() + 0x34, buffer + length);
 	write_l(native_block() + 0x38, kind);
@@ -414,9 +414,9 @@ static int native_call(int number)
 		else
 		{
 			write_reg(0, 1, native_long(0x4c));
-			cflag = block[0x50] ? 0xff : 0;
+			emu_cpu.cflag = block[0x50] ? 0xff : 0;
 			write_string();
-			block[0x50] = cflag;
+			block[0x50] = emu_cpu.cflag;
 		}
 		write_reg(2, 2, d2);
 		write_reg(3, 2, d3);
@@ -425,27 +425,27 @@ static int native_call(int number)
 	case 2:	/* Load a saved game */
 	case 3:	/* Save the game */
 		length &= 0xffff;
-		if (address >= mem_size || length > mem_size - address)
+		if (address >= emu_game.mem_size || length > emu_game.mem_size - address)
 			result = 1;
 		else if (number == 2)
 		{
-			result = ms_load_file(0, code + address, (type16)length);
+			result = ms_load_file(0, emu_game.code + address, (type16)length);
 			if (!result)
 				room_exits_clear();
 			item_stale = 3;
 		}
 		else
-			result = ms_save_file(0, code + address, (type16)length);
+			result = ms_save_file(0, emu_game.code + address, (type16)length);
 		block[0x51] = result ? 0xff : 0;
 		break;
 
 	case 4:	/* Read part of the code again as it was at the start: the
 		   games ask for this only to restart */
 		offset = native_long(0x44);
-		if (address < mem_size && length <= mem_size - address &&
-			offset < mem_size - NATIVE_BASE &&
-			length <= mem_size - NATIVE_BASE - offset)
-			memcpy(code + address, restart + NATIVE_BASE + offset, length);
+		if (address < emu_game.mem_size && length <= emu_game.mem_size - address &&
+			offset < emu_game.mem_size - NATIVE_BASE &&
+			length <= emu_game.mem_size - NATIVE_BASE - offset)
+			memcpy(emu_game.code + address, emu_game.restart + NATIVE_BASE + offset, length);
 		room_exits_clear();
 		break;
 
@@ -488,7 +488,7 @@ static int native_call(int number)
 
 /*
  * The Amiga and Atari ST releases from before Magnetic Windows
- * (loader_amiga.c) are one program, the game and the machine's side of it
+ * (loader_68k.c) are one program, the game and the machine's side of it
  * together, and have no block of functions. The loader has put opcodes
  * 0xA100 and up where the game calls for the machine, each followed by a
  * return, and a block at the program's start that says where the game
@@ -525,8 +525,8 @@ static type8 amiga_spaces, amiga_key, amiga_command;
 /* Reads the block. Returns 0 if this isn't such a game. */
 static int native_amiga_setup(void)
 {
-	type8 *block = code + NATIVE_BASE;
-	type32 size = mem_size - NATIVE_BASE - NATIVE_SPARE;
+	type8 *block = emu_game.code + NATIVE_BASE;
+	type32 size = emu_game.mem_size - NATIVE_BASE - NATIVE_SPARE;
 
 	native_amiga = 0;
 	if (size < 0x400 || read_l(block) != NATIVE_AMIGA_MAGIC)
@@ -568,12 +568,12 @@ static int native_amiga_call(struct m68k *cpu, int number)
 	{
 	case 0:
 		c = (type8)(cpu->d[1] & 0x7f);
-		if (code[amiga_status_flag])
+		if (emu_game.code[amiga_status_flag])
 		{
 			if (c >= ' ' && amiga_column_byte)
-				code[amiga_column]++;
+				emu_game.code[amiga_column]++;
 			else if (c >= ' ')
-				write_w(code + amiga_column, (type16)(read_w(code + amiga_column) + 1));
+				write_w(emu_game.code + amiga_column, (type16)(read_w(emu_game.code + amiga_column) + 1));
 			if (c == ' ')
 			{
 				if (amiga_spaces < 2)
@@ -602,8 +602,8 @@ static int native_amiga_call(struct m68k *cpu, int number)
 		amiga_command = 0;
 		if (kind)
 			length = 1; /* a request for the Magnetic Windows games */
-		memcpy(code + amiga_line_buffer, line, length);
-		code[amiga_line_buffer + length - 1] = 0;
+		memcpy(emu_game.code + amiga_line_buffer, line, length);
+		emu_game.code[amiga_line_buffer + length - 1] = 0;
 		cpu->a[1] = amiga_line_buffer + length;
 		break;
 
@@ -630,20 +630,20 @@ static int native_amiga_call(struct m68k *cpu, int number)
 		address = cpu->a[1];
 		length = cpu->d[1] & 0xffff;
 		failed = 1;
-		if (name < mem_size && memchr(code + name, 0, mem_size - name) &&
-			address < mem_size && length <= mem_size - address)
+		if (name < emu_game.mem_size && memchr(emu_game.code + name, 0, emu_game.mem_size - name) &&
+			address < emu_game.mem_size && length <= emu_game.mem_size - address)
 		{
-			type8s *file = name && code[name] ? (type8s *)(code + name) : 0;
+			type8s *file = name && emu_game.code[name] ? (type8s *)(emu_game.code + name) : 0;
 
 			if (number == 3)
 			{
-				failed = ms_load_file(file, code + address, (type16)length);
+				failed = ms_load_file(file, emu_game.code + address, (type16)length);
 				if (!failed)
 					room_exits_clear();
 				item_stale = 3;
 			}
 			else
-				failed = ms_save_file(file, code + address, (type16)length);
+				failed = ms_save_file(file, emu_game.code + address, (type16)length);
 		}
 		cpu->d[7] = failed ? 0xffffffff : 0;
 		break;
@@ -732,7 +732,7 @@ static int native_hook(struct m68k *cpu, int vector)
 /* Starts the game from its beginning. */
 void native_reset(void)
 {
-	m68k_init(&native_cpu, code, mem_size);
+	m68k_init(&native_cpu, emu_game.code, emu_game.mem_size);
 	native_cpu.hook = native_hook;
 	/* Corruption asks for the exits of room 0 when the player leaves the
 	   ambulance, and reads them from far outside its memory. */
@@ -740,15 +740,15 @@ void native_reset(void)
 	/* The game is entered at its first byte with a return address, which
 	   it throws away, and the address of the block on the stack. */
 	native_cpu.a[7] = NATIVE_STACK - 8;
-	write_l(code + NATIVE_STACK - 8, NATIVE_STUBS + 4 * 5);
-	write_l(code + NATIVE_STACK - 4, NATIVE_BLOCK);
+	write_l(emu_game.code + NATIVE_STACK - 8, NATIVE_STUBS + 4 * 5);
+	write_l(emu_game.code + NATIVE_STACK - 4, NATIVE_BLOCK);
 	native_cpu.pc = NATIVE_BASE;
 	native_started = 0;
 	if (native_amiga)
 	{
 		native_cpu.a[7] = NATIVE_STACK;
-		native_cpu.pc = NATIVE_BASE + read_l(code + NATIVE_BASE + 4);
-		native_cpu.a[4] = native_cpu.a[6] = NATIVE_BASE + read_l(code + NATIVE_BASE + 8);
+		native_cpu.pc = NATIVE_BASE + read_l(emu_game.code + NATIVE_BASE + 4);
+		native_cpu.a[4] = native_cpu.a[6] = NATIVE_BASE + read_l(emu_game.code + NATIVE_BASE + 8);
 		amiga_spaces = amiga_key = amiga_command = amiga_status_open = 0;
 	}
 }
@@ -765,12 +765,12 @@ type8 native_run(void)
 		native_started = 1;
 	}
 	native_cpu.state = M68K_RUNNING;
-	if (m68k_run(&native_cpu, 2000) == M68K_HALTED && running)
+	if (m68k_run(&native_cpu, 2000) == M68K_HALTED && emu_cpu.running)
 	{
 		ms_fatal("The game's code went wrong");
 		ms_stop();
 	}
-	i_count++;
-	return running;
+	emu_cpu.i_count++;
+	return emu_cpu.running;
 }
 

@@ -326,7 +326,7 @@ static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t 
 {
 	const struct arc_game *g = d->game;
 	type32 code_size, string1_size, string2_size, dict_size = 0, start, found;
-	struct ldr_mag_header h = {0};
+	struct ms_mag_header h = {0};
 	int ok;
 
 	ldr_buf_add_zeros(mag, 42);
@@ -359,7 +359,7 @@ static int build_mag(struct arc_disk *d, struct ldr_buf *mag, char *err, size_t 
 	h.undo_size = g->undo_size;
 	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
 		h.undo_pc = found + 42;
-	ldr_put_mag_header(mag->p, &h);
+	ms_put_mag_header(mag->p, &h);
 	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
 	return 1;
 }

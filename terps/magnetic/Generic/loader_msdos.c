@@ -298,7 +298,7 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 {
 	struct ldr_buf packed = {0, 0, 0, 0};
 	type32 code_size, string1_size, string2_size, dict_size = 0, start;
-	struct ldr_mag_header h = {0};
+	struct ms_mag_header h = {0};
 	int ok;
 
 	ldr_buf_add_zeros(mag, 42);
@@ -351,7 +351,7 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 	h.decode = string1_size; /* start of the decoding table */
 	h.undo_size = g->undo_size;
 	h.undo_pc = g->undo_pc;
-	ldr_put_mag_header(mag->p, &h);
+	ms_put_mag_header(mag->p, &h);
 
 	apply_patch(mag, &g->protection);
 	apply_patch(mag, &g->fix);

@@ -8,23 +8,78 @@ What is built (by the Xcode project, and by `test/Makefile` for the
 headless tests):
 
 - `Generic/emu.c`: the upstream interpreter of the games' own code.
-  `emu_items.c` (the item windows and requests to the game), `emu_undo.c`
-  (undo) and `emu_native.c` (games in 68000 machine code, run by `m68k.c`)
-  share its state through `emu_internal.h`.
-- `Generic/loaders.c` and `loader_*.c`, with `amiga_disk.c`, `st_disk.c`,
-  `mac_disk.c` and `amiga_music.c`: the original releases, read from their
-  disk images and files and turned into the files `emu.c` runs.
+  `emu_load.c` (loading a game), `emu_media.c` (pictures, animations and
+  music), `emu_hints.c` (hints), `emu_items.c` (the item windows and
+  requests to the game), `emu_undo.c` (undo) and `emu_native.c` (games in
+  68000 machine code, run by `m68k.c`) share its state through
+  `emu_internal.h`.
+- `Generic/loaders.c` and `loader_*.c`, with `unpack_68k.c`,
+  `amiga_title.c`, `amiga_disk.c`, `st_disk.c`, `mac_disk.c` and
+  `amiga_music.c`: the original releases, read from their disk images and
+  files and turned into the files `emu.c` runs.
 - `Glk/glk.c`: the Glk front end, with `glk_graphics.c` (pictures),
-  `glk_compass.c`, `glk_items.c`, `glk_map.c`, `glk_hints.c` and
-  `glk_commands.c` (the `glk ...` commands), which share its state through
-  `glk_internal.h`.
+  `glk_title.c` (title pictures), `glk_status.c` (the status line),
+  `glk_compass.c`, `glk_items.c`, `glk_map.c`, `glk_hints.c`,
+  `glk_music.c`, `glk_files.c` (saving, restoring and the game's file
+  names), `glk_gameid.c` (game identification) and `glk_commands.c` (the
+  `glk ...` commands), which share its state through `glk_internal.h`.
 
-Left as upstream has them, and built by nothing here: `Generic/main.c` (the
-command-line front end), `myth.c`, `passwd.c`, the converters
-`gfxlink.c`, `gfxlink2.c`, `hintlink.c`, `sndlink.c` and `xtract*.c`,
-`MakeDist.bat`, and `Glk/Makefile.glk` with `Glk/glk_readme.txt`. The
-Makefile has the current list of sources, but `glk.c` now builds only with
-`GARGLK` defined, as in Spatterlight and Gargoyle.
+The original releases the loaders read (`Generic/loaders.h` declares
+them; each loader's header says more):
+
+- Magnetic Windows, MS-DOS: Wonderland and the Magnetic Scrolls
+  Collection Volume 1 (Corruption, Fish!, Guild of Thieves). These are a
+  set of resource files ONE, TWO.RSC, THREE.RSC ... (Wonderland) or
+  CONE.RSC, CTWO.RSC ... with a one-letter game prefix (Collection).
+  (loader_mw.c)
+- Magnetic Windows, Amiga and Atari ST: Wonderland and the Magnetic
+  Scrolls Collection Volume 1, as images of their four disks (.adf for
+  the Amiga, .st or .msa for the ST), which must be in the same folder.
+  The game is a program for the 68000 and becomes a version 5 .mag file,
+  which emu_native.c runs with the processor in m68k.c.
+  (loader_mw_native.c)
+- The earlier MS-DOS releases: The Pawn, The Guild of Thieves, Jinxter,
+  Corruption, Fish! and Myth. These are numbered files PAWN1, PAWN2 ...
+  (GUILD, JINX, CORR, FILE) and the pictures in DISK1.PIX and DISK2.PIX.
+  (loader_msdos.c)
+- The Commodore 64 releases of the same six games, as .d64 disk images.
+  All but Myth are on two disk sides, whose images must be in the same
+  folder. (loader_c64.c)
+- The Amstrad CPC releases, as .dsk disk images of the two disk sides:
+  The Pawn, The Guild of Thieves and Jinxter; Corruption and Fish! are
+  untested. The Spectrum +3 releases, one .dsk each and text only: The
+  Pawn, Jinxter, Corruption and Fish!. (loader_cpc.c)
+- The Atari 8-bit releases, as .atr disk images of the two disk sides:
+  The Pawn; The Guild of Thieves and Jinxter are untested.
+  (loader_atari8.c)
+- The Apple II releases, as .woz or .nib disk images: The Pawn and The
+  Guild of Thieves, from their first disk side, and Jinxter, from two
+  sides, all without pictures; and Corruption, from two sides, with its
+  double high resolution pictures if the third side is there as well.
+  (loader_apple2.c)
+- The Acorn Archimedes releases, as .adf disk images: Corruption and
+  Fish!; The Pawn, The Guild of Thieves and Jinxter are untested.
+  (loader_archimedes.c)
+- Corruption for the Amiga (.adf), the Atari ST (.ipf or .stx) and the
+  Macintosh, Fish! for the Amiga (.adf) and the Atari ST (.stx), The
+  Guild of Thieves for the Amiga (.adf) and the Atari ST (.stx), The
+  Pawn for the Amiga (.adf), the Atari ST (.st or .stx) and the
+  Macintosh, Myth for the Amiga (.adf), and Jinxter as it was before
+  Magnetic Windows for the Amiga (.adf), the Atari ST (.st or .msa) and
+  the Macintosh (a disk image, .dsk, .img or .image, or the game's .ovr
+  file with its .pic file beside it). These carry no story for an
+  interpreter: the game is 68000 code in one program with the machine's
+  side of it, and that program is what runs. (loader_68k.c)
+
+Left as upstream has them, and built by nothing here: `Generic/upstream/`
+(the command-line front end `main.c`, `myth.c`, `passwd.c`, and the
+converters `gfxlink.c`, `gfxlink2.c`, `hintlink.c`, `sndlink.c` and
+`xtract*.c`, which expect `Generic/` on the include path), `MakeDist.bat`
+and `Glk/glk_readme.txt`. `glk.c` builds only with `GARGLK` defined, as in
+Spatterlight and Gargoyle.
 
 `test/` has the headless test suite: `make -C test check`, or
-`test/run_tests.sh`. `TODO.md` is the history of the work on the loaders.
+`test/run_tests.sh`; `make -C test check-sources` checks that the Xcode
+project and `test/Makefile` list every source. `HISTORY.md` is the
+history of the work on the loaders; `TODO.md` lists what is left to do
+to the structure of the code.

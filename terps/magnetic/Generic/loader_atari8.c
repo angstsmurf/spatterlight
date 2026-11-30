@@ -282,17 +282,11 @@ static void free_set(struct atari_set *s)
 
 static type8 *read_image(const char *path)
 {
-	struct ldr_buf b = {0, 0, 0, 0};
-	FILE *f;
-	long size;
+	struct ldr_buf b;
 
-	if (!ldr_has_extension(path, "atr") || !(f = fopen(path, "rb")))
+	if (!ldr_has_extension(path, "atr") || !ldr_read_file(path, ATR_SIZE, ATR_SIZE, &b))
 		return 0;
-	fseek(f, 0, SEEK_END);
-	size = ftell(f);
-	fclose(f);
-	if (size != ATR_SIZE || !ldr_append_file(&b, path) || b.len != ATR_SIZE ||
-		b.p[0] != 0x96 || b.p[1] != 0x02)
+	if (b.p[0] != 0x96 || b.p[1] != 0x02)
 	{
 		ldr_buf_free(&b);
 		return 0;
@@ -336,83 +330,86 @@ static int is_second_disk(const type8 *image, const struct atari_game *g)
 	return 1;
 }
 
+/* What find_disks() looks for: the set, which disk of it was found first,
+   and which is wanted. */
+struct atari_search
+{
+	struct atari_set *s;
+	int have, want;
+};
+
+/* The callbacks of find_disks(). In a folder the first disk is looked for
+   first; a disk given may be either. */
+static int take_first(void *ctx, const char *path, int given)
+{
+	struct atari_search *a = ctx;
+	struct atari_set *s = a->s;
+	type8 *image = read_image(path);
+
+	if (!image)
+		return 0;
+	if ((s->game = game_of_first_disk(image)))
+		a->have = 0;
+	else if (given)
+		a->have = 1;
+	else
+	{
+		free(image);
+		return 0;
+	}
+	a->want = 1 - a->have;
+	s->disk[a->have] = image;
+	s->path[a->have] = strdup(path);
+	return 1;
+}
+
+static int want_more(void *ctx)
+{
+	const struct atari_search *a = ctx;
+
+	return !a->s->disk[a->want];
+}
+
+static void take_other(void *ctx, const char *path)
+{
+	struct atari_search *a = ctx;
+	struct atari_set *s = a->s;
+	const struct atari_game *g;
+	type8 *image;
+
+	if (!s->path[a->have] || !(image = read_image(path)))
+		return;
+	g = game_of_first_disk(image);
+	if (a->want == 0 ? g && is_second_disk(s->disk[1], g) : is_second_disk(image, s->game))
+	{
+		s->disk[a->want] = image;
+		s->path[a->want] = strdup(path);
+		if (a->want == 0)
+			s->game = g;
+	}
+	else
+		free(image);
+}
+
 /* Finds the two disks of the game path belongs to: path is an .atr file
    or a folder with one. The other disk is an image in the same folder,
    one with a name like the first one's if there is a choice. Returns 0
    if there is no game; if only one disk was found, the other is 0. */
 static int find_disks(const char *path, struct atari_set *s)
 {
-	char *dir, **list = 0;
-	size_t count, i;
-	int is_dir, fit, have = -1, want;
+	static const char *const extensions[] = { "atr", 0 };
+	static const struct ldr_disk_search search =
+		{ extensions, take_first, want_more, take_other };
+	struct atari_search a = { s, -1, -1 };
 
 	memset(s, 0, sizeof(*s));
-	if (!(dir = ldr_folder_of(path, &is_dir)))
-		return 0;
-	count = ldr_list_files(dir, "atr", &list);
-	free(dir);
-	if (is_dir)
-	{
-		for (i = 0; i < count && !s->game; i++)
-			if ((s->disk[0] = read_image(list[i])))
-			{
-				if ((s->game = game_of_first_disk(s->disk[0])))
-					s->path[0] = strdup(list[i]);
-				else
-				{
-					free(s->disk[0]);
-					s->disk[0] = 0;
-				}
-			}
-		have = s->game ? 0 : -1;
-	}
-	else
-	{
-		type8 *image = read_image(path);
-
-		if (image && (s->game = game_of_first_disk(image)))
-			have = 0;
-		else if (image)
-			have = 1;
-		if (have >= 0)
-		{
-			s->disk[have] = image;
-			s->path[have] = strdup(path);
-		}
-	}
-	want = 1 - have;
-	for (fit = 2; fit >= 1 && have >= 0 && !s->disk[want]; fit--)
-		for (i = 0; i < count && !s->disk[want]; i++)
-		{
-			const struct atari_game *g;
-			type8 *image;
-
-			if (!s->path[have] ||
-				!strcmp(ldr_base_name(s->path[have]), ldr_base_name(list[i])) ||
-				ldr_name_fit(ldr_base_name(s->path[have]), ldr_base_name(list[i])) != fit ||
-				!(image = read_image(list[i])))
-				continue;
-			g = game_of_first_disk(image);
-			if (want == 0 ? g && is_second_disk(s->disk[1], g) : is_second_disk(image, s->game))
-			{
-				s->disk[want] = image;
-				s->path[want] = strdup(list[i]);
-				if (want == 0)
-					s->game = g;
-			}
-			else
-				free(image);
-		}
-	ldr_free_list(list, count);
-	if (!s->game || !s->path[have] || (s->disk[want] && !s->path[want]))
+	if (!ldr_find_disks(path, &search, &a) || !s->game || !s->path[a.have] ||
+		(s->disk[a.want] && !s->path[a.want]))
 	{
 		free_set(s);
 		return 0;
 	}
-	s->first_path = s->path[have];
-	if (s->path[want] &&
-		strcasecmp(ldr_base_name(s->path[want]), ldr_base_name(s->first_path)) < 0)
-		s->first_path = s->path[want];
+	s->first_path = ldr_first_name(s->path[a.have], s->path[a.want]);
 	return 1;
 }
 
@@ -500,7 +497,7 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	const struct atari_game *g = s->game;
 	type32 code_size, undo_size = 0, strings_size, string1_size = 0, decode_at, dict_size = 0;
 	type32 left = 0, left2 = 0, start, number = 0, i, found;
-	struct ldr_mag_header h = {0};
+	struct ms_mag_header h = {0};
 	const type8 *p, *p2;
 	int ok;
 
@@ -561,7 +558,7 @@ static int build_mag(const struct atari_set *s, struct ldr_buf *mag, char *err, 
 	h.undo_size = undo_size;
 	if ((found = ldr_find_pattern(mag->p + 42, code_size, g->undo_pc)))
 		h.undo_pc = found + 42;
-	ldr_put_mag_header(mag->p, &h);
+	ms_put_mag_header(mag->p, &h);
 	ldr_nop_pattern(mag->p + 42, code_size, g->protection, g->protection_at);
 	return 1;
 }

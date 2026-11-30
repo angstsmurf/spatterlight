@@ -6,6 +6,7 @@
 #define MAGNETIC_LOADER_INTERNAL_H
 
 #include "loaders.h"
+#include "ms_bytes.h"
 
 /* Growable byte buffer. Once an allocation fails, failed is set and
    further additions do nothing. */
@@ -38,34 +39,6 @@ const char *ldr_base_name(const char *path);
    malloc'ed string and sets *is_dir, or returns 0 if path doesn't exist. */
 char *ldr_folder_of(const char *path, int *is_dir);
 
-static inline type32 le16(const type8 *p)
-{
-	return (type32)p[0] | ((type32)p[1] << 8);
-}
-
-static inline type32 le32(const type8 *p)
-{
-	return le16(p) | (le16(p + 2) << 16);
-}
-
-static inline type32 be16(const type8 *p)
-{
-	return ((type32)p[0] << 8) | p[1];
-}
-
-static inline type32 be32(const type8 *p)
-{
-	return (be16(p) << 16) | be16(p + 2);
-}
-
-static inline void put_be32(type8 *p, type32 v)
-{
-	p[0] = (type8)(v >> 24);
-	p[1] = (type8)(v >> 16);
-	p[2] = (type8)(v >> 8);
-	p[3] = (type8)v;
-}
-
 /* Whether path ends with a dot and ext (lower case), ignoring case. */
 int ldr_has_extension(const char *path, const char *ext);
 
@@ -77,6 +50,34 @@ void ldr_free_list(char **list, size_t count);
 /* How well another file's name fits as a further disk of name: 2 for a
    name that differs in one character (PAWN0.D64, PAWN1.D64), else 1. */
 int ldr_name_fit(const char *name, const char *other);
+
+/* Reads a whole file of min to max bytes into b. Returns 0, and b empty,
+   if it can't be read or is of another size. */
+int ldr_read_file(const char *path, long min, long max, struct ldr_buf *b);
+
+/* Finds the disks of the game path belongs to, path being a disk image or
+   a folder with one. The images are the files with one of the extensions
+   (a list that ends with 0) in path's folder.
+
+   first() is offered path, or for a folder each image in turn until it
+   takes one, and returns 1 if it does. Then, while more() returns 1,
+   other() is offered the other images of the folder, those whose name
+   differs from the taken one's in one character (by ldr_name_fit) before
+   the rest, in order of name within each. other() takes those it wants.
+   Returns 1 if first() took a disk. */
+struct ldr_disk_search
+{
+	const char *const *extensions;
+	int (*first)(void *ctx, const char *path, int given);
+	int (*more)(void *ctx);
+	void (*other)(void *ctx, const char *path);
+};
+
+int ldr_find_disks(const char *path, const struct ldr_disk_search *search, void *ctx);
+
+/* Of two paths, the one whose file name sorts first, ignoring case; either
+   may be 0. */
+const char *ldr_first_name(const char *a, const char *b);
 
 /* Reads bits from the top of each byte down. */
 struct ldr_bit_reader
@@ -127,17 +128,8 @@ void ldr_add_mapi_blank(struct ldr_buf *out);
 void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 	type32 height);
 
-/* The 42-byte header of a .mag file ("MaSc"). Sizes are in bytes;
-   decode is where the decoding table starts in the strings, undo_size how
-   much of the code changes during play, and undo_pc the code offset (from
-   the start of the file) at which the game saves its undo state, or 0. */
-struct ldr_mag_header
-{
-	type8 version;
-	type32 total, code, string1, string2, dict, decode, undo_size, undo_pc;
-};
-
-void ldr_put_mag_header(type8 *p, const struct ldr_mag_header *h);
+/* The header of the .mag file is written with ms_put_mag_header() (see
+   ms_bytes.h). */
 
 /* The emulator only takes 64K in the first string section: whatever is
    past that is counted as the start of the second. */
@@ -186,6 +178,6 @@ extern const struct ms_loader ms_loader_cpc;
 extern const struct ms_loader ms_loader_atari8;
 extern const struct ms_loader ms_loader_apple2;
 extern const struct ms_loader ms_loader_archimedes;
-extern const struct ms_loader ms_loader_amiga;
+extern const struct ms_loader ms_loader_68k;
 
 #endif

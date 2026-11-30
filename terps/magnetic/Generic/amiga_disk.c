@@ -29,16 +29,11 @@
 #include <string.h>
 
 #include "amiga_disk.h"
+#include "ms_bytes.h"
 
 #define BLOCK 512
 #define HASH_SIZE 72
 #define NAME_MAX_LEN 30
-
-static type32 get32(const type8 *p)
-{
-	return ((type32)p[0] << 24) | ((type32)p[1] << 16)
-		| ((type32)p[2] << 8) | p[3];
-}
 
 static const type8 *block(const type8 *image, size_t size, type32 n)
 {
@@ -54,7 +49,7 @@ static const type8 *root_block(const type8 *image, size_t size)
 	if (!image || size < 4 * BLOCK || memcmp(image, "DOS", 3) != 0)
 		return 0;
 	b = block(image, size, (type32)(size / BLOCK / 2));
-	if (!b || get32(b) != 2 || get32(b + BLOCK - 4) != 1)
+	if (!b || be32(b) != 2 || be32(b + BLOCK - 4) != 1)
 		return 0;
 	return b;
 }
@@ -124,7 +119,7 @@ static const type8 *find_entry(const type8 *image, size_t size,
 
 	for (i = 0; i < HASH_SIZE; i++)
 	{
-		type32 e = get32(dir + 24 + 4 * i);
+		type32 e = be32(dir + 24 + 4 * i);
 
 		for (steps = 0; e && steps < 4096; steps++)
 		{
@@ -135,7 +130,7 @@ static const type8 *find_entry(const type8 *image, size_t size,
 			entry_name(b, buf);
 			if (same_name(buf, name, n))
 				return b;
-			e = get32(b + BLOCK - 16);
+			e = be32(b + BLOCK - 16);
 		}
 	}
 	return 0;
@@ -150,7 +145,7 @@ static const type8 *find_path(const type8 *image, size_t size,
 	while (b && *path)
 	{
 		size_t n = strcspn(path, "/");
-		type32 kind = get32(b + BLOCK - 4);
+		type32 kind = be32(b + BLOCK - 4);
 
 		if (n)
 		{
@@ -175,12 +170,12 @@ int amiga_disk_list(const type8 *image, size_t size, const char *path,
 
 	if (!dir)
 		return 0;
-	kind = get32(dir + BLOCK - 4);
+	kind = be32(dir + BLOCK - 4);
 	if (kind != 1 && kind != 2)
 		return 0;
 	for (i = 0; i < HASH_SIZE; i++)
 	{
-		type32 e = get32(dir + 24 + 4 * i);
+		type32 e = be32(dir + 24 + 4 * i);
 
 		for (steps = 0; e && steps < 4096; steps++)
 		{
@@ -188,15 +183,15 @@ int amiga_disk_list(const type8 *image, size_t size, const char *path,
 
 			if (!b)
 				break;
-			kind = get32(b + BLOCK - 4);
+			kind = be32(b + BLOCK - 4);
 			entry_name(b, name);
 			if (kind == 2 || kind == 0xfffffffd)
 			{
 				if (!visit(context, name, kind == 2,
-					kind == 2 ? 0 : get32(b + BLOCK - 188)))
+					kind == 2 ? 0 : be32(b + BLOCK - 188)))
 					return 1;
 			}
-			e = get32(b + BLOCK - 16);
+			e = be32(b + BLOCK - 16);
 		}
 	}
 	return 1;
@@ -213,9 +208,9 @@ type8 *amiga_disk_read(const type8 *image, size_t size, const char *path,
 
 	if (length)
 		*length = 0;
-	if (!b || get32(b + BLOCK - 4) != 0xfffffffd)
+	if (!b || be32(b + BLOCK - 4) != 0xfffffffd)
 		return 0;
-	total = get32(b + BLOCK - 188);
+	total = be32(b + BLOCK - 188);
 	if ((size_t)total > size)
 		return 0;
 	out = malloc(total ? total : 1);
@@ -224,20 +219,20 @@ type8 *amiga_disk_read(const type8 *image, size_t size, const char *path,
 
 	for (steps = 0; b && done < total && steps < 4096; steps++)
 	{
-		type32 count = get32(b + 8), i;
+		type32 count = be32(b + 8), i;
 
 		if (count > HASH_SIZE)
 			break;
 		for (i = 0; i < count && done < total; i++)
 		{
-			const type8 *d = block(image, size, get32(b + BLOCK - 204 - 4 * i));
+			const type8 *d = block(image, size, be32(b + BLOCK - 204 - 4 * i));
 			type32 n = BLOCK;
 
 			if (!d)
 				goto damaged;
 			if (!fast)
 			{
-				n = get32(d + 12);
+				n = be32(d + 12);
 				if (n > BLOCK - 24)
 					goto damaged;
 				d += 24;
@@ -247,7 +242,7 @@ type8 *amiga_disk_read(const type8 *image, size_t size, const char *path,
 			memcpy(out + done, d, n);
 			done += n;
 		}
-		b = block(image, size, get32(b + BLOCK - 8));
+		b = block(image, size, be32(b + BLOCK - 8));
 	}
 	if (done < total)
 		goto damaged;

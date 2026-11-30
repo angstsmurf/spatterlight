@@ -259,21 +259,11 @@ static const struct cpc_game *game_of_disk(const struct cpc_disk *d)
 /* Reads a disk of one of the games. */
 static int read_disk(const char *path, struct cpc_disk *d, const struct cpc_game **game)
 {
-	struct ldr_buf b = {0, 0, 0, 0};
-	FILE *f;
-	long size;
+	struct ldr_buf b;
 
 	memset(d, 0, sizeof(*d));
-	if (!ldr_has_extension(path, "dsk") || !(f = fopen(path, "rb")))
+	if (!ldr_has_extension(path, "dsk") || !ldr_read_file(path, 0x200, MAX_IMAGE_SIZE, &b))
 		return 0;
-	fseek(f, 0, SEEK_END);
-	size = ftell(f);
-	fclose(f);
-	if (size < 0x200 || size > MAX_IMAGE_SIZE || !ldr_append_file(&b, path) || b.len < 0x200)
-	{
-		ldr_buf_free(&b);
-		return 0;
-	}
 	d->image = b.p;
 	d->size = b.len;
 	if (!map_sectors(d) || !(*game = game_of_disk(d)) || !(d->path = strdup(path)))
@@ -301,53 +291,60 @@ static void free_set(struct cpc_set *s)
 	memset(s, 0, sizeof(*s));
 }
 
+/* The callbacks of find_disks(). */
+static int take_first(void *ctx, const char *path, int given)
+{
+	struct cpc_set *s = ctx;
+
+	(void)given;
+	s->disks = read_disk(path, &s->disk[0], &s->game);
+	return s->disks;
+}
+
+static int want_more(void *ctx)
+{
+	const struct cpc_set *s = ctx;
+
+	return s->disks < MAX_DISKS;
+}
+
+/* Another disk is an image of the same game, for the same machine, that
+   is no copy of one the set has. */
+static void take_other(void *ctx, const char *path)
+{
+	struct cpc_set *s = ctx;
+	struct cpc_disk *d = &s->disk[s->disks];
+	const struct cpc_game *game;
+	int same = 0, k;
+
+	if (!read_disk(path, d, &game))
+		return;
+	for (k = 0; k < s->disks; k++)
+		same |= d->size == s->disk[k].size &&
+			!memcmp(d->image, s->disk[k].image, d->size);
+	if (game != s->game || same || d->spectrum != s->disk[0].spectrum)
+		free_disk(d);
+	else
+		s->disks++;
+}
+
 /* Finds the disks of the game path belongs to: path is a .dsk file or a
    folder with one. The other disks are the images of the same game in
    the same folder, those with a name like the first one's before the
    rest. Returns 0 if there is no game. */
 static int find_disks(const char *path, struct cpc_set *s)
 {
-	char *dir, **list = 0;
-	size_t count, i;
-	int is_dir, fit, k;
+	static const char *const extensions[] = { "dsk", 0 };
+	static const struct ldr_disk_search search =
+		{ extensions, take_first, want_more, take_other };
+	int k;
 
 	memset(s, 0, sizeof(*s));
-	if (!(dir = ldr_folder_of(path, &is_dir)))
+	if (!ldr_find_disks(path, &search, s))
 		return 0;
-	count = ldr_list_files(dir, "dsk", &list);
-	free(dir);
-	if (is_dir)
-	{
-		for (i = 0; i < count && !s->disks; i++)
-			s->disks = read_disk(list[i], &s->disk[0], &s->game);
-	}
-	else
-		s->disks = read_disk(path, &s->disk[0], &s->game);
-	for (fit = 2; fit >= 1 && s->disks; fit--)
-		for (i = 0; i < count && s->disks < MAX_DISKS; i++)
-		{
-			const char *name = ldr_base_name(s->disk[0].path), *other = ldr_base_name(list[i]);
-			struct cpc_disk *d = &s->disk[s->disks];
-			const struct cpc_game *game;
-			int same = 0;
-
-			if (!strcmp(name, other) || ldr_name_fit(name, other) != fit ||
-				!read_disk(list[i], d, &game))
-				continue;
-			for (k = 0; k < s->disks; k++)
-				same |= d->size == s->disk[k].size &&
-					!memcmp(d->image, s->disk[k].image, d->size);
-			if (game != s->game || same || d->spectrum != s->disk[0].spectrum)
-				free_disk(d);
-			else
-				s->disks++;
-		}
-	ldr_free_list(list, count);
 	for (k = 0; k < s->disks; k++)
-		if (!s->first_path ||
-			strcasecmp(ldr_base_name(s->disk[k].path), ldr_base_name(s->first_path)) < 0)
-			s->first_path = s->disk[k].path;
-	return s->disks > 0;
+		s->first_path = ldr_first_name(s->first_path, s->disk[k].path);
+	return 1;
 }
 
 /* Files */
@@ -451,7 +448,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 {
 	const struct cpc_game *g = s->game;
 	type32 code_size, string1_size, string2_size, dict_size, start;
-	struct ldr_mag_header h = {0};
+	struct ms_mag_header h = {0};
 	int ok;
 
 	ok = add_file(s, 1, 1, mag);
@@ -483,7 +480,7 @@ static int build_spectrum_mag(const struct cpc_set *s, struct ldr_buf *mag, char
 	h.dict = dict_size;
 	h.decode = string1_size;
 	h.undo_size = code_size;
-	ldr_put_mag_header(mag->p, &h);
+	ms_put_mag_header(mag->p, &h);
 	patch_mag(g, mag, code_size);
 	return 1;
 }
@@ -496,7 +493,7 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	const struct cpc_game *g = s->game;
 	struct ldr_buf packed = {0, 0, 0, 0};
 	type32 code_size, undo_size, string1_size, string2_size, dict_size = 0, start, i;
-	struct ldr_mag_header h = {0};
+	struct ms_mag_header h = {0};
 	int ok, missing = 0;
 
 	ldr_buf_add_zeros(mag, 42);
@@ -559,7 +556,7 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 	h.dict = dict_size;
 	h.decode = string1_size; /* start of the decoding table */
 	h.undo_size = undo_size;
-	ldr_put_mag_header(mag->p, &h);
+	ms_put_mag_header(mag->p, &h);
 	patch_mag(g, mag, code_size);
 	return 1;
 }

@@ -1,0 +1,410 @@
+/*
+ * loader_util.c -- the loaders' toolbox: growable buffers, reading
+ * files and listing folders, unpacking, the story file's header, and
+ * finding and changing patterns in a game's code.
+ */
+
+#include <ctype.h>
+#include <dirent.h>
+#include <stdarg.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <strings.h>
+#include <sys/stat.h>
+
+#include "loader_internal.h"
+
+/* Growable byte buffer */
+
+void ldr_buf_reserve(struct ldr_buf *b, type32 n)
+{
+	type8 *q;
+	type32 cap;
+
+	if (b->failed || b->len + n <= b->cap)
+		return;
+	cap = b->cap ? b->cap : 4096;
+	while (cap < b->len + n)
+		cap *= 2;
+	if (!(q = realloc(b->p, cap)))
+	{
+		b->failed = 1;
+		return;
+	}
+	b->p = q;
+	b->cap = cap;
+}
+
+void ldr_buf_add(struct ldr_buf *b, const void *data, type32 n)
+{
+	ldr_buf_reserve(b, n);
+	if (b->failed)
+		return;
+	memcpy(b->p + b->len, data, n);
+	b->len += n;
+}
+
+void ldr_buf_add_zeros(struct ldr_buf *b, type32 n)
+{
+	ldr_buf_reserve(b, n);
+	if (b->failed)
+		return;
+	memset(b->p + b->len, 0, n);
+	b->len += n;
+}
+
+void ldr_buf_add_le16(struct ldr_buf *b, type32 v)
+{
+	type8 x[2];
+
+	x[0] = (type8)v;
+	x[1] = (type8)(v >> 8);
+	ldr_buf_add(b, x, 2);
+}
+
+void ldr_buf_add_be16(struct ldr_buf *b, type32 v)
+{
+	type8 x[2];
+
+	x[0] = (type8)(v >> 8);
+	x[1] = (type8)v;
+	ldr_buf_add(b, x, 2);
+}
+
+void ldr_buf_add_be32(struct ldr_buf *b, type32 v)
+{
+	type8 x[4];
+
+	put_be32(x, v);
+	ldr_buf_add(b, x, 4);
+}
+
+void ldr_buf_free(struct ldr_buf *b)
+{
+	free(b->p);
+	memset(b, 0, sizeof(*b));
+}
+
+int ldr_append_file(struct ldr_buf *b, const char *path)
+{
+	FILE *f = fopen(path, "rb");
+	type8 chunk[65536];
+	size_t n;
+
+	if (!f)
+		return 0;
+	while ((n = fread(chunk, 1, sizeof(chunk), f)) > 0)
+		ldr_buf_add(b, chunk, (type32)n);
+	fclose(f);
+	return !b->failed;
+}
+
+void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_buf *gfx,
+	int have_gfx, const char *title, const char *ifid)
+{
+	game->mag = mag->p;
+	game->mag_size = mag->len;
+	if (have_gfx)
+	{
+		game->gfx = gfx->p;
+		game->gfx_size = gfx->len;
+	}
+	else
+		ldr_buf_free(gfx);
+	game->title = title;
+	game->ifid = ifid;
+}
+
+void ldr_set_error(char *err, size_t err_size, const char *fmt, ...)
+{
+	va_list ap;
+
+	if (!err || !err_size)
+		return;
+	va_start(ap, fmt);
+	vsnprintf(err, err_size, fmt, ap);
+	va_end(ap);
+}
+
+const char *ldr_base_name(const char *path)
+{
+	const char *s = strrchr(path, '/');
+
+	return s ? s + 1 : path;
+}
+
+char *ldr_folder_of(const char *path, int *is_dir)
+{
+	struct stat st;
+	const char *base = ldr_base_name(path);
+	char *dir;
+
+	if (stat(path, &st) != 0)
+		return 0;
+	if ((*is_dir = S_ISDIR(st.st_mode)))
+		return strdup(path);
+	if (base == path)
+		return strdup(".");
+	if (base == path + 1)
+		return strdup("/");
+	if ((dir = malloc((size_t)(base - path))))
+	{
+		memcpy(dir, path, (size_t)(base - path - 1));
+		dir[base - path - 1] = 0;
+	}
+	return dir;
+}
+
+/* Disk images in a folder */
+
+int ldr_has_extension(const char *path, const char *ext)
+{
+	size_t n = strlen(path), e = strlen(ext), i;
+
+	if (n <= e + 1 || path[n - e - 1] != '.')
+		return 0;
+	for (i = 0; i < e; i++)
+		if (tolower((unsigned char)path[n - e + i]) != ext[i])
+			return 0;
+	return 1;
+}
+
+static int compare_names(const void *a, const void *b)
+{
+	return strcasecmp(*(char *const *)a, *(char *const *)b);
+}
+
+size_t ldr_list_files(const char *dir, const char *ext, char ***list)
+{
+	DIR *d = opendir(dir);
+	struct dirent *e;
+	size_t count = 0, cap = 0;
+
+	*list = 0;
+	if (!d)
+		return 0;
+	while ((e = readdir(d)))
+	{
+		size_t n = strlen(dir) + strlen(e->d_name) + 2;
+		char *path;
+
+		if (!ldr_has_extension(e->d_name, ext))
+			continue;
+		if (count == cap)
+		{
+			char **grown = realloc(*list, (cap = cap ? 2 * cap : 16) * sizeof(char *));
+
+			if (!grown)
+				break;
+			*list = grown;
+		}
+		if (!(path = malloc(n)))
+			break;
+		snprintf(path, n, "%s/%s", dir, e->d_name);
+		(*list)[count++] = path;
+	}
+	closedir(d);
+	if (count)
+		qsort(*list, count, sizeof(char *), compare_names);
+	return count;
+}
+
+void ldr_free_list(char **list, size_t count)
+{
+	size_t i;
+
+	for (i = 0; i < count; i++)
+		free(list[i]);
+	free(list);
+}
+
+int ldr_name_fit(const char *name, const char *other)
+{
+	size_t i, n = strlen(name), differ = 0;
+
+	if (strlen(other) != n)
+		return 1;
+	for (i = 0; i < n; i++)
+		differ += tolower((unsigned char)name[i]) != tolower((unsigned char)other[i]);
+	return differ == 1 ? 2 : 1;
+}
+
+int ldr_read_file(const char *path, long min, long max, struct ldr_buf *b)
+{
+	FILE *f;
+	long size;
+
+	memset(b, 0, sizeof(*b));
+	if (!(f = fopen(path, "rb")))
+		return 0;
+	fseek(f, 0, SEEK_END);
+	size = ftell(f);
+	fclose(f);
+	if (size < min || size > max || !ldr_append_file(b, path) ||
+		b->len < (type32)min || b->len > (type32)max)
+	{
+		ldr_buf_free(b);
+		return 0;
+	}
+	return 1;
+}
+
+int ldr_find_disks(const char *path, const struct ldr_disk_search *search, void *ctx)
+{
+	char *dir, **list = 0, *taken = 0;
+	size_t count = 0, i;
+	int is_dir, fit, e;
+
+	if (!(dir = ldr_folder_of(path, &is_dir)))
+		return 0;
+	/* One list, of each extension in turn. */
+	for (e = 0; search->extensions[e]; e++)
+	{
+		char **more = 0, **grown;
+		size_t n = ldr_list_files(dir, search->extensions[e], &more);
+
+		if (!n)
+			continue;
+		if (!(grown = realloc(list, (count + n) * sizeof(*list))))
+		{
+			ldr_free_list(more, n);
+			continue;
+		}
+		list = grown;
+		memcpy(list + count, more, n * sizeof(*list));
+		count += n;
+		free(more);
+	}
+	free(dir);
+
+	if (is_dir)
+	{
+		for (i = 0; i < count && !taken; i++)
+			if (search->first(ctx, list[i], 0))
+				taken = list[i];
+	}
+	else if (search->first(ctx, path, 1))
+		taken = (char *)path;
+
+	for (fit = 2; fit >= 1 && taken; fit--)
+		for (i = 0; i < count && search->more(ctx); i++)
+		{
+			const char *name = ldr_base_name(taken), *other = ldr_base_name(list[i]);
+
+			if (strcmp(name, other) && ldr_name_fit(name, other) == fit)
+				search->other(ctx, list[i]);
+		}
+	ldr_free_list(list, count);
+	return taken != 0;
+}
+
+const char *ldr_first_name(const char *a, const char *b)
+{
+	if (!a || !b)
+		return a ? a : b;
+	return strcasecmp(ldr_base_name(b), ldr_base_name(a)) < 0 ? b : a;
+}
+
+/* Packed game files */
+
+int ldr_unpack(const type8 *in, type32 in_len, struct ldr_buf *out)
+{
+	struct ldr_bit_reader r;
+	const type8 *table = in + 1;
+	type32 table_size, count, i, j;
+
+	if (in_len >= 2 && in[0] == 0x49 && in[1] == 0xFA)
+	{
+		ldr_buf_add(out, in, in_len);
+		return !out->failed;
+	}
+	if (in_len < 3 || in_len < (table_size = in[0]) + 3)
+		return 0;
+	count = be16(in + 1 + table_size);
+	r.p = in + 3 + table_size;
+	r.end = in + in_len;
+	r.mask = 0;
+	r.byte = 0;
+	for (i = 0; i < count; i++)
+	{
+		type8 sym[4];
+
+		for (j = 0; j < 4; j++)
+		{
+			type32 node = 0;
+
+			while (node < 0x80)
+			{
+				int bit = ldr_next_bit(&r);
+
+				/* The last bits may lie past the end of the file. */
+				node = 2 * node + (bit == 0);
+				if (node >= table_size)
+					return 0;
+				node = table[node];
+			}
+			sym[j] = (type8)(node & 0x3F);
+		}
+		for (j = 0; j < 3; j++)
+			sym[j] |= (type8)((sym[3] << (2 * j + 2)) & 0xC0);
+		ldr_buf_add(out, sym, 3);
+	}
+	return !out->failed;
+}
+
+/* The story file */
+
+void ldr_split_strings(type32 string1_size, type32 string2_size, type32 *string1,
+	type32 *string2)
+{
+	*string1 = string1_size < 0x10000 ? string1_size : 0x10000;
+	*string2 = string2_size + (string1_size - *string1);
+}
+
+static int hex_digit(char c)
+{
+	return c <= '9' ? c - '0' : c - 'a' + 10;
+}
+
+type32 ldr_find_pattern(const type8 *code, type32 len, const char *pattern)
+{
+	type32 n = (type32)strlen(pattern) / 2, i, j, found = 0;
+
+	for (i = 1; i + n <= len; i++)
+	{
+		for (j = 0; j < n; j++)
+			if (pattern[2 * j] != '?' &&
+				code[i + j] != hex_digit(pattern[2 * j]) * 16 + hex_digit(pattern[2 * j + 1]))
+				break;
+		if (j < n)
+			continue;
+		if (found)
+			return 0;
+		found = i;
+	}
+	return found;
+}
+
+void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32 at)
+{
+	type32 found;
+
+	if (pattern && (found = ldr_find_pattern(code, len, pattern)))
+	{
+		code[found + at] = 0x4E; /* NOP */
+		code[found + at + 1] = 0x71;
+	}
+}
+
+void ldr_descramble(const type8 *in, type8 *out, type32 size, type32 number)
+{
+	type32 pivot = number % 8, i;
+
+	for (i = 0; i < size; i++)
+		out[i] = in[size - 1 - i];
+	for (i = 0; i < pivot; i++)
+		out[i] ^= out[pivot];
+	for (i = pivot + 1; i < size; i++)
+		out[i] ^= out[i - (1 + pivot)];
+}

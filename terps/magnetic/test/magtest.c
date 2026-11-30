@@ -40,11 +40,11 @@
 #include <string.h>
 
 #include "defs.h"
+#include "emu_internal.h"
 #ifndef MAGTEST_NO_LOADER
 #include "loaders.h"
 #endif
 
-extern type8 *code;
 extern type8 *gfx2_hdr;
 extern type8 *gfx_data;
 extern type16 gfx2_hsize;
@@ -149,7 +149,7 @@ void ms_showpic(type32 c, type8 mode)
 	if (!print_pics || mode == 0)
 		return;
 	if (ms_is_magwin())
-		printf("[pic %.8s]\n", (char *)(code + c));
+		printf("[pic %.8s]\n", (char *)(emu_game.code + c));
 	else
 		printf("[pic %u]\n", (unsigned)c);
 }
@@ -458,11 +458,11 @@ static int write_file(const char *dir, const char *name, const type8 *p,
 #ifndef MAGTEST_NO_LOADER
 /* Writes the title of a game whose title is RGB to dir/name, a PPM. */
 static int write_ppm(const char *dir, const char *name,
-                     const struct ms_loaded_game *game)
+                     const struct ms_title_screen *title)
 {
 	char path[1024];
 	FILE *f;
-	type32 k, n = (type32)game->title_width * game->title_height;
+	type32 k, n = (type32)title->width * title->height;
 
 	snprintf(path, sizeof(path), "%s/%s", dir, name);
 	if (!(f = fopen(path, "wb")))
@@ -470,10 +470,10 @@ static int write_ppm(const char *dir, const char *name,
 		perror(path);
 		return 1;
 	}
-	fprintf(f, "P6\n%u %u\n255\n", game->title_width, game->title_height);
+	fprintf(f, "P6\n%u %u\n255\n", title->width, title->height);
 	for (k = 0; k < n; k++)
 	{
-		unsigned int c = game->title_rgb[k];
+		unsigned int c = title->rgb[k];
 
 		putc(c >> 16 & 0xff, f);
 		putc(c >> 8 & 0xff, f);
@@ -627,23 +627,24 @@ int main(int argc, char **argv)
 		             write_file(dump, "game.hnt", game.hnt, game.hnt_size) ||
 		             write_file(dump, "game.snd", game.snd, game.snd_size)))
 			return 1;
-		if (game.title_rgb && (gfxcheck || dump))
+		if (game.title_screen.rgb && (gfxcheck || dump))
 		{
-			type32 n = (type32)game.title_width * game.title_height, k;
+			type32 n = (type32)game.title_screen.width *
+			           game.title_screen.height, k;
 			type32 sum = 0;
 
 			for (k = 0; k < n; k++)
-				sum = sum * 31 + game.title_rgb[k];
+				sum = sum * 31 + game.title_screen.rgb[k];
 			if (gfxcheck)
-				printf("title %ux%u rgb %08lx\n", game.title_width,
-				       game.title_height, (unsigned long)(sum & 0xffffffff));
-			if (dump && write_ppm(dump, "title.ppm", &game))
+				printf("title %ux%u rgb %08lx\n", game.title_screen.width,
+				       game.title_screen.height, (unsigned long)(sum & 0xffffffff));
+			if (dump && write_ppm(dump, "title.ppm", &game.title_screen))
 				return 1;
 		}
-		if (game.music_disk && (gfxcheck || dump))
+		if (game.title_tune.disk && (gfxcheck || dump))
 		{
 			type32 length, repeat, k, sum = 0;
-			type8 *wav = ms_title_music(&game, &length, &repeat);
+			type8 *wav = ms_title_music(&game.title_tune, &length, &repeat);
 
 			for (k = 0; k < length; k++)
 				sum = sum * 31 + wav[k];

@@ -43,10 +43,10 @@ void item_reset(void)
 
 static type32 object_record(type16 obj)
 {
-	type32 table = version == 5 ? native_properties : properties;
+	type32 table = emu_game.version == 5 ? native_properties : emu_game.properties;
 	type32 offset = table + 14 * (type32)obj;
 
-	if (!table || !obj || obj > fp_size || offset + 14 > mem_size)
+	if (!table || !obj || obj > emu_game.fp_size || offset + 14 > emu_game.mem_size)
 		return 0;
 	return offset;
 }
@@ -84,7 +84,7 @@ static type8 item_request(type8 *data, type16 *length)
 {
 	*length = 0;
 	/* Only a Magnetic Windows game knows of requests */
-	if (version < 4 || native_amiga)
+	if (emu_game.version < 4 || native_amiga)
 		return 0;
 	if (item_naming)
 	{
@@ -135,14 +135,14 @@ static type8 item_request(type8 *data, type16 *length)
    picture of a room entered without one (see picture_room). */
 type8 game_request(type8 *data, type16 *length)
 {
-	type8 kind = item_request(data, length), room = picture_wanted;
+	type8 kind = item_request(data, length), room = emu_room.picture_wanted;
 
 	if (kind)
 		return kind;
-	picture_wanted = 0;
-	if (picture_shown || !room || version < 4 || native_amiga)
+	emu_room.picture_wanted = 0;
+	if (emu_room.picture_shown || !room || emu_game.version < 4 || native_amiga)
 	{
-		picture_shown = 0;
+		emu_room.picture_shown = 0;
 		return 0;
 	}
 	data[0] = 0;
@@ -163,7 +163,7 @@ type16 ms_items(type8 list, type16 *items, type16 max)
 	type16 i, count = 0;
 	int which = list == MS_ITEMS_ROOM;
 
-	if (version < 4 || list > MS_ITEMS_ROOM)
+	if (emu_game.version < 4 || list > MS_ITEMS_ROOM)
 		return 0;
 	for (i = 0; i < item_count[which] && count < max; i++)
 	{
@@ -173,7 +173,7 @@ type16 ms_items(type8 list, type16 *items, type16 max)
 		{
 			type32 offset = object_record(obj);
 			int worn = offset
-				&& code[offset + 6] == 0x04;
+				&& emu_game.code[offset + 6] == 0x04;
 
 			if (worn != (list == MS_ITEMS_WORN))
 				continue;
@@ -212,11 +212,11 @@ type8 ms_item_icon(type16 item, char *name, type16 size)
 
 type8 ms_item_name(type16 item, char *name, type16 size)
 {
-	type32 i = 0, words_length = dict_length;
+	type32 i = 0, words_length = emu_game.dict_length;
 	type16 section = 0, word = 1, length = 0;
-	const type8 *words = dict;
+	const type8 *words = emu_game.dict;
 
-	if (version < 4 || item == 0 || size < 2)
+	if (emu_game.version < 4 || item == 0 || size < 2)
 		return 0;
 	for (i = 0; i < 2; i++)
 	{
@@ -230,10 +230,10 @@ type8 ms_item_name(type16 item, char *name, type16 size)
 			}
 		}
 	}
-	if (version == 5 && native_dictionary)
+	if (emu_game.version == 5 && native_dictionary)
 	{
-		words = code + native_dictionary;
-		words_length = mem_size - NATIVE_SPARE - native_dictionary;
+		words = emu_game.code + native_dictionary;
+		words_length = emu_game.mem_size - NATIVE_SPARE - native_dictionary;
 	}
 	if (!words)
 		return 0;
@@ -276,7 +276,7 @@ type16 request_length = 0;
 
 type8 ms_request(type8 request, const type8 *data, type16 length)
 {
-	if (version < 4 || !request || length > sizeof(request_data))
+	if (emu_game.version < 4 || !request || length > sizeof(request_data))
 		return 0;
 	request_code = request;
 	request_length = length;
@@ -289,9 +289,9 @@ type8 ms_room_visited(type16 room)
 {
 	type32 p = object_record(room);
 
-	if (version < 4 || !p)
+	if (emu_game.version < 4 || !p)
 		return 0;
-	return (type8)((code[p + 6] & 0x40) && (code[p + 4] & 0x10));
+	return (type8)((emu_game.code[p + 6] & 0x40) && (emu_game.code[p + 4] & 0x10));
 }
 
 /* What the game's exits packets (command packets 3 and 1) have said of

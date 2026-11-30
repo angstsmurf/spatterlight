@@ -73,17 +73,17 @@ static type32 undo_diff(const type8 *older, const type8 *newer, type8 *out)
 {
 	type32 pos = 0, size = 0;
 
-	while (pos < undo_size)
+	while (pos < emu_game.undo_size)
 	{
 		type32 same = pos, start, end, length;
 
-		while (pos < undo_size && older[pos] == newer[pos])
+		while (pos < emu_game.undo_size && older[pos] == newer[pos])
 			pos++;
-		if (pos == undo_size)
+		if (pos == emu_game.undo_size)
 			break;
 		same = pos - same;
 		start = end = pos;
-		while (pos < undo_size)
+		while (pos < emu_game.undo_size)
 		{
 			type32 run = pos;
 
@@ -92,9 +92,9 @@ static type32 undo_diff(const type8 *older, const type8 *newer, type8 *out)
 				end = ++pos;
 				continue;
 			}
-			while (run < undo_size && run - pos < 8 && older[run] == newer[run])
+			while (run < emu_game.undo_size && run - pos < 8 && older[run] == newer[run])
 				run++;
-			if (run - pos >= 8 || run == undo_size)
+			if (run - pos >= 8 || run == emu_game.undo_size)
 				break;
 			pos = run;
 		}
@@ -123,7 +123,7 @@ static void undo_patch(type8 *memory, const type8 *diff, type32 size)
 		memcpy(&same, diff + pos, 4);
 		memcpy(&length, diff + pos + 4, 4);
 		at += same;
-		if (length > size - pos - 8 || at > undo_size || length > undo_size - at)
+		if (length > size - pos - 8 || at > emu_game.undo_size || length > emu_game.undo_size - at)
 			return;
 		memcpy(memory + at, diff + pos + 8, length);
 		at += length;
@@ -135,36 +135,36 @@ static void undo_patch(type8 *memory, const type8 *diff, type32 size)
    undo to come back to. */
 void save_undo(void)
 {
-	struct undo_cpu cpu;
+	struct undo_cpu saved;
 	int i;
 
-	memset(&cpu, 0, sizeof cpu);
-	if (version == 5)
+	memset(&saved, 0, sizeof saved);
+	if (emu_game.version == 5)
 	{
 		for (i = 0; i < 8; i++)
 		{
-			cpu.d[i] = native_cpu.d[i];
-			cpu.a[i] = native_cpu.a[i];
+			saved.d[i] = native_cpu.d[i];
+			saved.a[i] = native_cpu.a[i];
 		}
-		cpu.pc = native_cpu.pc;
-		cpu.other_sp = native_cpu.other_sp;
-		cpu.sr = native_cpu.sr;
+		saved.pc = native_cpu.pc;
+		saved.other_sp = native_cpu.other_sp;
+		saved.sr = native_cpu.sr;
 	}
 	else
 	{
 		for (i = 0; i < 8; i++)
 		{
-			cpu.d[i] = dreg[i];
-			cpu.a[i] = areg[i];
+			saved.d[i] = emu_cpu.dreg[i];
+			saved.a[i] = emu_cpu.areg[i];
 		}
-		cpu.i_count = i_count;
-		cpu.pc = pc;	/* status flags intentionally omitted */
+		saved.i_count = emu_cpu.i_count;
+		saved.pc = emu_cpu.pc;	/* status flags intentionally omitted */
 	}
 
 	if (undo_have_top)
 	{
 		/* The state before this one goes under it. */
-		type32 size = undo_diff(undo_top, code, 0);
+		type32 size = undo_diff(undo_top, emu_game.code, 0);
 		type8 *diff = malloc(size ? size : 1);
 
 		if (!diff)
@@ -175,12 +175,12 @@ void save_undo(void)
 
 			if (undo_count == UNDO_LEVELS)
 				undo_drop();
-			undo_diff(undo_top, code, diff);
+			undo_diff(undo_top, emu_game.code, diff);
 			level = &undo_levels[(undo_first + undo_count) % UNDO_LEVELS];
 			level->diff = diff;
 			level->size = size;
 			level->cpu = undo_top_cpu;
-			level->exits = exits_top;
+			level->exits = emu_room.exits_top;
 			memcpy(level->room_exits, undo_top_room_exits,
 				sizeof(level->room_exits));
 			undo_count++;
@@ -189,9 +189,9 @@ void save_undo(void)
 				undo_drop();
 		}
 	}
-	memcpy(undo_top, code, undo_size);
-	undo_top_cpu = cpu;
-	exits_top = exits_last;
+	memcpy(undo_top, emu_game.code, emu_game.undo_size);
+	undo_top_cpu = saved;
+	emu_room.exits_top = emu_room.exits_last;
 	memcpy(undo_top_room_exits, room_exits, sizeof(room_exits));
 	undo_have_top = 1;
 }
@@ -211,24 +211,24 @@ type8 ms_undo(void)
 	item_stale = 3;
 	level = &undo_levels[(undo_first + undo_count - 1) % UNDO_LEVELS];
 	undo_patch(undo_top, level->diff, level->size);
-	memcpy(code, undo_top, undo_size);
+	memcpy(emu_game.code, undo_top, emu_game.undo_size);
 	free(level->diff);
 	level->diff = 0;
 	undo_bytes -= level->size;
 	undo_count--;
 	undo_have_top = 0;
-	exits_last = level->exits;
+	emu_room.exits_last = level->exits;
 	memcpy(room_exits, level->room_exits, sizeof(room_exits));
-	picture_wanted = picture_shown = 0;
-	if (exits_last.have)
+	emu_room.picture_wanted = emu_room.picture_shown = 0;
+	if (emu_room.exits_last.have)
 	{
-		ms_exits(exits_last.data, exits_last.count, exits_last.room);
-		picture_room = exits_last.room;
-		if (exits_last.data[2 * exits_last.count])
-			picture_wanted = exits_last.room;
+		ms_exits(emu_room.exits_last.data, emu_room.exits_last.count, emu_room.exits_last.room);
+		emu_room.picture_room = emu_room.exits_last.room;
+		if (emu_room.exits_last.data[2 * emu_room.exits_last.count])
+			emu_room.picture_wanted = emu_room.exits_last.room;
 	}
 
-	if (version == 5)
+	if (emu_game.version == 5)
 	{
 		for (i = 0; i < 8; i++)
 		{
@@ -242,11 +242,11 @@ type8 ms_undo(void)
 	}
 	for (i = 0; i < 8; i++)
 	{
-		dreg[i] = level->cpu.d[i];
-		areg[i] = level->cpu.a[i];
+		emu_cpu.dreg[i] = level->cpu.d[i];
+		emu_cpu.areg[i] = level->cpu.a[i];
 	}
-	i_count = level->cpu.i_count;
-	pc = level->cpu.pc;	/* status flags intentionally omitted */
+	emu_cpu.i_count = level->cpu.i_count;
+	emu_cpu.pc = level->cpu.pc;	/* status flags intentionally omitted */
 	return 1;
 }
 

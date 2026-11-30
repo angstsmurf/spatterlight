@@ -254,6 +254,212 @@ gms_command_readlog (const char *argument)
 
 
 /*
+ * Set while "glk summary" asks each command for its setting by giving it
+ * an empty argument.  The compass, items and map commands otherwise take a missing
+ * argument for "on".
+ */
+static int gms_summarising = FALSE;
+
+
+/*
+ * A setting the player turns on and off with a "glk" command, and which
+ * the summary reports.  name is how messages speak of it, and verb is
+ * "is" or "are" to go with it.
+ * available, if not NULL, says whether the setting can be changed at all,
+ * and unavailable is the message when not.  A command with no argument
+ * reports the setting, or with on_by_default turns it on, except in the
+ * summary.  changed, if not NULL, is called after the setting changes and
+ * before it is reported, and reported after.
+ */
+typedef struct {
+  const char *name, *verb;
+  int *option;
+  int (*available) (void);
+  const char *unavailable;
+  int on_by_default;
+  void (*changed) (int enable);
+  void (*reported) (int enable);
+} gms_toggle_t;
+
+
+/*
+ * gms_toggle()
+ *
+ * Carry out a command that turns a setting on or off.
+ */
+static void
+gms_toggle (const gms_toggle_t *toggle, const char *argument)
+{
+  assert (argument);
+
+  if (strlen (argument) == 0 && toggle->on_by_default && !gms_summarising)
+    argument = "on";
+
+  if (toggle->available && !toggle->available ())
+    {
+      gms_normal_string (toggle->unavailable);
+      return;
+    }
+
+  if (gms_strcasecmp (argument, "on") == 0
+      || gms_strcasecmp (argument, "off") == 0)
+    {
+      int enable = gms_strcasecmp (argument, "on") == 0;
+
+      if (*toggle->option == enable)
+        {
+          gms_normal_string (toggle->name);
+          gms_normal_string (toggle->verb);
+          gms_normal_string (enable ? " already on.\n" : " already off.\n");
+          return;
+        }
+
+      *toggle->option = enable;
+      if (toggle->changed)
+        toggle->changed (enable);
+
+      gms_normal_string (toggle->name);
+      gms_normal_string (toggle->verb);
+      gms_normal_string (enable ? " now on.\n" : " now off.\n");
+      if (toggle->reported)
+        toggle->reported (enable);
+    }
+
+  else if (strlen (argument) == 0)
+    {
+      gms_normal_string (toggle->name);
+      gms_normal_string (toggle->verb);
+      gms_normal_string (*toggle->option ? " on" : " off");
+      gms_normal_string (".\n");
+    }
+
+  else
+    {
+      gms_normal_string (toggle->name);
+      gms_normal_string (" can be ");
+      gms_standout_string ("on");
+      gms_normal_string (", or ");
+      gms_standout_string ("off");
+      gms_normal_string (".\n");
+    }
+}
+
+
+static int
+gms_compass_available (void)
+{
+  return gms_window.status != NULL;
+}
+
+static void
+gms_compass_changed (int enable)
+{
+  (void) enable;
+  gms_compass_arrange ();
+}
+
+static void
+gms_compass_reported (int enable)
+{
+  if (enable && !gms_room.exits_known)
+    {
+      gms_normal_string ("It appears once the game reports a room's"
+                         " exits; only Wonderland and the Magnetic"
+                         " Scrolls Collection games do.\n");
+    }
+}
+
+static void
+gms_items_changed (int enable)
+{
+  (void) enable;
+  gms_items_arrange ();
+}
+
+static void
+gms_map_changed (int enable)
+{
+  (void) enable;
+  gms_map_arrange ();
+}
+
+static int
+gms_animations_available (void)
+{
+  return gms_graphics.possible;
+}
+
+/*
+ * Restart graphics if the current picture is animated; if it isn't, it can
+ * stay displayed as is, since the animation setting doesn't change it.
+ */
+static void
+gms_animations_changed (int enable)
+{
+  int is_animated;
+
+  (void) enable;
+  if (gms_graphics_get_picture_details (NULL, NULL, &is_animated))
+    {
+      if (is_animated)
+        gms_graphics_restart ();
+    }
+}
+
+/* Check for a game prompt to clear the flag. */
+static void
+gms_prompts_reported (int enable)
+{
+  if (enable)
+    gms_game_prompted ();
+}
+
+static const gms_toggle_t GMS_TOGGLE_ABBREVIATIONS = {
+  "Glk abbreviation expansions", " are", &gms_option.abbreviations,
+  NULL, NULL, FALSE, NULL, NULL
+};
+
+static const gms_toggle_t GMS_TOGGLE_COMPASS = {
+  "The Glk compass", " is", &gms_option.compass,
+  gms_compass_available, "The Glk compass is not available.\n",
+  TRUE, gms_compass_changed, gms_compass_reported
+};
+
+static const gms_toggle_t GMS_TOGGLE_ITEMS = {
+  "The Glk items window", " is", &gms_option.items,
+  gms_items_possible,
+  "The Glk items window is not available; only Wonderland and the"
+  " Magnetic Scrolls Collection games have one.\n",
+  TRUE, gms_items_changed, NULL
+};
+
+static const gms_toggle_t GMS_TOGGLE_MAP = {
+  "The Glk map", " is", &gms_option.map,
+  gms_map_possible,
+  "The Glk map is not available; only Wonderland and the games of the"
+  " Magnetic Scrolls Collection have one, and it needs graphics.\n",
+  TRUE, gms_map_changed, NULL
+};
+
+static const gms_toggle_t GMS_TOGGLE_ANIMATIONS = {
+  "Glk graphics animations", " are", &gms_option.animation,
+  gms_animations_available, "Glk graphics animations are not available.\n",
+  FALSE, gms_animations_changed, NULL
+};
+
+static const gms_toggle_t GMS_TOGGLE_PROMPTS = {
+  "Glk extra prompts", " are", &gms_option.prompt,
+  NULL, NULL, FALSE, NULL, gms_prompts_reported
+};
+
+/* Commands must be on to get here, and once off can't be turned on. */
+static const gms_toggle_t GMS_TOGGLE_COMMANDS = {
+  "Glk commands", " are", &gms_option.commands,
+  NULL, NULL, FALSE, NULL, NULL
+};
+
+
+/*
  * gms_command_abbreviations()
  *
  * Turn abbreviation expansions on and off.
@@ -261,47 +467,7 @@ gms_command_readlog (const char *argument)
 static void
 gms_command_abbreviations (const char *argument)
 {
-  assert (argument);
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      if (gms_option.abbreviations)
-        {
-          gms_normal_string ("Glk abbreviation expansions are already on.\n");
-          return;
-        }
-
-      gms_option.abbreviations = TRUE;
-      gms_normal_string ("Glk abbreviation expansions are now on.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      if (!gms_option.abbreviations)
-        {
-          gms_normal_string ("Glk abbreviation expansions are already off.\n");
-          return;
-        }
-
-      gms_option.abbreviations = FALSE;
-      gms_normal_string ("Glk abbreviation expansions are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk abbreviation expansions are ");
-      gms_normal_string (gms_option.abbreviations ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("Glk abbreviation expansions can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_toggle (&GMS_TOGGLE_ABBREVIATIONS, argument);
 }
 
 
@@ -541,13 +707,6 @@ gms_command_gamma (const char *argument)
 }
 
 
-/*
- * Set while "glk summary" asks each command for its setting by giving it
- * an empty argument.  The compass, items and map commands otherwise take a missing
- * argument for "on".
- */
-static int gms_summarising = FALSE;
-
 
 /*
  * gms_command_compass()
@@ -558,57 +717,7 @@ static int gms_summarising = FALSE;
 static void
 gms_command_compass (const char *argument)
 {
-  assert (argument);
-
-  if (strlen (argument) == 0 && !gms_summarising)
-    argument = "on";
-
-  if (!gms_window.status)
-    {
-      gms_normal_string ("The Glk compass is not available.\n");
-      return;
-    }
-
-  if (gms_strcasecmp (argument, "on") == 0
-      || gms_strcasecmp (argument, "off") == 0)
-    {
-      int enable = gms_strcasecmp (argument, "on") == 0;
-
-      if (gms_option.compass == enable)
-        {
-          gms_normal_string ("The Glk compass is already ");
-          gms_normal_string (enable ? "on.\n" : "off.\n");
-          return;
-        }
-
-      gms_option.compass = enable;
-      gms_compass_arrange ();
-
-      gms_normal_string ("The Glk compass is now ");
-      gms_normal_string (enable ? "on.\n" : "off.\n");
-      if (enable && !gms_room.exits_known)
-        {
-          gms_normal_string ("It appears once the game reports a room's"
-                             " exits; only Wonderland and the Magnetic"
-                             " Scrolls Collection games do.\n");
-        }
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("The Glk compass is ");
-      gms_normal_string (gms_option.compass ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("The Glk compass can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_toggle (&GMS_TOGGLE_COMPASS, argument);
 }
 
 
@@ -620,53 +729,7 @@ gms_command_compass (const char *argument)
 static void
 gms_command_items (const char *argument)
 {
-  assert (argument);
-
-  if (strlen (argument) == 0 && !gms_summarising)
-    argument = "on";
-
-  if (!gms_items_possible ())
-    {
-      gms_normal_string ("The Glk items window is not available; only"
-                         " Wonderland and the Magnetic Scrolls Collection"
-                         " games have one.\n");
-      return;
-    }
-
-  if (gms_strcasecmp (argument, "on") == 0
-      || gms_strcasecmp (argument, "off") == 0)
-    {
-      int enable = gms_strcasecmp (argument, "on") == 0;
-
-      if (gms_option.items == enable)
-        {
-          gms_normal_string ("The Glk items window is already ");
-          gms_normal_string (enable ? "on.\n" : "off.\n");
-          return;
-        }
-
-      gms_option.items = enable;
-      gms_items_arrange ();
-
-      gms_normal_string ("The Glk items window is now ");
-      gms_normal_string (enable ? "on.\n" : "off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("The Glk items window is ");
-      gms_normal_string (gms_option.items ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("The Glk items window can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_toggle (&GMS_TOGGLE_ITEMS, argument);
 }
 
 
@@ -678,53 +741,7 @@ gms_command_items (const char *argument)
 static void
 gms_command_map (const char *argument)
 {
-  assert (argument);
-
-  if (strlen (argument) == 0 && !gms_summarising)
-    argument = "on";
-
-  if (!gms_map_possible ())
-    {
-      gms_normal_string ("The Glk map is not available; only Wonderland"
-                         " and the games of the Magnetic Scrolls Collection"
-                         " have one, and it needs graphics.\n");
-      return;
-    }
-
-  if (gms_strcasecmp (argument, "on") == 0
-      || gms_strcasecmp (argument, "off") == 0)
-    {
-      int enable = gms_strcasecmp (argument, "on") == 0;
-
-      if (gms_option.map == enable)
-        {
-          gms_normal_string ("The Glk map is already ");
-          gms_normal_string (enable ? "on.\n" : "off.\n");
-          return;
-        }
-
-      gms_option.map = enable;
-      gms_map_arrange ();
-
-      gms_normal_string ("The Glk map is now ");
-      gms_normal_string (enable ? "on.\n" : "off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("The Glk map is ");
-      gms_normal_string (gms_option.map ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("The Glk map can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_toggle (&GMS_TOGGLE_MAP, argument);
 }
 
 
@@ -736,74 +753,7 @@ gms_command_map (const char *argument)
 static void
 gms_command_animations (const char *argument)
 {
-  assert (argument);
-
-  if (!gms_graphics.possible)
-    {
-      gms_normal_string ("Glk graphics animations are not available.\n");
-      return;
-    }
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      int is_animated;
-
-      if (gms_option.animation)
-        {
-          gms_normal_string ("Glk graphics animations are already on.\n");
-          return;
-        }
-
-      /*
-       * Set animation to on, and restart graphics if the current picture
-       * is animated; if it isn't, we can leave it displayed as is, since
-       * changing animation mode doesn't affect this picture.
-       */
-      gms_option.animation = TRUE;
-      if (gms_graphics_get_picture_details (NULL, NULL, &is_animated))
-        {
-          if (is_animated)
-            gms_graphics_restart ();
-        }
-
-      gms_normal_string ("Glk graphics animations are now on.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      int is_animated;
-
-      if (!gms_option.animation)
-        {
-          gms_normal_string ("Glk graphics animations are already off.\n");
-          return;
-        }
-
-      gms_option.animation = FALSE;
-      if (gms_graphics_get_picture_details (NULL, NULL, &is_animated))
-        {
-          if (is_animated)
-            gms_graphics_restart ();
-        }
-
-      gms_normal_string ("Glk graphics animations are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk graphics animations are ");
-      gms_normal_string (gms_option.animation ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("Glk graphics animations can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_toggle (&GMS_TOGGLE_ANIMATIONS, argument);
 }
 
 
@@ -815,50 +765,7 @@ gms_command_animations (const char *argument)
 static void
 gms_command_prompts (const char *argument)
 {
-  assert (argument);
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      if (gms_option.prompt)
-        {
-          gms_normal_string ("Glk extra prompts are already on.\n");
-          return;
-        }
-
-      gms_option.prompt = TRUE;
-      gms_normal_string ("Glk extra prompts are now on.\n");
-
-      /* Check for a game prompt to clear the flag. */
-      gms_game_prompted ();
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      if (!gms_option.prompt)
-        {
-          gms_normal_string ("Glk extra prompts are already off.\n");
-          return;
-        }
-
-      gms_option.prompt = FALSE;
-      gms_normal_string ("Glk extra prompts are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk extra prompts are ");
-      gms_normal_string (gms_option.prompt ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("Glk extra prompts can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_toggle (&GMS_TOGGLE_PROMPTS, argument);
 }
 
 
@@ -874,13 +781,9 @@ gms_command_print_version_number (glui32 version)
   char buffer[64];
 
   snprintf (buffer, sizeof(buffer), "%lu.%lu.%lu",
-#ifdef GARGLK
           (unsigned long) version >> 16,
           (unsigned long) (version >> 8) & 0xff,
           (unsigned long) version & 0xff);
-#else
-           version >> 16, (version >> 8) & 0xff, version & 0xff);
-#endif
   gms_normal_string (buffer);
 }
 
@@ -910,34 +813,7 @@ gms_command_version (const char *argument)
 static void
 gms_command_commands (const char *argument)
 {
-  assert (argument);
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      gms_normal_string ("Glk commands are already on.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      gms_option.commands = FALSE;
-      gms_normal_string ("Glk commands are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk commands are ");
-      gms_normal_string (gms_option.commands ? "on" : "off");
-      gms_normal_string (".\n");
-    }
-
-  else
-    {
-      gms_normal_string ("Glk commands can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+  gms_toggle (&GMS_TOGGLE_COMMANDS, argument);
 }
 
 
