@@ -734,10 +734,9 @@ static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
 		return -1;
 	free(program);
 	ldr_buf_free(&disk);
-	snprintf(ifid, ifid_size, "%s", g->ifid);
-	if (title)
-		*title = g->title;
-	return strlen(g->ifid) < ifid_size && strlen(game_path) < game_path_size;
+	/* find_disk has put the path in game_path already. */
+	return ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
+		g->ifid, g->title, 0);
 }
 
 const struct ms_loader ms_loader_68k = { amiga_name_matches, amiga_load, amiga_identify };

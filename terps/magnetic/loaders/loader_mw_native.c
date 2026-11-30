@@ -556,11 +556,8 @@ static int mw_amiga_identify(const char *path, char *ifid, size_t ifid_size,
 		return result;
 	}
 	ldr_buf_free(&disk);
-	snprintf(ifid, ifid_size, "%s", ag->game->ifid);
-	snprintf(game_path, game_path_size, "%s", path);
-	if (title)
-		*title = ag->game->title;
-	return strlen(ag->game->ifid) < ifid_size && strlen(path) < game_path_size;
+	return ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
+		ag->game->ifid, ag->game->title, path);
 }
 
 static int mw_amiga_name_matches(const char *path)

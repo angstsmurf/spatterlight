@@ -479,10 +479,9 @@ static int arc_identify(const char *path, char *ifid, size_t ifid_size,
 	free(dir);
 	if (!ok)
 		return -1;
-	snprintf(ifid, ifid_size, "%s", d.game->ifid);
-	if (title)
-		*title = d.game->title;
-	ok = strlen(d.game->ifid) < ifid_size && strlen(game_path) < game_path_size;
+	/* The path is in game_path already. */
+	ok = ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
+		d.game->ifid, d.game->title, 0);
 	ldr_buf_free(&d.image);
 	return ok;
 }

@@ -127,6 +127,19 @@ void ldr_set_error(char *err, size_t err_size, const char *fmt, ...)
 	va_end(ap);
 }
 
+int ldr_report_identity(char *ifid, size_t ifid_size, char *game_path,
+	size_t game_path_size, const char **title, const char *game_ifid,
+	const char *game_title, const char *path)
+{
+	snprintf(ifid, ifid_size, "%s", game_ifid);
+	if (path)
+		snprintf(game_path, game_path_size, "%s", path);
+	if (title)
+		*title = game_title;
+	return strlen(game_ifid) < ifid_size &&
+		strlen(path ? path : game_path) < game_path_size;
+}
+
 const char *ldr_base_name(const char *path)
 {
 	const char *s = strrchr(path, '/');

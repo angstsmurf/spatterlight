@@ -713,11 +713,8 @@ static int c64_identify(const char *path, char *ifid, size_t ifid_size,
 
 	if (!find_disks(path, &d))
 		return -1;
-	snprintf(ifid, ifid_size, "%s", d.game->ifid);
-	snprintf(game_path, game_path_size, "%s", d.path[0]);
-	if (title)
-		*title = d.game->title;
-	ok = strlen(d.game->ifid) < ifid_size && strlen(d.path[0]) < game_path_size;
+	ok = ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
+		d.game->ifid, d.game->title, d.path[0]);
 	free_disks(&d);
 	return ok;
 }

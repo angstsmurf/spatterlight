@@ -33,6 +33,13 @@ void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_b
 	int have_gfx, const char *title, const char *ifid);
 
 void ldr_set_error(char *err, size_t err_size, const char *fmt, ...);
+
+/* What an identify function reports for the game it found: its IFID and
+   title, and path as the file to open it with (or, if path is 0, what the
+   loader has already put in game_path). Returns 0 if they didn't fit. */
+int ldr_report_identity(char *ifid, size_t ifid_size, char *game_path,
+	size_t game_path_size, const char **title, const char *game_ifid,
+	const char *game_title, const char *path);
 const char *ldr_base_name(const char *path);
 
 /* The folder path is in: path itself if it is a folder. Returns a

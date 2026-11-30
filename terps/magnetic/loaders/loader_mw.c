@@ -1108,11 +1108,8 @@ static int mw_identify(const char *path, char *ifid, size_t ifid_size,
 	{
 		if ((g = identify(&r, parts)) && (two = find_member(dir, prefix, 1)))
 		{
-			snprintf(ifid, ifid_size, "%s", g->ifid);
-			snprintf(game_path, game_path_size, "%s", two);
-			if (title)
-				*title = g->title;
-			ok = strlen(g->ifid) < ifid_size && strlen(two) < game_path_size;
+			ok = ldr_report_identity(ifid, ifid_size, game_path, game_path_size,
+				title, g->ifid, g->title, two);
 			free(two);
 		}
 		mw_rset_free(&r);

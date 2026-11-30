@@ -635,11 +635,8 @@ static int msdos_identify(const char *path, char *ifid, size_t ifid_size,
 		file = find_file(dir, g->prefix, '1');
 	if (file)
 	{
-		snprintf(ifid, ifid_size, "%s", g->ifid);
-		snprintf(game_path, game_path_size, "%s", file);
-		if (title)
-			*title = g->title;
-		ok = strlen(g->ifid) < ifid_size && strlen(file) < game_path_size;
+		ok = ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
+			g->ifid, g->title, file);
 		free(file);
 	}
 	free(dir);

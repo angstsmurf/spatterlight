@@ -725,11 +725,8 @@ static int cpc_identify(const char *path, char *ifid, size_t ifid_size,
 
 	if (!find_disks(path, &s))
 		return -1;
-	snprintf(ifid, ifid_size, "%s", s.game->ifid);
-	snprintf(game_path, game_path_size, "%s", s.first_path);
-	if (title)
-		*title = s.game->title;
-	ok = strlen(s.game->ifid) < ifid_size && strlen(s.first_path) < game_path_size;
+	ok = ldr_report_identity(ifid, ifid_size, game_path, game_path_size, title,
+		s.game->ifid, s.game->title, s.first_path);
 	free_set(&s);
 	return ok;
 }
