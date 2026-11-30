@@ -37,17 +37,12 @@
 
 #include <ctype.h>
 #include <dirent.h>
-#include <stdarg.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <strings.h>
-#include <sys/stat.h>
 
-#include "loader_internal.h"
 #include "loader_mw.h"
-#include "amiga_disk.h"
-#include "st_disk.h"
 
 /* The emulator's read_l2(): two little-endian words, high word first. */
 static void add_l2(struct ldr_buf *b, type32 v)
@@ -562,7 +557,7 @@ static int is_ega_name(const char *name)
 	return 0;
 }
 
-int mw_build_gfx(const struct rset *r, struct ldr_buf *out)
+static int mw_build_gfx(const struct rset *r, struct ldr_buf *out)
 {
 	struct ldr_buf body = LDR_BUF_INIT;
 	struct ldr_buf head = LDR_BUF_INIT;
@@ -624,7 +619,7 @@ int mw_build_gfx(const struct rset *r, struct ldr_buf *out)
 /* Wonderland has a type 4 resource named after each picture that lists the
    things in it and where they are. They are passed on as they are; see
    tables.c for the layout. */
-void mw_build_hotspots(const struct rset *r, struct ldr_buf *out)
+static void mw_build_hotspots(const struct rset *r, struct ldr_buf *out)
 {
 	type32 i;
 
@@ -669,7 +664,7 @@ static void build_map_add(const struct rsc_entry *e, const char *as, const struc
    knows for each game: "map" in Wonderland, and in the Collection "ass" for
    Corruption, "fis" for Fish! and "gui" for The Guild of Thieves. They are
    passed on as map* whatever the game. The tiles are map<n> in all four. */
-void mw_build_map(const struct rset *r, struct ldr_buf *out)
+static void mw_build_map(const struct rset *r, struct ldr_buf *out)
 {
 	static const char *const tables[] = {
 		"org", "lev", "lca", "tok", "dat", "exi", "sir", "cdt", "cdr", "cdo", 0
@@ -760,7 +755,7 @@ static int is_tune(const struct rset *r, const struct rsc_entry *e)
 		tune_length(r->data + e->offset, e->length);
 }
 
-void mw_build_snd(const struct rset *r, struct ldr_buf *out)
+static void mw_build_snd(const struct rset *r, struct ldr_buf *out)
 {
 	type32 i, count = 0, offset;
 
@@ -856,7 +851,7 @@ static int build_hints(const type8 *idx, type32 idx_size, const type8 *txt, type
 	return !out->failed;
 }
 
-int mw_hints_from_set(const struct rset *r, struct ldr_buf *out)
+static int mw_hints_from_set(const struct rset *r, struct ldr_buf *out)
 {
 	const struct rsc_entry *idx = mw_rset_find(r, "helpee", 4);
 	const struct rsc_entry *txt = mw_rset_find(r, "helpxt", 4);
@@ -871,7 +866,7 @@ int mw_hints_from_set(const struct rset *r, struct ldr_buf *out)
 
 /* Hands a built file over to the game, or frees it if building failed
    or found nothing. */
-void mw_keep(struct ldr_buf *b, type8 **data, type32 *size)
+static void mw_keep(struct ldr_buf *b, type8 **data, type32 *size)
 {
 	if (!b->failed && b->len)
 	{

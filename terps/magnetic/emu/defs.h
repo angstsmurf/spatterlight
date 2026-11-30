@@ -190,6 +190,21 @@ void ms_showpic(type32 c, type8 mode);
 
 void ms_fatal(type8s * txt);
 
+#ifdef SPATTERLIGHT
+/****************************************************************************\
+* Function: spatterlight_rseed
+*
+* Purpose: Gives the seed ms_seed is to use in place of the one it is given,
+*          so that Spatterlight's testing mode can fix it
+*
+* Parameter:    type32  seed    the seed given to ms_seed
+*
+* Return: the seed to use
+\****************************************************************************/
+
+type32 spatterlight_rseed(type32 seed);
+#endif
+
 /****************************************************************************\
 * Magnetic core functions
 *

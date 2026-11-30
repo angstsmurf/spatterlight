@@ -96,6 +96,7 @@ type16 read_w(type8 *ptr);
 void write_l(type8 *ptr, type32 val);
 void write_w(type8 *ptr, type16 val);
 type32 rand_emu(void);
+void reset_cpu(void);
 /* The registers as read_reg() and write_reg() number them, and the operand
    sizes they and the decoder (opsize) use. */
 enum
@@ -109,14 +110,18 @@ type8 *effective(type32 ptr);
 type32 pop(void);
 type32 read_reg(int i, int s);
 void write_reg(int i, int s, type32 val);
+
+/* emu_text.c */
 void char_out(type8 c);
 void write_string(void);
 type16 output_text(const type8 *text);
 void output_number(type16 number);
 void char_out_reset(void);
 void undo_report(type8 done);
+
+/* emu_parser.c: do_line_a() makes the call (0xdd-0xff) of the line A
+   instruction 0xA0nn */
 void command_packet(type32 a1reg);
-/* emu_parser.c: the call (0xdd-0xff) of the line A instruction 0xA0nn */
 void do_line_a(type8 call);
 
 /* emu_items.c */
@@ -139,7 +144,6 @@ type8 ms_undo(void);
 
 /* emu_native.c */
 extern struct m68k native_cpu;
-extern type8 native_amiga;
 extern type32 native_properties, native_dictionary;
 void native_setup(void);
 void native_reset(void);
@@ -149,6 +153,7 @@ int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
 
 /* emu_native_amiga.c: the releases from before Magnetic Windows that are
    one program for the machine. native_amiga is set if the game is one. */
+extern type8 native_amiga;
 int native_amiga_setup(void);
 int native_amiga_call(struct m68k *cpu, int number);
 void native_amiga_reset(type32 stack);
@@ -171,7 +176,9 @@ type8 ms_stream_is_open(const struct ms_stream *s);
 void ms_stream_close(struct ms_stream *s);
 type32 ms_stream_read(struct ms_stream *s, void *buf, type32 n);
 int ms_stream_seek(struct ms_stream *s, type32 offset);
-void reset_cpu(void);
+/* emu_load.c turns a game's pictures on at the start if this is set; see
+   there */
+extern type8 ms_graphics_at_start;
 
 /* emu_media.c */
 void media_open_snd(struct ms_stream *snd);
@@ -180,10 +187,12 @@ type8 media_have_pictures(void);
 type8 media_picture_version(void);
 type16 media_picture_count(void);
 void media_picture_name(type16 pic, type8s name[9]);
+type8 *ms_extract2(type8s *name, type16 *w, type16 *h, type16 *pal, type8 *is_anim);
 type8 *sound_extract(type8s *name, type32 *length, type16 *tempo);
 void media_free(void);
 
-/* emu_hints.c */
+/* emu_hints.c: the hints read, or 0 */
+extern struct ms_hint *hints;
 void init_hints(struct ms_stream *hnt);
 void hints_free(void);
 void hints_show(void);

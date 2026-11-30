@@ -1,8 +1,8 @@
 /*
  * loader_mw.h -- what the two loaders of the Magnetic Windows games share:
  * the resource sets of loader_mw.c, which the Amiga and ST disks of
- * loader_mw_native.c hold as well, and the builders that turn a set into
- * the emulator's files.
+ * loader_mw_native.c hold as well, and mw_build_all(), which turns a set
+ * into the emulator's files.
  */
 
 #ifndef MAGNETIC_LOADER_MW_H
@@ -41,13 +41,6 @@ struct mw_game
 /* Wonderland, Corruption, The Guild of Thieves and Fish!, from XtractMW */
 extern const struct mw_game mw_games[4];
 
-int mw_build_gfx(const struct rset *r, struct ldr_buf *out);
-void mw_build_hotspots(const struct rset *r, struct ldr_buf *out);
-void mw_build_map(const struct rset *r, struct ldr_buf *out);
-void mw_build_snd(const struct rset *r, struct ldr_buf *out);
-int mw_hints_from_set(const struct rset *r, struct ldr_buf *out);
-struct ms_loaded_game;
-void mw_keep(struct ldr_buf *b, type8 **data, type32 *size);
 void mw_build_all(const struct rset *r, const struct rset *shell,
 	struct ms_loaded_game *game);
 

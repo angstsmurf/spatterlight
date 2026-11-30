@@ -5,8 +5,6 @@
  * See emu.c for the authors and the licence.
  */
 
-#include <string.h>
-
 #include "emu_internal.h"
 
 static const type8s not_supported[] = "[This function is not supported.]\n";

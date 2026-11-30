@@ -84,6 +84,27 @@ converters `gfxlink.c`, `gfxlink2.c`, `hintlink.c`, `sndlink.c` and
 and `Glk/glk_readme.txt`. `glk.c` builds only with `GARGLK` defined, as in
 Spatterlight and Gargoyle.
 
+Headers, as of the hygiene pass of November 2026 (`make -C test
+check-headers` checks the first rule):
+
+- Every header compiles on its own and can be included twice.
+- `emu_internal.h`, `loader_internal.h` and `glk_internal.h` are shared
+  only by their own group of files (and `test/magtest.c`). They declare
+  what one file of the group defines and another uses, under the name of
+  the file that defines it; a name only one file uses is static there.
+  A file that includes `emu_internal.h` or `glk_internal.h` doesn't
+  repeat the headers it includes, nor does one that includes
+  `loader_mw.h` include `loader_internal.h`.
+- A file declares nothing of another's with `extern` or a prototype of its
+  own: `defs.h` declares `spatterlight_rseed()`, which the Glk front end
+  gives the emulator, and `glk_internal.h` takes Spatterlight's `gli_*`
+  names from `glkimp.h`.
+- Left as they are: the three visitor typedefs of `amiga_disk.h`,
+  `st_disk.h` and `loader_internal.h`, which are the same type, so that
+  the disk readers stay free of the loaders; and the parts of the
+  interface in `defs.h` that nothing here calls (`ms_count()`,
+  `ms_status()`, `ms_is_running()`).
+
 `test/` has the headless test suite: `make -C test check`, or
 `test/run_tests.sh`; `make -C test check-sources` checks that the Xcode
 project and `test/Makefile` list every source; `make -C test appcheck`

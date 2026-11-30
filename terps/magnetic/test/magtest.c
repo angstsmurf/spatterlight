@@ -36,19 +36,8 @@
  * "[pic NAME]" line so picture changes show up in transcript diffs.
  */
 
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-
-#include "defs.h"
 #include "emu_internal.h"
 #include "loaders.h"
-
-extern struct ms_hint *hints;
-type32 rand_emu(void);
-extern type8 ms_graphics_at_start;
-type8 *ms_extract2(type8s *name, type16 *w, type16 *h, type16 *pal,
-                   type8 *is_anim);
 
 static type8 *save_slot = NULL;
 static type16 save_size = 0;

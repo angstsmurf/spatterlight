@@ -36,9 +36,6 @@
  * Xtract64 by Niclas Karlsson (xtract64.c).
  */
 
-#include <ctype.h>
-#include <dirent.h>
-#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 

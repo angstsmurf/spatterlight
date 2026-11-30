@@ -354,7 +354,7 @@ static type8 is_blank(type16 line, type16 width)
    A picture may end with a palette for each of its lines, as height times
    16 words, followed by the four bytes "LPal". It is then drawn with those
    in place of the one at 0x1C; see ms_line_palettes(). */
-type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
+static type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 {
 	type8 *tree, *bitstream, *pic_buffer;
 	type8 bit_position, color_index, tree_node, leaf_value;

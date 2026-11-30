@@ -4,13 +4,16 @@
 #   make            build mt
 #   make m68ktest   build the 68000 core's test against the SingleStepTests
 #                   vectors (see m68ktest.c)
-#   make check      make warnings, build mt, then run_tests.sh (fixtures
-#                   from $MAGNETIC_FIXTURES or ~/Downloads)
+#   make check      make warnings and check-headers, build mt, then
+#                   run_tests.sh (fixtures from $MAGNETIC_FIXTURES or
+#                   ~/Downloads)
 #   make warnings   compile every source, the Glk ones too, with -Wall
 #                   -Wextra -Wshadow -Werror, no linking (but not
 #                   -Wpointer-sign, which the emulator trips all over, nor
 #                   -Wsign-compare); the Glk ones with the defines of the
 #                   Xcode target and glkimp's headers
+#   make check-headers  compile every header on its own, included twice,
+#                   with the flags of make warnings
 #   make check-sources  check that SRC here and the magnetic target of the
 #                   Xcode project list the files in emu/, loaders/ and Glk/
 #   make clean
@@ -58,7 +61,7 @@ m68ktest: m68ktest.c $(OBJDIR)/m68k.o
 $(OBJDIR):
 	mkdir -p $@
 
-check: warnings mt
+check: warnings check-headers mt
 	./run_tests.sh
 
 WFLAGS := -Wall -Wextra -Wshadow -Wno-pointer-sign -Wno-sign-compare -Werror
@@ -68,6 +71,12 @@ warnings:
 		$(CC) -I$(EMU) -I$(LDR) $(WFLAGS) -fsyntax-only $$f || exit 1; done
 	@for f in ../Glk/*.c; do \
 		$(CC) -I$(EMU) -I$(LDR) $(GLKFLAGS) $(WFLAGS) -fsyntax-only $$f || exit 1; done
+
+check-headers:
+	@for h in $(EMU)/*.h $(LDR)/*.h ../Glk/*.h; do \
+		printf '#include "%s"\n#include "%s"\n' $$h $$h | \
+		$(CC) -I$(EMU) -I$(LDR) $(GLKFLAGS) $(WFLAGS) -fsyntax-only \
+			-x c - || { echo "check-headers: $$h"; exit 1; }; done
 
 check-sources:
 	@python3 ./check_sources.py
@@ -79,6 +88,6 @@ appcheck:
 clean:
 	rm -rf $(OBJDIR) mt m68ktest m68ktest.d
 
-.PHONY: check check-sources appcheck warnings clean
+.PHONY: check check-headers check-sources appcheck warnings clean
 
 -include $(OBJ:.o=.d)

@@ -27,12 +27,7 @@
 *
 \****************************************************************************/
 
-#include <ctype.h>
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
 #include <stdarg.h>
-#include <time.h>
 #include "emu_internal.h"
 
 struct emu_cpu emu_cpu;
@@ -54,10 +49,6 @@ FILE *dbg_log;
 #ifndef LOG_FILE
 #error LOG_FILE must be defined to be the name of the log file.
 #endif
-#endif
-
-#if defined (SPATTERLIGHT)
-type32 spatterlight_rseed(type32 seed);
 #endif
 
 

@@ -71,20 +71,6 @@ static size_t entry_name(const type8 *b, char *name)
 	return n;
 }
 
-int amiga_disk_volume(const type8 *image, size_t size, char *name,
-	size_t name_size)
-{
-	char buf[NAME_MAX_LEN + 1];
-	const type8 *b = root_block(image, size);
-
-	if (!b || !name_size)
-		return 0;
-	entry_name(b, buf);
-	strncpy(name, buf, name_size - 1);
-	name[name_size - 1] = 0;
-	return 1;
-}
-
 static int upper(int c)
 {
 	c &= 0xff;

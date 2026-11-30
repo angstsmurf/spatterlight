@@ -44,14 +44,11 @@
  */
 
 #include <ctype.h>
-#include <dirent.h>
-#include <stdarg.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <sys/stat.h>
 
-#include "loader_internal.h"
 #include "loader_mw.h"
 #include "amiga_disk.h"
 

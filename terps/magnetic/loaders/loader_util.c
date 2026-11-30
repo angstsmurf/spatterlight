@@ -279,7 +279,9 @@ void ldr_free_list(char **list, size_t count)
 	free(list);
 }
 
-int ldr_name_fit(const char *name, const char *other)
+/* How well another file's name fits as a further disk of name: 2 for a
+   name that differs in one character (PAWN0.D64, PAWN1.D64), else 1. */
+static int ldr_name_fit(const char *name, const char *other)
 {
 	size_t i, n = strlen(name), differ = 0;
 
@@ -452,6 +454,20 @@ int ldr_mag_code_starts_ok(const struct ldr_buf *mag)
 		mag->p[MS_MAG_HEADER_SIZE + 1] == 0xFA;
 }
 
+/* If pattern (which may be 0) is found once, turns the two bytes at
+   offset at from it into a NOP: how the loaders take out the copy
+   protection. */
+static void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32 at)
+{
+	type32 found;
+
+	if (pattern && (found = ldr_find_pattern(code, len, pattern)))
+	{
+		code[found + at] = 0x4E; /* NOP */
+		code[found + at + 1] = 0x71;
+	}
+}
+
 void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
 	const char *protection, type32 protection_at)
 {
@@ -475,17 +491,6 @@ void ldr_error_other_disk(char *err, size_t err_size, const char *title)
 {
 	ldr_set_error(err, err_size, "Can't find the other disk of %s. Both disk images "
 		"must be in the same folder", title);
-}
-
-void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32 at)
-{
-	type32 found;
-
-	if (pattern && (found = ldr_find_pattern(code, len, pattern)))
-	{
-		code[found + at] = 0x4E; /* NOP */
-		code[found + at + 1] = 0x71;
-	}
 }
 
 void ldr_descramble(const type8 *in, type8 *out, type32 size, type32 number)

@@ -18,10 +18,6 @@
    sense. */
 int amiga_disk_valid(const type8 *image, size_t size);
 
-/* Writes the volume name. Returns 0 if the image isn't valid. */
-int amiga_disk_volume(const type8 *image, size_t size, char *name,
-	size_t name_size);
-
 /* Calls visit() for every entry of a folder; path is "" for the root, and
    parts are separated by '/'. Names are compared without regard to case,
    as AmigaDOS does. visit() returns 0 to stop early. Returns 0 if there is

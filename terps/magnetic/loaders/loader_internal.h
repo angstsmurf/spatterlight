@@ -80,10 +80,6 @@ int ldr_has_extension(const char *path, const char *ext);
 size_t ldr_list_files(const char *dir, const char *ext, char ***list);
 void ldr_free_list(char **list, size_t count);
 
-/* How well another file's name fits as a further disk of name: 2 for a
-   name that differs in one character (PAWN0.D64, PAWN1.D64), else 1. */
-int ldr_name_fit(const char *name, const char *other);
-
 /* Reads a whole file of min to max bytes into b. Returns 0, and b empty,
    if it can't be read or is of another size. */
 int ldr_read_file(const char *path, long min, long max, struct ldr_buf *b);
@@ -95,8 +91,8 @@ int ldr_read_file(const char *path, long min, long max, struct ldr_buf *b);
    first() is offered path, or for a folder each image in turn until it
    takes one, and returns 1 if it does. Then, while more() returns 1,
    other() is offered the other images of the folder, those whose name
-   differs from the taken one's in one character (by ldr_name_fit) before
-   the rest, in order of name within each. other() takes those it wants.
+   differs from the taken one's in one character (PAWN0.D64, PAWN1.D64)
+   before the rest, in order of name within each. other() takes those it wants.
    Returns 1 if first() took a disk. */
 struct ldr_disk_search
 {
@@ -184,8 +180,9 @@ void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 int ldr_mag_code_starts_ok(const struct ldr_buf *mag);
 
 /* Finishes a .mag: sets h->undo_pc from where undo_pc (if not 0) is found
-   in the code, writes the header and takes out the copy protection (see
-   ldr_nop_pattern). h->code must be set. */
+   in the code, writes the header and takes out the copy protection: if
+   protection (which may be 0) is found once, the two bytes at offset
+   protection_at from it become a NOP. h->code must be set. */
 void ldr_finish_mag(struct ldr_buf *mag, struct ms_mag_header *h, const char *undo_pc,
 	const char *protection, type32 protection_at);
 
@@ -205,11 +202,6 @@ void ldr_split_strings(type32 string1_size, type32 string2_size, type32 *string1
    (lower case), ?? for any byte. Returns its offset, or 0 if there is
    none or more than one. */
 type32 ldr_find_pattern(const type8 *code, type32 len, const char *pattern);
-
-/* If pattern (which may be 0) is found once, turns the two bytes at
-   offset at from it into a NOP: how the loaders take out the copy
-   protection. */
-void ldr_nop_pattern(type8 *code, type32 len, const char *pattern, type32 at);
 
 /* Undoes the scrambling of a block of size bytes, which depends on the
    block's number: the bytes are in reverse order, those before the pivot

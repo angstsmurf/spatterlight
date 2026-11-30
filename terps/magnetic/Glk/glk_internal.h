@@ -33,14 +33,7 @@
 #include "glk.h"
 
 #if defined (SPATTERLIGHT)
-
-#include <unistd.h>
-#include "gi_blorb.h"
-
-extern glui32 gli_determinism;
-extern glui32 gli_add_resource_from_path (glui32 usage, const char *path,
-                                          glui32 offset, glui32 length);
-
+#include "glkimp.h"
 #endif
 
 /*

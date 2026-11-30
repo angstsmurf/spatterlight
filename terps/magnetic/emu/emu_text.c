@@ -4,8 +4,6 @@
  * See emu.c for the authors and the licence.
  */
 
-#include <ctype.h>
-
 #include "emu_internal.h"
 
 static type8 lastchar = 0;
