@@ -13,8 +13,10 @@ headless tests):
   input, the dictionary, Magnetic Windows command packets),
   `emu_load.c` (loading a game), `emu_media.c` (pictures, animations and
   music), `emu_hints.c` (hints), `emu_items.c` (the item windows and
-  requests to the game), `emu_undo.c` (undo) and `emu_native.c` (games in
-  68000 machine code, run by `m68k.c`) share its state through
+  requests to the game), `emu_undo.c` (undo), `emu_native.c` (games in
+  68000 machine code, run by `m68k.c`) and `emu_native_amiga.c` (the
+  machine's side of the Amiga and ST releases before Magnetic Windows)
+  share its state through
   `emu_internal.h`. `defs.h` is the interpreter's interface to the front
   end, and `ms_bytes.h` reads and writes the `.mag` header.
 - `loaders/loaders.c` and `loader_*.c`, with `tables.c`, `unpack_68k.c`,

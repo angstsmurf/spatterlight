@@ -20,9 +20,6 @@ type32 native_dictionary;
    undo are in struct undo_cpu. */
 struct m68k native_cpu;
 static type8 native_started;
-type8 native_amiga; /* see native_amiga_call() */
-
-static int native_amiga_setup(void);
 
 /*
  * Magnetic Windows on the Amiga and the Atari ST.
@@ -283,7 +280,11 @@ void native_setup(void)
 	native_properties = 0;
 	native_find_dictionary();
 	if (native_amiga_setup())
+	{
+		/* Its random numbers come from here: see native_hook(). */
+		native_random_patched = 1;
 		return;
+	}
 	native_find_shift();
 	for (i = 0; i < NATIVE_CALLS - native_shift / 4; i++)
 	{
@@ -296,13 +297,13 @@ void native_setup(void)
 	native_find_properties();
 }
 
-/* Reads a line for the game, or a request that takes a line's place: then
+/* Reads a line for the game (emu_native_amiga.c's too), or a request that takes a line's place: then
    kind isn't 0. The length counts the end of a line. Returns 0 if the game
    must stop where it is, with the call still to be made: either the
    interface wants to leave, or an undo has taken the game back to an
    earlier call of this. Without command the line is no command, a file's
    name for one: no turn starts there for an undo to come back to. */
-static int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
+int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
 	int command)
 {
 	type32 length = 0, kind = 0;
@@ -388,65 +389,89 @@ static int native_read_line(void)
 	return 1;
 }
 
+/* Calls 0 and 1: a character (message), or a message by its number
+   (or a character, past 0x800). */
+static void native_print(int message)
+{
+	type8 *block = native_block();
+	type32 d2 = read_reg(REG_D2, SIZE_LONG), d3 = read_reg(REG_D3, SIZE_LONG);
+	type8 c;
+
+	/* Output to 2 is collected for a window's title and 0xff is
+	   thrown away; anything else is the text window. */
+	write_reg(REG_D2, SIZE_BYTE, block[0x54]);
+	write_reg(REG_D3, SIZE_BYTE, block[0x55] == 2 || block[0x55] == 0xff);
+	if (!message || native_long(0x4c) >= 0x800)
+	{
+		c = message ? block[0x4f] : block[0x53];
+		/* 0x7f: the next letter is a capital */
+		char_out((type8)((c & 0x7f) == 0x7f ? 0xff : c));
+	}
+	else
+	{
+		write_reg(REG_D0, SIZE_WORD, native_long(0x4c));
+		emu_cpu.cflag = block[0x50] ? 0xff : 0;
+		write_string();
+		block[0x50] = emu_cpu.cflag;
+	}
+	write_reg(REG_D2, SIZE_LONG, d2);
+	write_reg(REG_D3, SIZE_LONG, d3);
+}
+
+/* Calls 2 and 3: loads or saves the memory the block gives. */
+static void native_load_save(int load)
+{
+	type32 address = native_long(0x3c), length = native_long(0x40) & 0xffff;
+	type8 result;
+
+	if (address >= emu_game.mem_size || length > emu_game.mem_size - address)
+		result = 1;
+	else if (load)
+	{
+		result = ms_load_file(0, emu_game.code + address, (type16)length);
+		if (!result)
+			room_exits_clear();
+		item_stale = 3;
+	}
+	else
+		result = ms_save_file(0, emu_game.code + address, (type16)length);
+	native_block()[0x51] = result ? 0xff : 0;
+}
+
+/* Call 4: reads part of the code again as it was at the start. The games
+   ask for this only to restart. */
+static void native_reread(void)
+{
+	type32 address = native_long(0x3c), length = native_long(0x40);
+	type32 offset = native_long(0x44);
+
+	if (address < emu_game.mem_size && length <= emu_game.mem_size - address &&
+		offset < emu_game.mem_size - NATIVE_BASE &&
+		length <= emu_game.mem_size - NATIVE_BASE - offset)
+		memcpy(emu_game.code + address, emu_game.restart + NATIVE_BASE + offset, length);
+	room_exits_clear();
+}
+
 /* One of the thirteen functions. Returns 0 if the call is to be made
    again when the game next runs. */
 static int native_call(int number)
 {
 	type8 *block = native_block();
-	type32 address = native_long(0x3c), length = native_long(0x40);
-	type32 offset, d2 = read_reg(REG_D2, SIZE_LONG), d3 = read_reg(REG_D3, SIZE_LONG);
-	type8 c, result;
 
 	switch (number)
 	{
 	case 0:	/* Print a character */
 	case 1:	/* Print a message */
-		/* Output to 2 is collected for a window's title and 0xff is
-		   thrown away; anything else is the text window. */
-		write_reg(REG_D2, SIZE_BYTE, block[0x54]);
-		write_reg(REG_D3, SIZE_BYTE, block[0x55] == 2 || block[0x55] == 0xff);
-		if (number == 0 || native_long(0x4c) >= 0x800)
-		{
-			c = number ? block[0x4f] : block[0x53];
-			/* 0x7f: the next letter is a capital */
-			char_out((type8)((c & 0x7f) == 0x7f ? 0xff : c));
-		}
-		else
-		{
-			write_reg(REG_D0, SIZE_WORD, native_long(0x4c));
-			emu_cpu.cflag = block[0x50] ? 0xff : 0;
-			write_string();
-			block[0x50] = emu_cpu.cflag;
-		}
-		write_reg(REG_D2, SIZE_LONG, d2);
-		write_reg(REG_D3, SIZE_LONG, d3);
+		native_print(number);
 		break;
 
 	case 2:	/* Load a saved game */
 	case 3:	/* Save the game */
-		length &= 0xffff;
-		if (address >= emu_game.mem_size || length > emu_game.mem_size - address)
-			result = 1;
-		else if (number == 2)
-		{
-			result = ms_load_file(0, emu_game.code + address, (type16)length);
-			if (!result)
-				room_exits_clear();
-			item_stale = 3;
-		}
-		else
-			result = ms_save_file(0, emu_game.code + address, (type16)length);
-		block[0x51] = result ? 0xff : 0;
+		native_load_save(number == 2);
 		break;
 
-	case 4:	/* Read part of the code again as it was at the start: the
-		   games ask for this only to restart */
-		offset = native_long(0x44);
-		if (address < emu_game.mem_size && length <= emu_game.mem_size - address &&
-			offset < emu_game.mem_size - NATIVE_BASE &&
-			length <= emu_game.mem_size - NATIVE_BASE - offset)
-			memcpy(emu_game.code + address, emu_game.restart + NATIVE_BASE + offset, length);
-		room_exits_clear();
+	case 4:	/* Read part of the code again */
+		native_reread();
 		break;
 
 	case 5:	/* Quit */
@@ -482,190 +507,6 @@ static int native_call(int number)
 	case 12:
 		block[0x57] = 0;
 		break;
-	}
-	return 1;
-}
-
-/*
- * The Amiga and Atari ST releases from before Magnetic Windows
- * (loader_68k.c) are one program, the game and the machine's side of it
- * together, and have no block of functions. The loader has put opcodes
- * 0xA100 and up where the game calls for the machine, each followed by a
- * return, and a block at the program's start that says where the game
- * begins, where three of its variables are and whether the column counter
- * is a byte (the ST) or a word:
- *
- *   A100  print the character in d1. The game has done its own
- *         capitals and spacing by then, as char_out() does for the
- *         others. While the status flag is set the character belongs to
- *         the status line: the room, spaces up to a column the game
- *         compares with the column counter, the score and a new line
- *         (the Amiga) or spaces up to the screen's width (the ST).
- *         The counter is kept, and the spaces become the tab that the
- *         interface puts the score to the right with
- *   A101  read a line into the line buffer, end it with a zero and leave
- *         a1 past that
- *   A102  wait for a key and give it in d1: a line is read and its first
- *         character is the key
- *   A103  load d1 bytes at a1 from the file named at a0; d7 is 0 if that
- *         worked. A104 saves them. With a0 zero there is no name and the
- *         interface asks for one (the Mac)
- *   A105  show picture d0
- *   A106  the game is over
- *   A107  in place of the first word of the BSR to the game's line input
- *         where it reads a command: the call is made, and the line that
- *         A101 reads next is one that an undo can come back to
- */
-#define NATIVE_AMIGA_MAGIC 0x4D53414F /* MSAO */
-
-static type32 amiga_status_flag, amiga_column, amiga_line_buffer;
-static type8 amiga_column_byte, amiga_status_open;
-static type8 amiga_spaces, amiga_key, amiga_command;
-
-/* Reads the block. Returns 0 if this isn't such a game. */
-static int native_amiga_setup(void)
-{
-	type8 *block = emu_game.code + NATIVE_BASE;
-	type32 size = emu_game.mem_size - NATIVE_BASE - NATIVE_SPARE;
-
-	native_amiga = 0;
-	if (size < 0x400 || read_l(block) != NATIVE_AMIGA_MAGIC)
-		return 0;
-	amiga_status_flag = read_l(block + 12);
-	amiga_column = read_l(block + 16);
-	amiga_line_buffer = read_l(block + 20);
-	amiga_column_byte = read_l(block + 24) == 1;
-	if (read_l(block + 4) >= size || read_l(block + 8) >= size ||
-		amiga_status_flag >= size || amiga_column >= size - 1 ||
-		amiga_line_buffer >= size - 0x100)
-		return 0;
-	amiga_status_flag += NATIVE_BASE;
-	amiga_column += NATIVE_BASE;
-	amiga_line_buffer += NATIVE_BASE;
-	native_amiga = 1;
-	/* Its random numbers come from here: see native_hook(). */
-	native_random_patched = 1;
-	return 1;
-}
-
-/* The Atari ST's status line has no new line at its end: it is over when
-   something else is printed or read. */
-static void amiga_end_status(void)
-{
-	if (amiga_status_open)
-		ms_statuschar('\n');
-	amiga_status_open = 0;
-}
-
-/* Returns 0 if the call is to be made again when the game next runs. */
-static int native_amiga_call(struct m68k *cpu, int number)
-{
-	type8 line[256];
-	type32 length, kind, name, address;
-	type8 c, failed;
-
-	switch (number)
-	{
-	case 0:
-		c = (type8)(cpu->d[1] & 0x7f);
-		if (emu_game.code[amiga_status_flag])
-		{
-			if (c >= ' ' && amiga_column_byte)
-				emu_game.code[amiga_column]++;
-			else if (c >= ' ')
-				write_w(emu_game.code + amiga_column, (type16)(read_w(emu_game.code + amiga_column) + 1));
-			if (c == ' ')
-			{
-				if (amiga_spaces < 2)
-					amiga_spaces++;
-				break;
-			}
-			if (amiga_spaces && c != '\n')
-				ms_statuschar((type8)(amiga_spaces > 1 ? '\t' : ' '));
-			amiga_spaces = 0;
-			if (c >= ' ' || c == '\n')
-			{
-				ms_statuschar(c);
-				amiga_status_open = c != '\n';
-			}
-			break;
-		}
-		amiga_end_status();
-		if (c >= ' ' || c == '\n' || c == 8)
-			ms_putchar(c);
-		break;
-
-	case 1:
-		amiga_end_status();
-		if (!native_get_line(line, &length, &kind, amiga_command))
-			return 0;
-		amiga_command = 0;
-		if (kind)
-			length = 1; /* a request for the Magnetic Windows games */
-		memcpy(emu_game.code + amiga_line_buffer, line, length);
-		emu_game.code[amiga_line_buffer + length - 1] = 0;
-		cpu->a[1] = amiga_line_buffer + length;
-		break;
-
-	case 2:
-		amiga_end_status();
-		ms_flush();
-		for (;;)
-		{
-			c = ms_getchar(1);
-			if (c == 1)
-				return 0;
-			if (c == '\n')
-				break;
-			if (c && !amiga_key)
-				amiga_key = c;
-		}
-		cpu->d[1] = (cpu->d[1] & 0xffffff00) | (amiga_key ? amiga_key : '\n');
-		amiga_key = 0;
-		break;
-
-	case 3:
-	case 4:
-		name = cpu->a[0];
-		address = cpu->a[1];
-		length = cpu->d[1] & 0xffff;
-		failed = 1;
-		if (name < emu_game.mem_size && memchr(emu_game.code + name, 0, emu_game.mem_size - name) &&
-			address < emu_game.mem_size && length <= emu_game.mem_size - address)
-		{
-			type8s *file = name && emu_game.code[name] ? (type8s *)(emu_game.code + name) : 0;
-
-			if (number == 3)
-			{
-				failed = ms_load_file(file, emu_game.code + address, (type16)length);
-				if (!failed)
-					room_exits_clear();
-				item_stale = 3;
-			}
-			else
-				failed = ms_save_file(file, emu_game.code + address, (type16)length);
-		}
-		cpu->d[7] = failed ? 0xffffffff : 0;
-		break;
-
-	case 5:
-		ms_showpic(cpu->d[0] & 0xffff, 1);
-		break;
-
-	case 6:
-		ms_flush();
-		ms_stop();
-		break;
-
-	case 7:
-		amiga_command = 1;
-		cpu->a[7] -= 4;
-		m68k_poke32(cpu, cpu->a[7], cpu->pc + 4);
-		cpu->pc += (type32)(type16s)m68k_peek16(cpu, cpu->pc + 2);
-		break;
-
-	default:
-		return -1;
 	}
 	return 1;
 }
@@ -745,12 +586,7 @@ void native_reset(void)
 	native_cpu.pc = NATIVE_BASE;
 	native_started = 0;
 	if (native_amiga)
-	{
-		native_cpu.a[7] = NATIVE_STACK;
-		native_cpu.pc = NATIVE_BASE + read_l(emu_game.code + NATIVE_BASE + 4);
-		native_cpu.a[4] = native_cpu.a[6] = NATIVE_BASE + read_l(emu_game.code + NATIVE_BASE + 8);
-		amiga_spaces = amiga_key = amiga_command = amiga_status_open = 0;
-	}
+		native_amiga_reset(NATIVE_STACK);
 }
 
 type8 native_run(void)

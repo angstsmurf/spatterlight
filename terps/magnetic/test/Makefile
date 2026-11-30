@@ -23,7 +23,7 @@ CPPFLAGS += -I../emu -I../loaders -MMD -MP
 EMU := ../emu
 LDR := ../loaders
 SRC := $(EMU)/emu.c $(EMU)/emu_load.c $(EMU)/emu_media.c $(EMU)/emu_hints.c \
-	$(EMU)/emu_items.c $(EMU)/emu_undo.c $(EMU)/emu_native.c $(EMU)/m68k.c \
+	$(EMU)/emu_items.c $(EMU)/emu_undo.c $(EMU)/emu_native.c $(EMU)/emu_native_amiga.c $(EMU)/m68k.c \
 	$(EMU)/emu_text.c $(EMU)/emu_parser.c \
 	$(LDR)/amiga_disk.c $(LDR)/amiga_music.c \
 	$(LDR)/st_disk.c $(LDR)/mac_disk.c $(LDR)/loaders.c $(LDR)/tables.c \

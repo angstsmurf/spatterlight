@@ -3,8 +3,9 @@
  * interpreter of the games' own code), emu_text.c (the game's text),
  * emu_parser.c (the calls of line A: input, the dictionary, command
  * packets), emu_items.c (the item windows and requests to the game),
- * emu_undo.c (undo) and emu_native.c (games in 68000 machine code), with
- * emu_load.c, emu_media.c and emu_hints.c. Nothing outside these files
+ * emu_undo.c (undo), emu_native.c (games in 68000 machine code) and
+ * emu_native_amiga.c (the machine's side of the early Amiga and ST ones),
+ * with emu_load.c, emu_media.c and emu_hints.c. Nothing outside these files
  * and test/magtest.c includes it.
  */
 
@@ -143,6 +144,14 @@ extern type32 native_properties, native_dictionary;
 void native_setup(void);
 void native_reset(void);
 type8 native_run(void);
+int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
+	int command);
+
+/* emu_native_amiga.c: the releases from before Magnetic Windows that are
+   one program for the machine. native_amiga is set if the game is one. */
+int native_amiga_setup(void);
+int native_amiga_call(struct m68k *cpu, int number);
+void native_amiga_reset(type32 stack);
 
 /* emu_load.c: a data source that is either an open file or a block of
    memory. The graphics and sound sources stay open while the game runs,

@@ -363,6 +363,7 @@
 		4D57444F53000000000001BA /* emu_media.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B9 /* emu_media.c */; };
 		4D57444F53000000000001BC /* emu_hints.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001BB /* emu_hints.c */; };
 		4D57444F53000000000001B5 /* emu_native.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001B4 /* emu_native.c */; };
+		4D57444F53000000000001EA /* emu_native_amiga.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001E9 /* emu_native_amiga.c */; };
 		4D57444F53000000000000A1 /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
 		4D57444F53000000000000B1 /* loaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000B2 /* loaders.c */; };
 		4D57444F53000000000001D3 /* tables.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* tables.c */; };
@@ -2598,6 +2599,7 @@
 		4D57444F53000000000001E5 /* emu_text.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_text.c; path = emu/emu_text.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001E7 /* emu_parser.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_parser.c; path = emu/emu_parser.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001B4 /* emu_native.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_native.c; path = emu/emu_native.c; sourceTree = "<group>"; usesTabs = 1; };
+		4D57444F53000000000001E9 /* emu_native_amiga.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_native_amiga.c; path = emu/emu_native_amiga.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001B6 /* emu_internal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = emu_internal.h; path = emu/emu_internal.h; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001B7 /* emu_load.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_load.c; path = emu/emu_load.c; sourceTree = "<group>"; usesTabs = 1; };
 		4D57444F53000000000001B9 /* emu_media.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = emu_media.c; path = emu/emu_media.c; sourceTree = "<group>"; usesTabs = 1; };
@@ -5351,6 +5353,7 @@
 				4D57444F53000000000001E5 /* emu_text.c */,
 				4D57444F53000000000001E7 /* emu_parser.c */,
 				4D57444F53000000000001B4 /* emu_native.c */,
+				4D57444F53000000000001E9 /* emu_native_amiga.c */,
 				4D57444F53000000000001B6 /* emu_internal.h */,
 				4D57444F53000000000001BD /* ms_bytes.h */,
 				4D57444F53000000000000A2 /* loader_mw.c */,
@@ -8858,6 +8861,7 @@
 				4D57444F53000000000001E6 /* emu_text.c in Sources */,
 				4D57444F53000000000001E8 /* emu_parser.c in Sources */,
 				4D57444F53000000000001B5 /* emu_native.c in Sources */,
+				4D57444F53000000000001EA /* emu_native_amiga.c in Sources */,
 				4D57444F53000000000000A1 /* loader_mw.c in Sources */,
 				4D57444F53000000000000B1 /* loaders.c in Sources */,
 				4D57444F53000000000001D3 /* tables.c in Sources */,
