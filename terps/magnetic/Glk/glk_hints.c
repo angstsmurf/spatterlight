@@ -17,9 +17,8 @@ enum {
   GMS_HINT_TYPE_TEXT = 2
 };
 
-/* Success and fail return codes from hint functions. */
-static const type8 GMS_HINT_SUCCESS = 1,
-                   GMS_HINT_ERROR = 0;
+/* The return code of a hint function that succeeded. */
+static const type8 GMS_HINT_SUCCESS = 1;
 
 /* Default window sizes for non-windowing Glk libraries. */
 static const glui32 GMS_HINT_DEFAULT_WIDTH = 72,

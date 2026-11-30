@@ -4,10 +4,12 @@
 #   make            build mt
 #   make m68ktest   build the 68000 core's test against the SingleStepTests
 #                   vectors (see m68ktest.c)
-#   make check      build mt, then run_tests.sh (fixtures from
-#                   $MAGNETIC_FIXTURES or ~/Downloads)
-#   make warnings   compile every source with -Wall -Wextra -Wshadow, no
-#                   linking (the -Wpointer-sign noise in emu.c is left out)
+#   make check      make warnings, build mt, then run_tests.sh (fixtures
+#                   from $MAGNETIC_FIXTURES or ~/Downloads)
+#   make warnings   compile every source, the Glk ones too, with -Wall
+#                   -Wextra -Wshadow -Werror, no linking (the -Wpointer-sign
+#                   noise in emu.c is left out); the Glk ones with the
+#                   defines of the Xcode target and glkimp's headers
 #   make check-sources  check that SRC here and the magnetic target of the
 #                   Xcode project list the files in emu/, loaders/ and Glk/
 #   make clean
@@ -55,12 +57,16 @@ m68ktest: m68ktest.c $(OBJDIR)/m68k.o
 $(OBJDIR):
 	mkdir -p $@
 
-check: mt
+check: warnings mt
 	./run_tests.sh
 
-WFLAGS := -Wall -Wextra -Wshadow -Wno-pointer-sign -Wno-sign-compare
+WFLAGS := -Wall -Wextra -Wshadow -Wno-pointer-sign -Wno-sign-compare -Werror
+GLKFLAGS := -I../Glk -I../../../glkimp -DGARGLK -DSPATTERLIGHT -DMAGNETIC_GLKUNIX
 warnings:
-	@for f in $(SRC) magtest.c; do $(CC) -I$(EMU) -I$(LDR) $(WFLAGS) -fsyntax-only $$f; done
+	@for f in $(SRC) magtest.c; do \
+		$(CC) -I$(EMU) -I$(LDR) $(WFLAGS) -fsyntax-only $$f || exit 1; done
+	@for f in ../Glk/*.c; do \
+		$(CC) -I$(EMU) -I$(LDR) $(GLKFLAGS) $(WFLAGS) -fsyntax-only $$f || exit 1; done
 
 check-sources:
 	@python3 ./check_sources.py
