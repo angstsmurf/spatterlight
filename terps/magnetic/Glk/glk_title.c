@@ -111,9 +111,9 @@ gms_title_paint (void)
 /*
  * gms_show_title_image()
  *
- * Show a title that is no picture of the graphics file, as the Amiga's,
- * and wait for a key before the game starts.  The title music, if there is
- * any, plays the while.
+ * Show a title that is no picture of the graphics file, as the Amiga's or
+ * MS-DOS Wonderland's, and wait for a key before the game starts.  The
+ * title music, if there is any, plays the while.
  */
 static void
 gms_show_title_image (const struct ms_title_screen *title,
@@ -128,18 +128,18 @@ gms_show_title_image (const struct ms_title_screen *title,
   gms_title_surface.px = title->rgb;
   gms_title_paint ();
 #if defined (SPATTERLIGHT)
-  /* Making the music is a pause, so say what it is. Spatterlight shows
-     what was printed when the interpreter looks for events: a poll does
-     that and carries on. */
-  if (gms_title_music_wanted (tune))
+  /* Making the Amiga's music is a pause, so say what it is. Spatterlight
+     shows what was printed when the interpreter looks for events: a poll
+     does that and carries on. */
+  if (gms_title_music_wanted (tune) && tune->disk)
     {
       gms_normal_string ("[Making the Amiga title music...]\n");
       gms_output_flush ();
       glk_select_poll (&event);
       if (event.type == evtype_Arrange || event.type == evtype_Redraw)
         gms_redraw_all ();
-      gms_title_music_start (tune);
     }
+  gms_title_music_start (tune);
 #endif
   gms_normal_string ("[Press any key to begin.]\n");
   gms_output_flush ();

@@ -29,7 +29,8 @@
  * Wonderland's folder also has TITLE.VGA, the picture GAME.EXE shows before
  * the game (TITLE.EGA for EGA, left out): width and height (320, 200) as
  * big-endian u16s, a byte 0xff, a palette of 256 RGB triples of 8 bits and
- * the pixels, one byte each, row by row.
+ * the pixels, one byte each, row by row. GAME.EXE plays the tune t-madt
+ * under it, once.
  *
  * The Amiga and Atari ST releases hold the same sets on their disks; their
  * loader is in loader_mw_native.c.
@@ -1080,6 +1081,9 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 	mw_rset_free(&r);
 	read_title(dir, &game->title_screen);
 	free(dir);
+	/* Only Wonderland has a title and music. */
+	if (game->title_screen.rgb && game->snd)
+		game->title_tune.name = "t-madt";
 
 	game->mag = mag.p;
 	game->mag_size = mag.len;

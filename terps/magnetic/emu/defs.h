@@ -412,6 +412,22 @@ type8 ms_showhints(struct ms_hint * hints);
 void ms_playmusic(type8 * midi_data, type32 length, type16 tempo);
 
 /****************************************************************************\
+* Function: ms_playtune
+*
+* Purpose: Plays a tune of the game's music by its name, through
+*          ms_playmusic, as the game does when it asks for one.
+*
+* Parameter:    type8s * name           the tune's name, as "t-madt"
+*
+* Return value: 1 if the game has the tune, 0 if not
+*
+* Note: For a front end that plays a tune the game doesn't ask for itself:
+*       MS-DOS Wonderland's title music.
+\****************************************************************************/
+
+type8 ms_playtune(type8s * name);
+
+/****************************************************************************\
 * The Magnetic Windows games (Wonderland and the Collection) drove a
 * front end with separate windows for a compass, a map and the objects
 * carried and in the room. The game tells the front end what it needs to

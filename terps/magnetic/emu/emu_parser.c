@@ -793,13 +793,7 @@ void command_packet(type32 a1reg)
 			break;
 		default: /* play music */
 			LOG_SND(("MUSIC IS %s\n", emu_game.code + a1reg + 3));
-			{
-				type32 length = 0;
-				type16 tempo = 0;
-				type8* midi = sound_extract(emu_game.code + a1reg + 3,&length,&tempo);
-				if (midi != NULL)
-					ms_playmusic(midi,length,tempo);
-			}
+			ms_playtune((type8s *)(emu_game.code + a1reg + 3));
 			break;
 		}
 		break;

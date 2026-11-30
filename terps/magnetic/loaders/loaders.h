@@ -30,13 +30,17 @@ struct ms_title_screen
 	type16 width, height;
 };
 
-/* What ms_title_music() plays the Amiga's title music from: the disk and
-   the path on it of the program that plays it, or 0. */
+/* The music a game plays under its title. Either what ms_title_music()
+   plays the Amiga's title music from: the disk and the path on it of the
+   program that plays it, or 0. Or name, a tune of the game's music that
+   ms_playtune() plays: MS-DOS Wonderland's GAME.EXE plays "t-madt" once
+   under TITLE.VGA, and stops it when a key is pressed. Or neither. */
 struct ms_title_tune
 {
 	type8 *disk;
 	type32 disk_size;
 	const char *program;
+	const char *name;             /* static string, or 0 */
 };
 
 struct ms_loaded_game

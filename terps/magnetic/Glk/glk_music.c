@@ -19,8 +19,8 @@
  * from files, so a tune is written, the first time the game asks for it,
  * to the end of one temporary file that is kept for the session.
  *
- * A tune is played once.  Whether the original programs repeated it has
- * not been looked into.
+ * A tune is played once, as the MS-DOS original plays it (checked with its
+ * AdLib music): it does not go round again.
  */
 enum { GMS_MUSIC_CACHE = 16 };
 
@@ -165,6 +165,9 @@ gms_music_sound (const type8 *midi_data, type32 length, type16 tempo)
  * So the file is written out as two, one after the other: what comes
  * before the place the tune goes back to, played once, and the rest,
  * played round and round after it until the key is pressed.
+ *
+ * MS-DOS Wonderland's title music is simpler: one of its six tunes, which
+ * is played as the game plays it, and stopped by the key too.
  */
 enum { GMS_TITLE_MUSIC_NOTIFY = 0x7469746c, GMS_WAV_HEADER = 44 };
 
@@ -211,16 +214,18 @@ gms_title_music_part (FILE *stream, const type8 *wav, type32 from, type32 to)
 int
 gms_title_music_wanted (const struct ms_title_tune *tune)
 {
-  return tune && tune->disk && glk_gestalt (gestalt_Sound, 0)
-         && glk_gestalt (gestalt_Sound2, 0);
+  if (!tune || !glk_gestalt (gestalt_Sound, 0))
+    return FALSE;
+  return tune->name || (tune->disk && glk_gestalt (gestalt_Sound2, 0));
 }
 
 
 /*
  * gms_title_music_start()
  *
- * Start the title music, if there is any.  Making it takes a
- * fraction of a second, longer in a build that isn't optimised.
+ * Start the title music, if there is any.  A tune of the game's music, as
+ * MS-DOS Wonderland's, is played once, as any other.  Making the Amiga's
+ * takes a fraction of a second, longer in a build that isn't optimised.
  */
 void
 gms_title_music_start (const struct ms_title_tune *tune)
@@ -234,6 +239,12 @@ gms_title_music_start (const struct ms_title_tune *tune)
 
   if (!gms_title_music_wanted (tune))
     return;
+  if (tune->name)
+    {
+      gms_title_music_playing = ms_playtune ((type8s *) tune->name)
+                                && gms_music_channel;
+      return;
+    }
   wav = ms_title_music (tune, &length, &repeat);
   if (!wav)
     return;

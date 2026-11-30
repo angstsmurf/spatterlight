@@ -31,7 +31,7 @@
   - Commodore 64 (.d64), Amstrad CPC and Spectrum +3 (.dsk, the Spectrum without pictures), Atari 8-bit (.atr), Apple II (.woz, .nib) and Acorn Archimedes (.adf) disks. *Corruption*'s Apple II pictures are in double high resolution.
 - The Atari ST and Amiga releases show their title pictures before the game starts, as the originals did, until you press a key.
 - *Wonderland* plays its music when opened from its original files or disks: the piano in the music room, the palace, the caterpillar, the tea party, the croquet ground and the courtroom each have a tune.
-- *The Pawn*, *Jinxter*, *Corruption* and *Fish!* play their title music under the title picture when opened from an Amiga disk image.
+- *The Pawn*, *Jinxter*, *Corruption* and *Fish!* play their title music under the title picture when opened from an Amiga disk image. The MS-DOS *Wonderland* plays the tea party tune under its title picture, as the original does.
 - A map window for *Wonderland* and the three games of the *Collection*, showing the rooms you have seen, with zoom and pan buttons. Clicking a room goes there, and clicking just outside your room goes that way. The map takes the colours of the text, so it is light on dark in a dark theme.
 - An items window lists what you carry, wear and see, with the game's own names and, in the Magnetic Windows games, their icons. Click a thing to examine it. Things in *Wonderland*'s pictures can be clicked too, and there is a compass.
 - Undo goes back any number of turns, up to 100. A room you have visited before shows its picture again, and so does the room undo takes you back to.

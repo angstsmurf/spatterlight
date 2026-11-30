@@ -1006,3 +1006,15 @@ type8 *sound_extract(type8s * name, type32 * length, type16 * tempo)
 	}
 	return 0;
 }
+
+type8 ms_playtune(type8s * name)
+{
+	type32 length = 0;
+	type16 tempo = 0;
+	type8 *midi = sound_extract(name, &length, &tempo);
+
+	if (!midi)
+		return 0;
+	ms_playmusic(midi, length, tempo);
+	return 1;
+}
