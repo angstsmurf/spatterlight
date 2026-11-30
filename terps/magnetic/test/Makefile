@@ -71,9 +71,13 @@ warnings:
 check-sources:
 	@python3 ./check_sources.py
 
+# The app check of a commit (default HEAD) against its parent; see appcheck.sh.
+appcheck:
+	./appcheck.sh $(COMMITS)
+
 clean:
 	rm -rf $(OBJDIR) mt m68ktest m68ktest.d
 
-.PHONY: check check-sources warnings clean
+.PHONY: check check-sources appcheck warnings clean
 
 -include $(OBJ:.o=.d)

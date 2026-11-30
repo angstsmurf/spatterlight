@@ -37,6 +37,11 @@ Script entries that are not typed lines:
                  text between a SETLINK and its SETLINK 0), so a script can
                  name a pane entry or an inline object without knowing the
                  value the frontend gave it
+  mouse:PEER:X:Y click at pixel X, Y of graphics window PEER, which must be
+                 waiting for a mouse click (an INITMOUSE not yet answered or
+                 cancelled); otherwise the entry is dropped with a note in
+                 the log.  The Magnetic frontend's picture and map take
+                 clicks this way
   key:X          answer the next CHAR request with X (a single character, or
                  a decimal keycode) instead of the default space
   tick:N         deliver N timer events while the terp is waiting for input,
@@ -172,6 +177,7 @@ class Driver:
         self.char_peer = None
         self.link_peer = None
         self.link_peers = set()
+        self.mouse_peers = set()        # windows waiting for a mouse click
         self.open_link = None           # (peer, val) of the link being printed
         self.link_texts = []            # [(peer, val, text)] in print order
         self.timer = 0
@@ -396,6 +402,10 @@ class Driver:
             self.log.append("INITLINK peer=%d" % a1)
         elif cmd == CANCELLINK:
             self.link_peer = None
+        elif cmd == INITMOUSE:
+            self.mouse_peers.add(a1)
+        elif cmd == CANCELMOUSE:
+            self.mouse_peers.discard(a1)
         elif cmd == INITCHAR:
             self.char_peer = a1
         elif cmd == CANCELCHAR:
@@ -417,6 +427,7 @@ class Driver:
             self.reply(OKAY, a2)        # echo the expected peer
         elif cmd == DELWIN:
             self.log.append("DELWIN peer=%d" % a1)
+            self.mouse_peers.discard(a1)
         elif cmd == STYLEMEASURE:
             # Justification (2) from the hints, as the app measures it, and
             # the colours (7, 8) when there is a theme; the rest are unknown
@@ -517,6 +528,18 @@ class Driver:
             else:
                 peer, val = self.link_peer, int(spec)
             self.click(peer, val)
+        elif (self.script and self.script[0].startswith("mouse:")
+              and self.waiting_for_input()):
+            spec = self.script.pop(0)
+            peer, x, y = (int(v) for v in spec[6:].split(":"))
+            if peer not in self.mouse_peers:
+                self.log.append("[%s dropped: window %d wants no click]"
+                                % (spec, peer))
+                self.next_event(block)
+                return
+            self.mouse_peers.discard(peer)
+            self.log.append("[mouse click %d,%d in peer %d]" % (x, y, peer))
+            self.reply(EVTMOUSE, peer, x, y)
         elif (self.script and self.script[0].startswith("click:")
               and self.link_peer is not None):
             text = self.script.pop(0)[6:]
@@ -532,7 +555,7 @@ class Driver:
             # than type "key:y" into the game.  A click:/link: entry left over
             # is likewise dropped: the link it names never appeared.
             while self.script and self.script[0].split(":", 1)[0] in (
-                    "key", "click", "link", "tick"):
+                    "key", "click", "link", "tick", "mouse"):
                 self.log.append("[stray %s dropped: a line was requested]"
                                 % self.script.pop(0))
             if not self.script:
