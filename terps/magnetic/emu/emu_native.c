@@ -394,7 +394,7 @@ static int native_call(int number)
 {
 	type8 *block = native_block();
 	type32 address = native_long(0x3c), length = native_long(0x40);
-	type32 offset, d2 = read_reg(2, 2), d3 = read_reg(3, 2);
+	type32 offset, d2 = read_reg(REG_D2, SIZE_LONG), d3 = read_reg(REG_D3, SIZE_LONG);
 	type8 c, result;
 
 	switch (number)
@@ -403,8 +403,8 @@ static int native_call(int number)
 	case 1:	/* Print a message */
 		/* Output to 2 is collected for a window's title and 0xff is
 		   thrown away; anything else is the text window. */
-		write_reg(2, 0, block[0x54]);
-		write_reg(3, 0, block[0x55] == 2 || block[0x55] == 0xff);
+		write_reg(REG_D2, SIZE_BYTE, block[0x54]);
+		write_reg(REG_D3, SIZE_BYTE, block[0x55] == 2 || block[0x55] == 0xff);
 		if (number == 0 || native_long(0x4c) >= 0x800)
 		{
 			c = number ? block[0x4f] : block[0x53];
@@ -413,13 +413,13 @@ static int native_call(int number)
 		}
 		else
 		{
-			write_reg(0, 1, native_long(0x4c));
+			write_reg(REG_D0, SIZE_WORD, native_long(0x4c));
 			emu_cpu.cflag = block[0x50] ? 0xff : 0;
 			write_string();
 			block[0x50] = emu_cpu.cflag;
 		}
-		write_reg(2, 2, d2);
-		write_reg(3, 2, d3);
+		write_reg(REG_D2, SIZE_LONG, d2);
+		write_reg(REG_D3, SIZE_LONG, d3);
 		break;
 
 	case 2:	/* Load a saved game */

@@ -88,6 +88,15 @@ type16 read_w(type8 *ptr);
 void write_l(type8 *ptr, type32 val);
 void write_w(type8 *ptr, type16 val);
 type32 rand_emu(void);
+/* The registers as read_reg() and write_reg() number them, and the operand
+   sizes they and the decoder (opsize) use. */
+enum
+{
+	REG_D0, REG_D1, REG_D2, REG_D3, REG_D4, REG_D5, REG_D6, REG_D7,
+	REG_A0, REG_A1, REG_A2, REG_A3, REG_A4, REG_A5, REG_A6, REG_A7
+};
+enum { SIZE_BYTE, SIZE_WORD, SIZE_LONG };
+
 type32 read_reg(int i, int s);
 void write_reg(int i, int s, type32 val);
 void char_out(type8 c);
