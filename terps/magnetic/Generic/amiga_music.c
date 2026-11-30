@@ -54,9 +54,11 @@ enum
 	/* Paula counts in colour clocks, half the processor's. A PAL machine. */
 	CLOCK = 3546895,
 	FRAME = CLOCK / 50,
-	/* A channel that has had nothing to say for this long has finished. */
-	SILENCE = 3 * 50,
+	/* Nothing heard for this long: the tune has finished. The Pawn rests
+	   for five seconds before it starts again. */
+	SILENCE = 10 * 50,
 	MAX_FRAMES = 6 * 60 * 50,
+	SEEN = 32768,           /* a power of two, more than MAX_FRAMES */
 	STARTUP_LIMIT = 40000000
 };
 
@@ -103,14 +105,20 @@ struct music
 	short *sound;
 	size_t frames, room;
 	type32 into;                        /* colour clocks into the next frame */
+	type32 frame_length, frame_error;   /* its length; see next_frame() */
 	long sum[2];                        /* of level times clocks, so far */
 	long quiet;                         /* frames since anything sounded */
 	int sounded;
 
 	/* For each fiftieth of a second: what the program's memory held, in
-	   short, and how much sound there was by then */
+	   short, and how much sound there was by then; and the frames by what
+	   the memory held, to find one quickly */
 	unsigned long long state[MAX_FRAMES];
 	size_t sound_at[MAX_FRAMES];
+	int frame_of[SEEN];                 /* a frame + 1, or 0 */
+	/* The program's memory as it was at the frame before, and its hash */
+	type8 *before;
+	unsigned long long hash;
 };
 
 /* ---- Paula ----------------------------------------------------------- */
@@ -143,7 +151,8 @@ static int interrupt_due(const struct music *m)
 
 static void add_frame(struct music *m)
 {
-	long left = m->sum[0] / (CLOCK / RATE), right = m->sum[1] / (CLOCK / RATE);
+	long left = m->sum[0] / (long)m->frame_length;
+	long right = m->sum[1] / (long)m->frame_length;
 	/* Channels 0 and 3 are on the left and 1 and 2 on the right, and
 	   nothing of one side is heard on the other: hard on the ears through
 	   headphones. Each side gets a third of the other. A channel at full
@@ -168,6 +177,20 @@ static void add_frame(struct music *m)
 	m->frames++;
 }
 
+/* A frame of output is 160 colour clocks, or 161 where the fraction
+   left over from the frames before adds up to one: 160.85 on average.
+   With 160 for all, the tunes were half a percent slow and flat. */
+static void next_frame(struct music *m)
+{
+	m->frame_length = CLOCK / RATE;
+	m->frame_error += CLOCK % RATE;
+	if (m->frame_error >= RATE)
+	{
+		m->frame_error -= RATE;
+		m->frame_length++;
+	}
+}
+
 /* Plays up to clocks colour clocks, stopping short when a channel asks for
    an interrupt that is to be taken. Returns how many it played. */
 static type32 play(struct music *m, type32 clocks)
@@ -181,7 +204,7 @@ static type32 play(struct music *m, type32 clocks)
 		/* Up to the next thing that happens: the end of the frame of
 		   output, or a channel's next byte. */
 		type32 step = clocks - done;
-		type32 frame = CLOCK / RATE - m->into;
+		type32 frame = m->frame_length - m->into;
 		int audible = 0;
 
 		if (step > frame)
@@ -215,9 +238,10 @@ static type32 play(struct music *m, type32 clocks)
 		done += step;
 		m->played += step;
 		m->into += step;
-		if (m->into == CLOCK / RATE)
+		if (m->into == m->frame_length)
 		{
 			add_frame(m);
+			next_frame(m);
 			m->into = 0;
 			m->sum[0] = m->sum[1] = 0;
 			if (audible)
@@ -529,13 +553,51 @@ static void call(struct music *m, type32 code, type32 data, long limit)
 	m->cpu = saved;
 }
 
-static unsigned long long state_of(const type8 *p, type32 length)
+/* What a byte at an offset in the program adds to the hash of it. */
+static unsigned long long byte_hash(type32 at, type8 value)
 {
-	unsigned long long h = 14695981039346656037ull;
+	unsigned long long z = ((unsigned long long)at << 8 | value) + 0x9e3779b97f4a7c15ull;
 
-	while (length--)
-		h = (h ^ *p++) * 1099511628211ull;
-	return h;
+	z = (z ^ (z >> 30)) * 0xbf58476d1ce4e5b9ull;
+	z = (z ^ (z >> 27)) * 0x94d049bb133111ebull;
+	return z ^ (z >> 31);
+}
+
+/* The hash of the program's memory: the sum of what each byte adds, so
+   that from one frame to the next only the bytes that changed, a few,
+   need hashing again. Hashing it all fifty times a second was most of
+   the time making a tune took. Returns 0 if out of memory. */
+static int state_of(struct music *m, const type8 *p, type32 length,
+	unsigned long long *state)
+{
+	enum { CHUNK = 256 };
+	type32 at, i;
+
+	if (!m->before)
+	{
+		m->before = malloc(length ? length : 1);
+		if (!m->before)
+			return 0;
+		memcpy(m->before, p, length);
+		for (at = 0; at < length; at++)
+			m->hash += byte_hash(at, p[at]);
+	}
+	else
+		for (at = 0; at < length; at += CHUNK)
+		{
+			type32 end = length - at < CHUNK ? length : at + CHUNK;
+
+			if (!memcmp(m->before + at, p + at, end - at))
+				continue;
+			for (i = at; i < end; i++)
+				if (m->before[i] != p[i])
+				{
+					m->hash += byte_hash(i, p[i]) - byte_hash(i, m->before[i]);
+					m->before[i] = p[i];
+				}
+		}
+	*state = m->hash;
+	return 1;
 }
 
 /* ---- The whole ------------------------------------------------------- */
@@ -577,6 +639,68 @@ static type8 *wave(const short *sound, size_t frames, type32 *length)
 	return out;
 }
 
+/* The sound from repeat_from to the end is the part that goes round, and
+   any moment of it can be where it starts: what follows the end is again
+   what follows repeat_from. The player of the tune is told to play the
+   other part once and then this one over and over, and it may leave a
+   gap between the two, so where it goes from one to the other is moved to
+   the quietest moment of the part, past the first note of the Pawn's tune
+   to the rest before it begins again: the sound from repeat_from up to
+   there is added at the end. Returns the new start of the part. */
+static size_t quietest_seam(struct music *m, size_t repeat_from)
+{
+	enum { BLOCK = RATE / 50 };
+	size_t end = m->frames, at, best = repeat_from, run = 0, best_run = 0;
+	int quietest = 65536;
+
+	if (end - repeat_from < 2 * BLOCK)
+		return repeat_from;
+	/* The loudest sample of each fiftieth of a second, and the longest
+	   stretch of the quietest ones. */
+	for (at = repeat_from; at + BLOCK <= end; at += BLOCK)
+	{
+		int peak = 0;
+		size_t i;
+
+		for (i = at * 2; i < (at + BLOCK) * 2; i++)
+			if (abs(m->sound[i]) > peak)
+				peak = abs(m->sound[i]);
+		if (peak < quietest)
+		{
+			quietest = peak;
+			run = 0;
+			best_run = 0;
+		}
+		if (peak == quietest)
+		{
+			run++;
+			if (run > best_run)
+			{
+				best_run = run;
+				/* The middle of the stretch. */
+				best = at - (run - 1) / 2 * BLOCK;
+			}
+		}
+		else
+			run = 0;
+	}
+	if (best == repeat_from)
+		return repeat_from;
+	if (end + (best - repeat_from) > m->room)
+	{
+		short *sound = realloc(m->sound, (end + (best - repeat_from)) * 2 * sizeof(short));
+
+		if (!sound)
+			return repeat_from;
+		m->sound = sound;
+		m->room = end + (best - repeat_from);
+	}
+	memcpy(m->sound + end * 2, m->sound + repeat_from * 2,
+		(best - repeat_from) * 2 * sizeof(short));
+	m->frames = end + (best - repeat_from);
+	return best;
+}
+
 type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 	const char *folder, const type8 *front, type32 front_length,
 	type32 *length, type32 *repeat)
@@ -613,6 +737,13 @@ type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 	m->libraries = 1; /* exec is open */
 	m->dos = MAX_LIBRARIES;
 	m->heap = HEAP;
+	next_frame(m);
+	/* Exec turns the interrupts' master switch on at boot. The Pawn's
+	   player reads INTENAR, turns the audio interrupts off while it
+	   starts its notes and writes back what it read: without the master
+	   bit in it the channels' interrupts, which move each instrument on
+	   from its attack to its loop, would never come. */
+	m->intena = INT_MASTER;
 	memcpy(memory + PROGRAM, front + 28, text);
 	for (i = 0; i < MAX_LIBRARIES * LIBRARY_SIZE; i += 2)
 	{
@@ -646,17 +777,23 @@ type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 			/* The tunes go round for ever. The player keeps all it knows
 			   in the program, so when that is as it was once before, it
 			   is about to play again what it played from then on. */
-			m->state[frames] = state_of(memory + PROGRAM, text);
-			m->sound_at[frames] = m->frames;
-			for (i = 0; i < (type32)frames; i++)
-				if (m->state[i] == m->state[frames])
-					break;
-			if (i < (type32)frames)
+			if (!state_of(m, memory + PROGRAM, text, &m->state[frames]))
 			{
-				repeat_from = m->sound_at[i];
+				m->failed = 1;
+				break;
+			}
+			m->sound_at[frames] = m->frames;
+			for (i = (type32)m->state[frames] & (SEEN - 1); m->frame_of[i];
+				i = (i + 1) & (SEEN - 1))
+				if (m->state[m->frame_of[i] - 1] == m->state[frames])
+					break;
+			if (m->frame_of[i])
+			{
+				repeat_from = m->sound_at[m->frame_of[i] - 1];
 				repeats = 1;
 				break;
 			}
+			m->frame_of[i] = (int)frames + 1;
 			call(m, m->blank_code, m->blank_data, 2000000);
 			left = end > m->played ? (type32)(end - m->played) : 0;
 			/* The rest of the frame, with the processor idle. */
@@ -675,6 +812,11 @@ type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 
 			if (!repeats && m->quiet > RATE)
 				keep -= (size_t)(m->quiet - RATE);
+			if (repeats)
+			{
+				repeat_from = quietest_seam(m, repeat_from);
+				keep = m->frames;
+			}
 			out = wave(m->sound, keep, length);
 			if (out && repeats)
 				*repeat = (type32)(44 + repeat_from * 4);
@@ -683,6 +825,7 @@ type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 	for (n = 0; n < MAX_FILES; n++)
 		free(m->files[n].data);
 	free(m->sound);
+	free(m->before);
 	free(memory);
 	free(m);
 	return out;

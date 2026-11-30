@@ -1456,15 +1456,26 @@ tracing build of `emu.c`:
     round for ever; the render stops when the program's memory is as it
     was at an earlier frame (Corruption 219 s, back to 0.4 s; Jinxter
     209 s, to 11.8 s; Fish! 126 s, to 9.3 s; The Pawn 211 s, to 1.8 s).
+    The part that goes round is started at its quietest moment instead
+    (Corruption 217.6 s, Jinxter 195.5 s, Fish! 114.3 s, The Pawn
+    206.2 s, all in silence), with the sound up to there added after the
+    end; the Pawn's seam had cut into its fourth note. The channels'
+    interrupts need exec's master bit in INTENA: the Pawn's player writes
+    back what it read from INTENAR, and without it the instruments
+    looped whole instead of going on from attack to loop.
     `glk.c` plays the part before that point once and the rest repeating,
     under the title picture, and stops on the key. Making a tune takes
     about a second, after the picture is up. `magtest --gfxcheck` pins a
     checksum of each. Limits: not yet heard in the app, and not compared
     with a real Amiga or an emulator; an instruction is counted as 12
     cycles whatever it is (NOP 4, DBRA 10), which sets how long the
-    player's fade loops last; no filter; a short gap is possible where
-    the repeating part takes over, since that waits for Glk's sound
-    notification.
+    player's fade loops last; no filter (the A500's 4.4 kHz RC and the
+    3.1 kHz LED filter, on as the machine boots, as the programs leave
+    the CIA alone), so the highest notes carry some folded-back hiss
+    (the output, 160.85 colour clocks a sample, was timed at 160 until
+    2026-11-30, half a percent slow and flat); a short gap where the
+    repeating part takes over, since that waits for Glk's sound
+    notification, now falls in silence.
 - [ ] **Fonts and cursors** (types 8, 10): not needed. The Glk styles replace
       them.
 

@@ -1495,10 +1495,23 @@ gms_title_music_part (FILE *stream, const type8 *wav, type32 from, type32 to)
 
 
 /*
+ * gms_title_music_wanted()
+ *
+ * Whether the game may have title music, and it can be played.
+ */
+static int
+gms_title_music_wanted (const struct ms_loaded_game *game)
+{
+  return game && game->music_disk && glk_gestalt (gestalt_Sound, 0)
+         && glk_gestalt (gestalt_Sound2, 0);
+}
+
+
+/*
  * gms_title_music_start()
  *
  * Start the title music of the game, if it has any.  Making it takes a
- * second or so.
+ * fraction of a second, longer in a build that isn't optimised.
  */
 static void
 gms_title_music_start (const struct ms_loaded_game *game)
@@ -1510,8 +1523,7 @@ gms_title_music_start (const struct ms_loaded_game *game)
   int descriptor;
   FILE *stream;
 
-  if (!game->music_disk || !glk_gestalt (gestalt_Sound, 0)
-      || !glk_gestalt (gestalt_Sound2, 0))
+  if (!gms_title_music_wanted (game))
     return;
   wav = ms_title_music (game, &length, &repeat);
   if (!wav)
@@ -2659,11 +2671,22 @@ gms_show_title_image (unsigned int *rgb, type16 width, type16 height,
   gms_title_surface.h = height;
   gms_title_surface.px = rgb;
   gms_title_paint ();
+#if defined (SPATTERLIGHT)
+  /* Making the music is a pause, so say what it is. Spatterlight shows
+     what was printed when the interpreter looks for events: a poll does
+     that and carries on. */
+  if (gms_title_music_wanted (music))
+    {
+      gms_normal_string ("[Making the Amiga title music...]\n");
+      gms_output_flush ();
+      glk_select_poll (&event);
+      if (event.type == evtype_Arrange || event.type == evtype_Redraw)
+        gms_redraw_all ();
+      gms_title_music_start (music);
+    }
+#endif
   gms_normal_string ("[Press any key to begin.]\n");
   gms_output_flush ();
-#if defined (SPATTERLIGHT)
-  gms_title_music_start (music);
-#endif
   glk_request_char_event (gms_main_window);
   gms_event_wait (evtype_CharInput, &event);
 #if defined (SPATTERLIGHT)

@@ -26,11 +26,13 @@
    malloc'ed buffer, and its length, or 0 if the program has no music or
    doesn't run as expected.
 
-   The tunes have no end: they go back to somewhere near the start. The
-   file ends where the tune first goes back, and repeat is the offset in it
-   of the sound it goes back to, which may be the start of the sound, at
-   44. It is 0 for a tune that ends, or one that had not gone back within
-   six minutes. */
+   The tunes have no end: they go back to somewhere near the start. What
+   is from repeat, an offset in the file, to its end is to be played over
+   and over after what comes before it. repeat is at the quietest moment
+   of the tune, so that a gap where the one part follows the other isn't
+   heard; for that the file holds once and a bit of the tune. It may be the
+   start of the sound, at 44. It is 0 for a tune that ends, or one that had
+   not gone back within six minutes. */
 type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 	const char *folder, const type8 *front, type32 front_length,
 	type32 *length, type32 *repeat);
