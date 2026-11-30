@@ -338,7 +338,7 @@ type8 ms_init(type8s * name, type8s * gfxname, type8s * hntname, type8s * sndnam
 {
 	struct ms_stream fp, gfx, hnt, snd;
 
-#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
+#ifdef EMU_LOGGING
 	dbg_log = fopen(LOG_FILE, "wt");
 #endif
 	if (!name)
@@ -360,7 +360,7 @@ type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfxdata, typ
 {
 	struct ms_stream fp, gfx, hnt, snd;
 
-#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
+#ifdef EMU_LOGGING
 	dbg_log = fopen(LOG_FILE, "wt");
 #endif
 	if (!mag)

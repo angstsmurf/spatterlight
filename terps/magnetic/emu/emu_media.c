@@ -223,9 +223,7 @@ void media_open_snd(struct ms_stream *file)
 	else if (read_l(header2) == 0x4D615364) /* MaSd */
 	{
 		init_snd(header2);
-#ifdef LOGSND
-		out2("Sound file loaded.\n");
-#endif
+		LOG_SND(("Sound file loaded.\n"));
 	}
 }
 
@@ -605,9 +603,7 @@ static type8 read_animation(type8 *data)
 		return 0;
 	}
 
-#ifdef LOGGFX_EXT
-	out2("POSITION TABLE DUMP\n");
-#endif
+	LOG_GFX_EXT(("POSITION TABLE DUMP\n"));
 	for (i = 0; i < anim.pos_table_size; i++)
 	{
 		anim.pos_table_count[i] = read_w2(current + 2);
@@ -625,10 +621,8 @@ static type8 read_animation(type8 *data)
 			anim.pos_table[i][j].y = read_w2(current + 2);
 			anim.pos_table[i][j].number = read_w2(current + 4) - 1;
 			current += 8;
-#ifdef LOGGFX_EXT
-			out2("Position entry: Table: %d  Entry: %d  X: %d Y: %d Frame: %d\n",
-				i,j,anim.pos_table[i][j].x,anim.pos_table[i][j].y,anim.pos_table[i][j].number);
-#endif
+			LOG_GFX_EXT(("Position entry: Table: %d  Entry: %d  X: %d Y: %d Frame: %d\n",
+				i,j,anim.pos_table[i][j].x,anim.pos_table[i][j].y,anim.pos_table[i][j].number));
 		}
 	}
 
@@ -783,9 +777,7 @@ static type8 anim_add_positions(type16 *count)
 			}
 
 			anim.pos_array[*count] = anim.pos_table[i][anim.table[i].flag];
-#ifdef LOGGFX_EXT
-			out2("Adding frame %d to buffer\n",anim.pos_array[*count].number);
-#endif
+			LOG_GFX_EXT(("Adding frame %d to buffer\n",anim.pos_array[*count].number));
 			(*count)++;
 
 			if (anim.table[i].flag < (anim.pos_table_count[i]-1))
@@ -804,11 +796,9 @@ static type8 anim_load_table(void)
 {
 	type16 ttable;
 
-#ifdef LOGGFX_EXT
-	out2("Load Frame Table: %d  Start at: %d  Count: %d\n",
+	LOG_GFX_EXT(("Load Frame Table: %d  Start at: %d  Count: %d\n",
 		anim.command_table[anim.command_index],anim.command_table[anim.command_index+1],
-		anim.command_table[anim.command_index+2]);
-#endif
+		anim.command_table[anim.command_index+2]));
 	ttable = anim.command_table[anim.command_index];
 	anim.command_index++;
 
@@ -844,11 +834,7 @@ static type8 anim_end(void)
 {
 	type16 j;
 
-#ifdef LOGGFX_EXT
-	out2("Stop/Repeat Param: %d\n", anim.command_table[anim.command_index]);
-	anim.command_index = -1;
-	return 0;
-#else
+	LOG_GFX_EXT(("Stop/Repeat Param: %d\n", anim.command_table[anim.command_index]));
 	if (anim.v4_id == 0)
 	{
 		anim.command_index = -1;
@@ -867,7 +853,6 @@ static type8 anim_end(void)
 		}
 	}
 	return 1;
-#endif
 }
 
 /* Command 5: start the next table, for a count of positions. */
@@ -908,9 +893,7 @@ static type8 anim_command(void)
 	case 0x01:
 		return anim_load_table();
 	case 0x02:
-#ifdef LOGGFX_EXT
-		out2("Animate: %d\n", anim.command_table[anim.command_index]);
-#endif
+		LOG_GFX_EXT(("Animate: %d\n", anim.command_table[anim.command_index]));
 		anim.pos_table_max = anim.command_table[anim.command_index];
 		anim.pos_table_index = 0;
 		anim.command_index++;
@@ -918,10 +901,8 @@ static type8 anim_command(void)
 	case 0x03:
 		return anim_end();
 	case 0x04:
-#ifdef LOGGFX_EXT
-		out2("Unknown Command: %d Prop1: %d  Prop2: %d WARNING:not parsed\n", command,
-			anim.command_table[anim.command_index],anim.command_table[anim.command_index+1]);
-#endif
+		LOG_GFX_EXT(("Unknown Command: %d Prop1: %d  Prop2: %d WARNING:not parsed\n", command,
+			anim.command_table[anim.command_index],anim.command_table[anim.command_index+1]));
 		anim.command_index += 3;
 		return 0;
 	case 0x05:
@@ -963,9 +944,7 @@ type8 ms_animate(struct ms_position ** positions, type16 * count)
 		if (got_anim == 0 && !anim_command())
 			return 0;
 	}
-#ifdef LOGGFX_EXT
-	out2("ms_animate() returning %d frames\n",*count);
-#endif
+	LOG_GFX_EXT(("ms_animate() returning %d frames\n",*count));
 	return got_anim;
 }
 

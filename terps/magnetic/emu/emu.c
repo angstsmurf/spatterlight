@@ -49,7 +49,7 @@ static type32 rseed = 0;
 static type8 quick_flag = 0;
 
 
-#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
+#ifdef EMU_LOGGING
 FILE *dbg_log;
 #ifndef LOG_FILE
 #error LOG_FILE must be defined to be the name of the log file.
@@ -61,7 +61,7 @@ type32 spatterlight_rseed(type32 seed);
 #endif
 
 
-#ifdef LOGEMU
+#ifdef EMU_LOGGING
 void out(char *format,...)
 {
 	va_list a;
@@ -70,8 +70,7 @@ void out(char *format,...)
 	vfprintf(dbg_log, format, a);
 	va_end(a);
 }
-#endif
-#if defined(LOGGFX) || defined(LOGHNT)
+
 void out2(char *format,...)
 {
 	va_list a;
@@ -189,22 +188,6 @@ void reset_cpu(void)
 }
 
 
-
-#ifdef LOGEMU
-void log_status(void)
-{
-	int j;
-
-	fprintf(dbg_log, "\nD0:");
-	for (j = 0; j < 8; j++)
-		fprintf(dbg_log, " %8.8x", read_reg(j, SIZE_LONG));
-	fprintf(dbg_log, "\nA0:");
-	for (j = 0; j < 8; j++)
-		fprintf(dbg_log, " %8.8x", read_reg(REG_A0 + j, SIZE_LONG));
-	fprintf(dbg_log, "\nPC=%5.5x (%8.8x) ZCNV=%d%d%d%d - %d instructions\n\n",
-		emu_cpu.pc, emu_game.code, emu_cpu.zflag & 1, emu_cpu.cflag & 1, emu_cpu.nflag & 1, emu_cpu.vflag & 1, emu_cpu.i_count);
-}
-#endif
 
 void ms_status(void)
 {
@@ -357,12 +340,8 @@ static void set_arg1(void)
 		read_word();	/* offset.b(Ax, Dx/Ax) [1d1c] */
 		LOG((" %.2X(a%.1d,", (int) byte2, regnr));
 		arg1i = read_reg(regnr + 8, SIZE_LONG) + (type8s) byte2;
-#ifdef LOGEMU
-		if ((byte1 >> 4) > 8)
-			out("a%.1d", (byte1 >> 4) - 8);
-		else
-			out("d%.1d", byte1 >> 4);
-#endif
+		LOG(((byte1 >> 4) > 8 ? "a%.1d" : "d%.1d",
+			(byte1 >> 4) > 8 ? (byte1 >> 4) - 8 : byte1 >> 4));
 		if (byte1 & 0x08)
 		{
 			LOG((".l)"));
@@ -715,10 +694,8 @@ static void do_bop(type8 b, type8 a)
 	LOG(("bop (%.2x,%.2x) ", (int) b, (int) a));
 	b = b & 0xc0;
 	a = do_btst(a);
-#ifdef LOGEMU
 	if (b == 0x00)
-		out("no bop???");
-#endif
+		LOG(("no bop???"));
 	if (b == 0x40)
 	{
 		arg1[0] ^= (1 << a);	/* bchg */
@@ -1326,32 +1303,15 @@ static void ops_50_5f(void)
 			tmparg[0] = tmparg[1] = tmparg[2] = 0;
 			tmparg[3] = l1c ? l1c : 8;
 			arg2 = reg_align(tmparg, opsize);
+			if ((byte1 & 0x01) == 1)
 			{
-#ifdef LOGEMU
-				type32s outnum = 0;
-				switch (opsize)
-				{
-				case 0:
-					outnum = (type8s) arg2[0];
-					break;
-				case 1:
-					outnum = (type16s) read_w(arg2);
-					break;
-				case 2:
-					outnum = (type32s) read_l(arg2);
-					break;
-				}
-#endif
-				if ((byte1 & 0x01) == 1)
-				{
-					LOG(("subq #%.8X", outnum));
-					do_sub(0);	/* SUBQ */
-				}
-				else
-				{
-					LOG(("addq #%.8X", outnum));
-					do_add(0);	/* ADDQ */
-				}
+				LOG(("subq #%.8X", arg_read_signed(arg2, opsize)));
+				do_sub(0);	/* SUBQ */
+			}
+			else
+			{
+				LOG(("addq #%.8X", arg_read_signed(arg2, opsize)));
+				do_add(0);	/* ADDQ */
 			}
 		}
 		break;
@@ -1377,10 +1337,8 @@ static void ops_60_6f(void)
 			else
 				push(emu_cpu.pc);
 		}
-#ifdef LOGEMU
 		else
-			out("bra");
-#endif
+			LOG(("bra"));
 		if ((byte1 == 0x60) && (byte2 == 0xfe))
 		{
 			ms_flush();	/* flush stdout */
@@ -1871,10 +1829,6 @@ static void (*const ops[16])(void) =
 
 type8 ms_rungame(void)
 {
-#ifdef LOGEMU
-	static int stat = 0;
-#endif
-
 	if (!emu_cpu.running)
 		return emu_cpu.running;
 	if (emu_game.version == 5)
@@ -1882,22 +1836,10 @@ type8 ms_rungame(void)
 	if (emu_cpu.pc == emu_game.undo_pc)
 		save_undo();
 
-#ifdef LOGEMU
-	if (emu_cpu.pc == 0x0000)
-		stat = 0;
-	if (stat)
-	{
-		log_status();
-		fflush(dbg_log);
-	}
-
-	fprintf(dbg_log, "%.8X: ", emu_cpu.pc);
-#endif
+	LOG(("%.8X: ", emu_cpu.pc));
 	emu_cpu.i_count++;
 	read_word();
 	ops[byte1 >> 4]();
-#ifdef LOGEMU
-	fprintf(dbg_log, "\n");
-#endif
+	LOG(("\n"));
 	return emu_cpu.running;
 }

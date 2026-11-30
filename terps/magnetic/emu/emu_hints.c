@@ -56,37 +56,24 @@ void init_hints(struct ms_stream *hnt)
 	/* Read number of blocks */
 	ms_stream_read(hnt, buf, 2);
 	blkcnt = read_w2(buf);
-#ifdef LOGHNT
-	out2("Blocks: %d\n",blkcnt);
-#endif
+	LOG_HNT(("Blocks: %d\n",blkcnt));
 	conidx = 0;
 	for (i = 0; i < blkcnt && i < MAX_HINTS; i++)
 	{
-#ifdef LOGHNT
-		out2("\nBlock No. %d\n",i);
-#endif
+		LOG_HNT(("\nBlock No. %d\n",i));
 		/* Read number of elements */
 		ms_stream_read(hnt, buf, 2);
 		elcnt = read_w2(buf);
-#ifdef LOGHNT
-		out2("Elements: %d\n",elcnt);
-#endif
+		LOG_HNT(("Elements: %d\n",elcnt));
 		hints[i].elcount = elcnt;
 
 		/* Read node type */
 		ms_stream_read(hnt, buf, 2);
 		ntype = read_w2(buf);
-#ifdef LOGHNT
-		if (ntype == 1)
-			out2("Type: Node\n");
-		else
-			out2("Type: Leaf\n");
-#endif
+		LOG_HNT((ntype == 1 ? "Type: Node\n" : "Type: Leaf\n"));
 		hints[i].nodetype = ntype;
 		hints[i].content = hint_contents+conidx;
-#ifdef LOGHNT
-		out2("Elements:\n");
-#endif
+		LOG_HNT(("Elements:\n"));
 		for (j = 0; j < elcnt; j++)
 		{
 			ms_stream_read(hnt, buf, 2);
@@ -102,35 +89,27 @@ void init_hints(struct ms_stream *hnt)
 			}
 			ms_stream_read(hnt, hint_contents+conidx, elsize);
 			hint_contents[conidx+elsize-1] = '\0';
-#ifdef LOGHNT
-			out2("%s\n",hint_contents+conidx);
-#endif
+			LOG_HNT(("%s\n",hint_contents+conidx));
 			conidx += elsize;
 		}
 
 		/* Do we need a jump table? */
 		if (ntype == 1)
 		{
-#ifdef LOGHNT
-			out2("Jump to block:\n");
-#endif
+			LOG_HNT(("Jump to block:\n"));
 			for (j = 0; j < elcnt; j++)
 			{
 				ms_stream_read(hnt, buf, 2);
 				if (j < MAX_HITEMS)
 					hints[i].links[j] = read_w2(buf);
-#ifdef LOGHNT
-				out2("%d\n",hints[i].links[j]);
-#endif
+				LOG_HNT(("%d\n",hints[i].links[j]));
 			}
 		}
 
 		/* Read the parent block */
 		ms_stream_read(hnt, buf, 2);
 		hints[i].parent = read_w2(buf);
-#ifdef LOGHNT
-		out2("Parent: %d\n",hints[i].parent);
-#endif
+		LOG_HNT(("Parent: %d\n",hints[i].parent));
 	}
 }
 

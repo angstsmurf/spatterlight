@@ -188,20 +188,42 @@ void init_hints(struct ms_stream *hnt);
 void hints_free(void);
 void hints_show(void);
 
-/* Debugging logs, when built with LOGEMU, LOGGFX or LOGHNT */
-#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGHNT)
+/* Debugging logs, to the file LOG_FILE: LOG((format, ...)) writes to it
+   in a LOGEMU build (the instructions run), LOG_GFX in a LOGGFX one (the
+   pictures asked for), LOG_GFX_EXT in a LOGGFX_EXT one (the animations),
+   LOG_HNT in a LOGHNT one (the hints read) and LOG_SND in a LOGSND one
+   (the music). Each is nothing in a build without its flag. */
+#if defined(LOGEMU) || defined(LOGGFX) || defined(LOGGFX_EXT) || defined(LOGHNT) || \
+	defined(LOGSND)
+#define EMU_LOGGING
 extern FILE *dbg_log;
-#endif
-/* LOG((format, ...)) writes to the log of a LOGEMU build and is nothing
-   in any other. */
-#ifdef LOGEMU
 void out(char *format,...);
+void out2(char *format,...); /* and flushes the file */
+#endif
+#ifdef LOGEMU
 #define LOG(args) out args
 #else
 #define LOG(args) ((void) 0)
 #endif
-#if defined(LOGGFX) || defined(LOGHNT)
-void out2(char *format,...);
+#ifdef LOGGFX
+#define LOG_GFX(args) out2 args
+#else
+#define LOG_GFX(args) ((void) 0)
+#endif
+#ifdef LOGGFX_EXT
+#define LOG_GFX_EXT(args) out2 args
+#else
+#define LOG_GFX_EXT(args) ((void) 0)
+#endif
+#ifdef LOGHNT
+#define LOG_HNT(args) out2 args
+#else
+#define LOG_HNT(args) ((void) 0)
+#endif
+#ifdef LOGSND
+#define LOG_SND(args) out2 args
+#else
+#define LOG_SND(args) ((void) 0)
 #endif
 
 #endif

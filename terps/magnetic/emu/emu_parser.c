@@ -322,9 +322,7 @@ static void line_a_read_line(void)
 			if (l1c == 1)
 				return;
 			str[tmp16++] = l1c;
-#ifdef LOGGFX
-			out2("%c",l1c);
-#endif
+			LOG_GFX(("%c",l1c));
 		}
 	}
 	while (l1c != '\n' && tmp16 < 256);
@@ -477,14 +475,6 @@ void do_line_a(type8 call)
 	type16 ptr, ptr2, tmp16;
 	type32 tmp32;
 
-#ifdef LOGGFX
-/*
-	if (((call-0xdd) == 4) || ((call-0xdd) == 13))
-		out2("--> %d\n",call-0xdd);
-	else
-		out2("LINE A %d\n",call-0xdd);
- */
-#endif
 	if ((call < 0xdd) || (emu_game.version < 4 && call < 0xe4) || (emu_game.version < 2 && call < 0xed))
 	{
 		ms_flush();	/* flush output-buffer */
@@ -737,9 +727,7 @@ void command_packet(type32 a1reg)
 	switch (dtype)
 	{
 	case 7: /* Picture */
-#ifdef LOGGFX
-		out2("PICTURE IS %s\n", emu_game.code + a1reg + 3);
-#endif
+		LOG_GFX(("PICTURE IS %s\n", emu_game.code + a1reg + 3));
 		/* gfx mode = normal, df is not called if graphics are off */
 		ms_showpic(a1reg + 3, 2);
 		emu_room.picture_shown = 1;
@@ -808,9 +796,7 @@ void command_packet(type32 a1reg)
 			ms_playmusic(0,0,0);
 			break;
 		default: /* play music */
-#ifdef LOGSND
-			out2("MUSIC IS %s\n", emu_game.code + a1reg + 3);
-#endif
+			LOG_SND(("MUSIC IS %s\n", emu_game.code + a1reg + 3));
 			{
 				type32 length = 0;
 				type16 tempo = 0;
