@@ -8,6 +8,26 @@
 
 #include "loader_internal.h"
 
+void ldr_mapi_begin(struct ldr_buf *out)
+{
+	ldr_buf_add(out, "MaPi", 4);
+	ldr_buf_add_zeros(out, 4 + 4 * (LDR_MAPI_SLOTS + 1));
+}
+
+void ldr_mapi_slot(struct ldr_buf *out, type32 slot)
+{
+	if (!out->failed)
+		put_be32(out->p + 8 + 4 * slot, out->len);
+}
+
+int ldr_mapi_end(struct ldr_buf *out, type32 pictures)
+{
+	if (out->failed || !pictures)
+		return 0;
+	put_be32(out->p + 4, out->len);
+	return 1;
+}
+
 /* Writing MaPi pictures. The pixels, each XORed with the one above, are
    a stream of symbols: 0-15 sets the colour and draws a pixel, 16 + n
    draws n more pixels in that colour. They are coded with a tree: node

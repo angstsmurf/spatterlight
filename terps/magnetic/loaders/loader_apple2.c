@@ -556,7 +556,6 @@ static int build_mag(const struct apple_set *s, struct ldr_buf *mag, char *err, 
    third disk side. */
 
 #define PIC_COUNT 26
-#define PIC_SLOTS 32
 #define PIC_WIDTH 140
 #define PIC_HEIGHT 160
 #define SCREEN_SIZE 0x2000  /* of each half of the picture's memory */
@@ -719,13 +718,12 @@ static int build_gfx(const struct apple_set *s, struct ldr_buf *out)
 
 	if (s->game->version != 3 || !read_directory(s, tracks, sectors))
 		return 0;
-	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * (PIC_SLOTS + 1));
-	for (slot = 0; slot < PIC_SLOTS && !out->failed; slot++)
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
 		struct ldr_picture pic;
 
-		put_be32(out->p + 8 + 4 * slot, out->len);
+		ldr_mapi_slot(out, slot);
 		if (slot < PIC_COUNT && decode_picture(s, tracks[DIRECTORY_FIRST + slot],
 			sectors[DIRECTORY_FIRST + slot], &pic))
 		{
@@ -736,10 +734,7 @@ static int build_gfx(const struct apple_set *s, struct ldr_buf *out)
 		else
 			ldr_add_mapi_blank(out);
 	}
-	if (out->failed || !pictures)
-		return 0;
-	put_be32(out->p + 4, out->len);
-	return 1;
+	return ldr_mapi_end(out, pictures);
 }
 
 /* Entry points */

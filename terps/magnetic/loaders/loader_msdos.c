@@ -362,7 +362,6 @@ static int build_mag(const char *dir, const char *prefix, const struct dos_game 
 
 /* Pictures */
 
-#define PIC_SLOTS 32
 #define PIC_MAX_WIDTH 640
 #define PIC_MAX_HEIGHT 400
 
@@ -530,7 +529,7 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
 	*has_title = 0;
 
 	if (!(path = find_file(dir, prefix, '4')) || !ldr_append_file(&index, path) ||
-		index.len < PIC_SLOTS * 8)
+		index.len < LDR_MAPI_SLOTS * 8)
 	{
 		free(path);
 		ldr_buf_free(&index);
@@ -546,13 +545,12 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
 
 	/* The Guild of Thieves' title picture is the first one in
 	   DISK1.PIX but has no index entry. */
-	for (slot = 0; slot < PIC_SLOTS; slot++)
+	for (slot = 0; slot < LDR_MAPI_SLOTS; slot++)
 		if (le32(index.p + 4 * slot) == 0)
 			title_at_start = 0;
 
-	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * (PIC_SLOTS + 1));
-	for (slot = 0; slot < PIC_SLOTS && !out->failed; slot++)
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
 		struct ldr_picture pic;
 		int ok = 0;
@@ -560,15 +558,15 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
 		/* A picture on both disks is the same on both. */
 		for (i = 0; i < 2 && !ok; i++)
 		{
-			type32 offset = le32(index.p + 4 * (slot + PIC_SLOTS * i));
+			type32 offset = le32(index.p + 4 * (slot + LDR_MAPI_SLOTS * i));
 
 			if (offset == 0xFFFFFFFF && slot == TITLE_SLOT && i == 0 && title_at_start &&
-				le32(index.p + 4 * (slot + PIC_SLOTS)) == 0xFFFFFFFF)
+				le32(index.p + 4 * (slot + LDR_MAPI_SLOTS)) == 0xFFFFFFFF)
 				offset = 0;
 			if (offset < disk[i].len)
 				ok = decode_picture(disk[i].p + offset, disk[i].len - offset, &pic);
 		}
-		put_be32(out->p + 8 + 4 * slot, out->len);
+		ldr_mapi_slot(out, slot);
 		if (ok)
 		{
 			ldr_add_mapi_picture(out, &pic);
@@ -585,10 +583,7 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
 	ldr_buf_free(&index);
 	ldr_buf_free(&disk[0]);
 	ldr_buf_free(&disk[1]);
-	if (out->failed || !pictures)
-		return 0;
-	put_be32(out->p + 4, out->len);
-	return 1;
+	return ldr_mapi_end(out, pictures);
 }
 
 /* Entry points */

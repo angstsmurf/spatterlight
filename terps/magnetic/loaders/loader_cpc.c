@@ -563,7 +563,6 @@ static int build_mag(const struct cpc_set *s, struct ldr_buf *mag, char *err, si
 
 /* Pictures */
 
-#define PIC_SLOTS 32
 #define CPC_WIDTH 160
 #define CPC_HEIGHT 152
 #define CPC_PIXELS (CPC_WIDTH * CPC_HEIGHT)
@@ -653,13 +652,12 @@ static int build_gfx(const struct cpc_set *s, struct ldr_buf *out)
 		read_file(s, 5, &file[1]);
 		read_file(s, 7, &file[2]);
 	}
-	slots = pawn ? 29 : PIC_SLOTS;
+	slots = pawn ? 29 : LDR_MAPI_SLOTS;
 	if (file[0].len < 4 * slots)
 		slots = 0;
 
-	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * (PIC_SLOTS + 1));
-	for (slot = 0; slot < PIC_SLOTS && !out->failed; slot++)
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
 		struct ldr_picture pic;
 		int ok = 0;
@@ -673,7 +671,7 @@ static int build_gfx(const struct cpc_set *s, struct ldr_buf *out)
 			ok = offset < from->len &&
 				decode_picture(from->p + offset, from->len - offset, &pic);
 		}
-		put_be32(out->p + 8 + 4 * slot, out->len);
+		ldr_mapi_slot(out, slot);
 		if (ok)
 		{
 			ldr_add_mapi_picture(out, &pic);
@@ -686,10 +684,7 @@ static int build_gfx(const struct cpc_set *s, struct ldr_buf *out)
 	ldr_buf_free(&file[0]);
 	ldr_buf_free(&file[1]);
 	ldr_buf_free(&file[2]);
-	if (out->failed || !pictures)
-		return 0;
-	put_be32(out->p + 4, out->len);
-	return 1;
+	return ldr_mapi_end(out, pictures);
 }
 
 /* Entry points */

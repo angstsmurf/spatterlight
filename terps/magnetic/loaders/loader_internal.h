@@ -122,6 +122,17 @@ struct ldr_picture
 	type8 *pixels;        /* one byte each, 0-15 */
 };
 
+/* A MaPi file: "MaPi", its size, the offsets of LDR_MAPI_SLOTS pictures
+   and a zero, then the pictures. ldr_mapi_begin starts one in out;
+   ldr_mapi_slot is called before the picture of each slot is added (and
+   for every slot, as the emulator reads the offsets of all of them);
+   ldr_mapi_end sets the size and returns 0 if pictures is 0 or out has
+   failed. */
+#define LDR_MAPI_SLOTS 32
+void ldr_mapi_begin(struct ldr_buf *out);
+void ldr_mapi_slot(struct ldr_buf *out, type32 slot);
+int ldr_mapi_end(struct ldr_buf *out, type32 pictures);
+
 /* Appends a picture to a MaPi file being built; ldr_add_mapi_blank adds
    a single black pixel, for a picture number that has no picture (the
    emulator doesn't check). */

@@ -46,7 +46,6 @@
 
 #define ATR_SIZE 133136
 #define BLOCK 256
-#define PIC_SLOTS 32
 #define TABLE_PICTURES 30
 #define DICT_SIZE 8704
 
@@ -567,15 +566,14 @@ static int build_gfx(const struct atari_set *s, struct ldr_buf *out)
 {
 	type32 slot, pictures = 0;
 
-	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * (PIC_SLOTS + 1));
-	for (slot = 0; slot < PIC_SLOTS && !out->failed; slot++)
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
 		struct ldr_picture pic;
 		type32 left = 0;
 		const type8 *p = slot < TABLE_PICTURES ? at(s, s->game->pictures[slot], &left) : 0;
 
-		put_be32(out->p + 8 + 4 * slot, out->len);
+		ldr_mapi_slot(out, slot);
 		if (p && decode_picture(p, left, &pic))
 		{
 			ldr_add_mapi_picture(out, &pic);
@@ -585,10 +583,7 @@ static int build_gfx(const struct atari_set *s, struct ldr_buf *out)
 		else
 			ldr_add_mapi_blank(out);
 	}
-	if (out->failed || !pictures)
-		return 0;
-	put_be32(out->p + 4, out->len);
-	return 1;
+	return ldr_mapi_end(out, pictures);
 }
 
 /* Entry points */

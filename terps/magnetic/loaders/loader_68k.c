@@ -131,7 +131,6 @@
 #include "loader_68k.h"
 
 #define PROGRAM_HEADER 0x1C
-#define PIC_SLOTS 32
 #define MAX_DISK_SIZE 0x200000
 #define MAC_PREFIX 0x8C  /* what is before the program in the Mac's file */
 
@@ -626,11 +625,10 @@ static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
 			count = be32(all) / 4;
 	}
 
-	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * (PIC_SLOTS + 1));
-	for (slot = 0; slot < PIC_SLOTS && !out->failed; slot++)
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
-		put_be32(out->p + 8 + 4 * slot, out->len);
+		ldr_mapi_slot(out, slot);
 		file = 0;
 		if (g->machine == MAC)
 		{
@@ -660,10 +658,7 @@ static int build_gfx(const struct amiga_game *g, const struct ldr_buf *disk,
 		free(file);
 	}
 	free(all);
-	if (out->failed || !pictures)
-		return 0;
-	put_be32(out->p + 4, out->len);
-	return 1;
+	return ldr_mapi_end(out, pictures);
 }
 
 /* Entry points */

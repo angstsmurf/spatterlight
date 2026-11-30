@@ -48,7 +48,6 @@
 #define D64_SIZE_WITH_ERRORS (D64_SIZE + 683)
 #define SECTOR 256
 #define MAX_FILES 64
-#define PIC_SLOTS 32
 
 struct c64_game
 {
@@ -60,7 +59,7 @@ struct c64_game
 	type8 patch[2], patch_size;
 	/* For each picture number, which of the disk's pictures it is,
 	   counted in the order of the file list; -1 = none. */
-	signed char order[PIC_SLOTS];
+	signed char order[LDR_MAPI_SLOTS];
 };
 
 static const struct c64_game c64_games[] = {
@@ -630,9 +629,8 @@ static int build_gfx(const struct c64_disks *d, const struct c64_files *files,
 {
 	type32 slot, i, pictures = 0;
 
-	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * (PIC_SLOTS + 1));
-	for (slot = 0; slot < PIC_SLOTS && !out->failed; slot++)
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
 		struct ldr_buf data = {0, 0, 0, 0};
 		struct ldr_picture pic;
@@ -645,7 +643,7 @@ static int build_gfx(const struct c64_disks *d, const struct c64_files *files,
 				ok = data.len && decode_picture(data.p, data.len, d->game->version, &pic);
 			}
 		ldr_buf_free(&data);
-		put_be32(out->p + 8 + 4 * slot, out->len);
+		ldr_mapi_slot(out, slot);
 		if (ok)
 		{
 			ldr_add_mapi_picture(out, &pic);
@@ -655,10 +653,7 @@ static int build_gfx(const struct c64_disks *d, const struct c64_files *files,
 		else
 			ldr_add_mapi_blank(out);
 	}
-	if (out->failed || !pictures)
-		return 0;
-	put_be32(out->p + 4, out->len);
-	return 1;
+	return ldr_mapi_end(out, pictures);
 }
 
 /* Entry points */

@@ -62,7 +62,6 @@
 #define FILE_PICTURES 10
 #define FILE_NUMBERS 12
 #define PICTURE_HEADER 48
-#define SLOTS 32
 
 /* Games */
 
@@ -78,7 +77,7 @@ struct arc_game
 	const char *protection;
 	type8 protection_at;
 	/* The slot of each picture of the file, if they aren't in order. */
-	type8 order[SLOTS];
+	type8 order[LDR_MAPI_SLOTS];
 };
 
 static const struct arc_game arc_games[] = {
@@ -385,7 +384,7 @@ static int build_gfx(struct arc_disk *d, struct ldr_buf *out)
 {
 	const struct arc_game *g = d->game;
 	struct ldr_buf file = {0, 0, 0, 0};
-	type32 starts[SLOTS + 1], i, k, slot, count = 0;
+	type32 starts[LDR_MAPI_SLOTS + 1], i, k, slot, count = 0;
 	int number;
 
 	/* File 10, or 11 in Corruption: the one that starts with a picture. */
@@ -403,29 +402,26 @@ static int build_gfx(struct arc_disk *d, struct ldr_buf *out)
 		return 0;
 	}
 	/* A picture ends where the next one's header begins. */
-	for (i = 0; i < file.len && count < SLOTS; i++)
+	for (i = 0; i < file.len && count < LDR_MAPI_SLOTS; i++)
 		if (picture_at(file.p + i, file.len - i))
 		{
 			starts[count++] = i;
 			i += PICTURE_HEADER + 0x44 - 1;
 		}
 	starts[count] = file.len;
-	ldr_buf_add(out, "MaPi", 4);
-	ldr_buf_add_zeros(out, 4 + 4 * (SLOTS + 1));
-	for (slot = 0; slot < SLOTS && !out->failed; slot++)
+	ldr_mapi_begin(out);
+	for (slot = 0; slot < LDR_MAPI_SLOTS && !out->failed; slot++)
 	{
 		for (k = 0; k < count && (g->order[1] ? g->order[k] : k) != slot; k++)
 			;
-		put_be32(out->p + 8 + 4 * slot, out->len);
+		ldr_mapi_slot(out, slot);
 		if (k < count)
 			ldr_buf_add(out, file.p + starts[k] + PICTURE_HEADER,
 				starts[k + 1] - starts[k] - PICTURE_HEADER);
 	}
 	ldr_buf_free(&file);
-	if (out->failed)
-		return 0;
-	put_be32(out->p + 4, out->len);
-	return 1;
+	/* There is a picture at 0 of the file at least, so count isn't 0. */
+	return ldr_mapi_end(out, count);
 }
 
 /* Entry points */
