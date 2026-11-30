@@ -269,7 +269,8 @@ static int gms_summarising = FALSE;
  * and unavailable is the message when not.  A command with no argument
  * reports the setting, or with on_by_default turns it on, except in the
  * summary.  changed, if not NULL, is called after the setting changes and
- * before it is reported, and reported after.
+ * before it is reported, and reported after.  If changed returns FALSE, it
+ * has said what went wrong, and the change isn't reported.
  */
 typedef struct {
   const char *name, *verb;
@@ -277,7 +278,7 @@ typedef struct {
   int (*available) (void);
   const char *unavailable;
   int on_by_default;
-  void (*changed) (int enable);
+  int (*changed) (int enable);
   void (*reported) (int enable);
 } gms_toggle_t;
 
@@ -315,8 +316,8 @@ gms_toggle (const gms_toggle_t *toggle, const char *argument)
         }
 
       *toggle->option = enable;
-      if (toggle->changed)
-        toggle->changed (enable);
+      if (toggle->changed && !toggle->changed (enable))
+        return;
 
       gms_normal_string (toggle->name);
       gms_normal_string (toggle->verb);
@@ -351,11 +352,12 @@ gms_compass_available (void)
   return gms_window.status != NULL;
 }
 
-static void
+static int
 gms_compass_changed (int enable)
 {
   (void) enable;
   gms_compass_arrange ();
+  return TRUE;
 }
 
 static void
@@ -369,31 +371,58 @@ gms_compass_reported (int enable)
     }
 }
 
-static void
+static int
 gms_items_changed (int enable)
 {
   (void) enable;
   gms_items_arrange ();
+  return TRUE;
 }
 
-static void
+static int
 gms_map_changed (int enable)
 {
   (void) enable;
   gms_map_arrange ();
+  return TRUE;
 }
 
 static int
-gms_animations_available (void)
+gms_graphics_possible (void)
 {
   return gms_graphics.possible;
+}
+
+/*
+ * Turning graphics on repaints a loaded picture; turning them off stops
+ * any painting and closes the graphics window.  This is more lasting than
+ * the game's own 'graphics' command, which leaves the picture displayed.
+ */
+static int
+gms_graphics_changed (int enable)
+{
+  if (!enable)
+    {
+      gms_graphics_stop ();
+      gms_graphics_close ();
+    }
+  else if (gms_graphics_picture_is_available ())
+    {
+      if (!gms_graphics_open ())
+        {
+          gms_normal_string ("Glk graphics error.\n");
+          return FALSE;
+        }
+      gms_graphics_restart ();
+    }
+  return TRUE;
 }
 
 /*
  * Restart graphics if the current picture is animated; if it isn't, it can
  * stay displayed as is, since the animation setting doesn't change it.
  */
-static void
+static int
 gms_animations_changed (int enable)
 {
   int is_animated;
@@ -404,6 +433,7 @@ gms_animations_changed (int enable)
       if (is_animated)
         gms_graphics_restart ();
     }
+  return TRUE;
 }
 
 /* Check for a game prompt to clear the flag. */
@@ -441,9 +471,15 @@ static const gms_toggle_t GMS_TOGGLE_MAP = {
   TRUE, gms_map_changed, NULL
 };
 
+static const gms_toggle_t GMS_TOGGLE_GRAPHICS = {
+  "Glk graphics", " are", &gms_option.graphics,
+  gms_graphics_possible, "Glk graphics are not available.\n",
+  FALSE, gms_graphics_changed, NULL
+};
+
 static const gms_toggle_t GMS_TOGGLE_ANIMATIONS = {
   "Glk graphics animations", " are", &gms_option.animation,
-  gms_animations_available, "Glk graphics animations are not available.\n",
+  gms_graphics_possible, "Glk graphics animations are not available.\n",
   FALSE, gms_animations_changed, NULL
 };
 
@@ -472,141 +508,94 @@ gms_command_abbreviations (const char *argument)
 
 
 /*
+ * gms_graphics_report()
+ *
+ * Print a few brief details about the graphics state of the program.
+ */
+static void
+gms_graphics_report (void)
+{
+  gms_normal_string ("Glk graphics are available,");
+  gms_normal_string (gms_option.graphics
+                     ? " and enabled.\n" : " but disabled.\n");
+
+  if (gms_graphics_picture_is_available ())
+    {
+      int width, height, is_animated;
+
+      if (gms_graphics_get_picture_details (&width, &height, &is_animated))
+        {
+          char buffer[16];
+
+          gms_normal_string ("There is ");
+          gms_normal_string (is_animated ? "an animated" : "a");
+          gms_normal_string (" picture loaded, ");
+
+          snprintf (buffer, sizeof(buffer), "%d", width);
+          gms_normal_string (buffer);
+          gms_normal_string (" by ");
+
+          snprintf (buffer, sizeof(buffer), "%d", height);
+          gms_normal_string (buffer);
+
+          gms_normal_string (" pixels.\n");
+        }
+    }
+
+  if (!gms_graphics_interpreter_enabled ())
+    gms_normal_string ("Interpreter graphics are disabled.\n");
+
+  if (gms_option.graphics && gms_graphics_are_displayed ())
+    {
+      int color_count, is_active;
+      const char *gamma;
+
+      if (gms_graphics_get_rendering_details (&gamma, &color_count,
+                                              &is_active))
+        {
+          char buffer[16];
+
+          gms_normal_string ("Graphics are ");
+          gms_normal_string (is_active ? "active, " : "displayed, ");
+
+          snprintf (buffer, sizeof(buffer), "%d", color_count);
+          gms_normal_string (buffer);
+          gms_normal_string (" colours");
+
+          if (gms_option.gamma == GAMMA_OFF)
+            gms_normal_string (", without gamma correction");
+          else
+            {
+              gms_normal_string (", with gamma ");
+              gms_normal_string (gamma);
+              gms_normal_string (" correction");
+            }
+          gms_normal_string (".\n");
+        }
+      else
+        gms_normal_string ("Graphics are being displayed.\n");
+    }
+
+  if (gms_option.graphics && !gms_graphics_are_displayed ())
+    gms_normal_string ("Graphics are not being displayed.\n");
+}
+
+
+/*
  * gms_command_graphics()
  *
  * Enable or disable graphics more permanently than is done by the main
- * interpreter.  Also, print out a few brief details about the graphics
- * state of the program.
+ * interpreter.  With no argument, report the graphics state.
  */
 static void
 gms_command_graphics (const char *argument)
 {
   assert (argument);
 
-  if (!gms_graphics.possible)
-    {
-      gms_normal_string ("Glk graphics are not available.\n");
-      return;
-    }
-
-  if (gms_strcasecmp (argument, "on") == 0)
-    {
-      if (gms_option.graphics)
-        {
-          gms_normal_string ("Glk graphics are already on.\n");
-          return;
-        }
-
-      gms_option.graphics = TRUE;
-
-      /* If a picture is loaded, call the restart function to repaint it. */
-      if (gms_graphics_picture_is_available ())
-        {
-          if (!gms_graphics_open ())
-            {
-              gms_normal_string ("Glk graphics error.\n");
-              return;
-            }
-          gms_graphics_restart ();
-        }
-
-      gms_normal_string ("Glk graphics are now on.\n");
-    }
-
-  else if (gms_strcasecmp (argument, "off") == 0)
-    {
-      if (!gms_option.graphics)
-        {
-          gms_normal_string ("Glk graphics are already off.\n");
-          return;
-        }
-
-      /*
-       * Set graphics to disabled, and stop any graphics processing.  Close
-       * the graphics window.
-       */
-      gms_option.graphics = FALSE;
-      gms_graphics_stop ();
-      gms_graphics_close ();
-
-      gms_normal_string ("Glk graphics are now off.\n");
-    }
-
-  else if (strlen (argument) == 0)
-    {
-      gms_normal_string ("Glk graphics are available,");
-      gms_normal_string (gms_option.graphics
-                         ? " and enabled.\n" : " but disabled.\n");
-
-      if (gms_graphics_picture_is_available ())
-        {
-          int width, height, is_animated;
-
-          if (gms_graphics_get_picture_details (&width, &height, &is_animated))
-            {
-              char buffer[16];
-
-              gms_normal_string ("There is ");
-              gms_normal_string (is_animated ? "an animated" : "a");
-              gms_normal_string (" picture loaded, ");
-
-              snprintf (buffer, sizeof(buffer), "%d", width);
-              gms_normal_string (buffer);
-              gms_normal_string (" by ");
-
-              snprintf (buffer, sizeof(buffer), "%d", height);
-              gms_normal_string (buffer);
-
-              gms_normal_string (" pixels.\n");
-            }
-        }
-
-      if (!gms_graphics_interpreter_enabled ())
-        gms_normal_string ("Interpreter graphics are disabled.\n");
-
-      if (gms_option.graphics && gms_graphics_are_displayed ())
-        {
-          int color_count, is_active;
-          const char *gamma;
-
-          if (gms_graphics_get_rendering_details (&gamma, &color_count,
-                                                  &is_active))
-            {
-              char buffer[16];
-
-              gms_normal_string ("Graphics are ");
-              gms_normal_string (is_active ? "active, " : "displayed, ");
-
-              snprintf (buffer, sizeof(buffer), "%d", color_count);
-              gms_normal_string (buffer);
-              gms_normal_string (" colours");
-
-              if (gms_option.gamma == GAMMA_OFF)
-                gms_normal_string (", without gamma correction");
-              else
-                {
-                  gms_normal_string (", with gamma ");
-                  gms_normal_string (gamma);
-                  gms_normal_string (" correction");
-                }
-              gms_normal_string (".\n");
-            }
-          else
-            gms_normal_string ("Graphics are being displayed.\n");
-        }
-
-      if (gms_option.graphics && !gms_graphics_are_displayed ())
-        gms_normal_string ("Graphics are not being displayed.\n");
-    }
-
+  if (strlen (argument) == 0 && gms_graphics_possible ())
+    gms_graphics_report ();
   else
-    {
-      gms_normal_string ("Glk graphics can be ");
-      gms_standout_string ("on");
-      gms_normal_string (", or ");
-      gms_standout_string ("off");
-      gms_normal_string (".\n");
-    }
+    gms_toggle (&GMS_TOGGLE_GRAPHICS, argument);
 }
 
 
@@ -853,13 +842,60 @@ gms_command_license (const char *argument)
 }
 
 
-/* Glk subcommands and handler functions. */
+/*
+ * gms_marked_string()
+ *
+ * Print a message from the command table, in which text between braces is
+ * in the standout style.
+ */
+static void
+gms_marked_string (const char *message)
+{
+  int standout = FALSE;
+
+  while (*message)
+    {
+      size_t length = strcspn (message, "{}");
+      char *part;
+
+      if (length > 0)
+        {
+          part = gms_malloc (length + 1);
+          memcpy (part, message, length);
+          part[length] = '\0';
+          if (standout)
+            gms_standout_string (part);
+          else
+            gms_normal_string (part);
+          free (part);
+        }
+
+      message += length;
+      if (*message)
+        {
+          standout = *message == '{';
+          message++;
+        }
+    }
+}
+
+
+/*
+ * Glk subcommands and handler functions.  takes_argument says whether the
+ * command uses an argument, undo_return what gms_command_escape() gives
+ * for undo_command, and reports whether "glk summary" asks the command for
+ * its setting.  help is what "glk help" prints for the command, with the
+ * parts in braces in the standout style; "glk help help" lists the
+ * commands instead.
+ */
 typedef const struct
 {
-  const char * const command;                     /* Glk subcommand. */
-  void (* const handler) (const char *argument);  /* Subcommand handler. */
-  const int takes_argument;                       /* Argument flag. */
-  const int undo_return;                          /* "Undo" return value. */
+  const char * const command;
+  void (* const handler) (const char *argument);
+  const int takes_argument;
+  const int undo_return;
+  const int reports;
+  const char * const help;
 } gms_command_t;
 typedef gms_command_t *gms_commandref_t;
 
@@ -867,24 +903,115 @@ static void gms_command_summary (const char *argument);
 static void gms_command_help (const char *argument);
 
 static gms_command_t GMS_COMMAND_TABLE[] = {
-  {"summary",        gms_command_summary,        FALSE, FALSE},
-  {"undo",           gms_command_undo,           FALSE, TRUE},
-  {"script",         gms_command_script,         TRUE,  FALSE},
-  {"inputlog",       gms_command_inputlog,       TRUE,  FALSE},
-  {"readlog",        gms_command_readlog,        TRUE,  FALSE},
-  {"abbreviations",  gms_command_abbreviations,  TRUE,  FALSE},
-  {"graphics",       gms_command_graphics,       TRUE,  FALSE},
-  {"gamma",          gms_command_gamma,          TRUE,  FALSE},
-  {"animations",     gms_command_animations,     TRUE,  FALSE},
-  {"compass",        gms_command_compass,        TRUE,  FALSE},
-  {"items",          gms_command_items,          TRUE,  FALSE},
-  {"map",            gms_command_map,            TRUE,  FALSE},
-  {"prompts",        gms_command_prompts,        TRUE,  FALSE},
-  {"version",        gms_command_version,        FALSE, FALSE},
-  {"commands",       gms_command_commands,       TRUE,  FALSE},
-  {"license",        gms_command_license,        FALSE, FALSE},
-  {"help",           gms_command_help,           TRUE,  FALSE},
-  {NULL, NULL, FALSE, FALSE}
+  {"summary", gms_command_summary, FALSE, FALSE, FALSE,
+   "Prints a summary of all the current Glk Magnetic settings.\n"},
+
+  {"undo", gms_command_undo, FALSE, TRUE, FALSE,
+   "Undoes a single game turn; give it again to go back further.\n\n"
+   "Equivalent to the standalone game 'undo' command.\n"},
+
+  {"script", gms_command_script, TRUE, FALSE, TRUE,
+   "Logs the game's output to a file.\n\n"
+   "Use {glk script on} to begin logging game output, and"
+   " {glk script off} to end it.  Glk Magnetic will ask you for a file"
+   " when you turn scripts on.\n"},
+
+  {"inputlog", gms_command_inputlog, TRUE, FALSE, TRUE,
+   "Records the commands you type into a game.\n\n"
+   "Use {glk inputlog on}, to begin recording your commands, and"
+   " {glk inputlog off} to turn off input logs.  You can play back"
+   " recorded commands into a game with the {glk readlog} command.\n"},
+
+  {"readlog", gms_command_readlog, TRUE, FALSE, TRUE,
+   "Plays back commands recorded with {glk inputlog on}.\n\n"
+   "Use {glk readlog on}.  Command play back stops at the end of the"
+   " file.  You can also play back commands from a text file created"
+   " using any standard editor.\n"},
+
+  {"abbreviations", gms_command_abbreviations, TRUE, FALSE, TRUE,
+   "Controls abbreviation expansion.\n\n"
+   "Glk Magnetic automatically expands several standard single letter"
+   " abbreviations for you; for example, \"x\" becomes \"examine\"."
+   "  Use {glk abbreviations on} to turn this feature on, and"
+   " {glk abbreviations off} to turn it off.  While the feature is on,"
+   " you can bypass abbreviation expansion for an individual game command"
+   " by prefixing it with a single quote.\n"},
+
+  {"graphics", gms_command_graphics, TRUE, FALSE, TRUE,
+   "Turns interpreter graphics on and off.\n\n"
+   "Use {glk graphics on} to enable interpreter graphics, and"
+   " {glk graphics off} to turn graphics off and close the graphics"
+   " window.  This control works slightly differently to the 'graphics'"
+   " command in Magnetic Windows and Magnetic Scrolls games themselves;"
+   " the game's 'graphics' command may disable new images, but leave old"
+   " ones displayed.  For graphics to be displayed, they must be turned on"
+   " in both the game and the interpreter.\n"},
+
+  {"gamma", gms_command_gamma, TRUE, FALSE, TRUE,
+   "Sets the level of automatic gamma correction applied to game"
+   " graphics.\n\n"
+   "Use {glk gamma normal} to set moderate automatic colour contrast"
+   " correction, {glk gamma high} to set high automatic colour contrast"
+   " correction, or {glk gamma off} to turn off all automatic gamma"
+   " correction.\n"},
+
+  {"animations", gms_command_animations, TRUE, FALSE, TRUE,
+   "Turns graphic animations on and off.\n\n"
+   "Use {glk animation on} to enable animations, or {glk animation off}"
+   " to turn animations off.  Not all game graphics are animated, so this"
+   " control works only on graphics that are animated.  When animation is"
+   " off, Glk Magnetic displays only the static portions of a game's"
+   " pictures.\n"},
+
+  {"compass", gms_command_compass, TRUE, FALSE, TRUE,
+   "Shows or hides the compass.\n\n"
+   "Use {glk compass on}, or just {glk compass}, to show the exits of the"
+   " current room at the right of the status line, or {glk compass off}"
+   " to hide them.  Only Wonderland and the games of the Magnetic Scrolls"
+   " Collection report their exits.  Where the Glk library allows,"
+   " clicking a direction goes that way.\n"},
+
+  {"items", gms_command_items, TRUE, FALSE, TRUE,
+   "Shows or hides the items window.\n\n"
+   "Use {glk items on}, or just {glk items}, to list what you carry and"
+   " wear and what is in the room in a window at the right, or"
+   " {glk items off} to close it.  The game's own CARRIED and ROOM_ITEMS"
+   " commands do the same.  Only Wonderland and the games of the Magnetic"
+   " Scrolls Collection have item lists.  Where the Glk library allows,"
+   " clicking a name examines the thing.\n"},
+
+  {"map", gms_command_map, TRUE, FALSE, TRUE,
+   "Shows or hides the map.\n\n"
+   "Use {glk map on}, or just {glk map}, to open a window at the right"
+   " that draws the rooms you have been to on the current level and their"
+   " exits, with a frame around the room you are in and the names of the"
+   " areas, or {glk map off} to close it.  The game's own MAP command does"
+   " the same.  Only Wonderland and the games of the Magnetic Scrolls"
+   " Collection have a map.\n"},
+
+  {"prompts", gms_command_prompts, TRUE, FALSE, TRUE,
+   "Controls extra input prompting.\n\n"
+   "Glk Magnetic can issue a replacement '>' input prompt if it detects"
+   " that the game hasn't prompted after, say, an empty input line.  Use"
+   " {glk prompts on} to turn this feature on, and {glk prompts off} to"
+   " turn it off.\n"},
+
+  {"version", gms_command_version, FALSE, FALSE, TRUE,
+   "Prints the version numbers of the Glk library and the Glk Magnetic"
+   " port.\n"},
+
+  {"commands", gms_command_commands, TRUE, FALSE, TRUE,
+   "Turn off Glk commands.\n\n"
+   "Use {glk commands off} to disable all Glk commands, including this"
+   " one.  Once turned off, there is no way to turn Glk commands back on"
+   " while inside the game.\n"},
+
+  {"license", gms_command_license, FALSE, FALSE, FALSE,
+   "Prints Glk Magnetic's software license.\n"},
+
+  {"help", gms_command_help, TRUE, FALSE, FALSE, NULL},
+
+  {NULL, NULL, FALSE, FALSE, FALSE, NULL}
 };
 
 
@@ -905,10 +1032,7 @@ gms_command_summary (const char *argument)
    */
   for (entry = GMS_COMMAND_TABLE; entry->command; entry++)
     {
-      if (entry->handler == gms_command_summary
-            || entry->handler == gms_command_undo
-            || entry->handler == gms_command_license
-            || entry->handler == gms_command_help)
+      if (!entry->reports)
         continue;
 
       gms_summarising = TRUE;
@@ -942,11 +1066,10 @@ gms_command_help (const char *command)
           gms_normal_string (next->command ? "," : ".\n\n");
         }
 
-      gms_normal_string ("Glk commands may be abbreviated, as long as"
-                          " the abbreviation is unambiguous.  Use ");
-      gms_standout_string ("glk help");
-      gms_normal_string (" followed by a Glk command name for help on that"
-                          " command.\n");
+      gms_marked_string ("Glk commands may be abbreviated, as long as the"
+                         " abbreviation is unambiguous.  Use {glk help}"
+                         " followed by a Glk command name for help on that"
+                         " command.\n");
       return;
     }
 
@@ -959,9 +1082,8 @@ gms_command_help (const char *command)
             {
               gms_normal_string ("The Glk command ");
               gms_standout_string (command);
-              gms_normal_string (" is ambiguous.  Try ");
-              gms_standout_string ("glk help");
-              gms_normal_string (" for more information.\n");
+              gms_marked_string (" is ambiguous.  Try {glk help} for more"
+                                 " information.\n");
               return;
             }
           matched = entry;
@@ -971,201 +1093,15 @@ gms_command_help (const char *command)
     {
       gms_normal_string ("The Glk command ");
       gms_standout_string (command);
-      gms_normal_string (" is not valid.  Try ");
-      gms_standout_string ("glk help");
-      gms_normal_string (" for more information.\n");
+      gms_marked_string (" is not valid.  Try {glk help} for more"
+                         " information.\n");
       return;
     }
 
-  if (matched->handler == gms_command_summary)
-    {
-      gms_normal_string ("Prints a summary of all the current Glk Magnetic"
-                          " settings.\n");
-    }
-
-  else if (matched->handler == gms_command_undo)
-    {
-      gms_normal_string ("Undoes a single game turn; give it again to go"
-                         " back further.\n\nEquivalent to the"
-                         " standalone game 'undo' command.\n");
-    }
-
-  else if (matched->handler == gms_command_script)
-    {
-      gms_normal_string ("Logs the game's output to a file.\n\nUse ");
-      gms_standout_string ("glk script on");
-      gms_normal_string (" to begin logging game output, and ");
-      gms_standout_string ("glk script off");
-      gms_normal_string (" to end it.  Glk Magnetic will ask you for a file"
-                          " when you turn scripts on.\n");
-    }
-
-  else if (matched->handler == gms_command_inputlog)
-    {
-      gms_normal_string ("Records the commands you type into a game.\n\nUse ");
-      gms_standout_string ("glk inputlog on");
-      gms_normal_string (", to begin recording your commands, and ");
-      gms_standout_string ("glk inputlog off");
-      gms_normal_string (" to turn off input logs.  You can play back"
-                          " recorded commands into a game with the ");
-      gms_standout_string ("glk readlog");
-      gms_normal_string (" command.\n");
-    }
-
-  else if (matched->handler == gms_command_readlog)
-    {
-      gms_normal_string ("Plays back commands recorded with ");
-      gms_standout_string ("glk inputlog on");
-      gms_normal_string (".\n\nUse ");
-      gms_standout_string ("glk readlog on");
-      gms_normal_string (".  Command play back stops at the end of the"
-                          " file.  You can also play back commands from a"
-                          " text file created using any standard editor.\n");
-    }
-
-  else if (matched->handler == gms_command_abbreviations)
-    {
-      gms_normal_string ("Controls abbreviation expansion.\n\nGlk Magnetic"
-                          " automatically expands several standard single"
-                          " letter abbreviations for you; for example, \"x\""
-                          " becomes \"examine\".  Use ");
-      gms_standout_string ("glk abbreviations on");
-      gms_normal_string (" to turn this feature on, and ");
-      gms_standout_string ("glk abbreviations off");
-      gms_normal_string (" to turn it off.  While the feature is on, you"
-                          " can bypass abbreviation expansion for an"
-                          " individual game command by prefixing it with a"
-                          " single quote.\n");
-    }
-
-  else if (matched->handler == gms_command_graphics)
-    {
-      gms_normal_string ("Turns interpreter graphics on and off.\n\nUse ");
-      gms_standout_string ("glk graphics on");
-      gms_normal_string (" to enable interpreter graphics, and ");
-      gms_standout_string ("glk graphics off");
-      gms_normal_string (" to turn graphics off and close the graphics window."
-                         "  This control works slightly differently to the"
-                         " 'graphics' command in Magnetic Windows and Magnetic"
-                         " Scrolls games themselves; the game's 'graphics'"
-                         " command may disable new images, but leave old ones"
-                         " displayed.  For graphics to be displayed, they"
-                         " must be turned on in both the game and the"
-                         " interpreter.\n");
-    }
-
-  else if (matched->handler == gms_command_gamma)
-    {
-      gms_normal_string ("Sets the level of automatic gamma correction applied"
-                         " to game graphics.\n\nUse ");
-      gms_standout_string ("glk gamma normal");
-      gms_normal_string (" to set moderate automatic colour contrast"
-                         " correction, ");
-      gms_standout_string ("glk gamma high");
-      gms_normal_string (" to set high automatic colour contrast correction,"
-                         " or ");
-      gms_standout_string ("glk gamma off");
-      gms_normal_string (" to turn off all automatic gamma correction.\n");
-    }
-
-  else if (matched->handler == gms_command_items)
-    {
-      gms_normal_string ("Shows or hides the items window.\n\nUse ");
-      gms_standout_string ("glk items on");
-      gms_normal_string (", or just ");
-      gms_standout_string ("glk items");
-      gms_normal_string (", to list what you carry and wear and what is in"
-                         " the room in a window at the right, or ");
-      gms_standout_string ("glk items off");
-      gms_normal_string (" to close it.  The game's own CARRIED and"
-                         " ROOM_ITEMS commands do the same.  Only Wonderland"
-                         " and the games of the Magnetic Scrolls Collection"
-                         " have item lists.  Where the Glk library allows,"
-                         " clicking a name examines the thing.\n");
-    }
-
-  else if (matched->handler == gms_command_map)
-    {
-      gms_normal_string ("Shows or hides the map.\n\nUse ");
-      gms_standout_string ("glk map on");
-      gms_normal_string (", or just ");
-      gms_standout_string ("glk map");
-      gms_normal_string (", to open a window at the right that draws the"
-                         " rooms you have been to on the current level and"
-                         " their exits, with a frame around the room you"
-                         " are in and the names of the areas, or ");
-      gms_standout_string ("glk map off");
-      gms_normal_string (" to close it.  The game's own MAP command does"
-                         " the same.  Only Wonderland and the games of the"
-                         " Magnetic Scrolls Collection have a map.\n");
-    }
-
-  else if (matched->handler == gms_command_compass)
-    {
-      gms_normal_string ("Shows or hides the compass.\n\nUse ");
-      gms_standout_string ("glk compass on");
-      gms_normal_string (", or just ");
-      gms_standout_string ("glk compass");
-      gms_normal_string (", to show the exits of the current room at the"
-                         " right of the status line, or ");
-      gms_standout_string ("glk compass off");
-      gms_normal_string (" to hide them.  Only Wonderland and the games of"
-                         " the Magnetic Scrolls Collection report their"
-                         " exits.  Where the Glk library allows, clicking a"
-                         " direction goes that way.\n");
-    }
-
-  else if (matched->handler == gms_command_animations)
-    {
-      gms_normal_string ("Turns graphic animations on and off.\n\nUse ");
-      gms_standout_string ("glk animation on");
-      gms_normal_string (" to enable animations, or ");
-      gms_standout_string ("glk animation off");
-      gms_normal_string (" to turn animations off.  Not all game graphics are"
-                         " animated, so this control works only on graphics"
-                         " that are animated.  When animation is off, Glk"
-                         " Magnetic displays only the static portions of a"
-                         " game's pictures.\n");
-    }
-
-  else if (matched->handler == gms_command_prompts)
-    {
-      gms_normal_string ("Controls extra input prompting.\n\n"
-                          "Glk Magnetic can issue a replacement '>' input"
-                          " prompt if it detects that the game hasn't prompted"
-                          " after, say, an empty input line.  Use ");
-      gms_standout_string ("glk prompts on");
-      gms_normal_string (" to turn this feature on, and ");
-      gms_standout_string ("glk prompts off");
-      gms_normal_string (" to turn it off.\n");
-    }
-
-  else if (matched->handler == gms_command_version)
-    {
-      gms_normal_string ("Prints the version numbers of the Glk library"
-                          " and the Glk Magnetic port.\n");
-    }
-
-  else if (matched->handler == gms_command_commands)
-    {
-      gms_normal_string ("Turn off Glk commands.\n\nUse ");
-      gms_standout_string ("glk commands off");
-      gms_normal_string (" to disable all Glk commands, including this one."
-                          "  Once turned off, there is no way to turn Glk"
-                          " commands back on while inside the game.\n");
-    }
-
-  else if (matched->handler == gms_command_license)
-    {
-      gms_normal_string ("Prints Glk Magnetic's software license.\n");
-    }
-
-  else if (matched->handler == gms_command_help)
-    gms_command_help ("");
-
+  if (matched->help)
+    gms_marked_string (matched->help);
   else
-    gms_normal_string ("There is no help available on that Glk command."
-                        "  Sorry.\n");
+    gms_command_help ("");
 }
 
 

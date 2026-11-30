@@ -53,7 +53,7 @@ extern char *agt_copy_ifid_for_file(const char *path);
 // Identifies a Magnetic Scrolls game on its original media from any of its
 // files: the MS-DOS resource files of a Magnetic Windows game (Wonderland,
 // the Magnetic Scrolls Collection), the picture files of an earlier MS-DOS
-// release or a Commodore 64 disk image. Implemented in terps/magnetic/Generic/loaders.c (linked into the
+// release or a Commodore 64 disk image. Implemented in terps/magnetic/loaders/loaders.c (linked into the
 // app). Writes the IFID and the path of the file that stands for the whole
 // set: its TWO file, DISK1.PIX or the first disk image.
 extern int ms_identify_original(const char *path, char *ifid, size_t ifid_size,

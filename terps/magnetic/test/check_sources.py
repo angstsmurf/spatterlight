@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Check that the Xcode project's magnetic target and test/Makefile build
-the same sources as are in Generic/ and Glk/.
+the same sources as are in emu/, loaders/ and Glk/.
 
-Every .c file in Generic/ (except Generic/upstream/) and Glk/ must be in
-the Sources phase of the magnetic target, and every one in Generic/ must be
-in the SRC of test/Makefile; neither may list a file that isn't there.
-Every .h file must be in the project. Run by `make check-sources`.
+Every .c file in emu/, loaders/ and Glk/ must be in the Sources phase of
+the magnetic target, and every one in emu/ and loaders/ must be in the SRC
+of test/Makefile; neither may list a file that isn't there. Every .h file
+must be in the project. Files are compared by their path from
+terps/magnetic, so a file the project finds in the wrong folder counts as
+missing. Run by `make check-sources`.
 """
 
 import os
@@ -18,9 +20,21 @@ PROJECT = os.path.join(MAGNETIC, '..', '..', 'Spatterlight.xcodeproj',
                        'project.pbxproj')
 
 
+FOLDERS = ('emu', 'loaders', 'Glk')
+
+
+def magnetic_path(path):
+    """A project file reference's path, from terps/magnetic. References in
+    the magnetic group are relative to it; the others start at the project
+    root."""
+    path = path.strip('"')
+    prefix = 'terps/magnetic/'
+    return path[len(prefix):] if path.startswith(prefix) else path
+
+
 def project_files(text):
-    """The paths of the .c files the magnetic target compiles, and the names
-    of all files the project knows."""
+    """The paths of the .c files the magnetic target compiles, and of all
+    files the project knows."""
     target = re.search(r'\w+ /\* magnetic \*/ = \{\s*isa = PBXNativeTarget;'
                        r'.*?buildPhases = \((.*?)\);', text, re.S)
     if not target:
@@ -45,8 +59,8 @@ def project_files(text):
                          text)
         if not path:
             sys.exit('check_sources: no file reference ' + ref.group(1))
-        compiled.add(os.path.basename(path.group(1).strip('"')))
-    known = set(os.path.basename(p.strip('"')) for p in re.findall(
+        compiled.add(magnetic_path(path.group(1)))
+    known = set(magnetic_path(p) for p in re.findall(
         r'isa = PBXFileReference;[^}]*?path = ("[^"]*"|[^;]*);', text))
     return compiled, known
 
@@ -54,41 +68,44 @@ def project_files(text):
 def makefile_sources():
     text = open(os.path.join(HERE, 'Makefile')).read()
     src = re.search(r'^SRC :=(.*?)(?:\n\n|\n[A-Z])', text, re.S | re.M)
-    return set(os.path.basename(p) for p in
-               re.findall(r'\$\(GEN\)/([\w.]+\.c)', src.group(1)))
+    folders = {'EMU': 'emu', 'LDR': 'loaders'}
+    return set(folders[var] + '/' + name for var, name in
+               re.findall(r'\$\((\w+)\)/([\w.]+\.c)', src.group(1)))
 
 
-def files(folder, extension):
-    return set(name for name in os.listdir(os.path.join(MAGNETIC, folder))
+def files(folders, extension):
+    return set(folder + '/' + name for folder in folders
+               for name in os.listdir(os.path.join(MAGNETIC, folder))
                if name.endswith(extension))
 
 
 def main():
     compiled, known = project_files(open(PROJECT).read())
-    generic = files('Generic', '.c')
-    glk = files('Glk', '.c')
-    headers = files('Generic', '.h') | files('Glk', '.h')
+    interp = files(('emu', 'loaders'), '.c')
+    glk = files(('Glk',), '.c')
+    headers = files(FOLDERS, '.h')
     problems = []
 
     def report(names, message):
         for name in sorted(names):
             problems.append('%s: %s' % (name, message))
 
-    report((generic | glk) - compiled,
+    report((interp | glk) - compiled,
            'not built by the magnetic target of the Xcode project')
-    report(compiled - generic - glk,
-           'built by the magnetic target but not in Generic/ or Glk/')
+    report(compiled - interp - glk,
+           'built by the magnetic target but not in emu/, loaders/ or Glk/')
     make = makefile_sources()
-    report(generic - make, 'not in SRC of test/Makefile')
-    report(make - generic, 'in SRC of test/Makefile but not in Generic/')
+    report(interp - make, 'not in SRC of test/Makefile')
+    report(make - interp,
+           'in SRC of test/Makefile but not in emu/ or loaders/')
     report(headers - known, 'not in the Xcode project')
 
     for problem in problems:
         print('check_sources: ' + problem)
     if problems:
         return 1
-    print('check_sources: %d Generic and %d Glk sources agree'
-          % (len(generic), len(glk)))
+    print('check_sources: %d emu and loaders and %d Glk sources agree'
+          % (len(interp), len(glk)))
     return 0
 
 

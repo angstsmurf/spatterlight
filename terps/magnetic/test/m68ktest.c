@@ -1,5 +1,5 @@
 /*
- * m68ktest.c -- runs the 68000 in Generic/m68k.c against the
+ * m68ktest.c -- runs the 68000 in emu/m68k.c against the
  * SingleStepTests vectors (github.com/SingleStepTests/680x0, 68000/v1),
  * converted with m68ktest_convert.py.
  *

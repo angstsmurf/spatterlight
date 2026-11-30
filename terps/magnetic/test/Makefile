@@ -9,7 +9,7 @@
 #   make warnings   compile every source with -Wall -Wextra -Wshadow, no
 #                   linking (the -Wpointer-sign noise in emu.c is left out)
 #   make check-sources  check that SRC here and the magnetic target of the
-#                   Xcode project list the files in Generic/ and Glk/
+#                   Xcode project list the files in emu/, loaders/ and Glk/
 #   make clean
 #
 # A new source file of the interpreter goes in SRC here (and in the
@@ -18,27 +18,31 @@
 
 CC     ?= cc
 CFLAGS ?= -O2 -w
-CPPFLAGS += -I../Generic -MMD -MP
+CPPFLAGS += -I../emu -I../loaders -MMD -MP
 
-GEN := ../Generic
-SRC := $(GEN)/emu.c $(GEN)/emu_load.c $(GEN)/emu_media.c $(GEN)/emu_hints.c \
-	$(GEN)/emu_items.c $(GEN)/emu_undo.c $(GEN)/emu_native.c \
-	$(GEN)/m68k.c $(GEN)/amiga_disk.c $(GEN)/amiga_music.c \
-	$(GEN)/st_disk.c $(GEN)/mac_disk.c $(GEN)/loaders.c $(GEN)/tables.c \
-	$(GEN)/loader_util.c $(GEN)/loader_mapi.c \
-	$(GEN)/loader_mw.c $(GEN)/loader_mw_native.c \
-	$(GEN)/loader_68k.c $(GEN)/loader_68k_games.c $(GEN)/unpack_68k.c \
-	$(GEN)/amiga_title.c $(GEN)/loader_msdos.c \
-	$(GEN)/loader_c64.c $(GEN)/loader_cpc.c $(GEN)/loader_atari8.c \
-	$(GEN)/loader_apple2.c $(GEN)/loader_archimedes.c
+EMU := ../emu
+LDR := ../loaders
+SRC := $(EMU)/emu.c $(EMU)/emu_load.c $(EMU)/emu_media.c $(EMU)/emu_hints.c \
+	$(EMU)/emu_items.c $(EMU)/emu_undo.c $(EMU)/emu_native.c $(EMU)/m68k.c \
+	$(LDR)/amiga_disk.c $(LDR)/amiga_music.c \
+	$(LDR)/st_disk.c $(LDR)/mac_disk.c $(LDR)/loaders.c $(LDR)/tables.c \
+	$(LDR)/loader_util.c $(LDR)/loader_mapi.c \
+	$(LDR)/loader_mw.c $(LDR)/loader_mw_native.c \
+	$(LDR)/loader_68k.c $(LDR)/loader_68k_games.c $(LDR)/unpack_68k.c \
+	$(LDR)/amiga_title.c $(LDR)/loader_msdos.c \
+	$(LDR)/loader_c64.c $(LDR)/loader_cpc.c $(LDR)/loader_atari8.c \
+	$(LDR)/loader_apple2.c $(LDR)/loader_archimedes.c
 
 OBJDIR := obj
-OBJ := $(patsubst $(GEN)/%.c,$(OBJDIR)/%.o,$(SRC)) $(OBJDIR)/magtest.o
+OBJ := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRC))) $(OBJDIR)/magtest.o
 
 mt: $(OBJ)
 	$(CC) $(CFLAGS) -o $@ $(OBJ)
 
-$(OBJDIR)/%.o: $(GEN)/%.c | $(OBJDIR)
+$(OBJDIR)/%.o: $(EMU)/%.c | $(OBJDIR)
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<
+
+$(OBJDIR)/%.o: $(LDR)/%.c | $(OBJDIR)
 	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<
 
 $(OBJDIR)/magtest.o: magtest.c | $(OBJDIR)
@@ -55,7 +59,7 @@ check: mt
 
 WFLAGS := -Wall -Wextra -Wshadow -Wno-pointer-sign -Wno-sign-compare
 warnings:
-	@for f in $(SRC) magtest.c; do $(CC) -I$(GEN) $(WFLAGS) -fsyntax-only $$f; done
+	@for f in $(SRC) magtest.c; do $(CC) -I$(EMU) -I$(LDR) $(WFLAGS) -fsyntax-only $$f; done
 
 check-sources:
 	@python3 ./check_sources.py

@@ -10,7 +10,7 @@
 /*
  * The map is a graphics window at the right of the main window that draws
  * the map of a Magnetic Windows game from the game's own tables and room
- * tiles; see Generic/tables.c for their layout.  It follows the original,
+ * tiles; see loaders/tables.c for their layout.  It follows the original,
  * as read from the Atari ST program of Wonderland and the Amiga one of the
  * Collection: all levels share one sheet, and each level is a pane on it,
  * around its rooms and the names of its areas, put up in front of the

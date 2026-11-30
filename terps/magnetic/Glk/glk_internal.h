@@ -99,7 +99,7 @@ struct gms_options {
 };
 
 /* The map tables and the icons of the items window, and the picture
-   hotspots, as the loader gave them (see Generic/tables.c); NULL if none. */
+   hotspots, as the loader gave them (see loaders/tables.c); NULL if none. */
 struct gms_loaded_tables {
   type8 *map;
   type32 map_size;

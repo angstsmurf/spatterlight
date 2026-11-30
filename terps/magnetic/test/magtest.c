@@ -1,10 +1,10 @@
 /*
  * magtest.c -- headless test driver for the Magnetic Scrolls emulator.
  *
- * Links Generic/emu.c with stub front-end callbacks.
+ * Links emu/emu.c with stub front-end callbacks.
  *
  *   magtest [options] game.mag [game.gfx [game.hnt]]
- *   magtest [options] --orig PATH      original media (see Generic/loaders.h)
+ *   magtest [options] --orig PATH      original media (see loaders/loaders.h)
  *
  * Options:
  *   --gfxcheck   decode every picture in the graphics file, run each

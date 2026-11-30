@@ -55,7 +55,7 @@ struct gms_options gms_option = {
 };
 
 /* The map tables, the item icons and the picture hotspots, as the loader
-   gave them; see Generic/tables.c. */
+   gave them; see loaders/tables.c. */
 struct gms_loaded_tables gms_tables = { NULL, 0, NULL, 0 };
 
 /* Magnetic Scrolls standard input prompt string. */

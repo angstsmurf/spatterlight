@@ -41,22 +41,23 @@ test, so changes there need a run in the app.
   `gms_paint`, with its phases in `gms_graphics_prepare_picture`,
   `gms_graphics_start_paint` and `gms_graphics_next_frame`.
   `gms_read_line` takes clicks from a table of sources. The on/off
-  commands `abbreviations`, `compass`, `items`, `map`, `animations`,
-  `prompts` and `commands` are a table of toggles run by `gms_toggle`.
-- **Layout.** The upstream tools nothing builds are in
-  `Generic/upstream/`. The loaders' history is `HISTORY.md`.
+  commands `abbreviations`, `graphics`, `compass`, `items`, `map`,
+  `animations`, `prompts` and `commands` are a table of toggles run by
+  `gms_toggle`; `graphics` reports its state itself
+  (`gms_graphics_report`). Each entry of `GMS_COMMAND_TABLE` carries its
+  help text, with the standout parts in braces (`gms_marked_string`), and
+  whether `glk summary` asks it for its setting.
+- **Layout.** `Generic/` is split into `emu/` (the interpreter, the
+  68000 and `defs.h`) and `loaders/` (the loaders and the disk image
+  readers). The upstream tools nothing builds are in `upstream/`. The
+  loaders' history is `HISTORY.md`. The Gargoyle fork's CMake needs the
+  new folders and source list when Magnetic is next synced to it.
 
-## Left
+## Not done
 
-1. **`loader_mw.c` finds its files its own way.** It looks for resource
-   sets rather than disk images, so it doesn't use `ldr_find_disks`.
+- **`loader_mw.c` finds its files its own way.** It collects a numbered
+  resource set (`xxxONE.RSC`, `xxxTWO.RSC`, ...) by its prefix, where
+  `ldr_find_disks` pairs disk images by extension and by names that
+  differ in one letter. Sharing would mean bending one to fit the other.
 
-2. **The `graphics` command and the help.** `gms_command_graphics` does
-   more than turn a setting on and off and is still written out.
-   `gms_command_help` (250 lines of text) could draw its summaries from
-   the toggle table.
-
-3. **`Generic/` as `emu/` and `loaders/`.** It would read better split
-   in two, at the cost of Xcode project and Gargoyle fork CMake churn.
-   The fork's CMake needs the new source list in any case when Magnetic
-   is next synced to it.
+Nothing is left from the survey.

@@ -77,7 +77,7 @@ static const char *gms_gameid_game_name = NULL;
 
 
 /*
- * The following game database is built from Generic/games.txt, and is used
+ * The following game database is built from emu/games.txt, and is used
  * to identify the game being run.  Magnetic Scrolls games don't generally
  * supply a status line, so this data can be used instead.
  */

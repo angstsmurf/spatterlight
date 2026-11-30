@@ -7,13 +7,14 @@ of Gargoyle.
 What is built (by the Xcode project, and by `test/Makefile` for the
 headless tests):
 
-- `Generic/emu.c`: the upstream interpreter of the games' own code.
+- `emu/emu.c`: the upstream interpreter of the games' own code.
   `emu_load.c` (loading a game), `emu_media.c` (pictures, animations and
   music), `emu_hints.c` (hints), `emu_items.c` (the item windows and
   requests to the game), `emu_undo.c` (undo) and `emu_native.c` (games in
   68000 machine code, run by `m68k.c`) share its state through
-  `emu_internal.h`.
-- `Generic/loaders.c` and `loader_*.c`, with `unpack_68k.c`,
+  `emu_internal.h`. `defs.h` is the interpreter's interface to the front
+  end, and `ms_bytes.h` reads and writes the `.mag` header.
+- `loaders/loaders.c` and `loader_*.c`, with `tables.c`, `unpack_68k.c`,
   `amiga_title.c`, `amiga_disk.c`, `st_disk.c`, `mac_disk.c` and
   `amiga_music.c`: the original releases, read from their disk images and
   files and turned into the files `emu.c` runs.
@@ -24,7 +25,7 @@ headless tests):
   names), `glk_gameid.c` (game identification) and `glk_commands.c` (the
   `glk ...` commands), which share its state through `glk_internal.h`.
 
-The original releases the loaders read (`Generic/loaders.h` declares
+The original releases the loaders read (`loaders/loaders.h` declares
 them; each loader's header says more):
 
 - Magnetic Windows, MS-DOS: Wonderland and the Magnetic Scrolls
@@ -71,10 +72,10 @@ them; each loader's header says more):
   interpreter: the game is 68000 code in one program with the machine's
   side of it, and that program is what runs. (loader_68k.c)
 
-Left as upstream has them, and built by nothing here: `Generic/upstream/`
+Left as upstream has them, and built by nothing here: `upstream/`
 (the command-line front end `main.c`, `myth.c`, `passwd.c`, and the
 converters `gfxlink.c`, `gfxlink2.c`, `hintlink.c`, `sndlink.c` and
-`xtract*.c`, which expect `Generic/` on the include path), `MakeDist.bat`
+`xtract*.c`, which expect `emu/` on the include path), `MakeDist.bat`
 and `Glk/glk_readme.txt`. `glk.c` builds only with `GARGLK` defined, as in
 Spatterlight and Gargoyle.
 
