@@ -168,6 +168,9 @@ void reset_cpu(void);
 void media_open_snd(struct ms_stream *snd);
 type8 media_open_gfx(struct ms_stream *gfx);
 type8 media_have_pictures(void);
+type8 media_picture_version(void);
+type16 media_picture_count(void);
+void media_picture_name(type16 pic, type8s name[9]);
 type8 *sound_extract(type8s *name, type32 *length, type16 *tempo);
 void media_free(void);
 

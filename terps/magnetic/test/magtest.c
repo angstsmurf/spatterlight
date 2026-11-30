@@ -45,10 +45,6 @@
 #include "loaders.h"
 #endif
 
-extern type8 *gfx2_hdr;
-extern type8 *gfx_data;
-extern type16 gfx2_hsize;
-extern type8 gfx_ver;
 extern struct ms_hint *hints;
 type32 rand_emu(void);
 extern type8 ms_graphics_at_start;
@@ -260,11 +256,6 @@ void ms_playmusic(type8 *midi_data, type32 length, type16 tempo)
 	playing = midi_data != NULL;
 }
 
-static type32 read_be32(const type8 *p)
-{
-	return ((type32)p[0] << 24) | ((type32)p[1] << 16) | ((type32)p[2] << 8) | p[3];
-}
-
 static type32 fnv(const type8 *p, type32 n, type32 h)
 {
 	type32 i;
@@ -279,23 +270,10 @@ static int gfx_check(void)
 	type16 pos;
 	int pictures = 0, animated = 0, failures = 0;
 
-	if (gfx_ver == 1)
+	if (media_picture_version() == 1)
 	{
-		/* MaPi: up to 32 numbered pictures. Unused slots at the end hold
-		   0 or junk (0 is replaced by the file size under SAVEMEM), and
-		   ms_extract1 doesn't check them, so stop at the first offset that
-		   isn't larger than the one before. */
-		type32 pic, prev = 0, last;
+		type32 pic, last = media_picture_count();
 
-		for (pic = 0; pic < 32; pic++)
-		{
-			type32 off = read_be32(gfx_data + 4 * pic);
-
-			if (off <= prev || (pic < 31 && read_be32(gfx_data + 4 * pic + 4) <= off))
-				break;
-			prev = off;
-		}
-		last = pic;
 		for (pic = 0; pic < last; pic++)
 		{
 			type16 w, h, pal[16];
@@ -316,12 +294,12 @@ static int gfx_check(void)
 		printf("%d pictures\n", pictures);
 		return pictures ? 0 : 1;
 	}
-	if (gfx_ver != 2)
+	if (media_picture_version() != 2)
 	{
 		printf("gfxcheck: no graphics loaded\n");
 		return 1;
 	}
-	for (pos = 0; pos < gfx2_hsize; pos += 16)
+	for (pos = 0; pos < media_picture_count(); pos++)
 	{
 		type8s name[9];
 		type16 w, h, pal[16];
@@ -329,8 +307,7 @@ static int gfx_check(void)
 		type32 ph, fh = 2166136261u;
 		int frames = 0, steps = 0;
 
-		memcpy(name, gfx2_hdr + pos, 8);
-		name[8] = 0;
+		media_picture_name(pos, name);
 		pix = ms_extract2(name, &w, &h, pal, &is_anim);
 		pictures++;
 		if (!pix)

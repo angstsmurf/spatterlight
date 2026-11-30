@@ -27,28 +27,37 @@
 #define MAX_PICTURE_SIZE 0x40000
 #define MAX_MUSIC_SIZE	 0x4E20
 
-/* The graphics and sound files, which stay open while the game runs. */
-static struct ms_stream gfx_stream = {0, 0, 0, 0, 0};
-static struct ms_stream snd_stream = {0, 0, 0, 0, 0};
+/* The pictures: version 1 (a MaPi file of numbered pictures) or 2 (a
+   Magnetic Windows MaP2 file of named pictures with animations), and the
+   graphics file, which stays open while the game runs. */
+static struct media_gfx
+{
+	type8 ver;
+	type8 *buf;	/* the picture last extracted */
+	struct ms_stream stream;
+} gfx;
 
-/* gfx_ver, gfx_data, gfx2_hdr and gfx2_hsize are read by magtest too. */
-type8 gfx_ver = 0, *gfx_data = 0;
-static type8 *gfx_buf = 0;
-/* The length of a MaPi file, and the palettes of the lines of the picture
-   last extracted, if it has them: see ms_line_palettes(). */
-static type32 gfx1_size = 0;
-static type16 *line_palettes = 0;
-static type8 line_palettes_valid = 0;
-static type16 line_palettes_top = 0;
-type8 *gfx2_hdr = 0;
-static type8 *gfx2_buf = 0;
-static type8s *gfx2_name = 0;
-type16 gfx2_hsize = 0;
-static type8 *snd_buf = 0, *snd_hdr = 0;
-static type16 snd_hsize = 0;
+/* Version 1: the file after its header, its length, and the palettes of
+   the lines of the picture last extracted, if it has them: see
+   ms_line_palettes(). */
+static struct media_gfx1
+{
+	type8 *data;
+	type32 size;
+	type16 *line_palettes;
+	type8 line_palettes_valid;
+	type16 line_palettes_top;
+} gfx1;
 
-static type16 gfxtable = 0, table_dist = 0;
-static type16 v4_id = 0, next_table = 1;
+/* Version 2: the header (16 bytes for each picture), the picture last
+   extracted and its name. */
+static struct media_gfx2
+{
+	type8 *hdr;
+	type16 hsize;
+	type8 *buf;
+	type8s *name;
+} gfx2;
 
 struct picture
 {
@@ -71,105 +80,128 @@ struct lookup
 #define MAX_ANIMS 200
 #define MAX_FRAMES 20
 
-static struct picture anim_frame_table[MAX_ANIMS];
-static type16 pos_table_size = 0;
-static type16 pos_table_count[MAX_POSITIONS];
-static struct ms_position pos_table[MAX_POSITIONS][MAX_ANIMS];
-static type8 * command_table = 0;
-static type16s command_index = -1;
-static struct lookup anim_table[MAX_POSITIONS];
-static type16s pos_table_index = -1;
-static type16s pos_table_max = -1;
-static struct ms_position pos_array[MAX_FRAMES];
-static type8 anim_repeat = 0;
+/* The animation of the version 2 picture last extracted. */
+static struct media_anim
+{
+	struct picture frame_table[MAX_ANIMS];
+	type16 pos_table_size;
+	type16 pos_table_count[MAX_POSITIONS];
+	struct ms_position pos_table[MAX_POSITIONS][MAX_ANIMS];
+	type8 *command_table;
+	type16s command_index;
+	struct lookup table[MAX_POSITIONS];
+	type16s pos_table_index;
+	type16s pos_table_max;
+	struct ms_position pos_array[MAX_FRAMES];
+	type8 repeat;
+	type16 v4_id, next_table;
+} anim;
+
+/* No animation; ms_extract2() sets one up. */
+static void anim_reset(void)
+{
+	memset(&anim, 0, sizeof(anim));
+	anim.pos_table_index = -1;
+	anim.pos_table_max = -1;
+	anim.next_table = 1;
+}
+
+/* The music: the sound file, which stays open, its header and the tune
+   last extracted. */
+static struct media_snd
+{
+	struct ms_stream stream;
+	type8 *buf, *hdr;
+	type16 hsize;
+} snd;
 
 static type8 init_gfx1(type8* header)
 {
-	if (!(gfx_buf = malloc(MAX_PICTURE_SIZE)))
+	if (!(gfx.buf = malloc(MAX_PICTURE_SIZE)))
 	{
-		ms_stream_close(&gfx_stream);
+		ms_stream_close(&gfx.stream);
 		return 1;
 	}
-	if (!(gfx_data = malloc(read_l(header + 4) - 8)))
+	if (!(gfx1.data = malloc(read_l(header + 4) - 8)))
 	{
-		free(gfx_buf);
-		ms_stream_close(&gfx_stream);
-		gfx_buf = 0;
+		free(gfx.buf);
+		ms_stream_close(&gfx.stream);
+		gfx.buf = 0;
 		return 1;
 	}
-	if (ms_stream_read(&gfx_stream, gfx_data, read_l(header + 4) - 8) != read_l(header + 4) - 8)
+	if (ms_stream_read(&gfx.stream, gfx1.data, read_l(header + 4) - 8) != read_l(header + 4) - 8)
 	{
-		free(gfx_data);
-		free(gfx_buf);
-		ms_stream_close(&gfx_stream);
-		gfx_data = gfx_buf = 0;
+		free(gfx1.data);
+		free(gfx.buf);
+		ms_stream_close(&gfx.stream);
+		gfx1.data = gfx.buf = 0;
 		return 1;
 	}
 
-	ms_stream_close(&gfx_stream);
+	ms_stream_close(&gfx.stream);
 
-	gfx1_size = read_l(header + 4);
-	gfx_ver = 1;
+	gfx1.size = read_l(header + 4);
+	gfx.ver = 1;
 	return 2;
 }
 
 static type8 init_gfx2(type8* header)
 {
-	if (!(gfx_buf = malloc(MAX_PICTURE_SIZE)))
+	if (!(gfx.buf = malloc(MAX_PICTURE_SIZE)))
 	{
-		ms_stream_close(&gfx_stream);
+		ms_stream_close(&gfx.stream);
 		return 1;
 	}
 
-	gfx2_hsize = read_w(header + 4);
-	if (!(gfx2_hdr = malloc(gfx2_hsize)))
+	gfx2.hsize = read_w(header + 4);
+	if (!(gfx2.hdr = malloc(gfx2.hsize)))
 	{
-		free(gfx_buf);
-		ms_stream_close(&gfx_stream);
-		gfx_buf = 0;
+		free(gfx.buf);
+		ms_stream_close(&gfx.stream);
+		gfx.buf = 0;
 		return 1;
 	}
 
-	if (ms_stream_seek(&gfx_stream, 6) != 0 ||
-		ms_stream_read(&gfx_stream, gfx2_hdr, gfx2_hsize) != gfx2_hsize)
+	if (ms_stream_seek(&gfx.stream, 6) != 0 ||
+		ms_stream_read(&gfx.stream, gfx2.hdr, gfx2.hsize) != gfx2.hsize)
 	{
-		free(gfx_buf);
-		free(gfx2_hdr);
-		ms_stream_close(&gfx_stream);
-		gfx_buf = 0;
-		gfx2_hdr = 0;
+		free(gfx.buf);
+		free(gfx2.hdr);
+		ms_stream_close(&gfx.stream);
+		gfx.buf = 0;
+		gfx2.hdr = 0;
 		return 1;
 	}
 
-	gfx_ver = 2;
+	gfx.ver = 2;
 	return 2;
 }
 
 static type8 init_snd(type8* header)
 {
-	if (!(snd_buf = malloc(MAX_MUSIC_SIZE)))
+	if (!(snd.buf = malloc(MAX_MUSIC_SIZE)))
 	{
-		ms_stream_close(&snd_stream);
+		ms_stream_close(&snd.stream);
 		return 1;
 	}
 
-	snd_hsize = read_w(header + 4);
-	if (!(snd_hdr = malloc(snd_hsize)))
+	snd.hsize = read_w(header + 4);
+	if (!(snd.hdr = malloc(snd.hsize)))
 	{
-		free(snd_buf);
-		ms_stream_close(&snd_stream);
-		snd_buf = 0;
+		free(snd.buf);
+		ms_stream_close(&snd.stream);
+		snd.buf = 0;
 		return 1;
 	}
 
-	if (ms_stream_seek(&snd_stream, 6) != 0 ||
-		ms_stream_read(&snd_stream, snd_hdr, snd_hsize) != snd_hsize)
+	if (ms_stream_seek(&snd.stream, 6) != 0 ||
+		ms_stream_read(&snd.stream, snd.hdr, snd.hsize) != snd.hsize)
 	{
-		free(snd_buf);
-		free(snd_hdr);
-		ms_stream_close(&snd_stream);
-		snd_buf = 0;
-		snd_hdr = 0;
+		free(snd.buf);
+		free(snd.hdr);
+		ms_stream_close(&snd.stream);
+		snd.buf = 0;
+		snd.hdr = 0;
 		return 1;
 	}
 
@@ -178,16 +210,16 @@ static type8 init_snd(type8* header)
 
 /* Takes over the sound file (see ms_init_streams()), and reads its header
    if it is one. */
-void media_open_snd(struct ms_stream *snd)
+void media_open_snd(struct ms_stream *file)
 {
 	type8 header2[8];
 
-	if (!ms_stream_is_open(snd))
+	if (!ms_stream_is_open(file))
 		return;
-	snd_stream = *snd;
-	memset(snd, 0, sizeof(*snd));
-	if (ms_stream_read(&snd_stream, header2, 8) != 8)
-		ms_stream_close(&snd_stream);
+	snd.stream = *file;
+	memset(file, 0, sizeof(*file));
+	if (ms_stream_read(&snd.stream, header2, 8) != 8)
+		ms_stream_close(&snd.stream);
 	else if (read_l(header2) == 0x4D615364) /* MaSd */
 	{
 		init_snd(header2);
@@ -200,17 +232,17 @@ void media_open_snd(struct ms_stream *snd)
 /* Takes over the graphics file (see ms_init_streams()), and reads its
    header if it is one of the kind the game uses. Returns 2 if the game has
    pictures, otherwise 1. */
-type8 media_open_gfx(struct ms_stream *gfx)
+type8 media_open_gfx(struct ms_stream *file)
 {
 	type8 header2[8];
 
-	if (!ms_stream_is_open(gfx))
+	if (!ms_stream_is_open(file))
 		return 1;
-	gfx_stream = *gfx;
-	memset(gfx, 0, sizeof(*gfx));
-	if (ms_stream_read(&gfx_stream, header2, 8) != 8)
+	gfx.stream = *file;
+	memset(file, 0, sizeof(*file));
+	if (ms_stream_read(&gfx.stream, header2, 8) != 8)
 	{
-		ms_stream_close(&gfx_stream);
+		ms_stream_close(&gfx.stream);
 		return 1;
 	}
 
@@ -218,48 +250,76 @@ type8 media_open_gfx(struct ms_stream *gfx)
 		return init_gfx1(header2);
 	else if (ms_is_magwin() && read_l(header2) == 0x4D615032) /* MaP2 */
 		return init_gfx2(header2);
-	ms_stream_close(&gfx_stream);
+	ms_stream_close(&gfx.stream);
 	return 1;
+}
+
+/* For test/magtest.c's --gfxcheck: the kind of pictures there are (0
+   none, 1 MaPi, 2 MaP2), how many, and a version 2 picture's name. */
+type8 media_picture_version(void)
+{
+	return gfx.ver;
+}
+
+/*
+ * A MaPi file has up to 32 numbered pictures. Unused slots at the end
+ * hold 0 or junk (0 is replaced by the file size under SAVEMEM), and
+ * ms_extract1 doesn't check them, so the count stops at the first offset
+ * that isn't larger than the one before.
+ */
+type16 media_picture_count(void)
+{
+	type16 pic;
+	type32 prev = 0;
+
+	if (gfx.ver == 2)
+		return (type16)((gfx2.hsize + 15) / 16);
+	if (gfx.ver != 1)
+		return 0;
+	for (pic = 0; pic < 32; pic++)
+	{
+		type32 off = read_l(gfx1.data + 4 * pic);
+
+		if (off <= prev || (pic < 31 && read_l(gfx1.data + 4 * pic + 4) <= off))
+			break;
+		prev = off;
+	}
+	return pic;
+}
+
+void media_picture_name(type16 pic, type8s name[9])
+{
+	memcpy(name, gfx2.hdr + 16 * pic, 8);
+	name[8] = 0;
 }
 
 type8 media_have_pictures(void)
 {
-	return (type8)(gfx_buf != 0);
+	return (type8)(gfx.buf != 0);
 }
 
 /* Frees the pictures and music of the game (see ms_freemem()). */
 void media_free(void)
 {
-	if (gfx_data)
-		free(gfx_data);
-	if (gfx_buf)
-		free(gfx_buf);
-	if (gfx2_hdr)
-		free(gfx2_hdr);
-	if (gfx2_buf)
-		free(gfx2_buf);
-	ms_stream_close(&gfx_stream);
-	gfx_data = gfx_buf = gfx2_hdr = gfx2_buf = 0;
-	free(line_palettes);
-	line_palettes = 0;
-	line_palettes_valid = 0;
-	gfx1_size = 0;
-	gfx2_name = 0;
-	gfx_ver = 0;
-	gfxtable = table_dist = 0;
-	pos_table_size = 0;
-	command_index = 0;
-	anim_repeat = 0;
-	pos_table_index = -1;
-	pos_table_max = -1;
-	if (snd_hdr)
-		free(snd_hdr);
-	if (snd_buf)
-		free(snd_buf);
-	snd_hdr = 0;
-	snd_hsize = 0;
-	snd_buf = 0;
-	ms_stream_close(&snd_stream);
+	static const struct media_gfx gfx_none;
+	static const struct media_gfx1 gfx1_none;
+	static const struct media_gfx2 gfx2_none;
+	static const struct media_snd snd_none;
+
+	free(gfx.buf);
+	ms_stream_close(&gfx.stream);
+	gfx = gfx_none;
+	free(gfx1.data);
+	free(gfx1.line_palettes);
+	gfx1 = gfx1_none;
+	free(gfx2.hdr);
+	free(gfx2.buf);
+	gfx2 = gfx2_none;
+	anim_reset();
+	free(snd.hdr);
+	free(snd.buf);
+	ms_stream_close(&snd.stream);
+	snd = snd_none;
 }
 
 static type8 is_blank(type16 line, type16 width)
@@ -267,7 +327,7 @@ static type8 is_blank(type16 line, type16 width)
 	type32s i;
 
 	for (i = line * width; i < (line + 1) * width; i++)
-		if (gfx_buf[i])
+		if (gfx.buf[i])
 			return 0;
 	return 1;
 }
@@ -283,10 +343,10 @@ static type8 is_blank(type16 line, type16 width)
      h   - receives the image height in pixels (trimmed of blank rows)
      pal - receives the 16-entry RGB palette (each entry is a type16)
 
-   Returns a pointer into gfx_buf containing the decompressed pixel data,
+   Returns a pointer into gfx.buf containing the decompressed pixel data,
    offset past any leading blank scanlines. Returns 0 on failure.
 
-   The picture's binary layout (at the offset found in gfx_data):
+   The picture's binary layout (at the offset found in gfx1.data):
      +0x02: left edge       +0x04: right edge (width = right - left)
      +0x06: height
      +0x1C: 16-word palette (32 bytes)
@@ -307,13 +367,13 @@ type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 
 	/* Look up this picture's offset in the graphics data index table, and
 	   where it ends: at the next one's, or at the end of the file */
-	pic_offset = read_l(gfx_data + 4 * pic);
-	pic_end = pic + 1 < 32 ? read_l(gfx_data + 4 * (pic + 1)) : 0;
-	if (pic_end <= pic_offset || pic_end > gfx1_size)
-		pic_end = gfx1_size;
+	pic_offset = read_l(gfx1.data + 4 * pic);
+	pic_end = pic + 1 < 32 ? read_l(gfx1.data + 4 * (pic + 1)) : 0;
+	if (pic_end <= pic_offset || pic_end > gfx1.size)
+		pic_end = gfx1.size;
 	/* The whole graphics file is in memory: point into it.
 	   The -8 accounts for the 8-byte "MaPi" file header. */
-	pic_buffer = gfx_data + pic_offset - 8;
+	pic_buffer = gfx1.data + pic_offset - 8;
 	datasize = pic_end - pic_offset;
 
 	/* Read the 16-entry palette from the picture header */
@@ -369,27 +429,27 @@ type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 				remaining_runs = 1;
 			}
 		}
-		gfx_buf[pixel_index] = color_index;
+		gfx.buf[pixel_index] = color_index;
 	}
 
 	/* Delta decode: XOR each pixel with the one directly above it.
 	   The first scanline is stored literally. */
 	for (pixel_index = w[0]; pixel_index < pixel_count; pixel_index++)
-		gfx_buf[pixel_index] ^= gfx_buf[pixel_index - w[0]];
+		gfx.buf[pixel_index] ^= gfx.buf[pixel_index - w[0]];
 
 	/* Palettes for the lines, at the end */
 	if (datasize >= 0x42 + 32 * (type32)h[0] + 4 &&
 		!memcmp(pic_buffer + datasize - 4, "LPal", 4))
 	{
 		type8 *from = pic_buffer + datasize - 4 - 32 * h[0];
-		type16 *to = realloc(line_palettes, 32 * h[0]);
+		type16 *to = realloc(gfx1.line_palettes, 32 * h[0]);
 
 		if (to)
 		{
-			line_palettes = to;
+			gfx1.line_palettes = to;
 			for (i = 0; i < 16 * (type32)h[0]; i++)
-				line_palettes[i] = read_w(from + 2 * i);
-			line_palettes_valid = 1;
+				gfx1.line_palettes[i] = read_w(from + 2 * i);
+			gfx1.line_palettes_valid = 1;
 		}
 	}
 
@@ -398,8 +458,8 @@ type8 *ms_extract1(type8 pic, type16 * w, type16 * h, type16 * pal)
 	   leading blank rows. */
 	for (; h[0] > 0 && is_blank((type16)(h[0] - 1), w[0]); h[0]--);
 	for (i = 0; h[0] > 0 && is_blank((type16)i, w[0]); h[0]--, i++);
-	line_palettes_top = (type16)i;
-	return gfx_buf + i * w[0];
+	gfx1.line_palettes_top = (type16)i;
+	return gfx.buf + i * w[0];
 }
 
 static type16s find_name_in_header(type8s * name)
@@ -412,9 +472,9 @@ static type16s find_name_in_header(type8s * name)
 		pic_name[i] = 0;
 	strncpy(pic_name,name,6);
 
-	while (header_pos < gfx2_hsize)
+	while (header_pos < gfx2.hsize)
 	{
-		type8s* hname = (type8s*)(gfx2_hdr + header_pos);
+		type8s* hname = (type8s*)(gfx2.hdr + header_pos);
 		if (strncmp(hname,pic_name,6) == 0)
 			return header_pos;
 		header_pos += 16;
@@ -453,9 +513,138 @@ static void extract_frame(struct picture * pic)
 					((values[3] & mask) >> bit_x) << 3;
 			value &= 15;
 
-			gfx_buf[yw + x] = (type8)value;
+			gfx.buf[yw + x] = (type8)value;
 		}
 	}
+}
+
+/*
+ * A picture of a MaP2 file, and each frame of its animation, starts with
+ * the length of its data (4 bytes), its width and height, 2 bytes we
+ * don't use, then the data.
+ */
+static void picture_at(struct picture *pic, type8 *p)
+{
+	pic->data = p + 10;
+	pic->data_size = read_l2(p);
+	pic->width = read_w2(p + 4);
+	pic->height = read_w2(p + 6);
+	pic->wbytes = (type16)(pic->data_size / pic->height);
+	pic->plane_step = (type16)(pic->wbytes / 4);
+	pic->mask = (type8*)0;
+}
+
+/* Reads length bytes at offset in the graphics file into gfx2.buf. */
+static type8 read_picture2(type32 offset, type32 length)
+{
+	if (gfx2.buf)
+	{
+		free(gfx2.buf);
+		gfx2.buf = 0;
+	}
+
+	gfx2.buf = malloc(length);
+	if (!gfx2.buf)
+		return 0;
+
+	if (ms_stream_seek(&gfx.stream, offset) != 0 ||
+		ms_stream_read(&gfx.stream, gfx2.buf, length) != length)
+	{
+		free(gfx2.buf);
+		gfx2.buf = 0;
+		return 0;
+	}
+	return 1;
+}
+
+/*
+ * Reads the animation that follows a picture: its frames, the tables of
+ * where they go, and the commands that play them (see ms_animate()).
+ * Returns 0, after ms_fatal(), if a table is longer than ours.
+ */
+static type8 read_animation(type8 *data)
+{
+	type8 *current;
+	type16 frame_count;
+	type16 value1, value2;
+	type32 i, j;
+
+	current = data + 6;
+	frame_count = read_w2(data + 2);
+	if (frame_count > MAX_ANIMS)
+	{
+		ms_fatal("animation frame array too short");
+		return 0;
+	}
+
+	/* Loop through each animation frame */
+	for (i = 0; i < frame_count; i++)
+	{
+		picture_at(&anim.frame_table[i], current);
+
+		current += anim.frame_table[i].data_size + 12;
+		value1 = read_w2(current - 2);
+		value2 = read_w2(current);
+
+		/* Get the mask */
+		if ((value1 == anim.frame_table[i].width) && (value2 == anim.frame_table[i].height))
+		{
+			type16 skip;
+
+			anim.frame_table[i].mask = (type8*)(current + 4);
+			skip = read_w2(current + 2);
+			current += skip + 6;
+		}
+	}
+
+	/* Get the positioning tables */
+	anim.pos_table_size = read_w2(current - 2);
+	if (anim.pos_table_size > MAX_POSITIONS)
+	{
+		ms_fatal("animation position array too short");
+		return 0;
+	}
+
+#ifdef LOGGFX_EXT
+	out2("POSITION TABLE DUMP\n");
+#endif
+	for (i = 0; i < anim.pos_table_size; i++)
+	{
+		anim.pos_table_count[i] = read_w2(current + 2);
+		current += 4;
+
+		if (anim.pos_table_count[i] > MAX_ANIMS)
+		{
+			ms_fatal("animation position array too short");
+			return 0;
+		}
+
+		for (j = 0; j < anim.pos_table_count[i]; j++)
+		{
+			anim.pos_table[i][j].x = read_w2(current);
+			anim.pos_table[i][j].y = read_w2(current + 2);
+			anim.pos_table[i][j].number = read_w2(current + 4) - 1;
+			current += 8;
+#ifdef LOGGFX_EXT
+			out2("Position entry: Table: %d  Entry: %d  X: %d Y: %d Frame: %d\n",
+				i,j,anim.pos_table[i][j].x,anim.pos_table[i][j].y,anim.pos_table[i][j].number);
+#endif
+		}
+	}
+
+	/* Get the command sequence table */
+	anim.command_table = current + 2;
+
+	for (i = 0; i < MAX_POSITIONS; i++)
+	{
+		anim.table[i].flag = -1;
+		anim.table[i].count = -1;
+	}
+	anim.command_index = 0;
+	anim.repeat = 0;
+	anim.pos_table_index = -1;
+	anim.pos_table_max = -1;
+	return 1;
 }
 
 type8 *ms_extract2(type8s * name, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
@@ -464,158 +653,42 @@ type8 *ms_extract2(type8s * name, type16 * w, type16 * h, type16 * pal, type8 * 
 	type32 offset = 0, length = 0, i;
 	type16s header_pos;
 	type8* anim_data;
-	type32 j;
 
 	if (is_anim != 0)
 		*is_anim = 0;
-	gfx2_name = name;
+	gfx2.name = name;
 
-	pos_table_size = 0;
+	anim.pos_table_size = 0;
 
 	header_pos = find_name_in_header(name);
 	if (header_pos < 0)
 		return 0;
 
-	offset = read_l(gfx2_hdr + header_pos + 8);
-	length = read_l(gfx2_hdr + header_pos + 12);
+	offset = read_l(gfx2.hdr + header_pos + 8);
+	length = read_l(gfx2.hdr + header_pos + 12);
 
-	if (offset != 0)
+	if (offset == 0 || !read_picture2(offset, length))
+		return 0;
+
+	for (i = 0; i < 16; i++)
+		pal[i] = read_w2(gfx2.buf + 4 + (2 * i));
+
+	picture_at(&main_pic, gfx2.buf + 38);
+	extract_frame(&main_pic);
+
+	*w = main_pic.width;
+	*h = main_pic.height;
+
+	/* Check for an animation */
+	anim_data = gfx2.buf + 48 + main_pic.data_size;
+	if ((anim_data[0] != 0xD0) || (anim_data[1] != 0x5E))
 	{
-		if (gfx2_buf)
-		{
-			free(gfx2_buf);
-			gfx2_buf = 0;
-		}
-
-		gfx2_buf = malloc(length);
-		if (!gfx2_buf)
+		if (is_anim != 0)
+			*is_anim = 1;
+		if (!read_animation(anim_data))
 			return 0;
-
-		if (ms_stream_seek(&gfx_stream, offset) != 0)
-		{
-			free(gfx2_buf);
-			gfx2_buf = 0;
-			return 0;
-		}
-
-		if (ms_stream_read(&gfx_stream, gfx2_buf, length) != length)
-		{
-			free(gfx2_buf);
-			gfx2_buf = 0;
-			return 0;
-		}
-
-		for (i = 0; i < 16; i++)
-			pal[i] = read_w2(gfx2_buf + 4 + (2 * i));
-
-		main_pic.data = gfx2_buf + 48;
-		main_pic.data_size = read_l2(gfx2_buf + 38);
-		main_pic.width = read_w2(gfx2_buf + 42);
-		main_pic.height = read_w2(gfx2_buf + 44);
-		main_pic.wbytes = (type16)(main_pic.data_size / main_pic.height);
-		main_pic.plane_step = (type16)(main_pic.wbytes / 4);
-		main_pic.mask = (type8*)0;
-		extract_frame(&main_pic);
-
-		*w = main_pic.width;
-		*h = main_pic.height;
-
-		/* Check for an animation */
-		anim_data = gfx2_buf + 48 + main_pic.data_size;
-		if ((anim_data[0] != 0xD0) || (anim_data[1] != 0x5E))
-		{
-			type8 *current;
-			type16 frame_count;
-			type16 value1, value2;
-
-			if (is_anim != 0)
-				*is_anim = 1;
-
-			current = anim_data + 6;
-			frame_count = read_w2(anim_data + 2);
-			if (frame_count > MAX_ANIMS)
-			{
-				ms_fatal("animation frame array too short");
-				return 0;
-			}
-
-			/* Loop through each animation frame */
-			for (i = 0; i < frame_count; i++)
-			{
-				anim_frame_table[i].data = current + 10;
-				anim_frame_table[i].data_size = read_l2(current);
-				anim_frame_table[i].width = read_w2(current + 4);
-				anim_frame_table[i].height = read_w2(current + 6);
-				anim_frame_table[i].wbytes = (type16)(anim_frame_table[i].data_size / anim_frame_table[i].height);
-				anim_frame_table[i].plane_step = (type16)(anim_frame_table[i].wbytes / 4);
-				anim_frame_table[i].mask = (type8*)0;
-
-				current += anim_frame_table[i].data_size + 12;
-				value1 = read_w2(current - 2);
-				value2 = read_w2(current);
-
-				/* Get the mask */
-				if ((value1 == anim_frame_table[i].width) && (value2 == anim_frame_table[i].height))
-				{
-					type16 skip;
-
-					anim_frame_table[i].mask = (type8*)(current + 4);
-					skip = read_w2(current + 2);
-					current += skip + 6;
-				}
-			}
-
-			/* Get the positioning tables */
-			pos_table_size = read_w2(current - 2);
-			if (pos_table_size > MAX_POSITIONS)
-			{
-				ms_fatal("animation position array too short");
-				return 0;
-			}
-
-#ifdef LOGGFX_EXT
-			out2("POSITION TABLE DUMP\n");
-#endif
-			for (i = 0; i < pos_table_size; i++)
-			{
-				pos_table_count[i] = read_w2(current + 2);
-				current += 4;
-
-				if (pos_table_count[i] > MAX_ANIMS)
-				{
-					ms_fatal("animation position array too short");
-					return 0;
-				}
-
-				for (j = 0; j < pos_table_count[i]; j++)
-				{
-					pos_table[i][j].x = read_w2(current);
-					pos_table[i][j].y = read_w2(current + 2);
-					pos_table[i][j].number = read_w2(current + 4) - 1;
-					current += 8;
-#ifdef LOGGFX_EXT
-					out2("Position entry: Table: %d  Entry: %d  X: %d Y: %d Frame: %d\n",
-						i,j,pos_table[i][j].x,pos_table[i][j].y,pos_table[i][j].number);
-#endif
-				}
-			}
-
-			/* Get the command sequence table */
-			command_table = current + 2;
-
-			for (i = 0; i < MAX_POSITIONS; i++)
-			{
-				anim_table[i].flag = -1;
-				anim_table[i].count = -1;
-			}
-			command_index = 0;
-			anim_repeat = 0;
-			pos_table_index = -1;
-			pos_table_max = -1;
-		}
-		return gfx_buf;
 	}
-	return 0;
+	return gfx.buf;
 }
 
 /* The width that the pictures of a Magnetic Windows game are scaled for,
@@ -630,26 +703,26 @@ type16 ms_picture_standard_width(void)
 	type16 widest = 0;
 	int i;
 
-	if (gfx_ver != 2 || !gfx2_hdr)
+	if (gfx.ver != 2 || !gfx2.hdr)
 		return 0;
-	for (pos = 0; pos + 16 <= gfx2_hsize; pos += 16)
+	for (pos = 0; pos + 16 <= gfx2.hsize; pos += 16)
 	{
-		type32 offset = read_l(gfx2_hdr + pos + 8);
-		type32 length = read_l(gfx2_hdr + pos + 12);
+		type32 offset = read_l(gfx2.hdr + pos + 8);
+		type32 length = read_l(gfx2.hdr + pos + 12);
 		type8 size[4];
 		type16 width;
 
 		if (offset == 0 || length < 48)
 			continue;
-		if (ms_stream_seek(&gfx_stream, offset + 42) != 0 ||
-			ms_stream_read(&gfx_stream, size, 4) != 4)
+		if (ms_stream_seek(&gfx.stream, offset + 42) != 0 ||
+			ms_stream_read(&gfx.stream, size, 4) != 4)
 			continue;
 		width = read_w2(size);
 		if (width == 0 || width > 1024 || read_w2(size + 2) == 0)
 			continue;
 		for (i = 0; i < 5; i++)
 		{
-			if (tolower(gfx2_hdr[pos + i]) != "bank"[i])
+			if (tolower(gfx2.hdr[pos + i]) != "bank"[i])
 				break;
 		}
 		if (i == 5)
@@ -662,27 +735,27 @@ type16 ms_picture_standard_width(void)
 
 const char *ms_picture_name(type32 pic)
 {
-	if (gfx_buf && gfx_ver == 2 && pic < emu_game.mem_size)
+	if (gfx.buf && gfx.ver == 2 && pic < emu_game.mem_size)
 		return (const char *)(emu_game.code + pic);
 	return 0;
 }
 
 const type16 *ms_line_palettes(void)
 {
-	if (!line_palettes_valid)
+	if (!gfx1.line_palettes_valid)
 		return 0;
-	return line_palettes + 16 * line_palettes_top;
+	return gfx1.line_palettes + 16 * gfx1.line_palettes_top;
 }
 
 type8 *ms_extract(type32 pic, type16 * w, type16 * h, type16 * pal, type8 * is_anim)
 {
 	if (is_anim)
 		*is_anim = 0;
-	line_palettes_valid = 0;
+	gfx1.line_palettes_valid = 0;
 
-	if (gfx_buf)
+	if (gfx.buf)
 	{
-		switch (gfx_ver)
+		switch (gfx.ver)
 		{
 		case 1:
 			return ms_extract1((type8)pic,w,h,pal);
@@ -693,14 +766,181 @@ type8 *ms_extract(type32 pic, type16 * w, type16 * h, type16 * pal, type8 * is_a
 	return 0;
 }
 
+/* Adds to anim.pos_array the next position of each table that is
+   playing. Returns 0, after ms_fatal(), if there are more than it holds. */
+static type8 anim_add_positions(type16 *count)
+{
+	type16 i;
+
+	for (i = 0; i < anim.pos_table_size; i++)
+	{
+		if (anim.table[i].flag > -1)
+		{
+			if (*count >= MAX_FRAMES)
+			{
+				ms_fatal("returned animation array too short");
+				return 0;
+			}
+
+			anim.pos_array[*count] = anim.pos_table[i][anim.table[i].flag];
+#ifdef LOGGFX_EXT
+			out2("Adding frame %d to buffer\n",anim.pos_array[*count].number);
+#endif
+			(*count)++;
+
+			if (anim.table[i].flag < (anim.pos_table_count[i]-1))
+				anim.table[i].flag++;
+			if (anim.table[i].count > 0)
+				anim.table[i].count--;
+			else
+				anim.table[i].flag = -1;
+		}
+	}
+	return 1;
+}
+
+/* Command 1: start a table of positions at a frame, for a count of them. */
+static type8 anim_load_table(void)
+{
+	type16 ttable;
+
+#ifdef LOGGFX_EXT
+	out2("Load Frame Table: %d  Start at: %d  Count: %d\n",
+		anim.command_table[anim.command_index],anim.command_table[anim.command_index+1],
+		anim.command_table[anim.command_index+2]);
+#endif
+	ttable = anim.command_table[anim.command_index];
+	anim.command_index++;
+
+	if (ttable-1 >= MAX_POSITIONS)
+	{
+		ms_fatal("animation table too short");
+		return 0;
+	}
+
+	anim.table[ttable-1].flag = (type16s)(anim.command_table[anim.command_index]-1);
+	anim.command_index++;
+	anim.table[ttable-1].count = (type16s)(anim.command_table[anim.command_index]-1);
+	anim.command_index++;
+
+	/* Workaround for Wonderland "catter" animation */
+	if (anim.v4_id == 0)
+	{
+		if (strcmp(gfx2.name,"catter") == 0)
+		{
+			if (anim.command_index == 96)
+				anim.table[ttable-1].count = 9;
+			if (anim.command_index == 108)
+				anim.table[ttable-1].flag = -1;
+			if (anim.command_index == 156)
+				anim.table[ttable-1].flag = -1;
+		}
+	}
+	return 1;
+}
+
+/* Command 3: the end, or with a v4_id (which nothing sets) go round again. */
+static type8 anim_end(void)
+{
+	type16 j;
+
+#ifdef LOGGFX_EXT
+	out2("Stop/Repeat Param: %d\n", anim.command_table[anim.command_index]);
+	anim.command_index = -1;
+	return 0;
+#else
+	if (anim.v4_id == 0)
+	{
+		anim.command_index = -1;
+		return 0;
+	}
+	else
+	{
+		anim.command_index = 0;
+		anim.repeat = 1;
+		anim.pos_table_index = -1;
+		anim.pos_table_max = -1;
+		for (j = 0; j < MAX_POSITIONS; j++)
+		{
+			anim.table[j].flag = -1;
+			anim.table[j].count = -1;
+		}
+	}
+	return 1;
+#endif
+}
+
+/* Command 5: start the next table, for a count of positions. */
+static void anim_start_next_table(void)
+{
+	type16 ttable;
+
+	ttable = anim.next_table;
+	anim.command_index++;
+
+	anim.table[ttable-1].flag = 0;
+	anim.table[ttable-1].count = anim.command_table[anim.command_index];
+
+	anim.pos_table_max = anim.command_table[anim.command_index];
+	anim.pos_table_index = 0;
+	anim.command_index++;
+	anim.command_index++;
+	anim.next_table++;
+}
+
+/*
+ * Runs the next command of the animation. Returns 0 if ms_animate() is to
+ * return 0: the animation has ended, or the command was not one we know.
+ */
+static type8 anim_command(void)
+{
+	type8 command = anim.command_table[anim.command_index];
+	anim.command_index++;
+
+	anim.pos_table_max = -1;
+	anim.pos_table_index = -1;
+
+	switch (command)
+	{
+	case 0x00:
+		anim.command_index = -1;
+		return 0;
+	case 0x01:
+		return anim_load_table();
+	case 0x02:
+#ifdef LOGGFX_EXT
+		out2("Animate: %d\n", anim.command_table[anim.command_index]);
+#endif
+		anim.pos_table_max = anim.command_table[anim.command_index];
+		anim.pos_table_index = 0;
+		anim.command_index++;
+		return 1;
+	case 0x03:
+		return anim_end();
+	case 0x04:
+#ifdef LOGGFX_EXT
+		out2("Unknown Command: %d Prop1: %d  Prop2: %d WARNING:not parsed\n", command,
+			anim.command_table[anim.command_index],anim.command_table[anim.command_index+1]);
+#endif
+		anim.command_index += 3;
+		return 0;
+	case 0x05:
+		anim_start_next_table();
+		return 1;
+	default:
+		ms_fatal("unknown animation command");
+		anim.command_index = -1;
+		return 0;
+	}
+}
+
 type8 ms_animate(struct ms_position ** positions, type16 * count)
 {
 	type8 got_anim = 0;
-	type16 i, j, ttable;
 
-	if ((gfx_buf == 0) || (gfx2_buf == 0) || (gfx_ver != 2))
+	if ((gfx.buf == 0) || (gfx2.buf == 0) || (gfx.ver != 2))
 		return 0;
-	if ((pos_table_size == 0) || (command_index < 0))
+	if ((anim.pos_table_size == 0) || (anim.command_index < 0))
 		return 0;
 
 	*count = 0;
@@ -708,149 +948,20 @@ type8 ms_animate(struct ms_position ** positions, type16 * count)
 
 	while (got_anim == 0)
 	{
-		if (pos_table_max >= 0)
+		if (anim.pos_table_max >= 0 && anim.pos_table_index < anim.pos_table_max)
 		{
-			if (pos_table_index < pos_table_max)
+			if (!anim_add_positions(count))
+				return 0;
+			if (*count > 0)
 			{
-				for (i = 0; i < pos_table_size; i++)
-				{
-					if (anim_table[i].flag > -1)
-					{
-						if (*count >= MAX_FRAMES)
-						{
-							ms_fatal("returned animation array too short");
-							return 0;
-						}
-
-						pos_array[*count] = pos_table[i][anim_table[i].flag];
-#ifdef LOGGFX_EXT
-						out2("Adding frame %d to buffer\n",pos_array[*count].number);
-#endif
-						(*count)++;
-
-						if (anim_table[i].flag < (pos_table_count[i]-1))
-							anim_table[i].flag++;
-						if (anim_table[i].count > 0)
-							anim_table[i].count--;
-						else
-							anim_table[i].flag = -1;
-					}
-				}
-				if (*count > 0)
-				{
-					*positions = pos_array;
-					got_anim = 1;
-				}
-				pos_table_index++;
+				*positions = anim.pos_array;
+				got_anim = 1;
 			}
+			anim.pos_table_index++;
 		}
 
-		if (got_anim == 0)
-		{
-			type8 command = command_table[command_index];
-			command_index++;
-
-			pos_table_max = -1;
-			pos_table_index = -1;
-
-			switch (command)
-			{
-			case 0x00:
-				command_index = -1;
-				return 0;
-			case 0x01:
-#ifdef LOGGFX_EXT
-				out2("Load Frame Table: %d  Start at: %d  Count: %d\n",
-					command_table[command_index],command_table[command_index+1],
-					command_table[command_index+2]);
-#endif
-				ttable = command_table[command_index];
-				command_index++;
-
-				if (ttable-1 >= MAX_POSITIONS)
-				{
-					ms_fatal("animation table too short");
-					return 0;
-				}
-
-				anim_table[ttable-1].flag = (type16s)(command_table[command_index]-1);
-				command_index++;
-				anim_table[ttable-1].count = (type16s)(command_table[command_index]-1);
-				command_index++;
-
-				/* Workaround for Wonderland "catter" animation */
-				if (v4_id == 0)
-				{
-					if (strcmp(gfx2_name,"catter") == 0)
-					{
-						if (command_index == 96)
-							anim_table[ttable-1].count = 9;
-						if (command_index == 108)
-							anim_table[ttable-1].flag = -1;
-						if (command_index == 156)
-							anim_table[ttable-1].flag = -1;
-					}
-				}
-				break;
-			case 0x02:
-#ifdef LOGGFX_EXT
-				out2("Animate: %d\n", command_table[command_index]);
-#endif
-				pos_table_max = command_table[command_index];
-				pos_table_index = 0;
-				command_index++;
-				break;
-			case 0x03:
-#ifdef LOGGFX_EXT
-				out2("Stop/Repeat Param: %d\n", command_table[command_index]);
-				command_index = -1;
-				return 0;
-#else
-				if (v4_id == 0)
-				{
-					command_index = -1;
-					return 0;
-				}
-				else
-				{
-					command_index = 0;
-					anim_repeat = 1;
-					pos_table_index = -1;
-					pos_table_max = -1;
-					for (j = 0; j < MAX_POSITIONS; j++)
-					{
-						anim_table[j].flag = -1;
-						anim_table[j].count = -1;
-					}
-				}
-				break;
-#endif
-			case 0x04:
-#ifdef LOGGFX_EXT
-				out2("Unknown Command: %d Prop1: %d  Prop2: %d WARNING:not parsed\n", command,
-					command_table[command_index],command_table[command_index+1]);
-#endif
-				command_index += 3;
-				return 0;
-			case 0x05:
-				ttable = next_table;
-				command_index++;
-
-				anim_table[ttable-1].flag = 0;
-				anim_table[ttable-1].count = command_table[command_index];
-
-				pos_table_max = command_table[command_index];
-				pos_table_index = 0;
-				command_index++;
-				command_index++;
-				next_table++;
-				break;
-			default:
-				ms_fatal("unknown animation command");
-				command_index = -1;
-				return 0;
-			}
-		}
+		if (got_anim == 0 && !anim_command())
+			return 0;
 	}
 #ifdef LOGGFX_EXT
 	out2("ms_animate() returning %d frames\n",*count);
@@ -862,27 +973,27 @@ type8 * ms_get_anim_frame(type16s number, type16 * width, type16 * height, type8
 {
 	if (number >= 0)
 	{
-		extract_frame(anim_frame_table + number);
-		*width = anim_frame_table[number].width;
-		*height = anim_frame_table[number].height;
-		*mask = anim_frame_table[number].mask;
-		return gfx_buf;
+		extract_frame(anim.frame_table + number);
+		*width = anim.frame_table[number].width;
+		*height = anim.frame_table[number].height;
+		*mask = anim.frame_table[number].mask;
+		return gfx.buf;
 	}
 	return 0;
 }
 
 type8 ms_anim_is_repeating(void)
 {
-	return anim_repeat;
+	return anim.repeat;
 }
 
 static type16s find_name_in_sndheader(type8s * name)
 {
 	type16s header_pos = 0;
 
-	while (header_pos < snd_hsize)
+	while (header_pos < snd.hsize)
 	{
-		type8s* hname = (type8s*)(snd_hdr + header_pos);
+		type8s* hname = (type8s*)(snd.hdr + header_pos);
 		if (strcmp(hname,name) == 0)
 			return header_pos;
 		header_pos += 18;
@@ -900,20 +1011,20 @@ type8 *sound_extract(type8s * name, type32 * length, type16 * tempo)
 	if (header_pos < 0)
 		return 0;
 
-	*tempo = read_w(snd_hdr + header_pos + 8);
-	offset = read_l(snd_hdr + header_pos + 10);
-	*length = read_l(snd_hdr + header_pos + 14);
+	*tempo = read_w(snd.hdr + header_pos + 8);
+	offset = read_l(snd.hdr + header_pos + 10);
+	*length = read_l(snd.hdr + header_pos + 14);
 
 	if (offset != 0)
 	{
-		if (!snd_buf)
+		if (!snd.buf)
 			return 0;
-		if (ms_stream_seek(&snd_stream, offset) != 0)
+		if (ms_stream_seek(&snd.stream, offset) != 0)
 			return 0;
 		if (*length > MAX_MUSIC_SIZE ||
-			ms_stream_read(&snd_stream, snd_buf, *length) != *length)
+			ms_stream_read(&snd.stream, snd.buf, *length) != *length)
 			return 0;
-		return snd_buf;
+		return snd.buf;
 	}
 	return 0;
 }
