@@ -14,6 +14,9 @@
 #include <sys/stat.h>
 
 #include "loader_internal.h"
+#include "amiga_disk.h"
+#include "st_disk.h"
+#include "mac_disk.h"
 
 /* Growable byte buffer */
 
@@ -98,6 +101,50 @@ int ldr_append_file(struct ldr_buf *b, const char *path)
 		ldr_buf_add(b, chunk, (type32)n);
 	fclose(f);
 	return !b->failed;
+}
+
+/* Disk images */
+
+void ldr_disk_unpack_msa(struct ldr_buf *image)
+{
+	size_t length;
+	type8 *sectors = st_disk_unpack_msa(image->p, image->len, &length);
+
+	if (sectors)
+	{
+		ldr_buf_free(image);
+		ldr_buf_add(image, sectors, length);
+		free(sectors);
+	}
+}
+
+int ldr_disk_valid(int machine, const struct ldr_buf *image)
+{
+	if (machine == MAC)
+		return mac_disk_valid(image->p, image->len);
+	if (machine == ATARI_ST)
+		return st_disk_valid(image->p, image->len);
+	return amiga_disk_valid(image->p, image->len);
+}
+
+type8 *ldr_disk_read(int machine, const struct ldr_buf *image, const char *name,
+	type32 *length)
+{
+	if (machine == MAC)
+		return mac_disk_read(image->p, image->len, name, length);
+	if (machine == ATARI_ST)
+		return st_disk_read(image->p, image->len, name, length);
+	return amiga_disk_read(image->p, image->len, name, length);
+}
+
+int ldr_disk_list(int machine, const struct ldr_buf *image, const char *path,
+	ldr_disk_visitor visit, void *context)
+{
+	if (machine == MAC)
+		return 0;
+	if (machine == ATARI_ST)
+		return st_disk_list(image->p, image->len, path, visit, context);
+	return amiga_disk_list(image->p, image->len, path, visit, context);
 }
 
 void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_buf *gfx,

@@ -32,6 +32,28 @@ void ldr_buf_free(struct ldr_buf *b);
 /* Appends the contents of a file. Returns 0 if it can't be read. */
 int ldr_append_file(struct ldr_buf *b, const char *path);
 
+/* Disk images of the 68000 machines, read with amiga_disk.c, st_disk.c
+   and mac_disk.c: an Amiga .adf, an Atari ST .st (or an .msa, once
+   unpacked), a Macintosh HFS or MFS disk. */
+enum { AMIGA, ATARI_ST, MAC };
+
+/* If the buffer holds an ST .msa, replaces it with the sectors it packs. */
+void ldr_disk_unpack_msa(struct ldr_buf *image);
+
+/* Returns 1 if the image is a disk of that machine that can be read. */
+int ldr_disk_valid(int machine, const struct ldr_buf *image);
+
+/* Reads a file from the disk, as amiga_disk_read() and the others do. */
+type8 *ldr_disk_read(int machine, const struct ldr_buf *image, const char *name,
+	type32 *length);
+
+/* Calls visit() for every entry of a folder of an Amiga or ST disk, as
+   amiga_disk_list() and st_disk_list() do. Returns 0 for a Mac disk. */
+typedef int (*ldr_disk_visitor)(void *context, const char *name,
+	int is_folder, type32 size);
+int ldr_disk_list(int machine, const struct ldr_buf *image, const char *path,
+	ldr_disk_visitor visit, void *context);
+
 /* Hands a built game over: mag, and gfx if have_gfx, else frees gfx. */
 void ldr_set_game(struct ms_loaded_game *game, struct ldr_buf *mag, struct ldr_buf *gfx,
 	int have_gfx, const char *title, const char *ifid);

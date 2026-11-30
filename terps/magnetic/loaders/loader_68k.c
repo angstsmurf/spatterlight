@@ -129,9 +129,7 @@
 #include <string.h>
 #include <sys/stat.h>
 
-#include "amiga_disk.h"
 #include "st_disk.h"
-#include "mac_disk.h"
 #include "loader_internal.h"
 #include "loader_68k.h"
 
@@ -297,16 +295,13 @@ static type8 *disk_read(const struct ldr_buf *disk, const struct amiga_game *g,
 	const char *slash;
 	type8 *p;
 
-	if (g->machine == MAC)
+	if (g->machine != AMIGA)
 		return is_loose(disk) ? loose_read(disk, name, length) :
-			mac_disk_read(disk->p, disk->len, name, length);
-	if (g->machine == ATARI_ST)
-		return is_loose(disk) ? loose_read(disk, name, length) :
-			st_disk_read(disk->p, disk->len, name, length);
-	p = amiga_disk_read(disk->p, disk->len, name, length);
+			ldr_disk_read(g->machine, disk, name, length);
+	p = ldr_disk_read(AMIGA, disk, name, length);
 	/* A cracked disk may have the drawer's files in its root. */
 	if (!p && (slash = strrchr(name, '/')))
-		p = amiga_disk_read(disk->p, disk->len, slash + 1, length);
+		p = ldr_disk_read(AMIGA, disk, slash + 1, length);
 	return p;
 }
 
@@ -502,22 +497,9 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 			disk->failed = 1;
 	}
 	else if (machine == ATARI_ST)
-	{
-		size_t length;
-		type8 *sectors = st_disk_unpack_msa(disk->p, disk->len, &length);
-
-		if (sectors)
-		{
-			ldr_buf_free(disk);
-			memset(disk, 0, sizeof(*disk));
-			ldr_buf_add(disk, sectors, length);
-			free(sectors);
-		}
-	}
-	valid = disk->failed ? 0 :
-		machine == MAC ? is_loose(disk) || mac_disk_valid(disk->p, disk->len) :
-		machine == ATARI_ST ? is_loose(disk) || st_disk_valid(disk->p, disk->len) :
-		amiga_disk_valid(disk->p, disk->len);
+		ldr_disk_unpack_msa(disk);
+	valid = !disk->failed &&
+		((machine != AMIGA && is_loose(disk)) || ldr_disk_valid(machine, disk));
 	if (valid)
 		for (i = 0; i < amiga_game_count; i++)
 			if (amiga_games[i].machine == machine &&

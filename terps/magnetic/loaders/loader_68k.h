@@ -10,7 +10,6 @@
 #include <stddef.h>
 #include "defs.h"
 
-enum { AMIGA, ATARI_ST, MAC };
 enum { PACK_ICE = 2, PACK_MAC };
 
 /* A place in the program that is changed: where, what must be there,

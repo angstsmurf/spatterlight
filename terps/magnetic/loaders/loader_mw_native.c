@@ -54,7 +54,6 @@
 #include "loader_internal.h"
 #include "loader_mw.h"
 #include "amiga_disk.h"
-#include "st_disk.h"
 
 
 static const struct mw_amiga_game
@@ -91,24 +90,25 @@ static int match_name(void *context, const char *name, int is_folder, type32 siz
 	return !search->found;
 }
 
+/* The disks read here are an Amiga's or an ST's. */
+static int machine_of(const struct ldr_buf *disk)
+{
+	return amiga_disk_valid(disk->p, disk->len) ? AMIGA : ATARI_ST;
+}
+
 static int disk_has_file(const struct ldr_buf *disk, const char *name)
 {
 	struct name_search search;
 
 	search.name = name;
 	search.found = 0;
-	if (amiga_disk_valid(disk->p, disk->len))
-		amiga_disk_list(disk->p, disk->len, "", match_name, &search);
-	else
-		st_disk_list(disk->p, disk->len, "", match_name, &search);
+	ldr_disk_list(machine_of(disk), disk, "", match_name, &search);
 	return search.found;
 }
 
 static type8 *disk_read(const struct ldr_buf *disk, const char *name, type32 *length)
 {
-	if (amiga_disk_valid(disk->p, disk->len))
-		return amiga_disk_read(disk->p, disk->len, name, length);
-	return st_disk_read(disk->p, disk->len, name, length);
+	return ldr_disk_read(machine_of(disk), disk, name, length);
 }
 
 static int is_disk_name(const char *path)
@@ -133,19 +133,11 @@ static int read_disk(const char *path, struct ldr_buf *disk)
 		return 0;
 	}
 	if (ldr_has_extension(path, "adf"))
-		ok = disk->len == ADF_SIZE && amiga_disk_valid(disk->p, disk->len);
+		ok = disk->len == ADF_SIZE && ldr_disk_valid(AMIGA, disk);
 	else
 	{
-		size_t length;
-		type8 *sectors = st_disk_unpack_msa(disk->p, disk->len, &length);
-
-		if (sectors)
-		{
-			ldr_buf_free(disk);
-			ldr_buf_add(disk, sectors, length);
-			free(sectors);
-		}
-		ok = !disk->failed && st_disk_valid(disk->p, disk->len);
+		ldr_disk_unpack_msa(disk);
+		ok = !disk->failed && ldr_disk_valid(ATARI_ST, disk);
 	}
 	if (!ok)
 		ldr_buf_free(disk);
