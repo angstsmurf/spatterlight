@@ -41,9 +41,7 @@
 
 #include "defs.h"
 #include "emu_internal.h"
-#ifndef MAGTEST_NO_LOADER
 #include "loaders.h"
-#endif
 
 extern struct ms_hint *hints;
 type32 rand_emu(void);
@@ -57,6 +55,7 @@ static int print_pics = 1;
 
 type8 ms_load_file(type8s *name, type8 *ptr, type16 size)
 {
+	(void)name;
 	if (!save_slot || save_size != size)
 		return 1;
 	memcpy(ptr, save_slot, size);
@@ -65,6 +64,7 @@ type8 ms_load_file(type8s *name, type8 *ptr, type16 size)
 
 type8 ms_save_file(type8s *name, type8 *ptr, type16 size)
 {
+	(void)name;
 	free(save_slot);
 	save_slot = malloc(size);
 	if (!save_slot)
@@ -432,7 +432,16 @@ static int write_file(const char *dir, const char *name, const type8 *p,
 	return 0;
 }
 
-#ifndef MAGTEST_NO_LOADER
+/* The checksum of the map's tables and the title music. */
+static type32 checksum(const type8 *p, type32 n)
+{
+	type32 i, sum = 0;
+
+	for (i = 0; i < n; i++)
+		sum = sum * 31 + p[i];
+	return sum;
+}
+
 /* Writes the title of a game whose title is RGB to dir/name, a PPM. */
 static int write_ppm(const char *dir, const char *name,
                      const struct ms_title_screen *title)
@@ -473,7 +482,7 @@ static void map_check(const struct ms_loaded_game *game)
 	while (game->map_size - pos >= 12)
 	{
 		const type8 *rec = game->map + pos, *data;
-		type32 len, i, sum = 0;
+		type32 len, sum;
 		char name[9];
 
 		memcpy(name, rec, 8);
@@ -481,8 +490,7 @@ static void map_check(const struct ms_loaded_game *game)
 		data = ms_map_table(game->map, game->map_size, name, &len);
 		if (!data)
 			break;
-		for (i = 0; i < len; i++)
-			sum = sum * 31 + data[i];
+		sum = checksum(data, len);
 		printf("map %s: %lu bytes, %08lx\n", name, (unsigned long)len,
 		       (unsigned long)(sum & 0xffffffff));
 		pos += 12 + ((type32)rec[8] << 24 | (type32)rec[9] << 16 |
@@ -533,36 +541,43 @@ static void hotspot_check(const struct ms_loaded_game *game)
 		pos += 12 + ((type32)rec[8] << 24 | (type32)rec[9] << 16 | (type32)rec[10] << 8 | rec[11]);
 	}
 }
-#endif
 
-int main(int argc, char **argv)
+struct options
 {
-	const char *files[3] = {NULL, NULL, NULL}, *orig = NULL, *dump = NULL;
-	int i, nfiles = 0, gfxcheck = 0, showhints = 0, mem = 0, hotspots = 0;
-	unsigned long seed = 1234;
-	type8 status;
+	const char *files[3], *orig, *dump;
+	int gfxcheck, showhints, mem, hotspots;
+	unsigned long seed;
+};
 
+/* Reads the options into o, and the ones that are about the front end's
+   stubs into their statics. Returns -1 to go on, or the exit status: 2 for
+   a usage error, and --identify's answer. */
+static int parse_args(int argc, char **argv, struct options *o)
+{
+	int i, nfiles = 0;
+
+	memset(o, 0, sizeof(*o));
+	o->seed = 1234;
 	for (i = 1; i < argc; i++)
 	{
 		if (!strcmp(argv[i], "--seed") && i + 1 < argc)
-			seed = strtoul(argv[++i], NULL, 10);
+			o->seed = strtoul(argv[++i], NULL, 10);
 		else if (!strcmp(argv[i], "--gfxcheck"))
-			gfxcheck = 1;
+			o->gfxcheck = 1;
 		else if (!strcmp(argv[i], "--exits"))
 			print_exits = 1;
 		else if (!strcmp(argv[i], "--items"))
 			print_items = 1;
 		else if (!strcmp(argv[i], "--hotspots"))
-			hotspots = 1;
+			o->hotspots = 1;
 		else if (!strcmp(argv[i], "--gfx-off"))
 			ms_graphics_at_start = 0;
 		else if (!strcmp(argv[i], "--mem"))
-			mem = 1;
+			o->mem = 1;
 		else if (!strcmp(argv[i], "--hints"))
-			showhints = 1;
+			o->showhints = 1;
 		else if (!strcmp(argv[i], "--orig") && i + 1 < argc)
-			orig = argv[++i];
-#ifndef MAGTEST_NO_LOADER
+			o->orig = argv[++i];
 		else if (!strcmp(argv[i], "--identify") && i + 1 < argc)
 		{
 			char ifid[32], path[1024];
@@ -575,110 +590,146 @@ int main(int argc, char **argv)
 			printf("%s %s\n", ifid, path);
 			return 0;
 		}
-#endif
 		else if (!strcmp(argv[i], "--dump") && i + 1 < argc)
-			dump = argv[++i];
+			o->dump = argv[++i];
 		else if (nfiles < 3)
-			files[nfiles++] = argv[i];
+			o->files[nfiles++] = argv[i];
 	}
-	if (!orig && !files[0])
+	if (!o->orig && !o->files[0])
 	{
 		fprintf(stderr, "usage: magtest [--gfxcheck] [--hints] [--seed N] "
 		        "(game.mag [gfx [hnt]] | --orig PATH [--dump DIR])\n");
 		return 2;
 	}
+	return -1;
+}
 
-#ifndef MAGTEST_NO_LOADER
-	if (orig)
+/* With --gfxcheck, prints checksums of the title picture and the title
+   music of a game that has them; with --dump, writes them as title.ppm and
+   title.wav. Returns nonzero if a file can't be written. */
+static int title_check(const struct options *o, const struct ms_loaded_game *game)
+{
+	if (game->title_screen.rgb && (o->gfxcheck || o->dump))
 	{
-		struct ms_loaded_game game;
-		char err[256];
+		type32 n = (type32)game->title_screen.width *
+		           game->title_screen.height, k;
+		type32 sum = 0;
 
-		if (!ms_load_original(orig, &game, err, sizeof(err)))
-		{
-			fprintf(stderr, "load failed: %s\n", err);
+		/* Like checksum(), of the pixels rather than their bytes. */
+		for (k = 0; k < n; k++)
+			sum = sum * 31 + game->title_screen.rgb[k];
+		if (o->gfxcheck)
+			printf("title %ux%u rgb %08lx\n", game->title_screen.width,
+			       game->title_screen.height, (unsigned long)(sum & 0xffffffff));
+		if (o->dump && write_ppm(o->dump, "title.ppm", &game->title_screen))
 			return 1;
-		}
-		if (dump && (write_file(dump, "game.mag", game.mag, game.mag_size) ||
-		             write_file(dump, "game.gfx", game.gfx, game.gfx_size) ||
-		             write_file(dump, "game.hnt", game.hnt, game.hnt_size) ||
-		             write_file(dump, "game.snd", game.snd, game.snd_size)))
+	}
+	if (game->title_tune.disk && (o->gfxcheck || o->dump))
+	{
+		type32 length, repeat;
+		type8 *wav = ms_title_music(&game->title_tune, &length, &repeat);
+		int failed = 0;
+
+		if (o->gfxcheck)
+			printf("title music %u bytes, repeats from %u, %08lx\n",
+			       length, repeat,
+			       (unsigned long)(checksum(wav, length) & 0xffffffff));
+		if (o->dump && wav && write_file(o->dump, "title.wav", wav, length))
+			failed = 1;
+		free(wav);
+		if (failed)
 			return 1;
-		if (game.title_screen.rgb && (gfxcheck || dump))
-		{
-			type32 n = (type32)game.title_screen.width *
-			           game.title_screen.height, k;
-			type32 sum = 0;
+	}
+	return 0;
+}
 
-			for (k = 0; k < n; k++)
-				sum = sum * 31 + game.title_screen.rgb[k];
-			if (gfxcheck)
-				printf("title %ux%u rgb %08lx\n", game.title_screen.width,
-				       game.title_screen.height, (unsigned long)(sum & 0xffffffff));
-			if (dump && write_ppm(dump, "title.ppm", &game.title_screen))
-				return 1;
-		}
-		if (game.title_tune.disk && (gfxcheck || dump))
-		{
-			type32 length, repeat, k, sum = 0;
-			type8 *wav = ms_title_music(&game.title_tune, &length, &repeat);
+/* --orig: loads the original media, dumps and checks what --dump,
+   --gfxcheck and --hotspots ask for, and starts the game unless it was
+   --hotspots. Returns -1 to go on with *status set, or the exit status. */
+static int init_from_original(const struct options *o, type8 *status)
+{
+	struct ms_loaded_game game;
+	char err[256];
 
-			for (k = 0; k < length; k++)
-				sum = sum * 31 + wav[k];
-			if (gfxcheck)
-				printf("title music %u bytes, repeats from %u, %08lx\n",
-				       length, repeat, (unsigned long)(sum & 0xffffffff));
-			if (dump && wav && write_file(dump, "title.wav", wav, length))
-				return 1;
-			free(wav);
-		}
-		if (hotspots)
-		{
-			hotspot_check(&game);
-			map_check(&game);
-			ms_free_loaded_game(&game);
-			return 0;
-		}
-		status = ms_init_mem(game.mag, game.mag_size, game.gfx, game.gfx_size,
-		                     game.hnt, game.hnt_size, game.snd, game.snd_size);
+	if (!ms_load_original(o->orig, &game, err, sizeof(err)))
+	{
+		fprintf(stderr, "load failed: %s\n", err);
+		return 1;
+	}
+	if (o->dump && (write_file(o->dump, "game.mag", game.mag, game.mag_size) ||
+	                write_file(o->dump, "game.gfx", game.gfx, game.gfx_size) ||
+	                write_file(o->dump, "game.hnt", game.hnt, game.hnt_size) ||
+	                write_file(o->dump, "game.snd", game.snd, game.snd_size)))
+		return 1;
+	if (title_check(o, &game))
+		return 1;
+	if (o->hotspots)
+	{
+		hotspot_check(&game);
+		map_check(&game);
 		ms_free_loaded_game(&game);
+		return 0;
 	}
-	else
-#endif
-#ifndef MAGTEST_NO_MEM
-	if (mem)
-	{
-		type8 *b[3];
-		type32 n[3];
+	*status = ms_init_mem(game.mag, game.mag_size, game.gfx, game.gfx_size,
+	                      game.hnt, game.hnt_size, game.snd, game.snd_size);
+	ms_free_loaded_game(&game);
+	return -1;
+}
 
-		for (i = 0; i < 3; i++)
-			b[i] = read_file(files[i], &n[i]);
-		status = ms_init_mem(b[0], n[0], b[1], n[1], b[2], n[2], NULL, 0);
-		for (i = 0; i < 3; i++)
-			free(b[i]);
+/* --mem: reads the files given and starts the game from memory. */
+static type8 init_from_memory(const struct options *o)
+{
+	type8 *b[3], status;
+	type32 n[3];
+	int i;
+
+	for (i = 0; i < 3; i++)
+		b[i] = read_file(o->files[i], &n[i]);
+	status = ms_init_mem(b[0], n[0], b[1], n[1], b[2], n[2], NULL, 0);
+	for (i = 0; i < 3; i++)
+		free(b[i]);
+	return status;
+}
+
+int main(int argc, char **argv)
+{
+	struct options o;
+	type8 status;
+	int rv;
+
+	rv = parse_args(argc, argv, &o);
+	if (rv >= 0)
+		return rv;
+
+	if (o.orig)
+	{
+		rv = init_from_original(&o, &status);
+		if (rv >= 0)
+			return rv;
 	}
+	else if (o.mem)
+		status = init_from_memory(&o);
 	else
-#endif
-		status = ms_init((type8s *)files[0], (type8s *)files[1],
-		                 (type8s *)files[2], NULL);
+		status = ms_init((type8s *)o.files[0], (type8s *)o.files[1],
+		                 (type8s *)o.files[2], NULL);
 
 	if (!status)
 	{
 		fprintf(stderr, "ms_init failed\n");
 		return 1;
 	}
-	if (gfxcheck || showhints)
+	if (o.gfxcheck || o.showhints)
 	{
-		int rv = 0;
-		if (gfxcheck)
+		rv = 0;
+		if (o.gfxcheck)
 			rv = gfx_check();
-		if (showhints)
+		if (o.showhints)
 			print_hints();
 		ms_freemem();
 		return rv;
 	}
 
-	ms_seed(seed);
+	ms_seed(o.seed);
 	while (ms_rungame())
 		;
 	ms_freemem();
