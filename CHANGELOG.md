@@ -40,6 +40,9 @@
 ### TADS
 - A damaged TADS 3 game file or saved game can no longer make the interpreter write outside its memory while it loads code that the game compiled while running. It reports the file as invalid instead. From TADS Runner.
 
+### UnQuill
+- ZX Spectrum games show their user-defined graphics and the block graphics in the text, drawn in the text's colour, where they printed question marks: *The Boggit* writes DELTA 4 and the first letters of its authors' names with them. The © and £ signs print as themselves.
+
 ### General
 - Text now flows beside a margin image drawn right after a flow break, instead of running underneath it.
 - Command-O no longer brings forward a file dialog or an old panel whose buttons do nothing. It reuses only an Open Game panel that is showing.

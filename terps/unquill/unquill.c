@@ -1135,6 +1135,16 @@ static int    status_capture = 0;
 static char  *capbuf = NULL;
 static size_t caplen = 0, capcap = 0;
 
+/* A graphics character is kept in capbuf as CAP_GLYPH and its code. A text
+ * grid can't show pictures, so a description with any is printed in the
+ * buffer instead, the grid shut to no rows: The Boggit's opening screen, its
+ * location 0, is one. As the grid is redrawn every turn, the description is
+ * printed only when it isn't the one printed so last. */
+#define CAP_GLYPH '\x01'
+static int    cap_glyphs = 0;
+static char  *glyph_desc = NULL;	/* the description last printed so */
+static size_t glyph_desc_len = 0;
+
 static void cap_putc(char c)
 {
     if (caplen + 1 >= capcap)
@@ -1172,7 +1182,43 @@ void put_str(char *s)
 void status_begin(void)
 {
     caplen = 0;
+    cap_glyphs = 0;
     status_capture = 1;
+}
+
+/* Print the captured description, with its graphics characters, in the
+ * buffer, and shut the grid. */
+static void status_print_with_glyphs(void)
+{
+    size_t i;
+
+    if (statuswin)
+    {
+	glk_window_set_arrangement(glk_window_get_parent(statuswin),
+				   winmethod_Above | winmethod_Fixed, 0, statuswin);
+	glk_window_clear(statuswin);
+    }
+    if (glyph_desc && glyph_desc_len == caplen
+	&& memcmp(glyph_desc, capbuf, caplen) == 0)
+	return;
+    free(glyph_desc);
+    glyph_desc = malloc(caplen);
+    glyph_desc_len = glyph_desc ? caplen : 0;
+    if (glyph_desc)
+	memcpy(glyph_desc, capbuf, caplen);
+
+    glk_set_window(mainwin);
+    for (i = 0; i < caplen; i++)
+    {
+	if (capbuf[i] == CAP_GLYPH && i + 1 < caplen)
+	{
+	    i++;
+	    if (!draw_glyph((uchar)capbuf[i]))
+		glk_put_char('?');
+	}
+	else
+	    glk_put_char((uchar)capbuf[i]);
+    }
 }
 
 /* Greedy word-wrap of text[0..len) to `width` columns, returning a malloc'd
@@ -1302,7 +1348,7 @@ static int status_render(void)
     char **lines;
     int    nlines = 0, row;
 
-    if (!statuswin || !capbuf || caplen == 0)
+    if (!statuswin || !capbuf || caplen == 0 || cap_glyphs)
 	return 0;
 
     glk_window_get_size(statuswin, &width, &height);
@@ -1390,6 +1436,14 @@ void status_end(void)
 	return;
     }
 
+    if (cap_glyphs)
+    {
+	status_print_with_glyphs();
+	return;
+    }
+    free(glyph_desc);
+    glyph_desc = NULL;
+    glyph_desc_len = 0;
     status_render();
 }
 
@@ -1401,6 +1455,223 @@ static void status_relayout(void)
 {
     status_render();
 }
+
+/* --- Graphics characters as inline pictures ----------------------------- *
+ * The Spectrum prints 128-143 as the ROM's block graphics, quarters of a
+ * cell, and 144-164 as user-defined graphics: 8x8 glyphs the game defines,
+ * eight bytes each from the address in the UDG system variable (23675), top
+ * row first, bit 7 leftmost. The Boggit writes its authors' logo and the
+ * first letters of their names with them.
+ *
+ * Glk draws pictures from files, so each glyph is written as a TIFF, the
+ * first time it is wanted, to the end of one temporary file that is kept for
+ * the session, and drawn inline in the text: the set pixels in the text's
+ * colour, the rest transparent, a square as tall as the font is big. */
+
+#ifdef SPATTERLIGHT
+
+#include "gi_blorb.h"
+
+glui32 gli_add_resource_from_path(glui32 usage, const char *path,
+				  glui32 offset, glui32 length);
+int mkstemps(char *template, int suffixlen);	/* hidden by _POSIX_SOURCE */
+
+#define GLYPH_FIRST   128
+#define GLYPH_COUNT   (165 - GLYPH_FIRST)
+#define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
+#define GLYPH_SIDE    (8 * GLYPH_SCALE)
+#define UDG_POINTER   23675
+
+static char   glyph_path[1024];
+static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
+static glui32 glyph_colour = 0xFFFFFFFF;	/* the text colour they were made in */
+
+/* The eight rows of a graphics character's glyph. */
+static void glyph_rows(uchar ch, uchar rows[8])
+{
+    int r;
+
+    if (ch < 144)
+    {
+	/* Block graphics: bit 0 top right, 1 top left, 2 bottom right,
+	 * 3 bottom left. */
+	int b = ch - 128;
+	uchar top = (b & 2 ? 0xF0 : 0) | (b & 1 ? 0x0F : 0);
+	uchar bottom = (b & 8 ? 0xF0 : 0) | (b & 4 ? 0x0F : 0);
+	for (r = 0; r < 8; r++)
+	    rows[r] = r < 4 ? top : bottom;
+	return;
+    }
+    for (r = 0; r < 8; r++)
+	rows[r] = zmem(zword(UDG_POINTER) + (ch - 144) * 8 + r);
+}
+
+static void put16(uchar *p, unsigned v) { p[0] = v & 0xFF; p[1] = v >> 8; }
+static void put32(uchar *p, glui32 v)
+{
+    put16(p, v & 0xFFFF);
+    put16(p + 2, v >> 16);
+}
+
+/* Append a glyph to the temporary file as an uncompressed RGBA TIFF.
+ * Returns where it starts and its length, or 0. */
+static int glyph_write(const uchar rows[8], glui32 colour,
+		       glui32 *offset, glui32 *length)
+{
+    enum { ENTRIES = 11, IFD = 8, BPS = IFD + 2 + ENTRIES * 12 + 4,
+	   PIXELS = BPS + 8, SIZE = PIXELS + GLYPH_SIDE * GLYPH_SIDE * 4 };
+    static const unsigned tags[ENTRIES][3] = {	/* tag, type, value */
+	{ 256, 3, GLYPH_SIDE },		/* width */
+	{ 257, 3, GLYPH_SIDE },		/* height */
+	{ 258, 3, BPS },		/* bits per sample: 4 SHORTs, at BPS */
+	{ 259, 3, 1 },			/* no compression */
+	{ 262, 3, 2 },			/* RGB */
+	{ 273, 4, PIXELS },		/* the one strip */
+	{ 277, 3, 4 },			/* samples per pixel */
+	{ 278, 3, GLYPH_SIDE },		/* rows per strip */
+	{ 279, 4, GLYPH_SIDE * GLYPH_SIDE * 4 },
+	{ 284, 3, 1 },			/* interleaved */
+	{ 338, 3, 2 },			/* the fourth sample is alpha */
+    };
+    uchar *tiff, *e, *px;
+    FILE *stream;
+    long start;
+    int i, x, y;
+
+    if (!glyph_path[0])
+    {
+	const char *folder = getenv("TMPDIR");
+	int fd;
+
+	if (!folder || !folder[0])
+	    folder = "/tmp";
+	if (strlen(folder) + 32 > sizeof(glyph_path))
+	    return 0;
+	strcpy(glyph_path, folder);
+	if (folder[strlen(folder) - 1] != '/')
+	    strcat(glyph_path, "/");
+	strcat(glyph_path, "unquillglyphsXXXXXX.tiff");
+	fd = mkstemps(glyph_path, 5);
+	if (fd < 0)
+	{
+	    glyph_path[0] = '\0';
+	    return 0;
+	}
+	close(fd);
+    }
+
+    tiff = calloc(1, SIZE);
+    if (!tiff)
+	return 0;
+    tiff[0] = tiff[1] = 'I';		/* little-endian */
+    put16(tiff + 2, 42);
+    put32(tiff + 4, IFD);
+    put16(tiff + IFD, ENTRIES);
+    for (i = 0; i < ENTRIES; i++)
+    {
+	e = tiff + IFD + 2 + i * 12;
+	put16(e, tags[i][0]);
+	put16(e + 2, tags[i][1]);
+	put32(e + 4, tags[i][0] == 258 ? 4 : 1);
+	if (tags[i][1] == 3 && tags[i][0] != 258)
+	    put16(e + 8, tags[i][2]);
+	else
+	    put32(e + 8, tags[i][2]);
+    }
+    for (i = 0; i < 4; i++)
+	put16(tiff + BPS + 2 * i, 8);
+
+    px = tiff + PIXELS;
+    for (y = 0; y < GLYPH_SIDE; y++)
+	for (x = 0; x < GLYPH_SIDE; x++, px += 4)
+	    if (rows[y / GLYPH_SCALE] & (0x80 >> (x / GLYPH_SCALE)))
+	    {
+		px[0] = (colour >> 16) & 0xFF;
+		px[1] = (colour >> 8) & 0xFF;
+		px[2] = colour & 0xFF;
+		px[3] = 0xFF;
+	    }
+
+    stream = fopen(glyph_path, "ab");
+    if (!stream)
+    {
+	free(tiff);
+	return 0;
+    }
+    fseek(stream, 0, SEEK_END);
+    start = ftell(stream);
+    i = start >= 0 && fwrite(tiff, 1, SIZE, stream) == SIZE;
+    free(tiff);
+    if (fclose(stream) != 0 || !i)
+	return 0;
+    *offset = (glui32)start;
+    *length = SIZE;
+    return 1;
+}
+
+int glyph_drawable(uchar ch)
+{
+    if (arch != ARCH_SPECTRUM || ch < GLYPH_FIRST || ch >= GLYPH_FIRST + GLYPH_COUNT
+	|| !mainwin || !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
+	return 0;
+    return ch < 144 || zword(UDG_POINTER) >= 0x5C00;
+}
+
+int draw_glyph(uchar ch)
+{
+    glui32 colour = 0, size = 0, offset, length, side;
+    uchar rows[8];
+    int i = ch - GLYPH_FIRST;
+
+    if (!glyph_drawable(ch))
+	return 0;
+
+    /* Made again in the text's colour when that changes (a theme switch). */
+    if (!glk_style_measure(mainwin, style_Normal, stylehint_TextColor, &colour))
+	colour = 0;
+    if (colour != glyph_colour)
+    {
+	memset(glyph_image, 0, sizeof(glyph_image));
+	glyph_colour = colour;
+    }
+    if (!glyph_image[i])
+    {
+	glyph_rows(ch, rows);
+	if (!glyph_write(rows, colour, &offset, &length))
+	    return 0;
+	glyph_image[i] = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+						    offset, length);
+	if (!glyph_image[i])
+	    return 0;
+    }
+
+    if (!glk_style_measure(mainwin, style_Normal, stylehint_Size, &size)
+	|| size == 0 || size > 200)
+	size = 14;
+    side = size;
+    return glk_image_draw_scaled(mainwin, glyph_image[i],
+				 imagealign_InlineCenter, 0, side, side) != 0;
+}
+
+#else
+
+int glyph_drawable(uchar ch)
+{
+    (void)ch;
+    return 0;
+}
+
+int draw_glyph(uchar ch)
+{
+    (void)ch;
+    return 0;
+}
+
+#endif
+
+/* What opch32() last printed: a space, and how many line feeds in a row. */
+static int op_space = 0;
+static int op_linefeed = 0;
 
 /* Output a character, assuming 32-column screen */
 void opch32(char ch)
@@ -1415,8 +1686,8 @@ void opch32(char ch)
     
 #else // reformatted ...
     
-    static int space = 0;
-    static int linefeed = 0;
+    int space = op_space;
+    int linefeed = op_linefeed;
     
     /* inhibit multiple spaces and linefeeds and spaces at the beginning of a line */
     if (!(space && ch == ' ') && !(linefeed && ch == '\n') && !(xpos == 0 && ch == ' '))
@@ -1458,8 +1729,38 @@ void opch32(char ch)
 	linefeed = 0;
 	xpos++;
     }
+    op_space = space;
+    op_linefeed = linefeed;
     
 #endif
+}
+
+/* Output a Spectrum graphics character: one of the ROM's block graphics
+ * (128-143) or a user-defined graphic (144-164), drawn inline as a picture of
+ * its 8x8 glyph where pictures can go, else a '?'. It takes a column as any
+ * character does. */
+void opgfx(uchar ch)
+{
+    if (status_capture && glyph_drawable(ch))
+    {
+	cap_putc(CAP_GLYPH);
+	cap_putc((char)ch);
+	cap_glyphs = 1;
+    }
+    else if (status_capture || !draw_glyph(ch))
+    {
+	opch32('?');
+	return;
+    }
+    op_space = 0;
+    op_linefeed = 0;
+    if (xpos == 31)
+    {
+	put_ch(' ');	/* the line wraps here, as opch32() does it */
+	xpos = 0;
+    }
+    else
+	xpos++;
 }
 
 /* Set once the player has pressed a key during a pause, to skip the rest of a
