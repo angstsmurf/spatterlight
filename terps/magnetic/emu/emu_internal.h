@@ -1,8 +1,11 @@
 /*
  * emu_internal.h -- what the parts of the interpreter share: emu.c (the
- * upstream interpreter of the games' own code), emu_items.c (the item
- * windows and requests to the game), emu_undo.c (undo) and emu_native.c
- * (games in 68000 machine code). Nothing outside these files includes it.
+ * interpreter of the games' own code), emu_text.c (the game's text),
+ * emu_parser.c (the calls of line A: input, the dictionary, command
+ * packets), emu_items.c (the item windows and requests to the game),
+ * emu_undo.c (undo) and emu_native.c (games in 68000 machine code), with
+ * emu_load.c, emu_media.c and emu_hints.c. Nothing outside these files
+ * and test/magtest.c includes it.
  */
 
 #ifndef EMU_INTERNAL_H
@@ -59,6 +62,10 @@ struct emu_game
 	type32 dict_length;
 	/* The object property table, as the game gives it with line A */
 	type16 properties, fp_size;
+	/* The tables line A 0xA0FD gives: the shortcut routine and the
+	   table of line F shortcuts (fl_tab, of fl_size entries) that
+	   emu.c's ops_f0_ff jumps through, and fp_tab of do_findprop */
+	type16 fl_sub, fl_tab, fl_size, fp_tab;
 };
 
 /* emu.c: what the front end was told of the player's room */
@@ -97,6 +104,8 @@ enum
 };
 enum { SIZE_BYTE, SIZE_WORD, SIZE_LONG };
 
+type8 *effective(type32 ptr);
+type32 pop(void);
 type32 read_reg(int i, int s);
 void write_reg(int i, int s, type32 val);
 void char_out(type8 c);
@@ -106,6 +115,8 @@ void output_number(type16 number);
 void char_out_reset(void);
 void undo_report(type8 done);
 void command_packet(type32 a1reg);
+/* emu_parser.c: the call (0xdd-0xff) of the line A instruction 0xA0nn */
+void do_line_a(type8 call);
 
 /* emu_items.c */
 extern type8 item_stale;

@@ -7,7 +7,10 @@ of Gargoyle.
 What is built (by the Xcode project, and by `test/Makefile` for the
 headless tests):
 
-- `emu/emu.c`: the upstream interpreter of the games' own code.
+- `emu/emu.c`: the interpreter of the games' own code (memory,
+  registers, the instructions). `emu_text.c` (decoding and writing the
+  game's text), `emu_parser.c` (the game's calls to the interpreter:
+  input, the dictionary, Magnetic Windows command packets),
   `emu_load.c` (loading a game), `emu_media.c` (pictures, animations and
   music), `emu_hints.c` (hints), `emu_items.c` (the item windows and
   requests to the game), `emu_undo.c` (undo) and `emu_native.c` (games in
