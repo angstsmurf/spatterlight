@@ -483,6 +483,16 @@ marked *(unverified)* are guesses to be checked first.
       bytes per plane. `--gfxcheck` prints a `title WxH rgb HASH` line.
       Checked against the earlier Python renders, pixel for pixel, and
       through `mapdrive.py`; not compared with an Amiga.
+    - **MS-DOS title pictures, done 2026-11-30**: the five older DOS
+      releases (The Pawn, Guild, Jinxter, Corruption, Fish!) keep their
+      cover as picture 30 of `DISK1.PIX`, which the program shows before
+      the game until a key is pressed (seen in DOSBox-X for Corruption)
+      and the game never asks for; `loader_msdos.c` now hands it on as
+      the title picture. DOS Wonderland's `GAME.EXE` shows `TITLE.VGA`
+      first: 320x200 chunky pixels after big-endian width and height, a
+      byte 0xff and a palette of 256 RGB triples of 8 bits.
+      `loader_mw.c` reads it, rows doubled, as an RGB title like the
+      Amiga's. The DOS Collection has no title file. Not tried in the app.
   - **Done 2026-11-28 for Jinxter 1.2, Macintosh** (same loader; HFS
     images through `mac_disk.c`, or a loose `jinxter.ovr` with
     `jinxter.pic` beside it): the program is in `jinxter.ovr` behind a

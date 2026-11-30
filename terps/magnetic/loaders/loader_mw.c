@@ -26,6 +26,11 @@
  * the still version of an animated picture, and a capitalised name is the
  * EGA version, which is left out.
  *
+ * Wonderland's folder also has TITLE.VGA, the picture GAME.EXE shows before
+ * the game (TITLE.EGA for EGA, left out): width and height (320, 200) as
+ * big-endian u16s, a byte 0xff, a palette of 256 RGB triples of 8 bits and
+ * the pixels, one byte each, row by row.
+ *
  * The Amiga and Atari ST releases hold the same sets on their disks; their
  * loader is in loader_mw_native.c.
  */
@@ -36,6 +41,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <strings.h>
 #include <sys/stat.h>
 
 #include "loader_internal.h"
@@ -942,6 +948,59 @@ static int resolve_set(const char *path, char **dir, char *prefix, char *err, si
 	return result;
 }
 
+/* Reads the title picture of TITLE.VGA in dir, if there is one, into
+   title: as RGB with each row twice, since the struct's pixels are as
+   wide as two rows are high and VGA's 320x200 ones are about square. */
+static void read_title(const char *dir, struct ms_title_screen *title)
+{
+	enum { WIDTH = 320, HEIGHT = 200, HEADER = 5, PALETTE = 768 };
+	struct ldr_buf b = {0, 0, 0, 0};
+	char *path = 0;
+	DIR *d;
+	struct dirent *de;
+	unsigned int *rgb;
+	size_t x, y;
+
+	if (!(d = opendir(dir)))
+		return;
+	while (!path && (de = readdir(d)))
+	{
+		if (!strcasecmp(de->d_name, "TITLE.VGA"))
+		{
+			size_t len = strlen(dir) + strlen(de->d_name) + 2;
+
+			if ((path = malloc(len)))
+				snprintf(path, len, "%s/%s", dir, de->d_name);
+		}
+	}
+	closedir(d);
+	if (!path)
+		return;
+	if (!ldr_read_file(path, HEADER + PALETTE + WIDTH * HEIGHT,
+			HEADER + PALETTE + WIDTH * HEIGHT, &b) ||
+		(b.p[0] << 8 | b.p[1]) != WIDTH || (b.p[2] << 8 | b.p[3]) != HEIGHT ||
+		!(rgb = malloc(sizeof(*rgb) * WIDTH * HEIGHT * 2)))
+	{
+		ldr_buf_free(&b);
+		free(path);
+		return;
+	}
+	for (y = 0; y < HEIGHT; y++)
+		for (x = 0; x < WIDTH; x++)
+		{
+			const type8 *c = b.p + HEADER + 3 * b.p[HEADER + PALETTE + y * WIDTH + x];
+			unsigned int color = (unsigned int)c[0] << 16 | (unsigned int)c[1] << 8 | c[2];
+
+			rgb[(2 * y) * WIDTH + x] = color;
+			rgb[(2 * y + 1) * WIDTH + x] = color;
+		}
+	title->rgb = rgb;
+	title->width = WIDTH;
+	title->height = 2 * HEIGHT;
+	ldr_buf_free(&b);
+	free(path);
+}
+
 static int mw_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
@@ -990,6 +1049,7 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 		mw_rset_free(&shell);
 	}
 	mw_rset_free(&r);
+	read_title(dir, &game->title_screen);
 	free(dir);
 
 	game->mag = mag.p;

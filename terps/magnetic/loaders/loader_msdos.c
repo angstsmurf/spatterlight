@@ -13,6 +13,8 @@
  *   3  first string section
  *   4  picture index: 32 little-endian offsets into DISK1.PIX, then 32
  *      into DISK2.PIX. -1 marks a picture that is not in that file.
+ *      Picture 30 is the cover, which the program shows before the game
+ *      until a key is pressed; the game never asks for it.
  *
  * The story becomes a .mag file as XtractPC (Niclas Karlsson and David
  * Kinder) builds it, with its password protection and Jinxter patches
@@ -509,15 +511,23 @@ static int decode_picture(const type8 *data, type32 len, struct ldr_picture *pic
 	return 1;
 }
 
+/* The picture each game's program shows before the game starts and waits
+   for a key: the cover. The game never asks for it. */
+#define TITLE_SLOT 30
+
 /* Builds a MaPi file: "MaPi", the file size, an offset for each of the 32
    picture numbers and a zero, then the pictures. A number without a
-   picture gets a single black pixel, since the emulator doesn't check. */
-static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out)
+   picture gets a single black pixel, since the emulator doesn't check.
+   *has_title is set to whether TITLE_SLOT has a picture. */
+static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out,
+	int *has_title)
 {
 	struct ldr_buf index = {0, 0, 0, 0}, disk[2] = {{0, 0, 0, 0}, {0, 0, 0, 0}};
 	char *path;
 	type32 slot, i, pictures = 0;
 	int title_at_start = 1;
+
+	*has_title = 0;
 
 	if (!(path = find_file(dir, prefix, '4')) || !ldr_append_file(&index, path) ||
 		index.len < PIC_SLOTS * 8)
@@ -534,7 +544,7 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out)
 			free(path);
 		}
 
-	/* The Guild of Thieves' title picture, number 30, is the first one in
+	/* The Guild of Thieves' title picture is the first one in
 	   DISK1.PIX but has no index entry. */
 	for (slot = 0; slot < PIC_SLOTS; slot++)
 		if (le32(index.p + 4 * slot) == 0)
@@ -552,7 +562,7 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out)
 		{
 			type32 offset = le32(index.p + 4 * (slot + PIC_SLOTS * i));
 
-			if (offset == 0xFFFFFFFF && slot == 30 && i == 0 && title_at_start &&
+			if (offset == 0xFFFFFFFF && slot == TITLE_SLOT && i == 0 && title_at_start &&
 				le32(index.p + 4 * (slot + PIC_SLOTS)) == 0xFFFFFFFF)
 				offset = 0;
 			if (offset < disk[i].len)
@@ -564,6 +574,8 @@ static int build_gfx(const char *dir, const char *prefix, struct ldr_buf *out)
 			ldr_add_mapi_picture(out, &pic);
 			free(pic.pixels);
 			pictures++;
+			if (slot == TITLE_SLOT)
+				*has_title = 1;
 		}
 		else
 		{
@@ -587,6 +599,7 @@ static int msdos_load(const char *path, struct ms_loaded_game *game,
 	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0};
 	const struct dos_game *g;
 	char *dir;
+	int has_title;
 
 	if (!(g = resolve_game(path, &dir)))
 		return -1;
@@ -596,8 +609,14 @@ static int msdos_load(const char *path, struct ms_loaded_game *game,
 		free(dir);
 		return 0;
 	}
-	ldr_set_game(game, &mag, &gfx, build_gfx(dir, g->prefix, &gfx), g->title, g->ifid);
+	ldr_set_game(game, &mag, &gfx, build_gfx(dir, g->prefix, &gfx, &has_title),
+		g->title, g->ifid);
 	free(dir);
+	if (game->gfx && has_title)
+	{
+		game->title_screen.has_picture = 1;
+		game->title_screen.picture = TITLE_SLOT;
+	}
 	return 1;
 }
 
