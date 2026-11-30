@@ -1167,8 +1167,8 @@ tracing build of `emu.c`:
       original never loads (see below).
     - `maplca`: "level change actions", per level a list of (action, level)
       pairs ending 0xff, run on the level panes when the player changes
-      level: 1 show, 2 show all but, 3 hide, 4 hide all but, 5 fancy
-      border, 6 thin border, 7 no border, 8 to front, 9 to back.
+      level: 1 show, 2 show all but, 3 hide, 4 hide all but, 5 thin
+      border, 6 fancy border, 7 no border, 8 to front, 9 to back.
       Wonderland: `04 01 ..` on most levels, so level 1 stays up under the
       pane of the current one; `04 02 05 00` on levels 2 and 3, so pane 2
       stays up under pane 3 and level 1 is put away.
@@ -1246,8 +1246,8 @@ tracing build of `emu.c`:
       Fish!.
     - `maplca` matters here. Guild: every level `04 00` and a border for
       itself, so level 0 lies under one pane. Corruption: levels 1 and 2
-      (and 4) stack as fancy panes with level 0 put away; level 3 is a
-      thin pane over level 0. Fish!: levels 0, 1, 2, 3, 5, 13 and 14 are
+      (and 4) stack as thin panes with level 0 put away; level 3 (the car
+      park) is a fancy pane over level 0. Fish!: levels 0, 1, 2, 3, 5, 13 and 14 are
       whole sheets without a border, shown one at a time; the others are
       panes over one of them.
     - Borders (window kinds of the original): fancy = an 11 pixel band of
@@ -1255,6 +1255,13 @@ tracing build of `emu.c`:
       2 pixel shadow right and below. A pane has the thin one until an
       action says otherwise, so Wonderland's panes have it too (they had
       no border here before).
+    - Corrected 2026-11-30: 5 is the thin border and 6 the fancy one, not
+      the other way round. Both the Amiga program (the jump table at
+      0x2c032: case 6 at 0x2c162 passes the five-frame procedure 0x28870
+      with frame type 4) and the DOS Collection's (`GAME.EXE`, the
+      overlay's table at cs 0x3b64:0x47e0) say so, and the DOS Collection
+      draws Corruption's first and second floors thin and the car park
+      fancy.
   - `glk.c`: `gms_map_*`, following the original: every level the player has been
     on has a pane (a blank sheet around its rooms and area names, with its
     border); `maplca` says which are up and how they are stacked, and the

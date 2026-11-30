@@ -36,9 +36,9 @@
              action and a level, ending with 0xff, run when the player
              comes to that level, before its own pane is put up. 1 shows
              the pane of the level named, 2 all but it, 3 hides it, 4 hides
-             all but it; 5 gives it the fancy border (five frames, closer
-             together towards the pane), 6 the thin one (a line with a
-             shadow; what a pane has to begin with), 7 none; 8 puts it in
+             all but it; 5 gives it the thin border (a line with a shadow;
+             what a pane has to begin with), 6 the fancy one (five frames,
+             closer together towards the pane), 7 none; 8 puts it in
              front of the others, 9 behind them. Guild keeps level 0
              without a border under the pane of whichever other level the
              player is on, Wonderland level 1 (and level 2 under level

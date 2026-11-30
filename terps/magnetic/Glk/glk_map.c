@@ -42,7 +42,7 @@ enum {
   /* The level change actions. */
   GMS_MAP_ACTION_SHOW = 1, GMS_MAP_ACTION_SHOW_OTHERS = 2,
   GMS_MAP_ACTION_HIDE = 3, GMS_MAP_ACTION_HIDE_OTHERS = 4,
-  GMS_MAP_ACTION_BORDER_FANCY = 5, GMS_MAP_ACTION_BORDER_THIN = 6,
+  GMS_MAP_ACTION_BORDER_THIN = 5, GMS_MAP_ACTION_BORDER_FANCY = 6,
   GMS_MAP_ACTION_BORDER_NONE = 7,
   GMS_MAP_ACTION_TO_FRONT = 8, GMS_MAP_ACTION_TO_BACK = 9,
 
@@ -849,7 +849,7 @@ gms_map_level_actions (const type8 *levels, int rooms, int room, int level,
       int action = actions[pos], target = actions[pos + 1];
 
       if (target >= GMS_MAP_LEVELS
-          || (borders && (action < GMS_MAP_ACTION_BORDER_FANCY
+          || (borders && (action < GMS_MAP_ACTION_BORDER_THIN
                           || action > GMS_MAP_ACTION_BORDER_NONE)))
         continue;
       switch (action)
@@ -866,8 +866,8 @@ gms_map_level_actions (const type8 *levels, int rooms, int room, int level,
                 gms_map_pane_shown[index] = action == GMS_MAP_ACTION_SHOW_OTHERS;
             }
           break;
-        case GMS_MAP_ACTION_BORDER_FANCY:
         case GMS_MAP_ACTION_BORDER_THIN:
+        case GMS_MAP_ACTION_BORDER_FANCY:
         case GMS_MAP_ACTION_BORDER_NONE:
           if (gms_map_pane_exists (levels, rooms, room, target))
             gms_map_pane_border[target] = action;
