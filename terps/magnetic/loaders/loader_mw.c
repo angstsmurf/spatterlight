@@ -869,6 +869,49 @@ int mw_hints_from_set(const struct rset *r, struct ldr_buf *out)
 	return 0;
 }
 
+/* Hands a built file over to the game, or frees it if building failed
+   or found nothing. */
+void mw_keep(struct ldr_buf *b, type8 **data, type32 *size)
+{
+	if (!b->failed && b->len)
+	{
+		*data = b->p;
+		*size = b->len;
+	}
+	else
+		ldr_buf_free(b);
+}
+
+/*
+ * Builds the pictures, hotspots, map, hints and music of a game from its
+ * resource set r, taking the map, hints and music from the shell set (if
+ * there is one) when r has none, and hands them over to the game.
+ */
+void mw_build_all(const struct rset *r, const struct rset *shell,
+	struct ms_loaded_game *game)
+{
+	struct ldr_buf gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
+	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
+	struct ldr_buf snd = {0, 0, 0, 0};
+
+	mw_build_gfx(r, &gfx);
+	mw_build_hotspots(r, &hot);
+	mw_build_map(r, &map);
+	if (!map.len && shell)
+		mw_build_map(shell, &map);
+	if (!mw_hints_from_set(r, &hnt) && shell)
+		mw_hints_from_set(shell, &hnt);
+	mw_build_snd(r, &snd);
+	if (!snd.len && shell)
+		mw_build_snd(shell, &snd);
+
+	mw_keep(&gfx, &game->gfx, &game->gfx_size);
+	mw_keep(&hnt, &game->hnt, &game->hnt_size);
+	mw_keep(&hot, &game->hot, &game->hot_size);
+	mw_keep(&map, &game->map, &game->map_size);
+	mw_keep(&snd, &game->snd, &game->snd_size);
+}
+
 /* Entry points */
 
 /* For a folder, picks the one set in it that holds a game. Returns -1 if
@@ -1005,13 +1048,11 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
 	struct rset r, shell;
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
-	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
-	struct ldr_buf snd = {0, 0, 0, 0};
+	struct ldr_buf mag = {0, 0, 0, 0};
 	const struct rsc_entry *parts[4];
 	const struct mw_game *g;
 	char *dir, prefix[8];
-	int result;
+	int result, have_shell;
 
 	if ((result = resolve_set(path, &dir, prefix, err, err_size)) != 1)
 		return result;
@@ -1036,59 +1077,17 @@ static int mw_load(const char *path, struct ms_loaded_game *game,
 		free(dir);
 		return 0;
 	}
-	mw_build_gfx(&r, &gfx);
-	mw_build_hotspots(&r, &hot);
-	mw_build_map(&r, &map);
-	mw_build_snd(&r, &snd);
-
 	/* The Collection keeps its hints in the shell. */
-	if (!mw_hints_from_set(&r, &hnt) && prefix[0] &&
-		rset_load(dir, "S", &shell, 0, 0))
-	{
-		mw_hints_from_set(&shell, &hnt);
+	have_shell = prefix[0] && rset_load(dir, "S", &shell, 0, 0);
+	mw_build_all(&r, have_shell ? &shell : 0, game);
+	if (have_shell)
 		mw_rset_free(&shell);
-	}
 	mw_rset_free(&r);
 	read_title(dir, &game->title_screen);
 	free(dir);
 
 	game->mag = mag.p;
 	game->mag_size = mag.len;
-	if (!gfx.failed && gfx.len)
-	{
-		game->gfx = gfx.p;
-		game->gfx_size = gfx.len;
-	}
-	else
-		ldr_buf_free(&gfx);
-	if (!hnt.failed && hnt.len)
-	{
-		game->hnt = hnt.p;
-		game->hnt_size = hnt.len;
-	}
-	else
-		ldr_buf_free(&hnt);
-	if (!hot.failed && hot.len)
-	{
-		game->hot = hot.p;
-		game->hot_size = hot.len;
-	}
-	else
-		ldr_buf_free(&hot);
-	if (!map.failed && map.len)
-	{
-		game->map = map.p;
-		game->map_size = map.len;
-	}
-	else
-		ldr_buf_free(&map);
-	if (!snd.failed && snd.len)
-	{
-		game->snd = snd.p;
-		game->snd_size = snd.len;
-	}
-	else
-		ldr_buf_free(&snd);
 	game->title = g->title;
 	game->ifid = g->ifid;
 	return 1;

@@ -279,17 +279,6 @@ static int build_native_mag(const struct rset *r, const struct rset *shell,
 	return 1;
 }
 
-static void keep(struct ldr_buf *b, type8 **data, type32 *size)
-{
-	if (!b->failed && b->len)
-	{
-		*data = b->p;
-		*size = b->len;
-	}
-	else
-		ldr_buf_free(b);
-}
-
 /* How alike two file names are: the disks of one set are named the same
    but for the number. */
 static size_t name_likeness(const char *a, const char *b)
@@ -425,9 +414,7 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 	char *err, size_t err_size)
 {
 	struct ldr_buf disk, others[4], set = {0, 0, 0, 0}, more = {0, 0, 0, 0};
-	struct ldr_buf mag = {0, 0, 0, 0}, gfx = {0, 0, 0, 0}, hnt = {0, 0, 0, 0};
-	struct ldr_buf hot = {0, 0, 0, 0}, map = {0, 0, 0, 0};
-	struct ldr_buf snd = {0, 0, 0, 0};
+	struct ldr_buf mag = {0, 0, 0, 0};
 	const struct mw_amiga_game *ag;
 	const struct ldr_buf *one = &others[0], *two = &disk;
 	struct rset r, shell;
@@ -534,29 +521,14 @@ static int mw_amiga_load(const char *path, struct ms_loaded_game *game,
 			mw_rset_free(&shell);
 		return 0;
 	}
-	mw_build_gfx(&r, &gfx);
-	mw_build_hotspots(&r, &hot);
-	/* Wonderland's map is with the program, in more1. */
-	mw_build_map(&r, &map);
-	if (!map.len && have_shell)
-		mw_build_map(&shell, &map);
-	/* The hints are with the program. */
-	if (!mw_hints_from_set(&r, &hnt) && have_shell)
-		mw_hints_from_set(&shell, &hnt);
-	mw_build_snd(&r, &snd);
-	if (!snd.len && have_shell)
-		mw_build_snd(&shell, &snd);
+	/* Wonderland's map and hints are with the program, in more1. */
+	mw_build_all(&r, have_shell ? &shell : 0, game);
 	if (have_shell)
 		mw_rset_free(&shell);
 	mw_rset_free(&r);
 
 	game->mag = mag.p;
 	game->mag_size = mag.len;
-	keep(&gfx, &game->gfx, &game->gfx_size);
-	keep(&hnt, &game->hnt, &game->hnt_size);
-	keep(&hot, &game->hot, &game->hot_size);
-	keep(&map, &game->map, &game->map_size);
-	keep(&snd, &game->snd, &game->snd_size);
 	game->title = ag->game->title;
 	game->ifid = ag->game->ifid;
 	return 1;

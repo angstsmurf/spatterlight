@@ -46,5 +46,9 @@ void mw_build_hotspots(const struct rset *r, struct ldr_buf *out);
 void mw_build_map(const struct rset *r, struct ldr_buf *out);
 void mw_build_snd(const struct rset *r, struct ldr_buf *out);
 int mw_hints_from_set(const struct rset *r, struct ldr_buf *out);
+struct ms_loaded_game;
+void mw_keep(struct ldr_buf *b, type8 **data, type32 *size);
+void mw_build_all(const struct rset *r, const struct rset *shell,
+	struct ms_loaded_game *game);
 
 #endif
