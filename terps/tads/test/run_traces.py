@@ -171,8 +171,11 @@ def run_one(terp, path, out, script, timeout, terp_args=()):
     os.makedirs(home)
     started = time.time()
     timeout = max(timeout, PER_COMMAND * len(script))
+    # the game's own folder as well as its HOME, so a file the game writes
+    # by a relative path (debuglog.t3 writes tadslog.txt) goes with it
     trace, rc, err, left = v6trace.run(terp, story, home, list(script),
-                                       timeout=timeout, terp_args=terp_args)
+                                       timeout=timeout, terp_args=terp_args,
+                                       cwd=home)
     lines = join_prints(trace)
     lines.append("=== exit %s, script left: %s" % (rc, left))
     name = trace_name(path)

@@ -146,7 +146,8 @@ SETTINGS = make_settings()
 
 class Driver:
     def __init__(self, terp, game, home, script, tag="", savepath=None,
-                 determinism=1, sa_delays=0, terp_args=(), theme=None):
+                 determinism=1, sa_delays=0, terp_args=(), theme=None,
+                 cwd=None):
         env = dict(os.environ)
         env["HOME"] = home
         self.savepath = savepath
@@ -169,7 +170,7 @@ class Driver:
         self.settings = make_settings(determinism, sa_delays, self.theme)
         self.p = subprocess.Popen([terp, *terp_args, game], stdin=subprocess.PIPE,
                                   stdout=subprocess.PIPE,
-                                  stderr=subprocess.PIPE, env=env)
+                                  stderr=subprocess.PIPE, env=env, cwd=cwd)
         self.script = list(script)
         self.tag = tag
         self.arrange_pending = True

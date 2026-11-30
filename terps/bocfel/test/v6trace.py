@@ -168,7 +168,7 @@ class Tracer(glkdrive.Driver):
     def __init__(self, terp, story, home, script, width=800, height=600,
                  graphics=6, interp=0, voiceover=0, graphics_on=1, env=None,
                  patient=True, affirm=None, pictures=None, savepath=None,
-                 terp_args=(), dark=False, cellw=8.0, cellh=16.0):
+                 terp_args=(), dark=False, cellw=8.0, cellh=16.0, cwd=None):
         self.trace = []
         self.cellw = cellw
         self.cellh = cellh
@@ -199,6 +199,7 @@ class Tracer(glkdrive.Driver):
             try:
                 super().__init__(terp, story, home, script,
                                  savepath=savepath, terp_args=terp_args,
+                                 cwd=cwd,
                                  theme="dark" if dark else None)
             finally:
                 os.environ.clear()
