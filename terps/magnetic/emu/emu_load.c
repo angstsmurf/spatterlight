@@ -2,7 +2,7 @@
  * emu_load.c -- loading a game into the interpreter: the streams it is read
  * from, ms_init(), ms_init_mem() and ms_freemem().
  *
- * Split out of emu.c; see emu.c for the authors and the licence:
+ * See emu.c for the authors and the licence:
  * Copyright (C) 1997-2023  Niclas Karlsson
  *
  *     This program is free software; you can redistribute it and/or modify

@@ -22,10 +22,10 @@
  * Glk interface for Magnetic Scrolls 2.4.0
  * ----------------------------------------
  *
- * This module contains the the Glk porting layer for the Magnetic
- * Scrolls interpreter.  It defines the Glk arguments list structure,
- * the entry points for the Glk library framework to use, and all
- * platform-abstracted I/O to link to Glk's I/O.
+ * This file and the other glk_*.c ones are the Glk porting layer for the
+ * Magnetic Scrolls interpreter.  They define the Glk arguments list
+ * structure, the entry points for the Glk library framework to use, and
+ * all platform-abstracted I/O to link to Glk's I/O.
  *
  * The following items are omitted from this Glk port:
  *
@@ -60,9 +60,6 @@ struct gms_loaded_tables gms_tables = { NULL, 0, NULL, 0 };
 
 /* Magnetic Scrolls standard input prompt string. */
 static const char * const GMS_INPUT_PROMPT = ">";
-
-/* Forward declaration of event wait function. */
-
 
 /*---------------------------------------------------------------------*/
 /*  Glk port utility functions                                         */
@@ -287,7 +284,8 @@ gms_timer_all (void)
  *
  * Read a line from the main window into the buffer, which gets a
  * terminating NUL.  A click on the compass, on a name in the items window
- * or on something in the picture ends the input with the command for it instead, replacing anything typed.
+ * or on something in the picture ends the input with the command for it
+ * instead, replacing anything typed.
  *
  * So that a clicked command shows at the prompt like a typed one, the
  * library's echo of the line is turned off and the line printed here, if
@@ -1028,7 +1026,7 @@ gms_local_input (void)
 
 
 /*
- * gms_buffer_input
+ * gms_buffer_input()
  *
  * Read and buffer a line of input.  If there is an input log active, then
  * data is taken by reading this first.  Otherwise, the function gets a
@@ -1790,7 +1788,3 @@ type32 spatterlight_rseed(type32 seed)
 }
 
 #endif
-
-/*---------------------------------------------------------------------*/
-/*  Glk linkage relevant only to the Mac platform                      */
-/*---------------------------------------------------------------------*/

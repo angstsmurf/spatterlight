@@ -26,8 +26,8 @@
  * and data segments and room for its bss, then text and index.
  *
  * The code of the two releases is the same but for the question about a
- * word from the manual, which the Amiga one has had taken out. emu.c
- * takes it out of the ST one.
+ * word from the manual, which the Amiga one has had taken out.
+ * emu_native.c takes it out of the ST one.
  *
  * Wonderland (version 1.27) is on four disks too, on both machines. Its
  * set is called all and has five parts: all.1 (the four bytes) and all.5
@@ -40,7 +40,7 @@
  * must be in the same folder; when the folder holds several copies of a
  * disk, the one whose name is most like that of the opened image is used.
  * This game asks for a word from the manual on both machines, once the
- * score passes 100, and emu.c takes that out as well.
+ * score passes 100, and emu_native.c takes that out as well.
  */
 
 #include <ctype.h>

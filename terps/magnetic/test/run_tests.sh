@@ -7,7 +7,8 @@
 # files and, for each release it finds, loads the game from them with
 # magtest and compares
 #
-#   - the sha256 of the .mag the loader builds, and
+#   - the sha256 of the .mag the loader builds
+#
 #   - the sha256 of the --gfxcheck report (every picture decoded, every
 #     animation run to its end)
 #
@@ -22,7 +23,8 @@
 #     from undo/ that takes back turns (twice in a row, and a move to
 #     another room), saves, restarts and restores
 #
-# with the manifest, and checks that the game opens with a picture. Releases that are not found are skipped.
+# with the manifest, and checks that the game opens with a picture. Releases
+# that are not found are skipped.
 #
 #   run_tests.sh [--update] [folder ...]
 #

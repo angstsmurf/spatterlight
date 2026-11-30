@@ -7,9 +7,10 @@
 #   make check      make warnings, build mt, then run_tests.sh (fixtures
 #                   from $MAGNETIC_FIXTURES or ~/Downloads)
 #   make warnings   compile every source, the Glk ones too, with -Wall
-#                   -Wextra -Wshadow -Werror, no linking (the -Wpointer-sign
-#                   noise in emu.c is left out); the Glk ones with the
-#                   defines of the Xcode target and glkimp's headers
+#                   -Wextra -Wshadow -Werror, no linking (but not
+#                   -Wpointer-sign, which the emulator trips all over, nor
+#                   -Wsign-compare); the Glk ones with the defines of the
+#                   Xcode target and glkimp's headers
 #   make check-sources  check that SRC here and the magnetic target of the
 #                   Xcode project list the files in emu/, loaders/ and Glk/
 #   make clean

@@ -2,7 +2,7 @@
  * emu_hints.c -- the hints of the Magnetic Windows games: reading the hint
  * file, and showing the hints as text where the front end has no other way.
  *
- * Split out of emu.c; see emu.c for the authors and the licence:
+ * See emu.c for the authors and the licence:
  * Copyright (C) 1997-2023  Niclas Karlsson
  *
  *     This program is free software; you can redistribute it and/or modify

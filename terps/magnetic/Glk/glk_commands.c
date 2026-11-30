@@ -1,7 +1,7 @@
 /*
  * glk_commands.c -- the "glk ..." escape commands.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"
@@ -255,8 +255,8 @@ gms_command_readlog (const char *argument)
 
 /*
  * Set while "glk summary" asks each command for its setting by giving it
- * an empty argument.  The compass, items and map commands otherwise take a missing
- * argument for "on".
+ * an empty argument.  The compass, items and map commands otherwise take a
+ * missing argument for "on".
  */
 static int gms_summarising = FALSE;
 

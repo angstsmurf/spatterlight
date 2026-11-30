@@ -2,7 +2,7 @@
  * emu_media.c -- the pictures, animations and music of a game: reading the
  * graphics and sound files, and ms_extract(), ms_animate() and the rest.
  *
- * Split out of emu.c; see emu.c for the authors and the licence:
+ * See emu.c for the authors and the licence:
  * Copyright (C) 1997-2023  Niclas Karlsson
  *
  *     This program is free software; you can redistribute it and/or modify
@@ -261,9 +261,8 @@ type8 media_picture_version(void)
 
 /*
  * A MaPi file has up to 32 numbered pictures. Unused slots at the end
- * hold 0 or junk (0 is replaced by the file size under SAVEMEM), and
- * ms_extract1 doesn't check them, so the count stops at the first offset
- * that isn't larger than the one before.
+ * hold 0 or junk, and ms_extract1 doesn't check them, so the count stops
+ * at the first offset that isn't larger than the one before.
  */
 type16 media_picture_count(void)
 {

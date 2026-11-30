@@ -1,7 +1,7 @@
 /*
  * glk_map.c -- the map window of the Magnetic Windows games.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"
@@ -17,10 +17,10 @@
  * others when the player comes to it.  Which panes then stay up, how they
  * are stacked and what border each has is for the game's table of level
  * change actions to say: most games keep one level without a border under
- * the pane of another, and Fish! shows one world at a time.  It shows the rooms the player has been to, the exits
- * the game has reported for them, and the names of the areas reached so
- * far.  The outline of the current room blinks while the game waits for a
- * command.
+ * the pane of another, and Fish! shows one world at a time.  It shows the
+ * rooms the player has been to, the exits the game has reported for them,
+ * and the names of the areas reached so far.  The outline of the current
+ * room blinks while the game waits for a command.
  *
  * Glk can only fill rectangles, so the map is drawn into a surface of the
  * shared rasteriser (common_utils/rgbsurface.h), which also has the font
@@ -1375,10 +1375,10 @@ gms_map_button_ink (int enabled)
  *
  * Draw the face, in the colour of the paper, and mark of a button with its
  * left edge at x.  A greyed button stays in its place, so that the row does
- * not shuffle about under the pointer as the view moves.  The marks are drawn by hand so that each
- * is an even number of pixels across and sits with the same gap either
- * side: an arrow is a triangle 4 deep and 8 wide, a plus 6 square with
- * strokes 2 thick.
+ * not shuffle about under the pointer as the view moves.  The marks are
+ * drawn by hand so that each is an even number of pixels across and sits
+ * with the same gap either side: an arrow is a triangle 4 deep and 8
+ * wide, a plus 6 square with strokes 2 thick.
  */
 static void
 gms_map_draw_button (int kind, int x, int enabled)

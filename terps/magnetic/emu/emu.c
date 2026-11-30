@@ -158,8 +158,9 @@ type8 ms_is_running(void)
 
 type8 ms_is_magwin(void)
 {
-	/* Not a version 5 game that is one of the earlier ones run from its
-	   Amiga program: see native_amiga_call(). */
+	/* Version 4 or 5, but for the version 5 games that are releases from
+	   before Magnetic Windows, run as the machine's own program: see
+	   native_amiga_call(). */
 	return (emu_game.version >= 4 && !native_amiga) ? 1 : 0;
 }
 
@@ -810,8 +811,7 @@ static void check_movem2(void)
 }
 
 /* The instructions, in groups by the high four bits of the first byte of
-   the opcode as the comments of upstream's single switch had them; each
-   group's cases are on the high seven bits. */
+   the opcode; each group's cases are on the high seven bits. */
 
 /* 00-0F */
 static void ops_00_0f(void)

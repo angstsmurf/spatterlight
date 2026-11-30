@@ -21,17 +21,17 @@
  * as data for an interpreter, and the rest opens the screen, draws the
  * text, reads the keyboard and the disk. The game reaches that rest in a
  * handful of places. The loader puts an unimplemented opcode at each, and
- * emu.c, which runs the whole program on the 68000 of m68k.c as a version
- * 5 game, does the work in its place: see native_amiga_call() there for
- * the calls and what they are given.
+ * the emulator, which runs the whole program on the 68000 of m68k.c as a
+ * version 5 game, does the work in its place: see native_amiga_call() in
+ * emu_native_amiga.c for the calls and what they are given.
  *
  * The program is kept whole, header included, so that an address here is
  * an offset into the file j31 once unscrambled. In place of the header
- * goes a block for emu.c: "MSAO", then as longs where the game starts,
- * the value its registers a4 and a6 have there, and the addresses of the
- * flag that is set while the status line is printed, of the column
- * counter that the status line's code spaces up to, and of the buffer
- * that a line of input is read into, and the size in bytes of the column
+ * goes a block for emu_native_amiga.c: "MSAO", then as longs where the game
+ * starts, the value its registers a4 and a6 have there, and the addresses
+ * of the flag that is set while the status line is printed, of the column
+ * counter that the status line's code spaces up to, and of the buffer that
+ * a line of input is read into, and the size in bytes of the column
  * counter.
  *
  * The ST game is the same thing built for the other machine, a program of
@@ -238,8 +238,8 @@ static int ms_sector(void *context, int track, int side, const type8 *id,
 	return 1;
 }
 
-/* If the buffer holds an .ipf or .stx image of such a disk, puts its files there
-   instead, as loose files named by their numbers, and returns 1. */
+/* If the buffer holds an .ipf or .stx image of such a disk, puts its files
+   there instead, as loose files named by their numbers, and returns 1. */
 static int ms_disk_files(struct ldr_buf *disk)
 {
 	struct ms_tracks t;
@@ -543,9 +543,9 @@ static const struct amiga_game *find_disk(const char *path, struct ldr_buf *disk
 }
 
 /* Builds the version 5 story file: the header, the program with its
-   patches and with emu.c's block where its own header was, the memory it
-   expects to be clear after it, and two string sections of two bytes that
-   nothing reads, as the game's text is in the program. */
+   patches and with the interpreter's block where its own header was, the
+   memory it expects to be clear after it, and two string sections of two
+   bytes that nothing reads, as the game's text is in the program. */
 static int build_mag(const struct amiga_game *g, type8 *program, struct ldr_buf *out)
 {
 	type32 image = PROGRAM_HEADER + be32(program + 2) + be32(program + 6);

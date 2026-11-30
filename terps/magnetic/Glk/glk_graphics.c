@@ -1,7 +1,7 @@
 /*
- * glk_graphics.c -- pictures: decoding, gamma, painting, animation and the title picture.
+ * glk_graphics.c -- pictures: decoding, gamma, painting, animation, the title.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"
@@ -539,7 +539,7 @@ gms_graphics_color_luminance (gms_rgbref_t rgb_color)
 
 /*
  * gms_graphics_compare_luminance()
- * gms_graphics_constrast_variance()
+ * gms_graphics_contrast_variance()
  *
  * Calculate the contrast variance of the given palette and color usage, at
  * the given gamma correction level.  Helper functions for automatic gamma

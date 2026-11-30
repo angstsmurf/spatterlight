@@ -167,8 +167,8 @@ void ldr_add_mapi_blank(struct ldr_buf *out);
 
 /* Ends the picture just added with a palette for each of its lines:
    palettes is height times 16 big-endian words, 0x0RGB as in a picture's
-   header. emu.c finds them by the four bytes "LPal" they are followed by
-   at the very end of the picture (see ms_line_palettes()). */
+   header. emu_media.c finds them by the four bytes "LPal" they are followed
+   by at the very end of the picture (see ms_line_palettes()). */
 void ldr_add_mapi_line_palettes(struct ldr_buf *out, const type8 *palettes,
 	type32 height);
 

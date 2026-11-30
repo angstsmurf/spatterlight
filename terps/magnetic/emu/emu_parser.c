@@ -2,7 +2,7 @@
  * emu_parser.c -- the game's calls to the interpreter (line A), the
  * dictionary lookup and the command packets of Magnetic Windows games
  *
- * Split out of emu.c; see emu_internal.h.
+ * See emu.c for the authors and the licence.
  */
 
 #include <string.h>
@@ -711,8 +711,6 @@ void do_line_a(type8 call)
 			break;
 		}
 }
-
-/* emulate an instruction [1b7e] */
 
 /* A command packet from the game to its windows: at a1reg a length word,
    then the kind of packet and its data. */

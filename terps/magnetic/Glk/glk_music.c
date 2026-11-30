@@ -2,7 +2,7 @@
  * glk_music.c -- the music of the Magnetic Windows games and the Amiga
  * title music.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"
@@ -15,10 +15,9 @@
 #if defined (SPATTERLIGHT)
 
 /*
- * Wonderland has six tunes.  Each is a
- * MIDI file, and Glk plays sounds from files, so a tune is written, the
- * first time the game asks for it, to the end of one temporary file that
- * is kept for the session.
+ * Wonderland has six tunes.  Each is a MIDI file, and Glk plays sounds
+ * from files, so a tune is written, the first time the game asks for it,
+ * to the end of one temporary file that is kept for the session.
  *
  * A tune is played once.  Whether the original programs repeated it has
  * not been looked into.

@@ -1,7 +1,7 @@
 /*
  * glk_title.c -- the title pictures some games show before they start.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"

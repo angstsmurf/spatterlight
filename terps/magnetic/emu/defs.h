@@ -77,11 +77,12 @@ typedef signed   long  type32s;
 * Purpose: Load a save game file and restore game
 *
 * Parameters:   type8s* name            zero terminated string of filename
-*                                       typed by player
-*               type8*  ptr             pointer to data to save
-*               type16 size             number of bytes to save
+*                                       typed by player, or 0 to ask the
+*                                       player for one
+*               type8*  ptr             receives the saved data
+*               type16 size             number of bytes to load
 *
-* Result: 0 is successful
+* Result: 0 if successful
 *
 * Note: You probably want to put in a file requester!
 \****************************************************************************/
@@ -94,11 +95,12 @@ type8 ms_load_file(type8s * name, type8 * ptr, type16 size);
 * Purpose: Save the current game to file
 *
 * Parameters:   type8s* name            zero terminated string of filename
-*                                       typed by player
+*                                       typed by player, or 0 to ask the
+*                                       player for one
 *               type8*  ptr             pointer to data to save
 *               type16  size            number of bytes to save
 *
-* Result: 0 is successful
+* Result: 0 if successful
 *
 * Note: You probably want to put in a file requester!
 \****************************************************************************/
@@ -201,7 +203,7 @@ void ms_fatal(type8s * txt);
 *
 * Parameters:   type32  c               number of the picture
 *               type16* w               width of picture
-*               type16* h               height pf picture
+*               type16* h               height of picture
 *               type16* pal             array for the palette (16 colours)
 *               type8*  is_anim         1 if animated picture, otherwise 0
 *                                       OR null (!)
@@ -250,9 +252,9 @@ const type16 *ms_line_palettes(void);
 *    are coded like the normal static pictures. The image mask determines
 *    how the frame is removed after it has been displayed. A mask is exactly
 *    1/8 the size of the image and holds 1 bit per pixel, saying "remove pixel"
-*    or leave pixel set when frame gets removed. It might be a good idea to check
-*    your system documentation for masking operations as your system might be
-*    able to use this mask data directly.
+*    or leave pixel set when frame gets removed. It might be a good idea to
+*    check your system documentation for masking operations as your system
+*    might be able to use this mask data directly.
 * 3) Positioning tables. These hold animation sequences consisting of commands
 *    like "Draw frame 12 at (123,456)"
 * 4) A playback script, which determines how to use the positioning tables.
@@ -268,9 +270,10 @@ const type16 *ms_line_palettes(void);
 * between calls is about 100 milliseconds.
 * Each call to ms_animate() will fill in the arguments with the address
 * and size of an array of ms_position structures (see below), each of
-* which holds an an animation frame number and x and y co-ordinates. To
+* which holds an animation frame number and x and y co-ordinates. To
 * display the animation, decode all the animation frames (discussed below)
-* from a single call to ms_animate() and display each one over the main picture.
+* from a single call to ms_animate() and display each one over the main
+* picture.
 \****************************************************************************/
 
 struct ms_position
@@ -287,10 +290,10 @@ struct ms_position
 * Parameters:   ms_position**   positions  array of ms_position structs
 *               type16*         count      size of array
 *
-* Return: 1 if animation continues, 0 if animation is finfished
+* Return: 1 if animation continues, 0 if animation is finished
 *
-* Note: The positions array holds size ms_positions structures. BEFORE calling
-*       ms_animate again, retrieve the frames for all the ms_positions
+* Note: The positions array holds count ms_position structures. BEFORE calling
+*       ms_animate again, retrieve the frames for all the ms_position
 *       structures with ms_get_anim_frame and display each one on the static
 *       main picture.  
 \****************************************************************************/
@@ -302,16 +305,16 @@ type8 ms_animate(struct ms_position ** positions, type16 * count);
 *
 * Purpose: Extracts the bitmap data of a single animation frame
 *
-* Parameters:   type16s   number        number of frame (see ms_position struct)
+* Parameters:   type16s   number        number of frame (see struct ms_position)
 *               type16*   width         width of frame
 *               type16*   height        height of frame
 *               type8**   mask          pointer to masking data, might be NULL
 *
-* Return: 1 if animation continues, 0 if animation is finfished
+* Return: Pointer to the bitmap of the frame, or null if number is negative
 *
 * Note: The format of the frame is identical to the main pictures' returned by
-*       ms_extract. The mask has one-bit-per-pixel, determing how to handle the
-*       removal of the frame.
+*       ms_extract. The mask has one-bit-per-pixel, determining how to handle
+*       the removal of the frame.
 \****************************************************************************/
 
 type8 * ms_get_anim_frame(type16s number, type16 * width, type16 * height, type8 ** mask);
@@ -329,7 +332,7 @@ type8 ms_anim_is_repeating(void);
 /****************************************************************************\
 * Magnetic Windows hint support
 * 
-* The windowed Magnetic Scolls games included online hints. To add support 
+* The windowed Magnetic Scrolls games included online hints. To add support
 * for the hints to your magnetic port, you should implement the ms_showhints
 * function. It retrieves a pointer to an array of ms_hint structs
 * The root element is always hints[0]. The elcount determines the number
@@ -370,9 +373,9 @@ type8 ms_showhints(struct ms_hint * hints);
 * locations in the game. The music data are actually MIDI events and can be
 * played through normal MIDI devices. The original game plays the MIDI score
 * until the end, even if the location is changed while playing. The playback
-* tempo is not included with the MIDI data. The ms_sndextract function
-* returns a recommended tempo, however depending on the MIDI implementation
-* and operating system, you might need to adapt it.
+* tempo is not included with the MIDI data. ms_playmusic is given a
+* recommended tempo, however depending on the MIDI implementation and
+* operating system, you might need to adapt it.
 \****************************************************************************/
 
 /****************************************************************************\
@@ -656,9 +659,9 @@ type8 ms_init_mem(const type8 * mag, type32 mag_size, const type8 * gfx, type32 
 type8 ms_rungame(void);
 
 /****************************************************************************\
-* Function: ms_freemen
+* Function: ms_freemem
 *
-* Purpose: Frees all allocated ressources
+* Purpose: Frees all allocated resources
 \****************************************************************************/
 
 void ms_freemem(void);
@@ -705,7 +708,7 @@ void ms_stop(void);
 /****************************************************************************\
 * Function: ms_status
 *
-* Purpose: Dumps interperetr state to stderr, ie. registers
+* Purpose: Dumps interpreter state to stderr, ie. registers
 \****************************************************************************/
 
 void ms_status(void);
@@ -713,7 +716,7 @@ void ms_status(void);
 /****************************************************************************\
 * Function: ms_count
 *
-* Purpose: Returns the number of executed intructions
+* Purpose: Returns the number of executed instructions
 *
 * Return:  Instruction count
 \****************************************************************************/

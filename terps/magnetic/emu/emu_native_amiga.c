@@ -2,7 +2,7 @@
  * emu_native_amiga.c -- the machine's side of the Amiga and Atari ST
  * releases from before Magnetic Windows (version 5 by the .mag header)
  *
- * Split out of emu_native.c; see emu_internal.h.
+ * See emu.c for the authors and the licence.
  */
 
 #include "emu_internal.h"
@@ -120,7 +120,7 @@ static int amiga_read_line(struct m68k *cpu)
 		return 0;
 	amiga_command = 0;
 	if (kind)
-		length = 1; /* a request for the Magnetic Windows games */
+		length = 1; /* requests are for Magnetic Windows: empty line */
 	memcpy(emu_game.code + amiga_line_buffer, line, length);
 	emu_game.code[amiga_line_buffer + length - 1] = 0;
 	cpu->a[1] = amiga_line_buffer + length;

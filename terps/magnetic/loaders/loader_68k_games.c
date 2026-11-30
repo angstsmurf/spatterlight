@@ -9,8 +9,8 @@
 #include "loader_internal.h"
 #include "loader_68k.h"
 
-/* Jinxter 1.0. The calls are A100 and up; A0FE and A0FF are emu.c's random
-   numbers, as in the Magnetic Windows games. */
+/* Jinxter 1.0. The calls are A100 and up; A0FE and A0FF are emu_native.c's
+   random numbers, as in the Magnetic Windows games. */
 static const struct patch jinxter_patches[] = {
 	/* Print the character in d1 */
 	{ 0xDF34, 4, {0x60, 0x00, 0x01, 0xD6}, {0xA1, 0x00, 0x4E, 0x75} },
@@ -456,7 +456,7 @@ static const char *const pawn_st_pictures[] = {
 /* The Pawn 2.3 for the Macintosh: the Amiga's code with the Mac's
    screen under it, and calls to the application for files and to end,
    as in Jinxter there. The program's file is packed in a way of its
-   own, see unpack_mac(). */
+   own, see unpack_68k_mac(). */
 static const struct patch pawn_mac_patches[] = {
 	/* Print the character in d1 */
 	{ 0x34CA, 4, {0x60, 0x00, 0xD1, 0x38}, {0xA1, 0x00, 0x4E, 0x75} },

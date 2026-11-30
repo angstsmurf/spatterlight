@@ -1,7 +1,7 @@
 /*
- * emu_items.c -- the item windows of Magnetic Windows games and requests to the game
+ * emu_items.c -- the Magnetic Windows item windows and requests to the game
  *
- * Split out of emu.c; see emu_internal.h.
+ * See emu.c for the authors and the licence.
  */
 
 #include "emu_internal.h"

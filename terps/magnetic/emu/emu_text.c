@@ -1,7 +1,7 @@
 /*
  * emu_text.c -- the game's text: decoding strings and writing characters
  *
- * Split out of emu.c; see emu_internal.h.
+ * See emu.c for the authors and the licence.
  */
 
 #include <ctype.h>

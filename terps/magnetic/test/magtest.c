@@ -1,7 +1,7 @@
 /*
  * magtest.c -- headless test driver for the Magnetic Scrolls emulator.
  *
- * Links emu/emu.c with stub front-end callbacks.
+ * Links the interpreter and the loaders with stub front-end callbacks.
  *
  *   magtest [options] game.mag [game.gfx [game.hnt]]
  *   magtest [options] --orig PATH      original media (see loaders/loaders.h)
@@ -11,7 +11,8 @@
  *                animation to the end, print one line per picture with
  *                hashes of the pixels, palette and every animation frame.
  *   --hints      print the hint tree.
- *   --dump DIR   with --orig: write the extracted game.mag/.gfx/.hnt/.snd to DIR.
+ *   --dump DIR   with --orig: write the extracted game.mag/.gfx/.hnt/.snd
+ *                to DIR.
  *   --identify PATH  print the IFID and game file of original media.
  *   --mem        read the files into memory and load them with ms_init_mem().
  *   --exits      print an "[exits ROOM: n e ...]" line whenever a Magnetic
@@ -116,7 +117,7 @@ type8 ms_getchar(type8 trans)
 			     sscanf(next, "%lu", &seed) == 1))
 			{
 				/* The interpreter that recorded Scripts/ *.rec seeded
-				   before the input call stirred the generator; emu.c
+				   before the input call stirred the generator; ours
 				   stirs first and then asks for input. One step makes
 				   up the difference, and with it the recorded random
 				   events repeat (Fish's cabinet combination, say). */

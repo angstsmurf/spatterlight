@@ -1,7 +1,7 @@
 /*
- * glk_compass.c -- the compass in the status window, exits, and clicks on pictures.
+ * glk_compass.c -- the status window compass, exits, and picture clicks.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"

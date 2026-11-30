@@ -1,7 +1,7 @@
 /*
  * glk_files.c -- saving and restoring, and the names of a game's files.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"
@@ -263,7 +263,7 @@ gms_establish_filenames (char *name, char **text, char **graphics, char **hints)
   /* Now allocate space for the return hints file. */
   hints_file = gms_malloc (strlen (base) + strlen (".HNT") + 1);
 
-  /* As above, form a candidate graphics file, using a .HNT extension. */
+  /* As above, form a candidate hints file, using a .HNT extension. */
   memcpy (hints_file, base, strlen (base) + 1);
   strncat (hints_file, ".HNT", 4);
   stream = fopen (hints_file, "rb");

@@ -18,11 +18,11 @@
 #include "defs.h"
 #include "m68k.h"
 
-/* Where the code of a game in 68000 machine code (version 5) is put in
-   memory, and how much is left free after it. */
 /* The longest block of strings read in one piece */
 #define MAX_STRING_SIZE	 0xFF00
 
+/* Where the code of a game in 68000 machine code (version 5) is put in
+   memory, and how much is left free after it. */
 #define NATIVE_BASE	 0x10000
 #define NATIVE_SPARE	 0x100
 

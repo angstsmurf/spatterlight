@@ -3,8 +3,8 @@
  *
  * The disk is an HFS volume, or an MFS one, as on the first 400K disks.
  * The image is the plain sectors, or the same behind the 84 bytes of a
- * Disk Copy 4.2 header. It is only read, never
- * changed, and stays the caller's.
+ * Disk Copy 4.2 header. It is only read, never changed, and stays the
+ * caller's.
  */
 
 #ifndef MAGNETIC_MAC_DISK_H

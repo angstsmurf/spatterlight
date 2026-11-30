@@ -1,7 +1,7 @@
 /*
  * glk_items.c -- the items window of the Magnetic Windows games.
  *
- * Split out of glk.c; see glk_internal.h.
+ * See glk.c for the authors and the licence.
  */
 
 #include "glk_internal.h"

@@ -1,7 +1,7 @@
 /*
  * emu_undo.c -- multi-level undo
  *
- * Split out of emu.c; see emu_internal.h.
+ * See emu.c for the authors and the licence.
  */
 
 #include "emu_internal.h"

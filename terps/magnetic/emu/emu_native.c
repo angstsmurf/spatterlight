@@ -1,14 +1,14 @@
 /*
  * emu_native.c -- Magnetic Windows games in 68000 machine code (version 5)
  *
- * Split out of emu.c; see emu_internal.h.
+ * See emu.c for the authors and the licence.
  */
 
 #include "emu_internal.h"
 
-/* Where the record of an object or a room is in memory, or 0. Records are
-   14 bytes each. A game that is a program for the Amiga or the Atari ST
-   has its table where native_find_properties() found it. */
+/* Where the table of the records of the objects and rooms is in memory, or
+   0. Records are 14 bytes each. A game that is a program for the Amiga or
+   the Atari ST has its table where native_find_properties() found it. */
 type32 native_properties;
 
 /* Where a version 5 game, native 68000 code, has its dictionary: it isn't
@@ -16,8 +16,8 @@ type32 native_properties;
    native_find_dictionary(). */
 type32 native_dictionary;
 
-/* The processor of a game in 68000 machine code, and its registers for
-   undo are in struct undo_cpu. */
+/* The processor of a game in 68000 machine code. Undo keeps its registers
+   in struct undo_cpu. */
 struct m68k native_cpu;
 static type8 native_started;
 
@@ -297,12 +297,13 @@ void native_setup(void)
 	native_find_properties();
 }
 
-/* Reads a line for the game (emu_native_amiga.c's too), or a request that takes a line's place: then
-   kind isn't 0. The length counts the end of a line. Returns 0 if the game
-   must stop where it is, with the call still to be made: either the
-   interface wants to leave, or an undo has taken the game back to an
-   earlier call of this. Without command the line is no command, a file's
-   name for one: no turn starts there for an undo to come back to. */
+/* Reads a line for the game (emu_native_amiga.c's too), or a request that
+   takes a line's place: then kind isn't 0. The length counts the end of a
+   line. Returns 0 if the game must stop where it is, with the call still to
+   be made: either the interface wants to leave, or an undo has taken the
+   game back to an earlier call of this. Without command the line is no
+   command, a file's name for one: no turn starts there for an undo to come
+   back to. */
 int native_get_line(type8 line[256], type32 *line_length, type32 *line_kind,
 	int command)
 {
@@ -389,8 +390,8 @@ static int native_read_line(void)
 	return 1;
 }
 
-/* Calls 0 and 1: a character (message), or a message by its number
-   (or a character, past 0x800). */
+/* Call 0 prints a character. Call 1 (message set) prints a message by its
+   number, or a character if the number is 0x800 or more. */
 static void native_print(int message)
 {
 	type8 *block = native_block();
@@ -542,7 +543,7 @@ static int native_hook(struct m68k *cpu, int vector)
 	if (vector == M68K_LINE_A && native_random_patched &&
 		cpu->pc >= NATIVE_BASE)
 	{
-		/* As A0F7 and A0F6 in ms_rungame() */
+		/* As A0F7 and A0F6 in do_line_a() */
 		if (cpu->opcode == NATIVE_RANDOM_WORD)
 		{
 			type32 high = rand_emu(), low;

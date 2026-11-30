@@ -1,17 +1,19 @@
 /*
  * m68k.h -- a Motorola 68000.
  *
- * The games before Magnetic Windows are written in a subset of 68000 code
- * that emu.c interprets. The Magnetic Windows games for the Amiga and the
- * Atari ST are ordinary programs for the machine's own processor, so they
- * need all of it. This is the whole user and supervisor instruction set of
- * the 68000 (not the 68010 or later), with the condition codes as the chip
- * computes them, including the ones the manual leaves undefined. It doesn't
- * count cycles and has no interrupts.
+ * The code of the games is a subset of 68000 code that emu.c interprets.
+ * But the Amiga and Atari ST releases of the Magnetic Windows games, and
+ * the earlier releases that loader_68k.c reads, are ordinary programs for
+ * the machine's own processor, so they need all of it. (amiga_music.c runs
+ * the Amiga's music player on it too.) This is the whole user and
+ * supervisor instruction set of the 68000 (not the 68010 or later), with
+ * the condition codes as the chip computes them, including the ones the
+ * manual leaves undefined. It doesn't count cycles and has no interrupts.
  *
  * Memory is one block that starts at address 0. Addresses are 24 bits. An
- * access outside the block is a bus error (but see empty_reads and io) and a word
- * or long access at an odd address is an address error, as on the chip.
+ * access outside the block is a bus error (but see empty_reads and io) and
+ * a word or long access at an odd address is an address error, as on the
+ * chip.
  *
  * Every exception is first offered to the hook. That is how a program's
  * calls to its host are caught: point them at an unimplemented opcode

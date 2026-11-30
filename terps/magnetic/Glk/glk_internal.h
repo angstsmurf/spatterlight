@@ -46,7 +46,7 @@ extern glui32 gli_add_resource_from_path (glui32 usage, const char *path,
 /*
  * True and false definitions -- usually defined in glkstart.h, but we need
  * them early, so we'll define them here too.  We also need NULL, but that's
- * normally from stdio.h or one of it's cousins.
+ * normally from stdio.h or one of its cousins.
  */
 #ifndef FALSE
 # define FALSE 0
@@ -60,7 +60,7 @@ enum gms_gamma {
   GAMMA_OFF, GAMMA_NORMAL, GAMMA_HIGH
 };
 
-/* The compass shares the status window; see the compass functions below. */
+/* The compass shares the status window; see glk_compass.c. */
 enum { GMS_COMPASS_ROWS = 3, GMS_COMPASS_WIDTH = 14 };
 
 /* A direction of the compass; see glk_compass.c. */
