@@ -1,0 +1,24 @@
+#seed
+12345
+restart
+y
+graphics
+#seed
+12345
+e
+get pear
+Inventory
+#undo
+#undo
+w
+#undo
+Look
+Save
+Restart
+y
+Look
+Restore
+Look
+w
+#undo
+Look

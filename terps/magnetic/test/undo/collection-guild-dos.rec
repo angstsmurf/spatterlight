@@ -1,0 +1,24 @@
+#seed
+12345
+restart
+y
+graphics
+#seed
+12345
+Jump To The Jetty
+W
+Inventory
+#undo
+#undo
+W
+#undo
+Look
+Save
+Restart
+y
+Look
+Restore
+Look
+W
+#undo
+Look

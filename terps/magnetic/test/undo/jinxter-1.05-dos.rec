@@ -1,0 +1,42 @@
+#seed
+12345
+restart
+y
+#seed
+12345
+Inventory
+Examine The Keyring
+Examine The Bus Ticket
+Wait
+Show Inspector Ticket
+Read Sign
+Examine The Button
+Push Button
+Z, Z, Z, Z
+Exit
+Take The Ring
+Z
+Z
+Read Document
+Drop Ticket, Document
+Open Gate
+N
+Inventory
+#undo
+#undo
+N
+#undo
+Look
+Save
+test
+y
+Restart
+y
+Look
+Restore
+test
+y
+Look
+N
+#undo
+Look

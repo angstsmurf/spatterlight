@@ -1,0 +1,25 @@
+#seed
+12
+restart
+y
+Graphics On
+#seed
+12345
+Turn Over
+Enter Castle
+Enter Jagged Warp
+Inventory
+#undo
+#undo
+Enter Castle
+#undo
+Look
+Save
+Restart
+y
+Look
+Restore
+Look
+Enter Castle
+#undo
+Look

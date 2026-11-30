@@ -1,0 +1,25 @@
+graphics on
+#seed
+12345
+Examine David
+Examine Bookings
+Follow David
+Inventory
+#undo
+#undo
+N
+#undo
+Look
+Save
+test
+y
+Restart
+y
+Look
+Restore
+test
+y
+Look
+N
+#undo
+Look

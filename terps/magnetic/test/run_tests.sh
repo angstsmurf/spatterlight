@@ -18,6 +18,10 @@
 #     "[worn: ...]" and "[room: ...]" item lists), followed by the --hotspots
 #     report of what a grid of points hits in each picture
 #
+#   - for some releases, the sha256 of the transcript of a short script
+#     from undo/ that takes back turns (twice in a row, and a move to
+#     another room), saves, restarts and restores
+#
 # with the manifest, and checks that the game opens with a picture. Releases that are not found are skipped.
 #
 #   run_tests.sh [--update] [folder ...]
@@ -32,7 +36,8 @@
 #
 # manifest.tsv columns, tab-separated:
 #   name, pinned file name, its sha256, .mag sha256, gfxcheck sha256,
-#   walkthrough script (or -), transcript sha256
+#   walkthrough script (or -), transcript sha256, and optionally a script
+#   from undo/ and the sha256 of its transcript
 
 cd "$(dirname "$0")" || exit 2
 manifest=manifest.tsv
@@ -45,11 +50,13 @@ sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
 if [ "$1" = "--row" ]; then
 	update=$2 work=$3 row=$4
 	shift 4
-	IFS=$tab read -r name file filesum magsum gfxsum script playsum < "$row"
+	IFS=$tab read -r name file filesum magsum gfxsum script playsum undo undosum < "$row"
 	out=$row.dir
 	report() { echo "$2" > "$row.out"; echo "$1" > "$row.status"; }
 	finish() {
-		printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$name" "$file" "$filesum" "$magsum" "$gfxsum" "$script" "$playsum" > "$row.man"
+		printf '%s\t%s\t%s\t%s\t%s\t%s\t%s' "$name" "$file" "$filesum" "$magsum" "$gfxsum" "$script" "$playsum" > "$row.man"
+		[ -n "$undo" ] && printf '\t%s\t%s' "$undo" "$undosum" >> "$row.man"
+		echo >> "$row.man"
 		rm -rf "$out"
 		exit 0
 	}
@@ -84,17 +91,25 @@ if [ "$1" = "--row" ]; then
 			./mt --hotspots --orig "$found"; } 2> /dev/null | sha)
 		summary="$summary; $script played"
 	fi
+	newundo=
+	if [ -n "$undo" ]; then
+		newundo=$(./mt --gfx-off --exits --items --orig "$found" < "undo/$undo" 2> /dev/null | sha)
+		summary="$summary; undo/$undo played"
+	fi
 	if [ "$update" = 1 ]; then
 		report SET "SET  $name: $summary"
 		magsum=$newmag
 		gfxsum=$newgfx
 		playsum=$newplay
+		undosum=$newundo
 	elif [ "$newmag" != "$magsum" ]; then
 		report FAIL "FAIL $name: .mag differs"
 	elif [ "$newgfx" != "$gfxsum" ]; then
 		report FAIL "FAIL $name: pictures differ ($summary)"
 	elif [ "$newplay" != "${playsum:--}" ]; then
 		report FAIL "FAIL $name: transcript of $script differs"
+	elif [ "$newundo" != "$undosum" ]; then
+		report FAIL "FAIL $name: transcript of undo/$undo differs"
 	elif [ "$summary" = "${summary#gfxcheck: no graphics}" ] &&
 		! ./mt --orig "$found" < /dev/null 2> /dev/null | grep -q '^.*\[pic '; then
 		# Every release with pictures shows one with its first room. The

@@ -1,0 +1,27 @@
+#seed
+12345
+restart
+y
+#seed
+12345
+Turn Over
+Enter Castle
+Inventory
+#undo
+#undo
+Enter Castle
+#undo
+Look
+Save
+test
+y
+Restart
+y
+Look
+Restore
+test
+y
+Look
+Enter Castle
+#undo
+Look
