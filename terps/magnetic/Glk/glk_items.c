@@ -102,6 +102,14 @@ gms_items_arrange (void)
                                               width,
                                               wintype_TextBuffer, 0);
           gms_items_shown = 0;
+#if defined (GLK_MODULE_GARGLK_MORE_PROMPT)
+          /*
+           * The window is redrawn every turn, so a [more] prompt in it
+           * would hold up input to the main window until it was paged.
+           */
+          if (gms_window.items)
+            garglk_window_set_more_prompt (gms_window.items, FALSE);
+#endif
         }
     }
   else if (gms_window.items)
