@@ -152,7 +152,7 @@ marked *(unverified)* are guesses to be checked first.
   | `loader_d64.c` | C64 `.d64` |
   | `loader_dsk.c` | Amstrad CPC and Spectrum +3 `.dsk` |
   | `loader_archimedes.c` | Archimedes `.adf` |
-  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter; Corruption, also from an ST `.ipf` or `.stx`; Fish!, Amiga and an ST `.stx`; Guild, Amiga and ST `.stx`; Pawn, Amiga, ST (also `.stx`) and Mac; Myth, Amiga) |
+  | `loader_amiga.c` | pre-MW Amiga `.adf`, Atari ST `.st`/`.msa` and Macintosh `.dsk` (Jinxter; Corruption, also from an ST `.ipf` or `.stx`; Fish!, Amiga and an ST `.stx`; Guild, Amiga, ST `.stx` and Mac (an MFS `.img`); Pawn, Amiga, ST (also `.stx`) and Mac; Myth, Amiga) |
   | `loader_atarixl.c` | Atari XL `.atr` |
   | `loader_appleii.c` | Apple II |
 
@@ -721,8 +721,21 @@ marked *(unverified)* are guesses to be checked first.
       restore, restart and quit checked in `magtest` (this version has
       no undo). Manifest: `pawn-mac-disk`, `pawn-mac-files`. Not tried
       in the app.
-  - Open: the other Amiga/ST/Mac originals (Myth for the ST, Guild and
-    Fish! for the Mac) each need their own table of addresses.
+  - **The Guild of Thieves, Macintosh** (`The_Guild_of_Thieves.img`, a
+    400K disk), done 2026-11-30. The disk is MFS, not HFS: `mac_disk.c`
+    now reads that too (the directory is a run of sectors with one entry
+    after another; files are chains in the 12-bit allocation map after
+    the master directory block). `guild.ovr` is made as Jinxter's:
+    the 0x8C bytes in front, the five scrambling passes and a list of
+    inverted parts (at 0x342). The patches were found by matching the
+    Amiga 1.01 release and Jinxter Mac by windows of bytes, as branch
+    offsets differ, and each checked in the disassembly.
+    - `guild.pic` holds the Amiga's pictures, hash for hash.
+    - `Scripts/GuildST.rec` wins. Status line, save, restore, restart
+      and quit checked in `magtest`. Manifest: `guild-mac-disk`. Not
+      tried in the app.
+  - Open: Myth for the ST and Fish! for the Mac each need their own
+    table of addresses.
   - Myth for the ST: the one image at hand ("Myth & Zork I", a cracked
     compilation, tried 2026-11-28) is a damaged dump and cannot be used.
     It is 333 bytes short of its 1640 sectors, with bytes missing here

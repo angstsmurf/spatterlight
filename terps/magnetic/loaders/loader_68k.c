@@ -110,13 +110,18 @@
  * no file name, the application did that, so the load and save calls pass
  * none and the interface asks. The pictures are in one file, jinxter.pic:
  * a table of big-endian offsets, then the pictures, each as on the Amiga.
- * The disk is an HFS volume (mac_disk.c). A jinxter.ovr outside an image
- * is the game too, with jinxter.pic from the same folder. The archives
- * the game is passed around in (.sit) are not read.
+ * The disk is an HFS volume (mac_disk.c), or for Guild an MFS one. A
+ * jinxter.ovr outside an image is the game too, with jinxter.pic from the
+ * same folder. The archives the game is passed around in (.sit) are not
+ * read.
  *
  * The Pawn 2.3 for the Mac is older: Pawn.Ovr is packed, not scrambled
  * (unpack_68k_mac), has no inverted parts, and is the Amiga's code at
  * other addresses. pawn.pic is as Jinxter's, the Amiga's pictures.
+ *
+ * The Guild of Thieves for the Mac is made as Jinxter there is: guild.ovr
+ * scrambled and partly inverted, guild.pic with the Amiga's pictures. Its
+ * disk is a 400K one, an MFS volume, which mac_disk.c reads too.
  */
 
 #include <stdio.h>
