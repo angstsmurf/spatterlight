@@ -452,7 +452,11 @@ static int v1_recognition(unsigned char *sf, int32 extent, char **ifid)
     else if (a == 0x15 && b == 0x6c) *ifid="LEVEL9-018";
     else if (a == 0x1a && b == 0x24) *ifid="LEVEL9-005";
     else if (a == 0x20 && b == 0x3b) *ifid="LEVEL9-003";
-    else *ifid=NULL;
+    /* A word list in another format can hold ATTACK too: Incentive's Graphic
+     * Adventure Creator stores its words that way, so Winter Wonderland would
+     * pass for a version 1 game. The five version 1 games are all known
+     * above, so only they are claimed. */
+    else return 0;
     return 1;
 }
 
