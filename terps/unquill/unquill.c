@@ -1145,6 +1145,14 @@ static int    cap_glyphs = 0;
 static char  *glyph_desc = NULL;	/* the description last printed so */
 static size_t glyph_desc_len = 0;
 
+/* The same description as the characters reached opch32() and opgfx(),
+ * before its spaces and line feeds were folded: such a description is laid
+ * out on the Spectrum's 32 columns (The Boggit centres its lines with spaces
+ * and PRINT-comma tabs and stacks glyphs into letters two rows tall), so it is
+ * printed as that screen. */
+static char  *rawbuf = NULL;
+static size_t rawlen = 0, rawcap = 0;
+
 static void cap_putc(char c)
 {
     if (caplen + 1 >= capcap)
@@ -1179,19 +1187,172 @@ void put_str(char *s)
 	glk_put_string(s);
 }
 
+static void raw_putc(char c)
+{
+    if (rawlen + 1 >= rawcap)
+    {
+	size_t ncap = rawcap ? rawcap * 2 : 256;
+	char *nb = realloc(rawbuf, ncap);
+	if (!nb)
+	    return;
+	rawbuf = nb;
+	rawcap = ncap;
+    }
+    rawbuf[rawlen++] = c;
+}
+
 void status_begin(void)
 {
     caplen = 0;
+    rawlen = 0;
     cap_glyphs = 0;
     status_capture = 1;
+}
+
+#define SCREEN_COLS 32
+
+typedef struct
+{
+    unsigned short cells[SCREEN_COLS];	/* < 256 a character, else 256 + a graphic */
+    int n;				/* its length, trailing spaces dropped */
+} screen_row;
+
+/* Add an empty row; 0 if out of memory. */
+static int screen_row_open(screen_row **rows, int *nrows)
+{
+    screen_row *nr = realloc(*rows, sizeof **rows * (size_t)(*nrows + 1));
+
+    if (!nr)
+	return 0;
+    *rows = nr;
+    nr[*nrows].n = 0;
+    (*nrows)++;
+    return 1;
+}
+
+/* End a row at column `col`, its trailing spaces dropped. */
+static void screen_row_close(screen_row *row, int col)
+{
+    row->n = col;
+    while (row->n > 0 && row->cells[row->n - 1] == ' ')
+	row->n--;
+}
+
+/* A drop cap: the row starts (after spaces) with a graphic, and the next row
+ * holds nothing but one graphic right under it, the rest of the letter. The
+ * column of the top half, or -1. */
+static int screen_dropcap(const screen_row *row, const screen_row *next)
+{
+    int c = 0, i;
+
+    while (c < row->n && row->cells[c] == ' ')
+	c++;
+    if (c >= row->n || row->cells[c] < 256 || next->n != c + 1
+	|| next->cells[c] < 256)
+	return -1;
+    for (i = 0; i < c; i++)
+	if (next->cells[i] != ' ')
+	    return -1;
+    return c;
+}
+
+/* Print a row; a drop cap at column `cap` has `bottom` as its lower half. */
+static void screen_row_print(const screen_row *row, int cap, uchar bottom)
+{
+    int i;
+
+    for (i = 0; i < row->n; i++)
+    {
+	unsigned short cell = row->cells[i];
+	if (cell < 256)
+	    glk_put_char((uchar)cell);
+	else if (i == cap && draw_dropcap((uchar)(cell - 256), bottom))
+	    ;
+	else if (!draw_glyph_cell((uchar)(cell - 256)))
+	    glk_put_char('?');
+    }
+    glk_put_char('\n');
+}
+
+/* Lay rawbuf out as the Spectrum's screen rows and print them in the
+ * Preformatted style. A row that fills the 32 columns ends there, and a line
+ * feed straight after it ends nothing more (the cursor waits at the edge).
+ * Blank rows between text stay, one at most in a row; none lead or trail.
+ * A drop cap is drawn as one picture hanging from its row, which grows to
+ * take the place of the row of its lower half. */
+static void status_print_screen(void)
+{
+    screen_row *rows = NULL;
+    int nrows = 0, col = 0, open = 0, r, blanks = 0, printed = 0;
+    size_t i;
+
+    for (i = 0; i < rawlen; i++)
+    {
+	uchar c = (uchar)rawbuf[i];
+	unsigned short cell;
+
+	if (c == '\b')
+	{
+	    if (col > 0)
+		col--;
+	    continue;
+	}
+	if (c == '\n' || (open && col == SCREEN_COLS))
+	{
+	    /* the row ends: a line feed, or a character with the row full */
+	    if (!open && !screen_row_open(&rows, &nrows))
+		break;
+	    screen_row_close(&rows[nrows - 1], col);
+	    open = 0;
+	    col = 0;
+	    if (c == '\n')
+		continue;
+	}
+	if (c == (uchar)CAP_GLYPH && i + 1 < rawlen)
+	    cell = (unsigned short)(256 + (uchar)rawbuf[++i]);
+	else
+	    cell = c;
+	if (!open)
+	{
+	    if (!screen_row_open(&rows, &nrows))
+		break;
+	    open = 1;
+	}
+	rows[nrows - 1].cells[col++] = cell;
+    }
+    if (open)
+	screen_row_close(&rows[nrows - 1], col);
+
+    glk_set_style(style_Preformatted);
+    for (r = 0; r < nrows; r++)
+    {
+	int cap = -1;
+
+	if (rows[r].n == 0)
+	{
+	    blanks = printed;
+	    continue;
+	}
+	if (blanks)
+	    glk_put_char('\n');
+	blanks = 0;
+	if (r + 1 < nrows)
+	    cap = screen_dropcap(&rows[r], &rows[r + 1]);
+	screen_row_print(&rows[r], cap,
+			 cap >= 0 ? (uchar)(rows[r + 1].cells[cap] - 256) : 0);
+	if (cap >= 0)
+	    r++;		/* the drop cap's lower half is drawn */
+	printed = 1;
+    }
+    glk_set_style(style_Normal);
+    glk_put_char('\n');
+    free(rows);
 }
 
 /* Print the captured description, with its graphics characters, in the
  * buffer, and shut the grid. */
 static void status_print_with_glyphs(void)
 {
-    size_t i;
-
     if (statuswin)
     {
 	glk_window_set_arrangement(glk_window_get_parent(statuswin),
@@ -1208,17 +1369,7 @@ static void status_print_with_glyphs(void)
 	memcpy(glyph_desc, capbuf, caplen);
 
     glk_set_window(mainwin);
-    for (i = 0; i < caplen; i++)
-    {
-	if (capbuf[i] == CAP_GLYPH && i + 1 < caplen)
-	{
-	    i++;
-	    if (!draw_glyph((uchar)capbuf[i]))
-		glk_put_char('?');
-	}
-	else
-	    glk_put_char((uchar)capbuf[i]);
-    }
+    status_print_screen();
 }
 
 /* Greedy word-wrap of text[0..len) to `width` columns, returning a malloc'd
@@ -1474,6 +1625,7 @@ static void status_relayout(void)
 
 glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 				  glui32 offset, glui32 length);
+extern float gcellw, gcellh;	/* the grid font's cell (glkimp) */
 int mkstemps(char *template, int suffixlen);	/* hidden by _POSIX_SOURCE */
 
 #define GLYPH_FIRST   128
@@ -1485,6 +1637,11 @@ int mkstemps(char *template, int suffixlen);	/* hidden by _POSIX_SOURCE */
 static char   glyph_path[1024];
 static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
 static glui32 glyph_colour = 0xFFFFFFFF;	/* the text colour they were made in */
+
+/* Drop caps: two glyphs, one above the other, as one picture. */
+#define DROPCAP_MAX 16
+static struct { uchar top, bottom; glui32 image; } dropcaps[DROPCAP_MAX];
+static int ndropcaps = 0;
 
 /* The eight rows of a graphics character's glyph. */
 static void glyph_rows(uchar ch, uchar rows[8])
@@ -1513,23 +1670,26 @@ static void put32(uchar *p, glui32 v)
     put16(p + 2, v >> 16);
 }
 
-/* Append a glyph to the temporary file as an uncompressed RGBA TIFF.
- * Returns where it starts and its length, or 0. */
-static int glyph_write(const uchar rows[8], glui32 colour,
+/* Append `nrows` rows of glyph pixels (8 for a glyph, 16 for a drop cap) to
+ * the temporary file as an uncompressed RGBA TIFF. Returns where it starts and
+ * its length, or 0. */
+static int glyph_write(const uchar *rows, int nrows, glui32 colour,
 		       glui32 *offset, glui32 *length)
 {
     enum { ENTRIES = 11, IFD = 8, BPS = IFD + 2 + ENTRIES * 12 + 4,
-	   PIXELS = BPS + 8, SIZE = PIXELS + GLYPH_SIDE * GLYPH_SIDE * 4 };
-    static const unsigned tags[ENTRIES][3] = {	/* tag, type, value */
+	   PIXELS = BPS + 8 };
+    const unsigned height = (unsigned)nrows * GLYPH_SCALE;
+    const unsigned SIZE = PIXELS + GLYPH_SIDE * height * 4;
+    const unsigned tags[ENTRIES][3] = {	/* tag, type, value */
 	{ 256, 3, GLYPH_SIDE },		/* width */
-	{ 257, 3, GLYPH_SIDE },		/* height */
+	{ 257, 3, height },		/* height */
 	{ 258, 3, BPS },		/* bits per sample: 4 SHORTs, at BPS */
 	{ 259, 3, 1 },			/* no compression */
 	{ 262, 3, 2 },			/* RGB */
 	{ 273, 4, PIXELS },		/* the one strip */
 	{ 277, 3, 4 },			/* samples per pixel */
-	{ 278, 3, GLYPH_SIDE },		/* rows per strip */
-	{ 279, 4, GLYPH_SIDE * GLYPH_SIDE * 4 },
+	{ 278, 3, height },		/* rows per strip */
+	{ 279, 4, GLYPH_SIDE * height * 4 },
 	{ 284, 3, 1 },			/* interleaved */
 	{ 338, 3, 2 },			/* the fourth sample is alpha */
     };
@@ -1582,7 +1742,7 @@ static int glyph_write(const uchar rows[8], glui32 colour,
 	put16(tiff + BPS + 2 * i, 8);
 
     px = tiff + PIXELS;
-    for (y = 0; y < GLYPH_SIDE; y++)
+    for (y = 0; y < (int)height; y++)
 	for (x = 0; x < GLYPH_SIDE; x++, px += 4)
 	    if (rows[y / GLYPH_SCALE] & (0x80 >> (x / GLYPH_SCALE)))
 	    {
@@ -1617,27 +1777,38 @@ int glyph_drawable(uchar ch)
     return ch < 144 || zword(UDG_POINTER) >= 0x5C00;
 }
 
-int draw_glyph(uchar ch)
+/* The glyphs are made in `style`'s text colour, and made again when that
+ * changes (a theme switch). Returns the colour. */
+static glui32 glyph_set_colour(glui32 style)
 {
-    glui32 colour = 0, size = 0, offset, length, side;
+    glui32 colour = 0;
+
+    if (!glk_style_measure(mainwin, style, stylehint_TextColor, &colour))
+	colour = 0;
+    if (colour != glyph_colour)
+    {
+	memset(glyph_image, 0, sizeof(glyph_image));
+	ndropcaps = 0;
+	glyph_colour = colour;
+    }
+    return colour;
+}
+
+/* The glyph in `style`'s text colour, `width` by `height`. */
+static int draw_glyph_sized(uchar ch, glui32 style, glui32 width, glui32 height)
+{
+    glui32 colour, offset, length;
     uchar rows[8];
     int i = ch - GLYPH_FIRST;
 
     if (!glyph_drawable(ch))
 	return 0;
 
-    /* Made again in the text's colour when that changes (a theme switch). */
-    if (!glk_style_measure(mainwin, style_Normal, stylehint_TextColor, &colour))
-	colour = 0;
-    if (colour != glyph_colour)
-    {
-	memset(glyph_image, 0, sizeof(glyph_image));
-	glyph_colour = colour;
-    }
+    colour = glyph_set_colour(style);
     if (!glyph_image[i])
     {
 	glyph_rows(ch, rows);
-	if (!glyph_write(rows, colour, &offset, &length))
+	if (!glyph_write(rows, 8, colour, &offset, &length))
 	    return 0;
 	glyph_image[i] = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
 						    offset, length);
@@ -1645,12 +1816,98 @@ int draw_glyph(uchar ch)
 	    return 0;
     }
 
-    if (!glk_style_measure(mainwin, style_Normal, stylehint_Size, &size)
+    return glk_image_draw_scaled(mainwin, glyph_image[i],
+				 imagealign_InlineCenter, 0, width, height) != 0;
+}
+
+/* The point size of `style` in the buffer. */
+static glui32 glyph_font_size(glui32 style)
+{
+    glui32 size = 0;
+
+    if (!glk_style_measure(mainwin, style, stylehint_Size, &size)
 	|| size == 0 || size > 200)
 	size = 14;
-    side = size;
-    return glk_image_draw_scaled(mainwin, glyph_image[i],
-				 imagealign_InlineCenter, 0, side, side) != 0;
+    return size;
+}
+
+/* In running text: a square as tall as the font is big. */
+int draw_glyph(uchar ch)
+{
+    glui32 side = glyph_font_size(style_Normal);
+
+    return draw_glyph_sized(ch, style_Normal, side, side);
+}
+
+/* In Preformatted text: one character cell wide, so the columns after it stay
+ * in line, and as tall as the font is big. Spatterlight sets Preformatted in
+ * the grid's font at the buffer's size, so a cell is the grid's cell scaled
+ * by the two sizes; without a grid to measure, a typical monospaced advance
+ * of 0.6 of the size. */
+static void glyph_cell_size(double *width, double *height)
+{
+    glui32 size = glyph_font_size(style_Preformatted), gridsize = 0;
+
+    *width = size * 0.6;
+    *height = size * 1.2;
+    if (statuswin
+	&& glk_style_measure(statuswin, style_Normal, stylehint_Size, &gridsize)
+	&& gridsize > 0 && gridsize <= 200 && gcellw > 0 && gcellh > 0)
+    {
+	*width = gcellw * size / gridsize;
+	*height = gcellh * size / gridsize;
+    }
+    if (*width < 1)
+	*width = 1;
+    if (*height < 1)
+	*height = 1;
+}
+
+int draw_glyph_cell(uchar ch)
+{
+    double width, height;
+
+    glyph_cell_size(&width, &height);
+    return draw_glyph_sized(ch, style_Preformatted, (glui32)(width + 0.5),
+			    glyph_font_size(style_Preformatted));
+}
+
+/* A drop cap: `top` over `bottom`, one cell wide and two rows tall, hanging
+ * from the top of its line (InlineDown), which grows to hold it. */
+int draw_dropcap(uchar top, uchar bottom)
+{
+    glui32 colour, offset, length, image = 0;
+    double width, height;
+    uchar rows[16];
+    int i;
+
+    if (!glyph_drawable(top) || !glyph_drawable(bottom))
+	return 0;
+    colour = glyph_set_colour(style_Preformatted);
+    for (i = 0; i < ndropcaps; i++)
+	if (dropcaps[i].top == top && dropcaps[i].bottom == bottom)
+	    image = dropcaps[i].image;
+    if (!image)
+    {
+	glyph_rows(top, rows);
+	glyph_rows(bottom, rows + 8);
+	if (!glyph_write(rows, 16, colour, &offset, &length))
+	    return 0;
+	image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+					   offset, length);
+	if (!image)
+	    return 0;
+	if (ndropcaps < DROPCAP_MAX)
+	{
+	    dropcaps[ndropcaps].top = top;
+	    dropcaps[ndropcaps].bottom = bottom;
+	    dropcaps[ndropcaps++].image = image;
+	}
+    }
+    glyph_cell_size(&width, &height);
+    return glk_image_draw_scaled(mainwin, image, imagealign_InlineDown, 0,
+				 (glui32)(width + 0.5),
+				 (glui32)(2 * height + 0.5)) != 0;
 }
 
 #else
@@ -1664,6 +1921,19 @@ int glyph_drawable(uchar ch)
 int draw_glyph(uchar ch)
 {
     (void)ch;
+    return 0;
+}
+
+int draw_glyph_cell(uchar ch)
+{
+    (void)ch;
+    return 0;
+}
+
+int draw_dropcap(uchar top, uchar bottom)
+{
+    (void)top;
+    (void)bottom;
     return 0;
 }
 
@@ -1688,6 +1958,9 @@ void opch32(char ch)
     
     int space = op_space;
     int linefeed = op_linefeed;
+
+    if (status_capture)
+	raw_putc(ch);
     
     /* inhibit multiple spaces and linefeeds and spaces at the beginning of a line */
     if (!(space && ch == ' ') && !(linefeed && ch == '\n') && !(xpos == 0 && ch == ' '))
@@ -1745,6 +2018,8 @@ void opgfx(uchar ch)
     {
 	cap_putc(CAP_GLYPH);
 	cap_putc((char)ch);
+	raw_putc(CAP_GLYPH);
+	raw_putc((char)ch);
 	cap_glyphs = 1;
     }
     else if (status_capture || !draw_glyph(ch))

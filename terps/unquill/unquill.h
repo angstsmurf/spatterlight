@@ -69,6 +69,8 @@ void opch32(char);
 void opgfx(uchar);		/* graphics character 128-164, inline */
 int glyph_drawable(uchar);	/* whether draw_glyph() can draw it */
 int draw_glyph(uchar);		/* its picture; 0 if it can't be drawn */
+int draw_glyph_cell(uchar);	/* the same, one Preformatted cell wide */
+int draw_dropcap(uchar, uchar);	/* two of them stacked, hanging down */
 void put_ch(char);
 void put_str(char *);
 void status_begin(void);

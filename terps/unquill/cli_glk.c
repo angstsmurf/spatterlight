@@ -41,6 +41,7 @@ void glk_exit(void) { fflush(stdout); exit(0); }
 
 void glk_put_char(unsigned char ch) { putchar(ch); }
 void glk_put_string(char *s) { fputs(s, stdout); }
+void glk_set_style(glui32 styl) { (void)styl; }
 
 void glk_set_window(winid_t win) { (void)win; }
 void glk_window_clear(winid_t win) { (void)win; fputs("\n", stdout); }
