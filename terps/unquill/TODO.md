@@ -29,9 +29,13 @@ moves, so that each later step can be checked for unchanged output.
 
 Found while making the goldens:
 
-- [ ] **Shore Leave (`Shore Leave.tzx`, 2007) dies with "Invalid address
-      requested"** right after its intro. The golden records this; fix it
-      separately and update the golden.
+- [x] **Shore Leave (`Shore Leave.tzx`, 2007) died with "Invalid address
+      requested"** at its first ANYKEY. Its tape leaves the UDG system
+      variable at 0, so the early database's system messages were looked
+      for at 0x00A8. The read below `mem_base` longjmped into the "later
+      game" retry, which then failed too. An early database's UDGs sit at a
+      fixed 0x3DE bytes before its header, so that is the fallback now. It
+      has its own script.
 
 ## 1. Split `unquill.c` (2773 lines, about eight unrelated jobs)
 

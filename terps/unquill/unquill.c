@@ -396,10 +396,13 @@ void glk_main(void)
      * Robin of Sherlock, The Big Sleaze, Bored of the Rings parts 2 and 3) or
      * a tape (Bugsy) still has the ROM's default 0xFF58, a copy of its letters
      * A-U, or 0. A later database then starts 169 bytes before the signature,
-     * with its UDGs, as Quengle reads them. */
+     * with its UDGs, as Quengle reads them. An early one has its UDGs, then
+     * its system messages, at a fixed place 0x3DE bytes before the header:
+     * 0x6933 in each early game whose snapshot has the variable set (Sub Sunk,
+     * Manor of Madness, Herrgard). Shore Leave's tape has 0 there. */
     udgbase = zword(23675);
-    if (arch == ARCH_SPECTRUM && dbver && (udgbase < 0x5C00 || udgbase == 0xFF58))
-	udgbase = zxptr - 13 - 169;
+    if (arch == ARCH_SPECTRUM && (udgbase < 0x5C00 || udgbase == 0xFF58))
+	udgbase = dbver ? zxptr - 13 - 169 : zxptr - 0x3DE;
     font_init();	/* the font it prints in */
 
     maxcar1 = maxcar = zmem (zxptr);	/* Player's carrying capacity */

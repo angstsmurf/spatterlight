@@ -1,0 +1,15 @@
+
+
+
+look
+inventory
+examine me
+n
+s
+e
+w
+e
+n
+u
+d
+score
