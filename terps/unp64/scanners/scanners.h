@@ -35,6 +35,7 @@ void scnExomizer(UnpStr *unp);
 void scnFinalSuperComp(UnpStr *unp);
 void scnIntros(UnpStr *unp);
 void scnMasterCompressor(UnpStr *unp);
+void scnMCCracken(UnpStr *unp);
 void scnMegabyte(UnpStr *unp);
 void scnMrCross(UnpStr *unp);
 void scnMrZ(UnpStr *unp);

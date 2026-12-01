@@ -1182,6 +1182,7 @@
 		C3EC5026289C0C820078AB83 /* stdraw.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EC5024289C0C820078AB83 /* stdraw.c */; };
 		C3ED35092F464BE200E3A33D /* unzip_in_mem.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED35082F464BE200E3A33D /* unzip_in_mem.c */; };
 		C3ED4172296E895A006EACED /* time_cruncher.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4171296E895A006EACED /* time_cruncher.cpp */; };
+		C3ED4174296E895A006EAF01 /* mc_cracken.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4173296E895A006EAF01 /* mc_cracken.cpp */; };
 		C3ED631D2C6E0FCC000F90A8 /* ciderpress.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED63182C6E0FCC000F90A8 /* ciderpress.c */; };
 		C3ED631E2C6E0FCC000F90A8 /* ciderpress.h in Headers */ = {isa = PBXBuildFile; fileRef = C3ED63192C6E0FCC000F90A8 /* ciderpress.h */; };
 		C3ED631F2C6E0FCC000F90A8 /* woz2nib.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED631A2C6E0FCC000F90A8 /* woz2nib.c */; };
@@ -3946,6 +3947,7 @@
 		C3ED35072F464BE200E3A33D /* unzip_in_mem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = unzip_in_mem.h; sourceTree = "<group>"; };
 		C3ED35082F464BE200E3A33D /* unzip_in_mem.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = unzip_in_mem.c; sourceTree = "<group>"; };
 		C3ED4171296E895A006EACED /* time_cruncher.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = time_cruncher.cpp; sourceTree = "<group>"; };
+		C3ED4173296E895A006EAF01 /* mc_cracken.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = mc_cracken.cpp; sourceTree = "<group>"; };
 		C3ED63132C6E0E64000F90A8 /* libreadwoz.dylib */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = libreadwoz.dylib; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3ED63182C6E0FCC000F90A8 /* ciderpress.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ciderpress.c; sourceTree = "<group>"; };
 		C3ED63192C6E0FCC000F90A8 /* ciderpress.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ciderpress.h; sourceTree = "<group>"; };
@@ -7104,6 +7106,7 @@
 				C3EEEF56296C9CA30094DE93 /* tcs_crunch.cpp */,
 				C3EEEFAA296C9CA30094DE93 /* ar.cpp */,
 				C3ED4171296E895A006EACED /* time_cruncher.cpp */,
+				C3ED4173296E895A006EAF01 /* mc_cracken.cpp */,
 				C3EEEF58296C9CA30094DE93 /* xtc.cpp */,
 			);
 			path = scanners;
@@ -9682,6 +9685,7 @@
 				C3EEEF83296CC9890094DE93 /* mr_cross.cpp in Sources */,
 				C3EEEF61296C9CA40094DE93 /* exomizer.cpp in Sources */,
 				C3ED4172296E895A006EACED /* time_cruncher.cpp in Sources */,
+				C3ED4174296E895A006EAF01 /* mc_cracken.cpp in Sources */,
 				C3EEEF46296C9C050094DE93 /* exo_util.cpp in Sources */,
 				C3EEEF6C296C9CA40094DE93 /* scanners.cpp in Sources */,
 				C3EEEF66296C9CA40094DE93 /* section8.cpp in Sources */,
