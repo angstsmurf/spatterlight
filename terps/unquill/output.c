@@ -176,14 +176,19 @@ void opch32(char ch)
     if (cap.on)
 	sb_putc(&cap.raw, ch);
 
-    /* inhibit multiple spaces and linefeeds and spaces at the beginning of a line */
-    if (!(space && ch == ' ') && !(linefeed && ch == '\n') && !(xpos == 0 && ch == ' '))
+    /* inhibit multiple spaces and linefeeds and spaces at the beginning of a
+     * line. A backspace only moves the cursor left, onto a character the
+     * next one overwrites: the space in the early games' "I \b can also
+     * see", or the colon Bajke's runner prints after the day; here, where
+     * nothing printed can be taken back, it prints nothing. */
+    if (!(space && ch == ' ') && !(linefeed && ch == '\n') && !(xpos == 0 && ch == ' ')
+	&& ch != 8)
 	put_ch(ch);
 
-    /* count spaces */
+    /* count spaces; a backspace leaves the count alone */
     if (ch == ' ')
 	space = 1;
-    else
+    else if (ch != 8)
 	space = 0;
 
     if (ch == '\n')
@@ -198,7 +203,8 @@ void opch32(char ch)
 
     else if (ch == 8)
     {
-	xpos--;
+	if (xpos)
+	    xpos--;
     }
 
     /* autowrap ... in the original output  */

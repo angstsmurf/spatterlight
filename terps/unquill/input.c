@@ -3,6 +3,7 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
+#include "display.h"
 #include <time.h>
 
 /* Counts the player's commands and yes/no answers, so loadgame() can tell
@@ -104,12 +105,19 @@ char yesno(void)
 {
     char n;
 
+    /* The question and the answer go round opch32(), so its column and
+     * spacing are set here as if they had not. */
+    if (xpos)
+	glk_put_char(' ');
     while (1)
     {
 	glk_put_string("[yn] ");
 	n = getch();
 	glk_put_char(n);
 	glk_put_char('\n');
+	xpos = 0;
+	op_space = 0;
+	op_linefeed = 1;
 	if (n == 'Y' || n == 'y' || n == 'N' || n == 'n')
 	{
 	    player_chose();	/* an answer, not just a key to go on */

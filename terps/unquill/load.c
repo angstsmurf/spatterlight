@@ -596,10 +596,24 @@ static int zx_signature(const uchar *p)
  * mem_base for zxmemory. */
 static ushort find_signature(const uchar *mem, ushort base)
 {
-    ushort n;
+    ushort n, at;
     for (n = 0x5C00; n < 0xFFF5; n++)
 	if (zx_signature(mem + (n - base)))
 	    return n;
+    /* None: the early runner prints the colours with LD BC,12; LD DE,sig;
+     * CALL. Bajke's Slovenian release has longer system messages than its
+     * Croatian one, and they run over the colours up to the header's extra
+     * byte; the runner still points there (0x6775), and so does this. */
+    for (n = 0x5C00; n < 0x7000; n++)
+    {
+	const uchar *p = mem + (n - base);
+
+	if (p[0] != 0x01 || p[1] != 0x0C || p[2] != 0x00 || p[3] != 0x11 || p[6] != 0xCD)
+	    continue;
+	at = (ushort)(p[4] | p[5] << 8);
+	if (at > n && at < 0xFF00)
+	    return at;
+    }
     return 0;
 }
 
@@ -656,6 +670,35 @@ static int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
 #undef INIMG
 }
 
+/* How many of the location, object and message texts start just after a
+ * text's terminator (0x1F, stored complemented) when the database in `buf`
+ * is placed at `base`, as zx_quill_consistent() takes it, which it must
+ * have passed. */
+static int zx_text_starts(const uchar *buf, size_t len, size_t sigoff,
+			  unsigned base, int late)
+{
+    size_t zp = sigoff + 13 + (late ? 1 : 0);
+    unsigned count[3], table[3], i, k, at;
+    int score = 0;
+
+#define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
+    count[0] = buf[sigoff + 14];	/* objects */
+    count[1] = buf[sigoff + 15];	/* locations */
+    count[2] = buf[sigoff + 16];	/* messages */
+    table[0] = W16(zp + 8);
+    table[1] = W16(zp + 10);
+    table[2] = W16(zp + 12);
+    for (k = 0; k < 3; k++)
+	for (i = 0; i < count[k]; i++)
+	{
+	    at = W16(table[k] - base + 2 * i) - base;
+	    if (at > 0 && at < len && buf[at - 1] == 0xFF - 0x1F)
+		score++;
+	}
+#undef W16
+    return score;
+}
+
 /* Reconstruct a Spectrum RAM image from the code blocks of a custom-loader tape
  * (one whose game data rides in headerless blocks, so the standard-header pass
  * placed nothing). The blocks are concatenated in tape order, then located by
@@ -666,8 +709,8 @@ static int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
 static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
 {
     size_t   sigoff;
-    unsigned base, top;
-    int      late;
+    unsigned base, top, best = 0;
+    int      late, best_score = -1;
 
     if (codelen < 16 || codelen > 0xC000) return 0;  /* must fit RAM at 0x4000+ */
 
@@ -675,22 +718,42 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
     for (sigoff = 0; sigoff + 11 < codelen; sigoff++)
 	if (zx_signature(codebuf + sigoff))
 	    break;
-    if (sigoff + 11 >= codelen) return 0;            /* no database here */
+    if (sigoff + 11 >= codelen)
+    {
+	/* No signature, but a block of the whole 48K is the memory from
+	 * 0x4000, where the runner may still point at it (Bajke_Sl.tzx; see
+	 * find_signature()). */
+	if (codelen != 0xC000)
+	    return 0;
+	memcpy(img + 0x4000, codebuf, codelen);
+	return find_signature(img, 0) != 0;
+    }
 
-    /* Highest base that still keeps the whole image inside the 64K address
-     * space; walk downward and take the first self-consistent placement. */
+    /* Of the self-consistent placements, from the highest base that keeps
+     * the image inside the 64K address space downward, take the one where
+     * most texts start just after another's terminator: COLOSSAL.TAP's block
+     * is consistent three bytes too high as well, where the table entries
+     * land in the middle of the texts. */
     top = (unsigned)(0x10000 - codelen);
     for (base = top; base >= 0x4000; base--)
 	for (late = 1; late >= 0; late--)
 	    if (zx_quill_consistent(codebuf, codelen, sigoff, base, late))
 	    {
-		memcpy(img + base, codebuf, codelen);
-		return 1;
+		int score = zx_text_starts(codebuf, codelen, sigoff, base, late);
+		if (score > best_score)
+		{
+		    best_score = score;
+		    best = base;
+		}
 	    }
-    return 0;
+    if (best_score < 0)
+	return 0;
+    memcpy(img + best, codebuf, codelen);
+    return 1;
 }
 
-/* Load a ZX Spectrum .tzx tape image. Standard-loader games carry each CODE
+/* Load a ZX Spectrum .tzx or .tap tape image (`tap`: a .tap, the blocks
+ * with no block ids). Standard-loader games carry each CODE
  * block behind a tape header giving its load address; those are copied straight
  * into place, reconstructing the RAM image a real machine would hold after all
  * LOAD "" CODE calls. Custom turbo-loader games (e.g. Bugsy) instead store the
@@ -698,10 +761,10 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
  * when the standard pass yields no Quill database, we fall back to
  * tzx_rebuild_custom, which self-locates the concatenated code blocks. A
  * loading screen (a ~6912-byte block) is captured into zxloadscreen. */
-static void load_tzx(void)
+static void load_zx_tape(int tap)
 {
     long filelen;
-    uchar *raw = read_whole_file(".tzx", &filelen);
+    uchar *raw = read_whole_file(tap ? ".tap" : ".tzx", &filelen);
     size_t pos;
     int pending_code = 0;     /* preceded by a standard CODE header        */
     int pending_basic = 0;    /* next data block is the BASIC loader        */
@@ -709,8 +772,10 @@ static void load_tzx(void)
     uchar *img;               /* absolute 64K Spectrum image we assemble   */
     uchar *codebuf;
     size_t codelen = 0;
+    uchar *moved = NULL;      /* a CODE block whose database is not where it loads */
+    size_t movedlen = 0;
 
-    if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
+    if (!tap && (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0))
 	die("'%s' is not a ZX Spectrum TZX tape image.", inname);
 
     arch = ARCH_SPECTRUM;
@@ -720,16 +785,23 @@ static void load_tzx(void)
     codebuf = malloc((size_t)filelen + 2);
     if (!img || !codebuf) die("Out of memory loading '%s'.", inname);
 
-    pos = 10; /* skip 10-byte TZX header */
+    pos = tap ? 0 : 10; /* skip 10-byte TZX header */
 
     while (pos < (size_t)filelen)
     {
-	uchar id = raw[pos++];
+	uchar id = tap ? 0 : raw[pos++];
 	size_t dlen = 0;
 	uchar *data = NULL;
 
 	switch (id)
 	{
+	case 0: /* a .tap holds only the blocks: len(2) + data */
+	    if (pos + 2 > (size_t)filelen) goto tzx_done;
+	    dlen = raw[pos] | ((size_t)raw[pos+1] << 8);
+	    data = raw + pos + 2;
+	    pos += 2 + dlen;
+	    if (pos > (size_t)filelen) goto tzx_done;
+	    break;
 	case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
 	    if (pos + 4 > (size_t)filelen) goto tzx_done;
 	    dlen = raw[pos+2] | ((size_t)raw[pos+3] << 8);
@@ -772,7 +844,9 @@ static void load_tzx(void)
 
 	if (dlen < 2 || !data) { pending_code = 0; pending_basic = 0; continue; }
 
-	if (data[0] == 0x00) /* flag 0x00 = standard header block */
+	/* flag 0x00 and 19 bytes = a standard header block. Bajke's game is a
+	 * headerless block with flag 0 too, the 48K from 0x4000. */
+	if (data[0] == 0x00 && dlen == 19)
 	{
 	    /* Standard Spectrum tape header: flag(1) + type(1) + name(10) +
              * datalen(2) + param1/load-addr(2) + param2(2) + checksum(1) = 19 bytes */
@@ -802,10 +876,23 @@ static void load_tzx(void)
 
 	    if (data[0] == 0xFF && pending_code)      /* standard CODE data */
 	    {
-		size_t n = paylen;
+		size_t n = paylen, sigoff;
 		if (n > (size_t)(0x10000 - pending_addr))
 		    n = (size_t)(0x10000 - pending_addr);
 		memcpy(img + pending_addr, payload, n);
+
+		/* The loader may move it: Bugsy's .tap loads its code at
+		 * 0x6057, but its database's pointers fit elsewhere. */
+		for (sigoff = 0; sigoff + 12 < n; sigoff++)
+		    if (zx_signature(payload + sigoff))
+			break;
+		if (sigoff + 12 < n && !moved
+		    && !zx_quill_consistent(payload, n, sigoff, pending_addr, 1)
+		    && !zx_quill_consistent(payload, n, sigoff, pending_addr, 0))
+		{
+		    moved = payload;
+		    movedlen = n;
+		}
 	    }
 	    else if (!pending_basic &&                /* skip the BASIC loader */
 		     !(paylen >= ZX_SCREEN_SIZE && paylen <= ZX_SCREEN_SIZE + 0x40))
@@ -822,6 +909,12 @@ static void load_tzx(void)
 tzx_done:
     /* Standard-loader game? The CODE blocks are already in place. Otherwise
      * rebuild from the gathered custom-loader code blocks. */
+    if (moved)
+    {
+	memset(img, 0, 0x10000);
+	if (!tzx_rebuild_custom(img, moved, movedlen))
+	    memset(img, 0, 0x10000);
+    }
     if (!find_signature(img, 0) && !tzx_rebuild_custom(img, codebuf, codelen))
     {
 	free(img);
@@ -840,7 +933,7 @@ tzx_done:
     free(img);
     free(codebuf);
     free(raw);
-    glk_put_string(".tzx tape image loaded.\n");
+    glk_put_string(tap ? ".tap tape image loaded.\n" : ".tzx tape image loaded.\n");
 }
 
 /* Whether a Spectrum database at `zxptr` reads as an early game: its table
@@ -1145,10 +1238,10 @@ static void dsk_block(const uchar *raw, size_t len, int dirtrack, int first,
 /* A disk's files, in the order of their first directory entries: each is
  * read whole, from its extents in order, and tried. An AMSDOS binary file is
  * tried as a CPC game, a +3DOS CODE file as a Spectrum one, whose database
- * must fit the file at its address. The Zenobi disks of April 7th and others
- * hold the game as banks for a 128K runner, whose database points outside
- * its file, and as a file with no header, which is not read: their tapes
- * and snapshots are. */
+ * must fit the file at its address, and a file with no header as a
+ * headerless tape block: the Zenobi disks of April 7th and others hold the
+ * game as such a file, beside banks for a 128K runner, whose database
+ * points outside its file. */
 static void load_dsk(void)
 {
     long filelen;
@@ -1179,7 +1272,7 @@ static void load_dsk(void)
     for (i = 0; i < 64 && !found; i++)
     {
 	const uchar *e = dir + 32 * i;
-	size_t n = 0;
+	size_t n = 0, recs = 0;
 
 	if (e[0] > 15)
 	    continue;
@@ -1196,6 +1289,7 @@ static void load_dsk(void)
 
 		if (f[0] != e[0] || memcmp(f + 1, e + 1, 11) || f[12] != x)
 		    continue;
+		recs += f[15];	/* its 128-byte records */
 		for (k = 0; k < 16 && f[16 + k] && n + 1024 <= 0x10000 + 0x400; k++)
 		{
 		    dsk_block(raw, len, dirtrack, first, f[16 + k], data + n);
@@ -1234,6 +1328,14 @@ static void load_dsk(void)
 		found = 1;
 	    }
 	}
+	else if (recs * 128 <= n && tzx_rebuild_custom(img, data, recs * 128))
+	{
+	    /* A file with no header, which the game's own loader reads to
+	     * where it belongs: April 7th's APRILC. It is placed as a
+	     * headerless tape block is. */
+	    zx_take(img);
+	    found = 1;
+	}
     }
     free(img);
     free(data);
@@ -1262,7 +1364,9 @@ void load_game_file(void)
     else if (has_extension(inname, ".t64"))
 	load_t64();
     else if (has_extension(inname, ".tzx"))
-	load_tzx();
+	load_zx_tape(0);
+    else if (has_extension(inname, ".tap"))
+	load_zx_tape(1);
     else if (has_extension(inname, ".cdt"))
 	load_cdt();
     else if (has_extension(inname, ".dsk"))

@@ -101,10 +101,23 @@ static void report_all_drawing(void)
 
 void glk_exit(void) { report_all_drawing(); fflush(stdout); exit(0); }
 
+/* Text sent to a text grid (the status bar) is printed as one line,
+ * "[status] text", when the game sets another window. */
+static int in_grid = 0;
+
 void glk_put_char(unsigned char ch) { putchar(ch); }
 void glk_put_string(char *s) { fputs(s, stdout); }
 void glk_set_style(glui32 styl) { (void)styl; }
-void glk_set_window(winid_t win) { (void)win; }
+void glk_set_window(winid_t win)
+{
+    int grid = win && win->type == wintype_TextGrid;
+
+    if (in_grid && !grid)
+	putchar('\n');
+    else if (grid && !in_grid)
+	fputs("[status] ", stdout);
+    in_grid = grid;
+}
 
 winid_t glk_window_open(winid_t split, glui32 method, glui32 size,
 			glui32 wintype, glui32 rock)
@@ -153,7 +166,7 @@ void glk_window_clear(winid_t win)
 	win->hash = 0;
 	win->drawn = 1;
     }
-    else
+    else if (!win || win->type != wintype_TextGrid)
 	fputs("\n", stdout);
 }
 

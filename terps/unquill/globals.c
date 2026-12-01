@@ -16,6 +16,7 @@ FILE *infile;
 
 char arch = ARCH_SPECTRUM;
 char dbver = 0;
+uchar zx_clock = 0, zx_clock_hour = 0, zx_clock_day = 0;
 ushort vocab, dict;
 ushort loctab, objtab, msgtab;
 ushort sysbase;

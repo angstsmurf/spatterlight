@@ -17,6 +17,8 @@
 */
 
 
+#include <time.h>
+
 #include "unquill.h"
 #include "display.h"
 
@@ -47,6 +49,7 @@ typedef struct UndoState {
 
 /* A ring of the last MAX_UNDOS snapshots: undo_count of them, the newest
  * just before undo_next. */
+static time_t clock_last;		/* when clock_tick() last ran */
 static UndoState undos[MAX_UNDOS];
 static int undo_next = 0;
 static int undo_count = 0;
@@ -276,6 +279,16 @@ void initgame(void)
     obase = postab; /* Object initial positions table */
     for (n = 0; n < 36; n++) flags[n] = 0;
 
+    if (zx_clock)
+    {
+	/* As Bajke's runner starts it, then sets flags 26 and 27 to 1. */
+	flags[26] = 1;
+	flags[27] = 1;
+	flags[28] = zx_clock_hour;
+	flags[29] = zx_clock_day;
+	clock_last = time(NULL);
+    }
+
     NUMCAR = 0;
     for (n = 0; n < NOBJPOS; n++)
     {
@@ -469,6 +482,30 @@ static void tick_flags_each_turn(void)
 }
 
 /* Print one of the four prompts at random, and read the player's line. */
+/* Move the runner's clock on (see zx_clock) by the real seconds the
+ * player took over a command, a game minute each, or by 10 in testing.
+ * At the end of day 30 the runner resets the machine; here the game
+ * starts again. */
+static void clock_tick(void)
+{
+    time_t now = time(NULL);
+    long secs = gli_determinism ? 10 : (long)(now - clock_last);
+
+    clock_last = now;
+    while (secs-- > 0)
+    {
+	if (++flags[27] < 60) continue;
+	flags[27] = 0;
+	if (++flags[28] <= 23) continue;
+	flags[28] = 0;
+	if (++flags[29] == 31)
+	{
+	    estop = 1;
+	    return;
+	}
+    }
+}
+
 static void read_command(char *buf, int cap)
 {
     /* The CPC's prompts start with a row of spaces, to move the cursor down
@@ -478,8 +515,12 @@ static void read_command(char *buf, int cap)
 	opch32('\n');
     sysmess((erkyrath_random() & 3) + 2);
     opch32('\n');
-    if (dbver == 0) sysmess(28);
+    /* An early runner's cursor: an inverse space in Sub Sunk, "_" in
+     * Bajke. The input line has its own. */
+    if (dbver == 0 && sysmess_has_letters(28)) sysmess(28);
     read_line(buf, cap);
+    if (zx_clock)
+	clock_tick();
 }
 
 /* What the play loop does with a line after handle_meta(). */

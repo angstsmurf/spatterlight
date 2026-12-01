@@ -223,6 +223,78 @@ int glkunix_startup_code(glkunix_startup_t *data)
     return TRUE;
 }
 
+/* Where an early Spectrum runner keeps its system messages, from its own
+ * code, or 0. The routine that prints one starts it with LD HL,sysbase
+ * after a CP 0xFD; JR NC: 0x6273 in Sub Sunk, at 0x69DB, as the fixed place
+ * gives it. Bajke's runner, translated, has its messages elsewhere (0x6B3B),
+ * and plain: it complements them when the game starts, with LD HL,addr;
+ * LD BC,len, then a loop of LD A,(HL); XOR 0xFF; LD (HL),A, at 0x5F27. A
+ * tape holds them as they were saved, so that is done here, unless they
+ * already end in the complemented 0x1F, as in a snapshot of a game that has
+ * started. */
+static ushort early_runner_sysbase(ushort zxptr)
+{
+    static const uchar print[] = { 0xFE, 0xFD, 0x30, 0x11, 0x21 };
+    static const uchar flip[] = { 0x7E, 0xEE, 0xFF, 0x77, 0x23, 0x0B,
+				  0x78, 0xB1, 0x20, 0xF6 };
+    ushort a, sysbase = 0, at, len, i;
+    int plain = 0, flipped = 0;
+
+    for (a = mem_base; a + 16 < zxptr && !sysbase; a++)
+	if (!memcmp(zxmemory + (a - mem_base), print, sizeof(print)))
+	    sysbase = zword(a + 5);
+    if (!sysbase)
+	return 0;
+    for (a = mem_base; a + 16 < zxptr; a++)
+	if (zmem(a) == 0x21 && zword(a + 1) == sysbase && zmem(a + 3) == 0x01
+	    && !memcmp(zxmemory + (a + 6 - mem_base), flip, sizeof(flip)))
+	{
+	    len = zword(a + 4);
+	    if ((long)sysbase + len > (long)mem_base + mem_size)
+		break;
+	    for (i = 0; i < len; i++)
+	    {
+		plain += zmem(sysbase + i) == 0x1F;
+		flipped += zmem(sysbase + i) == 0xFF - 0x1F;
+	    }
+	    if (plain > flipped)
+		for (i = 0; i < len; i++)
+		{
+		    at = (ushort)(sysbase + i - mem_base);
+		    zxmemory[at] ^= 0xFF;
+		}
+	    break;
+	}
+    return sysbase;
+}
+
+/* Whether an early Spectrum runner keeps a clock, and where it starts it.
+ * Bajke's starts it at 0x5F38, with XOR A; LD B,hour; LD C,day, into flags
+ * 27-29 (IX+0x1B-0x1D), and an interrupt every 50th frame (0x5F8D) moves
+ * flag 27 on, carrying into 28 at 60 and into 29 after 23. Its game has day
+ * and night: with the flags at 0 it starts in the dark at midnight. */
+static void early_runner_clock(ushort zxptr)
+{
+    static const uchar start[] = { 0xDD, 0x77, 0x1B, 0xDD, 0x70, 0x1C,
+				   0xDD, 0x71, 0x1D };
+    static const uchar tick[] = { 0x21, 0x1B, 0x5B, 0x3E, 0x3C, 0x34, 0xBE };
+    ushort a, found = 0;
+
+    zx_clock = 0;
+    for (a = mem_base; a + 16 < zxptr; a++)
+	if (!memcmp(zxmemory + (a - mem_base), tick, sizeof(tick)))
+	    found = 1;
+    for (a = mem_base + 5; found && a + 16 < zxptr; a++)
+	if (!memcmp(zxmemory + (a - mem_base), start, sizeof(start))
+	    && zmem(a - 5) == 0xAF && zmem(a - 4) == 0x06 && zmem(a - 2) == 0x0E)
+	{
+	    zx_clock = 1;
+	    zx_clock_hour = zmem(a - 3);
+	    zx_clock_day = zmem(a - 1);
+	    return;
+	}
+}
+
 /* Read the database header at `zxptr` into the globals. */
 static void parse_header(ushort zxptr)
 {
@@ -262,8 +334,10 @@ static void parse_header(ushort zxptr)
     msgtab  = zword(zxptr + 12);
     if (dbver)
 	sysbase = zword(zxptr + 14);
-    else
+    else if (arch != ARCH_SPECTRUM || !(sysbase = early_runner_sysbase(zxptr)))
 	sysbase = udgbase + 168;	/* just after the UDGs */
+    if (!dbver && arch == ARCH_SPECTRUM)
+	early_runner_clock(zxptr);
     conntab = zword(zxptr + 14 + (dbver ? 2 : 0));
     if (dbver)
 	objmap = zword(zxptr + 22);

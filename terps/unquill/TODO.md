@@ -244,3 +244,28 @@ initgame), each naming the sizes again.
       Kali, Torreoscura, the French cracks with the database at 0x0040,
       Robin of Sherlock's `.dsk`, some magazine compilations. The +3 Zenobi
       disks are left out on purpose.
+
+## Spectrum tapes, +3 disks and early runners — done
+
+- [x] `.tap` images load: the blocks of a `.tzx` without the block ids,
+      a header being a 19-byte block with flag 0.
+- [x] Spectrum +3 `.dsk` images load: each PLUS3DOS CODE file is placed at
+      its address, and a file with no header (Corporal Stone's) as a
+      headerless tape block is.
+- [x] Bajke (English, Croatian and Slovenian): an early runner with system
+      messages from sysbase and a clock. TURNS draws its status line
+      (day, time, turns, score) in a one-row grid window at the top. The
+      Slovenian release's longer system messages overwrite the signature,
+      so the database is found from the runner's `LD DE,sig` (0x6775).
+- [x] A backspace prints nothing and moves the column back; the early
+      runners' cursor system message (28) is not printed.
+- [ ] Not done: the Zenobi +3 disks (April 7th, Behold Atlantis, A Serpentine
+      Tale, Bulbo, Curse of Calutha, Deek's Deeds) and Behind Closed Doors
+      5 and 6 (disk and tape). They run a 128K runner that pages the game
+      in from banks their own loaders lay out; their tapes and snapshots,
+      where there are any, load. Bugsy's `.tap` is a repacked turbo tape;
+      its `.tzx` loads. Side-2 and data tapes (Bored of the Rings, Bulbo,
+      Cuddles, Astrologer's Crown, Harvesting Moon) hold no runner. Also
+      failing: AMIGAAD, Beatle Quest's `.tzx`, Crystal Quest and A Tangled
+      Tale (Pocket Money), Countdown, BROOK.Z80, Ayforia Kingdom's Russian
+      `.tap`, and every `.mgt` and `.trd`.

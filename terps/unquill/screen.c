@@ -569,6 +569,46 @@ void status_end(void)
     }
 }
 
+/* A status line the game draws at the top of the screen, as `print` prints
+ * it, starting at column `col`: Bajke's clock, which its runner prints in
+ * TURNS with an AT 0,1. It goes in the status grid, given a row for it, and
+ * the story is left as it was. */
+void status_bar(void (*print)(void), int col)
+{
+    Capture saved = cap;
+    int x = xpos, space = op_space, linefeed = op_linefeed;
+
+    memset(&cap, 0, sizeof cap);
+    cap.attr = plain_attr();
+    cap.on = 1;
+    xpos = col;
+    op_space = op_linefeed = 0;
+    print();
+    cap.on = 0;
+    xpos = x;
+    op_space = space;
+    op_linefeed = linefeed;
+
+    if (!statuswin && mainwin)
+	statuswin = glk_window_open(mainwin, winmethod_Above | winmethod_Fixed,
+				    1, wintype_TextGrid, 0);
+    else if (statuswin && glk_window_get_parent(statuswin))
+	glk_window_set_arrangement(glk_window_get_parent(statuswin),
+				   winmethod_Above | winmethod_Fixed, 1, statuswin);
+    if (statuswin)
+    {
+	sb_putc(&cap.text, '\0');
+	glk_set_window(statuswin);
+	glk_window_clear(statuswin);
+	glk_window_move_cursor(statuswin, (glui32)col, 0);
+	glk_put_string(cap.text.buf);
+	glk_set_window(mainwin);
+    }
+    free(cap.raw.buf);
+    free(cap.text.buf);
+    cap = saved;
+}
+
 static void print_message(uchar n)
 {
     oneitem(msgtab, n);

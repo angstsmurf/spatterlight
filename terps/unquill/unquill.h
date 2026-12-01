@@ -60,6 +60,7 @@ void put_line_break(void);
 void put_str(char *);
 void status_begin(void);
 void status_end(void);
+void status_bar(void (*print)(void), int col);	/* a line drawn at the top */
 extern winid_t statuswin;		/* the status window (screen.c) */
 void draw_location_graphic(uchar loc);	/* illustrator.c */
 void pic_relayout(void);		/* illustrator.c */
@@ -128,6 +129,9 @@ extern FILE *infile;		/* the game file */
 
 /* The database header. */
 extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
+/* A runner's clock in flags 27-29, the minutes, hours and day, which a
+ * real second moves on a minute (Bajke), and where it starts. */
+extern uchar zx_clock, zx_clock_hour, zx_clock_day;
 extern char dbver;		/* 0: an early Spectrum game; 5: C64;
 				 * 10: a later Spectrum game, or CPC */
 extern ushort vocab, dict;	/* the vocabulary; the text compression
