@@ -360,6 +360,8 @@ void loadgame(void)
 	FILE *loadfp;
 	char filename[255];
 	uchar savefile[0x104];
+	/* input_count when the player last cancelled the file dialog. */
+	static unsigned long cancelled_at = (unsigned long)-1;
 	
 	opch32('\n');
 #if 0
@@ -371,9 +373,24 @@ void loadgame(void)
 		filename[l] = 0;
 #else
 	frefid_t fref;
+	/* A later part of a multi-part game, such as Very Big Cave Adventure
+	 * part 2, starts by asking for the position saved at the end of the
+	 * previous part, and asks again for as long as none is loaded. If the
+	 * player cancelled the dialog and the game asks again before they have
+	 * typed or pressed anything, cancelling was the only way they had to
+	 * say they want out: end the game rather than open the dialog for ever. */
+	if (cancelled_at == input_count)
+	{
+	    glk_put_string("No saved position was loaded, and the game cannot "
+			   "go on without one.\n");
+	    glk_exit();
+	}
 	fref = glk_fileref_create_by_prompt(fileusage_SavedGame, filemode_Read, 0);
 	if (fref == NULL)
+	{
+	    cancelled_at = input_count;
 	    return;
+	}
 	strncpy(filename, glkunix_fileref_get_filename(fref), sizeof(filename) - 1);
 	filename[sizeof(filename) - 1] = '\0';
 	glk_fileref_destroy(fref);
@@ -691,12 +708,12 @@ void listat(uchar locno)
 			if (locno < 253)
                   	{
 				sysmess(alsosee);
-				put_ch('\n');
+				put_line_break();
 			}
 		}
 		put_str("    ");
 		oneitem(objtab,n);
-		put_ch('\n');
+		put_line_break();
 	}
 }
 

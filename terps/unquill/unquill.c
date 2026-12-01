@@ -123,6 +123,7 @@ extern glui32 gli_determinism;
 extern int gli_enable_graphics;
 extern int gli_slowdraw;
 extern int gli_sa_delays;
+extern int gli_voiceover_on;	/* VoiceOver is running */
 #endif
 
 static ushort ucptr;
@@ -1208,6 +1209,14 @@ static size_t caplen = 0, capcap = 0;
  * printed only when it isn't the one printed so last. */
 #define CAP_GLYPH '\x01'
 static int    cap_glyphs = 0;
+
+/* A colour code (INK, PAPER, BRIGHT, INVERSE) in the description is kept in
+ * rawbuf as CAP_ATTR and the attribute it leaves PRINT using: ink in bits
+ * 0-2, paper 3-5, bright 6 and inverse 7, as the Spectrum's attribute byte
+ * but with inverse where flash goes. Flash and over are ignored. Sub Sunk
+ * draws each location's picture with coloured spaces and graphics this way. */
+#define CAP_ATTR '\x02'
+static uchar  cap_attr = 0x38;
 static char  *glyph_desc = NULL;	/* the description last printed so */
 static size_t glyph_desc_len = 0;
 
@@ -1253,6 +1262,18 @@ void put_str(char *s)
 	glk_put_string(s);
 }
 
+static void raw_putc(char c);
+
+/* A line break of the interpreter's own, such as after each object listed:
+ * a description laid out as the Spectrum's screen gets it too, where the game
+ * starts each object on a line of its own (Sub Sunk's locker room). */
+void put_line_break(void)
+{
+    if (status_capture)
+	raw_putc('\n');
+    put_ch('\n');
+}
+
 static void raw_putc(char c)
 {
     if (rawlen + 1 >= rawcap)
@@ -1267,11 +1288,41 @@ static void raw_putc(char c)
     rawbuf[rawlen++] = c;
 }
 
+/* The screen's own colours, ATTR_P as the snapshot left it, without flash:
+ * those of text that no colour code has touched. */
+static uchar plain_attr(void)
+{
+    return arch == ARCH_SPECTRUM ? (zmem(23693) & 0x7F) : 0x38;
+}
+
+void opattr(uchar code, uchar value)
+{
+    uchar a = cap_attr;
+
+    switch (code)
+    {
+    case 0x10: if (value < 8) a = (uchar)((a & ~0x07) | value); break;
+    case 0x11: if (value < 8) a = (uchar)((a & ~0x38) | value << 3); break;
+    case 0x13: if (value < 2) a = (uchar)((a & ~0x40) | value << 6); break;
+    case 0x14: if (value < 2) a = (uchar)((a & ~0x80) | value << 7); break;
+    default: return;	/* flash, over, and 8 and 9 (transparent, contrast) */
+    }
+    if (a == cap_attr)
+	return;
+    cap_attr = a;
+    if (status_capture)
+    {
+	raw_putc(CAP_ATTR);
+	raw_putc((char)a);
+    }
+}
+
 void status_begin(void)
 {
     caplen = 0;
     rawlen = 0;
     cap_glyphs = 0;
+    cap_attr = plain_attr();
     status_capture = 1;
 }
 
@@ -1280,8 +1331,50 @@ void status_begin(void)
 typedef struct
 {
     unsigned short cells[SCREEN_COLS];	/* < 256 a character, else 256 + a graphic */
+    uchar attrs[SCREEN_COLS];		/* each cell's attribute, as cap_attr */
     int n;				/* its length, trailing spaces dropped */
 } screen_row;
+
+/* Whether a cell has a paper of its own: its paper, or with inverse its ink,
+ * is another colour than the screen's paper. Brightness doesn't count: Sub
+ * Sunk prints its text on bright white, on a screen of white. Nor does ink: a
+ * graphic on the screen's paper is drawn in the text colour, which shows on
+ * any theme, where its own ink might not. */
+static int cell_coloured(uchar attr, uchar plain)
+{
+    return ((attr >> 7 & 1 ? attr : attr >> 3) & 7) != (plain >> 3 & 7);
+}
+
+/* Whether a row is a picture drawn in colours: graphics and spaces, some of
+ * them coloured. A row with letters in it stays text, whatever its colours,
+ * so that it can still be read (The Boggit's credits, Bored of the Rings'
+ * runes). */
+static int row_coloured(const screen_row *row, uchar plain)
+{
+    int i, coloured = 0;
+
+    for (i = 0; i < row->n; i++)
+    {
+	if (row->cells[i] < 256 && row->cells[i] != ' ')
+	    return 0;
+	if (cell_coloured(row->attrs[i], plain))
+	    coloured = 1;
+    }
+    return coloured;
+}
+
+static int row_has_coloured_graphic(const screen_row *row, uchar plain)
+{
+    int i;
+
+    for (i = 0; i < row->n; i++)
+	if (row->cells[i] >= 256 && cell_coloured(row->attrs[i], plain))
+	    return 1;
+    return 0;
+}
+
+static int draw_colour_cells(const screen_row *rows, int nrows, int col,
+			     int ncols, uchar plain, int solid);
 
 /* Add an empty row; 0 if out of memory. */
 static int screen_row_open(screen_row **rows, int *nrows)
@@ -1296,11 +1389,13 @@ static int screen_row_open(screen_row **rows, int *nrows)
     return 1;
 }
 
-/* End a row at column `col`, its trailing spaces dropped. */
-static void screen_row_close(screen_row *row, int col)
+/* End a row at column `col`, its trailing spaces dropped, unless they show
+ * a colour (which only a row drawn as a picture does). */
+static void screen_row_close(screen_row *row, int col, uchar plain)
 {
     row->n = col;
-    while (row->n > 0 && row->cells[row->n - 1] == ' ')
+    while (row->n > 0 && row->cells[row->n - 1] == ' '
+	   && !cell_coloured(row->attrs[row->n - 1], plain))
 	row->n--;
 }
 
@@ -1322,15 +1417,55 @@ static int screen_dropcap(const screen_row *row, const screen_row *next)
     return c;
 }
 
-/* Print a row; a drop cap at column `cap` has `bottom` as its lower half. */
-static void screen_row_print(const screen_row *row, int cap, uchar bottom)
+/* Whether VoiceOver is running: then letters stay text, which it can read,
+ * even inside a picture. */
+static int voiceover(void)
 {
-    int i;
+#ifdef SPATTERLIGHT
+    return gli_voiceover_on;
+#else
+    return 0;
+#endif
+}
 
-    for (i = 0; i < row->n; i++)
+/* Print a row; a drop cap at column `cap` has `bottom` as its lower half. A
+ * graphic with a paper of its own is drawn in its colours, as a picture of
+ * the cell. So is every coloured cell, and every graphic, up to the last
+ * cell of a picture beside the text (Sub Sunk's locker room), the graphics
+ * on the screen's paper too, as part of the picture, and its letters too,
+ * unless VoiceOver is on. A space in the screen's
+ * paper is left as text is, on the window's background (inside Hampstead's
+ * frame). Letters, and spaces
+ * outside pictures, stay text, without their colours. */
+static void screen_row_print(const screen_row *row, int cap, uchar bottom,
+			     uchar plain)
+{
+    int i, n = row->n, last = -1, run;
+
+    while (n > 0 && row->cells[n - 1] == ' ')
+	n--;			/* kept for their colour, which text hasn't */
+    /* The picture's last cell: the end of a run of coloured cells that
+     * starts with a graphic. Coloured text not joined to one stays text
+     * (Bored of the Rings' "* Part 3 *"). */
+    for (i = 0, run = 0; i < n; i++)
+	if (!cell_coloured(row->attrs[i], plain))
+	    run = 0;
+	else if (run || row->cells[i] >= 256)
+	{
+	    run = 1;
+	    last = i;
+	}
+    for (i = 0; i < n; i++)
     {
 	unsigned short cell = row->cells[i];
-	if (cell < 256)
+	int coloured = cell_coloured(row->attrs[i], plain);
+
+	if (i != cap
+	    && (cell >= 256 ? coloured || i <= last
+		: coloured && i <= last && (cell == ' ' || !voiceover()))
+	    && draw_colour_cells(row, 1, i, 1, plain, i <= last))
+	    ;
+	else if (cell < 256)
 	    glk_put_char((uchar)cell);
 	else if (i == cap && draw_dropcap((uchar)(cell - 256), bottom))
 	    ;
@@ -1350,6 +1485,7 @@ static void status_print_screen(void)
 {
     screen_row *rows = NULL;
     int nrows = 0, col = 0, open = 0, r, blanks = 0, printed = 0;
+    uchar plain = plain_attr(), attr = plain;
     size_t i;
 
     for (i = 0; i < rawlen; i++)
@@ -1357,6 +1493,11 @@ static void status_print_screen(void)
 	uchar c = (uchar)rawbuf[i];
 	unsigned short cell;
 
+	if (c == (uchar)CAP_ATTR && i + 1 < rawlen)
+	{
+	    attr = (uchar)rawbuf[++i];
+	    continue;
+	}
 	if (c == '\b')
 	{
 	    if (col > 0)
@@ -1368,7 +1509,7 @@ static void status_print_screen(void)
 	    /* the row ends: a line feed, or a character with the row full */
 	    if (!open && !screen_row_open(&rows, &nrows))
 		break;
-	    screen_row_close(&rows[nrows - 1], col);
+	    screen_row_close(&rows[nrows - 1], col, plain);
 	    open = 0;
 	    col = 0;
 	    if (c == '\n')
@@ -1384,10 +1525,11 @@ static void status_print_screen(void)
 		break;
 	    open = 1;
 	}
+	rows[nrows - 1].attrs[col] = attr;
 	rows[nrows - 1].cells[col++] = cell;
     }
     if (open)
-	screen_row_close(&rows[nrows - 1], col);
+	screen_row_close(&rows[nrows - 1], col, plain);
 
     glk_set_style(style_Preformatted);
     for (r = 0; r < nrows; r++)
@@ -1402,10 +1544,31 @@ static void status_print_screen(void)
 	if (blanks)
 	    glk_put_char('\n');
 	blanks = 0;
+	if (row_coloured(&rows[r], plain))
+	{
+	    /* A run of rows with colours in it is drawn as one picture, at
+	     * the Spectrum's proportions, unless it goes on into the rows of
+	     * text next to it (Hampstead's frame round its title): then each
+	     * row is printed as those are, cell by cell, so that they meet. */
+	    int end = r + 1;
+
+	    while (end < nrows && row_coloured(&rows[end], plain))
+		end++;
+	    if (!(r > 0 && row_has_coloured_graphic(&rows[r - 1], plain))
+		&& !(end < nrows && row_has_coloured_graphic(&rows[end], plain))
+		&& draw_colour_cells(&rows[r], end - r, 0, SCREEN_COLS, plain, 1))
+	    {
+		glk_put_char('\n');
+		r = end - 1;
+		printed = 1;
+		continue;
+	    }
+	}
 	if (r + 1 < nrows)
 	    cap = screen_dropcap(&rows[r], &rows[r + 1]);
 	screen_row_print(&rows[r], cap,
-			 cap >= 0 ? (uchar)(rows[r + 1].cells[cap] - 256) : 0);
+			 cap >= 0 ? (uchar)(rows[r + 1].cells[cap] - 256) : 0,
+			 plain);
 	if (cap >= 0)
 	    r++;		/* the drop cap's lower half is drawn */
 	printed = 1;
@@ -1425,14 +1588,15 @@ static void status_print_with_glyphs(void)
 				   winmethod_Above | winmethod_Fixed, 0, statuswin);
 	glk_window_clear(statuswin);
     }
-    if (glyph_desc && glyph_desc_len == caplen
-	&& memcmp(glyph_desc, capbuf, caplen) == 0)
+    /* rawbuf, which has the colours as well as the text. */
+    if (glyph_desc && glyph_desc_len == rawlen
+	&& memcmp(glyph_desc, rawbuf, rawlen) == 0)
 	return;
     free(glyph_desc);
-    glyph_desc = malloc(caplen);
-    glyph_desc_len = glyph_desc ? caplen : 0;
+    glyph_desc = malloc(rawlen ? rawlen : 1);
+    glyph_desc_len = glyph_desc ? rawlen : 0;
     if (glyph_desc)
-	memcpy(glyph_desc, capbuf, caplen);
+	memcpy(glyph_desc, rawbuf, rawlen);
 
     glk_set_window(mainwin);
     status_print_screen();
@@ -1688,6 +1852,7 @@ static void status_relayout(void)
 #ifdef SPATTERLIGHT
 
 #include "gi_blorb.h"
+#include "zx_rom_font.h"
 
 glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 				  glui32 offset, glui32 length);
@@ -1735,18 +1900,16 @@ static void put32(uchar *p, glui32 v)
     put16(p + 2, v >> 16);
 }
 
-/* Append `nrows` rows of glyph pixels (8 for a glyph, 16 for a drop cap) to
- * the temporary file as an uncompressed RGBA TIFF. Returns where it starts and
- * its length, or 0. */
-static int glyph_write(const uchar *rows, int nrows, glui32 colour,
-		       glui32 *offset, glui32 *length)
+/* Append a `width` by `height` RGBA picture to the temporary file as an
+ * uncompressed TIFF. Returns where it starts and its length, or 0. */
+static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
+		      glui32 *offset, glui32 *length)
 {
     enum { ENTRIES = 11, IFD = 8, BPS = IFD + 2 + ENTRIES * 12 + 4,
 	   PIXELS = BPS + 8 };
-    const unsigned height = (unsigned)nrows * GLYPH_SCALE;
-    const unsigned SIZE = PIXELS + GLYPH_SIDE * height * 4;
+    const unsigned SIZE = PIXELS + width * height * 4;
     const unsigned tags[ENTRIES][3] = {	/* tag, type, value */
-	{ 256, 3, GLYPH_SIDE },		/* width */
+	{ 256, 3, width },		/* width */
 	{ 257, 3, height },		/* height */
 	{ 258, 3, BPS },		/* bits per sample: 4 SHORTs, at BPS */
 	{ 259, 3, 1 },			/* no compression */
@@ -1754,14 +1917,14 @@ static int glyph_write(const uchar *rows, int nrows, glui32 colour,
 	{ 273, 4, PIXELS },		/* the one strip */
 	{ 277, 3, 4 },			/* samples per pixel */
 	{ 278, 3, height },		/* rows per strip */
-	{ 279, 4, GLYPH_SIDE * height * 4 },
+	{ 279, 4, width * height * 4 },
 	{ 284, 3, 1 },			/* interleaved */
 	{ 338, 3, 2 },			/* the fourth sample is alpha */
     };
-    uchar *tiff, *e, *px;
+    uchar *tiff, *e;
     FILE *stream;
     long start;
-    int i, x, y;
+    int i;
 
     if (!glyph_path[0])
     {
@@ -1785,7 +1948,7 @@ static int glyph_write(const uchar *rows, int nrows, glui32 colour,
 	close(fd);
     }
 
-    tiff = calloc(1, SIZE);
+    tiff = calloc(1, PIXELS);
     if (!tiff)
 	return 0;
     tiff[0] = tiff[1] = 'I';		/* little-endian */
@@ -1806,7 +1969,37 @@ static int glyph_write(const uchar *rows, int nrows, glui32 colour,
     for (i = 0; i < 4; i++)
 	put16(tiff + BPS + 2 * i, 8);
 
-    px = tiff + PIXELS;
+    stream = fopen(glyph_path, "ab");
+    if (!stream)
+    {
+	free(tiff);
+	return 0;
+    }
+    fseek(stream, 0, SEEK_END);
+    start = ftell(stream);
+    i = start >= 0 && fwrite(tiff, 1, PIXELS, stream) == PIXELS
+	&& fwrite(rgba, 4, (size_t)width * height, stream)
+	   == (size_t)width * height;
+    free(tiff);
+    if (fclose(stream) != 0 || !i)
+	return 0;
+    *offset = (glui32)start;
+    *length = SIZE;
+    return 1;
+}
+
+/* Append `nrows` rows of glyph pixels (8 for a glyph, 16 for a drop cap) to
+ * the temporary file as a TIFF: the set pixels in `colour`, the rest
+ * transparent. Returns where it starts and its length, or 0. */
+static int glyph_write(const uchar *rows, int nrows, glui32 colour,
+		       glui32 *offset, glui32 *length)
+{
+    const unsigned height = (unsigned)nrows * GLYPH_SCALE;
+    uchar *rgba = calloc((size_t)GLYPH_SIDE * height, 4), *px = rgba;
+    int x, y, ok;
+
+    if (!rgba)
+	return 0;
     for (y = 0; y < (int)height; y++)
 	for (x = 0; x < GLYPH_SIDE; x++, px += 4)
 	    if (rows[y / GLYPH_SCALE] & (0x80 >> (x / GLYPH_SCALE)))
@@ -1816,22 +2009,9 @@ static int glyph_write(const uchar *rows, int nrows, glui32 colour,
 		px[2] = colour & 0xFF;
 		px[3] = 0xFF;
 	    }
-
-    stream = fopen(glyph_path, "ab");
-    if (!stream)
-    {
-	free(tiff);
-	return 0;
-    }
-    fseek(stream, 0, SEEK_END);
-    start = ftell(stream);
-    i = start >= 0 && fwrite(tiff, 1, SIZE, stream) == SIZE;
-    free(tiff);
-    if (fclose(stream) != 0 || !i)
-	return 0;
-    *offset = (glui32)start;
-    *length = SIZE;
-    return 1;
+    ok = tiff_write(rgba, GLYPH_SIDE, height, offset, length);
+    free(rgba);
+    return ok;
 }
 
 int glyph_drawable(uchar ch)
@@ -1975,7 +2155,176 @@ int draw_dropcap(uchar top, uchar bottom)
 				 (glui32)(2 * height + 0.5)) != 0;
 }
 
+/* Columns `col` to `col + ncols` of rows with colours in them, as the
+ * Spectrum shows them: one picture of 8 by 8 pixel cells. A whole run of rows
+ * is as wide as 32 Preformatted cells and as tall as the Spectrum's square
+ * cells make it; a single cell in a row of text is drawn as a graphic is, one
+ * Preformatted cell wide and as tall as the font is big. A cell in the
+ * screen's own paper is left transparent and its ink drawn in the text colour,
+ * so plain cells look like the text around them; a cell with a paper of its
+ * own is drawn in its own colours throughout. With `solid`, so is every cell
+ * between the first and last columns with colour in them: those in the
+ * screen's paper are part of the picture (the white ends of Sub Sunk's
+ * bunks). Letters
+ * are drawn in the game's characters, from CHARS, or the ROM's. */
+#define COLOUR_SCALE 4		/* picture pixels per Spectrum pixel */
+#define COLOUR_MEMO 256
+static struct { unsigned long hash; glui32 image; } colour_memo[COLOUR_MEMO];
+static int ncolour_memo = 0;
+
+/* The eight rows of a letter, as PRINT draws it: from the character set
+ * CHARS points 256 bytes before, the game's own if that is in RAM, else the
+ * ROM's. The pound and copyright signs are back in their Spectrum codes. */
+static void colour_letter_rows(unsigned short cell, uchar rows[8])
+{
+    unsigned chars = zmem(23606) | zmem(23607) << 8;
+    int ch = cell == 0xA3 ? 96 : cell == 0xA9 ? 127 : cell, y;
+
+    memset(rows, 0, 8);
+    if (ch < 32 || ch > 127)
+	return;
+    for (y = 0; y < 8; y++)
+	rows[y] = chars + 256 >= 0x4000 && chars + 256 + 0x300 <= 0x10000
+	    ? zmem(chars + ch * 8 + y) : zx_rom_font[(ch - 32) * 8 + y];
+}
+
+static int draw_colour_cells(const screen_row *rows, int nrows, int col,
+			     int ncols, uchar plain, int solid)
+{
+    const unsigned W = (unsigned)ncols * 8 * COLOUR_SCALE;
+    const unsigned H = (unsigned)nrows * 8 * COLOUR_SCALE;
+    int pb = plain >> 6 & 1, r, c, x, y;
+    glui32 plain_paper = ZXPalette[(plain >> 3 & 7) + 8 * pb];
+    glui32 text, offset, length, image = 0;
+    unsigned long hash = 5381;
+    double cellw, cellh;
+    uchar *rgba;
+    int first = SCREEN_COLS, last = -1;	/* the columns with colour */
+
+    if (arch != ARCH_SPECTRUM || !mainwin
+	|| !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
+	return 0;
+    for (r = 0; r < nrows; r++)
+	for (c = col; c < rows[r].n && c < col + ncols; c++)
+	    if (rows[r].cells[c] >= 256
+		&& !glyph_drawable((uchar)(rows[r].cells[c] - 256)))
+		return 0;
+
+    text = glyph_set_colour(style_Preformatted);
+    hash = hash * 33 + text;
+    hash = (hash * 33 + (unsigned)nrows) * 33 + (unsigned)ncols;
+    hash = hash * 33 + (unsigned)solid;
+    for (r = 0; r < nrows; r++)
+    {
+	hash = hash * 33 + (unsigned)rows[r].n;
+	for (c = col; c < rows[r].n && c < col + ncols; c++)
+	    hash = (hash * 33 + rows[r].cells[c]) * 33 + rows[r].attrs[c];
+    }
+    for (r = 0; r < ncolour_memo; r++)
+	if (colour_memo[r].hash == hash)
+	    image = colour_memo[r].image;
+
+    if (!image)
+    {
+	rgba = calloc((size_t)W * H, 4);
+	if (!rgba)
+	    return 0;
+	if (solid && nrows == 1 && ncols == 1)
+	{
+	    first = col;	/* a single cell is all picture */
+	    last = col;
+	}
+	else if (solid)
+	    for (r = 0; r < nrows; r++)
+		for (c = 0; c < rows[r].n; c++)
+		    if (cell_coloured(rows[r].attrs[c], plain))
+		    {
+			if (first > c)
+			    first = c;
+			if (last < c)
+			    last = c;
+		    }
+	for (r = 0; r < nrows; r++)
+	{
+	    for (c = col; c < col + ncols && (c < rows[r].n || c <= last); c++)
+	    {
+		/* past the row's end, the paper it was cleared to */
+		unsigned short cell = c < rows[r].n ? rows[r].cells[c] : ' ';
+		uchar attr = c < rows[r].n ? rows[r].attrs[c] : plain, glyph[8];
+		int b = attr >> 6 & 1, inv = attr >> 7 & 1;
+		glui32 ink = ZXPalette[(attr & 7) + 8 * b];
+		glui32 paper = ZXPalette[(attr >> 3 & 7) + 8 * b], t;
+		int clear;
+
+		if (inv)
+		{
+		    t = ink;
+		    ink = paper;
+		    paper = t;
+		}
+		clear = paper == plain_paper && (c < first || c > last);
+		if (clear)
+		    ink = text;		/* as a graphic in plain text is */
+		if (cell >= 256)
+		    glyph_rows((uchar)(cell - 256), glyph);
+		else
+		    colour_letter_rows(cell, glyph);
+		for (y = 0; y < 8 * COLOUR_SCALE; y++)
+		    for (x = 0; x < 8 * COLOUR_SCALE; x++)
+		    {
+			uchar *px = rgba + 4 * ((size_t)(r * 8 * COLOUR_SCALE + y) * W
+						+ (c - col) * 8 * COLOUR_SCALE + x);
+			int set = glyph[y / COLOUR_SCALE] & (0x80 >> (x / COLOUR_SCALE));
+			glui32 colour = set ? ink : paper;
+
+			if (!set && clear)
+			    continue;
+			px[0] = (colour >> 16) & 0xFF;
+			px[1] = (colour >> 8) & 0xFF;
+			px[2] = colour & 0xFF;
+			px[3] = 0xFF;
+		    }
+	    }
+	}
+	r = tiff_write(rgba, W, H, &offset, &length);
+	free(rgba);
+	if (!r)
+	    return 0;
+	image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+					   offset, length);
+	if (!image)
+	    return 0;
+	if (ncolour_memo < COLOUR_MEMO)
+	{
+	    colour_memo[ncolour_memo].hash = hash;
+	    colour_memo[ncolour_memo++].image = image;
+	}
+    }
+
+    glyph_cell_size(&cellw, &cellh);
+    if (nrows == 1 && ncols == 1)
+	return glk_image_draw_scaled(mainwin, image, imagealign_InlineCenter, 0,
+				     (glui32)(cellw + 0.5),
+				     glyph_font_size(style_Preformatted)) != 0;
+    cellw *= ncols;
+    return glk_image_draw_scaled(mainwin, image, imagealign_InlineUp, 0,
+				 (glui32)(cellw + 0.5),
+				 (glui32)(cellw * nrows / ncols + 0.5)) != 0;
+}
+
 #else
+
+static int draw_colour_cells(const screen_row *rows, int nrows, int col,
+			     int ncols, uchar plain, int solid)
+{
+    (void)solid;
+    (void)rows;
+    (void)nrows;
+    (void)col;
+    (void)ncols;
+    (void)plain;
+    return 0;
+}
 
 int glyph_drawable(uchar ch)
 {
@@ -2138,6 +2487,10 @@ void opgfx(uchar ch)
 	xpos++;
 }
 
+/* Counts the player's key presses and command lines, so loadgame() can tell
+ * whether the player did anything between two LOAD requests. */
+unsigned long input_count = 0;
+
 /* Set once the player has pressed a key during a pause, to skip the rest of a
  * pause sequence (such as a long scripted intro) up to the next command
  * prompt. Reset by myreadline() at the start of each turn. */
@@ -2174,7 +2527,10 @@ void do_pause(glui32 millisecs)
     } while (ev.type != evtype_Timer && ev.type != evtype_CharInput);
     glk_request_timer_events(0);
     if (ev.type == evtype_CharInput)
+    {
+	input_count++;
 	skip_pauses = 1;	/* skip the rest of this pause sequence */
+    }
     else
 	glk_cancel_char_event(mainwin);
 }
@@ -2197,6 +2553,7 @@ int getch(void)
 	    break;
     }
 
+    input_count++;
     return event.val1;
 }
 
@@ -2222,6 +2579,8 @@ void myreadline(char *buf, int cap)
 	if (ev.type == evtype_LineInput)
 	    break;
     }
+
+    input_count++;
 
     /* The line we have received in commandbuf is not null-terminated */
     buf[ev.val1] = '\0';	/* i.e., the length */

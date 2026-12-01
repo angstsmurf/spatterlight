@@ -48,6 +48,7 @@ typedef unsigned short ushort;   /* -- ditto -- */
 void glk_printf(char *fmt, ...);
 void myreadline(char *buf, int cap);
 int getch(void);
+extern unsigned long input_count;
 
 uchar zmem(ushort);
 ushort zword(ushort);
@@ -70,8 +71,10 @@ void opgfx(uchar);		/* graphics character 128-164, inline */
 int glyph_drawable(uchar);	/* whether draw_glyph() can draw it */
 int draw_glyph(uchar);		/* its picture; 0 if it can't be drawn */
 int draw_glyph_cell(uchar);	/* the same, one Preformatted cell wide */
-int draw_dropcap(uchar, uchar);	/* two of them stacked, hanging down */
+int draw_dropcap(uchar, uchar);
+void opattr(uchar code, uchar value);	/* a PRINTed colour code */	/* two of them stacked, hanging down */
 void put_ch(char);
+void put_line_break(void);
 void put_str(char *);
 void status_begin(void);
 void status_end(void);

@@ -3095,6 +3095,7 @@
 		965036FA09F29EE60083E64E /* tables.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = tables.c; sourceTree = "<group>"; };
 		965036FB09F29EE60083E64E /* unquill.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = unquill.c; sourceTree = "<group>"; };
 		965036FC09F29EE60083E64E /* unquill.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = unquill.h; sourceTree = "<group>"; };
+		32AF15DAC2AF87F62D0A1A05 /* zx_rom_font.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = zx_rom_font.h; sourceTree = "<group>"; };
 		965037CE09F2A4120083E64E /* level9 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = level9; sourceTree = BUILT_PRODUCTS_DIR; };
 		965037EF09F2A41F0083E64E /* magnetic */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = magnetic; sourceTree = BUILT_PRODUCTS_DIR; };
 		9650381009F2A4430083E64E /* unquill */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = unquill; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -6022,6 +6023,7 @@
 				965036F709F29EE60083E64E /* COPYING */,
 				965036F909F29EE60083E64E /* README */,
 				965036FC09F29EE60083E64E /* unquill.h */,
+				32AF15DAC2AF87F62D0A1A05 /* zx_rom_font.h */,
 				965036F609F29EE60083E64E /* condact.c */,
 				965036F809F29EE60083E64E /* playgame.c */,
 				965036FA09F29EE60083E64E /* tables.c */,

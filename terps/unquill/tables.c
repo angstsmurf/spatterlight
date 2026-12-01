@@ -127,7 +127,13 @@ void expch(uchar cch, ushort *n)
 	if (xpos > tbsp) opch32('\n');
 	for (;tbsp>0;tbsp--) opch32(' ');
     }
-    else if ((cch > 0x0F) && (cch<0x16)) (*n)++;
+    else if ((cch > 0x0F) && (cch<0x16))
+    {
+	/* INK, PAPER, FLASH, BRIGHT, INVERSE, OVER: the value is stored
+	 * complemented, as the text is. */
+	opattr(cch, (uchar)(255 - zmem(*n)));
+	(*n)++;
+    }
 
 }
 
