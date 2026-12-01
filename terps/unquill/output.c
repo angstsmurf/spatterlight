@@ -42,8 +42,8 @@ void probe(void (*print)(uchar), uchar n)
  * is cyan spaces and a flashing block graphic in the last column: a cursor
  * the Spectrum wiped when the key came, which here would stay in the story
  * as a stray block. Like Quengle, such a marker is left out; one with words
- * is printed. Only the Spectrum's text is probed (the CPC's prints its
- * copyright sign directly), elsewhere this says yes. */
+ * is printed. Only the Spectrum's text is probed: elsewhere this says
+ * yes. */
 int sysmess_has_letters(uchar n)
 {
     if (arch != ARCH_SPECTRUM)

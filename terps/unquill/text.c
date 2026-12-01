@@ -86,33 +86,31 @@ static void expdict(uchar cch)
 
 
 
+/* The C64's text is PETSCII: 0x41-0x5A are its lower case letters and
+ * 0xC1-0xDA its capitals. 127 (or 0xFF) is taken as a copyright sign, as
+ * on the Spectrum: no C64 game here has one to show what Quill drew. */
 static void expch_c64(uchar cch)
 {
     if (cch >= 'A' && cch <= 'Z') cch = tolower(cch);
     cch &= 0x7F;
 
     if ((cch > 31) && (cch < 127)) opch32(cch);
-    else if (cch > 126)  opch32('?');
+    else if (cch == 127) opch32((char)0xA9);	/* the copyright sign */
     else if (cch == 8)   opch32(8);
     else if (cch == 0x0D) opch32('\n');
-    else if (cch == 127) { glk_put_string("(c)"); ++xpos; }
-    }
-
-
+}
 
 static void expch_cpc(uchar cch)
 {
     if      ((cch > 31) && (cch < 127)) opch32(cch);
     /*	else if (cch > 164)  expdict(cch); */
-    else if (cch == 127) { glk_put_string("(c)"); ++xpos; }
+    else if (cch == 127) opch32((char)0xA9);	/* the copyright sign */
     else if (cch > 126)  opch32('?');
     else if (cch == 9)   return;
     else if (cch == 0x0D) opch32('\n');
     else if (cch == 0x14) opch32('\n');
     else if (cch < 31)    opch32('?');
 }
-
-
 
 /* A colour code (INK to OVER) or TAB waiting for its value, which, as the
  * Spectrum's PRINT takes it, is the next character printed, from the text or
