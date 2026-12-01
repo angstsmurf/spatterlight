@@ -17,6 +17,7 @@
 */
 
 #include "unquill.h"
+#include "display.h"
 
 
 /* How the game's text is encoded, chosen by text_init(): the decoder for
@@ -26,14 +27,44 @@ static uchar text_term;
 
 static void expch_reset(void);
 
+/* Whether the C64 line end 0x8D at addr - 1 only wraps a row: The Witch and
+ * The Cup end each row of their text with one, in mid-sentence too, and
+ * many others some. It does when the word after it would have reached the
+ * row's last column, which these games leave empty, and the row does not
+ * end a sentence, as the padding tracker in output.c takes a padded row.
+ * `last` is the printable character before it but a space, or 0. */
+static int c64_row_wrap(ushort addr, uchar last)
+{
+    int used = (xpos == 0 && !op_linefeed) ? 40 : xpos, word = 0;
+    uchar c;
+
+    if (last == '.' || last == '!' || last == '?' || last == 0)
+	return 0;
+    while ((c = 0xFF - zmem(addr++)) != text_term && c != ' '
+	   && c != 0x0D && c != 0x8D)
+	if ((c & 0x7F) >= 0x20 && (c & 0x7F) < 0x60)
+	    word++;
+    return word && used + 1 + word >= 40;
+}
+
 /* The text at addr, stored complemented, up to its terminator. */
 static void print_text_at(ushort addr)
 {
-    uchar cch;
+    uchar cch, last = 0;
 
     expch_reset();
     while ((cch = 0xFF - zmem(addr++)) != text_term)
+    {
+	if (arch == ARCH_C64 && cch == 0x8D && c64_row_wrap(addr, last))
+	{
+	    while (xpos)
+		opch32(' ');	/* the rest of the row, as padding */
+	    continue;
+	}
 	expch(cch);
+	if ((cch & 0x7F) > 0x20 && (cch & 0x7F) < 0x60)
+	    last = cch;
+    }
 }
 
 /* Text number item from a table of pointers to texts. */
