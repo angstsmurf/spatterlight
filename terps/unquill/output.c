@@ -63,9 +63,12 @@ int sysmess_has_letters(uchar n)
  * column to spare. Padding that only keeps a word whole leaves no room for
  * the next one, and a short word that only just fits is often a miscount:
  * The Big Sleaze's "a door led out" is padded with three spaces before "to
- * Velma's desk". It takes three spaces or more: two are often only those
- * after a full stop. A row of nothing but spaces between text leaves a blank
- * line. */
+ * Velma's desk". The CPC's games pad every row by hand, as their runner does
+ * not wrap words, and often a column or two short: Lords of Magic's "and
+ * SOUTH" is padded with four spaces before "to a small stream". There only
+ * a row that ends a sentence ends the line. It takes three spaces or more:
+ * two are often only those after a full stop. A row of nothing but spaces
+ * between text leaves a blank line. */
 
 static int pad_row_spaces = 0;	/* the current row's trailing spaces */
 static int pad_row_text = 0;	/* whether it has anything else */
@@ -90,7 +93,7 @@ static void pad_resolve(void)
     pad_at = -1;
     if (at >= cap.text.len || cap.text.buf[at] != ' ')
 	return;
-    if (!pad_blank && pad_word + 2 > pad_spaces
+    if (!pad_blank && (pad_word + 2 > pad_spaces || arch == ARCH_CPC)
 	&& pad_last != '.' && pad_last != '!' && pad_last != '?')
 	return;
     cap.text.buf[at] = '\n';

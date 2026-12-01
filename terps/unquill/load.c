@@ -925,6 +925,324 @@ static void load_snapshot(void)
 	die("Cannot read '%s'.", inname);
 }
 
+/* --- Amstrad CPC tapes and disks, and Spectrum +3 disks ------------------ *
+ * A CPC game is a binary file the runner loads below its database, which is
+ * at 0x1BD1 in every one (the CPCEMU snapshots, and the files on tape and
+ * disk: some load at 0x0898, the runner and the database, others at 0x0E48).
+ * The first file that has a database there is the game: on a disk or tape of
+ * several parts, part 1. */
+
+#define CPC_DB 0x1BD1
+
+/* Whether the CPC RAM image `img` (64K) has a database at CPC_DB. */
+static int cpc_db_fits(const uchar *img)
+{
+    return zx_quill_consistent(img + 0x1B00, 0xA500, CPC_DB - 13 - 0x1B00,
+			       0x1B00, 1);
+}
+
+/* Hand a CPC RAM image to the interpreter, as a CPCEMU snapshot does. */
+static void cpc_take(const uchar *img)
+{
+    arch     = ARCH_CPC;
+    mem_base = 0x1B00;
+    mem_size = 0xA500;
+    dbver    = 10;	/* the CPC engine is the later Spectrum one */
+    memset(zxmemory, 0, sizeof(zxmemory));
+    memcpy(zxmemory, img + mem_base, mem_size);
+}
+
+/* Hand a Spectrum RAM image to the interpreter from 0x5C00 up, as a .sna. */
+static void zx_take(const uchar *img)
+{
+    arch     = ARCH_SPECTRUM;
+    mem_base = 0x5C00;
+    mem_size = 0xA400;
+    memset(zxmemory, 0, sizeof(zxmemory));
+    memcpy(zxmemory, img + mem_base, mem_size);
+}
+
+/* Copy `len` bytes to `at` in a 64K image, cut at its top. */
+static void img_put(uchar *img, unsigned at, const uchar *data, size_t len)
+{
+    if (at >= 0x10000)
+	return;
+    if (len > 0x10000 - at)
+	len = 0x10000 - at;
+    memcpy(img + at, data, len);
+}
+
+/* Whether the 128 bytes at h are an AMSDOS file header: its first 67 bytes
+ * sum to the word at 67. */
+static int amsdos_header(const uchar *h)
+{
+    unsigned sum = 0;
+    int i;
+
+    for (i = 0; i < 67; i++)
+	sum += h[i];
+    return sum && (sum & 0xFFFF) == (unsigned)(h[67] | h[68] << 8);
+}
+
+/* A CPC tape (.cdt) is a TZX file of turbo blocks. A file is written in
+ * records of up to 2K, each a header block (sync 0x2C: name, record number,
+ * last-record flag, type, the record's length and address) and a data block
+ * (sync 0x16: the record in 256-byte segments, each followed by a 2-byte
+ * CRC). Each binary file's records are put in place in a RAM image; when its
+ * last record is in, the image is tried. */
+static void load_cdt(void)
+{
+    long filelen;
+    uchar *raw = read_whole_file(".cdt", &filelen);
+    uchar *img = calloc(0x10000, 1);
+    size_t pos = 10, end = (size_t)filelen;
+    unsigned rec_at = 0, rec_len = 0;
+    int rec_binary = 0, rec_last = 0, have_header = 0, found = 0;
+
+    if (!img)
+	die("Out of memory loading '%s'.", inname);
+    if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
+	die("'%s' is not a CPC .cdt tape image.", inname);
+
+    while (pos < end && !found)
+    {
+	uchar id = raw[pos++];
+	size_t dlen, skip, i;
+	const uchar *data;
+
+	switch (id)
+	{
+	case 0x10: skip = 4;  if (pos + 4 > end) goto done;
+	    dlen = raw[pos + 2] | (size_t)raw[pos + 3] << 8; break;
+	case 0x11: skip = 18; if (pos + 18 > end) goto done;
+	    dlen = raw[pos + 15] | (size_t)raw[pos + 16] << 8 | (size_t)raw[pos + 17] << 16; break;
+	case 0x14: skip = 10; if (pos + 10 > end) goto done;
+	    dlen = raw[pos + 7] | (size_t)raw[pos + 8] << 8 | (size_t)raw[pos + 9] << 16; break;
+	case 0x12: pos += 4; continue;	/* pure tone */
+	case 0x13: if (pos < end) pos += 1 + 2 * (size_t)raw[pos]; continue;	/* pulses */
+	case 0x15: if (pos + 8 > end) goto done;	/* direct recording */
+	    pos += 8 + (raw[pos + 5] | (size_t)raw[pos + 6] << 8 | (size_t)raw[pos + 7] << 16);
+	    continue;
+	case 0x20: pos += 2; continue;	/* pause */
+	case 0x21: case 0x30: if (pos < end) pos += 1 + raw[pos]; continue;	/* group, text */
+	case 0x22: case 0x25: continue;	/* group end, loop end */
+	case 0x24: pos += 2; continue;	/* loop start */
+	case 0x2A: case 0x2B: case 0x19:	/* stop if 48K, signal level, generalized */
+	    if (pos + 4 > end) goto done;
+	    pos += 4 + (raw[pos] | (size_t)raw[pos + 1] << 8 | (size_t)raw[pos + 2] << 16
+			| (size_t)raw[pos + 3] << 24);
+	    continue;
+	case 0x31: if (pos + 1 < end) pos += 2 + raw[pos + 1]; continue;	/* message */
+	case 0x32: if (pos + 1 < end) pos += 2 + (raw[pos] | (size_t)raw[pos + 1] << 8); continue;
+	case 0x33: if (pos < end) pos += 1 + 3 * (size_t)raw[pos]; continue;	/* hardware */
+	case 0x35: if (pos + 20 > end) goto done;	/* custom info */
+	    pos += 20 + (raw[pos + 16] | (size_t)raw[pos + 17] << 8 | (size_t)raw[pos + 18] << 16
+			 | (size_t)raw[pos + 19] << 24);
+	    continue;
+	case 0x5A: pos += 9; continue;	/* glue */
+	default: goto done;
+	}
+	data = raw + pos + skip;
+	pos += skip + dlen;
+	if (pos > end || dlen < 1)
+	    goto done;
+
+	if (data[0] == 0x2C && dlen >= 65)	/* a record's header */
+	{
+	    const uchar *h = data + 1;
+
+	    rec_binary = (h[18] & 0x0E) == 2;
+	    rec_last = h[17] != 0;
+	    rec_len = h[19] | h[20] << 8;
+	    rec_at = h[21] | h[22] << 8;
+	    if (h[23])	/* a file's first record: a fresh image */
+		memset(img, 0, 0x10000);
+	    have_header = 1;
+	}
+	else if (data[0] == 0x16 && have_header)	/* its data */
+	{
+	    have_header = 0;
+	    if (!rec_binary)
+		continue;
+	    for (i = 0; i * 256 < rec_len && 1 + i * 258 + 256 <= dlen; i++)
+		img_put(img, rec_at + i * 256u, data + 1 + i * 258,
+			rec_len - i * 256 < 256 ? rec_len - i * 256 : 256);
+	    if (rec_last && cpc_db_fits(img))
+		found = 1;
+	}
+    }
+done:
+    if (!found)
+	die("No Quill database found in '%s' (unsupported tape loader?).", inname);
+    cpc_take(img);
+    free(img);
+    free(raw);
+    glk_put_string(".cdt tape image loaded.\n");
+}
+
+/* A disk image (.dsk), standard or extended CPCEMU: a sector by its track,
+ * side and id, or NULL. */
+static const uchar *dsk_sector(const uchar *raw, size_t len, int track,
+			       int side, int id, size_t *size)
+{
+    int ext = !memcmp(raw, "EXTENDED", 8), sides = raw[0x31] ? raw[0x31] : 1;
+    int tracks = raw[0x30], t, s, n;
+    size_t off = 0x100, tsize;
+
+    for (t = 0; t < tracks * sides; t++, off += tsize)
+    {
+	const uchar *ti = raw + off;
+	size_t p;
+
+	tsize = ext ? (size_t)raw[0x34 + t] << 8 : (size_t)(raw[0x32] | raw[0x33] << 8);
+	if (!tsize)
+	    continue;
+	if (off + 0x100 > len || memcmp(ti, "Track-Info", 10))
+	    return NULL;
+	if (t != track * sides + side)
+	    continue;
+	n = ti[0x15];
+	for (s = 0, p = off + 0x100; s < n && 0x18 + 8 * s + 8 <= 0x100; s++)
+	{
+	    const uchar *e = ti + 0x18 + 8 * s;
+	    size_t ssize = ext ? (size_t)(e[6] | e[7] << 8) : (size_t)128 << (ti[0x14] & 7);
+
+	    if (e[2] == id)
+	    {
+		if (p + 512 > len || ssize < 512)
+		    return NULL;
+		*size = 512;
+		return raw + p;
+	    }
+	    p += ssize;
+	}
+	return NULL;
+    }
+    return NULL;
+}
+
+/* The 1K block `b` of an AMSDOS or +3DOS disk, 9 sectors of 512 bytes a
+ * track from `first`, the directory's track. Missing sectors read as 0xE5. */
+static void dsk_block(const uchar *raw, size_t len, int dirtrack, int first,
+		      unsigned b, uchar *out)
+{
+    int k;
+
+    for (k = 0; k < 2; k++)
+    {
+	unsigned ls = b * 2 + k;
+	size_t size;
+	const uchar *sec = dsk_sector(raw, len, dirtrack + (int)(ls / 9), 0,
+				      first + (int)(ls % 9), &size);
+
+	if (sec)
+	    memcpy(out + 512 * k, sec, 512);
+	else
+	    memset(out + 512 * k, 0xE5, 512);
+    }
+}
+
+/* A disk's files, in the order of their first directory entries: each is
+ * read whole, from its extents in order, and tried. An AMSDOS binary file is
+ * tried as a CPC game, a +3DOS CODE file as a Spectrum one, whose database
+ * must fit the file at its address. The Zenobi disks of April 7th and others
+ * hold the game as banks for a 128K runner, whose database points outside
+ * its file, and as a file with no header, which is not read: their tapes
+ * and snapshots are. */
+static void load_dsk(void)
+{
+    long filelen;
+    uchar *raw = read_whole_file(".dsk", &filelen);
+    size_t len = (size_t)filelen, size;
+    uchar dir[2048], *img = calloc(0x10000, 1), *data = malloc(0x10000 + 0x400);
+    const uchar *s0;
+    int first = 0xC1, dirtrack = 0, i, j, x, found = 0;
+
+    if (!img || !data)
+	die("Out of memory loading '%s'.", inname);
+    if (len < 0x100 || (memcmp(raw, "MV - CPC", 8) && memcmp(raw, "EXTENDED", 8)))
+	die("'%s' is not a CPC or +3 .dsk disk image.", inname);
+
+    /* The lowest sector id on track 0 tells the format: 0xC1 data (no
+     * reserved tracks), 0x41 system (two), 0x01 +3 (as its boot sector
+     * says, usually one). */
+    for (first = 0x01; first <= 0xC1; first += 0x40)
+	if ((s0 = dsk_sector(raw, len, 0, 0, first, &size)) != NULL)
+	    break;
+    if (first == 0x41)
+	dirtrack = 2;
+    else if (first == 0x01)
+	dirtrack = s0 && s0[0] <= 3 && s0[5] ? s0[5] : 1;
+    dsk_block(raw, len, dirtrack, first, 0, dir);
+    dsk_block(raw, len, dirtrack, first, 1, dir + 1024);
+
+    for (i = 0; i < 64 && !found; i++)
+    {
+	const uchar *e = dir + 32 * i;
+	size_t n = 0;
+
+	if (e[0] > 15)
+	    continue;
+	for (j = 0; j < i; j++)	/* tried with its first entry */
+	    if (dir[32 * j] == e[0] && !memcmp(dir + 32 * j + 1, e + 1, 11))
+		break;
+	if (j < i)
+	    continue;
+	for (x = 0; x < 64 && n < 0x10000; x++)	/* its extents, in order */
+	    for (j = 0; j < 64; j++)
+	    {
+		const uchar *f = dir + 32 * j;
+		int k;
+
+		if (f[0] != e[0] || memcmp(f + 1, e + 1, 11) || f[12] != x)
+		    continue;
+		for (k = 0; k < 16 && f[16 + k] && n + 1024 <= 0x10000 + 0x400; k++)
+		{
+		    dsk_block(raw, len, dirtrack, first, f[16 + k], data + n);
+		    n += 1024;
+		}
+		break;
+	    }
+	if (n < 128)
+	    continue;
+	memset(img, 0, 0x10000);
+	if (amsdos_header(data) && (data[18] & 0x0E) == 2)
+	{
+	    img_put(img, data[21] | data[22] << 8, data + 128,
+		    (size_t)(data[64] | data[65] << 8));
+	    if (cpc_db_fits(img))
+	    {
+		cpc_take(img);
+		found = 1;
+	    }
+	}
+	else if (!memcmp(data, "PLUS3DOS\x1a", 9))
+	{
+	    unsigned at = data[18] | data[19] << 8;
+	    size_t flen = (size_t)(data[16] | data[17] << 8);
+	    ushort sig;
+
+	    if (data[15] != 3 || flen > n - 128)
+		continue;
+	    img_put(img, at, data + 128, flen);
+	    sig = find_signature(img, 0);
+	    if (sig && sig >= at
+		&& (zx_quill_consistent(img + at, flen, sig - at, at, 1)
+		    || zx_quill_consistent(img + at, flen, sig - at, at, 0)))
+	    {
+		zx_take(img);
+		found = 1;
+	    }
+	}
+    }
+    free(img);
+    free(data);
+    free(raw);
+    if (!found)
+	die("No Quill database found in '%s'.", inname);
+    glk_put_string(".dsk disk image loaded.\n");
+}
+
 /* Whether `name` ends in `ext`, in any case. */
 static int has_extension(const char *name, const char *ext)
 {
@@ -945,6 +1263,10 @@ void load_game_file(void)
 	load_t64();
     else if (has_extension(inname, ".tzx"))
 	load_tzx();
+    else if (has_extension(inname, ".cdt"))
+	load_cdt();
+    else if (has_extension(inname, ".dsk"))
+	load_dsk();
     else
 	load_snapshot();
 }
@@ -956,7 +1278,7 @@ ushort find_database(void)
     switch (arch)
     {
     case ARCH_CPC:
-	return 0x1BD1;	/* where every CPC game's seems to be */
+	return CPC_DB;
     case ARCH_C64:
 	return 0x804;	/* load_t64() moves it there; a VICE snapshot has it there */
     default:

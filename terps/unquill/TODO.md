@@ -17,7 +17,9 @@ moves, so that each later step can be checked for unchanged output.
       `$UNQUILL_GAMES` or in `test/games/`, which git ignores and
       `make -C test collect FROM=folder` fills; `make -C test update`
       rewrites the transcript hashes.
-      Gaps: no CPC game (no CPC snapshot to hand), and the part-2 games
+      Two CPC games are pinned too: The Big Sleaze side A (`.cdt`,
+      compressed text) and Lords of Magic (`.dsk`).
+      Gaps: the part-2 games
       (`vbc2`, `robin2`, `sleaze2`) stop at their request for the part-1
       position. Seeding the run folder with a saved position would let them
       play on.
@@ -193,6 +195,7 @@ initgame), each naming the sizes again.
       showed in VICE. `expch_c64` now does the same, with 0x0D/0x8D as a
       line end and 0x9D (not 8) as cursor left. `expch_cpc` prints 127 as
       `opch32(0xA9)`, as the Spectrum does; no CPC game in the corpus has it.
+      (Since replaced: see the CPC section.)
 
 ## 8. Input and events — done
 
@@ -217,3 +220,27 @@ initgame), each naming the sizes again.
 - [x] README starts with a section on this build: what it reads, the #
       commands, where the tests are, and that the manual page's disassembler
       options are gone.
+
+## CPC tapes and disks — done
+
+- [x] `.cdt` (TZX blocks) and `.dsk` (standard and extended, data, system
+      and +3 formats) images load: the database is found in the AMSDOS
+      file loaded at 0x0898 or 0x0E48 and runs from 0x1BD1. Of 163 CPC
+      images in the corpus, 120 load.
+- [x] `expch_cpc` follows the runner's print routine (Lords of Magic
+      0x1981, Flook 0x1938): codes 0-9 set pen, paper and inverse, 0x0D
+      ends the line, 0x14 pads the row, other codes below 0x20 move left.
+      Codes above 164 are dictionary entries only in a compressed game,
+      whose dictionary starts with 0x80 (The Big Sleaze's runner, 0x1742);
+      elsewhere they are the CPC's graphics, drawn from the 6128 ROM's font
+      (`cpc_font.h`).
+- [x] The CPC's games pad every row by hand; the padding tracker ends a
+      padded row only at the end of a sentence there. A message left
+      mid-row ends its line before the prompt, which on the CPC starts with
+      a row of spaces.
+- [ ] Not done: pen and paper colours, user-defined characters (Sub
+      Sunk's pictures), and the images that do not load: Dracula, Wolfman,
+      the Rod Pike sets, Prison Blues, The Prisoner/El Prisionero, Mansion
+      Kali, Torreoscura, the French cracks with the database at 0x0040,
+      Robin of Sherlock's `.dsk`, some magazine compilations. The +3 Zenobi
+      disks are left out on purpose.

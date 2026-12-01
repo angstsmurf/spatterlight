@@ -18,6 +18,7 @@
 
 
 #include "unquill.h"
+#include "display.h"
 
 static uchar doproc(ushort table, uchar verb, uchar noun);
 static uchar matchword(char **wordbeg);
@@ -470,6 +471,11 @@ static void tick_flags_each_turn(void)
 /* Print one of the four prompts at random, and read the player's line. */
 static void read_command(char *buf, int cap)
 {
+    /* The CPC's prompts start with a row of spaces, to move the cursor down
+     * a row from a message left mid-row (Lords of Magic's "Don't understand
+     * that"); a message starts at column 0 here, so it is ended now. */
+    if (arch == ARCH_CPC && xpos)
+	opch32('\n');
     sysmess((erkyrath_random() & 3) + 2);
     opch32('\n');
     if (dbver == 0) sysmess(28);

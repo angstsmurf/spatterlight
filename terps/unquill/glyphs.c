@@ -7,6 +7,7 @@
 #include "display.h"
 #include "zx_title.h"	/* ZXPalette */
 #include "c64_font.h"
+#include "cpc_font.h"
 
 /* --- Graphics characters as inline pictures ----------------------------- *
  * The Spectrum prints 128-143 as the ROM's block graphics, quarters of a
@@ -26,7 +27,7 @@
 
 
 #define GLYPH_FIRST   128
-#define GLYPH_COUNT   64	/* the Spectrum's to 173, the C64's to 191 */
+#define GLYPH_COUNT   128	/* the Spectrum's to 173, the C64's to 191, the CPC's to 255 */
 #define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
 #define GLYPH_SIDE    (8 * GLYPH_SCALE)
 
@@ -45,6 +46,11 @@ static void glyph_rows(uchar ch, uchar rows[8])
 {
     int r;
 
+    if (arch == ARCH_CPC)
+    {
+	memcpy(rows, cpc_font + (ch - 0x80) * 8, 8);
+	return;
+    }
     if (arch == ARCH_C64)
     {
 	memcpy(rows, c64_font + (ch - C64_GLYPH + 0x40) * 8, 8);
@@ -193,11 +199,13 @@ static int glyph_write(const uchar *rows, int nrows, glui32 colour,
 
 int glyph_drawable(uchar ch)
 {
-    if (arch == ARCH_CPC || ch < GLYPH_FIRST || ch >= GLYPH_FIRST + GLYPH_COUNT
+    if (ch < GLYPH_FIRST	/* GLYPH_COUNT takes the rest */
 	|| !mainwin || !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
 	return 0;
-    if (arch == ARCH_C64)
+    if (arch == ARCH_CPC)
 	return 1;
+    if (arch == ARCH_C64)
+	return ch < C64_GLYPH + 0x40;
     return ch < 144 || (ch >= FONT_GLYPH && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
 	|| udgbase >= 0x5C00;
 }
@@ -582,11 +590,23 @@ int draw_dropcap(uchar top, uchar bottom)
 
 /* A graphics character where it can't be drawn: the C64's lines and
  * corners as the nearest characters, which keep Yellow Peril's title box a
- * box, and the rest as '?'. */
+ * box, the CPC's likewise, and the rest as '?'. */
 char glyph_ascii(uchar ch)
 {
     int sc = ch - C64_GLYPH + 0x40;
 
+    if (arch == ARCH_CPC && ch >= 0x80 && ch < 0xA0)
+    {
+	int b = ch & 0x0F;
+
+	if (ch < 0x90)
+	    return b ? '#' : ' ';
+	if ((b & 5) && (b & 10))
+	    return '+';
+	return b & 5 ? '|' : '-';
+    }
+    if (arch == ARCH_CPC)
+	return '#';
     if (arch != ARCH_C64 || ch < C64_GLYPH || sc > 0x7F)
 	return '?';
     switch (sc)

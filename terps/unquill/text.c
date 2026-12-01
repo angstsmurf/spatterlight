@@ -158,16 +158,31 @@ static void expch_c64(uchar cch)
 		set_attr((uchar)((cap.attr & 0x80) | i));
 }
 
+/* The CPC's text, as the runner's print routine (0x1981 in Lords of Magic)
+ * takes it: 0x20 and up go to the screen as they are, 0x7F-0xFF being the
+ * CPC's graphics and symbols, codes 0-4 set the pen (code - 1, so 0 is
+ * pen 3), 5-8 the paper, and 9 toggles inverse; these print nothing here.
+ * 0x0D starts a new line, 0x14 clears the rest of the row and moves to the
+ * next, which here pads the row with spaces as the C64's row ends are, for
+ * The Big Sleaze breaks its lines by hand with it, in mid-sentence too, and
+ * any other code below 0x20 moves the cursor left. A compressed game,
+ * whose dictionary starts with the 0x80 that ends an empty entry, takes
+ * codes above 164 as dictionary entries (The Big Sleaze's runner, 0x1742);
+ * the others print them as graphics (Flook's title box). */
 static void expch_cpc(uchar cch)
 {
-    if      ((cch > 31) && (cch < 127)) opch32(cch);
-    /*	else if (cch > 164)  expdict(cch); */
-    else if (cch == 127) opch32((char)0xA9);	/* the copyright sign */
-    else if (cch > 126)  opch32('?');
-    else if (cch == 9)   return;
+    if      (cch > 164 && zmem(dict) == 0x80) expdict(cch);
+    else if (cch == 0xA3) opch32((char)0xA3);	/* the pound sign */
+    else if (cch == 0xA4) opch32((char)0xA9);	/* the copyright sign */
+    else if (cch >= 0x80) opgfx(cch);
+    else if (cch == 0x7F) opch32('#');		/* a chequered block */
+    else if (cch >= 0x20) opch32(cch);
+    else if (cch <= 9)   return;
     else if (cch == 0x0D) opch32('\n');
-    else if (cch == 0x14) opch32('\n');
-    else if (cch < 31)    opch32('?');
+    else if (cch == 0x14)
+	while (xpos)
+	    opch32(' ');	/* the rest of the row, as padding */
+    else opch32(8);
 }
 
 /* A colour code (INK to OVER) or TAB waiting for its value, which, as the
