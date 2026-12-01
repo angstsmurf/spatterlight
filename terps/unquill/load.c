@@ -346,8 +346,9 @@ static int c64_find_moved_page(uchar *img, long *shift, long *from)
     return 0;
 }
 
-/* How many times a program may be packed. */
-#define C64_MAX_PASSES 4
+/* How many images of a program are searched: the program as it is on the
+ * tape, and each time it is unpacked. */
+#define C64_MAX_PASSES 5
 
 static void load_t64(void)
 {
@@ -381,10 +382,17 @@ static void load_t64(void)
 
     /* A program may be packed more than once: Africa Gardens is unpacked
      * into another packed program. Unpack until unp64 recognises no more,
-     * then look for the database in the last result first. */
-    npass = 0;
+     * then look for the database in the last result first, and in the
+     * program as it is on the tape last: Seaphant's is not packed. */
+    img = calloc(UNP64_OUTPUT_CAPACITY, 1);
+    if (!img)
+	die("Out of memory.");
+    memcpy(img, prg, datalen + 2 < 0x10000 ? datalen + 2 : 0x10000);
+    free(prg);
+    pass[0] = prg = img;
+    npass = 1;
     in = prg;
-    inlen = datalen + 2;
+    inlen = datalen + 2 < 0x10000 ? datalen + 2 : 0x10000;
     while (npass < C64_MAX_PASSES)
     {
 	img = calloc(UNP64_OUTPUT_CAPACITY, 1);
@@ -398,9 +406,6 @@ static void load_t64(void)
 	pass[npass++] = in = img;
 	inlen = (long)outlen;
     }
-    free(prg);
-    if (!npass)
-	die("Could not decompress the C64 program in '%s'.", inname);
 
     /* A header in place in any pass comes before a moved page. */
     img = NULL;
