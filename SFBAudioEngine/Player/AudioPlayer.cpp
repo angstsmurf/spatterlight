@@ -212,6 +212,19 @@ SFB::Audio::Player::Player()
 
 SFB::Audio::Player::~Player()
 {
+	// Stop collecting before anything else. Releasing a resumed timer does not stop it: it went on
+	// firing on a deleted player. The cancel handler runs once no event handler is running and none
+	// will run again.
+	dispatch_semaphore_t collectorCancelled = dispatch_semaphore_create(0);
+	dispatch_source_set_cancel_handler(mCollector, ^{
+		dispatch_semaphore_signal(collectorCancelled);
+	});
+	dispatch_source_cancel(mCollector);
+	dispatch_semaphore_wait(collectorCancelled, DISPATCH_TIME_FOREVER);
+	dispatch_release(collectorCancelled);
+	dispatch_release(mCollector);
+	mCollector = nullptr;
+
 	Stop();
 
 	// Stop the processing graph and reclaim its resources
@@ -229,10 +242,6 @@ SFB::Audio::Player::~Player()
 	catch(const std::exception& e) {
 		NSLog("Unable to join decoder thread: %s", e.what());
 	}
-
-	// Stop collecting
-	dispatch_release(mCollector);
-	mCollector = nullptr;
 
 	dispatch_release(mQueue);
 	mQueue = nullptr;
