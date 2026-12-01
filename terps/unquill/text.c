@@ -87,17 +87,19 @@ static void expdict(uchar cch)
 
 
 /* The C64's text is PETSCII: 0x41-0x5A are its lower case letters and
- * 0xC1-0xDA its capitals. 127 (or 0xFF) is taken as a copyright sign, as
- * on the Spectrum: no C64 game here has one to show what Quill drew. */
+ * 0xC1-0xDA its capitals. As Blizzard Pass's print routine ($9AE1) does it,
+ * a character is masked with 0x7F and drawn if it is then 0x20-0x5F; the
+ * rest, 127 and 0xFF among them, draw nothing (checked in VICE). Of the
+ * control codes, 0x0D and 0x8D end the line and 0x9D moves the cursor
+ * left; reverse (0x12, 0x92) and the colour codes are ignored here. */
 static void expch_c64(uchar cch)
 {
-    if (cch >= 'A' && cch <= 'Z') cch = tolower(cch);
-    cch &= 0x7F;
+    uchar c = cch & 0x7F;
 
-    if ((cch > 31) && (cch < 127)) opch32(cch);
-    else if (cch == 127) opch32((char)0xA9);	/* the copyright sign */
-    else if (cch == 8)   opch32(8);
-    else if (cch == 0x0D) opch32('\n');
+    if (cch == 0x0D || cch == 0x8D) opch32('\n');
+    else if (cch == 0x9D) opch32(8);
+    else if (c >= 0x20 && c < 0x60)
+	opch32(cch >= 'A' && cch <= 'Z' ? tolower(cch) : c);
 }
 
 static void expch_cpc(uchar cch)

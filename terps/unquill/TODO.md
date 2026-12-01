@@ -186,12 +186,12 @@ initgame), each naming the sizes again.
 - [x] `clrscr()`'s commented-out debug line is gone.
 - [x] `die()` and `glk_printf()` use `vsnprintf`.
 - [x] `expch_c64` masked with 0x7F before testing for 127, so its "(c)"
-      branch could not be reached and 127 printed as `?`. It now tests 127
-      first, and both it and `expch_cpc` print the sign as `opch32(0xA9)`,
-      as the Spectrum does, so it counts a column and goes into a capture.
-      No C64 or CPC game in the corpus has the byte (Blizzard Pass was
-      scanned whole), so the copyright sign on the C64 is the code's
-      reading, not checked against the machine.
+      branch could not be reached. Blizzard Pass's print routine ($9AE1,
+      disassembled in Ghidra from a VICE RAM dump) masks with 0x7F and draws
+      only 0x20-0x5F: 127 and 0xFF draw nothing, as a patched location text
+      showed in VICE. `expch_c64` now does the same, with 0x0D/0x8D as a
+      line end and 0x9D (not 8) as cursor left. `expch_cpc` prints 127 as
+      `opch32(0xA9)`, as the Spectrum does; no CPC game in the corpus has it.
 
 ## 8. Input and events — done
 
