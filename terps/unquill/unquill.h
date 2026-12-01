@@ -157,6 +157,11 @@ extern uchar flags[NFLAGS];
 #define NOUN   flags[34]
 #define CURLOC flags[35]	/* where the player is */
 extern uchar objpos[NOBJPOS];	/* where each object is */
+#define LOC_DESTROYED 252	/* object positions that are not locations */
+#define LOC_WORN      253
+#define LOC_CARRIED   254
+#define is_carried_or_worn(obj) \
+	(objpos[obj] == LOC_CARRIED || objpos[obj] == LOC_WORN)
 extern uchar maxcar1;		/* the carrying capacity: later games can
 				 * change it as they go */
 extern uchar alsosee;		/* print "You can also see" */

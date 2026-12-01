@@ -129,33 +129,25 @@ initgame), each naming the sizes again.
       after, so a restore that does nothing changes the transcript. (Before,
       the suite passed with saving broken.)
 
-## 5. Condacts (`condact.c`)
+## 5. Condacts (`condact.c`) — done
 
-- [ ] **`runact` is a 330-line switch that uses `goto` into other cases**
-      (`AUTOG` → `get0001`, and so on). Pull out `do_get(obj)`,
-      `do_drop(obj)`, `do_wear(obj)` and `do_remove(obj)`, so that `GET`/`AUTOG`
-      both call them. The `goto`s then go away, along with the "WARNING:
-      contains gotos" comments.
-- [ ] **The opcode translation is done by arithmetic at the top of the loop**
-      (`condact.c:34-39`: `+9`, `=17`, `++`, `+4`). Replace it with one
-      remap table for each database version
-      (`static const uchar act_map_early[]`, `act_map_c64[]`), and give the
-      opcodes an enum (`ACT_INVEN`, …, `ACT_BEEP`) in place of bare case
-      numbers with comments.
-- [ ] **System message numbers are shifted inline** as `sysmess(25 + (dbver
-      ? 3 : 0))` in ten places, and as `19 + (dbver ? 2 : 0)` for SCORE. Write
-      a `sysmess_id(SM_CANT_CARRY)` lookup, or an enum with a per-version
-      table, as for the opcodes.
-- [ ] Object locations 252, 253 and 254 are magic numbers throughout
-      condact.c and playgame.c. Name them `LOC_DESTROYED`, `LOC_WORN` and
-      `LOC_CARRIED`, and add `is_carried_or_worn()`.
-- [ ] `PAUSE` subfunction 13 calls `printf` + `exit(2)` (`condact.c:200`),
-      which bypasses Glk. Use `glk_exit()`. `ANYKEY` calls `fflush(stdout)`
-      before `getch()`, a leftover from the stdio version.
-- [ ] `condtrue`: the cases are one-liners that differ only in operator;
-      that's fine. Fix only `EQ`/`GT`/`LT`, which advance `ccond` in a
-      different style (`ccond+1`, `ccond+2`, `+= 2`) from the rest
-      (`++ccond`).
+- [x] `runact` used `goto`s into other cases (AUTOG → GET and so on).
+      `do_get`, `do_drop`, `do_wear` and `do_remove` now serve both the
+      plain and the AUTOx forms.
+- [x] **Bug:** AUTOW and AUTOR with a noun that is no object read
+      `objpos[255]`, one past the end. They now answer as AUTOG and AUTOD do
+      (system message 8).
+- [x] The opcode arithmetic at the top of the loop is now `act_map_early[]`
+      and `act_map_c64[]` over an `ACT_` enum. (It was checked against the
+      old arithmetic for every byte: they differ only for bytes 246-254 in
+      early and C64 games, which used to wrap round to INVEN, QUIT and so on
+      and are now invalid actions.) Early games have no CLS either.
+- [x] The shifted system message numbers are `sysmess_id(SM_…)` over a table
+      for each version.
+- [x] `LOC_DESTROYED`, `LOC_WORN`, `LOC_CARRIED` and `is_carried_or_worn()`
+      in unquill.h.
+- [x] PAUSE 13 ends through `glk_exit()`; ANYKEY's `fflush(stdout)` is gone.
+- [x] `EQ`/`GT`/`LT` read their two bytes with `++ccond` like the rest.
 
 ## 6. The play loop (`playgame.c`)
 

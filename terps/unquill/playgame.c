@@ -275,7 +275,7 @@ void initgame(void)
 	for (n = 0; n < NOBJPOS; n++)
 	{
 		objpos[n] = zmem(obase + n);
-		if (objpos[n] == 254) NUMCAR++;
+		if (objpos[n] == LOC_CARRIED) NUMCAR++;
 	}
 }
 
@@ -404,9 +404,7 @@ void loadgame(void)
 
 char present(uchar obj)
 {
-	if ((objpos[obj]==254) || (objpos[obj]==253) || (objpos[obj]==CURLOC))
-    		return 1;
-  	return 0;
+	return is_carried_or_worn(obj) || objpos[obj] == CURLOC;
 }
 
 
@@ -684,7 +682,7 @@ void listat(uchar locno)
 		if (any==0)
 		{
 			any = 1;
-			if (locno < 253)
+			if (locno < LOC_WORN)	/* a location, not the player */
                   	{
 				sysmess(alsosee);
 				put_line_break();
