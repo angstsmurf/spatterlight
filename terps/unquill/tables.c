@@ -69,6 +69,7 @@ void expdict(uchar cch, ushort *n)
 
 void expch_c64(uchar cch, ushort *n)
 {
+    (void)n;	/* no dictionary: the signature is expch's */
     if (cch >= 'A' && cch <= 'Z') cch = tolower(cch);
     cch &= 0x7F;
     
@@ -83,6 +84,7 @@ void expch_c64(uchar cch, ushort *n)
 
 void expch_cpc(uchar cch, ushort *n)
 {
+    (void)n;	/* no dictionary: the signature is expch's */
     if      ((cch > 31) && (cch < 127)) opch32(cch);
     /*	else if (cch > 164)  expdict(cch, n); */
     else if (cch == 127) { glk_put_string("(c)"); ++xpos; }

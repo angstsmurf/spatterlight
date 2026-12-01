@@ -98,7 +98,7 @@ void expdict (uchar, ushort *);
 char present(uchar);
 uchar doproc(ushort,uchar,uchar);
 void listat(uchar);
-void initgame(ushort);
+void initgame(void);
 void playgame(ushort);
 void sysmess(uchar);
 int sysmess_has_letters(uchar);	/* 0: a marker of no words */

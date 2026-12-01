@@ -1,0 +1,28 @@
+
+
+
+look
+i
+n
+s
+e
+w
+examine mattress
+get mattress
+i
+drop mattress
+#undo
+i
+save
+s
+load
+look
+score
+#restart
+y
+
+
+look
+quit
+y
+n

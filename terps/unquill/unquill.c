@@ -208,6 +208,7 @@ glkunix_argumentlist_t glkunix_arguments[] = {
 void usage(char *title)
 {
     fprintf(stderr,"UnQuill v" VERSION ". Play .SNA snapshots of Quill adventure games.\n");
+    fprintf(stderr,"Usage: %s [-l] [-r file.sav] game\n", title);
     fprintf(stderr,"    -l           -- Attempt to interpret as a 'later' type Quill file.\n");
     fprintf(stderr,"    -r file.sav  -- restore a saved game\n");
     exit(1);
@@ -1111,13 +1112,13 @@ void glk_main(void)
     while (running)
     {
 	estop = 0;
-    if (!gli_determinism)
-        set_erkyrath_random(0);
-    else
-        set_erkyrath_random(1234);
+	if (!gli_determinism)
+	    set_erkyrath_random(0);
+	else
+	    set_erkyrath_random(1234);
 	oopt  = 'T';        /* Outputs in plain text */
 	undo_reset();	/* a brand-new game has no undo history */
-	initgame(zxptr); /* Initialise the game */
+	initgame();	/* Initialise the game */
 resume:
 	playgame(zxptr); /* Play it */
 	if (estop)

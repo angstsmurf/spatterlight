@@ -1,0 +1,25 @@
+look
+inventory
+examine tables
+eat food
+out
+west
+look
+north
+south
+south
+get all
+inventory
+#undo
+inventory
+save
+n
+w
+load
+look
+#help
+score
+drop all
+quit
+y
+n

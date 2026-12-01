@@ -1,0 +1,20 @@
+
+look
+i
+examine gazette
+examine pencil
+examine door
+open door
+examine walls
+get flakes
+n
+i
+#undo
+save
+drop pencil
+load
+i
+score
+quit
+y
+n

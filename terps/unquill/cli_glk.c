@@ -1,24 +1,31 @@
-/* cli_glk.c - a minimal stdio-backed Glk implementation for driving the
- * UnQuill interpreter from the command line, for testing.
+/* cli_glk.c - a minimal stdio-backed Glk for driving UnQuill headlessly.
  *
- * It implements just the subset of Glk that UnQuill uses: a single text
- * window written to stdout, char/line input read from stdin, and no-op
- * graphics. The result is a standalone CLI binary that reads commands from
- * stdin, handy for scripted testing of game loading and parsing.
+ * It implements just the subset of Glk that UnQuill uses, so that a test
+ * can play a game from a script and compare what it printed:
  *
- * Build (from the repository root):
+ *   - Text goes to stdout, whatever window it is printed in.
  *
- *   clang -Iglkimp -Iterps/decompressz80 -Iterps/unp64 -w -c \
- *       terps/unquill/unquill.c terps/unquill/playgame.c \
- *       terps/unquill/condact.c terps/unquill/tables.c \
- *       terps/unquill/cli_glk.c terps/decompressz80/*.c
- *   clang++ -std=c++17 -Iterps/unp64 -w -c \
- *       terps/unp64/unp64.cpp terps/unp64/6502_emu.cpp \
- *       terps/unp64/exo_util.cpp terps/unp64/globals.cpp \
- *       terps/unp64/scanners/*.cpp
- *   clang++ *.o -o unquill_cli
+ *   - Char and line input both read one line of stdin, so a script is
+ *     always line-oriented: an empty line is a Return keypress, otherwise
+ *     the first character is the key. At the end of stdin the program
+ *     exits.
  *
- * Then:  printf '\n\n\nwest\ninventory\n' | ./unquill_cli GAME.t64
+ *   - Graphics windows are 512x384 pixels. What is drawn in one is hashed,
+ *     and printed as "[pic HASH]" when the window is closed or before the
+ *     next input, if anything was drawn since the last report.
+ *
+ *   - Built with SPATTERLIGHT (as make check does), the glkimp extras that
+ *     UnQuill calls are stubs too: an image added from a file is hashed and
+ *     printed as "[img HASH WxH]" where it is drawn, and a beep prints
+ *     "[beep PITCH DURATION]". Delays, timers and VoiceOver are off.
+ *
+ *   - Saves go to "unquill-cli.sav" in the current folder. Loading when
+ *     there is no such file is a cancelled file dialog. Transcripts can't
+ *     be opened.
+ *
+ * test/Makefile builds it (make -C test cli); see test/run_tests.sh. Then:
+ *
+ *   printf '\n\n\nwest\ninventory\n' | test/unquill_cli GAME.t64
  */
 
 #include <stdio.h>
@@ -28,36 +35,137 @@
 #include "glk.h"
 #include "glkstart.h"
 
-/* gli_* globals referenced by UnQuill (only gli_determinism is used when
- * SPATTERLIGHT is not defined, but provide all three to be safe). */
-glui32 gli_determinism = 1;   /* deterministic by default for reproducible tests */
-int gli_enable_graphics = 0;
+glui32 gli_determinism = 1;   /* deterministic, for reproducible tests */
+int gli_enable_graphics = 1;
 int gli_slowdraw = 0;
+int gli_sa_delays = 0;
+int gli_voiceover_on = 0;
+float gcellw = 8, gcellh = 16;
 
-static int dummy_window;
-#define WIN ((winid_t)&dummy_window)
+#define GFX_W 512
+#define GFX_H 384
 
-void glk_exit(void) { fflush(stdout); exit(0); }
+struct glk_window_struct {
+    glui32 type;
+    winid_t parent;
+    unsigned long long hash;	/* of what was drawn in a graphics window */
+    int drawn;			/* drawn in since the last report */
+};
+
+/* FNV-1a, 64 bits. */
+static unsigned long long fnv(unsigned long long h, const void *data, size_t len)
+{
+    const unsigned char *p = data;
+    if (!h)
+	h = 0xcbf29ce484222325ULL;
+    while (len--)
+    {
+	h ^= *p++;
+	h *= 0x100000001b3ULL;
+    }
+    return h;
+}
+
+/* FNV's low bits mix poorly; the splitmix64 finaliser spreads them. */
+static unsigned long long mix(unsigned long long h)
+{
+    h ^= h >> 30;
+    h *= 0xbf58476d1ce4e5b9ULL;
+    h ^= h >> 27;
+    h *= 0x94d049bb133111ebULL;
+    return h ^ (h >> 31);
+}
+
+static void report_drawing(winid_t win)
+{
+    if (win && win->type == wintype_Graphics && win->drawn)
+    {
+	printf("[pic %016llx]\n", mix(win->hash));
+	win->drawn = 0;
+    }
+}
+
+/* The open graphics windows, so their drawing can be reported before input. */
+#define MAX_WINDOWS 16
+static winid_t windows[MAX_WINDOWS];
+
+static void report_all_drawing(void)
+{
+    int i;
+    for (i = 0; i < MAX_WINDOWS; i++)
+	report_drawing(windows[i]);
+}
+
+void glk_exit(void) { report_all_drawing(); fflush(stdout); exit(0); }
 
 void glk_put_char(unsigned char ch) { putchar(ch); }
 void glk_put_string(char *s) { fputs(s, stdout); }
 void glk_set_style(glui32 styl) { (void)styl; }
-
 void glk_set_window(winid_t win) { (void)win; }
-void glk_window_clear(winid_t win) { (void)win; fputs("\n", stdout); }
-void glk_window_close(winid_t win, stream_result_t *result)
-{ (void)win; if (result) { result->readcount = 0; result->writecount = 0; } }
 
 winid_t glk_window_open(winid_t split, glui32 method, glui32 size,
 			glui32 wintype, glui32 rock)
-{ (void)split; (void)method; (void)size; (void)wintype; (void)rock; return WIN; }
+{
+    int i;
+    winid_t win;
+    (void)method; (void)size; (void)rock;
+    for (i = 0; i < MAX_WINDOWS && windows[i]; i++)
+	;
+    if (i == MAX_WINDOWS)
+	return NULL;
+    win = calloc(1, sizeof *win);
+    if (!win)
+	return NULL;
+    win->type = wintype;
+    win->parent = split;
+    windows[i] = win;
+    return win;
+}
 
+void glk_window_close(winid_t win, stream_result_t *result)
+{
+    int i;
+    if (result)
+    {
+	result->readcount = 0;
+	result->writecount = 0;
+    }
+    if (!win)
+	return;
+    report_drawing(win);
+    for (i = 0; i < MAX_WINDOWS; i++)
+    {
+	if (windows[i] == win)
+	    windows[i] = NULL;
+	else if (windows[i] && windows[i]->parent == win)
+	    windows[i]->parent = NULL;
+    }
+    free(win);
+}
+
+void glk_window_clear(winid_t win)
+{
+    if (win && win->type == wintype_Graphics)
+    {
+	win->hash = 0;
+	win->drawn = 1;
+    }
+    else
+	fputs("\n", stdout);
+}
+
+/* A graphics window is GFX_W x GFX_H pixels. Text windows report no size:
+ * the status grid has none in UnQuill anyway. */
 void glk_window_get_size(winid_t win, glui32 *widthptr, glui32 *heightptr)
-{ (void)win; if (widthptr) *widthptr = 0; if (heightptr) *heightptr = 0; }
+{
+    int graphics = win && win->type == wintype_Graphics;
+    if (widthptr)
+	*widthptr = graphics ? GFX_W : 0;
+    if (heightptr)
+	*heightptr = graphics ? GFX_H : 0;
+}
 
-/* The status grid is unused in the CLI harness (glk_window_get_size reports
- * width 0, so the description falls back to inline buffer output). */
-winid_t glk_window_get_parent(winid_t win) { (void)win; return WIN; }
+winid_t glk_window_get_parent(winid_t win) { return win ? win->parent : NULL; }
 void glk_window_set_arrangement(winid_t win, glui32 method, glui32 size, winid_t keywin)
 { (void)win; (void)method; (void)size; (void)keywin; }
 void glk_window_move_cursor(winid_t win, glui32 xpos, glui32 ypos)
@@ -65,7 +173,18 @@ void glk_window_move_cursor(winid_t win, glui32 xpos, glui32 ypos)
 
 void glk_window_fill_rect(winid_t win, glui32 color, glsi32 left, glsi32 top,
 			  glui32 width, glui32 height)
-{ (void)win; (void)color; (void)left; (void)top; (void)width; (void)height; }
+{
+    glsi32 rect[5];
+    if (!win)
+	return;
+    rect[0] = (glsi32)color;
+    rect[1] = left;
+    rect[2] = top;
+    rect[3] = (glsi32)width;
+    rect[4] = (glsi32)height;
+    win->hash = fnv(win->hash, rect, sizeof rect);
+    win->drawn = 1;
+}
 
 void glk_window_set_background_color(winid_t win, glui32 color)
 { (void)win; (void)color; }
@@ -73,11 +192,72 @@ void glk_window_set_background_color(winid_t win, glui32 color)
 glui32 glk_style_measure(winid_t win, glui32 styl, glui32 hint, glui32 *result)
 { (void)win; (void)styl; (void)hint; (void)result; return 0; }
 
-glui32 glk_gestalt(glui32 sel, glui32 val) { (void)sel; (void)val; return 0; }
+glui32 glk_gestalt(glui32 sel, glui32 val)
+{
+    (void)val;
+    switch (sel)
+    {
+    case gestalt_Graphics:
+    case gestalt_DrawImage:
+	return 1;
+    default:
+	return 0;
+    }
+}
+
 glui32 glk_gestalt_ext(glui32 sel, glui32 val, glui32 *arr, glui32 len)
-{ (void)sel; (void)val; (void)arr; (void)len; return 0; }
+{ (void)arr; (void)len; return glk_gestalt(sel, val); }
 
 void glk_request_timer_events(glui32 millisecs) { (void)millisecs; }
+
+/* --- glkimp extras that UnQuill calls when built with SPATTERLIGHT -------- */
+
+void garglk_set_program_name(const char *name) { (void)name; }
+
+void win_beep_spectrum(int pitch, int duration)
+{
+    printf("[beep %d %d]\n", pitch, duration);
+}
+
+/* An image is known by the hash of its bytes, kept by resource number. */
+#define MAX_IMAGES 1024
+static unsigned long long image_hash[MAX_IMAGES];
+static glui32 image_count;
+
+glui32 gli_add_resource_from_path(glui32 usage, const char *path,
+				  glui32 offset, glui32 length)
+{
+    FILE *f;
+    unsigned char *data;
+    glui32 id;
+    (void)usage;
+
+    if (image_count + 1 >= MAX_IMAGES || !(f = fopen(path, "rb")))
+	return 0;
+    data = malloc(length ? length : 1);
+    if (!data || fseek(f, (long)offset, SEEK_SET)
+	|| fread(data, 1, length, f) != length)
+    {
+	free(data);
+	fclose(f);
+	return 0;
+    }
+    fclose(f);
+    id = ++image_count;
+    image_hash[id] = mix(fnv(0, data, length));
+    free(data);
+    return id;
+}
+
+glui32 glk_image_draw_scaled(winid_t win, glui32 image, glsi32 val1,
+			     glsi32 val2, glui32 width, glui32 height)
+{
+    (void)win; (void)val1; (void)val2;
+    if (!image || image > image_count)
+	return 0;
+    printf("[img %016llx %ux%u]", image_hash[image], width, height);
+    return 1;
+}
 
 /* --- input --------------------------------------------------------------- */
 
@@ -91,13 +271,13 @@ void glk_cancel_char_event(winid_t win) { (void)win; pending_char = 0; }
 void glk_request_line_event(winid_t win, char *buf, glui32 maxlen, glui32 initlen)
 { (void)win; (void)initlen; pending_line = 1; line_buf = buf; line_cap = maxlen; }
 
-/* Read one line of stdin (used for both char and line events so test input is
- * always line-oriented). */
+/* Read one line of stdin, without its line feed. */
 static int read_line(char *buf, size_t cap)
 {
+    size_t n;
     if (!fgets(buf, (int)cap, stdin))
 	return 0;
-    size_t n = strlen(buf);
+    n = strlen(buf);
     if (n && buf[n - 1] == '\n')
 	buf[--n] = '\0';
     return 1;
@@ -106,7 +286,7 @@ static int read_line(char *buf, size_t cap)
 void glk_select(event_t *event)
 {
     memset(event, 0, sizeof(*event));
-    event->win = WIN;
+    report_all_drawing();
 
     if (pending_char)
     {
@@ -130,18 +310,32 @@ void glk_select(event_t *event)
     event->type = evtype_None;
 }
 
-/* --- file references (save/load): stub to a fixed filename ---------------- */
+/* --- file references (save/load): a fixed file name ----------------------- */
 
+#define SAVE_NAME "unquill-cli.sav"
+static int dummy_fref;
+
+/* Asking to read a file that isn't there is taken as the player cancelling
+ * the dialog, as they would in the app: a game that asks for a saved
+ * position until it gets one (Very Big Cave Adventure part 2) then ends. */
 frefid_t glk_fileref_create_by_prompt(glui32 usage, glui32 fmode, glui32 rock)
-{ (void)usage; (void)fmode; (void)rock; return (frefid_t)&dummy_window; }
+{
+    FILE *f;
+    (void)usage; (void)rock;
+    if (fmode == filemode_Read)
+    {
+	if (!(f = fopen(SAVE_NAME, "rb")))
+	    return NULL;
+	fclose(f);
+    }
+    return (frefid_t)&dummy_fref;
+}
 void glk_fileref_destroy(frefid_t fref) { (void)fref; }
 char *glkunix_fileref_get_filename(frefid_t fref)
-{ (void)fref; return "unquill-cli.sav"; }
+{ (void)fref; return SAVE_NAME; }
 
 /* --- streams: only enough for the "#transcript" command to link ----------- *
- * The CLI front end has no real Glk streams, so opening a transcript fails
- * gracefully (script_toggle reports it could not start one); on a real Glk
- * library the game is the one providing these. */
+ * Opening a transcript fails, and script_toggle says it could not start one. */
 
 strid_t glk_stream_open_file(frefid_t fileref, glui32 fmode, glui32 rock)
 { (void)fileref; (void)fmode; (void)rock; return NULL; }
@@ -160,5 +354,6 @@ int main(int argc, char **argv)
     if (!glkunix_startup_code(&data))
 	return 1;
     glk_main();
+    report_all_drawing();
     return 0;
 }

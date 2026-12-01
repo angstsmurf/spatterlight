@@ -354,6 +354,7 @@ rem0001:  cdone=1;
              * does not have to block to preserve a tune's rhythm. */
             win_beep_spectrum(bpitch, bdur);
 #else
+            (void)bpitch;	/* the terminal bell has one pitch */
             fputc(7, stderr);
             fflush(stderr);
 #endif

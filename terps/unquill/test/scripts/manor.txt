@@ -1,0 +1,25 @@
+
+
+look
+i
+e
+examine mirror
+get mirror
+i
+w
+n
+get hammer
+get nails
+i
+#undo
+i
+save
+s
+load
+look
+drop all
+look
+score
+quit
+y
+n

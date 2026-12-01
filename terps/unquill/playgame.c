@@ -272,7 +272,7 @@ int end_game_prompt(void)
 	}
 }
 
-void initgame(ushort zxptr)
+void initgame(void)
 {
 	uchar  n; 
 	ushort obase;
