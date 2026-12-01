@@ -456,27 +456,28 @@ void playgame(ushort zxptr)
 		if (desc && !(flags[0] && (!present(0))))
 			draw_location_graphic(CURLOC);
 
-		/* The location description and the objects present are drawn into the
-		 * text-grid status window above the main buffer, Scott-style; command
-		 * input and responses keep scrolling below. This is re-rendered every
-		 * turn so the object list stays current after GET/DROP even when the
-		 * game doesn't issue a DESC. status_begin()/status_end() capture and
-		 * lay out the text produced in between. */
-		status_begin();
-		/* 0.7.5: Darkness */
-		if (flags[0] && (!present(0)))
+		/* The location description and the objects present are printed
+		 * in the buffer when the location is described, as the Spectrum
+		 * prints them. status_begin()/status_end() capture the text in
+		 * between and lay it out. */
+		if (desc)
 		{
-			sysmess(0);
-			opch32('\n');
+			status_begin();
+			/* 0.7.5: Darkness */
+			if (flags[0] && (!present(0)))
+			{
+				sysmess(0);
+				opch32('\n');
+			}
+			else
+			{
+				oneitem(loctab,CURLOC);
+				opch32('\n');
+				listat(CURLOC);  /* List objects present */
+				put_ch('\n');
+			}
+			status_end();
 		}
-		else
-		{
-			oneitem(loctab,CURLOC);
-			opch32('\n');
-			listat(CURLOC);  /* List objects present */
-			put_ch('\n');
-		}
-		status_end();
 
 		if (desc)
 		{

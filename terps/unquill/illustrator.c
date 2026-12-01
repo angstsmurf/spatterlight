@@ -718,10 +718,10 @@ void draw_location_graphic(uchar loc)
     }
     if (!picwin)
     {
-	/* Put the picture at the very top, above the description grid (Scott /
-	 * TaylorMade style): split the status window's parent so the picture
-	 * sits over the whole [description grid + text buffer] stack rather
-	 * than between them. */
+	/* Put the picture at the very top: split the status window's parent
+	 * so the picture sits over the whole [grid + text buffer] stack
+	 * rather than between them. The grid has no height now (status_end),
+	 * but it is opened after the first picture. */
 	winid_t split = (statuswin && glk_window_get_parent(statuswin))
 		      ? glk_window_get_parent(statuswin) : mainwin;
 	picwin = glk_window_open(split,

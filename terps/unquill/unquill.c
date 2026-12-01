@@ -1182,31 +1182,25 @@ void dec32(ushort v)
 }
 
 
-/* --- Scott-style status window ------------------------------------------- *
- * The location description and the list of objects present are drawn into a
- * text-grid window above the main buffer, ScottFree-style. Quill location
- * texts are full prose paragraphs of varying length, so the grid cannot be a
- * fixed height: each turn we capture the description text, word-wrap it to the
- * grid width to learn how many rows it needs, resize the grid to fit, and then
- * print the wrapped lines into it. Command input and responses keep scrolling
- * in the main buffer below. */
+/* --- The location's description ------------------------------------------ *
+ * The location description and the list of objects present are captured and
+ * then printed in the main buffer, laid out as the Spectrum's screen when
+ * they have graphics characters in them (status_end). */
 
-/* The Scott-style description grid. Shared with illustrator.c, which splits this
- * window's parent to place the picture window above the whole text stack. */
+/* A text grid kept at no height, to measure the grid font by. Shared with
+ * illustrator.c, which splits this window's parent to place the picture
+ * window above the whole text stack. */
 winid_t statuswin = NULL;
 
 /* While capturing, description output produced through put_ch()/put_str() (and
  * therefore through opch32(), oneitem() and listat()) is collected into capbuf
- * instead of being sent to a window, ready to be laid out in the grid. */
+ * instead of being sent to a window, ready to be laid out. */
 static int    status_capture = 0;
 static char  *capbuf = NULL;
 static size_t caplen = 0, capcap = 0;
 
-/* A graphics character is kept in capbuf as CAP_GLYPH and its code. A text
- * grid can't show pictures, so a description with any is printed in the
- * buffer instead, the grid shut to no rows: The Boggit's opening screen, its
- * location 0, is one. As the grid is redrawn every turn, the description is
- * printed only when it isn't the one printed so last. */
+/* A graphics character is kept in capbuf as CAP_GLYPH and its code: The
+ * Boggit's opening screen, its location 0, has them. */
 #define CAP_GLYPH '\x01'
 static int    cap_glyphs = 0;
 
@@ -1217,8 +1211,6 @@ static int    cap_glyphs = 0;
  * draws each location's picture with coloured spaces and graphics this way. */
 #define CAP_ATTR '\x02'
 static uchar  cap_attr = 0x38;
-static char  *glyph_desc = NULL;	/* the description last printed so */
-static size_t glyph_desc_len = 0;
 
 /* The same description as the characters reached opch32() and opgfx(),
  * before its spaces and line feeds were folded: such a description is laid
@@ -1601,263 +1593,35 @@ static void status_print_screen(void)
     free(rows);
 }
 
-/* Print the captured description, with its graphics characters, in the
- * buffer, and shut the grid. */
-static void status_print_with_glyphs(void)
-{
-    if (statuswin)
-    {
-	glk_window_set_arrangement(glk_window_get_parent(statuswin),
-				   winmethod_Above | winmethod_Fixed, 0, statuswin);
-	glk_window_clear(statuswin);
-    }
-    /* rawbuf, which has the colours as well as the text. */
-    if (glyph_desc && glyph_desc_len == rawlen
-	&& memcmp(glyph_desc, rawbuf, rawlen) == 0)
-	return;
-    free(glyph_desc);
-    glyph_desc = malloc(rawlen ? rawlen : 1);
-    glyph_desc_len = glyph_desc ? rawlen : 0;
-    if (glyph_desc)
-	memcpy(glyph_desc, rawbuf, rawlen);
-
-    glk_set_window(mainwin);
-    status_print_screen();
-}
-
-/* Greedy word-wrap of text[0..len) to `width` columns, returning a malloc'd
- * array of malloc'd line strings (count in *out_n). Explicit newlines force a
- * break; leading spaces of a logical line are preserved so the indented object
- * list keeps its indentation. */
-static char **push_line(char **lines, int *n, int *cap, char *cur, int col)
-{
-    char *copy = malloc((size_t)col + 1);
-    if (copy)
-    {
-	memcpy(copy, cur, (size_t)col);
-	copy[col] = '\0';
-    }
-    if (*n >= *cap)
-    {
-	*cap = *cap ? *cap * 2 : 8;
-	lines = realloc(lines, (size_t)*cap * sizeof(char *));
-    }
-    lines[(*n)++] = copy;
-    return lines;
-}
-
-#define PUSH() do { lines = push_line(lines, &nlines, &caplines, cur, col); \
-		    col = 0; } while (0)
-
-static char **wrap_text(const char *text, size_t len, int width, int *out_n)
-{
-    char **lines = NULL;
-    int    nlines = 0, caplines = 0;
-    char  *cur = malloc((size_t)width + 1);
-    int    col = 0;
-    size_t i = 0, j;
-    int    wl;
-
-    if (!cur)
-    {
-	*out_n = 0;
-	return NULL;
-    }
-
-    while (i < len)
-    {
-	char c = text[i];
-
-	if (c == '\n')
-	{
-	    PUSH();
-	    i++;
-	    continue;
-	}
-
-	if (c == ' ')
-	{
-	    /* Leading spaces (indentation) are emitted directly; spaces inside
-	     * a line become candidate break points handled with the next word. */
-	    if (col == 0)
-	    {
-		if (col < width)
-		    cur[col++] = ' ';
-		i++;
-		continue;
-	    }
-	    /* collapse runs of spaces to a single pending separator */
-	    while (i < len && text[i] == ' ')
-		i++;
-	    /* measure the following word */
-	    j = i;
-	    wl = 0;
-	    while (j < len && text[j] != ' ' && text[j] != '\n')
-	    {
-		wl++;
-		j++;
-	    }
-	    if (wl == 0)
-		continue;
-	    if (col + 1 + wl > width)
-		PUSH();		/* word won't fit after a space: wrap */
-	    else if (col < width)
-		cur[col++] = ' ';
-	    continue;
-	}
-
-	/* a word character: copy the whole word, hard-splitting if it alone is
-	 * wider than the grid */
-	j = i;
-	wl = 0;
-	while (j < len && text[j] != ' ' && text[j] != '\n')
-	{
-	    wl++;
-	    j++;
-	}
-	if (wl > width && col == 0)
-	{
-	    while (i < j)
-	    {
-		if (col == width)
-		    PUSH();
-		cur[col++] = text[i++];
-	    }
-	    continue;
-	}
-	if (col + wl > width && col > 0)
-	    PUSH();
-	while (i < j && col < width)
-	    cur[col++] = text[i++];
-	i = j;		/* in case the word was clipped at width */
-    }
-    if (col > 0)
-	PUSH();
-
-    free(cur);
-    *out_n = nlines;
-    return lines;
-}
-
-#undef PUSH
-
-/* Word-wrap the currently-captured description in capbuf to the status grid's
- * current width and print it. Factored out of status_end so the same code can
- * reflow the description on a window resize (status_relayout). Returns 0 if
- * the grid is unusable (no width); the caller can then decide whether to fall
- * back to inline printing. */
-static int status_render(void)
-{
-    glui32 width = 0, height = 0;
-    char **lines;
-    int    nlines = 0, row;
-
-    if (!statuswin || !capbuf || caplen == 0 || cap_glyphs)
-	return 0;
-
-    glk_window_get_size(statuswin, &width, &height);
-    if (width == 0)
-	return 0;
-
-    lines = wrap_text(capbuf, caplen, (int)width, &nlines);
-    if (nlines < 1)
-	nlines = 1;
-
-    /* The captured description ends with paragraph-break newlines, which
-     * wrap into trailing blank lines; drop them so the delimiter sits flush
-     * against the actual text rather than a row below it. */
-    while (nlines > 1)
-    {
-	char *ln = lines[nlines - 1];
-	int   blank = 1;
-	if (ln)
-	    for (char *p = ln; *p; p++)
-		if (*p != ' ')
-		{
-		    blank = 0;
-		    break;
-		}
-	if (!blank)
-	    break;
-	free(lines[nlines - 1]);
-	nlines--;
-    }
-
-    /* Reserve one extra row at the bottom for a TaylorMade-style underline
-     * separating the room description from the scrolling buffer below. */
-    glk_window_set_arrangement(glk_window_get_parent(statuswin),
-			       winmethod_Above | winmethod_Fixed,
-			       (glui32)(nlines + 1), statuswin);
-
-    glk_window_clear(statuswin);
-    glk_set_window(statuswin);
-    /* The arrangement change may have nudged the grid's width; query again so
-     * the underline below uses the actual width of the grid we ended up with. */
-    glk_window_get_size(statuswin, &width, &height);
-    for (row = 0; row < nlines; row++)
-    {
-	char *ln = lines[row];
-	glk_window_move_cursor(statuswin, 0, (glui32)row);
-	if (ln)
-	    glk_put_string(ln);
-	free(ln);
-    }
-    free(lines);
-
-    glk_window_move_cursor(statuswin, 0, (glui32)nlines);
-    for (row = 0; row < (int)width; row++)
-	glk_put_char('_');
-
-    glk_set_window(mainwin);
-    return 1;
-}
-
+/* The location's description, captured between status_begin() and
+ * status_end(), is printed in the buffer when the game describes the
+ * location, as the Spectrum prints it: one with graphics characters laid out
+ * on its 32 columns. A text grid can't show the pictures, so the grid is kept
+ * at no height, only to measure the grid font that the graphics cells are
+ * sized by (glyph_cell_size). */
 void status_end(void)
 {
-    glui32 width = 0, height = 0;
-
     status_capture = 0;
     xpos = 0;		/* buffer output that follows starts at column 0 */
 
-    /* Open the grid lazily, split above the main buffer. */
     if (!statuswin && mainwin)
 	statuswin = glk_window_open(mainwin, winmethod_Above | winmethod_Fixed,
-				    1, wintype_TextGrid, 0);
-
-    if (statuswin)
-	glk_window_get_size(statuswin, &width, &height);
-
-    /* No usable grid (e.g. the stdio CLI harness reports width 0): fall back to
-     * printing the description inline in the buffer, as before. */
-    if (!statuswin || width == 0)
-    {
-	if (capbuf && caplen)
-	{
-	    cap_putc('\0');
-	    glk_put_string(capbuf);
-	    glk_put_char('\n');
-	}
+				    0, wintype_TextGrid, 0);
+    if (!mainwin)
 	return;
-    }
-
+    glk_set_window(mainwin);
     if (cap_glyphs)
+	status_print_screen();
+    else if (capbuf && caplen)
     {
-	status_print_with_glyphs();
-	return;
+	/* Its line feeds at the end become one blank line, as after the
+	 * game's other messages. */
+	while (caplen && (capbuf[caplen - 1] == '\n' || capbuf[caplen - 1] == ' '))
+	    caplen--;
+	cap_putc('\0');
+	glk_put_string(capbuf);
+	glk_put_string("\n\n");
     }
-    free(glyph_desc);
-    glyph_desc = NULL;
-    glyph_desc_len = 0;
-    status_render();
-}
-
-/* Reflow the previously-captured room description into the status grid after a
- * window resize. capbuf/caplen still hold the last description (status_begin
- * only resets caplen at the start of a turn), so a fresh word-wrap at the new
- * grid width reproduces the layout. */
-static void status_relayout(void)
-{
-    status_render();
 }
 
 /* --- Graphics characters as inline pictures ----------------------------- *
@@ -2637,7 +2401,6 @@ void do_pause(glui32 millisecs)
 	    if (ev.type == evtype_Arrange || ev.type == evtype_Redraw)
 	    {
 		pic_relayout();
-		status_relayout();
 	    }
 	} while (ev.type != evtype_Timer && ev.type != evtype_CharInput);
 	if (ev.type == evtype_CharInput)
@@ -2667,7 +2430,6 @@ int getch(void)
 	if (event.type == evtype_Arrange || event.type == evtype_Redraw)
 	{
 	    pic_relayout();
-	    status_relayout();
 	}
 	if (event.type == evtype_Timer)
 	    pic_flash_advance(pic_flash_interval());
@@ -2696,7 +2458,6 @@ void myreadline(char *buf, int cap)
 	if (ev.type == evtype_Arrange || ev.type == evtype_Redraw)
 	{
 	    pic_relayout();
-	    status_relayout();
 	}
 	if (ev.type == evtype_Timer)
 	    pic_flash_advance(pic_flash_interval());
