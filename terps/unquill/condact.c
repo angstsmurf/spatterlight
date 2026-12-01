@@ -245,7 +245,7 @@ uchar runact(ushort ccond,uchar noun)
           CURLOC=zmem(++ccond);
           break;
         case 22: /* MESSAGE */
-          oneitem(msgtab,zmem(++ccond));
+          message(zmem(++ccond));
           opch32('\n');
           break;
         case 26: /* WEAR */

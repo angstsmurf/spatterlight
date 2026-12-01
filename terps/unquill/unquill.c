@@ -1345,22 +1345,45 @@ static int cell_coloured(uchar attr, uchar plain)
     return ((attr >> 7 & 1 ? attr : attr >> 3) & 7) != (plain >> 3 & 7);
 }
 
+/* Whether a cell's ink, as shown, is not the text's: Sub Sunk's torn map
+ * piece is yellow teeth, INVERSE, on the white paper. */
+static int cell_inked(uchar attr, uchar plain)
+{
+    return ((attr >> 7 & 1 ? attr >> 3 : attr) & 7) != (plain & 7);
+}
+
+static int voiceover(void);
+
 /* Whether a row is a picture drawn in colours: graphics and spaces, some of
- * them coloured. A row with letters in it stays text, whatever its colours,
- * so that it can still be read (The Boggit's credits, Bored of the Rings'
- * runes). */
+ * them on coloured paper or in a coloured ink. Letters on the plain colours
+ * keep a row text, so that it can still be read (The Boggit's credits, Bored
+ * of the Rings' runes). Coloured letters among at least twice as many
+ * coloured graphics are a label painted in the picture (Sub Sunk's "COLD
+ * ROOM" sign, the "N" on its map), unless VoiceOver is on: then the row is
+ * printed cell by cell, its letters as text. */
 static int row_coloured(const screen_row *row, uchar plain)
 {
-    int i, coloured = 0;
+    int i, coloured = 0, letters = 0, graphics = 0;
 
     for (i = 0; i < row->n; i++)
     {
+	int c = cell_coloured(row->attrs[i], plain);
+
 	if (row->cells[i] < 256 && row->cells[i] != ' ')
-	    return 0;
-	if (cell_coloured(row->attrs[i], plain))
+	{
+	    if (!c || voiceover())
+		return 0;
+	    letters++;
+	}
+	else if (row->cells[i] >= 256 && (c || cell_inked(row->attrs[i], plain)))
+	{
+	    graphics++;
+	    c = 1;
+	}
+	if (c)
 	    coloured = 1;
     }
-    return coloured;
+    return coloured && letters * 2 <= graphics;
 }
 
 static int row_has_coloured_graphic(const screen_row *row, uchar plain)
@@ -2358,9 +2381,30 @@ static int op_space = 0;
 static int op_linefeed = 0;
 
 /* While probing, opch32() and opgfx() print nothing and only note whether a
- * letter went by. */
+ * letter went by, and whether two graphics characters came one after the
+ * other. */
 static int probing = 0;
 static int probe_letters = 0;
+static int probe_glyph_run = 0, probe_last_glyph = 0;
+
+/* Run `print` on `n` printing nothing, with the output state as it was
+ * afterwards, to see what it would print. */
+static void probe(void (*print)(uchar), uchar n)
+{
+    int x = xpos, space = op_space, linefeed = op_linefeed;
+    uchar attr = cap_attr;
+
+    probing = 1;
+    probe_letters = 0;
+    probe_glyph_run = 0;
+    probe_last_glyph = 0;
+    print(n);
+    probing = 0;
+    xpos = x;
+    op_space = space;
+    op_linefeed = linefeed;
+    cap_attr = attr;
+}
 
 /* Whether system message `n` has any letters. The Boggit's "press any key"
  * is cyan spaces and a flashing block graphic in the last column: a cursor
@@ -2370,18 +2414,74 @@ static int probe_letters = 0;
  * copyright sign directly), elsewhere this says yes. */
 int sysmess_has_letters(uchar n)
 {
-    int x = xpos, space = op_space, linefeed = op_linefeed;
-
     if (arch != ARCH_SPECTRUM)
 	return 1;
-    probing = 1;
-    probe_letters = 0;
-    sysmess(n);
-    probing = 0;
-    xpos = x;
-    op_space = space;
-    op_linefeed = linefeed;
+    probe(sysmess, n);
     return probe_letters;
+}
+
+static void print_message(uchar n)
+{
+    oneitem(msgtab, n);
+}
+
+/* Print message `n`. One with a picture in it, two graphics characters side
+ * by side, is laid out as the Spectrum's screen, as a description with
+ * graphics is: Sub Sunk's map is rows of 16 graphics on yellow, each row
+ * ended by the 32 columns, which as running text ran into one another. A
+ * graphic on its own among letters, such as an accented letter, stays in the
+ * running text. */
+void message(uchar n)
+{
+    char *sraw = rawbuf, *scap = capbuf;
+    size_t srawlen = rawlen, srawcap = rawcap, scaplen = caplen, scapcap = capcap;
+    int sglyphs = cap_glyphs;
+    uchar sattr = cap_attr;
+
+    if (arch != ARCH_SPECTRUM || status_capture || !mainwin)
+    {
+	print_message(n);
+	return;
+    }
+    probe(print_message, n);
+    if (!probe_glyph_run)
+    {
+	print_message(n);
+	return;
+    }
+
+    /* Capture it as a description is, in buffers of its own: the
+     * description's are kept for laying it out again. */
+    rawbuf = capbuf = NULL;
+    rawlen = rawcap = caplen = capcap = 0;
+    cap_glyphs = 0;
+    cap_attr = plain_attr();
+    status_capture = 1;
+    print_message(n);
+    status_capture = 0;
+
+    if (cap_glyphs)
+	status_print_screen();
+    else if (capbuf)
+    {
+	cap_putc('\0');
+	glk_put_string(capbuf);
+    }
+    free(rawbuf);
+    free(capbuf);
+    rawbuf = sraw;
+    rawlen = srawlen;
+    rawcap = srawcap;
+    capbuf = scap;
+    caplen = scaplen;
+    capcap = scapcap;
+    cap_glyphs = sglyphs;
+    cap_attr = sattr;
+
+    /* The screen's last row has ended its line. */
+    xpos = 0;
+    op_space = 0;
+    op_linefeed = 1;
 }
 
 /* Output a character, assuming 32-column screen */
@@ -2404,6 +2504,7 @@ void opch32(char ch)
     {
 	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
 	    probe_letters = 1;
+	probe_last_glyph = 0;
 	return;
     }
     if (status_capture)
@@ -2462,7 +2563,15 @@ void opch32(char ch)
 void opgfx(uchar ch)
 {
     if (probing)
+    {
+	if (glyph_drawable(ch))
+	{
+	    if (probe_last_glyph)
+		probe_glyph_run = 1;
+	    probe_last_glyph = 1;
+	}
 	return;
+    }
     if (status_capture && glyph_drawable(ch))
     {
 	cap_putc(CAP_GLYPH);

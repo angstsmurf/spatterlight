@@ -53,6 +53,7 @@
 - In a description laid out as the Spectrum's screen, each object the game lists starts on a line of its own again, instead of running on from the line before.
 - ZX Spectrum pictures drawn with The Illustrator shade areas the way the Spectrum does. In *The Woodland Realm* the shading of the tree tops covered the whole picture and made it fill the window. Lines drawn to erase now erase, as in the original.
 - Parts of an Illustrator picture that flash on the Spectrum flash in the picture window too, swapping their colours about three times a second, such as the BAR and POOL signs in *Bugsy*.
+- A ZX Spectrum message that is a picture made of graphics characters, such as the map in *Sub Sunk Adventure*, is laid out as the Spectrum's screen and drawn as one picture, instead of running on as text and wrapping at the window's edge. Words painted inside such a picture, such as *Sub Sunk*'s "COLD ROOM" sign and "440 VOLTS", no longer split it into rows with gaps between them. With VoiceOver on, they stay text.
 
 ### General
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.
