@@ -1943,6 +1943,33 @@ int draw_dropcap(uchar top, uchar bottom)
 static int op_space = 0;
 static int op_linefeed = 0;
 
+/* While probing, opch32() and opgfx() print nothing and only note whether a
+ * letter went by. */
+static int probing = 0;
+static int probe_letters = 0;
+
+/* Whether system message `n` has any letters. The Boggit's "press any key"
+ * is cyan spaces and a flashing block graphic in the last column: a cursor
+ * the Spectrum wiped when the key came, which here would stay in the story
+ * as a stray block. Like Quengle, such a marker is left out; one with words
+ * is printed. Only the Spectrum's text is probed (the CPC's prints its
+ * copyright sign directly), elsewhere this says yes. */
+int sysmess_has_letters(uchar n)
+{
+    int x = xpos, space = op_space, linefeed = op_linefeed;
+
+    if (arch != ARCH_SPECTRUM)
+	return 1;
+    probing = 1;
+    probe_letters = 0;
+    sysmess(n);
+    probing = 0;
+    xpos = x;
+    op_space = space;
+    op_linefeed = linefeed;
+    return probe_letters;
+}
+
 /* Output a character, assuming 32-column screen */
 void opch32(char ch)
 {
@@ -1959,6 +1986,12 @@ void opch32(char ch)
     int space = op_space;
     int linefeed = op_linefeed;
 
+    if (probing)
+    {
+	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
+	    probe_letters = 1;
+	return;
+    }
     if (status_capture)
 	raw_putc(ch);
     
@@ -2014,6 +2047,8 @@ void opch32(char ch)
  * character does. */
 void opgfx(uchar ch)
 {
+    if (probing)
+	return;
     if (status_capture && glyph_drawable(ch))
     {
 	cap_putc(CAP_GLYPH);

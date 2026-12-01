@@ -82,7 +82,8 @@ uchar runact(ushort ccond,uchar noun)
 	  opch32('\n');
 	  break;
         case 6:  /* ANYKEY */
-          sysmess(16);
+          if (sysmess_has_letters(16))
+            sysmess(16);
           fflush(stdout);
           getch();
           opch32('\n');

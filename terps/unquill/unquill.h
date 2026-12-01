@@ -92,6 +92,7 @@ void listat(uchar);
 void initgame(ushort);
 void playgame(ushort);
 void sysmess(uchar);
+int sysmess_has_letters(uchar);	/* 0: a marker of no words */
 uchar ffeq(uchar,uchar);
 uchar condtrue(ushort);
 uchar autobj(uchar);
