@@ -88,7 +88,7 @@ struct gms_options {
   int graphics;
   enum gms_gamma gamma;
   int animation, prompt, abbreviations, commands;
-  int compass, items, map;
+  int compass, items, items_tall, map;
 };
 
 /* The map tables and the icons of the items window, and the picture
@@ -275,6 +275,8 @@ void
 gms_items_fit (void);
 void
 gms_items_arrange (void);
+int
+gms_items_reopen (int tall);
 void
 gms_items_update (void);
 int

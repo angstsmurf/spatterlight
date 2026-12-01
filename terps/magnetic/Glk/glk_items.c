@@ -16,13 +16,18 @@
  * the icon stands in the margin with the name beside it; both are a
  * hyperlink, where the library has them, that examines the thing.
  */
-enum { GMS_ITEMS_WIDTH = 20, GMS_ITEMS_MAX = 64 };
+enum { GMS_ITEMS_WIDTH = 10, GMS_ITEMS_MAX = 64 };
 
 /* The width the items window was last given, in characters. */
 static glui32 gms_items_width = 0;
 
 /* What the items window shows, so that it is only redrawn on a change. */
 static glui32 gms_items_shown = 0;
+
+/* Whether the open items window is the tall one, and whether the other
+   windows were last redrawn around a tall one; see gms_items_arrange(). */
+static int gms_items_open_tall = FALSE;
+static int gms_items_drawn_tall = FALSE;
 
 
 /*
@@ -76,15 +81,64 @@ gms_items_fit (void)
 
 
 /*
+ * gms_items_split()
+ *
+ * Return the window to split to open the items window.  The usual one is at
+ * the right of the main window only, under the graphics window.  The tall
+ * one is at the right of the graphics and main windows together, from below
+ * the status window down: it splits the pair window that holds everything
+ * under the status window, or the root window if there is no status window.
+ */
+static winid_t
+gms_items_split (int tall)
+{
+  winid_t split = NULL;
+
+  if (!tall)
+    return gms_window.main;
+
+  if (gms_window.status)
+    split = glk_window_get_sibling (gms_window.status);
+  if (!split)
+    split = glk_window_get_root ();
+  return split;
+}
+
+
+/*
+ * gms_items_close()
+ *
+ * Close the items window, if it is open.
+ */
+static void
+gms_items_close (void)
+{
+  if (gms_window.items)
+    {
+      glk_window_close (gms_window.items, NULL);
+      gms_window.items = NULL;
+    }
+}
+
+
+/*
  * gms_items_arrange()
  *
- * Open or close the items window to match the setting.
+ * Open or close the items window to match the settings.  A window of the
+ * wrong shape, tall or not, is closed and opened again.
+ *
+ * The tall window takes its width from the graphics window as well, and
+ * the program opening or closing a window brings no Arrange event, so then
+ * the windows that depend on their size are redrawn here.
  */
 void
 gms_items_arrange (void)
 {
   if (gms_option.items && gms_items_possible ())
     {
+      if (gms_window.items && gms_items_open_tall != gms_option.items_tall)
+        gms_items_close ();
+
       if (!gms_window.items)
         {
           glui32 width;
@@ -96,11 +150,13 @@ gms_items_arrange (void)
           if (width < 1)
             width = 1;
           gms_items_width = width;
-          gms_window.items = glk_window_open (gms_window.main,
+          gms_window.items = glk_window_open (gms_items_split
+                                                (gms_option.items_tall),
                                               winmethod_Right
                                               | winmethod_Fixed,
                                               width,
                                               wintype_TextBuffer, 0);
+          gms_items_open_tall = gms_option.items_tall;
           gms_items_shown = 0;
 #if defined (GLK_MODULE_GARGLK_MORE_PROMPT)
           /*
@@ -112,11 +168,33 @@ gms_items_arrange (void)
 #endif
         }
     }
-  else if (gms_window.items)
+  else
+    gms_items_close ();
+
+  if (gms_items_drawn_tall != (gms_window.items && gms_items_open_tall))
     {
-      glk_window_close (gms_window.items, NULL);
-      gms_window.items = NULL;
+      gms_items_drawn_tall = !gms_items_drawn_tall;
+      gms_redraw_all ();
     }
+}
+
+
+/*
+ * gms_items_reopen()
+ *
+ * Close any items window and open a new one, tall or not.  Return TRUE if
+ * it opened.
+ */
+int
+gms_items_reopen (int tall)
+{
+  gms_items_close ();
+  gms_option.items = TRUE;
+  gms_option.items_tall = tall;
+  gms_items_arrange ();
+  if (!gms_window.items)
+    gms_option.items = FALSE;
+  return gms_window.items != NULL;
 }
 
 

@@ -51,7 +51,7 @@ struct gms_streams gms_stream = { NULL, NULL, NULL };
 struct gms_options gms_option = {
   .graphics = TRUE, .gamma = GAMMA_NORMAL, .animation = TRUE,
   .prompt = TRUE, .abbreviations = TRUE, .commands = TRUE,
-  .compass = TRUE, .items = FALSE, .map = FALSE
+  .compass = TRUE, .items = FALSE, .items_tall = FALSE, .map = FALSE
 };
 
 /* The map tables, the item icons and the picture hotspots, as the loader

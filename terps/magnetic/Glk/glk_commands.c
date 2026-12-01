@@ -713,11 +713,55 @@ gms_command_compass (const char *argument)
 /*
  * gms_command_items()
  *
- * Show or hide the items window.  With no argument, show it.
+ * Show or hide the items window.  With no argument, show it.  "tall"
+ * closes any items window and opens one that runs from below the status
+ * window to the bottom, at the right of the graphics window too; "on"
+ * gives back the usual one.
  */
 static void
 gms_command_items (const char *argument)
 {
+  if (gms_strcasecmp (argument, "tall") == 0)
+    {
+      if (!gms_items_possible ())
+        gms_normal_string (GMS_TOGGLE_ITEMS.unavailable);
+      else if (gms_items_reopen (TRUE))
+        gms_normal_string ("The Glk items window is now on, at the right"
+                           " of the pictures too.\n");
+      else
+        gms_normal_string ("Glk items window error.\n");
+      return;
+    }
+
+  /* "on" while the tall window is open changes it to the usual one. */
+  if (gms_option.items && gms_option.items_tall && gms_items_possible ()
+      && (gms_strcasecmp (argument, "on") == 0
+          || (strlen (argument) == 0 && !gms_summarising)))
+    {
+      if (gms_items_reopen (FALSE))
+        gms_normal_string ("The Glk items window is now on.\n");
+      else
+        gms_normal_string ("Glk items window error.\n");
+      return;
+    }
+
+  if (gms_strcasecmp (argument, "on") == 0
+      || (strlen (argument) == 0 && !gms_summarising))
+    gms_option.items_tall = FALSE;
+
+  if (strlen (argument) > 0 && gms_strcasecmp (argument, "on") != 0
+      && gms_strcasecmp (argument, "off") != 0 && gms_items_possible ())
+    {
+      gms_normal_string ("The Glk items window can be ");
+      gms_standout_string ("on");
+      gms_normal_string (", ");
+      gms_standout_string ("tall");
+      gms_normal_string (", or ");
+      gms_standout_string ("off");
+      gms_normal_string (".\n");
+      return;
+    }
+
   gms_toggle (&GMS_TOGGLE_ITEMS, argument);
 }
 
@@ -975,7 +1019,9 @@ static gms_command_t GMS_COMMAND_TABLE[] = {
    "Shows or hides the items window.\n\n"
    "Use {glk items on}, or just {glk items}, to list what you carry and"
    " wear and what is in the room in a window at the right, or"
-   " {glk items off} to close it.  The game's own CARRIED and ROOM_ITEMS"
+   " {glk items off} to close it.  {glk items tall} opens it instead at"
+   " the right of the pictures as well, from below the status line to the"
+   " bottom.  The game's own CARRIED and ROOM_ITEMS"
    " commands do the same.  Only Wonderland and the games of the Magnetic"
    " Scrolls Collection have item lists.  Where the Glk library allows,"
    " clicking a name examines the thing.\n"},
