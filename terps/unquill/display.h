@@ -57,6 +57,7 @@ typedef struct
     unsigned short cells[SCREEN_COLS_MAX];	/* < 256 a character, else 256 + a graphic */
     uchar attrs[SCREEN_COLS_MAX];		/* each cell's attribute, as cap.attr */
     int n;				/* its length, trailing spaces dropped */
+    int fed;				/* whether a line feed ended it */
 } screen_row;
 
 /* Whether a cell has a paper of its own. */

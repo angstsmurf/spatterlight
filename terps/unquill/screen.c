@@ -204,6 +204,7 @@ static int screen_row_open(screen_row **rows, int *nrows)
 	return 0;
     *rows = nr;
     nr[*nrows].n = 0;
+    nr[*nrows].fed = 0;
     (*nrows)++;
     return 1;
 }
@@ -326,6 +327,7 @@ static int screen_layout(screen_row **rowsp, uchar plain)
 	    if (!open && !screen_row_open(&rows, &nrows))
 		break;
 	    screen_row_close(&rows[nrows - 1], col, plain);
+	    rows[nrows - 1].fed = c == '\n';
 	    open = 0;
 	    col = 0;
 	    if (c == '\n')
@@ -367,6 +369,112 @@ static int screen_laid_out(void)
     return set >= 2;
 }
 
+/* A row's length without its trailing spaces, coloured or not. */
+static int row_text_len(const screen_row *row)
+{
+    int n = row->n;
+
+    while (n > 0 && row->cells[n - 1] == ' ')
+	n--;
+    return n;
+}
+
+/* Whether a row is text: not set in, its graphics, if any, uncoloured and
+ * fewer than its letters (Custerd's Quest's quotes round "Great"). Letters
+ * may be coloured, as they print as plain text: Subsunk's on the C64 are
+ * reversed, a grey panel under the room's picture. */
+static int row_prose(const screen_row *row, uchar plain)
+{
+    int i, n = row_text_len(row), letters = 0, graphics = 0;
+
+    if (n >= 2 && row->cells[0] == ' ' && row->cells[1] == ' ')
+	return 0;
+    for (i = 0; i < n; i++)
+	if (row->cells[i] >= 256)
+	{
+	    if (cell_coloured(row->attrs[i], plain))
+		return 0;
+	    graphics++;
+	}
+	else if (isalpha((uchar)row->cells[i]))
+	    letters++;
+    return graphics < letters;
+}
+
+/* Whether rows r and r + 1 hold a drop cap, which is drawn as a picture. */
+static int rows_dropcap(const screen_row *rows, int nrows, int r)
+{
+    return r >= 0 && r + 1 < nrows && screen_dropcap(&rows[r], &rows[r + 1]) >= 0;
+}
+
+/* The first of the rows of text, and blank rows, that end the screen, after
+ * its last picture or row set in; nrows if there are none. The Black
+ * Jewel's living room follows the game's title, and Subsunk's rooms their
+ * pictures. */
+static int screen_prose_start(const screen_row *rows, int nrows, uchar plain)
+{
+    int r = nrows, i;
+
+    while (r > 0 && (rows[r - 1].n == 0 || row_prose(&rows[r - 1], plain))
+	   && !rows_dropcap(rows, nrows, r - 2) && !rows_dropcap(rows, nrows, r - 1))
+	r--;
+    for (i = r; i < nrows && rows[i].n == 0; i++)
+	;
+    return i < nrows ? r : nrows;	/* only blank rows: none */
+}
+
+/* Print rows of text as running text, as the padding tracker in output.c
+ * would have: a row runs on into the next unless a line feed ended it, or
+ * it ends a sentence with three columns or more to spare, or the next row's
+ * first word and a space would have fitted in it with a column to spare.
+ * A word broken with a hyphen at a row's end is joined, keeping one hyphen
+ * (Subsunk's "majest-" "-ically"). Blank rows between text are one blank line, as are those before it if
+ * rows were printed above (`printed`). */
+static void screen_print_prose(const screen_row *rows, int from, int nrows,
+			       int printed)
+{
+    int r, i, n, word, spare, blank = 0, prev_n = 0, skip;
+    const screen_row *prev = NULL;
+
+    for (r = from; r < nrows; r++)
+    {
+	const screen_row *row = &rows[r];
+
+	n = row_text_len(row);
+	skip = 0;
+	if (n == 0)
+	{
+	    blank = prev != NULL || printed;
+	    continue;
+	}
+	if (blank)
+	    glk_put_string(prev ? "\n\n" : "\n");
+	else if (prev)
+	{
+	    unsigned short last = prev->cells[prev_n - 1];
+
+	    spare = SCREEN_COLS - prev_n;
+	    for (word = 0; word < n && row->cells[word] != ' '; word++)
+		;
+	    if (prev->fed || word + 2 <= spare
+		|| (spare >= 3 && (last == '.' || last == '!' || last == '?')))
+		glk_put_char('\n');
+	    else if (last == '-' && prev_n >= 2 && isalpha((uchar)prev->cells[prev_n - 2]))
+		skip = row->cells[0] == '-';	/* a word broken, joined */
+	    else
+		glk_put_char(' ');
+	}
+	blank = 0;
+	for (i = skip; i < n; i++)
+	    if (row->cells[i] < 256)
+		glk_put_char((uchar)row->cells[i]);
+	    else if (!draw_glyph_cell((uchar)(row->cells[i] - 256)))
+		glk_put_char((uchar)glyph_ascii((uchar)(row->cells[i] - 256)));
+	prev = row;
+	prev_n = n;
+    }
+}
+
 /* Print cap.raw.buf as the screen's rows, in the Preformatted style. Blank rows
  * between text stay, one at most in a row; none lead or trail. A drop cap is
  * drawn as one picture hanging from its row, which grows to take the place
@@ -376,9 +484,10 @@ static void status_print_screen(void)
     screen_row *rows = NULL;
     uchar plain = plain_attr();
     int nrows = screen_layout(&rows, plain), r, blanks = 0, printed = 0;
+    int prose = screen_prose_start(rows, nrows, plain);
 
     glk_set_style(style_Preformatted);
-    for (r = 0; r < nrows; r++)
+    for (r = 0; r < prose; r++)
     {
 	int cap = -1;
 
@@ -420,6 +529,11 @@ static void status_print_screen(void)
 	printed = 1;
     }
     glk_set_style(style_Normal);
+    if (prose < nrows)
+    {
+	screen_print_prose(rows, prose, nrows, printed);
+	glk_put_char('\n');
+    }
     glk_put_char('\n');
     free(rows);
 }
