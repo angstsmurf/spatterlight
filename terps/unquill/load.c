@@ -214,12 +214,19 @@ static int c64_text_ptr(long ptr)
  * not necessarily at 0x804 in the freshly-decompressed image (the game copies
  * itself up at runtime), so we find the offset H whose header decodes valid
  * system messages and locations, and return the shift S = 0x804 - H that puts
- * the database at 0x804. Returns 1 and sets *shift on success. */
+ * the database at 0x804. Returns 1 and sets *shift on success.
+ *
+ * 0x804 itself is tried first. A program unpacked twice can come back as
+ * the whole of memory, where the database is at 0x804 already, and the
+ * screen at 0x400 below it, whose text can pass for a header. */
 static int c64_find_db_shift(uchar *img, long size, long *shift)
 {
-    long H;
-    for (H = 0; H < 0x2000; H++)
+    long H, n;
+    for (n = 0; n <= 0x2000; n++)
     {
+	H = n ? n - 1 : 0x804;
+	if (n && H == 0x804)
+	    continue;
 	uchar car = img[H], nloc = img[H + 2], nmsg = img[H + 3], nsys = img[H + 4];
 	long S = 0x804 - H;
 	long loctop, msgtop, sysbase;
@@ -263,11 +270,16 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
     return 0;
 }
 
+/* How many times a program may be packed. */
+#define C64_MAX_PASSES 4
+
 static void load_t64(void)
 {
-    long filelen, dataoff, datalen, addr, shift;
+    long filelen, dataoff, datalen, addr, shift, inlen;
     ushort start;
-    uchar *raw = read_whole_file(".t64", &filelen), *prg, *img;
+    uchar *raw = read_whole_file(".t64", &filelen), *prg, *img, *in;
+    uchar *pass[C64_MAX_PASSES];
+    int npass;
     size_t outlen = 0;
 
     if (filelen < 96 || memcmp(raw, "C64", 3) != 0)
@@ -291,25 +303,39 @@ static void load_t64(void)
     memcpy(prg + 2, raw + dataoff, datalen);
     free(raw);
 
-    img = calloc(0x10000, 1);
-    if (!img)
+    /* A program may be packed more than once: Africa Gardens is unpacked
+     * into another packed program. Unpack until unp64 recognises no more,
+     * then look for the database in the last result first. */
+    npass = 0;
+    in = prg;
+    inlen = datalen + 2;
+    while (npass < C64_MAX_PASSES)
     {
-	free(prg);
-	die("Cannot read .t64 file '%s'.", inname);
-    }
-    if (!unp64(prg, datalen + 2, img, &outlen, NULL))
-    {
-	free(prg);
-	free(img);
-	die("Could not decompress the C64 program in '%s'.", inname);
+	img = calloc(UNP64_OUTPUT_CAPACITY, 1);
+	if (!img)
+	    break;
+	if (!unp64(in, inlen, img, &outlen, NULL))
+	{
+	    free(img);
+	    break;
+	}
+	pass[npass++] = in = img;
+	inlen = (long)outlen;
     }
     free(prg);
+    if (!npass)
+	die("Could not decompress the C64 program in '%s'.", inname);
 
-    if (!c64_find_db_shift(img, 0x10000, &shift))
+    img = NULL;
+    while (npass--)
     {
-	free(img);
-	die("No C64 Quill database found in '%s'.", inname);
+	if (!img && c64_find_db_shift(pass[npass], 0x10000, &shift))
+	    img = pass[npass];
+	else
+	    free(pass[npass]);
     }
+    if (!img)
+	die("No C64 Quill database found in '%s'.", inname);
 
     /* Lay the image down as C64 memory, shifted so the database is at 0x804. */
     arch     = ARCH_C64;
