@@ -27,16 +27,11 @@
 #include "unquill.h"
 #include "decompressz80.h"
 
-#ifdef SPATTERLIGHT
-extern int gli_enable_graphics;
-#endif
-
 /* --- The Illustrator location graphics ---------------------------------- *
  * Quill games drawn with Gilsoft's "The Illustrator" carry a vector picture
  * per location: a list of drawing commands (plot, line, fill, ...) that the
- * runtime walks to paint the screen. We decode that command list (the same
- * format UnQuill's listgfx() prints) into an offscreen framebuffer and blit it
- * to a graphics window above the text. The command set and the 0xFAB8 pointer
+ * runtime walks to paint the screen. We decode that command list into an
+ * offscreen framebuffer and blit it to a graphics window above the text. The command set and the 0xFAB8 pointer
  * block were confirmed against Bored of the Rings by disassembling its renderer
  * (an 8-way jump table at 0xfbef, low 3 bits of each command = opcode). */
 

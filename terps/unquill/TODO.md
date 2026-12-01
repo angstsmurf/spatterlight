@@ -58,49 +58,29 @@ Found while making the goldens:
 
 ## 2. Globals and the header
 
-- [ ] **`unquill.h` defines its globals under `#ifdef MAINMODULE` and repeats
-      them as `extern` in the `#else`.** The two lists have drifted. For
-      example, `skipf` exists only in the definition list, and the `TURNLO`…
-      `NUMCAR` macros are written twice. Move the definitions to a
-      `globals.c` and keep one `extern` list. Better still, gather them into
-      structs:
-      - `QuillDB` for the header: `vocab`, `dict`, `loctab`, `objtab`,
-        `msgtab`, `sysbase`, `udgbase`, `conntab`, `postab`, `objmap`,
-        `proctab`, `resptab`, `nobj`, `nloc`, `nmsg`, `nsys`, `maxcar`,
-        `dbver`, `arch`.
-      - `QuillState` for the mutable state: `flags`, `objpos`, `maxcar1`,
-        `alsosee`, `fileid`, `estop`. Undo, save and RAMsave would then
-        copy one struct instead of three hand-kept lists, which already
-        differ (see §4).
-- [ ] **Dead declarations left from the disassembler.** Several symbols are
-      declared but never defined or used:
-      - functions: `listitems`, `listwords`, `listcond`, `listconn`, `listpos`,
-        `listmap`, `listudgs`, `listfont`, `opword`, `opcond`, `opact`,
-        `opcact`, `inform_src`, `zcode_binary`;
-      - globals: `copt`, `gopt`, `mopt`, `ofarg`, `verbose`, `indent`,
-        `comment_out`, every `skip?` flag;
-      - write-only: `found` (it could be a local), `outfile`, `oopt`, `ucptr`,
-        `mem_offset`.
-
-      Remove them all. `listgfx` exists only inside `#if 0` (`tables.c:166`);
-      delete it, or move it to a doc as the Illustrator opcode reference,
-      since `illustrator.c` is now that reference.
-- [ ] Prototypes for `static`-able functions are exported for no reason. Make
-      them `static` where only one file uses them: `ffeq`, `cplscmp`,
-      `matchword`, `autobj`, `listat` and `doproc` (all in playgame.c),
-      `condtrue`/`runact` (condact.c), and `dec32`.
-- [ ] Garbled comment at `unquill.h:79`: the trailing "two of them stacked,
-      hanging down" belongs to `draw_dropcap` on the line above.
-- [ ] `#define _POSIX_SOURCE` in the header hides `mkstemps`, so
-      `unquill.c:1823` declares it by hand. Drop `_POSIX_SOURCE`, or define
-      `_DARWIN_C_SOURCE` in the one file that needs it.
-- [ ] `VERSION "0.8.5/tor"`/`BUILDDATE "2005-09-06"` are stale, and `usage()`
-      still says ".SNA snapshots" only. `usage()` prints to stderr and exits,
-      which a Glk terp shouldn't do, and its `-r` option does nothing (see
-      `unquill.c:232`).
-- [ ] `extern` declarations of `gli_*` and `gcellw`/`gcellh` are scattered
-      through `unquill.c:120-127`, `1820-1823` and `illustrator.c:30`. Put
-      them in one place, such as a small `spatterlight_glue.h`.
+- [x] The globals are defined in `globals.c`. `unquill.h` keeps one
+      commented `extern` list, grouped as the database header and the game
+      state, with `TURNLO`…`NUMCAR` written once. The `QuillDB`/`QuillState`
+      structs are left for the steps that need them: `parse_header` (§3) and
+      the state copying (§4).
+- [x] The disassembler leftovers are gone: the `list*`/`op*` prototypes,
+      `inform_src`, `zcode_binary`, `copt`/`gopt`/`mopt`/`oopt`, `ofarg`,
+      `verbose`, `indent`, `comment_out`, the `skip?` flags, `outfile`,
+      `ucptr`, `mem_offset`, the unused `NIL`…`PLC` macros, and the `#if 0`
+      `listgfx` (`illustrator.c` is the Illustrator reference). `nobeep` was
+      never set, so it went too. `found`, `running` and `snapid` are locals
+      of `glk_main`.
+- [x] `static` now: `ffeq`, `cplscmp`, `matchword`, `doproc` (playgame.c),
+      `expdict` (text.c) and `usage`. `autobj`, `listat`, `condtrue`,
+      `runact` and `dec32` are used in a second file, so they stay exported.
+- [x] The `draw_dropcap` comment is back on its own line.
+- [x] `_POSIX_SOURCE` is gone, and with it the hand-written `mkstemps`
+      declaration.
+- [x] `VERSION`/`BUILDDATE` are gone. `usage()` names the formats UnQuill
+      reads, and returns FALSE from `glkunix_startup_code` instead of
+      calling `exit()`. The `-r` option, which did nothing, is gone.
+- [x] The `gli_*` settings, `gcellw`/`gcellh` and
+      `gli_add_resource_from_path` are declared once, in `unquill.h`.
 
 ## 3. `glk_main` (unquill.c:900-1161)
 

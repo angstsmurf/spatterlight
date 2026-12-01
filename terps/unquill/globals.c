@@ -1,0 +1,37 @@
+/* globals.c: the interpreter's global variables, which unquill.h describes.
+ *
+ * Part of UnQuill: see unquill.h for the copyright and licence. */
+
+#include "unquill.h"
+
+winid_t mainwin = 0;
+
+/* Full 64K, so that the C64 path (mem_base 0) can hold a whole RAM image:
+ * larger C64 games such as Blizzard Pass use memory up past 0xC000. */
+uchar zxmemory[0x10000];
+ushort mem_base;
+ushort mem_size;
+char *inname;
+FILE *infile;
+
+char arch = ARCH_SPECTRUM;
+char dbver = 0;
+ushort vocab, dict;
+ushort loctab, objtab, msgtab;
+ushort sysbase;
+ushort udgbase;
+ushort conntab;
+ushort postab;
+ushort objmap;
+ushort proctab, resptab;
+uchar nobj, nloc, nmsg, nsys;
+uchar maxcar;
+
+uchar flags[37];
+uchar objpos[255];
+uchar maxcar1;
+uchar alsosee = 1;
+uchar fileid = 0xFF;
+uchar ramsave[0x101];
+uchar estop;
+char xpos = 0;

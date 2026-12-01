@@ -19,6 +19,8 @@
 
 #include "unquill.h"
 
+static uchar doproc(ushort table, uchar verb, uchar noun);
+static uchar matchword(char **wordbeg);
 
 /* --- Interpreter-level UNDO ------------------------------------------------
  *
@@ -634,7 +636,7 @@ void playgame(ushort zxptr)
 
 
 
-uchar cplscmp(ushort first, char *snd)
+static uchar cplscmp(ushort first, char *snd)
 {
 	if (((255-(zmem(first++))) & 0x7F) != (snd[0])) return 0;
 	if (((255-(zmem(first++))) & 0x7F) != (snd[1])) return 0;
@@ -646,7 +648,7 @@ uchar cplscmp(ushort first, char *snd)
 
 
 
-uchar matchword(char **wordbeg)
+static uchar matchword(char **wordbeg)
 {
 /* Match a word of player input with the vocabulary table */
 
@@ -723,7 +725,7 @@ void listat(uchar locno)
 
 
 
-uchar ffeq(uchar x,uchar y)  /* Match x with y, 0FFh matches any */
+static uchar ffeq(uchar x,uchar y)  /* Match x with y, 0FFh matches any */
 {
 	return (uchar)((x == 0xFF) || (y == 0xFF) || (x == y));
 }
@@ -731,7 +733,7 @@ uchar ffeq(uchar x,uchar y)  /* Match x with y, 0FFh matches any */
 
 
 
-uchar doproc (ushort table, uchar verb, uchar noun)
+static uchar doproc(ushort table, uchar verb, uchar noun)
 {
 	ushort ccond;
 	uchar done = 0; /* Done returns: 0 for fell off end of table

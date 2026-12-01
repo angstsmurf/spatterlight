@@ -23,10 +23,6 @@
 
 #include "gi_blorb.h"
 
-glui32 gli_add_resource_from_path(glui32 usage, const char *path,
-				  glui32 offset, glui32 length);
-extern float gcellw, gcellh;	/* the grid font's cell (glkimp) */
-int mkstemps(char *template, int suffixlen);	/* hidden by _POSIX_SOURCE */
 
 #define GLYPH_FIRST   128
 #define GLYPH_COUNT   (FONT_GLYPH + FONT_SYMBOL_COUNT - GLYPH_FIRST)

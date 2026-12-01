@@ -161,11 +161,6 @@ void show_zx_loadscreen(void)
     zxloadscreen = NULL;
 }
 
-/* The Illustrator location graphics (vector picture decoding and the Glk
- * graphics-window plumbing) live in illustrator.c. draw_location_graphic() and
- * pic_relayout() are declared in unquill.h; statuswin (defined with the status
- * window code below) is shared with that file. */
-
 /* --- C64 .T64 (crunched Quill tape image) loading ---------------------- *
  * A .T64 holds a crunched, self-extracting C64 program. We extract the first
  * file, decompress it with the shared unp64 library, then locate the Quill

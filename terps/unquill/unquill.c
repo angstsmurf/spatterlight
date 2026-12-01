@@ -103,8 +103,7 @@ in the snapshots I have examined.
 */
 
 
-#define MAINMODULE
-#include "unquill.h"    /* Function prototypes */
+#include "unquill.h"
 
 #include <setjmp.h>
 #include <sys/stat.h>
@@ -112,10 +111,6 @@ in the snapshots I have examined.
 #include <strings.h>
 
 #include "load.h"
-
-
-static ushort ucptr;
-
 
 __attribute__((noreturn)) void die(char *fmt, ...)
 {
@@ -178,26 +173,26 @@ void script_toggle(void)
     glk_put_string("\n[Transcript started.]\n");
 }
 
-/* The only command-line argument is the filename. */
+/* The arguments: the game file, and -l to read a Spectrum database as a
+ * later game's. */
 glkunix_argumentlist_t glkunix_arguments[] = {
-    { "-r", glkunix_arg_ValueFollows, "-r: Restore a save file." },
     { "-l", glkunix_arg_NoValue, "-l: Attempt to interpret as a 'later' type Quill file." },
     { "", glkunix_arg_ValueFollows, "filename: The game file to load." },
     { NULL, glkunix_arg_End, NULL }
 };
 
-void usage(char *title)
+/* Say how to run UnQuill. The Glk library then ends without a window. */
+static int usage(const char *title)
 {
-    fprintf(stderr,"UnQuill v" VERSION ". Play .SNA snapshots of Quill adventure games.\n");
-    fprintf(stderr,"Usage: %s [-l] [-r file.sav] game\n", title);
-    fprintf(stderr,"    -l           -- Attempt to interpret as a 'later' type Quill file.\n");
-    fprintf(stderr,"    -r file.sav  -- restore a saved game\n");
-    exit(1);
+    fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx and .t64\n"
+	    "files, and from CPCEMU and VICE snapshots.\n");
+    fprintf(stderr, "Usage: %s [-l] game\n", title);
+    fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
+    return FALSE;
 }
 
 int glkunix_startup_code(glkunix_startup_t *data)
 {
-//    char *restorefile;
     int c;
 
 #ifdef SPATTERLIGHT
@@ -213,15 +208,12 @@ int glkunix_startup_code(glkunix_startup_t *data)
 	switch (c)
 	{
 	    case 'l': dbver = 10; break;
-	    case 'r':
-//            restorefile = optarg;
-            break;
-	    default: usage(data->argv[0]); break;
+	    default: return usage(data->argv[0]);
 	}
     }
     
     if (data->argc == optind)
-	usage(data->argv[0]);
+	return usage(data->argv[0]);
     
     inname = data->argv[optind];
     
@@ -240,6 +232,8 @@ void glk_main(void)
 {
     ushort n, seekpos;
     ushort zxptr = 0;
+    int found = 0;
+    int running = 1;
     
     /* Set up GLK window. */
     
@@ -258,7 +252,6 @@ void glk_main(void)
     seekpos    = 0x1C1B;	/* Number of bytes to skip in the file */
     mem_base   = 0x5C00;	/* First address loaded */
     mem_size   = 0xA400;	/* Number of bytes to load from it */
-    mem_offset = 0x3FE5;	/* Load address of snapshot in host system memory */
 
     /* .z80 snapshots are a different (and usually compressed) format, so
     they get their own loader. Everything else is a raw .SNA-style dump. */
@@ -279,6 +272,8 @@ void glk_main(void)
 	}
 	else
 	{
+	    char snapid[20];
+
 	    /* << v0.7: Check for CPC6128 format */
 
 	    if (fread(snapid, sizeof(snapid), 1, infile) != 1)
@@ -294,7 +289,6 @@ void glk_main(void)
 		seekpos    = 0x1C00;
 		mem_base   = 0x1B00;
 		mem_size   = 0xA500;
-		mem_offset = -0x100;
 		dbver = 10;	/* CPC engine is equivalent to the "later" Spectrum one. */
 
 		glk_put_string("CPC snapshot signature found.\n");
@@ -308,7 +302,6 @@ void glk_main(void)
 		seekpos    =  0x874;
 		mem_base   =  0x800;
 		mem_size   = 0xA500;
-		mem_offset =  -0x74;
 		dbver = 5;	/* C64 engine is between the two Spectrum ones. */
 
 		glk_put_string("C64 snapshot signature found.\n");
@@ -409,7 +402,6 @@ void glk_main(void)
 	udgbase = zxptr - 13 - 169;
     font_init();	/* the font it prints in */
 
-    ucptr   = zxptr;
     maxcar1 = maxcar = zmem (zxptr);	/* Player's carrying capacity */
     nobj             = zmem (zxptr +  1);	/* No. of objects */
     nloc             = zmem (zxptr +  2);	/* No. of locations */
@@ -442,8 +434,6 @@ void glk_main(void)
 
     glk_put_string("\n");
     
-    outfile = stderr;
-    running = 1;
    
     ramsave[0x100] = 0; /* No position RAMsaved */
     
@@ -454,7 +444,6 @@ void glk_main(void)
 	    set_erkyrath_random(0);
 	else
 	    set_erkyrath_random(1234);
-	oopt  = 'T';        /* Outputs in plain text */
 	undo_reset();	/* a brand-new game has no undo history */
 	initgame();	/* Initialise the game */
 resume:
