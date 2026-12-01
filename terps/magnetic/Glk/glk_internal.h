@@ -245,6 +245,10 @@ void
 gms_graphics_position_picture (winid_t glk_window,
                                int pixel_size, type16 width, type16 height,
                                int *x_offset, int *y_offset);
+#if !defined (SPATTERLIGHT)
+void
+gms_graphics_unfit_window (void);
+#endif
 void
 gms_graphics_timeout (void);
 int
