@@ -1,0 +1,541 @@
+/* glyphs.c: graphics characters, drop capitals and coloured cells as
+ * inline pictures, written as TIFFs.
+ *
+ * Part of UnQuill: see unquill.h for the copyright and licence. */
+
+#include "unquill.h"
+#include "display.h"
+#include "zx_title.h"	/* ZXPalette */
+
+/* --- Graphics characters as inline pictures ----------------------------- *
+ * The Spectrum prints 128-143 as the ROM's block graphics, quarters of a
+ * cell, and 144-164 as user-defined graphics: 8x8 glyphs the game defines,
+ * eight bytes each from udgbase (the UDG system variable, or the database), top
+ * row first, bit 7 leftmost. The Boggit writes its authors' logo and the
+ * first letters of their names with them.
+ *
+ * Glk draws pictures from files, so each glyph is written as a TIFF, the
+ * first time it is wanted, to the end of one temporary file that is kept for
+ * the session, and drawn inline in the text: the set pixels in the text's
+ * colour, the rest transparent, a square as tall as the font is big. */
+
+#ifdef SPATTERLIGHT
+
+#include "gi_blorb.h"
+
+glui32 gli_add_resource_from_path(glui32 usage, const char *path,
+				  glui32 offset, glui32 length);
+extern float gcellw, gcellh;	/* the grid font's cell (glkimp) */
+int mkstemps(char *template, int suffixlen);	/* hidden by _POSIX_SOURCE */
+
+#define GLYPH_FIRST   128
+#define GLYPH_COUNT   (FONT_GLYPH + FONT_SYMBOL_COUNT - GLYPH_FIRST)
+#define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
+#define GLYPH_SIDE    (8 * GLYPH_SCALE)
+
+static char   glyph_path[1024];
+static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
+static glui32 glyph_colour = 0xFFFFFFFF;	/* the text colour they were made in */
+
+/* Drop caps: two glyphs, one above the other, as one picture. */
+#define DROPCAP_MAX 16
+static struct { uchar top, bottom; glui32 image; } dropcaps[DROPCAP_MAX];
+static int ndropcaps = 0;
+
+/* The eight rows of a graphics character's glyph: a block graphic, a UDG,
+ * or a symbol the game's font draws as a graphic. */
+static void glyph_rows(uchar ch, uchar rows[8])
+{
+    int r;
+
+    if (ch < 144)
+    {
+	/* Block graphics: bit 0 top right, 1 top left, 2 bottom right,
+	 * 3 bottom left. */
+	int b = ch - 128;
+	uchar top = (b & 2 ? 0xF0 : 0) | (b & 1 ? 0x0F : 0);
+	uchar bottom = (b & 8 ? 0xF0 : 0) | (b & 4 ? 0x0F : 0);
+	for (r = 0; r < 8; r++)
+	    rows[r] = r < 4 ? top : bottom;
+	return;
+    }
+    if (ch >= FONT_GLYPH)
+    {
+	font_rows((uchar)font_symbols[ch - FONT_GLYPH], rows);
+	return;
+    }
+    for (r = 0; r < 8; r++)
+	rows[r] = zmem(udgbase + (ch - 144) * 8 + r);
+}
+
+static void put16(uchar *p, unsigned v) { p[0] = v & 0xFF; p[1] = v >> 8; }
+static void put32(uchar *p, glui32 v)
+{
+    put16(p, v & 0xFFFF);
+    put16(p + 2, v >> 16);
+}
+
+/* Append a `width` by `height` RGBA picture to the temporary file as an
+ * uncompressed TIFF. Returns where it starts and its length, or 0. */
+static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
+		      glui32 *offset, glui32 *length)
+{
+    enum { ENTRIES = 11, IFD = 8, BPS = IFD + 2 + ENTRIES * 12 + 4,
+	   PIXELS = BPS + 8 };
+    const unsigned SIZE = PIXELS + width * height * 4;
+    const unsigned tags[ENTRIES][3] = {	/* tag, type, value */
+	{ 256, 3, width },		/* width */
+	{ 257, 3, height },		/* height */
+	{ 258, 3, BPS },		/* bits per sample: 4 SHORTs, at BPS */
+	{ 259, 3, 1 },			/* no compression */
+	{ 262, 3, 2 },			/* RGB */
+	{ 273, 4, PIXELS },		/* the one strip */
+	{ 277, 3, 4 },			/* samples per pixel */
+	{ 278, 3, height },		/* rows per strip */
+	{ 279, 4, width * height * 4 },
+	{ 284, 3, 1 },			/* interleaved */
+	{ 338, 3, 2 },			/* the fourth sample is alpha */
+    };
+    uchar *tiff, *e;
+    FILE *stream;
+    long start;
+    int i;
+
+    if (!glyph_path[0])
+    {
+	const char *folder = getenv("TMPDIR");
+	int fd;
+
+	if (!folder || !folder[0])
+	    folder = "/tmp";
+	if (strlen(folder) + 32 > sizeof(glyph_path))
+	    return 0;
+	strcpy(glyph_path, folder);
+	if (folder[strlen(folder) - 1] != '/')
+	    strcat(glyph_path, "/");
+	strcat(glyph_path, "unquillglyphsXXXXXX.tiff");
+	fd = mkstemps(glyph_path, 5);
+	if (fd < 0)
+	{
+	    glyph_path[0] = '\0';
+	    return 0;
+	}
+	close(fd);
+    }
+
+    tiff = calloc(1, PIXELS);
+    if (!tiff)
+	return 0;
+    tiff[0] = tiff[1] = 'I';		/* little-endian */
+    put16(tiff + 2, 42);
+    put32(tiff + 4, IFD);
+    put16(tiff + IFD, ENTRIES);
+    for (i = 0; i < ENTRIES; i++)
+    {
+	e = tiff + IFD + 2 + i * 12;
+	put16(e, tags[i][0]);
+	put16(e + 2, tags[i][1]);
+	put32(e + 4, tags[i][0] == 258 ? 4 : 1);
+	if (tags[i][1] == 3 && tags[i][0] != 258)
+	    put16(e + 8, tags[i][2]);
+	else
+	    put32(e + 8, tags[i][2]);
+    }
+    for (i = 0; i < 4; i++)
+	put16(tiff + BPS + 2 * i, 8);
+
+    stream = fopen(glyph_path, "ab");
+    if (!stream)
+    {
+	free(tiff);
+	return 0;
+    }
+    fseek(stream, 0, SEEK_END);
+    start = ftell(stream);
+    i = start >= 0 && fwrite(tiff, 1, PIXELS, stream) == PIXELS
+	&& fwrite(rgba, 4, (size_t)width * height, stream)
+	   == (size_t)width * height;
+    free(tiff);
+    if (fclose(stream) != 0 || !i)
+	return 0;
+    *offset = (glui32)start;
+    *length = SIZE;
+    return 1;
+}
+
+/* Append `nrows` rows of glyph pixels (8 for a glyph, 16 for a drop cap) to
+ * the temporary file as a TIFF: the set pixels in `colour`, the rest
+ * transparent. Returns where it starts and its length, or 0. */
+static int glyph_write(const uchar *rows, int nrows, glui32 colour,
+		       glui32 *offset, glui32 *length)
+{
+    const unsigned height = (unsigned)nrows * GLYPH_SCALE;
+    uchar *rgba = calloc((size_t)GLYPH_SIDE * height, 4), *px = rgba;
+    int x, y, ok;
+
+    if (!rgba)
+	return 0;
+    for (y = 0; y < (int)height; y++)
+	for (x = 0; x < GLYPH_SIDE; x++, px += 4)
+	    if (rows[y / GLYPH_SCALE] & (0x80 >> (x / GLYPH_SCALE)))
+	    {
+		px[0] = (colour >> 16) & 0xFF;
+		px[1] = (colour >> 8) & 0xFF;
+		px[2] = colour & 0xFF;
+		px[3] = 0xFF;
+	    }
+    ok = tiff_write(rgba, GLYPH_SIDE, height, offset, length);
+    free(rgba);
+    return ok;
+}
+
+int glyph_drawable(uchar ch)
+{
+    if (arch != ARCH_SPECTRUM || ch < GLYPH_FIRST || ch >= GLYPH_FIRST + GLYPH_COUNT
+	|| !mainwin || !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
+	return 0;
+    return ch < 144 || ch >= FONT_GLYPH || udgbase >= 0x5C00;
+}
+
+/* The font's symbols are drawn again after PAUSE 7 or 8. */
+void glyph_font_changed(void)
+{
+    int i;
+
+    for (i = FONT_GLYPH - GLYPH_FIRST; i < GLYPH_COUNT; i++)
+	glyph_image[i] = 0;
+    ndropcaps = 0;
+}
+
+/* The glyphs are made in `style`'s text colour, and made again when that
+ * changes (a theme switch). Returns the colour. */
+static glui32 glyph_set_colour(glui32 style)
+{
+    glui32 colour = 0;
+
+    if (!glk_style_measure(mainwin, style, stylehint_TextColor, &colour))
+	colour = 0;
+    if (colour != glyph_colour)
+    {
+	memset(glyph_image, 0, sizeof(glyph_image));
+	ndropcaps = 0;
+	glyph_colour = colour;
+    }
+    return colour;
+}
+
+/* The glyph in `style`'s text colour, `width` by `height`. */
+static int draw_glyph_sized(uchar ch, glui32 style, glui32 width, glui32 height)
+{
+    glui32 colour, offset, length;
+    uchar rows[8];
+    int i = ch - GLYPH_FIRST;
+
+    if (!glyph_drawable(ch))
+	return 0;
+
+    colour = glyph_set_colour(style);
+    if (!glyph_image[i])
+    {
+	glyph_rows(ch, rows);
+	if (!glyph_write(rows, 8, colour, &offset, &length))
+	    return 0;
+	glyph_image[i] = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+						    offset, length);
+	if (!glyph_image[i])
+	    return 0;
+    }
+
+    return glk_image_draw_scaled(mainwin, glyph_image[i],
+				 imagealign_InlineCenter, 0, width, height) != 0;
+}
+
+/* The point size of `style` in the buffer. */
+static glui32 glyph_font_size(glui32 style)
+{
+    glui32 size = 0;
+
+    if (!glk_style_measure(mainwin, style, stylehint_Size, &size)
+	|| size == 0 || size > 200)
+	size = 14;
+    return size;
+}
+
+/* In running text: a square as tall as the font is big. */
+int draw_glyph(uchar ch)
+{
+    glui32 side = glyph_font_size(style_Normal);
+
+    return draw_glyph_sized(ch, style_Normal, side, side);
+}
+
+/* In Preformatted text: one character cell wide, so the columns after it stay
+ * in line, and as tall as the font is big. Spatterlight sets Preformatted in
+ * the grid's font at the buffer's size, so a cell is the grid's cell scaled
+ * by the two sizes; without a grid to measure, a typical monospaced advance
+ * of 0.6 of the size. */
+static void glyph_cell_size(double *width, double *height)
+{
+    glui32 size = glyph_font_size(style_Preformatted), gridsize = 0;
+
+    *width = size * 0.6;
+    *height = size * 1.2;
+    if (statuswin
+	&& glk_style_measure(statuswin, style_Normal, stylehint_Size, &gridsize)
+	&& gridsize > 0 && gridsize <= 200 && gcellw > 0 && gcellh > 0)
+    {
+	*width = gcellw * size / gridsize;
+	*height = gcellh * size / gridsize;
+    }
+    if (*width < 1)
+	*width = 1;
+    if (*height < 1)
+	*height = 1;
+}
+
+int draw_glyph_cell(uchar ch)
+{
+    double width, height;
+
+    glyph_cell_size(&width, &height);
+    return draw_glyph_sized(ch, style_Preformatted, (glui32)(width + 0.5),
+			    glyph_font_size(style_Preformatted));
+}
+
+/* A drop cap: `top` over `bottom`, one cell wide and two rows tall, hanging
+ * from the top of its line (InlineDown), which grows to hold it. */
+int draw_dropcap(uchar top, uchar bottom)
+{
+    glui32 colour, offset, length, image = 0;
+    double width, height;
+    uchar rows[16];
+    int i;
+
+    if (!glyph_drawable(top) || !glyph_drawable(bottom))
+	return 0;
+    colour = glyph_set_colour(style_Preformatted);
+    for (i = 0; i < ndropcaps; i++)
+	if (dropcaps[i].top == top && dropcaps[i].bottom == bottom)
+	    image = dropcaps[i].image;
+    if (!image)
+    {
+	glyph_rows(top, rows);
+	glyph_rows(bottom, rows + 8);
+	if (!glyph_write(rows, 16, colour, &offset, &length))
+	    return 0;
+	image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+					   offset, length);
+	if (!image)
+	    return 0;
+	if (ndropcaps < DROPCAP_MAX)
+	{
+	    dropcaps[ndropcaps].top = top;
+	    dropcaps[ndropcaps].bottom = bottom;
+	    dropcaps[ndropcaps++].image = image;
+	}
+    }
+    glyph_cell_size(&width, &height);
+    return glk_image_draw_scaled(mainwin, image, imagealign_InlineDown, 0,
+				 (glui32)(width + 0.5),
+				 (glui32)(2 * height + 0.5)) != 0;
+}
+
+/* Columns `col` to `col + ncols` of rows with colours in them, as the
+ * Spectrum shows them: one picture of 8 by 8 pixel cells. A whole run of rows
+ * is as wide as 32 Preformatted cells and as tall as the Spectrum's square
+ * cells make it; a single cell in a row of text is drawn as a graphic is, one
+ * Preformatted cell wide and as tall as the font is big. A cell in the
+ * screen's own paper is left transparent and its ink drawn in the text colour,
+ * so plain cells look like the text around them; a cell with a paper of its
+ * own is drawn in its own colours throughout. With `solid`, so is every cell
+ * between the first and last columns with colour in them: those in the
+ * screen's paper are part of the picture (the white ends of Sub Sunk's
+ * bunks). Letters
+ * are drawn in the game's characters, from CHARS, or the ROM's. */
+#define COLOUR_SCALE 4		/* picture pixels per Spectrum pixel */
+#define COLOUR_MEMO 256
+static struct { unsigned long hash; glui32 image; } colour_memo[COLOUR_MEMO];
+static int ncolour_memo = 0;
+
+/* The eight rows of a letter, as PRINT draws it: from the character set
+ * CHARS points 256 bytes before, the game's own if that is in RAM, else the
+ * ROM's. The pound and copyright signs are back in their Spectrum codes. */
+static void colour_letter_rows(unsigned short cell, uchar rows[8])
+{
+    int ch = cell == 0xA3 ? 96 : cell == 0xA9 ? 127 : cell;
+
+    memset(rows, 0, 8);
+    if (ch < 32 || ch > 127)
+	return;
+    font_rows((uchar)ch, rows);
+}
+
+int draw_colour_cells(const screen_row *rows, int nrows, int col,
+			     int ncols, uchar plain, int solid)
+{
+    const unsigned W = (unsigned)ncols * 8 * COLOUR_SCALE;
+    const unsigned H = (unsigned)nrows * 8 * COLOUR_SCALE;
+    int pb = plain >> 6 & 1, r, c, x, y;
+    glui32 plain_paper = ZXPalette[(plain >> 3 & 7) + 8 * pb];
+    glui32 text, offset, length, image = 0;
+    unsigned long hash = 5381;
+    double cellw, cellh;
+    uchar *rgba;
+    int first = SCREEN_COLS, last = -1;	/* the columns with colour */
+
+    if (arch != ARCH_SPECTRUM || !mainwin
+	|| !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
+	return 0;
+    for (r = 0; r < nrows; r++)
+	for (c = col; c < rows[r].n && c < col + ncols; c++)
+	    if (rows[r].cells[c] >= 256
+		&& !glyph_drawable((uchar)(rows[r].cells[c] - 256)))
+		return 0;
+
+    text = glyph_set_colour(style_Preformatted);
+    hash = hash * 33 + text;
+    hash = (hash * 33 + (unsigned)nrows) * 33 + (unsigned)ncols;
+    hash = hash * 33 + (unsigned)solid;
+    hash = hash * 33 + zx_chars;
+    for (r = 0; r < nrows; r++)
+    {
+	hash = hash * 33 + (unsigned)rows[r].n;
+	for (c = col; c < rows[r].n && c < col + ncols; c++)
+	    hash = (hash * 33 + rows[r].cells[c]) * 33 + rows[r].attrs[c];
+    }
+    for (r = 0; r < ncolour_memo; r++)
+	if (colour_memo[r].hash == hash)
+	    image = colour_memo[r].image;
+
+    if (!image)
+    {
+	rgba = calloc((size_t)W * H, 4);
+	if (!rgba)
+	    return 0;
+	if (solid && nrows == 1 && ncols == 1)
+	{
+	    first = col;	/* a single cell is all picture */
+	    last = col;
+	}
+	else if (solid)
+	    for (r = 0; r < nrows; r++)
+		for (c = 0; c < rows[r].n; c++)
+		    if (cell_coloured(rows[r].attrs[c], plain))
+		    {
+			if (first > c)
+			    first = c;
+			if (last < c)
+			    last = c;
+		    }
+	for (r = 0; r < nrows; r++)
+	{
+	    for (c = col; c < col + ncols && (c < rows[r].n || c <= last); c++)
+	    {
+		/* past the row's end, the paper it was cleared to */
+		unsigned short cell = c < rows[r].n ? rows[r].cells[c] : ' ';
+		uchar attr = c < rows[r].n ? rows[r].attrs[c] : plain, glyph[8];
+		int b = attr >> 6 & 1, inv = attr >> 7 & 1;
+		glui32 ink = ZXPalette[(attr & 7) + 8 * b];
+		glui32 paper = ZXPalette[(attr >> 3 & 7) + 8 * b], t;
+		int clear;
+
+		if (inv)
+		{
+		    t = ink;
+		    ink = paper;
+		    paper = t;
+		}
+		clear = paper == plain_paper && (c < first || c > last);
+		if (clear)
+		    ink = text;		/* as a graphic in plain text is */
+		if (cell >= 256)
+		    glyph_rows((uchar)(cell - 256), glyph);
+		else
+		    colour_letter_rows(cell, glyph);
+		for (y = 0; y < 8 * COLOUR_SCALE; y++)
+		    for (x = 0; x < 8 * COLOUR_SCALE; x++)
+		    {
+			uchar *px = rgba + 4 * ((size_t)(r * 8 * COLOUR_SCALE + y) * W
+						+ (c - col) * 8 * COLOUR_SCALE + x);
+			int set = glyph[y / COLOUR_SCALE] & (0x80 >> (x / COLOUR_SCALE));
+			glui32 colour = set ? ink : paper;
+
+			if (!set && clear)
+			    continue;
+			px[0] = (colour >> 16) & 0xFF;
+			px[1] = (colour >> 8) & 0xFF;
+			px[2] = colour & 0xFF;
+			px[3] = 0xFF;
+		    }
+	    }
+	}
+	r = tiff_write(rgba, W, H, &offset, &length);
+	free(rgba);
+	if (!r)
+	    return 0;
+	image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+					   offset, length);
+	if (!image)
+	    return 0;
+	if (ncolour_memo < COLOUR_MEMO)
+	{
+	    colour_memo[ncolour_memo].hash = hash;
+	    colour_memo[ncolour_memo++].image = image;
+	}
+    }
+
+    glyph_cell_size(&cellw, &cellh);
+    if (nrows == 1 && ncols == 1)
+	return glk_image_draw_scaled(mainwin, image, imagealign_InlineCenter, 0,
+				     (glui32)(cellw + 0.5),
+				     glyph_font_size(style_Preformatted)) != 0;
+    cellw *= ncols;
+    return glk_image_draw_scaled(mainwin, image, imagealign_InlineUp, 0,
+				 (glui32)(cellw + 0.5),
+				 (glui32)(cellw * nrows / ncols + 0.5)) != 0;
+}
+
+#else
+
+int draw_colour_cells(const screen_row *rows, int nrows, int col,
+			     int ncols, uchar plain, int solid)
+{
+    (void)solid;
+    (void)rows;
+    (void)nrows;
+    (void)col;
+    (void)ncols;
+    (void)plain;
+    return 0;
+}
+
+int glyph_drawable(uchar ch)
+{
+    (void)ch;
+    return 0;
+}
+
+void glyph_font_changed(void)
+{
+}
+
+int draw_glyph(uchar ch)
+{
+    (void)ch;
+    return 0;
+}
+
+int draw_glyph_cell(uchar ch)
+{
+    (void)ch;
+    return 0;
+}
+
+int draw_dropcap(uchar top, uchar bottom)
+{
+    (void)top;
+    (void)bottom;
+    return 0;
+}
+
+#endif

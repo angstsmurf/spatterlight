@@ -472,7 +472,7 @@
 		9650397F09F2D7180083E64E /* advsys in Copy Interpreter Files */ = {isa = PBXBuildFile; fileRef = 9650397109F2D6C40083E64E /* advsys */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		966EFA3A09F62D0D00FA7F19 /* condact.c in Sources */ = {isa = PBXBuildFile; fileRef = 965036F609F29EE60083E64E /* condact.c */; };
 		966EFA3B09F62D0D00FA7F19 /* playgame.c in Sources */ = {isa = PBXBuildFile; fileRef = 965036F809F29EE60083E64E /* playgame.c */; };
-		966EFA3C09F62D0D00FA7F19 /* tables.c in Sources */ = {isa = PBXBuildFile; fileRef = 965036FA09F29EE60083E64E /* tables.c */; };
+		966EFA3C09F62D0D00FA7F19 /* text.c in Sources */ = {isa = PBXBuildFile; fileRef = 965036FA09F29EE60083E64E /* text.c */; };
 		966EFA3D09F62D0D00FA7F19 /* unquill.c in Sources */ = {isa = PBXBuildFile; fileRef = 965036FB09F29EE60083E64E /* unquill.c */; };
 		966EFA4C09F62D7600FA7F19 /* unquill in Copy Interpreter Files */ = {isa = PBXBuildFile; fileRef = 9650381009F2A4430083E64E /* unquill */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		966EFA7809F635D400FA7F19 /* Defaults.plist in Resources */ = {isa = PBXBuildFile; fileRef = 966EFA7709F635D400FA7F19 /* Defaults.plist */; };
@@ -636,6 +636,12 @@
 		A5FE00267FB6FD6F6A3C2AD7 /* scparser.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 066545D7B54AED7A90A3003E /* scparser.cpp */; };
 		A5MAP0000000000000000001 /* a5map.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A5MAP0000000000000000002 /* a5map.cpp */; };
 		A779492B7BDFEE8953B25EED /* CoverImageStore.m in Sources */ = {isa = PBXBuildFile; fileRef = 4F7E770FC98130124C99BD8C /* CoverImageStore.m */; };
+		AA11UQ000000000000000200 /* load.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000100 /* load.c */; };
+		AA11UQ000000000000000201 /* screen.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000101 /* screen.c */; };
+		AA11UQ000000000000000202 /* font.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000102 /* font.c */; };
+		AA11UQ000000000000000203 /* glyphs.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000103 /* glyphs.c */; };
+		AA11UQ000000000000000204 /* output.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000104 /* output.c */; };
+		AA11UQ000000000000000205 /* input.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000105 /* input.c */; };
 		AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11US7A09F29EE60083E64E /* illustrator.c */; };
 		AC710000000000000000B001 /* agtifid.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A001 /* agtifid.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
 		4D57444F53000000000000A4 /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
@@ -3092,7 +3098,7 @@
 		965036F709F29EE60083E64E /* COPYING */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = COPYING; sourceTree = "<group>"; };
 		965036F809F29EE60083E64E /* playgame.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = playgame.c; sourceTree = "<group>"; };
 		965036F909F29EE60083E64E /* README */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = README; sourceTree = "<group>"; };
-		965036FA09F29EE60083E64E /* tables.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = tables.c; sourceTree = "<group>"; };
+		965036FA09F29EE60083E64E /* text.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = text.c; sourceTree = "<group>"; };
 		965036FB09F29EE60083E64E /* unquill.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = unquill.c; sourceTree = "<group>"; };
 		965036FC09F29EE60083E64E /* unquill.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = unquill.h; sourceTree = "<group>"; };
 		32AF15DAC2AF87F62D0A1A05 /* zx_rom_font.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = zx_rom_font.h; sourceTree = "<group>"; };
@@ -3226,6 +3232,14 @@
 		A979405FDF9C6CBA468EEF10 /* Preferences+Themes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "Preferences+Themes.h"; sourceTree = "<group>"; };
 		A9D52153A2D95F87DB7DE75F /* question-verbs.cc */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = "question-verbs.cc"; sourceTree = "<group>"; };
 		AA03C3D8920B74853A42168F /* aslxglk-media.cc */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 4; lastKnownFileType = sourcecode.cpp.cpp; path = "aslxglk-media.cc"; sourceTree = "<group>"; };
+		AA11UQ000000000000000100 /* load.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = load.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000101 /* screen.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = screen.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000102 /* font.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = font.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000103 /* glyphs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = glyphs.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000104 /* output.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = output.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000105 /* input.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = input.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000106 /* load.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = load.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000107 /* display.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = display.h; sourceTree = "<group>"; };
 		AA11US7A09F29EE60083E64E /* illustrator.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = illustrator.c; sourceTree = "<group>"; };
 		AA889483D559290F70E80C64 /* scutils.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scutils.cpp; sourceTree = "<group>"; };
 		AACD49A13B6CCDC934F28451 /* a5restr.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = a5restr.cpp; sourceTree = "<group>"; };
@@ -6026,7 +6040,15 @@
 				32AF15DAC2AF87F62D0A1A05 /* zx_rom_font.h */,
 				965036F609F29EE60083E64E /* condact.c */,
 				965036F809F29EE60083E64E /* playgame.c */,
-				965036FA09F29EE60083E64E /* tables.c */,
+				965036FA09F29EE60083E64E /* text.c */,
+				AA11UQ000000000000000100 /* load.c */,
+				AA11UQ000000000000000101 /* screen.c */,
+				AA11UQ000000000000000102 /* font.c */,
+				AA11UQ000000000000000103 /* glyphs.c */,
+				AA11UQ000000000000000104 /* output.c */,
+				AA11UQ000000000000000105 /* input.c */,
+				AA11UQ000000000000000106 /* load.h */,
+				AA11UQ000000000000000107 /* display.h */,
 				AA11US7A09F29EE60083E64E /* illustrator.c */,
 				965036FB09F29EE60083E64E /* unquill.c */,
 			);
@@ -8906,7 +8928,13 @@
 			files = (
 				966EFA3A09F62D0D00FA7F19 /* condact.c in Sources */,
 				966EFA3B09F62D0D00FA7F19 /* playgame.c in Sources */,
-				966EFA3C09F62D0D00FA7F19 /* tables.c in Sources */,
+				966EFA3C09F62D0D00FA7F19 /* text.c in Sources */,
+				AA11UQ000000000000000200 /* load.c in Sources */,
+				AA11UQ000000000000000201 /* screen.c in Sources */,
+				AA11UQ000000000000000202 /* font.c in Sources */,
+				AA11UQ000000000000000203 /* glyphs.c in Sources */,
+				AA11UQ000000000000000204 /* output.c in Sources */,
+				AA11UQ000000000000000205 /* input.c in Sources */,
 				AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */,
 				966EFA3D09F62D0D00FA7F19 /* unquill.c in Sources */,
 				C3FACE0200000000DEAD0002 /* zx_title.c in Sources */,

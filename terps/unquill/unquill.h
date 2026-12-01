@@ -45,6 +45,7 @@ typedef unsigned short ushort;   /* -- ditto -- */
 #define SWAP 104
 #define PLC  105
 
+__attribute__((noreturn)) void die(char *fmt, ...);	/* a fatal error */
 void glk_printf(char *fmt, ...);
 void myreadline(char *buf, int cap);
 int getch(void);
@@ -71,6 +72,7 @@ void opgfx(uchar);		/* graphics character 128-164, inline */
 int glyph_drawable(uchar);	/* whether draw_glyph() can draw it */
 int font_glyph(uchar);		/* the graphic a font symbol is, or 0 */
 void select_font(int);		/* PAUSE 7 or 8 */
+void font_init(void);		/* find the game's fonts, after loading */
 void font_restart(void);	/* the font the game starts in */
 int draw_glyph(uchar);		/* its picture; 0 if it can't be drawn */
 int draw_glyph_cell(uchar);	/* the same, one Preformatted cell wide */
@@ -89,6 +91,15 @@ void pic_flash_advance(glui32 ms);	/* illustrator.c */
 void do_pause(glui32 millisecs);
 #ifdef SPATTERLIGHT
 void win_beep_spectrum(int pitch, int duration);
+#endif
+
+/* The Glk library's settings. */
+extern glui32 gli_determinism;	/* deterministic, for tests */
+#ifdef SPATTERLIGHT
+extern int gli_enable_graphics;	/* pictures are on */
+extern int gli_slowdraw;	/* draw pictures slowly, as the original */
+extern int gli_sa_delays;	/* pauses are on */
+extern int gli_voiceover_on;	/* VoiceOver is running */
 #endif
 void opcact(char,char *);
 void expch (uchar, ushort *);

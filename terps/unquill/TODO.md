@@ -35,26 +35,26 @@ Found while making the goldens:
 
 ## 1. Split `unquill.c` (2773 lines, about eight unrelated jobs)
 
-`illustrator.c` was split out already. The remaining file mixes the
-following, which could each be a file of their own. Every one of them has a
-clean section header already, so the cuts are mechanical. Each new file needs
-a pbxproj entry (see the xcode-new-header memory).
+- [x] Done. `unquill.c` keeps `glk_main`, `zmem`/`zword`/`dec32`, startup
+      and argument handling, `die`/`glk_printf` and the transcript toggle
+      (554 lines). The rest moved, unchanged but for `static`:
 
-| New file | Contents now in `unquill.c` | Lines |
-|---|---|---|
-| `load.c` | `load_z80`, `load_tzx` + `tzx_rebuild_custom` + `zx_quill_consistent`, `load_t64` + `c64_*`, the `.sna`/CPC/VICE branch of `glk_main`, `zx_signature`, `early_layout_fits` + `probe_*`, `show_zx_loadscreen` | 255-897, 920-1003 |
-| `screen.c` | description capture (`capbuf`/`rawbuf`, `put_ch`, `put_str`, `put_line_break`, `opattr`), `screen_row` layout and printing, `status_begin`/`status_end`, `message()` | 1206-1678, 2381-2444 |
-| `font.c` | the game's character set: `font_init`, `select_font`, `font_rows`, `font_glyph` | 1680-1802 |
-| `glyphs.c` | TIFF writer, glyph/drop-cap/colour-cell pictures and the `#else` stubs (the whole `#ifdef SPATTERLIGHT` block) | 1804-2335 |
-| `output.c` | `opch32`, `opgfx`, the `pad_*` padding tracker, the `probe()` machinery | 2337-2671 |
-| `input.c` | `do_pause`, `getch`, `myreadline`, `input_count` | 2673-2773 |
+      | File | Contents |
+      |---|---|
+      | `load.c` (+ `load.h`) | `load_z80`, `load_tzx`, `load_t64`, `zx_signature`, `early_layout_fits`, `show_zx_loadscreen` |
+      | `screen.c` | description capture, `screen_row` layout, `status_begin`/`status_end`, `message()` |
+      | `font.c` | the game's character set: `font_init`, `select_font`, `font_rows`, `font_glyph` |
+      | `glyphs.c` | the TIFF writer, glyph/drop-cap/colour-cell pictures and their non-Spatterlight stubs |
+      | `output.c` | `opch32`, `opgfx`, the `pad_*` padding tracker, `probe()`, `sysmess_has_letters` |
+      | `input.c` | `do_pause`, `getch`, `myreadline`, `input_count` |
 
-What stays in `unquill.c` is `glk_main`, `zmem`/`zword`, startup and argument
-handling, `die`/`glk_printf`, and the transcript toggle.
-
-- [ ] Also rename `tables.c`. It holds no tables: it is the text decoder
-      (`oneitem`, `expch*`, `expdict`) plus a 150-line `#if 0` `listgfx`. Call
-      it `text.c`.
+      What the display files share (capture state, `screen_row`,
+      `SCREEN_COLS`, the font symbols, `draw_colour_cells`) is declared in
+      `display.h`. The `gli_*` settings are declared once in `unquill.h`,
+      as is `die()`. The `.sna`/CPC/VICE branch is still in `glk_main`; it
+      moves to `load.c` with the §3 split.
+- [x] `tables.c` is now `text.c`. Its `#if 0` `listgfx` is still there
+      (see §2).
 
 ## 2. Globals and the header
 

@@ -25,7 +25,8 @@ INC := -I.. -I$(TERPS)/../glkimp -I$(TERPS)/decompressz80 -I$(TERPS)/unp64 \
 	-I$(TERPS)/common_utils -I$(TERPS)/common_zxscreen
 CPPFLAGS += $(INC) -DSPATTERLIGHT -MMD -MP
 
-SRC := ../unquill.c ../playgame.c ../condact.c ../tables.c ../illustrator.c
+SRC := ../unquill.c ../load.c ../screen.c ../font.c ../glyphs.c ../output.c \
+	../input.c ../playgame.c ../condact.c ../text.c ../illustrator.c
 LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
 	$(TERPS)/common_zxscreen/zx_title.c $(TERPS)/common_utils/randomness.c
 CXXSRC := $(wildcard $(TERPS)/unp64/*.cpp) $(wildcard $(TERPS)/unp64/scanners/*.cpp)

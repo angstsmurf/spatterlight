@@ -1,0 +1,668 @@
+/* load.c: reading a game file into zxmemory.
+ *
+ * The .z80, .tzx and .T64 loaders, the Quill signature scan, the test for
+ * an early database layout, and the Spectrum loading screen.
+ *
+ * Part of UnQuill: see unquill.h for the copyright and licence. */
+
+#include "unquill.h"
+#include <sys/stat.h>
+#include <strings.h>
+
+#include "decompressz80.h"
+#include "zx_title.h"   /* shared ZX loading-screen title renderer */
+
+/* unp64 (terps/unp64) C interface: decompress a crunched C64 program image.
+ * Used to unpack the self-extracting program inside a .T64 tape image. */
+#include "../unp64/unp64_interface.h"
+
+#include "load.h"
+
+/* A ZX Spectrum loading screen (SCREEN$) is a 6912-byte dump of the display
+ * file: 6144 bytes of bitmap followed by 768 bytes of colour attributes (one
+ * byte per 8x8 cell). When we load a .z80 snapshot we keep a copy here so it
+ * can be shown as a title image before the game starts. NULL when absent.
+ * The format geometry (ZX_SCREEN_SIZE, ZX_BITMAP_SIZE, ZX_SCREEN_WIDTH/HEIGHT,
+ * ZX_SCREEN_COLS) and the decode helpers come from decompressz80.h. */
+static uchar *zxloadscreen = NULL;
+
+/* Load a .z80 snapshot (the common Spectrum emulator format, which the
+ * plain .SNA reader below cannot handle because it is usually compressed).
+ * We decompress the whole 48K image with the shared decompressz80 library
+ * and copy the part the Quill engine cares about (0x5C00 upwards) into
+ * zxmemory, exactly as the .SNA path does. */
+void load_z80(void)
+{
+    long filelen;
+    uchar *raw;
+    uchar *uncompressed;
+    size_t len;
+
+    {
+        struct stat st;
+        if (fstat(fileno(infile), &st) != 0)
+            die("Cannot read .z80 file '%s'.", inname);
+        filelen = st.st_size;
+    }
+
+    raw = malloc(filelen);
+    if (!raw || fread(raw, filelen, 1, infile) != 1)
+    {
+	die("Cannot read .z80 file '%s'.", inname);
+    }
+
+    len = (size_t)filelen;
+    uncompressed = DecompressZ80(raw, &len);
+    free(raw);
+
+    /* DecompressZ80 returns the RAM image starting at 0x4000 (0xC000 bytes
+     * for a 48K snapshot, more for 128K). We need everything from 0x5C00. */
+    if (!uncompressed || len < (size_t)((mem_base - 0x4000) + mem_size))
+    {
+	free(uncompressed);
+	die("'%s' is not a usable Spectrum .z80 snapshot.", inname);
+    }
+
+    memcpy(zxmemory, uncompressed + (mem_base - 0x4000), mem_size);
+
+    /* Keep the SCREEN$ (display file at 0x4000, i.e. the first 6912 bytes of
+     * the decompressed image) so it can be shown as a loading-screen title. */
+    zxloadscreen = malloc(ZX_SCREEN_SIZE);
+    if (zxloadscreen)
+	memcpy(zxloadscreen, uncompressed, ZX_SCREEN_SIZE);
+
+    free(uncompressed);
+
+    glk_put_string(".z80 snapshot loaded.\n");
+}
+
+/* --- ZX Spectrum loading-screen (SCREEN$) display ----------------------- *
+ * The scaled/centred drawing and the slow reveal live in the shared ZXTitle
+ * renderer (zx_title.h); here we just set up the window, hand it the captured
+ * SCREEN$ with unquill's palette, and tear the window down afterward. */
+
+/* If a usable loading screen was captured from the snapshot, show it in a
+ * graphics window and wait for a keypress before starting the game. Replaces
+ * mainwin for the duration and opens a fresh text window afterwards. */
+void show_zx_loadscreen(void)
+{
+    winid_t zx_gw, keywin;
+    int slow = 0;
+
+    if (!zxloadscreen)
+	return;
+#ifdef SPATTERLIGHT
+    if (!gli_enable_graphics)
+    {
+	free(zxloadscreen);
+	zxloadscreen = NULL;
+	return;
+    }
+#endif
+    if (!glk_gestalt(gestalt_Graphics, 0) || ZXScreenIsBlackOnWhite(zxloadscreen))
+    {
+	free(zxloadscreen);
+	zxloadscreen = NULL;
+	return;
+    }
+
+    if (mainwin)
+    {
+	glk_window_close(mainwin, NULL);
+	mainwin = NULL;
+    }
+
+    zx_gw = glk_window_open(0, 0, 0, wintype_Graphics, 0);
+    if (zx_gw)
+    {
+	glk_window_set_background_color(zx_gw, 0x000000);
+	glk_window_clear(zx_gw);
+
+	/* Graphics windows can take key input directly on some libraries;
+	 * otherwise borrow a one-line text window below for the keypress. */
+	if (glk_gestalt(gestalt_GraphicsCharInput, 0))
+	{
+	    keywin = zx_gw;
+	}
+	else
+	{
+	    keywin = glk_window_open(zx_gw, winmethod_Below | winmethod_Fixed, 1,
+				     wintype_TextBuffer, 0);
+	    if (!keywin)
+		keywin = zx_gw;
+	}
+
+#ifdef SPATTERLIGHT
+	/* Revealed slowly only when both slow drawing and delays are on */
+	slow = gli_slowdraw && gli_sa_delays;
+#endif
+	/* unquill uses the authentic ZX RGB palette and sits the picture a
+	 * little above centre (vcentre divisor 3); a NULL order reveals it
+	 * linearly, top to bottom, as a real Spectrum loaded from tape. */
+	ZXTitle title = { zx_gw, ZXPalette, 3, 0, 0, 0 };
+	ZXTitleShow(&title, zxloadscreen, keywin, slow, NULL, 0);
+
+	if (keywin != zx_gw)
+	    glk_window_close(keywin, NULL);
+	glk_window_close(zx_gw, NULL);
+	zx_gw = NULL;
+    }
+
+    /* Back to a fresh text window for the game itself. */
+    mainwin = glk_window_open(0, 0, 0, wintype_TextBuffer, 0);
+    if (!mainwin)
+    {
+	fprintf(stderr, "could not create glk window!\n");
+	exit(1);
+    }
+    glk_set_window(mainwin);
+
+    free(zxloadscreen);
+    zxloadscreen = NULL;
+}
+
+/* The Illustrator location graphics (vector picture decoding and the Glk
+ * graphics-window plumbing) live in illustrator.c. draw_location_graphic() and
+ * pic_relayout() are declared in unquill.h; statuswin (defined with the status
+ * window code below) is shared with that file. */
+
+/* --- C64 .T64 (crunched Quill tape image) loading ---------------------- *
+ * A .T64 holds a crunched, self-extracting C64 program. We extract the first
+ * file, decompress it with the shared unp64 library, then locate the Quill
+ * database and shift the image so its header sits at 0x804 (where the running
+ * C64 Quill engine keeps it, and where our C64 reader expects it). The
+ * decompressed image's pointer tables already contain final runtime
+ * addresses, so the game's own startup copy-up is reproduced by the shift. */
+
+static long safe_word(uchar *img, long size, long idx)
+{
+    if (idx < 0 || idx + 1 >= size)
+	return -1;
+    return img[idx] | (img[idx + 1] << 8);
+}
+
+/* Decode the C64 Quill text record at image offset idx (bytes complemented,
+ * terminated by the byte that decodes to zero) and return the percentage of
+ * printable characters in [0,100], or -1 if it never terminates / is out of
+ * range. */
+static int c64_text_clean(uchar *img, long size, long idx)
+{
+    int len = 0, good = 0;
+    if (idx < 0)
+	return -1;
+    while (idx < size && len < 1000)
+    {
+	uchar cch = (0xFF - img[idx++]) & 0xFF;
+	if (cch == 0)
+	    return len ? (good * 100 / len) : 100;
+	cch &= 0x7F;
+	if (cch == ' ' || (cch >= 9 && cch <= 13) || (cch >= 32 && cch < 127))
+	    good++;
+	len++;
+    }
+    return -1;
+}
+
+/* Scan a decompressed C64 image for the Quill database header. The header is
+ * not necessarily at 0x804 in the freshly-decompressed image (the game copies
+ * itself up at runtime), so we find the offset H whose header decodes valid
+ * system messages and locations, and return the shift S = 0x804 - H that puts
+ * the database at 0x804. Returns 1 and sets *shift on success. */
+static int c64_find_db_shift(uchar *img, long size, long *shift)
+{
+    long H;
+    for (H = 0; H < 0x2000; H++)
+    {
+	uchar car = img[H], nloc = img[H + 2], nmsg = img[H + 3], nsys = img[H + 4];
+	long S = 0x804 - H;
+	long loctop, msgtop, sysbase;
+	int i, total, ok;
+
+	if (!(car >= 1 && car <= 40 && nloc >= 8 && nmsg >= 8 &&
+	      nsys >= 8 && nsys <= 64))
+	    continue;
+	loctop  = safe_word(img, size, H + 11);
+	msgtop  = safe_word(img, size, H + 13);
+	sysbase = safe_word(img, size, H + 15);
+	if (loctop < 0x801 || msgtop < 0x801 || sysbase < 0x801)
+	    continue;
+
+	/* System messages 1..4 are fixed Quill strings; they must decode. */
+	ok = 1;
+	for (i = 1; i <= 4 && ok; i++)
+	{
+	    long ptr = safe_word(img, size, (sysbase - S) + 2 * i);
+	    if (ptr < 0 || c64_text_clean(img, size, ptr - S) < 90)
+		ok = 0;
+	}
+	if (!ok)
+	    continue;
+
+	/* Nearly all locations must decode cleanly (allow a few oddities). */
+	total = 0;
+	for (i = 0; i < nloc; i++)
+	{
+	    long ptr = safe_word(img, size, (loctop - S) + 2 * i);
+	    if (ptr >= 0 && c64_text_clean(img, size, ptr - S) >= 90)
+		total++;
+	}
+	if (total < nloc - nloc / 20)
+	    continue;
+
+	*shift = S;
+	return 1;
+    }
+    return 0;
+}
+
+void load_t64(void)
+{
+    long filelen, dataoff, datalen, addr, shift;
+    ushort start;
+    uchar *raw, *prg, *img;
+    size_t outlen = 0;
+
+    {
+	struct stat st;
+	if (fstat(fileno(infile), &st) != 0)
+	    die("Cannot read .t64 file '%s'.", inname);
+	filelen = st.st_size;
+    }
+
+    raw = malloc(filelen);
+    if (!raw || fread(raw, filelen, 1, infile) != 1)
+	die("Cannot read .t64 file '%s'.", inname);
+    if (filelen < 96 || memcmp(raw, "C64", 3) != 0)
+	die("'%s' is not a C64 .t64 tape image.", inname);
+
+    /* First directory entry is at offset 64: load address at +2, file data
+     * offset (32-bit) at +8. */
+    start   = raw[64 + 2] | (raw[64 + 3] << 8);
+    dataoff = raw[64 + 8] | (raw[64 + 9] << 8) |
+	      ((long)raw[64 + 10] << 16) | ((long)raw[64 + 11] << 24);
+    if (dataoff < 96 || dataoff >= filelen)
+	die("Bad file record in '%s'.", inname);
+    datalen = filelen - dataoff;
+
+    /* Rebuild a .PRG (2-byte load address + data) for unp64. */
+    prg = malloc(datalen + 2);
+    if (!prg)
+	die("Cannot read .t64 file '%s'.", inname);
+    prg[0] = start & 0xFF;
+    prg[1] = (start >> 8) & 0xFF;
+    memcpy(prg + 2, raw + dataoff, datalen);
+    free(raw);
+
+    img = calloc(0x10000, 1);
+    if (!img)
+    {
+	free(prg);
+	die("Cannot read .t64 file '%s'.", inname);
+    }
+    if (!unp64(prg, datalen + 2, img, &outlen, NULL))
+    {
+	free(prg);
+	free(img);
+	die("Could not decompress the C64 program in '%s'.", inname);
+    }
+    free(prg);
+
+    if (!c64_find_db_shift(img, 0x10000, &shift))
+    {
+	free(img);
+	die("No C64 Quill database found in '%s'.", inname);
+    }
+
+    /* Lay the image down as C64 memory, shifted so the database is at 0x804. */
+    arch     = ARCH_C64;
+    mem_base = 0;
+    mem_size = 0xFFFF;   /* mem_size is 16-bit; covers all RAM we touch (<0xD000) */
+    dbver    = 5;
+    memset(zxmemory, 0, sizeof(zxmemory));
+    for (addr = 0x800; addr < 0x10000; addr++)
+    {
+	long si = addr - shift;
+	if (si >= 0 && si < 0x10000)
+	    zxmemory[addr] = img[si];
+    }
+    free(img);
+
+    fprintf(stderr, ".t64 C64 Quill game loaded.\n");
+}
+
+/* Whether the 12 bytes at p are the Quill database signature: the game's
+ * starting colours, as the Spectrum's control codes INK, PAPER, FLASH,
+ * BRIGHT, INVERSE and OVER (0x10 to 0x15), each followed by its value. The
+ * values must be ones the Spectrum accepts, so that a table that only counts
+ * upwards through those numbers is not taken for one: A Shadow on Glass, a
+ * Graphic Adventure Creator game, has 0x10 0x10 0x11 0x11 ... */
+int zx_signature(const uchar *p)
+{
+    int k;
+
+    for (k = 0; k < 6; k++)
+	if (p[2 * k] != 0x10 + k)
+	    return 0;
+    return p[1] <= 9 && p[3] <= 9	/* INK, PAPER: 0-9 */
+	&& (p[5] <= 1 || p[5] == 8)	/* FLASH, BRIGHT: 0, 1 or 8 */
+	&& (p[7] <= 1 || p[7] == 8)
+	&& p[9] <= 1 && p[11] <= 1;	/* INVERSE, OVER: 0 or 1 */
+}
+
+/* Scan an absolute 64K Spectrum image for the Quill database signature.
+ * Returns its address, or 0 if absent. Matches the search range used by the
+ * main loader. */
+static ushort zx_img_signature(const uchar *img)
+{
+    ushort n;
+    for (n = 0x5C00; n < 0xFFF5; n++)
+        if (zx_signature(img + n))
+            return n;
+    return 0;
+}
+
+/* Test whether a Quill database is self-consistent when the buffer 'buf'
+ * (length 'len', signature at byte offset 'sigoff') is loaded at absolute
+ * address 'base', interpreted with the early (late=0) or later (late=1) header
+ * layout. The header stores absolute addresses for its tables, so only the
+ * correct base makes every table pointer -- and every word-sized entry within
+ * the location, object, message and connection tables -- fall inside the loaded
+ * image. Returns 1 when all those pointers are in range. */
+static int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
+                               unsigned base, int late)
+{
+    unsigned end = base + (unsigned)len;
+    size_t   zp  = sigoff + 13 + (late ? 1 : 0);   /* buffer offset of zxptr */
+    unsigned nobj, nloc, nmsg, i;
+    unsigned resptab, proctab, objtab, loctab, msgtab, conntab, vocab;
+
+    #define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
+    #define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
+
+    if (sigoff + 34 >= len) return 0;              /* header must fit in buffer */
+
+    nobj = buf[sigoff + 14];
+    nloc = buf[sigoff + 15];
+    nmsg = buf[sigoff + 16];
+    if (!nobj || !nloc || !nmsg) return 0;
+
+    resptab = W16(zp + 4);
+    proctab = W16(zp + 6);
+    objtab  = W16(zp + 8);
+    loctab  = W16(zp + 10);
+    msgtab  = W16(zp + 12);
+    conntab = W16(zp + 14 + (late ? 2 : 0));
+    vocab   = late ? W16(zp + 18) : W16(zp + 16);
+
+    /* The header pointers, and the full extent of each word-pointer table,
+     * must lie within the loaded image. */
+    if (!INIMG(resptab) || !INIMG(proctab) || !INIMG(vocab))   return 0;
+    if (!INIMG(objtab)  || !INIMG(objtab  + 2*nobj))           return 0;
+    if (!INIMG(loctab)  || !INIMG(loctab  + 2*nloc))           return 0;
+    if (!INIMG(msgtab)  || !INIMG(msgtab  + 2*nmsg))           return 0;
+    if (!INIMG(conntab) || !INIMG(conntab + 2*nloc))           return 0;
+
+    /* Each entry of those tables is itself a pointer into the image. */
+    for (i = 0; i < nloc; i++) if (!INIMG(W16(loctab  - base + 2*i))) return 0;
+    for (i = 0; i < nobj; i++) if (!INIMG(W16(objtab  - base + 2*i))) return 0;
+    for (i = 0; i < nmsg; i++) if (!INIMG(W16(msgtab  - base + 2*i))) return 0;
+    for (i = 0; i < nloc; i++) if (!INIMG(W16(conntab - base + 2*i))) return 0;
+
+    return 1;
+
+    #undef W16
+    #undef INIMG
+}
+
+/* Reconstruct a Spectrum RAM image from the code blocks of a custom-loader tape
+ * (one whose game data rides in headerless blocks, so the standard-header pass
+ * placed nothing). The blocks are concatenated in tape order, then located by
+ * trying each base from the top of RAM downward and accepting the first at
+ * which the Quill database's own table pointers are self-consistent
+ * (zx_quill_consistent). Returns 1 and copies the blocks into the absolute 64K
+ * image 'img' on success. */
+static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
+{
+    size_t   sigoff;
+    unsigned base, top;
+    int      late;
+
+    if (codelen < 16 || codelen > 0xC000) return 0;  /* must fit RAM at 0x4000+ */
+
+    /* Find the Quill signature within the concatenated code image. */
+    for (sigoff = 0; sigoff + 11 < codelen; sigoff++)
+        if (zx_signature(codebuf + sigoff))
+            break;
+    if (sigoff + 11 >= codelen) return 0;            /* no database here */
+
+    /* Highest base that still keeps the whole image inside the 64K address
+     * space; walk downward and take the first self-consistent placement. */
+    top = (unsigned)(0x10000 - codelen);
+    for (base = top; base >= 0x4000; base--)
+        for (late = 1; late >= 0; late--)
+            if (zx_quill_consistent(codebuf, codelen, sigoff, base, late))
+            {
+                memcpy(img + base, codebuf, codelen);
+                return 1;
+            }
+    return 0;
+}
+
+/* Load a ZX Spectrum .tzx tape image. Standard-loader games carry each CODE
+ * block behind a tape header giving its load address; those are copied straight
+ * into place, reconstructing the RAM image a real machine would hold after all
+ * LOAD "" CODE calls. Custom turbo-loader games (e.g. Bugsy) instead store the
+ * game as headerless blocks with a non-standard flag byte and no load address;
+ * when the standard pass yields no Quill database, we fall back to
+ * tzx_rebuild_custom, which self-locates the concatenated code blocks. A
+ * loading screen (a ~6912-byte block) is captured into zxloadscreen. */
+void load_tzx(void)
+{
+    long filelen;
+    uchar *raw;
+    size_t pos;
+    int pending_code = 0;     /* preceded by a standard CODE header        */
+    int pending_basic = 0;    /* next data block is the BASIC loader        */
+    ushort pending_addr = 0;
+    uchar *img;               /* absolute 64K Spectrum image we assemble   */
+    uchar *codebuf;
+    size_t codelen = 0;
+
+    {
+        struct stat st;
+        if (fstat(fileno(infile), &st) != 0)
+            die("Cannot read .tzx file '%s'.", inname);
+        filelen = st.st_size;
+    }
+
+    raw = malloc(filelen);
+    if (!raw || fread(raw, filelen, 1, infile) != 1)
+        die("Cannot read .tzx file '%s'.", inname);
+
+    if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
+        die("'%s' is not a ZX Spectrum TZX tape image.", inname);
+
+    arch = ARCH_SPECTRUM;
+
+    img = calloc(0x10000, 1);
+    /* Worst case the whole file is one code image; +2 guards the W16 reads. */
+    codebuf = malloc((size_t)filelen + 2);
+    if (!img || !codebuf) die("Out of memory loading '%s'.", inname);
+
+    pos = 10; /* skip 10-byte TZX header */
+
+    while (pos < (size_t)filelen)
+    {
+        uchar id = raw[pos++];
+        size_t dlen = 0;
+        uchar *data = NULL;
+
+        switch (id)
+        {
+        case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
+            if (pos + 4 > (size_t)filelen) goto tzx_done;
+            dlen = raw[pos+2] | ((size_t)raw[pos+3] << 8);
+            data = raw + pos + 4;
+            pos += 4 + dlen;
+            if (pos > (size_t)filelen) goto tzx_done;
+            break;
+        case 0x11: /* Turbo Speed Data Block: 15 params + len(3) + data */
+            if (pos + 18 > (size_t)filelen) goto tzx_done;
+            dlen = raw[pos+15] | ((size_t)raw[pos+16] << 8) | ((size_t)raw[pos+17] << 16);
+            data = raw + pos + 18;
+            pos += 18 + dlen;
+            if (pos > (size_t)filelen) goto tzx_done;
+            break;
+        case 0x20: pos += 2;                           continue; /* Pause */
+        case 0x21: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Group Start */
+        case 0x22:                                     continue; /* Group End */
+        case 0x24: pos += 2;                           continue; /* Loop Start */
+        case 0x25:                                     continue; /* Loop End */
+        case 0x2A: pos += 4;                           continue; /* Stop if 48K mode */
+        case 0x2B: pos += 5;                           continue; /* Set Signal Level */
+        case 0x30: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Text Description */
+        case 0x31: if (pos + 1 < (size_t)filelen) pos += 2 + raw[pos+1]; continue; /* Message */
+        case 0x32: /* Archive Info: len(2) + data */
+            if (pos + 1 < (size_t)filelen) { size_t l = raw[pos] | ((size_t)raw[pos+1] << 8); pos += 2 + l; }
+            continue;
+        case 0x33: /* Hardware Type: count + count*3 bytes */
+            if (pos < (size_t)filelen) pos += 1 + (size_t)raw[pos] * 3;
+            continue;
+        case 0x35: /* Custom Info Block: id(16) + len(4) + data */
+            if (pos + 20 <= (size_t)filelen) {
+                size_t l = raw[pos+16] | ((size_t)raw[pos+17] << 8) |
+                           ((size_t)raw[pos+18] << 16) | ((size_t)raw[pos+19] << 24);
+                pos += 20 + l;
+            }
+            continue;
+        default:
+            goto tzx_done; /* unknown block type: stop walking */
+        }
+
+        if (dlen < 2 || !data) { pending_code = 0; pending_basic = 0; continue; }
+
+        if (data[0] == 0x00) /* flag 0x00 = standard header block */
+        {
+            /* Standard Spectrum tape header: flag(1) + type(1) + name(10) +
+             * datalen(2) + param1/load-addr(2) + param2(2) + checksum(1) = 19 bytes */
+            pending_code = pending_basic = 0;
+            if (dlen >= 19 && data[1] == 0x03)        /* type 3 = CODE    */
+            {
+                pending_addr = data[14] | ((ushort)data[15] << 8);
+                pending_code = 1;
+            }
+            else if (dlen >= 19 && data[1] == 0x00)   /* type 0 = PROGRAM */
+                pending_basic = 1;                    /* its data is the loader */
+        }
+        else
+        {
+            uchar *payload = data + 1;   /* strip leading flag byte */
+            size_t paylen  = dlen - 2;   /* strip trailing checksum */
+
+            /* Capture the ZX loading screen (a ~6912-byte block; custom loaders
+             * pad it slightly, so accept a small surplus). */
+            if (!zxloadscreen && paylen >= ZX_SCREEN_SIZE &&
+                paylen <= ZX_SCREEN_SIZE + 0x40)
+            {
+                zxloadscreen = malloc(ZX_SCREEN_SIZE);
+                if (zxloadscreen)
+                    memcpy(zxloadscreen, payload, ZX_SCREEN_SIZE);
+            }
+
+            if (data[0] == 0xFF && pending_code)      /* standard CODE data */
+            {
+                size_t n = paylen;
+                if (n > (size_t)(0x10000 - pending_addr))
+                    n = (size_t)(0x10000 - pending_addr);
+                memcpy(img + pending_addr, payload, n);
+            }
+            else if (!pending_basic &&                /* skip the BASIC loader */
+                     !(paylen >= ZX_SCREEN_SIZE && paylen <= ZX_SCREEN_SIZE + 0x40))
+            {
+                /* A headerless / non-standard data block: stash it as a
+                 * candidate piece of a custom-loader code image. */
+                memcpy(codebuf + codelen, payload, paylen);
+                codelen += paylen;
+            }
+            pending_code = pending_basic = 0;
+        }
+    }
+
+tzx_done:
+    /* Standard-loader game? The CODE blocks are already in place. Otherwise
+     * rebuild from the gathered custom-loader code blocks. */
+    if (!zx_img_signature(img) && !tzx_rebuild_custom(img, codebuf, codelen))
+    {
+        free(img);
+        free(codebuf);
+        free(raw);
+        die("No Quill database found in '%s' (unsupported tape loader?).",
+            inname);
+    }
+
+    /* Hand the running RAM window (0x5C00..0xFFFF) to the interpreter exactly
+     * as the .SNA path does, so the early/later database autodetection (which
+     * relies on out-of-range reads below mem_base triggering a retry) works. */
+    mem_base = 0x5C00;
+    mem_size = 0xA400;
+    memset(zxmemory, 0, sizeof(zxmemory));
+    memcpy(zxmemory, img + mem_base, mem_size);
+
+    free(img);
+    free(codebuf);
+    free(raw);
+    glk_put_string(".tzx tape image loaded.\n");
+}
+
+/* Whether a Spectrum database at `zxptr` reads as an early game: its table
+ * pointers, and those of every location and message, all in RAM. A later
+ * database read this way (its header has one byte more) points below RAM
+ * somewhere, which zmem() would otherwise find only once the game was being
+ * played, after Very Big Cave had printed a screen of misread text. */
+/* Whether a Spectrum database at `zxptr` reads as an early game: its table
+ * pointers, and those of every location and message, all in RAM. A later
+ * database read this way (its header has one byte more) points outside RAM
+ * somewhere, which zmem() would otherwise find only once the game was being
+ * played, after Very Big Cave had printed a screen of misread text. */
+
+/* A byte or word of the snapshot, or -1 outside it (where zmem() would
+ * longjmp). */
+static int probe_byte(long addr)
+{
+    if (addr < mem_base || addr >= (long)mem_base + mem_size)
+	return -1;
+    return zxmemory[addr - mem_base];
+}
+
+static long probe_word(long addr)
+{
+    int lo = probe_byte(addr), hi = probe_byte(addr + 1);
+
+    return (lo < 0 || hi < 0) ? -1 : lo + 256L * hi;
+}
+
+static int probe_in_ram(long addr)
+{
+    return addr >= mem_base && probe_byte(addr) >= 0;
+}
+
+int early_layout_fits(ushort zxptr)
+{
+    long loc, msg;
+    int n, i, nloc_ = probe_byte(zxptr + 2), nmsg_ = probe_byte(zxptr + 3);
+
+    if (nloc_ < 0 || nmsg_ < 0)
+	return 0;
+    for (i = 4; i <= 18; i += 2)
+	if (!probe_in_ram(probe_word(zxptr + i)))
+	    return 0;
+    loc = probe_word(zxptr + 10);
+    msg = probe_word(zxptr + 12);
+    for (n = 0; n < nloc_; n++)
+	if (!probe_in_ram(probe_word(loc + 2 * n)))
+	    return 0;
+    for (n = 0; n < nmsg_; n++)
+	if (!probe_in_ram(probe_word(msg + 2 * n)))
+	    return 0;
+    return 1;
+}

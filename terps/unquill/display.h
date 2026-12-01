@@ -1,0 +1,78 @@
+/* display.h: what the display files share. screen.c captures and lays out
+ * a description, output.c prints characters into it, font.c reads the game's
+ * character set, and glyphs.c draws graphics characters as pictures.
+ *
+ * Part of UnQuill: see unquill.h for the copyright and licence. */
+
+#ifndef UNQUILL_DISPLAY_H
+#define UNQUILL_DISPLAY_H
+
+/* --- screen.c: the description being captured --------------------------- */
+
+extern int    status_capture;	/* a description is being captured */
+extern char  *capbuf;		/* it, as running text */
+extern size_t caplen;
+extern int    cap_glyphs;	/* it has graphics characters */
+extern uchar  cap_attr;		/* the colours PRINT is using */
+
+/* A graphics character is kept in capbuf as CAP_GLYPH and its code: The
+ * Boggit's opening screen, its location 0, has them. */
+#define CAP_GLYPH '\x01'
+
+/* A colour code (INK, PAPER, BRIGHT, INVERSE) in the description is kept in
+ * rawbuf as CAP_ATTR and the attribute it leaves PRINT using: ink in bits
+ * 0-2, paper 3-5, bright 6 and inverse 7, as the Spectrum's attribute byte
+ * but with inverse where flash goes. Flash and over are ignored. Sub Sunk
+ * draws each location's picture with coloured spaces and graphics this way. */
+#define CAP_ATTR '\x02'
+
+void cap_putc(char c);		/* add to capbuf */
+void raw_putc(char c);		/* add to the description as printed */
+
+/* The screen's columns: 32 on the Spectrum, 40 on the C64 and the CPC. */
+#define SCREEN_COLS_MAX 40
+#define SCREEN_COLS (arch == ARCH_SPECTRUM ? 32 : 40)
+
+typedef struct
+{
+    unsigned short cells[SCREEN_COLS_MAX];	/* < 256 a character, else 256 + a graphic */
+    uchar attrs[SCREEN_COLS_MAX];		/* each cell's attribute, as cap_attr */
+    int n;				/* its length, trailing spaces dropped */
+} screen_row;
+
+/* Whether a cell has a paper of its own. */
+int cell_coloured(uchar attr, uchar plain);
+
+/* --- output.c ------------------------------------------------------------ */
+
+extern int op_space;		/* opch32() last printed a space */
+extern int op_linefeed;		/* the line feeds it last printed in a row */
+extern int probe_glyph_run;	/* probe(): two graphics characters in a row */
+
+/* Run `print` on `n` printing nothing, to see what it would print. */
+void probe(void (*print)(uchar), uchar n);
+void pad_reset(void);		/* forget the rows padded with spaces */
+
+/* --- font.c: the game's character set ------------------------------------ */
+
+#define ZXCHARS_ROM 0x3C00
+extern ushort zx_chars;		/* CHARS, as the game has set it */
+
+/* The symbols a font may make into graphics, and the graphics codes they
+ * are printed as, from FONT_GLYPH on. */
+#define FONT_GLYPH 165
+#define FONT_SYMBOL_COUNT 9
+extern const char font_symbols[FONT_SYMBOL_COUNT + 1];
+
+void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */
+
+/* --- glyphs.c ------------------------------------------------------------- */
+
+void glyph_font_changed(void);	/* forget the pictures made from the font */
+
+/* Draw `ncols` cells from column `col` of `nrows` rows as one picture of
+ * their colours; 0 if it can't be drawn. */
+int draw_colour_cells(const screen_row *rows, int nrows, int col,
+		      int ncols, uchar plain, int solid);
+
+#endif
