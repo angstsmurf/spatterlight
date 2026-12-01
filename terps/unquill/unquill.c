@@ -826,6 +826,59 @@ tzx_done:
     glk_put_string(".tzx tape image loaded.\n");
 }
 
+/* Whether a Spectrum database at `zxptr` reads as an early game: its table
+ * pointers, and those of every location and message, all in RAM. A later
+ * database read this way (its header has one byte more) points below RAM
+ * somewhere, which zmem() would otherwise find only once the game was being
+ * played, after Very Big Cave had printed a screen of misread text. */
+/* Whether a Spectrum database at `zxptr` reads as an early game: its table
+ * pointers, and those of every location and message, all in RAM. A later
+ * database read this way (its header has one byte more) points outside RAM
+ * somewhere, which zmem() would otherwise find only once the game was being
+ * played, after Very Big Cave had printed a screen of misread text. */
+
+/* A byte or word of the snapshot, or -1 outside it (where zmem() would
+ * longjmp). */
+static int probe_byte(long addr)
+{
+    if (addr < mem_base || addr >= (long)mem_base + mem_size)
+	return -1;
+    return zxmemory[addr - mem_base];
+}
+
+static long probe_word(long addr)
+{
+    int lo = probe_byte(addr), hi = probe_byte(addr + 1);
+
+    return (lo < 0 || hi < 0) ? -1 : lo + 256L * hi;
+}
+
+static int probe_in_ram(long addr)
+{
+    return addr >= mem_base && probe_byte(addr) >= 0;
+}
+
+static int early_layout_fits(ushort zxptr)
+{
+    long loc, msg;
+    int n, i, nloc_ = probe_byte(zxptr + 2), nmsg_ = probe_byte(zxptr + 3);
+
+    if (nloc_ < 0 || nmsg_ < 0)
+	return 0;
+    for (i = 4; i <= 18; i += 2)
+	if (!probe_in_ram(probe_word(zxptr + i)))
+	    return 0;
+    loc = probe_word(zxptr + 10);
+    msg = probe_word(zxptr + 12);
+    for (n = 0; n < nloc_; n++)
+	if (!probe_in_ram(probe_word(loc + 2 * n)))
+	    return 0;
+    for (n = 0; n < nmsg_; n++)
+	if (!probe_in_ram(probe_word(msg + 2 * n)))
+	    return 0;
+    return 1;
+}
+
 void glk_main(void)
 {
     ushort n, seekpos;
@@ -966,6 +1019,9 @@ void glk_main(void)
     }
   
     
+    if (arch == ARCH_SPECTRUM && !dbver && !early_layout_fits(zxptr))
+	dbver = 10;
+
     /* If we later bomb on an invalid address, come back here and try with the -l option */
     if (setjmp(myenv))
     {
