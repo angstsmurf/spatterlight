@@ -201,6 +201,15 @@ static int c64_text_clean(uchar *img, long size, long idx)
     return -1;
 }
 
+/* Whether a pointer in the database, at its runtime address, leads to a
+ * text: past the header at 0x804. Scott Adams, Mysterious Adventures and
+ * TaylorMade tapes have stretches that pass for a header but whose pointers
+ * are all 0, and the bytes they then lead to can happen to decode. */
+static int c64_text_ptr(long ptr)
+{
+    return ptr > 0x804 && ptr < 0x10000;
+}
+
 /* Scan a decompressed C64 image for the Quill database header. The header is
  * not necessarily at 0x804 in the freshly-decompressed image (the game copies
  * itself up at runtime), so we find the offset H whose header decodes valid
@@ -225,12 +234,13 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
 	if (loctop < 0x801 || msgtop < 0x801 || sysbase < 0x801)
 	    continue;
 
-	/* System messages 1..4 are fixed Quill strings; they must decode. */
+	/* System messages 1..4 are fixed Quill strings; they must decode.
+	 * They may be empty: The Miser blanks 2 to 4. */
 	ok = 1;
 	for (i = 1; i <= 4 && ok; i++)
 	{
 	    long ptr = safe_word(img, size, (sysbase - S) + 2 * i);
-	    if (ptr < 0 || c64_text_clean(img, size, ptr - S) < 90)
+	    if (!c64_text_ptr(ptr) || c64_text_clean(img, size, ptr - S) < 90)
 		ok = 0;
 	}
 	if (!ok)
@@ -241,7 +251,7 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
 	for (i = 0; i < nloc; i++)
 	{
 	    long ptr = safe_word(img, size, (loctop - S) + 2 * i);
-	    if (ptr >= 0 && c64_text_clean(img, size, ptr - S) >= 90)
+	    if (c64_text_ptr(ptr) && c64_text_clean(img, size, ptr - S) >= 90)
 		total++;
 	}
 	if (total < nloc - nloc / 20)
