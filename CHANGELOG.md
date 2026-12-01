@@ -44,6 +44,7 @@
 - ZX Spectrum games show their user-defined graphics and the block graphics in the text, drawn in the text's colour, where they printed question marks: *The Boggit* writes DELTA 4 and the first letters of its authors' names with them. The © and £ signs print as themselves.
 - A description that uses such graphics is printed as the Spectrum laid it out, 32 columns in the fixed-width Preformatted style, with each graphic one character wide. *The Boggit*'s title screen keeps its centred lines, and the J and F of its authors' names, each two graphics stacked, are drawn as single drop caps.
 - A ZX Spectrum game's "press any key" marker that has no words, such as the flashing block *The Boggit* shows after its title screen, is left out instead of staying in the story.
+- A location picture marked as a subroutine, drawn only as part of other pictures, is no longer shown on its own, so *The Boggit* no longer opens on an empty sword frame.
 
 ### General
 - Text now flows beside a margin image drawn right after a flow break, instead of running underneath it.

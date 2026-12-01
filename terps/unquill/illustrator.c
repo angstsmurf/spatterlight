@@ -534,11 +534,15 @@ void draw_location_graphic(uchar loc)
 	return;
 
     gptr = zword(gfx_ptrs + 2 * loc);
+    gflag = zmem(gfx_flags + loc);
 
-    /* A location with no picture has a record that is just END; tear down any
-     * window left from a previous location so the text reclaims that space and
-     * a subsequent resize cannot redraw the stale bitmap. */
-    if ((zmem(gptr) & 7) == 7)
+    /* A location with no picture has a record that is just END, or one whose
+     * attribute leaves bit 7 clear: a subroutine that other pictures GOSUB
+     * (The Boggit's location 0 is the sword frame its pictures share), never
+     * drawn on arrival. Tear down any window left from a previous location so
+     * the text reclaims that space and a subsequent resize cannot redraw the
+     * stale bitmap. */
+    if ((zmem(gptr) & 7) == 7 || !(gflag & 0x80))
     {
 	if (picwin)
 	{
@@ -572,7 +576,6 @@ void draw_location_graphic(uchar loc)
     /* The picture starts from the location's flag attribute: ink and paper come
      * from it, but not bright (pictures render without bright unless a BRIGHT
      * command turns it on). INK/PAPER/BRIGHT commands change these as it draws. */
-    gflag = zmem(gfx_flags + loc);
     pen_ink    = gflag & 7;
     pen_paper  = (gflag >> 3) & 7;
     pen_bright = 0;
