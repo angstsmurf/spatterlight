@@ -24,7 +24,7 @@ static int probe_last_glyph = 0;
 void probe(void (*print)(uchar), uchar n)
 {
     int x = xpos, space = op_space, linefeed = op_linefeed;
-    uchar attr = cap_attr;
+    uchar attr = cap.attr;
 
     probing = 1;
     probe_letters = 0;
@@ -35,7 +35,7 @@ void probe(void (*print)(uchar), uchar n)
     xpos = x;
     op_space = space;
     op_linefeed = linefeed;
-    cap_attr = attr;
+    cap.attr = attr;
 }
 
 /* Whether system message `n` has any letters. The Boggit's "press any key"
@@ -57,7 +57,7 @@ int sysmess_has_letters(uchar n)
  * edge with spaces where it wants the next to start on a line of its own.
  * Blizzard Pass on the C64 lays out its introduction this way, and puts each
  * location's exits on a line of their own. While a description is captured,
- * such a row is noted, and the space it folds into in capbuf becomes a line
+ * such a row is noted, and the space it folds into in cap.text.buf becomes a line
  * end once the next row's first word is known: when the row ends a sentence,
  * or when that word and a space would have fitted in the padding with a
  * column to spare. Padding that only keeps a word whole leaves no room for
@@ -70,7 +70,7 @@ int sysmess_has_letters(uchar n)
 static int pad_row_spaces = 0;	/* the current row's trailing spaces */
 static int pad_row_text = 0;	/* whether it has anything else */
 static char pad_row_last = 0;	/* its last character but a space */
-static long pad_at = -1;	/* the space in capbuf the noted row folded into */
+static long pad_at = -1;	/* the space in cap.text.buf the noted row folded into */
 static int pad_spaces = 0;	/* that row's padding */
 static int pad_blank = 0;	/* a row of spaces after it */
 static char pad_last = 0;	/* that row's last character but a space */
@@ -88,24 +88,24 @@ static void pad_resolve(void)
     size_t at = (size_t)pad_at;
 
     pad_at = -1;
-    if (at >= caplen || capbuf[at] != ' ')
+    if (at >= cap.text.len || cap.text.buf[at] != ' ')
 	return;
     if (!pad_blank && pad_word + 2 > pad_spaces
 	&& pad_last != '.' && pad_last != '!' && pad_last != '?')
 	return;
-    capbuf[at] = '\n';
+    cap.text.buf[at] = '\n';
     if (pad_blank)
     {
-	cap_putc('\n');	/* grow capbuf by one, and open a gap at `at` */
-	memmove(capbuf + at + 1, capbuf + at, caplen - 1 - at);
+	sb_putc(&cap.text, '\n');	/* grow cap.text.buf by one, and open a gap at `at` */
+	memmove(cap.text.buf + at + 1, cap.text.buf + at, cap.text.len - 1 - at);
     }
 }
 
-/* A character reached capbuf's row at column `col`; `wrapped` if it filled
+/* A character reached cap.text.buf's row at column `col`; `wrapped` if it filled
  * the row. */
 static void pad_track(char ch, int col, int wrapped)
 {
-    if (!status_capture || ch == 8)
+    if (!cap.on || ch == 8)
 	return;
     if (ch == '\n')
     {
@@ -135,16 +135,16 @@ static void pad_track(char ch, int col, int wrapped)
     {
 	if (pad_at >= 0)
 	    pad_blank = 1;
-	else if (caplen && capbuf[caplen - 1] == ' ')
+	else if (cap.text.len && cap.text.buf[cap.text.len - 1] == ' ')
 	{
-	    pad_at = (long)caplen - 1;
+	    pad_at = (long)cap.text.len - 1;
 	    pad_blank = 1;
 	    pad_word = 0;
 	}
     }
-    else if (pad_row_spaces >= 3 && caplen && capbuf[caplen - 1] == ' ')
+    else if (pad_row_spaces >= 3 && cap.text.len && cap.text.buf[cap.text.len - 1] == ' ')
     {
-	pad_at = (long)caplen - 1;
+	pad_at = (long)cap.text.len - 1;
 	pad_spaces = pad_row_spaces;
 	pad_last = pad_row_last;
 	pad_blank = 0;
@@ -159,16 +159,6 @@ static void pad_track(char ch, int col, int wrapped)
  * ends in a space and the padding tracker sees each row. */
 void opch32(char ch)
 {
-#if 0 // original 32/40 column screen exact replica output
-    glk_put_char(ch);
-    if (ch == '\n') xpos = 0;
-    else if (ch == 8) xpos--;
-    else if (arch == ARCH_SPECTRUM && xpos == 31) opch32('\n');
-    else if (arch != ARCH_SPECTRUM && xpos == 39) opch32('\n');
-    else xpos++;
-    
-#else // reformatted ...
-    
     int space = op_space;
     int linefeed = op_linefeed;
     int col = xpos;
@@ -180,8 +170,8 @@ void opch32(char ch)
 	probe_last_glyph = 0;
 	return;
     }
-    if (status_capture)
-	raw_putc(ch);
+    if (cap.on)
+	sb_putc(&cap.raw, ch);
     
     /* inhibit multiple spaces and linefeeds and spaces at the beginning of a line */
     if (!(space && ch == ' ') && !(linefeed && ch == '\n') && !(xpos == 0 && ch == ' '))
@@ -209,8 +199,7 @@ void opch32(char ch)
     }
     
     /* autowrap ... in the original output  */
-    else if ((arch == ARCH_SPECTRUM && xpos == 31) ||
-	     (arch != ARCH_SPECTRUM && xpos == 39))
+    else if (xpos == SCREEN_COLS - 1)
     {
 	/* ended line directly after a word, so we need an extra space */
 	if (!space)
@@ -229,8 +218,6 @@ void opch32(char ch)
 	pad_track(ch, col, 0);
     op_space = space;
     op_linefeed = linefeed;
-    
-#endif
 }
 
 /* Output a Spectrum graphics character: one of the ROM's block graphics
@@ -249,22 +236,22 @@ void opgfx(uchar ch)
 	}
 	return;
     }
-    if (status_capture && glyph_drawable(ch))
+    if (cap.on && glyph_drawable(ch))
     {
-	cap_putc(CAP_GLYPH);
-	cap_putc((char)ch);
-	raw_putc(CAP_GLYPH);
-	raw_putc((char)ch);
-	cap_glyphs = 1;
+	sb_putc(&cap.text, CAP_GLYPH);
+	sb_putc(&cap.text, (char)ch);
+	sb_putc(&cap.raw, CAP_GLYPH);
+	sb_putc(&cap.raw, (char)ch);
+	cap.glyphs = 1;
     }
-    else if (status_capture || !draw_glyph(ch))
+    else if (cap.on || !draw_glyph(ch))
     {
 	opch32('?');
 	return;
     }
     op_space = 0;
     op_linefeed = 0;
-    if (xpos == 31)
+    if (xpos == SCREEN_COLS - 1)
     {
 	put_ch(' ');	/* the line wraps here, as opch32() does it */
 	xpos = 0;

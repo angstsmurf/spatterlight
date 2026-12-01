@@ -171,31 +171,24 @@ initgame), each naming the sizes again.
       happens to print nothing; in a game where it decodes to a character,
       "Everything is dark" would have had a stray one in front.
 
-## 7. Output pipeline
+## 7. Output pipeline — done
 
-- [ ] **Capture state is a set of file-static variables** (`status_capture`,
-      `capbuf`/`caplen`/`capcap`, `rawbuf`/…, `cap_glyphs`, `cap_attr`), and
-      `message()` saves and restores all ten by hand (`unquill.c:2392-2444`).
-      Gather them into a `Capture` struct. `message()` then becomes "push a
-      fresh capture, print, pop". `probe()` does the same for `xpos`,
-      `op_space`, `op_linefeed` and `cap_attr`: the same pattern again.
-- [ ] `capbuf` and `rawbuf` each have their own grow-and-append function
-      (`cap_putc`/`raw_putc`). Write one `strbuf` type with `sb_putc`.
-- [ ] `opch32` keeps the original exact-column output in an `#if 0` branch
-      (`unquill.c:2549`). Delete it; git has it.
-- [ ] The wrap columns are hard-coded as `31`/`39` in `opch32`
-      (`unquill.c:2589-2590`) and as `31` in `opgfx` (`2661`), even though
-      `SCREEN_COLS` exists. Use `SCREEN_COLS - 1`.
-- [ ] `expch` dispatches on `arch` once per character, to
-      `expch_cpc`/`expch_c64`, which take an unused `n`. A function pointer
-      set once at load time would remove the checks and the unused
-      parameter.
-- [ ] `oneitem` has a commented-out `cch = ~term` and a terminator chosen by
-      arch (`0x1F` on the Spectrum, 0 elsewhere). Make the terminator part of
-      the per-arch text decoder above.
-- [ ] `clrscr()` has a commented-out debug line.
-- [ ] `die()` and `glk_printf()` use `vsprintf` into fixed buffers. Use
-      `vsnprintf`.
+- [x] The capture state is one `Capture cap` (display.h): `on`, the `text`
+      and `raw` buffers, `glyphs` and `attr`. `message()` saves it, prints
+      into a fresh one and puts it back. `probe()` still saves its four
+      values by hand; a struct for four ints bought nothing.
+- [x] One `strbuf` type with `sb_putc()` replaces `cap_putc`/`raw_putc`.
+- [x] `opch32`'s `#if 0` exact-column branch is gone.
+- [x] The wrap column is `SCREEN_COLS - 1` in `opch32` and `opgfx`.
+- [x] `text_init()`, after the header is read, chooses `expch_spectrum`,
+      `expch_cpc` or `expch_c64` and the terminator. The decoders lost the
+      `ushort *n` parameter, which nothing ever read.
+- [x] `clrscr()`'s commented-out debug line is gone.
+- [x] `die()` and `glk_printf()` use `vsnprintf`.
+- [ ] Not done: `expch_c64` masks with 0x7F before testing for 127, so its
+      "(c)" branch cannot be reached and 127 prints as `?`. The "(c)" in
+      `expch_c64`/`expch_cpc` also goes straight to `glk_put_string`, past a
+      capture. No C64 game in the corpus shows either.
 
 ## 8. Input and events
 

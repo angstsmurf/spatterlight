@@ -80,8 +80,7 @@ extern float gcellw, gcellh;	/* the grid font's cell */
 glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 				  glui32 offset, glui32 length);
 #endif
-void expch (uchar, ushort *);
-void expch_reset(void);
+void text_init(void);		/* choose the text decoder, after loading */
 
 char present(uchar);
 void listat(uchar);

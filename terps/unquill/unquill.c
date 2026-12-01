@@ -114,7 +114,7 @@ __attribute__((noreturn)) void die(char *fmt, ...)
     char buf[256];
     va_list ap;
     va_start(ap, fmt);
-    vsprintf(buf, fmt, ap);
+    vsnprintf(buf, sizeof buf, fmt, ap);
     va_end(ap);
     glk_put_string("\n\n*** Fatal Error ***\n\n");
     glk_put_string(buf);
@@ -126,7 +126,7 @@ void glk_printf(char *fmt, ...)
     char buf[1024];
     va_list ap;
     va_start(ap, fmt);
-    vsprintf(buf, fmt, ap);
+    vsnprintf(buf, sizeof buf, fmt, ap);
     va_end(ap);
     glk_put_string(buf);
 }
@@ -239,6 +239,7 @@ static void parse_header(ushort zxptr)
     if (arch == ARCH_SPECTRUM && (udgbase < 0x5C00 || udgbase == 0xFF58))
 	udgbase = dbver ? zxptr - 13 - 169 : zxptr - 0x3DE;
     font_init();	/* the font it prints in */
+    text_init();	/* how its text is encoded */
 
     maxcar1 = maxcar = zmem(zxptr);	/* the carrying capacity */
     nobj = zmem(zxptr + 1);

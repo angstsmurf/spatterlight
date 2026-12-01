@@ -9,25 +9,38 @@
 
 /* --- screen.c: the description being captured --------------------------- */
 
-extern int    status_capture;	/* a description is being captured */
-extern char  *capbuf;		/* it, as running text */
-extern size_t caplen;
-extern int    cap_glyphs;	/* it has graphics characters */
-extern uchar  cap_attr;		/* the colours PRINT is using */
+/* A string that grows as it is added to. */
+typedef struct
+{
+    char  *buf;
+    size_t len, cap;
+} strbuf;
 
-/* A graphics character is kept in capbuf as CAP_GLYPH and its code: The
+void sb_putc(strbuf *sb, char c);
+
+/* A description being captured, or a message laid out as one. */
+typedef struct
+{
+    int    on;		/* output goes here, not to the window */
+    strbuf text;	/* it, as running text */
+    strbuf raw;		/* it as the characters reached opch32() and opgfx(),
+			 * before its spaces and line feeds were folded */
+    int    glyphs;	/* it has graphics characters */
+    uchar  attr;	/* the colours PRINT is using */
+} Capture;
+
+extern Capture cap;
+
+/* A graphics character is kept in cap.text and cap.raw as CAP_GLYPH and its code: The
  * Boggit's opening screen, its location 0, has them. */
 #define CAP_GLYPH '\x01'
 
 /* A colour code (INK, PAPER, BRIGHT, INVERSE) in the description is kept in
- * rawbuf as CAP_ATTR and the attribute it leaves PRINT using: ink in bits
+ * cap.raw as CAP_ATTR and the attribute it leaves PRINT using: ink in bits
  * 0-2, paper 3-5, bright 6 and inverse 7, as the Spectrum's attribute byte
  * but with inverse where flash goes. Flash and over are ignored. Sub Sunk
  * draws each location's picture with coloured spaces and graphics this way. */
 #define CAP_ATTR '\x02'
-
-void cap_putc(char c);		/* add to capbuf */
-void raw_putc(char c);		/* add to the description as printed */
 
 /* The screen's columns: 32 on the Spectrum, 40 on the C64 and the CPC. */
 #define SCREEN_COLS_MAX 40
@@ -36,7 +49,7 @@ void raw_putc(char c);		/* add to the description as printed */
 typedef struct
 {
     unsigned short cells[SCREEN_COLS_MAX];	/* < 256 a character, else 256 + a graphic */
-    uchar attrs[SCREEN_COLS_MAX];		/* each cell's attribute, as cap_attr */
+    uchar attrs[SCREEN_COLS_MAX];		/* each cell's attribute, as cap.attr */
     int n;				/* its length, trailing spaces dropped */
 } screen_row;
 

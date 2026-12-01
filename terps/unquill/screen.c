@@ -19,58 +19,45 @@
 winid_t statuswin = NULL;
 
 /* While capturing, description output produced through put_ch()/put_str() (and
- * therefore through opch32(), oneitem() and listat()) is collected into capbuf
- * instead of being sent to a window, ready to be laid out. */
-int    status_capture = 0;
-char  *capbuf = NULL;
-size_t caplen = 0;
-static size_t capcap = 0;
+ * therefore through opch32(), oneitem() and listat()) is collected into
+ * cap.text instead of being sent to a window, ready to be laid out. A
+ * graphics character is kept as CAP_GLYPH and its code, and a colour code in
+ * cap.raw as CAP_ATTR and the attribute (see display.h). Such a description
+ * is laid out on the Spectrum's 32 columns (The Boggit centres its lines with
+ * spaces and PRINT-comma tabs and stacks glyphs into letters two rows tall),
+ * so it is printed as that screen, from cap.raw. */
+Capture cap = { .attr = 0x38 };
 
-/* A graphics character is kept in capbuf as CAP_GLYPH and its code (see
- * display.h). */
-int    cap_glyphs = 0;
-
-/* The colours PRINT is using, as kept with CAP_ATTR (see display.h). */
-uchar  cap_attr = 0x38;
-
-/* The same description as the characters reached opch32() and opgfx(),
- * before its spaces and line feeds were folded: such a description is laid
- * out on the Spectrum's 32 columns (The Boggit centres its lines with spaces
- * and PRINT-comma tabs and stacks glyphs into letters two rows tall), so it is
- * printed as that screen. */
-static char  *rawbuf = NULL;
-static size_t rawlen = 0, rawcap = 0;
-
-void cap_putc(char c)
+void sb_putc(strbuf *sb, char c)
 {
-    if (caplen + 1 >= capcap)
+    if (sb->len + 1 >= sb->cap)
     {
-	size_t ncap = capcap ? capcap * 2 : 256;
-	char *nb = realloc(capbuf, ncap);
+	size_t ncap = sb->cap ? sb->cap * 2 : 256;
+	char *nb = realloc(sb->buf, ncap);
 	if (!nb)
 	    return;
-	capbuf = nb;
-	capcap = ncap;
+	sb->buf = nb;
+	sb->cap = ncap;
     }
-    capbuf[caplen++] = c;
+    sb->buf[sb->len++] = c;
 }
 
-/* Routed output primitives: when capturing, divert to capbuf; otherwise behave
+/* Routed output primitives: when capturing, divert to cap.text.buf; otherwise behave
  * exactly like the underlying Glk calls. opch32() and listat() use these so
  * that normal (non-description) output is unaffected. */
 void put_ch(char c)
 {
-    if (status_capture)
-	cap_putc(c);
+    if (cap.on)
+	sb_putc(&cap.text, c);
     else
 	glk_put_char(c);
 }
 
 void put_str(char *s)
 {
-    if (status_capture)
+    if (cap.on)
 	while (*s)
-	    cap_putc(*s++);
+	    sb_putc(&cap.text, *s++);
     else
 	glk_put_string(s);
 }
@@ -81,23 +68,9 @@ void put_str(char *s)
  * starts each object on a line of its own (Sub Sunk's locker room). */
 void put_line_break(void)
 {
-    if (status_capture)
-	raw_putc('\n');
+    if (cap.on)
+	sb_putc(&cap.raw, '\n');
     put_ch('\n');
-}
-
-void raw_putc(char c)
-{
-    if (rawlen + 1 >= rawcap)
-    {
-	size_t ncap = rawcap ? rawcap * 2 : 256;
-	char *nb = realloc(rawbuf, ncap);
-	if (!nb)
-	    return;
-	rawbuf = nb;
-	rawcap = ncap;
-    }
-    rawbuf[rawlen++] = c;
 }
 
 /* The screen's own colours, ATTR_P as the snapshot left it, without flash:
@@ -109,7 +82,7 @@ static uchar plain_attr(void)
 
 void opattr(uchar code, uchar value)
 {
-    uchar a = cap_attr;
+    uchar a = cap.attr;
 
     switch (code)
     {
@@ -119,13 +92,13 @@ void opattr(uchar code, uchar value)
     case 0x14: if (value < 2) a = (uchar)((a & ~0x80) | value << 7); break;
     default: return;	/* flash, over, and 8 and 9 (transparent, contrast) */
     }
-    if (a == cap_attr)
+    if (a == cap.attr)
 	return;
-    cap_attr = a;
-    if (status_capture)
+    cap.attr = a;
+    if (cap.on)
     {
-	raw_putc(CAP_ATTR);
-	raw_putc((char)a);
+	sb_putc(&cap.raw, CAP_ATTR);
+	sb_putc(&cap.raw, (char)a);
     }
 }
 
@@ -133,11 +106,11 @@ void opattr(uchar code, uchar value)
 void status_begin(void)
 {
     pad_reset();
-    caplen = 0;
-    rawlen = 0;
-    cap_glyphs = 0;
-    cap_attr = plain_attr();
-    status_capture = 1;
+    cap.text.len = 0;
+    cap.raw.len = 0;
+    cap.glyphs = 0;
+    cap.attr = plain_attr();
+    cap.on = 1;
 }
 
 /* Whether a cell has a paper of its own: its paper, or with inverse its ink,
@@ -300,7 +273,7 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
     glk_put_char('\n');
 }
 
-/* Lay rawbuf out as the screen's rows, into *rowsp, and return how many.
+/* Lay cap.raw.buf out as the screen's rows, into *rowsp, and return how many.
  * A row that fills the screen's columns ends there, and a line feed
  * straight after it ends nothing more (the cursor waits at the edge). */
 static int screen_layout(screen_row **rowsp, uchar plain)
@@ -310,14 +283,14 @@ static int screen_layout(screen_row **rowsp, uchar plain)
     uchar attr = plain;
     size_t i;
 
-    for (i = 0; i < rawlen; i++)
+    for (i = 0; i < cap.raw.len; i++)
     {
-	uchar c = (uchar)rawbuf[i];
+	uchar c = (uchar)cap.raw.buf[i];
 	unsigned short cell;
 
-	if (c == (uchar)CAP_ATTR && i + 1 < rawlen)
+	if (c == (uchar)CAP_ATTR && i + 1 < cap.raw.len)
 	{
-	    attr = (uchar)rawbuf[++i];
+	    attr = (uchar)cap.raw.buf[++i];
 	    continue;
 	}
 	if (c == '\b')
@@ -337,8 +310,8 @@ static int screen_layout(screen_row **rowsp, uchar plain)
 	    if (c == '\n')
 		continue;
 	}
-	if (c == (uchar)CAP_GLYPH && i + 1 < rawlen)
-	    cell = (unsigned short)(256 + (uchar)rawbuf[++i]);
+	if (c == (uchar)CAP_GLYPH && i + 1 < cap.raw.len)
+	    cell = (unsigned short)(256 + (uchar)cap.raw.buf[++i]);
 	else
 	    cell = c;
 	if (!open)
@@ -373,7 +346,7 @@ static int screen_laid_out(void)
     return set >= 2;
 }
 
-/* Print rawbuf as the screen's rows, in the Preformatted style. Blank rows
+/* Print cap.raw.buf as the screen's rows, in the Preformatted style. Blank rows
  * between text stay, one at most in a row; none lead or trail. A drop cap is
  * drawn as one picture hanging from its row, which grows to take the place
  * of the row of its lower half. */
@@ -438,7 +411,7 @@ static void status_print_screen(void)
  * sized by (glyph_cell_size). */
 void status_end(void)
 {
-    status_capture = 0;
+    cap.on = 0;
     xpos = 0;		/* buffer output that follows starts at column 0 */
 
     if (!statuswin && mainwin)
@@ -447,16 +420,16 @@ void status_end(void)
     if (!mainwin)
 	return;
     glk_set_window(mainwin);
-    if (cap_glyphs || screen_laid_out())
+    if (cap.glyphs || screen_laid_out())
 	status_print_screen();
-    else if (capbuf && caplen)
+    else if (cap.text.buf && cap.text.len)
     {
 	/* Its line feeds at the end become one blank line, as after the
 	 * game's other messages. */
-	while (caplen && (capbuf[caplen - 1] == '\n' || capbuf[caplen - 1] == ' '))
-	    caplen--;
-	cap_putc('\0');
-	glk_put_string(capbuf);
+	while (cap.text.len && (cap.text.buf[cap.text.len - 1] == '\n' || cap.text.buf[cap.text.len - 1] == ' '))
+	    cap.text.len--;
+	sb_putc(&cap.text, '\0');
+	glk_put_string(cap.text.buf);
 	glk_put_string("\n\n");
     }
 }
@@ -474,12 +447,9 @@ static void print_message(uchar n)
  * running text. */
 void message(uchar n)
 {
-    char *sraw = rawbuf, *scap = capbuf;
-    size_t srawlen = rawlen, srawcap = rawcap, scaplen = caplen, scapcap = capcap;
-    int sglyphs = cap_glyphs;
-    uchar sattr = cap_attr;
+    Capture saved;
 
-    if (arch != ARCH_SPECTRUM || status_capture || !mainwin)
+    if (arch != ARCH_SPECTRUM || cap.on || !mainwin)
     {
 	print_message(n);
 	return;
@@ -493,34 +463,21 @@ void message(uchar n)
 
     /* Capture it as a description is, in buffers of its own: the
      * description's are kept for laying it out again. */
-    rawbuf = capbuf = NULL;
-    rawlen = rawcap = caplen = capcap = 0;
-    cap_glyphs = 0;
-    cap_attr = plain_attr();
-    status_capture = 1;
+    saved = cap;
+    memset(&cap, 0, sizeof cap);
+    cap.attr = plain_attr();
+    cap.on = 1;
     print_message(n);
-    status_capture = 0;
+    cap.on = 0;
 
-    if (cap_glyphs)
+    if (cap.glyphs)
 	status_print_screen();
-    else if (capbuf)
+    else if (cap.text.buf)
     {
-	cap_putc('\0');
-	glk_put_string(capbuf);
+	sb_putc(&cap.text, '\0');
+	glk_put_string(cap.text.buf);
     }
-    free(rawbuf);
-    free(capbuf);
-    rawbuf = sraw;
-    rawlen = srawlen;
-    rawcap = srawcap;
-    capbuf = scap;
-    caplen = scaplen;
-    capcap = scapcap;
-    cap_glyphs = sglyphs;
-    cap_attr = sattr;
-
-    /* The screen's last row has ended its line. */
-    xpos = 0;
-    op_space = 0;
-    op_linefeed = 1;
+    free(cap.raw.buf);
+    free(cap.text.buf);
+    cap = saved;
 }

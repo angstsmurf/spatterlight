@@ -19,16 +19,21 @@
 #include "unquill.h"
 
 
-/* The text at addr, stored complemented, up to its terminator: 0x1F on the
- * Spectrum, 0 on the CPC and C64. */
+/* How the game's text is encoded, chosen by text_init(): the decoder for
+ * one character, and the character that ends a text. */
+static void (*expch)(uchar);
+static uchar text_term;
+
+static void expch_reset(void);
+
+/* The text at addr, stored complemented, up to its terminator. */
 static void print_text_at(ushort addr)
 {
-    uchar term = arch == ARCH_SPECTRUM ? 0x1F : 0;
     uchar cch;
 
     expch_reset();
-    while ((cch = 0xFF - zmem(addr++)) != term)
-	expch(cch, &addr);
+    while ((cch = 0xFF - zmem(addr++)) != text_term)
+	expch(cch);
 }
 
 /* Text number item from a table of pointers to texts. */
@@ -62,7 +67,7 @@ void clrscr(void)
 }
 
 
-static void expdict(uchar cch, ushort *n)
+static void expdict(uchar cch)
 {
 	ushort d=dict;
 
@@ -74,16 +79,15 @@ static void expdict(uchar cch, ushort *n)
 
       /* d=address of expansion text */
 
-		while (zmem(d) < 0x80) expch (zmem(d++) & 0x7F,n);
-	        expch (zmem(d) & 0x7F,n);
+		while (zmem(d) < 0x80) expch(zmem(d++) & 0x7F);
+	        expch(zmem(d) & 0x7F);
 	}
 }
 
 
 
-void expch_c64(uchar cch, ushort *n)
+static void expch_c64(uchar cch)
 {
-    (void)n;	/* no dictionary: the signature is expch's */
     if (cch >= 'A' && cch <= 'Z') cch = tolower(cch);
     cch &= 0x7F;
     
@@ -96,11 +100,10 @@ void expch_c64(uchar cch, ushort *n)
 
 
 
-void expch_cpc(uchar cch, ushort *n)
+static void expch_cpc(uchar cch)
 {
-    (void)n;	/* no dictionary: the signature is expch's */
     if      ((cch > 31) && (cch < 127)) opch32(cch);
-    /*	else if (cch > 164)  expdict(cch, n); */
+    /*	else if (cch > 164)  expdict(cch); */
     else if (cch == 127) { glk_put_string("(c)"); ++xpos; }
     else if (cch > 126)  opch32('?');
     else if (cch == 9)   return;
@@ -118,16 +121,16 @@ void expch_cpc(uchar cch, ushort *n)
  * one that is ignored. */
 static uchar pend_code = 0, pend_left = 0, pend_value = 0;
 
-void expch_reset(void)
+static void expch_reset(void)
 {
     pend_code = pend_left = 0;
 }
 
-void expch(uchar cch, ushort *n)
+static void expch_spectrum(uchar cch)
 {
     ushort tbsp;
-    
-    if (pend_left && arch == ARCH_SPECTRUM)
+
+    if (pend_left)
     {
 	if (pend_code != 0x17)
 	    opattr(pend_code, cch);	/* stored complemented, as text is */
@@ -142,22 +145,11 @@ void expch(uchar cch, ushort *n)
 	pend_left--;
 	return;
     }
-    if (arch == ARCH_CPC)
-    {
-	expch_cpc(cch, n);
-	return;
-    }
-    if (arch == ARCH_C64)
-    {
-	expch_c64(cch, n);
-	return;
-    }
-    
     if      (cch == 96)  opch32((char)0xA3);	/* the Spectrum's pound sign */
     else if ((cch > 31) && (cch < 127) && font_glyph(cch))
 	opgfx((uchar)font_glyph(cch));	/* a graphic in the game's font */
     else if ((cch > 31) && (cch < 127)) opch32(cch);
-    else if (cch > 164)  expdict(cch, n);
+    else if (cch > 164)  expdict(cch);
     else if (cch == 127) opch32((char)0xA9);	/* its copyright sign */
     else if (cch > 127)  opgfx(cch);	/* block graphics and UDGs */
     else if (cch == 6)
@@ -175,5 +167,25 @@ void expch(uchar cch, ushort *n)
     {
 	pend_code = cch;	/* INK, PAPER, FLASH, BRIGHT, INVERSE, OVER */
 	pend_left = 1;
+    }
+}
+
+/* The Spectrum's texts end in 0x1F, the CPC's and the C64's in 0. */
+void text_init(void)
+{
+    switch (arch)
+    {
+    case ARCH_CPC:
+	expch = expch_cpc;
+	text_term = 0;
+	break;
+    case ARCH_C64:
+	expch = expch_c64;
+	text_term = 0;
+	break;
+    default:
+	expch = expch_spectrum;
+	text_term = 0x1F;
+	break;
     }
 }
