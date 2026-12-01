@@ -17,14 +17,16 @@
  *   - Built with SPATTERLIGHT (as make check does), the glkimp extras that
  *     UnQuill calls are stubs too: an image added from a file is hashed and
  *     printed as "[img HASH WxH]" where it is drawn, and a beep prints
- *     "[beep PITCH DURATION]". Delays, timers and VoiceOver are off.
+ *     "[beep PITCH DURATION]". Delays, timers and VoiceOver are off. With
+ *     UNQUILL_CLI_IMAGES set to a folder, each image is saved there too,
+ *     named by its hash.
  *
  *   - Saves go to "unquill-cli.sav" in the current folder, and a
  *     transcript to "unquill-cli.txt" (which stays empty: echo streams are
  *     not kept). Loading when there is no save file is a cancelled file
  *     dialog.
  *
- * test/Makefile builds it (make -C test cli); see test/run_tests.sh. Then:
+ * test/Makefile builds it (make -C test unquill_cli); see test/run_tests.sh. Then:
  *
  *   printf '\n\n\nwest\ninventory\n' | test/unquill_cli GAME.t64
  */
@@ -246,6 +248,18 @@ glui32 gli_add_resource_from_path(glui32 usage, const char *path,
     fclose(f);
     id = ++image_count;
     image_hash[id] = mix(fnv(0, data, length));
+    if (getenv("UNQUILL_CLI_IMAGES"))
+    {
+	/* keep the image, to look at, as UNQUILL_CLI_IMAGES/HASH */
+	char name[1024];
+	snprintf(name, sizeof name, "%s/%016llx", getenv("UNQUILL_CLI_IMAGES"),
+		 image_hash[id]);
+	if ((f = fopen(name, "wb")))
+	{
+	    fwrite(data, 1, length, f);
+	    fclose(f);
+	}
+    }
     free(data);
     return id;
 }
