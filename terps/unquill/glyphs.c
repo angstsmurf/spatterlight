@@ -150,7 +150,7 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
     start = ftell(stream);
     i = start >= 0 && fwrite(tiff, 1, PIXELS, stream) == PIXELS
 	&& fwrite(rgba, 4, (size_t)width * height, stream)
-	   == (size_t)width * height;
+	       == (size_t)width * height;
     free(tiff);
     if (fclose(stream) != 0 || !i)
 	return 0;
@@ -367,7 +367,7 @@ static void colour_letter_rows(unsigned short cell, uchar rows[8])
 }
 
 int draw_colour_cells(const screen_row *rows, int nrows, int col,
-			     int ncols, uchar plain, int solid)
+		      int ncols, uchar plain, int solid)
 {
     const unsigned W = (unsigned)ncols * 8 * COLOUR_SCALE;
     const unsigned H = (unsigned)nrows * 8 * COLOUR_SCALE;
@@ -494,7 +494,7 @@ int draw_colour_cells(const screen_row *rows, int nrows, int col,
 #else
 
 int draw_colour_cells(const screen_row *rows, int nrows, int col,
-			     int ncols, uchar plain, int solid)
+		      int ncols, uchar plain, int solid)
 {
     (void)solid;
     (void)rows;

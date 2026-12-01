@@ -66,8 +66,8 @@ oloctab: ...    ;initial locations of objects. 0FCh => not created
 0FEh => carried
 0FFh => end of table
 
-In later games (those made with Illustrator?), there is an extra byte 
-(the number of system messages) after the number of messages, and at 
+In later games (those made with Illustrator?), there is an extra byte
+(the number of system messages) after the number of messages, and at
 the label ** the following word is inserted:
 
 DEFW    systab  ;Points to word pointing to table of system
@@ -81,22 +81,22 @@ the system messages are at UDGs+168.
 CPC differences:
 
 * I don't know where the UDGs are.
-* Strings are terminated with 0xFF (0 after decoding) rather than 0xE0 
+* Strings are terminated with 0xFF (0 after decoding) rather than 0xE0
 (0x1F).
-* No Spectrum colour codes in strings. Instead, the 
+* No Spectrum colour codes in strings. Instead, the
 code 0x14 means "newline" and 0x09 means "toggle reverse video".
 There are other CPC colour codes in the range 0x01-0x0A, but I don't
 know their meaning.
-* I have assumed that the database always starts at 0x1BD1, which it does 
+* I have assumed that the database always starts at 0x1BD1, which it does
 in the snapshots I have examined.
 
 Commodore 64 differences:
 
 * I don't know where the UDGs are.
-* Strings are terminated with 0xFF (0 after decoding) rather than 0xE0 
+* Strings are terminated with 0xFF (0 after decoding) rather than 0xE0
 (0x1F).
-* No Spectrum colour codes in strings. 
-* I have assumed that the database always starts at 0x0804, which it does 
+* No Spectrum colour codes in strings.
+* I have assumed that the database always starts at 0x0804, which it does
 in the snapshots I have examined.
 
 
@@ -182,7 +182,7 @@ glkunix_argumentlist_t glkunix_arguments[] = {
 static int usage(const char *title)
 {
     fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx and .t64\n"
-	    "files, and from CPCEMU and VICE snapshots.\n");
+		    "files, and from CPCEMU and VICE snapshots.\n");
     fprintf(stderr, "Usage: %s [-l] game\n", title);
     fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
     return FALSE;
@@ -204,22 +204,22 @@ int glkunix_startup_code(glkunix_startup_t *data)
     {
 	switch (c)
 	{
-	    case 'l': dbver = 10; break;
-	    default: return usage(data->argv[0]);
+	case 'l': dbver = 10; break;
+	default: return usage(data->argv[0]);
 	}
     }
-    
+
     if (data->argc == optind)
 	return usage(data->argv[0]);
-    
+
     inname = data->argv[optind];
-    
+
     if ((infile = fopen(inname,"rb")) == NULL)
     {
 	fprintf(stderr, "Cannot open file '%s'\n", inname);
 	return FALSE;
     }
-    
+
     return TRUE;
 }
 
@@ -353,7 +353,7 @@ void dec32(ushort v)
 {
     char decbuf[6];
     int i;
-    
+
     sprintf(decbuf,"%d",v);
     i=0;
     while (decbuf[i]) opch32(decbuf[i++]);

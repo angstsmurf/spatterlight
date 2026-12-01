@@ -172,17 +172,17 @@ void opch32(char ch)
     }
     if (cap.on)
 	sb_putc(&cap.raw, ch);
-    
+
     /* inhibit multiple spaces and linefeeds and spaces at the beginning of a line */
     if (!(space && ch == ' ') && !(linefeed && ch == '\n') && !(xpos == 0 && ch == ' '))
 	put_ch(ch);
-    
+
     /* count spaces */
     if (ch == ' ')
 	space = 1;
     else
 	space = 0;
-    
+
     if (ch == '\n')
     {
 	if (linefeed == 0)
@@ -192,12 +192,12 @@ void opch32(char ch)
 	linefeed ++;
 	xpos = 0;
     }
-     
+
     else if (ch == 8)
     {
 	xpos--;
     }
-    
+
     /* autowrap ... in the original output  */
     else if (xpos == SCREEN_COLS - 1)
     {
@@ -208,7 +208,7 @@ void opch32(char ch)
 	pad_track(ch, col, 1);
 	col = -1;
     }
-    
+
     else
     {
 	linefeed = 0;

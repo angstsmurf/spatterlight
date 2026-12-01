@@ -69,19 +69,19 @@ void clrscr(void)
 
 static void expdict(uchar cch)
 {
-	ushort d=dict;
+    ushort d=dict;
 
- 	if (dbver > 0) /* Early games aren't compressed & have no dictionary */
-	{
-		cch -= 164;
-		while (cch)
-       		if (zmem(d++) > 0x7f) cch--;
+    if (dbver > 0) /* Early games aren't compressed & have no dictionary */
+    {
+	cch -= 164;
+	while (cch)
+	    if (zmem(d++) > 0x7f) cch--;
 
-      /* d=address of expansion text */
+	/* d=address of expansion text */
 
-		while (zmem(d) < 0x80) expch(zmem(d++) & 0x7F);
-	        expch(zmem(d) & 0x7F);
-	}
+	while (zmem(d) < 0x80) expch(zmem(d++) & 0x7F);
+	expch(zmem(d) & 0x7F);
+    }
 }
 
 
@@ -90,13 +90,13 @@ static void expch_c64(uchar cch)
 {
     if (cch >= 'A' && cch <= 'Z') cch = tolower(cch);
     cch &= 0x7F;
-    
+
     if ((cch > 31) && (cch < 127)) opch32(cch);
     else if (cch > 126)  opch32('?');
     else if (cch == 8)   opch32(8);
     else if (cch == 0x0D) opch32('\n');
     else if (cch == 127) { glk_put_string("(c)"); ++xpos; }
-}
+    }
 
 
 

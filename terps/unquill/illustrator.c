@@ -478,7 +478,7 @@ static void pic_layout(void)
     if (parent && target_h > 0 && (int)h != target_h)
     {
 	glk_window_set_arrangement(parent,
-	    winmethod_Above | winmethod_Fixed, (glui32)target_h, picwin);
+				   winmethod_Above | winmethod_Fixed, (glui32)target_h, picwin);
 	glk_window_get_size(picwin, &w, &h);
 	/* The arrangement may have been clamped; honour the actual size. */
 	sx = (int)w / ILL_W;
@@ -511,7 +511,7 @@ void pic_relayout(void)
     parent = glk_window_get_parent(picwin);
     if (parent)
 	glk_window_set_arrangement(parent,
-	    winmethod_Above | winmethod_Proportional, 55, picwin);
+				   winmethod_Above | winmethod_Proportional, 55, picwin);
     pic_layout();
     pic_blit();
 }
@@ -529,8 +529,8 @@ static int pic_pixel_phase(int x, int y, int phase)
     if (phase && (a & 0x80))
 	ink = !ink;
     return ink
-	 ? ((a & 7) + bright)		/* ink */
-	 : (((a >> 3) & 7) + bright);	/* paper */
+	       ? ((a & 7) + bright)		/* ink */
+	       : (((a >> 3) & 7) + bright);	/* paper */
 }
 
 static int pic_pixel(int x, int y)
@@ -550,8 +550,8 @@ static void pic_blit_span(int sy, int x0, int x1)
 	while (x < x1 && pic_pixel(x, y) == c)
 	    x++;
 	glk_window_fill_rect(picwin, ZXPalette[c],
-	    pic_xoff + start * pic_scale, pic_yoff + sy * pic_scale,
-	    (x - start) * pic_scale, pic_scale);
+			     pic_xoff + start * pic_scale, pic_yoff + sy * pic_scale,
+			     (x - start) * pic_scale, pic_scale);
     }
 }
 
@@ -562,7 +562,7 @@ static int pic_cell_flashes(int row, int col)
     uchar a = picscr[ZX_BITMAP_SIZE + row * ZX_SCREEN_COLS + col];
     int bright = (a & 0x40) ? 8 : 0;
     return (a & 0x80)
-	&& ZXPalette[(a & 7) + bright] != ZXPalette[((a >> 3) & 7) + bright];
+	   && ZXPalette[(a & 7) + bright] != ZXPalette[((a >> 3) & 7) + bright];
 }
 
 /* Whether a cell in the band the picture shows flashes. */
@@ -718,10 +718,10 @@ void draw_location_graphic(uchar loc)
 	 * rather than between them. The grid has no height now (status_end),
 	 * but it is opened after the first picture. */
 	winid_t split = (statuswin && glk_window_get_parent(statuswin))
-		      ? glk_window_get_parent(statuswin) : mainwin;
+			    ? glk_window_get_parent(statuswin) : mainwin;
 	picwin = glk_window_open(split,
-		winmethod_Above | winmethod_Proportional, 55,
-		wintype_Graphics, 0);
+				 winmethod_Above | winmethod_Proportional, 55,
+				 wintype_Graphics, 0);
 	if (!picwin)
 	    return;
     }
@@ -762,7 +762,7 @@ void draw_location_graphic(uchar loc)
 	     * share first, as pic_relayout does, and let pic_layout crop. */
 	    if (parent)
 		glk_window_set_arrangement(parent,
-		    winmethod_Above | winmethod_Proportional, 55, picwin);
+					   winmethod_Above | winmethod_Proportional, 55, picwin);
 	}
     }
 

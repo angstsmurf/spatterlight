@@ -331,7 +331,7 @@ frefid_t glk_fileref_create_by_prompt(glui32 usage, glui32 fmode, glui32 rock)
     FILE *f;
     (void)rock;
     fref = (usage & fileusage_TypeMask) == fileusage_SavedGame
-	? &save_fref : &transcript_fref;
+	       ? &save_fref : &transcript_fref;
     if (fmode == filemode_Read)
     {
 	if (!(f = fopen(fref->name, "rb")))

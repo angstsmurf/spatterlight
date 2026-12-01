@@ -101,7 +101,7 @@ void font_rows(uchar ch, uchar rows[8])
 
     for (r = 0; r < 8; r++)
 	rows[r] = zx_chars + 256 >= 0x4000 && zx_chars + 256 + 0x300 <= 0x10000
-	    ? zmem(zx_chars + ch * 8 + r) : zx_rom_font[(ch - 32) * 8 + r];
+		      ? zmem(zx_chars + ch * 8 + r) : zx_rom_font[(ch - 32) * 8 + r];
 }
 
 /* The symbols a font may make into graphics, and the graphics codes they
@@ -123,5 +123,5 @@ int font_glyph(uchar ch)
 	return 0;
     font_rows(ch, rows);
     return memcmp(rows, zx_rom_font + (ch - 32) * 8, 8)
-	? FONT_GLYPH + (int)(p - font_symbols) : 0;
+	       ? FONT_GLYPH + (int)(p - font_symbols) : 0;
 }

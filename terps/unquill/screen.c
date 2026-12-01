@@ -260,7 +260,7 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
 
 	if (i != cap
 	    && (cell >= 256 ? coloured || i <= last
-		: coloured && i <= last && (cell == ' ' || !voiceover()))
+			    : coloured && i <= last && (cell == ' ' || !voiceover()))
 	    && draw_colour_cells(row, 1, i, 1, plain, i <= last))
 	    ;
 	else if (cell < 256)

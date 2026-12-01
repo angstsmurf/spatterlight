@@ -17,7 +17,7 @@
 */
 
 #include "unquill.h"
-	
+
 /* The actions, numbered as in later Spectrum and CPC games. Early Spectrum
  * games and C64 games number them differently; act_opcode() translates. */
 enum {
@@ -27,50 +27,50 @@ enum {
 	ACT_INK, ACT_BORDER, ACT_GOTO, ACT_MESSAGE, ACT_REMOVE, ACT_GET,
 	ACT_DROP, ACT_WEAR, ACT_DESTROY, ACT_CREATE, ACT_SWAP, ACT_PLACE,
 	ACT_SET, ACT_CLEAR, ACT_PLUS, ACT_MINUS, ACT_LET, ACT_BEEP,
-	ACT_COUNT
+    ACT_COUNT
 };
 
 /* Early Spectrum games (dbver 0) have no CLS, DROPALL, AUTOx, PAPER, INK,
  * BORDER or PLACE, and PAUSE comes straight after SCORE. */
 static const uchar act_map_early[] = {
-	ACT_INVEN, ACT_DESC, ACT_QUIT, ACT_END, ACT_DONE, ACT_OK, ACT_ANYKEY,
-	ACT_SAVE, ACT_LOAD, ACT_TURNS, ACT_SCORE, ACT_PAUSE,
-	ACT_GOTO, ACT_MESSAGE, ACT_REMOVE, ACT_GET, ACT_DROP, ACT_WEAR,
-	ACT_DESTROY, ACT_CREATE, ACT_SWAP, ACT_SET, ACT_CLEAR, ACT_PLUS,
-	ACT_MINUS, ACT_LET, ACT_BEEP
+    ACT_INVEN, ACT_DESC, ACT_QUIT, ACT_END, ACT_DONE, ACT_OK, ACT_ANYKEY,
+    ACT_SAVE, ACT_LOAD, ACT_TURNS, ACT_SCORE, ACT_PAUSE,
+    ACT_GOTO, ACT_MESSAGE, ACT_REMOVE, ACT_GET, ACT_DROP, ACT_WEAR,
+    ACT_DESTROY, ACT_CREATE, ACT_SWAP, ACT_SET, ACT_CLEAR, ACT_PLUS,
+    ACT_MINUS, ACT_LET, ACT_BEEP
 };
 
 /* C64 games have no AUTOx: PAUSE comes straight after DROPALL. */
 static const uchar act_map_c64[] = {
-	ACT_INVEN, ACT_DESC, ACT_QUIT, ACT_END, ACT_DONE, ACT_OK, ACT_ANYKEY,
-	ACT_SAVE, ACT_LOAD, ACT_TURNS, ACT_SCORE, ACT_CLS, ACT_DROPALL,
-	ACT_PAUSE, ACT_PAPER, ACT_INK, ACT_BORDER, ACT_GOTO, ACT_MESSAGE,
-	ACT_REMOVE, ACT_GET, ACT_DROP, ACT_WEAR, ACT_DESTROY, ACT_CREATE,
-	ACT_SWAP, ACT_PLACE, ACT_SET, ACT_CLEAR, ACT_PLUS, ACT_MINUS, ACT_LET,
-	ACT_BEEP
+    ACT_INVEN, ACT_DESC, ACT_QUIT, ACT_END, ACT_DONE, ACT_OK, ACT_ANYKEY,
+    ACT_SAVE, ACT_LOAD, ACT_TURNS, ACT_SCORE, ACT_CLS, ACT_DROPALL,
+    ACT_PAUSE, ACT_PAPER, ACT_INK, ACT_BORDER, ACT_GOTO, ACT_MESSAGE,
+    ACT_REMOVE, ACT_GET, ACT_DROP, ACT_WEAR, ACT_DESTROY, ACT_CREATE,
+    ACT_SWAP, ACT_PLACE, ACT_SET, ACT_CLEAR, ACT_PLUS, ACT_MINUS, ACT_LET,
+    ACT_BEEP
 };
 
 /* The action a database byte stands for, or ACT_COUNT if none. */
 static int act_opcode(uchar code)
 {
-	if (dbver == 0)
-		return code < sizeof act_map_early ? act_map_early[code] : ACT_COUNT;
-	if (dbver < 10)
-		return code < sizeof act_map_c64 ? act_map_c64[code] : ACT_COUNT;
-	return code < ACT_COUNT ? code : ACT_COUNT;
+    if (dbver == 0)
+	return code < sizeof act_map_early ? act_map_early[code] : ACT_COUNT;
+    if (dbver < 10)
+	return code < sizeof act_map_c64 ? act_map_c64[code] : ACT_COUNT;
+    return code < ACT_COUNT ? code : ACT_COUNT;
 }
 
 /* The system messages that the actions print, which later games number
  * from 23 rather than 20 and from 21 rather than 19. */
 enum {
-	SM_NOT_WORN,		/* REMOVE something not worn */
-	SM_HANDS_FULL,		/* GET or REMOVE with too much carried */
-	SM_ALREADY_HAVE,	/* GET something carried */
-	SM_NOT_HERE,		/* GET something not here */
-	SM_DONT_HAVE,		/* DROP or WEAR something not carried */
-	SM_ALREADY_WORN,	/* GET something worn */
-	SM_SCORE,		/* SCORE: "You have scored " */
-	SM_COUNT
+    SM_NOT_WORN,		/* REMOVE something not worn */
+    SM_HANDS_FULL,		/* GET or REMOVE with too much carried */
+    SM_ALREADY_HAVE,	/* GET something carried */
+    SM_NOT_HERE,		/* GET something not here */
+    SM_DONT_HAVE,		/* DROP or WEAR something not carried */
+    SM_ALREADY_WORN,	/* GET something worn */
+    SM_SCORE,		/* SCORE: "You have scored " */
+    SM_COUNT
 };
 
 static const uchar sm_early[SM_COUNT] = { 20, 21, 22, 23, 25, 26, 19 };
@@ -78,7 +78,7 @@ static const uchar sm_later[SM_COUNT] = { 23, 24, 25, 26, 28, 29, 21 };
 
 static void sysmess_id(int id)
 {
-	sysmess(dbver ? sm_later[id] : sm_early[id]);
+    sysmess(dbver ? sm_later[id] : sm_early[id]);
 }
 
 /* GET, DROP, WEAR and REMOVE, and their AUTOx forms. NO_OBJECT is what
@@ -88,37 +88,37 @@ static void sysmess_id(int id)
 
 static uchar do_get(uchar obj)
 {
-	uchar done = 1;
+    uchar done = 1;
 
-	if (obj == NO_OBJECT)			sysmess(8);
-	else if (objpos[obj] == LOC_CARRIED)	sysmess_id(SM_ALREADY_HAVE);
-	else if (objpos[obj] == LOC_WORN)	sysmess_id(SM_ALREADY_WORN);
-	else if (objpos[obj] != CURLOC)		sysmess_id(SM_NOT_HERE);
-	else if (maxcar1 == NUMCAR)		sysmess_id(SM_HANDS_FULL);
-	else
-	{
-		objpos[obj] = LOC_CARRIED;
-		NUMCAR++;
-		done = 0;
-	}
-	opch32('\n');
-	return done;
+    if (obj == NO_OBJECT)			sysmess(8);
+    else if (objpos[obj] == LOC_CARRIED)	sysmess_id(SM_ALREADY_HAVE);
+    else if (objpos[obj] == LOC_WORN)	sysmess_id(SM_ALREADY_WORN);
+    else if (objpos[obj] != CURLOC)		sysmess_id(SM_NOT_HERE);
+    else if (maxcar1 == NUMCAR)		sysmess_id(SM_HANDS_FULL);
+    else
+    {
+	objpos[obj] = LOC_CARRIED;
+	NUMCAR++;
+	done = 0;
+    }
+    opch32('\n');
+    return done;
 }
 
 static uchar do_drop(uchar obj)
 {
-	uchar done = 1;
+    uchar done = 1;
 
-	if (obj == NO_OBJECT)			sysmess(8);
-	else if (!is_carried_or_worn(obj))	sysmess_id(SM_DONT_HAVE);
-	else
-	{
-		objpos[obj] = CURLOC;
-		NUMCAR--;
-		done = 0;
-	}
-	opch32('\n');
-	return done;
+    if (obj == NO_OBJECT)			sysmess(8);
+    else if (!is_carried_or_worn(obj))	sysmess_id(SM_DONT_HAVE);
+    else
+    {
+	objpos[obj] = CURLOC;
+	NUMCAR--;
+	done = 0;
+    }
+    opch32('\n');
+    return done;
 }
 
 /* WEAR and REMOVE in a database always name an object, but AUTOW and
@@ -126,35 +126,35 @@ static uchar do_drop(uchar obj)
  * (It used to read objpos[255], past the end.) */
 static uchar do_wear(uchar obj)
 {
-	uchar done = 1;
+    uchar done = 1;
 
-	if (obj == NO_OBJECT)			sysmess(8);
-	else if (objpos[obj] != LOC_CARRIED)	sysmess_id(SM_DONT_HAVE);
-	else
-	{
-		objpos[obj] = LOC_WORN;
-		NUMCAR--;
-		done = 0;
-	}
-	opch32('\n');
-	return done;
+    if (obj == NO_OBJECT)			sysmess(8);
+    else if (objpos[obj] != LOC_CARRIED)	sysmess_id(SM_DONT_HAVE);
+    else
+    {
+	objpos[obj] = LOC_WORN;
+	NUMCAR--;
+	done = 0;
+    }
+    opch32('\n');
+    return done;
 }
 
 static uchar do_remove(uchar obj)
 {
-	uchar done = 1;
+    uchar done = 1;
 
-	if (obj == NO_OBJECT)			sysmess(8);
-	else if (objpos[obj] != LOC_WORN)	sysmess_id(SM_NOT_WORN);
-	else if (maxcar1 == NUMCAR)		sysmess_id(SM_HANDS_FULL);
-	else
-	{
-		objpos[obj] = LOC_CARRIED;
-		NUMCAR++;
-		done = 0;
-	}
-	opch32('\n');
-	return done;
+    if (obj == NO_OBJECT)			sysmess(8);
+    else if (objpos[obj] != LOC_WORN)	sysmess_id(SM_NOT_WORN);
+    else if (maxcar1 == NUMCAR)		sysmess_id(SM_HANDS_FULL);
+    else
+    {
+	objpos[obj] = LOC_CARRIED;
+	NUMCAR++;
+	done = 0;
+    }
+    opch32('\n');
+    return done;
 }
 
 /* Conditions have been met; execute the actions */
@@ -164,369 +164,369 @@ uchar runact(ushort ccond,uchar noun)
     int act;
 
     while (zmem(ccond) != 0xFF && !cdone)
-      {
-      act = act_opcode(zmem(ccond));
-      switch(act)
-        {
-        case ACT_INVEN:
-          nout=0;
-	  opch32('\n');
-          sysmess(9);
-          opch32('\n');
-          for (n=0;n<nobj;n++)
-            {
-            if (objpos[n]==LOC_CARRIED)
-              {
-              oneitem(objtab,n);
-              opch32('\n');
-              nout++;
-              }
-            if (objpos[n]==LOC_WORN)
-              {
-              oneitem(objtab,n);
-              sysmess(10);
-              opch32('\n');
-              nout++;
-              }
-            }
-            if (nout==0) sysmess(11);
-            opch32('\n');
-          break;
-        case ACT_DESC:
-          cdone=2;
-          break;
-        case ACT_QUIT:
-          sysmess(12);
-          if (yesno()=='N') cdone=1;
-	  break;
+    {
+	act = act_opcode(zmem(ccond));
+	switch(act)
+	{
+	case ACT_INVEN:
+	    nout=0;
+	    opch32('\n');
+	    sysmess(9);
+	    opch32('\n');
+	    for (n=0;n<nobj;n++)
+	    {
+		if (objpos[n]==LOC_CARRIED)
+		{
+		    oneitem(objtab,n);
+		    opch32('\n');
+		    nout++;
+		}
+		if (objpos[n]==LOC_WORN)
+		{
+		    oneitem(objtab,n);
+		    sysmess(10);
+		    opch32('\n');
+		    nout++;
+		}
+	    }
+	    if (nout==0) sysmess(11);
+	    opch32('\n');
+	    break;
+	case ACT_DESC:
+	    cdone=2;
+	    break;
+	case ACT_QUIT:
+	    sysmess(12);
+	    if (yesno()=='N') cdone=1;
+	    break;
 	case ACT_END:
-	  cdone=3;
-	  break;
+	    cdone=3;
+	    break;
 	case ACT_DONE:
-	  cdone=1;
-	  break;
+	    cdone=1;
+	    break;
 	case ACT_OK:
-	  cdone=1;
-	  sysmess(15);
-	  opch32('\n');
-	  break;
-        case ACT_ANYKEY:
-          if (sysmess_has_letters(16))
-            sysmess(16);
-          getch();
-          opch32('\n');
-          break;
-        case ACT_SAVE:
-          savegame();
-          cdone=2;
-          break;
-        case ACT_LOAD:
-          loadgame();
-          cdone=2;
-          break;
-        case ACT_TURNS:
-	  sysmess(17);
-	  dec32(TURNLO+(256*TURNHI));
-	  /* Separate the count from the " turn(s)" message. In dbver>0 games
+	    cdone=1;
+	    sysmess(15);
+	    opch32('\n');
+	    break;
+	case ACT_ANYKEY:
+	    if (sysmess_has_letters(16))
+		sysmess(16);
+	    getch();
+	    opch32('\n');
+	    break;
+	case ACT_SAVE:
+	    savegame();
+	    cdone=2;
+	    break;
+	case ACT_LOAD:
+	    loadgame();
+	    cdone=2;
+	    break;
+	case ACT_TURNS:
+	    sysmess(17);
+	    dec32(TURNLO+(256*TURNHI));
+	    /* Separate the count from the " turn(s)" message. In dbver>0 games
 	   * that message is printed via oneitem(), which resets xpos to 0, so
 	   * its own leading space is swallowed by the reformatter's "no space at
 	   * the start of a line" rule; emit one explicitly. Duplicate spaces are
 	   * collapsed, so this is harmless when the message has its own. */
-	  opch32(' ');
-	  sysmess(18);
-	  if (TURNLO+(256*TURNHI) !=1)
-	  {
-	  	if(dbver > 0)
-	  		sysmess(19);
-	  	else	opch32('s');
-	  }
-	  if (dbver > 0)
-	  	sysmess(20);
-	  else	opch32('.');
-	  opch32('\n');
-	  break;
+	    opch32(' ');
+	    sysmess(18);
+	    if (TURNLO+(256*TURNHI) !=1)
+	    {
+		if(dbver > 0)
+		    sysmess(19);
+		else	opch32('s');
+	    }
+	    if (dbver > 0)
+		sysmess(20);
+	    else	opch32('.');
+	    opch32('\n');
+	    break;
 	case ACT_SCORE:
-  	  sysmess_id(SM_SCORE);
-  	  dec32(flags[30]);
-	  opch32(' ');	/* separator before " point(s)" - see TURNS above */
-  	  if(dbver > 0)
-  	        sysmess(22);
-  	  else	opch32('.');
-  	  opch32('\n');
-	  break;
+	    sysmess_id(SM_SCORE);
+	    dec32(flags[30]);
+	    opch32(' ');	/* separator before " point(s)" - see TURNS above */
+	    if(dbver > 0)
+		sysmess(22);
+	    else	opch32('.');
+	    opch32('\n');
+	    break;
 	case ACT_CLS:
-	  clrscr();
-	  break;
+	    clrscr();
+	    break;
 	case ACT_DROPALL: /* (note: not a true DROP ALL) */
-	  for (cobj=0;cobj<nobj;cobj++)
-	  	if (is_carried_or_worn(cobj))
-                	objpos[cobj]=CURLOC; 
-          NUMCAR=0;
-          opch32('\n'); 
-	  break;
+	    for (cobj=0;cobj<nobj;cobj++)
+		if (is_carried_or_worn(cobj))
+		    objpos[cobj]=CURLOC;
+	    NUMCAR=0;
+	    opch32('\n');
+	    break;
 	case ACT_AUTOG:
-	  cdone = do_get(autobj(noun));
-	  break;
+	    cdone = do_get(autobj(noun));
+	    break;
 	case ACT_AUTOD:
-	  cdone = do_drop(autobj(noun));
-	  break;
+	    cdone = do_drop(autobj(noun));
+	    break;
 	case ACT_AUTOW:
-          if (noun < 200) { sysmess(8); cdone = 1; break; } /* v0.5 */
-	  cdone = do_wear(autobj(noun));
-	  break;
+	    if (noun < 200) { sysmess(8); cdone = 1; break; } /* v0.5 */
+	    cdone = do_wear(autobj(noun));
+	    break;
 	case ACT_AUTOR:
-          if (noun < 200) { sysmess(8); cdone = 1; break; } /* v0.5 */
-	  cdone = do_remove(autobj(noun));
-	  break;
-        case ACT_PAUSE: /* and extra functions */
-          n=zmem(++ccond);
-          if ((dbver > 0) && (flags[28]<0x17))
-          {
-	        uchar ybrk=1;
-	        switch(flags[28])
-          	{
+	    if (noun < 200) { sysmess(8); cdone = 1; break; } /* v0.5 */
+	    cdone = do_remove(autobj(noun));
+	    break;
+	case ACT_PAUSE: /* and extra functions */
+	    n=zmem(++ccond);
+	    if ((dbver > 0) && (flags[28]<0x17))
+	    {
+		uchar ybrk=1;
+		switch(flags[28])
+		{
 /* The following subfunctions of PAUSE cannot be implemented on this style
   of text-based terminal, or deliberately are no-ops. */
 
-  			case 1: case 2: case 3: case 5: case 6:
-  			        /* Sound effects... */
-  			case 16: case 17: case 18:
-  				/* Set the keyboard click */
-  			case 4: /* Make the screen flicker */
-			case 19: /* Graphics on/off */
-			case 20: /* No-op */
-			break;
-			
+		case 1: case 2: case 3: case 5: case 6:
+				/* Sound effects... */
+		case 16: case 17: case 18:
+				/* Set the keyboard click */
+		case 4: /* Make the screen flicker */
+		case 19: /* Graphics on/off */
+		case 20: /* No-op */
+		    break;
+
 /* Subfunctions which can be implemented */
 
-			case 7: /* Select font 1 */
-			case 8: /* Select font 2 */
-			select_font(flags[28]);
-			break;
+		case 7: /* Select font 1 */
+		case 8: /* Select font 2 */
+		    select_font(flags[28]);
+		    break;
 
-			case 9:
-			clrscr();  /* Clear screen impressively */
-			break;
-			case 10: /* Set the "you can also see" message */
-			if (n<nsys) alsosee=n;
-			break;
-			case 11: /* Set maxcar1 */
-			maxcar1=n;
-			break;
-			case 12: /* Restart the game */
-			alsosee=1;
-			fileid=255;
-			maxcar1=maxcar;
-			cdone=3;	/* End game */
-			estop=1;	/* Emergency stop */
-			break;
-			case 13: /* Reboot the Spectrum */
-			glk_put_string("\n\nGame terminated.\n");
-			glk_exit();
-			case 14:  /* Increase number of portable objects */
-			if ((255-n) >= maxcar1) maxcar1+=n;
-			else maxcar1=255;
-			break;
-			case 15:  /* Decrease number of portable objects */
-			if (maxcar1<n) maxcar1=0;
-			else maxcar1-=n;
-			break;
-			case 21: /* RAMsave & RAMload */
-			if (n==50) /* RAMload */
-			{
-			  if (ramsaved)
+		case 9:
+		    clrscr();  /* Clear screen impressively */
+		    break;
+		case 10: /* Set the "you can also see" message */
+		    if (n<nsys) alsosee=n;
+		    break;
+		case 11: /* Set maxcar1 */
+		    maxcar1=n;
+		    break;
+		case 12: /* Restart the game */
+		    alsosee=1;
+		    fileid=255;
+		    maxcar1=maxcar;
+		    cdone=3;	/* End game */
+		    estop=1;	/* Emergency stop */
+		    break;
+		case 13: /* Reboot the Spectrum */
+		    glk_put_string("\n\nGame terminated.\n");
+		    glk_exit();
+		case 14:  /* Increase number of portable objects */
+		    if ((255-n) >= maxcar1) maxcar1+=n;
+		    else maxcar1=255;
+		    break;
+		case 15:  /* Decrease number of portable objects */
+		    if (maxcar1<n) maxcar1=0;
+		    else maxcar1-=n;
+		    break;
+		case 21: /* RAMsave & RAMload */
+		    if (n==50) /* RAMload */
+		    {
+			if (ramsaved)
 			    unpack_state(ramsave);
-			}
-			else	/* RAMsave */
-			{
-			  ramsaved = 1;
-			  pack_state(ramsave);
-			}
-			break;
+		    }
+		    else	/* RAMsave */
+		    {
+			ramsaved = 1;
+			pack_state(ramsave);
+		    }
+		    break;
 
-			case 22: /* Change identity byte in save file */
-			fileid=n;
-			break;
-			
-			default: /* Cases 0, 23, 24 */
-			ybrk = 0;
-			break;	 /* Pretend it's a normal pause */
-	        }
-	        flags[28]=0;
-	        if(ybrk) break;
-	  }
-          if (n>0) n--;
-          n=n/50;
-          n++;
-          do_pause((glui32)n * 1000);
-          break;
+		case 22: /* Change identity byte in save file */
+		    fileid=n;
+		    break;
+
+		default: /* Cases 0, 23, 24 */
+		    ybrk = 0;
+		    break;	 /* Pretend it's a normal pause */
+		}
+		flags[28]=0;
+		if(ybrk) break;
+	    }
+	    if (n>0) n--;
+	    n=n/50;
+	    n++;
+	    do_pause((glui32)n * 1000);
+	    break;
 	case ACT_INK:
-	  if (arch == ARCH_CPC) ++ccond;	/* On CPCs, INK has 2 parameters */
-	  /* fall through */
-        case ACT_PAPER:
-        case ACT_BORDER: 	/* Ignore. */
-	  ++ccond;	/* (v0.5 Skip parameter byte!) */ 
-          break;    
-        case ACT_GOTO:
-          CURLOC=zmem(++ccond);
-          break;
-        case ACT_MESSAGE:
-          message(zmem(++ccond));
-          opch32('\n');
-          break;
-        case ACT_REMOVE:
-          cdone = do_remove(zmem(++ccond));
-          break;
-        case ACT_GET:
-          cdone = do_get(zmem(++ccond));
-          break;
-        case ACT_DROP:
-          cdone = do_drop(zmem(++ccond));
-          break;
-        case ACT_WEAR:
-          cdone = do_wear(zmem(++ccond));
-          break;
-        case ACT_DESTROY:
-          cobj=zmem(++ccond);
-          if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
-          objpos[cobj]=LOC_DESTROYED;
-          break;
-        case ACT_CREATE:
-          cobj=zmem(++ccond);
-          objpos[cobj]=CURLOC;
-          break;
-        case ACT_SWAP:
-          cobj=zmem(++ccond);
-          nout=zmem(++ccond);
-          n=objpos[cobj];
-          objpos[cobj]=objpos[nout];
-          objpos[nout]=n;
-          break;
-        case ACT_PLACE:
-          cobj=zmem(++ccond);
-          nout=zmem(++ccond);
-          if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
-          objpos[cobj]=nout;
-          break;
-        case ACT_SET:
-          flags[zmem(++ccond)]=0xFF;
-          break;
-        case ACT_CLEAR:
-          flags[zmem(++ccond)]=0;
-          break;
-        case ACT_PLUS:
-          n=zmem(++ccond);
-          flags[n]+=zmem(++ccond);
-          break;
-        case ACT_MINUS:
-          n=zmem(++ccond);
-          flags[n]-=zmem(++ccond);
-          break;
-        case ACT_LET:
-          n=zmem(++ccond);
-          flags[n]=zmem(++ccond);
-          break;
+	    if (arch == ARCH_CPC) ++ccond;	/* On CPCs, INK has 2 parameters */
+	    /* fall through */
+	case ACT_PAPER:
+	case ACT_BORDER: 	/* Ignore. */
+	    ++ccond;	/* (v0.5 Skip parameter byte!) */
+	    break;
+	case ACT_GOTO:
+	    CURLOC=zmem(++ccond);
+	    break;
+	case ACT_MESSAGE:
+	    message(zmem(++ccond));
+	    opch32('\n');
+	    break;
+	case ACT_REMOVE:
+	    cdone = do_remove(zmem(++ccond));
+	    break;
+	case ACT_GET:
+	    cdone = do_get(zmem(++ccond));
+	    break;
+	case ACT_DROP:
+	    cdone = do_drop(zmem(++ccond));
+	    break;
+	case ACT_WEAR:
+	    cdone = do_wear(zmem(++ccond));
+	    break;
+	case ACT_DESTROY:
+	    cobj=zmem(++ccond);
+	    if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
+	    objpos[cobj]=LOC_DESTROYED;
+	    break;
+	case ACT_CREATE:
+	    cobj=zmem(++ccond);
+	    objpos[cobj]=CURLOC;
+	    break;
+	case ACT_SWAP:
+	    cobj=zmem(++ccond);
+	    nout=zmem(++ccond);
+	    n=objpos[cobj];
+	    objpos[cobj]=objpos[nout];
+	    objpos[nout]=n;
+	    break;
+	case ACT_PLACE:
+	    cobj=zmem(++ccond);
+	    nout=zmem(++ccond);
+	    if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
+	    objpos[cobj]=nout;
+	    break;
+	case ACT_SET:
+	    flags[zmem(++ccond)]=0xFF;
+	    break;
+	case ACT_CLEAR:
+	    flags[zmem(++ccond)]=0;
+	    break;
+	case ACT_PLUS:
+	    n=zmem(++ccond);
+	    flags[n]+=zmem(++ccond);
+	    break;
+	case ACT_MINUS:
+	    n=zmem(++ccond);
+	    flags[n]-=zmem(++ccond);
+	    break;
+	case ACT_LET:
+	    n=zmem(++ccond);
+	    flags[n]=zmem(++ccond);
+	    break;
 	case ACT_BEEP:
-        {
-          uchar bdur = zmem(++ccond);	/* note duration, in centiseconds */
-          uchar bpitch = zmem(++ccond);	/* note pitch */
+	{
+	    uchar bdur = zmem(++ccond);	/* note duration, in centiseconds */
+	    uchar bpitch = zmem(++ccond);	/* note pitch */
 #ifdef SPATTERLIGHT
-          /* Play the actual ZX Spectrum tone. The sound system queues each
+	    /* Play the actual ZX Spectrum tone. The sound system queues each
            * note to start when the previous one ends, so the interpreter
            * does not have to block to preserve a tune's rhythm. */
-          win_beep_spectrum(bpitch, bdur);
+	    win_beep_spectrum(bpitch, bdur);
 #else
-          (void)bpitch;	/* the terminal bell has one pitch */
-          fputc(7, stderr);
-          fflush(stderr);
+	    (void)bpitch;	/* the terminal bell has one pitch */
+	    fputc(7, stderr);
+	    fflush(stderr);
 #endif
 #ifndef SPATTERLIGHT
-          /* Hold for the note's real length so a tune keeps its rhythm (and the
+	    /* Hold for the note's real length so a tune keeps its rhythm (and the
            * synthesised tone has time to play). The old code rounded every note
            * up to a whole second, so the 15-note intro tune in Bored of the
            * Rings dragged on for 15s instead of ~2.4s. */
-          do_pause((glui32)bdur * 10);
+	    do_pause((glui32)bdur * 10);
 #endif
-          break;
-        }
-        default:
-          fprintf(stderr,"Invalid action %d\n",zmem(ccond));
-        }
-      ++ccond;
-      }
-      return(cdone);
+	    break;
+	}
+	default:
+	    fprintf(stderr,"Invalid action %d\n",zmem(ccond));
+	}
+	++ccond;
+    }
+    return(cdone);
 }
 
 
-uchar condtrue(ushort ccond) 
+uchar condtrue(ushort ccond)
 {
     uchar cond,ctrue=1,cobj,n;
 
     cond=zmem(ccond);  /* Condition byte */
 
     while ((cond != 0xFF) && ctrue)  /* If ctrue = 0, condition invalid */
-      {
-      switch(cond)
-        {
-        case 0:   /* AT */
-          ctrue=(zmem(++ccond)==CURLOC);
-          break; 
-        case 1:   /* NOTAT */
-          ctrue=(zmem(++ccond)!=CURLOC);
-          break; 
-        case 2:   /* ATGT */
-          ctrue=(zmem(++ccond) <CURLOC); 
-          break;                      
-        case 3:   /* ATLT */
-          ctrue=(zmem(++ccond)> CURLOC);
-          break;                      
-        case 4:   /* PRESENT */
-          cobj=zmem(++ccond);
-          ctrue=present(cobj);
-          break;                      
-        case 5:   /* ABSENT */
-          cobj=zmem(++ccond);
-          ctrue=(!present(cobj));
-          break;                      
-        case 6:   /* WORN */
-          ctrue=(objpos[zmem(++ccond)]==LOC_WORN);
-          break;                      
-        case 7:   /* NOTWORN */
-          ctrue=(objpos[zmem(++ccond)]!=LOC_WORN); 
-          break;                      
-        case 8:   /* CARRIED */
-          ctrue=(objpos[zmem(++ccond)]==LOC_CARRIED); 
-          break;                      
-        case 9:   /* NOTCARR */
-          ctrue=(objpos[zmem(++ccond)]!=LOC_CARRIED);
-          break;                      
-        case 10:  /* CHANCE */
-          ctrue=((erkyrath_random () % 100) < (zmem(++ccond)));
-          break;                      
-        case 11:  /* ZERO */
-          ctrue=(flags[zmem(++ccond)]==0);
-          break;                      
-        case 12:  /* NOTZERO */
-	  ctrue=(flags[zmem(++ccond)]);
-          break;                      
-        case 13:  /* EQ */
-          n=zmem(++ccond);
-          ctrue=(flags[n] == zmem(++ccond));
-          break;                      
-        case 14:  /* GT */
-          n=zmem(++ccond);
-          ctrue=(flags[n] > zmem(++ccond));
-          break;                      
-        case 15:  /* LT */
-          n=zmem(++ccond);
-          ctrue=(flags[n] < zmem(++ccond));
-          break;                      
-        default:
-          fprintf(stderr,"Unknown condition %d in table\n",zmem(ccond));
-          ctrue=0;
-        }
-      cond=zmem(++ccond);
-      } 
+    {
+	switch(cond)
+	{
+	case 0:   /* AT */
+	    ctrue=(zmem(++ccond)==CURLOC);
+	    break;
+	case 1:   /* NOTAT */
+	    ctrue=(zmem(++ccond)!=CURLOC);
+	    break;
+	case 2:   /* ATGT */
+	    ctrue=(zmem(++ccond) <CURLOC);
+	    break;
+	case 3:   /* ATLT */
+	    ctrue=(zmem(++ccond)> CURLOC);
+	    break;
+	case 4:   /* PRESENT */
+	    cobj=zmem(++ccond);
+	    ctrue=present(cobj);
+	    break;
+	case 5:   /* ABSENT */
+	    cobj=zmem(++ccond);
+	    ctrue=(!present(cobj));
+	    break;
+	case 6:   /* WORN */
+	    ctrue=(objpos[zmem(++ccond)]==LOC_WORN);
+	    break;
+	case 7:   /* NOTWORN */
+	    ctrue=(objpos[zmem(++ccond)]!=LOC_WORN);
+	    break;
+	case 8:   /* CARRIED */
+	    ctrue=(objpos[zmem(++ccond)]==LOC_CARRIED);
+	    break;
+	case 9:   /* NOTCARR */
+	    ctrue=(objpos[zmem(++ccond)]!=LOC_CARRIED);
+	    break;
+	case 10:  /* CHANCE */
+	    ctrue=((erkyrath_random () % 100) < (zmem(++ccond)));
+	    break;
+	case 11:  /* ZERO */
+	    ctrue=(flags[zmem(++ccond)]==0);
+	    break;
+	case 12:  /* NOTZERO */
+	    ctrue=(flags[zmem(++ccond)]);
+	    break;
+	case 13:  /* EQ */
+	    n=zmem(++ccond);
+	    ctrue=(flags[n] == zmem(++ccond));
+	    break;
+	case 14:  /* GT */
+	    n=zmem(++ccond);
+	    ctrue=(flags[n] > zmem(++ccond));
+	    break;
+	case 15:  /* LT */
+	    n=zmem(++ccond);
+	    ctrue=(flags[n] < zmem(++ccond));
+	    break;
+	default:
+	    fprintf(stderr,"Unknown condition %d in table\n",zmem(ccond));
+	    ctrue=0;
+	}
+	cond=zmem(++ccond);
+    }
     return(ctrue);
 }
 

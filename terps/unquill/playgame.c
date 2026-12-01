@@ -37,11 +37,11 @@ static uchar matchword(char **wordbeg);
 #define MAX_UNDOS 64
 
 typedef struct UndoState {
-	uchar flags[NFLAGS];
-	uchar objpos[NOBJPOS];
-	uchar maxcar1;
-	uchar alsosee;
-	uchar fileid;
+    uchar flags[NFLAGS];
+    uchar objpos[NOBJPOS];
+    uchar maxcar1;
+    uchar alsosee;
+    uchar fileid;
 } UndoState;
 
 /* A ring of the last MAX_UNDOS snapshots: undo_count of them, the newest
@@ -54,16 +54,16 @@ static int just_undid = 0;		/* suppress the snapshot after an undo */
 /* The newest snapshot. */
 static const UndoState *undo_newest(void)
 {
-	return &undos[(undo_next + MAX_UNDOS - 1) % MAX_UNDOS];
+    return &undos[(undo_next + MAX_UNDOS - 1) % MAX_UNDOS];
 }
 
 static void apply_undo(const UndoState *s)
 {
-	memcpy(flags,  s->flags,  NFLAGS);
-	memcpy(objpos, s->objpos, NOBJPOS);
-	maxcar1 = s->maxcar1;
-	alsosee = s->alsosee;
-	fileid  = s->fileid;
+    memcpy(flags,  s->flags,  NFLAGS);
+    memcpy(objpos, s->objpos, NOBJPOS);
+    maxcar1 = s->maxcar1;
+    alsosee = s->alsosee;
+    fileid  = s->fileid;
 }
 
 /* Push the current state onto the undo ring, overwriting the oldest once it
@@ -72,23 +72,23 @@ static void apply_undo(const UndoState *s)
  * re-saving. */
 static void save_undo(void)
 {
-	UndoState *s;
+    UndoState *s;
 
-	if (just_undid)
-	{
-		just_undid = 0;
-		return;
-	}
+    if (just_undid)
+    {
+	just_undid = 0;
+	return;
+    }
 
-	s = &undos[undo_next];
-	memcpy(s->flags,  flags,  NFLAGS);
-	memcpy(s->objpos, objpos, NOBJPOS);
-	s->maxcar1 = maxcar1;
-	s->alsosee = alsosee;
-	s->fileid  = fileid;
-	undo_next = (undo_next + 1) % MAX_UNDOS;
-	if (undo_count < MAX_UNDOS)
-		undo_count++;
+    s = &undos[undo_next];
+    memcpy(s->flags,  flags,  NFLAGS);
+    memcpy(s->objpos, objpos, NOBJPOS);
+    s->maxcar1 = maxcar1;
+    s->alsosee = alsosee;
+    s->fileid  = fileid;
+    undo_next = (undo_next + 1) % MAX_UNDOS;
+    if (undo_count < MAX_UNDOS)
+	undo_count++;
 }
 
 /* Restore the state from before the previous command. Returns 1 if a move was
@@ -97,32 +97,32 @@ static uchar restore_undo(void)
 {
 	/* The newest snapshot is the one taken at this prompt (the live state);
 	 * the one before it is the state to roll back to. */
-	if (undo_count < 2)
-	{
-		glk_printf("\nYou can't undo any further.\n");
-		return 0;
-	}
+    if (undo_count < 2)
+    {
+	glk_printf("\nYou can't undo any further.\n");
+	return 0;
+    }
 
-	undo_next = (undo_next + MAX_UNDOS - 1) % MAX_UNDOS;
-	undo_count--;
+    undo_next = (undo_next + MAX_UNDOS - 1) % MAX_UNDOS;
+    undo_count--;
 
-	apply_undo(undo_newest());
-	just_undid = 1;
-	glk_printf("\nMove undone.\n");
-	return 1;
+    apply_undo(undo_newest());
+    just_undid = 1;
+    glk_printf("\nMove undone.\n");
+    return 1;
 }
 
 /* Case-insensitively match word (which must be lower-case) at the front of
  * line; return the position just past it on success, or NULL. */
 static const char *match_word(const char *line, const char *word)
 {
-	while (*word)
-	{
-		if (tolower((uchar)*line) != *word) return NULL;
-		line++;
-		word++;
-	}
-	return line;
+    while (*word)
+    {
+	if (tolower((uchar)*line) != *word) return NULL;
+	line++;
+	word++;
+    }
+    return line;
 }
 
 /* The interpreter-level meta-commands. These are recognised during play by
@@ -136,15 +136,15 @@ enum { META_NONE, META_UNDO, META_RESTORE, META_SAVE,
  * listing. A word with no help line is another name for the one before it,
  * and the listing shows it in brackets. */
 static const struct { const char *name; int id; const char *help; } meta_words[] = {
-	{ "undo",       META_UNDO,       "undo the last move" },
-	{ "save",       META_SAVE,       "save your position to a file" },
-	{ "restore",    META_RESTORE,    "restore a saved position" },
-	{ "restart",    META_RESTART,    "start the game again from the beginning" },
-	{ "quit",       META_QUIT,       "stop playing" },
-	{ "transcript", META_TRANSCRIPT, "start/stop recording a transcript" },
-	{ "script",     META_TRANSCRIPT, NULL },
-	{ "help",       META_HELP,       "show this list" },
-	{ "commands",   META_HELP,       NULL },
+    { "undo",       META_UNDO,       "undo the last move" },
+    { "save",       META_SAVE,       "save your position to a file" },
+    { "restore",    META_RESTORE,    "restore a saved position" },
+    { "restart",    META_RESTART,    "start the game again from the beginning" },
+    { "quit",       META_QUIT,       "stop playing" },
+    { "transcript", META_TRANSCRIPT, "start/stop recording a transcript" },
+    { "script",     META_TRANSCRIPT, NULL },
+    { "help",       META_HELP,       "show this list" },
+    { "commands",   META_HELP,       NULL },
 };
 #define NMETA (sizeof meta_words / sizeof meta_words[0])
 
@@ -156,38 +156,38 @@ static const struct { const char *name; int id; const char *help; } meta_words[]
  * is accepted too. */
 static int meta_command(const char *line, int allow_bare)
 {
-	size_t k;
+    size_t k;
 
-	while (*line == ' ' || *line == '\t') line++;
-	if (*line == '#') line++;
-	else if (!allow_bare) return META_NONE;
+    while (*line == ' ' || *line == '\t') line++;
+    if (*line == '#') line++;
+    else if (!allow_bare) return META_NONE;
 
-	for (k = 0; k < NMETA; k++)
-	{
-		const char *rest = match_word(line, meta_words[k].name);
-		if (!rest) continue;
-		while (*rest == ' ' || *rest == '\t'
-		|| *rest == '\r' || *rest == '\n') rest++;
-		if (*rest == '\0') return meta_words[k].id;
-	}
-	return META_NONE;
+    for (k = 0; k < NMETA; k++)
+    {
+	const char *rest = match_word(line, meta_words[k].name);
+	if (!rest) continue;
+	while (*rest == ' ' || *rest == '\t'
+	       || *rest == '\r' || *rest == '\n') rest++;
+	if (*rest == '\0') return meta_words[k].id;
+    }
+    return META_NONE;
 }
 
 /* Print the list of available meta-commands (the #help command). */
 static void print_meta_help(void)
 {
-	size_t k;
+    size_t k;
 
-	glk_printf("\nInterpreter commands (type with the '#'):\n");
-	for (k = 0; k < NMETA; k++)
-	{
-		if (!meta_words[k].help)
-			continue;
-		glk_printf("  #%-10s %s", meta_words[k].name, meta_words[k].help);
-		if (k + 1 < NMETA && !meta_words[k + 1].help)
-			glk_printf(" (#%s)", meta_words[k + 1].name);
-		glk_printf("\n");
-	}
+    glk_printf("\nInterpreter commands (type with the '#'):\n");
+    for (k = 0; k < NMETA; k++)
+    {
+	if (!meta_words[k].help)
+	    continue;
+	glk_printf("  #%-10s %s", meta_words[k].name, meta_words[k].help);
+	if (k + 1 < NMETA && !meta_words[k + 1].help)
+	    glk_printf(" (#%s)", meta_words[k + 1].name);
+	glk_printf("\n");
+    }
 }
 
 /* Read a line of input. A line that starts with '*' is one of the old
@@ -195,19 +195,19 @@ static void print_meta_help(void)
  * flags and *O the object positions. */
 static void read_line(char *buf, int cap)
 {
-	int n;
+    int n;
 
+    myreadline(buf, cap);
+    while (buf[0] == '*')
+    {
+	if (buf[1] == 'F')
+	    for (n = 0; n < NFLAGS - 1; n++)
+		glk_printf(" F%3.3d:%3.3d ", n, flags[n]);
+	if (buf[1] == 'O')
+	    for (n = 0; n < NOBJPOS; n++)
+		glk_printf(" O%3.3d:%3.3d ", n, objpos[n]);
 	myreadline(buf, cap);
-	while (buf[0] == '*')
-	{
-		if (buf[1] == 'F')
-			for (n = 0; n < NFLAGS - 1; n++)
-				glk_printf(" F%3.3d:%3.3d ", n, flags[n]);
-		if (buf[1] == 'O')
-			for (n = 0; n < NOBJPOS; n++)
-				glk_printf(" O%3.3d:%3.3d ", n, objpos[n]);
-		myreadline(buf, cap);
-	}
+    }
 }
 
 /* Discard the entire undo history. Called when a genuinely new game begins (a
@@ -216,9 +216,9 @@ static void read_line(char *buf, int cap)
  * resume path deliberately does *not* call this. */
 void undo_reset(void)
 {
-	undo_next = 0;
-	undo_count = 0;
-	just_undid = 0;
+    undo_next = 0;
+    undo_count = 0;
+    just_undid = 0;
 }
 
 /* Handle the prompt shown after the game ends (death or victory), once the
@@ -233,54 +233,54 @@ void undo_reset(void)
  * The game's *F / *O diagnostics work here too. */
 int end_game_prompt(void)
 {
-	char line[255];
+    char line[255];
 
-	while (1)
+    while (1)
+    {
+	read_line(line, 254);
+
+	if (meta_command(line, 1) == META_UNDO)
 	{
-		read_line(line, 254);
-
-		if (meta_command(line, 1) == META_UNDO)
-		{
-			if (!undo_count)
-			{
-				glk_printf("There is nothing to undo.\n");
-				continue;
-			}
-			apply_undo(undo_newest());
-			just_undid = 1;		/* keep this snapshot for next turn */
-			glk_printf("Move undone.\n");
-			return END_UNDO;
-		}
-
-		{
-			char *p = line;
-			while (*p == ' ' || *p == '\t') p++;
-			if (*p == 'y' || *p == 'Y') return END_AGAIN;
-			if (*p == 'n' || *p == 'N') return END_QUIT;
-		}
-		/* Anything else: ask again. */
+	    if (!undo_count)
+	    {
+		glk_printf("There is nothing to undo.\n");
+		continue;
+	    }
+	    apply_undo(undo_newest());
+	    just_undid = 1;		/* keep this snapshot for next turn */
+	    glk_printf("Move undone.\n");
+	    return END_UNDO;
 	}
+
+	{
+	    char *p = line;
+	    while (*p == ' ' || *p == '\t') p++;
+	    if (*p == 'y' || *p == 'Y') return END_AGAIN;
+	    if (*p == 'n' || *p == 'N') return END_QUIT;
+	}
+		/* Anything else: ask again. */
+    }
 }
 
 void initgame(void)
 {
-	uchar  n; 
-	ushort obase;
+    uchar  n;
+    ushort obase;
 
-	alsosee = 1;	/* Options possibly set by later games */
-	font_restart();
-	fileid  = 255;
-	maxcar1 = maxcar;
+    alsosee = 1;	/* Options possibly set by later games */
+    font_restart();
+    fileid  = 255;
+    maxcar1 = maxcar;
 
-	obase = postab; /* Object initial positions table */
-	for (n = 0; n < 36; n++) flags[n] = 0;
-	
-	NUMCAR = 0;
-	for (n = 0; n < NOBJPOS; n++)
-	{
-		objpos[n] = zmem(obase + n);
-		if (objpos[n] == LOC_CARRIED) NUMCAR++;
-	}
+    obase = postab; /* Object initial positions table */
+    for (n = 0; n < 36; n++) flags[n] = 0;
+
+    NUMCAR = 0;
+    for (n = 0; n < NOBJPOS; n++)
+    {
+	objpos[n] = zmem(obase + n);
+	if (objpos[n] == LOC_CARRIED) NUMCAR++;
+    }
 }
 
 
@@ -289,14 +289,14 @@ void initgame(void)
  * RAMSAVE keeps the same. */
 void pack_state(uchar *buf)
 {
-	memcpy(buf, flags, NFLAGS);
-	memcpy(buf + NFLAGS, objpos, SAVE_OBJS);
+    memcpy(buf, flags, NFLAGS);
+    memcpy(buf + NFLAGS, objpos, SAVE_OBJS);
 }
 
 void unpack_state(const uchar *buf)
 {
-	memcpy(flags, buf, NFLAGS);
-	memcpy(objpos, buf + NFLAGS, SAVE_OBJS);
+    memcpy(flags, buf, NFLAGS);
+    memcpy(objpos, buf + NFLAGS, SAVE_OBJS);
 }
 
 /* A save file is the original runtime's, a Spectrum tape block:
@@ -316,48 +316,48 @@ DB xsum		;XOR of all bytes except the 0102h.
 
 void savegame(void)
 {
-	uchar buf[SAVE_FILE_LEN];
-	uchar xor = 0;
-	frefid_t fref;
-	strid_t str;
-	int n;
+    uchar buf[SAVE_FILE_LEN];
+    uchar xor = 0;
+    frefid_t fref;
+    strid_t str;
+    int n;
 
-	opch32('\n');
-	buf[0] = 2;
-	buf[1] = 1;
-	buf[2] = fileid;
-	pack_state(buf + 3);
-	for (n = 2; n < SAVE_FILE_LEN - 1; n++)
-		xor ^= buf[n];
-	buf[SAVE_FILE_LEN - 1] = xor;
+    opch32('\n');
+    buf[0] = 2;
+    buf[1] = 1;
+    buf[2] = fileid;
+    pack_state(buf + 3);
+    for (n = 2; n < SAVE_FILE_LEN - 1; n++)
+	xor ^= buf[n];
+    buf[SAVE_FILE_LEN - 1] = xor;
 
-	fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
-					    filemode_Write, 0);
-	if (!fref)
-		return;
-	str = glk_stream_open_file(fref, filemode_Write, 0);
-	glk_fileref_destroy(fref);
-	if (!str)
-	{
-		glk_put_string("Could not create the save file.\n");
-		return;
-	}
-	glk_put_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
-	glk_stream_close(str, NULL);
+    fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
+					filemode_Write, 0);
+    if (!fref)
+	return;
+    str = glk_stream_open_file(fref, filemode_Write, 0);
+    glk_fileref_destroy(fref);
+    if (!str)
+    {
+	glk_put_string("Could not create the save file.\n");
+	return;
+    }
+    glk_put_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+    glk_stream_close(str, NULL);
 }
 
 void loadgame(void)
 {
-	uchar buf[SAVE_FILE_LEN];
-	uchar xor = 0;
-	frefid_t fref;
-	strid_t str;
-	glui32 got;
-	int n;
+    uchar buf[SAVE_FILE_LEN];
+    uchar xor = 0;
+    frefid_t fref;
+    strid_t str;
+    glui32 got;
+    int n;
 	/* input_count when the player last cancelled the file dialog. */
-	static unsigned long cancelled_at = (unsigned long)-1;
+    static unsigned long cancelled_at = (unsigned long)-1;
 
-	opch32('\n');
+    opch32('\n');
 	/* A later part of a multi-part game, such as Very Big Cave Adventure
 	 * part 2, starts by asking for the position saved at the end of the
 	 * previous part, and asks again for as long as none is loaded. If the
@@ -366,49 +366,49 @@ void loadgame(void)
 	 * they had to say they want out: end the game rather than open the dialog
 	 * for ever. A key the game asked for in between, as Robin of Sherlock
 	 * part 2 does, does not count (see input_count). */
-	if (cancelled_at == input_count)
-	{
-	    glk_put_string("No saved position was loaded, and the game cannot "
-			   "go on without one.\n");
-	    glk_exit();
-	}
-	fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
-					    filemode_Read, 0);
-	if (!fref)
-	{
-	    cancelled_at = input_count;
-	    return;
-	}
-	str = glk_stream_open_file(fref, filemode_Read, 0);
-	glk_fileref_destroy(fref);
-	if (!str)
-	{
-		glk_put_string("Could not open the save file.\n");
-		return;
-	}
-	got = glk_get_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
-	glk_stream_close(str, NULL);
-	if (got < SAVE_FILE_LEN)
-	{
-		glk_put_string("Read error on the save file.\n");
-		return;
-	}
-	for (n = 2; n < SAVE_FILE_LEN - 1; n++)
-		xor ^= buf[n];
-	if (xor != buf[SAVE_FILE_LEN - 1] || buf[0] != 2 || buf[1] != 1
-	    || buf[2] != fileid)
-	{
-		glk_put_string("That is not a suitable save file\nPress RETURN...");
-		getch();
-		return;
-	}
-	unpack_state(buf + 3);
+    if (cancelled_at == input_count)
+    {
+	glk_put_string("No saved position was loaded, and the game cannot "
+		       "go on without one.\n");
+	glk_exit();
+    }
+    fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
+					filemode_Read, 0);
+    if (!fref)
+    {
+	cancelled_at = input_count;
+	return;
+    }
+    str = glk_stream_open_file(fref, filemode_Read, 0);
+    glk_fileref_destroy(fref);
+    if (!str)
+    {
+	glk_put_string("Could not open the save file.\n");
+	return;
+    }
+    got = glk_get_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+    glk_stream_close(str, NULL);
+    if (got < SAVE_FILE_LEN)
+    {
+	glk_put_string("Read error on the save file.\n");
+	return;
+    }
+    for (n = 2; n < SAVE_FILE_LEN - 1; n++)
+	xor ^= buf[n];
+    if (xor != buf[SAVE_FILE_LEN - 1] || buf[0] != 2 || buf[1] != 1
+	|| buf[2] != fileid)
+    {
+	glk_put_string("That is not a suitable save file\nPress RETURN...");
+	getch();
+	return;
+    }
+    unpack_state(buf + 3);
 }
 
 
 char present(uchar obj)
 {
-	return is_carried_or_worn(obj) || objpos[obj] == CURLOC;
+    return is_carried_or_worn(obj) || objpos[obj] == CURLOC;
 }
 
 
@@ -417,7 +417,7 @@ char present(uchar obj)
  * unless it is here. */
 static int is_dark(void)
 {
-	return flags[0] && !present(0);
+    return flags[0] && !present(0);
 }
 
 /* Draw the location's picture and print its description and the objects
@@ -427,23 +427,23 @@ static int is_dark(void)
  * redraws the whole picture and replays its reveal. */
 static void describe_location(void)
 {
-	if (!is_dark())
-		draw_location_graphic(CURLOC);
+    if (!is_dark())
+	draw_location_graphic(CURLOC);
 
-	status_begin();
-	if (is_dark())
-	{
-		sysmess(0);
-		opch32('\n');
-	}
-	else
-	{
-		oneitem(loctab, CURLOC);
-		opch32('\n');
-		listat(CURLOC);
-		put_ch('\n');
-	}
-	status_end();
+    status_begin();
+    if (is_dark())
+    {
+	sysmess(0);
+	opch32('\n');
+    }
+    else
+    {
+	oneitem(loctab, CURLOC);
+	opch32('\n');
+	listat(CURLOC);
+	put_ch('\n');
+    }
+    status_end();
 }
 
 /* The countdown flags. 2-4 count the descriptions (3 those made in the
@@ -452,28 +452,28 @@ static void describe_location(void)
  * turn counters go down after the process table runs, which Bugsy needs. */
 static void tick_flags_on_describe(void)
 {
-	if (flags[2]) flags[2]--;
-	if (flags[0] && flags[3]) flags[3]--;
-	if (is_dark() && flags[4]) flags[4]--;
+    if (flags[2]) flags[2]--;
+    if (flags[0] && flags[3]) flags[3]--;
+    if (is_dark() && flags[4]) flags[4]--;
 }
 
 static void tick_flags_each_turn(void)
 {
-	int n;
+    int n;
 
-	for (n = 5; n <= 8; n++)
-		if (flags[n]) flags[n]--;
-	if (flags[0] && flags[9]) flags[9]--;
-	if (is_dark() && flags[10]) flags[10]--;
+    for (n = 5; n <= 8; n++)
+	if (flags[n]) flags[n]--;
+    if (flags[0] && flags[9]) flags[9]--;
+    if (is_dark() && flags[10]) flags[10]--;
 }
 
 /* Print one of the four prompts at random, and read the player's line. */
 static void read_command(char *buf, int cap)
 {
-	sysmess((erkyrath_random() & 3) + 2);
-	opch32('\n');
-	if (dbver == 0) sysmess(28);
-	read_line(buf, cap);
+    sysmess((erkyrath_random() & 3) + 2);
+    opch32('\n');
+    if (dbver == 0) sysmess(28);
+    read_line(buf, cap);
 }
 
 /* What the play loop does with a line after handle_meta(). */
@@ -484,129 +484,129 @@ enum { LINE_PARSE, LINE_AGAIN, LINE_LEAVE };
  * the destructive #restart/#quit confirm first. */
 static int handle_meta(const char *line, uchar *desc)
 {
-	switch (meta_command(line, 0))
-	{
-	case META_UNDO:
-		if (restore_undo()) *desc = 1;
-		return LINE_AGAIN;
-	case META_TRANSCRIPT:
-		script_toggle();
-		return LINE_AGAIN;
-	case META_RESTORE:	/* synonym for the LOAD verb */
-		loadgame();
-		*desc = 1;
-		return LINE_AGAIN;
-	case META_SAVE:		/* synonym for the SAVE verb */
-		savegame();
-		*desc = 1;
-		return LINE_AGAIN;
-	case META_HELP:
-		print_meta_help();
-		return LINE_AGAIN;
-	case META_RESTART:
-		glk_printf("\nRestart from the beginning? ");
-		if (yesno() != 'Y') return LINE_AGAIN;
-		estop = 1;	/* glk_main restarts the game */
-		return LINE_LEAVE;
-	case META_QUIT:
-		glk_printf("\nStop playing this game? ");
-		if (yesno() != 'Y') return LINE_AGAIN;
-		return LINE_LEAVE;	/* -> "play again?" prompt */
-	default:
-		return LINE_PARSE;
-	}
+    switch (meta_command(line, 0))
+    {
+    case META_UNDO:
+	if (restore_undo()) *desc = 1;
+	return LINE_AGAIN;
+    case META_TRANSCRIPT:
+	script_toggle();
+	return LINE_AGAIN;
+    case META_RESTORE:	/* synonym for the LOAD verb */
+	loadgame();
+	*desc = 1;
+	return LINE_AGAIN;
+    case META_SAVE:		/* synonym for the SAVE verb */
+	savegame();
+	*desc = 1;
+	return LINE_AGAIN;
+    case META_HELP:
+	print_meta_help();
+	return LINE_AGAIN;
+    case META_RESTART:
+	glk_printf("\nRestart from the beginning? ");
+	if (yesno() != 'Y') return LINE_AGAIN;
+	estop = 1;	/* glk_main restarts the game */
+	return LINE_LEAVE;
+    case META_QUIT:
+	glk_printf("\nStop playing this game? ");
+	if (yesno() != 'Y') return LINE_AGAIN;
+	return LINE_LEAVE;	/* -> "play again?" prompt */
+    default:
+	return LINE_PARSE;
+    }
 }
 
 /* Move the player if this location has a connection for verb. Any word can
  * be a direction: Quill does not insist that it is below 20. */
 static int try_move(uchar verb)
 {
-	ushort conn = zword(2 * CURLOC + conntab);
+    ushort conn = zword(2 * CURLOC + conntab);
 
-	for (; zmem(conn) != 0xFF; conn += 2)
-		if (zmem(conn) == verb)
-		{
-			CURLOC = zmem(conn + 1);
-			return 1;
-		}
-	return 0;
+    for (; zmem(conn) != 0xFF; conn += 2)
+	if (zmem(conn) == verb)
+	{
+	    CURLOC = zmem(conn + 1);
+	    return 1;
+	}
+    return 0;
 }
 
 void playgame(void)
 {
-	uchar desc = 1, verb, noun, r;
-	char line[255], *p;
+    uchar desc = 1, verb, noun, r;
+    char line[255], *p;
 
 	/* The undo stack is *not* cleared here. playgame() is re-entered to
 	 * resume the same game after an undo-after-death (see end_game_prompt),
 	 * and that path must keep its history. A genuinely new game clears it via
 	 * undo_reset() in the caller's play loop. */
 
-	for (;;)
+    for (;;)
+    {
+	if (desc)
 	{
-		if (desc)
-		{
-			describe_location();
-			tick_flags_on_describe();
-			desc = 0;
-		}
+	    describe_location();
+	    tick_flags_on_describe();
+	    desc = 0;
+	}
 
-		r = doproc(proctab, 0xFF, 0xFF);	/* The Process Table */
-		if (r == 2)		/* DESC */
-		{
-			desc = 1;
-			continue;
-		}
-		if (r == 3)		/* END */
-			return;
+	r = doproc(proctab, 0xFF, 0xFF);	/* The Process Table */
+	if (r == 2)		/* DESC */
+	{
+	    desc = 1;
+	    continue;
+	}
+	if (r == 3)		/* END */
+	    return;
 
-		tick_flags_each_turn();
+	tick_flags_each_turn();
 
 		/* Snapshot the state shown to the player so that a later "#undo"
 		 * can roll this move back. */
-		save_undo();
+	save_undo();
 
-		read_command(line, 254);
-		switch (handle_meta(line, &desc))
-		{
-		case LINE_AGAIN:
-			continue;
-		case LINE_LEAVE:
-			return;
-		}
+	read_command(line, 254);
+	switch (handle_meta(line, &desc))
+	{
+	case LINE_AGAIN:
+	    continue;
+	case LINE_LEAVE:
+	    return;
+	}
 
-		TURNLO++;
-		if (TURNLO == 0) TURNHI++;
+	TURNLO++;
+	if (TURNLO == 0) TURNHI++;
 
-		p = line;
-		verb = matchword(&p);
-		if (verb == 0xFF)
-		{
-			sysmess(6);	/* Unknown verb */
-			continue;
-		}
-		VERB = verb;
-		noun = matchword(&p);
-		NOUN = noun;
-		if (noun == 0xFF) noun = 0xFE;
+	p = line;
+	verb = matchword(&p);
+	if (verb == 0xFF)
+	{
+	    sysmess(6);	/* Unknown verb */
+	    continue;
+	}
+	VERB = verb;
+	noun = matchword(&p);
+	NOUN = noun;
+	if (noun == 0xFF) noun = 0xFE;
 
 		/* v0.7.5: the response table runs after the attempt to move. */
-		if (try_move(verb))
-		{
-			desc = 1;
-			continue;
-		}
-		r = doproc(resptab, verb, noun);	/* The Response Table */
-		if (r == 2)		/* DESC */
-			desc = 1;
-		else if (r == 3)	/* END */
-			return;
-		else if (r == 0)	/* "I can't do that/go that way" */
-		{
-			sysmess(verb < 20 ? 7 : 8);
-			opch32('\n');
-		}
+	if (try_move(verb))
+	{
+	    desc = 1;
+	    continue;
 	}
+	r = doproc(resptab, verb, noun);	/* The Response Table */
+	if (r == 2)		/* DESC */
+	    desc = 1;
+	else if (r == 3)	/* END */
+	    return;
+	else if (r == 0)	/* "I can't do that/go that way" */
+	{
+	    sysmess(verb < 20 ? 7 : 8);
+	    opch32('\n');
+	}
+    }
 }
 
 
@@ -614,17 +614,17 @@ void playgame(void)
  * with spaces. Vocabulary is stored complemented. */
 static int vocab_word_is(ushort addr, const char *word)
 {
-	int i;
+    int i;
 
-	for (i = 0; i < 4; i++)
-		if (((0xFF - zmem(addr + i)) & 0x7F) != (uchar)word[i])
-			return 0;
-	return 1;
+    for (i = 0; i < 4; i++)
+	if (((0xFF - zmem(addr + i)) & 0x7F) != (uchar)word[i])
+	    return 0;
+    return 1;
 }
 
 static int ends_word(char c)
 {
-	return c == '\0' || c == ' ' || c == '\n' || c == '\r';
+    return c == '\0' || c == ' ' || c == '\n' || c == '\r';
 }
 
 /* Match a word of player input with the vocabulary table: the first word
@@ -634,54 +634,55 @@ static int ends_word(char c)
  * four spaces. */
 static uchar matchword(char **wordbeg)
 {
-	char *p = *wordbeg;
-	char word[4];
-	ushort entry;
-	int i;
+    char *p = *wordbeg;
+    char word[4];
+    ushort entry;
+    int i;
 
-	for (;;)
+    for (;;)
+    {
+	for (i = 0; i < 4; i++)	/* (v0.4.1) uppercase only letters */
+	    word[i] = ends_word(*p) ? ' ' : (char)toupper((uchar)*p++);
+	while (!ends_word(*p))
+	    p++;
+	for (entry = vocab; zmem(entry); entry += 5)
+	    if (vocab_word_is(entry, word))
+	    {
+		*wordbeg = p;
+		return zmem(entry + 4);
+	    }
+	if (*p != ' ')
 	{
-		for (i = 0; i < 4; i++)	/* (v0.4.1) uppercase only letters */
-			word[i] = ends_word(*p) ? ' ' : (char)toupper((uchar)*p++);
-		while (!ends_word(*p))
-			p++;
-		for (entry = vocab; zmem(entry); entry += 5)
-			if (vocab_word_is(entry, word))
-			{
-				*wordbeg = p;
-				return zmem(entry + 4);
-			}
-		if (*p != ' ')
-		{
-			*wordbeg = p;
-			return 0xFF;
-		}
-		while (*p == ' ')
-			p++;
+	    *wordbeg = p;
+	    return 0xFF;
 	}
+	while (*p == ' ')
+	    p++;
+    }
 }
 
 
 void listat(uchar locno)
 {
 /* List items at location n */
-	
-	uchar any = 0, n;
 
-	for (n=0; n<nobj; n++) if (objpos[n] == locno)
-        {
-		if (any==0)
+    uchar any = 0, n;
+
+    for (n=0; n<nobj; n++)
+	if (objpos[n] == locno)
+	{
+	    if (any==0)
+	    {
+		any = 1;
+		if (locno < LOC_WORN)	/* a location, not the player */
 		{
-			any = 1;
-			if (locno < LOC_WORN)	/* a location, not the player */
-                  	{
-				sysmess(alsosee);
-				put_line_break();
-			}
+		    sysmess(alsosee);
+		    put_line_break();
 		}
-		put_str("    ");
-		oneitem(objtab,n);
-		put_line_break();
+	    }
+	    put_str("    ");
+	    oneitem(objtab,n);
+	    put_line_break();
 	}
 }
 
@@ -689,7 +690,7 @@ void listat(uchar locno)
 
 static uchar ffeq(uchar x,uchar y)  /* Match x with y, 0FFh matches any */
 {
-	return (uchar)((x == 0xFF) || (y == 0xFF) || (x == y));
+    return (uchar)((x == 0xFF) || (y == 0xFF) || (x == y));
 }
 
 
@@ -697,45 +698,45 @@ static uchar ffeq(uchar x,uchar y)  /* Match x with y, 0FFh matches any */
 
 static uchar doproc(ushort table, uchar verb, uchar noun)
 {
-	ushort ccond;
-	uchar done = 0; /* Done returns: 0 for fell off end of table
+    ushort ccond;
+    uchar done = 0; /* Done returns: 0 for fell off end of table
                                         1 for DONE
                                         2 for DESC
                                         3 for END (end game) */
-	uchar t, tverb, tnoun, td1 = 0;
+    uchar t, tverb, tnoun, td1 = 0;
 
-	while ((zmem(table)) && !done)
-    	{
-		tverb = zmem(table++);
-		tnoun = zmem(table++);
-		ccond = zword(table++);
-		table++;
+    while ((zmem(table)) && !done)
+    {
+	tverb = zmem(table++);
+	tnoun = zmem(table++);
+	ccond = zword(table++);
+	table++;
 
-		if (ffeq(verb,tverb) && ffeq(noun,tnoun))
-		{
-			t = condtrue(ccond);
-      			/* Skip over condition clauses */
-      			while (zmem(ccond++) != 0xFF);	
-			if (t) 
-			{
-        			done = runact(ccond,noun);    
-        			/* Returned nonzero if should not scan */
-				td1 = 1;  /* Something was run */
-			}
-		} 
+	if (ffeq(verb,tverb) && ffeq(noun,tnoun))
+	{
+	    t = condtrue(ccond);
+			/* Skip over condition clauses */
+	    while (zmem(ccond++) != 0xFF);
+	    if (t)
+	    {
+		done = runact(ccond,noun);
+				/* Returned nonzero if should not scan */
+		td1 = 1;  /* Something was run */
+	    }
 	}
-	if ((done==0) && (td1)) done=1;
-	return(done);
-} 
+    }
+    if ((done==0) && (td1)) done=1;
+    return(done);
+}
 
 
 
 uchar autobj(uchar noun)  /* Find object number for AUTOx actions */
 {
-	uchar n;
+    uchar n;
 
-	if (dbver == 0) return 0xFF;
-	if (noun > 253) return 0xFF;
-	for (n = 0; n < nobj; n++) if (noun == zmem(objmap + n)) return n;
-	return 0xFF;
+    if (dbver == 0) return 0xFF;
+    if (noun > 253) return 0xFF;
+    for (n = 0; n < nobj; n++) if (noun == zmem(objmap + n)) return n;
+    return 0xFF;
 }

@@ -332,9 +332,9 @@ static int zx_signature(const uchar *p)
 	if (p[2 * k] != 0x10 + k)
 	    return 0;
     return p[1] <= 9 && p[3] <= 9	/* INK, PAPER: 0-9 */
-	&& (p[5] <= 1 || p[5] == 8)	/* FLASH, BRIGHT: 0, 1 or 8 */
-	&& (p[7] <= 1 || p[7] == 8)
-	&& p[9] <= 1 && p[11] <= 1;	/* INVERSE, OVER: 0 or 1 */
+	   && (p[5] <= 1 || p[5] == 8)	/* FLASH, BRIGHT: 0, 1 or 8 */
+	   && (p[7] <= 1 || p[7] == 8)
+	   && p[9] <= 1 && p[11] <= 1;	/* INVERSE, OVER: 0 or 1 */
 }
 
 /* The address of the Quill signature in Spectrum memory from 0x5C00 up, or
@@ -344,8 +344,8 @@ static ushort find_signature(const uchar *mem, ushort base)
 {
     ushort n;
     for (n = 0x5C00; n < 0xFFF5; n++)
-        if (zx_signature(mem + (n - base)))
-            return n;
+	if (zx_signature(mem + (n - base)))
+	    return n;
     return 0;
 }
 
@@ -357,15 +357,15 @@ static ushort find_signature(const uchar *mem, ushort base)
  * the location, object, message and connection tables -- fall inside the loaded
  * image. Returns 1 when all those pointers are in range. */
 static int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
-                               unsigned base, int late)
+			       unsigned base, int late)
 {
     unsigned end = base + (unsigned)len;
     size_t   zp  = sigoff + 13 + (late ? 1 : 0);   /* buffer offset of zxptr */
     unsigned nobj, nloc, nmsg, i;
     unsigned resptab, proctab, objtab, loctab, msgtab, conntab, vocab;
 
-    #define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
-    #define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
+#define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
+#define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
 
     if (sigoff + 34 >= len) return 0;              /* header must fit in buffer */
 
@@ -398,8 +398,8 @@ static int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
 
     return 1;
 
-    #undef W16
-    #undef INIMG
+#undef W16
+#undef INIMG
 }
 
 /* Reconstruct a Spectrum RAM image from the code blocks of a custom-loader tape
@@ -419,20 +419,20 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
 
     /* Find the Quill signature within the concatenated code image. */
     for (sigoff = 0; sigoff + 11 < codelen; sigoff++)
-        if (zx_signature(codebuf + sigoff))
-            break;
+	if (zx_signature(codebuf + sigoff))
+	    break;
     if (sigoff + 11 >= codelen) return 0;            /* no database here */
 
     /* Highest base that still keeps the whole image inside the 64K address
      * space; walk downward and take the first self-consistent placement. */
     top = (unsigned)(0x10000 - codelen);
     for (base = top; base >= 0x4000; base--)
-        for (late = 1; late >= 0; late--)
-            if (zx_quill_consistent(codebuf, codelen, sigoff, base, late))
-            {
-                memcpy(img + base, codebuf, codelen);
-                return 1;
-            }
+	for (late = 1; late >= 0; late--)
+	    if (zx_quill_consistent(codebuf, codelen, sigoff, base, late))
+	    {
+		memcpy(img + base, codebuf, codelen);
+		return 1;
+	    }
     return 0;
 }
 
@@ -457,7 +457,7 @@ static void load_tzx(void)
     size_t codelen = 0;
 
     if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
-        die("'%s' is not a ZX Spectrum TZX tape image.", inname);
+	die("'%s' is not a ZX Spectrum TZX tape image.", inname);
 
     arch = ARCH_SPECTRUM;
 
@@ -470,99 +470,99 @@ static void load_tzx(void)
 
     while (pos < (size_t)filelen)
     {
-        uchar id = raw[pos++];
-        size_t dlen = 0;
-        uchar *data = NULL;
+	uchar id = raw[pos++];
+	size_t dlen = 0;
+	uchar *data = NULL;
 
-        switch (id)
-        {
-        case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
-            if (pos + 4 > (size_t)filelen) goto tzx_done;
-            dlen = raw[pos+2] | ((size_t)raw[pos+3] << 8);
-            data = raw + pos + 4;
-            pos += 4 + dlen;
-            if (pos > (size_t)filelen) goto tzx_done;
-            break;
-        case 0x11: /* Turbo Speed Data Block: 15 params + len(3) + data */
-            if (pos + 18 > (size_t)filelen) goto tzx_done;
-            dlen = raw[pos+15] | ((size_t)raw[pos+16] << 8) | ((size_t)raw[pos+17] << 16);
-            data = raw + pos + 18;
-            pos += 18 + dlen;
-            if (pos > (size_t)filelen) goto tzx_done;
-            break;
-        case 0x20: pos += 2;                           continue; /* Pause */
-        case 0x21: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Group Start */
-        case 0x22:                                     continue; /* Group End */
-        case 0x24: pos += 2;                           continue; /* Loop Start */
-        case 0x25:                                     continue; /* Loop End */
-        case 0x2A: pos += 4;                           continue; /* Stop if 48K mode */
-        case 0x2B: pos += 5;                           continue; /* Set Signal Level */
-        case 0x30: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Text Description */
-        case 0x31: if (pos + 1 < (size_t)filelen) pos += 2 + raw[pos+1]; continue; /* Message */
-        case 0x32: /* Archive Info: len(2) + data */
-            if (pos + 1 < (size_t)filelen) { size_t l = raw[pos] | ((size_t)raw[pos+1] << 8); pos += 2 + l; }
-            continue;
-        case 0x33: /* Hardware Type: count + count*3 bytes */
-            if (pos < (size_t)filelen) pos += 1 + (size_t)raw[pos] * 3;
-            continue;
-        case 0x35: /* Custom Info Block: id(16) + len(4) + data */
-            if (pos + 20 <= (size_t)filelen) {
-                size_t l = raw[pos+16] | ((size_t)raw[pos+17] << 8) |
-                           ((size_t)raw[pos+18] << 16) | ((size_t)raw[pos+19] << 24);
-                pos += 20 + l;
-            }
-            continue;
-        default:
-            goto tzx_done; /* unknown block type: stop walking */
-        }
+	switch (id)
+	{
+	case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
+	    if (pos + 4 > (size_t)filelen) goto tzx_done;
+	    dlen = raw[pos+2] | ((size_t)raw[pos+3] << 8);
+	    data = raw + pos + 4;
+	    pos += 4 + dlen;
+	    if (pos > (size_t)filelen) goto tzx_done;
+	    break;
+	case 0x11: /* Turbo Speed Data Block: 15 params + len(3) + data */
+	    if (pos + 18 > (size_t)filelen) goto tzx_done;
+	    dlen = raw[pos+15] | ((size_t)raw[pos+16] << 8) | ((size_t)raw[pos+17] << 16);
+	    data = raw + pos + 18;
+	    pos += 18 + dlen;
+	    if (pos > (size_t)filelen) goto tzx_done;
+	    break;
+	case 0x20: pos += 2;                           continue; /* Pause */
+	case 0x21: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Group Start */
+	case 0x22:                                     continue; /* Group End */
+	case 0x24: pos += 2;                           continue; /* Loop Start */
+	case 0x25:                                     continue; /* Loop End */
+	case 0x2A: pos += 4;                           continue; /* Stop if 48K mode */
+	case 0x2B: pos += 5;                           continue; /* Set Signal Level */
+	case 0x30: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Text Description */
+	case 0x31: if (pos + 1 < (size_t)filelen) pos += 2 + raw[pos+1]; continue; /* Message */
+	case 0x32: /* Archive Info: len(2) + data */
+	    if (pos + 1 < (size_t)filelen) { size_t l = raw[pos] | ((size_t)raw[pos+1] << 8); pos += 2 + l; }
+	    continue;
+	case 0x33: /* Hardware Type: count + count*3 bytes */
+	    if (pos < (size_t)filelen) pos += 1 + (size_t)raw[pos] * 3;
+	    continue;
+	case 0x35: /* Custom Info Block: id(16) + len(4) + data */
+	    if (pos + 20 <= (size_t)filelen) {
+		size_t l = raw[pos+16] | ((size_t)raw[pos+17] << 8) |
+			   ((size_t)raw[pos+18] << 16) | ((size_t)raw[pos+19] << 24);
+		pos += 20 + l;
+	    }
+	    continue;
+	default:
+	    goto tzx_done; /* unknown block type: stop walking */
+	}
 
-        if (dlen < 2 || !data) { pending_code = 0; pending_basic = 0; continue; }
+	if (dlen < 2 || !data) { pending_code = 0; pending_basic = 0; continue; }
 
-        if (data[0] == 0x00) /* flag 0x00 = standard header block */
-        {
-            /* Standard Spectrum tape header: flag(1) + type(1) + name(10) +
+	if (data[0] == 0x00) /* flag 0x00 = standard header block */
+	{
+	    /* Standard Spectrum tape header: flag(1) + type(1) + name(10) +
              * datalen(2) + param1/load-addr(2) + param2(2) + checksum(1) = 19 bytes */
-            pending_code = pending_basic = 0;
-            if (dlen >= 19 && data[1] == 0x03)        /* type 3 = CODE    */
-            {
-                pending_addr = data[14] | ((ushort)data[15] << 8);
-                pending_code = 1;
-            }
-            else if (dlen >= 19 && data[1] == 0x00)   /* type 0 = PROGRAM */
-                pending_basic = 1;                    /* its data is the loader */
-        }
-        else
-        {
-            uchar *payload = data + 1;   /* strip leading flag byte */
-            size_t paylen  = dlen - 2;   /* strip trailing checksum */
+	    pending_code = pending_basic = 0;
+	    if (dlen >= 19 && data[1] == 0x03)        /* type 3 = CODE    */
+	    {
+		pending_addr = data[14] | ((ushort)data[15] << 8);
+		pending_code = 1;
+	    }
+	    else if (dlen >= 19 && data[1] == 0x00)   /* type 0 = PROGRAM */
+		pending_basic = 1;                    /* its data is the loader */
+	}
+	else
+	{
+	    uchar *payload = data + 1;   /* strip leading flag byte */
+	    size_t paylen  = dlen - 2;   /* strip trailing checksum */
 
-            /* Capture the ZX loading screen (a ~6912-byte block; custom loaders
+	    /* Capture the ZX loading screen (a ~6912-byte block; custom loaders
              * pad it slightly, so accept a small surplus). */
-            if (!zxloadscreen && paylen >= ZX_SCREEN_SIZE &&
-                paylen <= ZX_SCREEN_SIZE + 0x40)
-            {
-                zxloadscreen = malloc(ZX_SCREEN_SIZE);
-                if (zxloadscreen)
-                    memcpy(zxloadscreen, payload, ZX_SCREEN_SIZE);
-            }
+	    if (!zxloadscreen && paylen >= ZX_SCREEN_SIZE &&
+		paylen <= ZX_SCREEN_SIZE + 0x40)
+	    {
+		zxloadscreen = malloc(ZX_SCREEN_SIZE);
+		if (zxloadscreen)
+		    memcpy(zxloadscreen, payload, ZX_SCREEN_SIZE);
+	    }
 
-            if (data[0] == 0xFF && pending_code)      /* standard CODE data */
-            {
-                size_t n = paylen;
-                if (n > (size_t)(0x10000 - pending_addr))
-                    n = (size_t)(0x10000 - pending_addr);
-                memcpy(img + pending_addr, payload, n);
-            }
-            else if (!pending_basic &&                /* skip the BASIC loader */
-                     !(paylen >= ZX_SCREEN_SIZE && paylen <= ZX_SCREEN_SIZE + 0x40))
-            {
-                /* A headerless / non-standard data block: stash it as a
+	    if (data[0] == 0xFF && pending_code)      /* standard CODE data */
+	    {
+		size_t n = paylen;
+		if (n > (size_t)(0x10000 - pending_addr))
+		    n = (size_t)(0x10000 - pending_addr);
+		memcpy(img + pending_addr, payload, n);
+	    }
+	    else if (!pending_basic &&                /* skip the BASIC loader */
+		     !(paylen >= ZX_SCREEN_SIZE && paylen <= ZX_SCREEN_SIZE + 0x40))
+	    {
+		/* A headerless / non-standard data block: stash it as a
                  * candidate piece of a custom-loader code image. */
-                memcpy(codebuf + codelen, payload, paylen);
-                codelen += paylen;
-            }
-            pending_code = pending_basic = 0;
-        }
+		memcpy(codebuf + codelen, payload, paylen);
+		codelen += paylen;
+	    }
+	    pending_code = pending_basic = 0;
+	}
     }
 
 tzx_done:
@@ -570,11 +570,11 @@ tzx_done:
      * rebuild from the gathered custom-loader code blocks. */
     if (!find_signature(img, 0) && !tzx_rebuild_custom(img, codebuf, codelen))
     {
-        free(img);
-        free(codebuf);
-        free(raw);
-        die("No Quill database found in '%s' (unsupported tape loader?).",
-            inname);
+	free(img);
+	free(codebuf);
+	free(raw);
+	die("No Quill database found in '%s' (unsupported tape loader?).",
+	    inname);
     }
 
     /* Hand the RAM from 0x5C00 up to the interpreter, as a .sna does. */

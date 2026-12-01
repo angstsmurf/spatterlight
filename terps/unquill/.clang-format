@@ -1,0 +1,30 @@
+# UnQuill's indentation: Allman braces, four-space steps written with a tab
+# for each eight columns, as the original code was. Line breaks are kept.
+# Only the indentation was taken from clang-format: it would also put a
+# space where the code has a tab before a trailing comment, unpick aligned
+# tables, and join "while (x)\n ;" into an -Wempty-body warning. Format a
+# selection of new code with it, not whole files.
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 8
+UseTab: Always
+BreakBeforeBraces: Allman
+ColumnLimit: 0
+IndentCaseLabels: false
+SortIncludes: Never
+ReflowComments: false
+AlignTrailingComments:
+  Kind: Leave
+AlignConsecutiveMacros: false
+AlignEscapedNewlines: DontAlign
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortLoopsOnASingleLine: true
+AllowShortBlocksOnASingleLine: Always
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortFunctionsOnASingleLine: All
+SpaceBeforeParens: ControlStatements
+PointerAlignment: Right
+BreakBeforeBinaryOperators: NonAssignment
+IndentPPDirectives: None
+InsertNewlineAtEOF: true
+Cpp11BracedListStyle: false
