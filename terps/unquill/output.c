@@ -220,9 +220,10 @@ void opch32(char ch)
     op_linefeed = linefeed;
 }
 
-/* Output a Spectrum graphics character: one of the ROM's block graphics
- * (128-143) or a user-defined graphic (144-164), drawn inline as a picture of
- * its 8x8 glyph where pictures can go, else a '?'. It takes a column as any
+/* Output a graphics character: one of the Spectrum ROM's block graphics
+ * (128-143), a user-defined graphic (144-164), or one of the C64's, drawn
+ * inline as a picture of its 8x8 glyph where pictures can go, else as a
+ * character (glyph_ascii). It takes a column as any
  * character does. */
 void opgfx(uchar ch)
 {
@@ -246,7 +247,7 @@ void opgfx(uchar ch)
     }
     else if (cap.on || !draw_glyph(ch))
     {
-	opch32('?');
+	opch32(glyph_ascii(ch));
 	return;
     }
     op_space = 0;

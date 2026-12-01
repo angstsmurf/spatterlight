@@ -74,10 +74,33 @@ void put_line_break(void)
 }
 
 /* The screen's own colours, ATTR_P as the snapshot left it, without flash:
- * those of text that no colour code has touched. */
+ * those of text that no colour code has touched. On the C64, the ink the
+ * game sets before it prints, from 0x801. */
 static uchar plain_attr(void)
 {
+    if (arch == ARCH_C64)
+	return zmem(0x801) & 0x0F;
     return arch == ARCH_SPECTRUM ? (zmem(23693) & 0x7F) : 0x38;
+}
+
+/* The C64 screen's paper: the game sets it, from 0x802, as it starts, and
+ * the border from 0x803 (Blizzard Pass's $9893). */
+uchar c64_paper(void)
+{
+    return zmem(0x802) & 0x0F;
+}
+
+/* PRINT goes on in colours `a`. */
+void set_attr(uchar a)
+{
+    if (a == cap.attr)
+	return;
+    cap.attr = a;
+    if (cap.on)
+    {
+	sb_putc(&cap.raw, CAP_ATTR);
+	sb_putc(&cap.raw, (char)a);
+    }
 }
 
 void opattr(uchar code, uchar value)
@@ -92,14 +115,7 @@ void opattr(uchar code, uchar value)
     case 0x14: if (value < 2) a = (uchar)((a & ~0x80) | value << 7); break;
     default: return;	/* flash, over, and 8 and 9 (transparent, contrast) */
     }
-    if (a == cap.attr)
-	return;
-    cap.attr = a;
-    if (cap.on)
-    {
-	sb_putc(&cap.raw, CAP_ATTR);
-	sb_putc(&cap.raw, (char)a);
-    }
+    set_attr(a);
 }
 
 
@@ -117,9 +133,12 @@ void status_begin(void)
  * is another colour than the screen's paper. Brightness doesn't count: Sub
  * Sunk prints its text on bright white, on a screen of white. Nor does ink: a
  * graphic on the screen's paper is drawn in the text colour, which shows on
- * any theme, where its own ink might not. */
+ * any theme, where its own ink might not. On the C64, only a reversed cell
+ * has a paper of its own: its ink (Yellow Peril's title box, yellow). */
 int cell_coloured(uchar attr, uchar plain)
 {
+    if (arch == ARCH_C64)
+	return attr >> 7 && (attr & 0x0F) != c64_paper();
     return ((attr >> 7 & 1 ? attr : attr >> 3) & 7) != (plain >> 3 & 7);
 }
 
@@ -127,6 +146,8 @@ int cell_coloured(uchar attr, uchar plain)
  * piece is yellow teeth, INVERSE, on the white paper. */
 static int cell_inked(uchar attr, uchar plain)
 {
+    if (arch == ARCH_C64)
+	return (attr >> 7 ? c64_paper() : attr & 0x0F) != (plain & 0x0F);
     return ((attr >> 7 & 1 ? attr >> 3 : attr) & 7) != (plain & 7);
 }
 
@@ -449,7 +470,7 @@ void message(uchar n)
 {
     Capture saved;
 
-    if (arch != ARCH_SPECTRUM || cap.on || !mainwin)
+    if (arch == ARCH_CPC || cap.on || !mainwin)
     {
 	print_message(n);
 	return;

@@ -6,6 +6,7 @@
 #include "unquill.h"
 #include "display.h"
 #include "zx_title.h"	/* ZXPalette */
+#include "c64_font.h"
 
 /* --- Graphics characters as inline pictures ----------------------------- *
  * The Spectrum prints 128-143 as the ROM's block graphics, quarters of a
@@ -25,7 +26,7 @@
 
 
 #define GLYPH_FIRST   128
-#define GLYPH_COUNT   (FONT_GLYPH + FONT_SYMBOL_COUNT - GLYPH_FIRST)
+#define GLYPH_COUNT   64	/* the Spectrum's to 173, the C64's to 191 */
 #define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
 #define GLYPH_SIDE    (8 * GLYPH_SCALE)
 
@@ -44,6 +45,11 @@ static void glyph_rows(uchar ch, uchar rows[8])
 {
     int r;
 
+    if (arch == ARCH_C64)
+    {
+	memcpy(rows, c64_font + (ch - C64_GLYPH + 0x40) * 8, 8);
+	return;
+    }
     if (ch < 144)
     {
 	/* Block graphics: bit 0 top right, 1 top left, 2 bottom right,
@@ -187,10 +193,13 @@ static int glyph_write(const uchar *rows, int nrows, glui32 colour,
 
 int glyph_drawable(uchar ch)
 {
-    if (arch != ARCH_SPECTRUM || ch < GLYPH_FIRST || ch >= GLYPH_FIRST + GLYPH_COUNT
+    if (arch == ARCH_CPC || ch < GLYPH_FIRST || ch >= GLYPH_FIRST + GLYPH_COUNT
 	|| !mainwin || !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
 	return 0;
-    return ch < 144 || ch >= FONT_GLYPH || udgbase >= 0x5C00;
+    if (arch == ARCH_C64)
+	return 1;
+    return ch < 144 || (ch >= FONT_GLYPH && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
+	|| udgbase >= 0x5C00;
 }
 
 /* The font's symbols are drawn again after PAUSE 7 or 8. */
@@ -360,10 +369,51 @@ static void colour_letter_rows(unsigned short cell, uchar rows[8])
 {
     int ch = cell == 0xA3 ? 96 : cell == 0xA9 ? 127 : cell;
 
+    if (arch == ARCH_C64)
+    {
+	/* the C64's screen code: lower case letters 1-26, capitals as they
+	 * are, and the pound sign 0x1C */
+	ch = cell == 0xA3 ? 0x1C : cell >= 'a' && cell <= 'z' ? cell - 'a' + 1
+	   : cell == '@' ? 0 : cell >= 0x5B && cell <= 0x5F ? cell - 0x40
+	   : cell < 0x20 || cell > 0x5A ? 0x20 : cell;
+	memcpy(rows, c64_font + ch * 8, 8);
+	return;
+    }
     memset(rows, 0, 8);
     if (ch < 32 || ch > 127)
 	return;
     font_rows((uchar)ch, rows);
+}
+
+/* The C64's colours, as VICE shows them (its "pepto" palette). */
+static const glui32 C64Palette[16] = {
+    0x000000, 0xFFFFFF, 0x68372B, 0x70A4B2, 0x6F3D86, 0x588D43, 0x352879,
+    0xB8C76F, 0x6F4F25, 0x433900, 0x9A6759, 0x444444, 0x6C6C6C, 0x9AD284,
+    0x6C5EB5, 0x959595
+};
+
+/* A cell's ink and paper as shown, reverse or inverse swapping them. */
+static void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
+{
+    int b = attr >> 6 & 1;
+    glui32 t;
+
+    if (arch == ARCH_C64)
+    {
+	*ink = C64Palette[attr & 0x0F];
+	*paper = C64Palette[c64_paper()];
+    }
+    else
+    {
+	*ink = ZXPalette[(attr & 7) + 8 * b];
+	*paper = ZXPalette[(attr >> 3 & 7) + 8 * b];
+    }
+    if (attr >> 7)
+    {
+	t = *ink;
+	*ink = *paper;
+	*paper = t;
+    }
 }
 
 int draw_colour_cells(const screen_row *rows, int nrows, int col,
@@ -371,17 +421,18 @@ int draw_colour_cells(const screen_row *rows, int nrows, int col,
 {
     const unsigned W = (unsigned)ncols * 8 * COLOUR_SCALE;
     const unsigned H = (unsigned)nrows * 8 * COLOUR_SCALE;
-    int pb = plain >> 6 & 1, r, c, x, y;
-    glui32 plain_paper = ZXPalette[(plain >> 3 & 7) + 8 * pb];
+    int r, c, x, y;
+    glui32 plain_ink, plain_paper;
     glui32 text, offset, length, image = 0;
     unsigned long hash = 5381;
     double cellw, cellh;
     uchar *rgba;
     int first = SCREEN_COLS, last = -1;	/* the columns with colour */
 
-    if (arch != ARCH_SPECTRUM || !mainwin
+    if (arch == ARCH_CPC || !mainwin
 	|| !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
 	return 0;
+    cell_colours((uchar)(plain & 0x7F), &plain_ink, &plain_paper);
     for (r = 0; r < nrows; r++)
 	for (c = col; c < rows[r].n && c < col + ncols; c++)
 	    if (rows[r].cells[c] >= 256
@@ -430,17 +481,10 @@ int draw_colour_cells(const screen_row *rows, int nrows, int col,
 		/* past the row's end, the paper it was cleared to */
 		unsigned short cell = c < rows[r].n ? rows[r].cells[c] : ' ';
 		uchar attr = c < rows[r].n ? rows[r].attrs[c] : plain, glyph[8];
-		int b = attr >> 6 & 1, inv = attr >> 7 & 1;
-		glui32 ink = ZXPalette[(attr & 7) + 8 * b];
-		glui32 paper = ZXPalette[(attr >> 3 & 7) + 8 * b], t;
+		glui32 ink, paper;
 		int clear;
 
-		if (inv)
-		{
-		    t = ink;
-		    ink = paper;
-		    paper = t;
-		}
+		cell_colours(attr, &ink, &paper);
 		clear = paper == plain_paper && (c < first || c > last);
 		if (clear)
 		    ink = text;		/* as a graphic in plain text is */
@@ -535,3 +579,29 @@ int draw_dropcap(uchar top, uchar bottom)
 }
 
 #endif
+
+/* A graphics character where it can't be drawn: the C64's lines and
+ * corners as the nearest characters, which keep Yellow Peril's title box a
+ * box, and the rest as '?'. */
+char glyph_ascii(uchar ch)
+{
+    int sc = ch - C64_GLYPH + 0x40;
+
+    if (arch != ARCH_C64 || ch < C64_GLYPH || sc > 0x7F)
+	return '?';
+    switch (sc)
+    {
+    case 0x40: case 0x43: case 0x44: case 0x45: case 0x46: case 0x52:
+    case 0x63: case 0x64: case 0x6F: case 0x77:
+	return '-';
+    case 0x42: case 0x47: case 0x48: case 0x54: case 0x59: case 0x5D:
+    case 0x65: case 0x67: case 0x74:
+	return '|';
+    case 0x49: case 0x4A: case 0x4B: case 0x55: case 0x5B: case 0x6B:
+    case 0x6D: case 0x6E: case 0x70: case 0x71: case 0x72: case 0x73:
+    case 0x7D:
+	return '+';
+    default:
+	return '#';
+    }
+}

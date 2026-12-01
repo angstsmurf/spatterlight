@@ -117,20 +117,45 @@ static void expdict(uchar cch)
 
 
 
-/* The C64's text is PETSCII: 0x41-0x5A are its lower case letters and
- * 0xC1-0xDA its capitals. As Blizzard Pass's print routine ($9AE1) does it,
- * a character is masked with 0x7F and drawn if it is then 0x20-0x5F; the
- * rest, 127 and 0xFF among them, draw nothing (checked in VICE). Of the
- * control codes, 0x0D and 0x8D end the line and 0x9D moves the cursor
- * left; reverse (0x12, 0x92) and the colour codes are ignored here. */
+/* The C64's colour codes, in the order of the inks they set: black, white,
+ * red, cyan, purple, green, blue, yellow, orange, brown, light red, dark
+ * grey, grey, light green, light blue and light grey. */
+static const uchar c64_colour_codes[16] = {
+    0x90, 0x05, 0x1C, 0x9F, 0x9C, 0x1E, 0x1F, 0x9E,
+    0x81, 0x95, 0x96, 0x97, 0x98, 0x99, 0x9A, 0x9B
+};
+
+/* The C64's text is PETSCII, printed in the character set with lower case
+ * letters, as Blizzard Pass's print routine ($9AE1) does it (checked in
+ * VICE). A character masked with 0x7F is drawn if it is then 0x20-0x5F,
+ * as the screen code it is less 0x40 for each of its top two bits: 0x41-0x5A
+ * are the lower case letters, 0xC1-0xDA the capitals, and 0xA0-0xBF, 0xC0
+ * and 0xDB-0xDF graphics (Yellow Peril's title box, Subsunk's pictures).
+ * 0xA0 is a blank. The rest, 127 and 0xFF among them, draw nothing. Of the
+ * control codes ($9B7C), 0x0D and 0x8D end the line, 0x9D moves the cursor
+ * left, 0x12 and 0x92 turn reverse on and off, and the colour codes set the
+ * ink. */
 static void expch_c64(uchar cch)
 {
-    uchar c = cch & 0x7F;
+    uchar c = cch & 0x7F, sc;
+    int i;
 
     if (cch == 0x0D || cch == 0x8D) opch32('\n');
     else if (cch == 0x9D) opch32(8);
+    else if (cch == 0x12) set_attr(cap.attr | 0x80);
+    else if (cch == 0x92) set_attr(cap.attr & 0x7F);
     else if (c >= 0x20 && c < 0x60)
-	opch32(cch >= 'A' && cch <= 'Z' ? tolower(cch) : c);
+    {
+	sc = (uchar)(cch - (cch & 0x80 ? 0x40 : 0) - (cch & 0x40 ? 0x40 : 0));
+	if (sc == 0x60) opch32(' ');
+	else if (sc == 0x40 || sc >= 0x5B) opgfx((uchar)(C64_GLYPH + sc - 0x40));
+	else if (cch == 0x5C) opch32((char)0xA3);	/* the pound sign */
+	else opch32(cch >= 'A' && cch <= 'Z' ? tolower(cch) : c);
+    }
+    else
+	for (i = 0; i < 16; i++)
+	    if (cch == c64_colour_codes[i])
+		set_attr((uchar)((cap.attr & 0x80) | i));
 }
 
 static void expch_cpc(uchar cch)

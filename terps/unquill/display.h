@@ -42,6 +42,12 @@ extern Capture cap;
  * draws each location's picture with coloured spaces and graphics this way. */
 #define CAP_ATTR '\x02'
 
+/* On the C64, an attribute is the ink, 0-15, in bits 0-3, and reverse in
+ * bit 7; the paper is the screen's (c64_paper). The C64's print routine
+ * keeps reverse in $C7 and the ink in $0286. */
+uchar c64_paper(void);
+void set_attr(uchar a);		/* PRINT goes on in colours `a` */
+
 /* The screen's columns: 32 on the Spectrum, 40 on the C64 and the CPC. */
 #define SCREEN_COLS_MAX 40
 #define SCREEN_COLS (arch == ARCH_SPECTRUM ? 32 : 40)
@@ -80,6 +86,11 @@ extern const char font_symbols[FONT_SYMBOL_COUNT + 1];
 void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */
 
 /* --- glyphs.c ------------------------------------------------------------- */
+
+/* The C64's graphics characters, screen codes 0x40 to 0x7F of its character
+ * set, are printed as graphics codes C64_GLYPH + the screen code - 0x40. */
+#define C64_GLYPH 128
+char glyph_ascii(uchar ch);	/* a graphic as a character, where it can't be drawn */
 
 void glyph_font_changed(void);	/* forget the pictures made from the font */
 
