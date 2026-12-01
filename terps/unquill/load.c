@@ -346,26 +346,112 @@ static int c64_find_moved_page(uchar *img, long *shift, long *from)
     return 0;
 }
 
-/* A BASIC program further up a program unp64 gives (2-byte load address
- * and data, `len` bytes in all), at the start of a page: a line linking to
- * one further on in 0x08xx (The Cup's links past its end), with a SYS and
- * digits. A
- * cracker's intro in front of The Witch and The Cup copies $2700 up to
- * $0801 and runs it, and that program is packed again. Writes the program
- * as one, loaded at 0x801, to `out` and returns its length, or 0. */
+/* How many pages the copy loop at img[i] moves, if it counts them: it
+ * steps its STA's high byte (INC) and stops when that reaches a page (LDA,
+ * CMP #). Subsunk's, at $C000, copies 7 pages from $C044 to $0801.
+ * Yellow Peril's compares its LDA's, so is taken as moving the rest of the
+ * program. Returns 0 if it does not count. */
+static long c64_mover_pages(uchar *img, long len, long i)
+{
+    long load = img[0] | (img[1] << 8), hi = load - 2 + i + 5, j, k;
+
+    for (j = i + 6; j + 3 <= len && j < i + 24; j++)
+	if (img[j] == 0xEE && (img[j + 1] | (img[j + 2] << 8)) == hi)
+	    for (k = j + 3; k + 5 <= len && k < j + 16; k++)
+		if (img[k] == 0xAD && (img[k + 1] | (img[k + 2] << 8)) == hi
+		    && img[k + 3] == 0xC9)
+		    return img[k + 4] > 0x08 ? img[k + 4] - 0x08 : 0;
+    return 0;
+}
+
+/* The program at img with `pages` pages from the copy loop at img[i]'s
+ * source laid over it at 0x801, loaded at 0x801, written to `out`; returns
+ * its length, or 0 if that changes nothing. */
+static long c64_moved_block(uchar *img, long len, uchar *out, long i,
+			    long pages)
+{
+    long load = img[0] | (img[1] << 8), src = img[i + 1] | (img[i + 2] << 8);
+    long end = load + len - 2, n = pages * 0x100;
+    uchar *m;
+
+    if (end > 0x10000 || src + n > 0x10000 || src < 0x801 + n)
+	return 0;
+    if (end < 0x801 + n)
+	end = 0x801 + n;
+    m = calloc(0x10000, 1);
+    if (!m)
+	return 0;
+    memcpy(m + load, img + 2, len - 2);
+    if (!memcmp(m + 0x801, m + src, n))
+    {
+	free(m);
+	return 0;
+    }
+    memmove(m + 0x801, m + src, n);
+    out[0] = 0x01;
+    out[1] = 0x08;
+    memcpy(out + 2, m + 0x801, end - 0x801);
+    free(m);
+    return end - 0x801 + 2;
+}
+
+/* A program that a program unp64 gives (2-byte load address and data,
+ * `len` bytes in all) moves down to 0x801 and runs: a loop that copies
+ * page by page, LDA $hh00,X then STA $0801,X (or both with Y). A cracker's
+ * intro in front of The Witch and The Cup copies $2700 up, Yellow Peril's
+ * loader $4800 up and The Black Jewel's $3200 up, storing each byte to
+ * the screen too, and each program is packed again. Writes what lies from
+ * the first page copied up to the end, loaded at 0x801, to `out` and
+ * returns its length, or 0. A loop that counts its pages moves only those,
+ * onto the rest of the program, which is in place. */
+static long c64_moved_program(uchar *img, long len, uchar *out)
+{
+    long load = img[0] | (img[1] << 8), i, from, pages, moved;
+
+    for (i = 2; i + 6 <= len; i++)
+    {
+	if (!((img[i] == 0xBD && img[i + 3] == 0x9D)
+	      || (img[i] == 0xB9 && img[i + 3] == 0x99))
+	    || img[i + 4] != 0x01 || img[i + 5] != 0x08)
+	    continue;
+	if ((pages = c64_mover_pages(img, len, i)) > 0
+	    && (moved = c64_moved_block(img, len, out, i, pages)) > 0)
+	    return moved;
+	if (img[i + 1] != 0x00)
+	    continue;
+	from = (img[i + 2] << 8) - load + 2;
+	if (from < 2 || from >= len)
+	    continue;
+	if (len - from > 0x10000 - 0x801)
+	    len = from + 0x10000 - 0x801;
+	out[0] = 0x01;
+	out[1] = 0x08;
+	memcpy(out + 2, img + from, len - from);
+	return len - from + 2;
+    }
+    return 0;
+}
+
+/* A BASIC program further up a program unp64 gives, packed with a SYS
+ * stub of its own: a line linking to one further on in 0x08xx, with a SYS
+ * and a number. The Colour of Magic's intro carries one at $1201, packed
+ * twice more, whose line goes on "2085 HOTLINE". Writes the first such
+ * program, loaded at 0x801, to `out` and returns its length, or 0. */
 static long c64_embedded_basic(uchar *img, long len, uchar *out)
 {
-    long load = img[0] | (img[1] << 8), page, i, j;
+    long load = img[0] | (img[1] << 8), i, j;
 
-    for (page = 0x900; page < 0x10000; page += 0x100)
+    for (i = 0x900 - load + 2; i + 16 < len; i++)
     {
-	i = page - load + 2;
-	if (i < 2 || i + 16 >= len || img[i + 1] != 0x08 || img[i + 4] != 0x9E)
+	if (i < 2 || img[i + 1] != 0x08 || img[i + 4] != 0x9E)
 	    continue;
-	for (j = i + 5; j < len && (img[j] == ' ' || (img[j] >= '0' && img[j] <= '9')); j++)
+	for (j = i + 5; j < len && img[j] == ' '; j++)
 	    ;
-	if (j == i + 5 || j >= len || img[j] != 0
-	    || (img[i] | (img[i + 1] << 8)) < 0x801 + (j + 1 - i))
+	if (j >= len || img[j] < '0' || img[j] > '9')
+	    continue;
+	while (j < len && j < i + 80 && img[j])
+	    j++;
+	if (j >= len || img[j] || (img[i] | (img[i + 1] << 8)) < 0x801 + (j + 1 - i))
 	    continue;
 	out[0] = 0x01;
 	out[1] = 0x08;
@@ -385,7 +471,7 @@ static void load_t64(void)
     ushort start;
     uchar *raw = read_whole_file(".t64", &filelen), *prg, *img, *in;
     uchar *pass[C64_MAX_PASSES];
-    int npass, i;
+    int npass, i, entries;
     size_t outlen = 0;
 
     if (filelen < 96 || memcmp(raw, "C64", 3) != 0)
@@ -400,6 +486,18 @@ static void load_t64(void)
 	die("Bad file record in '%s'.", inname);
     datalen = filelen - dataoff;
 
+    /* The file runs up to the next one in the image, if any: The Colour of
+     * Magic's tape holds its four parts, and unp64 takes what follows the
+     * first for part of it. The entries' end addresses are often wrong. */
+    entries = raw[34] | (raw[35] << 8);
+    for (i = 1; i < entries && 64 + 32 * i + 32 <= filelen; i++)
+    {
+	uchar *e = raw + 64 + 32 * i;
+	long off = e[8] | (e[9] << 8) | ((long)e[10] << 16) | ((long)e[11] << 24);
+	if (e[0] && off > dataoff && off - dataoff < datalen)
+	    datalen = off - dataoff;
+    }
+
     /* Rebuild a .PRG (2-byte load address + data) for unp64. */
     prg = malloc(datalen + 2);
     if (!prg)
@@ -410,10 +508,11 @@ static void load_t64(void)
     free(raw);
 
     /* A program may be packed more than once: Africa Gardens is unpacked
-     * into another packed program, and The Witch into an intro that moves
-     * one into place. Unpack until unp64 recognises no more,
-     * then look for the database in the last result first, and in the
-     * program as it is on the tape last: Seaphant's is not packed. */
+     * into another packed program, and The Witch, Yellow Peril and The
+     * Black Jewel into one that moves another into place. Unpack until
+     * unp64 recognises no more, then look for the database in the last
+     * result first, and in the program as it is on the tape last:
+     * Seaphant's is not packed. */
     img = calloc(UNP64_OUTPUT_CAPACITY, 1);
     if (!img)
 	die("Out of memory.");
@@ -429,6 +528,7 @@ static void load_t64(void)
 	if (!img)
 	    break;
 	if (!unp64(in, inlen, img, &outlen, NULL)
+	    && !(outlen = (size_t)c64_moved_program(in, inlen, img))
 	    && !(outlen = (size_t)c64_embedded_basic(in, inlen, img)))
 	{
 	    free(img);
