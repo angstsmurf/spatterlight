@@ -1,5 +1,23 @@
+UnQuill in Spatterlight
+=======================
 
+This is UnQuill as a Glk interpreter: it plays Quill games, and nothing
+else. The disassembler, the Z-code converter and the options for them that
+the manual page below describes (-tx, -g, -O and the rest) are gone. The
+only option left is -l, which treats a Spectrum database as a later one
+when the interpreter cannot tell.
 
+It reads Spectrum .sna, .z80 and .tzx files, CPCEMU .sna snapshots, VICE
+.s64 snapshots and C64 .t64 tape images. Lines starting with # are the
+interpreter's own commands (#undo, #save, #restore, #restart, #quit,
+#transcript, #help), and never reach the game.
+
+Each source file opens with a comment saying what it holds. TODO.md says
+what has been done to the code and what is left, and test/ has the
+transcript tests:
+make -C test check (see test/Makefile and test/manifest.tsv).
+
+The original manual follows.
 
 UNQUILL(1)					       UNQUILL(1)
 

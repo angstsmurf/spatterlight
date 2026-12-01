@@ -200,15 +200,16 @@ initgame), each naming the sizes again.
       `player_chose()` there adds to it, from `myreadline` and `yesno`,
       which moved from playgame.c to input.c.
 
-## 9. Smaller notes
+## 9. Smaller notes — done
 
-- [ ] Mixed indentation: tabs, 2, 4 and 8 spaces, sometimes in a single
-      function (`runact`, `doproc`, `playgame`). Do one whitespace-only commit
-      with `clang-format` (or the repo's style), in a separate commit, after
-      the test target exists, so later diffs stay readable.
-- [ ] `uchar`/`ushort` typedefs could become `<stdint.h>` `uint8_t`/
-      `uint16_t`. This is optional and touches every line, so bundle it with
-      the format pass or skip it.
-- [ ] `README` describes the 2005 command-line disassembler options (`-tx`,
-      `-g`, and so on), which the Glk build no longer has. Add a short
-      Spatterlight-specific README section, or a pointer to this file.
+- [x] Indentation is one style: four-space steps, a tab for each eight
+      columns, Allman braces (`.clang-format`; `.clang-format-ignore`
+      leaves out zx_rom_font.h and test/). The pass took only clang-format's
+      leading indentation and kept each line's inner spacing, so tabs before
+      trailing comments and aligned tables stay; with all whitespace removed
+      every file is the same as before it.
+- [x] Skipped: `uchar`/`ushort` stay; `<stdint.h>` would touch every line
+      and change nothing.
+- [x] README starts with a section on this build: what it reads, the #
+      commands, where the tests are, and that the manual page's disassembler
+      options are gone.
