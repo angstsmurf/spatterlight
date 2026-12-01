@@ -5,15 +5,15 @@
 #ifndef UNQUILL_LOAD_H
 #define UNQUILL_LOAD_H
 
-void load_z80(void);		/* .z80 snapshot */
-void load_tzx(void);		/* .tzx tape image */
-void load_t64(void);		/* C64 .T64 tape image */
+/* Read the game file into zxmemory, by its extension: .z80, .tzx, .t64, or
+ * else a .sna, CPCEMU or VICE snapshot. Sets arch, mem_base and mem_size,
+ * and dbver where the format decides it. */
+void load_game_file(void);
+
+/* The database header's address. On the Spectrum this also decides whether
+ * the database is an early one, unless -l already said. */
+ushort find_database(void);
+
 void show_zx_loadscreen(void);	/* the loading screen a .z80 or .tzx had */
-
-/* Whether the 12 bytes at `p` are a Spectrum Quill database's colour table. */
-int zx_signature(const uchar *p);
-
-/* Whether a Spectrum database at `zxptr` reads as an early game. */
-int early_layout_fits(ushort zxptr);
 
 #endif

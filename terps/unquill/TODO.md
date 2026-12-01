@@ -86,33 +86,25 @@ Found while making the goldens:
 - [x] The `gli_*` settings, `gcellw`/`gcellh` and
       `gli_add_resource_from_path` are declared once, in `unquill.h`.
 
-## 3. `glk_main` (unquill.c:900-1161)
+## 3. `glk_main`
 
-- [ ] It does six things in one 260-line function: open the window, pick the
-      loader by extension or magic, find the signature for each arch, decide
-      the early or later layout, parse the header, and run the
-      play/restart/undo loop with a `goto resume`. Split it into
-      `load_game_file()`, `find_database()` → `zxptr`, `parse_header(zxptr)`
-      (filling `QuillDB`), and `run_game()`. A small loop replaces the `goto
-      resume`.
-- [ ] **The setjmp/longjmp retry is broader than it looks.** `zmem()` longjmps
-      on *any* Spectrum read below `mem_base`, and `myenv` stays armed for the
-      whole session. An out-of-range read during play, from a bad pointer in
-      a database or an Illustrator picture, therefore jumps back into
-      `glk_main`. There the header is re-parsed as dbver 10, the loading
-      screen shown again, and the game restarted from scratch with no
-      message. Since `early_layout_fits()` (added in cd7dbac4a) now decides
-      the layout up front, consider dropping the retry. Instead, make
-      `zmem()` out-of-range a plain `die()` once the header is parsed, or
-      return 0, as the C64/CPC path's message suggests.
-- [ ] The Spectrum signature scan (`unquill.c:1005-1018`) copies 12 bytes
-      through `zmem` into `sig[]` for each of about 41K addresses. That is
-      the only reason it needs `zmem`'s bounds check. `zx_img_signature`
-      already scans a flat image, so make one function do both.
-- [ ] There are two nearly identical "Whether a Spectrum database … reads as
-      an early game" comment blocks at `unquill.c:846-856`. Delete one.
-- [ ] The four loaders repeat the same pattern: "fstat, malloc whole file,
-      fread, die". Write one `read_whole_file(&len)` helper.
+- [x] `glk_main` opens the window, then calls `load_game_file()` (load.c:
+      by extension, with the .sna/CPCEMU/VICE reader now `load_snapshot()`),
+      `find_database()` → `zxptr` (which also decides early or later),
+      `parse_header(zxptr)` and `run_game()`. Two nested loops replace the
+      `goto resume`. `parse_header` fills the globals: a `QuillDB` struct
+      would touch every file for little gain, so it was left out.
+- [x] **The setjmp/longjmp retry is gone.** Once Shore Leave was fixed
+      (§0), no game in the suite took it. It could also restart a game
+      mid-play with no message. An out-of-range `zmem()` is now a plain
+      `die()` on every arch. `-l` still forces a later read.
+- [x] The two signature scans are one `find_signature(mem, base)`, which
+      reads the flat memory directly.
+- [x] The duplicate "reads as an early game" comment is gone.
+- [x] `read_whole_file()` does the fstat/malloc/fread for the .z80, .tzx
+      and .T64 loaders. A failed .sna read is a `die()`, not `perror` +
+      `exit`.
+- [x] `playgame()` takes no argument; it uses `proctab`/`resptab` (from §6).
 
 ## 4. Game state copying: one shape, four copies
 
@@ -193,10 +185,7 @@ names the sizes again: `37`, `255`, `0xDB`, `0x101`, `0x104`, `40`.
       consume" a space, and its last `return 0xFF` cannot be reached. Rewrite
       it as "copy up to 4 chars, pad, skip to the next word". `cplscmp`
       could be a loop.
-- [ ] `initgame(zxptr)` and `playgame(zxptr)` take `zxptr` only to find
-      `resptab`/`proctab`, which are already globals. `initgame` ignores the
-      parameter, and `playgame` re-reads `zword(zxptr+4/+6)`. Use
-      `resptab`/`proctab` and drop the parameter.
+- [x] `initgame`/`playgame` no longer take `zxptr` (done with §3).
 - [ ] `sysmess()` for dbver 0 duplicates `oneitem()`'s decode loop. It
       differs only in how it finds the start, skipping N messages instead of
       a pointer table. Write `print_text_at(addr)`, which both call.

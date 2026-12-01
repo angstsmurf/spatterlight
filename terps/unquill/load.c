@@ -1,7 +1,7 @@
 /* load.c: reading a game file into zxmemory.
  *
- * The .z80, .tzx and .T64 loaders, the Quill signature scan, the test for
- * an early database layout, and the Spectrum loading screen.
+ * The .sna, .z80, .tzx and .T64 loaders, the Quill signature scan, the
+ * test for an early database layout, and the Spectrum loading screen.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -26,30 +26,33 @@
  * ZX_SCREEN_COLS) and the decode helpers come from decompressz80.h. */
 static uchar *zxloadscreen = NULL;
 
+/* The whole game file, which the caller frees; `kind` names its format for
+ * the error message. */
+static uchar *read_whole_file(const char *kind, long *len)
+{
+    struct stat st;
+    uchar *raw;
+
+    if (fstat(fileno(infile), &st) != 0)
+	die("Cannot read %s file '%s'.", kind, inname);
+    raw = malloc(st.st_size ? (size_t)st.st_size : 1);
+    if (!raw || fread(raw, (size_t)st.st_size, 1, infile) != 1)
+	die("Cannot read %s file '%s'.", kind, inname);
+    *len = (long)st.st_size;
+    return raw;
+}
+
 /* Load a .z80 snapshot (the common Spectrum emulator format, which the
  * plain .SNA reader below cannot handle because it is usually compressed).
  * We decompress the whole 48K image with the shared decompressz80 library
  * and copy the part the Quill engine cares about (0x5C00 upwards) into
  * zxmemory, exactly as the .SNA path does. */
-void load_z80(void)
+static void load_z80(void)
 {
     long filelen;
-    uchar *raw;
+    uchar *raw = read_whole_file(".z80", &filelen);
     uchar *uncompressed;
     size_t len;
-
-    {
-        struct stat st;
-        if (fstat(fileno(infile), &st) != 0)
-            die("Cannot read .z80 file '%s'.", inname);
-        filelen = st.st_size;
-    }
-
-    raw = malloc(filelen);
-    if (!raw || fread(raw, filelen, 1, infile) != 1)
-    {
-	die("Cannot read .z80 file '%s'.", inname);
-    }
 
     len = (size_t)filelen;
     uncompressed = DecompressZ80(raw, &len);
@@ -250,23 +253,13 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
     return 0;
 }
 
-void load_t64(void)
+static void load_t64(void)
 {
     long filelen, dataoff, datalen, addr, shift;
     ushort start;
-    uchar *raw, *prg, *img;
+    uchar *raw = read_whole_file(".t64", &filelen), *prg, *img;
     size_t outlen = 0;
 
-    {
-	struct stat st;
-	if (fstat(fileno(infile), &st) != 0)
-	    die("Cannot read .t64 file '%s'.", inname);
-	filelen = st.st_size;
-    }
-
-    raw = malloc(filelen);
-    if (!raw || fread(raw, filelen, 1, infile) != 1)
-	die("Cannot read .t64 file '%s'.", inname);
     if (filelen < 96 || memcmp(raw, "C64", 3) != 0)
 	die("'%s' is not a C64 .t64 tape image.", inname);
 
@@ -331,7 +324,7 @@ void load_t64(void)
  * values must be ones the Spectrum accepts, so that a table that only counts
  * upwards through those numbers is not taken for one: A Shadow on Glass, a
  * Graphic Adventure Creator game, has 0x10 0x10 0x11 0x11 ... */
-int zx_signature(const uchar *p)
+static int zx_signature(const uchar *p)
 {
     int k;
 
@@ -344,14 +337,14 @@ int zx_signature(const uchar *p)
 	&& p[9] <= 1 && p[11] <= 1;	/* INVERSE, OVER: 0 or 1 */
 }
 
-/* Scan an absolute 64K Spectrum image for the Quill database signature.
- * Returns its address, or 0 if absent. Matches the search range used by the
- * main loader. */
-static ushort zx_img_signature(const uchar *img)
+/* The address of the Quill signature in Spectrum memory from 0x5C00 up, or
+ * 0. `mem` holds the memory from address `base`: 0 for a whole 64K image,
+ * mem_base for zxmemory. */
+static ushort find_signature(const uchar *mem, ushort base)
 {
     ushort n;
     for (n = 0x5C00; n < 0xFFF5; n++)
-        if (zx_signature(img + n))
+        if (zx_signature(mem + (n - base)))
             return n;
     return 0;
 }
@@ -451,10 +444,10 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
  * when the standard pass yields no Quill database, we fall back to
  * tzx_rebuild_custom, which self-locates the concatenated code blocks. A
  * loading screen (a ~6912-byte block) is captured into zxloadscreen. */
-void load_tzx(void)
+static void load_tzx(void)
 {
     long filelen;
-    uchar *raw;
+    uchar *raw = read_whole_file(".tzx", &filelen);
     size_t pos;
     int pending_code = 0;     /* preceded by a standard CODE header        */
     int pending_basic = 0;    /* next data block is the BASIC loader        */
@@ -462,17 +455,6 @@ void load_tzx(void)
     uchar *img;               /* absolute 64K Spectrum image we assemble   */
     uchar *codebuf;
     size_t codelen = 0;
-
-    {
-        struct stat st;
-        if (fstat(fileno(infile), &st) != 0)
-            die("Cannot read .tzx file '%s'.", inname);
-        filelen = st.st_size;
-    }
-
-    raw = malloc(filelen);
-    if (!raw || fread(raw, filelen, 1, infile) != 1)
-        die("Cannot read .tzx file '%s'.", inname);
 
     if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
         die("'%s' is not a ZX Spectrum TZX tape image.", inname);
@@ -586,7 +568,7 @@ void load_tzx(void)
 tzx_done:
     /* Standard-loader game? The CODE blocks are already in place. Otherwise
      * rebuild from the gathered custom-loader code blocks. */
-    if (!zx_img_signature(img) && !tzx_rebuild_custom(img, codebuf, codelen))
+    if (!find_signature(img, 0) && !tzx_rebuild_custom(img, codebuf, codelen))
     {
         free(img);
         free(codebuf);
@@ -595,9 +577,7 @@ tzx_done:
             inname);
     }
 
-    /* Hand the running RAM window (0x5C00..0xFFFF) to the interpreter exactly
-     * as the .SNA path does, so the early/later database autodetection (which
-     * relies on out-of-range reads below mem_base triggering a retry) works. */
+    /* Hand the RAM from 0x5C00 up to the interpreter, as a .sna does. */
     mem_base = 0x5C00;
     mem_size = 0xA400;
     memset(zxmemory, 0, sizeof(zxmemory));
@@ -611,17 +591,12 @@ tzx_done:
 
 /* Whether a Spectrum database at `zxptr` reads as an early game: its table
  * pointers, and those of every location and message, all in RAM. A later
- * database read this way (its header has one byte more) points below RAM
- * somewhere, which zmem() would otherwise find only once the game was being
- * played, after Very Big Cave had printed a screen of misread text. */
-/* Whether a Spectrum database at `zxptr` reads as an early game: its table
- * pointers, and those of every location and message, all in RAM. A later
  * database read this way (its header has one byte more) points outside RAM
  * somewhere, which zmem() would otherwise find only once the game was being
  * played, after Very Big Cave had printed a screen of misread text. */
 
 /* A byte or word of the snapshot, or -1 outside it (where zmem() would
- * longjmp). */
+ * stop the game). */
 static int probe_byte(long addr)
 {
     if (addr < mem_base || addr >= (long)mem_base + mem_size)
@@ -641,7 +616,7 @@ static int probe_in_ram(long addr)
     return addr >= mem_base && probe_byte(addr) >= 0;
 }
 
-int early_layout_fits(ushort zxptr)
+static int early_layout_fits(ushort zxptr)
 {
     long loc, msg;
     int n, i, nloc_ = probe_byte(zxptr + 2), nmsg_ = probe_byte(zxptr + 3);
@@ -660,4 +635,85 @@ int early_layout_fits(ushort zxptr)
 	if (!probe_in_ram(probe_word(msg + 2 * n)))
 	    return 0;
     return 1;
+}
+
+/* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
+ * fixed place in the file. The screen and the printer buffer, which hold
+ * nothing of the game's, are skipped. */
+static void load_snapshot(void)
+{
+    char snapid[20];
+    long seekpos = 0x1C1B;	/* the Spectrum's 0x5C00 in a .sna */
+
+    if (fread(snapid, sizeof(snapid), 1, infile) != 1)
+	die("Not in Spectrum, CPC or C64 snapshot format.");
+
+    if (!memcmp(snapid, "MV - SNA", 9))
+    {
+	arch     = ARCH_CPC;
+	seekpos  = 0x1C00;
+	mem_base = 0x1B00;
+	mem_size = 0xA500;
+	dbver    = 10;	/* the CPC engine is the later Spectrum one */
+	glk_put_string("CPC snapshot signature found.\n");
+    }
+    if (!memcmp(snapid, "VICE Snapshot File\032", 19))
+    {
+	arch     = ARCH_C64;
+	seekpos  = 0x874;
+	mem_base = 0x800;
+	mem_size = 0xA500;
+	dbver    = 5;	/* the C64 engine is between the two Spectrum ones */
+	glk_put_string("C64 snapshot signature found.\n");
+    }
+    if (fseek(infile, seekpos, SEEK_SET)
+	|| fread(zxmemory, mem_size, 1, infile) != 1)
+	die("Cannot read '%s'.", inname);
+}
+
+/* Whether `name` ends in `ext`, in any case. */
+static int has_extension(const char *name, const char *ext)
+{
+    size_t n = strlen(name), e = strlen(ext);
+    return n >= e && !strcasecmp(name + n - e, ext);
+}
+
+void load_game_file(void)
+{
+    /* A Spectrum's RAM from 0x5C00 up, unless the loader says otherwise. */
+    arch     = ARCH_SPECTRUM;
+    mem_base = 0x5C00;
+    mem_size = 0xA400;
+
+    if (has_extension(inname, ".z80"))
+	load_z80();
+    else if (has_extension(inname, ".t64"))
+	load_t64();
+    else if (has_extension(inname, ".tzx"))
+	load_tzx();
+    else
+	load_snapshot();
+}
+
+ushort find_database(void)
+{
+    ushort sig;
+
+    switch (arch)
+    {
+    case ARCH_CPC:
+	return 0x1BD1;	/* where every CPC game's seems to be */
+    case ARCH_C64:
+	return 0x804;	/* load_t64() moves it there; a VICE snapshot has it there */
+    default:
+	sig = find_signature(zxmemory, mem_base);
+	if (!sig)
+	    die("%s does not seem to be a valid Quill .SNA file. "
+		"If you know it is, you have found a bug.", inname);
+	fprintf(stderr, "Quill signature found.\n");
+	/* The header follows the 12-byte signature and one more byte. */
+	if (!dbver && !early_layout_fits((ushort)(sig + 13)))
+	    dbver = 10;
+	return (ushort)(sig + 13);
+    }
 }

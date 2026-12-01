@@ -105,10 +105,7 @@ in the snapshots I have examined.
 
 #include "unquill.h"
 
-#include <setjmp.h>
-#include <sys/stat.h>
 #include <getopt.h>
-#include <strings.h>
 
 #include "load.h"
 
@@ -203,7 +200,7 @@ int glkunix_startup_code(glkunix_startup_t *data)
 #endif
 
 
-    while ((c = getopt(data->argc, data->argv, "lr:")) != -1)
+    while ((c = getopt(data->argc, data->argv, "l")) != -1)
     {
 	switch (c)
 	{
@@ -226,171 +223,9 @@ int glkunix_startup_code(glkunix_startup_t *data)
     return TRUE;
 }
 
-static jmp_buf myenv;
-
-void glk_main(void)
+/* Read the database header at `zxptr` into the globals. */
+static void parse_header(ushort zxptr)
 {
-    ushort n, seekpos;
-    ushort zxptr = 0;
-    int found = 0;
-    int running = 1;
-    
-    /* Set up GLK window. */
-    
-    mainwin = glk_window_open(0, 0, 0, wintype_TextBuffer, 0);
-    if (!mainwin)
-    {
-	fprintf(stderr, "could not create glk window!\n");
-	exit(1);
-    }
-    glk_set_window(mainwin);
-    
-    /* Load the snapshot. To save space, we ignore the printer
-    buffer and the screen, which can contain nothing of value. */
-
-    arch       = ARCH_SPECTRUM;
-    seekpos    = 0x1C1B;	/* Number of bytes to skip in the file */
-    mem_base   = 0x5C00;	/* First address loaded */
-    mem_size   = 0xA400;	/* Number of bytes to load from it */
-
-    /* .z80 snapshots are a different (and usually compressed) format, so
-    they get their own loader. Everything else is a raw .SNA-style dump. */
-    {
-	size_t namelen = strlen(inname);
-
-	if (namelen >= 4 && !strcasecmp(inname + namelen - 4, ".z80"))
-	{
-	    load_z80();
-	}
-	else if (namelen >= 4 && !strcasecmp(inname + namelen - 4, ".t64"))
-	{
-	    load_t64();
-	}
-	else if (namelen >= 4 && !strcasecmp(inname + namelen - 4, ".tzx"))
-	{
-	    load_tzx();
-	}
-	else
-	{
-	    char snapid[20];
-
-	    /* << v0.7: Check for CPC6128 format */
-
-	    if (fread(snapid, sizeof(snapid), 1, infile) != 1)
-	    {
-		die("Not in Spectrum, CPC or C64 snapshot format.");
-	    }
-
-	    /* CPCEMU snapshot */
-	    if (!memcmp(snapid, "MV - SNA", 9))
-	    {
-		arch = ARCH_CPC;
-
-		seekpos    = 0x1C00;
-		mem_base   = 0x1B00;
-		mem_size   = 0xA500;
-		dbver = 10;	/* CPC engine is equivalent to the "later" Spectrum one. */
-
-		glk_put_string("CPC snapshot signature found.\n");
-	    }
-
-	    /* VICE snapshot */
-	    if (!memcmp(snapid, "VICE Snapshot File\032", 19))
-	    {
-		arch = ARCH_C64;
-
-		seekpos    =  0x874;
-		mem_base   =  0x800;
-		mem_size   = 0xA500;
-		dbver = 5;	/* C64 engine is between the two Spectrum ones. */
-
-		glk_put_string("C64 snapshot signature found.\n");
-	    }
-
-	    /* >> v0.7 */
-
-	    /* Skip screen/printer buffer/registers and load the rest */
-
-	    if (fseek(infile,seekpos,SEEK_SET))
-	    {
-		perror(inname);
-		exit(1);
-	    }
-
-	    /* Load file */
-
-	    if (fread(zxmemory, mem_size, 1, infile) != 1)
-	    {
-		perror (inname);
-		exit(1);
-	    }
-	}
-    }
-    
-    /* .SNA read ok. Find a Quill signature */
-    
-    switch(arch)
-    {
-	case ARCH_SPECTRUM:
-	    
-	    /* I could _probably_ assume that the Spectrum database is 
-	    * always at one location for "early" and another for "late"
-	    * games. But this method is safer. */
-	    
-	    for (n = 0x5C00; n < 0xFFF5; n++)
-	    {
-		uchar sig[12];
-		int k;
-
-		for (k = 0; k < 12; k++)
-		    sig[k] = zmem(n + k);
-		if (zx_signature(sig))
-		{
-		    fprintf(stderr, "Quill signature found.\n");
-		    found = 1;
-		    zxptr = n + 13;
-		    break;
-		}
-	    }
-	    break;
-	    
-	case ARCH_CPC: 
-	    found = 1;
-	    zxptr = 0x1BD1;	/* From guesswork: CPC Quill files always seem to start at 0x1BD1 */
-	    break;
-	    
-	case ARCH_C64: 
-	    found = 1;
-	    zxptr = 0x804;	/* From guesswork: C64 Quill files always seem to start at 0x804 */
-	    break;
-    }
-    
-    if (!found)
-    {
-	die("%s does not seem to be a valid Quill .SNA file. "
-	    "If you know it is, you have found a bug.", inname);
-    }
-  
-    
-    if (arch == ARCH_SPECTRUM && !dbver && !early_layout_fits(zxptr))
-	dbver = 10;
-
-    /* If we later bomb on an invalid address, come back here and try with the -l option */
-    if (setjmp(myenv))
-    {
-	if (dbver == 10)
-	{
-	    die("Invalid address requested.");
-	}
-	else
-	{
-	    fprintf(stderr, "Retrying as a later version game.\n");
-	    dbver = 10;
-	}
-    }
-        
-    /* Setup memory and tables */
-    
     /* The UDGs: where the UDG system variable points, which the runtime sets
      * to the start of its database. A snapshot taken before that (Galaxias,
      * Robin of Sherlock, The Big Sleaze, Bored of the Rings parts 2 and 3) or
@@ -405,76 +240,86 @@ void glk_main(void)
 	udgbase = dbver ? zxptr - 13 - 169 : zxptr - 0x3DE;
     font_init();	/* the font it prints in */
 
-    maxcar1 = maxcar = zmem (zxptr);	/* Player's carrying capacity */
-    nobj             = zmem (zxptr +  1);	/* No. of objects */
-    nloc             = zmem (zxptr +  2);	/* No. of locations */
-    nmsg             = zmem (zxptr +  3);	/* No. of messages */
+    maxcar1 = maxcar = zmem(zxptr);	/* the carrying capacity */
+    nobj = zmem(zxptr + 1);
+    nloc = zmem(zxptr + 2);
+    nmsg = zmem(zxptr + 3);
     if (dbver)
     {
-	++zxptr;
-	nsys     = zmem (zxptr +  3);	/* No. of system messages */
-	vocab    = zword(zxptr + 18);	/* Words list */
-	dict     = zxptr + 29;		/* Expansion dictionary */
+	++zxptr;	/* a later header has one byte more */
+	nsys  = zmem(zxptr + 3);
+	vocab = zword(zxptr + 18);
+	dict  = zxptr + 29;
     }
-    else vocab = zword(zxptr + 16);
-    
-    resptab            = zword(zxptr +  4);
-    proctab            = zword(zxptr +  6);
-    objtab             = zword(zxptr +  8);
-    loctab             = zword(zxptr + 10);
-    msgtab             = zword(zxptr + 12);
-    if (dbver) sysbase = zword(zxptr + 14);
-    else       sysbase = udgbase + 168; /* Just after the UDGs */
-    conntab            = zword(zxptr + 14 + ( dbver ? 2 : 0));
-    if(dbver) objmap   = zword(zxptr + 22);
-    postab             = zword(zxptr + 18 + ( dbver ? 2 : 0 ));
+    else
+	vocab = zword(zxptr + 16);
 
-    /* Show the loading-screen picture (from a .z80 snapshot), if any, before
-     * the game text starts. */
-    show_zx_loadscreen();
+    resptab = zword(zxptr + 4);
+    proctab = zword(zxptr + 6);
+    objtab  = zword(zxptr + 8);
+    loctab  = zword(zxptr + 10);
+    msgtab  = zword(zxptr + 12);
+    if (dbver)
+	sysbase = zword(zxptr + 14);
+    else
+	sysbase = udgbase + 168;	/* just after the UDGs */
+    conntab = zword(zxptr + 14 + (dbver ? 2 : 0));
+    if (dbver)
+	objmap = zword(zxptr + 22);
+    postab  = zword(zxptr + 18 + (dbver ? 2 : 0));
+}
 
-    /* Run the game */
-
-    glk_put_string("\n");
-    
-   
-    ramsave[0x100] = 0; /* No position RAMsaved */
-    
-    while (running)
+/* Play games until the player quits. A game that ends asks whether to play
+ * again; besides yes and no it takes "#undo", which goes back to the move
+ * before the end and plays on, without starting again (and so without the
+ * introduction). */
+static void run_game(void)
+{
+    ramsave[0x100] = 0;	/* no position RAMSAVEd */
+    for (;;)
     {
 	estop = 0;
-	if (!gli_determinism)
-	    set_erkyrath_random(0);
-	else
-	    set_erkyrath_random(1234);
-	undo_reset();	/* a brand-new game has no undo history */
-	initgame();	/* Initialise the game */
-resume:
-	playgame(zxptr); /* Play it */
-	if (estop)
+	set_erkyrath_random(gli_determinism ? 1234 : 0);
+	undo_reset();	/* a new game has no undo history */
+	initgame();
+	for (;;)
 	{
-	    estop=0;	/* Emergency stop operation, game restarts */
-	    continue;   /* automatically */
-	}
-	sysmess(13);
-	opch32('\n');
-	/* The game's "would you like to play again?" message is the first prompt
-	 * after death; besides yes/no it also accepts "#undo", which rolls back
-	 * to the move before the game ended and resumes the same game without
-	 * re-initialising (and so without replaying any intro). */
-	switch (end_game_prompt())
-	{
-	case END_UNDO:
-	    goto resume;
-	case END_QUIT:
-	    running = 0;
-	    sysmess(14);
+	    playgame();
+	    if (estop)
+		break;	/* an emergency stop: the game restarts */
+	    sysmess(13);
+	    opch32('\n');
+	    switch (end_game_prompt())
+	    {
+	    case END_UNDO:
+		continue;
+	    case END_QUIT:
+		sysmess(14);
+		return;
+	    default:
+		break;	/* END_AGAIN */
+	    }
 	    break;
-	case END_AGAIN:
-	default:
-	    break;	/* loop round and start a fresh game */
 	}
     }
+}
+
+void glk_main(void)
+{
+    mainwin = glk_window_open(0, 0, 0, wintype_TextBuffer, 0);
+    if (!mainwin)
+    {
+	fprintf(stderr, "could not create glk window!\n");
+	glk_exit();
+    }
+    glk_set_window(mainwin);
+
+    load_game_file();
+    parse_header(find_database());
+    show_zx_loadscreen();	/* a .z80's or .tzx's, if it had one */
+    glk_put_string("\n");
+
+    run_game();
 
     /* Flush and close any open transcript before we leave. */
     if (scriptstr)
@@ -487,34 +332,14 @@ resume:
     glk_put_string("\n");
 }
 
-
-
-/* All Spectrum memory accesses are routed through this procedure.
-* If TINY is defined, this accesses the .sna file directly.
-*/
+/* A byte of the game's memory. An address outside what was loaded means a
+ * bad pointer in the database, or not a Quill game at all. */
 uchar zmem(ushort addr)
 {
-    if (addr < mem_base || (arch != ARCH_SPECTRUM &&
-			    (addr >= (mem_base + mem_size))))
-    {
-	/* On the Spectrum this is normally just the early-format (dbver 0)
-	 * database probe overrunning; we longjmp back and retry as a later
-	 * game, so stay silent here. The alarming diagnostic is only useful
-	 * for the non-recoverable cases (other architectures, or a Spectrum
-	 * game that has already failed the retry, handled at the setjmp). */
-	if (arch != ARCH_SPECTRUM)
-	{
-	    glk_printf("\n\n*** Invalid address %4.4x requested ***\n\n", addr);
-	    glk_put_string("Probably not a Quilled game.\n");
-	    glk_exit();
-	}
-	longjmp(myenv, 1);
-    }
-    
+    if (addr < mem_base || (arch != ARCH_SPECTRUM && addr >= mem_base + mem_size))
+	die("Invalid address %4.4x requested. Probably not a Quill game.", addr);
     return zxmemory[addr - mem_base];
 }
-
-
 
 ushort zword(ushort addr)
 {

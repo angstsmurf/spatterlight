@@ -438,7 +438,7 @@ char present(uchar obj)
 
 
 
-void playgame(ushort zxptr)
+void playgame(void)
 {
 	uchar desc = 1, verb, noun, pn, r, n; 
 	char *lbstart;
@@ -502,7 +502,7 @@ void playgame(ushort zxptr)
 
 		verb = 0xFF; noun = 0xFF;
 		
-		r = doproc(zword(zxptr + 6), verb, noun);  /* The Process Table */
+		r = doproc(proctab, verb, noun);  /* The Process Table */
 		if      (r == 2) desc = 1;      /* DESC */
 		else if (r == 3) break;  	/* END  */
 		else
@@ -616,7 +616,7 @@ void playgame(ushort zxptr)
     	 			if (r == 0)
 				{
 			        /* Process "response" conditions */
-                                	r = doproc(zword(zxptr+4),verb,noun);
+                                	r = doproc(resptab,verb,noun);
                                 	if      (r == 2) desc=1;        /* DESC */
                                 	else if (r == 3) break;         /* END  */
 				}
