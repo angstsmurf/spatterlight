@@ -558,16 +558,33 @@ static void load_t64(void)
     fprintf(stderr, ".t64 C64 Quill game loaded.\n");
 }
 
-/* Scan an absolute 64K Spectrum image for the Quill database signature (the
- * byte pairs 0x10,0x11,0x12,0x13,0x14,0x15 at even offsets). Returns its
- * address, or 0 if absent. Matches the search range used by the main loader. */
+/* Whether the 12 bytes at p are the Quill database signature: the game's
+ * starting colours, as the Spectrum's control codes INK, PAPER, FLASH,
+ * BRIGHT, INVERSE and OVER (0x10 to 0x15), each followed by its value. The
+ * values must be ones the Spectrum accepts, so that a table that only counts
+ * upwards through those numbers is not taken for one: A Shadow on Glass, a
+ * Graphic Adventure Creator game, has 0x10 0x10 0x11 0x11 ... */
+static int zx_signature(const uchar *p)
+{
+    int k;
+
+    for (k = 0; k < 6; k++)
+	if (p[2 * k] != 0x10 + k)
+	    return 0;
+    return p[1] <= 9 && p[3] <= 9	/* INK, PAPER: 0-9 */
+	&& (p[5] <= 1 || p[5] == 8)	/* FLASH, BRIGHT: 0, 1 or 8 */
+	&& (p[7] <= 1 || p[7] == 8)
+	&& p[9] <= 1 && p[11] <= 1;	/* INVERSE, OVER: 0 or 1 */
+}
+
+/* Scan an absolute 64K Spectrum image for the Quill database signature.
+ * Returns its address, or 0 if absent. Matches the search range used by the
+ * main loader. */
 static ushort zx_img_signature(const uchar *img)
 {
     ushort n;
     for (n = 0x5C00; n < 0xFFF5; n++)
-        if (img[n  ] == 0x10 && img[n+2] == 0x11 &&
-            img[n+4] == 0x12 && img[n+6] == 0x13 &&
-            img[n+8] == 0x14 && img[n+10] == 0x15)
+        if (zx_signature(img + n))
             return n;
     return 0;
 }
@@ -642,9 +659,7 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
 
     /* Find the Quill signature within the concatenated code image. */
     for (sigoff = 0; sigoff + 11 < codelen; sigoff++)
-        if (codebuf[sigoff  ] == 0x10 && codebuf[sigoff+2] == 0x11 &&
-            codebuf[sigoff+4] == 0x12 && codebuf[sigoff+6] == 0x13 &&
-            codebuf[sigoff+8] == 0x14 && codebuf[sigoff+10] == 0x15)
+        if (zx_signature(codebuf + sigoff))
             break;
     if (sigoff + 11 >= codelen) return 0;            /* no database here */
 
@@ -992,9 +1007,12 @@ void glk_main(void)
 	    
 	    for (n = 0x5C00; n < 0xFFF5; n++)
 	    {
-		if ((zmem(n  ) == 0x10) && (zmem(n+2) == 0x11) && 
-		    (zmem(n+4) == 0x12) && (zmem(n+6) == 0x13) && 
-		    (zmem(n+8) == 0x14) && (zmem(n+10) == 0x15))
+		uchar sig[12];
+		int k;
+
+		for (k = 0; k < 12; k++)
+		    sig[k] = zmem(n + k);
+		if (zx_signature(sig))
 		{
 		    fprintf(stderr, "Quill signature found.\n");
 		    found = 1;
@@ -1017,7 +1035,7 @@ void glk_main(void)
     
     if (!found)
     {
-	die("%s does not seem to be a valid Quill .SNA file."
+	die("%s does not seem to be a valid Quill .SNA file. "
 	    "If you know it is, you have found a bug.", inname);
     }
   
