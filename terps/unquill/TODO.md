@@ -149,39 +149,27 @@ initgame), each naming the sizes again.
 - [x] PAUSE 13 ends through `glk_exit()`; ANYKEY's `fflush(stdout)` is gone.
 - [x] `EQ`/`GT`/`LT` read their two bytes with `++ccond` like the rest.
 
-## 6. The play loop (`playgame.c`)
+## 6. The play loop (`playgame.c`) — done
 
-- [ ] `playgame()` is 220 lines, with the meta-command switch inlined as a
-      block holding a `leave` flag. Pull out:
-      - `describe_location()`, the picture plus `status_begin`…`status_end`;
-      - `tick_flags_on_describe()` / `tick_flags_each_turn()` for the flag
-        2-10 decrements, which have magic numbers and are scattered across
-        two places;
-      - `read_command()`, the prompt plus the `*F`/`*O` diagnostics;
-      - `handle_meta(line)`, which returns continue, leave or parse;
-      - `try_move(verb)` for the connection-table walk.
-
-      The commented-out `if (verb < 20)` block can go.
-- [ ] The `*F`/`*O` diagnostics loop is written twice (`playgame.c:248` and
-      `527-534`); the end-game one only skips the lines. Use one helper.
-- [ ] **`is_undo_command` and `meta_command` parse the same syntax twice**
-      (`playgame.c:131` and `186`). Make `is_undo_command(line, bare)` call
-      `meta_command` (with an `allow_bare` flag).
-- [ ] **The comment on `meta_words` claims that the table "also drives the
-      #help listing"**, but `print_meta_help()` is a separate hard-coded list.
-      Add a help string to each table entry and loop over it, or fix the
-      comment.
-- [x] **The undo history is a linked list.** (Done in §4.) Trimming its oldest entry walks
-      the whole list on every turn once it is full (`playgame.c:91-98`). A
-      fixed ring of `MAX_UNDOS` structs needs no malloc and no walk.
-- [ ] `matchword()` decrements and then re-increments `*wordbeg` to "not
-      consume" a space, and its last `return 0xFF` cannot be reached. Rewrite
-      it as "copy up to 4 chars, pad, skip to the next word". `cplscmp`
-      could be a loop.
+- [x] `playgame()` is now a short loop over `describe_location()`,
+      `tick_flags_on_describe()`/`tick_flags_each_turn()` (with the flags'
+      meanings in a comment), `read_command()`, `handle_meta()` (which
+      returns `LINE_PARSE`, `LINE_AGAIN` or `LINE_LEAVE`) and `try_move()`.
+      The commented-out `if (verb < 20)` block is gone.
+- [x] One `read_line()` answers the `*F`/`*O` diagnostics, at the end-game
+      prompt too (it used to skip those lines without answering them).
+- [x] `meta_command(line, allow_bare)` replaces `is_undo_command`, and
+      `#help` is printed from the `meta_words` table, aliases in brackets.
+- [x] The undo history is a fixed ring (done in §4).
+- [x] `matchword()` copies up to four characters, pads them and skips to the
+      next word; `vocab_word_is()` replaces `cplscmp`. It still looks up a
+      run of spaces as a word of four spaces, as before.
 - [x] `initgame`/`playgame` no longer take `zxptr` (done with §3).
-- [ ] `sysmess()` for dbver 0 duplicates `oneitem()`'s decode loop. It
-      differs only in how it finds the start, skipping N messages instead of
-      a pointer table. Write `print_text_at(addr)`, which both call.
+- [x] `sysmess()` moved to text.c beside `oneitem()`; both print through
+      `print_text_at()`. **Bug:** in early games, system message 0 started
+      one byte early, at the last row of the last UDG. In Sub Sunk that byte
+      happens to print nothing; in a game where it decodes to a character,
+      "Everything is dark" would have had a stray one in front.
 
 ## 7. Output pipeline
 

@@ -112,27 +112,6 @@ static uchar restore_undo(void)
 	return 1;
 }
 
-/* True if the player's line is the interpreter UNDO meta-command. Leading and
- * trailing whitespace is ignored and the match is case-insensitive. During
- * normal play we require the '#' prefix so it can't clash with any UNDO word
- * in a game's own vocabulary; at the end-of-game prompt (allow_bare) a plain
- * "undo" is accepted too, as the game's parser is not involved there. */
-static uchar is_undo_command(const char *line, uchar allow_bare)
-{
-	while (*line == ' ' || *line == '\t') line++;
-	if (*line == '#') line++;
-	else if (!allow_bare) return 0;
-	if (tolower((uchar)line[0]) != 'u'
-	||  tolower((uchar)line[1]) != 'n'
-	||  tolower((uchar)line[2]) != 'd'
-	||  tolower((uchar)line[3]) != 'o')
-		return 0;
-	line += 4;
-	while (*line == ' ' || *line == '\t'
-	|| *line == '\r' || *line == '\n') line++;
-	return (*line == '\0');
-}
-
 /* Case-insensitively match word (which must be lower-case) at the front of
  * line; return the position just past it on success, or NULL. */
 static const char *match_word(const char *line, const char *word)
@@ -153,34 +132,37 @@ static const char *match_word(const char *line, const char *word)
 enum { META_NONE, META_UNDO, META_RESTORE, META_SAVE,
        META_RESTART, META_QUIT, META_TRANSCRIPT, META_HELP };
 
-/* Each meta-command word and the action it maps to (several words may share an
- * action, e.g. "transcript"/"script"). This table also drives the #help
- * listing, so the two can never drift apart. */
-static const struct { const char *name; int id; } meta_words[] = {
-	{ "undo",       META_UNDO },
-	{ "restore",    META_RESTORE },
-	{ "save",       META_SAVE },
-	{ "restart",    META_RESTART },
-	{ "quit",       META_QUIT },
-	{ "transcript", META_TRANSCRIPT },
-	{ "script",     META_TRANSCRIPT },
-	{ "help",       META_HELP },
-	{ "commands",   META_HELP },
+/* Each meta-command word, the action it maps to and its line in the #help
+ * listing. A word with no help line is another name for the one before it,
+ * and the listing shows it in brackets. */
+static const struct { const char *name; int id; const char *help; } meta_words[] = {
+	{ "undo",       META_UNDO,       "undo the last move" },
+	{ "save",       META_SAVE,       "save your position to a file" },
+	{ "restore",    META_RESTORE,    "restore a saved position" },
+	{ "restart",    META_RESTART,    "start the game again from the beginning" },
+	{ "quit",       META_QUIT,       "stop playing" },
+	{ "transcript", META_TRANSCRIPT, "start/stop recording a transcript" },
+	{ "script",     META_TRANSCRIPT, NULL },
+	{ "help",       META_HELP,       "show this list" },
+	{ "commands",   META_HELP,       NULL },
 };
+#define NMETA (sizeof meta_words / sizeof meta_words[0])
 
-/* If line is an interpreter meta-command, return its META_* id, else META_NONE.
- * Same surface syntax as is_undo_command: leading/trailing whitespace ignored,
- * case-insensitive, and the '#' prefix is required during play so a command can
- * never clash with a word in the game's own vocabulary. */
-static int meta_command(const char *line)
+/* If line is an interpreter meta-command, return its META_* id, else
+ * META_NONE. Leading and trailing whitespace is ignored and the match is
+ * case-insensitive. During play the '#' prefix is required, so a command can
+ * never clash with a word in the game's own vocabulary; at the end-of-game
+ * prompt (allow_bare) the game's parser is not involved, and a plain "undo"
+ * is accepted too. */
+static int meta_command(const char *line, int allow_bare)
 {
 	size_t k;
 
 	while (*line == ' ' || *line == '\t') line++;
-	if (*line != '#') return META_NONE;
-	line++;
+	if (*line == '#') line++;
+	else if (!allow_bare) return META_NONE;
 
-	for (k = 0; k < sizeof meta_words / sizeof meta_words[0]; k++)
+	for (k = 0; k < NMETA; k++)
 	{
 		const char *rest = match_word(line, meta_words[k].name);
 		if (!rest) continue;
@@ -194,14 +176,38 @@ static int meta_command(const char *line)
 /* Print the list of available meta-commands (the #help command). */
 static void print_meta_help(void)
 {
+	size_t k;
+
 	glk_printf("\nInterpreter commands (type with the '#'):\n");
-	glk_printf("  #undo       undo the last move\n");
-	glk_printf("  #save       save your position to a file\n");
-	glk_printf("  #restore    restore a saved position\n");
-	glk_printf("  #restart    start the game again from the beginning\n");
-	glk_printf("  #quit       stop playing\n");
-	glk_printf("  #transcript start/stop recording a transcript (#script)\n");
-	glk_printf("  #help       show this list (#commands)\n");
+	for (k = 0; k < NMETA; k++)
+	{
+		if (!meta_words[k].help)
+			continue;
+		glk_printf("  #%-10s %s", meta_words[k].name, meta_words[k].help);
+		if (k + 1 < NMETA && !meta_words[k + 1].help)
+			glk_printf(" (#%s)", meta_words[k + 1].name);
+		glk_printf("\n");
+	}
+}
+
+/* Read a line of input. A line that starts with '*' is one of the old
+ * diagnostics, which are answered and another line read: *F lists the
+ * flags and *O the object positions. */
+static void read_line(char *buf, int cap)
+{
+	int n;
+
+	myreadline(buf, cap);
+	while (buf[0] == '*')
+	{
+		if (buf[1] == 'F')
+			for (n = 0; n < NFLAGS - 1; n++)
+				glk_printf(" F%3.3d:%3.3d ", n, flags[n]);
+		if (buf[1] == 'O')
+			for (n = 0; n < NOBJPOS; n++)
+				glk_printf(" O%3.3d:%3.3d ", n, objpos[n]);
+		myreadline(buf, cap);
+	}
 }
 
 /* Discard the entire undo history. Called when a genuinely new game begins (a
@@ -231,11 +237,9 @@ int end_game_prompt(void)
 
 	while (1)
 	{
-		myreadline(line, 254);
-		while (line[0] == '*')		/* diagnostics */
-			myreadline(line, 254);
+		read_line(line, 254);
 
-		if (is_undo_command(line, 1))
+		if (meta_command(line, 1) == META_UNDO)
 		{
 			if (!undo_count)
 			{
@@ -409,265 +413,252 @@ char present(uchar obj)
 
 
 
+/* Object 0 is the light source: with flag 0 set the player is in the dark
+ * unless it is here. */
+static int is_dark(void)
+{
+	return flags[0] && !present(0);
+}
+
+/* Draw the location's picture and print its description and the objects
+ * there, as the Spectrum prints them. status_begin()/status_end() capture
+ * the text in between and lay it out. Only done for a genuine re-describe
+ * (movement, a DESC action, an undo or restore): draw_location_graphic
+ * redraws the whole picture and replays its reveal. */
+static void describe_location(void)
+{
+	if (!is_dark())
+		draw_location_graphic(CURLOC);
+
+	status_begin();
+	if (is_dark())
+	{
+		sysmess(0);
+		opch32('\n');
+	}
+	else
+	{
+		oneitem(loctab, CURLOC);
+		opch32('\n');
+		listat(CURLOC);
+		put_ch('\n');
+	}
+	status_end();
+}
+
+/* The countdown flags. 2-4 count the descriptions (3 those made in the
+ * dark, 4 those made in the dark without the light source), and 5-10 the
+ * turns (9 in the dark, 10 in the dark without the light source). The
+ * turn counters go down after the process table runs, which Bugsy needs. */
+static void tick_flags_on_describe(void)
+{
+	if (flags[2]) flags[2]--;
+	if (flags[0] && flags[3]) flags[3]--;
+	if (is_dark() && flags[4]) flags[4]--;
+}
+
+static void tick_flags_each_turn(void)
+{
+	int n;
+
+	for (n = 5; n <= 8; n++)
+		if (flags[n]) flags[n]--;
+	if (flags[0] && flags[9]) flags[9]--;
+	if (is_dark() && flags[10]) flags[10]--;
+}
+
+/* Print one of the four prompts at random, and read the player's line. */
+static void read_command(char *buf, int cap)
+{
+	sysmess((erkyrath_random() & 3) + 2);
+	opch32('\n');
+	if (dbver == 0) sysmess(28);
+	read_line(buf, cap);
+}
+
+/* What the play loop does with a line after handle_meta(). */
+enum { LINE_PARSE, LINE_AGAIN, LINE_LEAVE };
+
+/* Act on an interpreter meta-command. None of these count as a turn.
+ * #undo/#restore/#save redescribe the location like the game's own verbs;
+ * the destructive #restart/#quit confirm first. */
+static int handle_meta(const char *line, uchar *desc)
+{
+	switch (meta_command(line, 0))
+	{
+	case META_UNDO:
+		if (restore_undo()) *desc = 1;
+		return LINE_AGAIN;
+	case META_TRANSCRIPT:
+		script_toggle();
+		return LINE_AGAIN;
+	case META_RESTORE:	/* synonym for the LOAD verb */
+		loadgame();
+		*desc = 1;
+		return LINE_AGAIN;
+	case META_SAVE:		/* synonym for the SAVE verb */
+		savegame();
+		*desc = 1;
+		return LINE_AGAIN;
+	case META_HELP:
+		print_meta_help();
+		return LINE_AGAIN;
+	case META_RESTART:
+		glk_printf("\nRestart from the beginning? ");
+		if (yesno() != 'Y') return LINE_AGAIN;
+		estop = 1;	/* glk_main restarts the game */
+		return LINE_LEAVE;
+	case META_QUIT:
+		glk_printf("\nStop playing this game? ");
+		if (yesno() != 'Y') return LINE_AGAIN;
+		return LINE_LEAVE;	/* -> "play again?" prompt */
+	default:
+		return LINE_PARSE;
+	}
+}
+
+/* Move the player if this location has a connection for verb. Any word can
+ * be a direction: Quill does not insist that it is below 20. */
+static int try_move(uchar verb)
+{
+	ushort conn = zword(2 * CURLOC + conntab);
+
+	for (; zmem(conn) != 0xFF; conn += 2)
+		if (zmem(conn) == verb)
+		{
+			CURLOC = zmem(conn + 1);
+			return 1;
+		}
+	return 0;
+}
+
 void playgame(void)
 {
-	uchar desc = 1, verb, noun, pn, r, n; 
-	char *lbstart;
-	ushort connbase;
-	char linebuf[255];
+	uchar desc = 1, verb, noun, r;
+	char line[255], *p;
 
 	/* The undo stack is *not* cleared here. playgame() is re-entered to
 	 * resume the same game after an undo-after-death (see end_game_prompt),
 	 * and that path must keep its history. A genuinely new game clears it via
 	 * undo_reset() in the caller's play loop. */
 
-	lbstart = linebuf;
-	while(1) /* Main loop */
+	for (;;)
 	{
-		/* `desc` marks a genuine re-describe (movement, a DESC condact, or
-		 * undo/restore): only then do we (re)draw the Illustrator picture and
-		 * run the once-per-description flag decrements. draw_location_graphic
-		 * redraws the whole bitmap (and replays its reveal), so it must not
-		 * fire on turns where the location is unchanged. */
-		if (desc && !(flags[0] && (!present(0))))
-			draw_location_graphic(CURLOC);
-
-		/* The location description and the objects present are printed
-		 * in the buffer when the location is described, as the Spectrum
-		 * prints them. status_begin()/status_end() capture the text in
-		 * between and lay it out. */
 		if (desc)
 		{
-			status_begin();
-			/* 0.7.5: Darkness */
-			if (flags[0] && (!present(0)))
-			{
-				sysmess(0);
-				opch32('\n');
-			}
-			else
-			{
-				oneitem(loctab,CURLOC);
-				opch32('\n');
-				listat(CURLOC);  /* List objects present */
-				put_ch('\n');
-			}
-			status_end();
-		}
-
-		if (desc)
-		{
+			describe_location();
+			tick_flags_on_describe();
 			desc = 0;
-
-		/* Decrement flags depending on location descriptions */
-
-			if (flags[2]) flags[2]--;
-			if (flags[0] && flags[3]) flags[3]--;
-			if (flags[0] && (!present(0)) && flags[4]) flags[4]--;
 		}
 
-		/* [new in 0.7.0: Flag decrements moved to *after* the
-                 * process table; this makes Bugsy work properly */
+		r = doproc(proctab, 0xFF, 0xFF);	/* The Process Table */
+		if (r == 2)		/* DESC */
+		{
+			desc = 1;
+			continue;
+		}
+		if (r == 3)		/* END */
+			return;
 
-		/* Process "process" conditions */
+		tick_flags_each_turn();
 
-		verb = 0xFF; noun = 0xFF;
-		
-		r = doproc(proctab, verb, noun);  /* The Process Table */
-		if      (r == 2) desc = 1;      /* DESC */
-		else if (r == 3) break;  	/* END  */
-		else
-		{ 
-                   /* Decrement flags not depending on location descriptions */
+		/* Snapshot the state shown to the player so that a later "#undo"
+		 * can roll this move back. */
+		save_undo();
 
-                	if (flags[5]) flags[5]--;
-                	if (flags[6]) flags[6]--;
-                	if (flags[7]) flags[7]--;
-                	if (flags[8]) flags[8]--;
-       	        	if (flags[0] && flags[9]) flags[9]--;
-	                if (flags[0] && (!present(0)) && flags[10]) flags[10]--;
- 
-			/* Snapshot the state shown to the player so that a later
-			 * "#undo" can roll this move back. */
-			save_undo();
+		read_command(line, 254);
+		switch (handle_meta(line, &desc))
+		{
+		case LINE_AGAIN:
+			continue;
+		case LINE_LEAVE:
+			return;
+		}
 
-			/* Print the prompt */
+		TURNLO++;
+		if (TURNLO == 0) TURNHI++;
 
-			pn = (erkyrath_random() & 3);
-			sysmess(pn + 2);
+		p = line;
+		verb = matchword(&p);
+		if (verb == 0xFF)
+		{
+			sysmess(6);	/* Unknown verb */
+			continue;
+		}
+		VERB = verb;
+		noun = matchword(&p);
+		NOUN = noun;
+		if (noun == 0xFF) noun = 0xFE;
+
+		/* v0.7.5: the response table runs after the attempt to move. */
+		if (try_move(verb))
+		{
+			desc = 1;
+			continue;
+		}
+		r = doproc(resptab, verb, noun);	/* The Response Table */
+		if (r == 2)		/* DESC */
+			desc = 1;
+		else if (r == 3)	/* END */
+			return;
+		else if (r == 0)	/* "I can't do that/go that way" */
+		{
+			sysmess(verb < 20 ? 7 : 8);
 			opch32('\n');
-			if (dbver == 0) sysmess(28);
-			myreadline(linebuf, 254);
-
-			while (linebuf[0] == '*')  /* Diagnostics: */
-			{
-				if (linebuf[1]=='F')  /* *F: dump flags */
-					for (n=0; n<36; n++) glk_printf(" F%3.3d:%3.3d ",n,flags[n]);
-				if (linebuf[1]=='O')  /* *O: dump object locations */
-					for (n=0; n<255; n++) glk_printf(" O%3.3d:%3.3d ",n,objpos[n]);
-				myreadline(linebuf,254);
-			}
-
-			/* Interpreter-level meta-commands. None of these count as
-			 * a turn (handled before TURNLO++). #undo/#restore/#save
-			 * redescribe the location like the game's own verbs; the
-			 * destructive #restart/#quit confirm first. A 'continue'
-			 * inside the switch re-loops; to leave the play loop we set
-			 * `leave` and break the loop after the switch (a plain
-			 * `break` would only leave the switch). */
-			{
-			int leave = 0;
-			switch (meta_command(linebuf))
-			{
-			case META_UNDO:
-				if (restore_undo()) desc = 1;
-				continue;
-			case META_TRANSCRIPT:
-				script_toggle();
-				continue;
-			case META_RESTORE:	/* synonym for the LOAD verb */
-				loadgame();
-				desc = 1;
-				continue;
-			case META_SAVE:		/* synonym for the SAVE verb */
-				savegame();
-				desc = 1;
-				continue;
-			case META_HELP:
-				print_meta_help();
-				continue;
-			case META_RESTART:
-				glk_printf("\nRestart from the beginning? ");
-				if (yesno() != 'Y') continue;
-				estop = 1;	/* glk_main restarts the game */
-				leave = 1;
-				break;
-			case META_QUIT:
-				glk_printf("\nStop playing this game? ");
-				if (yesno() != 'Y') continue;
-				leave = 1;	/* -> "play again?" prompt */
-				break;
-			default:
-				break;		/* not a meta-command: parse it */
-			}
-			if (leave) break;	/* exit the while(1) play loop */
-			}
-
-    			TURNLO++;
-			if (TURNLO == 0) TURNHI++;
-
-			/* Parse the input */
-	
-			lbstart = linebuf;
-			verb    = matchword(&lbstart);
-			if (verb != 0xFF)
- 			{
- 				VERB = verb;
-				noun = matchword(&lbstart);
-				NOUN = noun;
-				if (noun == 0xFF) noun = 0xFE;
-
-	/* v0.7.5: Moved "response" conditions to after the attempt to 
-	 *         move the player
-	 */
-
-    	/* Attempt to move player */
-				r = 0;
-/*				if (verb < 20)*/   /* A movement word       */
-/*				{  * This test is incorrect; Quill does not *
- *				   * insist on the word number being < 20   */
-					connbase = zword(2*CURLOC+conntab);
-					while ((!r) && (zmem(connbase) != 0xFF)) if (verb == zmem(connbase))
-					{
-						CURLOC=zmem(++connbase);
-						desc = 1; r = 1;
-					}
-				   	else connbase += 2; 
-	    			/* } */
-    	 			if (r == 0)
-				{
-			        /* Process "response" conditions */
-                                	r = doproc(resptab,verb,noun);
-                                	if      (r == 2) desc=1;        /* DESC */
-                                	else if (r == 3) break;         /* END  */
-				}
-				/* Print "I can't do that/go that way" */
-				if (r == 0)
-				{
-					if (verb < 20) sysmess(7); 
-					else           sysmess(8);
-					opch32('\n');
-				}	
-        		}
-        		else sysmess(6); /* Unknown verb */
-      		}
+		}
 	}
 }
 
 
-
-
-static uchar cplscmp(ushort first, char *snd)
+/* Whether the vocabulary entry at addr spells word, four characters padded
+ * with spaces. Vocabulary is stored complemented. */
+static int vocab_word_is(ushort addr, const char *word)
 {
-	if (((255-(zmem(first++))) & 0x7F) != (snd[0])) return 0;
-	if (((255-(zmem(first++))) & 0x7F) != (snd[1])) return 0;
-	if (((255-(zmem(first++))) & 0x7F) != (snd[2])) return 0;
-	if (((255-(zmem(first++))) & 0x7F) != (snd[3])) return 0;
+	int i;
+
+	for (i = 0; i < 4; i++)
+		if (((0xFF - zmem(addr + i)) & 0x7F) != (uchar)word[i])
+			return 0;
 	return 1;
 }
 
+static int ends_word(char c)
+{
+	return c == '\0' || c == ' ' || c == '\n' || c == '\r';
+}
 
-
-
+/* Match a word of player input with the vocabulary table: the first word
+ * from *wordbeg on that is in it, by its first four letters. Returns its
+ * number and leaves *wordbeg after it, or 0xFF at the end of the line. As
+ * Quill does, a run of spaces (or nothing at all) is looked up as a word of
+ * four spaces. */
 static uchar matchword(char **wordbeg)
 {
-/* Match a word of player input with the vocabulary table */
-
-	ushort matchp=vocab;
-	char wordbuf[5];
+	char *p = *wordbeg;
+	char word[4];
+	ushort entry;
 	int i;
 
-	wordbuf[4]=0;
-	while(1)
+	for (;;)
 	{
-		for (i=0; i<4; i++)
-		{
-			wordbuf[i]=(**wordbeg);
-			if (islower(wordbuf[i])) wordbuf[i] = toupper(wordbuf[i]);	/* (v0.4.1), was munging numbers */
-			if (wordbuf[i]==0)    wordbuf[i]=' ';
-			if (wordbuf[i]=='\n') wordbuf[i]=' ';
-			if (wordbuf[i]=='\r') wordbuf[i]=' ';
-			if (wordbuf[i]==' ')  (*wordbeg)--;
-			(*wordbeg)++;
-		}
-		while ((**wordbeg) 
-		&&     (**wordbeg!='\n')
-		&&     (**wordbeg!='\r')
-		&&     (**wordbeg!=' '))
-			(*wordbeg)++; 
-		while (zmem(matchp))
-		{
-			if (cplscmp(matchp,wordbuf))
+		for (i = 0; i < 4; i++)	/* (v0.4.1) uppercase only letters */
+			word[i] = ends_word(*p) ? ' ' : (char)toupper((uchar)*p++);
+		while (!ends_word(*p))
+			p++;
+		for (entry = vocab; zmem(entry); entry += 5)
+			if (vocab_word_is(entry, word))
 			{
-				return zmem(matchp+4);
+				*wordbeg = p;
+				return zmem(entry + 4);
 			}
-			matchp+=5;
-		}
-		matchp=vocab;
-		
-		if (((**wordbeg)==0)
-		||  ((**wordbeg)=='\r')
-		||  ((**wordbeg)=='\n'))
-		return 0xFF;
-
-		while ((**wordbeg)==0x20)
+		if (*p != ' ')
 		{
-			if ((**wordbeg)==0) return 0xFF;
-			(*wordbeg)++;
+			*wordbeg = p;
+			return 0xFF;
 		}
+		while (*p == ' ')
+			p++;
 	}
-	return 0xFF;
-		
 }
 
 
@@ -768,34 +759,3 @@ char yesno(void)
     }
     return('N');
 }
-
-
-
-void sysmess(uchar sysno)
-{
-	uchar  cch = 0;
-	ushort msgadd;
-
-	if (dbver > 0) 
-	{	
-		oneitem(sysbase,sysno);
-		return;
-	}
-	msgadd = sysbase;
-	while (sysno)	/* Skip (sysno) messages */
-	{
-		while (cch != 0x1F) cch = 0xFF - (zmem(msgadd++));
-		sysno--;
-		cch = 0xFF - (zmem(msgadd++));
-      	}
-	msgadd--;
-	expch_reset();
-	while (cch != 0x1F)
-	{
-		cch = 0xFF - (zmem(msgadd++));
-		expch (cch,&msgadd);
-	}
-}
-
-
-

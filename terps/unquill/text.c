@@ -19,31 +19,45 @@
 #include "unquill.h"
 
 
+/* The text at addr, stored complemented, up to its terminator: 0x1F on the
+ * Spectrum, 0 on the CPC and C64. */
+static void print_text_at(ushort addr)
+{
+    uchar term = arch == ARCH_SPECTRUM ? 0x1F : 0;
+    uchar cch;
+
+    expch_reset();
+    while ((cch = 0xFF - zmem(addr++)) != term)
+	expch(cch, &addr);
+}
+
+/* Text number item from a table of pointers to texts. */
 void oneitem(ushort table, uchar item)
 {
-    ushort n;
-    uchar  cch;
-	uchar  term;
+    xpos = 0;
+    print_text_at(zword(table + 2 * item));
+}
 
-	if (arch == ARCH_SPECTRUM) term = 0x1F; else term = 0;
-//	cch = ~term;
-    
-    n=zword(table+2*item);
-    xpos=0;
-    expch_reset();
+/* A system message. Early Spectrum games have no table of pointers to them:
+ * they follow each other from sysbase. */
+void sysmess(uchar sysno)
+{
+    ushort addr = sysbase;
 
-    while (1)
-        {
-        cch=(0xFF-(zmem(n++)));
-		if (cch == term) break;
-        expch(cch,&n);
-        }
+    if (dbver > 0)
+    {
+	oneitem(sysbase, sysno);
+	return;
+    }
+    while (sysno--)
+	while (0xFF - zmem(addr++) != 0x1F)
+	    ;
+    print_text_at(addr);
 }
 
 
 void clrscr(void)
 {
-    //glk_put_string("\n\n-- clear --\n\n");
     glk_window_clear(mainwin);
 }
 
