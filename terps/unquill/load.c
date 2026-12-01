@@ -179,10 +179,34 @@ static long safe_word(uchar *img, long size, long idx)
     return img[idx] | (img[idx + 1] << 8);
 }
 
+/* Whether a C64 text character is one a game would write: a printable
+ * PETSCII character, a line end, or one of the codes for colour (0x05,
+ * 0x1C, 0x1E, 0x1F, 0x81, 0x90, 0x95 to 0x9F), reverse (0x12, 0x92), case
+ * (0x0E, 0x8E) and the cursor (0x11, 0x91, 0x1D, 0x9D, 0x13, 0x93, 0x14).
+ * The Diplomat's Dilemma, Revenge of the Moon Goddess and many others colour
+ * their words, and were taken for something else. */
+static int c64_text_code(uchar cch)
+{
+    uchar c = cch & 0x7F;
+
+    if (c >= 32 && c < 127)
+	return 1;
+    switch (cch)
+    {
+    case 0x05: case 0x0D: case 0x0E: case 0x11: case 0x12: case 0x13:
+    case 0x14: case 0x1C: case 0x1D: case 0x1E: case 0x1F:
+    case 0x81: case 0x8D: case 0x8E: case 0x90: case 0x91: case 0x92:
+    case 0x93:
+	return 1;
+    default:
+	return cch >= 0x95 && cch <= 0x9F;
+    }
+}
+
 /* Decode the C64 Quill text record at image offset idx (bytes complemented,
  * terminated by the byte that decodes to zero) and return the percentage of
- * printable characters in [0,100], or -1 if it never terminates / is out of
- * range. */
+ * characters c64_text_code() takes, in [0,100], or -1 if it never
+ * terminates / is out of range. */
 static int c64_text_clean(uchar *img, long size, long idx)
 {
     int len = 0, good = 0;
@@ -193,8 +217,7 @@ static int c64_text_clean(uchar *img, long size, long idx)
 	uchar cch = (0xFF - img[idx++]) & 0xFF;
 	if (cch == 0)
 	    return len ? (good * 100 / len) : 100;
-	cch &= 0x7F;
-	if (cch == ' ' || (cch >= 9 && cch <= 13) || (cch >= 32 && cch < 127))
+	if (c64_text_code(cch))
 	    good++;
 	len++;
     }
@@ -210,11 +233,77 @@ static int c64_text_ptr(long ptr)
     return ptr > 0x804 && ptr < 0x10000;
 }
 
+/* Whether the n pointers of a table at offset idx each point higher than
+ * the one before. */
+static int c64_ptrs_rise(uchar *img, long size, long idx, int n)
+{
+    long prev = -1, ptr;
+    int i;
+
+    for (i = 0; i < n; i++)
+    {
+	ptr = safe_word(img, size, idx + 2 * i);
+	if (ptr <= prev)
+	    return 0;
+	prev = ptr;
+    }
+    return 1;
+}
+
+/* Whether a C64 Quill database header is at offset H of a decompressed
+ * image, with the address of each byte of its tables being its offset
+ * plus S: its system messages 1 to 4 and nearly all its locations decode
+ * as text. Every game checked against its RAM in VICE has 35 system
+ * messages; their carrying limits (Twilight Zone's is 100, Lifeboat's 255)
+ * and numbers of locations and messages (The Gift has four and ten) vary
+ * too much to check. */
+static int c64_db_at(uchar *img, long size, long H, long S)
+{
+    uchar nloc = img[H + 2], nmsg = img[H + 3], nsys = img[H + 4];
+    long loctop, sysbase;
+    int i, total;
+
+    if (!(nloc >= 1 && nmsg >= 1 && nsys == 35))
+	return 0;
+    loctop  = safe_word(img, size, H + 11);
+    sysbase = safe_word(img, size, H + 15);
+    if (loctop < 0x801 || safe_word(img, size, H + 13) < 0x801 ||
+	sysbase < 0x801)
+	return 0;
+
+    /* The texts follow each other, so their pointers go up: in all 100
+     * games checked in VICE, those to the system messages and to the
+     * locations do. Spyplane's tape has a stretch that passes for a header
+     * whose pointers are all one. */
+    if (!c64_ptrs_rise(img, size, sysbase - S, nsys) ||
+	!c64_ptrs_rise(img, size, loctop - S, nloc))
+	return 0;
+
+    /* System messages 1..4 are fixed Quill strings; they must decode.
+     * They may be empty: The Miser blanks 2 to 4. */
+    for (i = 1; i <= 4; i++)
+    {
+	long ptr = safe_word(img, size, (sysbase - S) + 2 * i);
+	if (!c64_text_ptr(ptr) || c64_text_clean(img, size, ptr - S) < 90)
+	    return 0;
+    }
+
+    /* Nearly all locations must decode cleanly (allow a few oddities). */
+    total = 0;
+    for (i = 0; i < nloc; i++)
+    {
+	long ptr = safe_word(img, size, (loctop - S) + 2 * i);
+	if (c64_text_ptr(ptr) && c64_text_clean(img, size, ptr - S) >= 90)
+	    total++;
+    }
+    return total >= nloc - nloc / 20;
+}
+
 /* Scan a decompressed C64 image for the Quill database header. The header is
  * not necessarily at 0x804 in the freshly-decompressed image (the game copies
- * itself up at runtime), so we find the offset H whose header decodes valid
- * system messages and locations, and return the shift S = 0x804 - H that puts
- * the database at 0x804. Returns 1 and sets *shift on success.
+ * itself up at runtime), so we find the offset H where c64_db_at() finds
+ * one, and return the shift S = 0x804 - H that puts the database at 0x804.
+ * Returns 1 and sets *shift on success.
  *
  * 0x804 itself is tried first. A program unpacked twice can come back as
  * the whole of memory, where the database is at 0x804 already, and the
@@ -227,46 +316,33 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
 	H = n ? n - 1 : 0x804;
 	if (n && H == 0x804)
 	    continue;
-	uchar car = img[H], nloc = img[H + 2], nmsg = img[H + 3], nsys = img[H + 4];
-	long S = 0x804 - H;
-	long loctop, msgtop, sysbase;
-	int i, total, ok;
-
-	if (!(car >= 1 && car <= 40 && nloc >= 8 && nmsg >= 8 &&
-	      nsys >= 8 && nsys <= 64))
-	    continue;
-	loctop  = safe_word(img, size, H + 11);
-	msgtop  = safe_word(img, size, H + 13);
-	sysbase = safe_word(img, size, H + 15);
-	if (loctop < 0x801 || msgtop < 0x801 || sysbase < 0x801)
-	    continue;
-
-	/* System messages 1..4 are fixed Quill strings; they must decode.
-	 * They may be empty: The Miser blanks 2 to 4. */
-	ok = 1;
-	for (i = 1; i <= 4 && ok; i++)
+	if (c64_db_at(img, size, H, 0x804 - H))
 	{
-	    long ptr = safe_word(img, size, (sysbase - S) + 2 * i);
-	    if (!c64_text_ptr(ptr) || c64_text_clean(img, size, ptr - S) < 90)
-		ok = 0;
+	    *shift = 0x804 - H;
+	    return 1;
 	}
-	if (!ok)
-	    continue;
-
-	/* Nearly all locations must decode cleanly (allow a few oddities). */
-	total = 0;
-	for (i = 0; i < nloc; i++)
-	{
-	    long ptr = safe_word(img, size, (loctop - S) + 2 * i);
-	    if (c64_text_ptr(ptr) && c64_text_clean(img, size, ptr - S) >= 90)
-		total++;
-	}
-	if (total < nloc - nloc / 20)
-	    continue;
-
-	*shift = S;
-	return 1;
     }
+    return 0;
+}
+
+/* A page of an unpacked program whose header, at its offset 4, has its
+ * tables where they are: the game copies it down to 0x800 as it starts. The
+ * Helm's does, from 0x8800, at 0x8700. The image is the program as unp64
+ * gives it, its load address in front, so the address of offset i is i +
+ * S, S being that address less 2. Returns 1 and sets *shift to S and *from
+ * to the page's offset on success. */
+static int c64_find_moved_page(uchar *img, long *shift, long *from)
+{
+    long S = (img[0] | (img[1] << 8)) - 2, page;
+
+    for (page = 0x900; page < 0x10000; page += 0x100)
+	if (page - S >= 0 && page - S + 0x100 <= 0x10000 &&
+	    c64_db_at(img, 0x10000, page + 4 - S, S))
+	{
+	    *shift = S;
+	    *from = page - S;
+	    return 1;
+	}
     return 0;
 }
 
@@ -275,11 +351,11 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
 
 static void load_t64(void)
 {
-    long filelen, dataoff, datalen, addr, shift, inlen;
+    long filelen, dataoff, datalen, addr, shift, inlen, moved;
     ushort start;
     uchar *raw = read_whole_file(".t64", &filelen), *prg, *img, *in;
     uchar *pass[C64_MAX_PASSES];
-    int npass;
+    int npass, i;
     size_t outlen = 0;
 
     if (filelen < 96 || memcmp(raw, "C64", 3) != 0)
@@ -326,14 +402,18 @@ static void load_t64(void)
     if (!npass)
 	die("Could not decompress the C64 program in '%s'.", inname);
 
+    /* A header in place in any pass comes before a moved page. */
     img = NULL;
-    while (npass--)
-    {
-	if (!img && c64_find_db_shift(pass[npass], 0x10000, &shift))
-	    img = pass[npass];
-	else
-	    free(pass[npass]);
-    }
+    moved = -1;
+    for (i = npass - 1; i >= 0 && !img; i--)
+	if (c64_find_db_shift(pass[i], 0x10000, &shift))
+	    img = pass[i];
+    for (i = npass - 1; i >= 0 && !img; i--)
+	if (c64_find_moved_page(pass[i], &shift, &moved))
+	    img = pass[i];
+    for (i = 0; i < npass; i++)
+	if (pass[i] != img)
+	    free(pass[i]);
     if (!img)
 	die("No C64 Quill database found in '%s'.", inname);
 
@@ -349,6 +429,8 @@ static void load_t64(void)
 	if (si >= 0 && si < 0x10000)
 	    zxmemory[addr] = img[si];
     }
+    if (moved >= 0)
+	memcpy(zxmemory + 0x800, img + moved, 0x100);
     free(img);
 
     fprintf(stderr, ".t64 C64 Quill game loaded.\n");
