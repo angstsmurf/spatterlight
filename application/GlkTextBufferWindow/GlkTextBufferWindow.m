@@ -11,6 +11,7 @@
 #import "MarginContainer.h"
 #import "BufferTextView.h"
 #import "Font3LayoutManager.h"
+#import "MyAttachmentCell.h"
 #include "glkimp.h"
 
 #import "DebugLog.h"
@@ -606,6 +607,48 @@
 
 - (NSRect)layoutManager:(NSLayoutManager *)layoutManager boundingBoxForControlGlyphAtIndex:(NSUInteger)glyphIndex forTextContainer:(NSTextContainer *)textContainer proposedLineFragment:(NSRect)proposedRect glyphPosition:(NSPoint)glyphPosition characterIndex:(NSUInteger)charIndex {
     return [Font3LayoutManager layoutManager:layoutManager boundingBoxForControlGlyphAtIndex:glyphIndex forTextContainer:textContainer proposedLineFragment:proposedRect glyphPosition:glyphPosition characterIndex:charIndex];
+}
+
+#pragma mark Inline images
+
+// A theme can cap the line height (a paragraph style's maximum line height),
+// and the cap applies to a line with an inline image in it too: a picture,
+// standing on the baseline, then runs up over the lines above. Make such a
+// line tall enough for the pictures in it. An image no taller than its font's
+// own line height (such as a graphics character drawn as an image) is text
+// sized, and keeps to the cap as the text does, so that rows of them still
+// meet when the cap is there to close the gaps between rows.
+- (BOOL)layoutManager:(NSLayoutManager *)layoutManager shouldSetLineFragmentRect:(inout NSRect *)lineFragmentRect lineFragmentUsedRect:(inout NSRect *)lineFragmentUsedRect baselineOffset:(inout CGFloat *)baselineOffset inTextContainer:(NSTextContainer *)textContainer forGlyphRange:(NSRange)glyphRange {
+    NSRange charRange = [layoutManager characterRangeForGlyphRange:glyphRange actualGlyphRange:NULL];
+    __block CGFloat above = 0, below = 0;
+    NSRect proposed = *lineFragmentRect;
+    [layoutManager.textStorage enumerateAttribute:NSAttachmentAttributeName inRange:charRange options:0 usingBlock:^(id value, NSRange range, BOOL *stop) {
+        if (![value isKindOfClass:[NSTextAttachment class]])
+            return;
+        id cell = ((NSTextAttachment *)value).attachmentCell;
+        if (![cell isKindOfClass:[MyAttachmentCell class]] || ((MyAttachmentCell *)cell).isMargin)
+            return;
+        // y is the image's bottom, measured up from the baseline.
+        NSRect frame = [(MyAttachmentCell *)cell cellFrameForTextContainer:textContainer proposedLineFragment:proposed glyphPosition:NSZeroPoint characterIndex:range.location];
+        NSFont *font = [layoutManager.textStorage attribute:NSFontAttributeName atIndex:range.location effectiveRange:NULL];
+        if (font && frame.size.height <= [layoutManager defaultLineHeightForFont:font])
+            return;
+        above = MAX(above, NSMaxY(frame));
+        below = MAX(below, -NSMinY(frame));
+    }];
+    if (above == 0 && below == 0)
+        return NO;
+
+    CGFloat grow = MAX(0, above - *baselineOffset);
+    CGFloat height = lineFragmentRect->size.height + grow;
+    height = MAX(height, *baselineOffset + grow + below);
+    if (grow == 0 && height == lineFragmentRect->size.height)
+        return NO;
+    *baselineOffset += grow;
+    CGFloat extra = height - lineFragmentRect->size.height;
+    lineFragmentRect->size.height = height;
+    lineFragmentUsedRect->size.height += extra;
+    return YES;
 }
 
 @end

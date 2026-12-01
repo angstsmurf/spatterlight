@@ -57,6 +57,7 @@
 ### General
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.
 - Text now flows beside a margin image drawn right after a flow break, instead of running underneath it.
+- A picture in the text no longer covers the lines above it when the theme sets a maximum line height. Its line is made tall enough for it, while images no bigger than a character keep to the theme's line height.
 - Command-O no longer brings forward a file dialog or an old panel whose buttons do nothing. It reuses only an Open Game panel that is showing.
 - Themes can have a light side and a dark side. With the new Light and dark mode check box on the Global tab of Preferences, Spatterlight follows the side for the system's appearance, and the small symbol before each tab title switches all of Spatterlight between light and dark mode. The colours a game takes from the theme, and the Infocom V6 screens, follow a switch while the game is running. The MS-DOS and DOSBox themes look the same in both modes, so their separate automatic versions are gone.
 - New Atari ST theme: the look of Infocom's Atari ST interpreters in medium resolution, with the system font of the EmuTOS operating system and a block cursor.
