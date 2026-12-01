@@ -61,21 +61,17 @@ static int     pic_scale = 1, pic_xoff = 0, pic_yoff = 0;
 /* Split-screen detection. Fullscreen Illustrator games paint the whole 176-pixel
  * plot area; later "split screen" games (e.g. Bugsy) only draw into a fixed band
  * at the top and leave the rest for text, which would otherwise render as a black
- * lower half. We measure how deep each picture actually draws (ill_bot_sy, the
- * lowest touched screen row of the current picture) and keep the session's
- * running maximum, rounded up to a character cell, as the window height
- * (ill_draw_h). It starts at 0 ("unknown" -> treat as full height) and only ever
- * grows, so the graphics window settles at the game's true picture-area height
- * without flicking shorter for sparsely drawn rooms. */
-static int     ill_bot_sy = -1;	/* deepest screen row drawn by current picture */
+ * lower half. After each picture we find the deepest screen row that shows
+ * anything but the location's blank paper (ill_visible_depth) and keep the
+ * session's running maximum, rounded up to a character cell, as the window
+ * height (ill_draw_h). It is measured on the finished picture rather than on
+ * every pixel or cell touched, because a fill can flood the whole empty area
+ * below the band without changing how it looks: Robin of Sherlock's forest path
+ * SHADEs the background with pattern 0 in black on black. It starts at 0
+ * ("unknown" -> treat as full height) and only ever grows, so the graphics
+ * window settles at the game's true picture-area height without flicking
+ * shorter for sparsely drawn rooms. */
 static int     ill_draw_h = 0;	/* picture-area height in pixels (0 = unknown) */
-
-static void ill_track(int y)	/* y is a plot row (0 = bottom) */
-{
-    int sy = ILL_H - 1 - y;	/* convert to a top-down screen row */
-    if (sy >= 0 && sy < ILL_H && sy > ill_bot_sy)
-	ill_bot_sy = sy;
-}
 
 /* The Illustrator plots in a 256x176 area with y measured up from the bottom;
  * the Spectrum screen is addressed top-down. These map a plot coordinate to a
@@ -94,7 +90,6 @@ static void ill_putpix(int x, int y, int set)
     int sy = ILL_H - 1 - y, off = ill_bmoff(x, sy), bit = 0x80 >> (x & 7);
     if (set) picscr[off] |= (uchar)bit;
     else     picscr[off] &= (uchar)~bit;
-    if (set) ill_track(y);
 }
 static uchar *ill_attrp(int x, int y)
 {
@@ -154,7 +149,6 @@ static void ill_setcell(int x, int y)
     if (!pen_paper_t)  v = (uchar)((v & ~0x38) | ((pen_paper & 7) << 3));
     if (!pen_bright_t) v = (uchar)((v & ~0x40) | (pen_bright << 6));
     *a = v;
-    ill_track(y);
 }
 
 /* Set (ink) or clear (paper) one pixel and stamp its cell's attribute. */
@@ -507,6 +501,20 @@ static void pic_blit(void)
     }
 }
 
+/* The deepest screen row (0 = top) of the finished picture with a pixel that
+ * looks different from `paper`, the location's starting paper without bright:
+ * the blank field the picture was drawn on. Colours are compared, not palette
+ * indices, since bright black is black. -1 if the whole picture is blank. */
+static int ill_visible_depth(int paper)
+{
+    int sy, x;
+    for (sy = ILL_H - 1; sy >= 0; sy--)
+	for (x = 0; x < ILL_W; x++)
+	    if (ZXPalette[pic_pixel(x, ILL_H - 1 - sy)] != ZXPalette[paper])
+		return sy;
+    return -1;
+}
+
 /* Draw the picture for location `loc`, if it has one, into a graphics window
  * above the text. Returns silently when graphics are unavailable or the game
  * has no Illustrator data. */
@@ -514,6 +522,7 @@ void draw_location_graphic(uchar loc)
 {
     ushort gfx_ptrs, gfx_flags, gfx_count, gptr;
     uchar gflag;
+    int paper0;
 
     if (arch != ARCH_SPECTRUM)
 	return;
@@ -582,6 +591,7 @@ void draw_location_graphic(uchar loc)
     pen_ink_t = pen_paper_t = pen_bright_t = 0;
     pen_x = 0; pen_y = 0;
     ill_sc = 0;
+    paper0 = pen_paper;
 
     /* Clear the bitmap and set every cell to the location's initial attribute,
      * so the picture starts as a blank field of its paper colour. */
@@ -590,16 +600,25 @@ void draw_location_graphic(uchar loc)
 	   (uchar)(pen_ink | (pen_paper << 3) | (pen_bright << 6)),
 	   ZX_SCREEN_SIZE - ZX_BITMAP_SIZE);
 
-    ill_bot_sy = -1;			/* measure how deep this picture draws */
     ill_render(gfx_ptrs, gptr, 0);
-    if (ill_bot_sy >= 0)
     {
-	/* Grow the picture-area height to the deepest row drawn so far, rounded
-	 * up to a character cell. Monotonic, so a split-screen game settles on
-	 * its fixed top band and a fullscreen game expands to the full height. */
-	int h = ((ill_bot_sy >> 3) + 1) << 3;
-	if (h > ILL_H) h = ILL_H;
-	if (h > ill_draw_h) ill_draw_h = h;
+	/* Grow the picture-area height to the deepest visible row so far,
+	 * rounded up to a character cell. Monotonic, so a split-screen game
+	 * settles on its fixed top band and a fullscreen game expands to the
+	 * full height. */
+	int sy = ill_visible_depth(paper0);
+	int h = ((sy >> 3) + 1) << 3;
+	if (sy >= 0 && h > ill_draw_h)
+	{
+	    winid_t parent = glk_window_get_parent(picwin);
+	    ill_draw_h = h;
+	    /* The window may have been cropped to the old, shorter band, which
+	     * would scale the deeper picture down to fit it. Hand back the full
+	     * share first, as pic_relayout does, and let pic_layout crop. */
+	    if (parent)
+		glk_window_set_arrangement(parent,
+		    winmethod_Above | winmethod_Proportional, 55, picwin);
+	}
     }
 
     pic_layout();
