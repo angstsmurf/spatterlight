@@ -19,9 +19,10 @@
  *     printed as "[img HASH WxH]" where it is drawn, and a beep prints
  *     "[beep PITCH DURATION]". Delays, timers and VoiceOver are off.
  *
- *   - Saves go to "unquill-cli.sav" in the current folder. Loading when
- *     there is no such file is a cancelled file dialog. Transcripts can't
- *     be opened.
+ *   - Saves go to "unquill-cli.sav" in the current folder, and a
+ *     transcript to "unquill-cli.txt" (which stays empty: echo streams are
+ *     not kept). Loading when there is no save file is a cancelled file
+ *     dialog.
  *
  * test/Makefile builds it (make -C test cli); see test/run_tests.sh. Then:
  *
@@ -310,39 +311,84 @@ void glk_select(event_t *event)
     event->type = evtype_None;
 }
 
-/* --- file references (save/load): a fixed file name ----------------------- */
+/* --- file references and streams: a fixed file name for each use ------- */
 
 #define SAVE_NAME "unquill-cli.sav"
-static int dummy_fref;
+#define TRANSCRIPT_NAME "unquill-cli.txt"
+
+struct glk_fileref_struct {
+    const char *name;
+};
+static struct glk_fileref_struct save_fref = { SAVE_NAME };
+static struct glk_fileref_struct transcript_fref = { TRANSCRIPT_NAME };
 
 /* Asking to read a file that isn't there is taken as the player cancelling
  * the dialog, as they would in the app: a game that asks for a saved
  * position until it gets one (Very Big Cave Adventure part 2) then ends. */
 frefid_t glk_fileref_create_by_prompt(glui32 usage, glui32 fmode, glui32 rock)
 {
+    frefid_t fref;
     FILE *f;
-    (void)usage; (void)rock;
+    (void)rock;
+    fref = (usage & fileusage_TypeMask) == fileusage_SavedGame
+	? &save_fref : &transcript_fref;
     if (fmode == filemode_Read)
     {
-	if (!(f = fopen(SAVE_NAME, "rb")))
+	if (!(f = fopen(fref->name, "rb")))
 	    return NULL;
 	fclose(f);
     }
-    return (frefid_t)&dummy_fref;
+    return fref;
 }
 void glk_fileref_destroy(frefid_t fref) { (void)fref; }
-char *glkunix_fileref_get_filename(frefid_t fref)
-{ (void)fref; return SAVE_NAME; }
 
-/* --- streams: only enough for the "#transcript" command to link ----------- *
- * Opening a transcript fails, and script_toggle says it could not start one. */
+struct glk_stream_struct {
+    FILE *f;
+};
 
 strid_t glk_stream_open_file(frefid_t fileref, glui32 fmode, glui32 rock)
-{ (void)fileref; (void)fmode; (void)rock; return NULL; }
+{
+    strid_t str;
+    FILE *f;
+    (void)rock;
+    if (!fileref || !(f = fopen(fileref->name, fmode == filemode_Read ? "rb" : "wb")))
+	return NULL;
+    if (!(str = malloc(sizeof *str)))
+    {
+	fclose(f);
+	return NULL;
+    }
+    str->f = f;
+    return str;
+}
+
+void glk_put_buffer_stream(strid_t str, char *buf, glui32 len)
+{
+    if (str)
+	fwrite(buf, 1, len, str->f);
+}
+
+glui32 glk_get_buffer_stream(strid_t str, char *buf, glui32 len)
+{
+    return str ? (glui32)fread(buf, 1, len, str->f) : 0;
+}
+
+void glk_stream_close(strid_t str, stream_result_t *result)
+{
+    if (result)
+    {
+	result->readcount = 0;
+	result->writecount = 0;
+    }
+    if (str)
+    {
+	fclose(str->f);
+	free(str);
+    }
+}
+
 void glk_window_set_echo_stream(winid_t win, strid_t str)
 { (void)win; (void)str; }
-void glk_stream_close(strid_t str, stream_result_t *result)
-{ (void)str; if (result) { result->readcount = 0; result->writecount = 0; } }
 
 /* --- entry point --------------------------------------------------------- */
 

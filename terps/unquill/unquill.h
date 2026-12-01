@@ -97,6 +97,8 @@ void dec32(ushort);
 char yesno(void);
 void savegame(void);
 void loadgame(void);
+void pack_state(uchar *buf);		/* STATE_LEN bytes */
+void unpack_state(const uchar *buf);
 
 /* End-of-game prompt outcomes (playgame.c) */
 #define END_QUIT  0	/* stop playing */
@@ -143,18 +145,23 @@ extern uchar nobj, nloc, nmsg, nsys;	/* how many objects, locations,
 extern uchar maxcar;		/* how many objects the player can carry */
 
 /* The game's state. */
-extern uchar flags[37];		/* the Quill flags, 0-36 */
+#define NFLAGS    37		/* flags 0-36 */
+#define NOBJPOS   255		/* object positions */
+#define SAVE_OBJS 0xDB		/* the object positions a save keeps */
+#define STATE_LEN (NFLAGS + SAVE_OBJS)	/* what a save or RAMSAVE keeps */
+extern uchar flags[NFLAGS];
 #define NUMCAR flags[1]		/* how many objects are carried */
 #define TURNLO flags[31]	/* the turn count */
 #define TURNHI flags[32]
 #define VERB   flags[33]	/* this turn's words */
 #define NOUN   flags[34]
 #define CURLOC flags[35]	/* where the player is */
-extern uchar objpos[255];	/* where each object is */
+extern uchar objpos[NOBJPOS];	/* where each object is */
 extern uchar maxcar1;		/* the carrying capacity: later games can
 				 * change it as they go */
 extern uchar alsosee;		/* print "You can also see" */
 extern uchar fileid;		/* the save file's identity byte */
-extern uchar ramsave[0x101];	/* the RAMSAVE position; [0x100] if one is */
+extern uchar ramsave[STATE_LEN];	/* the RAMSAVE position */
+extern uchar ramsaved;		/* whether there is one */
 extern uchar estop;		/* an emergency stop: the game restarts */
 extern char xpos;		/* the text's screen column */

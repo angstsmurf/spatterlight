@@ -106,27 +106,28 @@ Found while making the goldens:
       `exit`.
 - [x] `playgame()` takes no argument; it uses `proctab`/`resptab` (from §6).
 
-## 4. Game state copying: one shape, four copies
+## 4. Game state copying: one shape, four copies — done
 
-The state is copied in four places: undo (`playgame.c:49-65`), SAVE/LOAD
-(`playgame.c:298-427`), RAMsave (`condact.c:210-222`) and initgame. Each one
-names the sizes again: `37`, `255`, `0xDB`, `0x101`, `0x104`, `40`.
+The state was copied in four places (undo, SAVE/LOAD, RAMsave and
+initgame), each naming the sizes again.
 
-- [ ] Give the sizes names: `NFLAGS 37`, `NOBJPOS 255`, and `SAVE_OBJS 0xDB`
-      for the slice that the original save format keeps.
-- [ ] The save file format is described in a comment
-      (`playgame.c:341-354`). Encode it as one `pack_state()`/`unpack_state()`
-      pair, so that SAVE, LOAD and RAMsave share it.
-- [ ] **Bug:** in `savegame()`, `fclose(savefp)` sits inside the `||` chain
-      and the error branch calls it again (`playgame.c:335-337`). If that
-      first `fclose` fails, the stream is closed twice, which is undefined
-      behaviour. (If a write fails first, the chain stops before its
-      `fclose`, and the error branch closes the stream once, as it should.)
-      Close the stream once, after the writes.
-- [ ] The `#if 0` stdin prompts left in `savegame`/`loadgame` can go.
-      `filename[255]` + `strncpy` + `fopen` could be
-      `glk_stream_open_file` on the fref, which also makes saves work with
-      cli_glk's stub without a fixed filename.
+- [x] The sizes have names in unquill.h: `NFLAGS`, `NOBJPOS`, `SAVE_OBJS`
+      (the slice of object positions the original save format keeps) and
+      `STATE_LEN`.
+- [x] `pack_state()`/`unpack_state()` write and read that slice; SAVE, LOAD
+      and RAMSAVE share them. RAMSAVE's "one is saved" byte at
+      `ramsave[0x100]` is now its own `ramsaved`. The save file comes out
+      byte for byte as before.
+- [x] **Bug:** `savegame()` could `fclose` its stream twice. Saving and
+      loading now go through `glk_stream_open_file` on the fref, so the
+      stream is closed once, and the `#if 0` stdin prompts, `filename[255]`
+      and `glkunix_fileref_get_filename` are gone. cli_glk.c has real file
+      streams on fixed names for this.
+- [x] Undo keeps its snapshots in a fixed ring of `MAX_UNDOS` instead of a
+      malloc'd list that was walked to drop the oldest (the §6 item).
+- [x] The bugsy1 script now moves between `#save` and `#restore` and looks
+      after, so a restore that does nothing changes the transcript. (Before,
+      the suite passed with saving broken.)
 
 ## 5. Condacts (`condact.c`)
 
@@ -178,7 +179,7 @@ names the sizes again: `37`, `255`, `0xDB`, `0x101`, `0x104`, `40`.
       #help listing"**, but `print_meta_help()` is a separate hard-coded list.
       Add a help string to each table entry and loop over it, or fix the
       comment.
-- [ ] **The undo history is a linked list.** Trimming its oldest entry walks
+- [x] **The undo history is a linked list.** (Done in §4.) Trimming its oldest entry walks
       the whole list on every turn once it is full (`playgame.c:91-98`). A
       fixed ring of `MAX_UNDOS` structs needs no malloc and no walk.
 - [ ] `matchword()` decrements and then re-increments `*wordbeg` to "not

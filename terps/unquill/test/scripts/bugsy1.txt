@@ -28,7 +28,9 @@ east
 load
 r
 #save
+west
 #restore
+look
 score
 quit
 y

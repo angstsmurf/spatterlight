@@ -27,11 +27,12 @@ ushort proctab, resptab;
 uchar nobj, nloc, nmsg, nsys;
 uchar maxcar;
 
-uchar flags[37];
-uchar objpos[255];
+uchar flags[NFLAGS];
+uchar objpos[NOBJPOS];
 uchar maxcar1;
 uchar alsosee = 1;
 uchar fileid = 0xFF;
-uchar ramsave[0x101];
+uchar ramsave[STATE_LEN];
+uchar ramsaved;
 uchar estop;
 char xpos = 0;

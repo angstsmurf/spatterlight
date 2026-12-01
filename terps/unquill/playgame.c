@@ -37,39 +37,39 @@ static uchar matchword(char **wordbeg);
 #define MAX_UNDOS 64
 
 typedef struct UndoState {
-	uchar flags[37];
-	uchar objpos[255];
+	uchar flags[NFLAGS];
+	uchar objpos[NOBJPOS];
 	uchar maxcar1;
 	uchar alsosee;
 	uchar fileid;
-	struct UndoState *prev;
 } UndoState;
 
-static UndoState *undo_top = NULL;	/* most recent snapshot */
+/* A ring of the last MAX_UNDOS snapshots: undo_count of them, the newest
+ * just before undo_next. */
+static UndoState undos[MAX_UNDOS];
+static int undo_next = 0;
 static int undo_count = 0;
 static int just_undid = 0;		/* suppress the snapshot after an undo */
 
-static void capture_undo(UndoState *s)
+/* The newest snapshot. */
+static const UndoState *undo_newest(void)
 {
-	memcpy(s->flags,  flags,  37);
-	memcpy(s->objpos, objpos, 255);
-	s->maxcar1 = maxcar1;
-	s->alsosee = alsosee;
-	s->fileid  = fileid;
+	return &undos[(undo_next + MAX_UNDOS - 1) % MAX_UNDOS];
 }
 
 static void apply_undo(const UndoState *s)
 {
-	memcpy(flags,  s->flags,  37);
-	memcpy(objpos, s->objpos, 255);
+	memcpy(flags,  s->flags,  NFLAGS);
+	memcpy(objpos, s->objpos, NOBJPOS);
 	maxcar1 = s->maxcar1;
 	alsosee = s->alsosee;
 	fileid  = s->fileid;
 }
 
-/* Push the current state onto the undo stack, capping its depth. Called once
- * per prompt; skipped on the turn immediately following an undo so that a
- * second "#undo" steps back a further move rather than re-saving. */
+/* Push the current state onto the undo ring, overwriting the oldest once it
+ * is full. Called once per prompt; skipped on the turn immediately following
+ * an undo so that a second "#undo" steps back a further move rather than
+ * re-saving. */
 static void save_undo(void)
 {
 	UndoState *s;
@@ -80,44 +80,33 @@ static void save_undo(void)
 		return;
 	}
 
-	s = malloc(sizeof(UndoState));
-	if (!s) return;			/* out of memory: silently skip */
-	capture_undo(s);
-	s->prev = undo_top;
-	undo_top = s;
-	undo_count++;
-
-	/* Drop the oldest snapshot once we exceed the cap. */
-	if (undo_count > MAX_UNDOS)
-	{
-		UndoState *p = undo_top;
-		while (p->prev && p->prev->prev) p = p->prev;
-		free(p->prev);
-		p->prev = NULL;
-		undo_count--;
-	}
+	s = &undos[undo_next];
+	memcpy(s->flags,  flags,  NFLAGS);
+	memcpy(s->objpos, objpos, NOBJPOS);
+	s->maxcar1 = maxcar1;
+	s->alsosee = alsosee;
+	s->fileid  = fileid;
+	undo_next = (undo_next + 1) % MAX_UNDOS;
+	if (undo_count < MAX_UNDOS)
+		undo_count++;
 }
 
 /* Restore the state from before the previous command. Returns 1 if a move was
  * undone (caller should redescribe), 0 if there was nothing to undo. */
 static uchar restore_undo(void)
 {
-	UndoState *current;
-
-	/* undo_top holds the snapshot taken at this prompt (the live state);
-	 * its predecessor is the state to roll back to. */
-	if (!undo_top || !undo_top->prev)
+	/* The newest snapshot is the one taken at this prompt (the live state);
+	 * the one before it is the state to roll back to. */
+	if (undo_count < 2)
 	{
 		glk_printf("\nYou can't undo any further.\n");
 		return 0;
 	}
 
-	current = undo_top;
-	undo_top = current->prev;
-	free(current);
+	undo_next = (undo_next + MAX_UNDOS - 1) % MAX_UNDOS;
 	undo_count--;
 
-	apply_undo(undo_top);
+	apply_undo(undo_newest());
 	just_undid = 1;
 	glk_printf("\nMove undone.\n");
 	return 1;
@@ -221,12 +210,7 @@ static void print_meta_help(void)
  * resume path deliberately does *not* call this. */
 void undo_reset(void)
 {
-	while (undo_top)
-	{
-		UndoState *p = undo_top;
-		undo_top = p->prev;
-		free(p);
-	}
+	undo_next = 0;
 	undo_count = 0;
 	just_undid = 0;
 }
@@ -253,12 +237,12 @@ int end_game_prompt(void)
 
 		if (is_undo_command(line, 1))
 		{
-			if (!undo_top)
+			if (!undo_count)
 			{
 				glk_printf("There is nothing to undo.\n");
 				continue;
 			}
-			apply_undo(undo_top);
+			apply_undo(undo_newest());
 			just_undid = 1;		/* keep this snapshot for next turn */
 			glk_printf("Move undone.\n");
 			return END_UNDO;
@@ -288,7 +272,7 @@ void initgame(void)
 	for (n = 0; n < 36; n++) flags[n] = 0;
 	
 	NUMCAR = 0;
-	for (n = 0; n < 255; n++)
+	for (n = 0; n < NOBJPOS; n++)
 	{
 		objpos[n] = zmem(obase + n);
 		if (objpos[n] == 254) NUMCAR++;
@@ -296,53 +280,22 @@ void initgame(void)
 }
 
 
-void savegame(void)
+/* The part of the state that a saved position keeps, as the original
+ * runtime saves it: the flags, then the first SAVE_OBJS object positions.
+ * RAMSAVE keeps the same. */
+void pack_state(uchar *buf)
 {
-	uchar xor = fileid, n;
-	FILE *savefp;
-	char filename[255];
-	
-	for (n = 0; n < 37;   n++) xor ^= flags[n];
-	for (n = 0; n < 0xDB; n++) xor ^= objpos[n];
-	opch32('\n');
-	
-#if 0
-	printf("Save game to file>");
-	fflush(stdout);
-	fgets(filename,255,stdin);
-	l = strlen(filename)-1;
-	if ((filename[l] == '\r') || (filename[l] == '\n')) filename[l]=0;
-#else
-	frefid_t fref;
-	fref = glk_fileref_create_by_prompt(fileusage_SavedGame, filemode_Write, 0);
-	if (fref == NULL)
-	    return;
-	strncpy(filename, glkunix_fileref_get_filename(fref), sizeof(filename) - 1);
-	filename[sizeof(filename) - 1] = '\0';
-	glk_fileref_destroy(fref);
-#endif
-
-	savefp = fopen(filename,"wb");
-	if (!savefp)
-	{
-		glk_printf("Could not create %s\n",filename);
-		return;
-	}
-	if ((fputc(2,      savefp) == EOF)
-	||  (fputc(1,      savefp) == EOF)
-	||  (fputc(fileid, savefp) == EOF)
-	||  (fwrite(flags, 1,37,  savefp) < 37)
-	||  (fwrite(objpos,1,0xDB,savefp) < 0xDB)
-	||  (fputc(xor,savefp)     == EOF)
-	||  (fclose(savefp)))
-	{
-		fclose (savefp);
-		glk_printf("Write error on %s\n",filename);
-		return;
-	}
+	memcpy(buf, flags, NFLAGS);
+	memcpy(buf + NFLAGS, objpos, SAVE_OBJS);
 }
 
-/* Format of Quill save file (based on a Spectrum .TAP file):
+void unpack_state(const uchar *buf)
+{
+	memcpy(flags, buf, NFLAGS);
+	memcpy(objpos, buf + NFLAGS, SAVE_OBJS);
+}
+
+/* A save file is the original runtime's, a Spectrum tape block:
 
 DW 0102h	;Length / magic no.
 DB 0FFh		;Block type ("fileid") - usually 0FFh, but can be changed in
@@ -355,27 +308,52 @@ DW xx		;Flags 35-36 = location (flag 36 is always 0)
 DS 0DBh		;Object locations table, terminated with 0FFh.
 DB xsum		;XOR of all bytes except the 0102h.
 */
+#define SAVE_FILE_LEN (3 + STATE_LEN + 1)
+
+void savegame(void)
+{
+	uchar buf[SAVE_FILE_LEN];
+	uchar xor = 0;
+	frefid_t fref;
+	strid_t str;
+	int n;
+
+	opch32('\n');
+	buf[0] = 2;
+	buf[1] = 1;
+	buf[2] = fileid;
+	pack_state(buf + 3);
+	for (n = 2; n < SAVE_FILE_LEN - 1; n++)
+		xor ^= buf[n];
+	buf[SAVE_FILE_LEN - 1] = xor;
+
+	fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
+					    filemode_Write, 0);
+	if (!fref)
+		return;
+	str = glk_stream_open_file(fref, filemode_Write, 0);
+	glk_fileref_destroy(fref);
+	if (!str)
+	{
+		glk_put_string("Could not create the save file.\n");
+		return;
+	}
+	glk_put_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+	glk_stream_close(str, NULL);
+}
 
 void loadgame(void)
 {
-	uchar xor=0;
-	ushort n;
-	FILE *loadfp;
-	char filename[255];
-	uchar savefile[0x104];
+	uchar buf[SAVE_FILE_LEN];
+	uchar xor = 0;
+	frefid_t fref;
+	strid_t str;
+	glui32 got;
+	int n;
 	/* input_count when the player last cancelled the file dialog. */
 	static unsigned long cancelled_at = (unsigned long)-1;
-	
+
 	opch32('\n');
-#if 0
-	printf("Load game from file>");
-	fflush(stdout);
-	fgets(filename,255,stdin);
-	l = strlen(filename)-1;
-	if ((filename[l] == '\r') || (filename[l] == '\n'))
-		filename[l] = 0;
-#else
-	frefid_t fref;
 	/* A later part of a multi-part game, such as Very Big Cave Adventure
 	 * part 2, starts by asking for the position saved at the end of the
 	 * previous part, and asks again for as long as none is loaded. If the
@@ -390,42 +368,37 @@ void loadgame(void)
 			   "go on without one.\n");
 	    glk_exit();
 	}
-	fref = glk_fileref_create_by_prompt(fileusage_SavedGame, filemode_Read, 0);
-	if (fref == NULL)
+	fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
+					    filemode_Read, 0);
+	if (!fref)
 	{
 	    cancelled_at = input_count;
 	    return;
 	}
-	strncpy(filename, glkunix_fileref_get_filename(fref), sizeof(filename) - 1);
-	filename[sizeof(filename) - 1] = '\0';
+	str = glk_stream_open_file(fref, filemode_Read, 0);
 	glk_fileref_destroy(fref);
-#endif
-
-	loadfp = fopen(filename,"rb");
-	if (!loadfp)
+	if (!str)
 	{
-		glk_printf("Could not open %s\n",filename);
+		glk_put_string("Could not open the save file.\n");
 		return;
 	}
-	if (fread(savefile,1,0x104,loadfp) < 0x104)
+	got = glk_get_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+	glk_stream_close(str, NULL);
+	if (got < SAVE_FILE_LEN)
 	{
-		fclose(loadfp);
-		glk_printf("Read error on %s\n",filename);
+		glk_put_string("Read error on the save file.\n");
 		return;
 	}
-	fclose(loadfp);
-	for (n = 2; n < 0x103; n++) xor ^= savefile[n];
-	if ((xor !=savefile[0x103])
-	||  (savefile[0] != 2)
-	||  (savefile[1] != 1)
-	||  (savefile[2] != fileid))
+	for (n = 2; n < SAVE_FILE_LEN - 1; n++)
+		xor ^= buf[n];
+	if (xor != buf[SAVE_FILE_LEN - 1] || buf[0] != 2 || buf[1] != 1
+	    || buf[2] != fileid)
 	{
-		glk_printf("%s is not a suitable save file\nPress RETURN...",filename);
+		glk_put_string("That is not a suitable save file\nPress RETURN...");
 		getch();
 		return;
-	}	
-	memcpy(flags,  savefile + 3,  37);
-	memcpy(objpos, savefile + 40, 0xDB);
+	}
+	unpack_state(buf + 3);
 }
 
 

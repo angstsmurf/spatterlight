@@ -210,15 +210,13 @@ uchar runact(ushort ccond,uchar noun)
 			case 21: /* RAMsave & RAMload */
 			if (n==50) /* RAMload */
 			{
-			  if(!ramsave[0x100]) break;
-			  memcpy(flags,ramsave,37);
-			  memcpy(objpos,ramsave+37,0xDB);
+			  if (ramsaved)
+			    unpack_state(ramsave);
 			}
 			else	/* RAMsave */
 			{
-			  ramsave[0x100]=0xFF;
-			  memcpy(ramsave,flags,37);
-			  memcpy(ramsave+37,objpos,0xDB);
+			  ramsaved = 1;
+			  pack_state(ramsave);
 			}
 			break;
 

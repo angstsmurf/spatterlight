@@ -275,7 +275,7 @@ static void parse_header(ushort zxptr)
  * introduction). */
 static void run_game(void)
 {
-    ramsave[0x100] = 0;	/* no position RAMSAVEd */
+    ramsaved = 0;
     for (;;)
     {
 	estop = 0;
