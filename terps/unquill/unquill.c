@@ -982,6 +982,16 @@ void glk_main(void)
         
     /* Setup memory and tables */
     
+    /* The UDGs: where the UDG system variable points, which the runtime sets
+     * to the start of its database. A snapshot taken before that (Galaxias,
+     * Robin of Sherlock, The Big Sleaze, Bored of the Rings parts 2 and 3) or
+     * a tape (Bugsy) still has the ROM's default 0xFF58, a copy of its letters
+     * A-U, or 0. A later database then starts 169 bytes before the signature,
+     * with its UDGs, as Quengle reads them. */
+    udgbase = zword(23675);
+    if (arch == ARCH_SPECTRUM && dbver && (udgbase < 0x5C00 || udgbase == 0xFF58))
+	udgbase = zxptr - 13 - 169;
+
     ucptr   = zxptr;
     maxcar1 = maxcar = zmem (zxptr);	/* Player's carrying capacity */
     nobj             = zmem (zxptr +  1);	/* No. of objects */
@@ -1002,7 +1012,7 @@ void glk_main(void)
     loctab             = zword(zxptr + 10);
     msgtab             = zword(zxptr + 12);
     if (dbver) sysbase = zword(zxptr + 14);
-    else       sysbase = zword(23675) + 168; /* Just after the UDGs */ 
+    else       sysbase = udgbase + 168; /* Just after the UDGs */
     conntab            = zword(zxptr + 14 + ( dbver ? 2 : 0));
     if(dbver) objmap   = zword(zxptr + 22);
     postab             = zword(zxptr + 18 + ( dbver ? 2 : 0 ));
@@ -1610,7 +1620,7 @@ static void status_relayout(void)
 /* --- Graphics characters as inline pictures ----------------------------- *
  * The Spectrum prints 128-143 as the ROM's block graphics, quarters of a
  * cell, and 144-164 as user-defined graphics: 8x8 glyphs the game defines,
- * eight bytes each from the address in the UDG system variable (23675), top
+ * eight bytes each from udgbase (the UDG system variable, or the database), top
  * row first, bit 7 leftmost. The Boggit writes its authors' logo and the
  * first letters of their names with them.
  *
@@ -1632,7 +1642,6 @@ int mkstemps(char *template, int suffixlen);	/* hidden by _POSIX_SOURCE */
 #define GLYPH_COUNT   (165 - GLYPH_FIRST)
 #define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
 #define GLYPH_SIDE    (8 * GLYPH_SCALE)
-#define UDG_POINTER   23675
 
 static char   glyph_path[1024];
 static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
@@ -1660,7 +1669,7 @@ static void glyph_rows(uchar ch, uchar rows[8])
 	return;
     }
     for (r = 0; r < 8; r++)
-	rows[r] = zmem(zword(UDG_POINTER) + (ch - 144) * 8 + r);
+	rows[r] = zmem(udgbase + (ch - 144) * 8 + r);
 }
 
 static void put16(uchar *p, unsigned v) { p[0] = v & 0xFF; p[1] = v >> 8; }
@@ -1774,7 +1783,7 @@ int glyph_drawable(uchar ch)
     if (arch != ARCH_SPECTRUM || ch < GLYPH_FIRST || ch >= GLYPH_FIRST + GLYPH_COUNT
 	|| !mainwin || !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
 	return 0;
-    return ch < 144 || zword(UDG_POINTER) >= 0x5C00;
+    return ch < 144 || udgbase >= 0x5C00;
 }
 
 /* The glyphs are made in `style`'s text colour, and made again when that

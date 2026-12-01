@@ -151,6 +151,7 @@ ushort loctab;
 ushort objtab;             /* Tables of locations, objects, messages */
 ushort msgtab;
 ushort sysbase;		  /* Base of system messages */
+ushort udgbase;		  /* Spectrum UDGs (144-164), 8 bytes each */
 ushort conntab;            /* Connections table */
 ushort postab;             /* Object start positions table */
 ushort objmap;		  /* Word-to-object map */
@@ -195,7 +196,7 @@ extern uchar zxmemory[0x10000];
 
 extern char copt, gopt, mopt;
 extern char oopt, xpos, dbver,verbose,nobeep,running,indent,*inname;
-extern ushort ofarg,vocab,dict,loctab,objtab,msgtab,sysbase,conntab,objmap;
+extern ushort ofarg,vocab,dict,loctab,objtab,msgtab,sysbase,udgbase,conntab,objmap;
 extern ushort postab, proctab, resptab;
 extern uchar comment_out;
 
