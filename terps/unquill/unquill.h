@@ -81,6 +81,8 @@ void status_end(void);
 extern winid_t statuswin;		/* defined in unquill.c, used by illustrator.c */
 void draw_location_graphic(uchar loc);	/* illustrator.c */
 void pic_relayout(void);		/* illustrator.c */
+glui32 pic_flash_interval(void);	/* illustrator.c */
+void pic_flash_advance(glui32 ms);	/* illustrator.c */
 void do_pause(glui32 millisecs);
 #ifdef SPATTERLIGHT
 void win_beep_spectrum(int pitch, int duration);

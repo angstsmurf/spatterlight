@@ -98,14 +98,23 @@ static uchar *ill_attrp(int x, int y)
 }
 
 /* Pen / attribute state while drawing one picture. */
-static int pen_x, pen_y, pen_ink, pen_paper, pen_bright;
+static int pen_x, pen_y, pen_ink, pen_paper, pen_bright, pen_flash;
 
 /* Per-component "transparent" flags, mirroring the Spectrum's MASK_T: INK/PAPER/
- * BRIGHT 8 means "leave this component of the cell unchanged". When a flag is
- * set, drawing into a cell keeps that component of the cell's existing
+ * BRIGHT/FLASH 8 means "leave this component of the cell unchanged". When a
+ * flag is set, drawing into a cell keeps that component of the cell's existing
  * attribute (e.g. the Fag End recess fill, drawn after PAPER 8, keeps the white
  * wall paper and only lays down black ink). */
-static int pen_ink_t, pen_paper_t, pen_bright_t;
+static int pen_ink_t, pen_paper_t, pen_bright_t, pen_flash_t;
+
+/* FLASH. A cell with the flash bit (0x80) set swaps its ink and paper every 16
+ * frames of the Spectrum's 50 Hz display, so 320 ms each way. We keep the bit
+ * in the attribute file, show the cell swapped while pic_flash_phase is set,
+ * and repaint only the flashing cells on a Glk timer. pic_flash_ms is the time
+ * gathered towards the next swap. */
+#define PIC_FLASH_MS 320
+static int    pic_flash_phase = 0;
+static glui32 pic_flash_ms = 0;
 
 
 /* GOSUB scale factor (the command's sc field, 0 = unscaled). When non-zero the
@@ -148,6 +157,7 @@ static void ill_setcell(int x, int y)
     if (!pen_ink_t)    v = (uchar)((v & ~0x07) | (pen_ink & 7));
     if (!pen_paper_t)  v = (uchar)((v & ~0x38) | ((pen_paper & 7) << 3));
     if (!pen_bright_t) v = (uchar)((v & ~0x40) | (pen_bright << 6));
+    if (!pen_flash_t)  v = (uchar)((v & ~0x80) | (pen_flash << 7));
     *a = v;
 }
 
@@ -430,13 +440,12 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	    }
 	    break;
 
-	case 6:	/* INK / FLASH (flash ignored); INK 8 is transparent, as above. */
+	case 6:	/* INK / FLASH; 8 is transparent, as above. */
 	    nargs = 0;
-	    if (!(gflag & 0x80))
 	    {
 		int v = value & 0x0F;
-		pen_ink_t = (v == 8);
-		if (v < 8) pen_ink = v;
+		if (gflag & 0x80) { pen_flash_t = (v == 8); if (v < 8) pen_flash = v & 1; }
+		else              { pen_ink_t   = (v == 8); if (v < 8) pen_ink   = v;     }
 	    }
 	    break;
 
@@ -514,21 +523,114 @@ void pic_relayout(void)
 
 /* Resolve one pixel to a palette index by combining its bit with its cell's
  * attribute: a set bit shows ink, a clear bit shows paper, both shifted into
- * the bright half of the palette when the cell's bright flag is set. */
-static int pic_pixel(int x, int y)
+ * the bright half of the palette when the cell's bright flag is set. In the
+ * swapped half of the flash cycle (`phase` set) a flashing cell shows its ink
+ * where its bit is clear and its paper where it is set. */
+static int pic_pixel_phase(int x, int y, int phase)
 {
     uchar a = *ill_attrp(x, y);
     int bright = (a & 0x40) ? 8 : 0;
-    return ill_getpix(x, y)
+    int ink = ill_getpix(x, y);
+    if (phase && (a & 0x80))
+	ink = !ink;
+    return ink
 	 ? ((a & 7) + bright)		/* ink */
 	 : (((a >> 3) & 7) + bright);	/* paper */
+}
+
+static int pic_pixel(int x, int y)
+{
+    return pic_pixel_phase(x, y, pic_flash_phase);
+}
+
+/* Paint screen row `sy` (0 = top) of the picture from column x0 up to x1,
+ * one rectangle per run of a colour. */
+static void pic_blit_span(int sy, int x0, int x1)
+{
+    int y = ILL_H - 1 - sy, x = x0;
+    while (x < x1)
+    {
+	int c = pic_pixel(x, y);
+	int start = x;
+	while (x < x1 && pic_pixel(x, y) == c)
+	    x++;
+	glk_window_fill_rect(picwin, ZXPalette[c],
+	    pic_xoff + start * pic_scale, pic_yoff + sy * pic_scale,
+	    (x - start) * pic_scale, pic_scale);
+    }
+}
+
+/* Whether the cell at attribute row `row` (0 = top), column `col` flashes in
+ * a way that shows: its flash bit is set and its ink and paper differ. */
+static int pic_cell_flashes(int row, int col)
+{
+    uchar a = picscr[ZX_BITMAP_SIZE + row * ZX_SCREEN_COLS + col];
+    int bright = (a & 0x40) ? 8 : 0;
+    return (a & 0x80)
+	&& ZXPalette[(a & 7) + bright] != ZXPalette[((a >> 3) & 7) + bright];
+}
+
+/* Whether a cell in the band the picture shows flashes. */
+static int pic_has_flash(void)
+{
+    int dh = (ill_draw_h > 0) ? ill_draw_h : ILL_H;
+    int row, col;
+    if (!picwin || !picscr)
+	return 0;
+    for (row = 0; row < dh / 8; row++)
+	for (col = 0; col < ILL_CX; col++)
+	    if (pic_cell_flashes(row, col))
+		return 1;
+    return 0;
+}
+
+/* The timer interval the picture needs: PIC_FLASH_MS while a cell of it
+ * flashes, else 0. do_pause() hands the timer back with this when done. */
+glui32 pic_flash_interval(void)
+{
+    return pic_has_flash() ? PIC_FLASH_MS : 0;
+}
+
+/* Start the flash cycle afresh for a new picture, or stop the timer when
+ * nothing flashes. A new picture is shown unswapped first. */
+static void pic_flash_restart(void)
+{
+    pic_flash_phase = 0;
+    pic_flash_ms = 0;
+    if (glk_gestalt(gestalt_Timer, 0))
+	glk_request_timer_events(pic_flash_interval());
+}
+
+/* Count `ms` towards the flash cycle, the time a timer event stood for. On
+ * each full PIC_FLASH_MS the flashing cells swap, and only they are
+ * repainted. */
+void pic_flash_advance(glui32 ms)
+{
+    int dh, row, col, sy, swaps = 0;
+    if (!pic_has_flash())
+	return;
+    pic_flash_ms += ms;
+    while (pic_flash_ms >= PIC_FLASH_MS)
+    {
+	pic_flash_ms -= PIC_FLASH_MS;
+	swaps++;
+    }
+    if (!(swaps & 1))
+	return;
+    pic_flash_phase = !pic_flash_phase;
+    dh = (ill_draw_h > 0) ? ill_draw_h : ILL_H;
+    for (row = 0; row < dh / 8; row++)
+	for (col = 0; col < ILL_CX; col++)
+	    if (pic_cell_flashes(row, col))
+		for (sy = row * 8; sy < row * 8 + 8; sy++)
+		    pic_blit_span(sy, col * 8, col * 8 + 8);
 }
 
 /* Blit the bitmap+attributes to the picture window (run-length per row; ZX y
  * is flipped). */
 static void pic_blit(void)
 {
-    int sy, x;
+    int sy;
     int dh = (ill_draw_h > 0) ? ill_draw_h : ILL_H;	/* drawn picture height */
     glui32 bg;
     if (!picwin || !picscr)
@@ -542,32 +644,21 @@ static void pic_blit(void)
 	glk_window_set_background_color(picwin, bg);
     glk_window_clear(picwin);
     for (sy = 0; sy < dh; sy++)	/* only the band the picture draws into */
-    {
-	int y = ILL_H - 1 - sy;
-	x = 0;
-	while (x < ILL_W)
-	{
-	    int c = pic_pixel(x, y);
-	    int start = x;
-	    while (x < ILL_W && pic_pixel(x, y) == c)
-		x++;
-	    glk_window_fill_rect(picwin, ZXPalette[c],
-		pic_xoff + start * pic_scale, pic_yoff + sy * pic_scale,
-		(x - start) * pic_scale, pic_scale);
-	}
-    }
+	pic_blit_span(sy, 0, ILL_W);
 }
 
 /* The deepest screen row (0 = top) of the finished picture with a pixel that
  * looks different from `paper`, the location's starting paper without bright:
  * the blank field the picture was drawn on. Colours are compared, not palette
- * indices, since bright black is black. -1 if the whole picture is blank. */
+ * indices, since bright black is black. A flashing cell counts if it shows in
+ * either half of its cycle. -1 if the whole picture is blank. */
 static int ill_visible_depth(int paper)
 {
     int sy, x;
     for (sy = ILL_H - 1; sy >= 0; sy--)
 	for (x = 0; x < ILL_W; x++)
-	    if (ZXPalette[pic_pixel(x, ILL_H - 1 - sy)] != ZXPalette[paper])
+	    if (ZXPalette[pic_pixel_phase(x, ILL_H - 1 - sy, 0)] != ZXPalette[paper]
+		|| ZXPalette[pic_pixel_phase(x, ILL_H - 1 - sy, 1)] != ZXPalette[paper])
 		return sy;
     return -1;
 }
@@ -614,6 +705,7 @@ void draw_location_graphic(uchar loc)
 	{
 	    glk_window_close(picwin, NULL);
 	    picwin = NULL;
+	    pic_flash_restart();	/* nothing left to flash: stop the timer */
 	}
 	return;
     }
@@ -645,7 +737,8 @@ void draw_location_graphic(uchar loc)
     pen_ink    = gflag & 7;
     pen_paper  = (gflag >> 3) & 7;
     pen_bright = 0;
-    pen_ink_t = pen_paper_t = pen_bright_t = 0;
+    pen_flash = 0;
+    pen_ink_t = pen_paper_t = pen_bright_t = pen_flash_t = 0;
     pen_x = 0; pen_y = 0;
     ill_sc = 0;
     paper0 = pen_paper;
@@ -679,5 +772,6 @@ void draw_location_graphic(uchar loc)
     }
 
     pic_layout();
+    pic_flash_restart();
     pic_blit();
 }

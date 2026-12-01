@@ -2515,17 +2515,28 @@ void do_pause(glui32 millisecs)
     if (!glk_gestalt(gestalt_Timer, 0))
 	return;
 
-    glk_request_timer_events(millisecs);
+    /* The pause borrows the timer from a flashing picture, so it waits in
+     * steps no longer than the flash interval and passes each one on. */
     glk_request_char_event(mainwin);
-    do {
-	glk_select(&ev);
-	if (ev.type == evtype_Arrange || ev.type == evtype_Redraw)
-	{
-	    pic_relayout();
-	    status_relayout();
-	}
-    } while (ev.type != evtype_Timer && ev.type != evtype_CharInput);
-    glk_request_timer_events(0);
+    while (millisecs > 0)
+    {
+	glui32 flash = pic_flash_interval();
+	glui32 step = (flash && flash < millisecs) ? flash : millisecs;
+	glk_request_timer_events(step);
+	do {
+	    glk_select(&ev);
+	    if (ev.type == evtype_Arrange || ev.type == evtype_Redraw)
+	    {
+		pic_relayout();
+		status_relayout();
+	    }
+	} while (ev.type != evtype_Timer && ev.type != evtype_CharInput);
+	if (ev.type == evtype_CharInput)
+	    break;
+	pic_flash_advance(step);
+	millisecs -= step;
+    }
+    glk_request_timer_events(pic_flash_interval());
     if (ev.type == evtype_CharInput)
     {
 	input_count++;
@@ -2549,6 +2560,8 @@ int getch(void)
 	    pic_relayout();
 	    status_relayout();
 	}
+	if (event.type == evtype_Timer)
+	    pic_flash_advance(pic_flash_interval());
 	if (event.type == evtype_CharInput)
 	    break;
     }
@@ -2576,6 +2589,8 @@ void myreadline(char *buf, int cap)
 	    pic_relayout();
 	    status_relayout();
 	}
+	if (ev.type == evtype_Timer)
+	    pic_flash_advance(pic_flash_interval());
 	if (ev.type == evtype_LineInput)
 	    break;
     }

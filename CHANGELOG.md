@@ -52,6 +52,7 @@
 - Pictures that a ZX Spectrum game draws with coloured graphics characters, such as the locations of *Sub Sunk Adventure* and the frame round the title of *Hampstead*, are shown in their colours. Letters inside such a picture are drawn in the Spectrum's own characters, unless VoiceOver is on, when they stay text it can read.
 - In a description laid out as the Spectrum's screen, each object the game lists starts on a line of its own again, instead of running on from the line before.
 - ZX Spectrum pictures drawn with The Illustrator shade areas the way the Spectrum does. In *The Woodland Realm* the shading of the tree tops covered the whole picture and made it fill the window. Lines drawn to erase now erase, as in the original.
+- Parts of an Illustrator picture that flash on the Spectrum flash in the picture window too, swapping their colours about three times a second, such as the BAR and POOL signs in *Bugsy*.
 
 ### General
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.
