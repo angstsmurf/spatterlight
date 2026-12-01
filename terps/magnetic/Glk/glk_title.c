@@ -127,7 +127,7 @@ gms_show_title_image (const struct ms_title_screen *title,
   gms_title_surface.h = title->height;
   gms_title_surface.px = title->rgb;
   gms_title_paint ();
-#if defined (SPATTERLIGHT)
+#if defined (GMS_MUSIC)
   /* Making the Amiga's music is a pause, so say what it is. Spatterlight
      shows what was printed when the interpreter looks for events: a poll
      does that and carries on. */
@@ -145,7 +145,7 @@ gms_show_title_image (const struct ms_title_screen *title,
   gms_output_flush ();
   glk_request_char_event (gms_window.main);
   gms_event_wait (evtype_CharInput, &event);
-#if defined (SPATTERLIGHT)
+#if defined (GMS_MUSIC)
   gms_title_music_stop ();
 #endif
   gms_title_surface.px = NULL;

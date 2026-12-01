@@ -1216,7 +1216,7 @@ gms_event_wait (glui32 wait_type, event_t * event)
           gms_timer_all ();
           break;
 
-#if defined (SPATTERLIGHT)
+#if defined (GMS_MUSIC)
         case evtype_SoundNotify:
           gms_title_music_notify (event);
           break;

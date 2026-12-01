@@ -12,12 +12,92 @@
 /*  Glk port music functions                                           */
 /*---------------------------------------------------------------------*/
 
-#if defined (SPATTERLIGHT)
+#if defined (GMS_MUSIC)
+
+#include "gi_blorb.h"
 
 /*
- * Wonderland has six tunes.  Each is a MIDI file, and Glk plays sounds
- * from files, so a tune is written, the first time the game asks for it,
- * to the end of one temporary file that is kept for the session.
+ * gms_sound_register()
+ *
+ * Make a Glk sound of a MIDI or WAV file in memory, given as its head and
+ * the rest, and return it, or 0.  Spatterlight plays sounds from files, so
+ * there the two go to the end of the temporary file at path, which is
+ * made, from the pattern, the first time; nothing is copied, as a title
+ * tune runs to megabytes.  Gargoyle takes the file from memory, in one
+ * piece.
+ */
+#if defined (SPATTERLIGHT)
+
+static glui32
+gms_sound_register (char *path, size_t path_size, const char *pattern,
+                    const type8 *head, glui32 head_length,
+                    const type8 *rest, glui32 rest_length)
+{
+  long start;
+  int written;
+  FILE *stream;
+
+  if (!path[0])
+    {
+      const char *folder = getenv ("TMPDIR");
+      int descriptor;
+
+      if (!folder || !folder[0])
+        folder = "/tmp";
+      snprintf (path, path_size, "%s%s%s", folder,
+                folder[strlen (folder) - 1] == '/' ? "" : "/", pattern);
+      descriptor = mkstemps (path, 4);
+      if (descriptor < 0)
+        {
+          path[0] = '\0';
+          return 0;
+        }
+      close (descriptor);
+    }
+
+  stream = fopen (path, "ab");
+  if (!stream)
+    return 0;
+  fseek (stream, 0, SEEK_END);
+  start = ftell (stream);
+  written = start >= 0
+            && fwrite (head, 1, head_length, stream) == head_length
+            && fwrite (rest, 1, rest_length, stream) == rest_length;
+  if (fclose (stream) != 0 || !written)
+    return 0;
+  return gli_add_resource_from_path (giblorb_ID_Snd, path, (glui32) start,
+                                     head_length + rest_length);
+}
+
+#else
+
+static glui32
+gms_sound_register (char *path, size_t path_size, const char *pattern,
+                    const type8 *head, glui32 head_length,
+                    const type8 *rest, glui32 rest_length)
+{
+  type8 *data = malloc (head_length + rest_length);
+  glui32 sound;
+
+  (void) path;
+  (void) path_size;
+  (void) pattern;
+  if (!data)
+    return 0;
+  memcpy (data, head, head_length);
+  memcpy (data + head_length, rest, rest_length);
+  sound = garglk_add_resource_from_memory (giblorb_ID_Snd, data,
+                                           head_length + rest_length);
+  free (data);
+  return sound;
+}
+
+#endif
+
+
+/*
+ * Wonderland has six tunes.  Each is a MIDI file, made into a Glk sound
+ * the first time the game asks for it.
  *
  * A tune is played once, as the MS-DOS original plays it (checked with its
  * AdLib music): it does not go round again.
@@ -34,88 +114,49 @@ static schanid_t gms_music_channel = NULL;
 
 
 /*
- * gms_music_write()
+ * gms_music_make()
  *
- * Add a tune to the temporary file.  The MIDI file says nothing about how
- * fast it is to be played, so the tempo, in beats a minute, is put in as
- * the first event of the track.  Returns the place and the length of the
- * tune in the file, or FALSE.
+ * Make a tune into a Glk sound.  The MIDI file says nothing about how fast
+ * it is to be played, so the tempo, in beats a minute, is put in as the
+ * first event of the track.  Returns the sound, or 0.
  */
-static int
-gms_music_write (const type8 *midi_data, type32 length, type16 tempo,
-                 glui32 *offset, glui32 *file_length)
+static glui32
+gms_music_make (const type8 *midi_data, type32 length, type16 tempo)
 {
-  type8 header[22], event[7];
+  enum { HEADER = 22 };
+  type8 head[HEADER + 7];
   type32 track, beat;
-  size_t extra = 0;
-  long start;
-  FILE *stream;
+  glui32 extra = 0;
 
-  if (length < sizeof (header) || memcmp (midi_data, "MThd", 4) != 0
+  if (length < HEADER || memcmp (midi_data, "MThd", 4) != 0
       || memcmp (midi_data + 14, "MTrk", 4) != 0)
-    return FALSE;
+    return 0;
 
-  if (!gms_music_path[0])
-    {
-      const char *folder = getenv ("TMPDIR");
-      int descriptor;
-
-      if (!folder || !folder[0])
-        folder = "/tmp";
-      snprintf (gms_music_path, sizeof (gms_music_path),
-                "%s%smagneticmusicXXXXXX.mid", folder,
-                folder[strlen (folder) - 1] == '/' ? "" : "/");
-      descriptor = mkstemps (gms_music_path, 4);
-      if (descriptor < 0)
-        {
-          gms_music_path[0] = '\0';
-          return FALSE;
-        }
-      close (descriptor);
-    }
-
-  memcpy (header, midi_data, sizeof (header));
+  memcpy (head, midi_data, HEADER);
   if (tempo > 0)
     {
       /* Set tempo: the length of a beat in microseconds. */
       beat = 60000000 / tempo;
-      event[0] = 0x00;
-      event[1] = 0xff;
-      event[2] = 0x51;
-      event[3] = 0x03;
-      event[4] = (beat >> 16) & 0xff;
-      event[5] = (beat >> 8) & 0xff;
-      event[6] = beat & 0xff;
-      extra = sizeof (event);
+      head[HEADER] = 0x00;
+      head[HEADER + 1] = 0xff;
+      head[HEADER + 2] = 0x51;
+      head[HEADER + 3] = 0x03;
+      head[HEADER + 4] = (beat >> 16) & 0xff;
+      head[HEADER + 5] = (beat >> 8) & 0xff;
+      head[HEADER + 6] = beat & 0xff;
+      extra = 7;
 
-      track = ((type32) header[18] << 24 | (type32) header[19] << 16
-               | (type32) header[20] << 8 | header[21]) + extra;
-      header[18] = (track >> 24) & 0xff;
-      header[19] = (track >> 16) & 0xff;
-      header[20] = (track >> 8) & 0xff;
-      header[21] = track & 0xff;
+      track = ((type32) head[18] << 24 | (type32) head[19] << 16
+               | (type32) head[20] << 8 | head[21]) + extra;
+      head[18] = (track >> 24) & 0xff;
+      head[19] = (track >> 16) & 0xff;
+      head[20] = (track >> 8) & 0xff;
+      head[21] = track & 0xff;
     }
 
-  stream = fopen (gms_music_path, "ab");
-  if (!stream)
-    return FALSE;
-  fseek (stream, 0, SEEK_END);
-  start = ftell (stream);
-  if (start < 0
-      || fwrite (header, 1, sizeof (header), stream) != sizeof (header)
-      || fwrite (event, 1, extra, stream) != extra
-      || fwrite (midi_data + sizeof (header), 1, length - sizeof (header),
-                 stream) != length - sizeof (header))
-    {
-      fclose (stream);
-      return FALSE;
-    }
-  if (fclose (stream) != 0)
-    return FALSE;
-
-  *offset = (glui32) start;
-  *file_length = length + (glui32) extra;
-  return TRUE;
+  return gms_sound_register (gms_music_path, sizeof (gms_music_path),
+                             "magneticmusicXXXXXX.mid", head, HEADER + extra,
+                             midi_data + HEADER, length - HEADER);
 }
 
 
@@ -129,7 +170,7 @@ static glui32
 gms_music_sound (const type8 *midi_data, type32 length, type16 tempo)
 {
   type32 sum = tempo, index;
-  glui32 offset, file_length, sound;
+  glui32 sound;
   int entry;
 
   for (index = 0; index < length; index++)
@@ -142,10 +183,7 @@ gms_music_sound (const type8 *midi_data, type32 length, type16 tempo)
         return gms_music_cache[entry].sound;
     }
 
-  if (!gms_music_write (midi_data, length, tempo, &offset, &file_length))
-    return 0;
-  sound = gli_add_resource_from_path (giblorb_ID_Snd, gms_music_path,
-                                      offset, file_length);
+  sound = gms_music_make (midi_data, length, tempo);
   if (sound != 0 && gms_music_count < GMS_MUSIC_CACHE)
     {
       gms_music_cache[gms_music_count].length = length;
@@ -179,15 +217,14 @@ static int gms_title_music_playing = FALSE;
 /*
  * gms_title_music_part()
  *
- * Write a part of the sound of a WAV file as a WAV file of its own, and
- * make a Glk sound of it.
+ * Make a part of the sound of a WAV file into a WAV file of its own, and
+ * that into a Glk sound.
  */
 static glui32
-gms_title_music_part (FILE *stream, const type8 *wav, type32 from, type32 to)
+gms_title_music_part (const type8 *wav, type32 from, type32 to)
 {
   type8 header[GMS_WAV_HEADER];
   type32 length = to - from, riff = length + GMS_WAV_HEADER - 8;
-  long start = ftell (stream);
   int index;
 
   memcpy (header, wav, sizeof (header));
@@ -196,13 +233,10 @@ gms_title_music_part (FILE *stream, const type8 *wav, type32 from, type32 to)
       header[4 + index] = (type8) (riff >> (8 * index));
       header[40 + index] = (type8) (length >> (8 * index));
     }
-  if (start < 0 || fwrite (header, 1, sizeof (header), stream) != sizeof (header)
-      || fwrite (wav + from, 1, length, stream) != length
-      || fflush (stream) != 0)
-    return 0;
-  return gli_add_resource_from_path (giblorb_ID_Snd, gms_title_music_path,
-                                     (glui32) start,
-                                     length + GMS_WAV_HEADER);
+  return gms_sound_register (gms_title_music_path,
+                             sizeof (gms_title_music_path),
+                             "magnetictitleXXXXXX.wav", header,
+                             sizeof (header), wav + from, length);
 }
 
 
@@ -230,12 +264,9 @@ gms_title_music_wanted (const struct ms_title_tune *tune)
 void
 gms_title_music_start (const struct ms_title_tune *tune)
 {
-  const char *folder = getenv ("TMPDIR");
   type32 length, repeat;
   type8 *wav;
   glui32 once = 0, round = 0;
-  int descriptor;
-  FILE *stream;
 
   if (!gms_title_music_wanted (tune))
     return;
@@ -255,31 +286,14 @@ gms_title_music_start (const struct ms_title_tune *tune)
       return;
     }
 
-  if (!folder || !folder[0])
-    folder = "/tmp";
-  snprintf (gms_title_music_path, sizeof (gms_title_music_path),
-            "%s%smagnetictitleXXXXXX.wav", folder,
-            folder[strlen (folder) - 1] == '/' ? "" : "/");
-  descriptor = mkstemps (gms_title_music_path, 4);
-  stream = descriptor < 0 ? NULL : fdopen (descriptor, "wb");
-  if (!stream)
-    {
-      if (descriptor >= 0)
-        close (descriptor);
-      gms_title_music_path[0] = '\0';
-      free (wav);
-      return;
-    }
-
   if (repeat == 0)
-    once = gms_title_music_part (stream, wav, GMS_WAV_HEADER, length);
+    once = gms_title_music_part (wav, GMS_WAV_HEADER, length);
   else
     {
       if (repeat > GMS_WAV_HEADER)
-        once = gms_title_music_part (stream, wav, GMS_WAV_HEADER, repeat);
-      round = gms_title_music_part (stream, wav, repeat, length);
+        once = gms_title_music_part (wav, GMS_WAV_HEADER, repeat);
+      round = gms_title_music_part (wav, repeat, length);
     }
-  fclose (stream);
   free (wav);
 
   if (!gms_music_channel)
@@ -315,7 +329,7 @@ gms_title_music_notify (const event_t *event)
 /*
  * gms_title_music_stop()
  *
- * Stop the title music and remove its file.
+ * Stop the title music, and in Spatterlight remove its file.
  */
 void
 gms_title_music_stop (void)
@@ -339,7 +353,7 @@ gms_title_music_stop (void)
  */
 void ms_playmusic(type8 * midi_data, type32 length, type16 tempo)
 {
-#if defined (SPATTERLIGHT)
+#if defined (GMS_MUSIC)
   glui32 sound;
 
   if (!glk_gestalt (gestalt_Sound, 0))

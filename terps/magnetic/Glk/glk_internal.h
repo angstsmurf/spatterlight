@@ -37,6 +37,15 @@
 #endif
 
 /*
+ * Music needs a way to make the sounds the interpreter makes into Glk
+ * sounds: the temporary files of Spatterlight, or Gargoyle's
+ * garglk_add_resource_from_memory().  Without one, the games are silent.
+ */
+#if defined (SPATTERLIGHT) || defined (GLK_MODULE_GARGLK_MEMORY_RESOURCES)
+#define GMS_MUSIC
+#endif
+
+/*
  * True and false definitions -- usually defined in glkstart.h, but we need
  * them early, so we'll define them here too.  We also need NULL, but that's
  * normally from stdio.h or one of its cousins.
@@ -185,7 +194,7 @@ void
 gms_status_redraw (void);
 
 /* glk_music.c */
-#if defined (SPATTERLIGHT)
+#if defined (GMS_MUSIC)
 void
 gms_title_music_notify (const event_t *event);
 int
