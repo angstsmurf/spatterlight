@@ -58,6 +58,7 @@
 - When a ZX Spectrum game prints in a character set of its own, symbols that set redraws as pictures are shown as those pictures, including after the game switches sets. *The Big Sleaze*'s title has its diamonds and the DELTA 4 logo again, laid out as on the Spectrum, where it showed {} and [\\]^|~.
 - A ZX Spectrum colour change that a compressed word ends with takes its colour from the next character, as on the Spectrum, instead of swallowing it. *The Big Sleaze* part 2's reload message begins "To progress" again, not "o progress".
 - A location description that a game lays out with spaces, such as a title page of centred lines, keeps its layout instead of running together into one paragraph, on the C64's 40 columns as on the Spectrum's 32. This affects the title pages of *Blizzard Pass* on the C64, *Bored of the Rings*, *Robin of Sherlock* and *Very Big Cave*.
+- Where a game ends a line of a location description by filling the rest of the screen's row with spaces, the next line starts on a line of its own, as on the original screen. Before, it ran on in the same paragraph. *Blizzard Pass* on the C64 keeps the paragraphs of its introduction and puts each location's exits on a line of their own.
 
 ### General
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.

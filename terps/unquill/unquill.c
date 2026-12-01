@@ -1312,8 +1312,11 @@ void opattr(uchar code, uchar value)
     }
 }
 
+static void pad_reset(void);
+
 void status_begin(void)
 {
+    pad_reset();
     caplen = 0;
     rawlen = 0;
     cap_glyphs = 0;
@@ -2422,6 +2425,107 @@ void message(uchar n)
 }
 
 /* Output a character, assuming 32-column screen */
+/* --- Lines a description ends with spaces ------------------------------ *
+ * A game may lay its text out by hand, padding a line out to the screen's
+ * edge with spaces where it wants the next to start on a line of its own.
+ * Blizzard Pass on the C64 lays out its introduction this way, and puts each
+ * location's exits on a line of their own. While a description is captured,
+ * such a row is noted, and the space it folds into in capbuf becomes a line
+ * end once the next row's first word is known: when the row ends a sentence,
+ * or when that word and a space would have fitted in the padding with a
+ * column to spare. Padding that only keeps a word whole leaves no room for
+ * the next one, and a short word that only just fits is often a miscount:
+ * The Big Sleaze's "a door led out" is padded with three spaces before "to
+ * Velma's desk". It takes three spaces or more: two are often only those
+ * after a full stop. A row of nothing but spaces between text leaves a blank
+ * line. */
+
+static int pad_row_spaces = 0;	/* the current row's trailing spaces */
+static int pad_row_text = 0;	/* whether it has anything else */
+static char pad_row_last = 0;	/* its last character but a space */
+static long pad_at = -1;	/* the space in capbuf the noted row folded into */
+static int pad_spaces = 0;	/* that row's padding */
+static int pad_blank = 0;	/* a row of spaces after it */
+static char pad_last = 0;	/* that row's last character but a space */
+static int pad_word = 0;	/* the next word's length so far */
+
+static void pad_reset(void)
+{
+    pad_row_spaces = pad_row_text = 0;
+    pad_at = -1;
+}
+
+/* The word after a noted row is known: end the line there, or not. */
+static void pad_resolve(void)
+{
+    size_t at = (size_t)pad_at;
+
+    pad_at = -1;
+    if (at >= caplen || capbuf[at] != ' ')
+	return;
+    if (!pad_blank && pad_word + 2 > pad_spaces
+	&& pad_last != '.' && pad_last != '!' && pad_last != '?')
+	return;
+    capbuf[at] = '\n';
+    if (pad_blank)
+    {
+	cap_putc('\n');	/* grow capbuf by one, and open a gap at `at` */
+	memmove(capbuf + at + 1, capbuf + at, caplen - 1 - at);
+    }
+}
+
+/* A character reached capbuf's row at column `col`; `wrapped` if it filled
+ * the row. */
+static void pad_track(char ch, int col, int wrapped)
+{
+    if (!status_capture || ch == 8)
+	return;
+    if (ch == '\n')
+    {
+	pad_reset();		/* a line feed ends the line anyway */
+	return;
+    }
+    if (col == 0)
+	pad_row_spaces = pad_row_text = 0;
+    if (pad_at >= 0)
+    {
+	if (ch != ' ')
+	    pad_word++;
+	else if (pad_word)
+	    pad_resolve();
+    }
+    if (ch == ' ')
+	pad_row_spaces++;
+    else
+    {
+	pad_row_spaces = 0;
+	pad_row_text = 1;
+	pad_row_last = ch;
+    }
+    if (!wrapped)
+	return;
+    if (!pad_row_text)
+    {
+	if (pad_at >= 0)
+	    pad_blank = 1;
+	else if (caplen && capbuf[caplen - 1] == ' ')
+	{
+	    pad_at = (long)caplen - 1;
+	    pad_blank = 1;
+	    pad_word = 0;
+	}
+    }
+    else if (pad_row_spaces >= 3 && caplen && capbuf[caplen - 1] == ' ')
+    {
+	pad_at = (long)caplen - 1;
+	pad_spaces = pad_row_spaces;
+	pad_last = pad_row_last;
+	pad_blank = 0;
+	pad_word = 0;
+    }
+    pad_row_spaces = pad_row_text = 0;
+}
+
 void opch32(char ch)
 {
 #if 0 // original 32/40 column screen exact replica output
@@ -2436,6 +2540,7 @@ void opch32(char ch)
     
     int space = op_space;
     int linefeed = op_linefeed;
+    int col = xpos;
 
     if (probing)
     {
@@ -2480,6 +2585,8 @@ void opch32(char ch)
 	if (!space)
 	    put_ch(' ');
 	xpos = 0;
+	pad_track(ch, col, 1);
+	col = -1;
     }
     
     else
@@ -2487,6 +2594,8 @@ void opch32(char ch)
 	linefeed = 0;
 	xpos++;
     }
+    if (col >= 0)
+	pad_track(ch, col, 0);
     op_space = space;
     op_linefeed = linefeed;
     
