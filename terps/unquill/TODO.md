@@ -190,16 +190,15 @@ initgame), each naming the sizes again.
       `expch_c64`/`expch_cpc` also goes straight to `glk_put_string`, past a
       capture. No C64 game in the corpus shows either.
 
-## 8. Input and events
+## 8. Input and events — done
 
-- [ ] `do_pause`, `getch` and `myreadline` each run their own `glk_select`
-      loop, with the same `Arrange/Redraw → pic_relayout()` and `Timer →
-      pic_flash_advance()` handling. Factor out one
-      `handle_background_event(&ev)`.
-- [ ] Whether a key counts as input (`input_count`, used only by
-      `loadgame()`'s cancel guard) is a global incremented in three files
-      (`yesno`, `myreadline`, …). Keep it, but document it at its single
-      definition and increment it in only one input helper.
+- [x] `wait_for_input(&ev, timer_ends)` is the one `glk_select` loop:
+      Arrange/Redraw relay the pictures out, a timer tick flashes them or,
+      for `do_pause`, ends the wait. `do_pause`, `getch` and `myreadline`
+      call it.
+- [x] `input_count` is documented at its definition in input.c and only
+      `player_chose()` there adds to it, from `myreadline` and `yesno`,
+      which moved from playgame.c to input.c.
 
 ## 9. Smaller notes
 

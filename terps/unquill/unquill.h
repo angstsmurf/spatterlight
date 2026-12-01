@@ -37,7 +37,8 @@ __attribute__((noreturn)) void die(char *fmt, ...);	/* a fatal error */
 void glk_printf(char *fmt, ...);
 void myreadline(char *buf, int cap);
 int getch(void);
-extern unsigned long input_count;
+char yesno(void);		/* 'Y' or 'N' */
+extern unsigned long input_count;	/* commands and answers (input.c) */
 
 uchar zmem(ushort);
 ushort zword(ushort);
@@ -93,7 +94,6 @@ uchar condtrue(ushort);
 uchar autobj(uchar);
 uchar runact(ushort,uchar);
 void dec32(ushort);
-char yesno(void);
 void savegame(void);
 void loadgame(void);
 void pack_state(uchar *buf);		/* STATE_LEN bytes */

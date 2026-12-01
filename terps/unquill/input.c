@@ -9,13 +9,44 @@
  * whether the player chose to do anything between two LOAD requests. A key
  * pressed only because the game asked for one to go on is not counted: Robin
  * of Sherlock part 2 asks for a key before each LOAD, and that key is no way
- * to say the player wants out. */
+ * to say the player wants out. Only this file adds to it, in player_chose(). */
 unsigned long input_count = 0;
 
 /* Set once the player has pressed a key during a pause, to skip the rest of a
  * pause sequence (such as a long scripted intro) up to the next command
  * prompt. Reset by myreadline() at the start of each turn. */
 static int skip_pauses = 0;
+
+static void player_chose(void)
+{
+    input_count++;
+}
+
+/* Wait for the key or line requested, keeping the pictures laid out and
+ * flashing meanwhile. With timer_ends, a timer event ends the wait too, for
+ * the caller to pass on itself. */
+static void wait_for_input(event_t *ev, int timer_ends)
+{
+    while (1)
+    {
+	glk_select(ev);
+	switch (ev->type)
+	{
+	case evtype_Arrange:
+	case evtype_Redraw:
+	    pic_relayout();
+	    break;
+	case evtype_Timer:
+	    if (timer_ends)
+		return;
+	    pic_flash_advance(pic_flash_interval());
+	    break;
+	case evtype_CharInput:
+	case evtype_LineInput:
+	    return;
+	}
+    }
+}
 
 /* Pause for the given number of milliseconds, yielding to the Glk event loop
  * so the display keeps updating, instead of busy-waiting on the system clock.
@@ -44,13 +75,7 @@ void do_pause(glui32 millisecs)
 	glui32 flash = pic_flash_interval();
 	glui32 step = (flash && flash < millisecs) ? flash : millisecs;
 	glk_request_timer_events(step);
-	do {
-	    glk_select(&ev);
-	    if (ev.type == evtype_Arrange || ev.type == evtype_Redraw)
-	    {
-		pic_relayout();
-	    }
-	} while (ev.type != evtype_Timer && ev.type != evtype_CharInput);
+	wait_for_input(&ev, 1);
 	if (ev.type == evtype_CharInput)
 	    break;
 	pic_flash_advance(step);
@@ -67,24 +92,30 @@ void do_pause(glui32 millisecs)
 
 int getch(void)
 {
-    event_t event;
+    event_t ev;
 
     glk_request_char_event(mainwin);
+    wait_for_input(&ev, 0);
+    return ev.val1;
+}
+
+/* A yes or no, as 'Y' or 'N'; any other key asks again. */
+char yesno(void)
+{
+    char n;
 
     while (1)
     {
-	glk_select(&event);
-	if (event.type == evtype_Arrange || event.type == evtype_Redraw)
+	glk_put_string("[yn] ");
+	n = getch();
+	glk_put_char(n);
+	glk_put_char('\n');
+	if (n == 'Y' || n == 'y' || n == 'N' || n == 'n')
 	{
-	    pic_relayout();
+	    player_chose();	/* an answer, not just a key to go on */
+	    return (n == 'Y' || n == 'y') ? 'Y' : 'N';
 	}
-	if (event.type == evtype_Timer)
-	    pic_flash_advance(pic_flash_interval());
-	if (event.type == evtype_CharInput)
-	    break;
     }
-
-    return event.val1;
 }
 
 void myreadline(char *buf, int cap)
@@ -97,22 +128,9 @@ void myreadline(char *buf, int cap)
 	glk_put_string("> ");
 
     glk_request_line_event(mainwin, buf, cap, 0);
+    wait_for_input(&ev, 0);
+    player_chose();
 
-    while (1)
-    {
-	glk_select(&ev);
-	if (ev.type == evtype_Arrange || ev.type == evtype_Redraw)
-	{
-	    pic_relayout();
-	}
-	if (ev.type == evtype_Timer)
-	    pic_flash_advance(pic_flash_interval());
-	if (ev.type == evtype_LineInput)
-	    break;
-    }
-
-    input_count++;
-
-    /* The line we have received in commandbuf is not null-terminated */
-    buf[ev.val1] = '\0';	/* i.e., the length */
+    /* The line is not null-terminated: val1 is its length. */
+    buf[ev.val1] = '\0';
 }

@@ -739,23 +739,3 @@ uchar autobj(uchar noun)  /* Find object number for AUTOx actions */
 	for (n = 0; n < nobj; n++) if (noun == zmem(objmap + n)) return n;
 	return 0xFF;
 }
-
-
-char yesno(void)
-{
-    char n;
-    
-    while (1)
-    {
-	glk_put_string("[yn] ");
-	n = getch();
-	glk_put_char(n);
-	glk_put_char('\n');
-	if ((n == 'Y') || (n == 'y') || (n == 'N') || (n == 'n'))
-	{
-	    input_count++;	/* an answer, not just a key to go on */
-	    return (n == 'Y' || n == 'y') ? 'Y' : 'N';
-	}
-    }
-    return('N');
-}
