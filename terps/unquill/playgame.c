@@ -811,6 +811,7 @@ void sysmess(uchar sysno)
 		cch = 0xFF - (zmem(msgadd++));
       	}
 	msgadd--;
+	expch_reset();
 	while (cch != 0x1F)
 	{
 		cch = 0xFF - (zmem(msgadd++));

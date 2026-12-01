@@ -56,6 +56,7 @@
 - A ZX Spectrum message that is a picture made of graphics characters, such as the map in *Sub Sunk Adventure*, is laid out as the Spectrum's screen and drawn as one picture, instead of running on as text and wrapping at the window's edge. Words painted inside such a picture, such as *Sub Sunk*'s "COLD ROOM" sign and "440 VOLTS", no longer split it into rows with gaps between them. With VoiceOver on, they stay text.
 - A location's description and the objects there are printed in the story when the location is described, as on the Spectrum, whether or not the description uses graphics characters. Before, a description without them was kept in a text area above the story, redrawn every turn, while one with them was printed in the story, which made the two kinds of location look different.
 - When a ZX Spectrum game prints in a character set of its own, symbols that set redraws as pictures are shown as those pictures, including after the game switches sets. *The Big Sleaze*'s title has its diamonds and the DELTA 4 logo again, laid out as on the Spectrum, where it showed {} and [\\]^|~.
+- A ZX Spectrum colour change that a compressed word ends with takes its colour from the next character, as on the Spectrum, instead of swallowing it. *The Big Sleaze* part 2's reload message begins "To progress" again, not "o progress".
 
 ### General
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.

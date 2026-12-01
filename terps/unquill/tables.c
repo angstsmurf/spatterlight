@@ -30,6 +30,7 @@ void oneitem(ushort table, uchar item)
     
     n=zword(table+2*item);
     xpos=0;
+    expch_reset();
 
     while (1)
         {
@@ -94,10 +95,37 @@ void expch_cpc(uchar cch, ushort *n)
 
 
 
+/* A colour code (INK to OVER) or TAB waiting for its value, which, as the
+ * Spectrum's PRINT takes it, is the next character printed, from the text or
+ * from a dictionary entry: The Big Sleaze's entry 0xFB is a whole INK 3, and
+ * the "T" after it in a message is a letter. TAB takes two, the column and
+ * one that is ignored. */
+static uchar pend_code = 0, pend_left = 0, pend_value = 0;
+
+void expch_reset(void)
+{
+    pend_code = pend_left = 0;
+}
+
 void expch(uchar cch, ushort *n)
 {
     ushort tbsp;
     
+    if (pend_left && arch == ARCH_SPECTRUM)
+    {
+	if (pend_code != 0x17)
+	    opattr(pend_code, cch);	/* stored complemented, as text is */
+	else if (pend_left == 2)
+	    pend_value = cch;
+	else
+	{
+	    tbsp = pend_value & 0x1F;
+	    if (xpos > tbsp) opch32('\n');
+	    for (;tbsp>0;tbsp--) opch32(' ');
+	}
+	pend_left--;
+	return;
+    }
     if (arch == ARCH_CPC)
     {
 	expch_cpc(cch, n);
@@ -124,17 +152,13 @@ void expch(uchar cch, ushort *n)
     else if (cch ==0x0D) opch32('\n');
     else if (cch == 0x17)
     {
-	tbsp=(255-zmem((*n)++)) & 0x1F;
-	++(*n);
-	if (xpos > tbsp) opch32('\n');
-	for (;tbsp>0;tbsp--) opch32(' ');
+	pend_code = cch;	/* TAB: its column next */
+	pend_left = 2;
     }
     else if ((cch > 0x0F) && (cch<0x16))
     {
-	/* INK, PAPER, FLASH, BRIGHT, INVERSE, OVER: the value is stored
-	 * complemented, as the text is. */
-	opattr(cch, (uchar)(255 - zmem(*n)));
-	(*n)++;
+	pend_code = cch;	/* INK, PAPER, FLASH, BRIGHT, INVERSE, OVER */
+	pend_left = 1;
     }
 
 }

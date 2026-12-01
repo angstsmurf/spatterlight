@@ -92,6 +92,7 @@ void win_beep_spectrum(int pitch, int duration);
 #endif
 void opcact(char,char *);
 void expch (uchar, ushort *);
+void expch_reset(void);
 void expdict (uchar, ushort *);
 
 char present(uchar);
