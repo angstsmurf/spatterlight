@@ -1321,12 +1321,14 @@ void status_begin(void)
     status_capture = 1;
 }
 
-#define SCREEN_COLS 32
+/* The screen's columns: 32 on the Spectrum, 40 on the C64 and the CPC. */
+#define SCREEN_COLS_MAX 40
+#define SCREEN_COLS (arch == ARCH_SPECTRUM ? 32 : 40)
 
 typedef struct
 {
-    unsigned short cells[SCREEN_COLS];	/* < 256 a character, else 256 + a graphic */
-    uchar attrs[SCREEN_COLS];		/* each cell's attribute, as cap_attr */
+    unsigned short cells[SCREEN_COLS_MAX];	/* < 256 a character, else 256 + a graphic */
+    uchar attrs[SCREEN_COLS_MAX];		/* each cell's attribute, as cap_attr */
     int n;				/* its length, trailing spaces dropped */
 } screen_row;
 
@@ -1493,17 +1495,14 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
     glk_put_char('\n');
 }
 
-/* Lay rawbuf out as the Spectrum's screen rows and print them in the
- * Preformatted style. A row that fills the 32 columns ends there, and a line
- * feed straight after it ends nothing more (the cursor waits at the edge).
- * Blank rows between text stay, one at most in a row; none lead or trail.
- * A drop cap is drawn as one picture hanging from its row, which grows to
- * take the place of the row of its lower half. */
-static void status_print_screen(void)
+/* Lay rawbuf out as the screen's rows, into *rowsp, and return how many.
+ * A row that fills the screen's columns ends there, and a line feed
+ * straight after it ends nothing more (the cursor waits at the edge). */
+static int screen_layout(screen_row **rowsp, uchar plain)
 {
     screen_row *rows = NULL;
-    int nrows = 0, col = 0, open = 0, r, blanks = 0, printed = 0;
-    uchar plain = plain_attr(), attr = plain;
+    int nrows = 0, col = 0, open = 0;
+    uchar attr = plain;
     size_t i;
 
     for (i = 0; i < rawlen; i++)
@@ -1548,6 +1547,36 @@ static void status_print_screen(void)
     }
     if (open)
 	screen_row_close(&rows[nrows - 1], col, plain);
+    *rowsp = rows;
+    return nrows;
+}
+
+/* Whether the description is laid out with spaces as a screen of its own:
+ * two rows or more of text with columns blank on both sides of it, centred
+ * or set in. Blizzard Pass on the C64 pads every line of its title page out
+ * to the 40 columns, centring most of them. */
+static int screen_laid_out(void)
+{
+    screen_row *rows = NULL;
+    int nrows = screen_layout(&rows, plain_attr()), r, set = 0;
+
+    for (r = 0; r < nrows; r++)
+	if (rows[r].n > 0 && rows[r].n <= SCREEN_COLS - 2
+	    && rows[r].cells[0] == ' ' && rows[r].cells[1] == ' ')
+	    set++;
+    free(rows);
+    return set >= 2;
+}
+
+/* Print rawbuf as the screen's rows, in the Preformatted style. Blank rows
+ * between text stay, one at most in a row; none lead or trail. A drop cap is
+ * drawn as one picture hanging from its row, which grows to take the place
+ * of the row of its lower half. */
+static void status_print_screen(void)
+{
+    screen_row *rows = NULL;
+    uchar plain = plain_attr();
+    int nrows = screen_layout(&rows, plain), r, blanks = 0, printed = 0;
 
     glk_set_style(style_Preformatted);
     for (r = 0; r < nrows; r++)
@@ -1598,8 +1627,8 @@ static void status_print_screen(void)
 
 /* The location's description, captured between status_begin() and
  * status_end(), is printed in the buffer when the game describes the
- * location, as the Spectrum prints it: one with graphics characters laid out
- * on its 32 columns. A text grid can't show the pictures, so the grid is kept
+ * location, as the screen shows it: one with graphics characters, or one laid
+ * out with spaces (screen_laid_out), on the screen's 32 or 40 columns. A text grid can't show the pictures, so the grid is kept
  * at no height, only to measure the grid font that the graphics cells are
  * sized by (glyph_cell_size). */
 void status_end(void)
@@ -1613,7 +1642,7 @@ void status_end(void)
     if (!mainwin)
 	return;
     glk_set_window(mainwin);
-    if (cap_glyphs)
+    if (cap_glyphs || screen_laid_out())
 	status_print_screen();
     else if (capbuf && caplen)
     {
