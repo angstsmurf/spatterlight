@@ -346,9 +346,38 @@ static int c64_find_moved_page(uchar *img, long *shift, long *from)
     return 0;
 }
 
+/* A BASIC program further up a program unp64 gives (2-byte load address
+ * and data, `len` bytes in all), at the start of a page: a line linking to
+ * one further on in 0x08xx (The Cup's links past its end), with a SYS and
+ * digits. A
+ * cracker's intro in front of The Witch and The Cup copies $2700 up to
+ * $0801 and runs it, and that program is packed again. Writes the program
+ * as one, loaded at 0x801, to `out` and returns its length, or 0. */
+static long c64_embedded_basic(uchar *img, long len, uchar *out)
+{
+    long load = img[0] | (img[1] << 8), page, i, j;
+
+    for (page = 0x900; page < 0x10000; page += 0x100)
+    {
+	i = page - load + 2;
+	if (i < 2 || i + 16 >= len || img[i + 1] != 0x08 || img[i + 4] != 0x9E)
+	    continue;
+	for (j = i + 5; j < len && (img[j] == ' ' || (img[j] >= '0' && img[j] <= '9')); j++)
+	    ;
+	if (j == i + 5 || j >= len || img[j] != 0
+	    || (img[i] | (img[i + 1] << 8)) < 0x801 + (j + 1 - i))
+	    continue;
+	out[0] = 0x01;
+	out[1] = 0x08;
+	memcpy(out + 2, img + i, len - i);
+	return len - i + 2;
+    }
+    return 0;
+}
+
 /* How many images of a program are searched: the program as it is on the
- * tape, and each time it is unpacked. */
-#define C64_MAX_PASSES 5
+ * tape, each time it is unpacked, and a program found in one. */
+#define C64_MAX_PASSES 8
 
 static void load_t64(void)
 {
@@ -381,7 +410,8 @@ static void load_t64(void)
     free(raw);
 
     /* A program may be packed more than once: Africa Gardens is unpacked
-     * into another packed program. Unpack until unp64 recognises no more,
+     * into another packed program, and The Witch into an intro that moves
+     * one into place. Unpack until unp64 recognises no more,
      * then look for the database in the last result first, and in the
      * program as it is on the tape last: Seaphant's is not packed. */
     img = calloc(UNP64_OUTPUT_CAPACITY, 1);
@@ -398,7 +428,8 @@ static void load_t64(void)
 	img = calloc(UNP64_OUTPUT_CAPACITY, 1);
 	if (!img)
 	    break;
-	if (!unp64(in, inlen, img, &outlen, NULL))
+	if (!unp64(in, inlen, img, &outlen, NULL)
+	    && !(outlen = (size_t)c64_embedded_basic(in, inlen, img)))
 	{
 	    free(img);
 	    break;
