@@ -14,8 +14,9 @@ moves, so that each later step can be checked for unchanged output.
       pins 15 games by sha256 (`.sna`, `.z80`, `.tzx`, `.t64`; early and
       later databases; Illustrator games; a Swedish game; fonts; beeps) and
       holds the sha256 of each transcript. The games are looked for in
-      `$UNQUILL_GAMES` or `~/Downloads`; `make -C test update` rewrites the
-      transcript hashes.
+      `$UNQUILL_GAMES` or in `test/games/`, which git ignores and
+      `make -C test collect FROM=folder` fills; `make -C test update`
+      rewrites the transcript hashes.
       Gaps: no CPC game (no CPC snapshot to hand), and the part-2 games
       (`vbc2`, `robin2`, `sleaze2`) stop at their request for the part-1
       position. Seeding the run folder with a saved position would let them

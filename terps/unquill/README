@@ -15,7 +15,9 @@ interpreter's own commands (#undo, #save, #restore, #restart, #quit,
 Each source file opens with a comment saying what it holds. TODO.md says
 what has been done to the code and what is left, and test/ has the
 transcript tests:
-make -C test check (see test/Makefile and test/manifest.tsv).
+make -C test check (see test/Makefile and test/manifest.tsv). The games are
+not in git: make -C test collect FROM=folder copies the pinned ones found
+under a folder into test/games/, which git ignores.
 
 The original manual follows.
 

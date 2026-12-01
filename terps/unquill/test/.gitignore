@@ -1,3 +1,5 @@
 obj/
 out/
 unquill_cli
+# The test games are copyrighted: local only (make collect FROM=folder)
+games/

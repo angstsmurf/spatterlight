@@ -6,7 +6,9 @@
 #   make            build unquill_cli
 #   make check      make warnings, build unquill_cli, then run_tests.sh
 #                   (games from $UNQUILL_GAMES, colon-separated, or
-#                   ~/Downloads)
+#                   games/, which is not in git)
+#   make collect FROM=folder
+#                   copy the pinned games found under folder into games/
 #   make update     run_tests.sh --update: rewrite the goldens
 #   make warnings   compile every source of the interpreter with -Wall
 #                   -Wextra -Werror, with and without SPATTERLIGHT, no linking
@@ -63,9 +65,12 @@ check: warnings unquill_cli
 update: unquill_cli
 	./run_tests.sh --update
 
+collect:
+	./run_tests.sh --collect $(FROM)
+
 clean:
 	rm -rf $(OBJDIR) unquill_cli
 
-.PHONY: check update warnings clean
+.PHONY: check update warnings collect clean
 
 -include $(OBJ:.o=.d)

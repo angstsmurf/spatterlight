@@ -2,17 +2,22 @@
 #
 # run_tests.sh -- transcript tests for UnQuill.
 #
-# The games are not kept here. manifest.tsv pins each one by sha256; this
-# script looks for the files, and for each game it finds, plays the script
-# from scripts/ with unquill_cli (built by the Makefile beside this file),
-# and compares the sha256 of what it printed with the manifest. The
-# transcript prints pictures and glyphs as hashes (see ../cli_glk.c).
+# The games are copyrighted and are not in git: they go in games/ beside
+# this file, which .gitignore leaves out. manifest.tsv pins each one by
+# sha256; this script looks for the files, and for each game it finds,
+# plays the script from scripts/ with unquill_cli (built by the Makefile
+# beside this file), and compares the sha256 of what it printed with the
+# manifest. The transcript prints pictures and glyphs as hashes (see
+# ../cli_glk.c).
 #
 #   run_tests.sh [--update] [folder ...]
+#   run_tests.sh --collect folder ...
 #
 # Folders are searched five levels deep; without any, $UNQUILL_GAMES
-# (colon-separated) is used, or ~/Downloads. Games that are not found are
+# (colon-separated) is used, or games/. Games that are not found are
 # skipped. --update rewrites the transcript hashes in the manifest.
+# --collect copies each pinned game it finds in the folders into games/,
+# under its manifest name, and runs nothing.
 #
 # Each transcript is kept in out/NAME.txt. A run that passes also copies it
 # to out/NAME.pass.txt, so after a failure
@@ -30,26 +35,57 @@ manifest=manifest.tsv
 tab=$(printf '\t')
 sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
 
-update=0
-if [ "$1" = "--update" ]; then
-	update=1
-	shift
-fi
+update=0 collect=0
+case "$1" in
+--update)  update=1;  shift ;;
+--collect) collect=1; shift
+	   [ $# -gt 0 ] || { echo "usage: $0 --collect folder ..." >&2; exit 2; } ;;
+esac
 if [ $# -eq 0 ]; then
 	if [ -n "$UNQUILL_GAMES" ]; then
 		old=$IFS; IFS=:; set -- $UNQUILL_GAMES; IFS=$old
 	else
-		set -- "$HOME/Downloads"
+		set -- "$here/games"
 	fi
 fi
 
-[ -x ./unquill_cli ] || make -s unquill_cli || exit 2
-mkdir -p out
 work=$(mktemp -d "${TMPDIR:-/tmp}/unquill-test.XXXXXX") || exit 2
 trap 'rm -rf "$work"' EXIT
 
 # Every file under the folders, once: the games are picked out by name.
 find "$@" -maxdepth 5 -type f 2>/dev/null > "$work/files"
+
+# The pinned game named in a manifest row, if it is under the folders.
+find_game() {
+	awk -F/ -v want="$1" 'tolower($NF) == tolower(want)' \
+		"$work/files" > "$work/candidates"
+	while IFS= read -r path; do
+		if [ "$(sha "$path")" = "$2" ]; then
+			echo "$path"
+			return
+		fi
+	done < "$work/candidates"
+}
+
+if [ "$collect" = 1 ]; then
+	mkdir -p games
+	grep -v '^#' "$manifest" | while IFS=$tab read -r name file filesum rest; do
+		[ -n "$name" ] || continue
+		if [ -f "games/$file" ] && [ "$(sha "games/$file")" = "$filesum" ]; then
+			continue
+		fi
+		path=$(find_game "$file" "$filesum")
+		if [ -n "$path" ]; then
+			cp "$path" "games/$file" && echo "COPIED $name ($file)"
+		else
+			echo "MISSING $name ($file)"
+		fi
+	done
+	exit 0
+fi
+
+[ -x ./unquill_cli ] || make -s unquill_cli || exit 2
+mkdir -p out
 
 pass=0 fail=0 skip=0
 newman=$work/manifest.new
@@ -62,15 +98,7 @@ while IFS= read -r line; do
 	IFS=$tab read -r name file filesum script playsum <<ROW
 $line
 ROW
-	found=
-	awk -F/ -v want="$file" 'tolower($NF) == tolower(want)' \
-		"$work/files" > "$work/candidates"
-	while IFS= read -r path; do
-		if [ "$(sha "$path")" = "$filesum" ]; then
-			found=$path
-			break
-		fi
-	done < "$work/candidates"
+	found=$(find_game "$file" "$filesum")
 	if [ -z "$found" ]; then
 		echo "SKIP $name ($file not found)"
 		skip=$((skip + 1))
