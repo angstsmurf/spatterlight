@@ -110,6 +110,8 @@ void expch(uchar cch, ushort *n)
     }
     
     if      (cch == 96)  opch32((char)0xA3);	/* the Spectrum's pound sign */
+    else if ((cch > 31) && (cch < 127) && font_glyph(cch))
+	opgfx((uchar)font_glyph(cch));	/* a graphic in the game's font */
     else if ((cch > 31) && (cch < 127)) opch32(cch);
     else if (cch > 164)  expdict(cch, n);
     else if (cch == 127) opch32((char)0xA9);	/* its copyright sign */

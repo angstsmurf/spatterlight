@@ -169,13 +169,16 @@ uchar runact(ushort ccond,uchar noun)
   			case 16: case 17: case 18:
   				/* Set the keyboard click */
   			case 4: /* Make the screen flicker */
-			case 7: /* Select font 1 */
-			case 8: /* Select font 2 */
 			case 19: /* Graphics on/off */
 			case 20: /* No-op */
 			break;
 			
 /* Subfunctions which can be implemented */
+
+			case 7: /* Select font 1 */
+			case 8: /* Select font 2 */
+			select_font(flags[28]);
+			break;
 
 			case 9:
 			clrscr();  /* Clear screen impressively */

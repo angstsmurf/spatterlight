@@ -278,6 +278,7 @@ void initgame(ushort zxptr)
 	ushort obase;
 
 	alsosee = 1;	/* Options possibly set by later games */
+	font_restart();
 	fileid  = 255;
 	maxcar1 = maxcar;
 

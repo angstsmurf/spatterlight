@@ -69,6 +69,9 @@ void opact(ushort *);
 void opch32(char);
 void opgfx(uchar);		/* graphics character 128-164, inline */
 int glyph_drawable(uchar);	/* whether draw_glyph() can draw it */
+int font_glyph(uchar);		/* the graphic a font symbol is, or 0 */
+void select_font(int);		/* PAUSE 7 or 8 */
+void font_restart(void);	/* the font the game starts in */
 int draw_glyph(uchar);		/* its picture; 0 if it can't be drawn */
 int draw_glyph_cell(uchar);	/* the same, one Preformatted cell wide */
 int draw_dropcap(uchar, uchar);
