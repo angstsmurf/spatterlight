@@ -48,6 +48,7 @@
 - User-defined graphics are read from the game's own table when the snapshot was taken before the game pointed the Spectrum at it, so *Galaxias*'s divider is a grey checkered row instead of a row of Ls.
 - A later ZX Spectrum Quill game is recognised before it starts, instead of after a first attempt to play it as an earlier one, which put a few lines of misread text on screen in *Very Big Cave Adventure*, *The Boggit* part 3 and *Robin of Sherlock* part 1.
 - A split-screen ZX Spectrum game's picture keeps its height and size from room to room. *Robin of Sherlock*'s forest path fills the empty space below its picture with black, which made the picture area grow to the full screen: the picture was drawn at half size, and after a room without a picture it came back full size with a tall black band underneath.
+- ZX Spectrum pictures drawn with The Illustrator shade areas the way the Spectrum does. In *The Woodland Realm* the shading of the tree tops covered the whole picture and made it fill the window. Lines drawn to erase now erase, as in the original.
 
 ### General
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.

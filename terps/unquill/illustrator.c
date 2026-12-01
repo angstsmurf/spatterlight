@@ -159,18 +159,33 @@ static void ill_plot(int x, int y, int set)
     ill_setcell(x, y);
 }
 
+/* Plot as the ROM's PLOT-SUB (0x22e5) does for PLOT, LINE and RPLOT, whose
+ * command byte sets OVER (0x08) and INVERSE (0x10) for that one command (0xfc50):
+ * OVER toggles the pixel, INVERSE clears it, both leave it alone. The cell's
+ * attribute is stamped in every case. A line drawn with OVER thus erases where
+ * it crosses ink already there. */
+static void ill_plot_mode(int x, int y, uchar gflag)
+{
+    int over = (gflag & 0x08) != 0, inverse = (gflag & 0x10) != 0;
+    x = ill_wrapx(x); y = ill_wrapy(y);
+    if (!over || !inverse)
+	ill_putpix(x, y, inverse ? 0 : over ? !ill_getpix(x, y) : 1);
+    ill_setcell(x, y);
+}
+
 /* Draw a line exactly as the ZX ROM's DRAW-LINE routine (0x24BA) does, since
  * that is what The Illustrator calls: step the major axis every pixel, step the
  * minor axis when an error accumulator (initialised to major/2) overflows. This
  * reproduces the ROM's pixel choices so flood fills bound identically to the
  * original. The start point is assumed already plotted (as on the Spectrum).
+ * `gflag` carries the command's OVER and INVERSE bits (see ill_plot_mode).
  *
  * The two axes are symmetric, so rather than duplicate the loop we swap x<->y
  * for steep lines and run a single x-major loop, swapping back at the plot.
  * After the swap adx/ix/a are the major axis and ady/iy/b the minor; `steep`
  * keeps the tie-break (adx == ady -> not steep -> x-major) and makes the
  * adx == 0 test fire only on a true zero-length segment. */
-static void ill_line(int x0, int y0, int x1, int y1)
+static void ill_line(int x0, int y0, int x1, int y1, uchar gflag)
 {
     int adx = abs(x1 - x0), ady = abs(y1 - y0);
     int ix = (x1 > x0) ? 1 : -1, iy = (y1 > y0) ? 1 : -1;
@@ -186,8 +201,8 @@ static void ill_line(int x0, int y0, int x1, int y1)
 	err += ady;
 	a += ix;
 	if (err >= adx) { err -= adx; b += iy; }
-	if (steep) ill_plot(b, a, 1);
-	else       ill_plot(a, b, 1);
+	if (steep) ill_plot_mode(b, a, gflag);
+	else       ill_plot_mode(a, b, gflag);
     }
 }
 
@@ -240,24 +255,66 @@ static void ill_fill(int x, int y)
 	}
 }
 
-/* SHADE: flood the clear region, stamp the attribute, then set the pixels whose
- * dither bit is on. Each pixel picks bit ((x&1)<<2 | ((x>>1)&1)<<1 | (y&1)) of
- * the 8-bit pattern (the SHADE handler at 0xfe92), so set=ink shows through the
- * paper as a two-tone dither. */
-static void ill_shade(int x, int y, int pattern)
+/* Plot one SHADE pixel as the ROM's 0xfebc does: bit ((x&1)<<2 | ((x>>1)&1)<<1
+ * | (y&1)) of the pattern says whether the pixel is set. When the bit is clear,
+ * SHADE leaves the pixel alone and BSHADE (`erase`) clears it; either plot also
+ * stamps the cell's attribute. Returns whether the walk must stop here: on a
+ * pixel that was already set, or on the top or bottom row. */
+static int ill_shade_pixel(int x, int y, int pattern, int erase)
 {
-    int i;
-    if (!ill_flood(x, y))
-	return;
-    for (i = 0; i < ILL_W * ILL_H; i++)
-	if (ill_region[i])
+    int was_set = ill_getpix(x, y);
+    int idx = ((x & 1) << 2) | (((x >> 1) & 1) << 1) | (y & 1);
+    if ((pattern >> idx) & 1)
+	ill_plot(x, y, 1);
+    else if (erase)
+	ill_plot(x, y, 0);
+    return was_set || y == 0 || y == ILL_H - 1;
+}
+
+/* Walk one column of a SHADE from (x,y), first upwards and then downwards from
+ * y-1, each way until a set pixel or the screen edge. Meanwhile remember the
+ * first clear pixel beside the walked run in column x+dir: that is where the
+ * next column's walk starts. Returns that column's seed row, or -1. */
+static int ill_shade_column(int x, int y, int dir, int pattern, int erase)
+{
+    int nx = x + dir, seed = -1, py;
+    for (py = y; ; py++)
+    {
+	if (ill_shade_pixel(x, py, pattern, erase))
+	    break;
+	if (seed < 0 && nx >= 0 && nx < ILL_W && !ill_getpix(nx, py))
+	    seed = py;
+    }
+    for (py = y - 1; py >= 0; py--)
+    {
+	if (ill_shade_pixel(x, py, pattern, erase))
+	    break;
+	if (seed < 0 && nx >= 0 && nx < ILL_W && !ill_getpix(nx, py))
+	    seed = py;
+    }
+    return seed;
+}
+
+/* SHADE: dither a region at (x,y). This is not a flood fill: the ROM (0xfe92,
+ * sweeping in 0xfe24) walks the seed column, then moves one column at a time to
+ * the right, carrying a single seed row along, then does the same leftwards from
+ * x-1. A sweep ends at a column with no clear pixel beside the run. Pixels the
+ * shade has set itself count as walls, and an area that only a second seed would
+ * reach is left alone. A flood instead leaked through every gap in an outline:
+ * the tree canopies in The Woodland Realm shaded the whole picture. */
+static void ill_shade(int x, int y, int pattern, int erase)
+{
+    int dir, cx, cy;
+    for (dir = 1; dir >= -1; dir -= 2)
+    {
+	cx = (dir > 0) ? x : ill_wrapx(x - 1);
+	cy = y;
+	while (cy >= 0 && !ill_getpix(cx, cy))
 	{
-	    int px = i % ILL_W, py = i / ILL_W;
-	    int idx = ((px & 1) << 2) | (((px >> 1) & 1) << 1) | (py & 1);
-	    ill_setcell(px, py);
-	    if ((pattern >> idx) & 1)
-		ill_putpix(px, py, 1);
+	    cy = ill_shade_column(cx, cy, dir, pattern, erase);
+	    cx += dir;
 	}
+    }
 }
 
 /* Decode and render one picture (a list of commands at gptr) into the bitmap.
@@ -279,12 +336,12 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 
 	switch (op)
 	{
-	case 0:	/* PLOT x,y  (over+inverse => AMOVE, absolute move only) */
+	case 0:	/* PLOT x,y  (over+inverse => AMOVE: the pixel is left alone,
+		 * though the ROM still stamps its cell's attribute) */
 	    nargs = 2;
 	    pen_x = ill_wrapx(zmem(gptr + 1));
 	    pen_y = ill_wrapy(zmem(gptr + 2));
-	    if (!((gflag & 0x08) && (gflag & 0x10)))
-		ill_plot(pen_x, pen_y, 1);
+	    ill_plot_mode(pen_x, pen_y, gflag);
 	    break;
 
 	case 1:	/* LINE dx,dy  (over+inverse => MOVE only) */
@@ -297,7 +354,7 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	    }
 	    else
 	    {
-		ill_line(pen_x, pen_y, pen_x + a0, pen_y + a1);
+		ill_line(pen_x, pen_y, pen_x + a0, pen_y + a1, gflag);
 		pen_x += a0; pen_y += a1;
 	    }
 	    pen_x = ill_wrapx(pen_x); pen_y = ill_wrapy(pen_y);
@@ -330,13 +387,14 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 			ill_setcell(col * 8, 175 - row * 8);
 		break;
 	    }
-	    default:	/* SHADE / BSHADE: dither at pen + (dx,dy), again without
-			 * moving the pen (so a run of shades stays anchored to the
-			 * preceding MOVE rather than drifting). */
+	    default:	/* SHADE (0x20) / BSHADE (0x30): dither at pen + (dx,dy),
+			 * again without moving the pen (so a run of shades stays
+			 * anchored to the preceding MOVE rather than drifting). */
 		nargs = 3;
 		a0 = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
 		a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
-		ill_shade(ill_wrapx(pen_x + a0), ill_wrapy(pen_y + a1), zmem(gptr + 3));
+		ill_shade(ill_wrapx(pen_x + a0), ill_wrapy(pen_y + a1), zmem(gptr + 3),
+			  (gflag & 0x10) != 0);
 		break;
 	    }
 	    break;
@@ -357,8 +415,7 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	    nargs = 0;
 	    pen_x = ill_wrapx(pen_x + ill_rmoves[(value >> 2) & 7][0]);
 	    pen_y = ill_wrapy(pen_y + ill_rmoves[(value >> 2) & 7][1]);
-	    if (!((gflag & 0x08) && (gflag & 0x10)))
-		ill_plot(pen_x, pen_y, 1);
+	    ill_plot_mode(pen_x, pen_y, gflag);
 	    break;
 
 	case 5:	/* PAPER / BRIGHT. The colour value is 0-7 to set, 8 = transparent
