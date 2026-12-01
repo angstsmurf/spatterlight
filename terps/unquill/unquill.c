@@ -2660,8 +2660,11 @@ void opgfx(uchar ch)
 	xpos++;
 }
 
-/* Counts the player's key presses and command lines, so loadgame() can tell
- * whether the player did anything between two LOAD requests. */
+/* Counts the player's commands and yes/no answers, so loadgame() can tell
+ * whether the player chose to do anything between two LOAD requests. A key
+ * pressed only because the game asked for one to go on is not counted: Robin
+ * of Sherlock part 2 asks for a key before each LOAD, and that key is no way
+ * to say the player wants out. */
 unsigned long input_count = 0;
 
 /* Set once the player has pressed a key during a pause, to skip the rest of a
@@ -2711,7 +2714,6 @@ void do_pause(glui32 millisecs)
     glk_request_timer_events(pic_flash_interval());
     if (ev.type == evtype_CharInput)
     {
-	input_count++;
 	skip_pauses = 1;	/* skip the rest of this pause sequence */
     }
     else
@@ -2737,7 +2739,6 @@ int getch(void)
 	    break;
     }
 
-    input_count++;
     return event.val1;
 }
 

@@ -378,8 +378,10 @@ void loadgame(void)
 	 * part 2, starts by asking for the position saved at the end of the
 	 * previous part, and asks again for as long as none is loaded. If the
 	 * player cancelled the dialog and the game asks again before they have
-	 * typed or pressed anything, cancelling was the only way they had to
-	 * say they want out: end the game rather than open the dialog for ever. */
+	 * typed a command or answered a question, cancelling was the only way
+	 * they had to say they want out: end the game rather than open the dialog
+	 * for ever. A key the game asked for in between, as Robin of Sherlock
+	 * part 2 does, does not count (see input_count). */
 	if (cancelled_at == input_count)
 	{
 	    glk_put_string("No saved position was loaded, and the game cannot "
@@ -785,8 +787,11 @@ char yesno(void)
 	n = getch();
 	glk_put_char(n);
 	glk_put_char('\n');
-	if ((n == 'Y') || (n == 'y')) return ('Y');
-	if ((n == 'N') || (n == 'n')) return ('N');
+	if ((n == 'Y') || (n == 'y') || (n == 'N') || (n == 'n'))
+	{
+	    input_count++;	/* an answer, not just a key to go on */
+	    return (n == 'Y' || n == 'y') ? 'Y' : 'N';
+	}
     }
     return('N');
 }
