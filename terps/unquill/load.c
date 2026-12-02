@@ -1011,7 +1011,8 @@ static int probe_in_ram(long addr)
 static int early_layout_fits(ushort zxptr)
 {
     long loc, msg;
-    int n, i, nloc_ = probe_byte(zxptr + 2), nmsg_ = probe_byte(zxptr + 3);
+    int n, i, ends = 0;
+    int nloc_ = probe_byte(zxptr + 2), nmsg_ = probe_byte(zxptr + 3);
 
     if (nloc_ < 0 || nmsg_ < 0)
 	return 0;
@@ -1026,7 +1027,15 @@ static int early_layout_fits(ushort zxptr)
     for (n = 0; n < nmsg_; n++)
 	if (!probe_in_ram(probe_word(msg + 2 * n)))
 	    return 0;
-    return 1;
+    /* Pointers into a 48K Spectrum's RAM are no proof: Timetrap's later
+     * header, read one byte early, gives tables that point at addresses all
+     * above 0x5C00. The texts follow one another, so most of them start just
+     * after the 0x1F (stored as 0xE0) that ends the one before. */
+    for (n = 1; n < nloc_; n++)
+	ends += probe_byte(probe_word(loc + 2 * n) - 1) == 0xE0;
+    for (n = 1; n < nmsg_; n++)
+	ends += probe_byte(probe_word(msg + 2 * n) - 1) == 0xE0;
+    return 2 * ends >= (nloc_ > 0 ? nloc_ - 1 : 0) + (nmsg_ > 0 ? nmsg_ - 1 : 0);
 }
 
 /* How many entries of a later Spectrum database's response and process

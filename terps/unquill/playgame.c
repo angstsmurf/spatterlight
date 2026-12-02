@@ -630,6 +630,7 @@ void playgame(void)
 	if (verb == 0xFF)
 	{
 	    sysmess(6);	/* Unknown verb */
+	    opch32('\n');
 	    continue;
 	}
 	VERB = verb;

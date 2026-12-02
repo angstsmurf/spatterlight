@@ -201,6 +201,7 @@ static void expch_reset(void)
 static void expch_spectrum(uchar cch)
 {
     ushort tbsp;
+    int n;
 
     /* The runner expands a dictionary entry before the ROM prints any of
      * it, so a code's value can be an entry's first character: The Prince
@@ -234,7 +235,11 @@ static void expch_spectrum(uchar cch)
     else if (cch > 127)  opgfx(cch);	/* block graphics and UDGs */
     else if (cch == 6)
     {
-	for (opch32(' ');(xpos%16);opch32(' '));
+	/* PRINT's comma: on to the next half of the row. The spaces are
+	 * counted first, as opch32() leaves xpos alone while a message is
+	 * only being measured (probe()). */
+	for (n = 16 - xpos % 16; n > 0; n--)
+	    opch32(' ');
     }
     else if (cch == 8)   opch32(8);
     else if (cch ==0x0D) opch32('\n');
