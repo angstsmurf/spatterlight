@@ -774,6 +774,10 @@ static void load_zx_tape(int tap)
     size_t codelen = 0;
     uchar *moved = NULL;      /* a CODE block whose database is not where it loads */
     size_t movedlen = 0;
+    size_t parts[16];         /* where each program's blocks start in codebuf */
+    int nparts = 0;
+    uchar *owner;             /* which program loaded each byte of img, from 1 */
+    int curpart = 0;
 
     if (!tap && (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0))
 	die("'%s' is not a ZX Spectrum TZX tape image.", inname);
@@ -781,9 +785,10 @@ static void load_zx_tape(int tap)
     arch = ARCH_SPECTRUM;
 
     img = calloc(0x10000, 1);
+    owner = calloc(0x10000, 1);
     /* Worst case the whole file is one code image; +2 guards the W16 reads. */
     codebuf = malloc((size_t)filelen + 2);
-    if (!img || !codebuf) die("Out of memory loading '%s'.", inname);
+    if (!img || !owner || !codebuf) die("Out of memory loading '%s'.", inname);
 
     pos = tap ? 0 : 10; /* skip 10-byte TZX header */
 
@@ -857,7 +862,13 @@ static void load_zx_tape(int tap)
 		pending_code = 1;
 	    }
 	    else if (dlen >= 19 && data[1] == 0x00)   /* type 0 = PROGRAM */
+	    {
 		pending_basic = 1;                    /* its data is the loader */
+		if (curpart < 255)
+		    curpart++;
+		if (nparts < 16 && (!nparts || parts[nparts - 1] != codelen))
+		    parts[nparts++] = codelen;
+	    }
 	}
 	else
 	{
@@ -876,10 +887,28 @@ static void load_zx_tape(int tap)
 
 	    if (data[0] == 0xFF && pending_code)      /* standard CODE data */
 	    {
-		size_t n = paylen, sigoff;
+		size_t n = paylen, sigoff, k;
 		if (n > (size_t)(0x10000 - pending_addr))
 		    n = (size_t)(0x10000 - pending_addr);
+
+		/* A tape may hold two versions of a game, each with its own
+		 * loader: The Curse of Shaleth's alternate #2 has one with
+		 * graphics and a shorter text-only one at the same address.
+		 * Code from a later program that covers the database another
+		 * program loaded clears what that program loaded, so the
+		 * shorter version is not left with the longer one's tail. */
+		sigoff = find_signature(img, 0);
+		if (sigoff && sigoff >= pending_addr && sigoff < pending_addr + n
+		    && owner[sigoff] && owner[sigoff] != curpart)
+		{
+		    uchar old = owner[sigoff];
+		    for (k = 0; k < 0x10000; k++)
+			if (owner[k] == old)
+			    img[k] = owner[k] = 0;
+		    moved = NULL;
+		}
 		memcpy(img + pending_addr, payload, n);
+		memset(owner + pending_addr, curpart, n);
 
 		/* The loader may move it: Bugsy's .tap loads its code at
 		 * 0x6057, but its database's pointers fit elsewhere. */
@@ -907,6 +936,7 @@ static void load_zx_tape(int tap)
     }
 
 tzx_done:
+    free(owner);
     /* Standard-loader game? The CODE blocks are already in place. Otherwise
      * rebuild from the gathered custom-loader code blocks. */
     if (moved)
@@ -917,12 +947,27 @@ tzx_done:
     }
     if (!find_signature(img, 0) && !tzx_rebuild_custom(img, codebuf, codelen))
     {
+	/* A tape may hold several parts, each a program and its headerless
+	 * blocks (Murder Off Miami's side 1): the first part that holds a
+	 * database is the game. */
+	int i;
+	for (i = 0; i < nparts; i++)
+	{
+	    size_t end = i + 1 < nparts ? parts[i + 1] : codelen;
+	    memset(img, 0, 0x10000);
+	    if (end > parts[i] &&
+		tzx_rebuild_custom(img, codebuf + parts[i], end - parts[i]))
+		break;
+	}
+	if (i < nparts)
+	    goto tzx_found;
 	free(img);
 	free(codebuf);
 	free(raw);
 	die("No Quill database found in '%s' (unsupported tape loader?).",
 	    inname);
     }
+tzx_found:
 
     /* Hand the RAM from 0x5C00 up to the interpreter, as a .sna does. */
     mem_base = 0x5C00;
@@ -982,6 +1027,66 @@ static int early_layout_fits(ushort zxptr)
 	if (!probe_in_ram(probe_word(msg + 2 * n)))
 	    return 0;
     return 1;
+}
+
+/* How many entries of a later Spectrum database's response and process
+ * tables (header at `zxptr`) hold a byte that is no action, as dbver numbers
+ * them, or -1 if a table runs outside the snapshot. Each entry is verb,
+ * noun and a pointer to its conditions (CHANCE..LT take two operands from
+ * 13 up, the rest one), 0xFF, its actions, 0xFF. */
+static int bad_action_entries(ushort zxptr)
+{
+    int t, bad = 0, n;
+    long e, c, tab;
+
+    for (t = 0; t < 2; t++)
+    {
+	tab = probe_word(zxptr + 1 + 4 + 2 * t);
+	for (e = tab; ; e += 4)
+	{
+	    n = probe_byte(e);
+	    if (n < 0)
+		return -1;
+	    if (n == 0)
+		break;
+	    c = probe_word(e + 2);
+	    while ((n = probe_byte(c)) != 0xFF)
+	    {
+		if (n < 0)
+		    return -1;
+		c += 1 + (n >= 13 ? 2 : 1);
+	    }
+	    for (c++; (n = probe_byte(c)) != 0xFF; c += 1 + n)
+	    {
+		if (n < 0)
+		    return -1;
+		if ((n = act_operands((uchar)n)) < 0)
+		{
+		    bad++;
+		    break;
+		}
+	    }
+	}
+    }
+    return bad;
+}
+
+/* A later Spectrum database whose actions are numbered as the C64's are,
+ * without AUTOG..AUTOR (BEEP is 32, not 36): the text version of Gilsoft's
+ * The Hollow. Read as a later game, its LET flag,100 is action 100. */
+static void pick_action_numbering(ushort zxptr)
+{
+    int later, middle;
+
+    later = bad_action_entries(zxptr);
+    if (later <= 0)
+	return;
+    dbver = 5;
+    middle = bad_action_entries(zxptr);
+    if (middle != 0)
+	dbver = 10;
+    else
+	fprintf(stderr, "Actions numbered as on the C64.\n");
 }
 
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
@@ -1390,10 +1495,18 @@ ushort find_database(void)
 	if (!sig)
 	    die("%s does not seem to be a valid Quill .SNA file. "
 		"If you know it is, you have found a bug.", inname);
+	/* PAW's runner has its colours at 0x9437 too, followed by the
+	 * pointers 0x944E and 0x974E: Zenobi's re-releases of River
+	 * Software's games are PAW games ("A PAWed game" in The Cup). */
+	if (sig == 0x9437 && probe_word(sig + 19) == 0x944E
+	    && probe_word(sig + 21) == 0x974E)
+	    die("%s is a PAW game, which UnQuill does not play.", inname);
 	fprintf(stderr, "Quill signature found.\n");
 	/* The header follows the 12-byte signature and one more byte. */
 	if (!dbver && !early_layout_fits((ushort)(sig + 13)))
 	    dbver = 10;
+	if (dbver == 10)
+	    pick_action_numbering((ushort)(sig + 13));
 	return (ushort)(sig + 13);
     }
 }

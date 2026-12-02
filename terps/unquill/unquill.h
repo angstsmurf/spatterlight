@@ -98,6 +98,7 @@ void message(uchar);		/* MESSAGE: one with a picture as the screen */
 uchar condtrue(ushort);
 uchar autobj(uchar);
 uchar runact(ushort,uchar);
+int act_operands(uchar);	/* -1: no action, as dbver numbers them */
 void dec32(ushort);
 void savegame(void);
 void loadgame(void);

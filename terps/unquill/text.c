@@ -202,6 +202,14 @@ static void expch_spectrum(uchar cch)
 {
     ushort tbsp;
 
+    /* The runner expands a dictionary entry before the ROM prints any of
+     * it, so a code's value can be an entry's first character: The Prince
+     * of Tyndal's "You" is BRIGHT 1, INK, then the entry 6 "You". */
+    if (pend_left && cch > 164 && dbver > 0)
+    {
+	expdict(cch);
+	return;
+    }
     if (pend_left)
     {
 	if (pend_code != 0x17)

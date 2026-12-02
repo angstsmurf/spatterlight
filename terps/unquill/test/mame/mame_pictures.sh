@@ -1,7 +1,7 @@
 #!/bin/sh
 #
 # mame_pictures.sh GAME FOLDER -- the location pictures of a Spectrum Quill
-# game (a .z80 or .sna snapshot), as the game's own code draws them on
+# game (a .z80 or .sna snapshot, or a .tzx or .tap tape), as the game's own code draws them on
 # MAME's Spectrum, written to FOLDER as NNN.scr (see pictures.lua beside
 # this file). ../run_pictures.sh --update makes its goldens with it.
 #
@@ -41,8 +41,12 @@ z80)
 	;;
 sna)
 	[ "$(wc -c < "$game")" -gt 49179 ] && machine=spec128 ;;
+tzx|tap)
+	# loaded with LOAD "" on a 48K Spectrum; pictures.lua plays the tape
+	load=-cass UQ_PIC_TAPE=1; export UQ_PIC_TAPE ;;
 *)
-	echo "$0: $game: not a .z80 or .sna snapshot" >&2; exit 2 ;;
+	echo "$0: $game: not a .z80 or .sna snapshot, or a .tzx or .tap" >&2
+	exit 2 ;;
 esac
 
 # A Lua error leaves MAME stopped in its debugger for ever.
@@ -50,8 +54,8 @@ limit=
 command -v timeout > /dev/null && limit="timeout 900"
 
 cd "$work" || exit 2
-UQ_PIC_OUT=$out $limit "$mame" "$machine" -rompath "$rompath" -dump "$game" \
+UQ_PIC_OUT=$out $limit "$mame" "$machine" -rompath "$rompath" ${load:--dump} "$game" \
 	-debug -debugger none -video none -sound none -nothrottle \
 	-skip_gameinfo -nonvram_save -autoboot_script "$here/pictures.lua" \
-	2>&1 | grep '^pictures.lua:' >&2
+	2>&1 | grep "^pictures.lua:" >&2
 ls "$out" | grep -q '\.scr$'

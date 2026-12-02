@@ -7,6 +7,8 @@
 --
 --   UQ_PIC_OUT   the folder to write NNN.scr into, one per picture
 --   UQ_PIC_WAIT  emulated seconds to let the game run first (default 4)
+--   UQ_PIC_TAPE  set for a tape (-cass) rather than a snapshot: the script
+--                types LOAD "", plays the tape to its end, and then waits
 --
 -- While it waits, the script presses Enter once a second as long as the CPU
 -- is in the ROM's PAUSE (0x1F3A..0x1F53): The Big Sleaze was saved in its
@@ -41,6 +43,7 @@
 local out = os.getenv("UQ_PIC_OUT")
 local wait = tonumber(os.getenv("UQ_PIC_WAIT") or "4")
 local machine = manager.machine
+local tape = os.getenv("UQ_PIC_TAPE") and machine.cassettes[":cassette"]
 local cpu = machine.devices[":maincpu"]
 local mem = cpu.spaces["program"]
 local dbg = machine.debugger
@@ -165,7 +168,7 @@ end
 
 -- The steps, run from a periodic callback.
 local state, index, started, deadline = "boot", 0, nil, nil
-local last_key
+local last_key, out_since
 
 local function parked()
   return cpu.state["PC"].value == PARK and cpu.state["HL"].value == PARK
@@ -174,6 +177,46 @@ end
 local function step()
   local now = machine.time:as_double()
   if dbg.execution_state == "stop" then dbg.execution_state = "run" end
+  if state == "tape" or (state == "boot" and tape) then
+    -- The ROM's K mode takes J as LOAD. The tape plays while the ROM's
+    -- loader (LD-BYTES, 0x0556..0x0604) runs and stops while the loader
+    -- program shows its pages, as a player would stop it ("PLEASE STOP THE
+    -- TAPE" in The Philosopher's Stone); there N is pressed once a second,
+    -- as no to its questions ("instructions or story? [Y/N]"). Once the
+    -- loader has been left with the Illustrator's tables in, the game has
+    -- loaded.
+    started = started or now
+    local pc = cpu.state["PC"].value
+    if state == "boot" then
+      if now - started >= 2 then
+        machine.natkeyboard:post('j""\n')
+        tape:play()
+        state, out_since = "tape", nil
+        log(string.format("tape: %.0f s", tape.length))
+      end
+    elseif pc >= 0x0556 and pc <= 0x0604 then
+      out_since = nil
+      if not tape.is_playing and tape.position < tape.length then tape:play() end
+    else
+      out_since = out_since or now
+      if now - out_since > 0.2 and tape.is_playing then tape:stop() end
+      if now - out_since > 1 then
+        if rd(0xFABE) ~= 0 and rdw(0xFAB8) >= 0x5C00
+           and find_illustrator_calls() then
+          state, started, tape = "boot", nil, nil
+        elseif tape.position >= tape.length - 0.5 then
+          state, started, tape = "boot", nil, nil
+        else
+          local second = math.floor(now - out_since)
+          if second ~= last_key then
+            last_key = second
+            machine.natkeyboard:post("n")
+          end
+        end
+      end
+    end
+    return
+  end
   if state == "boot" then
     started = started or now
     if now - started < wait then

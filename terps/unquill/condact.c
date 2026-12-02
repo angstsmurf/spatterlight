@@ -80,6 +80,26 @@ static int act_opcode(uchar code)
     return code < ACT_COUNT ? code : ACT_COUNT;
 }
 
+/* How many operands a Spectrum database's action byte takes, as dbver
+ * numbers the actions, or -1 if it is no action. */
+int act_operands(uchar code)
+{
+    int act = act_opcode(code);
+
+    if (act >= ACT_COUNT)
+	return -1;
+    if (act < ACT_PAUSE)
+	return 0;
+    switch (act)
+    {
+    case ACT_SWAP: case ACT_PLACE: case ACT_PLUS: case ACT_MINUS:
+    case ACT_LET: case ACT_BEEP:
+	return 2;
+    default:
+	return 1;
+    }
+}
+
 /* The system messages that the actions print, which later games number
  * from 23 rather than 20 and from 21 rather than 19. */
 enum {
