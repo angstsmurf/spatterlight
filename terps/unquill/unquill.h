@@ -48,6 +48,7 @@ void opch32(char);
 void opgfx(uchar);		/* graphics character 128-164, inline */
 int glyph_drawable(uchar);	/* whether draw_glyph() can draw it */
 int font_glyph(uchar);		/* the graphic a font symbol is, or 0 */
+uchar glyph_letter(uchar);	/* the accented letter a graphic draws, or 0 */
 void select_font(int);		/* PAUSE 7 or 8 */
 void font_init(void);		/* find the game's fonts, after loading */
 void font_restart(void);	/* the font the game starts in */
@@ -64,6 +65,8 @@ void status_bar(void (*print)(void), int col);	/* a line drawn at the top */
 extern winid_t statuswin;		/* the status window (screen.c) */
 void draw_location_graphic(uchar loc);	/* illustrator.c */
 void pic_relayout(void);		/* illustrator.c */
+int  picture_render(uchar loc, uchar *scr);	/* illustrator.c */
+void unquill_load(void);			/* unquill.c */
 glui32 pic_flash_interval(void);	/* illustrator.c */
 void pic_flash_advance(glui32 ms);	/* illustrator.c */
 void do_pause(glui32 millisecs);
@@ -88,7 +91,8 @@ char present(uchar);
 void listat(uchar);
 void initgame(void);
 void playgame(void);
-void sysmess(uchar);
+void sysmess(uchar);		/* one with a picture as the screen */
+void sysmess_text(uchar);	/* a system message, as it is */
 int sysmess_has_letters(uchar);	/* 0: a marker of no words */
 void message(uchar);		/* MESSAGE: one with a picture as the screen */
 uchar condtrue(ushort);

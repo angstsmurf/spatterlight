@@ -424,8 +424,8 @@ static void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
     }
 }
 
-int draw_colour_cells(const screen_row *rows, int nrows, int col,
-		      int ncols, uchar plain, int solid)
+static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
+				 int ncols, uchar plain, int solid)
 {
     const unsigned W = (unsigned)ncols * 8 * COLOUR_SCALE;
     const unsigned H = (unsigned)nrows * 8 * COLOUR_SCALE;
@@ -433,7 +433,6 @@ int draw_colour_cells(const screen_row *rows, int nrows, int col,
     glui32 plain_ink, plain_paper;
     glui32 text, offset, length, image = 0;
     unsigned long hash = 5381;
-    double cellw, cellh;
     uchar *rgba;
     int first = SCREEN_COLS, last = -1;	/* the columns with colour */
 
@@ -532,6 +531,17 @@ int draw_colour_cells(const screen_row *rows, int nrows, int col,
 	}
     }
 
+    return image;
+}
+
+int draw_colour_cells(const screen_row *rows, int nrows, int col,
+		      int ncols, uchar plain, int solid)
+{
+    glui32 image = colour_cells_image(rows, nrows, col, ncols, plain, solid);
+    double cellw, cellh;
+
+    if (!image)
+	return 0;
     glyph_cell_size(&cellw, &cellh);
     if (nrows == 1 && ncols == 1)
 	return glk_image_draw_scaled(mainwin, image, imagealign_InlineCenter, 0,
@@ -543,12 +553,39 @@ int draw_colour_cells(const screen_row *rows, int nrows, int col,
 				 (glui32)(cellw * nrows / ncols + 0.5)) != 0;
 }
 
+/* The same cells in the left margin, the text flowing round them: square
+ * cells, `nrows` lines of text tall. De Vises Sten's framed initials. */
+int draw_colour_margin(const screen_row *rows, int nrows, int col,
+		       int ncols, uchar plain)
+{
+    glui32 image = colour_cells_image(rows, nrows, col, ncols, plain, 1);
+    double cellw, cellh;
+
+    if (!image)
+	return 0;
+    glyph_cell_size(&cellw, &cellh);
+    return glk_image_draw_scaled(mainwin, image, imagealign_MarginLeft, 0,
+				 (glui32)(cellh * ncols + 0.5),
+				 (glui32)(cellh * nrows + 0.5)) != 0;
+}
+
 #else
 
 int draw_colour_cells(const screen_row *rows, int nrows, int col,
 		      int ncols, uchar plain, int solid)
 {
     (void)solid;
+    (void)rows;
+    (void)nrows;
+    (void)col;
+    (void)ncols;
+    (void)plain;
+    return 0;
+}
+
+int draw_colour_margin(const screen_row *rows, int nrows, int col,
+		       int ncols, uchar plain)
+{
     (void)rows;
     (void)nrows;
     (void)col;

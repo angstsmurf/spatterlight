@@ -125,3 +125,181 @@ int font_glyph(uchar ch)
     return memcmp(rows, zx_rom_font + (ch - 32) * 8, 8)
 	       ? FONT_GLYPH + (int)(p - font_symbols) : 0;
 }
+
+/* --- Accented letters ------------------------------------------------------ *
+ * The Spectrum has no accented letters, so a game in Swedish (De Vises Sten,
+ * Herrgården) draws å, ä and ö as UDGs: a letter of its font with marks above
+ * it, the letter at its own height (Herrgården's ä is the ROM's a with two
+ * dots over it), or, where a capital fills the cell, with one of its rows
+ * that repeats the next left out to make room (De Vises Sten's Ä). Such a
+ * glyph is printed as the Latin-1 letter, which reads and wraps as text. */
+
+/* The marks: two blobs side by side, a diaeresis; one small blob or a
+ * closed loop, a ring; a slope, an acute or grave accent; a peak, a
+ * circumflex. */
+enum { MARK_NONE, MARK_DIAERESIS, MARK_RING, MARK_ACUTE, MARK_GRAVE,
+       MARK_CIRCUMFLEX };
+
+/* The pixels set in rows 0 to `n` - 1, as 8-connected blobs; at most 3
+ * counted. */
+static int mark_blobs(const uchar *rows, int n)
+{
+    uchar seen[8] = { 0 };
+    int stack[64], sp, blobs = 0, r, c;
+
+    for (r = 0; r < n; r++)
+	for (c = 0; c < 8; c++)
+	{
+	    if (!(rows[r] & (0x80 >> c)) || (seen[r] & (0x80 >> c)))
+		continue;
+	    if (++blobs > 2)
+		return blobs;
+	    sp = 0;
+	    seen[r] |= 0x80 >> c;
+	    stack[sp++] = r * 8 + c;
+	    while (sp)
+	    {
+		int p = stack[--sp], dr, dc;
+
+		for (dr = -1; dr <= 1; dr++)
+		    for (dc = -1; dc <= 1; dc++)
+		    {
+			int rr = p / 8 + dr, cc = p % 8 + dc;
+
+			if (rr < 0 || rr >= n || cc < 0 || cc > 7
+			    || !(rows[rr] & (0x80 >> cc))
+			    || (seen[rr] & (0x80 >> cc)))
+			    continue;
+			seen[rr] |= 0x80 >> cc;
+			stack[sp++] = rr * 8 + cc;
+		    }
+	    }
+	}
+    return blobs;
+}
+
+/* The leftmost and rightmost pixel of a row. */
+static int row_left(uchar b) { int c = 0; while (!(b & (0x80 >> c))) c++; return c; }
+static int row_right(uchar b) { int c = 7; while (!(b & (0x80 >> c))) c--; return c; }
+
+/* The mark drawn in rows 0 to `n` - 1. */
+static int mark_kind(const uchar *rows, int n)
+{
+    int top = 0, bottom = n - 1, r, blobs, hole = 0;
+
+    while (top < n && !rows[top])
+	top++;
+    while (bottom >= top && !rows[bottom])
+	bottom--;
+    if (top > bottom)
+	return MARK_NONE;
+    for (r = top; r <= bottom; r++)
+	if (!rows[r])
+	    return MARK_NONE;		/* two marks, one above the other */
+    blobs = mark_blobs(rows, n);
+    if (blobs == 2)
+	return MARK_DIAERESIS;
+    if (blobs != 1)
+	return MARK_NONE;
+    for (r = top; r <= bottom; r++)
+	if (row_right(rows[r]) - row_left(rows[r]) + 1
+	    > __builtin_popcount(rows[r]))
+	    hole = 1;
+    if (top == bottom)		/* a dash or a dot */
+	return row_right(rows[top]) - row_left(rows[top]) < 3 ? MARK_RING : MARK_NONE;
+    if (hole && rows[top] == rows[bottom] && bottom - top >= 2)
+	return MARK_RING;	/* a loop */
+    if (bottom - top == 1 && hole && __builtin_popcount(rows[top]) <= 2
+	&& row_left(rows[top]) > row_left(rows[bottom])
+	&& row_right(rows[top]) < row_right(rows[bottom]))
+	return MARK_CIRCUMFLEX;
+    if (hole)
+	return MARK_NONE;
+    for (r = top; r < bottom; r++)
+	if (row_left(rows[r]) <= row_left(rows[r + 1]))
+	    break;
+    if (r == bottom)
+	return MARK_ACUTE;	/* rising to the right */
+    for (r = top; r < bottom; r++)
+	if (row_left(rows[r]) >= row_left(rows[r + 1]))
+	    break;
+    return r == bottom ? MARK_GRAVE : MARK_NONE;
+}
+
+/* The Latin-1 letters: the base letter and, for each mark, its code. */
+static const struct { char base; uchar code[6]; } accented[] = {
+    /*        none diaer ring acute grave circ */
+    { 'a', { 0, 0xE4, 0xE5, 0xE1, 0xE0, 0xE2 } },
+    { 'o', { 0, 0xF6, 0,    0xF3, 0xF2, 0xF4 } },
+    { 'e', { 0, 0xEB, 0,    0xE9, 0xE8, 0xEA } },
+    { 'u', { 0, 0xFC, 0,    0xFA, 0xF9, 0xFB } },
+    { 'y', { 0, 0xFF, 0,    0xFD, 0,    0    } },
+    { 'A', { 0, 0xC4, 0xC5, 0xC1, 0xC0, 0xC2 } },
+    { 'O', { 0, 0xD6, 0,    0xD3, 0xD2, 0xD4 } },
+    { 'E', { 0, 0xCB, 0,    0xC9, 0xC8, 0xCA } },
+    { 'U', { 0, 0xDC, 0,    0xDA, 0xD9, 0xDB } },
+};
+
+/* Whether `glyph` is `letter` with marks above it, and which. */
+static int letter_marked(const uchar glyph[8], const uchar letter[8])
+{
+    int top = 0, bottom = 7, d, r;
+
+    while (top < 8 && !letter[top])
+	top++;
+    while (bottom > top && !letter[bottom])
+	bottom--;
+    if (top > bottom)
+	return MARK_NONE;
+    for (r = bottom + 1; r < 8; r++)
+	if (glyph[r])
+	    return MARK_NONE;
+    /* the letter as it is */
+    if (top > 0 && !memcmp(glyph + top, letter + top, (size_t)(bottom - top + 1)))
+	return mark_kind(glyph, top);
+    /* the letter less a row that repeats the one after it, moved down one */
+    for (d = top; d < bottom; d++)
+    {
+	if (letter[d] != letter[d + 1])
+	    continue;
+	for (r = top; r <= bottom; r++)
+	    if (r != d && glyph[r < d ? r + 1 : r] != letter[r])
+		break;
+	if (r > bottom)
+	    return mark_kind(glyph, top + 1);
+    }
+    return MARK_NONE;
+}
+
+/* The Latin-1 letter graphics character `ch` (a UDG, or a symbol the
+ * game's font redefines) draws, or 0. */
+uchar glyph_letter(uchar ch)
+{
+    uchar glyph[8], letter[8];
+    size_t i;
+    int r, rom, mark;
+
+    if (arch != ARCH_SPECTRUM)
+	return 0;
+    if (ch >= FONT_GLYPH && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
+	font_rows((uchar)font_symbols[ch - FONT_GLYPH], glyph);
+    else if (ch >= 144 && ch < 165 && udgbase >= 0x4000)
+	for (r = 0; r < 8; r++)
+	    glyph[r] = zmem(udgbase + (ch - 144) * 8 + r);
+    else
+	return 0;
+    for (i = 0; i < sizeof accented / sizeof accented[0]; i++)
+	for (rom = 0; rom < 2; rom++)
+	{
+	    uchar b = (uchar)accented[i].base;
+
+	    if (rom)
+		memcpy(letter, zx_rom_font + (b - 32) * 8, 8);
+	    else
+		font_rows(b, letter);
+	    mark = letter_marked(glyph, letter);
+	    if (mark && accented[i].code[mark])
+		return accented[i].code[mark];
+	}
+    return 0;
+}

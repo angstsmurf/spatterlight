@@ -26,6 +26,7 @@
 
 #include "unquill.h"
 #include "decompressz80.h"
+#include "vises.h"
 
 /* --- The Illustrator location graphics ---------------------------------- *
  * Quill games drawn with Gilsoft's "The Illustrator" carry a vector picture
@@ -211,53 +212,80 @@ static void ill_line(int x0, int y0, int x1, int y1, uchar gflag)
     }
 }
 
-/* Flood the connected region of clear pixels reachable from the seed, collecting
- * it into ill_region. Bounded only by set (ink) pixels - exactly as the ROM fill
- * (0xfc6c), which scans the bitmap and stops at set bits. Returns 0 (nothing to
- * do) if the seed itself is on a set pixel, as the ROM does. */
-static uchar ill_region[ILL_W * ILL_H];
-static int ill_flood(int x, int y)
+/* How many seeds the fill may keep waiting at once. The fill (0xfc6c in St
+ * Brides) keeps its seeds on the Z80 stack and sizes that from the free space
+ * between SP and STKEND: E = (SP - 14 - STKEND - 1) / 2, or 255 if that is more
+ * than 255 (the -1 is the carry that ADD HL,SP leaves for SBC HL,DE). SP there
+ * is the draw routine's own (ERR_SP - 6: Quill's main loop runs on the stack
+ * ERR_SP points at, then PUSH IX and the CALL) less 4 bytes for every GOSUB the
+ * fill is nested in (each pushes IX and AF). Most games have room for 255
+ * seeds; St Brides has only 67, and a big fill there drops seeds and leaves
+ * specks unfilled. */
+static int ill_seed_budget(int depth)
 {
-    static int stack[ILL_W * ILL_H];
-    int sp = 0;
-
-    if (x < 0 || x >= ILL_W || y < 0 || y >= ILL_H)
-	return 0;
-    if (ill_getpix(x, y))		/* seed on a set pixel: nothing to do */
-	return 0;
-
-    memset(ill_region, 0, ILL_W * ILL_H);
-    stack[sp++] = y * ILL_W + x;
-    while (sp)
-    {
-	int p = stack[--sp];
-	int px = p % ILL_W, py = p / ILL_W;
-	if (ill_region[p] || ill_getpix(px, py))
-	    continue;
-	ill_region[p] = 1;
-	if (px > 0         && !ill_region[p-1]     && !ill_getpix(px-1, py)   && sp < ILL_W*ILL_H-4) stack[sp++] = p-1;
-	if (px < ILL_W - 1 && !ill_region[p+1]     && !ill_getpix(px+1, py)   && sp < ILL_W*ILL_H-4) stack[sp++] = p+1;
-	if (py > 0         && !ill_region[p-ILL_W] && !ill_getpix(px,   py-1) && sp < ILL_W*ILL_H-4) stack[sp++] = p-ILL_W;
-	if (py < ILL_H - 1 && !ill_region[p+ILL_W] && !ill_getpix(px,   py+1) && sp < ILL_W*ILL_H-4) stack[sp++] = p+ILL_W;
-    }
-    return 1;
+    unsigned erp = zword(0x5c3d), stkend = zword(0x5c65), hl;
+    if (erp < 0x5c00 || erp <= stkend)	/* no sensible stack: no limit */
+	return 255;
+    hl = (erp - 6 - 4u * (unsigned)depth - 15 - stkend) & 0xffff;
+    return (hl >> 9) ? 255 : (int)((hl >> 1) & 0xff);
 }
 
-/* FILL: flood the connected clear region and, exactly as the ROM does, set each
- * of its pixels (ink) while stamping the current attribute onto every cell it
- * touches. The pixel-level boundary gives smooth edges; the door interior stays
- * clear because its planks (set pixels drawn first) wall it off from the fill. */
-static void ill_fill(int x, int y)
+/* FILL, ported from the game's own routine (0xfc6c in St Brides; the same code
+ * in the other Illustrator variants). A scanline fill: from a seed it scans
+ * right to the first set pixel (or off the edge), then sets pixels leftwards
+ * down to the next set pixel or x = 0, stamping each one's cell attribute. For
+ * every pixel it sets it looks at the row above and the row below and pushes
+ * one seed at the start of each clear run there (D bits 1 and 0 say a run is
+ * open). A seed is pushed only while the budget (E, see ill_seed_budget)
+ * lasts; a pop gives one back. A popped seed that is now set is skipped. Rows
+ * are plot rows, 0 at the bottom and 175 at the top. */
+static void ill_fill(int x, int y, int depth)
 {
-    int i;
-    if (!ill_flood(x, y))
+    static uchar sx[300], sy[300];
+    int n = 0, e = ill_seed_budget(depth), d, c = x, b = y;
+
+    if (x < 0 || x >= ILL_W || y < 0 || y >= ILL_H || ill_getpix(x, y))
 	return;
-    for (i = 0; i < ILL_W * ILL_H; i++)
-	if (ill_region[i])
+    for (;;)
+    {
+	d = 0;
+	/* Scan right; wrapping past 255 leaves C = 255, as DEC C from 0 does. */
+	do c++; while (c < ILL_W && !ill_getpix(c, b));
+	while (c > 0)
 	{
-	    ill_setcell(i % ILL_W, i / ILL_W);
-	    ill_putpix(i % ILL_W, i / ILL_W, 1);
+	    c--;
+	    if (ill_getpix(c, b))
+		break;
+	    ill_putpix(c, b, 1);
+	    ill_setcell(c, b);
+	    if (b != ILL_H - 1)
+	    {
+		if (ill_getpix(c, b + 1))
+		    d &= ~2;
+		else if (!(d & 2) && e)
+		{
+		    e--; sx[n] = (uchar)c; sy[n++] = (uchar)(b + 1); d |= 2;
+		}
+	    }
+	    if (b != 0)
+	    {
+		if (ill_getpix(c, b - 1))
+		    d &= ~1;
+		else if (!(d & 1) && e)
+		{
+		    e--; sx[n] = (uchar)c; sy[n++] = (uchar)(b - 1); d |= 1;
+		}
+	    }
 	}
+	/* Pop the next seed that is still clear. */
+	do
+	{
+	    if (!n)
+		return;
+	    n--; e++;
+	    c = sx[n]; b = sy[n];
+	} while (ill_getpix(c, b));
+    }
 }
 
 /* Plot one SHADE pixel as the ROM's 0xfebc does: bit ((x&1)<<2 | ((x>>1)&1)<<1
@@ -373,7 +401,7 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 		nargs = 2;
 		a0 = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
 		a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
-		ill_fill(ill_wrapx(pen_x + a0), ill_wrapy(pen_y + a1));
+		ill_fill(ill_wrapx(pen_x + a0), ill_wrapy(pen_y + a1), depth);
 		break;
 	    case 0x10:	/* BLOCK: recolour a rectangle of attribute cells. The ROM's
 			 * handler (0xfd1a) writes only the attribute file, never the
@@ -658,58 +686,27 @@ static int ill_visible_depth(int paper)
     return -1;
 }
 
-/* Draw the picture for location `loc`, if it has one, into a graphics window
- * above the text. Returns silently when graphics are unavailable or the game
- * has no Illustrator data. */
-void draw_location_graphic(uchar loc)
+/* Close the picture window, if one is open, so the text reclaims its space
+ * and a later resize cannot redraw a stale bitmap. */
+static void pic_close(void)
 {
-    ushort gfx_ptrs, gfx_flags, gfx_count, gptr;
-    uchar gflag;
-    int paper0;
-
-    if (arch != ARCH_SPECTRUM)
-	return;
-#ifdef SPATTERLIGHT
-    if (!gli_enable_graphics)
-	return;
-#endif
-    if (!glk_gestalt(gestalt_Graphics, 0))
-	return;
-
-    gfx_ptrs  = zword(ILL_BASE);
-    gfx_flags = zword(ILL_BASE + 2);
-    gfx_count = zmem(ILL_BASE + 6);
-    if (gfx_count == 0 || loc >= gfx_count)
-	return;
-    /* Sanity-check the pointer block before trusting it. */
-    if (gfx_ptrs < 0x5C00 || gfx_flags < 0x5C00)
-	return;
-
-    gptr = zword(gfx_ptrs + 2 * loc);
-    gflag = zmem(gfx_flags + loc);
-
-    /* A location with no picture has a record that is just END, or one whose
-     * attribute leaves bit 7 clear: a subroutine that other pictures GOSUB
-     * (The Boggit's location 0 is the sword frame its pictures share), never
-     * drawn on arrival. Tear down any window left from a previous location so
-     * the text reclaims that space and a subsequent resize cannot redraw the
-     * stale bitmap. */
-    if ((zmem(gptr) & 7) == 7 || !(gflag & 0x80))
+    if (picwin)
     {
-	if (picwin)
-	{
-	    glk_window_close(picwin, NULL);
-	    picwin = NULL;
-	    pic_flash_restart();	/* nothing left to flash: stop the timer */
-	}
-	return;
+	glk_window_close(picwin, NULL);
+	picwin = NULL;
+	pic_flash_restart();	/* nothing left to flash: stop the timer */
     }
+}
 
+/* Make sure there is a bitmap to draw into and a window to show it in.
+ * Returns 0 if either cannot be had. */
+static int pic_open(void)
+{
     if (!picscr)
     {
 	picscr = malloc(ZX_SCREEN_SIZE);
 	if (!picscr)
-	    return;
+	    return 0;
     }
     if (!picwin)
     {
@@ -723,8 +720,100 @@ void draw_location_graphic(uchar loc)
 				 winmethod_Above | winmethod_Proportional, 55,
 				 wintype_Graphics, 0);
 	if (!picwin)
-	    return;
+	    return 0;
     }
+    return 1;
+}
+
+/* Set the height of the band the picture shows. The window may have been
+ * cropped to an old, shorter band, which would scale a deeper picture down
+ * to fit it: hand back the full share first, as pic_relayout does, and let
+ * pic_layout crop. */
+static void pic_set_height(int h)
+{
+    winid_t parent = glk_window_get_parent(picwin);
+    ill_draw_h = h;
+    if (parent)
+	glk_window_set_arrangement(parent,
+				   winmethod_Above | winmethod_Proportional, 55, picwin);
+}
+
+/* De Vises Sten draws its pictures with its own engine (vises.c) into the
+ * top 12 character rows. */
+static void vises_location_graphic(uchar loc)
+{
+    if (!pic_open())
+	return;
+    if (!vises_render(loc, picscr))
+    {
+	pic_close();
+	return;
+    }
+    if (ill_draw_h != VISES_PIC_H)
+	pic_set_height(VISES_PIC_H);
+    pic_layout();
+    pic_flash_restart();
+    pic_blit();
+}
+
+/* Whether the game has The Illustrator at all. Its routine for a location's
+ * picture (0xFAF5 in most versions) does PUSH IX; CALL setup; CALL draw;
+ * CALL ..; POP IX, with the routines at addresses that differ between
+ * versions, so we look for that sequence where it can be. A Quill game
+ * without pictures can have anything at ILL_BASE: Brook the Barbarian has
+ * 0xFF bytes there, which read as tables at 0xFFFF. */
+static int ill_present(void)
+{
+    unsigned a;
+    for (a = 0xFAC2; a < 0xFC00; a++)
+	if (zmem((ushort)a) == 0xDD && zmem((ushort)(a + 1)) == 0xE5
+	    && zmem((ushort)(a + 2)) == 0xCD && zmem((ushort)(a + 5)) == 0xCD
+	    && zmem((ushort)(a + 8)) == 0xCD && zmem((ushort)(a + 11)) == 0xDD
+	    && zmem((ushort)(a + 12)) == 0xE1)
+	    return 1;
+    return 0;
+}
+
+/* Whether The Illustrator has a picture for location `loc`. A location has
+ * none if its record is just END, or if its flag byte leaves bit 7 clear: a
+ * subroutine that other pictures GOSUB (The Boggit's location 0 is the sword
+ * frame its pictures share), never drawn on arrival. */
+static int ill_has_picture(uchar loc)
+{
+    unsigned gfx_ptrs, gfx_flags, gfx_count, rec;
+
+    if (!ill_present())
+	return 0;
+    gfx_ptrs  = zword(ILL_BASE);
+    gfx_flags = zword(ILL_BASE + 2);
+    gfx_count = zmem(ILL_BASE + 6);
+    if (gfx_count == 0 || loc >= gfx_count)
+	return 0;
+    /* Sanity-check the pointer block before trusting it. */
+    if (gfx_ptrs < 0x5C00 || gfx_flags < 0x5C00
+	|| gfx_ptrs + 2 * gfx_count > 0x10000 || gfx_flags + gfx_count > 0x10000)
+	return 0;
+    rec = zword((ushort)(gfx_ptrs + 2 * loc));
+    if (rec < 0x5C00)
+	return 0;
+    return (zmem((ushort)rec) & 7) != 7 && (zmem((ushort)(gfx_flags + loc)) & 0x80);
+}
+
+/* The Illustrator's picture for location `loc`, drawn into `scr` (a
+ * ZX_SCREEN_SIZE display file) as the game's own routines draw it: the
+ * location's colours, a cleared screen, then the record. Sets *paper to the
+ * starting paper colour. Returns 0, leaving `scr` alone, if the location has
+ * no picture. */
+static int ill_render_location(uchar loc, uchar *scr, int *paper)
+{
+    ushort gfx_ptrs, gptr;
+    uchar gflag, *keep;
+
+    if (!ill_has_picture(loc))
+	return 0;
+    gfx_ptrs  = zword(ILL_BASE);
+    gptr = zword(gfx_ptrs + 2 * loc);
+    gflag = zmem(zword(ILL_BASE + 2) + loc);
 
     /* The picture starts from the location's flag attribute: ink and paper come
      * from it, but not bright (pictures render without bright unless a BRIGHT
@@ -736,16 +825,72 @@ void draw_location_graphic(uchar loc)
     pen_ink_t = pen_paper_t = pen_bright_t = pen_flash_t = 0;
     pen_x = 0; pen_y = 0;
     ill_sc = 0;
-    paper0 = pen_paper;
+    *paper = pen_paper;
 
     /* Clear the bitmap and set every cell to the location's initial attribute,
      * so the picture starts as a blank field of its paper colour. */
-    memset(picscr, 0, ZX_BITMAP_SIZE);
-    memset(picscr + ZX_BITMAP_SIZE,
+    memset(scr, 0, ZX_BITMAP_SIZE);
+    memset(scr + ZX_BITMAP_SIZE,
 	   (uchar)(pen_ink | (pen_paper << 3) | (pen_bright << 6)),
 	   ZX_SCREEN_SIZE - ZX_BITMAP_SIZE);
 
+    keep = picscr;
+    picscr = scr;
     ill_render(gfx_ptrs, gptr, 0);
+    picscr = keep;
+    return 1;
+}
+
+/* Draw the picture for location `loc` into `scr`, a ZX_SCREEN_SIZE display
+ * file, without touching any window: the picture test compares it with what
+ * the game's own code draws on an emulated Spectrum. Returns the height in
+ * pixel rows of the band the picture engine draws into (the rest of `scr` is
+ * whatever the engine left there), or 0 if the location has no picture. */
+int picture_render(uchar loc, uchar *scr)
+{
+    int paper;
+
+    if (arch != ARCH_SPECTRUM)
+	return 0;
+    if (vises_detect())
+	return vises_render(loc, scr) ? VISES_PIC_H : 0;
+    return ill_render_location(loc, scr, &paper) ? ILL_H : 0;
+}
+
+/* Draw the picture for location `loc`, if it has one, into a graphics window
+ * above the text. Returns silently when graphics are unavailable or the game
+ * has no pictures. */
+void draw_location_graphic(uchar loc)
+{
+    int paper0;
+
+    if (arch != ARCH_SPECTRUM)
+	return;
+#ifdef SPATTERLIGHT
+    if (!gli_enable_graphics)
+	return;
+#endif
+    if (!glk_gestalt(gestalt_Graphics, 0))
+	return;
+
+    if (vises_detect())
+    {
+	vises_location_graphic(loc);
+	return;
+    }
+
+    /* At a location with no picture, tear down any window left from a
+     * previous one, so the text reclaims that space and a later resize cannot
+     * redraw the stale bitmap. */
+    if (!ill_has_picture(loc))
+    {
+	pic_close();
+	return;
+    }
+    if (!pic_open())
+	return;
+    ill_render_location(loc, picscr, &paper0);
+
     {
 	/* Grow the picture-area height to the deepest visible row so far,
 	 * rounded up to a character cell. Monotonic, so a split-screen game
@@ -754,16 +899,7 @@ void draw_location_graphic(uchar loc)
 	int sy = ill_visible_depth(paper0);
 	int h = ((sy >> 3) + 1) << 3;
 	if (sy >= 0 && h > ill_draw_h)
-	{
-	    winid_t parent = glk_window_get_parent(picwin);
-	    ill_draw_h = h;
-	    /* The window may have been cropped to the old, shorter band, which
-	     * would scale the deeper picture down to fit it. Hand back the full
-	     * share first, as pic_relayout does, and let pic_layout crop. */
-	    if (parent)
-		glk_window_set_arrangement(parent,
-					   winmethod_Above | winmethod_Proportional, 55, picwin);
-	}
+	    pic_set_height(h);
     }
 
     pic_layout();

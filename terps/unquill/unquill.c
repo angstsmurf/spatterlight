@@ -379,7 +379,8 @@ static void run_game(void)
     }
 }
 
-void glk_main(void)
+/* Open the main window and load the game, ready to run. */
+void unquill_load(void)
 {
     mainwin = glk_window_open(0, 0, 0, wintype_TextBuffer, 0);
     if (!mainwin)
@@ -391,6 +392,11 @@ void glk_main(void)
 
     load_game_file();
     parse_header(find_database());
+}
+
+void glk_main(void)
+{
+    unquill_load();
     show_zx_loadscreen();	/* a .z80's or .tzx's, if it had one */
     glk_put_string("\n");
 

@@ -74,9 +74,10 @@ void oneitem(ushort table, uchar item)
     print_text_at(zword(table + 2 * item));
 }
 
-/* A system message. Early Spectrum games have no table of pointers to them:
- * they follow each other from sysbase. */
-void sysmess(uchar sysno)
+/* A system message, as it is printed. Early Spectrum games have no table of
+ * pointers to them: they follow each other from sysbase. sysmess() (screen.c)
+ * lays one with a picture in it out as the screen. */
+void sysmess_text(uchar sysno)
 {
     ushort addr = sysbase;
 

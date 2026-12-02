@@ -99,5 +99,8 @@ void glyph_font_changed(void);	/* forget the pictures made from the font */
  * their colours; 0 if it can't be drawn. */
 int draw_colour_cells(const screen_row *rows, int nrows, int col,
 		      int ncols, uchar plain, int solid);
+/* The same, as a picture in the left margin, `nrows` lines tall. */
+int draw_colour_margin(const screen_row *rows, int nrows, int col,
+		       int ncols, uchar plain);
 
 #endif

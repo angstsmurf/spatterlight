@@ -48,7 +48,7 @@ int sysmess_has_letters(uchar n)
 {
     if (arch != ARCH_SPECTRUM)
 	return 1;
-    probe(sysmess, n);
+    probe(sysmess_text, n);
     return probe_letters;
 }
 
@@ -168,7 +168,8 @@ void opch32(char ch)
 
     if (probing)
     {
-	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
+	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')
+	    || (uchar)ch >= 0xC0)
 	    probe_letters = 1;
 	probe_last_glyph = 0;
 	return;
@@ -236,6 +237,13 @@ void opch32(char ch)
  * character does. */
 void opgfx(uchar ch)
 {
+    uchar letter = glyph_letter(ch);
+
+    if (letter)
+    {
+	opch32((char)letter);	/* an accented letter, as text */
+	return;
+    }
     if (probing)
     {
 	if (glyph_drawable(ch))

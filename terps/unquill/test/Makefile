@@ -4,12 +4,21 @@
 # and glyphs as hashes.
 #
 #   make            build unquill_cli
-#   make check      make warnings, build unquill_cli, then run_tests.sh
+#   make check      make warnings, build unquill_cli, then run_tests.sh and
+#                   run_pictures.sh
 #                   (games from $UNQUILL_GAMES, colon-separated, or
 #                   games/, which is not in git)
 #   make collect FROM=folder
 #                   copy the pinned games found under folder into games/
+#                   (those of manifest.tsv and of pictures.tsv)
 #   make update     run_tests.sh --update: rewrite the goldens
+#   make pictures   build unquill_cli, then run_pictures.sh: every location
+#                   picture of the games in pictures.tsv against goldens
+#                   drawn by the games' own code on MAME (in pictures/,
+#                   not in git: made on MAME when missing)
+#   make pictures-update
+#                   run_pictures.sh --update: redraw the picture goldens
+#                   on MAME (see mame/mame_pictures.sh)
 #   make warnings   compile every source of the interpreter with -Wall
 #                   -Wextra -Werror, with and without SPATTERLIGHT, no linking
 #   make clean
@@ -28,7 +37,8 @@ INC := -I.. -I$(TERPS)/../glkimp -I$(TERPS)/decompressz80 -I$(TERPS)/unp64 \
 CPPFLAGS += $(INC) -DSPATTERLIGHT -MMD -MP
 
 SRC := ../unquill.c ../load.c ../screen.c ../font.c ../glyphs.c ../output.c \
-	../input.c ../playgame.c ../condact.c ../text.c ../globals.c ../illustrator.c
+	../input.c ../playgame.c ../condact.c ../text.c ../globals.c ../illustrator.c \
+	../vises.c
 LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
 	$(TERPS)/common_zxscreen/zx_title.c $(TERPS)/common_utils/randomness.c
 CXXSRC := $(wildcard $(TERPS)/unp64/*.cpp) $(wildcard $(TERPS)/unp64/scanners/*.cpp)
@@ -60,17 +70,24 @@ warnings:
 	done
 
 check: warnings unquill_cli
-	./run_tests.sh
+	./run_tests.sh; t=$$?; ./run_pictures.sh && exit $$t
 
 update: unquill_cli
 	./run_tests.sh --update
 
 collect:
 	./run_tests.sh --collect $(FROM)
+	./run_pictures.sh --collect $(FROM)
+
+pictures: unquill_cli
+	./run_pictures.sh
+
+pictures-update: unquill_cli
+	./run_pictures.sh --update
 
 clean:
 	rm -rf $(OBJDIR) unquill_cli
 
-.PHONY: check update warnings collect clean
+.PHONY: check update warnings collect clean pictures pictures-update
 
 -include $(OBJ:.o=.d)

@@ -21,6 +21,13 @@
  *     UNQUILL_CLI_IMAGES set to a folder, each image is saved there too,
  *     named by its hash.
  *
+ *   - With UNQUILL_CLI_PICTURES set to a folder, the game is loaded but not
+ *     run: each location's picture is drawn with picture_render() and saved
+ *     there as NNN.scr, a 6912-byte Spectrum screen, for the picture test
+ *     (test/run_pictures.sh). Only the band the picture engine draws into
+ *     is kept; the rest of the screen is zero, as test/mame/pictures.lua
+ *     saves it.
+ *
  *   - Saves go to "unquill-cli.sav" in the current folder, and a
  *     transcript to "unquill-cli.txt" (which stays empty: echo streams are
  *     not kept). Loading when there is no save file is a cancelled file
@@ -37,6 +44,8 @@
 
 #include "glk.h"
 #include "glkstart.h"
+#include "decompressz80.h"
+#include "unquill.h"
 
 glui32 gli_determinism = 1;   /* deterministic, for reproducible tests */
 int gli_enable_graphics = 1;
@@ -280,11 +289,20 @@ glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 glui32 glk_image_draw_scaled(winid_t win, glui32 image, glsi32 val1,
 			     glsi32 val2, glui32 width, glui32 height)
 {
-    (void)win; (void)val1; (void)val2;
+    (void)win; (void)val2;
     if (!image || image > image_count)
 	return 0;
-    printf("[img %016llx %ux%u]", image_hash[image], width, height);
+    printf("[img %016llx %ux%u%s]", image_hash[image], width, height,
+	   val1 == imagealign_MarginLeft ? " left"
+	   : val1 == imagealign_MarginRight ? " right" : "");
     return 1;
+}
+
+/* A margin picture's end: the text goes on below it. */
+void glk_window_flow_break(winid_t win)
+{
+    (void)win;
+    printf("[break]");
 }
 
 /* --- input --------------------------------------------------------------- */
@@ -419,6 +437,42 @@ void glk_window_set_echo_stream(winid_t win, strid_t str)
 
 /* --- entry point --------------------------------------------------------- */
 
+/* Write every location's picture to `dir`, as described at the top. */
+static int dump_pictures(const char *dir)
+{
+    static uchar scr[ZX_SCREEN_SIZE], out[ZX_SCREEN_SIZE];
+    int loc, band, r, n = 0;
+    char path[1024];
+    FILE *f;
+
+    unquill_load();
+    for (loc = 0; loc < 256; loc++)
+    {
+	band = picture_render((uchar)loc, scr);
+	if (!band)
+	    continue;
+	memset(out, 0, sizeof out);
+	for (r = 0; r < band; r++)
+	{
+	    int off = (r & 0xC0) << 5 | (r & 7) << 8 | (r & 0x38) << 2;
+	    memcpy(out + off, scr + off, ZX_SCREEN_COLS);
+	}
+	memcpy(out + ZX_BITMAP_SIZE, scr + ZX_BITMAP_SIZE,
+	       (size_t)(band / 8 * ZX_SCREEN_COLS));
+	snprintf(path, sizeof path, "%s/%03d.scr", dir, loc);
+	f = fopen(path, "wb");
+	if (!f || fwrite(out, 1, sizeof out, f) != sizeof out)
+	{
+	    perror(path);
+	    return 1;
+	}
+	fclose(f);
+	n++;
+    }
+    fprintf(stderr, "unquill_cli: %d pictures\n", n);
+    return 0;
+}
+
 int main(int argc, char **argv)
 {
     glkunix_startup_t data;
@@ -426,6 +480,8 @@ int main(int argc, char **argv)
     data.argv = argv;
     if (!glkunix_startup_code(&data))
 	return 1;
+    if (getenv("UNQUILL_CLI_PICTURES"))
+	return dump_pictures(getenv("UNQUILL_CLI_PICTURES"));
     glk_main();
     report_all_drawing();
     return 0;

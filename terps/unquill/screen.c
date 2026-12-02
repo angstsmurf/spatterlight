@@ -423,6 +423,14 @@ static int screen_prose_start(const screen_row *rows, int nrows, uchar plain)
     return i < nrows ? r : nrows;	/* only blank rows: none */
 }
 
+/* Whether a row's last `n` cells end in an abbreviation, such as De Vises
+ * Sten's "f.d.", rather than a sentence: a full stop two cells before the
+ * last. */
+static int abbreviation(const screen_row *row, int n)
+{
+    return n >= 3 && row->cells[n - 3] == '.';
+}
+
 /* Print rows of text as running text, as the padding tracker in output.c
  * would have: a row runs on into the next unless a line feed ended it, or
  * it ends a sentence with three columns or more to spare, or the next row's
@@ -431,7 +439,7 @@ static int screen_prose_start(const screen_row *rows, int nrows, uchar plain)
  * (Subsunk's "majest-" "-ically"). Blank rows between text are one blank line, as are those before it if
  * rows were printed above (`printed`). */
 static void screen_print_prose(const screen_row *rows, int from, int nrows,
-			       int printed)
+			       int printed, int trim)
 {
     int r, i, n, word, spare, blank = 0, prev_n = 0, skip;
     const screen_row *prev = NULL;
@@ -442,6 +450,8 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 
 	n = row_text_len(row);
 	skip = 0;
+	while (trim && skip < n && row->cells[skip] == ' ')
+	    skip++;		/* set in beside a picture in the margin */
 	if (n == 0)
 	{
 	    blank = prev != NULL || printed;
@@ -454,13 +464,15 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    unsigned short last = prev->cells[prev_n - 1];
 
 	    spare = SCREEN_COLS - prev_n;
-	    for (word = 0; word < n && row->cells[word] != ' '; word++)
+	    for (word = skip; word < n && row->cells[word] != ' '; word++)
 		;
+	    word -= skip;
 	    if (prev->fed || word + 2 <= spare
-		|| (spare >= 3 && (last == '.' || last == '!' || last == '?')))
+		|| (spare >= 3 && (last == '!' || last == '?'
+				   || (last == '.' && !abbreviation(prev, prev_n)))))
 		glk_put_char('\n');
 	    else if (last == '-' && prev_n >= 2 && isalpha((uchar)prev->cells[prev_n - 2]))
-		skip = row->cells[0] == '-';	/* a word broken, joined */
+		skip += row->cells[skip] == '-';	/* a word broken, joined */
 	    else
 		glk_put_char(' ');
 	}
@@ -475,6 +487,84 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
     }
 }
 
+/* A framed initial: a box of graphics at the start of row `r` and the rows
+ * under it, `w` columns wide and `h` rows tall, its top and bottom rows all
+ * graphics and its sides graphics, with what is inside them (a letter), and
+ * no graphic right after it. De Vises Sten starts its opening and its prompts
+ * with a letter in a frame three rows tall, the text set in beside it. */
+static int screen_box(const screen_row *rows, int nrows, int r, int *w, int *h)
+{
+    int width = 0, k, c;
+
+    while (width < rows[r].n && rows[r].cells[width] >= 256)
+	width++;
+    if (width < 2 || width > 5)
+	return 0;		/* an initial, not a frame round the screen */
+    for (k = r + 1; k < nrows; k++)
+    {
+	const screen_row *row = &rows[k];
+
+	if (row->n < width || row->cells[0] < 256 || row->cells[width - 1] < 256
+	    || (row->n > width && row->cells[width] >= 256))
+	    return 0;
+	for (c = 0; c < width && row->cells[c] >= 256; c++)
+	    ;
+	if (c == width)
+	    break;		/* the bottom */
+    }
+    if (k >= nrows || k - r + 1 < 3 || k - r + 1 > 5)
+	return 0;
+    *w = width;
+    *h = k - r + 1;
+    return 1;
+}
+
+/* Print the framed initial at row `r`, `w` by `h`, as a picture in the
+ * left margin, and the text beside and under it, set in by its width, as a
+ * paragraph flowing round it. Returns the row after the paragraph, or r if
+ * the picture can't be drawn. */
+static int screen_print_box(const screen_row *rows, int nrows, int r, int w,
+			    int h, uchar plain)
+{
+    screen_row *para;
+    int end = r + h, k, c;
+
+    while (end < nrows && rows[end].n > w)
+    {
+	for (c = 0; c < w && rows[end].cells[c] == ' '; c++)
+	    ;
+	if (c < w)
+	    break;
+	end++;
+    }
+    para = malloc(sizeof *para * (size_t)(end - r));
+    if (!para)
+	return r;
+    memcpy(para, rows + r, sizeof *para * (size_t)(end - r));
+    for (k = 0; k < h; k++)
+	for (c = 0; c < w; c++)
+	    para[k].cells[c] = ' ';
+    if (!draw_colour_margin(rows + r, h, 0, w, plain))
+    {
+	free(para);
+	return r;
+    }
+    glk_set_style(style_Normal);
+    for (k = 0; k < h && row_text_len(&para[k]) == 0; k++)
+	glk_put_char('\n');	/* the frame's top, with nothing beside it */
+    if (voiceover())		/* the letter, which VoiceOver can't see */
+	for (int i = r + 1; i < r + h - 1; i++)
+	    for (c = 1; c < w - 1; c++)
+		if (rows[i].cells[c] < 256 && rows[i].cells[c] != ' ')
+		    glk_put_char((uchar)rows[i].cells[c]);
+    screen_print_prose(para, k, end - r, 0, 1);
+    glk_put_char('\n');
+    glk_window_flow_break(mainwin);
+    glk_set_style(style_Preformatted);
+    free(para);
+    return end;
+}
+
 /* Print cap.raw.buf as the screen's rows, in the Preformatted style. Blank rows
  * between text stay, one at most in a row; none lead or trail. A drop cap is
  * drawn as one picture hanging from its row, which grows to take the place
@@ -484,7 +574,7 @@ static void status_print_screen(void)
     screen_row *rows = NULL;
     uchar plain = plain_attr();
     int nrows = screen_layout(&rows, plain), r, blanks = 0, printed = 0;
-    int prose = screen_prose_start(rows, nrows, plain);
+    int prose = screen_prose_start(rows, nrows, plain), bw, bh, next;
 
     glk_set_style(style_Preformatted);
     for (r = 0; r < prose; r++)
@@ -499,6 +589,15 @@ static void status_print_screen(void)
 	if (blanks)
 	    glk_put_char('\n');
 	blanks = 0;
+	if (screen_box(rows, nrows, r, &bw, &bh)
+	    && (next = screen_print_box(rows, nrows, r, bw, bh, plain)) > r)
+	{
+	    r = next - 1;
+	    if (prose < next)
+		prose = next;
+	    printed = 1;
+	    continue;
+	}
 	if (row_coloured(&rows[r], plain))
 	{
 	    /* A run of rows with colours in it is drawn as one picture, at
@@ -531,7 +630,7 @@ static void status_print_screen(void)
     glk_set_style(style_Normal);
     if (prose < nrows)
     {
-	screen_print_prose(rows, prose, nrows, printed);
+	screen_print_prose(rows, prose, nrows, printed, 0);
 	glk_put_char('\n');
     }
     glk_put_char('\n');
@@ -614,25 +713,27 @@ static void print_message(uchar n)
     oneitem(msgtab, n);
 }
 
-/* Print message `n`. One with a picture in it, two graphics characters side
- * by side, is laid out as the Spectrum's screen, as a description with
- * graphics is: Sub Sunk's map is rows of 16 graphics on yellow, each row
- * ended by the 32 columns, which as running text ran into one another. A
- * graphic on its own among letters, such as an accented letter, stays in the
- * running text. */
-void message(uchar n)
+/* Print a message, `print` printing number `n`. One with a picture in it,
+ * two graphics characters side by side, is laid out as the Spectrum's
+ * screen, as a description with graphics is: Sub Sunk's map is rows of 16
+ * graphics on yellow, each row ended by the 32 columns, which as running
+ * text ran into one another, and De Vises Sten's prompts start with a letter
+ * in a frame of graphics three rows tall. A graphic on its own among
+ * letters stays in the running text. */
+static void laid_out(void (*print)(uchar), uchar n)
 {
     Capture saved;
+    int screen, saved_xpos = xpos;
 
     if (arch == ARCH_CPC || cap.on || !mainwin)
     {
-	print_message(n);
+	print(n);
 	return;
     }
-    probe(print_message, n);
+    probe(print, n);
     if (!probe_glyph_run)
     {
-	print_message(n);
+	print(n);
 	return;
     }
 
@@ -642,10 +743,13 @@ void message(uchar n)
     memset(&cap, 0, sizeof cap);
     cap.attr = plain_attr();
     cap.on = 1;
-    print_message(n);
+    print(n);
     cap.on = 0;
 
-    if (cap.glyphs)
+    screen = cap.glyphs;
+    if (screen && saved_xpos)
+	glk_put_char('\n');	/* laid out from a line of its own */
+    if (screen)
 	status_print_screen();
     else if (cap.text.buf)
     {
@@ -655,4 +759,23 @@ void message(uchar n)
     free(cap.raw.buf);
     free(cap.text.buf);
     cap = saved;
+    if (screen)
+    {
+	/* it ended with its line, and a blank one */
+	xpos = 0;
+	op_space = 0;
+	op_linefeed = 1;
+    }
+}
+
+/* MESSAGE n. */
+void message(uchar n)
+{
+    laid_out(print_message, n);
+}
+
+/* A system message. */
+void sysmess(uchar n)
+{
+    laid_out(sysmess_text, n);
 }
