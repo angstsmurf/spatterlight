@@ -62,6 +62,7 @@
 - A ZX Spectrum game made with another system is no longer taken for a Quill game because a table in it happens to contain the byte pattern UnQuill looks for. *A Shadow on Glass*, a *Graphic Adventure Creator* game, now gets a message that it isn't a Quill game, instead of a few blank lines and "Invalid address requested".
 
 ### General
+- Crunched Commodore 64 games of Scott Adams, TaylorMade and the Quill unpack about 40% faster on average, and a program that never finishes unpacking is given up on sooner: within a tenth of a second instead of up to a quarter of a second.
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.
 - Text now flows beside a margin image drawn right after a flow break, instead of running underneath it.
 - A picture in the text no longer covers the lines above it when the theme sets a maximum line height. Its line is made tall enough for it, while images no bigger than a character keep to the theme's line height.

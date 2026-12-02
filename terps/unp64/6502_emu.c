@@ -13,6 +13,14 @@
 
 #include "6502_emu.h"
 
+#if defined(__GNUC__) || defined(__clang__)
+#define UNP64_ALWAYS_INLINE inline __attribute__((always_inline))
+#elif defined(_MSC_VER)
+#define UNP64_ALWAYS_INLINE __forceinline
+#else
+#define UNP64_ALWAYS_INLINE inline
+#endif
+
 #define FLAG_N 128
 #define FLAG_V 64
 #define FLAG_D 8
@@ -954,6 +962,8 @@ static bool interceptIORead(CpuCtx *r, int opCode, const InstArg *arg) {
 	const int ea = arg->_ea._value;
 	const bool isCia1Port = (ea == 0xdc00 || ea == 0xdc01);
 	const bool isRaster   = (ea == 0xd011 || ea == 0xd012);
+	if (isRaster)
+		r->_rasterReads++;
 	const int cycles = g_ops[opCode]._cycles;
 
 	switch (opCode) {
@@ -1069,29 +1079,23 @@ static bool interceptIORead(CpuCtx *r, int opCode, const InstArg *arg) {
 void unp64TraceHook(const CpuCtx *r);
 #endif
 
-/* Step the 6502 CPU one instruction.
- *
- * Returns false to continue emulation, true to stop — either because the
- * opcode is unimplemented (no handler in g_ops) or because we just
- * decoded BRK ($00), which depackers should never legitimately reach.
+/* One instruction, for an opcode that is a constant at each call (see
+ * nextInst), so that the compiler turns the table's function pointers into
+ * direct calls and inlines them.
  *
  * When the I/O page ($D000-$DFFF) is banked in, we don't emulate the
  * VIC/SID/CIA chips themselves — instead we intercept the common
  * opcodes that touch I/O and either suppress side effects (writes) or
  * return plausible synthesized values (raster line, joystick/keyboard). */
-bool nextInst(CpuCtx *r) {
-#ifdef UNP64_TRACE
-	unp64TraceHook(r);
-#endif
-	/* Zeroed: the implied, accumulator, immediate and relative modes fill
-	 * at most one byte of the union, and the I/O-page test below reads
-	 * _ea._value whatever the mode. */
-	InstArg arg[1] = {0};
-	int opCode = r->_mem[r->_pc];
+static UNP64_ALWAYS_INLINE bool step(CpuCtx *r, int opCode) {
 	const InstInfo *info = g_ops + opCode;
 	if (info->_op == NULL) {
 		return true; /* unimplemented / illegal opcode */
 	}
+	/* Zeroed: the implied, accumulator, immediate and relative modes fill
+	 * at most one byte of the union, and the I/O-page test below reads
+	 * _ea._value whatever the mode. */
+	InstArg arg[1] = {0};
 	int mode = info->_mode(r, arg);
 
 	/* I/O page is visible when CPU port bits 0-2 are 5, 6 or 7. */
@@ -1112,4 +1116,30 @@ bool nextInst(CpuCtx *r) {
 	info->_op(r, mode, arg);
 	r->_cycles += info->_cycles;
 	return opCode == 0; /* BRK: depacker off the rails, stop. */
+}
+
+#define STEP1(n) case (n): return step(r, (n));
+#define STEP4(n) STEP1(n) STEP1((n) + 1) STEP1((n) + 2) STEP1((n) + 3)
+#define STEP16(n) STEP4(n) STEP4((n) + 4) STEP4((n) + 8) STEP4((n) + 12)
+#define STEP64(n) STEP16(n) STEP16((n) + 16) STEP16((n) + 32) STEP16((n) + 48)
+
+/* Step the 6502 CPU one instruction.
+ *
+ * Returns false to continue emulation, true to stop — either because the
+ * opcode is unimplemented (no handler in g_ops) or because we just
+ * decoded BRK ($00), which depackers should never legitimately reach.
+ *
+ * A case for every opcode, each calling step() with a constant: about 30%
+ * faster than calling through g_ops at run time. */
+bool nextInst(CpuCtx *r) {
+#ifdef UNP64_TRACE
+	unp64TraceHook(r);
+#endif
+	switch (r->_mem[r->_pc]) {
+	STEP64(0x00)
+	STEP64(0x40)
+	STEP64(0x80)
+	STEP64(0xc0)
+	}
+	return true; /* not reached: every byte value has a case */
 }

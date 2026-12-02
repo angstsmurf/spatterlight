@@ -81,6 +81,12 @@ enum {
 	kMemSlack = 0x1000
 };
 
+/* The iteration cap for a program that no scanner identified, in place of
+ * ITERMAX. A cap set by -m<n> applies to every program instead. */
+enum {
+	kUnknownIterMax = 0x800000
+};
+
 /* Switch strings: at most this many switches, each shorter than this. */
 enum {
 	kMaxSwitches = 4,
@@ -403,6 +409,98 @@ static void stubKernalState(CpuCtx *r, uint8_t *mem) {
 	}
 }
 
+/* A program stuck in a loop for ever would run until the iteration cap,
+ * up to a quarter of a second for nothing. Every kLoopStride steps the
+ * state is sampled and, by Brent's method, compared with the sample saved
+ * at the last power of two. Everything that a later step can depend on is
+ * in LoopState plus the 64K of RAM, so an exact repeat means that the
+ * program will never reach an exit, and stopping there fails just as the
+ * cap would have. The cycle count matters only to the raster registers:
+ * it is left out while none was read since the saved sample. */
+enum { kLoopStride = 4096 };
+
+#if defined(__GNUC__) || defined(__clang__)
+#define UNP64_NOINLINE __attribute__((noinline))
+#elif defined(_MSC_VER)
+#define UNP64_NOINLINE __declspec(noinline)
+#else
+#define UNP64_NOINLINE
+#endif
+
+typedef struct LoopCheck LoopCheck;
+
+typedef struct LoopState {
+	uint32_t cycles, rasterReads;
+	uint16_t pc;
+	uint8_t sp, flags, a, x, y;
+	int d011[2], retfire, retspace;
+	int keypressIdx, endAdr, strMem, fEndBf, fStrBf, mon1st;
+} LoopState;
+
+struct LoopCheck {
+	long samples, saveAt;
+	bool saved;
+	int hint; /* where RAM differed from the saved copy last time */
+	LoopState state;
+	uint8_t mem[kMemSize];
+};
+
+static void loopReset(LoopCheck *lc) {
+	lc->samples = 0;
+	lc->saveAt = 1;
+	lc->saved = false;
+	lc->hint = 0;
+}
+
+/* Out of line: inlined, it slows the emulation loops that call it. */
+static UNP64_NOINLINE bool loopRepeats(LoopCheck *lc, const UnpStr *u, const CpuCtx *r, const uint8_t *mem) {
+	LoopState s;
+	memset(&s, 0, sizeof s); /* padding too, for the memcmp */
+	s.cycles = r->_cycles;
+	s.rasterReads = r->_rasterReads;
+	s.pc = r->_pc;
+	s.sp = r->_sp;
+	s.flags = r->_flags;
+	s.a = r->_a;
+	s.x = r->_x;
+	s.y = r->_y;
+	s.d011[0] = r->_d011[0];
+	s.d011[1] = r->_d011[1];
+	s.retfire = r->_retfire;
+	s.retspace = r->_retspace;
+	s.keypressIdx = u->_keypressIdx;
+	s.endAdr = u->_endAdr;
+	s.strMem = u->_strMem;
+	s.fEndBf = u->_fEndBf;
+	s.fStrBf = u->_fStrBf;
+	s.mon1st = (int)u->_mon1st;
+
+	lc->samples++;
+	if (lc->saved) {
+		/* The raster line is (cycles / 63) % 343: only the cycle count
+		 * modulo 63 * 343 matters, and none of it if it wasn't read. */
+		if (s.rasterReads == lc->state.rasterReads)
+			s.cycles = lc->state.cycles;
+		else
+			s.cycles = (s.cycles - lc->state.cycles) % (63 * 343) == 0 ? lc->state.cycles : s.cycles;
+		if (!memcmp(&s, &lc->state, sizeof s) && mem[lc->hint] == lc->mem[lc->hint]) {
+			int i = 0;
+			while (i < kMemSize && mem[i] == lc->mem[i])
+				i++;
+			if (i == kMemSize)
+				return true;
+			lc->hint = i;
+		}
+	}
+	if (lc->samples >= lc->saveAt) {
+		lc->state = s;
+		memcpy(lc->mem, mem, kMemSize);
+		lc->saved = true;
+		lc->saveAt *= 2;
+	}
+	return false;
+}
+
 /* Phase 1 of emulation: step the 6502 until pc reaches the depack-done
  * address (or, if none is configured, until pc passes the return address).
  * Most of the body is "the program just called a KERNAL/BASIC ROM
@@ -410,9 +508,11 @@ static void stubKernalState(CpuCtx *r, uint8_t *mem) {
  * side effects and bounce execution back out with a synthesized RTS.
  *
  * Returns true if the loop exited normally, false on a fatal abort
- * (illegal opcode or iteration cap). */
-static bool emulateUntilDepack(UnpStr *u, CpuCtx *r, uint8_t *mem, LoadInfo *info, int iterMax) {
+ * (illegal opcode, iteration cap, or a loop that never ends). */
+static bool emulateUntilDepack(UnpStr *u, CpuCtx *r, uint8_t *mem, LoadInfo *info, int iterMax, LoopCheck *lc) {
 	int iter = 0;
+	int nextCheck = kLoopStride < iterMax ? kLoopStride : iterMax;
+	loopReset(lc);
 	while (u->_depAdr ? r->_pc != u->_depAdr : r->_pc >= u->_retAdr) {
 		/* Executing inside ROM (BASIC at $A000-BFFF or KERNAL at $E000+)? */
 		if ((bankBits(mem) >= 6 && r->_pc >= kKernalRom) || (r->_pc >= kBasicRom && r->_pc <= kBasicRomEnd && bankBits(mem) > 6)) {
@@ -469,8 +569,11 @@ static bool emulateUntilDepack(UnpStr *u, CpuCtx *r, uint8_t *mem, LoadInfo *inf
 		if (nextInst(r))
 			return false;
 
-		if (++iter == iterMax)
-			return false;
+		if (++iter >= nextCheck) {
+			if (iter >= iterMax || loopRepeats(lc, u, r, mem))
+				return false;
+			nextCheck = iterMax - iter > kLoopStride ? iter + kLoopStride : iterMax;
+		}
 
 		/* Exomizer family: while the decompressor runs its code-on-stack
 		 * tail at $100-$200, latch the end address out of $FE/$FF. */
@@ -505,8 +608,10 @@ static bool emulateUntilDepack(UnpStr *u, CpuCtx *r, uint8_t *mem, LoadInfo *inf
  * now in its "transition to the depacked program" tail. Keep stepping
  * until pc reaches (or passes) the configured return address so any
  * final fix-ups land in RAM before we dump it. */
-static bool emulateUntilReturn(UnpStr *u, CpuCtx *r, uint8_t *mem, int iterMax) {
+static bool emulateUntilReturn(UnpStr *u, CpuCtx *r, uint8_t *mem, int iterMax, LoopCheck *lc) {
 	int iter = 0;
+	int nextCheck = kLoopStride < iterMax ? kLoopStride : iterMax;
+	loopReset(lc);
 	while (u->_rtAFrc ? r->_pc != u->_retAdr : r->_pc < u->_retAdr) {
 		/* Each time we re-pass the depack address, sample the watched
 		 * "current write pointer" location; track the max-end / min-start. */
@@ -545,8 +650,11 @@ static bool emulateUntilReturn(UnpStr *u, CpuCtx *r, uint8_t *mem, int iterMax) 
 			break;
 		}
 
-		if (++iter == iterMax)
-			return false;
+		if (++iter >= nextCheck) {
+			if (iter >= iterMax || loopRepeats(lc, u, r, mem))
+				return false;
+			nextCheck = iterMax - iter > kLoopStride ? iter + kLoopStride : iterMax;
+		}
 
 		/* Reached BASIC ROM with BASIC banked in — likely returning to RUN. */
 		if (r->_pc >= kBasicRom && r->_pc <= kBasicRomEnd && bankBits(mem) == 7) {
@@ -770,8 +878,8 @@ static bool writeUnpackedOutput(uint8_t *mem, int strMem, int endAdr,
  * allocated for them. */
 static bool unpackPasses(const uint8_t *compressed, size_t length, uint8_t *destinationBuffer, size_t destBufferCapacity,
 						 size_t *finalLength, char settings[kMaxSwitches][kMaxSwitchLength], int numSettings,
-						 CpuCtx *r, LoadInfo *info, uint8_t *mem, uint8_t *oldmem) {
-	int iterMax = ITERMAX; /* hard cap on emulated instructions per phase */
+						 CpuCtx *r, LoadInfo *info, uint8_t *mem, uint8_t *oldmem, LoopCheck *lc) {
+	int iterMax = -1; /* cap on emulated instructions per phase if -m set one */
 
 	UnpStr unpState = {0};
 	UnpStr *u = &unpState;
@@ -806,7 +914,12 @@ static bool unpackPasses(const uint8_t *compressed, size_t length, uint8_t *dest
 		bool ok = loadAndIdentify(u, info, mem, oldmem, input, inputLength, settings, numSettings, firstSwitch, &iterMax);
 		if (ok) {
 			seedC64State(u, r, mem, info);
-			ok = emulateUntilDepack(u, r, mem, info, iterMax) && emulateUntilReturn(u, r, mem, iterMax);
+			/* When no scanner knew the packer, the program runs until it
+			 * returns to BASIC. No such program in the test samples that
+			 * got there took more than 2M steps, so unless -m set a cap
+			 * give up after 8M, not 32M. */
+			int cap = iterMax >= 0 ? iterMax : u->_depAdr == 0 ? kUnknownIterMax : ITERMAX;
+			ok = emulateUntilDepack(u, r, mem, info, cap, lc) && emulateUntilReturn(u, r, mem, cap, lc);
 		}
 		if (ok) {
 			resolveEndStart(u, r, info, mem);
@@ -853,19 +966,23 @@ bool unp64WithCapacity(const uint8_t *compressed, size_t length, uint8_t *destin
 	resetCpu(&r);
 	LoadInfo info = {0}; /* parsed metadata about the loaded PRG */
 
-	/* Emulated C64 RAM and a pre-run snapshot used by -u/-l. Heap-allocated
-	 * to keep the 128 KiB out of the stack frame. */
+	/* Emulated C64 RAM, a pre-run snapshot used by -u/-l, and the loop
+	 * check's copy. Heap-allocated to keep the 192 KiB out of the stack
+	 * frame. */
 	uint8_t *mem    = calloc(kMemSize + kMemSlack, 1);
 	uint8_t *oldmem = calloc(kMemSize, 1);
-	if (mem == NULL || oldmem == NULL) {
+	LoopCheck *lc   = malloc(sizeof *lc);
+	if (mem == NULL || oldmem == NULL || lc == NULL) {
 		free(mem);
 		free(oldmem);
+		free(lc);
 		return false;
 	}
 	bool result = unpackPasses(compressed, length, destinationBuffer, destBufferCapacity, finalLength,
-							   settings, numSettings, &r, &info, mem, oldmem);
+							   settings, numSettings, &r, &info, mem, oldmem, lc);
 	free(mem);
 	free(oldmem);
+	free(lc);
 	return result;
 }
 

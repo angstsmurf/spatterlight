@@ -36,6 +36,9 @@ typedef struct CpuCtx {
 	int _d011[2];  /* VIC $D011 as last written, and the raster line in $D012 */
 	int _retfire;  /* CIA1 $DC00: joystick 2, fire toggles on every read */
 	int _retspace; /* CIA1 $DC01: keyboard, space toggles on every read */
+	/* Reads of the raster registers so far. While none happens, the cycle
+	 * count can't change what the program does (unp64.c's loop check). */
+	uint32_t _rasterReads;
 } CpuCtx;
 
 /* A CPU at power-on, as far as unp64 cares: all zero but the two input
