@@ -130,7 +130,7 @@ static const c64rec c64_registry[] = {
     { CLAYMORGUE_US, 0x2ab00, 0x0b54, TYPE_US, 0, NULL, "SAGA.DB", 0, 0, 0, 0, 0 },
 
     { CLAYMORGUE_C64, 0x2ab00, 0x2c7a, TYPE_D64, 1, NULL, NULL, 0, 0x855, 0x7352, 0x20, 0 }, /* Sorcerer Of Claymorgue Castle C64 (D64), Dr. Bakterius & Mr. L, Section8 Packer */
-    { CLAYMORGUE_C64, 0x2ab00, 0xc349, TYPE_D64, 2, NULL, NULL, 0, 0x855, 0x7352, 0x20, 0 }, /* Sorcerer Of Claymorgue Castle C64 (D64), All Stars, Time Cruncher v3.x -> MC-Cracken Compressor */
+    { CLAYMORGUE_C64, 0x2ab00, 0xc349, TYPE_D64, 2, "-t0xffff", NULL, 2, 0x855, 0x7352, 0x20, 0 }, /* Sorcerer Of Claymorgue Castle C64 (D64), All Stars, Time Cruncher v3.x -> MC-Cracken Compressor. The unpacked program runs to $ffff, past the end MC-Cracken leaves in $ae */
     { CLAYMORGUE_C64, 0x2ab00, 0x7ea6, TYPE_D64, 1, NULL, NULL, 0, 0, 0, 0, -0x7fe }, /* Sorcerer Of Claymorgue Castle C64 (D64), Trilogic Expert v2.7 */
     { CLAYMORGUE_C64, 0x2ab00, 0x2e5d, TYPE_D64, 3, NULL, NULL, 0, 0x855, 0x7352, 0x20, 0 }, /* Sorcerer Of Claymorgue Castle C64 (D64), Cracked by ABC, MasterCompressor / Relax -> ECA Compacker -> MegaByte Cruncher v1.x, missing 17 pictures */
     { CLAYMORGUE_C64, 0x2ab00, 0x188f, TYPE_D64, 0, NULL, NULL, 0, 0x855, 0x7352, 0x20, 0 }, /* Sorcerer Of Claymorgue Castle C64 (D64), NICS, not packed, loads at $0801 */
