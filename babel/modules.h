@@ -70,7 +70,6 @@ REGISTER_TREATY(level9)
 REGISTER_TREATY(agt)
 REGISTER_TREATY(magscrolls)
 REGISTER_TREATY(advsys)
-REGISTER_TREATY(quill)
 REGISTER_TREATY(archetype)
 REGISTER_TREATY(comprehend)
 REGISTER_TREATY(taylor)
@@ -81,3 +80,7 @@ REGISTER_TREATY(quest5)
 REGISTER_TREATY(scott)
 REGISTER_TREATY(jacl)
 REGISTER_TREATY(sagaplus)
+/* Last: a C64 .d64 or .t64 is only a Quill game once it is unpacked, which
+ * is slow, so the formats that know their C64 files by size and checksum
+ * come first. */
+REGISTER_TREATY(quill)

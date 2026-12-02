@@ -1,0 +1,32 @@
+/* c64find.h: finding a Quill database in a C64 program, tape or disk.
+ *
+ * Part of UnQuill: see unquill.h for the copyright and licence. */
+
+#ifndef C64FIND_H
+#define C64FIND_H
+
+#include <stddef.h>
+#include <stdint.h>
+
+/* Unpack a C64 program (`len` bytes, its 2-byte load address in front) and
+ * search it for a Quill database. Returns the 64K image holding it, which
+ * the caller frees, with *shift the amount that puts the database at
+ * 0x804 and *moved the offset of a page the game moves down to 0x800, or
+ * -1. Returns NULL if no database turns up. */
+uint8_t *c64_find_quill(const uint8_t *prg, long len, long *shift,
+			long *moved);
+
+/* Whether c64_find_quill() would find a database in the program. It stops
+ * at the first image that holds one, so unpacks no further than it must. */
+int c64_has_quill(const uint8_t *prg, long len);
+
+/* The first program on a .T64 tape image, rebuilt as a .PRG: its load
+ * address in front. The caller frees it. NULL if the file record is bad. */
+uint8_t *c64_t64_program(const uint8_t *raw, long filelen, long *prglen);
+
+/* Whether a .T64 tape image or a 35- or 40-track .D64 disk image holds a
+ * Quill game that UnQuill plays: the program on the tape, or any program
+ * on the disk. */
+int c64_file_has_quill(const uint8_t *file, size_t len);
+
+#endif

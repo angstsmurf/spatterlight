@@ -14,7 +14,7 @@
 
 #define FORMAT quill
 #define HOME_PAGE "http://ifarchive.org/if-archive/programming/quill/"
-#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.tzx"
+#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx"
 #define NO_METADATA
 #define NO_COVER
 
@@ -24,6 +24,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "md5.h"
+#include "../terps/unquill/c64find.h"
 
 enum { ARCH_SPECTRUM = 'S', ARCH_CPC = 'C', ARCH_C64 = '6' };
 
@@ -259,6 +260,41 @@ static int tzx_is_quill(const unsigned char *sf, int32 extent)
     return 0;
 }
 
+/* Unpacking a C64 program runs its unpacker on an emulated 6502, which can
+ * take a quarter of a second, and babel claims a file again for every
+ * selector it is asked: the format, then the IFID, which asks again. The
+ * last answer is kept, for the file whose MD5 it was, in each thread, as
+ * Spatterlight identifies files on more than one. */
+#if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 201112L
+#define QUILL_THREAD_LOCAL _Thread_local
+#else
+#define QUILL_THREAD_LOCAL __thread
+#endif
+
+static QUILL_THREAD_LOCAL struct {
+    int valid, is_quill;
+    int32 extent;
+    md5_byte_t digest[16];
+} c64_last;
+
+static int c64_is_quill(const unsigned char *file, int32 extent)
+{
+    md5_state_t state;
+    md5_byte_t digest[16];
+
+    md5_init(&state);
+    md5_append(&state, file, extent);
+    md5_finish(&state, digest);
+    if (c64_last.valid && c64_last.extent == extent &&
+	!memcmp(c64_last.digest, digest, 16))
+	return c64_last.is_quill;
+    c64_last.is_quill = c64_file_has_quill(file, (size_t)extent);
+    c64_last.extent = extent;
+    memcpy(c64_last.digest, digest, 16);
+    c64_last.valid = 1;
+    return c64_last.is_quill;
+}
+
 static int32 claim_story_file(void *storyvp, int32 extent)
 {
     char *zxmemory = storyvp;
@@ -291,20 +327,13 @@ static int32 claim_story_file(void *storyvp, int32 extent)
          return tzx_is_quill((const unsigned char *)zxmemory, extent)
                 ? VALID_STORY_FILE_RV : INVALID_STORY_FILE_RV;
 
-     /* Crunched C64 .t64 tape images can't be recognised structurally (the
-      * Quill database only appears after the game decompresses itself), so
-      * known images are identified by size + a 16-bit additive checksum, as
-      * the scott/taylor modules do for their C64 games. */
-     if (extent >= 96 && !memcmp(zxmemory, "C64", 3))
-     {
-	 unsigned int sum = 0;
-	 int i;
-	 for (i = 0; i < extent; i++)
-	     sum += (unsigned char)zxmemory[i];
-	 sum &= 0xFFFF;
-	 if (extent == 0xbee9 && sum == 0xc404)  /* Blizzard Pass (C64) */
-	     return VALID_STORY_FILE_RV;
-     }
+     /* A C64 .t64 tape or .d64 disk holds a crunched program; the Quill
+      * database only appears once it is unpacked. */
+     if (((extent >= 96 && !memcmp(zxmemory, "C64", 3)) ||
+	  extent == 174848 || extent == 175531 ||
+	  extent == 196608 || extent == 197376) &&
+	 c64_is_quill((const unsigned char *)zxmemory, extent))
+	 return VALID_STORY_FILE_RV;
 
      /* A compressed .z80 snapshot won't expose the Quill colour table in its
       * raw bytes (and is usually shorter than the .SNA length check below), so

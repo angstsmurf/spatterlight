@@ -7,6 +7,36 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		C3C379432FD0DA290006039B /* 6502_emu.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF3D296C9C040094DE93 /* 6502_emu.c */; };
+		C3C379442FD0DA290006039B /* exo_util.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF40296C9C050094DE93 /* exo_util.c */; };
+		C3C379452FD0DA290006039B /* unp64.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF49296C9C120094DE93 /* unp64.c */; };
+		C3C379462FD0DA290006039B /* c64diskimage.c in Sources */ = {isa = PBXBuildFile; fileRef = C3F06B99288D42DD00AC7FDE /* c64diskimage.c */; };
+		C3C379472FD0DA290006039B /* abuze_crunch.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7A296CC9890094DE93 /* abuze_crunch.c */; };
+		C3C379482FD0DA290006039B /* action_packer.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF59296C9CA30094DE93 /* action_packer.c */; };
+		C3C379492FD0DA290006039B /* byte_boiler.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5A296C9CA30094DE93 /* byte_boiler.c */; };
+		C3C3794A2FD0DA290006039B /* caution.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF51296C9CA20094DE93 /* caution.c */; };
+		C3C3794B2FD0DA290006039B /* ccs.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF53296C9CA20094DE93 /* ccs.c */; };
+		C3C3794C2FD0DA290006039B /* cruel.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF57296C9CA30094DE93 /* cruel.c */; };
+		C3C3794D2FD0DA290006039B /* eca.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF4F296C9CA20094DE93 /* eca.c */; };
+		C3C3794E2FD0DA290006039B /* exomizer.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF50296C9CA20094DE93 /* exomizer.c */; };
+		C3C3794F2FD0DA290006039B /* expert.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF54296C9CA30094DE93 /* expert.c */; };
+		C3C379502FD0DA290006039B /* final_super_comp.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF85296CC9AF0094DE93 /* final_super_comp.c */; };
+		C3C379512FD0DA290006039B /* intros.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF89296CC9CE0094DE93 /* intros.c */; };
+		C3C379522FD0DA290006039B /* master_compressor.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5C296C9CA30094DE93 /* master_compressor.c */; };
+		C3C379532FD0DA290006039B /* megabyte.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5E296C9CA40094DE93 /* megabyte.c */; };
+		C3C379542FD0DA290006039B /* mr_cross.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7D296CC9890094DE93 /* mr_cross.c */; };
+		C3C379552FD0DA290006039B /* mr_z.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7E296CC9890094DE93 /* mr_z.c */; };
+		C3C379562FD0DA290006039B /* pu_crunch.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF52296C9CA20094DE93 /* pu_crunch.c */; };
+		C3C379572FD0DA290006039B /* scanners.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5B296C9CA30094DE93 /* scanners.c */; };
+		C3C379582FD0DA290006039B /* section8.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF55296C9CA30094DE93 /* section8.c */; };
+		C3C379592FD0DA290006039B /* tbc_multicomp.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5D296C9CA40094DE93 /* tbc_multicomp.c */; };
+		C3C3795A2FD0DA290006039B /* tcs_crunch.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF56296C9CA30094DE93 /* tcs_crunch.c */; };
+		C3C3795B2FD0DA290006039B /* ar.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEFAA296C9CA30094DE93 /* ar.c */; };
+		C3C3795C2FD0DA290006039B /* time_cruncher.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4171296E895A006EACED /* time_cruncher.c */; };
+		C3C3795D2FD0DA290006039B /* mc_cracken.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4173296E895A006EAF01 /* mc_cracken.c */; };
+		C3C3795E2FD0DA290006039B /* xtc.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF58296C9CA30094DE93 /* xtc.c */; };
+		C3C3795F2FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
+		C3C379422FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
 		040F0D9817CA3BD3B7123771 /* question-script-flow.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7B6D5927FF11BBFF213B0CC9 /* question-script-flow.cc */; };
 		044229B12E3D4E51408AE5C7 /* os_glk_symbols.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 733FF2028F8BEC6069B1D4EC /* os_glk_symbols.cpp */; };
 		04BCA64E9F41DD24ADEA66C9 /* os_glk_output.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 270E6B209A9E09002DAFC06D /* os_glk_output.cpp */; };
@@ -1985,6 +2015,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		C3C379402FD0DA290006039B /* c64find.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = c64find.c; sourceTree = "<group>"; };
+		C3C379412FD0DA290006039B /* c64find.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = c64find.h; sourceTree = "<group>"; };
 		01E120DB9AF3E1E490C38748 /* scrun_split.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scrun_split.cpp; sourceTree = "<group>"; };
 		03150D01535CEDEC5529A745 /* CoverImageStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoverImageStore.h; sourceTree = "<group>"; };
 		066545D7B54AED7A90A3003E /* scparser.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scparser.cpp; sourceTree = "<group>"; };
@@ -6062,6 +6094,8 @@
 				965036F809F29EE60083E64E /* playgame.c */,
 				965036FA09F29EE60083E64E /* text.c */,
 				AA11UQ000000000000000100 /* load.c */,
+				C3C379402FD0DA290006039B /* c64find.c */,
+				C3C379412FD0DA290006039B /* c64find.h */,
 				AA11UQ000000000000000101 /* screen.c */,
 				AA11UQ000000000000000102 /* font.c */,
 				AA11UQ000000000000000103 /* glyphs.c */,
@@ -8955,6 +8989,7 @@
 				966EFA3B09F62D0D00FA7F19 /* playgame.c in Sources */,
 				966EFA3C09F62D0D00FA7F19 /* text.c in Sources */,
 				AA11UQ000000000000000200 /* load.c in Sources */,
+				C3C379422FD0DA290006039B /* c64find.c in Sources */,
 				AA11UQ000000000000000201 /* screen.c in Sources */,
 				AA11UQ000000000000000202 /* font.c in Sources */,
 				AA11UQ000000000000000203 /* glyphs.c in Sources */,
@@ -9145,6 +9180,35 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C3C379432FD0DA290006039B /* 6502_emu.c in Sources */,
+				C3C379442FD0DA290006039B /* exo_util.c in Sources */,
+				C3C379452FD0DA290006039B /* unp64.c in Sources */,
+				C3C379462FD0DA290006039B /* c64diskimage.c in Sources */,
+				C3C379472FD0DA290006039B /* abuze_crunch.c in Sources */,
+				C3C379482FD0DA290006039B /* action_packer.c in Sources */,
+				C3C379492FD0DA290006039B /* byte_boiler.c in Sources */,
+				C3C3794A2FD0DA290006039B /* caution.c in Sources */,
+				C3C3794B2FD0DA290006039B /* ccs.c in Sources */,
+				C3C3794C2FD0DA290006039B /* cruel.c in Sources */,
+				C3C3794D2FD0DA290006039B /* eca.c in Sources */,
+				C3C3794E2FD0DA290006039B /* exomizer.c in Sources */,
+				C3C3794F2FD0DA290006039B /* expert.c in Sources */,
+				C3C379502FD0DA290006039B /* final_super_comp.c in Sources */,
+				C3C379512FD0DA290006039B /* intros.c in Sources */,
+				C3C379522FD0DA290006039B /* master_compressor.c in Sources */,
+				C3C379532FD0DA290006039B /* megabyte.c in Sources */,
+				C3C379542FD0DA290006039B /* mr_cross.c in Sources */,
+				C3C379552FD0DA290006039B /* mr_z.c in Sources */,
+				C3C379562FD0DA290006039B /* pu_crunch.c in Sources */,
+				C3C379572FD0DA290006039B /* scanners.c in Sources */,
+				C3C379582FD0DA290006039B /* section8.c in Sources */,
+				C3C379592FD0DA290006039B /* tbc_multicomp.c in Sources */,
+				C3C3795A2FD0DA290006039B /* tcs_crunch.c in Sources */,
+				C3C3795B2FD0DA290006039B /* ar.c in Sources */,
+				C3C3795C2FD0DA290006039B /* time_cruncher.c in Sources */,
+				C3C3795D2FD0DA290006039B /* mc_cracken.c in Sources */,
+				C3C3795E2FD0DA290006039B /* xtc.c in Sources */,
+				C3C3795F2FD0DA290006039B /* c64find.c in Sources */,
 				96A9BA880A065642001B5B9B /* babel_handler.c in Sources */,
 				C318F7BF2741C2F6006D626A /* jacl.c in Sources */,
 				96A9BA8A0A065642001B5B9B /* register.c in Sources */,
