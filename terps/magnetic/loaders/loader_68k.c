@@ -452,13 +452,38 @@ static int amiga_name_matches(const char *path)
 	return 0;
 }
 
+/* Finds which game the image in disk is, an image of a disk of the
+   machine, or the tracks of one if tracks is 1 (an .ipf or .stx image).
+   Frees the image if it is none. */
+static const struct amiga_game *open_image(int machine, int tracks,
+	struct ldr_buf *disk, type8 **program)
+{
+	size_t i;
+
+	if (tracks)
+	{
+		if (disk->failed || !ms_disk_files(disk))
+			disk->failed = 1;
+	}
+	else if (machine == ATARI_ST)
+		ldr_disk_unpack_msa(disk);
+	if (!disk->failed &&
+		((machine != AMIGA && is_loose(disk)) || ldr_disk_valid(machine, disk)))
+		for (i = 0; i < amiga_game_count; i++)
+			if (amiga_games[i].machine == machine &&
+				(*program = read_program(disk, &amiga_games[i])))
+				return &amiga_games[i];
+	ldr_buf_free(disk);
+	return 0;
+}
+
 /* Reads the image at path and finds which game it is. */
 static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk,
 	type8 **program)
 {
 	size_t i;
 
-	int machine = -1, valid;
+	int machine = -1;
 	struct stat info;
 
 	for (i = 0; i < KIND_COUNT; i++)
@@ -491,22 +516,8 @@ static const struct amiga_game *open_disk(const char *path, struct ldr_buf *disk
 	else if (is_loose(disk))
 		/* A file that only looks like what is built here. */
 		disk->failed = 1;
-	if (ldr_has_extension(path, "ipf") || ldr_has_extension(path, "stx"))
-	{
-		if (disk->failed || !ms_disk_files(disk))
-			disk->failed = 1;
-	}
-	else if (machine == ATARI_ST)
-		ldr_disk_unpack_msa(disk);
-	valid = !disk->failed &&
-		((machine != AMIGA && is_loose(disk)) || ldr_disk_valid(machine, disk));
-	if (valid)
-		for (i = 0; i < amiga_game_count; i++)
-			if (amiga_games[i].machine == machine &&
-				(*program = read_program(disk, &amiga_games[i])))
-				return &amiga_games[i];
-	ldr_buf_free(disk);
-	return 0;
+	return open_image(machine, ldr_has_extension(path, "ipf") ||
+		ldr_has_extension(path, "stx"), disk, program);
 }
 
 /* The same for a file or a folder: the first image of a folder that is a
@@ -721,4 +732,41 @@ static int amiga_identify(const char *path, char *ifid, size_t ifid_size,
 		g->ifid, g->title, 0);
 }
 
-const struct ms_loader ms_loader_68k = { amiga_name_matches, amiga_load, amiga_identify };
+/* Every game is on one disk. Which machine's it is, is told by what is on
+   it, as a name would tell it: an .ipf or .stx image (an ST's) by its
+   first bytes, the others by which machine's disk it can be read as. */
+static int amiga_image(const type8 *data, size_t size, const char **ifid,
+	const char **title)
+{
+	static const int machines[] = { AMIGA, ATARI_ST, MAC };
+	int tracks = size >= 4 && (!memcmp(data, "CAPS", 4) || !memcmp(data, "RSY", 4));
+	const struct amiga_game *g = 0;
+	size_t i;
+
+	if (size > MAX_DISK_SIZE || (size >= sizeof(loose_mark) &&
+		!memcmp(data, loose_mark, sizeof(loose_mark))))
+		return 0;
+	for (i = 0; i < sizeof(machines) / sizeof(machines[0]) && !g; i++)
+	{
+		struct ldr_buf disk = LDR_BUF_INIT;
+		type8 *program;
+
+		if (tracks && machines[i] != ATARI_ST)
+			continue;
+		ldr_buf_add(&disk, data, (type32)size);
+		if ((g = open_image(machines[i], tracks, &disk, &program)))
+		{
+			free(program);
+			ldr_buf_free(&disk);
+		}
+	}
+	if (!g)
+		return 0;
+	*ifid = g->ifid;
+	*title = g->title;
+	return 1;
+}
+
+const struct ms_loader ms_loader_68k = {
+	amiga_name_matches, amiga_load, amiga_identify, amiga_image
+};

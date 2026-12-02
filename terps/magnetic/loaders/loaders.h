@@ -101,4 +101,14 @@ const type8 *ms_map_table(const type8 *map, type32 map_size, const char *name,
 int ms_identify_original(const char *path, char *ifid, size_t ifid_size,
 	char *game_path, size_t game_path_size, const char **title);
 
+/* Identifies a disk image from its bytes alone, as the Treaty of Babel
+   module does, which isn't told where the file is: an image that holds a
+   whole game by itself. These are the Amiga, Atari ST, Macintosh and
+   Archimedes disks, the Spectrum +3 ones, the Commodore 64 disk of Myth
+   and the Apple II sides of The Pawn and The Guild of Thieves. Sets the
+   IFID and the title, static strings, and returns 1; returns 0 for
+   anything else, one side of a game on several among them. */
+int ms_identify_image(const void *data, size_t size, const char **ifid,
+	const char **title);
+
 #endif

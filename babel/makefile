@@ -52,7 +52,12 @@ vpath %.c ../terps/unquill ../terps/unp64 ../terps/unp64/scanners ../terps/c64di
 c64_objs = c64find${OBJ} c64diskimage${OBJ} unp64${OBJ} 6502_emu${OBJ} exo_util${OBJ} \
 	$(patsubst %.c,%${OBJ},$(notdir $(wildcard ../terps/unp64/scanners/*.c)))
 ${c64_objs}: COMPILER += -I../terps/unp64
-bh_objs = babel_handler${OBJ} register${OBJ} misc${OBJ} md5${OBJ} ${treaty_objs} ${c64_objs}
+# magscrolls.c reads Magnetic Scrolls disk images with the interpreter's
+# loaders, which link the 68000 emulator.
+vpath %.c ../terps/magnetic/loaders ../terps/magnetic/emu
+mag_objs = m68k${OBJ} $(patsubst %.c,%${OBJ},$(notdir $(wildcard ../terps/magnetic/loaders/*.c)))
+${mag_objs} magscrolls${OBJ}: COMPILER += -I../terps/magnetic/emu -I../terps/magnetic/loaders
+bh_objs = babel_handler${OBJ} register${OBJ} misc${OBJ} md5${OBJ} ${treaty_objs} ${c64_objs} ${mag_objs}
 ifiction_objs = ifiction${OBJ} register_ifiction${OBJ}
 babel_functions =  babel_story_functions${OBJ} babel_ifiction_functions${OBJ} babel_multi_functions${OBJ}
 babel_objs = babel${OBJ} $(BABEL_FLIB) $(IFICTION_LIB) $(BABEL_LIB)

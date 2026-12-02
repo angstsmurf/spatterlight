@@ -1117,4 +1117,4 @@ static int mw_identify(const char *path, char *ifid, size_t ifid_size,
 	return ok;
 }
 
-const struct ms_loader ms_loader_mw = { mw_name_matches, mw_load, mw_identify };
+const struct ms_loader ms_loader_mw = { mw_name_matches, mw_load, mw_identify, 0 };

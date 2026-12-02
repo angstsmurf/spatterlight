@@ -709,4 +709,18 @@ static int c64_identify(const char *path, char *ifid, size_t ifid_size,
 	return ok;
 }
 
-const struct ms_loader ms_loader_c64 = { c64_name_matches, c64_load, c64_identify };
+/* Myth is the one game on a single disk. */
+static int c64_image(const type8 *data, size_t size, const char **ifid,
+	const char **title)
+{
+	const struct c64_game *g;
+
+	if ((size != D64_SIZE && size != D64_SIZE_WITH_ERRORS) ||
+		!(g = game_of_image(data)) || g->sides != 1)
+		return 0;
+	*ifid = g->ifid;
+	*title = g->title;
+	return 1;
+}
+
+const struct ms_loader ms_loader_c64 = { c64_name_matches, c64_load, c64_identify, c64_image };

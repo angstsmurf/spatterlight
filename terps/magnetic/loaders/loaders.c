@@ -61,6 +61,17 @@ int ms_identify_original(const char *path, char *ifid, size_t ifid_size,
 	return 0;
 }
 
+int ms_identify_image(const void *data, size_t size, const char **ifid,
+	const char **title)
+{
+	size_t i;
+
+	for (i = 0; i < LOADER_COUNT; i++)
+		if (loaders[i]->image && loaders[i]->image(data, size, ifid, title))
+			return 1;
+	return 0;
+}
+
 void ms_free_loaded_game(struct ms_loaded_game *game)
 {
 	free(game->mag);

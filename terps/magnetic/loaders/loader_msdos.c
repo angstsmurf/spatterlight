@@ -638,4 +638,4 @@ static int msdos_identify(const char *path, char *ifid, size_t ifid_size,
 	return ok;
 }
 
-const struct ms_loader ms_loader_msdos = { msdos_name_matches, msdos_load, msdos_identify };
+const struct ms_loader ms_loader_msdos = { msdos_name_matches, msdos_load, msdos_identify, 0 };

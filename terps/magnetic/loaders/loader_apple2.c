@@ -207,40 +207,39 @@ static type32 bits_to_bytes(const type8 *bits, type32 bit_count, type8 *out, typ
 	return n;
 }
 
-/* Reads a disk image into the 143360 bytes of its sectors. Returns them
-   and the volume number, or 0 if this isn't an image of a disk of 16
-   sector tracks or if sectors of its first tracks can't be read. */
-static type8 *read_image(const char *path, int *volume)
+/* Decodes a disk image of size bytes into the 143360 bytes of its
+   sectors. Returns them and sets the volume number, or returns 0 if this
+   isn't an image of a disk of 16 sector tracks or if sectors of its first
+   tracks can't be read. */
+static type8 *decode_image(const type8 *image, type32 size, int *volume)
 {
-	struct ldr_buf b = LDR_BUF_INIT;
 	type8 *disk = 0, *nib = 0;
 	const type8 *tmap = 0, *trks = 0;
 	type32 track, pos, trks_size = 0, tmap_size = 0;
 	int woz = 0, ok = 1;
 
 	*volume = -1;
-	if (!(ldr_has_extension(path, "woz") || ldr_has_extension(path, "nib")) ||
-		!ldr_read_file(path, 0x200, MAX_IMAGE_SIZE, &b))
+	if (size < 0x200 || size > MAX_IMAGE_SIZE)
 		return 0;
-	if (!memcmp(b.p, "WOZ1\xFF\n\r\n", 8) || !memcmp(b.p, "WOZ2\xFF\n\r\n", 8))
+	if (!memcmp(image, "WOZ1\xFF\n\r\n", 8) || !memcmp(image, "WOZ2\xFF\n\r\n", 8))
 	{
 		/* Chunks: a name, a length, the data. TMAP has, for every
 		   quarter track, the number of its entry in TRKS. */
-		woz = b.p[3] - '0';
-		for (pos = 12; pos + 8 <= b.len;)
+		woz = image[3] - '0';
+		for (pos = 12; pos + 8 <= size;)
 		{
-			type32 length = le32(b.p + pos + 4);
+			type32 length = le32(image + pos + 4);
 
-			if (length > b.len - pos - 8)
+			if (length > size - pos - 8)
 				break;
-			if (!memcmp(b.p + pos, "TMAP", 4))
+			if (!memcmp(image + pos, "TMAP", 4))
 			{
-				tmap = b.p + pos + 8;
+				tmap = image + pos + 8;
 				tmap_size = length;
 			}
-			else if (!memcmp(b.p + pos, "TRKS", 4))
+			else if (!memcmp(image + pos, "TRKS", 4))
 			{
-				trks = b.p + pos + 8;
+				trks = image + pos + 8;
 				trks_size = length;
 			}
 			pos += 8 + length;
@@ -248,7 +247,7 @@ static type8 *read_image(const char *path, int *volume)
 		if (!tmap || !trks || tmap_size < 4 * TRACKS)
 			goto fail;
 	}
-	else if (b.len != NIB_SIZE)
+	else if (size != NIB_SIZE)
 		goto fail;
 	if (!(disk = calloc(1, DISK_SIZE)) || !(nib = malloc(2 * NIB_TRACK + 0x400)))
 		goto fail;
@@ -259,7 +258,7 @@ static type8 *read_image(const char *path, int *volume)
 
 		if (!woz)
 		{
-			memcpy(nib, b.p + track * NIB_TRACK, NIB_TRACK);
+			memcpy(nib, image + track * NIB_TRACK, NIB_TRACK);
 			memcpy(nib + NIB_TRACK, nib, 0x400);
 			len = NIB_TRACK + 0x400;
 		}
@@ -270,9 +269,9 @@ static type8 *read_image(const char *path, int *volume)
 			if (woz == 1)
 			{
 				/* 6646 bytes of bits, then the number used. */
-				start = (type32)(trks - b.p) + entry * 6656;
+				start = (type32)(trks - image) + entry * 6656;
 				ok = (entry + 1) * 6656 <= trks_size;
-				bit_count = ok ? le16(b.p + start + 6648) : 0;
+				bit_count = ok ? le16(image + start + 6648) : 0;
 				ok = ok && bit_count <= 6646 * 8;
 			}
 			else
@@ -282,10 +281,10 @@ static type8 *read_image(const char *path, int *volume)
 				ok = entry < 160 && trks_size >= 160 * 8;
 				start = ok ? 512u * le16(trks + 8 * entry) : 0;
 				bit_count = ok ? le32(trks + 8 * entry + 4) : 0;
-				ok = ok && start < b.len && bit_count <= (b.len - start) * 8;
+				ok = ok && start < size && bit_count <= (size - start) * 8;
 			}
 			if (ok && bit_count)
-				len = bits_to_bytes(b.p + start, bit_count, nib, 2 * NIB_TRACK + 0x400);
+				len = bits_to_bytes(image + start, bit_count, nib, 2 * NIB_TRACK + 0x400);
 		}
 		found = decode_track(nib, len, track, disk + track * SECTORS * SECTOR, volume);
 		/* The games use whole tracks; a disk that hasn't got its
@@ -294,15 +293,28 @@ static type8 *read_image(const char *path, int *volume)
 			ok = 0;
 	}
 	free(nib);
-	ldr_buf_free(&b);
 	if (ok && *volume >= 0)
 		return disk;
 	free(disk);
 	return 0;
 fail:
 	free(disk);
-	ldr_buf_free(&b);
 	return 0;
+}
+
+/* The same for the image in a file. */
+static type8 *read_image(const char *path, int *volume)
+{
+	struct ldr_buf b = LDR_BUF_INIT;
+	type8 *disk;
+
+	*volume = -1;
+	if (!(ldr_has_extension(path, "woz") || ldr_has_extension(path, "nib")) ||
+		!ldr_read_file(path, 0x200, MAX_IMAGE_SIZE, &b))
+		return 0;
+	disk = decode_image(b.p, b.len, volume);
+	ldr_buf_free(&b);
+	return disk;
 }
 
 struct apple_set
@@ -764,4 +776,24 @@ static int apple_identify(const char *path, char *ifid, size_t ifid_size,
 	return ok;
 }
 
-const struct ms_loader ms_loader_apple2 = { apple_name_matches, apple_load, apple_identify };
+/* The Pawn and The Guild of Thieves are played from one side. */
+static int apple_image(const type8 *data, size_t size, const char **ifid,
+	const char **title)
+{
+	const struct apple_game *g = 0;
+	int volume, side = 0;
+	type8 *disk = size <= MAX_IMAGE_SIZE ? decode_image(data, (type32)size, &volume) : 0;
+
+	if (disk)
+		g = game_of_volume(volume, &side);
+	free(disk);
+	if (!g || side != 0 || g->disks + g->extra != 1)
+		return 0;
+	*ifid = g->ifid;
+	*title = g->title;
+	return 1;
+}
+
+const struct ms_loader ms_loader_apple2 = {
+	apple_name_matches, apple_load, apple_identify, apple_image
+};

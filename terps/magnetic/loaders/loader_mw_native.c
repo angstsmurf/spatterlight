@@ -556,5 +556,5 @@ static int mw_amiga_name_matches(const char *path)
 }
 
 const struct ms_loader ms_loader_mw_amiga = {
-	mw_amiga_name_matches, mw_amiga_load, mw_amiga_identify
+	mw_amiga_name_matches, mw_amiga_load, mw_amiga_identify, 0
 };

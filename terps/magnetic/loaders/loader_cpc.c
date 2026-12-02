@@ -713,4 +713,32 @@ static int cpc_identify(const char *path, char *ifid, size_t ifid_size,
 	return ok;
 }
 
-const struct ms_loader ms_loader_cpc = { cpc_name_matches, cpc_load, cpc_identify };
+/* A game is played from one image if its story is all there: a
+   Spectrum +3 disk, or a CPC one with both sides in the image. */
+static int cpc_image(const type8 *data, size_t size, const char **ifid,
+	const char **title)
+{
+	struct cpc_set s;
+	struct ldr_buf mag = LDR_BUF_INIT;
+	char err[1];
+	int ok;
+
+	memset(&s, 0, sizeof(s));
+	if (size < 0x200 || size > MAX_IMAGE_SIZE || !(s.disk[0].image = malloc(size)))
+		return 0;
+	memcpy(s.disk[0].image, data, size);
+	s.disk[0].size = (type32)size;
+	s.disks = 1;
+	ok = map_sectors(&s.disk[0]) && (s.game = game_of_disk(&s.disk[0])) &&
+		build_mag(&s, &mag, err, sizeof(err));
+	if (ok)
+	{
+		*ifid = s.game->ifid;
+		*title = s.game->title;
+	}
+	ldr_buf_free(&mag);
+	free_set(&s);
+	return ok;
+}
+
+const struct ms_loader ms_loader_cpc = { cpc_name_matches, cpc_load, cpc_identify, cpc_image };

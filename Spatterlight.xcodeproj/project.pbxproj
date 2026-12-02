@@ -36,6 +36,27 @@
 		C3C3795D2FD0DA290006039B /* mc_cracken.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4173296E895A006EAF01 /* mc_cracken.c */; };
 		C3C3795E2FD0DA290006039B /* xtc.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF58296C9CA30094DE93 /* xtc.c */; };
 		C3C3795F2FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
+		C3C379602FD0DA290006039B /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
+		C3C379612FD0DA290006039B /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
+		C3C379622FD0DA290006039B /* amiga_music.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001A2 /* amiga_music.c */; };
+		C3C379632FD0DA290006039B /* amiga_title.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C7 /* amiga_title.c */; };
+		C3C379642FD0DA290006039B /* loader_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000116 /* loader_68k.c */; };
+		C3C379652FD0DA290006039B /* loader_68k_games.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C1 /* loader_68k_games.c */; };
+		C3C379662FD0DA290006039B /* loader_apple2.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000102 /* loader_apple2.c */; };
+		C3C379672FD0DA290006039B /* loader_archimedes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000112 /* loader_archimedes.c */; };
+		C3C379682FD0DA290006039B /* loader_atari8.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000F2 /* loader_atari8.c */; };
+		C3C379692FD0DA290006039B /* loader_c64.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000D2 /* loader_c64.c */; };
+		C3C3796A2FD0DA290006039B /* loader_cpc.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000E2 /* loader_cpc.c */; };
+		C3C3796B2FD0DA290006039B /* loader_mapi.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D8 /* loader_mapi.c */; };
+		C3C3796C2FD0DA290006039B /* loader_msdos.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000C2 /* loader_msdos.c */; };
+		C3C3796D2FD0DA290006039B /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
+		C3C3796E2FD0DA290006039B /* loader_mw_native.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001BE /* loader_mw_native.c */; };
+		C3C3796F2FD0DA290006039B /* loader_util.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D5 /* loader_util.c */; };
+		C3C379702FD0DA290006039B /* loaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000B2 /* loaders.c */; };
+		C3C379712FD0DA290006039B /* mac_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000152 /* mac_disk.c */; };
+		C3C379722FD0DA290006039B /* st_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000142 /* st_disk.c */; };
+		C3C379732FD0DA290006039B /* tables.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* tables.c */; };
+		C3C379742FD0DA290006039B /* unpack_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C4 /* unpack_68k.c */; };
 		C3C379422FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
 		040F0D9817CA3BD3B7123771 /* question-script-flow.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7B6D5927FF11BBFF213B0CC9 /* question-script-flow.cc */; };
 		044229B12E3D4E51408AE5C7 /* os_glk_symbols.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 733FF2028F8BEC6069B1D4EC /* os_glk_symbols.cpp */; };
@@ -9209,6 +9230,27 @@
 				C3C3795D2FD0DA290006039B /* mc_cracken.c in Sources */,
 				C3C3795E2FD0DA290006039B /* xtc.c in Sources */,
 				C3C3795F2FD0DA290006039B /* c64find.c in Sources */,
+				C3C379602FD0DA290006039B /* m68k.c in Sources */,
+				C3C379612FD0DA290006039B /* amiga_disk.c in Sources */,
+				C3C379622FD0DA290006039B /* amiga_music.c in Sources */,
+				C3C379632FD0DA290006039B /* amiga_title.c in Sources */,
+				C3C379642FD0DA290006039B /* loader_68k.c in Sources */,
+				C3C379652FD0DA290006039B /* loader_68k_games.c in Sources */,
+				C3C379662FD0DA290006039B /* loader_apple2.c in Sources */,
+				C3C379672FD0DA290006039B /* loader_archimedes.c in Sources */,
+				C3C379682FD0DA290006039B /* loader_atari8.c in Sources */,
+				C3C379692FD0DA290006039B /* loader_c64.c in Sources */,
+				C3C3796A2FD0DA290006039B /* loader_cpc.c in Sources */,
+				C3C3796B2FD0DA290006039B /* loader_mapi.c in Sources */,
+				C3C3796C2FD0DA290006039B /* loader_msdos.c in Sources */,
+				C3C3796D2FD0DA290006039B /* loader_mw.c in Sources */,
+				C3C3796E2FD0DA290006039B /* loader_mw_native.c in Sources */,
+				C3C3796F2FD0DA290006039B /* loader_util.c in Sources */,
+				C3C379702FD0DA290006039B /* loaders.c in Sources */,
+				C3C379712FD0DA290006039B /* mac_disk.c in Sources */,
+				C3C379722FD0DA290006039B /* st_disk.c in Sources */,
+				C3C379732FD0DA290006039B /* tables.c in Sources */,
+				C3C379742FD0DA290006039B /* unpack_68k.c in Sources */,
 				96A9BA880A065642001B5B9B /* babel_handler.c in Sources */,
 				C318F7BF2741C2F6006D626A /* jacl.c in Sources */,
 				96A9BA8A0A065642001B5B9B /* register.c in Sources */,
@@ -11294,6 +11336,10 @@
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS_NOT_USED_IN_PRECOMPS = DEBUG;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/terps/magnetic/emu",
+					"$(SRCROOT)/terps/magnetic/loaders",
+				);
 				INSTALL_PATH = /usr/local/lib;
 				PRODUCT_NAME = babel;
 				SKIP_INSTALL = YES;
@@ -11310,6 +11356,10 @@
 				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
 				GCC_OPTIMIZATION_LEVEL = 3;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/terps/magnetic/emu",
+					"$(SRCROOT)/terps/magnetic/loaders",
+				);
 				INSTALL_PATH = /usr/local/lib;
 				PRODUCT_NAME = babel;
 				SKIP_INSTALL = YES;

@@ -238,23 +238,14 @@ static void scan_directory(struct arc_disk *d, type32 indicator, const char *nam
 		}
 }
 
-/* Reads a disk image and finds the game on it. The new map, of the E
+/* Finds the game on the disk image in d->image, the rest of d being
+   clear, and frees the image if there is none. The new map, of the E
    format, begins with a record of the disk's shape and has "Nick"
    directories, the root's at 0x800; a disk with the old map and "Hugo"
    directories has its root at 0x400. Returns 0 if there is no game. */
-static int open_disk(const char *path, struct arc_disk *d)
+static int open_image(struct arc_disk *d)
 {
-	FILE *f;
-	long size;
-
-	memset(d, 0, sizeof(*d));
-	if (!ldr_has_extension(path, "adf") || !(f = fopen(path, "rb")))
-		return 0;
-	fseek(f, 0, SEEK_END);
-	size = ftell(f);
-	fclose(f);
-	if (size < MIN_IMAGE_SIZE || size > DISK_SIZE || !ldr_append_file(&d->image, path) ||
-		d->image.len < MIN_IMAGE_SIZE)
+	if (d->image.failed || d->image.len < MIN_IMAGE_SIZE || d->image.len > DISK_SIZE)
 		goto fail;
 	if (!memcmp(d->image.p + 0x401, "Hugo", 4))
 		scan_directory(d, 0x400 >> 8, "$", 0);
@@ -276,6 +267,26 @@ static int open_disk(const char *path, struct arc_disk *d)
 fail:
 	ldr_buf_free(&d->image);
 	return 0;
+}
+
+/* The same for the image in a file. */
+static int open_disk(const char *path, struct arc_disk *d)
+{
+	FILE *f;
+	long size;
+
+	memset(d, 0, sizeof(*d));
+	if (!ldr_has_extension(path, "adf") || !(f = fopen(path, "rb")))
+		return 0;
+	fseek(f, 0, SEEK_END);
+	size = ftell(f);
+	fclose(f);
+	if (size < MIN_IMAGE_SIZE || size > DISK_SIZE || !ldr_append_file(&d->image, path))
+	{
+		ldr_buf_free(&d->image);
+		return 0;
+	}
+	return open_image(d);
 }
 
 /* Finds the game of path: an .adf file, or a folder with one. */
@@ -478,4 +489,24 @@ static int arc_identify(const char *path, char *ifid, size_t ifid_size,
 	return ok;
 }
 
-const struct ms_loader ms_loader_archimedes = { arc_name_matches, arc_load, arc_identify };
+/* Every game is on one disk. */
+static int arc_image(const type8 *data, size_t size, const char **ifid,
+	const char **title)
+{
+	struct arc_disk d;
+
+	memset(&d, 0, sizeof(d));
+	if (size < MIN_IMAGE_SIZE || size > DISK_SIZE)
+		return 0;
+	ldr_buf_add(&d.image, data, (type32)size);
+	if (!open_image(&d))
+		return 0;
+	*ifid = d.game->ifid;
+	*title = d.game->title;
+	ldr_buf_free(&d.image);
+	return 1;
+}
+
+const struct ms_loader ms_loader_archimedes = {
+	arc_name_matches, arc_load, arc_identify, arc_image
+};

@@ -217,6 +217,8 @@ void ldr_descramble(const type8 *in, type8 *out, type32 size, type32 number);
  * load, identify: as ms_load_original() and ms_identify_original(), but
  * they return -1, leaving err alone, when path (a file or a folder) holds
  * nothing of this kind, so that the next loader gets a try.
+ * image: as ms_identify_image(), for this kind; 0 for a kind no game
+ * of which is on a single image.
  */
 struct ms_loader
 {
@@ -225,6 +227,8 @@ struct ms_loader
 		char *err, size_t err_size);
 	int (*identify)(const char *path, char *ifid, size_t ifid_size,
 		char *game_path, size_t game_path_size, const char **title);
+	int (*image)(const type8 *data, size_t size, const char **ifid,
+		const char **title);
 };
 
 extern const struct ms_loader ms_loader_mw;

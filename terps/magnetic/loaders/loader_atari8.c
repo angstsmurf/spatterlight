@@ -614,4 +614,4 @@ static int atari_identify(const char *path, char *ifid, size_t ifid_size,
 	return ok;
 }
 
-const struct ms_loader ms_loader_atari8 = { atari_name_matches, atari_load, atari_identify };
+const struct ms_loader ms_loader_atari8 = { atari_name_matches, atari_load, atari_identify, 0 };
