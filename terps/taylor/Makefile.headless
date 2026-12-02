@@ -27,7 +27,6 @@ UNP64_DIR    := ../unp64
 OBJDIR       := headless_obj
 
 CC  ?= clang
-CXX ?= clang++
 
 # -I$(PROBE_DIR) comes first so glkimp.h resolves to the probe's stand-in, and
 # -I$(CHEAPGLK_DIR) before the rest so glk.h is CheapGlk's.
@@ -37,7 +36,8 @@ DEPFLAGS   := -MMD -MP
 BASEFLAGS  := -O0 -g -Wall -Wno-unknown-pragmas -Wno-unused-function \
               $(COMMON_INC) $(DEPFLAGS) -include stddef.h -DSPATTERLIGHT
 CFLAGS     := $(BASEFLAGS) -include image_glk.h
-CXXFLAGS   := -O0 -g -std=c++17 -w -I$(UNP64_DIR) $(DEPFLAGS)
+# unp64 is built without the probe's Glk renames and warnings.
+UNP64_CFLAGS := -O0 -g -w -I$(UNP64_DIR) $(DEPFLAGS)
 
 SRCS := $(wildcard *.c) test/image_probe.c \
         $(wildcard $(COMMON_DIR)/*.c) \
@@ -45,11 +45,11 @@ SRCS := $(wildcard *.c) test/image_probe.c \
         $(ZXSCREEN_DIR)/zx_title.c \
         $(wildcard $(Z80_DIR)/*.c) \
         $(C64DISK_DIR)/c64diskimage.c
-UNP64_SRCS := $(wildcard $(UNP64_DIR)/*.cpp) $(wildcard $(UNP64_DIR)/scanners/*.cpp)
+UNP64_SRCS := $(wildcard $(UNP64_DIR)/*.c) $(wildcard $(UNP64_DIR)/scanners/*.c)
+UNP64_OBJS := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(UNP64_SRCS)))
 
 PROBE_OBJS := $(OBJDIR)/image_glk.o $(OBJDIR)/fake_glk_window.o
-OBJS := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRCS))) $(PROBE_OBJS) \
-        $(patsubst %.cpp,$(OBJDIR)/%.o,$(notdir $(UNP64_SRCS)))
+OBJS := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRCS))) $(PROBE_OBJS) $(UNP64_OBJS)
 VPATH := .:test:$(PROBE_DIR):$(COMMON_DIR):$(GRAPHICS_DIR):$(ZXSCREEN_DIR):$(Z80_DIR):$(C64DISK_DIR):$(UNP64_DIR):$(UNP64_DIR)/scanners
 
 # CheapGlk without its main.o: the probe has its own main().
@@ -59,7 +59,7 @@ CHEAPGLK_OBJS := $(addprefix $(CHEAPGLK_DIR)/,cgblorb.o cgdate.o cgfref.o cggest
                  gi_blorb.o gi_debug.o gi_dispa.o)
 
 taylor_image_probe: $(OBJS) $(CHEAPGLK_LIB)
-	$(CXX) $(LDFLAGS) -o $@ $(OBJS) $(CHEAPGLK_OBJS) -lz
+	$(CC) $(LDFLAGS) -o $@ $(OBJS) $(CHEAPGLK_OBJS) -lz
 
 $(CHEAPGLK_LIB):
 	$(MAKE) -C $(CHEAPGLK_DIR)
@@ -70,8 +70,8 @@ $(OBJDIR):
 $(OBJDIR)/%.o: %.c | $(OBJDIR)
 	$(CC) $(CFLAGS) -c $< -o $@
 
-$(OBJDIR)/%.o: %.cpp | $(OBJDIR)
-	$(CXX) $(CXXFLAGS) -c $< -o $@
+$(UNP64_OBJS): $(OBJDIR)/%.o: %.c | $(OBJDIR)
+	$(CC) $(UNP64_CFLAGS) -c $< -o $@
 
 # The window layer itself calls the real Glk, so it is built without the
 # renames.
@@ -96,11 +96,10 @@ mamecheck: taylor_image_probe
 #   printf '\n\n\nlook\n' | ./taylor_hl /path/to/rebelplanet.z80
 TEXT_OBJDIR := headless_text_obj
 TEXT_SRCS   := $(filter-out test/image_probe.c,$(SRCS)) $(PROBE_DIR)/text_main.c
-TEXT_OBJS   := $(patsubst %.c,$(TEXT_OBJDIR)/%.o,$(notdir $(TEXT_SRCS))) \
-               $(patsubst %.cpp,$(OBJDIR)/%.o,$(notdir $(UNP64_SRCS)))
+TEXT_OBJS   := $(patsubst %.c,$(TEXT_OBJDIR)/%.o,$(notdir $(TEXT_SRCS))) $(UNP64_OBJS)
 
 taylor_hl: $(TEXT_OBJS) $(CHEAPGLK_LIB)
-	$(CXX) $(LDFLAGS) -o $@ $(TEXT_OBJS) $(CHEAPGLK_OBJS) -lz
+	$(CC) $(LDFLAGS) -o $@ $(TEXT_OBJS) $(CHEAPGLK_OBJS) -lz
 
 $(TEXT_OBJDIR):
 	mkdir -p $(TEXT_OBJDIR)

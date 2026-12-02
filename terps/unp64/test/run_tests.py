@@ -10,8 +10,8 @@
                                 again, until that fails) gives what calling
                                 unp64() again on its own output gives
 
-A sample is one program that unp64() was handed while the Scott and Taylor
-test suites loaded their C64 images (capture.sh), with the switches it was
+A sample is one program that unp64() was handed while the Scott, Taylor and
+UnQuill test suites loaded their C64 images (capture.sh), with the switches it was
 handed with: samples/<id>.prg and samples/<id>.sw. expected.tsv has one row per
 sample: what it unpacks to (length and SHA-256), or that unp64() fails on it,
 which is how the callers find out that they have peeled off the last layer.

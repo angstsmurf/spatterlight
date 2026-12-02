@@ -85,9 +85,8 @@ the bottom window at three rows, so there the description loses its last lines.
 
 ## Decided against
 
-- **`exo_util.h` using `byteorder.h`:** unp64 is C++, where its plain `inline` is
-  fine, and it would tie the self-contained unp64 test and fork builds to this
-  directory.
+- **`exo_util.h` using `byteorder.h`:** its `static inline` readers work, and
+  it would tie the self-contained unp64 test and fork builds to this directory.
 - **`ReadLE` in decompressz80, `GetWord` in ti994a:** local and working; nothing
   is gained by moving them.
 - **Merging Glulxe's RNG:** it tracks upstream.

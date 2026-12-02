@@ -2,16 +2,16 @@
  *
  * Copyright (c) 2002 - 2023 Magnus Lind
  * Modifications for UNP64: iAN CooG and Petter Sjölund
- * C++ version based on code adapted to ScummVM by Avijeet Maurya
+ * Based on code adapted to ScummVM by Avijeet Maurya
  *
  * Distributed under the zlib License by kind permission of the original
  * authors Magnus Lind and iAN CooG. The notice is in the file LICENSE in
  * this directory (terps/unp64), which has to go wherever this file goes.
  */
 
-#include "6502_emu.h"
+#include <stddef.h>
 
-namespace Unp64 {
+#include "6502_emu.h"
 
 #define FLAG_N 128
 #define FLAG_V 64
@@ -20,32 +20,32 @@ namespace Unp64 {
 #define FLAG_Z 2
 #define FLAG_C 1
 
-struct ArgEa {
+typedef struct ArgEa {
 	uint16_t _value;
-};
-struct ArgRelative {
+} ArgEa;
+typedef struct ArgRelative {
 	int8_t _value;
-};
-struct ArgImmediate {
+} ArgRelative;
+typedef struct ArgImmediate {
 	uint8_t _value;
-};
+} ArgImmediate;
 
-union InstArg {
+typedef union InstArg {
 	ArgEa _ea;
 	ArgRelative _rel;
 	ArgImmediate _imm;
-};
+} InstArg;
 
 typedef void op_f(CpuCtx *r, int mode, InstArg *arg);
 typedef int mode_f(CpuCtx *r, InstArg *arg);
 
 /* One row of the opcode table. `_op` is null for the opcodes that are not
  * implemented. */
-struct InstInfo {
+typedef struct InstInfo {
 	op_f *_op;
 	mode_f *_mode;
 	uint8_t _cycles;
-};
+} InstInfo;
 
 #define MODE_IMMEDIATE 0
 #define MODE_ZERO_PAGE 1
@@ -614,7 +614,7 @@ static void op_lxa(CpuCtx *r, int mode, InstArg *arg) {
 /* An opcode with no handler: the JAMs, and the unstable undocumented ones
  * that no depacker was seen to use ($6b ARR among them). nextInst reports
  * them as the end of the run. */
-#define NULL_OP { nullptr, nullptr, 0 }
+#define NULL_OP { NULL, NULL, 0 }
 
 static const InstInfo g_ops[256] = {
 	/* 0x00 */
@@ -1042,20 +1042,16 @@ static bool interceptIORead(CpuCtx *r, int opCode, const InstArg *arg) {
 	case 0xcd:
 	case 0xec:
 	case 0xcc: {
-		auto regForCompare = [&]() {
-			if (opCode == 0xec) return r->_x;
-			if (opCode == 0xcc) return r->_y;
-			return r->_a;
-		};
+		const uint8_t regForCompare = opCode == 0xec ? r->_x : opCode == 0xcc ? r->_y : r->_a;
 		if (isRaster) {
 			r->_cycles += cycles;
-			subtract(r, 1, regForCompare(), r->_d011[ea - 0xd011]);
+			subtract(r, 1, regForCompare, r->_d011[ea - 0xd011]);
 			return true;
 		}
 		if (isCia1Port) {
 			r->_cycles += cycles;
 			int bt = (ea == 0xdc00) ? flipfire(r) : flipspace(r);
-			subtract(r, 1, regForCompare(), bt);
+			subtract(r, 1, regForCompare, bt);
 			return true;
 		}
 		return false;
@@ -1090,10 +1086,10 @@ bool nextInst(CpuCtx *r) {
 	/* Zeroed: the implied, accumulator, immediate and relative modes fill
 	 * at most one byte of the union, and the I/O-page test below reads
 	 * _ea._value whatever the mode. */
-	InstArg arg[1] = {};
+	InstArg arg[1] = {0};
 	int opCode = r->_mem[r->_pc];
 	const InstInfo *info = g_ops + opCode;
-	if (info->_op == nullptr) {
+	if (info->_op == NULL) {
 		return true; /* unimplemented / illegal opcode */
 	}
 	int mode = info->_mode(r, arg);
@@ -1117,5 +1113,3 @@ bool nextInst(CpuCtx *r) {
 	r->_cycles += info->_cycles;
 	return opCode == 0; /* BRK: depacker off the rails, stop. */
 }
-
-} // End of namespace Unp64

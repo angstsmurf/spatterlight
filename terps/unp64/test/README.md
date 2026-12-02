@@ -2,13 +2,13 @@
 
 unp64 identifies a packed Commodore 64 program, runs its depacker in a 6502
 emulator and returns what the depacker left in memory. These tests check that
-it still returns the same bytes for every packed program the Scott and Taylor
-interpreters hand it.
+it still returns the same bytes for every packed program the Scott, Taylor
+and UnQuill interpreters hand it.
 
     make check      unit tests, every sample against expected.tsv, and -c
     make bless      rewrite expected.tsv from what the samples unpack to now
     make trace      one line per sample: a hash of every emulated CPU step
-    make capture    collect the samples (needs the Scott and Taylor images)
+    make capture    collect the samples (needs the Scott, Taylor and UnQuill games)
     make clean
 
 ## Samples
@@ -23,11 +23,12 @@ Rows of `expected.tsv` whose sample is missing are skipped: on a bare checkout
 `make check` runs the unit tests and passes without unpacking anything.
 
 `make capture` (capture.sh) collects them. It builds the format probe of
-`terps/scott` and the image probe of `terps/taylor` with `capture_unp64.cpp`
-in the place of `unp64.cpp`, which saves every input before unpacking it, and
-runs both suites. That needs the game images those suites use, which are not
-in the repository either. The two probes are rebuilt without the capture
-afterwards.
+`terps/scott` and the image probe of `terps/taylor` with `capture_unp64.c`
+in the place of `unp64.c`, which saves every input before unpacking it, and
+runs both suites. Then it links `unquill_cli` the same way and loads every C64
+tape and disk image under `terps/unquill/test/games`. That needs the game
+images those suites use, which are not in the repository either. The two
+probes are rebuilt without the capture afterwards.
 
 A packed game is often packed more than once. The callers call `unp64()` on
 its own output until it fails, so every layer is a sample of its own, and the
@@ -103,14 +104,14 @@ bug:
   of `scnFinalSuperComp` is reached only by `run_tests.py --chain`, which
   drives it from outside.
 * The write intercept for the I/O page (`isAbsoluteWriteOpcode` in
-  `6502_emu.cpp`) recognises `STA (zp),y` but not `STA (zp,x)`, `SAX` or the
+  `6502_emu.c`) recognises `STA (zp),y` but not `STA (zp,x)`, `SAX` or the
   read-modify-write illegals, so a depacker using those writes straight into
   $D000 RAM instead of having the store dropped. No sample does. Driving the
   list from the opcode table would close the gap but changes which stores
   are suppressed, so it needs a sample that shows the difference first.
 * The scanners patch the program in memory in some 68 places (rewriting a
   SYS line, planting a trampoline, disabling a raster wait), and only
-  `final_super_comp.cpp` says why. The others are what the depacker's
+  `final_super_comp.c` says why. The others are what the depacker's
   original code would have needed from I/O, the KERNAL or the raster that
   the emulator does not provide. When a scanner is touched for another
   reason, say so next to the patch.
@@ -132,7 +133,7 @@ bug:
   `emulateUntilReturn` further than `bankBits()` and `stubKernalState()`.
   Phase 1 stubs before the step and phase 2 after it, with different sets of
   entry points, so a shared function would be mostly parameters.
-* Splitting `cruel.cpp` and `intros.cpp` the way `time_cruncher.cpp` was
+* Splitting `cruel.c` and `intros.c` the way `time_cruncher.c` was
   split into `tryTimeCruncher4/5/3/Clones`. At 350 and 429 lines they do not
   need it.
 * Making `UnpStr` a class with accessors. The scanners write its fields

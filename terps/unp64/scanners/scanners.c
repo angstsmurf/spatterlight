@@ -4,7 +4,7 @@
  *
  * (C) 2008-2022 iAN CooG/HVSC Crew^C64Intros
  * Copyright (c) 2002 - 2023 Magnus Lind
- * C++ version based on code adapted to ScummVM by Avijeet Maurya
+ * Based on code adapted to ScummVM by Avijeet Maurya
  *
  * Distributed under the zlib License by kind permission of the original
  * authors Magnus Lind and iAN CooG. The notice is in the file LICENSE in
@@ -12,8 +12,6 @@
  */
 
 #include "unp64.h"
-
-namespace Unp64 {
 
 void scnAbuzeCrunch(UnpStr *unp);
 void scnActionPacker(UnpStr *unp);
@@ -73,11 +71,9 @@ static const Scnptr kScanners[] = {
 };
 
 void scanners(UnpStr *unp) {
-	for (Scnptr scan : kScanners) {
-		scan(unp);
+	for (size_t i = 0; i < sizeof kScanners / sizeof kScanners[0]; i++) {
+		kScanners[i](unp);
 		if (unp->_idFlag)
 			break;
 	}
 }
-
-} // End of namespace Unp64

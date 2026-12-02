@@ -7,12 +7,13 @@ UNP64 - generic Commodore 64 prg unpacker
 (C) 2008-2022 iAN CooG/HVSC Crew^C64Intros
 original source and idea: testrun.c, taken from exo20b7
 
-The 6502 emulator (6502_emu.cpp, 6502_emu.h) and the PRG loader and BASIC SYS
-line parser (exo_util.cpp, exo_util.h) are code from Exomizer by Magnus Lind,
+The 6502 emulator (6502_emu.c, 6502_emu.h) and the PRG loader and BASIC SYS
+line parser (exo_util.c, exo_util.h) are code from Exomizer by Magnus Lind,
 with modifications for UNP64 by iAN CooG and Petter Sjölund.
 
-The C++ version is based on code adapted to ScummVM by Avijeet Maurya.
-This is an altered version of that source and of the original software.
+This version is based on the C++ code adapted to ScummVM by Avijeet Maurya,
+rewritten in C. This is an altered version of that source and of the
+original software.
 
 Follows original disclaimer
 

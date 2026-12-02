@@ -4,7 +4,7 @@
  *
  * (C) 2008-2022 iAN CooG/HVSC Crew^C64Intros
  * Copyright (c) 2002 - 2023 Magnus Lind
- * C++ version based on code adapted to ScummVM by Avijeet Maurya
+ * Based on code adapted to ScummVM by Avijeet Maurya
  *
  * Distributed under the zlib License by kind permission of the original
  * authors Magnus Lind and iAN CooG. The notice is in the file LICENSE in
@@ -12,8 +12,6 @@
  */
 
 #include "scanners.h"
-
-namespace Unp64 {
 
 /* TimeCruncher 4.0 to 4.4 and the headers put in front of 4.2 */
 static bool tryTimeCruncher4(UnpStr *unp, uint8_t *mem) {
@@ -903,5 +901,3 @@ void scnTimeCruncher(UnpStr *unp) {
 		return;
 	tryTimeCruncherClones(unp, mem);
 }
-
-} // End of namespace Unp64

@@ -4,7 +4,7 @@
  *
  * (C) 2008-2022 iAN CooG/HVSC Crew^C64Intros
  * Copyright (c) 2002 - 2023 Magnus Lind
- * C++ version based on code adapted to ScummVM by Avijeet Maurya
+ * Based on code adapted to ScummVM by Avijeet Maurya
  *
  * Distributed under the zlib License by kind permission of the original
  * authors Magnus Lind and iAN CooG. The notice is in the file LICENSE in
@@ -14,17 +14,22 @@
 #ifndef UNP64_H
 #define UNP64_H
 
-#include <cstddef>
-#include <cstdint>
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
 
-namespace Unp64 {
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 struct LoadInfo;
 
 /* C64 addresses that the scanners need as well as the driver. */
-constexpr int kZpVarTab = 0x2d;  /* start of BASIC variables = end of program */
-constexpr int kBasicStart = 0x801;  /* where a BASIC program loads */
-constexpr int kBasicRun = 0xa7ae; /* the interpreter loop: RUN the program */
+enum {
+	kZpVarTab = 0x2d,   /* start of BASIC variables = end of program */
+	kBasicStart = 0x801, /* where a BASIC program loads */
+	kBasicRun = 0xa7ae   /* the interpreter loop: RUN the program */
+};
 
 /* The state of one unpacking pass: what the scanners found out about the
  * packer, what the switches asked for, and what the driver tracks while the
@@ -53,7 +58,7 @@ constexpr int kBasicRun = 0xa7ae; /* the interpreter loop: RUN the program */
  *    the output run through the scanners again.
  *  - Do not test _idFlag for anything else than that, and do not use it as
  *    scratch. */
-struct UnpStr {
+typedef struct UnpStr {
 	int _idFlag;          /* flag, 1=packer identified: stop scanning */
 	int _forced;          /* forced entry point */
 	int _strMem;          /* start of unpacked memory */
@@ -81,8 +86,8 @@ struct UnpStr {
 	unsigned int _strAdC;	/* add fixed values and/or registers AXY to Start memory address */
 	unsigned int _filler;	/* Memory filler byte*/
 	unsigned char *_mem;    /* pointer to the memory array */
-	LoadInfo *_info; /* pointer to the loaded prg info struct */
-};
+	struct LoadInfo *_info; /* pointer to the loaded prg info struct */
+} UnpStr;
 
 #define EA_USE_A 0x01000000
 #define EA_USE_X 0x00100000
@@ -100,8 +105,10 @@ void scanners(UnpStr *);
  *                        fails rather than overrun it (the biggest possible
  *                        output is 65536 bytes)
  */
-bool unp64cpp(const uint8_t *compressed, size_t length, uint8_t *destinationBuffer, size_t destBufferCapacity, size_t *finalLength, const char *switches);
+bool unp64WithCapacity(const uint8_t *compressed, size_t length, uint8_t *destinationBuffer, size_t destBufferCapacity, size_t *finalLength, const char *switches);
 
-} // End of namespace Unp64
+#ifdef __cplusplus
+}
+#endif
 
 #endif

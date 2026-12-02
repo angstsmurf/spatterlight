@@ -11,8 +11,6 @@
 #include "exo_util.h"
 #include "unp64_interface.h"
 
-using namespace Unp64;
-
 static int g_failed = 0;
 
 #define CHECK(cond) \

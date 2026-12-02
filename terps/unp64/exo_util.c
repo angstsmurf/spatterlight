@@ -1,29 +1,28 @@
 /* Code from Exomizer.
  *
  * Copyright (c) 2002 - 2023 Magnus Lind
- * C++ version based on code adapted to ScummVM by Avijeet Maurya
+ * Based on code adapted to ScummVM by Avijeet Maurya
  *
  * Distributed under the zlib License by kind permission of the original
  * author Magnus Lind. The notice is in the file LICENSE in this directory
  * (terps/unp64), which has to go wherever this file goes.
  */
 
-#include <algorithm>
-#include <cerrno>
-#include <climits>
-#include <cstdlib>
-#include <cstring>
+#include <errno.h>
+#include <limits.h>
+#include <stdlib.h>
+#include <string.h>
 #include "exo_util.h"
 
-namespace Unp64 {
-
 /* BASIC token codes used by findSys. */
-static const uint8_t TOK_SYS   = 0x9E;
-static const uint8_t TOK_PLUS  = 0xAA;
-static const uint8_t TOK_MINUS = 0xAB;
-static const uint8_t TOK_MUL   = 0xAC;
-static const uint8_t TOK_DIV   = 0xAD;
-static const uint8_t TOK_POW   = 0xAE;
+enum {
+	TOK_SYS   = 0x9E,
+	TOK_PLUS  = 0xAA,
+	TOK_MINUS = 0xAB,
+	TOK_MUL   = 0xAC,
+	TOK_DIV   = 0xAD,
+	TOK_POW   = 0xAE
+};
 /* PETSCII digit-character mask: ('0'..'9') & 0x30 == 0x30. */
 static const uint8_t ASCII_DIGIT_MASK = 0x30;
 /* Defensive cap on how far past the line start we scan. */
@@ -43,7 +42,7 @@ static const int FIND_SYS_SCAN_LIMIT = 1000;
  * `bufsize` bounds the scan so a malformed PRG without a line terminator
  * can't walk off the end of the buffer. */
 int findSys(const uint8_t *buf, size_t bufsize) {
-	if (buf == nullptr || bufsize < 4)
+	if (buf == NULL || bufsize < 4)
 		return -1;
 
 	/* Skip link and line number. */
@@ -129,7 +128,9 @@ int findSys(const uint8_t *buf, size_t bufsize) {
  * `_end`, `_run`, and the BASIC-variable-start hint that BASIC sets
  * after a LOAD when the program lands at TXTTAB. */
 static void loadPrgData(uint8_t *mem, const uint8_t *data, size_t dataLength, LoadInfo *info) {
-	int len = std::min(65536 - info->_start, static_cast<int>(dataLength));
+	int len = 65536 - info->_start;
+	if ((size_t)len > dataLength)
+		len = (int)dataLength;
 	memcpy(mem + info->_start, data, (size_t)len);
 
 	info->_end = info->_start + len;
@@ -144,7 +145,7 @@ static void loadPrgData(uint8_t *mem, const uint8_t *data, size_t dataLength, Lo
  * address header) into the emulated address space. Returns false, and
  * leaves `mem` and `info` alone, if the file is too short to have one. */
 bool loadData(const uint8_t *data, size_t dataLength, uint8_t *mem, LoadInfo *info) {
-	if (data == nullptr || dataLength < 2)
+	if (data == NULL || dataLength < 2)
 		return false; /* no room for the load address */
 
 	info->_start = READ_LE_UINT16(data);
@@ -165,7 +166,7 @@ bool loadData(const uint8_t *data, size_t dataLength, uint8_t *mem, LoadInfo *in
  * Base 10 is fixed (rather than strtol's base-0 auto-detect) for the
  * no-prefix path so a leading zero like `-e040` parses as 40, not 32. */
 bool strToInt(const char *str, int *value) {
-	if (str == nullptr || *str == '\0')
+	if (str == NULL || *str == '\0')
 		return false;
 
 	int base = 10;
@@ -188,9 +189,7 @@ bool strToInt(const char *str, int *value) {
 	if (errno == ERANGE || lval > INT_MAX || lval < INT_MIN)
 		return false; /* value won't fit in int */
 
-	if (value != nullptr)
-		*value = static_cast<int>(lval);
+	if (value != NULL)
+		*value = (int)lval;
 	return true;
 }
-
-} // End of namespace Unp64

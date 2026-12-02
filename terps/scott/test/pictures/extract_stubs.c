@@ -7,7 +7,7 @@
 
 /* Link-time stubs for the headless image-blob dumper (extract_images.c).
    The dumper runs only DetectGame's data-loading path; the C64 decrunch
-   subsystem (C++ unp64) and all the Glk/glkimp rendering + UI live behind
+   subsystem (unp64) and all the Glk/glkimp rendering + UI live behind
    these stubs and are never reached while extracting image blobs. Real Glk is
    provided by cheapglk; only the glkimp-specific extras are stubbed here. */
 
@@ -21,7 +21,7 @@
 #include "detect_game.h"
 #include "taylordraw.h"
 
-/* --- C64 detection (pulls in the C++ unp64 depacker) — not needed here -------
+/* --- C64 detection (pulls in the unp64 depacker) — not needed here -------
    The C64-blob dumper (extract_images_c64) links the real DetectC64 + decrunch
    pipeline, so it builds this file with -DSAGA_REAL_C64_DECRUNCH to drop the
    stub. Every other dumper (extract_images / zxextract / titest) takes the

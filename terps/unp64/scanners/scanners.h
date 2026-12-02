@@ -4,7 +4,7 @@
  *
  * (C) 2008-2022 iAN CooG/HVSC Crew^C64Intros
  * Copyright (c) 2002 - 2023 Magnus Lind
- * C++ version based on code adapted to ScummVM by Avijeet Maurya
+ * Based on code adapted to ScummVM by Avijeet Maurya
  *
  * Distributed under the zlib License by kind permission of the original
  * authors Magnus Lind and iAN CooG. The notice is in the file LICENSE in
@@ -17,7 +17,9 @@
 #include "exo_util.h"
 #include "unp64.h"
 
-namespace Unp64 {
+#ifdef __cplusplus
+extern "C" {
+#endif
 
 /* One scanner per packer family. Each looks at the loaded program in
  * unp->_mem for the depacker stubs it knows; the protocol they follow is
@@ -48,7 +50,7 @@ void scnXTC(UnpStr *unp);
 
 /* Start the emulation at `entry`, unless the program has a BASIC SYS line,
  * in which case the SYS knows better. */
-inline void forceEntryIfNoSys(UnpStr *unp, int entry) {
+static inline void forceEntryIfNoSys(UnpStr *unp, int entry) {
 	if (unp->_info->_run == -1)
 		unp->_forced = entry;
 }
@@ -57,7 +59,7 @@ inline void forceEntryIfNoSys(UnpStr *unp, int entry) {
  * jumps to the interpreter loop to RUN what it has moved back to $0801,
  * having set the end-of-program pointer at $2d. `exactReturn` if only a
  * jump to exactly that address counts as being done. */
-inline void setBasicReturn(UnpStr *unp, bool exactReturn) {
+static inline void setBasicReturn(UnpStr *unp, bool exactReturn) {
 	unp->_retAdr = kBasicRun;
 	if (exactReturn)
 		unp->_rtAFrc = 1;
@@ -65,6 +67,8 @@ inline void setBasicReturn(UnpStr *unp, bool exactReturn) {
 	unp->_endAdr = kZpVarTab;
 }
 
-} // End of namespace Unp64
+#ifdef __cplusplus
+}
+#endif
 
 #endif

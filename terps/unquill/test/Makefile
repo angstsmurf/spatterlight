@@ -27,9 +27,7 @@
 # project.
 
 CC     ?= cc
-CXX    ?= c++
 CFLAGS ?= -O2 -g
-CXXFLAGS ?= -O2 -std=c++17 -w
 
 TERPS := ../..
 INC := -I.. -I$(TERPS)/../glkimp -I$(TERPS)/decompressz80 -I$(TERPS)/unp64 \
@@ -41,25 +39,20 @@ SRC := ../unquill.c ../load.c ../screen.c ../font.c ../glyphs.c ../output.c \
 	../vises.c
 LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
 	$(TERPS)/common_zxscreen/zx_title.c $(TERPS)/common_utils/randomness.c \
-	$(TERPS)/c64diskimage/c64diskimage.c
-CXXSRC := $(wildcard $(TERPS)/unp64/*.cpp) $(wildcard $(TERPS)/unp64/scanners/*.cpp)
+	$(TERPS)/c64diskimage/c64diskimage.c \
+	$(wildcard $(TERPS)/unp64/*.c) $(wildcard $(TERPS)/unp64/scanners/*.c)
 
 OBJDIR := obj
-OBJ := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRC) $(LIBSRC) ../cli_glk.c)) \
-	$(patsubst %.cpp,$(OBJDIR)/%.o,$(notdir $(CXXSRC)))
+OBJ := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRC) $(LIBSRC) ../cli_glk.c))
 
 vpath %.c .. $(TERPS)/decompressz80 $(TERPS)/common_zxscreen $(TERPS)/common_utils \
-	$(TERPS)/c64diskimage
-vpath %.cpp $(TERPS)/unp64 $(TERPS)/unp64/scanners
+	$(TERPS)/c64diskimage $(TERPS)/unp64 $(TERPS)/unp64/scanners
 
 unquill_cli: $(OBJ)
-	$(CXX) -o $@ $(OBJ)
+	$(CC) -o $@ $(OBJ)
 
 $(OBJDIR)/%.o: %.c | $(OBJDIR)
 	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<
-
-$(OBJDIR)/%.o: %.cpp | $(OBJDIR)
-	$(CXX) -I$(TERPS)/unp64 $(CXXFLAGS) -c -o $@ $<
 
 $(OBJDIR):
 	mkdir -p $@

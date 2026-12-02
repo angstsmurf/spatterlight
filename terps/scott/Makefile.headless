@@ -32,12 +32,9 @@ ZXSCREEN_DIR := ../common_zxscreen
 BIN          := build
 OBJDIR       := $(BIN)/obj
 
-# make predefines CC and CXX, so "?=" would never take effect.
+# make predefines CC, so "?=" would never take effect.
 ifeq ($(origin CC),default)
 CC := clang
-endif
-ifeq ($(origin CXX),default)
-CXX := clang++
 endif
 
 # -I$(CHEAPGLK_DIR) comes first so glk.h / glkstart.h resolve to CheapGlk's
@@ -66,20 +63,20 @@ SRCS := $(wildcard *.c) $(wildcard loaders/*.c) $(wildcard containers/*.c) \
 OBJS := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRCS)))
 VPATH := .:loaders:containers:graphics:games:ti994a:test:$(COMMON_DIR):$(SAGADRAW_DIR):$(AIUKGFX_DIR):$(Z80_DIR):$(READWOZ_DIR):$(C64DISK_DIR):$(ZXSCREEN_DIR)
 
-CXX_SRCS := $(wildcard $(UNP64_DIR)/*.cpp) $(wildcard $(UNP64_DIR)/scanners/*.cpp)
-CXX_OBJS := $(patsubst %.cpp,$(OBJDIR)/%.o,$(notdir $(CXX_SRCS)))
-CXXFLAGS := -O0 -g -w $(COMMON_INC) $(DEPFLAGS)
+UNP64_SRCS   := $(wildcard $(UNP64_DIR)/*.c) $(wildcard $(UNP64_DIR)/scanners/*.c)
+UNP64_OBJS   := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(UNP64_SRCS)))
+UNP64_CFLAGS := -O0 -g -w $(COMMON_INC) $(DEPFLAGS)
 
 CHEAPGLK_LIB := $(CHEAPGLK_DIR)/libcheapglk.a
 
 scott_hl: $(BIN)/scott_hl
-$(BIN)/scott_hl: $(OBJS) $(CXX_OBJS) $(CHEAPGLK_LIB)
-	$(CXX) $(LDFLAGS) -o $@ $(OBJS) $(CXX_OBJS) $(CHEAPGLK_LIB) -lz
+$(BIN)/scott_hl: $(OBJS) $(UNP64_OBJS) $(CHEAPGLK_LIB)
+	$(CC) $(LDFLAGS) -o $@ $(OBJS) $(UNP64_OBJS) $(CHEAPGLK_LIB) -lz
 
-$(OBJDIR)/%.o: $(UNP64_DIR)/%.cpp | $(OBJDIR)
-	$(CXX) $(CXXFLAGS) -c $< -o $@
-$(OBJDIR)/%.o: $(UNP64_DIR)/scanners/%.cpp | $(OBJDIR)
-	$(CXX) $(CXXFLAGS) -c $< -o $@
+$(OBJDIR)/%.o: $(UNP64_DIR)/%.c | $(OBJDIR)
+	$(CC) $(UNP64_CFLAGS) -c $< -o $@
+$(OBJDIR)/%.o: $(UNP64_DIR)/scanners/%.c | $(OBJDIR)
+	$(CC) $(UNP64_CFLAGS) -c $< -o $@
 
 $(CHEAPGLK_LIB):
 	$(MAKE) -C $(CHEAPGLK_DIR)
@@ -108,8 +105,8 @@ TOOL_OBJS := $(filter-out $(OBJDIR)/scott_main.o,$(OBJS)) $(OBJDIR)/scott_deathm
 define TOOL
 .PHONY: $(1)
 $(1): $$(BIN)/$(1)
-$$(BIN)/$(1): $$(TOOL_OBJS) $$(OBJDIR)/$(2).o $$(CXX_OBJS) $$(CHEAPGLK_LIB)
-	$$(CXX) $$(LDFLAGS) -o $$@ $$(TOOL_OBJS) $$(OBJDIR)/$(2).o $$(CXX_OBJS) $$(CHEAPGLK_LIB) -lz
+$$(BIN)/$(1): $$(TOOL_OBJS) $$(OBJDIR)/$(2).o $$(UNP64_OBJS) $$(CHEAPGLK_LIB)
+	$$(CC) $$(LDFLAGS) -o $$@ $$(TOOL_OBJS) $$(OBJDIR)/$(2).o $$(UNP64_OBJS) $$(CHEAPGLK_LIB) -lz
 endef
 
 $(eval $(call TOOL,scott_death_test,death_test))
@@ -152,7 +149,7 @@ clean:
 
 .PHONY: clean check scott_hl
 
--include $(OBJS:.o=.d) $(CXX_OBJS:.o=.d) $(wildcard $(OBJDIR)/*.d)
+-include $(OBJS:.o=.d) $(UNP64_OBJS:.o=.d) $(wildcard $(OBJDIR)/*.d)
 
 # Audit tool (not part of `check`): reports actions that can relocate an
 # ALL-eligible item while a TAKE ALL / DROP ALL chain is running -- i.e. whether

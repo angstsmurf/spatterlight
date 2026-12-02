@@ -126,7 +126,7 @@ apple2test: build/apple2test
 # ---- Headless image-blob dumper (the keystone for the packed/decrunch games) --
 # Runs the real interpreter's DetectGame loading pipeline and dumps every
 # USImage->imagedata (+ the Apple II descramble table). Excludes the C64 unp64
-# (C++) depacker and uses cheapglk + a few glkimp stubs (extract_stubs.c). Build
+# depacker and uses cheapglk + a few glkimp stubs (extract_stubs.c). Build
 # on demand: `make build/extract_images`; run `./build/extract_images <game> <outdir>`.
 CG := $(TERPS)/cheapglk
 CGOBJ := $(CG)/cgblorb.o $(CG)/cgdate.o $(CG)/cgfref.o $(CG)/cggestal.o $(CG)/cgmisc.o \
@@ -202,16 +202,16 @@ titest: build/titest
 #
 # These games pack their images, so the blobs come from extract_images_c64 — the
 # same loader as extract_images but with the real C64 decrunch pipeline
-# (containers/scott_c64detect.c + the C++ unp64 depacker) instead of the DetectC64 stub.
+# (containers/scott_c64detect.c + the unp64 depacker) instead of the DetectC64 stub.
 UNP64 := $(TERPS)/unp64
-UNP64_SRCS := $(wildcard $(UNP64)/*.cpp) $(wildcard $(UNP64)/scanners/*.cpp)
-UNP64_OBJS := $(patsubst %.cpp,build/unp64/%.o,$(notdir $(UNP64_SRCS)))
-UNP64_HDRS := $(wildcard $(UNP64)/*.h) $(wildcard $(UNP64)/*.hpp)
-UNP64_CXX = @mkdir -p build/unp64; c++ -std=c++14 -g -O0 -w -I$(UNP64) -c $< -o $@
-build/unp64/%.o: $(UNP64)/%.cpp $(UNP64_HDRS)
-	$(UNP64_CXX)
-build/unp64/%.o: $(UNP64)/scanners/%.cpp $(UNP64_HDRS)
-	$(UNP64_CXX)
+UNP64_SRCS := $(wildcard $(UNP64)/*.c) $(wildcard $(UNP64)/scanners/*.c)
+UNP64_OBJS := $(patsubst %.c,build/unp64/%.o,$(notdir $(UNP64_SRCS)))
+UNP64_HDRS := $(wildcard $(UNP64)/*.h) $(wildcard $(UNP64)/scanners/*.h)
+UNP64_CC = @mkdir -p build/unp64; $(CC) -g -O0 -w -I$(UNP64) -c $< -o $@
+build/unp64/%.o: $(UNP64)/%.c $(UNP64_HDRS)
+	$(UNP64_CC)
+build/unp64/%.o: $(UNP64)/scanners/%.c $(UNP64_HDRS)
+	$(UNP64_CC)
 # extract_images_c64: swap the DetectC64 stub for the real decrunch pipeline.
 # extract_stubs.c is shared with the other dumpers; -DSAGA_REAL_C64_DECRUNCH
 # drops its DetectC64 stub so the real one (scott_c64detect.c) links instead.
@@ -227,7 +227,7 @@ build/c64obj/%.o: %.c
 	$(CC) $(C64_CFLAGS) $(DEPFLAGS) -c $< -o $@
 
 build/extract_images_c64: $(call objs,c64obj,$(C64X_CSRCS)) $(UNP64_OBJS)
-	c++ -g -O0 $^ $(CGOBJ) -lz -o $@
+	$(CC) -g -O0 $^ $(CGOBJ) -lz -o $@
 
 build/c64test: build/obj/c64test.o
 	$(CC) $^ -lz -o $@
@@ -344,7 +344,7 @@ build/sceneobj/%.o: %.c
 
 build/scenetest: build/sceneobj/scenetest.o build/sceneobj/fake_glk_window.o \
                  $(call objs,sceneobj,$(SCENE_CSRCS)) $(UNP64_OBJS)
-	c++ -g -O0 $^ $(CGOBJ) -lz -o $@
+	$(CC) -g -O0 $^ $(CGOBJ) -lz -o $@
 
 scenetest: build/scenetest
 	@$(call no_goldens,Scenes,$(SCENES)) \

@@ -4,18 +4,16 @@
  *
  * (C) 2008-2022 iAN CooG/HVSC Crew^C64Intros
  * Copyright (c) 2002 - 2023 Magnus Lind
- * C++ version based on code adapted to ScummVM by Avijeet Maurya
+ * Based on code adapted to ScummVM by Avijeet Maurya
  *
  * Distributed under the zlib License by kind permission of the original
  * authors Magnus Lind and iAN CooG. The notice is in the file LICENSE in
  * the directory above (terps/unp64), which has to go wherever this file goes.
  */
 
-#include <cstring>
+#include <string.h>
 
 #include "scanners.h"
-
-namespace Unp64 {
 
 void scnIntros(UnpStr *unp) {
 	uint8_t *mem = unp->_mem;
@@ -425,5 +423,3 @@ void scnIntros(UnpStr *unp) {
 		}
 	}
 }
-
-} // End of namespace Unp64

@@ -1183,39 +1183,39 @@
 		C3EB4DF28E01EEE339843B4A /* v6_panels.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EB3DF28E01EEE339843B4A /* v6_panels.cpp */; };
 		C3EC5026289C0C820078AB83 /* stdraw.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EC5024289C0C820078AB83 /* stdraw.c */; };
 		C3ED35092F464BE200E3A33D /* unzip_in_mem.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED35082F464BE200E3A33D /* unzip_in_mem.c */; };
-		C3ED4172296E895A006EACED /* time_cruncher.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4171296E895A006EACED /* time_cruncher.cpp */; };
-		C3ED4174296E895A006EAF01 /* mc_cracken.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4173296E895A006EAF01 /* mc_cracken.cpp */; };
+		C3ED4172296E895A006EACED /* time_cruncher.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4171296E895A006EACED /* time_cruncher.c */; };
+		C3ED4174296E895A006EAF01 /* mc_cracken.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4173296E895A006EAF01 /* mc_cracken.c */; };
 		C3ED631D2C6E0FCC000F90A8 /* ciderpress.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED63182C6E0FCC000F90A8 /* ciderpress.c */; };
 		C3ED631E2C6E0FCC000F90A8 /* ciderpress.h in Headers */ = {isa = PBXBuildFile; fileRef = C3ED63192C6E0FCC000F90A8 /* ciderpress.h */; };
 		C3ED631F2C6E0FCC000F90A8 /* woz2nib.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED631A2C6E0FCC000F90A8 /* woz2nib.c */; };
 		C3ED63202C6E0FCC000F90A8 /* woz2nib.h in Headers */ = {isa = PBXBuildFile; fileRef = C3ED631B2C6E0FCC000F90A8 /* woz2nib.h */; };
 		C3ED63212C6E1009000F90A8 /* libreadwoz.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = C3ED63132C6E0E64000F90A8 /* libreadwoz.dylib */; };
 		C3ED63262C6E1014000F90A8 /* libreadwoz.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = C3ED63132C6E0E64000F90A8 /* libreadwoz.dylib */; };
-		C3EEEF43296C9C050094DE93 /* 6502_emu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF3D296C9C040094DE93 /* 6502_emu.cpp */; };
-		C3EEEF46296C9C050094DE93 /* exo_util.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF40296C9C050094DE93 /* exo_util.cpp */; };
-		C3EEEF4D296C9C120094DE93 /* unp64.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF49296C9C120094DE93 /* unp64.cpp */; };
-		C3EEEF60296C9CA40094DE93 /* eca.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF4F296C9CA20094DE93 /* eca.cpp */; };
-		C3EEEF61296C9CA40094DE93 /* exomizer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF50296C9CA20094DE93 /* exomizer.cpp */; };
-		C3EEEF62296C9CA40094DE93 /* caution.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF51296C9CA20094DE93 /* caution.cpp */; };
-		C3EEEF63296C9CA40094DE93 /* pu_crunch.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF52296C9CA20094DE93 /* pu_crunch.cpp */; };
-		C3EEEF64296C9CA40094DE93 /* ccs.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF53296C9CA20094DE93 /* ccs.cpp */; };
-		C3EEEF65296C9CA40094DE93 /* expert.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF54296C9CA30094DE93 /* expert.cpp */; };
-		C3EEEF66296C9CA40094DE93 /* section8.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF55296C9CA30094DE93 /* section8.cpp */; };
-		C3EEEF67296C9CA40094DE93 /* tcs_crunch.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF56296C9CA30094DE93 /* tcs_crunch.cpp */; };
-		C3EEEF68296C9CA40094DE93 /* cruel.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF57296C9CA30094DE93 /* cruel.cpp */; };
-		C3EEEF69296C9CA40094DE93 /* xtc.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF58296C9CA30094DE93 /* xtc.cpp */; };
-		C3EEEF6A296C9CA40094DE93 /* action_packer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF59296C9CA30094DE93 /* action_packer.cpp */; };
-		C3EEEF6B296C9CA40094DE93 /* byte_boiler.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5A296C9CA30094DE93 /* byte_boiler.cpp */; };
-		C3EEEF6C296C9CA40094DE93 /* scanners.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5B296C9CA30094DE93 /* scanners.cpp */; };
-		C3EEEF6D296C9CA40094DE93 /* master_compressor.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5C296C9CA30094DE93 /* master_compressor.cpp */; };
-		C3EEEF6E296C9CA40094DE93 /* tbc_multicomp.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5D296C9CA40094DE93 /* tbc_multicomp.cpp */; };
-		C3EEEF6F296C9CA40094DE93 /* megabyte.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5E296C9CA40094DE93 /* megabyte.cpp */; };
-		C3EEEF80296CC9890094DE93 /* abuze_crunch.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7A296CC9890094DE93 /* abuze_crunch.cpp */; };
-		C3EEEF83296CC9890094DE93 /* mr_cross.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7D296CC9890094DE93 /* mr_cross.cpp */; };
-		C3EEEF84296CC9890094DE93 /* mr_z.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7E296CC9890094DE93 /* mr_z.cpp */; };
-		C3EEEF87296CC9AF0094DE93 /* final_super_comp.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF85296CC9AF0094DE93 /* final_super_comp.cpp */; };
-		C3EEEF8A296CC9CE0094DE93 /* intros.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF89296CC9CE0094DE93 /* intros.cpp */; };
-		C3EEEFAB296C9CA40094DE93 /* ar.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEFAA296C9CA30094DE93 /* ar.cpp */; };
+		C3EEEF43296C9C050094DE93 /* 6502_emu.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF3D296C9C040094DE93 /* 6502_emu.c */; };
+		C3EEEF46296C9C050094DE93 /* exo_util.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF40296C9C050094DE93 /* exo_util.c */; };
+		C3EEEF4D296C9C120094DE93 /* unp64.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF49296C9C120094DE93 /* unp64.c */; };
+		C3EEEF60296C9CA40094DE93 /* eca.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF4F296C9CA20094DE93 /* eca.c */; };
+		C3EEEF61296C9CA40094DE93 /* exomizer.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF50296C9CA20094DE93 /* exomizer.c */; };
+		C3EEEF62296C9CA40094DE93 /* caution.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF51296C9CA20094DE93 /* caution.c */; };
+		C3EEEF63296C9CA40094DE93 /* pu_crunch.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF52296C9CA20094DE93 /* pu_crunch.c */; };
+		C3EEEF64296C9CA40094DE93 /* ccs.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF53296C9CA20094DE93 /* ccs.c */; };
+		C3EEEF65296C9CA40094DE93 /* expert.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF54296C9CA30094DE93 /* expert.c */; };
+		C3EEEF66296C9CA40094DE93 /* section8.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF55296C9CA30094DE93 /* section8.c */; };
+		C3EEEF67296C9CA40094DE93 /* tcs_crunch.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF56296C9CA30094DE93 /* tcs_crunch.c */; };
+		C3EEEF68296C9CA40094DE93 /* cruel.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF57296C9CA30094DE93 /* cruel.c */; };
+		C3EEEF69296C9CA40094DE93 /* xtc.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF58296C9CA30094DE93 /* xtc.c */; };
+		C3EEEF6A296C9CA40094DE93 /* action_packer.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF59296C9CA30094DE93 /* action_packer.c */; };
+		C3EEEF6B296C9CA40094DE93 /* byte_boiler.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5A296C9CA30094DE93 /* byte_boiler.c */; };
+		C3EEEF6C296C9CA40094DE93 /* scanners.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5B296C9CA30094DE93 /* scanners.c */; };
+		C3EEEF6D296C9CA40094DE93 /* master_compressor.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5C296C9CA30094DE93 /* master_compressor.c */; };
+		C3EEEF6E296C9CA40094DE93 /* tbc_multicomp.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5D296C9CA40094DE93 /* tbc_multicomp.c */; };
+		C3EEEF6F296C9CA40094DE93 /* megabyte.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF5E296C9CA40094DE93 /* megabyte.c */; };
+		C3EEEF80296CC9890094DE93 /* abuze_crunch.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7A296CC9890094DE93 /* abuze_crunch.c */; };
+		C3EEEF83296CC9890094DE93 /* mr_cross.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7D296CC9890094DE93 /* mr_cross.c */; };
+		C3EEEF84296CC9890094DE93 /* mr_z.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF7E296CC9890094DE93 /* mr_z.c */; };
+		C3EEEF87296CC9AF0094DE93 /* final_super_comp.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF85296CC9AF0094DE93 /* final_super_comp.c */; };
+		C3EEEF8A296CC9CE0094DE93 /* intros.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF89296CC9CE0094DE93 /* intros.c */; };
+		C3EEEFAB296C9CA40094DE93 /* ar.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEFAA296C9CA30094DE93 /* ar.c */; };
 		C3EEF5C025F2D8F000FA19CE /* Quicklook.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3EEF5BF25F2D8F000FA19CE /* Quicklook.xcassets */; };
 		C3EF065D1ECE5FF2008EED04 /* vmvec.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 965036DC09F29EE60083E64E /* vmvec.cpp */; };
 		C3EF065F1ECE60D1008EED04 /* cgdate.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EF065E1ECE60D0008EED04 /* cgdate.c */; };
@@ -3959,8 +3959,8 @@
 		C3EC5027289C0C820078AB83 /* stdraw.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stdraw.h; sourceTree = "<group>"; };
 		C3ED35072F464BE200E3A33D /* unzip_in_mem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = unzip_in_mem.h; sourceTree = "<group>"; };
 		C3ED35082F464BE200E3A33D /* unzip_in_mem.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = unzip_in_mem.c; sourceTree = "<group>"; };
-		C3ED4171296E895A006EACED /* time_cruncher.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = time_cruncher.cpp; sourceTree = "<group>"; };
-		C3ED4173296E895A006EAF01 /* mc_cracken.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = mc_cracken.cpp; sourceTree = "<group>"; };
+		C3ED4171296E895A006EACED /* time_cruncher.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = time_cruncher.c; sourceTree = "<group>"; };
+		C3ED4173296E895A006EAF01 /* mc_cracken.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = mc_cracken.c; sourceTree = "<group>"; };
 		C3ED63132C6E0E64000F90A8 /* libreadwoz.dylib */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = libreadwoz.dylib; sourceTree = BUILT_PRODUCTS_DIR; };
 		C3ED63182C6E0FCC000F90A8 /* ciderpress.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ciderpress.c; sourceTree = "<group>"; };
 		C3ED63192C6E0FCC000F90A8 /* ciderpress.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ciderpress.h; sourceTree = "<group>"; };
@@ -3985,35 +3985,35 @@
 		C3ED63602C6E1293000F90A8 /* journey.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = journey.hpp; sourceTree = "<group>"; };
 		C3ED63642C6E14F6000F90A8 /* v6_specific.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = v6_specific.h; sourceTree = "<group>"; };
 		C3EE1A6127CACFE30008D790 /* Spatterlight 12.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = "Spatterlight 12.xcdatamodel"; sourceTree = "<group>"; };
-		C3EEEF3B296C9C040094DE93 /* 6502_emu.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.h; fileEncoding = 4; path = 6502_emu.h; sourceTree = "<group>"; };
-		C3EEEF3D296C9C040094DE93 /* 6502_emu.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = 6502_emu.cpp; sourceTree = "<group>"; };
-		C3EEEF3F296C9C050094DE93 /* exo_util.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.h; fileEncoding = 4; path = exo_util.h; sourceTree = "<group>"; };
-		C3EEEF40296C9C050094DE93 /* exo_util.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = exo_util.cpp; sourceTree = "<group>"; };
-		C3EEEF49296C9C120094DE93 /* unp64.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = unp64.cpp; sourceTree = "<group>"; };
-		C3EEEF4A296C9C120094DE93 /* unp64.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.h; fileEncoding = 4; path = unp64.h; sourceTree = "<group>"; };
-		C3EEEF4F296C9CA20094DE93 /* eca.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = eca.cpp; sourceTree = "<group>"; };
-		C3EEEF50296C9CA20094DE93 /* exomizer.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = exomizer.cpp; sourceTree = "<group>"; };
-		C3EEEF51296C9CA20094DE93 /* caution.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = caution.cpp; sourceTree = "<group>"; };
-		C3EEEF52296C9CA20094DE93 /* pu_crunch.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = pu_crunch.cpp; sourceTree = "<group>"; };
-		C3EEEF53296C9CA20094DE93 /* ccs.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ccs.cpp; sourceTree = "<group>"; };
-		C3EEEF54296C9CA30094DE93 /* expert.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = expert.cpp; sourceTree = "<group>"; };
-		C3EEEF55296C9CA30094DE93 /* section8.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = section8.cpp; sourceTree = "<group>"; };
-		C3EEEF56296C9CA30094DE93 /* tcs_crunch.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = tcs_crunch.cpp; sourceTree = "<group>"; };
-		C3EEEF57296C9CA30094DE93 /* cruel.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = cruel.cpp; sourceTree = "<group>"; };
-		C3EEEF58296C9CA30094DE93 /* xtc.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = xtc.cpp; sourceTree = "<group>"; };
-		C3EEEF59296C9CA30094DE93 /* action_packer.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = action_packer.cpp; sourceTree = "<group>"; };
-		C3EEEF5A296C9CA30094DE93 /* byte_boiler.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = byte_boiler.cpp; sourceTree = "<group>"; };
-		C3EEEF5B296C9CA30094DE93 /* scanners.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = scanners.cpp; sourceTree = "<group>"; };
-		C3EEEF5C296C9CA30094DE93 /* master_compressor.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = master_compressor.cpp; sourceTree = "<group>"; };
-		C3EEEF5D296C9CA40094DE93 /* tbc_multicomp.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = tbc_multicomp.cpp; sourceTree = "<group>"; };
-		C3EEEF5E296C9CA40094DE93 /* megabyte.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = megabyte.cpp; sourceTree = "<group>"; };
-		C3EEEF7A296CA8190094DE93 /* scanners.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = scanners.h; sourceTree = "<group>"; };
-		C3EEEF7A296CC9890094DE93 /* abuze_crunch.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = abuze_crunch.cpp; sourceTree = "<group>"; };
-		C3EEEF7D296CC9890094DE93 /* mr_cross.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = mr_cross.cpp; sourceTree = "<group>"; };
-		C3EEEF7E296CC9890094DE93 /* mr_z.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = mr_z.cpp; sourceTree = "<group>"; };
-		C3EEEF85296CC9AF0094DE93 /* final_super_comp.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = final_super_comp.cpp; sourceTree = "<group>"; };
-		C3EEEF89296CC9CE0094DE93 /* intros.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = intros.cpp; sourceTree = "<group>"; };
-		C3EEEFAA296C9CA30094DE93 /* ar.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ar.cpp; sourceTree = "<group>"; };
+		C3EEEF3B296C9C040094DE93 /* 6502_emu.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; path = 6502_emu.h; sourceTree = "<group>"; };
+		C3EEEF3D296C9C040094DE93 /* 6502_emu.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = 6502_emu.c; sourceTree = "<group>"; };
+		C3EEEF3F296C9C050094DE93 /* exo_util.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; path = exo_util.h; sourceTree = "<group>"; };
+		C3EEEF40296C9C050094DE93 /* exo_util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = exo_util.c; sourceTree = "<group>"; };
+		C3EEEF49296C9C120094DE93 /* unp64.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = unp64.c; sourceTree = "<group>"; };
+		C3EEEF4A296C9C120094DE93 /* unp64.h */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.h; fileEncoding = 4; path = unp64.h; sourceTree = "<group>"; };
+		C3EEEF4F296C9CA20094DE93 /* eca.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = eca.c; sourceTree = "<group>"; };
+		C3EEEF50296C9CA20094DE93 /* exomizer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = exomizer.c; sourceTree = "<group>"; };
+		C3EEEF51296C9CA20094DE93 /* caution.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = caution.c; sourceTree = "<group>"; };
+		C3EEEF52296C9CA20094DE93 /* pu_crunch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pu_crunch.c; sourceTree = "<group>"; };
+		C3EEEF53296C9CA20094DE93 /* ccs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ccs.c; sourceTree = "<group>"; };
+		C3EEEF54296C9CA30094DE93 /* expert.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = expert.c; sourceTree = "<group>"; };
+		C3EEEF55296C9CA30094DE93 /* section8.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = section8.c; sourceTree = "<group>"; };
+		C3EEEF56296C9CA30094DE93 /* tcs_crunch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = tcs_crunch.c; sourceTree = "<group>"; };
+		C3EEEF57296C9CA30094DE93 /* cruel.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cruel.c; sourceTree = "<group>"; };
+		C3EEEF58296C9CA30094DE93 /* xtc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = xtc.c; sourceTree = "<group>"; };
+		C3EEEF59296C9CA30094DE93 /* action_packer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = action_packer.c; sourceTree = "<group>"; };
+		C3EEEF5A296C9CA30094DE93 /* byte_boiler.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = byte_boiler.c; sourceTree = "<group>"; };
+		C3EEEF5B296C9CA30094DE93 /* scanners.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = scanners.c; sourceTree = "<group>"; };
+		C3EEEF5C296C9CA30094DE93 /* master_compressor.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = master_compressor.c; sourceTree = "<group>"; };
+		C3EEEF5D296C9CA40094DE93 /* tbc_multicomp.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = tbc_multicomp.c; sourceTree = "<group>"; };
+		C3EEEF5E296C9CA40094DE93 /* megabyte.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = megabyte.c; sourceTree = "<group>"; };
+		C3EEEF7A296CA8190094DE93 /* scanners.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = scanners.h; sourceTree = "<group>"; };
+		C3EEEF7A296CC9890094DE93 /* abuze_crunch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = abuze_crunch.c; sourceTree = "<group>"; };
+		C3EEEF7D296CC9890094DE93 /* mr_cross.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = mr_cross.c; sourceTree = "<group>"; };
+		C3EEEF7E296CC9890094DE93 /* mr_z.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = mr_z.c; sourceTree = "<group>"; };
+		C3EEEF85296CC9AF0094DE93 /* final_super_comp.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = final_super_comp.c; sourceTree = "<group>"; };
+		C3EEEF89296CC9CE0094DE93 /* intros.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = intros.c; sourceTree = "<group>"; };
+		C3EEEFAA296C9CA30094DE93 /* ar.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ar.c; sourceTree = "<group>"; };
 		C3EEF5BF25F2D8F000FA19CE /* Quicklook.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Quicklook.xcassets; sourceTree = "<group>"; };
 		C3EF065E1ECE60D0008EED04 /* cgdate.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cgdate.c; sourceTree = "<group>"; };
 		C3F06B85288CBB8400AC7FDE /* c64detect.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = c64detect.c; sourceTree = "<group>"; };
@@ -7086,11 +7086,11 @@
 			isa = PBXGroup;
 			children = (
 				C3EEEF4A296C9C120094DE93 /* unp64.h */,
-				C3EEEF49296C9C120094DE93 /* unp64.cpp */,
+				C3EEEF49296C9C120094DE93 /* unp64.c */,
 				C3EEEF3B296C9C040094DE93 /* 6502_emu.h */,
-				C3EEEF3D296C9C040094DE93 /* 6502_emu.cpp */,
+				C3EEEF3D296C9C040094DE93 /* 6502_emu.c */,
 				C3EEEF3F296C9C050094DE93 /* exo_util.h */,
-				C3EEEF40296C9C050094DE93 /* exo_util.cpp */,
+				C3EEEF40296C9C050094DE93 /* exo_util.c */,
 				C3F09D3B28888F890035DAC2 /* unp64_interface.h */,
 				C3C0A5E100000000000000A6 /* c64unpack.h */,
 				C3F09D3D28888F890035DAC2 /* scanners */,
@@ -7101,31 +7101,31 @@
 		C3F09D3D28888F890035DAC2 /* scanners */ = {
 			isa = PBXGroup;
 			children = (
-				C3EEEF7A296CC9890094DE93 /* abuze_crunch.cpp */,
-				C3EEEF59296C9CA30094DE93 /* action_packer.cpp */,
-				C3EEEF5A296C9CA30094DE93 /* byte_boiler.cpp */,
-				C3EEEF51296C9CA20094DE93 /* caution.cpp */,
-				C3EEEF53296C9CA20094DE93 /* ccs.cpp */,
-				C3EEEF57296C9CA30094DE93 /* cruel.cpp */,
-				C3EEEF4F296C9CA20094DE93 /* eca.cpp */,
-				C3EEEF50296C9CA20094DE93 /* exomizer.cpp */,
-				C3EEEF54296C9CA30094DE93 /* expert.cpp */,
-				C3EEEF85296CC9AF0094DE93 /* final_super_comp.cpp */,
-				C3EEEF89296CC9CE0094DE93 /* intros.cpp */,
-				C3EEEF5C296C9CA30094DE93 /* master_compressor.cpp */,
-				C3EEEF5E296C9CA40094DE93 /* megabyte.cpp */,
-				C3EEEF7D296CC9890094DE93 /* mr_cross.cpp */,
-				C3EEEF7E296CC9890094DE93 /* mr_z.cpp */,
-				C3EEEF52296C9CA20094DE93 /* pu_crunch.cpp */,
+				C3EEEF7A296CC9890094DE93 /* abuze_crunch.c */,
+				C3EEEF59296C9CA30094DE93 /* action_packer.c */,
+				C3EEEF5A296C9CA30094DE93 /* byte_boiler.c */,
+				C3EEEF51296C9CA20094DE93 /* caution.c */,
+				C3EEEF53296C9CA20094DE93 /* ccs.c */,
+				C3EEEF57296C9CA30094DE93 /* cruel.c */,
+				C3EEEF4F296C9CA20094DE93 /* eca.c */,
+				C3EEEF50296C9CA20094DE93 /* exomizer.c */,
+				C3EEEF54296C9CA30094DE93 /* expert.c */,
+				C3EEEF85296CC9AF0094DE93 /* final_super_comp.c */,
+				C3EEEF89296CC9CE0094DE93 /* intros.c */,
+				C3EEEF5C296C9CA30094DE93 /* master_compressor.c */,
+				C3EEEF5E296C9CA40094DE93 /* megabyte.c */,
+				C3EEEF7D296CC9890094DE93 /* mr_cross.c */,
+				C3EEEF7E296CC9890094DE93 /* mr_z.c */,
+				C3EEEF52296C9CA20094DE93 /* pu_crunch.c */,
 				C3EEEF7A296CA8190094DE93 /* scanners.h */,
-				C3EEEF5B296C9CA30094DE93 /* scanners.cpp */,
-				C3EEEF55296C9CA30094DE93 /* section8.cpp */,
-				C3EEEF5D296C9CA40094DE93 /* tbc_multicomp.cpp */,
-				C3EEEF56296C9CA30094DE93 /* tcs_crunch.cpp */,
-				C3EEEFAA296C9CA30094DE93 /* ar.cpp */,
-				C3ED4171296E895A006EACED /* time_cruncher.cpp */,
-				C3ED4173296E895A006EAF01 /* mc_cracken.cpp */,
-				C3EEEF58296C9CA30094DE93 /* xtc.cpp */,
+				C3EEEF5B296C9CA30094DE93 /* scanners.c */,
+				C3EEEF55296C9CA30094DE93 /* section8.c */,
+				C3EEEF5D296C9CA40094DE93 /* tbc_multicomp.c */,
+				C3EEEF56296C9CA30094DE93 /* tcs_crunch.c */,
+				C3EEEFAA296C9CA30094DE93 /* ar.c */,
+				C3ED4171296E895A006EACED /* time_cruncher.c */,
+				C3ED4173296E895A006EAF01 /* mc_cracken.c */,
+				C3EEEF58296C9CA30094DE93 /* xtc.c */,
 			);
 			path = scanners;
 			sourceTree = "<group>";
@@ -9694,33 +9694,33 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3EEEF62296C9CA40094DE93 /* caution.cpp in Sources */,
-				C3EEEF87296CC9AF0094DE93 /* final_super_comp.cpp in Sources */,
-				C3EEEF80296CC9890094DE93 /* abuze_crunch.cpp in Sources */,
-				C3EEEF8A296CC9CE0094DE93 /* intros.cpp in Sources */,
-				C3EEEF84296CC9890094DE93 /* mr_z.cpp in Sources */,
-				C3EEEF6E296C9CA40094DE93 /* tbc_multicomp.cpp in Sources */,
-				C3EEEF6D296C9CA40094DE93 /* master_compressor.cpp in Sources */,
-				C3EEEF60296C9CA40094DE93 /* eca.cpp in Sources */,
-				C3EEEF83296CC9890094DE93 /* mr_cross.cpp in Sources */,
-				C3EEEF61296C9CA40094DE93 /* exomizer.cpp in Sources */,
-				C3ED4172296E895A006EACED /* time_cruncher.cpp in Sources */,
-				C3ED4174296E895A006EAF01 /* mc_cracken.cpp in Sources */,
-				C3EEEF46296C9C050094DE93 /* exo_util.cpp in Sources */,
-				C3EEEF6C296C9CA40094DE93 /* scanners.cpp in Sources */,
-				C3EEEF66296C9CA40094DE93 /* section8.cpp in Sources */,
-				C3EEEF4D296C9C120094DE93 /* unp64.cpp in Sources */,
-				C3EEEF6B296C9CA40094DE93 /* byte_boiler.cpp in Sources */,
-				C3EEEF6A296C9CA40094DE93 /* action_packer.cpp in Sources */,
-				C3EEEF68296C9CA40094DE93 /* cruel.cpp in Sources */,
-				C3EEEF6F296C9CA40094DE93 /* megabyte.cpp in Sources */,
-				C3EEEF64296C9CA40094DE93 /* ccs.cpp in Sources */,
-				C3EEEF69296C9CA40094DE93 /* xtc.cpp in Sources */,
-				C3EEEF65296C9CA40094DE93 /* expert.cpp in Sources */,
-				C3EEEF67296C9CA40094DE93 /* tcs_crunch.cpp in Sources */,
-				C3EEEFAB296C9CA40094DE93 /* ar.cpp in Sources */,
-				C3EEEF43296C9C050094DE93 /* 6502_emu.cpp in Sources */,
-				C3EEEF63296C9CA40094DE93 /* pu_crunch.cpp in Sources */,
+				C3EEEF62296C9CA40094DE93 /* caution.c in Sources */,
+				C3EEEF87296CC9AF0094DE93 /* final_super_comp.c in Sources */,
+				C3EEEF80296CC9890094DE93 /* abuze_crunch.c in Sources */,
+				C3EEEF8A296CC9CE0094DE93 /* intros.c in Sources */,
+				C3EEEF84296CC9890094DE93 /* mr_z.c in Sources */,
+				C3EEEF6E296C9CA40094DE93 /* tbc_multicomp.c in Sources */,
+				C3EEEF6D296C9CA40094DE93 /* master_compressor.c in Sources */,
+				C3EEEF60296C9CA40094DE93 /* eca.c in Sources */,
+				C3EEEF83296CC9890094DE93 /* mr_cross.c in Sources */,
+				C3EEEF61296C9CA40094DE93 /* exomizer.c in Sources */,
+				C3ED4172296E895A006EACED /* time_cruncher.c in Sources */,
+				C3ED4174296E895A006EAF01 /* mc_cracken.c in Sources */,
+				C3EEEF46296C9C050094DE93 /* exo_util.c in Sources */,
+				C3EEEF6C296C9CA40094DE93 /* scanners.c in Sources */,
+				C3EEEF66296C9CA40094DE93 /* section8.c in Sources */,
+				C3EEEF4D296C9C120094DE93 /* unp64.c in Sources */,
+				C3EEEF6B296C9CA40094DE93 /* byte_boiler.c in Sources */,
+				C3EEEF6A296C9CA40094DE93 /* action_packer.c in Sources */,
+				C3EEEF68296C9CA40094DE93 /* cruel.c in Sources */,
+				C3EEEF6F296C9CA40094DE93 /* megabyte.c in Sources */,
+				C3EEEF64296C9CA40094DE93 /* ccs.c in Sources */,
+				C3EEEF69296C9CA40094DE93 /* xtc.c in Sources */,
+				C3EEEF65296C9CA40094DE93 /* expert.c in Sources */,
+				C3EEEF67296C9CA40094DE93 /* tcs_crunch.c in Sources */,
+				C3EEEFAB296C9CA40094DE93 /* ar.c in Sources */,
+				C3EEEF43296C9C050094DE93 /* 6502_emu.c in Sources */,
+				C3EEEF63296C9CA40094DE93 /* pu_crunch.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -22,8 +22,7 @@
 static uint64_t g_traceHash = 0xcbf29ce484222325ull;
 static uint64_t g_traceCount = 0;
 
-namespace Unp64 {
-void unp64TraceHook(const CpuCtx *r) {
+extern "C" void unp64TraceHook(const CpuCtx *r) {
 	const uint8_t state[] = {
 		(uint8_t)r->_pc, (uint8_t)(r->_pc >> 8), r->_a, r->_x, r->_y, r->_sp, r->_flags,
 		(uint8_t)r->_cycles, (uint8_t)(r->_cycles >> 8), (uint8_t)(r->_cycles >> 16), (uint8_t)(r->_cycles >> 24),
@@ -32,7 +31,6 @@ void unp64TraceHook(const CpuCtx *r) {
 		g_traceHash = (g_traceHash ^ b) * 0x100000001b3ull;
 	g_traceCount++;
 }
-} // namespace Unp64
 #endif
 
 int main(int argc, char **argv) {
