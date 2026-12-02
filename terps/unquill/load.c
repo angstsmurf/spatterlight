@@ -1,6 +1,6 @@
 /* load.c: reading a game file into zxmemory.
  *
- * The .sna, .z80, .tzx and .T64 loaders, the Quill signature scan, the
+ * The .sna, .z80, .tzx, .T64 and .D64 loaders, the Quill signature scan, the
  * test for an early database layout, and the Spectrum loading screen.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
@@ -15,6 +15,7 @@
 /* unp64 (terps/unp64) C interface: decompress a crunched C64 program image.
  * Used to unpack the self-extracting program inside a .T64 tape image. */
 #include "../unp64/unp64_interface.h"
+#include "../c64diskimage/c64diskimage.h"
 
 #include "load.h"
 
@@ -465,14 +466,87 @@ static long c64_embedded_basic(uchar *img, long len, uchar *out)
  * tape, each time it is unpacked, and a program found in one. */
 #define C64_MAX_PASSES 8
 
+/* Unpack a C64 program (`len` bytes, its 2-byte load address in front)
+ * and, if a Quill database turns up in it, lay it down as C64 memory with
+ * the database at 0x804. Returns 0, changing nothing, if none does. */
+static int c64_load_prg(const uchar *prg, long len)
+{
+    long addr, shift, inlen, moved;
+    uchar *img, *in;
+    uchar *pass[C64_MAX_PASSES];
+    int npass, i;
+    size_t outlen = 0;
+
+    /* A program may be packed more than once: Africa Gardens is unpacked
+     * into another packed program, and The Witch, Yellow Peril and The
+     * Black Jewel into one that moves another into place. Unpack until
+     * unp64 recognises no more, then look for the database in the last
+     * result first, and in the program as it is on the tape last:
+     * Seaphant's is not packed. */
+    if (len < 3)
+	return 0;
+    img = calloc(UNP64_OUTPUT_CAPACITY, 1);
+    if (!img)
+	die("Out of memory.");
+    inlen = len < 0x10000 ? len : 0x10000;
+    memcpy(img, prg, inlen);
+    pass[0] = in = img;
+    npass = 1;
+    while (npass < C64_MAX_PASSES)
+    {
+	img = calloc(UNP64_OUTPUT_CAPACITY, 1);
+	if (!img)
+	    break;
+	if (!unp64(in, inlen, img, &outlen, NULL)
+	    && !(outlen = (size_t)c64_moved_program(in, inlen, img))
+	    && !(outlen = (size_t)c64_embedded_basic(in, inlen, img)))
+	{
+	    free(img);
+	    break;
+	}
+	pass[npass++] = in = img;
+	inlen = (long)outlen;
+    }
+
+    /* A header in place in any pass comes before a moved page. */
+    img = NULL;
+    moved = -1;
+    for (i = npass - 1; i >= 0 && !img; i--)
+	if (c64_find_db_shift(pass[i], 0x10000, &shift))
+	    img = pass[i];
+    for (i = npass - 1; i >= 0 && !img; i--)
+	if (c64_find_moved_page(pass[i], &shift, &moved))
+	    img = pass[i];
+    for (i = 0; i < npass; i++)
+	if (pass[i] != img)
+	    free(pass[i]);
+    if (!img)
+	return 0;
+
+    /* Lay the image down as C64 memory, shifted so the database is at 0x804. */
+    arch     = ARCH_C64;
+    mem_base = 0;
+    mem_size = 0xFFFF;   /* mem_size is 16-bit; covers all RAM we touch (<0xD000) */
+    dbver    = 5;
+    memset(zxmemory, 0, sizeof(zxmemory));
+    for (addr = 0x800; addr < 0x10000; addr++)
+    {
+	long si = addr - shift;
+	if (si >= 0 && si < 0x10000)
+	    zxmemory[addr] = img[si];
+    }
+    if (moved >= 0)
+	memcpy(zxmemory + 0x800, img + moved, 0x100);
+    free(img);
+    return 1;
+}
+
 static void load_t64(void)
 {
-    long filelen, dataoff, datalen, addr, shift, inlen, moved;
+    long filelen, dataoff, datalen;
     ushort start;
-    uchar *raw = read_whole_file(".t64", &filelen), *prg, *img, *in;
-    uchar *pass[C64_MAX_PASSES];
-    int npass, i, entries;
-    size_t outlen = 0;
+    uchar *raw = read_whole_file(".t64", &filelen), *prg;
+    int i, entries, found;
 
     if (filelen < 96 || memcmp(raw, "C64", 3) != 0)
 	die("'%s' is not a C64 .t64 tape image.", inname);
@@ -506,70 +580,65 @@ static void load_t64(void)
     prg[1] = (start >> 8) & 0xFF;
     memcpy(prg + 2, raw + dataoff, datalen);
     free(raw);
-
-    /* A program may be packed more than once: Africa Gardens is unpacked
-     * into another packed program, and The Witch, Yellow Peril and The
-     * Black Jewel into one that moves another into place. Unpack until
-     * unp64 recognises no more, then look for the database in the last
-     * result first, and in the program as it is on the tape last:
-     * Seaphant's is not packed. */
-    img = calloc(UNP64_OUTPUT_CAPACITY, 1);
-    if (!img)
-	die("Out of memory.");
-    memcpy(img, prg, datalen + 2 < 0x10000 ? datalen + 2 : 0x10000);
+    found = c64_load_prg(prg, datalen + 2);
     free(prg);
-    pass[0] = prg = img;
-    npass = 1;
-    in = prg;
-    inlen = datalen + 2 < 0x10000 ? datalen + 2 : 0x10000;
-    while (npass < C64_MAX_PASSES)
+    if (!found)
+	die("No C64 Quill database found in '%s'.", inname);
+    fprintf(stderr, ".t64 C64 Quill game loaded.\n");
+}
+
+/* --- C64 .D64 (1541 disk image) loading -------------------------------- *
+ * c64diskimage reads the disk. Each PRG file, in the order of the
+ * directory, is unpacked and searched as the program on a .T64 is, and the
+ * first with a database is played. A disk may hold a game in parts (Bugsy,
+ * Wolfman) or two games (Time and Space): that is the first. Some keep the
+ * database as the Quill saved it, loaded at 0x800 by a loader of their own
+ * (Aussie Adventure, Staff of Power). */
+
+static void load_d64(void)
+{
+    long filelen;
+    uchar *raw = read_whole_file(".d64", &filelen);
+    DiskImage *di = di_create_from_data(raw, (size_t)filelen);
+    char **names;
+    int count, i, k;
+
+    if (!di)
+	die("'%s' is not a C64 disk image.", inname);
+    names = di_get_all_file_names(di, &count);
+    for (i = 0; i < count; i++)
     {
-	img = calloc(UNP64_OUTPUT_CAPACITY, 1);
-	if (!img)
-	    break;
-	if (!unp64(in, inlen, img, &outlen, NULL)
-	    && !(outlen = (size_t)c64_moved_program(in, inlen, img))
-	    && !(outlen = (size_t)c64_embedded_basic(in, inlen, img)))
+	size_t len;
+	int type, found;
+	uchar *prg = di_read_file_number(di, i, &len, &type);
+
+	found = prg && type == 2 && c64_load_prg(prg, (long)len);
+	free(prg);
+	if (found)
 	{
-	    free(img);
+	    /* PETSCII: shifted capitals as capitals; codes some loaders put
+	     * in front of a name to tell files apart are left out. */
+	    char *p = names[i], *q = names[i];
+	    for (; *p; p++)
+	    {
+		uchar c = (uchar)*p;
+		if (c >= 0xC1 && c <= 0xDA)
+		    c -= 0x80;
+		if (c >= 0x20 && c < 0x7F)
+		    *q++ = (char)c;
+	    }
+	    *q = 0;
+	    fprintf(stderr, ".d64 C64 Quill game loaded from \"%s\".\n", names[i]);
 	    break;
 	}
-	pass[npass++] = in = img;
-	inlen = (long)outlen;
     }
-
-    /* A header in place in any pass comes before a moved page. */
-    img = NULL;
-    moved = -1;
-    for (i = npass - 1; i >= 0 && !img; i--)
-	if (c64_find_db_shift(pass[i], 0x10000, &shift))
-	    img = pass[i];
-    for (i = npass - 1; i >= 0 && !img; i--)
-	if (c64_find_moved_page(pass[i], &shift, &moved))
-	    img = pass[i];
-    for (i = 0; i < npass; i++)
-	if (pass[i] != img)
-	    free(pass[i]);
-    if (!img)
+    for (k = 0; k < count; k++)
+	free(names[k]);
+    free(names);
+    di_free(di);
+    free(raw);
+    if (i == count)
 	die("No C64 Quill database found in '%s'.", inname);
-
-    /* Lay the image down as C64 memory, shifted so the database is at 0x804. */
-    arch     = ARCH_C64;
-    mem_base = 0;
-    mem_size = 0xFFFF;   /* mem_size is 16-bit; covers all RAM we touch (<0xD000) */
-    dbver    = 5;
-    memset(zxmemory, 0, sizeof(zxmemory));
-    for (addr = 0x800; addr < 0x10000; addr++)
-    {
-	long si = addr - shift;
-	if (si >= 0 && si < 0x10000)
-	    zxmemory[addr] = img[si];
-    }
-    if (moved >= 0)
-	memcpy(zxmemory + 0x800, img + moved, 0x100);
-    free(img);
-
-    fprintf(stderr, ".t64 C64 Quill game loaded.\n");
 }
 
 /* Whether the 12 bytes at p are the Quill database signature: the game's
@@ -1477,6 +1546,8 @@ void load_game_file(void)
 	load_z80();
     else if (has_extension(inname, ".t64"))
 	load_t64();
+    else if (has_extension(inname, ".d64"))
+	load_d64();
     else if (has_extension(inname, ".tzx"))
 	load_zx_tape(0);
     else if (has_extension(inname, ".tap"))
@@ -1504,11 +1575,14 @@ ushort find_database(void)
 	if (!sig)
 	    die("%s does not seem to be a valid Quill .SNA file. "
 		"If you know it is, you have found a bug.", inname);
-	/* PAW's runner has its colours at 0x9437 too, followed by the
-	 * pointers 0x944E and 0x974E: Zenobi's re-releases of River
-	 * Software's games are PAW games ("A PAWed game" in The Cup). */
-	if (sig == 0x9437 && probe_word(sig + 19) == 0x944E
-	    && probe_word(sig + 21) == 0x974E)
+	/* PAW's runner has colours too, followed by the start and end of its
+	 * fonts, 0x944E and one or more 0x300-byte fonts on: Zenobi's
+	 * re-releases of River Software's games are PAW games ("A PAWed
+	 * game" in The Cup, one font, at 0x9437). So are El Cruzado (three
+	 * fonts), and El Gato con Botas and La Ley del Mas Fuerte, 128K
+	 * games whose colours are at 0xD437 (two). */
+	if (probe_word(sig + 19) == 0x944E && probe_word(sig + 21) > 0x944E
+	    && (probe_word(sig + 21) - 0x944E) % 0x300 == 0)
 	    die("%s is a PAW game, which UnQuill does not play.", inname);
 	fprintf(stderr, "Quill signature found.\n");
 	/* The header follows the 12-byte signature and one more byte. */

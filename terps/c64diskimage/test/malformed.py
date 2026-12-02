@@ -167,10 +167,13 @@ def standard_disk(geo):
 
     disk = Disk(geo)
     expected = []
+    numbered = []  # read by number, the second FIRST is its own file
     for name, data, track, filetype in directory:
         disk.add_file(name, data, track, filetype)
         if filetype != 0 and name != b"":
             expected.append(row("file", name, directory[0][1] if name == b"FIRST" else data))
+            numbered.append(row("number", b"%d %s" % (filetype & 7, name), data))
+    expected += numbered
     expected.append(row("largest", b"", contents(4, 70000)))
     expected.append(row("named", b"FIRST", directory[0][1]))
     return disk, expected
@@ -293,7 +296,7 @@ def damaged_known(tmp, res):
              lambda lines: file_row(lines) == row("file", b"FIRST", whole[:254]))
 
         # the directory
-        names = len(expected) - 2
+        names = len(rows(expected, "file"))
         case("directory links to itself", patched((o(dt, ds), (dt, ds))),
              lambda lines: len(rows(lines, "file")) == 6)  # eight entries, two not listed
         for bad in beyond:

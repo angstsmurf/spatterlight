@@ -6,6 +6,8 @@
  *   c64diskimage_probe <image>
  *
  * file     every name of di_get_all_file_names, read with di_read_file_named
+ * number   every index of that list, read with di_read_file_number; the
+ *          name is the file type and the name
  * largest  di_get_largest_file
  * named    di_get_file_named of the first name
  * ts       di_get_file_at_ts of every track and sector that gives a file,
@@ -94,6 +96,16 @@ int main(int argc, char **argv)
         Line("file", names[i], file, len);
     }
     if (names != NULL && names[count] != NULL)
+        return 3;
+    for (int i = 0; i < count; i++) {
+        int type = -1;
+        uint8_t *file = di_read_file_number(di, i, &len, &type);
+        char name[24];
+        snprintf(name, sizeof name, "%d %s", type, names[i]);
+        Line("number", name, file, len);
+    }
+    if (di_read_file_number(di, count, &len, NULL) != NULL || len != 0
+        || di_read_file_number(di, -1, &len, NULL) != NULL)
         return 3;
 
     Line("largest", "", di_get_largest_file(data, size, &len), len);

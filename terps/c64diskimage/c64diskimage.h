@@ -46,6 +46,14 @@ char **di_get_all_file_names(const DiskImage *di, int *numfiles);
    memory runs out. A file whose chain of sectors goes wrong further on (a
    link off the disk, or back to a sector already read) ends there. */
 
+/* The file at index number (from 0) of the list that
+   di_get_all_file_names() gives, so that files of the same name can each be
+   read, and a name is never taken as a pattern. If type is not NULL it is
+   set to the file type, the low three bits of the type byte of the entry
+   (1 SEQ, 2 PRG, 3 USR, 4 REL), or to 0 if there is no such file. */
+uint8_t *di_read_file_number(const DiskImage *di, int number, size_t *length,
+    int *type);
+
 /* The first file whose name matches name, in which ? matches any character
    and * the rest of the name. No file matches a name of more than 16
    characters. */

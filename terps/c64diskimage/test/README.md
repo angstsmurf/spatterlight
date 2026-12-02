@@ -4,7 +4,7 @@
 tracks, D71, D81, each with or without trailing error info). It began as Per
 Olofsson's diskimage (BSD licence, notice kept), of which little remains after the
 rewrite of October 2026: no writer, no file streams, no error-info handling. The
-header is the whole public API, seven functions with `DiskImage` opaque. Nothing in it calls `exit()`; every failure
+header is the whole public API, eight functions with `DiskImage` opaque. Nothing in it calls `exit()`; every failure
 is NULL.
 
 | Consumer | Uses it for |
@@ -13,10 +13,12 @@ is NULL.
 | `taylor/c64decrunch.c` | Taylor C64 disks |
 | `plus/c64detect.c` | SAGA Plus C64 disks |
 | `scott/test/pictures/c64extract.c` | the saga C64 test rig |
+| `unquill/load.c` | C64 Quill disks (every file by number, the first with a database) |
 
 Built by the Xcode project (target `c64diskimage`, libc64diskimage.dylib) and
 by `scott/Makefile.headless`, `taylor/Makefile.headless`,
-`plus/Makefile.headless` and `scott/test/pictures/Makefile`. `c64unpack.h` lives
+`plus/Makefile.headless`, `scott/test/pictures/Makefile` and
+`unquill/test/Makefile`. `c64unpack.h` lives
 in `terps/unp64/`.
 
 ## The suites

@@ -331,6 +331,41 @@ uint8_t *di_read_file_named(const DiskImage *di, const char *name,
     return NULL;
 }
 
+/* The length of the name of an entry, up to its padding or a NUL */
+static size_t name_length(const uint8_t *entry)
+{
+    const uint8_t *rawname = entry + ENTRY_NAME;
+    size_t len = 0;
+    while (len < NAME_LENGTH && rawname[len] != NAME_PAD && rawname[len] != 0)
+        len++;
+    return len;
+}
+
+uint8_t *di_read_file_number(const DiskImage *di, int number, size_t *length,
+    int *type)
+{
+    DirWalk walk;
+    const uint8_t *entry;
+    int count = 0;
+
+    *length = 0;
+    if (type != NULL)
+        *type = 0;
+    if (number < 0)
+        return NULL;
+    dir_start(&walk, di);
+    while ((entry = dir_next(&walk)) != NULL) {
+        if (name_length(entry) == 0)
+            continue;
+        if (count++ == number) {
+            if (type != NULL)
+                *type = entry[ENTRY_TYPE] & 7;
+            return read_entry(di, entry, length);
+        }
+    }
+    return NULL;
+}
+
 char **di_get_all_file_names(const DiskImage *di, int *numfiles)
 {
     DirWalk walk;
@@ -342,9 +377,7 @@ char **di_get_all_file_names(const DiskImage *di, int *numfiles)
     dir_start(&walk, di);
     while ((entry = dir_next(&walk)) != NULL) {
         const uint8_t *rawname = entry + ENTRY_NAME;
-        size_t len = 0;
-        while (len < NAME_LENGTH && rawname[len] != NAME_PAD && rawname[len] != 0)
-            len++;
+        size_t len = name_length(entry);
         if (len == 0)
             continue;
 
