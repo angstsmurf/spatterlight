@@ -66,6 +66,7 @@
 ### General
 - Crunched Commodore 64 games of Scott Adams, TaylorMade and the Quill unpack about 40% faster on average, and a program that never finishes unpacking is given up on sooner: within a tenth of a second instead of up to a quarter of a second.
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.
+- Files whose first bytes are mostly zeros, such as many disk images, pictures and screen dumps, are no longer taken for Alan 2 games.
 - Text now flows beside a margin image drawn right after a flow break, instead of running underneath it.
 - A picture in the text no longer covers the lines above it when the theme sets a maximum line height. Its line is made tall enough for it, while images no bigger than a character keep to the theme's line height.
 - Command-O no longer brings forward a file dialog or an old panel whose buttons do nothing. It reuses only an Open Game panel that is showing.

@@ -90,6 +90,33 @@ static bool crc_is_correct(byte *story_file, int32 extent_in_bytes, uint32 size_
 }
 
 
+/* The Alan 2 header: see AcdHdr in terps/alan2/acode.h, in Awords */
+enum { ALAN2_HEADER_AWORDS = 41, ALAN2_PACK = 2, ALAN2_DEBUG = 5,
+    ALAN2_DICT = 6, ALAN2_STXS = 14, ALAN2_VRBS = 15, ALAN2_START = 19,
+    ALAN2_MSGS = 20 };
+
+static bool alan2_header_plausible(byte *sf, uint32 size_in_awords)
+{
+    uint32 i, addr;
+
+    if (sf[0] != 2 || sf[1] < 5 || sf[1] > 8 ||
+        read_alan_int_at(sf+ALAN2_PACK*4) > 1 ||
+        read_alan_int_at(sf+ALAN2_DEBUG*4) > 1 ||
+        size_in_awords < ALAN2_HEADER_AWORDS)
+        return false;
+    /* The tables from the dictionary to the messages */
+    for (i = ALAN2_DICT; i <= ALAN2_MSGS; i++) {
+        addr = read_alan_int_at(sf+i*4);
+        if (addr == 0) {
+            if (i == ALAN2_DICT || i == ALAN2_STXS || i == ALAN2_VRBS ||
+                i == ALAN2_START)
+                return false;
+        } else if (addr < ALAN2_HEADER_AWORDS || addr >= size_in_awords)
+            return false;
+    }
+    return true;
+}
+
 /*
  The claim algorithm for Alan files is:
  * For Alan 3, check for the magic word
@@ -99,6 +126,13 @@ static bool crc_is_correct(byte *story_file, int32 extent_in_bytes, uint32 size_
  word address within the file, so check that they're all within
  the file
  * Locate the checksum and verify that it is correct
+ * For alan 2, also check the header itself: a header of zeros has
+ an empty checksum of zero, so the checks above pass any file that
+ starts with one, such as many disk images. Every Alan 2 game file
+ found (2.5 to 2.8) has its version major 2 and minor 5 to 8, pack
+ and debug 0 or 1, a size past the 41-word header, its dictionary,
+ syntax, verb and start tables, and every table address between the
+ header and the end of the code
  */
 static int32 claim_story_file(void *story_file, int32 extent_in_bytes)
 {
@@ -116,6 +150,8 @@ static int32 claim_story_file(void *story_file, int32 extent_in_bytes)
         uint32 crc = 0;
         
         if (size_in_awords > extent_in_bytes/4) return INVALID_STORY_FILE_RV;
+        if (!alan2_header_plausible(sf, size_in_awords))
+            return INVALID_STORY_FILE_RV;
         for (i=24;i<81;i+=4)
             if (read_alan_int_at(sf+i) > extent_in_bytes/4) return INVALID_STORY_FILE_RV;
         for (i=160;i<(size_in_awords*4);i++)
