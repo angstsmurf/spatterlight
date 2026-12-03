@@ -58,6 +58,7 @@
 #include <string.h>
 
 #include "loader_internal.h"
+#include "../../common_utils/dsk_image.h"
 
 /* Games */
 
@@ -96,11 +97,7 @@ static const struct cpc_game cpc_games[] = {
 /* Disk images */
 
 #define MAX_IMAGE_SIZE 0x100000
-#define SECTOR 512
-#define BLOCK 1024
-#define DIR_ENTRIES 64
-#define DIR_ENTRY 32
-#define MAX_TRACK_SECTORS 29
+#define SECTOR DSK_SECTOR
 #define MAX_DISKS 4
 #define FILE_NUMBERS 9
 
@@ -109,9 +106,9 @@ struct cpc_disk
 	char *path;
 	type8 *image;
 	type32 size;
-	type32 *sector;      /* offsets of the sectors, in the order of their
-	                        numbers, from the first of the directory on */
-	type32 sector_count;
+	type8 *flat;         /* the sectors, track by track, in the order of
+	                        their numbers */
+	struct cpm_volume files; /* flat from the directory on */
 	int spectrum;        /* a Spectrum +3 disk */
 };
 
@@ -119,63 +116,46 @@ static void free_disk(struct cpc_disk *d)
 {
 	free(d->path);
 	free(d->image);
-	free(d->sector);
+	free(d->flat);
 	memset(d, 0, sizeof(*d));
 }
 
-/* Finds the sectors of a disk image, plain or "extended": a 256 byte
-   header, then the tracks, each a 256 byte header with a list of its
-   sectors followed by their data. */
+/* Reads the sectors of a disk image into d->flat and finds its directory.
+   Every track must be whole, with sectors of 512 bytes. */
 static int map_sectors(struct cpc_disk *d)
 {
-	const type8 *image = d->image;
-	int extended = !memcmp(image, "EXTENDED", 8);
-	type32 tracks, pos = 0x100, t, reserved = 0;
+	struct dsk_image disk;
+	struct dsk_track track;
+	type32 tracks, t, sectors = 0, reserved = 0;
+	size_t length;
 
-	if (!extended && memcmp(image, "MV - CPC", 8))
+	if (!dsk_open(&disk, d->image, d->size))
 		return 0;
-	tracks = (type32)image[0x30] * image[0x31];
-	if (!tracks || tracks > 0x100 - 0x34 ||
-		!(d->sector = calloc(tracks * MAX_TRACK_SECTORS, sizeof(type32))))
+	tracks = (type32)d->image[0x30] * d->image[0x31];
+	if (!tracks || tracks > 0x100 - 0x34)
 		return 0;
 	for (t = 0; t < tracks; t++)
 	{
-		type32 size = extended ? image[0x34 + t] * 0x100u : le16(image + 0x32);
-		const type8 *head = image + pos;
-		type8 order[MAX_TRACK_SECTORS];
-		type32 at[MAX_TRACK_SECTORS];
-		type32 count, i, j, next = pos + 0x100;
+		int i, got = dsk_track(&disk, (int)t, &track);
 
-		if (!size)
+		if (!got)
 			continue;
-		if (pos + 0x100 > d->size || memcmp(head, "Track-Info", 10))
+		if (got < 0 || track.size_code != 2)
 			return 0;
-		count = head[0x15];
-		if (head[0x14] != 2 || count > MAX_TRACK_SECTORS)
-			return 0;
-		for (i = 0; i < count; i++)
-		{
-			/* An extended image gives each sector's stored length. */
-			type32 stored = extended ? le16(head + 0x18 + 8 * i + 6) : SECTOR;
-
-			at[i] = next;
-			next += stored;
-			if (stored < SECTOR || next > d->size)
+		for (i = 0; i < track.count; i++)
+			if (track.sector[i].size < SECTOR)
 				return 0;
-			for (j = i; j > 0 && head[0x18 + 8 * order[j - 1] + 2] > head[0x18 + 8 * i + 2]; j--)
-				order[j] = order[j - 1];
-			order[j] = (type8)i;
-		}
 		/* A CPC data disk has sectors C1 to C9 and starts with its
 		   directory; a system disk has 41 to 49 and two tracks before
 		   it. A Spectrum +3 disk has 1 to 9; its first sector says how
 		   it is laid out, and only the layout the games came on (one
 		   track before the directory, blocks of 1024 bytes, 64
 		   directory entries) is read. */
-		if (t == 0 && count)
+		if (t == 0 && track.count)
 		{
-			type8 first = head[0x18 + 8 * order[0] + 2];
-			const type8 *spec = image + at[order[0]];
+			type8 first = track.sector[0].id;
+			const type8 *spec = track.sector[0].data;
+			type32 count = (type32)track.count;
 
 			if (first == 0x41)
 				reserved = 2 * count;
@@ -188,24 +168,22 @@ static int map_sectors(struct cpc_disk *d)
 			else if (first != 0xC1)
 				return 0;
 		}
-		for (i = 0; i < count; i++)
-		{
-			if (reserved)
-				reserved--;
-			else
-				d->sector[d->sector_count++] = at[order[i]];
-		}
-		pos += size;
+		sectors += (type32)track.count;
 	}
-	return d->sector_count >= DIR_ENTRIES * DIR_ENTRY / SECTOR;
+	if (sectors < reserved + CPM_DIR_SIZE / SECTOR ||
+		!(d->flat = dsk_flatten(&disk, SECTOR, &length)))
+		return 0;
+	d->files.data = d->flat + reserved * SECTOR;
+	d->files.len = length - reserved * SECTOR;
+	return 1;
 }
 
 /* Returns directory entry n, or 0 if it isn't a file. */
 static const type8 *dir_entry(const struct cpc_disk *d, type32 n)
 {
-	const type8 *e = d->image + d->sector[n * DIR_ENTRY / SECTOR] + n * DIR_ENTRY % SECTOR;
+	const type8 *e = cpm_entry(&d->files, (int)n);
 
-	return e[0] == 0 ? e : 0;
+	return e && e[0] == 0 ? e : 0;
 }
 
 /* If the entry is a numbered file of the game, returns its number, else
@@ -236,7 +214,7 @@ static const struct cpc_game *game_of_disk(const struct cpc_disk *d)
 	{
 		unsigned found = 0;
 
-		for (i = 0; i < DIR_ENTRIES; i++)
+		for (i = 0; i < CPM_DIR_ENTRIES; i++)
 		{
 			const type8 *e = dir_entry(d, i);
 			int number = e ? file_number(e, &cpc_games[g]) : -1;
@@ -345,38 +323,39 @@ static int find_disks(const char *path, struct cpc_set *s)
 
 /* Appends numbered file of the game from a disk. A file is one or more
    directory entries ("extents"), each with a count of 128 byte records
-   and up to 16 block numbers; a block is two sectors. Returns 0 if the
-   file isn't on the disk or is damaged. */
+   and up to 16 block numbers. Returns 0 if the file isn't on the disk or
+   is damaged. */
 static int read_file_from(const struct cpc_disk *d, const struct cpc_game *g, int number,
 	struct ldr_buf *out)
 {
-	type32 extent, start = out->len;
+	const type8 *extents[CPM_DIR_ENTRIES];
+	type32 n, start = out->len;
+	int count = 0, x;
 
-	for (extent = 0; extent < DIR_ENTRIES; extent++)
+	for (n = 0; n < CPM_DIR_ENTRIES && !count; n++)
 	{
-		const type8 *e = 0;
-		type32 i, bytes, block;
+		const type8 *e = dir_entry(d, n);
 
-		for (i = 0; i < DIR_ENTRIES && !e; i++)
-			if ((e = dir_entry(d, i)) &&
-				(file_number(e, g) != number || (e[12] & 0x1Fu) + 32u * e[14] != extent))
-				e = 0;
-		if (!e)
-			break;
-		bytes = (e[15] > 128 ? 128u : e[15]) * 128;
-		for (i = 0; bytes; i++, bytes -= block)
+		if (e && file_number(e, g) == number)
+			count = cpm_extents(&d->files, (int)n, extents);
+	}
+	for (x = 0; x < count && cpm_extent_number(extents[x]) == x; x++)
+	{
+		const type8 *e = extents[x];
+		type32 i, bytes, size;
+
+		bytes = (type32)cpm_extent_size(e);
+		for (i = 0; bytes; i++, bytes -= size)
 		{
-			type32 sector = 2u * e[16 + i];
+			const type8 *block = i < 16 ? cpm_block(&d->files, e[16 + i]) : 0;
 
-			block = bytes < BLOCK ? bytes : BLOCK;
-			if (i >= 16 || !sector || sector + 1 >= d->sector_count)
+			size = bytes < CPM_BLOCK ? bytes : CPM_BLOCK;
+			if (!block)
 			{
 				out->len = start;
 				return 0;
 			}
-			ldr_buf_add(out, d->image + d->sector[sector], block < SECTOR ? block : SECTOR);
-			if (block > SECTOR)
-				ldr_buf_add(out, d->image + d->sector[sector + 1], block - SECTOR);
+			ldr_buf_add(out, block, size);
 		}
 		if (e[15] < 128)
 			break;

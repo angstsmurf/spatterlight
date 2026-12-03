@@ -28,6 +28,7 @@ CPPFLAGS += -I../emu -I../loaders -MMD -MP
 
 EMU := ../emu
 LDR := ../loaders
+COMMON := ../../common_utils
 SRC := $(EMU)/emu.c $(EMU)/emu_load.c $(EMU)/emu_media.c $(EMU)/emu_hints.c \
 	$(EMU)/emu_items.c $(EMU)/emu_undo.c $(EMU)/emu_native.c $(EMU)/emu_native_amiga.c $(EMU)/m68k.c \
 	$(EMU)/emu_text.c $(EMU)/emu_parser.c \
@@ -38,7 +39,8 @@ SRC := $(EMU)/emu.c $(EMU)/emu_load.c $(EMU)/emu_media.c $(EMU)/emu_hints.c \
 	$(LDR)/loader_68k.c $(LDR)/loader_68k_games.c $(LDR)/unpack_68k.c \
 	$(LDR)/amiga_title.c $(LDR)/loader_msdos.c \
 	$(LDR)/loader_c64.c $(LDR)/loader_cpc.c $(LDR)/loader_atari8.c \
-	$(LDR)/loader_apple2.c $(LDR)/loader_archimedes.c
+	$(LDR)/loader_apple2.c $(LDR)/loader_archimedes.c \
+	$(COMMON)/dsk_image.c
 
 OBJDIR := obj
 OBJ := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRC))) $(OBJDIR)/magtest.o
@@ -50,6 +52,9 @@ $(OBJDIR)/%.o: $(EMU)/%.c | $(OBJDIR)
 	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<
 
 $(OBJDIR)/%.o: $(LDR)/%.c | $(OBJDIR)
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<
+
+$(OBJDIR)/dsk_image.o: $(COMMON)/dsk_image.c | $(OBJDIR)
 	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<
 
 $(OBJDIR)/magtest.o: magtest.c | $(OBJDIR)

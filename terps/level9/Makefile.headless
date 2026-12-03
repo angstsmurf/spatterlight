@@ -26,7 +26,7 @@ CFLAGS   := -O0 -g $(INC) $(DEPFLAGS) -include stddef.h \
             -DSPATTERLIGHT -DBITMAP_DECODER -DNEED_STRICMP_PROTOTYPE
 
 SRCS := level9.c bitmap.c Glk/glk.c test/headless_stubs.c \
-        $(COMMON_DIR)/randomness.c \
+        $(COMMON_DIR)/randomness.c $(COMMON_DIR)/dsk_image.c \
         $(wildcard $(Z80_DIR)/*.c) \
         $(PROBE_DIR)/text_main.c
 OBJS := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRCS)))

@@ -15,6 +15,7 @@ don't rename them.
 | `glk_rocks.h` | the three window rocks | nothing | through `common_defines.h`; comprehend |
 | `fatal.h` | prototype of `Fatal` | nothing | `memory_allocation.c`, `common_utils.h` |
 | `randomness.[ch]` | xoshiro128** `erkyrath_random`, saveable state | libc | most interpreters |
+| `dsk_image.[ch]` | CPC and +3 `.dsk` disk images, and the CP/M files on them | libc | unquill, level9, magnetic (and babel) |
 | `rgbsurface.h` | header-only RGB drawing, sent to a Glk window | Glk, by way of the includer | scarier |
 | `memory_allocation.[ch]` | checked allocators | `Fatal` | scott, plus, taylor, apple2draw |
 | `common_file_utils.[ch]` | whole-file reads, file length | allocators | scott, plus, taylor |
@@ -37,7 +38,8 @@ keeps its own upstream RNG, and `randomness.c` is kept close to that upstream
 (hence `TRUE`/`FALSE`).
 
 The Gargoyle fork also carries these files, so a sync has to include `byteorder.h`,
-`fatal.h`, `glk_rocks.h` and `randomness.[ch]`.
+`fatal.h`, `glk_rocks.h` and `randomness.[ch]`. The next sync of UnQuill, Level 9 or
+Magnetic needs `dsk_image.[ch]` too.
 
 A new header needs a file reference and a group entry in
 `Spatterlight.xcodeproj/project.pbxproj`.

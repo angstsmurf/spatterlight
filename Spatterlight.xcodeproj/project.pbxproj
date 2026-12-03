@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		D5C1A6E00000000000000007 /* dsk_image.c in Sources */ = {isa = PBXBuildFile; fileRef = D5C1A6E00000000000000002 /* dsk_image.c */; };
+		D5C1A6E00000000000000006 /* dsk_image.c in Sources */ = {isa = PBXBuildFile; fileRef = D5C1A6E00000000000000002 /* dsk_image.c */; };
+		D5C1A6E00000000000000005 /* dsk_image.c in Sources */ = {isa = PBXBuildFile; fileRef = D5C1A6E00000000000000002 /* dsk_image.c */; };
+		D5C1A6E00000000000000004 /* dsk_image.c in Sources */ = {isa = PBXBuildFile; fileRef = D5C1A6E00000000000000002 /* dsk_image.c */; };
+		D5C1A6E00000000000000003 /* dsk_image.c in Sources */ = {isa = PBXBuildFile; fileRef = D5C1A6E00000000000000002 /* dsk_image.c */; };
 		C3C379432FD0DA290006039B /* 6502_emu.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF3D296C9C040094DE93 /* 6502_emu.c */; };
 		C3C379442FD0DA290006039B /* exo_util.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF40296C9C050094DE93 /* exo_util.c */; };
 		C3C379452FD0DA290006039B /* unp64.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF49296C9C120094DE93 /* unp64.c */; };
@@ -3847,6 +3852,8 @@
 		C3BEC23975B0124EC6348FF6 /* GlkTextGridWindowPrivate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GlkTextGridWindowPrivate.h; sourceTree = "<group>"; };
 		C3C0A5E100000000000000A1 /* companion_search.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = companion_search.c; sourceTree = "<group>"; };
 		C3C0A5E100000000000000A2 /* companion_search.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = companion_search.h; sourceTree = "<group>"; };
+		D5C1A6E00000000000000001 /* dsk_image.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = dsk_image.h; sourceTree = "<group>"; };
+		D5C1A6E00000000000000002 /* dsk_image.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = dsk_image.c; sourceTree = "<group>"; };
 		C3C0A5E100000000000000A5 /* vector_oplist.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = vector_oplist.h; sourceTree = "<group>"; };
 		C3C0A5E100000000000000A6 /* c64unpack.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = c64unpack.h; sourceTree = "<group>"; };
 		C3C0EE5F278B96CF0044A615 /* scott_game_info.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = scott_game_info.h; sourceTree = "<group>"; usesTabs = 0; };
@@ -6752,6 +6759,8 @@
 				C31919B22EF6B97E0062991C /* common_file_utils.c */,
 				C3C0A5E100000000000000A2 /* companion_search.h */,
 				C3C0A5E100000000000000A1 /* companion_search.c */,
+				D5C1A6E00000000000000001 /* dsk_image.h */,
+				D5C1A6E00000000000000002 /* dsk_image.c */,
 				C35032ED2F37EF0900BD32A6 /* randomness.h */,
 				C35032EE2F37EF0900BD32A6 /* randomness.c */,
 				C3A51F0000000000000000D1 /* rgbsurface.h */,
@@ -8773,6 +8782,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D5C1A6E00000000000000007 /* dsk_image.c in Sources */,
 				78D199127B254117B4B1AE6D /* NSAlert+Spatterlight.m in Sources */,
 				C396E28A2F814ED500B6308A /* messagenames.c in Sources */,
 				C3CB504C2662606600A95BE2 /* CoverImageHandler.m in Sources */,
@@ -8945,6 +8955,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D5C1A6E00000000000000004 /* dsk_image.c in Sources */,
 				C39DE2621ECB76C400CE5B70 /* bitmap.c in Sources */,
 				C39DE2601ECB76A100CE5B70 /* glk.c in Sources */,
 				9650381309F2A4870083E64E /* level9.c in Sources */,
@@ -8956,6 +8967,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D5C1A6E00000000000000005 /* dsk_image.c in Sources */,
 				9650381409F2A4910083E64E /* emu.c in Sources */,
 				4D57444F53000000000001B8 /* emu_load.c in Sources */,
 				4D57444F53000000000001BA /* emu_media.c in Sources */,
@@ -9006,6 +9018,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D5C1A6E00000000000000003 /* dsk_image.c in Sources */,
 				966EFA3A09F62D0D00FA7F19 /* condact.c in Sources */,
 				966EFA3B09F62D0D00FA7F19 /* playgame.c in Sources */,
 				966EFA3C09F62D0D00FA7F19 /* text.c in Sources */,
@@ -9201,6 +9214,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D5C1A6E00000000000000006 /* dsk_image.c in Sources */,
 				C3C379432FD0DA290006039B /* 6502_emu.c in Sources */,
 				C3C379442FD0DA290006039B /* exo_util.c in Sources */,
 				C3C379452FD0DA290006039B /* unp64.c in Sources */,

@@ -2,9 +2,10 @@
 """Check that the Xcode project's magnetic target and test/Makefile build
 the same sources as are in emu/, loaders/ and Glk/.
 
-Every .c file in emu/, loaders/ and Glk/ must be in the Sources phase of
-the magnetic target, and every one in emu/ and loaders/ must be in the SRC
-of test/Makefile; neither may list a file that isn't there. Every .h file
+Every .c file in emu/, loaders/ and Glk/, and the files shared from
+terps/common_utils, must be in the Sources phase of the magnetic target,
+and all but those of Glk/ in the SRC of test/Makefile; neither may list a
+file that isn't there. Every .h file
 must be in the project. Files are compared by their path from
 terps/magnetic, so a file the project finds in the wrong folder counts as
 missing. Run by `make check-sources`.
@@ -21,6 +22,9 @@ PROJECT = os.path.join(MAGNETIC, '..', '..', 'Spatterlight.xcodeproj',
 
 
 FOLDERS = ('emu', 'loaders', 'Glk')
+# The files of terps/common_utils the interpreter builds. The project knows
+# them by their names alone.
+SHARED = ('dsk_image.c',)
 
 
 def magnetic_path(path):
@@ -68,8 +72,8 @@ def project_files(text):
 def makefile_sources():
     text = open(os.path.join(HERE, 'Makefile')).read()
     src = re.search(r'^SRC :=(.*?)(?:\n\n|\n[A-Z])', text, re.S | re.M)
-    folders = {'EMU': 'emu', 'LDR': 'loaders'}
-    return set(folders[var] + '/' + name for var, name in
+    folders = {'EMU': 'emu/', 'LDR': 'loaders/', 'COMMON': ''}
+    return set(folders[var] + name for var, name in
                re.findall(r'\$\((\w+)\)/([\w.]+\.c)', src.group(1)))
 
 
@@ -90,13 +94,14 @@ def main():
         for name in sorted(names):
             problems.append('%s: %s' % (name, message))
 
-    report((interp | glk) - compiled,
+    shared = set(SHARED)
+    report((interp | glk | shared) - compiled,
            'not built by the magnetic target of the Xcode project')
-    report(compiled - interp - glk,
+    report(compiled - interp - glk - shared,
            'built by the magnetic target but not in emu/, loaders/ or Glk/')
     make = makefile_sources()
-    report(interp - make, 'not in SRC of test/Makefile')
-    report(make - interp,
+    report((interp | shared) - make, 'not in SRC of test/Makefile')
+    report(make - interp - shared,
            'in SRC of test/Makefile but not in emu/ or loaders/')
     report(headers - known, 'not in the Xcode project')
 

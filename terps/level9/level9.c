@@ -44,6 +44,7 @@
 #include <time.h>
 
 #include "level9.h"
+#include "../common_utils/dsk_image.h"
 #include "decompressz80.h"
 #include "randomness.h"
 
@@ -1299,112 +1300,42 @@ static int cont_name_digit(const char *nm)
 	return -1;
 }
 
-/* True if directory slot `e` holds a live file entry (user 0..15, printable
- * 8.3 name); copies the 11-byte name into nm2[12] when non-NULL. */
-static int dsk_dir_entry(L9BYTE *lf, L9UINT32 base, int e, char *nm2)
-{
-	L9BYTE *ent = lf + base + e * 32;
-	int k;
-	if (ent[0] > 15) return 0;
-	for (k = 0; k < 11; k++) {
-		char ch = ent[1 + k] & 0x7f;
-		if ((L9BYTE)ch < 32) return 0;
-		if (nm2) nm2[k] = ch;
-	}
-	if (nm2) nm2[11] = 0;
-	return 1;
-}
-
-/* Reassemble the next catalogue file from its 1 KB allocation blocks. Returns
- * each distinct filename once (in order of first appearance), advancing *eidx
- * past that first directory slot; 0 = no more files.
- *
- * A file larger than one 16 KB extent spans several directory entries, and
- * CP/M does not guarantee they are consecutive or in extent order — Ingrid's
- * Back, for instance, stores some extents reversed (ext 1 before ext 0) and
- * even interleaved with other files.  So we gather every extent that shares
- * this name across the whole directory and concatenate their blocks in
- * ascending extent-number (EX + 32*S2) order. */
-static L9UINT32 dsk_read_file(L9BYTE *lf, L9UINT32 lflen, L9UINT32 base,
+/* Reads the next file of the directory that starts `base` bytes into a flat
+ * image (dsk_flatten()), each file once, in order of its first entry. Advances
+ * *eidx past that entry; returns the bytes read, rounded up to the 1 KB block,
+ * or 0 if there are no more files. */
+static L9UINT32 dsk_next_file(L9BYTE *lf, L9UINT32 lflen, L9UINT32 base,
 			      int *eidx, L9BYTE *out, L9UINT32 outmax, char *nm)
 {
-	int e = *eidx, k, p, a, c;
-	for (; e < 64; e++) {
-		char cur[12];
-		int eo[64], en[64], ne = 0;
-		L9UINT32 fl = 0;
-		if (!dsk_dir_entry(lf, base, e, cur)) continue;
-		/* Act only on a filename's first slot: a later extent whose name
-		 * appeared earlier was already returned with that first slot. */
-		for (p = 0; p < e; p++)
-			if (dsk_dir_entry(lf, base, p, NULL)
-			    && memcmp(lf + base + p * 32 + 1, lf + base + e * 32 + 1, 11) == 0)
-				break;
-		if (p < e) continue;
-		/* Collect all extents of this name, then sort by extent number. */
-		for (c = 0; c < 64; c++) {
-			L9BYTE *ce = lf + base + c * 32;
-			if (!dsk_dir_entry(lf, base, c, NULL)) continue;
-			if (memcmp(ce + 1, lf + base + e * 32 + 1, 11) != 0) continue;
-			eo[ne] = c; en[ne] = ce[12] + 32 * ce[14]; ne++;
-		}
-		for (a = 0; a < ne; a++)
-			for (c = a + 1; c < ne; c++)
-				if (en[c] < en[a]) {
-					int t = en[a]; en[a] = en[c]; en[c] = t;
-					t = eo[a]; eo[a] = eo[c]; eo[c] = t;
-				}
-		for (a = 0; a < ne; a++) {
-			L9BYTE *de = lf + base + eo[a] * 32;
-			for (k = 0; k < 16; k++) {
-				int blk = de[16 + k];
-				if (blk && fl + 1024 <= outmax && base + (L9UINT32)blk * 1024 + 1024 <= lflen) {
-					memcpy(out + fl, lf + base + (L9UINT32)blk * 1024, 1024);
-					fl += 1024;
-				}
-			}
-		}
+	struct cpm_volume vol;
+	int e;
+
+	vol.data = lf + base;
+	vol.len = lflen - base;
+	for (e = *eidx; e < CPM_DIR_ENTRIES; e++) {
+		L9UINT32 fl;
+		if (!cpm_first_entry(&vol, e)) continue;
+		fl = (L9UINT32)cpm_read(&vol, e, out, outmax, NULL);
+		if (!fl) continue;
 		*eidx = e + 1;
-		memcpy(nm, cur, 12);
+		cpm_name(cpm_entry(&vol, e), nm);
 		return fl;
 	}
 	*eidx = e;
 	return 0;
 }
 
-/* Flatten a +3 / Amstrad CPC .dsk (EXTENDED or "MV - CPC") into its logical
- * CP/M sector image: each track's sectors concatenated in ascending sector-id
- * order. Returns a malloc'd buffer and its length; caller frees. */
+/* The sectors of a .dsk image as one flat buffer; NULL if it isn't one.
+ * Caller frees. */
 static L9BYTE *dsk_to_logical(L9BYTE *raw, L9UINT32 rawlen, L9UINT32 *lflen_out)
 {
-	int ext = (raw[0] == 'E'), ntr = raw[0x30], nsd = raw[0x31], t;
-	L9UINT32 std = raw[0x32] | (raw[0x33] << 8);
-	L9UINT32 lflen = 0, pos = 0x100;
-	L9BYTE *lf = malloc((L9UINT32)ntr * nsd * 9 * 1024 + 0x4000);
-	if (!lf) return NULL;
-	for (t = 0; t < ntr * nsd; t++) {
-		L9UINT32 tsz = ext ? (L9UINT32)raw[0x34 + t] * 256 : std;
-		L9BYTE *th = raw + pos;
-		int nsec, s, a, c, order[64];
-		L9UINT32 soff[64], slen[64], so = 0x100;
-		if (tsz == 0) continue;
-		if (pos + tsz > rawlen) break;
-		if (memcmp(th, "Track-Info", 10) != 0) { pos += tsz; continue; }
-		nsec = th[0x15]; if (nsec > 64) nsec = 64;
-		for (s = 0; s < nsec; s++) {
-			L9BYTE *si = th + 0x18 + s * 8;
-			L9UINT32 dl = ext ? (si[6] | (si[7] << 8)) : ((L9UINT32)128 << th[0x14]);
-			if (dl == 0) dl = (L9UINT32)128 << si[3];
-			soff[s] = so; slen[s] = dl; order[s] = s; so += dl;
-		}
-		for (a = 0; a < nsec; a++)
-			for (c = a + 1; c < nsec; c++)
-				if (th[0x18 + order[c]*8 + 2] < th[0x18 + order[a]*8 + 2])
-					{ int tt = order[a]; order[a] = order[c]; order[c] = tt; }
-		for (s = 0; s < nsec; s++) { memcpy(lf + lflen, th + soff[order[s]], slen[order[s]]); lflen += slen[order[s]]; }
-		pos += tsz;
-	}
-	*lflen_out = lflen;
+	struct dsk_image disk;
+	size_t len;
+	L9BYTE *lf;
+
+	if (!dsk_open(&disk, raw, rawlen)) return NULL;
+	lf = dsk_flatten(&disk, 0, &len);
+	if (lf) *lflen_out = (L9UINT32)len;
 	return lf;
 }
 
@@ -1430,7 +1361,7 @@ static L9BYTE *extract_dsk(L9BYTE *raw, L9UINT32 rawlen, int part_index,
 		char nm[12];
 		for (part = 0; part < 10; part++) { pd[part] = pa[part] = NULL; pdl[part] = pal[part] = 0; }
 		eidx = 0;
-		while ((fl = dsk_read_file(lf, lflen, base, &eidx, fbuf, 0x20000, nm)) != 0) {
+		while ((fl = dsk_next_file(lf, lflen, base, &eidx, fbuf, 0x20000, nm)) != 0) {
 			int o, dig = cont_name_digit(nm);
 			if (!cont_name_has(nm, "GAMEDAT") && !cont_name_has(nm, "SMALLGD")) continue;
 			for (o = 0; o <= 128; o += 128)
@@ -1443,7 +1374,7 @@ static L9BYTE *extract_dsk(L9BYTE *raw, L9UINT32 rawlen, int part_index,
 		}
 		if (hdr < 0) continue;
 		eidx = 0;
-		while ((fl = dsk_read_file(lf, lflen, base, &eidx, fbuf, 0x20000, nm)) != 0) {
+		while ((fl = dsk_next_file(lf, lflen, base, &eidx, fbuf, 0x20000, nm)) != 0) {
 			int dig = cont_name_digit(nm);
 			L9UINT16 s;
 			if (!cont_name_has(nm, "ACODE") && !cont_name_has(nm, "ACD")) continue;
@@ -1503,7 +1434,7 @@ static L9BYTE *extract_dsk(L9BYTE *raw, L9UINT32 rawlen, int part_index,
  * The data passed to cb is owned here and valid only during the call. Returns
  * the number of files emitted, or -1 if raw is not a CPC/+3 disk image.
  *
- * This shares dsk_to_logical() and dsk_read_file() with extract_dsk(); the
+ * This shares dsk_to_logical() and dsk_next_file() with extract_dsk(); the
  * graphics layer uses it to pull picture files (title.pic / 1.pic /
  * allpics.pic) out of a disk image when they are not present as loose files. */
 int DiskCatalogue(L9BYTE *raw, L9UINT32 rawlen, const char *ext3,
@@ -1514,9 +1445,6 @@ int DiskCatalogue(L9BYTE *raw, L9UINT32 rawlen, const char *ext3,
 	L9BYTE *lf, *fbuf;
 	int count = 0;
 
-	if (rawlen < 0x100
-	    || (memcmp(raw, "EXTENDED", 8) != 0 && memcmp(raw, "MV - CPC", 8) != 0))
-		return -1;
 	lf = dsk_to_logical(raw, rawlen, &lflen);
 	if (!lf) return -1;
 	fbuf = malloc(0x40000);		/* picture files exceed the 0x20000 datafile cap */
@@ -1529,7 +1457,7 @@ int DiskCatalogue(L9BYTE *raw, L9UINT32 rawlen, const char *ext3,
 		int eidx = 0, any = 0;
 		L9UINT32 fl;
 		char nm[12];
-		while ((fl = dsk_read_file(lf, lflen, base, &eidx, fbuf, 0x40000, nm)) != 0) {
+		while ((fl = dsk_next_file(lf, lflen, base, &eidx, fbuf, 0x40000, nm)) != 0) {
 			any = 1;
 			if (!ext3
 			    || (toupper((unsigned char)nm[8]) == ext3[0]
