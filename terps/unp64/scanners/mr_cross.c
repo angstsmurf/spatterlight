@@ -36,7 +36,7 @@ void scnMrCross(UnpStr *unp) {
 				unp->_forced = p;
 				unp->_retAdr = READ_LE_UINT16(&mem[p + 0x9a]);
 				unp->_strMem = READ_LE_UINT16(&mem[p + 0x4d]);
-				unp->_monEnd = (unsigned int)((mem[p + 0x87]) << 24 |
+				unp->_monEnd = ((uint32_t)mem[p + 0x87] << 24 |
 							   (mem[p + 0x86]) << 16 |
 							   (mem[p + 0x8d]) << 8 |
 							   (mem[p + 0x8c]));

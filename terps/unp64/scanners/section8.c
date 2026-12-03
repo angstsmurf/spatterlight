@@ -18,7 +18,7 @@ void scnSection8(UnpStr *unp) {
 	int p;
 	if (unp->_depAdr == 0) {
 		for (p = 0x810; p <= 0x828; p++) {
-			if (u32eq(mem + p, (unsigned int)(0x00BD00A2 + (((p & 0xff) + 0x11) << 24))) &&
+			if (u32eq(mem + p, 0x00BD00A2 + ((uint32_t)((p & 0xff) + 0x11) << 24)) &&
 				u32eq(mem + p + 0x04, 0x01009D08) &&
 				u32eq(mem + p + 0x10, 0x34A97801) &&
 				u32eq(mem + p + 0x6a, 0xB1017820) &&

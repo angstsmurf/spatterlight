@@ -58,7 +58,7 @@ void scnExpert(UnpStr *unp) {
 					}
 				}
 				if (p && !unp->_idOnly) {
-					p |= (p << 24) | (p << 16) | (p << 8);
+					p |= (int)((uint32_t)p << 24) | (p << 16) | (p << 8);
 					for (q = 0x980; q < 0xfff0; q++) {
 						if (((mem[q] ^ (p & 0xff)) == 0xac) &&
 							((mem[q + 3] ^ (p & 0xff)) == 0xc0) &&
@@ -99,7 +99,7 @@ void scnExpert(UnpStr *unp) {
 			u32eq(mem + 0x831, 0x05860485) &&
 			u32eq(mem + 0x998, 0x00084C9A)) {
 			p = mem[0x919];
-			q = p << 24 | p << 16 | p << 8 | p;
+			q = (int)((uint32_t)p << 24) | p << 16 | p << 8 | p;
 			for (p = 0x900; p < 0xfff0; p++) {
 				if ((u32eqxored(mem + p, q, 0xA2F3D0CA)) &&
 					((mem[p + 0x05] ^ (q & 0xff)) == 0x4c)) {
@@ -122,7 +122,7 @@ void scnExpert(UnpStr *unp) {
 			u32eq(mem + 0x823, 0x05860485) &&
 			u32eq(mem + 0x9a0, 0x00084C9A)) {
 			p = mem[0x923];
-			q = p << 24 | p << 16 | p << 8 | p;
+			q = (int)((uint32_t)p << 24) | p << 16 | p << 8 | p;
 			for (p = 0x900; p < 0xfff0; p++) {
 				if (u32eqxored(mem + p, q, 0xA2F3D0CA) &&
 					((mem[p + 0x05] ^ (q & 0xff)) == 0x4c)) {

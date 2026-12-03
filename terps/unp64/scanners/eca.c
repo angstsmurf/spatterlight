@@ -126,7 +126,7 @@ void scnECA(UnpStr *unp) {
 						for (q = 0x110; q < 0x11f; q++) {
 							if (u32eq(mem + p + q, 0x99EF00B9) &&
 								mem[p + q + 0x12] == 0xc9) {
-								unp->_ecaFlg |= (mem[p + q + 0x13] - 0xf) << 24;
+								unp->_ecaFlg |= (uint32_t)(mem[p + q + 0x13] - 0xf) << 24;
 								break;
 							}
 						}
