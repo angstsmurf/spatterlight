@@ -1,0 +1,318 @@
+# Magical Mystery Tour, the earlier (original) editions; based on CASA 15473 by Dorothy Millard
+
+# key press
+
+inventory
+examine suit
+examine ticket
+# changed: ENTER BUS, not BOARD BUS, in this edition
+enter bus
+wait
+s
+w
+in
+examine stove
+examine soot
+out
+e
+n
+e
+wash hands
+# key press
+
+look
+get amulet
+examine amulet
+wear amulet
+examine toad
+examine lilypad
+get gem
+examine gem
+kiss toad
+dig mud
+get pouch
+open pouch
+# key press
+
+# added: the matches have to be taken out in this edition
+get matches
+w
+s
+u
+u
+examine nest
+# key press
+
+get acorn
+d
+drop acorn
+# key press
+
+examine hideaway
+# key press
+
+get parchment
+read parchment
+d
+n
+w
+w
+n
+get garlic
+examine vegetation
+# key press
+
+get henbane
+w
+get sage
+nw
+e
+get cuckoo
+# added: the pole is beside the plant in this edition
+get pole
+sw
+e
+n
+enter bus
+wait
+e
+examine box
+push button
+w
+s
+read sign
+s
+dig gravel
+get coin
+n
+n
+w
+w
+read sign
+enter door
+examine bar
+# key press
+
+get glass
+fill glass
+drink beer
+examine crack
+examine crack
+get cap
+wear cap
+d
+light match
+examine hole
+get onion
+u
+e
+e
+e
+wait
+n
+n
+w
+light match
+examine crack
+u
+w
+n
+read sign
+buy vouchers
+give gem
+s
+se
+get rod
+catch duck
+nw
+s
+get rings
+throw rings
+# added: here the rings win a brass key (a 50% chance per throw)
+throw rings
+throw rings
+throw rings
+get key
+n
+sw
+get rifle
+shoot rifle
+unlock stocks
+eat tomato
+w
+w
+fight boxer
+examine stars
+get silver star
+# added: the onion lies in the star field in this edition
+get onion
+n
+e
+e
+examine spike
+get spike
+burst balloons
+with rifle
+# key press
+
+drop rifle
+drop vouchers
+n
+examine moat
+examine drawbridge
+jump moat
+climb tree
+examine castle
+examine moat
+d
+vault moat
+swim moat
+drop sword
+nw
+vault moat
+get wood
+s
+examine cauldron
+drop wood
+light wood
+mix sage
+mix onion
+mix henbane
+mix cuckoo
+# added: this edition forms the shield with EXAMINE MAGIC
+examine magic
+get shield
+examine shield
+n
+n
+wave garlic
+examine well
+d
+d
+light match
+# key press
+
+get sword
+# added: there is no cap trick here; take the offered second chance
+yes
+s
+u
+u
+n
+examine wall
+point amulet
+e
+examine witch
+examine sofa
+examine bust
+kill witch
+# added: in this edition the star is simply dropped by the sofa
+
+drop star
+# key press
+
+get calendar
+read calendar
+examine eyes
+examine mouth
+examine teeth
+# added: TEETH is the word in this edition
+pull teeth
+examine gocart
+enter gocart
+examine gocart
+insert coin
+pull lever
+read sign
+help
+# added: doors have to be entered in this edition
+enter w
+n
+examine cauldron
+help
+examine frogs
+catch frog
+catch frog
+catch frog
+catch frog
+catch frog
+catch frog
+drop frog
+into cauldron
+# added: take some of the soup first
+get soup
+drink soup
+# added: pick the ring up
+get ring
+examine ring
+wear ring
+rub ring
+examine clocks
+examine grandfather clock
+examine cuckoo clock
+examine ornate clock
+help
+stop pendulum
+# key press
+
+kill witch
+# added: the ring only answers once the web has been examined
+examine web
+rub ring
+s
+help
+light match
+examine lift
+enter lift
+pull rope
+help
+# added: the lift moves by dropping the shield here
+drop shield
+# key press
+
+enter hall
+u
+examine window
+d
+examine dais
+# key press
+
+examine cage
+open cage
+kill tiger
+enter cage
+rub ring
+examine throne
+kill witch
+# key press
+
+get apple
+move throne
+help
+examine bricks
+# added: MOVE, not PULL, and a door instead of an opening in this edition
+move brick
+light match
+unlock box
+get broom
+open door
+enter door
+# added: wake the witch first so the cat is on its feet
+kill witch
+give apple
+to cat
+# key press
+
+kill witch
+move bed
+u
+examine window
+# added: onto the sill
+enter window
+fly
+inventory
+examine suit
+enter bus
+drive bus
+help
+stop bus

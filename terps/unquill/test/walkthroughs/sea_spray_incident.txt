@@ -1,0 +1,175 @@
+# The Sea Spray Incident -- CASA solution 24025 (boldir)
+# three key presses (title and story screens)
+
+
+
+i
+ex uniform
+ex bar
+get towel
+light out
+open door
+out
+n
+unlock door
+open door
+drop key
+w
+ex bar
+ex bag
+get torch
+e
+e
+torch on
+u
+ex chest
+get balaclava
+get suit
+d
+w
+torch off
+n
+drop uniform
+wear balaclava
+wear suit
+u
+e
+n
+ex cubicle
+insert penny
+get notebook
+read notebook
+drop notebook
+s
+s
+w
+ex lifeboat
+get boathook
+n
+n
+n
+ex body
+get bullets
+get battery
+ex pool
+hook gun
+get gun
+load gun
+drop boathook
+e
+s
+ex sunloungers
+get radio
+ex radio
+insert battery
+radio on
+drop radio
+n
+d
+push button
+in lift
+push d
+push open
+out
+n
+n
+n
+n
+ex desk
+answer telephone
+no
+open drawer
+ex drawer
+get newspaper
+read newspaper
+drop newspaper
+s
+w
+ex cupboard
+get cup
+ex percolator
+put coffee
+e
+s
+s
+s
+s
+s
+s
+s
+w
+ex desk
+get card
+ex card
+drop card
+ex log
+e
+e
+ex body
+get paper
+read paper
+drop paper
+w
+ex bulkhead
+wheel
+s
+torch on
+ex door
+ex lock
+arm combination
+9784
+get screwdriver
+get wirecutters
+n
+torch off
+n
+n
+n
+e
+ex cabinet
+open cabinet
+break cabinet
+get stethoscope
+ex bureau
+ex case
+get phial
+ex phial
+unscrew top
+put poison
+w
+n
+push button
+in lift
+push d
+push open
+out
+hand coffee
+n
+ex sauna
+ex bench
+wheel
+ex vent
+unscrew vent
+ex vent
+in vent
+torch on
+ex box
+wear stethoscope
+listen
+unscrew
+ex bomb
+cut green
+out
+s
+push button
+in lift
+push u
+push u
+push open
+out
+u
+w
+s
+s
+s
+tie towel

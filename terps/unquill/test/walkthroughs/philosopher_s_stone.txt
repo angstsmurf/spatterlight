@@ -1,0 +1,349 @@
+# The Philosopher's Stone (Edward Beck, Central Solutions) - from CASA solution 1611 (Juan Duc)
+# key press on the opening screen
+
+enter
+buy wine
+drink wine
+play dice
+leave
+s
+s
+s
+s
+w
+take gold
+e
+e
+climb date palm
+pick dates
+d
+w
+w
+u
+s
+d
+take knife
+s
+give dates
+take bell
+take old carpet
+examine bell
+n
+u
+n
+d
+e
+n
+give beggar
+s
+e
+e
+e
+s
+turn winch
+drop book
+climb through
+take axe
+climb through
+n
+w
+w
+drop knife
+w
+n
+n
+u
+enter hut
+use axe
+take lodestone
+leave
+d
+s
+s
+s
+s
+buy camel
+ride camel
+n
+w
+dismount camel
+take twine
+fill bottle
+drop axe
+e
+e
+u
+enter cave
+ring bell
+ring bell
+ring bell
+s
+kassim
+abu ben yussef
+help
+malaak
+drop bell
+take lamp
+take mirror
+n
+n
+d
+e
+spread carpet
+e
+take carpet
+enter
+s
+examine grid
+tie lodestone
+lower lodestone
+raise lodestone
+take steel key
+take lodestone
+s
+open door
+s
+w
+unlock door
+open door
+drop steel key
+s
+light lamp
+# on to the cobra room, which the solution leaves out
+sw
+untie lodestone
+tie mirror
+lower mirror
+take ladder
+lower ladder
+d
+take emerald
+u
+e
+smother flame
+take casket
+throw bottle
+drop lodestone
+drop mirror
+take talisman
+take carpet
+n
+e
+n
+n
+n
+n
+spread carpet
+w
+w
+w
+w
+take axe
+w
+n
+n
+give emerald
+take chess
+examine chess
+read inscription
+drop chess
+n
+e
+e
+e
+s
+take rope
+take book
+climb through
+sit on rug
+behari
+climb gibbet
+cut down
+d
+drop book
+take corpse
+enter
+e
+give corpse
+w
+s
+take book
+enter
+e
+n
+u
+nw
+ne
+examine door
+squeeze through
+d
+s
+s
+drop rope
+drop casket
+crawl through
+w
+s
+wipe hands
+drop lamp
+grab rope
+climb rope
+turn winch
+examine bucket
+empty bucket
+take ring
+e
+u
+wear ring
+e
+rub ring
+e
+n
+e
+throw axe
+take keys
+unlock door
+n
+take spear
+s
+e
+u
+s
+s
+unlock door
+drop keys
+s
+roll amphora
+roll amphora
+e
+take brass key
+take flute
+examine bookcase
+place book
+w
+n
+d
+w
+w
+s
+w
+rub ring
+w
+d
+w
+lower bucket
+d
+swing
+take lamp
+n
+e
+e
+drop spear
+take rope
+climb into
+e
+s
+drop rope
+play flute
+drop flute
+n
+crawl through
+w
+take casket
+take spear
+climb into
+e
+s
+climb rope
+u
+unlock door
+drop brass key
+e
+throw spear
+w
+d
+take torch
+open door
+s
+take cube
+n
+drop torch
+u
+e
+s
+open door
+e
+throw casket
+n
+n
+take robe
+s
+s
+w
+d
+examine door
+put talisman
+take talisman
+w
+u
+s
+e
+d
+wear talisman
+e
+s
+e
+s
+e
+s
+support scales
+take philosopher's stone
+put cube
+n
+w
+wear robe
+# the robe has to stay on until the chimera is passed
+n
+remove robe
+w
+n
+# one more step west than the solution has, back to the mist exit
+w
+u
+w
+n
+d
+w
+w
+s
+w
+rub ring
+w
+d
+w
+d
+swing
+n
+e
+e
+n
+n
+u
+squeeze through door
+sw
+se
+d
+s
+w
+s
+sit on rug
+iraheb
+climb through
+n
+w
+w
+w
+n
+n
+n
+n

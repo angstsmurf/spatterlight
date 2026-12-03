@@ -1,0 +1,220 @@
+# Beautiful Dreamer (R. John Griffiths, 1986). From the CASA solution 942, walkthrough by Terri Sheehan.
+# Changed: carrying limit 5 (see below); the solution's optional kippers/rope/chef/book detour
+# is left out, as it needs more hands, and the score is 100% without it.
+# key press: loading screen (an empty command where there is none)
+
+# key press: Thump any key
+
+get up
+examine bed
+get blanket
+out
+f
+examine basin
+unclog basin
+get cotton
+out
+side
+climb rope
+east
+hitchhike
+inventory
+examine button
+press button
+down
+get needle
+sew
+wear toga
+drop needle
+search room
+enter hole
+east
+get wings
+wear wings
+remove wings
+get quill
+examine quill
+down
+read book
+examine walls
+east
+examine walls
+east
+examine moss
+drop quill
+enter crack
+get spikey
+wear spikey
+out
+north
+north
+west
+up
+get key
+down
+north
+ne
+swim
+get bottle
+dive
+get knife
+up
+south
+south
+east
+east
+nw
+swim
+dive
+get spoon
+up
+south
+south
+south
+west
+south
+south
+open bottle
+fill bottle
+get quill
+west
+scrape walls
+pour water
+mix
+fill quill
+west
+sign book
+me
+get cap
+wear cap
+f
+up
+get egg
+search nest
+get jolly
+examine jolly
+down
+# departure: Cut-Throat Pete turns up at random on deck (CHANCE 8 a turn); wait for him
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+examine pete
+get patch
+examine patch
+wear patch
+down
+down
+get sledge
+up
+aft
+open trunk
+read map
+read chart
+open desk
+drop sledge
+get chain
+wear chain
+get sledge
+out
+f
+open locker
+drop key
+get bowl
+break egg
+get bowl
+get milk
+pour milk
+drop milk
+get bowl
+get pan
+cook
+get scrambled
+get key
+# the shipped runner has no Patch, so PAUSE 14 never raises the limit of five: make room
+drop sledge
+get egg
+examine egg
+out
+north
+ashore
+get jolly
+get patch
+wear patch
+get chain
+wear chain
+get scrambled
+get key
+get egg
+north
+north
+west
+sell chain
+read sign
+sell jolly
+out
+south
+in
+out
+south
+in
+south
+up
+west
+examine door
+west
+out
+down
+east
+out
+south
+climb gates
+south
+examine door
+examine knocker
+knock door
+south
+west
+examine books
+examine illustrator
+examine picture
+read book
+east
+up
+east
+south
+wait
+south
+east
+examine oven
+open oven
+west
+north
+drop scrambled
+north
+west
+up
+zzzz
+up
+up
+south
+get clock
+examine clock
+fix clock
+wind clock
+get clock
+north
+east
+get teddy
+hug teddy
+west
+west
+lie down

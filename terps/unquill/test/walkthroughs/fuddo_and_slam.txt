@@ -1,0 +1,253 @@
+# Fuddo and Slam (Balrog) - CASA solution 15408 by Richard Bos
+# games/solutions/casa/220_Fuddo_and_Slam/Solution_15408_Fuddo_Slam.txt
+# blank lines are key presses
+
+
+
+e
+e
+e
+e
+e
+e
+s
+
+speak slam
+say follow me
+n
+w
+w
+w
+w
+n
+examine hedge
+
+call slam
+speak slam
+say enter tunnel
+
+enter tunnel
+call slam
+speak slam
+say give string
+
+e
+make torch
+
+i
+s
+
+w
+w
+w
+w
+s
+e
+e
+e
+take ladder
+
+n
+w
+w
+w
+examine dragon
+call slam
+speak slam
+say annoy dragon
+
+
+i
+n
+n
+e
+e
+e
+n
+take spade
+e
+e
+e
+n
+w
+s
+up
+s
+w
+n
+
+take lodestone
+untie string
+tie string
+
+i
+s
+e
+n
+down
+e
+s
+
+e
+e
+e
+e
+call slam
+speak slam
+say help alien
+
+i
+call slam
+speak slam
+say use poke
+
+e
+n
+lift carpet
+open trapdoor
+
+down
+
+lift cassettes
+
+take sack
+climb ladder
+
+up
+w
+examine calendar
+turn page
+
+turn page
+
+turn page
+
+turn page
+
+tear page
+
+e
+down
+s
+w
+w
+w
+n
+n
+
+speak elf
+say buy axe
+
+s
+s
+w
+w
+w
+w
+s
+call slam
+cut tree
+
+roll tree
+
+n
+e
+e
+e
+s
+fill sack
+use compass
+
+e
+s
+cross tree
+
+s
+w
+call slam
+climb slam
+
+search leaves
+
+skin bear
+
+down
+
+
+e
+n
+cross tree
+n
+w
+w
+w
+w
+w
+w
+n
+
+
+take crown
+s
+e
+e
+e
+e
+e
+e
+e
+s
+
+search weapons
+
+take sword
+n
+w
+w
+w
+w
+w
+w
+w
+w
+s
+w
+give sword
+
+i
+e
+n
+n
+n
+examine pedestal
+
+swap crush
+
+i
+s
+s
+s
+w
+n
+n
+e
+n
+up
+n
+down
+n
+n
+e
+
+i
+open window
+
+give ring
+
+# the 15 extra points the solution only hints at
+smoke pipe
+# key press
+
+call bulbo
+
+

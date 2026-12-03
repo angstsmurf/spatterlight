@@ -1,0 +1,289 @@
+# Eye of Vartan
+# Solution: CASA 627, Solution_886, walk through by Dorothy Millard (Spectrum Quilled version)
+# one key press after the loading screen
+
+s
+s
+s
+w
+sw
+open door
+enter hut
+steal axe
+steal flute
+leave hut
+n
+get staff
+e
+s
+pick hemlock
+n
+e
+e
+e
+s
+e
+enter cave
+strike bear
+explore cave
+get diamond
+n
+n
+w
+n
+w
+w
+s
+s
+d
+w
+crawl through hole
+d
+se
+e
+give diamond
+w
+nw
+w
+s
+get rope
+n
+w
+s
+examine ball
+n
+e
+e
+u
+crawl through hole
+e
+e
+climb rock
+se
+gather acorns
+s
+drop acorns
+s
+# the door of this hut is shut
+open door
+enter hut
+get bow
+leave hut
+s
+throw rope
+climb rope
+get rope
+e
+leap
+enter niche
+climb steps
+lever stone
+drop staff
+get bottle
+examine bottle
+w
+climb steps
+throw bottle
+w
+u
+s
+e
+s
+w
+s
+e
+feed ape
+s
+e
+e
+get arrows
+d
+w
+w
+w
+search bushes
+push canoe
+board canoe
+s
+s
+place arrow
+fire arrow
+drop bow
+drop arrow
+n
+e
+e
+e
+d
+d
+play flute
+w
+u
+drop flute
+drop javelin
+sw
+e
+get flint
+leave
+e
+n
+n
+n
+n
+w
+open door
+use axe
+enter dwelling
+get torch
+leave
+e
+s
+s
+s
+s
+light torch
+e
+e
+e
+e
+drop runes
+s
+burn web
+s
+use axe
+s
+w
+e
+get torch
+w
+s
+s
+climb steps
+strike gong
+strike gong
+strike gong
+enter building
+light torch
+s
+w
+climb stairs
+open door
+s
+w
+release dog
+e
+s
+get keys
+n
+n
+n
+d
+use key
+get shield
+get ladder
+e
+e
+e
+climb stairs
+s
+e
+light torch
+s
+light torch
+w
+w
+drop keys
+get cloak
+enter mirror
+drop shield
+get knife
+w
+e
+w
+s
+enter flame
+s
+use ladder
+remove eye
+drop knife
+d
+n
+n
+enter flame
+drop cloak
+e
+climb stairs
+s
+e
+s
+light torch
+w
+w
+enter mirror
+get shield
+e
+climb stairs
+open door
+raise shield
+drop shield
+lower rope
+d
+get rope
+w
+n
+n
+e
+n
+n
+n
+w
+w
+w
+n
+n
+n
+n
+n
+u
+w
+w
+u
+get javelin
+get flute
+w
+w
+w
+push canoe
+board canoe
+n
+e
+n
+w
+n
+e
+n
+d
+e
+d
+e
+d
+n
+leap
+w
+lower rope
+d
+n
+n
+n
+nw
+ne
+n
+d
+n
+w
+w
+n
+n
+return axe
+return flute
+n

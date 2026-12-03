@@ -1,0 +1,283 @@
+# Ghoul Manor (CASA 225, solution 9499 by Dorothy Millard)
+# waits are added or removed to suit the random monsters (found by search);
+# the solution's second DROP GUN is left out
+# key press on the title picture
+
+d
+i
+light match
+d
+light match
+s
+light match
+get lamp
+light match
+light lamp
+drop matches
+n
+u
+get kettle
+wait
+wait
+e
+e
+n
+e
+e
+n
+look library
+get book
+examine book
+drop book
+s
+s
+s
+wait
+w
+wait
+wait
+s
+d
+n
+e
+say broom
+wait
+get doll
+wait
+wait
+wait
+wait
+wait
+remove pins
+wait
+wait
+wait
+wait
+w
+s
+wait
+u
+n
+e
+wait
+e
+s
+drop kettle
+get tongs
+get sticks
+e
+get keys
+w
+n
+n
+n
+w
+w
+w
+s
+w
+w
+unlock door
+n
+n
+remove clothes
+drop clothes
+get overalls
+wear overalls
+get nails
+make cross
+get log
+s
+s
+u
+e
+wait
+s
+w
+s
+unlock cupboard
+drop keys
+get gun
+wait
+wait
+e
+d
+wait
+n
+wait
+wait
+wait
+e
+wait
+wait
+e
+wait
+wait
+wait
+wait
+wait
+n
+wait
+wait
+wait
+wait
+wait
+shoot baron
+drop gun
+s
+s
+n
+w
+wait
+w
+wait
+wait
+s
+u
+n
+n
+n
+get knife
+make stake
+drop knife
+wait
+wait
+get hand
+s
+s
+s
+wait
+d
+n
+e
+e
+s
+burn hand
+drop tongs
+n
+n
+n
+w
+w
+w
+s
+w
+w
+u
+e
+s
+w
+s
+get keys
+n
+e
+n
+w
+d
+wait
+wait
+wait
+wait
+e
+s
+w
+wait
+s
+s
+e
+get silver
+e
+n
+e
+n
+n
+e
+e
+e
+s
+s
+s
+make bullet
+drop cross
+drop stake
+get kettle
+out fire
+drop kettle
+n
+n
+get gun
+s
+s
+d
+n
+d
+w
+s
+u
+wait
+wait
+wait
+shoot egor
+shoot egor
+e
+e
+get bandage
+w
+w
+d
+n
+n
+w
+unlock door
+n
+u
+wait
+u
+w
+wait
+shoot jar
+e
+d
+d
+s
+e
+s
+e
+u
+s
+u
+shoot gun
+shoot gun
+load gun
+n
+n
+n
+w
+w
+wait
+w
+s
+w
+wait
+w
+d
+e
+s
+s
+wait
+give bandage
+u
+wait
+shoot werewolf
+n
+e
+e
+s
+get stake
+n
+w
+w
+s
+e
+unlock door
+s

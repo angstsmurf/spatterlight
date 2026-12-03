@@ -1,0 +1,144 @@
+# Alla Conquista del West (Load'n'Run, 1986, by Gentili Diego), Italian.
+# CASA 7922, solution 24388 by Sequor (March 2023). Followed as written.
+# Key presses (empty lines): the loading screen, and the kills that end in
+# an ANYKEY with an empty "press a key" message.
+# key press: loading screen
+
+e
+s
+s
+o
+esamina terreno
+prendi pugnale
+e
+e
+n
+esamina pietra
+prendi borraccia
+esamina borraccia
+s
+o
+s
+lancia pugnale
+prendi pugnale
+prendi serpente
+s
+s
+lascia serpente
+lascia borraccia
+o
+o
+e
+n
+uccido orso
+prendi corda
+n
+esamina tronco
+prendi torcia
+lega corda tronco
+calati giu
+prendi medaglione
+calati su
+s
+s
+e
+lascia torcia
+lascia medaglione
+n
+e
+prendi ferro
+esamina ferro
+n
+esamina cespugli
+prendi arco
+e
+n
+esamina albero
+prendi freccia
+s
+o
+s
+e
+ne
+lancia pugnale
+prendi sacchetto
+ne
+so
+s
+n
+so
+o
+o
+s
+i
+lascia ferro
+prendi serpente
+mangio serpente
+prendi torcia
+prendi medaglione
+o
+n
+n
+entra tronco
+esamina roccie
+esamina roccia
+muove roccia
+lascia torcia
+e
+no
+esamina mercante
+prendi dinamite
+dai sacchetto
+no
+esamina erba
+prendi tomahawk
+n
+lancia freccia guardia
+# key press after "lancia freccia guardia"
+
+n
+esamina accampamento
+s
+o
+lancia tomahawk
+# key press after "lancia tomahawk"
+
+e
+s
+se
+s
+lascia medaglione
+prendi torcia
+prendi scatola
+s
+o
+esamina cascata
+scendi cascata
+accendo torcia
+prendi munizioni
+e
+e
+s
+s
+o
+lascia arco
+prendi cranio
+so
+ne
+e
+n
+n
+n
+lascia torcia
+prendi medaglione
+n
+prendi fucile
+dai medaglione
+no
+n
+o
+n
+sparo indiani
+# key press after "sparo indiani"
+
+prendi idolo

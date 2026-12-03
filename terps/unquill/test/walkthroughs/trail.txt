@@ -1,0 +1,186 @@
+# Trail (Simon Allan) -- CASA 1071, Solution 1453 (Dorothy Millard, Spectrum)
+# two key presses: title picture and introduction
+
+
+n
+n
+w
+d
+get ladder
+d
+talk man
+u
+u
+e
+n
+e
+examine books
+w
+s
+e
+u
+n
+w
+examine blankets
+e
+n
+n
+s
+s
+s
+s
+n
+e
+u
+sw
+n
+se
+s
+d
+w
+d
+w
+n
+n
+n
+d
+get knives
+get forks
+e
+move table
+d
+examine bricks
+pull stone
+get gold key
+d
+move branches
+d
+se
+s
+e
+s
+examine trail
+se
+talk man
+se
+sw
+w
+n
+n
+n
+n
+e
+examine garden
+e
+w
+w
+w
+get spade
+w
+s
+ne
+e
+u
+move control
+d
+w
+s
+s
+s
+se
+get boat
+s
+d
+dig
+examine beach
+u
+n
+nw
+w
+w
+nw
+se
+s
+u
+u
+examine box
+open chest
+get ring
+n
+s
+d
+e
+dig
+get red key
+w
+w
+drop boat
+sw
+nw
+wear ring
+climb ladder
+get ion crystal
+climb down ladder
+drop ladder
+n
+enter cave
+get dwarfs emeralds
+exit cave
+se
+s
+e
+se
+e
+e
+e
+ne
+nw
+n
+get sword
+unlock red door
+u
+get coat
+u
+s
+e
+s
+s
+w
+w
+w
+nw
+get money
+w
+w
+nw
+n
+n
+n
+u
+nw
+wear coat
+w
+examine snow
+give bag
+get crystal key
+s
+ne
+se
+u
+n
+open gates
+throw ion crystal
+w
+examine pool
+sw
+ne
+e
+se
+s
+n
+u
+unlock gates
+u
+kill tarquil
+# key press through the ending
+

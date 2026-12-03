@@ -104,17 +104,18 @@ int act_operands(uchar code)
  * from 23 rather than 20 and from 21 rather than 19. */
 enum {
     SM_NOT_WORN,		/* REMOVE something not worn */
-    SM_HANDS_FULL,		/* GET or REMOVE with too much carried */
+    SM_HANDS_FULL,		/* REMOVE, or DROP of a worn object, likewise */
     SM_ALREADY_HAVE,	/* GET something carried */
     SM_NOT_HERE,		/* GET something not here */
     SM_DONT_HAVE,		/* DROP or WEAR something not carried */
     SM_ALREADY_WORN,	/* GET something worn */
     SM_SCORE,		/* SCORE: "You have scored " */
+    SM_CANT_CARRY,		/* GET with too much carried */
     SM_COUNT
 };
 
-static const uchar sm_early[SM_COUNT] = { 20, 21, 22, 23, 25, 26, 19 };
-static const uchar sm_later[SM_COUNT] = { 23, 24, 25, 26, 28, 29, 21 };
+static const uchar sm_early[SM_COUNT] = { 20, 21, 22, 23, 25, 26, 19, 24 };
+static const uchar sm_later[SM_COUNT] = { 23, 24, 25, 26, 28, 29, 21, 27 };
 
 static void sysmess_id(int id)
 {
@@ -134,7 +135,7 @@ static uchar do_get(uchar obj)
     else if (objpos[obj] == LOC_CARRIED)	sysmess_id(SM_ALREADY_HAVE);
     else if (objpos[obj] == LOC_WORN)	sysmess_id(SM_ALREADY_WORN);
     else if (objpos[obj] != CURLOC)		sysmess_id(SM_NOT_HERE);
-    else if (maxcar1 == NUMCAR)		sysmess_id(SM_HANDS_FULL);
+    else if (maxcar1 == NUMCAR)		sysmess_id(SM_CANT_CARRY);
     else
     {
 	objpos[obj] = LOC_CARRIED;
@@ -145,16 +146,23 @@ static uchar do_get(uchar obj)
     return done;
 }
 
+/* A worn object is dropped as if taken off first: it needs a free hand,
+ * and it was never counted in flag 1, so the count stays. That is what
+ * the Spectrum runner (Alter Earth, 0x666D) and the C64 runner (Ship of
+ * Doom, $963B) both do. Taking one off from the count let it wrap below
+ * zero, and Alter Earth then found the player too heavy to fly. */
 static uchar do_drop(uchar obj)
 {
     uchar done = 1;
 
     if (obj == NO_OBJECT)			sysmess(8);
     else if (!is_carried_or_worn(obj))	sysmess_id(SM_DONT_HAVE);
+    else if (objpos[obj] == LOC_WORN && NUMCAR >= maxcar1)
+					sysmess_id(SM_HANDS_FULL);
     else
     {
+	if (objpos[obj] == LOC_CARRIED) NUMCAR--;
 	objpos[obj] = CURLOC;
-	NUMCAR--;
 	done = 0;
     }
     opch32('\n');
@@ -231,6 +239,10 @@ uchar runact(ushort ccond,uchar noun)
 	    }
 	    if (nout==0) sysmess(11);
 	    opch32('\n');
+	    /* The original runners leave INVEN through the exit of DONE
+	     * (Spectrum 0x6600 later and 0x6571 early, CPC 0x1260, C64
+	     * 0x93E3), so what follows it in the entry is not run */
+	    cdone=1;
 	    break;
 	case ACT_DESC:
 	    cdone=2;
@@ -257,8 +269,7 @@ uchar runact(ushort ccond,uchar noun)
 	    opch32('\n');
 	    break;
 	case ACT_SAVE:
-	    savegame();
-	    cdone=2;
+	    cdone = savegame() ? 3 : 2;
 	    break;
 	case ACT_LOAD:
 	    loadgame();
@@ -325,7 +336,7 @@ uchar runact(ushort ccond,uchar noun)
 	    break;
 	case ACT_PAUSE: /* and extra functions */
 	    n=zmem(++ccond);
-	    if ((dbver > 0) && (flags[28]<0x17))
+	    if (pause_functions && dbver > 0 && flags[28] < 0x17)
 	    {
 		uchar ybrk=1;
 		switch(flags[28])
@@ -436,8 +447,11 @@ uchar runact(ushort ccond,uchar noun)
 	    if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
 	    objpos[cobj]=LOC_DESTROYED;
 	    break;
+	/* CREATE, like DESTROY and PLACE, counts a carried object off, in
+	 * the Spectrum and C64 runners alike. */
 	case ACT_CREATE:
 	    cobj=zmem(++ccond);
+	    if (objpos[cobj]==LOC_CARRIED) NUMCAR--;
 	    objpos[cobj]=CURLOC;
 	    break;
 	case ACT_SWAP:
@@ -459,13 +473,17 @@ uchar runact(ushort ccond,uchar noun)
 	case ACT_CLEAR:
 	    flags[zmem(++ccond)]=0;
 	    break;
+	/* PLUS stops at 255 and MINUS at 0, as in the runner (Alter Earth,
+	 * 0x66CB and 0x66D4). April 7th takes 1 from flags 15 and 9 every
+	 * turn; wrapping, they flooded level 4 at once and blew up the
+	 * generator. Castle Thade Revisited's score wrapped past 255. */
 	case ACT_PLUS:
 	    n=zmem(++ccond);
-	    flags[n]+=zmem(++ccond);
+	    { int v = flags[n] + zmem(++ccond); flags[n] = v > 255 ? 255 : (uchar)v; }
 	    break;
 	case ACT_MINUS:
 	    n=zmem(++ccond);
-	    flags[n]-=zmem(++ccond);
+	    { int v = flags[n] - zmem(++ccond); flags[n] = v < 0 ? 0 : (uchar)v; }
 	    break;
 	case ACT_LET:
 	    n=zmem(++ccond);
@@ -502,6 +520,27 @@ uchar runact(ushort ccond,uchar noun)
     return(cdone);
 }
 
+
+/* Where an entry's actions start: just past the 0xFF that ends its
+ * conditions. The conditions are walked one by one with their operands
+ * (two for EQ, GT and LT, one for the rest), as the runner does, since an
+ * operand can itself be 255 (The Sea Phantom's EQ 28 255). */
+ushort cond_end(ushort ccond)
+{
+    uchar cond;
+
+    while ((cond = zmem(ccond)) != 0xFF)
+    {
+	if (cond > 15)		/* no condition: fall back on the end marker */
+	{
+	    while (zmem(ccond) != 0xFF)
+		ccond++;
+	    break;
+	}
+	ccond += (cond >= 13) ? 3 : 2;
+    }
+    return (ushort)(ccond + 1);
+}
 
 uchar condtrue(ushort ccond)
 {

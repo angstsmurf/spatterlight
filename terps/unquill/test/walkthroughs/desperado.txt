@@ -1,0 +1,205 @@
+# Desperado (M. J. Gearing, Central Solutions). From the CASA solution 1485, by Terri Sheehan (2007).
+# The solution as written; no rests needed (the horse is bought). The win prints its score
+# (100) garbled, see the manifest note.
+inventory
+n
+take gun
+s
+s
+play cards
+n
+w
+s
+take stetson
+take canteen
+n
+e
+e
+wear stetson
+fill canteen
+drink water
+fill canteen
+s
+buy plank
+n
+w
+w
+n
+buy rope
+buy spade
+buy light
+buy tobacco
+s
+s
+buy whisky
+n
+e
+e
+drink water
+fill canteen
+w
+s
+n
+s
+play cards
+n
+e
+n
+buy horse
+s
+on
+e
+e
+e
+e
+s
+e
+e
+e
+e
+n
+give whisky
+s
+w
+w
+drink water
+fill canteen
+examine map
+off
+on raft
+shoot
+on raft
+on
+w
+w
+n
+ne
+n
+dig
+take gold
+sw
+sw
+w
+w
+w
+drink water
+fill canteen
+w
+w
+sw
+w
+say hi
+give tobacco
+w
+w
+w
+w
+n
+give gold
+s
+e
+e
+e
+e
+drink water
+ne
+nw
+w
+w
+w
+w
+w
+off
+climb cliff
+by rope
+enter
+open chest
+take dynamite
+go
+s
+on
+drink water
+e
+e
+e
+e
+e
+e
+se
+e
+e
+drink water
+fill canteen
+e
+s
+s
+w
+w
+w
+w
+s
+off
+cross bridge
+by plank
+by dynamite
+e
+light match
+untie men
+w
+w
+on
+n
+e
+e
+e
+e
+n
+n
+n
+n
+n
+drink water
+take horses
+by rope
+s
+s
+s
+w
+drink water
+fill canteen
+e
+s
+s
+w
+w
+w
+w
+s
+n
+e
+e
+e
+e
+n
+n
+n
+n
+n
+n
+w
+w
+w
+drink water
+enter
+shoot
+e
+e
+e
+s
+s
+s
+s
+w
+w
+off
+n

@@ -1,0 +1,261 @@
+# Crystal Quest (C. Malin and S. Jones). From the CASA solution 7066, walkthrough by Dorothy Millard (Spectrum version).
+# Three key presses: the title picture and the two "Press any key" pages.
+
+
+
+w
+# four norths to the lift, as later in the solution (it lists three here)
+n
+n
+n
+n
+push button
+n
+push green
+two
+salute
+s
+down
+se
+examine bed
+get key
+examine wardrobe
+unlock wardrobe
+get spacesuit
+wear spacesuit
+w
+s
+s
+s
+set coordinates
+beam down
+s
+get credits
+n
+w
+n
+buy robotron
+buy trobotron
+s
+e
+s
+s
+wear robotron
+pay fee
+e
+buy lightrod
+w
+s
+push first
+drop robotron
+wear trobotron
+ne
+e
+get oscillator
+w
+sw
+n
+push second
+s
+use rod
+e
+break panel
+pull first
+examine catwalk
+get blue
+e
+ne
+insert blue
+get red
+e
+sw
+w
+w
+n
+n
+push third
+se
+insert red
+beam up
+e
+mend engine
+drop blue
+drop red
+drop trobotron
+drop lightrod
+w
+n
+n
+n
+n
+push button
+n
+push green
+one
+s
+down
+s
+s
+s
+s
+set coordinates
+beam down
+n
+n
+e
+ne
+get spade
+beam up
+n
+n
+n
+n
+push button
+n
+push red
+one
+s
+down
+s
+s
+s
+s
+set coordinates
+beam down
+s
+down
+e
+get flint
+w
+w
+down
+s
+e
+cut vine
+get vine
+w
+tie vine
+n
+dig
+get yellow
+beam up
+drop spade
+n
+n
+n
+n
+push button
+n
+push blue
+two
+s
+down
+s
+s
+s
+s
+set coordinates
+beam down
+w
+get cup
+w
+ne
+e
+ne
+ne
+get water
+beam up
+n
+n
+n
+n
+push button
+n
+push blue
+one
+s
+down
+s
+s
+s
+s
+w
+n
+get pills
+s
+e
+set coordinates
+swallow pills
+beam down
+get white
+beam up
+n
+n
+n
+n
+push button
+n
+push green
+three
+s
+down
+s
+s
+s
+s
+set coordinates
+beam down
+s
+up
+# drop the key (no longer needed), or the hands are full for the bowl
+drop key
+get knife
+get bowl
+down
+n
+ne
+drop flint
+se
+get slime
+nw
+sw
+sw
+n
+give slime
+examine hole
+get plank
+s
+sail canoe
+drop plank
+sw
+s
+get head-dress
+wear head-dress
+se
+climb tree
+kill head-hunter
+get blowpipe
+down
+e
+s
+se
+e
+kill guard
+s
+# the solution's second DROP FLINT left out (the flint was dropped in the village)
+get girl
+n
+w
+nw
+n
+n
+get black
+beam up
+n
+n
+n
+n
+push button
+n
+push red
+two

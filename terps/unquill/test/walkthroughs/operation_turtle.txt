@@ -1,0 +1,235 @@
+# Operation Turtle. From CASA solution 6956 (Dorothy Millard).
+# two key presses: the introduction
+
+
+inventory
+hide parachute
+sw
+sw
+open farmhouse
+enter farmhouse
+south
+up
+pull hook
+examine cupboard
+get headphones
+wear headphones
+switch on radio
+remove headphones
+drop headphones
+drop flare
+drop compass
+down
+north
+leave
+ne
+ne
+nw
+west
+north
+shoot gypsy
+open caravan
+enter caravan
+pull blanket
+examine body
+get note
+read note
+destroy note
+leave
+north
+ne
+get poem
+read poem
+drop poem
+sw
+south
+south
+east
+# departure: the solution gets itself arrested here (white room, cells), which makes
+# the later walk along the road fatal; go straight from the field to the hut instead
+se
+east
+east
+north
+open hut
+enter hut
+get paper
+read paper
+leave
+south
+west
+west
+# back in the field
+nw
+west
+north
+north
+west
+west
+west
+north
+up
+enter red door
+talk to girl
+say pierre
+leave
+enter blue door
+get uniform
+wear uniform
+leave
+down
+south
+south
+west
+get report
+read report
+drop report
+east
+north
+east
+north
+up
+remove uniform
+drop uniform
+open 4
+talk to renate
+say schneider
+leave
+# departure: pick the uniform up again; the road patrol needs it later
+get uniform
+down
+south
+west
+north
+north
+north
+talk to jeweller
+say pierre
+november
+up
+north
+west
+up
+talk to pierre
+october winds
+say schneider
+get message
+read message
+drop message
+drop paper
+down
+east
+south
+east
+east
+down
+east
+north
+east
+south
+get overalls
+wear overalls
+north
+west
+south
+south
+south
+west
+west
+south
+south
+south
+east
+east
+east
+north
+east
+east
+north
+say schneider
+say turtle
+south
+west
+west
+north
+west
+west
+west
+south
+south
+east
+east
+north
+west
+get plans
+examine plans
+switch on torch
+down
+east
+se
+east
+south
+south
+se
+sw
+south
+open door
+east
+south
+south
+switch off torch
+south
+# departure: wear the uniform again before reaching the road
+wear uniform
+up
+# departure: the route to the farm is w, w, n, w, sw here
+west
+west
+north
+west
+sw
+enter farm
+south
+up
+get headphones
+wear headphones
+code 7059
+major adams
+63fx 2lht
+remove headphones
+drop headphones
+get flare
+get compass
+down
+north
+leave
+# departure: back to the railway the same way
+ne
+east
+south
+east
+east
+# departure: take the uniform off again, or the Resistance attacks
+drop pistol
+remove uniform
+drop uniform
+down
+north
+switch on torch
+north
+north
+north
+# departure: one more step north before the fork
+north
+switch off torch
+nw
+read sign
+# departure: the safe path is n, n, e, n, w, w, n (as on the red cell wall)
+north
+north
+east
+north
+west
+west
+north
+fire flare

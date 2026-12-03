@@ -1,0 +1,155 @@
+# Jersey Quest -- CASA 2963, Solution 6964 (Dorothy Millard, Spectrum version)
+# empty lines are key presses; changed: fewer LOOKs at the tides, wood fetched at St Aubin's Bay
+
+
+get match
+get wine
+e
+
+n
+n
+e
+
+n
+call guard
+get key
+unlock cell
+
+drop key
+get gun
+u
+e
+give gun
+examine stone
+n
+talk farmer
+w
+get sword
+w
+w
+help
+get crucifix
+wear crucifix
+s
+e
+s
+help
+france defeated
+e
+1406
+s
+
+sw
+get ring
+wear ring
+look
+look
+ne
+n
+n
+give wine
+get talisman
+wear talisman
+n
+n
+
+s
+s
+w
+w
+w
+w
+n
+pray
+s
+s
+s
+s
+w
+s
+get shells
+drop shells
+n
+n
+n
+w
+s
+drink brandy
+
+help
+haro haro
+w
+ne
+drop match
+drop sword
+undress
+d
+u
+dress
+get match
+get sword
+w
+w
+w
+get spade
+w
+s
+get wood
+w
+w
+w
+dig
+
+e
+n
+n
+n
+n
+w
+w
+n
+read inscription
+u
+get coin
+d
+give coin
+s
+s
+warn knight
+
+
+
+
+
+get medal
+wear medal
+n
+nw
+e
+d
+get axe
+light wood
+in
+give axe
+get necklace
+wear necklace
+out
+u
+w
+se
+e
+e
+e
+e
+s
+e
+d
+get egg
+
+get dragon
+u
+s
+w
+se
+give dragon
+

@@ -1,0 +1,179 @@
+[
+ {
+  "id": 520,
+  "slug": "staff_of_zaranol",
+  "title": "The Staff of Zaranol",
+  "alts": [
+   "The Staff of Zaranol"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/634_Staff_of_Zaranol_The/Solution_13661_Staff_of_Zaranol.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0007032 The Staff of Zaranol/STAFF-OZ.Z80",
+   "zxdb/0007032 The Staff of Zaranol/Staff Of Zaranol - Alternate.tzx",
+   "zxdb/0007032 The Staff of Zaranol/Staff Of Zaranol.tzx"
+  ]
+ },
+ {
+  "id": 523,
+  "slug": "stone",
+  "title": "The Stone",
+  "alts": [
+   "Corporal Stone",
+   "The Stone"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1295_Corporal_Stone/Solution_1757_Corporal_Stone.txt"
+  ],
+  "other_refs": [
+   [
+    "RZX",
+    "https://www.rzxarchive.co.uk/c.php#corporalstone",
+    "link from ZXDB"
+   ]
+  ],
+  "files": [
+   "48K/James T/STONE.SNA",
+   "zxdb/0006108 Corporal Stone/CORSTONE.Z80",
+   "zxdb/0006108 Corporal Stone/Corporal Stone - Alternate.tzx",
+   "zxdb/0006108 Corporal Stone/Corporal Stone.dsk",
+   "zxdb/0006108 Corporal Stone/Corporal Stone.tzx"
+  ]
+ },
+ {
+  "id": 527,
+  "slug": "swamp",
+  "title": "The Swamp",
+  "alts": [
+   "The Swamp"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3500_Swamp_The/Solution_7248_Swamp.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0007064 The Swamp/THESWAMP.TAP",
+   "zxdb/0007064 The Swamp/The Swamp - Alternate.tzx",
+   "zxdb/0007064 The Swamp/The Swamp.tzx"
+  ]
+ },
+ {
+  "id": 539,
+  "slug": "test",
+  "title": "The Test",
+  "alts": [
+   "The Test"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3518_Test_The/Solution_22092_test-the-solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0015648 The Test/The Test.tzx"
+  ]
+ },
+ {
+  "id": 540,
+  "slug": "theatre_of_death",
+  "title": "The Theatre of Death",
+  "alts": [
+   "The Theatre of Death"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3519_Theatre_of_Death_The/Solution_6938_Theatre_of_Death_Dave_Watson.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010301 The Theatre of Death/THEATRE.Z80",
+   "zxdb/0010301 The Theatre of Death/Theatre Of Death.tzx"
+  ]
+ },
+ {
+  "id": 546,
+  "slug": "time_lords_amulet",
+  "title": "The Time Lords Amulet",
+  "alts": [
+   "The Time Lords Amulet"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3532_Time_Lords_Amulet_The/Solution_6933_Time_Lords_Amulet.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0017440 The Time Lords Amulet/The Time Lords Amulet.tzx"
+  ]
+ },
+ {
+  "id": 558,
+  "slug": "traveller",
+  "title": "The Traveller",
+  "alts": [
+   "The Traveller"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3562_Traveller_The/Solution_6925_Traveller_Dave_Bardon.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010947 The Traveller/The Traveller - Alternate.tzx",
+   "zxdb/0010947 The Traveller/The Traveller.tzx"
+  ]
+ },
+ {
+  "id": 561,
+  "slug": "treasure_of_the_santa_maria",
+  "title": "The Treasure of the Santa Maria",
+  "alts": [
+   "The Treasure of the Santa Maria"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3567_Treasure_of_the_Santa_Maria_The/Solution_8275_Treasure_of_Santa_Maria.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Laurence/MARIA.SNA"
+  ]
+ },
+ {
+  "id": 566,
+  "slug": "tunnel",
+  "title": "The Tunnel",
+  "alts": [
+   "The Tunnel"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/5414_Tunnel_The/Solution_21559_Tunnel__The_walkthrough_zx_spectrum.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0027884 The Tunnel/The Tunnel.z80"
+  ]
+ },
+ {
+  "id": 580,
+  "slug": "well_of_zol",
+  "title": "The Well of Zol",
+  "alts": [
+   "The Well of Zol"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/709_Well_of_Zol_The/Solution_996_Well_of_Zol.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Laurence/WELL.SNA"
+  ]
+ }
+]

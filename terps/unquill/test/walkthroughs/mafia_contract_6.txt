@@ -1,0 +1,194 @@
+# The Mafia Contract II, alternate tape: as mafia_contract.2.txt, but the
+# crossing light changes a turn later.
+# CASA 339 covers part I only; derived from the database. An empty line is a
+# key press.
+# title screens
+
+
+
+
+open draw
+take keys
+unlock door
+open door
+# the armoury
+w
+unlock door
+open door
+take gun
+take grenade
+open door
+e
+# the men in the hall; meat for the dogs
+e
+kill men
+d
+s
+take meat
+n
+# the car, and the wreck of it at the gates
+e
+s
+unlock door
+open door
+start car
+n
+n
+n
+look
+unlock trunk
+open trunk
+drop keys
+take cutters
+# dogs, shed, fence
+w
+s
+throw meat
+shoot padlock
+open door
+take gloves
+wear gloves
+e
+n
+cut fence
+n
+# the bus to New York
+w
+remove gloves
+drop gloves
+drop cutters
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+y
+# the warehouse and the two gunmen
+n
+w
+s
+w
+w
+open door
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+# Louey, then Capolla on the fire escape (his card has the safe's number)
+w
+w
+n
+e
+u
+open door
+kill louey
+s
+d
+w
+n
+e
+kill capolla
+search capolla
+# the documents from the safe in the office
+w
+s
+s
+e
+enter 7534
+open safe
+take documents
+e
+e
+e
+e
+n
+e
+# cross to the office block when the sign says so
+wait
+wait
+n
+# Rossi's office block: the janitor's pass, then the grenade for the guards
+e
+n
+n
+press 1st
+open door
+kill janitor
+search janitor
+take pass
+w
+n
+open door
+pull pin
+throw grenade
+s
+s
+# the penthouse
+press penthouse
+insert pass
+press penthouse
+open door
+kill rossi
+s
+s
+press ground
+s
+

@@ -1,0 +1,526 @@
+# Firelance (Bryan Kitts, Hamster Software) - CASA solution 1632 by Terri Sheehan and Alastair
+# games/solutions/casa/1203_Firelance/Solution_1632_Firelance.txt
+# one key press for the title page
+# The stud on the belt shows a "press any key" (the empty lines after it).
+
+i
+open drawer
+n
+w
+open wardrobe
+take jeans
+examine jeans
+wear jeans
+take radio
+take key
+take suit
+e
+s
+unlock drawer
+drop key
+open drawer
+take pack
+take concentrates
+s
+e
+drop food
+take belt
+examine belt
+wear belt
+take food
+w
+n
+switch radio
+n
+drop radio
+type kuros
+type salune
+type firelance
+drop suit
+n
+type kuros
+s
+drop food
+s
+e
+press button
+se
+in
+take papers
+out
+s
+w
+take money
+e
+give papers
+s
+examine terminal
+s
+shoot generator
+up
+shoot missiles
+w
+shoot cannon
+examine cannon
+take peridot
+e
+down
+n
+shoot computer
+turn stud
+
+w
+n
+n
+type admos
+type decenta
+i
+drop gun
+take suit
+wear suit
+n
+type decenta
+take list
+s
+s
+e
+press button
+s
+e
+s
+s
+w
+s
+give list
+give peridot
+n
+w
+n
+buy drink
+give drink
+buy drink
+give drink
+buy drink
+give drink
+n
+e
+n
+pay 2
+pay 2
+pay 2
+pay 2
+s
+w
+n
+buy food
+s
+s
+s
+e
+e
+s
+e
+s
+w
+n
+w
+n
+give 2
+eat food
+w
+s
+s
+s
+e
+s
+e
+n
+w
+take torch
+e
+s
+w
+n
+n
+e
+e
+n
+w
+n
+n
+n
+w
+turn wheel
+
+in
+w
+n
+n
+s
+type trion
+drop pack
+drop money
+drop torch
+s
+e
+press button
+s
+e
+s
+s
+s
+e
+s
+w
+w
+s
+s
+w
+w
+s
+take cube
+n
+e
+e
+s
+s
+examine rubbish
+take haversack
+wear haversack
+n
+n
+w
+s
+turn wheel
+
+take struts
+jump
+yes
+
+n
+e
+n
+n
+e
+e
+n
+w
+n
+n
+n
+w
+turn wheel
+
+e
+open hatch
+examine notebook
+w
+in
+w
+n
+drop struts
+drop book
+take gun
+take pack
+take torch
+take money
+s
+e
+press button
+s
+e
+s
+s
+w
+n
+n
+w
+n
+buy food
+s
+e
+s
+drop money
+s
+w
+switch torch
+s
+take crowbar
+press switch
+fire gun
+take nugget
+take key
+n
+switch off
+e
+e
+s
+e
+s
+w
+w
+s
+s
+w
+s
+turn wheel
+
+open hatch
+
+i
+give key
+take papers
+give nugget
+take handcuffs
+turn stud
+
+w
+n
+n
+drop food
+drop handcuffs
+drop pistol
+s
+e
+press button
+s
+e
+s
+w
+s
+take money
+n
+n
+buy explosives
+give papers
+pay 10
+s
+s
+buy dress
+n
+e
+n
+w
+turn wheel
+
+in
+w
+n
+drop money
+remove suit
+drop suit
+wear dress
+n
+type trion
+s
+take handcuffs
+drop explosives
+take gun
+s
+e
+press button
+type 73772
+switch torch
+down
+s
+fire gun
+at robot
+e
+e
+take mask
+wear mask
+w
+w
+s
+se
+examine vial
+take taxylm
+nw
+ne
+unlock cupboard
+open cupboard
+take taxylm
+hit contraption
+take rope
+sw
+n
+e
+e
+s
+break vial
+handcuff scientist
+examine scientist
+n
+n
+w
+type onyx
+take adapter
+read books
+e
+take computer
+remove mask
+drop mask
+s
+w
+w
+n
+up
+in
+w
+n
+switch off
+n
+plug computer
+s
+type zolta
+remove dress
+drop dress
+take suit
+wear suit
+take struts
+take explosives
+take food
+n
+type zolta
+s
+w
+s
+press button
+n
+e
+drop crowbar
+w
+w
+throw rope
+take bottle
+examine bottle
+drop bottle
+se
+enter buggy
+ne
+take crowbar
+sw
+enter buggy
+s
+s
+e
+drop crowbar
+drop rope
+w
+enter buggy
+examine buggy
+take pass
+e
+give pass
+drop pass
+take crowbar
+take rope
+e
+open grating
+in
+
+e
+s
+
+
+open hatch
+switch torch
+drop torch
+drop explosives
+up
+n
+w
+open grating
+in
+
+w
+w
+enter buggy
+n
+n
+ne
+in
+w
+n
+take food
+n
+take screwdriver
+s
+type dalder
+s
+e
+press button
+sw
+enter buggy
+s
+s
+e
+take pass
+give pass
+drop pass
+e
+open grating
+in
+
+take pistol
+s
+n
+e
+s
+twist arm
+# the damaged pistol, with one shot left
+take pistol
+n
+w
+s
+take key
+n
+n
+e
+unlock door
+open door
+drop key
+e
+take magnet
+w
+n
+# until the computer system goes off-line
+wait
+wait
+wait
+wait
+s
+s
+e
+s
+down
+drop magnet
+press button
+unscrew panel
+drop screwdriver
+take torch
+e
+inventory
+examine mat
+tie rope to chest
+w
+pull rope
+n
+pull rope
+enter craft
+pull rope
+drop rope
+untie rope
+out
+s
+drop crowbar
+take explosives
+press switch
+set explosive
+throw explosive
+fire gun
+at reactor
+n
+type 172412
+enter craft
+score

@@ -1,0 +1,186 @@
+# PlanetQuest (Spectrum, Quill) - winning script, based on the RZX recording
+# planetquest.rzx (Paul E. Collins, RZX Archive). Blank lines are key presses.
+# key press
+
+# key press
+
+s
+exam saucer
+enter hatch
+# key press
+
+read scroll
+# key press
+
+drop scroll
+read sign
+e
+s
+s
+w
+w
+exam table
+get lamp
+get matches
+e
+u
+exam bed
+move pillow
+get key
+unlock wardrobe
+get dynamite
+search wardrobe
+get cloak
+wear cloak
+d
+e
+n
+get pole
+n
+n
+n
+vault chasm
+e
+light lamp
+get fuse
+fuse dynamite
+w
+vault chasm
+drop pole
+s
+get bucket
+s
+s
+s
+e
+feed pigs
+search bucket
+drop bucket
+search sty
+get aerosol
+get cross
+w
+n
+n
+drop cross
+w
+w
+light fuse
+throw dynamite
+w
+exam stones
+move stone
+get key
+get stone
+w
+unlock door
+enter door
+spray eyes
+drop aerosol
+drop stone
+u
+unlock chest
+drop key
+drop key
+get gloves
+wear gloves
+d
+e
+e
+e
+e
+e
+get bar
+get cross
+s
+s
+get bar
+n
+n
+e
+e
+s
+exam altar
+pull lever
+d
+open coffin
+wave cross
+drop cross
+search coffin
+get device
+u
+n
+w
+w
+w
+w
+w
+w
+enter door
+get stone
+n
+throw stone
+enter door
+exam gazebo
+s
+s
+s
+exam machine
+insert device
+n
+n
+enter door
+enter gazebo
+press button
+n
+n
+w
+n
+ne
+read inscription
+sw
+s
+e
+u
+e
+drop cloak
+attack guard
+drop bar
+search guard
+get pistol
+get card
+strip guard
+get uniform
+wear uniform
+e
+e
+u
+w
+n
+insert card
+enter door
+open locker
+open locker
+get manual
+get suit
+s
+s
+e
+d
+d
+e
+s
+w
+d
+shoot pistol
+u
+e
+read messagee
+press button
+input 6318
+n
+e
+enter hatch
+drop uniform
+wear suit
+activate drive

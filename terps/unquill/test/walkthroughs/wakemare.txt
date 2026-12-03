@@ -1,0 +1,278 @@
+# Wakemare (ZX). From CASA 1290, Solution 1749 (Terri Sheehan).
+# Empty lines are key presses (title pages and "Press any key" messages).
+# "r" redescribes. One extra "s" in the walk back to the kettle, and the
+# rope is picked up on the first landing.
+
+
+
+
+inventory
+examine bed
+examine canopy
+go under bed
+examine gnome
+up
+look behind bed
+examine torch
+up
+take rope
+examine rope
+down
+examine picture
+examine window
+look through window
+w
+take dummy
+examine dummy
+e
+examine door
+s
+inventory
+take knife
+examine knife
+drop dummy
+w
+take plug
+examine plug
+e
+s
+s
+examine cable
+read sign
+take cable
+examine door
+examine window
+look through window
+n
+n
+e
+examine crate
+open crate
+light torch
+down
+take card
+examine card
+up
+unlight torch
+w
+drop rope
+s
+w
+examine banister
+examine stairs
+climb on banister
+slide down
+
+e
+take bottle
+examine bottle
+w
+s
+e
+examine vase
+take vase
+e
+take tube
+examine tube
+fix vase
+drop vase
+examine hole
+hit plywood
+w
+w
+s
+s
+spray bottle
+r
+take mask
+examine mask
+wear mask
+examine leaflet
+examine pamphlet
+take pamphlet
+drop bottle
+n
+w
+examine shelf
+push shelf
+inventory
+open fridge
+r
+take can
+take poker
+examine poker
+nw
+examine kettle
+fix kettle
+drop plug
+drop card
+drop cable
+open trapdoor
+light torch
+down
+
+examine shabby
+throw knife
+
+r
+take badge
+examine badge
+up
+unlight torch
+se
+s
+poke fire
+r
+drop poker
+take key
+up
+up
+examine bricks
+push bricks
+up
+take axe
+examine axe
+down
+south
+examine tights
+take ladder
+examine ladder
+up
+take stick
+down
+n
+down
+down
+n
+e
+e
+examine girl
+examine chandelier
+give can
+r
+take gloves
+wear gloves
+position ladder
+up
+take bear
+down
+
+take ladder
+w
+n
+n
+drop ladder
+drop key
+e
+down
+take socks
+examine socks
+up
+
+w
+remove mask
+drop mask
+n
+examine vendor
+give badge
+inventory
+s
+s
+s
+s
+e
+take cloth
+examine cloth
+w
+n
+n
+e
+e
+e
+sw
+pull stake
+drop stick
+take stake
+examine stake
+sharpen stake
+examine stake
+drop axe
+take stick
+e
+e
+give socks
+inventory
+sw
+drop bear
+drop blanket
+drop pamphlet
+nw
+w
+w
+w
+n
+take ladder
+take key
+s
+s
+w
+nw
+fix kettle
+examine kettle
+se
+e
+n
+e
+e
+e
+position ladder
+throw knife
+climb ladder
+in
+s
+w
+examine tiles
+push tiles
+r
+open cabinet
+drop key
+r
+take tonic
+e
+e
+light torch
+down
+open coffin
+hit vampire
+r
+take sheets
+up
+w
+n
+down
+buy slippers
+unlight torch
+up
+s
+take rope
+s
+make whip
+e
+crack whip
+r
+take pillow
+w
+drop whip
+s
+s
+r
+s
+
+take bed
+in 1
+e
+se
+open bed
+make bed
+go to bed
+drink tonic

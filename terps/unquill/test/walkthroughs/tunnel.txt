@@ -1,0 +1,211 @@
+# The Tunnel - from CASA solution 21559 (Alex Dijkstra)
+# empty lines are key presses (title pages and pauses)
+i
+
+
+
+n
+open chest
+
+read paper
+get thimble
+get gun
+n
+
+get brownish
+get blue
+unlock door
+drop blue
+n
+
+examine pit
+
+get iron
+get eyes
+n
+
+talk elf
+say serpent
+
+get serpent
+
+get rod
+n
+
+fill thimble
+n
+
+crawl
+
+drop eyes
+examine clothes
+
+get slippers
+get boots
+n
+
+iron
+
+
+shoot rattlesnake
+
+drop gun
+get rattlesnake
+open bag
+get silver
+oil door
+drop thimble
+n
+
+wear boots
+n
+
+get box
+examine cot
+get bugle
+shake rattlesnake
+
+n
+
+n
+
+drop boots
+drop rattlesnake
+examine dust
+examine slot
+insert silver
+open cupboard
+get can
+n
+
+drop box
+open box
+
+
+say argh
+n
+
+press can
+get fly
+drop can
+get fish
+
+get herring
+drop rod
+n
+
+open cabinet
+
+get mask
+read door
+blow bugle
+drop bugle
+n
+
+examine junk
+get plank
+get door
+n
+
+examine bench
+read letter
+open chest
+get ball
+wear mask
+dial 1225
+n
+
+examine barrel
+get candle
+open door
+n
+
+give herring
+
+drop mask
+examine nest
+get match
+get umbrella
+n
+
+drop plank
+n
+
+examine clock
+turn hands
+wear slippers
+n
+
+n
+
+drop slippers
+open umbrella
+light candle
+open door
+n
+
+examine markings
+n
+
+n
+
+drop ball
+# added: the bucket is in the coffin
+open coffin
+get bucket
+drop umbrella
+n
+
+drop door
+
+burn web
+
+get spider
+n
+
+tickle foot
+n
+
+
+pull horn
+open door
+n
+
+give spider
+n
+
+ippo bippo
+
+
+hit dragon
+
+n
+
+n
+e
+e
+n
+n
+n
+w
+pull lever
+s
+e
+s
+w
+w
+w
+s
+w
+n
+n
+e
+e
+n
+n
+
+unlock door
+n
+
+n
+

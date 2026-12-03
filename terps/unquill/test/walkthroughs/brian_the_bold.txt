@@ -1,0 +1,393 @@
+# Adventures of Brian the Bold (Edward Beck). From the CASA solution 8290
+# (walk-through by Dorothy Millard, Spectrum version).
+w
+d
+e
+enter
+get bag
+leave
+w
+w
+cross ford
+e
+u
+s
+w
+open door
+kick door
+enter
+get axe
+leave
+e
+n
+e
+d
+e
+search bottles
+get bottle
+u
+s
+enter
+w
+fill bottle
+leave
+s
+w
+use axe
+w
+sharpen axe
+e
+e
+s
+get torch
+move tapestry
+w
+get book
+read book
+e
+n
+e
+open door
+s
+open chest
+use axe
+get coins
+n
+w
+n
+n
+n
+d
+w
+n
+w
+enter
+drop axe
+buy shoes
+wear shoes
+oil shoes
+drop bottle
+get axe
+leave
+w
+u
+s
+s
+u
+d
+s
+u
+w
+untie boat
+board boat
+drop bag
+drop axe
+get rope
+s
+s
+buy spear
+w
+w
+w
+read notice
+use book
+listen
+e
+throw rope
+u
+s
+d
+light torch
+d
+e
+e
+e
+enter
+s
+s
+e
+search nest
+get ruby
+get potion
+w
+run
+n
+n
+w
+leave
+drop torch
+w
+w
+w
+u
+u
+n
+d
+shake rope
+get rope
+e
+e
+remove shoes
+drop shoes
+n
+push boat
+put ruby
+get axe
+w
+push boat
+w
+w
+s
+e
+e
+e
+w
+examine object
+get sword
+e
+n
+w
+d
+cross bridge
+s
+chop tree
+drop axe
+w
+d
+search bushes
+drop rope
+enter
+w
+ask alchemist
+give book
+get tablet
+get goblet
+e
+leave
+d
+s
+e
+give potion
+w
+s
+u
+fill goblet
+drink goblet
+drop goblet
+get gauntlet
+u
+n
+n
+u
+u
+e
+cross tree
+u
+u
+e
+s
+w
+wear gauntlet
+get sword
+e
+s
+w
+s
+w
+e
+push boat
+get bag
+w
+w
+s
+e
+e
+e
+n
+w
+d
+d
+cross tree
+w
+d
+get rope
+d
+s
+u
+lever stone
+drop spear
+w
+w
+u
+u
+throw grain
+enter
+n
+w
+u
+open door
+w
+search bed
+get brass key
+e
+d
+e
+n
+unlock door
+drop brass key
+get shield
+get jug
+n
+examine bookcase
+remove book
+drop rope
+drop sword
+get gold key
+s
+s
+get armour
+wear armour
+s
+w
+get cloak
+wear cloak
+e
+examine door
+pull bar
+squeeze through
+d
+n
+drug wine
+e
+give wine
+get large key
+w
+remove cloak
+drop cloak
+s
+u
+squeeze through
+n
+n
+n
+get sword
+s
+s
+s
+squeeze through
+d
+n
+n
+u
+w
+unlock door
+drop large key
+w
+get cage
+unlock cage
+drop gold key
+e
+e
+d
+s
+s
+u
+remove armour
+drop armour
+drop shield
+squeeze through
+get bar
+n
+n
+wave sword
+get ashes
+wave sword
+scatter ashes
+get staff
+remove gauntlet
+drop gauntlet
+n
+lift rug
+lift trapdoor
+d
+get torch
+u
+s
+s
+e
+e
+get meat
+light torch
+give torch
+w
+w
+n
+n
+d
+examine door
+put bar
+pull bar
+get bar
+s
+lever grating
+drop bar
+n
+u
+get rope
+d
+s
+d
+s
+w
+# The trolls come back at once and kill you at the next move: arriving
+# here sets flag 28 (LET 28 1, a "trolls met" marker) and GIVE MEAT's
+# PAUSE 200 then runs as PAUSE sub-function 1 and clears flag 28, so the
+# arrival entry (AT 107; ZERO 28) creates the trolls again.
+give meat
+w
+s
+s
+u
+use sword
+u
+u
+crawl hole
+secure rope
+lower rope
+d
+get torch
+drop torch
+d
+d
+e
+e
+d
+n
+u
+u
+e
+cross tree
+u
+u
+e
+s
+s
+w
+s
+w
+e
+push boat
+e
+e
+d
+n
+throw staff
+n
+n
+d
+w
+cross ford
+e
+u
+e
+enter

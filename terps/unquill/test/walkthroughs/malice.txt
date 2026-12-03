@@ -1,0 +1,176 @@
+# Malice (in Blunderland) -- from CASA solution 8299 by Dorothy Millard
+# key press: title page
+
+d
+answer telephone
+s
+get keys
+examine keys
+e
+get powder
+n
+n
+get stone
+e
+e
+s
+d
+get ring
+w
+u
+get casket
+d
+e
+s
+w
+w
+scatter powder
+w
+d
+s
+s
+s
+get shovel
+n
+n
+n
+raise slab
+enter cave
+get football
+w
+u
+e
+e
+e
+s
+w
+get cage
+s
+get camera
+get film
+# the game wants FILM CAMERA for PUT FILM IN CAMERA
+film camera
+s
+get photo
+e
+d
+e
+get sleeping
+w
+w
+dig rubble
+w
+u
+e
+n
+e
+n
+n
+w
+w
+scatter powder
+w
+d
+enter cave
+drop sleeping
+w
+lower slab
+drop shovel
+u
+e
+e
+e
+drop powder
+get web
+n
+u
+n
+# SAY TIME (the riddle asked here) is just TIME
+time
+e
+get seeds
+e
+get doormouse
+# PUT DOORMOUSE IN CAGE is MOUSE CAGE
+mouse cage
+s
+s
+get lamp
+s
+scatter sloe
+drop sloe
+w
+s
+get necklace
+n
+e
+cross bridge
+throw football
+e
+e
+e
+n
+n
+n
+n
+get cup
+w
+insert key
+white
+drop keys
+n
+get flintstone
+s
+w
+lkgh lamp
+s
+e
+s
+w
+s
+e
+chan
+n
+e
+# waiting for the moon
+wait
+look
+look
+look
+look
+look
+look
+look
+wait
+look
+catch moonbeam
+casket
+rub glass
+s
+kill harfa
+drop sword
+s
+get pot
+# PUT CUP IN POT
+cup pot
+d
+w
+w
+release doormouse
+s
+get bottle
+w
+w
+get teardrop
+# PUT TEARDROP IN BOTTLE
+teardrop bottle
+e
+e
+n
+e
+e
+s
+# the wizard mixes the medicine by himself; THERETHERE alone is not needed
+get therethere
+w
+give therethere

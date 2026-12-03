@@ -1,0 +1,249 @@
+# Mexican Adventure (ZX, A. & P. Broadhurst, 1986) - CASA solution 23278 (game 8020), by Strident
+# key press
+
+examine door
+examine guard
+examine skylight
+pull bar
+examine ground
+feel ground
+# key press
+
+get coin
+examine bed
+# key press
+
+bribe guard
+# key press
+
+get file
+examine guard
+file bars
+file chain
+go door
+east
+get keys
+south
+examine man
+# key press
+
+examine man
+# key press
+
+get spectacles
+examine spectacles
+north
+north
+examine body
+# key press
+
+get paper
+examine paper
+use spectacles
+drop spectacles
+file rope
+drop file
+get rope
+south
+west
+north
+examine cupboard
+# key press
+
+get canteen
+examine canteen
+examine map
+get map
+south
+south
+drop keys
+get chain
+get bar
+get blanket
+go sky
+north
+north
+north
+west
+get stone
+get jeep
+examine jeep
+go quicksand
+use blanket
+examine ignition
+start ignition
+examine wires
+examine jeep
+# key press
+
+examine plan
+leave
+examine pulley
+mend pulley
+examine pulley
+make winch
+drop blanket
+north
+north
+north
+east
+north
+north
+north
+north
+west
+go hut
+get wheels
+east
+east
+north
+north
+north
+north
+west
+west
+west
+west
+west
+south
+south
+south
+south
+south
+west
+go shop
+get wood
+north
+east
+go stable
+make cart
+get cart
+get container
+north
+drop cart
+east
+go shop
+get wire
+get shovel
+north
+east
+go church
+get strip
+make battery
+south
+go house
+get skewer
+north
+west
+go office
+get tray
+south
+west
+drop shovel
+drop container
+west
+go bank
+code nrpn
+examine box
+# key press
+
+get passport
+get box
+examine passport
+east
+go saloon
+examine bottle
+get bottle
+up
+examine curtains
+drop passport
+get sheet
+make camera
+take photo
+draw curtains
+# key press
+
+develop photo
+draw curtains
+# key press
+
+drop tray
+drop bottle
+drop camera
+drop skewer
+get passport
+fix photo
+examine passport
+down
+south
+east
+get shovel
+get container
+get cart
+north
+north
+north
+north
+north
+east
+east
+east
+east
+east
+south
+south
+south
+south
+west
+fill container
+east
+south
+south
+south
+south
+east
+east
+get engine
+south
+south
+south
+west
+west
+west
+drop shovel
+get blanket
+use blanket
+connect battery
+start ignition
+leave
+drop blanket
+get shovel
+east
+east
+east
+dig
+examine hole
+# key press
+
+get gold
+west
+west
+west
+fill tank
+fit engine
+get jeep
+north
+north
+north
+east
+north
+north
+north
+north
+north
+north
+north
+north
+show passport
+# key press
+

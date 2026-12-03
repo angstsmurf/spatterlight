@@ -1,0 +1,196 @@
+# Goldwood (CASA 964, solution 1315 by Terri Sheehan)
+# departure: 'eat banana' inserted after 'take mattock' (hunger)
+i
+w
+examine mound
+look
+take amulet
+e
+s
+climb tree
+take matches
+down
+take banana
+s
+drop matches
+drop amulet
+w
+s
+take picklock
+n
+e
+drop picklock
+s
+down
+take stick
+up
+n
+go hut
+put stick
+take mattock
+eat banana
+e
+break rock
+go opening
+take axe
+w
+w
+take branch
+w
+s
+drop branch
+drop axe
+drop mattock
+n
+n
+e
+e
+e
+s
+e
+s
+n
+w
+s
+s
+take key
+w
+n
+take necklace
+e
+n
+drop necklace
+n
+n
+open door
+drop key
+e
+e
+read book
+s
+take bottle
+drink fluid
+e
+w
+n
+w
+up
+take chest
+help
+up
+take ring
+down
+down
+w
+s
+s
+drop ring
+n
+w
+s
+w
+s
+drop bottle
+take axe
+n
+n
+w
+up
+cut tree
+take egg
+down
+e
+s
+s
+drop axe
+drop egg
+take picklock
+n
+n
+e
+e
+e
+n
+e
+up
+pick lock
+take cloak
+take diamond
+down
+w
+s
+drop diamond
+w
+w
+s
+w
+s
+drop cloak
+drop picklock
+n
+n
+e
+down
+up
+s
+w
+s
+take cloak
+wear cloak
+take branch
+take matches
+take egg
+n
+e
+n
+light branch
+drop matches
+down
+throw egg
+i
+up
+unlight branch
+take matches
+s
+w
+s
+drop matches
+drop branch
+remove cloak
+drop cloak
+take bottle
+n
+n
+e
+e
+e
+take diamond
+s
+e
+s
+pour fluid
+put diamond
+put crystal
+go passage
+s
+fill bottle
+e
+s
+read inscription
+w
+n
+w
+help
+go waterfall
+s
+swim
+up
+get amulet
+go opening
+w
+e
+drop bottle
+take amulet
+wear amulet
+n
+up

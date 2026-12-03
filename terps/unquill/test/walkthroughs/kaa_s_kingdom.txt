@@ -1,0 +1,288 @@
+# Kaa's Kingdom - solution CASA 298, Solution 15017 (Dorothy Millard, Terri Sheehan)
+# departures: extra N from the river bank on the way back; UNLOCK CHEST instead of WAIT; LEVER LID repeated
+leave
+u
+s
+d
+cross bridge
+nw
+get bolts
+s
+se
+enter
+get whetstone
+get spear
+leave
+nw
+d
+get flint
+n
+n
+throw spear
+n
+w
+n
+n
+enter tower
+get ladder
+u
+put ladder
+climb ladder
+get lantern
+d
+d
+n
+search dwarf
+get key
+unlock door
+drop key
+n
+get crossbow
+load crossbow
+get coins
+s
+s
+leave tower
+give coins
+s
+s
+e
+s
+s
+s
+u
+n
+se
+cross bridge
+u
+n
+n
+n
+u
+fire crossbow
+load crossbow
+fire crossbow
+load crossbow
+fire crossbow
+drop crossbow
+u
+search nest
+get talisman
+wear talisman
+d
+d
+s
+s
+s
+d
+cross bridge
+nw
+s
+d
+n
+n
+n
+w
+s
+wait
+s
+strangle guard
+search guard
+get key
+unlock cage
+get tinder
+s
+se
+enter hut
+get cross
+leave
+nw
+s
+follow dwarf
+e
+d
+light lantern
+drop tinder
+light tinder
+light lantern
+drop flint
+u
+w
+w
+squeeze through
+get chainmail
+get sword
+sharpen sword
+drop whetstone
+squeeze through
+e
+e
+d
+wear chainmail
+sw
+sw
+s
+attack natives
+cross bridge
+w
+s
+s
+d
+u
+enter
+n
+e
+d
+e
+s
+w
+s
+w
+w
+get pole
+move poles
+e
+e
+e
+examine rock
+lever rock
+drop pole
+d
+drop chainmail
+leave cave
+crawl east
+swim
+u
+examine door
+lift dwarf
+enter door
+e
+open chest
+w
+open door
+s
+yield
+remove talisman
+swing talisman
+wear talisman
+leave cell
+d
+get hammer
+get crowbar
+u
+e
+u
+open door
+push door
+n
+u
+enter
+get torch
+s
+get besom
+open chest
+examine crates
+# the solution has WAIT here; in this game UNLOCK CHEST is what brings the reptilians
+unlock chest
+hide
+get bell
+wait
+leave
+w
+get knife
+examine altar
+examine idol
+drop bell
+drop besom
+move drape
+get pebbles
+get runes
+examine runes
+leave
+cast runes
+take besom
+drop knife
+d
+enter doorway
+open chest
+sweep floor
+drop besom
+lever stone
+open coffin
+lever lid
+# repeated until the lid gives
+lever lid
+lever lid
+lever lid
+lever lid
+get ring
+look
+hit gargoyle
+drop hammer
+drop crowbar
+leave
+u
+examine ring
+wear ring
+get knife
+get bell
+e
+e
+d
+n
+throw pebble
+n
+u
+cross bridge
+cut bridge
+burn bridge
+ne
+e
+get torch
+get talisman
+wear talisman
+get bell
+shout
+shout
+shout
+climb rope
+take sword
+n
+w
+n
+n
+ring bell
+u
+unbolt door
+open door
+n
+n
+n
+u
+attack brigand
+w
+follow dwarf
+n
+wait
+n
+n
+n
+e
+s
+s
+s
+u
+e
+e
+wear ring
+put arm
+w
+n
+cross bridge
+u
+n
+d
+cast hoop
+enter
+rub ring
+e

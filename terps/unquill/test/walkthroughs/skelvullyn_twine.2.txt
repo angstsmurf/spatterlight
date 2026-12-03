@@ -1,0 +1,112 @@
+# Skelvullyn Twine, part 2.
+# Solution: CASA 3423, Solution 7227, Dorothy Millard.
+# key press
+
+# key press
+
+e
+e
+examine dishstumps
+cut dishstump
+e
+examine fungus
+e
+e
+e
+get water
+w
+throw water
+e
+e
+e
+examine algae
+e
+examine pfrump
+e
+e
+get pfrump
+light pfrump
+# key press
+
+ride beetle
+# key press
+
+u
+u
+n
+examine box
+examine skeleton
+smash skeleton
+# key press
+
+get cloak
+examine cloak
+wear cloak
+break hut
+get wood
+s
+w
+n
+light fire
+# key press
+
+# key press
+
+s
+e
+n
+get boots
+examine boots
+wear boots
+s
+d
+get salt
+examine salt
+u
+e
+u
+e
+e
+examine slider
+throw salt
+e
+e
+d
+# key press
+
+get poppy
+e
+get dandelion
+ne
+get dock
+look
+get nettles
+give nettles
+e
+get edelweiss
+e
+e
+n
+e
+examine tree
+n
+# key press
+
+# key press
+
+s
+se
+se
+examine leaves
+throw sickle
+# key press
+
+# key press
+
+# key press
+
+# TIE POST / TIE SICKLE used to fasten the rope; empty lines are pauses
+tie post
+tie sickle
+throw sickle
+s

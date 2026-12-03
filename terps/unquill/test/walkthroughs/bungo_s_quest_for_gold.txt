@@ -1,0 +1,71 @@
+# Bungo's Quest For Gold (Gary Stimson, 1987). From the CASA solution 7012 (walk through by Dorothy Millard, Spectrum version).
+# Key press for the title page.
+
+examine chest
+open chest
+climb chest
+get food
+climb out
+s
+examine toilet
+climb toilet
+get axe
+examine axe
+climb down
+n
+examine door
+smash door
+e
+e
+give food
+get key
+n
+unlock door
+open door
+n
+get rope
+s
+s
+e
+e
+# TIE ROPE TO ROCK, THROW ROPE OVER TREE: the game's verb is ROPE.
+rope rock
+rope tree
+walk rope
+
+e
+e
+e
+n
+get herring
+examine herring
+s
+w
+w
+n
+
+examine door
+open sesame
+n
+n
+give herring
+get gold
+s
+e
+# The solution says any three of PUSH/PULL/TURN KNOB; this release needs PULL, TURN, PUSH in order.
+pull knob
+turn knob
+push knob
+s
+
+s
+w
+w
+walk rope
+
+w
+w
+w
+w
+drop gold
+

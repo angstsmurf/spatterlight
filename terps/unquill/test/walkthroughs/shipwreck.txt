@@ -1,0 +1,300 @@
+# Shipwreck (Tartan Software). Solution: CASA 1056, Solution 1433, Terri Sheehan.
+inventory
+up
+e
+e
+down
+s
+s
+tidy cabin
+look
+take tie
+wear tie
+take money
+n
+n
+up
+w
+w
+s
+e
+n
+take newspaper
+read newspaper
+drop newspaper
+buy beer
+tip barman
+take bottle
+s
+w
+s
+s
+e
+buy map
+w
+s
+s
+e
+buy meal
+eat meal
+look
+take opener
+w
+s
+# "w, s" slips at the pool and moves to sick bay
+rest
+w
+examine bottles
+take aspirin
+e
+n
+w
+s
+s
+s
+s
+s
+s
+e
+tidy cushions
+look
+take key
+w
+n
+e
+n
+n
+take towel
+wet towel
+s
+s
+w
+s
+e
+s
+wear towel
+down
+open bottle
+drink beer
+fill bottle
+up
+remove towel
+n
+n
+read notice
+w
+search desk
+look
+drop towel
+take permit
+e
+n
+n
+n
+w
+sign permit
+john wilson
+n
+w
+n
+up
+examine chart
+down
+e
+e
+down
+s
+unlock chest
+oil lock
+unlock chest
+drop key
+open chest
+look
+take lifejacket
+s
+wear lifejacket
+open porthole
+jump
+swim
+board boat
+search boat
+look
+take compass
+read map
+# route as given by READ MAP in this run
+w
+n
+e
+n
+w
+# key press after landing (replaces EXAMINE TIMBER)
+
+search beach
+look
+take shell
+examine shell
+n
+take stone
+examine stone
+n
+w
+take stick
+n
+examine idol
+e
+n
+n
+take pole
+s
+w
+s
+w
+s
+cut rope
+drop shell
+move debris
+look
+n
+w
+help
+remove tie
+give tie
+s
+examine slab
+lift slab
+insert pole
+take bottle
+n
+w
+examine skull
+take potion
+search hut
+look
+take mat
+e
+n
+take basket
+examine basket
+insert mat
+e
+take knife
+sharpen knife
+drop stone
+e
+take bananas
+n
+e
+drink potion
+e
+fill bottle
+w
+w
+s
+w
+w
+s
+say follow
+n
+e
+e
+lift native
+take bananas
+w
+w
+s
+drop pole
+e
+n
+e
+s
+take branch
+s
+s
+e
+lay branch
+look
+w
+n
+n
+n
+w
+s
+w
+say go
+# eaten when hungry
+eat bananas
+e
+n
+cut creeper
+take rope
+e
+s
+s
+s
+e
+s
+climb tree
+take egg
+down
+n
+w
+w
+climb tree
+n
+tie rope
+# drink when thirsty
+drink water
+down
+w
+take paddle
+e
+climb rope
+take rope
+s
+down
+e
+n
+e
+down
+n
+n
+n
+throw rope
+climb out
+take helmet
+wear helmet
+take rope
+w
+up
+w
+n
+n
+w
+s
+w
+light stick
+e
+n
+e
+s
+s
+s
+e
+cross stream
+up
+enter cave
+e
+down
+n
+n
+n
+e
+n
+board canoe
+paddle s
+give egg
+take driftwood
+break bottle
+look
+take glass
+focus sun

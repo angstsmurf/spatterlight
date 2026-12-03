@@ -1,0 +1,103 @@
+# Pirate Gold -- CASA solution 8300 (Dorothy Millard)
+# three key presses for the title pages
+
+
+
+e
+examine lane
+enter gate
+examine cemetery
+examine inscription
+enter crypt
+se
+s
+board ship
+d
+get pistol
+get telescope
+get cutlass
+u
+n
+w
+nw
+use telescope
+s
+s
+examine cliffs
+u
+kill lookout
+cutlass
+u
+get gold
+d
+d
+ne
+in
+examine inn
+get men
+out
+e
+board ship
+set sail
+sw
+s
+s
+s
+s
+use telescope
+go boat
+give water
+examine map
+ne
+e
+go island
+4
+leave crew
+n
+examine foliage
+cut vine
+w
+examine temple
+get stone
+examine stone
+drop stone
+ne
+e
+examine forest
+kill python
+cutlass
+get dead python
+w
+w
+give dead python
+in
+examine hut
+get shovel
+dig
+examine bottle
+out
+se
+e
+e
+examine headland
+tie rope
+d
+dig
+open chest
+u
+w
+sw
+get crew
+go boat
+nw
+n
+n
+n
+n
+leave crew
+nw
+enter gate
+unlock crypt
+in
+drink bottle
+examine crypt

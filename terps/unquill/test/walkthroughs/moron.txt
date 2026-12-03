@@ -1,0 +1,220 @@
+# Moron (ZX, Atlantis). CASA solution 7194 (Dorothy Millard) as far as it goes,
+# the rest worked out from the database. 85%.
+# key: title page
+
+
+i
+get torch
+get spacesuit
+press button
+on torch
+d
+press red
+press yellow
+d
+e
+n
+open fridge
+get meat
+n
+read chart
+e
+examine robot
+drop meat
+w
+sw
+nw
+open cupboard
+w
+examine captain
+examine tattoo
+s
+se
+sw
+open door
+e
+examine droid
+press switch
+change battery
+w
+ne
+e
+s
+se
+shout
+e
+1325
+get handle
+w
+shout
+nw
+sw
+examine bin
+change oxygen
+ne
+n
+d
+n
+ne
+attach handle
+open door
+e
+get pillar
+w
+change battery
+sw
+s
+s
+w
+open door
+e
+se
+open cupboard
+examine cupboard
+nw
+sw
+open oven
+change oxygen
+ne
+n
+d
+e
+n
+get cutter
+get hammer
+e
+get ladder
+n
+w
+open chest
+sw
+nw
+w
+s
+get rifle
+se
+sw
+change battery
+ne
+e
+u
+u
+get penny
+n
+nw
+drop ladder
+u
+open cupboard
+get sandwich
+d
+s
+hit glass
+drop hammer
+get card
+s
+e
+d
+get penny
+s
+e
+insert sandwich
+get key
+#
+# From here on not published. Oxygen, battery and orbit height all run down;
+# a security robot turns up at fixed times and must be shot with the next command.
+w
+n
+u
+n
+ne
+change battery
+s
+change oxygen
+fire rifle
+s
+w
+w
+sw
+open door
+drop key
+s
+burn door
+drop cutter
+e
+get pillar
+# the Moron: squirt him within a few turns of taking a pillar
+squirt oxygen
+i
+drop card
+fire rifle
+w
+n
+ne
+nw
+change oxygen
+se
+e
+d
+d
+e
+se
+pull green
+get book
+some spectrum
+obscure
+w
+change oxygen
+w
+n
+fire rifle
+u
+s
+se
+e
+change battery
+n
+get pillar
+# the Moron: squirt him within a few turns of taking a pillar
+squirt oxygen
+i
+s
+nw
+w
+d
+n
+e
+e
+get shovel
+sw
+w
+s
+sw
+fire rifle
+change oxygen
+ne
+n
+d
+s
+s
+move manure
+drop shovel
+get pillar
+fire rifle
+# the Moron: squirt him within a few turns of taking a pillar
+squirt oxygen
+i
+n
+n
+u
+u
+u
+e
+se
+change battery
+nw
+w
+u
+u
+fire rifle
+# all three pillars carried
+press button

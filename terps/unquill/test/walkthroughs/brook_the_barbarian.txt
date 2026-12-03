@@ -1,0 +1,230 @@
+# Brook the Barbarian (Richard Silfverberg). From the CASA solution 7009
+# (walk-through by Dorothy Millard, Spectrum version).
+# key: title page
+
+examine computer
+play computer
+w
+# EXAMINE CLOSET finds nothing in this version; OPEN CLOSET finds the broom.
+open closet
+get broom
+examine broom
+read carving
+break cupboard
+get food
+examine food
+eat food
+e
+e
+examine books
+get book
+read book
+# key
+
+examine plate
+dig
+kill men
+untie man
+examine man
+get bag
+examine bag
+bury man
+e
+s
+w
+s
+s
+in
+examine dust
+get sword
+examine sword
+move carpet
+d
+get dagger
+examine dagger
+u
+out
+n
+w
+s
+swim down
+in
+n
+w
+examine altar
+pray
+get holy water
+examine holy water
+e
+sit throne
+say hole
+get ring
+examine ring
+s
+e
+swim up
+n
+w
+bribe guard
+u
+get stones
+in
+s
+# key: the ending, then the credits
+
+
+throw dagger
+# key
+
+examine orchid
+n
+out
+d
+e
+s
+swim down
+in
+w
+examine monster
+give orchid
+get valerian
+examine valerian
+e
+n
+w
+pray
+get amulet
+examine amulet
+e
+s
+e
+swim up
+n
+w
+u
+u
+examine symbols
+in
+examine magician
+examine pot
+drink pot
+examine tail
+cut tail
+tell problem
+say yes
+# key
+
+e
+open door
+knock door
+in
+u
+# key
+
+say yes
+say no
+# key
+
+throw bottle
+# key
+
+get orb
+examine orb
+d
+d
+out
+w
+s
+s
+w
+n
+s
+n
+s
+examine monolith
+press brown button
+# key
+
+break brown button
+push brown button
+in
+get key
+examine runes
+out
+e
+e
+e
+n
+e
+e
+e
+s
+read sign
+unlock gate
+# The dwarf is just inside the gate: one E, not two.
+# key: the ending, then the credits
+
+
+e
+examine dwarf
+give ring
+# key: the ending, then the credits
+
+
+get blanket
+examine blanket
+e
+e
+examine gate
+say brzan
+# key
+
+e
+e
+e
+kill elf
+# key
+
+examine elf
+get cape
+examine cape
+w
+w
+w
+w
+# key
+
+w
+w
+wear cape
+s
+s
+examine girl
+give valerian
+# key: the ending, then the credits
+
+
+# key: the ending, then the credits
+
+
+in
+examine doreleth
+fuck doreleth
+# key: the ending, then the credits
+
+
+lay blanket
+fuck doreleth
+# key: the ending, then the credits
+
+
+get paper
+read paper
+w
+s
+# key: the ending
+
+# key: the credits
+
+# key: the second credits page
+

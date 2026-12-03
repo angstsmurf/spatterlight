@@ -1,0 +1,260 @@
+# Dome Trooper (Matand Software, ZX Spectrum)
+# From CASA solution 27332 by Exemptus, April 2026 (Solution_27332_dome_trooper_wt.txt)
+# key press: the v1 releases (DOME.TAP, Debugged Version) show the first room and
+# wait for a key before asking NEW CHR SET?; v2 answers the empty line with
+# THAT DOES NOT COMPUTE and asks again, so one script fits all four files
+
+# answer to the NEW CHR SET? question
+no
+i
+s
+press 4
+# key press after the message ("press 4")
+
+s
+s
+s
+e
+e
+insert id
+# key press after the message ("insert id")
+
+get suit
+get pack
+w
+w
+w
+s
+s
+e
+fill pack
+w
+n
+n
+n
+n
+n
+press 3
+# key press after the message ("press 3")
+
+n
+n
+e
+look sign
+wear suit
+wear pack
+enter inlet
+u
+w
+examine unit
+turn disc
+e
+d
+w
+remove pack
+drop pack
+remove suit
+drop suit
+w
+s
+s
+press 4
+# key press after the message ("press 4")
+
+s
+s
+s
+s
+w
+examine junk
+# key press after the message ("examine junk")
+
+get screwdriver
+get radio
+e
+s
+w
+shoot man
+# key press after the message ("shoot man")
+
+examine man
+# key press after the message ("examine man")
+
+get white wafer
+e
+n
+n
+n
+n
+w
+listen to junkie
+say yes
+get tablet
+shoot junkie
+e
+s
+w
+give tablet
+shoot man
+# key press after the message ("shoot man")
+
+examine man
+# key press after the message ("examine man")
+
+get black wafer
+e
+s
+e
+e
+insert id
+# key press after the message ("insert id")
+
+e
+insert white wafer
+# key press after the message ("insert white wafer")
+
+type scar
+# key press after the message ("type scar")
+
+insert black wafer
+# key press after the message ("insert black wafer")
+
+type tram
+# key press after the message ("type tram")
+
+w
+w
+w
+w
+n
+n
+n
+press 5
+# key press after the message ("press 5")
+
+s
+w
+examine flowers
+# key press after the message ("examine flowers")
+
+get drugs
+s
+get can
+e
+e
+n
+examine robot
+# key press after the message ("examine robot")
+
+get module
+insert module
+w
+n
+press 1
+# key press after the message ("press 1")
+
+n
+w
+w
+fill can
+e
+e
+e
+e
+shoot man
+# key press after the message ("shoot man")
+
+examine man
+# key press after the message ("examine man")
+
+get grey wafer
+enter craft
+w
+w
+s
+press 2
+# key press after the message ("press 2")
+
+s
+s
+get coin
+e
+water ground
+drop can
+dig ground
+get key
+n
+w
+n
+press 1
+# key press after the message ("press 1")
+
+n
+e
+e
+enter craft
+# key press after the message ("enter craft")
+
+examine box
+unscrew box
+drop screwdriver
+get sample
+s
+w
+w
+s
+press 4
+# key press after the message ("press 4")
+
+s
+s
+s
+e
+e
+insert id
+# key press after the message ("insert id")
+
+e
+insert grey wafer
+# key press after the message ("insert grey wafer")
+
+type teves
+# key press after the message ("type teves")
+
+# key press after the message ("type teves")
+
+w
+w
+w
+w
+n
+n
+n
+press 0
+# key press after the message ("press 0")
+
+n
+w
+s
+s
+e
+e
+say help
+give coin
+# key press after the message ("give coin")
+
+e
+e
+n
+n
+n
+w
+w
+say open door
+# key press after the message ("say open door")
+
+n
+say edz
+# key press after the message ("say edz")
+
+shoot man

@@ -1,0 +1,235 @@
+# Murphy's Murder Hunt (ZX, Central Solutions). From CASA solution 1377 (A. Harrison and G. Quinn).
+# Directions corrected against the game where the solution is mistyped.
+# keys: HIT A KEY, CARRY ON
+
+
+s
+s
+s
+e
+e
+s
+sw
+e
+s
+d
+se
+s
+get keys
+n
+nw
+u
+n
+w
+unlock door
+open door
+drop keys
+go door
+get boots
+wear boots
+ne
+w
+ne
+n
+w
+w
+n
+w
+w
+get shovel
+e
+ne
+n
+dig
+get coin
+drop shovel
+s
+s
+s
+e
+e
+n
+n
+e
+e
+s
+examine woman
+get charm
+n
+w
+w
+s
+s
+w
+w
+sw
+s
+s
+open chest
+drop charm
+get fiver
+n
+w
+get key
+e
+n
+ne
+e
+e
+n
+n
+e
+e
+e
+se
+s
+w
+give money
+get oars
+e
+n
+nw
+n
+nw
+get matches
+se
+s
+w
+w
+w
+w
+w
+s
+w
+n
+n
+n
+unlock door
+open door
+drop key
+go door
+get potion
+s
+s
+s
+s
+s
+sw
+s
+s
+sw
+s
+se
+drop oars
+drop potion
+nw
+w
+w
+examine stone
+get hairgrip
+w
+w
+s
+s
+e
+get bottle
+u
+n
+n
+e
+e
+e
+e
+se
+drop bottle
+nw
+n
+ne
+n
+n
+ne
+e
+e
+n
+n
+n
+ne
+unlock gates
+open gates
+drop hairgrip
+go gates
+n
+open door
+go door
+w
+n
+n
+e
+d
+# key: the Colonel and the matches
+
+get handcuffs
+u
+w
+s
+s
+e
+s
+s
+s
+sw
+s
+s
+s
+w
+w
+sw
+s
+s
+sw
+s
+se
+get potion
+get bottle
+pour potion
+get full bottle
+get oars
+climb boat
+# key: crossing the lake
+
+s
+w
+go cave
+look
+handcuff murderer
+look
+get unconscious
+n
+e
+n
+climb boat
+# key: crossing back
+
+nw
+n
+ne
+n
+n
+ne
+e
+e
+n
+n
+n
+ne
+go gates
+n
+go door
+w
+n
+n
+e
+d
+# key: the ending
+
+

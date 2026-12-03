@@ -1,0 +1,141 @@
+# Randy Warner and the Aztec Idol, part 1 (B. J. Curtin). CASA 3312, solution 7124 (Dorothy Millard).
+# The empty line is the title key press.
+
+i
+examine camera
+examine dollars
+s
+buy torch
+pay card
+examine torch
+examine matches
+examine souvenir
+n
+e
+get stone
+e
+give souvenir
+get rope
+e
+u
+examine rock
+u
+u
+u
+s
+examine mound
+get spade
+n
+n
+x nest
+photo eaglets
+throw stone
+e
+s
+tie rope
+climb d
+pull rope
+get rope
+d
+in cave
+on torch
+examine crevice
+get spear
+examine spear
+e
+e
+e
+s
+examine pit
+n
+n
+examine twigs
+get diamonds
+examine diamonds
+n
+e
+get log
+w
+s
+s
+s
+lay log
+cross log
+examine hole
+throw spear
+cut web
+in hole
+of torch
+e
+examine yucca
+climb u
+climb d
+n
+examine pillar
+read inscription
+w
+examine tree
+in hollow
+on torch
+get axe
+examine axe
+d
+examine door
+wait
+in
+examine chest
+cut strap
+get sword
+examine sword
+out
+u
+out
+n
+e
+examine overhang
+throw rope
+climb u
+examine box
+open box
+examine box
+get paper
+examine paper
+drop paper
+get antidote
+climb d
+ne
+w
+w
+examine bushes
+climb u
+n
+examine pineapple
+e
+examine bushes
+in cave
+examine tablet
+dig
+drop axe
+get key
+out
+w
+examine coracle
+examine river
+examine hole
+enlarge hole
+drop spade
+get oars
+board coracle
+row coracle
+drop oars
+examine boulder
+drink antidote
+e
+e
+e
+e
+examine portcullis
+unlock with silver key
+e
+examine dragon
+insert diamonds

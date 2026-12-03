@@ -1,0 +1,243 @@
+# An Everyday Tale of a Seeker of Gold (John Wilson, Balrog).
+# Solution: CASA 811, Solution_9540_Everyday_Tale_of_a_Seeker_of_Gold.txt, by Dorothy Millard.
+# Departures: 'get arrow' before tying the feather; from the top of the mountain 'w' reaches the
+# granite cliffs and 'e' leads back; extra key presses for pauses.
+# key press
+
+
+examine chest
+open chest
+get rope
+examine rope
+examine oven
+open oven
+# key press
+
+get cakes
+examine cakes
+e
+s
+s
+e
+# key press
+
+examine trolls
+get spade
+give cakes
+get spade
+examine spade
+read label
+w
+n
+n
+dig
+enter tunnel
+examine dwarves
+examine grand alf
+talk to grand alf
+# key press
+
+
+
+get horn
+examine horn
+w
+s
+e
+e
+examine sign
+read sign
+n
+examine door
+push door
+# key press
+
+examine crack
+insert hand
+examine sword
+out
+s
+w
+w
+w
+w
+dig
+# key press
+
+get bronze key
+e
+s
+cut grass
+# key press
+
+get groat
+n
+e
+n
+w
+unlock chest
+examine chest
+get string
+drop key
+e
+s
+e
+e
+n
+e
+examine ledge
+d
+e
+read sign
+enter
+give groat
+u
+examine attic
+blow dust
+# key press
+
+get hammer
+examine hammer
+d
+d
+get food
+examine food
+examine barrel
+u
+out
+w
+d
+s
+examine eyes
+e
+n
+w
+w
+s
+break branch
+# key press
+
+sharpen branch
+n
+e
+e
+s
+poke eyes
+e
+read sign
+e
+# key press
+
+s
+s
+# key press
+
+examine eaglet
+get feather
+# key press
+
+tie rope
+# key press
+
+lower rope
+# key press
+
+climb rope
+e
+examine river
+examine bones
+search bones
+# key press
+
+get skeleton key
+w
+n
+examine river
+shout
+# key press
+
+board boat
+# key press
+
+s
+examine spider
+examine web
+w
+examine bert
+talk to bert
+grab bert
+# key press
+
+get bow
+examine bow
+examine arrow
+get arrow
+tie feather
+w
+examine mountain
+n
+examine door
+open door
+# key press
+
+examine alcove
+# key press
+
+read notice
+out
+e
+examine sand
+dig
+# key press
+
+examine gullem
+talk gullem
+# key press
+
+
+say cherry
+# key press
+
+get ring
+examine ring
+u
+u
+w
+read notice
+examine plate
+read inscription
+press button
+hit plate
+in
+examine smog
+shoot arrow
+# key press
+
+get casket
+examine casket
+out
+e
+d
+s
+e
+e
+n
+wear ring
+n
+# key press
+
+w
+examine gate
+go around gate
+n
+w
+w
+n
+w
+remove ring
+open casket
+put coins in chest
+# key press
+
+
+

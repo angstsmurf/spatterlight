@@ -1,0 +1,144 @@
+# Buffer Adventure. From the CASA solution 7010
+# (walk-through by Dorothy Millard, Spectrum version).
+# key: title/instruction pages
+
+# key
+
+# key
+
+s
+get belt
+wear belt
+inventory
+s
+get box
+give box
+e
+pull handle
+wash hands
+w
+s
+get hammer
+get chisel
+n
+d
+e
+open crate
+drop hammer
+drop chisel
+get shears
+w
+u
+s
+ne
+e
+read sign
+w
+enter 310
+get key
+e
+e
+n
+unlock chest
+get metal
+get pins
+s
+w
+w
+sw
+se
+e
+e
+s
+give pins
+inventory
+n
+get string
+w
+get balloon
+inventory
+w
+w
+read sign
+w
+n
+drop string
+s
+get thermos
+unlock gate
+drop key
+s
+shear sheep
+read tattoo
+bark
+drop shears
+enter crack
+d
+give thermos
+s
+read notice
+little billy
+# Not in the solution: 5 bonus points for saying PACMAN in the maze
+# (east of the white room); SW leads back out.
+e
+e
+pacman
+sw
+w
+s
+s
+get bucket
+s
+pour water
+drop bucket
+e
+e
+get sponge
+w
+w
+enter fireplace
+w
+drop sponge
+w
+d
+get match
+d
+get flour
+u
+u
+u
+get oil
+u
+u
+get water
+inventory
+d
+light stove
+boil oil
+drop flour
+get batter
+d
+d
+w
+batter
+w
+get meteor
+e
+e
+e
+e
+e
+n
+n
+n
+n
+u
+u
+n
+n
+n
+n
+n
+drop meteor
+get meteor
+n

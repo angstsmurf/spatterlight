@@ -1,0 +1,106 @@
+# Commando (Pocket Money Software, 1984) - CASA 2626
+# Author: Peter L. Robinson
+# Route from Dorothy Millard's walkthrough (CASA solution 7062) up to the
+# hedge, then Tom Hayes' (CASA solution 8029), whose directions fit the map
+# title page and two story pages
+
+
+
+press button
+get knife
+board dinghy
+south
+south
+south
+east
+east
+sink dinghy
+south
+go path
+examine pill box
+go pill box
+stab soldier
+get torch
+drop knife
+north
+east
+north
+north
+north
+east
+east
+examine hedge
+go hole
+north
+west
+open cupboard
+get key
+north
+east
+unlock door
+# the carrying limit is small: drop each tool once it has done its job
+drop key
+open door
+go door
+east
+east
+open bureau
+get money
+south
+west
+get coffee
+north
+west
+west
+give coffee
+search guard
+get small key
+open desk
+drop small key
+get paper
+east
+east
+south
+switch on torch
+go steps
+east
+south
+read paper
+dial 661944
+drop paper
+get list
+west
+north
+up
+north
+west
+south
+south
+south
+south
+south
+south
+south
+south
+south
+east
+east
+south
+east
+climb tree
+get paddle
+down
+west
+north
+west
+west
+west
+north
+look hedge
+west
+west
+south
+south
+give money
+west
+board canoe

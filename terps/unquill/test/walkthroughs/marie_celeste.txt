@@ -1,0 +1,283 @@
+# Marie Celeste (ZX, Atlantis) - CASA solution 1699 (game 1250), by Terri Sheehan
+# three key presses: story, objectives, instructions
+
+
+
+inventory
+open hatch
+in
+close hatch
+take torch
+west
+south
+east
+east
+open cabinet
+take boost
+south
+take freezer
+north
+north
+torch on
+take screwdriver
+south
+torch off
+west
+north
+east
+drop boost
+west
+west
+west
+west
+take bottle
+east
+south
+east
+east
+drop bottle
+drop freezer
+remove suit
+drop suit
+west
+south
+down
+examine raft
+west
+examine grille
+unscrew grille
+north
+up
+take pearls
+take cord
+west
+west
+east
+up
+north
+east
+drop pearls
+west
+west
+north
+torch on
+take diamond
+south
+torch off
+east
+east
+drop diamond
+drop torch
+drop screwdriver
+drop sampler
+west
+north
+up
+west
+south
+take card
+north
+east
+down
+south
+insert card
+se
+take rifle
+west
+take card
+east
+take screwdriver
+west
+south
+insert card
+west
+take lattice
+unscrew grille
+east
+take card
+north
+east
+drop lattice
+drop screwdriver
+west
+east
+fire rifle
+r
+drop rifle
+west
+north
+up
+east
+south
+take whoggle
+north
+west
+north
+take paste
+eat paste
+drop tube
+north
+take gloves
+wear gloves
+south
+west
+west
+take casket
+east
+east
+down
+west
+south
+east
+east
+drop casket
+drop furs
+west
+north
+down
+north
+east
+take rope
+look in
+put hand in
+insert card
+north
+take card
+south
+up
+south
+east
+take rifle
+west
+east
+fire rifle
+drop rifle
+take freezer
+west
+south
+down
+west
+north
+up
+north
+nw
+open freezer
+take ingots
+put ingots in freezer
+close freezer
+in duct
+west
+west
+north
+west
+east
+up
+north
+east
+drop freezer
+remove gloves
+drop gloves
+drop card
+tie rope to cord
+take torch
+west
+down
+torch on
+tie rope
+down
+in
+south
+south
+take device
+take capsule
+north
+north
+out
+north
+south
+up
+up
+east
+drop capsule
+take rifle
+fire rifle
+torch off
+drop rifle
+examine device
+west
+north
+up
+west
+south
+open safe
+take jewel
+north
+east
+down
+south
+east
+drop jewel
+drop device
+west
+south
+down
+press button
+up
+north
+down
+torch on
+down
+north
+take wollisium
+south
+up
+up
+east
+torch off
+press button
+take suit
+wear suit
+west
+south
+south
+take communicator
+examine console
+in booth
+beam
+east
+south
+west
+south
+west
+south
+west
+take token
+examine token
+north
+north
+north
+east
+south
+east
+south
+examine door
+in symbols
+in
+torch on
+south
+west
+west
+examine door
+look in
+swap token
+inventory
+north
+east
+north
+out
+beam
+out
+north
+north
+east
+score

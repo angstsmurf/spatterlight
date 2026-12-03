@@ -1,0 +1,393 @@
+# Colossal Cave Adventure (Anubis Software, Ross Harris). From the CASA
+# solution 22632 (game 2625), by boldir (April 2022).
+# As released the game cannot be finished: gamefix.c repairs the platinum
+# pyramid, the treasures counted twice or never, and the missing gazette, and
+# the route from the end of the solution on is mine, up to the full 235.
+# key press after the title picture
+
+east
+get lamp
+get keys
+west
+south
+south
+south
+open grate
+down
+west
+lamp on
+look
+get cage
+west
+# extra turn: without it a dwarf kills me in the hall of mists
+look
+get rod
+west
+west
+drop rod
+catch bird
+get rod
+west
+down
+west
+wave rod
+drop rod
+west
+get diamonds
+east
+east
+north
+free bird
+drop cage
+west
+# the coins cannot be taken on the turn I arrive (the game says it can't
+# see them); one LOOK first
+look
+get coin
+east
+north
+get silver
+north
+# lamp off only once I am out, or a dwarf appears at Y2 who kills me there
+# later (the same at Y2 below)
+plugh
+lamp off
+drop diamonds
+drop coins
+drop silver
+lamp on
+plugh
+south
+south
+up
+# an extra turn, which keeps me alive: a death would spoil the full score
+look
+south
+get gold
+north
+down
+south
+# as with the coins, one LOOK before the jewelry can be taken
+look
+get jewelry
+north
+north
+north
+lamp off
+plugh
+drop gold
+drop jewelry
+get food
+get bottle
+lamp on
+down
+fill bottle
+up
+plugh
+south
+south
+lamp off
+sw
+west
+kill dragon
+north
+down
+lamp on
+south
+down
+water plant
+up
+west
+up
+north
+north
+get water
+south
+south
+down
+south
+down
+water plant
+look
+climb plant
+west
+open door
+east
+down
+up
+east
+down
+get oil
+up
+west
+down
+climb plant
+west
+oil door
+open door
+drop bottle
+# an extra turn, which keeps me alive: a death would spoil the full score
+look
+get eggs
+north
+north
+west
+down
+sw
+up
+throw eggs
+cross bridge
+ne
+east
+ne
+get spices
+south
+se
+south
+east
+feed bear
+unlock bear
+drop keys
+look
+get chain
+get bear
+west
+west
+north
+west
+west
+throw bear
+cross bridge
+down
+down
+se
+se
+ne
+east
+up
+east
+up
+north
+# the pirate took the spices at the bear's room; fetch them from his lair
+# (route from the solution's notes), with his chest, and go back to the
+# building with XYZZY
+south
+south
+west
+west
+west
+east
+south
+lamp off
+south
+west
+south
+south
+get chest
+get spices
+north
+north
+up
+east
+down
+lamp on
+east
+east
+lamp off
+xyzzy
+drop spices
+drop chain
+drop chest
+lamp on
+plugh
+south
+south
+sw
+west
+get rug
+north
+down
+south
+down
+climb plant
+west
+# FEE FIE on one line (FOE and FOO are not words of this game)
+fee fie
+look
+get eggs
+north
+north
+get trident
+south
+south
+east
+down
+up
+east
+east
+ne
+east
+north
+open clam
+down
+down
+get pearl
+up
+up
+south
+up
+east
+up
+north
+lamp off
+plugh
+drop eggs
+drop trident
+drop pearl
+drop rug
+lamp on
+plugh
+south
+down
+west
+down
+# West to the bedquilt and on to the alcove. Walking through the tight tunnel
+# to the plover room once, empty-handed, finds the emerald and (with
+# gamefix.c) makes PLOVER work; the emerald stays there for now
+west
+west
+nw
+north
+west
+lamp off
+drop lamp
+east
+west
+get lamp
+lamp on
+nw
+south
+get vase
+se
+east
+get pillow
+west
+ne
+east
+up
+east
+up
+north
+# the pyramid, from the dark room beyond the plover room, goes out by PLOVER
+plover
+east
+get pyramid
+south
+plover
+plugh
+lamp off
+drop pillow
+drop vase
+drop pyramid
+# Spelunker's Gazette, which gamefix.c puts in the anteroom, to Witt's End;
+# any direction leaves it again, one time in ten (here the first)
+lamp on
+plugh
+south
+down
+west
+down
+east
+get gazette
+east
+drop gazette
+west
+# now the emerald, which PLOVER would have taken back, through the tunnel
+west
+west
+nw
+north
+west
+lamp off
+drop lamp
+east
+get emerald
+west
+get lamp
+lamp on
+nw
+south
+se
+east
+west
+ne
+east
+up
+east
+up
+north
+plugh
+lamp off
+drop emerald
+# the pyramid was the 15th treasure found, so the cave is closing: wait for it
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+# in the repository: to its other end
+sw
+# key press
+
+score
+n

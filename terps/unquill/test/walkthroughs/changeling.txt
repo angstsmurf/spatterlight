@@ -1,0 +1,164 @@
+# The Changeling (M. J. Gearing) - CASA solution 7058, Dorothy Millard
+# seven key presses at the title pages
+# diagonals are typed nw/ne/sw/se: the parser reads four letters, so "northwest" is NORTH
+
+
+
+
+
+
+
+get bottle
+examine bottle
+get chest
+north
+west
+south
+get book
+open book
+read book
+north
+east
+east
+south
+open cupboard
+get food
+get wine
+throw bottle
+get key
+throw wine
+get key
+north
+west
+unlock door
+south
+unlock chest
+drop key
+get ring
+wear ring
+get robe
+wear robe
+get cape
+wear cape
+get knife
+examine knife
+read book
+north
+north
+west
+west
+west
+eat food
+east
+west
+east
+north
+climb vine
+climb tree
+nw
+examine tree
+get paper
+read paper
+drop paper
+draw circle
+get staff
+bang staff
+yes
+get scroll
+read scroll
+drop scroll
+search field
+step ring
+drop staff
+drop knife
+nw
+down
+south
+west
+north
+west
+north
+north
+north
+enter waterfall
+examine crack
+get spade
+sw
+west
+south
+south
+south
+get cap
+dig
+cap
+north
+north
+north
+drop cap
+drop spade
+north
+examine well
+read writing
+look well
+pull rope
+examine bucket
+get amulet
+west
+south
+east
+north
+up
+say failure
+se
+get flint
+ne
+north
+get bone
+examine bone
+examine hole
+rub ring
+ring bell
+blue
+enter doorway
+examine pit
+examine pit
+read book
+wave amulet
+look around
+light leaves
+drop flint
+burn bone
+get stick
+east
+north
+east
+south
+get spade
+east
+south
+yes
+read book
+call dog
+throw stick
+get bridle
+cross bridge
+get bridle
+down
+read sign
+east
+north
+get wood
+examine wood
+dig
+drop spade
+get boat
+south
+south
+west
+look around
+get ruby
+west
+north
+help
+south
+west

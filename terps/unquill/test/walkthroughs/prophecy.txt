@@ -1,0 +1,118 @@
+# The Prophecy (G.H.Larsen) - from CASA solution 1043 (Electron User Group)
+# key press on the title page
+
+w
+climb hill
+examine tree
+shout
+examine nest
+get ring
+n
+e
+enter cave
+e
+s
+get knife
+n
+e
+e
+jump down
+examine horse
+examine pack
+get bottle
+get torch
+s
+w
+cut rope
+get rope
+e
+n
+enter stream
+fill bottle
+drop bottle
+get coin
+u
+s
+# the troll only appears when crossing is tried
+cross bridge
+give coin
+n
+enter stream
+get bottle
+u
+s
+cross bridge
+e
+enter tower
+u
+u
+w
+examine table
+get mirror
+examine window
+go window
+tie rope
+climb rope
+go window
+cut rope
+give bottle
+get cross
+lift trapdoor
+go trapdoor
+e
+d
+n
+s
+enter boat
+row
+get planks
+examine rock
+# hands are full; the knife is finished with
+drop knife
+get fish
+w
+give fish
+e
+light torch
+w
+enter cavern
+n
+examine alcove
+get key
+d
+drop mirror
+get shovel
+u
+s
+s
+drop planks
+n
+e
+e
+dig
+unlock chest
+examine chest
+get book
+w
+enter cavern
+s
+throw book
+cross fissure
+examine ledge
+get book
+s
+e
+e
+enter shack
+give ring
+get sword
+leave shack
+w
+s
+u
+u
+u
+enter circle
+give sword
+give book
+give cross

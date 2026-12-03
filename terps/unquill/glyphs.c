@@ -111,11 +111,18 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
 
     if (!glyph_path[0])
     {
-	const char *folder = getenv("TMPDIR");
+	/* The file grows with every glyph drawn, to 100 MB in a long game,
+	 * and is read again whenever a picture in it is shown, so it stays
+	 * to the end. It goes in the Glk library's temp folder for the
+	 * session, which glk_exit() removes (and the next session sweeps up
+	 * after a crash). */
+	const char *folder;
 	int fd;
 
-	if (!folder || !folder[0])
-	    folder = "/tmp";
+	gettempdir();
+	folder = tempdir;
+	if (!folder[0])
+	    return 0;
 	if (strlen(folder) + 32 > sizeof(glyph_path))
 	    return 0;
 	strcpy(glyph_path, folder);
@@ -217,6 +224,13 @@ void glyph_font_changed(void)
 
     for (i = FONT_GLYPH - GLYPH_FIRST; i < GLYPH_COUNT; i++)
 	glyph_image[i] = 0;
+    ndropcaps = 0;
+}
+
+/* A new game file: its font and UDGs may differ. */
+void glyphs_forget(void)
+{
+    memset(glyph_image, 0, sizeof(glyph_image));
     ndropcaps = 0;
 }
 
@@ -366,9 +380,43 @@ int draw_dropcap(uchar top, uchar bottom)
  * bunks). Letters
  * are drawn in the game's characters, from CHARS, or the ROM's. */
 #define COLOUR_SCALE 4		/* picture pixels per Spectrum pixel */
-#define COLOUR_MEMO 256
-static struct { unsigned long hash; glui32 image; } colour_memo[COLOUR_MEMO];
-static int ncolour_memo = 0;
+/* The pictures made so far, by the cells they show (`hash`) and by their
+ * pixels (`pixels`): cells that look the same, such as a run of one
+ * graphic in different rows of a picture, share one picture. When it is
+ * full the oldest goes. Without that, a room drawn after the memo filled
+ * wrote all its pictures again every time it was shown: the glyph file
+ * grew to 100 MB, and the test harness ran out of picture numbers. */
+#define COLOUR_MEMO 1024
+static struct { unsigned long long hash, pixels; glui32 image; }
+    colour_memo[COLOUR_MEMO];
+static int ncolour_memo = 0, colour_memo_next = 0;
+
+/* FNV-1a over the bytes of `value`. Each field gets all of its bytes, so
+ * fields cannot trade off against each other: with hash * 33 + value, a
+ * row of 39 cells ending in A came out as one of 40 ending in a space,
+ * and Sub Sunk's galley read "THE G LLEY". */
+static unsigned long long memo_mix(unsigned long long hash, unsigned value)
+{
+    int i;
+
+    for (i = 0; i < 4; i++)
+    {
+	hash ^= (value >> (8 * i)) & 0xFF;
+	hash *= 0x100000001B3ULL;
+    }
+    return hash;
+}
+
+static void colour_memo_add(unsigned long long hash, unsigned long long pixels,
+			    glui32 image)
+{
+    colour_memo[colour_memo_next].hash = hash;
+    colour_memo[colour_memo_next].pixels = pixels;
+    colour_memo[colour_memo_next].image = image;
+    colour_memo_next = (colour_memo_next + 1) % COLOUR_MEMO;
+    if (ncolour_memo < COLOUR_MEMO)
+	ncolour_memo++;
+}
 
 /* The eight rows of a letter, as PRINT draws it: from the character set
  * CHARS points 256 bytes before, the game's own if that is in RAM, else the
@@ -432,7 +480,8 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
     int r, c, x, y;
     glui32 plain_ink, plain_paper;
     glui32 text, offset, length, image = 0;
-    unsigned long hash = 5381;
+    unsigned long long hash = 0xCBF29CE484222325ULL, pixels;
+    size_t i;
     uchar *rgba;
     int first = SCREEN_COLS, last = -1;	/* the columns with colour */
 
@@ -447,15 +496,15 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 		return 0;
 
     text = glyph_set_colour(style_Preformatted);
-    hash = hash * 33 + text;
-    hash = (hash * 33 + (unsigned)nrows) * 33 + (unsigned)ncols;
-    hash = hash * 33 + (unsigned)solid;
-    hash = hash * 33 + zx_chars;
+    hash = memo_mix(hash, text);
+    hash = memo_mix(memo_mix(hash, (unsigned)nrows), (unsigned)ncols);
+    hash = memo_mix(hash, (unsigned)solid);
+    hash = memo_mix(hash, zx_chars);
     for (r = 0; r < nrows; r++)
     {
-	hash = hash * 33 + (unsigned)rows[r].n;
+	hash = memo_mix(hash, (unsigned)rows[r].n);
 	for (c = col; c < rows[r].n && c < col + ncols; c++)
-	    hash = (hash * 33 + rows[r].cells[c]) * 33 + rows[r].attrs[c];
+	    hash = memo_mix(memo_mix(hash, rows[r].cells[c]), rows[r].attrs[c]);
     }
     for (r = 0; r < ncolour_memo; r++)
 	if (colour_memo[r].hash == hash)
@@ -516,19 +565,24 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 		    }
 	    }
 	}
-	r = tiff_write(rgba, W, H, &offset, &length);
+	pixels = memo_mix(memo_mix(0xCBF29CE484222325ULL, W), H);
+	for (i = 0; i < (size_t)W * H * 4; i += 4)
+	    pixels = memo_mix(pixels, (unsigned)rgba[i] | rgba[i + 1] << 8
+				      | rgba[i + 2] << 16 | (unsigned)rgba[i + 3] << 24);
+	for (r = 0; r < ncolour_memo && !image; r++)
+	    if (colour_memo[r].pixels == pixels)
+		image = colour_memo[r].image;
+	if (!image)
+	{
+	    r = tiff_write(rgba, W, H, &offset, &length);
+	    if (r)
+		image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
+						   offset, length);
+	}
 	free(rgba);
-	if (!r)
-	    return 0;
-	image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
-					   offset, length);
 	if (!image)
 	    return 0;
-	if (ncolour_memo < COLOUR_MEMO)
-	{
-	    colour_memo[ncolour_memo].hash = hash;
-	    colour_memo[ncolour_memo++].image = image;
-	}
+	colour_memo_add(hash, pixels, image);
     }
 
     return image;
@@ -601,6 +655,10 @@ int glyph_drawable(uchar ch)
 }
 
 void glyph_font_changed(void)
+{
+}
+
+void glyphs_forget(void)
 {
 }
 

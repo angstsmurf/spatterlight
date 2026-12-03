@@ -1,0 +1,65 @@
+# Escape from Malagar
+# Solution: CASA 181, Solution_240 by Zeljko Juric
+# This release opens with a title page and shows "Press any key" after
+# some messages: empty lines are key presses
+
+north
+north
+north
+east
+get powercell
+west
+west
+nw
+north
+get lance
+examine lance
+insert powercell
+nw
+north
+move picture
+cut safe
+get card
+se
+south
+get key
+north
+sw
+east
+south
+unlock locker
+drop key
+get box
+south
+east
+east
+east
+get bottle
+north
+get gun
+nw
+south
+sw
+down
+pour acid
+
+drop bottle
+get rod
+insert rod
+# a robot guard may turn up from here on (SHOOT GUARD); with the fixed RNG it does not
+up
+ne
+press button
+
+north
+insert pass
+
+type recode
+
+type maet aeht
+examine box
+press button
+north
+
+
+

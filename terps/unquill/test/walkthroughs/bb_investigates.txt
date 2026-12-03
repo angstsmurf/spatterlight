@@ -1,0 +1,184 @@
+# Billy Barker Investigates (Damian Steele)
+# CASA solution 8615 by Dorothy Millard
+# four keys at the title pages
+
+
+
+
+examine crates
+e
+n
+n
+e
+n
+get screwdriver
+examine screwdriver
+e
+e
+u
+e
+e
+e
+n
+read signs
+get bucket
+get hanger
+lobe toilet
+loin toilet
+flush toilet
+s
+w
+w
+examine window
+w
+d
+w
+w
+s
+w
+s
+w
+n
+get mouse
+n
+w
+examine shelves
+open box
+examine oil
+s
+examine pit
+d
+examine rubbish
+# the solution omits climbing out of the pit
+u
+s
+e
+e
+n
+n
+e
+n
+e
+open trapdoor
+d
+# key press
+
+get matches
+examine vent
+use fire
+search guard
+examine vent
+u
+# key press
+
+e
+u
+w
+unlock door
+n
+examine shelves
+examine files
+examine desk
+loun desk
+nw
+examine tree
+get cat
+use mouse
+pat cat
+examine bench
+se
+# the solution omits leaving the office
+s
+e
+d
+w
+w
+s
+w
+s
+w
+n
+n
+w
+s
+get helium
+# the solution omits finding the wrench
+loun bench
+s
+e
+e
+n
+e
+s
+e
+examine crates
+bend hanger
+inflate balloon
+tie string
+tie string
+use balloon
+w
+n
+w
+s
+w
+w
+examine car
+examine boot
+lever boot
+open car
+# key press
+
+examine dashboard
+loun sheet
+out
+# key press
+
+e
+e
+n
+e
+s
+e
+e
+n
+w
+n
+e
+n
+u
+# key press (the helium is left behind)
+
+e
+e
+n
+get deodorant
+examine sinks
+use paper
+drop cat
+# only a second drop lets the cat get into the guards' room
+drop cat
+s
+w
+w
+w
+n
+n
+throw boomerang
+s
+s
+e
+e
+examine window
+use deodorant
+n
+w
+n
+examine typewriter
+examine safe
+unlock safe
+loin safe
+# key presses through the ending
+
+
+

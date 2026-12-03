@@ -1,0 +1,308 @@
+# The Balrog and the Cat (John Wilson), CASA solution 42 by Dorothy Millard
+# first seven inputs are key presses through the intro
+
+
+
+
+
+
+
+examine cottage
+talk cat
+sit chair
+n
+n
+# four key presses (the lemin-rat)
+
+
+
+
+examine boulder
+w
+s
+w
+s
+s
+s
+e
+get branch
+# two key presses
+
+
+w
+n
+n
+n
+e
+n
+examine stump
+look in stump
+reach in stump
+# key press
+
+get sword
+examine sword
+e
+e
+lever rock
+# key press
+
+w
+s
+s
+examine table
+get sandwich
+examine cabinet
+examine shelves
+search shelves
+# key press
+
+get notebook
+read notebook
+open drawers
+# key press
+
+get parchment
+read parchment
+drop parchment
+move cabinet
+# two key presses
+
+
+examine hatch
+enter hatch
+s
+examine room
+examine toilet
+examine cistern
+examine chain
+examine right wall
+get paper
+read paper
+examine left wall
+read scribble
+n
+e
+examine carpet
+lift carpet
+lift carpet
+# key press
+
+get cockroach
+open trapdoor
+# key press
+
+d
+n
+e
+examine shelves
+search shelves
+# key press
+
+get thread
+s
+examine barrel
+move barrel
+# key press
+
+d
+examine ladder
+d
+d
+w
+# two key presses (through the waterfall)
+
+
+w
+w
+follow lemin-rat
+# key press
+
+get coin
+get bread
+examine bread
+u
+# key press
+
+s
+e
+e
+examine tree
+read poster
+e
+examine barman
+examine bench
+read sign
+examine machine
+play machine
+# two key presses
+
+
+examine egg
+# key press
+
+kick machine
+# key press
+
+get bronze coin
+# extra turns: the egg explodes at random, this timing is safe
+look
+look
+smash egg
+# key press
+
+get tips
+examine tips
+w
+w
+w
+w
+w
+s
+s
+s
+examine cart
+search under cart
+get rock
+e
+e
+examine forest
+e
+e
+e
+e
+throw rock
+# key press
+
+examine boat
+# key press
+
+board boat
+# two key presses
+
+
+e
+e
+e
+examine boy
+talk boy
+# key press
+
+give tips
+# key press
+
+# back to the boat (three moves west from the boy)
+w
+w
+w
+board boat
+# two key presses
+
+
+w
+s
+# two key presses (the bird takes a cockroach)
+
+
+examine birds
+e
+sign form
+give form
+# key press
+
+w
+w
+# five key presses (first race: fourth)
+
+
+
+
+
+e
+train cockroach
+w
+w
+# seven key presses (second race: second, then the bird)
+
+
+
+
+
+
+
+e
+train cockroach
+w
+w
+# five key presses (third race: won)
+
+
+
+
+
+n
+w
+w
+w
+w
+w
+examine fence
+climb fence
+examine onions
+e
+# key press (crossing the ditch)
+
+examine potatoes
+e
+# key press
+
+examine donkey
+ride donkey
+# key press
+
+w
+# key press
+
+w
+# key press
+
+climb fence
+# two key presses (the man arrives)
+
+
+examine hay
+hide in hay
+# three key presses (the cart ride)
+
+
+
+w
+examine rabbit
+feed rabbit
+# key press
+
+examine gypsy
+talk to gypsy
+# key press
+
+say hello
+# two key presses (the gypsy takes the coin)
+
+
+# key press
+
+examine can
+e
+e
+e
+# key press (past the troll)
+
+e
+e
+s
+# key presses for the ending
+
+
+
+
+

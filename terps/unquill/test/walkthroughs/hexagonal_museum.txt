@@ -1,0 +1,92 @@
+# Hexagonal Museum. CASA solution 349, Gregory Quinn and Andrew Harrison.
+# Empty lines: title key press, and the pause after climbing the wall.
+
+take grappling iron
+take torch
+take glass cutter
+take wire cutters
+take gloves
+wear gloves
+take can of spray paint
+w
+use grappling iron
+
+s
+sw
+paint camera
+ne
+n
+nw
+paint camera
+nw
+w
+paint camera
+sw
+se
+paint camera
+d
+n
+n
+e
+e
+use glass cutter
+drop glass cutter
+use wire cutters
+open window
+climb in
+torch on
+s
+open cupboard
+take grappling iron
+take skeleton keys
+n
+sw
+s
+sw
+crawl north
+unlock cupboard
+drop skeleton keys
+cut green wire
+crawl south
+nw
+n
+n
+se
+u
+jump sw
+s
+switch off
+jump north
+ne
+se
+ne
+torch off
+se
+s
+s
+nw
+examine desk
+examine address book
+examine safe
+type 2401
+take star of india
+se
+n
+n
+nw
+sw
+nw
+d
+nw
+s
+s
+se
+s
+s
+e
+e
+n
+use grappling iron
+d
+n
+e

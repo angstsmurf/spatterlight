@@ -1,0 +1,212 @@
+# The O Zone (Project X 2; T. Kemp and J. Lemmon) - from CASA solution 575 (typed by Vaxalon)
+# "d" means DROP in this game, so "down" is spelt out
+# key press after the vocabulary page, and one before the first prompt is read
+
+
+get glasses
+wear glasses
+examine door
+jump beams
+# key press
+
+n
+ne
+press button
+sw
+examine laser
+switch switch
+# key press
+
+s
+e
+get 50p
+w
+n
+e
+examine vines
+climb down
+down
+sw
+e
+enter bus
+pay conductor
+# key press
+
+get wallet
+open wallet
+# key press
+
+get 10
+get cheque
+e
+se
+answer phone
+# key press
+
+nw
+s
+w
+s
+climb toilet
+get vest
+examine cistern
+# key press
+
+down
+get envelope
+open envelope
+# key press
+
+drop envelope
+get letter
+# key press
+
+read letter
+get key
+n
+e
+examine case
+switch switch
+# key press
+
+unlock case
+drop key
+get map
+examine map
+read note
+drop map
+drop glasses
+n
+se
+examine lady
+buy ticket
+ne
+se
+get hook
+get screwdriver
+drop vest
+s
+enter plane
+examine pilot
+freddy laker
+w
+# key press
+
+examine panel
+examine joystick
+stick back
+# key press
+
+get crowbar
+w
+get snake
+# the solution writes "ne, n, e, e, n" here; the way to the robot is east, south, southwest
+e
+s
+sw
+examine robot
+s
+# key press
+
+throw snake
+# key press
+
+ne
+n
+e
+e
+n
+swim north
+swim north
+dive
+get torch
+dive
+swim south
+s
+w
+w
+s
+sw
+s
+s
+e
+# key press (force field)
+
+examine post
+# key press
+
+light torch
+push post
+# key press
+
+e
+use crowbar
+# key press
+
+press 1
+drop torch
+get bucket
+e
+get spheroid
+wear bucket
+e
+examine screen
+# key press
+
+insert spheroid
+# key press
+
+examine screen
+type c
+type 3
+# key press
+
+get ovoid
+remove bucket
+fill bucket
+e
+down
+w
+w
+throw acid
+w
+w
+# key press
+
+insert ovoid
+# key press
+
+get laser
+n
+drop bucket
+se
+up
+up
+throw hook
+# key press
+
+climb rope
+nw
+n
+examine lights
+ne
+n
+w
+w
+# key press (force field)
+
+examine panel
+obelisk
+e
+climb tree
+examine doors
+drop screwdriver
+down
+w
+w
+use crowbar
+# key press
+
+examine cone
+unscrew nose
+fire gun

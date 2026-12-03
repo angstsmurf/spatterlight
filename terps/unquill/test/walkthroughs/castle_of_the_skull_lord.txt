@@ -1,0 +1,338 @@
+# The Castle of the Skull Lord (Samurai Software). From the CASA solution 99 (Phoebe M. Fuentes).
+# The game keeps no score (SCORE gets a joke reply).
+# Two key presses for the title picture.
+
+
+s
+get saw
+n
+n
+climb tree
+get hive
+d
+saw tree
+get oar
+s
+drop saw
+e
+e
+wake bear
+give hive
+w
+s
+enter boat
+row boat
+s
+e
+get spade
+d
+get coin
+u
+w
+enter boat
+row boat
+n
+w
+drop oar
+drop coin
+w
+s
+s
+dig snow
+w
+w
+get armour
+wear armour
+e
+open door
+n
+w
+n
+n
+get cross
+get vial
+anoint cross
+drop vial
+s
+e
+get dagger
+d
+n
+greet cross
+get torch
+u
+get book
+s
+s
+e
+get bone
+e
+s
+get keg
+get lead
+n
+light torch
+w
+w
+w
+w
+drop keg
+light keg
+remove armour
+drop armour
+s
+get wings
+# Not in the solution: hands are full here, and the cross is not needed again.
+drop cross
+get rope
+e
+e
+e
+n
+n
+e
+drop key
+drop spade
+s
+s
+s
+wear wings
+swim lake
+s
+e
+e
+give book
+w
+w
+n
+swim lake
+n
+n
+n
+remove wings
+drop wings
+get coin
+n
+n
+e
+e
+buy hook
+tie rope
+w
+w
+w
+hit dog
+use bone
+drop bone
+w
+n
+e
+get lense
+w
+w
+get tongs
+n
+get spike
+s
+e
+n
+e
+e
+get bandages
+w
+w
+heal man
+n
+n
+u
+e
+attach rope
+d
+drop torch
+d
+get emerald
+drop rope
+d
+s
+w
+w
+n
+w
+enter well
+prise trapdoor
+drop spike
+n
+n
+n
+n
+e
+n
+n
+e
+n
+w
+w
+s
+w
+n
+n
+insert hexagon
+n
+insert tongs
+remove tongs
+drop tongs
+get diamond
+n
+n
+wake dragon
+give emerald
+give diamond
+e
+n
+n
+e
+e
+e
+n
+weigh lead
+e
+e
+focus beam
+drop lense
+get ring
+get cloak
+wear cloak
+w
+w
+s
+w
+w
+w
+n
+fly
+wear ring
+n
+e
+n
+e
+get bow
+get arrow
+w
+n
+e
+e
+e
+e
+n
+aim bow
+fire bow
+drop bow
+get keys
+s
+w
+w
+n
+open cell
+drop keys
+s
+w
+w
+w
+w
+n
+e
+n
+n
+d
+enter sarcophagus
+get pike
+u
+u
+e
+get scroll
+read scroll
+drop scroll
+w
+n
+n
+pull green
+e
+use dagger
+drop dagger
+get gems
+get orb
+w
+n
+vault pit
+n
+smash orb
+drop orb
+get platinum key
+get crown
+get cape
+wear cape
+s
+vault pit
+drop pike
+s
+s
+s
+s
+s
+w
+s
+s
+s
+s
+d
+fly
+remove cape
+drop cape
+remove cloak
+drop cloak
+s
+s
+s
+w
+w
+give gems
+s
+s
+s
+s
+e
+n
+e
+e
+s
+w
+s
+s
+w
+s
+s
+e
+open door
+drop platinum key
+e
+e
+s
+s
+e
+s
+s
+s
+e
+e
+s
+s
+get silver key
+get spade
+w
+s
+s
+dig snow
+w
+open door
+n
+drop crown

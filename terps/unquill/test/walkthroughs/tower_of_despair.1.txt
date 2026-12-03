@@ -1,0 +1,111 @@
+# The Tower of Despair, part one (Games Workshop).
+# Solution: CASA 783 by David Whyld (552_Tower_of_Despair).
+# Empty lines are key presses; the first one passes the title.
+
+get staff
+get gauntlet
+e
+exam chest
+get food
+get rope
+e
+pray
+get dagger
+exam sphere
+
+
+w
+n
+sign
+s
+se
+mount stallion
+e
+ride e
+ride e
+ride e
+
+n
+n
+say
+
+s
+s
+s
+s
+n
+n
+exam ashes
+get crystal
+give crystal
+hope
+# Next, "cover ears": the orb's scream kills otherwise (not in the solution).
+exam orb
+
+cover ears
+get rod
+despair
+wear gauntlet
+get orb
+
+remove gauntlet
+join rods
+insert rods
+destiny
+
+
+
+# Extra sleeps keep hunger and weakness away.
+sleep
+w
+n
+n
+get shield
+s
+s
+e
+e
+e
+s
+exam bodies
+
+get keys
+get locket
+exam locket
+move barrels
+unlock door
+open door
+# Next, "close door" in the cellar (not in the solution): it stops the
+# Angel of Death following at once.
+go door
+close door
+s
+s
+w
+get jade
+sleep
+e
+n
+n
+e
+
+# At the drainage grille.
+crawl
+wear gauntlet
+use dagger
+
+
+
+
+
+# Off before the part ends, as the solution's note 2 says.
+remove gauntlet
+sleep
+sleep
+sleep
+sleep
+sleep
+# Five sleeps first: sleep no longer helps in part two. "tower" is the
+# password the game gives for part two; the last line is a key press.
+save
+tower

@@ -1,0 +1,198 @@
+# The White Feather Cloak, part 1 -- CASA solution 970 (Terri Sheehan)
+# Empty lines are key presses (paged descriptions).
+# Departures: extra WAITs in the elf ring until the elfking appears, then CALL ELFKING.
+
+
+
+n
+
+around
+
+get pince
+n
+n
+tree
+
+
+s
+s
+
+
+accompany
+
+
+
+
+wait
+wait
+
+
+wait
+
+wait
+get stump
+examine stump
+get pip
+get bread
+ask gaol
+wait
+wait
+wait
+no
+
+love
+
+
+examine princess
+ask princess
+yes
+get handkerchief
+out
+
+e
+s
+black
+
+
+examine owl
+examine shelves
+give pince
+ask owl
+
+get bowl
+examine bowl
+plant pip
+get apple
+out
+
+call esma
+
+
+w
+
+e
+e
+
+get rope
+look
+get button
+w
+
+s
+
+e
+
+examine debris
+get sword
+examine sword
+w
+
+n
+
+around
+
+n
+n
+
+hit boar
+n
+break bread
+drop all
+get handkerchief
+wait
+wait
+
+
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+call elfking
+ask elfking
+cut rope
+get handkerchief
+open handkerchief
+
+take pot
+take lucky
+
+
+remove blind
+examine pot
+examine lucky
+get sword
+get stump
+get button
+get apple
+s
+s
+s
+
+w
+
+w
+w
+
+in
+
+ask jarge
+ask feather
+examine feather
+out
+
+w
+
+n
+
+n
+
+n
+
+n
+
+n
+
+give apple
+get horse
+ride horse
+
+
+rub eye
+look
+
+n
+
+n
+
+n
+move rubble
+w
+examine door
+moon
+
+
+n
+examine alcove
+up shelf
+get page
+examine page
+down
+s
+
+up
+
+
+e
+examine river
+
+accompany undine

@@ -1,0 +1,84 @@
+# Another Bloody Adventure (John Broad)
+# CASA solution 8642 by Dorothy Millard
+# two keys at the title pages
+
+
+w
+w
+w
+climb tree
+examine nest
+get gloves
+get map
+read map
+drop map
+climb down
+nw
+nw
+e
+e
+wear gloves
+break window
+examine parrot
+u
+examine portrait
+d
+n
+w
+examine seat
+get torch
+e
+e
+d
+get mask
+u
+w
+n
+n
+get money
+s
+wear mask
+w
+press button
+get spray
+get key
+d
+drop mask
+e
+buy floppy
+get spectrum
+e
+s
+s
+u
+insert floppy
+d
+unlock door
+drop key
+w
+s
+say booze
+# the solution's d is climb down
+climb down
+e
+e
+swim pool
+get axe
+w
+w
+w
+# the solution omits chopping through the tree roots
+chop roots
+examine statue
+get shovel
+e
+e
+e
+e
+dig
+spray fly
+throw spectrum
+# key presses through the ending
+
+
+

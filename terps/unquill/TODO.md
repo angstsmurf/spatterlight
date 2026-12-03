@@ -29,6 +29,12 @@ moves, so that each later step can be checked for unchanged output.
       compiles every source with `-Wall -Wextra -Werror`, with and without
       SPATTERLIGHT; `make check` runs it first. The 6 warnings are fixed
       (`initgame()` lost its unused `zxptr`).
+- [x] **Faster suites** (2026-12-02), as Scarier does it: `sha256sum` ahead
+      of `shasum` (a Perl script), one call for a folder of pictures; the
+      picture games and the walkthroughs (the parts of one game together)
+      run `JOBS` at a time, by default one per processor, and are listed in
+      manifest order; `check` and `walk` compile in parallel; `make -C test
+      test` runs both. Pictures 31 s → 2 s, walkthroughs 34 s → 10 s.
 
 Found while making the goldens:
 
@@ -238,12 +244,16 @@ initgame), each naming the sizes again.
       padded row only at the end of a sentence there. A message left
       mid-row ends its line before the prompt, which on the CPC starts with
       a row of spaces.
-- [ ] Not done: pen and paper colours, user-defined characters (Sub
-      Sunk's pictures), and the images that do not load: Dracula, Wolfman,
-      the Rod Pike sets, Prison Blues, The Prisoner/El Prisionero, Mansion
-      Kali, Torreoscura, the French cracks with the database at 0x0040,
-      Robin of Sherlock's `.dsk`, some magazine compilations. The +3 Zenobi
-      disks are left out on purpose.
+- [x] Sub Sunk's pictures need no user-defined characters: they are the
+      CPC's own graphics. On MAME (`cpc6128`, the Firebird `.dsk`) every
+      character cell of the intro and the first room matches the ROM's font,
+      and neither the loader nor the game redefines a character. Only the
+      colours are missing.
+- [ ] Not done: pen and paper colours, and the images that do not load:
+      Dracula, Wolfman, the Rod Pike sets, Prison Blues, The Prisoner/El
+      Prisionero, Mansion Kali, Torreoscura, the French cracks with the
+      database at 0x0040, Robin of Sherlock's `.dsk`, some magazine
+      compilations. The +3 Zenobi disks are left out on purpose.
 
 ## Spectrum tapes, +3 disks and early runners — done
 
@@ -265,7 +275,202 @@ initgame), each naming the sizes again.
       in from banks their own loaders lay out; their tapes and snapshots,
       where there are any, load. Bugsy's `.tap` is a repacked turbo tape;
       its `.tzx` loads. Side-2 and data tapes (Bored of the Rings, Bulbo,
-      Cuddles, Astrologer's Crown, Harvesting Moon) hold no runner. Also
-      failing: AMIGAAD, Beatle Quest's `.tzx`, Crystal Quest and A Tangled
-      Tale (Pocket Money), Countdown, BROOK.Z80, Ayforia Kingdom's Russian
-      `.tap`, and every `.mgt` and `.trd`.
+      Cuddles, Astrologer's Crown, Harvesting Moon) hold no runner.
+- [x] `.mgt` (+D) disk images load: Zenobi's are 48K snapshots, one for
+      each part, so the +3 titles above play from these (all but Behind
+      Closed Doors 5 and 6, whose snapshot is of the 128K runner). The
+      eleven with a walkthrough win it. Babel and the app know `.mgt`
+      (not yet tried in the app).
+- [x] Beatle Quest's `.tzx` loads (pure data, tone and pulse blocks).
+      BROOK.Z80 already did. AMIGAAD is a BASIC game, not a Quill one.
+- [ ] Not done: Ayforia Kingdom (a Russian release whose own loader unpacks
+      it) and the three `.trd` (TR-DOS) images.
+
+## Walkthrough scripts from the remaining solutions (with agents)
+
+`test/walkthroughs.tsv` has 903 rows (900 win, 3 partial; `make -C test
+walk`), counting batches b01–b28 (b27 and b28 in part), and the games with no published solution,
+worked out from their databases or RZX recordings. The games
+with a solution still left, **181**, each with its solution file on disk, are listed in
+`test/walkjobs/remaining.json`,
+one object per game:
+- `slug`, `title`, `plat`;
+- `sols`: solution files, under `test/`;
+- `files`: corpus files, under `test/games/`;
+- `other_refs` and `sol_notes`: notes only.
+
+The last 43 entries came from web/magazine sources, not CASA, and their
+`sol_notes` say which page of an OCR'd issue to read. The brief each agent
+works from is `test/walkjobs/BRIEF.md`. Both files were copied there from
+the session scratchpad on 2026-12-02. `test/games/` and
+`test/games/solutions/` are gitignored, so only this machine has them.
+
+### Interpreter problems the batches found
+
+- [x] **INVEN ends the table**, as DONE does: UnQuill went on with the rest
+      of the entry and with later entries. All four original runners leave
+      INVEN through DONE's exit (Spectrum 0x6600 later and 0x6571 early,
+      CPC 0x1260, C64 0x93E3), and on MAME Rescue From Doom's TURN DIAL
+      keeps the ESP ring, which makes it winnable. Bugsy's fake game-over
+      screen now stays up after `inventory`, as its runner has it.
+- [x] Early Spectrum runners: the object positions follow the flags (a flag
+      number past 36 moves an object: Firelance); their system messages are
+      where the runner's own code loads them from; Fortress of Keler and
+      Firelance have their own text compressors. All four are fixed.
+- [x] CREATE of a carried object now lowers the carried count, as DESTROY
+      and PLACE do (Ivan Turkjeff; the Spectrum and C64 runners do it).
+- [x] GET with the carry limit reached prints the "you can't carry any more"
+      system message (Dusk over Elfinton).
+- [x] A +3 disk whose game is a Multiface 3 memory save loads (Corporal
+      Stone): a headerless file for 0x5FE0 with its runs packed as length,
+      byte, `37 ED CB` (`mf3_take` in load.c).
+- [x] **Keyword tokens in uncompressed games** (Murder Hunt, Castle of the
+      Skull Lord, Robin Hood, Custerd's Quest): with no 0x80 dictionary the
+      runner sends every byte to the ROM, so codes from 0xA5 on print as
+      BASIC keywords, spaced as the ROM spaces them. The runners of the
+      other games whose output changes have the same print loop.
+      SPYPLANE.Z80 is the exception: that snapshot holds no runner, and the
+      zeroed bytes in it now print as COPY. Checked on MAME: the games'
+      print routines show the same keywords (Soap Land's CONTINUE, Malice's
+      RESTORE, Manor of Doom's INK, The Spore's STOP). Don't Panic and The
+      Gates of Garralon pad rows with keywords in an ink the colour of the
+      paper (in Gates, each CHR$ with the 6 after it); from such a keyword
+      on, what stays unseen in that message prints as blanks. Other text in
+      the paper's ink is still shown.
+- [x] **Positions can be tried in the original runner:**
+      `test/mame/loadsave.sh GAME SAVE FOLDER [COMMAND...]` cuts an UnQuill
+      save to its first 260 bytes (the original SAVE's tape block), LOADs it
+      in the game on MAME and shows the screen after each command. Checked
+      with Diamond Trail (`.z80`) and Malice (`.tzx`). Spectrum only; a tape
+      with several parts needs cutting to one.
+- [x] **Crystal Quest (Pocket Money Software).tzx** stopped with "Invalid
+      address 2fe4": its tape headers are 20 bytes, with a stray byte after
+      the checksum that the ROM never reads, so they were not taken for
+      headers. A Tangled Tale (Pocket Money), Countdown (Central Solutions)
+      and Bored of the Rings r3/r4 side 2 load now too.
+- [x] **Extra CODE block on a tape** (`school2.tzx`): the second block is
+      the Quill editor's "save database" (at 26931), which the BASIC loader
+      never loads. A CODE block there, past the loader's own `LOAD ""CODE`
+      count and overlapping the database, is skipped (The Envelope too).
+- [x] **Spy Plane, C64** (`SPYPLANE.T64`): unp64 takes the packer of the
+      cracker intro before the intro has run, and so ends up with only its
+      trainer. `c64_intro_program` has unp64 run the part of the intro that
+      puts the packed game back together first. The game then wins with 100%
+      (`spy_plane.txt`, repointed from the damaged Spectrum snapshot).
+- [x] **Several parts on one tape** (`Future Zoo.tzx` and some 35 others):
+      only the first part is loaded. A part that keeps its position moves on
+      by itself; when another part ends, "[The tape holds part 2 of 2 next.
+      Load it?]" asks (Quill cannot tell winning from dying). `#part N` and
+      `-p N` start any part; a walkthrough row names a part as `game#N`.
+      Before, the last part was the one that loaded.
+- [x] **A part that never ends** (Operation Berlin part 1): its process
+      table saves on every turn without reading input. The second such SAVE
+      now ends the part.
+- [x] **Several parts on a .T64**: only the first entry was loaded. Each
+      entry with a database is now a part, as on a .d64 (Adventure in Time
+      and Space; The Colour of Magic's four; Snow Queen, Shifting Sands,
+      Yukon, Merlin, Escape).
+- [x] **Several parts on a CPC or +3 .dsk**: only the first file with a
+      database was loaded. Each such file is now a part, in directory order
+      (the +3 Bugsy; on CPC, Colour of Magic, Boggit, Big Sleaze, Bored of
+      the Rings, Murder Off Miami, Very Big Cave, Doomlords, and the
+      Robot-PD compilations). The CPC Bugsy disk of CRL holds part 1 only;
+      its `bugsy_4.2` row was dropped (`bugsy_3.2` covers the CPC part 2,
+      from tape side B).
+- [ ] Not done: the same for a `.cdt` with several parts, which still loads
+      the first.
+- [ ] Not supported: `games/crl/Loads Of Midnight - Side 1.tzx` and
+      `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
+      large block, so there is no Quill signature to find without running
+      the loader. The `Alternate.tzx` and `LOADSMI*.Z80` releases load.
+
+Stopped on 2026-12-03 at the weekly limit:
+- [ ] The unfinished games of b27 and b28 are in `test/walkjobs/b27r.json`
+      and `b28r.json`; `b29.json` has no merged game.
+- [ ] `test/walkjobs/unfinished/` holds two scripts that do not win yet,
+      `desert_island.txt` (b28r) and `domes_of_sha_the.txt` (b29).
+
+### Running a batch
+
+- [ ] Split `remaining.json` into batches of 10 games, for example as
+      `test/walkjobs/b10.json`. Keep a game's files together. Ten games take
+      one agent about 35 minutes and about 280 tool calls.
+- [ ] Start one agent per batch, at most 3–4 at a time. Its prompt names:
+      - the brief and its batch file;
+      - its own manifest, `test/walkjobs/out/bNN.tsv`. Agents must never
+        write to `walkthroughs.tsv`, or each other's rows get clobbered.
+
+      ⛔ The prompt must say: "Do NOT call the Agent tool or the Workflow
+      tool." The brief says so too, but without it in the prompt, batch
+      agents have spawned agents of their own.
+- [ ] Agents write `test/walkthroughs/SLUG*.txt`. Slugs are unique across
+      `remaining.json`, but before a batch starts, check that no
+      `walkthroughs/SLUG.txt` already exists.
+- [ ] When the usage limit nears, stop the agents. A batch they stopped in
+      part keeps its finished games: merge those. Put any later games back
+      into a new batch (`bNNr.json`); `b03r`, `b07r`, … were made that way.
+
+### Merging a batch
+
+- [ ] Run `WALK_MANIFEST=walkjobs/out/bNN.tsv ./run_walkthroughs.sh` and
+      check that every row reports WIN or PART, none FAIL.
+- [ ] Open each new script and transcript (`out/walk/NAME.txt`):
+  - [ ] **Win.** The transcript has the real ending, not text the game also
+        prints elsewhere.
+  - [ ] **Same game.** The file in each row is the game named. In an earlier
+        batch, `dusk_over_elfinton_4`–`9` turned out to be Father of
+        Darkness; those rows were dropped.
+  - [ ] **Comments.** The script has a header naming the CASA id and author,
+        and comments wherever it departs from the solution.
+- [ ] Append the rows to `walkthroughs.tsv`, run `make -C test walk`, and
+      record the new totals in memory and below.
+- [ ] Move a script that never got past the start to a scratch folder. Don't
+      leave it in `walkthroughs/` without a row.
+
+### Following up after a merge
+
+- [ ] **`INTERPRETER?` notes.** Grep the merged notes for `INTERPRETER?` and
+      investigate each one yourself: dump the response and process tables
+      from a 64K image of zxmemory, and check the runner in Ghidra.
+      Fixes so far found this way:
+      - word 254 is a real word;
+      - PAUSE extras only when the runner has the Patch (`3A 1C 5B FE`);
+      - worn-object DROP;
+      - PLUS/MINUS clamp at 255/0;
+      - the `cond_end` operand walk.
+
+      Two notes turned out to be game faults, not interpreter bugs: Brook's
+      `å` and Birthday Surprise dev's object words (now repaired). Write such conclusions
+      into the note.
+- [ ] **Partial rows that only need more effort.** Typical causes and fixes:
+      - **A random character (CHANCE) kills the player or blocks the way.**
+        Insert or remove a LOOK or a WAIT earlier; the RNG is fixed, so
+        that changes later events. A small search script that tries
+        insertions helps (Earthshock, Elfindor).
+      - **A `MORE..` prompt swallows the next command.** Add an empty line
+        for the key press.
+      - **A runner without PAUSE extras.** Different carrying limits.
+      - **A game that is really unwinnable.** Record this as a game bug with
+        the evidence from the table dump, as for Ship of Doom C64.
+- [x] **Releases that a few bytes put right** are repaired at load
+      (`gamefix.c`, a table of database hashes): Appleton, Beatle Quest,
+      Dunshalt Donut, Fantasy part 1, Gates of Garralon, Ocean Dancer and
+      Orc Island, 12 rows; from a working release of the same game,
+      Birthday Surprise (development version), Magical Mystery Tour (first
+      release) and Noah (revised); Adventure, whose silver bars are put
+      where the original Colossal Cave has them; and Colossal Cave (Anubis),
+      where seven faults in the pyramid, the counting of treasures and the
+      gazette are put right, 15 × (5 + 10) + 10 coming to the 235 it asks
+      for (that walking into the plover room is what sets flag 17, and that
+      the gazette belongs in the anteroom, are inferences). Left alone, with
+      no working release to follow, because the repair would be a guess:
+      The Globe (WIN needs the noun-less Three Ultra Globes carried, but the
+      status entries `DESTROY 2; CREATE 11` and `DESTROY 11; CREATE 12` only
+      drop them where the player is; only `IN ARCH`, repeated, counts flag 21
+      up to 3, and `IN` at the computer room door lacks its `GOTO`; a plain
+      `SWAP` would swap back on the next turn),
+      and Forest of Shadows (flare gun).
+- [ ] **Keep the suites green.** After any interpreter change,
+      `make -C test check` and `make -C test walk` must both stay green. A
+      walkthrough that moves from win to partial is a regression unless its
+      note explains why.

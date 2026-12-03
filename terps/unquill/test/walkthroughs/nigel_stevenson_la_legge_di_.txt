@@ -1,0 +1,74 @@
+# Nigel Stevenson: La Legge di Thorus (Di Bello). From CASA solution 11599 (Marco Vallarino).
+# key: title screen (Premi un tasto)
+
+# password from the magazine presentation (found in the database vocabulary); not in the solution
+inca
+est
+sud
+prendi acciarino
+nord
+est
+su
+est
+accendi lanterna
+posa acciarino
+prendi lanterna
+entra
+sud
+sud
+prendi bibbia
+sud
+prendi scodella
+sud
+nord
+nord
+esci
+ovest
+giu
+ovest
+ovest
+sud
+attraversa ponte
+sud
+riempi ciotola
+ovest
+prega
+prendi seme
+est
+nord
+nord
+nord
+est
+est
+su
+est
+entra
+sud
+ovest
+est
+giu
+entra caminetto
+posa bibbia
+esamina camino
+tira mattone
+esamina cavita
+prendi gemma
+esci
+su
+# key: the ground gives way
+
+pianta seme
+aspetta
+su
+# key: after climbing the plant
+
+sud
+ovest
+ovest
+nord
+bevi acqua
+sposta masso
+entra
+dai gemma a gnomo
+segui gnomo
+

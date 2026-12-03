@@ -1,0 +1,34 @@
+# Slack Bladder (Moonchild Software). Solution: CASA 3425, Solution 11135, boldir.
+# Script 4 of 6: part 2, second visit.
+# Empty lines are key presses. The parts alternate between the two sides, carrying the saved position.
+
+
+n
+
+
+shoot thomas
+
+examine thomas
+
+get robes
+out
+s
+s
+pull lever
+
+out
+wear rocket
+press switch
+
+get box
+examine box
+d
+
+e
+pull lever
+
+out
+y
+
+
+

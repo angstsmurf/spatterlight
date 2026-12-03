@@ -1,0 +1,184 @@
+# They Say the World Will Die in Fire and Ice -- CASA solution 6936 (Dorothy Millard)
+# S starts the game from the title screen; empty lines are key presses.
+# Departures: GET SHOVEL in the coal mine (omitted by the solution); the walk from
+# the hut to the hollow log and builder's house is spelled out; DROP EYE at the hut
+# after SAY EYE because only four objects can be carried.
+s
+get orb
+say orb
+west vishone
+get lamp
+e
+east vishone
+e
+e
+say orb
+n
+get mask
+wear mask
+get rope
+get shovel
+s
+w
+drop shovel
+w
+s
+s
+say orb
+down
+get map
+up
+drop rope
+n
+n
+e
+s
+say orb
+s
+get cloak
+wear cloak
+n
+drop map
+n
+w
+s
+w
+say orb
+w
+d
+get eye
+u
+e
+e
+drop cloak
+n
+e
+get shovel
+say eye
+n
+dread demons
+
+say orb
+e
+e
+e
+w
+e
+s
+w
+s
+drop lamp
+read writing
+say eye
+drop eye
+w
+w
+w
+s
+s
+e
+get log
+w
+n
+w
+get sledgehammer
+e
+n
+e
+e
+e
+s
+s
+w
+break wall
+drop sledgehammer
+s
+w
+n
+n
+get visor
+wear visor
+s
+s
+e
+n
+e
+e
+s
+dig
+drop shovel
+get amulet
+n
+w
+n
+n
+w
+w
+w
+w
+n
+n
+e
+get axe
+w
+s
+s
+drop amulet
+e
+e
+e
+e
+s
+s
+e
+n
+e
+get chisel
+w
+s
+w
+s
+kill serpent
+drop axe
+s
+chisel sword
+get sword
+say orb
+ishtar enchant
+drop chisel
+n
+n
+w
+n
+get cannister
+s
+e
+n
+n
+drop log
+w
+w
+w
+n
+kill beast
+e
+get ring
+w
+s
+e
+e
+e
+say orb
+e
+ishtar
+read writing
+e
+kill warriors
+e
+e
+roisha
+e
+e
+wear ring
+n
+dori

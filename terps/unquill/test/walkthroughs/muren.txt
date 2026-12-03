@@ -1,0 +1,153 @@
+# Muren (MICRO LIMIT, 1984, Swedish), zxdb 0006729
+# No published solution; worked out from the database.
+# Find the gold and bring it back to the start, where the sign says
+# "PLACERA SKATTEN HAR".
+# A knife man turns up at random in the first half; throw the axe at him
+# (it may miss) and pick it up again.
+#
+# Loading screen and "press any key"
+
+
+# To the house and the library: the lamp
+n
+n
+n
+n
+o
+o
+n
+o
+s
+ta lampa
+tand lampa
+# Knife man
+kast yxa
+ta yxa
+# Smash the mirror: a secret passage east. Rope, and the wine
+n
+o
+s
+sla spegel
+o
+ta rep
+n
+n
+ta vin
+# The green stone from the cupboard
+v
+v
+v
+v
+s
+oppna skap
+ta sten
+# Altar and cellar: hang the rope to get out, smash the stone on the
+# magic blanket to see the door combination
+v
+n
+upp
+ner
+bind rep
+slapp sten
+upp
+# Knife man; the first throw misses
+kast yxa
+ta yxa
+kast yxa
+ta yxa
+# The crystal hall
+s
+n
+# Knife man
+kast yxa
+ta yxa
+# Behind the draperies a trapdoor, and under it a key
+ta draperi
+oppna lucka
+ta nyckel
+# Out of the house to the wall, and the combination
+o
+o
+s
+s
+s
+v
+v
+s
+s
+s
+s
+o
+o
+9651
+o
+# North to the cliff ledge: the diamond
+n
+n
+n
+n
+n
+n
+upp
+ta diamant
+ner
+# Branches against the cliff lead to the cave; the creature gets the wine
+v
+ta gren
+n
+ge vin
+l
+# Only two things can be carried down to the lake
+slapp lampa
+slapp yxa
+slapp diamant
+l
+ner
+# Padlocked chest, sack, diving gear
+oppna kista
+ta sack
+oppna sack
+ta dyka
+ber dyka
+l
+# Pay the guard with the diamond
+s
+ta diamant
+s
+s
+s
+s
+s
+s
+s
+ge diamant
+# Up the stream and dive to the underwater grotto
+o
+o
+n
+n
+n
+dyk
+dyk
+dyk
+o
+# The gold must be inside the closed sack, or it is lost on the way out
+ta guld
+i sack
+sten sack
+v
+upp
+upp
+upp
+s
+s
+s
+v
+v
+# Home: put the treasure under the sign
+s
+v
+v
+oppna sack
+ta guld
+slapp guld

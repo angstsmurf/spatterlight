@@ -1,0 +1,104 @@
+# Merlock the Mede (ZX, Terminal Software) - side 2, "The Ashes of Alucard"
+# CASA solution 749 (Terri Sheehan) covers side 1 only (Deeds of Glengarry Hall);
+# this route was worked out from the game database.
+# two key presses for the title screen
+
+
+north
+east
+south
+south
+east
+up
+sw
+examine floor
+take dagger
+ne
+down
+ne
+open jar
+take key
+se
+south
+open door
+go in
+take matches
+go out
+up
+take stake
+down
+north
+north
+nw
+south
+west
+south
+west
+down
+open barrel
+take hammer
+up
+east
+south
+west
+west
+south
+se
+# the dog has just arrived: kill it before it gets a turn
+kill dog
+take spade
+nw
+north
+east
+east
+north
+north
+north
+north
+north
+north
+north
+north
+sw
+south
+south
+open gate
+west
+unlock door
+open door
+drop key
+go in
+sw
+north
+north
+north
+north
+take candle
+light candle
+drop matches
+south
+south
+south
+south
+down
+dig
+open coffin
+kill alucard
+take ashes
+up
+ne
+out
+east
+north
+north
+ne
+north
+east
+east
+east
+sw
+se
+west
+se
+open gate
+south

@@ -1,0 +1,254 @@
+# The Adventures of Barsak the Dwarf
+# CASA solution 23972 by Garry Francis
+# three keys at the title pages
+
+
+
+i
+n
+ne
+nw
+get hook
+sw
+se
+n
+n
+ne
+s
+get pickles
+eat pickles
+drop jar
+n
+sw
+u
+s
+w
+w
+n
+n
+get spade
+get lantern
+s
+s
+e
+e
+n
+d
+n
+d
+on lantern
+l
+e
+n
+get skeleton
+s
+w
+s
+say styx
+i
+pray
+s
+d
+get water
+drink water
+drop pouch
+u
+use axe
+l
+drop axe
+drop spade
+n
+fish
+l
+drop hook
+pray
+n
+w
+s
+get cheese
+n
+e
+u
+u
+n
+e
+get foil
+s
+u
+w
+u
+e
+get teddy
+u
+w
+n
+get fertiliser
+s
+e
+d
+w
+d
+e
+d
+w
+d
+d
+s
+pray
+get fish
+se
+sw
+se
+drop teddy
+i
+wear belt
+ne
+drop cheese
+get key
+sw
+s
+cross lake
+s
+get box
+unlock box
+l
+drop box
+drop key
+get sword
+se
+s
+fertilize plant
+drop foil
+n
+nw
+n
+cross lake
+n
+nw
+ne
+nw
+get hook
+fish
+drop hook
+get fish
+s
+get spade
+get axe
+get diamond
+e
+sw
+se
+s
+cross lake
+s
+se
+s
+get foil
+cross bridge
+s
+s
+s
+s
+sw
+throw foil
+ne
+se
+smash chest
+l
+get crown
+wear crown
+nw
+sw
+s
+s
+drop spade
+se
+se
+u
+s
+e
+kill monk
+l
+get robe
+wear robe
+w
+push altar
+d
+s
+se
+sw
+use sword
+l
+get quill
+read quill
+drop axe
+se
+get scroll
+read scroll
+w
+s
+sw
+get corpse
+s
+n
+e
+nw
+nw
+use quill
+l
+drop scroll
+get pot
+ne
+n
+u
+n
+d
+nw
+nw
+drop corpse
+get spade
+bury corpse
+l
+drop spade
+get cloak
+wear cloak
+se
+se
+u
+s
+d
+s
+se
+sw
+get axe
+se
+w
+s
+sw
+d
+nw
+se
+w
+drop axe
+get necklace
+wear necklace
+w
+get idol
+se
+wave idol
+drop idol
+n
+get axe
+s
+s
+se
+sw
+ne
+d
+sw
+w
+s
+l
+enter
+off lantern
+sign book

@@ -1,0 +1,165 @@
+# Ankh-Morpork. From the CASA solution 6556 by Terri Sheehan (harder game).
+# The game asks for 1 (standard game) or 2 (harder game) as a command.
+2
+inventory
+examine chest
+get chest
+south
+east
+examine table
+# key press after the find message
+
+get matches
+examine matches
+west
+north
+north
+north
+east
+east
+examine tapestries
+move tapestries
+# key press
+
+west
+west
+north
+east
+examine twoflower
+ask broadman
+ask twoflower
+west
+north
+east
+east
+examine nobby
+west
+west
+south
+east
+examine fish
+west
+south
+east
+examine dust
+west
+west
+examine philosopher
+east
+north
+north
+west
+north
+east
+examine lady
+ask lady
+# key press
+
+get mask
+examine wall
+# key press
+
+get list
+read list
+west
+north
+east
+east
+east
+enter university
+east
+east
+examine priest
+wear mask
+get lantern
+# key press
+
+west
+west
+west
+west
+west
+south
+south
+east
+east
+east
+east
+say gold
+# key press
+
+get map
+examine map
+west
+west
+west
+west
+north
+north
+east
+east
+light lantern
+north
+# key press after the beam message
+
+drop list
+get beam
+south
+west
+west
+south
+south
+east
+south
+south
+south
+east
+east
+east
+east
+down
+west
+examine wall
+prop wall
+# key press
+
+remove brick
+# key press
+
+examine hole
+# key press
+
+get coin
+examine coin
+east
+up
+extinguish lantern
+west
+west
+north
+north
+west
+south
+west
+ask wizard
+buy book
+read book
+east
+north
+east
+south
+east
+give map
+# key press
+
+west
+north
+west
+west
+north
+north
+east
+east
+east
+enter university
+score

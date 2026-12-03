@@ -48,6 +48,7 @@
 				<string>public.tap</string>
 				<string>public.d64</string>
 				<string>public.t64</string>
+				<string>public.mgt</string>
 				<string>public.dsk</string>
 			</array>
 			<key>QLThumbnailMinimumDimension</key>

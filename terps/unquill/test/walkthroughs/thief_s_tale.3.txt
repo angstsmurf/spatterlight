@@ -1,0 +1,180 @@
+# A Thief's Tale, part 3 (The Guild, Simon Avery). From the CASA solution
+# 1226 by Terri Sheehan. The game asks for part 2's password first.
+# The other blank lines are key presses too.
+# Key: an empty line first; the password is not taken as the very first input.
+
+grunge demon
+
+
+# Key: first page of the introduction.
+
+# Key: second page.
+
+inventory
+examine tunnel
+north
+north
+north
+examine sign
+take knife
+examine knife
+north
+north
+west
+south
+pull logs
+take saw
+examine saw
+north
+east
+north
+north
+examine berbalang
+north
+south
+south
+south
+south
+south
+east
+east
+examine tree
+examine branch
+down
+take spectacles
+up
+saw branch
+take branch
+west
+west
+north
+north
+east
+examine figure
+examine squirrel
+talk to squirrel
+hit squirrel
+take squirrel
+west
+south
+east
+east
+east
+north
+examine counter
+examine panel
+pull panel
+look
+take bottle
+take plank
+south
+east
+take bar
+north
+take tome
+examine tome
+read tome
+south
+west
+south
+examine chapel
+south
+examine tomb
+slide lid
+sprinkle powder
+slide lid
+down
+examine coffin
+examine body
+carve plank
+hit body
+look
+take skull
+examine skull
+up
+north
+north
+drop tome
+west
+west
+west
+north
+north
+north
+north
+north
+east
+east
+jump
+
+east
+east
+examine stairs
+take rope
+down
+examine barrel
+fill skull
+take watch
+examine watch
+up
+west
+examine chute
+examine chain
+west
+up
+east
+west
+down
+east
+pull chain
+inventory
+west
+jump
+
+west
+west
+west
+west
+west
+south
+examine warrior
+talk to warrior
+give skull
+look
+take box
+examine box
+north
+west
+open box
+west
+
+south
+examine crocodile
+jam bar
+south
+east
+examine gate
+in
+examine subar
+talk to subar
+tie subar
+look
+take keys
+examine keys
+leave
+unlock gates
+south
+south
+examine door
+knock on door
+south
+east
+examine dwarf
+talk to dwarf
+give watch
+talk to dwarf
+make hat
+give hat
+talk to dwarf
+give spectacles
+

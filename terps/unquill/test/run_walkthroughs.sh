@@ -1,0 +1,129 @@
+#!/bin/sh
+#
+# run_walkthroughs.sh -- play the Quill corpus through walkthrough scripts.
+#
+# walkthroughs.tsv names a game file (its path under games/, which is not
+# in git, and its sha256), a script in walkthroughs/, the text the game
+# prints when it is won, and the state the script is known to reach:
+#
+#   win      the end text must appear in the transcript
+#   partial  the script plays part of the game; the end text must not
+#            appear (if it does, the row is reported as WON, so that it
+#            can be promoted)
+#
+# Rows named BASE.1, BASE.2, ... are the parts of one game: they run in
+# order in one folder, so the position part 1 saves is there for part 2
+# to load.
+#
+#   run_walkthroughs.sh [name ...]      (all rows, or the rows named,
+#                                        or whose BASE is named)
+#
+# WALK_MANIFEST names another manifest in place of walkthroughs.tsv.
+# JOBS games are played side by side (by default one per processor); the
+# results are listed in the order of the manifest once all are done.
+#
+# A script has one input per line: a command, or an empty line for a key
+# press. Lines that start with '#' are comments and are not sent.
+# Transcripts go to out/walk/NAME.txt.
+#
+# walkthroughs.tsv columns, tab-separated:
+#   name, game (path under games/), sha256, script, end text, state, note
+# A game path may end in "#N", to start at part N of a tape that holds
+# several.
+
+cd "$(dirname "$0")" || exit 2
+here=$(pwd)
+tab=$(printf '\t')
+# sha256sum starts far faster than shasum, which is a Perl script.
+if command -v sha256sum >/dev/null 2>&1; then
+	sums() { sha256sum "$@"; }
+else
+	sums() { shasum -a 256 "$@"; }
+fi
+sha() { sums "$@" | cut -d' ' -f1; }
+games=${UNQUILL_GAMES:-$here/games}
+games=${games%%:*}
+
+# --group FILE: play the rows of FILE, a game or the parts of one, in a
+# folder of its own, and leave a result line for each in FILE.out.
+if [ "$1" = --group ]; then
+	group=$2
+	work=$group.d
+	mkdir -p "$work/run" || exit 2
+	trap 'rm -rf "$work"' EXIT
+	while IFS=$tab read -r name file filesum script endtext state note; do
+		partopt=
+		case "$file" in
+		*'#'[0-9]) partopt="-p ${file##*'#'}"; file=${file%'#'?} ;;
+		esac
+		path=$games/$file
+		if [ ! -f "$path" ]; then
+			echo "SKIP $name ($file not found)"; continue
+		fi
+		if [ "$(sha "$path")" != "$filesum" ]; then
+			echo "SKIP $name ($file has another sha256)"; continue
+		fi
+		# A game that runs away is stopped at 200 MB of output (the glyph
+		# atlas in TMPDIR counts too, and grows past 80 MB) or 60 s.
+		grep -v '^#' "walkthroughs/$script" > "$work/input"
+		# The glyph atlas UnQuill writes to TMPDIR goes into $work, removed
+		# at exit.
+		(cd "$work/run" && export TMPDIR="$work" && ulimit -f 409600 && ulimit -t 60 && \
+			"$here/unquill_cli" $partopt "$path" < "$work/input" \
+			> "$here/out/walk/$name.txt" 2>/dev/null)
+		if LC_ALL=C grep -qiF -- "$endtext" "out/walk/$name.txt"; then got=win; else got=partial; fi
+		if [ "$got" = "$state" ]; then
+			if [ "$got" = win ]; then echo "WIN  $name"
+			else echo "PART $name"; fi
+		elif [ "$got" = win ]; then
+			echo "WON  $name (recorded as $state)"
+		else
+			echo "FAIL $name (no \"$endtext\" in out/walk/$name.txt)"
+		fi
+	done < "$group" > "$group.out"
+	exit 0
+fi
+
+[ -x ./unquill_cli ] || make -s unquill_cli || exit 2
+mkdir -p out/walk
+work=$(mktemp -d "${TMPDIR:-/tmp}/unquill-walk.XXXXXX") || exit 2
+trap 'rm -rf "$work"' EXIT
+
+wanted() {
+	[ $# -eq 0 ] && return 0
+	for w; do
+		[ "$w" = "$name" ] || [ "$w" = "${name%.*}" ] && return 0
+	done
+	return 1
+}
+
+# A file of rows for each game. The parts of a game, which follow each other
+# in the manifest, share one.
+rows=0 n=10000 base_prev= group=
+while IFS= read -r line; do
+	case "$line" in '#'*|'') continue ;; esac
+	name=${line%%"$tab"*}
+	wanted "$@" || continue
+	base=${name%.[0-9]}
+	if [ "$base" = "$name" ] || [ "$base" != "$base_prev" ]; then
+		n=$((n + 1)); group=$work/$n
+	fi
+	base_prev=$base
+	printf '%s\n' "$line" >> "$group"
+	rows=$((rows + 1))
+done < "${WALK_MANIFEST:-walkthroughs.tsv}"
+
+jobs=${JOBS:-$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}
+if [ "$rows" -gt 0 ]; then
+	find "$work" -type f | sort | tr '\n' '\0' |
+		xargs -0 -n 1 -P "$jobs" sh "$here/run_walkthroughs.sh" --group
+fi
+cat /dev/null "$work"/*.out > "$work/results" 2>/dev/null
+cat "$work/results"
+
+count() { grep -c "^$1" "$work/results"; }
+win=$(count 'W[IO]N') part=$(count PART) bad=$(count FAIL) skip=$(count SKIP)
+lost=$((rows - win - part - bad - skip))
+[ "$lost" = 0 ] || echo "FAIL $lost rows gave no result"
+echo "$win won, $part partial, $((bad + lost)) failed, $skip skipped"
+[ "$((bad + lost))" = 0 ]

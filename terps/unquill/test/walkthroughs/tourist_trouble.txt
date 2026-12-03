@@ -1,0 +1,138 @@
+# Tourist Trouble (E.S.P. Software) -- CASA 3553, Solution 6926 (Dorothy
+# Millard, Spectrum)
+# three title key presses
+
+
+
+i
+s
+get canteen
+s
+get coconut
+climb tree
+n
+n
+fill canteen
+e
+e
+s
+s
+e
+get spade
+w
+w
+n
+open casket
+get ring
+eat coconut
+s
+e
+n
+n
+e
+s
+examine ring
+# departure: "u" is no exit; the ring has to be worn and AMEN said
+wear ring
+say amen
+u
+get torch
+d
+e
+s
+dig
+get key
+drop spade
+e
+e
+e
+open door
+d
+s
+e
+get mat
+w
+n
+w
+w
+w
+get parchment
+s
+s
+w
+w
+n
+w
+read sign
+say prayers
+get robe
+examine robe
+wear robe
+w
+get manuscript
+e
+e
+s
+w
+get food
+e
+e
+e
+e
+s
+s
+w
+s
+read writing
+w
+n
+d
+give food
+read scroll
+u
+s
+u
+ring bell
+d
+e
+s
+s
+s
+s
+remove sandals
+drop sandals
+get boots
+wear boots
+n
+n
+w
+w
+ride camel
+say wisdom
+s
+s
+# departure: the sword here is not mentioned until the guardian
+get sword
+e
+n
+n
+n
+n
+get tablet
+examine tablet
+e
+s
+drink water
+s
+e
+u
+kill guardian
+s
+s
+read hieroglyphics
+open chest
+# departure: hands are full; the canteen is the one thing safe to throw away
+drop canteen
+get book
+# departure: FINISH in the burial chamber, with the book, ends the game
+finish

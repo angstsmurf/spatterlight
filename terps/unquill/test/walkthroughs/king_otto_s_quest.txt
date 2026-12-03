@@ -1,0 +1,600 @@
+# King Otto's Quest (ZX). Solution: CASA 2994, Solution 6940 (Stephen Robertson / Dorothy Millard)
+# key press at the title
+
+examine throne
+i
+examine pipe
+drop pipe
+w
+s
+e
+# kitchen -> echoing room is random: extra tries
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+read message
+examine hole
+sit
+get bucket
+get torch
+w
+w
+get coin
+examine coin
+n
+w
+light torch
+e
+e
+n
+e
+s
+d
+w
+get plate
+examine plate
+get ball
+examine ball
+e
+n
+u
+e
+drop plate
+drop coin
+get grip
+w
+pick lock
+drop grip
+w
+s
+w
+w
+n
+throw ball
+get potion
+s
+e
+s
+e
+get bone
+put potion in bone
+w
+n
+e
+n
+e
+e
+n
+examine snapper
+n
+drop bone
+s
+w
+w
+s
+w
+s
+e
+get cup
+examine cup
+w
+s
+get board
+examine board
+d
+n
+e
+n
+e
+e
+n
+w
+open cupboard
+drop board
+get jar
+get rope
+e
+s
+w
+w
+examine bugs
+get bugs
+s
+w
+s
+get wine
+drink wine
+drop cup
+e
+examine kitchen
+pull hook
+tie rope
+pull rope
+w
+n
+w
+drop jar
+drop bucket
+drop torch
+get anvil
+e
+s
+e
+tie anvil
+s
+get box
+n
+drop box
+w
+n
+w
+get torch
+light torch
+get jar
+e
+get helmet
+examine helmet
+e
+n
+e
+s
+d
+s
+wear helmet
+drop torch
+s
+# key press
+
+get shovel
+n
+get torch
+n
+drop jar
+get cloth
+u
+w
+dig hole
+get diamond
+examine diamond
+s
+w
+w
+drop torch
+get bucket
+e
+e
+n
+get soil
+drop shovel
+w
+u
+drop soil
+drop bucket
+u
+get magnet
+examine magnet
+rub diamond
+get shield
+examine shield
+d
+d
+e
+s
+get jar
+d
+s
+# key press
+
+drop magnet
+get sword
+examine sword
+n
+n
+drop jar
+drop helmet
+u
+get wig
+examine wig
+drop sword
+e
+n
+get heels
+examine heels
+s
+w
+get sword
+w
+s
+w
+s
+get cup
+get wine
+drink wine
+drop cup
+s
+u
+# key press
+
+look mirror
+e
+lift mattress
+get key
+wear wig
+get dress
+wear dress
+wear heels
+w
+look mirror
+s
+e
+examine cage
+open cage
+drop key
+kiss frog
+drop heels
+drop dress
+drop wig
+w
+lift sword
+get armour
+examine armour
+n
+get pouch
+n
+# key press
+
+d
+n
+e
+n
+n
+drop armour
+s
+drop sword
+s
+get pipe
+w
+w
+fill pipe
+get torch
+light torch
+light pipe
+drop torch
+s
+s
+drop pipe
+drop pouch
+get bow
+get arrow
+get cloak
+n
+n
+e
+e
+n
+n
+drop bow
+drop arrow
+s
+get sword
+e
+e
+# key press
+
+hide sword
+e
+n
+uncover sword
+hit chest
+get music
+read music
+drop music
+get crystal
+s
+# key press
+
+w
+s
+w
+drop cloak
+drop shield
+open grating
+s
+e
+cut rope
+drop sword
+get anvil
+w
+n
+e
+n
+e
+e
+n
+drop anvil
+get music
+examine piano
+play piano
+drop music
+get anvil
+s
+w
+w
+s
+w
+w
+drop anvil
+get torch
+light torch
+get bellows
+e
+# the hall is south of the corridor
+s
+get cup
+get wine
+drink wine
+drop cup
+n
+e
+n
+e
+s
+d
+w
+examine fungus
+get fungus
+e
+n
+drop torch
+u
+e
+n
+w
+eat fungus
+n
+examine sarcophagus
+examine bellows
+insert bellows
+blow
+blow
+blow
+blow
+blow
+drop bellows
+get crown
+examine crown
+get nails
+get skeleton
+examine skeleton
+s
+get flag
+e
+n
+wear crown
+sit stool
+s
+s
+w
+w
+n
+drop crown
+s
+w
+u
+raise flag
+lower flag
+drop flag
+d
+d
+s
+w
+w
+s
+drop nails
+n
+e
+get shield
+s
+s
+u
+# key press
+
+e
+e
+# the mouse appears at random
+w
+e
+get mouse
+w
+w
+s
+w
+feed owl
+get egg
+e
+n
+e
+e
+s
+hit egg
+drop egg
+get horseshoe
+get peg
+get ladder
+n
+w
+w
+n
+# key press
+
+d
+drop ladder
+drop horseshoe
+e
+get box
+examine box
+insert peg
+get gauntlet
+examine gauntlet
+drop box
+w
+get cup
+get wine
+drink wine
+drop cup
+s
+u
+# key press
+
+e
+e
+get fireball
+get gauntlet
+wear gauntlet
+get shield
+get fireball
+w
+w
+n
+# key press
+
+d
+e
+# kitchen -> echoing room is random: extra tries
+e
+drop fireball
+w
+w
+get ladder
+n
+w
+n
+drop gauntlet
+get balm
+use balm
+drop balm
+s
+e
+e
+n
+e
+s
+get jar
+get helmet
+wear helmet
+d
+s
+# key press
+
+get orb
+drop ladder
+u
+drop jar
+drop helmet
+w
+w
+s
+u
+# key press
+
+s
+e
+get hammer
+hit orb
+get scroll
+read scroll
+s
+knock door
+s
+n
+w
+w
+get feather
+e
+n
+n
+# key press
+
+d
+read note
+n
+e
+n
+n
+get bow
+get arrow
+shoot duck
+get duck
+pluck duck
+drop bow
+drop duck
+drop feather
+s
+s
+w
+s
+s
+u
+# key press
+
+s
+get dustbin
+e
+s
+drop dustbin
+321
+get bar
+n
+w
+n
+n
+# key press
+
+d
+get cup
+get wine
+drink wine
+drop cup
+get horseshoe
+n
+w
+s
+get nails
+shoe horse
+examine manure
+drop hammer
+drop nails
+drop shoe
+n
+e
+# the cloak is in the corridor itself
+get cloak
+wear cloak
+s
+e
+get sword
+w
+n
+e
+n
+n
+examine gate
+n
+bribe guard
+ramp
+n
+get crown
+wear crown
+get armour
+wear armour
+n

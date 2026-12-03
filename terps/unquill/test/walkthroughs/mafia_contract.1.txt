@@ -1,0 +1,113 @@
+# The Mafia Contract (Atlantis). Solution: CASA 339, Solution_469_Mafia_Contract.txt (Zeljko Juric).
+# Departure: each train station question answered 'n' is followed by a key press.
+# Two key presses for the title screens:
+
+
+answ phon
+n
+n
+press d
+ring bell
+key
+9
+take key
+w
+press up
+unlo door
+open door
+take pass
+w
+n
+press d
+n
+n
+lou ferr
+give pass
+yes
+take vest
+wear vest
+take revo
+s
+w
+w
+w
+kill junk
+take bomb
+e
+n
+throw bomb
+take doll
+s
+e
+n
+n
+hell
+lou ferr
+n
+e
+hail taxi
+59th stre
+e
+kill man
+sear body
+take keys
+w
+s
+w
+open trun
+cut bomb
+cut blue
+s
+inse keys
+star car
+e
+s
+read noti
+w
+w
+buy news
+take news
+drop keys
+take chan
+read news
+d
+inse coin
+take tick
+s
+s
+n
+
+n
+
+y
+u
+s
+e
+give news
+drin alco
+w
+s
+w
+kill guar
+w
+w
+s
+open box
+take crow
+n
+open crat
+take laun
+w
+kill work
+w
+u
+n
+fire rock
+n
+kill vinc
+s
+s
+w
+remo vest
+jump
+

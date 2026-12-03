@@ -1,0 +1,384 @@
+# The Eleventh Hour (Terry Braverman) - CASA 2758, solution 6980 (Dorothy Millard)
+# The first four empty lines are title/intro key presses.
+# The Mad Janitor's questions are answered where they turn up (the bare answers: h, 74, face, ...),
+# each preceded by an empty line (key press). 'lubricate button' wherever the lift button sticks.
+# Departures: 'get seeds' before 'examine seeds'; 'examine ink' for 'examine bottle';
+# the keypad is dropped while handling the ink bottle (carry limit of four).
+
+
+
+
+e
+s
+get oil can
+in
+lubricate button
+u
+u
+u
+out
+e
+s
+get scissors
+n
+w
+in
+d
+d
+lubricate button
+d
+lubricate button
+out
+e
+e
+n
+e
+e
+e
+e
+s
+e
+e
+e
+e
+in
+lubricate button
+d
+out
+s
+w
+w
+s
+get wire cutters
+e
+n
+n
+e
+in
+u
+out
+w
+
+h
+get seeds
+examine seeds
+drop seeds
+w
+w
+w
+w
+examine stand
+get umbrella
+examine umbrella
+undo stud
+cut fabric
+drop scissors
+e
+e
+e
+n
+get saw
+saw stem
+drop saw
+cut lead
+drop wire cutters
+drop umbrella
+s
+w
+w
+n
+w
+get electronic poker
+w
+w
+w
+s
+w
+w
+in
+u
+lubricate button
+out
+e
+s
+e
+n
+get stitch picker
+s
+w
+n
+w
+in
+
+74
+u
+u
+out
+get cushion
+examine cushion
+unpick stitches
+drop stitch picker
+remove zip
+melt solder
+drop electronic poker
+drop cushion
+in
+d
+d
+d
+out
+e
+e
+n
+e
+e
+e
+e
+s
+e
+e
+e
+e
+in
+lubricate button
+d
+out
+w
+s
+s
+w
+get screwdriver
+w
+get bit
+n
+e
+e
+n
+get polish
+e
+in
+u
+out
+w
+
+face
+w
+drop bit
+w
+w
+w
+w
+n
+w
+w
+s
+w
+w
+in
+u
+u
+u
+lubricate button
+out
+e
+s
+e
+e
+in
+u
+out
+in
+lubricate button
+u
+lubricate button
+out
+s
+e
+u
+u
+e
+e
+in
+u
+out
+w
+get cloth
+e
+in
+d
+out
+w
+w
+d
+d
+
+dice
+w
+n
+in
+lubricate button
+d
+lubricate button
+out
+w
+s
+w
+w
+w
+n
+examine headlamp
+spray polish
+drop aerosol
+wipe lens
+drop cloth
+remove screws
+drop screwdriver
+remove ring
+remove bulb
+e
+s
+e
+e
+n
+e
+u
+d
+out
+w
+w
+n
+w
+in
+lubricate button
+d
+lubricate button
+d
+lubricate button
+d
+out
+e
+e
+n
+get tweezers
+e
+e
+
+63
+e
+e
+s
+e
+e
+get bit
+n
+get drill
+put bit in drill
+tighten chuck
+s
+w
+w
+w
+w
+n
+w
+w
+s
+w
+w
+in
+u
+lubricate button
+u
+out
+get keypad
+in
+u
+out
+e
+s
+e
+e
+in
+lubricate button
+u
+out
+in
+lubricate button
+u
+out
+s
+e
+e
+drop keypad
+get ink
+examine ink
+cap drill
+
+t
+insert tweezers
+grip lead
+pull lead
+drop drill
+drop ink
+get keypad
+w
+u
+u
+e
+e
+in
+lubricate button
+u
+out
+w
+w
+w
+w
+u
+e
+e
+examine aerial
+insert tweezers
+read paper
+w
+w
+w
+examine clock
+insert plug
+type 0104
+e
+d
+e
+e
+e
+e
+in
+d
+out
+w
+w
+d
+d
+w
+n
+in
+lubricate button
+d
+
+69
+out
+u
+d
+lubricate button
+out
+w
+w
+n
+w
+in
+d
+d
+lubricate button
+d
+out
+n

@@ -1,0 +1,306 @@
+# Madcap Manor (Gilsoft); solution CASA 8298, walkthrough by Dorothy Millard
+
+get alarm
+set alarm
+get novel
+read novel
+# key press
+
+# key press
+
+get up
+look mirror
+n
+get clothes
+wear clothes
+s
+e
+# key press
+
+# key press
+
+# key press
+
+e
+n
+e
+n
+get coin
+s
+w
+w
+w
+w
+s
+w
+w
+get rest
+e
+e
+s
+d
+d
+s
+get bottle
+e
+get newspaper
+read newspaper
+drop newspaper
+get cue
+w
+n
+u
+s
+s
+s
+e
+e
+drop coin
+w
+w
+w
+play piano
+n
+get chalk
+s
+e
+e
+e
+chalk cue
+drop chalk
+get coin
+insert coin
+pot red
+pot black
+n
+n
+get key
+s
+s
+w
+w
+drop cue
+n
+w
+unlock door
+w
+get knife
+e
+e
+e
+e
+s
+s
+push bell
+help crumble
+crumble help
+give knife
+get can
+s
+w
+drop can
+get cue
+u
+u
+w
+s
+unlock door
+e
+push bell
+mary help
+give cue
+get clips
+wear clips
+w
+n
+e
+d
+d
+n
+e
+e
+s
+s
+e
+e
+u
+u
+w
+look window
+get mirror
+e
+d
+d
+w
+w
+s
+w
+u
+u
+w
+w
+s
+push bell
+sophie help
+give rest
+get tin
+n
+e
+e
+d
+d
+drop tin
+n
+n
+e
+n
+unlock door
+drop key
+n
+e
+e
+s
+e
+e
+e
+s
+get bicycle
+n
+e
+s
+w
+d
+w
+w
+w
+w
+n
+open door
+drop bicycle
+drop mirror
+get axe
+s
+s
+board boat
+untie boat
+n
+w
+s
+push bell
+indian help
+give axe
+get corkscrew
+n
+w
+w
+n
+w
+w
+s
+e
+s
+s
+s
+e
+s
+push bell
+fleet help
+give corkscrew
+get whistle
+s
+w
+w
+w
+get can
+get tin
+open can
+blow whistle
+feed dog
+drop can
+get bear
+drop whistle
+e
+e
+e
+get book
+w
+w
+w
+s
+read plaque
+d
+e
+e
+n
+e
+e
+e
+e
+n
+read inscription
+translate inscription
+s
+s
+push bell
+vicar help
+s
+pull rope
+pull other
+n
+n
+w
+w
+w
+w
+n
+w
+w
+s
+s
+w
+s
+w
+n
+push bell
+sparrow help
+give tin
+get shotgun
+s
+e
+e
+e
+e
+drop book
+push bell
+maurice help
+w
+w
+w
+n
+n
+e
+get key
+w
+n
+u
+n
+n
+u
+unlock door
+get cartridge
+load gun
+d
+s
+s
+d
+s
+e
+n
+e
+e
+s
+e
+e
+shoot nest
+get ring
+w

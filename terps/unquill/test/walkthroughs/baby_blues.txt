@@ -1,0 +1,104 @@
+# Baby Blues (Damian Steele)
+# CASA solution 8644 by Dorothy Millard
+# two keys at the title pages
+
+
+examine sofa
+lift cushions
+look
+get keys
+examine table
+get leaflet
+read leaflet
+examine telephone
+dial hospital
+drop leaflet
+s
+examine hooks
+get garage
+examine garage
+e
+n
+n
+get formula
+examine formula
+examine sink
+open cupboard
+get funnel
+examine funnel
+examine window
+get torch
+examine torch
+n
+unlock door
+drop garage
+n
+examine jeep
+in jeep
+drive jeep
+out
+open cupboard
+insert funnel
+get can
+pour petrol
+open cupboard
+examine box
+open box
+get screwdriver
+examine screwdriver
+get batteries
+open cupboard
+get ladder
+examine ladder
+open cupboard
+examine cleaner
+examine pipe
+insert screwdriver
+open double
+s
+s
+u
+u
+# key press
+
+torch on
+# key press
+
+examine junk
+get suitcase
+examine suitcase
+d
+# key press
+
+drop ladder
+drop torch
+e
+examine wardrobe
+open wardrobe
+examine bed
+examine furniture
+loin cot
+get clothes
+w
+s
+examine mirror
+open cabinet
+get bottles
+examine loo
+n
+w
+open wardrobe
+get night
+examine night
+open chest
+get notes
+examine wife
+hug wife
+kiss wife
+get wife
+# key press
+
+drive jeep
+# key presses through the ending
+
+

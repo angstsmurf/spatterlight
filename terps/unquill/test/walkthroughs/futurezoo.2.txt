@@ -1,0 +1,497 @@
+# Futurezoo part 2 (CASA 956, solution 22793 by boldir)
+# key press on the title picture
+
+dran
+n
+e
+e
+e
+get torch
+w
+n
+n
+w
+d
+torch on
+n
+n
+get pass
+u
+drop torch
+n
+n
+e
+e
+get 10cr
+n
+w
+w
+w
+get hammer
+n
+w
+get lling
+e
+s
+wear pass
+s
+e
+e
+s
+e
+n
+e
+drop pass
+get sheydra
+w
+s
+w
+w
+w
+s
+s
+s
+drop 10cr
+drop lling
+drop sheydra
+w
+break glass
+l
+e
+drop hammer
+n
+n
+n
+e
+e
+n
+e
+s
+e
+s
+s
+get horns
+i
+n
+n
+w
+w
+w
+s
+w
+w
+s
+s
+s
+e
+n
+e
+e
+s
+n
+e
+get screwdriver
+s
+n
+s
+s
+w
+n
+n
+n
+s
+e
+e
+e
+n
+get vial
+s
+s
+w
+w
+w
+w
+s
+e
+e
+n
+w
+s
+n
+s
+w
+s
+s
+w
+w
+w
+drop screwdriver
+drop horns
+get lling
+get sheydra
+n
+get torch
+w
+d
+n
+n
+u
+w
+w
+w
+w
+open vial
+swallow pill
+w
+swallow pill
+n
+swallow pill
+drop sheydra
+n
+swallow pill
+get trumpet
+s
+swallow pill
+s
+swallow pill
+e
+swallow pill
+e
+close vial
+e
+e
+e
+d
+s
+s
+u
+s
+e
+drop torch
+drop trumpet
+drop lling
+get screwdriver
+n
+n
+e
+s
+s
+n
+kill sular
+drop screwdriver
+w
+u
+get cutter
+d
+e
+s
+s
+e
+e
+get mask
+n
+e
+n
+w
+n
+n
+e
+give vial
+w
+w
+w
+s
+w
+w
+n
+w
+w
+s
+n
+e
+e
+s
+s
+s
+s
+drop mask
+drop cutter
+get trumpet
+get 10cr
+e
+e
+e
+e
+insert 10cr
+get oil
+w
+n
+wear gloves
+get spanner
+n
+e
+blow trumpet
+search junkyard
+get head
+w
+w
+s
+w
+drop trumpet
+get cutter
+w
+press button
+e
+e
+n
+e
+n
+n
+cutter on
+cut plate
+l
+cutter off
+drop cutter
+d
+s
+press 14
+press 6
+press 11
+press 18
+d
+w
+w
+u
+n
+u
+s
+w
+press button
+e
+e
+n
+e
+n
+n
+d
+s
+press 14
+press 6
+press 11
+press 18
+d
+w
+w
+u
+n
+u
+s
+w
+press button
+e
+e
+n
+e
+n
+n
+d
+s
+press 14
+press 6
+press 11
+press 18
+d
+w
+n
+build robot
+drop spanner
+drop gloves
+oil robot
+drop oil
+get robot
+e
+open aquarium
+l
+get tentrax
+w
+s
+w
+w
+drop robot
+get triangle
+e
+u
+n
+u
+s
+get spade
+get horns
+n
+n
+n
+n
+wear horns
+d
+e
+dig
+get disc
+drop spade
+n
+w
+n
+u
+e
+s
+w
+w
+s
+s
+s
+drop disc
+get torch
+e
+n
+d
+get cube
+n
+n
+u
+drop torch
+n
+n
+e
+e
+n
+e
+e
+e
+n
+s
+e
+s
+w
+insert triangle
+n
+w
+w
+w
+w
+w
+s
+get recorder
+insert cube
+n
+n
+n
+d
+drop tentrax
+e
+get belt
+w
+s
+u
+s
+s
+e
+e
+s
+e
+e
+n
+w
+n
+s
+w
+w
+w
+d
+s
+e
+e
+n
+e
+get robe
+w
+s
+press play
+s
+w
+w
+n
+u
+e
+s
+w
+w
+s
+s
+s
+drop horns
+press q
+drop recorder
+wear belt
+get lling
+n
+get torch
+w
+d
+get bottle
+u
+s
+e
+drop torch
+drop lling
+get disc
+get mask
+n
+n
+n
+e
+e
+n
+e
+e
+e
+n
+s
+e
+s
+e
+insert disc
+d
+w
+u
+u
+e
+d
+n
+wear robe
+wear mask
+u
+e
+throw water
+n
+get sword
+s
+w
+d
+s
+u
+w
+d
+d
+e
+u
+e
+w
+n
+w
+n
+s
+w
+n
+n
+n
+kill grakta
+w
+get seal

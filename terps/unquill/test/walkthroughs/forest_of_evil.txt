@@ -1,0 +1,355 @@
+# Forest of Evil - CASA solution 21563 by Alex Dijkstra (ZX Spectrum)
+# games/solutions/casa/5410_Forest_of_Evil/Solution_21563_Forest_of_Evil_walkthrough_zx_spectrum.txt
+# blank lines are key presses
+
+
+i
+s
+get wand
+wave wand
+
+s
+e
+e
+get fish
+w
+s
+s
+kiss toad
+w
+s
+w
+move leaves
+get rope
+s
+s
+get ball
+get quill
+get noseclip
+wear noseclip
+read label
+pull lever
+drop noseclip
+e
+n
+n
+e
+examine mud
+get telescope
+s
+s
+s
+s
+w
+blow button
+get key
+e
+s
+s
+w
+clap
+e
+e
+e
+e
+look telescope
+drop telescope
+w
+w
+w
+s
+s
+w
+w
+get rod
+e
+e
+n
+n
+n
+n
+e
+e
+e
+e
+open chest
+examine lid
+w
+drop rod
+w
+w
+w
+s
+s
+s
+s
+e
+e
+e
+unlock cupboard
+drop key
+get flute
+w
+w
+s
+s
+e
+feed cat
+e
+e
+n
+examine flagstones
+pull ring
+n
+get boots
+s
+u
+s
+e
+drop rope
+play flute
+up rope
+d
+drop flute
+e
+e
+e
+w
+w
+d
+n
+e
+get shield
+n
+pull lever
+e
+n
+n
+e
+s
+s
+s
+s
+s
+s
+s
+s
+e
+s
+s
+w
+drop sandals
+wear boots
+w
+w
+drop shield
+w
+get nina
+e
+e
+e
+drop boots
+get sandals
+wear sandals
+e
+e
+e
+e
+n
+pull ring
+n
+e
+e
+e
+e
+e
+n
+n
+e
+examine moss
+wait
+summ
+n
+w
+w
+w
+w
+n
+move boulder
+examine water
+examine water
+s
+w
+d
+n
+e
+n
+pull lever
+e
+n
+n
+e
+s
+s
+s
+s
+s
+s
+s
+s
+e
+s
+s
+e
+e
+e
+e
+e
+e
+n
+e
+n
+n
+examine grass
+e
+s
+s
+s
+s
+examine hand
+shake hand
+s
+w
+w
+geronimo
+examine god
+push tong
+e
+e
+e
+e
+e
+n
+# wait until the guard walks in
+wait
+wait
+wait
+wait
+wait
+wait
+kick guard
+get knife
+s
+w
+s
+dig
+w
+w
+dive
+u
+u
+n
+get bucket
+n
+w
+examine fire
+examine ashes
+get diamond
+w
+w
+w
+w
+w
+w
+w
+pray
+e
+e
+e
+u
+turn seat
+sit
+d
+w
+w
+s
+s
+swim river
+fill bucket
+s
+examine nest
+put ball
+s
+w
+examine sunflower
+get seeds
+water plant
+drop bucket
+examine pod
+open pod
+e
+e
+drop seeds
+catch bird
+examine bird
+e
+e
+s
+s
+s
+s
+n
+n
+n
+u
+u
+egg
+n
+n
+e
+u
+put quill
+d
+w
+s
+s
+e
+examine rubble
+pull legs
+examine body
+get card
+examine card
+w
+w
+w
+w
+read notice
+knock
+u
+say 0099
+u
+examine dressing
+get bottle
+d
+d
+e
+e
+e
+e
+s
+s
+e
+s
+u
+n
+put diamond
+s
+s
+s
+uncork bottle
+s
+s
+# key press for the ending
+
+
+

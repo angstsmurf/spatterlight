@@ -1,0 +1,71 @@
+# Easy Peasy Adventure (A. Bogue, Hometown Software, 1985)
+# From the CASA solution 13807 (Easy Peasy; no author named), followed as written.
+# key presses: loading picture, title page, then the introduction
+
+
+
+exam bag
+# key press
+
+get stereo
+exam homework
+do homework
+s
+w
+get trumpet
+e
+s
+exam trunk
+exam knickers
+get key
+n
+d
+d
+n
+e
+unlock car
+# key press
+
+get wallet
+w
+s
+give wallet
+n
+n
+s
+s
+give ice
+u
+u
+s
+open chest
+# key press
+
+get mousetrap
+n
+d
+d
+n
+e
+drop mousetrap
+# key press
+
+get rat
+exam shelf
+# key press
+
+get torch
+exam torch
+w
+s
+s
+give rat
+w
+open stereo
+get batteries
+s
+exam bowl
+exam toenails
+blow trumpet
+# key press at the end
+

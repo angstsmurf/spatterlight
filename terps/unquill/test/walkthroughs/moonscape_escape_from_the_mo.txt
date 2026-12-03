@@ -1,0 +1,133 @@
+# Moonscape - Escape from the Moon (ZX). From CASA solution 1729 (Terri Sheehan).
+# Added: GO PANEL/GO METAL where the game wants them; blank lines are the
+# game's "press any key" pauses (the first one is the title page).
+# key: title page
+
+
+inventory
+e
+e
+open wooden
+go wooden
+take fuel
+take knife
+go wooden
+w
+w
+w
+n
+w
+examine quarters
+cut mattress
+# key press
+
+examine mattress
+take brass
+e
+s
+w
+n
+unlock filing
+examine filing
+# key press
+
+take card
+take yellow
+examine card
+read yellow
+s
+e
+e
+e
+s
+laic
+go panel
+examine lab
+w
+s
+w
+w
+take jacket
+examine jacket
+take steel
+take food
+e
+e
+n
+n
+examine computer
+switch on computer
+s
+e
+go panel
+n
+w
+w
+w
+unlock steel
+go steel
+examine desk
+take glass
+examine glass
+go steel
+e
+e
+e
+e
+insert card
+go metal
+# key press
+
+unlock crystal
+examine crystal
+take disc
+examine control
+press red
+examine vdu
+type blue
+examine vdu
+go metal
+take card
+w
+s
+go panel
+w
+s
+w
+kcba
+go panel
+insert fuel
+insert card
+enter buggy
+examine controls
+insert disc
+press green
+# key press
+
+n
+n
+up
+n
+w
+se
+e
+down
+down
+up
+w
+s
+s
+up
+n
+n
+look
+open hatch
+go hatch
+take security
+h0me
+go door
+h0me
+look
+sit down
+insert security
+press ignition

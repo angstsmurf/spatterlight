@@ -1,0 +1,184 @@
+# Soap Land (Zodiac 1987). Solutions: CASA 3432, 10545 (part order) and 10024 (Terri Sheehan).
+# Part 2 (86 points). Empty lines are key presses.
+# LOAD takes the position saved by the previous script. Waits in the hotel until night opens the side door.
+
+
+
+
+load
+
+
+w
+open matchbox
+
+
+
+on torch
+
+n
+
+
+search tools
+look
+get sledgehammer
+s
+e
+enter box
+
+
+smash blaster
+
+
+get medal
+drop sledgehammer
+insert card
+type 64731
+
+get card
+
+insert card
+type 62189
+
+
+get card
+
+get slip
+out
+w
+n
+read sign
+
+dig
+look
+get certificate
+examine certificate
+n
+off torch
+n
+w
+
+
+
+examine trunk
+look
+get bottle
+examine bottle
+e
+s
+s
+nw
+talk to patrick
+give slip
+
+press button
+
+out
+examine desk
+read sign
+kneel
+
+drop slip
+se
+n
+n
+
+n
+give medal
+
+drop slip
+enter hotel
+
+talk to larry
+examine door
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+on torch
+
+enter door
+
+
+look
+use bottle
+get instruments
+i
+w
+s
+s
+s
+s
+s
+pull lever
+enter gate
+pull rope
+
+
+
+
+
+examine windows
+look
+get hat
+wear hat
+out
+e
+e
+i
+score
+e
+y
+
+

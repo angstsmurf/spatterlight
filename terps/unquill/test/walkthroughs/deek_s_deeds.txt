@@ -1,0 +1,223 @@
+# Deek's Deeds (J. McHale / Jason McHale). CASA solution 7077 (game 2687), walkthrough by Dorothy Millard.
+# Not all key waits print a prompt: each empty line marked "key press" answers one.
+b
+# the five items: bowler hat, riot gun, drum machine, portable phone, teleport
+# key press after "b"
+
+# key press after ""
+
+1
+# key press after "1"
+
+2
+# key press after "2"
+
+4
+# key press after "4"
+
+6
+# key press after "6"
+
+9
+# key press after "9"
+
+se
+e
+examine gallows
+examine man
+examine bowler
+throw bowler
+# key press after "throw bowler"
+
+examine fudgebow
+talk fudgebow
+examine gun
+examine drum
+examine phone
+examine teleport
+say teleport
+# key press after "say teleport"
+
+say teleport
+# key press after "say teleport"
+
+drop teleport
+s
+examine blanket
+d
+get zx prism
+examine zx
+u
+get blanket
+examine blanket
+examine stone
+ne
+d
+n
+d
+examine bridge
+examine keystone
+get key
+examine key
+u
+s
+wait
+swim canal
+# key press after "swim canal"
+
+u
+ne
+examine tom
+talk tom
+s
+wait
+wait
+w
+d
+e
+s
+w
+s
+# key press after "s"
+
+s
+# key press after "s"
+
+give drum
+examine photo
+n
+# key press after "n"
+
+e
+se
+# key press after "se"
+
+examine clyve
+talk clyve
+e
+ne
+get crowbar
+examine crowbar
+n
+give photo
+examine mario
+talk mario
+n
+e
+examine yard
+d
+n
+ne
+get stethoscope
+examine stethoscope
+sw
+w
+# key press after "w"
+
+w
+u
+w
+d
+e
+s
+se
+e
+e
+read sign
+w
+w
+s
+examine yuppie
+talk yuppie
+dial 174
+drop phone
+d
+sw
+read sign
+nobby clarke
+# key press after "nobby clarke"
+
+get cassette
+n
+e
+examine battmobeyal
+nw
+examine door
+w
+drop zx prism
+w
+examine safe
+insert key
+turn key
+wear stethoscope
+turn combination
+open safe
+# key press after "open safe"
+
+drop stethoscope
+press button
+# key press after "press button"
+
+e
+e
+u
+ne
+e
+e
+n
+examine hermit
+n
+nw
+# key press after "nw"
+
+fire gun
+read sign
+n
+get camcorder
+examine camcorder
+insert cassette
+s
+se
+s
+n
+w
+nw
+sw
+w
+examine toilet
+use toilet
+examine girl
+kiss girl
+# key press after "kiss girl"
+
+se
+ne
+u
+u
+wear blanket
+e
+e
+examine hole
+w
+w
+d
+d
+sw
+nw
+use loo
+kiss girl
+# key press after "kiss girl"
+
+e
+ne
+se
+e
+s
+w
+w
+sw
+d
+s
+
+# key press after the ending
+

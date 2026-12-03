@@ -14,7 +14,7 @@
 
 #define FORMAT quill
 #define HOME_PAGE "http://ifarchive.org/if-archive/programming/quill/"
-#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx"
+#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx,.mgt"
 #define NO_METADATA
 #define NO_COVER
 
@@ -242,6 +242,14 @@ static int tzx_is_quill(const unsigned char *sf, int32 extent)
                 pos += 20 + l;
             }
             continue;
+        case 0x12: pos += 4;                       continue;
+        case 0x13: if (pos < extent) pos += 1 + 2 * sf[pos]; continue;
+        case 0x14: /* Pure Data Block */
+            if (pos + 10 > extent) return 0;
+            dlen = sf[pos+7] | (sf[pos+8] << 8) | (sf[pos+9] << 16);
+            data = sf + pos + 10;
+            pos += 10 + dlen;
+            break;
         default: return 0;
         }
 
@@ -258,6 +266,43 @@ static int tzx_is_quill(const unsigned char *sf, int32 extent)
         }
     }
     return 0;
+}
+
+/* An MGT (+D) disk image: Zenobi's Quill games are on them as 48K snapshots.
+ * The directory is the first four tracks of side 0, two 256-byte entries to a
+ * sector; the image holds the two sides' tracks of ten sectors in turn. A
+ * file's sectors each end with the track (bit 7: side 1) and sector of the
+ * next. */
+static int mgt_is_quill(const unsigned char *sf)
+{
+    unsigned char *img;
+    int n, found = 0;
+
+    if ((img = malloc(49152)) == NULL) return 0;
+    for (n = 0; n < 80 && !found; n++) {
+        const unsigned char *e = sf + (n / 20) * 10240 + (n % 20) * 256;
+        int track = e[13], sector = e[14], count = e[11] << 8 | e[12];
+        int32 at = 0;
+
+        if ((e[0] & 0x3F) != 5)     /* a 48K snapshot */
+            continue;
+        for (; count && at < 49152; count--) {
+            const unsigned char *s;
+            int32 take = 49152 - at < 510 ? 49152 - at : 510;
+
+            if ((track & 0x7F) >= 80 || sector < 1 || sector > 10)
+                break;
+            s = sf + ((track & 0x7F) * 2 + (track >> 7)) * 5120
+                + (sector - 1) * 512;
+            memcpy(img + at, s, take);
+            at += take;
+            track = s[510];
+            sector = s[511];
+        }
+        found = at == 49152 && z80_image_is_quill(img, at);
+    }
+    free(img);
+    return found;
 }
 
 /* Unpacking a C64 program runs its unpacker on an emulated 6502, which can
@@ -326,6 +371,10 @@ static int32 claim_story_file(void *storyvp, int32 extent)
      if (extent >= 10 && !memcmp(zxmemory, "ZXTape!\x1a", 8))
          return tzx_is_quill((const unsigned char *)zxmemory, extent)
                 ? VALID_STORY_FILE_RV : INVALID_STORY_FILE_RV;
+
+     if (extent == 819200 &&
+	 mgt_is_quill((const unsigned char *)zxmemory))
+	 return VALID_STORY_FILE_RV;
 
      /* A C64 .t64 tape or .d64 disk holds a crunched program; the Quill
       * database only appears once it is unpacked. */

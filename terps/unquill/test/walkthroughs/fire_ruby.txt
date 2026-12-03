@@ -1,0 +1,548 @@
+# The Fire Ruby (Spectrum) -- from CASA 1118, solution 1515 (Terri Sheehan).
+# Empty lines are key presses (title screens, "press a key" pauses, and the
+# closing screens); LIND/LIN are the game's own "look behind/in" verbs.
+# Departures from the published solution:
+#  - N before PUSH RAFT / TAKE BRANCH shuffled to match where the objects lie.
+#  - Things are dropped before diving (the dive needs empty hands).
+#  - TAKE TORCH is done one room earlier, where the torch actually is.
+#  - TAKE GLOVES, WEAR GLOVES after DROP ALL on the ledge (they must be worn
+#    to hold the ruby).
+#  - One extra W on the way out of the cave.
+
+
+inventory
+lund seat
+take coin
+examine boat
+wait
+wait
+
+take bottle
+examine bottle
+row to shore
+
+s
+search library
+
+examine photocopier
+lind sign
+take screwdriver
+fix plug
+
+drop screwdriver
+n
+se
+examine counter
+
+borrow tweezers
+
+insert tweezers
+
+drop tweezers
+nw
+s
+examine map
+
+copy map
+
+examine map
+n
+e
+talk to man
+show bottle
+
+w
+n
+examine sign
+
+talk youth
+buy kit
+
+take rope
+take knife
+examine knife
+s
+ne
+e
+enter
+talk to lady
+examine cabinet
+show map
+
+open cabinet
+
+lin cabinet
+take torch
+
+
+
+e
+
+examine tripwire
+search brush
+search brush
+search brush
+
+take lens
+examine lens
+focus sun
+
+put lens
+e
+examine trees
+break branch
+
+take branch
+examine branch
+examine leaf
+down
+search wall
+
+dig
+
+take cutters
+examine cutters
+push button
+
+w
+light torch
+examine spikes
+e
+look up
+
+hook ladder
+
+examine ladder
+take rung
+
+climb ladder
+
+s
+extinguish torch
+search forest
+examine stumps
+turn stump
+
+take axe
+chop stump
+
+drop axe
+take tab
+examine tab
+s
+w
+talk to cobbler
+e
+e
+talk to locksmith
+
+w
+s
+pull lever
+
+w
+search path
+take soap
+examine soap
+take seed
+examine seed
+cross brook
+
+examine timber
+lift timber
+
+swallow tab
+
+lift timber
+
+
+take gloves
+examine gloves
+wear gloves
+cross brook
+
+e
+lind store
+take wheelbarrow
+examine chains
+n
+n
+take cutters
+s
+s
+cut chains
+
+drop cutters
+take wheelbarrow
+
+enter door
+take dynamite
+examine dynamite
+out
+n
+n
+put dynamite
+put logs in wheelbarrow
+
+take rope
+n
+n
+make raft
+
+s
+s
+take branch
+take knife
+take torch
+take map
+take dynamite
+n
+n
+drop branch
+drop seed
+s
+down ladder
+w
+light torch
+w
+take detonator
+examine detonator
+e
+e
+take rung
+examine rung
+climb ladder
+extinguish torch
+drop torch
+n
+take branch
+push raft
+
+board raft
+
+examine raft
+paddle n
+drop rung
+examine bank
+examine stones
+
+sharpen knife
+
+n
+examine wall
+put dynamite
+press plunger
+
+search rubble
+search rubble
+search rubble
+take tin
+examine tin
+n
+examine plate
+examine slot
+roll tin
+
+w
+take card
+examine card
+e
+insert card
+
+drop card
+e
+e
+w
+s
+examine man
+talk to man
+pick leaf
+
+take leaf
+give leaf
+
+make copy
+
+s
+s
+e
+examine guard
+talk to guard
+
+w
+n
+n
+n
+w
+take card
+down
+drop card
+hook tin
+
+take branch
+s
+s
+take rung
+board raft
+
+paddle s
+drop tin
+drop branch
+drop soap
+drop knife
+drop map
+board raft
+
+dive
+
+take cleaner
+up
+paddle s
+examine cleaner
+drop cleaner
+board raft
+
+dive
+
+nw
+take jetpack
+up
+paddle s
+drop rung
+examine jetpack
+wear jetpack
+take soap
+take branch
+s
+s
+s
+e
+give branch
+
+make key
+
+take key
+examine key
+w
+n
+n
+take torch
+n
+take knife
+take cleaner
+take seed
+take map
+take rung
+board raft
+
+paddle n
+drop rung
+n
+n
+take card
+insert card
+
+drop card
+e
+e
+unlock door
+
+enter
+move settee
+
+take biscuit
+examine biscuit
+lind door
+
+take rope
+n
+examine closet
+e
+examine bath
+examine tap
+
+turn tap
+
+insert cleaner
+
+drop cleaner
+take florin
+examine florin
+w
+s
+out
+w
+s
+s
+s
+e
+give florin
+
+e
+e
+plant seed
+
+tie rope
+
+down rope
+w
+examine elder
+talk to elder
+
+show map
+
+drop map
+w
+s
+in
+light torch
+e
+pull rip
+
+search ledge
+take disc
+
+cut string
+
+drop knife
+take disc
+examine disc
+examine wheel
+drop all
+turn wheel
+
+take torch
+take biscuit
+take disc
+take gloves
+wear gloves
+jump down
+e
+examine walls
+
+lin niche
+take crowbar
+e
+w
+w
+w
+out
+extinguish torch
+n
+e
+e
+climb rope
+w
+w
+w
+n
+n
+n
+e
+enter
+n
+pry closet
+lin closet
+drop crowbar
+take boots
+examine boots
+s
+out
+w
+w
+take card
+down
+drop card
+s
+s
+take rung
+board raft
+
+paddle s
+drop rung
+take tin
+s
+s
+s
+examine beggar
+talk to beggar
+give tin
+
+w
+fix boots
+
+1783
+
+e
+n
+n
+n
+take rung
+board raft
+
+paddle n
+drop rung
+n
+n
+take card
+insert card
+
+drop card
+e
+s
+s
+s
+e
+e
+e
+down rope
+w
+w
+s
+in
+light torch
+e
+e
+e
+wear boots
+s
+
+s
+down
+w
+examine alsatian
+give biscuit
+
+w
+examine chest
+examine indentation
+place disc in indentation
+
+lin chest
+
+examine ruby
+take ruby
+e
+e
+up
+n
+n
+w
+w
+w
+out
+n
+extinguish torch
+e
+e
+climb rope
+w
+w
+w
+n
+n
+n
+e
+enter
+talk to elder
+give ruby

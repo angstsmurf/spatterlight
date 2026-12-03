@@ -1,0 +1,114 @@
+# Operation Berlin, part 1. From CASA solution 1931 (Terri Sheehan).
+# key presses: title and introduction
+
+
+hijl
+# three key presses: briefing
+
+
+
+take newspaper
+read newspaper
+search suit
+examine passport
+open wallet
+examine suit
+search pocket
+examine keyring
+south
+east
+east
+south
+# two key presses: at the desk
+
+
+show passport
+north
+west
+north
+enter booth
+open diary
+telephone jenson
+637 2323
+south
+south
+east
+north
+show credit card
+approach teller
+south
+west
+south
+west
+join queue
+wait
+wait
+# key press: front of the queue
+
+enter carriage
+# key press: in the cab
+
+say dacre street
+give money
+leave cab
+# key press: out of the cab
+
+enter block
+press button
+enter lift
+examine panel
+say 2
+leave lift
+north
+east
+north
+unlock drawer
+open drawer
+take yale key
+unlock filing cabinet
+open filing cabinet
+drop yale key
+take file
+examine file
+unlock other drawer
+open other drawer
+drop keyring
+take lighter
+examine lighter
+drop diary
+take bible
+examine bible
+south
+open drawer
+drop passport
+drop change
+drop wallet
+west
+north
+north
+up
+east
+east
+south
+# four key presses: the briefing
+
+
+
+
+read catalogue
+# key press: the catalogue list
+
+1
+2
+3
+5
+6
+7
+8
+9
+10
+11
+12
+
+
+

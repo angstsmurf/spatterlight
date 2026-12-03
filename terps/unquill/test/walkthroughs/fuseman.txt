@@ -1,0 +1,211 @@
+# Fuseman (CASA 1121, solution 1519 by Terri Sheehan)
+# three empty lines: two title pages; the .z80 snapshot waits once more (harmless on the .tzx)
+
+
+
+i
+examine blanket
+take match
+examine washstand
+light match
+light gas
+up
+s
+s
+down
+w
+take lamp
+take suit
+examine suit
+wear suit
+rub lamp
+read message
+examine crypt
+take lens
+examine lens
+w
+read inscription
+examine mummy
+take key
+n
+w
+up
+n
+n
+enter vault
+light lamp
+open safe
+drop key
+take wand
+take codebook
+w
+off lamp
+read codebook
+s
+s
+down
+e
+s
+e
+read message
+w
+n
+w
+up
+n
+n
+n
+down
+examine cellar
+drop codebook
+take can
+d
+up
+up
+s
+drop lamp
+drop wand
+drop can
+w
+alpha alpha
+take mop
+alpha alpha
+e
+n
+w
+use mop
+take oars
+use mop
+s
+drop mop
+s
+e
+examine boat
+take boat
+row boat
+n
+n
+n
+n
+up
+up
+fit lens
+enter room
+take orb
+leave room
+take wood
+w
+s
+row boat
+w
+n
+drop orb
+drop wood
+n
+down
+down
+row boat
+examine water
+take pawn
+row west
+drop oars
+drop boat
+up
+up
+s
+n
+e
+w
+s
+drop pawn
+take mop
+take wood
+n
+w
+use mop
+make ladder
+take ladder
+use mop
+s
+drop mop
+take wand
+take orb
+wave wand
+take can
+n
+e
+climb ladder
+examine mirror
+enter mirror
+take sword
+examine sword
+enter door
+examine dressing table
+take hairpin
+enter door
+enter mirror
+e
+s
+pick lock
+push button
+oil button
+n
+up
+e
+down
+examine dragon
+kill dragon
+take fuse
+up
+alpha alpha
+w
+push button
+n
+n
+w
+climb ladder
+w
+s
+drop ladder
+drop can
+drop hairpin
+take chip
+take pawn
+s
+s
+down
+e
+s
+enter case
+speak to humanoid
+caissa
+s
+alpha alpha
+w
+move case
+take saddle
+examine saddle
+e
+e
+examine table
+w
+alpha alpha
+n
+e
+examine beast
+fly beast
+enter cave
+speak to queen
+drop pawn
+speak to queen
+leave cave
+fly up
+speak to wizard
+fly down
+drop saddle
+w
+n
+be damned
+fit chip
+fit fuse
+take aid

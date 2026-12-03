@@ -1,0 +1,38 @@
+# Behind Closed Doors 2: The Sequel (Zenobi). From the CASA solution 8042
+# (FAQ/Walkthrough by Tom Hayes), checked against solution 48 (Vaxalon).
+# Empty lines are key presses: the game waits for a key (silently)
+# between the paragraphs of its longer messages.
+
+
+
+
+
+examine boots
+get lace
+examine door
+examine note
+pull dagger
+
+
+examine garden
+examine rhubarb
+cut rhubarb
+
+
+get handle
+tie dagger
+look up
+cut string
+
+get key
+drop ball
+
+
+
+unlock door
+
+
+
+
+
+

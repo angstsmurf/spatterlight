@@ -1,0 +1,691 @@
+# The Mummy's Crypt - CASA solution 1373 by Doreen Bardon (hints: 1374)
+# Departures: look under table (not on); burst bag before pricking the bird; get mug before
+# crossing the chasm; extra x drapes up the drapes to find the key; several fetch trips for the
+# carry limit; the phial spills if carried over the wall; climb in/out of the trunk.
+# Empty lines are key presses for pauses (a spare one only costs a not-understood turn).
+# title key press:
+
+i
+x kerc
+read kerc
+
+x sign
+w
+w
+get bag
+w
+n
+talk man
+look behi cabi
+
+in
+look unde tabl
+
+get pin
+out
+s
+e
+e
+s
+s
+e
+drop all
+w
+n
+n
+w
+w
+n
+get ladd
+s
+e
+e
+s
+s
+e
+lean ladd
+get bag
+get pin
+clim ladd
+x bird
+blow bag
+pric bird
+burs bag
+
+pric bird
+
+x nest
+get flin
+x bran
+brea bran
+
+down ladd
+se
+talk boys
+talk boys
+talk boys
+
+get bat
+sear gras
+
+get spin
+nw
+w
+n
+n
+w
+w
+sear quar
+drop pin
+drop bag
+drop bran
+get pick
+n
+in
+x tabl
+
+get bott
+out
+s
+e
+e
+s
+s
+e
+se
+fill bott
+nw
+w
+n
+n
+w
+w
+pour wate
+dig grou
+
+drop bott
+
+e
+e
+s
+look behi tree
+
+get wine
+n
+w
+w
+drop all
+get key
+n
+in
+x wall
+x ches
+
+unlo ches
+
+look in ches
+
+get band
+out
+band foot
+
+foll man
+
+s
+get wine
+n
+give wine
+
+s
+e
+e
+s
+s
+e
+se
+wash band
+
+wear band
+nw
+w
+n
+n
+w
+w
+get glas
+e
+e
+s
+s
+e
+exam logs
+
+cut cord
+
+get cord
+w
+n
+n
+w
+w
+drop glas
+n
+in
+get mug
+out
+get rope
+tie cord
+
+thro rope
+
+cros chas
+
+i
+get lamp
+sear ledg
+
+scoo ston
+
+cros chas
+
+pull rope
+
+s
+get flin
+
+stri flin
+
+s
+sear cave
+
+get mall
+
+n
+drop mall
+drop rope
+drop spik
+put mug
+
+put lamp
+e
+e
+s
+s
+e
+get ladd
+w
+n
+n
+w
+w
+get lamp
+s
+lean ladd
+clim ladd
+exam nich
+
+get cutt
+
+clim ladd
+exam cutt
+
+clos cutt
+
+get cutt
+
+down ladd
+n
+e
+e
+e
+u
+cut wire
+
+drop cutt
+i
+d
+w
+w
+w
+band hand
+
+get glas
+get bran
+e
+e
+e
+u
+u
+focu sun
+
+e
+x hive
+
+inse bran
+
+inse hand
+
+
+get hone
+e
+x pit
+
+drop hone
+drop glas
+put lamp
+
+w
+w
+d
+d
+w
+w
+w
+i
+get spik
+get mall
+get mug
+get bag
+get bat
+get spin
+i
+e
+e
+e
+u
+u
+e
+e
+drop all
+w
+w
+d
+get cutt
+d
+w
+w
+w
+get rope
+e
+e
+s
+s
+e
+get boot
+i
+w
+n
+n
+e
+u
+u
+e
+e
+drop all
+w
+w
+d
+d
+w
+s
+s
+e
+get logs
+w
+n
+n
+e
+u
+u
+e
+e
+thro logs
+
+get band
+wear band
+
+get boot
+wear boot
+get spik
+get mall
+inse spik
+
+get rope
+tie rope
+
+get glas
+get cutt
+get mug
+get bat
+i
+eat spin
+get spin
+eat spin
+
+get lamp
+get bag
+get hone
+i
+d rope
+
+drop mug
+
+get ston
+dig soil
+
+get grip
+get rope
+x slab
+
+inse ston
+
+ente open
+drop all
+
+out
+get logs
+ente open
+
+drop logs
+i
+get boot
+wear boot
+get band
+wear band
+
+get hone
+exam stat
+
+exam face
+
+exam eyes
+
+stic hone
+
+get rope
+get bat
+get glas
+e
+n
+exam bar
+
+exam pane
+
+e
+exam dot
+
+e
+exam disc
+
+n
+
+w
+
+w
+
+grab bar
+
+say klut
+
+e
+e
+n
+drop all
+
+s
+w
+w
+s
+w
+get logs
+e
+n
+e
+e
+n
+drop logs
+get rope
+make raft
+
+get bat
+get boot
+wear boot
+get band
+wear band
+
+get glas
+boar raft
+
+in
+
+talk hag
+
+drop glas
+remo band
+
+band hag
+
+give glas
+
+i
+out
+
+w
+sear unde
+
+get spri
+x spri
+
+w
+x wall
+
+remo boot
+
+peel adhe
+
+stic spri
+
+wear bing
+
+boun
+
+
+push rod
+
+sear grou
+
+boun
+
+
+get rod
+boun
+
+
+get phia
+x phia
+
+dip rod
+
+drop phia
+boun
+
+
+remo bing
+
+remo spri
+
+wear boot
+drop tele
+get tinf
+e
+e
+boar raft
+
+drop bat
+s
+w
+w
+s
+w
+get mall
+get bag
+get grip
+e
+n
+e
+i
+touc dot
+
+w
+s
+w
+get cutt
+e
+n
+e
+i
+s
+hit prop
+
+hit prop
+
+hit prop
+
+drop all
+
+get prop
+sw
+ram door
+
+ram door
+
+ram door
+
+ne
+repl prop
+
+get boot
+wear boot
+get tinf
+get bag
+get grip
+get cutt
+i
+sw
+e
+x dais
+
+x door
+
+x butt
+
+unsc casi
+
+x butt
+
+inse tinf
+
+e
+x coff
+
+x arm
+
+x wall
+
+x hole
+
+inse grip
+
+get clot
+
+drop grip
+clim coff
+
+x whee
+
+oil whee
+
+sque clot
+
+turn whee
+
+
+talk mumm
+
+
+s
+x font
+
+cove font
+
+x alta
+
+get tome
+e
+look up
+
+e
+drop tome
+
+e
+stan tome
+pull leve
+
+x hole
+
+sear ridg
+
+get chal
+x pane
+
+yawn
+
+w
+drop all
+
+put lamp
+
+x drap
+
+get cutt
+clim drap
+
+x drap
+
+get key
+cut wire
+
+down drap
+
+shak drap
+
+get key
+get lamp
+e
+s
+clim in
+
+kick bott
+
+d
+x stai
+
+oil key
+
+x door
+
+unlo door
+
+inse lamp
+
+get scis
+u
+clim out
+
+n
+w
+get chal
+n
+cut band
+
+give chal

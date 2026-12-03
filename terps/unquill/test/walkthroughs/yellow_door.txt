@@ -1,0 +1,251 @@
+# The Yellow Door -- CASA solution 6912 (Dorothy Millard)
+# Empty lines are key presses.
+
+
+open door
+
+enter chariot
+
+examine wall
+read word
+n
+get hail
+e
+hail caesar
+get amulet
+examine amulet
+hail montezuma
+get visor
+hail louis
+w
+drop hail
+s
+s
+examine crosses
+d
+examine pan
+e
+s
+e
+say arthur
+get sword
+examine blueprint
+w
+examine toolkit
+n
+u
+n
+e
+cut beam
+u
+examine sundial
+d
+get sunflowers
+shake sunflowers
+get marigolds
+cut beam
+s
+give marigolds
+to hope
+n
+get gloves
+wear gloves
+get container
+examine container
+s
+d
+s
+drop container
+drop sword
+drop amulet
+n
+u
+n
+w
+n
+get spring
+s
+w
+examine wall
+pull knob
+w
+pull lever
+push button
+s
+spring up
+examine et
+s
+get phone
+examine phone
+dial 42o1
+examine safe
+examine cards
+sw
+get base
+ne
+n
+n
+e
+e
+s
+feed hamster
+d
+e
+s
+drop wheel
+assemble moonbuggy
+e
+make rocket
+w
+n
+u
+e
+get sunglasses
+dial 999
+drop phone
+d
+w
+make chips
+get chips
+get fish
+u
+sw
+wear visor
+u
+give fish
+give chips
+get ray3
+n
+get box
+examine box
+e
+e
+drop box
+get ray1
+s
+get ray2
+drop visor
+drop gloves
+w
+sw
+wear sunglasses
+go razzle
+drop ray1
+drop ray2
+drop ray3
+get record
+up
+w
+drop record
+get ray4
+e
+s
+sw
+go razzle
+drop ray4
+u
+s
+d
+e
+s
+get amulet
+wear amulet
+get sword
+get moonbuggy
+e
+enter rocket
+count down
+blast off
+say ranul
+get moonbuggy
+n
+n
+leave moonbuggy
+n
+n
+say clavious
+d
+get badge
+wear badge
+go solar
+u
+n
+get diamond
+s
+w
+w
+get pickaxe
+e
+e
+e
+cut beam
+get rod
+u
+get star
+n
+drop sword
+go lunar
+n
+n
+say clavious
+get pendant
+give star
+s
+w
+get line
+e
+s
+s
+u
+n
+pass word
+give pendant
+cast line
+inventory
+drop rod
+drop line
+w
+d
+n
+n
+say clavious
+get ray8
+s
+e
+say tycho
+ne
+hit boulder
+get amethyst
+sw
+give amethyst
+get ray5
+ne
+nw
+give diamond
+get ray6
+se
+w
+drop ray5
+drop ray6
+drop ray7
+drop ray8
+d
+n
+n
+say clavious
+e
+e
+say cheese
+get god
+n
+drop pickaxe
+get ray5
+get ray6
+get ray7
+get ray8
+d
+go solar
+u
+s
+sw
+go razzle

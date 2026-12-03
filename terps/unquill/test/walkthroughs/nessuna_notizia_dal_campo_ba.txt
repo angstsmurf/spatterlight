@@ -1,0 +1,98 @@
+# Nessuna notizia dal campo base (Bonaventura Di Bello). From CASA solution 12523 (Clive Sullivan, C64 version).
+# key: title screen (Premi un tasto)
+
+# the Spectrum desert is laid out differently from the C64 one: own route to hammer, saw and truck
+ovest
+est
+sud
+prendi martello
+est
+nord
+est
+nord
+nord
+prendi seghetto
+sud
+nord
+entra camion
+prendi scalpello
+est
+prendi piccone
+ovest
+esci camion
+sud
+est
+prendi corda
+ovest
+se
+entra buca
+giu
+sposta pietra
+prendi fucile
+su
+su
+sud
+su
+su
+su
+posa seghetto
+posa scalpello
+posa piccone
+attraversa ponte
+est
+posa fucile
+posa martello
+posa corda
+ovest
+ovest
+prendi piccone
+prendi seghetto
+prendi scalpello
+est
+est
+prendi fucile
+prendi martello
+prendi corda
+su
+su
+ovest
+riparati sotto costone roccia
+urla
+su
+su
+esamina rovine
+lega corda
+alla colonna
+# Spectrum version: take hold of the rope before the ground gives way
+stringi corda
+aspetta
+lascia corda
+ovest
+nord
+est
+prendi bastone
+esamina tempio
+prendi catena
+ovest
+nord
+nord
+scendi burrone
+sud
+est
+est
+spara
+est
+esamina amico
+libera amico
+prendi amico
+ovest
+ovest
+ovest
+nord
+su
+sud
+sud
+sud
+est
+su
+su

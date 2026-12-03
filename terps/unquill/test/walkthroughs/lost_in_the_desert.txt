@@ -1,0 +1,208 @@
+# Lost in the Desert (ZX, Guild) -- CASA solution 24033 by boldir
+# three title page key presses
+
+
+
+search
+i
+remove suit
+drop suit
+get overall
+wear overall
+get bottle
+exam bottle
+get torch
+torch on
+w
+search
+get pistol
+e
+drop pistol
+e
+get machette
+get shovel
+w
+drop machette
+drop shovel
+e
+open box
+get screwdriver
+get jemmy
+w
+drop torch
+drink water
+get bowl
+s
+lever door
+drop jemmy
+drop screwdriver
+get mac
+n
+get shovel
+s
+s
+# key press after falling down the dune
+
+e
+w
+n
+w
+s
+drink water
+e
+dig sand
+drop shovel
+drop bowl
+drop mac
+e
+n
+n
+get duvet
+wear duvet
+s
+# key press
+
+e
+# key press
+
+remove duvet
+w
+n
+w
+s
+e
+get bowl
+drink water
+fill bottle
+drop bowl
+get shovel
+fill sand
+drop shovel
+e
+n
+n
+n
+get pistol
+get cartridge
+load pistol
+drop cartridge
+get machette
+s
+drink water
+s
+# key press
+
+e
+w
+n
+w
+s
+drop pistol
+s
+e
+cut scrub
+drop machette
+w
+n
+e
+e
+drink water
+n
+n
+get screwdriver
+get jemmy
+s
+# key press
+
+s
+wear duvet
+w
+n
+w
+# key press
+
+remove duvet
+s
+s
+e
+drop duvet
+get machette
+s
+s
+lever grate
+# key press
+
+drop jemmy
+unscrew bolt
+drop screwdriver
+get jewels
+u
+give jewels
+w
+get ewer
+drink water
+fill bottle
+drop ewer
+s
+get sheets
+cut sheets
+tie strips
+n
+e
+s
+u
+w
+stab man
+drop machette
+get key
+e
+n
+unlock door
+drop key
+s
+w
+get machette
+e
+d
+d
+d
+stab guard
+drop machette
+search
+get key
+unlock door
+s
+pour water
+# key press
+
+get boy
+n
+drop key
+tap on
+fill bottle
+tap off
+e
+d
+# key press
+
+get gold
+get money
+u
+s
+e
+drop gold
+get chicken
+eat chicken
+get gold
+w
+drink water
+u
+n
+n
+tie rope
+d
+n
+e
+n
+get pistol
+fire pistol

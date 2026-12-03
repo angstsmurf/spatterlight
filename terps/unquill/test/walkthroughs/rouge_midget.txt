@@ -1,0 +1,197 @@
+# Rouge Midget (Simon Avery). Solution: CASA 1378, Solution_7235_Rouge_Midget.txt, by Philip Reynolds.
+# key press
+
+# key press
+
+unplug scutter
+e
+s
+s
+e
+get trailer
+w
+s
+e
+examine trash
+get string
+w
+n
+n
+n
+n
+w
+press 1
+# key press
+
+out
+s
+s
+salute rimmer
+examine rimmer
+get coin
+n
+w
+examine bunk
+get book
+e
+s
+s
+w
+s
+s
+get boots
+n
+n
+e
+n
+w
+wear boots
+w
+n
+n
+get tool roll
+s
+s
+e
+e
+drop boots
+n
+e
+examine wardrobe
+get pizza
+give book to lister
+get lister
+w
+n
+w
+press 2
+# key press
+
+out
+s
+s
+# solution: give lister the tools (not understood as typed)
+give tools
+insert coin
+n
+n
+w
+press 1
+# key press
+
+out
+s
+e
+examine table
+get motor
+examine fishtank
+push fishtank
+examine fishtank
+get fish
+w
+s
+s
+w
+wake cat
+get tooth
+tie string to tooth
+wear tooth
+s
+s
+examine clothes
+get blasterzoid
+n
+n
+e
+s
+kick dispenser
+get can
+n
+n
+n
+n
+w
+press 2
+# key press
+
+out
+s
+s
+s
+s
+charge blasterzoid
+n
+n
+w
+in
+press button
+throw can at monster
+get spotlight
+out
+e
+n
+n
+w
+press 3
+# key press
+
+out
+s
+s
+shoot door
+s
+w
+examine scutter
+insert motor
+e
+n
+n
+n
+w
+press 2
+# key press
+
+out
+s
+s
+s
+s
+w
+examine locker
+get mop
+e
+n
+n
+n
+n
+e
+clean plaque
+examine plaque
+w
+w
+press 3
+# key press
+
+out
+s
+s
+s
+s
+type 1577
+e
+e
+n
+n
+examine panel
+pour soup
+s
+s
+e
+in
+e
+fly starbug
+# key press
+
+land starbug
+# key press after touch-down
+

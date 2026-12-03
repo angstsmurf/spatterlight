@@ -1,0 +1,123 @@
+# Citadel of Yah-Mon (David R. Moffatt) -- CASA 8652 (walkthrough by Dorothy Millard).
+# Empty lines are key presses. One more "n" to reach the cave, and "u" up
+# the north tower stairs before examining the door.
+n
+n
+n
+n
+n
+n
+n
+n
+get torch
+get sword
+get sandals
+s
+s
+w
+get wood
+read wood
+drop wood
+e
+e
+kill critter
+get object
+u
+wear sandals
+e
+u
+n
+n
+w
+n
+say rusalka
+n
+
+n
+e
+u
+open door
+e
+get large
+examine large
+get small
+examine small
+w
+d
+w
+s
+s
+e
+s
+s
+w
+u
+w
+get stone
+pour water
+drop large
+get stone
+read label
+e
+d
+e
+n
+n
+w
+n
+
+n
+read words
+w
+u
+open door
+w
+get bronze
+e
+d
+e
+n
+
+e
+d
+unlock door
+drop bronze
+e
+
+free princess
+drop small
+lift stone
+d
+w
+unlock chest
+drop silver
+get coins
+u
+
+n
+e
+read inscription
+e
+get lamp
+examine lamp
+read lettering
+rub lamp
+e
+w
+w
+w
+n
+examine plaque
+n
+u
+examine door
+break thread
+w
+
+bunga bunga
+get rod
+
+
+open door
+d
+board ship

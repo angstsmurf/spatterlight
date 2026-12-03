@@ -1,0 +1,195 @@
+# Death Valley (C64)
+# CASA solution 8969, Dorothy Millard (PC version), ending 3
+# key press at the title
+
+i
+read map
+examine manual
+e
+w
+get matches
+drop map
+n
+get object
+examine canteen
+n
+get paper
+read paper
+n
+# key press
+
+s
+s
+w
+w
+n
+drop pistol
+drop paper
+e
+get backpack
+open backpack
+look
+drop backpack
+get jackknife
+s
+read manual
+cut cactus
+drop knife
+w
+n
+drop canteen
+n
+# key press if the mirage appears
+n
+read sign
+get lantern
+light lantern
+w
+w
+get shovel
+e
+e
+s
+s
+drop lantern
+drop matches
+get stick
+get canteen
+s
+e
+e
+n
+n
+e
+read manual
+catch gila
+s
+read sign
+e
+dig
+drink water
+fill canteen
+w
+n
+w
+s
+s
+w
+n
+get bone
+get equipment
+w
+drop shovel
+drop manual
+get paper
+get lantern
+n
+climb up
+# key press
+
+w
+s
+examine painting
+n
+w
+examine spirit
+open door
+give skull
+look
+get key
+open door
+drop key
+w
+read inscription
+get club
+w
+examine giant
+read joke
+drop paper
+# one more east than the solution to reach the ledge
+e
+e
+e
+e
+drink canteen
+d
+# key press
+
+s
+s
+e
+e
+get map
+n
+n
+e
+s
+e
+drink water
+fill canteen
+w
+n
+w
+s
+s
+w
+w
+n
+get pistol
+n
+n
+e
+get board
+n
+n
+get geiger
+# key press: the prospector
+
+w
+s
+u
+# one more west than the solution (we start on the ledge)
+w
+w
+w
+w
+w
+drop board
+e
+e
+e
+e
+n
+get spear
+s
+w
+w
+w
+w
+n
+n
+drink canteen
+drop canteen
+e
+read map
+drop map
+get rock
+e
+drop rock
+get rope
+w
+w
+n
+n
+e
+climb out
+# key press
+
+throw spear
+n
+w
+w
+wait
+no
+wait
+yes

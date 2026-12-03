@@ -1,0 +1,255 @@
+# There's a Bomb Under Parliament -- CASA solution 991 (Alex Cattaneo)
+# Empty lines are key presses. X is spelled out as EXAMINE.
+
+examine door
+knock door
+
+examine tree
+examine branch
+untie string
+
+get string
+s
+search field
+get pitchfork
+examine pitchfork
+fix pitchfork
+examine bales
+
+lift bale
+
+n
+e
+u
+n
+get boot
+examine boot
+examine alcove
+
+get hammer
+examine rocks
+push rocks
+
+get magnet
+s
+d
+w
+s
+use magnet
+drop magnet
+get nail
+examine nail
+hammer nail
+n
+e
+u
+examine door
+pick lock
+drop all
+d
+w
+get plank
+e
+u
+put plank
+
+get boot
+get hammer
+d
+w
+knock door
+
+e
+u
+enter cave
+
+drop all
+n
+e
+lift ladder
+
+w
+s
+get torch
+s
+e
+e
+e
+search lounge
+
+get camera
+examine camera
+w
+w
+se
+s
+sw
+get sheet
+examine sheet
+fold sheet
+ne
+n
+nw
+w
+n
+n
+e
+climb ladder
+get battery
+replace battery
+e
+on torch
+off torch
+develop film
+get camera
+w
+examine film
+drop film
+w
+get rod
+examine rod
+examine hole
+lower slide
+slide down
+w
+s
+get hammer
+s
+e
+se
+s
+sw
+w
+on torch
+get broom
+e
+off torch
+ne
+examine floor
+sweep sawdust
+
+drop broom
+get red key
+examine red key
+hammer red key
+drop hammer
+n
+nw
+e
+unlock cabinet
+
+search cabinet
+
+get microphotograph
+examine microphotograph
+examine markings
+remove lens
+examine markings
+drop microphotograph
+put lens
+n
+examine typewriter
+remove ribbon
+examine ribbon
+read writing
+drop ribbon
+s
+w
+get ashtray
+examine ashtray
+empty ashtray
+examine ashtray
+get gum
+drop ashtray
+w
+n
+get boot
+s
+d
+on torch
+wear boot
+kick door
+
+w
+drop boot
+get trowel
+e
+e
+search shelves
+
+get tin
+w
+insert rod
+u
+off torch
+remove silver key
+n
+n
+e
+e
+dig
+dig
+dig
+
+get card
+w
+w
+s
+s
+examine tin
+examine powder
+coat hands
+
+drop tin
+w
+descend cable
+
+on torch
+enter coach
+insert card
+push forward
+leave coach
+dig
+
+drop trowel
+get tape
+enter coach
+push backwards
+leave coach
+ascend cable
+
+off torch
+e
+e
+e
+remove battery
+insert battery
+play tape
+306 3983
+w
+se
+e
+4314 2218
+1975 9630
+e
+examine console
+insert silver key
+turn silver key
+
+examine scrap
+read number
+0011 9990
+remove battery
+get torch
+replace battery
+w
+w
+n
+n
+e
+e
+crawl east
+on torch
+crawl east
+board helicopter
+

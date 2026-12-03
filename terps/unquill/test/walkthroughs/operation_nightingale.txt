@@ -1,0 +1,320 @@
+# Operation Nightingale. From CASA solution 1031 (Terri Sheehan).
+inventory
+take documents
+east
+south
+take manacle
+wear manacle
+take bullet
+north
+north
+west
+north
+north
+east
+pawn revolver
+west
+south
+west
+south
+south
+west
+buy chips
+north
+examine tables
+left
+south
+cash chips
+inventory
+east
+north
+north
+east
+north
+east
+buy revolver
+west
+west
+north
+down
+north
+drop revolver
+take glove
+wear glove
+take revolver
+south
+drop documents
+buy pass
+east
+east
+drop bullet
+take newspaper
+read newspaper
+drop newspaper
+take bullet
+wait
+board train
+south
+show pass
+drop pass
+up
+east
+south
+west
+buy vest
+wear vest
+east
+north
+west
+west
+west
+examine car
+west
+open door
+chase man
+fire revolver
+look
+take pad
+read pad
+drop pad
+drop revolver
+open door
+west
+west
+west
+west
+open door
+west
+open door
+south
+examine picture
+move picture
+dial 1479
+open safe
+take letter
+read letter
+drop letter
+west
+break window
+look
+take jar
+take glass
+east
+north
+open door
+east
+open door
+east
+east
+east
+drop glass
+down
+take pass
+east
+north
+wait
+board train
+drop notes
+climb down
+south
+south
+west
+wait
+east
+north
+take net
+north
+climb up
+wait
+board train
+south
+show pass
+up
+east
+south
+east
+east
+wait
+show pass
+east
+north
+drop pass
+take parachute
+wear parachute
+take pass
+east
+south
+south
+catch bees
+north
+north
+west
+south
+west
+west
+wait
+show pass
+south
+south
+throw jar
+free bees
+take can
+north
+north
+west
+north
+west
+west
+west
+fill can
+drop net
+east
+east
+take glass
+east
+south
+east
+east
+wait
+show pass
+south
+fly plane
+east
+south
+jump
+down
+examine crate
+read label
+cut rope
+drop glass
+take saw
+fill saw
+drop can
+take bag
+east
+north
+cut gates
+drop saw
+north
+north
+north
+west
+west
+wait
+show pass
+west
+north
+west
+down
+east
+north
+wait
+board train
+west
+west
+take documents
+east
+east
+take notes
+wait
+board train
+south
+show pass
+up
+east
+east
+say zurich
+buy ticket
+drop bag
+take ticket
+west
+south
+wait
+show pass
+drop pass
+west
+show documents
+board plane
+east
+wait
+say duchess
+pay fare
+open door
+west
+examine desk
+press button
+say 354
+east
+south
+east
+press 3
+north
+unlock door
+move bed
+drop key
+take file
+read file
+drop file
+open door
+south
+west
+press g
+north
+open door
+wait
+say airport
+pay fare
+west
+south
+south
+show documents
+board plane
+drop documents
+take pass
+east
+wait
+show pass
+west
+north
+west
+west
+north
+east
+buy overalls
+wear overalls
+west
+south
+east
+east
+east
+take bag
+west
+west
+down
+east
+show pass
+east
+north
+wait
+board train
+climb down
+south
+south
+south
+east
+say swan
+remove manacles
+arrest foxy
+north
+north
+climb up
+west
+west
+up
+south
+east
+south
+south
+east
+south
+open door

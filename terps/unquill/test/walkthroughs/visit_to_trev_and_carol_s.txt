@@ -1,0 +1,21 @@
+# A Visit to Trev and Carol's (Infinite Software). From the CASA solution
+# 27060 by Eq.
+i
+n
+n
+n
+n
+e
+get torch
+w
+s
+u
+u
+e
+on torch
+get pitfall
+drop money
+w
+d
+d
+s

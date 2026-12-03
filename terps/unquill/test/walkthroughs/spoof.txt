@@ -1,0 +1,186 @@
+# Spoof: The Magic Dragon (Runesoft 1984), CASA solution 7240 by Dorothy Millard
+# first two inputs are key presses on the title page (go store/leave: solution's ENTER/LEAVE STORE)
+
+
+go store
+yes
+inventory
+leave
+n
+n
+answer telephone
+no
+shout dave
+# key press
+
+yes
+follow dave
+d
+enter boat
+# key press
+
+enter lighthouse
+get rope
+yes
+leave lighthouse
+climb boat
+u
+get fleece
+throw rope
+climb rope
+get fleece
+down rope
+d
+# key press (the sheep steals the fleece)
+
+get gold
+u
+get rope
+w
+s
+s
+s
+e
+s
+s
+se
+s
+w
+get frog
+kiss frog
+# key press
+
+e
+n
+ne
+n
+n
+ne
+e
+get grog
+drink grog
+# two key presses
+
+
+get wart
+w
+sw
+s
+s
+sw
+s
+w
+get crown
+get dress
+w
+get wheelbarrow
+n
+talk
+yes
+ne
+se
+enter ring
+examine goblet
+use glue
+leave ring
+ne
+n
+w
+embark
+# key press
+
+yes
+# key press
+
+e
+yes
+get key
+w
+drop armour
+w
+give food
+e
+# key press
+
+swim
+swim up
+kill monster
+# two key presses
+
+
+use bandage
+examine monster
+get ring
+swim
+se
+enter ring
+wear ring
+s
+s
+# key press
+
+get herring
+n
+n
+w
+w
+w
+n
+w
+w
+get match
+light match
+s
+s
+give wart
+give dress
+give rope
+give ring
+# key press
+
+e
+n
+unlock door
+get key
+open door
+n
+unlock door
+open door
+hello
+give crown
+# key press
+
+get treasure
+n
+e
+s
+s
+w
+w
+get match
+light match
+s
+s
+# key press
+
+e
+s
+w
+s
+s
+w
+w
+s
+s
+e
+n
+e
+s
+s
+e
+s
+give gold
+give treasure
+# two key presses on the ending
+
+

@@ -1,0 +1,149 @@
+# Complex I - In the Beginning (Norm Kosty & Crazy Bill) -- CASA 8653
+# (walkthrough by Dorothy Millard). Empty lines are key presses.
+enter car
+open glovebox
+get matches
+out
+n
+n
+e
+get lamp
+w
+w
+lift mattress
+get key
+e
+n
+open bag
+get maggots
+w
+unlock door
+drop key
+open door
+w
+get gun
+e
+examine shelf
+
+n
+jump
+look
+get rope
+n
+n
+w
+nw
+get medallion
+wear medallion
+nw
+n
+shoot dog
+drop gun
+ne
+w
+w
+examine boat
+
+feed snake
+e
+e
+e
+in rowboat
+n
+nw
+out boat
+ne
+ne
+w
+s
+examine map
+lift map
+look
+get card
+n
+w
+w
+w
+w
+w
+nw
+se
+e
+n
+s
+examine shelf
+get book
+read book
+drop book
+e
+s
+get paper
+read paper
+drop paper
+examine ashes
+get jewel
+i
+n
+n
+e
+e
+n
+get cross
+u
+examine tower
+d
+s
+nw
+e
+get doll
+examine doll
+
+get coin
+drop doll
+w
+se
+w
+w
+n
+examine garbage
+s
+w
+w
+w
+se
+se
+s
+in rowboat
+s
+w
+w
+w
+lasso log
+climb rope
+look
+n
+n
+ne
+ne
+examine rock
+sw
+wait
+wait
+wait
+wait
+ne
+insert card
+get lamp
+light lamp
+sw
+sw
+d
+
+place coin
+place gem
+remove medallion
+place medallion
+look
+get sword
+give sword
+

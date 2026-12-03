@@ -1,0 +1,98 @@
+# Soap Land (Zodiac 1987). Solutions: CASA 3432, 10545 (part order) and 10024 (Terri Sheehan).
+# Part 3, first visit (154 points). Empty lines are key presses.
+# READ TIN (not EXAMINE) gets the tin free. Hat removed before the pub cellar. Waits in the house until night for Rivita.
+
+
+load
+w
+w
+w
+w
+enter grocer
+
+search shelves
+look
+read tin
+get tin
+out
+enter newsagent
+get lozenges
+out
+w
+
+
+talk to sign
+give lozenge
+
+enter garage
+
+
+
+use bottle
+get car
+out
+s
+enter station
+
+look
+get warrant
+out
+n
+e
+e
+e
+e
+
+e
+talk to boy
+
+
+
+
+
+enter petshop
+
+
+give tin
+
+
+get seed
+out
+w
+s
+w
+remove hat
+enter pub
+enter cellar
+
+
+up
+out
+
+w
+w
+enter house
+wait
+wait
+wait
+e
+
+
+w
+out
+e
+enter house
+
+
+
+look
+i
+score
+out
+e
+e
+score
+nw
+y
+
+

@@ -1,0 +1,138 @@
+# Skelvullyn Twine, part 3.
+# Solution: CASA 3423, Solution 7227, Dorothy Millard.
+# The solution's WAIT/LOOK is not needed: the right guard is already on duty.
+# key press
+
+# key press
+
+examine vegetation
+get sickle
+s
+examine well
+d
+d
+u
+u
+read sign
+e
+listen
+e
+# key press
+
+get dish
+examine dish
+examine carvings
+examine slabs
+lift slab
+fill dish
+give water
+# key press
+
+# key press
+
+e
+d
+d
+e
+e
+get pfrump
+u
+u
+get canister
+examine canister
+d
+d
+open canister
+fill pfrump
+# key press
+
+tie pfrump
+# key press
+
+drop jar
+# key press
+
+get jar
+d
+d
+w
+w
+n
+w
+u
+u
+w
+examine vegetation
+get harp
+examine harp
+e
+d
+d
+e
+s
+e
+e
+e
+nw
+n
+ne
+n
+# key press
+
+# key press
+
+# key press
+
+n
+w
+w
+u
+n
+# key press
+
+# key press
+
+w
+examine crystal
+examine gib
+give recorder
+e
+s
+d
+e
+s
+swim
+w
+w
+w
+open jar
+# key press
+
+climb tree
+n
+n
+# key press
+
+enter fire
+# key press
+
+s
+# key press
+
+# key press
+
+# key press
+
+e
+e
+e
+e
+n
+get pfrump
+w
+nw
+w
+open pfrump
+# key press
+
+sw

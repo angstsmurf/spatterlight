@@ -1,0 +1,254 @@
+# The Stone (Corporal Stone) - from CASA solution 1757 (Zenobifan)
+# CORSTONE.Z80: three key presses for the opening (picture first); two on other files; other empty lines are "PRESS A KEY" pauses
+# diagonal moves are typed ne/nw/se/sw ("northeast" is read as "north")
+
+
+
+move body
+examine spade
+get spade
+get bottle
+enter car
+get rags
+search glovebox
+
+get tubing
+leave car
+siphon petrol
+insert rags
+
+drop tubing
+press button
+north
+examine panel
+press 2
+
+south
+
+read sign
+west
+examine clothes
+examine assistant
+talk tracey
+east
+east
+examine gnomes
+i
+examine map
+examine plants
+examine man
+talk man
+examine manure
+search manure
+examine token
+west
+south
+east
+examine train
+examine passengers
+examine shelves
+examine clown
+insert token
+
+i
+unwrap prize
+examine man
+grab kid
+wait
+west
+north
+west
+give pullover
+
+wear anorak
+wear disguise
+south
+west
+examine slips
+search slips
+
+get slip
+give slip
+
+get fiver
+east
+south
+west
+
+examine books
+read french book
+
+east
+
+exam goods
+buy racket
+west
+north
+north
+east
+talk man
+
+
+examine cheese
+south
+east
+put cheese
+on track
+
+west
+north
+east
+buy fuchsia
+west
+south
+south
+south
+
+nw
+get herring
+ne
+ne
+ne
+examine lion
+pull thorn
+
+sw
+sw
+sw
+dig
+drop map
+get video
+exam bricks
+push wall
+
+
+
+squares
+
+ne
+exam engine
+unlock door
+
+fasten seatbelt
+start engine
+drive engine
+
+
+ne
+up
+examine panel
+press switch
+press button
+climb ladder
+
+examine trampoline
+bounce trampoline
+
+use machines
+south
+
+
+
+
+drop racket
+east
+east
+examine pool
+throw herring
+enter pool
+
+west
+north
+oil wheels
+drop can
+push trampoline
+south
+push trampoline
+east
+south
+exam clothes
+search clothes
+get tub
+examine tub
+north
+west
+west
+bounce trampoline
+
+examine flowers
+examine plants
+
+
+give fuchsia
+climb beanstalk
+
+get cord
+examine cord
+up
+get matches
+examine matches
+down
+down
+north
+examine bill
+examine trap
+north
+say oxo
+
+strike match
+light rags
+throw bomb
+
+north
+read sign
+north
+
+ne
+examine alien
+examine chair
+examine dress
+tie dress
+to ring
+hide
+shout
+examine hole
+get pack
+examine pack
+attach leads
+to chair
+switch on
+drop pack
+ne
+examine bed
+examine alien
+remove disguise
+put disguise
+on alien
+nw
+
+examine sink
+examine alien
+examine cupboard
+# the alien must leave the sink before the cord can be tied
+wait
+
+tie cord
+to handles
+# wait until the alien comes back to wash up
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+pull cord
+examine door
+lever door
+with spade
+north
+throw tub
+
+
+

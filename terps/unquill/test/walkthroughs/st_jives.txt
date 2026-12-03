@@ -1,0 +1,318 @@
+# St. Jives (Dorothy Millard). From Dorothy Millard's walkthrough (CASA 7243),
+# Solution_7243_St_Jives.txt.
+# Departures: this release's map differs from the solution's in places
+# (village square is W, W, N from the start; mushroom route back is N, S, N,
+# W, W, W), so directions are re-derived from the game's connections.
+# Carry limit: herbs and worms are dropped before taking the key, letter and
+# medallion at the castle entrance; oars and torch are dropped before the
+# laboratory ingredients. The laboratory is reached via the dungeons
+# (D, E, S, S, S, S) wearing the mask; the burner is lit with LIGHT BURNER.
+# Before the final CAST SPELL: DROP SCROLL, CAST SPELL, GET SCROLL. The
+# game's data awards 10 points for casting without the scroll ("NOTHING
+# HAPPENED"); this brings the end score from 85% to 95%, the most reachable.
+# "# (key)" marks an empty line that answers a key wait.
+# (key)
+
+# (key)
+
+read sign
+# (key)
+
+w
+w
+n
+examine fountain
+get money
+e
+s
+s
+read sign
+# (key)
+
+w
+examine man
+buy drink
+give drink
+# (key)
+
+e
+s
+w
+buy torch
+drop money
+e
+n
+n
+e
+s
+u
+examine chest
+get small
+d
+s
+open door
+go door
+get shovel
+unlock door
+drop small
+go door
+light torch
+get ladder
+out
+off torch
+open gate
+go gate
+e
+climb wall
+drop ladder
+climb ladder
+dig
+get large
+ne
+s
+e
+nw
+sw
+w
+s
+e
+pick mushroom
+n
+s
+n
+w
+w
+w
+ring doorbell
+# (key)
+
+s
+s
+get letter
+# (key)
+
+get medallion
+e
+examine wall
+push button
+e
+examine cobwebs
+get black
+w
+w
+n
+drop medallion
+drop letter
+w
+examine flowers
+move flowers
+get gold
+w
+n
+get meat
+s
+e
+e
+n
+e
+n
+e
+w
+unlock grill
+drop large
+n
+w
+w
+s
+u
+feed dog
+go shed
+open toolbox
+get jemmy
+s
+drop mushroom
+d
+n
+e
+e
+s
+go grill
+se
+s
+ring doorbell
+# (key)
+
+s
+u
+s
+unlock cupboard
+drop gold
+open cupboard
+get spices
+n
+w
+open wardrobe
+drop jemmy
+go wardrobe
+get mask
+s
+e
+d
+get letter
+get medallion
+n
+e
+n
+e
+w
+n
+w
+w
+s
+u
+go castle
+drop mask
+drop letter
+drop medallion
+drop spices
+drop black
+e
+get mushroom
+go castle
+drop mushroom
+n
+n
+e
+n
+e
+get book
+# (key)
+
+go tunnel
+e
+d
+e
+s
+s
+e
+e
+get plank
+w
+w
+n
+n
+e
+e
+drop plank
+go plank
+# (key)
+
+get worms
+s
+w
+w
+w
+u
+go cave
+say slugh
+# (key)
+
+go cave
+light torch
+get boat
+e
+off torch
+d
+e
+examine island
+examine boat
+get oars
+drop boat
+go boat
+row north
+get out
+get herbs
+go boat
+s
+get out
+s
+s
+w
+w
+n
+w
+w
+s
+u
+go castle
+drop herbs
+drop worms
+get black
+get letter
+get medallion
+n
+w
+give letter
+e
+wear medallion
+w
+w
+get scroll
+read scroll
+# (key)
+
+e
+e
+s
+d
+n
+get matches
+n
+e
+s
+s
+drop scroll
+drop matches
+unlock door
+drop black
+go door
+e
+get spiders
+w
+n
+n
+drop oars
+drop torch
+get worms
+get herbs
+get mushroom
+get mask
+wear mask
+get spices
+d
+e
+s
+s
+s
+s
+drop worms
+drop herbs
+n
+n
+get scroll
+get matches
+s
+s
+drop spices
+drop spiders
+drop mushroom
+light burner
+get potion
+n
+give potion
+drop scroll
+cast spell
+get scroll
+cast spell
+# (key)
+

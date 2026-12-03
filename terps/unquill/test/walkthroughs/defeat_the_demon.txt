@@ -1,0 +1,231 @@
+# Defeat the Demon / The Secret of Little Hodcome (Zenobi). From the CASA solution 668, by Phoebe M. Fuentes (1999, revised 2003).
+# Key press: the tape versions wait for one after the opening picture
+# (the snapshot just answers "Sorry").
+
+n
+
+# key press after the tramp
+climb vines
+
+get nail
+s
+w
+scrape loam
+
+get stone
+e
+n
+
+w
+break window
+
+in
+
+search pots
+
+get brass key
+# OPEN WORKBENCH and MOVE DUST (for SEARCH WORKBENCH, CLEAR DUST): the Alternate release knows only these.
+open workbench
+
+get rope
+out
+e
+unlock door
+drop brass key
+n
+
+get lantern
+open cabinet
+
+get steel key
+unlock door
+w
+in
+
+buy matches
+
+get matches
+wait
+
+buy drink
+
+talk to locals
+
+
+get paper
+out
+# Not in the solution: the casket in the cave south of the path is worth
+# 10 points; the lantern is lit here (not in the lounge) to enter the cave.
+light lantern
+e
+e
+s
+s
+enter cave
+
+open casket
+
+leave cave
+n
+
+n
+
+n
+
+w
+n
+
+e
+e
+s
+e
+s
+move dust
+
+get plank
+
+n
+
+w
+n
+
+w
+n
+
+lay plank
+
+walk plank
+climb tree
+
+get mistletoe
+d tree
+
+walk plank
+s
+w
+s
+e
+s
+w
+w
+s
+climb fence
+
+e
+climb drainpipe
+
+drop matches
+e
+# The solution's U; the older tape releases only know CLIMB STAIRS here.
+climb stairs
+
+get ladder
+d
+
+drop glowing
+n
+
+# EXAMINE ROOM and LIFT CARPET (for SEARCH ROOM, MOVE CARPET) also work in the older tape releases.
+examine room
+lift carpet
+
+open trapdoor
+d
+
+e
+examine floor
+
+slide slab
+
+d
+
+examine floor
+
+examine rat
+examine wall
+climb wall
+
+# SEARCH DUST, FEEL FLOOR, FEEL ALTAR: the solution's SEARCH LEDGE, FEEL PASSAGE and
+# TOUCH ALTAR are not known to the older tape releases.
+search dust
+
+get phial
+d
+
+u
+
+w
+u
+
+s
+move clock
+
+feel floor
+
+feel wall
+
+pull lever
+
+get cross
+wear cross
+n
+
+examine altar
+feel altar
+
+open book
+read book
+
+e
+fill phial
+w
+s
+s
+e
+e
+dig
+get rib
+# OUT for the solution's U: the older tape releases only have OUT from the grave.
+out
+w
+w
+w
+move gargoyle
+
+throw rope
+
+climb rope
+
+s
+throw phial
+
+s
+w
+examine panel
+pull panel
+
+open pouch
+
+get gold key
+unlock chest
+
+get jar
+break jar
+
+get heart
+e
+e
+push n
+
+w
+n
+
+unlock door
+s
+pierce heart
+
+w
+throw heart
+
+
+score

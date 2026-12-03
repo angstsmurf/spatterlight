@@ -1,0 +1,33 @@
+# Guild, from Computing with the Amstrad vol 1 no 12 (Amstrad CPC, Quill) -
+# winning script, derived from the game's database. Blank lines are key presses.
+# key press after the interview
+
+examine desk
+get paper
+get clip
+examine bookcase
+push switch
+# underground: food from the haversack, then the wand
+examine haversack
+get sandwich
+eat sandwich
+east
+get wand
+east
+push button
+east
+# clearing and fence
+lift grating
+get grating
+east
+drop grating
+up
+# the shed
+examine shed
+drop paper
+clip lock
+get key
+unlock door
+open door
+enter
+say merlin

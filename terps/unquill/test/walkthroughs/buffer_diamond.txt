@@ -1,0 +1,120 @@
+# Buffer Diamond (D.K. Williams, Buffer Micro). From the CASA solution 22757 (boldir, May 2022).
+# Key press for the title page.
+
+s
+get brush
+examine basket
+u in
+get key
+get apple
+u out
+n
+e
+n
+n
+w
+pull chain
+get bucket
+pull chain
+get dirk
+e
+e
+u
+e
+e
+nw
+get parchment
+read parchment
+drop parchment
+se
+ne
+get skeleton
+drop skeleton
+get rod
+sw
+w
+w
+d
+w
+s
+s
+w
+n
+get seeds
+plant seeds
+water seeds
+get ticket
+drop bucket
+s
+e
+s
+s
+s
+unlock door
+# The solution's London trip (PRESS BLUE ... SAY SHAZAM) is left out: in this
+# unfixed release SAY SHAZAM needs AT 65 and AT 99 at once, so the brick room
+# (behind the grating) is a dead end. It only scores, and the score flag is
+# set, not added, so the win shows 50% either way.
+press green
+u
+d
+kill sailor
+examine coat
+examine pockets
+get screw
+n
+examine compass
+press yellow
+e
+e
+e
+n
+se
+se
+sw
+w
+sweep leaves
+r
+insert screw
+remove stones
+r
+get diamond
+w
+w
+move boulder
+use rod
+sw
+s
+s
+s
+w
+n
+help
+read news
+n
+se
+ne
+e
+ne
+eat berry
+e
+d
+d
+d
+eat apple
+nw
+ne
+s
+se
+s
+s
+u
+e
+e
+n
+n
+e
+u
+e
+e
+nw

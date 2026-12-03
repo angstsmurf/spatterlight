@@ -1,0 +1,38 @@
+# A Special Christmas Adventure (S.A.E.C. 1987), the second game on the
+# zxdb 0032133 tape: Santa has lost the key to the hay store. There is no
+# CASA solution for it; this route was worked out from the game's own tables.
+# Two keys: the title page and the introduction. The other blank lines are
+# key presses too.
+
+
+w
+get flute
+get helmet
+s
+e
+e
+play flute
+
+out
+w
+w
+w
+e
+e
+pour salt
+fill helmet
+e
+play flute
+
+u
+pour water
+get key
+d
+out
+w
+w
+n
+n
+w
+open door
+

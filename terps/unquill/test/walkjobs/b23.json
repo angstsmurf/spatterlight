@@ -1,0 +1,175 @@
+[
+ {
+  "id": 586,
+  "slug": "white_feather_cloak",
+  "title": "The White Feather Cloak",
+  "alts": [
+   "The White Feather Cloak"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/690_White_Feather_Cloak_The/Solution_970_White_Feather_Cloak.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/St Brides/FEATHER1.SNA",
+   "48K/GI Games/St Brides/FEATHER2.SNA"
+  ]
+ },
+ {
+  "id": 588,
+  "slug": "wight_smugglers",
+  "title": "The Wight Smugglers",
+  "alts": [
+   "The Wight Smugglers"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/5375_Wight_Smugglers_The/Solution_22326_Wight_Smugglers__The_walkthrough_zx_spectrum.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0027224 The Wight Smugglers/WightSmugglersThe.tzx",
+   "zxdb/0027224 The Wight Smugglers/WightSmugglersThe_2.tzx"
+  ]
+ },
+ {
+  "id": 590,
+  "slug": "witch_hunter",
+  "title": "The Witch Hunter",
+  "alts": [
+   "The Witch Hunter"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1156_Witch_Hunter_The/Solution_1564_Witch_Hunter.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010958 The Witch Hunter/Witch Hunter Master Tape.tzx"
+  ]
+ },
+ {
+  "id": 591,
+  "slug": "wizard_s_orb",
+  "title": "The Wizard's Orb",
+  "alts": [
+   "The Wizard's Orb"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/597_Wizard_s_Orb_The/Solution_6916_Wizards_Orb.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010959 The Wizard_s Orb/The Wizards Orb.tzx"
+  ]
+ },
+ {
+  "id": 593,
+  "slug": "wizard_s_scrolls",
+  "title": "The Wizard's Scrolls",
+  "alts": [
+   "The Wizard's Scrolls"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/641_Wizard_s_Scrolls_The/Solution_905_Wizards_Scrolls.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0007195 The Wizard_s Scrolls/The Wizards Scrolls - Alternate.tzx",
+   "zxdb/0007195 The Wizard_s Scrolls/The Wizards Scrolls.tzx",
+   "zxdb/0007195 The Wizard_s Scrolls/WIZSCRLS.Z80"
+  ]
+ },
+ {
+  "id": 599,
+  "slug": "yellow_door",
+  "title": "The Yellow Door",
+  "alts": [
+   "The Yellow Door"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/603_Yellow_Door_The/Solution_6912_Yellow_Door_Adventure.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0007208 The Yellow Door/YEL_DOOR.TAP"
+  ]
+ },
+ {
+  "id": 602,
+  "slug": "zacaron_mystery",
+  "title": "The Zacaron Mystery",
+  "alts": [
+   "The Zacaron Mystery"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/607_Zacaron_Mystery_The/Solution_7996_Zacaron_Mystery.txt",
+   "games/solutions/casa/607_Zacaron_Mystery_The/Solution_861_Zacaron_Mystery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ZACARONM_10602_01/ZACARONM.D64",
+   "zxdb/0007210 The Zacaron Mystery/The Zacaron Mystery - Part 1.tzx",
+   "zxdb/0007210 The Zacaron Mystery/The Zacaron Mystery - Part 2.tzx",
+   "zxdb/0007210 The Zacaron Mystery/ZACRNPT1.Z80",
+   "zxdb/0007210 The Zacaron Mystery/ZACRPT2.Z80"
+  ]
+ },
+ {
+  "id": 542,
+  "slug": "there_s_a_bomb_under_parliam",
+  "title": "There's a Bomb Under Parliament",
+  "alts": [
+   "There's a Bomb Under Parliament"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/705_There_s_a_Bomb_Under_Parliament/Solution_991_Theres_a_Bomb.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Laurence/BOMB.SNA"
+  ]
+ },
+ {
+  "id": 543,
+  "slug": "they_say_the_world_will_die_",
+  "title": "They Say the World Will Die in Fire and Ice",
+  "alts": [
+   "They Say the World Will Die in Fire and Ice"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3521_They_Say_the_World_Will_Die_in_Fire_and_Ice/Solution_6936_They_Say_the_World_Will_Die_in_Fire_and_Ice.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0007098 They Say the World Will Die in Fire and Ice/THEYSAYT.TAP",
+   "zxdb/0007098 They Say the World Will Die in Fire and Ice/They Say The World Will Die In Fire And Ice - Alternate.tzx",
+   "zxdb/0007098 They Say the World Will Die in Fire and Ice/They Say The World Will Die In Fire And Ice.tzx"
+  ]
+ },
+ {
+  "id": 547,
+  "slug": "time_of_the_end",
+  "title": "Time of the End",
+  "alts": [
+   "Time of the End"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3534_Time_of_the_End/Solution_6932_Time_of_the_End_Mandarin.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0007107 Time of the End/The Time Of The End - Amended.tzx",
+   "zxdb/0007107 Time of the End/The Time Of The End - Data.tzx",
+   "zxdb/0007107 Time of the End/The Time Of The End.tzx"
+  ]
+ }
+]

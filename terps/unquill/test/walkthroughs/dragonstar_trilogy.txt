@@ -1,0 +1,75 @@
+# The Dragonstar Trilogy Part I (Fergus McNeill). From the CASA solution
+# 11544 by Richard Bos (September 2014), Part 1.
+south
+south
+south
+south
+south
+east
+east
+east
+south
+east
+south
+south
+south
+east
+east
+east
+south
+west
+west
+south
+east
+east
+south
+west
+take key
+west
+west
+north
+west
+down
+down
+north
+take shield
+west
+north
+up
+north
+east
+east
+east
+east
+east
+east
+north
+north
+east
+east
+east
+east
+east
+east
+north
+east
+south
+south
+east
+down
+south
+hit dragon
+east
+take princess
+west
+north
+up
+# The solution leaves out this west (out of the bend).
+west
+north
+north
+west
+south
+west
+west
+west

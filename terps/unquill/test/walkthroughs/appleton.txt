@@ -1,0 +1,265 @@
+# The Appleton (W. Pooley). From the CASA solution 1084 by The Erudite Troglodyte.
+# Keys: three key presses get past the picture and the two title pages of the
+# .z80; the .tzx has no picture page and reads the third as an empty command.
+
+
+
+# In the forest
+south
+south
+west
+south
+move logs
+get rope
+north
+east
+south
+east
+search clothes
+get shovel
+west
+north
+north
+north
+east
+east
+# In the village
+north
+north
+get gum
+south
+south
+east
+east
+south
+east
+north
+give gum
+pray
+pray
+north
+get purse
+south
+south
+west
+north
+west
+north
+examine table
+get string
+east
+search desk
+open drawer
+get letter
+read letter
+north
+north
+get rake
+south
+south
+west
+south
+west
+post letter
+north
+answer phone
+north
+buy torch
+south
+south
+south
+west
+north
+south
+east
+east
+tie rope
+torch on
+down
+rake leaves
+drop rake
+get keys
+up
+torch off
+west
+north
+east
+north
+east
+north
+open fridge
+get steak
+north
+unlock shed
+enter shed
+throw steak
+get raquets
+tie raquets
+south
+south
+south
+west
+south
+south
+north
+east
+north
+buy beer
+drop purse
+drink beer
+east
+play billiards
+get plugs
+wear plugs
+north
+drop torch
+drop shovel
+south
+west
+south
+south
+east
+north
+up
+get knife
+down
+remove plugs
+drop plugs
+south
+west
+west
+unlock car
+get motor
+east
+north
+west
+west
+west
+west
+south
+south
+south
+east
+east
+east
+examine scarecrow
+get note
+read note
+drop note
+untie cord
+get cord
+west
+west
+west
+north
+north
+north
+east
+east
+east
+east
+north
+east
+north
+move barrels
+unlock trapdoor
+drop keys
+get torch
+get shovel
+torch on
+down
+cut tube
+drop knife
+get tube
+move crates
+remove bricks
+down
+# On the other side of the river
+north
+north
+north
+west
+north
+north
+east
+north
+exam notice
+read message
+south
+west
+west
+south
+dig
+dig
+drop shovel
+get box
+open box
+north
+east
+east
+east
+north
+enter boat
+mount motor
+drop cord
+drop box
+climb out
+south
+west
+west
+south
+west
+west
+west
+get bag
+open bag
+drop bag
+get crowbar
+east
+east
+north
+west
+east
+east
+east
+force locker
+drop crowbar
+get can
+west
+west
+north
+west
+north
+north
+east
+east
+enter launch
+siphon petrol
+climb out
+north
+enter boat
+fill tank
+drop can
+get cord
+get box
+start motor
+east
+north
+drop cord
+drop tube
+remove raquets
+south
+west
+west
+north
+north
+north
+east
+east
+east
+north
+east
+north
+north
+# The solution says GIVE BOX TO VICAR.
+give box

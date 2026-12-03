@@ -19,6 +19,7 @@ char dbver = 0;
 uchar zx_clock = 0, zx_clock_hour = 0, zx_clock_day = 0;
 ushort vocab, dict;
 ushort loctab, objtab, msgtab;
+uchar screen_colours;
 ushort sysbase;
 ushort udgbase;
 ushort conntab;
@@ -28,12 +29,18 @@ ushort proctab, resptab;
 uchar nobj, nloc, nmsg, nsys;
 uchar maxcar;
 
-uchar flags[NFLAGS];
-uchar objpos[NOBJPOS];
+uchar flags[NFLAGS + NOBJPOS];	/* the object positions after them */
+uchar *const objpos = flags + NFLAGS;
 uchar maxcar1;
 uchar alsosee = 1;
+char pause_functions = 0;
 uchar fileid = 0xFF;
 uchar ramsave[STATE_LEN];
 uchar ramsaved;
 uchar estop;
 char xpos = 0;
+
+int tape_part = 1;	/* which part of a tape with several is loaded */
+int tape_parts = 1;	/* how many parts the game's tape holds */
+const char *parts_medium = "tape";	/* or "disk": what holds them */
+int part_wanted;	/* the part #part asked for, or 0 */

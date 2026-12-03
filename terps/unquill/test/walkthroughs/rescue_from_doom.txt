@@ -1,0 +1,84 @@
+# Rescue From Doom (David Edgar). CASA 3329, solution 7207 (Dorothy Millard).
+# First empty line is the title key. The solution's "go through hole" and
+# "go through gate" are needed as written.
+
+get torch
+get match
+light torch
+# not in the solution: hands are full otherwise
+drop match
+s
+get coat
+wear coat
+d
+get ball
+bounce ball
+u
+e
+n
+n
+get stone
+sharpen knife
+drop stone
+get fork
+s
+s
+deflate dinghy
+get dinghy
+inflate dinghy
+sail
+get key
+d
+u
+w
+cut rope
+drop knife
+get rope
+e
+s
+use rope
+drop dinghy
+drop key
+s
+use rope
+examine statue
+get ring
+examine ring
+turn dial
+wear ring
+use rope
+n
+deflate dinghy
+get dinghy
+get key
+e
+e
+e
+drop fork
+s
+unlock door
+drop key
+# the solution says "go through door"; south does it
+s
+w
+w
+s
+get professor
+w
+inflate dinghy
+sail
+get gate control
+sail
+w
+s
+use rope
+e
+e
+e
+use gate control
+# not in the solution: hands are full otherwise
+drop gate control
+get fork
+go through gate
+hit fork
+go through hole

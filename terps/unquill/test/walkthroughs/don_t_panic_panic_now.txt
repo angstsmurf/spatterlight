@@ -1,0 +1,117 @@
+# Don't Panic - Panic Now! Episode 3 (Dented Designs, ZX Spectrum)
+# From CASA solution 7084 by Dorothy Millard (Solution_7084_Dont_Panic_Panic_Now.txt),
+# EPISODE THREE only: both corpus files hold all three episodes on one tape,
+# and unquill plays the last database on it, Episode 3.
+# key presses: the .tzx shows a title page and the start text, each waiting for a key;
+# on the .tap the first is the start text and the second is an empty command
+
+
+get brochure
+read brochure
+# key press after "read brochure"
+
+# key press after "read brochure"
+
+# key press after "read brochure"
+
+e
+e
+e
+e
+e
+e
+read sign
+press 2
+# key press after "press 2"
+
+s
+get wallet
+examine wallet
+get credit notes
+examine credit notes
+e
+buy dining suit
+wear suit
+w
+n
+w
+w
+# the solution says BUY BATTERY RECHARGER; the game wants BUY RECHARGER
+buy recharger
+e
+e
+e
+press 3
+# key press after "press 3"
+
+n
+buy bowl of goldfish
+s
+w
+w
+s
+in
+# key press after "in"
+
+n
+e
+e
+e
+press 1
+# key press after "press 1"
+
+w
+w
+w
+w
+w
+s
+s
+in
+give bowl
+# key press after "give bowl"
+
+get fuse
+get battery
+charge battery
+out
+n
+n
+e
+e
+e
+e
+e
+e
+press 4
+break glass
+get hammer
+hit box
+# key press after "hit box"
+
+w
+s
+# key press after "s"
+
+pull lever
+# key press after "pull lever"
+
+examine console
+examine panel
+insert fuse
+press button
+# key press after "press button"
+
+n
+s
+e
+s
+w
+get gadget
+examine gadget
+press button
+insert battery
+push button
+# two key presses: the end text, then the score
+
+

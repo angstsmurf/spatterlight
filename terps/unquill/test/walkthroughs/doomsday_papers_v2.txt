@@ -1,0 +1,184 @@
+# The Doomsday Papers v2 (Matand/Martech 1986) - CASA solution 9508, Dorothy Millard
+# title key press
+
+enter hatch
+get suit
+wear suit
+s
+e
+get meat
+n
+e
+u
+# key press
+
+w
+get boots
+wear boots
+enter hatch
+# v2: the crash only fires on the next command
+s
+# key press
+
+s
+# key press
+
+give meat
+# key press
+
+i
+n
+get spade
+dig
+get pen
+drop spade
+w
+n
+n
+# key press
+
+e
+climb ladder
+# key press
+
+s
+give key
+# key press
+
+e
+get pass
+w
+s
+e
+# remove rubbish: solution has remove/move pile
+remove rubbish
+get coin
+w
+s
+enter train
+insert coin
+# key press
+
+e
+e
+# key press
+
+e
+n
+e
+type bus
+get ticket
+w
+w
+enter bus
+# key press
+
+e
+n
+n
+give pass
+# key press
+
+n
+e
+n
+give pen
+# key press
+
+look
+remove tile
+enter hole
+remove boots
+drop boots
+n
+get cutters
+s
+e
+cut fence
+# key press
+
+drop cutters
+e
+s
+get id
+wear id
+e
+e
+e
+e
+e
+e
+n
+get goggles
+wear goggles
+s
+w
+s
+# key press
+
+s
+w
+w
+s
+# v2 has no WAIT; a further s is the command that triggers the robot
+s
+# key press
+
+s
+get mouse
+s
+d
+s
+s
+s
+w
+s
+e
+e
+s
+drop mouse
+# key press
+
+e
+e
+n
+e
+e
+n
+w
+n
+w
+s
+w
+n
+n
+e
+n
+n
+w
+n
+e
+n
+e
+w
+s
+w
+s
+e
+s
+s
+w
+u
+e
+d
+e
+type ac2d0168
+# key press
+
+get papers
+e
+enter tunnel
+# key press
+
+# key press
+

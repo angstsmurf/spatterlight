@@ -1,0 +1,253 @@
+# Scary Mansion (Delbert The Hamster Software), part 1.
+# Solution: CASA 463, Solution_9493_Scary_Mansion.txt, by Dorothy Millard.
+# Departures: 'open door' before 'out' at the start, extra key presses for the many pauses.
+# key press
+
+
+
+
+
+w
+d
+open door
+out
+# key press
+
+
+in
+examine tickets
+u
+e
+get brute
+examine brute
+examine sink
+look
+get soap
+examine soap
+examine cabinet
+open cabinet
+w
+d
+examine bookshelf
+press blue button
+# key press
+
+examine guardian
+give soap
+# key press
+
+drop soap
+get key
+out
+# key press
+
+u
+e
+open cabinet
+look
+get sunglasses
+examine sunglasses
+get note
+read note
+# key press
+
+drop note
+w
+s
+# key press
+
+
+
+
+sit down
+# key press
+
+
+flotsams
+# key press
+
+
+
+
+examine marks
+get case
+examine case
+open case
+# key press
+
+
+
+
+look
+open cupboard
+look
+# key press
+
+
+get torch
+talk stebson
+# key press
+
+
+2277
+drop case
+look
+get violin
+# key press
+
+
+examine violin
+# key press
+
+
+in
+# key press
+
+on torch
+look
+get trendy disguise
+get dirty disguise
+get prostitute's disguise
+out
+# key press
+
+off torch
+examine trendy
+examine dirty
+# key press
+
+
+examine prostitute
+n
+# key press
+
+
+
+d
+# key press
+
+n
+# key press
+
+examine refrigerator
+# key press
+
+
+
+
+
+
+open refrigerator
+look
+get bone
+examine bone
+s
+# key press
+
+out
+# key press
+
+examine cab
+examine cabbie
+climb into cab
+# key press
+
+scotland yard
+# key press
+
+
+pay cabbie
+climb out
+in
+# key press
+
+in
+# key press
+
+
+out
+# key press
+
+climb into cab
+# key press
+
+town
+# key press
+
+
+pay cabbie
+# key press
+
+climb out
+n
+in
+# key press
+
+
+wear dirty disguise
+# key press
+
+in
+# key press
+
+buy magazines
+# key press
+
+out
+remove dirty disguise
+# key press
+
+s
+# key press
+
+wear prostitute's disguise
+# key press
+
+
+in
+# key press
+
+
+inventory
+examine hippies
+out
+# key press
+
+climb into cab
+# key press
+
+station
+# key press
+
+
+pay cabbie
+climb out
+ne
+# key press
+
+
+
+
+read poster
+# key press
+
+ne
+# key press
+
+
+
+play violin
+# key press
+
+
+
+# save the data for part 2 before waiting for the train
+save
+wait
+wait
+wait
+climb into train
+# key press
+
+
+

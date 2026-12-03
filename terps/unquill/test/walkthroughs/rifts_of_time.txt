@@ -1,0 +1,151 @@
+# The Rifts of Time (Dave Walls) -- CASA solution 9579 (Dorothy Millard)
+get rations
+eat rations
+s
+s
+get sword
+n
+e
+get rod
+e
+ne
+get amethyst
+sw
+w
+s
+get shield
+s
+u
+drop shield
+drop sword
+drop rod
+get lantern
+e
+e
+get horn
+e
+e
+get helm
+wear helm
+s
+# detour (not in the solution) for extra score
+e
+w
+w
+s
+sw
+blow horn
+ne
+# key press: Dave carries you out of the pit
+
+e
+n
+w
+s
+n
+w
+w
+w
+drop amethyst
+get rod
+s
+s
+get pouch
+n
+n
+e
+e
+e
+s
+n
+w
+w
+w
+drop horn
+get sword
+get shield
+s
+s
+open cupboard
+go portal
+# key press: through the rifts of time
+
+drop shield
+n
+go waterfall
+n
+get topaz
+s
+s
+s
+drop sword
+get shield
+e
+e
+# detour (not in the solution) for extra score
+e
+w
+s
+s
+s
+give shield
+n
+unlock door
+w
+drop key
+n
+n
+w
+w
+get sword
+e
+e
+s
+s
+go door
+drop sword
+w
+w
+d
+d
+e
+e
+e
+drop lantern
+drop rod
+s
+open door
+go door
+s
+w
+go blue
+get robe
+wear robe
+e
+e
+e
+throw topaz
+w
+u
+n
+n
+get lantern
+get rod
+e
+go light
+s
+u
+get horn
+get amethyst
+s
+s
+go portal
+# key press: through the rifts of time
+
+e
+e
+s
+s
+go door
+score
+i

@@ -1,0 +1,223 @@
+# Dusk over Elfinton, part 1 (Spectrum) - CASA solution 7087 by Dorothy Millard
+# Key press: the title page.
+
+west
+read sign
+north
+north
+west
+examine cross
+east
+north
+west
+get flint
+examine flint
+west
+south
+south
+get sword
+examine sword
+# The solution's N, E, S, N, E, S to the ogre's bridge is N, N, E, S here.
+north
+north
+east
+south
+# Key press: the ogre flees.
+
+get nuggets
+examine nuggets
+examine hallmark
+# The solution's N, E, S, E, S to the field is N, E, S, E, S here too.
+north
+east
+south
+east
+south
+get telescope
+examine telescope
+north
+east
+north
+# Added: climb the oak first; from the ground you can't see much.
+up
+use telescope
+drop telescope
+down
+north
+north
+read inscription
+south
+west
+south
+east
+south
+up
+examine gypsy
+ask gypsy for help
+down
+north
+east
+north
+north
+knock twice
+north
+west
+west
+west
+west
+north
+east
+enter hut
+mend sword
+give gold
+out
+north
+examine well
+read sign
+east
+east
+east
+cut rope
+get rope
+examine rope
+examine body
+west
+west
+west
+tie rope
+down
+examine leaves
+get coins
+examine coins
+up
+south
+west
+south
+east
+east
+east
+examine ogre
+kill ogre
+look
+get crystal orb
+examine orb
+east
+south
+south
+west
+south
+south
+south
+enter inn
+rent room
+up
+# Key press: the bartender brings the broth.
+
+examine broth
+get broth
+get bucket
+examine bucket
+sleep
+open door
+down
+out
+north
+north
+north
+east
+north
+# Added: through the gate into the wood.
+north
+west
+west
+west
+west
+north
+north
+# Key press: the tramp leaves.
+
+examine reeds
+examine boat
+enter boat
+# Key press: water gushes in.
+
+bail water
+row north
+# The solution's E, E to Torin's cavern is E, E, E, E, S here.
+east
+east
+east
+east
+south
+# Key press: Torin speaks.
+
+give orb
+north
+west
+west
+west
+west
+enter boat
+# Key press: water gushes in.
+
+bail water
+row south
+south
+south
+south
+east
+east
+east
+east
+north
+east
+south
+south
+west
+west
+west
+south
+fill bucket
+north
+east
+east
+examine stone
+empty bucket
+east
+north
+north
+west
+south
+west
+west
+west
+get branch
+east
+east
+east
+light branch
+down
+north
+west
+down
+examine barrel
+up
+east
+north
+north
+examine door
+unlock door
+north
+examine case
+cut glass
+give broth
+ask mithril to help
+south
+south
+east
+south
+ask mithril to help
+# Key press: the spell.
+
+# Key press: the end of part 1.
+

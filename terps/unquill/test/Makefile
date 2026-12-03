@@ -8,6 +8,8 @@
 #                   run_pictures.sh
 #                   (games from $UNQUILL_GAMES, colon-separated, or
 #                   games/, which is not in git)
+#   make walk       build unquill_cli, then run_walkthroughs.sh
+#   make test       check, then walk
 #   make collect FROM=folder
 #                   copy the pinned games found under folder into games/
 #                   (those of manifest.tsv and of pictures.tsv)
@@ -23,10 +25,14 @@
 #                   -Wextra -Werror, with and without SPATTERLIGHT, no linking
 #   make clean
 #
+# check, walk and test compile and play JOBS at a time (by default one per
+# processor).
+#
 # A new source file of the interpreter goes in SRC here, and in the Xcode
 # project.
 
 CC     ?= cc
+JOBS   ?= $(shell getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)
 CFLAGS ?= -O2 -g
 
 TERPS := ../..
@@ -36,9 +42,10 @@ CPPFLAGS += $(INC) -DSPATTERLIGHT -MMD -MP
 
 SRC := ../unquill.c ../load.c ../c64find.c ../screen.c ../font.c ../glyphs.c ../output.c \
 	../input.c ../playgame.c ../condact.c ../text.c ../globals.c ../illustrator.c \
-	../vises.c
+	../vises.c ../gamefix.c ../parts.c
 LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
 	$(TERPS)/common_zxscreen/zx_title.c $(TERPS)/common_utils/randomness.c \
+	$(TERPS)/common_utils/dsk_image.c \
 	$(TERPS)/c64diskimage/c64diskimage.c \
 	$(wildcard $(TERPS)/unp64/*.c) $(wildcard $(TERPS)/unp64/scanners/*.c)
 
@@ -64,8 +71,9 @@ warnings:
 		$(CC) $(INC) -DSPATTERLIGHT $(WFLAGS) -fsyntax-only $$f || exit 1; \
 	done
 
-check: warnings unquill_cli
-	./run_tests.sh; t=$$?; ./run_pictures.sh && exit $$t
+check:
+	@$(MAKE) --no-print-directory -j$(JOBS) warnings unquill_cli
+	./run_tests.sh; t=$$?; JOBS=$(JOBS) ./run_pictures.sh && exit $$t
 
 update: unquill_cli
 	./run_tests.sh --update
@@ -80,9 +88,18 @@ pictures: unquill_cli
 pictures-update: unquill_cli
 	./run_pictures.sh --update
 
+# The walkthroughs (walkthroughs.tsv): each game played to its end.
+walk:
+	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
+	JOBS=$(JOBS) ./run_walkthroughs.sh
+
+test:
+	@$(MAKE) --no-print-directory check
+	@$(MAKE) --no-print-directory walk
+
 clean:
 	rm -rf $(OBJDIR) unquill_cli
 
-.PHONY: check update warnings collect clean pictures pictures-update
+.PHONY: check update warnings collect clean pictures pictures-update walk test
 
 -include $(OBJ:.o=.d)

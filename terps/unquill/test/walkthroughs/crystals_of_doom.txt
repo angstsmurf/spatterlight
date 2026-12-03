@@ -1,0 +1,173 @@
+# Crystals of Doom. From the CASA solution 7065, walkthrough by Dorothy Millard (Spectrum version).
+# Section 1: Marie Celeste
+help
+examine coffin
+i
+examine gun
+examine console
+press 1
+out
+s
+read sign
+help
+n
+starboard
+get anchor
+examine anchor
+w
+n
+examine bowsprit
+crawl bowsprit
+get rope
+s
+examine rope
+tie rope
+down
+w
+get meat
+examine meat
+e
+e
+examine alana
+zap alana
+get sword
+examine sword
+w
+up
+s
+in
+# Section 2: the Mansion
+press 2
+out
+examine undergrowth
+cut undergrowth
+drop sword
+s
+s
+e
+n
+in
+examine slave
+free slave
+get knife
+examine knife
+out
+s
+w
+w
+w
+throw knife
+w
+examine overseer
+get boots
+examine boots
+n
+pick flower
+i
+examine rose
+pick flower
+i
+examine lotus
+n
+give meat
+in
+e
+examine woman
+give rose
+i
+examine crystal
+w
+w
+get book
+read book
+e
+examine stairs
+throw grappling
+climb rope
+e
+# the game spells him Varan
+examine varan
+zap varan
+w
+w
+examine man
+get stick
+examine stick
+e
+down
+s
+s
+s
+e
+e
+n
+n
+in
+# Section 3: Japan
+press 3
+out
+climb hill
+in
+examine man
+talk man
+give book
+i
+out
+down
+e
+e
+n
+in
+examine geisha
+give lotus
+examine shaken
+out
+s
+e
+examine man
+pay man
+cross bridge
+e
+n
+n
+examine samurai
+throw shaken
+in
+examine tavrey
+zap tavrey
+out
+n
+examine rocks
+lever rocks
+look
+get yellow crystal
+# the solution's DROP SHAKEN left out: the shaken was thrown at the samurai
+s
+s
+s
+w
+cross bridge
+w
+w
+w
+in
+# Section 4: end game
+press 1
+out
+n
+down
+s
+examine barrels
+wear boots
+s
+search water
+look
+get blue crystal
+n
+n
+up
+s
+in
+drop red crystal
+drop blue crystal
+drop yellow crystal

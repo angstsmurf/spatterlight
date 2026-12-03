@@ -1,0 +1,158 @@
+# Castle Thade Revisited, part 2 (Global Games). From the CASA solution
+# 7054, walk through with Dorothy Millard (Spectrum version).
+# Part 2 starts afresh; it does not load a position from part 1.
+# Key press: the welcome text.
+
+north
+west
+get hammer
+examine hammer
+get nails
+examine nails
+west
+north
+north
+# key press after the bridge collapses
+
+north
+# key press after the old woman gives you the ring
+
+examine ring
+north
+get rope
+examine rope
+get axe
+examine axe
+chop logs
+drop axe
+get planks
+south
+south
+mend bridge
+drop hammer
+south
+south
+west
+get bottle
+examine bottle
+south
+get spade
+examine spade
+north
+east
+north
+north
+north
+examine cauldron
+fill bottle
+south
+south
+south
+east
+east
+examine stall
+sell ring
+east
+north
+examine shop
+ring bell
+buy sword
+examine sword
+south
+west
+north
+east
+east
+kill wolf
+west
+west
+cut grass
+examine grill
+north
+south
+drop bottle
+look
+down
+east
+examine woman
+east
+examine wall
+dig
+examine hole
+feel hole
+examine wand
+drop spade
+west
+south
+examine column
+shake column
+look
+examine cylinder
+wave wand
+get scroll
+examine scroll
+north
+west
+get bottle
+up
+east
+south
+west
+west
+west
+south
+examine well
+fill bottle
+north
+east
+east
+south
+examine font
+fill font
+examine debris
+get book
+examine book
+read book
+fill bottle
+north
+examine cart
+hide in hay
+# key press on the way to the castle
+
+kill guard
+examine guard
+get uniform
+in
+unlock door
+in
+lock door
+wear uniform
+north
+examine panels
+examine flowers
+press flower
+look
+north
+east
+examine wall
+push wall
+look
+east
+north
+stop guard
+open door
+north
+get rod
+south
+south
+west
+west
+north
+throw water
+look
+insert rod
+north
+open seal
+read prayer
+# key press at the ending
+

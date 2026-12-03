@@ -1,0 +1,143 @@
+# Earthbound (Alistair Lock and Steven Allen)
+# From CASA solution 1874 (1333_Earthbound), by Terri Sheehan, 2010-03-10:
+# the base moves, then solution #2 (61%). Its compass directions are off in
+# a few places; the moves below follow this game's map.
+# key press after the loading screen
+
+inventory
+n
+take mug
+fill mug
+throw mug
+n
+se
+e
+get uniform
+wear uniform
+w
+nw
+# solution: N, W (in the lift); the lift is NW then NE here
+nw
+ne
+2
+go door
+e
+ne
+n
+n
+take laser
+w
+w
+take card
+examine card
+n
+sw
+s
+insert card
+activate computer
+remove card
+s
+help
+take opaque
+n
+n
+ne
+s
+e
+e
+s
+s
+sw
+hit plant
+drink liquid
+w
+s
+3
+go door
+w
+n
+sw
+open cupboard
+look
+take chart
+ne
+s
+insert card
+activate computer
+# key press after the message
+
+remove card
+e
+e
+se
+ne
+nw
+take medallion
+examine medallion
+wear medallion
+# Solution #2 (61%). Its first moves are SE, S, W, S; this map needs:
+se
+sw
+nw
+w
+s
+1
+go door
+s
+take phaser
+# solution: N, NE, S, SE, NE, N, NW
+n
+se
+se
+ne
+n
+nw
+throw phaser
+se
+take gun
+nw
+n
+take bomb
+s
+se
+s
+sw
+nw
+nw
+ne
+2
+go door
+e
+ne
+n
+n
+w
+w
+n
+# solution: W, S, SHOOT GUN, E, E; the guard is in the corridor east of engineering
+sw
+s
+e
+shoot gun
+e
+activate pad
+up pad
+activate pad
+help
+drop bomb
+w
+se
+e
+examine fence
+cut fence
+e
+s
+w
+w
+insert card
+s
+pour liquid
+examine panel
+press red
+# key press: the ending is drawn in large characters, then the score
+

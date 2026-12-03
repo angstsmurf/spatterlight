@@ -1,0 +1,425 @@
+# Zut Alors! - from CASA solution 873 (CASA game 618), Dorothy Millard (Amiga version).
+# Complete: ends with Cyrano joining the King's Musketeers.
+# Blank lines are key presses. First line answers the title key wait.
+# Departures: lamp costs two crowns; "say yes" to questions; buy and read the
+# newspaper before "knock door"; coach is "enter coach" / "leave coach";
+# "get tickets" is not understood, so Selastique's tickets are left out and the
+# captaincy comes from a battle instead (random: several battles are needed,
+# each after sleeping until the next dawns); sleep three times before a
+# call-up; the fire escape is climbed with "u" alone; the rapier must be
+# sheathed again before the last walk; the Musketeers are collected again at
+# the Cochon after the duel.
+
+i
+n
+buy lamp
+w
+w
+n
+say yes
+s
+e
+n
+n
+e
+buy paper
+read paper
+w
+s
+w
+knock door
+n
+
+i
+e
+enter coach
+
+
+
+
+
+look
+leave coach
+look
+e
+draw sword
+sheath sword
+e
+interview gerdja
+make love
+
+get tickets
+w
+w
+w
+enter coach
+
+
+
+
+
+leave coach
+i
+w
+knock door
+n
+
+e
+s
+e
+e
+n
+ne
+say yes
+sw
+w
+w
+say yes
+
+u
+get key
+undress
+make love
+sleep
+look
+get clothes
+wear clothes
+i
+wear rapier
+d
+e
+s
+w
+n
+n
+n
+buy meal
+eat meal
+i
+s
+s
+s
+e
+e
+e
+s
+say yes
+i
+n
+w
+w
+n
+w
+u
+undress
+drop dusty
+wear uniform
+wear rapier
+i
+d
+e
+s
+w
+n
+e
+buy round
+w
+s
+e
+n
+w
+u
+undress
+sleep
+sleep
+get uniform
+wear uniform
+wear rapier
+i
+d
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+u
+undress
+sleep
+sleep
+sleep
+get uniform
+wear uniform
+wear rapier
+d
+wait
+wait
+
+
+
+draw rapier
+fight enemy
+
+
+
+
+n
+w
+w
+n
+say yes
+s
+e
+n
+n
+n
+buy meal
+eat meal
+s
+sw
+draw rapier
+kill mugger
+sheath rapier
+help victim
+ne
+w
+n
+knock door
+ne
+sw
+s
+e
+s
+s
+e
+n
+w
+say yes
+u
+undress
+sleep
+sleep
+sleep
+wear uniform
+i
+d
+say yes
+
+get key
+d
+e
+s
+w
+n
+n
+n
+buy meal
+eat meal
+s
+e
+e
+s
+e
+say no
+n
+
+s
+sw
+w
+w
+u
+undress
+sleep
+sleep
+sleep
+get uniform
+wear uniform
+get rapier
+wear rapier
+get key
+i
+d
+
+
+
+
+charge enemy
+
+
+
+
+n
+w
+w
+n
+say yes
+s
+e
+n
+n
+n
+buy meal
+eat meal
+s
+s
+s
+e
+n
+w
+u
+undress
+sleep
+sleep
+sleep
+get uniform
+wear uniform
+wear rapier
+get key
+
+
+
+
+d
+charge enemy
+
+
+
+
+n
+w
+w
+n
+say yes
+s
+e
+n
+n
+n
+buy meal
+eat meal
+s
+s
+s
+e
+# The boathook, for the fire escape behind the Ritz.
+e
+n
+e
+examine boat
+get boathook
+w
+ne
+w
+s
+w
+say yes
+
+get key
+d
+e
+s
+w
+n
+e
+
+
+# Constance leads the way to Francois.
+w
+n
+e
+e
+e
+w
+ne
+get fire escape
+drop boathook
+u
+
+
+draw rapier
+attack baron
+
+s
+d
+w
+light lamp
+w
+n
+# The duel.
+kill baron
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+thrust
+
+
+s
+w
+n
+buy meal
+eat meal
+s
+e
+e
+s
+w
+# D'Artagnan, at the gaming house after dark.
+say no
+e
+look
+look
+s
+s
+w
+n
+e
+# Wait with the Musketeers until Aramis loses his voice.
+look
+look
+look
+look
+look
+look
+
+
+w
+n
+s
+s
+e
+e
+n
+n
+
+look
+s
+w
+w
+u
+# Into the new uniform, then back to the Cochon.
+undress
+sleep
+wear musketeer
+wear belt
+sheath rapier
+i
+d
+e
+s
+w
+n
+e
+

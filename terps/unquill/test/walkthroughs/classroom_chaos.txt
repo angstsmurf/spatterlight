@@ -1,0 +1,84 @@
+# Classroom Chaos (Dave Watson and Richard Wright, Central Solutions).
+# Derived from the game database (no published solution; CASA 2121 has hints only).
+# The two empty lines at the start are key presses on the title and intro.
+# The look runs are waits: the ice cream van, Swotty, teachers and Spotty come on timers or by chance.
+
+
+sw
+yes jotter
+get jotter
+sw
+1314
+north
+w
+w
+get flowers
+e
+e
+north
+up
+e
+s
+frans hals
+north
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+give flowers
+north
+up
+get crate
+down
+down
+e
+north
+r
+r
+r
+r
+r
+r
+get sweets
+s
+w
+give sweets
+give jotter
+e
+sw
+se
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+get diary
+ne
+use crate
+

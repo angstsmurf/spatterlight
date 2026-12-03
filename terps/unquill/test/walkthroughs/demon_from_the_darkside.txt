@@ -1,0 +1,176 @@
+# Demon from the Darkside (Jon Lemmon, Compass Software). From the CASA solution 182, typed by Vaxalon (1994).
+# Two key presses after the title page (the start-up runs ANYKEY, then DESC).
+
+
+ne
+examine body
+pull arrow
+take ruby
+sw
+s
+take sword
+examine statue
+read symbols
+say mecla
+e
+take life
+s
+d
+examine puddle
+cast life
+l
+l
+use plank
+climb plank
+examine slime
+take mask
+wear mask
+n
+examine statue
+insert ruby
+# key press
+
+s
+d
+smash stairs
+in
+take torch
+take rope
+take bone
+out
+s
+take teleport
+light torch
+n
+throw rope
+climb rope
+n
+n
+e
+e
+se
+kill dragon
+s
+in
+take fire
+d
+d
+help
+take wise
+take key
+unlock door
+drop key
+cast fire
+light torch
+take wise
+w
+examine body
+take gloves
+wear gloves
+take coin
+e
+drop torch
+e
+e
+take horn
+blow horn
+give coin
+ne
+ne
+throw bone
+n
+take cream
+s
+climb stalagmire
+use cream
+ne
+n
+n
+w
+take wise
+e
+s
+s
+ne
+examine figure
+give horn
+examine fire
+drop all
+take sword
+take wise
+take gloves
+take teleport
+wear gloves
+d
+e
+e
+call sid
+e
+call sid
+# key press
+
+cross bridge
+s
+take smoke
+s
+examine pond
+take root
+n
+give sword
+take root
+n
+n
+cross bridge
+w
+w
+n
+n
+take owl
+examine owl
+use root
+take stone
+throw stone
+n
+n
+n
+e
+take rope
+take hook
+tie rope to hook
+take hook
+w
+n
+e
+open door
+e
+d
+throw hook
+d
+e
+examine sacks
+drop all
+take stodge
+take smoke
+take teleport
+s
+examine leaves
+take staff
+cast smoke
+take staff
+w
+n
+w
+up
+climb rope
+w
+close door
+w
+s
+w
+u
+w
+# key press after Drakon is killed
+
+cast teleport
+in
+n

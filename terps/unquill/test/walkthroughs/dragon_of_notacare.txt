@@ -1,0 +1,86 @@
+# The Dragon of Notacare (David Edgar 1986) - CASA solution 203, Dorothy Millard
+# key press (introduction)
+
+i
+n
+n
+e
+d
+get matches
+get ladder
+u
+w
+w
+w
+enter house
+give tobacco
+get lantern
+leave house
+s
+s
+enter barn
+u
+get map
+read map
+drop map
+get straw
+examine hay
+get whisky
+burn hay
+d
+leave barn
+n
+e
+s
+examine grass
+get rope
+n
+e
+s
+s
+e
+get axe
+climb wall
+n
+e
+light lantern
+s
+s
+s
+w
+sw
+w
+w
+w
+dance
+get stone
+examine stone
+give whisky
+get potion
+e
+e
+e
+ne
+e
+e
+examine rock
+move rock
+s
+drink potion
+w
+throw stone
+cut head
+get head
+climb ladder
+nw
+nw
+climb tree
+d
+w
+w
+cut straw
+repair boat
+sail boat
+# solution says SAY EGGY here, but the burning hay has drawn the guard away so it does nothing
+e
+e

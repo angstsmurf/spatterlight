@@ -1,0 +1,213 @@
+# Adventure (Paul McGuire). From the CASA solution 11553 by Richard Bos.
+# The silver bars have no start location in this release; unpatched, 92% is
+# the maximum. gamefix.c puts them back, and the game can be won.
+# Diagonals are typed SW, NE, SE: the parser keeps four letters, so
+# SOUTHWEST would be read as SOUTH.
+# Key presses: two get past the title page.
+
+
+east
+get lamp
+light lamp
+# Not in the solution: this extra turn makes the first dwarf throw an axe
+# that misses, rather than a knife that kills.
+i
+xyzzy
+east
+get cage
+west
+get rod
+west
+drop rod
+get bird
+get rod
+west
+down
+down
+drop bird
+drop cage
+sw
+west
+kill dragon
+yes
+get rug
+east
+east
+south
+get jewels
+north
+east
+west
+wave rod
+drop rod
+west
+get diamonds
+east
+east
+south
+get gold
+north
+north
+north
+north
+plugh
+drop rug
+drop jewels
+drop diamonds
+drop gold
+get food
+get bottle
+plugh
+south
+down
+west
+west
+west
+west
+west
+west
+down
+water plant
+up
+east
+east
+ne
+east
+east
+east
+east
+down
+get water
+up
+west
+west
+west
+west
+west
+west
+west
+down
+water plant
+up
+east
+down
+get oil
+up
+west
+down
+climb beanstalk
+west
+north
+oil door
+drop bottle
+north
+get trident
+south
+south
+get eggs
+east
+down
+up
+east
+east
+north
+ne
+north
+north
+throw eggs
+north
+east
+east
+se
+south
+feed bear
+get chain
+get bear
+north
+north
+ne
+east
+get spices
+west
+sw
+west
+west
+south
+drop bear
+south
+south
+south
+sw
+north
+west
+drop trident
+drop spices
+drop chain
+drop lamp
+east
+get emerald
+west
+get trident
+get spices
+get chain
+get lamp
+ne
+south
+get vase
+south
+east
+get pillow
+west
+ne
+east
+north
+open clam
+get pearl
+south
+east
+east
+up
+north
+plugh
+drop pillow
+drop vase
+drop trident
+drop chain
+drop spices
+drop emerald
+drop pearl
+plugh
+south
+down
+west
+west
+west
+west
+west
+west
+down
+climb plant
+west
+fee fie foe foo
+get eggs
+east
+down
+up
+east
+east
+ne
+east
+east
+east
+up
+north
+plugh
+drop eggs
+# The silver bars, which gamefix.c puts back where Colossal Cave has them.
+plugh
+south
+get silver
+north
+plugh
+drop silver
+score

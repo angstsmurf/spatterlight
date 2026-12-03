@@ -1,0 +1,243 @@
+# Nemo's Island (Walrus Computing). From CASA solution 1561 (Doreen Bardon).
+# key: opening picture
+# Z = "TO CONTINUE PRESS KEY Z"
+
+z
+# key: the snake bite
+
+s
+s
+e
+e
+e
+s
+e
+e
+n
+get vial
+drink vial
+n
+w
+n
+get pole
+# solution omits this NE
+ne
+w
+w
+w
+w
+s
+s
+s
+e
+e
+lever rock
+get axe
+drop pole
+w
+w
+n
+n
+n
+n
+n
+n
+e
+open chest
+get boots
+wear boots
+get machete
+w
+s
+s
+s
+s
+e
+s
+e
+n
+e
+get sulphur
+s
+se
+# "DIVE S" is plain dive here, and five moves east are needed
+dive
+e
+e
+e
+e
+e
+n
+w
+get mask
+wear mask
+e
+s
+w
+w
+w
+n
+w
+n
+e
+e
+e
+ne
+w
+w
+get charcoal
+w
+w
+
+get saucepan
+wear saucepan
+e
+e
+e
+e
+n
+e
+e
+e
+e
+e
+e
+s
+
+s
+chop tree
+
+drop machete
+s
+s
+e
+e
+get harpoon
+w
+w
+n
+n
+n
+n
+w
+w
+w
+w
+w
+w
+n
+nw
+nw
+n
+n
+n
+n
+n
+ne
+ne
+ne
+n
+nw
+w
+w
+se
+se
+throw harpoon
+
+get keg
+exam keg
+
+nw
+nw
+e
+e
+se
+s
+sw
+sw
+sw
+s
+s
+s
+s
+se
+se
+s
+e
+e
+e
+e
+e
+s
+s
+s
+s
+w
+n
+n
+n
+exam hut
+
+get potassium
+put potassium
+put charcoal
+put sulphur
+get fuse
+put fuse
+s
+exam cart
+get flint
+s
+s
+e
+n
+n
+n
+# solution omits this fourth N back to the quay
+n
+w
+w
+w
+w
+w
+s
+sw
+e
+se
+se
+se
+se
+se
+# keys follow the tree, harpoon, keg, hut search, explosion
+strike flint
+
+
+e
+e
+e
+s
+s
+s
+s
+nw
+d
+d
+d
+# solution has a fourth D here; the way on is the hatchway: S, D
+s
+d
+e
+e
+e
+# keys: Nemo's speech
+
+
+
+e
+get jewels
+get pouch
+get gold
+u
+u
+u
+u

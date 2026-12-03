@@ -1,0 +1,238 @@
+# Timetrap (Spectrum, Quill) - winning script, derived from the game database
+# (no published solution). Blank lines are key presses. The repeated r (redescribe)
+# lines in the barn wait for the cat to come back until it can be caught.
+# key press
+
+# key press
+
+# key press
+
+w
+w
+w
+w
+s
+n
+s
+n
+s
+n
+w
+n
+u
+sear
+get cat
+d
+r
+r
+r
+r
+get cat
+r
+r
+r
+r
+get cat
+r
+r
+r
+r
+get cat
+r
+r
+r
+r
+get cat
+s
+e
+s
+give cat
+# key press
+
+n
+e
+e
+wait
+enter
+give watch
+s
+w
+w
+w
+s
+get meat
+n
+e
+e
+e
+e
+e
+s
+s
+s
+feed dog
+s
+e
+n
+sear
+get torch
+get knife
+e
+get flute
+n
+sear
+sear
+get news
+w
+n
+w
+untw wire
+# key press
+
+get wire
+e
+s
+d
+on torch
+exam door
+# key press
+
+inse news
+inse wire
+pull news
+drop wire
+drop news
+get key
+unlo door
+drop key
+u
+n
+w
+get gun
+e
+s
+d
+s
+1955
+get box
+s
+u
+push butt
+# key press
+
+# key press
+
+mark tree
+e
+e
+w
+s
+d
+d
+d
+w
+# key press
+
+# key press
+
+w
+n
+n
+n
+n
+n
+n
+wait
+# key press
+
+n
+n
+n
+n
+n
+wait
+# key press
+
+n
+w
+get shell
+get water
+e
+s
+s
+s
+s
+s
+pour water
+# key press
+
+w
+w
+w
+w
+shoo wolf
+w
+w
+drop shell
+w
+play flute
+give flute
+# key press
+
+s
+s
+n
+sear
+get box
+w
+w
+cut vine
+get vine
+make rope
+w
+s
+w
+n
+n
+n
+n
+fire gun
+give gun
+cut free
+s
+s
+s
+cut vine
+s
+s
+e
+e
+e
+e
+e
+e
+s
+s
+s
+s
+s
+secure rope
+d
+e
+s
+s
+s
+s
+w
+w
+u
+u
+u
+n
+n
+n
+push butt
+# key press
+
+# key press
+

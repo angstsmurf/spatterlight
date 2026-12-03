@@ -1,0 +1,165 @@
+# Wychwood (Larsoft). Solution: CASA 712, Solution_999_Wychwood.txt (from Acorn Electron Haven).
+# Two blank lines for the title key presses (the .z80 needs both; harmless in the .tzx).
+
+
+# the map is not needed and only six things can be carried
+drop map
+e
+e
+n
+examine pond
+get piping
+w
+w
+n
+n
+w
+open door
+enter cabin
+examine drawer
+get clip
+leave
+e
+n
+w
+push slab
+d
+open door
+go tunnel
+n
+d
+lift trapdoor
+d
+feel
+pull cord
+examine bed
+examine table
+examine shelf
+get newspaper
+get lighter
+u
+u
+s
+go door
+u
+e
+n
+n
+examine keyhole
+slide newspaper
+bend clip
+use wire
+pull newspaper
+get yale key
+open door
+go door
+climb stairs
+n
+n
+get chair
+s
+look up
+drop chair
+stand chair
+open panel
+go panel
+get bucket
+d
+w
+# drop the used wire to make room for the credit card
+drop wire
+examine bed
+get creditcard
+e
+d
+open door
+s
+s
+s
+e
+use creditcard
+drop creditcard
+enter cabin
+examine crate
+get squib
+leave
+w
+s
+s
+e
+e
+fill bucket
+w
+w
+n
+n
+n
+n
+n
+open door
+go door
+# the key is finished with once back inside; room is needed for flag and rod
+drop yale key
+e
+examine candelabrum
+pull candelabrum
+go opening
+get flag
+leave
+w
+w
+get rod
+n
+e
+open door
+light squib
+throw squib
+# the solution says "empty bucket"; the game wants "pour water"
+pour water
+# make room for the ladder
+drop lighter
+drop bucket
+go shed
+get ladder
+leave
+drop ladder
+climb wall
+jump down
+climb gate
+n
+e
+n
+n
+n
+examine tractor
+get flask
+e
+s
+go church
+listen
+leave
+w
+w
+s
+give flask
+get hook
+tie hook
+n
+n
+wave flag
+s
+throw flag
+n
+climb tree
+examine hollow
+# the solution says "use rod"; the game wants "hook box"
+hook box
+get box
+d
+clear leaves
+examine hollow
+get small key
+open box
+examine box
+get money
+examine money

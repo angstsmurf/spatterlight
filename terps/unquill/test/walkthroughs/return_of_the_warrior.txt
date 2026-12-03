@@ -1,0 +1,160 @@
+# Return of the Warrior. Solution: CASA 751 / Solution_1049_Return_of_the_Warrior.txt
+# The first (blank) line is the title-screen key press.
+
+w
+examine pool
+get net
+e
+e
+enter cave
+s
+use net
+get lantern
+# departures from the solution: free a hand, n n to leave the cave
+drop net
+n
+n
+s
+s
+s
+s
+s
+w
+up
+examine figure
+get tinderbox
+e
+e
+s
+up
+up
+up
+up
+s
+w
+s
+w
+get ball
+n
+e
+n
+e
+e
+go cabin
+examine chest
+open chest
+get scimitar
+n
+w
+s
+cut ropes
+s
+s
+chop brambles
+s
+chop brambles
+s
+push door
+s
+s
+s
+s
+e
+get rope
+w
+n
+n
+n
+light lantern
+w
+tie rope
+climb down
+get gold
+climb up
+e
+s
+s
+s
+w
+w
+give gold
+open window
+pull drapes
+give ball
+get hay
+go window
+e
+e
+give hay
+get horse
+ride horse
+w
+n
+e
+dismount
+s
+e
+get pick
+w
+s
+w
+examine debris
+examine mosaic
+read inscription
+e
+n
+n
+up
+up
+enter nest
+call quag
+go window
+e
+get bucket
+empty bucket
+s
+d
+d
+w
+fill bucket
+e
+u
+u
+n
+w
+w
+go fireplace
+examine wall
+push stones
+enter hole
+s
+open coffin
+examine siran
+drop scimitar
+get charm
+n
+go hole
+s
+s
+d
+d
+e
+examine cupboard
+drop tinderbox
+get keys
+w
+u
+u
+n
+e
+unlock door
+n
+# THROW WATER, not EMPTY BUCKET; then SMASH ICE with the pick
+throw water
+smash ice
+n
+wave charm
+l
+l
+l
+l

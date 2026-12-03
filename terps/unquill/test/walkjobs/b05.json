@@ -1,0 +1,175 @@
+[
+ {
+  "id": 304,
+  "slug": "king_otto_s_quest",
+  "title": "King Otto's Quest",
+  "alts": [
+   "King Otto's Quest"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2994_King_Otto_s_Quest/Solution_6940_King_Ottos_Quest_S_Robertson.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010849 King Otto_s Quest/King Otto's Quest - Alternate.tzx",
+   "zxdb/0010849 King Otto_s Quest/King Otto's Quest.tzx"
+  ]
+ },
+ {
+  "id": 312,
+  "slug": "la_princesa",
+  "title": "La Princesa",
+  "alts": [
+   "La Princesa"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3273_Princesa_La/Solution_25015_la_princesa_wt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006819 La Princesa/LAPRINCE.TAP",
+   "zxdb/0006819 La Princesa/La Princesa - Side 1.tzx",
+   "zxdb/0006819 La Princesa/La Princesa - Side 2.tzx"
+  ]
+ },
+ {
+  "id": 313,
+  "slug": "labarinth",
+  "title": "Labarinth",
+  "alts": [
+   "Labarinth"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3008_Labarinth/Solution_7150_Labarinth.txt"
+  ],
+  "other_refs": [
+   [
+    "RZX",
+    "https://www.rzxarchive.co.uk/l/labarinth.rzx",
+    "RZX Archive recording by Paul E. Collins (index https://www.rzxarchive.co.uk/l.php#labarinth)"
+   ]
+  ],
+  "files": [
+   "guild/Labarinth.tzx"
+  ]
+ },
+ {
+  "id": 317,
+  "slug": "landfall_on_rollus",
+  "title": "Landfall on Rollus",
+  "alts": [
+   "Landfall on Rollus"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1174_Landfall_On_Rollus/Solution_1589_Landfall_On_Rollus.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010851 Landfall on Rollus/Landfall On Rollus.tzx"
+  ]
+ },
+ {
+  "id": 318,
+  "slug": "laskar_s_crystals",
+  "title": "Laskar's Crystals",
+  "alts": [
+   "Laskar's Crystals"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/669_Laskar_s_Crystals/Solution_939_Laskars_Crystals.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Laurence/LASKAR.SNA"
+  ]
+ },
+ {
+  "id": 319,
+  "slug": "laskar_s_return",
+  "title": "Laskar's Return",
+  "alts": [
+   "Laskar's Return"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/715_Laskar_s_Return/Solution_1002_Laskars_Return.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Laurence/LRETURN.SNA"
+  ]
+ },
+ {
+  "id": 320,
+  "slug": "last_will_and_testament",
+  "title": "Last Will and Testament",
+  "alts": [
+   "Last Will and Testament"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/896_Last_Will_and_Testament_The/Solution_26708_the_last_will_and_testament_wt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "central/LASTWILL.Z80",
+   "central/Last Will And Testament.tzx"
+  ]
+ },
+ {
+  "id": 322,
+  "slug": "leo_wanker_s_quest",
+  "title": "Leo Wanker's Quest",
+  "alts": [
+   "Leo Wanker's Quest"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3025_Leo_Wanker_s_Quest/Solution_6639_Leo_Wankers_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0015429 Leo Wanker_s Quest/Leo Wanker's Quest.tzx",
+   "zxdb/0015429 Leo Wanker_s Quest/Leo Wanker's Quest.z80"
+  ]
+ },
+ {
+  "id": 325,
+  "slug": "loads_of_midnight",
+  "title": "Loads of Midnight",
+  "alts": [
+   "Loads of Midnight"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/327_Loads_of_Midnight/Solution_449_Loads_of_Midnight.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "crl/LOADSMI1.Z80",
+   "crl/Loads Of Midnight - Alternate.tzx"
+  ]
+ },
+ {
+  "id": 326,
+  "slug": "london_adventure",
+  "title": "London Adventure",
+  "alts": [
+   "London Adventure"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/328_London_Adventure/Solution_15270_London_Adventure.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006590 London Adventure/LONDONAD.Z80",
+   "zxdb/0006590 London Adventure/London Adventure.tzx"
+  ]
+ }
+]

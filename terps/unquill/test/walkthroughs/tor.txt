@@ -1,0 +1,180 @@
+# House on the Tor (Alan Davis) -- CASA 773, Solution 15557 (walk through with
+# Dorothy Millard, Spectrum)
+examine bed
+open drawer
+get wallet
+examine wallet
+examine painting
+read signature
+examine window
+e
+e
+s
+examine desk
+get twine
+examine twine
+examine chair
+sit chair
+examine chair
+get book
+read book
+u
+n
+w
+# wait for the post to arrive
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+look
+get envelope
+get letter
+open envelope
+i
+read letter
+examine keys
+get keys
+e
+open door
+e
+examine weeds
+get boots
+examine boots
+climb tree
+get kite
+examine kite
+d
+w
+close door
+w
+open door
+n
+close door
+e
+e
+d
+d
+examine nest
+get egg
+examine egg
+u
+wear boots
+n
+get moss
+s
+u
+e
+buy ticket
+upcombe
+pay
+e
+# one turn for the train to come in
+wait
+in
+wait
+wait
+wait
+out
+e
+u
+examine dog
+drop egg
+u
+unlock door
+open door
+n
+e
+n
+examine table
+get breadknife
+s
+w
+u
+w
+examine table
+read note
+# key press after the note
+
+get note
+examine shelves
+get journals
+read journals
+e
+e
+examine object
+cut string
+examine mirror
+enter mirror
+say hello
+w
+s
+s
+get rope
+examine dwarf
+extinguish lantern
+get rope
+n
+n
+d
+n
+w
+s
+examine tower
+tie twine
+fly kite
+look
+tie rope
+climb rope
+say hello
+climb rope
+n
+e
+s
+e
+s
+pick poppy
+s
+d
+# wait until Peter opens the block
+wait
+wait
+wait
+wait
+wait
+in
+s
+s
+examine pedestal
+examine dish
+put poppy
+put moss
+put envelope
+e
+e
+e
+s
+examine sundial
+turn pointer
+triangle
+s
+s
+examine pool
+d
+examine pyramid
+n
+n
+examine table
+say hello
+give journals
+s
+s
+wait
+# key presses through the ending
+
+
+

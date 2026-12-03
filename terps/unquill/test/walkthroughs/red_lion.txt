@@ -1,0 +1,318 @@
+# The Red Lion -- CASA solution 1406 (Doreen Bardon)
+# Empty lines after commands are "press any key" pauses.
+# five key presses through the instruction pages
+
+
+
+
+
+w
+n
+talk to merrick
+# five key presses: Merrick speaks
+
+
+
+
+
+tell me about red lion
+tell me about snyzer
+s
+w
+s
+w
+search warrior
+
+get cloak
+e
+exam cloak
+n
+e
+e
+n
+e
+exam river
+search river
+search mud
+
+get gold
+w
+s
+w
+s
+exam trader
+exam powder
+give gold
+n
+wear cloak
+e
+e
+s
+put powder in jug
+# wait for the chief to drink the wine, then two key presses
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+
+
+i
+get key
+n
+w
+n
+n
+exam tree
+pull branch
+
+e
+d
+unlock door
+open door
+
+e
+u
+s
+drop key
+drop cloak
+w
+s
+s
+e
+search bushes
+d
+get flute
+exam flute
+e
+n
+get horn
+talk to frandolor
+tell me about mire lord
+tell me about horn
+s
+w
+n
+w
+n
+e
+e
+score
+n
+n
+n
+# key press: captured
+
+search floor
+
+get bone
+exam bone
+pick lock
+
+w
+get plank
+exam plank
+w
+get bucket
+u
+e
+get suit
+wear suit
+e
+search bed
+
+get mirror
+w
+w
+u
+exam roof
+search roof
+
+get lead
+d
+d
+s
+# two key presses: the arrow strikes the armour
+
+
+s
+s
+s
+s
+e
+blow horn
+# key press: the eagle
+
+e
+play flute
+# key press: the snake is charmed
+
+search wizard
+
+get scroll
+read scroll
+w
+s
+say away
+# key press: the orcs vanish
+
+s
+# key press: the Orclord dies
+
+get crown
+exam crown
+score
+n
+n
+blow horn
+
+w
+w
+w
+s
+# the solution's DROP ALL is not understood; drop one by one
+drop horn
+drop bucket
+drop plank
+drop bone
+remove suit
+drop suit
+drop mirror
+drop lead
+drop flute
+drop crown
+drop scroll
+i
+swim pool
+get net
+u
+exam net
+get horn
+get plank
+get lead
+get bucket
+get crown
+n
+e
+e
+e
+blow horn
+
+e
+s
+exam goat
+climb tree
+drop net
+jump down
+milk goat
+n
+w
+blow horn
+
+w
+n
+n
+e
+give milk
+w
+listen
+s
+e
+talk to alchemist
+hello frey
+give lead
+# key press: the alchemist
+
+get gold
+score
+w
+n
+n
+w
+w
+n
+w
+give gold
+exam bushes
+search bushes
+
+get berry
+e
+s
+e
+e
+score
+s
+s
+s
+w
+w
+s
+e
+search bushes
+d
+e
+n
+# key press: Frandolor takes the berry and crown
+
+get glove
+exam glove
+wear glove
+talk to frandolor
+tell me about glove
+s
+w
+n
+w
+n
+e
+e
+n
+n
+e
+e
+score
+exam tower
+exam tree
+u
+exam gap
+lay plank across gap
+e
+u
+say fall auron
+
+get red lion
+exam red lion
+score
+d
+w
+d
+w
+w
+s
+s
+w
+w
+n
+e
+n
+d
+w
+u
+w
+s
+s
+w

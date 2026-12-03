@@ -1,0 +1,203 @@
+# The Swamp - from CASA solution 7248 (Dorothy Millard)
+# "kill orc" lines answer the orc, which appears at random; empty lines are "Press any key" pauses
+# THESWAMP.TAP shows an opening picture: one key press
+
+down
+north
+east
+east
+north
+north
+west
+west
+south
+get skull
+drop skull
+get pin
+north
+up
+north
+north
+north
+north
+get magnet
+south
+south
+kill orc
+south
+east
+south
+south
+east
+south
+south
+south
+get bottle
+north
+north
+hang bottle
+east
+get sand
+repair door
+north
+throw sand
+north
+north
+east
+down
+open trapdoor
+use magnet
+
+north
+up
+kill orc
+get spade
+get flowers
+down
+south
+use magnet
+
+drop magnet
+up
+west
+dig soil
+get tin
+drop spade
+south
+south
+south
+east
+turn tap
+fill tin
+west
+north
+get figure
+north
+west
+give water
+drop tin
+north
+kill orc
+north
+west
+give figure
+west
+get chippings
+north
+down
+east
+south
+give chippings
+east
+use flowers
+
+down
+east
+north
+north
+west
+open oven
+get tart
+south
+west
+north
+look teapot
+get key
+south
+kill orc
+west
+south
+down
+unlock cupboard
+drop key
+get book
+up
+north
+east
+east
+east
+south
+west
+up
+west
+west
+west
+north
+north
+give tart
+north
+get helmet
+wear helmet
+south
+south
+kill orc
+south
+south
+
+east
+east
+east
+east
+look bed
+look sock
+
+get coins
+west
+west
+west
+west
+south
+east
+down
+south
+south
+south
+east
+east
+buy batteries
+get batteries
+west
+west
+kill orc
+west
+north
+north
+get torch
+use batteries
+north
+north
+north
+north
+east
+east
+east
+down
+east
+open chest
+get boots
+wear boots
+west
+up
+west
+west
+west
+south
+
+east
+east
+kill orc
+east
+east
+south
+west
+west
+south
+south
+south
+east
+east
+north
+north
+give book
+enter
+pull wire

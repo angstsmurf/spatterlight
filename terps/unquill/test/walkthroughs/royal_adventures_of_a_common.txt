@@ -1,0 +1,166 @@
+# The Royal Adventure of a Common Frog (Terry Braverman, Automata).
+# Solution: CASA 455, Solution_638_Royal_Adventure_Frog.txt, by Zeljko Juric.
+# key press
+
+get lantern
+get dagger
+w
+n
+get mirror
+peer mirror
+s
+e
+d
+s
+get trousers
+wear trousers
+peer mirror
+w
+get shoes
+wear shoes
+get match
+strike match
+light lantern
+n
+kill piranha
+drop dagger
+s
+e
+d
+e
+n
+n
+e
+n
+n
+open door
+go through door
+w
+get shirt
+wear shirt
+e
+e
+s
+squash spider
+get key
+d
+d
+get rope
+e
+tie rope
+to hook
+down rope
+get scroll
+read scroll
+drop scroll
+e
+push door
+look
+pull ring
+n
+get band
+s
+pull door
+w
+u
+w
+u
+e
+u
+e
+open cupboard
+drop key
+get brush
+u
+e
+s
+sweep dust
+drop brush
+get medallion
+n
+w
+d
+d
+say time
+e
+look
+e
+read inscription
+touch door
+silver medallion
+drop medallion
+e
+d
+get gloves
+wear gloves
+u
+w
+s
+s
+get tin
+n
+n
+n
+e
+n
+read tablet
+e
+e
+d
+d
+d
+w
+get device
+open tin
+eat beans
+drop device
+e
+say life
+d
+kiss princess
+w
+s
+s
+s
+s
+get calendar
+read calendar
+say yes
+give band
+drop calendar
+w
+get crook
+n
+n
+w
+s
+u
+get tiara
+stand rock
+get tiara
+d
+n
+e
+e
+e
+s
+u
+get crown
+use crook
+get crown
+drop crook
+d
+n
+w
+s
+s
+s
+get balloon
+warm balloon
+read message
+w
+w
+wear tiara
+wear crown
+sit throne
+peer mirror

@@ -1,0 +1,75 @@
+# Treasure -- CASA 638, Solution 901 (Walter Pooley, Spectrum)
+# key press (title)
+
+go gate
+get match
+get door key
+e
+get sword
+n
+swim
+e
+n
+e
+get torch
+get yellow key
+w
+s
+w
+s
+light torch
+drop match
+d
+d
+e
+e
+ne
+kill orc
+exam orc
+get green key
+sw
+w
+w
+u
+u
+n
+n
+s
+e
+s
+get red key
+n
+se
+e
+climb into boat
+n
+n
+get blue key
+e
+s
+swim
+w
+e
+unlock door
+go through
+drop door key
+unlock chest
+open chest
+exam chest
+get chest
+get treasure
+n
+w
+n
+nw
+n
+w
+w
+s
+d
+d
+e
+n
+n
+n
+u

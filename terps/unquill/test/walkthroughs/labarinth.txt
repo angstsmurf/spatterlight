@@ -1,0 +1,108 @@
+# Labarinth (ZX). Solution: CASA 3008, Solution 7150 (Simon Avery game / Dorothy Millard, CPC walkthrough)
+# key press at the title
+
+e
+examine pond
+look
+get fairy
+examine fairy
+dig ground
+get key
+examine key
+w
+unlock gate
+open gate
+n
+n
+w
+examine moss
+talk moss
+look
+get gloworm
+examine gloworm
+e
+e
+e
+examine wall
+walk wall
+# key press
+
+w
+open door
+n
+n
+n
+e
+get basil
+examine basil
+examine steel door
+examine wooden door
+knock big knocker
+# key press
+
+e
+s
+# key press
+
+# key press
+
+e
+get wad
+w
+n
+# key press
+
+wear wad
+n
+e
+n
+w
+examine rocks
+jump rocks
+# key press
+
+w
+w
+w
+examine creatures
+get head
+# key press
+
+remove wad
+drop wad
+n
+climb rope
+# key press
+
+e
+e
+n
+n
+examine gates
+open gates
+n
+# key press
+
+drop basil
+n
+n
+e
+u
+get phial
+examine phial
+d
+w
+s
+w
+drink potion
+jump chasm
+# key press
+
+n
+enter castle
+sit throne
+# key press
+
+# key press
+
+say egg

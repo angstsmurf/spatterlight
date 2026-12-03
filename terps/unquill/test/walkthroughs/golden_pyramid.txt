@@ -1,0 +1,324 @@
+# Golden Pyramid (Laurence Creighton, Zenobi). CASA solution 19259, Terri Sheehan.
+# Empty lines are "press any key" pauses.
+# Departures: lightning in the village kills at a fixed in-area turn, so the first
+# village visit is shortened (river before cauldron, no early "say witch" or
+# "take flesh"); water is drunk after the flesh, when thirsty; hat worn after.
+inventory
+examine bird
+examine tree
+examine nest
+get egg
+wait
+get egg
+examine egg
+remove parachute
+
+get hook
+examine hook
+w
+search bushes
+
+examine monkey
+get monkey
+e
+e
+drop monkey
+
+e
+e
+examine metal
+w
+w
+w
+s
+down
+roll egg
+
+get python
+up
+n
+skin python
+
+s
+drop python
+n
+get skin
+examine skin
+twist skin
+tie skin
+s
+down
+throw hook
+
+up skin
+s
+w
+say chief
+
+s
+remove hat
+fill hat
+n
+w
+nw
+examine cauldron
+
+throw water
+take flesh
+se
+e
+s
+fill hat
+drink water
+wear hat
+n
+e
+n
+down skin
+pull skin
+
+get hook
+up
+n
+e
+e
+e
+throw flesh
+
+n
+up
+e
+s
+n
+e
+examine door
+examine ledge
+put feather
+
+remove feather
+w
+w
+down
+s
+w
+w
+w
+s
+down
+throw hook
+
+up skin
+s
+w
+w
+give feather
+sw
+get torch
+search hut
+
+get fruit
+ne
+
+nw
+light torch
+se
+e
+e
+n
+down skin
+pull skin
+
+get hook
+up
+n
+e
+e
+e
+n
+up
+e
+e
+enter pyramid
+examine panel
+examine duct
+shake duct
+down
+s
+e
+e
+e
+n
+examine bunk
+lift bunk
+examine skeleton
+examine talisman
+get talisman
+wear talisman
+s
+s
+examine granite
+s
+sail raft
+get urn
+examine urn
+fill urn
+wait
+say man
+give knife
+
+inventory
+examine stone
+sail raft
+dismantle raft
+
+get logs
+n
+insert logs
+
+move granite
+
+e
+e
+examine crate
+burn rope
+w
+e
+examine crate
+
+get map
+read map
+w
+w
+s
+get hook
+get hat
+wear hat
+get talisman
+get stone
+n
+n
+w
+w
+w
+n
+up
+remove hair
+drop talisman
+take hair
+tie hair
+down
+e
+
+e
+
+up
+w
+throw hook
+
+up skin
+e
+n
+nw
+up
+turn wheel
+down
+se
+se
+sw
+w
+down skin
+get rope
+w
+untie hair
+drop rope
+get hair
+get talisman
+thread talisman
+wear talisman
+get rope
+down
+s
+e
+e
+e
+s
+get logs
+s
+drop logs
+n
+get hat
+wear hat
+get talisman
+wear talisman
+get rope
+get stone
+s
+make raft
+sail raft
+wait
+give stone
+
+inventory
+examine token
+sail raft
+take urn
+n
+n
+w
+w
+w
+n
+throw water
+
+w
+w
+examine box
+insert token
+examine box
+
+get chalice
+examine chalice
+throw water
+
+e
+e
+up
+e
+up skin
+e
+n
+nw
+up
+fill chalice
+down
+gopo xhir
+
+down
+se
+se
+ne
+pull lever
+sw
+sw
+w
+down skin
+pull skin
+
+get hook
+w
+n
+w
+w
+down
+s
+w
+w
+w
+s
+down
+throw hook
+
+up skin
+s
+w
+give chalice

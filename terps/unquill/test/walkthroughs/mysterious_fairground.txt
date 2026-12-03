@@ -1,0 +1,184 @@
+# Mysterious Fairground (M. Knight, 1983). From CASA solution 10588 (Dorothy Millard).
+# key: title page
+
+se
+e
+get hat
+examine hat
+wear hat
+e
+examine flowers
+e
+get rope
+s
+get water
+drink water
+n
+w
+w
+s
+get iron bar
+get food
+eat food
+n
+w
+n
+look mirror
+break mirror
+drop iron bar
+get cross
+sw
+s
+e
+s
+s
+s
+get map
+read map
+u
+e
+get book
+read book
+s
+e
+pull lever
+drop cross
+n
+s
+s
+get sword
+get spade
+n
+n
+n
+s
+e
+e
+strike skeleton
+drop sword
+w
+get cloak
+wear cloak
+w
+ne
+get cross
+s
+e
+e
+enter passage
+s
+sail boat
+dig
+drop spade
+get coin
+sail boat
+drop map
+w
+insert coin
+remove panel
+go through opening
+get watch
+go through opening
+w
+d
+get medal
+throw rope
+climb rope
+e
+e
+s
+d
+get candlestick
+examine wall
+razida
+razida
+drop book
+drop hat
+drop cloak
+e
+e
+s
+w
+e
+w
+w
+read poster
+e
+s
+s
+drop watch
+drop medal
+climb tree
+get peanut
+d
+e
+examine slide
+get torch
+climb tree
+give peanut
+get battery
+d
+insert battery
+w
+s
+torch on
+nw
+n
+n
+get trumpet
+s
+e
+s
+s
+drop cross
+get watch
+get medal
+s
+e
+se
+e
+e
+s
+# the door has to be opened first
+open door
+go through door
+drop medal
+drop trumpet
+drop watch
+w
+n
+w
+w
+s
+e
+get darts
+throw darts
+get box
+open box
+drop box
+get dagger
+n
+e
+s
+go through door
+get carpet
+u
+u
+look window
+u
+slide down
+drop dagger
+drop candlestick
+go through door
+get medal
+get trumpet
+get watch
+u
+u
+u
+slide down
+drop torch
+drop carpet
+get dagger
+get candlestick
+s

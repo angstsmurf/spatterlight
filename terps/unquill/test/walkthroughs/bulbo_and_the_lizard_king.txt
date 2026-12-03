@@ -1,0 +1,263 @@
+# Bulbo and the Lizard-King (John Wilson). From the CASA solution 7011 (walk through by Dorothy Millard, Spectrum version).
+# Four key presses for the introduction pages.
+
+
+
+
+inventory
+examine pouch
+examine coins
+examine ring
+examine dagger
+hire elf
+examine elf
+w
+s
+examine donkey
+get rope
+n
+ne
+n
+e
+nw
+read sign
+n
+se
+examine dragon
+
+search backpack
+
+n
+n
+s
+s
+nw
+roll boulder
+
+
+w
+n
+# Optional, not in the solution: the Elf talks to the crow (5 points).
+elf help
+
+
+e
+e
+e
+se
+hide
+
+e
+lift donkey
+
+
+u
+
+e
+get rope
+se
+ne
+drop rope
+
+jump chasm
+se
+examine cave
+wait
+
+u
+examine hermit
+d
+jump chasm
+get rope
+w
+examine wolf
+search backpack
+feed wolf
+
+
+u
+move rocks
+
+u
+u
+# The solution leaves out S (plateau to the green valley).
+s
+d
+sw
+e
+wait
+
+
+
+read sign
+examine trolls
+get spade
+steal spade
+se
+
+
+sack elf
+hire archer
+examine archer
+hire dwarf
+examine dwarf
+hire giant
+examine giant
+s
+se
+w
+nw
+s
+examine lizard
+s
+examine bear
+archer help
+
+s
+e
+u
+climb carefully
+
+n
+u
+u
+se
+w
+# Optional, not in the solution: the Dwarf talks to the raven (5 points).
+dwarf help
+
+
+s
+examine river
+giant help
+
+sail boat
+
+n
+dwarf help
+
+se
+e
+nw
+dig sand
+
+se
+w
+nw
+s
+sail boat
+
+n
+e
+nw
+d
+d
+s
+d
+d
+w
+n
+n
+se
+e
+nw
+n
+sack dwarf
+drop rope
+
+hire elf
+hire thief
+examine thief
+s
+se
+w
+nw
+s
+s
+e
+u
+# Optional, not in the solution: the witch in the dark cave (5 points).
+jump ravine
+ne
+talk witch
+say falcon
+
+sw
+jump ravine
+climb carefully
+
+n
+u
+u
+se
+w
+s
+sail boat
+
+n
+se
+e
+nw
+enter tunnel
+e
+sw
+se
+examine tree
+climb over
+
+se
+e
+examine alcove
+
+archer help
+
+
+thief help
+
+
+in
+examine tapestry
+w
+n
+u
+s
+read notice
+clean notice
+
+read notice
+nw
+examine pit
+all push
+
+cross column
+e
+nw
+e
+e
+s
+examine guardian
+elf help
+
+s
+say move
+
+s
+u
+sw
+examine slab
+put dagger
+
+rub dagger
+
+d
+join hands
+think hate
+
+think dragon
+
+
+
+examine hole
+insert hand
+
+

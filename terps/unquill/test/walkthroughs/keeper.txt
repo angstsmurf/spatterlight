@@ -1,0 +1,218 @@
+# The Keeper. CASA solution 1151, Terri Sheehan.
+# Departures: TIE DOG / TO STOCKS are two inputs; extra WAITs at the CASTLE-AT-ARMS gate until Hood charges;
+# one of the southward moves to the bridge is SW; extra WAITs and repeated GRAB/TAKE/THROW PIKE (random).
+# Empty lines: title picture and four 'Press any key' pages.
+
+
+
+
+
+inventory
+ne
+take rope
+nw
+w
+w
+s
+n
+e
+tie dog
+# answer to TO WHAT?
+to stocks
+w
+s
+w
+take spade
+e
+n
+e
+untie dog
+e
+sw
+dig
+drop spade
+e
+take armour
+e
+ne
+w
+w
+w
+wear armour
+n
+e
+take rice
+w
+s
+wait
+e
+remove armour
+e
+e
+se
+sw
+s
+e
+read writing
+w
+s
+w
+up
+take key
+n
+se
+e
+e
+s
+up
+up
+e
+sw
+examine army
+give rice
+ne
+wear armour
+down
+nw
+sw
+se
+wait
+wait
+wait
+wait
+remove armour
+n
+take sword
+s
+nw
+w
+w
+s
+s
+s
+cut rope
+s
+take boat
+n
+sw
+se
+s
+take chalice
+n
+ne
+nw
+n
+n
+n
+drop chalice
+drop armour
+e
+s
+up
+up
+s
+cross river
+se
+sw
+n
+take silver
+take gold
+s
+nw
+ne
+cross river
+nw
+down
+down
+n
+w
+drop boat
+drop sword
+take armour
+take chalice
+n
+n
+ne
+nw
+w
+w
+s
+s
+w
+give silver
+take lamp
+wear armour
+take can
+e
+n
+n
+e
+s
+s
+s
+sw
+s
+s
+cross bridge
+give gold
+s
+remove armour
+s
+w
+w
+n
+e
+w
+e
+fill chalice
+s
+s
+s
+e
+s
+s
+wear armour
+oil armour
+wear armour
+s
+throw chalice
+take bones
+s
+e
+unlock door
+down
+take sceptre
+drop key
+up
+remove armour
+s
+se
+w
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wear armour
+w
+# fight Fendragon (random)
+grab pike
+grab pike
+grab pike
+grab pike
+throw pike
+take pike
+throw pike
+remove armour
+drop armour
+take princess
+n
+sw
+n
+e
+e
+ne
+s
+throw bones

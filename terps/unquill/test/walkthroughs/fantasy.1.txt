@@ -1,0 +1,179 @@
+# The Fantasy, part 1 - CASA 2810, solution 8253 (Dorothy Millard, Spectrum version)
+# Unwinnable as released: the unconditional LIGHT LAMP entry precedes the winning one
+# (the solution says a fixed version is needed). UnQuill swaps the two when it
+# loads the game (gamefix.c).
+# Departures: a second WAIT in the hut; one superfluous SOUTH in the store and the
+# second GET MATCHES left out. Empty lines are key presses (answering machine, drying
+# the clothes, swatting the spider).
+inventory
+examine coat
+examine clothes
+examine trousers
+examine watch
+examine food
+examine book
+read book
+drop book
+examine game
+examine phone
+simon jones
+d
+n
+w
+get milk
+examine milk
+drink milk
+e
+e
+e
+get knife
+examine knife
+e
+wait
+wait
+cut rope
+examine gag
+remove gag
+get wood
+examine wood
+open door
+hit man
+drop wood
+drop knife
+n
+examine bench
+sit down
+stand up
+n
+e
+e
+e
+n
+get crisps
+get sweets
+eat crisps
+eat sweets
+s
+e
+n
+e
+e
+examine box
+enter box
+read phone
+phone 4798369
+phone 4594285
+phone 4717186
+phone 4589925
+
+drop phone
+leave box
+e
+n
+n
+e
+examine temple
+s
+steal money
+n
+read instructions
+w
+n
+n
+get oil
+get pegs
+examine pegs
+s
+e
+get mirror
+examine mirror
+get comb
+examine comb
+comb hair
+drop comb
+n
+s
+w
+s
+s
+s
+e
+e
+e
+s
+e
+s
+get matches
+examine matches
+n
+w
+n
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+s
+e
+wash clothes
+dry clothes
+
+drop pegs
+w
+s
+get twigs
+light fire
+n
+n
+e
+e
+e
+e
+e
+e
+e
+n
+n
+w
+w
+n
+get examine jeans
+examine escalator
+u
+examine counter
+look
+examine diamond
+get diamond
+d
+e
+s
+e
+s
+s
+e
+e
+e
+s
+e
+s
+e
+e
+wipe mirror
+swat spider
+
+get spider
+wipe hand
+fill lamp
+the oil
+light lamp
+hold diamond
+over lamp
+hold mirror
+over diamond
+light lamp
+inventory

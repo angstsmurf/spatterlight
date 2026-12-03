@@ -1,0 +1,184 @@
+[
+ {
+  "id": 548,
+  "slug": "time_quest",
+  "title": "Time Quest",
+  "alts": [
+   "Time Quest"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1898_Time_Quest/Solution_8272_Time_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "Time Quest (Adventureworld).tzx"
+  ]
+ },
+ {
+  "id": 552,
+  "slug": "tor",
+  "title": "Tor",
+  "alts": [
+   "Tor"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/773_House_on_the_Tor_The/Solution_15557_House_on_the_Tor.txt"
+  ],
+  "other_refs": [
+   [
+    "RZX",
+    "https://www.rzxarchive.co.uk/h.php#housetor",
+    ""
+   ]
+  ],
+  "files": [
+   "48K/Alan D/TOR.SNA"
+  ]
+ },
+ {
+  "id": 554,
+  "slug": "tourist_trouble",
+  "title": "Tourist Trouble",
+  "alts": [
+   "Tourist Trouble"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3553_Tourist_Trouble/Solution_6926_Tourist_Trouble_ESP_Software.txt"
+  ],
+  "other_refs": [
+   "Sinclair User 1992-11 p33; Sinclair User 1992-12 p30"
+  ],
+  "files": [
+   "zxdb/0010945 Tourist Trouble/Tourist Trouble.tzx"
+  ]
+ },
+ {
+  "id": 556,
+  "slug": "trail",
+  "title": "Trail",
+  "alts": [
+   "Trail"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1071_Trail/Solution_1453_Trail.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0013154 Trail/Trail.tzx"
+  ]
+ },
+ {
+  "id": 559,
+  "slug": "treasure",
+  "title": "Treasure",
+  "alts": [
+   "Treasure"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/638_Treasure/Solution_901_Treasure.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010337 Treasure/r1/Treasure.tzx",
+   "zxdb/0010337 Treasure/r1/Treasure.z80"
+  ]
+ },
+ {
+  "id": 564,
+  "slug": "trixie_s_quest",
+  "title": "Trixie's Quest",
+  "alts": [
+   "Trixie's Quest"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3574_Trixie_s_Quest/Solution_6921_Trixies_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010950 Trixie_s Quest/Trixies Quest - Alternate.tzx",
+   "zxdb/0010950 Trixie_s Quest/Trixies Quest.tzx"
+  ]
+ },
+ {
+  "id": 567,
+  "slug": "twelve_days",
+  "title": "Twelve Days",
+  "alts": [
+   "Twelve Days"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1296_Twelve_Days_of_Christmas_The/Solution_1758_Twelve_Days_of_Christmas.txt"
+  ],
+  "other_refs": [
+   [
+    "RZX",
+    "https://www.rzxarchive.co.uk/t.php#twelvedays",
+    "YouTube https://youtu.be/U6ZiasrfRfc"
+   ]
+  ],
+  "files": [
+   "48K/Diane R/12DAYS1.SNA",
+   "48K/Diane R/12DAYS2.SNA",
+   "48K/Diane R/12DAYS3.SNA"
+  ]
+ },
+ {
+  "id": 569,
+  "slug": "underworld_the_village",
+  "title": "Underworld - The Village",
+  "alts": [
+   "Underworld - The Village"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1074_Underworld_The_Village/Solution_1455_Underworld_the_Village.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010369 Underworld - The Village/The Village Underworld - Alternate.tzx",
+   "zxdb/0010369 Underworld - The Village/The Village Underworld.tzx",
+   "zxdb/0010369 Underworld - The Village/The Village Underworld.z80"
+  ]
+ },
+ {
+  "id": 570,
+  "slug": "urban_upstart",
+  "title": "Urban Upstart",
+  "alts": [
+   "Urban Upstart"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/571_Urban_Upstart/Solution_7997_Urban_Upstart.txt",
+   "games/solutions/casa/571_Urban_Upstart/Solution_809_Urban_Upstart.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Jason M/URBAN.SNA"
+  ]
+ },
+ {
+  "id": 571,
+  "slug": "urquahart_castle",
+  "title": "Urquahart Castle",
+  "alts": [
+   "Urquahart Castle"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3596_Urquahart_Castle/Solution_13804_Urquahart_Castle.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "central/URQUAHCA.Z80",
+   "central/Urquahart Castle.tzx"
+  ]
+ }
+]

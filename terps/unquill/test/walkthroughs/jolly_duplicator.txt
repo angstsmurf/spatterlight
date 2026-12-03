@@ -1,0 +1,135 @@
+# Jolly Duplicator -- CASA 2972, Solution 6966 (Dorothy Millard, Spectrum version)
+# empty lines are key presses; "no" answers the instructions question
+
+no
+drop anchor
+u
+d
+e
+get user
+read user
+open envelope
+get fiver
+d
+get ball
+u
+w
+load cannon
+fire cannon
+d
+w
+n
+get camera
+exam camera
+n
+w
+get jelly babies
+e
+n
+n
+no
+n
+n
+e
+n
+get aqua lungs
+s
+w
+w
+n
+e
+get idol
+smash idol
+read paper
+w
+w
+n
+n
+buy drink
+tip barman
+s
+s
+w
+w
+n
+e
+d
+exam chest
+get plank
+u
+w
+s
+s
+e
+s
+e
+s
+w
+w
+s
+s
+wear aqua lungs
+w
+w
+d
+get key
+u
+e
+e
+n
+e
+e
+s
+press lever
+get knife
+n
+w
+w
+n
+e
+e
+n
+get aerosol
+s
+w
+w
+s
+e
+e
+e
+e
+s
+exam man
+get lantern
+read card
+ring 51487
+exam lantern
+n
+n
+n
+e
+d
+read sign
+e
+spray aerosol
+at cyclops
+look
+use plank
+unlock chest
+get mk2
+e
+e
+e
+s
+s
+s
+s
+e
+s
+s
+s
+enter boat
+# score before the last move
+score
+e
+

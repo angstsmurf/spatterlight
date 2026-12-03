@@ -1,0 +1,331 @@
+# The Prospector (Tartan Software) - from CASA solution 1219 (Terri Sheehan)
+inventory
+s
+w
+e
+e
+buy candies
+w
+s
+s
+e
+take razor
+w
+w
+take bar
+s
+search straw
+look
+take hammer
+e
+n
+n
+n
+n
+e
+s
+take bag
+examine bag
+unwind bag
+n
+w
+s
+s
+s
+s
+e
+e
+tie string to cord
+n
+pull string
+s
+untie string
+w
+w
+n
+n
+n
+w
+take hat
+throw hat
+e
+take hat
+wear hat
+s
+s
+s
+w
+steal horse
+e
+n
+n
+n
+n
+e
+s
+eat candies
+take nails
+n
+e
+s
+ride horse
+s
+w
+s
+e
+remove stone
+ride horse
+e
+s
+s
+s
+dismount
+drop horse
+w
+w
+s
+s
+examine stage
+examine seat
+smash seat
+take saw
+n
+n
+e
+s
+up
+e
+open wardrobe
+examine wardrobe
+look
+take hook
+take mattress
+n
+throw mattress
+jump
+e
+e
+e
+s
+sharpen saw
+sharpen razor
+n
+saw wood
+w
+w
+take horse
+ride horse
+n
+n
+n
+w
+w
+n
+e
+n
+n
+dismount
+drop horse
+w
+s
+cut rope
+drop razor
+take rope
+n
+e
+drop bar
+drop saw
+w
+w
+s
+e
+buy axe
+buy lamp
+w
+tie hook to string
+s
+e
+buy whiskey
+w
+s
+s
+s
+buy gun
+n
+n
+n
+n
+n
+e
+e
+n
+n
+e
+climb tree
+down
+chop tree
+look
+remove branches
+look
+take logs
+make raft
+take raft
+w
+s
+s
+take horse
+n
+n
+e
+tie rope to raft
+tie rope to horse
+w
+untie rope
+untie rope
+drop horse
+take rope
+drop hammer
+drop box
+n
+e
+n
+shout to miner
+throw rope to miner
+pull rope
+n
+e
+give whiskey
+n
+search floor
+look
+take soap
+w
+search junk
+look
+take wire
+take vase
+examine vase
+soap vase
+insert hand
+examine map
+drop vase
+drop soap
+e
+s
+pick lock
+examine cupboard
+look
+take oil
+fill lamp
+drop wire
+drop can
+take matches
+w
+s
+s
+w
+s
+s
+s
+take bar
+e
+e
+light lamp
+n
+e
+s
+e
+s
+extinguish lamp
+drop lamp
+drop matches
+s
+w
+w
+n
+swap axe
+s
+s
+w
+shoot snake
+drop gun
+lower hook
+take bucket
+drop hook
+s
+w
+w
+light lantern
+e
+s
+climb ladder
+e
+w
+down
+take ladder
+n
+e
+prop ladder
+drop lantern
+climb ladder
+e
+open window
+look
+down
+open crate
+look
+drop bar
+take dynamite
+take fuse
+close crate
+climb crate
+w
+down
+take lantern
+take ladder
+tie fuse
+w
+s
+prop ladder
+climb ladder
+e
+insert dynamite
+take fuse
+w
+down
+n
+light fuse
+s
+climb ladder
+e
+pour water
+take gold
+w
+down
+n
+e
+n
+e
+n
+extinguish lantern
+drop lantern
+e
+e
+n
+take lamp
+take matches
+light lamp
+n
+w
+n
+w
+s
+extinguish lamp
+w
+w
+drop hat
+w
+w
+s
+s
+w

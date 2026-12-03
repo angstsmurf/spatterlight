@@ -1,0 +1,123 @@
+# Trixie's Quest (Arthur Simmons) -- CASA 3574, Solution 6921 (Dorothy
+# Millard, Spectrum)
+# key press (title)
+
+n
+n
+s
+e
+e
+e
+e
+examine cupboard
+examine table
+e
+examine chest
+r
+get sheet
+w
+n
+examine sink
+open oven
+examine shelf
+s
+w
+w
+w
+w
+wear sheet
+n
+remove sheet
+drop sheet
+n
+examine leaves
+r
+get coin
+s
+s
+s
+s
+e
+examine logs
+r
+get twig
+examine twig
+w
+n
+n
+e
+e
+e
+e
+s
+throw coin
+make wish
+get wand
+n
+w
+n
+examine straw
+r
+wave wand
+r
+get ladder
+s
+w
+wave wand
+r
+get club
+w
+w
+n
+n
+n
+u ladder
+get key
+d
+s
+s
+s
+w
+w
+drop ladder
+e
+e
+s
+s
+s
+wave wand
+r
+get spade
+n
+e
+unlock door
+drop key
+in
+examine table
+r
+get ring
+out
+w
+n
+n
+w
+s
+s
+hit giant
+wear ring
+s
+# key press (the giant speaks)
+
+dig ground
+drop spade
+get mouse
+n
+n
+w
+drop club
+remove ring
+get ladder
+u ladder
+part leaves
+give mouse
+climb owl

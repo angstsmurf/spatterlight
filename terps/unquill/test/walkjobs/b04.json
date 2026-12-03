@@ -1,0 +1,174 @@
+[
+ {
+  "id": 280,
+  "slug": "jack_in_magicland",
+  "title": "Jack in Magicland",
+  "alts": [
+   "Jack in Magicland"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2956_Jack_in_Magicland/Solution_6942_Jack_in_Magicland.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0006496 Jack in Magicland/JACKMAGI.Z80",
+   "zxdb/0006496 Jack in Magicland/Jack In Magicland - Alternate.tzx",
+   "zxdb/0006496 Jack in Magicland/Jack In Magicland.tzx"
+  ]
+ },
+ {
+  "id": 283,
+  "slug": "janitor_jim",
+  "title": "Janitor Jim",
+  "alts": [
+   "Janitor Jim"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/10007_Janitor_Jim/Solution_23607_Janitor_Jim_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0038331 Janitor Jim/JanitorJim.tzx"
+  ]
+ },
+ {
+  "id": 284,
+  "slug": "jason_and_the_golden_fleece",
+  "title": "Jason and the Golden Fleece",
+  "alts": [
+   "Jason and the Golden Fleece"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2961_Jason_and_the_Golden_Fleece/Solution_8234_Jason_and_The_Golden_Fleece.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010836 Jason and the Golden Fleece/Jason & The Golden Fleece - Alternate.tzx",
+   "zxdb/0010836 Jason and the Golden Fleece/Jason & The Golden Fleece.tzx"
+  ]
+ },
+ {
+  "id": 286,
+  "slug": "jersey_quest",
+  "title": "Jersey Quest",
+  "alts": [
+   "Jersey Quest"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2963_Jersey_Quest/Solution_6964_Jersey_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010837 Jersey Quest/Jersey Quest.tzx"
+  ]
+ },
+ {
+  "id": 288,
+  "slug": "jhothamia_6",
+  "title": "Jhothamia 6",
+  "alts": [
+   "Jhothamia 6"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/984_Jhothamia_6/Solution_1338_Jhothamia_6.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010841 Jhothamia 6/Jhothamia 6 - Alternate.tzx",
+   "zxdb/0010841 Jhothamia 6/r1/Jhothamia 6.tzx"
+  ]
+ },
+ {
+  "id": 289,
+  "slug": "jock_and_the_beanstalk",
+  "title": "Jock and the Beanstalk",
+  "alts": [
+   "Jock and the Beanstalk"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2968_Jock_and_the_Beanstalk/Solution_6965_Jock_and_The_Beanstalk_A_Fitzsimmons.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0009867 Jock and the Beanstalk/JOCK&T~1.Z80",
+   "zxdb/0009867 Jock and the Beanstalk/Jock And The Beanstalk.tzx"
+  ]
+ },
+ {
+  "id": 292,
+  "slug": "jolly_duplicator",
+  "title": "Jolly Duplicator",
+  "alts": [
+   "Jolly Duplicator"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2972_Jolly_Duplicator/Solution_6966_Jolly_Duplicator_Michael_Monaghan.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006515 Jolly Duplicator/JOLLYDUP.Z80"
+  ]
+ },
+ {
+  "id": 295,
+  "slug": "journey_to_death",
+  "title": "Journey to Death",
+  "alts": [
+   "Journey to Death"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/987_Journey_to_Death/Solution_1341_Journey_Death.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "guild/Journey To Death.tzx"
+  ]
+ },
+ {
+  "id": 297,
+  "slug": "kaa_s_kingdom",
+  "title": "Kaa's Kingdom",
+  "alts": [
+   "Kaa's Kingdom"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/298_Kaa_s_Kingdom/Solution_15017_Kaas_Kingdom.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010845 Kaa_s Kingdom/Kaa's Kingdom - Text Only.tzx",
+   "zxdb/0010845 Kaa_s Kingdom/Kaa's Kingdom.tzx"
+  ]
+ },
+ {
+  "id": 299,
+  "slug": "ken_richards_l_ira_di_anubi",
+  "title": "Ken Richards: L'Ira di Anubi",
+  "alts": [
+   "Ken Richards: L'Ira di Anubi"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/5477_Ken_Richards_L_Ira_di_Anubi/Solution_11625_Ira_di_Anubi.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0027178 Ken Richards_ L_Ira di Anubi/KenRichards-LIraDiAnubi.tzx"
+  ]
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "id": 203,
+  "slug": "faulty_towers",
+  "title": "Faulty Towers",
+  "alts": [
+   "Faulty Towers"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/200_Faulty_Towers/Solution_271_Faulty_Towers.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006289 Faulty Towers/FAULTY-T.TAP",
+   "zxdb/0006289 Faulty Towers/Faulty Towers.tzx"
+  ]
+ },
+ {
+  "id": 205,
+  "slug": "firelance",
+  "title": "Firelance",
+  "alts": [
+   "Firelance"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1203_Firelance/Solution_1632_Firelance.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010796 Firelance/Firelance.tzx"
+  ]
+ },
+ {
+  "id": 207,
+  "slug": "flameout",
+  "title": "Flameout",
+  "alts": [
+   "Flameout"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/756_Flameout/Solution_19261_Flameout.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Laurence/FLAMEOUT.SNA"
+  ]
+ },
+ {
+  "id": 210,
+  "slug": "for_your_thighs_only",
+  "title": "For Your Thighs Only",
+  "alts": [
+   "For Your Thighs Only"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/212_For_Your_Thighs_Only/Solution_288_For_Your_Thighs_Only.txt",
+   "games/solutions/casa/212_For_Your_Thighs_Only/Solution_9502_For_Your_Thighs_Only.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006318 For Your Thighs Only/FYTO1.Z80",
+   "zxdb/0006318 For Your Thighs Only/FYTO2.Z80",
+   "zxdb/0006318 For Your Thighs Only/For Your Thighs Only - Part 1.tzx",
+   "zxdb/0006318 For Your Thighs Only/For Your Thighs Only - Part 2.tzx"
+  ]
+ },
+ {
+  "id": 211,
+  "slug": "forest_of_evil",
+  "title": "Forest of Evil",
+  "alts": [
+   "Forest of Evil"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/5410_Forest_of_Evil/Solution_21563_Forest_of_Evil_walkthrough_zx_spectrum.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0027885 Forest of Evil/Forest Of Evil.z80"
+  ]
+ },
+ {
+  "id": 213,
+  "slug": "forgotten_city",
+  "title": "Forgotten City",
+  "alts": [
+   "Forgotten City"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/633_Forgotten_City/Solution_6702_Forgotten_City.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006322 Forgotten City/FORGCITY.Z80",
+   "zxdb/0006322 Forgotten City/Forgotten City - Alternate - Part 1.tzx",
+   "zxdb/0006322 Forgotten City/Forgotten City - Alternate - Part 2.tzx",
+   "zxdb/0006322 Forgotten City/Forgotten City - Part 1.tzx"
+  ]
+ },
+ {
+  "id": 215,
+  "slug": "fortress_of_keler",
+  "title": "Fortress of Keler",
+  "alts": [
+   "Fortress of Keler"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1171_Fortress_of_Keler/Solution_1585_Fortress_of_Keler.txt"
+  ],
+  "other_refs": [
+   "Sinclair User 1993-4 p26"
+  ],
+  "files": [
+   "zxdb/0010803 Fortress of Keler/Fortress Of Keler.tzx"
+  ]
+ },
+ {
+  "id": 216,
+  "slug": "four_minutes_to_midnight",
+  "title": "Four Minutes to Midnight",
+  "alts": [
+   "Four Minutes to Midnight"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/213_Four_Minutes_to_Midnight/Solution_289_Four_Minutes_to_Midnight.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/8th Day/MINUTES.SNA"
+  ]
+ },
+ {
+  "id": 219,
+  "slug": "fuddo_and_slam",
+  "title": "Fuddo and Slam",
+  "alts": [
+   "Fuddo and Slam"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/220_Fuddo_and_Slam/Solution_15408_Fuddo_Slam.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Balrog/FUDDO.SNA"
+  ]
+ },
+ {
+  "id": 220,
+  "slug": "funhouse",
+  "title": "Funhouse",
+  "alts": [
+   "Funhouse"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2840_Funhouse/Solution_7106_Funhouse_Pacific.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006343 Funhouse/FUNHOUSE.TAP",
+   "zxdb/0006343 Funhouse/Funhouse.tzx"
+  ]
+ }
+]

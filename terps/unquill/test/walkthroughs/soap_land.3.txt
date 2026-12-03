@@ -1,0 +1,17 @@
+# Soap Land (Zodiac 1987). Solutions: CASA 3432, 10545 (part order) and 10024 (Terri Sheehan).
+# Part 1, second visit (93 points). Empty lines are key presses.
+
+load
+s
+s
+enter club
+
+
+out
+i
+score
+e
+se
+y
+
+

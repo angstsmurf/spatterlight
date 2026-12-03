@@ -1,0 +1,340 @@
+# April 7th (Geoff Lynas, Zenobi). From the CASA solution 6993, walkthrough by Dorothy Millard.
+# Keys: four key presses get past the picture (.z80 only) and the introduction pages;
+# the .sna and .tzx read the fourth as an empty command. Blank lines after the
+# transporter buttons, searches, EXAMINE SAFE/BENCH and some doors are key presses.
+# Wins 100% when MINUS stops at 0 as in the Quill; unquill_cli wraps it to 255, so the
+# flood and generator counters (flags 15 and 9) run down from the start: LEVEL 4
+# floods at PRESS BLACK and the generator blows up near turn 242.
+
+
+
+
+open cabinet
+get red pass
+open door
+show red pass
+go through door
+north
+north
+north
+east
+east
+south
+get power cell
+north
+press button
+
+south
+south
+up
+north
+west
+west
+south
+east
+get laser rifle
+examine laser rifle
+insert power cell
+west
+south
+east
+press yellow
+
+west
+north
+north
+north
+north
+east
+east
+search body
+
+get helmet
+examine helmet
+wear helmet
+west
+west
+south
+south
+south
+south
+east
+press red
+
+west
+north
+north
+north
+west
+north
+west
+north
+fire laser
+east
+north
+east
+fire laser
+search shop
+
+get visor
+attach visor
+west
+south
+west
+south
+east
+south
+south
+show red pass
+go through door
+north
+get suit
+wear suit
+get boots
+wear boots
+south
+go through door
+close door
+north
+north
+west
+north
+fire laser
+search shop
+
+get wrench
+east
+search body
+
+get direction finder
+north
+east
+south
+
+get gloves
+wear gloves
+north
+
+west
+south
+west
+south
+east
+south
+south
+east
+south
+south
+east
+press black
+
+west
+west
+get spark plug
+east
+north
+north
+west
+south
+examine bench
+
+search policeman
+
+get gold security pass
+north
+east
+east
+east
+south
+down
+north
+north
+press button
+
+west
+west
+west
+west
+show gold pass
+go through door
+get first aid kit
+go through door
+close door
+east
+east
+east
+show red pass
+go through door
+close door
+pull lever
+
+
+show red pass
+go through door
+west
+north
+north
+east
+get lager
+west
+north
+north
+search body
+
+get socks
+remove boots
+wear socks
+wear boots
+south
+south
+south
+south
+west
+north
+get manual
+examine manual
+south
+west
+north
+get test tube
+south
+drop gold pass
+east
+east
+south
+south
+east
+press yellow
+
+drop wrench
+drop first aid kit
+drop lager
+drop direction finder
+drop laser
+drop spark plug
+press green
+
+west
+west
+examine safe
+
+get map
+east
+south
+west
+get geiger counter
+east
+north
+north
+north
+east
+east
+get food bar
+north
+get fresh vegetables
+south
+push button
+
+south
+south
+up
+north
+west
+west
+north
+north
+north
+examine robot
+insert test tube
+drop manual
+get robot
+south
+south
+# The flood comes one description later here than the solution says: R , then a key press.
+r
+
+drop red pass
+drop map
+drop food bar
+west
+west
+get fuel drum
+east
+north
+east
+get oil can
+west
+west
+search body
+
+get medallion
+wear medallion
+east
+north
+north
+east
+east
+east
+search body
+
+get key
+west
+west
+west
+south
+south
+south
+east
+get spark plug
+west
+north
+north
+east
+east
+pull lever
+
+insert plug
+mount bike
+start engine
+
+
+stop engine
+get key
+dismount bike
+push lever
+drop robot
+drop oil
+mount bike
+start engine
+
+stop engine
+get key
+dismount bike
+west
+west
+south
+south
+east
+get wrench
+get first aid kit
+get lager
+get food
+get map
+get direction finder
+get laser
+west
+north
+north
+east
+east
+mount bike
+start engine
+
+
+stop engine
+dismount bike
+get can
+push lever
+
+
+# Two key presses for the lift and the dawn; the game then scores itself.

@@ -1,0 +1,318 @@
+# Snowdrop (A. and P. Broadhurst). Solution: CASA 8019, Solution 22460, Gareth Pitchford.
+# Empty lines are key presses. QUIT ends the baby section, as in the solution.
+
+exam door
+get key
+exam key
+unlock door
+get boxes
+exam boxes
+climb boxes
+exam cot
+
+get rattle
+get dummy
+suck dummy
+get nappy
+exam nappy
+get bottle
+drink bottle
+go hole
+shake rattle
+get snake
+give rattle
+yes
+help
+quit
+
+help
+i
+go door
+exam door
+exam skylight
+exam bed
+
+exam blanket
+
+get key
+unlock door
+
+n
+e
+exam squirrel
+exam hole
+
+get soap
+exam soap
+n
+e
+read notice
+s
+e
+e
+s
+e
+w
+n
+exam gate
+open gate
+knock
+
+
+s
+w
+exam pond
+n
+n
+e
+w
+s
+n
+exam pile
+w
+s
+s
+exam stone
+get sword
+s
+s
+s
+w
+exam fairy
+give soap
+
+get boots
+e
+e
+n
+e
+exam dragon
+kick dragon
+kill dragon
+w
+w
+n
+n
+n
+n
+w
+n
+w
+wear boots
+exam pond
+
+get frog
+exam frog
+w
+n
+e
+w
+s
+n
+roll manure
+w
+s
+s
+s
+s
+e
+e
+in
+w
+w
+n
+n
+n
+n
+w
+n
+n
+e
+wash
+w
+n
+w
+get bucket
+fill bucket
+n
+n
+e
+w
+s
+s
+s
+e
+s
+e
+in
+exam lamp
+
+get bulb
+ne
+e
+s
+u
+n
+empty water
+exam orchid
+get orchid
+s
+d
+shake stalagtite
+get scissors
+u
+n
+cut beard
+drop bucket
+drop scissors
+drop boots
+get beard
+e
+e
+s
+se
+examine tree
+
+get key
+use net
+drop net
+nw
+n
+w
+w
+n
+n
+ne
+se
+unlock door
+in
+throw frog
+exam books
+exam cauldron
+
+get pea
+n
+w
+s
+s
+e
+s
+se
+e
+e
+read banner
+e
+shoot giant
+in
+s
+s
+exam hole
+
+drop key
+get handbag
+exam handbag
+open handbag
+
+get coin
+n
+e
+e
+sw
+get twig
+e
+e
+e
+exam crocodiles
+give handbag
+
+get toothpaste
+swim
+exam sign
+
+exam knight
+e
+give coin
+e
+n
+exam fountain
+
+get band
+make catapult
+e
+n
+exam vine
+exam rubble
+
+exam cross
+exam ledge
+shoot pot
+drop catapult
+get garlic
+get cross
+eat garlic
+u
+u
+u
+u
+
+u
+u
+u
+e
+exam bed
+
+exam princess
+kiss princess
+clean teeth
+kiss princess
+give beard
+get princess
+w
+d
+d
+d
+d
+d
+d
+d
+s
+s
+w
+w
+w
+w
+w
+nw
+w
+in
+w
+n
+w
+w
+w
+nw
+n
+w
+w
+s
+d
+n
+w
+sw
+out
+w
+w
+n
+n
+exam jehovah
+give cross
+n
+n
+w
+n
+s
+remove beard
+s
+# key presses
+
+

@@ -1,0 +1,147 @@
+# Escape from Sylon 6 (C. & S. Woodhouse, Kingsoft)
+# Solution: CASA 2771, Solution_7095, walk through by Dorothy Millard (Spectrum version)
+# two key presses for the introduction pages
+# (the game knows the diagonals only as NE, NW, SE, SW)
+
+
+look through telescope
+sw
+sw
+nw
+nw
+sw
+sw
+nw
+nw
+west
+open cupboard
+open packet
+get dressing
+use dressing
+north
+lie down
+south
+east
+se
+# one more SE than the solution, to the walkway junction
+se
+sw
+west
+open boxes
+get bomb
+se
+south
+east
+drop bomb
+west
+south
+get laser
+sw
+se
+se
+ne
+get cutters
+sw
+nw
+nw
+west
+get suit
+wear suit
+nw
+# the game spells it cannisters
+open cannisters
+get fuel rods
+se
+east
+ne
+north
+east
+east
+east
+east
+east
+east
+east
+straighten table
+look under table
+get key
+north
+nw
+nw
+nw
+east
+unlock locker
+open locker
+get helmet
+wear helmet
+west
+nw
+get card
+se
+south
+south
+south
+se
+examine panel
+use computer
+south
+south
+shoot spectra
+examine spectra
+get disc
+sw
+south
+south
+west
+sw
+south
+east
+north
+drop laser
+get oxygen
+wear oxygen
+get laser
+south
+examine airlock
+insert card
+enter airlock
+operate door
+leave airlock
+se
+walk around hole
+se
+operate door
+enter airlock
+operate door
+leave airlock
+south
+examine clamps
+shoot clamps
+insert fuel
+north
+examine hanger
+operate door
+enter airlock
+operate door
+leave airlock
+nw
+walk around hole
+nw
+operate door
+enter airlock
+operate door
+leave airlock
+west
+north
+ne
+east
+north
+north
+ne
+examine teleporter
+press 0993
+examine deck
+examine instruments
+insert disc
+start engine
+gun off

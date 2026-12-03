@@ -1,0 +1,129 @@
+# Loads of Midnight, part 1 (ZX). Solution: CASA 327, Solution 449 (Vaxalon)
+# key press
+
+# key press
+
+n
+# key press
+
+# key press
+
+s
+e
+e
+e
+e
+# key press
+
+se
+take coat
+examine pockets
+examine bottle
+nw
+w
+w
+w
+w
+n
+nw
+# key press
+
+ne
+n
+ne
+n
+n
+w
+in
+give bottle
+# key press
+
+take clock
+out
+e
+s
+s
+sw
+s
+# departure: the solution skips the way back through the access gate
+sw
+se
+s
+e
+e
+e
+e
+e
+ne
+n
+e
+examine lake
+wait
+look
+take photo
+ne
+ne
+e
+in
+give photo
+take key
+out
+w
+sw
+sw
+w
+s
+sw
+w
+w
+w
+w
+w
+in
+unlock door
+# key press
+
+take card
+examine machine
+press button
+# key press
+
+# key press
+
+# key press
+
+d
+# key press
+
+out
+e
+e
+e
+e
+ne
+ne
+e
+e
+examine door
+insert card
+# key press
+
+# key press
+
+# key press
+
+take pills
+out
+w
+w
+n
+w
+nw
+# key press
+
+n
+eat pills
+in
+press button
+# key press
+

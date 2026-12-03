@@ -182,7 +182,8 @@ void opch32(char ch)
      * next one overwrites: the space in the early games' "I \b can also
      * see", or the colon Bajke's runner prints after the day; here, where
      * nothing printed can be taken back, it prints nothing. */
-    if (!(space && ch == ' ') && !(linefeed && ch == '\n') && !(xpos == 0 && ch == ' ')
+    if (!(space && ch == ' ') && !(linefeed && ch == '\n')
+	&& !(xpos == 0 && ch == ' ' && (!runner_wraps || linefeed))
 	&& ch != 8)
 	put_ch(ch);
 
@@ -211,11 +212,14 @@ void opch32(char ch)
     /* autowrap ... in the original output  */
     else if (xpos == SCREEN_COLS - 1)
     {
-	/* ended line directly after a word, so we need an extra space */
-	if (!space)
+	/* ended line directly after a word, so we need an extra space,
+	 * unless the runner would have moved the word down whole: then
+	 * the row's end says nothing, as the text was not laid out
+	 * for it */
+	if (!space && !runner_wraps)
 	    put_ch(' ');
 	xpos = 0;
-	pad_track(ch, col, 1);
+	pad_track(ch, col, !runner_wraps);
 	col = -1;
     }
 

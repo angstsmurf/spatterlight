@@ -1,0 +1,396 @@
+# Magical Mystery Tour (the Adventure Probe release = John Schofield revision)
+# solution: CASA 15473 by Dorothy Millard
+
+
+inventory
+examine suit
+examine ticket
+enter bus
+
+wait
+
+
+s
+w
+in
+examine stove
+examine soot
+out
+e
+n
+e
+wash hands
+
+look
+get amulet
+examine amulet
+wear amulet
+examine toad
+kiss toad
+
+
+
+examine lilypad
+
+get gem
+examine gem
+dig mud
+
+get pouch
+open pouch
+w
+s
+u
+u
+examine nest
+
+get acorn
+d
+drop acorn
+
+examine hideaway
+
+get parchment
+read parchment
+
+d
+n
+w
+w
+n
+get garlic
+examine vegetation
+
+get henbane
+w
+get sage
+nw
+e
+get cuckoo
+sw
+e
+n
+board bus
+
+wait
+
+
+
+e
+examine box
+push button
+
+
+w
+s
+read sign
+s
+dig gravel
+
+get coin
+n
+n
+w
+w
+read sign
+enter door
+examine bar
+
+get glass
+fill glass
+drink beer
+
+
+examine crack
+
+examine crack
+get cap
+wear cap
+d
+light match
+
+
+examine hole
+
+get onion
+u
+# added: OUT leaves the inn (LEAVE INN is not understood)
+out
+e
+e
+wait
+n
+n
+light match
+
+examine crack
+u
+
+w
+n
+read sign
+buy vouchers
+give gem
+s
+se
+get rod
+catch duck
+catch duck
+catch duck
+
+
+s
+get rings
+throw rings
+throw rings
+throw rings
+
+
+sw
+get rifle
+shoot rifle
+
+
+unlock stocks
+eat tomato
+
+
+
+w
+w
+fight boxer
+
+
+
+
+examine stars
+get silver star
+
+u
+
+e
+e
+n
+enter bus
+s
+swim river
+e
+e
+examine spike
+get spike
+
+burst balloons
+with rifle
+
+drop rifle
+drop vouchers
+n
+examine moat
+fish
+fish
+fish
+
+examine drawbridge
+jump moat
+climb tree
+examine castle
+examine moat
+d
+get pole
+vault moat
+swim moat
+
+drop sword
+
+nw
+vault moat
+
+get wood
+s
+examine cauldron
+drop wood
+
+light wood
+
+mix sage
+
+mix onion
+
+mix henbane
+
+mix cuckoo
+
+spell magic
+
+get shield
+examine shield
+n
+n
+examine wraith
+wave garlic
+
+
+examine well
+d
+d
+light match
+
+
+get sword
+u
+help
+spin cap
+
+
+s
+u
+u
+n
+examine wall
+point amulet
+
+e
+examine witch
+
+examine sofa
+examine bust
+
+kill witch
+
+
+
+insert star
+rub star
+insert star
+
+get calendar
+read calendar
+
+examine eyes
+examine mouth
+examine teeth
+pull tooth
+
+
+examine gocart
+enter gocart
+examine gocart
+insert coin
+
+pull lever
+
+read sign
+help
+w
+# key press
+
+n
+examine cauldron
+help
+examine frogs
+catch frog
+
+catch frog
+
+catch frog
+catch frog
+catch frog
+catch frog
+drop frog
+into cauldron
+drink soup
+examine ring
+wear ring
+rub ring
+
+examine clocks
+examine grandfather clock
+examine cuckoo clock
+examine ornate clock
+help
+stop pendulum
+
+kill witch
+
+
+
+
+rub ring
+
+s
+help
+light match
+
+examine lift
+enter lift
+pull rope
+
+help
+spin cap
+
+
+enter hall
+
+u
+examine window
+d
+examine dais
+
+examine cage
+open cage
+
+kill tiger
+
+
+enter cage
+
+rub ring
+
+examine throne
+
+move throne
+kill witch
+
+
+
+
+get apple
+move throne
+
+help
+examine bricks
+pull brick
+
+light match
+
+
+unlock box
+
+get broom
+e
+give apple
+to cat
+
+kill witch
+
+
+move bed
+
+u
+examine window
+fly
+
+inventory
+examine suit
+enter bus
+
+drive bus
+
+help
+stop bus
+# key press
+
+# key press
+
+# key press
+

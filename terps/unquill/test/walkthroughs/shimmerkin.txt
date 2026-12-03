@@ -1,0 +1,410 @@
+# Shimmerkin (Christopher Hester).
+# Solution: CASA 3410, Solution_7224_Shimmerkin.txt, by Dorothy Millard.
+# The solution works as written.
+examine cage
+examine bars
+get bar
+e
+talk elf
+kill elf
+e
+get gold
+w
+talk guard
+wait
+wait
+wait
+look
+kill guard
+drop bar
+talk wizard
+s
+nw
+n
+get loaf
+w
+talk chef
+n
+e
+examine tiles
+break tiles
+get knife
+w
+s
+e
+s
+se
+sw
+give loaf
+read scroll
+drop scroll
+ne
+s
+talk wizard
+examine bookcase
+n
+e
+talk elfin
+kill elfin
+drop knife
+se
+ne
+examine grill
+open grill
+w
+get axe
+ne
+talk mutant
+get jar
+examine jar
+nw
+w
+n
+w
+w
+s
+w
+s
+open jar
+drop jar
+se
+sw
+get cheese
+ne
+se
+s
+e
+s
+in
+talk vicar
+give cheese
+e
+e
+e
+e
+s
+s
+talk angrilon
+throw holy water
+get staff
+examine staff
+n
+n
+n
+examine pool
+drop arm
+drop axe
+s
+examine fountain
+get coin
+w
+s
+s
+give coin
+give gold
+n
+n
+n
+w
+w
+w
+n
+nw
+nw
+n
+e
+n
+e
+e
+e
+e
+talk witch
+give mirror
+examine bookcase
+get plaque
+read plaque
+drop plaque
+s
+examine chandelier
+climb mutant
+examine chandelier
+climb down
+get diamond
+s
+nw
+nw
+w
+w
+s
+w
+s
+se
+s
+get pig
+n
+se
+s
+e
+s
+s
+e
+e
+s
+give diamond
+give pig
+n
+n
+n
+get rose
+w
+w
+w
+n
+nw
+nw
+n
+e
+e
+s
+s
+get torch
+se
+drop plank
+e
+ne
+w
+give rose
+e
+s
+w
+w
+nw
+se
+get plank
+nw
+nw
+n
+w
+s
+se
+drop plank
+se
+s
+e
+e
+e
+s
+s
+s
+give necklace
+extinguish torch
+give torch
+n
+n
+n
+w
+w
+w
+n
+nw
+nw
+n
+n
+e
+s
+n
+e
+examine bones
+e
+s
+w
+s
+examine bones
+get hand
+n
+w
+s
+w
+w
+w
+s
+s
+se
+se
+s
+e
+e
+e
+e
+drop hand
+w
+w
+w
+w
+n
+nw
+w
+get hammer
+e
+drop longsword
+get plank
+se
+s
+u
+u
+d
+w
+w
+examine boat
+fix boat
+drop hammer
+e
+e
+n
+n
+d
+e
+e
+e
+s
+s
+s
+give torch
+n
+n
+n
+w
+w
+w
+u
+u
+s
+w
+w
+climb in boat
+n
+w
+w
+n
+w
+n
+climb out
+e
+e
+in
+e
+s
+examine eye
+examine base
+read base
+examine eye
+e
+s
+examine plinth
+read plinth
+w
+w
+n
+examine grass
+open trapdoor
+d
+s
+examine pool
+get body
+examine body
+n
+u
+n
+out
+w
+w
+climb in boat
+s
+e
+s
+e
+e
+s
+climb out
+e
+e
+n
+n
+d
+e
+e
+e
+e
+drop body
+w
+w
+w
+w
+n
+nw
+get longsword
+nw
+n
+e
+e
+s
+kill wizard
+look
+get volume
+s
+s
+give volume
+inventory
+n
+nw
+n
+w
+s
+se
+se
+s
+u
+u
+s
+in
+kill dragon
+drop lance
+get treasure
+get head
+out
+n
+n
+d
+e
+e
+e
+e
+drop head
+w
+w
+s
+examine graveyard
+examine cross
+open coffin
+get legs
+examine legs
+n
+e
+e
+drop legs
+get statue
+get axe
+s
+s
+e
+ne
+n
+sw
+nw
+e
+n
+w
+examine rulgruk
+kill rulgruk
+n
+give statue

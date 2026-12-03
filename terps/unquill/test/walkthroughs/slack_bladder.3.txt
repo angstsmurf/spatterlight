@@ -1,0 +1,53 @@
+# Slack Bladder (Moonchild Software). Solution: CASA 3425, Solution 11135, boldir.
+# Script 3 of 6: part 1, second visit.
+# Empty lines are key presses. The parts alternate between the two sides, carrying the saved position.
+
+
+
+# LOAD reads the position saved by the previous script
+load
+s
+u
+w
+u
+
+d
+e
+s
+s
+s
+w
+u
+w
+w
+n
+shoot king
+n
+shoot queen
+examine queen
+w
+shoot henry
+shoot jester
+e
+s
+s
+e
+e
+d
+e
+n
+n
+n
+e
+u
+in
+examine console
+insert nri
+
+pull lever
+
+out
+y
+
+
+

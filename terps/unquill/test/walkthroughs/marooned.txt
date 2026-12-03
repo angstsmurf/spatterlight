@@ -1,0 +1,453 @@
+# Marooned (ZX, Zenobi, Laurence Creighton) - CASA solution 1020 (game 728), by Terri Sheehan
+# the game only knows the one- and two-letter direction words
+# key press: opening story
+
+examine sea
+# key press
+
+e
+s
+n
+n
+# key press
+
+w
+examine fin
+ride dolphin
+# key press
+
+take tips
+read tips
+# key press
+
+drop tips
+examine rope
+examine ladder
+drop ladder
+# key press
+
+climb ladder
+climb rope
+# key press
+
+n
+examine tower
+in
+examine pews
+look under pews
+take book
+examine book
+pray
+# key press
+
+take paper
+read paper
+# key press
+
+drop paper
+drop book
+e
+climb rope
+# key press
+
+take card
+down rope
+w
+out
+e
+n
+examine tree
+# key press
+
+say man
+# key press
+
+# key press
+
+examine man
+# key press
+
+examine branch
+take branch
+undress man
+# key press
+
+search clothes
+# key press
+
+take coin
+s
+e
+examine guard
+e
+w
+n
+take clothes
+examine clothes
+wear clothes
+s
+e
+e
+ibonez
+# key press
+
+e
+s
+roll boulder
+in shed
+get axe
+push lawnmower
+# key press
+
+take bar
+out
+n
+ne
+sw
+e
+e
+chop tree
+drop axe
+take tree
+s
+examine men
+say men
+carry tree
+# key press
+
+roll boulder
+# key press
+
+e
+n
+pry boards
+# key press
+
+drop bar
+in
+search shop
+# key press
+
+search shop
+# key press
+
+take key
+examine key
+take lamp
+out
+s
+w
+n
+w
+w
+ne
+cross pit
+give coin
+cross pit
+jump
+n
+e
+type 1455
+# key press
+
+in
+open refrigerator
+# key press
+
+unlock refrigerator
+# key press
+
+drop key
+look in refrigerator
+take meat
+look under bench
+# key press
+
+out
+w
+w
+throw meat
+# key press
+
+take pizza
+e
+e
+in
+take gun
+out
+w
+w
+on lamp
+w
+hook boat
+# key press
+
+in boat
+# key press
+
+e
+off lamp
+drop gun
+e
+s
+jump
+s
+sw
+e
+e
+s
+light branch
+n
+w
+w
+w
+w
+w
+in
+e
+climb rope
+# key press
+
+burn rope
+# key press
+
+slide down
+# key press
+
+# key press
+
+take rope
+w
+out
+e
+e
+e
+e
+s
+tie rope
+# key press
+
+jump
+on lamp
+take oars
+climb rope
+untie rope
+# key press
+
+take rope
+off lamp
+n
+w
+ne
+cross pit
+jump
+n
+w
+w
+in boat
+# key press
+
+# key press
+
+# key press
+
+drop card
+in boat
+# key press
+
+e
+take gun
+w
+in boat
+# key press
+
+drop gun
+w
+examine bush
+search bush
+shake bush
+# key press
+
+get object
+examine object
+e
+n
+ne
+push button
+drop object
+sw
+nw
+n
+read sign
+take sign
+examine sign
+cross marsh
+# key press
+
+examine wheel
+turn wheel
+cross marsh
+# key press
+
+drop sign
+s
+se
+ne
+take object
+push button
+# key press
+
+sw
+s
+drop oars
+take card
+n
+ne
+e
+examine shed
+insert card
+# key press
+
+in shed
+take spade
+out
+drop card
+e
+examine carpet
+lift carpet
+# key press
+
+down steps
+climb steps
+e
+search workshop
+examine box
+look in box
+# key press
+
+take fuse
+examine fuse
+w
+n
+s
+out
+w
+sw
+s
+drop lamp
+take oars
+drop fuse
+n
+nw
+n
+take sign
+cross marsh
+# key press
+
+dig
+# key press
+
+take tin
+examine tin
+cross marsh
+# key press
+
+drop sign
+s
+se
+s
+take fuse
+n
+ne
+e
+e
+n
+open tin
+insert fuse
+open tin
+s
+down steps
+sprinkle tin
+# key press
+
+# key press
+
+take hook
+climb steps
+out
+w
+sw
+s
+take lamp
+n
+ne
+e
+e
+tie rope
+# key press
+
+throw rope
+# key press
+
+climb rope
+on lamp
+take globe
+down rope
+off lamp
+examine globe
+turn globe
+turn 4
+# key press
+
+take knife
+drop lamp
+out
+w
+sw
+s
+take gun
+n
+nw
+n
+take sign
+cross marsh
+# key press
+
+examine rock
+examine hole
+look through hole
+# key press
+
+in hole
+wait
+wait
+wait
+# key press
+
+open drum
+fire drum
+# key press
+
+drop gun
+remove clothes
+grease body
+# key press
+
+take knife
+in hole
+# key press
+
+examine chest
+examine straps
+cut straps
+# key press
+
+look in chest
+# key press
+
+take crown
+# key press
+
+examine crown
+examine dinghy
+in dinghy

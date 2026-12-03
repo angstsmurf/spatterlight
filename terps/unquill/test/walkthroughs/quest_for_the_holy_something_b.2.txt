@@ -1,0 +1,211 @@
+# Quest for the Holy Something (Craig Davies) part 2
+# CASA solution 3303/7874 (Terri Sheehan). Empty lines are key presses.
+# First key loads part 1's save. Extra waits for the barrel.
+# Variant for the "Quest For..." and "Alternate" tapes: one extra key press at the title.
+
+
+s
+s
+
+s
+e
+e
+s
+open safe
+
+take joystick
+n
+
+take tray
+s
+cheat
+n
+n
+n
+n
+n
+w
+nw
+read sign
+ring bell
+
+take excalibur
+se
+e
+n
+n
+read signpost
+w
+nw
+ne
+e
+ne
+read notice
+n
+n
+e
+press button
+
+help
+throw rope
+
+u
+u
+u
+u
+
+kiss princess
+
+kiss frog
+
+examine spindle
+
+
+
+d
+
+d
+d
+e
+examine coffin
+open coffin
+
+
+move coffin
+
+take grail
+w
+d
+d
+e
+d
+
+
+e
+
+wait
+d
+s
+s
+e
+e
+e
+s
+s
+
+
+examine case
+e
+e
+e
+u
+
+
+wait
+wait
+
+
+swim e
+n
+dig
+
+take map
+take note
+read note
+examine map
+s
+e
+e
+s
+dig
+
+take chest
+n
+w
+w
+put note
+throw bottle
+
+wait
+n
+n
+w
+w
+w
+w
+w
+nw
+ne
+e
+ne
+n
+n
+e
+press button
+
+throw rope
+
+d
+e
+
+
+d
+
+wait
+wait
+wait
+wait
+wait
+leave barrel
+
+
+e
+e
+
+
+take bow
+take arrow
+w
+n
+u
+n
+
+
+w
+n
+u
+examine gunship
+w
+n
+take treasure
+w
+w
+u
+w
+s
+wait
+wait
+help
+throw spanner
+
+s
+d
+s
+swim
+
+s
+s
+w
+w
+w
+w
+s
+s
+s
+s
+s
+s
+s
+s
+y
+

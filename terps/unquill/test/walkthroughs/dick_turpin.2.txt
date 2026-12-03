@@ -1,0 +1,161 @@
+# Dick Turpin part 2 (B. J. Curtis, 1985). From the CASA solution 7081, by Dorothy Millard.
+# Start-up waits for a key press (the title screen), then the code from the end of part 1,
+# then a key press (ANYKEY) after the part two introduction.
+
+67gh
+
+inventory
+examine pouch
+# Not in the solution: mounted on the horse at the start, the pocket holds a parchment;
+# the extra point makes 100%.
+mount horse
+examine pocket
+dismount
+n
+w
+examine gate
+pull bolt
+open gate
+w
+s
+examine haystack
+get knife
+examine knife
+n
+e
+e
+s
+e
+n
+n
+n
+e
+se
+in
+examine sacks
+examine chest
+cut rope
+get rope
+get lantern
+examine lantern
+out
+nw
+s
+s
+s
+w
+w
+n
+w
+in
+n
+examine scarecrow
+get hat
+examine hat
+examine band
+get needle
+repair pouch
+wear hat
+examine scarecrow
+get seed
+w
+examine wall
+examine brambles
+examine lever
+get paper
+read paper
+drop paper
+pull lever
+e
+s
+w
+examine goose
+give seed
+w
+n
+examine door
+open door
+in
+n
+examine mat
+pull mat
+examine trapdoor
+s
+s
+examine man
+examine bench
+get match
+examine match
+tie man
+get key
+n
+out
+s
+e
+n
+w
+light match
+light lantern
+drop match
+in
+d
+s
+stab trooper
+examine farmer
+cut thong
+get warrant
+read warrant
+n
+u
+out
+e
+s
+s
+in
+examine pig
+examine trough
+drop knife
+get bucket
+examine bucket
+fill bucket
+shoot man
+# Key press after the shooting (ANYKEY) where the solution loads the gun (nothing to load yet).
+
+examine body
+get shot
+load gun
+get florin
+examine florin
+out
+n
+w
+examine pump
+pull handle
+s
+throw water
+n
+e
+s
+in
+fill bucket
+out
+n
+w
+s
+throw water
+examine doors
+unlock doors
+in
+examine cart
+harness horse
+ride cart
+out
+n
+e
+e
+e
+n
+read notice
+cross bridge
+give warrant
+give florin

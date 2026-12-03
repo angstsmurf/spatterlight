@@ -1,0 +1,147 @@
+# Survival (Anthony Beck) - CASA solution 7246 by Dorothy Millard
+# games/solutions/casa/3494_Survival/Solution_7246_Survival.txt
+# key presses for the title and help pages: three, four in the "Alternate" tape (the others ignore the extra)
+# departures: W, W, DROP LAMP (leaving the office with the lamp pulls the plug);
+# no W after INSERT CARD (it carries you in); SAY WATER works the fourth time;
+# an extra E in the forest on the way back to the ladder
+
+
+
+
+inventory
+eat pasty
+examine lamp
+examine watch
+drop watch
+east
+south
+south
+east
+east
+down
+west
+west
+get plug
+break open
+examine key
+east
+east
+east
+plug in lamp
+east
+open cabinet
+west
+west
+drop lamp
+south
+south
+down
+north
+south
+south
+east
+south
+south
+west
+south
+south
+north
+north
+east
+south
+north
+north
+north
+north
+down
+north
+west
+use crowbar
+switch off
+east
+south
+south
+turn dial
+north
+north
+north
+up
+up
+up
+north
+north
+up
+west
+west
+north
+north
+undo belt
+south
+east
+east
+east
+east
+north
+north
+west
+get money
+east
+south
+south
+west
+south
+east
+buy ticket
+examine ticket
+west
+south
+board train
+south
+yes
+south
+east
+north
+east
+up
+west
+south
+west
+hit guard
+search body
+get card
+west
+insert card
+north
+north
+get mini
+examine mini
+down
+north
+say water
+say water
+say water
+say water
+insert pass
+get documents
+south
+south
+south
+up
+south
+south
+east
+east
+east
+north
+east
+down
+east
+north
+east
+south
+east
+east
+east
+east
+east
+

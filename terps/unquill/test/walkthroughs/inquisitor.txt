@@ -1,0 +1,316 @@
+# Inquisitor (Bill & Marion Clews). Solution: CASA 2942_Inquisitor,
+# Solution_6978_Inquisitor_B_and_M_Clews.txt (Dorothy Millard). Scores 100%.
+# Blank lines are key presses (title and pause messages).
+# Departures from the solution: SAIL N (not SAIL EAST), EXAMINE MAP (not READ
+# MAP), repeated E until the minotaur wanders in, repeated W back to the
+# beautiful valley, the mortuary wall examination left out, NE N from the copse
+# to the cave, one more S out of the passages, S before LEAVE CAVE, a fourth W
+# in the chasm, and PADDLE CANOE after GET CANOE.
+# key press (title / pause)
+
+
+
+enter gate
+speak master
+speak man
+swap discs
+father camillus
+speak beggar
+give coin
+get medallion
+examine medallion
+w
+w
+n
+look up
+wait
+go monastery
+pull rope
+father camillus
+follow monk
+give medallion
+get codex
+s
+e
+n
+read inscription
+examine altar
+push side
+get coin
+get map
+examine map
+s
+s
+buy rope
+get rope
+n
+w
+s
+speak woman
+enter well
+examine water
+get spanner
+use spanner
+w
+u
+climb tree
+d
+e
+n
+n
+examine map
+board sloop
+sail n
+u
+go gate
+w
+s
+enter cave
+speak oracle
+leave cave
+e
+e
+n
+go ravine
+get knife
+u
+jump ravine
+get quiver
+jump ravine
+n
+get strychnos
+mix strychnos
+get curare
+s
+examine tree
+enter bole
+get bow
+leave bole
+w
+e
+fire arrow
+skin minotaur
+get skin
+wear skin
+get horn
+w
+blow horn
+drop horn
+drop skin
+n
+n
+push rock
+get grapnel
+enter hut
+get tools
+get twine
+leave hut
+s
+s
+drop grapnel
+drop knife
+get wood
+get sail
+build raft
+get grapnel
+get knife
+sail raft
+dismantle raft
+drop tools
+get twine
+w
+w
+throw grapnel
+w
+w
+w
+w
+d
+enter door
+dismantle jar
+get viscera
+enter door
+u
+e
+e
+d
+enter door
+get bar
+enter door
+d
+give viscera
+enter door
+use bar
+u
+s
+get cord
+n
+drop knife
+u
+get isis
+drop isis
+get amulet
+w
+n
+u
+e
+s
+u
+examine wall
+e
+enter door
+sit chair
+s
+u
+u
+e
+enter door
+enter shrine
+get osiris
+sit chair
+examine sarcophagus
+lift lid
+look up
+use pulley
+examine sarcophagus
+go sarcophagus
+unwrap mummy
+get icon
+get bandage
+go shaft
+e
+use bandage
+e
+enter door
+push jar
+get torch
+d
+enter coracle
+sail coracle
+examine vines
+climb vine
+sw
+sw
+ne
+n
+enter cave
+n
+n
+examine boulder
+push boulder
+push boulder
+push boulder
+s
+leave cave
+sw
+s
+examine copse
+get branch
+ne
+n
+enter cave
+n
+use branch
+n
+n
+examine bridge
+cross bridge
+examine door
+push button
+n
+wedge door
+use branch
+get dagger
+examine dagger
+s
+s
+s
+s
+burn ant
+s
+leave cave
+e
+cut vine
+drop amulet
+get vine
+w
+enter cave
+n
+n
+n
+use vine
+examine remains
+get plank
+w
+w
+w
+w
+examine river
+make paddle
+drop dagger
+get canoe
+paddle canoe
+climb vine
+examine ant
+burn ant
+sw
+sw
+go copse
+search copse
+get cymbal
+leave copse
+ne
+n
+go cave
+n
+n
+n
+d
+w
+w
+w
+w
+climb tree
+examine eggs
+bang cymbal
+get eggs
+climb tree
+e
+drop cymbal
+speak man
+give eggs
+follow man
+examine wall
+rub wall
+n
+e
+e
+e
+e
+s
+get red ring
+d
+examine skeleton
+get note
+read note
+u
+n
+w
+w
+w
+w
+s
+e
+climb vine
+i
+sw
+sw
+enter copse
+enter box
+answer phone
+yes
+press button
+get voucher
+read voucher
+score
+answer telephone

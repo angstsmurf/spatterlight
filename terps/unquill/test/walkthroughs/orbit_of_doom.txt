@@ -1,0 +1,129 @@
+# Orbit of Doom. From CASA solution 6957 (Dorothy Millard).
+# two key presses: introduction
+
+
+open locker
+get jetpack
+wear jetpack
+get cannon
+east
+examine vdu
+east
+open panel
+open box
+get azq
+old
+get azq
+new
+slot azq
+west
+examine vdu
+get disc
+examine disc
+insert disc
+press di
+examine vdu
+press j
+# key press: the journal
+
+press st
+wait
+wait
+# departure: wait until the ship has landed
+wait
+wait
+redescribe
+down
+west
+get page
+examine page
+west
+search plasmoid
+east
+east
+east
+wait
+wait
+shoot quark
+use knife
+inventory
+drop cannon
+south
+eat fruit
+south
+south
+south
+get fahforr
+examine fahforr
+east
+get pogeywart
+examine pogeywart
+west
+# departure: the walk back from the ford, left out by the solution
+north
+north
+north
+north
+examine bush
+west
+nw
+use jetpack
+in
+light torch
+west
+down
+search body
+get serum
+up
+east
+east
+use jetpack
+se
+se
+eat fruit
+north
+north
+use jetpack
+north
+north
+give tusk
+south
+se
+south
+east
+east
+search camp
+get pod
+south
+west
+examine pyramid
+open door
+use key
+in
+light torch
+down
+throw serum
+down
+examine cavern
+use knife
+up
+up
+south
+east
+north
+west
+west
+south
+south
+get object
+examine object
+replace sprogue
+use fahforr
+west
+west
+north
+north
+north
+north
+west
+up

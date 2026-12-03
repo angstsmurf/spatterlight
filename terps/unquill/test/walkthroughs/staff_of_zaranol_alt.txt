@@ -1,0 +1,204 @@
+# The Staff of Zaranol - from CASA solution 13661 (Terri Sheehan)
+# this release needs one key press fewer for the title pages
+
+
+
+
+
+i
+open chest
+open book
+read book
+call lan
+open chest
+take knife
+exam knife
+read book
+draw circle
+east
+north
+read book
+drop book
+drop knife
+south
+south
+east
+exam jars
+take rod
+take mercury
+take salt
+take sulphur
+west
+north
+north
+mix mercury
+mix salt
+mix sulphur
+throw crucible
+drop rod
+take knife
+take book
+south
+west
+take lamp
+west
+south
+west
+take eye
+west
+west
+sit down
+exam hole
+insert eye
+take glove
+wear glove
+remove robe
+drop robe
+east
+open cupboard
+take mask
+wear mask
+take mirror
+take robe
+zaranols
+wear robe
+east
+take staff
+# solution omits this east
+east
+south
+east
+down
+north
+north
+kill bat
+north
+west
+west
+read inscription
+west
+drop book
+take ring
+exam ring
+wear ring
+take book
+west
+drop book
+take chain
+wear chain
+take book
+south
+south
+kill guard
+drop book
+south
+south
+remove cap
+south
+open coffin
+no
+wear cap
+east
+south
+south
+down
+north
+north
+north
+west
+west
+west
+west
+south
+south
+take book
+north
+north
+east
+east
+east
+east
+south
+south
+south
+south
+look around
+examine floor
+read writing
+south
+south
+east
+unbolt door
+east
+give mirror
+west
+west
+look around
+read writing
+call lan
+read writing
+open
+drop book
+down
+bang staff
+take lamp
+read book
+call lan
+walk away
+take tooth
+west
+north
+north
+north
+north
+north
+east
+east
+east
+east
+south
+south
+south
+drop book
+south
+south
+south
+take bead
+north
+north
+north
+up
+west
+south
+drop bead
+north
+east
+down
+take book
+up
+west
+south
+read scroll
+look around
+drop lamp
+take wood
+exam wood
+read runes
+call lan
+read runes
+drop wood
+take bead
+throw bead
+enter opening
+remove cap
+look cap
+wear cap
+examine wall
+break wall
+staff
+read book
+call lan
+untie birds
+take stone
+call asmodeus
+hit staff

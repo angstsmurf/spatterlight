@@ -1,0 +1,443 @@
+# I Will Survive (How to Die in the Nuclear Age), ZX Spectrum.
+# Derived from the game's database (no published solution).
+# Goal: be alive when the turn counter reaches 768, sheltering in the cellar
+# with the window left intact (no radiation), eating and drinking as needed.
+# Three key presses: title, radio wake-up, and one more.
+
+
+
+# Trip 1: water containers, fresh food, milk and fruit; turn off the gas.
+out
+down
+down
+north
+open cupboard
+get saucepan
+tap on
+fill saucepan
+get bowl
+fill bowl
+get fresh
+open door
+out
+east
+south
+south
+get milk
+north
+north
+west
+in
+south
+nw
+get fruit
+se
+in
+switch
+open door
+down
+down
+switch
+drop saucepan
+drop bowl
+drop fresh
+drop milk
+drop fruit
+# Trip 2: vegetables, tomatoes and the watering can; drink at the tap.
+up
+up
+out
+north
+out
+north
+north
+get vegetables
+in
+get tomatoes
+get can
+out
+south
+south
+in
+fill can
+drink water
+drink water
+drink water
+drink water
+south
+in
+down
+down
+drop vegetables
+drop tomatoes
+drop can
+# Trip 3: the bucket and the food from next door; drink at the tap.
+up
+up
+out
+north
+out
+east
+open door
+in
+get bucket
+out
+west
+north
+east
+east
+south
+break window
+get food
+out
+north
+west
+west
+south
+in
+fill bucket
+drink water
+drink water
+drink water
+drink water
+south
+in
+down
+down
+drop bucket
+drop food
+# Wait for the bomb (WAIT skips turns until turn 512), then sit out the
+# nuclear winter, eating and drinking when the game says to. The late WEST
+# moves away from the cellar's east end, where for the first 40 turns past
+# 768 a process entry would skip the end-of-game check.
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get fresh
+eat food
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get fruit
+eat fruit
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get saucepan
+drink saucepan
+drop saucepan
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get vegetables
+eat vegetables
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+drink bowl
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get can
+drink can
+drop can
+wait
+wait
+get tomatoes
+eat tomatoes
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get food
+eat food
+wait
+wait
+wait
+wait
+wait
+wait
+get milk
+drink milk
+drop milk
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+drink bucket
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+west
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait

@@ -1,0 +1,199 @@
+# Avoir (Balsoft / Igneous). From the CASA solution 8291, walkthrough by Dorothy Millard.
+# Diagonals are typed nw/ne/se/sw: the game reads only 4 letters, so northwest would be north.
+examine ship
+east
+north
+se
+examine wellard
+say to wellard follow me
+nw
+east
+nw
+north
+north
+get torch
+south
+se
+east
+south
+se
+get power
+nw
+east
+light torch
+north
+north
+nw
+west
+drop torch
+north
+west
+examine beds
+get id
+north
+insert id
+get laser
+insert id
+drop id
+se
+east
+nw
+nw
+nw
+east
+nw
+get suit
+se
+west
+se
+se
+se
+east
+north
+north
+wear suit
+north
+get jetpac
+wear jetpac
+south
+# departure: take it off first. Dropping a worn object here leaves the carried count
+# too low (it wraps), and the weak bridge then kills you for carrying too much.
+remove suit
+drop suit
+south
+south
+nw
+north
+get can
+south
+se
+west
+west
+west
+north
+get id
+south
+east
+east
+nw
+nw
+nw
+ne
+east
+drop id
+# departure: take it off first. Dropping a worn object here leaves the carried count
+# too low (it wraps), and the weak bridge then kills you for carrying too much.
+remove jetpac
+drop jetpac
+north
+drop laser
+drop can
+south
+get jetpac
+wear jetpac
+get id
+north
+get laser
+get can
+inventory
+north
+north
+north
+sw
+nw
+shoot phoenix
+drop laser
+sw
+get shield
+ne
+se
+ne
+south
+south
+south
+east
+east
+switch on
+north
+west
+north
+east
+drop id
+north
+get rope
+south
+sit on conveyor
+south
+throw rope
+north
+sit on conveyor
+# departure: take it off first. Dropping a worn object here leaves the carried count
+# too low (it wraps), and the weak bridge then kills you for carrying too much.
+remove jetpac
+drop jetpac
+get id
+sit on conveyor
+south
+up
+south
+east
+north
+insert id
+west
+north
+west
+north
+fill can
+south
+east
+south
+east
+insert id
+drop id
+south
+west
+north
+down
+drop shield
+north
+sit on conveyor
+get jetpac
+wear jetpac
+west
+south
+east
+sw
+west
+south
+west
+sw
+se
+east
+examine pool
+get funnel
+south
+se
+west
+south
+get torch
+east
+se
+south
+south
+west
+north
+west
+nw
+sw
+south
+east
+south
+west
+up
+turn on computer
+type launch
+down
+insert funnel
+pour fuel in funnel
+up
+type launch

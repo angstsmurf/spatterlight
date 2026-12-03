@@ -1,0 +1,453 @@
+# Four Minutes to Midnight (8th Day) - CASA solution 289 by Terri Sheehan
+# games/solutions/casa/213_Four_Minutes_to_Midnight/Solution_289_Four_Minutes_to_Midnight.txt
+# 100/100. The route differs from the solution where hunger, random party
+# dropouts (party strength over 21) and the tank explosion timer require it.
+# blank lines are key presses
+
+w
+press green
+in
+recruit dave
+out
+history dave
+e
+e
+e
+
+s
+take bicycle
+s
+s
+sleep
+sleep
+wait
+n
+e
+e
+drop bicycle
+in
+take spanner
+out
+e
+s
+n
+n
+sw
+e
+in
+take gloves
+out
+w
+in
+up
+remove bolts
+down
+s
+s
+recruit bill
+history bill
+s
+sw
+ne
+take rope
+out
+ne
+leave bill
+up
+w
+up
+wear gloves
+up
+jump
+w
+open window
+take wires
+open window
+recruit sue
+history sue
+s
+up
+ask sue
+tie rope
+down rope
+in
+recruit dave
+recruit bill
+feed sue
+feed dave
+feed bill
+eat food
+out
+nw
+w
+w
+hit sue
+take sue
+w
+take bicycle
+w
+w
+n
+recruit sue
+n
+w
+w
+drop bicycle
+# the solution omits that the pumps must be switched on and the bus filled
+w
+press red
+e
+fill bus
+in
+s
+leave sue
+out
+e
+w
+s
+w
+s
+take book
+n
+e
+n
+examine book
+read book
+press page
+read book
+press page
+read book
+press page
+e
+recruit sylvia
+history sylvia
+w
+in
+recruit sue
+leave bill
+leave sylvia
+s
+s
+# Sue stays in the bus: she only gets hungry while in the party
+leave sue
+out
+sleep
+sleep
+s
+e
+e
+
+take can
+w
+w
+n
+up
+up
+fill can
+down
+down
+fill bus
+in
+recruit sue
+s
+leave sue
+out
+s
+take boots
+n
+in
+recruit sue
+n
+leave sue
+recruit bill
+out
+e
+s
+e
+
+n
+feed bill
+feed dave
+eat food
+w
+take screwdriver
+se
+n
+recruit sam
+history sam
+s
+w
+n
+wear boots
+fix generator
+s
+in
+press go
+out
+take metal
+down
+w
+w
+in
+recruit sue
+n
+n
+leave sue
+out
+take bicycle
+e
+e
+
+s
+s
+e
+
+e
+e
+s
+n
+drop bicycle
+n
+sw
+in
+sleep
+sleep
+wait
+up
+insert metal
+down
+feed bill
+feed sam
+feed dave
+eat food
+out
+nw
+take bicycle
+w
+w
+w
+w
+n
+n
+w
+w
+drop bicycle
+in
+recruit sue
+s
+# back south to the silo; only Sue and Sylvia may enter with the madman there
+s
+s
+s
+recruit sylvia
+out
+s
+leave dave
+leave bill
+leave sam
+open door
+leave sylvia
+n
+recruit dave
+recruit bill
+recruit sam
+# command centre: feed everybody in the spares room
+open door
+e
+feed sue
+feed dave
+feed sam
+feed bill
+eat food
+# computer on the trolley, then disarm all three missiles
+w
+s
+take trolley
+n
+w
+take computer
+e
+s
+insert electrical
+press on
+dial 1922
+type yes
+examine screen
+type 1
+examine screen
+type 2
+examine screen
+type 3
+examine screen
+type 4
+examine screen
+# ferry the team in the bus; plague bottle from the research station (power off first)
+type za0
+type yb0
+type xc0
+n
+e
+feed dave
+feed sue
+feed bill
+feed sam
+eat food
+w
+n
+n
+in
+leave dave
+leave sue
+leave bill
+leave sam
+out
+s
+open door
+recruit sylvia
+e
+feed sylvia
+eat food
+w
+n
+n
+in
+# each of the five has to be taken to the small hall; one at a time past the camp
+leave sylvia
+recruit sue
+e
+leave sue
+out
+w
+nw
+open door
+n
+e
+examine panel
+press off
+open door
+take bottle
+i
+sleep
+wait
+w
+s
+w
+sw
+e
+in
+recruit sue
+recruit sylvia
+out
+w
+sw
+se
+s
+eat food
+feed sue
+feed sylvia
+leave sylvia
+n
+e
+e
+nw
+n
+sw
+e
+e
+e
+leave sue
+w
+w
+w
+ne
+s
+s
+w
+w
+s
+recruit sylvia
+n
+e
+e
+nw
+n
+sw
+e
+e
+e
+leave sylvia
+w
+w
+w
+ne
+s
+s
+w
+w
+w
+w
+in
+recruit dave
+recruit bill
+recruit sam
+out
+w
+sw
+se
+s
+feed dave
+feed bill
+feed sam
+eat food
+leave bill
+leave dave
+n
+e
+e
+nw
+n
+sw
+e
+e
+e
+leave sam
+w
+w
+w
+ne
+s
+s
+w
+w
+s
+recruit dave
+n
+e
+e
+nw
+n
+sw
+e
+e
+e
+leave dave
+w
+w
+w
+ne
+s
+s
+w
+w
+s
+recruit bill
+n
+e
+e
+nw
+n
+sw
+e
+e
+e
+leave bill

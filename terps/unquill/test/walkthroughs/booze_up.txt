@@ -1,0 +1,343 @@
+# Booze Up. From the CASA solution 6559 (walk-through by Terri Sheehan),
+# which scores 97%. So does this script: every move beyond about 180 costs
+# 1% ("All this wandering around is beginning to sober you up"), and the
+# solution takes about 204. The bookie also needs enough turns to have passed.
+# key
+
+iventory
+examine sink
+take sandwich
+take plug
+watch tv
+n
+n
+w
+in
+take scarf
+examine scarf
+give sandwich
+take bitter
+out
+e
+n
+n
+w
+w
+w
+w
+take five
+e
+n
+n
+pick flowers
+# key
+
+pick flowers
+examine flowers
+n
+n
+drink bitter
+e
+take autobiography
+examine autobiography
+take guide
+examine guide
+w
+n
+e
+take bust
+examine bust
+take miniature
+examine miniature
+w
+s
+s
+sw
+w
+n
+n
+w
+take butter
+examine butter
+out
+se
+take music
+examine music
+take harp
+out
+n
+w
+take record
+examine record
+e
+e
+take c5
+move boxes
+look
+e
+take uniform
+out
+w
+ne
+take rag
+examine rag
+sw
+s
+s
+s
+e
+se
+ne
+e
+n
+give plug
+take stout
+drink stout
+s
+e
+n
+n
+in
+give flowers
+take baccardi
+drink baccardi
+out
+wear uniform
+n
+# key
+
+take flame
+s
+s
+s
+e
+give music
+take guiness
+drink guiness
+out
+s
+read notice
+# (The solution tries E here first; every move counts against the score.)
+remove uniform
+wear scarf
+in
+ne
+take clive
+inventory
+examine spur
+sw
+se
+take tea
+take bar
+buy bar
+nw
+w
+s
+s
+s
+s
+w
+w
+say boy
+give bar
+read newspaper
+read current
+read 3
+read business
+read art
+read military
+read sports
+read ad
+w
+n
+n
+n
+n
+nw
+w
+n
+n
+n
+nw
+give spur
+take campari
+drink campari
+out
+n
+drop pieces
+# key
+
+take pieces
+give pieces
+take scotch
+drink scotch
+out
+ne
+give guide
+take mackeson
+drink mackeson
+out
+s
+s
+s
+s
+w
+give flame
+take green
+drink green
+out
+s
+s
+in
+give miniature
+take mary
+drink mary
+out
+n
+n
+n
+w
+s
+search theatre
+take cheese
+w
+s
+w
+give harp
+take lager
+drink lager
+out
+e
+give rag
+take vodka
+drink vodka
+out
+s
+s
+in
+give autobiography
+take gin
+drink gin
+out
+n
+n
+n
+n
+w
+w
+w
+take ticket
+examine ticket
+w
+w
+w
+examine orchard
+pick apple
+e
+e
+e
+n
+e
+e
+give c5
+take pale
+drink pale
+w
+w
+nw
+give butter
+take rum
+drink rum
+se
+n
+w
+n
+give apple
+take cider
+drink cider
+s
+e
+s
+s
+e
+e
+e
+s
+s
+s
+s
+w
+w
+w
+w
+n
+n
+ne
+nw
+up
+down
+s
+s
+sw
+up
+take acorn
+down
+nw
+nw
+w
+give record
+take watney
+drink watney
+e
+e
+n
+n
+n
+give cheese
+take dubonnet
+drink dubonnet
+s
+ne
+e
+e
+sw
+e
+e
+give bust
+take wine
+drink wine
+w
+n
+w
+ne
+n
+give ticket
+1100
+s
+e
+e
+e
+e
+e
+e
+e
+se
+s
+w
+give 1100
+# The Royal Oak before the Black Horse: two moves fewer.
+e
+s
+in
+give acorn
+take flute
+drink flute
+out
+n
+e
+e
+n
+nw
+talk to barmaid
+take brandy
+drink brandy

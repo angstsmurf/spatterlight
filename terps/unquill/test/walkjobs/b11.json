@@ -1,0 +1,180 @@
+[
+ {
+  "id": 442,
+  "slug": "quest_for_the_holy_something",
+  "title": "Quest for the Holy Something",
+  "alts": [
+   "Quest for the Holy Something"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3303_Quest_for_the_Holy_Something/Solution_7874_Quest_for_the_Holy_Something.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Craig D/QUEST1.SNA",
+   "48K/Craig D/QUEST2.SNA",
+   "zenobi/Quest For The Holy Something - Alternate - Part 1.tzx",
+   "zenobi/Quest For The Holy Something - Alternate - Part 2.tzx",
+   "zenobi/Quest For The Holy Something - Part 1.tzx",
+   "zenobi/Quest For The Holy Something - Part 2.tzx",
+   "zenobi/The Quest For The Holy Something - Part 1.tzx",
+   "zenobi/The Quest For The Holy Something - Part 2.tzx"
+  ]
+ },
+ {
+  "id": 446,
+  "slug": "randy_warner_and_the_aztec_i",
+  "title": "Randy Warner and the Aztec Idol",
+  "alts": [
+   "Randy Warner and the Aztec Idol"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3312_Randy_Warner_and_the_Aztec_Idol/Solution_7124_Randy_Warner_and_The_Aztec_Idol.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006866 Randy Warner and the Aztec Idol/RANDYWAR.TAP",
+   "zxdb/0006866 Randy Warner and the Aztec Idol/Randy Warner And The Aztec Idol - Part 1.tzx",
+   "zxdb/0006866 Randy Warner and the Aztec Idol/Randy Warner And The Aztec Idol - Part 2.tzx"
+  ]
+ },
+ {
+  "id": 451,
+  "slug": "redbeard_s_treasure",
+  "title": "Redbeard's Treasure",
+  "alts": [
+   "Redbeard's Treasure"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/5413_Redbeard_s_Treasure/Solution_19733_redbeard_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0027888 Redbeard_s Treasure/Redbeard's Treasure.z80"
+  ]
+ },
+ {
+  "id": 452,
+  "slug": "rescue_from_doom",
+  "title": "Rescue from Doom",
+  "alts": [
+   "Rescue from Doom"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3329_Rescue_From_Doom/Solution_7207_Rescue_from_Doom.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006882 Rescue from Doom/Rescue From Doom.tzx",
+   "zxdb/0006882 Rescue from Doom/RescueFromDoom(TheGuild).tzx",
+   "zxdb/0006882 Rescue from Doom/r1/RESCDOOM.TAP"
+  ]
+ },
+ {
+  "id": 453,
+  "slug": "resistance",
+  "title": "Resistance",
+  "alts": [
+   "Resistance"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/7948_Resistance/Solution_21134_Resistance_2021.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0034651 Resistance/r1/Resistance2021.tap",
+   "zxdb/0034651 Resistance/resistance2TAP.tap"
+  ]
+ },
+ {
+  "id": 454,
+  "slug": "return_of_the_joystick",
+  "title": "Return of the Joystick",
+  "alts": [
+   "Return of the Holy Joystick",
+   "Return of the Joystick"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3332_Return_of_the_Holy_Joystick_The/Solution_7127_Return_of_the_Holy_Joystick.txt",
+   "games/solutions/casa/3332_Return_of_the_Holy_Joystick_The/Solution_7142_Return_of_the_Holy_Joystick.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Fergus M/ROTHJ.SNA",
+   "zx/Return of the Joystick.z80"
+  ]
+ },
+ {
+  "id": 455,
+  "slug": "return_of_the_warrior",
+  "title": "Return of the Warrior",
+  "alts": [
+   "Return of the Warrior"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/751_Return_of_the_Warrior/Solution_1049_Return_of_the_Warrior.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0015135 Return of the Warrior/Return Of The Warrior.tzx"
+  ]
+ },
+ {
+  "id": 456,
+  "slug": "return_to_ithaca",
+  "title": "Return to Ithaca",
+  "alts": [
+   "Return to Ithaca"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/442_Return_to_Ithaca/Solution_615_Return_to_Ithaca.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "atlantis/ITHACA.TAP",
+   "atlantis/Return To Ithaca.tzx"
+  ]
+ },
+ {
+  "id": 461,
+  "slug": "rings_of_merlin",
+  "title": "Rings of Merlin",
+  "alts": [
+   "Rings of Merlin"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2023_Rings_of_Merlin_The/Solution_7215_Rings_of_Merlin.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "central/Rings Of Merlin - Alternate.tzx",
+   "central/Rings Of Merlin.tzx"
+  ]
+ },
+ {
+  "id": 465,
+  "slug": "robo_city",
+  "title": "Robo-City",
+  "alts": [
+   "Robo-City"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/452_Robo_City/Solution_633_Robo-City.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0015431 Robo-City/Robo City.z80",
+   "zxdb/0015431 Robo-City/Robo-City.tzx"
+  ]
+ }
+]

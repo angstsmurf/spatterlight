@@ -1,0 +1,100 @@
+# The Envelope (Yodasoft) - CASA 825, solution 1138 (Wibble and Blim)
+# Departures: 'west' after 'ask stanley' (to leave his office); 'east' before 'go reception' at the hotel.
+sit
+use telephone
+connect telephone
+say messenger
+stand
+east
+move sofa
+get wallet
+examine wallet
+east
+examine building
+car
+hill
+out
+get rag
+east
+ask stanley
+west
+car
+subgate
+out
+go garden
+get tin
+examine tin
+get keys
+drop tin
+out
+east
+knock
+show licence
+say envelope
+out
+west
+car
+sunset
+out
+west
+west
+examine cupboard
+read papers
+sit
+call 907153
+say saucy
+stand
+east
+east
+car
+park
+out
+north
+knock door
+use keys
+north
+examine man
+search man
+get paper
+read paper
+drop paper
+get gun
+south
+east
+examine table
+get screwdriver
+west
+south
+clean handle
+drop rag
+south
+car
+central
+out
+north
+go bar
+ask merino
+ask saucy
+out
+wait
+follow merino
+east
+go reception
+bribe receptionist
+knock door
+ask blackmail
+ask envelope
+shoot shiver
+north
+open tv
+get envelope
+south
+out
+out
+west
+west
+car
+hill
+out
+east
+give envelope

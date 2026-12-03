@@ -1,0 +1,412 @@
+# The Lost Gnomes (Eric Bean Adventures). CASA 721, Solution_1012 (Terri Sheehan).
+# Three key presses (title pages), then the solution; compass rows as read in this run.
+
+
+
+i
+w
+get torch
+e
+n
+n
+n
+n
+w
+s
+get ferret
+n
+e
+se
+s
+s
+s
+s
+se
+e
+s
+s
+drop ferret
+get ferret
+get rabbit
+n
+n
+w
+nw
+s
+s
+w
+w
+sw
+light torch
+ne
+e
+e
+n
+n
+n
+e
+s
+hit rabbit
+drop rabbit
+drop ferret
+light stove
+get rabbit
+cook rabbit
+feed snort
+feed ferret
+get keys
+get ferret
+n
+w
+s
+s
+s
+e
+e
+get rock
+w
+w
+s
+se
+se
+se
+e
+open door
+enter hut
+get helmet
+wear helmet
+exit hut
+w
+in ivy
+drop keys
+drop ferret
+up ivy
+drop rock
+down ivy
+get ferret
+get keys
+in ivy
+helm on
+s
+e
+e
+s
+s
+w
+w
+w
+s
+down
+sw
+w
+w
+sw
+get oar
+ne
+e
+e
+s
+s
+s
+s
+s
+w
+w
+get pellet
+e
+e
+n
+n
+e
+e
+n
+sw
+e
+se
+get stone
+nw
+w
+ne
+n
+n
+ne
+n
+e
+e
+e
+n
+w
+w
+w
+w
+helm off
+helm on
+e
+e
+e
+e
+n
+w
+use oar
+w
+n
+in ivy
+helm off
+e
+enter hut
+drop stone
+i
+r
+exit hut
+close door
+cry
+get keys
+open door
+w
+in ivy
+helm on
+s
+e
+e
+s
+s
+w
+w
+w
+s
+down
+sw
+s
+s
+s
+w
+s
+use oar
+s
+n
+down
+down
+down
+e
+e
+enter boat
+read comp
+read comp
+row sw
+read comp
+row n
+read comp
+row s
+read comp
+row sw
+read comp
+n
+n
+e
+se
+e
+get icic
+w
+nw
+w
+sw
+w
+w
+down
+s
+get rope
+n
+down
+down
+s
+sw
+melt icic
+ne
+s
+e
+up
+up
+melt icic
+down
+down
+w
+ne
+n
+n
+n
+e
+e
+n
+drop ferret
+get ferret
+stro ferret
+n
+n
+helm off
+jump
+e
+e
+se
+s
+s
+s
+s
+s
+s
+s
+se
+se
+se
+e
+enter hut
+get stone
+exit hut
+w
+in ivy
+helm on
+s
+e
+tie ston
+lowe ston
+rais ston
+e
+s
+s
+w
+w
+w
+s
+down
+sw
+s
+s
+s
+w
+s
+use oar
+down
+down
+down
+e
+e
+unti ston
+drop ston
+get keys
+enter boat
+read comp
+row n
+read comp
+row s
+read comp
+row sw
+read comp
+row sw
+read comp
+n
+n
+sw
+w
+w
+down
+down
+s
+s
+s
+e
+up
+up
+get swor
+down
+down
+w
+ne
+n
+n
+use swor
+e
+e
+down
+down
+open padl
+s
+get gnom
+n
+up
+up
+w
+w
+ne
+e
+down
+s
+get trea
+n
+up
+w
+sw
+n
+remo helm
+e
+e
+n
+n
+helm off
+n
+jump
+e
+e
+se
+s
+s
+s
+e
+wear helm
+tie pell
+w
+s
+s
+s
+s
+se
+se
+se
+in ivy
+helm on
+s
+e
+e
+s
+s
+w
+w
+w
+s
+down
+sw
+w
+rais ferr
+stro ferr
+e
+ne
+up
+n
+e
+e
+e
+n
+n
+w
+w
+n
+in ivy
+helm off
+nw
+nw
+nw
+n
+n
+n
+n
+e
+# key press before the closing text
+

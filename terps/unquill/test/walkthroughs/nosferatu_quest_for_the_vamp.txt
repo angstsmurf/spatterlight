@@ -1,0 +1,345 @@
+# Nosferatu: Quest for the Vampire. From CASA solution 6987 (Dorothy Millard).
+read sign
+examine console
+press button
+pull lever
+enter door
+enter bar
+get note
+read note
+drop note
+get bottle
+enter lounge
+north
+search cockpit
+get gun
+south
+south
+south
+wake passenger
+examine passenger
+get cassette
+south
+west
+open locker
+enter 120422
+get parachute
+wear parachute
+get aqualung
+open door
+drop gun
+pack parachute
+drop parachute
+east
+turn table
+enter stairs
+east
+south
+search wreckage
+get key
+read sign
+north
+west
+down
+west
+west
+south
+give cassette
+enter gate
+unlock door
+drop key
+north
+north
+east
+get gun
+west
+south
+enter gate
+enter door
+drop bottle
+drop aqualung
+east
+shoot basket
+get basket
+south
+down
+shoot werewolf
+drop gun
+get chainsaw
+up
+east
+north
+fix chainsaw
+get chainsaw
+drop basket
+get screwdriver
+south
+unscrew grill
+drop screwdriver
+get grill
+west
+north
+west
+west
+break mirror
+get shard
+west
+examine cot
+get cloth
+east
+east
+drop grill
+south
+up
+east
+examine camel
+get needle
+west
+south
+west
+examine cabinet
+get floss
+east
+north
+down
+north
+west
+make gloves
+drop needle
+get gloves
+wear gloves
+get shard
+east
+south
+up
+south
+east
+drop chainsaw
+west
+north
+east
+get can
+west
+down
+east
+get meat
+poison meat
+get meat
+south
+drop meat
+get pillow
+north
+west
+up
+south
+east
+get chainsaw
+drop pillow
+cut rope
+drop shard
+drop gloves
+get demijohn
+west
+south
+start chainsaw
+north
+north
+down
+north
+get grill
+south
+up
+south
+south
+sieve fuel
+drop grill
+get chainsaw
+start chainsaw
+cut beam
+off chainsaw
+drop chainsaw
+north
+north
+down
+north
+get bottle
+get aqualung
+north
+get key
+go door
+south
+up
+south
+south
+unlock door
+drop key
+get bolt
+enter door
+fill decanter
+go exit
+get twine
+north
+read message
+east
+get branch
+north
+north
+drop aqualung
+drop bolt
+south
+south
+east
+search hut
+get spade
+get rod
+west
+north
+north
+west
+south
+dig
+drop spade
+get flint
+make bow
+get bow
+make arrow
+get arrow
+north
+east
+south
+shoot axeman
+drop bow
+get axe
+north
+climb tree
+chop tree
+drop axe
+get aqualung
+get bolt
+cross river
+north
+east
+east
+jump down
+north
+north
+east
+east
+south
+south
+south
+south
+south
+examine crack
+examine left
+push sarcophagus
+go exit
+get paper
+read paper
+drop paper
+up
+north
+north
+north
+north
+north
+west
+west
+north
+north
+west
+east
+north
+knock doors
+enter door
+north
+east
+get potion
+up
+north
+east
+move cupboard
+go exit
+west
+north
+drop aqualung
+drop bolt
+west
+west
+west
+west
+north
+search cell
+get ticket
+south
+east
+south
+search cell
+north
+east
+east
+east
+south
+east
+up
+west
+south
+down
+west
+give ticket
+read book
+drop book
+east
+up
+north
+east
+go exit
+get armour
+west
+north
+get aqualung
+get bolt
+down
+drink potion
+jump down
+no answer
+north
+give armour
+go exit
+down
+wear aqualung
+cross lake
+drop aqualung
+south
+west
+get necklace
+wear necklace
+east
+south
+give bolt
+south
+search workshop
+get oxyacetylene
+north
+go exit
+go hole
+on oxyacetylene
+cut bolt
+# solution: STAND BENEATH SKYLIGHT
+beneath skylight
+open coffin
+go exit
+get professor
+read writing
+west
+west
+west
+north
+up
+up
+up
+# one more climb than the solution to reach the roof
+up
+get in
+fly gyrocopter
+ploesti

@@ -1,0 +1,204 @@
+# Marie Celeste Adventure (ZX, Walrus Computing) - CASA solution 1575 (game 1165), played by Doreen Bardon
+# key press: opening story
+
+up
+west
+exam chart
+south
+west
+west
+west
+west
+north
+get match
+north
+north
+north
+east
+east
+get hat
+wear hat
+east
+east
+south
+east
+get biscuit
+west
+south
+west
+up
+up
+up
+up
+up
+up
+feed parrot
+# key press after the parrot; the only way off the crow's nest is south
+
+south
+down
+down
+down
+down
+down
+east
+get herring
+# the gloves are needed for the mongoose (not in the solution)
+get gloves
+wear gloves
+east
+east
+get candle
+down
+light candle
+down
+south
+exam shavings
+# key press
+
+get handle
+north
+up
+up
+west
+turn capstan
+# key press
+
+give mermaid herring
+get hook
+exam hook
+score
+# key press after SCORE
+
+drop handle
+east
+down
+down
+east
+get green
+exam green
+exam door
+# key press
+
+west
+north
+west
+west
+south
+south
+west
+turn red
+get gold
+south
+drop red
+# 'east' is missing in the solution here
+east
+north
+north
+east
+south
+south
+drop gold
+north
+north
+west
+west
+west
+west
+north
+exam rocks
+get stone
+exam stone
+north
+east
+north
+west
+exam door
+insert stone
+get green
+get cork
+south
+drop stone
+east
+south
+west
+south
+south
+east
+east
+east
+east
+east
+south
+east
+turn green
+get birdcage
+south
+get mongoose
+north
+north
+drop green
+west
+north
+# not in the solution: HOOK YALE needs the nose peg, found by the loo chain
+pull chain
+get peg
+wear peg
+west
+south
+south
+get gold
+turn gold
+# OPEN CAGE: the mongoose object is what has to be dropped
+drop mongoose
+# key press
+
+get cheese
+north
+drop gold
+north
+north
+west
+west
+west
+west
+north
+north
+east
+north
+west
+west
+south
+feed rats
+# key press
+
+south
+hook yale
+north
+north
+east
+east
+south
+west
+south
+south
+east
+east
+east
+east
+east
+south
+up
+west
+west
+west
+west
+west
+turn yale
+score
+# key press after SCORE
+
+# key presses: ending and log
+
+
+

@@ -1,0 +1,135 @@
+# Spy Plane (Gilsoft), C64 - from CASA solution 26114 by OVL
+# games/solutions/casa/3458_Spyplane/Solution_26114_SpyPlane_solution_OVL_eng.txt
+# Changes: one radar leg too many before the "S" class submarine is left
+# out; NW to the exhaust fumes and two more E from there; NW, W to the
+# patrol boats, as flying over the square at 110 breaks the radar that
+# avoids the birds later.
+# two key presses at the start
+
+
+d
+n
+use radar
+look carefully
+look boat
+get photo
+d
+photograph submarine
+record contact
+u
+e
+e
+e
+ne
+photograph frigate
+e
+ne
+e
+look code
+alsp rnvy
+e
+look cruiser
+look carefully
+use ecm
+record ecm
+photograph cruiser
+d
+look carefully
+photograph rocket
+u
+e
+photograph destroyer
+e
+s
+s
+look snorkel
+s
+e
+e
+decode message
+look code
+brxj gkls
+w
+w
+n
+n
+ne
+use ecm
+record ecm
+n
+w
+d
+photograph submarine
+n
+photograph x
+photograph snorkel
+u
+nw
+use ionisation
+record ionisation
+photograph craft
+e
+e
+e
+e
+e
+s
+s
+e
+use ecm
+record ecm
+photograph carrier
+n
+look carefully
+listen sonar
+drop passive
+listen sonar
+record sonar
+photograph anti
+s
+nw
+w
+d
+photograph boats
+u
+sw
+s
+s
+sw
+avoid birds
+se
+e
+e
+s
+look mrca
+photograph missiles
+record jammer
+e
+s
+s
+d
+photograph submarine
+u
+use infra
+record infra
+sw
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+n
+n
+n
+n
+request weather
+request landing
+undercarriage down
+land

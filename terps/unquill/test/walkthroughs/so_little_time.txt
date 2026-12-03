@@ -1,0 +1,180 @@
+# So Little Time (Damian Steele, 1993). From the Wibble and Blim walkthrough
+# (CASA 1165). The first three empty lines are key presses for the intro
+# pages; "# (key)" marks the others. Departures from the walkthrough: Quill
+# takes two words, so "talk to X" / "give X to Y" are "talk X" / "give X";
+# "order beer" is "order drink"; "talk to author", "buy software" and
+# "get tape" are dropped (no such responses; the tape is picked up on
+# entering Vultures' corner); "press button" added before the first
+# "press 6"; the author has moved to the corridor, so the list is given
+# there (two extra "west"); "get card" picks up the business card that
+# Miss Peril leaves, and "give card" replaces "show leaflet to driver".
+
+
+
+get ears
+examine ears
+wear ears
+north
+examine peril
+press button
+# (key)
+
+get ball
+examine ball
+examine panel
+press 2
+# (key)
+
+east
+examine author
+east
+examine sign
+east
+examine larry
+talk larry
+examine table
+open envelope
+inventory
+east
+examine manager
+talk manager
+order drink
+get beer
+examine beer
+examine grue
+give beer
+east
+examine band
+get drum
+examine drum
+dance
+west
+west
+west
+north
+west
+examine custard
+talk custard
+fly
+get orange
+examine orange
+peel orange
+examine computers
+north
+examine computer
+east
+examine tape
+south
+west
+west
+press button
+# (key)
+
+press 6
+# (key)
+
+east
+examine student
+east
+# (key)
+
+get brick
+examine carpet
+examine card
+west
+west
+press button
+# (key)
+
+press g
+# (key)
+
+examine desk
+ring bell
+book room
+examine key
+press button
+# (key)
+
+press 6
+# (key)
+
+east
+east
+# (key)
+
+examine door
+open door
+# (key)
+
+get chocolate
+north
+west
+west
+press button
+# (key)
+
+press 2
+# (key)
+
+east
+east
+east
+give wedges
+get list
+examine list
+west
+west
+give list
+get earrings
+examine earrings
+west
+press button
+# (key)
+
+press g
+# (key)
+
+give earrings
+get card
+examine card
+south
+south
+examine entrance
+hail taxi
+# (key)
+
+give card
+# (key)
+
+get sheet
+examine sheet
+examine menu
+order food
+listen
+sing
+out
+hail taxi
+# (key)
+
+north
+north
+press button
+# (key)
+
+press 2
+# (key)
+
+east
+east
+examine vicky
+north
+east
+east
+east
+give sheet
+examine vicky
+west
+west
+west
+north

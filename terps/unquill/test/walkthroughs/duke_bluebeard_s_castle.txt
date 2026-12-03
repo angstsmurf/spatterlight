@@ -1,0 +1,244 @@
+# Duke Bluebeard's Castle (Neil Talbott, M42 Software). From the CASA
+# solution 7086, walk-through by Dorothy Millard (Spectrum version).
+# Three key presses: the title picture and two PAGE -> pauses.
+# NW and NE are typed short: the 4-letter word NORTHWEST reads as NORT.
+
+
+
+inventory
+north
+east
+examine dolls house
+open catch
+get mauve key
+west
+west
+nw
+examine dressing table
+pull drawer
+get silver key
+west
+north
+west
+get blanket
+examine jug
+get scissors
+east
+south
+east
+examine rosebush
+cut rose
+get green key
+cut rose
+get rose
+drop scissors
+south
+ne
+east
+north
+west
+get tinderbox
+examine tinderbox
+east
+south
+south
+west
+nw
+west
+south
+south
+get lamp
+examine lamp
+examine books
+light lamp
+drop tinderbox
+pull shelf
+examine rug
+lift rug
+get white key
+examine mirror
+push south
+north
+north
+north
+north
+east
+north
+get mug
+examine mug
+east
+search clothes
+get blue key
+west
+south
+west
+south
+south
+east
+south
+unlock door
+get pen
+south
+north
+north
+drop blue key
+down
+down
+south
+west
+help
+get mask
+wear mask
+pull tray
+drop mask
+get gold key
+east
+east
+play spinet
+examine spinet
+open spinet
+drop pen
+get scroll
+play spinet
+examine scroll
+# Key press: the map of the catacombs waits for one.
+
+drop scroll
+get pen
+unlock door
+unlock door
+west
+examine chamberlain
+examine book
+write message
+hit chamberlain
+kick chamberlain
+write message
+drop pen
+drop mauve key
+west
+south
+south
+get fruit
+north
+west
+north
+get bucket
+south
+east
+north
+north
+west
+up
+get dove
+down
+east
+examine horse
+# Ten things are the limit here: the rose (never used again) is dropped.
+drop rose
+get horse
+north
+west
+fill bucket
+# DROP HORSE left out: the horse follows rather than being carried.
+give horse
+east
+examine dove
+insert message
+# Bluebeard shoots the dove a few turns later in every run tried (more
+# turns before or after made no difference); the ending is reached anyway.
+release dove
+south
+south
+south
+south
+west
+unlock door
+# Dropped once used: ten things are the limit, and the corpse needs room.
+drop green key
+turn sundial
+east
+north
+east
+east
+south
+fill mug
+north
+west
+north
+west
+pull fungoid
+get red key
+unlock door
+south
+drop red key
+east
+east
+north
+west
+west
+unlock door
+swim lake
+get dress
+# Key press: PAGE -> after the dress is picked up.
+
+east
+drop silver key
+east
+east
+south
+west
+south
+west
+north
+west
+up
+down
+west
+south
+west
+south
+east
+nw
+west
+drop bowl
+# The solution's D (tunnel) is left out: the hole leads straight out to
+# the hillside, and the crypt is reached from this room.
+north
+west
+south
+south
+east
+down
+examine gate
+look through gate
+rattle gate
+# Key press: PAGE -> in Bluebeard's speech.
+
+examine lock
+get black key
+unlock west
+north
+up
+down
+down
+in
+out
+up
+in
+get spade
+get pole
+out
+up
+dig
+get corpse
+drop spade
+out
+down
+board skiff
+push off
+push off
+# Three key presses for the PAGE -> pauses of the ending.
+
+
+

@@ -1,0 +1,310 @@
+# The Dunshalt Donut, original release - CASA 163, solution 213 (Dorothy Millard)
+# first empty line: title picture key. 'northeast' = 'ne'.
+# 'give mars' is typed 'mars farmer' (the original only knows the verb MARS);
+# 'close bottle' replaces 'empty bottle' (gets round the two-Huckles dog bug).
+# As released the matches are never loaded (flag 18 is only set by an entry that is
+# never reached), so the lamp can't be lit: UnQuill repairs that when it loads the
+# game (gamefix.c).
+
+inventory
+drop watch
+get statue
+examine statue
+turn statue
+west
+hit bedcovers
+open cupboard
+slam cupboard
+look
+get crystal
+east
+south
+west
+get meat
+south
+east
+south
+get gasmask
+get bottle
+smell bottle
+flush toilet
+north
+ne
+feed dog
+west
+get tin
+east
+east
+open bottle
+close bottle
+south
+drop tin
+tap window
+in
+get 10p
+examine directory
+east
+south
+south
+south
+south
+south
+west
+drop gasmask
+drop bottle
+north
+untie rope
+untie rope
+get rope
+south
+east
+east
+east
+north
+get lamp
+north
+west
+west
+north
+east
+get screwdriver
+west
+north
+north
+east
+north
+buy mars
+buy matches
+south
+west
+drop matches
+east
+east
+north
+north
+east
+north
+get bar
+south
+east
+east
+drop bar
+throw rope
+north
+drop lamp
+south
+west
+west
+west
+west
+west
+south
+get bucket
+north
+west
+west
+mars farmer
+south
+south
+climb banister
+west
+examine toilet
+unscrew lid
+drop screwdriver
+fill bucket
+get lid
+flush toilet
+get crystal
+east
+down banister
+north
+north
+drop lid
+north
+get brush
+sweep straw
+drop brush
+get spade
+south
+east
+east
+east
+east
+east
+east
+north
+north
+east
+east
+dig
+drop spade
+in
+east
+south
+examine fire
+throw water
+drop bucket
+look
+type a680
+in
+examine crystal
+remove wire
+get crystal
+west
+get poker
+examine fire
+get canopener
+north
+west
+west
+east
+drop poker
+west
+west
+west
+get bag
+south
+south
+west
+south
+south
+west
+west
+west
+west
+open tin
+drop canopener
+south
+east
+east
+examine pit
+drop bag
+west
+west
+south
+south
+west
+get gas
+get hacksaw
+east
+south
+south
+west
+get bottle
+break bottle
+get gasmask
+south
+wear gasmask
+west
+cut weed
+west
+saw chain
+get box
+east
+drop gas
+remove gasmask
+drop gasmask
+drop saw
+east
+north
+east
+north
+north
+north
+north
+east
+east
+get bag
+drop box
+cut bag
+get crystal
+drop bottle
+west
+west
+north
+east
+east
+east
+east
+east
+stroke cat
+get cat
+examine cat
+get key
+east
+north
+get bar
+climb rope
+unlock fuse
+drop key
+look
+off power
+insert bar
+on power
+down
+north
+get lamp
+get poker
+north
+north
+turn tap
+fill lamp
+south
+west
+examine door
+open letterbox
+pull string
+unlock door
+south
+south
+examine fire
+poke fire
+drop poker
+in
+open door
+east
+read message
+close blinds
+look
+read message
+drop cat
+west
+close door
+look
+open door
+east
+get crystal
+west
+west
+north
+north
+east
+south
+south
+south
+west
+west
+west
+west
+west
+west
+get matches
+get tin
+north
+feed dog
+west
+north
+light lamp
+down
+south
+south
+west
+west
+get shield
+tunod daed
+east
+east
+drop lamp
+in pool
+throw axe
+score

@@ -1,0 +1,76 @@
+# Bureaucracy I -- CASA 20937 (solution by David Wasserman).
+# Empty lines are key presses ("Press any key to continue").
+# The elevator: the first "press 1" stops at the second floor, so it is
+# called and used once more.
+
+e
+take bus
+look
+exam mailbox
+get keyring
+open door
+n
+lift pillow
+get keys
+s
+e
+exam desk
+read book
+unlock drawer
+open drawer
+get pad
+w
+w
+unlock door
+open cupboard
+get can
+exam table
+get canopener
+e
+open can
+feed dog
+ink paw
+get dog
+w
+n
+get in car
+drive vet
+park car
+n
+ask certificate
+s
+get in car
+drive home
+drop dog
+drive building
+park car
+n
+press button
+n
+press 6
+
+s
+ring bell
+ask licence
+ring bell
+give form
+n
+press button
+n
+press 1
+
+press button
+n
+press 1
+
+s
+get in car
+drive home
+park car
+s
+open cupboard
+get can
+n
+open can
+feed dog
+license dog

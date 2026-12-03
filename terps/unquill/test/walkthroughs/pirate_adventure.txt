@@ -1,0 +1,188 @@
+# Pirate Adventure -- CASA solution 557 (Jacob Gunness)
+# key at the title
+
+get sack
+get rum
+get sneakers
+# worn: safe on the ledge, and a hand free for the torch
+wear sneakers
+climb stairs
+get book
+read book
+go passage
+e
+open bag
+get matches
+get torch
+w
+w
+go window
+say yoho
+# books and sack first, so there is a hand free to take the sneakers off
+drop book
+drop sack
+drop sneakers
+e
+go shack
+give rum
+w
+e
+go path
+light torch
+go crack
+go shed
+get hammer
+get wings
+# the sails will not go through the crack; they leave later with the lumber
+n
+go crack
+unlight torch
+d
+w
+w
+drop torch
+drop matches
+drop wings
+get book
+get sneakers
+wear sneakers
+say yoho
+go window
+go passage
+e
+wake pirate
+get bottle
+w
+w
+d
+remove nails
+get rug
+drop rug
+get keys
+get nails
+say yoho
+say yoho
+drop book
+drop sneakers
+drop hammer
+drop nails
+get torch
+get matches
+light torch
+drop matches
+get wings
+wear wings
+go lagoon
+n
+get water
+get fish
+s
+s
+e
+e
+go cave
+d
+drop fish
+unlock door
+go hall
+e
+go shed
+get shovel
+n
+get lumber
+# leave the bottle to take the sails out this way
+drop bottle
+get sails
+w
+go pit
+u
+w
+w
+# sails stay here until there is a hand for them
+drop torch
+drop sails
+go shack
+unlock chest
+look chest
+look chest
+get map
+get plans
+w
+w
+drop lumber
+go lagoon
+dig
+get anchor
+s
+drop anchor
+e
+get sails
+w
+drop sails
+# the hammer and anchor must be in hand; the map is not needed again
+drop map
+get hammer
+get anchor
+read plans
+make ship
+drop plans
+drop wings
+# fetch the pirate as crew now that the boat is built
+get sneakers
+wear sneakers
+get book
+say yoho
+go window
+go passage
+e
+wake pirate
+w
+w
+go window
+say yoho
+drop book
+drop sneakers
+# the map and the parrot go aboard; the map is left on the ship to free a hand
+get map
+get parrot
+go ship
+drop map
+go beach
+get sack
+go ship
+set sail
+go beach
+s
+e
+pace 30
+dig
+open box
+drop hammer
+drop keys
+get stamp
+# back from the 30 paces
+n
+go monastery
+# "release parrot" is "drop parrot" here, and the treasure is "doubloons"
+drop parrot
+get doubloons
+w
+w
+n
+dig
+get rum
+s
+wake pirate
+n
+go ship
+set sail
+go beach
+drop sack
+get sneakers
+wear sneakers
+get book
+say yoho
+go window
+d
+drop doubloons
+drop stamp

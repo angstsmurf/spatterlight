@@ -1,0 +1,525 @@
+# Meltdown (ZX, Zenobi, Laurence Creighton) - CASA solution 1021 (game 729), by Terri Sheehan
+# key press
+
+# key press
+
+i
+sw
+examine body
+move body
+# key press
+
+take briefcase
+examine briefcase
+ne
+west
+look behind
+# key press
+
+take apron
+examine apron
+read sign
+take bandage
+east
+east
+examine plant
+move pot
+# key press
+
+down
+take fan
+examine fan
+examine walls
+# key press
+
+throw switch
+# key press
+
+examine cellar
+# key press
+
+take iron
+examine iron
+up
+east
+examine freezer
+open freezer
+drop briefcase
+west
+drop apron
+north
+examine desk
+examine sharpener
+lift paper
+take pencil
+examine pencil
+examine safe
+take chair
+# key press
+
+take iron
+take pencil
+take geiger
+take fan
+south
+drop geiger
+west
+north
+north
+west
+examine tree
+drop chair
+climb chair
+# key press
+
+jump
+# key press
+
+examine grating
+nw
+search bench
+take can
+# key press
+
+examine bench
+insert iron
+# key press
+
+in
+search shed
+take spade
+take trowel
+examine window
+out
+north
+examine tar
+examine key
+south
+se
+pry grating
+# key press
+
+in
+take scissors
+examine mud
+out
+nw
+north
+insert pencil
+# key press
+
+push button
+# key press
+
+# key press
+
+drop fan
+south
+se
+climb chair
+# key press
+
+jump
+# key press
+
+east
+south
+south
+east
+dig
+drop trowel
+take ticket
+examine ticket
+west
+west
+cut bandage
+# key press
+
+east
+north
+north
+west
+climb chair
+# key press
+
+jump
+# key press
+
+nw
+give ticket
+# key press
+
+examine can
+in
+spray clip
+# key press
+
+drop can
+clean window
+take spade
+out
+se
+climb chair
+# key press
+
+jump
+# key press
+
+east
+south
+south
+east
+east
+unlock freezer
+lin freezer
+take rump
+take briefcase
+put rump
+# key press
+
+west
+west
+sw
+dig
+# key press
+
+take knob
+lin hole
+wet bandage
+ne
+north
+north
+west
+climb chair
+# key press
+
+jump
+# key press
+
+nw
+in
+wipe window
+# key press
+
+drop bandage
+out
+examine knob
+# key press
+
+take ticket
+north
+north
+examine car
+look under
+take card
+examine card
+# key press
+
+give ticket
+# key press
+
+board car
+# key press
+
+ne
+east
+east
+east
+show card
+# key press
+
+ask card
+# key press
+
+take card
+east
+east
+in
+examine microwave
+attach knob
+# key press
+
+take rump
+defrost rump
+# key press
+
+search nook
+take colander
+examine cabin
+# key press
+
+examine stove
+examine chimney
+remove chimney
+# key press
+
+take chimney
+out
+se
+place chimney
+# key press
+
+nw
+in
+take rump
+take card
+take colander
+out
+se
+east
+search garden
+# key press
+
+take shears
+examine bushes
+take paper
+examine paper
+west
+nw
+west
+west
+west
+throw rump
+# key press
+
+in
+examine floor
+lift rocks
+# key press
+
+take tongs
+examine tongs
+out
+east
+east
+east
+se
+east
+grip paper
+# key press
+
+read paper
+# key press
+
+west
+nw
+west
+west
+west
+west
+west
+sw
+board car
+# key press
+
+south
+south
+se
+in
+strain mud
+# key press
+
+drop colander
+take coin
+out
+climb chair
+# key press
+
+jump
+# key press
+
+east
+south
+south
+east
+take apron
+wear apron
+take geiger
+wear geiger
+north
+drop paper
+22r
+# key press
+
+18l
+# key press
+
+47r
+# key press
+
+answer telephone
+# key press
+
+lin safe
+take rope
+south
+west
+north
+north
+west
+climb chair
+# key press
+
+jump
+# key press
+
+nw
+north
+north
+board car
+# key press
+
+ne
+east
+east
+east
+east
+east
+se
+in chimney
+# key press
+
+south
+east
+examine turnstile
+insert coin
+# key press
+
+east
+south
+se
+read led
+in cargo
+show card
+# key press
+
+in cargo
+east
+examine clearing
+# key press
+
+take tongs
+ne
+in
+out
+sw
+south
+east
+examine path
+# key press
+
+tie rope
+# key press
+
+down rope
+examine child
+# key press
+
+wait
+# key press
+
+lin bucket
+# key press
+
+take spade
+dig
+take hacksaw
+examine hacksaw
+drop spade
+east
+west
+climb rope
+west
+north
+ne
+in
+saw bar
+# key press
+
+drop hacksaw
+north
+east
+examine box
+lin box
+# key press
+
+take glowstick
+examine glowstick
+west
+in
+out
+sw
+south
+east
+down rope
+east
+break glowstick
+# key press
+
+north
+examine crevice
+lin crevice
+grip gloves
+# key press
+
+take tongs
+south
+# key press
+
+west
+examine gloves
+wear gloves
+climb rope
+west
+north
+ne
+in
+north
+east
+take box
+west
+in
+out
+sw
+west
+drop box
+in cargo
+# key press
+
+examine box
+out
+east
+ne
+in
+north
+east
+take geiger
+wear geiger
+take gloves
+wear gloves
+take apron
+wear apron
+take tongs
+take shears
+west
+in
+out
+sw
+west
+south
+cut hedge
+drop shears
+read led
+in hole
+grip rods
+in hole
+north
+in cargo
+# key press
+
+release rods
+# key press
+
+out
+tempus fugit
+out

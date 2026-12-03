@@ -1,0 +1,71 @@
+# Sherlock Holmes Returns: The Mystery of the Clock Seller (Wombat, Michael
+# Breggar), game H1 on the disk. From the solution by Whisper and Skinkenstein
+# of Genesis Project (CASA 25093). Empty lines are key presses (title, and
+# "Press any key to continue"). The last four lines answer the final quiz.
+# Key press for the title.
+
+travel
+scotland yard
+question tobias gregson
+go to special branch
+# (key)
+
+# (key)
+
+travel
+clock shop
+question constable ashland
+go back
+examine grandfathers clock
+examine papers
+examine clocks
+examine designs
+examine desk
+examine drawer
+examine window
+examine ashes
+travel
+benson and hedges
+travel
+dunhill
+travel
+wolff phillips and company
+travel
+ministry of defense
+question winston haverhill
+# (key)
+
+travel
+sothebys
+# (key)
+
+# (key)
+
+travel
+london times
+# (key)
+
+travel
+newgate prison
+question warden
+travel
+tommys flat
+travel
+dog and trumpet
+question tommy
+travel
+lance ingersol pennington
+travel
+southland bank
+travel
+saint bartholomews
+travel
+coroners office
+question jasper meeks
+go to renfrews office
+travel
+baker street
+tommy rosden
+counterfeit money
+sir lance pennington
+meinwolds lip

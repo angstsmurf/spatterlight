@@ -1,0 +1,232 @@
+# Escape from Hodgkins' Manor (Jonathan Scott) - CASA 801, solution 1110 (The Erudite Troglodyte)
+# Empty lines are 'Press any key' presses. 'get token' typed for the token found in the coat.
+
+w
+examine graffiti
+wait
+get axe
+e
+n
+examine porch
+examine step
+lift mat
+examine catch
+close catch
+open door
+n
+e
+s
+wash hands
+examine basin
+get soap
+n
+n
+examine table
+get knife
+examine shelving
+examine tin
+get nails
+n
+get croissant
+s
+s
+w
+s
+s
+give croissant
+enter car
+open compartment
+examine compartment
+get screwdriver
+out
+n
+n
+e
+n
+smash pane
+unlock door
+open door
+ne
+throw soap
+n
+w
+examine borders
+get carrots
+w
+smash door
+get planks
+w
+examine toolbox
+get saw
+examine workbench
+get hammer
+s
+move sacks
+unscrew grille
+open grille
+w
+cut moss
+open chest
+examine chest
+get crowbar
+e
+n
+e
+e
+e
+s
+sw
+s
+e
+n
+examine lectern
+get bible
+s
+w
+w
+n
+give carrots
+w
+get sherry
+e
+n
+give bible
+s
+s
+e
+e
+n
+open door
+e
+examine robes
+pull lever
+w
+s
+strike shield
+e
+get torch
+w
+w
+w
+fix stairs
+u
+e
+n
+ne
+get cartridge
+sw
+s
+s
+examine bed
+get sheet
+n
+w
+d
+wear sheet
+get key
+unlock door
+open door
+drop key
+drop screwdriver
+drop saw
+w
+give sherry
+get wallet
+examine desk
+get map
+examine map
+examine hatstand
+examine coat
+get token
+e
+e
+n
+ne
+n
+w
+n
+cut vines
+drop knife
+insert token
+open door
+n
+examine straw
+prise trapdoor
+d
+get oil
+u
+s
+s
+e
+s
+sw
+s
+w
+u
+e
+e
+s
+oil hinges
+open cupboard
+s
+get tray
+n
+n
+w
+w
+d
+e
+n
+n
+give tray
+s
+s
+w
+s
+buy drive
+examine drive
+examine paper
+n
+n
+call zikov
+s
+s
+open package
+examine manual
+n
+w
+w
+connect drive
+insert cartridge
+type inane
+drop manual
+push bookcase
+n
+insert passcard
+get keys
+s
+e
+e
+s
+s
+enter car
+insert keys
+turn keys
+
+on torch
+out
+e
+e
+
+s
+smash skeleton
+get bone
+n
+w
+
+w
+u
+s
+give bone
+open gate
+s

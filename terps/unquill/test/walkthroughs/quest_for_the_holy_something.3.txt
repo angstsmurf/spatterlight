@@ -1,0 +1,114 @@
+# Quest for the Holy Something (Craig Davies) part 3
+# CASA solution 3303/7874 (Terri Sheehan). Empty lines are key presses.
+# Part 1 again: LOAD reads part 2's save. Waits for the bus and the witch.
+
+load
+
+s
+s
+s
+s
+s
+s
+s
+s
+s
+e
+e
+e
+e
+e
+e
+e
+e
+s
+e
+drop tray
+
+drop grail
+
+drop map
+drop chest
+
+drop joystick
+
+drop treasure
+
+drop bow
+
+drop arrow
+
+
+
+i
+examine card
+w
+n
+w
+w
+w
+w
+w
+w
+w
+w
+n
+n
+n
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+go bus
+
+n
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+yes
+
+
+n
+e
+
+
+
+examine button
+w
+examine tv
+insert card
+y
+
+

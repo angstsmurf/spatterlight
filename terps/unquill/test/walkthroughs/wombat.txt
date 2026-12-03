@@ -1,0 +1,272 @@
+# One of Our Wombats is Missing (Mike Gerrard, Zenobi) - CASA 384, Solution 533 by Phoebe M. Fuentes
+# Blank lines answer key presses (two at the title).  Departures: extra waiting for the
+# jackdaw's second gift, "search feathers" four times.
+
+
+n
+e
+e
+e
+s
+s
+s
+get mirror
+
+get mirror
+s
+s
+s
+s
+e
+s
+z
+z
+z
+z
+
+z
+z
+z
+z
+z
+
+get 1p
+get 5p
+n
+w
+n
+n
+n
+w
+insert 1p
+get brass key
+get thread
+s
+w
+w
+w
+n
+n
+n
+e
+s
+unlock door
+e
+get copper key
+w
+n
+e
+e
+e
+s
+s
+s
+s
+s
+s
+s
+w
+give cockroach
+
+
+get egg
+e
+n
+n
+n
+n
+e
+give egg
+w
+s
+s
+s
+s
+w
+w
+w
+s
+s
+w
+unlock door
+drop brass key
+e
+e
+e
+unlock door
+drop copper key
+s
+get ladder
+get spade
+get large key
+n
+e
+s
+s
+drop ladder
+get matches
+climb ladder
+w
+n
+e
+e
+e
+e
+e
+n
+w
+w
+w
+insert 5p
+pull left
+get bun
+n
+e
+e
+e
+e
+s
+s
+s
+w
+w
+w
+give bun
+
+get frog
+e
+give frog
+
+drop spade
+get 10p
+e
+e
+n
+n
+n
+n
+n
+n
+insert 10p
+pull right
+get crackers
+n
+w
+get cup
+n
+light stove
+drop matches
+heat cup
+s
+w
+w
+w
+s
+s
+unlock gate
+drop large key
+w
+s
+
+give cup
+
+get small key
+n
+
+e
+n
+n
+e
+e
+e
+n
+unlock door
+drop small key
+n
+eat apple
+eat banana
+eat mint
+get honey
+get steak
+s
+s
+w
+w
+w
+s
+give honey
+
+get glasses
+s
+s
+s
+e
+e
+e
+give steak
+w
+w
+w
+n
+n
+n
+n
+e
+e
+s
+x feathers
+search feathers
+search feathers
+search feathers
+search feathers
+get wellworn key
+n
+n
+unlock door
+drop wellworn key
+n
+get fosters
+look around
+pour pint
+s
+s
+e
+e
+s
+s
+s
+s
+e
+n
+n
+give crackers
+n
+give pint
+
+n
+n
+e
+s
+e
+s
+w
+w
+listen
+
+s
+give foster
+n
+n
+w
+n
+w
+s
+s
+s
+s
+s
+w
+s
+drop wombat
+
+

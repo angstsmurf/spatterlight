@@ -1,0 +1,246 @@
+# Moonquake (ZX, Laurence Creighton) - CASA solution 1597 (game 1180), by Terri Sheehan (v4 build)
+# key press
+
+# key press
+
+# key press
+
+i
+examine spacesuit
+examine map
+drop map
+take spade
+west
+read sign
+west
+south
+take pump
+take hatchet
+north
+west
+north
+north
+drop spade
+north
+north
+in
+take pass
+examine pass
+west
+examine vdu
+east
+out
+south
+south
+east
+south
+east
+east
+drop hatchet
+drop rifle
+east
+in
+east
+down
+down
+west
+west
+insert card
+# key press
+
+take hacksaw
+take cutters
+north
+press sun
+# key press
+
+examine safe
+drop card
+east
+east
+up
+up
+west
+out
+west
+west
+south
+saw chain
+drop hacksaw
+take pump
+north
+east
+drop pump
+take hatchet
+take rifle
+east
+east
+east
+east
+examine body
+take note
+pry hand
+drop rifle
+take note
+read note
+# key press
+
+drop note
+take rifle
+east
+se
+south
+help
+fire rifle
+fire rifle
+drop rifle
+north
+nw
+north
+north
+wear jet
+leap boulder
+# key press
+
+east
+examine dust
+# key press
+
+take rope
+examine rope
+cut wire
+drop cutters
+south
+east
+examine monolith
+chop monolith
+# key press
+
+drop hatchet
+take chip
+take coin
+west
+north
+west
+leap boulder
+# key press
+
+south
+south
+drop coin
+west
+west
+west
+west
+in
+east
+down
+down
+west
+west
+dial 9919
+examine safe
+# key press
+
+take diamond
+east
+east
+up
+up
+west
+out
+west
+drop diamond
+west
+west
+north
+north
+take spade
+lower rope
+# key press
+
+down
+dig
+dig
+# key press
+
+drop spade
+take ring
+examine ring
+up
+east
+south
+east
+east
+east
+east
+east
+east
+east
+take coin
+se
+take torch
+south
+east
+bribe troll
+help
+wear ring
+east
+# key press
+
+drop ring
+north
+help
+north
+on torch
+help
+raise visor
+take plank
+examine plank
+search cave
+# key press
+
+take key
+examine key
+lower visor
+off torch
+south
+south
+drop torch
+take ring
+west
+wear ring
+west
+# key press
+
+drop ring
+drop chip
+west
+west
+north
+north
+west
+west
+west
+take diamond
+# repeated until the tyres hold
+inflate tyre
+# key press
+
+inflate tyre
+# key press
+
+inflate tyre
+enter buggy
+# this build's buggy only goes forwards and backwards
+forward
+# key press
+
+drop plank
+leap chasm
+# key press
+
+enter module
+examine switch
+insert key
+start module

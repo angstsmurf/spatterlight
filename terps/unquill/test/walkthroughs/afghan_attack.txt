@@ -1,0 +1,219 @@
+# Afghan Attack (Southern Software, 1984), part 2. CASA 2457, solution 20686
+# by Exemptus. Both tape files load as part 2 only (the second Quill block),
+# so the script starts with the part-2 code EDOC; part 1 is not played.
+# T is the game's time / wait command.
+# key press: the first input after loading is taken as a key press
+
+edoc
+sw
+west
+sw
+west
+deploy tate
+east
+deploy marsh
+t
+down
+ne
+nw
+south
+west
+deploy april
+east
+deploy grant
+down
+ne
+ne
+se
+sw
+west
+drop m60
+t
+t
+drop grenades
+open fire
+get m60
+sw
+west
+down
+ne
+nw
+south
+west
+down
+ne
+ne
+tate sam
+deploy tate
+t
+# key press after the timed scene
+
+north
+west
+ne
+nw
+ne
+north
+ne
+nw
+ne
+north
+east
+examine mortar
+set mortar to 2000
+fire mortar
+set mortar to 1000
+april mortar
+west
+south
+sw
+se
+sw
+south
+east
+east
+deploy april
+west
+west
+marsh m60
+sw
+se
+sw
+east
+east
+north
+nw
+sw
+deploy marsh
+east
+down
+drop tnt
+set fuse to tnt
+north
+# key press: the lead rolls out behind you
+
+t
+t
+t
+t
+travis attack
+t
+push plunger
+tate fire sam
+april fire mortar
+travis shoot tanker
+marsh fire m60
+west
+se
+south
+north
+west
+sw
+t
+t
+fire armour piercing
+ne
+up
+wear gasmask
+c15 upcast
+block tube
+in
+get key
+up
+ne
+unlock plate
+sw
+in
+ask which wire
+up
+# the solution says NW, but the plate is on the NE walkway
+ne
+pull green
+get warhead
+sw
+down
+east
+in tanker
+west
+west
+west
+west
+west
+west
+out tanker
+east
+east
+east
+east
+east
+east
+in tanker
+west
+west
+west
+west
+west
+west
+out tanker
+detonate warhead
+drop warhead
+east
+east
+east
+grant armour
+east
+east
+east
+east
+east
+east
+ne
+ne
+north
+ne
+se
+east
+east
+deploy grant
+west
+west
+nw
+sw
+south
+grant fire armour piercing
+east
+east
+north
+south
+east
+east
+t
+# key press after the timed scene
+
+up
+se
+up
+t
+t
+t
+# key press after the timed scene
+
+# second key press
+
+get gun
+pull trigger
+get gun
+open fire
+kill guard
+# key press after the fight
+
+se
+ne
+south
+wound general
+inject general with valium
+interrogate general
+turn dial to nato
+invasion coordinates
+# key press at the winning end
+

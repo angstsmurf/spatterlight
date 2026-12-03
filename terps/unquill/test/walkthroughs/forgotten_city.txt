@@ -1,0 +1,476 @@
+# Forgotten City (M. Adams and M. Kennedy) - CASA solution 6702 by Terri Sheehan
+# games/solutions/casa/633_Forgotten_City/Solution_6702_Forgotten_City.txt
+# blank lines are key presses
+
+
+in
+i
+insert key
+out
+n
+e
+ne
+exam berries
+take berries
+se
+ne
+e
+cut
+in
+s
+drop berries
+n
+out
+w
+sw
+w
+w
+in
+n
+ne
+ne
+u
+in
+flick switch
+out
+e
+in
+
+wait
+wait
+wait
+wait
+wait
+se
+# wait for the drunk to bump into us
+wait
+wait
+look
+take badge
+examine badge
+wear badge
+e
+e
+s
+s
+w
+w
+sw
+sw
+examine fountain
+look
+take coins
+se
+e
+examine aperture
+take painting
+examine painting
+n
+w
+ne
+ne
+e
+e
+e
+e
+s
+s
+s
+take coins
+e
+e
+n
+buy newspaper
+read newspaper
+drop newspaper
+e
+e
+n
+w
+in
+drop painting
+drop machete
+out
+e
+s
+s
+se
+take plank
+nw
+w
+w
+w
+w
+s
+s
+se
+e
+in
+s
+put plank
+s
+exam skeleton
+take bone
+d
+exam pedestal
+take idol
+u
+n
+drop idol
+take berries
+eat berries
+take idol
+n
+out
+w
+nw
+n
+n
+w
+nw
+s
+w
+w
+s
+se
+se
+s
+in
+drop bone
+out
+n
+nw
+nw
+n
+e
+e
+n
+se
+e
+e
+e
+e
+e
+n
+n
+w
+in
+drop idol
+out
+e
+e
+s
+pull lever
+n
+w
+w
+w
+nw
+in
+# push purple until the wanted exit comes round (the booth cycles through four)
+push purple
+
+in
+push purple
+
+in
+push purple
+
+e
+u
+take wire
+d
+s
+in
+s
+s
+d
+push black
+u
+out
+w
+in
+take grapes
+out
+se
+in
+take mask
+out
+ne
+in
+n
+n
+out
+n
+w
+in
+# push purple until the wanted exit comes round (the booth cycles through four)
+push purple
+
+in
+push purple
+
+nw
+examine monkey
+give grapes
+examine manual
+read manual
+se
+in
+# push purple until the wanted exit comes round (the booth cycles through four)
+push purple
+
+in
+push purple
+
+e
+nw
+nw
+examine gates
+pick lock
+w
+take heap
+buy
+exam heap
+e
+se
+se
+w
+in
+# push purple until the wanted exit comes round (the booth cycles through four)
+push purple
+
+se
+e
+e
+n
+e
+give heap
+w
+s
+w
+in
+drop wire
+drop manual
+drop mask
+take painting
+take idol
+out
+w
+nw
+w
+w
+w
+in
+sell idol
+sell painting
+out
+e
+e
+in
+buy gloves
+out
+w
+n
+e
+in
+buy cutters
+out
+w
+w
+n
+cut fence
+n
+take muffs
+s
+e
+e
+e
+se
+s
+e
+in
+drop cutters
+drop gloves
+drop muffs
+out
+e
+s
+s
+w
+w
+w
+n
+w
+w
+in
+e
+take torch
+w
+buy emitter
+out
+e
+e
+s
+e
+e
+e
+n
+n
+n
+e
+pay
+exam robot
+w
+s
+w
+in
+drop emitter
+drop torch
+out
+w
+nw
+in
+# push purple until the wanted exit comes round (the booth cycles through four)
+push purple
+
+in
+push purple
+
+in
+push purple
+
+e
+s
+in
+s
+turn dial
+u
+nw
+examine statuette
+turn head
+n
+take coins
+examine desk
+look
+take card
+s
+se
+d
+n
+out
+n
+w
+in
+# push purple until the wanted exit comes round (the booth cycles through four)
+push purple
+
+w
+w
+n
+n
+e
+e
+ne
+in
+pay
+in
+e
+nw
+examine dispenser
+insert card
+press orange
+take orange
+se
+w
+out
+sw
+w
+sw
+s
+e
+e
+s
+s
+s
+e
+in
+buy cyanide
+out
+e
+e
+n
+n
+w
+in
+pour cyanide
+drop bottle
+take gloves
+wear gloves
+take mask
+wear mask
+take muffs
+wear muffs
+take emitter
+take cutters
+i
+out
+w
+nw
+w
+w
+n
+n
+w
+w
+n
+n
+give cocktail
+n
+w
+open trap
+cut wires
+e
+n
+
+
+n
+n
+pull trigger
+take trident
+s
+s
+s
+s
+s
+e
+e
+s
+e
+e
+se
+s
+e
+in
+out
+e
+s
+s
+w
+w
+w
+w
+s
+s
+w
+sw
+w
+s
+in
+turn key
+press button
+# key presses for the ending
+
+
+
+

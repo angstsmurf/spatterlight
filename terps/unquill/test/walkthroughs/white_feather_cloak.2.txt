@@ -1,0 +1,236 @@
+# The White Feather Cloak, part 2 -- CASA solution 970 (Terri Sheehan)
+# Empty lines are key presses. Password GRIMBALS HEART typed at the start.
+# Departure: extra WAITs until the ogress falls asleep before ASK BROWNIE.
+
+grimbals heart
+
+
+look up
+up
+sleep
+up
+up
+up
+
+up
+
+examine recess
+get churn
+examine churn
+down
+
+down
+down
+down
+examine light
+drink milk
+fill churn
+examine churn
+up
+up
+up
+
+up
+
+in
+
+examine snake
+examine wall
+push wall
+in
+up
+up
+n
+w
+examine eyes
+up
+examine holes
+pull lever
+
+
+examine painting
+examine frame
+examine poppy
+open poppy
+get pillbox
+examine pillbox
+open pillbox
+examine seeds
+w
+read writing
+yes
+coal
+vpsa
+e
+read writing
+b
+e
+
+throw button
+jump
+
+pull lever
+s
+
+read book
+examine demons
+laugh
+examine volume
+s
+get jar
+examine jar
+get notes
+read notes
+n
+n
+
+jump
+
+w
+w
+jump
+s
+read writing
+hate good
+love evil
+fear nought
+come in
+
+
+
+examine goblets
+attack borin
+s
+down
+n
+n
+read writing
+dk
+n
+examine bush
+pull bush
+get bush
+examine bush
+get rose
+examine rose
+examine hole
+get amulet
+examine amulet
+wear amulet
+s
+s
+e
+ne
+
+
+examine ogress
+examine brownie
+wait
+drug soup
+wait
+wait
+wait
+wait
+ask brownie
+give page
+give lucky
+w
+examine picture
+e
+s
+examine statue
+get mirror
+w
+drop mirror
+scatter petals
+e
+ask statue
+ask cloak
+n
+light candle
+e
+s
+s
+pull lever
+
+
+examine gargoyles
+burn feather
+examine gargoyles
+get ring
+examine ring
+w
+
+examine well
+get egg
+examine egg
+e
+
+e
+n
+n
+w
+s
+give ring
+wear cloak
+n
+e
+s
+s
+w
+
+w
+
+w
+examine chair
+sit
+
+
+kiss snake
+
+
+wait
+
+look
+
+get jar
+fill jar
+examine jar
+get sword
+get cloak
+wear cloak
+get churn
+fill churn
+get candle
+get amulet
+wear amulet
+get egg
+fly up
+
+e
+
+e
+
+e
+n
+n
+w
+sw
+fly up
+
+n
+n
+n
+up
+in
+
+examine borin
+examine chains
+pull chains
+dissolve chains
+give sword
+ask borin
+break egg
+break egg
+
+

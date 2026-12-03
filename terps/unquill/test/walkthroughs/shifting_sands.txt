@@ -1,0 +1,148 @@
+# The Shifting Sands (David R. Moffatt). From Jacob Gunness's walkthrough
+# (CASA 979). Empty lines are key presses: the first for the title.
+
+take shoes
+wear shoes
+w
+take bar
+w
+take helmet
+wear helmet
+s
+take rope
+read inscription
+n
+e
+e
+shake hands
+d
+take basket
+e
+e
+d
+e
+n
+n
+# (key)
+
+read sign
+n
+w
+catch cobra
+take basket
+take paddle
+e
+e
+second
+take coin
+take jug
+break jug
+take ankh
+w
+enter boat
+give coin
+n
+n
+n
+n
+read words
+s
+s
+s
+s
+s
+s
+s
+e
+take tube
+open tube
+drink liquid
+s
+open door
+pry door
+e
+u
+n
+u
+e
+take torch
+s
+e
+e
+e
+n
+take flint
+light torch
+drop flint
+s
+w
+w
+n
+open sezmee
+n
+take knife
+s
+s
+e
+e
+d
+e
+e
+d
+s
+s
+n
+s
+examine door
+unlock door
+open door
+w
+drop tube
+drop ankh
+drop bar
+drop basket
+drop torch
+dive
+d
+cut net
+d
+w
+u
+take scroll
+read scroll
+drop scroll
+d
+e
+u
+u
+take torch
+take basket
+e
+n
+w
+n
+take orb
+e
+n
+e
+s
+e
+u
+take statue
+n
+u
+take icon
+e
+s
+e
+n
+n
+w
+n
+u
+w
+s
+u
+etaoin shrdlu
+# (key)
+

@@ -1,0 +1,27 @@
+# School II (Lee and Mark). Derived from the game database (no published solution).
+# LOOK in several rooms is fatal, so it is never used. The first two lines are key presses on the title screens.
+
+
+get bottom
+east
+south
+get left
+south
+get top
+north
+north
+north
+get right
+south
+get figure
+south
+get middle
+east
+east
+east
+east
+get letters
+east
+south
+south
+give trophy

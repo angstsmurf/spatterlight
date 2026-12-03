@@ -1,0 +1,319 @@
+# The Crystal Cavern (Handasoft) - CASA solution 24681, OVL
+inventory
+w
+get toad
+examine toad
+kiss toad
+w
+w
+get violet
+examine violet
+w
+s
+in
+get pin
+examine pin
+u
+squeeze violet
+in
+get cheese
+examine cheese
+get pie
+examine pie
+out
+squeeze violet
+d
+out
+n
+nw
+in
+get boot
+examine boot
+out
+se
+e
+n
+n
+get jack
+w
+n
+w
+s
+wave pin
+drop pin
+get jack
+se
+se
+examine hedgehog
+e
+e
+e
+e
+in
+n
+examine gargoyle
+n
+s
+drop jack
+n
+wait
+s
+get jack
+n
+drop cheese
+drop boot
+ne
+examine plate
+examine pie
+eat pie
+n
+in
+say east
+say north
+out
+e
+examine slide
+move slide
+get key
+get mouse
+examine mouse
+wind mouse
+drop key
+n
+drop mouse
+ne
+in
+e
+out
+n
+n
+get cap
+s
+give cap
+in
+e
+get suit
+wear suit
+w
+out
+s
+in
+get pamphlet
+read pamphlet
+w
+out
+s
+s
+in
+e
+get truncheon
+w
+out
+s
+se
+in
+e
+read paper
+w
+ne
+d
+e
+examine bookworm
+throw pamphlet
+in
+get grimoire
+examine grimoire
+tremble grimoire
+read page
+out
+w
+u
+sw
+out
+nw
+n
+n
+in
+get ham
+examine ham
+out
+n
+sw
+s
+drop ham
+s
+in
+move bodies
+e
+get hat
+wear hat
+w
+out
+n
+drop suit
+get ham
+w
+in
+say south
+say west
+out
+s
+sw
+drop ham
+ne
+n
+in
+say east
+say north
+out
+e
+get ribbon
+w
+in
+say south
+say south
+out
+drop ribbon
+get armband
+wear armband
+s
+in
+out
+n
+se
+u
+in
+e
+get gauntlet
+examine gauntlet
+wear gauntlet
+ne
+w
+w
+get jar
+examine jar
+powder plaque
+drop jar
+get plaque
+e
+e
+sw
+w
+out
+d
+nw
+s
+in
+out
+n
+se
+u
+in
+e
+ne
+se
+s
+in
+get knife
+examine knife
+whittle truncheon
+examine wand
+drop knife
+out
+n
+in
+u
+e
+n
+in
+say uther
+e
+get cloak
+examine cloak
+wear cloak
+w
+out
+s
+w
+d
+out
+nw
+sw
+w
+out
+d
+nw
+drop armband
+in
+say north
+say west
+out
+s
+sw
+get boot
+n
+n
+give boot
+drop gauntlet
+s
+s
+get cheese
+n
+n
+n
+w
+examine chimera
+throw cheese
+get shoes
+examine shoes
+wear shoes
+e
+s
+s
+s
+get ham
+n
+n
+n
+w
+in
+examine merlin
+drop artifacts
+say nova
+d
+nw
+in
+n
+d
+s
+give ham
+n
+u
+get scabbard
+examine scabbard
+d
+ne
+n
+n
+in
+say north
+get sword
+out
+e
+s
+in
+say crystal
+w
+get goblet
+examine goblet
+e
+out
+n
+w
+w
+examine knight
+throw scabbard
+u
+u
+say vaporise
+throw goblet

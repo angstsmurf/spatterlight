@@ -1,0 +1,510 @@
+# Underworld - The Village (Orpheus) -- CASA 1074, Solution 1455
+# (Terri Sheehan)
+# solution verbatim ("redescribe" typed as r; a command per action); 100% score
+look
+i
+knock
+sw
+take matches
+take snowshoes
+ne
+open door
+in
+w
+use panel
+w
+take coat
+e
+e
+n
+take mask
+open cabinet
+r
+take paper
+read paper
+s
+out
+drop coat
+drop paper
+drop mask
+drop matches
+drop snowshoes
+e
+e
+read sign
+e
+n
+up
+take suit
+wear suit
+down
+n
+move rug
+r
+open trapdoor
+down
+torch on
+r
+take icon
+up
+s
+s
+s
+e
+up pylon
+take egg
+down
+w
+n
+w
+w
+w
+off torch
+crack egg
+r
+take sapphire
+drop sapphire
+drop icon
+drop shell
+drop suit
+take snowshoes
+e
+e
+e
+s
+e
+e
+e
+e
+n
+down
+torch on
+r
+e
+e
+s
+e
+n
+n
+take cross
+wear cross
+w
+n
+w
+n
+e
+e
+n
+e
+read billboard
+up
+w
+w
+down
+sw
+take pass
+s
+s
+wear snowshoes
+s
+s
+take cape
+e
+n
+part bush
+r
+take brooch
+n
+e
+up
+e
+e
+down
+w
+s
+w
+w
+s
+e
+s
+e
+s
+s
+w
+n
+w
+w
+up
+s
+w
+w
+w
+n
+w
+w
+w
+off torch
+drop cape
+drop brooch
+drop snowshoes
+drop pass
+take coat
+wear coat
+take mask
+in
+w
+in
+on torch
+r
+down
+ne
+read plaque
+cl
+2
+take brazier
+cl
+3
+wear mask
+e
+take figurine
+w
+drop mask
+cl
+4
+e
+take parcel
+w
+cl
+6
+e
+take trowel
+e
+n
+dig
+dig
+take coin
+s
+drop trowel
+move horse
+r
+take necklace
+bounce
+n
+e
+e
+open brown door
+take cash
+pull brick
+s
+e
+out
+off torch
+drop coin
+drop necklace
+drop figurine
+sw
+torch on
+r
+buy batteries
+ne
+take pass
+in
+w
+in
+down
+nw
+drop brazier
+take tiara
+se
+ne
+cl
+6
+e
+e
+bounce
+n
+e
+e
+open green door
+take tablet
+read tablet
+drop tablet
+r
+take rock
+e
+e
+take grain
+n
+e
+s
+s
+take glass
+up
+e
+n
+throw rock
+take splinters
+s
+s
+e
+drop splinters
+take diamond
+w
+s
+e
+take potion
+w
+s
+w
+w
+push bookcase
+e
+e
+r
+n
+n
+n
+e
+show pass
+e
+s
+s
+out
+off torch
+drop glass
+drop tiara
+drop diamond
+drop grain
+in
+torch on
+w
+in
+down
+insert batteries
+torch on
+ne
+cl
+6
+e
+e
+bounce
+n
+e
+e
+open green door
+e
+e
+n
+e
+s
+s
+up
+e
+s
+s
+e
+take potion
+w
+w
+walk through
+drink potion
+walk through
+n
+take goblet
+s
+e
+e
+s
+take crown
+w
+w
+down
+w
+n
+n
+take candlestick
+s
+e
+s
+up
+e
+e
+n
+n
+n
+e
+show pass
+e
+take book
+s
+s
+out
+off torch
+drop goblet
+drop candlestick
+drop crown
+drop book
+drop coat
+drop pass
+take matches
+e
+torch on
+n
+n
+n
+e
+e
+take dynamite
+take fuse
+put fuse
+i
+w
+w
+drop fuse
+strike match
+drop matches
+in
+e
+take key
+e
+e
+e
+take title
+read title
+w
+w
+w
+down
+move timbers
+n
+up
+examine bell
+down
+w
+take yale
+w
+take cutters
+e
+e
+up
+cut wires
+drop cutters
+s
+take master
+n
+down
+w
+w
+take steps
+e
+e
+n
+w
+examine painting
+e
+n
+walk over pad
+n
+take salver
+s
+open boxes
+r
+drop broken key
+take emerald
+w
+n
+drop steps
+take bar
+set time
+0930
+s
+s
+s
+s
+up
+w
+out
+s
+s
+s
+s
+nw
+off torch
+drop bar
+drop salver
+drop emerald
+drop master
+take grain
+e
+e
+e
+torch on
+s
+e
+e
+n
+up
+drop grain
+take pearl
+down
+s
+w
+w
+n
+w
+w
+w
+take pass
+in
+w
+in
+down
+ne
+cl
+1
+e
+w
+cl
+6
+e
+e
+bounce
+n
+e
+e
+open brown door
+s
+e
+out
+drop bag
+e
+n
+n
+n
+in
+e
+e
+e
+in cage
+press 6
+out cage
+w
+take nugget
+e
+in cage
+press 7
+out cage
+w
+n
+take nugget
+gold strike
+s
+w
+w
+out
+s
+s
+s
+w
+drop nugget
+drop pearl

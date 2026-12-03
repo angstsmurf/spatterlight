@@ -1,0 +1,166 @@
+# The Moreby Jewels (Double Play Adventures, Ted Bugler). Solution: CASA 650, Solution_917_Moreby_Jewels.rtf.
+# Departures: 'take long' for the long key; the kitchen door is passed with 'go sout'; 'desc stai'
+# enters the cellar maze. Empty lines are key presses.
+# Four key presses for the title pages:
+
+
+
+
+take wall
+wear coat
+open door
+go out
+take enve
+open enve
+take tick
+s
+e
+take time
+read time
+go toil
+read graf
+u
+n
+show tick
+take tick
+ente plat
+boar trai
+take news
+read news
+
+
+leav trai
+w
+eat food
+e
+drop time
+drop news
+n
+ente hard
+buy torc
+take torc
+e
+n
+n
+n
+e
+n
+sear bush
+take long
+n
+w
+w
+sear bush
+take rope
+w
+clim tree
+tie rope
+swin acro
+down
+e
+e
+e
+n
+n
+take hamm
+w
+w
+s
+open gate
+ente gard
+brea glas
+drop hamm
+take jemm
+n
+forc wind
+clim in
+e
+take vase
+drop vase
+take pear
+n
+n
+open door
+go sout
+unsc lid
+drop wall
+take sapp
+s
+s
+s
+w
+take bees
+open bees
+drop long
+take diam
+w
+n
+pris pane
+drop jemm
+n
+forc door
+torc on
+desc stai
+s
+n
+s
+e
+w
+n
+take ruby
+w
+n
+w
+e
+n
+clim stai
+clim stai
+w
+w
+w
+e
+take emer
+n
+s
+e
+desc stai
+e
+read noti
+ente 007
+read insc
+inse jewe
+take parc
+read parc
+take jewe
+turn hand
+turn agai
+w
+s
+s
+s
+e
+take long
+clim out
+s
+w
+w
+e
+e
+s
+s
+w
+n
+ente hut
+unlo trun
+lift bott
+take scro
+read scro
+a drea
+wear coat
+open door
+go out
+s
+w
+
+
+

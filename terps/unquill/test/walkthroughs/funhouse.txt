@@ -1,0 +1,341 @@
+# Funhouse (Pacific) - CASA solution 7106 by Dorothy Millard
+# games/solutions/casa/2840_Funhouse/Solution_7106_Funhouse_Pacific.txt
+# blank lines are key presses
+
+
+climb gate
+e
+on torch
+enter caravan
+examine chair
+get ticket
+leave
+n
+w
+w
+w
+s
+get coconut
+n
+w
+w
+w
+drop ticket
+w
+n
+n
+examine blade
+throw coconut
+look
+# the keys are listed in UDG lettering
+get red
+s
+e
+n
+untie herman
+n
+n
+search mausoleum
+read inscription
+speak nosferatu
+n
+examine casket
+s
+shine torch
+get top
+off torch
+kick lid
+# the torch is still off
+on torch
+e
+open cupboard
+enter passage
+n
+e
+e
+n
+get gloves
+wear gloves
+s
+e
+s
+s
+# wait for Herman (several turns here)
+wait
+
+wait
+
+wait
+
+wait
+
+wait
+
+wait
+
+wait
+
+wait
+
+get food
+w
+w
+examine dog
+throw food
+n
+get cheesewire
+search room
+move bookcase
+n
+look
+e
+e
+climb ladder
+n
+examine bunk
+use cheesewire
+drop cheesewire
+get note
+read note
+drop note
+s
+d
+s
+s
+s
+w
+pull ring
+d
+e
+s
+e
+examine rats
+search corner
+search nest
+get flute
+w
+n
+w
+u
+i
+e
+s
+get fence
+n
+e
+e
+e
+s
+drop fence
+n
+w
+n
+examine wood
+move wood
+e
+e
+get teddy
+squeeze teddy
+look
+get coin
+drop teddy
+w
+w
+s
+e
+s
+s
+w
+w
+w
+w
+get bottle
+examine bottle
+open bottle
+drink antidote
+drop bottle
+e
+e
+e
+e
+n
+cross fence
+s
+s
+get calendar
+# Herman takes a few turns to turn up
+wait
+
+wait
+
+wait
+
+wait
+
+swop calendar
+swop calendar
+read dictionary
+drop dictionary
+i
+n
+n
+e
+n
+get ball
+smash ball
+look
+get gold
+e
+search gromut
+get unit
+w
+s
+w
+n
+n
+n
+drop flute
+get packet
+examine packet
+read writing
+drop packet
+get flute
+n
+n
+climb gate
+e
+s
+s
+dial 125
+e
+s
+s
+s
+s
+s
+s
+s
+e
+e
+read sign
+e
+insert coin
+big dipper
+
+d
+search platform
+untie sign
+cross plank
+look
+unlock box
+use red
+drop red
+get umbrella
+s
+get ladder
+climb ladder
+i
+n
+n
+dial 125
+e
+s
+s
+s
+s
+cross fence
+w
+s
+w
+w
+n
+n
+w
+d
+w
+w
+open umbrella
+s
+u
+get blue
+d
+n
+e
+e
+up
+drop umbrella
+e
+e
+e
+e
+s
+cross fence
+s
+e
+d
+w
+n
+play flute
+drop flute
+w
+n
+use blue
+drop blue
+look
+get wellies
+wear wellies
+s
+e
+s
+e
+u
+w
+n
+cross fence
+n
+w
+w
+w
+n
+n
+w
+smash tank
+look
+get half
+i
+e
+n
+w
+w
+w
+n
+get gun
+s
+e
+e
+e
+s
+s
+s
+e
+climb fence
+n
+off torch
+n
+n
+n
+e
+e
+shoot kangaroo
+look
+get mirror
+s
+examine door
+examine grill
+wear mask
+use unit
+w
+use mirror
+w
+insert gold
+turn gold

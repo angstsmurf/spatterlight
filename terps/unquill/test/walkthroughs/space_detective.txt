@@ -1,0 +1,243 @@
+# Space Detective (J. Sharp, Celery Soft) - CASA solution 1435 by Terri Sheehan
+# Blank lines are key presses: two for the title, then after the airlock, after
+# EXAMINE POCKETS, GIVE, INSERT CARD and each crew name in the database, and at the end.
+# The score reaches 150/150 with FIRE DOOR; the game never prints it after that.
+
+
+i
+examine airlock
+open airlock
+nw
+examine machinery
+examine rod
+take rod
+se
+n
+n
+n
+n
+nw
+s
+s
+take torch
+examine torch
+take screwdriver
+examine screwdriver
+n
+w
+examine floor
+take board
+examine board
+e
+examine door
+n
+n
+examine grill
+unscrew grill
+e
+examine door
+drop rod
+drop board
+n
+examine computer
+n
+examine panels
+go hole
+light torch
+out
+extinguish torch
+s
+e
+examine console
+w
+s
+e
+s
+sw
+down
+light torch
+n
+examine door
+e
+examine crate
+take crate
+w
+s
+up
+extinguish torch
+nw
+n
+drop crate
+unscrew grill
+up
+light torch
+w
+down
+examine blankets
+take pistol
+examine pistol
+fire pistol
+take key
+up
+s
+down
+examine diary
+up
+n
+e
+down
+extinguish torch
+s
+s
+unlock door
+drop key
+sw
+take power
+examine power
+insert power
+ne
+n
+n
+take crate
+e
+e
+drop crate
+unscrew grill
+drop screwdriver
+up
+light torch
+e
+down
+up
+s
+down
+examine headset
+take headset
+wear headset
+up
+n
+w
+down
+extinguish torch
+s
+s
+s
+examine vid
+n
+n
+sw
+down
+light torch
+n
+fire door
+go hole
+examine body
+take helmet
+examine helmet
+wear helmet
+examine glass
+examine floor
+take keycard
+go hole
+s
+open airlock
+s
+
+up
+take suit
+examine suit
+wear suit
+examine pockets
+
+take iron
+examine iron
+down
+open airlock
+n
+
+up
+nw
+extinguish torch
+n
+e
+n
+n
+go hole
+light torch
+mend cable
+out
+extinguish torch
+s
+s
+take rod
+open door
+s
+insert rod
+n
+take board
+drop torch
+e
+s
+s
+examine door
+insert keycard
+e
+examine shelf
+examine computer
+sodium
+potassium
+chromium
+e
+take sodium
+examine wheelchair
+mend wheelchair
+drop iron
+take wheelchair
+w
+n
+n
+w
+take torch
+e
+up
+light torch
+e
+down
+give sodium
+
+take card
+give wheelchair
+
+w
+n
+n
+s
+# the ship flies while the database is open; KREPTON passes turns until it stops, E exits
+insert card
+
+astrid
+
+ojo
+
+tobor
+
+krepton
+krepton
+krepton
+e
+n
+s
+s
+e
+s
+sw
+s
+s
+s
+s
+down
+n
+
+fire door
+
+

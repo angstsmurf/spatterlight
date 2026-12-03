@@ -1,0 +1,591 @@
+# Gize (CASA 959, solution 1309 by Terri Sheehan)
+# key press on the intro text
+
+i
+w
+w
+sw
+sw
+take coin
+w
+s
+w
+w
+s
+w
+examine bones
+take map
+examine map
+read map
+look
+take dagger
+examine dagger
+take amulet
+examine amulet
+e
+e
+e
+s
+e
+n
+n
+n
+e
+se
+ne
+ne
+e
+se
+sw
+w
+w
+n
+w
+drink water
+drop coin
+take coin
+i
+drop coin
+take coin
+i
+take book
+examine book
+take shovel
+examine shovel
+examine amulet
+wear amulet
+examine temple
+text horus
+inscription horus
+e
+s
+e
+s
+examine temple
+inscription menkure
+ne
+ne
+n
+n
+e
+e
+examine marketplace
+buy food
+
+take rations
+n
+se
+sw
+w
+w
+n
+nw
+nw
+go temple
+take lamp
+examine temple
+inscription khefren
+e
+se
+se
+e
+take staff
+examine staff
+examine temple
+inscription khefren
+text khefren
+w
+nw
+nw
+e
+e
+ne
+lift stone
+examine hole
+drink water
+fill flask
+talk boy
+talk boy
+talk boy
+sw
+e
+s
+examine obelix
+inscription obelix
+text obelix
+w
+u
+d
+e
+talk boy
+talk boy
+talk boy
+n
+w
+ne
+talk boy
+talk boy
+talk boy
+w
+w
+w
+w
+w
+w
+s
+s
+s
+look
+look
+look
+drop map
+take shovel
+excavate
+excavate
+excavate
+look
+drop shovel
+take map
+s
+light lamp
+look
+examine tomb
+inscription menkure
+examine cat
+about cat
+examine chest
+lift cat
+take chest
+pet cat
+examine chest
+about chest
+puff
+n
+drop chest
+e
+s
+take robe
+examine robe
+wear robe
+go ruin
+examine ruin
+inscription menkure
+take scarab
+about scarab
+wear scarab
+e
+w
+n
+w
+about keys
+about staff
+about pyramids
+drop map
+take shovel
+n
+n
+n
+e
+excavate
+excavate
+excavate
+look
+drop shovel
+s
+light lamp
+look
+examine tomb
+inscription khefren
+move sarcophagus
+look
+take box
+open box
+take dagger
+kill cobra
+examine cobra
+look
+take crystal
+take mask
+puff
+n
+drop mask
+s
+take gem
+n
+about gem
+examine gem
+about crystal
+about sing
+about mask
+hit crystal
+i
+drop gem
+drop crystal
+e
+e
+e
+n
+e
+s
+w
+s
+e
+s
+e
+u
+take key
+d
+w
+w
+sw
+s
+take bottle
+s
+s
+e
+open chest
+drop key
+take chest
+empty chest
+drop chest
+take pouch
+drop dagger
+take map
+map chest
+take key
+key pouch
+pouch chest
+take chest
+take dagger
+n
+n
+n
+# key press (the thirst message)
+
+yes
+thank man
+# key press
+
+talk man
+drop dagger
+take rope
+rope chest
+take dagger
+e
+e
+e
+s
+fill bottle
+bottle chest
+w
+w
+s
+s
+w
+w
+w
+empty chest
+drop chest
+drop dagger
+call cat
+pet cat
+drink water
+eat food
+take pouch
+take gem
+gem pouch
+take crystal
+crystal pouch
+pouch chest
+take rope
+rope chest
+take bottle
+bottle chest
+take dagger
+take mask
+take chest
+e
+e
+e
+n
+e
+s
+examine tomb
+w
+n
+light lamp
+look
+examine door
+examine seal
+book chest
+break seal
+open door
+drop chest
+dagger chest
+take basket
+e
+look
+take ship
+ship basket
+take necklace
+necklace basket
+take jar
+examine jar
+wear basket
+w
+take book
+take chest
+puff
+s
+w
+w
+enter temple
+examine temple
+inscription temple
+call cat
+pet cat
+e
+n
+n
+e
+e
+e
+e
+n
+w
+n
+examine oasis
+drink water
+fill flask
+e
+e
+e
+e
+se
+se
+w
+w
+s
+s
+u
+w
+ne
+drop mask
+sw
+s
+u
+take diamond
+d
+n
+ne
+diamond basket
+book chest
+empty chest
+take bottle
+fill lamp
+bottle chest
+take rope
+rope chest
+take pouch
+empty pouch
+take key
+key pouch
+take crystal
+crystal pouch
+pouch chest
+take book
+take mask
+mask basket
+take gem
+lift stone
+examine hole
+drink water
+fill flask
+eat food
+call mummy
+look
+use gem
+# key press
+
+jar basket
+call cat
+pet cat
+n
+w
+w
+w
+w
+se
+se
+w
+call guardian
+power gem
+lift gem
+n
+w
+w
+w
+se
+se
+e
+call guardian
+power gem
+hold gem
+n
+e
+d
+n
+e
+e
+n
+n
+w
+sw
+sw
+w
+s
+w
+w
+w
+enter temple
+call thoth
+lift gem
+e
+d
+e
+s
+w
+w
+w
+enter temple
+call osiris
+lift gem
+about maat
+n
+drink water
+eat food
+use staff
+# key press
+
+book chest
+empty chest
+take pouch
+empty pouch
+take bottle
+bottle chest
+take key
+key pouch
+gem pouch
+take crystal
+pouch chest
+take rope
+drop chest
+# lamp lit before going in; the oasis trip of the solution does not happen here
+light lamp
+s
+look
+d
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+take moon
+use rope
+# key press
+
+nw
+ne
+n
+n
+n
+n
+n
+n
+n
+n
+sing eym
+# key press
+
+s
+# key press
+
+wear moon
+take sun
+wear sun
+focus
+focus ruin
+n
+e
+n
+w
+n
+w
+s
+s
+s
+e
+u
+use staff
+# key press
+
+call cat
+pet cat
+drink water
+eat food
+take chest
+take book
+s
+d
+s
+s
+s
+s
+sing eym
+# key press
+
+s
+s
+s
+s
+s
+s
+s
+drop rope
+take ankh
+wear ankh
+take rope
+n
+n
+n
+n
+sing mei
+# key press
+
+s
+statue basket
+s
+s
+s
+use rope
+s
+s
+s
+s
+w
+rope chest
+enter coffer
+remove ankh
+focus ankh
+# the ankh leaves us in the void; maat is the destination
+focus maat
+look
+no

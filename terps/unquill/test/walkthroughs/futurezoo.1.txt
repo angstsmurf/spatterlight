@@ -1,0 +1,603 @@
+# Futurezoo part 1 (CASA 956, solution 1306 by Terri Sheehan)
+# NOTE: UnQuill loads only part 2 from Future Zoo.tzx; this was run on a part-1-only copy
+# key press on the title picture
+
+i
+e
+remove coat
+give coat
+take ticket
+w
+give ticket
+e
+e
+read sign
+w
+w
+w
+w
+w
+take torch
+n
+w
+give raffle
+take 20credit
+s
+s
+e
+e
+n
+e
+n
+e
+e
+e
+take stepladder
+w
+w
+w
+w
+e
+read sign
+buy key
+take key
+n
+n
+take spade
+s
+w
+dig notice
+drop key
+take notice
+n
+n
+give notice
+s
+s
+drop spade
+e
+n
+w
+n
+w
+d
+d
+on torch
+redescribe
+w
+s
+e
+s
+s
+take sonic
+w
+n
+e
+u
+u
+s
+s
+e
+s
+w
+drop torch
+e
+e
+n
+e
+n
+e
+n
+u
+w
+drop stepladder
+open stepladder
+u
+w
+d
+d
+e
+n
+take cake
+n
+w
+w
+s
+w
+drop sonic
+drop cake
+take torch
+take spade
+e
+n
+w
+n
+d
+n
+w
+take fish
+n
+n
+u
+w
+take 10credit
+e
+n
+e
+e
+dig
+drop spade
+take axe
+s
+w
+s
+d
+s
+s
+e
+s
+u
+s
+e
+s
+w
+drop torch
+drop axe
+drop fish
+e
+s
+w
+s
+e
+pay 10credit
+e
+s
+u
+take control
+d
+e
+s
+take wafer
+s
+w
+n
+w
+w
+w
+e
+n
+w
+drop wafer
+take fish
+w
+w
+w
+n
+u
+insert control
+s
+w
+drop fish
+w
+take box
+n
+n
+d
+w
+s
+e
+e
+take sonic
+e
+e
+n
+e
+n
+e
+n
+u
+drop box
+stand on box
+take pistol
+take box
+d
+s
+w
+s
+w
+s
+w
+w
+drop sonic
+drop box
+take torch
+e
+n
+w
+n
+w
+d
+d
+w
+fire pistol
+drop pistol
+n
+e
+n
+take duster
+s
+e
+e
+w
+s
+w
+s
+e
+u
+u
+s
+s
+e
+s
+w
+e
+s
+w
+s
+e
+e
+n
+e
+give duster
+take egg
+w
+s
+w
+w
+w
+e
+n
+w
+take hand
+e
+n
+w
+n
+d
+n
+w
+n
+n
+u
+w
+w
+e
+e
+n
+e
+e
+n
+w
+# solution: repeat s until thrown in the cell (six times here)
+s
+s
+s
+s
+s
+s
+e
+e
+s
+w
+take rope
+w
+throw egg
+take bottle
+e
+throw rope
+s
+s
+w
+press plate
+e
+e
+d
+s
+s
+e
+s
+u
+s
+e
+s
+w
+drop hand
+take box
+take cake
+e
+n
+w
+n
+d
+n
+w
+n
+n
+u
+n
+e
+e
+n
+w
+give bottle
+n
+d
+w
+u
+d
+d
+u
+n
+throw cake
+drop box
+redescribe
+take comb
+n
+e
+d
+s
+u
+w
+take bottle
+e
+s
+s
+w
+s
+d
+s
+s
+e
+s
+u
+s
+e
+s
+w
+take hand
+e
+n
+w
+n
+d
+drop bottle
+drop comb
+u
+s
+e
+s
+w
+take wafer
+take axe
+e
+n
+w
+n
+d
+drop axe
+drop wafer
+take comb
+n
+w
+n
+n
+u
+w
+w
+press plate
+e
+e
+n
+n
+w
+d
+give comb
+e
+e
+throw mirror
+e
+take pass
+s
+u
+s
+s
+w
+w
+press plate
+press plate
+e
+e
+d
+s
+s
+e
+s
+take wafer
+n
+w
+n
+n
+u
+w
+w
+press plate
+e
+e
+drop pass
+drop wafer
+w
+w
+press plate
+press plate
+e
+e
+d
+s
+s
+e
+s
+take axe
+take bottle
+n
+w
+n
+n
+u
+w
+w
+press plate
+e
+e
+drop hand
+take pass
+drop bottle
+take wafer
+s
+e
+d
+s
+s
+unlock gate
+open gate
+e
+switch machine
+sharpen axe
+w
+n
+n
+u
+n
+w
+drop wafer
+drop pass
+take bottle
+d
+d
+n
+e
+chop vine
+s
+chop vine
+e
+fill bottle
+n
+chop vine
+s
+w
+s
+u
+u
+drop axe
+take hand
+w
+w
+press plate
+e
+s
+n
+e
+n
+e
+n
+throw water
+w
+w
+s
+w
+s
+w
+s
+s
+w
+press plate
+press plate
+e
+e
+take axe
+d
+d
+n
+e
+chop vine
+s
+chop vine
+e
+fill bottle
+n
+chop vine
+s
+w
+s
+u
+u
+w
+w
+drop axe
+press plate
+e
+s
+n
+e
+n
+e
+n
+w
+throw water
+n
+d
+e
+e
+s
+take diac
+u
+w
+s
+w
+s
+w
+s
+s
+w
+press plate
+press plate
+e
+e
+drop bottle
+d
+w
+w
+s
+drop diac
+d
+n
+take julitan
+s
+u
+n
+e
+n
+u
+w
+w
+press plate
+e
+s
+n
+e
+n
+n
+w
+n
+n
+throw julitan
+n

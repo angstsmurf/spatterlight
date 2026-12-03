@@ -6,6 +6,8 @@ yes
 
 look
 inventory
+
+east
 east
 east
 east

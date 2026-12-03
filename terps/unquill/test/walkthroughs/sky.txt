@@ -1,0 +1,251 @@
+# From Out of a Dark Night Sky (Balrog). Solutions: CASA 219, Solution 9543, Dorothy Millard;
+# the fifth pod (by the stile) and the ending from Solution 297, Vaxalon. Empty lines are key presses.
+
+
+
+feel dashboard
+get keys
+
+feel dashboard
+pull handle
+w
+
+
+search grass
+search grass
+get bucket
+
+examine bucket
+n
+
+throw bucket
+s
+
+s
+s
+jump
+
+n
+n
+
+n
+get bucket
+
+e
+s
+e
+e
+s
+feel around
+get pipe
+
+n
+w
+w
+s
+s
+s
+examine hedge
+hit sign
+
+e
+
+n
+e
+search nettles
+fill bucket
+w
+s
+w
+
+n
+n
+n
+w
+w
+w
+
+w
+
+douse flames
+
+drop bucket
+
+e
+e
+e
+n
+e
+e
+examine crates
+search crates
+
+w
+w
+s
+w
+s
+s
+w
+examine car
+open boot
+examine boot
+examine carpet
+lift carpet
+search boot
+examine tape
+tape pipe
+tape handle
+n
+
+w
+w
+n
+examine tree
+climb tree
+
+
+look up
+shake tree
+
+
+d
+
+get pipe
+
+get crate
+
+hit pod
+
+
+hit pod
+
+
+
+hit pod
+
+
+s
+s
+w
+w
+look up
+n
+look up
+drop crate
+stand on crate
+throw pipe
+jump
+
+get pipe
+
+e
+examine straw
+search straw
+
+hit pod
+
+
+
+hit pod
+hit pod
+examine pod
+w
+d
+s
+e
+s
+s
+examine trees
+look
+examine leaves
+search leaves
+
+hit pod
+
+
+
+hit pod
+hit pod
+e
+n
+n
+n
+e
+e
+s
+
+s
+e
+e
+
+n
+hit pod
+
+
+hit pod
+hit pod
+e
+e
+n
+# fifth pod, from Vaxalon
+examine stile
+search bushes
+
+hit pod
+
+
+hit pod
+
+
+
+
+n
+n
+w
+w
+s
+drop pipe
+e
+u
+
+get bottle
+
+d
+
+w
+w
+w
+e
+s
+w
+
+feel dashboard
+pull handle
+e
+
+n
+w
+open bonnet
+fill bottle
+e
+e
+n
+e
+e
+s
+s
+s
+s
+examine weeds
+pour petrol
+
+
+wait
+light match
+# key presses
+
+
+
+
+

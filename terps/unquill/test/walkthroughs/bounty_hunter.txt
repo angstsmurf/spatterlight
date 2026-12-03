@@ -1,0 +1,703 @@
+# The Bounty Hunter (Jack Lockerby / River Software), C64 Quill version
+# CASA solution 7008, Jack Lockerby walk through with Dorothy Millard (C64)
+# key press at the introduction
+
+# adaptations: extra waits for the fellbeast (viroid 1) and sprig (viroid 21);
+# the shellback must be jumped on while present; the grouse is already netted
+# viroid 1
+i
+examine compass
+nw
+n
+nw
+sw
+s
+sw
+w
+wait
+wait
+wait
+in
+# key press
+
+wait
+wait
+wait
+out
+examine nest
+in
+shoot viroid
+# key press
+
+score
+d
+# viroid 2
+nw
+s
+examine boulder
+move boulder
+s
+roll boulder
+s
+shoot viroid
+roll boulder
+# key press
+
+shoot viroid
+# key press
+
+score
+# viroid 3
+n
+n
+n
+drop pulsar
+i
+in
+# key press
+
+break pipe
+# key press
+
+get pulsar
+shoot viroid
+# key press
+
+score
+# viroid 4
+se
+ne
+nw
+jump fissure
+# key press
+
+w
+shoot viroid
+# key press
+
+e
+jump fissure
+# key press
+
+score
+# viroid 5
+se
+examine ivy
+# key press
+
+get seedling
+se
+s
+se
+s
+get whiffet
+examine whiffet
+n
+nw
+n
+nw
+ne
+examine crack
+plant seedling
+look
+climb ivy
+jump
+d
+pick yellowpod
+examine yellowpod
+se
+# key press
+
+smell whiffet
+se
+shoot viroid
+# key press
+
+score
+se
+u
+jump
+# viroid 6
+s
+ne
+se
+ne
+climb tree
+examine branch
+break branch
+d
+sw
+nw
+sw
+sw
+in
+drop branch
+# key press
+
+shoot viroid
+# key press
+
+score
+out
+# viroid 7
+ne
+w
+get mat
+examine mat
+in
+get pot
+out
+e
+sw
+s
+sw
+s
+sw
+se
+se
+in
+u
+cover hole
+d
+in
+give whiffet
+# key press
+
+out
+nw
+nw
+ne
+n
+ne
+n
+ne
+se
+s
+se
+e
+sw
+s
+e
+u
+# key press
+
+wear cape
+u
+shoot viroid
+# key press
+
+score
+d
+# viroid 8
+w
+wait
+jump on
+# key press
+
+shoot viroid
+# key press
+
+score
+jump on
+# key press
+
+# viroid 9
+ne
+n
+n
+nw
+sw
+nw
+sw
+sw
+nw
+examine wall
+# key press
+
+get rock
+n
+examine well
+get box
+drop rock
+get box
+examine box
+s
+se
+s
+sw
+w
+drop box
+# key press
+
+get book
+examine book
+e
+ne
+n
+ne
+ne
+ne
+e
+s
+se
+s
+e
+examine door
+translate gretz
+translate vli
+press doorbell
+# key press
+
+drop book
+in
+look
+shoot viroid
+# key press
+
+score
+out
+# viroid 10
+w
+n
+nw
+u
+break branch
+d
+n
+e
+drop branch
+# key press
+
+get branch
+n
+drop branch
+# key press
+
+get branch
+ne
+drop branch
+# key press
+
+get branch
+se
+drop branch
+# key press
+
+get branch
+in
+shoot viroid
+# key press
+
+score
+examine humanoid
+out
+s
+w
+drop branch
+# key press
+
+# viroid 11
+# solution has "w" first; the route to Sheyel Harbour needs "sw" (to Battlestones)
+sw
+nw
+n
+n
+n
+e
+examine wheel
+get wheel
+examine sea
+# key press
+
+get sponges
+examine sponges
+s
+s
+sw
+s
+se
+e
+s
+s
+s
+wear sponges
+s
+look
+shoot viroid
+# key press
+
+score
+n
+n
+# viroid 12
+w
+in
+examine forge
+# key press
+
+get handblowers
+examine handblowers
+out
+n
+n
+nw
+sw
+s
+se
+u
+# key press
+
+wear pot
+u
+s
+w
+n
+# key press
+
+e
+n
+d
+w
+s
+sw
+se
+se
+w
+in
+remove cape
+roll in dust
+out
+in
+roll in dust
+wear cape
+out
+e
+nw
+nw
+ne
+n
+e
+u
+s
+w
+remove cape
+n
+shoot viroid
+# key press
+
+score
+get spade
+n
+e
+d
+# viroid 13
+nw
+n
+ne
+se
+e
+ne
+se
+s
+s
+remove pot
+fill pot
+w
+nw
+n
+nw
+sw
+s
+sw
+s
+sw
+se
+se
+e
+e
+# key press
+
+squeeze handblowers
+e
+squeeze handblowers
+e
+squeeze handblowers
+n
+shoot viroid
+# key press
+
+score
+# viroid 14
+squeeze handblowers
+s
+squeeze handblowers
+ne
+examine pool
+get gillworm
+empty pot
+# key press
+
+get gillworm
+sw
+squeeze handblowers
+n
+squeeze handblowers
+w
+squeeze handblowers
+w
+squeeze handblowers
+w
+squeeze handblowers
+wear cape
+squeeze handblowers
+get puffer
+squeeze handblowers
+nw
+drop handblowers
+nw
+nw
+w
+n
+n
+n
+n
+e
+in
+use puffer
+# key press
+
+in
+shoot viroid
+# key press
+
+score
+out
+# viroid 15
+w
+s
+drop wheel
+se
+ne
+e
+e
+s
+fill pot
+se
+s
+e
+e
+# key press
+
+throw gillworm
+# key press
+
+e
+shoot viroid
+# key press
+
+score
+# viroid 16
+e
+n
+nw
+n
+n
+throw water
+# key press
+
+in
+shoot viroid
+# key press
+
+score
+out
+# viroid 17
+s
+w
+n
+cross stones
+peel pod
+# key press
+
+cross stones
+get object
+i
+examine stick
+cross stones
+s
+sw
+sw
+n
+ne
+examine cross
+put stick
+look through
+n
+u
+shoot viroid
+# key press
+
+score
+d
+# viroid 18
+w
+n
+get vessel
+examine vessel
+s
+w
+sw
+sw
+nw
+get wheel
+examine cart
+fix wheel
+get cart
+se
+ne
+e
+e
+s
+ne
+se
+ne
+se
+s
+s
+se
+drop cart
+stand on cart
+# key press
+
+examine tar
+walk tar
+e
+u
+in
+shoot viroid
+# key press
+
+score
+n
+d
+# viroid 19
+w
+w
+n
+n
+nw
+sw
+se
+examine nettles
+walk on nettles
+nw
+ne
+se
+e
+e
+shoot viroid
+# key press
+
+score
+w
+# viroid 20
+w
+nw
+sw
+se
+sw
+wear pot
+u
+s
+get snow
+roll snow
+# key press
+
+n
+d
+s
+w
+in
+n
+se
+shoot viroid
+# key press
+
+score
+nw
+s
+out
+# viroid 21
+w
+n
+ne
+n
+ne
+se
+dig
+# key press
+
+get staff
+examine staff
+nw
+# wait until "A sprig floats near"
+wait
+wait
+wait
+wait
+wait
+get sprig
+sw
+s
+sw
+w
+w
+s
+s
+# the bird is already in the net on arrival
+get bird
+i
+n
+e
+se
+in
+release bird
+# key press
+
+shoot weaver
+# key press
+
+drop staff
+u
+w
+shoot viroid
+# key press
+
+score
+e
+e
+get baby
+examine baby
+w
+d
+out
+# viroid 22
+ne
+n
+ne
+n
+ne
+ne
+ne
+ne
+# key press
+
+drop baby
+# key press
+
+ne
+shoot viroid
+# key press
+
+
+

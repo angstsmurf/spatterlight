@@ -1,0 +1,206 @@
+# Soho Sex Quest (Malan, C64 by Glyn Cornfield). From Dorothy Millard's
+# walkthrough (CASA 7231). The first two empty lines are key presses for
+# the intro pages. The walkthrough is followed as written; "4 3" answers
+# the dial question. The game has no score.
+
+
+get underpants
+examine underpants
+drop underpants
+w
+examine barman
+get bottle
+drink wine
+drop bottle
+e
+e
+get stick
+examine stick
+inventory
+get box
+open box
+get key
+drop box
+e
+open till
+get note
+drop key
+examine picture
+move picture
+u
+get cream
+look room
+d
+e
+open door
+attach handle
+n
+get ring
+wear ring
+get knife
+s
+w
+w
+w
+n
+n
+join in
+look up
+look around
+n
+cut rope
+drop knife
+get rope
+s
+w
+e
+n
+get can
+spray balls
+drop can
+n
+s
+s
+e
+n
+n
+n
+push bell
+n
+get book
+read book
+drop book
+n
+get bowl
+eat rice
+drop bowl
+u
+w
+get joint
+smoke joint
+drop stub
+examine gambler
+get dice
+e
+roll dice
+e
+get vibrator
+look around
+look window
+clean window
+look window
+unlatch window
+use rope
+climb down
+s
+s
+s
+s
+e
+get key
+u
+on vibrator
+s
+get newspaper
+read newspaper
+unlock door
+drop key
+e
+hit mugger
+drop sword
+examine mugger
+get wig
+e
+drop vibrator
+drop wig
+n
+n
+get suit
+e
+get fifty
+u
+d
+w
+swim
+n
+e
+s
+s
+s
+drop suit
+e
+s
+e
+s
+w
+s
+s
+e
+n
+get condom
+s
+w
+s
+get poo
+e
+e
+use tube
+wear condom
+fuck prostitute
+get pass
+drop condom
+n
+e
+s
+w
+w
+get wig
+get suit
+n
+e
+e
+examine case
+set dials
+4 3
+wear suit
+get frock
+s
+s
+e
+drop suit
+wear wig
+wear frock
+s
+get card
+examine card
+n
+drop wig
+drop frock
+n
+s
+e
+examine glass
+insert card
+e
+s
+get match
+n
+n
+w
+n
+get pills
+s
+e
+e
+examine garden
+ne
+etishmak
+get necklace
+e
+light newspaper
+n
+eat pills
+d
+u
+n
+n

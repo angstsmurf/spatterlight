@@ -1,0 +1,177 @@
+# The Zacaron Mystery, part 1 -- CASA solutions 861 (Vaxalon) and 7996 (Tom Hayes)
+# Empty lines are key presses. THROW STONES asks 'At what?', answered AT CROWS.
+
+
+w
+search
+
+
+take talisman
+examine handle
+wait
+
+pull handle
+e
+wait
+
+s
+
+
+turn wheel
+
+
+e
+e
+search
+
+
+take silver coin
+w
+w
+n
+e
+e
+s
+
+
+give silver coin to man
+
+
+give talisman to man
+
+
+n
+n
+w
+n
+take ring
+fill bucket
+s
+s
+e
+e
+extinguish fire
+
+cut hole
+
+
+enter hole
+
+
+search
+
+
+take stones
+e
+search
+
+
+take axe
+out
+s
+w
+chop branch
+take branch
+w
+knock three times
+
+e
+examine tray
+
+take port
+drop bucket
+drop branch
+take whisky
+take halberd
+w
+s
+give whisky
+examine butler
+
+
+examine chain
+examine keyring
+
+
+take key
+n
+unlock door
+open door
+n
+drink port
+drop axe
+drop key
+e
+e
+throw stones
+at crows
+e
+climb
+
+
+s
+nw
+take rabbit
+
+kill pedlar
+take rabbit
+n
+nw
+n
+give rabbit to beggar
+n
+bribe guard
+
+
+s
+s
+s
+e
+pawn ring
+w
+n
+w
+search
+
+buy liquid
+e
+n
+n
+e
+e
+e
+kill guard
+
+
+show locket
+
+
+
+
+
+
+
+
+n
+n
+n
+extinguish liquid
+take crystal
+move altar
+
+search
+
+search
+
+take oars
+enter boat
+row boat
+
+s
+s
+w
+
+
+n
+
+

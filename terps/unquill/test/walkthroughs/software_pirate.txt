@@ -1,0 +1,274 @@
+# Software Pirate (Mushroomsoft). Solution: CASA 10933, Solution 27071, by Eq.
+# Departures: extra W after falling through the storeroom floor, extra W on the way to the
+# wild track, WAIT until the gig ends before SAY YES, extra E on the way back to the building.
+# Empty lines are key presses.
+
+
+
+
+get parrot
+exam parrot
+read magazine
+
+w
+u
+w
+w
+move bed
+get broom
+e
+n
+get key
+w
+u
+w
+n
+get broom
+s
+e
+d
+s
+w
+unlock door
+w
+drop key
+s
+s
+w
+s
+s
+sw
+w
+n
+nw
+pawn parrot
+se
+s
+e
+ne
+n
+n
+e
+n
+n
+nw
+w
+w
+sw
+w
+n
+n
+ne
+nw
+sw
+s
+s
+s
+s
+exam wall
+go through crack
+exam phone
+get sugar
+n
+n
+n
+n
+w
+w
+w
+n
+n
+ne
+s
+s
+s
+e
+e
+follow voices
+get brew
+give sugar
+exam ticket
+w
+w
+n
+n
+n
+sw
+s
+s
+e
+e
+e
+ne
+se
+sw
+s
+s
+e
+get chalk
+e
+e
+climb gate
+
+s
+ne
+get medallion
+exam medallion
+wear medallion
+sw
+climb gate
+
+w
+s
+s
+drop medallion
+s
+s
+
+n
+e
+e
+e
+n
+n
+e
+e
+s
+s
+get cue
+chalk cue
+play snooker
+swap chalk
+drop cue
+
+e
+ne
+se
+sw
+s
+s
+e
+e
+s
+s
+get medallion
+wear medallion
+sw
+w
+n
+w
+w
+se
+give album
+nw
+e
+e
+s
+s
+s
+get egg sandwich
+give broom
+n
+ne
+ne
+get on bus
+look
+w
+w
+nw
+call cab
+van dyke club
+read address
+warwrick road
+
+exam taxi
+exam poster
+wait
+wait
+wait
+wait
+wait
+look
+exam sign
+se
+s
+s
+buy hang glider
+n
+n
+nw
+enter club
+say sorry
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+say yes
+look
+get handle
+sw
+w
+n
+w
+w
+w
+climb wall
+assemble glider
+get glider
+fly
+drop glider
+e
+n
+n
+get spade
+s
+s
+w
+s
+e
+sw
+w
+w
+nw
+n
+dig
+drop spade
+get torch
+s
+se
+n
+n
+se
+n
+e
+e
+n
+n
+w
+exam ground
+exam trapdoor
+read message
+drop egg sandwich
+d
+n
+n
+n
+exam room
+press button
+s
+e
+drop torch
+e
+w
+w
+w
+w
+w
+s
+exam safe
+open safe

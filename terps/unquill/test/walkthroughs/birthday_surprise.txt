@@ -1,0 +1,168 @@
+# Birthday Surprise (Doreen Bardon, Miracle Games). From the CASA solution
+# 7004 (walk-through by Doreen Bardon with Dorothy Millard, C64 version).
+# The Spectrum game lets you carry only seven things, so the kitchen things
+# are left in the kitchen and the rest is brought there in two trips.
+# key: title page
+
+# key: notes page
+
+examine bed
+south
+examine portraits
+east
+get robe
+# Examine the robe and its pocket before wearing it: worn, they are
+# "You can't".
+examine robe
+examine pocket
+wear robe
+examine bath
+examine toilet
+examine basin
+examine cabinet
+examine mirror
+open cabinet
+open door
+east
+examine linen
+search linen
+get serviette
+west
+wash hands
+west
+west
+examine suitcase
+examine boxes
+open box
+get tray
+east
+down
+west
+get vase
+examine desk
+get teapot
+open drawer
+get string
+examine string
+east
+east
+examine monster
+examine settee
+move cushions
+south
+examine dresser
+open drawer
+examine shelves
+search shelves
+east
+# Leave the breakfast things in the kitchen.
+drop tray
+drop serviette
+drop teapot
+open cupboard
+examine worktop
+examine sink
+open fridge
+open oven
+examine oven
+south
+examine slab
+examine shelves
+get teabags
+get jug
+north
+drop teabags
+drop jug
+fill vase
+west
+get cruet
+get eggtimer
+examine eggtimer
+east
+drop cruet
+drop eggtimer
+west
+north
+get card
+examine card
+west
+open door
+south
+examine garden
+south
+examine mailbox
+examine graffiti
+west
+examine goose
+say boo
+west
+examine bench
+get present
+examine present
+look under
+get gloves
+examine gloves
+east
+north
+examine pool
+open pin
+tie string
+throw catcher
+pull catcher
+get saucepan
+west
+north
+examine bushes
+west
+examine bushes
+east
+examine bushes
+south
+examine bushes
+east
+examine bushes
+wear gloves
+pick red
+east
+east
+south
+east
+north
+north
+east
+south
+east
+# Hands free for the kettle, the teapot and the egg.
+drop card
+drop present
+remove gloves
+drop gloves
+get kettle
+fill kettle
+boil kettle
+get teapot
+make tea
+fill saucepan
+get egg
+boil egg
+get tray
+get card
+get present
+west
+north
+west
+up
+north
+wake wife
+give tray
+# The card before the present, and the rose only a turn after the
+# present (straight after it, GIVE RED is "You can't").
+give card
+give present
+kiss wife
+give red
+kiss wife
+# key
+
+# key
+

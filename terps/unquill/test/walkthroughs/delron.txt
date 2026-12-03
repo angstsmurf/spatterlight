@@ -1,0 +1,310 @@
+# Delron (Richard Otter). From the CASA solution 1759, by Terri Sheehan (2009).
+# Two key presses after the title screen (the start-up runs ANYKEY, then DESC).
+
+
+inventory
+examine ticket
+drop ticket
+e
+take bag
+examine bag
+open toolbox
+redescribe
+take sledgehammer
+take cloth
+w
+hit locker
+drop sledgehammer
+redescribe
+take screwdriver
+w
+n
+n
+w
+examine hatch
+open hatch
+unscrew screws
+open hatch
+e
+e
+s
+ask man
+n
+e
+ask electrician
+examine generator
+give screwdriver
+examine generator
+w
+w
+w
+pull switch
+n
+ask officer
+give bag
+take button
+examine button
+s
+s
+ask steward
+give vitamin
+e
+take guide
+read guide
+drop guide
+s
+take stamp
+take key
+e
+e
+down
+down
+take bar
+rub bar
+inventory
+up
+w
+ask engineer
+examine engineer
+give spanner
+redescribe
+take film
+take lead
+w
+take steps
+n
+take receptor
+e
+examine gas
+examine valve
+e
+e
+take watch
+w
+w
+w
+n
+w
+ask crewman
+give stamp
+inventory
+n
+examine wall
+touch wall
+down
+ask pilot
+search muck
+search muck
+redescribe
+give watch
+redescribe
+take pass
+take card
+up
+s
+s
+take fuel
+redescribe
+read paper
+n
+e
+e
+take welding
+e
+n
+ask stores
+down
+take powerpack
+examine powerpack
+up
+s
+s
+s
+up
+w
+w
+take key
+drop steps
+n
+put film in machine
+examine machine
+n
+n
+up
+show pass
+n
+e
+unlock desk
+redescribe
+take torch
+take file
+read file ; gator - hates sparks; sparks - hides gator's trade; specy - likes the post; keeper - very greedy; steward - sickly; lanky - interesting eyes)
+drop key
+drop file
+w
+w
+take shield
+e
+s
+show pass
+s
+e
+code 6923
+drop pass
+e
+take star
+put card in door
+e
+take note
+w
+w
+drop welding
+drop power
+n
+take burner
+take blaster
+s
+s
+s
+down
+s
+laser crack
+n
+drop burner
+w
+w
+down
+take newspaper
+up
+s
+ask radar
+on torch
+give newspaper
+n
+n
+# Not in the solution: two more N; the captain is in the Switch Circuit Room, north of Hold Number One.
+n
+n
+ask captain
+give note
+s
+s
+w
+w
+ask navigator
+give star
+e
+e
+e
+n
+n
+take booster
+connect booster
+s
+drop shield
+w
+w
+put receptor
+e
+s
+s
+e
+examine engineer
+examine pocket
+redescribe
+e
+up
+w
+w
+look out
+examine solar
+n
+e
+n
+take power
+take welding
+s
+e
+take spacesuit
+take back
+examine back
+put power in back
+wear suit
+wear back
+n
+read sign
+code 9211
+redescribe
+e
+s
+sw
+sw
+# "Shoot 4 (continue until he is dead)": the alien dies at the seventh shot.
+shoot 4
+shoot 4
+shoot 4
+shoot 4
+shoot 4
+shoot 4
+shoot 4
+w
+w
+down
+laser panel
+up
+e
+e
+ne
+ne
+n
+w
+close airlock
+s
+remove suit
+drop suit
+remove back
+drop back
+drop welding
+w
+s
+down
+w
+w
+n
+n
+w
+w
+pull lever
+e
+e
+s
+s
+e
+e
+up
+n
+n
+take pass
+w
+w
+pull switch
+n
+w
+examine panel
+# PRESS 4 for the solution's PRESS 5: the button is chosen at random at the start
+# (flag 13); with the interpreter's fixed seed it is 4. A wrong button costs a point.
+press 4
+help
+report power
+report life
+report hatch
+report aliens
+report bridge
+report engine
+e
+s
+e
+n
+show pass
+n
+launch ship

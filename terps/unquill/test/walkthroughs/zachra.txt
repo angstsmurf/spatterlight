@@ -1,0 +1,221 @@
+# Zachra / The Oppressed Land (Zenobi, Mark Walker). Solution: CASA 741, Solution_1037_Oppressed_Land.txt (Terri Sheehan).
+# Empty lines are key presses after messages, or harmless empty turns that keep the random timing.
+
+
+examine castle
+i
+n
+examine log
+feel log
+
+get wand
+examine wand
+s
+s
+sw
+w
+examine warlock
+
+say hello
+give wand
+
+get wine
+e
+examine cottage
+knock
+e
+examine lady
+examine shawl
+examine staff
+examine fire
+examine mantle
+ask key
+get key
+e
+examine cupboard
+unlock cupboard
+
+examine cupboard
+
+get food
+drop key
+n
+examine wardrobe
+feel wardrobe
+examine cloak
+get cloak
+s
+w
+ask shawl
+get shawl
+w
+ne
+n
+n
+e
+s
+say hello
+no
+n
+e
+n
+n
+n
+e
+
+s
+# no villager here yet, so this greeting is refused; it is kept as a turn for the random timing
+say hello
+no
+move rock
+
+get stone
+
+# the villager turns up at the rock: answer him as the solution says
+say hello
+no
+examine stone
+sharpen sword
+drop stone
+w
+s
+s
+w
+w
+s
+sw
+n
+w
+look under bridge
+get wire
+w
+
+kill troll
+examine troll
+get claws
+examine claws
+wear claws
+w
+read sign
+n
+n
+n
+examine dog
+catch dog
+s
+s
+s
+s
+s
+examine cliff
+climb cliff
+
+
+
+# two empty turns until the villager shows up on the cliff top, then a key press; the dog is handed over here
+give dog
+
+get jug
+e
+s
+w
+s
+s
+w
+s
+give jug
+n
+w
+s
+s
+sw
+e
+ask password
+w
+ne
+n
+wear cloak
+n
+no
+n
+e
+examine stairs
+up
+
+examine box
+open box
+examine box
+
+get silver
+down
+w
+s
+s
+sw
+n
+w
+w
+n
+n
+n
+examine hay
+feel hay
+
+get rope
+examine rope
+ne
+buy mead
+drink mead
+sw
+s
+s
+s
+s
+s
+climb cliff
+s
+s
+s
+se
+up
+examine well
+tie rope
+climb rope
+examine pouch
+get gold
+down
+nw
+ne
+buy bow
+sw
+n
+n
+n
+climb down
+n
+n
+e
+e
+s
+ne
+n
+n
+w
+
+open trapdoor
+down
+e
+fire bow
+n
+examine prisoner
+give food
+give wine
+give shawl
+
+s
+w
+pick lock
+n
+w
+
+

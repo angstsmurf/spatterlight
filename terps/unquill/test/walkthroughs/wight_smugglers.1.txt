@@ -1,0 +1,207 @@
+# The Wight Smugglers (part one) -- CASA solution 22326 (Alex Dijkstra)
+# Empty lines are key presses (paged text).
+
+
+examine jacket
+
+examine diary
+
+
+s
+w
+show ticket
+enter shop
+buy newspaper
+s
+examine wall
+open cover
+insert card
+3142
+
+get notes
+e
+show ticket
+d
+board catamaran
+read newspaper
+
+drop newspaper
+leave catamaran
+show ticket
+
+
+join queue
+wait
+wait
+wait
+enter taxi
+seacliff hotel
+
+pay driver
+
+enter hotel
+approach desk
+sign register
+get yale
+get envelope
+examine envelope
+u
+e
+unlock door
+drop yale
+enter room
+open envelope
+
+dial 619877
+wight smugglers
+
+drop diary
+drop envelope
+n
+w
+d
+e
+approach bar
+say hatch
+
+n
+w
+n
+w
+n
+nw
+enter carisbrooke
+approach building
+pay cashier
+
+s
+u
+e
+get lantern
+w
+d
+n
+u
+e
+wait
+wait
+wait
+wait
+
+
+d
+e
+examine well
+down rope
+
+lantern on
+examine bucket
+
+get large
+swing rope
+n
+board boat
+untie boat
+nw
+n
+w
+
+
+u
+move barrels
+move chests
+unlock door
+
+
+lantern off
+drop large
+open white
+
+examine relics
+
+get cross
+get compass
+s
+e
+examine display
+
+examine log
+
+
+examine lugger
+
+u
+open chest
+examine chest
+
+
+insert finger
+pull chest
+
+get parchment
+read parchment
+
+drop parchment
+n
+d
+s
+s
+s
+w
+w
+s
+enter wax
+pay lady
+
+n
+e
+s
+pull lever
+
+u
+d
+ask advice
+examine wall
+
+enter hole
+open box
+
+get silver
+get brass
+w
+d
+enter dungeon
+e
+examine mask
+
+pull lamp
+enter room
+examine smugglers
+
+get note
+read note
+
+drop note
+get sand
+ne
+examine fireplace
+throw sand
+enter fireplace
+
+u
+d
+w
+w
+s
+s
+sw
+s
+s
+d
+e
+examine door
+
+insert cross
+lantern on
+enter passage
+

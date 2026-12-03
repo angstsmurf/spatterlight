@@ -1,0 +1,187 @@
+# Jock and the Beanstalk -- CASA 2968, Solution 6965 (Dorothy Millard, Spectrum version)
+# empty lines are key presses; bomb not defused; KILL TREE repeated until the tree is there, JON HELLO not needed
+
+w
+get opener
+exam opener
+in
+get banana
+eat banana
+out
+e
+s
+exam cow
+cow hello
+n
+n
+w
+w
+exam stranger
+stranger hello
+w
+exam salesman
+hello salesman
+e
+sell cow
+e
+e
+s
+s
+open tin
+drop opener
+plant beans
+w
+get axe
+exam axe
+e
+n
+e
+exam bed
+sleep
+w
+s
+u
+u
+u
+n
+n
+w
+s
+get raspohaler
+n
+in
+exam chinaman
+chinaman hello
+say yes
+
+cannonball hello
+out
+e
+e
+n
+in
+exam lloyd
+lloyd hello
+out
+s
+e
+exam lemming
+lemming hello
+d
+catch lemming
+get boots
+exam boots
+u
+w
+w
+s
+s
+e
+e
+dig mud
+get key
+exam key
+in
+exam doctor
+doctor hello
+exam console
+insert key
+turn key
+out
+s
+exam ugeen
+ugeen hello
+exam computer
+get computer
+n
+in
+turn key
+out
+w
+get space
+e
+e
+wear space
+out
+e
+d
+in
+w
+drop skin
+w
+give raspohaler
+s
+get cola
+n
+e
+e
+out
+u
+w
+in
+drop space
+w
+in
+turn key
+turn key
+out
+s
+give cola
+get computer
+n
+in
+turn key
+turn key
+out
+w
+w
+n
+n
+e
+n
+in
+give computer
+exam coin
+out
+s
+w
+w
+in
+give coin
+look
+get hook
+exam hook
+out
+w
+wait
+
+
+
+kill tree
+kill tree
+kill tree
+exam branch
+wait
+jump on
+
+read sign
+n
+u
+ring bell
+
+in cupboard
+wear boots
+wait
+out
+
+get harp
+out
+d
+s
+call cab
+
+d
+d
+d
+chop beanstalk
+

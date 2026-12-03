@@ -1,0 +1,139 @@
+# Loony Bin (ZX) -- CASA solution 23274 by boldir
+# title page key press
+
+move bed
+get pot
+drop pot
+r
+get pieces
+cut plastic
+examine hole
+pull ring
+drop pieces
+open cabinet
+get index
+exam index
+exam own
+exam desk
+open drawer
+get pencil
+s
+s
+s
+w
+open cupboard
+get pepper
+e
+sw
+e
+u
+e
+n
+open wardrobe
+r
+get suit
+wear suit
+s
+e
+e
+e
+d
+throw pepper
+w
+drop pepper
+exam man
+get key
+get cheque
+exam trousers
+exam paper
+e
+e
+turn key
+e
+s
+s
+drop key
+s
+e
+write cheque
+w
+s
+s
+se
+w
+nw
+ne
+n
+e
+exam manure
+get newspaper
+exam newspaper
+drop newspaper
+w
+s
+sw
+se
+e
+s
+wait
+yes
+n
+ne
+ne
+n
+ne
+n
+exam bin
+get yale
+s
+sw
+s
+sw
+sw
+s
+enter train
+w
+open 24
+get brass
+drop yale
+e
+exam boards
+a
+s
+s
+s
+exam machines
+play fortune
+get card
+exam card
+n
+n
+n
+n
+s
+e
+e
+s
+w
+turn key
+get directory
+e
+dial 3579
+r
+drop pencil
+get diary
+exam diary
+e
+exam directory
+c
+help
+e
+get letter
+s
+no
+e
+w
+n
+no
+give state
+n

@@ -1,0 +1,232 @@
+# Madcap Manor (revised text/graphic tape edition); based on CASA 8298 by Dorothy Millard,
+# but this edition has a different map: route worked out from the database
+# title page key press
+
+get alarm
+set alarm
+get novel
+read novel
+# key press
+
+# key press
+
+get up
+look mirror
+e
+# key press
+
+# key press
+
+# key press
+
+help
+n
+e
+n
+get coin
+s
+d
+d
+e
+e
+put coin
+w
+w
+n
+w
+get rest
+e
+n
+n
+d
+s
+get bottle
+e
+get cue
+w
+n
+u
+s
+e
+get chalk
+w
+s
+s
+e
+e
+chalk cue
+pot black
+n
+n
+drop chalk
+get key
+s
+s
+w
+w
+u
+u
+w
+s
+unlock door
+e
+push bell
+give cue
+get clips
+wear clips
+w
+n
+e
+d
+d
+n
+w
+unlock door
+w
+get knife
+e
+e
+s
+w
+push bell
+give knife
+get can
+e
+u
+u
+w
+w
+s
+push bell
+give rest
+get tin
+n
+e
+e
+d
+d
+drop can
+drop tin
+get mirror
+n
+n
+e
+unlock door
+n
+drop key
+e
+e
+s
+e
+e
+e
+s
+get bicycle
+n
+e
+s
+w
+d
+w
+w
+w
+w
+n
+open door
+drop bicycle
+drop mirror
+get axe
+s
+s
+board boat
+untie boat
+n
+w
+s
+push bell
+give axe
+get corkscrew
+n
+w
+w
+n
+w
+w
+get key
+s
+e
+s
+s
+s
+e
+unlock door
+n
+push bell
+give corkscrew
+get whistle
+s
+w
+s
+w
+drop key
+get can
+get tin
+# added: wait until a servant bell or the whistle will be answered again
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+open can
+blow whistle
+feed dog
+drop can
+drop whistle
+get bear
+e
+n
+give tin
+get shotgun
+s
+w
+get key
+n
+n
+n
+u
+n
+n
+u
+unlock door
+get cartridge
+load gun
+d
+s
+s
+d
+s
+e
+n
+e
+e
+s
+e
+e
+shoot nest
+get ring
+w

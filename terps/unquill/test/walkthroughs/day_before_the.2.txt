@@ -1,0 +1,148 @@
+# The Day Before part 2 (C64)
+# CASA solution 21557, Alex Dijkstra
+say 008
+go passage
+read note
+go door
+d
+go car
+turn key
+drive e
+leave car
+s
+look stone
+push stone
+go hole
+get hat
+shake hat
+get paper
+read paper
+drop hat
+drop paper
+get hankerchief
+unfold hankerchief
+read hankerchief
+u
+n
+go booth
+open book
+turn page
+read book
+dial 3762-23741
+s
+wait
+wait
+wait
+go car
+turn key
+drive w
+get keys
+get matches
+leave car
+unlock trunk
+get shovel
+w
+go water
+yes
+w
+dig tree
+get tree
+e
+d
+d
+go tube
+red moon
+e
+get suit
+wear suit
+w
+go airlock
+se
+nw
+u
+drop suit
+s
+e
+e
+e
+e
+go vegetation
+get dictionary
+open dictionary
+read dictionary
+n
+s
+get bucket
+n
+w
+w
+w
+read sign
+fill bucket
+get bucket
+e
+e
+dig
+drop tree
+fill hole
+drop shovel
+talk chief
+water tree
+go hut
+get torch
+n
+e
+e
+pull left
+pull right
+go door
+u
+get knife
+push stone
+d
+light torch
+s
+go pit
+read words
+drop dictionary
+u
+n
+pray mowamba
+drop matches
+drop torch
+get stone
+w
+w
+climb tree
+get acorns
+d
+w
+w
+w
+n
+go fault
+get keys
+get stone
+get knife
+get acorns
+e
+get gun
+insert stone
+get gun
+e
+shoot chain
+cut rope
+get king
+go passage
+drop acorns
+get acorns
+follow squirrels
+drop acorns
+follow squirrels
+u
+u
+d
+sw
+go helicopter
+insert key
+push button

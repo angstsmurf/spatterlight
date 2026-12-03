@@ -1,0 +1,450 @@
+# Earthshock (8th Day Software)
+# From the CASA solution 6979 (Earthshock, Eighth Day) by Dorothy Millard.
+# Changed: the examine cell/panel and read writing lines are left out, and
+# RADIATION NEUTRALISED is fetched between the second and third cells (see below).
+look
+get lamp
+light lamp
+inventory
+e
+search rubble
+get strip
+w
+examine skeleton
+s
+d
+examine panel
+insert strip
+press green
+e
+get card
+# back into the cradle (not in the solution)
+w
+press yellow
+press yellow
+e
+n
+d
+n
+n
+dig cube
+# key press at MORE..
+
+choose key
+# key press at MORE..
+
+e
+examine console
+press 3
+w
+s
+s
+get board
+n
+e
+press button
+w
+# key press at MORE..
+
+n
+s
+e
+get sphere
+w
+n
+w
+press button
+insert board
+# key press at MORE..
+
+give sphere
+# key press at MORE..
+
+get cube
+s
+s
+u
+s
+w
+press green
+press green
+press green
+e
+cut grill
+examine cutters
+d
+s
+extinguish lamp
+e
+fire arrow
+e
+insert card
+e
+e
+wait
+wait
+e
+s
+get suit
+nw
+n
+wait
+e
+s
+ne
+sw
+s
+e
+examine panel
+press 4
+press 3
+# key press at MORE..
+
+open cupboard
+get green key
+get disc
+e
+examine panel
+press 2
+press 3
+# key press at MORE..
+
+ne
+sw
+s
+insert disc
+e
+press 4
+press 3
+# key press at MORE..
+
+get battery
+e
+press 2
+press 3
+# key press at MORE..
+
+nw
+n
+w
+w
+w
+w
+w
+s
+e
+s
+e
+examine suit
+wear suit
+s
+s
+s
+e
+get yellow key
+w
+s
+e
+s
+d
+e
+get collar
+examine collar
+wear collar
+w
+u
+u
+w
+sw
+give battery
+move debris
+d
+get geiger counter
+e
+press pink button
+s
+w
+n
+n
+n
+n
+w
+s
+e
+w
+w
+throw bow
+get cell
+e
+n
+e
+s
+s
+s
+s
+e
+s
+d
+e
+press 2
+press 1
+e
+n
+enter truck
+press 1
+press 5
+# look: not in the solution; spends a turn so the random droid stays away
+look
+out
+n
+u
+u
+e
+n
+insert yellow key
+insert green key
+# key press at MORE..
+
+insert cell
+s
+w
+d
+d
+s
+s
+s
+w
+press 1
+w
+u
+u
+w
+n
+n
+n
+n
+w
+n
+w
+n
+e
+e
+e
+e
+w
+# look: not in the solution; spends a turn so the random droid stays away
+look
+w
+w
+n
+light lamp
+u
+w
+press yellow
+e
+get cell
+w
+press green
+e
+d
+extinguish lamp
+s
+w
+s
+e
+s
+e
+s
+s
+s
+s
+e
+s
+d
+e
+press 1
+e
+n
+n
+n
+u
+u
+e
+n
+insert cell
+s
+w
+d
+d
+s
+s
+s
+w
+press 1
+w
+u
+u
+w
+n
+n
+n
+n
+w
+n
+w
+n
+e
+e
+e
+e
+# carrying a power cell costs flag 4 a turn, and the solution's three cell trips
+# need more than the 76 turns it has: press the blue button now as well
+open hatch
+press blue button
+s
+w
+w
+w
+w
+s
+e
+s
+e
+s
+s
+s
+# look: not in the solution; spends a turn so the random droid stays away
+look
+s
+s
+get cell
+n
+e
+d
+d
+e
+press 1
+e
+n
+n
+n
+u
+u
+e
+n
+insert cell
+s
+w
+d
+d
+s
+s
+s
+w
+press 1
+w
+examine geiger counter
+u
+u
+w
+n
+n
+n
+n
+w
+n
+w
+n
+e
+e
+e
+e
+open hatch
+press blue button
+s
+w
+w
+w
+w
+s
+e
+s
+press blue button
+# key press at MORE..
+
+get cell
+pull padding
+press silver
+# key press at MORE..
+
+s
+e
+s
+s
+s
+s
+e
+d
+d
+e
+press 1
+e
+n
+n
+# a red droid follows at random on the east bank and the Ark (CHANCE 9 a turn);
+# THROW SPEAR sends it away, else the guards come in four turns
+throw spear
+get spear
+n
+u
+u
+e
+n
+insert cell
+# key press at MORE..
+
+w
+u
+u
+w
+n
+n
+n
+n
+w
+n
+w
+n
+e
+n
+light lamp
+u
+w
+press yellow
+press yellow
+press yellow
+e
+n
+d
+s
+s
+w
+d
+n
+# key press at MORE..
+
+throw cube
+# key press at MORE..
+
+get cube
+d
+d
+e
+jump
+press yellow
+press red
+press blue
+press 1442
+rub cube
+# key press at MORE..
+

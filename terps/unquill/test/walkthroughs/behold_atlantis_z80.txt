@@ -1,0 +1,309 @@
+# Behold Atlantis (Laurence Creighton, Zenobi). From the CASA solution 9507
+# (walk-through by Dorothy Millard, C64 version), checked against solution
+# 1130 (Terri Sheehan).
+# "FOUND SOMETHING..." and the longer messages wait for a key: the
+# empty lines after them.
+# The diagonals must be typed SW, NE, SE: the game reads SOUTHWEST as SOUTH.
+# The .Z80: a key for the loading picture, then as behold_atlantis.txt:
+# keys for the three intro pages, then an empty command ("Gobbledegook"):
+# it takes a turn, which the timing of the youth and the Greek depends on.
+
+
+
+
+
+inventory
+examine jeans
+examine t-shirt
+# Opening part follows solution 1130's order (clothes first, then the
+# shop), since the hands fill up otherwise; the matches are not needed.
+north
+open wardrobe
+examine wardrobe
+
+open suitcase
+examine suitcase
+
+get bather
+examine bather
+examine suitcase
+
+get goggles
+examine goggles
+remove jeans
+wear bather
+south
+east
+wait
+wait
+talk youth
+give jeans
+
+examine sandals
+wear sandals
+west
+south
+buy torch
+examine torch
+buy knife
+examine knife
+north
+# The Greek with the mule comes and goes; he is here now.
+ride mule
+
+examine beach
+get spade
+examine spade
+drop drachmas
+swim
+
+wear goggles
+on torch
+dive
+
+west
+east
+dig
+
+get stone
+south
+examine cave
+examine kelp
+cut kelp
+examine stone
+stroke knife
+cut kelp
+west
+
+get sponge
+examine sponge
+examine pool
+west
+down
+examine leskos
+east
+east
+examine page
+east
+examine cupboard
+open cupboard
+examine cupboard
+
+get cloak
+examine cloak
+examine bars
+help
+west
+west
+west
+west
+west
+south
+examine well
+jump down
+
+get spade
+examine spade
+examine passage
+crawl north
+get rope
+examine rope
+crawl south
+examine well
+examine walls
+
+examine lever
+pull lever
+up
+north
+east
+east
+east
+east
+east
+get cloak
+west
+west
+west
+west
+north
+examine slime
+
+examine slime
+
+get icepick
+examine icepick
+north
+north
+west
+wear cloak
+west
+examine chamber
+
+examine mound
+chop mound
+
+drop icepick
+get document
+examine document
+east
+get jar
+east
+drop sponge
+east
+dig
+south
+south
+east
+east
+south
+east
+drop document
+get wineskin
+examine wineskin
+west
+north
+west
+up
+east
+fill wineskin
+west
+down
+west
+north
+north
+empty wineskin
+dig
+
+drop wineskin
+get crown
+south
+south
+east
+east
+south
+east
+drop crown
+drop spade
+west
+north
+west
+west
+west
+south
+south
+south
+north
+north
+get finger
+examine finger
+sw
+north
+east
+east
+east
+examine chamber
+
+get hook
+examine hook
+put finger
+
+
+use hook
+
+drop jar
+drop hook
+get ring
+examine ring
+west
+put ring
+
+zeus
+west
+north
+north
+north
+get sponge
+dance
+
+down
+drop sponge
+jump
+
+
+get candle
+examine candle
+strike flint
+
+sw
+west
+west
+read sign
+tie rope
+swing
+
+get dagger
+examine dagger
+get coin
+examine coin
+help
+rub coin
+
+cross bridge
+
+east
+east
+get necklace
+examine necklace
+ne
+# The breeze blows out the candle; it is no use now, and the hands are needed
+drop candle
+up
+east
+south
+south
+east
+east
+south
+east
+get spade
+get crown
+get document
+se
+east
+examine guard
+
+
+east
+talk guard
+show document
+down
+examine lump
+lever lump
+
+drop spade
+sw
+examine queen
+put necklace
+
+examine queen
+free queen
+ne
+get sandals
+wear sandals
+put crown
+
+
+
+
+get drachmas
+# The Greek with his mule comes back on the 6th WAIT
+wait
+wait
+wait
+wait
+wait
+wait
+ride mule
+
+

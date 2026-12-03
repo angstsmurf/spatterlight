@@ -1,0 +1,191 @@
+# Slack Bladder (Moonchild Software). Solution: CASA 3425, Solution 11135, boldir.
+# Script 1 of 6: part 1, first visit.
+# Empty lines are key presses. The parts alternate between the two sides, carrying the saved position.
+
+
+
+n
+
+d
+s
+open chest
+
+get bag
+w
+examine pile
+
+get coin
+e
+n
+n
+n
+e
+n
+n
+get cake
+s
+s
+w
+s
+s
+w
+examine mirror
+
+d
+n
+talk to triffids
+w
+
+
+n
+e
+e
+
+give cake
+e
+
+
+wait
+
+
+wait
+
+
+w
+get gun
+w
+s
+
+w
+s
+u
+examine mirror
+
+e
+n
+n
+n
+w
+s
+read notice
+
+w
+examine box
+break glass
+
+get bible
+examine bible
+e
+n
+e
+s
+e
+e
+d
+e
+give bag
+in
+get regalia
+examine regalia
+out
+w
+u
+w
+w
+s
+w
+examine guard
+e
+n
+e
+e
+d
+e
+n
+n
+w
+read sign
+throw coin
+
+get coin
+w
+
+w
+read poster
+
+get jewels
+examine jewels
+e
+
+e
+u
+e
+s
+s
+w
+u
+w
+s
+d
+e
+get wine
+examine wine
+w
+u
+n
+w
+s
+s
+u
+
+e
+
+n
+w
+
+w
+open drawer
+
+e
+
+e
+s
+
+w
+
+d
+n
+n
+e
+e
+d
+e
+n
+n
+unlock door
+
+drop key
+n
+e
+u
+
+
+d
+w
+w
+n
+n
+e
+turn handle
+w
+s
+s
+e
+d
+n
+read notice
+n
+y
+
+
+

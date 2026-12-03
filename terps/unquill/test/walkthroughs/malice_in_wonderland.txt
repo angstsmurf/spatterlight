@@ -1,0 +1,159 @@
+# Malice in Wonderland (Lumpsoft) -- from CASA solution 1594 by Terri Sheehan
+
+start
+
+inventory
+read letter
+
+s
+hole
+take womball
+examine womball
+up
+rose
+maze
+e
+e
+take torch
+w
+w
+w
+shed
+take radio
+s
+w
+shrub
+shed
+cage
+take wombat
+e
+drop letter
+up
+take battery
+put battery
+down
+take letter
+n
+up
+down
+e
+listen
+n
+in
+
+drop radio
+e
+examine photo
+examine shelves
+take a
+
+drop a
+w
+n
+examine body
+examine mirror
+
+s
+stairs
+n
+help
+read plaque
+play wom
+
+drop wombat
+s
+down
+e
+window
+take keys
+w
+w
+stairs
+n
+lift
+press down
+out
+cupboard
+take oats
+s
+take cello
+lift
+press up
+out
+s
+down
+n
+examine mirror
+
+s
+e
+passage
+torch on
+examine panda
+kitchen
+examine packet
+open box
+
+e
+# departure: drop the letter, otherwise hands are full
+drop letter
+take knife
+w
+n
+stable
+stall
+
+take rope
+off torch
+drop torch
+take rope
+s
+w
+garage
+car
+open glove
+examine glove
+
+seatbelt up
+drop keys
+take revolver
+yan car
+
+cottage
+e
+help
+bed
+take pillow
+
+drop pillow
+take keys
+up
+press button
+
+e
+up
+n
+in
+up
+bath
+open cabinet
+drop keys
+examine cabinet
+
+take bottle
+e
+down
+inventory
+n
+# departure: the suspects hint that the chauffeur (Yan) is the killer in this game, not the butler
+s
+e
+passage
+kitchen
+n
+garage
+arrest yan
+# Yan wanders between yard and garage; go out and come back to find the real one
+s
+n
+arrest yan

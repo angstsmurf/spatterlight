@@ -1,0 +1,340 @@
+# Flameout (Laurence Creighton, Zenobi) - CASA solution 19261
+# games/solutions/casa/756_Flameout/Solution_19261_Flameout.txt
+# blank lines are key presses (title, note, and the pauses after some actions)
+
+
+lund seat
+
+get lifejacket
+unfasten belt
+s
+w
+lund counter
+
+x counter
+get knife
+get note
+x body
+move body
+
+unclasp beads
+
+e
+x wall
+x lever
+remove pin
+pull lever
+
+enter chute
+
+n
+
+s
+search wreck
+
+get torch
+get string
+n
+n
+e
+cut brambles
+
+drop knife
+search undergrowth
+
+wear lifejacket
+get bow
+get ball
+e
+x tree
+
+n
+x gorge
+
+talk man
+
+give beads
+
+arrow
+
+get arrow
+get hatchet
+n
+shoot arrow
+
+cross gorge
+chop sapling
+
+drop hatchet
+get sapling
+n
+w
+drop sapling
+ride sapling
+
+x obelisk
+read writing
+
+lind obelisk
+get stone
+ride sapling
+
+se
+get string
+get bow
+e
+n
+n
+x door
+insert stone
+
+n
+x mist
+e
+n
+climb tree
+
+pick leaf
+
+d
+get leaf
+s
+e
+talk gardener
+
+e
+e
+e
+n
+n
+e
+e
+in
+lund bed
+x whistle
+get whistle
+tie string
+
+get string
+tie string
+
+close door
+
+lin cabinet
+get bottle
+out
+w
+w
+s
+wait
+
+get arrow
+s
+w
+w
+
+w
+give bottle
+
+search gardener
+
+drop bottle
+get microfilm
+get tweezers
+grip glass
+
+x microfilm
+read writing
+drop microfilm
+drop tweezers
+
+e
+x lock
+3411 4927
+
+enter shed
+x toolbox
+lin toolbox
+get screwdriver
+pry toolbox
+
+get pass
+out
+w
+w
+w
+wave leaf
+
+s
+s
+s
+s
+cross gorge
+s
+wait
+wait
+wait
+wait
+search mud
+
+get coin
+n
+cross gorge
+n
+w
+nw
+in
+give coin
+
+give screwdriver
+
+out
+se
+e
+n
+n
+n
+get key
+e
+e
+e
+e
+e
+n
+n
+e
+e
+s
+show pass
+
+s
+shoot arrow
+
+drop bow
+drop key
+search path
+
+n
+n
+w
+w
+search bank
+
+s
+s
+w
+w
+w
+w
+w
+s
+s
+s
+w
+get note
+sw
+nw
+buy slippers
+
+ne
+se
+get ball
+get torch
+e
+n
+n
+n
+e
+e
+e
+e
+e
+n
+n
+get bucket
+e
+e
+get sand
+s
+show pass
+
+s
+drop pass
+get key
+s
+wear slippers
+w
+unlock door
+
+remove slippers
+
+get marrot
+s
+wear slippers
+w
+in
+light torch
+s
+e
+s
+s
+e
+x grating
+unscrew grating
+
+drop screwdriver
+x slime
+throw sand
+
+drop bucket
+up
+x web
+blow whistle
+
+drop whistle
+pull lever
+
+d
+x marrot
+eat marrot
+enter grating
+
+x panel
+throw ball
+# the first throw misses: pick the ball up and try again
+
+get ball
+throw ball
+
+get ball
+throw ball
+enter panel
+x altar
+
+x chest
+
+forl orff
+
+get scroll
+remove slippers
+
+extinguish torch
+n
+n
+w
+w
+s
+s
+w
+w
+w
+w
+w
+s
+s
+s
+s
+cross gorge
+give scroll
+# key press after the closing text, then the final percentage is shown
+

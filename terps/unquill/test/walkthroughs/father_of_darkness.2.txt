@@ -1,0 +1,166 @@
+# Father of Darkness, Part Two (S.E. Roberts)
+# Solution: CASA 854, Solution_1173, by Terri Sheehan
+# Part Two only. It plays on its own: without a saved Part One position
+# the game starts you in the hovel with the lamp and the gun.
+# key presses for the introduction pages
+
+
+
+
+think
+help
+take wine
+n
+e
+take spade
+w
+w
+s
+help
+dig
+take eagle
+wear eagle
+drop spade
+n
+enter stable
+lamp on
+examine corpse
+# key press
+
+take strip
+examine strip
+leave
+off lamp
+e
+s
+up
+examine bed
+look under bed
+move bed
+take card
+examine card
+down
+n
+e
+s
+s
+examine stream
+w
+examine stream
+jump stream
+think
+e
+ne
+ne
+s
+e
+take stick
+s
+s
+w
+nw
+e
+enter building
+give gun
+# key press
+
+excalibur
+hide
+# the van: departures from the solution. The ride does not end with N, N;
+# the van stops some turns later (FREE ME is the first thing it reacts
+# to here) and you get out after a few more turns
+free me
+n
+n
+n
+n
+free me
+take rusty key
+e
+e
+free me
+# key press
+
+ne
+nw
+n
+nw
+drop lamp
+take rope
+wear rope
+take lamp
+e
+s
+s
+e
+e
+ne
+examine box
+help
+drop lamp
+take box
+open box
+# key press
+
+take key
+take lamp
+s
+e
+n
+up
+n
+n
+n
+on lamp
+e
+se
+off lamp
+help
+down
+down
+down
+e
+examine guard
+give wine
+e
+up
+e
+up
+e
+up
+use stick
+# key press
+
+drop stick
+tie rope
+e
+n
+w
+n
+w
+examine room
+open box
+on lamp
+enter wardrobe
+use strip
+# key press
+
+take excalibur
+kill astrologists
+kill hitler
+e
+e
+e
+s
+s
+w
+off lamp
+drop key
+take stick
+down
+up
+up
+w
+sw
+w
+s

@@ -1,0 +1,39 @@
+# The Lost Quill (Spectrum, Quill, Norwegian) - winning script, derived from the game
+# database (no published solution). The first line is the key press on the intro.
+# 0 stands for the Norwegian O-slash, as in the game's vocabulary.
+
+0st
+syd
+syd
+syd
+les frakk
+ta n0kkel
+nord
+ned
+nord
+nord
+0st
+aapne skap
+ta datamaskin
+slipp n0kkel
+vest
+syd
+syd
+syd
+gaa bil
+les kassetter
+ta illustrator
+nord
+nord
+opp
+nord
+nord
+0st
+les stereoanlegg
+ta quill
+nord
+vest
+nord
+les aviser
+ta instruksjonsboken
+nord

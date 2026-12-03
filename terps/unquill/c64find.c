@@ -8,6 +8,7 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -306,6 +307,51 @@ static long c64_embedded_basic(uchar *img, long len, uchar *out)
     return 0;
 }
 
+/* Where `n` bytes of `what` are in the program at img, as an address, or
+ * 0. */
+static long c64_code_at(uchar *img, long len, const uchar *what, long n)
+{
+    long load = img[0] | (img[1] << 8), i;
+
+    for (i = 2; i + n <= len; i++)
+	if (!memcmp(img + i, what, n))
+	    return load + i - 2;
+    return 0;
+}
+
+/* The game behind Spy Plane's cracker intro, which unp64 takes the packer
+ * of before the intro has run, and so ends up with only its trainer. Part
+ * of the packed game is parked further up, so as to put a picture in its
+ * place, until SPACE is pressed. So unp64 is made to run the intro from
+ * just after that wait up to its next look at the keyboard, and then what
+ * is at $080D, where the intro goes when it is done. Writes the result to
+ * `out` and returns its length, or 0 for any other program. */
+static long c64_intro_program(uchar *img, long len, uchar *out)
+{
+    /* LDA $C5 : CMP #$3C : BNE : SEI */
+    static const uchar wait[] = { 0xA5, 0xC5, 0xC9, 0x3C, 0xD0, 0xFA, 0x78 };
+    /* LDA $DC01 : CMP #$EF : BEQ */
+    static const uchar keys[] = { 0xAD, 0x01, 0xDC, 0xC9, 0xEF, 0xF0 };
+    long from = c64_code_at(img, len, wait, sizeof wait);
+    long to = c64_code_at(img, len, keys, sizeof keys);
+    char settings[64];
+    size_t restored = 0, unpacked = 0;
+    uchar *m;
+
+    if (!from || !to)
+	return 0;
+    m = calloc(UNP64_OUTPUT_CAPACITY, 1);
+    if (!m)
+	return 0;
+    snprintf(settings, sizeof settings, "-e%ld -d%ld",
+	     from + (long)sizeof wait - 1, to);
+    if (!unp64(img, len, m, &restored, settings)
+	|| !unp64(m, restored, out, &unpacked, "-e0x80d"))
+	unpacked = 0;
+    free(m);
+    return (long)unpacked;
+}
+
 /* How many images of a program are searched: the program as it is on the
  * tape, each time it is unpacked, and a program found in one. */
 #define C64_MAX_PASSES 8
@@ -326,9 +372,10 @@ static uchar *c64_first_pass(const uchar *prg, long len, long *inlen)
     return img;
 }
 
-/* The next image of a program: what unp64 unpacks it to, or else the
- * program it moves into place, or else a BASIC program it carries. Returns
- * a 64K buffer the caller frees, with *outlen its length, or NULL. */
+/* The next image of a program: the game behind an intro, or else what unp64
+ * unpacks it to, or else the program it moves into place, or else a BASIC
+ * program it carries. Returns a 64K buffer the caller frees, with *outlen
+ * its length, or NULL. */
 static uchar *c64_next_pass(uchar *in, long inlen, long *outlen)
 {
     uchar *img = calloc(UNP64_OUTPUT_CAPACITY, 1);
@@ -336,7 +383,8 @@ static uchar *c64_next_pass(uchar *in, long inlen, long *outlen)
 
     if (!img)
 	return NULL;
-    if (!unp64(in, inlen, img, &len, NULL)
+    if (!(len = (size_t)c64_intro_program(in, inlen, img))
+	&& !unp64(in, inlen, img, &len, NULL)
 	&& !(len = (size_t)c64_moved_program(in, inlen, img))
 	&& !(len = (size_t)c64_embedded_basic(in, inlen, img)))
     {
@@ -411,33 +459,55 @@ int c64_has_quill(const uint8_t *prg, long len)
     return found;
 }
 
-uint8_t *c64_t64_program(const uint8_t *raw, long filelen, long *prglen)
+int c64_t64_entries(const uint8_t *raw, long filelen)
 {
+    int entries;
+
+    if (filelen < 96)
+	return 0;
+    entries = raw[34] | (raw[35] << 8);
+    if (entries > (filelen - 64) / 32)
+	entries = (int)((filelen - 64) / 32);
+    return entries > 0 ? entries : 1;
+}
+
+/* Where the data of the T64 directory entry at e starts. */
+static long t64_offset(const uint8_t *e)
+{
+    return e[8] | (e[9] << 8) | ((long)e[10] << 16) | ((long)e[11] << 24);
+}
+
+uint8_t *c64_t64_program(const uint8_t *raw, long filelen, int n,
+			 long *prglen)
+{
+    const uint8_t *entry;
     long dataoff, datalen;
     unsigned start;
     uint8_t *prg;
-    int i, entries;
+    int i, entries = c64_t64_entries(raw, filelen);
 
-    if (filelen < 96)
+    if (n < 0 || n >= entries)
 	return NULL;
 
-    /* First directory entry is at offset 64: load address at +2, file data
-     * offset (32-bit) at +8. */
-    start   = raw[64 + 2] | (raw[64 + 3] << 8);
-    dataoff = raw[64 + 8] | (raw[64 + 9] << 8) |
-	      ((long)raw[64 + 10] << 16) | ((long)raw[64 + 11] << 24);
+    /* The directory starts at offset 64, 32 bytes an entry: whether it is
+     * in use at +0, load address at +2, file data offset (32-bit) at +8.
+     * The first is taken as it is. */
+    entry = raw + 64 + 32 * n;
+    if (n && !entry[0])
+	return NULL;
+    start   = entry[2] | (entry[3] << 8);
+    dataoff = t64_offset(entry);
     if (dataoff < 96 || dataoff >= filelen)
 	return NULL;
     datalen = filelen - dataoff;
 
     /* The file runs up to the next one in the image, if any: The Colour of
-     * Magic's tape holds its four parts, and unp64 takes what follows the
-     * first for part of it. The entries' end addresses are often wrong. */
-    entries = raw[34] | (raw[35] << 8);
-    for (i = 1; i < entries && 64 + 32 * i + 32 <= filelen; i++)
+     * Magic's tape holds its four parts, and unp64 takes what follows one
+     * for part of it. The entries' end addresses are often wrong. */
+    for (i = 0; i < entries; i++)
     {
 	const uint8_t *e = raw + 64 + 32 * i;
-	long off = e[8] | (e[9] << 8) | ((long)e[10] << 16) | ((long)e[11] << 24);
+	long off = t64_offset(e);
 	if (e[0] && off > dataoff && off - dataoff < datalen)
 	    datalen = off - dataoff;
     }
@@ -460,10 +530,15 @@ int c64_file_has_quill(const uint8_t *file, size_t len)
 
     if (len >= 96 && !memcmp(file, "C64", 3))
     {
-	long prglen;
-	uint8_t *prg = c64_t64_program(file, (long)len, &prglen);
-	found = prg && c64_has_quill(prg, prglen);
-	free(prg);
+	count = c64_t64_entries(file, (long)len);
+	for (i = 0; i < count && !found; i++)
+	{
+	    long prglen;
+	    uint8_t *prg = c64_t64_program(file, (long)len, i, &prglen);
+
+	    found = prg && c64_has_quill(prg, prglen);
+	    free(prg);
+	}
 	return found;
     }
 

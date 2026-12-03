@@ -1,0 +1,243 @@
+# The Rings of Merlin. Solution: CASA 2023 / Solution_7215_Rings_of_Merlin.txt (Dorothy Millard, Spectrum)
+# Four leading key presses (title and story pages); blank lines inside are 'press any key'.
+# Departures: waits timed to the waterfall and the geyser; Tag is met in the wood, not at the waterfall;
+# 'give tag' (not 'give fudge'); the vagrant is waited for there too.
+
+
+
+
+n
+e
+e
+e
+e
+n
+n
+e
+get cutters
+w
+s
+s
+s
+e
+s
+s
+cut fence
+drop cutters
+e
+e
+e
+climb tree
+swing vines
+e
+e
+get ring
+w
+s
+get axe
+n
+w
+chop tree
+w
+w
+w
+w
+s
+w
+w
+w
+n
+e
+drop ring
+w
+n
+open crate
+get slippers
+s
+s
+e
+e
+e
+n
+e
+s
+e
+s
+wear slippers
+wait
+wait
+w
+w
+get fudge
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+e
+e
+n
+w
+n
+w
+give tag
+get collar
+wait
+wait
+wait
+wait
+wait
+wait
+give collar
+get string
+w
+s
+w
+n
+open box
+get key
+chop box
+drop axe
+get planks
+s
+w
+s
+drop planks
+drop string
+build raft
+s
+s
+s
+s
+open door
+s
+jump south
+drop key
+open casket
+get ring
+n
+pull chain
+push wall
+
+n
+get key
+n
+open grid
+u
+drop key
+w
+n
+n
+n
+w
+n
+e
+drop ring
+w
+n
+remove slippers
+drop slippers
+get coat
+wear coat
+n
+n
+w
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+d
+get bones
+u
+e
+s
+w
+w
+s
+s
+u
+w
+throw bones
+w
+n
+get ring
+s
+e
+e
+d
+e
+e
+e
+drop ring
+w
+n
+get lamp
+n
+w
+w
+s
+s
+u
+w
+n
+remove coat
+n
+get dynamite
+s
+wear coat
+e
+examine pockets
+get hanky
+wear hanky
+s
+examine dust
+get match
+s
+drop dynamite
+light dynamite
+
+s
+get ladder
+e
+drop ladder
+u
+get branch
+d
+get ladder
+w
+w
+drop ladder
+u
+s
+open door
+lever door
+drop branch
+s
+get ring
+n
+n
+d
+e
+n
+n
+n
+d
+e
+e
+e
+drop ring
+w
+n
+lift crate
+get ring
+s
+e
+drop ring
+w
+n
+

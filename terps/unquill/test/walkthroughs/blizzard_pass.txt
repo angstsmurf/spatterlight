@@ -1,0 +1,410 @@
+# Blizzard Pass (Alan Cox / Adventure Soft), C64 Quill version
+# CASA solution 63 by Zeljko Juric (written for the Spectrum)
+# where the C64 version differs, commands and order are adapted; the grille,
+# obelisk and village soap detours are additions (home needs a score of 90)
+# three keys at the introduction
+
+
+
+e
+dig snow
+get garlic
+s
+climb cliff
+examine window
+get snow
+fill crack
+go window
+n
+get rock
+examine rock
+rub rock
+s
+s
+w
+n
+get robe
+wear robe
+examine robe
+examine pocket
+get key
+s
+e
+n
+go window
+get snow
+wet robe
+go window
+s
+w
+examine statue
+move statue
+# C64: the runners need the polish, fetched now
+w
+w
+n
+get polish
+s
+e
+e
+rub runners
+move statue
+go passage
+s
+examine priest
+get blast
+n
+u
+e
+n
+go window
+get snow
+go window
+s
+e
+s
+s
+get power
+get chair
+get scroll
+read scroll
+n
+n
+# C64: the elf in the village gives the soap, so the yeti is dealt with now
+w
+# second strength spell, found in the dust
+examine dust
+get strength
+n
+go window
+d
+s
+yell
+go cavemouth
+examine body
+get snowshoes
+wear snowshoes
+dig snow
+go tunnel
+s
+e
+examine wizard
+get mind
+w
+s
+open cupboard
+enter cupboard
+open crate
+get book
+read book
+get ice
+n
+n
+w
+get shatter
+examine roof
+drop chair
+stand chair
+dig roof
+go hole
+# let the avalanche settle before digging up the yeti
+wait
+wait
+wait
+wait
+dig
+skin yeti
+get fur
+wear fur
+s
+s
+s
+s
+# key press
+
+e
+s
+s
+get soap
+n
+n
+w
+n
+n
+# second strength spell opens the temple ruins; the obelisk is needed for 90%
+e
+e
+cast strength
+get stone
+go hole
+e
+get obelisk
+n
+w
+n
+push door
+w
+w
+n
+n
+n
+u
+go window
+s
+e
+e
+go well
+get plank
+u
+s
+get shield
+s
+d
+e
+get sword
+cool sword
+w
+u
+n
+e
+read rune
+w
+n
+w
+open coffin
+kill ghoul
+examine coffin
+get power
+w
+w
+w
+w
+n
+s
+e
+d
+e
+push pillar
+go pillar
+push pillar
+get power
+s
+n
+e
+dig roof
+get earth
+e
+unlock door
+s
+get wand
+n
+e
+s
+jump s
+s
+cut rope
+get rope
+n
+examine door
+break door
+e
+turn ring
+pull ring
+go hole
+tie rope
+knot rope
+throw rope
+go rope
+d
+examine wizard
+get strength
+s
+cast strength
+get boulder
+go crack
+throw boulder
+d
+e
+n
+d
+swim
+examine body
+get earth
+get tin
+open tin
+examine tin
+# key press
+
+get teleport
+e
+throw soap
+get bucket
+fill bucket
+e
+e
+# the grille is broken before the first pouring, for the treasure below (needed for 90%)
+break grille
+go grille
+get gold
+get diamond
+u
+empty bucket
+w
+w
+fill bucket
+e
+e
+empty bucket
+w
+w
+fill bucket
+e
+e
+empty bucket
+get blast
+w
+w
+fill bucket
+go pit
+get sceptre
+u
+e
+n
+examine curtains
+go passage
+get chalk
+n
+throw slime
+get harp
+s
+s
+s
+w
+drop bucket
+w
+swim
+u
+s
+e
+cast blast
+put planks
+go planks
+cast blast
+pull lever
+touch pent
+examine picture
+wave wand
+e
+e
+e
+e
+n
+go window
+d
+s
+s
+s
+s
+s
+e
+s
+s
+n
+n
+e
+e
+n
+pray
+talk priest
+get bless
+s
+w
+w
+w
+n
+n
+n
+n
+n
+n
+e
+jump
+e
+get wind
+cast teleport
+e
+e
+e
+e
+e
+e
+go well
+examine well
+go passage
+examine rod
+drop power
+drop power
+drop power
+get rod
+w
+u
+w
+s
+s
+push bookcase
+# key press
+
+d
+s
+go crack
+d
+e
+e
+go drawbridge
+e
+wave sceptre
+go bridge
+polish shield
+s
+cast earth
+cast ice
+cast mind
+cast wind
+cast shatter
+play harp
+cast earth
+reflect light
+wave rod
+think
+# key press
+
+cast bless
+draw pentagram
+wave rod
+# key press
+
+e
+get orb
+get crown
+w
+n
+go bridge
+w
+touch pent
+wave wand
+e
+e
+e
+e
+n
+go window
+d
+s
+s
+s
+s
+s
+e
+e
+e
+e

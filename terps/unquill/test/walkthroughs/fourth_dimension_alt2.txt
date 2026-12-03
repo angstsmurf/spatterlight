@@ -1,0 +1,193 @@
+# The Fourth Dimension, revised release (Alternate #2) -- no published solution
+# for this version; adapted from CASA 2823, solution 7104 (Dorothy Millard),
+# and the game database. Empty lines are key presses (title screens, pauses).
+# Differences from the solution: stilts are thrown over the boulder; the
+# ointment is in a bin at a picnic site; drink at the oasis; golden key and
+# spade from the shack; the scientist swaps the box for a dictionary; the
+# bottle, coin and axe are found in a different order.
+# 98 is the highest score the database's awards add up to.
+
+
+
+w
+n
+yell
+
+wriggle through
+wait
+
+w
+examine site
+
+get tube
+e
+get stilts
+throw stilts
+
+wriggle through
+get stilts
+s
+drop stilts
+w
+feel water
+
+get colander
+e
+get stilts
+e
+e
+drop stilts
+get battery
+drop battery
+e
+n
+look down
+
+climb down
+use colander
+
+get battery
+drop colander
+climb up
+
+help
+go panel
+s
+w
+get stilts
+e
+n
+n
+smell flowers
+apply tube
+drop tube
+e
+examine tree
+examine trunk
+insert key
+use stilts
+get box
+examine box
+insert battery
+push button
+
+s
+s
+s
+
+e
+se
+drink water
+e
+e
+e
+se
+se
+search shack
+
+get golden key
+get spade
+inventory
+nw
+n
+unlock door
+go lab
+e
+n
+get ladle
+fill ladle
+sip potion
+s
+
+w
+nw
+wait
+
+wait
+
+wait
+
+
+drop ladle
+se
+leave lab
+s
+s
+w
+w
+w
+nw
+dig
+
+get axe
+s
+n
+n
+dig
+
+drop spade
+get coin
+s
+s
+get bottle
+e
+se
+e
+e
+e
+s
+talk baker
+give coin
+wait
+wait
+wait
+wait
+wait
+wait
+get bread
+eat bread
+spit out
+get key
+n
+w
+n
+talk innkeeper
+u
+unlock door
+w
+move bed
+
+e
+e
+knock north
+climb stairs
+examine attic
+
+chop trunk
+
+drop axe
+get asp
+d
+
+s
+e
+e
+n
+talk nurse
+
+drop bottle
+get glass
+make mirror
+s
+w
+w
+w
+w
+nw
+s
+n
+n
+n
+shine mirror
+
+

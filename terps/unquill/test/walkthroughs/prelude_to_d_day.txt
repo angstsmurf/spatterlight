@@ -1,0 +1,219 @@
+# Prelude to D-Day -- CASA solution 1398 (Terri Sheehan)
+# key at the title
+
+inventory
+e
+twist portrait
+examine safe
+take tablet
+inventory
+w
+s
+give tablet
+e
+e
+e
+s
+take parachute
+wear parachute
+n
+up
+down
+w
+n
+wait
+wait
+wait
+wait
+wait
+wait
+n
+n
+board plane
+# wait until France is below
+wait
+wait
+wait
+wait
+through
+leave plane
+e
+e
+s
+s
+take grain
+n
+n
+w
+w
+n
+n
+enter coop
+wait
+drop grain
+redescribe
+take egg
+leave coop
+s
+e
+n
+n
+w
+wait
+open safe
+take needle
+e
+s
+s
+s
+w
+s
+w
+n
+n
+examine puddle
+remove parachute
+drop parachute
+take coin
+inventory
+s
+s
+w
+w
+w
+n
+give egg
+redescribe
+take sausages
+s
+e
+e
+inject sausages
+e
+e
+e
+s
+s
+n
+examine book
+examine book
+examine book
+examine book
+examine book
+examine book
+# the book is picked at random; this is where Little Women comes up
+buy book
+w
+n
+w
+w
+n
+give book
+read note
+s
+drop note
+s
+w
+s
+e
+n
+e
+n
+wait
+wait
+wait
+s
+wait
+e
+wait
+wait
+wait
+s
+wait
+s
+wait
+enter coffin
+wait
+wait
+wait
+wait
+open lid
+twist cross
+down
+e
+e
+w
+up
+n
+drop sausages
+redescribe
+w
+take handle
+e
+e
+take torch
+up
+redescribe
+insert handle
+redescribe
+twist handle
+down
+w
+n
+n
+n
+n
+w
+take key
+e
+s
+s
+w
+n
+down
+torch on
+redescribe
+take coat
+wear coat
+up
+torch off
+s
+e
+e
+n
+n
+# the maze is random; these moves find the laboratory with the test tube
+n
+e
+w
+w
+s
+take test
+# and these find the way back to reception
+s
+w
+e
+w
+w
+s
+w
+s
+s
+torch on
+s
+drop test
+n
+w
+w
+n
+# wait for the log
+wait
+wait
+wait
+wait
+on log
+wait
+off log
+s
+e
+sign submarine

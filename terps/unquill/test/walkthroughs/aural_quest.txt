@@ -1,0 +1,169 @@
+# Aural Quest (author not named in the solution). From the CASA solution 6999, walkthrough by Dorothy Millard.
+# Diagonals are typed NW/NE/SE/SW: NORTHWEST would be read as NORT(h).
+# Key press for the loading screen in the .z80 and the alternate tape; the
+# other tape reads it as an empty command.
+
+down
+remove pot
+inventory
+drop brush
+lift covers
+answer telephone
+open desk
+get passport
+west
+get cheques
+get ticket
+south
+get phrasebook
+nw
+fly nice
+#NICE
+east
+south
+up
+buy coffee
+get change
+get card
+examine card
+north
+north
+go door
+get payment
+south
+south
+east
+telephone lawyer
+# Key press after the drive to the jail.
+
+drop card
+get ear
+ready
+# Added: READY only drives you to Nice airport; fly home from there.
+fly london
+se
+drop ear
+north
+drop payment
+get ticket
+west
+fly new york
+#NEW YORK
+west
+# Key press ("Press any key to continue").
+
+ring accountant
+west
+read notice
+south
+north
+east
+east
+south
+north
+down
+north
+get payment
+south
+east
+fly london
+east
+drop payment
+get ticket
+south
+drop ear
+nw
+fly stockholm
+#STOCKHOLM
+read notice
+east
+get payment
+east
+west
+fly london
+east
+drop payment
+get ticket
+north
+buy joe
+sw
+fly tokyo
+#TOKYO
+east
+west
+south
+south
+get payment
+north
+north
+east
+buy watch
+west
+north
+north
+read notice
+look watch
+south
+north
+go door
+get token
+south
+south
+go gate
+# Key press ("Press any key to continue").
+
+drop token
+go bridge
+drop watch
+get ear
+go bridge
+west
+south
+fly london
+se
+drop ear
+north
+drop payment
+get ticket
+west
+fly brisbane
+#BRISBANE
+south
+up
+up
+get payment
+down
+go door
+buy torch
+west
+down
+north
+north
+west
+# Added: into the derelict pub, open the trapdoor, light the torch, go down.
+go door
+open trapdoor
+on torch
+down
+get crate
+up
+east
+east
+north
+read notice
+north
+bribe guards
+read poster
+get ear
+south
+south
+south
+south
+fly london
+# Key press ("Press any key to continue").
+
+drop ear
+ne
+get toolkit
+sw
+drop toolkit

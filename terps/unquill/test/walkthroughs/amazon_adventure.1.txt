@@ -1,0 +1,100 @@
+# The Amazon Adventure, part 1 (AMIS, 1987, by Roberth Bergstrom), ZX Spectrum.
+# CASA 8162, solution 25328 by boldir (April 2024). Followed as written.
+# Ends with the password for part 2: 19L2 90JK.
+# key press: the loading screen
+
+# key press: "Strike a key to go on !" after the opening text
+
+inventory
+money
+examine wreck
+get pole
+east
+get logs
+west
+north
+build raft
+go raft
+north
+# key press after "north"
+
+north
+east
+east
+examine list
+# key press after "examine list"
+
+buy machete
+get machete
+west
+north
+cut wire
+north
+cut wire
+north
+north
+examine man
+west
+get money
+get passport
+examine passport
+east
+south
+south
+south
+south
+east
+buy crowbar
+get crowbar
+buy helmet
+get  helmet
+west
+west
+open door
+west
+get rifle
+get grenade
+examine  grenade
+east
+south
+go raft
+south
+# key press after "south"
+
+south
+east
+fire gun
+get caiman
+east
+east
+say hello
+give  caiman
+get amulet
+west
+west
+west
+north
+go raft
+north
+# key press after "north"
+
+north
+east
+north
+north
+north
+north
+east
+east
+east
+wear  helmet
+pull ring
+throw grenade
+# key press after "throw grenade"
+
+south
+give amulet
+remove helmet
+east
+# key press: the closing "Strike a key", then the game ends
+

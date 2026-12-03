@@ -1,0 +1,230 @@
+# The Fourth Dimension (Spectrum) -- from CASA 2823, solution 7104 (Dorothy
+# Millard). Parts 1 and 2 are one database (the time warp leads on).
+# Empty lines are key presses (title screens, pauses).
+# Departures from the published solution:
+#  - DROP TUBE for "drop empty tube" (not understood).
+#  - GET BOTTLE twice: the first try only sets off the storm that uncovers it.
+#  - Six WAITs in the bakery until the bread appears.
+#  - The guest bedroom is W of the landing, not N; E, E afterwards goes back
+#    to the landing and through the unlocked door.
+
+
+
+w
+n
+examine boulder
+yell
+
+examine gap
+wriggle through
+examine cow
+examine grass
+wait
+look
+get tube
+examine tube
+get stilts
+examine stilts
+wriggle through
+s
+w
+get axe
+examine axe
+drop axe
+examine sink
+examine plate
+examine water
+feel water
+
+get colander
+examine colander
+e
+e
+e
+drop stilts
+get battery
+examine battery
+drop battery
+e
+n
+look down
+
+climb down
+examine puddle
+use colander
+
+get battery
+examine battery
+drop colander
+climb up
+
+help
+go panel
+s
+w
+get stilts
+e
+n
+n
+examine flowers
+smell flowers
+apply tube
+drop tube
+e
+examine rope
+examine tree
+climb tree
+
+wear stilts
+get box
+examine trunk
+insert key
+get stilts
+wear stilts
+get box
+examine box
+insert battery
+push button
+
+s
+s
+s
+e
+se
+e
+e
+e
+se
+se
+get spade
+s
+get paper
+read paper
+drop paper
+n
+nw
+s
+w
+w
+w
+ne
+dig
+
+get axe
+s
+nw
+n
+dig
+
+drop spade
+get coin
+s
+s
+get bottle
+
+get bottle
+e
+se
+e
+e
+drop axe
+e
+se
+se
+search shack
+
+get wand
+examine wand
+nw
+n
+wave wand
+go tower
+e
+get tarot cards
+examine cards
+drop cards
+n
+get transmitter
+examine transmitter
+get ladle
+examine ladle
+examine cauldron
+fill ladle
+s
+sip potion
+s
+w
+nw
+examine wizard
+examine balls
+talk wizard
+
+examine walkman
+wear walkman
+se
+leave tower
+s
+s
+s
+talk baker
+give coin
+wait
+wait
+wait
+wait
+wait
+wait
+get bread
+examine bread
+eat bread
+spit out
+get key
+n
+w
+get axe
+n
+talk innkeeper
+u
+unlock door
+drop key
+w
+move bed
+
+get book
+read book
+
+drop book
+e
+e
+knock north
+climb stairs
+examine attic
+
+examine trunk
+chop trunk
+
+drop axe
+get golden asp
+d
+s
+e
+e
+n
+talk nurse
+examine thermometer
+drop bottle
+get smashed glass
+make mirror
+s
+w
+w
+w
+w
+ne
+s
+nw
+n
+n
+shine mirror
+
+

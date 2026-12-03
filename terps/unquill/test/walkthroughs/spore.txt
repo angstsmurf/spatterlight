@@ -1,0 +1,193 @@
+# The Spore -- CASA solution 7241 (Dorothy Millard)
+# three key presses (introduction)
+
+
+
+inventory
+stop car
+abort
+# key press, then wait for the accident and read through it
+
+wait
+
+wait
+
+wait
+
+wait
+
+
+
+
+leave bed
+read calendar
+get dust
+examine dust
+drop dust
+examine cupboard
+get clothes
+leave room
+examine doors
+go theatre
+open cabinet
+get rod
+leave theatre
+enter ward
+examine beds
+get watch
+examine watch
+read date
+wear watch
+leave ward
+examine lift
+lever doors
+drop rod
+get newspaper
+leave lift
+enter doctor's
+examine keyhole
+slide newspaper
+push key
+examine clothes
+get pencil
+push key
+drop pencil
+pull newspaper
+get key
+unlock door
+drop key
+get records
+read records
+drop records
+read date
+# wait until enough moves have passed (each wait ends with a key press)
+wait
+
+wait
+
+wait
+
+wait
+
+wait
+
+wait
+
+wait
+
+read date
+leave doctor's
+enter theatre
+get cutters
+cut plaster
+yes
+drop cutters
+remove gown
+drop gown
+wear clothes
+leave theatre
+d
+d
+get box
+enter kitchen
+open cupboard
+get tins
+get opener
+get salt
+leave kitchen
+leave hospital
+examine cars
+e
+get wire
+e
+e
+s
+s
+s
+e
+throw salt
+w
+n
+n
+sw
+sw
+sw
+empty box
+get tin
+open tin
+eat food
+get tins
+sw
+w
+get chain
+e
+nw
+e
+e
+e
+u
+e
+bend wire
+into a hook
+connect chain
+throw hook
+pull chain
+drop grappling
+get can
+w
+w
+w
+w
+w
+get tins
+sw
+w
+w
+get book
+read book
+drop book
+get lighter
+go out
+n
+examine barn
+fill can
+start tractor
+s
+e
+nw
+ne
+ne
+go field
+hitch trailer
+w
+ne
+n
+n
+n
+n
+n
+n
+# two key presses (hill-top text)
+
+
+sodium chloride
+# departure: the tractor has to be stopped here (it is too heavy for the beach)
+n
+drop box
+stop tractor
+n
+examine crate
+light lighter
+burn crate
+# waits are random: repeat until the boat from the submarine has fetched you
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+go sub

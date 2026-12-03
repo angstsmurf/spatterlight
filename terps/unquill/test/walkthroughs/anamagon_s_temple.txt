@@ -1,0 +1,59 @@
+# The Anamagon's Temple (Mediandroid) - CASA solution 8002 by Tom Hayes (also 1242 by Terri Sheehan)
+# games/solutions/casa/907_Anamagon_s_Temple_The/Solution_8002_Anamagons_Temple.txt
+# two key presses at the start; each other blank line answers a PRESS ANY KEY
+
+
+ne
+east
+east
+se
+se
+east
+examine bag
+get emerald
+get holder
+east
+east
+north
+east
+south
+get emerald
+
+get staff
+north
+east
+get arrow
+north
+east
+east
+north
+north
+west
+nw
+north
+north
+north
+throw arrow
+
+get spear
+south
+south
+south
+se
+east
+south
+east
+get eye
+drop eye
+
+get eye
+east
+east
+ne
+se
+get spectroscope
+sw
+throw spectroscope
+
+
+

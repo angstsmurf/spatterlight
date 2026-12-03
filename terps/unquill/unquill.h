@@ -17,6 +17,9 @@
     Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
+#ifndef UNQUILL_H
+#define UNQUILL_H
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -67,6 +70,18 @@ void draw_location_graphic(uchar loc);	/* illustrator.c */
 void pic_relayout(void);		/* illustrator.c */
 int  picture_render(uchar loc, uchar *scr);	/* illustrator.c */
 void unquill_load(void);			/* unquill.c */
+void fix_known_games(ushort zxptr);	/* gamefix.c */
+int part_save(const uchar *buf, unsigned len);	/* parts.c */
+int part_load(uchar *buf, unsigned len, char *from, size_t cap);
+int part_kept(void);
+char *next_part_file(void);	/* the next part, once this one has ended */
+enum {				/* what save_origin_read() returns */
+    SAVED_UNKNOWN,		/* the file does not say */
+    SAVED_HERE,			/* in this part, any release of it */
+    SAVED_ELSEWHERE		/* in another part or game */
+};
+void save_origin_write(strid_t str);
+int save_origin_read(strid_t str, char *from, size_t cap);
 glui32 pic_flash_interval(void);	/* illustrator.c */
 void pic_flash_advance(glui32 ms);	/* illustrator.c */
 void do_pause(glui32 millisecs);
@@ -84,8 +99,12 @@ extern int gli_voiceover_on;	/* VoiceOver is running */
 extern float gcellw, gcellh;	/* the grid font's cell */
 glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 				  glui32 offset, glui32 length);
+extern char tempdir[];		/* the session's own temp folder, or "" */
+void gettempdir(void);		/* make tempdir; it goes at glk_exit() */
 #endif
 void text_init(void);		/* choose the text decoder, after loading */
+void early_text_init(void);	/* what an early Spectrum runner adds to it */
+extern char runner_wraps;	/* its print routine wraps words itself */
 
 char present(uchar);
 void listat(uchar);
@@ -96,11 +115,12 @@ void sysmess_text(uchar);	/* a system message, as it is */
 int sysmess_has_letters(uchar);	/* 0: a marker of no words */
 void message(uchar);		/* MESSAGE: one with a picture as the screen */
 uchar condtrue(ushort);
+ushort cond_end(ushort);	/* past the 0xFF ending the conditions */
 uchar autobj(uchar);
 uchar runact(ushort,uchar);
 int act_operands(uchar);	/* -1: no action, as dbver numbers them */
 void dec32(ushort);
-void savegame(void);
+int savegame(void);	/* 1: the part is over */
 void loadgame(void);
 void pack_state(uchar *buf);		/* STATE_LEN bytes */
 void unpack_state(const uchar *buf);
@@ -129,6 +149,8 @@ extern winid_t mainwin;
 extern uchar zxmemory[0x10000];
 extern ushort mem_base;		/* the first address loaded */
 extern ushort mem_size;		/* how many bytes were loaded */
+extern int tape_part, tape_parts, part_wanted;
+extern const char *parts_medium;
 extern char *inname;		/* the game file's name */
 extern FILE *infile;		/* the game file */
 
@@ -142,6 +164,7 @@ extern char dbver;		/* 0: an early Spectrum game; 5: C64;
 extern ushort vocab, dict;	/* the vocabulary; the text compression
 				 * dictionary (later games) */
 extern ushort loctab, objtab, msgtab;	/* location, object and message texts */
+extern uchar screen_colours;	/* Spectrum: the starting ink | paper << 3 */
 extern ushort sysbase;		/* the system messages */
 extern ushort udgbase;		/* Spectrum UDGs (144-164), 8 bytes each */
 extern ushort conntab;		/* the connections */
@@ -157,14 +180,17 @@ extern uchar maxcar;		/* how many objects the player can carry */
 #define NOBJPOS   255		/* object positions */
 #define SAVE_OBJS 0xDB		/* the object positions a save keeps */
 #define STATE_LEN (NFLAGS + SAVE_OBJS)	/* what a save or RAMSAVE keeps */
-extern uchar flags[NFLAGS];
+/* The flags, with the object positions straight after them, as the runners
+ * keep them ($5B00 and $5B25 in an early Spectrum one). A flag number past 36
+ * is an object's position: Firelance's LET 57 15 moves object 20. */
+extern uchar flags[NFLAGS + NOBJPOS];
 #define NUMCAR flags[1]		/* how many objects are carried */
 #define TURNLO flags[31]	/* the turn count */
 #define TURNHI flags[32]
 #define VERB   flags[33]	/* this turn's words */
 #define NOUN   flags[34]
 #define CURLOC flags[35]	/* where the player is */
-extern uchar objpos[NOBJPOS];	/* where each object is */
+extern uchar *const objpos;	/* where each object is: flags + NFLAGS */
 #define LOC_DESTROYED 252	/* object positions that are not locations */
 #define LOC_WORN      253
 #define LOC_CARRIED   254
@@ -173,8 +199,11 @@ extern uchar objpos[NOBJPOS];	/* where each object is */
 extern uchar maxcar1;		/* the carrying capacity: later games can
 				 * change it as they go */
 extern uchar alsosee;		/* print "You can also see" */
+extern char pause_functions;	/* PAUSE runs the flag-28 extra functions */
 extern uchar fileid;		/* the save file's identity byte */
 extern uchar ramsave[STATE_LEN];	/* the RAMSAVE position */
 extern uchar ramsaved;		/* whether there is one */
 extern uchar estop;		/* an emergency stop: the game restarts */
 extern char xpos;		/* the text's screen column */
+
+#endif /* UNQUILL_H */

@@ -1,0 +1,444 @@
+# Going Critical (CASA 227, solution 306)
+# departures: '# key press' lines are silent pauses (intro, finds); axe dropped before the net;
+# the two panel numbers typed on one line
+# key press
+
+# key press
+
+u
+u
+lind wall
+# key press
+
+get knife
+lind wall
+# key press
+
+d
+d
+e
+e
+s
+s
+search field
+get wedge
+n
+n
+search path
+get sandpaper
+sand wedge
+drop sandpaper
+w
+w
+w
+w
+w
+enter
+insert wedge
+# key press
+
+search shed
+examine shed
+move locker
+# key press
+
+out
+e
+enter
+lund table
+shake rug
+# key press
+
+get key
+lift rug
+# key press
+
+fund desk
+press button
+lin drawer
+get box
+examine wall
+# key press
+
+out
+w
+lind shed
+get can
+w
+search path
+fill can
+lind tree
+cut cord
+# key press
+
+drop knife
+get ladder
+e
+e
+e
+e
+e
+n
+lean ladder
+s
+w
+w
+w
+w
+enter
+unlock locker
+# key press
+
+lin locker
+get spade
+lin niche
+get crowbar
+out
+e
+e
+e
+e
+e
+s
+s
+water mound
+# key press
+
+dig
+dig
+drop spade
+get worm
+get screwdriver
+n
+n
+w
+n
+climb ladder
+give worm
+# key press
+
+search nest
+get gloves
+wear gloves
+descend ladder
+s
+w
+w
+get glass
+prise boulder
+# key press
+
+w
+enter
+unscrew thermometer
+# key press
+
+drop screwdriver
+rub glass
+# key press
+
+out
+w
+w
+give mirror
+# key press
+
+s
+get lantern
+search clearing
+get magnet
+n
+e
+e
+e
+n
+get oil
+search recess
+get bottle
+s
+w
+enter
+fill lantern
+# key press
+
+oil trapdoor
+# key press
+
+get oil
+open trapdoor
+light lantern
+enter trapdoor
+lin box
+# key press
+
+get coin
+give coin
+# key press
+
+get axe
+up
+drop lantern
+out
+e
+e
+e
+n
+chop tree
+# key press
+
+s
+w
+u
+u
+use magnet
+# key press
+
+get magnet
+d
+d
+e
+n
+cross chasm
+# key press
+
+# key press
+
+e
+fund boulder
+get coupon
+w
+w
+sw
+n
+examine tree
+nw
+nw
+lind tree
+drop axe
+get net
+ne
+s
+n
+enter
+lin tankard
+# key press
+
+use magnet
+# key press
+
+out
+n
+n
+w
+give oil
+# key press
+
+examine gardener
+# key press
+
+drop box
+get cotton
+thread needle
+get box
+e
+s
+w
+fix net
+# key press
+
+drop needle
+fish
+# key press
+
+drop net
+get ticket
+e
+n
+w
+w
+spray wasp
+# key press
+
+drop aerosol
+search bin
+get perfume
+e
+e
+enter
+give perfume
+dry ticket
+out
+s
+s
+enter
+e
+give ticket
+# key press
+
+search overcoat
+# key press
+
+search overcoat
+# key press
+
+search overcoat
+# key press
+
+get coin
+get prescription
+w
+out
+s
+w
+sw
+sw
+give overcoat
+# key press
+
+get note
+sweep floor
+# key press
+
+drop broom
+get pen
+examine wall
+out
+lund chair
+e
+n
+nw
+s
+n
+n
+n
+give note
+rock boulder
+s
+s
+s
+e
+get pass
+sign pass
+drop pen
+wear pass
+w
+w
+sw
+sw
+get wirecutters
+e
+n
+nw
+s
+n
+n
+n
+board bus
+# key press
+
+n
+enter
+talk butcher
+# key press
+
+get cleaver
+out
+s
+board bus
+# key press
+
+board bus
+# key press
+
+s
+w
+wash cleaver
+# key press
+
+e
+n
+board bus
+# key press
+
+n
+n
+n
+enter
+give coin
+# key press
+
+lund counter
+get key
+out
+s
+s
+enter
+give cleaver
+# key press
+
+out
+n
+e
+unlock panel
+2859 7302
+# key press
+
+w
+enter
+give prescription
+# key press
+
+sprinkle powder
+out
+s
+s
+board bus
+# key press
+
+e
+e
+cut fence
+# key press
+
+drop wirecutters
+throw bone
+enter hole
+remove pass
+put pass
+# key press
+
+wear pass
+enter
+# key press
+
+n
+w
+search room
+lin basket
+get ball
+e
+s
+w
+light ball
+throw ball
+# key press
+
+pull lever
+# key press
+
+e
+n
+w
+lind door
+# key press
+
+get suit
+wear suit
+e
+n
+n
+get key
+s
+w
+insert key
+turn key

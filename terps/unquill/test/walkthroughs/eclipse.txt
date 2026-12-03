@@ -1,0 +1,300 @@
+# Eclipse (Laurence Creighton, 1990)
+# From the CASA solution 954 (Eclipse) by Terri Sheehan, 2002.
+# five key presses: the introduction and the doorman's greeting (no text is
+# shown for most of them)
+
+
+
+
+
+inventory
+examine card
+wear card
+examine rcu
+n
+e
+get wood
+examine wood
+charge rcu
+wear rcu
+w
+w
+# key press
+
+s
+w
+press in
+press m2
+press out
+w
+listen to general
+e
+press in
+press m1
+press out
+w
+examine printer
+# key press
+
+get telex
+e
+press in
+press g
+press out
+examine telex
+read telex
+n
+get duster
+e
+in
+get walkie
+examine walkie
+out
+w
+s
+e
+n
+ne
+e
+e
+examine table
+dust table
+# key press
+
+drop duster
+get key
+examine lamp
+examine id
+get screwdriver
+unscrew walkie
+# key press
+
+drop screwdriver
+get wire
+drop walkie
+se
+s
+get journal
+read journal
+drop journal
+# The solution looks in at the canteen here (E, READ SIGN, W); a man then
+# buys the last sandwich, so this script stays out until it has the coin.
+n
+nw
+w
+w
+drop wire
+sw
+e
+e
+remove rcu
+charge rcu
+wear rcu
+w
+w
+# key press
+
+s
+w
+press in
+press m3
+press out
+w
+examine door
+unlock door
+stand scales
+examine gym
+# key press
+
+get weight
+e
+press in
+press g
+press out
+e
+n
+ne
+drop weight
+sw
+e
+e
+remove rcu
+charge rcu
+wear rcu
+w
+w
+# key press
+
+s
+w
+press in
+press m3
+press out
+w
+n
+# key press
+
+stand scales
+search gym
+press button
+jam closet
+# key press
+
+s
+get crowbar
+n
+e
+press in
+press g
+press out
+n
+w
+talk gardner
+e
+s
+examine cupboard
+pry cupboard
+# key press
+
+drop crowbar
+s
+get spade
+get rake
+n
+n
+e
+n
+dig
+# key press
+
+rake garden
+# key press
+
+# key press
+
+get paper
+read paper
+drop paper
+get torch
+examine torch
+s
+w
+w
+# key press
+
+inventory
+examine battery
+insert battery
+n
+s
+get book
+read book
+read telex
+drop book
+drop telex
+ne
+get blueprints
+read blueprints
+drop blueprints
+sw
+w
+e
+n
+se
+e
+s
+e
+ru12
+get glue
+ru12
+n
+ne
+drop glue
+e
+torch on
+get coin
+examine cinema
+# key press
+
+get disc
+torch off
+drop torch
+e
+se
+s
+e
+buy sandwich
+# key press
+
+eat sandwich
+w
+n
+nw
+w
+n
+e
+talk doctor
+# key press
+
+vertigo
+# key press
+
+get certificate
+get prescription
+w
+give prescription
+# key press
+
+swallow pill
+drop bottle
+s
+w
+sw
+n
+read graffiti
+obey nature
+s
+ne
+get weight
+get wire
+get glue
+n
+give certificate
+# key press
+
+1652
+# key press
+
+drop weight
+w
+get suit
+wear suit
+get helmet
+examine helmet
+fix helmet
+drop glue
+wear helmet
+e
+get weight
+board ship
+insert weight
+insert disc
+twit
+# key press
+
+examine laser
+attach wire
+# key press
+
+# The solution says to wait until the screen comes round again. The ship
+# turns while the game waits for keys; this sequence (two key presses, WAIT,
+# a key press) leaves the screen in view.
+
+
+wait
+
+aim laser
+fire laser
+# key presses through the ending
+
+

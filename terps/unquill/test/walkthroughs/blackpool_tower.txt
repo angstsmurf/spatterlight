@@ -1,0 +1,88 @@
+# Blackpool Tower (rewritten by Dorothy Millard)
+# CASA solution 59 by Dorothy Millard (C64 version)
+# key press after the introduction
+
+# key press after the list of verbs
+
+east
+open cupboard
+get cup
+get water
+west
+north
+examine table
+open drawers
+get fork
+north
+examine fire
+west
+up
+south
+east
+examine bed
+get magazine
+read magazine
+drop magazine
+west
+south
+south
+examine bed
+get book
+read book
+drop book
+north
+open cupboard
+unlock cupboard
+pick lock
+drop fork
+get stick
+examine cupboard
+get lantern
+north
+north
+down
+east
+light lantern
+throw water
+examine ashes
+drop cup
+west
+open cupboard
+get 10p
+examine meter
+insert 10p
+east
+wait
+wait
+examine ashes
+get ornate
+south
+south
+east
+unlock door
+drop ornate
+east
+hit snake
+drop stick
+get gold
+west
+west
+north
+north
+east
+unlock door
+drop gold
+north
+north
+east
+east
+get litter
+put litter
+in bin
+west
+west
+west
+west
+talk man
+give 50p
+enter tower

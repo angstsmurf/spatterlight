@@ -1,0 +1,334 @@
+# In Search of Angels (8th Day / GI Games). Solution: CASA
+# 277_In_Search_of_Angels, Solution_383_In_Search_of_Angels.txt (Terri Sheehan).
+# Blank lines are key presses. WAIT is repeated on the runway until the soldiers
+# take you prisoner.
+i
+examine door
+insert pass
+s
+# departure: a second S from the street reaches the river for D
+s
+w
+d
+examine body
+take notebook
+examine notebook
+u
+w
+w
+show pass
+s
+w
+s
+give notebook
+n
+e
+s
+n
+n
+e
+e
+e
+n
+enter taxi
+rio
+w
+enter car
+w
+press 7
+press 5
+press 3
+s
+press 6
+s
+examine ferrari
+take card
+examine card
+w
+s
+s
+u
+s
+u
+e
+move portrait
+examine desk
+take paper
+read paper
+examine computer
+4372
+open safe
+take dossier
+take colt
+read dossier
+close safe
+4eex
+w
+d
+n
+d
+n
+u
+e
+w
+enter helicopter
+heathrow
+w
+enter taxi
+s
+w
+w
+w
+show pass
+s
+w
+s
+give dossier
+take microfilm
+n
+e
+n
+e
+e
+e
+n
+enter taxi
+berlin
+w
+enter taxi
+w
+give microfilm
+w
+s
+examine bar
+read pravda
+take report
+n
+e
+e
+enter taxi
+e
+heathrow
+w
+enter taxi
+s
+w
+w
+w
+show pass
+s
+w
+s
+give report
+take lighter
+n
+e
+n
+e
+e
+e
+n
+enter taxi
+casablanca
+w
+w
+w
+s
+examine counter
+take acid
+n
+w
+n
+examine pianist
+examine bar
+follow rainbow
+look
+se
+se
+light lighter
+se
+u
+pull lever
+lighter off
+d
+se
+se
+se
+u
+examine lorries
+e
+e
+e
+e
+e
+s
+s
+examine bushes
+take robes
+wear robes
+n
+n
+e
+e
+u
+u
+u
+w
+e
+d
+throw lighter
+get gas
+w
+chantelle come
+e
+d
+d
+throw gas
+w
+w
+n
+n
+n
+n
+e
+e
+e
+e
+tokyo
+y
+examine seat
+take parachutes
+wear parachutes
+jump
+swim
+ne
+se
+e
+d
+wait
+wait
+wait
+wait
+u
+e
+e
+e
+e
+ne
+se
+sw
+nw
+w
+w
+n
+n
+n
+e
+e
+w
+w
+n
+w
+s
+u
+examine panel
+d
+# wait on the runway steps until captured
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+look
+# departure: USE rather than PUT scores extra points; must follow LOOK at once
+use acid on chains
+wait
+wait
+wait
+s
+u
+w
+s
+s
+w
+n
+take mace
+examine sheath
+s
+e
+s
+s
+s
+w
+w
+n
+n
+examine panel
+s
+d
+d
+d
+w
+n
+examine missile
+x panels
+e
+u
+u
+u
+n
+chantelle green
+s
+d
+d
+d
+w
+n
+over on
+delay on
+5
+deto on
+s
+e
+u
+u
+u
+come chantelle
+s
+e
+e
+n
+e
+u
+w
+w
+s
+s
+s
+w
+kill emperor
+take sword
+kill emperor
+w
+cut rope
+wait

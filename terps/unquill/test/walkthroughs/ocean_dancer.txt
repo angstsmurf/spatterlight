@@ -1,0 +1,176 @@
+# Ocean Dancer (Ace Software). From CASA solution 9571 (Dorothy Millard).
+# key press: introduction
+
+
+look through window
+look under bed
+get painting
+examine painting
+blow dust
+# key press: falling into the painting
+
+swim
+climb ladder
+get clothes
+wear clothes
+get pot
+get meal
+eat meal
+examine ship
+get book
+read book
+drop book
+east
+go ashore
+get rope
+get axe
+east
+tie rope
+pull rope
+# key press: out of the quicksand
+
+get sword
+west
+west
+kill griffin
+use pot
+east
+south
+walk around pit
+get tinderbox
+get mead
+drink mead
+south
+board ship
+east
+examine object
+throw axe
+east
+go ashore
+north
+get bow
+get arrow
+south
+west
+kill wifflegoat
+skin wifflegoat
+light wood
+cook wifflegoat
+eat wifflegoat
+drop sword
+drop bow
+east
+east
+west
+north
+north
+down
+east
+go cave
+get spear
+west
+west
+throw spear
+east
+go cave
+sleep
+fly
+ask unicorn for help
+board ship
+east
+go ashore
+get mirror
+get raft
+board ship
+east
+batten hatches
+go ashore
+north
+raise mirror
+drop mirror
+south
+west
+east
+examine water
+west
+se
+east
+climb on
+get wood
+row
+climb off
+drop wood
+get raft
+west
+se
+board ship
+east
+go ashore
+south
+get lantern
+north
+east
+examine track
+get grey key
+east
+examine door
+read plaque
+unlock door
+drop grey key
+open door
+go door
+up
+east
+open door
+go door
+get food
+eat food
+west
+west
+north
+open door
+go door
+examine scroll
+read incantation
+south
+south
+west
+open door
+go door
+get robe
+wear robe
+up
+east
+east
+east
+light lantern
+east
+drop lantern
+ne
+go ashore
+ne
+north
+west
+north
+ne
+north
+sw
+examine objects
+ne
+east
+south
+south
+south
+sw
+get paddle
+board ship
+climb on raft
+paddle e
+paddle e
+paddle e
+paddle e
+climb off raft
+find shelter
+# key press: the unicorn speaks
+
+crawl e

@@ -1,0 +1,246 @@
+# Gold Seeker (CASA 2299, solution 3263 by Terri Sheehan)
+# departures: '# key press' lines answer the title pauses; 'look in' for the solution's LOOK IN CUPBOARD/CHEST
+# key press
+
+# key press
+
+# key press
+
+i
+s
+take tool
+e
+n
+n
+dig sand
+take lamp
+n
+e
+take ladder
+n
+drop ladder
+s
+s
+enter
+take bottle
+s
+use tool
+w
+n
+s
+n
+s
+drop tool
+clean bottle
+read label
+fill lamp
+take ladder
+s
+w
+s
+enter ravine
+s
+enter tunnel
+use match
+e
+drop matches
+n
+take can
+e
+s
+fill can
+n
+w
+s
+drop ladder
+s
+w
+take key
+s
+s
+open cupboard
+drop key
+w
+e
+w
+w
+take axe
+drink water
+drop can
+take rope
+e
+e
+e
+sharpen axe
+sharpen axe
+n
+drop rope
+w
+s
+s
+take key
+unlock cupboard
+use axe
+look in
+take jar
+close cupboard
+move cupboard
+drop axe
+w
+n
+e
+take fungus
+eat fungus
+w
+s
+s
+take gauntlets
+wear gauntlets
+take axe
+w
+n
+e
+drop jar
+s
+sharpen axe
+sharpen axe
+e
+s
+lift lid
+look in
+take fuse
+use axe
+drop axe
+take timber
+n
+n
+lift lid
+look in
+s
+w
+n
+drop fuse
+drop lamp
+fill lamp
+drop bottle
+s
+take sword
+sharpen sword
+use sword
+i
+drop sword
+n
+take lamp
+take matches
+use match
+drop matches
+take rope
+drop oars
+take jar
+s
+e
+n
+take key
+s
+e
+unlock door
+drop key
+s
+s
+take bag
+open bag
+close bag
+n
+n
+go through
+use bush
+climb down
+drop jar
+drop bag
+up rope
+go through
+w
+w
+n
+take ladder
+take fuse
+take matches
+s
+e
+e
+go through
+climb down
+drop fuse
+up rope
+go through
+w
+w
+n
+take oars
+n
+e
+s
+board boat
+cast off
+row boat
+row boat
+row boat
+tie pain
+climb out
+drop oars
+drop matches
+follow path
+s
+w
+move leaves
+take keg
+use ladder
+e
+s
+s
+s
+remove gauntlets
+drop gauntlets
+take ring
+wear ring
+n
+n
+n
+w
+n
+take matches
+take oars
+board boat
+cast off
+row north
+row boat
+row boat
+moor boat
+climb out
+drop oars
+n
+w
+s
+s
+e
+e
+go through
+climb down
+drop lamp
+take fuse
+take jar
+n
+drop keg
+prime keg
+light fuse
+s
+n
+e
+take bag
+n
+take tool
+use tool
+drop tool
+enter cave
+open chest
+score

@@ -1,0 +1,92 @@
+# Orson Powell: Lycanthropus -- CASA solution 12165 (Marco Vallarino)
+# title page key
+
+# password
+lapide
+sud
+est
+sud
+scavalca il muro
+ovest
+esamina il capanno
+prendi coltello
+entra capanno
+prendi stivali
+indossa stivali
+prendi vanga
+esci
+est
+scavalca muro
+nord
+nord
+ovest
+ovest
+nord
+togli vestito al fantoccio
+esamina vestito
+prendi moneta
+prendi vestito
+indossa vestito
+sud
+est
+sud
+entra
+ovest
+su
+aspetta
+prendi penna
+scendi
+rientra
+prendi scatola
+esci
+est
+sud
+esamina entrata
+suona il campanello
+# key
+
+offri moneta
+# key
+
+perquisisci custode
+prendi chiave
+sud
+entra cappella
+esamina bara
+prendi croce
+esci
+nord
+mostra croce
+scava
+entra buca
+taglia capelli
+esci
+ovest
+sud
+nord
+colpisci ratto
+metti ratto nella scatola
+posa vanga
+sud
+scavalca il muro
+nord
+ovest
+nord
+nord
+hekk linar
+# two keys
+
+
+libera topo
+est
+prendi topo
+distruggi ragnatela
+entra tunnel
+# key
+
+est
+entra cavita'
+scendi
+# keys through the ending
+
+

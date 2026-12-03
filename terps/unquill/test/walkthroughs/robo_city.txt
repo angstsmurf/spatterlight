@@ -1,0 +1,171 @@
+# Robo City. Solution: CASA 452 / Solution_633_Robo-City.txt (Jacob Gunness, C64)
+# Four leading key presses (title and story pages; the .tzx needs only three, the fourth is a harmless empty line).
+# Departure: 'cover camera' (with the eyepatch), not 'cover lens'. The game has no score (SCORE is a joke reply).
+
+
+
+
+get pillow
+get mirror
+get up
+go closet
+get suit
+wear suit
+examine suit
+get knife
+cut pillow
+drop knife
+get cash
+w
+n
+e
+open locker
+get keys
+get card
+w
+w
+open panel
+get grease
+e
+grease lever
+get can
+press switch
+pull lever
+press switch
+n
+open hatch
+go hatch
+w
+examine guard
+attack guard
+drop mirror
+go entrance
+s
+w
+s
+s
+get cutter
+e
+n
+w
+w
+s
+leave mine
+e
+e
+go city
+w
+w
+get oil
+e
+e
+n
+examine porter
+give oil
+s
+e
+s
+buy rope
+n
+n
+buy hankies
+wipe hands
+drop hankies
+s
+w
+w
+w
+climb board
+get duck
+d
+e
+e
+n
+n
+open cupboard
+squeeze duck
+drop duck
+get cartridge
+s
+s
+e
+e
+insert cartridge
+play computer
+w
+n
+buy eyepatch
+drop card
+s
+w
+n
+w
+n
+read plaque
+turn bust
+go opening
+cover camera
+w
+examine case
+cut case
+drop cutters
+get snippers
+go alcove
+e
+e
+go opening
+s
+e
+s
+w
+n
+lift seat
+get hacksaw
+s
+s
+get strengtheners
+wear strengtheners
+n
+e
+leave city
+w
+n
+rattle keys
+go door
+u
+open shutter
+get battery
+d
+go door
+s
+w
+go mole
+insert battery
+start mole
+go hole
+drop rope
+go hole
+cut cable
+u
+leave mole
+e
+e
+go city
+n
+w
+n
+turn bust
+go opening
+w
+go alcove
+cut bars
+get countess
+e
+e
+go opening
+s
+e
+s
+leave city
+w
+go hatch

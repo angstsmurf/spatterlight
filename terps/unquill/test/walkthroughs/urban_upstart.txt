@@ -1,0 +1,319 @@
+# Urban (Bass-On Creation, J.P.M. 1991): complete, 100/100. Derived from the
+# database. Blank lines answer the (unprompted) key presses.
+
+# The flat and the street: Walkman, soap, cushion (it catches the boy's bottle)
+get walkman
+n
+w
+exam cabinet
+
+get soap
+get limeade
+e
+n
+get cushion
+s
+d
+e
+e
+e
+e
+drop cushion
+get cherryade
+# Four empty bottles; the soap frees the stuck door to the bow tie
+w
+nw
+search bins
+
+exam rubbish
+
+get orangeade
+ne
+exam bus
+
+search bin
+
+search rubbish
+
+get cola
+e
+n
+e
+search alley
+move sheeting
+open door
+rub door
+go
+e
+get bow tie
+wear bow tie
+w
+go
+w
+# The fifth in Steve's; Pete the Popman pays a pound for the lot
+n
+say yes
+
+n
+n
+w
+get lemonade
+e
+s
+s
+s
+s
+s
+w
+w
+w
+wait
+
+
+
+e
+# Hurn's bowl; buy the lighter, melt the keys out of the freezer, return
+# it for the pound and buy batteries instead (1p change)
+s
+exam hurn
+get bowl
+s
+e
+go
+buy lighter
+go
+e
+e
+n
+n
+e
+go
+e
+open freezer
+
+melt ice
+
+get keys
+w
+go
+w
+s
+s
+w
+w
+go
+give lighter
+give 20p
+buy batteries
+put batteries
+# Dave swaps the bunch of keys for the small key: air vent, cassette
+get 1p
+go
+e
+e
+n
+n
+n
+say yes
+
+n
+n
+w
+give keys
+e
+s
+s
+e
+s
+unlock vent
+open vent
+go
+e
+get tape
+w
+w
+n
+w
+drop key
+put tape
+# The comics get a voucher from Barney, the voucher a bottle of vodka
+s
+s
+s
+s
+w
+w
+w
+w
+u
+e
+get comics
+w
+d
+e
+n
+n
+w
+sw
+w
+s
+go
+give comics
+go
+n
+e
+ne
+e
+e
+e
+n
+n
+say yes
+
+n
+n
+w
+give voucher
+e
+# The music drowns out Belladonna's song: she sends you to her base
+press play
+ne
+
+
+
+search room
+put 1p
+rub door
+n
+# Tim's burger for the Walkman; vodka fuels the hover bike
+press stop
+remove tape
+w
+d
+e
+exam flap
+give walkman
+get burger
+drop soap
+w
+u
+n
+w
+sw
+put vodka
+drop bottle
+ride bike
+
+
+# ID card; the burger kills Stown: ashes in the bowl, hat and cape
+se
+get card
+sw
+se
+give burger
+go
+get hat
+get cape
+wear hat
+wear cape
+go
+nw
+# In Stown's clothes into the castle, where Mervin leaves a firework
+e
+look
+e
+e
+
+
+
+
+
+
+
+
+
+
+
+wait
+wait
+wait
+wait
+wait
+get firework
+# Back in the base: make a diamond from the ashes and fix the teleport
+w
+w
+w
+remove hat
+remove cape
+drop hat
+drop cape
+n
+
+n
+
+ne
+e
+s
+e
+e
+put card
+go
+n
+w
+w
+d
+n
+e
+put ashes
+press grey
+press yellow
+get diamond
+w
+s
+u
+e
+e
+go
+put diamond
+w
+
+go
+# Sell Barney the cassette, buy a lighter and blow Belladonna home
+ne
+w
+w
+sw
+w
+s
+go
+give tape
+go
+n
+e
+ne
+e
+s
+s
+e
+go
+buy lighter
+go
+e
+e
+n
+n
+n
+say yes
+
+n
+n
+ne
+light firework
+drop firework
+sw
+wait
+ne
+
+
+

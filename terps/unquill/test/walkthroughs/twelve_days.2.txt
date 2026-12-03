@@ -1,0 +1,393 @@
+# Twelve Days of Christmas part 2 (Moonstone) -- CASA 1296, Solution 1758
+# (Zenobifan)
+# part loads on its own with the codeword given at the end of part 1
+# key press (title page)
+
+hogwash
+x sail
+jump out
+# key press
+
+x spoon
+get spoon
+e
+n
+e
+e
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+x witches
+stir cauldron
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+stir cauldron
+# key press
+
+# key press
+
+x dragonlig
+get dragonlig
+shake dragonlig
+w
+w
+n
+n
+x hedge
+# key press
+
+get cone
+x cone
+s
+e
+x see
+get hobby
+x hobby
+w
+s
+w
+x sign
+x car
+# key press
+
+get hat
+x hat
+get bell
+tie cone
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+e
+ride hobby
+# key press
+
+x lady
+# key press
+
+give bell
+# key press
+
+# key press
+
+drop hobby
+s
+press 5
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+enter arch
+n
+x girl
+say help
+n
+e
+x thatcher
+say help
+e
+say help
+w
+w
+w
+x pond
+get eggs
+x eggs
+e
+s
+w
+s
+s
+w
+x compost
+insert eggs
+w
+get billhook
+x billhook
+e
+n
+search grass
+get shoe
+x shoe
+u
+w
+n
+x window
+get curtain
+x curtain
+s
+e
+n
+search roses
+get gloves
+s
+e
+e
+n
+n
+w
+w
+w
+x reeds
+cut reeds
+get reeds
+e
+nw
+search hay
+drop shoe
+get twine
+x twine
+cut twine
+cut twine
+x twine
+plait twine
+drop billhook
+get shoe
+se
+e
+e
+s
+e
+give reeds
+w
+s
+u
+x hive
+wear curtain
+wear gloves
+get honeycomb
+drop curtain
+drop gloves
+d
+n
+n
+n
+u
+search field
+get slate
+x slate
+u
+e
+x monk
+say help
+give slate
+give honeycomb
+x mead
+w
+s
+s
+s
+e
+e
+# key press
+
+get needle
+w
+get ladder
+x ladder
+w
+n
+n
+e
+x scarecrow
+get scarecrow
+# key press
+
+get scarf
+x scarf
+sew shoe
+drop needle
+w
+s
+s
+s
+u
+u
+u
+x gap
+lay ladder
+wear scarf
+wear rope
+crawl e
+# key press
+
+# key press
+
+x rock
+remove rope
+tie rope
+d
+remove scarf
+throw scarf
+throw scarf
+# extra throw: the catch is random
+throw scarf
+# key press
+
+d
+w
+n
+x flag
+search rocks
+get dynamite
+s
+e
+# key press
+
+e
+e
+e
+s
+say yes
+drop dynamite
+press 6
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+enter arch
+n
+w
+s
+s
+w
+get ducklings
+x ducklings
+e
+n
+n
+e
+s
+press 7
+# key press
+
+drop ducklings
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+enter arch
+get dynamite
+n
+n
+w
+n
+n
+x farmer
+say help
+give dynamite
+# key press
+
+# key press
+
+# key press
+
+n
+n
+get boots
+s
+e
+s
+s
+w
+w
+n
+n
+d
+wear boots
+d
+get bucket
+u
+drop boots
+s
+s
+w
+s
+x maids
+say help
+give bucket
+get stool
+shout fire
+# key press
+
+# key press
+
+get stool
+s
+give stool
+say help
+n
+e
+e
+n
+s
+w
+w
+# key press
+
+# key press
+
+get bucket
+e
+e
+e
+s
+press 8
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+enter arch
+# key press
+

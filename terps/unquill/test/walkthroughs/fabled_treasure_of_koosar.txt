@@ -1,0 +1,405 @@
+# The Fabled Treasure of Koosar - CASA 2801, solution 7099 (Dorothy Millard, C64 version)
+# Departures for the Spectrum version: carry limit of four forces extra drops and
+# re-fetches; JUMP GAP back for the petrol can before filling the tank; the rock is
+# put down to climb the vine and picked up again.
+# Empty lines are key presses: three on the opening screens, then after smashing the
+# bottle, opening the picture, showing the paper (two), reading the map, the
+# shipwreck and in the final sequence.
+
+
+
+inventory
+examine clothes
+examine pockets
+s
+examine rocks
+get bottle
+n
+u
+w
+get stick
+examine stick
+e
+d
+s
+get bottle
+examine bottle
+smash bottle
+
+drop stick
+n
+u
+ne
+e
+s
+ne
+examine bench
+examine bin
+search bin
+get purse
+examine purse
+examine money
+sw
+n
+w
+ne
+n
+n
+n
+buy spade
+buy rope
+examine rope
+buy torch
+examine torch
+s
+s
+w
+examine shelves
+e
+s
+sw
+w
+nw
+n
+examine door
+examine pots
+lift pots
+drop rope
+get yale
+unlock door
+open door
+drop yale
+n
+e
+examine picture
+open picture
+
+dial 1515
+search safe
+get small
+examine fireplace
+w
+w
+w
+examine rubbish
+move rubbish
+examine can
+examine trapdoor
+unlock trapdoor
+open trapdoor
+drop small
+drop spade
+light torch
+d
+examine shelves
+get crowbar
+examine crowbar
+u
+e
+e
+u
+examine bed
+d
+s
+get rope
+s
+se
+w
+w
+s
+w
+n
+open door
+push door
+w
+examine floor
+lever floor
+drop crowbar
+get floorboards
+e
+drop torch
+s
+search bushes
+get hammer
+examine hammer
+e
+n
+e
+e
+e
+sw
+d
+w
+w
+w
+drop floorboards
+drop hammer
+e
+examine pebble
+move pebble
+get worm
+examine worm
+e
+e
+e
+e
+climb up
+throw rope
+climb rope
+get paper
+examine nest
+give worm
+get paper
+read paper
+climb rope
+climb down
+w
+w
+u
+ne
+ne
+n
+e
+e
+examine man
+show paper
+buy drink
+give drink
+show paper
+
+
+drop paper
+w
+w
+drop purse
+s
+sw
+w
+nw
+n
+n
+w
+w
+get spade
+get can
+e
+e
+s
+s
+se
+e
+e
+s
+ne
+e
+dig
+get map
+read map
+drop spade
+w
+sw
+n
+w
+ne
+n
+n
+n
+n
+s
+e
+examine door
+open door
+e
+oil hinges
+drop can
+open door
+n
+examine table
+get nails
+examine nails
+s
+s
+s
+ne
+examine rubbish
+search rubbish
+get can
+examine can
+sw
+get purse
+nw
+buy petrol
+se
+drop purse
+s
+sw
+sw
+d
+w
+w
+w
+drop can
+get floorboards
+get hammer
+s
+jump gap
+examine boat
+repair boat
+drop hammer
+examine tank
+jump gap
+n
+get can
+s
+jump gap
+fill tank
+board boat
+d
+examine panel
+start engine
+read map
+
+n
+e
+s
+s
+s
+e
+w
+examine wreckage
+examine driftwood
+get driftwood
+examine mast
+push mast
+get mast
+w
+nw
+n
+w
+w
+lever boulder
+lever boulder
+drop mast
+s
+e
+e
+s
+se
+e
+s
+get twigs
+examine twigs
+n
+n
+w
+drop driftwood
+rub twigs
+remove clothes
+wait
+wear clothes
+e
+examine rock
+get rock
+s
+w
+nw
+examine vegetation
+get vine
+pull vine
+examine vine
+n
+examine trees
+climb tree
+get branch
+examine branch
+s
+se
+e
+s
+sw
+examine tree
+climb tree
+d
+examine hole
+tie vine
+lower vine
+drop rock
+d
+examine leaves
+move leaves
+get peacock
+examine peacock
+climb vine
+get rock
+ne
+n
+dip branch
+n
+w
+light branch
+e
+s
+w
+nw
+n
+w
+w
+get mast
+s
+s
+sw
+se
+e
+examine crack
+w
+w
+examine spider
+burn spider
+examine skeleton
+examine hand
+break hand
+get pheasant
+get rock
+sw
+n
+throw rock
+n
+u steps
+u
+examine door
+push door
+break door
+drop mast
+drop pheasant
+drop peacock
+w
+sw
+get robe
+examine robe
+examine rubble
+examine flagstones
+lift flagstones
+examine opening
+d
+se
+e
+examine crack
+wear robe
+squeeze through
+w
+w
+sw
+n
+n
+u
+u
+get pheasant
+get peacock
+w
+n
+examine altar
+examine bowl
+get bowl
+kneel
+drink liquid
+

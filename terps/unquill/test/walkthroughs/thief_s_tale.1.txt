@@ -1,0 +1,142 @@
+# A Thief's Tale, part 1 (The Guild, Simon Avery). From the CASA solution
+# 1226 by Terri Sheehan.
+# Blank lines are key presses: the title page, and after CROSS FORD,
+# SAY LIGHT, EXAMINE MAP and the basilisk.
+
+inventory
+examine string
+examine serena
+talk to serena
+say ale
+east
+north
+examine hammerite
+talk to hammerite
+steal knife
+south
+east
+east
+examine squirrel
+talk to squirrel
+north
+examine tree
+south
+give nut
+examine stone
+north
+east
+examine ruins
+move rubble
+take box
+examine box
+examine lock
+unscrew hinges
+look
+take bottle
+examine bottle
+south
+east
+north
+north
+north
+west
+examine well
+remove string
+tie string to stone
+lower stone
+examine coin
+untie string
+wear string
+east
+south
+west
+examine trenaless
+talk to trenaless
+examine mirror
+buy mirror
+east
+south
+south
+west
+examine stream
+catch trout
+examine trout
+east
+cross ford
+
+east
+examine kobalds
+cook trout
+give beer
+cook trout
+east
+east
+north
+go mill
+examine bar
+push bar
+take bar
+examine bar
+leave
+north
+north
+north
+examine adit
+examine rocks
+move rocks
+south
+south
+south
+south
+east
+east
+north
+examine mine
+examine runes
+go mine
+eat trout
+say light
+
+go mine
+east
+south
+read message
+examine trollies
+north
+east
+north
+north
+east
+south
+east
+east
+east
+examine door
+kick door
+south
+examine shelf
+close box
+drop box
+climb on box
+examine shelf
+examine map
+
+down
+take box
+north
+east
+east
+north
+west
+west
+north
+north
+north
+close eyes
+hold breath
+north
+
+east
+east
+east
+

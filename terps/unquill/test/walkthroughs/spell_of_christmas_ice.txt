@@ -1,0 +1,37 @@
+# A Spell of Christmas Ice (Star Dreams / 16/48 Magazine, Mike Turner). From the
+# CASA solution 7239, walkthrough by Dorothy Millard.
+# Keys: the introduction waits for two key presses.
+
+
+n
+e
+enter cave
+s
+get torch
+n
+e
+get key
+w
+w
+w
+w
+w
+enter cave
+open trapdoor
+on torch
+d
+get wand
+get book
+u
+drop torch
+get hat
+wear hat
+s
+e
+e
+n
+s
+e
+enter cave
+n
+read book

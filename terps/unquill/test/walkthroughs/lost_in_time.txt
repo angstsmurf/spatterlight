@@ -1,0 +1,367 @@
+# Lost in Time (ZX, Zenobi) -- CASA solution 1013 by The Erudite Troglodyte
+# title page key press
+
+e
+x bulb
+x wire
+# key press
+
+get tape
+look under stove
+get bank
+get blanket
+# key press
+
+shake blanket
+# key press
+
+get key
+w
+d
+talk to stranger
+# key press
+
+x paper
+# key press
+
+get paper
+# key press
+
+se
+e
+e
+search forge
+get bellows
+fix bellows
+# key press
+
+x fire
+get spatula
+w
+insert spatula
+# key press
+
+drop spatula
+drop bank
+get coin
+buy apple
+# key press
+
+w
+nw
+u
+e
+blow ash
+# key press
+
+get roll
+w
+d
+se
+s
+cover fence
+# key press
+
+climb fence
+unlock door
+drop key
+e
+remove brick
+# key press
+
+get spade
+w
+# key press
+
+e
+dig
+# key press
+
+dig
+# key press
+
+get battery
+insert battery
+get dynamite
+w
+on torch
+s
+# key press
+
+s
+give apple
+# key press
+
+move straw
+# key press
+
+get bar
+x crack
+get leaf
+n
+drop torch
+climb fence
+n
+e
+e
+give bellows
+# key press
+
+give bar
+# key press
+
+w
+w
+nw
+u
+u
+w
+insert bar
+# key press
+
+get parchment
+squeeze leaf
+# key press
+
+drop leaf
+read parchment
+# key press
+
+# key press
+
+drop parchment
+rub seeds
+# key press
+
+get seeds
+eat roll
+e
+d
+d
+sw
+# key press
+
+s
+get bottle
+n
+jump backwards
+# key press
+
+# key press
+
+w
+look in canoe
+get socks
+board canoe
+# key press
+
+swim
+# key press
+
+# key press
+
+w
+n
+nw
+w
+w
+put dynamite on floor
+drop seeds
+n
+search alley
+# key press
+
+hide
+# key press
+
+x body
+get card
+move body
+# key press
+
+get coin
+s
+w
+w
+se
+sell coin
+# key press
+
+nw
+w
+in
+insert coins
+# key press
+
+x slot
+# key press
+
+get coin
+pull thread
+# key press
+
+get thread
+out
+e
+s
+give thread
+# key press
+
+get scissors
+cut picture
+insert picture
+# key press
+
+# key press
+
+wear card
+n
+n
+u
+w
+talk to clerk
+dump
+# key press
+
+give coin
+# key press
+
+e
+d
+s
+e
+e
+ne
+n
+show permit
+# key press
+
+s
+sw
+w
+w
+n
+u
+w
+change permit
+# key press
+
+e
+d
+s
+e
+e
+get dynamite
+get seeds
+ne
+n
+show permit
+# key press
+
+drop permit
+e
+x dump
+get trowel
+put dynamite on ground
+w
+s
+sw
+e
+e
+se
+s
+e
+# key press
+
+swim
+# key press
+
+# key press
+
+dive
+dig
+get vase
+# key press
+
+swim
+# key press
+
+w
+n
+nw
+w
+w
+w
+n
+give vase
+# key press
+
+s
+e
+ne
+n
+extend antenna
+push button
+# key press
+
+drop detonator
+drop trowel
+e
+pour acid
+# key press
+
+get dart
+w
+s
+sw
+e
+e
+se
+s
+s
+s
+# added: one turn, so the 25% chance of a miss is not met
+look
+fire dart
+# key press
+
+drop dart
+# key press
+
+in
+give socks
+# key press
+
+give seeds
+# key press
+
+feel under table
+# key press
+
+get wad
+remove shoes
+# key press
+
+get shoes
+remove paper
+# key press
+
+out
+n
+n
+n
+nw
+w
+w
+w
+n
+give wad
+# key press
+
+s
+w
+nw
+give paper
+give mobilizer
+# key press
+

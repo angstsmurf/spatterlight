@@ -1,0 +1,181 @@
+# Alter-Earth (S. Baxter & S. Dawson), ZX Spectrum.
+# CASA 14, solution 23970 by Garry Francis (the minimal route, scores 100%).
+# key press: the loading screen of the .z80 (the .tzx has none and reads this as an empty command, harmlessly)
+
+in
+north
+in
+get weight
+wear weight
+open ottoman
+look
+get wetsuit
+wear wetsuit
+out
+north
+move stone
+get key
+east
+east
+east
+get spade
+south
+dig sand
+look
+get aqualung
+wear aqualung
+sw
+west
+in
+down
+flick switch
+look
+open cupboard
+look
+get torch
+up
+up
+get cassette
+down
+out
+east
+north
+in
+light torch
+look
+get mask
+wear mask
+out
+off torch
+south
+drop torch
+swim
+dive
+in
+unlock chest
+look
+get ingot
+out
+drop weight
+surface
+swim
+drop key
+drop mask
+drop aqualung
+drop wetsuit
+drop ingot
+east
+get torch
+north
+north
+get canvas
+west
+west
+dig
+look
+drop spade
+open box
+look
+get tubing
+ne
+assemble hanglider
+look
+get hanglider
+launch hanglider
+down
+land
+drop hanglider
+nw
+untie rope
+get rope
+north
+tie rope
+absail [sic]
+north
+get wellies
+in
+wear wellies
+move picture
+in
+insert cassette
+examine screen
+# key press after "examine screen"
+
+up
+south
+south
+south
+east
+east
+get bar
+west
+west
+north
+north
+drop wellies
+drop torch
+drop bar
+ne
+get jackhammer
+sw
+get torch
+get bar
+north
+get paper
+south
+in
+down
+north
+west
+open safe
+look
+drop paper
+get dice
+east
+south
+south
+drill
+drop jackhammer
+in
+light torch
+look
+south
+east
+east
+south
+open trapdoor
+up
+get orb
+out
+south
+south
+west
+get ingot
+in
+up
+insert orb
+insert ingot
+insert bar
+insert dice
+press red
+north
+east
+south
+get axe
+east
+north
+press blue
+south
+press green
+north
+north
+press white
+in
+throw axe
+search professor
+look
+get passcard
+insert passcard
+close valve
+# key press: the closing "Press any key", then the score
+

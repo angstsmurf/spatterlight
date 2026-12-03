@@ -1,0 +1,221 @@
+# The Time Lords Amulet - after CASA solution 6933 (Dorothy Millard, C64 version)
+# the first empty line is the title page key press; the other one is the pause after "read book"
+# destinations of "rub amulet"/"strike staff" are random (fixed RNG): runs of "look" only take turns
+# so that the wanted period comes up; each period is visited when its items are at hand, so the order
+# differs from the solution. Departures: "strike staff" in the meadow is typed at the lake shore;
+# club and book are dropped in the dome (carrying limit); "get amulet" in the last dome, which the
+# solution omits (without it "enter door" kills you).
+
+get rod
+drop rod
+get amulet
+clean amulet
+look
+look
+east
+get staff
+examine staff
+west
+west
+examine humanoids
+north
+south
+east
+look
+west
+strike staff
+get garlic
+examine garlic
+get book
+read book
+north
+west
+get rope
+south
+west
+south
+get jar
+examine jar
+south
+examine frenchman
+kiss frenchman
+feed garlic
+south
+east
+north
+north
+get key
+get ladder
+south
+south
+south
+enter barn
+move straw
+get amulet
+rub amulet
+look
+look
+i
+rub amulet
+rub amulet
+north
+get club
+west
+south
+south
+east
+north
+south
+south
+read book
+tie rope
+tie jar
+capture monkey
+get monkey
+get monkey
+east
+east
+attack beast
+north
+move rock
+move rock
+get stone
+south
+west
+get amulet
+rub amulet
+look
+look
+i
+north
+west
+south
+west
+south
+south
+south
+east
+south
+enter barn
+look
+rub amulet
+east
+up
+west
+west
+south
+west
+south
+east
+examine sword
+west
+down
+north
+open chest
+unlock chest
+drop key
+get amulet
+look
+look
+rub amulet
+south
+east
+attack centipede
+attack centipede
+climb ladder
+jump down
+climb ladder
+jump down
+north
+west
+east
+get lifestone
+west
+use ladder
+south
+east
+east
+east
+south
+south
+south
+get amulet
+look
+look
+look
+look
+look
+rub amulet
+rub amulet
+south
+examine robot
+turn off
+east
+south
+south
+release monkey
+drop club
+drop book
+get rope
+get glass
+north
+north
+west
+west
+unlock door
+south
+east
+north
+drop glass
+get amulet
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+rub amulet
+look
+look
+east
+west
+examine humanoids
+attack humanoids
+sorry
+north
+pat creature
+get seal
+south
+west
+throw rope
+enter boat
+north
+west
+up
+enter tower
+up
+read book
+
+east
+drop rope
+east
+strike staff
+look
+look
+south
+south
+use ladder
+up
+enter dome
+get amulet
+i
+enter door

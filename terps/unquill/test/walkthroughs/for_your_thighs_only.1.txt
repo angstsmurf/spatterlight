@@ -1,0 +1,161 @@
+# For Your Thighs Only (Zodiac Software), part 1 - CASA solution 9502 by Dorothy Millard
+# games/solutions/casa/212_For_Your_Thighs_Only/Solution_9502_For_Your_Thighs_Only.txt
+# blank lines are key presses
+
+
+get butter
+close door
+# wait until the henchman breaks in (18th turn after closing the door)
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+tie rope
+to taps
+climb out
+d
+
+
+examine earth
+in
+examine cabinet
+open door
+look
+read paper
+
+get scotch
+examine dog
+look
+get fleas
+razortooth
+ask
+
+n
+open bin
+look
+
+get skin
+examine sink
+look
+get dishes
+examine drawer
+s
+
+w
+in
+
+
+give dishes
+
+
+examine mole
+out
+u
+examine beggar
+e
+
+
+
+w
+open drawers
+
+look
+get coin
+get note
+get teasmade
+examine teasmade
+e
+d
+e
+n
+
+say gobbling
+examine drawer
+in
+
+
+say thunderball
+
+
+get pill
+get revolver
+out
+s
+w
+
+u
+shoot beggar
+beggar
+search
+
+
+look
+get card
+d
+
+in
+eat pill
+
+get mole
+out
+
+e
+out
+
+
+enter mole
+
+examine controls
+press button
+
+
+
+enter door
+
+enter office
+
+
+
+out
+
+
+e
+s
+n
+n
+insert card
+
+
+
+
+
+
+
+w
+
+s
+s
+insert card
+
+stand on pad
+
+examine panel
+push button
+# part 1 ends in the car: this saves the position for part 2
+
+go car

@@ -1,0 +1,274 @@
+# In Search of the Lost Valley (Mega-Soft). Solution: CASA
+# 829_In_Search_of_the_Lost_Valley, Solution_1142_In_Search.txt (Terri Sheehan).
+# Blank lines are key presses (title and messages).
+# Departure: the solution is one N short on the way back with the pearl.
+# key press (title / pause)
+
+
+
+
+i
+take wand
+examine wand
+s
+w
+take ruby
+n
+e
+enter
+examine chest
+drop ruby
+e
+take saphire
+n
+w
+drop saphire
+e
+e
+take shoes
+examine shoes
+wear shoes
+s
+e
+w
+down
+e
+n
+s
+take john
+e
+w
+take ring
+examine ring
+wear ring
+up
+drop john
+w
+s
+e
+e
+s
+w
+take emerald
+n
+e
+s
+s
+e
+s
+e
+rub ring
+wave wand
+drop wand
+cross bridge
+take paper
+read paper
+take pravda
+cross bridge
+w
+n
+w
+w
+s
+e
+take vodka
+rub ring
+s
+e
+s
+w
+w
+w
+w
+n
+n
+n
+n
+w
+n
+n
+e
+e
+enter
+drop emerald
+e
+e
+s
+up
+e
+s
+e
+take platinum
+s
+w
+down
+e
+w
+drop platinum
+w
+s
+e
+e
+s
+s
+w
+s
+w
+take pearl
+e
+e
+s
+e
+s
+w
+w
+w
+w
+n
+n
+n
+n
+w
+n
+n
+e
+e
+enter
+drop pearl
+w
+s
+e
+e
+s
+s
+w
+s
+e
+s
+e
+s
+w
+w
+w
+take coin
+e
+s
+w
+s
+w
+n
+n
+n
+e
+n
+w
+n
+n
+e
+e
+enter
+drop coin
+w
+s
+e
+e
+s
+s
+w
+s
+e
+s
+e
+s
+e
+s
+take diamond
+n
+w
+w
+w
+w
+w
+n
+n
+n
+n
+w
+n
+n
+e
+e
+enter
+drop diamond
+w
+s
+e
+e
+s
+s
+w
+s
+e
+s
+e
+s
+w
+w
+s
+w
+s
+w
+n
+n
+take silver
+n
+e
+n
+w
+n
+n
+e
+e
+enter
+drop silver
+w
+s
+e
+e
+s
+s
+w
+s
+e
+s
+e
+s
+w
+w
+w
+w
+n
+n
+n
+n
+w
+n
+take onyx
+n
+e
+e
+enter
+drop onyx
+rub ring
+take chest
+# key press (title / pause)
+
+s
+s
+e
+s
+s
+say byte
+# key press (title / pause)
+
+

@@ -1,0 +1,266 @@
+# Faulty Towers (Harbour Soft) - CASA solution 271 by Christian Swoboda
+# games/solutions/casa/200_Faulty_Towers/Solution_271_Faulty_Towers.txt
+# title picture and instruction pages: four key presses
+
+
+
+
+ring bell
+examine
+n
+insult sybil
+insult sybil
+l2r45l17
+get money
+get keys
+s
+e
+e
+hit manuel
+n
+e
+get cheese
+w
+s
+hit manuel
+e
+s
+drop cheese
+n
+w
+s
+w
+n
+n
+n
+e
+e
+get car
+w
+w
+w
+w
+w
+s
+s
+s
+s
+drop car
+s
+get food
+n
+get car
+n
+n
+n
+n
+e
+e
+e
+drop car
+s
+s
+e
+s
+drop food
+open biscuit
+get rat
+n
+get knife
+e
+sharpen knife
+s
+drop rat
+s
+s
+e
+get ladder
+w
+w
+w
+w
+w
+n
+n
+drop ladder
+cut rope
+# the solution's DROP SHARP KNIFE
+drop sharp
+s
+s
+e
+e
+e
+n
+w
+stop major
+w
+n
+e
+u
+u
+e
+n
+get step
+s
+w
+drop step
+n
+w
+n
+w
+open cabinet
+get asprin
+swallow asprin
+e
+s
+e
+s
+e
+n
+d
+n
+get torch
+s
+u
+s
+s
+get board
+n
+w
+u
+turn on torch
+e
+drop board
+s
+get pigeon
+w
+w
+drop rope
+d
+e
+e
+n
+n
+drop pigeon
+# try to score while waiting for the health inspector
+n
+w
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+s
+w
+n
+get inspector
+e
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+hit manuel
+n
+e
+look
+look
+w
+s
+s
+w
+u
+u
+u
+e
+s
+w
+w
+d
+e
+e
+n
+n
+n
+w
+s
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+w
+u
+u
+n
+n
+get cases
+s
+s
+e
+n
+d
+s
+w
+n
+drop cases
+# wait until turn 255
+look
+look
+look
+look

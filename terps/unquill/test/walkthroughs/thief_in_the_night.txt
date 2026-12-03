@@ -1,0 +1,96 @@
+# A Thief in the Night (Westy Productions). From the CASA solution 766 by
+# Blood.
+# Blank lines are key presses: the title page, after CUT GLASS, EXAMINE CAN,
+# PUT BROOM IN GRATE and CUT BARS, and four pages of the ending.
+# The solution's commands are used as written; the parser reads ATTACH GUM
+# TO BROOM as GUM BROOM and PUT BROOM IN GRATE as BROOM GRATE.
+
+north
+enter
+examine caretaker
+get ring
+wear ring
+exit
+east
+examine bucket
+get saw
+east
+east
+cut glass
+
+enter
+get rod
+exit
+north
+east
+east
+east
+south
+south
+east
+get bible
+west
+south
+west
+west
+fish
+examine can
+
+drop rod
+get key
+east
+east
+north
+north
+north
+west
+north
+west
+west
+enter
+east
+examine vicar
+give bible
+west
+exit
+south
+east
+east
+attach gum to broom
+east
+south
+examine grate
+put broom in grate
+
+south
+enter shed
+drop jemmy
+get ladder
+exit
+north
+north
+west
+west
+west
+south
+south
+east
+east
+drop ladder
+up
+cut bars
+
+enter
+unlock safe
+get chalice
+lock safe
+exit
+down
+west
+south
+west
+meet boss
+
+
+
+

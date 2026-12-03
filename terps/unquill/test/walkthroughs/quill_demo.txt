@@ -1,0 +1,26 @@
+# The Quill demo "Dining" -- CASA solution 1483 (Terri Sheehan)
+inventory
+drop stick
+east
+south
+take apple
+west
+eat apple
+take key
+north
+drop key
+east
+take torch
+west
+light torch
+down
+drop torch
+up
+take key
+down
+unlock safe
+drop key
+take jewel
+up
+south
+east

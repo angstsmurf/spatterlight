@@ -1,0 +1,196 @@
+# Atlantis Adventure (M. & J. Gamble). From the CASA solution 6997, walkthrough by Dorothy Millard.
+# Keys: two key presses for the title and story pages, then the skill level (the
+# solution names none; ONE is easy).
+# BREAK COCONUT works 45% of the time, so it is repeated until it does.
+# Hunger: a cake from the pack is eaten whenever "your Hungry!" shows.
+
+
+# A third key press: the alternate tape eats the first line typed at the
+# skill prompt; the other files take it as an empty command.
+
+one
+inventory
+drop flask
+south
+south
+south
+south
+climb tree
+get coconut
+climb down
+break coconut
+break coconut
+break coconut
+get masterkey
+north
+in hut
+get oars
+get plank
+out hut
+north
+east
+use plank
+get axe
+north
+north
+# Added: the solution forgets to take the torch.
+get torch
+use match
+drop matches
+# Added: the dark cave is E S S S then D from the marsh, as on the way back later.
+east
+south
+south
+south
+down
+west
+# Hungry: eat a cake from the pack.
+open pack
+get cake
+eat cake
+close pack
+south
+east
+get spade
+west
+south
+east
+# Added: the pit is south of the large cavern.
+south
+down
+get key
+use spade
+drop spade
+south
+south
+south
+south
+down
+west
+south
+east
+push rock
+east
+east
+east
+west
+north
+north
+# Added: the bridge is E then N from the dusty plain.
+east
+north
+cross bridge
+north
+get boat
+use boat
+row north
+drop boat
+drop oars
+north
+west
+# Hungry: eat a cake from the pack.
+open pack
+get cake
+eat cake
+close pack
+push door
+open coffin
+use stick
+drop stick
+get necklace
+wear necklace
+south
+east
+south
+east
+north
+north
+north
+east
+south
+south
+south
+south
+get jewels
+north
+unlock gate
+east
+get butte
+east
+get robe
+wear robe
+north
+open chest
+get crown
+wear crown
+east
+east
+get ring
+wear ring
+south
+open door
+break door
+# Hungry: eat a cake from the pack.
+open pack
+get cake
+eat cake
+close pack
+get fruit
+south
+south
+open door
+open sesame
+get gold
+up
+north
+east
+south
+get sword
+north
+west
+north
+north
+west
+west
+west
+south
+south
+south
+up
+south
+up
+south
+down
+south
+south
+# Removed a south: the church is E E from the small courtyard.
+east
+east
+get chalice
+east
+east
+# Added: the entrance hall is E N N N from the graveyard.
+east
+north
+north
+north
+# Hungry: eat a cake from the pack.
+# Hands full: eat carried food instead of a cake.
+eat butter
+north
+get cheese
+north
+# Added: USE KEY (from the pit) opens the large wooden door.
+use key
+north
+north
+west
+north
+open locker
+use axe
+# Added: hands are full here; the axe is no longer needed.
+drop axe
+get sail
+go onboard
+# Added: the solution stops on board; CAST OFF with the sail sails home.
+cast off

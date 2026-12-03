@@ -1,0 +1,299 @@
+# Custerd's Quest (Craig Davies / Alpha Omega, 1986). CASA solution 15558 (game 117).
+# For CUSTERD.Z80 and the r1 tape; the Alternate tape has its own script.
+# Not all key waits print a prompt: each empty line marked "key press" answers one.
+# Start-up runs ANYKEY then DESC: two key presses.
+
+
+e
+s
+d
+w
+examine trough
+# key press after "examine trough"
+
+take key
+e
+e
+kick panel
+tap panel
+# key press after "tap panel"
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# key press after "wait"
+
+light lamp
+e
+e
+take treasure
+w
+w
+u
+# W and U back to the top of the stairs (the solution leaves them out)
+w
+u
+n
+w
+w
+unlock chest
+# key press after "unlock chest"
+
+examine chest
+# key press after "examine chest"
+
+take coin
+take armour
+wear armour
+e
+e
+s
+d
+n
+e
+turn windlass
+w
+n
+# key press after "n"
+
+# key press after ""
+
+# key press after ""
+
+throw coin
+# key press after "throw coin"
+
+# key press after ""
+
+e
+climb tree
+examine nest
+# key press after "examine nest"
+
+take orb
+d
+w
+n
+n
+n
+w
+w
+w
+w
+wait
+# key press after "wait"
+
+take mud
+e
+e
+e
+e
+n
+in
+drink beer
+u
+e
+open door
+in
+open wardrobe
+in
+s
+s
+# key press after "s"
+
+# key press after ""
+
+# key press after ""
+
+take box
+n
+n
+out
+out
+w
+d
+out
+w
+w
+open gate
+w
+ring bell
+# key press after "ring bell"
+
+open cupboard
+take axe
+n
+look under bed
+# key press after "look under bed"
+
+take cake
+s
+e
+e
+e
+e
+n
+in
+take bottle
+out
+s
+s
+s
+w
+w
+w
+w
+n
+# DRINK LIQUID: the game does not drink a bottle
+drink liquid
+# key press after "drink liquid"
+
+take box
+d
+# key press after "d"
+
+n
+e
+n
+e
+ne
+# the solution's way out of the warren (SW, W, S, W, S) does not work
+# here; W, NE leads back to the entrance
+# key press after "ne"
+
+# key press after ""
+
+w
+ne
+u
+drop watch
+take cake
+eat cake
+# key press after "eat cake"
+
+# key press after ""
+
+# key press after ""
+
+take watch
+take armour
+wear armour
+take treasure
+take orb
+take axe
+take mud
+s
+e
+e
+e
+e
+n
+n
+n
+n
+n
+n
+n
+throw mud
+# key press after "throw mud"
+
+n
+n
+n
+n
+n
+# key press after "n"
+
+# key press after ""
+
+# key press after ""
+
+a
+e
+u
+pull
+# key press after "pull"
+
+e
+n
+give treasure
+# the Dungeon Mister calls you back after thirteen turns; the hunger and
+# starvation messages are a joke and do not kill
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# key press after "wait"
+
+wait
+wait
+wait
+wait
+# key press after "wait"
+
+# key press after ""
+
+b
+examine princess
+unchain princess
+# key press after "unchain princess"
+
+get photo
+examine photo
+# three turns until the wizard calls you back
+wait
+wait
+wait
+# key press after "wait"
+
+# key press after ""
+
+c
+take rod
+wave rod
+# key press after "wave rod"
+
+cross bridge
+give watch
+# key press after "give watch"
+
+# key press after ""
+
+# key press after ""
+
+in
+u
+u
+# key press after "u"
+
+throw bomb
+# key press after "throw bomb"
+
+# key press after ""
+
+throw axe
+# key press after "throw axe"
+
+drop photo
+# three turns until the King appears, then key presses for his speech,
+# the congratulations and the score
+# key press after "drop photo"
+
+wait
+wait
+wait
+
+
+

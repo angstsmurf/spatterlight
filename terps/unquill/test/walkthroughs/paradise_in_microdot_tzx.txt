@@ -1,0 +1,261 @@
+# Paradise in Microdot -- CASA solution 7199 (Dorothy Millard)
+# three keys through the title pages (one fewer than the .TAP release)
+
+
+
+e
+get gloves
+wear gloves
+e
+get film
+w
+w
+s
+e
+e
+get pie
+w
+s
+put film
+run film
+n
+w
+w
+n
+ask riddle snake
+mans
+get handshake
+s
+w
+open door
+say smorgasboard
+u
+n
+examine telescope
+s
+w
+ask riddle snake
+114
+get helmet
+wear helmet
+e
+e
+press hand
+n
+s
+e
+throw pie
+get card
+w
+w
+drop handshake
+w
+d
+s
+e
+wait
+turn tap
+get glue
+ask riddle snake
+my mind
+e
+n
+n
+n
+w
+get dollar
+s
+buy potion
+n
+w
+w
+ask riddle snake
+death
+e
+e
+e
+s
+s
+s
+s
+s
+swim
+e
+ask riddle snake
+last resort
+get key
+w
+w
+s
+s
+get cassette
+n
+e
+w
+n
+e
+n
+w
+u
+ask riddle snake
+night
+get salt
+d
+w
+open closet
+drop key
+get skeleton
+e
+e
+n
+n
+drop skeleton
+drop salt
+n
+n
+n
+e
+w
+w
+n
+s
+eat room
+get hifi
+put cassette
+run cassette
+e
+s
+s
+s
+drop hifi
+n
+e
+examine poster
+buy ticket
+w
+s
+u
+u
+give ticket
+dance
+n
+get bottle
+s
+w
+d
+d
+# pace between the dissolving room and the cultural centre until the tramp turns up
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+get coin
+# the depths are below the dissolving room
+n
+d
+w
+s
+ask riddle snake
+smoking
+get matches
+w
+n
+put coin
+get photograph
+stick photograph
+remove gloves
+drop gloves
+s
+e
+n
+e
+u
+get salt
+get hifi
+d
+n
+throw salt
+s
+u
+get skeleton
+d
+n
+n
+drink bottle
+n
+light match
+n
+play hifi
+n
+show id
+n
+give skeleton
+# keys through the ending
+
+
+

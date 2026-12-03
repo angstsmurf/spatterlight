@@ -1,0 +1,249 @@
+# Quest for the Holy Something (Craig Davies) part 1
+# CASA solution 3303/7874 (Terri Sheehan). Empty lines are key presses.
+# Departures: one extra north from the start; wait counts for witch and train; sav made for part 2.
+# Variant for the "Quest For..." and "Alternate" tapes: one extra key press at the title.
+
+
+i
+read note
+n
+n
+n
+n
+n
+w
+w
+w
+n
+take sandwiches
+n
+n
+n
+examine crack
+
+take rope
+take sword
+s
+s
+s
+s
+w
+tie rope
+
+d
+
+e
+take ball
+examine ball
+w
+u
+
+untie rope
+
+e
+e
+e
+e
+n
+e
+e
+e
+s
+s
+e
+e
+s
+s
+d
+dig sand
+
+take package
+examine package
+u
+n
+n
+e
+e
+s
+
+e
+d
+take coins
+u
+drop coins
+
+take lamp
+take keys
+w
+s
+s
+s
+open grate
+unlock grate
+
+d
+light lamp
+w
+take cage
+examine cage
+w
+w
+w
+catch bird
+e
+e
+examine wall
+
+take rod
+w
+w
+w
+d
+w
+help
+throw rope
+
+swing across
+take diamonds
+swing across
+pull rope
+e
+s
+take nugget
+n
+n
+release bird
+
+w
+examine machine
+n
+take penny
+s
+insert penny
+
+take pie
+examine pie
+e
+n
+take silver
+read notice
+s
+s
+u
+e
+e
+e
+xxxx
+i
+drop nugget
+
+drop silver
+
+drop diamonds
+
+drop rod
+drop cage
+drop sandwiches
+extinguish lamp
+drop lamp
+i
+drop rope
+w
+n
+e
+s
+take spanner
+n
+e
+e
+pull cord
+
+take raft
+help
+drop raft
+
+climb raft
+
+e
+pull web
+ne
+
+pull web
+e
+
+pull web
+w
+pull web
+n
+open door
+say please
+
+e
+examine skeleton
+
+take dagger
+w
+say please
+
+w
+w
+w
+s
+e
+examine dagger
+drop dagger
+
+drop keys
+take bottle
+take sandwiches
+take rope
+w
+n
+w
+w
+w
+w
+s
+s
+s
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+take ticket
+n
+n
+n
+n
+n
+w
+w
+w
+n
+e
+e
+
+wait
+wait
+wait
+wait
+wait
+wait
+go train
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+leave train
+y
+

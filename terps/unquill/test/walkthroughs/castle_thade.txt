@@ -1,0 +1,246 @@
+# Castle Thade (Spectrum Adventure Exchange Club). From the CASA solution 1496 (Terri Sheehan).
+# Two key presses for the title page.
+
+
+inventory
+# The solution's bonus TURN STONE is left out: it adds 211 to the one-byte score, which wraps the final 125 round to 80.
+take stone
+n
+take pod
+s
+s
+push boulder
+push boulder
+push boulder
+enter cave
+take torch
+n
+n
+e
+follow track
+break chest
+take skull
+take flint
+take rope
+drop stone
+take stick
+follow track
+w
+s
+light torch
+enter cave
+down
+e
+# The solution's W, N here were lost inside an unclosed bracket.
+w
+n
+crawl altar
+cut web
+s
+e
+drink water
+w
+n
+take silk
+s
+w
+fill holes
+take hedron
+e
+n
+turn holder
+down
+w
+w
+n
+n
+w
+w
+w
+s
+s
+s
+e
+s
+s
+examine oak
+s
+inventory
+n
+n
+n
+w
+n
+n
+n
+e
+e
+e
+s
+s
+e
+e
+up
+s
+s
+open door
+melt wax
+take cross
+n
+w
+n
+drop stick
+n
+throw cross
+n
+take berries
+off torch
+n
+w
+take nails
+e
+n
+e
+feed wolf
+examine wolf
+take key
+w
+s
+w
+s
+throw pod
+s
+examine carefully
+examine carefully
+n
+n
+drop bronze key
+drop torch
+drop flint
+drop golden key
+n
+cross bridge
+n
+take axe
+chop logs
+look
+take planks
+s
+s
+fix bridge
+drop axe
+n
+wait
+offer skull
+inventory
+take bottle
+fill bottle
+s
+cross bridge
+s
+take spade
+take torch
+take flint
+take golden key
+e
+e
+e
+enter tent
+read diary
+wait
+w
+w
+examine stall
+sell ring
+e
+buy sword
+w
+n
+w
+cut grass
+n
+n
+w
+w
+w
+examine cave
+e
+e
+e
+s
+s
+drop bottle
+wait
+light torch
+down
+take bottle
+e
+n
+shake column
+examine cylinder
+take cylinder
+n
+examine room
+dig hole
+examine hole
+drop spade
+take wand
+s
+wave wand
+take scroll
+s
+w
+up
+e
+s
+w
+off torch
+s
+fill bottle
+s
+fill font
+take book
+say prayer
+look
+fill bottle
+n
+n
+hide in hay
+look
+open door
+kill guard
+examine guard
+take uniform
+wear uniform
+take bunch keys
+open door
+close door
+w
+examine panel
+examine flowers
+press petal
+light torch
+w
+n
+throw water
+look
+s
+s
+e
+stop guard
+open door
+e
+examine box
+pull wire
+open box
+take rod
+w
+w
+n
+n
+fit rod
+n
+read scroll
+# The paper is written in the game's own runic letters.
+read paper
+score

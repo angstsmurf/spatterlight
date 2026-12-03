@@ -1,0 +1,127 @@
+# The Wizard's Scrolls -- CASA solution 905 (I. Delafield)
+# Empty lines are key presses. Departures: RUB LAMP and RUB IDOL after taking them
+# (taking alone does not transport); the solution stops at GET TERTIUS SCROLL, which wins.
+
+
+d
+w
+get key
+w
+n
+u
+e
+get ring
+d
+n
+n
+unlock door
+open door
+w
+n
+n
+examine fire
+drop key
+n
+get dagger
+get bracelet
+n
+e
+e
+w
+w
+w
+s
+s
+s
+e
+s
+e
+get wine
+s
+s
+e
+n
+drop ring
+wear bracelet
+open cupboard
+drop bracelet
+get ring
+s
+s
+s
+examine tapestry
+u
+get lamp
+rub lamp
+e
+e
+get diamond
+n
+w
+w
+drop lamp
+get idol
+rub idol
+e
+e
+n
+n
+n
+w
+w
+s
+w
+w
+drink wine
+get medallion
+n
+e
+e
+e
+e
+s
+s
+w
+s
+w
+w
+n
+w
+n
+n
+get key
+get key
+open door
+w
+d
+pull chain
+u
+get dios scroll
+e
+s
+s
+e
+s
+s
+w
+dig
+wear ring
+open trapdoor
+get monus scroll
+e
+n
+e
+s
+s
+e
+n
+drop key
+get quadron scroll
+s
+s
+w
+d
+dig
+cut glass
+drop diamond
+get tertius scroll

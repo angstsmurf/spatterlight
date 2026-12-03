@@ -1,0 +1,413 @@
+# A Harvesting Moon (GI Games / 8th Day). From the CASA solution 340, typed by Vaxalon (1994).
+# Key press after the opening picture.
+
+n
+get skin
+e
+drop skin
+u
+take hat
+wear hat
+d
+w
+s
+s
+d
+pull 50
+pull 50
+pull 50
+u
+n
+buy ticket
+# Picking up the bones starts a storm timer: lightning can only hit the
+# sword on the flagpole while it runs (flag 7 from 70 down to 20), and the
+# solution's order takes too many turns. So the coach, the rope, the shield
+# and the spanner come first, and are left in the corridor by the sword room.
+s
+e
+e
+ne
+# (the coach park is south of the fields)
+s
+e
+bang coach
+bang coach
+bang coach
+sw
+press button
+
+take sandals
+wear sandals
+out
+ne
+w
+w
+w
+n
+w
+u
+w
+
+open blue
+
+s
+press green
+n
+open red
+examine man
+w
+open brown
+get rope
+w
+s
+press blue
+n
+e
+n
+tie rope
+d
+swing
+swing
+swing
+
+get shield
+u
+untie rope
+s
+w
+throw rope
+u
+take spanner
+d
+pull rope
+e
+e
+s
+s
+e
+drop rope
+drop spanner
+drop shield
+# Back to the picture hall by the lift, and down to the bones.
+w
+n
+n
+w
+w
+s
+press white
+n
+e
+open green
+
+turn on
+d
+
+e
+get bones
+
+w
+u
+open door
+e
+d
+e
+s
+s
+e
+ne
+n
+n
+drop bones
+
+take dolly
+s
+s
+s
+e
+search bins
+take oil
+w
+w
+w
+n
+w
+u
+w
+
+open blue
+
+s
+press blue
+n
+e
+e
+s
+s
+e
+oil door
+open door
+
+take sword
+drop ticket
+drop dolly
+drop oil
+s
+w
+n
+n
+e
+n
+u
+wave sword
+d
+s
+w
+s
+s
+e
+take rope
+take spanner
+take shield
+open door
+
+take ticket
+take dolly
+u
+u
+u
+u
+u
+u
+u
+undo bolts
+n
+tie rope
+d
+swing
+swing
+swing
+swing
+swing
+
+w
+s
+s
+attack gargoyle
+attack gargoyle
+attack gargoyle
+attack gargoyle
+n
+u
+s
+d
+d
+d
+d
+d
+d
+d
+s
+w
+n
+search masonry
+take sphere
+examine sphere
+
+say satan
+
+take sphere
+examine sphere
+e
+n
+n
+look eyes
+s
+s
+e
+se
+s
+s
+s
+e
+se
+se
+s
+# One more S than the solution: from the pavilion through the mist.
+s
+e
+n
+take mistletoe
+s
+w
+n
+n
+# In the maze: FOLLOW VOICE only works on the turn after "You hear raised voices";
+# the voices come at random, so it is repeated until the fifth success leads out.
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+follow voice
+
+ne
+n
+n
+e
+n
+n
+jump
+
+w
+get mirror
+e
+n
+u
+take cloak
+wear cloak
+examine mirror
+
+# The dark wind sets you down west of the path (room 83 in the database),
+# not where the solution's E E SE N W W N N W U W starts; this is the way
+# from there to the picture hall.
+se
+w
+n
+w
+u
+w
+
+open green
+
+d
+e
+se
+squeeze sphere
+s
+get hair
+n
+nw
+w
+u
+open door
+open blue
+
+s
+press green
+n
+sw
+s
+e
+take walnut
+e
+n
+ne
+s
+press blue
+n
+e
+e
+s
+s
+e
+d
+w
+n
+e
+n
+n
+squeeze sphere
+u
+get cross
+d
+s
+s
+w
+s
+e
+u
+w
+n
+n
+w
+n
+n
+e
+d
+in
+
+get tear
+squeeze sphere
+out
+u
+w
+s
+s
+w
+s
+press white
+n
+e
+open green
+
+d
+e
+e
+e
+e
+# The solution also drops the sandals and the hat. They are worn, and here
+# dropping a worn object lowers the carried count (flag 1) as if it had been
+# carried, so the door below wants exactly five carried objects and refuses.
+# They are kept on instead.
+drop sword
+drop ticket
+drop spanner
+drop sphere
+drop mirror
+n
+
+w
+se

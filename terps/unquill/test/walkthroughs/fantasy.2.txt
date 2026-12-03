@@ -1,0 +1,125 @@
+# The Fantasy, part 2 - CASA 2810, solution 8253 (Dorothy Millard, Spectrum version)
+# First line is a key press on the title screen, then the code word from part 1.
+# Departures: none in the commands. Empty lines are key presses (pop-up eye, golden
+# apple, Tenti Head's two speeches and the trade, Anteus, swatting the fly, shooting
+# the werewolf, spell 1503 and the three closing screens).
+
+mystical
+e
+inventory
+examine amulet
+examine wine
+drink wine
+get bullet
+examine bullet
+forward
+examine bat
+get goblet
+examine goblet
+forward
+examine corpses
+
+get eye
+examine eye
+forward
+get net
+examine net
+back
+back
+catch bat
+forward
+forward
+forward
+get appel
+examine appel
+eat appel
+
+get apple
+examine apple
+forward
+forward
+catch fly
+forward
+get milk
+examine milk
+drink milk
+forward
+
+
+yes
+
+get book
+read book
+23
+456
+1055
+forward
+examine coffin
+forward
+forward
+say hello
+
+examine anteus
+read paper
+forward
+drop net
+get swat
+examine swat
+swat fly
+
+drop swat
+get fly
+get fruit
+examine fruit
+eat fruit
+get pistol
+examine pistol
+back
+back
+back
+load pistol
+shoot wolf
+
+get heart
+examine heart
+forward
+forward
+forward
+forward
+get pills
+eat pill
+back
+back
+back
+drop fly
+drop wing
+drop heart
+drop eye
+back
+back
+back
+back
+back
+back
+back
+back
+get corpse
+forward
+forward
+forward
+forward
+forward
+forward
+forward
+drop corpse
+cast spell
+50
+cast spell
+1503
+
+over hear
+cast spell
+5542
+
+
+

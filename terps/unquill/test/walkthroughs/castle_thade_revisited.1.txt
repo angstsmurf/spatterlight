@@ -1,0 +1,129 @@
+# Castle Thade Revisited, part 1 (Global Games). From the CASA solution
+# 7054, walk through with Dorothy Millard (Spectrum version).
+# Key presses: three, at the title page and the introduction.
+
+
+
+north
+get pod
+examine pod
+south
+east
+east
+get letter
+read letter
+drop letter
+north
+east
+pray
+look
+east
+follow track
+east
+east
+throw pod
+get rope
+examine rope
+north
+west
+get skull
+examine skull
+south
+west
+follow track
+west
+south
+east
+examine well
+tie rope
+lower rope
+west
+north
+east
+follow track
+east
+east
+north
+in
+# key press after Basil shows you to your room
+
+west
+down
+south
+examine dust
+north
+up
+east
+examine mattress
+pull spring
+pull spring
+pull spring
+get flint
+examine flint
+west
+down
+west
+south
+get straw
+east
+examine forge
+blow bellows
+light straw
+south
+get bar
+north
+west
+west
+west
+follow track
+west
+south
+read sign
+examine boulder
+roll boulder
+in
+get torch
+examine torch
+light torch
+down
+south
+examine altar
+crawl altar
+cut web
+get web
+north
+west
+drink water
+east
+east
+examine pedestal
+block holes
+get crystal
+examine crystal
+west
+south
+examine holders
+turn holders
+down
+examine wall
+open door
+# key press during the High Priest's speech
+
+examine phial
+north
+up
+# the solution leaves out one NORTH: dome hall to circular room to store room
+north
+north
+examine urn
+drop phial
+get cross
+examine cross
+south
+east
+south
+drop bar
+south
+examine slime
+throw cross
+south

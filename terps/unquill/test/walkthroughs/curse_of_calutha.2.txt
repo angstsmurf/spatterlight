@@ -1,0 +1,551 @@
+# The Curse of Calutha, part 2 (Laurence Creighton / Zenobi, 1991). CASA solution 1264 (game 925), by Terri Sheehan.
+# Part 2 starts from the password part 1 gives.
+# Key press for the title picture of the .z80; the .sna and tape answer "Huh?".
+
+rigor mortis
+# Not all key waits print a prompt: each empty line below marked "key press"
+# answers one.
+w
+examine hole
+in hole
+e
+n
+examine ashes
+# key press after "examine ashes"
+
+take tinderbox
+read writing
+n
+examine garden
+# key press after "examine garden"
+
+examine grass
+search grass
+examine chest
+examine tree
+climb tree
+wait
+pick leaf
+examine leaf
+take chest
+w
+n
+drop all
+take spade
+examine brazier
+examine tar
+take tar
+s
+e
+s
+in cabin
+examine cabin
+search cabin
+take sweets
+out
+dig
+take spoon
+n
+w
+n
+drop all
+s
+help
+e
+up
+examine hole
+n
+examine trash
+search trash
+examine swing
+climb post
+s
+down
+w
+n
+take chest
+s
+e
+up
+n
+drop chest
+stand on chest
+search trash
+take tin
+jump
+empty tin
+remove red
+remove yellow
+take red
+take yellow
+s
+join chain
+# key press after "join chain"
+
+comee outee
+# key press after "comee outee"
+
+attach chain
+# key press after "attach chain"
+
+down chain
+examine boat
+take lid
+examine lid
+up chain
+down
+w
+n
+take tinderbox
+light brazier
+# key press after "light brazier"
+
+drop tinderbox
+scrape tar
+# key press after "scrape tar"
+
+take tar
+put tar on brazier
+# key press after "put tar on brazier"
+
+take spoon
+fill tin
+s
+e
+up
+down chain
+apply tar
+# key press after "apply tar"
+
+drop all
+examine boat
+up chain
+n
+take chest
+s
+down chain
+drop chest
+up chain
+down
+w
+n
+take sweets
+take leaf
+take spade
+take tinderbox
+s
+e
+up
+down chain
+in boat
+# key press after "in boat"
+
+take shell
+examine shell
+listen
+e
+examine boy
+talk to boy
+give sweets
+# key press after "give sweets"
+
+take mask
+examine mask
+dig
+drop spade
+w
+drop all
+n
+n
+e
+examine guard
+talk to guard
+w
+s
+s
+take shell
+in boat
+# key press after "in boat"
+
+up chain
+down
+w
+n
+grind shell
+s
+e
+up
+down chain
+in boat
+# key press after "in boat"
+
+take leaf
+take tinderbox
+n
+n
+e
+give screwdriver
+# key press after "give screwdriver"
+
+e
+examine door
+examine cobbles
+lift cobbles
+# key press after "lift cobbles"
+
+take iron key
+unlock door
+onions
+# key press after "onions"
+
+in
+help
+apply leaf
+# key press after "apply leaf"
+
+e
+examine wizard
+talk to wizard
+s
+examine trapdoor
+take bucket
+nw
+out
+w
+w
+s
+s
+e
+empty bucket
+fill bucket
+empty bucket
+drop bucket
+take spade
+dig
+# key press after "dig"
+
+dig
+# key press after "dig"
+
+examine hand
+help
+w
+drop spade
+drop tinderbox
+in boat
+# key press after "in boat"
+
+drop all
+tie rope to ring
+in boat
+# key press after "in boat"
+
+untie rope
+take chest
+n
+n
+e
+e
+in
+e
+give chest
+# key press after "give chest"
+
+w
+out
+w
+w
+s
+s
+e
+porcupine
+# key press after "porcupine"
+
+take brass key
+w
+n
+n
+e
+e
+in
+up
+up
+w
+out
+examine ladder
+help
+in
+e
+e
+take fan
+examine bed
+examine matress
+take mattress
+w
+drop all
+e
+take mattress
+# key press after "take mattress"
+
+w
+w
+out
+throw mattress
+take ladder
+throw ladder
+in
+e
+down
+out
+n
+take ladder
+s
+in
+up
+drop ladder
+take brass key
+take fan
+up ladder
+examine trunk
+unlock trunk
+# key press after "unlock trunk"
+
+look in trunk
+# key press after "look in trunk"
+
+take bar
+examine bar
+wave fan
+# key press after "wave fan"
+
+examine wheel
+turn wheel
+down ladder
+down
+se
+down
+take crucible
+examine crucible
+up
+nw
+out
+w
+w
+s
+s
+take tinderbox
+n
+n
+e
+e
+in
+examine stairs
+in recess
+light oil
+take cloak
+examine cloak
+out
+extinguish oil
+out
+w
+w
+s
+s
+in boat
+# key press after "in boat"
+
+put crucible
+in boat
+# key press after "in boat"
+
+take mask
+in boat
+# key press after "in boat"
+
+up chain
+down
+w
+drop all
+e
+up
+down chain
+take crucible
+# the solution never picks the iron key up again; it was dropped here
+take iron key
+up chain
+down
+w
+take cloak
+wear cloak
+where cloak
+take fan
+take mask
+take tinderbox
+unlock gate
+drop iron key
+take bar
+s
+s
+s
+wave fan
+# key press after "wave fan"
+
+drop fan
+light oil
+down steps
+take boots
+examine boots
+up steps
+extinguish oil
+s
+w
+put crucible
+drop tinderbox
+drop boots
+# the solution takes the mask and the bar here later, but never leaves them here
+drop mask
+drop bar
+e
+n
+n
+n
+n
+drop all
+e
+up
+down chain
+in boat
+# key press after "in boat"
+
+n
+n
+e
+e
+in
+e
+ladder
+# key press after "ladder"
+
+w
+out
+w
+w
+s
+s
+in boat
+# key press after "in boat"
+
+up chain
+down
+w
+take cloak
+where cloak
+take ladder
+s
+s
+s
+s
+w
+drop ladder
+take boots
+take mask
+take crucible
+take tinderbox
+take bar
+up ladder
+# key press after "up ladder"
+
+help
+wear boots
+e
+# key press after "e"
+
+down
+ne
+examine door
+open door
+put bar
+# key press after "put bar"
+
+e
+se
+e
+examine ice
+w
+light oil
+e
+melt ice
+# key press after "melt ice"
+
+take golden key
+s
+extinguish oil
+n
+w
+nw
+ne
+examine cavern
+push button
+# key press after "push button"
+
+n
+e
+examine sack
+take sack
+s
+s
+wear mask
+se
+take hatpin
+e
+drop tinderbox
+remove mask
+examine door
+unlock door
+take tinderbox
+# key press after "take tinderbox"
+
+ne
+examine boulder
+sw
+empty sack
+drop mask
+take bones
+examine bones
+read letters
+drop bones
+muffins
+# key press after "muffins"
+
+give hatpin
+# key press after "give hatpin"
+
+examine hatpin
+lever boulder
+# key press after "lever boulder"
+
+take mask
+down steps
+light oil
+fill sack
+up steps
+extinguish oil
+sw
+wear mask
+w
+nw
+remove mask
+n
+w
+nw
+w
+sw
+up
+w
+down ladder
+# key press after "down ladder"
+
+e
+# key press after "e"
+
+s

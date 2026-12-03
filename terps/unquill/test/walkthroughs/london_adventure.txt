@@ -1,0 +1,254 @@
+# London Adventure (ZX). Solution: CASA 328, Solution 15270 (Dorothy Millard)
+# key press
+
+# key press
+
+look through
+w
+examine grass
+get tube
+examine tube
+cross park
+get radio
+open radio
+get batteries
+drop radio
+insert batteries
+cross park
+n
+board ship
+climb rigging
+d
+disembark
+n
+light torch
+enter tunnel
+n
+torch off
+climb crane
+turn handle
+get box
+open box
+examine box
+get rags
+examine rags
+get gun
+examine gun
+drop gun
+drop box
+get handle
+leave crane
+light torch
+enter tunnel
+s
+torch off
+nw
+fix handle
+turn handle
+cross bridge
+ne
+examine dust
+get note
+w
+w
+w
+sw
+s
+climb scaffolding
+lift tarpaulin
+d
+n
+enter shop
+light torch
+examine alcove
+get chair
+draw curtain
+go through curtain
+get book
+read book
+drop book
+drop chair
+climb chair
+open window
+go through window
+n
+e
+get gloves
+ne
+examine shops
+enter electrical shop
+buy batteries
+exchange batteries
+leave electrical shop
+s
+enter shop
+go through curtain
+examine pen
+push pen
+go through panel
+light torch
+look
+d
+open door
+examine door
+oil hinges
+drop rags
+push door
+go through door
+u
+torch off
+drop torch
+examine soldiers
+get respirator
+go through door
+se
+get stethoscope
+ne
+listen panel
+drop stethoscope
+enter lift
+get card
+examine card
+enter lift
+se
+n
+nw
+sw
+turn knob
+wear gloves
+go through door
+move picture
+turn left
+turn right
+turn right
+open safe
+look
+get envelope
+open envelope
+read card
+get invitation
+close safe
+hang picture
+leave house
+drop gloves
+w
+cross park
+examine stall
+read sign
+buy guide
+enter zoo
+ne
+e
+nw
+e
+sw
+w
+nw
+examine bus stop
+read timetable
+wait
+examine bus
+board bus
+go through arch
+enter hotel
+check in
+tip porter
+enter bathroom
+draw curtain
+fight maniac
+# note 1 of the solution: the fight puts us in hospital
+leave hospital
+ne
+enter hotel
+check in
+enter bathroom
+get knife
+wash knife
+leave bathroom
+leave room
+go through door
+sw
+e
+enter shop
+hire suit
+# departure: wear the suit first, or there is no room for the bow tie
+wear suit
+examine suit
+i
+wear bow tie
+leave shop
+w
+w
+board boat
+row boat
+leave boat
+s
+enter harrods
+examine counter
+buy chocolates
+examine chocolates
+leave harrods
+sw
+type help
+n
+enter albert hall
+go through door
+drop chocolates
+get theatre ticket
+go along path
+enter limousine
+leave party
+ne
+s
+sw
+read arrivals board
+d
+board train
+s
+join queue
+wait
+wait
+leave theatre
+drop theatre ticket
+s
+w
+w
+board boat
+row boat
+leave boat
+s
+sw
+type help
+n
+enter albert hall
+go through door
+go along path
+enter limousine
+leave party
+drop invitation
+get polo stick
+ne
+drop money
+drop suit
+drop bow tie
+open manhole
+down manhole
+wear gas mask
+go through pipe
+n
+e
+w
+search crevice
+get spade
+s
+dig debris
+drop spade
+cut string
+get newspaper
+read newspaper
+e
+e
+enter bank
+hook keys
+open security cage
+7548 3962

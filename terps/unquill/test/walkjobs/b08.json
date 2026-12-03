@@ -1,0 +1,183 @@
+[
+ {
+  "id": 372,
+  "slug": "moonscape_escape_from_the_mo",
+  "title": "Moonscape - Escape from the Moon",
+  "alts": [
+   "Moonscape - Escape from the Moon"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1273_Moonscape_Escape_From_the_Moon/Solution_1729_Moonscape.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0020684 Moonscape - Escape from the Moon/Moonscape - Escape From The Moon.tzx"
+  ]
+ },
+ {
+  "id": 377,
+  "slug": "moron",
+  "title": "Moron",
+  "alts": [
+   "Moron"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3139_Moron/Solution_7194_Moron.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "atlantis/MORON.TAP",
+   "atlantis/Moron Spaceship.tzx"
+  ]
+ },
+ {
+  "id": 379,
+  "slug": "motorcycle_crazy",
+  "title": "Motorcycle Crazy",
+  "alts": [
+   "Motorcycle Crazy"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3142_Motorcycle_Crazy/Solution_8337_Motorcycle_Rally.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006710 Motorcycle Crazy/CRAZMOTR.TAP",
+   "zxdb/0006710 Motorcycle Crazy/Motorcycle Crazy! - Alternate.tzx",
+   "zxdb/0006710 Motorcycle Crazy/Motorcycle Crazy!.tzx"
+  ]
+ },
+ {
+  "id": 381,
+  "slug": "murder",
+  "title": "Murder",
+  "alts": [
+   "Murder"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1182_Murder/Solution_1600_Murder.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "central/Murder (Central Solutions).tzx",
+   "central/Murder + Father of Darkness Side 1.tzx",
+   "central/Murder - Alternate (Central Solutions).tzx"
+  ]
+ },
+ {
+  "id": 382,
+  "slug": "murder_hunt",
+  "title": "Murder Hunt",
+  "alts": [
+   "Murder Hunt",
+   "Murphy's Murder Hunt"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1013_Murder_Hunt/Solution_1377_Murphys_Murder_Hunt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Craig D/MHUNT.SNA",
+   "central/Murder Hunt.tzx",
+   "central/Murphy's Murder Hunt - Alternate.tzx",
+   "central/Murphy's Murder Hunt.tzx"
+  ]
+ },
+ {
+  "id": 383,
+  "slug": "murder_hunt_2",
+  "title": "Murder Hunt 2",
+  "alts": [
+   "Murder Hunt 2"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/368_Murder_Hunt/Solution_512_Murder_Hunt_moonchild.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Craig D/MHUNTII.SNA"
+  ]
+ },
+ {
+  "id": 388,
+  "slug": "mysterious_fairground",
+  "title": "Mysterious Fairground",
+  "alts": [
+   "Mysterious Fairground"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3157_Mysterious_Fairground/Solution_10588_Fair_Ground.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010877 Mysterious Fairground/Mysterious Fairground - Alternate.tzx",
+   "zxdb/0010877 Mysterious Fairground/Mysterious Fairground.tzx"
+  ]
+ },
+ {
+  "id": 391,
+  "slug": "nemo_s_island",
+  "title": "Nemo's Island",
+  "alts": [
+   "Nemo's Island"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1154_Nemo_s_Island/Solution_1561_Nemos_Island.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0017431 Nemo_s Island/Nemo's Island.tzx"
+  ]
+ },
+ {
+  "id": 392,
+  "slug": "nessuna_notizia_dal_campo_ba",
+  "title": "Nessuna Notizia Dal Campo Base",
+  "alts": [
+   "Nessuna Notizia Dal Campo Base"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/5776_Clive_Sullivan_Nessuna_Notizia_dal_Campo_Base/Solution_12523_Nessuna_Notizia_dal_Campo_Base.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0027356 Nessuna Notizia Dal Campo Base/NessunaNotiziaDalCampoBase.z80"
+  ]
+ },
+ {
+  "id": 393,
+  "slug": "nigel_stevenson_la_legge_di_",
+  "title": "Nigel Stevenson: La Legge di Thorus",
+  "alts": [
+   "Nigel Stevenson: La Legge di Thorus"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/5844_Nigel_Stevenson_La_Legge_di_Thorus/Solution_11599_Legge_di_Thorus.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking05.pdf/page/n16/mode/1up",
+    "Viking n.5, solutions of Viking n.4"
+   ],
+   [
+    "RZX recording",
+    "https://www.rzxarchive.co.uk/n/nigelstevensonlaleggedithorus.rzx",
+    "RZX Archive, by Paul E. Collins (recorded with rollback); no video; listed at https://www.rzxarchive.co.uk/n.php#nigelstevensonlaleggedithorus"
+   ]
+  ],
+  "files": [
+   "zxdb/0027173 Nigel Stevenson_ La Legge di Thorus/NigelStevenson-LaLeggeDiThorus.tzx"
+  ]
+ }
+]

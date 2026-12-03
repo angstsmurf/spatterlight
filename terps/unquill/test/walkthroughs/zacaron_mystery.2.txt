@@ -1,0 +1,132 @@
+# The Zacaron Mystery, part 2 -- CASA solutions 861 (Vaxalon) and 7996 (Tom Hayes)
+# Empty lines are key presses. Password MATCH POINT typed at the start.
+
+match point
+
+read message
+e
+search
+
+take screwdriver
+w
+s
+e
+take lamp
+w
+s
+take pliers
+cut wire
+take wire
+s
+se
+unscrew plate
+
+put wire in
+screw plate
+press button
+
+take crowbar
+n
+ne
+n
+open box
+examine box
+
+take broom
+examine box
+
+take hat
+wear hat
+s
+sw
+press button
+
+press button
+
+e
+move boulder
+
+e
+in
+s
+take flint
+n
+n
+drop broom
+w
+w
+s
+s
+search
+
+take vine
+s
+e
+take stick
+make axe
+
+chop tree
+
+take logs
+w
+s
+make bridge
+
+cross
+
+s
+s
+s
+s
+s
+wait
+wait
+wait
+wait
+wait
+w
+search
+
+take rifle
+s
+search
+
+take marks
+n
+e
+s
+e
+buy tights
+
+examine tights
+w
+n
+n
+n
+e
+e
+say 4526
+
+take crystal
+w
+w
+s
+s
+wear tights
+s
+s
+e
+rob bank
+
+take marks
+w
+s
+e
+buy ticket
+say earth
+
+s
+e
+in
+
+

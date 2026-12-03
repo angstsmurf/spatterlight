@@ -1,0 +1,195 @@
+# Journey to Death -- CASA 987, Solution 1341 (Terri Sheehan)
+# empty lines are key presses; solution misses an N before GET LAMP and an N before SEARCH DESK
+
+
+inventory
+n
+w
+s
+help
+buy tube
+n
+e
+n
+n
+n
+nw
+n
+n
+get lamp
+e
+e
+se
+down
+light lamp
+e
+e
+e
+dig
+take ring
+exam ring
+wear ring
+w
+ne
+n
+n
+kill rat
+take flippers
+exam flippers
+s
+s
+sw
+w
+w
+se
+e
+down
+help
+wear flippers
+swim south
+help
+swim south
+dig
+take key
+swim north
+swim north
+up
+w
+drop tube
+remove flippers
+drop flippers
+nw
+lamp off
+up
+kill dog
+w
+w
+n
+n
+unlock gate
+drop key
+n
+light lamp
+kill ghoul
+e
+take hairclip
+exam hairclip
+w
+help
+unlock door
+drop hairclip
+n
+n
+n
+n
+w
+take meat
+help
+e
+s
+s
+s
+s
+w
+take flask
+exam flask
+open grate
+down
+w
+n
+search room
+take paper
+read paper
+s
+e
+up
+up
+take mask
+down
+e
+s
+se
+se
+down
+se
+take flippers
+wear flippers
+take tube
+drop paper
+drop meat
+e
+down
+wear mask
+wear flask
+swim south
+swim down
+dig
+take talisman
+exam talisman
+wear talisman
+up
+swim north
+up
+w
+remove flippers
+drop flippers
+remove mask
+drop mask
+remove flask
+drop flask
+take paper
+take meat
+drop tube
+nw
+up
+nw
+nw
+n
+w
+down
+w
+w
+w
+n
+s
+e
+e
+e
+up
+up
+up
+up
+nw
+up
+kill bat
+down
+se
+open door
+n
+n
+search desk
+take book
+read book
+exam book
+s
+e
+help
+give meat
+w
+s
+down
+w
+w
+take food
+help
+eat food
+w
+n
+n
+n
+say dath
+n
+say xizy
+n
+e
+open vault

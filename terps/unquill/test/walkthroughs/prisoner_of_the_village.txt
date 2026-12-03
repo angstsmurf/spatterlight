@@ -1,0 +1,183 @@
+# The Prisoner of the Village (Spoof Software) - from CASA solution 24828 (Exemptus)
+# key presses on the title pages
+
+
+inventory
+drop badge
+w
+w
+w
+n
+n
+n
+e
+get menu
+eat potage
+get book
+read book
+cross road
+play record
+catch ball
+throw ball
+yes
+drink ale
+drink whisky
+drink whisky
+drink whisky
+drink whisky
+drink whisky
+drink whisky
+drink whisky
+wash hands
+dry hands
+go corner
+smash doors
+go booth
+go tunnel
+turn round
+get tape
+throw tape
+get car
+look shops
+enter butcher
+open door
+crawl to gun
+get gun
+stand up
+e
+get drawer
+get pipe
+get bellows
+s
+hide under counter
+blow candles at door
+s
+follow girl
+get helicopter
+w
+u
+pull rope
+get rope
+open window
+hit window
+open window
+d
+get boat
+e
+n
+get rope
+s
+w
+sw
+u
+u
+u
+get nails
+d
+d
+d
+sw
+w
+get hammer
+get sailcloth
+drop nails
+drop rope
+drop hammer
+drop sailcloth
+n
+e
+n
+e
+drop electropass
+w
+n
+w
+w
+w
+n
+get logs
+s
+s
+s
+s
+s
+sw
+sw
+n
+u
+get saw
+d
+s
+e
+ne
+ne
+e
+make raft
+get raft
+s
+s
+get launch
+ne
+n
+get aircraft
+n
+get radio
+n
+w
+w
+w
+in
+w
+n
+# the third door tried opens
+in door
+in door
+in door
+enter room
+open door
+open drawer
+no
+n
+open trap door
+d
+get torch
+u
+e
+sw
+sw
+w
+sw
+sw
+sw
+w
+w
+look
+use torch
+get stick
+e
+e
+ne
+n
+n
+n
+w
+n
+n
+e
+e
+e
+e
+ne
+e
+ne
+u
+enter door
+in 2
+in 1
+in 3
+enter doors
+d
+number 1
+no
+no
+e

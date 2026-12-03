@@ -1,0 +1,214 @@
+# The Paradise Connection (N. & J. Ashman) - from CASA solution 7198 (Dorothy Millard)
+# two key presses on the title pages
+
+
+inventory
+examine bill
+examine suit
+s
+e
+u
+n
+open cupboard
+get vest
+examine vest
+remove suit
+wear vest
+wear suit
+s
+get blanket
+examine blanket
+d
+w
+examine carlos
+drop torch
+s
+e
+e
+cover window
+examine painting
+open safe
+look
+get jewel
+examine jewel
+w
+w
+s
+# key press (freak wave)
+
+n
+get sticks
+examine sticks
+w
+get flint
+e
+s
+light fire
+# key press
+
+u
+n
+in helicopter
+press button
+examine button
+# key press
+
+get shades
+examine shades
+wear shades
+examine button
+# key press
+
+get cheese
+out helicopter
+n
+speak joe
+n
+w
+d
+d
+feed mouse
+# key press
+
+u
+u
+e
+s
+# key press (Joe flies me back)
+
+w
+w
+s
+speak arab
+buy root
+get beer
+n
+e
+n
+w
+w
+s
+read sign
+w
+w
+n
+dance
+# key press
+
+speak prancer
+naff all
+get box
+examine box
+s
+e
+e
+n
+e
+e
+n
+n
+speak alphonse
+buy ticket
+# two key presses (flight, parachute)
+
+
+n
+w
+n
+w
+n
+# key press
+
+speak schuster
+give beer
+# key press
+
+inventory
+s
+e
+s
+e
+s
+n
+w
+n
+n
+e
+look
+# key press (Peter arrives)
+
+fire automatic
+# key press
+
+n
+climb tree
+on switch
+# key press
+
+get canoe
+dig
+# key press
+
+# the parser knows "tin", not "opener"
+get tin
+s
+s
+e
+s
+s
+drop canoe
+board canoe
+# key press
+
+s
+open crate
+get paper
+read paper
+drop paper
+s
+s
+w
+n
+get torch
+s
+w
+w
+on torch
+u
+get doggy
+d
+e
+drop torch
+e
+n
+n
+w
+off headphones
+# key press
+
+remove headphones
+speak cafino
+examine desk
+get overcoat
+wear overcoat
+e
+s
+w
+w
+n
+n
+# key press (guard)
+
+feed poodle
+kiss poodle
+w
+examine screen
+1100 kick
+d
+open box
+look
+get letter
+read letter
+# two key presses (letter, ending)
+
+

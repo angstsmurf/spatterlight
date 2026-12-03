@@ -1,0 +1,188 @@
+# Jason and the Golden Fleece -- CASA 2961, Solution 8234 (Dorothy Millard, Spectrum version)
+n
+say hello
+ask help
+e
+say hello
+s
+e
+n
+knock door
+get rope
+read map
+s
+s
+s
+say hello
+ask help
+get bow
+get armour
+get shield
+n
+e
+e
+e
+drop bow
+drop shield
+s
+examine crate
+open crate
+w
+say hello
+e
+s
+get net
+w
+w
+get coin
+w
+w
+get rat
+e
+e
+e
+n
+n
+w
+w
+s
+give rat
+n
+w
+w
+w
+say hello
+ask help
+give coin
+examine pendant
+e
+e
+e
+e
+e
+e
+n
+in
+n
+say hello
+no
+s
+e
+n
+n
+pray
+kiss statue
+give pendant
+s
+s
+w
+out
+s
+e
+s
+get lamp
+n
+wear armour
+e
+e
+s
+e
+s
+u
+w
+s
+get wood
+n
+e
+s
+throw net
+build cage
+use cage
+drop harpy
+s
+drop box
+examine statuette
+e
+n
+examine wall
+n
+w
+d
+n
+n
+n
+n
+w
+n
+w
+u
+n
+in
+get spear
+out
+drop rat
+pull lever
+s
+e
+n
+e
+e
+e
+n
+throw spear
+get scroll
+read scroll
+s
+e
+n
+w
+s
+w
+s
+d
+s
+s
+s
+w
+w
+drop armour
+get bow
+get shield
+examine shield
+polish shield
+examine shield
+e
+e
+n
+n
+e
+e
+e
+e
+e
+e
+e
+s
+push skeleton
+e
+n
+e
+fire arrow
+e
+n
+e
+s
+e
+use shield
+e
+n
+examine statue
+get key
+s
+e
+unlock door
+enter door
+e
+say aphrodite
+e
+get fleece

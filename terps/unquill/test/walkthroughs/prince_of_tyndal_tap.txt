@@ -1,0 +1,302 @@
+# Prince of Tyndal (Tartan Software) - from CASA solution 571 (Terri Sheehan)
+# this release has no opening key press, and an empty line would cost a turn (moving Eldin)
+open book
+read book
+s
+e
+n
+examine field
+look
+dismantle scarecrow
+take pole
+s
+enter cottage
+open trapdoor
+down
+take knife
+take coat
+examine cellar
+look
+take hook
+up
+fix hook
+take candle
+leave cottage
+w
+w
+enter tower
+up
+hook rope
+burn rope
+down
+take rope
+leave tower
+w
+ne
+climb tree
+climb tree
+jump
+tie rope
+down
+se
+s
+e
+s
+give book
+n
+wear coat
+drop wax
+e
+e
+knock
+enter cottage
+s
+take seeds
+n
+examine armour
+examine shield
+look
+take jewel
+prise jewel
+take jewel
+n
+enter cupboard
+take net
+close door
+enter panel
+s
+w
+w
+w
+w
+give jewel
+look
+take spell
+# the potion goes on the mushroom here; the solution walks east first
+remove cork
+drop knife
+pour potion
+drop bottle
+take helmet
+examine helmet
+take cork
+insert cork
+wear helmet
+e
+s
+move rocks
+n
+e
+n
+say follow
+s
+w
+s
+move rock
+s
+w
+enter cabin
+say wait
+leave cabin
+e
+cross bridge
+e
+s
+take spade
+w
+s
+w
+sow seeds
+# cast the spell once Eldin turns up
+e
+s
+e
+s
+cast spell
+s
+w
+dig sand
+drop spade
+look
+take vase
+examine vase
+fill vase
+s
+cast net
+look
+take fish
+s
+remove helmet
+fill helmet
+n
+n
+e
+e
+drop seeds
+remove coat
+drop coat
+s
+w
+enter cave
+take ball
+drop pole
+take parchment
+leave cave
+e
+n
+w
+drop helmet
+n
+n
+w
+n
+w
+drop fish
+e
+s
+e
+s
+s
+take helmet
+w
+s
+fill helmet
+n
+e
+e
+take coat
+wear coat
+take seeds
+# back to the Elfin garden by the way taken before
+w
+n
+n
+w
+n
+w
+sow seeds
+pour water
+wear helmet
+climb beanstalk
+take spell
+down
+e
+s
+e
+s
+s
+w
+s
+remove helmet
+fill helmet
+s
+enter water
+cast spell
+enter hole
+w
+take key
+e
+s
+e
+examine altar
+drop key
+take key
+w
+s
+examine chest
+unlock chest
+open chest
+examine chest
+look
+drop key
+take cape
+w
+throw vase
+take torch
+e
+e
+e
+melt ice
+take sword
+w
+w
+s
+throw water
+wear helmet
+s
+w
+attack demons
+move bed
+sleep
+examine demon
+look
+take pouch
+examine pouch
+remove coins
+drop coins
+insert parchment
+leave cell
+w
+n
+take sword
+s
+e
+e
+ask help
+s
+s
+s
+cast net
+w
+take shield
+e
+n
+remove coat
+examine statue
+wear cape
+press eyes
+e
+take flute
+w
+n
+w
+w
+s
+s
+e
+s
+attack skeleton
+s
+e
+give pouch
+take rod
+play flute
+take rod
+s
+enter beam
+cross bridge
+w
+enter cabin
+say follow
+leave cabin
+e
+n
+n
+e
+n
+say leave
+s
+w
+n
+nw
+climb rope
+grab branch
+down
+down
+sw
+e
+e
+give coat
+n
+open door
+score

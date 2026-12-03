@@ -1,0 +1,89 @@
+# La Princesa (ZX, Spanish). Solution: CASA 3273, Solution 25015 (Exemptus)
+coge candil
+e
+enciende candil
+m
+o
+s
+coge botella
+se
+coge aura
+no
+n
+n
+coge cantimplora
+e
+coge aceite
+e
+coge conjuro
+s
+coge comida
+coge llave
+s
+o
+coge agua
+coge botas
+pon botas
+usa aceite
+abre puerta
+s
+s
+bajar
+n
+coge cuerda
+s
+coge pocima
+e
+coge comida
+come comida
+coge varita
+o
+o
+p
+abre armario
+coge daga
+o
+deja cuerda
+s
+abre cofre
+deja llave
+coge anillo
+s
+coge cascabeles
+deja botella
+deja pocima
+deja aura
+e
+n
+bajar
+so
+coge medallon
+p
+come fruta
+so
+so
+coge piedra
+e
+ne
+coge tesoro
+s
+deja piedra
+p
+so
+no
+deja daga
+coge amuleto
+p
+e
+coge comida
+come comida
+p
+p
+p
+coge annia
+o
+s
+deja varita
+coge collar
+e
+p

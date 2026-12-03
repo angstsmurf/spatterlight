@@ -20,13 +20,18 @@ uint8_t *c64_find_quill(const uint8_t *prg, long len, long *shift,
  * at the first image that holds one, so unpacks no further than it must. */
 int c64_has_quill(const uint8_t *prg, long len);
 
-/* The first program on a .T64 tape image, rebuilt as a .PRG: its load
- * address in front. The caller frees it. NULL if the file record is bad. */
-uint8_t *c64_t64_program(const uint8_t *raw, long filelen, long *prglen);
+/* The directory entries of a .T64 tape image that c64_t64_program() may be
+ * asked for. At least 1, as some images give no count. */
+int c64_t64_entries(const uint8_t *raw, long filelen);
+
+/* The program of entry n (from 0) of a .T64 tape image, rebuilt as a .PRG:
+ * its load address in front. The caller frees it. NULL if the entry is
+ * empty or its file record is bad. */
+uint8_t *c64_t64_program(const uint8_t *raw, long filelen, int n,
+			 long *prglen);
 
 /* Whether a .T64 tape image or a 35- or 40-track .D64 disk image holds a
- * Quill game that UnQuill plays: the program on the tape, or any program
- * on the disk. */
+ * Quill game that UnQuill plays: any program on the tape or the disk. */
 int c64_file_has_quill(const uint8_t *file, size_t len);
 
 #endif

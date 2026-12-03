@@ -1,0 +1,96 @@
+# Zepherus, part one (Mark Slater, National Software Library). Solution: CASA 3669, Solution_8459_zepherus.txt (Terri Sheehan).
+# The first two empty lines are the key presses on the title pages.
+
+
+
+i
+help
+shoot guard
+look
+get key
+unlock doors
+n
+help
+get white
+read white
+push 13579
+n
+examine button
+e
+get a
+get b
+w
+n
+up
+s
+s
+help
+get book
+read book
+n
+e
+get mask
+w
+n
+up
+s
+e
+help
+say hello
+look
+get blue
+read blue
+w
+s
+wear mask
+help
+pour a
+pour b
+n
+n
+down
+s
+w
+w
+n
+get gloves
+wear gloves
+get poison
+help
+s
+s
+e
+e
+n
+down
+s
+w
+w
+get card
+e
+n
+help
+flick switch
+help
+poison rat
+get component
+s
+e
+n
+up
+s
+w
+w
+insert card
+s
+n
+e
+n
+help
+switch on
+s
+w
+s
+insert component
+flick switch
+type msehz51

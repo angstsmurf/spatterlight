@@ -1,0 +1,359 @@
+# The Curse of Calutha, part 1 (Laurence Creighton / Zenobi, 1991). CASA solution 1264 (game 925), by Terri Sheehan.
+# Start-up runs ANYKEY then DESC: one key press for the introduction, and one
+# more for the title picture of the .z80 (the .sna and tape answer the second
+# with "Mumbo jumbo").
+# Not all key waits print a prompt: each empty line below marked "key press"
+# answers one.
+
+
+# the game knows I, not INVENTORY
+i
+examine change
+w
+take poster
+take mints
+take paper
+read paper
+# key press: the sheet waits for a key, then the room is described again
+
+drop paper
+e
+n
+examine quarry
+take rock
+take rock
+drop mints
+take rock
+s
+drop rock
+n
+take trowel
+take peg
+examine peg
+take mints
+s
+drop peg
+e
+examine boat
+s
+e
+se
+take ladder
+climb ladder
+grab tree
+unhook ladder
+# key press before you slide down the tree
+
+take ladder
+w
+w
+w
+sw
+drop ladder
+s
+s
+se
+w
+examine man
+buy ale
+# three key presses: the old man drinks, tells his tale, and the barmaid
+# collects the glasses
+
+
+
+e
+sw
+examine boy
+talk boy
+# key press after "talk boy"
+
+ne
+take sandwich
+s
+take torch
+n
+se
+take book
+examine book
+nw
+e
+take cement
+take plank
+# key press after "take plank"
+
+w
+ne
+sw
+n
+n
+w
+sw
+drop all
+s
+s
+se
+e
+take plank
+w
+n
+n
+w
+sw
+drop plank
+n
+n
+take pole
+examine priest
+talk to priest
+s
+s
+take ladder
+w
+drop all
+take peg
+take rock
+hit peg
+# key press after "hit peg"
+
+drop rock
+take pole
+take ladder
+tie ladder
+lower ladder
+e
+take trowel
+w
+down ladder
+# key press after "down ladder"
+
+take whistle
+dig
+take oars
+up ladder
+help
+hook ladder
+# key press after "hook ladder"
+
+up ladder
+# key press after "up ladder"
+
+e
+drop all
+n
+take jar
+examine jar
+s
+fill jar
+w
+w
+throw water
+# key press after "throw water"
+
+pull poster
+examine poster
+e
+e
+take oars
+take plank
+in boat
+row ne
+leave boat
+e
+examine bridge
+help
+put plank
+push plank
+# key press after "push plank"
+
+cross bridge
+help
+throw poster
+# key press after "throw poster"
+
+up fence
+# key press after "up fence"
+
+take note
+up fence
+ne
+e
+e
+# key press after "e"
+
+w
+sw
+cross bridge
+w
+in boat
+row sw
+leave boat
+n
+n
+give note
+# key press after "give note"
+
+examine book
+open book
+turn page
+pray
+laborare est orare
+# key press after "laborare est orare"
+
+s
+examine tombstone
+s
+take torch
+take whistle
+take mints
+in boat
+row e
+leave boat
+# key press after "leave boat"
+
+give mints
+# key press after "give mints"
+
+drop oars
+e
+handsare koldazise
+in cottage
+examine couch
+search couch
+take card
+examine card
+e
+e
+light torch
+search pantry
+take bottle
+w
+off torch
+drop torch
+examine bottle
+remove cork
+drink wine
+put bottle
+take cork
+insert cork
+take knife
+take cup
+examine floor
+lift floor
+# key press after "lift floor"
+
+help
+w
+w
+w
+take oars
+in boat
+row w
+leave boat
+drop whistle
+drop oars
+take sandwich
+s
+s
+se
+ne
+examine assistant
+talk to assistant
+give card
+exchange card
+# key press after "exchange card"
+
+examine card
+sw
+e
+cut bag
+fill cup
+drop knife
+w
+n
+n
+se
+w
+examine tramp
+help
+share sandwich
+take ring
+examine ring
+eat sandwich
+w
+w
+sw
+take whistle
+take oars
+in boat
+row e
+leave boat
+e
+in cottage
+e
+throw cement
+put cup
+take torch
+down
+light torch
+examine door
+insert card
+# key press after "insert card"
+
+e
+examine box
+blow whistle
+# key press after "blow whistle"
+
+# key press after ""
+
+take key
+w
+up
+off torch
+drop torch
+drop whistle
+take saucepan
+w
+w
+w
+in boat
+row w
+bail water
+# key press after "bail water"
+
+leave boat
+drop oars
+s
+s
+se
+se
+unlock book
+# key press after "unlock book"
+
+nw
+n
+n
+w
+sw
+take oars
+in boat
+row ne
+bail water
+# key press after "bail water"
+
+leave boat
+drop oars
+e
+cross bridge
+ne
+e
+examine idol
+wear ring
+idle idol
+# key press after "idle idol"
+
+# key press after ""
+
+in
+drop all
+in

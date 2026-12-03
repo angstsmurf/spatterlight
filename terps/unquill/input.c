@@ -103,6 +103,7 @@ int getch(void)
 /* A yes or no, as 'Y' or 'N'; any other key asks again. */
 char yesno(void)
 {
+    int key;
     char n;
 
     /* The question and the answer go round opch32(), so its column and
@@ -112,8 +113,12 @@ char yesno(void)
     while (1)
     {
 	glk_put_string("[yn] ");
-	n = getch();
-	glk_put_char(n);
+	key = getch();
+	/* Return and the other special keys have codes above 255, which
+	 * cut down to a char are letters: they are not echoed */
+	n = key >= 0 && key < 256 ? (char)key : 0;
+	if (n)
+	    glk_put_char(n);
 	glk_put_char('\n');
 	xpos = 0;
 	op_space = 0;

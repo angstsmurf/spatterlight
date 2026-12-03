@@ -1,0 +1,262 @@
+# Immortality Rules OK (Robert Burgess, Deltid). Solution: CASA 270_Immortality_Rules_OK,
+# Solution_12200_Immortality_Rules_OK.txt (Dorothy Millard). Wins with 100%.
+# Departures: the optional teletext PAGE commands are left out; "cross river on raft"
+# is typed CROSS RIVER. Blank lines answer the title screens and MORE pauses.
+# part 1
+# key press (pause / title)
+
+# key press (pause / title)
+
+# key press (pause / title)
+
+# key press (pause / title)
+
+# key press (pause / title)
+
+examine river
+s
+e
+examine fountain
+e
+e
+e
+s
+examine bins
+get order
+examine order
+n
+w
+w
+w
+w
+w
+w
+s
+examine counter
+cash order
+n
+e
+e
+e
+e
+s
+s
+examine cars
+examine accessories
+buy oil
+n
+n
+e
+n
+e
+e
+n
+examine door
+oil door
+open door
+n
+get key
+examine key
+s
+s
+s
+examine swings
+examine flowers
+unlock swings
+s
+examine phone
+n
+n
+w
+w
+s
+w
+w
+# part 2
+s
+s
+examine tombstones
+move tombstones
+w
+examine wall
+# key press (pause / title)
+
+get card
+examine card
+w
+get pills
+examine pills
+e
+e
+n
+n
+e
+e
+e
+examine market
+get burger
+examine burger
+w
+w
+s
+put pills
+e
+examine restaurant
+examine alsatian
+feed dog
+w
+n
+w
+# part 3
+n
+examine drains
+get scarf
+examine scarf
+wear scarf
+s
+w
+w
+n
+examine stadium
+examine fan
+say september
+s
+e
+e
+w
+w
+s
+examine sheet
+get pin
+n
+e
+e
+s
+examine path
+listen
+n
+# part 4
+e
+e
+n
+get parchment
+examine parchment
+e
+e
+drop scarf
+# key press (pause / title)
+
+examine bed
+get clip
+examine cavity
+get paper
+examine paper
+drop paper
+# part 5
+examine cell
+examine wall
+examine parchment
+make hole
+look hole
+drop parchment
+drop pin
+pick lock
+s
+e
+e
+e
+# part 6
+n
+n
+n
+w
+w
+w
+examine tv
+e
+e
+s
+get glue
+examine glue
+n
+e
+examine dispenser
+insert card
+s
+s
+s
+# part 7
+e
+examine wall
+examine niches
+get match
+examine match
+e
+n
+e
+read graffiti
+get torch
+examine torch
+w
+s
+w
+w
+n
+n
+e
+light cigarette
+dig
+# key press (pause / title)
+
+get batteries
+examine batteries
+put batteries
+w
+s
+s
+e
+n
+examine cleaners
+examine girl
+examine counter
+clean clothes
+s
+w
+n
+n
+n
+e
+e
+type 4529
+w
+w
+s
+s
+s
+# part 8
+n
+n
+e
+get planks
+w
+s
+s
+e
+e
+e
+get rope
+examine rope
+w
+n
+e
+examine graffiti
+w
+s
+w
+w
+w
+n
+make raft
+cross river
+# key press (pause / title)
+

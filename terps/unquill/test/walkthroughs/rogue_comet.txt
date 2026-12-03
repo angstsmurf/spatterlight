@@ -1,0 +1,326 @@
+# Rogue Comet -- CASA 1041, Solution_1412_Rogue_Comet.txt (Wilko Schroeter)
+# Klepto takes and drops objects by himself, so some of the solution's hand-overs need no command
+# key press
+
+# key press
+
+# key press
+
+n
+exam button
+press blue button
+enter door
+exam sign
+# key press
+
+w
+take helmet
+take nulsuit
+wear helmet
+wear nulsuit
+e
+n
+n
+n
+e
+e
+e
+e
+remove helmet
+eat food
+take helmet
+wear helmet
+w
+take oil
+w
+w
+w
+s
+e
+pull lever
+# key press
+
+w
+s
+s
+press blue button
+enter door
+take tricorder
+exam tricorder
+# key press
+
+tricord helmet
+tricord nulsuit
+s
+press grey key
+tricord bomb
+# key press
+
+tricord detonator key
+take bomb
+take detonator key
+take oxygen cylinder
+wear oxygen cylinder
+n
+press blue button
+enter door
+w
+exam shelves
+tricord patch
+take patch
+e
+n
+n
+n
+w
+w
+tricord klepto
+exam klepto
+oil robot
+# key press
+
+w
+take earplugs
+remove helmet
+wear earplugs
+take helmet
+wear helmet
+e
+n
+give ticket
+# key press
+
+s
+e
+e
+n
+n
+give form
+# key press
+
+s
+press blue button
+enter door
+press red button
+enter airlock
+n
+sw
+w
+w
+w
+# key press
+
+take gun
+shoot ice
+d
+s
+s
+s
+w
+exam sign
+w
+tricord plant
+shoot plant
+# key press
+
+w
+tricord plant
+shoot plant
+# key press
+
+w
+tricord plant
+shoot plant
+# key press
+
+take salt
+w
+n
+take nylorope
+tie nylorope
+to boulder
+d
+d
+n
+e
+e
+e
+e
+n
+n
+e
+n
+e
+e
+look
+insert detonator key
+# key press
+
+w
+w
+s
+w
+n
+w
+s
+s
+w
+w
+w
+klepto come
+s
+up rope
+s
+e
+e
+e
+e
+e
+n
+n
+n
+up
+e
+e
+e
+ne
+s
+press red button
+enter airlock
+press blue button
+enter door
+s
+s
+s
+s
+press blue button
+enter door
+s
+press red button
+n
+press blue button
+enter door
+n
+n
+n
+n
+enter door
+enter airlock
+n
+sw
+w
+w
+w
+d
+s
+s
+s
+w
+w
+w
+w
+w
+n
+d
+d
+n
+e
+e
+e
+e
+n
+n
+e
+n
+e
+e
+exam carvings
+twist lemming
+take atomic key
+up
+w
+w
+s
+w
+n
+w
+s
+s
+w
+w
+w
+s
+up rope
+s
+e
+e
+e
+e
+e
+n
+n
+n
+up
+e
+e
+e
+ne
+s
+drop gun
+s
+sw
+s
+sw
+w
+n
+sw
+s
+sw
+sw
+sw
+# key press
+
+tricord oxyleech
+# key press
+
+pour salt
+# key press
+
+patch nulsuit
+# key press
+
+sw
+tricord egg
+take egg
+ne
+ne
+ne
+ne
+se
+se
+exam sign
+se
+se
+se
+w
+w
+feed lemming
+# key press
+
+with egg
+w
+w
+w
+s
+open door
+klepto open
+# key press
+
+s
+insert atomic key
+# key press
+
+# key press
+
+s
+press red button

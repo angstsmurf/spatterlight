@@ -1,0 +1,219 @@
+# Dwarfs Domain (Kevin Maddocks, King Software 1984)
+# From CASA solution 23148 (2753_Dwarfs_Domain), by boldir, July 2022.
+# The game is full of random attacks; with the fixed RNG the extra LOOKs,
+# KILLs and the number of PUSH STONEs below are tuned to survive.
+# Two key presses at the title.
+
+look
+look
+look
+
+n
+n
+n
+get sword
+w
+e
+e
+s
+e
+s
+w
+w
+s
+e
+get food
+eat food
+e
+n
+n
+wait
+wait
+wait
+wait
+wait
+kill
+# key press: carried off to the eaglemen's dungeon
+
+# SWIM until the hole appears (solution: the message is "you cannot swim that")
+swim
+swim
+swim
+swim
+swim
+go hole
+get armour
+wear armour
+examine
+get wings
+wear wings
+flap arms
+# key press after the flight
+
+s
+e
+s
+e
+s
+s
+get flask
+fill flask
+jump stream
+get key
+jump stream
+n
+sw
+unlock door
+drop key
+open door
+go door
+# a dwarf attacks here
+kill
+kill
+kill
+nw
+flap arms
+get coin
+flap arms
+se
+go door
+ne
+w
+drop coin
+# a turn here keeps the trap door shut
+look
+w
+s
+go
+get rope
+examine
+hit trap
+go trap
+get bow
+d
+# repeat until the hole is revealed
+push stone
+push stone
+push stone
+push stone
+u
+go
+e
+e
+n
+w
+drop bow
+kill
+kill
+kill
+kill
+e
+s
+w
+pick lock
+open door
+go door
+d
+examine
+get gem
+u
+go door
+n
+n
+ne
+n
+wait
+# key press: the man has knocked you out
+
+kill man
+drop gem
+get chest
+go
+s
+s
+w
+water tree
+wait
+drop flask
+e
+s
+drop sword
+u tower
+go window
+d
+d
+get keys
+unlock chest
+open chest
+drop keys
+look
+get pole
+u
+u
+u
+get sword
+kill
+kill
+kill
+kill
+go hole
+# two turns here keep the orc away later
+look
+look
+u
+go
+e
+e
+n
+n
+wait
+wait
+# an orc arrives
+kill
+kill
+kill
+kill
+wait
+wait
+wait
+wait
+wait
+# the capture comes on the last KILL above, whose key press takes a WAIT;
+# this empty line is then just an empty command
+
+go hole
+flap arms
+# key press after the flight
+
+s
+e
+s
+e
+s
+open crack
+drop pole
+w
+get coin
+e
+go crack
+sw
+ring bell
+wait
+wait
+u boat
+pay man
+jump crevasse
+u
+get arrow
+pull first
+# key press: sucked out through the portcullis
+
+flap arms
+# key press after the flight
+
+s
+e
+s
+e
+s
+w

@@ -1,0 +1,430 @@
+# The Treasure of the Santa Maria - from CASA solution 8275 (Dorothy Millard)
+# Empty lines are key presses at the title page and at the game's pauses.
+# Departures: extra waits and turn fillers steer the random truck, bus and glass
+# events; the loose bus ticket is chased as it blows about; "drop key" and
+# "drop hammer" make room under the carry limit; "6w 47n" are the co-ordinates.
+# one key press for the title page
+
+i
+examine jeans
+search jeans
+examine card
+search jeans
+# key press
+
+read paper
+n
+examine agent
+s
+w
+n
+wait
+insert card
+5963
+# key press
+
+get note
+drop paper
+s
+e
+n
+pay agent
+# key press
+
+s
+e
+e
+e
+examine alsatian
+w
+w
+w
+# wait for the estate agent to return with a refund
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+i
+e
+n
+buy bone
+s
+e
+e
+give bone
+# key press
+
+e
+smell
+unlock door
+w
+search garden
+get carton
+search carton
+# key press
+
+drop carton
+get cracker
+w
+n
+put key
+pull cracker
+# key press
+
+s
+e
+e
+unlock door
+drop key
+e
+open curtains
+# key press
+
+open window
+# key press
+
+s
+look under bed
+# key press
+
+get lighter
+i
+n
+w
+w
+w
+w
+w
+w
+wait
+wait
+cross street
+# key press
+
+# key press
+
+give light
+# key press
+
+wait
+wait
+wait
+cross street
+# key press
+
+# key press
+
+e
+e
+e
+# key press
+
+e
+w
+w
+w
+w
+get ticket
+examine ticket
+i
+e
+e
+e
+e
+e
+e
+s
+get mirror
+n
+e
+examine box
+move box
+# key press
+
+get hammer
+w
+examine desk
+examine drawer
+remove nail
+# key press
+
+drop hammer
+get nail
+open drawer
+search drawer
+# key press
+
+get pistol
+i
+drop key
+examine drawer
+get syringe
+get page
+read page
+# key press
+
+drop page
+examine lining
+read writing
+reflect light
+drop mirror
+get bottle
+examine bottle
+fill syringe
+drop bottle
+w
+w
+get stocking
+get hosepipe
+i
+w
+w
+w
+w
+cross street
+# key press
+
+wait
+wait
+wait
+wait
+wait
+board bus
+
+# key press
+
+drop hosepipe
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+board bus
+
+cross street
+# key press
+
+e
+e
+e
+e
+get candle
+remove wick
+# key press
+
+w
+w
+w
+w
+cross street
+# key press
+
+wait
+wait
+wait
+wait
+wait
+board bus
+# key press
+
+drop ticket
+get hosepipe
+choose wally
+# key press
+
+board boat
+6w 47n
+# key press
+
+i
+get cylinder
+wally cylinder
+# key press
+
+get syringe
+get hosepipe
+connect hosepipe
+search boat
+get crowbar
+ask wally for lamp
+# key press
+
+get lamp
+light lamp
+i
+dive
+e
+ne
+open wardrobe
+# key press
+
+# key press
+
+squirt fluid
+# key press
+
+drop crowbar
+drop syringe
+search wardrobe
+get tin
+examine tin
+sw
+se
+get glass
+e
+d
+pull plank
+# key press
+
+blow silt
+# key press
+
+e
+dig
+# key press
+
+get bag
+w
+w
+nw
+w
+surface
+# key press
+
+drop hosepipe
+get nail
+make hole
+drop nail
+get wick
+insert wick
+drop glass
+# key press
+
+light lamp
+wally light
+# key press
+
+dive
+e
+se
+e
+d
+drop tin
+# key press
+
+u
+w
+nw
+w
+surface
+# key press
+
+wait
+get glass
+wally cylinder
+# key press
+
+light lamp
+dive
+e
+se
+e
+e
+cut bag
+# key press
+
+w
+d
+e
+examine anchor
+saw flukes
+# key press
+
+push anchor
+# key press
+
+examine chest
+saw lock
+w
+u
+w
+nw
+w
+surface
+# key press
+
+get stocking
+wally saw
+# key press
+
+light lamp
+dive
+e
+se
+e
+d
+e
+saw lock
+# key press
+
+lift lid
+# key press
+
+examine chest
+# key press
+
+fill stocking
+# key press
+
+w
+u
+w
+nw
+w
+surface
+# key press
+
+get pistol
+fire pistol

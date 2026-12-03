@@ -1,0 +1,157 @@
+# Randy Warner and the Aztec Idol, part 2 (B. J. Curtin). CASA 3312, solution 7124 (Dorothy Millard).
+
+# code from part 1
+bjc7
+on torch
+examine portcullis
+examine statue
+examine diamonds
+examine crystal
+get crystal
+climb statue
+e
+nw
+w
+examine fissure
+get mask
+examine mask
+e
+se
+e
+examine skeleton
+get spear
+get paper
+examine paper
+drop paper
+e
+examine geyser
+w
+w
+ne
+e
+examine writing
+e
+examine bones
+get bone
+examine door
+in
+get spade
+get scroll
+# two turns of waiting so that the spear throw (random) is not fatal
+i
+i
+throw spear
+hit vija
+out
+examine scroll
+w
+w
+w
+examine rocks
+examine crate
+open crate
+get card
+get camera
+n
+# wait for the earth tremor before picking things up again
+i
+i
+get torch
+get crystal
+get card
+get camera
+get mask
+wear mask
+get spade
+get bone
+e
+e
+examine bridge
+cross bridge
+throw bone
+cross bridge
+examine entrance
+in
+examine shaft
+w
+examine bones
+get diary
+read diary
+e
+in
+cross bridge
+w
+n
+examine hole
+in
+e
+e
+e
+get vine
+w
+w
+w
+s
+s
+w
+w
+examine terrace
+tie vine
+climb d
+get cigarette packet
+examine cigarette packet
+drop cigarette packet
+get revolver
+examine lake
+examine cross
+dig
+examine toolbox
+# not named in the solution
+get screwdriver
+i
+get note
+read note
+drop note
+climb u
+e
+e
+n
+in
+e
+e
+e
+n
+e
+s
+u
+u
+examine door
+examine crystal
+drop crystal
+in
+examine trapdoor
+examine catacombs
+pull lever
+climb d
+w
+examine ice
+examine creature
+e
+e
+e
+examine tomb
+examine dome
+examine ornaments
+break dome
+e
+examine grid
+unscrew grid
+examine hole
+climb d
+examine chamber
+examine craft
+in craft
+type 4454
+d
+examine pen
+unscrew mesh

@@ -1,0 +1,359 @@
+# The Witch Hunter -- CASA solution 1564 (Jon Lemmon / Terri Sheehan)
+# Empty lines are key presses.
+# Departure: UP three times (not twice) in the bell tower at the end.
+
+
+inventory
+w
+examine body
+take mask
+examine mask
+look
+take bottle
+examine bottle
+break bottle
+take cork
+e
+e
+examine statue
+read symbols
+take torch
+w
+ne
+up
+up
+e
+climb tree
+down
+w
+down
+down
+sw
+se
+up
+up
+climb tree
+examine branches
+in
+se
+take flint
+examine flint
+s
+w
+s
+examine boat
+repair boat
+drop flint
+drop torch
+drop mask
+enter boat
+cross lake
+climb out
+w
+nw
+e
+e
+examine cross
+pull cross
+open door
+in
+take key
+take sapphire
+out
+w
+w
+unlock door
+drop key
+open door
+in
+up
+up
+up
+e
+examine bells
+pull rope
+take rope
+w
+down
+down
+down
+n
+take bow
+take arrow
+examine arrow
+s
+out
+e
+e
+in
+examine body
+out
+w
+w
+se
+e
+enter boat
+cross lake
+climb out
+take mask
+wear mask
+take torch
+take flint
+n
+e
+n
+nw
+out
+down
+down
+down
+nw
+ne
+up
+up
+se
+e
+se
+se
+examine rocks
+s
+e
+se
+examine ground
+dig
+drop bow
+drop arrow
+drop sapphire
+drop flint
+drop torch
+nw
+n
+w
+sw
+s
+take stone
+n
+se
+se
+in
+take sword
+up
+take book
+read book
+drop book
+down
+out
+s
+e
+se
+drop stone
+nw
+ne
+e
+n
+throw rope
+n
+drop owl
+e
+kill zerda
+e
+e
+kill troll
+e
+se
+e
+se
+in
+take jar
+examine jar
+drink water
+drop jar
+out
+nw
+w
+se
+s
+w
+examine stream
+take axe
+e
+n
+nw
+nw
+w
+w
+w
+out
+take owl
+s
+climb rope
+e
+se
+take toad
+nw
+w
+down
+s
+w
+sw
+se
+remove mask
+drop mask
+take flint
+use flint
+take torch
+light torch
+drop flint
+drop sword
+drop toad
+take sapphire
+take stone
+take bow
+take arrow
+in
+se
+w
+ne
+examine guardian
+shoot guardian
+drop bow
+sw
+e
+nw
+out
+take sword
+in
+se
+s
+examine door
+break door
+break door
+drop axe
+n
+w
+ne
+throw stone
+drop torch
+drop sapphire
+in
+take box
+examine box
+drop box
+take chalice
+out
+take sapphire
+take torch
+sw
+e
+s
+drop chalice
+w
+examine arm
+break hand
+look
+take scroll
+read scroll
+zaron
+e
+take chalice
+n
+nw
+out
+take mask
+wear mask
+take toad
+nw
+ne
+e
+n
+n
+drop owl
+e
+e
+e
+e
+se
+e
+ne
+e
+examine grave
+se
+e
+take ball
+examine ball
+drop ball
+w
+w
+se
+kill zerda
+in
+s
+w
+examine panel
+push panel
+in
+s
+down
+n
+throw toad
+break broom
+s
+up
+n
+out
+e
+n
+out
+nw
+e
+nw
+w
+sw
+w
+se
+s
+sw
+up
+up
+cross bridge
+w
+nw
+n
+out
+w
+down
+n
+take owl
+s
+s
+w
+sw
+n
+w
+sw
+w
+nw
+down
+down
+sw
+se
+up
+up
+climb tree
+in
+se
+s
+w
+s
+enter boat
+cross lake
+climb out
+w
+nw
+in
+up
+up
+up
+e
+pull rope
+pull rope

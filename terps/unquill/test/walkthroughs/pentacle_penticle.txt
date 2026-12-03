@@ -1,0 +1,175 @@
+# Within the Pentacle, "Penticle" release - from CASA solution 8335 (Dorothy Millard)
+# two key presses on the introduction
+
+
+stand vase
+examine crucifix
+say prayer
+yes
+drop crucifix
+examine shadows
+d
+w
+examine robes
+get key
+e
+u
+e
+unlock door
+drop key
+open door
+enter door
+d
+e
+open drawer
+get gun
+w
+w
+n
+s
+e
+n
+pick rose
+smell rose
+get flask
+# this release hands over the rose too, which fills the load
+drop rose
+e
+get spade
+w
+w
+w
+d
+get candle
+u
+n
+n
+w
+dig
+drop spade
+get matches
+e
+e
+e
+e
+e
+light candle
+drop matches
+n
+shoot cat
+# key press
+
+examine dust
+n
+get wine
+drink wine
+s
+s
+drop bottle
+w
+w
+n
+n
+w
+s
+s
+s
+push door
+n
+n
+w
+get ladder
+n
+s
+w
+n
+n
+n
+e
+e
+e
+e
+e
+get matches
+light candle
+drop matches
+w
+w
+n
+n
+n
+s
+s
+w
+w
+w
+s
+e
+get rope
+w
+n
+w
+n
+s
+s
+s
+w
+n
+n
+d
+throw rope
+get book
+climb rope
+s
+s
+e
+n
+w
+pull curtain
+drop ladder
+e
+e
+translate parchment
+# key press
+
+drop book
+s
+n
+s
+s
+e
+examine cross
+climb cross
+u
+s
+pull rope
+n
+u
+pull torch
+s
+shoot satanist
+s
+get scroll
+n
+n
+n
+d
+d
+d
+w
+w
+w
+w
+w
+e
+e
+e
+s
+e
+e
+get talisman
+w
+w
+u
+w
+w

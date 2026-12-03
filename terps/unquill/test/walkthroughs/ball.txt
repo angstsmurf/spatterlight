@@ -1,0 +1,329 @@
+# The Ball (Joy Cooper) - CASA solution 1250, walkthrough by Dorothy Millard (games/solutions/casa/913_Ball_The/Solution_1250_Ball.txt)
+# three key presses at the title and author pages; directions spelled NE/SW etc (four-letter NORT is north)
+
+
+
+go hotel
+look under bench
+get knife
+sw
+e
+cut bushes
+drop knife
+se
+climb tree
+u
+search branches
+get key
+d
+d
+open gate
+examine door
+knock on door
+examine clock
+move clock
+get lamp
+examine lamp
+read writing
+rub lamp
+e
+e
+s
+search stable
+get fork
+get spade
+n
+ne
+get bucket
+examine tap
+sw
+e
+search barn
+search hay
+drop fork
+open trapdoor
+# key press (PRESS ANY KEY after open trapdoor)
+
+u
+get brush
+d
+w
+w
+drop spade
+drop key
+knock on door
+ne
+examine table
+get ticket
+examine ticket
+rub ticket
+examine floor
+sweep floor
+drop brush
+search dust
+get photo
+examine photo
+drop photo
+examine sink
+fill bucket
+sw
+w
+examine rug
+open wardrobe
+get fur
+wear fur
+e
+e
+drop bucket
+e
+e
+u
+examine window
+jump down
+n
+e
+e
+search trail
+get jemmy
+e
+s
+sw
+go cottage
+examine cottage
+break padlock
+drop jemmy
+go door
+w
+s
+push shelves
+get axe
+e
+n
+e
+s
+e
+pull loo
+search hole
+examine paper
+drop ticket
+w
+n
+e
+search locker
+read diary
+turn page
+e
+look around
+make ladder
+climb ladder
+search junk
+get matches
+d
+w
+w
+out
+n
+w
+u
+e
+get oil
+ride bike
+e
+e
+d
+d
+u
+u
+u
+e
+u
+search attic
+examine box
+oil hinges
+search box
+get gown
+wear gown
+d
+e
+s
+n
+sw
+ne
+n
+w
+s
+sw
+search altar
+light candle
+say wocyloh
+drop lamp
+drop matches
+drop axe
+sw
+e
+s
+se
+open gate
+get spade
+get key
+e
+n
+n
+w
+s
+ne
+n
+w
+ne
+se
+n
+e
+e
+e
+examine bank
+dig mud
+get chest
+open chest
+drop key
+get ring
+wear ring
+w
+w
+w
+s
+nw
+get axe
+sw
+nw
+w
+w
+examine tree
+look under trunk
+chop tree
+# key press (PRESS ANY KEY after chop tree)
+
+drop axe
+go tunnel
+dig tunnel
+drop spade
+ne
+s
+se
+w
+sw
+se
+n
+nw
+sw
+n
+d
+search lake
+get coin
+u
+s
+se
+e
+n
+nw
+n
+u
+u
+e
+e
+se
+ne
+drop coin
+get lamp
+get matches
+sw
+e
+s
+se
+open gate
+e
+e
+light lamp
+drop matches
+d
+d
+d
+w
+examine boulders
+roll boulder
+# key press (PRESS ANY KEY after roll boulder)
+
+creep in
+search mouse hole
+get shoes
+wear shoes
+out
+out
+e
+u
+u
+u
+w
+n
+n
+w
+s
+ne
+n
+w
+ne
+get coin
+sw
+e
+s
+se
+open gate
+get bucket
+e
+examine manure
+search cowdung
+# key press (PRESS ANY KEY after search cowdung)
+
+get rope
+wash rope
+drop bucket
+w
+knock on door
+d
+search wine rack
+examine rack
+turn bottle
+# key press (PRESS ANY KEY after turn bottle)
+
+go opening
+e
+se
+n
+sw
+enter lake
+w
+w
+n
+examine tower
+throw rope
+climb up
+d
+d
+d
+s
+sw
+e
+ne
+e
+e
+crawl through
+e
+sw
+e
+examine machine
+insert coin
+get ticket
+examine ticket
+read sign
+move machine
+say holycow
+go hotel

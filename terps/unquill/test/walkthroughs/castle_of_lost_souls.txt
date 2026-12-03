@@ -1,0 +1,149 @@
+# The Castle of Lost Souls (Dave Morris & Steve Foster). From the CASA solution 24797 (boldir).
+n
+w
+s
+e
+buy wine
+get wine
+w
+n
+ne
+n
+give wine
+get ball
+s
+s
+w
+buy lantern
+buy flint
+light lantern
+e
+e
+n
+u
+# HIT GIANT until he is dead (the fight is random; this count suits the interpreter's fixed seed).
+hit giant
+hit giant
+hit giant
+cut hair
+get hair
+n
+e
+remove shield
+open chest
+wear shield
+look
+get gloves
+w
+w
+wear gloves
+pull lever
+drop gloves
+d
+# HIT TROLL until he is dead (random, as with the giant).
+hit troll
+hit troll
+get staff
+make bow
+u
+e
+s
+d
+s
+s
+s
+get onion
+n
+u
+cut onion
+get vial
+d
+n
+w
+s
+e
+s
+get clover
+n
+w
+w
+pay toll
+cross
+w
+u
+wait
+hit man
+look
+get ring
+wear ring
+get potion
+d
+e
+d
+n
+drop bow
+get urn
+how bad
+drink potion
+get bow
+s
+u
+w
+s
+talk lion
+pull thorn
+s
+talk goblins
+w
+s
+w
+use ring
+w
+use ball
+drop ball
+drop ring
+drop shield
+# A gust of wind blew the lantern out on the way back to the village (a 1% chance each turn), so light it again.
+light lantern
+in
+u
+w
+get arrow
+pour oil
+get arrow
+e
+e
+in
+out
+n
+bronze
+drop sword
+e
+get salt
+w
+drop salt
+get sword
+n
+get rug
+# HIT RUG until it moves no more.
+hit rug
+hit rug
+hit rug
+drop sword
+get rug
+wear rug
+s
+get salt
+n
+n
+d
+pour salt
+look
+put clover
+n
+u
+throw vial
+shoot arrow
+scatter urn
+# Key press after the win (the game keeps no score).
+

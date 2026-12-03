@@ -1,0 +1,389 @@
+# Laskar's Return (ZX). Solution: CASA 715, Solution 1002 (Terri Sheehan)
+# introduction waits for keys
+# key press
+
+# key press
+
+i
+n
+x sand
+e
+# key press
+
+s
+e
+s
+x sign
+# key press
+
+lind sign
+# key press
+
+pull sign
+# key press
+
+lin hole
+n
+w
+n
+insert sign
+# key press
+
+s
+e
+s
+take knife
+x knife
+n
+w
+w
+x crate
+e
+n
+e
+# key press
+
+lind stalagmites
+take tin
+x tin
+x resin
+search resin
+# key press
+
+take coin
+x coin
+x wheel
+# key press
+
+turn wheel
+x wall
+e
+w
+w
+lind counter
+take chamois
+# key press
+
+x chamois
+x man
+talk to man
+sharpen knife
+# key press
+
+pay man
+# key press
+
+x knife
+e
+nw
+up
+x cliff
+x rope
+climb rope
+# key press
+
+coat hands with resin
+# key press
+
+drop all
+climb rope
+# key press
+
+take packet
+x packet
+throw packet
+# key press
+
+climb down
+take packet
+take knife
+take chamois
+pull rope
+# key press
+
+take rope
+down
+se
+s
+w
+cut packet
+# key press
+
+sprinkle poison
+drop all
+take crate
+# key press
+
+# key press
+
+x crate
+e
+n
+e
+# key press
+
+drop crate
+w
+s
+w
+take knife
+take chamois
+take rope
+e
+n
+e
+# key press
+
+clon crate
+turn wheel
+rub wheel with rope
+# key press
+
+turn wheel
+# key press
+
+down
+tie rope to ring
+# key press
+
+x rope
+take rope
+# key press
+
+e
+drop resin
+swing
+# key press
+
+drop rope
+# key press
+
+# key press
+
+search path
+take balloon
+x balloon
+x shed
+lund shed
+# key press
+
+x log
+x window
+x door
+# key press
+
+roll log
+# key press
+
+lund shed
+# key press
+
+take axe
+x axe
+chop log
+# key press
+
+take wood
+x wood
+open window
+# key press
+
+jam window
+# key press
+
+in window
+# key press
+
+x corner
+# key press
+
+search corner
+take funnel
+in window
+e
+x wall
+climb wall
+pull bricks
+# key press
+
+climb wall
+# key press
+
+s
+dig
+dig
+dig
+# key press
+
+take parasol
+x boat
+in boat
+x boat
+x motor
+pull cord
+insert funnel
+# key press
+
+take can
+fill motor
+# key press
+
+pull cord
+# key press
+
+out
+wet chamois
+# key press
+
+x chamois
+search sand
+get bottle
+w
+x tree
+lind tree
+# departure: the parasol must be opened before shaking the tree
+open parasol
+shake tree
+# key press
+
+take coconut
+x coconut
+x hang-glider
+x padlock
+open coconut
+# key press
+
+lin coconut
+fill bottle
+# key press
+
+take hang-glider
+s
+x monkey
+s
+throw coconut
+# key press
+
+s
+x embers
+x tree
+climb tree
+down
+inflate balloon
+# key press
+
+x balloon
+climb tree
+give balloon
+# key press
+
+up
+swing rope
+# key press
+
+down
+down
+swing rope
+# key press
+
+w
+up
+up
+dial 7896
+# key press
+
+x hang-glider
+jump
+# key press
+
+search laskar
+take meteorite
+x meteorite
+search laskar
+take parchment
+translate parchment
+# key press
+
+talk to laskar
+# key press
+
+take device
+x device
+w
+w
+drink milk
+# key press
+
+drop bottle
+x door
+# key press
+
+take paper
+# key press
+
+take paper
+in
+x ladder
+x saw
+fold paper
+# key press
+
+insert paper
+# key press
+
+drop knife
+climb ladder
+search straw
+take pitchfork
+down ladder
+w
+w
+x door
+# key press
+
+x bolt
+use meteorite
+# key press
+
+drop meteorite
+open door
+enter
+take disc
+x disc
+take crystal
+x crystal
+insert crystal in device
+# key press
+
+out
+w
+enter
+toss straw
+toss straw
+# key press
+
+drop pitchfork
+in hole
+# key press
+
+rub disc
+# key press
+
+in hole
+s
+# key press
+
+press orange
+# key press
+
+s
+help
+open door
+portal open
+s
+x spacecraft
+x sensor
+clean sensor with chamois
+# key press
+
+press green

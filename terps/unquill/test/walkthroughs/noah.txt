@@ -1,0 +1,613 @@
+# Noah (Mike Young, Lotus-Soft). From CASA solution 6986 (Dorothy Millard).
+open cupboard
+get coins
+examine table
+get key
+west
+kneel
+pray
+# two key presses
+
+
+east
+open iron door
+east
+drop key
+east
+east
+open door
+east
+up
+wait
+address people
+down
+get sacks
+open door
+west
+west
+get cart
+west
+drop cart
+get key
+unlock door
+open door
+west
+open wooden door
+south
+examine bench
+get hammer
+get axe
+open cupboard
+west
+drop sacks
+east
+# tin taken here: hands are full before the sacks are dropped
+get tin
+examine tin
+open door
+north
+open iron door
+east
+drop key
+east
+open door
+south
+examine shelves
+buy nails
+open door
+north
+west
+drop tin
+drop hammer
+drop axe
+get key
+unlock door
+open door
+west
+open wooden door
+south
+get saw
+west
+get sacks
+get potatoes
+get carrots
+east
+open door
+north
+open iron door
+east
+drop carrots
+drop potatoes
+drop saw
+unlock door
+open door
+west
+open wooden door
+south
+west
+get fruit
+in
+get spade
+out
+east
+open door
+north
+open iron door
+east
+drop fruit
+drop key
+get cart
+nw
+get trough
+se
+get axe
+get saw
+south
+south
+examine tree
+chop tree
+cut trunks
+get planks
+north
+north
+drop cart
+drop axe
+drop saw
+south
+south
+south
+east
+east
+get bucket
+read notice
+south
+get rope
+west
+nw
+dig
+tie rope
+to bucket
+lower bucket
+raise bucket
+sw
+west
+examine cave
+get flint
+east
+north
+north
+north
+north
+drop bucket
+drop flint
+drop spade
+get axe
+get saw
+get cart
+south
+drop cart
+up
+examine branch
+get brush
+down
+chop tree
+chop tree
+get cart
+get logs
+north
+drop saw
+drop axe
+drop brush
+north
+north
+east
+east
+drink water
+fill trough
+drop cart
+cross bridge
+examine bushes
+get knife
+cross bridge
+get cart
+west
+west
+south
+south
+drink water
+kill cows
+kill sheep
+drop knife
+get flint
+get cows
+get sheep
+south
+south
+south
+drop logs
+light fire
+cook cows
+cook sheep
+drop flint
+north
+north
+north
+get hammer
+get brush
+get bucket
+get tin
+south
+south
+south
+east
+east
+drop bucket
+west
+west
+north
+north
+north
+get saw
+south
+south
+south
+east
+east
+build ark
+drop saw
+drop hammer
+get bucket
+apply pitch
+drop brush
+drop bucket
+drop tin
+west
+west
+north
+north
+north
+get carrots
+get potatoes
+get fruit
+south
+south
+south
+east
+east
+wait
+# key press
+
+enter ark
+# key press
+
+score
+east
+north
+down
+west
+drop mutton
+north
+drop trough
+south
+south
+east
+get ladder
+north
+up
+north
+drop ladder
+open trapdoor
+drop cart
+get beef
+up
+east
+get glass
+south
+south
+drop fruit
+drop carrots
+drop potatoes
+drop beef
+west
+north
+north
+down
+get ladder
+south
+south
+drop ladder
+open trapdoor
+down
+get hay
+east
+north
+get cage
+get jug
+south
+west
+up
+south
+south
+drop cage
+north
+north
+north
+down
+west
+north
+fill jug
+fill glass
+south
+east
+up
+south
+south
+south
+pour water
+west
+pour water
+north
+pour water
+east
+north
+north
+down
+west
+north
+fill jug
+south
+east
+up
+south
+south
+east
+pour water
+south
+pour water
+west
+north
+north
+north
+west
+pour water
+east
+down
+west
+north
+fill jug
+south
+east
+up
+east
+pour water
+west
+north
+west
+pour water
+east
+east
+pour water
+west
+south
+down
+west
+north
+fill jug
+south
+east
+up
+south
+east
+pour water
+west
+north
+down
+east
+get worms
+get meat
+west
+up
+south
+south
+south
+throw worms
+north
+drop worms
+north
+north
+east
+throw meat
+north
+throw meat
+west
+drop meat
+drop jug
+drop glass
+# the solution has an extra east here
+south
+down
+east
+north
+get buns
+get honey
+get shoots
+get biscuits
+south
+west
+up
+south
+east
+throw buns
+west
+drop buns
+south
+east
+throw honey
+west
+drop honey
+west
+throw biscuits
+south
+throw hay
+east
+east
+throw shoots
+west
+north
+drop shoots
+drop biscuits
+north
+north
+west
+throw hay
+north
+throw hay
+east
+drop hay
+get glass
+south
+south
+get ladder
+north
+north
+drop ladder
+up
+east
+south
+south
+get salad
+get cocktail
+north
+eat meal
+west
+south
+south
+south
+west
+enter bed
+sleep
+east
+east
+wash
+west
+north
+north
+north
+down
+get jug
+east
+pour water
+west
+south
+down
+west
+north
+fill jug
+south
+get mutton
+east
+up
+north
+west
+pour water
+south
+pour water
+east
+east
+pour water
+west
+down
+west
+north
+fill jug
+south
+east
+up
+south
+east
+pour water
+west
+south
+east
+pour water
+south
+pour water
+west
+north
+north
+north
+down
+west
+north
+fill jug
+south
+east
+up
+south
+south
+west
+pour water
+south
+pour water
+east
+pour water
+drop jug
+open cage
+get cage
+north
+north
+north
+north
+up
+north
+open window
+open cage
+south
+east
+south
+south
+drop mutton
+drop glass
+north
+north
+west
+down
+south
+south
+south
+south
+open cage
+north
+get honey
+get worms
+get biscuits
+get shoots
+south
+throw worms
+east
+throw shoots
+north
+throw honey
+west
+west
+throw biscuits
+east
+north
+get buns
+east
+throw buns
+west
+north
+north
+get hay
+get meat
+east
+throw meat
+south
+throw meat
+west
+west
+throw hay
+north
+throw hay
+east
+south
+south
+south
+south
+west
+throw hay
+east
+north
+north
+north
+north
+up
+north
+open cage
+south
+east
+south
+south
+get salad
+get cocktail
+get glass
+north
+eat meal
+west
+south
+south
+west
+enter bed
+east
+east
+wash
+west
+north
+north
+north
+down
+south
+south
+west
+west

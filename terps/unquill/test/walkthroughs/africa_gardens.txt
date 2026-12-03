@@ -1,0 +1,132 @@
+# Africa Gardens (Tom Davis, Gilsoft)
+# CASA solution 10 by Zeljko Juric (Solution I)
+# two keys at the title pages, one for the arrival scene
+
+
+
+n
+n
+e
+get key
+n
+n
+e
+get matches
+w
+n
+e
+e
+get medallion
+w
+w
+s
+w
+w
+w
+w
+w
+drop key
+get food
+e
+e
+s
+w
+get waxcandle
+drop matches
+get kipper
+e
+s
+get ring
+n
+# the solution has one n too many here
+n
+drop ring
+w
+get dagger
+w
+w
+n
+drop medallion
+get cloak
+e
+e
+drop lighted candle
+d
+n
+n
+e
+w
+w
+w
+get diamonds
+e
+e
+s
+s
+u
+drop dagger
+get lighted candle
+w
+w
+get medallion
+s
+e
+drop medallion
+get key
+e
+e
+get ring
+e
+drop key
+s
+get book
+n
+e
+u
+n
+e
+n
+e
+# key press after the death masks
+
+spell ring
+n
+drop diamonds
+s
+w
+s
+w
+s
+d
+w
+get key
+e
+u
+n
+e
+n
+e
+n
+drop ring
+get diamonds
+e
+e
+s
+drop key
+s
+w
+s
+w
+spell ruby
+e
+n
+e
+drop diamonds
+get casket
+n
+drop ruby
+get key
+w
+spell treasure
+spell casket
+drop key

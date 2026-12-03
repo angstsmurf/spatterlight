@@ -1,0 +1,107 @@
+# Wizard, What Wizard? (Simon Allan) - CASA 1259, Solution 15568 by Terri Sheehan
+# two leading key presses (loading picture and introduction)
+
+
+inventory
+examine shelf
+take book
+take mortar
+take bowl
+examine table
+take white powder
+examine book
+wear talisman
+read book
+drop book
+go opening
+n
+help
+down
+up
+help
+up
+s
+n
+rub talisman
+redescribe
+go opening
+e
+n
+take shoots
+examine shoots
+s
+nw
+n
+help
+use white
+fill bowl
+cross stream
+help
+examine liquid
+powder beet
+give dwarf sugar
+examine dwarf
+carry me
+go n
+cross trunk
+# key press after the dwarf vanishes
+
+help
+n
+open door
+go doorway
+examine table
+examine rushes
+remove floorboards
+unlock drawer
+open drawer
+examine opening
+take paddle
+drop small key
+examine drawer
+redescribe
+take blue key
+take axe
+take chisel
+go opening
+n
+down
+help
+down
+n
+s
+down
+examine passage
+up
+examine wall
+take tile
+examine tile
+go opening
+examine cat
+help
+cat bowl
+climb cat
+up
+help
+unlock door
+open door
+go doorway
+help
+powder tile
+give dwarf tile
+n
+make boat
+rub talisman
+make boat
+take boat
+drag boat
+enter river
+paddle n
+help
+examine mirror
+smash mirror
+go opening
+
+
+
+

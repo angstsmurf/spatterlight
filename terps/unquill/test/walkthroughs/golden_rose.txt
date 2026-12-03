@@ -1,0 +1,237 @@
+# The Golden Rose (Parkins and Day, Adam Enterprises 1984).
+# CASA solution 1065 (Terri Sheehan), with solution 19870 (Dorothy Millard).
+# Leading empty lines are title key presses; "n" declines the instructions.
+# Departures: drink water right after the key; "down" is typed again after the
+# King's speech; "kill snake" (from 19870) added; "get mouse" repeated until
+# caught; "redescribe" lines left out.
+
+
+n
+e
+examine hedges
+n
+w
+w
+w
+examine green
+get farthing
+e
+s
+buy cake
+n
+e
+e
+s
+e
+e
+n
+n
+n
+n
+n
+w
+w
+w
+w
+w
+w
+examine dresser
+get bottle
+n
+move bath
+examine hole
+get specs
+wear specs
+s
+e
+e
+e
+e
+s
+empty bottle
+fill bottle
+n
+e
+e
+n
+examine hermit
+give cake
+get key
+drink water
+drop bottle
+s
+s
+w
+examine rubbish
+get staff
+e
+s
+w
+get rope
+e
+s
+up
+wake dwarf
+inventory
+down
+s
+s
+w
+assist man
+examine guard
+trip guard
+out
+drop staff
+w
+w
+n
+buy drink
+shake hand
+examine portcullis
+raise portcullis
+w
+down
+
+down
+push stone
+w
+s
+s
+examine chest
+open chest
+take shears
+drop key
+n
+examine floor
+get board
+n
+e
+u
+n
+u
+examine princess
+draw curtains
+w
+open box
+get amulet
+examine amulet
+wear amulet
+e
+pull rope
+e
+down
+e
+e
+examine pump
+examine oven
+get bread
+w
+n
+n
+e
+e
+give bread
+get sword
+down
+w
+w
+w
+n
+e
+examine snake
+kill snake
+get shield
+w
+w
+w
+kill lion
+get book
+read book
+get wand
+s
+drop book
+drop sword
+drop shield
+remove specs
+drop specs
+e
+n
+get ring
+examine ring
+wear ring
+e
+examine knitting
+get wool
+examine window
+up rope
+
+get phial
+examine potion
+give potion
+w
+w
+n
+examine door
+drink potion
+in
+drink potion
+e
+e
+e
+examine crevasse
+lay plank
+s
+w
+w
+get torch
+e
+e
+n
+w
+get match
+strike torch
+drop match
+w
+w
+w
+w
+e
+down
+get emerald
+up
+w
+give emerald
+w
+s
+wave wand
+get mouse
+get mouse
+get mouse
+n
+n
+examine owl
+give mouse
+n
+remove ring
+drop ring
+drop torch
+up
+drop wool
+n
+drop wool
+up
+drop wool
+s
+drop wool
+w
+drop wool
+s
+up
+examine statues
+n
+n
+cut rose
+s
+s
+turn statue
+w

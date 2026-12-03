@@ -1,0 +1,239 @@
+# Subsunk (Firebird; Peter Torrance & Colin Liddle). From Jacob Gunness's
+# solution (CASA 739), Solution_739_Subsunk.txt. Same inputs on C64, CPC, ZX.
+# Departures: ATTACH SUCKER (not "attach sucker to broom"), PLUNGE HANDBASIN;
+# OPEN LOCKER with the key (UNLOCK LOCKER is not understood); GET TAPE after
+# the safe opens (the solution forgets it); GET AERIAL after INSERT CABLE at
+# the transmitter (plugging it in puts the aerial on the floor).
+# No score in this game (SCORE says "This is no ARCADE GAME matey!").
+# "# (key)" marks an empty line that answers a key wait.
+# (key)
+
+# (key)
+
+# (key)
+
+e
+examine display
+s
+s
+w
+open cupboard
+get broom
+get cleaner
+w
+read note
+e
+e
+n
+n
+e
+e
+n
+e
+open toolbox
+get sucker
+get screwdriver
+e
+get knife
+e
+get beaker
+w
+w
+s
+examine button
+press button
+n
+w
+s
+w
+w
+s
+s
+e
+fill beaker
+attach sucker
+get broom
+plunge handbasin
+w
+n
+e
+scrape toast
+drop knife
+e
+examine holster
+get bullet
+examine ink
+e
+read manual
+w
+s
+examine desk
+open drawer
+examine photo
+get clip
+e
+e
+e
+get gun
+load gun
+w
+w
+w
+n
+w
+w
+s
+pick lock
+get bottle
+n
+d
+d
+e
+empty bottle
+drop bottle
+get pill
+dissolve pill
+e
+get cable
+w
+s
+drop clip
+get battery
+insert battery
+get cleaner
+n
+w
+u
+u
+e
+get strainer
+wear strainer
+w
+n
+e
+e
+n
+press switch
+clean dust
+press switch
+dismantle cleaner
+drop screwdriver
+get battery
+get cloth
+s
+w
+w
+w
+n
+jump
+get key
+s
+open locker
+fire gun
+drop gun
+drop key
+get aftershave
+go locker
+drink medicine
+drop beaker
+twiddle hook
+climb ladder
+get tube
+get spatula
+d
+leave locker
+n
+e
+s
+w
+spill acid
+drop battery
+e
+s
+w
+w
+w
+open door
+wear aftershave
+go door
+get yogurt
+get butter
+n
+e
+e
+e
+n
+e
+get scrapings
+get tube
+w
+n
+e
+e
+get yogurt
+pour yogurt
+mix
+get spatula
+w
+glue map
+read map
+w
+s
+e
+e
+e
+e
+get stethoscope
+wear stethoscope
+w
+w
+s
+e
+turn left
+turn left
+turn right
+get tape
+w
+n
+w
+w
+n
+u
+examine aerial
+read instructions
+insert cable
+get aerial
+d
+w
+get spring
+e
+s
+w
+open hatch
+go hatch
+e
+read motto
+e
+s
+examine teleprinter
+insert tape
+n
+e
+insert cable
+get aerial
+examine transmitter
+insert spring
+w
+w
+w
+n
+n
+smear butter
+on tube
+insert aerial
+pull lever
+s
+go hatch
+e
+e
+s

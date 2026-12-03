@@ -1,0 +1,131 @@
+# The Amazon Adventure, part 2 (AMIS, 1987, by Roberth Bergstrom), ZX Spectrum.
+# CASA 8162, solution 25328 by boldir (April 2024). Followed as written.
+# The game is won at "in" (flying home); it has no END, so the run stops there.
+# key press: the loading screen
+
+# the password from part 1, at the game's own prompt
+19l2 90jk
+# key press after "19l2 90jk"
+
+inventory
+examine box
+read note
+open box
+get dynamite
+get box
+west
+north
+north
+west
+cut ropes
+get stones
+east
+north
+north
+west
+examine jacket
+exam pocket
+get match
+catch animal
+jump rill
+# key press after "jump rill"
+
+north
+open box
+# key press after "open box"
+
+north
+examine tree
+break branch
+get branch
+cut wire
+north
+north
+north
+throw stones
+# key press after "throw stones"
+
+light match
+light branch
+light fuse
+# key press after "light fuse"
+
+north
+north
+get talisman
+south
+west
+north
+west
+get rope
+east
+south
+east
+south
+east
+east
+north
+west
+tie rope
+down
+get shovel
+up
+east
+cut wire
+# key press after "cut wire"
+
+south
+south
+read  letter
+north
+cut wire
+# key press after "cut wire"
+
+east
+examine dog
+# key press after "examine dog"
+
+# key press after "examine dog" (again)
+
+show talisman
+yes
+# key press after "yes"
+
+west
+north
+north
+dig hole
+go hole
+north
+east
+in
+read list
+# key press after "read list"
+
+help
+buy 1
+# key press after "buy 1"
+
+west
+west
+north
+open door
+east
+east
+lift blankets
+redescribe
+get irontube
+east
+open  locker
+break padlock
+r
+get fuel
+west
+west
+west
+west
+# key press after "west"
+
+in
+# key press: the ">KEY" after the closing message
+

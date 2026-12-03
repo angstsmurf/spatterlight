@@ -1,0 +1,186 @@
+# Giants (CASA 760, solution 1062 by Terri Sheehan)
+# key press on the title picture
+
+e
+s
+get sugar
+w
+s
+s
+e
+n
+hide
+get fly
+s
+w
+w
+w
+get seed
+s
+e
+s
+e
+throw sugar
+down
+w
+launch walnut
+board walnut
+feed frog
+e
+e
+w
+climb rock
+w
+w
+s
+s
+get bead
+e
+up
+up
+down
+s
+down
+e
+s
+climb gnome
+remove line
+down
+s
+w
+s
+w
+w
+s
+e
+up
+throw seed
+down
+w
+w
+e
+n
+e
+s
+hide
+s
+get pin
+n
+hide
+n
+w
+s
+w
+w
+s
+e
+up
+s
+climb rose
+up
+w
+w
+leap
+enter hole
+break web
+n
+throw bead
+leap
+e
+e
+up
+enter house
+w
+attach hook
+down
+e
+s
+search wagon
+get rope
+s
+e
+enter farm
+search farm
+get lance
+leave farm
+w
+w
+thru
+tie rope
+lower rope
+down
+tie thread
+push reel
+down
+s
+e
+s
+get hess
+e
+move paper
+enter hole
+w
+e
+roll button
+roll button
+leave cavity
+w
+s
+s
+tie hess
+throw pin
+climb hess
+get hess
+climb flex
+secure pin
+lower hess
+swing
+examine bottle
+get feather
+grab hess
+up
+get hess
+down
+jump
+n
+w
+w
+s
+throw pin
+get pin
+throw pin
+get pin
+throw pin
+climb hess
+down
+enter gate
+turn winch
+turn winch
+turn winch
+leave gate
+enter building
+get toothpick
+throw lance
+leave building
+leave
+n
+w
+s
+board engine
+extend ladder
+climb ladder
+climb flex
+w
+up
+lever
+type message
+down
+e
+down
+down
+down
+e
+enter
+enter building
+# key press after the winning message
+

@@ -1,0 +1,240 @@
+# The Legacy (Laurence Creighton, 1990). CASA 1590 solves Sierra Charlie 04's
+# two-part game of this name, so this one is derived from the database.
+# An empty line is a key press.
+# title pages and the will
+
+
+
+
+# the taxi: the card is in it
+sear cab
+
+get card
+pay driv
+out
+
+# a brick through the shack window: ladder, and a spade behind it
+s
+get bric
+n
+e
+brea wind
+
+x shac
+
+get spad
+get ladd
+w
+s
+inse card
+s
+
+# the ladder goes up to the passage under the trapdoor
+s
+in
+e
+u
+e
+e
+drop ladd
+w
+w
+d
+w
+# fishing rod, battery, lever, bone and a glass of water
+get rod
+s
+se
+x benc
+
+pull leve
+get batt
+nw
+n
+e
+in
+x nook
+
+get bone
+out
+e
+s
+e
+sear pant
+
+get glas
+# past the dog into the hothouse
+w
+n
+w
+w
+out
+w
+s
+give bone
+
+s
+drin glas
+drop glas
+x hoth
+
+get key
+get torc
+inse batt
+# unlock Uncle's private study
+n
+n
+e
+in
+e
+u
+n
+unlo door
+s
+d
+# wine and a rubber mat from the wine cellar
+e
+e
+torc on
+d
+get wine
+get mat
+u
+# the butler gets the wine; dig up a knife in the garden
+w
+s
+s
+give wine
+
+drop mat
+s
+w
+e
+dig
+
+drop spad
+get knif
+w
+n
+nw
+# the rats, and the infra-red device
+n
+d
+
+remo rat
+
+kill rat
+sear cell
+
+get infr
+u
+s
+get mat
+# the garage, mat over the oil
+n
+n
+w
+w
+out
+n
+pres butt
+
+w
+drop mat
+
+get magn
+tie magn
+drop infr
+e
+# fish the iron bar out of the pond
+s
+in
+s
+se
+e
+s
+w
+sw
+fish
+
+n
+w
+nw
+# open the crate for the hook, and fit it to the pole
+n
+n
+e
+open crat
+
+x crat
+
+get hook
+drop bar
+w
+s
+s
+w
+get pole
+atta hook
+# pull down the loft ladder and find the stamps
+e
+n
+n
+w
+u
+e
+e
+u ladd
+
+hook ring
+
+d
+u ladd
+sear atti
+
+get stam
+d
+# the log-on code is on a brick
+s
+get bric
+scra bric
+drop bric
+drop knif
+n
+# a fan to blow the dust in the nook
+w
+w
+d
+w
+n
+x desk
+
+get fan
+s
+e
+in
+on fan
+get disc
+drop fan
+out
+# the computer and the safe
+u
+n
+w
+spek rule
+
+inse disc
+
+3428 1975
+x safe
+
+get box
+# telephone for a taxi
+e
+s
+d
+w
+s
+439 4481
+
+

@@ -1,0 +1,128 @@
+# Time Quest (B.J. Curtis, 1984). Derived from the game's database; wins with
+# the full 100 points. Blank lines answer "press a key" pauses.
+# 2997: take the equipment; the suit in the cabinet holds the hatch key.
+
+
+open cabi
+
+ex suit
+get torc
+get helm
+wear helm
+torc on
+i
+unlo hatc
+open hatc
+in
+clos hatc
+# 450 AD: give the blind man the coins, then free Guinevere with the crowbar
+# and escort her over the bridge to Camelot.
+push a
+open hatc
+out
+s
+s
+w
+get coin
+e
+n
+w
+n
+w
+give coin
+e
+e
+get crow
+i
+in cave
+push boul
+out cave
+n
+n
+n
+w
+w
+cros
+n
+
+s
+cros
+s
+se
+e
+s
+in
+clos hatc
+# Rome: opening the pen sets the tigers on the gladiator.
+push b
+open hatc
+out
+e
+e
+e
+e
+open door
+w
+w
+w
+w
+in
+clos hatc
+# 1943: the rope, water for the wounded man, then Madison's cell in the
+# Gestapo HQ and his time vessel in the barn.
+push c
+open hatc
+out
+e
+e
+e
+e
+get rope
+w
+n
+in
+n
+get bowl
+s
+out
+s
+w
+w
+get water
+give water
+i
+drop bowl
+drop crow
+e
+e
+n
+e
+n
+n
+n
+n
+in
+ex desk
+get mortice key
+down
+unlo door
+in
+get note
+drop mortice key
+drop rope
+get pass
+read note
+out
+up
+out
+s
+s
+s
+s
+w
+s
+s
+in
+put pass
+in
+push lever

@@ -1,0 +1,294 @@
+# A Serpentine Tale (Black Tower 2, Zenobi). From the CASA solution 6558 (Black Tower 2 - A Serpentine's Tale).
+# The title page asks for B to begin. Blank lines are key presses at the
+# game's "press a key" pauses.
+# Key: the r1 .Z80 shows a loading picture that waits for a key; the other
+# files take this empty line as an empty command.
+
+b
+help
+
+exam chest
+get chest
+
+get box
+get knife
+get scroll
+read scroll
+
+look north
+
+exam object
+feel object
+r
+r
+
+swim
+swim
+
+grab tongue
+
+# WAIT starts the serpent's mouth timer; it opens on the fourth turn after,
+# stays open for two commands, then closes. The solution has only two R.
+wait
+r
+r
+r
+r
+
+get pot
+search debris
+
+wait
+r
+r
+r
+r
+
+get net
+cross out
+throw box
+swim north
+
+exam rocks
+get guano
+look north
+
+shout
+
+ask kaal
+give net
+
+u
+
+w
+n
+sw
+in
+ask tooman
+
+out
+ne
+in
+get plough
+out
+s
+e
+e
+n
+in smithy
+drop plough
+out
+s
+in
+exam lady
+exam produce
+get produce
+
+
+get ladder
+out
+n
+in inn
+exam customers
+# The customers leave 14 turns after EXAM CUSTOMERS; the solution waits twice.
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+get bottles
+
+get bottles
+out
+in smithy
+ask jasu
+out
+# The solution has N here; the inn is entered from the square.
+in inn
+in yard
+exam barrel
+
+get hoop
+put bottle
+out
+out
+in smith
+drop ladder
+get plough
+out
+s
+w
+w
+s
+drop plough
+n
+e
+e
+n
+in smithy
+get ladder
+out
+s
+w
+w
+n
+sw
+nw
+drop ladder
+exam tree
+up ladder
+get apple
+se
+s
+in
+get harness
+out
+n
+ne
+n
+u gate
+
+exam bess
+# Not in the solution: Bess lets you take her headcollar only after the apple.
+give apple
+get head
+harness bess
+open gate
+w
+s
+s
+s
+tie harness
+
+plough field
+plough field
+
+
+n
+n
+in
+get scroll
+get pot
+out
+sw
+in
+ask tooman
+out
+ne
+s
+e
+e
+n
+ne
+give pot
+
+sw
+in inn
+buy ale
+out
+in store
+
+buy lantern
+
+# The solution's OUT is dropped: the storekeeper already put you outside.
+se
+e
+s
+exam stone
+exam altar
+sleep
+
+exam altar
+
+e
+u
+exam bush
+crawl in
+exam coffin
+exam skeleton
+
+crawl out
+d
+w
+n
+w
+nw
+s
+w
+w
+n
+in
+get mattock
+tip sack
+# The solution has "Get, Sack".
+get sack
+out
+s
+s
+dig
+
+# Not in the solution: the skull has to be picked up.
+get skull
+
+n
+e
+e
+n
+se
+e
+s
+e
+u
+crawl in
+# The solution has PLACE HEAD.
+place skull
+
+
+drop mattock
+get torque
+wear torque
+search debris
+get tweezers
+crawl out
+d
+w
+n
+w
+nw
+in inn
+exam floor
+
+get bronze
+
+out
+in store
+
+
+buy spell
+
+se
+e
+exam stone
+read scroll
+
+# The solution says "drop everything except attire/torque/spell".
+drop tweezers
+drop lantern
+drop scroll
+remove attire
+drop attire
+unlock spell
+hit stone
+
+
+
+

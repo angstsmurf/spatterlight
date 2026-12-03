@@ -1,0 +1,414 @@
+# Beyond El Dorado (Laurence Creighton, Zenobi). From the CASA solution 9514
+# (walk-through by Dorothy Millard, Spectrum version), checked against
+# solution 1085.
+# Keys for the loading picture and the two intro pages (the .z80 shows the
+# loading screen first).
+
+
+
+east
+south
+examine tree
+examine bark
+examine hollow
+insert hand
+# key
+
+examine trowel
+north
+east
+in
+get jar
+talk doctor
+out
+east
+ne
+examine dog
+lind kennel
+# key
+
+get crowbar
+examine crowbar
+sw
+west
+west
+west
+south
+lind cottage
+# key
+
+get besom
+examine besom
+in
+east
+lind door
+# key
+
+get kerchief
+examine kerchief
+west
+south
+examine lamp
+lin lamp
+# key
+
+get wick
+examine wick
+down
+examine barrel
+pry hoop
+# key
+
+examine hoop
+up
+north
+out
+north
+east
+east
+east
+east
+south
+search ashes
+sweep ashes
+# key
+
+drop besom
+get pencil
+examine pencil
+south
+examine pole
+north
+north
+west
+ne
+wake dog
+# key
+
+wave hoop
+# key
+
+drop hoop
+get parchment
+sw
+west
+west
+west
+west
+nw
+# key
+
+wear kerchief
+nw
+search yard
+# key
+
+search yard
+# key
+
+get knife
+examine knife
+open knife
+# key
+
+squeeze wick
+# key
+
+open knife
+sharpen pencil
+# key
+
+drop wick
+drop knife
+get flint
+examine flint
+se
+drop kerchief
+south
+examine quicksand
+examine parchment
+join dots
+# key
+
+drop pencil
+examine parchment
+# key
+
+cross quicksand
+# key
+
+dig
+# key
+
+get silver coin
+examine silver coin
+dig
+dig
+# key
+
+# key
+
+get calumet
+examine calumet
+cross quicksand
+# key
+
+drop parchment
+north
+east
+south
+in
+east
+get hanger
+west
+south
+down
+lind barrel
+# key
+
+get swatter
+up
+north
+out
+north
+east
+east
+give silver coin
+# key
+
+inventory
+examine copper coin
+east
+east
+east
+examine rocks
+get rope
+examine hanger
+untwist hanger
+# key
+
+bend wire
+hook rope
+# key
+
+drop wire
+get rope
+# The spider turns up at random: six LUND ROCKs here (solution: repeat).
+lund rock
+lund rock
+lund rock
+lund rock
+lund rock
+lund rock
+# key
+
+# KILL SPIDER from solution 1085 (SWAT is not understood).
+kill spider
+# key
+
+drop swatter
+get spider
+west
+west
+west
+in
+give spider
+# key
+
+dip rope
+# key
+
+get jar
+out
+west
+west
+north
+examine turnstile
+insert copper coin
+# key
+
+north
+throw rope
+# key
+
+climb rope
+# key
+in
+north
+examine chief
+talk chief
+# key
+
+give calumet
+# key
+
+get ruby
+north
+north
+west
+west
+west
+west
+north
+north
+climb rope
+in
+north
+examine pentagram
+examine hole
+examine ruby
+insert ruby
+# key
+
+remove ruby
+# key
+
+get ruby
+lin jar
+# key
+
+get gum
+examine gum
+catch fireflies
+# key
+
+north
+# key
+
+east
+dig
+dig
+# key
+
+drop trowel
+get shell
+examine shell
+plug hole
+lin lake
+# key
+
+lin lake
+get boot
+examine boot
+get canoe
+# key
+
+bail water
+# key
+
+# key
+
+board canoe
+# key
+
+east
+east
+examine creeper
+climb creeper
+lind boulder
+get football
+down creeper
+# key
+
+east
+west
+drop ball
+wear boot
+kick ball
+# key
+
+# key
+
+east
+cross river
+east
+south
+examine haystack
+search path
+get rod
+examine rod
+strike flint
+# key
+
+get mallet
+south
+examine guard
+talk guard
+give ruby
+# key
+
+in
+south
+examine altar
+lund cover
+north
+east
+examine sarcophagus
+lin sarcophagus
+examine arm
+climb in
+shake hand
+# key
+
+enter trapdoor
+west
+south
+nw
+lin pool
+# key
+
+dip rod
+# key
+
+ne
+se
+south
+south
+touch wall
+# key
+
+drop rod
+push door
+# key
+
+enter temple
+examine ladder
+climb ladder
+# key
+
+pull lever
+turn ladder
+# key
+
+get jar
+get mallet
+down ladder
+# key
+
+south
+search floor
+# key
+
+examine figurine
+hit figurine
+# key
+
+drop mallet
+get key
+examine key
+north
+out
+north
+north
+nw
+sw
+enter trapdoor
+climb out
+west
+out
+north
+north
+talk chief
+# key
+
+give key

@@ -1,0 +1,140 @@
+# Crom (JAS / Celerysoft). From the CASA solution 2666, by Terri Sheehan (2010).
+# The tape holds all four parts, but UnQuill loads only the last one, "The
+# Fort of the Dark Lord", so this plays Part 4 of the solution only.
+# The Fort's entry code COSY is the one the City part gives when Crom
+# boards the Narcissus.
+cosy
+# key press after the voyage page
+
+i
+examine barrel
+pour wine
+in barrel
+# the barrel is carried out on the second turn
+wait
+wait
+out
+cut sack
+redescribe
+take flour
+n
+w
+w
+throw flour
+examine guard
+take keys
+unlock doors
+drop keys
+take uniform
+wear uniform
+sw
+ne
+w
+examine peasant
+e
+nw
+se
+n
+up
+e
+take cake
+w
+down
+s
+nw
+give cake
+examine evo
+se
+n
+up
+e
+e
+s
+take chalk
+n
+n
+e
+e
+s
+down
+ne
+down
+# key press after ducking under the water
+
+up
+up
+w
+n
+e
+open door
+e
+cut hand
+examine desk
+examine book
+w
+w
+w
+open door
+n
+# key press: the Dark Lord drags Crom back out
+
+w
+s
+s
+touch plate
+drop hand
+take key
+s
+e
+e
+n
+n
+open door
+w
+# key press: the door slams behind Crom and Evo
+
+up
+e
+take hook
+examine hook
+take mace
+w
+w
+draw pentacle
+pull priest
+examine priest
+examine rope
+e
+n
+examine blankets
+examine stepladder
+tie stepladder
+take blankets
+take stepladder
+s
+s
+hit bars
+drop mace
+tie blankets
+lower blankets
+n
+up
+place stone
+# key press after the stone is placed
+
+s
+out
+down
+w
+s
+w
+w
+down
+s
+e
+e
+in boat
+# key presses through the closing pages
+
+
+

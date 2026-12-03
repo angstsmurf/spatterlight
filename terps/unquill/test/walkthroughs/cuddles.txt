@@ -1,0 +1,408 @@
+# Cuddles (Gary Kelbrick / Eighth Day). From the CASA solution 149, walkthrough by Dorothy Millard (Spectrum version).
+# Key press for the title picture of the .z80 and Side A files; the .sna and
+# GI Games tape have none and answer "I don't understand".
+
+examine red
+examine plug
+get bowl
+drop bowl
+get brooch
+throw brooch
+n
+n
+examine purple
+w
+w
+s
+examine blue
+climb tree
+get teddy
+down
+n
+e
+e
+n
+examine mural
+examine green
+n
+w
+w
+examine sentry
+get hacksaw
+e
+e
+e
+examine potty
+examine yellow
+w
+s
+s
+# E into the railway hall (the solution leaves it out)
+e
+examine tunnel
+examine orange
+get orange
+examine orange
+drop orange
+n
+cut chain
+drop hacksaw
+get wand
+n
+n
+# The game SETs flag 17 here, then its process table adds 1 to it every turn
+# in this room; the Quill's PLUS stops at 255, so the horse stays gone.
+say dobbin
+drop wand
+n
+n
+get tricycle
+s
+w
+get doll
+e
+s
+s
+s
+s
+w
+n
+n
+w
+w
+give doll
+w
+w
+lower flag
+get undies
+e
+e
+e
+e
+s
+s
+e
+n
+n
+n
+n
+e
+e
+use undies
+examine cupboard
+get suit
+examine cupboard
+drop undies
+get glass
+w
+wear suit
+w
+s
+s
+s
+s
+w
+s
+ride tricycle
+s
+w
+fix mirror
+look
+get candle
+examine door
+knock door
+get watch
+w
+nw
+w
+s
+s
+e
+s
+w
+s
+w
+s
+s
+s
+get spider
+n
+n
+n
+e
+n
+e
+n
+w
+w
+w
+n
+drop spider
+get curds
+s
+w
+w
+w
+down
+get bucket
+up
+e
+e
+e
+e
+e
+e
+s
+w
+s
+w
+w
+examine watch
+w
+w
+w
+up
+examine panel
+close door
+belt up
+2
+3
+ignition
+1
+look
+down
+dig
+drop watch
+drop spade
+get cheese
+n
+get rocket
+s
+up
+close door
+belt up
+2
+3
+ignition
+down
+e
+e
+e
+e
+e
+n
+e
+n
+w
+n
+n
+tie rocket
+light fuse
+w
+w
+examine stocking
+get potion
+e
+e
+drop teddy
+drop candle
+s
+s
+e
+s
+w
+s
+s
+s
+s
+put cheese
+look
+get mouse
+n
+get armour
+wear armour
+n
+n
+w
+s
+s
+w
+w
+push humpty
+look
+get apple
+w
+e
+e
+e
+n
+n
+e
+n
+e
+s
+s
+e
+e
+w
+w
+n
+n
+w
+s
+w
+s
+s
+w
+w
+w
+e
+e
+e
+n
+n
+e
+n
+e
+s
+s
+e
+e
+give apple
+w
+w
+n
+n
+w
+s
+w
+s
+s
+w
+w
+w
+look
+get ticket
+e
+e
+e
+n
+n
+e
+n
+e
+n
+w
+n
+n
+get teddy
+n
+n
+down
+drop teddy
+drop suit
+drop armour
+drop mouse
+drink potion
+drop bottle
+get teddy
+n
+n
+up
+w
+drop teddy
+sw
+s
+get hole
+n
+ne
+e
+down
+s
+s
+up
+s
+s
+s
+s
+w
+w
+w
+w
+w
+w
+w
+give hole
+w
+w
+w
+give ticket
+w
+examine stall
+get balloon
+# Eleven E to the snowman, not the thirteen the solution gives
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+n
+n
+n
+n
+down
+get mouse
+n
+n
+up
+w
+sw
+s
+nw
+w
+w
+blow balloon
+w
+drop mouse
+look
+examine floor
+open door
+down
+e
+e
+up
+se
+n
+ne
+get teddy
+nw
+w
+w
+w
+s
+s
+s
+get calf
+n
+n
+n
+e
+swap calf
+w
+s
+e
+plant seeds
+up
+up
+up
+follow rainbow
+follow rainbow
+follow rainbow
+w
+wish teddy

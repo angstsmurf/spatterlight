@@ -1,0 +1,250 @@
+# The Bermuda Triangle (Laurence Creighton), CASA solution 1105 by Sherwin
+# two intro key presses
+
+
+exam pockets
+# key press
+
+get notes
+# four key presses (the crash)
+
+
+
+
+e
+zx 13
+e
+n
+w
+exam blanket
+# key press
+
+get poncho
+wear poncho
+e
+e
+exam sink
+# key press
+
+get mortar
+w
+n
+get spade
+dig
+dig
+# key press
+
+get ladder
+s
+s
+e
+e
+exam chasm
+e
+exam floor
+get floor
+w
+put floor
+# key press
+
+e
+# GET ALL is not understood: take the things one at a time
+get poncho
+get ladder
+get notes
+get mortar
+wear poncho
+w
+cross bridge
+d
+s
+e
+give ladder
+# key press
+
+up ladder
+search ledge
+# key press
+
+search ledge
+# key press
+
+get pin
+get record
+exam record
+down ladder
+w
+walk round
+# key press
+
+remove poncho
+n
+smother fire
+# 2 key presses
+
+
+s
+w
+w
+buy kerosene
+e
+e
+n
+drop mortar
+get lantern
+fill lantern
+drop tin
+drop lantern
+s
+w
+s
+s
+exam tree
+w
+# key press
+
+w
+ne
+get key
+sw
+e
+e
+insert key
+# key press
+
+n
+n
+e
+s
+# key press
+
+w
+s
+w
+buy bottle
+e
+n
+e
+e
+e
+up ladder
+get reed
+down ladder
+exam reed
+insert reed
+down ladder
+w
+s
+play recorder
+# key press
+
+s
+get mattock
+drop recorder
+n
+n
+walk round
+# key press
+
+n
+get lantern
+get mortar
+s
+w
+s
+s
+w
+w
+ne
+search nook
+get coin
+loose soil
+drop mattock
+get coin
+sw
+e
+e
+e
+say gypsy
+cross palm
+w
+w
+w
+n
+drink thrice
+n
+w
+n
+give bottle
+s
+exam monolith
+read runes
+# key press
+
+kiss monolith
+# key press
+
+light lantern
+s
+s
+w
+sw
+get vial
+grind vial
+w
+w
+get iron
+w
+n
+w
+down
+help
+drink potion
+w
+up ladder
+insert iron
+up ladder
+extinguish lantern
+e
+get barrel
+w
+n
+e
+exam paper
+read paper
+w
+w
+w
+red herring
+exam safe
+# key press
+
+press switch
+e
+n
+exam console
+insert pin
+# key press
+
+search scientist
+# key press
+
+get whistle
+s
+e
+n
+u
+e
+n
+light lantern
+in barrel
+roll barrel
+exam barrel
+pull ring
+e
+s
+blow whistle
+# key press
+
+e
+in

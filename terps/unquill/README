@@ -4,13 +4,21 @@ UnQuill in Spatterlight
 This is UnQuill as a Glk interpreter: it plays Quill games, and nothing
 else. The disassembler, the Z-code converter and the options for them that
 the manual page below describes (-tx, -g, -O and the rest) are gone. The
-only option left is -l, which treats a Spectrum database as a later one
-when the interpreter cannot tell.
+options left are -l, which treats a Spectrum database as a later one when
+the interpreter cannot tell, and -p N, which starts at part N of a tape or
+disk that holds several.
 
-It reads Spectrum .sna, .z80 and .tzx files, CPCEMU .sna snapshots, VICE
-.s64 snapshots and C64 .t64 tape images. Lines starting with # are the
-interpreter's own commands (#undo, #save, #restore, #restart, #quit,
-#transcript, #help), and never reach the game.
+It reads Spectrum .sna, .z80, .tzx and .mgt (+D disk) files, CPCEMU .sna
+snapshots, VICE .s64 snapshots and C64 .t64 tape and .d64 disk images. Lines
+starting with # are the interpreter's own commands (#undo, #save, #restore,
+#restart, #quit, #transcript, #help, and #part N on a tape or disk with several
+parts), and never reach the game.
+
+A tape or disk with several parts starts at the first. On a .t64 tape or
+.d64 disk each program with a database is a part, and on a CPC or +3 .dsk
+disk each such file, in the order of the directory. A part that
+saves its position at the end is followed by the next one, which loads it. When
+any other part ends, the interpreter asks whether to load the next.
 
 Each source file opens with a comment saying what it holds. TODO.md says
 what has been done to the code and what is left, and test/ has the
@@ -294,7 +302,7 @@ UNQUILL(1)					       UNQUILL(1)
    Actions are:
        (actions marked * are only available in later games)
 
-       INVEN  Display player's inventory
+       INVEN  Display player's inventory; this ends the entry, as DONE does
 
        DESC   Describe current room, stop scanning table.
 

@@ -22,7 +22,7 @@
 #include "unquill.h"
 #include "display.h"
 
-static uchar doproc(ushort table, uchar verb, uchar noun);
+static uchar doproc(ushort table, int all, uchar verb, uchar noun);
 static uchar matchword(char **wordbeg);
 
 /* --- Interpreter-level UNDO ------------------------------------------------
@@ -134,7 +134,9 @@ static const char *match_word(const char *line, const char *word)
  * the game's own parser runs, so they never count as a turn or clash with a
  * game's vocabulary. */
 enum { META_NONE, META_UNDO, META_RESTORE, META_SAVE,
-       META_RESTART, META_QUIT, META_TRANSCRIPT, META_HELP };
+       META_RESTART, META_QUIT, META_TRANSCRIPT, META_HELP, META_PART };
+
+static int meta_number;	/* the number after #part, or 0 */
 
 /* Each meta-command word, the action it maps to and its line in the #help
  * listing. A word with no help line is another name for the one before it,
@@ -145,6 +147,7 @@ static const struct { const char *name; int id; const char *help; } meta_words[]
     { "restore",    META_RESTORE,    "restore a saved position" },
     { "restart",    META_RESTART,    "start the game again from the beginning" },
     { "quit",       META_QUIT,       "stop playing" },
+    { "part",       META_PART,       "start another part of the game" },
     { "transcript", META_TRANSCRIPT, "start/stop recording a transcript" },
     { "script",     META_TRANSCRIPT, NULL },
     { "help",       META_HELP,       "show this list" },
@@ -172,6 +175,13 @@ static int meta_command(const char *line, int allow_bare)
 	if (!rest) continue;
 	while (*rest == ' ' || *rest == '\t'
 	       || *rest == '\r' || *rest == '\n') rest++;
+	if (meta_words[k].id == META_PART)
+	{
+	    meta_number = 0;
+	    while (isdigit((uchar)*rest) && meta_number < 100)
+		meta_number = 10 * meta_number + *rest++ - '0';
+	    while (isspace((uchar)*rest)) rest++;
+	}
 	if (*rest == '\0') return meta_words[k].id;
     }
     return META_NONE;
@@ -185,7 +195,8 @@ static void print_meta_help(void)
     glk_printf("\nInterpreter commands (type with the '#'):\n");
     for (k = 0; k < NMETA; k++)
     {
-	if (!meta_words[k].help)
+	if (!meta_words[k].help
+	    || (meta_words[k].id == META_PART && tape_parts < 2))
 	    continue;
 	glk_printf("  #%-10s %s", meta_words[k].name, meta_words[k].help);
 	if (k + 1 < NMETA && !meta_words[k + 1].help)
@@ -224,6 +235,10 @@ void undo_reset(void)
     undo_count = 0;
     just_undid = 0;
 }
+
+/* input_count when the process table last kept the position for the next
+ * part (see savegame). */
+static unsigned long kept_at;
 
 /* Handle the prompt shown after the game ends (death or victory), once the
  * game's own "would you like to play again?" message has been printed. Reads
@@ -289,11 +304,15 @@ void initgame(void)
 	clock_last = time(NULL);
     }
 
+    /* Only the game's own objects count as carried: the table ends with
+     * 0xFF, and what the copy reads past that is not objects (The Sea
+     * Phantom has a stray 0xFE there at 225). */
+    kept_at = (unsigned long)-1;
     NUMCAR = 0;
     for (n = 0; n < NOBJPOS; n++)
     {
 	objpos[n] = zmem(obase + n);
-	if (objpos[n] == LOC_CARRIED) NUMCAR++;
+	if (n < nobj && objpos[n] == LOC_CARRIED) NUMCAR++;
     }
 }
 
@@ -328,7 +347,12 @@ DB xsum		;XOR of all bytes except the 0102h.
 */
 #define SAVE_FILE_LEN (3 + STATE_LEN + 1)
 
-void savegame(void)
+/* Set while the process table runs: a SAVE or LOAD there is the game's own,
+ * and the only ones that hand the position from one part of a game to the
+ * next (see parts.c). */
+static int in_process_table;
+
+int savegame(void)
 {
     uchar buf[SAVE_FILE_LEN];
     uchar xor = 0;
@@ -345,29 +369,69 @@ void savegame(void)
 	xor ^= buf[n];
     buf[SAVE_FILE_LEN - 1] = xor;
 
+    if (in_process_table && part_save(buf, SAVE_FILE_LEN))
+    {
+	/* Some parts never END: the process table saves again and again
+	 * (Operation Berlin part 1), and on tape the player reset the
+	 * machine and loaded the next part. */
+	if (kept_at == input_count)
+	    return 1;
+	kept_at = input_count;
+	glk_put_string("[The position is kept for the next part.]\n");
+	return 0;
+    }
     fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
 					filemode_Write, 0);
     if (!fref)
-	return;
+	return 0;
     str = glk_stream_open_file(fref, filemode_Write, 0);
     glk_fileref_destroy(fref);
     if (!str)
     {
 	glk_put_string("Could not create the save file.\n");
-	return;
+	return 0;
     }
     glk_put_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+    save_origin_write(str);
     glk_stream_close(str, NULL);
+    return 0;
+}
+
+/* Whether a save file's bytes are one this game can load. */
+static int save_file_fits(const uchar *buf)
+{
+    uchar xor = 0;
+    int n;
+
+    for (n = 2; n < SAVE_FILE_LEN - 1; n++)
+	xor ^= buf[n];
+    return xor == buf[SAVE_FILE_LEN - 1] && buf[0] == 2 && buf[1] == 1
+	   && buf[2] == fileid;
+}
+
+/* Load the position an earlier part of the game kept (see parts.c). */
+static int load_part(void)
+{
+    uchar buf[SAVE_FILE_LEN];
+    char from[256];
+
+    if (!part_load(buf, SAVE_FILE_LEN, from, sizeof from) || !save_file_fits(buf))
+	return 0;
+    unpack_state(buf + 3);
+    glk_put_string("[The position saved at the end of ");
+    glk_put_string(from);
+    glk_put_string(" is loaded.]\n");
+    return 1;
 }
 
 void loadgame(void)
 {
     uchar buf[SAVE_FILE_LEN];
-    uchar xor = 0;
+    char from[256];
     frefid_t fref;
     strid_t str;
     glui32 got;
-    int n;
+    int origin;
 	/* input_count when the player last cancelled the file dialog. */
     static unsigned long cancelled_at = (unsigned long)-1;
 
@@ -380,6 +444,10 @@ void loadgame(void)
 	 * they had to say they want out: end the game rather than open the dialog
 	 * for ever. A key the game asked for in between, as Robin of Sherlock
 	 * part 2 does, does not count (see input_count). */
+	/* Before the first turn (and after a restart), the game's own LOAD
+	 * takes the position the previous part kept, if there is one. */
+    if (in_process_table && TURNLO == 0 && TURNHI == 0 && load_part())
+	return;
     if (cancelled_at == input_count)
     {
 	glk_put_string("No saved position was loaded, and the game cannot "
@@ -401,22 +469,28 @@ void loadgame(void)
 	return;
     }
     got = glk_get_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+    origin = got == SAVE_FILE_LEN ? save_origin_read(str, from, sizeof from)
+				  : SAVED_UNKNOWN;
     glk_stream_close(str, NULL);
     if (got < SAVE_FILE_LEN)
     {
 	glk_put_string("Read error on the save file.\n");
 	return;
     }
-    for (n = 2; n < SAVE_FILE_LEN - 1; n++)
-	xor ^= buf[n];
-    if (xor != buf[SAVE_FILE_LEN - 1] || buf[0] != 2 || buf[1] != 1
-	|| buf[2] != fileid)
+    if (!save_file_fits(buf))
     {
 	glk_put_string("That is not a suitable save file\nPress RETURN...");
 	getch();
 	return;
     }
     unpack_state(buf + 3);
+	/* The runner loads a position saved in any game; say whose it was. */
+    if (origin == SAVED_ELSEWHERE)
+    {
+	glk_put_string("[This position was saved in ");
+	glk_put_string(from);
+	glk_put_string(".]\n");
+    }
 }
 
 
@@ -555,6 +629,19 @@ static int handle_meta(const char *line, uchar *desc)
 	if (yesno() != 'Y') return LINE_AGAIN;
 	estop = 1;	/* glk_main restarts the game */
 	return LINE_LEAVE;
+    case META_PART:
+	if (tape_parts < 2)
+	    glk_printf("\nThere is only one part here.\n");
+	else if (meta_number < 1 || meta_number > tape_parts)
+	    glk_printf("\nThis is part %d of %d.\n", tape_part, tape_parts);
+	else
+	{
+	    glk_printf("\nStart part %d? ", meta_number);
+	    if (yesno() != 'Y') return LINE_AGAIN;
+	    part_wanted = meta_number;
+	    return LINE_LEAVE;
+	}
+	return LINE_AGAIN;
     case META_QUIT:
 	glk_printf("\nStop playing this game? ");
 	if (yesno() != 'Y') return LINE_AGAIN;
@@ -598,7 +685,9 @@ void playgame(void)
 	    desc = 0;
 	}
 
-	r = doproc(proctab, 0xFF, 0xFF);	/* The Process Table */
+	in_process_table = 1;
+	r = doproc(proctab, 1, 0xFF, 0xFF);	/* The Process Table */
+	in_process_table = 0;
 	if (r == 2)		/* DESC */
 	{
 	    desc = 1;
@@ -635,8 +724,7 @@ void playgame(void)
 	}
 	VERB = verb;
 	noun = matchword(&p);
-	NOUN = noun;
-	if (noun == 0xFF) noun = 0xFE;
+	NOUN = noun;	/* 0xFF if there was none */
 
 		/* v0.7.5: the response table runs after the attempt to move. */
 	if (try_move(verb))
@@ -644,7 +732,7 @@ void playgame(void)
 	    desc = 1;
 	    continue;
 	}
-	r = doproc(resptab, verb, noun);	/* The Response Table */
+	r = doproc(resptab, 0, verb, noun);	/* The Response Table */
 	if (r == 2)		/* DESC */
 	    desc = 1;
 	else if (r == 3)	/* END */
@@ -736,15 +824,21 @@ void listat(uchar locno)
 
 
 
-static uchar ffeq(uchar x,uchar y)  /* Match x with y, 0FFh matches any */
+/* Does a table entry's word match the word typed? 0xFF in the entry (_)
+ * matches any word, or none. 0xFF typed (no word) matches only that: a game
+ * may give a real word the number 254 (Earthshock's COLLAR), so "no noun"
+ * can't be stood in for by 254. */
+static uchar word_match(uchar typed, uchar entry)
 {
-    return (uchar)((x == 0xFF) || (y == 0xFF) || (x == y));
+    return (uchar)(entry == 0xFF || entry == typed);
 }
 
 
 
 
-static uchar doproc(ushort table, uchar verb, uchar noun)
+/* Run a table: every entry if `all` (the process table), else those whose
+ * words match. */
+static uchar doproc(ushort table, int all, uchar verb, uchar noun)
 {
     ushort ccond;
     uchar done = 0; /* Done returns: 0 for fell off end of table
@@ -760,11 +854,10 @@ static uchar doproc(ushort table, uchar verb, uchar noun)
 	ccond = zword(table++);
 	table++;
 
-	if (ffeq(verb,tverb) && ffeq(noun,tnoun))
+	if (all || (word_match(verb, tverb) && word_match(noun, tnoun)))
 	{
 	    t = condtrue(ccond);
-			/* Skip over condition clauses */
-	    while (zmem(ccond++) != 0xFF);
+	    ccond = cond_end(ccond);	/* the actions follow the conditions */
 	    if (t)
 	    {
 		done = runact(ccond,noun);
@@ -784,7 +877,7 @@ uchar autobj(uchar noun)  /* Find object number for AUTOx actions */
     uchar n;
 
     if (dbver == 0) return 0xFF;
-    if (noun > 253) return 0xFF;
+    if (noun == 0xFF) return 0xFF;	/* no noun */
     for (n = 0; n < nobj; n++) if (noun == zmem(objmap + n)) return n;
     return 0xFF;
 }

@@ -1,0 +1,95 @@
+# Duncan Bowen Adventure. From the CASA solution 24621 by equinox.
+south
+get banana
+south
+east
+get torch
+west
+up
+north
+get batteries
+put batteries in torch
+south
+south
+east
+east
+east
+get ticket
+west
+north
+peel banana
+feed gorilla
+get gun
+go hole
+up
+west
+north
+get bullets
+load gun
+down
+east
+down
+west
+west
+west
+shoot triffid
+get spade
+east
+east
+east
+up
+east
+up
+east
+east
+give ticket
+# The game asks whom to give it to; the answer is TO PORTER.
+to porter
+east
+east
+press red button
+# Key press: Press any key.
+
+get wood
+south
+south
+south
+examine pond
+drop spade
+get silver bullet
+load gun
+get spade
+west
+examine undergrowth
+dig mound
+drop spade
+get hairpin
+east
+east
+examine door
+knock door
+# Key press: Press any key.
+
+east
+east
+drop hairpin
+get hammer
+down
+open coffin
+stake dracula
+# Key press: Press any key.
+
+get hairpin
+north
+examine panel
+press panel
+light torch
+north
+look
+shoot werewolf
+north
+east
+up
+examine chest
+pick lock
+examine chest

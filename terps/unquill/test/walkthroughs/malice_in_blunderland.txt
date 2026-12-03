@@ -1,0 +1,190 @@
+# Malice in Blunderland (Steve Taylor) -- from CASA solution 7154 by Dorothy Millard
+# key press: title page
+
+open door
+get coin
+examine card
+insert coin
+get coin
+get receiver
+dial 999
+fire
+# key press
+
+e
+read sign
+s
+inventory
+wear specs
+get book
+read book
+study book
+drop book
+get fiver
+out
+n
+out
+w
+w
+enter shop
+# key press
+
+inventory
+browse goods
+buy spade
+out
+e
+e
+n
+give cheque
+examine radio
+open panel
+get battery
+out
+w
+w
+wait
+n
+n
+w
+n
+dig
+get handle
+e
+get pickaxe
+get helmet
+examine helmet
+attach battery
+inventory
+get hook
+look under bench
+get gasmask
+wear gasmask
+w
+s
+push button
+enter elevator
+# key press
+
+w
+s
+e
+s
+e
+examine dust
+get key
+w
+n
+w
+n
+n
+open door
+unlock door
+smash door
+drop pickaxe
+n
+examine box
+look
+get bottle
+inventory
+read label
+drink bottle
+unlock door
+open door
+go door
+examine table
+n
+n
+w
+get string
+tie string
+e
+s
+s
+throw hook
+climb string
+get disc
+d
+n
+n
+w
+w
+n
+get sandwich
+dig
+get mirror
+drop spade
+s
+e
+e
+e
+e
+d
+s
+open cupboard
+examine cupboard
+look
+get mouse
+give sandwich
+look
+get mouse
+n
+n
+w
+insert disc
+push switch
+push enter
+# key press
+
+e
+e
+n
+e
+s
+e
+s
+ne
+e
+e
+open door
+go door
+show mirror
+go door
+u
+examine door
+open door
+attach handle
+open door
+go door
+examine painting
+s
+w
+s
+get paper
+read paper
+n
+e
+insert coin
+push 15
+look
+get cheese
+eat cheese
+n
+d
+# key press
+
+u
+jump
+s
+w
+# GREENHOUSE: walking west already went in
+get pot
+out
+s
+w
+w
+w
+give gasmask
+w
+enter cave
+get chalice

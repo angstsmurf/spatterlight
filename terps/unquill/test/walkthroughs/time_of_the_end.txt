@@ -1,0 +1,169 @@
+# Time of the End -- CASA solution 6932 (Dorothy Millard, written for the C64)
+# Empty lines are key presses.
+# Departures: INFO at once in the great hall (waiting gets you killed); nine E before
+# the sandworm appears; D, OPEN DOOR, OUT, S, S after BLOW DUST. Ends at 95%.
+
+inventory
+examine coin
+examine sandwich
+examine handkerchief
+read graffiti
+n
+w
+w
+get bar
+e
+read graffiti
+s
+buy newspaper
+read newspaper
+drop newspaper
+d
+give coins
+e
+get orb
+info
+
+s
+s
+s
+s
+examine workbench
+get cloak
+examine cloak
+wear cloak
+e
+examine orb
+smash orb
+wait
+
+
+wait
+wait
+examine cage
+d
+lift sandshoe
+d
+d
+e
+e
+e
+d
+eat food
+info
+
+tell story
+e
+e
+e
+s
+se
+fly window
+examine room
+get key
+out
+n
+n
+w
+in
+read book
+out
+e
+s
+se
+d
+kill me
+get jackdaw
+u
+unlock door
+s
+get laser
+s
+press 4
+w
+sit chair
+n
+n
+u
+u
+get jug
+give water
+
+
+drop jug
+get ruby
+get hooks
+e
+say kilroy
+e
+e
+fire laser
+e
+e
+e
+e
+e
+e
+e
+e
+e
+ride sandworm
+e
+pat animal
+n
+drop ruby
+s
+get rock
+swim
+get cloak
+wear cloak
+push 1
+e
+get bar
+w
+follow me
+e
+fix equipment
+open door
+n
+drop rock
+u
+u
+u
+knock window
+in
+get sonic
+out
+u
+u
+u
+u
+u
+in
+get branch
+sweep dust
+lever trapdoor
+drop branch
+get dust
+d
+d
+use sonic
+examine hatchway
+send animal
+d
+d
+d
+d
+d
+blow dust
+d
+open door
+out
+s
+s
+push 2
+u
+e
+
+
+

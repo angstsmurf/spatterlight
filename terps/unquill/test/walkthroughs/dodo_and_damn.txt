@@ -1,0 +1,352 @@
+# Dodo and Damn (R.C.L. Software, ZX Spectrum)
+# From CASA solution 1511 by Terri Sheehan (Solution_1511_Dodo_and_Damn.txt)
+# two key presses at start-up
+
+
+inventory
+take oars
+search drawer
+# key press after FOUND SOMETHING
+
+take lighter
+take watch
+wear watch
+lift sofa
+
+take pin
+east
+south
+se
+south
+west
+north
+nw
+north
+north
+nw
+ne
+north
+take sticks
+north
+cross bridge
+examine line
+
+take blanket
+wipe boot
+west
+search dresser
+
+take torch
+switch on
+take knife
+move dresser
+east
+cross bridge
+south
+south
+sw
+se
+south
+south
+se
+south
+west
+take paraffin
+south
+take box
+north
+east
+north
+nw
+north
+north
+nw
+ne
+north
+west
+examine tree
+pour paraffin
+burn tree
+
+take charcoal
+east
+south
+east
+tear box
+look
+take cardboard
+write out
+east
+drop charcoal
+drop lighter
+pin sign
+east
+west
+# key press after the dwarf runs off
+
+enter lavvy
+
+take mag
+read mag
+pull chain
+search lavvy
+
+take hook
+leave lavvy
+north
+take rubber
+south
+east
+north
+north
+say follow to muggins
+tear blanket
+tie strip
+
+say follow to muggins
+south
+south
+west
+west
+west
+north
+west
+muggins help
+
+untie wire
+look
+take rope
+take spikes
+east
+north
+cross bridge
+west
+insert hook
+tie rope
+pull rope
+take carpet
+untie rope
+
+take rope
+east
+cross bridge
+south
+west
+nw
+north
+make tent
+drop sticks
+enter tent
+sleep
+leave tent
+north
+take rod
+ne
+east
+insert rod
+insert hand
+take pouch
+west
+sw
+south
+south
+se
+east
+south
+east
+east
+east
+east
+insert coin
+take tea
+west
+south
+south
+listen people
+buy ale
+
+take ale
+drink ale
+north
+north
+west
+west
+west
+north
+west
+nw
+north
+north
+ne
+nw
+turn sign
+south
+pour tea
+south
+west
+read list
+buy porridge
+take porridge
+buy scone
+take scone
+east
+hide in c5
+# key press
+
+wait
+wait
+wait
+# four key presses during the ride
+
+
+
+
+cut tyres
+drop knife
+tie tyres
+
+take boat
+north
+north
+examine bridge
+north
+throw scone
+north
+east
+take tv
+examine tv
+watch tv
+drop torch
+drop coin
+drop pouch
+take barrel
+take table
+west
+# the solution has four SOUTHs here; the bridge is pulled from the south side of the canyon
+south
+south
+south
+pull bridge
+
+down
+board boat
+glue oar
+drop porridge
+board boat
+
+take boat
+take toffee
+show mag
+drop mag
+take toffee
+east
+north
+switch on
+look
+drop table
+# NORTH crawls through the tunnel straight to the orcs; a key press replaces the solution's EAST
+north
+
+muggins help
+east
+down
+take pebble
+board boat
+# key press (the solution's NORTH here only shows that the troll blocks the way)
+
+throw plug
+drop oars
+north
+kick grunk
+search grunk
+
+take shirt
+east
+north
+# hands are full: the spikes go down before the starch is taken
+drop spikes
+take starch
+south
+west
+west
+# Dodo can carry no more: the shirt is worn early (the solution wears it after starching)
+wear shirt
+take saw
+east
+north
+drop toffee
+north
+west
+turn tap
+pour starch
+insert shirt
+east
+south
+south
+east
+up
+# key press after the arrow
+
+saw boards
+shout
+down
+north
+search vula
+
+take key
+south
+up
+# key press after the arrow
+
+north
+tie rubber
+north
+bend bars
+west
+pour gum
+east
+south
+# chance element: five LOOKs (not in the solution) make the shot hit with this RNG
+look
+look
+look
+look
+look
+fire catapult
+
+north
+north
+search straw
+
+down
+press blue
+down
+south
+south
+south
+down
+east
+unlock chest
+take tips
+read tips
+west
+up
+# key press after the arrow
+
+north
+north
+north
+down
+press red
+# three key presses during the game of Zunips
+
+
+
+take ring
+press green
+wear ring
+east
+east
+east
+south
+south

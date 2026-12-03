@@ -1,0 +1,258 @@
+# Robyn Hode part 2 -- CASA 1410 (Terri Sheehan), Solution_1410_Robyn_Hode.txt
+# password and code from the end of part 1
+snod henge
+6080
+330z
+inventory
+drop horn
+buy sword
+ne
+e
+e
+e
+e
+talk to monk
+sw
+w
+w
+w
+s
+rob guy
+e
+e
+se
+s
+s
+e
+s
+enter
+take torch
+leave
+talk to tuck
+s
+e
+e
+e
+examine stone
+take gold
+# adapted: find Friar Tuck outside the town gate and give gold to townfolk on the way
+w
+w
+w
+n
+n
+w
+n
+n
+nw
+w
+w
+give gold
+n
+e
+e
+e
+ne
+talk to tuck
+sw
+w
+w
+w
+s
+e
+e
+se
+s
+s
+e
+s
+s
+nw
+w
+w
+n
+enter
+examine church
+robyn hode
+# key press
+
+s
+sw
+n
+ne
+n
+examine table
+take plans
+n
+take plans
+look
+take large key
+down
+examine doors
+unlock door
+take ladder
+open door
+take large key
+open door
+up
+s
+ne
+examine plans
+n
+e
+e
+n
+n
+n
+e
+n
+down
+se
+ne
+light torch
+e
+s
+down
+examine door
+unlock door
+up
+se
+s
+sw
+s
+se
+sw
+w
+nw
+n
+up
+down
+down
+sw
+nw
+w
+w
+sw
+sw
+drop ladder
+down
+right
+take torch
+open door
+w
+up
+robyn hode
+down
+w
+s
+w
+up
+n
+n
+# key press
+
+s
+up
+up
+hail john
+s
+w
+w
+n
+up
+s
+e
+n
+take casket
+s
+s
+examine desk
+examine desk
+examine parchment
+n
+w
+n
+up
+e
+e
+s
+up
+examine lancet
+down
+n
+up
+open door
+open casket
+inventory
+give casket
+down
+n
+w
+down
+n
+e
+s
+examine room
+move chest
+open trapdoor
+up
+examine passage
+move bag
+left bag
+kiss maid
+down
+n
+examine passage
+s
+w
+w
+examine fireplace
+kill soldier
+enter
+down
+examine passage
+pull lever
+down
+take torch
+down
+down
+down
+drop plans
+take ladder
+ne
+ne
+e
+e
+se
+ne
+up
+s
+se
+e
+ne
+nw
+n
+ne
+n
+nw
+d
+open door
+take chest
+up
+n
+w
+extinguish torch
+sw
+nw
+up
+s
+s
+w
+s
+s
+s
+w
+sw
+enter church
+examine church
+score

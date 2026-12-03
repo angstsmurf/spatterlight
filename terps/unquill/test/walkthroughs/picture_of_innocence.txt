@@ -1,0 +1,177 @@
+# A Picture of Innocence (Central Solutions). From the CASA solution 554, by CJ Egern (1999).
+# Key press: the r1 releases wait for a key after the title picture; the others
+# just answer it with "I don't understand".
+
+drop card
+drop telegram
+enter
+nw
+ne
+enter
+nw
+get branch
+enter
+get jacket
+leave
+se
+wear jacket
+n
+enter
+drop jacket
+u
+e
+enter
+get knife
+sharpen branch
+leave
+w
+d
+d
+get wood
+u
+get jacket
+wear jacket
+leave
+# The solution says E here; the castle entrance only leads south.
+s
+drop jacket
+leave
+e
+enter
+w
+enter
+get hammer
+# The solution has GET NAZIS.
+get nails
+make ladder
+drop hammer
+leave
+e
+leave
+s
+e
+enter
+enter
+use lance
+skin bear
+drop lance
+drop knife
+n
+d
+get pebbles
+u
+u
+w
+w
+enter
+get putty
+leave
+e
+e
+d
+drop ladder
+s
+get coat
+leave
+leave
+w
+enter
+n
+nw
+e
+make snowman
+w
+se
+run east
+wear coat
+ne
+enter
+get coin
+leave
+sw
+se
+n
+# The solution reads "snow, (snww is the directions the man wants.)".
+snww
+get whistle
+s
+nw
+w
+s
+drop coat
+get sledge
+leave
+drop sledge
+e
+enter
+enter
+n
+get ladder
+u
+n
+n
+nw
+give sweet
+ne
+sw
+s
+d
+drop ladder
+s
+leave
+# One more LEAVE than the solution, out of the cliff painting.
+leave
+w
+get sledge
+n
+drop putty
+w
+enter
+get jacket
+wear jacket
+n
+enter
+drop jacket
+u
+blow whistle
+drop whistle
+enter
+get key
+leave
+e
+e
+enter
+give coin
+leave
+w
+w
+d
+get jacket
+wear jacket
+leave
+s
+drop jacket
+leave
+e
+get putty
+enter
+ne
+look up
+use putty
+enter
+unlock door
+open door
+drop key
+# The solution has E W W; it is three times west to the corridor end.
+w
+w
+w
+enter
+get gun
+leave
+n
+wear gloves
+enter
+use spell
+enter
+shoot bardon

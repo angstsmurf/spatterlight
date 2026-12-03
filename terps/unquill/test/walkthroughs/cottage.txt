@@ -1,0 +1,223 @@
+# The Cottage - CASA solution 26600, NiMuSi
+# first two lines are key presses at the title page
+
+
+w
+w
+n
+e
+x duck
+x scalpel
+cut duck
+get seeds
+drop duck
+drop scalpel
+x seeds
+plant seeds
+drop seeds
+w
+n
+lift mat
+get key
+unlock door
+drop key
+open door
+go door
+n
+x mirror
+s
+w
+get box
+n
+n
+get can
+s
+s
+# the can is filled at the kitchen tap, on the way back
+fill can
+e
+s
+s
+e
+water seeds
+drop can
+w
+s
+w
+strike match
+get tenner
+drop box
+drop match
+e
+e
+e
+e
+e
+n
+x shelves
+buy torch
+s
+e
+s
+x items
+buy kit
+n
+w
+w
+w
+w
+w
+n
+e
+get flower
+w
+n
+drop penny
+drop coin
+go door
+e
+x document
+put flower
+l
+go gap
+on torch
+x desk
+open drawer
+pick lock
+l
+drop kit
+get cutting
+get journal
+get blue
+x cutting
+drop cutting
+x journal
+drop journal
+u
+w
+s
+s
+s
+e
+e
+e
+n
+n
+n
+e
+u
+unlock door
+drop blue
+open door
+go door
+move pants
+l
+get diary
+x diary
+# key press
+
+drop diary
+w
+d
+s
+s
+s
+w
+w
+w
+n
+n
+go door
+n
+go mirror
+# key press
+
+n
+n
+# key press
+
+n
+n
+e
+climb rock
+e
+x pocket
+get wallet
+x wallet
+drop wallet
+x bag
+get notebook
+x notebook
+# two key presses
+
+
+drop notebook
+w
+d
+w
+s
+s
+go door
+w
+s
+s
+e
+s
+s
+e
+# pacing: re-rolls the creature's random appearance in the control room
+w
+e
+w
+e
+w
+e
+w
+e
+open sesame
+go hole
+x switch
+flick switch
+s
+w
+n
+n
+w
+n
+n
+e
+s
+go mirror
+# key press
+
+s
+s
+get parcel
+go door
+e
+go gap
+open parcel
+u
+w
+n
+go mirror
+# key press
+
+n
+w
+s
+s
+e
+s
+s
+e
+go hole
+# key press
+
+throw grenade
+# key press
+
+s
+w
+n
+n

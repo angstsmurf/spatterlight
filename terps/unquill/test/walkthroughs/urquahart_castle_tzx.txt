@@ -1,0 +1,229 @@
+# Urquahart Castle (Colin Sellwood) -- CASA 3596, Solution 13804
+# (Dorothy Millard)
+# tzx version: one title-page key press fewer than the .z80
+# key press (title pages)
+
+# key press
+
+s
+s
+e
+get clothes
+wear clothes
+w
+s
+s
+get whisky
+n
+n
+serve whisky
+n
+get note
+read note
+drop note
+e
+u
+examine button
+step on
+s
+get crowbar
+examine crowbar
+n
+d
+w
+s
+w
+get hacksaw
+examine hacksaw
+e
+n
+w
+u
+u
+s
+d
+examine lid
+push lid
+lever lid
+drop crowbar
+examine skeleton
+cut finger
+get ring
+cut arm
+drop hacksaw
+get ring
+wear ring
+u
+get hook
+examine hook
+n
+d
+break door
+s
+get parchment
+read parchment
+drop parchment
+n
+get bottle
+d
+e
+e
+u
+drop hook
+get matches
+d
+w
+s
+s
+s
+drop matches
+s
+s
+w
+examine plant
+examine bottle
+pour poison
+get lodestone
+e
+get spade
+dig
+dig
+get rock
+examine rock
+n
+n
+w
+examine dwarf
+get rope
+throw rock
+get rope
+e
+n
+n
+n
+e
+u
+drop spade
+get hook
+tie rope
+get rope
+get spade
+e
+u
+u
+wave lodestone
+drop lodestone
+get key
+examine key
+drop rope
+climb down
+dig
+drop spade
+unlock box
+drop key
+open box
+get mirror
+examine mirror
+get scroll
+read scroll
+drop scroll
+climb up
+get cheese
+n
+d
+w
+d
+w
+get boots
+wear boots
+s
+s
+s
+drop mirror
+get matches
+d
+drop cheese
+e
+get lamp
+# the lit match is a separate object that has to be picked up first
+light match
+get lit
+light lamp
+drop lit
+drop matches
+get lamp
+w
+u
+pull lever
+w
+examine dwarf
+examine pockets
+get rag
+e
+n
+e
+get food
+w
+s
+d
+e
+e
+n
+w
+w
+feed troll
+s
+sw
+nw
+read sign
+n
+examine bat
+whistle
+wet rag
+get rag
+ne
+examine wall
+push wall
+e
+s
+get mirror
+clean mirror
+drop rag
+pull lever
+s
+get spanner
+n
+d
+e
+e
+examine frankenstein
+e
+get phial
+examine phial
+read glass
+examine bath
+examine liquid
+w
+pour ether
+examine frankenstein
+unscrew bolt
+drop spanner
+get bolt
+examine bolt
+e
+push frankenstein
+w
+w
+w
+u
+w
+get crystal
+e
+drop lamp
+get mirror
+n
+n
+n
+n
+reflect sun
+n

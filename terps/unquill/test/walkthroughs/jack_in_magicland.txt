@@ -1,0 +1,100 @@
+# Jack in Magicland -- CASA 2956, Solution 6942 (Dorothy Millard, Spectrum version)
+# four key presses past the title pages
+
+
+
+
+n
+yes
+w
+w
+s
+e
+u
+go
+u
+u
+u
+u
+u
+u
+s
+s
+get sword
+s
+open sesame
+e
+e
+e
+s
+u
+d
+s
+e
+s
+d
+get ring
+u
+e
+fight
+e
+explore
+e
+n
+get lamp
+w
+one
+w
+get chest
+get book
+n
+w
+e
+s
+u
+get food
+d
+e
+s
+down
+e
+e
+e
+u
+w
+w
+eat food
+w
+u
+w
+blue
+d
+e
+e
+s
+w
+w
+w
+u
+u
+n
+swim
+# key press
+
+u
+switch it on
+hide
+# key press
+
+e
+e
+e
+e
+n
+rub lamp
+open grating
+read tag
+bagdad
+# key press
+
+hello

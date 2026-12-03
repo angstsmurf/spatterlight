@@ -1,0 +1,125 @@
+# Slack Bladder (Moonchild Software). Solution: CASA 3425, Solution 11135, boldir.
+# Script 6 of 6: part 2, third visit (240 of 255 points).
+# Empty lines are key presses. The parts alternate between the two sides, carrying the saved position.
+
+
+get all
+n
+
+n
+n
+n
+n
+n
+
+n
+n
+n
+n
+n
+n
+n
+read plaque
+n
+read decree
+
+n
+e
+n
+w
+drop all
+e
+s
+w
+s
+s
+s
+s
+s
+s
+s
+s
+s
+
+s
+s
+s
+s
+s
+
+s
+get all
+n
+
+n
+n
+n
+n
+n
+
+n
+n
+n
+n
+n
+n
+n
+n
+n
+w
+n
+e
+drop all
+n
+
+
+
+
+n
+
+
+
+press 1
+s
+get robes
+wear robes
+get crucifix
+get bible
+get box
+get wine
+get gold
+n
+
+
+open box
+s
+n
+
+
+
+press 2
+s
+drop robes
+get regalia
+wear regalia
+get crown
+get sceptre
+get orb
+n
+
+
+
+s
+e
+s
+w
+s
+s
+
+y
+
+
+
+
+
+

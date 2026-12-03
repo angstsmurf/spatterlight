@@ -1,0 +1,466 @@
+# Laskar's Crystals (ZX). Solution: CASA 669, Solution 939 (Terri Sheehan)
+# three key presses: introduction, dedication, the boatman
+
+
+
+search boat
+# key press
+
+take matches
+out
+# key press
+
+i
+take bamboo
+examine bamboo
+w
+n
+w
+search leaves
+take handle
+examine handle
+w
+cut creeper
+# key press
+
+drop knife
+e
+e
+ne
+examine circle
+examine gap
+# key press
+
+take spade
+sw
+dig mound
+# key press
+
+dig mound
+# key press
+
+w
+w
+sw
+dig
+drop spade
+take dart
+examine dart
+drop handle
+drop matches
+w
+w
+help
+throw dart
+e
+e
+ne
+e
+e
+take bird
+take boot
+examine boot
+w
+w
+sw
+drop bird
+drop boot
+w
+w
+drop all
+e
+e
+take handle
+take matches
+w
+w
+drop all
+e
+e
+take bird
+take boot
+w
+w
+drop bird
+take coin
+take handle
+nw
+take bow
+w
+n
+w
+w
+w
+examine plant
+drop bow
+e
+e
+e
+take blade
+examine blade
+fit blade
+# key press
+
+use boot
+help
+give coin
+# key press
+
+w
+chop sapling
+# key press
+
+# key press
+
+take coin
+w
+w
+drop all
+e
+e
+take sapling
+e
+s
+e
+se
+s
+put sapling across stream
+e
+e
+take syringe
+examine syringe
+take coconut
+w
+w
+n
+e
+e
+ne
+e
+e
+s
+e
+take hat
+# key press
+
+inject serum
+examine hat
+drop syringe
+w
+n
+w
+w
+take creeper
+sw
+w
+w
+take matches
+take bird
+take bamboo
+s
+e
+e
+wear hat
+shake palm
+# key press
+
+wear hat
+shake palm
+# key press
+
+# key press
+
+# key press
+
+drop hat
+take coconut
+examine coconut
+tie creeper
+w
+w
+fill coconut
+# key press
+
+n
+nw
+w
+n
+w
+w
+w
+water plant
+# key press
+
+drop coconut
+examine plant
+pick berry
+# key press
+
+take berry
+eat berry
+take coin
+take bow
+take boot
+climb plant
+# key press
+
+take coin
+take matches
+take bird
+take boot
+take bow
+w
+examine vulture
+help
+throw bird
+# key press
+
+e
+take bamboo
+w
+down
+help
+examine rocks
+drop all
+examine leaves
+take rocks
+throw rocks
+# key press
+
+w
+# key press
+
+jump w
+# key press
+
+search bank
+get umbrella
+examine umbrella
+read label
+jump e
+# key press
+
+e
+# key press
+
+drop umbrella
+w
+# key press
+
+jump s
+# key press
+
+examine wreck
+help
+break strut
+# key press
+
+take strut
+examine strut
+examine panel
+jump n
+# key press
+
+e
+# key press
+
+take leaves
+w
+# key press
+
+jump s
+# key press
+
+drop leaves
+prise panel
+# key press
+
+examine panel
+in aircraft
+# key press
+
+take lamp
+take hairgrip
+examine lamp
+examine hairgrip
+out
+drop strut
+jump n
+# key press
+
+e
+# key press
+
+take boot
+take bamboo
+take coin
+w
+# key press
+
+jump s
+# key press
+
+se
+in
+examine squaw
+give boot
+# key press
+
+examine jar
+examine substance
+put jar down
+examine chest
+pick lock
+# key press
+
+examine chest
+# key press
+
+take talisman
+examine talisman
+insert bamboo
+# key press
+
+out
+d
+e
+# key press
+
+help
+dangle talisman
+# key press
+
+e
+e
+ne
+help
+give coin
+# key press
+
+i
+insert batteries
+sw
+s
+on lamp
+s
+take arrow
+e
+w
+n
+n
+off lamp
+drop all
+w
+w
+up
+nw
+jump n
+# key press
+
+e
+# key press
+
+take matches
+take bow
+w
+# key press
+
+jump s
+# key press
+
+take strut
+take dynamite
+se
+down
+e
+e
+drop all
+take arrow
+w
+w
+up
+in
+take jar
+dip arrow
+put jar down
+out
+down
+e
+e
+take lamp
+take dynamite
+take matches
+take strut
+s
+on lamp
+s
+e
+on dynamite
+put dynamite
+w
+n
+n
+take bow
+drop matches
+s
+s
+e
+e
+s
+off lamp
+fire arrow
+# key press
+
+examine vulture
+break claw
+s
+# key press
+
+e
+examine sages
+umba rell
+e
+e
+examine altar
+examine candlestick
+take taper
+# key press
+
+examine pentagram
+read runes
+drink potion
+sip potion
+scratch pentagram
+# key press
+
+examine niche
+take silver
+drop bow
+take taper
+w
+n
+examine mat
+prise nail
+# key press
+
+drop strut
+take mat
+drop mat
+in
+# key press
+
+# key press
+
+oil hinges
+# key press
+
+in hut
+take violet
+touch violet
+# departure: the solution omits picking the crystal up again
+take violet
+out
+e
+in boat
+# key press after the closing speech
+

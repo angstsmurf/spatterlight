@@ -1,0 +1,163 @@
+# Dusk over Elfinton, part 2 (Spectrum) - CASA solution 7087 by Dorothy Millard
+# Key presses: the title page, then Mithril's speech.
+
+
+up
+get stone
+examine stone
+east
+examine grille
+examine padlock
+break padlock
+drop stone
+east
+east
+north
+west
+get ladder
+examine ladder
+east
+north
+drop ladder
+climb ladder
+examine chain
+get anvil
+hook anvil to chain
+down
+examine grain
+untie orc
+get rope
+up
+out
+get ladder
+east
+west
+east
+south
+south
+west
+south
+# Key press: the lizardmen appear.
+
+examine bushes
+enter pool
+dive
+examine lizardman
+get ankh
+up
+swim south
+drop ladder
+climb ladder
+south
+west
+throw rope
+pull rope
+drop rope
+west
+south
+examine door
+read message
+go time warp
+# Key press: sucked into the void.
+
+east
+south
+east
+east
+enter shed
+examine firewood
+get axe
+examine axe
+examine shelf
+get crowbar
+examine crowbar
+get trowel
+examine trowel
+out
+west
+dig
+drop trowel
+get worm
+west
+north
+east
+# Key press: an apple falls on the tramp.
+
+climb tree
+examine nest
+give worm
+examine nest
+look
+get sapphire
+examine sapphire
+down
+west
+west
+enter cottage
+down
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+open door
+drop crowbar
+enter idol
+up
+get bottle
+examine bottle
+down
+out
+south
+south
+south
+south
+south
+south
+south
+south
+south
+south
+east
+south
+east
+north
+chop tree
+climb tree
+enter barrel
+# Key press: the barrel comes to rest.
+
+south
+east
+north
+examine lizardmen
+get keys
+open trapdoor
+south
+south
+south
+get corkscrew
+open bottle
+examine seat
+press button
+# Added: six items is the limit, and GET RUBY with full hands prints
+# nothing at all; drop the corkscrew first.
+drop corkscrew
+get ruby
+east
+examine bookcase
+east
+south
+move boxes
+up
+north
+up
+# Key presses: arrival at the tower top, dusk, and the ending.
+
+
+

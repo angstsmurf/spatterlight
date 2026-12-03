@@ -1,0 +1,249 @@
+# The Extricator (Eighteam, Precision Games)
+# Solution: CASA 813, Solution_1124, by Stefano Lorenzin
+# five key presses for the introduction pages
+
+
+
+
+
+examine scarecrow
+get shovel
+s
+s
+s
+dig
+dig
+dig
+enter tunnel
+s
+s
+remove hat
+fill hat
+s
+read plaque
+n
+n
+n
+e
+examine skeleton
+get walkman
+get spanner
+w
+s
+s
+s
+unscrew grill
+enter airduct
+n
+examine desk
+examine computer
+examine walkman
+insert tape
+press play
+s
+w
+fill tube
+get wooden key
+e
+n
+e
+n
+read sign
+examine rubbish
+get letter
+examine letter
+s
+w
+s
+w
+w
+drop letter
+look
+get red pass
+e
+e
+n
+e
+n
+e
+e
+unlock door
+e
+examine cupboard
+examine switches
+type 6524
+wear hat
+get laser
+w
+w
+w
+s
+w
+s
+w
+w
+n
+insert red pass
+drop red pass
+s
+w
+u
+w
+examine beds
+get bug
+examine bug
+w
+drop shovel
+get tree
+examine tree
+n
+w
+s
+pull string
+hold breath
+n
+n
+drop walkman
+get cell key
+w
+d
+examine deckchairs
+drop spanner
+get sunglasses
+examine sunglasses
+wear sunglasses
+n
+w
+n
+examine plant
+give bug
+s
+e
+s
+s
+u
+s
+examine planks
+get zonk
+examine zonk
+d
+get red pass
+insert red pass
+drop red pass
+drop zonk
+drop cell key
+insert yellow pass
+drop yellow pass
+n
+examine stool
+get remote control
+examine remote
+s
+w
+w
+examine fridge
+get bottle
+e
+n
+n
+examine bench
+get iron
+w
+examine shelf
+get plastic key
+e
+s
+s
+e
+s
+read sign
+kill guard
+drop laser
+examine guard
+get watch
+examine watch
+wind watch
+wear watch
+s
+s
+examine pile
+get chip
+examine chip
+s
+up
+press button
+up
+examine desk
+drop remote
+get green pass
+examine door
+replace chip
+drop chip
+drop iron
+d
+n
+n
+n
+n
+s
+get yellow pass
+insert yellow
+drop yellow
+get zonk
+get cell key
+insert green pass
+drop green pass
+examine door
+e
+read sign
+s
+examine locker
+open locker
+drop plastic key
+get boots
+examine boots
+wear boots
+get mirror
+examine mirror
+n
+e
+examine dial
+type 17
+e
+examine screen
+s
+examine machine
+insert zonk
+pull lever
+d
+examine pile
+get jacket
+examine jacket
+u
+n
+w
+w
+n
+e
+reflect beam
+e
+unlock door
+e
+get professor
+examine professor
+give bottle
+w
+w
+w
+s
+w
+get green pass
+insert green pass
+insert silver pass
+insert silver pass
+get ignition key
+n
+examine switches
+insert ignition key
+turn ignition key
+press ignition switch

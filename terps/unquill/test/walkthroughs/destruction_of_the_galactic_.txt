@@ -1,0 +1,57 @@
+# The Destruction of the Galactic Empire (Wilson & Ashton) - CASA solution 7078, Dorothy Millard
+# title key press
+
+# s at the title screen starts the game
+s
+i
+examine suit
+d
+n
+n
+press green
+w
+press green
+w
+s
+n
+w
+yes
+examine droid
+w
+get case
+open case
+read paper
+n
+e
+n
+press up
+lazer guard
+e
+e
+e
+e
+e
+push button
+music
+examine map
+pull drawer
+push button
+out
+e
+e
+n
+jump
+n
+n
+move grill
+w
+w
+w
+push button
+natokilroy
+lazer generator
+bay1
+out
+u
+push button
+pull lever

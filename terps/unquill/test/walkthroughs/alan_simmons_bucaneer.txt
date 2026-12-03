@@ -1,0 +1,92 @@
+# Alan Simmons: Bucaneer (Viking / Brainstorm Enterprise, 1987), Italian.
+# CASA 2275, solution 23554 (no author named in the file).
+# Premi un tasto per continuare = press a key: an empty line.
+# key press (title screen)
+
+# the password from the magazine, given at the top of the solution
+flint
+# key press after the password
+
+o
+sali
+scendi
+esamina cabina
+prendi occhiali
+esci
+tuffati
+raggiungi la spiaggia
+s
+esamina asse
+prendi uncino
+e
+esamina ancora
+prendi corda
+o
+n
+n
+n
+e
+sali
+unisci gancio corda
+prendi sasso
+scendi
+o
+n
+e
+lancia corda
+arrampicati
+# key press
+
+entra nella grotta
+rompi il lucchetto
+esamina il baule
+lascia sasso
+prendi lanterna
+esci
+accendi lanterna
+lascia occhiali
+arrampicati
+# key press
+
+o
+s
+s
+e
+scava
+prendi lanterna
+entra
+spoglia pirata
+prendi vestito
+indossa vestito
+# solution: ASPETTA (until the water lifts you to the ceiling). Wearing the clothes already ends there, and the extra turn lets the tide fall before the hole is searched, so ASPETTA is left out
+# key press
+
+esamina soffitto
+infila mano in foro
+# key press
+
+esci
+esamina pergamena
+# solution: O, S, S, E, ENTRA; that leads back into the sea cave. The hermit's cave (fins, tank, snorkel) is reached O, N, N, N, S, E, ENTRA
+o
+n
+n
+n
+s
+e
+entra
+posa lampada
+prendi pinne
+prendi bombola
+prendi boccaglio
+esci
+o
+n
+e
+sali
+sali
+indossa pinne
+metti boccaglio
+tuffati
+immergiti
+entra nel relitto

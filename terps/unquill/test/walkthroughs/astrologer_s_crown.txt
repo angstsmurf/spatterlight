@@ -1,0 +1,142 @@
+# Astrologer's Crown (Astrocalc). From the CASA solution 27542 (walkthrough).
+# Keys: four key presses, for the title picture and the three instruction screens.
+
+
+
+
+wear watch
+9
+o
+get atlas
+i
+i
+drop atlas
+drop watch
+3
+o
+buy sceptre
+a
+a
+hit orb
+get ephemeris
+a
+a
+buy gauntlet
+wear gauntlet
+c
+c
+c
+put hand
+get table
+i
+i
+drop ephemeris
+drop table
+1
+buy plaque
+o
+buy crowbar
+a
+a
+hit twin
+get ticket
+a
+a
+a
+twist nymph
+get catalogue
+i
+i
+drop ticket
+drop catalogue
+10
+buy key
+i
+2
+o
+open leather
+get dictionary
+i
+i
+9
+o
+buy card
+c
+c
+press top
+get grammar
+i
+i
+drop dictionary
+drop grammar
+10
+o
+buy medal
+a
+a
+a
+twist horn
+get energy
+a
+a
+a
+buy paper
+read paper
+a
+a
+a
+a
+feaw
+get perseverance
+i
+i
+drop energy
+drop perseverance
+11
+o
+buy message
+c
+c
+read message
+get bible
+get gibran
+c
+c
+c
+c
+buy note
+read note
+i
+i
+12
+o
+knock knock
+get psychology
+i
+i
+drop gibran
+drop psychology
+6
+o
+buy pick
+a
+a
+a
+a
+pick chest
+get ra
+a
+a
+buy neutraliser
+c
+use neutraliser
+get computer
+i
+i
+drop ra
+drop computer
+# Three key presses after the victory, then N at the replay prompt.
+
+
+
+n

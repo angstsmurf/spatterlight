@@ -1,0 +1,253 @@
+# The Manor of Doom (Rob Stringer) -- from CASA solution 2172 by Juan Duc
+# key press: title page
+
+# key press
+examine car
+north
+east
+examine pot
+take small key
+west
+south
+unlock car
+enter car
+drop small key
+take axe
+open glove compartment
+take torch
+leave
+north
+west
+examine tree
+cut tree
+drop axe
+# departure: in this version the fallen tree has to be examined
+examine tree
+take rucksack
+examine rucksack
+wear rucksack
+take house key
+east
+north
+examine door
+unlock door
+drop house key
+light torch
+enter
+examine clock
+wind clock
+swing pendulum
+take paper
+read paper
+examine armour
+west
+examine bookcase
+examine books
+pull book
+open cupboard
+take antidote
+east
+north
+up
+west
+open door
+open chest
+drink antidote
+drop bottle
+take spectacles
+wear spectacles
+take rope
+take pump
+leave
+east
+drop rope
+drop pump
+down
+south
+east
+east
+examine picture
+move picture
+read paper
+# key press
+
+open safe
+4920
+drop paper
+remove spectacles
+drop spectacles
+take gold
+west
+take matchbox
+open drawer
+take hacksaw
+west
+cut armour
+drop hacksaw
+take rusty key
+drop gold
+# departure: the solution drops the matchbox here too, but it is wanted later
+take mask
+east
+east
+north
+unlock door
+drop rusty key
+wear mask
+enter
+north
+give mask
+take woman
+south
+south
+remove mask
+drop mask
+south
+take long key
+west
+west
+north
+up
+east
+unlock door
+drop long key
+west
+take rope
+east
+enter
+examine man
+give woman
+# key press
+
+move bed
+open trapdoor
+drop rope
+down
+drop matchbox
+take ladder
+up
+south
+leave
+west
+drop ladder
+up
+up
+move hatch
+up
+examine tea chest
+take dinghy
+down
+down
+down
+# departure: pick the pump up again on the landing
+take pump
+down
+south
+take gold
+north
+up
+east
+enter
+examine man
+inflate dinghy
+drop pump
+down
+# departure: pull the rope free, tie the dinghy to the stake with it, then fetch the treasure
+get rope
+get rope
+north
+tie dinghy
+# key press
+
+south
+take matchbox
+open suitcase
+take treasure
+north
+enter dinghy
+untie rope
+out
+east
+east
+examine woman
+give matchbox
+sit down
+open cupboard
+move coats
+take petrol
+close cupboard
+leave
+west
+west
+west
+west
+examine stones
+move stone
+east
+east
+north
+drop treasure
+north
+on
+move cap
+pour petrol
+off
+open bin
+take cardboard
+take pen
+write
+stop
+drop pen
+north
+north
+north
+north
+north
+open door
+enter
+examine man
+pay landlord
+take beers
+give beer
+drink beer
+pay man
+# departure: the ignition key is left on the table
+
+take ignition
+open door
+leave
+south
+east
+drop sign
+enter phone
+examine identity card
+open directory
+read number
+173 1254
+0110 7301
+# key press
+
+leave
+take sign
+west
+south
+south
+south
+south
+south
+drop sign
+take treasure
+north
+on
+insert key
+start bike
+west
+north
+north
+off
+enter
+0110 7301
+a13 255h
+open deposit box
+drop treasure
+close deposit box

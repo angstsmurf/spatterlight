@@ -1,0 +1,467 @@
+# The Well of Zol - from CASA solution 996 (solutionarchive.com; solver not named)
+# key presses for the title page and the author's note
+
+
+e
+e
+n
+examine floorboards
+pull floorboard
+# key press
+
+s
+w
+w
+s
+examine stream
+put floorboard
+# key press
+
+n
+w
+lind stump
+# key press
+
+get bird
+examine bird
+examine feathers
+# key press
+
+pluck feather
+# key press
+
+# key press
+
+w
+search grass
+get scythe
+examine scythe
+examine tree
+climb tree
+# repeated: the bark is slippery
+climb tree
+# key press, then one more empty line (an extra turn)
+
+
+d
+e
+e
+e
+e
+e
+u
+u
+n
+examine dog
+throw bird
+# key press
+
+s
+e
+examine path
+get spade
+examine spade
+examine jaws
+w
+d
+d
+w
+w
+w
+s
+fish coin
+# key press
+
+drop spade
+# added: the fished coin has to be picked up
+get coin
+n
+e
+e
+s
+examine woodsman
+talk woodsman
+give coin
+# key press
+
+examine sledgehammer
+get sledgehammer
+n
+w
+w
+s
+cross stream
+examine stream
+# key press
+
+scrape scythe
+# key press
+
+examine scythe
+examine boulder
+cross stream
+n
+w
+w
+cut grass
+# key press
+
+get key
+examine key
+straighten key
+# key press
+
+e
+e
+s
+cross stream
+break boulder
+# key press
+
+# key press
+
+get boulder
+cross stream
+n
+# added: a second n to reach the statue
+n
+examine statue
+throw boulder
+# key press
+
+s
+e
+e
+n
+get axe
+examine axe
+s
+e
+u
+u
+n
+n
+examine chest
+chop chest
+# key press
+
+chop chest
+# key press
+
+chop chest
+# key press
+
+drop axe
+lin chest
+lin chest
+# key press
+
+get bulb
+examine paddle
+# key press
+
+touch paddle
+# key press
+
+get paddle
+examine paddle
+s
+unlock gate
+# key press
+
+enter
+get bird
+talk farmer
+# key press
+
+e
+s
+e
+throw bird
+# key press
+
+e
+ne
+search shed
+search shed
+get lamp
+examine lamp
+insert bulb
+get boots
+examine boots
+i
+sw
+w
+w
+d
+d
+w
+w
+w
+n
+n
+light lamp
+n
+wear boots
+ne
+examine rope
+cut rope
+# key press
+
+get rope
+sw
+s
+s
+# key press
+
+extinguish lamp
+s
+e
+e
+e
+u
+u
+n
+enter
+give scythe
+# key press
+
+examine logs
+get logs
+get lamp
+e
+s
+e
+e
+enter cage
+# key press
+
+light lamp
+e
+s
+w
+s
+e
+e
+e
+drop logs
+w
+w
+w
+n
+e
+n
+w
+enter cage
+# key press
+
+get feather
+i
+w
+w
+n
+enter
+get paddle
+get rope
+e
+s
+e
+e
+# key press
+
+enter cage
+# key press
+
+e
+s
+w
+s
+e
+e
+e
+e
+make raft
+# key press
+
+launch raft
+# key press
+
+board raft
+paddle north
+climb off
+drop paddle
+n
+n
+examine zolad
+talk zolad
+# key press
+
+give feather
+# key press
+
+# key press
+
+examine wineskin
+ne
+n
+i
+extinguish lamp
+enter
+n
+examine wardrobe
+lind wardrobe
+get soap
+s
+s
+lund table
+# key press
+
+open trap
+get candle
+examine candle
+rub candle
+# key press
+
+lin cupboard
+# key press
+
+examine parachute
+remove plaster
+get plaster
+fix tear
+# key press
+
+get parachute
+open trapdoor
+d
+light lamp
+get pole
+examine pole
+u
+extinguish lamp
+n
+out
+e
+se
+s
+w
+s
+examine path
+# key press
+
+examine sheet
+hook sheet
+# key press
+
+drop pole
+s
+s
+examine cliff
+wear parachute
+jump
+# key press
+
+i
+examine creepers
+pull creeper
+# key press
+
+get creeper
+examine runes
+read runes
+# key press
+
+enter
+light lamp
+examine hermit
+give soap
+# key press
+
+drop soap
+get foam
+examine foam
+shake foam
+# key press
+
+get flint
+examine flint
+strike flint
+# key press
+
+get fuse
+examine fuse
+s
+e
+examine wall
+put foam
+# key press
+
+climb wall
+# key press
+
+search ledge
+get talisman
+examine talisman
+examine ledge
+examine lever
+pull lever
+# key press
+
+jump
+# key press
+
+get wineskin
+get creeper
+get fuse
+w
+sw
+s
+wave talisman
+# key press
+
+get boots
+w
+se
+examine floor
+# key press
+
+examine hole
+insert fuse
+examine plinth
+# key press
+
+examine ball
+push switch
+# key press
+
+examine passage
+examine slime
+# key press
+
+wear boots
+kick ball
+# key press
+
+e
+e
+examine well
+tie creeper
+# key press
+
+lower wineskin
+# key press
+
+# key press
+
+w
+w
+nw
+e
+n
+ne
+n
+out
+rise phoenix
+# key press
+
+board helicopter

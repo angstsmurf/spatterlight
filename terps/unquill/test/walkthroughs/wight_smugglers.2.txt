@@ -1,0 +1,8 @@
+# The Wight Smugglers, part two -- CASA solution 22326 (Alex Dijkstra)
+# The solution says this release of part two is unfinished (room descriptions
+# only, no puzzles); this script just looks round and quits.
+s
+look
+inventory
+quit
+y

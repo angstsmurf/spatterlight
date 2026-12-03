@@ -1,0 +1,161 @@
+# The Necronomycon (M. Bourne) - from CASA solution 1479 (typed by Terri Sheehan)
+# key press for the title picture (a plain error in the version without one)
+
+start
+# key press
+
+inventory
+help
+press 2
+e
+take food
+eat food
+s
+examine vdu
+s
+w
+examine locker
+open your locker
+take sheet
+examine sheet
+# key press
+
+n
+examine analyzer
+cut into analyzer
+take chip
+e
+insert chip
+enter clive
+# four key presses through the briefing
+
+
+
+
+enter orbit
+# key press
+
+land ship
+read sign
+examine buttons
+press suit
+take suit
+wear suit
+s
+help
+wait
+take pistol
+s
+e
+take acid
+n
+enter lift
+e
+e
+enter church
+say 8
+take cross
+drop sheet
+leave church
+e
+enter shop
+take sieve
+take red
+leave shop
+w
+w
+unlock box
+use red
+drop red
+take bar
+e
+e
+s
+lever rock
+drop bar
+take drak
+w
+jump through
+# key press
+
+take green
+throw cross
+# key press
+
+n
+enter church
+unlock chamber
+use green
+take holy
+leave church
+drop cross
+s
+s
+pay skeleton
+cross bridge
+enter lift
+w
+s
+examine hut
+take wirecutters
+enter hut
+examine picture
+take ale
+drink ale
+look under bed
+take shovel
+leave hut
+e
+s
+dig
+drop shovel
+open chest
+take note
+read note
+drop note
+e
+cut fence
+drop wire
+s
+pan river
+take dagger
+s
+e
+e
+n
+down
+shoot box
+take light
+take rope
+up
+s
+w
+s
+examine trees
+tie rope
+climb down
+# two key presses
+
+
+enter ship
+w
+throw acid
+s
+cut necro
+take bronze
+e
+e
+burn necro
+e
+use bronze
+enter room
+throw light
+drop bronze
+leave lair
+take mind
+n
+enter teleport
+enter chamber
+press 8
+# key press, then the final score is shown
+

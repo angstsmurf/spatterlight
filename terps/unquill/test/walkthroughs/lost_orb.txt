@@ -1,0 +1,246 @@
+# The Lost Orb (KW Computing, Keith Wilson). CASA 837, Solution_1153 (Terri Sheehan).
+i
+lie on bed
+take key
+unlock door
+e
+drop key
+examine fire
+n
+w
+take belt
+wear belt
+take magnet
+e
+s
+take back
+n
+n
+n
+n
+unlock door
+drop back
+s
+up
+e
+examine piano
+play piano
+take cloak
+examine picture
+w
+s
+take cloth
+take rope
+n
+e
+dust picture
+examine picture
+w
+down
+s
+s
+s
+tie rope
+lower rope
+n
+n
+n
+n
+n
+n
+e
+wear cloak
+take bone
+w
+s
+s
+s
+s
+s
+s
+nw
+n
+take 10p
+s
+se
+n
+n
+n
+n
+n
+w
+s
+s
+put 10p
+drop magnet
+take flint
+n
+ne
+n
+e
+se
+e
+press button
+r
+e
+se
+s
+take mouse
+n
+nw
+n
+give mouse
+s
+s
+w
+s
+s
+up
+e
+drop acorn
+w
+down
+n
+n
+n
+e
+n
+w
+n
+wear ring
+take mirror
+s
+e
+s
+w
+s
+s
+s
+s
+s
+s
+e
+e
+drop mirror
+down
+s
+s
+e
+take goblet
+w
+n
+n
+up
+n
+i
+s
+down
+s
+s
+examine wall
+use potion
+w
+drop bottle
+n
+take match
+dry match
+drop cloth
+w
+nw
+s
+take hat
+wear hat
+s
+s
+s
+s
+w
+up
+nw
+n
+w
+examine box
+burn box
+drop flint
+take wand
+e
+n
+r
+w
+s
+w
+examine book
+lamp on
+down
+s
+e
+n
+examine monolith
+e
+take handle
+say zak
+r
+lamp off
+w
+s
+w
+lamp on
+down
+sw
+n
+w
+s
+nw
+ne
+n
+se
+n
+take blade
+s
+nw
+s
+sw
+se
+n
+e
+s
+ne
+sw
+say zak
+sw
+s
+w
+n
+forge sword
+s
+e
+n
+ne
+n
+ne
+s
+e
+n
+e
+say zak
+lamp off
+w
+n
+open gate
+up
+up
+up
+nw
+lamp on
+down
+take orb
+up
+lamp off
+se
+down
+down
+down
+s
+w
+give orb
+

@@ -1,0 +1,210 @@
+# The Traveller - from CASA solution 6925 (Dave Bardon; walk through with Dorothy Millard)
+# three key presses for the opening
+
+
+
+west
+south
+open door
+yes
+get wine
+open door
+yes
+west
+open door
+yes
+get lager
+open door
+yes
+west
+nw
+sw
+nw
+open door
+yes
+get pack
+open door
+yes
+north
+open door
+yes
+get screwdriver
+examine screwdriver
+get hat
+wear hat
+get coat
+wear coat
+get scarf
+wear scarf
+get boots
+wear boots
+get babies
+examine babies
+open door
+yes
+east
+open door
+yes
+get anti
+examine anti
+open door
+yes
+ne
+open door
+yes
+get food
+open door
+yes
+east
+south
+east
+drop food
+drop lager
+drop wine
+drop babies
+get key
+examine panel
+# "i" lines here and above are filler turns so that no mutant steals the key
+i
+i
+pull lever
+yes
+i
+north
+east
+north
+north
+west
+north
+open door
+yes
+north
+north
+se
+south
+push button
+yes
+get zerran
+get gun
+examine gun
+insert pack
+out
+north
+nw
+south
+south
+open door
+yes
+south
+ne
+ne
+north
+north
+east
+east
+east
+get fruit
+examine fruit
+sw
+south
+sw
+east
+ne
+se
+ne
+# repeat shooting until the guards, then the patrol, are dealt with (random)
+shoot guards
+in
+se
+east
+east
+east
+east
+east
+north
+open box
+on screwdriver
+open box
+get teleport
+examine teleport
+south
+east
+south
+south
+east
+ne
+north
+north
+w
+get battery
+examine battery
+insert battery
+east
+nw
+north
+north
+get circuit
+on teleport
+# recover strength (not in the solution at this point)
+drink anti
+drink anti
+eat fruit
+south
+down
+up
+get torch
+up
+east
+down
+west
+get gold
+drop torch
+i
+score
+# back down from the mutant cavern (the teleport lands in the swamps), then to the ship
+on teleport
+i
+i
+i
+west
+west
+north
+west
+sw
+nw
+west
+south
+i
+open door
+yes
+push lever
+shoot guard
+shoot guard
+shoot guard
+shoot guard
+# ship: the guard is dead; "i" lines are filler turns that keep the fixed random sequence
+get wine
+i
+i
+drink wine
+i
+i
+west
+north
+west
+south
+sw
+open door
+yes
+push button
+examine circuit
+insert circuit
+push button
+open door
+yes
+ne
+north
+east
+south
+east
+push button

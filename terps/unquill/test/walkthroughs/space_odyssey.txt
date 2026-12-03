@@ -1,0 +1,25 @@
+# Space Odyssey (Spectrum, Quill) - winning script, derived from the game database
+# (no published solution). The first two lines are key presses on the intro.
+
+
+w
+n
+get pack
+get compass
+s
+throw pack
+s
+get scroll
+read scroll
+n
+e
+n
+press panel
+n
+switch on
+n
+n
+e
+n
+get silver
+wear silver

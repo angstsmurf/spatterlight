@@ -1,0 +1,157 @@
+# The Land Beyond Time, Part 2. CASA 1122, Solution_1521 (Terri Sheehan).
+# First input: key press past the title; then the Part 1 password.
+# Departure: the catacombs and bronze door need "examine bronze"; chance events are waited out.
+
+next land
+i
+e
+e
+examine corpse
+l
+take meat
+e
+n
+examine pond
+l
+take staff
+examine staff
+read inscription
+remove star
+examine star
+star staff
+s
+s
+ne
+drop meat
+sw
+n
+nw
+n
+n
+sw
+pan help
+i
+pan help
+i
+pan help
+i
+ne
+s
+sw
+s
+w
+diana help
+wait
+wait
+play pipes
+kill harpies
+examine chart
+s
+e
+n
+ne
+e
+examine mural
+s
+s
+examine fireplace
+take key
+e
+examine tapestry
+examine door
+examine icon
+push icon
+l
+se
+sibyl chart
+take goblet
+examine goblet
+ne
+e
+examine bronze
+unlock bronze
+drop key
+w
+n
+examine floor
+l
+take shield
+examine shield
+s
+e
+n
+e
+se
+e
+s
+push oak
+sw
+examine statues
+wait
+drop coin
+play pipes
+kill gorgon
+take coin
+l
+take golden
+drop shield
+take golden
+w
+d
+w
+examine granite
+staff orifice
+
+take staff
+d
+climb in
+l
+charon w
+l
+climb out
+l
+pluto golden
+s
+l
+hercules help
+e
+n
+megaera goblet
+w
+l
+n
+examine floor
+l
+open sarcophagus
+l
+take parchment
+examine parchment
+l
+take iron key
+s
+e
+ne
+l
+s
+d
+drop iron key
+play pipes
+kill hydra
+l
+
+take iron key
+e
+n
+e
+s
+s
+examine granite
+examine iron gate
+l
+unlock iron
+s
+cronus parchment
+cronus staff
+l
+kneel cronus
+

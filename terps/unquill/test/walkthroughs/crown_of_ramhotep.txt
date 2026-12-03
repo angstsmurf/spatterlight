@@ -1,0 +1,225 @@
+# Crown of Ramhotep - CASA solution 142, Terri Sheehan
+# title key press
+
+take scroll
+take chocolate
+take box
+examine box
+w
+d
+read notice
+w
+s
+w
+examine shelves
+look
+get book
+read book
+show scroll
+# key press
+
+inventory
+remove chain
+w
+s
+give chocolate
+thread beads
+e
+n
+w
+u
+get string
+thread amulet
+wear amulet
+d
+e
+n
+n
+n
+w
+show necklace
+sell necklace
+e
+n
+e
+buy lamp
+buy rope
+buy matches
+w
+s
+e
+buy bread
+w
+s
+e
+read notice
+drop book
+pay bill
+get case
+open case
+drop case
+look
+get key
+w
+s
+e
+# the hunger warning arrives here
+eat bread
+enter car
+insert key
+w
+s
+s
+w
+n
+n
+stop engine
+leave car
+buy petrol
+enter car
+insert key
+s
+s
+e
+e
+s
+drink water
+e
+n
+get spade
+s
+w
+s
+n
+e
+n
+examine skeleton
+dig
+bury skeleton
+get compass
+examine compass
+s
+e
+e
+s
+w
+s
+dig
+drop spade
+pull ring
+d
+light lamp
+e
+s
+get bar
+n
+e
+s
+take ladder
+s
+drop ladder
+n
+get statue
+s
+turn staff
+drop compass
+w
+s
+w
+take trumpet
+s
+take cup
+n
+e
+s
+e
+s
+drop statue
+n
+w
+n
+e
+n
+tie rope
+lower rope
+s
+take lamp
+w
+n
+e
+get ladder
+tie rope
+w
+s
+e
+n
+pull rope
+untie rope
+# the solution omits picking the ladder up again
+get ladder
+s
+w
+s
+e
+e
+n
+lay ladder
+climb ladder
+fill cup
+fill lamp
+fill cup
+d
+s
+s
+get disc
+insert disc
+look
+drop box
+get leaves
+e
+light lamp
+n
+n
+put leaves
+burn leaves
+# key press
+
+read scroll
+get rod
+e
+blow trumpet
+enter tomb
+lift lid
+awake ramhotep
+w
+w
+open door
+n
+n
+d
+# the lamp burns low here
+fill lamp
+light lamp
+give rod
+u
+s
+give scroll
+take crown
+n
+d
+n
+n
+n
+w
+w
+w
+enter car
+take key
+insert key
+n
+w
+w
+n
+stop engine
+leave car
+e

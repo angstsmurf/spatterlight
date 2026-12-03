@@ -41,6 +41,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <dirent.h>
+#include <unistd.h>
 
 #include "glk.h"
 #include "glkstart.h"
@@ -108,7 +110,15 @@ static void report_all_drawing(void)
 	report_drawing(windows[i]);
 }
 
-void glk_exit(void) { report_all_drawing(); fflush(stdout); exit(0); }
+static void remove_tempdir(void);
+
+void glk_exit(void)
+{
+    report_all_drawing();
+    fflush(stdout);
+    remove_tempdir();
+    exit(0);
+}
 
 /* Text sent to a text grid (the status bar) is printed as one line,
  * "[status] text", when the game sets another window. */
@@ -244,6 +254,45 @@ void win_beep_spectrum(int pitch, int duration)
     printf("[beep %d %d]\n", pitch, duration);
 }
 
+/* The session's temp folder, as glkimp makes one: a new folder in TMPDIR,
+ * removed with what is in it (the glyph file) at glk_exit(). */
+char tempdir[1024];
+
+void gettempdir(void)
+{
+    const char *folder = getenv("TMPDIR");
+
+    if (tempdir[0])
+	return;
+    if (!folder || !folder[0])
+	folder = "/tmp";
+    snprintf(tempdir, sizeof tempdir, "%s%sunquill-cli.XXXXXX", folder,
+	     folder[strlen(folder) - 1] == '/' ? "" : "/");
+    if (!mkdtemp(tempdir))
+	tempdir[0] = '\0';
+    else
+	atexit(remove_tempdir);
+}
+
+static void remove_tempdir(void)
+{
+    DIR *dir;
+    struct dirent *entry;
+    char path[2048];
+
+    if (!tempdir[0] || !(dir = opendir(tempdir)))
+	return;
+    while ((entry = readdir(dir)))
+	if (strcmp(entry->d_name, ".") && strcmp(entry->d_name, ".."))
+	{
+	    snprintf(path, sizeof path, "%s/%s", tempdir, entry->d_name);
+	    remove(path);
+	}
+    closedir(dir);
+    rmdir(tempdir);
+    tempdir[0] = '\0';
+}
+
 /* An image is known by the hash of its bytes, kept by resource number. */
 #define MAX_IMAGES 1024
 static unsigned long long image_hash[MAX_IMAGES];
@@ -257,7 +306,16 @@ glui32 gli_add_resource_from_path(glui32 usage, const char *path,
     glui32 id;
     (void)usage;
 
-    if (image_count + 1 >= MAX_IMAGES || !(f = fopen(path, "rb")))
+    if (image_count + 1 >= MAX_IMAGES)
+    {
+	/* Said once, in the transcript: a game that gets here is making
+	 * the same pictures again (what drew "?" for Sub Sunk's glyphs). */
+	static int said = 0;
+	if (!said++)
+	    printf("[too many images]\n");
+	return 0;
+    }
+    if (!(f = fopen(path, "rb")))
 	return 0;
     data = malloc(length ? length : 1);
     if (!data || fseek(f, (long)offset, SEEK_SET)
@@ -384,6 +442,22 @@ frefid_t glk_fileref_create_by_prompt(glui32 usage, glui32 fmode, glui32 rock)
 	fclose(f);
     }
     return fref;
+}
+/* A named file is in the current folder, as the save file is. */
+frefid_t glk_fileref_create_by_name(glui32 usage, char *name, glui32 rock)
+{
+    static char named[256];
+    static struct glk_fileref_struct named_fref = { named };
+    (void)usage; (void)rock;
+    snprintf(named, sizeof named, "%s", name);
+    return &named_fref;
+}
+glui32 glk_fileref_does_file_exist(frefid_t fref)
+{
+    FILE *f = fref ? fopen(fref->name, "rb") : NULL;
+    if (f)
+	fclose(f);
+    return f != NULL;
 }
 void glk_fileref_destroy(frefid_t fref) { (void)fref; }
 

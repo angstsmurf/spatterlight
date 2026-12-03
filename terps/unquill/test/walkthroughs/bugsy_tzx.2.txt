@@ -1,0 +1,203 @@
+# Bugsy, part 2 -- CASA 81 (solution by Jacob Gunness).
+# Empty lines are key presses. "boss bunny" is the password from part 1.
+# "talk X" waits for a key, then shows a menu: letters are typed as commands.
+
+
+
+boss bunny
+
+
+get boys
+d
+out
+
+e
+e
+n
+n
+talk salesman
+
+y
+cadillac
+
+z
+i
+s
+s
+w
+w
+w
+w
+n
+n
+
+examine corpses
+
+get card
+i
+s
+s
+e
+e
+e
+e
+s
+leave car
+in
+
+talk man
+
+p
+
+z
+
+i
+out
+n
+w
+w
+w
+w
+s
+s
+s
+in
+
+drop valise
+
+i
+n
+n
+n
+in
+
+talk croupier
+
+p
+
+
+z
+
+out
+e
+e
+e
+e
+n
+n
+talk salesman
+
+y
+siciliano
+
+z
+i
+s
+s
+w
+w
+w
+leave car
+in
+
+talk joe
+
+b
+
+
+z
+
+out
+get car
+w
+n
+n
+
+
+y
+
+d
+look
+talk cop
+
+b
+out
+w
+w
+talk cop
+
+b
+s
+s
+in
+w
+
+talk commissioner
+
+b
+
+z
+e
+out
+n
+in
+talk manager
+
+h
+y
+
+
+d
+out
+n
+e
+in
+
+u
+
+
+
+y
+
+
+
+d
+out
+n
+e
+e
+get car
+w
+w
+s
+s
+s
+s
+s
+s
+s
+s
+talk mechanic
+
+y
+overalls
+
+z
+i
+n
+n
+n
+leave car
+in
+
+kill goons
+d
+get guns
+u
+
+out
+s
+e
+e
+press button
+

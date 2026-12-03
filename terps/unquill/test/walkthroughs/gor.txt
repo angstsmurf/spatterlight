@@ -1,0 +1,45 @@
+# GOR (Infinite Software, 1984). From CASA solution 2331_Gor, Solution_3341, Terri Sheehan.
+# Key press on the title page.
+# Diagonals are typed SW/NE/SE: SOUTHWEST is cut to SOUT (= south) by the parser.
+
+inventory
+skin dead
+get skin
+wear skin
+south
+take branch
+sw
+take longbow
+east
+catch rabbit
+north
+take scrap
+ne
+take jewel
+drop jewel
+north
+west
+east
+# HELL (greeting in the tavern)
+hell
+take jug
+west
+west
+swap bow
+swap torch
+east
+sw
+take coins
+drop coins
+west
+se
+take key
+west
+south
+lever board
+light torch
+down
+take egg
+# read the scrap before leaving (the last DOWN ends the game)
+read scrap
+down

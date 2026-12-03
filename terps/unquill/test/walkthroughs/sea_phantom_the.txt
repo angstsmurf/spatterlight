@@ -1,0 +1,257 @@
+# The Sea Phantom (Free Spirit, John Olsen). From Dorothy Millard's
+# walkthrough (CASA 8332, C64 version).
+# Wins only on an interpreter that (1) skips a condition's 255 operand
+# (kitchen: AT 30 EQ 28 255 hides the tin box) and (2) starts the
+# carried count at 0 (it counts a 0xFE past the object table, so the
+# 4-object limit is 3 and GET SKELETON says "too heavy"). Stock
+# unquill_cli dies in the dark crew's quarters without matches.
+s
+w
+get newspaper
+read newspaper
+drop newspaper
+e
+u
+w
+examine shelves
+get diary
+read diary
+drop diary
+e
+n
+look telescope
+s
+d
+s
+e
+examine vase
+get key
+w
+s
+examine cupboard
+get box
+n
+n
+n
+n
+w
+w
+read signpost
+w
+unlock door
+drop key
+open door
+w
+get oars
+e
+e
+n
+n
+drop oars
+row north
+u
+w
+get lantern
+examine lantern
+open box
+drop box
+get matches
+light lantern
+e
+e
+d
+e
+open case
+get biscuits
+w
+w
+drop biscuits
+get jug
+e
+u
+w
+get pin
+d
+row south
+s
+s
+w
+w
+examine cabinet
+get wick
+u
+examine lamp
+insert wick in lamp
+examine jug
+remove cork
+insert kerosene in lamp
+light lamp
+get cork
+get rope
+d
+e
+e
+examine jug
+cork jug
+drop jug
+e
+e
+s
+drop pin
+s
+s
+s
+e
+e
+e
+examine well
+tie rope to well
+climb down
+# key press: "Press any key to continue" after the fall
+
+n
+n
+get skeleton
+drop lantern
+get skeleton
+w
+w
+n
+row north
+u
+w
+drop skeleton
+e
+u
+get spyglass
+look spyglass
+drop spyglass
+d
+d
+row south
+s
+s
+get jug
+n
+n
+row north
+u
+w
+open jug
+drop jug
+e
+d
+row south
+s
+s
+e
+e
+s
+get pin
+s
+u
+e
+e
+examine table
+look mirror
+break mirror
+get key
+w
+u
+e
+unlock trunk
+open trunk
+drop key
+get boots
+w
+d
+w
+d
+n
+n
+w
+w
+n
+e
+examine man
+get compass
+w
+n
+row north
+u
+w
+drop boots
+drop compass
+e
+d
+row south
+s
+s
+e
+e
+s
+s
+u
+e
+n
+look mirror
+w
+s
+w
+d
+e
+examine desk
+get bible
+read bible
+drop bible
+w
+u
+e
+n
+e
+break mirror
+drop pin
+get page
+w
+s
+w
+d
+n
+n
+w
+w
+n
+n
+row north
+u
+w
+read page
+e
+d
+row south
+s
+e
+e
+drink wine
+e
+get lantern
+s
+get sledgehammer
+n
+w
+w
+s
+e
+e
+s
+s
+u
+e
+n
+examine picture
+get picture
+drink wine
+get picture
+open safe
+smash safe
+get doubloons

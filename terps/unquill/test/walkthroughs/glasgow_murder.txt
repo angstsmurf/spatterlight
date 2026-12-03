@@ -1,0 +1,301 @@
+# A Glasgow Murder (J. Fanning). From the CASA solution 6745 (A Wibble and Blim production for CASA).
+# Key press for the title page.
+
+inventory
+get coin
+talk man
+examine picture
+s
+talk librarian
+give coin
+sign form
+# The solution doesn't say to take the ticket (card).
+get card
+w
+listen ladies
+e
+s
+examine shelves
+n
+e
+examine shelves
+get volume
+open volume
+get prescription
+read prescription
+# Only eight things can be carried; the volume and card are not needed again.
+drop volume
+drop card
+w
+n
+w
+n
+examine pot
+empty pot
+# The pot hides the key to the attic chest.
+get key
+w
+listen men
+shake hands
+get envelope
+e
+n
+talk cook
+examine saucepan
+get ashes
+# Back to the hall for the stairs.
+s
+up
+examine portrait
+get portrait
+get ticket
+w
+open wardrobe
+drop portrait
+get hat
+wear hat
+get stick
+get coat
+wear coat
+e
+e
+examine clock
+wait
+w
+n
+examine blotter
+rub blotter
+s
+up
+open chest
+drop key
+get letter
+read letter
+down
+down
+s
+e
+e
+n
+read plaque
+up
+wait
+read inscription
+down
+n
+n
+talk assistant
+give prescription
+get bottle
+examine bottle
+s
+s
+s
+e
+read newspaper
+open newspaper
+n
+n
+talk officer
+n
+interrogate woman
+e
+examine footstep
+n
+talk inspector
+edward
+249
+drop envelope
+drop letter
+drop bottle
+s
+s
+open cabinet
+examine records
+s
+e
+n
+talk johnson
+get will
+read will
+s
+e
+talk teller
+get statement
+read statement
+w
+w
+s
+talk shopkeeper
+w
+w
+w
+w
+n
+e
+move case
+open safe
+21964
+get form
+examine form
+w
+s
+s
+s
+s
+s
+w
+w
+open drawer
+examine certificate
+w
+open drawer
+examine certificate
+w
+open drawer
+get death
+read death
+e
+e
+e
+s
+follow stranger
+n
+e
+e
+examine billboard
+w
+s
+examine timetable
+wait
+enter tram
+w
+talk maid
+get broach
+e
+e
+n
+listen
+n
+n
+# The solution misses this north (Princes St to Waverley).
+n
+w
+w
+w
+n
+e
+e
+e
+n
+n
+n
+e
+n
+drop will
+drop death
+drop statement
+s
+s
+s
+s
+give form
+s
+s
+s
+talk stranger
+s
+s
+s
+s
+look book
+open book
+# Out of the Rotunda first.
+n
+w
+s
+s
+s
+listen ladies
+# The pub is east of the tea-room.
+e
+buy pint
+drop stick
+get brass
+n
+examine packing
+drop coat
+get diary
+read diary
+wait
+w
+drop brass
+drop hat
+n
+n
+n
+n
+n
+w
+w
+listen
+w
+w
+n
+talk man
+bribe man
+drop coin
+read lists
+e
+read roll
+e
+open drawer
+show broach
+get bequest
+read bequest
+n
+read sign
+s
+s
+listen
+w
+read poster
+n
+s
+w
+e
+e
+e
+e
+n
+n
+w
+w
+w
+n
+e
+e
+e
+n
+n
+n
+e
+n
+hunmanby
+portsmouth
+mary
+14 years
+edinburgh
+tear envelope
+read note
+give note
+give letter
+give form
+give bottle
+give statement
+give bequest
+give will
+give death
+# The ending asks for 'n' and ENTER to go on.
+n
+n

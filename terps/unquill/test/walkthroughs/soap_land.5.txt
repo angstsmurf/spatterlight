@@ -1,0 +1,53 @@
+# Soap Land (Zodiac 1987). Solutions: CASA 3432, 10545 (part order) and 10024 (Terri Sheehan).
+# Part 1, third visit (200 points). Empty lines are key presses.
+
+load
+w
+n
+in
+give cheque
+out
+s
+e
+enter caf
+up
+
+
+get sally
+down
+
+out
+n
+enter laundrette
+arrest dot
+
+n
+
+
+
+look
+drop magazine
+get bag
+s
+give sally to scary
+out
+n
+enter pub
+wait
+give bag to legless
+
+
+
+
+give car to len
+
+
+look
+i
+score
+s
+s
+se
+y
+
+

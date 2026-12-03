@@ -1,0 +1,442 @@
+# Puzzled! -- CASA solution 7205 (Dorothy Millard, PC version)
+# three key presses for the title pages
+# an empty line is a key press; several pauses print no prompt for it
+
+
+
+inventory
+examine watch
+examine armchair
+
+remove pyjamas
+drop pyjamas
+get jeans
+wear jeans
+examine jeans
+
+get wallet
+examine wallet
+open wallet
+drop wallet
+get gum
+look under bed
+
+get letter
+read letter
+
+e
+n
+n
+in
+get torch
+examine torch
+get bucket
+examine bucket
+mend bucket
+gum
+chew gum
+mend bucket
+gum
+examine cupboard
+examine meter
+blow dust
+
+get jigsaw
+out
+s
+s
+e
+e
+n
+examine desk
+
+get notepad
+read notepad
+drop notepad
+examine bookshelves
+
+pull lever
+
+examine niche
+
+get jigsaw
+s
+examine clock
+open clock
+in
+get rope
+examine rope
+e
+insert card
+4927
+w
+w
+examine mirror
+move mirror
+# the published solution has lost the part that gets the batteries and the key
+s
+s
+open drawer
+
+get knife
+examine table
+
+get barrel
+break barrel
+
+get key
+e
+e
+n
+w
+give tuppence
+e
+s
+e
+in
+open cage
+feed birds
+
+get batteries
+insert batteries
+w
+w
+w
+w
+n
+n
+w
+w
+n
+n
+unlock door
+w
+examine walls
+push wall
+
+light torch
+w
+n
+d
+get salt
+examine salt
+
+get rod
+examine rod
+u
+s
+e
+e
+s
+s
+e
+e
+s
+s
+# the cupboard is out of reach without the chair
+climb chair
+open cupboard
+
+get bread
+examine bread
+get bottle
+examine bottle
+e
+e
+n
+n
+bait hook
+fish
+
+get herring
+examine herring
+drop rod
+s
+w
+u
+n
+examine line
+drop herring
+
+get suit
+examine suit
+s
+d
+e
+s
+w
+w
+w
+w
+n
+n
+n
+n
+w
+w
+s
+d
+remove jeans
+wear suit
+d
+get trap
+u
+u
+n
+e
+drop torch
+drop suit
+wear jeans
+get torch
+e
+s
+s
+s
+s
+w
+set trap
+
+crawl west
+get spade
+examine spade
+e
+e
+e
+e
+e
+e
+dig
+
+get coins
+examine coins
+w
+w
+n
+n
+w
+w
+n
+n
+in
+insert coins
+s
+s
+s
+e
+s
+in
+press button
+
+out
+n
+get box
+examine box
+open box
+
+get sandals
+examine sandals
+drop box
+examine heaven
+examine plaque
+s
+in
+press button
+
+out
+e
+s
+e
+e
+s
+wear sandals
+walk
+
+
+s
+examine gates
+lift phone
+cellar
+
+s
+examine headstones
+go first stone
+examine headstone
+pray
+e
+examine meat
+cut meat
+drop knife
+w
+u
+n
+w
+kill vampire
+steak
+
+w
+get hang-glider
+n
+get pass
+examine pass
+s
+e
+e
+drop pass
+go first stone
+pray
+n
+fly
+
+drop hang-glider
+w
+wish
+n
+n
+n
+examine scarecrow
+examine jacket
+examine buttons
+get scarecrow
+s
+s
+w
+examine bricks
+lift brick
+
+get jigsaw
+s
+# the beer first, then talk to him
+examine lion
+give bottle
+
+talk lion
+
+e
+get bellows
+e
+s
+w
+get hand
+examine hand
+w
+w
+s
+w
+s
+talk lion
+
+w
+examine floor
+
+lift rug
+
+blow safe
+
+get paper
+read paper
+get can
+examine can
+w
+s
+e
+s
+examine tinman
+give watch
+
+give can
+eat spinach
+e
+n
+w
+climb pole
+get hacksaw
+n
+e
+s
+examine grid
+open grid
+saw bolt
+drop hacksaw
+u
+e
+n
+n
+n
+in
+
+get jigsaw
+in
+move log
+
+get mittens
+wear mittens
+s
+s
+s
+s
+u
+n
+n
+w
+w
+n
+left
+get ticket
+left
+e
+s
+get pass
+e
+show pass
+
+examine timetable
+sleep
+
+board train
+
+show ticket
+n
+examine table
+# hands full: the pass is no longer needed
+
+drop pass
+get pie
+# the piece is baked inside the pie
+eat pie
+
+
+get jigsaw
+n
+examine toilet
+use toilet
+flush toilet
+s
+s
+open door
+e
+
+s
+build snowman
+tie rope
+
+d
+
+drop salt
+
+get jigsaw
+u
+in
+w
+w
+give a big hand
+
+get microphone
+e
+e
+drop jigsaw
+make jigsaw
+examine jigsaw
+enter jigsaw
+
+
+

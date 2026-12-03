@@ -1,0 +1,33 @@
+# A Special Christmas Adventure (Spectrum Adventure Exchange Club). From the
+# CASA solution 9676, walkthrough by Pippa.
+read letter
+drop letter
+north
+examine wood
+get torch
+get doll
+get hat
+south
+south
+get spade
+dig
+get bean
+north
+west
+fill hat
+north
+under bush
+plant bean
+water bean
+up
+in
+light torch
+give doll
+out
+down
+under bush
+south
+east
+east
+north
+unlock door

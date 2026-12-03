@@ -1,0 +1,280 @@
+# Go West Young Man (CASA 2857, solution 7132 by Dorothy Millard)
+# departures: first line is the title key press; 'i' turns are waits that dodge random deaths in fights;
+# eats added against hunger, tailor killed for points, nugget dropped instead of the spade, route home redone
+
+i
+n
+e
+n
+buy cookies
+buy sausage
+buy beans
+buy rice
+kill shopkeeper
+s
+w
+w
+get necklace
+w
+w
+get rusty
+e
+n
+e
+n
+w
+kill man
+get horse
+e
+e
+n
+e
+n
+e
+n
+get map
+s
+w
+n
+s
+s
+u
+n
+s
+w
+e
+d
+w
+n
+get note
+n
+n
+i
+i
+kill gunfighter
+get holster
+wear holster
+eat sausage
+n
+sw
+w
+i
+kill indian
+s
+buy water
+buy lantern
+kill assistant
+w
+e
+n
+e
+ne
+e
+i
+kill tailor
+w
+n
+w
+eat cookies
+s
+w
+i
+i
+kill cashier
+n
+s
+e
+n
+e
+n
+get candy
+w
+w
+e
+e
+n
+w
+get matches
+e
+n
+e
+e
+n
+w
+e
+s
+w
+w
+n
+w
+w
+n
+s
+e
+e
+n
+e
+n
+kill undertaker
+s
+w
+n
+n
+e
+kill gunsmith
+se
+nw
+w
+n
+e
+get soda
+drink soda
+se
+n
+w
+w
+w
+kill carpenter
+eat beans
+w
+e
+e
+ne
+n
+n
+e
+n
+w
+get lunch
+drop lunch
+get apple
+e
+s
+w
+nw
+sw
+w
+e
+s
+w
+kill digger
+s
+d
+get spade
+u
+s
+e
+n
+n
+n
+ne
+n
+n
+e
+e
+eat rice
+get saddle
+w
+w
+ne
+kill baker
+ne
+sw
+sw
+n
+n
+w
+e
+n
+e
+ne
+buy shoes
+eat candy
+sw
+w
+n
+n
+n
+n
+n
+w
+kill squaw
+ne
+n
+n
+n
+n
+w
+w
+get nugget
+e
+e
+n
+n
+s
+e
+e
+open door
+e
+light lantern
+e
+e
+s
+s
+s
+w
+d
+dig
+d
+u
+dig
+drop nugget
+get treasure
+u
+e
+n
+n
+n
+w
+w
+w
+w
+w
+w
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+se
+s
+s
+sw
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s

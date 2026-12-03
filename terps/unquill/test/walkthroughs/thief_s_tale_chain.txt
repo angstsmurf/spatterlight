@@ -1,0 +1,469 @@
+# All three parts of A Thief's Tale from the one tape: the scripts of
+# thief_s_tale.1, .2 and .3, with Y where the next part is offered.
+
+inventory
+examine string
+examine serena
+talk to serena
+say ale
+east
+north
+examine hammerite
+talk to hammerite
+steal knife
+south
+east
+east
+examine squirrel
+talk to squirrel
+north
+examine tree
+south
+give nut
+examine stone
+north
+east
+examine ruins
+move rubble
+take box
+examine box
+examine lock
+unscrew hinges
+look
+take bottle
+examine bottle
+south
+east
+north
+north
+north
+west
+examine well
+remove string
+tie string to stone
+lower stone
+examine coin
+untie string
+wear string
+east
+south
+west
+examine trenaless
+talk to trenaless
+examine mirror
+buy mirror
+east
+south
+south
+west
+examine stream
+catch trout
+examine trout
+east
+cross ford
+
+east
+examine kobalds
+cook trout
+give beer
+cook trout
+east
+east
+north
+go mill
+examine bar
+push bar
+take bar
+examine bar
+leave
+north
+north
+north
+examine adit
+examine rocks
+move rocks
+south
+south
+south
+south
+east
+east
+north
+examine mine
+examine runes
+go mine
+eat trout
+say light
+
+go mine
+east
+south
+read message
+examine trollies
+north
+east
+north
+north
+east
+south
+east
+east
+east
+examine door
+kick door
+south
+examine shelf
+close box
+drop box
+climb on box
+examine shelf
+examine map
+
+down
+take box
+north
+east
+east
+north
+west
+west
+north
+north
+north
+close eyes
+hold breath
+north
+
+east
+east
+east
+
+y
+
+dragon
+
+
+
+inventory
+examine dragon
+examine rope
+examine cane
+pull cane
+examine knife
+cut rope
+
+
+examine dragon
+examine winch
+examine rope
+tie rope to dragon
+turn handle
+look
+take keyring
+examine keyring
+west
+take torch
+examine door
+unlock door
+west
+west
+jump chasm
+
+take mouthwash
+jump chasm
+
+east
+north
+west
+swim pool
+
+take wood
+examine wood
+swim pool
+
+east
+examine door
+north
+east
+inventory
+examine wand
+west
+west
+examine sword
+pull handle
+east
+north
+east
+examine rug
+move rug
+east
+east
+east
+examine dragon
+talk to dragon
+throw mouthwash
+west
+examine chest
+south
+west
+examine squirrel
+talk to squirrel
+
+take glove
+examine glove
+east
+north
+west
+west
+west
+south
+west
+wear glove
+pull handle
+examine sword
+east
+south
+unbolt door
+east
+examine goblin
+kill goblin
+take head
+examine head
+west
+north
+north
+north
+north
+north
+take boots
+examine boots
+wear boots
+south
+south
+south
+east
+east
+east
+up
+examine boulder
+lever boulder
+down
+west
+west
+west
+north
+north
+north
+wave wand
+north
+north
+west
+examine nagray
+kill goblin
+examine goblin
+examine paper
+east
+east
+east
+open gate
+west
+west
+north
+west
+west
+south
+south
+south
+south
+east
+south
+examine chains
+set 1507
+north
+east
+south
+west
+west
+examine dog
+talk to dog
+west
+west
+north
+north
+north
+
+y
+
+grunge demon
+
+
+
+
+inventory
+examine tunnel
+north
+north
+north
+examine sign
+take knife
+examine knife
+north
+north
+west
+south
+pull logs
+take saw
+examine saw
+north
+east
+north
+north
+examine berbalang
+north
+south
+south
+south
+south
+south
+east
+east
+examine tree
+examine branch
+down
+take spectacles
+up
+saw branch
+take branch
+west
+west
+north
+north
+east
+examine figure
+examine squirrel
+talk to squirrel
+hit squirrel
+take squirrel
+west
+south
+east
+east
+east
+north
+examine counter
+examine panel
+pull panel
+look
+take bottle
+take plank
+south
+east
+take bar
+north
+take tome
+examine tome
+read tome
+south
+west
+south
+examine chapel
+south
+examine tomb
+slide lid
+sprinkle powder
+slide lid
+down
+examine coffin
+examine body
+carve plank
+hit body
+look
+take skull
+examine skull
+up
+north
+north
+drop tome
+west
+west
+west
+north
+north
+north
+north
+north
+east
+east
+jump
+
+east
+east
+examine stairs
+take rope
+down
+examine barrel
+fill skull
+take watch
+examine watch
+up
+west
+examine chute
+examine chain
+west
+up
+east
+west
+down
+east
+pull chain
+inventory
+west
+jump
+
+west
+west
+west
+west
+west
+south
+examine warrior
+talk to warrior
+give skull
+look
+take box
+examine box
+north
+west
+open box
+west
+
+south
+examine crocodile
+jam bar
+south
+east
+examine gate
+in
+examine subar
+talk to subar
+tie subar
+look
+take keys
+examine keys
+leave
+unlock gates
+south
+south
+examine door
+knock on door
+south
+east
+examine dwarf
+talk to dwarf
+give watch
+talk to dwarf
+make hat
+give hat
+talk to dwarf
+give spectacles
+

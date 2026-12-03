@@ -1,0 +1,645 @@
+# Labours of Hercules (Terry Taylor, 1987). Solution: CASA 315_Labours_of_Hercules_The,
+# Solution_15267_Labours_of_Hercules.txt (Terri Sheehan). Wins with 100%.
+# Departures: an opening N, N before the first W (Lion Gate to armoury); three WAITs for
+# the stag; TAKE FOOD, EAT FOOD before the Amazon voyage (otherwise starvation); IN to
+# Hephaestus' workshop; one W fewer on the way home with the girdle; NW instead of N, W on
+# the way to Nereus; SCORE added at the end.
+# Three key presses on the introduction pages:
+
+
+
+# part 1
+inventory
+examine club
+n
+n
+w
+take sword
+take axe
+take bow
+take quiver
+take knife
+examine bow
+examine sword
+examine axe
+examine quiver
+examine knife
+e
+n
+# part 2
+s
+s
+drop sword
+drop club
+drop bow
+drop axe
+drop quiver
+s
+e
+n
+n
+nw
+ne
+examine lion
+strangle lion
+skin lion
+take skin
+wear skin
+take carcass
+sw
+se
+e
+n
+e
+take rag
+examine rag
+w
+w
+take lyre
+take cymbals
+examine cymbals
+e
+n
+take cake
+s
+s
+sw
+s
+w
+n
+n
+n
+give carcass
+# part 3
+s
+s
+drop cymbals
+drop lyre
+drop cake
+drop knife
+take sword
+take bow
+take quiver
+s
+sw
+sw
+w
+take twigs
+ne
+e
+in
+take string
+tie twigs
+tie rag
+inventory
+examine pholus
+light torch
+light rag
+n
+ne
+e
+s
+se
+e
+e
+se
+s
+se
+fire arrow
+examine hydra
+cut head
+burn neck
+examine blood
+dip arrow
+take head
+examine head
+e
+take horn
+examine horn
+w
+nw
+n
+nw
+w
+w
+nw
+n
+w
+n
+n
+n
+give head
+# part 4
+s
+s
+extinguish torch
+drop torch
+drop horn
+drop string
+s
+e
+e
+e
+take net
+take rope
+w
+w
+w
+sw
+sw
+sw
+w
+w
+w
+nw
+up
+wait
+wait
+wait
+drop net
+down
+tie stag
+take stag
+take net
+e
+w
+s
+e
+ne
+e
+ne
+n
+n
+n
+give stag
+s
+s
+e
+put stag
+# part 5
+take rope
+w
+s
+w
+w
+nw
+w
+sw
+w
+w
+w
+push tree
+cross
+e
+n
+up
+ne
+up
+in
+examine boar
+chase boar
+w
+chase boar
+nw
+chase boar
+nw
+chase boar
+n
+throw net
+take boar
+s
+sw
+s
+down
+jump
+down
+s
+w
+cross
+e
+e
+e
+ne
+e
+se
+e
+e
+n
+n
+n
+give boar
+# part 6
+s
+s
+s
+w
+w
+nw
+w
+sw
+s
+n
+w
+w
+s
+s
+take spade
+n
+n
+dig
+dig
+dig
+s
+s
+take saddle
+examine saddle
+n
+n
+e
+e
+ne
+e
+se
+e
+e
+n
+n
+n
+# part 7
+s
+s
+take cymbals
+drop saddle
+drop spade
+s
+w
+w
+n
+ne
+take food
+n
+n
+bang cymbals
+fire arrow
+take bird
+examine bird
+s
+s
+take food
+take wine
+sw
+sw
+se
+e
+e
+n
+n
+n
+give bird
+# part 8
+s
+s
+drop cymbals
+drop food
+drop wine
+take lyre
+s
+e
+e
+e
+e
+s
+s
+s
+s
+s
+s
+s
+se
+e
+se
+s
+w
+se
+e
+sw
+w
+examine bull
+play lyre
+take bull
+e
+ne
+n
+n
+nw
+nw
+nw
+n
+n
+n
+n
+n
+n
+nw
+nw
+w
+w
+w
+w
+n
+n
+n
+give bull
+# part 9
+s
+s
+take axe
+drop lyre
+take saddle
+s
+e
+e
+e
+e
+e
+e
+e
+ne
+n
+n
+n
+ne
+ne
+se
+examine flesh
+w
+e
+examine diomedes
+kill diomedes
+take diomedes
+w
+n
+examine mare
+feed mare
+ride mare
+s
+sw
+sw
+s
+s
+s
+sw
+e
+nw
+nw
+w
+w
+w
+w
+n
+n
+n
+give mare
+# part 10
+s
+s
+take food
+eat food
+s
+e
+e
+e
+e
+e
+e
+e
+se
+e
+e
+e
+n
+n
+snap vines
+n
+n
+examine hippolyta
+examine girdle
+s
+se
+wait
+nw
+n
+ne
+take girdle
+sw
+s
+se
+s
+s
+s
+s
+w
+w
+n
+n
+n
+nw
+s
+se
+e
+e
+e
+in
+take javelin
+take trident
+examine javelin
+examine trident
+n
+w
+w
+w
+n
+nw
+w
+w
+w
+w
+n
+n
+n
+give girdle
+# part 11
+s
+s
+drop axe
+drop bow
+drop arrows
+take spade
+s
+e
+e
+e
+e
+e
+e
+sw
+w
+w
+w
+dig
+w
+examine geryon
+examine ox
+throw trident
+take trident
+chase ox
+e
+down
+tie ox
+take ox
+up
+e
+e
+e
+e
+nw
+nw
+w
+w
+w
+w
+n
+n
+n
+give ox
+# part 12
+s
+s
+drop spade
+s
+e
+n
+n
+nw
+n
+jump
+e
+in
+examine nereus
+give trident
+s
+w
+jump
+s
+se
+s
+s
+e
+e
+e
+s
+w
+w
+w
+w
+w
+w
+examine pool
+sw
+examine ladon
+throw javelin
+w
+examine apples
+take apples
+e
+take javelin
+ne
+e
+e
+e
+e
+n
+nw
+nw
+w
+w
+w
+w
+n
+n
+n
+give apples
+# part 13
+s
+s
+drop javelin
+take horn
+take cake
+take wine
+take torch
+s
+sw
+in
+give wine
+take obolus
+light torch
+n
+ne
+e
+s
+sw
+s
+s
+down
+push boulder
+w
+down
+down
+blow horn
+examine charon
+pay charon
+w
+w
+examine cerberus
+give cake
+take cerberus
+e
+e
+blow horn
+pay charon
+up
+up
+e
+up
+n
+n
+ne
+n
+w
+n
+n
+n
+give cerberus
+# part 14
+s
+s
+s
+e
+s
+sw
+s
+s
+down
+push boulder
+w
+down
+down
+blow horn
+pay charon
+nw
+s
+s
+n
+w
+drop cerberus
+score

@@ -1,0 +1,57 @@
+# Starcrash - CASA solution 19674 (games/solutions/casa/3468_Starcrash/Solution_19674_starcrash_solution.txt)
+# two key presses at the start; northeast/southwest typed NE/SW (four-letter NORT is north)
+
+
+south
+west
+get ladder
+south
+get ball
+east
+drop ladder
+south
+search
+get rope
+north
+open hatch
+down
+ne
+south
+search ash
+get gold
+south
+down
+ball on
+examine skeleton
+get helmet
+wear helmet
+north
+west
+north
+sw
+west
+south
+east
+east
+south
+down
+down
+drop rope
+down
+south
+south
+east
+south
+west
+south
+south
+east
+south
+west
+south
+south
+south
+south
+south
+south
+give gold

@@ -1,0 +1,204 @@
+# The Day Before part 1 (C64)
+# CASA solution 21555, Alex Dijkstra
+# key press after the introduction
+
+open locker
+get suit
+wear suit
+search suit
+search pockets
+get key
+e
+read book
+e
+e
+u
+close canopy
+search instruments
+unlock book
+drop key
+read book
+open kit
+get shovel
+get knife
+set 761
+search instruments
+open canopy
+go cockpit
+search plane
+dig
+drop shovel
+get ore
+drop suit
+w
+s
+search hut
+get tin
+n
+e
+n
+e
+open can
+get gloves
+wear gloves
+w
+s
+e
+get mess
+e
+drop mess
+e
+drop ore
+in skillet
+drop tin
+in skillet
+get skillet
+drink wine
+get bottle
+get matches
+cook milk
+get milk
+w
+w
+roll rug
+open trapdoor
+go trapdoor
+turn crank
+get skillet
+u
+w
+fix plane
+drop knife
+drop skillet
+drop gloves
+e
+e
+get candle
+w
+w
+get manure
+smell manure
+drop manure
+in bottle
+get bottle
+w
+s
+drop milk
+drop candle
+in bottle
+get bomb
+go hut
+drop bomb
+light bomb
+s
+wait
+wait
+n
+search safe
+get note
+read note
+drop note
+drop matches
+e
+e
+get can
+w
+get uniform
+e
+n
+w
+w
+n
+e
+pour fuel
+e
+e
+search bodies
+get button
+get bodies
+w
+w
+n
+e
+bury bodies
+w
+open hood
+get battery
+s
+s
+get hay
+drop straw
+get paper
+read paper
+n
+get suit
+wear suit
+up ladder
+close canopy
+set 1291
+drop suit
+open canopy
+go cockpit
+get screwdriver
+up ladder
+unscrew panel
+drop screwdriver
+get cartridge
+go cockpit
+e
+w
+drop uniform
+get can
+e
+n
+oil door
+drop can
+go door
+e
+connect battery
+drop battery
+w
+w
+s
+w
+get uniform
+w
+insert cartridge
+go box
+read label
+push button
+up ladder
+get suit
+wear suit
+close canopy
+set 3137
+drop suit
+wear uniform
+open canopy
+go cockpit
+e
+e
+s
+e
+get ticket
+e
+e
+go gate
+u
+s
+right 16
+left 31
+drop paper
+close safe
+go door
+d
+w
+w
+w
+s
+drop button
+in slot
+drop uniform
+follow puffin
+follow puffin
+go sea

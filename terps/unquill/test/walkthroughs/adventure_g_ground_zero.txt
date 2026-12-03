@@ -1,0 +1,226 @@
+# Adventure G: Ground Zero (Artic). From the CASA solution 8053 by Tom Hayes
+# (Spectrum walkthrough); solution 327 by Mark Chester checked against it.
+# Key presses: four get past the title pages.
+
+
+
+
+examine shelves
+get keys
+south
+open cupboard
+get torch
+up
+west
+examine chest
+get radio
+east
+north
+open wardrobe
+get banknotes
+south
+down
+open door
+west
+close door
+lock door
+north
+north
+north
+east
+east
+east
+drop banknotes
+east
+give radio
+get loaf
+west
+west
+west
+west
+south
+south
+south
+unlock door
+open door
+east
+close door
+lock door
+east
+get knife
+cut loaf
+drop knife
+get bread
+open cupboard
+get rations
+south
+unlock door
+open door
+east
+drop torch
+drop keys
+drop rations
+drop bread
+west
+west
+examine garage
+get ladder
+examine bicycle
+examine saddlebag
+get cutters
+east
+east
+drop cutters
+south
+get ladder
+south
+examine bushes
+enter shed
+get bucket
+examine shavings
+get axe
+west
+north
+north
+west
+north
+west
+up
+east
+fill bath
+fill bucket
+west
+down
+east
+south
+east
+cut conifers
+drop axe
+get cutters
+get torch
+get rations
+north
+cut fence
+north
+north
+push button
+general
+on torch
+down
+down
+drop bucket
+drop rations
+up
+up
+south
+cut fence
+south
+south
+get bread
+north
+cut fence
+drop cutters
+north
+north
+down
+close door
+down
+get bucket
+get rations
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# Survival: day 1 needs air only; then drink, eat, air, sleep each day.
+west
+pull lever
+east
+sleep
+drink
+eat ration
+west
+pull lever
+east
+sleep
+drink
+eat ration
+west
+pull lever
+east
+sleep
+drink
+eat ration
+west
+pull lever
+east
+sleep
+drink
+eat ration
+west
+pull lever
+east
+sleep
+drink
+eat ration
+west
+pull lever
+east
+sleep
+drink
+eat ration
+west
+pull lever
+east
+sleep
+drink
+eat ration
+west
+pull lever
+east
+sleep
+drink
+eat bread
+west
+pull lever
+east
+sleep
+drink
+eat bread
+west
+pull lever
+east
+sleep
+drink
+eat bread
+west
+pull lever
+east
+sleep
+drink
+eat bread
+west
+pull lever
+east
+sleep
+drink
+eat bread
+west
+pull lever
+east
+sleep
+drink
+eat bread
+west
+pull lever
+east
+sleep
+push button
+up
+open door
+up

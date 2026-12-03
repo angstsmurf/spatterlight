@@ -1,0 +1,363 @@
+# Dildo and the Dark Lord (R. C. L. Software). From the CASA solution 1555, by Terri Sheehan (2007).
+# Key press: title screen (ANYKEY).
+
+inventory
+s
+examine cabinet
+take torch
+switch on
+n
+n
+open cabinet
+take shaver
+examine shaver
+take battery
+drop shaver
+insert battery in torch
+examine bath
+pull plug
+# Key press (ANYKEY).
+
+take soap
+examine dandruff
+examine thor
+s
+open door
+w
+n
+nw
+take match
+ne
+read list
+n
+examine jackass
+search backpacks
+# Key press (ANYKEY).
+
+take toffee
+take cakes
+examine cakes
+take saucepan
+e
+take bottle
+w
+n
+w
+w
+open door
+# Five kicks break the door.
+kick door
+kick door
+kick door
+kick door
+kick door
+n
+open drawer
+take pincers
+examine crate
+open crate
+take dynamite
+take rake
+s
+se
+e
+e
+e
+take plank
+w
+sw
+rake leaves
+drop rake
+w
+se
+w
+w
+s
+s
+sw
+nw
+w
+w
+give bottle
+e
+n
+take detector
+buy detector
+take detector
+s
+e
+se
+ne
+n
+n
+n
+drop dynamite
+drop toffee
+drop cakes
+drop match
+drop soap
+drop saucepan
+drop sabre
+drop torch
+drop ring
+drop plank
+drop pincers
+throw detector
+swim river
+# Key press (ANYKEY).
+
+take detector
+w
+# The minefield is random each step (fixed seed): N when the detector is quiet,
+# E (which re-rolls) when it finds a mine; then N to the chest.
+n
+n
+e
+e
+n
+n
+e
+n
+n
+e
+e
+e
+e
+e
+n
+e
+e
+e
+n
+e
+e
+e
+n
+n
+e
+n
+e
+n
+n
+open chest
+# Key press (ANYKEY).
+
+e
+drop detector
+swim river
+# Key press (ANYKEY).
+
+take dynamite
+take toffee
+take cakes
+take match
+take soap
+take saucepan
+take sabre
+take torch
+take plank
+take pincers
+s
+s
+s
+sw
+nw
+w
+s
+buy potion
+take potion
+buy grow
+take grow
+examine grow
+n
+e
+se
+ne
+buy fish
+take fish
+n
+n
+e
+sw
+down
+# Key press: falling through the hole (ANYKEY).
+
+switch on
+look
+e
+sw
+n
+search skeletons
+take paper
+read paper
+drop paper
+s
+cast grow
+# WAIT is from the solution; this game answers "Pardon ?" but the other characters still move.
+wait
+give toffee
+s
+light match
+light dynamite
+drop dynamite
+drop match
+n
+# The game has no WAIT; INVENTORY passes the turns until the dynamite goes off.
+inventory
+inventory
+inventory
+inventory
+inventory
+s
+e
+take seat
+examine seat
+take suit
+take watch
+w
+n
+w
+drink potion
+w
+s
+take rope
+n
+n
+n
+throw rope
+up rope
+switch off
+se
+w
+n
+drop torch
+drop cakes
+throw sabre
+throw plank
+throw seat
+throw suit
+throw watch
+throw pincers
+throw fish
+throw soap
+throw saucepan
+swim river
+# Key press (ANYKEY).
+
+take sabre
+take plank
+take seat
+take suit
+take watch
+take pincers
+take fish
+take soap
+take saucepan
+wear suit
+fill saucepan
+n
+# Each blow kills an orc half the time (fixed seed); eleven blows to kill all five.
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+boil water
+n
+e
+cut grass
+take mattress
+w
+n
+up
+drink water
+throw mattress
+jump
+# Key press (ANYKEY).
+
+drop saucepan
+board boat
+# Key press (ANYKEY).
+
+drop plank
+take beaver
+nw
+examine lion
+pull thorn
+se
+ne
+eat fish
+drop plank
+ne
+drop beaver
+# Key press (ANYKEY).
+
+e
+e
+e
+s
+s
+w
+give watch
+e
+n
+n
+e
+s
+take dagger
+n
+n
+# WAIT is from the solution; this game answers "Pardon ?" but the other characters still move.
+wait
+up dandruff
+s
+up
+n
+examine toilet
+replace seat
+s
+wedge door
+s
+take staff
+examine staff
+n
+down
+w
+n
+n
+n
+n
+up
+up
+n
+throw dagger
+n
+down
+pour rat poison
+up
+# WAIT is from the solution; this game answers "Pardon ?" but the other characters still move.
+wait
+n
+n
+drop soap
+n
+6758
+# Key press (ANYKEY).
+
+n
+w
+# Key press: Moron's speech (ANYKEY).
+
+say destroy
+# Key press (ANYKEY).
+
+take key
+e
+unlock door
+n

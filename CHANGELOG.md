@@ -42,6 +42,22 @@
 - A damaged TADS 3 game file or saved game can no longer make the interpreter write outside its memory while it loads code that the game compiled while running. It reports the file as invalid instead. From TADS Runner.
 
 ### UnQuill
+- INVEN ends the command, as in the original interpreters, so nothing the game put after it happens. In *Rescue From Doom*, turning the dial no longer takes away the ring you need, and the game can be finished.
+- Pressing Return at a yes-or-no question no longer prints a stray "ú" before asking again.
+- ZX Spectrum +D disk images (.mgt) can be added to the library and played, such as the Zenobi releases of *Behind Closed Doors*, *Bored of the Rings* and *The Curse of Calutha*.
+- A tape or disk that holds several parts of a game starts at the first, where a tape used to start at the last, and goes on to the next when a part ends. The #part command starts another.
+- The position a part saves at its end is carried to the next part without a file dialog. If the parts are separate files in one folder, such as the two disks of *Very Big Cave Adventure*, the next one starts by itself. Restoring a position that was saved in another game says whose it is.
+- More ZX Spectrum games load or show their text properly, among them the original release of *Beatle Quest*, *Crystal Quest*, *A Tangled Tale*, *Countdown*, *Fortress of Keler*, *Firelance* and *Timetrap*, which used to hang.
+- A Commodore 64 .t64 image that holds several parts, such as *Adventure in Time and Space*, offers all of them, where only the first could be played.
+- A cracked Commodore 64 copy of *Spy Plane* that is packed behind the cracker's own intro loads.
+- Some ZX Spectrum releases that couldn't be finished are repaired as they load, and can now be won: releases of *Adventure* (Paul McGuire), *Appleton*, *Beatle Quest*, *Birthday Surprise* (development version), *Colossal Cave Adventure* (Anubis), *The Dunshalt Donut*, *The Fantasy* (part 1), *The Gates of Garralon*, *Magical Mystery Tour* (first release), *Noah* (revised release), *Ocean Dancer* and *Orc Island*.
+- The C64 Quill port of *Ship of Doom*, whose only copy lacks the commands for the rope, is repaired the same way.
+- Several rules now follow the original interpreters. Flags stop at 0 and 255 instead of wrapping round, which flooded level 4 of *April 7th* at once. Dropping something you wear no longer upsets the count of things carried, which left you too heavy to fly in *Alter Earth*, and a carried object that the game creates elsewhere is counted off. Taking something when your hands are full gives the game's message for that. A word is no longer mistaken for no noun at all (*Earthshock*'s COLLAR), and the extra PAUSE effects happen only in games whose interpreter had them.
+- Some ZX Spectrum games that store their text uncompressed use BASIC keywords in it, such as *Murder Hunt* and *Castle of the Skull Lord*. The keywords are printed.
+- "I don't understand" no longer runs into the next prompt.
+- Games made with Gilsoft's PAW are named as such in an error message, instead of failing with "Invalid address".
+- The Commodore 64's graphics characters, reverse video and colours are drawn, so the title box of *Yellow Peril* and the rooms of *Subsunk* are pictures.
+- The Swedish game *De Vises Sten* shows its pictures, and it, *Brook the Barbarian* and *Herrgården* print their å, ä and ö.
 - ZX Spectrum games show their user-defined graphics and the block graphics in the text, drawn in the text's colour, where they printed question marks: *The Boggit* writes DELTA 4 and the first letters of its authors' names with them. The © and £ signs print as themselves.
 - A description that uses such graphics is printed as the Spectrum laid it out, 32 columns in the fixed-width Preformatted style, with each graphic one character wide. *The Boggit*'s title screen keeps its centred lines, and the J and F of its authors' names, each two graphics stacked, are drawn as single drop caps.
 - A ZX Spectrum game's "press any key" marker that has no words, such as the flashing block *The Boggit* shows after its title screen, is left out instead of staying in the story.

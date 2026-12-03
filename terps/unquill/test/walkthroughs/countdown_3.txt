@@ -1,0 +1,162 @@
+# Countdown (Ken Fletcher, Forward Software, 1984). No published solution:
+# derived from the database.
+# key press after the title page
+
+# outside the centre: a spoke picks the lock; the ladder comes along
+get bike
+remove spoke
+drop bike
+pick lock
+get ladder
+n
+drop spoke
+# The torch in the boiler room is left alone: it can't be dropped again, and
+# with it, the ladder and the pass card won't fit through the narrow door.
+n
+n
+n
+n
+n
+# in the dark
+get uniform
+wear uniform
+e
+e
+n
+# the number for the dial
+switch on
+s
+s
+# opens the sliding door in the dark room
+press nine
+n
+w
+w
+n
+n
+n
+get crowbar
+s
+s
+s
+s
+s
+s
+# the guard takes the uniform's wearer for his relief
+n
+e
+e
+e
+e
+e
+n
+w
+# under the alarm beam
+crawl
+n
+n
+e
+use crowbar
+drop crowbar
+n
+# the pass code
+answer phone
+s
+w
+s
+s
+crawl
+e
+s
+w
+s
+s
+s
+s
+type fear
+e
+get chemicals
+n
+n
+e
+n
+n
+n
+n
+n
+e
+e
+n
+w
+get card
+e
+s
+w
+w
+n
+n
+e
+e
+# puts the dog to sleep
+drop chemicals
+e
+s
+s
+s
+s
+dial 9235
+s
+w
+w
+climb ladder
+get key
+drop ladder
+e
+e
+s
+open door
+s
+insert card
+open door
+s
+w
+w
+cancel
+# the centre now destroys itself: get out
+e
+e
+n
+n
+n
+n
+n
+n
+n
+n
+n
+w
+w
+w
+s
+s
+s
+s
+s
+s
+s
+s
+s
+w
+w
+n
+n
+n
+n
+w
+w
+s
+w
+w
+s
+s
+s

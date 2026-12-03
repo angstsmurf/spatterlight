@@ -1,0 +1,310 @@
+# Murder Hunt part 2 (ZX 128, Moonchild/Zenobi, Craig Davies). From CASA solution 512 (Terri Sheehan), part 2.
+# Blank lines are "Press a key" prompts.
+examine bed
+
+take blue key
+examine table
+open drawer
+open door
+open window
+e
+examine blue key
+down
+
+n
+examine flowers
+unlock door
+drop blue key
+open door
+in
+examine rack
+examine stand
+up
+w
+s
+examine bath
+examine basin
+n
+e
+down
+e
+s
+sw
+w
+w
+sw
+s
+e
+take hosepipe
+w
+n
+ne
+nw
+w
+examine tools
+
+take hacksaw
+e
+n
+n
+n
+ne
+e
+n
+e
+take spade
+w
+s
+w
+sw
+n
+w
+w
+w
+
+cut chain
+
+
+drop hacksaw
+w
+w
+n
+
+dig
+
+examine body
+
+take red key
+examine red key
+drop spade
+s
+w
+w
+w
+w
+n
+w
+
+n
+
+w
+tie hosepipe
+
+
+down
+
+
+s
+examine ashley
+
+take green key
+examine green key
+w
+examine lawn mower
+
+take rope
+e
+n
+
+climb hosepipe
+
+
+e
+
+s
+
+e
+s
+e
+e
+s
+s
+examine bertie
+n
+n
+e
+e
+e
+e
+
+e
+e
+e
+s
+s
+s
+unlock door
+drop green key
+open door
+w
+take ladder
+e
+n
+n
+ne
+e
+e
+
+drop ladder
+
+
+climb ladder
+s
+examine aunt
+examine table
+
+open box
+
+take silver key
+n
+
+down
+
+w
+w
+sw
+s
+e
+unlock door
+drop red key
+open door
+e
+s
+examine sink
+
+take knife
+examine chest
+n
+w
+w
+n
+ne
+e
+e
+
+e
+se
+e
+e
+e
+e
+e
+
+
+take black key
+examine black key
+w
+w
+w
+w
+w
+nw
+w
+
+w
+w
+sw
+s
+e
+e
+n
+e
+e
+up
+s
+unlock door
+drop black key
+open door
+s
+unlock drawer
+open drawer
+
+take torch
+examine torch
+n
+n
+down
+w
+w
+s
+w
+w
+n
+ne
+e
+e
+
+e
+se
+e
+e
+e
+e
+e
+e
+
+
+w
+w
+w
+w
+w
+w
+nw
+w
+
+w
+w
+sw
+s
+e
+e
+s
+
+open trapdoor
+hide
+
+press button
+
+wait
+wait
+open trapdoor
+up
+
+
+
+down
+tie rope
+
+
+up
+n
+w
+w
+n
+s
+e
+e
+s
+down
+
+
+up
+
+close trapdoor
+pull chest
+n
+w
+w
+n
+ne
+e
+e
+
+e
+se
+e
+e
+
+
+

@@ -1,0 +1,249 @@
+# The Globe (John Wilson). CASA solution 1311 by Terri Sheehan, which is
+# explicitly incomplete: it stops outside the computer room.
+# The four empty lines are the title/instruction key presses.
+# "board freigher" in the solution is typed "board freighter".
+# The game cannot be won: nothing leads from "in" into the computer room, the
+# cylinder is never created, and WIN needs "Three Ultra Globes" carried,
+# an object with no noun that no entry picks up.
+
+
+
+
+inventory
+launch
+n
+scan
+land
+e
+e
+e
+take stones
+s
+w
+take suit
+n
+w
+w
+launch
+n
+e
+e
+s
+wear suit
+board freighter
+take sword
+out
+remove suit
+n
+w
+w
+w
+n
+e
+scan dyron
+land
+wear suit
+e
+e
+e
+jump
+take astra
+w
+w
+n
+w
+launch
+remove suit
+n
+w
+n
+e
+scan knoll
+land
+drop suit
+drop astra
+drop stones
+drop sword
+e
+row boat
+row boat
+out boat
+n
+take fuel
+s
+s
+swim
+n
+w
+take astra
+take suit
+take sword
+launch
+fuel
+n
+w
+n
+e
+land
+e
+e
+take laser
+w
+w
+launch
+insert laser
+laser
+s
+s
+w
+w
+w
+land
+n
+e
+take refill
+w
+s
+launch
+fuel
+e
+e
+n
+n
+e
+n
+e
+e
+drop fuel
+drop refill
+drop suit
+drop astra
+w
+n
+w
+n
+n
+n
+w
+w
+w
+w
+scan
+land
+s
+w
+take disabler
+n
+e
+n
+w
+take thermal
+e
+s
+launch
+e
+n
+e
+s
+e
+e
+e
+scan
+land
+n
+n
+read sign
+wear thermal
+w
+s
+take globe
+n
+e
+e
+d
+s
+s
+e
+take key
+w
+u
+n
+dig
+take container
+w
+s
+launch
+s
+s
+s
+s
+e
+drop disabler
+remove thermal
+drop thermal
+fuel
+take astra
+open container
+drop astra
+take fuel
+drop sword
+e
+up shields
+fire laser
+fire laser
+fire laser
+fire laser
+fire laser
+take suit
+drop key
+e
+e
+scan
+land
+wear suit
+w
+n
+take message
+n
+e
+s
+s
+launch
+in fuel
+w
+w
+remove suit
+take sword
+read chip
+drop suit
+take bag
+drop globe
+take key
+take disabler
+w
+w
+s
+w
+s
+s
+s
+s
+s
+w
+w
+scan
+land
+n
+w
+give credit
+e
+s
+s
+w
+s
+s
+open gate
+s
+s
+insert chip
+in

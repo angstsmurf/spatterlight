@@ -1,0 +1,47 @@
+# Behind Closed Doors (John Wilson, Zenobi Software, 1988). From the CASA solution 47, typed by Vaxalon.
+# key presses: loading screen, then three in the introduction
+
+
+
+
+stand up
+pull up pants
+examine right wall
+# key press
+
+take nail
+# key press
+
+straighten nail
+# key press
+
+unfold gazzette
+# key press
+
+read gazzette
+# key presses x6
+
+
+
+
+
+
+slide gazzette under door
+# key press
+
+insert nail in keyhole
+# key presses x2
+
+
+pull gazzette
+# key press
+
+take key
+# key press
+
+unlock door
+# key presses x4
+
+
+
+

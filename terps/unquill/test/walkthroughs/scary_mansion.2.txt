@@ -1,0 +1,366 @@
+# Scary Mansion (Delbert The Hamster Software), part 2; loads the position saved by part 1.
+# Solution: CASA 463, Solution_9493_Scary_Mansion.txt, by Dorothy Millard.
+# The 'load' line answers the opening request for the saved data.
+# Departures: wait on the stone bridge until Alan turns up (the solution's single wait), extra key presses for pauses.
+# key press
+
+
+load
+examine skinhead
+# key press
+
+talk skinhead
+# key press
+
+
+
+
+close door
+# key press
+
+give bone to skinhead
+# key press
+
+close door
+# key press
+
+pull cord
+# key press
+
+read graffiti
+# key press
+
+drop cash
+drop prostitute's disguise
+drop dirty disguise
+drop torch
+drop violin
+drop tickets
+wait
+wait
+# key press
+
+
+
+
+open door
+out
+# key press
+
+
+read sign
+# key press
+
+se
+# key press
+
+e
+# key press
+
+
+
+
+s
+# key press
+
+s
+# key press
+
+
+enter mansion
+# key press
+
+w
+examine corpse
+look
+get note
+read note
+examine sofa
+look
+# key press
+
+get change
+# key press
+
+examine keyhole
+talk to tricia
+talk to deidre
+talk to barry
+e
+# key press
+
+sw
+# key press
+
+
+talk to cook
+# key press
+
+ne
+e
+# key press
+
+examine safe
+open safe
+w
+# key press
+
+se
+examine table
+wait
+nw
+u
+# key press
+
+e
+# key press
+
+open door
+w
+d
+# key press
+
+out
+n
+n
+# key press
+
+n
+# key press
+
+enter door
+give bone to dog
+enter door
+# key press
+
+examine scuttle
+get scuttle
+examine portrait
+move portrait
+look
+wear trendy disguise
+wear sunglasses
+wear brute
+open safe
+look
+get document
+read document
+drop trendy disguise
+drop sunglasses
+drop brute
+u
+# key press
+
+examine discs
+look
+get disc
+examine disc
+d
+# key press
+
+out
+# key press
+
+s
+# key press
+
+s
+e
+# key press
+
+s
+# key press
+
+examine chopper bike
+enter shed
+examine jim
+get helmet
+# key press
+
+give magazines to jim
+get helmet
+examine helmet
+look
+drop helmet
+get grease
+out
+# key press
+
+n
+w
+bribe policeman with change
+# key press
+
+enter mansion
+u
+e
+use grease on door
+# key press
+
+enter room
+# key press
+
+
+examine butler
+get knife
+examine knife
+out
+w
+# key press
+
+d
+se
+# key press
+
+drop key
+drop badge
+drop disc
+drop knife
+drop note
+drop document
+nw
+# key press
+
+out
+n
+# key press
+
+n
+# key press
+
+n
+enter door
+get scuttle
+out
+s
+s
+# key press
+
+bribe policeman with change
+# key press
+
+
+enter mansion
+# key press
+
+se
+# key press
+
+drop scuttle
+nw
+out
+n
+e
+# key press
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# key press
+
+wait
+wait
+# key press
+
+
+
+look
+get bent clip
+w
+bribe policeman with change
+# key press
+
+
+enter mansion
+w
+pick lock with clip
+# key press
+
+get clothes
+examine clothes
+s
+e
+se
+# key press
+
+drop change
+drop clip
+drop clothes
+get scuttle
+get knife
+sit down
+# key press
+
+
+
+throw knife
+drop scuttle
+get bag
+get knife
+say aagh
+# key press
+
+
+se
+get document
+get note
+# key press
+
+get clip
+# key press
+
+get change
+# key press
+
+get disc
+get clothes
+get key
+get badge
+wear badge
+nw
+w
+# key press
+
+pick lock with clip
+# key press
+
+
+get stink bomb
+examine stink bomb
+s
+e
+out
+# key press
+
+n
+# key press
+
+n
+# key press
+
+2938
+# key press
+
+
+
+
+u
+e
+drop bomb
+# key press
+
+
+
+
+
+
+
+

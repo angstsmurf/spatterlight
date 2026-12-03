@@ -1,0 +1,22 @@
+# School. Derived from the game database (no published solution).
+get trousers
+wear trousers
+west
+get shirt
+wear shirt
+east
+south
+down
+get socks
+wear socks
+south
+get shoes
+wear shoes
+north
+east
+get bag
+west
+north
+north
+get pencils
+goto school

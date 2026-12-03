@@ -1,0 +1,373 @@
+# Blade the Warrior (Shaun Watts). From the CASA solution 7005 (walk-through
+# by Dorothy Millard, Spectrum version).
+# The game takes words by their first four letters, so NORTHWEST is NORTH:
+# the diagonals are typed NE, NW, SE, SW.
+# key: loading picture (Z80 only)
+
+# key: title page
+
+# key: story page
+
+enter door
+close door
+examine door
+lock door
+north
+north
+north
+examine rock
+get tinderbox
+south
+west
+examine body
+get sword
+east
+east
+get torch
+east
+# The sword must be left here, or magic makes it vanish.
+drop sword
+north
+north
+north
+east
+north
+climb tree
+get ruby
+down
+south
+south
+south
+south
+get sword
+read sign
+east
+south
+examine body
+south
+examine sack
+south
+kill ogre
+examine ogre
+get coins
+south
+examine leaves
+examine leaves
+get diamond
+nw
+west
+enter
+look
+buy spell
+get scroll
+read scroll
+exit
+west
+south
+enter cave
+say fireball
+light torch
+east
+east
+examine straw
+get ball
+examine ball
+use ball
+drop ball
+west
+west
+exit
+extinguish torch
+north
+north
+north
+east
+north
+west
+west
+drop diamond
+drop ruby
+west
+west
+north
+north
+get pickaxe
+south
+south
+south
+south
+west
+down
+light torch
+look
+nw
+west
+jump
+west
+enter waterfall
+get staff
+examine staff
+exit
+south
+examine writing
+north
+east
+jump
+east
+se
+west
+west
+use staff
+south
+use pick
+south
+get penny
+drop pick
+north
+north
+use staff
+east
+east
+sw
+west
+south
+down
+east
+east
+east
+get opal
+west
+west
+west
+up
+light torch
+north
+east
+ne
+up
+drop staff
+extinguish torch
+east
+north
+north
+east
+east
+get diamond
+get ruby
+north
+north
+ne
+get planks
+nw
+drop planks
+sw
+south
+examine box
+examine well
+enter well
+get tools
+up
+north
+ne
+get planks
+make boat
+drop tools
+use boat
+drop boat
+north
+north
+say evil
+cross bridge
+north
+drop diamond
+drop ruby
+drop opal
+north
+examine walls
+enter crack
+# The crack is dark: light the torch (the solution only says LOOK).
+light torch
+east
+east
+south
+examine pool
+throw penny
+north
+west
+west
+west
+south
+west
+north
+north
+north
+north
+nw
+north
+north
+examine skeleton
+get pendant
+examine pendant
+wear pendant
+ne
+get toad
+examine toad
+nw
+examine roots
+get parchment
+sw
+south
+se
+south
+se
+south
+# The dragon stops the first SOUTH; one more SOUTH than the solution.
+south
+south
+south
+east
+drop toad
+drop sword
+examine parchment
+read map
+south
+south
+south
+south
+get boat
+use boat
+drop boat
+south
+south
+south
+south
+west
+west
+west
+west
+west
+west
+north
+north
+west
+down
+open cupboard
+get saphire
+up
+east
+south
+south
+east
+east
+east
+east
+east
+east
+north
+north
+north
+north
+get boat
+use boat
+drop boat
+north
+north
+say evil
+north
+north
+drop parchment
+drop pendant
+west
+north
+north
+north
+north
+nw
+north
+# The gold coins turn up only after a few turns in this wood.
+south
+north
+south
+north
+south
+north
+south
+north
+look
+get coins
+south
+se
+south
+south
+south
+south
+east
+south
+south
+south
+south
+get boat
+use boat
+drop boat
+south
+south
+south
+south
+east
+east
+south
+west
+south
+south
+east
+enter
+look
+buy spell
+get scroll
+read scroll
+exit
+west
+north
+north
+east
+north
+west
+west
+north
+north
+north
+north
+get boat
+use boat
+drop boat
+north
+north
+say evil
+north
+# North of the bridge is a grassy path; one more NORTH to the well worn path.
+north
+drop tinderbox
+get sword
+get diamond
+get ruby
+get opal
+get toad
+north
+north
+ne
+north
+north
+ne
+nw
+get fungi
+eat fungi
+nw
+get hat
+examine hat
+wear hat
+get cloak
+examine cloak
+wear cloak
+# The witch is already beside you here, so no WAITs: the jewels' power fades.
+east
+say fireball

@@ -1,0 +1,158 @@
+# A Thief's Tale, part 2 (The Guild, Simon Avery). From the CASA solution
+# 1226 by Terri Sheehan. The game asks for part 1's password first.
+# The other blank lines are key presses too (jumps, swims, the ending).
+# Key: an empty line first; the password is not taken as the very first input.
+
+dragon
+
+
+# Keys: two pages of introduction.
+
+inventory
+examine dragon
+examine rope
+examine cane
+pull cane
+examine knife
+cut rope
+
+
+examine dragon
+examine winch
+examine rope
+tie rope to dragon
+turn handle
+look
+take keyring
+examine keyring
+west
+take torch
+examine door
+unlock door
+west
+west
+jump chasm
+
+take mouthwash
+jump chasm
+
+east
+north
+west
+swim pool
+
+take wood
+examine wood
+swim pool
+
+east
+examine door
+north
+east
+inventory
+examine wand
+west
+west
+examine sword
+pull handle
+east
+north
+east
+examine rug
+move rug
+east
+east
+east
+examine dragon
+talk to dragon
+throw mouthwash
+west
+examine chest
+south
+west
+examine squirrel
+talk to squirrel
+
+take glove
+examine glove
+east
+north
+west
+west
+west
+south
+west
+wear glove
+pull handle
+examine sword
+east
+south
+unbolt door
+east
+examine goblin
+kill goblin
+take head
+examine head
+west
+north
+north
+north
+north
+north
+take boots
+examine boots
+wear boots
+south
+south
+south
+east
+east
+east
+up
+examine boulder
+lever boulder
+down
+west
+west
+west
+north
+north
+north
+wave wand
+north
+north
+west
+examine nagray
+kill goblin
+examine goblin
+examine paper
+east
+east
+east
+open gate
+west
+west
+north
+west
+west
+south
+south
+south
+south
+east
+south
+examine chains
+set 1507
+north
+east
+south
+west
+west
+examine dog
+talk to dog
+west
+west
+north
+north
+north
+

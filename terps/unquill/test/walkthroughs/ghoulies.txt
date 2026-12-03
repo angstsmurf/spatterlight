@@ -1,0 +1,157 @@
+# Ghoulies (CASA 2300, solution 3264 by Terri Sheehan)
+i
+e
+e
+s
+s
+examine sign
+w
+w
+take cheese
+eat cheese
+e
+s
+s
+take corpse
+w
+w
+w
+enter mill
+up
+examine window
+down
+e
+w
+s
+s
+s
+s
+enter hut
+take spade
+take tinderbox
+s
+n
+e
+n
+e
+take coin
+e
+s
+w
+w
+enter hut
+take lantern
+take lunch
+exit hut
+e
+e
+s
+e
+e
+dig hole
+take ring
+wear ring
+e
+enter well
+n
+examine door
+break door
+n
+light lantern
+redescribe
+n
+open chest
+take ruby
+s
+e
+e
+rub crucible
+w
+take torch
+n
+kill mummy
+drop torch
+take teeth
+s
+e
+take wand
+w
+eat lunch
+take pouch
+examine pouch
+s
+n
+w
+n
+e
+n
+n
+up
+push door
+read sign
+n
+e
+drop lantern
+take book
+open book
+drop book
+take map
+read map
+take lantern
+w
+w
+n
+off lantern
+drop lantern
+drop tinderbox
+enter apothecary
+buy vial
+exit apothecary
+drop pouch
+drop ruby
+drop wand
+take lantern
+take tinderbox
+s
+s
+w
+w
+n
+enter mound
+light lantern
+redescribe
+kill ghoul
+kill ghoul
+take key
+n
+open coffin
+down
+e
+e
+e
+examine wall
+drop vial
+open box
+take crown
+w
+w
+w
+up
+s
+s
+s
+e
+e
+n
+n
+off lantern
+drop lantern
+drop tinderbox
+take ruby
+take pouch
+take wand
+n
+w
+w
+n
+remove ring

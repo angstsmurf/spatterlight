@@ -1,0 +1,309 @@
+# Denis through the Drinking Glass (ZX/C64)
+# CASA solution 1104 (Tipshop)
+# the ZX version takes "look", not "examine"
+# two key presses at the title
+
+
+n
+n
+hide
+# two key presses while Maggie leaves
+
+
+get clubs
+s
+e
+n
+look pot
+take flask
+drink
+look bed
+take sheets
+look wardrobe
+take radiation
+e
+look tumbler
+take teeth
+wear teeth
+w
+drink
+s
+w
+u
+take cherry
+d
+s
+drop sheets
+drop clubs
+look wardrobe
+drink
+take suit
+wear suit
+look desk
+take letter
+n
+w
+buy ticket
+ne
+n
+drink
+n
+buy meal
+s
+e
+give letter
+# key press
+
+take truss
+take port
+w
+u
+drink
+drop ticket
+take wig
+run
+# key press
+
+s
+debag fowler
+# two key presses
+
+
+n
+e
+smile
+turn
+drink
+e
+give port
+# key press
+
+take collar
+n
+catch train
+# two key presses
+
+
+w
+drop suit
+wear radiation
+w
+drink
+take raincoat
+e
+drop radiation
+take suit
+wear suit
+e
+n
+w
+give wig
+# key press
+
+drink
+take coal
+e
+s
+e
+buy militant
+s
+get in
+# key press
+
+drop coal
+drop militant
+drink
+wear collar
+look bed
+take sheets
+take sheets
+knot sheets
+take plus
+take clubs
+open window
+e
+drink
+s
+e
+withdraw money
+w
+drop raincoat
+n
+drop suit
+wear plus
+s
+drink
+se
+look hole
+take mole
+w
+take lawnmower
+e
+nw
+n
+drop lawnmower
+drink
+drop plus
+take suit
+wear suit
+drop clubs
+take lawnmower
+s
+s
+u
+s
+drink
+drop lawnmower
+take ken
+take lawnmower
+n
+d
+n
+sw
+nw
+give truss
+# key press
+
+drink
+take flag
+se
+ne
+drop flag
+w
+cut eyebrows
+drop lawnmower
+sw
+whos there
+# key press
+
+drink
+feed cyril
+n
+w
+n
+give ken
+nw
+take key
+throw away
+# key press
+
+# ZX: drink one turn earlier
+drink
+se
+w
+s
+catch 747
+eject tebbit
+# two key presses
+
+
+e
+stop howe
+# key press
+
+n
+kiss ring
+# key press
+
+w
+drink
+take mustard
+take cap
+# the game takes "tear up", not "rip up"
+tear up cap
+e
+# key presses instead of waiting for the ticking to stop
+
+
+lift bunk
+d
+# key press
+
+u
+give mole
+# key press
+
+take sovereign
+drink
+n
+e
+give collar
+take badge
+nw
+s
+put mustard
+sw
+w
+drink
+wear badge
+w
+w
+take key
+catch boat
+# key press
+
+drop badge
+take foghorn
+w
+give foghorn
+# key press
+
+drink
+s
+give sovereign
+# two key presses
+
+
+take raincoat
+sw
+ne
+take flag
+s
+# three key presses
+
+
+
+bupa
+# key press
+
+dial 999
+drink
+insert money
+# key press
+
+# the game takes "on bike" and "tax cuts"
+on bike
+# key press
+
+tax cuts
+# key press
+
+less
+# key press
+
+winchester
+# two key presses
+
+
+tip
+# key press
+
+revolution
+# key press
+
+wear raincoat
+turns
+drink
+s
+flash
+# two key presses
+
+
+drop raincoat
+e
+give flag
+# key press
+
+unlock door
+# key press
+

@@ -1,0 +1,152 @@
+# Adventure H: Robin Hood (Artic). From Tom Hayes's walkthrough (CASA 2453).
+# Key press for the title.
+
+get lamp
+s
+get flint
+light lamp
+drop flint
+examine tree
+in
+get bone
+out
+n
+n
+read sign
+in
+get curious
+out
+s
+w
+unlock door
+drop bone
+in
+get food
+get knife
+get bucket
+out
+s
+d
+unlock safe
+drop curious
+get coin
+u
+n
+e
+e
+s
+s
+u
+cut rope
+drop knife
+d
+fill bucket
+s
+se
+s
+pay blacksmith
+n
+nw
+e
+examine guard
+feed guard
+e
+drop helmet
+e
+e
+e
+d
+s
+s
+get ham
+n
+w
+s
+get shield
+n
+e
+n
+u
+w
+w
+w
+drop ham
+u
+w
+examine throne
+n
+get armour
+wear armour
+s
+se
+e
+examine library
+se
+u
+w
+n
+w
+examine bed
+get pin
+w
+n
+get boots
+wear boots
+s
+e
+e
+n
+kill sheriff
+drop bow
+extinguish fire
+drop bucket
+examine poker
+lift poker
+get torch
+insert torch
+n
+pull rope
+search room
+in
+get treasure
+out
+s
+e
+e
+d
+w
+d
+get ham
+get helmet
+wear helmet
+e
+e
+search room
+in
+u
+u
+u
+pick lock
+drop pin
+in
+feed marion
+untie marion
+carry marion
+out
+d
+d
+d
+out
+w
+w
+w
+w
+w
+w
+examine portcullis
+turn handle
+w
+n
+n
+w
+score

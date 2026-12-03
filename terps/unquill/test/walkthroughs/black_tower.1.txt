@@ -1,0 +1,289 @@
+# The Black Tower part 1 (Zenobi), CASA solution 1106
+# "b" begins the game
+b
+exam bush
+# key press
+
+search bush
+get thorn
+ne
+s
+get rake
+lift hearth
+# key press
+
+get knife
+exam knife
+n
+e
+rake
+get bones
+w
+w
+s
+drop bones
+n
+n
+n
+w
+w
+get basket
+# key press
+
+get basket
+look basket
+# key press
+
+# drop the basket first: hands are full
+drop basket
+get crust
+# the rake goes here rather than in the wood, to make room
+drop rake
+get gauntlet
+# worn at once, so that the opal fits in hand later
+wear gauntlet
+e
+e
+e
+search leaves
+search root
+# key press
+
+help
+sharpen knife
+push rock
+get opal
+w
+s
+s
+s
+drop all
+get knife
+n
+exam post
+# key press
+
+cut twine
+w
+cross stream
+exam tree
+exam hole
+get blue
+cut rope
+# key press
+
+e
+get twine
+s
+get bones
+knit twine
+drop bones
+drop knife
+get crust
+get gauntlet
+wear gauntlet
+n
+n
+w
+w
+exam pool
+throw crust
+# key press
+
+cast net
+e
+e
+s
+s
+get bones
+ne
+e
+exam pot
+cook fish
+get fish
+eat fish
+# key press
+
+get bronze
+w
+sw
+drop bronze
+n
+n
+n
+e
+u rock
+u oak
+drop blue
+d
+get gold
+unlock door
+exam passage
+feel ledge
+# key press
+
+get lantern
+u
+w
+s
+e
+exam brambles
+# key press
+
+get bucket
+w
+s
+s
+# look at the bush again to find the berries
+exam bush
+# key press
+
+get red
+n
+n
+n
+n
+e
+sit
+search grass
+drop gold
+get beetle
+feed beetle
+insert beetle
+get gold
+w
+s
+e
+in
+in
+exam bed
+say apology
+give bucket
+# two key presses
+
+
+w
+s
+s
+s
+get knife
+# wear the ring first, hands are full
+wear ring
+get thorn
+drop gold
+get bronze
+n
+n
+w
+w
+drop bronze
+get flowers
+wear flowers
+get bronze
+e
+e
+e
+e
+u rock
+# two key presses
+
+
+unlock door
+# key press
+
+d
+s
+s
+d
+search shingle
+get flint
+u
+in
+exam chest
+hit chest
+# key press
+
+look chest
+get pipe
+out
+n
+drop flint
+n
+nw
+in
+exam hole
+# key press
+
+blow pipe
+out
+se
+s
+swim
+# two key presses
+
+
+swim
+# key press
+
+s
+d
+get ratabbit
+skin ratabbit
+pierce thorn
+drop knife
+remove ring
+exam ring
+get thread
+# thread the thorn first: hands are full
+thread thorn
+get ring
+wear ring
+sew skins
+drop thorn
+u
+n
+n
+n
+w
+in
+exam hole
+get whisker
+exam bale
+push bale
+exam cart
+remove wheels
+get cart
+out
+look under
+# key press
+
+get straw
+se
+launch cart
+s
+get flint
+n
+board cart
+# key press
+
+wear cloak
+in
+help
+drop straw
+strike flint
+# key press
+
+search stream
+get bell
+in
+exam wall
+feel wall
+help
+remove ring
+tie whisker
+tie clapper
+ring bell
+# key presses for the code word and the score
+
+
+

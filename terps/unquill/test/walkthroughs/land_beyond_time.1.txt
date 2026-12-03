@@ -1,0 +1,179 @@
+# The Land Beyond Time, Part 1. CASA 1122, Solution_1521 (Terri Sheehan).
+# three key presses past the title pages
+
+
+
+e
+s
+take machete
+w
+e
+w
+e
+s
+n
+w
+e
+w
+e
+s
+n
+w
+e
+w
+# the path through the forest appears by chance; the e/w/s/n wandering above waits for it
+go path
+take match
+examine tent
+r
+take bottle
+examine bottle
+read label
+drink quinine
+drop empty
+take amulet
+examine amulet
+wear amulet
+take handkerchief
+take map
+examine map
+s
+s
+s
+s
+s
+chop bush
+enter cave
+# solution: PUT HANDKERCHIEF OVER MOUTH
+hand mouth
+drop machete
+enter cave
+n
+se
+take pickaxe
+nw
+n
+examine debris
+r
+take lamp
+dig debris
+drop pickaxe
+r
+e
+n
+d
+light lamp
+r
+drop lamp
+drop map
+u
+s
+w
+# solution: N into the store room opened by digging
+go passage
+take hammer
+take keg
+take saw
+s
+s
+se
+d
+take drums
+d
+d
+drop keg
+drop drums
+u
+take rope
+d
+drop rope
+take planks
+drop planks
+i
+make raft
+take map
+# CLIMB parses as UP, so JUMP is used; empty lines are key presses
+jump aboard
+
+jump ashore
+n
+examine obelisk
+r
+enter portal
+
+hide boulders
+
+e
+w
+w
+take rope
+e
+s
+e
+u
+w
+s
+e
+n
+n
+examine well
+r
+examine bucket
+rope bucket
+rope windlass
+lower bucket
+
+raise bucket
+drink water
+e
+s
+s
+take scimitar
+n
+e
+u
+i
+s
+# the extra I before S shifts the RNG so the guard dies first
+kill guard
+kill guard
+kill guard
+drop scimitar
+enter tent
+examine cushions
+take silver key
+raise cushions
+r
+take stone
+go through
+u
+u
+u
+w
+examine waterfall
+enter cave
+unlock chest
+open chest
+examine chest
+r
+take parchment
+examine parchment
+hermit help
+give all
+
+
+
+
+
+r
+take chart
+take star
+examine star
+wear star
+enter portal
+take horn
+blow horn
+r
+take coin
+jump aboard
+

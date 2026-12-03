@@ -1,0 +1,313 @@
+# Castle Eerie (Tartan Software). From the CASA solution 7019 (walk through by Dorothy Millard, Spectrum version).
+inventory
+w
+s
+get ladder
+examine ladder
+n
+e
+drop ladder
+w
+n
+e
+get bar
+n
+w
+s
+get broom
+n
+e
+e
+n
+n
+light torch
+open trap
+d
+sweep floor
+look
+get plank
+u
+s
+extinguish torch
+drop broom
+s
+e
+s
+e
+examine piano
+get wire
+w
+n
+w
+w
+w
+s
+w
+n
+w
+n
+w
+open desk
+pick lock
+drop wire
+open desk
+look
+get book
+read book
+drop book
+n
+e
+examine clock
+open clock
+search clock
+look
+get key
+w
+n
+get newspaper
+read newspaper
+drop newspaper
+e
+n
+n
+u
+wait
+u
+s
+s
+unlock door
+drop key
+w
+get coat
+break cupboard
+look
+get hammer
+e
+s
+lay plank
+s
+u
+get oil
+d
+n
+n
+n
+w
+get matches
+e
+get board
+n
+d
+d
+s
+w
+s
+s
+s
+get saw
+oil saw
+drop oil
+e
+s
+e
+s
+e
+n
+e
+e
+e
+s
+e
+n
+e
+n
+lay board
+e
+s
+pull blue lever
+n
+w
+s
+w
+s
+w
+n
+w
+read sign
+remove chain
+open door
+s
+get ladder
+n
+close door
+e
+s
+e
+n
+e
+n
+e
+s
+press blue lever
+pull green lever
+n
+w
+n
+n
+n
+u
+extend ladder
+lay ladder
+d
+s
+s
+s
+s
+w
+s
+w
+n
+w
+w
+w
+s
+w
+n
+w
+n
+n
+w
+n
+n
+open hatch
+w
+light torch
+pull rope
+e
+break box
+look
+get handle
+w
+pull rope
+e
+extinguish torch
+drop hammer
+drop bar
+get haggis
+n
+get bottle
+s
+s
+s
+s
+s
+examine handle
+fit handle
+dial ax34
+turn handle
+look
+get silencer
+fit silencer
+n
+e
+s
+e
+s
+get boots
+e
+n
+e
+s
+w
+fill bottle
+e
+n
+e
+e
+s
+e
+n
+e
+n
+n
+n
+n
+u
+u
+s
+hang coat
+s
+s
+s
+feed dog
+u
+press button
+d
+n
+n
+e
+shoot guard
+drop gun
+get overalls
+examine overalls
+look
+get tag
+e
+pull rope
+w
+w
+s
+e
+s
+press green lever
+n
+w
+n
+e
+n
+n
+d
+light torch
+w
+saw chain
+w
+n
+e
+n
+w
+s
+extinguish torch
+wear overalls
+remove shoes
+wear boots
+wear tag
+w
+s
+s
+s
+w
+get rocket
+e
+e
+n
+lift telephone
+dial 999
+drop telephone
+s
+examine panel
+pour water
+w
+w
+w
+n
+n
+turn switch
+s
+w
+w
+light torch
+s
+move beam
+s
+light match
+light rocket

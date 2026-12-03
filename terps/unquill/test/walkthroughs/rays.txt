@@ -1,0 +1,241 @@
+# Rays (Audrey Meredith, Tartan Software, 1987), English, ZX Spectrum.
+# No published solution: worked out from the database. Wins with 100%.
+# Blank lines are key presses. "get wheel" answers "You already have it"
+# although it takes the wheel: the game's own entry takes it and then lets
+# the ordinary GET run too.
+# the desert and the Sun God (key presses)
+
+n
+
+say chariot
+
+# chips in the kitchen, then ARTHUR (from the pan) at the launch pad
+s
+d
+make chips
+get chips
+e
+s
+e
+say arthur
+get sword
+w
+n
+u
+# the sword stays in the box room, to cut the beam again later
+n
+drop sword
+cut beam
+get sunflowers
+shake sunflowers
+get marigolds
+get rod
+u
+n
+u
+# the hamster gives up its wheel; marigolds for Hope
+s
+give seeds
+e
+to hope
+n
+drop wheel
+get gloves
+wear gloves
+# hail Caesar and Montezuma with the hail
+w
+n
+get hail
+get spring
+e
+hail caesar
+get amulet
+wear amulet
+hail montezuma
+get visor
+wear visor
+drop hail
+# the spring catches ET; phone and base
+w
+s
+w
+w
+s
+spring up
+s
+get phone
+sw
+get base
+ne
+n
+n
+e
+e
+e
+drop base
+# the phone saves us from the burning solarium
+s
+e
+get sunglasses
+dial 999
+wear sunglasses
+# chips for the boxer; first ray to the Dazzle Room, and the record
+w
+sw
+u
+give chips
+get ray3
+d
+say razzle
+drop ray3
+get record
+u
+# the record in the music room and the music box in the box room
+drop phone
+w
+drop record
+get ray4
+get box
+e
+e
+drop box
+get ray1
+s
+get ray2
+w
+sw
+say razzle
+drop ray4
+drop ray1
+drop ray2
+u
+# the moon buggy: it cannot cross the yard, so carry the parts to the launch pad
+e
+get wheel
+get base
+get container
+w
+s
+d
+e
+s
+e
+drop wheel
+drop base
+drop container
+w
+get toolkit
+e
+make moon buggy
+drop toolkit
+get moon buggy
+i
+# the rocket: the countdown, blast off and RANUL bring out the moon things
+make rocket
+go rocket
+count down
+blast off
+say ranul
+# park the buggy; badge and line; home by the second launch pad
+get buggy
+n
+n
+drop buggy
+n
+s
+get badge
+wear badge
+n
+w
+n
+get line
+s
+e
+s
+say solar
+# pick-axe, diamond and star
+u
+w
+w
+get pickaxe
+e
+e
+n
+get diamond
+s
+e
+cut beam
+u
+get star
+n
+say lunar
+# green and pink Moonies; never take these two rays along the Milky Way
+n
+n
+e
+n
+say copernicus
+give diamond
+get ray6
+se
+hit boulder
+drop pickaxe
+get amethyst
+sw
+give amethyst
+get ray5
+ne
+w
+d
+say solar
+u
+s
+sw
+say razzle
+drop ray6
+drop ray5
+u
+# the black Moonie: the first visit ends at the gaol
+e
+cut beam
+u
+n
+say lunar
+n
+n
+say clavius
+d
+n
+n
+say clavius
+give star
+get ray8
+get pendant
+# amulet and PASS WORD to Moon River: Diana, and fishing for a ray
+s
+s
+s
+u
+n
+pass word
+give pendant
+cast line
+drop rod
+drop line
+w
+d
+# say CHEESE to the Raydiator and fetch the Sun God
+n
+n
+say clavius
+e
+e
+say cheese
+get sun god
+n
+d
+say solar
+u
+s
+sw
+say razzle

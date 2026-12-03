@@ -94,6 +94,7 @@ void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */
 char glyph_ascii(uchar ch);	/* a graphic as a character, where it can't be drawn */
 
 void glyph_font_changed(void);	/* forget the pictures made from the font */
+void glyphs_forget(void);	/* forget all the glyph pictures: a new game */
 
 /* Draw `ncols` cells from column `col` of `nrows` rows as one picture of
  * their colours; 0 if it can't be drawn. */

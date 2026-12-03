@@ -1,0 +1,514 @@
+# Quest of the Golden Orange Peel -- CASA solution 597 (Dorothy Millard)
+# one key press after the first room description
+
+s
+e
+read sign
+get dictionary
+examine dictionary
+e
+get chipmunk
+examine chipmunk
+w
+w
+n
+n
+
+n
+n
+pull padding
+w
+s
+d
+get aftershave
+examine aftershave
+n
+get rat
+examine rat
+n
+e
+get boots
+examine boots
+w
+n
+n
+w
+get ticket
+e
+s
+s
+s
+s
+u
+n
+e
+s
+s
+wear boots
+e
+n
+say hello
+give ticket
+n
+get wig
+examine wig
+s
+s
+w
+n
+n
+w
+s
+d
+n
+n
+e
+n
+get cymbals
+examine cymbals
+s
+e
+e
+d
+d
+u
+e
+n
+get tong
+examine tong
+u
+s
+w
+w
+s
+talk drunk
+give tong
+get bottle
+examine bottle
+n
+w
+n
+n
+e
+
+wear wig
+e
+e
+drop wig
+drop boots
+n
+n
+put bottle
+get coin
+examine coin
+w
+w
+n
+w
+n
+u
+e
+n
+w
+talk teacher
+give cymbals
+examine seeds
+e
+s
+w
+d
+s
+e
+s
+s
+s
+s
+w
+plant seeds
+get flower
+examine flower
+e
+n
+n
+n
+e
+e
+n
+d
+throw coin
+n
+n
+n
+talk nurse
+put flower
+get bulb
+examine bulb
+s
+s
+s
+u
+w
+w
+w
+replace bulb
+get note
+read note
+w
+wake janitor
+e
+e
+s
+ring bell
+talk secretary
+give note
+get key
+examine key
+s
+s
+w
+s
+w
+get ball
+examine ball
+w
+unlock door
+drop key
+n
+get crystal
+examine crystal
+s
+e
+e
+n
+e
+n
+n
+n
+e
+e
+e
+e
+get spamdrex
+examine spamdrex
+w
+w
+n
+d
+n
+e
+throw crystal
+e
+give dictionary
+look
+get peel
+examine peel
+s
+s
+
+s
+s
+u
+u
+give roll
+w
+get card
+examine card
+e
+u
+get mat
+examine mat
+d
+d
+d
+n
+n
+w
+d
+drive digger
+u
+e
+u
+get out
+drop mat
+unroll mat
+drive digger
+u
+dig
+get paper
+read paper
+drop paper
+d
+get out
+e
+insert card
+type 2137
+insert card
+e
+push button
+w
+
+use ball
+drop ball
+look
+get glass
+insert card
+e
+push button
+w
+
+drop card
+w
+n
+n
+# "throw glass" is the same action as "drop glass" and leaves it carried; the solution's pair scores twice (106%)
+drop glass
+cross road
+e
+n
+n
+w
+examine obelisk
+wave orange
+wait
+wait
+wait
+rub orange
+throw orange
+
+examine obelisk
+n
+talk man
+s
+s
+s
+get medallion
+examine medallion
+d
+e
+s
+get oil
+examine oil
+e
+get silver
+examine silver
+w
+n
+w
+u
+n
+e
+n
+n
+get sword
+oil sword
+get sword
+drop oil
+s
+s
+w
+s
+d
+w
+talk knight
+give sword
+get clothes
+examine clothes
+e
+u
+n
+e
+n
+n
+n
+talk women
+give washing
+give silver
+get basket
+get washing
+s
+s
+s
+w
+s
+d
+w
+give washing
+drop basket
+examine tin
+open tin
+examine tin
+e
+u
+n
+w
+u
+w
+talk witch
+give tin
+examine star
+inventory
+get flask
+e
+d
+e
+e
+n
+n
+n
+e
+d
+swim
+
+dive
+
+hold breath
+dive
+e
+get peg
+get ruby
+u
+w
+examine peg
+examine ruby
+get chipmunk
+s
+s
+w
+give splut
+get hair
+wear peg
+get hair
+e
+n
+n
+u
+w
+s
+s
+s
+w
+s
+d
+e
+s
+e
+look
+get mat
+examine mat
+drop hair
+drop peg
+w
+throw star
+w
+e
+get star
+n
+w
+u
+n
+e
+n
+n
+n
+wash mat
+examine mat
+e
+d
+n
+n
+e
+e
+e
+u
+w
+talk man
+give mat
+examine gem
+e
+d
+w
+w
+s
+examine pentacle
+put ruby
+n
+n
+n
+n
+climb tree
+examine hole
+look
+get saphire
+examine saphire
+d
+e
+climb statue
+get emerald
+throw flask
+climb statue
+get emerald
+d
+w
+s
+s
+s
+s
+put emerald
+put saphire
+n
+n
+n
+n
+n
+e
+dig
+get tools
+examine tools
+w
+w
+n
+talk hermit
+n
+give tools
+e
+n
+talk sharpener
+give chipmunk
+give tools
+s
+w
+give tools
+give medallion
+s
+give medallion
+examine diamond
+s
+e
+s
+s
+s
+s
+s
+put diamond
+put gem
+look
+e
+put star
+w
+n
+w
+s
+s
+u
+w
+s
+s
+s
+w
+s
+d
+e
+s
+w
+give orange peel
+

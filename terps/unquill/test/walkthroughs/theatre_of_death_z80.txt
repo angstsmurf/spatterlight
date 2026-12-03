@@ -1,0 +1,283 @@
+# Theatre of Death - from CASA solution 6938 (Dave Watson; walk through by Dorothy Millard)
+# "east" repeated while waiting goes nowhere and passes one turn (the solution suggests this; WAIT jumps past events)
+# THEATRE.Z80 shows an opening picture: one key press
+
+answer phone
+look
+examine desk
+open drawer
+examine drawer
+get gun
+north
+in car
+alhambra theatre
+out
+north
+examine program
+north
+north
+east
+up
+search
+get key
+west
+west
+search
+open toolbox
+get screwdriver
+east
+east
+north
+up
+west
+right
+search
+examine jacket
+examine ticket
+read telegram
+south
+east
+down
+south
+down
+west
+south
+south
+up
+north
+search
+get ring
+examine ring
+south
+west
+search
+unlock door
+west
+north
+search
+wake man
+talk man
+get metal
+south
+east
+east
+down
+talk usherette
+search
+give ring
+up
+south
+north
+east
+north
+search
+south
+west
+west
+north
+search
+# waiting: "east" goes nowhere and passes one turn, as the solution suggests
+# wait until the king arrives and you are escorted to the upper foyer
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+west
+north
+# wait until Dan Smith comes into the box
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+east
+shoot dan
+search dan
+read instructions
+south
+east
+down
+south
+east
+north
+west
+down
+search
+drag rostrum
+west
+drop rostrum
+search
+climb rostrum
+use screwdriver
+light torch
+up
+search
+examine bomb
+insert metal
+1
+2
+5
+3
+4

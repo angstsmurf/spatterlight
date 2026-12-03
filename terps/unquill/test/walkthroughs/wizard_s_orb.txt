@@ -1,0 +1,245 @@
+# Wizard's Orb -- CASA solution 6916 (Dorothy Millard)
+# Empty lines are key presses.
+
+
+s
+w
+w
+w
+get food
+examine food
+e
+e
+n
+read notice
+n
+w
+w
+open door
+s
+get staff
+examine staff
+n
+e
+e
+s
+open door
+w
+get quill
+
+e
+s
+e
+n
+n
+n
+w
+get knife
+examine knife
+cast flight
+
+drop spell
+n
+e
+n
+e
+examine tanner
+give food
+
+get gloves
+examine gloves
+w
+s
+w
+n
+examine skeleton
+examine hole
+wear gloves
+search hole
+examine ring
+drop gloves
+s
+s
+e
+s
+e
+ne
+kill wolves
+
+skin wolves
+
+get skins
+examine skins
+se
+e
+drop ring
+n
+n
+w
+w
+n
+examine man
+s
+e
+n
+read sign
+e
+e
+e
+e
+e
+n
+e
+sell skins
+
+w
+n
+w
+pawn knife
+
+e
+s
+s
+e
+e
+s
+buy wine
+
+n
+w
+w
+w
+w
+w
+w
+w
+s
+w
+n
+give wine
+give wine
+give wine
+give wine
+give wine
+
+get prism
+examine prism
+s
+e
+n
+e
+e
+s
+buy sword
+
+examine sword
+examine shield
+n
+e
+n
+examine post
+untie rope
+
+get rope
+examine rope
+s
+e
+read sign
+s
+s
+u
+examine table
+get mirror
+examine mirror
+mend frame
+get reflector
+examine reflector
+d
+n
+n
+e
+s
+s
+e
+get shelves
+examine shelves
+w
+s
+read sign
+w
+s
+e
+e
+s
+s
+e
+e
+n
+w
+kill witch
+reflect spell
+get helmet
+examine helmet
+e
+n
+w
+n
+e
+n
+n
+e
+examine span
+cross span
+
+e
+e
+n
+n
+w
+w
+n
+n
+w
+tie shelves
+drop plank
+cross bridge
+w
+w
+w
+n
+n
+examine trolls
+kill trolls
+
+get egg
+examine egg
+drop shield
+s
+s
+e
+e
+e
+cross bridge
+get plank
+untie plank
+get rope
+tie rope
+
+get grapnel
+examine grapnel
+e
+s
+s
+e
+e
+s
+s
+throw grapnel
+
+climb rope
+e
+wear helmet
+n
+examine orb
+swap egg
+

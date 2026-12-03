@@ -1,0 +1,122 @@
+# V - The Silver Saucer (ZX). From CASA 1081, Solution 1465 (Dorothy Millard).
+# Empty lines are key presses (title pages and "Press any key" messages).
+
+
+
+examine vent
+inventory
+unscrew vent
+drop screwdriver
+n
+w
+get spacesuit
+wear spacesuit
+get boots
+wear boots
+w
+get rope
+e
+e
+n
+e
+examine crystal
+w
+n
+n
+e
+e
+s
+e
+tie rope
+push button
+
+examine ceiling
+get pass
+examine pass
+climb down
+push button
+
+w
+s
+s
+w
+examine radio
+examine button
+smash radio
+
+e
+insert pass
+e
+
+examine eyes
+
+examine prisoners
+w
+n
+n
+n
+e
+
+w
+s
+s
+s
+s
+examine jars
+
+get jar
+examine red
+n
+n
+n
+w
+throw red
+
+drop jar
+get holdall
+open holdall
+
+drop holdall
+get magnet
+examine magnet
+e
+s
+e
+throw magnet
+
+examine robot
+get gun
+w
+n
+n
+w
+w
+w
+e
+n
+shoot crewmember
+
+drop gun
+examine crewmember
+examine panel
+flick switch
+u
+d
+s
+e
+n
+get ball
+s
+w
+w
+w
+help
+self destruct
+e
+s
+w
+enter teleport
+throw ball
+
+
+

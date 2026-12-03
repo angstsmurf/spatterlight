@@ -1,0 +1,81 @@
+# Soap Land (Zodiac 1987). Solutions: CASA 3432, 10545 (part order) and 10024 (Terri Sheehan).
+# Part 1, first visit (33 points). Empty lines are key presses.
+# "in"/"enter X" where the solutions say GO X. First command START.
+
+start
+wake tramp
+
+
+
+get newspaper
+get matchbox
+inv
+examine matchbox
+read newspaper
+
+drop newspaper
+s
+in
+
+
+talk to bony
+out
+s
+enter alley
+
+
+talk to arfur
+inv
+examine card
+
+e
+e
+n
+arrest man
+
+
+inv
+drop curious card
+n
+enter pub
+
+
+
+
+talk to len
+
+
+
+wait
+out
+s
+enter laundrette
+
+
+
+talk to scary
+out
+s
+enter caf
+
+
+
+talk to alley
+out
+enter shop
+get card
+get magazine
+read magazine
+out
+w
+enter club
+talk to karen
+out
+n
+n
+inv
+score
+w
+y
+
+

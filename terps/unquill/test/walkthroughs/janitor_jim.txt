@@ -1,0 +1,218 @@
+# Janitor Jim -- CASA 10007, Solution 23607 (boldir)
+# keys: two title pages and the showroom (which waits for a key on every visit)
+
+
+
+
+get dust
+s
+e
+n
+get letter
+read letter
+# two keys: the letter
+
+
+drop letter
+s
+s
+get bar
+n
+blow dust
+# key
+
+e
+s
+s
+e
+open drawer
+get number
+w
+w
+get chicken
+e
+n
+n
+w
+w
+force door
+drop bar
+s
+press d
+n
+n
+get envelope
+open envelope
+i
+s
+e
+n
+get coffee
+s
+s
+read graffiti
+n
+w
+s
+press d
+n
+give lunch
+# two keys
+
+
+get bone
+s
+press u
+press u
+n
+e
+e
+n
+give bracelet
+s
+w
+w
+n
+# key: showroom
+
+attach detector
+s
+s
+press d
+n
+e
+e
+n
+search desk
+i
+s
+s
+show pass
+drop pass
+open drawer
+get combination
+w
+n
+w
+w
+s
+press u
+press u
+n
+show card
+e
+se
+open drawer
+get file
+search file
+i
+w
+set code
+drop code
+read mag
+# key
+
+w
+s
+press d
+n
+e
+e
+n
+kill dwarf
+get ring
+wear ring
+open safe
+drop combination
+look
+get filing
+drop ring
+s
+w
+w
+s
+press u
+n
+e
+ne
+unlock cabinet
+open cabinet
+drop filing
+get fuse
+w
+w
+s
+press u
+n
+n
+e
+throw bone
+e
+n
+get memo
+read memo
+drop memo
+s
+e
+n
+answer telephone
+search desk
+s
+w
+w
+w
+s
+s
+press u
+n
+e
+e
+s
+get roses
+e
+n
+read graffiti
+w
+n
+give flowers
+get bronze
+w
+s
+w
+w
+s
+press u
+n
+unlock bronze
+drop bronze
+n
+open drawer
+get note
+s
+e
+ne
+pay cleaner
+look
+get control
+w
+se
+press button
+e
+n
+set code
+insert fuse
+s
+w
+w
+w
+s
+press d
+press d
+press d
+press d
+n
+n
+# key: showroom
+
+start vac
+vac room

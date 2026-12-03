@@ -1,0 +1,326 @@
+# Castle Adventure (Walter Pooley). From the CASA solution 9519 (walk through by Dorothy Millard, C64 version).
+# Words changed for this game: IN -> GO IN, OFF LAMP -> LAMP OFF, STAND IN PENTACLE -> GO PENTACLE,
+# RUBIES -> RUBY, GET/DROP BROAD -> GET/DROP SWORD (the game picks whichever sword fits).
+# Key press for the title page.
+
+n
+n
+n
+e
+e
+u
+u
+get sword
+examine sword
+d
+e
+get armour
+search armoury
+e
+get spade
+w
+w
+d
+w
+d
+dig
+get flint
+u
+drop spade
+w
+drop armour
+# On the Spectrum the dragon in the west gate tower bars the way west, so reach the
+# south-west tower by the walkway from the north-west tower: N, W, W, S, S.
+n
+w
+w
+s
+s
+examine picture
+u
+get steel
+u
+get lamp
+examine lamp
+d
+d
+n
+n
+u
+read plaque
+turn plaque
+turn plaque
+w
+get shield
+e
+d
+s
+s
+e
+kill dragon
+u
+get sword
+d
+e
+drop lamp
+get armour
+wear armour
+n
+kill knight
+search knight
+drop steel
+drop flint
+drop sword
+drop sword
+get key
+w
+w
+u
+remove armour
+d
+s
+s
+e
+e
+get lamp
+n
+e
+e
+u
+u
+get note
+read note
+drop note
+d
+unlock door
+go in
+get gunpowder
+search arsenal
+get fuse
+insert fuse
+e
+d
+w
+w
+drop gunpowder
+get flint
+get steel
+light fuse
+drop shield
+s
+w
+w
+light lamp
+d
+w
+unlock door
+drop key
+go in
+get note
+read note
+drop note
+examine wall
+remove brick
+get rope
+e
+e
+u
+lamp off
+e
+e
+n
+get shield
+get sword
+drop rope
+light lamp
+n
+n
+read scroll
+pull scroll
+n
+d
+w
+n
+w
+kill lion
+get axe
+e
+e
+e
+u
+s
+s
+s
+drop flint
+drop sword
+lamp off
+get rope
+w
+w
+u
+get armour
+wear armour
+rub lamp
+kill knight
+examine flagpole
+tie rope
+get princess
+d
+e
+e
+remove armour
+get flint
+drop axe
+s
+s
+s
+s
+
+n
+n
+examine princess
+get medallion
+n
+drop shield
+light lamp
+n
+n
+read sign
+drop princess
+drop medallion
+s
+s
+drop steel
+drop flint
+drop shield
+s
+w
+w
+d
+e
+get casket
+open casket
+get gold
+examine casket
+get wand
+drop casket
+e
+e
+u
+d
+drop lamp
+u
+get crown
+d
+swim
+go pentacle
+get book
+read book
+e
+wave wand
+e
+examine rope
+pull rope
+get ruby
+w
+go pentacle
+swim
+get lamp
+w
+w
+w
+u
+e
+e
+n
+n
+n
+drop ruby
+drop crown
+drop gold
+s
+s
+s
+e
+get spade
+d
+dig
+get carbon
+examine carbon
+u
+cast transmute
+w
+w
+w
+cast excalibar
+w
+open chest
+move chest
+d
+get silver
+u
+move chest
+e
+e
+e
+n
+n
+n
+drop diamonds
+drop silver
+n
+wave wand
+d
+w
+n
+w
+dig
+get pearls
+e
+e
+e
+u
+s
+drop pearls
+s
+s
+drop wand
+drop book
+drop spade
+get axe
+get sword
+get shield
+s
+w
+w
+w
+smash chest
+drop axe
+get bar
+e
+n
+kill lion
+drop sword
+drop shield
+n
+u
+lamp off
+rub lamp
+search knight
+get coins
+d
+rub lamp
+get emeralds
+e
+e
+get flint
+get steel
+light lamp
+drop flint
+drop steel
+n
+n
+drop coins
+drop emeralds
+examine panels
+remove panel 

@@ -1,0 +1,133 @@
+# Skelvullyn Twine, part 1.
+# Solution: CASA 3423, Solution 7227, Dorothy Millard.
+# key press
+
+# key press
+
+inventory
+examine clothes
+w
+read poster
+w
+read note
+n
+get armour
+examine armour
+examine window
+get shard
+n
+examine cabined
+cut cord
+# key press
+
+drop shard
+get jar
+examine jar
+get pig
+# solution misprints this as BREAK PIT
+break pig
+get coin
+s
+s
+e
+e
+n
+buy sickle
+examine sickle
+s
+s
+s
+examine hedgehogs
+wear armour
+pet hedgehogs
+s
+s
+get book
+examine book
+# key press
+
+# key press
+
+# key press
+
+read parchment
+drop book
+drop parchment
+s
+smell flowers
+u
+se
+sw
+examine shape
+say hello
+# key press
+
+# key press
+
+examine recorder
+ne
+get axe
+examine axe
+ne
+ne
+d
+n
+n
+n
+get hedgehog
+n
+n
+w
+w
+w
+w
+get glowbugs
+sw
+sw
+cut briars
+s
+s
+examine holes
+w
+drop hedgehog
+s
+get tinderbox
+examine tinderbox
+n
+e
+n
+n
+n
+ne
+e
+e
+e
+e
+e
+ne
+e
+say fijah
+u
+examine grating
+chop grating
+e
+get mushrooms
+examine mushrooms
+w
+d
+w
+get potion
+examine potion
+e
+u
+u
+e
+examine rock
+e
+examine stick balls
+examine rose
+listen rose
+e
+e
+drink potion
+e

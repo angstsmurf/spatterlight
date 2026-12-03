@@ -1,0 +1,228 @@
+# Redbeard's Treasure. CASA 5413, solution 19733.
+# Empty lines are key presses (two at the title).
+
+
+d
+w
+get box
+
+get bottle
+sleep
+
+examine desk
+open lid
+get book
+get money
+read book
+d
+open cupboard
+get comb
+w
+s
+s
+s
+s
+
+s
+s
+e
+
+u
+n
+sleep
+
+s
+y
+d
+w
+s
+s
+y
+
+n
+buy candle
+s
+w
+n
+yes
+2
+
+s
+buy apples
+buy herrings
+n
+e
+s
+e
+buy jack
+buy pirate
+buy nun
+w
+n
+e
+wear pirate
+e
+w
+w
+s
+s
+remove pirate
+wear nun
+e
+
+w
+drink potion
+
+w
+s
+w
+y
+e
+e
+e
+ride turtle
+
+s
+examine rocks
+e
+s
+e
+give apples
+s
+s
+w
+w
+s
+get viperfish
+rub viperfish
+n
+w
+s
+s
+w
+d
+s
+s
+s
+n
+e
+w
+w
+u
+n
+n
+n
+n
+w
+n
+n
+w
+w
+
+s
+
+e
+e
+n
+n
+
+
+get skull
+tickle whale
+
+s
+s
+s
+e
+d
+s
+examine body
+get leg
+get hook
+get trident
+n
+u
+s
+d
+u
+n
+n
+e
+e
+e
+n
+n
+e
+n
+poseidon
+n
+n
+w
+get eel
+s
+s
+w
+w
+give herrings
+w
+s
+s
+w
+w
+n
+n
+w
+open chest
+
+e
+s
+s
+s
+s
+s
+s
+wait
+wait
+wait
+wait
+s
+n
+w
+n
+w
+w
+
+w
+s
+s
+n
+n
+w
+insert candle
+
+e
+n
+s
+e
+e
+e
+e
+n
+n
+n
+n
+n
+n
+n
+w
+w
+give jack
+w
+score
+e
+e
+e
+e
+e
+n
+u

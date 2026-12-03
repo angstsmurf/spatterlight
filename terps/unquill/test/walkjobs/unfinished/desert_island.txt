@@ -1,0 +1,251 @@
+# Desert Island (Walter Pooley)
+# CASA solution 6564 (Terri Sheehan)
+# two key presses at the title
+
+
+examine locker
+examine tank
+go ashore
+climb tree
+search tree
+get rope
+d
+n
+n
+n
+examine seats
+get bar
+n
+e
+feel beam
+get torch
+torch on
+# key press
+
+get spade
+get planks
+torch off
+out
+n
+examine gate
+drop planks
+s
+s
+s
+s
+s
+board launch
+# C64: "use bar" is not understood
+force locker
+drop bar
+get gun
+get rod
+go ashore
+e
+dig
+drop spade
+get spanner
+w
+w
+examine pool
+hook key
+drop rod
+get keys
+e
+n
+n
+n
+n
+w
+w
+w
+torch on
+w
+examine skeleton
+examine belt
+get knife
+examine knife
+e
+e
+torch off
+e
+e
+n
+drop torch
+unlock gate
+drop keys
+n
+n
+n
+examine benches
+get whet
+hone knife
+drop whet
+examine tool box
+w
+w
+examine desk
+open drawer
+get matches
+s
+examine grill
+s
+examine machine
+unbolt machine
+drop spanner
+move machine
+examine door
+e
+e
+examine table
+get key
+e
+s
+drop matches
+s
+s
+s
+e
+examine boulder
+up
+tie rope
+to gun
+fire gun
+drop gun
+up
+e
+e
+examine gate
+unlock gate
+drop key
+e
+e
+examine jeep
+go jeep
+search jeep
+get screwdriver
+out
+w
+w
+w
+w
+d
+w
+n
+n
+n
+n
+n
+n
+unscrew tool box
+drop screwdriver
+examine tool box
+get hacksaw
+get hammer
+get nails
+s
+s
+s
+drop hacksaw
+get planks
+e
+n
+e
+e
+s
+e
+e
+fix bridge
+drop hammer
+e
+e
+exam container
+examine tubes
+cut tube
+get tube
+w
+w
+w
+w
+w
+n
+get ladder
+s
+s
+w
+drop knife
+get torch
+get hacksaw
+s
+s
+s
+e
+up
+e
+e
+e
+s
+s
+examine car
+e
+e
+n
+drop ladder
+climb ladder
+examine trapdoor
+saw lock
+drop hacksaw
+up
+torch on
+get can
+d
+d
+torch off
+s
+w
+w
+siphon petrol
+drop tube
+n
+n
+w
+w
+w
+d
+w
+n
+n
+n
+get matches
+n
+w
+w
+w
+pour petrol
+light match
+drop can
+d
+torch on
+e
+e
+examine grill
+unbolt grill
+e
+get can
+w
+up
+s
+e
+e
+e
+s
+torch off
+drop torch
+s
+s
+s
+s
+s
+board launch
+fill tank
+start engine

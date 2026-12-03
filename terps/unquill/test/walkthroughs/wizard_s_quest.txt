@@ -1,0 +1,344 @@
+# Wizard's Quest (Sean Vennard) - CASA 1292, Solution 1753 by Doreen Bardon
+# Blank lines answer key presses.  "in" in the solution is "enter" here.
+enter
+exam innkeeper
+talk to innkeeper
+
+ask innkeeper about dulgan
+exam barmaid
+talk to barmaid
+# "i" instead of "wait": waiting here lets night fall and the shop shuts
+i
+get envelope
+open envelope
+
+drop letter
+get jump spell
+get weight spell
+exam dwarf
+talk to dwarf
+pay dwarf
+out
+ne
+e
+ask dwarf for help
+
+exam elf
+talk to elf
+pay elf
+exam barbarian
+talk to barbarian
+pay barbarian
+out
+s
+exam shopkeeper
+talk to shopkeeper
+buy dagger
+buy pegs
+buy tablets
+buy matches
+get all
+
+n
+w
+sw
+enter
+buy room
+
+get key
+u
+enter
+
+look under bed
+get bottle
+out
+d
+out
+ne
+w
+fill bottle
+e
+n
+ne
+ask dwarf for help
+
+n
+say jump
+
+ask elf for help
+d
+n
+n
+
+say weight
+
+fight bear
+w
+w
+enter
+
+exam witch
+talk to witch
+buy vial
+get vial
+drink vial
+buy weight
+get weight
+buy jump
+get jump
+buy vial
+get vial
+out
+e
+e
+give vial to barbarian
+get bear
+n
+exam giant
+talk to giant
+pay giant
+n
+ne
+ask dwarf for help
+get firewood
+w
+w
+
+light firewood
+cook bear
+drug meat
+give meat to troll
+e
+say weight
+get troll
+# the troll only turns to stone in daylight: wait for dawn
+wait
+wait
+wait
+wait
+wait
+
+
+
+
+get key
+w
+w
+s
+unlock door
+
+enter
+
+wear pegs
+enter
+get sword
+ask elf to fight chest
+
+get dynamite
+w
+light dynamite
+exam body
+get grapple
+wet dynamite
+e
+out
+n
+e
+e
+ask dwarf for help
+get firewood
+sw
+s
+pay giant
+s
+s
+s
+s
+s
+sw
+s
+sw
+# the inn is locked: wait an hour; take the pegs off indoors
+wait
+enter
+remove pegs
+give firewood to barmaid
+
+exam charm
+wear charm
+buy food
+get food
+out
+ne
+n
+give food to beggar
+ne
+n
+n
+n
+n
+n
+pay giant
+n
+ne
+w
+w
+w
+throw grapple
+
+say jump
+
+s
+u
+ask elf for help
+u
+w
+sw
+# orcs take five blows; then back to the witch to be cured
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+kill orcs
+
+ne
+e
+d
+d
+n
+d
+e
+e
+e
+sw
+s
+pay giant
+s
+w
+w
+enter
+
+
+buy vial
+get vial
+drink vial
+out
+e
+e
+n
+pay giant
+n
+ne
+w
+w
+w
+i
+throw grapple
+
+s
+u
+u
+w
+sw
+w
+
+get bow
+kill vampire
+
+ask dwarf to behead vampire
+burn vampire
+s
+# the rope bridge breaks unless the load is lightened
+drop sword
+drop dynamite
+w
+w
+d
+s
+ask elf to kill ogres
+throw grapple
+
+enter boat
+
+enter
+exam dulgan
+talk to dulgan
+out
+enter boat
+
+n
+u
+e
+e
+se
+nw
+ne
+e
+d
+d
+n
+d
+e
+e
+e
+sw
+s
+pay giant
+s
+w
+w
+enter
+
+buy vial
+get vial
+out
+e
+e
+s
+s
+s
+s
+sw
+s
+
+sw
+ask barbarian for help
+barbarian in
+ask dulgan for help
+give vial to barbarian
+enter
+i
+buy room
+
+get key
+u
+enter
+
+sleep
+out
+d
+out
+ne
+n
+ne
+n
+n
+n
+n
+n
+pay giant
+n
+ne
+w
+w
+s
+# pegs back on for the cave
+wear pegs
+enter
+ask dulgan for help
+unroll carpet
+sit on carpet
+
+
+
+

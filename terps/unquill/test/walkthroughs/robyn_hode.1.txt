@@ -1,0 +1,222 @@
+# Robyn Hode part 1 -- CASA 1410 (Terri Sheehan), Solution_1410_Robyn_Hode.txt
+inventory
+s
+s
+s
+s
+w
+examine well
+turn handle
+take horn
+turn handle
+drink water
+e
+e
+e
+rob nobleman
+# key press
+
+take key
+se
+w
+w
+s
+s
+take knife
+w
+w
+w
+w
+examine well
+down ladder
+examine hole
+up
+e
+e
+e
+e
+s
+s
+s
+talk to villagers
+s
+talk to peasants
+give money
+e
+examine oak
+enter oak
+examine venison
+cut meat
+leave oak
+w
+n
+n
+w
+w
+w
+down
+w
+up
+up
+talk to woman
+take woman
+up
+e
+down
+e
+take 100
+down
+w
+take boulder
+e
+down
+drop boulder
+climb rope
+climb boulder
+climb rope
+remove rope
+sw
+nw
+sw
+enter hut
+talk to witch
+swap clothes
+leave hut
+se
+e
+e
+ne
+ne
+se
+ne
+n
+e
+enter oak
+leave oak
+s
+e
+s
+e
+e
+sw
+w
+sw
+n
+unlock box
+open box
+drop silver key
+take 100
+s
+ne
+e
+ne
+w
+w
+n
+w
+n
+w
+s
+sw
+nw
+sw
+sw
+w
+n
+e
+ne
+w
+n
+give 100
+e
+e
+se
+e
+s
+w
+s
+sw
+sw
+s
+w
+sw
+talk to villagers
+give 100
+ne
+e
+n
+ne
+ne
+e
+e
+sw
+w
+sw
+w
+sw
+w
+s
+se
+n
+ne
+se
+se
+take bag
+fill bag
+nw
+sw
+s
+sw
+w
+nw
+n
+w
+up
+examine earthworks
+examine menhir
+down
+w
+sw
+nw
+s
+talk to villagers
+give 100
+n
+n
+kill bear
+w
+s
+nw
+w
+enter
+examine trunk
+unlock trunk
+drop large key
+remove clothes
+drop clothes
+take uniform
+wear uniform
+take clothes
+leave
+s
+e
+se
+sw
+talk to monk
+w
+se
+s
+e
+sw
+w
+sw
+sw
+se
+ne
+e
+talk to soldiers
+se
+w
+yes
+snod henge
+look

@@ -1,0 +1,119 @@
+# Clutches of the Balrog. From the CASA solution 10313 (game 2615), by
+# Strident. Blank lines are key presses ("Press any key to continue").
+
+
+
+remember
+
+exam table
+look table
+
+look mirror
+exam me
+exam wrist
+exam cord
+rock bed
+
+get shards
+cut cord
+
+stand up
+
+drop shards
+exam bed
+
+get sheets
+get can
+exam floor
+crawl
+
+get pin
+exam pin
+exam floor
+exam rubbish
+
+get magazine
+exam magazine
+read magazine
+
+
+
+
+
+
+drop magazine
+get sticks
+exam sticks
+exam desk
+
+exam drawer
+pick lock
+
+open drawer
+
+get diary
+read diary
+drop diary
+exam wardrobe
+open wardrobe
+
+get belt
+exam belt
+get clothes
+exam clothes
+wear belt
+wear clothes
+exam window
+
+get curtains
+tie curtains
+
+get rope
+tie rope
+to bedpost
+
+exam dresser
+
+get present
+unwrap present
+
+get vibrator
+exam vibrator
+get cellophane
+exam cellophane
+get ribbon
+exam ribbon
+wear ribbon
+exam walls
+
+pull paper
+get paper
+exam door
+exam gap
+look gap
+
+
+get pieces
+look under
+under bed
+
+get box
+exam aids
+
+drop box
+get whip
+rub sticks
+
+break window
+
+exam balrog
+
+squirt cream
+
+go window
+
+
+
+
+dive
+

@@ -1,0 +1,186 @@
+# Orc Slayer -- CASA solution 6958 (Dorothy Millard)
+# two key presses at the title
+
+
+i
+d
+s
+get tinderbox
+n
+e
+n
+enter tree
+get torch
+light torch
+drop tinderbox
+s
+s
+d
+get armour
+wear armour
+u
+eat food
+n
+e
+e
+s
+e
+s
+e
+s
+e
+s
+e
+n
+n
+s
+e
+d
+e
+get key
+n
+n
+e
+get gold coin
+w
+s
+e
+s
+give gold coin
+s
+climb tree
+get boots
+wear boots
+d
+n
+w
+s
+get planks
+n
+d
+d
+s
+w
+s
+e
+kill troll
+drop battleaxe
+e
+s
+w
+w
+s
+s
+e
+u
+s
+s
+fly w
+w
+kill hermit
+steal sword
+get sword
+e
+fly n
+n
+d
+w
+n
+n
+e
+e
+n
+n
+get ring
+rub ring
+s
+w
+w
+n
+e
+n
+u
+u
+e
+n
+n
+w
+w
+s
+w
+n
+w
+s
+s
+say neptune
+drop ring
+e
+say atled
+s
+s
+s
+w
+get mallet
+d
+pull torch
+s
+get potion
+n
+u
+w
+n
+n
+open chest
+drop key
+s
+u
+w
+s
+fly s
+examine human
+fly n
+fly d
+n
+u
+build boat
+drop mallet
+get boat
+s
+s
+s
+s
+s
+s
+s
+e
+get oars
+w
+n
+n
+n
+n
+e
+put boat
+enter boat
+row boat
+get out
+get helm
+enter boat
+row boat
+get out
+drop oars
+w
+s
+s
+s
+e
+d
+e
+e
+drink potion
+e
+s
+say fleeb
+w
+w
+kill thorg

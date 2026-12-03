@@ -1,0 +1,551 @@
+# Manor of Madness (ZX) - CASA solution 478 (game 346), by Terri Sheehan
+# key press: title page
+
+examine bed
+get mop
+open curtains
+north
+get wood
+get nails
+get hammer
+south
+east
+mop floor
+drop mop
+get mat
+drop mat
+make ladder
+drop hammer
+climb ladder
+open trunk
+get screwdriver
+down
+take floorboard
+screw floorboard
+take key
+west
+open door
+unlock door
+drop key
+open door
+south
+east
+get carbon
+west
+west
+# two extra looks so the fixed RNG lets the Russian roulette miss
+look
+look
+pull trigger
+get pistol
+south
+get uniform
+wear uniform
+north
+east
+down
+down
+east
+get diary
+read diary
+drop diary
+get note
+east
+get hand
+examine hand
+drop screwdriver
+take pill
+west
+west
+west
+pay barman
+south
+west
+north
+examine tapestry
+west
+get journal
+read journal
+drop journal
+examine clock
+east
+east
+put carbon
+into oven
+get diamond
+north
+feed dog
+south
+west
+south
+take fifth
+east
+take wolfsbane
+north
+play record
+throw wolfsbane
+east
+north
+take wood
+south
+west
+south
+west
+south
+west
+pay hunchback
+cross bridge
+south
+say alice
+east
+say bonjour
+take bullet
+load pistol
+east
+say doubt
+take compass
+west
+south
+give fifth
+south
+eat pill
+north
+north
+west
+south
+dance with bear
+north
+east
+south
+east
+take ice
+west
+north
+west
+south
+south
+say 42
+west
+south
+down
+south
+take knife
+knife wood
+drop knife
+break gate
+north
+west
+up
+south
+south
+move block
+west
+open coffin
+kill dracula
+with stake
+nw
+down
+east
+east
+north
+examine barrel
+east
+drop ice
+east
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+take sunglasses
+wear sunglasses
+south
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+west
+south
+west
+west
+north
+north
+take raincoat
+wear raincoat
+west
+examine bricks
+remove bricks
+north
+take parachute
+wear parachute
+south
+east
+south
+south
+east
+east
+north
+east
+take ice
+west
+south
+west
+west
+up
+se
+east
+north
+north
+down
+east
+up
+north
+east
+north
+north
+north
+east
+east
+north
+east
+east
+south
+west
+west
+take match
+east
+take sandpaper
+east
+north
+west
+north
+east
+drop pistol
+remove uniform
+drop uniform
+up
+light match
+shout
+north
+drop sandpaper
+west
+south
+north
+north
+pick teeth
+weigh tooth
+south
+south
+down
+take club
+spin around
+spin around
+east
+east
+east
+up
+up
+jump down
+pull cord
+take shovel
+south
+up
+take stick
+down
+down
+west
+west
+south
+south
+west
+dig
+drop shovel
+down
+remove parachute
+drop parachute
+drop ice
+remove raincoat
+drop raincoat
+remove sunglasses
+drop sunglasses
+drop stick
+drop compass
+east
+south
+give club
+take card
+north
+up
+take rope
+down
+west
+take raincoat
+wear raincoat
+take stick
+take compass
+take ice
+up
+east
+north
+north
+drop ice
+take jar
+east
+east
+south
+east
+fill jar
+west
+north
+west
+west
+north
+north
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+spin
+west
+south
+west
+west
+west
+fill vase
+east
+east
+east
+take spanner
+west
+west
+south
+kill guard
+with rope
+south
+south
+west
+remove bolt
+drop spanner
+press button
+south
+south
+give stick
+take gloves
+wear gloves
+north
+north
+east
+north
+north
+up
+se
+east
+north
+north
+down
+east
+up
+north
+east
+north
+north
+north
+east
+east
+north
+north
+east
+north
+climb walls
+up ladder
+take lightning
+climb down
+down
+south
+west
+south
+east
+north
+east
+drop rope
+drop compass
+remove raincoat
+drop raincoat
+take pistol
+take uniform
+wear uniform
+up
+up
+north
+east
+take mirror
+west
+south
+down
+down
+west
+south
+west
+south
+west
+cross bridge
+south
+south
+south
+west
+south
+down
+west
+up
+north
+wave lightning
+break glass
+take key
+drop lightning
+remove gloves
+drop gloves
+south
+south
+south
+west
+nw
+down
+remove uniform
+drop uniform
+south
+undress guard
+take uniform
+wear uniform
+north
+west
+west
+fire dr
+south
+take portrait
+examine safe
+insert card
+drop pistol
+drop portrait
+take file
+north
+east
+east
+up
+se
+east
+north
+north
+down
+east
+south
+board boat
+start boat
+south
+reflect beams
+with mirror
+south

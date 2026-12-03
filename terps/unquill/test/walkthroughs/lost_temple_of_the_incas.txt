@@ -1,0 +1,215 @@
+# The Lost Temple of the Incas (Laurence Creighton, 1990). CASA 1592 is a
+# solution of a different game of this name, so this one is derived from the
+# database. An empty line is a key press.
+# title pages
+
+
+# money by telex, then the lotion against the mosquitos and some supplies
+s
+e
+send tele
+
+pay tell
+
+w
+n
+n
+buy bott
+apply loti
+drop bott
+s
+e
+buy food
+buy spad
+buy knif
+w
+w
+pay pilo
+
+board heli
+
+
+# the lamp; a lizard from under the boulder poisons the snake
+drop purs
+se
+get lamp
+s
+
+s
+n
+move boul
+
+get liza
+s
+cut cree
+
+drop knif
+get cree
+w
+give liza
+
+w
+# tie the creeper at the chasm; the paddle and a banana lie on the ledge
+w
+tie cree
+
+e
+n
+d
+x body
+
+get bana
+e
+get padd
+w
+u
+
+s
+w
+down cree
+
+# the rocks are only to be lifted empty-handed; they make stepping stones
+e
+drop food
+drop spad
+drop lamp
+drop bana
+drop padd
+x pond
+
+get rock
+w
+throw rock
+
+e
+get food
+get spad
+get lamp
+get bana
+# a flint from the bank; the banana for the monkey, the food for yourself
+w
+w
+
+dig bank
+
+drop spad
+get flin
+w
+give bana
+
+eat food
+e
+e
+
+e
+get padd
+w
+get cano
+w
+
+w
+n
+n
+# gloves from banana leaves, and berries
+drop lamp
+w
+get leav
+make glov
+
+wear glov
+e
+pick berr
+get lamp
+# burn off the swamp gas and paddle to the golden hemisphere
+s
+w
+strike flin
+
+w
+
+e
+se
+sw
+get gold
+e
+s
+e
+
+e
+n
+# oil from the torch
+n
+n
+drop padd
+get torc
+get jar
+squeeze torc
+
+drop torc
+s
+# into the temple; the berries free the cloak that opens the way south
+in
+
+e
+eat berr
+
+get cloa
+wear cloa
+w
+s
+s
+w
+w
+# the trap door in the burial chamber
+howa yew
+
+
+oil trap
+
+open trap
+# the silver hemisphere in the convoluted passages
+e
+e
+s
+s
+d
+w
+nw
+get silv
+s
+s
+e
+n
+u
+n
+# the sphere dissolves the slime on the way to the mask
+join hemi
+
+u
+in
+roll sphe
+
+e
+n
+get mask
+s
+w
+out
+d
+n
+w
+w
+# wake Soompa, the dead guide, and ask him OUT at his coffin
+lamp on
+d
+dead rise
+
+u
+e
+e
+s
+s
+w
+out
+
+

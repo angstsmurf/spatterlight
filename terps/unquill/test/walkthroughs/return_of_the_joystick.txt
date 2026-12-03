@@ -1,0 +1,150 @@
+# Return of the Joystick (Delta 4). CASA 3332, solutions 7127 (Dorothy Millard)
+# and 7142 (Andrew Edney). Empty lines are silent key pauses (after IN through the
+# street door, OUT again, and most LOADs). The scenery is looked at after leaving
+# the first rooms (penguin), WILLIS "LOOK OUT" means OUT, and six WAITs bring Tony.
+get sword
+get radio
+s
+w
+w
+in
+get watch
+get cassette
+wear watch
+say hi
+examine watch
+examine posters
+examine cassette
+out
+examine sword
+examine radio
+listen radio
+s
+in
+watch tv
+out
+n
+e
+e
+e
+in
+out
+w
+s
+in
+watch amityville
+watch police
+watch porky
+watch star
+out
+s
+w
+read sign
+press button
+open door
+in
+
+u
+wait
+wait
+wait
+wait
+wait
+wait
+give game
+e
+examine desk
+load thompson
+
+quit
+load turban
+
+wait
+wait
+wait
+wait
+quit
+load chublock
+
+quit
+load snowbol
+
+n
+n
+e
+quit
+load dungeon
+
+quit
+load humpstead
+
+quit
+load edam
+w
+w
+examine desk
+load sabre
+
+s
+quit
+load jyramapama
+
+quit
+load lords
+
+n
+quit
+load decathalon
+e
+d
+open door
+out
+
+e
+d
+board train
+u
+e
+in
+examine picture
+out
+w
+board train
+in
+out
+n
+in
+examine poster
+examine sofa
+examine money
+get money
+u
+phone 100
+phone 4343
+phone 04893 5800
+e
+u
+knock
+in
+drop sword
+get can
+examine can
+say delta 4
+out
+e
+e
+n
+n
+in
+e
+n
+n
+buy game
+s
+s
+score
+talk to tony
+say help
+say temple
+get joystick
+score

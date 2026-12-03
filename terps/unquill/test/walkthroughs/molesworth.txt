@@ -1,0 +1,253 @@
+# Molesworth (ZX, Ian Aldridge) - CASA solution 7192 (game 3132), by Dorothy Millard
+# key press
+
+# key press
+
+# key press
+
+read sign
+i
+search clothing
+east
+east
+east
+east
+east
+east
+east
+buy petrol
+west
+west
+west
+south
+go shop
+buy axe
+out
+west
+nw
+go shop
+buy newspaper
+read newspaper
+out
+# the shop assistant will not let it be dropped inside
+drop newspaper
+west
+north
+ne
+go hut
+out
+sw
+read sign
+remove badge
+go pub
+buy beer
+get beer
+drink beer
+yes
+# key press
+
+get key
+buy camra
+read guide
+# key press
+
+out
+west
+read hoarding
+west
+west
+west
+unlock gate
+drop key
+north
+east
+east
+north
+north
+west
+north
+south
+south
+west
+# key press
+
+examine rover
+search rover
+get pass
+examine renault
+search renault
+north
+examine honda
+search honda
+get pass
+south
+se
+west
+west
+west
+north
+examine tree
+climb tree
+down
+wear badge
+north
+north
+# key press
+
+search camp
+go tent
+# key press
+
+get sandwiches
+out
+east
+down
+examine rubbish
+search rubbish
+# key press
+
+get flak
+examine flak
+read label
+# the solution assumes the jacket is worn near the fence
+wear flak
+up
+west
+south
+south
+fell tree
+# key press
+
+drop axe
+examine tree
+get branch
+south
+east
+east
+east
+east
+east
+eat sandwiches
+north
+north
+climb fence
+# key press
+
+examine river
+vault river
+# key press
+
+north
+west
+buy fork
+east
+ne
+buy beer
+drink pint
+give camra
+# key press
+
+out
+south
+vault stream
+# key press
+
+drop pole
+climb fence
+# key press
+
+south
+south
+east
+east
+north
+north
+# key press
+
+west
+south
+pull carrot
+drop carrot
+dig
+# key press
+
+drop fork
+get bone
+north
+east
+north
+west
+go church
+west
+examine gravestone
+east
+pray
+get paper
+read paper
+drop paper
+east
+north
+east
+go shop
+buy weedkiller
+sprinkle bag
+search shop
+go door
+# key press
+
+get wellingtons
+wear wellingtons
+west
+west
+north
+north
+north
+read notice
+north
+search chapel
+get map
+read map
+# key press
+
+examine fence
+north
+west
+west
+south
+examine fence
+cut fence
+# key press
+
+drop cutters
+east
+give bone
+# key press
+
+climb fence
+# key press
+
+north
+east
+south
+east
+south
+search quarters
+drop flak
+get uniform
+wear uniform
+north
+west
+north
+west
+north
+south
+# key press
+
+west
+get screwdriver
+east
+east
+north
+examine missile
+remove plate
+5783

@@ -1,0 +1,219 @@
+# Evil Realm of Darkness (T. Stiles, Turtle Software)
+# Solution: CASA 2789, Solution_7098, walk through by Dorothy Millard (Spectrum version)
+# .z80 snapshot: its loading picture waits for a key first, so three key presses
+
+
+
+south
+get shovel
+east
+get fish
+eat fish
+west
+north
+examine squirrel
+# the squirrel squeaks its message at random; wait for it
+wait
+say selits
+redescribe
+# the badger comes after a few tries
+west
+west
+west
+west
+west
+inventory
+read map
+east
+south
+south
+west
+north
+dig ground
+inventory
+south
+east
+north
+north
+east
+south
+south
+dig ground
+drop map
+drop shovel
+go passage
+get torch
+get flint
+south
+on torch
+# the torch blows out at random (5% a turn); only READ needs light, so play on in the dark
+drop flint
+east
+east
+go lake
+get scarf
+swim north
+east
+south
+get hammer
+north
+west
+swim south
+swim south
+east
+get meat
+south
+west
+west
+drop scarf
+south
+west
+wave staff
+drop staff
+west
+get money
+east
+north
+north
+go passage
+north
+north
+west
+south
+give money
+north
+east
+south
+south
+go passage
+south
+south
+south
+drop mirror
+south
+west
+move throne
+go hole
+get knife
+get turtle
+go hole
+east
+eat meat
+north
+west
+west
+go bed
+cut pillow
+get page
+read page
+drop page
+drop knife
+get up
+north
+get soap
+south
+east
+east
+south
+south
+south
+wash gypsy
+drop soap
+east
+smash grate
+drop hammer
+east
+get cloak
+wear cloak
+west
+west
+north
+north
+north
+north
+north
+get scarf
+east
+east
+go altar
+get stick
+north
+west
+west
+south
+south
+south
+south
+south
+east
+south
+east
+wear chain
+clap
+get key
+north
+west
+rub stick
+drop stick
+south
+east
+east
+north
+north
+north
+west
+west
+west
+south
+west
+north
+north
+east
+east
+go lake
+swim north
+east
+south
+get container
+north
+west
+swim south
+swim south
+west
+west
+north
+go passage
+north
+north
+west
+west
+say selits
+south
+unlock door
+go door
+get rope
+up
+east
+north
+get glass
+# the solution goes S,S,S,E,E from here, but SAY SELITS gave only ten turns:
+# the time paradox throws me back into the mirror maze on the first SOUTH.
+# Walk back out of the maze to the hallway (Tony takes the hand there) and
+# on to the prison cell.
+south
+east
+east
+south
+south
+down
+south
+south
+south
+south
+south
+south
+east
+east
+throw rope
+climb rope
+get crystal

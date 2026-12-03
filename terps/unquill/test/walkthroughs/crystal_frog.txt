@@ -1,0 +1,160 @@
+# The Crystal Frog - CASA solution 146, Zeljko Juric
+# the solution saves, visits the vampire for the door code and reloads (the visit bugs the door);
+# this run uses the code 93 05 directly and skips that detour
+e
+s
+get apple
+examine apple
+n
+w
+n
+n
+e
+enter hut
+get spade
+examine barrel
+empty barrel
+look
+get mutton
+w
+w
+w
+n
+n
+examine leaves
+get coat
+look
+get key
+s
+s
+e
+s
+enter soil
+dig soil
+look
+get box
+open box
+e
+e
+examine liquid
+drop box
+look
+get mace
+w
+s
+w
+get mask
+drop spade
+w
+w
+w
+w
+unlock door
+open door
+enter door
+drop key
+n
+kill serpent
+use mace
+drop mace
+get bag
+s
+s
+give bag
+look
+get scroll
+examine scroll
+read scroll
+drop scroll
+n
+get bucket
+w
+s
+get food
+s
+fill bucket
+n
+w
+w
+give food
+get rope
+e
+get bar
+wear mask
+s
+s
+examine pit
+empty bucket
+jump
+drop bucket
+get frog
+e
+get tablet
+examine tablet
+w
+w
+w
+w
+eat tablet
+get bottle
+examine bottle
+n
+use rope
+drop rope
+s
+s
+read book
+pull shelf
+s
+w
+get tiny key
+e
+n
+n
+w
+wind clock
+look
+get spellbook
+drop tiny key
+w
+pull rug
+d
+open chest
+look
+get mallet
+u
+n
+examine paperweight
+break paperweight
+drop mallet
+get ring
+e
+s
+e
+s
+s
+w
+u
+give spellbook
+s
+get pistol
+n
+w
+w
+s
+s
+e
+e
+melt bar
+load gun
+w
+w
+u
+u
+n
+examine tapestry
+pull tapestry
+shoot werewolf
+open door
+type 93 05
+d

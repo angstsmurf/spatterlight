@@ -1,0 +1,138 @@
+# Sea of Zirun (Dave Walls, Gilsoft), alternate tape.
+# Solution: CASA 3386, Solution_7121_Sea_of_Zurin.txt, by Dorothy Millard.
+# This tape has one opening key less and a pause after finding the secret door.
+# Departures: after 'go hole' the route to the mermaid cave is s,sw,sw,w,n,n (solution omits one sw).
+# key press
+
+
+
+n
+n
+get seaweed
+eat seaweed
+s
+s
+s
+s
+e
+s
+get harpoon
+se
+d
+sw
+swim ledge
+get case
+ne
+e
+get doubloons
+w
+u
+nw
+n
+w
+n
+n
+e
+swim cave
+n
+n
+w
+catch octopus
+open case
+drop case
+get scroll
+eat octopus
+read scroll
+no more
+e
+ne
+se
+e
+s
+get tank
+wear tank
+n
+e
+ne
+go temple
+climb rope
+get jacinth
+d
+s
+sw
+w
+w
+nw
+ne
+n
+eat roll
+# key press
+
+ne
+n
+nw
+n
+e
+get medallion
+wear medallion
+e
+s
+sw
+sw
+nw
+w
+n
+get book
+s
+e
+se
+go hole
+# key press
+
+s
+sw
+sw
+w
+n
+n
+w
+swim cave
+n
+shoot triton
+go passage
+w
+w
+n
+nw
+n
+go palace
+w
+n
+e
+examine walls
+# key press
+
+go door
+get cloak
+wear cloak
+s
+w
+s
+s
+say hello
+yes
+n
+e
+n
+n
+n
+examine statue
+examine chest
+open chest
+drop torch
+get skullcap
+wear skullcap
+examine fountain
+get wand
+examine picture
+go picture

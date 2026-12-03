@@ -1,0 +1,420 @@
+# The Horrors of Blackskull Mountains. CASA solution 21565, Alex Dijkstra (C64 walkthrough).
+# Empty lines are key presses (title pages and the game's "Press any key" pauses).
+# Departures for the Spectrum release: EXAMINE KETTLE (solution says CATTLE); a few extra
+# moves (N to the windmill, D to the balcony, S into the passage before EXAMINE GOBLIN,
+# S in the mouse tunnels, E/W on the way to the beetle, spider and ledge, final E).
+
+
+
+
+get thighbone
+e
+e
+s
+get haybale
+examine scarecrow
+get stick
+n
+w
+n
+in
+get keys
+out
+w
+n
+drop haybale
+u
+wake daughter
+
+get pussyheart
+d
+s
+e
+e
+n
+examine door
+unlock door
+drop keys
+in
+examine kettle
+
+get snowball
+s
+s
+s
+e
+e
+e
+examine signpost
+n
+n
+n
+n
+climb chain
+
+w
+u
+get crackwort
+d
+e
+d
+s
+s
+e
+throw stick
+
+e
+examine sign
+e
+
+
+s
+move rug
+examine embroidery
+n
+w
+w
+n
+salute
+n
+get muskrose
+s
+s
+e
+e
+e
+s
+u
+get owl
+examine owl
+d
+n
+n
+open clock
+get bow
+s
+e
+n
+n
+examine paper
+get arrow
+n
+examine sign
+e
+e
+e
+e
+turn dial
+turn dial
+turn dial
+pull lever
+
+pull crate
+get bottle
+w
+w
+s
+s
+drop bottle
+n
+s
+examine goblin
+get key
+unlock door
+drop key
+s
+examine fungi
+get bogflax
+n
+n
+n
+w
+w
+w
+s
+s
+s
+w
+w
+n
+examine tools
+heat owl
+s
+e
+e
+e
+s
+examine furniture
+
+get rope
+n
+e
+n
+
+
+
+drop bow
+get orchid
+e
+open trap
+s
+e
+e
+s
+s
+s
+examine chairs
+get glasses
+n
+w
+examine desk
+wear glasses
+examine scroll
+drop glasses
+e
+examine rubble
+get boomerang
+pull tapestries
+
+d
+throw boomerang
+jump
+pull black
+pull black
+pull blue
+
+drink red
+
+s
+s
+e
+n
+n
+n
+e
+s
+get wispeed
+n
+w
+s
+s
+s
+w
+n
+n
+drink white
+
+u
+u
+n
+
+e
+e
+n
+throw rope
+
+get lily
+drop rope
+n
+w
+n
+n
+n
+w
+get pot
+e
+e
+examine desk
+
+get talisman
+w
+n
+n
+e
+press eyes
+
+n
+n
+e
+open chest
+get spear
+e
+e
+throw spear
+examine coffin
+get sweetherb
+get spear
+w
+w
+throw spear
+w
+s
+s
+u
+w
+s
+s
+s
+s
+s
+e
+s
+s
+e
+e
+examine man
+e
+e
+e
+throw pot
+
+e
+e
+e
+get moonflower
+w
+s
+e
+s
+e
+n
+n
+n
+e
+e
+s
+s
+w
+s
+e
+e
+e
+e
+e
+
+e
+e
+e
+e
+wear talisman
+e
+
+e
+e
+n
+give talisman
+
+get axe
+n
+bottle
+
+get stardaff
+s
+s
+e
+e
+
+w
+w
+w
+cut leg
+
+e
+e
+e
+e
+
+w
+w
+w
+w
+w
+w
+w
+w
+cut leg
+
+e
+e
+e
+e
+e
+e
+e
+e
+e
+
+w
+w
+w
+w
+w
+w
+w
+w
+d
+d
+w
+u
+u
+w
+w
+w
+n
+e
+n
+n
+w
+w
+s
+s
+s
+w
+n
+w
+n
+w
+w
+w
+w
+cut leg
+
+e
+e
+e
+e
+s
+e
+s
+e
+n
+n
+n
+e
+e
+s
+s
+w
+s
+e
+e
+e
+d
+d
+e
+u
+u
+e
+e
+e
+e
+e
+e
+e
+e
+e
+
+e
+e
+e
+

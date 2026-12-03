@@ -1,0 +1,295 @@
+# Here Be Tygers (Bob Franklin, Automata, 1984). Solution: CASA 974_Here_Be_Tygers,
+# Solution_1328_Here_Be_Tygers.txt (Terri Sheehan). Wins with 100%.
+# R is the game's own REDESCRIBE; SCORE after the end is not answered.
+# key press on the title picture
+
+# part 1
+inventory
+take sweatshirt
+wear sweatshirt
+take helmet
+wear helmet
+s
+take ocarina
+take key
+n
+drop key
+e
+n
+w
+w
+nw
+drop photo
+play ocarina
+se
+take eye
+take water
+se
+w
+take knickers
+wear knickers
+take onion
+e
+e
+take jeans
+wear jeans
+take cage
+s
+take sandwich
+w
+w
+drink water
+take corgi
+s
+down
+whistle
+r
+s
+eat sandwich
+take coat
+wear coat
+# part 2
+n
+ne
+nw
+take boots
+wear boots
+se
+se
+take grail
+se
+drop onion
+drop eye
+drop cage
+feed safe
+take seed
+take haggis
+take brandy
+take cage
+take eye
+nw
+nw
+take cake
+drink brandy
+ne
+e
+take can
+w
+n
+take coffee
+up
+pour can
+sw
+s
+e
+eat haggis
+drop cage
+drop coffee
+drop cake
+drop eye
+plant seed
+take parasol
+take cage
+take eye
+take cake
+take coffee
+w
+w
+s
+take bottle
+e
+take quince
+# part 3
+e
+drink bottle
+take beer
+nw
+n
+drop beer
+w
+s
+s
+e
+e
+take pie
+nw
+n
+e
+n
+w
+nw
+eat pie
+take spectacles
+wear spectacles
+sing loudly
+r
+se
+w
+s
+s
+s
+down
+drink coffee
+whistle
+n
+w
+take samovar
+n
+take cornetto
+e
+se
+sw
+up
+e
+e
+n
+n
+w
+take key
+e
+n
+w
+eat eye
+w
+nw
+take photo
+se
+se
+e
+n
+drop samovar
+drop coat
+drop boots
+take samovar
+drink tea
+drop cage
+w
+ne
+kiss photo
+jump up
+take melon
+take pineapple
+up
+r
+open parasol
+n
+se
+take saw
+nw
+e
+drop key
+drop melon
+drop pineapple
+close parasol
+drop parasol
+saw cactus
+take parasol
+open parasol
+take melon
+drop saw
+eat melon
+e
+# part 4
+sw
+take spade
+n
+e
+close parasol
+drop parasol
+dig cactus
+drop spade
+take parasol
+open parasol
+take root
+take knife
+take pineapple
+take key
+e
+sw
+w
+w
+drop root
+close parasol
+drop parasol
+drop pineapple
+drop key
+cut reed
+drop strips
+cut bamboo
+take pineapple
+eat pineapple
+take strips
+drop knife
+tie tube
+take root
+take parasol
+take key
+e
+ne
+se
+open parasol
+take cod
+take chips
+n
+nw
+w
+ne
+examine slab
+examine key
+drop root
+close parasol
+drop parasol
+drop key
+drop pipes
+eat cod
+eat chips
+hum b flat
+take root
+nibble root
+r
+take kit
+take parasol
+take pipes
+sw
+e
+nw
+# part 5
+take eggs
+drop root
+drop parasol
+drop kit
+play lullaby
+take eggs
+take parasol
+open parasol
+take root
+take kit
+se
+w
+n
+up
+drop eggs
+close parasol
+drop parasol
+drop root
+open kit
+take manual
+read manual
+drop manual
+take parts
+assemble parts
+take root
+nibble root
+take parasol
+take eggs
+drop root
+s
+up
+hell albatross
+down
+s
+down
+r
+drop eggs
+plant parasol
+soft lobster

@@ -1,0 +1,165 @@
+# Paradox -- CASA solution 1041 (Terri Sheehan)
+# three key presses at the title
+
+
+
+inventory
+n
+se
+take ring
+e
+ne
+take flask
+n
+up
+w
+w
+# the game comes round to its opening pages again
+
+
+se
+e
+ne
+e
+fill flask
+drink water
+drop flask
+se
+w
+w
+take door
+e
+e
+wear ring
+down
+drop door
+get on door
+# key: down the river
+
+e
+e
+s
+e
+e
+e
+go joir
+e
+e
+e
+w
+n
+s
+n
+take book
+read book
+s
+s
+s
+w
+reality is relative
+enter palace
+ne
+exam fireplace
+sw
+e
+examine map
+w
+w
+take healing
+e
+se
+take dagger
+w
+n
+down
+s
+e
+examine cases
+open case
+examine case
+take opening
+w
+sw
+n
+remove ring
+examine book
+wear ring
+w
+use opening
+s
+e
+e
+e
+n
+take conversing
+use conversing
+s
+w
+w
+w
+s
+examine box
+open box
+look
+take appearing
+s
+e
+n
+examine box
+open box
+look
+take silver
+s
+s
+s
+e
+s
+se
+s
+examine box
+drop silver
+take gold
+drop dagger
+n
+n
+nw
+s
+remove ring
+s
+wear ring
+unlock door
+listen
+use healing
+e
+unlock door
+drop gold
+take book
+take silver
+unlock door
+use opening
+free unicorn
+drop silver
+take transportation
+n
+w
+n
+n
+e
+e
+e
+s
+e
+n
+n
+listen
+n
+drop silver
+take sword
+sheath sword
+w
+examine shelves
+use appearing
+kiss joir
+use transportation
+e
+turn back

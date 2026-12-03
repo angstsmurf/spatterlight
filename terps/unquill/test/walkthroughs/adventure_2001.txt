@@ -1,0 +1,144 @@
+# Adventure 2001 (Robert Tomlin). From the CASA solution 23974 by Garry Francis.
+# The solution's optional commands (in parentheses there) are kept.
+# DOWN is not in the vocabulary; D is.
+examine screen
+get cassette
+examine cassette
+east
+search body
+get pistol
+west
+west
+west
+shoot alien
+drop pistol
+south
+examine tools
+get scalpel
+examine scalpel
+turn on scalpel
+north
+north
+open cupboard
+cut cupboard
+look
+drop scalpel
+get wet
+read wet
+north
+search containers
+get suit
+examine suit
+wear suit
+east
+east
+look
+get shield
+examine shield
+west
+west
+south
+get fish
+examine fish
+south
+east
+east
+look
+examine robot
+drop fish
+get fish
+examine pipes
+dry wet
+read paper
+drop paper
+west
+drop shield
+west
+south
+examine panel
+enter 2096
+south
+look
+close doors
+press button
+east
+enter pod
+play cassette
+look
+press button
+look
+open hatch
+look
+jump
+look
+west
+enter hut
+get tin
+examine tin
+east
+south
+get foil
+examine foil
+north
+east
+east
+east
+get battery
+examine battery
+up
+get boots
+examine boots
+wear boots
+d
+west
+west
+south
+jump crater
+look
+examine buggy
+oil buggy
+examine buggy
+push buggy
+east
+north
+get helmet
+examine helmet
+insulate helmet
+inventory
+examine hat
+wear hat
+south
+south
+read signpost
+west
+west
+get cylinder
+examine cylinder
+connect battery
+examine sabre
+east
+south
+search desk
+get pass
+examine pass
+oil floor
+ring bell
+look
+get microfilm
+examine microfilm
+south
+south
+east
+examine monolith
+kick monolith
+get bracelet
+examine bracelet
+west
+west
+kill leader
+west
+# The solution's S here goes nowhere, and the bracelet must be worn
+# (not just carried) for the transporter.
+wear bracelet
+press button
+give microfilm

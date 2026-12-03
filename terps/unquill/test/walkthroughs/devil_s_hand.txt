@@ -1,0 +1,172 @@
+# The Devil's Hand (Jon Lemmon) - CASA solution 185, Vaxalon
+# title key presses (two)
+
+
+s
+fight troll
+d
+close door
+e
+get gold
+examine dwarf
+wake dwarf
+dwarf follow me
+w
+open door
+u
+nw
+n
+get flask
+examine flask
+n
+climb wall
+d
+get rope
+swim
+e
+push orc
+d
+get sword
+examine crack
+examine ogre
+give gold
+nw
+n
+n
+n
+examine flower
+e
+examine spring
+fill flask
+w
+give water
+e
+fill flask
+w
+get key
+n
+examine hogshead
+give water
+s
+e
+fill flask
+w
+n
+nw
+gruff stay
+examine hook
+tie rope
+d
+sw
+get stone
+examine stone
+ne
+u
+gruff follow me
+d
+sw
+giant follow me
+ne
+w
+examine boulder
+get charcoal
+w
+examine demon
+examine tree
+climb tree
+get tooth
+d
+s
+examine demon
+give tooth
+s
+s
+gruff stay
+use charcoal
+d
+examine gash
+get torch
+u
+examine crack
+light torch
+examine orc
+search orc
+get shield
+get cloak
+dwarf follow me
+n
+giant follow me
+se
+s
+examine footprints
+stride stay
+s
+s
+n
+n
+s
+s
+examine chest
+unlock chest
+drop key
+examine chest
+get egg
+break egg
+get wise
+examine wise
+n
+n
+giant follow me
+n
+nw
+n
+e
+giant follow me
+e
+sw
+e
+s
+examine boulder
+gruff stay
+push boulder
+examine web
+get grit
+n
+grit
+drink water
+# the solution's "get gruff, get stride"
+dwarf follow me
+giant follow me
+w
+give shield
+s
+examine door
+break door
+s
+n
+n
+giant follow me
+n
+e
+ne
+kill orc
+n
+w
+examine orc
+n
+kill drakon
+take staff
+kill orcs
+s
+kill orc
+e
+grit
+examine bridge
+e
+grit
+get staff
+break staff
+look
+e
+# key press
+

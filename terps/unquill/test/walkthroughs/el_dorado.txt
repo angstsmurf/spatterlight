@@ -1,0 +1,256 @@
+# El Dorado (Atlantis). From the CASA solution 220 (Zeljko Juric, fixes by Jim Grimwood).
+# Two key presses: the title page and the instructions page.
+
+
+inventory
+south
+south
+south
+get flint
+north
+north
+east
+south
+get torch
+south
+west
+west
+north
+north
+north
+west
+east
+south
+south
+west
+west
+north
+north
+north
+west
+east
+trade beads
+north
+west
+south
+west
+look through creepers
+light torch
+drop flint
+west
+up
+west
+throw spear
+west
+get rope
+east
+east
+north
+north
+north
+north
+get baton
+east
+south
+west
+west
+north
+tie rope
+down
+north
+north
+east
+east
+north
+push statue
+north
+put baton
+get baton
+drop baton
+north
+north
+lift stones
+get axe
+east
+east
+chop tree
+drop axe
+east
+east
+north
+north
+push altar
+down
+get sword
+north
+west
+get figurine
+east
+north
+north
+west
+get llama
+east
+down
+down
+north
+up
+east
+south
+south
+south
+west
+south
+south
+west
+west
+west
+south
+south
+drop llama
+drop figurine
+north
+north
+west
+push slab
+lever slab
+east
+east
+east
+east
+up
+get amulet
+wear amulet
+down
+north
+north
+east
+north
+north
+north
+west
+get cornstalks
+east
+cut webs
+down
+open coffin
+look
+get helmet
+up
+south
+south
+south
+west
+south
+south
+west
+west
+west
+south
+south
+chop bridge
+south
+south
+south
+south
+south
+south
+west
+west
+south
+drop cornstalks
+get baton
+put baton
+get baton
+south
+east
+south
+west
+south
+south
+up
+south
+east
+east
+south
+south
+down
+east
+east
+north
+west
+drop helmet
+north
+drop sword
+drop amulet
+south
+west
+south
+west
+west
+up
+north
+north
+west
+west
+north
+down
+north
+north
+east
+east
+north
+north
+put baton
+get baton
+north
+east
+east
+east
+north
+north
+north
+north
+north
+get llama
+get figurine
+south
+south
+south
+south
+south
+south
+west
+west
+south
+put baton
+get baton
+drop llama
+put baton
+get baton
+get cornstalks
+put baton
+get baton
+drop baton
+get llama
+south
+east
+south
+west
+south
+south
+up
+south
+east
+east
+south
+south
+down
+east
+east
+drop torch
+north
+west
+get helmet
+north
+put helmet

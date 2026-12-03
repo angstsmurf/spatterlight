@@ -1,0 +1,198 @@
+# Operation Berlin, part 2. From CASA solution 1931 (Terri Sheehan).
+# Loads the position part 1 saved.
+# two key presses
+
+
+berlin btwo
+# key presses
+
+
+
+
+ring bell
+sign register
+examine envelope
+west
+up
+east
+north
+west
+read notice
+open envelope
+read note
+unlock case
+open case
+examine case
+open bottom
+take detector
+use detector
+smash bug
+take all
+drop detector
+dial 100
+# key press: the waiter
+
+north
+north
+down
+# two key presses: the rubbish
+
+
+examine dustbin
+examine rubbish
+redescribe
+take ticket
+examine ticket
+drop jacket
+east
+south
+# into the tobacconist's
+south
+buy gas
+take gas
+fill lighter
+attach silencer
+north
+east
+se
+west
+east
+down
+east
+# walk back and forth, and pass a turn, to be at the barrier at 19:44
+west
+east
+west
+east
+west
+east
+examine ticket
+east
+# two key presses: the contact
+
+
+east
+examine basket
+redescribe
+take locker key
+west
+west
+west
+up
+west
+nw
+west
+north
+open locker
+take letter
+read letter
+drop locker key
+south
+open boot
+enter coach
+# three key presses: the checkpoint and the terminus
+
+
+
+take all
+south
+south
+east
+east
+south
+east
+take weedkiller
+examine weedkiller
+west
+north
+up
+east
+take pad
+read pad
+# two key presses: the notes
+
+
+done now
+west
+south
+open freezer
+take frozen
+on oven
+cook frozen
+redescribe
+take sirloin
+poison sirloin
+examine kitchen
+take plunger
+north
+down
+south
+use wirecutters
+throw sirloin
+# key press: through the fence
+
+south
+stick plunger
+use glasscutter
+# key press: inside
+
+on flashlight
+examine box
+open box
+use skeleton keys
+switch off
+up
+south
+south
+use skeleton keys
+move rug
+open safe
+use aid
+take card
+examine card
+north
+north
+west
+examine bric
+thoroughly examine bric
+# key press: something useful
+
+take mask
+east
+north
+north
+north
+west
+west
+west
+use skeleton keys
+use explosive
+# key press: the charge
+
+west
+use jemmy
+enter sewer
+east
+east
+west
+east
+up
+wear mask
+up
+up
+east
+east
+remove mask
+tie rope
+down
+down
+north
+east
+north
+south
+insert card
+east
+take microfilm
+# two key presses: the ending
+
+

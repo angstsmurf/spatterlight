@@ -1,0 +1,57 @@
+# The Semi-Detached at the End of the Street -- CASA solution 7220 (Dorothy Millard)
+inventory
+get key
+n
+# key press after the door slams
+
+w
+w
+n
+n
+n
+examine extractor
+examine rat
+e
+e
+get torch
+w
+s
+w
+s
+e
+e
+e
+examine painting
+e
+lie bed
+get pea
+n
+on torch
+redefine
+get ring
+examine ring
+s
+s
+get rag
+n
+w
+w
+clean glass
+redefine
+examine computer
+cry help
+read message
+wear ring
+d
+# departure: "remove hat, wear apple" omitted; while the apple is worn William Tell's
+# arrow can kill at random (it did here), and nothing requires it.
+remove ring
+put ring
+in hollow
+examine panel
+get key
+u
+s
+# no completion message (solution note 2): leaving clears the flag the congratulations needs
+score
+inventory

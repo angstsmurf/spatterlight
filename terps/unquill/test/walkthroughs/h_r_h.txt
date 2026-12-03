@@ -1,0 +1,723 @@
+# H.R.H. (8th Day / G.I. Games, 1985). Solution: CASA 265_H_R_H, Solution_363_HRH.txt.
+# Reaches the knighthood ending with 250 of 250.
+# Departures: diagonals typed NW/NE/SE/SW (the parser reads four letters, so SOUTHWEST
+# means SOUTH); an extra EAST out of the butler's pantry before the last WEST, UP, UP, EAST;
+# the "wait for bus" steps are spelled out as the number of WAITs this fixed random
+# sequence needs; blank lines answer the title screen and the MORE... pauses.
+# key press (title screen)
+
+get ears
+give giro
+south
+press button
+south
+south
+west
+answer phone
+east
+east
+east
+south
+say cynthia negative
+drink champagne
+north
+west
+west
+west
+answer phone
+east
+east
+east
+south
+say sylvia negative
+drink champagne
+north
+west
+west
+west
+answer phone
+east
+east
+east
+south
+drink champagne
+say sarah positive
+look
+get elephant
+north
+west
+south
+get moussaka
+north
+west
+press button
+north
+north
+north
+give elephant
+south
+east
+drop spider
+get pass
+in
+wait
+wait
+out
+west
+west
+se
+east
+get tulips
+west
+nw
+east
+east
+drop tulips
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+north
+se
+up
+up
+east
+wear ears
+wave arm
+shake leg
+pull tongue
+drop ears
+look
+get ticket
+west
+down
+nw
+south
+wait
+wait
+wait
+in
+wait
+out
+west
+ne
+south
+examine dummy
+get dress
+wear dress
+north
+east
+examine dummy
+get wig
+wear wig
+west
+sw
+east
+ring bell
+# key press (MORE...)
+
+south
+west
+north
+get roses
+south
+east
+north
+north
+drop roses
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+south
+south
+west
+west
+# key press (MORE...)
+
+get cigarette
+east
+drop wig
+drop dress
+east
+north
+north
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+wait
+out
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+north
+give cigarette
+give cigarette
+north
+throw spanner
+up
+get oil
+down
+south
+west
+oil door
+drop pass
+in
+drop moussaka
+pull
+out
+north
+east
+get box
+west
+north
+get beret
+wear beret
+south
+south
+in
+drop box
+pull
+out
+get brick
+in
+get box
+pull
+pull
+out
+get pass
+east
+se
+up
+up
+up
+up
+east
+west
+up
+up
+east
+drop box
+west
+down
+get 50p
+nw
+south
+wait
+wait
+wait
+in
+wait
+out
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+south
+east
+throw brick
+examine window
+get kanga
+get carnations
+west
+north
+wait
+wait
+wait
+in
+wait
+out
+west
+press button
+south
+south
+east
+east
+south
+get daffs
+north
+west
+west
+press button
+north
+north
+east
+wait
+wait
+in
+wait
+wait
+out
+get roses
+get tulips
+ring bell
+# key press (MORE...)
+
+south
+west
+give roses
+open kanga
+east
+north
+get bowl
+give tulips
+get bowl
+fill bowl
+south
+feed corgi
+west
+give carnations
+get corgi
+get pot
+east
+north
+# key press (MORE...)
+
+ring bell
+# key press (MORE...)
+
+give daffs
+get corgi
+get pot
+north
+west
+west
+south
+# key press (MORE...)
+
+get litter
+north
+throw litter
+west
+east
+se
+in
+raise sail
+bail
+bail
+bail
+wait
+wait
+wait
+wait
+wait
+south
+south
+nw
+se
+in
+dial 999
+# key press (MORE...)
+
+nw
+west
+in
+pull chain
+get camera
+out
+east
+east
+east
+wait
+wait
+wait
+in
+wait
+out
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+wait
+out
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+north
+north
+east
+get secateurs
+west
+south
+cut
+drop secateurs
+south
+wait
+wait
+wait
+in
+wait
+out
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+south
+south
+south
+south
+get crown jewels
+north
+north
+in
+get gloves
+wear gloves
+out
+north
+north
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+wait
+out
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+north
+east
+up
+press button
+west
+south
+wait
+wait
+wait
+in
+wait
+out
+wait
+wait
+wait
+in
+wait
+out
+west
+west
+west
+give camera
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+give 50p
+give slip
+east
+east
+east
+wait
+wait
+in
+wait
+wait
+out
+wait
+wait
+wait
+wait
+in
+wait
+out
+south
+west
+give photo
+west
+north
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+wait
+out
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+north
+se
+up
+up
+east
+give crown jewels
+west
+down
+nw
+west
+drop corgi
+drop pot
+drop pass
+wear knickers
+in
+drop knickers
+pull
+out
+get harry
+north
+east
+lock door
+drop harry
+unlock door
+west
+lock door
+south
+get william
+north
+unlock door
+east
+lock door
+drop william
+unlock door
+west
+lock door
+south
+get po
+examine po
+drop key
+drop po
+in
+pull
+pull
+pull
+out
+get pass
+get corgi
+east
+south
+wait
+wait
+wait
+in
+wait
+out
+wait
+wait
+wait
+in
+wait
+out
+west
+north
+give giro
+show corgi
+give giro
+south
+east
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+south
+south
+west
+get dress
+wear dress
+get wig
+wear wig
+west
+# key press (MORE...)
+
+get gin
+east
+drop wig
+drop dress
+east
+north
+north
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+in
+wait
+wait
+out
+wait
+wait
+wait
+wait
+wait
+in
+wait
+out
+north
+west
+drop pass
+drop gin
+drop corgi
+in
+drop case
+out
+get gin
+in
+get case
+get knickers
+get moussaka
+pull
+pull
+pull
+out
+east
+examine dust
+get bomb
+drop moussaka
+west
+north
+give gin
+north
+north
+drop knickers
+north
+up
+get rod
+down
+knock
+north
+drop bomb
+# key press (MORE...)
+
+give case

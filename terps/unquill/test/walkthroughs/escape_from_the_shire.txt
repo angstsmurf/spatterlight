@@ -1,0 +1,148 @@
+# Escape from the Shire (Part 1 of the Forder Saga, D.N.D. Software)
+# Solution: CASA 1201, Solution_1629 by Terri Sheehan
+# key press for the title page, then NO to the history
+# (diagonals only as NE, NW, SE, SW)
+
+no
+look
+inventory
+east
+south
+south
+sw
+enter
+search
+take pack
+take food
+take coins
+# not in the solution: the explosive is used later on the rats
+take explosive
+fight
+leave
+east
+enter
+search
+take scroll
+take rations
+take gold
+# a Seeker comes out of hiding here
+fight
+use window
+east
+north
+west
+enter inn
+# key press
+
+leave
+help man
+# two key presses
+
+
+enter mine
+north
+take a chance
+north
+east
+south
+enter inn
+# two key presses
+
+
+say yes
+# key press
+
+follow him
+# two key presses
+
+
+east
+east
+south
+se
+south
+south
+south
+south
+eat food
+west
+# solution: FIGHT N
+fight
+north
+eat food
+se
+fight
+take money
+take vilech
+east
+open scroll
+sleep
+south
+enter
+drink
+# key press
+
+open map
+north
+north
+north
+ne
+zaxx
+enter
+north
+use explosive
+north
+north
+take key
+take spell
+south
+south
+nw
+north
+# three key presses for the verse
+
+
+
+south
+se
+ne
+north
+# three key presses for the verse
+
+
+
+west
+west
+# key press
+
+remain
+do nothing
+# four key presses
+
+
+
+
+take seal
+take box
+take kings key
+east
+north
+north
+use levitate
+north
+continue
+# key press
+
+use mindblast
+north
+use prime
+nw
+use vilech
+nw
+use key
+go outside
+north
+north
+# the score is shown only on QUIT
+quit
+y

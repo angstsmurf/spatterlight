@@ -1,0 +1,745 @@
+# Landfall on Rollus (ZX). Solution: CASA 1174, Solution 1589 (Doreen Bardon and Terri Sheehan)
+# key press at the title
+
+inventory
+e
+e
+take dog
+e
+n
+s
+e
+s
+give dog
+examine box
+open box
+r
+take stones
+examine stones
+drop box
+n
+w
+w
+n
+s
+w
+n
+n
+help
+take bucket
+s
+s
+e
+n
+throw bucket
+help
+s
+w
+n
+w
+s
+n
+rub stones
+s
+w
+take axe
+s
+s
+e
+n
+build raft
+drop axe
+s
+e
+e
+e
+n
+take jester
+s
+w
+s
+n
+n
+stand raft
+drop axe
+e
+e
+n
+help
+drop jester
+e
+s
+e
+take keys
+w
+n
+w
+s
+w
+help
+w
+w
+w
+n
+w
+help
+w
+n
+take shoes
+examine shoes
+wear shoes
+e
+s
+s
+s
+n
+e
+n
+s
+help
+s
+e
+take lantern
+n
+n
+take horn
+e
+e
+drop horn
+s
+e
+s
+s
+w
+s
+e
+take medallion
+examine medallion
+wear medallion
+w
+n
+help
+e
+n
+take boat
+e
+n
+w
+drop boat
+n
+w
+# wait here for the new day and the light in the marsh
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+s
+s
+e
+take globe
+examine globe
+w
+n
+n
+e
+e
+drop globe
+remove shoes
+drop shoes
+n
+w
+w
+n
+# wait for the portcullis
+wait
+wait
+wait
+wait
+wait
+w
+w
+d
+take spade
+u
+n
+u
+e
+take sword
+examine sword
+w
+d
+e
+e
+help
+unlock door
+drop keys
+open door
+n
+drop sword
+e
+e
+take fruit
+examine fruit
+eat fruit
+i
+light lantern
+e
+take jug
+n
+w
+w
+s
+w
+w
+s
+# wait for the portcullis
+wait
+wait
+wait
+wait
+wait
+e
+s
+w
+s
+e
+n
+dig hole
+plant pip
+take eldekar
+examine eldekar
+s
+w
+drop eldekar
+take honey
+w
+w
+w
+n
+w
+barter
+examine jar
+e
+s
+s
+e
+e
+n
+n
+s
+give jar
+s
+e
+take boat
+n
+w
+w
+w
+w
+n
+drop boat
+in boat
+fill jug
+n
+take helmet
+wear helmet
+s
+in boat
+w
+n
+n
+# wait for the portcullis
+wait
+wait
+wait
+wait
+wait
+w
+n
+e
+d
+e
+take rod
+d
+e
+give jug
+take prisoner
+w
+drop prisoner
+u
+n
+e
+e
+n
+n
+n
+# wait for Boras
+wait
+wait
+wait
+wait
+d
+give rod
+u
+s
+s
+take sword
+n
+n
+w
+give sword
+e
+s
+s
+s
+w
+w
+s
+# wait for the portcullis
+wait
+wait
+wait
+wait
+wait
+e
+e
+e
+drop spade
+take horn
+# wander until Boras grabs the horn
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+w
+e
+take horn
+n
+w
+w
+s
+take princess
+n
+n
+# wait for the portcullis
+wait
+wait
+wait
+wait
+wait
+w
+n
+e
+e
+n
+w
+d
+s
+e
+n
+e
+take jewel
+examine jewel
+w
+s
+w
+n
+u
+e
+n
+n
+e
+u
+u
+s
+s
+u
+drop princess
+drop jewel
+d
+n
+e
+take ring
+examine ring
+open ring
+r
+take bead
+wear ring
+w
+s
+u
+e
+help
+say eskos
+go through mirror
+w
+u
+w
+s
+blow horn
+drop horn
+r
+take flute
+examine flute
+n
+e
+d
+e
+go through mirror
+w
+drop bead
+d
+n
+n
+d
+d
+w
+s
+s
+s
+w
+w
+s
+# wait for the portcullis
+wait
+wait
+wait
+wait
+wait
+e
+s
+e
+e
+e
+s
+e
+s
+s
+w
+# wait for nightfall and the cry for help
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+play flute
+take coins
+e
+e
+n
+e
+n
+w
+drop flute
+take globe
+w
+s
+say kraldar
+d
+take snuff
+u
+n
+e
+examine snuff
+n
+w
+w
+w
+w
+w
+w
+n
+n
+give coins
+examine scroll
+s
+s
+s
+n
+e
+n
+e
+e
+e
+n
+n
+# wait for the portcullis
+wait
+wait
+wait
+wait
+wait
+w
+n
+e
+e
+n
+n
+n
+e
+u
+u
+s
+s
+u
+e
+say eskos
+go through mirror
+w
+u
+w
+s
+s
+w
+say sebotarnis
+n
+give snuff
+drop globe
+s
+w
+n
+n
+e
+d
+e
+go through mirror
+w
+# the jewel, left on the landing, is needed for the Riadon; the globe is not needed in the maze
+take bead
+take jewel
+i
+e
+say eskos
+go through mirror
+w
+u
+w
+s
+s
+w
+n
+# the glowing globe opens the maze; leave the lantern here to free a hand
+drop lantern
+take globe
+n
+rub globe
+n
+drop globe
+w
+n
+n
+d
+d
+s
+throw jewel
+r
+take bell
+n
+u
+u
+s
+read scroll
+throw bead
+take skeleton
+i
+s
+e
+drop scroll
+take globe
+s
+s
+drop globe
+take lantern
+i
+s
+w
+n
+n
+e
+d
+e
+go through mirror
+w
+drop globe
+d
+n
+n
+d
+d
+n
+e
+wait
+r
+take cloth
+drop skeleton
+u
+s
+s
+u
+s
+s
+u
+e
+say eskos
+go through mirror
+w
+s
+cover cage
+s
+take sword
+n
+w
+e
+go through mirror
+w
+d
+n
+n
+d
+d
+w
+s
+s
+w
+d
+s
+s
+s
+s
+n
+kill toad
+u
+ring bell
+take starburst
+examine starburst
+ring bell
+d
+w
+w
+w
+n
+n
+u
+e
+n
+n
+e
+u
+u
+s
+s
+u
+drop bell
+e
+say eskos
+go through mirror
+w
+u
+w
+s
+s
+w
+n
+take globe
+n
+n
+w
+n
+n
+d
+d
+s
+insert starburst
+s
+u
+s
+s

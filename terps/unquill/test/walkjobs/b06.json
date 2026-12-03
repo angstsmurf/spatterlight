@@ -1,0 +1,180 @@
+[
+ {
+  "id": 327,
+  "slug": "loony_bin",
+  "title": "Loony Bin",
+  "alts": [
+   "Loony Bin"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/7951_Loony_Bin/Solution_23274_Loony-Bin_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0016874 Loony Bin/LoonyBin.tzx"
+  ]
+ },
+ {
+  "id": 331,
+  "slug": "lost_in_the_desert",
+  "title": "Lost in the Desert",
+  "alts": [
+   "Lost in the Desert"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3047_Lost_in_the_Desert/Solution_24033_lost_in_the_desert_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "guild/Lost In The Desert.tzx"
+  ]
+ },
+ {
+  "id": 332,
+  "slug": "lost_in_time",
+  "title": "Lost in Time",
+  "alts": [
+   "Lost in Time"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/722_Lost_in_Time/Solution_1013_Lost_in_Time.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Laurence/LOSTTIME.SNA"
+  ]
+ },
+ {
+  "id": 339,
+  "slug": "madcap_manor",
+  "title": "Madcap Manor",
+  "alts": [
+   "Madcap Manor"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3060_Madcap_Manor/Solution_8298_Madcap_Manor.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "gilsoft/MADCAPT.TAP",
+   "gilsoft/Madcap Manor - Graphic Version.tzx",
+   "gilsoft/Madcap Manor - Text Version.tzx"
+  ]
+ },
+ {
+  "id": 343,
+  "slug": "magical_mystery_tour",
+  "title": "Magical Mystery Tour",
+  "alts": [
+   "Magical Mystery Tour"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/341_Magical_Mystery_Tour/Solution_15473_Magical_Mystery_Tour.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010580 Magical Mystery Tour/Magical Mystery Tour (Adventure Probe).tzx",
+   "zxdb/0010580 Magical Mystery Tour/Magical Mystery Tour - Revised.tzx",
+   "zxdb/0010580 Magical Mystery Tour/Magical Mystery Tour.tzx"
+  ]
+ },
+ {
+  "id": 346,
+  "slug": "magus",
+  "title": "Magus",
+  "alts": [
+   "Magus"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1001_Magus/Solution_1356_Magus.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0015521 Magus/Magus - Alternate.tzx",
+   "zxdb/0015521 Magus/Magus.tzx"
+  ]
+ },
+ {
+  "id": 347,
+  "slug": "malice",
+  "title": "Malice",
+  "alts": [
+   "Malice"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3075_Malice_in_Blunderland/Solution_8299_Malice.txt"
+  ],
+  "other_refs": [
+   [
+    "RZX",
+    "https://www.rzxarchive.co.uk/m.php#maliceinblunderland_theguild",
+    ""
+   ]
+  ],
+  "files": [
+   "guild/Malice.tzx"
+  ]
+ },
+ {
+  "id": 348,
+  "slug": "malice_in_blunderland",
+  "title": "Malice in Blunderland",
+  "alts": [
+   "Malice in Blunderland"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/3076_Malice_in_Blunderland/Solution_7154_Malice_in_Blunderland.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0017928 Malice in Blunderland/MALICEBL.Z80",
+   "zxdb/0017928 Malice in Blunderland/Malice In Blunderland.tzx"
+  ]
+ },
+ {
+  "id": 349,
+  "slug": "malice_in_wonderland",
+  "title": "Malice in Wonderland",
+  "alts": [
+   "Malice in Wonderland"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1178_Malice_in_Wonderland/Solution_1594_Malice_in_Wonderland.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006648 Malice in Wonderland/Malice In Wonderland - Alternate.tzx",
+   "zxdb/0006648 Malice in Wonderland/Malice In Wonderland.tzx",
+   "zxdb/0006648 Malice in Wonderland/r1/MALICEWO.Z80"
+  ]
+ },
+ {
+  "id": 350,
+  "slug": "manor_of_doom",
+  "title": "Manor of Doom",
+  "alts": [
+   "Manor of Doom"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1123_Manor_of_Doom/Solution_2172_Manor_of_Doom.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010863 Manor of Doom/Manor Of Doom - Alternate #2.tzx",
+   "zxdb/0010863 Manor of Doom/Manor Of Doom - Alternate #3.tzx",
+   "zxdb/0010863 Manor of Doom/Manor Of Doom - Alternate.tzx",
+   "zxdb/0010863 Manor of Doom/Manor Of Doom.tzx",
+   "zxdb/0010863 Manor of Doom/r1/Manor Of Doom (Krypton Force).tzx"
+  ]
+ }
+]

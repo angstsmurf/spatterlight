@@ -1,0 +1,330 @@
+# Castle Warlock (Adventure Probe Software). From the CASA solution 1168
+# by Terri Sheehan.
+# Key presses: the .Z80 shows a loading picture that waits for a key, then
+# the instructions and the opening wait for a key each. In the .tzx the
+# third empty line is an empty command.
+# The game knows the diagonals only as NE, NW, SE and SW.
+
+
+
+inventory
+examine guide
+take paper
+read paper
+drop paper
+south
+south
+examine rock
+read inscription
+north
+east
+se
+south
+west
+south
+examine blankets
+take coin
+examine table
+hit table
+north
+west
+north
+ne
+east
+north
+north
+north
+ne
+nw
+take garlic
+up cliff
+examine skeleton
+move skeleton
+take bone
+down
+sw
+se
+north
+examine well
+drop coin
+north
+whisper levite
+whisper levite
+north
+north
+east
+north
+east
+take chair
+west
+south
+west
+south
+west
+take shield
+drop chair
+climb on chair
+take shield
+take chair
+east
+north
+north
+north
+examine armour
+turn helm
+take brass
+examine fireplace
+climb chimney
+north
+down
+east
+pick lock
+drop bone
+east
+take rope
+west
+up
+south
+down
+south
+south
+east
+take crucifix
+north
+west
+north
+west
+north
+open chest
+drop shield
+take wood
+unlock door
+drop brass
+drop rope
+west
+lift table
+take manuscript
+east
+north
+say up
+south
+west
+examine desk
+open top drawer
+look
+take silver
+east
+drop silver
+east
+take hammer
+west
+drop hammer
+south
+south
+south
+east
+take copper
+examine window
+draw curtains
+nw
+unlock door
+drop copper
+open window
+south
+examine gargoyle
+read word
+take pipe
+north
+examine pipe
+north
+north
+north
+drop pipe
+take silver
+north
+say down
+south
+south
+east
+east
+north
+slide mirror
+jam door
+north
+take iron
+south
+south
+south
+south
+south
+west
+unlock door
+drop iron
+drop silver
+east
+north
+west
+west
+north
+north
+north
+take rope
+north
+say up
+south
+drop garlic
+take pipe
+take hammer
+north
+say down
+south
+south
+south
+south
+east
+south
+west
+play organ
+drop manuscript
+east
+take silver
+west
+down
+unlock door
+drop silver
+drop rope
+up
+east
+north
+west
+north
+north
+north
+north
+say up
+south
+take garlic
+south
+south
+south
+west
+west
+take gold
+east
+east
+north
+north
+north
+drop garlic
+north
+say down
+south
+south
+south
+south
+east
+examine table
+take cheese
+east
+north
+north
+east
+take box
+drop box
+west
+south
+south
+south
+west
+south
+south
+south
+south
+south
+south
+south
+east
+se
+south
+west
+south
+hit table
+drop hammer
+take plank
+north
+east
+north
+nw
+west
+north
+take branch
+light branch
+north
+north
+north
+north
+north
+north
+east
+north
+north
+north
+east
+down
+drop cheese
+take mouse
+up
+west
+south
+south
+west
+south
+west
+down
+north
+down
+play pipe
+drop pipe
+up
+south
+take rope
+north
+down
+north
+north
+north
+drop mouse
+south
+south
+west
+take paint
+east
+north
+north
+north
+north
+west
+west
+ne
+nw
+north
+east
+tie rope
+down
+north
+bridge gap
+north
+throw paint
+# the solution notes the game's own spelling: SESEME
+say seseme
+wave crucifix
+north
+unlock door
+west
+take carpet
+examine carpet
+unroll carpet
+drop carpet
+take chest
+stand on carpet
+say xxzbb

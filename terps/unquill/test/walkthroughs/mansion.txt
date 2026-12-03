@@ -1,0 +1,261 @@
+# The Mansion (Walter Pooley) - the batch's CASA 9540 solution is for another game; this file
+# follows CASA 727 "Mansion Quest" solution 1019 by Terri Sheehan.
+# Departures: EXAMINE is 'exam'; the suitcase is searched on the platform before and after
+# opening; one extra 'e' from the taxi drop to reach the tree beside the mansion wall.
+# title key presses:
+
+
+i
+stand
+exam rack
+get case
+unlo case
+open door
+jump
+read sign
+sear case
+open case
+sear case
+get wall
+exam mach
+exam buck
+exam gate
+exam wall
+w
+wait
+n
+sear pock
+give tick
+e
+n
+n
+go hole
+get axe
+u
+chop tree
+cros tree
+exam pole
+get pole
+cros tree
+drop axe
+s
+s
+e
+e
+e
+n
+n
+buy matc
+s
+s
+e
+exam alta
+ligh cand
+pray
+w
+w
+n
+drop matc
+n
+n
+n
+go punt
+e
+get pick
+sear hut
+get torc
+w
+go punt
+drop pole
+s
+s
+s
+s
+w
+w
+n
+n
+cros tree
+w
+torc on
+get rope
+e
+torc off
+cros tree
+s
+s
+e
+e
+read sign
+e
+n
+go taxi
+e
+e
+n
+w
+clim tree
+tie rope
+d
+s
+w
+w
+n
+get spad
+read sign
+drop case
+sear shed
+sear shed
+get glov
+wear glov
+get pack
+exam pack
+s
+exam pool
+thro pack
+w
+get boot
+wear boot
+dig
+exam ston
+read mess
+move ston
+dig
+get keys
+e
+e
+e
+n
+e
+s
+s
+exam car
+exam boot
+unlo boot
+drop wall
+get cash
+n
+n
+w
+s
+w
+w
+n
+drop cash
+drop key
+s
+drop keys
+n
+get key
+s
+e
+e
+in
+u
+s
+brea wall
+drop pick
+s
+s
+w
+exam safe
+s
+unlo cupb
+drop key
+get diam
+n
+w
+get cue
+e
+s
+pull leve
+pull leve
+pull leve
+w
+w
+exam ches
+go ches
+e
+n
+dig
+drop spad
+get gems
+u
+d
+s
+e
+e
+n
+drop gems
+s
+exam open
+go open
+torc on
+d
+w
+s
+s
+n
+u
+n
+push butt
+in
+u
+exam tabl
+clim tabl
+exam trap
+open trap
+wait
+wait
+d
+d
+out
+push butt
+in
+u
+clim tabl
+go trap
+sear rubb
+get port
+exam port
+exam fram
+remo fram
+drop cue
+drop port
+get titl
+d
+d
+d
+out
+s
+d
+n
+u
+e
+n
+drop titl
+s
+e
+e
+in
+s
+s
+w
+dial 2753
+get shar
+e
+n
+n
+out
+w
+w
+n
+drop shar
+scor
+s
+e
+e
+in
+u
+cut glas
+get will

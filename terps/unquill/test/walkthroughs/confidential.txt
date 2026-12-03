@@ -1,0 +1,361 @@
+# Confidential (Radar Games, 1985) - CASA 642
+# Authors: Radar Games
+# Route from Exemptus' walkthrough (CASA solution 20764)
+# the poem page
+
+answer phone
+open cabinet
+get key
+examine desk
+examine chair
+exit agency
+open car
+enter car
+w
+w
+s
+s
+s
+w
+exit car
+enter the gables
+examine door
+push button
+yes
+interview mrs richards
+exit the gables
+open car
+enter car
+e
+e
+n
+exit car
+enter office
+interview ellis
+exit office
+w
+w
+w
+w
+enter garage
+interview attendant
+enter maintenance bay
+interview mechanic
+d
+examine car
+open door
+get passport
+examine passport
+read passport
+close door
+u
+exit forecourt
+exit garage
+e
+e
+e
+enter store
+interview assistant
+give passport to assistant
+get passport
+u
+interview floor walker
+u
+interview woman
+give passport to woman
+get passport
+interview rose
+d
+d
+exit store
+w
+enter agency
+get cheque book
+get ticket
+drop passport
+exit agency
+enter club
+interview attendant
+give ticket to attendant
+wear jacket
+get card
+examine card
+exit club
+e
+enter bank
+# the walkthrough has GEN PEN
+get pen
+sign cheque
+drop pen
+interview clerk
+give cheque to clerk
+exit bank
+enter pawnbrokers
+examine counter
+interview gentleman
+buy wrench
+exit pawnbrokers
+w
+enter agency
+drop card
+get passport
+exit agency
+w
+n
+nw
+enter taxi company
+examine glass
+knock glass
+open door
+d
+examine wall
+examine box
+open box
+off switch
+u
+interview woman
+give passport to woman
+get passport
+d
+on switch
+u
+exit taxi company
+se
+s
+e
+enter agency
+drop passport
+exit agency
+e
+enter pawnbrokers
+pawn wrench
+exit pawnbrokers
+e
+e
+n
+enter police
+interview policeman
+pay fine
+exit police
+open car
+enter car
+w
+n
+exit car
+w
+se
+sw
+s
+enter garage
+enter maintenance bay
+get can
+exit forecourt
+yes
+exit garage
+n
+ne
+nw
+e
+give petrol to car
+drop can
+open car
+enter car
+e
+s
+exit car
+enter vicarage
+enter drawing room
+examine window
+get envelope
+examine envelope
+open envelope
+exit drawing room
+enter kitchen
+get kettle
+examine kettle
+open door
+d
+interview gardener
+yes
+get cigarette
+u
+examine stove
+on stove
+light gas
+put kettle on stove
+use steam to open envelope
+examine envelope
+drop envelope
+off stove
+drop cigarette
+d
+get spade
+u
+exit kitchen
+exit vicarage
+open car
+enter car
+n
+w
+s
+e
+s
+e
+exit car
+enter church
+climb on platform
+examine organ
+push pedal
+play organ
+interview vicar
+climb off platform
+interview choirboy
+exit church
+open car
+enter car
+w
+n
+w
+n
+e
+s
+exit car
+ne
+n
+examine dog
+s
+examine trees
+break branch off
+n
+throw stick
+r
+get document
+examine ruins
+examine blood
+examine earth
+dig earth
+get jewellery
+examine jewellery
+drop jewellery
+dig earth
+get gift case
+examine gift case
+examine bracelet
+examine document
+drop gift case
+s
+sw
+open car
+enter car
+n
+w
+s
+s
+w
+exit car
+enter casino
+e
+s
+w
+w
+n
+climb over railing
+get bin
+get newspaper
+read newspaper
+drop newspaper
+exit park
+nw
+sw
+unwind cable
+cut cable
+get cable
+s
+e
+e
+e
+enter pawnbrokers
+pawn spade
+exit pawnbrokers
+# the walkthrough has one W too many here: from the High Street it is N N W W
+n
+n
+w
+w
+drop bin
+climb on bin
+go through window
+examine vdu
+type 3645
+go through window
+e
+e
+s
+s
+w
+enter agency
+phone operator
+sarah kent
+phone 7522
+interview sarah
+exit agency
+e
+n
+enter pub
+examine bar
+interview woman
+buy drink
+exit pub
+n
+n
+w
+s
+d
+s
+s
+s
+s
+s
+e
+e
+e
+e
+e
+e
+n
+w
+examine caravan
+go through window
+examine body
+read note
+exit caravan
+w
+w
+w
+w
+w
+n
+n
+n
+n
+u
+u
+e
+s
+s
+w
+open car
+enter car
+e
+n
+n
+e
+s
+exit car
+ne
+n
+n
+examine edge
+tie cable to tree
+d
+examine body

@@ -1,0 +1,374 @@
+# Beatle Quest (Garry Marsh, Number 9 Software, 1985). From the CASA solution 46, walkthrough by CJ Egern.
+# Written for the Bugfix release: in the first release the droppings never give the gun (flag 28 is reset every turn).
+# UnQuill repairs that when it loads the first release (gamefix.c).
+# key press: loading screen
+
+# key press: THINK!
+
+look
+examine telephone
+unscrew mouthpiece
+look
+take sugar lump
+north
+take test tube
+out
+up
+in
+search room
+take spoon
+fill test tube
+eat sugar lump
+search boat
+take binoculars
+south
+south
+south
+se
+water flowers
+drop test tube
+up
+down
+take marshmallow pie
+eat marshmallow pie
+east
+north
+take newspapers
+make taxi
+in
+north
+out
+north
+give binoculars
+north
+west
+west
+west
+cross road
+west
+west
+up
+in
+i
+drop diamonds
+take knitting needles
+out
+down
+west
+cross road
+take packet
+take cigarette
+eat packet
+west
+in
+in
+west
+take hat
+wear hat
+east
+east
+take coat
+wear coat
+examine coat
+i
+west
+south
+search room
+take teacher
+open desk
+examine apple
+north
+out
+out
+cross road
+drop teacher
+west
+west
+wait
+wait
+wait
+on
+in
+take screwdriver
+out
+up
+take matchbox
+smoke cigarette
+east
+south
+south
+take spade
+west
+south
+south
+south
+up
+take rope
+down
+take sheep
+north
+north
+north
+west
+dig
+look
+get weeds
+give weeds
+look
+drop weeds
+take key
+drop rope
+take wool
+north
+north
+east
+in
+mend fuse
+unscrew mirror
+drop screwdriver
+drop matches
+south
+south
+take valentine
+knit sweater
+drop knitting needles
+wear sweater
+east
+take birthday card
+take wine
+north
+west
+north
+out
+drink wine
+look
+wait
+wait
+wait
+down
+off
+drop bottle
+drop bus pass
+drop key
+drop mirror
+drop spade
+east
+in
+take photo
+out
+east
+give coat
+east
+take poppy
+east
+east
+in
+examine pocket
+examine pocket
+take hourglass
+take portrait
+eat poppy
+look
+drop birthday card
+drop portrait
+drop hourglass
+examine photo
+out
+down
+west
+west
+take teacher
+in
+in
+give photo
+give teacher
+i
+out
+south
+west
+north
+# departure: the solution has B here; the park is north
+north
+examine hole
+examine nose
+take money
+south
+south
+east
+east
+east
+up
+in
+drop hammer
+out
+down
+east
+cross road
+east
+in
+buy tickets
+take ticket
+take change
+in
+search room
+take gloves
+wear gloves
+sit
+wait
+up
+out
+out
+east
+east
+south
+south
+south
+south
+east
+north
+east
+east
+east
+take jar
+west
+west
+west
+south
+west
+north
+north
+north
+north
+north
+north
+north
+take trolley
+examine onion
+look
+take onion
+north
+se
+push trolley
+look
+take ring
+wear ring
+drop trolley
+east
+east
+east
+east
+se
+east
+east
+south
+south
+south
+south
+take trampoline
+west
+west
+read sign
+west
+west
+north
+north
+exam cage
+read sign
+give jar
+i
+wear mask
+north
+north
+ne
+examine poster
+south
+in
+east
+east
+south
+south
+take trumpet
+blow trumpet
+blow trumpet
+west
+west
+north
+north
+se
+examine droppings
+examine droppings
+drop trampoline
+bounce
+take gun
+# departure: PANIC is not a word in this release; walk back to the bedsitter
+nw
+north
+north
+west
+west
+west
+west
+west
+south
+south
+south
+west
+north
+west
+west
+west
+up
+in
+drop hogshead
+drop ring
+drop gun
+drop onion
+drop trumpet
+out
+down
+west
+west
+in
+east
+get cup
+drink
+south
+south
+south
+sw
+east
+south
+south
+south
+west
+west
+west
+north
+nw
+north
+give valentine
+i
+# departure: no PANIC here either; walk out of Nowhere and ride the taxi and train back
+south
+se
+north
+west
+ne
+se
+up
+down
+east
+north
+in
+north
+out
+north
+north
+west
+west
+north
+west
+west
+west
+up
+in

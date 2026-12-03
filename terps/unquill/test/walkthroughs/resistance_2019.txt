@@ -1,0 +1,298 @@
+# Resistance, 2019 version (Andy McDermott). CASA 7948, solution 21134 (written for
+# the 2021 edition): the town is partly mirrored, the bike stays where it is left and
+# the chateau guard is reached through the western woods. Empty lines are key presses.
+
+get cup
+s
+se
+s
+s
+get sticks
+s
+s
+
+s
+examine sacks
+get poison
+n
+n
+n
+n
+e
+e
+s
+scare bruel
+get newspapers
+drop pamphlets
+n
+w
+w
+wait
+s
+w
+w
+open oven
+drop newspapers
+e
+e
+s
+s
+s
+
+n
+n
+n
+wait
+s
+w
+w
+get flour
+get eclairs
+e
+use pump
+use flour
+use paste
+e
+e
+use poster
+w
+n
+use poster
+e
+e
+use poster
+use poison
+w
+s
+give eclair
+use telephone
+say milice
+n
+use poster
+w
+s
+s
+s
+s
+
+drop knife
+n
+n
+n
+e
+e
+n
+get bike
+s
+e
+e
+drop bike
+n
+talk doctor
+s
+s
+talk blacksmith
+n
+ne
+get bottles
+sw
+get bike
+w
+w
+drop bike
+n
+give medicine
+get spanner
+s
+w
+w
+nw
+n
+get knife
+s
+se
+s
+e
+use key
+n
+u
+n
+open window
+use knife
+s
+d
+s
+s
+drop flag
+n
+w
+s
+s
+s
+
+n
+n
+w
+use spanner
+e
+n
+e
+e
+n
+talk kubdel
+s
+w
+w
+wait
+s
+w
+w
+open oven
+drop petrol
+
+w
+use spanner
+e
+s
+s
+s
+
+drop knife
+n
+n
+n
+e
+e
+get bike
+e
+e
+drop bike
+s
+get charcoal
+n
+get bike
+w
+w
+drop bike
+w
+w
+nw
+n
+get knife
+kill danard
+kill danard
+kill danard
+
+
+drop knife
+se
+e
+n
+examine desk
+examine letter
+examine smudge
+s
+w
+s
+e
+n
+w
+examine desk
+e
+s
+w
+w
+wash bloodstains
+e
+n
+e
+e
+get bike
+e
+e
+drop bike
+e
+examine grimault
+examine sancoeur
+examine ramier
+w
+get bike
+w
+w
+drop bike
+w
+w
+s
+s
+s
+s
+accuse ramier
+
+
+n
+n
+n
+e
+e
+get bike
+w
+drop bike
+n
+get scythe
+s
+get bike
+w
+nw
+w
+drop bike
+use scythe
+n
+n
+w
+use explosives
+
+s
+s
+get bike
+e
+se
+e
+w
+nw
+w
+drop bike
+n
+n
+w
+w
+examine wall
+w
+w
+nw
+sw
+examine chateau
+throw bottles
+
+e
+listen
+s
+examine crate
+n
+e
+d
+e
+listen
+hide
+e
+get hatchet
+wait
+wait
+kill nazi
+examine nazi
+get gun
+w
+use hatchet
+shoot pool
+
+
+

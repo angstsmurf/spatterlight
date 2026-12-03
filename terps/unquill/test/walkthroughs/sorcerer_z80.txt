@@ -1,0 +1,98 @@
+# Sorcerer (Tim Gilbert), Spectrum .z80 snapshot. From Dorothy Millard's
+# walkthrough of the C64 version (CASA 7233). Same moves as sorcerer.txt;
+# this snapshot takes two key presses (the two empty lines) before the
+# first prompt.
+
+
+n
+d
+get sword
+u
+n
+n
+w
+u
+n
+u
+get torch
+d
+s
+s
+get rope
+e
+e
+# Departure: the Spectrum carries only three things, so the torch is lit
+# here and the flint dropped at once, instead of in the great hall.
+drop rope
+get flint
+light torch
+drop flint
+get rope
+n
+n
+w
+d
+s
+e
+s
+kill dog
+s
+w
+get water
+drink water
+drop glass
+e
+n
+look shadows
+n
+climb tapestry
+get key
+d
+n
+turn spit
+# Departure: rope thrown before fetching the ladder (hands full otherwise).
+throw rope
+s
+get ladder
+s
+n
+climb rope
+s
+s
+d
+drop ladder
+s
+open iron
+unlock iron
+open iron
+# Departure: key dropped to free a hand for the orb and scroll.
+drop key
+read spell
+# The orb appears in the stables, not here: fetch it.
+n
+climb ladder
+n
+w
+w
+get orb
+e
+e
+n
+turn spit
+e
+s
+s
+e
+get scroll
+d
+u
+d
+e
+push wall
+e
+n
+climb ladder
+n
+w
+s
+s

@@ -1,0 +1,40 @@
+# The Dragonstar Trilogy Part II - CASA 2737, solution 11546 (Richard Bos)
+# first empty line: key press for the title picture of the .z80 (harmless elsewhere)
+
+south
+south
+east
+take rope
+west
+north
+east
+throw rope
+# key press
+
+climb up
+east
+take axe
+south
+dig
+down
+# extra 'down' (cave -> dungeon), missing in the solution
+down
+south
+west
+north
+take key
+south
+east
+north
+up
+up
+north
+west
+climb down
+west
+north
+drop key
+# key presses at the ending
+
+
+score

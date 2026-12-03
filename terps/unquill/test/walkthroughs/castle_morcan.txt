@@ -1,0 +1,139 @@
+# Castle Morcan (Andy Wood). From the CASA solution 2272 (Terri Sheehan).
+# Two key presses for the introduction pages.
+
+
+
+inventory
+enter hut
+take sword
+leave
+examine sword
+e
+take coin
+examine coin
+e
+e
+read sign
+examine corpse
+read writing
+w
+w
+w
+n
+e
+dig mud
+take ring
+examine ring
+read symbols
+wear ring
+n
+e
+enter bothy
+examine fireplace
+take key
+examine key
+leave
+n
+w
+n
+open door
+unlock door
+drop key
+enter tower
+up
+take lamp
+examine lamp
+up
+light lamp
+examine shelf
+take scroll
+examine scroll
+down
+down
+leave
+s
+w
+w
+help
+bribe guard
+w
+w
+enter doorway
+examine shelf
+examine bed
+take gold
+leave
+e
+open door
+enter door
+examine boxes
+take urn
+examine urn
+break urn
+take small key
+leave
+n
+kill guard
+enter guardhouse
+examine shelf
+take bone
+leave
+w
+w
+w
+down
+open door
+unlock door
+enter room
+drop small key
+take rope
+leave
+up
+e
+n
+n
+e
+up
+e
+n
+tie rope
+down
+w
+up
+examine box
+examine corpse
+take shield
+examine shield
+examine cloak
+down
+e
+n
+examine straw
+take star
+examine star
+s
+e
+e
+feed dog
+# Key press.
+
+e
+e
+e
+help
+bribe guard
+s
+s
+down
+w
+w
+kill guard
+# Key press.
+
+w
+examine man
+up
+w
+throw star
+# Key press.
+

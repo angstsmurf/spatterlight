@@ -1,0 +1,29 @@
+# Cleric's Quest (Global Software), part 2. From the CASA solution 7060
+# (game 2613), walk through by Dorothy Millard (Spectrum version).
+# key press for the story page
+
+inventory
+examine sword
+unscrew hilt
+examine rope
+examine knife
+north
+throw rope
+pull rope
+climb rope
+
+down
+north
+in
+east
+east
+east
+north
+up
+north
+west
+
+
+fight orc
+
+

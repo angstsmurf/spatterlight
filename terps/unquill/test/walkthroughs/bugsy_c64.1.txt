@@ -1,0 +1,143 @@
+# Bugsy, part 1 -- CASA 81 (solution by Jacob Gunness).
+# Empty lines are key presses. First lines: the introduction (answer "yes"
+# to "try again?", then a key on the title).
+# "talk X" waits for a key, then shows a menu: g h f y x t b p z are typed
+# as commands. The newsboy wanders, so the three "protect" visits follow a
+# walk round the streets until he has been met three times.
+
+
+
+yes
+
+in
+
+hit goons
+look
+talk louie
+
+y
+mask
+
+z
+wear mask
+out
+e
+e
+talk boy
+
+p
+w
+w
+w
+n
+talk boy
+
+p
+n
+n
+s
+s
+s
+s
+s
+talk boy
+
+p
+n
+n
+e
+i
+remove mask
+drop mask
+e
+in
+talk gunsmith
+
+y
+pistol
+
+z
+out
+e
+in
+rob office
+
+i
+w
+w
+in
+talk louie
+
+h
+
+z
+i
+out
+e
+e
+e
+
+e
+in
+talk pawnbroker
+
+p
+
+z
+out
+w
+w
+w
+w
+w
+n
+n
+n
+e
+buy ticket
+w
+n
+n
+board train
+
+examine pockets
+i
+n
+
+s
+s
+in
+buy uniforms
+i
+out
+s
+s
+e
+e
+e
+e
+e
+e
+e
+in
+i
+out
+w
+w
+w
+w
+w
+in
+talk gunsmith
+
+y
+tommy gun
+
+z
+i
+out
+w
+w
+s
+in
+rob bank

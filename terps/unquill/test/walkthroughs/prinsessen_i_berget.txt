@@ -1,0 +1,131 @@
+# Prinsessen i Berget det Blaa (Norwegian), zxdb 0006820.
+# No published solution: worked out from the game's database.
+# 100%. Norwegian letters are typed as the game asks: 0 for O-slash, aa for A-ring.
+# Two key presses: the loading screen and the title page.
+
+
+# The hut: ham for the lion is in the cupboard.
+aapne skap
+ta skinke
+ta lys
+ta fyrstikk
+0st
+# A coin for the old man, berries for the bear.
+s0r
+ta s0lv
+0st
+0st
+ta baer
+0st
+s0r
+# The bear and the lion each kill two turns after they appear.
+gi baer
+s0r
+s0r
+gi skinke
+s0r
+# The old man at the farm turns up two turns after you do.
+vent
+vent
+gi s0lv
+0st
+# Oilclothes keep the matches dry in the waterfall.
+ta olje
+tapaa olje
+ta tau
+vest
+ta spade
+s0r
+vent
+# The hill: the twig has found the spot. Dig, lift the slab, tie the rope.
+grav
+l0ft stein
+knytt tau
+slipp kvist
+slipp spade
+ned
+ned
+ned
+ned
+# Light up only below the water; four moves down the rope.
+tenn fyrstikk
+tenn lys
+0st
+s0r
+s0r
+# The underworld has its own sun.
+slipp lys
+slipp fyrstikk
+0st
+s0r
+s0r
+s0r
+# Kitchen: the troll's strength drops (needed for the sword), a wash,
+# and the key above the table.
+aapne skap
+ta flaske
+drikk
+vask
+skyv bord
+opp
+ta n0kkel
+ned
+nord
+ta sverd
+vest
+# Clean, then dressed, or the king's guards will not let you in.
+aapne kiste
+ta klaer
+tapaa klaer
+s0r
+vest
+# The kitchen key opens a drawer with a golden key, which opens
+# the bedroom cupboard.
+aapne skuff
+ta n0kkel
+nord
+ta haug
+0st
+0st
+opp
+aapne skap
+ta fl0yte
+slipp n0kkel
+ned
+vest
+vest
+# Talking to the princess brings the troll ten turns later.
+prinsesse
+vent
+vent
+vent
+vent
+vent
+vent
+vent
+vent
+vent
+hogg troll
+prinsesse
+0st
+0st
+nord
+nord
+# Meat for the eagle; the flute calls it. It takes the princess first.
+hogg okse
+blaas fl0yte
+slipp sverd
+slipp fl0yte
+ta kj0tt
+gi kj0tt
+opp
+# In the air the eagle gets hungry.
+gi kj0tt
+s0r
+s0r
+# The gold thread buys a comb.
+kj0p kam
+bruk kam
+s0r
+inn
+gi ring

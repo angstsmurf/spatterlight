@@ -1,0 +1,155 @@
+# Crash Landing (Simon M. Langan / The Guild). From the CASA solution 2687, by Terri Sheehan (2010).
+# Key press after the opening page.
+
+i
+take map
+examine map
+read map
+drop map
+e
+e
+up
+take food
+down
+e
+down
+e
+s
+down
+down
+down
+down
+eat food
+take nugget
+up
+up
+up
+up
+n
+w
+up
+w
+sw
+w
+s
+s
+e
+e
+take blaster
+examine blaster
+w
+w
+s
+in
+take card
+examine card
+read card
+out
+n
+n
+n
+n
+n
+help
+kill beast
+n
+n
+take plank
+s
+s
+s
+s
+sw
+w
+up
+w
+w
+w
+help
+put plank
+e
+e
+e
+down
+e
+ne
+n
+n
+n
+n
+e
+n
+ne
+take key
+examine key
+teleport
+w
+w
+up
+w
+w
+w
+w
+w
+w
+help
+search grass
+examine chest
+drop card
+take chest
+unlock chest
+drop key
+open chest
+take box
+examine box
+drop chest
+take card
+up
+help
+insert box
+w
+examine slot
+examine keypad
+help
+insert card
+enter 8462
+take card
+w
+w
+s
+examine screen
+read screen
+help
+insert card
+enter 8462
+take money
+examine money
+drop box
+take card
+n
+e
+n
+help
+kill thief
+s
+w
+w
+n
+buy newspaper
+examine newspaper
+read newspaper
+s
+w
+help
+drop newspaper
+give card
+say 8462
+w
+up
+w
+w
+w
+help
+examine radio
+help
+call base

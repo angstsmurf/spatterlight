@@ -1,0 +1,98 @@
+# Cleric's Quest (Global Software), part 1. From the CASA solution 7060
+# (game 2613), walk through by Dorothy Millard (Spectrum version).
+inventory
+examine robe
+examine pockets
+south
+east
+get flask
+west
+west
+examine river
+east
+north
+north
+examine man
+talk to man
+get pendant
+examine pendant
+examine chair
+get gold
+examine gold
+north
+down
+get key
+examine key
+up
+south
+examine curtains
+rip curtains
+examine bookcase
+get spell
+examine spell
+turn bookcase
+north
+west
+examine barrel
+east
+north
+examine tree
+east
+examine tunnel
+west
+west
+in
+examine chest
+open chest
+get knife
+examine knife
+out
+west
+down
+in
+examine landlord
+rent room
+give gold
+# key press: the landlord leads the way upstairs
+
+get candle
+examine candle
+examine wardrobe
+open wardrobe
+smash wardrobe
+north
+east
+east
+north
+north
+north
+down
+examine dwarf
+give pendant
+swim river
+north
+west
+south
+follow path
+in
+examine man
+cast spell
+get sword
+examine sword
+out
+follow path
+north
+east
+examine knight
+say steel
+north
+examine lord
+ask help
+out
+east
+north
+remove robe
+drop robe
+east
+east
+south

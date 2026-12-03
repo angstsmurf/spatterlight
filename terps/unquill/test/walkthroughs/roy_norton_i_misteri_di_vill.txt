@@ -1,0 +1,92 @@
+# Roy Norton: I Misteri di Villa Parson (Bonaventura Di Bello), Spectrum.
+# Solution: CASA 5859, Solution_12516_Misteri_di_Villa_Parson.txt (written for the C64 version).
+# Blank lines are key presses. Some commands are worded differently on the Spectrum
+# (knock with the knocker, premi occhi, fissa dipinto, grida licantropus on the blade table).
+# key press
+
+# key press
+
+sali scale
+osserva portone
+bussa battaglio
+accendi torcia
+entra
+# key press
+
+premi occhi
+attraversa corridoio
+nord
+prendi campanellino
+sud
+fissa dipinto
+# key press
+
+sali albero
+agita campanellino
+esamina nido
+prendi sacchetto
+getta campanellino
+prendi sacchetto
+scendi
+entra casa
+prendi fucile
+infilati focolare
+esamina focolare
+spingi pietra
+# key press
+
+appoggiati parete
+# key press
+
+sud
+sud
+esamina cucina
+esamina cassetto
+posa torcia
+prendi cartuccia
+esamina cartuccia
+mescola polveri
+posa sacchetto
+carica fucile
+prendi torcia
+entra porticina
+# key press
+
+infilati finestra
+# key press
+
+entra capanno
+prendi piede
+esci
+no
+esamina croci
+filma tomba
+nord
+entra cappella
+# key press
+
+sposta pietra
+entra sepolcro
+# key press
+
+grida licantropus
+est
+nord
+ovest
+sfascia scrittoio
+posa piede
+prendi libro
+esamina libro
+est
+est
+spara mummia
+filma mummia
+ovest
+posa fucile
+prendi quadro
+est
+esci
+scendi scale
+entra auto
+# key press: moves and score
+

@@ -1,0 +1,3668 @@
+[
+ {
+  "id": 112,
+  "slug": "cup_the",
+  "title": "Cup, The",
+  "alts": [
+   "Cup, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/865_Cup_The/Solution_1188_Cup.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/CUPTHE_01871_01/CUPTHE.T64"
+  ]
+ },
+ {
+  "id": 117,
+  "slug": "dances_with_bunny_rabbits",
+  "title": "Dances with Bunny Rabbits",
+  "alts": [
+   "Dances with Bunny Rabbits"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/1380_Dances_with_Bunny_Rabbits/Solution_7069_Dances_with_Bunny_Rabbits.txt",
+   "games/solutions/casa/1380_Dances_with_Bunny_Rabbits/Solution_8032_Dances_With_Bunny_Rabbits.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DANCESWB_14772_01/DANCESWB.T64",
+   "cpcquill/cpc_tapes/Dances_With_Bunny_Rabbits _UK_/Dances_With_Bunny_Rabbits__ENGLISH.cdt",
+   "zxdb/0015428 Dances with Bunny Rabbits/Dances With Bunny Rabbits.tzx",
+   "zxdb/0015428 Dances with Bunny Rabbits/Dances With Bunny Rabbits.z80"
+  ]
+ },
+ {
+  "id": 118,
+  "slug": "danger_adventurer_at_work",
+  "title": "Danger! Adventurer at Work!",
+  "alts": [
+   "Danger Adventurer at Work 1 ENGLISH",
+   "Danger! Adventurer at Work!"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/122_Danger_Adventurer_at_Work/Solution_164_Danger_Adventurer.txt",
+   "games/solutions/casa/122_Danger_Adventurer_at_Work/Solution_9509_Danger_Adventurer_at_Work_1.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DANGER%211_01957_01/DANGER!1.T64",
+   "cpcquill/cpc_tapes/Danger_Adventurer_at_Work_1_ENGLISH/Danger_Adventurer_At_Work_1_ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Danger! Adventurer at Work! _1991__WoW Software_/Danger! Adventurer at Work! (1991)(WoW Software).dsk",
+   "zxdb/0006139 Danger_ Adventurer at Work_/DANGADVW.Z80",
+   "zxdb/0006139 Danger_ Adventurer at Work_/Danger Adventurer At Work - Alternate.tzx",
+   "zxdb/0006139 Danger_ Adventurer at Work_/Danger Adventurer At Work.tzx"
+  ]
+ },
+ {
+  "id": 119,
+  "slug": "danger_adventurer_at_work_2",
+  "title": "Danger! Adventurer at Work! 2",
+  "alts": [
+   "Danger Adventurer at Work 2 ENGLISH",
+   "Danger! Adventurer at Work! 2",
+   "Danger! Adventurer at Work! Two"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/1230_Danger_Adventurer_at_Work_2/Solution_1670_Danger_Adventurer_2.txt",
+   "games/solutions/casa/1230_Danger_Adventurer_at_Work_2/Solution_9510_Danger_Adventurer_at_Work_2.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DANGER%212_14000_01/DANGER!2.T64",
+   "cpcquill/cpc_tapes/Danger_Adventurer_at_Work_2_ENGLISH/Danger_Adventurer_At_Work_2_ENGLISH.cdt",
+   "zxdb/0009654 Danger_ Adventurer at Work_ 2/Danger Adventurer At Work 2.tzx",
+   "zxdb/0009654 Danger_ Adventurer at Work_ 2/Danger! Adventurer At Work 2.z80"
+  ]
+ },
+ {
+  "id": 121,
+  "slug": "dark_tower_the",
+  "title": "Dark Tower, The",
+  "alts": [
+   "Dark Tower, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/130_Dark_Tower_The/Solution_15534_dark_tower_spectrum.txt",
+   "games/solutions/casa/130_Dark_Tower_The/Solution_174_Dark_Tower.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DARKTWR2_01983_01/DARKTWR2.T64"
+  ]
+ },
+ {
+  "id": 132,
+  "slug": "desert_island",
+  "title": "Desert Island",
+  "alts": [
+   "Desert Island"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/2692_Desert_Island/Solution_6564_Desert_Island.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Walter P/DESERT.SNA",
+   "c64quill/gb64/DESERTIS_11490_01/DESERTIS.T64"
+  ]
+ },
+ {
+  "id": 133,
+  "slug": "desert_of_destiny",
+  "title": "Desert of Destiny",
+  "alts": [
+   "Desert of Destiny"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/8989_Desert_of_Destiny/Solution_20689_desert_of_destiny_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DESERTOD_19005_01/DESERTOD.T64"
+  ]
+ },
+ {
+  "id": 137,
+  "slug": "devil_s_island",
+  "title": "Devil's Island",
+  "alts": [
+   "Devil's Island"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/145_Devil_s_Island/Solution_192_Devils_Island.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DEVILSIS_20651_02/DEVILSIS.T64",
+   "gilsoft/DEVILISL.Z80",
+   "gilsoft/Devil's Island - Alternate.tzx",
+   "gilsoft/Devil's Island.tzx"
+  ]
+ },
+ {
+  "id": 138,
+  "slug": "diamond_trail",
+  "title": "Diamond Trail",
+  "alts": [
+   "Diamond Trail"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/146_Diamond_Trail/Solution_194_Diamond_Trail.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DIAMONDT_14773_01/DIAMONDT.T64",
+   "gilsoft/DIAMONDT.TAP",
+   "gilsoft/Diamond Trail - Alternate #2.tzx",
+   "gilsoft/Diamond Trail - Alternate.tzx",
+   "gilsoft/Diamond Trail.tzx",
+   "gilsoft/Diamond_Trail_1983_Gilsoft_International_a.z80"
+  ]
+ },
+ {
+  "id": 146,
+  "slug": "diplomat_s_dilemma",
+  "title": "Diplomat's Dilemma",
+  "alts": [
+   "Diplomat's Dilemma"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/2159_Diplomat_s_Dilemma/Solution_2747_Diplomats_Dilemma.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DIPLOMAT_10812_01/DIPLOMAT.T64"
+  ]
+ },
+ {
+  "id": 147,
+  "slug": "doctors_demise",
+  "title": "Doctors Demise",
+  "alts": [
+   "Doctors Demise"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5014_Doctors_Demise/Solution_8656_Doctors_Demise_John_Dyson.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DOCTORSD_10813_01/DOCTORSD.T64"
+  ]
+ },
+ {
+  "id": 150,
+  "slug": "domes_of_sha_the",
+  "title": "Domes of Sha, The",
+  "alts": [
+   "Domes of Sha, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/682_Domes_of_Sha_The/Solution_959_Domes_of_Sha.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DOMESOFS_16666_01/DOMESOFS.T64"
+  ]
+ },
+ {
+  "id": 157,
+  "slug": "dracula",
+  "title": "Dracula",
+  "alts": [
+   "Dracula"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/151_Dracula/Solution_200_Dracula.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/DRACULA0_02302_03/DRACULA0.D64",
+   "c64quill/gb64-other/DRACULA0_02302_03/DRACULA1.D64",
+   "crl/DRACULA1.Z80",
+   "crl/DRACULA2.Z80",
+   "crl/DRACULA3.Z80",
+   "crl/Dracula - Part 1 - The First Night.tzx",
+   "crl/Dracula - Part 2 - The Arrival.tzx",
+   "crl/Dracula - Part 3 - The Hunt.tzx"
+  ]
+ },
+ {
+  "id": 158,
+  "slug": "dracula_ii",
+  "title": "Dracula II",
+  "alts": [
+   "Dracula II"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5029_Dracula_II/Solution_8657_Dracula_II_Mario_Moeller.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DRACUL-2_02304_01/DRACUL-2.D64"
+  ]
+ },
+ {
+  "id": 163,
+  "slug": "dreamworld",
+  "title": "Dreamworld",
+  "alts": [
+   "Dreamworld"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5044_Dreamworld/Solution_8724_Dreamworld_Heath_Kirby_Miller.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/DREAMWOR_14792_01/DREAMWOR.D64"
+  ]
+ },
+ {
+  "id": 175,
+  "slug": "eighth_crime_the",
+  "title": "Eighth Crime, The",
+  "alts": [
+   "Eighth Crime, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/877_Eighth_Crime_The/Solution_1204_Eighth_Crime.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/8THCRIME_10166_01/8THCRIME.D64"
+  ]
+ },
+ {
+  "id": 180,
+  "slug": "ellisnore_diamond_the",
+  "title": "Ellisnore Diamond, The",
+  "alts": [
+   "Ellisnore Diamond, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/169_Ellisnore_Diamond_The/Solution_221_Ellisnore_Diamond.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ELLISNOR_22517_01/ELLISNOR.T64"
+  ]
+ },
+ {
+  "id": 181,
+  "slug": "enchanted_cottage_the",
+  "title": "Enchanted Cottage, The",
+  "alts": [
+   "Enchanted Cottage, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/853_Enchanted_Cottage_The/Solution_1172_Enchanted_Cottage.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ENCHCOTT_16662_01/ENCHCOTT.T64"
+  ]
+ },
+ {
+  "id": 183,
+  "slug": "enigma",
+  "title": "Enigma",
+  "alts": [
+   "Enigma"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/8633_Enigma/Solution_19654_enigma_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Precis/ENIGMA.SNA",
+   "c64quill/gb64/ENIGMA1_02518_01/ENIGMA1.T64"
+  ]
+ },
+ {
+  "id": 190,
+  "slug": "escape_to_freedom",
+  "title": "Escape to Freedom",
+  "alts": [
+   "Escape to Freedom"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5031_Escape_to_Freedom/Solution_8672_Escape_to_Freedom_Mario_Moeller.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ESCAPETF_02565_01/ESCAPETF.T64"
+  ]
+ },
+ {
+  "id": 191,
+  "slug": "escaping_habit_the",
+  "title": "Escaping Habit, The",
+  "alts": [
+   "Escaping Habit, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/2776_Escaping_Habit_The/Solution_11111_Escaping_Habit.txt",
+   "games/solutions/casa/2776_Escaping_Habit_The/Solution_7097_Escaping_Habit_Jack_Lockerby.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ESCAPING_22872_01/ESCAPING.T64"
+  ]
+ },
+ {
+  "id": 197,
+  "slug": "faerie",
+  "title": "Faerie",
+  "alts": [
+   "Faerie"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/855_Faerie/Solution_1174_Faerie.txt",
+   "games/solutions/casa/855_Faerie/Solution_9501_Faerie.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/8th Day/FAERIE.SNA",
+   "c64quill/gb64-other/FAERIE_10063_01/FAERIE.D64"
+  ]
+ },
+ {
+  "id": 208,
+  "slug": "flight_of_the_unicorn_the",
+  "title": "Flight of the Unicorn, The",
+  "alts": [
+   "Flight of the Unicorn, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/2079_Flight_of_the_Unicorn/Solution_6854_Flight_of_the_Unicorn.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/FLIGHTOU_14739_01/FLIGHTOU.T64"
+  ]
+ },
+ {
+  "id": 230,
+  "slug": "giro_quest",
+  "title": "Giro Quest",
+  "alts": [
+   "Giro Quest"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5039_Giro_Quest/Solution_8680_Giro_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/GIROQUES_03158_01/GIROQUES.T64"
+  ]
+ },
+ {
+  "id": 243,
+  "slug": "great_aussie_adventure",
+  "title": "Great Aussie Adventure",
+  "alts": [
+   "Great Aussie Adventure"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/235_Great_Aussie_Adventure/Solution_7135_Great_Aussie.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Aussie-a/AUSSIE-A.D64",
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx"
+  ]
+ },
+ {
+  "id": 245,
+  "slug": "halls_of_the_dwarven_kings_t",
+  "title": "Halls of the Dwarven Kings, The",
+  "alts": [
+   "Halls of the Dwarven Kings, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5055_Halls_of_the_Dwarven_Kings_The/Solution_8770_Halls_of_the_Dwarven_Kings.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/HALLSODK_10824_01/HALLSODK.T64"
+  ]
+ },
+ {
+  "id": 247,
+  "slug": "hampstead",
+  "title": "Hampstead",
+  "alts": [
+   "Hampstead"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/247_Hampstead/Solution_337_Hampstead.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/HAMPSTEA_03393_03/HAMPSTEA.T64",
+   "zx/Hampstead.z80"
+  ]
+ },
+ {
+  "id": 248,
+  "slug": "harboro",
+  "title": "Harboro",
+  "alts": [
+   "Harboro"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/248_Harboro/Solution_7141_Harboro.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Harboro/HARBORO.D64"
+  ]
+ },
+ {
+  "id": 257,
+  "slug": "herpes_or_bust",
+  "title": "Herpes or Bust",
+  "alts": [
+   "Herpes or Bust"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3435_Herpes_or_Bust/Solution_9407_Herpes_or_Bust.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/HERPBUST_10400_01/HERPBUST.T64"
+  ]
+ },
+ {
+  "id": 263,
+  "slug": "house_out_of_town",
+  "title": "House out of Town",
+  "alts": [
+   "House out of Town"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/2923_House_out_of_Town/Solution_7147_House_Out_of_Town.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/HOUSEOOT_22883_01/HOUSEOOT.T64",
+   "zxdb/0010830 House out of Town/House Out Of Town.tzx",
+   "zxdb/0010830 House out of Town/r1/HouseOutOfTown(TheAdventureWorkshop).tzx"
+  ]
+ },
+ {
+  "id": 264,
+  "slug": "i_m_innocent",
+  "title": "I'm Innocent",
+  "alts": [
+   "I'm Innocent"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/4996_I_m_Innocent/Solution_8619_Im_Innocent.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/IMINNOCE_10714_01/IMINNOCE.D64"
+  ]
+ },
+ {
+  "id": 266,
+  "slug": "ice_station_zero",
+  "title": "Ice Station Zero",
+  "alts": [
+   "Ice Station Zero"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/268_Ice_Station_Zero/Solution_370_Ice_Station_Zero.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/8th Day/ICEZERO.SNA",
+   "c64quill/gb64-other/ICESTATZ_10606_01/ICESTATZ.D64"
+  ]
+ },
+ {
+  "id": 274,
+  "slug": "into_the_mystic",
+  "title": "Into the Mystic",
+  "alts": [
+   "Into the Mystic"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/280_Into_the_Mystic/Solution_15016_Into_the_Mystic.txt",
+   "games/solutions/casa/280_Into_the_Mystic/Solution_1954_Into_the_Mystic.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/INTOMYST_10397_01/INTOMYST.T64"
+  ]
+ },
+ {
+  "id": 276,
+  "slug": "island_of_spies",
+  "title": "Island of Spies",
+  "alts": [
+   "Espionage Island - Island of Spies",
+   "Island of Spies"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/187_Espionage_Island/Solution_249_Espionage_Island.txt",
+   "games/solutions/casa/187_Espionage_Island/Solution_8064_Espionage_Island.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ESPIONI1_10172_02/ESPIONI1.T64",
+   "c64quill/gb64/ISLANDOS_03845_02/ISLANDOS.T64"
+  ]
+ },
+ {
+  "id": 279,
+  "slug": "jack_and_the_beanstalk",
+  "title": "Jack and the Beanstalk",
+  "alts": [
+   "Jack and the Beanstalk"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1160_Jack_and_the_Beanstalk/Solution_1570_Jack_and_the_Beanstalk.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JACKATB4_16665_01/JACKATB4.T64"
+  ]
+ },
+ {
+  "id": 285,
+  "slug": "jason_of_the_argonauts",
+  "title": "Jason of the Argonauts",
+  "alts": [
+   "Jason and the Argonauts",
+   "Jason of the Argonauts"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/292_Jason_of_the_Argonauts/Solution_400_Jason_of_Argonauts.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JASONOTA_10370_01/JASONOTA.D64",
+   "cpcquill/tosec_dsk/Jason of the Argonauts _1990__Simon Avery_/Jason of the Argonauts (1990)(Simon Avery).dsk",
+   "guild/Jason And The Argonauts.tzx"
+  ]
+ },
+ {
+  "id": 290,
+  "slug": "joe_dick_private_investigato",
+  "title": "Joe Dick - Private Investigator",
+  "alts": [
+   "Joe Dick - Private Investigator"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/4790_Joe_Dick_Private_Investigator/Solution_8235_Joe_Dick_Private_Investigator.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JOEDICK_10862_01/JOEDICK.T64"
+  ]
+ },
+ {
+  "id": 293,
+  "slug": "jolly_jack_s_run_ashore",
+  "title": "Jolly Jack's Run Ashore!",
+  "alts": [
+   "Jolly Jack's Run Ashore!"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/2973_Jolly_Jack_s_Run_Ashore/Solution_6969_Jolly_Jacks_Run_Ashore.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JOLLYJCK_15095_01/JOLLYJCK.T64"
+  ]
+ },
+ {
+  "id": 296,
+  "slug": "journey_to_the_centre_of_edd",
+  "title": "Journey to the Centre of Eddie Smith's Head",
+  "alts": [
+   "Journey to the Centre of Eddie Smith's Head"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/296_Journey_to_the_Centre_of_Eddie_Smith_s_Head/Solution_6968_Journey_Centre_of_Eddie_Smiths_Head.txt"
+  ],
+  "other_refs": [
+   "Sinclair User 1992-2 p35; Sinclair User 1992-3 p46; Sinclair User 1992-4 p32; Sinclair User 1992-5 p38"
+  ],
+  "files": [
+   "c64quill/gb64/JOURNEYE_14770_01/JOURNEYE.T64",
+   "zxdb/0006518 Journey to the Centre of Eddie Smith_s Head/EDDIESMI.Z80",
+   "zxdb/0006518 Journey to the Centre of Eddie Smith_s Head/Journey To The Centre Of Eddie Smith's Head - Alternate.tzx",
+   "zxdb/0006518 Journey to the Centre of Eddie Smith_s Head/Journey To The Centre Of Eddie Smith's Head.tzx"
+  ]
+ },
+ {
+  "id": 315,
+  "slug": "land_of_the_giants",
+  "title": "Land of the Giants",
+  "alts": [
+   "Land of the Giants"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5061_Land_of_the_Giants/Solution_8774_Land_of_the_Giants_Dorothy_Millard.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/L-giants/L-GIANTS.D64"
+  ]
+ },
+ {
+  "id": 316,
+  "slug": "land_of_the_purple_sea",
+  "title": "Land of the Purple Sea",
+  "alts": [
+   "Land of the Purple Sea"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5062_Land_of_the_Purple_Sea/Solution_8746_Land_of_the_Purple_Sea_Dorothy_Millard.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Purp-sea/PURP-SEA.D64",
+   "c64quill/gb64/LANDOFPS_04248_01/LANDOFPS.T64"
+  ]
+ },
+ {
+  "id": 323,
+  "slug": "lifeboat",
+  "title": "Lifeboat",
+  "alts": [
+   "Lifeboat"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/324_Lifeboat/Solution_15569_Lifeboat.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Jack L/LIFEBOAT.SNA",
+   "c64quill/gb64/LIFEBOA2_11342_01/LIFEBOA2.T64"
+  ]
+ },
+ {
+  "id": 324,
+  "slug": "lighthouse_the",
+  "title": "Lighthouse, The",
+  "alts": [
+   "Lighthouse, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5070_Lighthouse_The/Solution_8750_Lighthouse_David_Moffatt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/LIGHTHOU_11764_01/LIGHTHOU.T64"
+  ]
+ },
+ {
+  "id": 330,
+  "slug": "lost_in_the_amazon",
+  "title": "Lost in the Amazon",
+  "alts": [
+   "Lost in the Amazon"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/333_Lost_in_the_Amazon/Solution_459_Lost_Amazon.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/L-amazon/L-AMAZON.D64"
+  ]
+ },
+ {
+  "id": 341,
+  "slug": "magic_castle",
+  "title": "Magic Castle",
+  "alts": [
+   "Magic Castle"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/342_Magic_Castle/Solution_474_Magic_Castle.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MAGICAS2_19313_01/MAGICAS2.T64",
+   "gilsoft/Magic Castle - Alternate #2.tzx",
+   "gilsoft/Magic Castle - Alternate.tzx",
+   "gilsoft/Magic Castle - Release 2.tzx"
+  ]
+ },
+ {
+  "id": 342,
+  "slug": "magic_journey_the",
+  "title": "Magic Journey, The",
+  "alts": [
+   "Magic Journey, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/10459_Magical_Journey/Solution_25193_Magical_Journey.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MAGICJOU_14119_01/MAGICJOU.T64"
+  ]
+ },
+ {
+  "id": 344,
+  "slug": "magician",
+  "title": "Magician",
+  "alts": [
+   "Magician"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/10711_Magician_The/Solution_26452_magician_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MAGICIAN_10860_02/MAGICIAN.T64"
+  ]
+ },
+ {
+  "id": 353,
+  "slug": "mansion_quest",
+  "title": "Mansion Quest",
+  "alts": [
+   "Mansion Quest"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/727_Mansion_Quest/Solution_1019_Mansion_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MANSIONQ_11249_01/MANSIONQ.T64"
+  ]
+ },
+ {
+  "id": 357,
+  "slug": "matchmaker",
+  "title": "Matchmaker",
+  "alts": [
+   "Matchmaker"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/879_Matchmaker/Solution_1207_Matchmaker.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MATCHMA3_11343_01/MATCHMA3.T64",
+   "river/Matchmaker.tzx"
+  ]
+ },
+ {
+  "id": 361,
+  "slug": "merlin",
+  "title": "Merlin",
+  "alts": [
+   "Merlin"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/731_Merlin/Solution_1025_Merlin.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MERLIN2_11247_01/MERLIN2.T64",
+   "zxdb/0010866 Merlin/Merlin - Part 1 (Michael Hunt).tzx",
+   "zxdb/0010866 Merlin/Merlin - Part 2 (Michael Hunt).tzx",
+   "zxdb/0010866 Merlin/r1/Merlin (The Guild).tzx"
+  ]
+ },
+ {
+  "id": 365,
+  "slug": "mindbender",
+  "title": "Mindbender",
+  "alts": [
+   "Mindbender"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/355_Mindbender/Solution_493_Mindbender.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MINDBEN3_22869_02/MINDBEN3.T64",
+   "gilsoft/MINDBND2.Z80",
+   "gilsoft/Mindbender - Alternate - Part 1.tzx",
+   "gilsoft/Mindbender - Alternate - Part 2.tzx",
+   "gilsoft/Mindbender - Part 1.tzx",
+   "gilsoft/Mindbender - Part 2.tzx"
+  ]
+ },
+ {
+  "id": 366,
+  "slug": "mines_of_lithiad_the",
+  "title": "Mines of Lithiad, The",
+  "alts": [
+   "Mines of Lithiad, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1220_Mines_of_Lithiad_The/Solution_1660_Mines_of_Lithiad.txt",
+   "games/solutions/casa/1220_Mines_of_Lithiad_The/Solution_9569_Mines_of_Lithiad_Jack_Lockerby.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MINESOFL_16663_01/MINESOFL.T64"
+  ]
+ },
+ {
+  "id": 367,
+  "slug": "miser_the",
+  "title": "Miser, The",
+  "alts": [
+   "Miser, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3116_Miser_The/Solution_11082_Miser.txt",
+   "games/solutions/casa/3116_Miser_The/Solution_7189_Miser.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MISER_14822_01/MISER.T64"
+  ]
+ },
+ {
+  "id": 368,
+  "slug": "mission_x",
+  "title": "Mission X",
+  "alts": [
+   "Mission X"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/3126_Mission_X/Solution_22329_planetquest_solution.txt",
+   "games/solutions/casa/3126_Mission_X/Solution_7191_Mission_X.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Walter P/MISSION.SNA",
+   "c64quill/gb64/MISSIONX_10409_01/MISSIONX.T64"
+  ]
+ },
+ {
+  "id": 370,
+  "slug": "moon_stroll",
+  "title": "Moon Stroll",
+  "alts": [
+   "Moon Stroll"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5146_Moon_Stroll/Solution_8885_Moon_Stroll_James_L_Kagey_Jr.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MOONSTRO_10341_02/MOONSTRO.T64"
+  ]
+ },
+ {
+  "id": 387,
+  "slug": "mutant",
+  "title": "Mutant",
+  "alts": [
+   "Mutant"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/869_Mutant/Solution_1195_Mutant.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MUTANTTH_10405_01/MUTANTTH.T64",
+   "river/MUTANT_1.TAP",
+   "river/Mutant (River Software).tzx"
+  ]
+ },
+ {
+  "id": 395,
+  "slug": "night_of_the_walking_dead",
+  "title": "Night of the Walking Dead",
+  "alts": [
+   "Night of the Walking Dead"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/4838_Night_of_the_Walking_Dead/Solution_8331_Night_of_the_Walking_Dead_John_Olsen.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/NIGHTOWD_05214_02/NIGHTOWD.T64"
+  ]
+ },
+ {
+  "id": 416,
+  "slug": "perils_of_darkest_africa",
+  "title": "Perils of Darkest Africa",
+  "alts": [
+   "Perils of Darkest Africa"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1441_Perils_of_Darkest_Africa/Solution_7200_Perils_of_Darkest_Africa.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/PERILSDA_10810_02/PERILSDA.T64"
+  ]
+ },
+ {
+  "id": 420,
+  "slug": "pilgrim",
+  "title": "Pilgrim",
+  "alts": [
+   "Pilgrim"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/402_Pilgrim/Solution_555_Pilgrim.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/PILGRIM_05692_02/PILGRIM.T64"
+  ]
+ },
+ {
+  "id": 423,
+  "slug": "planet_of_death",
+  "title": "Planet of Death",
+  "alts": [
+   "Last Planet, The",
+   "Planet of Death"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/405_Planet_of_Death/Solution_20674_Pain.txt",
+   "games/solutions/casa/405_Planet_of_Death/Solution_561_Planet_of_Death.txt",
+   "games/solutions/casa/405_Planet_of_Death/Solution_8065_Planet_of_Death.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://solutionarchive.com/game/id%2C405/",
+    "CASA 8227 'Lost Planet, The' is a WRONG match (Spectrum, Gareth Pitchford). CASA 405 says the extended Quilled C64 version by A.W.J. Adam was published by Real Software as The Last Planet (Nick Hardy). Solutions are files 561, 8065, 20674; maps 560, 12559, 22418"
+   ]
+  ],
+  "files": [
+   "c64quill/gb64/LASTPLAN_04289_02/LASTPLAN.T64",
+   "c64quill/gb64/PLANETD1_23698_01/PLANETD1.T64",
+   "c64quill/gb64/PLANETOD_10275_02/PLANETOD.T64"
+  ]
+ },
+ {
+  "id": 425,
+  "slug": "pre_history",
+  "title": "Pre-history",
+  "alts": [
+   "Pre-history"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/1028_Pre_history/Solution_1397_Pre_history.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/PREHISTO_22882_01/PREHISTO.T64",
+   "cpcquill/cdt_collection/Pre-History _E_/Pre-History (E).cdt",
+   "zxdb/0010896 Pre-history/Pre-history.tzx"
+  ]
+ },
+ {
+  "id": 429,
+  "slug": "prison_blues",
+  "title": "Prison Blues",
+  "alts": [
+   "Prison Blues"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1377_Prison_Blues/Solution_7202_Prison_Blues.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/PRISONBL_22881_01/PRISONBL.T64",
+   "zxdb/0010898 Prison Blues/PrisonBlues.tzx",
+   "zxdb/0010898 Prison Blues/PrisonBlues_2.tzx_PrisonBlues.tzx"
+  ]
+ },
+ {
+  "id": 438,
+  "slug": "pyramid_the",
+  "title": "Pyramid, The",
+  "alts": [
+   "Pyramid, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3296_Pyramid_The/Solution_7206_Pyramid.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Walter P/PYRAMID.SNA",
+   "c64quill/gb64/PYRAMIT2_10322_01/PYRAMIT2.T64"
+  ]
+ },
+ {
+  "id": 439,
+  "slug": "quann_tulla",
+  "title": "Quann Tulla",
+  "alts": [
+   "Quann Tulla"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/897_Quann_Tulla/Solution_1230_Quann_Tulla.txt",
+   "games/solutions/casa/897_Quann_Tulla/Solution_2247_Federation.txt",
+   "games/solutions/casa/897_Quann_Tulla/Solution_9305_Federation_Mike_White.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/8th Day/QTULLA.SNA",
+   "c64quill/gb64/QUANNTU1_14352_02/QUANNTU1.T64",
+   "c64quill/gb64/QUANNTU2_17660_01/QUANNTU2.T64"
+  ]
+ },
+ {
+  "id": 449,
+  "slug": "realm_of_darkness",
+  "title": "Realm of Darkness",
+  "alts": [
+   "Realm of Darkness"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/888_Realm_of_Darkness/Solution_11084_Realm_of_Darkness.txt",
+   "games/solutions/casa/888_Realm_of_Darkness/Solution_1220_Realm_of_Darkness.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/REALMOFD_09834_01/REALMOFD.T64",
+   "river/Realm Of Darkness.tzx"
+  ]
+ },
+ {
+  "id": 458,
+  "slug": "revenge_of_the_moon_goddess",
+  "title": "Revenge of the Moon Goddess",
+  "alts": [
+   "Revenge of the Moon Goddess"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1442_Revenge_of_the_Moon_Goddess/Solution_7212_Revenge_of_the_Moon_Goddess.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/REVMOONG_06330_02/REVMOONG.T64"
+  ]
+ },
+ {
+  "id": 462,
+  "slug": "rites_of_passage",
+  "title": "Rites of Passage",
+  "alts": [
+   "Rites of Passage"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/4999_Rites_of_Passage/Solution_8647_Rites_of_Passage_Damian_Steele.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/RITESOFP_10293_01/RITESOFP.T64"
+  ]
+ },
+ {
+  "id": 463,
+  "slug": "rj_s_ultimatum",
+  "title": "RJ's Ultimatum",
+  "alts": [
+   "RJ's Ultimatum"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3344_RJ_s_Ultimatum/Solution_7216_RJs_Ultimatum.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Rjs-ulti/RJS-ULTI.D64"
+  ]
+ },
+ {
+  "id": 473,
+  "slug": "rouge_midget_ii_return_of_th",
+  "title": "Rouge Midget II - Return of the Scarlet Shortguy",
+  "alts": [
+   "Rouge Midget II - Return of the Scarlet Shortguy"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5000_Rouge_Midget_II/Solution_19696_Rouge_Midget_II-Solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ROUGEMI2_10715_01/ROUGEMI2.D64"
+  ]
+ },
+ {
+  "id": 481,
+  "slug": "scoop",
+  "title": "Scoop",
+  "alts": [
+   "Scoop"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/3384_Scoop/Solution_7120_Scoop.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/SCOOP_06622_02/SCOOP.T64",
+   "zxdb/0010168 Scoop/Scoop - Alternate #2.tzx",
+   "zxdb/0010168 Scoop/Scoop - Alternate.tzx",
+   "zxdb/0010168 Scoop/Scoop.tzx",
+   "zxdb/0010168 Scoop/Scoop.z80"
+  ]
+ },
+ {
+  "id": 528,
+  "slug": "sweet_sixteen",
+  "title": "Sweet Sixteen",
+  "alts": [
+   "Sweet Sixteen"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/8503_Sweet_Sixteen/Solution_20815_sweet_sixteen_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/SWEET16_07692_01/SWEET16.T64"
+  ]
+ },
+ {
+  "id": 529,
+  "slug": "sword_of_the_storm_the",
+  "title": "Sword of the Storm, The",
+  "alts": [
+   "Sword of the Storm, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1064_Sword_Storm/Solution_1442_Swordstorm.txt",
+   "games/solutions/casa/1064_Sword_Storm/Solution_9316_Sword_of_the_Storm_Doug_Hyatt.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://solutionarchive.com/game/id%2C1064/",
+    "GB64 22880 author Doug Hyatt (Vaximian); CASA 1064 'Sword Storm' is a C64 game by Doug Hyatt, uploaded as Vaximian. Solutions are files 1442 and 9316, plus a map. GB64 entry also has documentation"
+   ]
+  ],
+  "files": [
+   "c64quill/gb64/SWORDOTS_22880_01/SWORDOTS.D64"
+  ]
+ },
+ {
+  "id": 534,
+  "slug": "temple_curse_the",
+  "title": "Temple Curse, The",
+  "alts": [
+   "Temple Curse, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/272_Inca_Curse/Solution_376_Inca_Curse.txt",
+   "games/solutions/casa/272_Inca_Curse/Solution_8056_Inca_Curse.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://solutionarchive.com/game/id%2C272/",
+    "CASA 272 aka 'The Temple Curse' (the Real Software Nick Hardy C64 Quill version by A.W.J. Adam). Solutions are files 376 and 8056; maps 375, 12566, 22417; hints 377. GB64 7808 says it is part 1 of the Nick Hardy trilogy"
+   ]
+  ],
+  "files": [
+   "c64quill/gb64/TEMPLECU_07808_02/TEMPLECU.T64"
+  ]
+ },
+ {
+  "id": 535,
+  "slug": "temporal",
+  "title": "Temporal",
+  "alts": [
+   "Temporal"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5071_Temporal/Solution_8776_Temporal_David_R_Moffatt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TEMPORAL_11098_01/TEMPORAL.T64"
+  ]
+ },
+ {
+  "id": 20,
+  "slug": "amulet",
+  "title": "The Amulet",
+  "alts": [
+   "The Amulet"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/906_Amulet_The/Solution_1240_Amulet.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/AMULET_07953_02/AMULET.T64",
+   "zxdb/0010722 The Amulet/The Amulet.tzx",
+   "zxdb/0010722 The Amulet/the amulet.tap"
+  ]
+ },
+ {
+  "id": 46,
+  "slug": "big_sleaze",
+  "title": "The Big Sleaze",
+  "alts": [
+   "Big Sleaze (E), The - Side B",
+   "The Big Sleaze"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/44_Big_Sleaze_The/Solution_55_Big_Sleaze.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Fergus M/SLEAZE1.SNA",
+   "48K/Fergus M/SLEAZE2.SNA",
+   "48K/Fergus M/SLEAZE3.SNA",
+   "c64quill/gb64-other/BIGSLEAZ_00753_01/BIGSLEAZ.D64",
+   "cpcquill/cdt_collection/Big Sleaze _E_, The - Side B/Big Sleaze (E), The - Side B.cdt",
+   "cpcquill/cpc_tapes/The_Big_Sleaze _UK_/The_Big_Sleaze__ENGLISH__Side_A.cdt",
+   "cpcquill/tosec_dsk/Big Sleaze, The _1987__Piranha_/Big Sleaze, The (1987)(Piranha).dsk",
+   "zx/The Big Sleaze Disk 1.z80",
+   "zx/The Big Sleaze Disk 2.z80",
+   "zx/The Big Sleaze Disk 3.z80"
+  ]
+ },
+ {
+  "id": 54,
+  "slug": "boggit",
+  "title": "The Boggit",
+  "alts": [
+   "Boggit (E), The - Part 1",
+   "The Boggit"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/52_Boggit_The/Solution_66_Boggit.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Fergus M/BOGGIT1.SNA",
+   "48K/Fergus M/BOGGIT2.SNA",
+   "48K/Fergus M/BOGGIT3.SNA",
+   "c64quill/gb64-other/BOGGIT_00931_02/BOGGIT.D64",
+   "cpcquill/cdt_collection/Boggit _E_, The - Part 1/Boggit (E), The - Part 1.cdt",
+   "cpcquill/cdt_collection/Boggit _E_, The - Part 2/Boggit (E), The - Part 2.cdt",
+   "cpcquill/cdt_collection/Boggit _E_, The - Part 3/Boggit (E), The - Part 3.cdt",
+   "cpcquill/cdt_collection/Boggit _E_, The - Side A/Boggit (E), The - Side A.cdt",
+   "cpcquill/cdt_collection/Boggit _E_, The - Side B/Boggit (E), The - Side B.cdt",
+   "cpcquill/tosec_dsk/Boggit, The _1986__CRL Group_/Boggit, The (1986)(CRL Group).dsk",
+   "zx/Boggit Disk 1.sna",
+   "zx/Boggit Disk 2.z80",
+   "zx/Boggit Disk 3.z80"
+  ]
+ },
+ {
+  "id": 71,
+  "slug": "castle",
+  "title": "The Castle",
+  "alts": [
+   "The Castle"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/626_Castle_The/Solution_885_Castle.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/CASTLETH_10163_01/CASTLETH.T64"
+  ]
+ },
+ {
+  "id": 91,
+  "slug": "colour_of_magic",
+  "title": "The Colour of Magic",
+  "alts": [
+   "Colour of Magic (E), The - Side A",
+   "The Colour of Magic"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/92_Colour_of_Magic_The/Solution_126_Colour_of_Magic.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/COLOUROF_01583_01/COLOUROF.T64",
+   "cpcquill/cdt_collection/Colour of Magic _E_, The - Side A/Colour of Magic (E), The - Side A.cdt",
+   "cpcquill/cdt_collection/Colour of Magic _E_, The - Side B/Colour of Magic (E), The - Side B.cdt",
+   "cpcquill/cpc_tapes/The_Colour_Of_Magic _UK_/The_Colour_Of_Magic__ENGLISH__Side_B.cdt",
+   "cpcquill/tosec_dsk/Colour of Magic, The _1986__Piranha_/Colour of Magic, The (1986)(Piranha).dsk",
+   "zx/The Colour of Magic Disk 1.z80",
+   "zx/The Colour of Magic Disk 3.z80",
+   "zx/The Colour of Magic Disk 4.z80",
+   "zx/The Colour of Magig Disk 2.z80"
+  ]
+ },
+ {
+  "id": 113,
+  "slug": "curse",
+  "title": "The Curse",
+  "alts": [
+   "The Curse"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/111_Curse_The/Solution_150_Curse.txt",
+   "games/solutions/casa/111_Curse_The/Solution_8668_Curse_Tom_Davies.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/CURSE2_14788_03/CURSE2.T64",
+   "gilsoft/The Curse - Alternate.tzx",
+   "gilsoft/The Curse.tzx"
+  ]
+ },
+ {
+  "id": 120,
+  "slug": "dare",
+  "title": "The Dare",
+  "alts": [
+   "The Dare"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/124_Dare_The/Solution_7070_Dare.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Thedare/THEDARE.D64"
+  ]
+ },
+ {
+  "id": 225,
+  "slug": "gerbil_riot_of_67",
+  "title": "The Gerbil Riot of '67",
+  "alts": [
+   "The Gerbil Riot of '67"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/222_Gerbil_Riot_of_67_The/Solution_300_Gerbil_Riot.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/GERBIL67_22885_01/GERBIL67.T64",
+   "cpcquill/cdt_collection/Gerbil Riot of '67 _E_, The/Gerbil Riot of '67 (E), The.cdt",
+   "guild/GERBILRI.Z80",
+   "guild/The Gerbil Riot Of '67.tzx"
+  ]
+ },
+ {
+  "id": 246,
+  "slug": "hammer_of_grimmold",
+  "title": "The Hammer of Grimmold",
+  "alts": [
+   "The Hammer of Grimmold"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_11140_Hammer_of_Grimmold.txt",
+   "games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_336_Hammer_of_Grimmold.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/HAMMEROG_11341_01/HAMMEROG.T64",
+   "river/HAMMERG2.Z80",
+   "river/The Hammer Of Grimmold.tzx"
+  ]
+ },
+ {
+  "id": 252,
+  "slug": "helm",
+  "title": "The Helm",
+  "alts": [
+   "The Helm"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/252_Helm_The/Solution_345_Helm.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/HELM_03493_01/HELM.T64",
+   "firebird/HELM.Z80",
+   "firebird/The Helm - Alternate.tzx",
+   "firebird/The Helm.tzx"
+  ]
+ },
+ {
+  "id": 281,
+  "slug": "jade_necklace",
+  "title": "The Jade Necklace",
+  "alts": [
+   "The Jade Necklace"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/289_Jade_Necklace_The/Solution_396_Jade_Necklace.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JADENECK_10384_01/JADENECK.T64",
+   "river/JADENECK.TAP"
+  ]
+ },
+ {
+  "id": 302,
+  "slug": "key_to_time",
+  "title": "The Key to Time",
+  "alts": [
+   "The Key to Time"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/2988_Key_to_Time_The/Solution_8240_Key_to_Time_Lumpsoft.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/KEYTOTIM_11728_01/KEYTOTIM.T64",
+   "zxdb/0006530 The Key to Time/The Key To Time.tzx",
+   "zxdb/0006530 The Key to Time/r1/TKTT.Z80",
+   "zxdb/0006530 The Key to Time/r1/The Key To Time (Sentient).tzx"
+  ]
+ },
+ {
+  "id": 364,
+  "slug": "million_dollar_great_jewel_h",
+  "title": "The Million Dollar Great Jewel Heist",
+  "alts": [
+   "The Million Dollar Great Jewel Heist"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/354_Million_Dollar_Great_Jewel_Heist_The/Solution_491_Million_Dollar_Heist.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/J-heist/J-HEIST.D64",
+   "zxdb/0006685 The Million Dollar Great Jewel Heist/MILLDGJH.Z80",
+   "zxdb/0006685 The Million Dollar Great Jewel Heist/The Million Dollar Great Jewel Heist.tzx"
+  ]
+ },
+ {
+  "id": 430,
+  "slug": "prisoner",
+  "title": "The Prisoner",
+  "alts": [
+   "The Prisoner"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1030_Prisoner_The/Solution_9921_Prisoner.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/PRISONRT_25615_01/PRISONRT.T64",
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0010079 The Prisoner/The Prisoner - Part 1.z80",
+   "zxdb/0010079 The Prisoner/The Prisoner - Who Is Number 1 - Alternate.tzx",
+   "zxdb/0010079 The Prisoner/The Prisoner - Who Is Number 1.tzx",
+   "zxdb/0020806 The Prisoner/The Prisoner (Carol & Paul Bradbury).tzx"
+  ]
+ },
+ {
+  "id": 503,
+  "slug": "snow_queen",
+  "title": "The Snow Queen",
+  "alts": [
+   "The Snow Queen"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1309_Snow_Queen_The/Solution_7230_Snow_Queen.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/St Brides/SQUEEN1.SNA",
+   "48K/GI Games/St Brides/SQUEEN2.SNA",
+   "c64quill/gb64-other/SNOWQUEE_06980_01/SNOWQUEE.T64"
+  ]
+ },
+ {
+  "id": 519,
+  "slug": "staff_of_power",
+  "title": "The Staff of Power",
+  "alts": [
+   "The Staff of Power"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/806_Staff_of_Power_The/Solution_1116_Staff_of_Power.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Sue M/STAFF.SNA",
+   "c64quill/gb64/STAFFOFP_10716_01/STAFFOFP.D64"
+  ]
+ },
+ {
+  "id": 541,
+  "slug": "theme_park_uk",
+  "title": "Theme Park UK",
+  "alts": [
+   "Theme Park UK"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3520_Theme_Park_U_K/Solution_22641_ThemeParkUK_solution_en_OVL.txt",
+   "games/solutions/casa/3520_Theme_Park_U_K/Solution_6937_Theme_Park_UK_Jack_Lockerby.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/THEMEPRK_22873_01/THEMEPRK.T64"
+  ]
+ },
+ {
+  "id": 549,
+  "slug": "time_thief",
+  "title": "Time Thief",
+  "alts": [
+   "Time Thief"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/546_Time_Thief/Solution_8273_Time_Thief_Don_Macleod.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TIMETHIE_07963_01/TIMETHIE.D64"
+  ]
+ },
+ {
+  "id": 553,
+  "slug": "total_reality_delusion",
+  "title": "Total Reality Delusion",
+  "alts": [
+   "TRD - Total Reality Delusion",
+   "Total Reality Delusion"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1379_Total_Reality_Delusion/Solution_6927_Total_Reality_Delusion_Simon_Avery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TRD_22878_01/TRD.T64",
+   "guild/Total Reality Delusion.tzx"
+  ]
+ },
+ {
+  "id": 560,
+  "slug": "treasure_island",
+  "title": "Treasure Island",
+  "alts": [
+   "Treasure Island"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5002_Treasure_Island/Solution_8767_Treasure_Island_Dean_Hodgson.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TREASUR6_22518_01/TREASUR6.D64"
+  ]
+ },
+ {
+  "id": 565,
+  "slug": "trouble_at_bridgton",
+  "title": "Trouble at Bridgton",
+  "alts": [
+   "Trouble at Bridgton"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/559_Trouble_at_Bridgeton/Solution_793_Trouble_Bridgeton.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Bridgton/BRIDGTON.D64"
+  ]
+ },
+ {
+  "id": 568,
+  "slug": "twilight_zone",
+  "title": "Twilight Zone",
+  "alts": [
+   "Twilight Zone"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/563_Twilight_Zone/Solution_799_Twilight_Zone.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TWILZON2_11890_01/TWILZON2.T64"
+  ]
+ },
+ {
+  "id": 582,
+  "slug": "werner_s_quest",
+  "title": "Werner's Quest",
+  "alts": [
+   "Werner's Quest"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/691_Werner_s_Quest/Solution_971_Werners_Quest.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WERNERSQ_16983_01/WERNERSQ.D64",
+   "zxdb/0007178 Werner_s Quest/wq.TZX",
+   "zxdb/0007178 Werner_s Quest/wq.tap"
+  ]
+ },
+ {
+  "id": 583,
+  "slug": "west",
+  "title": "West",
+  "alts": [
+   "West"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5072_West/Solution_8777_West_David_R_Moffatt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WEST2_10604_01/WEST2.T64"
+  ]
+ },
+ {
+  "id": 584,
+  "slug": "westbury_mystery",
+  "title": "Westbury Mystery",
+  "alts": [
+   "Westbury Mystery"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/584_Westbury_Mystery/Solution_6917_Westbury_Mystery_Dorothy_Millard.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Westbury/WESTBURY.D64",
+   "c64quill/gb64/WESTBURY_08549_01/WESTBURY.D64"
+  ]
+ },
+ {
+  "id": 587,
+  "slug": "who_done_it",
+  "title": "Who Done It?",
+  "alts": [
+   "Who Done It?"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5053_Who_Done_It/Solution_8778_Who_Done_It_Sameen_Ullah.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WHODONEI_10852_01/WHODONEI.T64"
+  ]
+ },
+ {
+  "id": 589,
+  "slug": "witch_hunt",
+  "title": "Witch Hunt",
+  "alts": [
+   "Witch Hunt"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1085_Witch_Hunt/Solution_1471_Witch_Hunt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WITCH_08633_01/WITCH.T64",
+   "river/Witch Hunt - Quilled Version.tzx",
+   "river/Witch Hunt.tzx"
+  ]
+ },
+ {
+  "id": 595,
+  "slug": "wolfman",
+  "title": "Wolfman",
+  "alts": [
+   "Wolfman"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/599_Wolfman/Solution_851_Wolfman.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WOLFMAN_08677_01/WOLFMAN.D64",
+   "crl/WOLFMAN.TAP",
+   "crl/Wolfman - Alternate - Side 1.tzx",
+   "crl/Wolfman - Alternate - Side 2.tzx",
+   "crl/Wolfman - Side 1.tzx",
+   "crl/Wolfman - Side 2.tzx"
+  ]
+ },
+ {
+  "id": 600,
+  "slug": "yellow_peril",
+  "title": "Yellow Peril",
+  "alts": [
+   "Yellow Peril"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/604_Yellow_Peril/Solution_857_Yellow_Peril.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Ye-peril/YE-PERIL.D64",
+   "c64quill/gb64/YELLOWPE_08817_01/YELLOWPE.T64"
+  ]
+ },
+ {
+  "id": 601,
+  "slug": "yukon",
+  "title": "Yukon",
+  "alts": [
+   "Yukon"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/605_Yukon/Solution_15198_Yukon.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/YUKON1_08830_01/YUKON1.T64"
+  ]
+ },
+ {
+  "id": 345,
+  "slug": "magician_s_apprentice",
+  "title": "A Magician's Apprentice",
+  "alts": [
+   "A Magician's Apprentice"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/343_Magician_s_Apprentice_A/Solution_475_Magicians_Apprentice.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/A_Magician_s_Apprentice _Release_WOW_SOFTWARE_ _UK_/A_Magician_s_Apprentice__(Release_WOW_SOFTWARE)__ENGLISH.cdt",
+   "cpcquill/cpc_tapes/A_Magician_s_Apprentice _UK_/A_Magician_s_Apprentice__ENGLISH.cdt",
+   "zxdb/0006634 A Magician_s Apprentice/APPRENTI.Z80",
+   "zxdb/0006634 A Magician_s Apprentice/r1/A Magicians Apprentice (Adventure Probe).tzx"
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "adult_two",
+  "title": "Adult Two (1990)(Simon Avery)",
+  "alts": [
+   "Adult Two (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1211_Adult_2/Solution_1646_Adult_2.txt",
+   "games/solutions/casa/1211_Adult_2/Solution_9488_Adult_II_Simon_Avery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Adult_Two _UK_/Adult_Two__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Adult Two _1990__Simon Avery_/Adult Two (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 16,
+  "slug": "alien_planet",
+  "title": "Alien Planet",
+  "alts": [
+   "Alien Planet"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/2474_Alien_Planet/Solution_6892_Alien_Planet.txt",
+   "games/solutions/casa/2474_Alien_Planet/Solution_8050_Alien_Planet.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Alien_Planet _UK_/Alien_Planet.cdt",
+   "cpcquill/tosec_dsk/Alien Planet _1990__The Guild__GB_/Alien Planet (1990)(The Guild)(GB).dsk",
+   "zxdb/0010720 Alien Planet/AlienPlanet.tzx"
+  ]
+ },
+ {
+  "id": 56,
+  "slug": "border_harrier",
+  "title": "Border Harrier",
+  "alts": [
+   "Border Harrier"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/917_Border_Harrier/Solution_1255_Border_Harrier.txt",
+   "games/solutions/casa/917_Border_Harrier/Solution_8035_Border_Harrier.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Border_Harrier _UK_/Border_Harrier__ENGLISH.cdt",
+   "zxdb/0015123 Border Harrier/BORDERHA.TAP",
+   "zxdb/0015123 Border Harrier/Border Harrier.tzx"
+  ]
+ },
+ {
+  "id": 57,
+  "slug": "bored_of_the_rings",
+  "title": "Bored of the Rings",
+  "alts": [
+   "Bored of the Rings"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/56_Bored_of_the_Rings/Solution_72_Bored_of_the_Rings.txt"
+  ],
+  "other_refs": [
+   "MicroHobby 1989-3 p56; Sinclair User 1988-1 p74; Sinclair User 1988-2 p85; ZX Magaz\u00edn 2002-1 p14"
+  ],
+  "files": [
+   "48K/Fergus M/BORED1.SNA",
+   "48K/Fergus M/BORED2.SNA",
+   "48K/Fergus M/BORED3.SNA",
+   "cpcquill/cdt_collection/Bored of the Rings _E_ - Side A/Bored of the Rings (E) - Side A.cdt",
+   "cpcquill/cdt_collection/Bored of the Rings _E_ - Side B/Bored of the Rings (E) - Side B.cdt",
+   "cpcquill/tosec_dsk/Bored of the Rings _1985__Silversoft_/Bored of the Rings (1985)(Silversoft).dsk",
+   "zx/Bored of the Rings Disk 1.sna",
+   "zx/Bored of the Rings Disk 2.sna",
+   "zx/Bored of the Rings Disk 3.sna",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings (Delta 4) - Side A.tap",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings (Delta 4) - Side B.tap",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 1 - Side 1.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 1 - Side 2.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 2 - Side 1.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 2 - Side A.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 2 - Side B.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 3 - Side A.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 3 - Side B.tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (CRL).tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (Silversoft).tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side B (CRL).tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side B (Silversoft).tzx",
+   "zxdb/0006036 Bored of the Rings/r3/Bored Of The Rings - Side 1 (GI Games).tzx",
+   "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings - Side 1 (Zenobi).tzx",
+   "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings.dsk"
+  ]
+ },
+ {
+  "id": 58,
+  "slug": "boredom",
+  "title": "Boredom (1990)(Simon Avery)",
+  "alts": [
+   "Boredom (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1371_Boredom/Solution_7006_Boredom_Simon_Avery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Boredom _1990__Simon Avery_/Boredom (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 69,
+  "slug": "can_i_cheat_the_death",
+  "title": "Can I Cheat the Death (1990)(Simon Avery)",
+  "alts": [
+   "Can I Cheat the Death (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1210_Can_I_Cheat_Death/Solution_1644_Adult_1.txt",
+   "games/solutions/casa/1210_Can_I_Cheat_Death/Solution_22090_Can_I_Cheat_Death.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Adult_One _UK_/Adult_One__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Can I Cheat the Death _1990__Simon Avery_/Can I Cheat the Death (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 81,
+  "slug": "caves_of_darkness",
+  "title": "Caves of Darkness (1991)(Emma Kingsmill)",
+  "alts": [
+   "Caves of Darkness (1991)(Emma Kingsmill)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1229_Caves_of_Darkness/Solution_1669_Caves_of_Darkness.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Caves_of_Darkness _UK_/Caves_of_Darkness__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Caves of Darkness _1991__Emma Kingsmill_/Caves of Darkness (1991)(Emma Kingsmill).dsk"
+  ]
+ },
+ {
+  "id": 153,
+  "slug": "doomlords",
+  "title": "Doomlords (1988)(Simon Avery)",
+  "alts": [
+   "Doomlords (1988)(Simon Avery)",
+   "Robot-PD 16101 (19xx)(Robot-PD)(Disk 1 of 2)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/149_Doomlords/Solution_198_Doomlords.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec2012/Robot-PD 16101 _19xx__Robot-PD__Disk 1 of 2_/Robot-PD 16101 (19xx)(Robot-PD)(Disk 1 of 2).dsk",
+   "cpcquill/tosec2012/Robot-PD 16101 _19xx__Robot-PD__Disk 2 of 2_/Robot-PD 16101 (19xx)(Robot-PD)(Disk 2 of 2).dsk",
+   "cpcquill/tosec_dsk/Doomlords _1988__Simon Avery_/Doomlords (1988)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 206,
+  "slug": "firestone_the",
+  "title": "Firestone, The (1990)(Simon Avery)(PD)",
+  "alts": [
+   "Firestone, The (1990)(Simon Avery)(PD)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/204_Firestone_The/Solution_278_Firestone.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Firestone, The _1990__Simon Avery__PD_/Firestone, The (1990)(Simon Avery)(PD).dsk"
+  ]
+ },
+ {
+  "id": 209,
+  "slug": "flook",
+  "title": "Flook (E)",
+  "alts": [
+   "Flook (E)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/4908_Flook/Solution_8409_Flook.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Flook _E_/Flook (E).cdt"
+  ]
+ },
+ {
+  "id": 218,
+  "slug": "frankie_crashed_on_jupiter",
+  "title": "Frankie Crashed on Jupiter (1985)(Kingsoft)",
+  "alts": [
+   "Frankie Crashed on Jupiter (1985)(Kingsoft)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/217_Frankie_Crashed_on_Jupiter/Solution_294_Frankie_Crashed_on_Jupiter.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Frankie Crashed on Jupiter _1985__Kingsoft_/Frankie Crashed on Jupiter (1985)(Kingsoft).dsk"
+  ]
+ },
+ {
+  "id": 223,
+  "slug": "galaxias",
+  "title": "Galaxias",
+  "alts": [
+   "Galaxias"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/628_Galaxias/Solution_887_Galaxias.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Galaxias _1986__Global Software_/Galaxias (1986)(Global Software).dsk",
+   "firebird/GALAXIAS.TAP",
+   "firebird/GALAXIAS.TZX",
+   "zx/Galaxias.z80"
+  ]
+ },
+ {
+  "id": 275,
+  "slug": "island_of_chaos",
+  "title": "Island of Chaos",
+  "alts": [
+   "Island of Chaos"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/830_Island_of_Chaos/Solution_1143_Island_of_Chaos.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Island of Chaos _1990__The Guild__GB_/Island of Chaos (1990)(The Guild)(GB).dsk",
+   "guild/Island Of Chaos.tzx"
+  ]
+ },
+ {
+  "id": 328,
+  "slug": "lords_of_magic",
+  "title": "Lords of Magic",
+  "alts": [
+   "Lords of Magic"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/997_Lords_of_Magic/Solution_7153_Lords_of_Magic.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Lords_of_Magic _UK_/Lords_of_Magic__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Lords of Magic _1989__The Guild__GB_/Lords of Magic (1989)(The Guild)(GB).dsk",
+   "guild/Lords Of Magic - Alternate.tzx",
+   "guild/Lords Of Magic.tzx"
+  ]
+ },
+ {
+  "id": 384,
+  "slug": "murder_off_miami",
+  "title": "Murder Off Miami",
+  "alts": [
+   "Murder Off Miami"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/369_Murder_Off_Miami/Solution_7196_Murder_Off_Miami.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Murder_Off_Miami _UK_/Murder_Off_Miami__ENGLISH__Side_A.cdt",
+   "cpcquill/cpc_tapes/Murder_Off_Miami _UK_/Murder_Off_Miami__ENGLISH__Side_B.cdt",
+   "cpcquill/tosec_dsk/Murder Off Miami _1986__CRL Group_/Murder Off Miami (1986)(CRL Group).dsk",
+   "crl/Murder Off Miami - Alternate - Side 1.tzx",
+   "crl/Murder Off Miami - Alternate - Side 2.tzx",
+   "crl/Murder Off Miami - Side 1.tzx",
+   "crl/Murder Off Miami - Side 2.tzx"
+  ]
+ },
+ {
+  "id": 404,
+  "slug": "operation_colossus",
+  "title": "Operation Colossus",
+  "alts": [
+   "Compilation-CPC Computing 10 (UK)",
+   "Operation Colossus"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/3198_Operation_Colossus/Solution_8294_Colossus_Adventure.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Compilation-CPC_Computing_10 _UK_/Compilation-CPC_Computing_10__ENGLISH__Side_B.cdt",
+   "zxdb/0006761 Operation Colossus/OPERATCO.TAP",
+   "zxdb/0006761 Operation Colossus/Operation Colossus - Alternate #2.tzx",
+   "zxdb/0006761 Operation Colossus/Operation Colossus - Alternate.tzx",
+   "zxdb/0006761 Operation Colossus/Operation Colossus.tzx"
+  ]
+ },
+ {
+  "id": 407,
+  "slug": "orb_quest",
+  "title": "Orb Quest (UK)",
+  "alts": [
+   "Orb Quest (UK)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1019_Orb_Quest/Solution_1384_Orb_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Orb_Quest _UK_/Orb_Quest__ENGLISH.cdt"
+  ]
+ },
+ {
+  "id": 432,
+  "slug": "project_x_the_micro_man",
+  "title": "Project-X: The Micro Man",
+  "alts": [
+   "Project-X - The Microman (1986)(Global Software)",
+   "Project-X: The Micro Man"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/662_Project_X_The_Micro_Man/Solution_930_Project_X.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Fourmost Adventures _E_ - Side B/Fourmost Adventures (E) - Side B.cdt",
+   "cpcquill/cpc_tapes/Project-X_The_Microman _UK_/Project-X_The_Microman.cdt",
+   "cpcquill/tosec_dsk/Project-X - The Microman _1986__Global Software_/Project-X - The Microman (1986)(Global Software).dsk",
+   "zxdb/0006828 Project-X_ The Micro Man/PROJECTX.TAP",
+   "zxdb/0006828 Project-X_ The Micro Man/The Microman - Alternate.tzx",
+   "zxdb/0006828 Project-X_ The Micro Man/The Microman Master Tape.tzx",
+   "zxdb/0006828 Project-X_ The Micro Man/The Microman.tzx"
+  ]
+ },
+ {
+  "id": 435,
+  "slug": "proteus",
+  "title": "Proteus (G)",
+  "alts": [
+   "Proteus (G)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/3285_Proteus/Solution_11746_Proteus.txt",
+   "games/solutions/casa/3285_Proteus/Solution_27282_J-_-K_-_SIN-Loesung-007_-_Proteus.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Proteus _G_/Proteus (G).cdt",
+   "cpcquill/cpc_tapes/Proteus-Das_Hacker-Adventure _GER_/Proteus__GERMAN__Side_A-Amstrad.cdt"
+  ]
+ },
+ {
+  "id": 457,
+  "slug": "revenge_of_chaos",
+  "title": "Revenge of Chaos",
+  "alts": [
+   "Revenge of Chaos"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/1253_Revenge_of_Chaos/Solution_1705_Revenge_of_Chaos.txt",
+   "games/solutions/casa/1253_Revenge_of_Chaos/Solution_9532_Revenge_of_Chaos_Tony_Kingsmill.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Revenge of Chaos _1990__The Guild__GB_/Revenge of Chaos (1990)(The Guild)(GB).dsk",
+   "guild/Revenge Of Chaos.tzx"
+  ]
+ },
+ {
+  "id": 464,
+  "slug": "robin_of_sherlock",
+  "title": "Robin of Sherlock",
+  "alts": [
+   "Robin of Sherlock"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/450_Robin_of_Sherlock/Solution_10686_Robin_of_Sherlock"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Fergus M/ROBIN1.SNA",
+   "48K/Fergus M/ROBIN2.SNA",
+   "48K/Fergus M/ROBIN3.SNA",
+   "cpcquill/cdt_collection/Robin of Sherlock _E_ - Side A/Robin of Sherlock (E) - Side A.cdt",
+   "cpcquill/cdt_collection/Robin of Sherlock _E_ - Side B/Robin of Sherlock (E) - Side B.cdt",
+   "zx/Robin of Sherlock Disk 1.z80",
+   "zx/Robin of Sherlock Disk 2.z80",
+   "zx/Robin of Sherlock Disk 3.z80"
+  ]
+ },
+ {
+  "id": 471,
+  "slug": "roog",
+  "title": "Roog (1990)(Simon Avery)",
+  "alts": [
+   "Roog (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/753_Roog/Solution_1053_Roog.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Roog _UK_/Roog__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Roog _1990__Simon Avery_/Roog (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 485,
+  "slug": "seabase_delta",
+  "title": "Seabase Delta",
+  "alts": [
+   "Seabase Delta",
+   "Subsunk II - Seabase Delta (1985)(Firebird Software)"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/468_Seabase_Delta/Solution_656_Seabase_Delta.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Seabase Delta _E_/Seabase Delta (E).cdt",
+   "cpcquill/cpc_tapes/Compilation-Action_Pack _UK_/Compilation-Action_Pack__ENGLISH__Side_B.cdt",
+   "cpcquill/cpc_tapes/Seabase_Delta _UK_/Seabase_Delta__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Subsunk II - Seabase Delta _1985__Firebird Software_/Subsunk II - Seabase Delta (1985)(Firebird Software).dsk",
+   "firebird/SEABASE.TAP",
+   "firebird/Seabase Delta - Alternate #2.tzx",
+   "firebird/Seabase Delta - Alternate.tzx",
+   "firebird/Seabase Delta.tzx"
+  ]
+ },
+ {
+  "id": 489,
+  "slug": "secrets_of_ur_the",
+  "title": "Secrets of Ur, The (19xx)(Bill Clews)",
+  "alts": [
+   "Robot-PD 16104 (19xx)(Robot-PD)(Disk 1 of 2)",
+   "Secrets of Ur, The (19xx)(Bill Clews)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1305_Secrets_of_Ur_The/Solution_1775_Secrets_of_Ur.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/The_Secrets_of_Ur _UK_/The_Secrets_of_Ur__ENGLISH.cdt",
+   "cpcquill/tosec2012/Robot-PD 16104 _19xx__Robot-PD__Disk 1 of 2_/Robot-PD 16104 (19xx)(Robot-PD)(Disk 1 of 2).dsk",
+   "cpcquill/tosec_dsk/Secrets of Ur, The _19xx__Bill Clews_/Secrets of Ur, The (19xx)(Bill Clews).dsk"
+  ]
+ },
+ {
+  "id": 493,
+  "slug": "seven_lost_gnomes",
+  "title": "Seven Lost Gnomes (UK)",
+  "alts": [
+   "Seven Lost Gnomes (UK)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1054_Seven_Lost_Gnomes/Solution_1430_Seven_Lost_Gnomes.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Seven_Lost_Gnomes _UK_/Seven_Lost_Gnomes__ENGLISH.cdt"
+  ]
+ },
+ {
+  "id": 512,
+  "slug": "spaced_out",
+  "title": "Spaced-Out (1990)(Simon Avery)(PD)",
+  "alts": [
+   "Robot-PD 10002 (19xx)(Robot-PD)(Disk 1 of 2)",
+   "Spaced-Out (1990)(Simon Avery)(PD)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1375_Spaced_Out/Solution_9136_Spaced_Out.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Spaced-Out _UK_/Space-out__ENGLISH.cdt",
+   "cpcquill/tosec2012/Robot-PD 10002 _19xx__Robot-PD__Disk 1 of 2_/Robot-PD 10002 (19xx)(Robot-PD)(Disk 1 of 2).dsk",
+   "cpcquill/tosec_dsk/Spaced-Out _1990__Simon Avery__PD_/Spaced-Out (1990)(Simon Avery)(PD).dsk"
+  ]
+ },
+ {
+  "id": 530,
+  "slug": "talisman_of_lost_souls",
+  "title": "Talisman of Lost Souls",
+  "alts": [
+   "Talisman of Lost Souls"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/701_Talisman_of_Lost_Souls/Solution_985_Talisman_Souls.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Talisman of Lost Souls _1991__The Guild__GB_/Talisman of Lost Souls (1991)(The Guild)(GB).dsk",
+   "guild/Talisman Of Lost Souls - Alternate.tzx",
+   "guild/Talisman Of Lost Souls.tzx"
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "adventures_of_zebedee_gonig",
+  "title": "The Adventures of Zebedee Gonig (UK)",
+  "alts": [
+   "The Adventures of Zebedee Gonig (UK)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1212_Adventures_of_Zebedee_Gonig_The/Solution_1648_Adventures_of_Zebedee_Gonig.txt",
+   "games/solutions/casa/1212_Adventures_of_Zebedee_Gonig_The/Solution_1980_Adventures_of_Zebedee_Gonig_sol2.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/The_Adventures_of_Zebedee_Gonig _UK_/The_Adventures_Of_Zebedee_Gonig__ENGLISH.cdt"
+  ]
+ },
+ {
+  "id": 70,
+  "slug": "case_of_the_obscene_mural",
+  "title": "The Case of the Obscene Mural",
+  "alts": [
+   "The Case of the Obscene Mural"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/367_Case_of_the_Obscene_Mural_The/Solution_2095_Case_of_the_Obscene_Mural_sol2.txt",
+   "games/solutions/casa/367_Case_of_the_Obscene_Mural_The/Solution_510_Case_of_the_Obscene_Mural.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Fourmost Adventures _E_ - Side A/Fourmost Adventures (E) - Side A.cdt",
+   "cpcquill/tosec_dsk/Case of the Obscene Mural, The _1986__Encief Routines_/Case of the Obscene Mural, The (1986)(Encief Routines).dsk",
+   "zxdb/0006062 The Case of the Obscene Mural/OBSMURAL.TAP",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural - Alternate #2.tzx",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural - Alternate #3.tzx",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural - Alternate.tzx",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural.tzx"
+  ]
+ },
+ {
+  "id": 260,
+  "slug": "hollow",
+  "title": "The Hollow",
+  "alts": [
+   "The Hollow"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/260_Hollow_The/Solution_358_Hollow.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/The_Hollow _UK_/The_Hollow__ENGLISH__Side_A-Graphics_version.cdt",
+   "cpcquill/cpc_tapes/The_Hollow _UK_/The_Hollow__ENGLISH__Side_B-Text_version.cdt",
+   "gilsoft/HOLLOW.Z80",
+   "gilsoft/The Hollow - Graphic Version - Alternate.tzx",
+   "gilsoft/The Hollow - Graphic Version.tzx",
+   "gilsoft/The Hollow - Text Version - Alternate.tzx",
+   "gilsoft/The Hollow - Text Version.tzx"
+  ]
+ },
+ {
+  "id": 573,
+  "slug": "very_big_cave_adventure",
+  "title": "The Very Big Cave Adventure",
+  "alts": [
+   "The Very Big Cave Adventure",
+   "Very Big Cave Adventure (E), The - Side A"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/575_Very_Big_Cave_Adventure_The/Solution_817_Very_Big_Cave_Adventure.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/St Brides/CAVES1.SNA",
+   "48K/GI Games/St Brides/CAVES2.SNA",
+   "cpcquill/cdt_collection/Very Big Cave Adventure _E_, The - Side A/Very Big Cave Adventure (E), The - Side A.cdt",
+   "cpcquill/cdt_collection/Very Big Cave Adventure _E_, The - Side B/Very Big Cave Adventure (E), The - Side B.cdt",
+   "cpcquill/cpc_tapes/The_Very_Big_Cave_Adventure _UK_/The_Very_Big_Cave_Adventure__ENGLISH__Side_A-Caves_1.cdt",
+   "cpcquill/cpc_tapes/The_Very_Big_Cave_Adventure _UK_/The_Very_Big_Cave_Adventure__ENGLISH__Side_B-Caves_2-Moron_s_Quest.cdt",
+   "cpcquill/tosec_dsk/Very Big Cave Adventure, The _1986__CRL Group_/Very Big Cave Adventure, The (1986)(CRL Group).dsk",
+   "zx/Very Big Cave Disk 1.z80",
+   "zx/Very Big Cave Disk 2.z80"
+  ]
+ },
+ {
+  "id": 551,
+  "slug": "tizpan_lord_of_the_jungle",
+  "title": "Tizpan, Lord of the Jungle",
+  "alts": [
+   "Tizpan - Saviour of the Jungle (1990)(Simon Avery)",
+   "Tizpan, Lord of the Jungle"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/3542_Tizpan_Lord_of_the_Jungle/Solution_6929_Tizpan_Simon_Avery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Tizpan - Saviour of the Jungle _1990__Simon Avery_/Tizpan - Saviour of the Jungle (1990)(Simon Avery).dsk",
+   "zxdb/0010942 Tizpan_ Lord of the Jungle/TIZPAN.TZX",
+   "zxdb/0010942 Tizpan_ Lord of the Jungle/r1/Tizpan (The Guild).tzx"
+  ]
+ },
+ {
+  "id": 581,
+  "slug": "welladay",
+  "title": "Welladay (1990)(Simon Avery)",
+  "alts": [
+   "Welladay (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/583_Welladay/Solution_829_Welladay.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Welladay _UK_/Welladay__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Welladay _1990__Simon Avery_/Welladay (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 25,
+  "slug": "antropos_homo_sapiens",
+  "title": "Antropos: Homo Sapiens",
+  "alts": [
+   "Antropos: Homo Sapiens"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking11_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking11.pdf/page/n5/mode/1up",
+    "Viking n.11, solutions of Viking n.10"
+   ]
+  ],
+  "files": [
+   "zxdb/0027182 Antropos_ Homo Sapiens/Antropos-HomoSapiens.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.11, solutions of Viking n.10. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 28,
+  "slug": "argon_l_orrore_di_providence",
+  "title": "Argon: L'Orrore di Providence",
+  "alts": [
+   "Argon: L'Orrore di Providence"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking11_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking11.pdf/page/n5/mode/1up",
+    "Viking n.11, solutions of Viking n.10"
+   ]
+  ],
+  "files": [
+   "zxdb/0027181 Argon_ L_Orrore di Providence/Argon-LOrroreDiProvidence.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.11, solutions of Viking n.10. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 88,
+  "slug": "clive_sullivan_libertador",
+  "title": "Clive Sullivan: Libertador",
+  "alts": [
+   "Clive Sullivan: Libertador"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking08.pdf/page/n5/mode/1up",
+    "Viking n.8, solutions of Viking n.7"
+   ]
+  ],
+  "files": [
+   "zxdb/0027166 Clive Sullivan_ Libertador/Libertador.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.8, solutions of Viking n.7. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 139,
+  "slug": "dick_ironside_atacco_al_bunk",
+  "title": "Dick Ironside: Atacco al Bunker",
+  "alts": [
+   "Dick Ironside: Atacco al Bunker"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking03_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking03.pdf/page/n16/mode/1up",
+    "Viking n.3, 'Soluzioni dei giochi pubblicati su Viking n.2'; OCR: https://archive.org/download/Viking-Adventures/Viking03_djvu.txt"
+   ]
+  ],
+  "files": [
+   "zxdb/0027106 Dick Ironside_ Atacco al Bunker/DickIronside-AtaccoAlBunker.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.3, 'Soluzioni dei giochi pubblicati su Viking n.2'; OCR: https://archive.org/download/Viking-Adventures/Viking03_djvu.txt. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 140,
+  "slug": "dick_ironside_bronx",
+  "title": "Dick Ironside: Bronx",
+  "alts": [
+   "Dick Ironside: Bronx"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking05_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking05.pdf/page/n16/mode/1up",
+    "Viking n.5, solutions of Viking n.4"
+   ]
+  ],
+  "files": [
+   "zxdb/0027172 Dick Ironside_ Bronx/DickIronside-Bronx.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.5, solutions of Viking n.4. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 141,
+  "slug": "dick_ironside_bronx_ii_la_mi",
+  "title": "Dick Ironside: Bronx II: La Minaccia",
+  "alts": [
+   "Dick Ironside: Bronx II: La Minaccia"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking11_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking11.pdf/page/n5/mode/1up",
+    "Viking n.11, solutions of Viking n.10"
+   ]
+  ],
+  "files": [
+   "zxdb/0027183 Dick Ironside_ Bronx II_ La Minaccia/DickIronside-BronxII-LaMinaccia.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.11, solutions of Viking n.10. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 142,
+  "slug": "dick_ironside_progetto_atlan",
+  "title": "Dick Ironside: Progetto Atlantide",
+  "alts": [
+   "Dick Ironside: Progetto Atlantide"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking07.pdf/page/n6/mode/1up",
+    "Viking n.7, solutions of Viking n.6"
+   ]
+  ],
+  "files": [
+   "zxdb/0027115 Dick Ironside_ Progetto Atlantide/ProgettoAltantide.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.7, solutions of Viking n.6. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 145,
+  "slug": "diosa_de_cozumel",
+  "title": "Diosa de Cozumel",
+  "alts": [
+   "Diosa de Cozumel"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/Diosa-de-Cozumel-sol-zx.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://solutionarchive.com/file/id%2C24074/",
+    "CASA 2142 for the AD version: solutions (PC, Spectrum) and map by boldir (files 24073-24075). The 1987 Samusoft game is described on a Spectrum Computing forum thread as an early pre-DAAD version, so it may differ"
+   ]
+  ],
+  "files": [
+   "zxdb/0028015 Diosa de Cozumel/DiosaDeCozumel.tap",
+   "zxdb/0028015 Diosa de Cozumel/DiosaDeCozumel.tzx"
+  ],
+  "sol_notes": [
+   "CASA 2142 for the AD version: solutions (PC, Spectrum) and map by boldir (files 24073-24075). The 1987 Samusoft game is described on a Spectrum Computing forum thread as an early pre-DAAD version, so it may differ"
+  ]
+ },
+ {
+  "id": 156,
+  "slug": "douglas_perkins_ghost_city",
+  "title": "Douglas Perkins: Ghost City",
+  "alts": [
+   "Douglas Perkins: Ghost City"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking04_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking04.pdf/page/n16/mode/1up",
+    "Viking n.4, solutions of Viking n.3"
+   ]
+  ],
+  "files": [
+   "zxdb/0027109 Douglas Perkins_ Ghost City/GhostCity.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.4, solutions of Viking n.3. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 169,
+  "slug": "e_t_in_action_parte_1_la_fug",
+  "title": "E.T. in Action Parte 1: La Fuga",
+  "alts": [
+   "E.T. in Action Parte 1: La Fuga"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-2.pdf/page/n30/mode/1up",
+    "Epic 3000 n.2, 'Le soluzioni degli adventures del 1\u00b0 numero'; OCR: https://archive.org/download/Epic3000/Epic3000-2_djvu.txt"
+   ]
+  ],
+  "files": [
+   "zxdb/0027351 E.T. in Action Parte 1_ La Fuga/ETInAction1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n30: Epic 3000 n.2, 'Le soluzioni degli adventures del 1\u00b0 numero'; OCR: https://archive.org/download/Epic3000/Epic3000-2_djvu.txt. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 170,
+  "slug": "e_t_in_action_parte_2_l_astr",
+  "title": "E.T. in Action Parte 2: L'Astronave",
+  "alts": [
+   "E.T. in Action Parte 2: L'Astronave"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-3_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-3.pdf/page/n22/mode/1up",
+    "Epic 3000 n.3, solutions of issue 2"
+   ]
+  ],
+  "files": [
+   "zxdb/0027354 E.T. in Action Parte 2_ L_Astronave/ETInAction2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.3, solutions of issue 2. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 192,
+  "slug": "eurorun",
+  "title": "Eurorun",
+  "alts": [
+   "Eurorun"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/tipshop_eurorun.html"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://www.the-tipshop.co.uk/cgi-bin/info.pl?wosid=0021828",
+    "Tipshop complete solution in Slovenian ('RESITEV: EURORUN')"
+   ],
+   [
+    "map",
+    "https://spectrumcomputing.co.uk/pub/sinclair/games-maps/e/Eurorun.jpg",
+    "Map by Ervin Kostelec, updated by Uros Sajko"
+   ]
+  ],
+  "files": [
+   "zxdb/0021828 Eurorun/Eurorun.tzx"
+  ],
+  "sol_notes": [
+   "Tipshop page, the solution is Slovenian."
+  ]
+ },
+ {
+  "id": 200,
+  "slug": "fantasy_parte_1_l_incantesim",
+  "title": "Fantasy Parte 1: L'Incantesimo",
+  "alts": [
+   "Fantasy Parte 1: L'Incantesimo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-4.pdf/page/n22/mode/1up",
+    "Epic 3000 n.4, 'FANTASY (La Rosa Scarlatta) - Parte 1'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027358 Fantasy Parte 1_ L_Incantesimo/Fantasy1.z80",
+   "zxdb/0027358 Fantasy Parte 1_ L_Incantesimo/FantasyParte1-LIncantesimo.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.4, 'FANTASY (La Rosa Scarlatta) - Parte 1'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 201,
+  "slug": "fantasy_parte_2_la_valle_mys",
+  "title": "Fantasy Parte 2: La Valle Mysteriosa",
+  "alts": [
+   "Fantasy Parte 2: La Valle Mysteriosa"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-5.pdf/page/n22/mode/1up",
+    "Epic 3000 n.5, 'FANTASY (La Rosa Scarlatta (II))'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027361 Fantasy Parte 2_ La Valle Mysteriosa/Fantasy2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.5, 'FANTASY (La Rosa Scarlatta (II))'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 249,
+  "slug": "harry_l_hippy_easy_rider",
+  "title": "Harry l'Hippy: Easy Rider",
+  "alts": [
+   "Harry l'Hippy: Easy Rider"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking06.pdf/page/n6/mode/1up",
+    "Viking n.6, solutions of Viking n.5"
+   ]
+  ],
+  "files": [
+   "zxdb/0027176 Harry l_Hippy_ Easy Rider/HarryLHippy-EasyRider.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.6, solutions of Viking n.5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 250,
+  "slug": "harry_o_hara_spectral_house",
+  "title": "Harry O'Hara: Spectral House",
+  "alts": [
+   "Harry O'Hara: Spectral House"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking09_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking09.pdf/page/n5/mode/1up",
+    "Viking n.9, solutions of Viking n.8"
+   ]
+  ],
+  "files": [
+   "zxdb/0027169 Harry O_Hara_ Spectral House/SpectralHouse.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.9, solutions of Viking n.8. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 255,
+  "slug": "hero_parte_1_il_superstite",
+  "title": "Hero Parte 1: Il Superstite",
+  "alts": [
+   "Hero Parte 1: Il Superstite"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-4.pdf/page/n22/mode/1up",
+    "Epic 3000 n.4, 'HERO (Missione Suicida) - Parte 1'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027357 Hero Parte 1_ Il Superstite/Hero1.z80",
+   "zxdb/0027357 Hero Parte 1_ Il Superstite/HeroParte1-IlSuperstite.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.4, 'HERO (Missione Suicida) - Parte 1'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 256,
+  "slug": "hero_parte_2_il_piano_d_atta",
+  "title": "Hero Parte 2: Il Piano d'Attacco",
+  "alts": [
+   "Hero Parte 2: Il Piano d'Attacco"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-5.pdf/page/n22/mode/1up",
+    "Epic 3000 n.5, 'HERO (Missione Suicida (II))'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027360 Hero Parte 2_ Il Piano d_Attacco/Hero2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.5, 'HERO (Missione Suicida (II))'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 267,
+  "slug": "il_triangolo_maledetto_parte",
+  "title": "Il Triangolo Maledetto Parte 1: La Scoperta",
+  "alts": [
+   "Il Triangolo Maledetto Parte 1: La Scoperta"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-2.pdf/page/n30/mode/1up",
+    "Epic 3000 n.2, 'Il mistero del triangolo maledetto (1)'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027353 Il Triangolo Maledetto Parte 1_ La Scoperta/TriangoloMaledettoIl1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n30: Epic 3000 n.2, 'Il mistero del triangolo maledetto (1)'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 268,
+  "slug": "il_triangolo_maledetto_parte2",
+  "title": "Il Triangolo Maledetto Parte 2: Bermuda",
+  "alts": [
+   "Il Triangolo Maledetto Parte 2: Bermuda"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-4.pdf/page/n22/mode/1up",
+    "Epic 3000 n.4, 'BERMUDA (Il mistero del Triangolo Maledetto) Parte 2'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027359 Il Triangolo Maledetto Parte 2_ Bermuda/TriangoloMaledettoIl2.z80",
+   "zxdb/0027359 Il Triangolo Maledetto Parte 2_ Bermuda/TriangoloMaledettoParte2-BermudaIl.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.4, 'BERMUDA (Il mistero del Triangolo Maledetto) Parte 2'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 291,
+  "slug": "johnny_parker_quinta_dimensi",
+  "title": "Johnny Parker: Quinta Dimensione",
+  "alts": [
+   "Johnny Parker: Quinta Dimensione"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking10_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking10.pdf/page/n5/mode/1up",
+    "Viking n.10, solutions of Viking n.9"
+   ]
+  ],
+  "files": [
+   "zxdb/0027179 Johnny Parker_ Quinta Dimensione/JohnnyParker-QuintaDimensione.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.10, solutions of Viking n.9. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 294,
+  "slug": "jonathan_thompson_oregon",
+  "title": "Jonathan Thompson: Oregon",
+  "alts": [
+   "Jonathan Thompson: Oregon"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking09_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking09.pdf/page/n5/mode/1up",
+    "Viking n.9, solutions of Viking n.8"
+   ]
+  ],
+  "files": [
+   "zxdb/0027171 Jonathan Thompson_ Oregon/JonathanThompson-Oregon.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.9, solutions of Viking n.8. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 300,
+  "slug": "kenneth_johnson_tin_star",
+  "title": "Kenneth Johnson: Tin Star",
+  "alts": [
+   "Kenneth Johnson: Tin Star"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking06.pdf/page/n6/mode/1up",
+    "Viking n.6, solutions of Viking n.5"
+   ]
+  ],
+  "files": [
+   "zxdb/0027175 Kenneth Johnson_ Tin Star/KennethJohnson-TinStar.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.6, solutions of Viking n.5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 301,
+  "slug": "kenneth_johnson_wild_west",
+  "title": "Kenneth Johnson: Wild West",
+  "alts": [
+   "Kenneth Johnson: Wild West"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer08.pdf/page/n9/mode/1up",
+    "Explorer n.8, C64 version solution"
+   ]
+  ],
+  "files": [
+   "zxdb/0027370 Kenneth Johnson_ Wild West/WildWest.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.8, C64 version solution. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 305,
+  "slug": "kontrabant",
+  "title": "Kontrabant",
+  "alts": [
+   "Kontrabant"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/brutaldeluxe.fr_products_apple2_kontrabant_solution.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://brutaldeluxe.fr/products/apple2/kontrabant/solution.txt",
+    "Command list (Slovenian commands, 418 lines) from Brutal Deluxe's 2025 Apple II port; port pages also have EN/FR/SI manuals"
+   ]
+  ],
+  "files": [
+   "zxdb/0006546 Kontrabant/KONTRAB1.TAP"
+  ],
+  "sol_notes": []
+ },
+ {
+  "id": 306,
+  "slug": "kontrabant_2",
+  "title": "Kontrabant 2",
+  "alts": [
+   "Kontrabant 2"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/brutaldeluxe.fr_products_apple2_kontrabant2_solution_en.txt",
+   "games/solutions/web/raw.githubusercontent.com_iskra-delta_idp-quill_main_docs_kontrabant2-resitev.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://raw.githubusercontent.com/iskra-delta/idp-quill/main/docs/kontrabant2-resitev.txt",
+    "Slovenian command list from the Iskra Delta Partner port repo"
+   ],
+   [
+    "solution",
+    "https://brutaldeluxe.fr/products/apple2/kontrabant2/solution_en.txt",
+    "Same walkthrough translated; also solution_si.txt, solution_fr.txt, solution_hr.txt, solution_srcr.txt in the same folder (Apple II port)"
+   ]
+  ],
+  "files": [
+   "zxdb/0021603 Kontrabant 2/KONTRAB2.TAP"
+  ],
+  "sol_notes": []
+ },
+ {
+  "id": 308,
+  "slug": "kultakuume",
+  "title": "Kultakuume",
+  "alts": [
+   "Kultakuume"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/Kultakuume_GameAddMat.pdf"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0044454/Kultakuume_GameAddMat.pdf",
+    "Handwritten Finnish walkthrough (1 page); same file as author's Kultakuume_L\u00e4pipeluuohjeet.pdf"
+   ],
+   [
+    "solution",
+    "https://web.archive.org/web/20220522180354/http://ahom.mbnet.fi/kultakuume/Kultakuume_L%C3%A4pipeluuohjeet.pdf",
+    "Author Marko Aho's page (archived); same PDF"
+   ],
+   [
+    "map",
+    "https://web.archive.org/web/20221011071253/http://ahom.mbnet.fi/kultakuume/kultakuume.zip",
+    "Author's zip, said to include maps Kultakuume_KarttaIV_It\u00e4/L\u00e4nsi.jpg (zip contents not opened)"
+   ],
+   [
+    "magazine",
+    "https://solvalou.com/pelit/1987-kultakuume",
+    "Pelit 1987 review (ZXDB link); author page says MikroBitti 9/86 also reviewed it"
+   ]
+  ],
+  "files": [
+   "zxdb/0044454 Kultakuume/Kultakuume.z80"
+  ],
+  "sol_notes": [
+   "Handwritten Finnish walkthrough, read the PDF as an image.",
+   "Handwritten Finnish walkthrough, read the PDF as an image."
+  ]
+ },
+ {
+  "id": 309,
+  "slug": "kurt_warren_missione_a_bangk",
+  "title": "Kurt Warren: Missione a Bangkok",
+  "alts": [
+   "Kurt Warren: Missione a Bangkok"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer07.pdf/page/n9/mode/1up",
+    "Explorer n.7, C64/MSX version solution (same game); OCR poor"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027367 Kurt Warren_ Missione a Bangkok/KurtWarren-MissioneABangkok.tzx",
+   "zxdb/0027367 Kurt Warren_ Missione a Bangkok/MissioneABangkok.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.7, C64/MSX version solution (same game); OCR poor. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 310,
+  "slug": "l_occhio_del_condor_parte_1_",
+  "title": "L'Occhio del Condor Parte 1: Il Museo",
+  "alts": [
+   "L'Occhio del Condor Parte 1: Il Museo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-2.pdf/page/n30/mode/1up",
+    "Epic 3000 n.2, solutions of issue 1"
+   ]
+  ],
+  "files": [
+   "zxdb/0027352 L_Occhio del Condor Parte 1_ Il Museo/L'OcchioDelCondor1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n30: Epic 3000 n.2, solutions of issue 1. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 311,
+  "slug": "l_occhio_del_condor_parte_2_",
+  "title": "L'Occhio del Condor Parte 2: Il Tempio",
+  "alts": [
+   "L'Occhio del Condor Parte 2: Il Tempio"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-3_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-3.pdf/page/n22/mode/1up",
+    "Epic 3000 n.3, solutions of issue 2"
+   ]
+  ],
+  "files": [
+   "zxdb/0027355 L_Occhio del Condor Parte 2_ Il Tempio/L'occhioDelCondor2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.3, solutions of issue 2. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 374,
+  "slug": "morgan_tyler_eclypse",
+  "title": "Morgan Tyler: Eclypse",
+  "alts": [
+   "Morgan Tyler: Eclypse"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer08.pdf/page/n9/mode/1up",
+    "Explorer n.8, C64 version solution"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027371 Morgan Tyler_ Eclypse/Eclypse.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.8, C64 version solution. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 375,
+  "slug": "morgan_tyler_star_plague",
+  "title": "Morgan Tyler: Star Plague",
+  "alts": [
+   "Morgan Tyler: Star Plague"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking05_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking05.pdf/page/n16/mode/1up",
+    "Viking n.5, solutions of Viking n.4"
+   ]
+  ],
+  "files": [
+   "zxdb/0027174 Morgan Tyler_ Star Plague/MorganTyler-StarPlague.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.5, solutions of Viking n.4. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 378,
+  "slug": "morris_weaver_vuoto_mentale",
+  "title": "Morris Weaver: Vuoto Mentale",
+  "alts": [
+   "Morris Weaver: Vuoto Mentale"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking08.pdf/page/n5/mode/1up",
+    "Viking n.8, solutions of Viking n.7"
+   ]
+  ],
+  "files": [
+   "zxdb/0027168 Morris Weaver_ Vuoto Mentale/VuotoMentale.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.8, solutions of Viking n.7. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 389,
+  "slug": "mythos",
+  "title": "Mythos",
+  "alts": [
+   "Mythos"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-6_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-6.pdf/page/n22/mode/1up",
+    "Epic 3000 n.6, solutions of issue 5 (also C64/MSX reprint in Explorer n.6)"
+   ]
+  ],
+  "files": [
+   "zxdb/0027363 Mythos/Mythos.tzx",
+   "zxdb/0027363 Mythos/Mythos.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.6, solutions of issue 5 (also C64/MSX reprint in Explorer n.6). The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 474,
+  "slug": "roy_norton_fuga_nel_tempo",
+  "title": "Roy Norton: Fuga Nel Tempo",
+  "alts": [
+   "Roy Norton: Fuga Nel Tempo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer08.pdf/page/n9/mode/1up",
+    "Explorer n.8, 'Soluzioni delle avventure pubblicate su Explorer n.7' (C64 version); password KRONOS; Viking n.1 (promised) has none"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027369 Roy Norton_ Fuga Nel Tempo/FugaNelTempo.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.8, 'Soluzioni delle avventure pubblicate su Explorer n.7' (C64 version); password KRONOS; Viking n.1 (promised) has none. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 532,
+  "slug": "ted_barret_lager",
+  "title": "Ted Barret: Lager",
+  "alts": [
+   "Ted Barret: Lager"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking08.pdf/page/n5/mode/1up",
+    "Viking n.8, solutions of Viking n.7"
+   ]
+  ],
+  "files": [
+   "zxdb/0027167 Ted Barret_ Lager/Lager.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.8, solutions of Viking n.7. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 538,
+  "slug": "terry_jones_montezuma",
+  "title": "Terry Jones: Montezuma",
+  "alts": [
+   "Terry Jones: Montezuma"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking07.pdf/page/n6/mode/1up",
+    "Viking n.7, solutions of Viking n.6"
+   ]
+  ],
+  "files": [
+   "zxdb/0027114 Terry Jones_ Montezuma/Montezuma.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.7, solutions of Viking n.6. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 562,
+  "slug": "trevor_scott_l_idolo_di_smer",
+  "title": "Trevor Scott: L'Idolo di Smeraldo",
+  "alts": [
+   "Trevor Scott: L'Idolo di Smeraldo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking06.pdf/page/n6/mode/1up",
+    "Viking n.6, solutions of Viking n.5"
+   ]
+  ],
+  "files": [
+   "zxdb/0027177 Trevor Scott_ L_Idolo di Smeraldo/TrevorScott-LIdoloDiSmeraldo.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.6, solutions of Viking n.5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 563,
+  "slug": "trevor_scott_l_isola_della_p",
+  "title": "Trevor Scott: L'Isola Della Paura",
+  "alts": [
+   "Trevor Scott: L'Isola Della Paura"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer07.pdf/page/n9/mode/1up",
+    "Explorer n.7 (sister C64/MSX magazine), solutions of Explorer n.6, C64 and MSX versions of the same game; Epic 3000 n.7 printed only the C64 games' solutions. OCR quality poor"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027366 Trevor Scott_ L_Isola Della Paura/L'IsolaDellaPaura.z80",
+   "zxdb/0027366 Trevor Scott_ L_Isola Della Paura/TrevorScott-LIsolaDellaPaura.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.7 (sister C64/MSX magazine), solutions of Explorer n.6, C64 and MSX versions of the same game; Epic 3000 n.7 printed only the C64 games' solutions. OCR quality poor. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 575,
+  "slug": "virus_delta_parte_1_dov_e_ma",
+  "title": "Virus Delta Parte 1: Dov'e'Mark Williams?",
+  "alts": [
+   "Virus Delta Parte 1: Dov'e'Mark Williams?"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-5.pdf/page/n22/mode/1up",
+    "Epic 3000 n.5, 'VIRUS DELTA (I)'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027362 Virus Delta Parte 1_ Dov_e_Mark Williams_/VirusDelta1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.5, 'VIRUS DELTA (I)'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 576,
+  "slug": "virus_delta_parte_2_ultimo_a",
+  "title": "Virus Delta Parte 2: Ultimo Atto",
+  "alts": [
+   "Virus Delta Parte 2: Ultimo Atto"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-6_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-6.pdf/page/n22/mode/1up",
+    "Epic 3000 n.6, solutions of issue 5"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027365 Virus Delta Parte 2_ Ultimo Atto/VirusDelta2.z80",
+   "zxdb/0027365 Virus Delta Parte 2_ Ultimo Atto/VirusDeltaParte2-UltimoAtto.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.6, solutions of issue 5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 598,
+  "slug": "yarkho_il_segreto_di_obnyr",
+  "title": "Yarkho: Il Segreto di Obnyr",
+  "alts": [
+   "Yarkho: Il Segreto di Obnyr"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking07.pdf/page/n6/mode/1up",
+    "Viking n.7, solutions of Viking n.6"
+   ]
+  ],
+  "files": [
+   "zxdb/0027116 Yarkho_ Il Segreto di Obnyr/SegretoDiObnyrIl.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.7, solutions of Viking n.6. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 605,
+  "slug": "zoran_il_guerriero_l_ombra_d",
+  "title": "Zoran il Guerriero: L'Ombra di Garmon",
+  "alts": [
+   "Zoran il Guerriero: L'Ombra di Garmon"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking10_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking10.pdf/page/n5/mode/1up",
+    "Viking n.10, solutions of Viking n.9"
+   ]
+  ],
+  "files": [
+   "zxdb/0027180 Zoran il Guerriero_ L_Ombra di Garmon/ZoranIlGuerriero-LOmbraDiGarmon.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.10, solutions of Viking n.9. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

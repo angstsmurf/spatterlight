@@ -1,0 +1,241 @@
+# Orc Island. From CASA solution 8263 (Dorothy Millard).
+north
+examine grass
+get sword
+south
+east
+get brooch
+west
+west
+get rope
+west
+get boots
+wear boots
+east
+north
+north
+get string
+north
+west
+north
+tie rope
+east
+up
+get magnet
+tie string
+down
+north
+north
+west
+west
+north
+north
+north
+north
+east
+get ring
+wear ring
+west
+south
+south
+west
+get knife
+east
+south
+east
+prise gem
+drop knife
+get gem
+west
+south
+east
+east
+south
+south
+west
+south
+east
+east
+east
+get axe
+south
+east
+chop tree
+drop axe
+get logs
+north
+lower magnet
+pull string
+drop magnet
+get hammer
+repair bridge
+make raft
+cross bridge
+east
+east
+get bag
+west
+west
+north
+north
+north
+fill bag
+south
+south
+east
+give water
+get uniform
+wear uniform
+west
+south
+south
+south
+west
+get cup
+north
+west
+west
+west
+north
+climb down
+get helmet
+wear helmet
+north
+north
+north
+fill cup
+south
+south
+south
+east
+east
+east
+get barrel
+west
+west
+west
+up
+drop helmet
+south
+east
+east
+north
+north
+kill guard
+east
+west
+west
+get meat
+east
+east
+east
+north
+north
+feed lion
+get tinderbox
+south
+south
+east
+north
+north
+west
+drop barrel
+light gunpowder
+get key
+east
+south
+east
+get cloak
+wear cloak
+west
+west
+get armour
+south
+east
+east
+south
+south
+east
+south
+east
+north
+sail raft
+west
+west
+west
+north
+north
+north
+throw acid
+drop uniform
+wear armour
+south
+south
+south
+east
+east
+get shovel
+west
+west
+south
+west
+west
+drop shovel
+east
+north
+go mausoleum
+south
+east
+down
+east
+east
+east
+east
+east
+get coins
+west
+west
+west
+west
+west
+north
+west
+west
+get skull
+east
+east
+east
+south
+east
+east
+east
+east
+east
+east
+east
+east
+south
+south
+south
+south
+west
+west
+get shovel
+dig grave
+fix skull
+drop shovel
+get staff
+east
+north
+go mausoleum
+south
+west
+north
+north
+type 2741
+drop gem
+get orb
+fix orb
+south
+south
+kill king

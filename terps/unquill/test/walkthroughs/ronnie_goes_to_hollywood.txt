@@ -1,0 +1,486 @@
+# Ronnie Goes to Hollywood -- CASA 3351, Solution_7217_Ronnie_Goes_to_Hollywood.txt (Dorothy Millard)
+# all three parts are in the one snapshot and run on from each other
+out
+e
+open windows
+get shoes
+w
+get tie
+w
+drop tie
+drop shoes
+s
+enter bath
+get toy
+out
+open cabinet
+get deaf-aid
+wear deaf-aid
+get shirt
+wear shirt
+n
+w
+open cupboard
+get truss
+wear truss
+e
+n
+open door
+get wig
+s
+get shoes
+wear shoes
+get tie
+wear tie
+w
+open door
+n
+open door
+open wardrobe
+wear trousers
+s
+s
+open door
+e
+# key press
+
+w
+open door
+s
+fix staircarpet
+d
+# key press
+
+read speech
+w
+examine vdu
+0
+2
+s
+in
+out
+e
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+wait
+squeeze toy
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+n
+go lift
+get coin
+e
+# key press
+
+get ash tray
+d
+d
+d
+d
+d
+d
+d
+d
+d
+d
+s
+in
+out
+n
+read note
+read note
+read note
+read note
+e
+get vest
+wear vest
+n
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+out
+s
+give ash tray
+get towel
+examine towel
+n
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+wait
+wait
+wait
+wait
+out
+open door
+out
+n
+say cock
+# key press
+
+n
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+out
+sw
+# repeated "time": waiting for the right flight or for the limousine to stop
+time
+s
+out
+s
+e
+get make-up
+get sheet
+w
+n
+n
+out
+# repeated "time": waiting for the right flight or for the limousine to stop
+time
+time
+time
+time
+time
+time
+time
+s
+out
+s
+e
+get hat
+w
+n
+e
+out
+# repeated "time": waiting for the right flight or for the limousine to stop
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+s
+out
+read speech
+e
+n
+drink guinness
+s
+s
+drink guinness
+n
+give speech
+look
+give coin
+e
+s
+drink guinness
+n
+s
+drink guinness
+n
+s
+drink guinness
+n
+n
+w
+w
+s
+out
+ne
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+out
+wear hat
+wear make-up
+e
+sign paper
+w
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+wait
+wait
+wait
+wait
+out
+s
+w
+examine vdu
+4
+2
+e
+n
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+out
+e
+u
+get doll
+d
+w
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+out
+sw
+# repeated "time": waiting for the right flight or for the limousine to stop
+time
+s
+out
+search bin
+get ticket
+e
+e
+get monkey
+watch film
+w
+w
+s
+get jewellery
+get moneybox
+s
+# key press
+
+say yes
+dance
+# key press
+
+sing
+e
+get sticks
+w
+d
+get violin case
+e
+search rags
+get badge
+wear badge
+play drums
+d
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+get tape
+u
+u
+n
+w
+press record
+e
+n
+w
+# key press
+
+press play
+e
+s
+s
+# key press
+
+e
+s
+# key press
+
+wear badge
+press play
+n
+w
+w
+search curtains
+pull handle
+# key press
+
+wear sheet
+e
+press play
+w
+w
+e
+n
+w
+n
+n
+get oscar
+s
+s
+e
+n
+n
+out
+# repeated "time": waiting for the right flight or for the limousine to stop
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+time
+s
+out
+s
+give leprechaun
+s
+give money
+e
+give bracelet
+n
+give oscar
+e
+drink vodka
+drink vodka
+drink vodka
+# key press
+
+# two extra turns (not in the solution): without them the Iranian border crisis comes first
+look
+look
+say yes
+w
+s
+open window
+in
+# repeated "wait": waiting for the right flight or for the limousine to stop
+wait
+wait
+wait
+out
+in
+# key press
+
+examine vdu
+9
+# key presses for the closing screens
+
+
+

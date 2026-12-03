@@ -17,6 +17,8 @@
 #include "../c64diskimage/c64diskimage.h"
 #include "c64find.h"
 
+#include "../common_utils/dsk_image.h"
+
 #include "load.h"
 
 /* A ZX Spectrum loading screen (SCREEN$) is a 6912-byte dump of the display
@@ -26,6 +28,18 @@
  * The format geometry (ZX_SCREEN_SIZE, ZX_BITMAP_SIZE, ZX_SCREEN_WIDTH/HEIGHT,
  * ZX_SCREEN_COLS) and the decode helpers come from decompressz80.h. */
 static uchar *zxloadscreen = NULL;
+
+/* The most parts a tape or disk is taken to hold. */
+#define TAPE_PARTS_MAX 16
+
+/* Of a tape or disk with several parts, say which one this is. */
+static void tell_part(void)
+{
+    if (tape_parts > 1)
+	glk_printf("[This is part %d of the %d on the %s. \"#part\" and a number"
+		   " starts another.]\n",
+		   tape_part, tape_parts, parts_medium);
+}
 
 /* The whole game file, which the caller frees; `kind` names its format for
  * the error message. */
@@ -166,9 +180,8 @@ void show_zx_loadscreen(void)
 }
 
 /* --- C64 .T64 (crunched Quill tape image) loading ---------------------- *
- * A .T64 holds a crunched, self-extracting C64 program. c64find.c takes the
- * first file, unpacks it with the shared unp64 library and finds the Quill
- * database; here the image is shifted so its header sits at 0x804 (where the
+ * A .T64 holds crunched, self-extracting C64 programs. c64find.c unpacks
+ * one with the shared unp64 library and finds the Quill database; here the image is shifted so its header sits at 0x804 (where the
  * running C64 Quill engine keeps it, and where our C64 reader expects it).
  * The decompressed image's pointer tables already contain final runtime
  * addresses, so the game's own startup copy-up is reproduced by the shift. */
@@ -202,78 +215,175 @@ static int c64_load_prg(const uchar *prg, long len)
     return 1;
 }
 
+/* A tape or disk may hold a game in parts (Bugsy, Wolfman) or several
+ * games (Time and Space): each database is a part, and tape_part is the one
+ * played. */
+
+/* Of a database's header, the counts and the addresses of the tables. Two
+ * copies of one part have it alike (King Kong Quest, whose copies differ in
+ * a byte further on); two parts don't. */
+#define DB_HEADER_LEN	26
+
+struct parts
+{
+    uchar headers[TAPE_PARTS_MAX][DB_HEADER_LEN];
+    uchar *img;		/* the memory of the part to play */
+    int wanted, found;
+    uchar arch;		/* and the machine it is for */
+    ushort mem_base, mem_size;
+};
+
+static void parts_begin(struct parts *p)
+{
+    p->img = malloc(sizeof(zxmemory));
+    if (!p->img)
+	die("Out of memory loading '%s'.", inname);
+    p->wanted = tape_part < 1 ? 1 : tape_part;
+    p->found = 0;
+}
+
+/* Count the game now in zxmemory, whose database header is at `header` in
+ * it, as a part if it has not been seen before. Returns 1 if it is the one
+ * to play, as far as is known: the first, until the wanted one turns up. */
+static int parts_add(struct parts *p, size_t header)
+{
+    int k;
+
+    if (p->found >= TAPE_PARTS_MAX || header > sizeof(zxmemory) - DB_HEADER_LEN)
+	return 0;
+    for (k = 0; k < p->found; k++)
+	if (!memcmp(p->headers[k], zxmemory + header, DB_HEADER_LEN))
+	    return 0;	/* a copy */
+    memcpy(p->headers[p->found], zxmemory + header, DB_HEADER_LEN);
+    if (++p->found != 1 && p->found != p->wanted)
+	return 0;
+    memcpy(p->img, zxmemory, sizeof(zxmemory));
+    p->arch = arch;
+    p->mem_base = mem_base;
+    p->mem_size = mem_size;
+    return 1;
+}
+
+/* Lay down the part to play, if there is any. */
+static void parts_end(struct parts *p, const char *medium)
+{
+    if (p->found)
+    {
+	memcpy(zxmemory, p->img, sizeof(zxmemory));
+	arch = p->arch;
+	mem_base = p->mem_base;
+	mem_size = p->mem_size;
+	tape_parts = p->found;
+	tape_part = p->wanted > p->found ? 1 : p->wanted;
+	parts_medium = medium;
+    }
+    free(p->img);
+}
+
+/* The C64 database's header. */
+#define C64_HEADER	0x804
+
+/* Count the program `prg` (which may be NULL) as a part if it holds a
+ * database. Returns 1 if it is the one to play, as parts_add() does. */
+static int c64_add_part(struct parts *p, const uchar *prg, long len)
+{
+    return prg && c64_load_prg(prg, len) && parts_add(p, C64_HEADER);
+}
+
+/* Each program on the tape is unpacked and searched. */
 static void load_t64(void)
 {
-    long filelen, prglen;
-    uchar *raw = read_whole_file(".t64", &filelen), *prg;
-    int found;
+    long filelen;
+    uchar *raw = read_whole_file(".t64", &filelen);
+    struct parts parts;
+    int count, i, programs = 0;
 
     if (filelen < 96 || memcmp(raw, "C64", 3) != 0)
 	die("'%s' is not a C64 .t64 tape image.", inname);
 
-    prg = c64_t64_program(raw, filelen, &prglen);
+    parts_begin(&parts);
+    count = c64_t64_entries(raw, filelen);
+    for (i = 0; i < count; i++)
+    {
+	long prglen;
+	uchar *prg = c64_t64_program(raw, filelen, i, &prglen);
+
+	programs += prg != NULL;
+	c64_add_part(&parts, prg, prg ? prglen : 0);
+	free(prg);
+    }
     free(raw);
-    if (!prg)
+    parts_end(&parts, "tape");
+    if (!programs)
 	die("Bad file record in '%s'.", inname);
-    found = c64_load_prg(prg, prglen);
-    free(prg);
-    if (!found)
+    if (!parts.found)
 	die("No C64 Quill database found in '%s'.", inname);
     fprintf(stderr, ".t64 C64 Quill game loaded.\n");
+    tell_part();
 }
 
 /* --- C64 .D64 (1541 disk image) loading -------------------------------- *
  * c64diskimage reads the disk. Each PRG file, in the order of the
- * directory, is unpacked and searched as the program on a .T64 is, and the
- * first with a database is played. A disk may hold a game in parts (Bugsy,
- * Wolfman) or two games (Time and Space): that is the first. Some keep the
- * database as the Quill saved it, loaded at 0x800 by a loader of their own
- * (Aussie Adventure, Staff of Power). */
+ * directory, is unpacked and searched as a program on a .T64 is. Some
+ * disks keep the database as the Quill saved it, loaded at 0x800 by a
+ * loader of their own (Aussie Adventure, Staff of Power). */
+
+/* A file name from the directory, made printable. PETSCII: shifted capitals
+ * as capitals; codes some loaders put in front of a name to tell files
+ * apart are left out. */
+static void petscii_name(char *name)
+{
+    char *p = name, *q = name;
+
+    for (; *p; p++)
+    {
+	uchar c = (uchar)*p;
+	if (c >= 0xC1 && c <= 0xDA)
+	    c -= 0x80;
+	if (c >= 0x20 && c < 0x7F)
+	    *q++ = (char)c;
+    }
+    *q = 0;
+}
 
 static void load_d64(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".d64", &filelen);
     DiskImage *di = di_create_from_data(raw, (size_t)filelen);
+    struct parts parts;
     char **names;
-    int count, i, k;
+    int count, i, k, taken = 0;
 
     if (!di)
 	die("'%s' is not a C64 disk image.", inname);
+    parts_begin(&parts);
     names = di_get_all_file_names(di, &count);
     for (i = 0; i < count; i++)
     {
 	size_t len;
-	int type, found;
+	int type;
 	uchar *prg = di_read_file_number(di, i, &len, &type);
 
-	found = prg && type == 2 && c64_load_prg(prg, (long)len);
+	if (c64_add_part(&parts, type == 2 ? prg : NULL, (long)len))
+	    taken = i;
 	free(prg);
-	if (found)
-	{
-	    /* PETSCII: shifted capitals as capitals; codes some loaders put
-	     * in front of a name to tell files apart are left out. */
-	    char *p = names[i], *q = names[i];
-	    for (; *p; p++)
-	    {
-		uchar c = (uchar)*p;
-		if (c >= 0xC1 && c <= 0xDA)
-		    c -= 0x80;
-		if (c >= 0x20 && c < 0x7F)
-		    *q++ = (char)c;
-	    }
-	    *q = 0;
-	    fprintf(stderr, ".d64 C64 Quill game loaded from \"%s\".\n", names[i]);
-	    break;
-	}
+    }
+    parts_end(&parts, "disk");
+    if (parts.found)
+    {
+	petscii_name(names[taken]);
+	fprintf(stderr, ".d64 C64 Quill game loaded from \"%s\".\n",
+		names[taken]);
     }
     for (k = 0; k < count; k++)
 	free(names[k]);
     free(names);
     di_free(di);
     free(raw);
-    if (i == count)
+    if (!parts.found)
 	die("No C64 Quill database found in '%s'.", inname);
+    tell_part();
 }
 
 /* Whether the 12 bytes at p are the Quill database signature: the game's
@@ -456,6 +566,210 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
     return 1;
 }
 
+/* The next data block of a tape from *pos, which is left past it. A .tap
+ * holds only the blocks, each len(2) + data; a .tzx has an id before each.
+ * Returns 0 at the end of the tape, or at a block it does not know. */
+static int tape_block(uchar *raw, size_t filelen, int tap, size_t *pos,
+		      uchar **data, size_t *dlen)
+{
+    size_t p = *pos;
+
+    while (p < filelen)
+    {
+	uchar id = tap ? 0 : raw[p++];
+
+	switch (id)
+	{
+	case 0: /* a .tap block */
+	    if (p + 2 > filelen) return 0;
+	    *dlen = raw[p] | ((size_t)raw[p+1] << 8);
+	    *data = raw + p + 2;
+	    p += 2 + *dlen;
+	    break;
+	case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
+	    if (p + 4 > filelen) return 0;
+	    *dlen = raw[p+2] | ((size_t)raw[p+3] << 8);
+	    *data = raw + p + 4;
+	    p += 4 + *dlen;
+	    break;
+	case 0x11: /* Turbo Speed Data Block: 15 params + len(3) + data */
+	    if (p + 18 > filelen) return 0;
+	    *dlen = raw[p+15] | ((size_t)raw[p+16] << 8) | ((size_t)raw[p+17] << 16);
+	    *data = raw + p + 18;
+	    p += 18 + *dlen;
+	    break;
+	case 0x14: /* Pure Data Block: 7 params + len(3) + data */
+	    if (p + 10 > filelen) return 0;
+	    *dlen = raw[p+7] | ((size_t)raw[p+8] << 8) | ((size_t)raw[p+9] << 16);
+	    *data = raw + p + 10;
+	    p += 10 + *dlen;
+	    /* A byte or two between a header and its block is part of the
+	     * loader's signal, not a block (Beatle Quest). */
+	    if (*dlen <= 2) continue;
+	    break;
+	case 0x12: p += 4;                           continue; /* Pure Tone */
+	case 0x13: if (p < filelen) p += 1 + 2 * (size_t)raw[p]; continue; /* Pulses */
+	case 0x20: p += 2;                           continue; /* Pause */
+	case 0x21: if (p < filelen) p += 1 + raw[p]; continue; /* Group Start */
+	case 0x22:                                   continue; /* Group End */
+	case 0x24: p += 2;                           continue; /* Loop Start */
+	case 0x25:                                   continue; /* Loop End */
+	case 0x2A: p += 4;                           continue; /* Stop if 48K mode */
+	case 0x2B: p += 5;                           continue; /* Set Signal Level */
+	case 0x30: if (p < filelen) p += 1 + raw[p]; continue; /* Text Description */
+	case 0x31: if (p + 1 < filelen) p += 2 + raw[p+1]; continue; /* Message */
+	case 0x32: /* Archive Info: len(2) + data */
+	    if (p + 1 < filelen) { size_t l = raw[p] | ((size_t)raw[p+1] << 8); p += 2 + l; }
+	    continue;
+	case 0x33: /* Hardware Type: count + count*3 bytes */
+	    if (p < filelen) p += 1 + (size_t)raw[p] * 3;
+	    continue;
+	case 0x35: /* Custom Info Block: id(16) + len(4) + data */
+	    if (p + 20 <= filelen) {
+		size_t l = raw[p+16] | ((size_t)raw[p+17] << 8) |
+			   ((size_t)raw[p+18] << 16) | ((size_t)raw[p+19] << 24);
+		p += 20 + l;
+	    }
+	    continue;
+	default:
+	    return 0; /* unknown block type: stop walking */
+	}
+
+	if (p > filelen) return 0;
+	*pos = p;
+	return 1;
+    }
+    return 0;
+}
+
+/* Whether a block is a standard header: flag 0x00, type(1), name(10),
+ * datalen(2), param1/load address(2), param2(2), checksum(1). Some tapes
+ * have a stray byte after the checksum (Crystal Quest from Pocket Money),
+ * which the ROM does not read. Bajke's game is a headerless block with flag
+ * 0 too, the 48K from 0x4000. */
+static int tape_header(const uchar *data, size_t dlen)
+{
+    uchar sum = 0;
+    size_t i;
+
+    if (dlen < 19 || data[0] != 0x00)
+	return 0;
+    if (dlen == 19)
+	return 1;
+    if (dlen != 20 || data[1] > 3)
+	return 0;
+    for (i = 0; i < 19; i++)
+	sum ^= data[i];
+    return sum == 0;
+}
+
+/* How often a BASIC program (len bytes, its variables from vars) says
+ * LOAD ... CODE. */
+static int basic_code_loads(const uchar *prog, size_t len, size_t vars)
+{
+    size_t at = 0, end, i;
+    int n = 0;
+
+    if (vars < len)
+	len = vars;
+    while (at + 4 <= len)
+    {
+	int quoted = 0, load = 0;
+
+	end = at + 4 + (prog[at+2] | ((size_t)prog[at+3] << 8));
+	if (end > len)
+	    end = len;
+	for (i = at + 4; i < end; i++)
+	{
+	    uchar c = prog[i];
+
+	    if (c == '"')
+		quoted = !quoted;
+	    if (quoted)
+		continue;
+	    if (c == 0x0E)		/* a number's binary form */
+		i += 5;
+	    else if (c == 0xEA)		/* REM */
+		break;
+	    else if (c == 0xEF)		/* LOAD */
+		load = 1;
+	    else if (c == ':')
+		load = 0;
+	    else if (c == 0xAF && load)	/* CODE */
+	    {
+		n++;
+		load = 0;
+	    }
+	}
+	at = end;
+    }
+    return n;
+}
+
+static int holds_signature(const uchar *p, size_t len)
+{
+    size_t i;
+
+    for (i = 0; i + 12 < len; i++)
+	if (zx_signature(p + i))
+	    return 1;
+    return 0;
+}
+
+/* Where The Quill's own "save database" puts a game's source, for loading
+ * back into the editor; "save adventure" saves from 25000 or so. */
+#define QUILL_EDITOR_DB 26931
+
+/* A tape may hold the parts of a game one after another, each with its own
+ * BASIC loader: Future Zoo, Magus, Don't Panic. A part starts with each
+ * program that loads a database unlike those before it; the same one twice
+ * is a safety copy. Programs are numbered from 1. Fills start[] with the
+ * program of each part and returns how many there are. */
+static int scan_tape_parts(uchar *raw, size_t filelen, int tap, int *start)
+{
+    const uchar *seen[TAPE_PARTS_MAX];
+    size_t seenlen[TAPE_PARTS_MAX], pos = tap ? 0 : 10, dlen;
+    uchar *data;
+    int prog = 0, header = -1, n = 0, i;
+    ushort addr = 0;
+
+    while (tape_block(raw, filelen, tap, &pos, &data, &dlen))
+    {
+	if (dlen < 2)
+	    header = -1;
+	else if (tape_header(data, dlen))
+	{
+	    header = data[1];
+	    addr = data[14] | ((ushort)data[15] << 8);
+	    if (header == 0)
+		prog++;
+	}
+	else
+	{
+	    const uchar *p = data + 1;
+	    size_t len = dlen - 2;
+
+	    if (header != 0 && n < TAPE_PARTS_MAX
+		&& (!n || start[n-1] != prog)
+		&& !(header == 3 && addr == QUILL_EDITOR_DB)
+		&& holds_signature(p, len))
+	    {
+		for (i = 0; i < n; i++)
+		    if (seenlen[i] == len && !memcmp(seen[i], p, len))
+			break;
+		if (i == n)
+		{
+		    seen[n] = p;
+		    seenlen[n] = len;
+		    start[n++] = prog;
+		}
+	    }
+	    header = -1;
+	}
+    }
+    return n;
+}
+
 /* Load a ZX Spectrum .tzx or .tap tape image (`tap`: a .tap, the blocks
  * with no block ids). Standard-loader games carry each CODE
  * block behind a tape header giving its load address; those are copied straight
@@ -464,7 +778,11 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
  * game as headerless blocks with a non-standard flag byte and no load address;
  * when the standard pass yields no Quill database, we fall back to
  * tzx_rebuild_custom, which self-locates the concatenated code blocks. A
- * loading screen (a ~6912-byte block) is captured into zxloadscreen. */
+ * loading screen (a ~6912-byte block) is captured into zxloadscreen.
+ *
+ * Of a tape with several parts, tape_part is loaded: the tape is read up to
+ * the next part's program, so what the earlier parts left in memory is there
+ * as it would be after loading them all. */
 static void load_zx_tape(int tap)
 {
     long filelen;
@@ -482,6 +800,13 @@ static void load_zx_tape(int tap)
     int nparts = 0;
     uchar *owner;             /* which program loaded each byte of img, from 1 */
     int curpart = 0;
+    int partprog[TAPE_PARTS_MAX], stop = 0;
+    size_t partcode = 0;      /* where the wanted part's blocks start */
+    size_t loader_vars = 0;   /* length of the loader without variables */
+    int loads = 0, ncode = 0; /* LOAD CODEs of the loader, blocks since */
+    size_t dbat = 0, dbend = 0; /* where it put the database */
+    size_t dlen;
+    uchar *data;
 
     if (!tap && (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0))
 	die("'%s' is not a ZX Spectrum TZX tape image.", inname);
@@ -496,80 +821,38 @@ static void load_zx_tape(int tap)
 
     pos = tap ? 0 : 10; /* skip 10-byte TZX header */
 
-    while (pos < (size_t)filelen)
+    tape_parts = scan_tape_parts(raw, (size_t)filelen, tap, partprog);
+    if (tape_parts < 1)
+	tape_parts = 1;
+    if (tape_part < 1 || tape_part > tape_parts)
+	tape_part = 1;
+    if (tape_part < tape_parts)
+	stop = partprog[tape_part];
+
+    while (tape_block(raw, (size_t)filelen, tap, &pos, &data, &dlen))
     {
-	uchar id = tap ? 0 : raw[pos++];
-	size_t dlen = 0;
-	uchar *data = NULL;
+	if (dlen < 2) { pending_code = 0; pending_basic = 0; continue; }
 
-	switch (id)
+	if (tape_header(data, dlen))
 	{
-	case 0: /* a .tap holds only the blocks: len(2) + data */
-	    if (pos + 2 > (size_t)filelen) goto tzx_done;
-	    dlen = raw[pos] | ((size_t)raw[pos+1] << 8);
-	    data = raw + pos + 2;
-	    pos += 2 + dlen;
-	    if (pos > (size_t)filelen) goto tzx_done;
-	    break;
-	case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
-	    if (pos + 4 > (size_t)filelen) goto tzx_done;
-	    dlen = raw[pos+2] | ((size_t)raw[pos+3] << 8);
-	    data = raw + pos + 4;
-	    pos += 4 + dlen;
-	    if (pos > (size_t)filelen) goto tzx_done;
-	    break;
-	case 0x11: /* Turbo Speed Data Block: 15 params + len(3) + data */
-	    if (pos + 18 > (size_t)filelen) goto tzx_done;
-	    dlen = raw[pos+15] | ((size_t)raw[pos+16] << 8) | ((size_t)raw[pos+17] << 16);
-	    data = raw + pos + 18;
-	    pos += 18 + dlen;
-	    if (pos > (size_t)filelen) goto tzx_done;
-	    break;
-	case 0x20: pos += 2;                           continue; /* Pause */
-	case 0x21: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Group Start */
-	case 0x22:                                     continue; /* Group End */
-	case 0x24: pos += 2;                           continue; /* Loop Start */
-	case 0x25:                                     continue; /* Loop End */
-	case 0x2A: pos += 4;                           continue; /* Stop if 48K mode */
-	case 0x2B: pos += 5;                           continue; /* Set Signal Level */
-	case 0x30: if (pos < (size_t)filelen) pos += 1 + raw[pos]; continue; /* Text Description */
-	case 0x31: if (pos + 1 < (size_t)filelen) pos += 2 + raw[pos+1]; continue; /* Message */
-	case 0x32: /* Archive Info: len(2) + data */
-	    if (pos + 1 < (size_t)filelen) { size_t l = raw[pos] | ((size_t)raw[pos+1] << 8); pos += 2 + l; }
-	    continue;
-	case 0x33: /* Hardware Type: count + count*3 bytes */
-	    if (pos < (size_t)filelen) pos += 1 + (size_t)raw[pos] * 3;
-	    continue;
-	case 0x35: /* Custom Info Block: id(16) + len(4) + data */
-	    if (pos + 20 <= (size_t)filelen) {
-		size_t l = raw[pos+16] | ((size_t)raw[pos+17] << 8) |
-			   ((size_t)raw[pos+18] << 16) | ((size_t)raw[pos+19] << 24);
-		pos += 20 + l;
-	    }
-	    continue;
-	default:
-	    goto tzx_done; /* unknown block type: stop walking */
-	}
-
-	if (dlen < 2 || !data) { pending_code = 0; pending_basic = 0; continue; }
-
-	/* flag 0x00 and 19 bytes = a standard header block. Bajke's game is a
-	 * headerless block with flag 0 too, the 48K from 0x4000. */
-	if (data[0] == 0x00 && dlen == 19)
-	{
-	    /* Standard Spectrum tape header: flag(1) + type(1) + name(10) +
-             * datalen(2) + param1/load-addr(2) + param2(2) + checksum(1) = 19 bytes */
 	    pending_code = pending_basic = 0;
-	    if (dlen >= 19 && data[1] == 0x03)        /* type 3 = CODE    */
+	    if (data[1] == 0x03)                      /* type 3 = CODE    */
 	    {
 		pending_addr = data[14] | ((ushort)data[15] << 8);
 		pending_code = 1;
 	    }
-	    else if (dlen >= 19 && data[1] == 0x00)   /* type 0 = PROGRAM */
+	    else if (data[1] == 0x00)                 /* type 0 = PROGRAM */
 	    {
 		pending_basic = 1;                    /* its data is the loader */
+		loader_vars = data[16] | ((size_t)data[17] << 8);
 		if (curpart < 255)
 		    curpart++;
+		if (stop && curpart == stop)
+		    break;	/* the next part starts here */
+		if (tape_part > 1 && curpart == partprog[tape_part - 1])
+		    partcode = codelen;
+		loads = ncode = 0;
+		dbat = dbend = 0;
 		if (nparts < 16 && (!nparts || parts[nparts - 1] != codelen))
 		    parts[nparts++] = codelen;
 	    }
@@ -589,7 +872,18 @@ static void load_zx_tape(int tap)
 		    memcpy(zxloadscreen, payload, ZX_SCREEN_SIZE);
 	    }
 
-	    if (data[0] == 0xFF && pending_code)      /* standard CODE data */
+	    if (pending_basic)
+		loads = basic_code_loads(payload, paylen,
+					 loader_vars);
+
+	    /* The Quill's source database, saved after the game on its tape
+	     * though the loader never asks for it (School II, The Envelope):
+	     * it would land on top of the game. */
+	    if (data[0] == 0xFF && pending_code && loads && ++ncode > loads
+		&& pending_addr == QUILL_EDITOR_DB
+		&& pending_addr >= dbat && pending_addr < dbend)
+		;
+	    else if (data[0] == 0xFF && pending_code) /* standard CODE data */
 	    {
 		size_t n = paylen, sigoff, k;
 		if (n > (size_t)(0x10000 - pending_addr))
@@ -613,6 +907,11 @@ static void load_zx_tape(int tap)
 		}
 		memcpy(img + pending_addr, payload, n);
 		memset(owner + pending_addr, curpart, n);
+		if (holds_signature(payload, n))
+		{
+		    dbat = pending_addr;
+		    dbend = pending_addr + n;
+		}
 
 		/* The loader may move it: Bugsy's .tap loads its code at
 		 * 0x6057, but its database's pointers fit elsewhere. */
@@ -639,7 +938,6 @@ static void load_zx_tape(int tap)
 	}
     }
 
-tzx_done:
     free(owner);
     /* Standard-loader game? The CODE blocks are already in place. Otherwise
      * rebuild from the gathered custom-loader code blocks. */
@@ -649,6 +947,9 @@ tzx_done:
 	if (!tzx_rebuild_custom(img, moved, movedlen))
 	    memset(img, 0, 0x10000);
     }
+    /* A later part in headerless blocks: its own come first. */
+    if (!find_signature(img, 0) && partcode)
+	tzx_rebuild_custom(img, codebuf + partcode, codelen - partcode);
     if (!find_signature(img, 0) && !tzx_rebuild_custom(img, codebuf, codelen))
     {
 	/* A tape may hold several parts, each a program and its headerless
@@ -683,6 +984,7 @@ tzx_found:
     free(codebuf);
     free(raw);
     glk_put_string(tap ? ".tap tape image loaded.\n" : ".tzx tape image loaded.\n");
+    tell_part();
 }
 
 /* Whether a Spectrum database at `zxptr` reads as an early game: its table
@@ -840,8 +1142,8 @@ static void load_snapshot(void)
  * A CPC game is a binary file the runner loads below its database, which is
  * at 0x1BD1 in every one (the CPCEMU snapshots, and the files on tape and
  * disk: some load at 0x0898, the runner and the database, others at 0x0E48).
- * The first file that has a database there is the game: on a disk or tape of
- * several parts, part 1. */
+ * On a tape, the first file that has a database there is the game: of a tape
+ * of several parts, part 1. On a disk each such file is a part. */
 
 #define CPC_DB 0x1BD1
 
@@ -991,70 +1293,50 @@ done:
     glk_put_string(".cdt tape image loaded.\n");
 }
 
-/* A disk image (.dsk), standard or extended CPCEMU: a sector by its track,
- * side and id, or NULL. */
-static const uchar *dsk_sector(const uchar *raw, size_t len, int track,
-			       int side, int id, size_t *size)
+/* A game saved from memory with a Multiface 3, as on the disk of Corporal
+ * Stone: a file with no header, the memory from 0x5FE0, in which a run of a
+ * byte is its length (2 bytes), the byte, and 37 ED CB. The BASIC beside it
+ * does CLEAR 24543 and reads it there. */
+#define MF3_BASE 0x5FE0
+#define MF3_MIN_RUNS 8
+
+static int mf3_take(uchar *img, const uchar *data, size_t len)
 {
-    int ext = !memcmp(raw, "EXTENDED", 8), sides = raw[0x31] ? raw[0x31] : 1;
-    int tracks = raw[0x30], t, s, n;
-    size_t off = 0x100, tsize;
+    static const uchar mark[] = { 0x37, 0xED, 0xCB };
+    size_t i, at = MF3_BASE;
+    int runs = 0;
+    ushort sig;
 
-    for (t = 0; t < tracks * sides; t++, off += tsize)
-    {
-	const uchar *ti = raw + off;
-	size_t p;
-
-	tsize = ext ? (size_t)raw[0x34 + t] << 8 : (size_t)(raw[0x32] | raw[0x33] << 8);
-	if (!tsize)
-	    continue;
-	if (off + 0x100 > len || memcmp(ti, "Track-Info", 10))
-	    return NULL;
-	if (t != track * sides + side)
-	    continue;
-	n = ti[0x15];
-	for (s = 0, p = off + 0x100; s < n && 0x18 + 8 * s + 8 <= 0x100; s++)
+    for (i = 0; i < len && at < 0x10000; )
+	if (len - i >= 6 && !memcmp(data + i + 3, mark, sizeof(mark)))
 	{
-	    const uchar *e = ti + 0x18 + 8 * s;
-	    size_t ssize = ext ? (size_t)(e[6] | e[7] << 8) : (size_t)128 << (ti[0x14] & 7);
+	    size_t n = data[i] | (size_t)data[i + 1] << 8;
 
-	    if (e[2] == id)
-	    {
-		if (p + 512 > len || ssize < 512)
-		    return NULL;
-		*size = 512;
-		return raw + p;
-	    }
-	    p += ssize;
+	    if (n > 0x10000 - at)
+		n = 0x10000 - at;
+	    memset(img + at, data[i + 2], n);
+	    at += n;
+	    i += 6;
+	    runs++;
 	}
-	return NULL;
-    }
-    return NULL;
-}
-
-/* The 1K block `b` of an AMSDOS or +3DOS disk, 9 sectors of 512 bytes a
- * track from `first`, the directory's track. Missing sectors read as 0xE5. */
-static void dsk_block(const uchar *raw, size_t len, int dirtrack, int first,
-		      unsigned b, uchar *out)
-{
-    int k;
-
-    for (k = 0; k < 2; k++)
-    {
-	unsigned ls = b * 2 + k;
-	size_t size;
-	const uchar *sec = dsk_sector(raw, len, dirtrack + (int)(ls / 9), 0,
-				      first + (int)(ls % 9), &size);
-
-	if (sec)
-	    memcpy(out + 512 * k, sec, 512);
 	else
-	    memset(out + 512 * k, 0xE5, 512);
-    }
+	    img[at++] = data[i++];
+    if (runs < MF3_MIN_RUNS)
+	return 0;
+    sig = find_signature(img, 0);
+    if (sig < MF3_BASE
+	|| (!zx_quill_consistent(img + MF3_BASE, at - MF3_BASE,
+				 sig - MF3_BASE, MF3_BASE, 1)
+	    && !zx_quill_consistent(img + MF3_BASE, at - MF3_BASE,
+				    sig - MF3_BASE, MF3_BASE, 0)))
+	return 0;
+    zx_take(img);
+    return 1;
 }
 
 /* A disk's files, in the order of their first directory entries: each is
- * read whole, from its extents in order, and tried. An AMSDOS binary file is
+ * read whole, from its extents in order, and tried, and each game found is a
+ * part (the +3 disk of Bugsy holds two). An AMSDOS binary file is
  * tried as a CPC game, a +3DOS CODE file as a Spectrum one, whose database
  * must fit the file at its address, and a file with no header as a
  * headerless tape block: the Zenobi disks of April 7th and others hold the
@@ -1064,57 +1346,33 @@ static void load_dsk(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".dsk", &filelen);
-    size_t len = (size_t)filelen, size;
-    uchar dir[2048], *img = calloc(0x10000, 1), *data = malloc(0x10000 + 0x400);
-    const uchar *s0;
-    int first = 0xC1, dirtrack = 0, i, j, x, found = 0;
+    size_t len = (size_t)filelen, vlen;
+    uchar *img = calloc(0x10000, 1), *data = malloc(0x10000 + 0x400), *flat;
+    struct dsk_image disk;
+    struct cpm_volume vol;
+    struct parts parts;
+    int first, dirtrack, i;
 
     if (!img || !data)
 	die("Out of memory loading '%s'.", inname);
-    if (len < 0x100 || (memcmp(raw, "MV - CPC", 8) && memcmp(raw, "EXTENDED", 8)))
+    if (!dsk_open(&disk, raw, len))
 	die("'%s' is not a CPC or +3 .dsk disk image.", inname);
+    if (!dsk_layout(&disk, &first, &dirtrack))
+	die("No Quill database found in '%s'.", inname);
+    if (!(flat = dsk_cylinders(&disk, dirtrack, first, 9, &vlen)))
+	die("Out of memory loading '%s'.", inname);
+    vol.data = flat;
+    vol.len = vlen;
 
-    /* The lowest sector id on track 0 tells the format: 0xC1 data (no
-     * reserved tracks), 0x41 system (two), 0x01 +3 (as its boot sector
-     * says, usually one). */
-    for (first = 0x01; first <= 0xC1; first += 0x40)
-	if ((s0 = dsk_sector(raw, len, 0, 0, first, &size)) != NULL)
-	    break;
-    if (first == 0x41)
-	dirtrack = 2;
-    else if (first == 0x01)
-	dirtrack = s0 && s0[0] <= 3 && s0[5] ? s0[5] : 1;
-    dsk_block(raw, len, dirtrack, first, 0, dir);
-    dsk_block(raw, len, dirtrack, first, 1, dir + 1024);
-
-    for (i = 0; i < 64 && !found; i++)
+    parts_begin(&parts);
+    for (i = 0; i < CPM_DIR_ENTRIES; i++)
     {
-	const uchar *e = dir + 32 * i;
-	size_t n = 0, recs = 0;
+	size_t n, size;
+	int found = 0;
 
-	if (e[0] > 15)
+	if (!cpm_first_entry(&vol, i))	/* tried with its first entry */
 	    continue;
-	for (j = 0; j < i; j++)	/* tried with its first entry */
-	    if (dir[32 * j] == e[0] && !memcmp(dir + 32 * j + 1, e + 1, 11))
-		break;
-	if (j < i)
-	    continue;
-	for (x = 0; x < 64 && n < 0x10000; x++)	/* its extents, in order */
-	    for (j = 0; j < 64; j++)
-	    {
-		const uchar *f = dir + 32 * j;
-		int k;
-
-		if (f[0] != e[0] || memcmp(f + 1, e + 1, 11) || f[12] != x)
-		    continue;
-		recs += f[15];	/* its 128-byte records */
-		for (k = 0; k < 16 && f[16 + k] && n + 1024 <= 0x10000 + 0x400; k++)
-		{
-		    dsk_block(raw, len, dirtrack, first, f[16 + k], data + n);
-		    n += 1024;
-		}
-		break;
-	    }
+	n = cpm_read(&vol, i, data, 0x10000 + 0x400, &size);
 	if (n < 128)
 	    continue;
 	memset(img, 0, 0x10000);
@@ -1146,7 +1404,10 @@ static void load_dsk(void)
 		found = 1;
 	    }
 	}
-	else if (recs * 128 <= n && tzx_rebuild_custom(img, data, recs * 128))
+	else if (size <= n && mf3_take(img, data, size))
+	    found = 1;
+	else if (size <= n && (memset(img, 0, 0x10000),
+		 tzx_rebuild_custom(img, data, size)))
 	{
 	    /* A file with no header, which the game's own loader reads to
 	     * where it belongs: April 7th's APRILC. It is placed as a
@@ -1154,13 +1415,19 @@ static void load_dsk(void)
 	    zx_take(img);
 	    found = 1;
 	}
+	if (found)
+	    parts_add(&parts, arch == ARCH_CPC ? CPC_DB - (size_t)mem_base
+			      : find_signature(img, 0) + 13u - mem_base);
     }
+    parts_end(&parts, "disk");
+    free(flat);
     free(img);
     free(data);
     free(raw);
-    if (!found)
+    if (!parts.found)
 	die("No Quill database found in '%s'.", inname);
     glk_put_string(".dsk disk image loaded.\n");
+    tell_part();
 }
 
 /* Whether `name` ends in `ext`, in any case. */
@@ -1170,12 +1437,105 @@ static int has_extension(const char *name, const char *ext)
     return n >= e && !strcasecmp(name + n - e, ext);
 }
 
+/* --- MGT (+D, DISCiPLE) disks -------------------------------------------- *
+ * Zenobi sold games on +D disks as 48K snapshots, one for each part, which
+ * the disk's loader picks between. The image holds its 80 tracks of ten
+ * 512-byte sectors side by side: track 0 side 0, track 0 side 1, track 1...
+ * The directory is the first four tracks of side 0, two 256-byte entries to
+ * a sector: type, name, sector count (high byte first), first track (bit 7:
+ * side 1) and sector. A file's sectors each end with the track and sector of
+ * the next. A snapshot is the 48K from 0x4000 and nothing else; other files
+ * start with a nine-byte header. */
+
+#define MGT_SIZE	(80 * 2 * 10 * 512)
+#define MGT_ENTRIES	80
+#define MGT_SNAP48	5
+#define MGT_SCREEN	7
+#define MGT_RAM		0xC000
+
+/* Read the first `len` bytes of the file of directory entry `n` into `out`.
+ * Returns 0 if the entry's sectors do not hold that much. */
+static int mgt_file(const uchar *raw, int n, uchar *out, size_t len)
+{
+    /* Entry n is in track n/20 of side 0, whose tracks are every other one. */
+    const uchar *e = raw + (size_t)(n / 20) * 2 * 5120 + (n % 20) * 256;
+    int track = e[13], sector = e[14], count;
+    size_t at = 0;
+
+    for (count = e[11] << 8 | e[12]; count && at < len; count--)
+    {
+	const uchar *s;
+	size_t take = len - at < 510 ? len - at : 510;
+
+	if ((track & 0x7F) >= 80 || sector < 1 || sector > 10)
+	    return 0;
+	s = raw + (size_t)((track & 0x7F) * 2 + (track >> 7)) * 5120
+	    + (sector - 1) * 512;
+	memcpy(out + at, s, take);
+	at += take;
+	track = s[510];
+	sector = s[511];
+    }
+    return at == len;
+}
+
+static void load_mgt(void)
+{
+    long filelen;
+    uchar *raw = read_whole_file(".mgt", &filelen);
+    uchar *img, *snap;
+    int n, found = 0, wanted;
+
+    if (filelen != MGT_SIZE)
+	die("'%s' is not an MGT disk image.", inname);
+    img = calloc(0x10000, 1);
+    snap = calloc(0x10000, 1);
+    if (!img || !snap)
+	die("Out of memory loading '%s'.", inname);
+
+    /* The parts are the snapshots that hold a database, in directory order;
+     * a snapshot of pictures alone (Bulbo) is none. */
+    wanted = tape_part < 1 ? 1 : tape_part;
+    for (n = 0; n < MGT_ENTRIES && found < TAPE_PARTS_MAX; n++)
+    {
+	int type = raw[(size_t)(n / 20) * 2 * 5120 + (n % 20) * 256] & 0x3F;
+
+	if (type == MGT_SNAP48 && mgt_file(raw, n, snap + 0x4000, MGT_RAM)
+	    && find_signature(snap, 0))
+	{
+	    if (++found == 1 || found == wanted)
+		memcpy(img, snap, 0x10000);
+	}
+	else if (type == MGT_SCREEN && !zxloadscreen)
+	{
+	    uchar file[9 + ZX_SCREEN_SIZE];
+
+	    if (mgt_file(raw, n, file, sizeof file)
+		&& (zxloadscreen = malloc(ZX_SCREEN_SIZE)) != NULL)
+		memcpy(zxloadscreen, file + 9, ZX_SCREEN_SIZE);
+	}
+    }
+    free(snap);
+    free(raw);
+    if (!found)
+	die("No Quill database found in '%s'.", inname);
+    tape_parts = found;
+    tape_part = wanted > found ? 1 : wanted;
+    parts_medium = "disk";
+    zx_take(img);
+    free(img);
+    glk_put_string(".mgt disk image loaded.\n");
+    tell_part();
+}
+
 void load_game_file(void)
 {
     /* A Spectrum's RAM from 0x5C00 up, unless the loader says otherwise. */
     arch     = ARCH_SPECTRUM;
     mem_base = 0x5C00;
     mem_size = 0xA400;
+    tape_parts = 1;
+    parts_medium = "tape";
 
     if (has_extension(inname, ".z80"))
 	load_z80();
@@ -1191,6 +1551,8 @@ void load_game_file(void)
 	load_cdt();
     else if (has_extension(inname, ".dsk"))
 	load_dsk();
+    else if (has_extension(inname, ".mgt"))
+	load_mgt();
     else
 	load_snapshot();
 }

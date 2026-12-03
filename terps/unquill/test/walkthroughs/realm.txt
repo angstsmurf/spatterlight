@@ -1,0 +1,199 @@
+# The Realm / The Woodland Realm -- CASA solution 852 (Ian, phian)
+# Compass diagonals are typed ne/nw/se/sw: the game reads "northeast" as north.
+# key press at the title picture
+
+male
+# key press: "any key to continue"
+
+n
+ne
+e
+s
+e
+kiss maiden
+get mirror
+e
+search
+get snake
+i
+w
+w
+n
+ne
+ne
+in
+get duck
+get egg
+n
+n
+nw
+# key press after the knight chases you off
+
+e
+
+nw
+
+nw
+
+in
+give egg
+drop mirror
+get bag
+get mirror
+i
+out
+w
+
+s
+search
+get frog
+n
+nw
+
+nw
+
+w
+
+sw
+nw
+search
+exam nest
+get feather
+se
+sw
+s
+ne
+se
+get bone
+ne
+n
+sw
+get toadstool
+d
+w
+in
+search
+habu ashi
+push boulder
+push boulder
+push boulder
+push boulder
+habu ashi
+get glow-worm
+i
+out
+e
+s
+sw
+nw
+s
+s
+e
+ne
+ne
+n
+nw
+
+w
+
+w
+
+nw
+
+sw
+w
+in
+exam web
+get gossamer
+habu brog
+get skull
+out
+e
+sw
+give bone
+wear cloak
+ne
+ne
+e
+
+e
+
+e
+
+e
+s
+s
+e
+s
+n
+in
+get ball
+out
+s
+s
+e
+ne
+search
+habu seth
+# key press after squeezing in
+
+e
+ibat seth
+u
+u
+get bow
+d
+n
+u
+u
+open chest
+get page
+get tooth
+get arrow
+d
+# one more turn so the goblins arrest you, then a key press
+look
+
+habu seth
+# key press
+
+sw
+w
+n
+n
+w
+ibat vroc
+nw
+get chalice
+se
+s
+sw
+sw
+w
+sw
+in
+get carrot
+out
+read page
+
+ibat frum
+
+ne
+e
+ne
+ne
+n
+nw
+w
+sw
+sw
+s
+ne
+# key press: the wizard greets you
+
+shoot wizard
+se
+ne
+n
+sw
+habu thol

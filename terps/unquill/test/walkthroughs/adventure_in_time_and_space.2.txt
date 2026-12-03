@@ -1,0 +1,298 @@
+# Adventure in Time and Space, part 2
+# CASA solution 6990 (walk-through by Dorothy Millard, C64)
+# key at the title page, load question, key, then the password
+# Part 2 password: reaction (typed after the title key, load question and a key)
+
+no
+
+reaction
+examine rocks
+examine flint
+get rock
+d
+# key press
+
+u
+w
+search undergrowth
+climb rope
+examine ground
+feel ground
+get salt
+examine crevice
+wait
+# more turns until the eyes adjust (wait alone does not count)
+look
+look
+look
+look
+examine crevice
+get package
+examine package
+unwrap package
+d
+e
+n
+n
+examine ice
+get string
+break ice
+drop rock
+get string
+throw salt
+n
+insert string
+drop explosives
+light fuse
+e
+n
+get sword
+buy sword
+remove clothes
+trade clothes
+s
+wear armour
+e
+fight knight
+n
+s
+w
+n
+remove armour
+trade armour
+wear clothes
+s
+e
+s
+examine trophies
+examine pictures
+examine bench
+examine publican
+buy drink
+drink drink
+examine table
+n
+n
+get stew
+examine stew
+s
+e
+examine lady
+give stew
+w
+s
+look mouth
+n
+w
+w
+s
+s
+u
+# key press
+
+insert yellow
+# key press
+
+u
+u
+search vegetation
+get bucket
+examine bucket
+d
+d
+s
+climb tree
+break branch
+d
+get branch
+s
+examine pond
+get slime
+w
+clear snow
+get lamp
+examine lamp
+n
+n
+yes
+n
+get wood
+e
+e
+examine monster
+throw slime
+n
+e
+buy equipment
+drop pouch
+get lamp
+show lamp
+# key press
+
+d
+s
+s
+e
+# key press
+
+e
+examine sand
+follow footprints
+examine boulder
+move boulder
+lever boulder
+s
+w
+d
+n
+n
+drop equipment
+drop bucket
+drop wood
+insert black
+# key press
+
+n
+w
+read magazine
+examine clock
+wind clock
+e
+read sign
+# key press
+
+wait
+# further turns until the guard rushes past
+look
+look
+n
+e
+drop clothes
+get suit
+examine suit
+wear suit
+w
+# key press: the guard salutes
+
+n
+e
+get pick
+w
+w
+# key press: the door closes
+
+examine bench
+press 1
+press 2
+press 3
+press 4
+press 5
+press 6
+examine cupboard
+get whistle
+press 7
+press 8
+e
+s
+# key press: the guard salutes
+
+w
+examine desk
+get clip
+e
+# key press: the guard salutes
+
+s
+w
+nw
+open door
+pick lock
+n
+# key press: the door slams
+
+w
+examine rocks
+use pick
+get sliver
+examine sliver
+sw
+s
+examine tree
+pick fruit
+cut fruit
+s
+se
+e
+show sliver
+# key press
+
+u
+examine pedestal
+d
+n
+e
+drop pick
+drop suit
+insert silver
+# key press
+
+examine opening
+examine card
+s
+s
+s
+w
+examine rat
+throw pip
+s
+examine paintings
+move painting
+s
+e
+# key press: the door slams
+
+examine bar
+examine food
+enter bar
+push switch
+s
+read sign
+# key press
+
+examine door
+insert card
+e
+s
+examine wolfhound
+give food
+e
+s
+blow whistle
+s
+move crates
+get sledgehammer
+examine sledgehammer
+s
+examine safe
+dial 1968
+examine safe
+w
+s
+smash door
+s
+examine shelves
+get solvent
+examine solvent
+n
+w
+clean key
+use solvent
+n
+w
+n
+n
+insert gold
+# key press
+
+
+

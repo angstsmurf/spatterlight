@@ -1,0 +1,140 @@
+# Jhothamia 6 -- CASA 984, Solution 1338 (Wilko Schroeter, 2003)
+# empty lines are key presses
+
+
+
+exam door
+exam map
+take map
+n
+exam furniture
+exam stick
+take stick
+exam hair
+take hair
+w
+exam pot
+take pot
+make brush
+exam brush
+drop pot
+exam safe
+type 4
+l
+exam weld
+take weld
+exam anti
+take anti
+wear anti
+exam space
+take space
+exam tin
+take tin
+exam laser
+take laser
+e
+exam door
+tin door
+n
+exam door
+tin door
+drop tin
+exam light
+remove cover
+l
+exam light
+remove bulb
+exam socket
+charge gun
+type button
+n
+take spanner
+s
+s
+e
+drop brush
+drop spanner
+w
+exam door
+exam box
+type oe
+l
+exam key
+take key
+take door
+e
+weld door
+l
+exam shield
+remove anti
+drop anti
+take spanner
+wear space
+fit key
+stop rail
+with weld
+board train
+
+remove space
+drop space
+drop key
+e
+exam thing
+take thing
+remove bolt
+exam fuse
+take fuse
+w
+s
+s
+s
+e
+drop spanner
+drop thing
+drop fuse
+take heat
+take battery
+take nail
+take wire
+make iron
+exam iron
+take fuse
+take solder
+w
+w
+exam equipment
+exam components
+take components
+e
+s
+exam sign
+say the password
+e
+fit fuse
+w
+n
+n
+w
+board train
+d
+e
+e
+shoot robot
+drop gun
+w
+s
+exam bench
+exam man
+exam book
+take book
+take man
+n
+e
+go through
+exam flight
+fit flight
+l
+exam flight
+type door
+l
+type start

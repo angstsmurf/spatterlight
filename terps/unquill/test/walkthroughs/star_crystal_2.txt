@@ -1,0 +1,403 @@
+# Star Crystal, expanded release (both "Alternate" tapes: same database)
+# Derived from star_crystal.txt (CASA solution 1117 by Terri Sheehan) and the database
+# the blank line after GIVE ROSE is a key press; 'with hammer' is a command (draws the bolt)
+inventory
+e
+n
+enter
+examine bottles
+hag
+leave
+s
+se
+e
+s
+search bushes
+follow path
+enter
+take gauntlets
+wear gauntlets
+leave
+n
+n
+n
+up
+take rope
+up
+e
+take potion
+e
+n
+e
+e
+n
+throw rope
+climb rope
+w
+enter
+take rose
+leave
+e
+down
+shake rope
+take rope
+s
+s
+s
+w
+e
+se
+s
+e
+e
+enter
+up
+take wire
+down
+kick door
+down
+take keg
+examine keg
+up
+up
+drop keg
+stand on keg
+take mask
+examine mask
+down
+take keg
+down
+leave
+w
+down
+n
+nw
+down
+down
+s
+w
+nw
+n
+enter
+give rose
+
+leave
+s
+se
+drug ale
+s
+give keg
+search giant
+take boots
+cross bridge
+up
+e
+e
+enter
+read inscription
+w
+down
+sw
+search dwarf
+take compass
+sw
+w
+drop boots
+enter
+s
+w
+s
+take lamp
+n
+e
+open door
+e
+drop lamp
+take bearskin
+wear bearskin
+take lamp
+examine barrel
+w
+n
+leave
+light lamp
+enter
+s
+w
+w
+tie rope
+lower rope
+e
+e
+e
+wait
+wait
+fill lamp
+w
+n
+leave
+light lamp
+enter
+s
+w
+w
+down
+s
+w
+throw bottle
+take staff
+e
+n
+up
+examine staff
+e
+e
+n
+leave
+remove bearskin
+drop bearskin
+take boots
+ne
+drop lamp
+ne
+up
+w
+up
+e
+e
+enter
+place staff
+sawd
+take sword
+take staff
+examine staff
+leave
+w
+down
+se
+cross log
+n
+shake log
+cross log
+s
+s
+use compass
+sw
+rocz
+wave staff
+drop compass
+cross stones
+s
+search bushes
+wear boots
+take bar
+examine staff
+lever grid
+hide
+wait
+grab bushes
+leave
+lever grid
+drop bar
+enter drain
+w
+w
+take jewels
+e
+ladr
+wave staff
+wave staff
+up
+open door
+w
+s
+open chest
+hide
+leave
+remove gauntlets
+drop gauntlets
+pick lock
+drop wire
+e
+take axe
+take hammer
+w
+s
+s
+up
+up
+strangle guard
+open door
+up
+drop jewels
+down
+w
+s
+search bed
+take ring
+wear ring
+open drawer
+use axe
+take talisman
+wear talisman
+throw axe
+examine talisman
+n
+examine studs
+push studs
+n
+take brass key
+s
+e
+take trident
+down
+down
+n
+throw trident
+search
+take steel
+drop hammer
+s
+up
+up
+s
+take clarion
+n
+down
+# shadow hall: brass door and the goblet; then round by the flame column (RUN E)
+down
+n
+up
+enter
+read inscription
+enter
+blow clarion
+w
+s
+use sword
+use brass
+drop brass
+enter
+take goblet
+e
+s
+fill goblet
+n
+e
+run e
+s
+up
+e
+down
+take hammer
+up
+enter
+enter
+blow clarion
+# the prisoner's bone for the hound in the courtyard
+w
+down
+move slab
+drink
+move slab
+enter
+use steel key
+drop steel key
+take bone
+leave
+up
+w
+throw bone
+# refill; the marble cube is inside the flame; pentagram and the Dark One
+e
+s
+s
+fill goblet
+n
+enter fire
+use hammer
+wear mask
+take ball
+enter fire
+crawl
+use sword
+enter pentagram
+ordu necr
+w
+n
+w
+throw ball
+s
+stand still
+e
+orce sudr
+leave
+crawl
+e
+run e
+s
+# the tower: the woman and the casket (the sword kills her once the Dark One is dead)
+up
+enter
+blow clarion
+w
+w
+enter
+up
+up
+yes
+open casket
+use sword
+open casket
+take crystal
+down
+leave
+e
+e
+blow clarion
+e
+drop clarion
+e
+down
+# the rest as in the original release
+n
+w
+read notice
+take charcoal
+e
+s
+e
+s
+take bread
+n
+w
+s
+use sword
+up
+up
+up
+drink
+with hammer
+open door
+drop goblet
+drop hammer
+take jewels
+w
+offer charcoal
+turn winch
+ride dragon
+take compass
+w
+use compass
+ne
+cross log
+n
+nw
+w
+offer bread
+cross bridge
+drop jewels
+n
+nw
+w
+board boat

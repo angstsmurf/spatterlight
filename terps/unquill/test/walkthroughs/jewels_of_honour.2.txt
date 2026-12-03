@@ -1,0 +1,96 @@
+# The Jewels of Honour, part 2. CASA solution 1150, Terri Sheehan.
+# Empty lines: title pages and the pauses after CAST LEVITATION, climbing out of the river,
+# FATHER HELP and GIVE BAG. "up out" is typed as one command (U OUT). REDESCRIBE (not understood) omitted.
+
+drop hook
+give sword
+out
+adventure
+out
+e
+cast levitation
+
+n
+e
+n
+n
+look behind shelf
+take loaf
+eat loaf
+s
+s
+take spell
+examine spell
+w
+n
+n
+examine plaque
+bend plaque
+take coin
+examine coin
+dictionary
+e
+in
+e
+take match
+w
+out
+w
+s
+s
+w
+lift boulder
+give coin
+gypsy lift
+take dagger
+examine dagger
+s
+examine device
+examine jewel
+wait
+take jewel
+examine jewel
+n
+e
+n
+w
+n
+jump over
+up out
+
+e
+s
+n
+e
+w
+n
+wear helmet
+in car
+take pick
+hit rock
+pull jewel
+take jewel
+examine jewel
+drop pick
+cast summoning
+examine father
+father help
+
+go path
+w
+s
+e
+examine caravan
+in
+examine chest
+open chest
+examine chest
+light match
+drop lighted match
+take bag
+out
+put jewels in bag
+s
+wait
+give bag
+

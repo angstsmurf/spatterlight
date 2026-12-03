@@ -107,7 +107,12 @@ in the snapshots I have examined.
 
 #include <getopt.h>
 
+#include <stdlib.h>
+#include <string.h>
+
+#include "display.h"
 #include "load.h"
+#include "vises.h"
 
 __attribute__((noreturn)) void die(char *fmt, ...)
 {
@@ -178,13 +183,18 @@ glkunix_argumentlist_t glkunix_arguments[] = {
     { NULL, glkunix_arg_End, NULL }
 };
 
+/* The database version the command line asked for (-l), which each part
+ * of a game starts from. */
+static char dbver_option = 0;
+
 /* Say how to run UnQuill. The Glk library then ends without a window. */
 static int usage(const char *title)
 {
-    fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx and .t64\n"
-		    "files, and from CPCEMU and VICE snapshots.\n");
-    fprintf(stderr, "Usage: %s [-l] game\n", title);
+    fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx, .mgt and\n"
+		    ".t64 files, and from CPCEMU and VICE snapshots.\n");
+    fprintf(stderr, "Usage: %s [-l] [-p part] game\n", title);
     fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
+    fprintf(stderr, "    -p  start at this part of a tape or disk that holds several\n");
     return FALSE;
 }
 
@@ -200,11 +210,12 @@ int glkunix_startup_code(glkunix_startup_t *data)
 #endif
 
 
-    while ((c = getopt(data->argc, data->argv, "l")) != -1)
+    while ((c = getopt(data->argc, data->argv, "lp:")) != -1)
     {
 	switch (c)
 	{
-	case 'l': dbver = 10; break;
+	case 'l': dbver = dbver_option = 10; break;
+	case 'p': tape_part = atoi(optarg); break;
 	default: return usage(data->argv[0]);
 	}
     }
@@ -337,7 +348,10 @@ static void parse_header(ushort zxptr)
     else if (arch != ARCH_SPECTRUM || !(sysbase = early_runner_sysbase(zxptr)))
 	sysbase = udgbase + 168;	/* just after the UDGs */
     if (!dbver && arch == ARCH_SPECTRUM)
+    {
 	early_runner_clock(zxptr);
+	early_text_init();
+    }
     conntab = zword(zxptr + 14 + (dbver ? 2 : 0));
     if (dbver)
 	objmap = zword(zxptr + 22);
@@ -348,6 +362,10 @@ static void parse_header(ushort zxptr)
  * again; besides yes and no it takes "#undo", which goes back to the move
  * before the end and plays on, without starting again (and so without the
  * introduction). */
+static int load_next_part(void);
+static int load_wanted_part(void);
+static int offer_next_part(void);
+
 static void run_game(void)
 {
     ramsaved = 0;
@@ -360,8 +378,21 @@ static void run_game(void)
 	for (;;)
 	{
 	    playgame();
+	    if (load_wanted_part())
+		break;	/* another part of the tape starts */
 	    if (estop)
 		break;	/* an emergency stop: the game restarts */
+	    if (load_next_part())
+		break;	/* the next part starts, and loads the position */
+	    if (tape_part < tape_parts)
+	    {
+		int answer = offer_next_part();
+
+		if (answer == END_UNDO)
+		    continue;
+		if (answer == END_AGAIN)
+		    break;	/* the next part starts */
+	    }
 	    sysmess(13);
 	    opch32('\n');
 	    switch (end_game_prompt())
@@ -379,6 +410,128 @@ static void run_game(void)
     }
 }
 
+/* Read the game file and its database. */
+/* Whether the runner has the extra PAUSE functions (selected by flag 28):
+ * later Spectrum runners do, with a dispatch that starts LD A,(5B1C); CP n
+ * (Earthshock, The Big Sleaze). Plain runners, Brian the Bold's among them,
+ * never read flag 28 and only pause, so a game there can keep its own
+ * marker in flag 28. Other machines' runners keep the old behaviour. */
+static char find_pause_functions(void)
+{
+    static const uchar sig[] = { 0x3A, 0x1C, 0x5B, 0xFE };
+    long i;
+
+    if (arch != ARCH_SPECTRUM)
+	return dbver > 0;
+    for (i = 0; i + (long)sizeof sig <= 0x10000; i++)
+	if (!memcmp(&zxmemory[i], sig, sizeof sig))
+	    return 1;
+    return 0;
+}
+
+static void load_database(void)
+{
+    ushort db;
+
+    load_game_file();
+    db = find_database();
+    if (arch == ARCH_SPECTRUM)	/* the signature's INK n, PAPER n */
+	screen_colours = (uchar)((zmem(db - 12) & 7) | (zmem(db - 10) & 7) << 3);
+    parse_header(db);
+    fix_known_games(db);	/* repairs to broken databases */
+    pause_functions = find_pause_functions();
+}
+
+/* Load the game anew, from the file now in infile, ready to run. */
+static void reload_database(void)
+{
+    dbver = dbver_option;
+    memset(zxmemory, 0, sizeof zxmemory);
+    ramsaved = 0;		/* a RAMSAVE was the old part's */
+    vises_reset();
+    glyphs_forget();
+    load_database();
+    show_zx_loadscreen();
+}
+
+/* Start part n of the game's tape. */
+static void load_tape_part(int n)
+{
+    tape_part = n;
+    rewind(infile);
+    reload_database();
+}
+
+/* Start the part #part asked for. Returns 0 if it asked for none. */
+static int load_wanted_part(void)
+{
+    int n = part_wanted;
+
+    if (!n)
+	return 0;
+    part_wanted = 0;
+    glk_put_string("\n");
+    load_tape_part(n);
+    return 1;
+}
+
+/* A part has ended without keeping a position, and its tape holds another.
+ * The game doesn't say whether it was won, so ask: END_AGAIN if the next
+ * part has been loaded, END_QUIT if not, or END_UNDO. */
+static int offer_next_part(void)
+{
+    int answer;
+
+    glk_printf("\n[The %s holds part %d of %d next. Load it?] ",
+	       parts_medium, tape_part + 1, tape_parts);
+    answer = end_game_prompt();
+    if (answer == END_AGAIN)
+    {
+	glk_put_string("\n");
+	load_tape_part(tape_part + 1);
+    }
+    return answer;
+}
+
+/* When a part that kept its position for the next one has ended, start
+ * the next part in its place: the next on the same tape, or else the next
+ * file (see parts.c). Returns 0 if there is none. */
+static int load_next_part(void)
+{
+    static char *owned = NULL;	/* inname, when it is ours */
+    char *next;
+    const char *slash;
+    FILE *f;
+
+    if (tape_part < tape_parts && part_kept())
+    {
+	glk_printf("\n[The next part on the %s is loaded.]\n\n", parts_medium);
+	load_tape_part(tape_part + 1);
+	return 1;
+    }
+
+    next = next_part_file();
+    if (!next)
+	return 0;
+    if ((f = fopen(next, "rb")) == NULL)
+    {
+	free(next);
+	return 0;
+    }
+    slash = strrchr(next, '/');
+    glk_put_string("\n[The next part, ");
+    glk_put_string((char *)(slash ? slash + 1 : next));
+    glk_put_string(", is loaded.]\n\n");
+
+    fclose(infile);
+    infile = f;
+    free(owned);
+    inname = owned = next;
+    tape_part = 1;
+    reload_database();
+    return 1;
+}
+
 /* Open the main window and load the game, ready to run. */
 void unquill_load(void)
 {
@@ -390,8 +543,7 @@ void unquill_load(void)
     }
     glk_set_window(mainwin);
 
-    load_game_file();
-    parse_header(find_database());
+    load_database();
 }
 
 void glk_main(void)

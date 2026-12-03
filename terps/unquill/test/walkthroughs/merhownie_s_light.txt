@@ -1,0 +1,338 @@
+# Merhownie's Light (ZX, K-Soft, Steve Kendall) - CASA solution 7185 (game 3097), by Dorothy Millard
+# key press
+
+# key press
+
+i
+examine souwester
+examine boots
+examine captain
+hello captain
+examine crate
+open crate
+get crate
+go below
+examine sextant
+examine compass
+get torch
+examine torch
+get box
+examine box
+# "u": the earlier build has no up exit here, only "go above"
+go above
+# key press
+
+wait
+wait
+wait
+wait
+wait
+wait
+throw crate
+throw tin
+jump ashore
+# key press
+
+up
+# key press
+
+up
+# key press
+
+up
+# key press
+
+east
+# key press
+
+open metal
+examine oildrum
+move oildrum
+move oildrum
+move oildrum
+move oildrum
+drop torch
+go hatch
+get knife
+get sphere
+examine sphere
+up
+drop sphere
+drop knife
+up
+# key press
+
+up
+go room
+# key press
+
+examine bunk
+lift mattress
+# key press
+
+go hatch
+up
+# key press
+
+get mattress
+empty mattress
+# key press
+
+drop mattress
+get battery
+examine battery
+examine radio
+examine table
+examine chair
+examine stove
+leave room
+down
+# key press
+
+down
+get torch
+insert battery
+get knife
+leave lighthouse
+# key press
+
+south
+# key press
+
+down
+# key press
+
+down
+# key press
+
+east
+# key press
+
+east
+# key press
+
+torch on
+east
+get crowbar
+west
+# key press
+
+west
+# key press
+
+west
+# key press
+
+down
+# key press
+
+open crate
+# key press
+
+drop knife
+drop crowbar
+get rope
+up
+# key press
+
+up
+# key press
+
+up
+# key press
+
+east
+# key press
+
+examine well
+tie rope
+climb down
+# key press
+
+get bucket
+examine bucket
+empty bucket
+drop bucket
+get key
+climb up
+west
+west
+west
+nw
+se
+ne
+look up
+push boards
+up
+leave lighthouse
+# key press
+
+south
+# key press
+
+down
+# key press
+
+down
+# key press
+
+down
+# key press
+
+get tin
+unlock tin
+drop key
+get bible
+drop tin
+read bible
+drop bible
+drop torch
+# the beans are left alone: the ladder needs empty hands and the empty tin cannot be dropped
+up
+# key press
+
+up
+# key press
+
+up
+# key press
+
+east
+# key press
+
+open metal
+get can
+fill can
+up
+# key press
+
+up
+go room
+# key press
+
+get cloth
+leave room
+up
+# key press
+
+up
+# key press
+
+up
+# key press
+
+clean lamp
+# key press
+
+drop cloth
+fill lamp
+drop can
+light lamp
+# key press
+
+go out
+# key press
+
+go round
+# key press
+
+up
+# key press
+
+examine conductor
+down
+# key press
+
+go round
+# key press
+
+go in
+# key press
+
+down
+# key press
+
+down
+# key press
+
+down
+down
+# key press
+
+down
+leave lighthouse
+# key press
+
+south
+# key press
+
+down
+# key press
+
+down
+# key press
+
+down
+# key press
+
+drop souwester
+drop boots
+dive off
+follow chain
+down
+go cave
+# key press
+
+up
+# key press
+
+north
+# key press
+
+nw
+# key press
+
+examine barrel
+examine skeleton
+get skeleton
+get skull
+empty skull
+get bullet
+drop skull
+examine bullet
+se
+# key press
+
+south
+# key press
+
+down
+# key press
+
+leave cave
+up
+up
+up
+# key press
+
+up
+# key press
+
+up
+# key press
+
+up
+# key press
+
+east
+# key press
+
+open metal
+# "u 10": climb to the tenth step
+up 10
+# key press
+
+remove stone
+# the book has to be taken before it can be read
+get book
+read book

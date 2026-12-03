@@ -1,0 +1,48 @@
+# Ankebergsaventyret (Stefan Andersson, 1987, Swedish), zxdb 0005950
+# No published solution; worked out from the database.
+# The witch has kidnapped the nephews; find them in her castle.
+# The keys 7, 8 and 9 stand for the Swedish letters A-ring, A- and O-umlaut.
+#
+# Title screen
+
+
+# Out into town: a rope in the playground, a wash tub outside the workshop
+g7 ut
+s
+v
+ta rep
+e
+e
+ta balja
+# Through the park to the country; Mother Duck gives sandwiches
+v
+s
+e
+e
+# Down the river in the tub, and lasso the rock before the waterfall
+s
+g9r lasso
+sl8pp balja
+kasta lasso
+# Climb a pine in the forest; the squirrels show the way to the castle
+s
+kl8ttra tr8d
+unde h7l
+s8g ja
+# Feed the albatross, which then flies you over the moat
+mata f7gel
+s8g ja
+# In through the window and down in the lift (red button)
+hopp f9ns
+g7 hiss
+tryck r9d
+# To the dining hall: the suit of armour opens a panel
+e
+e
+n
+n
+unde rust
+g7 panel
+# The trap door to the tower room
+9ppna lucka
+ner

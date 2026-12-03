@@ -1,0 +1,66 @@
+# Douglas Perkins - Computer Killer (Italian) - CASA 5787
+# Author: Bonaventura Di Bello
+# Route from Marco Vallarino's walkthrough of the C64 version (CASA solution 12486)
+# title pages (the walkthrough's opening DEFCOM is a C64 command, not a
+# word of this Spectrum version)
+
+
+esci
+e
+se
+entra
+s
+guarda specchio
+star key
+# the lift leaves you one room further north than on the C64
+s
+s
+se
+s
+esamina cadavere
+prendi dispositivo
+se
+so
+s
+prendi cavo
+prendi trapano
+n
+ne
+no
+n
+o
+so
+esamina parete
+taglia parete
+entra nello squarcio
+prendi torcia
+distruggi apparecchiature
+esci
+ne
+s
+scendi
+scendi
+sali sul missile
+digita 666
+scendi
+su
+lega cavo a scaletta
+accendi torcia
+entra apertura
+calati nel pozzo
+o
+posa dispositivo
+innesca dispositivo
+e
+su
+e
+su
+n
+n
+entra nicchia
+
+# wait until the device blows up
+aspetta
+aspetta
+aspetta
+

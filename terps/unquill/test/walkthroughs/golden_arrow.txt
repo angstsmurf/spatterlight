@@ -1,0 +1,45 @@
+# Golden Arrow (M. Price, Kayem). CASA solution 7133, walkthrough with
+# Dorothy Millard. Empty lines are "Press any key" presses (four title and
+# introduction pages, after ASK FERRYMAN, after GIVE GOLD, before the ending).
+
+
+
+
+i
+w
+s
+ask ferryman
+
+get map
+s
+sw
+s
+s
+light torch
+w
+w
+sw
+examine chest
+open chest
+e
+e
+give gold
+
+u
+s
+s
+s
+sw
+w
+w
+se
+e
+e
+sw
+w
+e
+s
+s
+s
+golden arrow
+

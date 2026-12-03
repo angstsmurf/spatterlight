@@ -1,0 +1,301 @@
+# Resistance, 2021 edition (Andy McDermott). CASA 7948, solution 21134.
+# Empty lines are key presses. Added: "s" to leave the garage with the bike
+# (and "s, e" where the solution says "se" from there).
+
+get cup
+s
+se
+e
+e
+s
+s
+get sticks
+s
+s
+
+s
+examine sacks
+get poison
+n
+n
+n
+n
+w
+w
+s
+scare bruel
+get newspapers
+drop pamphlets
+n
+e
+e
+wait
+s
+e
+e
+open oven
+drop newspapers
+w
+w
+s
+s
+s
+
+n
+n
+n
+wait
+s
+e
+e
+get flour
+get eclairs
+w
+use pump
+use flour
+use paste
+w
+w
+use poster
+e
+n
+use poster
+w
+w
+use poster
+use poison
+e
+s
+give eclair
+use telephone
+say milice
+n
+use poster
+e
+s
+s
+s
+s
+
+drop knife
+n
+n
+n
+w
+w
+n
+get bike
+s
+e
+e
+e
+e
+drop bike
+n
+talk doctor
+s
+s
+talk blacksmith
+n
+ne
+get bottles
+sw
+get bike
+w
+w
+drop bike
+w
+w
+n
+give medicine
+get spanner
+s
+nw
+n
+get knife
+s
+se
+e
+e
+s
+w
+use key
+n
+u
+n
+open window
+use knife
+s
+d
+s
+s
+s
+drop flag
+n
+e
+s
+s
+s
+
+n
+n
+e
+use spanner
+w
+n
+w
+w
+n
+talk kubdel
+s
+e
+e
+wait
+s
+e
+e
+open oven
+drop petrol
+
+e
+use spanner
+w
+s
+s
+s
+
+drop knife
+n
+n
+n
+w
+w
+n
+get bike
+s
+e
+e
+e
+e
+drop bike
+s
+get charcoal
+n
+get bike
+w
+w
+drop bike
+w
+w
+nw
+n
+get knife
+kill danard
+kill danard
+kill danard
+
+
+drop knife
+se
+e
+n
+examine desk
+examine letter
+examine smudge
+s
+e
+s
+w
+n
+w
+examine desk
+e
+s
+e
+e
+wash bloodstains
+w
+n
+get bike
+e
+e
+drop bike
+e
+examine grimault
+examine sancoeur
+examine ramier
+w
+get bike
+w
+w
+drop bike
+s
+s
+s
+s
+accuse ramier
+
+
+n
+n
+n
+get bike
+w
+drop bike
+n
+get scythe
+s
+get bike
+w
+nw
+w
+drop bike
+use scythe
+n
+n
+w
+use explosives
+
+s
+s
+get bike
+e
+se
+e
+w
+nw
+w
+drop bike
+n
+n
+w
+w
+examine wall
+w
+w
+examine chateau
+throw bottles
+
+e
+listen
+s
+examine crate
+n
+e
+d
+e
+listen
+hide
+e
+get hatchet
+wait
+wait
+kill nazi
+examine nazi
+get gun
+w
+use hatchet
+shoot pool
+
+
+

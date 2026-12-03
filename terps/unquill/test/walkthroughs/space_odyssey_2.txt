@@ -1,0 +1,28 @@
+# Space Odyssey Part Five (SpaceOdyssey.tzx, Spectrum, Quill) - winning script,
+# derived from the game database (no published solution). The first two lines are key presses.
+
+
+n
+press button
+enter lift
+press 1
+leave lift
+e
+e
+get bin
+w
+n
+examine chair
+read paper
+e
+move painting
+dial 3294
+w
+s
+w
+enter lift
+press b
+leave lift
+s
+up
+break window

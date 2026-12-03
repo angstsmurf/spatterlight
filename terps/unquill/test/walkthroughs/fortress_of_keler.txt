@@ -1,0 +1,601 @@
+# Fortress of Keler (B. Kitts, Hamster Software) - CASA solution 1585 by Terri Sheehan
+# games/solutions/casa/1171_Fortress_of_Keler/Solution_1585_Fortress_of_Keler.txt
+# blank lines are key presses
+
+i
+help
+open sesame
+
+
+se
+s
+take dagger
+n
+nw
+sw
+s
+examine cauldron
+n
+w
+ne
+e
+help
+w
+sw
+w
+n
+e
+take stepladder
+help
+w
+s
+drop ladder
+climb ladder
+take lantern
+i
+e
+e
+ne
+n
+se
+open cupboard
+nw
+s
+se
+e
+e
+examine jacket
+take long thin key
+n
+take bowl
+give dagger
+take bowl
+s
+w
+w
+nw
+sw
+s
+fill bowl
+fill lantern
+drop bowl
+n
+ne
+n
+n
+s
+se
+unlock cupboard
+open cupboard
+drop long thin key
+nw
+s
+se
+e
+n
+e
+open wardrobe
+in wardrobe
+take cloak
+drop cloak
+redescribe
+pull hook
+light lantern
+out
+read book
+in wardrobe
+pull hook
+out
+w
+s
+w
+nw
+sw
+w
+drop tinderbox
+ne
+w
+take vial
+help
+w
+look mustard
+take mustard
+e
+e
+sw
+e
+ne
+se
+e
+nw
+n
+n
+pour water
+n
+help
+eat onions
+s
+s
+s
+se
+w
+nw
+sw
+w
+w
+n
+e
+e
+e
+nw
+examine desk
+open draw
+take ornate key
+w
+n
+nw
+e
+w
+se
+e
+take sword
+e
+s
+examine letters
+take card
+n
+w
+w
+s
+e
+se
+e
+hit humanoid
+drop sword
+redescribe
+take key
+e
+wind clock
+w
+w
+w
+w
+w
+s
+e
+drop card
+drop mustard
+e
+ne
+se
+e
+n
+n
+n
+se
+s
+unlock door
+drop ornate key
+open door
+s
+take belt
+n
+wear belt
+w
+take soap
+e
+take wand
+nw
+s
+e
+nw
+examine jar
+take jar
+drop jar
+take ring
+wear ring
+drop soap
+se
+w
+s
+s
+w
+nw
+# the telephone is north and south-east of here (missing from the solution)
+n
+se
+dial 728474
+nw
+n
+n
+w
+open chest
+unlock chest
+drop key
+open chest
+read book
+help
+e
+help
+remove ring
+drop ring
+remove belt
+drop belt
+drop wand
+e
+w
+s
+s
+s
+sw
+w
+w
+n
+e
+e
+look cinnamon
+take cinnamon
+e
+nw
+ne
+e
+n
+look wood chips
+take wood chips
+w
+w
+nw
+s
+s
+s
+e
+e
+ne
+se
+e
+n
+n
+e
+look dodo
+redescribe
+take feather
+w
+s
+s
+w
+nw
+n
+n
+n
+drop feather
+drop wood chips
+drop cinnamon
+drop wand
+s
+s
+s
+sw
+w
+take card
+take mustard
+ne
+e
+left 5
+right 2
+left 3
+left 7
+right 10
+open safe
+take bar
+w
+sw
+e
+ne
+n
+n
+n
+take wand
+venire ire
+tap bowl
+drop wand
+down
+up
+sw
+e
+s
+s
+s
+w
+w
+w
+n
+sw
+w
+examine painting
+help
+sw
+s
+help
+light web
+take turkey
+eat turkey
+e
+n
+w
+n
+give card
+take axe
+e
+e
+s
+s
+hit door
+drop axe
+w
+take figurine
+e
+n
+n
+w
+w
+nw
+take pouch
+se
+s
+e
+drop pouch
+n
+take bell
+s
+drop bell
+drop figurine
+drop mustard
+e
+ne
+s
+e
+e
+e
+n
+n
+n
+w
+ne
+e
+s
+help
+s
+take mask
+sw
+take incense
+n
+w
+sw
+help
+take stake
+n
+ne
+e
+nw
+drop bar
+se
+e
+s
+ne
+wear mask
+take stone
+sw
+sw
+drop stake
+take wood
+ne
+n
+w
+w
+sw
+s
+ne
+ne
+drop stone
+take helmet
+take tube
+wear helmet
+take armour
+wear armour
+take stone
+sw
+sw
+n
+ne
+w
+sw
+e
+s
+s
+s
+w
+w
+w
+n
+throw stone
+redescribe
+take bone
+sw
+w
+nw
+give bone
+e
+look bible
+take stepladder
+w
+se
+drop stepladder
+sw
+hit humanoid
+remove armour
+drop armour
+remove helmet
+drop helmet
+take tube
+ne
+moses
+
+w
+light wood
+e
+s
+take casket
+n
+pull lever
+
+drop casket
+remove mask
+drop mask
+take figurine
+nw
+ne
+take tube
+drop figurine
+light incense
+take tube
+sw
+se
+take pouch
+e
+ne
+s
+e
+e
+e
+n
+n
+n
+w
+ne
+e
+e
+drop tube
+drop tube
+drop tube
+drop pouch
+w
+w
+sw
+e
+s
+s
+s
+w
+w
+w
+n
+sw
+w
+take casket
+take stepladder
+take mustard
+take bell
+e
+ne
+s
+e
+e
+e
+n
+n
+n
+w
+ne
+e
+e
+drop casket
+take pouch
+e
+s
+sw
+sw
+drop pouch
+light pouch
+ne
+se
+take rope
+nw
+drop rope
+sw
+e
+e
+e
+ring bell
+drop bell
+take tube
+w
+w
+take tumbler
+w
+ne
+ne
+n
+w
+e
+nw
+drop tumbler
+se
+w
+take casket
+ne
+drop mustard
+sw
+n
+drop casket
+s
+e
+s
+sw
+take hammer
+take stake
+sw
+se
+drop stepladder
+nw
+ne
+take rope
+sw
+se
+up
+hammer stake
+down
+take ruby
+up
+drop hammer
+rope stake
+down
+
+w
+s
+e
+e
+ne
+s
+e
+e
+e
+n
+n
+n
+w
+ne
+e
+e
+e
+n
+drop ruby
+s
+ne
+drop wand
+sw
+w
+w
+n
+pull lever
+# key press for the ending (the score, 100, is then printed)
+

@@ -1,0 +1,146 @@
+# For Your Thighs Only (Zodiac Software), part 2 - CASA solution 9502 by Dorothy Millard
+# games/solutions/casa/212_For_Your_Thighs_Only/Solution_9502_For_Your_Thighs_Only.txt
+# loads the position saved at the end of part 1; blank lines are key presses
+
+
+examine compartment
+look
+get spanner
+get key
+
+insert key
+
+drive to airport
+
+
+out
+
+
+read sign
+
+w
+
+enter cafe
+
+
+
+talk to waitress
+give butter
+
+get bag
+examine bag
+out
+
+enter toilet
+
+
+drop skin
+
+
+examine urinal
+enter cubicle
+get paper
+examine paper
+out
+out
+e
+
+e
+
+examine foreigner
+enter jet
+
+
+talk to foreigner
+
+
+wait
+use flares
+
+
+
+w
+s
+examine kangaroo
+talk to kangaroo
+
+buy glue
+w
+
+go studio
+
+
+
+c
+
+
+
+
+get shaker
+n
+
+
+
+
+get photograph
+s
+out
+e
+n
+e
+s
+
+e
+
+
+
+give bag
+
+
+get plant
+examine plant
+make cocktail
+w
+n
+w
+n
+
+e
+
+ne
+
+examine guard
+stick photo
+enter hq
+
+
+
+wait
+
+
+climb paper
+enter rocket
+
+
+out
+e
+enter crater
+
+
+
+throw fleas
+
+nw
+
+
+
+throw toupee
+
+
+
+give cocktail
+
+u
+throw spanner
+# key press for the closing text and score
+

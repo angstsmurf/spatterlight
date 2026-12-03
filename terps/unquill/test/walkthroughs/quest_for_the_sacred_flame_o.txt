@@ -1,0 +1,133 @@
+# The Quest for the Sacred Flame of Hestia - from CASA solution 20861 (spreadsheet; author field blank, last saved by Jacob Gunness)
+# two key presses on the introduction
+
+
+talk father
+n
+talk father
+s
+s
+w
+examine armoury
+get sword
+get dagger
+u
+talk guard
+get helmet
+wear helmet
+talk guard
+d
+e
+s
+s
+e
+e
+e
+talk mother
+talk mother
+w
+w
+w
+w
+w
+examine bedchamber
+call medea
+talk medea
+# a third talk is needed here
+talk medea
+talk medea
+love medea
+examine vile
+wear vile
+e
+e
+s
+s
+e
+examine horses
+get trojan
+ride trojan
+w
+s
+s
+dismount trojan
+drop trojan
+s
+examine store
+s
+examine store
+look
+get tongs
+n
+n
+e
+e
+s
+examine boatyard
+go europa
+examine europa
+get robes
+examine robes
+look
+talk beggar
+give ring
+n
+n
+w
+w
+w
+w
+s
+# key press
+
+talk assailants
+fight
+talk landlord
+looking abaris
+password bubo
+s
+talk abaris
+# three key presses
+
+
+
+examine whistle
+examine inscription
+n
+e
+e
+e
+e
+e
+s
+
+n
+n
+open gates
+drink vile
+go gate
+whistle thrice
+whistle once
+examine hounds
+remove vile
+hold vile
+collect ichor
+whistle twice
+s
+close gates
+examine vile
+wear vile
+s
+s
+s
+# key press
+
+exam hearth
+talk father
+call medea
+talk medea
+remove vile
+give vile
+# two key presses through the ending
+
+

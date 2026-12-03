@@ -1,0 +1,120 @@
+# Burlish Adventure. From the CASA solution 14054 (no author named).
+# Key press for the title page.
+
+
+w
+w
+examine bike
+get torch
+e
+e
+n
+w
+w
+s
+dial 8514
+n
+w
+n
+w
+n
+w
+get karate
+examine jeans
+get keys
+remove clothes
+# Not in the solution: put the karate costume on, or the cat gives you away.
+wear karate
+e
+e
+s
+se
+e
+e
+unlock door
+n
+get staples
+s
+e
+n
+e
+get  knickers
+w
+s
+e
+s
+se
+open piano
+get key
+nw
+n
+n
+n
+n
+n
+n
+w
+u
+u
+ne
+sw
+sw
+give knickers
+ne
+d
+d
+e
+nw
+open cupboard
+se
+e
+n
+unlock desk
+s
+unlock door
+e
+get toad
+w
+w
+s
+s
+s
+s
+u
+u
+e
+get box
+examine box
+# The solution says EXAMINE BOX; OPEN BOX is what finds the sandwich.
+open box
+get sandwich
+w
+s
+s
+w
+e
+n
+n
+d
+d
+s
+s
+read notice
+find tarka
+examine tarka
+n
+w
+w
+s
+w
+n
+e
+examine bin
+give sandwich
+examine bin
+w
+s
+e
+s
+# Key press after going home.
+

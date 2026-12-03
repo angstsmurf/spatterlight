@@ -1,0 +1,136 @@
+# The Tower of Despair, part two (Games Workshop).
+# Solution: CASA 783 by David Whyld (552_Tower_of_Despair).
+# Loads part one's saved position. Empty lines are key presses (the game's
+# own and its pauses); otherwise the route is the solution's.
+load
+green peace
+
+se
+exam tree
+peel bark
+d
+d
+
+exam pit
+get bone
+climb pit
+
+n
+close eyes
+crawl n
+
+get shield
+wear shield
+get staff
+get rope
+get food
+get jade
+get gauntlet
+n
+throw bone
+n
+taste paste
+s
+s
+e
+
+
+say
+
+get cloak
+wear cloak
+get crown
+
+
+n
+exam willows
+opening
+exam niche
+tie rope
+e
+ne
+
+nw
+get kelp
+se
+
+sw
+w
+w
+s
+e
+e
+temple
+exam priest
+exam bag
+exam talisman
+get talisman
+out
+e
+e
+
+wait
+drop jade
+flame bolt
+
+exam ogre
+get flute
+n
+n
+shake tree
+get berries
+n
+
+use talisman
+use talisman
+use talisman
+use talisman
+
+wear gauntlet
+point gauntlet
+flame bolt
+eat berries
+jump chasm
+
+exam hellgaunt
+get scroll
+get gold gauntlet
+wear gold gauntlet
+u
+
+n
+n
+
+n
+play flute
+entrance
+
+exam gargoyle
+hold scroll
+
+drink liquid
+n
+exam cages
+say
+n
+3
+close door
+out
+4
+close door
+out
+2
+close door
+out
+fire
+
+throw kelp
+
+
+
+flame bolt
+join gauntlets
+use crown
+
+
+

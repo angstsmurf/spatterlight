@@ -1,0 +1,217 @@
+# The Black Tower part 2 (Zenobi), CASA solution 1106
+# the code from part 1 is "flowers"
+flowers
+help
+get moss
+drop moss
+get moss
+drop moss
+get moss
+drop moss
+get moss
+d
+# key press
+
+u
+e
+pull bush
+ne
+ne
+e
+search path
+get rope
+s
+exam river
+look under
+get mushrooms
+n
+w
+n
+help
+kneel
+remove flowers
+put flowers
+# key press
+
+exam drapes
+rip drapes
+get cloth
+tie cloth
+exam statue
+help
+throw rope
+u rope
+smile
+get torch
+d
+pull rope
+pull rope
+# key press
+
+s
+sw
+sw
+d
+search tunnel
+insert hand
+get jade
+e
+get helm
+exam helm
+w
+u
+se
+s
+help
+call friend
+# key press
+
+say yes
+# key press
+
+u roc
+d
+u roc
+d
+r
+wear helmet
+get feather
+read feather
+# key press
+
+drop feather
+u roc
+fly
+find shield
+# key press
+
+exam chest
+key helmet
+get key
+# departure: hands are full, so leave these on the island (they are collected later)
+drop torch
+drop moss
+drop mushrooms
+drop jade
+get helmet
+exam helmet
+d
+get dagger
+get rope
+u
+u roc
+fly
+fly
+# key press
+
+exam nest
+# key press
+
+unlock chest
+drop key
+get reeds
+weave reeds
+cut silk
+get silk
+tie silk
+get bucket
+in chest
+help
+search chest
+get shield
+beat drum
+beat drum
+# departure: one more turn in the chest until the gnome lets you out
+look
+# key press
+
+in basket
+# key press
+
+drop all
+get shield
+exam shield
+get cloth
+tie cloth
+get sand
+clean shield
+u roc
+fly
+go island
+# key press
+
+d
+dig
+get helmet
+exam helmet
+wear helmet
+u
+# key press
+
+get mushroom
+get torch
+get moss
+get jade
+u roc
+fly
+go tower
+# key press
+
+exam guard
+help
+wake guard
+give mushroom
+exam door
+exam bracket
+insert torch
+get tinder
+light torch
+open door
+# key press
+
+drop tinder
+remove helm
+drop helm
+remove cloth
+in
+# key press
+
+hold breath
+d
+insert moss
+breathe
+u
+out
+get torch
+in
+# key press
+
+d
+d
+# key press
+
+exam slab
+insert hand
+help
+insert jade
+n
+# key press
+
+e
+# key press
+
+ne
+raise shield
+cover eyes
+in
+# key press
+
+e
+sw
+w
+w
+d
+out
+# key presses for the farewell and the score
+
+

@@ -1,0 +1,329 @@
+# Twelve Days of Christmas part 1 (Moonstone) -- CASA 1296, Solution 1758
+# (Zenobifan)
+# key press
+
+b
+x love
+x tree
+get branch
+x pool
+x pondweed
+# key press
+
+# key press
+
+get net
+x net
+untie net
+x arch
+enter arch
+x partridge
+get partridge
+x rubbish
+x box
+get seeds
+get glass
+cut string
+tie branch
+wedge lid
+lay trail
+hide
+watch partridge
+watch partridge
+pull string
+# key press
+
+# key press
+
+get branch
+untie string
+get string
+tie partridge
+x arch
+x panel
+press 1
+drop ball
+drop branch
+press 1
+# key press
+
+# key press
+
+tie string
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+enter arch
+w
+x bin
+push bin
+# key press
+
+# key press
+
+get domino
+x domino
+push bin
+push bin
+push bin
+e
+n
+n
+x precinct
+get 10p
+w
+x customers
+x chairs
+x stick
+get stick
+drop domino
+e
+wait
+wait
+w
+get stick
+e
+s
+s
+in
+x checkout
+get gum
+buy gum
+ne
+# key press
+
+n
+x precinct
+x drain
+get 50p
+chew gum
+get gum
+stick gum
+insert stick
+e
+x shop
+x child
+x child
+w
+s
+in
+e
+x household
+# key press
+
+get box
+x box
+w
+buy gloves
+e
+x fruit
+get banana
+# key press
+
+open box
+wear gloves
+get tarantula
+put tarantula
+w
+ne
+# key press
+
+n
+e
+give box
+x cage
+x sign
+hang cage
+remove gloves
+drop gloves
+get cage
+w
+s
+press 2
+# key press
+
+# key press
+
+enter arch
+in
+e
+x household
+# key press
+
+get glue
+x glue
+w
+w
+x freezer
+search freezer
+x red
+search freezer
+x white
+search freezer
+x blue
+get blue
+e
+s
+x door
+n
+ne
+# key press
+
+get glue
+get blue
+get pen
+x pen
+roll pen
+x window
+open window
+throw blue
+glue window
+throw glue
+close window
+# key press
+
+w
+search bin
+e
+press 3
+# key press
+
+# key press
+
+enter arch
+in
+w
+get pen
+e
+ne
+# key press
+
+n
+n
+x site
+# key press
+
+get card
+x card
+sign card
+e
+x assistant
+x camera
+buy camera
+# key press
+
+get camera
+w
+s
+w
+x ladies
+listen
+take photo
+x photo
+e
+# key press
+
+s
+drop pen
+drop card
+press 4
+# key press
+
+# key press
+
+enter arch
+n
+pull chest
+# key press
+
+get whistle
+x whistle
+s
+e
+e
+n
+# key press
+
+s
+w
+n
+n
+listen
+x curtain
+x rings
+# key press
+
+get ring
+peep hole
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+x utensils
+# key press
+
+get cleaver
+x cleaver
+e
+give whistle
+# key press
+
+x companion
+u
+# key press
+
+e
+w
+e
+wait
+wait
+wait
+# key press
+
+trip pirate
+d
+kill pirate
+# key press
+
+x head
+# key press
+
+get ring
+u
+e
+# key press
+
+# key press
+
+x turtle
+x tree
+e
+ne
+sw
+e
+x pig
+buy ring
+# key press
+
+nw
+ne
+s
+launch boat
+# key press
+
+x boat
+raise sail
+x sail

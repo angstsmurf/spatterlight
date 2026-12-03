@@ -1,0 +1,176 @@
+[
+ {
+  "id": 162,
+  "slug": "dragonstar_trilogy_part_ii",
+  "title": "The Dragonstar Trilogy Part II",
+  "alts": [
+   "The Dragonstar Trilogy Part II"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2737_Dragonstar_Trilogy_Part_II_The/Solution_11546_Dragonstar_Trilogy.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Fergus M/DSTAR2.SNA",
+   "zxdb/0006222 The Dragonstar Trilogy Part II/DRAGSTR2.Z80",
+   "zxdb/0006222 The Dragonstar Trilogy Part II/The Dragonstar Trilogy - Part 2.TZX"
+  ]
+ },
+ {
+  "id": 166,
+  "slug": "dunshalt_donut",
+  "title": "The Dunshalt Donut",
+  "alts": [
+   "The Dunshalt Donut"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/163_Dunshalt_Donut_The/Solution_213_Dunshalt_Donut.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006235 The Dunshalt Donut/DUNDONUT.TAP",
+   "zxdb/0006235 The Dunshalt Donut/The Dunshalt Donut.tzx",
+   "zxdb/0006235 The Dunshalt Donut/r1/The Dunshalt Donut (Adventure Probe).tzx"
+  ]
+ },
+ {
+  "id": 178,
+  "slug": "eleventh_hour",
+  "title": "The Eleventh Hour",
+  "alts": [
+   "The Eleventh Hour"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2758_Eleventh_Hour_The/Solution_6980_Eleventh_Hour.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0009704 The Eleventh Hour/11-HOUR.Z80",
+   "zxdb/0009704 The Eleventh Hour/The 11th Hour - Alternate #2.tzx",
+   "zxdb/0009704 The Eleventh Hour/The 11th Hour - Alternate.tzx",
+   "zxdb/0009704 The Eleventh Hour/The 11th Hour .tzx",
+   "zxdb/0009704 The Eleventh Hour/r1/EleventhHourThe(TheGuild).tzx"
+  ]
+ },
+ {
+  "id": 184,
+  "slug": "envelope",
+  "title": "The Envelope",
+  "alts": [
+   "The Envelope"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/825_Envelope_The/Solution_1138_Envelope.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006257 The Envelope/THEENV_1.TAP"
+  ]
+ },
+ {
+  "id": 186,
+  "slug": "escape_from_hodgkins_manor",
+  "title": "The Escape from Hodgkins' Manor",
+  "alts": [
+   "The Escape from Hodgkins' Manor"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/801_Escape_From_Hodgkin_s_Manor/Solution_1110_Escape_From_Hodgkins_Manor.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/J.Scott/ESCAPE.SNA"
+  ]
+ },
+ {
+  "id": 196,
+  "slug": "fabled_treasure_of_koosar",
+  "title": "The Fabled Treasure of Koosar",
+  "alts": [
+   "The Fabled Treasure of Koosar"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2801_Fabled_Treasure_of_Koosar_The/Solution_7099_Fabled_Treasure_of_Koosar.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010791 The Fabled Treasure of Koosar/FabledTreasureOfKoosarThe.tzx"
+  ]
+ },
+ {
+  "id": 199,
+  "slug": "fantasy",
+  "title": "The Fantasy",
+  "alts": [
+   "The Fantasy"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2810_Fantasy_The/Solution_8253_Fantasy_Simon_Jones.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0009729 The Fantasy/FANTASY1.Z80",
+   "zxdb/0009729 The Fantasy/FANTASY2.Z80",
+   "zxdb/0009729 The Fantasy/Fantasy - Part 1.tzx",
+   "zxdb/0009729 The Fantasy/Fantasy - Part 2.tzx"
+  ]
+ },
+ {
+  "id": 204,
+  "slug": "fire_ruby",
+  "title": "The Fire Ruby",
+  "alts": [
+   "The Fire Ruby"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1118_Fire_Ruby_The/Solution_1515_Fire_Ruby.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0013925 The Fire Ruby/The Fire Ruby - Alternate.tzx",
+   "zxdb/0013925 The Fire Ruby/The Fire Ruby.tzx"
+  ]
+ },
+ {
+  "id": 212,
+  "slug": "forest_of_shadows",
+  "title": "The Forest of Shadows",
+  "alts": [
+   "The Forest of Shadows"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/10197_Forest_of_Shadows_The/Solution_24561_Forest_of_Shadows_The_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0039215 The Forest of Shadows/ForestOfShadowsThe.tzx"
+  ]
+ },
+ {
+  "id": 217,
+  "slug": "fourth_dimension",
+  "title": "The Fourth Dimension",
+  "alts": [
+   "The Fourth Dimension"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2823_Fourth_Dimension_The/Solution_7104_Fourth_Dimension.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010804 The Fourth Dimension/The Fourth Dimension - Alternate #2.tzx",
+   "zxdb/0010804 The Fourth Dimension/The Fourth Dimension - Alternate.tzx",
+   "zxdb/0010804 The Fourth Dimension/The Fourth Dimension.tzx"
+  ]
+ }
+]

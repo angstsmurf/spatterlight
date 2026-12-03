@@ -1,0 +1,123 @@
+# Behind Closed Doors 3: Revenge of the Ants (Zenobi). From the CASA
+# solution 8128 (FAQ/Walkthrough by Tom Hayes), checked against solution
+# 49 (Ian). Empty lines are key presses: the game waits for a key
+# (silently) between the paragraphs of its longer messages.
+# Key at the "Good night America" page, then YES to start a fresh game,
+# then six keys through the story pages.
+
+yes
+
+
+
+
+
+
+# Wait for the cat (it comes on the 43rd WAIT with the fixed RNG; the
+# Muffin-Man calls on the 26th; the cat's arrival takes a key too, given by the 43rd WAIT, with a key press after it).
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+examine hut
+examine door
+examine shelf
+read gazzette
+examine crossword
+examine clue
+aunt
+unfold gazzette
+roll gazzette
+use gazzette
+get hammer
+examine right wall
+pull nail
+look up
+wait
+# The spider catches a fly here (timed event, three key presses).
+
+
+
+throw nail
+at bird
+
+get match
+draw cross
+fart
+hit cross
+hit cross
+hit cross
+light match
+light gas
+# The explosion (three key presses).
+
+
+
+examine cistern
+search dust
+dip screwdriver
+examine door
+examine hinges
+remove boots
+unscrew screws
+# The cockroach takes the screwdriver (three key presses).
+
+
+
+# Wait for the mouse to bring the screwdriver back (key press after it).
+look
+look
+look
+look
+look
+look
+look
+look
+look
+
+# PULL SHIRT only works once the nightshirt has been examined.
+examine shirt
+pull shirt
+unscrew screws
+
+
+

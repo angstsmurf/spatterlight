@@ -1,0 +1,86 @@
+# Ivan Turkjeff: L'Oro dello Zar (Bonaventura Di Bello, 1987). Solution: CASA
+# 5474_Ivan_Turkjeff_L_Oro_dello_Zar, Solution_11600_Oro_Dello_Zar.txt (Marco
+# Vallarino). Blank lines are key presses (title and pause messages).
+# Departures from the solution: STEP is the start password; URLA calls the
+# sentry at once and ASPETTA is repeated until he is on the grating; POSA
+# CHIAVI before PRENDI LEPRE, because UnQuill's CREATE of the carried spear
+# leaves it counted as carried (the Spectrum runner uncounts it); the keys are
+# fetched again after the dogs.
+# key press (title / pause)
+
+
+step
+urla
+aspetta
+afferra piedi
+strozza cosacco
+perquisisci cosacco
+prendi chiavi
+spingi cadavere
+apri grata
+esci
+# key press (title / pause)
+
+prendi sciabola
+sud
+sud
+entra
+esamina scaffali
+esamina scaffali
+prendi medicine
+prendi bottiglietta
+esci
+nord
+nord
+sali carro
+nasconditi nel fieno
+aspetta
+# key press (title / pause)
+
+est
+est
+entra
+cura igor
+posa medicine
+prendi lampada
+esci
+ovest
+posa lampada
+prendi ramo
+fai lancia
+ovest
+sud
+uccidi lepre
+posa chiavi
+prendi lepre
+nord
+est
+taglia lepre
+avvelena carne
+posa bottiglietta
+prendi lampada
+ovest
+sud
+est
+entra
+est
+sud
+getta carne
+nord
+ovest
+esci
+ovest
+prendi chiavi
+est
+entra
+est
+sud
+entra
+esamina travi
+gira anello
+esci
+sali scale
+ovest
+# key press (title / pause)
+
+

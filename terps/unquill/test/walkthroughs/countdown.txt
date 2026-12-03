@@ -1,0 +1,283 @@
+# Countdown (Carol and Paul Bradbury / Central Solutions). From the CASA solution 2670, by Terri Sheehan (2010).
+# Three key presses: the title picture and the two "Press any key" intro
+# pages (the Alternate tape has no title picture, so its third key press
+# just draws "I'm not with you").
+
+
+
+i
+e
+examine garments
+take yale key
+w
+w
+examine bookshelves
+w
+examine typewriter
+e
+n
+n
+n
+open cupboard
+take matches
+take candelabrum
+examine candelabrum
+n
+e
+take tape
+e
+w
+take broom
+w
+s
+s
+s
+insert tape
+# key press after the TV message
+
+n
+n
+n
+n
+pull handle
+examine meat
+e
+s
+s
+s
+e
+n
+move curtain
+open door
+s
+s
+drop yale key
+drop candelabrum
+drop matches
+n
+n
+w
+n
+n
+e
+look through hatch
+through hatch
+s
+e
+up
+up
+w
+s
+s
+s
+e
+take small key
+w
+n
+n
+n
+e
+down
+down
+w
+n
+through hatch
+take broom
+w
+s
+s
+s
+e
+s
+drop broom
+n
+n
+up
+n
+e
+open cupboard
+take screwdriver
+w
+s
+up
+open door
+take ladder
+s
+drop small key
+down
+down
+s
+s
+up
+e
+e
+open drawer
+take mirror
+w
+w
+down
+drop mirror
+drop ladder
+n
+n
+w
+n
+get in dumb
+press up
+press up
+e
+n
+open cupboard
+take spanner
+s
+get in dumb
+press down
+press down
+e
+s
+s
+e
+s
+drop spanner
+take broom
+take candelabrum
+take matches
+light candle
+drop matches
+take ladder
+w
+press bookshelves
+down
+e
+n
+n
+n
+n
+w
+up
+up
+up
+drop ladder
+up
+s
+w
+s
+open drawer
+open box
+drop screwdriver
+take secateurs
+n
+w
+examine bars
+look through bars
+open door
+drop broom
+e
+e
+n
+down
+take ladder
+down
+down
+e
+e
+n
+w
+up
+w
+w
+s
+take small key
+down
+down
+s
+s
+drop ladder
+drop small key
+drop candelabrum
+take spanner
+take yale
+take mirror
+n
+n
+up
+up
+s
+w
+n
+n
+drop secateurs
+drop spanner
+drop mirror
+s
+s
+e
+n
+down
+down
+s
+s
+take candelabrum
+take matches
+n
+n
+up
+up
+s
+w
+n
+n
+light candle
+drop matches
+take secateurs
+take spanner
+open door
+drop secateurs
+drop spanner
+w
+take mirror
+take matches
+open door
+drop matches
+take secateurs
+drop yale
+take spanner
+up
+examine canister
+open bolt
+open bolt
+open bolt
+examine canister
+move panel
+examine wires
+insert mirror
+press blue
+cut yellow
+press green
+cut red
+press red
+cut blue
+drop spanner
+drop secateurs
+drop mirror
+take key
+get up
+down
+take yale
+take matches
+w
+drop yale
+s
+s
+e
+n
+down
+s
+s
+down
+open door
+# key presses through the closing pages
+
+
+
+

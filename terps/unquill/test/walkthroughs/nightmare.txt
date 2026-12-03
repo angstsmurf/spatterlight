@@ -1,0 +1,411 @@
+# Nightmare (Jill Cooper). From CASA solution 6983 (Dorothy Millard).
+# key press: title page
+
+inventory
+drop stick
+west
+east
+north
+up
+north
+look under bed
+eat cheese
+open wardrobe
+examine wardrobe
+south
+west
+examine cabinet
+get key
+examine curtain
+east
+east
+examine dressing
+open drawer
+get ticket
+examine ticket
+west
+nw
+examine panel
+kick panel
+read note
+get bar
+se
+down
+north
+north
+east
+use key
+get clippers
+west
+drop key
+west
+north
+nw
+examine mushroom
+examine dwarf
+sw
+west
+west
+west
+pick flowers
+drop clippers
+get bunch
+east
+east
+east
+east
+nw
+give flowers
+# key press
+
+get sunglasses
+se
+south
+south
+south
+up
+west
+wear sunglasses
+examine curtain
+pull curtain
+drop sunglasses
+get paddle
+east
+down
+north
+north
+north
+sw
+south
+drop bar
+drop paddle
+drop ticket
+east
+get rock
+north
+north
+sw
+west
+west
+throw rock
+climb window
+examine workbench
+get hammer
+climb window
+east
+east
+south
+drop hammer
+east
+north
+east
+get key
+use key
+get spade
+west
+west
+north
+west
+west
+north
+down
+open safe
+examine safe
+up
+north
+drop key
+dig ground
+south
+up
+west
+examine shower
+get gloves
+east
+down
+north
+wear gloves
+dig ground
+drop spade
+get gold key
+get sandwich
+eat sandwich
+north
+north
+nw
+open bag
+get money
+se
+east
+examine wall
+read sign
+insert money
+climb ladder
+east
+lift rug
+open trapdoor
+down
+unlock padlock
+# key press
+
+get chain
+up
+west
+down
+west
+south
+south
+south
+up
+north
+get torch
+south
+nw
+examine panel
+get battery
+insert battery
+se
+down
+north
+north
+north
+sw
+west
+climb tree
+light torch
+examine hole
+get nails
+climb down
+east
+south
+off torch
+drop torch
+make bridge
+cross bridge
+sw
+west
+north
+chain dog
+get food
+# one more south than the solution lists
+south
+south
+east
+east
+south
+south
+examine big
+feed wolf
+get skull
+sw
+north
+ne
+west
+north
+east
+ne
+give skull
+# key press
+
+cross bridge
+get ticket
+get bar
+get paddle
+cross bridge
+in
+paddle canoe
+drop paddle
+north
+drop bar
+drop ticket
+south
+nw
+# one more north than the solution lists
+north
+north
+north
+north
+examine scarecrow
+get pin
+examine trousers
+get cigarettes
+examine cigarettes
+eat cigarettes
+south
+ne
+se
+get string
+nw
+sw
+east
+lift stone
+get worm
+west
+sw
+north
+get pole
+tie string
+# key press
+
+south
+examine haystack
+get needle
+ne
+south
+south
+south
+sw
+west
+attach worm
+fish creek
+get trout
+drop line
+up
+down
+east
+ne
+se
+east
+east
+west
+west
+north
+get ticket
+get bar
+feel gate
+read sign
+insert bar
+# key press
+
+go gate
+give ticket
+north
+north
+pull handle
+south
+north
+open chest
+get thread
+west
+east
+east
+south
+down
+east
+east
+east
+nw
+north
+nw
+north
+examine car
+west
+south
+examine garage
+get petrol
+north
+east
+south
+sw
+down
+east
+north
+north
+examine grass
+examine mower
+fill mower
+cut grass
+examine bump
+feed cat
+south
+get wellington
+south
+examine pantry
+feel shelves
+south
+north
+east
+south
+down
+east
+east
+drop needle
+drop wellington
+drop thread
+west
+north
+get kettle
+get milk
+get coffee
+get sugar
+south
+examine cooker
+examine pan
+lift mat
+open trapdoor
+examine table
+eat cakes
+drink coke
+make coffee
+drink coffee
+drop milk
+east
+get needle
+get thread
+get wellington
+east
+nw
+north
+north
+north
+examine woods
+get pick
+sw
+sw
+down
+east
+east
+east
+south
+down
+use pick
+open box
+# key press
+
+get jewels
+up
+east
+west
+west
+west
+down
+sw
+east
+sw
+ne
+east
+up
+examine bank
+wear wellington
+examine bank
+get cape
+examine cape
+mend cape
+drop wellington
+get cloak
+drop needle
+drop thread
+south
+south
+se
+north
+up
+east
+east
+north
+north
+north
+up
+listen
+wear cloak
+jump down
+west

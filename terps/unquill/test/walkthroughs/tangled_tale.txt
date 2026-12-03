@@ -1,0 +1,69 @@
+# A Tangled Tale (Zenobi). From the CASA solution 750 by B. Steele.
+# The game only knows R and L, not RIGHT and LEFT. The places form a ring:
+# R from the start goes Humpty, Caterpillar, Tulgey Wood, White Knight,
+# White Rabbit, Castle, Mad Hatter, Eighth Square and back to the start.
+# Keys: two key presses get past the title page.
+
+
+# Humpty's wall: knots 1 and 2.
+r
+uc
+r
+pear
+l
+mile
+# Caterpillar: knots 3 and 4.
+r
+r
+egbd
+l
+1
+r
+bin
+# Through the Tulgey Wood without stopping, to the White Knight: knots 5 and 6.
+r
+r
+r
+r
+5024
+l
+poke
+r
+ten
+# White Rabbit: knots 7 and 8. Be quick here or he hurries off.
+r
+r
+r
+r
+r
+zzz
+r
+dice
+l
+tea
+sea
+set
+sot
+hot
+# Mad Hatter, left from the start: knots 9 and 10.
+l
+l
+801
+l
+yvan
+r
+kdte
+examine string
+# The castle: lower the string to Alice, pull up the key, let her out.
+l
+l
+l
+up
+look grate
+lower string
+pull string
+down
+unlock door
+# Right twice to the Eighth Square, which ends the game.
+r
+r

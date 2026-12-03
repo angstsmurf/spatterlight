@@ -1,0 +1,155 @@
+# The Forest of Shadows (Spectrum) -- from CASA 10197, solution 24561 (boldir).
+# Empty lines are key presses (title screen, "press any key" pauses).
+# The game cannot be finished: the flare gun needed at the last location is
+# never placed anywhere in the database (object 16, no CREATE), as the
+# solution itself notes. The script goes to the final location, tries FIRE GUN
+# and uses QUIT to show the score.
+
+
+w
+get rabbit
+e
+n
+n
+n
+n
+n
+give rabbit
+n
+n
+e
+e
+e
+exam fireplace
+press t
+n
+w
+w
+get blanket
+wear blanket
+n
+locker
+get axe
+w
+s
+e
+e
+s
+w
+w
+w
+w
+w
+get box
+e
+e
+n
+drop axe
+get book
+n
+throw book
+s
+get axe
+n
+n
+exam case
+pull book
+n
+e
+break door
+drop axe
+light lamp
+drop box
+e
+e
+get crucifix
+e
+s
+s
+s
+e
+s
+give crucifix
+s
+get coin
+n
+n
+w
+s
+s
+exam tomb
+s
+w
+s
+e
+exam machine
+s
+dial
+
+drop coin
+drop blanket
+n
+e
+n
+n
+w
+get rope
+e
+e
+e
+n
+get boots
+wear boots
+s
+s
+e
+e
+drop lamp
+n
+e
+s
+s
+w
+s
+drop boots
+e
+s
+u
+
+e
+s
+s
+s
+exam tree
+get umbrella
+e
+e
+e
+n
+n
+e
+throw rope
+u rope
+e
+
+w
+d
+w
+s
+s
+w
+w
+w
+n
+e
+e
+n
+n
+e
+e
+e
+s
+e
+fire gun
+quit
+y

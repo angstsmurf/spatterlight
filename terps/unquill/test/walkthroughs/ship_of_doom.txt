@@ -1,0 +1,132 @@
+# Ship of Doom (Artic Computing 1984; C64 Quill port by A.W.J. Adam).
+# Route from Tom Hayes's FAQ/walkthrough (CASA 8057), with Zeljko Juric's
+# (CASA 693), adapted to this release's map and words: E E D to the pit,
+# GO ROPE (CLIMB ROPE means UP), N to the bar, PAY MAN, DRINK DRINK, FUSE
+# BARS + WITH MIRROR, GO BARS to the lift, back W S S D U W W N N E N N E N N N N.
+# The GB64 file has no CUT or TIE entries, so CUT ROPE and TIE ROPE only
+# work because UnQuill repairs it when it loads (gamefix.c); the copy in
+# games/c64quill/patched/ has the same repair made to the file.
+# "shoot man" is inserted whenever a little alien appears (random); "wait"
+# turns steer the random aliens. The empty line is the title-page key press.
+
+s
+turn handle
+yes
+w
+w
+w
+take glasses
+wear glasses
+e
+e
+e
+e
+take battery
+w
+s
+s
+s
+take rod
+insert battery
+into rod
+n
+w
+take gun
+s
+w
+point sonic
+take key
+n
+n
+take coin
+e
+e
+e
+e
+s
+take torch
+s
+insert key
+into hole
+w
+n
+take hook
+e
+n
+w
+w
+s
+wait
+shoot girl
+shoot door
+go hole
+drop sonic
+take knife
+w
+s
+shine torch
+at beam
+shoot man
+drop torch
+n
+e
+shoot man
+shoot man
+e
+shoot man
+take mirror
+shoot man
+shoot man
+shoot man
+w
+w
+s
+shoot man
+pass beam
+shoot man
+cut rope
+shoot man
+drop knife
+shoot man
+get rope
+e
+e
+d
+shoot man
+look up
+shoot man
+tie rope
+throw rope
+go rope
+n
+pay man
+drink drink
+fuse bars
+with mirror
+go bars
+shoot man
+press red
+shoot man
+shoot man
+press orange
+shoot man
+press green
+press control
+w
+s
+s
+d
+u
+w
+w
+n
+n
+e
+n
+n
+e
+n
+n
+n
+n
+press escape

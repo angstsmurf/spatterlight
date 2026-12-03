@@ -1,0 +1,348 @@
+# Twelve Days of Christmas part 3 (Moonstone) -- CASA 1296, Solution 1758
+# (Zenobifan)
+# part loads on its own with the codeword given at the end of part 2
+# key press (title page)
+
+cowpat
+# key press
+
+# key press
+
+x pool
+enter arch
+# key press
+
+search forest
+# key press
+
+get machete
+listen
+s
+# key press
+
+listen
+se
+# key press
+
+x stumps
+# key press
+
+x resin
+get resin
+listen
+e
+s
+se
+e
+# key press
+
+e
+e
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+x drums
+x stilts
+# key press
+
+get knife
+w
+w
+w
+nw
+w
+se
+sw
+se
+w
+x midden
+search midden
+# key press
+
+get shell
+x shell
+e
+nw
+ne
+nw
+e
+x tree
+cut tree
+# key press
+
+get resin
+w
+se
+se
+sw
+sw
+x fire
+# key press
+
+get brand
+place shell
+burn resin
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+x man
+cut rope
+# key press
+
+# key press
+
+# key press
+
+drop knife
+press 9
+# key press
+
+# key press
+
+# key press
+
+enter arch
+n
+n
+w
+x lumberjack
+talk lumberjack
+e
+n
+# key press
+
+# key press
+
+n
+n
+n
+e
+look under range
+# key press
+
+get whetstone
+x whetstone
+w
+s
+s
+s
+s
+w
+give whetstone
+search clearing
+# key press
+
+get wedge
+x wedge
+e
+s
+s
+u
+n
+x track
+wedge boulder
+n
+w
+n
+x band
+x major
+say what
+# key press
+
+follow me
+s
+s
+s
+press 10
+# key press
+
+# key press
+
+# key press
+
+x pool
+enter arch
+n
+n
+n
+n
+n
+e
+x ladies
+talk ladies
+# key press
+
+w
+n
+n
+x panel
+move panel
+# key press
+
+get papers
+read papers
+# key press
+
+# key press
+
+read papers
+# key press
+
+drop papers
+s
+w
+x sideboard
+search sideboard
+# key press
+
+get knife
+search sideboard
+# key press
+
+get fork
+e
+s
+w
+x books
+x creeper
+cut creeper
+get creeper
+make cross
+e
+n
+e
+e
+search garden
+# key press
+
+get garlic
+w
+w
+s
+s
+e
+x river
+# key press
+
+tickle trout
+w
+u
+give trout
+# key press
+
+s
+w
+x effigies
+x floor
+lift flagstone
+# key press
+
+d
+x coffin
+place cross
+# six turns until the bat flies back to the coffin and the cat eats it (random)
+wait
+wait
+wait
+wait
+wait
+wait
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+drop garlic
+u
+e
+n
+e
+# key press
+
+say follow
+w
+s
+s
+s
+s
+s
+press 11
+# key press
+
+# key press
+
+# key press
+
+enter arch
+u
+n
+e
+x hermit
+talk hermit
+w
+n
+w
+n
+n
+n
+n
+e
+x chair
+# key press
+
+get cushion
+w
+s
+s
+s
+s
+e
+s
+e
+give cushion
+x potion
+w
+s
+w
+press 12
+x pool
+# key press
+
+pour potion
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+

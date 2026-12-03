@@ -1,0 +1,204 @@
+# Claws of Despair (Players). From the CASA solution 6562 (game 2612), by
+# the Phoenix, with bug fixes by Jim Grimwood (2010).
+# For the text-only tape: the first blank line is an empty command, and
+# every "Press any key to continue" gets a blank line of its own.
+
+
+# diagonals as SW, SE, NW, NE: the game reads only four letters, so
+# "southwest" would be SOUTH
+buy food
+kill guards
+
+take wine
+south
+give star
+
+sw
+swim lake
+take chalice
+ne
+se
+south
+west
+give chalice
+east
+east
+east
+say riddle
+9
+
+west
+south
+sw
+west
+# the desert maze
+west
+south
+east
+east
+south
+west
+south
+east
+east
+south
+south
+sabz teti
+take dagger
+north
+north
+west
+west
+eat food
+north
+east
+north
+west
+west
+drink wine
+north
+east
+east
+ne
+se
+dig sand
+take copper key
+south
+kill dragon
+
+unlock chains
+take princess
+north
+nw
+north
+north
+dig sand
+take silver coins
+nw
+sw
+sw
+give coins
+
+take star
+north
+ne
+ne
+south
+south
+east
+
+say tomb
+
+take beeswax
+wear beeswax
+west
+west
+west
+
+sing ials
+
+take brass rod
+east
+east
+south
+se
+smash chest
+take horn
+nw
+south
+south
+south
+blow horn
+
+strike doors
+east
+slide panel
+take figurine
+unscrew figurine
+take tablet
+read tablet
+west
+west
+# THGI on its own: SAY THGI only sets a flag (and then THGI no longer works)
+thgi
+take jade key
+east
+press lever
+south
+open door
+disbelieve illusion
+take tinderbox
+west
+drop stone tablet
+drop copper key
+drop brass rod
+drop horn
+take pole
+take liquid
+light torch
+drop all
+take torch
+take star
+east
+south
+take red cube
+take violet cube
+take yellow cube
+take blue cube
+take green cube
+south
+
+# the Maze of Minos
+south
+east
+east
+south
+west
+west
+west
+north
+north
+west
+south
+south
+east
+south
+cut hair
+
+take lock
+west
+
+east
+east
+east
+show lock
+
+take ivory key
+east
+strangle woman
+
+west
+west
+west
+south
+south
+say ghas keni
+open door
+help
+east
+take potion
+smear potion
+rip painting
+enter combination
+7
+8
+1
+1
+9
+take wand
+west
+south
+throw wand
+
+south
+

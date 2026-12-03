@@ -1,0 +1,345 @@
+# Murder Hunt part 1 (ZX 128, Moonchild/Zenobi, Craig Davies). From CASA solution 512 (Terri Sheehan), part 1.
+# Blank lines are "Press a key" prompts.
+# Departures: take charm; examine knife again (the sovereign drops at random).
+inventory
+s
+examine body
+
+take ring
+examine ring
+drop ring
+examine body
+
+take note
+s
+w
+w
+take spade
+e
+e
+n
+n
+dig
+
+drop spade
+take keys
+n
+examine door
+open door
+in
+examine organ
+examine altar
+examine bookcase
+examine pews
+examine panel
+examine ring
+pull ring
+
+down
+
+
+examine chest
+take chest
+up
+out
+s
+s
+s
+e
+n
+e
+e
+read sign
+e
+e
+s
+
+examine body
+
+take charm
+examine charm
+examine blood
+examine knife
+# the sovereign falls at random
+examine knife
+
+take sovereign
+n
+e
+read sign
+n
+e
+examine tractor
+
+take petrol
+w
+w
+examine sofa
+
+take matches
+examine fireplace
+examine farmhouse
+
+drop matches
+take wellies
+wear wellies
+take matches
+w
+e
+e
+s
+w
+w
+w
+w
+w
+s
+w
+n
+n
+n
+in
+down
+
+insert charm
+
+take phial
+examine phial
+up
+out
+s
+s
+s
+e
+n
+e
+e
+n
+ne
+
+
+examine mailbox
+
+drop matches
+take newspaper
+read newspaper
+drop newspaper
+take matches
+drop petrol
+open gate
+unlock gate
+open gate
+in
+n
+unlock door
+open door
+in
+
+
+e
+examine painting
+examine table
+open drawer
+
+take handcuffs
+w
+n
+n
+n
+down
+up
+s
+s
+s
+s
+s
+s
+drop matches
+drop keys
+take petrol
+sw
+s
+w
+w
+s
+w
+s
+s
+s
+s
+w
+w
+w
+n
+n
+examine niche
+
+take hatchet
+up
+down
+s
+s
+e
+e
+e
+n
+n
+n
+n
+e
+n
+e
+e
+n
+ne
+s
+s
+s
+s
+s
+s
+hit door
+hit door
+hit door
+hit door
+
+drop hatchet
+in
+
+up
+down
+out
+n
+n
+n
+n
+w
+w
+w
+s
+w
+s
+s
+s
+s
+s
+
+
+s
+s
+s
+s
+sw
+e
+drop petrol
+w
+ne
+n
+n
+n
+n
+n
+n
+n
+n
+n
+e
+n
+e
+e
+e
+e
+e
+se
+s
+in
+hello
+buy oars
+
+take oars
+out
+n
+nw
+w
+w
+w
+w
+w
+s
+w
+s
+s
+s
+s
+s
+s
+s
+s
+s
+sw
+e
+take petrol
+up in
+
+examine motor
+examine tank
+fill tank
+
+
+pull cord
+
+n
+n
+n
+n
+n
+
+
+row boat
+
+up
+s
+s
+e
+se
+open phial
+
+take murderer
+nw
+n
+n
+n
+w
+n
+# solution: north twice, through the marsh
+n
+
+w
+move rock
+
+handcuff murderer
+
+down
+nw
+
+w
+n
+n
+n
+n
+e
+n
+e
+e
+n
+ne
+n
+n
+n
+n
+n
+n
+down
+
+
+

@@ -1,0 +1,595 @@
+# Impact (Laurence Creighton, Zenobi, 1992). Solution: CASA 774_Impact,
+# Solution_1076_Impact.txt (Terri Sheehan). Wins with a rating of 100 per cent.
+# Blank lines answer the key waits after the title and after pause messages.
+# WAIT is repeated until the farmer's wife turns to her pot (random in the game).
+# The lamp is put down outside the farmhouse before the herb is delivered,
+# because the farmer confiscates it if he sees it.
+# key press (title / pause)
+
+inventory
+take scroll
+read scroll
+# key press (title / pause)
+
+drop scroll
+e
+e
+# key press (title / pause)
+
+wave
+# key press (title / pause)
+
+examine canoe
+untie rope
+in canoe
+# key press (title / pause)
+
+
+examine fountain
+examine water
+take matches
+examine matches
+drink water
+e
+s
+s
+examine barrel
+look under barrel
+take disc
+take barrel
+look in barrel
+shake barrel
+# key press (title / pause)
+
+take needle
+drop barrel
+n
+e
+ne
+n
+examine farmer
+talk farmer
+help
+talk loudly
+# key press (title / pause)
+
+take wool
+s
+drop all
+take matches
+n
+w
+examine tractor
+look under tractor
+take screwdriver
+take magazine
+examine magazine
+e
+n
+give magazine
+# key press (title / pause)
+
+in
+w
+take trousers
+examine trousers
+examine pockets
+take coin
+drop trousers
+e
+n
+examine lamp
+take lamp
+s
+e
+help
+# until the wife is distracted
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# key press (title / pause)
+
+take jar
+# key press (title / pause)
+
+w
+out
+s
+s
+put jar
+drop coin
+n
+n
+in
+e
+n
+insert matches
+# key press (title / pause)
+
+examine matches
+s
+examine fire
+# key press (title / pause)
+
+take crowbar
+w
+n
+unscrew lamp
+# key press (title / pause)
+
+take lamp
+s
+out
+s
+s
+put lamp
+drop all
+n
+n
+in
+e
+n
+ne
+take broomstick
+examine broomstick
+examine cupboard
+open cupboard
+call man
+# key press (title / pause)
+
+examine cupboard
+take rod
+search corner
+take spade
+examine rod
+sw
+s
+w
+out
+s
+s
+drop all
+take crowbar
+take rod
+sw
+e
+in
+insert crowbar
+# key press (title / pause)
+
+drop crowbar
+in
+examine generator
+insert rod
+# key press (title / pause)
+
+press lever
+# key press (title / pause)
+
+look behind generator
+take bone
+out
+w
+ne
+take lamp
+take matches
+take spade
+sw
+e
+e
+in
+press d
+out
+light lamp
+e
+climb rubble
+# key press (title / pause)
+
+examine niche
+take glove
+wear glove
+down
+dig rubble
+# key press (title / pause)
+
+take dagger
+w
+w
+# key press (title / pause)
+
+examine door
+help
+send dog
+# key press (title / pause)
+
+w
+dig
+dig
+# key press (title / pause)
+
+take galoshes
+wear galoshes
+examine shaft
+e
+e
+extinguish lamp
+in
+press u
+out
+w
+w
+w
+n
+e
+down
+# key press (title / pause)
+
+search pit
+take pliers
+up
+w
+# key press (title / pause)
+
+s
+e
+ne
+drop spade
+take needle
+sw
+w
+n
+n
+help
+drop needle
+s
+s
+e
+e
+e
+in
+press d
+out
+light lamp
+w
+w
+s
+read notice
+pull nail
+# key press (title / pause)
+
+take nail
+n
+e
+e
+extinguish lamp
+in
+press u
+out
+w
+w
+ne
+take paddle
+sw
+w
+n
+n
+put lamp
+take needle
+make compass
+# key press (title / pause)
+
+take lamp
+nw
+# key press (title / pause)
+
+examine raft
+put lamp
+drop all
+take compass
+se
+# key press (title / pause)
+
+s
+s
+e
+ne
+take jar
+take coin
+take rope
+take disc
+take broom
+sw
+w
+n
+n
+nw
+# key press (title / pause)
+
+put jar
+se
+# key press (title / pause)
+
+s
+s
+e
+ne
+take wool
+sw
+w
+n
+n
+nw
+# key press (title / pause)
+
+board raft
+untie rope
+drop wool
+take dagger
+cut rope
+# key press (title / pause)
+
+drop dagger
+take matches
+burn rope
+# key press (title / pause)
+
+drop matches
+take paddle
+board raft
+# key press (title / pause)
+
+drop all
+take paddle
+board raft
+# key press (title / pause)
+
+take lamp
+take jar
+take matches
+take wool
+take pliers
+board raft
+# key press (title / pause)
+
+put lamp
+put jar
+drop all
+take paddle
+board raft
+# key press (title / pause)
+
+take glove
+wear glove
+take dagger
+board raft
+# key press (title / pause)
+
+drop paddle
+take jar
+examine jar
+n
+help
+s
+pierce lid
+# key press (title / pause)
+
+drop dagger
+n
+put jar
+# key press (title / pause)
+
+s
+w
+examine guard
+talk guard
+# key press (title / pause)
+
+e
+take coin
+w
+give coin
+# key press (title / pause)
+
+w
+examine tree
+examine pattern
+examine bark
+help
+turn bark
+# key press (title / pause)
+
+climb ladder
+down
+e
+e
+take lamp
+take matches
+take wool
+take broom
+take rope
+w
+w
+in tree
+# key press (title / pause)
+
+light lamp
+put lamp
+drop all
+up
+e
+e
+take pliers
+take disc
+w
+w
+in tree
+# key press (title / pause)
+
+drop all
+take glove
+wear glove
+take lamp
+up
+take ladder
+e
+e
+n
+read sign
+e
+help
+lay ladder
+e
+# key press (title / pause)
+
+take hook
+take ladder
+prop ladder
+climb ladder
+pull hook
+# key press (title / pause)
+
+examine ridge
+take parasol
+open parasol
+# key press (title / pause)
+
+drop parasol
+take ladder
+lay ladder
+take hook
+w
+# key press (title / pause)
+
+w
+s
+w
+w
+in tree
+# key press (title / pause)
+
+w
+take rope
+tie rope
+throw rope
+# key press (title / pause)
+
+n
+examine plant
+examine garden
+look behind plant
+take herb
+examine herb
+s
+take matches
+up
+extinguish lamp
+e
+e
+take compass
+take paddle
+board raft
+# key press (title / pause)
+
+se
+# key press (title / pause)
+
+s
+s
+e
+ne
+# departure: leave the lamp outside the farmhouse
+put lamp
+n
+n
+in
+e
+give herb
+# key press (title / pause)
+
+w
+out
+s
+s
+take lamp
+sw
+w
+n
+n
+nw
+# key press (title / pause)
+
+board raft
+# key press (title / pause)
+
+drop paddle
+w
+w
+in tree
+# key press (title / pause)
+
+light lamp
+take broom
+take wool
+swing
+# key press (title / pause)
+
+help
+examine ledge
+remove needle
+# key press (title / pause)
+
+insert nail
+# key press (title / pause)
+
+lift paper
+# key press (title / pause)
+
+examine paper
+read paper
+swing
+# key press (title / pause)
+
+take disc
+drop matches
+take pliers
+swing
+# key press (title / pause)
+
+n
+examine door
+unlock door
+# key press (title / pause)
+
+drop key
+in
+e
+examine wall
+throw tripswitch
+# key press (title / pause)
+
+extinguish lamp
+w
+w
+take notebook
+read notebook
+# key press (title / pause)
+
+examine computer
+on computer
+insert disc
+28s 172w
+e
+up
+press green
+down
+examine machine
+turn knob
+block ears
+press button
+# key press (pause before the end)
+

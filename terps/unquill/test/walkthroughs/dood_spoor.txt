@@ -1,0 +1,28 @@
+# Dood Spoor (ZX Spectrum, Dutch)
+# From CASA solution 27412 (Solution_27412_dood-spor_walkthrough.txt), used as is
+# key press: the title page (DRUK OP EEN TOETS)
+
+# key press: the start room waits for a key before the first prompt
+
+naar galgenweel
+neem handtas
+open handtas
+neem adresboek
+naar beersel
+onderzoek jef
+neem telefoon
+onderzoek jef
+arresteer jef
+naar kortrijk
+naar politie
+neem foto
+naar diksmuide
+karel
+naar boven
+leg adresboek
+neem sigaar
+naar beneden
+gooi sigaar
+naar bedevaartweide
+zoek karel
+naar karel

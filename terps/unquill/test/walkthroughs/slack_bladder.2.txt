@@ -1,0 +1,171 @@
+# Slack Bladder (Moonchild Software). Solution: CASA 3425, Solution 11135, boldir.
+# Script 2 of 6: part 2, first visit.
+# Empty lines are key presses. The parts alternate between the two sides, carrying the saved position.
+
+
+drop gun
+drop bible
+drop wine
+drop regalia
+n
+
+n
+n
+n
+n
+e
+n
+read notice
+
+drop jewels
+
+get gold
+examine gold
+s
+e
+n
+
+
+get rocket
+examine rocket
+s
+e
+e
+
+e
+
+e
+n
+
+n
+
+n
+
+n
+
+n
+w
+w
+read sign
+shout
+
+get nri
+examine nri
+e
+e
+s
+
+s
+
+s
+
+s
+
+s
+e
+
+e
+
+read sign
+
+
+insert coin
+
+w
+s
+press button
+
+press blue button
+
+read book
+dial 638810
+w
+
+press red button
+
+e
+e
+e
+
+
+get crown
+examine crown
+get sceptre
+get orb
+examine orb
+w
+w
+w
+w
+
+press yellow button
+
+n
+e
+n
+
+
+w
+
+w
+s
+
+s
+
+e
+
+e
+
+
+w
+
+w
+
+n
+
+n
+w
+
+w
+
+w
+w
+w
+w
+w
+w
+w
+
+w
+
+s
+w
+drop orb
+in
+examine orb
+talk to madame
+out
+get orb
+e
+n
+
+e
+
+e
+e
+e
+s
+s
+s
+s
+
+s
+drop crown
+drop sceptre
+drop orb
+get gun
+s
+y
+
+
+

@@ -1,0 +1,191 @@
+# Number 6 in the Village. From CASA solution 1036 (Terri Sheehan).
+# two key presses: title and introduction
+
+
+inventory
+take badge
+examine badge
+wear badge
+north
+west
+north
+north
+up
+up
+south
+south
+south
+up
+# solution: KNOCK ON DOOR (KNOCK is not a known word)
+in
+examine butler
+down
+examine 2
+no
+# not ushered out automatically here
+out
+down
+north
+north
+north
+north
+north
+# solution: W into the bell tower, and E out of it
+in
+up
+up
+take rope
+examine rope
+down
+down
+out
+south
+south
+up
+east
+examine log
+west
+# solution: DOWN from the copse is SOUTH here
+south
+down
+down
+south
+south
+down
+north
+examine urns
+# solution: N / DOWN, into and out of the Gloriette
+in
+examine ballustrade
+take rod
+examine rod
+out
+south
+up
+east
+east
+# one more EAST, then IN
+east
+in
+north
+examine window
+north
+examine door
+slide door
+# TAKE ALL is not understood; solution W is OUT
+take battery
+take phial
+# the solution tries canoe, raft and helicopter escapes that fail and
+# send you home; from here only what the winning microlight route needs
+drop rope
+drop rod
+out
+south
+south
+# solution S here is OUT
+out
+west
+west
+west
+down
+# two extra jobs for full score: No.36's 11 o'clock note in the cafe
+# and poisoning the pond
+west
+north
+wait 11
+drop note
+north
+west
+empty phial
+east
+south
+south
+east
+south
+down
+south
+in helicopter
+take parachute
+out
+west
+in
+take hook
+out
+sw
+sw
+in
+# the camera shows where to dig
+examine camera
+out
+sw
+sw
+in
+take lantern
+# PUT is not understood
+fit battery
+drop hook
+out
+nw
+nw
+take spade
+nw
+# TURN is only for the key
+on lantern
+north
+north
+north
+examine frogman
+take wet
+south
+south
+out
+off lantern
+se
+se
+se
+ne
+ne
+ne
+ne
+ne
+north
+east
+up
+north
+north
+up
+up
+up
+east
+dig
+drop spade
+take jammer
+drop lantern
+west
+south
+down
+down
+south
+south
+down
+west
+north
+north
+north
+# put the wet suit on only here: the cameras spot it elsewhere
+remove clothes
+drop clothes
+wear wet
+climb fence
+up
+up
+up
+wear parachute
+jump
+east
+in
+take key
+out
+east
+in
+turn key

@@ -1,0 +1,147 @@
+# Adventures in the Lost Valley (Mega-Soft). From the CASA solution 1235 by
+# Dorothy Millard (Spectrum version).
+# Key presses: two get past the title pages.
+
+
+enter box
+exit box
+east
+east
+south
+get bottle
+examine bottle
+east
+cross stream
+west
+west
+get boots
+examine boots
+south
+south
+south
+west
+west
+west
+get primus
+examine primus
+north
+east
+east
+south
+east
+remove shoes
+drop shoes
+wear boots
+# Key press: the game walks you onto the hidden path.
+
+north
+north
+east
+get tea bag
+examine tea bag
+up
+east
+get tent
+examine tent
+erect tent
+enter tent
+east
+east
+get dynamite
+examine dynamite
+south
+south
+south
+west
+north
+get matches
+examine matches
+west
+west
+get rope
+examine rope
+south
+drop dynamite
+light fuse
+wait
+wait
+south
+west
+examine rock
+tie rope
+climb down
+get carrots
+down
+eat carrots
+up
+down
+east
+get can
+examine can
+south
+east
+south
+east
+south
+west
+west
+light primus
+make tea
+get tea
+examine tea
+drink tea
+drop matches
+get cigarettes
+examine cigarettes
+drop cigarettes
+south
+east
+east
+east
+north
+north
+north
+west
+get compass
+examine compass
+north
+east
+east
+south
+south
+get note
+examine note
+west
+south
+east
+east
+north
+north
+up
+east
+south
+east
+south
+south
+get eggs
+examine eggs
+drop eggs
+west
+west
+east
+south
+east
+east
+east
+west
+north
+west
+north
+east
+east
+enter box
+answer phone
+# Key presses through the ending.
+
+
+

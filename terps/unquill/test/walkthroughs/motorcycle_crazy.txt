@@ -1,0 +1,85 @@
+# Motorcycle Crazy / Motorcycle Rally (ZX). From CASA solution 8337 (Dorothy Millard).
+# S starts the game
+s
+get lamp
+w
+n
+use toilet
+flush toilet
+s
+e
+e
+s
+e
+e
+s
+get pump
+d
+sw
+sw
+w
+s
+get helmet
+put helmet
+s
+fill tank
+w
+s
+get rusty
+pump up
+e
+n
+n
+n
+w
+n
+open box
+drop rusty
+get double
+close box
+e
+light lamp
+e
+s
+ne
+ne
+e
+get sandwich
+eat sandwich
+w
+s
+70
+n
+get suit
+put suit
+s
+e
+n
+w
+w
+sw
+sw
+w
+s
+s
+e
+open safe
+drop double
+get award
+w
+n
+e
+e
+e
+70
+e
+n
+w
+n
+n
+ne
+nw
+w
+w
+w
+w

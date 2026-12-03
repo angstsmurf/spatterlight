@@ -1,0 +1,325 @@
+# Dragon Slayer (Double Play Adventures). From the CASA solution 12192,
+# walk-through by Dorothy Millard (Spectrum version).
+# For the releases without the GET TORCH bug the solution notes (the
+# Pocket Money .tzx; the .TAP uses dragon_slayer_tap.txt, the Double Play
+# .tzx dragon_slayer_dp.txt).
+# Start-up runs ANYKEY then DESC: two key presses.
+
+
+# Part 1 - Dragon's Lair
+e
+n
+n
+get scythe
+s
+s
+w
+w
+get matches
+w
+s
+e
+u
+w
+jump
+w
+u
+w
+cut thicket
+get spear
+e
+d
+e
+jump
+e
+d
+w
+n
+n
+get bag
+s
+s
+e
+e
+e
+give bag
+s
+s
+s
+s
+cut bush
+drop scythe
+get brushwood
+drop brushwood
+n
+n
+u
+w
+w
+get lantern
+e
+e
+d
+s
+s
+light lantern
+drop matches
+d
+w
+s
+s
+jump
+s
+get diamond
+n
+jump
+u
+w
+n
+u
+n
+throw axe
+drop diamond
+get rope
+get ring
+wear ring
+get axe
+s
+d
+s
+e
+throw rope
+look
+u
+s
+s
+swim
+s
+remove ring
+s
+give ring
+# Two key presses for the end of part 1 and the start of part 2.
+
+
+# Part 2 - Temple of Light
+s
+s
+d
+get bottle
+drink wine
+u
+n
+n
+e
+e
+e
+n
+fill bottle
+e
+water plant
+drop bottle
+get kram
+w
+s
+s
+get sword
+n
+w
+d
+d
+e
+kill troll
+e
+u
+get flag
+inventory
+d
+w
+w
+u
+u
+w
+w
+n
+drop flag
+drop sword
+s
+s
+s
+d
+s
+get bucket
+inventory
+n
+u
+s
+s
+u
+get pot
+inventory
+d
+n
+n
+n
+n
+n
+drop bucket
+examine pot
+drop pot
+get keys
+get sword
+s
+w
+n
+get key
+s
+e
+s
+s
+s
+s
+e
+u
+e
+s
+give sword
+n
+w
+d
+w
+s
+unlock door
+drop keys
+open door
+s
+s
+w
+# GIVE LADEL: the Pocket Money release only knows this spelling.
+give ladel
+w
+unlock chest
+drop key
+open chest
+# Carrying the Kram, the torch becomes fire.
+get torch
+inventory
+e
+e
+# The solution's 3 + 5 norths are one too many: seven reach the clearing.
+n
+n
+n
+n
+n
+n
+n
+w
+s
+u
+examine hole
+get spell
+d
+n
+e
+n
+drop torch
+cast magic
+look
+get elements
+open casket
+put elements
+# Two key presses for the end of part 2 and the start of part 3.
+
+
+# Part 3 - Wizard's Castle
+open grating
+get stone
+yell
+throw stone
+get lantern
+d
+w
+s
+s
+w
+get plank
+e
+e
+e
+s
+get orb
+n
+u
+u
+throw orb
+get key
+d
+d
+w
+w
+n
+n
+w
+s
+examine cabbage
+get dagger
+n
+e
+u
+unlock grating
+open grating
+drop key
+u
+drop lantern
+e
+e
+n
+u
+u
+s
+put plank
+s
+get coat
+wear coat
+get hat
+wear hat
+n
+n
+w
+w
+s
+e
+s
+u
+u
+s
+e
+e
+e
+s
+get cross
+n
+w
+u
+u
+s
+open chest
+get spell
+n
+d
+d
+w
+w
+n
+e
+w
+d
+d
+n
+w
+n
+w
+open door
+cast magic
+w
+score

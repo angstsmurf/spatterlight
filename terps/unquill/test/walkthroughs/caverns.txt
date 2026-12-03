@@ -1,0 +1,165 @@
+# Retarded Creatures and Caverns (Balrog / Zenobi). From the CASA solution
+# 609 (game 438), typed by Vaxalon (1994).
+# Key press at the title, then NO to skip the introduction.
+
+no
+examine castle
+examine towers
+examine stonework
+take stone
+examine door
+examine lintel
+wipe lichen
+wipe lichen
+wipe lichen
+wipe lichen
+scrape boots
+read inscription
+read name
+wedge stone under tail
+# key press after the door stays open
+
+climb into pouch
+# key press inside the pouch
+
+feel east
+take chest
+climb out of pouch
+# key press after climbing out
+
+examine wall
+take torch
+north
+bulbo
+# key press after the tentacle gives you the coin
+
+north
+# two key presses; then the Elf asks: WARRIOR or MAGICIAN
+
+
+warrior
+# key presses: a one-legged Elf steals the coin
+
+
+
+examine wall
+worn
+unravel vest
+tie string
+to handle
+pull string
+# four key presses: the wall opens and the Dragon breathes fire
+
+
+
+
+take torch
+east
+south
+# key presses: Bert and Bob steal the torch
+
+
+
+# back out to the castle door for another torch
+south
+# key press after each pass through the door
+
+take torch
+examine map
+read instructions
+
+north
+
+east
+# key presses: down the tunnel and the ramp to the rubbish room
+
+
+search rubbish
+search rubbish
+search rubbish
+take burger
+# a WARRIOR finds a wand here (a MAGICIAN finds a sword); the Elf takes a sword off a magician
+take wand
+west
+# key presses: an Elf confiscates the wand anyway
+
+
+give burger
+
+south
+
+take stone
+
+# two waits, so that the moat does not stir on the turn the Elf is due
+wait
+wait
+smash chest
+# key presses: a one-legged Elf hops by
+
+
+
+
+take key
+# wait for the one-legged Elf (he comes ten turns after the chest is
+# smashed, unless "something stirred" in the moat that turn)
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+
+say nardo
+
+west
+# key presses: up the stairs to the attic and the eagle
+
+
+
+
+
+unlock chain
+
+examine box
+extend aerial
+press button
+# key presses: Duke Slytalker arrives
+
+
+
+east
+
+press button
+# key presses: Bulbo sees the Dragon off and the door closes
+
+
+
+
+
+kick door
+hold string
+pull string
+
+
+drop string
+# the gold mound is what the Dragon was guarding
+take gold
+
+north
+# two waits, so that the one-legged Elf does not steal the coin on the way
+# out (he takes it at random while it is in the castle)
+wait
+wait
+take coin
+south
+# the tentacle wants the coin as a toll
+south
+# key presses through the ending; "Try again ?" is left to EOF
+
+
+
+
+

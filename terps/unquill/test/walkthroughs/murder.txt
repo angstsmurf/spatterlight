@@ -1,0 +1,114 @@
+# Murder (ZX, Central Solutions). From CASA solution 1600 (Terri Sheehan).
+# keys: two title pages, the vocabulary page and the thanks page
+
+
+
+
+inventory
+w
+office
+q1 secretary
+examine desk
+open draw
+examine draw
+take coin
+w
+tobacconist
+examine notice
+buy chocolate
+w
+examine painting
+drop coin
+ballroom
+courtyard
+examine dustbins
+examine motorbike
+examine pannier
+kitchen
+restaurant
+examine table
+examine centre
+take candle
+e
+down
+q4 life
+up
+reception
+w
+n
+eat chocolate
+examine notice
+swim
+sauna
+q1 guest
+e
+w
+e
+w
+drop wrapper
+take key
+examine key
+s
+n
+lounge
+examine statue
+q1 mp
+reception
+stairs
+up
+examine door
+unlock door
+drop key
+take match
+strike match
+light candle
+elevator
+reception
+west
+ballroom
+courtyard
+kitchen
+wine
+examine body
+examine card
+# repeat until the match burns down and you are in First Aid
+take small key
+take small key
+take small key
+e
+w
+e
+w
+s
+n
+reception
+west
+ballroom
+courtyard
+kitchen
+wine
+drop match
+take small key
+kitchen
+courtyard
+put out candle
+drop candle
+unlock pannier
+drop small key
+take gloves
+wear gloves
+examine fire
+take video
+take bottle
+ballroom
+w
+tv
+insert video
+west
+reception
+phone
+remove gloves
+drop gloves
+dial 999
+police
+mp

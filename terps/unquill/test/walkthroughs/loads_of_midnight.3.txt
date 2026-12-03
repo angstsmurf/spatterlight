@@ -1,0 +1,111 @@
+# Loads of Midnight, part 3 (ZX). Solution: CASA 327, Solution 449 (Vaxalon)
+# password from part II
+# key press
+
+deep gully
+# key press
+
+# key press
+
+n
+w
+n
+nw
+# key press
+
+sw
+w
+w
+s
+take sword
+n
+e
+e
+ne
+e
+e
+se
+e
+n
+n
+ne
+kill sulkrin
+examine sulkrin
+take envelope
+examine envelope
+se
+e
+in
+# key press
+
+take knife
+open envelope
+take license
+out
+w
+nw
+sw
+s
+s
+w
+nw
+w
+w
+give license
+take certificate
+examine certificate
+nw
+nw
+nw
+w
+give certificate
+take armour
+wear armour
+in
+# key press
+
+# key press
+
+take token
+out
+e
+se
+se
+se
+e
+e
+se
+e
+insert token
+take newspaper
+examine newspaper
+n
+n
+ne
+nw
+n
+w
+s
+w
+w
+w
+kill army
+in
+# key press
+
+# key press
+
+# key press
+
+take key
+out
+n
+w
+in
+# key press
+
+# key press
+
+throw crown
+# key press
+

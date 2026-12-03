@@ -1,0 +1,274 @@
+# Adventure in Time and Space, part 1
+# CASA solution 6990 (walk-through by Dorothy Millard, C64)
+# key at the title page, then answer the load question
+
+no
+examine laboratory
+inventory
+examine pouch
+examine jeans
+examine t
+examine machine
+examine bench
+examine keys
+insert keys
+n
+# key press: the door slams
+
+n
+n
+examine people
+examine car
+enter car
+examine car
+examine torch
+e
+s
+e
+get out
+examine door
+open door
+# key press
+
+w
+examine quilt
+read paper
+open wardrobe
+get clothes
+s
+examine cabinet
+get pills
+examine pills
+get can
+examine can
+examine gear
+examine bath
+examine towels
+examine shower
+use toilet
+n
+e
+e
+examine settee
+examine id
+examine tv
+read note
+s
+examine table
+examine mats
+get mats
+examine flowers
+get flowers
+w
+examine cupboard
+examine shelves
+open refrigerator
+get food
+examine food
+examine oven
+w
+look mirror
+w
+examine bunk
+examine lump
+examine gem
+examine toys
+get toys
+examine dolls
+play dolls
+e
+s
+e
+move chest
+examine key
+w
+w
+examine desk
+open drawer
+get gloves
+examine gloves
+examine computer
+on computer
+type computer
+e
+examine table
+read book
+open door
+s
+examine flowers
+examine lawn
+examine shed
+drop keys
+drop mats
+wear clothes
+e
+light torch
+get rope
+examine rope
+get shovel
+examine shovel
+w
+dig
+drop shovel
+get mats
+s
+w
+n
+n
+w
+s
+s
+examine door
+insert id
+# key press
+
+insert red
+# key press
+
+drop food
+drop mats
+drop rope
+e
+get suit
+examine suit
+get passcard
+examine passcard
+open locker
+drop round
+examine locker
+get helmet
+examine helmet
+w
+n
+e
+examine bunks
+push number
+turn hook
+e
+examine stain
+push button
+get magnetic
+examine magnetic
+w
+w
+s
+remove clothes
+wear suit
+wear helmet
+wear magnetic
+enter airlock
+u
+get object
+examine object
+d
+n
+drop suit
+drop helmet
+drop magnetic
+n
+n
+examine door
+put passcard
+# key press
+
+examine panel
+wear gloves
+push switch
+drop gloves
+push button
+examine coffee
+drink coffee
+e
+n
+examine doors
+examine light
+examine panel
+put gem
+nw
+w
+examine insects
+spray insects
+d
+read sign
+# key press
+
+examine cobwebs
+u
+e
+e
+# eat pill one move later than the solution, once the fever has begun
+e
+eat pill
+e
+e
+open door
+# key press
+
+drop object
+drop pills
+s
+s
+get food
+get mats
+get rope
+insert blue
+# key press
+
+s
+examine hunting
+give food
+w
+examine river
+w
+examine vegetation
+get pick
+examine pick
+e
+e
+e
+examine rock
+get climbing
+examine boots
+wear climbing
+u
+get axe
+examine axe
+d
+w
+n
+e
+climb tree
+chop tree
+get timber
+examine timber
+w
+nw
+enter cave
+examine rocks
+examine caveman
+give mats
+w
+examine wall
+examine marks
+use pick
+drop pick
+enter hole
+wear clothes
+examine clothes
+build raft
+examine raft
+s
+# key press
+
+examine river
+put green
+se
+# key press
+
+e
+n
+get green
+insert green
+# key press, then one more at the end of part 1
+
+

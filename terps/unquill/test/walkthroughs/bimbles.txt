@@ -1,0 +1,255 @@
+# The Bimbles (Intech), CASA solution 7003 by Dorothy Millard
+# two intro key presses
+
+
+examine door
+examine socket
+w
+examine rabbit
+kill rabbit
+# key press
+
+examine elephant
+# key press
+
+s
+examine sam
+talk uncle
+# key press
+
+get pipe
+n
+w
+n
+get saw
+examine saw
+talk bogeymoron
+# key press
+
+give pipe
+e
+ne
+get container
+examine container
+get glue
+get key
+sw
+w
+n
+examine zx81
+examine radio
+n
+examine desk
+open drawer
+get coder
+examine coder
+s
+w
+# the solution omits this move south to the umbrella room
+s
+get umbrella
+examine umbrella
+saw umbrella
+# key press
+
+get stick
+e
+s
+e
+e
+attach coder
+# key press
+
+w
+w
+w
+# one more move west than the solution says
+w
+examine frog
+talk frog
+w
+w
+s
+talk madame
+# key press
+
+get pie
+eat pie
+# key press
+
+get screwdriver
+n
+e
+e
+e
+e
+n
+n
+dismantle zx81
+# key press
+
+get slug
+drop screwdriver
+s
+s
+w
+w
+s
+e
+w
+s
+drop slug
+# key press
+
+pour grease
+n
+n
+w
+w
+n
+e
+talk mugacoco
+# key press
+
+examine bed
+get razor
+w
+s
+s
+w
+shave cat
+# key press
+
+drop razor
+get fur
+examine fur
+glue fur
+get brush
+drop glue
+examine cases
+e
+n
+n
+n
+e
+get refill
+w
+n
+n
+e
+e
+examine pipe
+# key press
+
+n
+paint hatch
+# key press
+
+drop grease
+drop container
+go hatch
+s
+get knife
+e
+e
+examine tree
+s
+s
+w
+examine car
+# key press
+
+get gloves
+n
+n
+w
+s
+s
+s
+get trainers
+n
+n
+n
+e
+e
+cut tree
+# key press
+
+wear trainers
+wear gloves
+climb ladder
+# key press
+
+cut rope
+d
+w
+w
+s
+s
+s
+get brainless
+s
+tie rope
+to stage
+# key press
+
+throw rope
+# key press
+
+pull rope
+# key press
+
+go boat
+examine boat
+# key press
+
+get rubik
+examine rubik
+sail boat
+# key press
+
+go hole
+get paint
+get pen
+go path
+u
+# the solution has "rede green"; REDE is LOOK here, the code is redblue green
+redblue green
+# key press
+
+go gate
+say paint
+# key press
+
+go road
+w
+w
+insert key
+# key press
+
+drop key
+go gate
+n
+open door
+go door
+examine dashboard
+open glovebox
+# key press
+
+get lockpicker
+d
+n
+pick lock
+examine table
+# key press
+
+open drawer
+# key press
+
+write plans
+insert refill
+write plans
+# key press
+
+# key press for the final score
+

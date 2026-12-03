@@ -1,0 +1,39 @@
+# Day Trip (Spectrum). CASA solution 7075 (game 2682), walkthrough by Dorothy Millard.
+inventory
+examine crowd
+go stage
+listen band
+go back
+w
+e
+e
+examine chest
+get chest
+open chest
+examine teapot
+examine cup
+pour tea
+drink tea
+u
+get corkscrew
+examine corkscrew
+d
+w
+n
+get poison
+s
+e
+e
+d
+give poison
+d
+examine door
+get bottle
+examine bottle
+examine window
+n
+examine earth
+examine tray
+open bottle
+plant spore
+eat golden

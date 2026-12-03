@@ -1,0 +1,136 @@
+# The Curse of Shaleth (M.J. Gearing) - CASA solution 1135, Wibble and Blim
+# title key press
+
+i
+examine collar
+remove collar
+examine shaleth
+search shaleth
+get amulet
+examine amulet
+wear amulet
+examine globe
+get globe
+say wolf
+say flow
+smash globe
+r
+# wait until back in human form (each dawn that passes also adds a point)
+wait
+wait
+wait
+get eye
+examine eye
+n
+w
+throw eye
+say drib
+fly
+w
+w
+d
+get eye
+w
+w
+s
+examine dust
+s
+examine bed
+get sheet
+wear sheet
+n
+n
+e
+s
+e
+s
+sit
+get bottle
+follow priest
+examine bottle
+drink potion
+drop bottle
+s
+say drib
+# wait until back in human form
+wait
+wait
+wait
+wait
+look prisoner
+unlock grille
+unlock chains
+get eye
+enter grille
+e
+u
+n
+w
+w
+get flagon
+e
+e
+e
+w
+u
+get figurine
+get book
+read book
+drop book
+pull lever
+pull lever
+pull lever
+open door
+enter door
+n
+get key
+enter water
+use flagon
+e
+e
+d
+get wood
+dig
+splash water
+dig
+get boat
+# key press
+
+u
+s
+read writing
+n
+e
+s
+s
+examine wall
+get box
+open box
+get sword
+n
+kill rats
+n
+u
+climb down
+e
+wait
+e
+e
+e
+e
+e
+e
+e
+n
+sit
+n
+u
+drop key
+remove amulet
+u
+examine rock
+read writing
+wear amulet
+u
+w
+remove collar

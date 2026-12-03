@@ -1,0 +1,213 @@
+# Whistle (ZX). From CASA 3633, Solution 8336 (Dorothy Millard).
+# Empty lines are key presses (title pages and inventory/examine pauses).
+# One "d" added after the phial: the way to Zimto starts at the foot of the hill.
+
+
+
+inventory
+
+examine whistle
+s
+nw
+read notice
+n
+ring bell
+in
+u
+n
+examine table
+open drawer
+get key
+examine key
+examine mirror
+examine bed
+s
+s
+n
+e
+examine bath
+examine toilet
+w
+d
+n
+s
+w
+examine painting
+unlock door
+drop key
+w
+n
+n
+get spade
+s
+s
+s
+examine heap
+get gloves
+examine gloves
+n
+e
+e
+s
+s
+se
+dig
+drop spade
+get sphere
+examine sphere
+nw
+n
+ring bell
+in
+blow whistle
+inventory
+
+d
+w
+get pliers
+e
+u
+s
+s
+se
+w
+w
+w
+wear gloves
+get pot
+examine pot
+e
+e
+e
+s
+sw
+examine pool
+go pool
+drop pot
+remove gloves
+drop gloves
+get toffee
+n
+n
+n
+e
+e
+s
+e
+drop toffee
+drop pliers
+e
+e
+in
+get knife
+out
+w
+n
+in
+s
+blow whistle
+s
+get mask
+examine mask
+wear mask
+n
+out
+blow whistle
+drop whistle
+s
+s
+in
+examine basket
+get corn
+examine corn
+out
+n
+w
+w
+n
+w
+w
+w
+w
+w
+w
+w
+s
+s
+read sign
+e
+give corn
+e
+examine tree
+climb tree
+cut rope
+d
+drop knife
+get rope
+examine rope
+e
+u
+examine altar
+pray
+remove mask
+drop mask
+get phial
+examine phial
+d
+w
+w
+w
+w
+examine plant
+e
+n
+n
+e
+e
+e
+e
+e
+e
+e
+s
+e
+tie rope
+get toffee
+get pliers
+d
+s
+examine crack
+pull lever
+n
+w
+in
+give toffee
+pull tooth
+drop pliers
+get tooth
+out
+e
+u
+w
+n
+w
+w
+w
+w
+w
+w
+w
+n
+u
+examine rock
+smash sphere
+get ore
+examine ore
+d
+s
+e
+e
+e
+e
+in
+

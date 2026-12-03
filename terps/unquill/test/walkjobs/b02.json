@@ -1,0 +1,171 @@
+[
+ {
+  "id": 221,
+  "slug": "fuseman",
+  "title": "Fuseman",
+  "alts": [
+   "Fuseman"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/1121_Fuseman/Solution_1519_Fuseman.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0009760 Fuseman/Fuseman.tzx",
+   "zxdb/0009760 Fuseman/Fuseman.z80"
+  ]
+ },
+ {
+  "id": 222,
+  "slug": "futurezoo",
+  "title": "Futurezoo",
+  "alts": [
+   "Futurezoo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/956_Futurezoo/Solution_1306_Future_Zoo.txt",
+   "games/solutions/casa/956_Futurezoo/Solution_22793_futurezoo-pt2-olution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010806 Futurezoo/Future Zoo.tzx"
+  ]
+ },
+ {
+  "id": 226,
+  "slug": "ghoul_manor",
+  "title": "Ghoul Manor",
+  "alts": [
+   "Ghoul Manor"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/225_Ghoul_Manor/Solution_9499_Ghoul_Manor.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010810 Ghoul Manor/Ghoul Manor.tzx",
+   "zxdb/0010810 Ghoul Manor/r1/Ghoul Manor (Gilsoft).tzx"
+  ]
+ },
+ {
+  "id": 227,
+  "slug": "ghoulies",
+  "title": "Ghoulies",
+  "alts": [
+   "Ghoulies"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2300_Ghoulies/Solution_3264_Ghoulies.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0009777 Ghoulies/Ghoulies.tzx",
+   "zxdb/0009777 Ghoulies/Ghoulies.z80"
+  ]
+ },
+ {
+  "id": 228,
+  "slug": "giants",
+  "title": "Giants",
+  "alts": [
+   "Giants"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/760_Giants/Solution_1062_Giants.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006353 Giants/GIANTADV.Z80",
+   "zxdb/0006353 Giants/Giants - Alternate.tzx",
+   "zxdb/0006353 Giants/Giants.tzx"
+  ]
+ },
+ {
+  "id": 231,
+  "slug": "gize",
+  "title": "Gize",
+  "alts": [
+   "Gize"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/959_Gize/Solution_1309_Gize.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006354 Gize/GIZE2.Z80",
+   "zxdb/0006354 Gize/Gize - Alternate.tzx",
+   "zxdb/0006354 Gize/Gize.tzx"
+  ]
+ },
+ {
+  "id": 234,
+  "slug": "go_west_young_man",
+  "title": "Go West Young Man",
+  "alts": [
+   "Go West Young Man"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2857_Go_West_Young_Man/Solution_7132_Go_West_Young_Man.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0015126 Go West Young Man/Go West Young Man.tzx"
+  ]
+ },
+ {
+  "id": 235,
+  "slug": "going_critical",
+  "title": "Going Critical",
+  "alts": [
+   "Going Critical"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/227_Going_Critical/Solution_306_Going_Critical.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0010814 Going Critical/Going Critical.tzx"
+  ]
+ },
+ {
+  "id": 240,
+  "slug": "goldseeker",
+  "title": "Goldseeker",
+  "alts": [
+   "Goldseeker"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/2299_Goldseeker/Solution_3263_Gold_Seeker.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0009790 Goldseeker/Gold Seeker.tzx"
+  ]
+ },
+ {
+  "id": 241,
+  "slug": "goldwood",
+  "title": "Goldwood",
+  "alts": [
+   "Goldwood"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/964_Gold_Wood/Solution_1315_Goldwood.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "zxdb/0006383 Goldwood/GOLDWOOD.Z80",
+   "zxdb/0006383 Goldwood/Goldwood.tzx"
+  ]
+ }
+]

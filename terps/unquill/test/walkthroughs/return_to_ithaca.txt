@@ -1,0 +1,267 @@
+# Return to Ithaca. Solution: CASA 442 / Solution_615_Return_to_Ithaca.txt (Terri Sheehan)
+# Three leading key presses: title, tune, instructions. Blank lines inside are 'press any key'.
+# Departures: a key press after SET SAIL and after PLUG EARS at the sirens; UP to leave the snake pit.
+
+
+
+remove helmet
+fill helmet
+extinguish fire
+wear helmet
+take sword
+take driftwood
+board ship
+raise anchor
+set sail
+drop anchor
+drop driftwood
+drop sword
+remove helmet
+drop helmet
+down
+take lamp
+up
+drop lamp
+down
+examine chest
+take rope
+up
+take helmet
+wear helmet
+take skin
+leave ship
+s
+examine beach
+take feathers
+n
+w
+w
+take fruit
+w
+e
+s
+e
+take coconut
+e
+examine tree
+fill skin
+e
+s
+board ship
+drop coconut
+drop feather
+take lamp
+take driftwood
+drop fruit
+raise anchor
+set sail
+drop anchor
+leave ship
+up
+up
+take branch
+e
+e
+wedge rock
+tie rope
+down
+s
+w
+n
+light branch
+light lamp
+enter
+take bow
+out
+give wine
+s
+e
+n
+up
+untie rope
+take driftwood
+w
+w
+down
+down
+board ship
+drop skin
+drop driftwood
+drop rope
+take sword
+sharpen stick
+drop stick
+drop rope
+drop bow
+remove helmet
+drop helmet
+raise anchor
+set sail
+drop anchor
+leave ship
+w
+s
+s
+examine ash
+take veil
+e
+e
+enter
+move cobwebs
+take pot
+out
+w
+w
+n
+n
+n
+board ship
+raise anchor
+set sail
+drop anchor
+wear veil
+leave ship
+s
+s
+take statuette
+throw pot
+e
+n
+take herb
+s
+s
+s
+w
+n
+n
+board ship
+drop statuette
+raise anchor
+set sail
+drop anchor
+drop veil
+take helmet
+wear helmet
+take fruit
+leave ship
+s
+cut undergrowth
+cut undergrowth
+cut undergrowth
+e
+e
+e
+e
+enter
+eat herb
+enter
+e
+s
+take knife
+s
+take thyme
+n
+n
+w
+up
+w
+give fruit
+s
+take cord
+e
+take belt
+wear belt
+w
+take mirror
+n
+e
+down
+out
+w
+w
+n
+w
+n
+board ship
+drop sword
+take statuette
+scratch statuette
+sheath knife
+take wax
+raise anchor
+set sail
+
+plug ears
+
+unplug ears
+drop wax
+drop anchor
+take stick
+take feathers
+fit feathers
+drop thyme
+take bow
+tie cord
+leave ship
+s
+s
+s
+hold cord
+shoot arrow
+shoot arrow
+pull cord
+take apple
+eat apple
+n
+n
+examine grass
+take pouch
+n
+w
+catch scorpion
+e
+board ship
+drop bow
+drop arrow
+drop lamp
+wear pouch
+take skin
+raise anchor
+set sail
+inflate skin
+s
+in
+s
+take axe
+n
+out
+s
+pray
+to athene
+n
+out
+e
+e
+release scorpion
+take snakes
+up
+w
+s
+s
+n
+chop tree
+take logs
+tie snakes
+make raft
+s
+s
+w
+n
+n
+launch raft
+board raft
+n
+e
+s
+e
+knock door

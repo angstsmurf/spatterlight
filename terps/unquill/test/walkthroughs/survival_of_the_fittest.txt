@@ -1,0 +1,250 @@
+# Survival of the Fittest (re-write by Dorothy Millard). From Dorothy
+# Millard's walkthrough (CASA 7247), Solution_7247_Survival_of_the_Fittest.txt.
+# The solution's moves are used as written; the game prints the score itself.
+# "# (key)" marks an empty line that answers a key wait.
+# (key)
+
+# (key)
+
+# (key)
+
+# (key)
+
+inventory
+get compass
+examine plane
+get can
+get string
+get magnet
+examine plane
+get oxygen
+climb plane
+throw water
+s
+light hedge
+s
+make compass
+s
+s
+w
+get parang
+e
+e
+e
+drop can
+s
+get mirror
+n
+n
+e
+e
+examine upas
+climb upas
+cut hedge
+w
+get can
+e
+drop oxygen
+get mouse
+e
+w
+s
+get shovel
+drop can
+drop matches
+help
+make lasso
+get shovel
+make compass
+e
+e
+get mud
+w
+s
+throw mud
+drop mirror
+drop shovel
+get can
+get matches
+w
+w
+get lamp
+pull lever
+d
+e
+light lamp
+drop matches
+get oil
+get matches
+e
+s
+drop can
+drop matches
+drop mouse
+w
+examine skeleton
+examine clothes
+examine pocket
+examine coins
+get farthing
+e
+get hammer
+open box
+s
+read sign
+insert farthing
+drop hammer
+examine rock
+eat rock
+get can
+get matches
+s
+jump chasm
+# (key)
+
+u
+# (key)
+
+s
+s
+n
+w
+s
+s
+w
+w
+pour oil
+light oil
+w
+u
+drop can
+drop matches
+get stone
+u
+read note
+w
+s
+examine wall
+examine depression
+insert stone
+s
+get timber
+e
+examine door
+unlock door
+s
+get nails
+get axe
+n
+w
+n
+n
+w
+n
+w
+drop nails
+drop keys
+e
+s
+e
+s
+s
+cut timber
+redefine
+get planks
+n
+n
+drop axe
+e
+d
+d
+e
+e
+e
+n
+w
+w
+e
+n
+drop planks
+w
+n
+get mouse
+get hammer
+s
+e
+s
+s
+n
+w
+s
+s
+w
+w
+w
+u
+u
+w
+w
+n
+w
+drop hammer
+e
+s
+e
+get axe
+w
+n
+w
+drop mouse
+drop lamp
+get nails
+get hammer
+make boat
+make oars
+drop axe
+get keys
+get mouse
+launch boat
+go boat
+row north
+unlock padlock
+pull bolt
+row east
+row east
+row east
+get out
+n
+drop keys
+s
+get boat
+break boat
+drop oars
+get planks
+get nails
+make ladder
+n
+w
+drop ladder
+go ladder
+drop hammer
+w
+w
+n
+n
+n
+e
+e
+s
+e
+n
+examine griffin
+give mouse
+n
+e
+n
+e
+help
+say boo
+n
+n

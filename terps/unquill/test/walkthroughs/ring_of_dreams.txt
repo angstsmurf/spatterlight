@@ -1,0 +1,290 @@
+# The Ring of Dreams -- CASA solution 7213 (Dorothy Millard)
+# key press (title picture; the solution's "examine bed" is eaten by it)
+
+get up
+i
+examine gold
+twist gold
+enter passage
+examine altar
+s
+s
+w
+examine hut
+get brass
+e
+examine bushes
+e
+get coracle
+examine coracle
+get oar
+w
+s
+row east
+row north
+get hook
+ne
+twist gold
+get reeds
+examine reeds
+n
+w
+s
+ne
+nw
+ne
+w
+d
+d
+d
+n
+open door
+enter hut
+examine wooden
+unlock wooden
+open wooden
+through wooden
+get axe
+w
+w
+drop brass
+chop tree
+get long
+s
+s
+se
+n
+e
+examine bridge
+throw hook
+tie rope
+cross bridge
+s
+s
+w
+twist gold
+w
+w
+examine oak
+chop vine
+get vine
+enter oak
+u
+w
+u
+u
+w
+speak king
+get curious
+e
+d
+d
+e
+d
+e
+e
+e
+n
+n
+n
+w
+s
+s
+s
+row west
+row west
+row west
+row north
+drop oar
+drop coracle
+drop axe
+n
+n
+nw
+w
+s
+examine boulders
+get flint
+n
+n
+n
+w
+enter cavern
+strike flint
+look
+e
+e
+s
+exit cavern
+s
+w
+get spear
+get sword
+get armour
+wear armour
+dig sand
+get helmet
+wear helmet
+w
+u
+u
+tie vine
+d
+swing vine
+s
+w
+w
+drop long
+cross stream
+throw spear
+e
+enter cave
+d
+kill lizard
+drop sword
+look
+examine lizard
+get head
+give head
+get emerald
+get ruby
+u
+exit cave
+w
+cross stream
+d
+e
+e
+n
+enter cave
+u
+u
+u
+exit cavern
+e
+s
+s
+e
+se
+insert gem
+put ring altar
+d
+get gauntlet
+wear gauntlet
+get blue
+get purple
+examine remains
+get serpent
+get skull
+u
+nw
+w
+n
+n
+w
+enter cavern
+e
+e
+sw
+s
+examine hole
+put serpent hole
+ne
+s
+u
+ne
+put skull hole
+e
+get crystal
+n
+ne
+w
+w
+strike flint
+exit cavern
+e
+s
+s
+e
+se
+s
+s
+get coracle
+get oar
+get axe
+drop blue
+s
+row south
+drop purple
+n
+row north
+get blue
+s
+row south
+get purple
+drop coracle
+drop oar
+w
+s
+e
+ne
+chop undergrowth
+drop axe
+u
+examine statue
+examine holes
+pour liquid
+look
+ne
+u
+n
+open oak
+through oak
+open cupboard
+get iron
+w
+s
+d
+sw
+nw
+dig straw
+look
+get rusty
+unlock small
+open small
+through small
+look
+d
+examine vat
+twist tap
+look
+unlock trapdoor
+open trapdoor
+d
+strike flint
+look
+w
+n
+examine tapestry
+examine battle
+look
+get parchment
+examine parchment
+open iron
+through iron
+say zorx
+look
+# chance: pull until "Something happens"
+pull lever
+pull lever
+look
+cross bridge
+strike iron
+through iron
+kill vile
+look
+get scroll
+look
+give scroll
+score
+i

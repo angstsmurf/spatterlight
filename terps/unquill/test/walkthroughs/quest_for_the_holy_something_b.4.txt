@@ -1,0 +1,21 @@
+# Quest for the Holy Something (Craig Davies) part 4
+# CASA solution 3303/7874 (Terri Sheehan). Empty lines are key presses.
+# Part 2 again: first key loads part 1's save.
+# Variant for the "Quest For..." and "Alternate" tapes: one extra key press at the title.
+
+
+
+
+examine book
+
+
+throw sandwiches
+
+n
+read sign
+help
+throw pie
+
+
+
+

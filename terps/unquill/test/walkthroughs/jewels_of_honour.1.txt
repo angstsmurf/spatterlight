@@ -1,0 +1,74 @@
+# The Jewels of Honour, part 1. CASA solution 1150, Terri Sheehan.
+# Empty lines: title page and the pauses after IN FOREST, GIVE HERB, ROW BOAT, GIVE POLE.
+
+inventory
+examine herb
+taste herb
+examine guard
+examine jewel
+n
+dictionary
+e
+wait
+in forest
+
+go path
+wait
+give herb
+
+examine bottle
+n
+w
+examine hut
+w
+lift rope
+climb in boat
+examine boat
+lift tarp
+take oars
+insert oars
+row boat
+
+in
+examine grass
+lift up
+take jewel
+examine jewel
+out
+e
+n
+w
+examine trail
+go trail
+in
+examine fire
+examine inscription
+pull lever
+take sword
+extinguish fire
+take sword
+examine sword
+out
+go path
+down
+w
+take helmet
+wear helmet
+n
+down
+examine backpack
+inventory
+examine jewel
+up
+s
+e
+examine river
+cross river
+take pole
+n
+n
+w
+in
+examine mystic
+give pole
+

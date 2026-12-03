@@ -1,0 +1,200 @@
+# The Gates of Garralon (Steven Cox) - CASA solution 6884 by Terri Sheehan.
+# Empty lines are key presses (title page, ANYKEY pauses).
+# Departures: three WAITs before SLEEP (only works once tired). The .tzx releases
+# as released cannot be won (GET PASS needs flag 24 clear, but taking the money
+# sets it): UnQuill repairs them when it loads them (gamefix.c).
+
+inventory
+take rug
+examine rug
+w
+s
+examine bust
+take bust
+n
+e
+stand rug
+say darius
+take candle
+say darius
+w
+s
+s
+s
+examine window
+e
+take flour
+examine flour
+w
+throw bust
+n
+pull rope
+
+throw flour
+climb rope
+
+wait
+down
+search butler
+take matches
+light candle
+light rope
+take rope
+drop matches
+s
+tie rope
+climb down
+
+examine sundial
+e
+examine grave
+n
+e
+take spade
+take compost
+w
+pick rose
+w
+n
+climb fence
+drop compost
+drop spade
+s
+s
+e
+s
+w
+examine martha
+give rose
+
+take axe
+e
+e
+smash apple
+with axe
+
+take pips
+w
+n
+n
+w
+n
+plant pips
+climb tree
+down
+chop tree
+drop axe
+n
+n
+e
+s
+s
+read writing
+open door
+examine counter
+take card
+n
+n
+e
+open door
+n
+examine crate
+feel crate
+take packet
+examine packet
+open packet
+drop packet
+w
+n
+read sign
+n
+show card
+n
+drop card
+e
+examine sweets
+open till
+take money
+close till
+wake shopkeeper
+buy torpedo
+w
+w
+give torpedo
+examine sandwich
+eat sandwich
+read paper
+drop paper
+e
+e
+wake shopkeeper
+say sadprow
+take gloves
+wear gloves
+take pen
+w
+n
+w
+place palm
+go gate
+
+examine picture
+examine lady
+w
+down
+go alcove
+examine poison
+take rat
+n
+up
+e
+drop rat
+
+take sponge
+wait
+wait
+wait
+sleep
+read dates
+light mattress
+yell fire
+go door
+
+w
+n
+n
+n
+w
+n
+place palm
+go gate
+
+n
+e
+polish floor
+examine floor
+examine up
+open hatch
+up
+examine uniform
+drop sponge
+take pass
+unfold pass
+down
+w
+n
+read sign
+insert pass
+
+
+say vocal
+
+go hole
+examine sphere
+open pen
+press switch
+drop pen
+eat capsule
+
+
+

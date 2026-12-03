@@ -1,0 +1,116 @@
+# Escape from Devil's Island (Egern Pictures)
+# Solution: CASA 182, Solution_242 (Escape From Devils Island)
+# The solution's 'wait until' steps are spelled out as counted WAITs.
+# This release shows a loading picture first and waits for a key press
+
+# Wait for the gruel to be pushed under the door
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+take plate
+eat gruel
+# Wait to be marched to the quarry
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+work
+# One more turn: the gold only turns up once the work has moved the clock on
+wait
+examine rocks
+# Added: take a rock from the quarry, needed for HIT GUARD later
+get stone
+# Wait to be back in the cell, until the evening gruel comes
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+tap on wall
+# Added: take the evening gruel to give to the old prisoner
+take plate
+pull stone
+reach through
+give plate
+back
+# Added: put the stone back before the guard comes
+push stone
+wait
+wait
+offer bribe
+show gold
+# Wait for the door to be unlocked
+wait
+wait
+wait
+open door
+north
+west
+down
+north
+hit guard with rock
+take bottle
+west
+examine town
+take ladder
+# northeast is NE in this game
+ne
+take fruit
+fill bottle
+sw
+east
+east
+examine harbour
+board boat
+set sail

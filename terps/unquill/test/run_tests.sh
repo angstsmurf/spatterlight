@@ -33,7 +33,13 @@ cd "$(dirname "$0")" || exit 2
 here=$(pwd)
 manifest=manifest.tsv
 tab=$(printf '\t')
-sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
+# sha256sum starts far faster than shasum, which is a Perl script.
+if command -v sha256sum >/dev/null 2>&1; then
+	sums() { sha256sum "$@"; }
+else
+	sums() { shasum -a 256 "$@"; }
+fi
+sha() { sums "$@" | cut -d' ' -f1; }
 
 update=0 collect=0
 case "$1" in

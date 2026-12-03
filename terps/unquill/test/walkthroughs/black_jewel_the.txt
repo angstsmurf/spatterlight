@@ -1,0 +1,91 @@
+# The Black Jewel (Frank McMahon)
+# CASA solution 21624 by Alex Dijkstra
+east
+east
+run
+north
+west
+west
+west
+get wine
+drink wine
+up
+west
+west
+north
+read book
+south
+east
+east
+open drawer
+play recorder
+east
+run
+east
+south
+west
+west
+west
+west
+west
+south
+west
+south
+jump
+down
+east
+east
+east
+gaze crystal
+gaze crystal
+up
+hitch
+east
+east
+east
+examine rubble
+get matches
+burn rope
+get off
+crawl
+put on
+up
+north
+west
+north
+up
+east
+north
+hitch
+east
+east
+unlock door
+north
+west
+north
+east
+north
+buy ticket
+sw
+brass
+west
+south
+get flashlight
+on flashlight
+west
+west
+west
+south
+throw parachute
+slide
+down
+south
+up
+drop bottle
+get key
+down
+ne
+unlock safe
+drop key
+get jewel
+sw

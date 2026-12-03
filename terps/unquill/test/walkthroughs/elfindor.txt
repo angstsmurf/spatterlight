@@ -1,0 +1,219 @@
+# Elfindor (Sigmasoft). From the CASA solution 960 (Terri Sheehan).
+# Inputs that are an empty line are key presses (the title page, after UP TREE, FLAP ARMS at the peak, and the captures by the man and the goblin).
+# Changes: UP TREE in the forest for the first capture; N, SW reaches the red door; KILL MAN in the hut once the man sees the gem (flag 21 = 5).
+# Random creatures attack every turn until killed (health, flag 24, is never restored), so the KILL CREATURE, WAIT and LOOK lines were placed by a search
+# over the fixed RNG (scratchpad beam.py): each plan step may be preceded by them, keeping the healthiest states. They only fit this RNG.
+
+north
+north
+east
+east
+get sword
+west
+west
+south
+south
+west
+south
+kill creature
+east
+get food
+eat food
+west
+north
+up tree
+wait
+wait
+go hole
+get armour
+wear armour
+examine lands
+get wings
+wear wings
+flap arms
+look
+west
+south
+south
+south
+east
+south
+kill creature
+get flask
+fill flask
+jump stream
+get key
+jump stream
+north
+sw
+unlock door
+open door
+drop key
+go door
+get lamp
+nw
+flap arms
+get coin
+flap arms
+se
+go door
+up
+east
+down
+kill creature
+get match
+kill creature
+light match
+light lamp
+drop match
+south
+west
+north
+west
+drop coin
+east
+south
+west
+west
+go hut
+examine hut
+hit trap
+go trap
+look
+look
+get bow
+look
+look
+look
+push stone
+look
+look
+look
+push stone
+up
+get rope
+go door
+east
+east
+north
+west
+drop bow
+east
+south
+west
+help
+pick lock
+open door
+go door
+down
+examine curtains
+kill creature
+get gem
+up
+go door
+north
+north
+ne
+north
+south
+north
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+kill creature
+kill creature
+wait
+wait
+wait
+wait
+kill man
+drop gem
+get chest
+go door
+east
+go cave
+wait
+wait
+wait
+wait
+wait
+look
+examine dungeon
+get bone
+hit door
+pay goblin
+kill goblin
+go door
+sw
+go cave
+west
+south
+south
+west
+look
+look
+look
+water tree
+look
+wait
+east
+look
+look
+south
+kill creature
+drop sword
+up tower
+go window
+down
+down
+get keys
+unlock chest
+open chest
+drop keys
+look
+get pole
+up
+up
+up
+drop bone
+drop flask
+get sword
+go hole
+up
+go door
+east
+east
+north
+help
+open crack
+drop pole
+west
+get coin
+east
+go crack
+sw
+ring bell
+wait
+wait
+up boat
+pay man
+jump crevasse
+up
+get arrow
+pull first
+look
+flap arms
+look
+west
+kill creature
+south
+south
+kill creature
+south

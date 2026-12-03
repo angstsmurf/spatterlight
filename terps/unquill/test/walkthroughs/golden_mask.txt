@@ -1,0 +1,292 @@
+# Demon from the Darkside II: The Golden Mask (Jon Lemmon, Compass).
+# CASA solution 184, typed by Vaxalon.
+# Empty lines are key presses (title picture, title screen, Wise's speech).
+# Departures: VOCAB and the STORE / fatal command / RECALL asides are left out
+# (a death ends the game); "pull rope. END" is typed "pull rope".
+# The solution's duplicated "w, nw, unlock door..." run is kept as printed.
+
+
+# START
+w
+
+get wise
+examine body
+get hood
+get bottle
+examine bottle
+break bottle
+wear hood
+get cork
+e
+e
+examine statue
+read symbols
+say mecla
+get torch
+get teleport spell
+examine teleport spell
+w
+se
+# TO THE LAKE
+u
+u
+climb tree
+examine branch
+examine hole
+enter
+se
+get flint
+examine flint
+use flint
+light torch
+drop flint
+s
+w
+s
+# TO THE VILLAGE OF GORRATH
+examine boat
+enter boat
+repair boat
+enter boat
+# VOCAB left out (not needed)
+cross lake
+w
+climb out
+w
+nw
+unlock door
+break door
+e
+e
+examine west
+climb out
+w
+nw
+unlock door
+break door
+e
+e
+examine cross
+pull cross
+open door
+enter
+get sapphire
+get key
+examine sapphire
+# TO THE BELL TOWER 
+out
+w
+w
+unlock door
+drop key
+enter
+open door
+enter
+north
+get knife
+examine knife
+s
+u
+u
+u
+e
+get rope
+examine bells
+pull rope
+examine drakon
+w
+d
+d
+d
+s
+se
+e
+enter boat
+cross lake
+climb out
+n
+e
+n
+nw
+u
+d
+d
+d
+# THE FOREST
+nw
+ne
+climb tree
+get life spell
+examine life spell
+d
+e
+e
+s
+get stone
+examine stone
+n
+se
+examine rocks
+enter
+get sid
+out
+s
+e
+se
+examine giant
+cast life
+call sid
+se
+examine ground
+drop stone
+drop torch
+drop knife
+nw
+ne
+# STODGE THE DWARF
+n
+examine window
+examine stodge
+get sword
+s
+e
+n
+examine ledge
+throw rope
+# OVER THE MOUNTAINS
+climb rope
+e
+get toad
+examine toad
+s
+e
+examine bridge
+cross bridge
+d
+d
+ne
+w
+examine stream
+get axe
+e
+e
+# THROUGH THE CAVES
+e
+e
+kill demons
+e
+e
+kill troll
+e
+se
+e
+se
+enter tomb
+get water
+examine water
+drink water
+drop jar
+out
+nw
+ne
+s
+get crystal
+examine crystal
+drop crystal
+examine figure
+se
+enter shack
+kill demons
+enter shack
+w
+# KILL THE WITCH
+examine panel
+push panel
+get stick
+examine stick
+# STORE / THROW STICK (a fatal clue) / RECALL left out
+enter
+s
+d
+n
+break broom
+throw toad
+examine ground
+cast teleport spell
+# THE LABYRINTH
+get stone
+get torch
+get knife
+drop sword
+examine ground
+dig
+examine hole
+enter tunnel
+se
+s
+w
+drop axe
+examine door
+break door
+open door
+sid
+drop stick
+n
+w
+# OGRE AND THE WALL
+ne
+examine ogre
+examine wall
+throw stone
+examine wall
+enter tunnel
+examine knife
+stab ogre
+enter tunnel
+drop sapphire
+enter
+get scroll
+examine figure
+read scroll
+out
+get sapphire
+sw
+e
+s
+# MEDUSA AND THE MASK
+get stick
+get axe
+break door
+break door
+w
+examine man
+e
+examine force field
+examine arm
+get mask
+examine hand
+break hand
+# STORE / GET MASK (fatal) / RECALL left out
+examine mask
+read scroll
+throw stick
+get mask
+e
+call sid
+zaron
+e
+get teleport
+cast teleport
+enter boat
+cross lake
+climb out
+# DRAKON
+w
+nw
+enter
+u
+u
+u
+e
+pull rope
+

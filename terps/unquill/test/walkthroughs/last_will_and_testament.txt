@@ -1,0 +1,493 @@
+# The Last Will and Testament (ZX). Solution: CASA 896, Solution 26708 (Exemptus)
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+get note
+drop note
+n
+door edge
+w
+w
+w
+w
+n
+under floor
+look up
+e
+e
+e
+under table
+sw
+w
+w
+w
+get gas
+look up
+n
+n
+e
+get key
+e
+s
+s
+u
+u
+nw
+sw
+w
+s
+w
+get corks
+d
+get hood
+e
+e
+ne
+e
+drop gas
+drop hood
+drop key
+s
+s
+w
+get paddle
+e
+e
+s
+se
+n
+get plug
+n
+get boat
+plug boat
+paddle boat
+n
+# key press
+
+get axe
+under lamp
+s
+drop corks
+paddle boat
+drop paddle
+drop boat
+s
+w
+w
+n
+under floor
+w
+n
+under floor
+get oil
+n
+drop oil
+drop axe
+get key
+unlock door
+behind panel
+w
+drop key
+nw
+soap box
+w
+s
+sw
+get lamp
+under desk
+ne
+n
+n
+in drawer
+e
+e
+se
+e
+n
+under lid
+e
+s
+get cue
+w
+sw
+nw
+w
+take tip
+drop cue
+drop lamp
+get gas
+n
+n
+n
+e
+e
+d
+s
+s
+# key press
+
+get rats
+in drainpipe
+u
+w
+drop gas
+n
+u
+u
+nw
+sw
+w
+plug up
+e
+ne
+se
+e
+e
+over clock
+w
+w
+nw
+sw
+w
+s
+s
+# key press
+
+on ceiling
+s
+e
+e
+e
+e
+on shelf
+nw
+w
+d
+d
+e
+se
+s
+s
+get ladders
+w
+nw
+w
+drop rats
+n
+u
+u
+s
+se
+climb ladders
+# key press
+
+n
+in chest
+s
+open door
+d
+d
+n
+n
+e
+e
+ne
+e
+in corner
+drop ladder
+n
+n
+n
+e
+e
+d
+on wall
+u
+w
+w
+s
+s
+u
+u
+s
+se
+sw
+u
+n
+sw corner
+n
+e
+get bats
+w
+s
+open door
+d
+d
+n
+n
+e
+e
+ne
+e
+ne
+# key press
+
+tea caddy
+sw
+drop bats
+w
+chair leg
+e
+n
+u
+u
+e
+se
+s
+behind curtain
+n
+w
+nw
+in drawer
+n
+ne
+d
+d
+e
+se
+e
+n
+e
+get kettle
+on clock
+w
+s
+sw
+sw
+on window
+nw
+w
+drop kettle
+nw
+w
+nw
+# departure: clue 30 command, omitted by the solution
+behind curtain
+se
+se
+se
+get key
+w
+sw
+unlock door
+in chest
+your will
+get pick
+e
+ne
+e
+get gas
+unlock door
+d
+# key press
+
+s
+s
+hack wall
+n
+n
+# key press
+
+u
+w
+drop gas
+drop key
+drop pick
+w
+sw
+on window
+ne
+e
+get hood
+wear hood
+n
+u
+u
+s
+se
+sw
+# departure: go up into the attic first
+u
+n
+n
+e
+s
+# key press
+
+in bag
+n
+w
+s
+open door
+# key press
+
+d
+d
+n
+n
+e
+e
+ne
+e
+n
+e
+se
+on shelf
+s
+s
+s
+into room
+nw
+nw
+w
+get axe
+n
+n
+n
+w
+w
+chop wood
+drop axe
+in corner
+d
+e
+n
+u
+ne
+ne
+ne
+under sink
+sw
+sw
+nw
+w
+get kettle
+sw
+into box
+get envelope
+steam stamp
+drop kettle
+drop envelope
+ne
+n
+u
+u
+sw
+s
+sw
+w
+in pot
+e
+ne
+n
+ne
+d
+d
+e
+in pan
+w
+u
+u
+sw
+in basin
+ne
+d
+d
+e
+se
+s
+s
+on shelf
+w
+nw
+w
+get rats
+se
+ne
+ne
+e
+s
+# key press
+
+in clock
+n
+w
+n
+nw
+w
+w
+s
+sw
+in corner
+ne
+se
+se
+drop rats
+get lamp
+get oil
+fill lamp
+drop oil
+get bats
+ne
+# key press
+
+get matches
+sw
+drop bats
+se
+light lamp
+d
+e
+n
+under sink
+enter clock
+d
+throw cord
+get box
+open box
+drop box
+u
+s
+s
+w
+s
+e
+sw
+sw
+sw
+se
+under floor
+nw
+w
+n
+n
+n
+get rats
+n
+u
+u
+nw
+sw
+w
+s
+s
+# key press
+
+under seat

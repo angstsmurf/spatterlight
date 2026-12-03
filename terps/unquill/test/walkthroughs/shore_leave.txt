@@ -1,0 +1,92 @@
+# Shore Leave (TSF's Workshop, 2007). Solution: CASA 8204, Solution 19740.
+# Short ending (insert component) taken; the optional shuttle ending is not played.
+# two key presses: title picture and welcome page
+
+
+examine desk
+get box
+open box
+drop box
+e
+insert id
+drop id
+get cash
+n
+push 2
+s
+w
+w
+buy ticket
+w
+get hammer
+e
+e
+e
+s
+buy trip
+# key press
+
+w
+give item
+e
+e
+get card
+bribe guerilla
+get card
+w
+u
+n
+e
+e
+# key press
+
+get wombat
+w
+s
+get ball
+s
+drop ball
+flush toilet
+d
+n
+n
+push 5
+s
+w
+examine peter
+e
+e
+tie rope
+# wait for the boy on the trike to lose his hover pants
+wait
+wait
+wait
+wait
+wait
+wait
+get pants
+wear pants
+w
+n
+push 4
+s
+w
+get gloves
+wear gloves
+e
+n
+push 3
+s
+s
+give wombat
+get component
+n
+n
+push 2
+# solution says W, W; the transporter room is south, east, east from the lift
+s
+e
+e
+insert component
+# key press
+

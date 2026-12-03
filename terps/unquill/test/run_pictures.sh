@@ -8,6 +8,9 @@
 #   run_pictures.sh [--update] [folder ...]
 #   run_pictures.sh --collect folder ...
 #
+# JOBS games are checked side by side (by default one per processor), but one
+# at a time when goldens are to be made on MAME.
+#
 # The games are found as run_tests.sh finds them: pictures.tsv pins each one
 # by name and sha256, and the folders (or $UNQUILL_GAMES, or games/) are
 # searched five levels deep. Games that are not found are skipped.
@@ -39,9 +42,15 @@
 cd "$(dirname "$0")" || exit 2
 here=$(pwd)
 tab=$(printf '\t')
-sha() { shasum -a 256 "$@" | cut -d' ' -f1; }
+# sha256sum starts far faster than shasum, which is a Perl script.
+if command -v sha256sum >/dev/null 2>&1; then
+	sums() { sha256sum "$@"; }
+else
+	sums() { shasum -a 256 "$@"; }
+fi
+sha() { sums "$@" | cut -d' ' -f1; }
 
-update=0 collect=0
+update=${UQ_UPDATE:-0} collect=0 one= update_one=
 case "$1" in
 --update)  update=1;  shift ;;
 --collect) collect=1; shift
@@ -58,11 +67,21 @@ fi
 work=$(mktemp -d "${TMPDIR:-/tmp}/unquill-pictures.XXXXXX") || exit 2
 trap 'rm -rf "$work"' EXIT
 
+# --one NAME FILE SHA256: check one game (see the end of this script, which
+# has set the variables this reads).
+if [ "$1" = --one ]; then
+	one=$2 onefile=$3 onesum=$4
+	set --
+	cp "$UQ_PICTURE_FILES" "$work/files" || exit 2
+fi
+
 # Absolute paths, as unquill_cli runs in a folder of its own.
-for d in "$@"; do
-	case "$d" in /*) ;; *) d=$here/$d ;; esac
-	find "$d" -maxdepth 5 -type f 2>/dev/null
-done > "$work/files"
+if [ -z "$one" ]; then
+	for d in "$@"; do
+		case "$d" in /*) ;; *) d=$here/$d ;; esac
+		find "$d" -maxdepth 5 -type f 2>/dev/null
+	done > "$work/files"
+fi
 
 find_game() {
 	awk -F/ -v want="$1" 'tolower($NF) == tolower(want)' \
@@ -104,37 +123,30 @@ fi
 
 # The NNN.scr files of a folder as "NNN sha256" lines.
 hashes() {
-	for f in "$1"/*.scr; do
-		[ -f "$f" ] || continue
-		b=${f##*/}
-		echo "${b%.scr} $(sha "$f")"
-	done
+	(cd "$1" 2>/dev/null || exit 0
+	set -- *.scr
+	[ ! -f "$1" ] || sums "$@" | sed 's/^\([^ ]*\) [ *]*\(.*\)\.scr$/\2 \1/')
 }
 
-mkdir -p out/pictures pictures
-pass=0 fail=0 skip=0
-while IFS=$tab read -r name file filesum; do
-	case "$name" in '#'*|'') continue ;; esac
+check_game() {
+	name=$1 file=$2 filesum=$3
 	found=$(find_game "$file" "$filesum")
 	if [ -z "$found" ]; then
 		echo "SKIP $name ($file not found)"
-		skip=$((skip + 1))
-		continue
+		return
 	fi
 	dir=out/pictures/$name
 	rm -rf "$dir" && mkdir -p "$dir"
 	if [ "$update" = 1 ] || [ ! -f "pictures/$name.txt" ]; then
 		if [ "$havemame" = 0 ]; then
 			echo "SKIP $name (no pictures/$name.txt, and no MAME to make it)"
-			skip=$((skip + 1))
-			continue
+			return
 		fi
 		mame/mame_pictures.sh "$found" "$dir/mame" 2>/dev/null
 		hashes "$dir/mame" > "$work/golden"
 		if [ ! -s "$work/golden" ]; then
 			echo "FAIL $name (MAME drew no pictures; golden kept)"
-			fail=$((fail + 1))
-			continue
+			return
 		fi
 		if [ ! -f "pictures/$name.txt" ]; then
 			echo "NEW $name"
@@ -148,14 +160,12 @@ while IFS=$tab read -r name file filesum; do
 	hashes "$dir" > "$work/got"
 	if cmp -s "$work/got" "pictures/$name.txt"; then
 		echo "PASS $name ($(wc -l < "$work/got" | tr -d ' ') pictures)"
-		pass=$((pass + 1))
-		continue
+		return
 	fi
 	# Which pictures differ, or are only on one side.
 	bad=$(sort "$work/got" "pictures/$name.txt" | uniq -u | cut -d' ' -f1 | uniq | tr '\n' ' ')
 	echo "FAIL $name (pictures differ: $bad)"
-	fail=$((fail + 1))
-	[ "$havemame" = 1 ] || continue
+	[ "$havemame" = 1 ] || return 0
 	[ -d "$dir/mame" ] || mame/mame_pictures.sh "$found" "$dir/mame" 2>/dev/null
 	for n in $bad; do
 		if [ -f "$dir/$n.scr" ] && [ -f "$dir/mame/$n.scr" ]; then
@@ -163,7 +173,36 @@ while IFS=$tab read -r name file filesum; do
 				"$dir/mame/$n.scr" "$dir/$n.png") ($dir/$n.png)"
 		fi
 	done
-done < pictures.tsv
+}
 
-echo "$pass passed, $fail failed, $skip skipped"
-[ "$fail" = 0 ]
+if [ -n "$one" ]; then
+	check_game "$one" "$onefile" "$onesum"
+	exit 0
+fi
+
+mkdir -p out/pictures pictures
+n=10000
+: > "$work/rows"
+while IFS=$tab read -r name file filesum; do
+	case "$name" in '#'*|'') continue ;; esac
+	n=$((n + 1))
+	printf '%s\0%s\0%s\0%s\0' "$n" "$name" "$file" "$filesum" >> "$work/rows"
+	# MAME is run one at a time.
+	[ -f "pictures/$name.txt" ] || update_one=1
+done < pictures.tsv
+jobs=${JOBS:-$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}
+[ "$update" = 0 ] && [ -z "$update_one" -o "$havemame" = 0 ] || jobs=1
+
+mkdir "$work/results"
+UQ_PICTURE_FILES=$work/files UQ_UPDATE=$update UQ_RESULTS=$work/results \
+	xargs -0 -n 4 -P "$jobs" sh -c \
+	'sh "$0" --one "$2" "$3" "$4" > "$UQ_RESULTS/$1"' "$here/run_pictures.sh" \
+	< "$work/rows"
+cat /dev/null "$work/results"/* > "$work/all" 2>/dev/null
+cat "$work/all"
+count() { grep -c "^$1 " "$work/all"; }
+pass=$(count PASS) fail=$(count FAIL) skip=$(count SKIP)
+lost=$((n - 10000 - pass - fail - skip))
+[ "$lost" = 0 ] || echo "FAIL $lost games gave no result"
+echo "$pass passed, $((fail + lost)) failed, $skip skipped"
+[ "$((fail + lost))" = 0 ]

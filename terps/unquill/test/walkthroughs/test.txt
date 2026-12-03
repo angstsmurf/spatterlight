@@ -1,0 +1,215 @@
+# The Test - from CASA solution 22092 (William McCole & J. G. Johnston)
+# the six empty lines are key presses for the opening pages
+
+
+
+
+
+
+get mirror
+get jar
+north
+sw
+get net
+north
+east
+east
+north
+east
+net glowflies
+put glowflies in jar
+drop net
+west
+south
+east
+reflect forcefield
+south
+get green key
+north
+west
+west
+north
+unlock door
+open door
+north
+drop jar
+get match
+ne
+enter cottage
+light match
+light fire
+leave cottage
+nw
+board boat
+cut rope
+get red key
+west
+north
+unlock door
+open door
+west
+west
+search haystack
+get gold
+east
+north
+west
+west
+sw
+give gold
+get peach
+break peach
+i
+ne
+nw
+insert stone
+north
+east
+get slate
+east
+north
+north
+get bucket
+put slate in bucket
+south
+south
+fill bucket
+north
+north
+north
+west
+throw water
+enter cave
+get rope
+east
+east
+drop bucket
+north
+nw
+climb tree
+down
+search fungus
+get yellow key
+unlock door
+open door
+east
+east
+examine clock
+2345
+north
+open curtain
+get tin
+south
+west
+down
+west
+get knife
+east
+open tin
+feed dog
+north
+ne
+nw
+get rod
+se
+west
+nw
+south
+throw rope
+pull rope
+insert battery
+north
+ne
+se
+ne
+point sonic
+enter building
+get compass
+sw
+nw
+north
+north
+nw
+north
+north
+se
+north
+se
+north
+i
+drop rope
+drop knife
+drop sonic
+drop compass
+cross bridge
+west
+nw
+get flint
+se
+east
+east
+ne
+get stick
+north
+nw
+west
+get iron
+north
+west
+get rag
+wrap stick with rag
+dip stick in oil
+east
+se
+se
+south
+sw
+strike flint
+i
+down
+sw
+nw
+ne
+up
+drop flint
+drop iron
+east
+north
+get armour
+wear armour
+south
+nw
+cross pit
+north
+remove armour
+throw armour
+jump river
+get armour
+wear armour
+north
+cross pit
+up
+west
+south
+get portrait
+east
+east
+east
+get shield
+west
+sw
+sw
+shadow
+south
+press carving
+south
+get statuette
+north
+north
+ne
+ne
+south
+south
+west
+se
+put shield on table

@@ -1,0 +1,76 @@
+# Father of Darkness, Part One (S.E. Roberts). From CASA solution 1173 (Terri Sheehan).
+# six key presses: introduction pages
+
+
+
+
+
+
+yes
+north
+help
+examine floor
+look
+feel
+take lamp
+lamp on
+examine door
+push bar
+follow people
+listen
+help
+examine box
+take box
+examine box
+open box
+leave
+south
+east
+north
+north
+take glove
+examine glove
+north
+south
+give glove
+north
+nw
+west
+west
+west
+west
+west
+north
+north
+east
+examine girl
+take packet
+examine packet
+open packet
+east
+east
+east
+east
+se
+se
+east
+south
+leave
+east
+down
+take keys
+sw
+take bar
+south
+se
+west
+west
+examine man
+give box
+sw
+north
+examine gate
+unlock gate
+use bar
+west
+go to europe

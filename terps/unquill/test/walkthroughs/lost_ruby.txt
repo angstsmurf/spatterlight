@@ -1,0 +1,276 @@
+# The Lost Ruby (Wrightchoice). Solution: CASA 688, Solution_15546_Lost_Ruby.txt (Terri Sheehan).
+# Departures: real route to Carisbrooke differs from the solution; chance events (donkey, button,
+# window) are repeated a fixed number of times; the other empty lines are key presses.
+# Two key presses for the title screens:
+
+
+n
+n
+n
+enter shop
+buy guid
+get news
+read news
+drop news
+open guid
+drop guid
+s
+w
+w
+sw
+s
+sw
+show pass
+enter cari
+e
+pull donk
+pull donk
+pull donk
+pull donk
+pull donk
+pull donk
+
+get lamp
+w
+w
+sw
+s
+w
+w
+w
+get orna
+exam orna
+use lift
+
+fill orna
+use lift
+
+e
+e
+e
+se
+e
+n
+n
+n
+show pass
+enter wax
+e
+e
+s
+pres butt
+pres butt
+pres butt
+s
+w
+d
+enter dung
+turn whee
+enter tort
+get circ
+ne
+e
+s
+s
+w
+n
+pull leve
+
+get pend
+n
+w
+w
+w
+show pass
+enter robi
+e
+e
+s
+w
+
+n
+w
+w
+sw
+sw
+s
+se
+s
+show pass
+enter chin
+se
+ne
+drop gold
+e
+drop pend
+
+leav cast
+e
+e
+s
+e
+get phia
+w
+w
+w
+w
+n
+w
+get squa
+drin liqu
+ente hole
+
+se
+ne
+drop orna
+e
+leav cast
+w
+sw
+ente shut
+get flas
+n
+w
+ente cave
+on flas
+sw
+e
+ne
+off flas
+flat
+sw
+sw
+care exam
+get tria
+n
+n
+n
+se
+ne
+e
+leav cast
+w
+sw
+w
+ente cave
+on flas
+sw
+e
+ne
+off flas
+twis
+s
+inse squa
+s
+inse circ
+n
+inse tria
+d
+inse rect
+n
+pull leve
+n
+get silv
+s
+u desk
+open wind
+open wind
+open wind
+open wind
+open wind
+
+s
+play card
+e
+
+dial 1177
+open safe
+
+get key
+push barr
+open trap
+ente pass
+w
+n
+n
+n
+n
+drop silv
+sw
+nw
+n
+n
+nw
+n
+ne
+ne
+n
+n
+show pass
+ente osbo
+e
+ente durb
+e
+n
+e
+e
+n
+e
+e
+e
+ente swis
+unlo cabi
+open cabi
+get teap
+open teap
+get card
+drop teap
+get card
+w
+w
+w
+w
+s
+w
+u
+n
+e
+ring bell
+
+give card
+
+get ring
+w
+s
+d
+w
+s
+w
+s
+w
+w
+s
+s
+sw
+sw
+s
+se
+s
+show pass
+ente chin
+se
+ne
+drop key
+get silv
+get gold
+get orna
+care exam
+r
+put orna
+
+inse ring
+inse silv
+inse gold
+get ruby
+
+

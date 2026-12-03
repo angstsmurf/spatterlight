@@ -1,0 +1,40 @@
+# Quest for the Holy Joystick -- CASA solution 593 (Ian)
+# key press for the title page; empty lines elsewhere are key presses too
+
+out
+go bus
+
+n
+buy magazine
+exam magazine
+s
+go bus
+
+e
+s
+s
+s
+hit gnome
+get coin
+# the BBC micro eats you at random; two waits shift the dice
+look
+look
+s
+get bbc
+n
+w
+n
+n
+w
+go bus
+
+d
+d
+u
+out
+n
+e
+w
+s
+n
+insert coin

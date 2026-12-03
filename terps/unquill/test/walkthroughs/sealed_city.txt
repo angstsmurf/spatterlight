@@ -1,0 +1,289 @@
+# The Sealed City -- CASA solution 1420 (Terri Sheehan; Central Solutions)
+# "kill" lines are added for the random attacks; an extra "n" after "s" at the city gate
+# key press (title), then answer the instructions question
+
+no
+inventory
+n
+n
+s
+n
+take nettle
+n
+w
+e
+n
+take ball
+w
+w
+w
+take torch
+e
+# random monster attack: fight it off
+kill
+e
+e
+e
+e
+s
+s
+n
+n
+read sign
+e
+take bottle
+w
+w
+w
+w
+w
+n
+n
+w
+w
+# random monster attack: fight it off
+kill
+kill
+kill
+kill
+kill
+kill
+w
+light torch
+redescribe
+up
+fill bottle
+read words
+down
+e
+off torch
+e
+e
+read rune
+say love
+e
+hold bottle
+water bowl
+down
+read runes
+down
+light torch
+w
+off torch
+w
+smash figure
+take honey
+w
+read words
+blow door
+w
+redescribe
+take bird
+push statue
+free bird
+redescribe
+e
+n
+e
+read book
+take book
+take poppies
+w
+n
+e
+read runes
+w
+s
+s
+s
+s
+w
+w
+w
+w
+n
+n
+w
+w
+w
+light torch
+up
+say heart
+say dahb
+take cup
+down
+down
+off torch
+e
+e
+e
+say love
+e
+down
+say breath
+say haa
+take rod
+down
+down
+light torch
+w
+off torch
+w
+w
+s
+e
+e
+take pouch
+open pouch
+w
+w
+n
+n
+n
+w
+w
+read runes
+say earth
+s
+drop dagger
+take eyes
+drop pouch
+hold eyes
+in figure
+take key
+take dagger
+n
+w
+w
+s
+s
+w
+n
+unlock door
+drop key
+w
+take glove
+wear glove
+e
+s
+e
+s
+s
+e
+e
+s
+s
+take nettle
+s
+w
+up
+up
+down
+read rune
+say rust
+down
+e
+down
+light torch
+w
+off torch
+n
+n
+n
+say fire
+n
+hold nettle
+in bowl
+burn nettle
+s
+s
+s
+s
+w
+up
+up
+say ra
+take sword
+down
+# random monster attack: fight it off
+kill
+e
+down
+light torch
+w
+off torch
+n
+n
+n
+read
+e
+e
+n
+n
+# random monster attack: fight it off
+kill
+kill
+n
+n
+w
+w
+n
+n
+n
+light torch
+redescribe
+up
+say abba
+redescribe
+drop honey
+take pantical
+down
+s
+s
+s
+e
+e
+s
+s
+s
+s
+w
+w
+n
+n
+down
+down
+s
+drop sword
+n
+e
+drop rod
+w
+w
+drop cup
+e
+n
+drop pantical
+s
+take skull
+up
+up
+up
+up
+e
+w
+s
+n
+w
+e
+n
+s
+down
+down
+s
+s
+s
+s
+s
+s
+score

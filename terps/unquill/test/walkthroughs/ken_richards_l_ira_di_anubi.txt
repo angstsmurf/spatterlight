@@ -1,0 +1,129 @@
+# Ken Richards: L'Ira di Anubi - solution CASA 5477, Solution 11625 (Marco Vallarino, ex Bonaventura Di Bello)
+# one key press at the title, then the password GIZA (not in the solution); the solution also ends short of the lever
+
+# password asked for before the game starts
+giza
+esamina tavolo
+prendi scalpello
+esci
+e
+entra jeep
+prendi torcia
+prendi pistola
+esci
+o
+s
+s
+o
+n
+n
+entra tenda
+esamina nomade
+prendi borraccia
+esci
+s
+o
+riempi borraccia
+e
+s
+e
+e
+bevi
+bagna testa
+n
+n
+prendi coltello
+bevi
+o
+bagna testa
+s
+o
+bevi
+o
+n
+o
+riempi borraccia
+e
+s
+s
+e
+bevi
+bagna testa
+uccidi cammello
+taglia carne
+prendi carne
+bevi
+o
+bagna testa
+n
+n
+o
+riempi borraccia
+e
+s
+e
+e
+bevi
+bagna testa
+s
+e
+
+accendi torcia
+salta
+
+prendi torcia
+prendi coltello
+e
+e
+guarda
+sali sul rialzo
+incastra coltello
+o
+o
+prendi scalpello
+e
+n
+entra apertura
+spingi sarcofago
+guarda
+prendi elmo
+indossa elmo
+sali sarcofago
+esamina sarcofago
+prendi bastone
+scendi
+o
+s
+o
+posa scalpello
+o
+o
+prendi vanga
+e
+e
+prendi pistola
+prendi carne
+e
+n
+n
+o
+n
+spara
+guarda
+rimuovi i detriti
+posa vanga
+scendi
+butta carne a coccodrilli
+esamina ossa
+prendi medaglione
+# the solution omits the walk back to the decorated wall and the lever
+su
+# also missing from the solution: the medallion must be cleaned
+pulisci medaglione
+s
+e
+n
+tira leva
+rifletto fascio di luce
+est
+

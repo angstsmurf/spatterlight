@@ -1,0 +1,187 @@
+# Dick Turpin part 1 (B. J. Curtis, 1985). From the CASA solution 7081, by Dorothy Millard.
+# Four key presses at the start: two title pages, each ANYKEY then a redraw.
+
+
+
+
+listen
+say hello
+inventory
+examine cape
+examine bench
+get horn
+examine horn
+get lamp
+examine lamp
+drop lamp
+examine straw
+get sword
+examine sword
+examine stool
+s
+examine horse
+examine wall
+examine ledge
+examine cavern
+climb rope
+untie rope
+get rope
+listen
+n
+kill morris with sword
+drop sword
+in
+examine body
+get pistol
+examine pistol
+get pouch
+examine pouch
+load pistol
+s
+get saddle
+examine saddle
+# "saddle on horse" (SADDLE ON) scores 2, "saddle horse" only 1.
+saddle on horse
+ride horse
+n
+out
+w
+n
+w
+examine grave
+examine stones
+get purse
+examine purse
+get sixpence
+e
+e
+n
+hide
+wait
+w
+n
+read sign
+ne
+# Key press: the traveller speaks (ANYKEY) on arrival.
+
+rob traveler
+r
+get journal
+examine journal
+get key
+examine key
+sw
+n
+n
+in
+get loaf
+examine loaf
+out
+s
+w
+n
+examine gallows
+examine bench
+w
+examine door
+push bell
+say hello
+# Key press: Dr Reker's reply (ANYKEY).
+
+give book
+examine chest
+unlock chest
+drop key
+examine chest
+get parchment
+read parchment
+out
+e
+s
+examine board
+examine poster
+in
+# Key press: the hook-nosed man enters and leaves (ANYKEY).
+
+wait
+# Key press: the innkeeper whispers (ANYKEY).
+
+u
+d
+pay innkeeper
+u
+n
+examine mattress
+get note
+read note
+examine window
+open window
+look out
+climb out
+tie rope
+climb down
+give loaf
+n
+e
+n
+open gate
+in
+ride horse
+out
+close gate
+s
+s
+e
+# Key press: arrested (ANYKEY).
+
+# The beggar comes only after nine turns in the cell; the solution has three WAITs.
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# Key press: the beggar leads you out (ANYKEY).
+
+open trapdoor
+d
+s
+out
+s
+s
+w
+n
+w
+e
+n
+n
+in
+get smock
+wear smock
+out
+s
+e
+e
+# Key press: the guard speaks every turn outside the manor (ANYKEY).
+
+in
+e
+examine books
+examine table
+open drawer
+examine drawer
+get warrant
+read warrant
+w
+out
+# Key press: the guard again (ANYKEY).
+
+w
+w
+s
+w
+w
+give warrant

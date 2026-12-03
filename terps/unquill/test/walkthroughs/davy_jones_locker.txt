@@ -1,0 +1,326 @@
+# Davy Jones Locker (C64)
+# CASA solution 176, Terri Sheehan
+# title pages: two key presses
+
+
+take dog
+up
+# key press after the others have gone first
+
+# the dog must be dropped before the hook can be thrown; "cast" is not
+# a word, THROW is.  The sock is not fished up: it is under the chest.
+up
+drop dog
+take hook
+throw hook
+throw hook
+throw hook
+throw hook
+throw hook
+drop hook
+i
+take suit
+examine suit
+wear suit
+examine bike
+take pump
+examine eel
+take eel
+take dog
+down ladder
+take torch
+insert eel
+# key press
+
+down
+examine winch
+examine nameplate
+# solution: N (catfish) is DOWN into the water, and UP again
+nw
+nw
+nw
+down
+up
+se
+se
+se
+i
+examine sleeve
+shave
+examine nameplate
+nw
+nw
+nw
+down
+up
+se
+se
+se
+take dog
+nw
+nw
+nw
+down
+inflate dinghy
+# key press
+
+drop pump
+board dinghy
+# key press
+
+wait
+wait
+take squid
+examine squid
+look
+# key press after the whirlpool
+
+examine mermaid
+down
+give squid
+# key press
+
+down
+examine door
+examine object
+# PLAY the game: the word is P (press p), then three screens of keys
+press p
+
+
+
+
+# the dog is still up in the entrance
+up
+take dog
+down
+pull lever
+w
+push red
+take dogfish
+push blue
+w
+n
+n
+s
+take dogfish
+n
+examine man
+up
+say william
+up
+examine palm
+read palm
+# the mound is down from the palm (not E, SW)
+down
+in
+examine scales
+take scales
+out
+s
+wear scales
+sw
+in
+# Herr Mitt gives the horse when spoken to
+say hello
+# key press
+
+out
+mount horse
+# across the Sargasso (the solution's route does not match the map)
+s
+s
+e
+s
+dismount
+# triangle from the ledge, far to the east
+s
+e
+e
+e
+e
+e
+e
+e
+down
+examine triangle
+take triangle
+up
+w
+w
+w
+w
+w
+w
+w
+n
+w
+s
+# the covert: DIG for the lobster
+w
+w
+w
+dig
+take lobster
+examine lobster
+# the shell: in the waste bin off the trench
+s
+w
+examine metal
+take shell
+examine shell
+out
+i
+# the conveyor, with the triangle, drops you on the heap
+s
+# key press
+
+# a free hand is needed to take the scales off
+drop razor
+remove scales
+down
+examine sorter
+wait
+# key press
+
+in tub
+# key press
+
+out tub
+s
+examine cable
+drop lobster
+take lobster
+cut cable
+# key press
+
+n
+# no way down the chute: wait here for a tub back to the sorting bay
+wait
+# key press
+
+in tub
+# key press
+
+out tub
+wait
+# key press
+
+in tub
+# key press
+
+out tub
+n
+drop lobster
+take lobster
+cut cable
+# key press
+
+look
+s
+s
+s
+examine window
+e
+e
+# two key presses through the alien's speech
+
+
+say yes
+wear scales
+# the mussel only appears once the bed is examined
+examine bed
+take mussel
+drop lobster
+n
+n
+n
+# eight east from the covert to the chest
+e
+e
+e
+e
+e
+e
+e
+e
+examine chest
+lift chest
+# key press
+
+take sock
+examine sock
+# back to the seahorse and ride north to the island
+w
+w
+w
+w
+n
+mount horse
+n
+n
+dismount
+n
+n
+n
+look
+up
+in
+remove scales
+give sock
+# key press
+
+take bottle
+out
+down
+wear scales
+s
+s
+s
+# ride back south across the sargasso
+mount horse
+w
+s
+s
+dismount
+e
+s
+e
+e
+e
+e
+e
+e
+examine gun
+load shell
+open hatch
+down
+examine winch
+open bottle
+# key press
+
+turn winch
+up
+close hatch
+fire gun
+# key press
+
+w
+w
+take chalice
+w
+w
+w
+w
+w
+w
+w
+w
+s
+s
+# key presses through the ending
+
+
+
+
+
+

@@ -1,0 +1,348 @@
+# Pi Week The Quest (H. Lodder, 1984), ZX Spectrum.
+# No published solution: worked out from the database.
+# Blank lines are key presses. The sewers, the swamp and the exits there
+# are random; the long runs of one direction are what it takes to get
+# through with the test random numbers.
+# All ten point awards are collected (80 points; the game never shows them).
+# The sundial in the jungle is left alone: the golden watch is on a rock
+# with no way off.
+# title pages: three key presses
+
+
+
+# the cigar buys the yellow key from Groucho
+s
+get cigar
+n
+n
+w
+s
+give cigar
+n
+e
+# into the sewers under the first gate
+n
+e
+# the way through is random: south until the control room turns up
+s
+s
+s
+s
+s
+s
+s
+e
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+# the key starts the computer and a ladder appears at the gate; back into the sewers
+insert key
+
+n
+# south until the first gate turns up again
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+# the leg warmers from the cave (worn, so they take no hand), then the duck
+w
+s
+e
+d
+get leg
+wear leg
+u
+get duck
+w
+n
+# first trip: paper, a hole in the tomb wall (the leg warmers make it) and down in the lift
+climb ladder
+get paper
+n
+n
+push button
+
+s
+# the duck for the waiter, the paper for the drunk man; drop what they give
+w
+s
+give duck
+drop plant
+s
+w
+s
+give paper
+drop book
+# the beer: we pass out and wake in the house of God
+get beer
+drink beer
+
+# second trip, with the cushion
+n
+e
+s
+get cushion
+n
+n
+climb ladder
+n
+n
+push button
+
+s
+# the card from the alley; cushion for the shop keeper, card for Groucho, who gives false teeth
+get card
+w
+s
+s
+e
+give cushion
+drop head
+w
+s
+give card
+wear teeth
+n
+# the pink nose from the pub, then over the river to the swamp
+w
+s
+get nose
+n
+e
+n
+n
+e
+e
+s
+s
+# swamp: east until the path of PI men turns up
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+e
+# the nose for the statue in the shed, who gives a boiled egg
+n
+e
+e
+enter shed
+give nose
+out
+w
+# the egg for the PI MAN: stairs appear at the second gate
+give egg
+w
+s
+w
+# swamp: west until the tree turns up
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+# the PI salt up the tree: eat it and wake in the house of God again
+u
+get salt
+eat salt
+
+# third trip through the tomb
+n
+e
+n
+climb ladder
+n
+n
+push button
+
+s
+# the leg warmers are not needed again: Sir Harvey takes them
+w
+s
+s
+w
+n
+remove leg
+give leg
+drop box
+s
+e
+n
+n
+e
+e
+s
+s
+# swamp: south until the muddy path turns up
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+# a fag from the treasure chamber, then up the stairs at the second gate
+s
+w
+w
+get fag
+e
+e
+s
+climb stairs
+n
+n
+# in the house, into the clock and press its button
+w
+enter
+push button
+
+# Morris the car and his keys; drive to the field
+e
+n
+get keys
+s
+w
+enter
+push gear
+out
+s
+s
+# wearing the teeth and carrying the fag we are at the city gates: a PI week is 14 days
+14
+

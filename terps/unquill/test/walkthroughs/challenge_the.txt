@@ -1,0 +1,270 @@
+# The Challenge (River Software) -- CASA 7056 (walkthrough by Dorothy Millard).
+# Empty lines are key presses.
+
+
+examine medallion
+out
+n
+n
+n
+e
+examine reeds
+part reeds
+get stone
+examine stone
+w
+s
+s
+s
+nw
+in
+get flint
+examine flint
+out
+se
+n
+n
+n
+n
+n
+w
+feel crack
+examine brass key
+s
+s
+e
+s
+s
+s
+s
+unlock door
+in
+drop brass key
+get raft
+examine raft
+out
+n
+n
+n
+n
+w
+w
+drop raft
+board raft
+
+u
+get raft
+sw
+climb tree
+get banana
+d
+nw
+drop raft
+board raft
+
+u
+w
+w
+n
+drop banana
+e
+w
+get silver key
+climb tree
+
+examine branches
+get feathers
+d
+s
+s
+s
+s
+se
+in
+get arrow
+out
+nw
+n
+n
+n
+e
+n
+examine stump
+in
+get torch
+out
+examine stump
+get axe
+n
+sift ashes
+get hook
+w
+w
+# one turn first, so that the storm has brought the limb down
+look
+chop branches
+get branches
+get limb
+e
+n
+drop limb
+s
+s
+s
+s
+s
+s
+sw
+in
+get spear
+out
+ne
+n
+n
+n
+w
+n
+# the fruit bat never shows here; the apple turns out not to be needed
+scatter leaves
+get red apple
+n
+e
+n
+d
+light torch
+drop flint
+e
+e
+e
+ne
+nw
+u
+n
+throw spear
+
+w
+w
+examine vines
+pull vines
+e
+e
+s
+d
+se
+sw
+w
+w
+w
+u
+s
+s
+s
+s
+s
+s
+ne
+in
+get rope
+out
+sw
+n
+n
+n
+n
+n
+n
+d
+e
+e
+e
+ne
+nw
+u
+n
+w
+n
+ne
+se
+s
+w
+get core
+w
+n
+ne
+tie rope
+throw hook
+
+u
+u
+d
+chop tree
+
+n
+n
+
+e
+w
+n
+n
+n
+throw cub
+
+e
+e
+search guard
+examine golden key
+examine tree
+look behind
+w
+w
+unlock door
+drop key
+w
+unlock cabinet
+examine cabinet
+get blue sapphire
+examine blue sapphire
+e
+lock door
+s
+s
+s
+e
+n
+search straw
+get bow
+examine bow
+se
+se
+e
+e
+s
+throw spear
+
+sw
+w
+w
+fire arrow
+search pacheo
+join medallion
+wear medallion
+move pacheo
+get spear
+w
+s
+d
+se
+sw
+w
+w
+w
+u
+s
+throw spear
+
+s
+s
+s
+s
+s
+in
