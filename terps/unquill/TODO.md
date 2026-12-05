@@ -250,8 +250,7 @@ initgame), each naming the sizes again.
       and neither the loader nor the game redefines a character. Only the
       colours are missing.
 - [ ] Not done: pen and paper colours, and the images that do not load:
-      The Prisoner/El Prisionero, Sub Sunk, the Mansion Kali tapes, the
-      Falcon Hacker crack of Dracula, the French cracks with the database at
+      the Falcon Hacker crack of Dracula, the French cracks with the database at
       0x0040, and Action Pack, CPC Computing 10 side A and Load'n'Run 4
       side B. The +3 Zenobi disks are left out on purpose.
 
@@ -502,6 +501,16 @@ the session scratchpad on 2026-12-02. `test/games/` and
       walkthrough from. Prison Blues (E) is short: its one file ends at
       0x8214, in the middle of the vocabulary (the database runs to 0x8DFC),
       so GET, PULL and I are missing and it cannot be won.
+- [x] The same search also goes through the blocks as they are stored,
+      for loaders that read a block whole, without the 256-byte records and
+      their CRCs (sync byte 0x01 at 0x0E48). `act_operands` gives the CPC's
+      INK its two operands (pen and colour) unless the runner's INK has no
+      pen, as `ACT_INK` takes them, so `tables_sound` no longer stops on an
+      INK. The Prisoner and El Prisionero (Commodore Plus, 2014) load and
+      win (`prisoner_cplus`, `prisionero_cplus`, from CASA 26815, with STAND
+      for the solution's U after SIT), both Sub Sunk tapes win with the
+      disk's script (`subsunk_4`, `subsunk_5`), and Mansion Kali's two
+      tapes load (no solution; the disk holds only part 1).
 - [x] `oneitem()` sets `xpos` to 0, so a text that starts with a space lost
       it when it went on from text already on the row: "a Hank Wangford
       sweatshirt(worn)", "A black maskwhich I'm wearin'", "inputsduring".

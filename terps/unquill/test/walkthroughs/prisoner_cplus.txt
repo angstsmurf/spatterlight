@@ -1,0 +1,70 @@
+# The Prisoner (Commodore Plus, 2014), from CASA solution 26815 (boldir,
+# October 2025, for the Spectrum version). Its U after SIT is STAND here.
+# Empty lines are key presses: three for the title pages.
+
+
+
+get blazer
+wear blazer
+ex blazer
+w
+n
+n
+e
+buy map
+ex map
+n
+turn handle
+get tally
+s
+w
+w
+talk 37
+give tally
+get note
+e
+sit
+give note
+stand
+e
+n
+turn  handle
+get tally
+s
+w
+s
+e
+w
+s
+s
+u
+use binoculars
+d
+s
+e
+get headphone
+w
+n
+n
+e
+e
+ex radio
+smash radio
+ex floor
+get transmitter
+w
+w
+n
+w
+e
+s
+s
+e
+ex helicopter
+use electropass
+w
+n
+n
+n
+n
+ex bush

@@ -1,0 +1,69 @@
+# El Prisionero (Commodore Plus, 2014): prisoner_cplus.txt in Spanish.
+# Empty lines are key presses: three for the title pages.
+
+
+
+coge chaqueta
+ponte chaqueta
+ex chaqueta
+o
+n
+n
+e
+compra mapa
+ex mapa
+n
+gira manivela
+coge tally
+s
+o
+o
+habla numero
+da tally
+coge nota
+e
+sientate
+da nota
+levantate
+e
+n
+gira manivela
+coge tally
+s
+o
+s
+e
+o
+s
+s
+sube
+usa anteojos
+baja
+s
+e
+coge auriculares
+o
+n
+n
+e
+e
+ex radio
+rompe radio
+ex suelo
+coge transmisor
+o
+o
+n
+o
+e
+s
+s
+e
+ex helicoptero
+usa electropass
+o
+n
+n
+n
+n
+ex arbusto

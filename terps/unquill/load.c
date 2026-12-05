@@ -1364,13 +1364,14 @@ static void load_cdt(void)
     uchar *raw = read_whole_file(".cdt", &filelen);
     uchar *img = calloc(0x10000, 1), *run = malloc(0x10000);
     uchar *all = malloc((size_t)filelen);	/* every data block's data */
-    size_t all_len = 0;
+    uchar *whole = malloc((size_t)filelen);	/* the same, as it is stored */
+    size_t all_len = 0, whole_len = 0;
     size_t pos = 10, end = (size_t)filelen;
     unsigned rec_at = 0, rec_len = 0, run_len = 0;
     int rec_binary = 0, rec_last = 0, have_header = 0;
     struct parts parts;
 
-    if (!img || !run || !all)
+    if (!img || !run || !all || !whole)
 	die("Out of memory loading '%s'.", inname);
     if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
 	die("'%s' is not a CPC .cdt tape image.", inname);
@@ -1419,8 +1420,12 @@ static void load_cdt(void)
 	if (pos > end || dlen < 1)
 	    goto done;
 	if (data[0] != 0x2C)
+	{
 	    for (i = 0; 1 + i * 258 + 256 <= dlen; i++, all_len += 256)
 		memcpy(all + all_len, data + 1 + i * 258, 256);
+	    memcpy(whole + whole_len, data + 1, dlen - 1);
+	    whole_len += dlen - 1;
+	}
 
 	if (data[0] == 0x00 && !have_header && dlen > 5)	/* no header */
 	{
@@ -1463,6 +1468,9 @@ done:
     cdt_try_run(img, run, &run_len, &parts);
     if (!parts.found)	/* a loader of its own */
 	cpc_search_raw(all, all_len, img, &parts);
+    if (!parts.found)	/* one that reads a block whole, without CRCs */
+	cpc_search_raw(whole, whole_len, img, &parts);
+    free(whole);
     free(all);
     free(run);
     free(img);

@@ -95,6 +95,8 @@ int act_operands(uchar code)
     case ACT_SWAP: case ACT_PLACE: case ACT_PLUS: case ACT_MINUS:
     case ACT_LET: case ACT_BEEP:
 	return 2;
+    case ACT_INK:	/* the pen and the colour, as ACT_INK takes them */
+	return arch == ARCH_CPC && !cpc_ink_pen ? 2 : 1;
     default:
 	return 1;
     }
