@@ -394,6 +394,11 @@ static const struct bytes temple_curse[] = {
 		"\xFA\xFF\xEB\x0F\xFA\xFF\xF5\x0F\xFA\xFF\xB3\x0F")
 };
 
+/* Yukon (C64, GameBase64 8830, the only copy): five letters of the
+ * ghost's DIG message are damaged, "doesn't loo" then graphics and
+ * "ased!", in VICE too. They are "k ple". */
+static const struct bytes yukon[] = { AT_(0x67ED, "\xB4\xDF\xAF\xB3\xBA") };
+
 /* Danger! Adventurer at Work!, the TOSEC .dsk (CPC): the AMSDOS header of
  * its file gives a length 8 bytes short of the end of the database, so the
  * words of objects 50-57 (the pills and the game among them) are missing
@@ -433,6 +438,7 @@ static const struct {
     FIXON(ARCH_CPC, 0x1BD1, 0x8C16, 0xB70966A1UL, danger),
     FIXON(ARCH_C64, 0x0804, 0x86D6, 0x3BE3AC0EUL, helm),
     FIXON(ARCH_C64, 0x0804, 0x49D3, 0xC4C0AC9FUL, temple_curse),
+    FIXON(ARCH_C64, 0x0804, 0x87E5, 0x979EDFABUL, yukon),
 };
 
 static void fix_bytes(ushort zxptr)
