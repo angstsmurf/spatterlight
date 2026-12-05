@@ -1,0 +1,97 @@
+# Douglas Perkins: Ghost City (Viking, 1987, Di Bello Bonaventura)
+# Solution: Viking n.4 (solutions of Viking n.3), games/solutions/web/
+#   archive.org_download_Viking-Adventures_Viking04_djvu.txt (OCR, Italian)
+# Key press for the title page
+
+# Password from the introduction in Viking n.3 (lost in that issue's OCR;
+# found by trying the game's vocabulary)
+ranger
+togli camicia
+strappa camicia
+annoda strisce
+lega fucile
+# throw until it sticks, taking hold of the rope before each throw
+# (random; the 7th throw sticks)
+prendi fune
+lancia fucile
+prendi fune
+lancia fucile
+prendi fune
+lancia fucile
+prendi fune
+lancia fucile
+prendi fune
+lancia fucile
+prendi fune
+lancia fucile
+prendi fune
+lancia fucile
+arrampicati
+# key press
+
+est
+est
+est
+entra fattoria
+esamina tavola
+prendi cibo
+esci
+ovest
+nord
+ovest
+nord
+nord
+ovest
+entra saloon
+prendi specchio
+esci
+torna strada
+est
+entra
+entra prigione
+prendi barilotto
+esamina barilotto
+esci
+esci
+torna strada
+sud
+ovest
+entra
+getta cibo
+esamina stanza
+ovest
+prendi corda
+rientra casa
+esci
+torna strada
+prepara miccia
+infila miccia
+sud
+est
+sud
+est
+est
+sud
+esamina cadavere
+prendi accendino
+entra auto
+esamina auto
+prendi casse
+rompi casse
+esci
+nord
+posa specchio
+nord
+esamina cadavere
+prendi tuta
+metti tuta
+esamina cadavere
+leggi foglio
+prendi specchio
+nord
+nord
+posa barilotto
+accendi miccia
+sud
+# key press after the explosion; the winning text follows
+

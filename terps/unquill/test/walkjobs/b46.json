@@ -1,0 +1,234 @@
+[
+ {
+  "id": 56,
+  "slug": "border_harrier",
+  "title": "Border Harrier",
+  "alts": [
+   "Border Harrier"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/917_Border_Harrier/Solution_1255_Border_Harrier.txt",
+   "games/solutions/casa/917_Border_Harrier/Solution_8035_Border_Harrier.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Border_Harrier _UK_/Border_Harrier__ENGLISH.cdt",
+   "zxdb/0015123 Border Harrier/BORDERHA.TAP",
+   "zxdb/0015123 Border Harrier/Border Harrier.tzx"
+  ]
+ },
+ {
+  "id": 81,
+  "slug": "caves_of_darkness",
+  "title": "Caves of Darkness (1991)(Emma Kingsmill)",
+  "alts": [
+   "Caves of Darkness (1991)(Emma Kingsmill)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1229_Caves_of_Darkness/Solution_1669_Caves_of_Darkness.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Caves_of_Darkness _UK_/Caves_of_Darkness__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Caves of Darkness _1991__Emma Kingsmill_/Caves of Darkness (1991)(Emma Kingsmill).dsk"
+  ]
+ },
+ {
+  "id": 384,
+  "slug": "murder_off_miami",
+  "title": "Murder Off Miami",
+  "alts": [
+   "Murder Off Miami"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/369_Murder_Off_Miami/Solution_7196_Murder_Off_Miami.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Murder_Off_Miami _UK_/Murder_Off_Miami__ENGLISH__Side_A.cdt",
+   "cpcquill/cpc_tapes/Murder_Off_Miami _UK_/Murder_Off_Miami__ENGLISH__Side_B.cdt",
+   "cpcquill/tosec_dsk/Murder Off Miami _1986__CRL Group_/Murder Off Miami (1986)(CRL Group).dsk",
+   "crl/Murder Off Miami - Alternate - Side 1.tzx",
+   "crl/Murder Off Miami - Alternate - Side 2.tzx",
+   "crl/Murder Off Miami - Side 1.tzx",
+   "crl/Murder Off Miami - Side 2.tzx"
+  ]
+ },
+ {
+  "id": 432,
+  "slug": "project_x_the_micro_man",
+  "title": "Project-X: The Micro Man",
+  "alts": [
+   "Project-X - The Microman (1986)(Global Software)",
+   "Project-X: The Micro Man"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/662_Project_X_The_Micro_Man/Solution_930_Project_X.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Fourmost Adventures _E_ - Side B/Fourmost Adventures (E) - Side B.cdt",
+   "cpcquill/cpc_tapes/Project-X_The_Microman _UK_/Project-X_The_Microman.cdt",
+   "cpcquill/tosec_dsk/Project-X - The Microman _1986__Global Software_/Project-X - The Microman (1986)(Global Software).dsk",
+   "zxdb/0006828 Project-X_ The Micro Man/PROJECTX.TAP",
+   "zxdb/0006828 Project-X_ The Micro Man/The Microman - Alternate.tzx",
+   "zxdb/0006828 Project-X_ The Micro Man/The Microman Master Tape.tzx",
+   "zxdb/0006828 Project-X_ The Micro Man/The Microman.tzx"
+  ]
+ },
+ {
+  "id": 25,
+  "slug": "antropos_homo_sapiens",
+  "title": "Antropos: Homo Sapiens",
+  "alts": [
+   "Antropos: Homo Sapiens"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking11_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking11.pdf/page/n5/mode/1up",
+    "Viking n.11, solutions of Viking n.10"
+   ]
+  ],
+  "files": [
+   "zxdb/0027182 Antropos_ Homo Sapiens/Antropos-HomoSapiens.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.11, solutions of Viking n.10. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 169,
+  "slug": "e_t_in_action_parte_1_la_fug",
+  "title": "E.T. in Action Parte 1: La Fuga",
+  "alts": [
+   "E.T. in Action Parte 1: La Fuga"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-2.pdf/page/n30/mode/1up",
+    "Epic 3000 n.2, 'Le soluzioni degli adventures del 1° numero'; OCR: https://archive.org/download/Epic3000/Epic3000-2_djvu.txt"
+   ]
+  ],
+  "files": [
+   "zxdb/0027351 E.T. in Action Parte 1_ La Fuga/ETInAction1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n30: Epic 3000 n.2, 'Le soluzioni degli adventures del 1° numero'; OCR: https://archive.org/download/Epic3000/Epic3000-2_djvu.txt. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 200,
+  "slug": "fantasy_parte_1_l_incantesim",
+  "title": "Fantasy Parte 1: L'Incantesimo",
+  "alts": [
+   "Fantasy Parte 1: L'Incantesimo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-4.pdf/page/n22/mode/1up",
+    "Epic 3000 n.4, 'FANTASY (La Rosa Scarlatta) - Parte 1'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027358 Fantasy Parte 1_ L_Incantesimo/Fantasy1.z80",
+   "zxdb/0027358 Fantasy Parte 1_ L_Incantesimo/FantasyParte1-LIncantesimo.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.4, 'FANTASY (La Rosa Scarlatta) - Parte 1'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 291,
+  "slug": "johnny_parker_quinta_dimensi",
+  "title": "Johnny Parker: Quinta Dimensione",
+  "alts": [
+   "Johnny Parker: Quinta Dimensione"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking10_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking10.pdf/page/n5/mode/1up",
+    "Viking n.10, solutions of Viking n.9"
+   ]
+  ],
+  "files": [
+   "zxdb/0027179 Johnny Parker_ Quinta Dimensione/JohnnyParker-QuintaDimensione.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.10, solutions of Viking n.9. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 311,
+  "slug": "l_occhio_del_condor_parte_2_",
+  "title": "L'Occhio del Condor Parte 2: Il Tempio",
+  "alts": [
+   "L'Occhio del Condor Parte 2: Il Tempio"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-3_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-3.pdf/page/n22/mode/1up",
+    "Epic 3000 n.3, solutions of issue 2"
+   ]
+  ],
+  "files": [
+   "zxdb/0027355 L_Occhio del Condor Parte 2_ Il Tempio/L'occhioDelCondor2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.3, solutions of issue 2. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 605,
+  "slug": "zoran_il_guerriero_l_ombra_d",
+  "title": "Zoran il Guerriero: L'Ombra di Garmon",
+  "alts": [
+   "Zoran il Guerriero: L'Ombra di Garmon"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking10_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking10.pdf/page/n5/mode/1up",
+    "Viking n.10, solutions of Viking n.9"
+   ]
+  ],
+  "files": [
+   "zxdb/0027180 Zoran il Guerriero_ L_Ombra di Garmon/ZoranIlGuerriero-LOmbraDiGarmon.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.10, solutions of Viking n.9. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

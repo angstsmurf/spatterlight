@@ -1,0 +1,211 @@
+# Seabase Delta (Firebird) -- from CASA solution 656, Jacob Gunness (spring 1988)
+# the Spectrum files show a loading screen that takes this first line as its
+# key press; the CPC files have none and simply look
+look
+examine body
+# the solution gets the card after searching the pockets
+search pockets
+get card
+east
+south
+pull lever
+enter car
+fasten belt
+insert card
+insert card
+unfasten belt
+leave car
+north
+examine display
+104
+199
+south
+enter car
+fasten belt
+insert card
+insert card
+# a third card ride: two stop at STATION "ALPHA", which has no way on;
+# the solution's route goes on from STATION "BETA"
+insert card
+unfasten belt
+leave car
+south
+south
+open cupboard
+get suit
+north
+east
+east
+north
+get player
+south
+east
+south
+up
+north
+north
+get bottle
+south
+east
+south
+get fork
+west
+drop card
+west
+get gum
+east
+east
+north
+connect hose
+east
+short switch
+climb belt
+get bowl
+get foil
+go chute
+south
+up
+north
+west
+west
+south
+examine cage
+examine hen
+chew gum
+blow bubble
+get egg
+north
+west
+south
+west
+iron foil
+drop bowl
+east
+north
+west
+south
+stick button
+up
+north
+west
+north
+west
+get pincers
+east
+south
+west
+north
+east
+drop gum
+get hammer
+west
+south
+west
+west
+south
+down
+down
+north
+east
+north
+open hatch
+go hatch
+turn wheel
+west
+get wood
+down
+# the solution has LEAVER CANNON
+lever cannon
+drop wood
+get ball
+up
+pull nails
+drop pincers
+get plank
+get nails
+east
+go hatch
+turn wheel
+south
+west
+south
+up
+up
+north
+west
+north
+east
+drop ball
+get barrel
+make seesaw
+west
+south
+east
+south
+down
+north
+east
+south
+west
+get bowl
+east
+east
+examine shelf
+open fridge
+make pancake
+cook pancake
+get pancake
+west
+west
+get foil
+east
+north
+west
+south
+up
+north
+east
+throw pancake
+north
+west
+get cassette
+east
+south
+east
+east
+insert cassette
+south
+go door
+pull knob
+north
+north
+north
+east
+get ball
+get seesaw
+west
+south
+west
+west
+north
+north
+north
+drop seesaw
+walk plank
+throw ball
+reflect beam
+jump
+south
+south
+south
+west
+south
+down
+down
+north
+east
+north
+go hatch
+turn wheel
+go sub
+pull lever

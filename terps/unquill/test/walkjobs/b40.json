@@ -1,0 +1,223 @@
+[
+ {
+  "id": 345,
+  "slug": "magician_s_apprentice",
+  "title": "A Magician's Apprentice",
+  "alts": [
+   "A Magician's Apprentice"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/343_Magician_s_Apprentice_A/Solution_475_Magicians_Apprentice.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/A_Magician_s_Apprentice _Release_WOW_SOFTWARE_ _UK_/A_Magician_s_Apprentice__(Release_WOW_SOFTWARE)__ENGLISH.cdt",
+   "cpcquill/cpc_tapes/A_Magician_s_Apprentice _UK_/A_Magician_s_Apprentice__ENGLISH.cdt",
+   "zxdb/0006634 A Magician_s Apprentice/APPRENTI.Z80",
+   "zxdb/0006634 A Magician_s Apprentice/r1/A Magicians Apprentice (Adventure Probe).tzx"
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "adult_two",
+  "title": "Adult Two (1990)(Simon Avery)",
+  "alts": [
+   "Adult Two (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1211_Adult_2/Solution_1646_Adult_2.txt",
+   "games/solutions/casa/1211_Adult_2/Solution_9488_Adult_II_Simon_Avery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Adult_Two _UK_/Adult_Two__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Adult Two _1990__Simon Avery_/Adult Two (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 16,
+  "slug": "alien_planet",
+  "title": "Alien Planet",
+  "alts": [
+   "Alien Planet"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/2474_Alien_Planet/Solution_6892_Alien_Planet.txt",
+   "games/solutions/casa/2474_Alien_Planet/Solution_8050_Alien_Planet.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Alien_Planet _UK_/Alien_Planet.cdt",
+   "cpcquill/tosec_dsk/Alien Planet _1990__The Guild__GB_/Alien Planet (1990)(The Guild)(GB).dsk",
+   "zxdb/0010720 Alien Planet/AlienPlanet.tzx"
+  ]
+ },
+ {
+  "id": 218,
+  "slug": "frankie_crashed_on_jupiter",
+  "title": "Frankie Crashed on Jupiter (1985)(Kingsoft)",
+  "alts": [
+   "Frankie Crashed on Jupiter (1985)(Kingsoft)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/217_Frankie_Crashed_on_Jupiter/Solution_294_Frankie_Crashed_on_Jupiter.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Frankie Crashed on Jupiter _1985__Kingsoft_/Frankie Crashed on Jupiter (1985)(Kingsoft).dsk"
+  ]
+ },
+ {
+  "id": 573,
+  "slug": "very_big_cave_adventure",
+  "title": "The Very Big Cave Adventure",
+  "alts": [
+   "The Very Big Cave Adventure",
+   "Very Big Cave Adventure (E), The - Side A"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/575_Very_Big_Cave_Adventure_The/Solution_817_Very_Big_Cave_Adventure.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/St Brides/CAVES1.SNA",
+   "48K/GI Games/St Brides/CAVES2.SNA",
+   "cpcquill/cdt_collection/Very Big Cave Adventure _E_, The - Side A/Very Big Cave Adventure (E), The - Side A.cdt",
+   "cpcquill/cdt_collection/Very Big Cave Adventure _E_, The - Side B/Very Big Cave Adventure (E), The - Side B.cdt",
+   "cpcquill/cpc_tapes/The_Very_Big_Cave_Adventure _UK_/The_Very_Big_Cave_Adventure__ENGLISH__Side_A-Caves_1.cdt",
+   "cpcquill/cpc_tapes/The_Very_Big_Cave_Adventure _UK_/The_Very_Big_Cave_Adventure__ENGLISH__Side_B-Caves_2-Moron_s_Quest.cdt",
+   "cpcquill/tosec_dsk/Very Big Cave Adventure, The _1986__CRL Group_/Very Big Cave Adventure, The (1986)(CRL Group).dsk",
+   "zx/Very Big Cave Disk 1.z80",
+   "zx/Very Big Cave Disk 2.z80"
+  ]
+ },
+ {
+  "id": 140,
+  "slug": "dick_ironside_bronx",
+  "title": "Dick Ironside: Bronx",
+  "alts": [
+   "Dick Ironside: Bronx"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking05_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking05.pdf/page/n16/mode/1up",
+    "Viking n.5, solutions of Viking n.4"
+   ]
+  ],
+  "files": [
+   "zxdb/0027172 Dick Ironside_ Bronx/DickIronside-Bronx.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.5, solutions of Viking n.4. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 145,
+  "slug": "diosa_de_cozumel",
+  "title": "Diosa de Cozumel",
+  "alts": [
+   "Diosa de Cozumel"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/Diosa-de-Cozumel-sol-zx.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://solutionarchive.com/file/id%2C24074/",
+    "CASA 2142 for the AD version: solutions (PC, Spectrum) and map by boldir (files 24073-24075). The 1987 Samusoft game is described on a Spectrum Computing forum thread as an early pre-DAAD version, so it may differ"
+   ]
+  ],
+  "files": [
+   "zxdb/0028015 Diosa de Cozumel/DiosaDeCozumel.tap",
+   "zxdb/0028015 Diosa de Cozumel/DiosaDeCozumel.tzx"
+  ],
+  "sol_notes": [
+   "CASA 2142 for the AD version: solutions (PC, Spectrum) and map by boldir (files 24073-24075). The 1987 Samusoft game is described on a Spectrum Computing forum thread as an early pre-DAAD version, so it may differ"
+  ]
+ },
+ {
+  "id": 249,
+  "slug": "harry_l_hippy_easy_rider",
+  "title": "Harry l'Hippy: Easy Rider",
+  "alts": [
+   "Harry l'Hippy: Easy Rider"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking06.pdf/page/n6/mode/1up",
+    "Viking n.6, solutions of Viking n.5"
+   ]
+  ],
+  "files": [
+   "zxdb/0027176 Harry l_Hippy_ Easy Rider/HarryLHippy-EasyRider.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.6, solutions of Viking n.5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 305,
+  "slug": "kontrabant",
+  "title": "Kontrabant",
+  "alts": [
+   "Kontrabant"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/brutaldeluxe.fr_products_apple2_kontrabant_solution.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://brutaldeluxe.fr/products/apple2/kontrabant/solution.txt",
+    "Command list (Slovenian commands, 418 lines) from Brutal Deluxe's 2025 Apple II port; port pages also have EN/FR/SI manuals"
+   ]
+  ],
+  "files": [
+   "zxdb/0006546 Kontrabant/KONTRAB1.TAP"
+  ],
+  "sol_notes": []
+ },
+ {
+  "id": 538,
+  "slug": "terry_jones_montezuma",
+  "title": "Terry Jones: Montezuma",
+  "alts": [
+   "Terry Jones: Montezuma"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking07.pdf/page/n6/mode/1up",
+    "Viking n.7, solutions of Viking n.6"
+   ]
+  ],
+  "files": [
+   "zxdb/0027114 Terry Jones_ Montezuma/Montezuma.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.7, solutions of Viking n.6. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

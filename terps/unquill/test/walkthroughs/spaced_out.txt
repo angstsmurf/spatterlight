@@ -1,0 +1,105 @@
+# Spaced-Out (Simon Avery, 1990), CPC
+# Solution: CASA 1375, Solution 9136
+north
+get space suit
+wear space suit
+south
+open door
+east
+east
+north
+east
+east
+east
+examine body
+look
+get id card
+examine card
+west
+get note
+read note
+west
+west
+north
+north
+east
+east
+type spa
+south
+east
+get sunlighter
+examine sunlighter
+west
+north
+west
+west
+south
+south
+south
+south
+east
+east
+south
+south
+east
+north
+get food
+south
+west
+north
+north
+west
+west
+north
+north
+east
+north
+examine oven
+cook food
+south
+south
+east
+turn tap
+shower
+west
+north
+west
+south
+south
+east
+east
+south
+south
+east
+south
+talk to robot
+look
+drop note
+get oil
+show id card
+# the solution leaves out going west through the doorway
+west
+enter
+pilot shuttle
+# key press
+
+leave shuttle
+north
+east
+give food
+east
+oil switch
+# the solution pulls the switch in the sterile room; it is here, by the locked door
+pull switch
+south
+west
+south
+west
+get key
+east
+north
+east
+east
+examine dashboard
+insert key
+pilot ship

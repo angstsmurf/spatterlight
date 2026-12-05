@@ -1,0 +1,121 @@
+# The Firestone (1990, Simon Avery, CPC)
+# From CASA solution 278 (games/solutions/casa/204_Firestone_The/Solution_278_Firestone.txt)
+get coin
+south
+south
+south
+get shoes
+examine shoes
+wear shoes
+west
+west
+south
+buy candle
+north
+east
+east
+north
+north
+north
+light candle
+south
+west
+west
+north
+get stone
+south
+south
+west
+north
+west
+examine boulder
+stroke boulder
+north
+talk to wizard
+get sword
+south
+east
+south
+west
+west
+down
+north
+cross plank
+# key press after crossing
+
+north
+west
+west
+south
+drop candle
+hold breath
+dive
+# key press
+
+south
+west
+north
+north
+examine goblin
+give stone
+north
+north
+north
+west
+north
+press button
+south
+west
+examine cliff
+look
+down
+west
+kill king
+get king
+east
+up
+east
+north
+press button
+south
+east
+south
+south
+south
+south
+south
+east
+north
+hold breath
+dive
+get candle
+north
+east
+east
+south
+cross plank
+# key press after crossing
+
+south
+up
+east
+east
+north
+west
+north
+give king
+east
+get firestone
+# the solution has one S too many before E, E, N, E
+west
+south
+east
+south
+east
+south
+east
+east
+north
+east
+talk to figure
+give firestone

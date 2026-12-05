@@ -1,0 +1,83 @@
+# E.T. in Action Parte 1: La Fuga (Straniero in terra straniera, Epic 3000 n.1, B.D.B. 1986)
+# From 'Le soluzioni degli adventures del 1° numero di Epic 3000' in Epic 3000 n.2,
+# archive.org Epic3000 Epic3000-2 OCR, scan page n30.
+# key: title page
+
+prendi il sasso
+est
+est
+abbassati
+entra nella caverna
+accendi la torcia
+tocca il segno
+esamina le pareti
+premi il pulsante numero tre
+ovest
+esamina la scatola
+prendi i chiodi
+est
+premi il pulsante numero tre
+ovest
+sud
+est
+est
+nord
+# the solution says PREMI LE ASSI; PRENDI is meant
+prendi le assi
+sud
+ovest
+ovest
+nord
+costruisci un ponte
+poggia il ponte a terra
+ovest
+ovest
+lancia il sasso
+prendi la stalattite
+est
+est
+est
+premi il pulsante numero tre
+ovest
+ovest
+premi il pulsante a nord
+entra nel corridoio
+uccidi la guardia
+posa la stalattite
+prendi la pistola
+perquisisci la guardia
+perquisisci la guardia
+prendi la chiave
+prendi la tessera
+ovest
+nord
+nord
+nord
+est
+apri la porta
+esamina la scrivania
+posa la chiave
+prendi il disco
+inserisci il disco
+accendi la consolle
+# key: the recorded message pauses
+
+ovest
+ovest
+nord
+est
+nord
+est
+spara alla serratura
+esamina la saracinesca
+inserisci la tessera
+sud
+esamina il tavolo
+prendi la cartuccia
+nord
+entra nella astronave
+tira la leva
+inserisci la cartuccia
+premi il bottone rosso
+# key: after the ending
+

@@ -1,0 +1,19 @@
+# Diosa de Cozumel (Samusoft, 1987, Andres R. Samudio)
+# from "La Diosa de Cozumel" solution (Spectrum version) by boldir, January 2023,
+# games/solutions/web/Diosa-de-Cozumel-sol-zx.txt (CASA 2142)
+# That solution is for the 1990 Aventuras AD remake. This 1987 Quill game is
+# an earlier, different design: you start with 50 pesos, the jetty has no
+# trousers or stick, the barrel, school and shop puzzles are not there, so
+# only the opening of the solution fits.
+# key press: title page
+
+# key press: introduction
+
+nadar costa
+# key press: reaching the shore
+
+este
+examinar canoas
+sur
+# key press: the tavern picture
+

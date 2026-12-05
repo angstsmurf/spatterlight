@@ -1,0 +1,530 @@
+# Eurorun (ZX Spectrum, Slovenian)
+# From games/solutions/web/tipshop_eurorun.html: the Tipshop page's
+# "Solution 2" command list by Uros Sajko (Slovenian; no CASA id), checked
+# against Ervin Kostelec's prose solution on the same page.
+# Words are spelled out; the game's only diagonals are SV/SZ/JV/JZ (its
+# vocabulary has no long forms: "severovzhod" would read as SEVER).
+# No loading-screen key: the first input goes straight to the parser.
+sever
+jug
+jug
+dol
+jz
+zahod
+zahod
+poberi kruh
+noter
+jug
+vzhod
+jug
+zahod
+waterloo
+vzemi sampanjec
+zahod
+zahod
+sv
+ven
+vzhod
+vzhod
+dunaj
+poberi sacherjevo torto
+sever
+ren
+poberi rizling
+sz
+jug
+jv
+jug
+vzhod
+jug
+sever
+poberi vrtnico
+sever
+zahod
+sz
+jz
+plzen
+poberi pivo
+sever
+vzhod
+poberi krompir
+jz
+poberi rzeno moko
+zahod
+sever
+sv
+jug
+jz
+sever
+jeklo
+poberi noz
+vzhod
+vzhod
+jz
+zahod
+olupi krompir
+speci krompir
+nadrobi kruh
+spusti drobtine
+spusti jajca
+jug
+jug
+jz
+zakolji prasica
+poberi prasica
+noter
+obesi prasica
+spusti noz
+ven
+zahod
+plavaj
+poberi kriz
+plavaj
+vzdihni
+poberi ogledalo
+zahod
+vzhod
+vzhod
+jug
+vzhod
+sz
+jz
+vzhod
+poberi vodo
+sever
+jz
+zahod
+jug
+sever
+sz
+jug
+jug
+jv
+jz
+noter
+blag vodo
+ven
+sv
+sv
+zahod
+vzhod
+vzhod
+jug
+vzhod
+jug
+spusti sampanjec
+spusti pomfrit
+spusti torto
+spusti rizling
+spusti pivo
+sever
+jug
+jug
+dol
+zahod
+poberi konjak
+sz
+poberi cesen
+sever
+spusti konjak
+sever
+sever
+sv
+poberi zaklad
+spusti kriz
+spusti blagoslovljeno vodo
+spusti cesen
+spusti ogledalo
+vzhod
+jug
+sz
+zahod
+sz
+vzhod
+zahod
+jug
+sever
+sz
+jug
+jug
+jv
+jz
+sever
+noter
+# solution: (shrani pozicijo)
+igraj ruleto
+# solution: (ce zadenete nadaljujte)
+ven
+zahod
+jug
+kupi coln
+sever
+noter
+sz
+spusti coln
+napihni coln
+veslaj
+poberi poper
+sz
+sz
+poberi kavbojke
+zahod
+poberi pusko
+poberi viski
+jv
+sz
+sz
+sz
+spusti coln
+napihni coln
+veslaj
+poberi led
+spusti coln
+napihni coln
+veslaj
+pripravi viski
+jug
+spusti coln
+napihni coln
+veslaj
+vzhod
+ven
+vzhod
+vzhod
+jug
+vzhod
+jug
+spusti viski
+spusti poper
+sever
+sever
+sv
+sv
+sever
+daj kavbojke
+zahod
+zahod
+jz
+poberi daljnogled
+sever
+vzhod
+jz
+razbij zid
+spusti kladivo
+spusti srp
+vzhod
+sv
+sv
+poberi vodko
+skrij vodko
+# departure: two looks here so the customs (random) miss the vodka
+opis
+opis
+# solution: (shrani pozicijo)
+jug
+jug
+# solution: (ce vodke ne odkrijo nadaljujte)
+zahod
+jug
+poberi vodko
+popij vodko
+sever
+sever
+zahod
+pomolzi krave
+poberi mleko
+jv
+sv
+jug
+ponudi vodko
+jz
+sever
+jz
+sever
+ustreli losa
+poberi losa
+spusti daljnogled
+jz
+poberi brusnice
+vzhod
+sever
+poberi mrezo
+spusti coln
+napihni coln
+ujemi ribo
+poberi ribo
+odmasi coln
+poberi coln
+vzhod
+vzhod
+jug
+plavaj
+sz
+sz
+jz
+jug
+jv
+spusti mleko
+jug
+sz
+zahod
+poberi caj
+popij caj
+popij vodko
+spusti vodko
+spusti ribo
+sv
+sever
+sever
+poberi mleko
+sever
+vzhod
+vzhod
+jz
+vzhod
+sv
+sv
+ulovi ribo
+# solution: (ce ulovite samico jesetra, ce ne ponovite zadnji ukaz)
+poberi ribo
+sever
+jz
+zahod
+jug
+sz
+sever
+naredi sir
+jz
+jv
+vzhod
+noter
+poberi noz
+razrezi ribo
+ven
+jz
+sz
+sever
+sever
+sv
+zahod
+spusti noz
+poberi ribo
+poberi vodko
+spusti mrezo
+sv
+jug
+jv
+skrij vodko
+# solution: (shrani pozicijo)
+jug
+vzhod
+# solution: (ce vodke ne odkrijo nadaljujte)
+jug
+noter
+spusti brusnice
+spusti losa
+spusti kruh
+poberi vodko
+spusti vodko
+spusti kaviar
+spusti ribo
+ven
+poberi sampanjec
+poberi konjak
+poberi rizling
+poberi pomfrit
+poberi torto
+poberi poper
+poberi pivo
+noter
+spusti sampanjec
+spusti konjak
+spusti rizling
+spusti pomfrit
+spusti torto
+spusti poper
+spusti pivo
+ven
+sever
+sever
+zahod
+zahod
+poberi meso
+poberi ponev
+poberi mast
+poberi drobtine
+poberi jajca
+speci zrezek
+spusti ponev
+jug
+sever
+sv
+poberi srp
+vzhod
+sv
+jug
+sv
+poberi knedlicke
+jug
+jug
+poberi viski
+noter
+spusti viski
+spusti zrezek
+spusti knedlicke
+ven
+zahod
+poberi slive
+sv
+pozanji zito
+spusti srp
+sever
+zahod
+sever
+poberi kotel
+kuhaj zganje
+spusti kotel
+sz
+jz
+noter
+snemi svinjino
+ven
+jz
+sz
+sever
+poberi sir
+sever
+sv
+sz
+pihaj
+sz
+jz
+benelux
+jug
+jz
+zahod
+poberi paradiznik
+poberi solato
+jug
+vzhod
+sv
+sever
+vzhod
+jv
+sever
+sv
+zahod
+noter
+jug
+vzhod
+jug
+poberi lopato
+zahod
+zahod
+zahod
+sv
+ven
+vzhod
+vzhod
+jug
+vzhod
+jug
+noter
+spusti slive
+spusti prsut
+spusti sir
+spusti solato
+spusti cipke
+spusti spagete
+ven
+sever
+jug
+jug
+dol
+spusti coln
+napihni coln
+veslaj
+koplji
+vzhod
+poberi steklenico
+odmasi steklenico
+preberi sporocilo
+sever
+spusti coln
+napihni coln
+veslaj
+spusti coln
+spusti pumpo
+zahod
+sz
+sever
+noter
+poberi pivo
+ven
+sever
+sever
+zahod
+zahod
+jug
+sever
+sz
+jug
+daj pivo
+jug
+sever
+vzhod
+poberi lestev
+jz
+jz
+sz
+jz
+noter
+ubij bika
+odrezi jajca
+poberi bikova jajca
+ven
+zahod
+jug
+oberi sadje
+vzhod
+poberi sol
+sv
+spusti mec
+sv
+sever
+vzhod
+jv
+vzhod
+sever
+natoci vodo
+vzhod
+jug
+noter
+spusti sadje
+spusti sol
+spusti bikova jajca
+spusti mineralno vodo
+ven
+sever
+jug
+jug
+prisloni lestev
+oberi olive
+spusti lestev
+dol
+zahod
+sz
+sever
+noter
+spusti olive
+poberi cipke
+pogrni mizo
+ven
+sever
+zahod
+tokaj
+zahod
+jug
+noter
+spusti tokaj
+pojej vse

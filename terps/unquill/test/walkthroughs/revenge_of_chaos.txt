@@ -1,0 +1,194 @@
+# Revenge of Chaos (Tony Kingsmill, The Guild), CPC disk and ZX tape
+# Solution: CASA 1253, Solution 1705 (by Doreen Bardon, Amstrad); 9532 is the same text
+# diagonals typed NE/NW/SE/SW: the parser reads only four letters, so NORTHEAST is NORTH
+# key press for the ZX loading screen (the CPC just says it doesn't understand)
+
+inventory
+examine buckler
+read letter
+south
+get axe
+examine axe
+equip axe
+west
+get chain
+examine chain
+east
+ne
+# fights: repeat KILL until it dies
+kill wolf
+kill wolf
+kill wolf
+kill wolf
+north
+examine pot
+south
+nw
+north
+examine slave
+talk slave
+get slave
+north
+ne
+north
+kill thief
+sw
+west
+sw
+down
+get lantern
+examine lantern
+get ring
+examine ring
+up
+ne
+north
+ne
+east
+north
+get bread
+examine bread
+nw
+north
+west
+kill man
+kill man
+kill man
+west
+examine woman
+talk woman
+give bread
+up
+east
+east
+east
+south
+get sword
+examine sword
+equip sword
+drop axe
+north
+west
+west
+west
+north
+ne
+kill dog
+kill dog
+kill dog
+kill dog
+west
+north
+kill beggar
+south
+east
+north
+examine wine
+se
+east
+kill madman
+west
+ne
+north
+east
+down
+get tooth
+examine tooth
+up
+west
+west
+north
+read sign
+south
+nw
+move plank
+nw
+nw
+north
+get pearl
+examine pearl
+get stone
+examine stone
+south
+se
+west
+examine bar
+move bar
+down
+sw
+get gloves
+examine gloves
+get rope
+examine rope
+ne
+se
+wear gloves
+get mouse
+examine mouse
+ne
+north
+get rabbit
+examine rabbit
+get scroll
+read scroll
+south
+east
+kill spider
+west
+sw
+nw
+south
+kill guard
+sw
+get diamond
+ne
+se
+tie rope
+hold rope
+cross pit
+get rat
+examine rat
+hold rope
+cross pit
+nw
+sw
+give animals
+get diamond
+examine diamond
+ne
+se
+hold rope
+cross pit
+ne
+give diamond
+examine key
+sw
+se
+get horn
+examine horn
+se
+sw
+kill cat
+north
+north
+north
+sw
+south
+get bar
+examine bar
+north
+west
+say tridon
+# key press
+
+unlock door
+west
+kill dragon
+kill dragon
+kill dragon
+kill dragon
+kill dragon
+se
+drop bar
+push boulder
+score

@@ -1,0 +1,128 @@
+# Can I Cheat the Death (Adult One) -- Simon Avery
+# From CASA 1210 Solution_22090_Can_I_Cheat_Death.txt (walk through by
+# Dorothy Millard, Amstrad version), checked against Solution_1644 (David Lodge).
+i
+examine barmaid
+north
+examine cistern
+look
+get ring
+examine urinal
+look
+get block
+examine machine
+buy condom
+get condom
+south
+buy drink
+east
+examine car
+look
+get wheelbrace
+south
+east
+lift cover
+drop wheelbrace
+examine cover
+down
+# Press any key to continue
+
+east
+south
+examine rat
+talk to rat
+give block
+i
+north
+east
+east
+north
+get bikini
+west
+examine squirrel
+shoot squirrel
+east
+south
+south
+east
+south
+read sign
+strip
+follow girl
+# Press any key to continue
+
+examine lady
+wear condom
+fuck lady
+look
+examine cabinet
+look
+get key
+south
+open door
+east
+south
+down
+north
+east
+east
+buy champagne
+west
+west
+south
+up
+up
+north
+open door
+east
+east
+give bikini
+kiss model
+give champagne
+kiss model
+give ring
+kiss model
+look
+get flower
+get trunks
+west
+west
+south
+down
+down
+north
+east
+north
+north
+north
+east
+east
+east
+east
+give flower
+west
+west
+south
+pray
+# Press any key to continue
+
+east
+read sign
+east
+jump tree
+# Press any key to continue
+
+down
+east
+south
+east
+south
+west
+wear trunks
+swim
+# Press any key to continue
+
+west
+north
+north
+give egg timer

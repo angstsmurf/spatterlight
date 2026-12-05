@@ -1,0 +1,84 @@
+# Dick Ironside: Atacco al Bunker (ZX) -- from the solution in Viking n.3
+# ("Soluzioni dei giochi pubblicati su Viking n.2"), OCR of the magazine
+# the loading screen waits for a key
+look
+# "Premi un tasto per continuare"
+
+# the password printed with the game in Viking n.2 (not in the OCR; MISS is
+# the only vocabulary word that the password check accepts)
+missione
+sud
+entra hangar
+esamina casse
+esamina casse
+premi il pulsante
+vai dietro le casse
+sposta le casse
+esamina il nascondiglio
+prendi il fucile
+prendi il mortaio
+sud
+esamina la jeep
+prendi la muta
+indossa la muta
+prendi i guanti
+metti i guanti
+rientra hangar
+esci da dietro le casse
+carica il fucile
+carica il mortaio
+esci
+prendi la scatola
+nord
+est
+entra elicottero
+decolla
+# "Premi un tasto per continuare"
+
+# DIRIGITI is not in the vocabulary; MANAGUA alone flies there
+managua
+# "Premi un tasto per continuare"
+
+atterra
+prendi uncino
+esci
+sud
+sud
+posa la scatola
+chiama il gatto
+prendi il gatto
+accarezza il gatto
+metti il gatto nella scatola
+prendi la scatola
+est
+est
+nord
+lega la corda al gancio
+prendi la corda
+sud
+est
+apri una breccia nel muro
+attraversa la crepa
+lancia la corda
+arrampicati
+salta
+scavalca il groviglio di filo spinato
+libera il gatto
+ovest
+uccidi il soldato
+perquisisci il soldato
+prendi la chiave
+entra
+ovest
+uccidi il soldato
+est
+sud
+esamina il quadro
+esamina la scrivania
+# the OCR reads 8870; the game knows 8878
+componi 8878
+entra
+nord
+libera il professor connelly
+# key press after the congratulations
+

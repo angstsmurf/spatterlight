@@ -1,0 +1,101 @@
+# Hero (Missione Suicida) Parte 1: Il Superstite (Epic 3000, 1986, B.D.B.)
+# Solution: Epic 3000 n.4, "Le soluzioni degli adventures del 3 numero",
+#   games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt
+#   (OCR, Italian)
+# Two key presses: the title page, then the game waits for one more
+# before reading the first command (you start in a dark cellar)
+
+
+su
+est
+sud
+est
+prendi coltello
+est
+esamina carne
+prendi gancio
+ovest
+ovest
+sud
+entra cabina
+qui falco
+esci cabina
+ovest
+su
+squarta materasso
+prendi rivista
+prendi sedia
+sfascia sedia
+prendi pezzi
+giu
+prendi straccio
+est
+se
+sud
+prendi bandiera
+nord
+se
+entra bus
+prendi lattina
+esci
+so
+ovest
+ovest
+entra baracca
+posa rivista
+posa bandiera
+costruisci torcia
+getta lattina
+alza telone
+posa telone
+accendi torcia
+srotola bandiera
+salda gancio
+prendi asta
+esci
+est
+est
+ne
+no
+no
+est
+est
+illumina pozzo
+pesca pacco
+ovest
+ovest
+nord
+nord
+ovest
+giu
+esamina cantina
+prendi pala
+prendi piccone
+su
+est
+sud
+sud
+se
+se
+so
+ovest
+ovest
+# the solution's bracketed (entra nella miniera) only fails here: skipped
+scava detriti
+lascia pala
+lascia piccone
+entra baracca
+posa asta
+dissalda gancio
+esamina rivista
+apri scatola
+costruisci deltaplano
+posa coltello
+prendi deltaplano
+esci
+entra miniera
+ovest
+lascia torcia
+prendi volo
+# key press after the flight
+

@@ -1,0 +1,213 @@
+# Roy Norton: Fuga Nel Tempo (Epic 3000 / Explorer, 1986), ZX Spectrum
+# Solution: Explorer n.8, "Soluzioni delle avventure pubblicate su Explorer n.7"
+#   (games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt)
+# LUX AUREA with the watch travels to a random era, so the runs of "lux aurea"
+# lines are repeated until the wanted era comes up (RNG is fixed). Each trip
+# also waits for a key ("Premi un tasto"); some of the "lux aurea" lines are
+# taken as that key press. The ZX version needs no password and starts in
+# prehistory, so the script first travels to the pirate ship.
+# Two key presses: loading screen and title page.
+
+
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# PIRATES
+est
+esamina albero maestro
+arrampicati
+prendi il moschetto
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# EGYPT
+prendi una torcia
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# PREHISTORY
+nord
+spara un colpo in aria
+guarda
+raccogli i frutti
+posa il fucile
+sud
+sud
+entra nella grotta
+prendi la pietra focaia
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# MEDIEVAL (the watch, flint and fruits are not taken from you here, so the PRENDI lines just say you have them)
+aspetta
+prendi orologio
+prendi pietra focaia
+prendi frutti
+brucia il pagliericcio
+trattieni il respiro
+scappa
+est
+sali
+offrigli i frutti dorati
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# PIRATES
+calati dentro la botola
+prendi il braciere
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# CHINA
+sali le scale
+oltrepassa il cancello
+regala il braciere al maestro
+entra nel tempio
+esamina il tempio
+guarda
+prendi il dorato
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# EGYPT
+attraversa il corridoio
+est
+offri il loto ai sacerdoti
+guarda
+prendi la statuetta
+prendi lo scarabeo
+ovest
+ovest
+posa la pietra focaia
+prendi il blu
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+lux aurea
+# PIRATES (travel on at once: the pirates turn on you)
+scendi
+scendi nella stiva
+regala la statuetta ai pirati
+prendi il rosso
+lux aurea
+lux aurea
+# MODERN HOSPITAL: the scarab buys the green crystal; with all five crystals LUX AUREA brings you home
+sud
+ovest
+nord
+offrigli lo scarabeo
+lux aurea
+# key press after the winning text
+

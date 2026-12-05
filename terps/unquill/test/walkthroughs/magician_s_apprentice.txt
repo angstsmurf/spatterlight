@@ -1,0 +1,127 @@
+# A Magician's Apprentice (Simon Avery, 1990)
+# from CASA 343, solution 475 by Terri Sheehan (May 2000)
+# key press: title page
+
+take backpack
+examine backpack
+look
+take map
+examine map
+drop backpack
+take staff
+examine staff
+south
+east
+say squirrel
+south
+east
+examine map
+# key press: the map leads out of the maze
+
+south
+south
+examine nori
+say nori
+up
+examine gran
+say gran
+examine bed
+look
+take hat
+examine hat
+down
+north
+north
+north
+examine sign
+north
+examine hovel
+north
+examine puddle
+eat puddle
+south
+up
+north
+examine warrior
+say doom
+examine club
+south
+down
+south
+west
+west
+west
+north
+west
+examine demon
+say demon
+hit demon
+west
+north
+examine moat
+examine castle
+north
+examine dragon
+examine maiden
+say dragon
+say maiden
+give hat
+look
+take brownie
+examine brownie
+south
+south
+east
+east
+south
+east
+east
+south
+east
+examine map
+# key press: the map leads out of the maze
+
+north
+east
+east
+north
+examine eben
+say eben
+look
+give brownie
+north
+north
+examine monster
+hit monster
+north
+west
+examine shoe
+west
+say eben
+west
+west
+north
+west
+examine ruins
+west
+examine trolls
+sneeze
+west
+west
+north
+west
+south
+west
+south
+west
+west
+north
+examine tree
+say tree
+say tree
+up tree
+take book
+examine book
+say home
+# key press: the ending prints the score
+

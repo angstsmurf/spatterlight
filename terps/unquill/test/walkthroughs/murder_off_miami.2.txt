@@ -1,0 +1,368 @@
+# Murder Off Miami (CRL, 1986), part 2
+# From CASA solution 7196, walkthrough by Dorothy Millard (C64 version).
+# It starts in the spare room with the position part 1 kept.
+# two keys: the reloaded position waits for two key presses
+
+
+# Unlock every cabin door for the morning searches.
+open door
+out
+south
+south
+unlock door
+open door
+south
+south
+unlock door
+open door
+south
+unlock door
+open door
+south
+west
+west
+north
+unlock door
+open door
+north
+unlock door
+open door
+north
+unlock door
+open door
+north
+north
+unlock door
+open door
+north
+north
+east
+east
+south
+unlock door
+open door
+south
+in
+sleep
+# wait for Neame and the photographs
+wait
+wait
+wait
+wait
+examine photos
+out
+north
+north
+west
+west
+south
+unlock door
+open door
+in
+examine carpet
+examine curtains
+out
+close door
+north
+east
+east
+south
+south
+in
+# Wait for the bugle, breakfast and the questioning. The solution goes up to
+# the lounge for breakfast; staying here gives the same interviews.
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+talk rocksavage
+ask about trip
+ask about lady welter
+ask about alibi
+wait
+talk ringbottom
+ask about alibi
+ask about statement
+wait
+wait
+wait
+talk syd
+ask about silas
+ask about alibi
+wait
+wait
+wait
+talk ferri
+ask about trip
+ask about alibi
+wait
+wait
+wait
+talk reginald
+ask about alibi
+ask about count
+wait
+wait
+wait
+talk mrs jocelyn
+ask about alibi
+wait
+wait
+wait
+wait
+talk lady welter
+ask about alibi
+wait
+wait
+wait
+wait
+talk bishop
+ask about alibi
+ask about blane
+wait
+wait
+wait
+talk hayashi
+ask about alibi
+wait
+wait
+wait
+wait
+talk count
+ask about trip
+ask about alibi
+# wait until Neame suggests searching the cabins
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+out
+south
+south
+south
+south
+in
+north
+search room
+examine brush
+examine hair
+take brush
+take hair
+south
+out
+south
+south
+west
+west
+north
+north
+north
+in
+search room
+get cards
+examine cards
+get dice
+examine dice
+take gun
+examine gun
+take cigarette ends
+examine cigarette ends
+out
+north
+north
+in
+search room
+get razor
+out
+north
+open door
+in
+north
+north
+search room
+take razor
+south
+south
+out
+north
+east
+east
+south
+in
+search room
+get letter
+read letter
+get match
+examine match
+out
+south
+in
+eat lunch
+out
+north
+north
+west
+up
+up
+south
+talk stodart
+ask about alibi
+north
+down
+down
+east
+south
+south
+in
+# wait a long time for the dinner bugle
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+out
+north
+north
+west
+up
+up
+south
+# wait until Neame goes to check on the Count
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+north
+down
+down
+east
+south
+south
+in
+eat dinner
+# wait until the game asks to save the position
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait

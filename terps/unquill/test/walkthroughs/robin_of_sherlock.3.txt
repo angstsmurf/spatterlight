@@ -1,0 +1,53 @@
+# Robin of Sherlock (Silversoft/Delta 4), part three, first visit
+# From games/solutions/casa/450_Robin_of_Sherlock/Solution_10686_Robin_of_Sherlock
+# (CASA solution 10686, Spectrum 48K, author not named)
+# Loads the position part two kept.
+# key: the .z80 disks' loading screen (elsewhere an empty input that does nothing)
+
+# key: "Load the data saved from the end of the last section"
+
+south
+west
+examine toilet
+insert 10p
+# two keys: the teleport-toilet de- and re-materializes Robin
+
+
+out
+north
+north
+north
+# The first WEST only shows the trees taking the woodcutter; one more walks.
+west
+west
+north
+west
+west
+south
+east
+enter shed
+# key: Robin unlocks the shed
+
+get packet
+leave shed
+# key: the shed door snaps shut
+
+west
+south
+south
+south
+talk to hurn
+tell me about yourself
+east
+east
+east
+get 10p
+insert 10p
+# two keys: the toilet teleports Robin again
+
+
+out
+east
+north
+west
+y

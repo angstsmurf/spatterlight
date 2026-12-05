@@ -1,0 +1,79 @@
+# Dick Ironside: Bronx II - La Minaccia (B. Di Bello, Brainstorm/Viking 1987), ZX
+# Solution: Viking n.11 (solutions of Viking n.10), archive.org Viking-Adventures Viking11 OCR
+# key press after the title page
+
+# the password asked for at the start
+minaccia
+prendi cacciavite
+salta giu
+# key press
+
+esamina tetto
+esamina antenna
+svita antenna
+prendi antenna
+est
+salta
+# key press
+
+prendi elmetto
+nord
+nasconditi dietro le travi
+alza elmetto
+lancia elmetto
+esci
+ovest
+esamina operaio
+prendi guanti
+metti guanti
+est
+prendi chiave
+sud
+afferra cavi
+# key press
+
+giu
+esamina ascensore
+svita piastra
+giu
+esci
+est
+sud
+ovest
+entra deposito
+vai dietro alla carta
+picchia teppista
+esci
+esci
+est
+nord
+nord
+entra elicottero
+prendi fucile
+prendi cassetta
+esci
+esamina cassetta
+posa cassetta
+prendi fiala
+esamina fiala
+bevi il liquido
+sud
+ovest
+entra ascensore
+premi pulsante
+esci
+salta
+# key press
+
+ovest
+esamina cornicione
+calati giu
+afferra le corde
+spacca il vetro
+entra spaccatura
+est
+sud
+est
+spingi la parete
+# key press
+

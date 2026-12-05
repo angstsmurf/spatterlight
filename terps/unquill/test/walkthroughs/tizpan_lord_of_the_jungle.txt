@@ -1,0 +1,148 @@
+# Tizpan, Lord of the Jungle (Simon Avery 1990)
+# From games/solutions/casa/3542_Tizpan_Lord_of_the_Jungle/Solution_6929_Tizpan_Simon_Avery.txt
+# (CASA solution 6929, walkthrough by Dorothy Millard, Spectrum version)
+# Empty lines are key presses ("Press any key to continue").
+# Departure from the solution: the squirrel is WEST, WEST from the start
+# (the solution says N, W).
+# The game has no score; it prints the number of turns at the end.
+
+west
+west
+examine squirrel
+talk to squirrel
+east
+east
+east
+examine river
+swim
+
+east
+north
+inventory
+remove loin
+
+get axe
+examine axe
+west
+south
+west
+swim
+
+west
+south
+examine tree
+chop tree
+drop axe
+examine tree
+look
+get nest
+examine nest
+north
+east
+swim
+
+south
+east
+east
+east
+north
+east
+east
+north
+give nest
+north
+get key
+south
+south
+west
+west
+south
+west
+west
+west
+south
+south
+go waterfall
+
+get gloves
+examine gloves
+north
+north
+north
+north
+swim
+
+north
+wear gloves
+get rabbit
+examine rabbit
+south
+swim
+
+south
+east
+south
+south
+get torch
+examine torch
+north
+north
+east
+east
+south
+dip torch
+north
+west
+west
+west
+north
+swim
+
+west
+north
+north
+climb vine
+get cheetah
+examine cheetah
+light torch
+climb vine
+south
+south
+west
+north
+north
+north
+north
+west
+north
+west
+west
+south
+west
+unlock door
+south
+south
+drop cheetah
+west
+south
+get jayne
+examine jayne
+talk to jayne
+north
+east
+north
+north
+east
+north
+east
+east
+south
+south
+east
+south
+south
+south
+east
+north
+north
+climb vine

@@ -1,0 +1,85 @@
+# Virus Delta Parte 2: Ultimo Atto (Epic 3000, ZX Spectrum)
+# Solution: Epic 3000 n.6, solutions of issue 5
+# (games/solutions/web/archive.org_download_Epic3000_Epic3000-6_djvu.txt)
+# two key presses: loading screen, then a silent key wait before the first command
+
+
+scendi
+est
+nord
+entra
+prendi pala
+esci
+sud
+ovest
+ovest
+no
+so
+entra
+nord
+est
+fracassa finestra
+entra
+su
+entra bagno
+prendi torcia
+accendi torcia
+esci
+entra armadio
+prendi corda
+esci
+giu
+carica orologio
+esci
+nord
+est
+posa pala
+calati pozzo
+entra passaggio
+prendi tanica
+esci
+su
+ovest
+sud
+ovest
+sud
+esci
+est
+se
+est
+entra elicottero
+posa tanica
+esci
+nord
+entra mulino
+sali scala
+esamina sacchi
+prendi maschera
+scendi
+esci
+sud
+ovest
+no
+so
+entra
+nord
+est
+entra
+sali scale
+entra armadio
+indossa maschera
+scendi
+# solution: "usa la combinazione 3636"
+usa combinazione 3636
+prendi fiala
+su
+esci
+scendi
+esci
+ovest
+sud
+esci
+est
+se
+est
+entra elicottero

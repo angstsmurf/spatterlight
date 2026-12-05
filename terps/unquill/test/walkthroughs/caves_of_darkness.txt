@@ -1,0 +1,37 @@
+# Caves of Darkness (Emma Kingsmill, 1991), Amstrad CPC
+# From CASA solution 1669 by Terri Sheehan and Dave.
+east
+north
+take key
+examine key
+south
+west
+north
+north
+east
+open door
+east
+take dagger
+west
+west
+north
+north
+east
+east
+take bottle
+examine bottle
+west
+west
+north
+take plank
+examine plank
+lay plank
+take ball
+down
+examine guard
+kill guard
+south
+cast spell
+# The solution goes S first, but the demon kills you on arrival there;
+# the ball is thrown from the swamp instead.
+throw ball

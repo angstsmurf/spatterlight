@@ -1,0 +1,91 @@
+# Kurt Warren: Missione a Bangkok (B. Di Bello, Epic 3000 1986), ZX
+# Solution: Explorer n.7 (solutions of the C64 and MSX versions from Explorer n.6),
+# archive.org Explorer-Avventure Explorer07 OCR
+# key press for the loading screen
+
+# key press after the title page
+
+inventario
+esamina il foglietto
+leggi il messaggio
+# key press
+
+getta il foglietto
+vai alla eastern paradise
+entra
+vai al banco
+esamina il barista
+offrigli 10 crediti
+entra
+apri la porta
+sdraiati sulla brandina
+descrivi
+prendi la tessera
+esci
+torna nella sala
+osserva i clienti
+afferra il tizio
+fagli iniezione
+esci
+ovest
+entra nel vicolo
+spoglia il tizio
+prendi la divisa
+lascia il tizio
+indossa la divisa
+aspetta
+aspetta
+aspetta
+somministragli la pillola
+interroga il tizio
+descrivi
+rovista immondizia
+rovista immondizia
+descrivi
+prendi il fucile
+posa la siringa
+prendi il guanto
+metti il guanto
+esci dal vicolo
+est
+vai alla elektra service
+entra negli uffici
+esamina armadietto
+esamina il banco di lavoro
+descrivi
+prendi la chiave
+prendi la pinza
+prendi il cacciavite
+esci
+vai alla infopress
+# from here the ZX database is followed rather than the C64 solution:
+# the ZX rooms and words differ (no stairs/office detour needed)
+entra infopress
+esamina la pulsantiera
+smonta il pannello
+manometti i circuiti
+est
+apri la porta
+accendi la torcia
+scendi
+esamina lo scantinato
+esamina il vano
+rompi la cassetta
+prendi la corda
+lega la corda
+entra
+spara col fucile
+sali
+sali
+sali
+sali
+esamina il pozzo
+rimuovi la grata
+infilati nella apertura
+scendi
+# key press after climbing down from the cornice
+
+entra
+esamina il calcolatore
+inserisci la tessera
+digita kruno thep

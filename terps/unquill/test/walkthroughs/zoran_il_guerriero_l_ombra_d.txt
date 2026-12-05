@@ -1,0 +1,95 @@
+# Zoran il Guerriero: L'Ombra di Garmon (Viking n.9, Brainstorm Enterprise)
+# From the solution in Viking n.10 ('Soluzioni dei giochi pubblicati nel n.9'),
+# archive.org Viking-Adventures Viking10 OCR, scan page n5. G in the solution is GIU.
+# key: title page
+
+# password from the magazine
+spada
+raccogli erba
+sud
+arrampicati sulle rocce
+sali sulla roccia piu alta
+prendi chiave
+giu
+esamina superficie
+apri botola
+entra per la botola
+esamina la tomba
+esamina il guerriero
+prendi ascia
+prendi fiaccola
+esamina tomba
+posa chiave
+prendi urna
+esci
+giu
+nord
+est
+sud
+esamina bivacco
+soffia sulla cenere
+brucia erba
+accendi fiaccola
+nord
+ovest
+sud
+sud
+entra grotta
+uccidi orso
+scuoia orso
+prendi pelliccia
+indossa pelliccia
+esci
+nord
+nord
+est
+nord
+taglia un ramo
+prendi il ramo
+sud
+sud
+est
+est
+apri urna
+uccidi guerriero
+posa urna
+posa ascia
+prendi spada
+esamina spada
+esamina elsa
+prendi talismano
+indossa talismano
+esamina guerriero
+prendi sandali
+rompi sandali
+ovest
+su
+su
+sposta masso
+giu
+entra fenditura
+est
+posa spada
+posa fiaccola
+posa ramo
+attraversa ponte
+est
+esamina ponte
+ripara ponte
+ovest
+ovest
+prendi spada
+est
+est
+su
+su
+nord
+sali sulla catapulta
+prendi sassi
+taglia corda
+# key: after the catapult throw
+
+entra
+uccidi grenhor
+# key: after the ending
+

@@ -1,0 +1,239 @@
+# Proteus (Ultrasoft, CPC/ZX) -- from CASA solution 27282, J-_-K (SIN-Loesung-007),
+# checked against CASA solution 11746 by Richard Bos.
+# three title pages, each waits for a key
+ 
+ 
+ 
+nimm jeans
+trage jeans
+ost
+nimm ei
+esse ei
+ost
+sieh spiegel
+oeffne schrank
+rauf
+oeffne schrank
+nimm schluessel
+runter
+oeffne klo
+nimm brecheisen
+west
+sued
+lege schluessel
+runter
+oeffne tuer
+sued
+lies zettel
+# the note waits for a key
+
+west
+sued
+hebe bretter
+knacke automat
+nimm fahrkarte
+sued
+ost
+nord
+sieh gulli
+oeffne gulli
+nimm brieftasche
+sued
+ost
+sued
+sieh plakat
+# the advert waits for a key
+
+sued
+west
+sued
+nimm axt
+nord
+nord
+ost
+ost
+ost
+runter
+sued
+rauf
+sieh schild
+# waits for a key
+
+sued
+ost
+ost
+ost
+nimm parkschein
+west
+west
+west
+nord
+west
+sued
+sued
+sieh theke
+kaufe monitor
+sieh tuer
+sued
+ost
+sued
+west
+hoere liedchen
+# waits for a key
+
+nimm lampe
+ost
+nord
+west
+oeffne fenster
+nord
+sieh tuer
+ost
+ost
+sued
+ost
+nord
+nord
+ost
+lampe an
+nord
+benutze axt
+lege axt
+nimm modem
+sued
+lampe aus
+west
+west
+west
+nord
+xyzy
+nimm brecheisen
+nimm parkschein
+nimm lampe
+west
+oeffne tuer
+sued
+west
+sued
+knacke automat
+nimm fahrkarte
+sued
+ost
+ost
+runter
+sued
+rauf
+sued
+ost
+ost
+sued
+ost
+sued
+lampe an
+runter
+west
+oeffne truhe
+lies zettel
+# the note waits for a key
+
+oeffne gruene kiste
+oeffne weisse kiste
+lege brecheisen
+nimm cpc
+nimm floppy
+west
+rauf
+lampe aus
+ost
+nord
+nord
+west
+west
+nord
+lege cpc
+lege floppy
+sued
+ost
+ost
+sued
+ost
+sieh regale
+kaufe cassette
+kaufe recorder
+sued
+sieh c64
+kaufe interface
+lampe an
+runter
+west
+west
+rauf
+lampe aus
+ost
+nord
+nord
+west
+west
+nord
+lege parkschein
+lege lampe
+nimm cpc
+nimm floppy
+xyzy
+# two pages end part 1, each waits for a key
+
+
+# part 2: the on-line system
+open line
+3
+cat
+301
+305
+# the message waits for a key
+
+301
+307
+311
+# the message waits for a key
+
+399
+399
+return
+# the line to Prestel breaks down at random (the solution says so); one
+# idle input (not understood here) makes the fixed-seed connection hold
+i
+2
+cefax
+203
+204
+# the message waits for a key
+
+203
+202
+252
+procom
+# the message waits for a key
+
+299
+return
+1
+1
+# the help page waits for a key
+
+2
+110
+visitor
+# the message waits for a key
+
+return
+4
+3
+cat
+301
+joshua
+353
+malibu
+392
+shaolin
+erase
+05

@@ -1,0 +1,408 @@
+# The Energem Enigma (Eighteam / Precision Games), ZX Spectrum.
+# Solution: CASA 173, Solution_7093_Energem_Enigma.txt, walkthrough by
+# Dorothy Millard (C64 version). Played as written; "with X" parts dropped.
+# The win prints the score (94%); points come about 2% per action and the
+# solution doesn't name the missing ones.
+# key press: credits page
+
+inventory
+examine plants
+get plant
+examine plant
+south
+south
+examine tracks
+get key
+south
+examine well
+examine bucket
+get fags
+get handle
+examine handle
+south
+west
+north
+west
+up
+west
+examine things
+get pole
+south
+examine portcullis
+examine notch
+insert handle
+turn handle
+down
+examine chest
+unlock chest
+open chest
+examine chest
+get crystalometer
+examine crystalometer
+examine panel
+up
+turn handle
+get handle
+north
+east
+down
+east
+south
+east
+north
+north
+north
+north
+north
+west
+examine leaves
+get lantern
+examine lantern
+west
+drop pole
+east
+east
+south
+south
+south
+south
+south
+west
+south
+east
+east
+south
+up
+on lantern
+up
+west
+read inscription
+examine altar
+examine statue
+get helmet
+examine helmet
+wear helmet
+plug cable
+east
+south
+dig
+get tin
+examine tin
+south
+north
+north
+down
+down
+north
+lantern off
+east
+drop fags
+east
+examine fire
+get page
+read page
+west
+drop page
+drop key
+drop handle
+examine tracks
+follow tracks
+examine bushes
+examine boat
+west
+west
+west
+north
+east
+north
+get rope
+north
+north
+north
+north
+west
+west
+examine river
+get pole
+vault river
+west
+climb tree
+in
+east
+examine roots
+get tar
+down
+north
+north
+drop rope
+north
+examine boxes
+get magnet
+examine magnet
+south
+south
+south
+up
+west
+out
+down
+east
+change bottle
+vault river
+drop pole
+east
+east
+south
+drop lantern
+south
+south
+south
+south
+west
+south
+east
+east
+east
+get page
+repair boat
+pull boat
+get key
+get fags
+get handle
+in
+north
+north
+north
+north
+west
+drop magnet
+south
+south
+east
+unlock door
+open door
+in
+examine man
+give fags
+examine table
+get boots
+wear boots
+south
+west
+north
+north
+drop key
+north
+east
+east
+examine puddle
+get water
+drop tin
+open trapdoor
+down
+dig sand
+examine witch
+read label
+get witch
+dig sand
+pull lever
+up
+east
+get basket
+examine basket
+west
+west
+west
+west
+up
+north
+north
+set trap
+wait
+wait
+wait
+get mole
+north
+south
+south
+release mole
+drop basket
+go tunnel
+south
+south
+examine weapons
+give chain
+north
+west
+south
+examine toys
+get pipe
+examine pipe
+play pipe
+north
+examine crank
+examine notch
+insert handle
+turn handle
+east
+east
+drop ball
+drop witch
+west
+west
+west
+west
+north
+west
+west
+get pole
+vault river
+west
+climb tree
+change bottle
+in
+east
+down
+north
+north
+examine mattress
+pull visor
+press red
+press black
+lie mattress
+play pipe
+drop pipe
+climb rope
+get red
+south
+south
+up
+west
+out
+down
+east
+vault river
+drop pole
+east
+east
+south
+drop red
+get lantern
+east
+east
+east
+east
+get witch
+get ball
+examine ball
+blow ball
+wait
+north
+in
+examine table
+give sandwich
+up
+examine beds
+examine toolbox
+get screwdriver
+up
+examine cabinet
+open cabinet
+slide visor
+press green
+press black
+examine light
+get green
+on lantern
+put lantern
+down
+down
+out
+blow ball
+south
+drop ball
+west
+west
+west
+west
+drop green
+south
+south
+south
+south
+west
+south
+east
+examine ledge
+examine nest
+get egg
+put paperweight
+slide visor
+push blue
+push black
+examine egg
+get blue
+west
+north
+east
+north
+north
+north
+north
+drop blue
+east
+east
+east
+north
+north
+east
+east
+south
+south
+down
+east
+south
+examine clock
+examine face
+read inscription
+get key
+insert key
+turn clock
+examine recess
+undo screws
+drop screwdriver
+remove face
+examine hole
+get magnet
+remove plate
+drop magnet
+examine hole
+slide visor
+press pink
+press black
+examine jewels
+get pink
+north
+west
+up
+north
+north
+north
+south
+south
+go tunnel
+south
+west
+west
+west
+get red
+get green
+get blue
+south
+south
+change bottle
+south
+down
+push button
+# key press: Press any key to continue (the score follows)
+

@@ -1,0 +1,84 @@
+# Ted Barret: Lager (B. Di Bello, Viking) -- from the solutions in Viking n.8 (games of
+# Viking n.7), OCR of the magazine
+# (games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt)
+# "Premi un tasto per continuare" (title page)
+
+# the password asked before the game starts
+gestapo
+est
+sud
+prendi il coltello
+nord
+ovest
+sud
+esamina il pavimento
+esamina i detriti
+rimuovi i detriti
+entra nella buca
+nord
+nord
+uccidi il soldato
+esamina il soldato
+prendi la divisa
+indossa la divisa
+esamina la torretta
+tira la leva
+prendi il fucile
+sud
+est
+# "Premi un tasto per continuare" (into the moat)
+
+tuffati
+# "Premi un tasto per continuare" (the swim)
+
+infilati per la finestra
+# "Premi un tasto per continuare"
+
+esamina la cucina
+esamina la cucina
+prendi il pepe
+prendi i fiammiferi
+ovest
+esci
+getta il pepe
+ovest
+ovest
+prendi lo specchio
+est
+est
+est
+posa fiammiferi
+est
+sud
+entra nel mezzo
+prendi le pinze
+esci
+prendi la lattina
+nord
+ovest
+versa il carburante
+posa la lattina
+prendi la granata
+incendia il carburante
+ovest
+nord
+est
+esci per la finestra
+# "Premi un tasto per continuare"
+
+tuffati
+# "Premi un tasto per continuare" (the swim)
+
+ovest
+entra nella buca
+sud
+esamina la granata
+tira la spoletta
+lancia la granata
+buttati a terra
+# the solution's (R): redescribe
+guarda
+attraversa lo squarcio
+spara verso il riflettore
+est
+apri un passaggio nella rete

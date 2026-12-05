@@ -1,0 +1,100 @@
+# Dick Ironside: Progetto Atlantide (1987, B. Di Bello / Brainstorm, Viking n.6)
+# From the solution in Viking n.7 (games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt)
+# key press for the title page
+
+# password
+nautilus
+s
+o
+prendi il ramo
+n
+s
+su
+o
+colpisci il soldato
+esamina il soldato
+prendi il coltello
+g
+g
+e
+su
+lancia il coltello
+posa il ramo
+esamina il soldato
+prendi il trasmettitore
+g
+o
+s
+e
+n
+accendi il trasmettitore
+esamina la scogliera
+entra nella apertura
+aspetta
+# key press: the floor moves
+
+esamina il computer
+# key press: the floor moves
+
+prendi la scheda
+spegni il trasmettitore
+aspetta
+aspetta
+# key press: the floor moves
+
+prendi il detonatore
+# key press: the floor moves
+
+n
+o
+esamina il magazzino
+prendi esplosivo
+e
+e
+inserisci la tessera
+entra
+esci
+o
+n
+accendi il trasmettitore
+aspetta
+aspetta
+# two key presses: the floor moves, the scientist works
+
+
+spegni il trasmettitore
+aspetta
+aspetta
+# key press: the floor moves
+
+esci
+s
+o
+o
+o
+entra
+esamina il pavimento
+entra nella botola
+piazza esplosivo
+piazza detonatore
+innesca detonatore
+esci
+esci
+e
+n
+s
+aspetta
+aspetta
+s
+o
+e
+entra nella tenda
+usa la radio
+esci
+o
+n
+s
+e
+su
+# key press for the closing message
+

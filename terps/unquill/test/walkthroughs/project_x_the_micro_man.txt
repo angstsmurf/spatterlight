@@ -1,0 +1,246 @@
+# Project-X: The Micro Man
+# From the CASA solution 930 (Compass Software credit; no author named)
+# key: loading screen
+
+# key: title page
+
+take lighter
+examine car
+climb seat belt
+wind handle
+jump
+south
+south
+climb up
+up
+north
+take button
+south
+down
+down
+south
+east
+north
+east
+examine scarecrow
+pull belt
+look
+examine box
+take string
+west
+south
+south
+west
+sw
+sw
+east
+ne
+east
+se
+take needle
+north
+east
+north
+up
+dig
+in
+light lighter
+east
+east
+south
+east
+take lolly
+west
+north
+ne
+dig
+kill mole
+drop needle
+drop button
+drop lolly
+up
+take twig
+east
+east
+south
+drop string
+drop twig
+in
+take ring
+out
+north
+north
+cut  glass
+drop ring
+in
+in
+take firework
+examine firework
+read label
+east
+east
+light  firework
+take firework
+west
+west
+out
+out
+south
+south
+in
+drop firework
+out
+in
+west
+take thimble
+east
+out
+take string
+take twig
+north
+sw
+wear thimble
+in
+down
+take pin
+up
+out
+tie string
+take hook
+drop thimble
+ne
+north
+west
+north
+examine rocks
+up
+up
+up
+drop twig
+push twig
+cross bridge
+in
+east
+examine blinds
+down
+take paper
+examine paper
+north
+se
+east
+south
+up
+take foil
+take cozy
+south
+climb out
+look
+take pepper
+examine roll
+down
+ne
+west
+nw
+south
+sw
+examine fire
+wear foil
+climb fire
+up
+west
+examine  clock
+look
+take letter
+read letter
+drop letter
+take dongle
+east
+down
+down
+ne
+north
+se
+ne
+up
+throw pepper
+east
+drop cozy
+drop hook
+drop dongle
+drop foil
+north
+take manual
+read manual
+drop manual
+in
+east
+ne
+take blue
+take red
+take magenta
+take green
+examine tray
+empty bottles
+examine tray
+develop  paper
+take photo
+south
+take key
+examine key
+north
+sw
+west
+out
+south
+take  cozy
+take hook
+ne
+north
+climb wire
+look
+west
+push receiver
+wear cozy
+push  buttons
+look
+take card
+east
+down
+south
+sw
+drop cozy
+south
+take magnifying  glass
+examine photo
+use magnifying glass
+drop magnifying glass
+sw
+climb  towel
+east
+jump across
+take mirror
+jump across
+west
+down
+ne
+north
+take  dongle
+se
+examine door
+use mirror
+in
+north
+throw hook
+climb rope
+east
+read monitor
+2528
+examine socket
+insert dongle
+west
+down
+south
+se
+in
+# key: after the radiation
+

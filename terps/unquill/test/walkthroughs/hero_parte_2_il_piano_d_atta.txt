@@ -1,0 +1,67 @@
+# Hero Parte 2: Il Piano d'Attacco (Missione Suicida II, 1986, B.D.B., Epic 3000 n.4)
+# From the solution in Epic 3000 n.5 (games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt)
+# key presses: loading screen, title page
+
+
+lascia il deltaplano
+o
+g
+s
+tuffati
+r
+prendi la pinza
+tuffati
+r
+o
+n
+o
+n
+prendi la torcia
+n
+s
+o
+nasconditi dietro il macigno
+aspetta la notte
+o
+taglia il filo spinato
+passa attraverso il filo spinato
+s
+s
+o
+entra
+accendi la torcia elettrica
+uccidi il soldato
+spoglia il soldato
+prendi la sua divisa
+indossa la divisa
+esci
+spegni la torcia
+e
+n
+n
+e
+s
+s
+entra nella tenda
+esamina la tenda
+guarda
+usa la radio
+# the printed solution lost the password: the allies answer to CODICE VERDE
+esamina la mappa
+codice verde
+alza la radio
+guarda
+prendi i fogli
+esamina i fogli
+esci
+n
+n
+o
+attraversa il filo spinato
+e
+s
+e
+e
+su
+# key press for the closing message
+

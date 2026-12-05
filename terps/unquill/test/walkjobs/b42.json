@@ -1,0 +1,211 @@
+[
+ {
+  "id": 435,
+  "slug": "proteus",
+  "title": "Proteus (G)",
+  "alts": [
+   "Proteus (G)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/3285_Proteus/Solution_11746_Proteus.txt",
+   "games/solutions/casa/3285_Proteus/Solution_27282_J-_-K_-_SIN-Loesung-007_-_Proteus.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Proteus _G_/Proteus (G).cdt",
+   "cpcquill/cpc_tapes/Proteus-Das_Hacker-Adventure _GER_/Proteus__GERMAN__Side_A-Amstrad.cdt"
+  ]
+ },
+ {
+  "id": 485,
+  "slug": "seabase_delta",
+  "title": "Seabase Delta",
+  "alts": [
+   "Seabase Delta",
+   "Subsunk II - Seabase Delta (1985)(Firebird Software)"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/468_Seabase_Delta/Solution_656_Seabase_Delta.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Seabase Delta _E_/Seabase Delta (E).cdt",
+   "cpcquill/cpc_tapes/Compilation-Action_Pack _UK_/Compilation-Action_Pack__ENGLISH__Side_B.cdt",
+   "cpcquill/cpc_tapes/Seabase_Delta _UK_/Seabase_Delta__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Subsunk II - Seabase Delta _1985__Firebird Software_/Subsunk II - Seabase Delta (1985)(Firebird Software).dsk",
+   "firebird/SEABASE.TAP",
+   "firebird/Seabase Delta - Alternate #2.tzx",
+   "firebird/Seabase Delta - Alternate.tzx",
+   "firebird/Seabase Delta.tzx"
+  ]
+ },
+ {
+  "id": 489,
+  "slug": "secrets_of_ur_the",
+  "title": "Secrets of Ur, The (19xx)(Bill Clews)",
+  "alts": [
+   "Robot-PD 16104 (19xx)(Robot-PD)(Disk 1 of 2)",
+   "Secrets of Ur, The (19xx)(Bill Clews)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1305_Secrets_of_Ur_The/Solution_1775_Secrets_of_Ur.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/The_Secrets_of_Ur _UK_/The_Secrets_of_Ur__ENGLISH.cdt",
+   "cpcquill/tosec2012/Robot-PD 16104 _19xx__Robot-PD__Disk 1 of 2_/Robot-PD 16104 (19xx)(Robot-PD)(Disk 1 of 2).dsk",
+   "cpcquill/tosec_dsk/Secrets of Ur, The _19xx__Bill Clews_/Secrets of Ur, The (19xx)(Bill Clews).dsk"
+  ]
+ },
+ {
+  "id": 260,
+  "slug": "hollow",
+  "title": "The Hollow",
+  "alts": [
+   "The Hollow"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/260_Hollow_The/Solution_358_Hollow.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/The_Hollow _UK_/The_Hollow__ENGLISH__Side_A-Graphics_version.cdt",
+   "cpcquill/cpc_tapes/The_Hollow _UK_/The_Hollow__ENGLISH__Side_B-Text_version.cdt",
+   "gilsoft/HOLLOW.Z80",
+   "gilsoft/The Hollow - Graphic Version - Alternate.tzx",
+   "gilsoft/The Hollow - Graphic Version.tzx",
+   "gilsoft/The Hollow - Text Version - Alternate.tzx",
+   "gilsoft/The Hollow - Text Version.tzx"
+  ]
+ },
+ {
+  "id": 139,
+  "slug": "dick_ironside_atacco_al_bunk",
+  "title": "Dick Ironside: Atacco al Bunker",
+  "alts": [
+   "Dick Ironside: Atacco al Bunker"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking03_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking03.pdf/page/n16/mode/1up",
+    "Viking n.3, 'Soluzioni dei giochi pubblicati su Viking n.2'; OCR: https://archive.org/download/Viking-Adventures/Viking03_djvu.txt"
+   ]
+  ],
+  "files": [
+   "zxdb/0027106 Dick Ironside_ Atacco al Bunker/DickIronside-AtaccoAlBunker.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.3, 'Soluzioni dei giochi pubblicati su Viking n.2'; OCR: https://archive.org/download/Viking-Adventures/Viking03_djvu.txt. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 201,
+  "slug": "fantasy_parte_2_la_valle_mys",
+  "title": "Fantasy Parte 2: La Valle Mysteriosa",
+  "alts": [
+   "Fantasy Parte 2: La Valle Mysteriosa"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-5.pdf/page/n22/mode/1up",
+    "Epic 3000 n.5, 'FANTASY (La Rosa Scarlatta (II))'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027361 Fantasy Parte 2_ La Valle Mysteriosa/Fantasy2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.5, 'FANTASY (La Rosa Scarlatta (II))'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 301,
+  "slug": "kenneth_johnson_wild_west",
+  "title": "Kenneth Johnson: Wild West",
+  "alts": [
+   "Kenneth Johnson: Wild West"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer08.pdf/page/n9/mode/1up",
+    "Explorer n.8, C64 version solution"
+   ]
+  ],
+  "files": [
+   "zxdb/0027370 Kenneth Johnson_ Wild West/WildWest.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.8, C64 version solution. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 389,
+  "slug": "mythos",
+  "title": "Mythos",
+  "alts": [
+   "Mythos"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-6_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-6.pdf/page/n22/mode/1up",
+    "Epic 3000 n.6, solutions of issue 5 (also C64/MSX reprint in Explorer n.6)"
+   ]
+  ],
+  "files": [
+   "zxdb/0027363 Mythos/Mythos.tzx",
+   "zxdb/0027363 Mythos/Mythos.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.6, solutions of issue 5 (also C64/MSX reprint in Explorer n.6). The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 532,
+  "slug": "ted_barret_lager",
+  "title": "Ted Barret: Lager",
+  "alts": [
+   "Ted Barret: Lager"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking08.pdf/page/n5/mode/1up",
+    "Viking n.8, solutions of Viking n.7"
+   ]
+  ],
+  "files": [
+   "zxdb/0027167 Ted Barret_ Lager/Lager.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.8, solutions of Viking n.7. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

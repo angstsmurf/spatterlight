@@ -1,0 +1,87 @@
+# Bored of the Rings, part 2: the Delta 4 release (title "Designed by
+# Fergus McNeill ... Dedicated to : you know who")
+# From games/solutions/casa/56_Bored_of_the_Rings/Solution_72_Bored_of_the_Rings.txt
+# (CASA solution 72, Andrew Schultz; written for the C64 version)
+# The same commands as bored_of_the_rings.2.txt; this release has no
+# key-waiting ogres in the maze, so the key presses (empty lines) fall
+# elsewhere.  Departures as in bored_of_the_rings.2.txt.
+
+east
+east
+get battery
+west
+insert battery
+get coin
+south
+give coin
+get map
+read map
+move mat
+get key
+open door
+west
+get rifle
+east
+east
+east
+north
+east
+east
+south
+west
+south
+east
+take poster
+west
+west
+south
+west
+drop poster
+north
+west
+
+
+wait
+push red button
+wait
+push red button
+score
+south
+south
+west
+take rope
+east
+east
+plant beans
+east
+south
+south
+east
+inflate raft
+wait
+wait
+wait
+wait
+
+
+shoot nazal
+inflate raft
+wait
+wait
+wait
+wait
+wait
+wait
+
+get coin
+west
+up
+up
+insert coin
+down
+down
+
+east
+
+inflate raft
+score

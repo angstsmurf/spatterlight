@@ -1,0 +1,124 @@
+# Seven Lost Gnomes (CPC)
+# From CASA solution 1430 by Doreen Bardon (games/solutions/casa/1054_Seven_Lost_Gnomes/Solution_1430_Seven_Lost_Gnomes.txt)
+# key press for the title page
+
+north
+north
+east
+north
+east
+examine umbrella
+get fishing gnome
+west
+south
+east
+examine leaves
+get musical gnome
+west
+west
+south
+east
+east
+east
+north
+examine chair
+get reading gnome
+south
+west
+west
+west
+west
+north
+get gardening gnome
+down
+talk to sid
+east
+south
+south
+west
+south
+south
+west
+get sleeping gnome
+talk to shopkeeper
+east
+east
+talk to butcher
+west
+north
+north
+north
+east
+north
+west
+give gobstopper
+# key press
+
+get woodcutter gnome
+south
+east
+east
+south
+south
+east
+east
+south
+give bone
+south
+torch on
+east
+east
+north
+get golfing gnome
+south
+west
+west
+# key press after leaving the tunnel
+
+north
+north
+west
+south
+drop golfing gnome
+north
+west
+north
+east
+drop gardening gnome
+east
+drop woodcutter gnome
+west
+west
+west
+west
+drop musical gnome
+east
+south
+south
+west
+drop fishing gnome
+east
+east
+drop sleeping gnome
+west
+south
+south
+drop reading gnome
+north
+north
+north
+west
+west
+talk to dan
+# two key presses
+
+
+east
+east
+east
+north
+north
+west
+west
+west
+talk to policeman

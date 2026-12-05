@@ -1,0 +1,377 @@
+# The Very Big Cave Adventure (St. Brides / CRL, 1986), part 2 (Caves II),
+# Spectrum release. Starts from the position part 1 saved. Route from the
+# CPC script, adapted: the kit is in the alcove west of the pit path, and
+# the pirate's chest goes back by the plant and the giant room instead of
+# through the random Mattress exits. Empty lines are key presses.
+
+west
+west
+west
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+
+
+
+
+west
+examine curtains
+examine panels
+examine curtains
+examine panels
+examine curtains
+examine panels
+examine curtains
+examine panels
+examine curtains
+examine table
+examine table
+examine table
+examine table
+drop keys
+wear belt
+get glove
+wear glove
+dial file
+
+get file
+file chain
+drop file
+get table
+get key
+open little
+drop key
+drink from decanter
+get decanter
+in little
+
+i
+
+examine rabbit
+
+get rabbit
+
+north
+
+north
+
+
+
+
+
+west
+down
+west
+i
+i
+i
+i
+north
+north
+# MUD and BRAN are the magic words: the dead end, the fence's wellie
+# house and the green chamber
+say mud
+drop table
+drop decanter
+score
+say mud
+south
+se
+se
+examine wall
+get piece
+ne
+east
+east
+east
+drop piece
+east
+
+examine gravel
+get diamond
+west
+west
+west
+west
+west
+west
+down
+get water
+up
+west
+down
+water plant
+up
+east
+down
+get water
+up
+west
+down
+water plant
+dial paraquat
+
+up
+east
+down
+get water
+up
+west
+down
+climb plant
+west
+get record
+north
+dial sledgehammer
+
+water sledgehammer
+drop bottle
+get sledgehammer
+smash door
+smash door
+drop sledgehammer
+north
+get eggs
+west
+down
+north
+say mud
+drop diamond
+drop eggs
+score
+say mud
+south
+sw
+up
+give record
+south
+fee fie
+up
+wave rod
+north
+ne
+east
+se
+get jemmy
+north
+ne
+north
+
+dial bicarbonate
+
+
+
+get snuff
+south
+south
+west
+west
+south
+south
+down
+se
+se
+ne
+east
+north
+jemmy clam
+get pearl
+down
+# the pirate takes the food; his chest kills the wombat that guards
+# the golden chain
+give food
+get chest
+up
+south
+west
+west
+west
+west
+down
+climb plant
+west
+north
+north
+west
+down
+sw
+up
+north
+ne
+east
+se
+south
+south
+open chest
+drop chest
+drop jemmy
+get chain
+north
+north
+north
+west
+west
+south
+south
+down
+north
+say mud
+drop pearl
+drop snuff
+drop chain
+score
+drop rod
+say mud
+south
+se
+get vase
+north
+west
+# the varnish kit, for the stripped-pine dresser
+get kit
+ne
+south
+west
+north
+say mud
+drop vase
+drop kit
+score
+say mud
+south
+se
+north
+west
+drop all
+east
+get emerald
+say bran
+say mud
+drop emerald
+score
+say mud
+say bran
+west
+get lamp
+ne
+south
+west
+north
+say bran
+ne
+
+drop lamp
+# the platinum brick only fits the tight tunnel on its own
+get brick
+west
+drop brick
+east
+get lamp
+say bran
+south
+se
+north
+west
+get brick
+ne
+south
+west
+north
+say mud
+drop brick
+score
+say mud
+south
+sw
+up
+north
+ne
+east
+ne
+east
+drop lamp
+# the dresser fills your hands: shuttle it and the lamp back
+get dresser
+west
+drop dresser
+east
+get lamp
+west
+drop lamp
+get dresser
+south
+drop dresser
+ne
+get lamp
+south
+drop lamp
+get dresser
+west
+drop dresser
+east
+get lamp
+west
+drop lamp
+get dresser
+west
+drop dresser
+ne
+get lamp
+west
+drop lamp
+get dresser
+south
+drop dresser
+north
+get lamp
+south
+drop lamp
+get dresser
+south
+drop dresser
+up
+get lamp
+south
+drop lamp
+get dresser
+down
+drop dresser
+sw
+get lamp
+down
+drop lamp
+get dresser
+north
+drop dresser
+south
+get lamp
+north
+drop lamp
+get dresser
+say mud
+drop dresser
+# the varnished Victorian dresser is the last £1,000
+varnish dresser
+# the ending: the policeman, the fence and the final score
+
+
+
+
+
+
+
+

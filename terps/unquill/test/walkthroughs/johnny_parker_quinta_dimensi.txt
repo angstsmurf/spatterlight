@@ -1,0 +1,96 @@
+# Johnny Parker: Quinta Dimensione (Viking n.9, Brainstorm Enterprise)
+# From the solution in Viking n.10 ('Soluzioni dei giochi pubblicati nel n.9'),
+# archive.org Viking-Adventures Viking10 OCR, scan page n5.
+# key: title page
+
+# password from the magazine
+avventura
+leggi il libro
+# key after each journey through the book
+
+leggi il libro
+
+leggi il libro
+
+scendi nella voragine
+entra fenditura
+assaggia i funghi
+leggi il libro
+
+leggi il libro
+
+entra
+sud
+nord
+prendi rete
+leggi il libro
+
+ovest
+esamina torrente
+prendi pesce
+posa rete
+leggi il libro
+
+leggi il libro
+
+scendi nella voragine
+entra fenditura
+getta il pesce al gatto
+prendi il gatto
+# the solution reads the book five times here; four reach the library (page 18)
+leggi il libro
+
+leggi il libro
+
+leggi il libro
+
+leggi il libro
+
+est
+libera il gatto
+segui il gatto
+prendi la zampa
+esci
+sud
+esamina scaffali
+leggi bibbia
+prendi bibbia
+prendi foglietto
+sud
+ovest
+# the solution has ENTRA CELLA twice; once is enough, then the monk kills at once
+entra cella
+leggi bibbia
+posa bibbia
+prendi pergamene
+leggi il libro
+
+leggi il libro
+
+regala zampa
+prendi sigaro
+leggi il libro
+
+leggi il libro
+
+ovest
+nord
+leggi il foglietto
+posa foglietto
+prendi spada
+leggi il libro
+
+leggi il libro
+
+leggi il libro
+
+leggi il libro
+
+entra labirinto
+ovest
+brucia ragnatela
+ovest
+uccidi minotauro
+
+# key: after the ending
+

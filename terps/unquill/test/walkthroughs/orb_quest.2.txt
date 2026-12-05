@@ -1,0 +1,125 @@
+# Orb Quest (Paul and Timothy Stitt), CPC tape part 2
+# Solution: CASA 1019, Solution 1384, by Terri Sheehan (Spectrum 128K)
+# the CPC part 2 runs in a different order from the solution: the chasm comes first
+# key presses before the password
+
+
+
+# the password from part 1
+tamendar
+# three key presses
+
+
+
+get backpack
+open backpack
+# key press
+
+east
+down
+# key press
+
+east
+examine rock
+make lasso
+# key press
+
+throw lasso
+# key press
+
+pull lasso
+# key press
+
+tie end to rock
+# key press
+
+cross chasm
+# key press
+
+read writing
+say close
+# key press
+
+north
+east
+south
+examine door
+turn handle
+# key press
+
+south
+# key press
+
+examine armour
+examine wall
+# key press
+
+examine handle
+turn handle
+# key press
+
+slide down
+# key press
+
+examine creature
+swim west
+# key press
+
+enter tunnel
+# key press
+
+swim east
+feel wall
+examine hole
+swim in hole
+# key press
+
+examine platform
+swim to platform
+# key presses
+
+
+south
+# key press
+
+say hello to dwarf
+# key press
+
+take sword
+# key press
+
+kill troll
+fake fall
+# key press
+
+kill troll
+# key presses
+
+
+examine barbarian
+hit neck
+# key presses
+
+
+examine lizard
+take mace
+hammer forehead
+# key press
+
+hammer belly
+# key press
+
+hammer neck
+# key press
+
+hammer forehead
+# key presses
+
+
+take ring
+examine ring
+# key press
+
+wear ring
+# key press
+

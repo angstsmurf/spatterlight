@@ -1,0 +1,85 @@
+# Terry Jones: Montezuma (Brainstorm Enterprise, 1987, Viking n.6)
+# from the solution in Viking n.7, "Soluzioni dei giochi pubblicati su
+# VIKING N.6": games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt
+# (the OCR's G means GIU; the bracketed EXAMINE steps and (R) are typed too)
+# key press: title page
+
+# password (PAROLA D'ORDINE), the bracketed word at the head of the solution
+cortez
+est
+prendi il sasso
+giu
+giu
+tuffati
+# key press
+
+nord
+ovest
+posa il sasso
+prendi il ramo
+ovest
+nord
+esamina gli alberi
+ovest
+esamina il simbolo
+prendi il simbolo
+est
+est
+r
+prendi la pietra focaia
+ovest
+sud
+sud
+est
+prendi lo straccio
+bagna lo straccio
+ovest
+ovest
+nord
+brucia il ramo
+brucia lo straccio
+prendi alveare
+rompi alveare
+mangia il miele
+posa il teschio
+sud
+esamina la statua
+ruota la testa della statua
+ovest
+esamina i cespugli
+spegni la torcia
+sposta la botola
+est
+sud
+prendi il sasso
+nord
+trattieni il respiro
+# key press
+
+# key press
+
+accendi la torcia
+su
+sali sul piedistallo
+# key press
+
+posa il sasso
+prendi il pugnale
+scendi
+esci
+esci
+est
+sud
+nord
+afferra i cespugli
+# key press
+
+entra nella grotta
+sud
+sud
+ovest
+esamina la porta
+infila il pugnale nella fessura
+entra
+# key press: closing message
+

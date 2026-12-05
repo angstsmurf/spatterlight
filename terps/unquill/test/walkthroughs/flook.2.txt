@@ -1,0 +1,227 @@
+# Flook, part 2 (David Oya 1986, Amstrad CPC tape, second part on the tape)
+# From games/solutions/casa/4908_Flook/Solution_8409_Flook.txt
+# (CASA solution 8409, walkthrough by Dorothy Millard, Amstrad version)
+# Empty lines are key presses (title page and ">HIT A KEY<" pauses).
+# Departures from the solution:
+# - WAIT is repeated until the blue frog appears, until the pixie unlocks
+#   the cage and until Joyce tastes her elixir;
+# - one LOOK after GET FROG and no EXAMINE GRAVE, so that the marsh orc does
+#   not cut Flook's head off in the Dead Marshes (random);
+# - GIVE CHICKEN each time the Chicken Inspector appears.
+# The game shows no score.
+
+inventory
+north
+east
+read message
+read signpost
+east
+south
+up
+
+get boomerang
+examine boomerang
+down
+north
+west
+north
+north
+give rat
+north
+enter shed
+get bucket
+get shovel
+get paint
+get brush
+leave shed
+enter shop
+buy salt
+buy bait
+get bait
+buy net
+get net
+leave shop
+south
+drop bucket
+milk bull
+get bucket
+south
+drop bucket
+drop net
+drop paint
+drop brush
+south
+west
+west
+east
+east
+wait
+drop bait
+wait
+
+get frog
+look
+north
+north
+dig
+
+get skull
+north
+north
+east
+west
+enter inn
+get mug
+drink brew
+drop mug
+get bottle
+leave inn
+north
+blow fire
+get paper
+get tape
+make plane
+throw boomerang
+
+down
+north
+west
+north
+east
+kneel
+drop frog
+get key
+stand
+west
+south
+west
+west
+east
+east
+north
+north
+north
+north
+east
+west
+north
+north
+east
+open gate
+enter gate
+drop skull
+say help
+east
+up
+down
+east
+
+get brush
+get paint
+get net
+get ladder
+south
+east
+east
+drop ladder
+up
+get herring
+down
+paint herring
+drop net
+drop paint
+drop brush
+get ladder
+west
+west
+north
+get bucket
+drop ladder
+up
+down
+west
+
+west
+leave garden
+west
+north
+say gnomes
+get chicken
+north
+drop chicken
+get chicken
+north
+north
+east
+east
+insert herring
+enter door
+get springs
+get key
+leave garage
+west
+west
+give chicken
+west
+north
+key plane
+throw plane
+south
+enter door
+examine case
+examine jaw
+examine tooth
+get seed
+give chicken
+leave
+east
+say norigabrondi
+get board
+north
+give bucket
+north
+drop springs
+drop board
+jump
+
+wait
+wait
+wait
+wait
+wait
+leave
+south
+enter
+east
+plant seed
+get grapes
+squeeze grapes
+plant bottle
+get bottle
+west
+leave house
+north
+north
+give bottle
+north
+get hat
+wear hat
+north
+read sign
+west
+enter hovel
+wait
+wait
+wait
+wait
+get wok
+leave house
+east
+east
+east
+south
+open cabinet
+get bottle
+north
+sip poison
+east

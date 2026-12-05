@@ -1,0 +1,304 @@
+# The Very Big Cave Adventure (St. Brides / CRL, 1986), part 1 (Caves I),
+# Amstrad CPC release. Derived from the Spectrum script and the game's own
+# tables: on the CPC the keys, lamp, bottle and food are in the wellie-house.
+# Ends with all part 1 treasures sold: £131,000, magic word SUGAR.
+
+west
+north
+south
+wait
+say no
+get penny
+north
+examine door
+insert penny
+east
+get wellies
+wear wellies
+get keys
+get bomb
+get lamp
+get bottle
+get food
+examine spring
+get water
+south
+throw bomb
+south
+south
+unlock grate
+down
+light lamp
+west
+get cage
+west
+drop lamp
+drop keys
+drop bottle
+drop food
+read word
+say sugar
+drop cage
+get log
+say sugar
+up
+drop log
+east
+get lamp
+up
+drop lamp
+get log
+west
+drop log
+east
+get lamp
+west
+drop lamp
+get log
+west
+drop log
+east
+get lamp
+west
+drop lamp
+get log
+down
+drop log
+up
+get lamp
+down
+drop lamp
+get log
+west
+drop log
+east
+get lamp
+west
+east
+south
+get can
+north
+down
+open can
+drop can
+west
+open cupboard
+get red key
+north
+get table
+south
+east
+north
+get silver bars
+south
+get can
+up
+up
+east
+examine pillar
+unlock pillar
+drop red key
+drop can
+east
+east
+say sugar
+drop silver bars
+drop table
+say sugar
+get food
+get bottle
+get keys
+get rod
+up
+get zx81
+west
+drop rod
+drop zx81
+drop food
+west
+down
+west
+west
+west
+west
+down
+south
+south
+south
+enter car
+push button
+
+
+
+east
+south
+examine bubbles
+get canister
+north
+west
+north
+in
+west
+examine desk
+open box
+get pellet
+east
+out
+south
+west
+south
+in
+wait
+
+open valve
+
+drop canister
+west
+north
+north
+examine wall
+up
+switch on searchlight
+down
+south
+south
+in
+get nail file
+out
+south
+east
+in
+get tiara
+out
+north
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+north
+north
+west
+wait
+wait
+wait
+wait
+wait
+wait
+drop keys
+get packet
+examine packet
+drop pellet
+water pellet
+look
+get goblet
+east
+up
+east
+east
+east
+east
+up
+east
+east
+east
+say sugar
+drop tiara
+drop nail file
+drop goblet
+drop paintings
+say sugar
+up
+west
+west
+down
+west
+west
+west
+west
+down
+west
+get keys
+east
+south
+south
+get utility belt
+north
+north
+up
+east
+east
+east
+east
+east
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+fire
+examine characters
+open airlock
+get moon crystal
+west
+up
+east
+east
+east
+say sugar
+drop moon crystal
+say sugar
+up
+west
+drop packet
+get rod
+get food
+down
+down

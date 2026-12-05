@@ -1,0 +1,93 @@
+# Clive Sullivan: Libertador (Viking / Brainstorm Enterprise, 1987)
+# From games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt
+# (Viking n.8, "Soluzioni dei giochi pubblicati su Viking n.7", OCR of the
+# magazine; no author named). Italian commands. Optional (bracketed) steps kept.
+# key: title page "Premi un tasto per continuare"
+
+# the password from the magazine
+guerriglia
+aspetta
+esamina il foglietto
+infilati sotto il letto
+chiama la guardia
+esci da sotto il letto
+esamina la guardia
+prendi la divisa
+indossa la divisa
+esamina la finestra
+tira via la sbarra
+prendi il fucile
+esci
+est
+est
+nord
+spara contro gli ufficiali
+posa il fucile
+nord
+togliti la divisa
+ovest
+esamina la sala
+prendi il candelotto
+esamina il candelotto
+prendi la pistola
+esci
+est
+entra nella locomotiva
+posa la pistola
+posa il candelotto
+prendi la vanga
+esci
+ovest
+nord
+prendi il sacco
+esci
+est
+est
+prendi del carbone
+ovest
+tingiti il viso
+esamina il vagone
+rompi il lucchetto
+entra nel vagone
+apri la cassa
+posa vanga
+prendi esplosivo
+esamina esplosivo
+esci
+sali sulla locomotiva
+indossa la divisa
+prendi il candelotto
+posa il sacco
+posa la sbarra
+prendi la pistola
+esamina apertura
+metti in moto la locomotiva
+riempi la caldaia
+fai partire la locomotiva
+salta fuori
+# key: "Press a key..."
+
+togli la divisa
+est
+offri la divisa al contadino
+prendi il vestito
+mettiti il vestito
+sud
+aspetta
+fai autostop
+# key: "Press a key..."
+
+salta fuori
+# key: "Press a key..."
+
+sud
+posa esplosivo
+posa dinamite
+spara miccia
+nord
+sud
+ovest
+sali sulla jeep
+sud
+# key: after the win, to see the turn count
+

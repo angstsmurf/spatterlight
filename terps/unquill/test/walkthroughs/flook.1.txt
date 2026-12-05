@@ -1,0 +1,284 @@
+# Flook, part 1 (David Oya 1986, Amstrad CPC tape)
+# From games/solutions/casa/4908_Flook/Solution_8409_Flook.txt
+# (CASA solution 8409, walkthrough by Dorothy Millard, Amstrad version)
+# Empty lines are key presses ("Tap me (gently please) for more").
+# Departures from the solution:
+# - five WAITs in the teleport room before Quirk appears with the bottle;
+# - the transport cafe is only seen at random on the long road, so NORTH
+#   is repeated until "You see a transport cafe to the east";
+# - GET SANDWICH does not take Flook back to the barn here: PUT DOLL IN BOX
+#   does;
+# - the emerald is dropped in the waiting room with the chalk, coin and cat
+#   (the plank in the dark takes everything else), so that GET EMERALD there
+#   works later.
+
+examine computer
+play game
+examine bug
+climb bug
+
+east
+jump
+
+examine roses
+get mouse
+north
+north
+north
+north
+
+west
+west
+examine geranium
+drop mouse
+north
+examine bench
+get toolbox
+open toolbox
+get carrot
+examine carrot
+south
+east
+east
+north
+examine door
+knock
+knock
+knock
+talk man
+knock
+knock door
+push door
+enter
+north
+east
+wait
+wait
+wait
+wait
+wait
+get bottle
+examine bottle
+poison carrot
+drop bottle
+west
+south
+examine clock
+get clock
+get cuckoo
+south
+south
+east
+say ooar
+east
+north
+examine rabbit
+feed rabbit
+east
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+north
+east
+east
+open cupboard
+get bug
+north
+east
+east
+north
+drop cuckoo
+get doll
+put bug in box
+
+south
+get wallet
+get sandwich
+put doll in box
+
+drop wallet
+drop doll
+drop bug
+drop box
+south
+south
+down
+drop sandwich
+get cat
+get rat
+kill rat
+
+read paper
+
+inventory
+live
+
+east
+east
+north
+east
+east
+east
+north
+east
+east
+north
+get cuckoo
+get cat
+get wallet
+open wallet
+get coin
+drop wallet
+south
+east
+east
+sit
+
+read sign
+wait
+wait
+wait
+south
+give cuckoo
+south
+get candle
+get vial
+north
+east
+east
+east
+break crystal
+throw vial
+get emerald
+west
+west
+west
+north
+drop chalk
+drop coin
+drop cat
+drop emerald
+south
+west
+drop candle
+
+get pillow
+open pillow
+get coin
+examine door
+insert coin
+leave
+
+get candle
+east
+south
+west
+south
+blow out candle
+follow arrow
+
+get candle
+light candle
+west
+get chalk
+get emerald
+get coin
+get cat
+wait
+wait
+wait
+north
+north
+insert coin
+push button
+get lemon
+south
+east
+examine door
+insert lemon
+east
+write ripoff
+
+buy beard
+south
+south
+north
+east
+east
+write salivation
+
+down
+drop cat
+south
+kneel
+drop beard
+get ticket
+stand up
+north
+north
+north
+
+read paper
+
+live
+
+east
+east
+north
+east
+north
+north
+east
+east
+north
+east
+east
+north
+get ticket
+get chalk
+get candle
+south
+east
+east
+sit
+
+wait
+wait
+wait
+south
+west
+south
+west
+south
+blow out candle
+follow arrow
+
+get candle
+light candle
+get chalk
+get ticket
+south
+insert ticket
+north
+west
+wait
+wait
+wait
+north
+east
+east
+write salivation
+
+down
+north
+insert key
+turn key
+north

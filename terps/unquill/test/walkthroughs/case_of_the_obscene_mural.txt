@@ -1,0 +1,174 @@
+# The Case of the Obscene Mural (Encief Routines)
+# From games/solutions/casa/367_Case_of_the_Obscene_Mural_The/Solution_510_Case_of_the_Obscene_Mural.txt
+# (CASA solution 510, Spectrum, by E. Yoong); checked against Solution_2095 (Terri Sheehan)
+# key: loading screen
+
+east
+examine mural
+west
+north
+north
+get coat
+south
+read biggles
+read biggles
+read biggles
+read biggles
+# key: "Press a key..." (the bookcase swings open)
+
+read sign
+stand on plate
+# key: "Press a key..." (teleport)
+
+examine coat
+get scissors
+up
+west
+north
+read times
+coupon out
+look
+get coupon
+drop scissors
+north
+get paper
+read paper
+south
+out
+east
+reach in
+knock catch
+west
+north
+north
+east
+east
+post coupon
+look
+get watch
+west
+west
+north
+down
+stand on plate
+# key: "Press a key..." (teleport)
+
+west
+give watch
+south
+down
+get mothballs
+drop mothballs
+get glue
+glue paper
+up
+west
+ask gnome
+in bucket
+# key: "Press a key..."
+
+examine vine
+up
+up
+enter hut
+out
+down
+down
+in bucket
+# key: "Press a key..."
+
+east
+south
+east
+east
+in
+# key: "Press a key..."
+
+get envelope
+# wait until the Posty takes you away in his sack
+wait
+wait
+wait
+# key: "Press a key..."
+
+east
+north
+north
+north
+north
+examine oak tree
+pull branch
+# key: "Press a key..."
+
+up
+in
+# key: "Press a key..."
+
+drop coat
+look
+examine cage
+look
+get coin
+out
+down
+out
+# key: "Press a key..."
+
+south
+south
+south
+south
+east
+read sign
+knock window
+give coins
+east
+# key: "Press a key..."
+
+get wetsuit
+west
+west
+north
+north
+wear wetsuit
+swim
+# key: "Press a key..."
+
+swim
+drop wetsuit
+south
+south
+east
+east
+# key: "Press a key..."
+
+board train
+# key: "Press a key..."
+
+in
+# key: "Press a key..."
+
+read card
+get glasses
+examine glasses
+out
+board train
+# key: "Press a key..."
+
+west
+west
+west
+examine gate
+read sign
+wear glasses
+read sign
+watch gate
+# key: "Press a key..."
+
+post envelope
+out
+# key: "Press a key..." (Crimpkin flies you back to the mural)
+
+examine mural
+use paint brush
+clothe elvens

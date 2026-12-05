@@ -1,0 +1,105 @@
+# Argon: L'Orrore di Providence (Viking/Brainstorm 1987), ZX Spectrum, Italian.
+# Solution: Viking n.11 (solutions of Viking n.10), archive.org Viking-Adventures
+# Viking11 djvu OCR. No CASA id; author not named in the OCR.
+# Departures: articles and "nella serratura"/"nello specchio"/"al chiodo"/
+# "verso il mostro" dropped (VERB NOUN parser); the shout is POMBA GIRA (the
+# phrase that appears on the wall), not the OCR's POMPA GIRA; SFREGA CUBO x4.
+# The game has no score; it prints the number of moves.
+# key press: title page
+
+impossibile
+esamina salone
+prendi sedia
+est
+esamina caminetto
+sali sedia
+prendi quadro
+scendi
+posa quadro
+est
+esamina scrivania
+prendi foglio
+est
+esamina cucina
+prendi coltello
+ovest
+sud
+prendi flauto
+nord
+ovest
+ovest
+sud
+est
+esamina vasca
+esamina giacca
+prendi chiave
+esci
+nord
+est
+rifletti foglio
+tocca nebbia
+# key press: Premi un tasto
+
+esamina parete
+infila chiave
+# key press: Premi un tasto
+
+posa chiave
+prendi gessetto
+ovest
+suona flauto
+uccidi serpente
+guarda
+prendi cubo
+est
+est
+esamina muro
+rompi flauto
+infila gemma
+posa flauto
+est
+su
+est
+esamina tempio
+bevi acqua
+est
+prega
+guarda
+prendi elmo
+indossa elmo
+giu
+ovest
+su
+ovest
+salta giu
+# key press: Premi un tasto
+
+ovest
+sfrega cubo
+sfrega cubo
+sfrega cubo
+sfrega cubo
+esamina muro
+sud
+est
+lancia cubo
+squarcia mostro
+guarda
+prendi oggetto
+est
+sud
+est
+esamina casa
+esamina porta
+appendi oggetto
+grida pomba gira
+entra
+prendi scudo
+esci
+ovest
+esamina segni
+completa disegni
+# key press: Premi un tasto
+
+ovest
+leggi frase

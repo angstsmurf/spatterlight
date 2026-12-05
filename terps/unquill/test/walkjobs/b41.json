@@ -1,0 +1,215 @@
+[
+ {
+  "id": 153,
+  "slug": "doomlords",
+  "title": "Doomlords (1988)(Simon Avery)",
+  "alts": [
+   "Doomlords (1988)(Simon Avery)",
+   "Robot-PD 16101 (19xx)(Robot-PD)(Disk 1 of 2)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/149_Doomlords/Solution_198_Doomlords.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec2012/Robot-PD 16101 _19xx__Robot-PD__Disk 1 of 2_/Robot-PD 16101 (19xx)(Robot-PD)(Disk 1 of 2).dsk",
+   "cpcquill/tosec2012/Robot-PD 16101 _19xx__Robot-PD__Disk 2 of 2_/Robot-PD 16101 (19xx)(Robot-PD)(Disk 2 of 2).dsk",
+   "cpcquill/tosec_dsk/Doomlords _1988__Simon Avery_/Doomlords (1988)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 275,
+  "slug": "island_of_chaos",
+  "title": "Island of Chaos",
+  "alts": [
+   "Island of Chaos"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/830_Island_of_Chaos/Solution_1143_Island_of_Chaos.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Island of Chaos _1990__The Guild__GB_/Island of Chaos (1990)(The Guild)(GB).dsk",
+   "guild/Island Of Chaos.tzx"
+  ]
+ },
+ {
+  "id": 464,
+  "slug": "robin_of_sherlock",
+  "title": "Robin of Sherlock",
+  "alts": [
+   "Robin of Sherlock"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/450_Robin_of_Sherlock/Solution_10686_Robin_of_Sherlock"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Fergus M/ROBIN1.SNA",
+   "48K/Fergus M/ROBIN2.SNA",
+   "48K/Fergus M/ROBIN3.SNA",
+   "cpcquill/cdt_collection/Robin of Sherlock _E_ - Side A/Robin of Sherlock (E) - Side A.cdt",
+   "cpcquill/cdt_collection/Robin of Sherlock _E_ - Side B/Robin of Sherlock (E) - Side B.cdt",
+   "zx/Robin of Sherlock Disk 1.z80",
+   "zx/Robin of Sherlock Disk 2.z80",
+   "zx/Robin of Sherlock Disk 3.z80"
+  ]
+ },
+ {
+  "id": 70,
+  "slug": "case_of_the_obscene_mural",
+  "title": "The Case of the Obscene Mural",
+  "alts": [
+   "The Case of the Obscene Mural"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/367_Case_of_the_Obscene_Mural_The/Solution_2095_Case_of_the_Obscene_Mural_sol2.txt",
+   "games/solutions/casa/367_Case_of_the_Obscene_Mural_The/Solution_510_Case_of_the_Obscene_Mural.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Fourmost Adventures _E_ - Side A/Fourmost Adventures (E) - Side A.cdt",
+   "cpcquill/tosec_dsk/Case of the Obscene Mural, The _1986__Encief Routines_/Case of the Obscene Mural, The (1986)(Encief Routines).dsk",
+   "zxdb/0006062 The Case of the Obscene Mural/OBSMURAL.TAP",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural - Alternate #2.tzx",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural - Alternate #3.tzx",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural - Alternate.tzx",
+   "zxdb/0006062 The Case of the Obscene Mural/The Case Of The Obscene Mural.tzx"
+  ]
+ },
+ {
+  "id": 88,
+  "slug": "clive_sullivan_libertador",
+  "title": "Clive Sullivan: Libertador",
+  "alts": [
+   "Clive Sullivan: Libertador"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking08.pdf/page/n5/mode/1up",
+    "Viking n.8, solutions of Viking n.7"
+   ]
+  ],
+  "files": [
+   "zxdb/0027166 Clive Sullivan_ Libertador/Libertador.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.8, solutions of Viking n.7. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 192,
+  "slug": "eurorun",
+  "title": "Eurorun",
+  "alts": [
+   "Eurorun"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/tipshop_eurorun.html"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://www.the-tipshop.co.uk/cgi-bin/info.pl?wosid=0021828",
+    "Tipshop complete solution in Slovenian ('RESITEV: EURORUN')"
+   ],
+   [
+    "map",
+    "https://spectrumcomputing.co.uk/pub/sinclair/games-maps/e/Eurorun.jpg",
+    "Map by Ervin Kostelec, updated by Uros Sajko"
+   ]
+  ],
+  "files": [
+   "zxdb/0021828 Eurorun/Eurorun.tzx"
+  ],
+  "sol_notes": [
+   "Tipshop page, the solution is Slovenian."
+  ]
+ },
+ {
+  "id": 268,
+  "slug": "il_triangolo_maledetto_parte2",
+  "title": "Il Triangolo Maledetto Parte 2: Bermuda",
+  "alts": [
+   "Il Triangolo Maledetto Parte 2: Bermuda"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-4.pdf/page/n22/mode/1up",
+    "Epic 3000 n.4, 'BERMUDA (Il mistero del Triangolo Maledetto) Parte 2'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027359 Il Triangolo Maledetto Parte 2_ Bermuda/TriangoloMaledettoIl2.z80",
+   "zxdb/0027359 Il Triangolo Maledetto Parte 2_ Bermuda/TriangoloMaledettoParte2-BermudaIl.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.4, 'BERMUDA (Il mistero del Triangolo Maledetto) Parte 2'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 300,
+  "slug": "kenneth_johnson_tin_star",
+  "title": "Kenneth Johnson: Tin Star",
+  "alts": [
+   "Kenneth Johnson: Tin Star"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking06.pdf/page/n6/mode/1up",
+    "Viking n.6, solutions of Viking n.5"
+   ]
+  ],
+  "files": [
+   "zxdb/0027175 Kenneth Johnson_ Tin Star/KennethJohnson-TinStar.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.6, solutions of Viking n.5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 378,
+  "slug": "morris_weaver_vuoto_mentale",
+  "title": "Morris Weaver: Vuoto Mentale",
+  "alts": [
+   "Morris Weaver: Vuoto Mentale"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking08.pdf/page/n5/mode/1up",
+    "Viking n.8, solutions of Viking n.7"
+   ]
+  ],
+  "files": [
+   "zxdb/0027168 Morris Weaver_ Vuoto Mentale/VuotoMentale.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.8, solutions of Viking n.7. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

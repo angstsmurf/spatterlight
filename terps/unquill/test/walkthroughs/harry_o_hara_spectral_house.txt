@@ -1,0 +1,96 @@
+# Harry O'Hara: Spectral House (Viking 1987), ZX
+# Solution: Viking n.9 (solutions of Viking n.8), archive.org Viking-Adventures Viking09 OCR
+# key press after the title page
+
+# the password asked for at the start
+ectoplasma
+# key press after the reminder about the subscription offer
+
+est
+est
+prendi il cero
+esci
+ovest
+su
+est
+est
+sali sulla scrivania
+# key press
+
+esamina la scrivania
+prendi il tagliacarte
+giu
+entra nel passaggio
+sud
+prendi la boccetta
+esamina la boccetta
+esci
+nord
+ovest
+nord
+smonta un pannello
+# the solution's "(V)" (look) is left out
+entra apertura
+prendi spada
+esci
+est
+esamina tenda
+prendi cordone
+esci
+sud
+ovest
+giu
+est
+est
+esamina bara
+esamina corpo
+squarciagli il petto
+esamina il petto
+posa il tagliacarte
+prendi lo zaffiro
+esci
+ovest
+sud
+est
+esamina i vasi
+sradica i crisantemi
+svuota il vaso
+prendi le chiavi
+esci
+ovest
+colpisci il lampadario
+entra nel caminetto
+su
+esamina il camino
+tira la leva
+giu
+esamina il caminetto
+rimuovi le lastre
+posa lo zaffiro
+esci
+prendi il pezzo di vetro
+entra nel caminetto
+entra nel passaggio
+est
+conficca la spada nel terreno
+lega il cordone alla spada
+calati nel pozzo
+giu
+entra nella cella
+# key press
+
+prendi la bottiglia
+esci
+risali
+su
+ovest
+ovest
+prendi lo zaffiro
+esamina la bottiglia
+bevi il liquido
+entra apertura
+# key press
+
+est
+# key press
+

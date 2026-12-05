@@ -1,0 +1,65 @@
+# Jonathan Thompson: Oregon (Viking/Brainstorm 1987), ZX Spectrum, Italian.
+# Solution: Viking n.9 ("Soluzioni dei giochi pubblicati su Viking n.8"),
+# archive.org Viking-Adventures Viking09 djvu OCR. No CASA id; no author named.
+# ECOLOGIA is the password. Articles dropped (VERB NOUN parser); the OCR's
+# "N f-" read as N, "0" as O (ovest). The game has no score; it prints the
+# number of moves.
+# key press: title page
+
+ecologia
+# key press: Premi un tasto
+
+sud
+ovest
+nord
+nord
+est
+est
+esamina casse
+prendi fiala
+esci
+sud
+prendi tanica
+sali bulldozer
+nascondi nitroglicerina
+esamina bulldozer
+prendi torcia
+scendi
+nord
+ovest
+ovest
+sud
+est
+prendi stoffa
+ovest
+ovest
+sud
+entra
+prendi fucile
+prendi acciarino
+esci
+est
+nord
+nord
+accendi torcia
+entra
+spara
+# key press: Premi un tasto
+
+sud
+ovest
+accendi stoffa
+ovest
+versa carburante
+butta stoffa
+# key press: Premi un tasto
+
+esci
+giu
+spingi tronco
+tuffati
+afferra tronco
+# key press: Premi un tasto (the ending follows)
+
+# key press: Premi un tasto (move count)
+

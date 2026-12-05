@@ -1,0 +1,119 @@
+# Orb Quest (Paul and Timothy Stitt), CPC tape part 1
+# Solution: CASA 1019, Solution 1384, by Terri Sheehan (Spectrum 128K)
+# key press for the title
+
+inventory
+# CPC release: no backpack; examining the pouch finds the coins
+examine pouch
+# examining the captain first makes PAY CAPTAIN fail (he throws you in the river)
+pay captain
+north
+examine tramp
+# no SAY HELLO TO TRAMP: SAY TO here changes the tramp so that he won't take the ale
+west
+# the tavern door: ENTER TAVERN (not SOUTH)
+enter tavern
+west
+order ale
+# two key presses
+
+
+sit down
+# the game asks: Behind which group ?
+ladies
+# key press
+
+up
+examine door
+look through keyhole
+wait
+# key press
+
+open door
+north
+close door
+hide under bed
+# three key presses
+
+
+
+examine table
+open drawer
+look in drawer
+examine box
+open box
+# key press
+
+close drawer
+examine necklace
+# key press
+
+open window
+climb out window
+put necklace in pouch
+examine ledge
+# key press
+
+slide down
+# key press
+
+east
+east
+# the necklace comes back out of the pouch with OPEN POUCH
+open pouch
+sell necklace
+# key press
+
+north
+examine stall
+buy cap
+buy potion
+examine potion
+# key press
+
+south
+south
+# SAY TO GYPSY TELL FORTUNE is ASK FORTUNE here
+ask fortune
+north
+pick pocket
+# key press
+
+inventory
+read paper
+# two key presses
+
+
+west
+give ale
+# Quill reads two words: SAY OMAD, then SAY TO (the tramp), then WHERE IS
+say omad
+say to tramp
+where is coach
+# two key presses
+
+
+chase stagecoach
+climb into stagecoach
+# four key presses, then one for "Do you have a healing potion ?"
+
+
+
+
+
+yes
+# two key presses
+
+
+examine man
+# key press
+
+ask way
+# two key presses
+
+
+give cap
+# three key presses
+
+
+

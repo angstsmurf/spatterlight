@@ -1,0 +1,81 @@
+# Border Harrier (The Guild / Sole Solution Software)
+# From CASA solution 1255 by Terri Sheehan (also 8035 by Tom Hayes).
+# Diagonals are typed NW/NE: the game reads only 4 letters, so NORTHWEST is NORTH.
+# key: loading screen (Spectrum); on the CPC this is the intro key
+
+# key: intro "press any key" (on the CPC an empty, harmless command)
+
+dig earth
+take sword
+take rusty key
+take interesting key
+take gold coin
+unlock door
+open door
+south
+look
+kill guard
+kill guard
+kill guard
+kill guard
+kill guard
+east
+take rope
+take message
+read message
+drop rusty key
+take silver coin
+east
+south
+buy food
+north
+north
+north
+nw
+west
+eat food
+talk farmer
+tie rope
+up
+north
+down
+ne
+look
+kill highwayman
+kill highwayman
+kill highwayman
+kill highwayman
+kill highwayman
+north
+north
+eat meal
+north
+north
+north
+north
+talk sheriff
+sign letter
+south
+west
+north
+north
+look
+kill guard
+kill guard
+kill guard
+kill guard
+kill guard
+kill guard
+up
+open cupboard
+look
+take precious key
+down
+south
+south
+west
+west
+up
+show letter
+give message
+give precious key

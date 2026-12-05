@@ -1,0 +1,147 @@
+# Robin of Sherlock (Silversoft/Delta 4), part one
+# From games/solutions/casa/450_Robin_of_Sherlock/Solution_10686_Robin_of_Sherlock
+# (CASA solution 10686, Spectrum 48K, author not named)
+# key: the .z80 disks' loading screen (elsewhere an empty input that does nothing)
+
+start
+south
+talk friar
+east
+get lamp
+i
+examine arrows
+examine lamp
+examine sword
+examine phone
+examine bow
+west
+# key: the friar explodes
+
+north
+east
+east
+talk much
+tell me about yourself
+south
+west
+west
+get 10p
+get gnome
+examine gnome
+east
+east
+north
+north
+north
+get lighter
+examine lighter
+west
+west
+west
+examine watson
+get newspaper
+read newspaper
+read page 94
+# key: the newspaper page
+
+north
+west
+west
+north
+# key: Dorothy's picture
+
+get note
+read note
+talk dorothy
+tell me about your dog
+examine road
+get cape
+examine cape
+west
+west
+get keys
+south
+south
+south
+east
+get box
+get knife
+examine box
+open box
+eat fries
+get hat
+examine hat
+examine knife
+drop knife
+west
+south
+west
+get card
+examine card
+south
+south
+get habite
+examine habite
+wear habite
+east
+north
+north
+east
+east
+north
+examine ledge
+drop card
+get ticket
+east
+west
+south
+east
+east
+west
+west
+south
+south
+east
+south
+# key: a minder chucks Robin out of Godfather Smurph's office
+
+west
+south
+listen
+west
+south
+west
+west
+up
+examine desk
+get letter
+read letter
+down
+west
+examine panelling
+south
+examine machinery
+east
+west
+west
+get can
+examine can
+east
+north
+east
+east
+east
+south
+east
+north
+redial lestrade
+talk cabbie
+tell me about your cab
+south
+east
+drop can
+drop lighter
+remove habite
+drop note
+south
+y

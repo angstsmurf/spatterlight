@@ -1,0 +1,135 @@
+# Alien Planet (The Guild, 1990)
+# from CASA 2474, solution 6892 by Dorothy Millard (Spectrum version)
+# the diagonal directions are typed NE/NW/SE/SW: NORTHEAST is taken as NORTH
+west
+west
+west
+get can
+examine can
+east
+east
+east
+north
+fill can
+south
+ne
+east
+se
+get id
+examine id
+nw
+north
+get mask
+examine mask
+north
+get hovercraft
+examine hovercraft
+south
+south
+west
+sw
+west
+west
+north
+north
+north
+east
+east
+north
+pour can
+# the Amstrad version has no INSERT; ENTER works in all versions
+enter id
+# key press: the hovercraft crosses the crater
+
+nw
+get shoes
+examine shoes
+east
+wear shoes
+se
+ne
+east
+ne
+north
+get pot
+examine pot
+south
+east
+talk man
+west
+sw
+west
+sw
+nw
+west
+wear mask
+west
+west
+fill pot
+east
+east
+east
+se
+ne
+east
+ne
+east
+give pot
+# key press: the old man teleports you
+
+get gold
+north
+north
+talk barcreature
+talk oxtec
+talk nirek
+south
+west
+west
+talk bazno
+give gold
+east
+east
+east
+north
+north
+west
+north
+west
+get fuel
+examine fuel
+west
+examine safe
+examine notice
+rub notice
+read notice
+say ryzton
+examine safe
+get key
+examine key
+east
+east
+# extra turns (not in the solution): the robot guards in LKM see you at random
+look
+look
+look
+east
+get converter
+smash trapdoor
+down
+get controller
+examine controller
+examine converter
+up
+west
+south
+east
+south
+east
+north
+north
+drop controller
+drop converter
+drop fuel
+enter key
+turn key

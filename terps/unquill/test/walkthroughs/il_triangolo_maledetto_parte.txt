@@ -1,0 +1,43 @@
+# Bermuda: Il Mistero del Triangolo Maledetto, Parte 1: La Scoperta
+# (Epic 3000, 1986, B.D.B.)
+# Solution: Epic 3000 n.2, "Le soluzioni degli adventures del 1 numero",
+#   games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt
+#   (OCR, Italian)
+# One turn on the boat; then the sphere of light carries you off
+guarda
+prendi micromacchina
+esamina casse
+prendi tavola
+spacca centralina
+accatasta casse
+sali casse
+spingi botola
+su
+sud
+spacca serratura
+entra
+entra capsula
+premi interruttore
+esci capsula
+apri portello
+entra
+prendi sbarretta
+nord
+ovest
+giu
+nord
+nord
+sud
+scatta foto
+sud
+# solution: "vai sotto la piattaforma"
+giu
+nuota
+esamina acquario
+entra passaggio
+scatta foto
+est
+sud
+# solution: "vai al centro della spirale"; the parser keeps CENT(RO) and SPIR(ALE)
+centro spirale
+tocca pavimento

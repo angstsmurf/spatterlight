@@ -1,0 +1,88 @@
+# La Rosa Scarlatta, Parte II: La Valle Misteriosa (B.D.B., Epic 3000) -- from the
+# solution in Epic 3000 n.5, 'FANTASY (La Rosa Scarlatta (II))', OCR of the magazine
+# the diagonals are NE/SE/SO/NO: the game knows no longer words for them
+# the loading screen waits for a key
+x
+# "Premi un tasto per continuare"
+
+ne
+uccidi il lupo
+est
+esamina le rovine
+guarda
+apri la cassapanca
+esamina la cassapanca
+guarda
+prendi la gabbia
+sposta la cassapanca
+guarda
+ovest
+so
+giu
+taglia il ramo
+guarda
+sciogli il cappio
+est
+regala la pergamena al mago
+raccogli i semi
+ovest
+esamina la quercia
+guarda
+apri la gabbia
+l
+so
+nutri il merlo coi semi
+l
+entra nel tempio
+# the solution says SUONA IL FLAUTO; the game petrifies the wizard on GRIDA NOME
+# (its response table has SUONA FLAUTO only for another room; GRIDA NOME prints the flute text)
+grida il nome
+distruggi la statua
+guarda
+prendi la chiave
+esci
+ne
+su
+ne
+posa la corda
+posa il flauto
+prendi il lupo
+so
+giu
+prendi il ramo
+se
+entra
+posa il lupo
+accendi il ramo sul fuoco
+esci
+no
+su
+ne
+prendi la corda
+est
+calati nella buca
+risali
+ovest
+prendi il flauto
+est
+calati nella buca
+sud
+nord
+ovest
+sud
+sud
+suona il flauto
+scendi per la gradinata
+uccidi il drago
+se
+apri la cella
+posa il flauto
+prendi con te la principessa
+esci
+no
+su
+nord
+nord
+nord
+ovest
+risali

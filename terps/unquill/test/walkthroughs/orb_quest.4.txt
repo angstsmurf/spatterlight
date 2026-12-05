@@ -1,0 +1,203 @@
+# Orb Quest (Paul and Timothy Stitt), CPC tape part 4
+# Solution: CASA 1019, Solution 1384, by Terri Sheehan (Spectrum 128K)
+# the route follows this release's map; diagonals are typed NE/NW/SE/SW
+# the password from part 3
+balan
+# key press
+
+leave tent
+# key press
+
+take crown
+examine crown
+east
+# key press
+
+north
+take dagger
+lift rug
+# key press
+
+examine trapdoor
+# key press
+
+examine fireplace
+examine mantelpiece
+# key press
+
+take brass
+take squirrel
+examine squirrel
+cut squirrel
+remove stuffing
+# key press
+
+examine key
+# you can carry only a few things, so drop what is done with
+drop dagger
+drop squirrel
+fit brass
+# key press
+
+down
+examine walls
+# key press
+
+remove stone
+# key press
+
+insert key
+# key press
+
+east
+ne
+climb rope
+# key press
+
+west
+take hook
+east
+nw
+examine web
+# key press
+
+take right
+# key press
+
+se
+south
+examine granite
+# key press
+
+read notice
+# key press
+
+north
+east
+se
+sit down
+# key press
+
+nw
+ne
+examine rock
+# key press
+
+take paper
+read paper
+drop paper
+move rock
+# key press
+
+step in pentagon
+# key press
+
+sw
+south
+examine laxal
+south
+take wood
+north
+north
+west
+south
+west
+warn soldiers
+# key press
+
+take wire
+take spade
+# the solution makes the rod later; making it now frees two hands for the horn
+make fishing rod
+east
+north
+north
+examine mound
+# key press
+
+south
+east
+say gundrof
+# key press
+
+east
+examine books
+remove book
+# key press
+
+east
+take horn
+examine horn
+examine statue
+west
+west
+south
+give horn
+# key press
+
+north
+east
+east
+# GIVE HORN turns the carried horn into a carried jewel
+insert jewel
+# key press
+
+take headband
+examine headband
+wear headband
+west
+west
+west
+sw
+# key press
+
+point ring at fire
+# key press
+
+# key press
+
+ne
+east
+cast line
+# key press
+
+take fish
+examine fish
+south
+south
+throw fish
+# key press
+
+dig
+# key press
+
+open chest
+# key press
+
+take sword
+examine sword
+north
+north
+west
+north
+down
+examine warrior
+examine crypt
+place crown
+# key press
+
+give sword
+# key press
+
+down
+# key press
+
+# key press
+
+call averal
+give spider
+# key press
+
+take orb
+# key press
+

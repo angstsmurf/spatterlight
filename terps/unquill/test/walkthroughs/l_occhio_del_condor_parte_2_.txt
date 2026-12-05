@@ -1,0 +1,97 @@
+# L'Occhio del Condor Parte 2: Il Tempio (Epic 3000 n.2)
+# From 'Le soluzioni degli adventures del 2 numero di Epic 3000', Epic 3000 n.3,
+# archive.org Epic3000-3 OCR, scan page n22. OCR fix: 'indossi!' -> indossa.
+# key: title page
+
+prendi il paracadute
+indossa il paracadute
+buttati
+togli il paracadute
+taglia il paracadute
+lega le cordicelle
+giu
+recupera la corda
+sud
+giu
+est
+prendi il bastone
+esplora il campo
+arrampicati
+arrampicati
+prendi il coltello
+giu
+giu
+attraversa il campo
+ovest
+sud
+ovest
+ovest
+sud
+sud
+ovest
+esamina lo scheletro
+prendi il bracciale
+metti il bracciale
+est
+nord
+nord
+est
+sud
+sud
+ovest
+ovest
+# solution: SALI SU ALBERO (SU is read as the direction)
+sali albero
+lega la corda ad un ramo
+calati usando la corda
+prendi il gioiello
+prendi la tavoletta
+sali su per la corda
+recupera la corda
+giu
+est
+est
+nord
+nord
+esamina il dio
+infila la mano nella fessura
+sud
+sud
+nord
+ovest
+nord
+sali per le scale
+su
+spingi il portone
+entra
+sud
+sud
+giu
+esamina le pareti
+spingi il blocco
+sud
+taglia il bastone
+infila il bastone nel foro
+ovest
+prendi la lancia
+sud
+brucia la polvere
+sud
+traghettati con la zattera
+sud
+lega la corda
+tira la corda
+est
+inserisci il gioiello
+ovest
+nord
+usa la zattera
+nord
+nord
+nord
+est
+prendi oro
+ovest
+infila la tavoletta
+# key: after the ending
+

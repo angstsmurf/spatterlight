@@ -1,0 +1,99 @@
+# Morgan Tyler: Star Plague (Viking/Brainstorm), ZX Spectrum, Italian.
+# Solution: Viking n.5 ("Soluzioni dei giochi pubblicati su Viking n.4"),
+# archive.org Viking-Adventures Viking05 djvu OCR. No CASA id; no author named.
+# SUPERNOVA is the password. Articles dropped (VERB NOUN parser); OCR "0" read
+# as O (ovest), "G" as giu. Departure: after the floppy room the OCR's
+# "ESCI - GUARDA - S" is ESCI, GIU, SUD (the Sala Computer is south of the
+# middle corridor; south of the upper one is the laboratory).
+# The game has no score; it prints the number of moves.
+# key press: title page
+
+supernova
+prendi lanciafiamme
+su
+est
+chiudi porta
+nord
+prendi capsula
+sud
+su
+apri portello
+chiudi portello
+posa capsula
+scendi
+distruggi serratura
+su
+nord
+brucia cadavere
+prendi acido
+esci
+sud
+esamina laboratorio
+prendi fiala
+esci
+giu
+posa fiala
+giu
+sud
+brucia cadaveri
+prendi chiave
+esci
+su
+su
+est
+brucia cadavere
+prendi floppy
+esci
+giu
+sud
+esamina computer
+registra dati
+distruggi computer
+esci
+est
+brucia cadavere
+est
+sud
+brucia cadavere
+posa floppy
+prendi scheda
+esci
+esci
+ovest
+giu
+est
+posa lanciafiamme
+prendi detonatore
+esci
+su
+est
+est
+scendi
+posa detonatore
+esci
+ovest
+ovest
+nord
+esamina contenitore
+versa acido
+esamina contenitore
+posa bottiglia
+prendi esplosivo
+esci
+posa scheda
+prendi fiala
+est
+est
+giu
+posa esplosivo
+innesca detonatore
+esci
+sud
+prendi floppy
+esamina alloggio
+entra apertura
+scendi scivolo
+# key press: Premi un tasto (the ending follows)
+
+# key press: Premi un tasto (move count)
+

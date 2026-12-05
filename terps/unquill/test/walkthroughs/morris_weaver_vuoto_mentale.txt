@@ -1,0 +1,88 @@
+# Morris Weaver: Vuoto Mentale (Viking / Brainstorm Enterprise, 1987)
+# From games/solutions/web/archive.org_download_Viking-Adventures_Viking08_djvu.txt
+# (Viking n.8, "Soluzioni dei giochi pubblicati su Viking n.7", OCR of the
+# magazine; no author named). Italian commands. The bracketed steps
+# (INTERROGA OSCAR + topic) are optional; they are kept.
+# key: title page "Premi un tasto per continuare"
+
+# the password from the magazine
+laser
+# key: "Premi un tasto" after the help page
+
+esci dal vicolo
+interroga oscar
+mezzo di trasporto
+entra nel turbotaxi
+interroga oscar
+doccia e abiti
+hotel jupiter
+esci
+entra hotel
+interroga oscar
+rientranza
+entra in ascensore
+mostra la carta di credito
+esci
+entra in camera
+interroga oscar
+video
+accendi il videoterminale
+aspetta
+# keys: two "Premi un tasto" during the news
+
+
+aspetta
+entra nella toilette
+esci
+aspetta
+aspetta
+esci
+entra in ascensore
+esci
+esci
+entra nel turbotaxi
+stazione tubeway
+esci
+scendi in stazione
+ovest
+interroga oscar
+deposito
+mostra la carta di credito
+# key: "Press a key..."
+
+prendi il sound tracer
+prendi gli appunti
+esamina gli appunti
+interroga oscar
+soundtracer
+est
+su
+entra nel turbotaxi
+biochem corporation
+esci
+entra nella biochem
+entra in ascensore
+premi 2
+esci
+esamina la finestra
+strappa la tenda
+annoda le strisce
+calati per la finestra
+premi rec
+premi play
+arrampicati
+esci
+premi 1
+esci
+esamina lo schedario
+prendi il dossier
+esamina il dossier
+esci
+premi 0
+esci
+esci
+entra nel turbotaxi
+ucsic
+esci
+# key: after the win, to see the move count
+

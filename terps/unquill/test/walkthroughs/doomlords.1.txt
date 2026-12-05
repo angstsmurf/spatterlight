@@ -1,0 +1,119 @@
+# Doomlords, part 1 (Simon Avery, 1988)
+# From games/solutions/casa/149_Doomlords/Solution_198_Doomlords.txt
+# (CASA solution 198, walk through by Dorothy Millard, Amstrad version)
+i
+examine sword
+drop sword
+examine tinderbox
+north
+east
+north
+north
+west
+north
+west
+west
+get rope
+examine rope
+east
+east
+south
+east
+east
+north
+up
+get torch
+down
+south
+east
+south
+south
+east
+east
+north
+north
+east
+south
+tie rope
+light torch
+drop tinderbox
+climb rope
+get oars
+examine oars
+up
+north
+east
+east
+east
+examine drawbridge
+east
+west
+west
+west
+west
+south
+south
+west
+west
+south
+get spade
+examine spade
+north
+north
+north
+west
+west
+west
+north
+west
+north
+west
+north
+north
+examine dinghy
+enter dinghy
+# key: "Press any key to continue"
+
+west
+dig
+look
+drop spade
+get rum
+enter dinghy
+# key: "Press any key to continue"
+
+east
+drop oars
+south
+south
+east
+south
+east
+south
+east
+east
+east
+south
+south
+east
+east
+south
+east
+south
+west
+examine spider
+give rum
+look
+get hook
+examine hook
+east
+north
+west
+north
+north
+north
+east
+east
+east
+east
+east

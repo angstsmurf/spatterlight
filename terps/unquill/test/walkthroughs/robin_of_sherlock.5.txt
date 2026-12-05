@@ -1,0 +1,18 @@
+# Robin of Sherlock (Silversoft/Delta 4), part three, second visit
+# From games/solutions/casa/450_Robin_of_Sherlock/Solution_10686_Robin_of_Sherlock
+# (CASA solution 10686, Spectrum 48K, author not named)
+# Loads the position part two kept the second time.
+# key: the .z80 disks' loading screen (elsewhere an empty input that does nothing)
+
+# key: "Load the data saved from the end of the last section"
+
+redial lestrade
+# two keys: the police break into Hurn's cottage; Lestrade speaks
+
+
+up
+open door
+talk to hurn
+down
+talk to lestrade
+moriarty kidnapped toto

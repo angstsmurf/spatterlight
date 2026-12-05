@@ -1,0 +1,235 @@
+[
+ {
+  "id": 69,
+  "slug": "can_i_cheat_the_death",
+  "title": "Can I Cheat the Death (1990)(Simon Avery)",
+  "alts": [
+   "Can I Cheat the Death (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1210_Can_I_Cheat_Death/Solution_1644_Adult_1.txt",
+   "games/solutions/casa/1210_Can_I_Cheat_Death/Solution_22090_Can_I_Cheat_Death.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Adult_One _UK_/Adult_One__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Can I Cheat the Death _1990__Simon Avery_/Can I Cheat the Death (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 328,
+  "slug": "lords_of_magic",
+  "title": "Lords of Magic",
+  "alts": [
+   "Lords of Magic"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/997_Lords_of_Magic/Solution_7153_Lords_of_Magic.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Lords_of_Magic _UK_/Lords_of_Magic__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Lords of Magic _1989__The Guild__GB_/Lords of Magic (1989)(The Guild)(GB).dsk",
+   "guild/Lords Of Magic - Alternate.tzx",
+   "guild/Lords Of Magic.tzx"
+  ]
+ },
+ {
+  "id": 404,
+  "slug": "operation_colossus",
+  "title": "Operation Colossus",
+  "alts": [
+   "Compilation-CPC Computing 10 (UK)",
+   "Operation Colossus"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/3198_Operation_Colossus/Solution_8294_Colossus_Adventure.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Compilation-CPC_Computing_10 _UK_/Compilation-CPC_Computing_10__ENGLISH__Side_B.cdt",
+   "zxdb/0006761 Operation Colossus/OPERATCO.TAP",
+   "zxdb/0006761 Operation Colossus/Operation Colossus - Alternate #2.tzx",
+   "zxdb/0006761 Operation Colossus/Operation Colossus - Alternate.tzx",
+   "zxdb/0006761 Operation Colossus/Operation Colossus.tzx"
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "adventures_of_zebedee_gonig",
+  "title": "The Adventures of Zebedee Gonig (UK)",
+  "alts": [
+   "The Adventures of Zebedee Gonig (UK)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1212_Adventures_of_Zebedee_Gonig_The/Solution_1648_Adventures_of_Zebedee_Gonig.txt",
+   "games/solutions/casa/1212_Adventures_of_Zebedee_Gonig_The/Solution_1980_Adventures_of_Zebedee_Gonig_sol2.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/The_Adventures_of_Zebedee_Gonig _UK_/The_Adventures_Of_Zebedee_Gonig__ENGLISH.cdt"
+  ]
+ },
+ {
+  "id": 156,
+  "slug": "douglas_perkins_ghost_city",
+  "title": "Douglas Perkins: Ghost City",
+  "alts": [
+   "Douglas Perkins: Ghost City"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking04_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking04.pdf/page/n16/mode/1up",
+    "Viking n.4, solutions of Viking n.3"
+   ]
+  ],
+  "files": [
+   "zxdb/0027109 Douglas Perkins_ Ghost City/GhostCity.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.4, solutions of Viking n.3. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 255,
+  "slug": "hero_parte_1_il_superstite",
+  "title": "Hero Parte 1: Il Superstite",
+  "alts": [
+   "Hero Parte 1: Il Superstite"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-4.pdf/page/n22/mode/1up",
+    "Epic 3000 n.4, 'HERO (Missione Suicida) - Parte 1'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027357 Hero Parte 1_ Il Superstite/Hero1.z80",
+   "zxdb/0027357 Hero Parte 1_ Il Superstite/HeroParte1-IlSuperstite.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.4, 'HERO (Missione Suicida) - Parte 1'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 267,
+  "slug": "il_triangolo_maledetto_parte",
+  "title": "Il Triangolo Maledetto Parte 1: La Scoperta",
+  "alts": [
+   "Il Triangolo Maledetto Parte 1: La Scoperta"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-2.pdf/page/n30/mode/1up",
+    "Epic 3000 n.2, 'Il mistero del triangolo maledetto (1)'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027353 Il Triangolo Maledetto Parte 1_ La Scoperta/TriangoloMaledettoIl1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n30: Epic 3000 n.2, 'Il mistero del triangolo maledetto (1)'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 310,
+  "slug": "l_occhio_del_condor_parte_1_",
+  "title": "L'Occhio del Condor Parte 1: Il Museo",
+  "alts": [
+   "L'Occhio del Condor Parte 1: Il Museo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-2.pdf/page/n30/mode/1up",
+    "Epic 3000 n.2, solutions of issue 1"
+   ]
+  ],
+  "files": [
+   "zxdb/0027352 L_Occhio del Condor Parte 1_ Il Museo/L'OcchioDelCondor1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n30: Epic 3000 n.2, solutions of issue 1. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 576,
+  "slug": "virus_delta_parte_2_ultimo_a",
+  "title": "Virus Delta Parte 2: Ultimo Atto",
+  "alts": [
+   "Virus Delta Parte 2: Ultimo Atto"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-6_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-6.pdf/page/n22/mode/1up",
+    "Epic 3000 n.6, solutions of issue 5"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027365 Virus Delta Parte 2_ Ultimo Atto/VirusDelta2.z80",
+   "zxdb/0027365 Virus Delta Parte 2_ Ultimo Atto/VirusDeltaParte2-UltimoAtto.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.6, solutions of issue 5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 598,
+  "slug": "yarkho_il_segreto_di_obnyr",
+  "title": "Yarkho: Il Segreto di Obnyr",
+  "alts": [
+   "Yarkho: Il Segreto di Obnyr"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking07.pdf/page/n6/mode/1up",
+    "Viking n.7, solutions of Viking n.6"
+   ]
+  ],
+  "files": [
+   "zxdb/0027116 Yarkho_ Il Segreto di Obnyr/SegretoDiObnyrIl.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.7, solutions of Viking n.6. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

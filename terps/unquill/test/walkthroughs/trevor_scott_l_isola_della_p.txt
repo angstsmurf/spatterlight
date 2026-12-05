@@ -1,0 +1,98 @@
+# Trevor Scott: L'Isola della Paura (Epic 3000, 1986), ZX Spectrum
+# Solution: Explorer n.7, "Soluzioni dei giochi per CBM 64 / per MSX pubblicati su Explorer n.6"
+#   (games/solutions/web/archive.org_download_Explorer-Avventure_Explorer07_djvu.txt), poor OCR;
+#   the C64 and MSX texts were read together.
+# Departure at the end: on the ZX the ship is signalled with the shield (ALZA LO SCUDO at the
+# beach while the ship is in sight), not by raising the mask, so the shield is worn, not dropped
+# in the temple. POSA LO SCUDO is left out.
+# key presses: loading screen, then title page
+
+
+posa il paracadute
+est
+nord
+afferra il cespuglio
+rimuovi le alghe
+prendi il setaccio
+nord
+ovest
+prendi arpione
+ovest
+est
+est
+uccidi il serpente
+sud
+esamina il tronco
+# solution: PRENDI GLI SCARPONI - METTITI GLI SCARPONI
+prendi gli scarponi
+mettiti gli scarponi
+ovest
+nord
+ovest
+sud
+arrampicati
+# the solution's NO / SO is north-west (the game takes only NO and SE for diagonals)
+no
+ovest
+esamina il cadavere
+prendi la macchina fotografica
+est
+se
+scendi
+nord
+est
+nord
+est
+afferra il cespuglio
+nord
+ovest
+ovest
+usa il flash
+descrivi
+esamina oggetto
+prendi lo scudo
+ovest
+ovest
+usa il setaccio
+posa il setaccio
+posa arpione
+prendi la pepita
+est
+est
+est
+est
+sud
+ovest
+offri la pepita al vecchio
+prendi la lampada
+nord
+ovest
+sud
+arrampicati
+no
+ovest
+scendi nel cratere
+# C64 solution: infilati nella crepa
+entra nella crepa
+alza lo scudo
+# the solution's GRIDA ALAKKHAL; the shield has already opened the door, this only gets OK
+alak khal
+entra
+sali i gradini
+posa la lampada
+posa la macchina fotografica
+# departure: wear the shield and keep the boots on; the slide loses anything only carried
+indossa lo scudo
+entra nel passaggio
+# key press after the slide
+
+prendi la maschera
+torna in superficie
+# key press after surfacing
+
+nord
+# wait for the ship to come into sight
+aspetta
+alza lo scudo
+# key press after the winning text
+

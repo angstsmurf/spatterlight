@@ -1,0 +1,54 @@
+# Kenneth Johnson: Wild West -- from the solution in Explorer n.8 (C64 version), OCR of the
+# magazine (games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt)
+# the loading screen waits for a key
+x
+# "Premi un tasto per continuare"
+
+esamina la sella
+prendi la pistola
+sud
+nord
+esamina la conca
+spara al teschio
+prendi amuleto
+sud
+ovest
+entra nella diligenza
+esamina i sedili
+prendi la bottiglia
+esci
+nord
+spara al puma
+nord
+nord
+nord
+est
+sali
+offri amuleto
+# the solution: "si chiama Pablo Cortez"; the game takes the name alone
+pablo cortez
+prendi il sacchetto
+scendi dalla collina
+ovest
+sud
+esamina il canyon
+scala la parete di roccia
+dai il whisky al minatore
+prendi la pepita
+ridiscendi nel canyon
+sud
+sud
+ovest
+dai la pepita al traghettatore
+# "Premi un tasto per continuare" (the crossing)
+
+ovest
+nord
+# "Premi un tasto per continuare" (nightfall)
+
+sali sulla collina
+metti il veleno nella borraccia
+ridiscendi
+risali sulla collina
+# the OCR ends "ESI": east to the camp
+est

@@ -1,0 +1,153 @@
+# The Hollow (Tom Davies / Gilsoft) -- from CASA solution 358, Zeljko Juric
+# on the Spectrum this goes to the loading screen; on the CPC it is a harmless look
+look
+# the opening page asks for N to start the game
+n
+# PRESS ANY KEY after the story
+
+north
+get box
+examine box
+north
+get glass
+east
+get ruby
+west
+west
+drop ruby
+west
+west
+drop glass
+# key press after the glass turns red
+
+
+get red glass
+east
+east
+east
+east
+get ruby
+west
+west
+drop red glass
+west
+west
+south
+south
+get flies
+east
+north
+east
+south
+west
+get salt
+east
+south
+get lamp
+south
+east
+drop salt
+# key press after the worms die
+
+west
+west
+examine cross
+get flint
+light lamp
+drop flint
+south
+east
+get emerald
+west
+north
+drop lighted lamp
+east
+east
+down
+west
+south
+west
+south
+east
+examine flowers
+get scented pollen
+west
+drop scented pollen
+# key press after the bees fly away
+
+east
+get plank
+west
+north
+east
+east
+examine cave
+drop ruby
+get crystal lens
+south
+east
+examine message
+drop crystal lens
+north
+examine roots
+get key
+east
+drop flies
+# key press after the lizard eats the flies
+
+drop box
+west
+south
+west
+north
+get ruby
+west
+north
+get sapphires
+south
+east
+south
+east
+drop plank
+north
+east
+south
+west
+south
+west
+examine skull
+# key press after the skull breaks
+
+get diamond
+open door
+down
+down
+south
+west
+south
+south
+get rock
+south
+get sword
+# key press: the Wizard sends you back to the Hall of the Dead
+
+south
+drop rock
+# key press after the doors split
+
+down
+get bracelet
+wear bracelet
+south
+get sword
+# key press: back to the Hall of the Dead again
+
+east
+push stone
+east
+east
+get book
+south
+get sword
+# key press after FREEDOM; the score follows
+

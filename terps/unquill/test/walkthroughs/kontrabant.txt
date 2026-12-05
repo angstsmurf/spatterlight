@@ -1,0 +1,300 @@
+# Kontrabant (Turk Žiga and Kmet Matevž, 1984)
+# from the Slovene command list of Brutal Deluxe's Apple II port,
+# games/solutions/web/brutaldeluxe.fr_products_apple2_kontrabant_solution.txt
+# (the list's bracketed notes such as "(5 %)" are left out; OPIS and KONEC at
+# its end are not typed)
+# key press: introduction
+
+# key press: "Pozgi kaj za nadaljevanje"
+
+ven
+sv
+s
+s
+v
+vzemi krof
+v
+vzemi hmelj
+v
+dol
+v
+j
+v
+v
+vzemi baterijo
+dolar
+prizgi baterijo
+gor
+noter
+vzemi potni list
+z
+z
+ven
+z
+z
+j
+hmelj pivo
+s
+z
+z
+pivo slika
+z
+s
+sv
+cira cara
+j
+gor
+j
+j
+jz
+j
+daj krof
+vzemi deske
+s
+sz
+s
+sv
+dol
+s
+sedi
+jz
+v
+jv
+jv
+jv
+deske sod
+sz
+sz
+sz
+s
+sz
+sz
+s
+s
+s
+s
+s
+v
+s
+sz
+s
+vzemi pusko
+sv
+s
+sv
+v
+vzemi joystick
+vzemi porno
+jz
+z
+j
+jz
+j
+jv
+z
+j
+j
+j
+j
+j
+v
+v
+j
+j
+cira cara
+z
+s
+sv
+z
+daj porno
+v
+daj piscal
+j
+z
+daj piscal
+daj joystick
+v
+v
+v
+s
+j
+j
+z
+j
+v
+sedi
+daj baterijo
+daj pusko
+s
+vzemi plenice
+j
+jz
+jz
+dol
+vzemi rokavice
+gor
+sv
+sv
+cira cara
+obleci rokavice
+z
+j
+vzemi volcin
+s
+daj volcin
+daj rokavice
+vzemi moko
+v
+j
+gor
+j
+j
+jz
+z
+plen maska
+v
+sz
+s
+sv
+dol
+sz
+s
+jv
+daj masko
+ven
+j
+jz
+jz
+jz
+jz
+j
+j
+j
+moko mate
+s
+s
+s
+daj mateja
+s
+sv
+sv
+v
+vzemi oklep
+s
+s
+sv
+cira cara
+j
+gor
+j
+red kavo
+j
+daj oklep
+s
+sv
+dol
+s
+sedi
+s
+s
+vzemi kravato
+v
+v
+v
+dol
+sv
+attase
+j
+daj kravato
+daj sod
+j
+v
+v
+j
+noter
+kavo kasetar
+ven
+j
+z
+vzemi lopato
+z
+s
+z
+z
+z
+z
+s
+gor
+daj kasetar
+ven
+sz
+z
+cakaj
+vzemi hr
+v
+jv
+sv
+daj lopato
+daj znacko
+s
+s
+v
+v
+v
+dol
+v
+vzemi sod
+vzemi kravato
+obleci kravato
+vzemi obleko
+obleci obleko
+j
+hr sesalec
+z
+z
+z
+s
+sv
+daj sod
+daj potni list
+cira cara
+v
+v
+v
+attase
+daj attase
+vzemi mec
+ven
+jv
+vzemi veroniko
+sleci kravato
+daj kravato
+sleci obleko
+jz
+spi veroniko
+sv
+sz
+z
+z
+z
+j
+gor
+j
+j
+vzemi oklep
+gor
+j
+# The list has OBLECI CAROBNI OKLEP here, but the armour taken at the lake
+# stays a plain "oklep" in this Spectrum release, so CAROBNI is not known
+# ("Kje naj pa dobim ?"). Wearing the plain armour is accepted, but in the
+# duel room Predjama's treasure still kills you: "Pohlep brez oklepa je hudo
+# zalostna stvar" (55 points).
+obleci oklep
+z
+sv
+z
+j
+jz
+j
+gor
+sv

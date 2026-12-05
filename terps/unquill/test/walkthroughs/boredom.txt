@@ -1,0 +1,103 @@
+# Boredom (Simon Avery), CPC
+# Solution: CASA 1371, Solution 7006, walkthrough by Dorothy Millard (Amstrad version)
+# key press for the title page
+
+examine wardrobe
+open wardrobe
+examine wardrobe
+look
+get clothes
+wear clothes
+examine mirror
+examine bed
+east
+east
+examine fridge
+look
+get cheese
+examine cheese
+examine breadbin
+look
+get key
+examine key
+west
+open door
+down
+south
+east
+examine barmaid
+talk to barmaid
+shag barmaid
+north
+north
+north
+examine streetlamp
+climb streetlamp
+get lightbulb
+west
+south
+wait
+# key press after the drive
+
+shag barmaid
+leave car
+# key press
+
+north
+east
+east
+examine organ
+up
+examine bellows
+examine light
+fit bulb
+look
+get manual
+read manual
+down
+south
+examine bookcase
+get whip
+examine whip
+north
+west
+west
+south
+south
+east
+join army
+give whip
+join army
+# key press after the lorry ride
+
+north
+east
+north
+give manual
+south
+east
+read sign
+dial park
+# key press
+
+west
+north
+east
+east
+east
+south
+examine tree
+tie rope
+climb rope
+north
+north
+west
+north
+read sign
+north
+west
+examine dwarf
+talk dwarf
+give cheese
+west
+west

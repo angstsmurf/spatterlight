@@ -1,0 +1,110 @@
+# Roog (1990, Simon Avery / Dragonsoft, CPC)
+# From CASA solution 1053 (games/solutions/casa/753_Roog/Solution_1053_Roog.txt)
+inventory
+east
+south
+east
+buy aqualung
+get aqualung
+west
+north
+west
+enter door
+west
+west
+get book
+east
+east
+east
+give book
+west
+west
+west
+dial telephone number
+north
+get drive
+down
+south
+south
+get aerosol
+examine aerosol
+north
+north
+east
+get gum
+south
+south
+give card
+south
+south
+west
+drop aerosol
+drop gum
+drop drive
+east
+north
+wear aqualung
+dive
+east
+east
+east
+east
+get cushion
+north
+east
+enter
+get dagger
+examine dagger
+west
+west
+south
+south
+enter
+get spade
+get key
+get whisk
+examine whisk
+west
+north
+west
+west
+west
+north
+up
+give cushion
+get pack
+down
+south
+dive
+west
+south
+west
+dig
+get gum
+drop spade
+remove aqualung
+drop aqualung
+get aerosol
+get drive
+west
+play cards
+get torch
+north
+drop drive
+open door
+get jewels
+open door
+drop key
+get drive
+south
+west
+west
+enter
+east
+east
+give aerosol
+# the pendulum let us through north at the first try (fixed RNG)
+north
+enter
+stick drive
+pilot ship

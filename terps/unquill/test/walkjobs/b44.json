@@ -1,0 +1,248 @@
+[
+ {
+  "id": 206,
+  "slug": "firestone_the",
+  "title": "Firestone, The (1990)(Simon Avery)(PD)",
+  "alts": [
+   "Firestone, The (1990)(Simon Avery)(PD)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/204_Firestone_The/Solution_278_Firestone.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Firestone, The _1990__Simon Avery__PD_/Firestone, The (1990)(Simon Avery)(PD).dsk"
+  ]
+ },
+ {
+  "id": 471,
+  "slug": "roog",
+  "title": "Roog (1990)(Simon Avery)",
+  "alts": [
+   "Roog (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/753_Roog/Solution_1053_Roog.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Roog _UK_/Roog__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Roog _1990__Simon Avery_/Roog (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 493,
+  "slug": "seven_lost_gnomes",
+  "title": "Seven Lost Gnomes (UK)",
+  "alts": [
+   "Seven Lost Gnomes (UK)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1054_Seven_Lost_Gnomes/Solution_1430_Seven_Lost_Gnomes.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Seven_Lost_Gnomes _UK_/Seven_Lost_Gnomes__ENGLISH.cdt"
+  ]
+ },
+ {
+  "id": 530,
+  "slug": "talisman_of_lost_souls",
+  "title": "Talisman of Lost Souls",
+  "alts": [
+   "Talisman of Lost Souls"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/701_Talisman_of_Lost_Souls/Solution_985_Talisman_Souls.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Talisman of Lost Souls _1991__The Guild__GB_/Talisman of Lost Souls (1991)(The Guild)(GB).dsk",
+   "guild/Talisman Of Lost Souls - Alternate.tzx",
+   "guild/Talisman Of Lost Souls.tzx"
+  ]
+ },
+ {
+  "id": 142,
+  "slug": "dick_ironside_progetto_atlan",
+  "title": "Dick Ironside: Progetto Atlantide",
+  "alts": [
+   "Dick Ironside: Progetto Atlantide"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking07.pdf/page/n6/mode/1up",
+    "Viking n.7, solutions of Viking n.6"
+   ]
+  ],
+  "files": [
+   "zxdb/0027115 Dick Ironside_ Progetto Atlantide/ProgettoAltantide.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.7, solutions of Viking n.6. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 256,
+  "slug": "hero_parte_2_il_piano_d_atta",
+  "title": "Hero Parte 2: Il Piano d'Attacco",
+  "alts": [
+   "Hero Parte 2: Il Piano d'Attacco"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-5.pdf/page/n22/mode/1up",
+    "Epic 3000 n.5, 'HERO (Missione Suicida (II))'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027360 Hero Parte 2_ Il Piano d_Attacco/Hero2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.5, 'HERO (Missione Suicida (II))'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 308,
+  "slug": "kultakuume",
+  "title": "Kultakuume",
+  "alts": [
+   "Kultakuume"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/Kultakuume_GameAddMat.pdf"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0044454/Kultakuume_GameAddMat.pdf",
+    "Handwritten Finnish walkthrough (1 page); same file as author's Kultakuume_Läpipeluuohjeet.pdf"
+   ],
+   [
+    "solution",
+    "https://web.archive.org/web/20220522180354/http://ahom.mbnet.fi/kultakuume/Kultakuume_L%C3%A4pipeluuohjeet.pdf",
+    "Author Marko Aho's page (archived); same PDF"
+   ],
+   [
+    "map",
+    "https://web.archive.org/web/20221011071253/http://ahom.mbnet.fi/kultakuume/kultakuume.zip",
+    "Author's zip, said to include maps Kultakuume_KarttaIV_Itä/Länsi.jpg (zip contents not opened)"
+   ],
+   [
+    "magazine",
+    "https://solvalou.com/pelit/1987-kultakuume",
+    "Pelit 1987 review (ZXDB link); author page says MikroBitti 9/86 also reviewed it"
+   ]
+  ],
+  "files": [
+   "zxdb/0044454 Kultakuume/Kultakuume.z80"
+  ],
+  "sol_notes": [
+   "Handwritten Finnish walkthrough, read the PDF as an image.",
+   "Handwritten Finnish walkthrough, read the PDF as an image."
+  ]
+ },
+ {
+  "id": 474,
+  "slug": "roy_norton_fuga_nel_tempo",
+  "title": "Roy Norton: Fuga Nel Tempo",
+  "alts": [
+   "Roy Norton: Fuga Nel Tempo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer08.pdf/page/n9/mode/1up",
+    "Explorer n.8, 'Soluzioni delle avventure pubblicate su Explorer n.7' (C64 version); password KRONOS; Viking n.1 (promised) has none"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027369 Roy Norton_ Fuga Nel Tempo/FugaNelTempo.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.8, 'Soluzioni delle avventure pubblicate su Explorer n.7' (C64 version); password KRONOS; Viking n.1 (promised) has none. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 563,
+  "slug": "trevor_scott_l_isola_della_p",
+  "title": "Trevor Scott: L'Isola Della Paura",
+  "alts": [
+   "Trevor Scott: L'Isola Della Paura"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer07.pdf/page/n9/mode/1up",
+    "Explorer n.7 (sister C64/MSX magazine), solutions of Explorer n.6, C64 and MSX versions of the same game; Epic 3000 n.7 printed only the C64 games' solutions. OCR quality poor"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027366 Trevor Scott_ L_Isola Della Paura/L'IsolaDellaPaura.z80",
+   "zxdb/0027366 Trevor Scott_ L_Isola Della Paura/TrevorScott-LIsolaDellaPaura.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.7 (sister C64/MSX magazine), solutions of Explorer n.6, C64 and MSX versions of the same game; Epic 3000 n.7 printed only the C64 games' solutions. OCR quality poor. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 575,
+  "slug": "virus_delta_parte_1_dov_e_ma",
+  "title": "Virus Delta Parte 1: Dov'e'Mark Williams?",
+  "alts": [
+   "Virus Delta Parte 1: Dov'e'Mark Williams?"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-5.pdf/page/n22/mode/1up",
+    "Epic 3000 n.5, 'VIRUS DELTA (I)'"
+   ]
+  ],
+  "files": [
+   "zxdb/0027362 Virus Delta Parte 1_ Dov_e_Mark Williams_/VirusDelta1.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.5, 'VIRUS DELTA (I)'. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

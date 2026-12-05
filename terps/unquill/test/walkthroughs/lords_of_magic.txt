@@ -1,0 +1,207 @@
+# Lords of Magic (Tony Kingsmill / The Guild)
+# From CASA 997 Solution_7153_Lords_of_Magic.txt (walk through with
+# Dorothy Millard, Spectrum version).
+# Press any key: the CPC story has one page, the Spectrum one four; the
+# Diagonals are NE/NW/SE/SW: the parser reads NORTHEAST as NORT(H).
+# three looks are key presses on the Spectrum and harmless turns on the CPC.
+
+look
+look
+look
+get stone
+examine stone
+north
+east
+get flowers
+examine flowers
+west
+south
+south
+south
+west
+get dust
+examine dust
+east
+south
+throw dust
+enter church
+get cross
+examine cross
+cast purple
+examine image
+give cross
+get lance
+examine lance
+exit church
+north
+north
+north
+north
+east
+examine car
+cast lance
+open door
+enter car
+get tape
+examine tape
+play tape
+exit car
+west
+south
+west
+south
+get spear
+examine spear
+north
+north
+examine roadworks
+get plank
+examine plank
+south
+east
+south
+south
+south
+sw
+get egg
+eat egg
+examine egg
+east
+east
+ne
+examine wolf
+give flower
+east
+examine cave
+west
+north
+examine door
+cast lance
+open door
+enter hut
+talk man
+# Press any key to continue
+
+examine potion
+exit hut
+south
+sw
+get jar
+examine jar
+se
+examine cowpat
+nw
+west
+south
+east
+south
+se
+south
+read sign
+north
+se
+read signpost
+nw
+# the chasm is east of the junction before this one (the solution has one NW)
+nw
+east
+get hat
+examine hat
+wear hat
+lay plank
+cross plank
+south
+east
+get herbs
+examine herbs
+rub herbs
+south
+get dagger
+examine dagger
+cast lance
+open door
+enter house
+drop spear
+get shield
+examine shield
+examine sign
+drop shield
+south
+east
+get scroll
+read scroll
+drop scroll
+get candle
+examine candle
+light candle
+west
+south
+south
+ne
+south
+get cheese
+examine cheese
+eat cheese
+get meat
+examine meat
+eat meat
+north
+sw
+up
+south
+east
+south
+throw dagger
+examine zecran
+west
+north
+north
+down
+north
+north
+north
+west
+west
+south
+get wine
+examine wine
+drink wine
+sw
+south
+down
+east
+north
+get armour
+examine armour
+drop armour
+# one extra turn so the dragon misses (random attack)
+look
+south
+east
+throw dagger
+examine dragon
+west
+west
+south
+get fruit
+examine fruit
+eat fruit
+# the solution's SE to the stairs is S, E here
+south
+east
+ne
+south
+throw dagger
+north
+sw
+up
+sw
+south
+east
+east
+throw jar
+# Press any key to continue
+
+cast spell
+# Press any key: the ending prints the score
+

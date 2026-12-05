@@ -1,0 +1,112 @@
+# Bored of the Rings, part 1 (Delta 4 / Silversoft, Spectrum)
+# From games/solutions/casa/56_Bored_of_the_Rings/Solution_72_Bored_of_the_Rings.txt
+# (CASA solution 72, Andrew Schultz; written for the C64 version, so the
+# route was adapted to the Spectrum game: here the ring is handed over
+# inside Fag End, and the timing of the speech and of the random forests
+# differs)
+# key press after the title page
+
+# three turns in the tent before Bimbo's speech; the third input is eaten
+wait
+wait
+wait
+west
+west
+# into Fag End (the solution only waits outside)
+in
+# key press after the conversation
+
+wait
+out
+east
+south
+in
+out
+south
+hide
+north
+north
+look
+north
+north
+east
+east
+east
+east
+south
+descend tunnel
+east
+east
+east
+south
+# the Old Forest: wander until you reach the willow tree
+south
+south
+west
+west
+west
+north
+wait
+# key press: trapped in the tree
+
+call for help
+# key press
+
+east
+east
+east
+in
+wait
+out
+i
+# the downs: wander to the Great East Road
+south
+south
+south
+west
+west
+north
+east
+in
+in
+wait
+wait
+wait
+wait
+out
+out
+east
+east
+east
+east
+north
+up
+get pepper
+down
+south
+east
+east
+east
+east
+east
+# four things fill Fordo's hands and the jacket is lost: leave the beans
+# outside (not needed again in this part)
+drop beans
+in
+wait
+get jacket
+wear jacket
+# entering again scores
+in
+wait
+score
+get beans
+east
+south
+east
+east
+north
+east
+drop pepper
+# key press for the score
+

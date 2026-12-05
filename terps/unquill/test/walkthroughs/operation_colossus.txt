@@ -1,0 +1,297 @@
+# Operation Colossus (Colossus Adventure)
+# From CASA 3198 Solution_8294_Colossus_Adventure.txt (walk through by
+# Dorothy Millard, Spectrum version), route (a) into the castle.
+# Answers to the game's "to what?" / "where?" questions are on their own lines.
+# The Spectrum tzx shows a loading screen first: this line is its key press
+# (an inventory on the other files).
+i
+east
+get rope
+north
+tie rope
+to tree
+jump moat
+pull grid
+up
+dig
+get knife
+get paper
+east
+push paper
+under door
+push knife
+into keyhole
+pull paper
+get key
+drop paper
+unlock door
+get grenade
+examine grenade
+tie knife
+to grenade
+pull pin
+throw knife
+at trapdoor
+south
+wait
+north
+up
+examine barrel
+pull plug
+get matches
+light cloth
+west
+get key
+get bottle
+examine bottle
+read label
+east
+open door
+west
+# not in the solution: drug the officers' decanter and hide in the closet
+open cabinet
+pour bottle
+into decanter
+north
+south
+search officers
+get key
+east
+up
+open door
+read sign
+west
+examine desk
+open drawer
+get key
+get knife
+examine portrait
+push eye
+open safe
+get key
+pull candelabra
+unlock door
+ne
+prise panel
+with knife
+pull negative
+press 3142
+press activate
+east
+get briefcase
+open briefcase
+get handgun
+get blueprints
+get dossier
+get bullet
+get key
+drop briefcase
+west
+sw
+open door
+north
+get bedclothes
+tie bedclothes
+to bedpost
+climb through
+open window
+south
+get rope
+get bones
+pick lock
+with bone
+drop bone
+shoot lock
+tie rope
+to knife
+throw knife
+at door
+pull rope
+jump
+examine armour
+get spear
+east
+prise crate
+with spear
+get bullet
+get gasmask
+get cylinder
+get dynamite
+drop spear
+west
+up
+press button
+shoot lock
+wear gasmask
+examine cylinder
+throw mesh
+turn valve
+east
+drop gasmask
+drop cylinder
+north
+get mirror
+get broom
+reflect light
+onto broom
+drop mirror
+west
+get rope
+up
+tie rope
+to parapet
+down
+north
+east
+get pole
+north
+west
+lean pole
+against fence
+climb pole
+jump
+get pebble
+north
+north
+down
+north
+up
+east
+open gate
+south
+get rock
+drop pebble
+onto guard
+drop rock
+onto guard
+down
+search guard
+get key
+north
+east
+get metal
+get rifle
+west
+up
+west
+get uniform
+east
+up
+look out window
+aim rifle
+at bridge
+fire rifle
+fire rifle
+down
+down
+south
+unlock gate
+west
+west
+wear uniform
+north
+into jeep
+drive jeep
+wait
+# Press any key to continue
+
+north
+east
+north
+west
+examine cabinet
+open door
+break bottle
+get glass
+cut ties
+examine floor
+look down
+get string
+get corkscrew
+examine metal
+tie string
+into knot
+tie string
+to magnet
+lower string
+pull string
+drop corkscrew
+get key
+unlock door
+west
+drop string
+drop magnet
+south
+south
+get rope
+get key
+get iron
+tie rope
+to iron
+north
+north
+open door
+north
+get board
+tie rope
+to pole
+throw rope
+across alley
+cross rope
+break skylight
+get rope
+tie rope
+to board
+down
+examine bomber
+open hatch
+open cap
+north
+get hose
+examine plane
+open cap
+insert hose
+south
+east
+get vacuum
+examine vacuum
+west
+insert vacuum
+into hose
+press button
+insert hose
+drop vacuum
+drop hose
+east
+get key
+west
+open hatch
+west
+south
+get key
+north
+east
+east
+unlock door
+east
+north
+north
+se
+up pipe
+south
+north
+examine crate
+open crate
+get rocket
+west
+south
+west
+west
+load rocket
+west
+south
+turn key
+press button
+push throttle
+push joystick
+pull joystick

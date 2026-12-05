@@ -1,0 +1,70 @@
+# Dick Ironside: Bronx (Viking, 1987, Di Bello Bonaventura)
+# from the solution in Viking n.5 ("Soluzioni dei giochi pubblicati su
+# Viking n.4"), games/solutions/web/archive.org_download_Viking-Adventures_Viking05_djvu.txt
+# key press: title page
+
+# the password from the magazine, given in the solution as (RAPIMENTO)
+rapimento
+n
+esamina le auto
+prendi la lattina
+e
+entra
+prendi estintore
+esci
+o
+s
+o
+spegni incendio
+posa estintore
+entra aereo
+esamina sedili
+prendi torcia
+n
+prendi pistola
+s
+s
+carica pistola
+prendi candelotto
+esamina bagagliaio
+esci
+esci
+e
+esamina strada
+apri tombino
+accendi torcia
+scendi nel tombino
+posa torcia
+posa lattina
+risali
+o
+entra aereo
+s
+prendi canotto
+n
+esci
+e
+giu
+versa il carburante nel canale
+spara il razzo nel canale
+# key press
+
+gonfia il canotto
+prendi la torcia
+metti in acqua il canotto
+s
+# key press
+
+su
+su
+e
+entra
+lancia il candelotto
+prendi il mitra
+e
+sali le scale
+sfonda la porta
+# key press: the rescue (the shooting starts by itself)
+
+# key press: the closing message
+

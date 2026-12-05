@@ -1,0 +1,57 @@
+# Il Triangolo Maledetto Parte 2: Bermuda (Epic 3000 / B.D.B., 1986)
+# From games/solutions/web/archive.org_download_Epic3000_Epic3000-4_djvu.txt
+# (Epic 3000 n.4, "BERMUDA (Il mistero del Triangolo Maledetto) Parte 2",
+# OCR of the magazine; no author named). Italian commands; bracketed
+# (optional) steps kept.
+# key: the .z80's loading screen (the .tzx has none and answers "non capisco")
+
+# key: title page "Premi un tasto per continuare"
+
+esamina il canotto
+esamina il canotto
+prendi il dispositivo
+prendi la capsula di ossigeno
+nord
+esamina la parete rocciosa
+infilati nella apertura
+scava il fondo sabbioso
+apri la botola
+calati giu
+rabhat arekk
+infilati nel passaggio
+lascia il dispositivo
+infilati nel passaggio
+posa la capsula di ossigeno
+esci
+raccogli il dispositivo
+entra di nuovo nel passaggio
+prendi la capsula di ossigeno
+entra nella capsula cilindrica
+prendi il prisma
+esamina il prisma
+esci
+posa il prisma
+entra di nuovo nella capsula
+esci
+ovest
+ovest
+sud
+sud
+# the game's south-east / south-west words
+se
+so
+togliti i guanti
+tocca la cupola
+# solution's "R": redescribe
+r
+esamina i meccanismi
+prendi il prisma
+piazza il dispositivo
+innesca il dispositivo
+entra nella capsula
+posa il prisma
+metti i guanti
+esci
+esci
+# key: after the win, to see the move count
+

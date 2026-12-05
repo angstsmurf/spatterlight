@@ -1,0 +1,83 @@
+# Mythos (B.D.B., Epic 3000) -- from the solutions in Epic 3000 n.6 ('Le soluzioni
+# degli adventures del 5 numero'), OCR of the magazine
+# (games/solutions/web/archive.org_download_Epic3000_Epic3000-6_djvu.txt)
+# the diagonals are NE/SE/SO/NO: the game knows no longer words for them
+# the loading screen waits for a key
+x
+# "Premi un tasto per continuare"
+
+ovest
+ovest
+ovest
+ovest
+ovest
+nord
+# ASPETTA until the maiden looks out from the top of the tower
+aspetta
+aspetta
+aspetta
+di che sei il prescelto
+prendi la corona
+sud
+est
+est
+nord
+nord
+guada il fiume
+# "Premi un tasto per continuare"
+
+offri la corona al demone
+prendi la spada
+lascia la palude
+# "Premi un tasto per continuare"
+
+sud
+sud
+est
+est
+est
+nord
+ovest
+ovest
+sali le scale
+corrompi il sacerdote
+est
+uccidi il serpente
+prendi elmo
+indossa elmo
+ovest
+sud
+est
+est
+sud
+ovest
+ovest
+ovest
+esamina la spiaggia
+scava
+prendi la bottiglia
+togli le incrostazioni
+se
+est
+est
+tuffati nella pozza
+sud
+ovest
+prendi la conchiglia
+tuffati
+est
+est
+esci
+ovest
+no
+nord
+nord
+ovest
+# ASPETTA until the winged horse comes to drink: one wait is enough
+aspetta
+soffia nella conchiglia
+sali in groppa al cavallo
+# "Premi un tasto per continuare"
+
+# "Premi un tasto per continuare"
+

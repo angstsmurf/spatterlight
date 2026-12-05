@@ -1,0 +1,119 @@
+# Welladay (Simon Avery 1990, Amstrad CPC)
+# From games/solutions/casa/583_Welladay/Solution_829_Welladay.txt
+# (CASA solution 829, walkthrough by Terri Sheehan, 2009-02-01)
+# Followed as written; TALK TO LADY is typed as TALK LADY and PUT VASE ON
+# TABLE as PUT VASE (verb and noun only).
+# The game has no score.
+inventory
+examine bed
+examine table
+look
+get clothes
+examine clothes
+wear clothes
+east
+north
+examine bath
+look
+get spider
+south
+south
+south
+east
+south
+south
+west
+south
+east
+show spider
+south
+get ticket
+examine ticket
+north
+west
+drop spider
+west
+north
+east
+north
+north
+west
+north
+north
+north
+use toilet
+south
+south
+up
+west
+west
+west
+examine bushes
+get card
+examine card
+north
+west
+north
+east
+north
+examine fireplace
+look
+get small key
+south
+west
+south
+east
+east
+east
+east
+north
+north
+north
+buy game
+examine game
+south
+south
+south
+down
+north
+north
+east
+south
+south
+unlock door
+drop small key
+run game
+east
+north
+north
+use toilet
+south
+south
+up
+north
+north
+north
+return game
+east
+east
+south
+east
+talk lady
+look
+get vase
+examine vase
+west
+north
+west
+west
+west
+south
+south
+south
+down
+north
+north
+east
+south
+west
+put vase

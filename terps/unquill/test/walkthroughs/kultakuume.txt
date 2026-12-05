@@ -1,0 +1,246 @@
+# Kultakuume (Marko Aho), solution: games/solutions/web/Kultakuume_GameAddMat.pdf
+# (the author's handwritten Finnish walkthrough). Directions: p/e/i/l = N/S/E/W,
+# ko/lu/ka/lo = NE/NW/SE/SW, y/a = up/down, o = wait (odota).
+# key press for the loading screen
+
+# the gate key is in the attic, the money in the bedroom
+e
+i
+y
+ota avain
+a
+avaa ovi
+mene ovi
+ota raha
+mene ovi
+l
+avaa ovi
+mene ovi
+avaa portti
+mene portti
+# buy a gun in the shop south of the gate
+e
+osta ase
+p
+i
+e
+lo
+ota siemenet
+e
+ota tulitikku
+# back to the garden to plant the seeds
+p
+ko
+p
+l
+mene portti
+istuta siemenet
+# only six things can be carried; the gate key is no longer needed
+pudota avain
+mene portti
+l
+kiipea vankkureihin
+o
+o
+o
+o
+o
+o
+kiipea pois
+lo
+osta panos
+osta pullo
+p
+p
+o
+kylla
+y
+avaa ovi
+mene ovi
+mene ovi
+# the room key is no longer needed
+pudota avain
+a
+e
+l
+lu
+lo
+p
+ko
+# the vultures swarm: drink
+juo
+e
+e
+ota hakku
+lataa ase
+p
+lu
+lu
+lo
+l
+a
+# the solution's "L, E, E, E, I": west three times, then the third E
+# leads past Fresno, so only two
+l
+l
+l
+e
+e
+i
+# shoot the desperado with the loaded gun
+ammu
+l
+lo
+ko
+# the gun can go now, to make room for the clothes
+pudota ase
+ko
+pengo laatikko
+ota stetson
+pue stetson
+ota solmio
+pue solmio
+lo
+i
+i
+o
+o
+kylla
+l
+y
+avaa ovi
+mene ovi
+# keys can be dropped once their door is open
+pudota avain
+ota dynamiitti
+mene ovi
+a
+a
+sano johnille nosta tynnyri
+# six things only: the bottle has done its work
+pudota pullo
+ota vaskooli
+y
+l
+p
+p
+p
+# blast the rock pile
+pudota dynamiitti
+sytyta sytytyslanka
+pudota tulitikku
+pudota vaskooli
+pudota hakku
+e
+e
+l
+l
+l
+e
+e
+osta koysi
+p
+p
+p
+osta lapio
+e
+l
+avaa ovi
+mene ovi
+ota puukko
+mene ovi
+l
+ota mela
+i
+i
+i
+i
+i
+p
+i
+i
+ka
+ota kirves
+# the solution's "Lu, Lu" reads here as northwest then west twice
+lu
+l
+l
+p
+p
+l
+p
+kaada puu
+sano johnille tee lautta
+pudota kirves
+ota lautta
+e
+pudota lautta
+i
+e
+ota vaskooli
+ota hakku
+# now carrying the knife, paddle, pan, spade and pick
+p
+l
+melo
+melo pohjoiseen
+p
+p
+l
+l
+kaiva kulta
+# leave everything but the knife (the clothes can stay on)
+pudota hakku
+pudota amuletti
+pudota vaskooli
+pudota lapio
+pudota mela
+ota kulta
+p
+i
+tapa karhu
+ka
+i
+e
+l
+e
+lu
+lo
+i
+ka
+i
+e
+e
+e
+e
+l
+i
+p
+p
+i
+p
+i
+a
+i
+ko
+ka
+# the solution has three I here; the second leaves the prairie
+i
+i
+ka
+# yes, buy the wagon
+kylla
+kiipea vaunuihin
+o
+o
+o
+o
+o
+kiipea pois
+i
+mene portti
+ota sipulit
+mene ovi
+# key press after the wife takes the onions
+
+p

@@ -1,0 +1,150 @@
+# Island of Chaos (The Guild, 1990)
+# From games/solutions/casa/830_Island_of_Chaos/Solution_1143_Island_of_Chaos.txt
+# (CASA solution 1143, by Terri Sheehan, Spectrum 48)
+# The game takes NE and SW, not NORTHEAST and SOUTHWEST. The Amstrad release
+# needs ENTER HUT, EXIT HUT, ENTER MINE, ENTER TOWER and CROSS BRIDGE for the
+# solution's IN HUT, LEAVE HUT, IN MINE, IN and CROSS DRAWBRIDGE; the Spectrum
+# takes both.
+i
+help
+examine tree
+east
+take axe
+examine axe
+east
+ne
+throw axe
+sw
+west
+north
+east
+throw axe
+north
+examine water
+west
+pull rope
+# key: "Press any key to continue"
+
+take gold
+take silver
+take bronze
+east
+south
+west
+west
+north
+examine hut
+break door
+enter hut
+take key
+examine key
+exit hut
+north
+west
+enter mine
+east
+north
+north
+east
+east
+west
+south
+examine scroll
+west
+west
+say flame
+# key: "Press any key to continue"
+
+west
+north
+take meat
+south
+east
+north
+east
+take bow
+examine bow
+west
+south
+west
+west
+fire bow
+east
+east
+east
+fire bow
+east
+give meat
+examine grey
+north
+north
+west
+south
+north
+north
+north
+east
+say priest
+west
+sw
+south
+west
+west
+fire bow
+east
+east
+north
+west
+west
+north
+fire bow
+take lantern
+examine lantern
+south
+west
+north
+unlock gates
+north
+east
+fire bow
+west
+west
+fire bow
+east
+north
+unlock door
+enter tower
+up
+up
+fire bow
+down
+down
+down
+pull lever
+# key: "Press any key to continue" (the floor gives way)
+
+west
+fire bow
+east
+east
+pull lever
+cross bridge
+north
+examine liquid
+drop black
+drop grey
+take dust
+examine dust
+south
+south
+unlock door
+south
+down
+fire bow
+up
+south
+fire bow
+west
+say bird
+give dust
+score

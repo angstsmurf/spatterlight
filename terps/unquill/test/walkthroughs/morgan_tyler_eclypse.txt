@@ -1,0 +1,74 @@
+# Morgan Tyler: Eclypse (Epic 3000), ZX
+# Solution: Explorer n.8 (solution of the C64 version),
+# archive.org Explorer-Avventure Explorer08 OCR
+# (the OCR's "SUO" is read as SUD; the leading ASTEROIDE is the start location heading)
+# key press for the loading screen
+
+# key press after the title page
+
+usa il telecomando
+esci
+nord
+nord
+sali
+sud
+sud
+sud
+esamina il compartimento stagno
+digita ndn
+prendi la tuta
+indossa la tuta
+prendi il casco
+metti il casco
+nord
+nord
+ovest
+esamina la cabina
+prendi il fucile
+sud
+esamina il motore
+carica il fucile
+prendi il tubo
+nord
+nord
+nord
+scendi
+scendi
+ovest
+esamina le buche
+entra nella buca
+ovest
+uccidi gli alieni
+esamina il tunnel
+mangia i funghi
+est
+prendi i cristalli
+salta
+sali
+sali
+sud
+sud
+est
+nord
+scendi
+sud
+sud
+posa il telecomando
+prendi la capsula
+nord
+nord
+sali
+sud
+ovest
+sud
+ovest
+entra nel lago
+sud
+spara
+est
+entra
+# key presses through the Earthman's story and the ending
+
+
+
+

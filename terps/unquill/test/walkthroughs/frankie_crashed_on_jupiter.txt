@@ -1,0 +1,105 @@
+# Frankie Crashed on Jupiter (Kingsoft, 1985)
+# from CASA 217, solution 294 typed by Jacob Gunness (Commodore 64), fixes by Ville Nurmi
+# key press: title page
+
+east
+south
+west
+west
+get floppy
+east
+get card
+south
+south
+down
+south
+south
+get cup
+west
+get dress
+examine beds
+get ring
+east
+insert card
+east
+get lighter
+move painting
+open vault
+examine vault
+drop ring
+get disk
+west
+north
+light lighter
+pour water
+drop cup
+examine cables
+get cable
+north
+north
+west
+drop joystick
+drop floppy
+drop cable
+east
+east
+east
+open drive
+examine drive
+get drill
+down
+sw
+get monitor
+drop lighter
+ne
+up
+get battery
+west
+open case
+drop drill
+examine case
+get printer
+examine panel
+# the Amstrad version has a CPC464 where the C64 version has a 64
+get cpc
+west
+west
+drop cpc
+drop monitor
+drop printer
+connect computer
+turn disk
+insert disk
+get listing
+east
+south
+south
+south
+get food
+north
+north
+north
+north
+up
+get tanks
+wear dress
+wear tanks
+down
+south
+south
+west
+connect tanks
+press red
+down
+down
+up
+up
+give food
+go car
+insert battery
+connect battery
+start car
+north
+say kingsoft
+# key press: the ending prints the turn count
+

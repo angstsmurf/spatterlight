@@ -1,0 +1,159 @@
+# Doomlords, part 3 (Simon Avery, 1988)
+# From games/solutions/casa/149_Doomlords/Solution_198_Doomlords.txt
+# (CASA solution 198, walk through by Dorothy Millard, Amstrad version)
+# The part starts from the password part 2 gives, not from a saved position.
+say baracs
+# key: "Press any key to continue"
+
+i
+east
+north
+east
+examine boat
+enter boat
+south
+south
+south
+south
+leave boat
+get toothbrush
+examine toothbrush
+enter boat
+north
+north
+north
+north
+east
+east
+east
+leave boat
+east
+examine crocodile
+give toothbrush
+i
+examine bird
+drop bird
+west
+enter boat
+west
+west
+west
+south
+south
+south
+south
+leave boat
+south
+east
+south
+buy jewellery
+examine jewellery
+north
+west
+north
+enter boat
+north
+north
+north
+north
+east
+east
+east
+leave boat
+north
+north
+examine native
+give jewellery
+i
+examine fruit
+east
+get torch
+west
+south
+south
+enter boat
+west
+west
+west
+south
+south
+south
+south
+leave boat
+south
+west
+south
+give fruit
+# key: "Press any key to continue"
+
+north
+swim river
+east
+get helmet
+examine helmet
+west
+swim river
+south
+west
+west
+examine pool
+hold breath
+dive
+# key: "Press any key to continue"
+
+light torch
+look
+south
+examine lever
+pull lever
+north
+north
+north
+north
+enter gate
+north
+north
+north
+west
+get sword
+east
+east
+south
+east
+south
+examine well
+enter well
+# key: "Press any key to continue"
+
+examine wall
+pull brick
+get brick
+examine brick
+east
+south
+east
+examine officer
+give helmet
+examine pass
+west
+south
+south
+south
+west
+north
+examine detective
+throw brick
+look
+get food
+examine food
+south
+east
+wait
+enter bus
+# key: "Press any key to continue"
+
+examine guard
+give food
+south
+examine chief
+give princess

@@ -1,0 +1,84 @@
+# Virus Delta Parte 1: Dov'e' Mark Williams? (Epic 3000), solution: Epic 3000 n.5,
+# "VIRUS DELTA (I)" (games/solutions/web/archive.org_download_Epic3000_Epic3000-5_djvu.txt)
+# key presses for the loading screen and the title page
+
+
+esci dalla macchina
+entra nel portone
+sali le scale
+esamina la scrivania
+esamina la scrivania
+prendi la chiave
+prendi impermeabile
+indossa impermeabile
+alza il telefono
+prendi il biglietto
+leggi il biglietto
+telefona al 4432
+chiedi del sergente connor
+chiedigli di mark
+# hands would be full at the butcher's cold store, where time is short:
+# drop the note now
+posa il biglietto
+accendi la segreteria telefonica
+esci
+esci
+sali in auto
+vai al manhattan hotel
+scendi dalla macchina
+entra in albergo
+corrompi il portiere
+descrivi mark al portiere
+chiedi di vedere la camera 52
+sali le scale
+entra in bagno
+srotola la carta igienica
+prendi la torcia
+esamina la carta igienica
+prendi gli occhiali
+metti gli occhiali
+esci dalla toilette
+esci
+esci
+sali in auto
+torna ufficio di mark
+esci dalla macchina
+entra nel portone
+esamina le scale
+entra
+accendi la torcia
+prendi la pistola
+esci
+esci
+sali in auto
+vai in transilvania square
+esci dalla macchina
+entra nella macelleria
+neutralizza il macellaio
+entra nella cella frigorifera
+esamina la carne
+prendi la droga
+esci dalla cella
+esci
+sali in auto
+vai al cinema
+# get out of the car first
+esci dalla macchina
+# the solution's SEDUCI LA RAGAZZA only answers "Non puoi" until you try to go in;
+# then Parkinson's bouncers are already there and throw you out. The
+# cinema scene is not needed for the ending.
+entra nel cinema
+seduci la ragazza
+aspetta la fine del film
+dagli la droga
+esci
+sali in auto
+vai in thornmore street
+esci dalla macchina
+entra nella sartoria
+r
+vai di sopra
+esamina i manichini
+# key press for the closing message
+
+

@@ -1,0 +1,36 @@
+# Robin of Sherlock (Silversoft/Delta 4), part two, second visit
+# From games/solutions/casa/450_Robin_of_Sherlock/Solution_10686_Robin_of_Sherlock
+# (CASA solution 10686, Spectrum 48K, author not named)
+# Loads the position part three kept.
+# key: the .z80 disks' loading screen (elsewhere an empty input that does nothing)
+
+# key: "Load the data saved from the end of the last section"
+
+west
+south
+west
+west
+north
+west
+# Gisbourne always catches Robin here (moving the turn only moves the
+# capture), so do as the solution says: key, USE VASELINE, walk back.
+
+use vaseline
+north
+north
+north
+north
+east
+north
+north
+north
+south
+south
+east
+south
+east
+east
+north
+east
+east
+y

@@ -1,0 +1,120 @@
+# E.T. in Action Parte 2: L'Astronave (Straniero in terra straniera II,
+# Epic 3000 1986, B.D.B.), ZX Spectrum, Italian.
+# Solution: Epic 3000 n.3, "Le soluzioni degli adventures del 2 numero di
+# Epic 3000", archive.org Epic3000-3 djvu OCR. No CASA id; no author named.
+# Departures: articles and "nello slot"/"col numero" dropped (VERB NOUN
+# parser); the OCR's DIGITA ZX 48 is typed as one word, ZX48 (the code the
+# game's own vocabulary and messages use). The game has no score.
+# key press: loading screen
+
+# key press: title page
+
+esamina sedile
+prendi modulo
+esamina quadro
+prendi cartuccia
+est
+esamina cavita
+prendi tuta
+indossa tuta
+prendi casco
+metti casco
+indossa modulo
+apri portello
+ovest
+giu
+afferra portello
+apri portello
+entra
+chiudi portello
+giu
+sud
+ovest
+prendi occhiali
+metti occhiali
+est
+nord
+est
+giu
+prendi chiave
+est
+posa occhiali
+sud
+su
+entra montacarichi
+premi uno
+esci
+sud
+giu
+ovest
+sud
+esamina armadietto
+prendi bombola
+nord
+est
+su
+nord
+entra montacarichi
+premi zero
+esci
+giu
+ovest
+rimuovi grata
+entra apertura
+sud
+nord
+sud
+rimuovi grata
+entra apertura
+esamina generatore
+collega bombola
+immetti gas
+entra apertura
+sud
+sud
+nord
+nord
+entra apertura
+est
+su
+entra montacarichi
+premi 2
+esci
+esamina penna
+prendi sbarretta
+entra montacarichi
+premi uno
+esci
+sud
+est
+ispeziona armadietti
+prendi tessera
+ovest
+giu
+ovest
+ovest
+inserisci sbarretta
+entra
+inserisci cartuccia
+digita zx48
+prendi cartuccia
+esci
+est
+est
+su
+nord
+entra montacarichi
+premi zero
+esci
+giu
+nord
+posa chiave
+prendi occhiali
+metti occhiali
+ovest
+su
+ovest
+sud
+parla
+nord
+entra ascensore

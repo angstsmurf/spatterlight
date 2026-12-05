@@ -1,0 +1,83 @@
+# Trevor Scott: L'Idolo di Smeraldo (B. Di Bello, Brainstorm Enterprise/Viking 1987), ZX
+# Solution: Viking n.6 (solutions of Viking n.5),
+# archive.org Viking-Adventures Viking06 OCR
+# key press for the title page
+
+# password asked at the start
+caimano
+esamina il fuoribordo
+prendi il giubbotto
+indossa il giubbotto
+nord
+est
+est
+entra nel tempio
+esamina il tempio
+spingi la statua
+spingi la statua
+entra nel passaggio
+# key press in the tunnel
+
+sud
+sud
+ovest
+attraversa il ponte
+nord
+prendi il pugnale
+est
+attraversa il ponte
+taglia le corde
+est
+sud
+tuffati
+# key press: swept away by the current
+
+afferra i cespugli
+est
+nord
+ovest
+esamina il soldato
+prendi il fucile
+sud
+est
+calati nella voragine
+salta
+# key press: jump to the ledge
+
+scendi
+entra aereo
+esamina il pilota
+prendi i guanti
+metti i guanti
+esamina aereo
+esamina carte
+prendi lente
+esamina aereo
+prendi canotto
+esci
+arrampicati
+brucia la sterpaglia
+entra
+posa il pugnale
+posa la lente
+prendi la statuetta
+entra apertura
+# key press: into the volcano crater
+
+arrampicati
+# the solution's SCENDI LUNGO IL PENDIO; key press after it
+scendi
+
+gonfia il canotto
+entra in acqua
+# key press: into the river
+
+aspetta
+# key press: out of the rapids
+
+spara sui coccodrilli
+# key press
+
+entra nella capanna
+# key presses for the ending
+

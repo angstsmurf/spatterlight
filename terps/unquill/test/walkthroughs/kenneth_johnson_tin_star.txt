@@ -1,0 +1,107 @@
+# Kenneth Johnson: Tin Star (Viking / Brainstorm Enterprise)
+# From games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt
+# (Viking n.6, "Soluzioni adventures pubblicate su Viking n.5", OCR of the
+# magazine; no author named). Italian commands; OCR slips fixed (SUO = SUD,
+# NORO/MORO = NORD, PRENOI = PRENDI, COROE = CORDE, OEI = DEI).
+# key: title page "Premi un tasto per continuare"
+
+# the password from the magazine
+mustang
+soffia sul bivacco
+brucia le corde
+prendi la coperta
+esamina il canyon
+prendi la borraccia
+prendi il cavallo
+ovest
+ovest
+nord
+nord
+bevi
+riempi la borraccia
+sali a cavallo
+sud
+sud
+ovest
+esamina il carro
+bevi
+prendi il candelotto
+est
+nord
+ovest
+est
+bevi
+esamina il cavallo
+prendi la corda
+esamina il cavallo
+prendi il pemmican
+ovest
+ovest
+mangia il pemmican
+sud
+ovest
+sud
+lascia il cavallo
+scendi nel crepaccio
+prendi il copricapo
+risali
+sali a cavallo
+prendi la corda
+nord
+est
+spezza un ramo
+sud
+offri il copricapo al vecchio
+accendi il ramo vicino al fuoco
+nord
+ovest
+posa la torcia
+sud
+est
+scendi da cavallo
+libera uomo
+prendi il fucile
+raccogli dei rami secchi
+risali a cavallo
+nord
+nord
+prendi la torcia
+est
+est
+sud
+sud
+sali
+scendi da cavallo
+accendi un fuoco
+fai dei segnali di fumo
+est
+lascia il cavallo
+nord
+nord
+nord
+posa la dinamite
+sud
+spara sulla dinamite
+nord
+entra
+nord
+nord
+nord
+esamina la galleria
+sud
+nord
+prendi ascia
+sud
+sud
+abbatti un albero
+passa sopra il tronco
+sud
+est
+nord
+entra nella costruzione
+aspetta
+aspetta
+esci
+uccidi i fuorilegge
+# key: after the win (this game then shows nothing more)
+

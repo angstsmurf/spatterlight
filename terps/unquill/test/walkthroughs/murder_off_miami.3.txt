@@ -1,0 +1,218 @@
+# Murder Off Miami (CRL, 1986), part 3
+# From CASA solution 7196, walkthrough by Dorothy Millard (C64 version).
+# It starts in the spare room with the position part 2 kept.
+# two keys: the reloaded position waits for two key presses
+
+
+sleep
+# wait for Neame's news and the breakfast bugle
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+look
+eat breakfast
+out
+north
+north
+west
+up
+up
+south
+talk bishop
+ask about match
+ask about letter
+talk stodart
+ask about statement
+talk count
+ask about blane
+ask about gun
+ask about alibi
+talk mrs jocelyn
+ask about cigarettes
+ask about alibi
+# wait until the passengers go back to their cabins
+wait
+wait
+wait
+south
+down
+east
+north
+north
+in
+talk ferri
+ask about hair
+ask about alibi
+out
+south
+in
+talk rocksavage
+ask about alibi
+ask about blane
+out
+north
+north
+north
+in
+talk hayashi
+ask about alibi
+ask about blane
+out
+south
+south
+south
+south
+west
+west
+north
+north
+in
+north
+talk reginald
+ask about rocksavage
+south
+out
+south
+in
+talk lady welter
+ask about alibi
+out
+north
+north
+north
+north
+north
+north
+east
+east
+south
+south
+in
+# wait for the lunch bugle
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+eat lunch
+# wait for Lieutenant Schwab
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+say no
+say blane
+say stodart
+# key: after the confession
+

@@ -1,0 +1,137 @@
+# Harry l'Hippy: Easy Rider (Viking / Brainstorm Enterprise, 1987)
+# from the solution in Viking n.6 (solutions of Viking n.5),
+# games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt
+# (OCR read: SUO/NORO are SUD/NORD; the bracketed hints are typed too)
+# key press: title page
+
+# the password from the magazine, given in the solution as (BLUES)
+blues
+nord
+nord
+ruba una monetina
+nord
+compra un gelato
+est
+sud
+regala il gelato al bambino
+sud
+leggi i manifesti
+ovest
+bussa
+mostra anello
+quanto ho
+est
+nord
+est
+nord
+nord
+fai elemosina
+nord
+est
+sud
+nord
+esamina il vicolo
+vuota il bidone
+prendi il coltello
+prendi il casco
+sud
+est
+nord
+nord
+sud
+scavalca inferriata
+prendi innaffiatoio
+lava il casco
+scavalca inferriata
+sud
+prendi il carburante
+sud
+nord
+est
+est
+entra nel negozio
+chiedi dei prezzi
+compra la moto
+# key press
+
+versa il carburante nel serbatoio
+posa innaffiatoio
+metti il casco
+prendi la moto
+sud
+ovest
+sud
+est
+posa la moto
+scendi nel fosso
+esamina il fosso
+prendi la ruota
+risali
+risali in moto
+salta il fosso
+# key press
+
+nord
+vai sulla piazzuola
+esamina il camionista
+aiuta il camionista
+esci dalla piazzuola
+nord
+nord
+ovest
+scendi dalla moto
+entra auto
+esamina auto
+prendi il mangianastri
+esci
+entra nelle toilettes
+entra nel gabinetto
+forza la serratura
+entra
+esamina il gabinetto
+prendi la chiave
+esci
+esci
+sali sulla moto
+est
+sud
+ovest
+# key press
+
+cambia la ruota
+prendi la moto
+sud
+nord
+# key press
+
+ovest
+ovest
+esamina la stazione di servizio
+esamina il cestino dei rifiuti
+prendi la musicassetta
+metti la cassetta nel mangianastri
+accendi il mangianastri
+est
+nord
+nord
+offri il whisky agli operai
+entra nel tombino
+# key press
+
+entra nel vicolo
+vendi il mangianastri ai ragazzi
+esci dal vicolo
+entra nel negozio
+compra il giubbotto
+compra il bracciale
+indossa il giubbotto
+indossa il bracciale
+esci
+entra nel tombino
+# key press
+
+sud
+ovest
+ovest
+# key press: the ending
+

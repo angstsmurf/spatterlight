@@ -1,0 +1,238 @@
+[
+ {
+  "id": 58,
+  "slug": "boredom",
+  "title": "Boredom (1990)(Simon Avery)",
+  "alts": [
+   "Boredom (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1371_Boredom/Solution_7006_Boredom_Simon_Avery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Boredom _1990__Simon Avery_/Boredom (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 407,
+  "slug": "orb_quest",
+  "title": "Orb Quest (UK)",
+  "alts": [
+   "Orb Quest (UK)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1019_Orb_Quest/Solution_1384_Orb_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Orb_Quest _UK_/Orb_Quest__ENGLISH.cdt"
+  ]
+ },
+ {
+  "id": 457,
+  "slug": "revenge_of_chaos",
+  "title": "Revenge of Chaos",
+  "alts": [
+   "Revenge of Chaos"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/1253_Revenge_of_Chaos/Solution_1705_Revenge_of_Chaos.txt",
+   "games/solutions/casa/1253_Revenge_of_Chaos/Solution_9532_Revenge_of_Chaos_Tony_Kingsmill.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Revenge of Chaos _1990__The Guild__GB_/Revenge of Chaos (1990)(The Guild)(GB).dsk",
+   "guild/Revenge Of Chaos.tzx"
+  ]
+ },
+ {
+  "id": 512,
+  "slug": "spaced_out",
+  "title": "Spaced-Out (1990)(Simon Avery)(PD)",
+  "alts": [
+   "Robot-PD 10002 (19xx)(Robot-PD)(Disk 1 of 2)",
+   "Spaced-Out (1990)(Simon Avery)(PD)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/1375_Spaced_Out/Solution_9136_Spaced_Out.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Spaced-Out _UK_/Space-out__ENGLISH.cdt",
+   "cpcquill/tosec2012/Robot-PD 10002 _19xx__Robot-PD__Disk 1 of 2_/Robot-PD 10002 (19xx)(Robot-PD)(Disk 1 of 2).dsk",
+   "cpcquill/tosec_dsk/Spaced-Out _1990__Simon Avery__PD_/Spaced-Out (1990)(Simon Avery)(PD).dsk"
+  ]
+ },
+ {
+  "id": 141,
+  "slug": "dick_ironside_bronx_ii_la_mi",
+  "title": "Dick Ironside: Bronx II: La Minaccia",
+  "alts": [
+   "Dick Ironside: Bronx II: La Minaccia"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking11_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking11.pdf/page/n5/mode/1up",
+    "Viking n.11, solutions of Viking n.10"
+   ]
+  ],
+  "files": [
+   "zxdb/0027183 Dick Ironside_ Bronx II_ La Minaccia/DickIronside-BronxII-LaMinaccia.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.11, solutions of Viking n.10. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 250,
+  "slug": "harry_o_hara_spectral_house",
+  "title": "Harry O'Hara: Spectral House",
+  "alts": [
+   "Harry O'Hara: Spectral House"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking09_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking09.pdf/page/n5/mode/1up",
+    "Viking n.9, solutions of Viking n.8"
+   ]
+  ],
+  "files": [
+   "zxdb/0027169 Harry O_Hara_ Spectral House/SpectralHouse.tap"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.9, solutions of Viking n.8. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 306,
+  "slug": "kontrabant_2",
+  "title": "Kontrabant 2",
+  "alts": [
+   "Kontrabant 2"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/brutaldeluxe.fr_products_apple2_kontrabant2_solution_en.txt",
+   "games/solutions/web/raw.githubusercontent.com_iskra-delta_idp-quill_main_docs_kontrabant2-resitev.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://raw.githubusercontent.com/iskra-delta/idp-quill/main/docs/kontrabant2-resitev.txt",
+    "Slovenian command list from the Iskra Delta Partner port repo"
+   ],
+   [
+    "solution",
+    "https://brutaldeluxe.fr/products/apple2/kontrabant2/solution_en.txt",
+    "Same walkthrough translated; also solution_si.txt, solution_fr.txt, solution_hr.txt, solution_srcr.txt in the same folder (Apple II port)"
+   ]
+  ],
+  "files": [
+   "zxdb/0021603 Kontrabant 2/KONTRAB2.TAP"
+  ],
+  "sol_notes": []
+ },
+ {
+  "id": 309,
+  "slug": "kurt_warren_missione_a_bangk",
+  "title": "Kurt Warren: Missione a Bangkok",
+  "alts": [
+   "Kurt Warren: Missione a Bangkok"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer07_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer07.pdf/page/n9/mode/1up",
+    "Explorer n.7, C64/MSX version solution (same game); OCR poor"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027367 Kurt Warren_ Missione a Bangkok/KurtWarren-MissioneABangkok.tzx",
+   "zxdb/0027367 Kurt Warren_ Missione a Bangkok/MissioneABangkok.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.7, C64/MSX version solution (same game); OCR poor. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 374,
+  "slug": "morgan_tyler_eclypse",
+  "title": "Morgan Tyler: Eclypse",
+  "alts": [
+   "Morgan Tyler: Eclypse"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Explorer-Avventure_Explorer08_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Explorer-Avventure/Explorer08.pdf/page/n9/mode/1up",
+    "Explorer n.8, C64 version solution"
+   ]
+  ],
+  "files": [
+   "central/FATHER-1.Z80",
+   "central/FATHER-2.Z80",
+   "central/Father Of Darkness - Alternate.tzx",
+   "central/Father Of Darkness - Part 1.tzx",
+   "central/Father Of Darkness - Part 2.tzx",
+   "central/Murder + Father of Darkness Side 2.tzx",
+   "zxdb/0027371 Morgan Tyler_ Eclypse/Eclypse.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n9: Explorer n.8, C64 version solution. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 562,
+  "slug": "trevor_scott_l_idolo_di_smer",
+  "title": "Trevor Scott: L'Idolo di Smeraldo",
+  "alts": [
+   "Trevor Scott: L'Idolo di Smeraldo"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking06_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking06.pdf/page/n6/mode/1up",
+    "Viking n.6, solutions of Viking n.5"
+   ]
+  ],
+  "files": [
+   "zxdb/0027177 Trevor Scott_ L_Idolo di Smeraldo/TrevorScott-LIdoloDiSmeraldo.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n6: Viking n.6, solutions of Viking n.5. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ }
+]

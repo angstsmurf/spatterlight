@@ -1,0 +1,211 @@
+# L'Occhio del Condor Parte 1: Il Museo (Epic 3000, ZX Spectrum)
+# Solution: Epic 3000 n.2, solutions of issue 1
+# (games/solutions/web/archive.org_download_Epic3000_Epic3000-2_djvu.txt)
+# key press for the title page
+
+est
+sud
+est
+est
+nord
+nord
+est
+esamina caminetto
+esamina cenere
+esamina cenere
+guarda
+prendi bottiglietta
+ovest
+sud
+sud
+giu
+entra biglietteria
+prendi thermos
+versa liquido
+posa thermos
+nord
+su
+nord
+aspetta
+aspetta
+sud
+giu
+su
+nord
+aspetta
+sud
+ovest
+ovest
+giu
+sud
+sud
+ovest
+sud
+gira testa
+esamina nicchia
+prendi torcia
+nord
+est
+nord
+nord
+su
+est
+est
+giu
+entra biglietteria
+sud
+accendi torcia
+sud
+ispeziona furgone
+prendi chiave
+nord
+nord
+nord
+su
+ovest
+ovest
+giu
+ovest
+entra
+posa bottiglietta
+stordisci custode
+esci
+est
+su
+est
+est
+nord
+nord
+est
+prendi pergamena
+ovest
+sud
+sud
+ovest
+ovest
+giu
+ovest
+entra
+stordisci custode
+esci
+est
+su
+est
+est
+nord
+nord
+leggi frase
+prendi spada
+sud
+sud
+ovest
+ovest
+giu
+ovest
+entra
+stordisci custode
+posa pergamena
+esci
+est
+su
+est
+sud
+sud
+est
+nord
+esamina statua
+prendi lancia
+sud
+ovest
+nord
+nord
+ovest
+giu
+ovest
+entra
+stordisci custode
+esci
+est
+su
+est
+sud
+sud
+esamina cavallo
+apri botola
+prendi scala
+nord
+nord
+ovest
+giu
+ovest
+entra
+stordisci custode
+taglia scala
+lega custode
+posa lancia
+stordisci custode
+esci
+est
+su
+est
+est
+giu
+entra biglietteria
+esamina borsetta
+prendi foulard
+nord
+su
+ovest
+ovest
+giu
+ovest
+entra
+stordisci custode
+imbavaglia custode
+nord
+esamina porta
+prendi giacca
+esamina giacca
+posa giacca
+prendi chiave
+sud
+ovest
+esamina scrivania
+apri cassetti
+prendi libro
+esamina libro
+posa libro
+posa chiave
+posa chiave
+spingi scaffale
+# solution: "prova con 1878"
+prova 1878
+prendi chiave
+prendi gioiello
+spingi scaffale
+est
+esci
+est
+sud
+sud
+ovest
+sud
+prendi libro
+nord
+est
+nord
+nord
+su
+est
+est
+giu
+entra biglietteria
+sud
+ovest
+apri cassa
+posa spada
+prendi tavoletta
+est
+nord
+nord
+esci

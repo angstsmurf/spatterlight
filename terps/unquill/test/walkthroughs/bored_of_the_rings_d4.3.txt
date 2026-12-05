@@ -1,0 +1,154 @@
+# Bored of the Rings, part 3: the Delta 4 disk release (zx/...Disk 3.sna)
+# From games/solutions/casa/56_Bored_of_the_Rings/Solution_72_Bored_of_the_Rings.txt
+# (CASA solution 72, Andrew Schultz; written for the C64 version)
+# Same commands as bored_of_the_rings.3.txt; the key presses (empty lines)
+# fall differently.  This release has no salt or slug: the pixie at the
+# gate of Dormor wants the basilisk gone, and the worn shades turn it to
+# cement in the marshes, so GET SALT / DROP SALT do nothing and part 3
+# scores 85.
+east
+get brick
+south
+east
+say hog
+get rope
+tie rope
+climb down
+
+pull rope
+get rope
+give brick
+look
+north
+north
+se
+se
+north
+north
+east
+south
+east
+east
+south
+east
+east
+north
+west
+north
+east
+east
+get shades
+wear shades
+west
+west
+south
+east
+south
+west
+west
+east
+east
+north
+west
+north
+east
+east
+south
+south
+west
+north
+get salt
+south
+east
+north
+east
+east
+east
+drop salt
+south
+east
+north
+north
+east
+east
+up
+up
+east
+east
+throw rope
+swing
+
+south
+east
+south
+west
+shoot ticket
+get ticket
+east
+ride train
+out
+ride train
+out
+north
+east
+east
+east
+up
+shoot pig
+down
+west
+down
+east
+east
+north
+get key
+south
+west
+west
+up
+west
+west
+west
+north
+swing
+
+west
+west
+south
+push button
+go lift
+
+push red
+out
+
+open door
+north
+get debugger
+south
+go lift
+
+push magenta
+out
+
+north
+west
+west
+south
+south
+west
+west
+west
+west
+in
+out
+attack kremlins
+in
+get scissors
+out
+north
+west
+south
+cut string
+put ring in microwave
+
+score

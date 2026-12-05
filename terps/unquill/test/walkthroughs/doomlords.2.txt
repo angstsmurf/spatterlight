@@ -1,0 +1,147 @@
+# Doomlords, part 2 (Simon Avery, 1988)
+# From games/solutions/casa/149_Doomlords/Solution_198_Doomlords.txt
+# (CASA solution 198, walk through by Dorothy Millard, Amstrad version)
+# The part starts from the password part 1 gives, not from a saved position.
+say rusalka
+# key: "Press any key to continue"
+
+i
+examine castle
+throw hook
+# key: "Press any key to continue"
+
+north
+north
+read sign
+east
+east
+north
+up
+get spade
+examine spade
+down
+south
+east
+get bowl
+examine bowl
+south
+south
+south
+get steel
+south
+west
+west
+west
+down
+east
+north
+east
+get flint
+examine flint
+north
+west
+west
+get straw
+examine straw
+east
+east
+examine fountain
+fill bowl
+look
+get water
+examine water
+drop water
+north
+examine statue
+twist ears
+get ears
+examine ears
+south
+east
+dig
+# key: "Press any key to continue"
+
+east
+north
+examine rabbit
+give straw
+look
+get lantern
+light lantern
+get lit
+drop steel
+drop flint
+south
+south
+examine rabbit
+give ears
+look
+get big
+north
+west
+west
+west
+west
+north
+north
+read sign
+open door
+# key: "Press any key to continue"
+
+down
+south
+south
+south
+get hair
+examine hair
+plait hair
+look
+get rope
+examine rope
+examine maiden
+look
+get small
+north
+open door
+# key: "Press any key to continue"
+
+drop small
+get princess
+examine princess
+west
+north
+north
+up
+west
+west
+up
+east
+east
+east
+south
+south
+tie rope
+climb rope
+# key: "Press any key to continue"
+
+south
+south
+south
+west
+west
+west
+west
+jump moat
+# key: "Press any key to continue"
+
+south
+south
+south
+east
+north
+north
+east
+east
+south
+east
+south

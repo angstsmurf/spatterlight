@@ -1,0 +1,147 @@
+# Talisman of Lost Souls (1991, Tony Kingsmith / The Guild)
+# From CASA solution 985 by Terri Sheehan (games/solutions/casa/701_Talisman_of_Lost_Souls/Solution_985_Talisman_Souls.txt)
+# the game knows the diagonals only as NW, NE, SW, SE
+# Spectrum tape: key press for the loading screen
+
+inventory
+examine child
+talk child
+examine gold
+north
+north
+examine gnome
+talk gnome
+give gold
+east
+north
+east
+examine woodpile
+move woodpile
+nw
+west
+north
+north
+take jug
+examine jug
+south
+east
+examine sign
+read map
+north
+north
+west
+west
+take spade
+north
+west
+north
+examine man
+talk man
+east
+east
+east
+examine pool
+tie rope
+lower jug
+west
+west
+west
+give jug
+read note
+east
+east
+north
+east
+east
+examine statue
+examine foot
+rub foot
+examine pearl
+north
+examine log
+move log
+down
+examine walls
+pull lever
+west
+take bone
+examine bone
+east
+up
+south
+west
+west
+north
+north
+examine ghost
+talk ghost
+se
+dig soil
+examine amulet
+drop spade
+east
+ne
+north
+nw
+say kinayu
+# key press
+
+north
+examine man
+talk man
+give amulet
+north
+east
+give bone
+take vapour
+examine vapour
+west
+examine mirror
+move mirror
+west
+examine shelf
+examine freeze
+east
+north
+drop note
+north
+examine beggar
+west
+north
+north
+nw
+north
+ne
+examine cart
+sw
+south
+se
+north
+north
+sw
+north
+nw
+east
+examine workers
+cast freeze
+north
+up
+east
+south
+examine birch
+examine bark
+break bark
+read message
+north
+east
+east
+unlock door
+east
+east
+read notice
+up
+cast vapour
+up
+say urdor
+# key press for the closing message
+

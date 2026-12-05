@@ -1,0 +1,67 @@
+# Fantasy Parte 1: L'Incantesimo (La Rosa Scarlatta, Epic 3000 n.3, B.D.B. 1986)
+# From 'FANTASY (La Rosa Scarlatta) - Parte 1' in Epic 3000 n.4,
+# archive.org Epic3000 Epic3000-4 OCR, scan page n22.
+# key: loading screen (the .tzx has none; there it is a harmless empty command)
+
+# key: title page
+
+ovest
+esamina il cespuglio
+raccogli le more
+sud
+nord
+esamina il fiore
+annusa la rosa
+# the solution has an unexplained "R" here; left out
+prendi la rosa
+nord
+est
+est
+sud
+sud
+bussa alla casa del mago
+mostragli la rosa
+seguilo
+prendi aquila
+esamina il libro sul leggio
+impara incantesimo
+esci
+entra nelle scuderie
+rovista tra il fieno
+esci
+entra nella locanda
+offri da bere a tutti
+chiedi al vecchio cosa vuole
+offrigli un pasto caldo
+esci
+nord
+nord
+ovest
+ovest
+ovest
+attraversa il ponte
+sali su per la collina
+guarda per la finestra
+entra
+regalagli il flauto
+accetta il suo dono
+esci
+sud
+sud
+# NORDEST would be read as NORD
+ne
+nord
+tuffati in acqua e nuota
+arrampicati su per il tronco
+vengo nel nome di aaren dor
+scendi
+tuffati e nuota
+sud
+entra nella torre
+sali per le scale
+pronuncia incantesimo
+aspetta
+guarda
+raccogli la spada
+# key: after the ending
+

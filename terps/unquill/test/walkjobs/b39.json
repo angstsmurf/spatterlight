@@ -1,0 +1,234 @@
+[
+ {
+  "id": 57,
+  "slug": "bored_of_the_rings",
+  "title": "Bored of the Rings",
+  "alts": [
+   "Bored of the Rings"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/56_Bored_of_the_Rings/Solution_72_Bored_of_the_Rings.txt"
+  ],
+  "other_refs": [
+   "MicroHobby 1989-3 p56; Sinclair User 1988-1 p74; Sinclair User 1988-2 p85; ZX Magazín 2002-1 p14"
+  ],
+  "files": [
+   "48K/Fergus M/BORED1.SNA",
+   "48K/Fergus M/BORED2.SNA",
+   "48K/Fergus M/BORED3.SNA",
+   "cpcquill/cdt_collection/Bored of the Rings _E_ - Side A/Bored of the Rings (E) - Side A.cdt",
+   "cpcquill/cdt_collection/Bored of the Rings _E_ - Side B/Bored of the Rings (E) - Side B.cdt",
+   "cpcquill/tosec_dsk/Bored of the Rings _1985__Silversoft_/Bored of the Rings (1985)(Silversoft).dsk",
+   "zx/Bored of the Rings Disk 1.sna",
+   "zx/Bored of the Rings Disk 2.sna",
+   "zx/Bored of the Rings Disk 3.sna",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings (Delta 4) - Side A.tap",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings (Delta 4) - Side B.tap",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 1 - Side 1.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 1 - Side 2.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 2 - Side 1.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 2 - Side A.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 2 - Side B.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 3 - Side A.tzx",
+   "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 3 - Side B.tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (CRL).tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (Silversoft).tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side B (CRL).tzx",
+   "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side B (Silversoft).tzx",
+   "zxdb/0006036 Bored of the Rings/r3/Bored Of The Rings - Side 1 (GI Games).tzx",
+   "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings - Side 1 (Zenobi).tzx",
+   "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings.dsk"
+  ]
+ },
+ {
+  "id": 209,
+  "slug": "flook",
+  "title": "Flook (E)",
+  "alts": [
+   "Flook (E)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/4908_Flook/Solution_8409_Flook.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cdt_collection/Flook _E_/Flook (E).cdt"
+  ]
+ },
+ {
+  "id": 223,
+  "slug": "galaxias",
+  "title": "Galaxias",
+  "alts": [
+   "Galaxias"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/628_Galaxias/Solution_887_Galaxias.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Galaxias _1986__Global Software_/Galaxias (1986)(Global Software).dsk",
+   "firebird/GALAXIAS.TAP",
+   "firebird/GALAXIAS.TZX",
+   "zx/Galaxias.z80"
+  ]
+ },
+ {
+  "id": 551,
+  "slug": "tizpan_lord_of_the_jungle",
+  "title": "Tizpan, Lord of the Jungle",
+  "alts": [
+   "Tizpan - Saviour of the Jungle (1990)(Simon Avery)",
+   "Tizpan, Lord of the Jungle"
+  ],
+  "plat": "CPC,ZX",
+  "sols": [
+   "games/solutions/casa/3542_Tizpan_Lord_of_the_Jungle/Solution_6929_Tizpan_Simon_Avery.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/tosec_dsk/Tizpan - Saviour of the Jungle _1990__Simon Avery_/Tizpan - Saviour of the Jungle (1990)(Simon Avery).dsk",
+   "zxdb/0010942 Tizpan_ Lord of the Jungle/TIZPAN.TZX",
+   "zxdb/0010942 Tizpan_ Lord of the Jungle/r1/Tizpan (The Guild).tzx"
+  ]
+ },
+ {
+  "id": 581,
+  "slug": "welladay",
+  "title": "Welladay (1990)(Simon Avery)",
+  "alts": [
+   "Welladay (1990)(Simon Avery)"
+  ],
+  "plat": "CPC",
+  "sols": [
+   "games/solutions/casa/583_Welladay/Solution_829_Welladay.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "cpcquill/cpc_tapes/Welladay _UK_/Welladay__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Welladay _1990__Simon Avery_/Welladay (1990)(Simon Avery).dsk"
+  ]
+ },
+ {
+  "id": 28,
+  "slug": "argon_l_orrore_di_providence",
+  "title": "Argon: L'Orrore di Providence",
+  "alts": [
+   "Argon: L'Orrore di Providence"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking11_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking11.pdf/page/n5/mode/1up",
+    "Viking n.11, solutions of Viking n.10"
+   ]
+  ],
+  "files": [
+   "zxdb/0027181 Argon_ L_Orrore di Providence/Argon-LOrroreDiProvidence.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.11, solutions of Viking n.10. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 170,
+  "slug": "e_t_in_action_parte_2_l_astr",
+  "title": "E.T. in Action Parte 2: L'Astronave",
+  "alts": [
+   "E.T. in Action Parte 2: L'Astronave"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Epic3000_Epic3000-3_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Epic3000/Epic3000-3.pdf/page/n22/mode/1up",
+    "Epic 3000 n.3, solutions of issue 2"
+   ]
+  ],
+  "files": [
+   "zxdb/0027354 E.T. in Action Parte 2_ L_Astronave/ETInAction2.z80"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n22: Epic 3000 n.3, solutions of issue 2. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 294,
+  "slug": "jonathan_thompson_oregon",
+  "title": "Jonathan Thompson: Oregon",
+  "alts": [
+   "Jonathan Thompson: Oregon"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking09_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking09.pdf/page/n5/mode/1up",
+    "Viking n.9, solutions of Viking n.8"
+   ]
+  ],
+  "files": [
+   "zxdb/0027171 Jonathan Thompson_ Oregon/JonathanThompson-Oregon.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n5: Viking n.9, solutions of Viking n.8. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 375,
+  "slug": "morgan_tyler_star_plague",
+  "title": "Morgan Tyler: Star Plague",
+  "alts": [
+   "Morgan Tyler: Star Plague"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/web/archive.org_download_Viking-Adventures_Viking05_djvu.txt"
+  ],
+  "other_refs": [
+   [
+    "magazine scan with page (full solution)",
+    "https://archive.org/details/Viking-Adventures/Viking05.pdf/page/n16/mode/1up",
+    "Viking n.5, solutions of Viking n.4"
+   ]
+  ],
+  "files": [
+   "zxdb/0027174 Morgan Tyler_ Star Plague/MorganTyler-StarPlague.tzx"
+  ],
+  "sol_notes": [
+   "OCR of the whole magazine issue; the solution is around scan page n16: Viking n.5, solutions of Viking n.4. The text is Italian; commands are Italian (e.g. NORD/SUD/EST/OVEST, PRENDI, ESAMINA)."
+  ]
+ },
+ {
+  "id": 606,
+  "slug": "energem_enigma_the",
+  "title": "Energem Enigma, The",
+  "alts": [
+   "Energem Enigma, The"
+  ],
+  "plat": "ZX",
+  "sols": [
+   "games/solutions/casa/173_Energem_Enigma_The/Solution_7093_Energem_Enigma.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Precis/ENIGMA.SNA"
+  ],
+  "sol_notes": [
+   "The solution is for the C64 version; the batch for Enigma (b29) found that ENIGMA.SNA is this game, not Enigma."
+  ]
+ }
+]

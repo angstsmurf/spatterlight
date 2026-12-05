@@ -1,0 +1,282 @@
+# Kontrabant 2 (Zelezniki/Radio Student 1985), ZX, Serbo-Croatian release
+# Solution: Slovenian command list kontrabant2-resitev.txt (iskra-delta idp-quill)
+# and brutaldeluxe.fr solution_en.txt; words translated to this release's vocabulary
+# key press for the loading screen
+
+van
+i
+j
+i
+s
+uzmi sibice
+s
+ukljuci spectrum
+s
+baci trafo
+z
+uzmi iglu
+jz
+i
+j
+i
+i
+ji
+sij koze
+uzmi odelo
+z
+j
+z
+uzmi kip
+sz
+z
+j
+z
+prodaj kip
+s
+kupi udice
+ji
+sz
+s
+unutra
+odelo situla
+van
+i
+j
+j
+z
+z
+s
+uzmi drvo
+s
+upali vatru
+uzmi med
+sz
+s
+i
+j
+j
+z
+z
+daj med
+unutra
+uzmi proteusa
+van
+s
+s
+sz
+s
+z
+uzmi smolu
+smola situla
+i
+sz
+s
+i
+j
+i
+uhvati zabu
+j
+i
+daj zabu
+s
+s
+s
+z
+jz
+# the sign room ("u cetvrt otvoren u pola zatvoren"): the response entry for
+# north needs CHANCE 20 and flag 28 in 31..44; flag 28 is never set by the
+# game and stays below 30 here, so north never opens (600 tries checked).
+# The rest of the translated list is kept but does not get anywhere.
+s
+s
+s
+s
+s
+baci spectrum
+uzmi jantar
+z
+j
+j
+baci proteusa
+z
+prognoza vremena
+daj smolu
+daj sibice
+i
+uzmi novac
+j
+ji
+harfa prsten
+si
+natakni prsten
+j
+ubij atilu
+da
+obuci runo
+uzmi glavu
+j
+i
+unutra
+i
+s
+daj glavu
+uzmi emonca
+i
+j
+van
+si
+daj iglu
+uzmi lopatu
+j
+si
+unutra
+i
+zakopaj emonca
+j
+van
+si
+j
+jz
+z
+unutra
+uzmi kremu
+van
+j
+si
+j
+j
+i
+si
+j
+jz
+s
+daj kremu
+obuci gace
+s
+fukaj teodoru
+uzmi sibu
+j
+udri vraga
+uzmi vile
+i
+z
+vile vino
+ji
+j
+si
+z
+j
+i
+uzmi lobanju
+i
+pojedi lobanju
+si
+i
+uzmi zene
+ji
+i
+i
+zene cupriju
+j
+j
+j
+jz
+cupriju sokola
+i
+si
+prodaj sokola
+j
+z
+j
+daj djerdan
+uzmi kraljevstvo
+s
+i
+unutra
+kraljevstvo konja
+van
+z
+ji
+j
+j
+si
+j
+uzmi vilu
+z
+z
+i
+i
+z
+j
+j
+spasi devojku
+z
+i
+si
+s
+probudi lazara
+j
+j
+uzmi pasulj
+ji
+pasulj kafu
+si
+jz
+kafu pusku
+j
+jz
+baci microdrive
+uzmi biser
+z
+biser lek
+j
+ozdravi metoda
+uzmi azbuku
+s
+i
+daj azbuku
+uzmi bajke
+j
+jz
+z
+z
+s
+daj bajke
+uzmi lipu
+s
+sz
+z
+upucaj kozoroga
+baci pusku
+uzmi kamen
+z
+si
+si
+unutra
+sadni lipu
+j
+j
+s
+i
+j
+j
+j
+z
+baci udice
+uzmi sol
+s
+s
+sz
+z
+z
+si
+si
+ozdravi franca
+sol glavu
+j
+odkopaj emonca
+daj emonca
+ubij posast
+uzmi kljuc
+z
+odkljucaj vrata

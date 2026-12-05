@@ -1,0 +1,274 @@
+# The Adventures of Zebedee Gonig (Darren Thomas / WoW Software)
+# From CASA 1212 Solution_1648_Adventures_of_Zebedee_Gonig.txt
+# (Terri Sheehan, 2009-01-11, Amstrad).
+# Diagonals are NE/NW/SE/SW: the parser reads NORTHEAST as NORT(H).
+# Press any key to continue (after the story)
+
+inventory
+get p45
+examine p45
+get letter
+read letter
+drop letter
+north
+examine mousetrap
+get cheese
+get key
+examine key
+south
+south
+examine statue
+get note
+read note
+drop note
+unlock door
+drop key
+south
+sw
+nw
+give p45
+north
+# three Press any key pages in the palace
+
+
+
+get brick
+examine brick
+se
+ne
+se
+east
+east
+drop brick
+south
+south
+get pint
+examine pint
+north
+north
+north
+nw
+east
+south
+get ham
+north
+north
+north
+east
+north
+up
+get pole
+examine box
+up box
+get cake
+examine cake
+up box
+down
+south
+south
+sw
+east
+south
+examine vegetables
+get camera
+examine camera
+eat ham
+examine gravel
+get skeleton key
+examine skeleton key
+north
+west
+get brick
+west
+west
+nw
+north
+north
+unlock chest
+examine chest
+pull handle
+drop skeleton key
+get sledgehammer
+examine sledgehammer
+south
+south
+se
+east
+east
+drop sledgehammer
+drop pole
+drop brick
+east
+up
+up
+examine branches
+get salt
+examine salt
+down
+down
+west
+north
+ne
+east
+north
+up
+sprinkle salt
+look
+get book
+read book
+feel book
+drop bag
+get staff
+examine staff
+down
+south
+south
+sw
+drop book
+drop camera
+get pole
+get brick
+west
+west
+nw
+sw
+se
+drop staff
+nw
+drop brick
+sw
+west
+get sceptre
+examine sceptre
+get screwdriver
+examine screwdriver
+east
+drop pole
+south
+examine tapestry
+unscrew tapestry
+drop screwdriver
+examine maps
+north
+ne
+se
+drop sceptre
+nw
+get brick
+ne
+se
+east
+drop brick
+east
+get camera
+get sledgehammer
+east
+up
+east
+jump e
+se
+examine boulder
+hit boulder
+look
+drop sledgehammer
+get dinghy
+get vase
+nw
+drop dinghy
+south
+se
+examine mannequin
+examine hat
+get hat
+examine mannequin
+examine wig
+get wig
+wear wig
+wear hat
+take photo
+examine photo
+nw
+south
+south
+south
+examine orchard
+get spade
+examine spade
+north
+north
+north
+north
+ne
+east
+get jewel
+examine jewel
+se
+examine ogre
+give lager
+get chalice
+examine chalice
+nw
+west
+sw
+west
+west
+down
+west
+drop cake
+south
+dig
+look
+get daffodil
+north
+drop spade
+west
+get brick
+west
+nw
+drop brick
+sw
+se
+drop vase
+drop jewel
+drop chalice
+drop daffodil
+remove hat
+drop hat
+nw
+sw
+south
+south
+east
+east
+get glasses
+examine glasses
+wear glasses
+se
+remove wig
+shout shreen
+examine baldheed
+say shreen
+look
+get crown
+nw
+west
+west
+west
+west
+examine junk
+get pearl
+east
+east
+south
+south
+south
+give photo
+look
+get coin
+south
+north
+ne
+se
+drop coin
+drop crown
+drop pearl

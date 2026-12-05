@@ -1,0 +1,103 @@
+# Adult Two (Simon Avery, 1990)
+# from CASA 1211, solution 9488 by Dorothy Millard (Amstrad version);
+# solution 1646 by David Lodge used for SCREW LADY
+examine club
+west
+down
+south
+get tampon
+examine tampon
+north
+north
+examine urinal
+look
+get dog
+examine dog
+south
+west
+get coat
+examine coat
+look
+get money
+examine money
+wear coat
+east
+up
+east
+south
+up
+south
+west
+examine lady
+talk lady
+screw lady
+examine bed
+east
+north
+down
+north
+north
+examine bouncer
+talk bouncer
+pay bouncer
+north
+north
+north
+examine pier
+east
+get card
+examine card
+west
+south
+south
+east
+examine tramp
+talk tramp
+give dog
+west
+south
+south
+west
+down
+north
+turn on tap
+fill bottle
+south
+up
+east
+north
+north
+west
+west
+examine man
+talk man
+show card
+down
+examine barmaid
+talk barmaid
+give bottle
+south
+examine stripper
+talk stripper
+give tampon
+examine frock
+wear frock
+north
+up
+east
+east
+east
+east
+south
+south
+examine couple
+talk couple
+give condom
+get key
+examine key
+north
+north
+north
+examine house
+unlock door
+east

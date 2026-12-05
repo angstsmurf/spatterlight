@@ -1,0 +1,110 @@
+# Robin of Sherlock (Silversoft/Delta 4), part two, first visit
+# From games/solutions/casa/450_Robin_of_Sherlock/Solution_10686_Robin_of_Sherlock
+# (CASA solution 10686, Spectrum 48K, author not named)
+# Loads the position part one kept.
+# key: the .z80 disks' loading screen (elsewhere an empty input that does nothing)
+
+# key: "Load the data saved from the end of the last section"
+
+east
+# key: Little Red Rambohood beats the wolf
+
+east
+# A turn here keeps Gisbourne from capturing Robin on the main road.
+wait
+get bucket
+south
+south
+south
+south
+south
+south
+south
+west
+south
+wear hat
+in
+# key: the guard lets the "tradesman" in
+
+south
+south
+# The first GET FLAG only shows the Sheriff dropping it; one more takes it.
+get flag
+get flag
+north
+north
+out
+remove hat
+north
+# A turn here keeps Gisbourne from capturing Robin at the bishop
+# (the solution: if captured, USE VASELINE and walk back).
+wait
+east
+north
+north
+north
+north
+west
+west
+west
+west
+rob bishop
+get gold
+south
+south
+north
+east
+east
+north
+north
+examine bookcase
+# key: the hidden door opens
+
+down
+wait
+up
+# The first UP only shows Dorothy taking Toto; a second one climbs.
+up
+out
+# key: the bookcase door closes
+
+west
+north
+north
+talk to bears
+tell me about yourself
+talk to goldilox
+tell me about yourself
+west
+west
+enter shed
+# key: Robin unlocks the shed
+
+get cab
+leave shed
+# key: the shed door closes
+
+east
+east
+north
+north
+east
+east
+east
+east
+east
+# The first WEST only shows the cabbie driving off; one more walks.
+west
+west
+west
+south
+west
+in
+# key: Grandma sees the white flag
+
+out
+east
+east
+south
+east
+y

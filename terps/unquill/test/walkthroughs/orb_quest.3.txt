@@ -1,0 +1,237 @@
+# Orb Quest (Paul and Timothy Stitt), CPC tape part 3
+# Solution: CASA 1019, Solution 1384, by Terri Sheehan (Spectrum 128K)
+# the password from part 2
+coron
+# two key presses
+
+
+examine opening
+enter opening
+# key press
+
+down
+north
+# two key presses: the battle
+
+
+examine straw
+# key press
+
+take message
+read message
+examine bars
+point ring at bars
+# key press
+
+climb through hole
+# key press
+
+search guard
+# key press
+
+take keys
+take axe
+west
+north
+examine tree
+cut branches
+# key press
+
+chop tree
+# key press
+
+examine stump
+take box
+examine box
+open box
+# key press
+
+take book
+take string
+read book
+# key press
+
+north
+open door
+unlock door
+# key press
+
+up
+# diagonals must be typed NE/NW/SE/SW: NORTHEAST reads as NORTH
+# you can carry only a few things, so drop what is done with
+drop message
+drop book
+drop keys
+# CPC map: the route below follows this release's rooms, not the Spectrum solution's
+west
+ne
+take potion
+examine potion
+sw
+north
+open cupboard
+search clothes
+# key press
+
+take file
+south
+east
+east
+north
+take shovel
+take crowbar
+south
+sw
+close coffin
+bury coffin
+# key press
+
+take amulet
+examine amulet
+wear amulet
+ne
+south
+examine grate
+# key press
+
+north
+ne
+down
+dig
+# key press
+
+drop shovel
+up
+sw
+tie string to rock
+south
+# ATTRACT DOOR(KEY) with the rock on the string, the CPC's LOWER ROCK
+attract doorkey
+take doorkey
+drop rock
+north
+west
+west
+nw
+take tankard
+drug tankard
+give tankard
+# key press
+
+search cook
+# key press
+
+take note
+read note
+drop note
+unlock door
+drop doorkey
+south
+take pie
+north
+put file in pie
+se
+east
+east
+east
+take acid
+take tome
+read tome
+drop tome
+west
+west
+south
+# the solution's POUR ACID is CORRODE BOLTS here; SAY TO BARBARIAN, then PUSH STATUE
+corrode bolts
+# key press
+
+say to barbarian
+push statue
+# key press
+
+east
+move drawers
+# key press
+
+open trap
+down
+move painting
+# key press
+
+crawl in
+examine alcove
+# key press
+
+take shards
+crawl out
+# key press
+
+up
+west
+north
+west
+west
+give shards
+say to blacksmith
+forge sword
+# key press
+
+east
+east
+east
+east
+north
+say to guard
+give pie
+# key press
+
+drug jug
+# key press
+
+# key press
+
+south
+west
+west
+west
+west
+give medallion
+# key press
+
+take helm
+wear helm
+ne
+east
+south
+move boulder
+down
+# the sewer maze
+east
+north
+east
+south
+east
+take scroll
+read scroll
+attack balrog
+# key press
+
+east
+east
+down
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+caldo
+# key press
+
+arise dead
+# key press
+

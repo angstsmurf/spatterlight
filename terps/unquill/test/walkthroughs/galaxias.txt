@@ -1,0 +1,114 @@
+# Galaxias (Delta 4 / Global Software, 1986)
+# From games/solutions/casa/628_Galaxias/Solution_887_Galaxias.txt
+# (CASA solution 887, walkthrough by Terri Sheehan, May 2000)
+# The first line is a key press for the .z80 loading screen; the tape and
+# CPC versions take it as an empty command.
+# Departures from the solution:
+# - the hidden door is in the engine room: SOUTH, SOUTH, EAST from the
+#   bridge (the solution has one SOUTH), and back WEST, NORTH, NORTH;
+# - after TELEPORT back to the ship, EAST and NORTH to the bridge before
+#   TYPE GRAFLON;
+# - DROP GOLD before TAKE PROBE (the gold bar is not needed and the CPC
+#   version says "You cannot carry more").
+# The game has no score.
+
+east
+in
+south
+south
+east
+examine floor
+down
+take gold
+up
+west
+north
+north
+help
+type list planets
+type akrol
+east
+east
+north
+say jekra
+south
+west
+west
+teleport
+east
+north
+type graflon
+south
+south
+examine waterfall
+south
+take covalium
+north
+north
+north
+teleport
+east
+north
+type akrol
+east
+east
+north
+drop covalium
+south
+west
+west
+teleport
+east
+north
+drop map
+type station
+east
+east
+take lance
+west
+west
+north
+north
+north
+north
+type septule
+down
+south
+east
+north
+take pass card
+south
+west
+north
+up
+teleport
+east
+north
+type akrol
+west
+melt ice
+look
+take rifle
+east
+teleport
+east
+north
+drop rifle
+take map
+type zagro
+west
+west
+drop gold
+take probe
+east
+south
+south
+south
+east
+south
+insert pass card
+type
+type deactivate floor
+open door
+east
+take crystal

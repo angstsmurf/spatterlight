@@ -1,0 +1,93 @@
+# Yarkho: Il Segreto di Obnyr (Viking, ZX Spectrum)
+# Solution: Viking n.7, solutions of Viking n.6
+# (games/solutions/web/archive.org_download_Viking-Adventures_Viking07_djvu.txt)
+# key presses: loading screen, title page
+
+
+# password asked at the start: MAGIA (the solution's first word)
+magia
+su
+est
+giu
+prendi ascia
+su
+ovest
+giu
+ovest
+sali albero
+prendi fune
+giu
+abbatti albero
+esamina albero
+entra tronco
+giu
+prendi roccia
+su
+esci
+est
+su
+est
+giu
+posa ascia
+giu
+prendi roccia
+esamina voragine
+dici wulfryn
+entra fenditura
+ovest
+sud
+prendi roccia
+nord
+est
+est
+dici eeglyn
+su
+entra grotta
+prendi roccia
+esci
+vola
+aspetta
+aspetta
+su
+esamina jabba
+esamina jabba
+est
+calati pozzo
+taglia tentacoli
+risali
+ovest
+prendi lanterna
+prendi chiavi
+giu
+dici sneekyn
+entra apertura
+sud
+mordi fungo
+nord
+est
+est
+prendi frammento
+prendi radici
+ovest
+ovest
+sud
+sud
+sud
+esamina camera
+libera prigionieri
+nutri prigionieri
+est
+nord
+esamina cadaveri
+prendi attrezzi
+nord
+scava
+# key press: the fall into the antechamber waits for a key
+
+sud
+sali trono
+posa frammento
+scendi
+# key presses: two "Premi un tasto" pages before the congratulations and the move count
+
+

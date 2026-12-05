@@ -1,0 +1,66 @@
+# Murder Off Miami (CRL, 1986), part 1
+# From CASA solution 7196, walkthrough by Dorothy Millard (C64 version).
+# key: loading screen (Spectrum Side 1); elsewhere the title key
+# key: title (an empty command, "What?", where there is no loading screen)
+
+
+inventory
+examine desk
+get magnifying glass
+examine ash tray
+examine phone
+stand up
+read radiogram
+read memo
+examine hatstand
+get coat
+wear coat
+out
+# key: the launch picture waits for a key on the Spectrum
+
+talk gurdon
+ask about blane
+wait
+wait
+wait
+wait
+wait
+wait
+# two keys: the arrival at the yacht and the sketch-plan wait for a key
+
+
+get keys
+talk captain
+ask about statement
+talk rocksavage
+ask about statement
+read note
+# wait for the statements of Stodart and Ringbottom
+wait
+out
+west
+down
+down
+west
+south
+unlock door
+open door
+in
+wait
+out
+close door
+north
+east
+up
+up
+east
+in
+# wait until the game asks to save the position
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
