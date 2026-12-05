@@ -923,6 +923,12 @@ static NSFont *fontNamedInDefaults(NSString *name, CGFloat size) {
     }];
 
     autoMapTheme.bufferNormal.font = [NSFont fontWithName:@"Helvetica" size:13];
+    // Lines no taller than the font size, so that graphics printed as text
+    // (box drawing, shading and blocks, as UnQuill prints frames) meet
+    // between lines without gaps.
+    [autoMapTheme.bufferNormal updateParagraphStyle:^(NSMutableParagraphStyle *para) {
+        para.maximumLineHeight = 13;
+    }];
 
     [autoMapTheme populateStyles];
 
