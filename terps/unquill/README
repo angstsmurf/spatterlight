@@ -9,7 +9,7 @@ the interpreter cannot tell, and -p N, which starts at part N of a tape or
 disk that holds several.
 
 It reads Spectrum .sna, .z80, .tzx, .mgt (+D disk) and .trd (TR-DOS disk)
-files, CPCEMU .sna snapshots, VICE .s64 snapshots and C64 .t64 tape and .d64
+files, CPCEMU .sna snapshots, CPC .cdt tape and .dsk disk images, VICE .s64 snapshots and C64 .t64 tape and .d64
 disk images. Lines
 starting with # are the interpreter's own commands (#undo, #save, #restore,
 #restart, #quit, #transcript, #help, and #part N on a tape or disk with several

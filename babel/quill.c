@@ -14,7 +14,7 @@
 
 #define FORMAT quill
 #define HOME_PAGE "http://ifarchive.org/if-archive/programming/quill/"
-#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx,.mgt,.trd"
+#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx,.mgt,.trd,.cdt,.dsk"
 #define NO_METADATA
 #define NO_COVER
 
@@ -25,6 +25,7 @@
 #include <string.h>
 #include "md5.h"
 #include "../terps/unquill/c64find.h"
+#include "../terps/unquill/cpcfind.h"
 
 enum { ARCH_SPECTRUM = 'S', ARCH_CPC = 'C', ARCH_C64 = '6' };
 
@@ -367,10 +368,19 @@ static int32 claim_story_file(void *storyvp, int32 extent)
 	 return INVALID_STORY_FILE_RV;
 
      /* TZX tape image: walk the block list and scan CODE data block payloads
-      * for the Quill colour-definition table. */
+      * for the Quill colour-definition table. A CPC tape (.cdt) is a TZX
+      * file too, searched as UnQuill searches it. */
      if (extent >= 10 && !memcmp(zxmemory, "ZXTape!\x1a", 8))
-         return tzx_is_quill((const unsigned char *)zxmemory, extent)
+         return tzx_is_quill((const unsigned char *)zxmemory, extent) ||
+                cpc_file_has_quill((const unsigned char *)zxmemory, (size_t)extent)
                 ? VALID_STORY_FILE_RV : INVALID_STORY_FILE_RV;
+
+     /* A CPC .dsk disk image, its files and then its sectors searched as
+      * UnQuill searches them. */
+     if ((!memcmp(zxmemory, "MV - CPC", 8) ||
+	  !memcmp(zxmemory, "EXTENDED", 8)) &&
+	 cpc_file_has_quill((const unsigned char *)zxmemory, (size_t)extent))
+	 return VALID_STORY_FILE_RV;
 
      if (extent == 819200 &&
 	 mgt_is_quill((const unsigned char *)zxmemory))

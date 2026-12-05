@@ -50,6 +50,7 @@
 				<string>public.t64</string>
 				<string>public.mgt</string>
 				<string>public.trd</string>
+				<string>public.cdt</string>
 				<string>public.dsk</string>
 			</array>
 			<key>QLThumbnailMinimumDimension</key>

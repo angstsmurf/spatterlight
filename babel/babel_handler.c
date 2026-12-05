@@ -177,11 +177,22 @@ static char *deeper_babel_init(char *story_name, void *bhp, char *buffer)
     best_candidate=-1;
 
     if (ext) /* pass 1: try best candidates */
+    {
+        /* Spatterlight: a module's guess (NO_REPLY_RV) yields to a later
+         * module that lists the extension too and claims the file outright:
+         * Level 9's search for unknown a-code guesses at a Quill game's CPC
+         * disk (Welladay), whose Quill database the quill module finds. */
+        int guess=-1;
         for(i=0;treaty_registry[i];i++)
             if (treaty_registry[i](GET_FILE_EXTENSIONS_SEL,NULL,0,buffer,TREATY_MINIMUM_EXTENT) >=0 &&
-                extension_listed(buffer,ext) &&
-                treaty_registry[i](CLAIM_STORY_FILE_SEL,bh->story_file,bh->story_file_extent,NULL,0)>=NO_REPLY_RV)
-                break;
+                extension_listed(buffer,ext))
+            {
+                int32 l=treaty_registry[i](CLAIM_STORY_FILE_SEL,bh->story_file,bh->story_file_extent,NULL,0);
+                if (l==VALID_STORY_FILE_RV) break;
+                if (l==NO_REPLY_RV && guess<0) guess=i;
+            }
+        if (!treaty_registry[i] && guess>=0) i=guess;
+    }
     if (!ext || !treaty_registry[i]) /* pass 2: try all candidates */
     {
 

@@ -282,6 +282,13 @@ initgame), each naming the sizes again.
       screen.c) until something else is printed, a beep, a clear, or the
       game waits for the player, and is drawn with the inks of that moment.
       Text printed before a later INK keeps its colours.
+- [x] The app opens CPC `.cdt` and `.dsk` images. The tape and disk
+      search is in `cpcfind.c`, shared with Babel's `quill.c`, which claims
+      a `.cdt` or `.dsk` image only if a CPC game is found in it (135 of the
+      141). Level 9 lists `.dsk` before Quill and its loose search for
+      a-code guessed at Welladay, so Babel now lets a module's guess yield
+      to a later module that claims the file outright. The app's `.dsk`
+      allow-list in GameImporter.m includes `quill`.
 
 ## Spectrum tapes, +3 disks and early runners — done
 

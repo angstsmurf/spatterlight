@@ -16,6 +16,7 @@
  * in c64find.c; c64diskimage reads the disks. */
 #include "../c64diskimage/c64diskimage.h"
 #include "c64find.h"
+#include "cpcfind.h"
 
 #include "../common_utils/dsk_image.h"
 
@@ -453,59 +454,6 @@ static ushort find_signature(const uchar *mem, ushort base)
 	    return at;
     }
     return 0;
-}
-
-/* Test whether a Quill database is self-consistent when the buffer 'buf'
- * (length 'len', signature at byte offset 'sigoff') is loaded at absolute
- * address 'base', interpreted with the early (late=0) or later (late=1) header
- * layout. The header stores absolute addresses for its tables, so only the
- * correct base makes every table pointer -- and every word-sized entry within
- * the location, object, message and connection tables -- fall inside the loaded
- * image. Returns 1 when all those pointers are in range. */
-static int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
-			       unsigned base, int late)
-{
-    unsigned end = base + (unsigned)len;
-    size_t   zp  = sigoff + 13 + (late ? 1 : 0);   /* buffer offset of zxptr */
-    unsigned nobj, nloc, nmsg, i;
-    unsigned resptab, proctab, objtab, loctab, msgtab, conntab, vocab;
-
-#define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
-#define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
-
-    if (sigoff + 34 >= len) return 0;              /* header must fit in buffer */
-
-    nobj = buf[sigoff + 14];
-    nloc = buf[sigoff + 15];
-    nmsg = buf[sigoff + 16];
-    if (!nobj || !nloc || !nmsg) return 0;
-
-    resptab = W16(zp + 4);
-    proctab = W16(zp + 6);
-    objtab  = W16(zp + 8);
-    loctab  = W16(zp + 10);
-    msgtab  = W16(zp + 12);
-    conntab = W16(zp + 14 + (late ? 2 : 0));
-    vocab   = late ? W16(zp + 18) : W16(zp + 16);
-
-    /* The header pointers, and the full extent of each word-pointer table,
-     * must lie within the loaded image. */
-    if (!INIMG(resptab) || !INIMG(proctab) || !INIMG(vocab))   return 0;
-    if (!INIMG(objtab)  || !INIMG(objtab  + 2*nobj))           return 0;
-    if (!INIMG(loctab)  || !INIMG(loctab  + 2*nloc))           return 0;
-    if (!INIMG(msgtab)  || !INIMG(msgtab  + 2*nmsg))           return 0;
-    if (!INIMG(conntab) || !INIMG(conntab + 2*nloc))           return 0;
-
-    /* Each entry of those tables is itself a pointer into the image. */
-    for (i = 0; i < nloc; i++) if (!INIMG(W16(loctab  - base + 2*i))) return 0;
-    for (i = 0; i < nobj; i++) if (!INIMG(W16(objtab  - base + 2*i))) return 0;
-    for (i = 0; i < nmsg; i++) if (!INIMG(W16(msgtab  - base + 2*i))) return 0;
-    for (i = 0; i < nloc; i++) if (!INIMG(W16(conntab - base + 2*i))) return 0;
-
-    return 1;
-
-#undef W16
-#undef INIMG
 }
 
 /* How many of the location, object and message texts start just after a
@@ -1161,58 +1109,6 @@ static int bad_action_entries(ushort zxptr)
     return bad;
 }
 
-/* Whether every entry of both tables, as dbver numbers the actions, has only
- * known conditions (0 to 15) and actions, all of it in memory: a stricter
- * test than zx_quill_consistent(), for a database looked for anywhere. */
-static int tables_sound(ushort zxptr)
-{
-    int t, n;
-    long e, c;
-
-    for (t = 0; t < 2; t++)
-	for (e = probe_word(zxptr + 1 + 4 + 2 * t); ; e += 4)
-	{
-	    if ((n = probe_byte(e)) < 0)
-		return 0;
-	    if (n == 0)
-		break;
-	    for (c = probe_word(e + 2); (n = probe_byte(c)) != 0xFF;
-		 c += 1 + (n >= 13 ? 2 : 1))
-		if (n < 0 || n > 15)
-		    return 0;
-	    for (c++; (n = probe_byte(c)) != 0xFF; c += 1 + n)
-		if (n < 0 || (n = act_operands((uchar)n)) < 0)
-		    return 0;
-	}
-    return 1;
-}
-
-/* Out of every 100 characters of the first locations' texts of a later
- * database, how many a CPC prints as text (expch_cpc): letters and the
- * like, a new line, 0x14, and in a compressed game (its dictionary starting
- * with 0x80) the codes above 164 that stand for words. Code and other data
- * read as a database scores 0 on the tapes tried, the games 46 (Wolfman's
- * disk) to 100. */
-static int text_score(ushort zxptr)
-{
-    int nloc = probe_byte(zxptr + 2), compressed = probe_byte(zxptr + 29) == 0x80;
-    long loctab = probe_word(zxptr + 11), a;
-    int i, k, c, good = 0, all = 0;
-
-    for (i = 0; i < nloc && i < 10; i++)
-	for (a = probe_word(loctab + 2 * i), k = 0; k < 400; k++, all++)
-	{
-	    if ((c = probe_byte(a + k)) < 0)
-		return 0;
-	    if ((c = 0xFF - c) == 0)
-		break;
-	    if ((c >= 0x20 && c < 0x7F) || c == 0x0D || c == 0x14
-		|| (compressed && c > 164))
-		good++;
-	}
-    return all < 20 ? 0 : good * 100 / all;
-}
-
 /* A later Spectrum database whose actions are numbered as the C64's are,
  * without AUTOG..AUTOR (BEEP is 32, not 36): the text version of Gilsoft's
  * The Hollow. Read as a later game, its LET flag,100 is action 100. */
@@ -1229,26 +1125,6 @@ static void pick_action_numbering(ushort zxptr)
 	dbver = 10;
     else
 	fprintf(stderr, "Actions numbered as on the C64.\n");
-}
-
-/* Every CPC database is at this address; see below. */
-#define CPC_DB 0x1BD1
-
-/* Whether buf holds a CPC runner's INK that sets pen 1 only, with one
- * operand: LD E,1; PUSH BC; LD C,A; LD B,A; LD A,E; CALL &BC32 (SCR SET INK),
- * PAPER being the same with LD E,0 (Wolfman, 0x13FB). The other CPC runners
- * read the pen from the database first, LD E,A; INC BC; LD A,(BC) (Sub Sunk,
- * Videoworld, Orb Quest), so their INK has two. */
-static int has_ink_pen(const uchar *buf, size_t len)
-{
-    static const uchar sig[] = { 0x1E, 0x01, 0xC5, 0x4F, 0x47, 0x7B,
-				 0xCD, 0x32, 0xBC };
-    size_t i;
-
-    for (i = 0; i + sizeof sig <= len; i++)
-	if (!memcmp(buf + i, sig, sizeof sig))
-	    return 1;
-    return 0;
 }
 
 /* Whether buf holds a CPC runner that starts with the inks of pens 0-3 from
@@ -1270,7 +1146,7 @@ static int has_runner_inks(const uchar *buf, size_t len)
 /* What the CPC runner in buf, below the database, does with colours. */
 static void cpc_runner(const uchar *buf, size_t len)
 {
-    cpc_ink_pen = (char)has_ink_pen(buf, len);
+    cpc_ink_pen = (char)cpc_has_ink_pen(buf, len);
     cpc_runner_inks = (char)has_runner_inks(buf, len);
 }
 
@@ -1322,13 +1198,6 @@ static void load_snapshot(void)
  * disk: some load at 0x0898, the runner and the database, others at 0x0E48).
  * On a tape or a disk each such file is a part. */
 
-/* Whether the CPC RAM image `img` (64K) has a database at CPC_DB. */
-static int cpc_db_fits(const uchar *img)
-{
-    return zx_quill_consistent(img + 0x1B00, 0xA500, CPC_DB - 13 - 0x1B00,
-			       0x1B00, 1);
-}
-
 /* Hand a CPC RAM image to the interpreter, as a CPCEMU snapshot does. */
 static void cpc_take(const uchar *img)
 {
@@ -1351,207 +1220,27 @@ static void zx_take(const uchar *img)
     memcpy(zxmemory, img + mem_base, mem_size);
 }
 
-/* Copy `len` bytes to `at` in a 64K image, cut at its top. */
-static void img_put(uchar *img, unsigned at, const uchar *data, size_t len)
+/* The CPC game found on a tape or a disk, as a part. */
+static int cpc_found(void *ctx, const uchar *img)
 {
-    if (at >= 0x10000)
-	return;
-    if (len > 0x10000 - at)
-	len = 0x10000 - at;
-    memcpy(img + at, data, len);
+    cpc_take(img);
+    parts_add(ctx, CPC_DB - (size_t)mem_base);
+    return 0;
 }
 
-/* Whether the 128 bytes at h are an AMSDOS file header: its first 67 bytes
- * sum to the word at 67. */
-static int amsdos_header(const uchar *h)
-{
-    unsigned sum = 0;
-    int i;
-
-    for (i = 0; i < 67; i++)
-	sum += h[i];
-    return sum && (sum & 0xFFFF) == (unsigned)(h[67] | h[68] << 8);
-}
-
-/* A CPC tape (.cdt) is a TZX file of turbo blocks. A file is written in
- * records of up to 2K, each a header block (sync 0x2C: name, record number,
- * last-record flag, type, the record's length and address) and a data block
- * (sync 0x16: the record in 256-byte segments, each followed by a 2-byte
- * CRC). Each binary file's records are put in place in a RAM image; when its
- * last record is in, the image is tried. Each file that holds a database is
- * a part, but for a second copy of one (see parts_add).
- *
- * CRL's Rod Pike tapes load each part with a loader of their own (in the
- * file WOLFMAN n, run at 0xA80C, on Wolfman): 15 to 17 records of 0xA00
- * bytes with no header blocks and sync byte 0x00, put one after the other.
- * Wolfman's go from 0x0E10, the runner starting at 0x0E48; Dracula's parts
- * from 0x0708 and 0x055E. Such a run of records is kept apart, and when it
- * ends it is tried at each address that puts a database at CPC_DB. */
-static void cdt_try_run(uchar *img, const uchar *run, unsigned *run_len,
-			struct parts *parts)
-{
-    unsigned at, len;
-
-    for (at = 0; *run_len && at < CPC_DB && at + *run_len > CPC_DB + 0x100;
-	 at++)
-    {
-	len = *run_len < 0x10000u - at ? *run_len : 0x10000u - at;
-	memset(img, 0, 0x10000);
-	memcpy(img + at, run, len);
-	if (cpc_db_fits(img))
-	{
-	    cpc_take(img);
-	    parts_add(parts, CPC_DB - (size_t)mem_base);
-	    break;
-	}
-    }
-    *run_len = 0;
-}
-
-/* Search the `len` bytes at `flat` (a disk's sectors, or a tape's blocks,
- * one after the other) for a CPC database at every place. Each one found is
- * laid down with what comes before it so that it is at CPC_DB, and counted
- * as a part if its tables hold only known conditions and actions and its
- * locations read as text. */
-static void cpc_search_raw(const uchar *flat, size_t len, uchar *img,
-			   struct parts *parts)
-{
-    size_t p, lo = CPC_DB - 0x1B00, n, from;
-
-    for (p = lo; p + 0x200 < len; p++)
-    {
-	n = len - (p - lo) < 0xA500 ? len - (p - lo) : 0xA500;
-	if (!zx_quill_consistent(flat + p - lo, n, CPC_DB - 13 - 0x1B00,
-				 0x1B00, 1))
-	    continue;
-	memset(img, 0, 0x10000);
-	from = p > CPC_DB ? p - CPC_DB : 0;	/* offset of what goes in img */
-	n = len - from < 0x10000 - (from + CPC_DB - p)
-	    ? len - from : 0x10000 - (from + CPC_DB - p);
-	memcpy(img + from + CPC_DB - p, flat + from, n);
-	cpc_take(img);
-	if (tables_sound(CPC_DB) && text_score(CPC_DB) >= 30)
-	    parts_add(parts, CPC_DB - (size_t)mem_base);
-    }
-}
-
+/* A CPC tape: see cpcfind.c. */
 static void load_cdt(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".cdt", &filelen);
-    uchar *img = calloc(0x10000, 1), *run = malloc(0x10000);
-    uchar *all = malloc((size_t)filelen);	/* every data block's data */
-    uchar *whole = malloc((size_t)filelen);	/* the same, as it is stored */
-    size_t all_len = 0, whole_len = 0;
-    size_t pos = 10, end = (size_t)filelen;
-    unsigned rec_at = 0, rec_len = 0, run_len = 0;
-    int rec_binary = 0, rec_last = 0, have_header = 0;
     struct parts parts;
-
-    if (!img || !run || !all || !whole)
-	die("Out of memory loading '%s'.", inname);
-    if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
-	die("'%s' is not a CPC .cdt tape image.", inname);
+    int n;
 
     parts_begin(&parts);
-    while (pos < end)
-    {
-	uchar id = raw[pos++];
-	size_t dlen, skip, i;
-	const uchar *data;
-
-	switch (id)
-	{
-	case 0x10: skip = 4;  if (pos + 4 > end) goto done;
-	    dlen = raw[pos + 2] | (size_t)raw[pos + 3] << 8; break;
-	case 0x11: skip = 18; if (pos + 18 > end) goto done;
-	    dlen = raw[pos + 15] | (size_t)raw[pos + 16] << 8 | (size_t)raw[pos + 17] << 16; break;
-	case 0x14: skip = 10; if (pos + 10 > end) goto done;
-	    dlen = raw[pos + 7] | (size_t)raw[pos + 8] << 8 | (size_t)raw[pos + 9] << 16; break;
-	case 0x12: pos += 4; continue;	/* pure tone */
-	case 0x13: if (pos < end) pos += 1 + 2 * (size_t)raw[pos]; continue;	/* pulses */
-	case 0x15: if (pos + 8 > end) goto done;	/* direct recording */
-	    pos += 8 + (raw[pos + 5] | (size_t)raw[pos + 6] << 8 | (size_t)raw[pos + 7] << 16);
-	    continue;
-	case 0x20: pos += 2; continue;	/* pause */
-	case 0x21: case 0x30: if (pos < end) pos += 1 + raw[pos]; continue;	/* group, text */
-	case 0x22: case 0x25: continue;	/* group end, loop end */
-	case 0x24: pos += 2; continue;	/* loop start */
-	case 0x2A: case 0x2B: case 0x19:	/* stop if 48K, signal level, generalized */
-	    if (pos + 4 > end) goto done;
-	    pos += 4 + (raw[pos] | (size_t)raw[pos + 1] << 8 | (size_t)raw[pos + 2] << 16
-			| (size_t)raw[pos + 3] << 24);
-	    continue;
-	case 0x31: if (pos + 1 < end) pos += 2 + raw[pos + 1]; continue;	/* message */
-	case 0x32: if (pos + 1 < end) pos += 2 + (raw[pos] | (size_t)raw[pos + 1] << 8); continue;
-	case 0x33: if (pos < end) pos += 1 + 3 * (size_t)raw[pos]; continue;	/* hardware */
-	case 0x35: if (pos + 20 > end) goto done;	/* custom info */
-	    pos += 20 + (raw[pos + 16] | (size_t)raw[pos + 17] << 8 | (size_t)raw[pos + 18] << 16
-			 | (size_t)raw[pos + 19] << 24);
-	    continue;
-	case 0x5A: pos += 9; continue;	/* glue */
-	default: goto done;
-	}
-	data = raw + pos + skip;
-	pos += skip + dlen;
-	if (pos > end || dlen < 1)
-	    goto done;
-	if (data[0] != 0x2C)
-	{
-	    for (i = 0; 1 + i * 258 + 256 <= dlen; i++, all_len += 256)
-		memcpy(all + all_len, data + 1 + i * 258, 256);
-	    memcpy(whole + whole_len, data + 1, dlen - 1);
-	    whole_len += dlen - 1;
-	}
-
-	if (data[0] == 0x00 && !have_header && dlen > 5)	/* no header */
-	{
-	    for (i = 0; 1 + i * 258 + 256 <= dlen - 4
-			&& run_len + 256 <= 0x10000; i++, run_len += 256)
-		memcpy(run + run_len, data + 1 + i * 258, 256);
-	    continue;
-	}
-	if (run_len)
-	    cdt_try_run(img, run, &run_len, &parts);
-
-	if (data[0] == 0x2C && dlen >= 65)	/* a record's header */
-	{
-	    const uchar *h = data + 1;
-
-	    rec_binary = (h[18] & 0x0E) == 2;
-	    rec_last = h[17] != 0;
-	    rec_len = h[19] | h[20] << 8;
-	    rec_at = h[21] | h[22] << 8;
-	    if (h[23])	/* a file's first record: a fresh image */
-		memset(img, 0, 0x10000);
-	    have_header = 1;
-	}
-	else if (data[0] == 0x16 && have_header)	/* its data */
-	{
-	    have_header = 0;
-	    if (!rec_binary)
-		continue;
-	    for (i = 0; i * 256 < rec_len && 1 + i * 258 + 256 <= dlen; i++)
-		img_put(img, rec_at + i * 256u, data + 1 + i * 258,
-			rec_len - i * 256 < 256 ? rec_len - i * 256 : 256);
-	    if (rec_last && cpc_db_fits(img))
-	    {
-		cpc_take(img);
-		parts_add(&parts, CPC_DB - (size_t)mem_base);
-	    }
-	}
-    }
-done:
-    cdt_try_run(img, run, &run_len, &parts);
-    if (!parts.found)	/* a loader of its own */
-	cpc_search_raw(all, all_len, img, &parts);
-    if (!parts.found)	/* one that reads a block whole, without CRCs */
-	cpc_search_raw(whole, whole_len, img, &parts);
-    free(whole);
-    free(all);
-    free(run);
-    free(img);
+    n = cpc_cdt_find(raw, (size_t)filelen, cpc_found, &parts);
     free(raw);
+    if (n < 0)
+	die("'%s' is not a CPC .cdt tape image.", inname);
     if (!parts.found)
 	die("No Quill database found in '%s' (unsupported tape loader?).", inname);
     parts_end(&parts, "tape");
@@ -1600,339 +1289,58 @@ static int mf3_take(uchar *img, const uchar *data, size_t len)
     return 1;
 }
 
-/* A disk's files, in the order of their first directory entries: each is
- * read whole, from its extents in order, and tried, and each game found is a
- * part (the +3 disk of Bugsy holds two). An AMSDOS binary file is
- * tried as a CPC game, a +3DOS CODE file as a Spectrum one, whose database
- * must fit the file at its address, and a file with no header as a
- * headerless tape block: the Zenobi disks of April 7th and others hold the
- * game as such a file, beside banks for a 128K runner, whose database
- * points outside its file. */
-/* A game whose own loader reads it from sectors outside the file system
- * (CRL's Wolfman disk: PART1.BIN and the others are only loaders, the parts
- * being on tracks 14 to 39, sector ids 0x41 to 0x49, one after the other):
- * the whole disk is searched. */
-static void dsk_search_raw(const struct dsk_image *disk, uchar *img,
-			   struct parts *parts)
+/* A disk's file that is no AMSDOS binary file: a +3DOS CODE file is tried
+ * as a Spectrum game, whose database must fit the file at its address, and
+ * a file with no header as a headerless tape block: the Zenobi disks of
+ * April 7th and others hold the game as such a file, beside banks for a
+ * 128K runner, whose database points outside its file. */
+static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
+		     size_t size)
 {
-    size_t len;
-    uchar *flat = dsk_flatten(disk, DSK_SECTOR, &len);
-
-    if (flat)
-	cpc_search_raw(flat, len, img, parts);
-    free(flat);
-}
-
-/* A cracked game packed by a run-length packer (the Falcon Hacker crack of
- * Dracula): the file's exec address copies the unpacker to 0x0040 and runs
- * it there. It works down from the packed data's last byte and the game's
- * last, until the game's first: a byte other than the marker is itself;
- * the marker after a count and a byte (reading down) is the count of that
- * byte, and the marker after 2 is the marker. Unpacks into `img`, which
- * holds the file, and returns 1, if the code at `exec` is that unpacker.
- * 0xFF in the patterns matches any byte. */
-static int cpc_unrun(uchar *img, unsigned exec)
-{
-    static const uchar copier[] = {
-	0xF3, 0x21, 0xFF, 0xFF, 0x11, 0x40, 0x00, 0x01, 0x00, 0x01, 0xD5,
-	0xED, 0xB0, 0xC9
-    };
-    static const uchar unpacker[] = {
-	0xDD, 0x21, 0xFF, 0xFF, 0x21, 0xFF, 0xFF, 0x11, 0xFF, 0xFF, 0xDD,
-	0x7E, 0x00, 0xFE, 0xFF, 0x20, 0x22, 0xDD, 0x7E, 0xFF, 0xFE, 0x02,
-	0x28, 0x14, 0xD5, 0x4F, 0x06, 0x00, 0x54, 0x5D, 0x1B, 0xDD, 0x7E,
-	0xFE, 0x77, 0xED, 0xB8
-    };
-    unsigned code, i;
-    long ix, hl, stop;
-    uchar mark, *out;
-
-    if (exec + sizeof copier > 0x10000)
-	return 0;
-    for (i = 0; i < sizeof copier; i++)
-	if (copier[i] != 0xFF && img[exec + i] != copier[i])
-	    return 0;
-    code = img[exec + 2] | img[exec + 3] << 8;
-    if (code + sizeof unpacker > 0x10000)
-	return 0;
-    for (i = 0; i < sizeof unpacker; i++)
-	if (unpacker[i] != 0xFF && i != 19 && img[code + i] != unpacker[i])
-	    return 0;
-    if (img[code + 19] != 0xFF)	/* (ix-1): a real 0xFF in the code */
-	return 0;
-    ix = img[code + 2] | img[code + 3] << 8;
-    hl = img[code + 5] | img[code + 6] << 8;
-    stop = img[code + 8] | img[code + 9] << 8;
-    mark = img[code + 14];
-    if (!(out = malloc(0x10000)))
-	return 0;
-    memcpy(out, img, 0x10000);
-    while (hl != stop)
+    if (!memcmp(data, "PLUS3DOS\x1a", 9))
     {
-	if (ix < 2 || hl < stop)
-	    break;
-	if (img[ix] != mark)
-	    out[hl--] = img[ix--];
-	else if (img[ix - 1] == 2)
-	{
-	    out[hl--] = mark;
-	    ix -= 2;
-	}
-	else
-	{
-	    unsigned n = img[ix - 1];
+	unsigned at = data[18] | data[19] << 8;
+	size_t flen = (size_t)(data[16] | data[17] << 8);
+	ushort sig;
 
-	    if (n == 0 || hl - (long)n < stop)
-		break;
-	    for (i = 0; i < n; i++)
-		out[hl - i] = img[ix - 2];
-	    hl -= n;
-	    ix -= 3;
-	}
+	if (data[15] != 3 || flen > n - 128)
+	    return 0;
+	img_put(img, at, data + 128, flen);
+	sig = find_signature(img, 0);
+	if (!sig || sig < at
+	    || (!zx_quill_consistent(img + at, flen, sig - at, at, 1)
+		&& !zx_quill_consistent(img + at, flen, sig - at, at, 0)))
+	    return 0;
+	zx_take(img);
     }
-    if (hl == stop)
-	memcpy(img, out, 0x10000);
-    free(out);
-    return hl == stop;
+    else if (size <= n && mf3_take(img, data, size))
+	;
+    else if (size <= n && (memset(img, 0, 0x10000),
+	     tzx_rebuild_custom(img, (uchar *)data, size)))
+	/* A file with no header, which the game's own loader reads to
+	 * where it belongs: April 7th's APRILC. It is placed as a
+	 * headerless tape block is. */
+	zx_take(img);
+    else
+	return 0;
+    parts_add(ctx, find_signature(img, 0) + 13u - mem_base);
+    return 1;
 }
 
-/* The packer of the Falcon Hacker crack's second Dracula part: the exec
- * address copies the unpacker to 0xB000 and runs it there. Its parameters
- * follow its code, at 0xB059: two marker bytes, then the packed data's
- * address, the address it is first copied down to and its length less one,
- * the game's start address, and the last bytes of the game and of the
- * packed data. Working down from the last, the two markers (reading down)
- * then a count and a byte are a run of that byte; anything else is itself.
- * Unpacks into `img` and returns 1 if the code at `exec` is that packer. */
-static int cpc_unrun_b000(uchar *img, unsigned exec)
-{
-    static const uchar stub[] = {
-	0xED, 0x5B, 0x7D, 0xBE, 0x1A, 0xF5, 0x21, 0xFF, 0xB0, 0x11, 0x40,
-	0x00, 0x0E, 0x07, 0xCD, 0xCE, 0xBC, 0xF1, 0xED, 0x5B, 0x7D, 0xBE,
-	0x12, 0x21, 0x00, 0x00, 0x11, 0x00, 0xB0, 0x01, 0x68, 0x00, 0xED,
-	0xB0, 0xC3, 0x00, 0xB0
-    };
-    static const uchar code[] = {
-	0x2A, 0x5B, 0xB0, 0xED, 0x5B, 0x5D, 0xB0, 0xED, 0x4B, 0x5F, 0xB0,
-	0x03, 0xED, 0xB0, 0xDD, 0x2A, 0x63, 0xB0, 0x2A, 0x65, 0xB0, 0xED,
-	0x5B, 0x59, 0xB0, 0xED, 0x4B, 0x5D, 0xB0, 0x7E, 0xBB, 0x28, 0x1E,
-	0xDD, 0x77, 0x00, 0x2B, 0xDD, 0x2B, 0xF5, 0x7C, 0xB8, 0x20, 0x04,
-	0x7D, 0xB9, 0x28, 0x03, 0xF1, 0x18, 0xEA, 0xF1, 0x3A, 0x67, 0xB0,
-	0xB7, 0x20, 0x01, 0xC9, 0x2A, 0x61, 0xB0, 0xE9, 0x2B, 0x7E, 0xBA,
-	0x28, 0x04, 0x23, 0x7E, 0x18, 0xD9, 0x2B, 0xC5, 0x46, 0x2B, 0x7E,
-	0xDD, 0x77, 0x00, 0xDD, 0x2B, 0x10, 0xF9, 0xC1, 0xDD, 0x23, 0x18,
-	0xCE
-    };
-    unsigned at, src, dst, n, ix, hl;
-    uchar *p, m1, m2;
-    uchar *out;
-
-    if (exec + sizeof stub > 0x10000)
-	return 0;
-    for (n = 0; n < sizeof stub; n++)
-	if (n != 24 && n != 25 && img[exec + n] != stub[n])
-	    return 0;
-    at = img[exec + 24] | img[exec + 25] << 8;
-    if (at + 0x68 > 0x10000 || memcmp(img + at, code, sizeof code))
-	return 0;
-    p = img + at + 0x59;
-    m1 = p[0];
-    m2 = p[1];
-    src = p[2] | p[3] << 8;
-    dst = p[4] | p[5] << 8;
-    n = (p[6] | p[7] << 8) + 1u;
-    ix = p[10] | p[11] << 8;
-    hl = p[12] | p[13] << 8;
-    if (src + n > 0x10000 || dst + n > 0x10000 || hl <= dst || ix <= dst)
-	return 0;
-    if (!(out = malloc(0x10000)))
-	return 0;
-    memcpy(out, img, 0x10000);
-    memmove(out + dst, img + src, n);
-    /* Reads and writes are both downwards from separate pointers, so
-     * unpacking in place in `out` is what the Z80 does. */
-    for (;;)
-    {
-	uchar a = out[hl];
-
-	if (a == m1 && hl > dst + 2 && out[hl - 1] == m2)
-	{
-	    unsigned run = out[hl - 2] ? out[hl - 2] : 256;
-
-	    hl -= 3;
-	    a = out[hl];
-	    if (ix < run)
-		break;
-	    while (run--)
-		out[ix--] = a;
-	    ix++;
-	    if (hl == dst)
-		break;
-	    continue;
-	}
-	out[ix--] = a;
-	if (--hl == dst || ix == 0)
-	    break;
-    }
-    if (hl == dst)
-	memcpy(img, out, 0x10000);
-    free(out);
-    return hl == dst;
-}
-
-/* The packer of Mc Spe's French cracks (Marmelade, Rat Connection, Le
- * Manoir du Comte Frozarda), whose one file loads at 0x0040: the exec
- * address copies the unpacker to 0xBE80 and runs it there. It works down
- * from the packed data's last byte and the game's last until the game
- * reaches 0x0040: "XN", a byte and a count (reading up) are a run of that
- * byte; anything else is itself. Unpacks into `img` and returns 1 if the
- * code at `exec` is that packer. */
-static int cpc_unrun_xn(uchar *img, unsigned exec)
-{
-    static const uchar stub[] = {
-	0x21, 0x00, 0x00, 0x11, 0x80, 0xBE, 0x01, 0x80, 0x00, 0xED, 0xB0,
-	0xC3, 0x80, 0xBE
-    };
-    static const uchar code[] = {
-	0x21, 0xFF, 0xA6, 0xDD, 0x21, 0x9C, 0x9D, 0x01, 0x3F, 0x00, 0xDD,
-	0x7E, 0xFD, 0xFE, 0x58, 0x28, 0x31, 0xDD, 0x7E, 0x00, 0x77, 0x2B,
-	0xDD, 0x2B, 0xF5, 0x7C, 0xB8, 0x20, 0x04, 0x7D, 0xB9, 0x28, 0x03,
-	0xF1, 0x18, 0xE6, 0xF1, 0xC3, 0x48, 0x0E, 0x11, 0x40, 0x00, 0x06,
-	0x08, 0xCD, 0x77, 0xBC, 0xD5, 0xE5, 0xDD, 0xE1, 0xDD, 0x46, 0x1B,
-	0xDD, 0x4E, 0x1A, 0xE1, 0xC5, 0xCD, 0x83, 0xBC, 0xC3, 0x7A, 0xBC,
-	0xDD, 0x7E, 0xFE, 0xFE, 0x4E, 0x20, 0xC8, 0xC5, 0xDD, 0x46, 0x00,
-	0xDD, 0x7E, 0xFF, 0x77, 0x2B, 0x10, 0xFC, 0xC1, 0xDD, 0x2B, 0xDD,
-	0x2B, 0xDD, 0x2B, 0x18, 0xB9
-    };
-    unsigned i, at;
-    long hl, ix, stop;
-    uchar *out;
-
-    if (exec + sizeof stub + sizeof code > 0x10000)
-	return 0;
-    for (i = 0; i < sizeof stub; i++)
-	if (i != 1 && i != 2 && img[exec + i] != stub[i])
-	    return 0;
-    at = exec + sizeof stub;
-    if ((unsigned)(img[exec + 1] | img[exec + 2] << 8) != at)
-	return 0;
-    for (i = 0; i < sizeof code; i++)
-	if (!(i >= 1 && i <= 2) && !(i >= 5 && i <= 6) && !(i >= 8 && i <= 9)
-	    && img[at + i] != code[i])
-	    return 0;
-    hl = img[at + 1] | img[at + 2] << 8;
-    ix = img[at + 5] | img[at + 6] << 8;
-    stop = img[at + 8] | img[at + 9] << 8;
-    if (!(out = malloc(0x10000)))
-	return 0;
-    memcpy(out, img, 0x10000);
-    while (hl > stop && ix >= 3)
-    {
-	if (img[ix - 3] == 'X' && img[ix - 2] == 'N')
-	{
-	    unsigned n = img[ix] ? img[ix] : 256;
-
-	    for (i = 0; i < n && hl >= 0; i++)
-		out[hl--] = img[ix - 1];
-	    ix -= 4;
-	}
-	else
-	    out[hl--] = img[ix--];
-    }
-    if (hl == stop)
-	memcpy(img, out, 0x10000);
-    free(out);
-    return hl == stop;
-}
-
+/* A CPC or +3 disk: see cpcfind.c. */
 static void load_dsk(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".dsk", &filelen);
-    size_t len = (size_t)filelen, vlen;
-    uchar *img = calloc(0x10000, 1), *data = malloc(0x10000 + 0x400), *flat;
-    struct dsk_image disk;
-    struct cpm_volume vol;
     struct parts parts;
-    int first, dirtrack, i;
-
-    if (!img || !data)
-	die("Out of memory loading '%s'.", inname);
-    if (!dsk_open(&disk, raw, len))
-	die("'%s' is not a CPC or +3 .dsk disk image.", inname);
-    if (!dsk_layout(&disk, &first, &dirtrack))
-	die("No Quill database found in '%s'.", inname);
-    if (!(flat = dsk_cylinders(&disk, dirtrack, first, 9, &vlen)))
-	die("Out of memory loading '%s'.", inname);
-    vol.data = flat;
-    vol.len = vlen;
+    int n;
 
     parts_begin(&parts);
-    for (i = 0; i < CPM_DIR_ENTRIES; i++)
-    {
-	size_t n, size;
-	int found = 0;
-
-	if (!cpm_first_entry(&vol, i))	/* tried with its first entry */
-	    continue;
-	n = cpm_read(&vol, i, data, 0x10000 + 0x400, &size);
-	if (n < 128)
-	    continue;
-	memset(img, 0, 0x10000);
-	if (amsdos_header(data) && (data[18] & 0x0E) == 2)
-	{
-	    img_put(img, data[21] | data[22] << 8, data + 128,
-		    (size_t)(data[64] | data[65] << 8));
-	    if (cpc_db_fits(img)
-		|| ((cpc_unrun(img, data[26] | data[27] << 8)
-		     || cpc_unrun_b000(img, data[26] | data[27] << 8)
-		     || cpc_unrun_xn(img, data[26] | data[27] << 8))
-		    && cpc_db_fits(img)))
-	    {
-		cpc_take(img);
-		found = 1;
-	    }
-	}
-	else if (!memcmp(data, "PLUS3DOS\x1a", 9))
-	{
-	    unsigned at = data[18] | data[19] << 8;
-	    size_t flen = (size_t)(data[16] | data[17] << 8);
-	    ushort sig;
-
-	    if (data[15] != 3 || flen > n - 128)
-		continue;
-	    img_put(img, at, data + 128, flen);
-	    sig = find_signature(img, 0);
-	    if (sig && sig >= at
-		&& (zx_quill_consistent(img + at, flen, sig - at, at, 1)
-		    || zx_quill_consistent(img + at, flen, sig - at, at, 0)))
-	    {
-		zx_take(img);
-		found = 1;
-	    }
-	}
-	else if (size <= n && mf3_take(img, data, size))
-	    found = 1;
-	else if (size <= n && (memset(img, 0, 0x10000),
-		 tzx_rebuild_custom(img, data, size)))
-	{
-	    /* A file with no header, which the game's own loader reads to
-	     * where it belongs: April 7th's APRILC. It is placed as a
-	     * headerless tape block is. */
-	    zx_take(img);
-	    found = 1;
-	}
-	if (found)
-	    parts_add(&parts, arch == ARCH_CPC ? CPC_DB - (size_t)mem_base
-			      : find_signature(img, 0) + 13u - mem_base);
-    }
-    if (!parts.found && first != 0x01)	/* a CPC disk */
-	dsk_search_raw(&disk, img, &parts);
-    parts_end(&parts, "disk");
-    free(flat);
-    free(img);
-    free(data);
+    n = cpc_dsk_find(raw, (size_t)filelen, cpc_found, dsk_other, &parts);
     free(raw);
+    if (n < 0)
+	die("'%s' is not a CPC or +3 .dsk disk image.", inname);
+    parts_end(&parts, "disk");
     if (!parts.found)
 	die("No Quill database found in '%s'.", inname);
     glk_put_string(".dsk disk image loaded.\n");

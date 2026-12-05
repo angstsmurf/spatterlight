@@ -388,7 +388,7 @@ void ReportImportFailure(NSString *title, NSString *info) {
             @"msa": [NSSet setWithObjects:@"sagaplus", @"magscrolls", nil],
             @"st":  [NSSet setWithObjects:@"sagaplus", @"magscrolls", nil],
             @"d64": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"magscrolls", @"quill", nil],
-            @"dsk": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"comprehend", @"magscrolls", nil],
+            @"dsk": [NSSet setWithObjects:@"scott", @"taylor", @"sagaplus", @"level9", @"comprehend", @"magscrolls", @"quill", nil],
             @"woz": [NSSet setWithObjects:@"scott", @"sagaplus", @"comprehend", @"zcode", @"magscrolls", nil],
             @"adf": [NSSet setWithObjects:@"magscrolls", nil],
             @"ipf": [NSSet setWithObjects:@"magscrolls", nil],

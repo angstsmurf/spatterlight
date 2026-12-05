@@ -41,6 +41,7 @@
 		C3C3795D2FD0DA290006039B /* mc_cracken.c in Sources */ = {isa = PBXBuildFile; fileRef = C3ED4173296E895A006EAF01 /* mc_cracken.c */; };
 		C3C3795E2FD0DA290006039B /* xtc.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF58296C9CA30094DE93 /* xtc.c */; };
 		C3C3795F2FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
+		AA11UQ000000000000000218 /* cpcfind.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000216 /* cpcfind.c */; };
 		C3C379602FD0DA290006039B /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		C3C379612FD0DA290006039B /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
 		C3C379622FD0DA290006039B /* amiga_music.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001A2 /* amiga_music.c */; };
@@ -63,6 +64,7 @@
 		C3C379732FD0DA290006039B /* tables.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001D2 /* tables.c */; };
 		C3C379742FD0DA290006039B /* unpack_68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001C4 /* unpack_68k.c */; };
 		C3C379422FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
+		AA11UQ000000000000000219 /* cpcfind.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000216 /* cpcfind.c */; };
 		040F0D9817CA3BD3B7123771 /* question-script-flow.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7B6D5927FF11BBFF213B0CC9 /* question-script-flow.cc */; };
 		044229B12E3D4E51408AE5C7 /* os_glk_symbols.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 733FF2028F8BEC6069B1D4EC /* os_glk_symbols.cpp */; };
 		04BCA64E9F41DD24ADEA66C9 /* os_glk_output.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 270E6B209A9E09002DAFC06D /* os_glk_output.cpp */; };
@@ -2046,6 +2048,8 @@
 /* Begin PBXFileReference section */
 		C3C379402FD0DA290006039B /* c64find.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = c64find.c; sourceTree = "<group>"; };
 		C3C379412FD0DA290006039B /* c64find.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = c64find.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000216 /* cpcfind.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpcfind.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000217 /* cpcfind.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = cpcfind.h; sourceTree = "<group>"; };
 		01E120DB9AF3E1E490C38748 /* scrun_split.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scrun_split.cpp; sourceTree = "<group>"; };
 		03150D01535CEDEC5529A745 /* CoverImageStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoverImageStore.h; sourceTree = "<group>"; };
 		066545D7B54AED7A90A3003E /* scparser.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scparser.cpp; sourceTree = "<group>"; };
@@ -6130,6 +6134,8 @@
 				AA11UQ000000000000000100 /* load.c */,
 				C3C379402FD0DA290006039B /* c64find.c */,
 				C3C379412FD0DA290006039B /* c64find.h */,
+				AA11UQ000000000000000216 /* cpcfind.c */,
+				AA11UQ000000000000000217 /* cpcfind.h */,
 				AA11UQ000000000000000101 /* screen.c */,
 				AA11UQ000000000000000102 /* font.c */,
 				AA11UQ000000000000000103 /* glyphs.c */,
@@ -9033,6 +9039,7 @@
 				966EFA3C09F62D0D00FA7F19 /* text.c in Sources */,
 				AA11UQ000000000000000200 /* load.c in Sources */,
 				C3C379422FD0DA290006039B /* c64find.c in Sources */,
+				AA11UQ000000000000000219 /* cpcfind.c in Sources */,
 				AA11UQ000000000000000201 /* screen.c in Sources */,
 				AA11UQ000000000000000202 /* font.c in Sources */,
 				AA11UQ000000000000000203 /* glyphs.c in Sources */,
@@ -9256,6 +9263,7 @@
 				C3C3795D2FD0DA290006039B /* mc_cracken.c in Sources */,
 				C3C3795E2FD0DA290006039B /* xtc.c in Sources */,
 				C3C3795F2FD0DA290006039B /* c64find.c in Sources */,
+				AA11UQ000000000000000218 /* cpcfind.c in Sources */,
 				C3C379602FD0DA290006039B /* m68k.c in Sources */,
 				C3C379612FD0DA290006039B /* amiga_disk.c in Sources */,
 				C3C379622FD0DA290006039B /* amiga_music.c in Sources */,
