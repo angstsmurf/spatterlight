@@ -298,10 +298,10 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 969 rows (959 win, 10 partial; `make -C test
-walk`), counting batches b01–b30, and the games with no
+`test/walkthroughs.tsv` has 1046 rows (1031 win, 15 partial; `make -C test
+walk`), counting batches b01–b34, and the games with no
 published solution, worked out from their databases or RZX recordings. The
-games with a solution still left, **151**, each with its solution file on disk, are listed in
+games with a solution still left, **111**, each with its solution file on disk, are listed in
 `test/walkjobs/remaining.json`,
 one object per game:
 - `slug`, `title`, `plat`;
@@ -331,16 +331,35 @@ the session scratchpad on 2026-12-02. `test/games/` and
       subfunctions (its PAUSE at $B65D is a delay loop; the flags are at
       $CAB0), so a C64 game keeps its own value in flag 28. I'm Innocent's
       self-playing ending counts its steps there; it looped forever.
+- [x] Dracula and Hampstead (Spectrum): "the first command is lost" is the
+      loading screen's key wait, which prints nothing in the CLI. BRIEF.md
+      says so now.
+- [x] Giro Quest (C64): the blank line among the objects is object 3,
+      whose text is empty. The C64 runner in VICE shows it the same way.
+- [x] Great Aussie Adventure part 1 (C64): the endless CONGRATULATIONS is
+      the game's own. Process entry "EQ 30 20: PAUSE 2, GOTO 53, DESC" runs
+      on every pass once the score is 20. In VICE (score poked to 20 at
+      $894E) the runner redraws the screen slowly forever too, with no key.
+- [x] Herpes or Bust (C64) can't be won in this release, and the faults
+      are the game's. The Loony meeting room (37) has an empty connection
+      list, so the script goes round it. In the glass tube at the end,
+      PULL SUCKER needs flag 16. Only two things set that flag: RUB PENIS,
+      undone by the flag reset at the city gate, and paying the bouncer,
+      undone as you leave the club.
+- [x] A text that runs to the end of memory ends there instead of stopping
+      the game (text.c). Land of the Purple Sea's windy path has a WEST to
+      location 170, but the game has only 107. That pointer lands in C64 RAM
+      the game never loads. The runner in VICE shows an empty room, and so
+      does UnQuill now.
+- [x] Quann Tulla (QUANNTU1, C64) and Island of Spies (ISLANDOS, C64)
+      can't be won, by their own databases. QUANNTU1's header sets the carry
+      limit to 1: in VICE the runner refuses a second object too.
+      ISLANDOS's response table lacks the SOUTH entries for the mining
+      ground that ESPIONI1 has. Night of the Walking Dead (C64) needs flag
+      21 to be 3, which nothing sets.
 - [ ] Batch reports still to look into:
-      - Dracula (Spectrum .z80 and .tzx) and Hampstead (Spectrum .z80):
-        the first command is taken as a key press and lost.
       - Dreamworld (C64): Mugsy's sword kills you straight after his
         arrival, with no prompt in between.
-      - Great Aussie Adventure part 1 (C64): a key after the win repeats
-        the CONGRATULATIONS screen forever.
-      - Giro Quest (C64): a blank line among the objects listed.
-      - Herpes or Bust (C64): the Loony meeting room describes four exits
-        but has none.
       - Danger! Adventurer at Work! CPC .dsk: GET GAME and GET PILLS are
         "not possible"; the .cdt wins (perhaps another build).
       - CPC Dances with Bunny Rabbits and Danger 1: an opening quote prints

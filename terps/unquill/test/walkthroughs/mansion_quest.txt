@@ -1,0 +1,269 @@
+# Mansion Quest (Walter Pooley, Zenobi). CASA 727, Solution_1019_Mansion_Quest.txt
+# by Terri Sheehan.
+# two key presses for the title pages
+
+
+inventory
+stand
+examine rack
+take suitcase
+unlock case
+open door
+jump
+read sign
+search case
+open case
+search case
+take wallet
+examine machine
+examine bucket
+examine gates
+examine wallet
+west
+wait
+north
+search pocket
+give ticket
+east
+north
+north
+go hole
+take axe
+up
+chop tree
+cross tree
+examine pole
+take pole
+cross tree
+drop axe
+south
+south
+east
+east
+east
+north
+north
+buy matches
+south
+south
+east
+examine altar
+light candle
+pray
+west
+west
+north
+drop matches
+north
+north
+north
+go punt
+east
+take pickaxe
+search hut
+take torch
+west
+go punt
+drop pole
+south
+south
+south
+south
+west
+west
+north
+north
+cross tree
+west
+torch on
+take rope
+east
+torch off
+cross tree
+south
+south
+east
+east
+read sign
+east
+north
+enter taxi
+# key press after the taxi ride
+
+east
+north
+west
+climb tree
+tie rope
+down rope
+south
+west
+west
+north
+take spade
+read sign
+drop suitcase
+search shed
+search shed
+take gloves
+wear gloves
+take packet
+examine packet
+south
+examine pool
+throw packet
+west
+take boots
+wear boots
+dig
+examine stone
+read message
+move stone
+dig
+take keys
+east
+east
+east
+north
+east
+south
+south
+examine car
+examine boot
+unlock boot
+drop wallet
+take cash
+north
+north
+west
+south
+west
+west
+north
+drop cash
+drop key
+south
+drop keys
+north
+take key
+south
+east
+east
+in
+up
+south
+break wall
+drop pickaxe
+south
+south
+west
+examine safe
+south
+unlock cupboard
+drop key
+take diamond
+north
+west
+take cue
+east
+south
+pull lever
+pull lever
+pull lever
+west
+west
+examine chest
+go chest
+# key press after the fall
+
+east
+north
+dig
+drop spade
+take gems
+up
+down
+south
+# departure: the solution's E, E through the hedge is "Ouch"; examining the
+# hedge shows a gap and CRAWL goes through to the flower garden
+examine hedge
+crawl
+east
+# key press: the pool drains
+
+north
+drop gems
+south
+examine opening
+go opening
+torch on
+down
+west
+south
+south
+north
+up
+north
+push button
+in
+up
+examine table
+climb table
+examine trap
+open trap
+wait
+wait
+down
+down
+out
+push button
+in
+up
+climb table
+go trap
+search rubbish
+take portrait
+examine portrait
+examine frame
+remove frame
+drop cue
+drop portrait
+take deeds
+down
+down
+down
+out
+south
+down
+north
+up
+# departure: the solution's E here is "can't go"; a second UP leaves the
+# opening for the poolside, then north to the shed
+up
+north
+drop deeds
+south
+east
+east
+in
+south
+south
+west
+dial 2753
+take shares
+east
+north
+north
+out
+west
+west
+north
+drop shares
+score
+south
+east
+east
+in
+up
+cut glass
+take will

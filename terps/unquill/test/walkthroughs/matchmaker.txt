@@ -1,0 +1,301 @@
+# Matchmaker (Jack Lockerby, River Software). CASA 879, Solution_1207_Matchmaker.txt
+# (solution author not named).
+# Diagonals must be NE/NW/SE/SW: "northeast" is read as NORTH (4 letters).
+# C64 release (GB64 MATCHMA3); one key press for the title page
+
+examine shadow
+north
+north
+in
+read sign
+search overalls
+select book
+give book
+open book
+get page
+out
+nw
+east
+# departure: the magician is in the forest clearing to the north
+north
+talk magician
+say umbrella
+south
+east
+east
+east
+get umbrella
+west
+down
+examine prince
+kiss prince
+# key press
+
+get frog
+search reeds
+west
+in
+dig
+get object
+clean object
+out
+east
+up
+west
+west
+north
+give umbrella
+# key press
+
+wear cloak
+south
+west
+se
+sw
+in
+talk bootmaker
+give last
+# key press
+
+out
+se
+ne
+# departure: the florist is inside the shop
+in
+talk florist
+out
+sw
+in
+talk dressmaker
+out
+# departure: the solution leaves out this SOUTH to the jewellers' road
+south
+sw
+sw
+west
+in
+talk assistant
+get form
+sign form
+give form
+out
+east
+se
+in
+swap lamp
+out
+se
+south
+in
+examine room
+clean chimney
+# two key presses (smoke clears, postman)
+
+
+look into ball
+out
+north
+open envelope
+ne
+in
+talk shopkeeper
+give coin
+# key press
+
+out
+ne
+east
+east
+north
+in
+talk dwarf
+examine floor
+out
+south
+east
+north
+in
+talk lady
+examine floor
+get purls
+out
+south
+west
+north
+in
+give purls
+# key press
+
+out
+south
+east
+north
+in
+give bracelet
+# key press
+
+# solution: "keep typing R until it is ready"; 13 R here
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+get sweater
+out
+south
+south
+jump
+# key press
+
+get ball
+south
+light lamp
+south
+east
+east
+give sweater
+north
+get wand
+west
+west
+west
+jump
+# key press
+
+north
+east
+east
+east
+read sign
+make wish
+# key press
+
+west
+nw
+water rose
+examine rose
+wave wand
+# key press
+
+south
+west
+west
+west
+west
+nw
+north
+nw
+in
+get boots
+wear boots
+out
+ne
+south
+throw ball
+# key press
+
+get stick
+north
+nw
+east
+east
+south
+in
+talk locksmith
+give filings
+blink eyes
+get key
+out
+north
+east
+up
+up
+up
+up
+up
+get orchid
+down
+down
+down
+down
+down
+down
+catch fish
+catch fish
+up
+west
+west
+west
+se
+se
+in
+give orchid
+# key press
+
+out
+sw
+in
+# key press (the cat sees off the mice)
+
+get gown
+out
+south
+sw
+in
+talk tobacconist
+give pipe
+# key press
+
+open box
+search snuff
+out
+sw
+west
+in
+get suit
+# key press (the card buys the suit)
+
+dress page
+# key press
+
+out
+east
+ne
+ne
+in
+talk jeweller
+give nugget
+# key press
+
+out
+north
+north
+north
+drop frog
+kiss frog
+# key press
+
+give ring
+# key press
+
+give bouquet
+give dress
+# key press
+
+south
+south
+south
+se
+east
+south
+unlock door
+in
+place page

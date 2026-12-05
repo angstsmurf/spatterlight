@@ -1,0 +1,151 @@
+# Jolly Jack's Run Ashore (Robert C. Corbett, Harboursoft 1984)
+# From CASA solution 6969, walkthrough by Dorothy Millard (Spectrum version)
+# three key presses for the title pages
+
+
+
+inventory
+east
+east
+show pass
+east
+south
+south
+south
+west
+west
+west
+west
+south
+buy food
+eat food
+buy coffee
+drink coffee
+talk woman
+inventory
+north
+west
+west
+south
+south
+south
+south
+east
+up
+screw woman
+pay husband
+east
+east
+south
+east
+east
+buy ticket
+catch bus
+south
+# added: hands are full, so drop the used bus ticket first
+drop ticket
+# the solution has seven rounds; here the sixth is the last one
+buy beer
+drink beer
+buy beer
+drink beer
+buy beer
+drink beer
+buy beer
+drink beer
+buy beer
+drink beer
+buy beer
+drink beer
+talk barmaid
+inventory
+south
+west
+# added: two LOOKs so the husband sends you out the back door (on other
+# turns his friends, the soldiers in the back room, get you)
+look
+look
+screw barmaid
+# the back door already leaves you outside Dirty Dicks: no EAST
+buy ticket
+south
+north
+east
+play machines
+south
+play poker
+south
+south
+south
+pawn watch
+north
+north
+north
+north
+north
+west
+west
+west
+west
+west
+buy ticket
+talk girl
+pay girl
+inventory
+north
+west
+west
+south
+south
+east
+east
+south
+south
+east
+east
+up
+north
+open cabinet
+get durex
+west
+east
+wear durex
+screw girl
+west
+down
+west
+west
+drink coffee
+east
+up
+east
+east
+screw girl
+# two key presses
+
+
+west
+down
+west
+west
+north
+north
+west
+west
+north
+north
+east
+east
+east
+north
+# added: LOOK uncovers the boat on the slipway
+look
+get boat
+west
+north
+east
+drop boat
+climb steps
+west
+west
+west

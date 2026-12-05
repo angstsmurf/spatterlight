@@ -1,0 +1,60 @@
+# Planet of Death (Adventure A), C64 Quill conversion by A.W.J. Adam
+# (also sold as The Last Planet). CASA 405.
+# From games/solutions/casa/405_Planet_of_Death/Solution_561_Planet_of_Death.txt
+# (Zeljko Juric, Spectrum original), adapted to this version's map and words:
+# CUT ROPE drops the long rope; the gun is in the shed across the ravine; the
+# ice slide leads to the cavern; the gloves are in the wind tunnel east of it;
+# FIRE GUN twice and HOLD MIRROR before DANCE; SWITCH instead of PUSH in the
+# lift control room; the starter motor is in the lift; PRESS AUX, PRESS 4,
+# then PRESS B1 (thrust B1) on the plateau wins.
+# key press for "Press any key to continue"
+
+get flint
+d
+cut rope
+# only three things can be carried: drop the flint
+drop flint
+s
+e
+get board
+n
+cross ravine
+s
+get gun
+n
+cross ravine
+n
+w
+e
+n
+n
+s
+e
+w
+get ice
+slide
+e
+get gloves
+wear gloves
+w
+get man
+drop man
+fire man
+get mirror
+s
+fire gun
+fire gun
+hold mirror
+dance
+e
+get starter
+w
+w
+switch 3
+switch 2
+switch 1
+e
+enter ship
+press aux
+press 4
+press b1

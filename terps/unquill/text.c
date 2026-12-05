@@ -171,15 +171,22 @@ static void lance_code(uchar cch, ushort addr)
 	lance_char(' ');
 }
 
-/* The text at addr, stored complemented, up to its terminator. */
+/* The text at addr, stored complemented, up to its terminator or the end
+ * of memory. A database can point a text at memory the game never loaded:
+ * WEST from Land of the Purple Sea's windy path goes to location 170 of
+ * 107, whose pointer lands in empty C64 RAM. The C64 runner prints
+ * whatever that RAM holds (nothing, in VICE); here it is zeros up to the
+ * end of memory, where the text ends. */
 static void print_text_at(ushort addr)
 {
     uchar cch, last = 0;
 
     expch_reset();
     lance_capital = 0x20;
-    while ((cch = 0xFF - zmem(addr++)) != text_term)
+    while (arch == ARCH_SPECTRUM || addr < mem_base + mem_size)
     {
+	if ((cch = 0xFF - zmem(addr++)) == text_term)
+	    break;
 	if (arch == ARCH_C64 && cch == 0x8D && c64_row_wrap(addr, last))
 	{
 	    while (xpos)

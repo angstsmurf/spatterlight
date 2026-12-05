@@ -1,0 +1,255 @@
+# The Pyramid (Walter Pooley, 1991)
+# From games/solutions/casa/3296_Pyramid_The/Solution_7206_Pyramid.txt
+# (CASA solution 7206, walkthrough by Dorothy Millard, C64 version)
+# key press: title page
+
+inventory
+help
+east
+east
+west
+south
+get bottle
+fill bottle
+climb tree
+down
+read map
+drop map
+north
+east
+east
+north
+drink water
+north
+north
+examine bed
+examine blanket
+grab blanket
+move bed
+get blanket
+wear blanket
+get shovel
+sleep
+look
+get rod
+get lamp
+south
+south
+help
+east
+east
+west
+south
+fill bottle
+wet blanket
+west
+examine slab
+insert rod
+north
+light lamp
+drop bottle
+drop gun
+east
+examine altar
+get ring
+examine ring
+wear ring
+west
+north
+north
+examine artifacts
+examine skeleton
+examine sarcophagus
+south
+south
+west
+up
+examine opening
+get rope
+up
+east
+get cloak
+wear cloak
+west
+down
+down
+west
+tie rope
+down
+dig
+dig
+get crowbar
+dig
+drop shovel
+get nugget
+up
+east
+east
+north
+north
+open sarcophagus
+drop crowbar
+examine sarcophagus
+examine mummy
+south
+south
+east
+pray
+west
+west
+up
+examine opening
+get leaves
+down
+east
+north
+north
+drop leaves
+talk mummy
+south
+south
+west
+west
+get rope
+get hook
+tie rope
+east
+up
+up
+west
+drop cloak
+drop nugget
+east
+down
+down
+east
+north
+north
+enter sarcophagus
+west
+west
+throw rope
+# key press
+
+enter boat
+untie rope
+drop hook
+west
+west
+get tusks
+up
+up
+east
+examine hole
+tie rope
+west
+west
+up
+up
+get scarab
+down
+west
+west
+examine room
+climb ledge
+jump
+east
+east
+east
+east
+examine sarcophagus
+get sceptre
+west
+west
+down
+east
+east
+down
+examine door
+examine slot
+insert scarab
+west
+get mask
+wear mask
+east
+get scarab
+up
+west
+west
+west
+get key
+east
+east
+east
+down
+south
+south
+board boat
+wet blanket
+east
+east
+east
+south
+south
+west
+up
+up
+west
+unlock chest
+# key press
+
+drop scarab
+drop sceptre
+drop ring
+drop tusks
+drop mask
+drop key
+score
+east
+down
+down
+east
+get bottle
+north
+north
+enter sarcophagus
+west
+wet blanket
+west
+board boat
+south
+south
+crawl south
+get body
+north
+north
+examine river
+throw body
+get pearl
+board boat
+fill bottle
+wet blanket
+east
+east
+east
+south
+south
+west
+up
+up
+west
+drop pearl
+east
+down
+down
+east
+east
+pray
+west
+west
+up
+up
+west
+west
+examine horse
+mount horse

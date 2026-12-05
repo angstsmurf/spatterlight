@@ -1,0 +1,420 @@
+# Scoop (Steve Kendall)
+# Solution: CASA 7120, walkthrough by Dorothy Millard (C64 version)
+# key press: the alarm goes off
+
+examine alarm
+examine chair
+examine bed
+open beddraws
+examine dressing
+examine mirror
+leave room
+examine doors
+enter bathroom
+get soap
+get washed
+drop soap
+get razor
+get shaved
+drop razor
+get toothbrush
+clean teeth
+drop toothbrush
+leave bathroom
+enter bedroom
+examine cupboards
+pull ring
+examine tin
+get money
+count money
+examine chest
+open chest
+examine clothes
+wear clothes
+examine wardrobe
+open wardrobe
+wear suit
+leave room
+examine basket
+yes
+get letter
+read letter
+drop letter
+down
+down
+answer phone
+read newspaper
+drop newspaper
+get key
+examine rack
+wear overcoat
+enter lounge
+examine suite
+examine tv
+examine sideboard
+open draw
+get clips
+open cupboard
+enter dining
+examine brats
+get toast
+examine toast
+eat toast
+enter kitchen
+examine lady
+kiss wife
+get screwdriver
+enter car
+start car
+leave car
+unlock boot
+construct bike
+wear clips
+open door
+drop key
+ride bike
+# scoop no.1
+west
+west
+examine people
+east
+east
+south
+south
+south
+west
+west
+down
+leave bike
+remove clips
+enter lift
+enter boss
+say hi
+what job
+leave boss
+enter typists
+get camera
+get pad
+leave typists
+examine keys
+# GET MORRIS is not understood: GET KEYS asks which, answer MORRIS
+get keys
+morris
+enter lift
+north
+east
+east
+north
+north
+north
+east
+examine shop
+enter shop
+yes
+some pencils
+pay grocer
+inventory
+leave shop
+west
+south
+south
+west
+west
+west
+west
+enter jewellers
+interrogate young
+leave jewellers
+east
+east
+south
+east
+east
+enter park
+enter cafe
+interrogate girl
+the necklace
+south
+south
+south
+east
+south
+south
+south
+examine brook
+get necklace
+north
+north
+north
+north
+east
+east
+north
+west
+west
+west
+north
+west
+west
+enter jewellers
+leave jewellers
+east
+east
+south
+down
+enter lift
+# scoop no.2
+enter boss
+say hi
+what job
+leave boss
+enter lift
+unlock morris
+enter morris
+start car
+north
+east
+south
+south
+south
+west
+south
+south
+west
+north
+north
+west
+south
+leave morris
+enter farm
+enter kitchen
+open oven
+go out
+enter barn
+open crate
+take photo
+leave barn
+enter kitchen
+enter lounge
+north
+enter morris
+start car
+north
+east
+south
+south
+east
+north
+north
+east
+north
+north
+north
+west
+down
+leave morris
+enter lift
+# scoop no.3
+enter boss
+say hi
+what job
+leave boss
+enter lift
+enter morris
+start car
+north
+north
+west
+west
+leave morris
+enter station
+interrogate sergeant
+the escape
+leave station
+enter morris
+start car
+east
+east
+east
+south
+south
+south
+south
+west
+south
+south
+south
+leave morris
+examine bins
+# BINS (examine) and BIN (open) are different words in this game
+open bin
+arrest fingers
+west
+enter morris
+start car
+north
+north
+north
+east
+north
+north
+north
+west
+north
+west
+west
+leave morris
+enter station
+leave station
+enter morris
+start car
+east
+east
+south
+down
+leave morris
+enter lift
+# scoop no.4
+enter boss
+say hi
+what job
+leave boss
+enter lift
+enter morris
+start car
+north
+north
+west
+west
+north
+north
+north
+north
+north
+north
+west
+north
+west
+leave morris
+enter hotel
+interrogate receptionist
+sea crossing
+leave hotel
+down
+interrogate thin man
+your voyage
+take photo
+enter cafe
+enter bar
+enter dance
+dance
+enter bar
+leave bar
+leave cafe
+up
+enter morris
+start car
+east
+south
+east
+south
+south
+south
+south
+south
+south
+east
+east
+south
+down
+leave morris
+enter lift
+# scoop no.5
+enter boss
+say hi
+what job
+leave boss
+enter lift
+enter morris
+start car
+north
+north
+west
+leave morris
+enter bank
+ring bell
+yes please
+interrogate manager
+leave office
+leave bank
+enter morris
+start car
+west
+north
+north
+north
+north
+north
+east
+leave morris
+enter flats
+up
+examine doors
+enter 8
+leave
+ring bell
+number 10
+interrogate man
+red beard
+say thanks
+ring bell
+number 6
+interrogate lady
+red beard
+bank robbery
+leave flat
+down
+down
+examine sacks
+examine grill
+unscrew grill
+drop screwdriver
+get stolen
+up
+leave flats
+enter morris
+start car
+west
+# five souths reach Highway Meadows, not six
+south
+south
+south
+south
+south
+east
+leave morris
+enter bank
+ring bell
+yes please
+leave office
+leave bank
+enter morris
+start car
+east
+south
+down
+leave morris
+enter lift
+# GET PENCIL is not understood; opening the box gives the pencil
+open box
+write story
+enter boss
+say hi
+what job
+leave boss
+type story
+enter print
+# key presses: the finished newspaper
+
+
+

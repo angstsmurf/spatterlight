@@ -1,0 +1,217 @@
+# Lost in the Amazon (Dorothy Millard). CASA 333, Solution_459_Lost_Amazon.txt,
+# walkthrough by Jacob Gunness and Torben Philipsen.
+# two key presses for the title pages; the game knows only SE, NW, NE, SW for the diagonals
+
+
+examine plane
+get gun
+get bullet
+load gun
+get canteen
+west
+south
+se
+shoot tiger
+drop gun
+south
+climb tree
+get axe
+down
+north
+nw
+west
+east
+se
+south
+climb tree
+examine nest
+get vial
+down
+se
+chop tree
+drop axe
+fill canteen
+drink water
+fill canteen
+cross bridge
+score
+west
+south
+south
+east
+get fruit
+west
+west
+get shovel
+examine table
+get knife
+east
+south
+east
+south
+examine roof
+get rope
+north
+east
+east
+examine natives
+watch dance
+north
+east
+push door
+push door
+east
+get food
+west
+north
+east
+cut string
+drop knife
+east
+examine crates
+move crates
+examine trapdoor
+drink fluid
+pull ring
+drop vial
+break crates
+drop shovel
+get ammunition
+examine broken crate
+get rifle
+load rifle
+west
+south
+south
+south
+west
+west
+south
+get skins
+north
+west
+examine stone
+examine jacket
+examine pocket
+clean stone
+get stone
+east
+east
+east
+east
+north
+north
+east
+enter tunnel
+score
+east
+give fruit
+get lever
+south
+get branches
+east
+shoot snakes
+shoot snakes
+drop rifle
+drink water
+east
+south
+examine door
+burn door
+dance
+drop matches
+south
+east
+examine floor
+get metal
+west
+eat food
+west
+examine table
+clean table
+drop hanky
+east
+south
+east
+examine counter
+get bowl
+get beads
+west
+west
+examine altar
+get box
+turn cross
+west
+examine statue
+examine eyes
+drop rope
+get rubies
+drop lever
+get rope
+east
+east
+north
+north
+north
+west
+west
+north
+west
+drop stone
+south
+score
+west
+south
+south
+west
+give beads
+north
+examine chief
+give bowl
+give box
+give rubies
+read paper
+drink water
+south
+east
+north
+north
+east
+enter tunnel
+score
+get stone
+east
+south
+east
+ne
+climb hill
+sleep
+make shelter
+sleep
+break shelter
+get rope
+climb hill
+up
+lever boulder
+down
+down
+north
+fill canteen
+drink water
+go stones
+north
+unlock door
+go door
+east
+east
+get talisman
+west
+north
+tie rope
+climb rope
+west
+examine buttons
+push ezpe
+go exit
+give talisman
+ride condor

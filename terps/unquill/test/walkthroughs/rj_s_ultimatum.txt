@@ -1,0 +1,414 @@
+# RJ's Ultimatum (Dorothy Millard)
+# Solution: CASA 7216, walkthrough by Dorothy Millard (C64 version)
+# key presses: two introduction pages; every later empty line is a key press for "Press any key to continue"
+
+
+# "Do you wish to load a saved game?"
+no
+# first day
+inventory
+examine jacket
+examine object
+examine jeans
+north
+east
+south
+south
+examine bench
+look under bench
+examine tree
+climb tree
+examine rubbish
+examine park
+examine rose
+west
+south
+buy ticket
+east
+
+examine lady
+speak lady
+give object
+east
+examine bed
+get rucksack
+open rucksack
+examine rucksack
+get pepper
+unzip pocket
+examine pocket
+drop rucksack
+west
+speak lady
+leave cottage
+
+south
+buy periodical
+buy newspaper
+read newspaper
+north
+north
+north
+examine bin
+east
+examine man
+speak man
+rent room
+up
+sign book
+up
+drop newspaper
+drop pepper
+drop pen
+remove jacket
+drop jacket
+remove jeans
+drop jeans
+wear clothes
+remove earring
+down
+west
+south
+wait
+west
+knock door
+
+sit down
+speak officer
+
+examine letter
+east
+north
+north
+north
+north
+join queue
+3
+south
+south
+west
+order food
+eat food
+get crumbs
+east
+
+north
+wait
+west
+north
+north
+east
+east
+# wait until the placard for Labyrinth appears
+wait 10
+wait
+wait
+wait
+se
+examine seat
+read sign
+nw
+west
+west
+examine hippy
+speak hippy
+south
+south
+east
+up
+comb hair
+drop comb
+down
+west
+west
+examine clothes
+get overalls
+east
+wear overalls
+north
+north
+west
+give introduction
+east
+south
+south
+south
+east
+examine band
+listen band
+examine woman
+wink woman
+west
+north
+east
+up
+get newspaper
+down
+west
+south
+east
+north
+examine pond
+examine lilies
+examine frog
+kiss frog
+south
+wait 10
+wait 10
+wait 10
+wait 10
+wait 10
+wait
+examine derelict
+speak derelict
+give newspaper
+west
+north
+east
+up
+remove overalls
+drop overalls
+remove clothes
+drop clothes
+go bed
+sleep
+# second day
+get up
+get underwear
+wear underwear
+get clothes
+wear clothes
+get overalls
+wear overalls
+down
+west
+north
+north
+west
+
+examine pay
+south
+south
+east
+up
+remove overalls
+drop overalls
+# GET TICKET asks "Which one?"
+get disco
+down
+west
+se
+dance
+examine paper
+nw
+east
+up
+wait 10
+wait 10
+wait 10
+wait 10
+remove clothes
+drop clothes
+go bed
+sleep
+# third day
+get up
+get underwear
+wear underwear
+get clothes
+wear clothes
+get pass
+get pepper
+get crumbs
+get pay
+down
+west
+north
+north
+east
+east
+# the bus comes only in a three-turn window; WAIT 10 jumps past it
+wait 10
+wait 10
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+board bus
+wait
+
+east
+# wait until the shop opens
+wait
+wait
+wait
+east
+buy suit
+drop pay
+west
+north
+
+west
+# the bus to Jakes Avenue comes only in a short window
+wait
+wait
+wait
+wait
+wait
+wait
+board bus
+examine bag
+speak lady
+wait
+
+south
+# wait until the ducks come
+wait
+wait
+wait
+examine ducks
+feed ducks
+north
+# wait until the rink opens
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+sw
+
+skate
+south
+play poker
+examine thugs
+throw pepper
+examine poker
+examine video
+play video
+examine id
+north
+ne
+south
+south
+east
+# wait until evening, when the people play under lights
+wait 10
+wait 10
+wait 10
+wait 10
+wait 10
+wait
+wait
+wait
+wait
+wait
+speak people
+west
+west
+north
+east
+up
+wait 10
+wait 10
+wait 10
+wait 10
+# one more WAIT 10 than the solution, to be tired enough
+wait 10
+remove clothes
+drop clothes
+go bed
+sleep
+# fourth day
+get up
+get underwear
+wear underwear
+get suit
+wear suit
+get tie
+wear tie
+get pen
+get pass
+get id
+get reference
+b
+get whisky
+down
+west
+north
+north
+east
+east
+# the bus comes only in a short window
+wait 10
+wait 10
+wait
+wait
+wait
+board bus
+wait
+
+south
+east
+up
+give whisky
+28
+
+speak woman
+down
+west
+north
+north
+speak bozo
+show id
+south
+# wait for the bus
+wait
+wait
+wait
+wait
+wait
+board bus
+wait
+
+examine id
+# wait for the early afternoon bus
+wait 10
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+board bus
+wait
+
+east
+north
+examine receptionist
+speak receptionist
+mr kring
+
+examine desk
+fill form
+south
+south
+west
+south
+south
+enter lift
+push button
+push 13
+
+give form
+show id
+# SHOW REFERENCE only asks "Which one?"; name each one
+show a
+show b

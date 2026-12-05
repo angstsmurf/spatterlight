@@ -1,0 +1,168 @@
+# Mindbender (Paul Styles, Gilsoft). CASA 355, Solution_493_Mindbender.txt by Terri Sheehan.
+# Part 1. Key press: the loading screen (the C64 needs mindbender_c64.txt).
+
+get pen
+get diary
+read diary
+write with pen
+get phone
+# WAIT is not a word; the phone rings anyway.
+answer phone
+# Key press: "Press any key to continue".
+
+get flagstone
+push bell
+go through
+drop flagstone
+south
+south
+south
+get pass
+sw
+get uniform
+wear uniform
+wear badge
+read memo
+ne
+north
+north
+north
+north
+west
+g
+ne
+west
+north
+press run
+enter 2017
+east
+north
+west
+enter shed
+get pack
+exit shed
+north
+north
+se
+east
+north
+take cover
+down
+down
+nw
+west
+north
+ne
+ne
+south
+get knife
+north
+sw
+sw
+south
+west
+b 2
+south
+south
+take parcel
+cut parcel
+get chicken
+drop knife
+north
+north
+east
+east
+get leek
+eat leek
+south
+se
+east
+get flour
+west
+drop flour
+east
+west
+nw
+west
+nw
+west
+g
+ne
+west
+get torch
+on torch
+north
+east
+north
+east
+north
+north
+down
+down
+nw
+drop chicken
+sw
+down
+down
+east
+east
+east
+get bottle
+up
+west
+west
+down
+ne
+sip bottle
+drop bottle
+west
+get pump
+south
+drop pack
+drop pump
+drop torch
+remove uniform
+remove badge
+drop uniform
+drop badge
+take shower
+get uniform
+get badge
+wear uniform
+wear badge
+get torch
+get pump
+get pack
+ne
+north
+north
+north
+west
+down
+down
+inflate boat
+drop pump
+board boat
+row se
+row e
+get key
+row w
+row nw
+row nw
+up
+east
+east
+west
+west
+up
+west
+south
+south
+south
+unlock door
+open door
+west
+get coin
+east
+west
+west

@@ -1,0 +1,213 @@
+# Lifeboat (Zenobi). CASA 324, Solution_15569_Lifeboat.txt by Jacob Gunness.
+# three key presses for the title pages
+
+
+
+talk to shamus
+say get oar
+get oar
+# row on till a dog appears next to the boat
+row
+row
+row
+row
+row
+row
+row
+row
+row
+row
+row
+row
+row
+row
+get dog
+row
+row
+row
+get case
+hit pedro
+# row on till the jetty and its ladder appear
+row
+row
+drop oar
+climb ladder
+examine vane
+north
+in
+examine woman
+get book
+read book
+kiss woman
+hold hand
+sit chair
+look
+north
+pull rope
+pull rope
+untie rope
+get pail
+south
+east
+get paper
+read paper
+east
+south
+east
+east
+in
+get form
+fill in form
+out
+west
+west
+north
+north
+in
+talk to blacksmith
+give form
+blow bellows
+out
+south
+south
+south
+south
+# something glints in the cove: a yenom
+examine sand
+get yenom
+south
+examine kelp
+get dog
+east
+examine wreckage
+get case
+drop case
+get curds
+north
+put dog in sand
+examine dog
+south
+west
+north
+north
+north
+east
+give coins
+say 492
+say 492
+west
+north
+west
+west
+east
+east
+south
+south
+south
+south
+# dig wherever the Yenom finder whines
+dig
+east
+dig
+inventory
+# the tuffet costs 6 yenom and the pie 8: keep digging
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+dig
+inventory
+north
+in
+get tails
+out
+get dog
+south
+west
+north
+north
+north
+# fetch the stick and teardrop first, so the dog follows when met
+north
+east
+north
+east
+blow bellows
+get tear
+get stick
+south
+west
+west
+south
+east
+east
+east
+in
+raise hand
+out
+west
+west
+west
+north
+north
+north
+east
+knock door
+get spider
+out
+west
+south
+south
+# the shop opens and closes: walk north and south till it is open
+north
+south
+in
+buy pie
+give yenom
+out
+examine pie
+put thumb in pie
+# the dog has followed since the auctioneers
+east
+throw stick
+get stick
+west
+south
+in
+wind clock
+get mouse
+out
+north
+west
+west
+south
+in
+close door
+drop pail
+get kettle
+fill pail
+put spider
+put plum
+put tear
+put tails
+put mouse
+get clothes
+wear clothes
+open door
+out
+north
+sit chair
+kiss woman
+out

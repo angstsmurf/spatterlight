@@ -1,0 +1,94 @@
+# Rouge Midget II - Return of the Scarlet Shortguy (Damian Steele)
+# Solution: CASA 19696, walkthrough by Dion Guy (Commodore 64/128)
+# key presses: title page, disclaimer, introduction; later empty lines are key presses for "Press any key to continue"
+
+
+
+examine posters
+remove wire
+north
+west
+north
+
+
+
+examine scutter
+south
+open flap
+east
+east
+touch plate
+
+examine bed
+examine desk
+open drawers
+touch plate
+
+south
+touch plate
+
+enter 4457
+touch plate
+
+south
+east
+
+examine bar
+west
+
+north
+north
+west
+west
+north
+plug scanner
+# added: USE SCANNER does nothing on the 30th turn (the game tests below 30 and above 30)
+inventory
+use scanner
+# hold is on level 22, labs on level 136 (fixed by the deterministic run)
+north
+say lift
+level 22
+
+thread wire
+attach magnet
+attach wire
+pull wire
+south
+
+press handle
+
+press handle
+
+open locker
+
+north
+
+insert chip
+west
+
+close inner
+wear suit
+open outer
+west
+
+examine panels
+# added: back inside the ship (exit IN), then through the airlock to the lift
+in
+
+north
+say lift
+level 136
+
+examine equipment
+insert disk
+examine boxes
+examine drawers
+examine cases
+use microwave
+pour vaseline
+open case
+west
+
+east
+replace circuits

@@ -1,0 +1,110 @@
+# Island of Spies (Espionage Island)
+# From CASA solution 8064 by Tom Hayes (v1.1, 2011), with solution 249 by
+# Zeljko Juric; both are for Artic's ZX Spectrum original
+# key press for the title page
+
+get parachute
+wear parachute
+pull lever
+pull cord
+remove parachute
+# this version needs CRAWL OUT to leave the parachute
+crawl out
+# added: the parachute must be hidden or troops capture you a few turns later
+hide parachute
+west
+west
+get branch
+feel corner
+pull string
+get beads
+east
+east
+south
+east
+give beads
+get knife
+west
+north
+west
+west
+south
+# this version: THROW KNIFE kills the guard
+throw knife
+get gun
+get torch
+south
+read graffiti
+south
+# this version: BOARD BOAT, PUSH OFF, then YES to get out
+board boat
+push off
+yes
+east
+get rope
+down
+north
+east
+east
+east
+drop branch
+south
+east
+south
+east
+west
+north
+up
+tie rope
+to rock
+tie rope
+to truck
+up
+# solution: PUSH BUTTON; this version wants PRESS
+press button
+push pedal
+down
+south
+get explosive
+south
+up
+south
+west
+switch switch
+east
+# solution: REMOVE BULB; this version wants REMOVE LIGHT
+remove light
+insert explosive
+into light
+west
+switch switch
+up
+south
+south
+down
+shine torch
+into hole
+south
+east
+east
+yes
+2709
+get briefcase
+south
+shoot colonel
+open cupboard
+get jacket
+wear jacket
+west
+south
+south
+east
+up
+remove jacket
+# this version: TURN HANDLE (the starting lever) takes off; key press after
+turn handle
+
+west
+south
+# this version: LAND HELICOPTER at the carrier (south again is shot down)
+land helicopter

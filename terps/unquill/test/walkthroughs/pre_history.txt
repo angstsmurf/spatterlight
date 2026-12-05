@@ -1,0 +1,189 @@
+# Pre-History (Michael Hunt, 1992). CASA 1028.
+# From games/solutions/casa/1028_Pre_history/Solution_1397_Pre_history.txt
+# (played by Doreen Bardon). One script for the C64, CPC and Spectrum files:
+# an empty line at a prompt is ignored, so the key presses that only one
+# version asks for do no harm in the others.
+# Departures: EXAMINE ROCK (the solution's ROCKS is not understood);
+# TALK LEADER six times, so that she has turned her back when the cup is
+# emptied; EXAMINE BODY five times until the key turns up.
+# key press: title page
+
+i
+examine clothing
+n
+examine firepit
+look
+get stone
+examine stone
+examine firepit
+look
+get flint
+examine flint
+s
+examine sarudan
+talk sarudan
+e
+examine grass
+pick grass
+e
+examine wood
+climb tree
+examine trunk
+peel bark
+examine bark
+d
+examine tree
+look
+get kindling
+examine tree
+get stick
+examine stick
+e
+examine track
+walk around
+# key press
+
+e
+s
+examine chamois
+call chamois
+n
+w
+call chamois
+walk around
+# key press
+
+w
+w
+w
+n
+search lodge
+look
+get figure
+examine figure
+s
+e
+e
+e
+examine female
+talk female
+give figure
+follow female
+# key press
+
+in
+examine hearth
+examine shaman
+talk shaman
+give bark
+light fire
+# key press
+
+examine boat
+out
+e
+examine river
+examine reeds
+get reeds
+examine reeds
+plait reed
+fill bowl
+board boat
+# key press
+
+wait
+# key press
+
+wait
+# key press
+
+examine rock
+get nodule
+examine nodule
+move rock
+look
+examine mink
+s
+s
+# key press: captured (C64 and CPC; ignored by the Spectrum version)
+
+examine woman
+talk woman
+# key press (Spectrum version only)
+
+give nodule
+skin mink
+s
+examine guard
+in
+examine sarudan
+talk sarudan
+out
+n
+e
+examine leader
+e
+talk leader
+examine soup
+# keep talking until the leader turns her back
+talk leader
+talk leader
+talk leader
+talk leader
+talk leader
+talk leader
+empty cup
+give bowl
+# key press
+
+# second key press
+
+in
+get wrappings
+out
+e
+# key press: the villagers say goodbye
+
+e
+wear wrappings
+e
+e
+e
+e
+in
+examine headman
+talk headman
+give pelt
+talk headman
+examine tribe
+talk tribe
+out
+e
+examine woods
+climb tree
+# key press
+
+e
+e
+examine mammoth
+s
+# key press: the arrows drive you back
+
+light fire
+s
+in
+look
+# examine bodies until the key is found
+examine body
+examine body
+examine body
+examine body
+examine body
+look
+get key
+examine key
+examine ground
+examine trapdoor
+unlock trapdoor
+# key press after "Well Done!" for the Spectrum score; harmless at the other versions' "another try?"
+

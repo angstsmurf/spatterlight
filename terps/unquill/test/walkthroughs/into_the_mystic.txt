@@ -1,0 +1,262 @@
+# Into the Mystic (Jack Lockerby)
+# From CASA solution 15016 (A Wibble and Blim production); solution 1954 by
+# Terri Sheehan (2002-11-19) is for a different map
+# diagonals as nw/ne/se/sw: "northwest" truncates to NORT, i.e. north
+# three key presses for the introduction pages
+
+
+i
+tear smock
+south
+examine moat
+soak cloth in oil
+south
+in
+close door
+oil hinges
+out
+north
+north
+shout
+# key press
+
+south
+south
+in
+close door
+wait
+out
+search rubble
+get torch
+north
+north
+north
+light torch
+south
+south
+east
+east
+nw
+in
+get cloak
+examine cloak
+wear cloak
+turn cloak
+# from solution 1954: the bottle is found in this cave
+search cave
+examine bottle
+# the solution leaves out OUT here
+out
+se
+west
+west
+north
+north
+search ashes
+examine stone
+clean stone
+read writing
+rub stone
+get coin
+examine coin
+east
+west
+north
+north
+east
+in
+in
+look under bed
+search basin
+out
+east
+in
+examine trapdoor
+out
+west
+out
+se
+search grass
+# the solution's S, NW, N, E: the maze here goes S, W, N, E
+south
+west
+north
+east
+ring bell
+east
+ring bell
+east
+ring bell
+east
+ring bell
+south
+search straw
+# this release has no knapsack: the straw gives the cake, the barrel is
+# already in the dungeon below the courtyard
+ring bell
+north
+ring bell
+west
+ring bell
+west
+ring bell
+west
+south
+south
+south
+south
+eat cake
+# key press
+
+move rubble
+# key press
+
+open trapdoor
+drink liquid
+# key press
+
+down
+kick base
+# key press
+
+roll barrel
+# key press
+
+get base
+south
+# key press
+
+west
+insert coin
+spin wheel
+get brooch
+examine brooch
+east
+north
+north
+north
+north
+examine tapestry
+read writing
+examine steps
+stand on middle step
+# key press
+
+run west
+# key press
+
+# the maze differs from the solution's N NE NW NE NW NE NE N
+north
+ne
+east
+ne
+nw
+north
+examine door
+count studs
+press 959
+in
+examine block
+examine effigy
+swap base for shield
+# key press
+
+up
+unbolt trapdoor
+open trapdoor
+up
+out
+west
+out
+# the fountain is in the cave by the third Dark Woods room
+ring bell
+east
+ring bell
+east
+ring bell
+east
+ring bell
+in
+put soap in fountain
+# key press
+
+# a chance element: the seventh bubble holds the toad
+pop bubble
+pop bubble
+pop bubble
+pop bubble
+pop bubble
+pop bubble
+pop bubble
+examine toad
+ring bell
+out
+ring bell
+west
+ring bell
+west
+ring bell
+west
+# back to the burial chamber through the mausoleum, not the courtyard
+# (the trapdoor there is covered again)
+in
+east
+in
+down
+down
+drink liquid
+# key press
+
+east
+north
+se
+north
+turn habit
+in
+examine hole
+put toad in hole
+# key press (the game puts you back outside the circle)
+
+north
+get boots
+wear boots
+eat cake
+# key press
+
+eat cake
+# key press
+
+get key
+unlock door
+drink liquid
+# key press
+
+out
+wave wand
+sw
+eat cake
+# key press
+
+jump river
+# key press
+
+north
+up
+up
+up
+in
+examine skeleton
+put shield on circle
+# key press
+
+move skeleton
+drop sandals
+get nugget
+north
+talk to dragon
+give nugget
+# key press
+
+cut dome
+look through hole
+turn off switch

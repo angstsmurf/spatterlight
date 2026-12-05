@@ -1,0 +1,335 @@
+# Quann Tulla (8th Day Software)
+# Solutions: CASA 1230 (Quann Tulla hints) and 2247 / 9305 (Federation, the
+# later rewrite: Stefano Lorenzin; Mike White / Dorothy Millard). The rewrite
+# differs, so this route was worked out from the hints and the game's own
+# database. Only 4 objects can be carried, so several are left behind and
+# fetched later. The airmask and docking badge stay worn on the ship.
+out
+east
+get mask
+wear mask
+east
+press blue
+get badge
+wear badge
+west
+north
+north
+north
+north
+# library: ladders
+east
+east
+get ladders
+west
+north
+west
+drop ladders
+up
+get shockcape
+wear shockcape
+nw
+get key
+se
+down
+west
+get glue
+east
+east
+south
+get ball
+west
+se
+south
+east
+ne
+south
+squeeze glue
+drop glue
+get cred
+east
+roll ball
+in
+get boosterpak
+wear boosterpak
+out
+west
+north
+sw
+west
+north
+nw
+east
+north
+insert cred
+# back to the hopper for the store box
+south
+west
+south
+south
+south
+south
+south
+open box
+get card
+get cigar
+get lightstick
+north
+north
+north
+north
+north
+se
+south
+light cigar
+north
+nw
+east
+north
+ne
+smoke cigar
+drop cigar
+get tab
+sw
+west
+up
+nw
+insert card
+se
+down
+east
+east
+east
+east
+ne
+north
+north
+insert card
+south
+west
+search locker
+east
+south
+south
+west
+# the tablet burns the grill and you fall through at once
+drop tab
+get disrupter
+down
+east
+east
+north
+north
+north
+north
+# hands full: put the disrupter down while putting the boots on
+drop disrupter
+get boots
+wear boots
+get disrupter
+north
+west
+west
+drop key
+drop disrupter
+west
+south
+search seat
+get securipass
+south
+west
+search engine
+get battery
+east
+north
+north
+east
+east
+east
+south
+south
+east
+east
+east
+# the boosterpak fires by itself here
+south
+east
+drop securipass
+drop battery
+east
+search rack
+get shield
+wear shield
+west
+west
+north
+east
+north
+north
+east
+east
+search dust
+get sponge
+west
+west
+west
+north
+north
+squeeze sponge
+drop sponge
+east
+get cufflinks
+wear cufflinks
+insert card
+drop card
+west
+south
+south
+east
+south
+south
+west
+west
+west
+west
+north
+north
+west
+west
+get key
+get disrupter
+east
+east
+south
+south
+east
+east
+east
+south
+east
+get securipass
+south
+south
+east
+east
+east
+search oil
+east
+drop securipass
+drop key
+drop disrupter
+east
+south
+south
+west
+search drawers
+get blowpipe
+east
+north
+north
+west
+west
+west
+west
+west
+north
+north
+east
+north
+blow pipe
+drop blowpipe
+east
+get bracelet
+wear bracelet
+west
+south
+west
+get battery
+south
+south
+east
+east
+east
+get thinkslip
+east
+north
+east
+insert battery
+push droid
+west
+south
+get key
+get disrupter
+north
+east
+north
+east
+give slip
+se
+get bomb
+nw
+west
+south
+west
+south
+get securipass
+north
+east
+north
+east
+se
+south
+south
+south
+south
+south
+# the emploder disc throws itself into the engine here
+open door
+drop key
+drop securipass
+get flask
+west
+west
+say teleport
+drink water
+south
+south
+south
+south
+east
+throw lightstick
+east
+search tent
+get handblaster
+east
+east
+up
+east
+east
+north
+east
+east
+search cupboard
+get aqualung
+west
+west
+south
+west
+west
+down
+west
+west
+west
+north
+remove mask
+drop mask
+wear aqualung
+in
+east
+east
+east
+get pack
+west
+in
+north
+insert pack

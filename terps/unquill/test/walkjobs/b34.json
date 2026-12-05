@@ -1,0 +1,175 @@
+[
+ {
+  "id": 429,
+  "slug": "prison_blues",
+  "title": "Prison Blues",
+  "alts": [
+   "Prison Blues"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1377_Prison_Blues/Solution_7202_Prison_Blues.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/PRISONBL_22881_01/PRISONBL.T64",
+   "zxdb/0010898 Prison Blues/PrisonBlues.tzx",
+   "zxdb/0010898 Prison Blues/PrisonBlues_2.tzx_PrisonBlues.tzx"
+  ]
+ },
+ {
+  "id": 438,
+  "slug": "pyramid_the",
+  "title": "Pyramid, The",
+  "alts": [
+   "Pyramid, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3296_Pyramid_The/Solution_7206_Pyramid.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Walter P/PYRAMID.SNA",
+   "c64quill/gb64/PYRAMIT2_10322_01/PYRAMIT2.T64"
+  ]
+ },
+ {
+  "id": 439,
+  "slug": "quann_tulla",
+  "title": "Quann Tulla",
+  "alts": [
+   "Quann Tulla"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/897_Quann_Tulla/Solution_1230_Quann_Tulla.txt",
+   "games/solutions/casa/897_Quann_Tulla/Solution_2247_Federation.txt",
+   "games/solutions/casa/897_Quann_Tulla/Solution_9305_Federation_Mike_White.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/8th Day/QTULLA.SNA",
+   "c64quill/gb64/QUANNTU1_14352_02/QUANNTU1.T64",
+   "c64quill/gb64/QUANNTU2_17660_01/QUANNTU2.T64"
+  ]
+ },
+ {
+  "id": 449,
+  "slug": "realm_of_darkness",
+  "title": "Realm of Darkness",
+  "alts": [
+   "Realm of Darkness"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/888_Realm_of_Darkness/Solution_11084_Realm_of_Darkness.txt",
+   "games/solutions/casa/888_Realm_of_Darkness/Solution_1220_Realm_of_Darkness.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/REALMOFD_09834_01/REALMOFD.T64",
+   "river/Realm Of Darkness.tzx"
+  ]
+ },
+ {
+  "id": 458,
+  "slug": "revenge_of_the_moon_goddess",
+  "title": "Revenge of the Moon Goddess",
+  "alts": [
+   "Revenge of the Moon Goddess"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1442_Revenge_of_the_Moon_Goddess/Solution_7212_Revenge_of_the_Moon_Goddess.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/REVMOONG_06330_02/REVMOONG.T64"
+  ]
+ },
+ {
+  "id": 462,
+  "slug": "rites_of_passage",
+  "title": "Rites of Passage",
+  "alts": [
+   "Rites of Passage"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/4999_Rites_of_Passage/Solution_8647_Rites_of_Passage_Damian_Steele.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/RITESOFP_10293_01/RITESOFP.T64"
+  ]
+ },
+ {
+  "id": 463,
+  "slug": "rj_s_ultimatum",
+  "title": "RJ's Ultimatum",
+  "alts": [
+   "RJ's Ultimatum"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3344_RJ_s_Ultimatum/Solution_7216_RJs_Ultimatum.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Rjs-ulti/RJS-ULTI.D64"
+  ]
+ },
+ {
+  "id": 473,
+  "slug": "rouge_midget_ii_return_of_th",
+  "title": "Rouge Midget II - Return of the Scarlet Shortguy",
+  "alts": [
+   "Rouge Midget II - Return of the Scarlet Shortguy"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5000_Rouge_Midget_II/Solution_19696_Rouge_Midget_II-Solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ROUGEMI2_10715_01/ROUGEMI2.D64"
+  ]
+ },
+ {
+  "id": 481,
+  "slug": "scoop",
+  "title": "Scoop",
+  "alts": [
+   "Scoop"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/3384_Scoop/Solution_7120_Scoop.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/SCOOP_06622_02/SCOOP.T64",
+   "zxdb/0010168 Scoop/Scoop - Alternate #2.tzx",
+   "zxdb/0010168 Scoop/Scoop - Alternate.tzx",
+   "zxdb/0010168 Scoop/Scoop.tzx",
+   "zxdb/0010168 Scoop/Scoop.z80"
+  ]
+ },
+ {
+  "id": 528,
+  "slug": "sweet_sixteen",
+  "title": "Sweet Sixteen",
+  "alts": [
+   "Sweet Sixteen"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/8503_Sweet_Sixteen/Solution_20815_sweet_sixteen_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/SWEET16_07692_01/SWEET16.T64"
+  ]
+ }
+]

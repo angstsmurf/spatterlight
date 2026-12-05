@@ -1,0 +1,218 @@
+# Journey to the Centre of Eddie Smith's Head (David Waite, Players)
+# From CASA solution 6968, walkthrough by Dorothy Millard (C64 version)
+# key press for the title page (the Spectrum files show a loading screen
+# first, so there INVENTORY is the title page key)
+
+inventory
+get coat
+wear coat
+get ignition
+north
+north
+north
+east
+east
+insert 10
+north
+get gun
+examine gun
+south
+west
+west
+south
+south
+west
+west
+west
+west
+north
+examine van
+enter van
+insert ignition
+drive north
+exit van
+north
+up
+east
+hit panel
+east
+get big
+west
+west
+down
+unlock door
+drop big
+down
+get wine
+drink wine
+up
+east
+get torch
+west
+south
+enter van
+drive south
+exit van
+west
+north
+north
+say help
+get note
+south
+south
+south
+west
+west
+examine computer
+type help
+west
+south
+south
+east
+south
+west
+west
+south
+south
+se
+shoot cat
+examine cat
+get paper
+read paper
+drop paper
+drop gun
+nw
+east
+ne
+west
+north
+east
+north
+west
+north
+north
+west
+west
+give note
+look
+west
+light torch
+look
+get small
+east
+east
+east
+north
+get string
+south
+west
+unlock door
+north
+# solution: KNOCK 3 times
+knock 3
+# added: into the secret room
+north
+get account
+examine account
+south
+south
+west
+drop torch
+drop small
+down
+east
+east
+east
+east
+east
+north
+east
+south
+south
+withdraw cash
+join queue
+withdraw cash
+north
+east
+east
+north
+north
+buy arsenic
+east
+south
+read sign
+get brick
+north
+west
+south
+south
+west
+west
+throw brick
+get watch
+east
+east
+south
+south
+get drill
+north
+north
+east
+east
+north
+north
+examine machine
+kick machine
+get coffee
+poison coffee
+south
+south
+east
+south
+north
+west
+north
+# solution: NE, E, E; the small room is east of the toilets
+north
+east
+east
+east
+get condenser
+west
+west
+west
+south
+south
+east
+south
+tie string
+swing watch
+condenser on
+drill skull
+south
+east
+north
+push button
+south
+west
+west
+walk east
+east
+north
+north
+west
+condenser on
+south
+south
+south
+east
+pull heart
+west
+north
+north
+# solution: N, W; here one more N to the conservatory, then W to the
+# laboratory extension
+north
+north
+west
+click fingers

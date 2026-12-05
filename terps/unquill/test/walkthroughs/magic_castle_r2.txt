@@ -1,0 +1,94 @@
+# Magic Castle (Gilsoft, Graeme Yeandle). CASA 342, Solution_474_Magic_Castle.txt
+# by Zeljko Juric, solution I.
+# Release 2 tape: one more key press, for the loading screen
+# five key presses: loading screen and title pages
+
+
+
+
+
+get mittens
+wear mittens
+east
+east
+south
+up
+get battery
+down
+east
+get torch
+switch on torch
+use battery
+switch on torch
+west
+north
+get screwdriver
+west
+get axe
+north
+get key
+south
+west
+south
+east
+east
+east
+east
+east
+east
+drop torch
+east
+east
+sharpen axe
+north
+examine suitcase
+remove mittens
+unlock suitcase
+with key
+wear mittens
+get crucifix
+south
+west
+drink
+west
+drop key
+south
+south
+south
+south
+down
+south
+examine coffin
+unscrew screws
+with screwdriver
+read paper
+get ring
+wear ring
+north
+get can
+examine door
+break door
+with axe
+east
+drop axe
+drop screwdriver
+east
+up
+swim
+east
+examine door
+oil hinges
+south
+up
+say poyp
+down
+north
+west
+north
+east
+west
+north
+west
+north
+west
+north

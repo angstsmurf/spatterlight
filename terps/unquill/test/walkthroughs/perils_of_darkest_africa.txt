@@ -1,0 +1,366 @@
+# Perils of Darkest Africa (C64, Quill)
+# From CASA 1441, Solution 7200 (walk-through by Dorothy Millard, C64 version).
+# Followed in order; departures are commented where they occur. The solution's
+# "remove the goggles as soon as it is dark" is done at the village, where the
+# brown bark wears off on the first trip; on the second trip it does not wear
+# off before the end, so the goggles stay on.
+n
+get bag
+s
+examine trough
+put water in bag
+e
+e
+examine safari
+dig
+look
+get boots
+wear boots
+e
+e
+s
+u
+e
+s
+dig
+look
+get bullets
+n
+w
+d
+n
+w
+w
+w
+w
+n
+get revolver
+put bullets in revolver
+s
+put water in bag
+w
+s
+shoot crocodile
+w
+get skull
+s
+throw skull
+s
+s
+e
+examine witchdoctor
+get knife
+w
+n
+examine stones
+get stone
+n
+e
+examine tree
+shoot boa
+n
+n
+e
+put water in bag
+e
+e
+e
+u
+w
+drop knife
+drop revolver
+e
+d
+w
+w
+w
+w
+s
+w
+get poles
+e
+n
+get grass
+e
+e
+e
+e
+put water in bag
+drop poles
+drop grass
+u
+w
+get revolver
+get knife
+drop stones
+n
+shoot lion
+cut vines
+get vines
+s
+e
+d
+drop revolver
+get poles
+make raft
+u
+w
+n
+cut vines
+get vines
+get headband
+wear headband
+s
+e
+d
+put water in bag
+get grass
+make torch
+drop knife
+u
+w
+get stones
+e
+d
+ride raft
+s
+empty bag
+put torch in bag
+go behind waterfall
+empty bag
+n
+put water in bag
+go behind waterfall
+get torch
+light torch
+w
+w
+get ivory
+e
+e
+drop torch
+n
+n
+drop ivory
+ride raft
+get ivory
+u
+w
+throw ivory
+e
+d
+put water in bag
+w
+w
+get ivory
+w
+w
+s
+w
+s
+drop ivory
+e
+n
+n
+e
+e
+e
+e
+get knife
+w
+w
+w
+put water in bag
+w
+s
+s
+u
+cut bark
+drop knife
+d
+w
+get map
+read map
+follow map
+drop bark
+get dynamite
+put water in bag
+e
+drop map
+n
+e
+n
+get grass
+make fuse
+put fuse in dynamite
+drop dynamite
+drop stone
+s
+s
+u
+get knife
+d
+n
+n
+e
+e
+e
+e
+get revolver
+e
+put water in bag
+s
+u
+e
+shoot rhino
+shoot rhino
+get horn
+w
+d
+n
+w
+put water in bag
+w
+w
+w
+w
+s
+s
+u
+drop knife
+d
+w
+drop horn
+n
+e
+n
+get stones
+get dynamite
+e
+put water in bag
+w
+s
+w
+s
+drop revolver
+get flute
+s
+s
+play flute
+drop flute
+e
+drop dynamite
+light fuse
+w
+drop stone
+e
+e
+examine mural
+get goggles
+w
+w
+n
+n
+get map
+follow map
+put water in bag
+e
+n
+get skull
+s
+follow map
+drop skull
+drop map
+get bark
+s
+chew bark
+drop goggles
+d
+empty bag
+throw bag
+jump chasm
+get bag
+s
+get rubies
+put rubies in bag
+n
+throw bag
+jump chasm
+get bag
+empty bag
+throw bag
+jump chasm
+get bag
+s
+get sapphires
+put sapphires in bag
+n
+throw bag
+jump chasm
+get bag
+get rubies
+u
+get goggles
+n
+wear goggles
+empty bag
+put water in bag
+get skull
+get map
+e
+throw skull
+# departure: once it is dark, take the goggles off (hands are too full
+# before the skull is thrown)
+remove goggles
+e
+drop rubies
+u
+get knife
+cut bark
+drop knife
+d
+n
+w
+get skull
+s
+follow map
+drop skull
+# departure: taking the goggles off drops them (in the village);
+# go back for them (the hidden trail back is FOLLOW MAP again)
+e
+get goggles
+follow map
+drop map
+put water in bag
+s
+chew bark
+drop goggles
+d
+empty bag
+throw bag
+jump chasm
+get bag
+s
+get diamonds
+put diamonds in bag
+n
+throw bag
+jump chasm
+get bag
+u
+get goggles
+n
+wear goggles
+empty bag
+put water in bag
+get sapphires
+get diamonds
+get skull
+e
+throw skull
+e
+get rubies
+n
+n
+e
+

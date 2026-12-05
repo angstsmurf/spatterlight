@@ -1,0 +1,62 @@
+# Joe Dick - Private Investigator, Case #1 (Bob Ransom)
+# From CASA solution 8235, walkthrough by Dorothy Millard (C64 version)
+# three key presses for the introduction pages
+
+
+
+inventory
+examine gun
+north
+north
+open door
+north
+north
+west
+west
+examine couch
+get envelope
+examine envelope
+open envelope
+get receipt
+read receipt
+drop envelope
+drop receipt
+east
+east
+up
+up
+west
+west
+south
+use toilet
+flush toilet
+north
+west
+north
+get notebook
+read notebook
+get paper
+open paper
+read paper
+south
+east
+east
+east
+down
+down
+north
+north
+west
+examine portrait
+look behind
+open safe
+drop paper
+look in
+get files
+examine files
+east
+south
+south
+south
+# the solution stops one room short: one more SOUTH to the porch wins
+south

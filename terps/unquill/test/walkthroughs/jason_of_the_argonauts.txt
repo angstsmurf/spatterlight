@@ -1,0 +1,171 @@
+# Jason of the Argonauts
+# From CASA solution 400 (no author given in the solution file)
+# key press for the title page
+
+north
+west
+up
+north
+west
+get sheep
+east
+east
+say man
+east
+get grass
+south
+get spade
+west
+talk to aphrodite
+inventory
+east
+north
+west
+west
+south
+down
+dig
+# key press after digging
+
+drop spade
+get phial
+east
+# the Cyclops takes the sheep: key press
+east
+
+west
+west
+up
+north
+east
+east
+south
+west
+get torch
+east
+north
+west
+west
+south
+down
+east
+east
+drink potion
+push boulder
+east
+get gold
+west
+west
+west
+up
+north
+north
+give smile
+north
+north
+east
+north
+east
+east
+give gold
+inventory
+east
+south
+get egg
+north
+west
+west
+west
+south
+east
+south
+south
+down
+down
+# key press at the Phoenix's pit
+
+light torch
+up
+up
+north
+north
+west
+north
+north
+drop grass
+west
+south
+west
+south
+# key press after Medusa dies
+
+get sword
+north
+east
+north
+east
+drop lit
+get grass
+south
+south
+east
+# the solution has three SOUTHs here; two are enough
+south
+south
+down
+down
+# key press at the Phoenix's pit
+
+give egg
+# key press as the Phoenix leaves the axe
+
+get axe
+up
+up
+north
+north
+west
+north
+east
+east
+east
+east
+talk to pegasus
+give grass
+# this version: RIDE PEGASUS (CLIMB is taken as a direction)
+ride pegasus
+# key press after the flight
+
+south
+south
+kill dragon
+south
+west
+south
+fell tree
+get fleece
+east
+north
+north
+north
+north
+ride pegasus
+# key press after the flight
+
+west
+west
+west
+west
+south
+west
+south
+south
+south
+south
+down
+east
+# the ending prints no score, so ask before boarding the ship
+score
+south
+# key press before the winning text
+

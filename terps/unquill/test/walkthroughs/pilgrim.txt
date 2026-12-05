@@ -1,0 +1,190 @@
+# The Pilgrim (CRL; C64, Quill)
+# From CASA 402, Solution 555 (Jacob Gunness, 1990), followed in order.
+# Departures are commented where they occur.
+search room
+get leg
+smash window
+e
+n
+n
+e
+e
+get hemp
+mend arm
+w
+w
+w
+look hearth
+move flagstone
+get parchment
+read parchment
+drop parchment
+hide
+e
+s
+s
+e
+look around
+press panel
+get balm
+w
+s
+e
+get spade
+w
+w
+look altar
+turn statue
+lift statue
+get lantern
+get lenses
+e
+s
+s
+get fruit
+e
+n
+e
+s
+drop spade
+drop lantern
+drop balm
+get rock
+swim lake
+get bar
+drop rock
+swim glade
+s
+s
+e
+e
+e
+u
+e
+s
+search room
+look paper
+read words
+e
+search hall
+look table
+w
+n
+w
+d
+give fruit
+get mask
+look mask
+d
+get rod
+u
+w
+w
+w
+move log
+get fungus
+eat fungus
+sleep
+n
+n
+get balm
+wear mask
+get lantern
+# departure: USE BALM moved here, a turn after "your feet are getting sore";
+# earlier it is wasted ("it does not help") or the soreness comes back
+wait
+use balm
+get spade
+s
+s
+w
+w
+dig steps
+u
+on lantern
+dig ground
+dig ground
+dig ground
+drop spade
+get nugget
+d
+e
+e
+e
+s
+open valve
+s
+s
+s
+s
+drop lantern
+drop bar
+drop rod
+drop nugget
+remove mask
+drop mask
+s
+get axe
+throw axe
+n
+get axe
+get rod
+sharpen axe
+drop rod
+get bar
+get mask
+wear mask
+get nugget
+get lantern
+n
+n
+n
+n
+w
+w
+w
+wait
+wait
+w
+s
+drop axe
+remove mask
+drop mask
+wear lenses
+get axe
+e
+look around
+fell tree
+e
+get pick
+w
+w
+s
+s
+e
+e
+drop axe
+remove lenses
+drop lenses
+say silicon
+s
+slide door
+e
+get suit
+wear suit
+w
+w
+s
+s
+insert bar
+s
+get plate
+n
+n
+n
+e
+s
+insert plate
+s
+insert nugget
+

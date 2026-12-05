@@ -1,0 +1,517 @@
+# Night of the Walking Dead (C64, Quill)
+# From CASA 4838, Solution 8331 (John Olsen), walk-through followed in order.
+# Departures: carrying the caretaker's body from the dock to the crematory
+# needs five S (the solution says four S and E).
+# The game cannot be won in this release: crossing the south end of the
+# cemetery with the locket always has it stolen (process: AT 16 CARRIED 38
+# LT 18 255 -> DESTROY 38, LET 21 2), and EXAMINE BED in the shack only gives
+# it back when flag 21 is 3 (LOOK BED AT 37 EQ 21 3 -> CREATE 38), which
+# nothing in the database ever sets. The script plays on to DRIVE, which ends
+# with the jail ending.
+n
+w
+read plaque
+examine cabinet
+get recorder
+e
+n
+w
+get tape
+put tape in recorder
+examine recorder
+play tape
+rewind tape
+remove batteries
+drop recorder
+get batteries
+e
+e
+get flashlight
+put batteries in flashlight
+w
+n
+get knife
+examine body
+e
+e
+s
+get book
+read book
+examine desk
+get stapler
+examine stapler
+n
+drop book
+drop stapler
+e
+break floorboards
+d
+light flashlight
+get flint
+u
+turn flashlight off
+w
+drop flint
+n
+pull rope
+u
+get key
+d
+cut rope
+get rope
+s
+w
+w
+n
+n
+unlock door
+open door
+drop key
+e
+light flashlight
+get oars
+w
+n
+e
+drop oars
+row
+untie rope
+cut rope
+row island
+tie rope
+w
+n
+n
+get garlic
+s
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+help
+s
+s
+s
+e
+e
+n
+u
+get flashlight
+d
+drop garlic
+s
+w
+w
+n
+n
+n
+e
+untie rope
+row island
+tie rope
+w
+n
+n
+d
+light flashlight
+get shovel
+u
+turn off flashlight
+s
+w
+dig
+examine bottle
+e
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+s
+remove batteries
+drop flashlight
+drop knife
+s
+e
+examine hand
+dig
+get pick
+w
+s
+e
+e
+get book
+w
+w
+n
+n
+n
+e
+untie rope
+row island
+tie rope
+w
+n
+n
+pick lock
+open door
+n
+drop pick
+drop book
+get ball
+examine ball
+rub ball
+s
+s
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+s
+get batteries
+s
+s
+s
+w
+get recorder
+put batteries in recorder
+e
+n
+e
+e
+e
+e
+u
+drop recorder
+drop ball
+d
+w
+w
+w
+w
+s
+s
+s
+s
+get keys
+e
+w
+n
+n
+n
+e
+unlock door
+open door
+drop keys
+e
+get handle
+w
+w
+s
+e
+w
+n
+w
+get body
+e
+s
+e
+open door
+put body in door
+close door
+w
+n
+w
+get handle
+e
+n
+e
+e
+get flint
+w
+w
+s
+s
+e
+put handle on valve
+turn handle
+light pilot
+drop flint
+press button
+w
+n
+e
+e
+get staples
+w
+w
+n
+e
+e
+get stapler
+put staples in stapler
+e
+e
+u
+examine organ
+get ball
+rub ball
+staple bellows
+drop stapler
+examine organ
+drop ball
+get music
+get recorder
+press record
+play music
+rewind tape
+play tape
+get ball
+get shovel
+d
+w
+w
+w
+w
+n
+n
+rub ball
+drop ball
+n
+e
+untie rope
+row island
+tie rope
+w
+n
+e
+climb tree
+wait
+d
+get music
+w
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+s
+s
+s
+e
+e
+e
+e
+u
+rewind tape
+press record
+play music
+rewind tape
+play tape
+rewind tape
+drop music
+d
+w
+w
+w
+w
+w
+n
+dig
+drop shovel
+get body
+e
+s
+s
+s
+e
+open door
+put body in door
+close door
+push button
+w
+n
+n
+n
+w
+get recorder
+s
+play tape
+remove batteries
+drop recorder
+get batteries
+e
+n
+n
+get flashlight
+put batteries in flashlight
+s
+s
+w
+w
+e
+n
+get shovel
+e
+e
+dig
+drop shovel
+get body
+w
+s
+s
+s
+e
+open door
+put body in door
+close door
+push button
+w
+n
+n
+n
+e
+get flashlight
+get shovel
+w
+n
+get ball
+s
+s
+w
+w
+light flashlight
+d
+examine coffin
+rub ball
+u
+e
+e
+n
+n
+drop ball
+n
+e
+untie rope
+row island
+tie rope
+w
+n
+w
+get bottle
+e
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+s
+s
+s
+w
+w
+d
+put bottle on lid
+u
+e
+e
+n
+n
+n
+e
+untie rope
+row island
+tie rope
+w
+n
+n
+ring phone
+s
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+s
+s
+s
+w
+w
+d
+get locket
+u
+e
+e
+n
+n
+drop flashlight
+drop shovel
+n
+e
+untie rope
+row island
+tie rope
+w
+n
+n
+get body
+s
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+# solution: S, S, S, S, E; this map needs five S
+s
+s
+s
+s
+s
+e
+open door
+put body in door
+close door
+push button
+w
+n
+n
+n
+n
+n
+e
+untie rope
+row island
+tie rope
+w
+n
+n
+# EXAMINE BED finds nothing here (flag 21 is 2, needs 3); GET LOCKET fails
+examine bed
+get locket
+s
+s
+e
+untie rope
+row cemetery
+tie rope
+w
+s
+s
+s
+s
+e
+get keys
+w
+s
+s
+s
+drive

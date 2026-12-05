@@ -1,0 +1,208 @@
+# Mutant (Jack Lockerby, River Software), from CASA 869
+# solution 1195 by Jacob Gunness (1993)
+# games/solutions/casa/869_Mutant/Solution_1195_Mutant.txt
+# The first five lines are key presses (intro pages; the C64 waits without
+# a prompt, the Spectrum after the loading screen and its pages).
+# Departures: PUT WORM ON HOOK (plain PUT WORM fails); after fishing, walk
+# S/N eight times to dry the clothes (the stream crossing soaks you and the
+# mountain kills you if damp; WAIT does not dry them); SCORE before the last
+# D, and a key press after it for the closing message.
+
+
+
+
+drop keys
+n
+n
+n
+examine reeds
+get egg
+w
+w
+w
+throw egg
+climb tree
+get vine
+get nest
+d
+w
+throw nest
+e
+e
+e
+e
+e
+e
+examine pool
+get snail
+w
+w
+s
+s
+s
+e
+e
+n
+e
+get book
+read book
+w
+n
+n
+climb
+n
+n
+tie vine
+d
+pull vine
+n
+n
+jump
+ne
+jump
+nw
+e
+n
+n
+n
+n
+n
+examine cabin
+climb roof
+tie vine
+climb in
+read message
+get shoes
+wear shoes
+get boots
+open drawer
+get catgut
+climb out
+climb off
+get bath
+s
+s
+s
+s
+w
+drop boots
+s
+w
+w
+w
+w
+get shovel
+e
+e
+e
+e
+n
+row
+examine bird
+read book
+give snails
+row
+drop book
+remove shoes
+drop shoes
+get boots
+wear boots
+w
+n
+n
+w
+dig
+w
+w
+w
+d
+e
+s
+s
+s
+s
+s
+enter landrover
+get jack
+out
+n
+n
+n
+n
+n
+n
+n
+get bone
+s
+s
+e
+e
+dig
+drop shovel
+get worm
+tie hook
+put worm on hook
+w
+w
+s
+s
+catch fish
+get fish
+n
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+s
+n
+n
+n
+w
+w
+w
+u
+e
+e
+drop fish
+jack boulder
+w
+w
+d
+e
+e
+e
+enter cave
+get diary
+read diary
+out
+s
+s
+s
+s
+e
+e
+w
+w
+w
+w
+w
+w
+n
+nw
+n
+n
+n
+score
+d
+

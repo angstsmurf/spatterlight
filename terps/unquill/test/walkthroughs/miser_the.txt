@@ -1,0 +1,339 @@
+# The Miser (Jack Lockerby, River Software), C64 - from CASA 3116
+# solution 7189, walkthrough by Dorothy Millard (C64 version)
+# games/solutions/casa/3116_Miser_The/Solution_7189_Miser.txt
+# Empty lines are key presses ("Press any key to continue").
+# Departures: S before IN to reach the office to light the candle; NW, IN
+# (not N, W, IN) to Bob's house with the torch; IN added before GIVE TURKEY;
+# one S to the Exchange, not two.
+
+inventory
+examine keys
+examine boots
+examine bed
+sleep
+
+
+
+in
+get broom
+out
+unlock door
+w
+s
+d
+unlock door
+out
+s
+e
+n
+read notice
+in
+talk tobacconist
+remove boots
+get ticket
+examine ticket
+wear boots
+give ticket
+say promise
+out
+s
+w
+nw
+in
+give pipe
+
+out
+se
+e
+e
+s
+unlock door
+in
+s
+get scuttle
+examine scuttle
+n
+out
+n
+e
+s
+in
+examine tavern
+sweep floor
+drop broom
+out
+n
+e
+e
+backwards
+examine barn
+look behind
+
+get ladder
+examine ladder
+in
+examine barrel
+get water
+out
+forward
+w
+w
+w
+w
+w
+sw
+in
+talk vicar
+examine church
+examine windows
+clean windows
+
+drop ladder
+drop rag
+out
+ne
+e
+e
+e
+s
+in
+talk landlord
+out
+wait
+
+help man
+
+in
+out
+n
+w
+w
+s
+read nameplate
+examine chain
+pull chain
+
+in
+in
+examine orphans
+e
+n
+examine shelves
+get food
+s
+prepare meal
+w
+give food
+
+examine room
+examine hammer
+out
+out
+n
+w
+w
+forward
+listen
+w
+examine sleeper
+get spike
+e
+backwards
+e
+e
+e
+s
+in
+light candle
+out
+n
+e
+e
+e
+backwards
+in
+examine barrel
+knock spike
+get spike
+drop spike
+examine barrel
+roll barrel
+
+open trapdoor
+d
+get torch
+examine torch
+u
+drop candle
+get nails
+out
+forward
+w
+w
+w
+w
+w
+nw
+in
+examine tiny
+shake torch
+
+drop torch
+out
+se
+e
+e
+e
+e
+e
+e
+examine roses
+w
+w
+w
+w
+w
+w
+sw
+s
+dig
+drop spade
+get bone
+examine bone
+n
+ne
+e
+e
+e
+n
+open gate
+throw bone
+
+open gate
+in
+get saw
+get wood
+out
+s
+w
+n
+in
+talk butcher
+make shelf
+drop saw
+drop hammer
+out
+s
+w
+w
+nw
+in
+give turkey
+
+out
+se
+e
+e
+e
+e
+e
+e
+talk lady
+wait
+w
+w
+w
+w
+get coal
+e
+e
+e
+e
+give coal
+
+w
+backwards
+n
+n
+n
+n
+examine boy
+examine blackboard
+examine book
+remember 1826
+
+get book
+s
+out
+s
+w
+listen
+listen
+e
+e
+in
+examine room
+examine paper
+examine man
+remember belle
+
+
+get guinea
+out
+w
+nw
+read notice
+in
+examine fiddler
+remember sir roger
+
+get fiddle
+out
+se
+s
+forward
+w
+w
+w
+w
+w
+nw
+in
+give book
+
+give fiddle
+
+out
+se
+e
+e
+e
+e
+s
+talk gent
+give guinea
+say peter
+
+get dog
+n
+w
+w
+w
+w
+call dog
+get dog
+nw
+in
+
+give card
+
+out
+se
+e
+e
+e
+e
+e
+se
+listen
+in

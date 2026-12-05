@@ -1,0 +1,181 @@
+[
+ {
+  "id": 366,
+  "slug": "mines_of_lithiad_the",
+  "title": "Mines of Lithiad, The",
+  "alts": [
+   "Mines of Lithiad, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1220_Mines_of_Lithiad_The/Solution_1660_Mines_of_Lithiad.txt",
+   "games/solutions/casa/1220_Mines_of_Lithiad_The/Solution_9569_Mines_of_Lithiad_Jack_Lockerby.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MINESOFL_16663_01/MINESOFL.T64"
+  ]
+ },
+ {
+  "id": 367,
+  "slug": "miser_the",
+  "title": "Miser, The",
+  "alts": [
+   "Miser, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/3116_Miser_The/Solution_11082_Miser.txt",
+   "games/solutions/casa/3116_Miser_The/Solution_7189_Miser.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MISER_14822_01/MISER.T64"
+  ]
+ },
+ {
+  "id": 368,
+  "slug": "mission_x",
+  "title": "Mission X",
+  "alts": [
+   "Mission X"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/3126_Mission_X/Solution_22329_planetquest_solution.txt",
+   "games/solutions/casa/3126_Mission_X/Solution_7191_Mission_X.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/Walter P/MISSION.SNA",
+   "c64quill/gb64/MISSIONX_10409_01/MISSIONX.T64"
+  ]
+ },
+ {
+  "id": 370,
+  "slug": "moon_stroll",
+  "title": "Moon Stroll",
+  "alts": [
+   "Moon Stroll"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5146_Moon_Stroll/Solution_8885_Moon_Stroll_James_L_Kagey_Jr.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MOONSTRO_10341_02/MOONSTRO.T64"
+  ]
+ },
+ {
+  "id": 387,
+  "slug": "mutant",
+  "title": "Mutant",
+  "alts": [
+   "Mutant"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/869_Mutant/Solution_1195_Mutant.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MUTANTTH_10405_01/MUTANTTH.T64",
+   "river/MUTANT_1.TAP",
+   "river/Mutant (River Software).tzx"
+  ]
+ },
+ {
+  "id": 395,
+  "slug": "night_of_the_walking_dead",
+  "title": "Night of the Walking Dead",
+  "alts": [
+   "Night of the Walking Dead"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/4838_Night_of_the_Walking_Dead/Solution_8331_Night_of_the_Walking_Dead_John_Olsen.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/NIGHTOWD_05214_02/NIGHTOWD.T64"
+  ]
+ },
+ {
+  "id": 416,
+  "slug": "perils_of_darkest_africa",
+  "title": "Perils of Darkest Africa",
+  "alts": [
+   "Perils of Darkest Africa"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1441_Perils_of_Darkest_Africa/Solution_7200_Perils_of_Darkest_Africa.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/PERILSDA_10810_02/PERILSDA.T64"
+  ]
+ },
+ {
+  "id": 420,
+  "slug": "pilgrim",
+  "title": "Pilgrim",
+  "alts": [
+   "Pilgrim"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/402_Pilgrim/Solution_555_Pilgrim.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/PILGRIM_05692_02/PILGRIM.T64"
+  ]
+ },
+ {
+  "id": 423,
+  "slug": "planet_of_death",
+  "title": "Planet of Death",
+  "alts": [
+   "Last Planet, The",
+   "Planet of Death"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/405_Planet_of_Death/Solution_20674_Pain.txt",
+   "games/solutions/casa/405_Planet_of_Death/Solution_561_Planet_of_Death.txt",
+   "games/solutions/casa/405_Planet_of_Death/Solution_8065_Planet_of_Death.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://solutionarchive.com/game/id%2C405/",
+    "CASA 8227 'Lost Planet, The' is a WRONG match (Spectrum, Gareth Pitchford). CASA 405 says the extended Quilled C64 version by A.W.J. Adam was published by Real Software as The Last Planet (Nick Hardy). Solutions are files 561, 8065, 20674; maps 560, 12559, 22418"
+   ]
+  ],
+  "files": [
+   "c64quill/gb64/LASTPLAN_04289_02/LASTPLAN.T64",
+   "c64quill/gb64/PLANETD1_23698_01/PLANETD1.T64",
+   "c64quill/gb64/PLANETOD_10275_02/PLANETOD.T64"
+  ]
+ },
+ {
+  "id": 425,
+  "slug": "pre_history",
+  "title": "Pre-history",
+  "alts": [
+   "Pre-history"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/1028_Pre_history/Solution_1397_Pre_history.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/PREHISTO_22882_01/PREHISTO.T64",
+   "cpcquill/cdt_collection/Pre-History _E_/Pre-History (E).cdt",
+   "zxdb/0010896 Pre-history/Pre-history.tzx"
+  ]
+ }
+]

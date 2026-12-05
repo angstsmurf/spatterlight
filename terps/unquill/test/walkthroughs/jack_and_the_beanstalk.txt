@@ -1,0 +1,263 @@
+# Jack and the Beanstalk
+# From CASA solution 1570 by Terri Sheehan (2007-09-15), written for the
+# ZX Spectrum release. This C64 release has a different map and no
+# knapsack, so the route is adapted (the game's HELP hints were used).
+# key press for the title page
+
+inventory
+up
+south
+examine bed
+examine teddy bear
+look out window
+north
+north
+examine bed
+look under pillow
+examine hanky
+south
+down
+examine mother
+# mother gives a key and the penny here
+dry eyes
+east
+east
+unlock door
+east
+examine stall
+examine straw
+open sack
+take corn
+close sack
+take cow
+west
+close door
+look under barn
+examine axe
+# the rain barrel is south of the back door
+west
+south
+examine barrel
+wet axe
+north
+north
+sharpen axe
+# to the market: the cow stays outside the cottage, so go round it
+west
+south
+west
+west
+west
+north
+read notice
+swap cow
+# key press after the swap
+
+east
+buy lantern
+examine lantern
+west
+south
+east
+east
+east
+east
+give beans
+up
+south
+look out window
+sleep
+# key press after sleeping
+
+look out window
+north
+down
+drop key
+east
+south
+west
+up
+up
+up
+up
+read notice
+read signpost
+ne
+west
+up
+take hook
+examine hook
+down
+east
+sw
+nw
+north
+drop corn
+take ring
+examine ring
+wear ring
+north
+turn on lantern
+redescribe
+north
+examine wall
+open sesame
+turn off lantern
+north
+north
+examine door
+crawl under door
+examine giant
+examine table
+up
+west
+# key press after the chute
+
+down
+examine rubbish
+examine packet
+take chips
+drop packet
+east
+east
+se
+south
+se
+north
+read notice
+swap bear
+examine stick
+south
+east
+examine book
+give chip
+read book
+read thoroughly
+drop book
+west
+south
+read notice
+give chip
+examine potion
+north
+nw
+north
+nw
+west
+sw
+south
+nw
+north
+turn on lantern
+north
+north
+open sesame
+turn off lantern
+north
+north
+crawl under door
+# this release: the pogo stick wakes the Giant unless he has drunk the
+# potion (the game's HELP: PUT POTION IN TEAPOT), so the potion comes now
+north
+put potion in teapot
+south
+examine giant
+up
+# key press after the pogo stick climb
+
+south
+east
+throw hook
+climb rope
+examine bedclothes
+# the game's own text: you jump up and down on the bed
+jump
+examine bug
+down
+west
+north
+down
+# key press after sliding down the banister
+
+# the game's HELP: the rat steals the bug on the rubbish-dump route, so
+# go back through the cave to the dragon
+crawl under door
+south
+south
+turn on lantern
+open sesame
+south
+south
+turn off lantern
+south
+se
+ne
+north
+north
+redescribe
+take scale
+examine scale
+east
+west
+south
+south
+sw
+nw
+north
+turn on lantern
+north
+north
+open sesame
+turn off lantern
+north
+north
+crawl under door
+up
+# key press after the pogo stick climb
+
+north
+west
+nw
+# the spider comes down when you climb the web: key press, then kill her
+# (the game's HELP: SCALE AND SWORD)
+up
+
+kill spider
+# key press after the fight
+
+up
+up
+examine goose
+feed goose
+# key press after the egg is laid
+
+take egg
+examine egg
+# the Giant chases you once you leave the dining room with the egg; the
+# cave route is two turns too slow, so leave by the rubbish chute
+down
+down
+se
+east
+south
+down
+# key press after sliding down the banister
+
+west
+# key press after the chute
+
+down
+east
+sw
+south
+down
+down
+down
+down
+cut beanstalk
+# key press after the beanstalk falls
+
+east
+north
+# mother is home again: entering the kitchen with the egg wins
+west

@@ -1,0 +1,193 @@
+# Mission X (Walter Pooley, GI Games), from CASA 3126
+# solution 22329 (planetquest_solution, by "planetquest"), checked against
+# solution 7191 by Dorothy Millard (C64): both are Mission X; 22329's room
+# order fits these releases, 7191's does not (its N from the start fails).
+# games/solutions/casa/3126_Mission_X/Solution_22329_planetquest_solution.txt
+# Empty lines are key presses ("Press any key to continue").
+# Departure: in the ship, I, DROP PISTOL and DROP MANUAL first, else REMOVE
+# UNIFORM says your hands are full (and wearing the suit over it fails).
+
+s
+examine saucer
+enter hatch
+
+read scroll
+
+drop scroll
+read sign
+e
+s
+s
+w
+w
+examine table
+get matches
+get lamp
+e
+u
+examine bed
+move pillow
+
+get key
+unlock wardrobe
+
+search wardrobe
+get dynamite
+get cloak
+wear cloak
+d
+e
+n
+get pole
+n
+n
+n
+vault chasm
+e
+light lamp
+get fuse
+fuse dynamite
+w
+vault chasm
+drop pole
+s
+get bucket
+s
+s
+s
+e
+feed pigs
+search bucket
+drop bucket
+search sty
+get aerosol
+get cross
+w
+n
+n
+drop cross
+w
+w
+light fuse
+throw dynamite
+w
+examine stones
+move stone
+get key
+get stone
+w
+unlock door
+enter door
+spray eyes
+drop aerosol
+drop stone
+u
+unlock chest
+drop key
+drop key
+get gloves
+wear gloves
+d
+e
+e
+e
+e
+e
+s
+s
+get bar
+n
+n
+get cross
+e
+e
+s
+examine altar
+pull lever
+d
+open coffin
+wave cross
+drop cross
+search coffin
+get device
+u
+n
+w
+w
+w
+w
+w
+w
+enter door
+get stone
+n
+throw stone
+enter door
+examine gazebo
+s
+s
+s
+examine machine
+insert device
+n
+n
+enter door
+enter gazebo
+press button
+
+n
+n
+w
+n
+ne
+read inscription
+sw
+s
+e
+u
+e
+drop cloak
+attack guard
+drop bar
+search guard
+get pistol
+get card
+strip guard
+get uniform
+wear uniform
+e
+e
+u
+w
+n
+insert card
+enter door
+open locker
+open locker
+get manual
+get suit
+s
+s
+e
+d
+d
+e
+s
+w
+d
+shoot pistol
+u
+e
+read message
+press button
+input 6318
+n
+e
+enter hatch
+i
+drop pistol
+drop manual
+remove uniform
+drop uniform
+wear suit
+activate drive

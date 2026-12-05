@@ -1,0 +1,83 @@
+# Planet of Death (Adventure A), C64 Quill version with the original Artic
+# text ("ARTIC COMPUTING LTD ... WELCOME TO ADVENTURE A"). CASA 405.
+# From games/solutions/casa/405_Planet_of_Death/Solution_561_Planet_of_Death.txt
+# (Zeljko Juric, Spectrum), solution 2 (the rope route), adapted to this
+# version: MAKE BRIDGE / CROSS RAVINE, THROW GUN so as to cross back holding
+# one thing, the rope is cut from the tree branch, the gloves lie in the maze,
+# the ice slide leads back to the pit, the fuse is mended with the bar from
+# the prison cell (stand on the stones, twist bar), the motor is in the lift
+# and must be inserted in the ship, and the gold coin (EXAMINE LAKE) bribes
+# the guard, who otherwise shoots you on the plateau.
+# There is no winning message: reaching the plateau in the ship is the end.
+# key press for "Press any key to continue"
+
+get flint
+d
+s
+e
+get board
+w
+make bridge
+w
+get gun
+throw gun
+cross ravine
+get gun
+x lake
+get coin
+n
+climb tree
+cut rope
+climb down
+get rope
+u
+e
+n
+n
+s
+get gloves
+wear gloves
+e
+n
+look around
+get ice
+slide down
+get stones
+tie rope
+d
+get man
+x man
+e
+open door
+drop man
+fire man
+w
+get mirror
+w
+stand stones
+x around
+twist bar
+get bar
+n
+s
+fire field
+fire field
+fire field
+# key press: "Press any key to continue" after the field disappears
+
+dance
+e
+get motor
+w
+unlock door
+w
+insert bar
+push 3
+push 2
+push 1
+e
+bribe guard
+enter ship
+insert motor
+push aux
+push 4

@@ -71,7 +71,9 @@ of that game through the script. Record where each file gets to.
 
 - First run each file with a few inputs to see that it loads and what the
   opening looks like (some show a title page that waits for a key; count how
-  many key presses are needed before the first prompt).
+  many key presses are needed before the first prompt). A `[pic …]` line
+  before a Spectrum game's first text is its loading screen: it waits for
+  one key, so the script's first line goes to it, with nothing printed.
 - Convert the solution to commands. Walkthroughs are often prose: take the
   commands in CAPITALS / the listed moves; "N twice" is two lines. Examine the
   transcript after each try, find the first command that failed or where the

@@ -1,0 +1,697 @@
+# Land of the Purple Sea (Dorothy Millard)
+# From CASA solution 8746, walkthrough by Dorothy Millard (C64 version)
+# three key presses for the title pages
+
+
+
+inventory
+examine suit
+examine sea
+east
+east
+move rock
+get machete
+examine machete
+west
+west
+chop vegetation
+south
+east
+examine stones
+get stone
+examine stone
+east
+sw
+west
+north
+north
+west
+examine shells
+get shells
+east
+east
+east
+ne
+examine pools
+get bucket
+examine bucket
+grind shells
+get ground
+ne
+throw ground
+drop bucket
+drop stone
+sw
+west
+west
+west
+west
+get hat
+examine hat
+wear hat
+south
+examine plants
+get plants
+sw
+in
+examine table
+get table
+out
+ne
+north
+go island
+wait
+go island
+get rocks
+examine rocks
+south
+east
+east
+east
+east
+ne
+ne
+south
+south
+duck
+# key press (the creature misses)
+
+sw
+west
+north
+read message
+south
+west
+west
+# key press (the table becomes a raft)
+
+wait
+# key press (beached)
+
+south
+help
+say bazin
+# key press
+
+sw
+get wand
+examine wand
+se
+south
+east
+east
+se
+get herbs
+up
+open door
+down
+nw
+west
+north
+ne
+north
+north
+drop wand
+examine rockface
+get herbs
+examine herbs
+mix herbs
+inventory
+east
+east
+se
+east
+north
+ne
+ne
+examine branches
+get rope
+examine rope
+sw
+sw
+south
+east
+east
+east
+tie rope
+east
+# key press (the solution's WEST here only shows you can't go back)
+
+se
+in
+talk animal
+out
+eat herbs
+drop herbs
+south
+south
+se
+chop bushes
+drop machete
+enter hole
+up
+up
+north
+north
+ne
+# added: two LOOKs so the random SOUTH below reaches the trail at once
+look
+look
+get branch
+sw
+south
+south
+# the branch drops after three moves: REST and GET BRANCH again
+rest
+get branch
+down
+down
+west
+rest
+get branch
+nw
+north
+north
+rest
+get branch
+nw
+put branch
+cross bridge
+untie rope
+get rope
+west
+west
+west
+west
+nw
+north
+get pole
+south
+se
+east
+east
+east
+south
+get hook
+north
+east
+cross bridge
+se
+south
+south
+se
+enter hole
+east
+examine pit
+climb rungs
+examine timber
+put pole
+get timber
+tie hook
+inventory
+throw rope
+get timber
+examine rungs
+climb rungs
+climb rope
+# key press
+
+west
+up
+up
+north
+# added: LOOK so the random NE/E moves below reach the lightly wooded area
+look
+north
+north
+north
+ne
+east
+ne
+nw
+put timber
+cross timber
+down
+se
+se
+south
+sw
+south
+south
+down
+down
+west
+nw
+north
+north
+get herbs
+nw
+cross bridge
+west
+west
+west
+north
+ne
+eat herbs
+ne
+north
+up
+examine ledge
+climb rock
+examine ledge
+pick flower
+examine flower
+down
+# key press
+
+down
+south
+sw
+sw
+south
+eat herbs
+east
+east
+east
+cross bridge
+se
+in
+give plant
+out
+south
+south
+se
+east
+up
+up
+north
+north
+north
+ne
+examine trees
+get shovel
+examine shovel
+se
+sw
+south
+south
+down
+down
+west
+nw
+north
+north
+in
+talk animal
+examine book
+read book
+out
+drop book
+nw
+cross bridge
+west
+west
+west
+drop shovel
+north
+ne
+eat herbs
+ne
+east
+north
+north
+north
+get stick
+# departure: the solution's WEST from here leads to location 170 of 107 (the
+# database's own connection), an empty room in the C64 runner too; go back and
+# reach the bird by the cliff top path instead
+se
+south
+south
+west
+north
+up
+west
+north
+north
+wait
+wait
+# key press (the bird drops you in the forest)
+
+ne
+east
+ne
+nw
+up
+hit snake
+drop stick
+examine snake
+move snake
+get key
+down
+se
+se
+north
+get jar
+# added LOOK: the random SOUTH then reaches the trail at the first try
+look
+se
+south
+south
+south
+down
+examine steps
+get ring
+examine ring
+down
+west
+nw
+north
+north
+in
+give ring
+out
+nw
+cross bridge
+west
+west
+west
+drop jar
+drop herbs
+get shovel
+west
+nw
+west
+climb tree
+get parchment
+read parchment
+drop parchment
+down
+west
+get wand
+east
+east
+examine hole
+dig
+# key press
+
+drop shovel
+enter tunnel
+examine door
+unlock door
+drop key
+enter door
+up
+examine bushes
+get rod
+up
+jump ledge
+get ring
+examine ring
+examine bush
+lower ladder
+examine ladder
+climb ladder
+in
+get net
+help
+wave wand
+say mizen
+# key press
+
+up
+enter door
+north
+drop rod
+get shovel
+se
+east
+east
+east
+east
+cross bridge
+se
+in
+give ring
+out
+drop shovel
+nw
+cross bridge
+west
+west
+west
+drop wand
+get herbs
+north
+ne
+eat herbs
+examine statue
+climb statue
+get ring
+examine ring
+down
+ne
+east
+north
+north
+catch fish
+examine fish
+south
+south
+west
+sw
+sw
+south
+eat herbs
+drop herbs
+east
+east
+east
+cross bridge
+se
+in
+give ring
+out
+get shovel
+south
+south
+se
+east
+up
+up
+north
+# added: three LOOKs so the random E/NE moves reach the lightly wooded area
+look
+look
+look
+north
+ne
+north
+north
+east
+ne
+nw
+up
+up
+sw
+examine goat
+sw
+# key press (the goat chases you)
+
+sw
+throw fish
+drop net
+sw
+# key press (you slide down the slope)
+
+east
+dig
+# key press
+
+get lens
+examine lens
+drop shovel
+west
+south
+south
+cross bridge
+west
+west
+west
+get jar
+south
+get fly
+north
+get wand
+east
+east
+east
+cross bridge
+se
+south
+open door
+smash door
+help
+wave wand
+focus lens
+wave wand
+say ying
+# key press
+
+up
+examine cobweb
+get ring
+release fly
+drop jar
+get ring
+examine ring
+down
+out
+north
+in
+give ring
+out
+nw
+cross bridge
+west
+west
+west
+west
+nw
+get rod
+se
+east
+east
+east
+examine water
+get ring
+fish
+fish
+get ring
+examine ring
+drop rod
+east
+cross bridge
+se
+in
+give ring
+out
+nw
+cross bridge
+west
+west
+west
+west
+nw
+north
+help
+wave wand
+focus lens
+wave wand
+say staz
+# key press
+
+get socks
+up
+look window
+down
+out
+south
+se
+east
+get herbs
+north
+ne
+eat herbs
+drop herbs
+ne
+north
+up
+west
+north
+north
+get ring
+wait
+wait
+# key press (the bird drops you in the forest)
+
+# added LOOK so the random SE/S moves reach the trail
+look
+south
+se
+south
+south
+down
+down
+west
+nw
+north
+north
+in
+give ring
+out
+drop socks
+nw
+cross bridge
+west
+west
+west
+north
+ne
+get herbs
+eat herbs
+ne
+north
+up
+west
+examine crack
+enter crack
+help
+wave wand
+focus lens
+wave wand
+say paze
+# this DROP WAND line is taken as the key press after the spell, so the wand stays carried
+drop wand
+drop lens
+get cape
+out
+east
+down
+south
+sw
+sw
+south
+eat herbs
+drop herbs
+east
+east
+east
+cross bridge
+se
+get socks
+south
+south
+se
+east
+up
+up
+east
+examine cat
+give socks
+east
+examine altar
+pray
+west
+north
+north
+east
+north
+north
+east
+ne
+nw
+north
+wear cape
+drink potion
+say razip

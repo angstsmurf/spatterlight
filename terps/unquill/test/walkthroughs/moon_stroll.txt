@@ -1,0 +1,113 @@
+# Moon Stroll (James L. Kagey Jr.), C64 - from CASA 5146
+# solution 8885, walkthrough by Dorothy Millard (C64 version)
+# games/solutions/casa/5146_Moon_Stroll/Solution_8885_Moon_Stroll_James_L_Kagey_Jr.txt
+# Followed as written. With the fixed RNG the random spacesuit tear never
+# happens on this route, so USE KIT is not needed.
+d
+get water
+get rations
+get kit
+drink water
+u
+w
+eat rations
+w
+sw
+get wrench
+ne
+drop kit
+e
+e
+drop wrench
+nw
+n
+examine rock
+get key
+n
+open door
+get lamp
+get keys
+s
+drop key
+s
+s
+se
+s
+s
+s
+e
+read sign
+get rope
+w
+n
+n
+n
+ne
+ne
+e
+e
+e
+s
+get pellets
+n
+drop rope
+get screwdriver
+drop lamp
+drop keys
+w
+w
+n
+nw
+get gunky
+se
+s
+w
+sw
+sw
+drop gunky
+drop screwdriver
+drop pellets
+get pack
+ne
+ne
+e
+e
+e
+get lamp
+get keys
+e
+get rivets
+drive rover
+drop keys
+drop lamp
+drop pack
+s
+s
+w
+get gun
+w
+get igniter
+get cone
+e
+e
+n
+n
+use gun
+drop rivets
+drop gun
+get wrench
+use wrench
+drop wrench
+get pellets
+get gunky
+use gunky
+nw
+n
+d
+get omni
+u
+s
+se
+get screwdriver
+use screwdriver
+push 2

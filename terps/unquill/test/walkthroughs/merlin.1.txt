@@ -1,0 +1,155 @@
+# Merlin (Michael Hunt, The Guild). CASA 731, Solution_1025_Merlin.rtf by Magunov Sergey.
+# Part 1. The position is kept at the end for part 2.
+# Two key presses on The Guild's tape (r1): its loading screen and the
+# introduction. The other files take these empty lines as empty commands,
+# which cost nothing.
+
+
+examine shelf
+get book
+read book
+sesa door
+out
+north
+examine pews
+loun pews
+get note
+read note
+north
+loin wardrobe
+get clothes
+examine clothes
+search clothes
+get scroll
+read scroll
+examine clothes
+wear clothes
+south
+# Two key presses: the game pauses as the man leads you into the confessional.
+
+
+forgive
+get key
+out
+south
+west
+unlock chest
+loin chest
+get coin
+out
+south
+examine wall
+get woodlouse
+examine man
+talk man
+toss coin
+north
+examine stalls
+buy whistle
+east
+examine beggar
+talk beggar
+remove clothes
+give clothes
+examine penknife
+open penknife
+north
+talk woman
+examine man
+dedo man
+examine bed
+get parchment
+south
+east
+north
+open cage
+get cage
+enter
+examine wall
+examine fissure
+examine web
+put woodlouse
+examine spider
+get spider
+out
+south
+west
+south
+examine hayrack
+get squirrel
+north
+east
+east
+examine outlaws
+give penknife
+loun bushes
+get dagger
+east
+examine wall
+south
+get shovel
+north
+examine chasm
+comm spider
+down
+north
+cast tuvi
+examine carvings
+insert dagger
+north
+west
+examine altar
+sacrifice squirrel
+# Two key presses: the game pauses at each flash.
+
+
+get tome
+read tome
+east
+south
+south
+examine birds
+blow whistle
+down
+examine rockfall
+dig rockfall
+south
+east
+up
+up
+east
+north
+examine body
+examine villagers
+talk villagers
+spto body
+# Key press: the game pauses as the pyre burns.
+
+get ashes
+south
+east
+east
+north
+examine shopkeeper
+talk shopkeeper
+south
+examine stocks
+examine man
+throw tomato
+west
+west
+west
+down
+down
+west
+north
+north
+north
+examine river
+examine gong
+# MEND GONG is in the solution; here it is "beyond repair", and the horn alone
+# calls the ferryman.
+mend gong
+blow horn
+# Key press: the game pauses before it saves the position for part 2.
+

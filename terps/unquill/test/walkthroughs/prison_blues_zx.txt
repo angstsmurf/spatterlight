@@ -1,0 +1,206 @@
+# Prison Blues (Simon Avery, 1991)
+# From games/solutions/casa/1377_Prison_Blues/Solution_7202_Prison_Blues.txt
+# (CASA solution 7202, walkthrough by Dorothy Millard, C64 version)
+# Spectrum version: one more key press at the start
+# Spectrum: key press for the loading screen, then the title page
+
+
+examine window
+pull bar
+get bar
+examine bar
+examine walls
+examine bed
+get book
+read book
+open book
+get card
+examine card
+drop book
+examine me
+examine door
+insert card
+drop card
+open door
+go door
+north
+north
+examine door
+push button
+west
+examine prisoner
+talk prisoner
+hit prisoner
+examine prisoner
+undress prisoner
+get clothes
+wear clothes
+examine bed
+get pills
+examine pills
+east
+south
+south
+south
+south
+south
+get broom
+north
+east
+examine guard
+sweep room
+drug coffee
+examine guard
+get keys
+examine keys
+west
+unlock door
+open door
+west
+west
+read sign
+read message
+examine bed
+get sheets
+examine sheets
+west
+examine drip
+get hose
+examine hose
+east
+east
+# the solution has one EAST too few here
+east
+north
+north
+west
+tie sheets
+examine window
+tie rope
+climb rope
+# key press
+
+down
+# key press
+
+examine trash
+get string
+examine string
+south
+south
+read sign
+read message
+examine organ
+examine panel
+hit panel
+get canister
+examine canister
+north
+north
+north
+west
+examine bin
+get bag
+examine bag
+north
+north
+read sign
+get sign
+north
+examine shelf
+get powder
+south
+west
+north
+west
+wash clothes
+examine basket
+open basket
+east
+north
+east
+examine urinal
+examine toilets
+examine floor
+pull tile
+get tile
+examine tile
+west
+west
+examine prisoner
+talk prisoner
+play prisoner
+examine cigarettes
+east
+north
+west
+examine mr big
+talk mr big
+give cigarettes
+examine key
+east
+south
+south
+south
+east
+south
+unlock door
+open door
+drop key
+west
+examine pegs
+remove clothes
+hang clothes
+west
+get tape
+east
+get clothes
+wear clothes
+east
+south
+south
+south
+examine wall
+make balloon
+examine balloon
+inflate balloon
+jump
+# key press
+
+examine wall
+west
+west
+examine dog
+talk dog
+stroke dog
+give powder
+west
+north
+north
+examine kennel
+go kennel
+get straw
+examine straw
+out
+south
+south
+west
+examine fence
+throw bar
+go fence
+# key press
+
+examine fence
+# not in the solution: DIG needs a spade, made from the broom and the sign
+make spade
+dig
+go tunnel
+examine river
+examine tree
+climb tree
+plait straw
+tie rope
+down
+swing rope
+# key press; the ending shows the score
+

@@ -1,0 +1,157 @@
+# Merlin (Michael Hunt, The Guild). CASA 731, Solution_1025_Merlin.rtf by Magunov Sergey.
+# Part 2.
+# The hills are a maze. The solution's moves (N, N, N, W, E, N, N, S, E, N, E,
+# and N, W, N, W, N, N after the spell) do not fit this map; these were found
+# by mapping it.
+# Key press: the loading screen of The Guild's tape (r1). The other files
+# take this empty line as an empty command, which costs nothing.
+
+north
+north
+east
+south
+east
+north
+east
+get leather
+examine leather
+read leather
+cast vomi
+west
+north
+west
+north
+north
+drop whistle
+drop penknife
+drop cage
+drop horn
+examine hill
+dig
+get iron
+examine iron
+rub iron
+examine iron
+west
+west
+examine slope
+climb slope
+# Key press: the game pauses on the climb.
+
+search cave
+get stone
+examine stone
+break stone
+examine fossil
+down
+east
+north
+north
+examine gantry
+east
+east
+talk blacksmith
+south
+get axe
+examine axe
+north
+give axe
+south
+examine logs
+split logs
+get logs
+north
+give logs
+examine bow
+west
+examine window
+examine bars
+talk man
+dig mortar
+west
+west
+get cat
+examine cat
+examine children
+east
+east
+talk man
+follow man
+# Key press: the game pauses on the way up the path.
+
+nw
+examine guards
+talk guards
+throw ashes
+search bracken
+get pad
+examine pad
+read pad
+# IN, not the solution's N: on the C64 N at the gate only describes the room.
+in
+west
+examine soldier
+talk soldier
+scarum soldier
+loun bed
+get uniform
+examine uniform
+wear uniform
+east
+north
+examine officer
+talk officer
+examine desk
+examine cards
+west
+examine tapestry
+move tapestry
+north
+down
+examine keeper
+play cards
+loun chair
+get key
+north
+open door
+west
+remove uniform
+examine guinevere
+talk guinevere
+give fossil
+talk guinevere
+east
+drop key
+drop uniform
+south
+north
+north
+west
+examine walls
+pull rock
+get rock
+examine rock
+examine hole
+insert iron
+north
+east
+examine rat
+comm cat
+east
+se
+examine chasm
+shoot button
+east
+down
+east
+east
+get horn
+south
+south
+south
+south
+west
+south
+blow horn
+# Key press: the game pauses after the banquet.
+

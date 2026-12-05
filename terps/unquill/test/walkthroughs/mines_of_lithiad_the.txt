@@ -1,0 +1,288 @@
+# The Mines of Lithiad (Jack Lockerby, Zenobi), C64 - from CASA 1220
+# solution 9569, walkthrough by Dorothy Millard (C64 version)
+# games/solutions/casa/1220_Mines_of_Lithiad_The/Solution_9569_Mines_of_Lithiad_Jack_Lockerby.txt
+# Empty lines are key presses ("Press any key to continue").
+# Departures: the C64 map differs from the walkthrough's directions in Kalam
+# Wood (routes worked out by play); the turtle is jumped on at once and the
+# nest robbed while she is away (her cycle is 6 turns ashore, 6 away);
+# PUT ACID IN LOCK is "pour acid in lock" (the game's entry is ACID IN, so
+# the verb must be an unknown word); the notice is read one room south of
+# the cell.
+
+
+wait
+
+
+w
+w
+s
+e
+examine man
+e
+s
+s
+e
+s
+in
+examine bed
+
+get lantern
+look under bed
+
+get jug
+out
+n
+w
+n
+n
+e
+e
+in
+examine bucket
+examine well
+put jug
+turn handle
+
+turn handle
+
+get jug
+examine jug
+out
+w
+w
+w
+give water
+
+examine phial
+e
+s
+wait
+
+get spade
+s
+w
+dig
+
+get flints
+s
+e
+strike flint
+drop flints
+d
+d
+d
+d
+s
+examine bridge
+jump gap
+
+s
+s
+w
+se
+se
+sw
+sw
+se
+drop phial
+ne
+e
+s
+e
+examine skeleton
+get knife
+examine knife
+w
+n
+w
+sw
+nw
+ne
+nw
+e
+nw
+examine worm
+skin worm
+
+get skin
+examine skin
+put knife
+se
+w
+se
+sw
+n
+dig
+
+get rope
+put rope
+s
+se
+get phial
+ne
+w
+ne
+e
+e
+examine liquid
+get acid
+put phial
+w
+n
+ne
+s
+examine gap
+dig gap
+
+drop spade
+crawl through
+
+extinguish lantern
+drop lantern
+wear skin
+examine turtle
+jump on turtle
+
+examine circle
+wait
+wait
+wait
+wait
+examine nest
+get egg
+put egg
+get rope
+wait
+tie rope to gate
+
+n
+hide
+
+s
+examine orc
+get book
+examine book
+put book
+n
+climb chain
+
+e
+s
+s
+e
+n
+n
+n
+n
+push tub south
+push tub south
+push tub south
+push tub south
+s
+examine turntable
+read sign
+get book
+read book
+put book
+translate sign
+
+n
+n
+n
+n
+n
+feel around
+s
+s
+s
+s
+s
+insert handle
+turn handle
+n
+push tub south
+turn handle
+push tub east
+
+e
+
+examine bed
+look under bed
+examine notice
+translate notice
+
+shout
+
+wear uniform
+out
+s
+translate notice
+
+w
+n
+n
+n
+n
+on
+examine ore
+
+get hook
+examine hook
+off
+s
+s
+s
+s
+e
+e
+e
+u
+in
+examine hole
+throw hook
+
+climb rope
+
+examine door
+get phial
+pour acid in lock
+
+w
+u
+d
+examine pedestal
+examine niche
+examine egg
+get egg
+swap egg
+
+put egg
+e
+d
+
+out
+d
+w
+w
+w
+n
+n
+n
+n
+on
+get knife
+cut rope
+
+n
+n
+n
+u
+u
+u
+u
+n
+n
+n
+e
+e
+wait

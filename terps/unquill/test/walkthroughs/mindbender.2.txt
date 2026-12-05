@@ -1,0 +1,187 @@
+# Mindbender (Paul Styles, Gilsoft). CASA 355, Solution_493_Mindbender.txt by Terri Sheehan.
+# Part 2 starts afresh. Two key presses: the loading screen and the welcome.
+
+
+climb in taxi
+joes
+remove uniform
+get suit
+wear suit
+down
+east
+buy rosette
+wear rosette
+west
+up
+west
+get envelope
+down
+west
+get key
+get roll
+east
+south
+unlock door
+eat roll
+open door
+south
+get cup
+north
+north
+east
+pull chain
+go left
+down
+west
+up
+get torch
+down
+east
+south
+south
+south
+east
+get gasmask
+wear gasmask
+torch on
+north
+north
+up
+get waders
+west
+torch off
+south
+south
+west
+down
+west
+fill cup
+east
+up
+east
+south
+oil hinges
+open door
+south
+torch on
+west
+drop cup
+get rope
+east
+east
+south
+wear waders
+get lamp
+east
+west
+east
+south
+drop rope
+remove waders
+drop waders
+get rope
+south
+up
+east
+hook chain
+# The game asks "Hook chain onto what ?": the answer is ONTO HOOK.
+onto hook
+pull chain
+get envelope
+open envelope
+# READ CUTTING and READ MAP left out: two turns more and the sewer flood
+# (a timer, "the gasmask covers your ears") catches you at the rats.
+get cutting
+drop cutting
+get map
+drop map
+get matches
+west
+down
+west
+light lamp
+throw lamp
+east
+up
+get screwdriver
+down
+west
+west
+board boat
+yes
+tie rope
+to screwdriver
+throw rope
+yes
+jensty
+unscrew hinges
+get door
+south
+throw door
+into river
+jump
+swim
+get pie
+up
+east
+cadoc close
+ne
+north
+east
+get sledgehammer
+west
+south
+se
+sw
+south
+open flaps
+down
+knock hole
+north
+up
+up
+up
+up
+get knife
+down
+down
+down
+down
+west
+3
+kill guard
+get bunch
+unlock door
+open door
+west
+b
+unlock door
+open door
+east
+get explosives
+west
+up
+up
+unlock door
+open door
+east
+459
+# OPEN CABINET is not understood here; UNLOCK CABINET opens it (keys held).
+unlock cabinet
+east
+west
+up
+unlock door
+open door
+east
+east
+normality returns
+east
+open hatch
+put explosive
+set time
+close hatch
+east
+down
+get in taxi
+answer phone

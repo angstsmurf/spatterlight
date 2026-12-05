@@ -101,16 +101,10 @@ drop mask
 north
 west
 east
-north
-# STUCK: in the Loony meeting room every exit (north, south, east, west, all
-# listed in its description) gives "I can't go in that direction"; the rest of
-# the solution is kept below as written
-east
-pull rope
-west
-north
-south
-south
+# The Loony meeting room north of here has no exits in this release (its
+# connection list is empty, though the text names four), so the bell tower
+# (PULL ROPE only prints a message) and the sex room are left out: south
+# twice to the south side of the square instead.
 south
 south
 west
@@ -182,9 +176,12 @@ north
 ne
 scab crab
 east
+
 feel floor
 lift panel
 attach sucker
-pull sucker
-push button
-north
+# Unwinnable from here in this release: PULL SUCKER needs flag 16, which
+# only RUB PENIS (cleared by every flag reset at the city gate) and paying
+# the club bouncer (cleared on the way out) set, and PUSH BUTTON needs the
+# object PULL SUCKER creates. The rest of the solution is PULL SUCKER,
+# PUSH BUTTON, NORTH.

@@ -1,0 +1,140 @@
+# Lighthouse, The (David R. Moffatt). CASA 5070, Solution_8750_Lighthouse_David_Moffatt.txt,
+# walkthrough by Dorothy Millard (C64 version).
+# key press for the title page
+
+inventory
+north
+south
+examine box
+look
+get tank
+west
+west
+north
+fill tank
+south
+east
+east
+get raft
+inflate raft
+get suit
+wear suit
+get fins
+wear fins
+get mask
+wear mask
+wear tank
+east
+east
+dive
+# key press after the dive
+
+east
+east
+drop fins
+drop mask
+drop tank
+north
+up
+north
+north
+west
+examine rack
+look
+get aluminium
+north
+get revolver
+get sandwich
+south
+east
+south
+west
+examine fence
+climb fence
+# key press
+
+feed dogs
+west
+east
+drop walkie
+north
+open door
+west
+hit guard
+unlock door
+drop aluminium
+east
+south
+climb fence
+# key press
+
+get cable
+east
+north
+west
+get brass
+get steel
+east
+south
+south
+east
+south
+tie cable
+north
+north
+get flashlight
+south
+on flashlight
+down
+get gloves
+wear gloves
+up
+south
+down
+# key press after climbing down the cable
+
+east
+east
+shoot guard
+up
+open trapdoor
+up
+west
+unlock door
+drop brass
+read label
+push left
+push right
+east
+east
+up
+south
+unlock cabinet
+drop steel
+get bulb
+get cassette
+# ending 2: back out to the raft
+north
+east
+east
+south
+climb fence
+# key press
+
+east
+south
+down
+south
+get mask
+wear mask
+get fins
+wear fins
+get tank
+wear tank
+west
+west
+up
+# key press at the raft
+
+west
+west

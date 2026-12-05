@@ -1,0 +1,201 @@
+# Ice Station Zero
+# C64 version: More.. key waits the ZX version doesn't have
+# From CASA solution 370 (Ice Station Zero) by CJ Egern, notes by Jacob Gunness
+in
+get skis
+get goggles
+get pick
+wear skis
+wear goggles
+out
+north
+search sledge
+get gun
+untie dogs
+north
+east
+south
+south
+fire gun
+jump
+east
+jump
+north
+up
+east
+up
+east
+east
+east
+get grenade
+west
+up
+drop gun
+drop pick
+east
+east
+east
+south
+east
+north
+north
+west
+get rod
+get match
+out
+north
+in
+get primus
+out
+south
+south
+south
+west
+south
+light match
+light primus
+throw primus
+south
+use rod
+drop rod
+north
+north
+east
+north
+north
+north
+north
+give fish
+south
+south
+south
+south
+east
+remove pin
+throw grenade
+east
+east
+east
+in
+get flare
+out
+south
+down
+# key press for More..
+
+drop sticks
+drop skis
+south
+south
+in
+get shell
+out
+west
+south
+north
+east
+fire flare
+drop flare
+west
+south
+south
+east
+east
+push case
+get cassette
+out
+south
+west
+south
+# key press for More..
+
+south
+drop gloves
+get spear
+get gloves
+wear gloves
+west
+in
+get torch
+out
+east
+south
+in
+up
+up
+in
+out
+up
+east
+press play
+drop cassette
+west
+down
+# the solution's footnote: the limb can't be taken wearing gloves
+drop shell
+drop gloves
+get limb
+get gloves
+wear gloves
+get shell
+up
+east
+east
+east
+drop limb
+east
+east
+north
+north
+up
+get bazooka
+insert shell
+fire bazooka
+drop bazooka
+down
+south
+east
+open gates
+# key press for More..
+
+throw spear
+south
+south
+get shovel
+north
+dig
+dig
+dig
+drop shovel
+in
+# key press for More..
+
+north
+search corpse
+get id
+north
+east
+press blue
+out
+get mask
+wear mask
+get keys
+west
+press red
+out
+unlock door
+# key press for More..
+
+drop keys
+get canister
+east
+east
+press green
+out
+insert id
+# key press for More..
+
+drop canister
+north
+press white
+press yellow

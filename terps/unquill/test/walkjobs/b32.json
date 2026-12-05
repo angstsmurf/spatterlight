@@ -1,0 +1,175 @@
+[
+ {
+  "id": 323,
+  "slug": "lifeboat",
+  "title": "Lifeboat",
+  "alts": [
+   "Lifeboat"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/324_Lifeboat/Solution_15569_Lifeboat.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Jack L/LIFEBOAT.SNA",
+   "c64quill/gb64/LIFEBOA2_11342_01/LIFEBOA2.T64"
+  ]
+ },
+ {
+  "id": 324,
+  "slug": "lighthouse_the",
+  "title": "Lighthouse, The",
+  "alts": [
+   "Lighthouse, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5070_Lighthouse_The/Solution_8750_Lighthouse_David_Moffatt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/LIGHTHOU_11764_01/LIGHTHOU.T64"
+  ]
+ },
+ {
+  "id": 330,
+  "slug": "lost_in_the_amazon",
+  "title": "Lost in the Amazon",
+  "alts": [
+   "Lost in the Amazon"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/333_Lost_in_the_Amazon/Solution_459_Lost_Amazon.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/L-amazon/L-AMAZON.D64"
+  ]
+ },
+ {
+  "id": 341,
+  "slug": "magic_castle",
+  "title": "Magic Castle",
+  "alts": [
+   "Magic Castle"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/342_Magic_Castle/Solution_474_Magic_Castle.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MAGICAS2_19313_01/MAGICAS2.T64",
+   "gilsoft/Magic Castle - Alternate #2.tzx",
+   "gilsoft/Magic Castle - Alternate.tzx",
+   "gilsoft/Magic Castle - Release 2.tzx"
+  ]
+ },
+ {
+  "id": 342,
+  "slug": "magic_journey_the",
+  "title": "Magic Journey, The",
+  "alts": [
+   "Magic Journey, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/10459_Magical_Journey/Solution_25193_Magical_Journey.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MAGICJOU_14119_01/MAGICJOU.T64"
+  ]
+ },
+ {
+  "id": 344,
+  "slug": "magician",
+  "title": "Magician",
+  "alts": [
+   "Magician"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/10711_Magician_The/Solution_26452_magician_solution.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MAGICIAN_10860_02/MAGICIAN.T64"
+  ]
+ },
+ {
+  "id": 353,
+  "slug": "mansion_quest",
+  "title": "Mansion Quest",
+  "alts": [
+   "Mansion Quest"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/727_Mansion_Quest/Solution_1019_Mansion_Quest.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MANSIONQ_11249_01/MANSIONQ.T64"
+  ]
+ },
+ {
+  "id": 357,
+  "slug": "matchmaker",
+  "title": "Matchmaker",
+  "alts": [
+   "Matchmaker"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/879_Matchmaker/Solution_1207_Matchmaker.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MATCHMA3_11343_01/MATCHMA3.T64",
+   "river/Matchmaker.tzx"
+  ]
+ },
+ {
+  "id": 361,
+  "slug": "merlin",
+  "title": "Merlin",
+  "alts": [
+   "Merlin"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/731_Merlin/Solution_1025_Merlin.rtf"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MERLIN2_11247_01/MERLIN2.T64",
+   "zxdb/0010866 Merlin/Merlin - Part 1 (Michael Hunt).tzx",
+   "zxdb/0010866 Merlin/Merlin - Part 2 (Michael Hunt).tzx",
+   "zxdb/0010866 Merlin/r1/Merlin (The Guild).tzx"
+  ]
+ },
+ {
+  "id": 365,
+  "slug": "mindbender",
+  "title": "Mindbender",
+  "alts": [
+   "Mindbender"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/355_Mindbender/Solution_493_Mindbender.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/MINDBEN3_22869_02/MINDBEN3.T64",
+   "gilsoft/MINDBND2.Z80",
+   "gilsoft/Mindbender - Alternate - Part 1.tzx",
+   "gilsoft/Mindbender - Alternate - Part 2.tzx",
+   "gilsoft/Mindbender - Part 1.tzx",
+   "gilsoft/Mindbender - Part 2.tzx"
+  ]
+ }
+]

@@ -1,0 +1,229 @@
+# Revenge of the Moon Goddess (John Olsen, Free Spirit Software)
+# Solution: CASA 7212, walkthrough by Dorothy Millard (C64 version)
+west
+north
+north
+get crowbar
+south
+east
+examine skull
+pry door
+down
+read hieroglyphics
+east
+up
+north
+up
+up
+north
+east
+get machete
+west
+south
+down
+down
+pry boulder
+dig
+redescribe
+get spear
+get map
+examine map
+examine rocks
+get rock
+south
+down
+west
+up
+west
+north
+kill jaguar
+up
+north
+chop path
+north
+climb tree
+examine nest
+redescribe
+get egg
+down
+chop tree
+drop machete
+west
+get book
+examine book
+read book
+east
+south
+down
+south
+east
+down
+read hieroglyphics
+east
+read hieroglyphics
+west
+up
+west
+north
+up
+north
+east
+east
+east
+follow map
+drop book
+south
+west
+west
+west
+get machete
+east
+east
+east
+follow map
+drop map
+get book
+west
+# two more wests than the solution: outside the temple, the anteroom,
+# then the chamber
+west
+west
+drop egg
+down
+examine wall
+push wall
+north
+up
+get bell
+cut strap
+drop machete
+get bell
+ring bell
+drop rock
+drop book
+down
+south
+get key
+up
+east
+ring bell
+north
+examine chest
+unlock chest
+open chest
+get disk
+south
+west
+down
+north
+up
+get book
+examine door
+examine disk
+put disk
+ring bell
+get rock
+north
+throw book
+throw key
+examine statue
+pull arm
+east
+examine statue
+examine skeleton
+examine sculpture
+get sculpture
+get screwdriver
+west
+jump lake
+down
+examine grating
+up
+down
+hold rock
+get statue
+up
+east
+north
+drop rock
+get book
+west
+ring bell
+west
+read hieroglyphics
+put statue
+east
+east
+east
+get coin
+read hieroglyphics
+west
+down
+east
+up
+south
+read hieroglyphics
+examine niche
+examine bookcase
+put book
+ring bell
+east
+insert coin
+pull lever
+south
+examine pit
+put screwdriver
+climb rope
+examine shelf
+get disk
+down
+hold rope
+south
+up
+examine door
+put disk
+ring bell
+west
+pull arm
+get sculpture
+west
+jump lake
+west
+west
+examine niche
+get statue
+put sculpture
+east
+east
+north
+get key
+south
+down
+east
+up
+south
+put statue
+ring bell
+examine door
+unlock door
+drop key
+open door
+get hinges
+drop screwdriver
+drop pins
+get door
+west
+get idol
+east
+east
+south
+south
+south
+south
+grab tree
+west
+south
+down
+south
+south
+east

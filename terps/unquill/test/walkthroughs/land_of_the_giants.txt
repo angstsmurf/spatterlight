@@ -1,0 +1,46 @@
+# Land of the Giants (Dorothy Millard)
+# From CASA solution 8774, walkthrough by Dorothy Millard (C64 version)
+# three key presses for the title pages
+
+
+
+get bean
+examine bean
+east
+south
+get axe
+north
+plant bean
+climb beanstalk
+east
+examine castle
+south
+examine bench
+get key
+north
+north
+get mouse
+west
+north
+open door
+north
+get egg
+examine giant
+drop mouse
+get egg
+examine egg
+west
+open door
+smash door
+west
+drop axe
+get children
+east
+south
+east
+south
+west
+down
+west
+give children
+give egg

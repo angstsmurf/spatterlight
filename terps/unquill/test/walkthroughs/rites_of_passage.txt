@@ -1,0 +1,260 @@
+# Rites of Passage (Damian Steele)
+# Solution: CASA 8647, walkthrough by Dorothy Millard (C64 version)
+# key press: title page
+
+# key press: introduction
+
+inventory
+examine small
+examine spanner
+examine skylight
+examine shelves
+examine cupboard
+unlock cupboard
+
+
+examine table
+
+read tome
+
+examine drawer
+tip table
+examine heavy
+east
+examine door
+unlock door
+east
+
+get black
+examine black
+south
+up
+west
+drink black
+
+up
+
+east
+
+examine metal
+examine northern
+# wait until the potion wears off
+wait
+wait
+wait
+wait
+wait
+
+
+get boat
+examine boat
+east
+east
+
+kick door
+south
+examine frog
+examine window
+open window
+launch boat
+examine flagstone
+lift flagstone
+down
+north
+examine table
+
+get green
+examine green
+south
+up
+drink green
+
+south
+press switch
+press boat
+# wait until the potion wears off
+
+wait
+wait
+wait
+wait
+wait
+wait
+
+
+down
+east
+examine table
+
+get brown
+examine brown
+west
+west
+examine table
+
+get red
+examine red
+get tube
+east
+up
+north
+up
+west
+drop tube
+get string
+examine string
+get spanner
+south
+examine buttons
+examine lcd
+read message
+press 8
+press 6
+press 4
+
+
+get lodestone
+examine lodestone
+tie string
+examine cages
+examine cat
+examine cages
+examine dog
+examine cages
+examine plate
+undo bolts
+east
+drink brown
+# the gap is two rooms east, not one
+
+east
+east
+jump gap
+
+east
+examine dummy
+examine door
+bite handle
+
+examine beams
+
+
+examine dummy
+# the dog has to walk back to the cage room before the potion wears off
+west
+jump gap
+
+west
+west
+wait
+wait
+wait
+wait
+wait
+wait
+
+
+drink red
+
+east
+east
+jump gap
+
+east
+west
+jump gap
+
+west
+west
+# wait until the potion wears off
+wait
+wait
+wait
+wait
+wait
+wait
+
+
+north
+north
+examine device
+insert pendant
+examine chest
+open chest
+get tome
+east
+east
+
+south
+down
+west
+examine plinth
+put tome
+south
+east
+
+examine cupboard
+examine pole
+examine coat
+examine chasm
+vault chasm
+
+north
+examine crack
+examine crack
+examine bowl
+east
+east
+examine pool
+get water
+west
+west
+wear coat
+west
+north
+examine ice
+pour water
+get ball
+south
+east
+remove coat
+east
+east
+dip bag
+examine ball
+smash ball
+examine tile
+west
+west
+south
+vault chasm
+# the game throws the coat and pole away itself: no DROP POLE
+
+west
+examine vial
+drink vial
+
+north
+east
+up
+north
+up
+north
+examine box
+examine holes
+insert tile
+examine box
+lower lodestone
+
+south
+west
+get tube
+examine tube
+examine door
+examine window
+examine bar
+insert tube
+pour bearings
+# key presses after the door opens, and after the Brother Elder
+
+
