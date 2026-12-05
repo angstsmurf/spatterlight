@@ -5,3 +5,4 @@ unquill_cli
 games/
 # Picture goldens, drawn on MAME from those games (run_pictures.sh)
 pictures/
+games-nonquill/

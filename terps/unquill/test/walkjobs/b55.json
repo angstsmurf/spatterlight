@@ -1,0 +1,71 @@
+[
+ {
+  "slug": "traskskatten",
+  "title": "Traskskatten (Swedish)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0007130 Traskskatten/TS1987.Z80",
+   "zxdb/0007130 Traskskatten/TS1985MG.Z80",
+   "zxdb/0007130 Traskskatten/TS1985UG.Z80"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md). Three releases (1985 MG/UG, 1987); they may differ.",
+  "id": 1050
+ },
+ {
+  "slug": "jakten",
+  "title": "Jakten i Knäckebrohult (Swedish)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0006504 Jakten i Knackebrohult/JAKTEN.Z80"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1051
+ },
+ {
+  "slug": "de_vises_sten",
+  "title": "De Vises Sten (Swedish)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0007165 De Vises Sten/VISES.Z80"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md). Has a picture engine of its own (vises.c); text accents map to Latin-1.",
+  "id": 1052
+ },
+ {
+  "slug": "volk",
+  "title": "Volk (Slovene)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0007168 Volk/VOLK1.Z80",
+   "zxdb/0007168 Volk/VOLK2.Z80"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md). Two parts: rows volk.1, volk.2.",
+  "id": 1053
+ },
+ {
+  "slug": "olga_1",
+  "title": "Olga 1",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0042071 Olga 1/Olga1.tzx"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1054
+ },
+ {
+  "slug": "99y",
+  "title": "99Y",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0005899 99Y/99Y.TAP"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1055
+ }
+]

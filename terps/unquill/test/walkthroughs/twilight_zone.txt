@@ -1,0 +1,41 @@
+# Twilight Zone (C64 Quill homemade game, TWILZON2.T64). Route derived from the database:
+# the CASA solution (casa/563) is for the commercial Twilight Zone, a different game.
+# Partial: the game has no winning END (the only END is drowning at Pirates Island).
+# The sails come from the pirate chest, which needs the ignition key carried on the island,
+# but the only way there is from London (LOAD PIR drops everything; the book never leaves
+# London), so the vessel can be built but not sailed. This reaches Rod Serling and builds it.
+l
+out
+in
+kit
+was web
+get key
+ent
+out
+get cig
+str
+veh
+dri veh
+out
+in
+u
+bat
+get lig
+out
+d
+lig cig
+dro cig
+out
+veh
+dri veh
+str
+gar
+gar
+get pil
+exa she
+get sup
+out
+str
+bui boa
+exa boa
+sai boa

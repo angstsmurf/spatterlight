@@ -1,0 +1,227 @@
+# Terror Temple (C64 Quill, Cobra Software). No published solution: route
+# derived from the game's own database (rooms, connections, response table)
+# and by playing. Carrying limit is 5, so the gunpowder and flint wait at
+# the cave entrance while the temple is done, then are fetched.
+# title page: a key press
+look
+east
+east
+north
+give money
+get hook
+south
+west
+north
+north
+east
+east
+south
+fire pistol
+get tiger
+drop pistol
+north
+west
+south
+get creeper
+tie rope
+south
+dig hole
+get boomerang
+north
+north
+west
+south
+south
+east
+north
+give tiger
+get boat
+south
+west
+north
+north
+east
+east
+north
+east
+# kill the cannibal in the trees before going near the far bank
+throw boomerang
+get knife
+get jar
+drop jar
+west
+south
+east
+get flint
+east
+drop boat
+east
+throw rope
+drop gunpowder
+drop flint
+north
+get rock
+north
+east
+east
+get axe
+west
+west
+south
+east
+down
+south
+east
+south
+south
+get key
+north
+north
+west
+north
+west
+south
+south
+south
+east
+get file
+west
+north
+north
+east
+up
+east
+down
+down
+east
+north
+chop tree
+drop axe
+east
+south
+east
+south
+east
+east
+east
+east
+east
+push wall
+east
+south
+up
+# UNLOCK DOOR's 15 points come after a DESC in the game's table and are never
+# given, so 85% is the most this game can score
+unlock door
+drop key
+west
+place rock
+get statue
+east
+down
+north
+east
+east
+throw knife
+get stone
+west
+west
+west
+north
+north
+east
+ne
+east
+nazca
+east
+east
+east
+east
+south
+sw
+south
+south
+west
+down
+north
+up
+north
+get dagger
+south
+down
+south
+up
+east
+north
+north
+ne
+north
+west
+west
+west
+west
+west
+sw
+east
+down
+drop statue
+# DROP STONE drops the glowing stone (object 14), not the red stone we
+# carry, so the stone stays in hand
+drop dagger
+drop file
+# back across the forest for the gunpowder and the flint
+up
+west
+west
+south
+south
+west
+west
+west
+west
+west
+north
+west
+north
+west
+south
+west
+up
+up
+west
+west
+west
+get gunpowder
+get flint
+east
+up
+east
+down
+down
+east
+north
+east
+south
+east
+south
+east
+east
+east
+east
+east
+north
+north
+east
+east
+down
+get file
+file flint
+get statue
+get dagger
+east
+east
+east
+east
+east
+east
+up

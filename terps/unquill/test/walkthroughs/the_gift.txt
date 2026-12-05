@@ -1,0 +1,15 @@
+# The Gift (C64 Quill, a Christmas present-hunt). No published solution:
+# route derived from the game's own text (the clues point under the house,
+# to the toilet's waste pipe, where the box is).
+# "Play or Not?"
+play
+# the clues, as the game gives them
+help
+help
+help
+help
+# go to the musty old place under the house
+keys
+help
+help
+box

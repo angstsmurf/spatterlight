@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "semi_del_male",
+  "title": "Murray Shannon: I Semi del Male (Italian)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0027101 Murray Shannon_ I Semi del Male/MurrayShannon-ISemiDelMale.tzx",
+   "zxdb/0027101 Murray Shannon_ I Semi del Male/ISemiDelMale.Z80"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1044
+ },
+ {
+  "slug": "street_trooper",
+  "title": "Morgan Tyler: Street Trooper (Italian)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0027187 Morgan Tyler_ Street Trooper/MorganTyler-StreetTrooper.tzx",
+   "zxdb/0027187 Morgan Tyler_ Street Trooper/MorganTyler-StreetTrooper.tap"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1045
+ },
+ {
+  "slug": "terrore_al_castello",
+  "title": "Roy Norton: Terrore al Castello (Italian)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0027100 Roy Norton_ Terrore al Castello/RoyNorton-TerroreAlCastello.tzx",
+   "zxdb/0027100 Roy Norton_ Terrore al Castello/TerroreAlCastello.Z80"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1046
+ },
+ {
+  "slug": "naufragio_atlantico",
+  "title": "Ted Barret: Naufragio nell'Atlantico (Italian)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0027102 Ted Barret_ Naufragio Nell_Atlantico/TedBarret-NaufragioNellAtlantico.tzx",
+   "zxdb/0027102 Ted Barret_ Naufragio Nell_Atlantico/NaufragioNellAtlantico.Z80"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1047
+ },
+ {
+  "slug": "regno_di_ghorr",
+  "title": "Nigel Stevenson: Nel regno di Ghorr (Italian)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0027185 Nigel Stevenson_ Nel regno di Ghorr/NigelStevenson-IlRegnoDiGhorr.tzx",
+   "zxdb/0027185 Nigel Stevenson_ Nel regno di Ghorr/NigelStevenson-IlRegnoDiGhorr.tap"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1048
+ },
+ {
+  "slug": "oro_dei_chibcha",
+  "title": "Terry Jones: L'oro dei Chibcha (Italian)",
+  "plat": "ZX",
+  "files": [
+   "zxdb/0027186 Terry Jones_ L_oro dei Chibcha/TerryJones-LOroDeiChibcha.tzx",
+   "zxdb/0027186 Terry Jones_ L_oro dei Chibcha/TerryJones-LOroDeiChibcha.tap"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1049
+ }
+]

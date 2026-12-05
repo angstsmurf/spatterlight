@@ -1,0 +1,314 @@
+# The Lost Phirious Part 3 - Falkrhanon (Vidipix), Amstrad CPC.
+# No published solution: route derived from the game's own database.
+# Won at the back of the cruiser with Jethro, the Babelle fish, the fuel
+# rods, the food supplies, a working ejector seat and the hatch refitted.
+# The plague area (south of the lake) needs the suit worn with the oxygen
+# bottle tied to it. Rods may not ride the transporter, so the landing pad
+# is lowered with the butler's hand and the ship is reached from level 2.
+s
+e
+exam sign
+say 1
+e
+e
+e
+e
+s
+s
+get kebab
+eat kebab
+n
+e
+get flask
+n
+s
+w
+n
+n
+u
+get weather
+d
+s
+w
+w
+s
+e
+s
+exam drain
+get key
+n
+w
+w
+s
+remove chain
+get oxygen
+get helium
+n
+e
+n
+e
+e
+s
+e
+n
+open dispenser
+get food
+s
+w
+n
+w
+w
+n
+w
+get rope
+e
+s
+s
+s
+get bed
+n
+n
+w
+w
+say ground
+west
+drop meat
+drop key
+drop food
+east
+east
+north
+east
+east
+east
+north
+get protective
+tie oxygen
+wear protective
+south
+south
+south
+south
+east
+east
+south
+south
+examine clothes
+get tag
+east
+east
+north
+east
+get hatch
+get boulder
+west
+south
+west
+west
+west
+west
+north
+north
+north
+north
+north
+west
+west
+west
+south
+west
+say 1
+east
+east
+east
+east
+north
+up
+hit battery
+get acid
+down
+south
+west
+west
+west
+west
+say ground
+east
+north
+east
+east
+east
+south
+south
+south
+west
+west
+drop bed
+jump west
+west
+south
+south
+pour acid
+south
+get pass
+north
+north
+east
+get rocket
+west
+north
+east
+up
+tie rope
+swing east
+south
+tie weather
+inflate weather
+north
+east
+east
+north
+north
+north
+west
+west
+west
+south
+west
+say 2
+drop helium
+drop flask
+east
+east
+north
+get pistol
+south
+east
+north
+get can
+north
+east
+get saw
+south
+get hammer
+fix hatch
+drop hammer
+west
+south
+west
+west
+west
+say 1
+east
+east
+south
+west
+south
+get chain
+fix saw
+north
+east
+north
+north
+north
+cut artificial
+get artificial
+south
+south
+west
+west
+say 2
+east
+south
+south
+insert artificial
+drop artificial
+drop saw
+north
+west
+north
+fit hatch
+south
+east
+north
+west
+say ground
+east
+north
+east
+east
+east
+south
+south
+south
+south
+east
+get rod
+west
+north
+west
+west
+south
+fire weather
+get ejector
+fix ejector
+north
+east
+east
+east
+east
+south
+south
+east
+east
+get jethro
+west
+west
+south
+east
+east
+south
+east
+north
+use can
+examine stove
+get worm
+tie worm
+south
+west
+north
+west
+west
+south
+west
+get babelle
+east
+north
+north
+west
+west
+north
+north
+north
+north
+north
+west
+west
+west
+south
+west
+say 2
+east
+east
+east
+south
+east
+south
+get rods
+north
+west
+north
+west
+west
+south
+west

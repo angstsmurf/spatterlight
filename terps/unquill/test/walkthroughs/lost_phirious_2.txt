@@ -1,0 +1,126 @@
+# The Lost Phirious Part 2 - The Planets (Vidipix, 1986), Amstrad CPC.
+# No published solution: route derived from the game's own database.
+# The game is won by boarding the Griffin cruiser on Pluto carrying the
+# security card, food supplies, robot, sonic screwdriver, space suit, map
+# of the Phirious, location of the black hole, bomb disposal folder and
+# combination codes (see INST).
+# Earth: the security card, the floppy for the robot, the screwdriver.
+sign pad
+get security
+south
+south
+east
+south
+get floppy
+north
+west
+north
+east
+feed robot
+get robot
+get supplies
+go door
+get sonic
+west
+west
+north
+# Neptune: the cold seizes the robot; the Gladiator takes it to Wodney's.
+say n9
+south
+fight gladiator
+get gladiator
+north
+get robot
+# GET ROBO does LET 28 1 then PAUSE 0 PAUSE 0, and FIX ROBO needs flag 28
+# to be 1. unquill_cli runs the CPC PAUSE extras, which zero flag 28, so
+# here Wodney never mends the robot and the robot drops the heavy things
+# later. With the PAUSE extras off this whole script wins.
+fix robot
+get robot
+get bar
+east
+get right
+north
+north
+get supplies
+# Saturn: the left corner of the postcard and the ticket.
+say s14
+south
+south
+get left
+west
+get ticket
+east
+north
+north
+# Mars: caught by the guards; out of the cell with the screwdriver.
+say m24
+open panel
+go door
+north
+east
+south
+south
+get layout
+north
+north
+west
+# Jupiter (C7): the middle of the postcard, Enoch's codes, the space suit.
+say c7
+get middle
+fix postcard
+north
+west
+say enoch
+get combination
+north
+get suit
+south
+east
+south
+# Saturn: the postcard floors the guard; the layout to the minister.
+say s14
+east
+show postcard
+go door
+drop layout
+get folder
+south
+west
+drop postcard
+drop ticket
+# Uranus: Vondiloo for the Uranians, who leave the map.
+say u4
+east
+buy vondiloo
+west
+south
+south
+west
+get protective
+wear protective
+east
+north
+north
+west
+west
+feed uranians
+get map
+east
+east
+remove protective
+drop protective
+# Pluto: the black hole's location, the lever, the cruiser.
+say p7
+west
+south
+say mick
+go door
+get location
+north
+north
+east
+north
+pull lever
+east
+go door

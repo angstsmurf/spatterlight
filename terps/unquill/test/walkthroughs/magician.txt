@@ -1,0 +1,66 @@
+# Magician (C64, Tim Gilbert, written with AdventureWriter). Route derived from the database:
+# the CASA solution (casa/10711) is for Russell J. Hall's 1984 Spectrum game The Magician.
+# Blank line after this header: key press for the title page.
+
+n
+d
+get swor
+u
+n
+n
+w
+u
+s
+get rope
+e
+e
+get flin
+n
+n
+w
+w
+u
+get torc
+ligh torc
+drop flin
+d
+e
+d
+s
+e
+u tape
+get key
+d
+s
+kill dog
+s
+w
+get wate
+drin wate
+drop wate
+e
+n
+d
+s
+read spel
+unlo maid
+open maid
+drop key
+w
+s
+s
+e
+get scro
+w
+n
+n
+d
+thro rope
+u rope
+s
+w
+w
+get orb
+e
+s
+s

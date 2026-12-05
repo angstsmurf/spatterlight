@@ -1,0 +1,60 @@
+[
+ {
+  "slug": "lost_shadow",
+  "title": "Lost Shadow (Data PD Library)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/tosec_dsk/Lost Shadow _1990__Data PD Library__GB__PD_/Lost Shadow (1990)(Data PD Library)(GB)(PD).dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1034
+ },
+ {
+  "slug": "adult_one",
+  "title": "Adult One (Simon Avery)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/tosec_dsk/Adult One _19xx__Simon Avery_/Adult One (19xx)(Simon Avery).dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md). The sequel Adult Two has scripts (walkthroughs/adult_two*.txt) by the same author; its style may help.",
+  "id": 1035
+ },
+ {
+  "slug": "cpc464_computing_04",
+  "title": "CPC 464 Computing 04 (compilation, side A)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/cpc_tapes/Compilation-CPC_464_Computing_04 _UK_/Compilation-CPC_464_Computing_04__ENGLISH__Side_A.cdt"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "compilation": true,
+  "id": 1036
+ },
+ {
+  "slug": "mansion_kali",
+  "title": "Mansion Kali (Spanish)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/cpc_tapes/Mansion_Kali_1 _ESP_/Mansion_Kali_1__SPANISH.cdt",
+   "cpcquill/cpc_tapes/Mansion_Kali_2 _ESP_/Mansion_Kali_2__SPANISH.cdt",
+   "cpcquill/tosec_dsk/Mansion Kali _2013__Commodore Plus - ESP Soft__ES_/Mansion Kali (2013)(Commodore Plus - ESP Soft)(ES).dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md). Two parts (tapes 1 and 2); the disk may hold both (#1, #2). Name rows mansion_kali.1/.2 and mansion_kali_2.1/.2 ...",
+  "id": 1037
+ },
+ {
+  "slug": "torreoscura",
+  "title": "Torreoscura (Spanish, 2020)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/tosec_dsk/Torreoscura _2020__Commodore Plus - ESP Soft__ES_/Torreoscura (2020)(Commodore Plus - ESP Soft)(ES).dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1038
+ }
+]

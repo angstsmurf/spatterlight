@@ -1,0 +1,267 @@
+# The Quest for the Staff of the First Moon (The Creator, 1984)
+# No published solution; worked out from the game's database.
+# Blank lines are key presses. Scores 110, all the database awards; the game
+# prints it at the end. ENOP IRED, a back door left in the database, is not used.
+# key press for the loading screen (the .z80 shows one first)
+
+
+# the brick is the mould of the bottle; casket and paper under the fallen oak
+n
+e
+get brick
+drop brick
+get bottle
+w
+n
+n
+e
+d
+dig
+dig
+get box
+open box
+get paper
+drop box
+u
+# scissors at the edge of the bog (east of 40 is death), food behind the waterfall,
+# the dwarf in the cocoon gives the small key
+w
+n
+nw
+ne
+nw
+n
+w
+e
+e
+get scissors
+w
+w
+w
+w
+get food
+e
+e
+se
+s
+se
+ne
+e
+cut thread
+drop scissors
+w
+sw
+sw
+se
+# feed the lamb at the pool for the magic words ENOP RITH (two key presses)
+s
+s
+s
+s
+d
+give food
+look
+
+
+# into the tree (key press), the red phial, then the paper for the man on the throne
+u
+n
+n
+n
+n
+w
+n
+n
+ne
+n
+open gate
+
+d
+d
+n
+w
+w
+w
+enop rith
+get red
+e
+e
+e
+n
+give paper
+# wait for Death to take him; jumping into the pit before that is fatal
+s
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+
+# the mountainside: reach the cave before the cold does
+d
+
+
+
+d
+d
+e
+ne
+se
+e
+get black
+w
+nw
+sw
+w
+sw
+open gate
+n
+drop black
+pour red
+# green phial, blue phial and toad; the shield passes the wall of fire (key press)
+n
+nw
+w
+nw
+get green
+se
+u
+n
+n
+
+ne
+n
+n
+e
+get blue
+w
+w
+w
+get toad
+e
+e
+s
+s
+d
+s
+se
+s
+# the door opening potion
+pour green
+pour blue
+drop toad
+fill bottle
+n
+nw
+w
+u
+n
+n
+
+ne
+n
+n
+n
+# the stronghold: the gemstone makes the Dragonsbane Sword
+throw potion
+
+
+n
+n
+n
+u
+n
+u
+e
+get gem
+fix gem
+w
+d
+n
+n
+# through the mirror maze to the gloves across the rope bridge
+pull ired
+n
+ne
+n
+ne
+n
+d
+d
+s
+s
+d
+d
+w
+w
+get gloves
+wear gloves
+# back round to the pool for the gold key, then to the dragon
+e
+e
+u
+u
+n
+n
+u
+u
+s
+s
+n
+s
+s
+w
+d
+s
+s
+s
+s
+s
+s
+d
+s
+w
+nw
+w
+get gold
+e
+se
+u
+n
+n
+
+ne
+n
+n
+n
+n
+n
+n
+u
+n
+n
+n
+n
+ne
+n
+ne
+n
+d
+d
+e
+open door
+e
+hit dragon
+open case
+
+get staff
+
+
+
+
+

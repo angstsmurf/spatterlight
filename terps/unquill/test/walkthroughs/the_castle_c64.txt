@@ -1,0 +1,295 @@
+# The Castle (C64), W. Pooley 1991, Ver. 4: rescue the Princess, then the end game
+# (bring the ten treasures and the Princess to the panelled chamber, 100%).
+# The CASA solution games/solutions/casa/626_Castle_The/Solution_885_Castle.txt
+# (Dorothy Millard) is for Ian Collier's 1997 Spectrum game of the same name, not
+# this one: the route here is derived from the game's own database.
+# key press: the title page
+ 
+n
+n
+n
+e
+e
+u
+u
+get sword
+d
+e
+get armour
+wear armour
+search armoury
+e
+get spade
+w
+w
+d
+w
+d
+dig
+get flint
+u
+w
+w
+w
+drop spade
+u
+get steel
+u
+get lamp
+d
+d
+n
+n
+u
+move plaque
+move plaque
+w
+get shield
+e
+d
+s
+s
+e
+kill dragon
+drop sword
+u
+get sword
+d
+e
+n
+kill knight
+search knight
+drop sword
+drop shield
+get key
+e
+e
+u
+u
+get note
+read note
+drop note
+d
+unlock door
+in
+search arsenal
+get fuse
+fuse gunpowder
+get gunpowder
+e
+d
+w
+w
+drop gunpowder
+light fuse
+# key press
+
+light lamp
+w
+w
+s
+s
+d
+w
+unlock door
+in
+get note
+read note
+drop note
+drop key
+remove brick
+get rope
+e
+e
+u
+e
+get sword
+e
+n
+remove armour
+drop flint
+drop steel
+get shield
+n
+n
+move scroll
+# key press
+
+n
+d
+n
+w
+w
+kill lion
+get axe
+e
+e
+e
+u
+s
+s
+s
+get armour
+wear armour
+drop sword
+lamp off
+w
+w
+u
+rub lamp
+# key press
+
+kill knight
+tie rope
+get princess
+d
+remove armour
+e
+e
+s
+s
+s
+s
+# key presses: the two pages of the first ending
+
+ 
+# The end game: the treasures, taken to the wood panelled chamber
+n
+n
+n
+rub lamp
+# key press
+
+get emeralds
+drop shield
+w
+w
+u
+rub lamp
+# key press
+
+search knight
+get coins
+d
+e
+e
+drop axe
+get flint
+get steel
+light lamp
+drop flint
+drop steel
+n
+n
+drop princess
+get medallion
+drop emeralds
+drop coins
+s
+s
+w
+w
+s
+s
+d
+# key press
+
+e
+open casket
+get casket
+examine casket
+drop casket
+get wand
+get gold
+e
+e
+drop lamp
+swim
+enter pentacle
+# key press
+
+wave wand
+e
+pull rope
+# key press
+
+get rubies
+w
+enter pentacle
+# key press
+
+swim
+u
+get crown
+d
+get lamp
+w
+w
+w
+u
+get spade
+e
+e
+n
+n
+n
+drop gold
+drop rubies
+drop crown
+n
+wave wand
+d
+n
+w
+w
+dig
+get pearls
+e
+e
+e
+u
+s
+drop pearls
+s
+s
+s
+e
+d
+dig
+transmute
+# key press
+
+get diamonds
+drop spade
+u
+w
+n
+n
+n
+drop diamonds
+s
+s
+get axe
+w
+w
+s
+s
+excalibar
+w
+pull chest
+smash chest
+get bar
+d
+get silver
+u
+pull chest
+e
+e
+e
+n
+n
+n
+drop silver
+remove panel
+# key press: then the process table sees 100% and the game ends
+

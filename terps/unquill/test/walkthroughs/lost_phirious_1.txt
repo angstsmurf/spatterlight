@@ -1,0 +1,167 @@
+# The Lost Phirious Part 1 - The Casiopia (Vidipix, 1986), Amstrad CPC.
+# No published solution: route derived from the game's own database.
+# The ship: wear the fig leaf (the Droid at the gangway), get the map.
+north
+east
+east
+get fig
+wear fig
+north
+north
+north
+get map
+examine map
+east
+south
+get suit
+wear suit
+north
+north
+north
+touch panel
+get pass
+south
+south
+west
+south
+south
+south
+east
+south
+south
+south
+east
+get bar
+west
+west
+get wrench
+east
+north
+north
+north
+west
+west
+south
+get corn
+eat corn
+get key
+north
+east
+east
+east
+north
+north
+open cabinet
+get sonic
+south
+south
+east
+south
+south
+get power
+fix transporter
+# the transporter misfires: the mining moon
+say e21
+# key press for "Press any key to continue"
+
+west
+south
+south
+east
+get wire
+north
+fix wire
+press button
+south
+west
+north
+north
+east
+east
+get mask
+wear mask
+north
+east
+get torch
+east
+get shovel
+east
+south
+get protective
+wear protective
+south
+east
+south
+south
+south
+west
+get switch
+east
+north
+north
+north
+west
+north
+north
+west
+west
+south
+south
+east
+get helmet
+wear helmet
+get tennis
+west
+north
+west
+west
+west
+west
+get hammer
+south
+dig blockage
+go tunnel
+south
+get fodder
+north
+west
+north
+get straps
+south
+east
+east
+north
+east
+north
+west
+west
+get formica
+east
+east
+south
+south
+south
+south
+west
+feed bear
+west
+get nails
+west
+get wood
+east
+east
+east
+north
+north
+north
+east
+east
+east
+south
+south
+south
+make bridge
+east
+east
+north
+say e21

@@ -1,0 +1,59 @@
+[
+ {
+  "slug": "load_n_run_4",
+  "title": "Load n Run 4 (Spanish compilation, side A)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/cpc_tapes/Compilation-Load_n_Run_4 _ESP_/Compilation-Load_n_Run_4__SPANISH__Side_A.cdt"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "compilation": true,
+  "id": 1039
+ },
+ {
+  "slug": "load_n_run_0",
+  "title": "Load n Run 0 (Spanish compilation, side A)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/cpc_tapes/Compilation-Load_n_Run_0 _ESP_/Compilation-Load_n_Run_0__SPANISH__Side_A.cdt"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "compilation": true,
+  "id": 1040
+ },
+ {
+  "slug": "marmelade",
+  "title": "Marmelade (French)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/tosec_dsk/Marmelade _1987__MBC Informatique__fr__cr Mc Spe_/Marmelade (1987)(MBC Informatique)(fr)[cr Mc Spe].dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1041
+ },
+ {
+  "slug": "rat_connection",
+  "title": "Rat Connection (French)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/tosec_dsk/Rat Connection _19xx__Softhawk__fr__cr Mc Spe_/Rat Connection (19xx)(Softhawk)(fr)[cr Mc Spe].dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1042
+ },
+ {
+  "slug": "manoir_frozarda",
+  "title": "Le Manoir du Comte Frozarda (French)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/tosec_dsk/Manoir du Comte Frozarda, Le _1988__MBC Informatique__fr__cr Mc Spe_/Manoir du Comte Frozarda, Le (1988)(MBC Informatique)(fr)[cr Mc Spe].dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1043
+ }
+]

@@ -1,0 +1,659 @@
+[
+ {
+  "slug": "bored_of_the_rings",
+  "title": "Bored of the Rings",
+  "files": [
+   "zxdb/0006036 Bored of the Rings/r3/Bored Of The Rings - Side 2 (GI Games).tzx",
+   "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings - Side 2 (Zenobi).tzx",
+   "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings.mgt"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "bored_of_the_rings.1",
+    "game": "48K/Fergus M/BORED1.SNA",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings.2",
+    "game": "48K/Fergus M/BORED2.SNA",
+    "script": "bored_of_the_rings.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings.3",
+    "game": "48K/Fergus M/BORED3.SNA",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_2.1",
+    "game": "cpcquill/cdt_collection/Bored of the Rings _E_ - Side A/Bored of the Rings (E) - Side A.cdt",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_2.2",
+    "game": "cpcquill/cdt_collection/Bored of the Rings _E_ - Side A/Bored of the Rings (E) - Side A.cdt#2",
+    "script": "bored_of_the_rings.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_2.3",
+    "game": "cpcquill/cdt_collection/Bored of the Rings _E_ - Side B/Bored of the Rings (E) - Side B.cdt",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_3.1",
+    "game": "cpcquill/tosec_dsk/Bored of the Rings _1985__Silversoft_/Bored of the Rings (1985)(Silversoft).dsk#1",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_3.2",
+    "game": "cpcquill/tosec_dsk/Bored of the Rings _1985__Silversoft_/Bored of the Rings (1985)(Silversoft).dsk#2",
+    "script": "bored_of_the_rings.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_3.3",
+    "game": "cpcquill/tosec_dsk/Bored of the Rings _1985__Silversoft_/Bored of the Rings (1985)(Silversoft).dsk#3",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_4.1",
+    "game": "zx/Bored of the Rings Disk 1.sna",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_4.2",
+    "game": "zx/Bored of the Rings Disk 2.sna",
+    "script": "bored_of_the_rings_d4.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_4.3",
+    "game": "zx/Bored of the Rings Disk 3.sna",
+    "script": "bored_of_the_rings_d4.3.txt",
+    "end": "solved this adventure",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_5.1",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings (Delta 4) - Side A.tap#1",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_5.2",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings (Delta 4) - Side A.tap#2",
+    "script": "bored_of_the_rings_d4.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_5.3",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings (Delta 4) - Side B.tap",
+    "script": "bored_of_the_rings_d4.3.txt",
+    "end": "solved this adventure",
+    "state": "partial"
+   },
+   {
+    "name": "bored_of_the_rings_6.1",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 1 - Side 1.tzx",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_6.2",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 1 - Side 2.tzx",
+    "script": "bored_of_the_rings_d4.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_6.3",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 2 - Side 1.tzx",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_7.1",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 2 - Side A.tzx#1",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_7.2",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 2 - Side A.tzx#2",
+    "script": "bored_of_the_rings_d4.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_7.3",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 2 - Side B.tzx",
+    "script": "bored_of_the_rings_d4.3.txt",
+    "end": "solved this adventure",
+    "state": "partial"
+   },
+   {
+    "name": "bored_of_the_rings_8.1",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 3 - Side A.tzx#1",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_8.2",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 3 - Side A.tzx#2",
+    "script": "bored_of_the_rings_d4.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_8.3",
+    "game": "zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 3 - Side B.tzx",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_9.1",
+    "game": "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (CRL).tzx#1",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_9.2",
+    "game": "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (CRL).tzx#2",
+    "script": "bored_of_the_rings.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_9.3",
+    "game": "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side B (CRL).tzx",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "partial"
+   },
+   {
+    "name": "bored_of_the_rings_10.1",
+    "game": "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (Silversoft).tzx#1",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_10.2",
+    "game": "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side A (Silversoft).tzx#2",
+    "script": "bored_of_the_rings.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_10.3",
+    "game": "zxdb/0006036 Bored of the Rings/r1/Bored Of The Rings - Side B (Silversoft).tzx",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "partial"
+   },
+   {
+    "name": "bored_of_the_rings_11",
+    "game": "zxdb/0006036 Bored of the Rings/r3/Bored Of The Rings - Side 1 (GI Games).tzx",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_12",
+    "game": "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings - Side 1 (Zenobi).tzx",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_13.1",
+    "game": "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings.dsk#1",
+    "script": "bored_of_the_rings.1.txt",
+    "end": "completed part 1 of bored of the rings",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_13.2",
+    "game": "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings.dsk#2",
+    "script": "bored_of_the_rings.2.txt",
+    "end": "you have completed part 2",
+    "state": "win"
+   },
+   {
+    "name": "bored_of_the_rings_13.3",
+    "game": "zxdb/0006036 Bored of the Rings/r4/Bored Of The Rings.dsk#3",
+    "script": "bored_of_the_rings.3.txt",
+    "end": "solved this adventure",
+    "state": "win"
+   }
+  ],
+  "next_name": "bored_of_the_rings_14",
+  "sol_notes": "Side 2 files hold parts 2 and 3 only; give their rows parts .2/.3 and let part .1 be the matching Side A row's file so the save is there, or start part 2 fresh if the game allows. The .mgt probably holds all three parts (#1 #2 #3).",
+  "id": 1000
+ },
+ {
+  "slug": "castle_adventure",
+  "title": "Castle Adventure",
+  "files": [
+   "zxdb/0006065 Castle Adventure/r2/Castle Adventure.mgt"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "castle_adventure",
+    "game": "48K/GI Games/Walter P/CASTLE.SNA",
+    "script": "castle_adventure.txt",
+    "end": "CONGRATULATIONS ONCE AGAIN",
+    "state": "win"
+   },
+   {
+    "name": "castle_adventure_2",
+    "game": "zxdb/0006065 Castle Adventure/CASTLE.TAP",
+    "script": "castle_adventure.txt",
+    "end": "CONGRATULATIONS ONCE AGAIN",
+    "state": "win"
+   },
+   {
+    "name": "castle_adventure_3",
+    "game": "zxdb/0006065 Castle Adventure/r1/Castle Adventure.tzx",
+    "script": "castle_adventure.txt",
+    "end": "CONGRATULATIONS ONCE AGAIN",
+    "state": "win"
+   }
+  ],
+  "next_name": "castle_adventure_4",
+  "id": 1001
+ },
+ {
+  "slug": "bugsy",
+  "title": "Bugsy",
+  "files": [
+   "zxdb/0006050 Bugsy/r2/Bugsy.mgt"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "bugsy.1",
+    "game": "48K/GI Games/St Brides/BUGSY1.SNA",
+    "script": "bugsy.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy.2",
+    "game": "48K/GI Games/St Brides/BUGSY2.SNA",
+    "script": "bugsy.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_2.1",
+    "game": "c64quill/gb64-other/BUGSY_01168_02/BUGSY.D64",
+    "script": "bugsy_c64.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_2.2",
+    "game": "c64quill/gb64-other/BUGSY_01168_02/BUGSY.D64#2",
+    "script": "bugsy_c64.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_3.1",
+    "game": "cpcquill/cdt_collection/Bugsy _E_ - Side A/Bugsy (E) - Side A.cdt",
+    "script": "bugsy_cpc.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_3.2",
+    "game": "cpcquill/cdt_collection/Bugsy _E_ - Side B/Bugsy (E) - Side B.cdt",
+    "script": "bugsy_cpc.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_4.1",
+    "game": "cpcquill/tosec_dsk/Bugsy _1986__CRL Group_/Bugsy (1986)(CRL Group).dsk",
+    "script": "bugsy_cpc.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_5.1",
+    "game": "zxdb/0006050 Bugsy/Bugsy - Alternate - Side 1.tzx",
+    "script": "bugsy_tzx.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_5.2",
+    "game": "zxdb/0006050 Bugsy/Bugsy - Alternate - Side 2.tzx",
+    "script": "bugsy_tzx.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_6.1",
+    "game": "zxdb/0006050 Bugsy/Bugsy - Side 1.tzx",
+    "script": "bugsy_tzx.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_6.2",
+    "game": "zxdb/0006050 Bugsy/Bugsy - Side 2.tzx",
+    "script": "bugsy_tzx.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_7.1",
+    "game": "zxdb/0006050 Bugsy/r1/Bugsy - Side 1 (GI Games).tzx",
+    "script": "bugsy.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_7.2",
+    "game": "zxdb/0006050 Bugsy/r1/Bugsy - Side 2 (GI Games).tzx",
+    "script": "bugsy.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_8.1",
+    "game": "zxdb/0006050 Bugsy/r2/Bugsy - Part 1 (Zenobi).tzx",
+    "script": "bugsy.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_8.2",
+    "game": "zxdb/0006050 Bugsy/r2/Bugsy - Part 2 (Zenobi).tzx",
+    "script": "bugsy.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_9.1",
+    "game": "zxdb/0006050 Bugsy/r2/Bugsy.dsk",
+    "script": "bugsy.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_9.2",
+    "game": "zxdb/0006050 Bugsy/r2/Bugsy.dsk#2",
+    "script": "bugsy.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_10.1",
+    "game": "zxdb/0006050 Bugsy/BUGSY.TAP",
+    "script": "bugsy.1.txt",
+    "end": "makes a clean getaway",
+    "state": "win"
+   },
+   {
+    "name": "bugsy_10.2",
+    "game": "zxdb/0006050 Bugsy/BUGSY_P2.TAP",
+    "script": "bugsy.2.txt",
+    "end": "KALAMAZOO! Dis is it",
+    "state": "win"
+   }
+  ],
+  "next_name": "bugsy_11",
+  "sol_notes": "bugsy_5/bugsy_6 part 1 already win on this .mgt; part 2 probably needs #2.",
+  "id": 1002
+ },
+ {
+  "slug": "curse_of_calutha",
+  "title": "Curse of Calutha",
+  "files": [
+   "zxdb/0006127 Curse of Calutha/Curse Of Calutha.dsk"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "curse_of_calutha.1",
+    "game": "48K/Laurence/CURSE1.SNA",
+    "script": "curse_of_calutha.1.txt",
+    "end": "password to PART TWO is RIGOR MORTIS",
+    "state": "win"
+   },
+   {
+    "name": "curse_of_calutha.2",
+    "game": "48K/Laurence/CURSE2.SNA",
+    "script": "curse_of_calutha.2.txt",
+    "end": "The curse of Calutha is eradicated",
+    "state": "win"
+   },
+   {
+    "name": "curse_of_calutha_2.1",
+    "game": "zxdb/0006127 Curse of Calutha/CURSOCA1.Z80",
+    "script": "curse_of_calutha.1.txt",
+    "end": "password to PART TWO is RIGOR MORTIS",
+    "state": "win"
+   },
+   {
+    "name": "curse_of_calutha_2.2",
+    "game": "zxdb/0006127 Curse of Calutha/CURSOCA2.Z80",
+    "script": "curse_of_calutha.2.txt",
+    "end": "The curse of Calutha is eradicated",
+    "state": "win"
+   },
+   {
+    "name": "curse_of_calutha_3.1",
+    "game": "zxdb/0006127 Curse of Calutha/The Curse Of Calutha - Part 1.tzx",
+    "script": "curse_of_calutha.1.txt",
+    "end": "password to PART TWO is RIGOR MORTIS",
+    "state": "win"
+   },
+   {
+    "name": "curse_of_calutha_3.2",
+    "game": "zxdb/0006127 Curse of Calutha/The Curse Of Calutha - Part 2.tzx",
+    "script": "curse_of_calutha.2.txt",
+    "end": "The curse of Calutha is eradicated",
+    "state": "win"
+   },
+   {
+    "name": "curse_of_calutha_mgt.1",
+    "game": "zxdb/0006127 Curse of Calutha/The Curse Of Calutha.mgt",
+    "script": "curse_of_calutha.1.txt",
+    "end": "password to PART TWO is RIGOR MORTIS",
+    "state": "win"
+   },
+   {
+    "name": "curse_of_calutha_mgt.2",
+    "game": "zxdb/0006127 Curse of Calutha/The Curse Of Calutha.mgt#2",
+    "script": "curse_of_calutha.2.txt",
+    "end": "The curse of Calutha is eradicated",
+    "state": "win"
+   }
+  ],
+  "next_name": "curse_of_calutha_4",
+  "sol_notes": "Part 2 of existing scripts already wins on this disk; part 1 fails.",
+  "id": 1003
+ },
+ {
+  "slug": "robyn_hode",
+  "title": "Robyn Hode",
+  "files": [
+   "zxdb/0006904 Robyn Hode/RobynHode(A06 - Side 1).tzx",
+   "zxdb/0006904 Robyn Hode/RobynHode(A06 - Side 2).tzx"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "robyn_hode.1",
+    "game": "zxdb/0006904 Robyn Hode/Robyn Hode - Part 1.tzx",
+    "script": "robyn_hode.1.txt",
+    "end": "Your code to enter part 2",
+    "state": "win"
+   },
+   {
+    "name": "robyn_hode.2",
+    "game": "zxdb/0006904 Robyn Hode/Robyn Hode - Part 2.tzx",
+    "script": "robyn_hode.2.txt",
+    "end": "You have completed your mission",
+    "state": "win"
+   },
+   {
+    "name": "robyn_hode_2.1",
+    "game": "zxdb/0006904 Robyn Hode/ROBYNHD1.Z80",
+    "script": "robyn_hode.1.txt",
+    "end": "Your code to enter part 2",
+    "state": "win"
+   },
+   {
+    "name": "robyn_hode_3.1",
+    "game": "zxdb/0006904 Robyn Hode/Robyn Hode - Part 1 - Alternate.tzx",
+    "script": "robyn_hode.1.txt",
+    "end": "Your code to enter part 2",
+    "state": "win"
+   },
+   {
+    "name": "robyn_hode_3.2",
+    "game": "zxdb/0006904 Robyn Hode/Robyn Hode - Part 2 - Alternate.tzx",
+    "script": "robyn_hode.2.txt",
+    "end": "You have completed your mission",
+    "state": "win"
+   },
+   {
+    "name": "robyn_hode_4.1",
+    "game": "zxdb/0006904 Robyn Hode/RobynHode(Part 1 - Alternate #3).tzx",
+    "script": "robyn_hode.1.txt",
+    "end": "Your code to enter part 2",
+    "state": "win"
+   },
+   {
+    "name": "robyn_hode_4.2",
+    "game": "zxdb/0006904 Robyn Hode/RobynHode(Part 2 - Alternate #3).tzx",
+    "script": "robyn_hode.2.txt",
+    "end": "You have completed your mission",
+    "state": "win"
+   },
+   {
+    "name": "robyn_hode_2.2",
+    "game": "zxdb/0006904 Robyn Hode/ROBYNHD2.Z80",
+    "script": "robyn_hode_z80.2.txt",
+    "end": "You have completed your mission",
+    "state": "win"
+   }
+  ],
+  "next_name": "robyn_hode_5",
+  "id": 1004
+ },
+ {
+  "slug": "globe",
+  "title": "The Globe",
+  "files": [
+   "zxdb/0006356 The Globe/GLOBE.TAP"
+  ],
+  "sols": [
+   "games/solutions/casa/960_Globe_The/Solution_1311_Globe.txt"
+  ],
+  "existing": [
+   {
+    "name": "globe",
+    "game": "zxdb/0006356 The Globe/The Globe.tzx",
+    "script": "globe.txt",
+    "end": "SUCCESSFULLY COMPLETED YOUR MISSION",
+    "state": "partial"
+   }
+  ],
+  "next_name": "globe_2",
+  "sol_notes": "The existing globe row is partial; if you can, win both.",
+  "id": 1005
+ },
+ {
+  "slug": "rays",
+  "title": "Rays",
+  "files": [
+   "zxdb/0006869 Rays/Yellow Door - Rays.tzx"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "rays",
+    "game": "zxdb/0006869 Rays/RAYS.TAP",
+    "script": "rays.txt",
+    "end": "Your task is done",
+    "state": "win"
+   }
+  ],
+  "next_name": "rays_2",
+  "id": 1006
+ },
+ {
+  "slug": "quest_staff_first_moon",
+  "title": "The Quest for the Staff of the First Moon",
+  "files": [
+   "zxdb/0042804 The Quest for the Staff of the First Moon/QuestForTheStaffOfTheFirstMoonThe.z80"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "quest_staff_first_moon",
+    "game": "zxdb/0042804 The Quest for the Staff of the First Moon/QuestForTheStaffOfTheFirstMoonThe.tzx",
+    "script": "quest_staff_first_moon.txt",
+    "end": "recovered the Staff of the First Moon",
+    "state": "win"
+   }
+  ],
+  "next_name": "quest_staff_first_moon_2",
+  "id": 1007
+ },
+ {
+  "slug": "spy_plane",
+  "title": "Spy Plane",
+  "files": [
+   "gilsoft/SPYPLANE.Z80"
+  ],
+  "sols": [],
+  "existing": [
+   {
+    "name": "spy_plane",
+    "game": "c64quill/gb64/SPYPLANE_22877_01/SPYPLANE.T64",
+    "script": "spy_plane.txt",
+    "end": "SUCCESSFULLY COMPLETED YOUR MISSION",
+    "state": "win"
+   }
+  ],
+  "next_name": "spy_plane_2",
+  "sol_notes": "Existing script is for the C64 release; this is the Spectrum one.",
+  "id": 1008
+ }
+]
