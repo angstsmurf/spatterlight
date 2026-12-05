@@ -34,6 +34,7 @@ uchar *const objpos = flags + NFLAGS;
 uchar maxcar1;
 uchar alsosee = 1;
 char pause_functions = 0;
+char extra_nouns = 0;
 uchar fileid = 0xFF;
 uchar ramsave[STATE_LEN];
 uchar ramsaved;

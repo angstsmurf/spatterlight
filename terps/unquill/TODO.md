@@ -457,6 +457,17 @@ the session scratchpad on 2026-12-02. `test/games/` and
       the object lists. `wedge.c` loads those files and does the same; both
       parts now play. The b38 scripts `time_thief.1`/`.2` were written
       against the broken output and need doing again.
+- [x] **Flags 25 and 26 hold the 2nd and 3rd words** in the runners of The
+      Big Sleaze and Wolfman (Spectrum 0x6382, C64, CPC): GET IN CAR tests
+      flag 25 = CAR. UnQuill finds the parser by its code (LD A,FF and
+      three stores to flags 34, 25, 26, or the 6502 LDA/STA form), in
+      memory or in the raw game file, as the CPC keeps its runner in a file
+      of its own. The CPC Big Sleaze's LOOK now describes the room
+      (`sleazecpc` golden). The b37 Big Sleaze and b38 Wolfman scripts stop
+      where the fault was and need finishing.
+- [ ] `cpcquill/cpc_tapes/Wolfman _UK_/Wolfman__ENGLISH__Part_1..3.cdt`:
+      "No Quill database found" (the other CPC Wolfman tapes and the disk
+      load).
 - [ ] `oneitem()` sets `xpos` to 0, so a system message that starts with a
       space loses it after an object: "a Hank Wangford sweatshirt(worn)"
       (Spectrum, 24 times in `out/walk`). Check sysmess 10's bytes in a

@@ -433,6 +433,58 @@ static char find_pause_functions(void)
     return 0;
 }
 
+/* Whether buf holds a parser that keeps the second and third words after
+ * the verb in flags 25 and 26, as the runners of The Big Sleaze and Wolfman
+ * do on all three machines. It starts by setting the noun and both flags to
+ * 255: LD A,FF; LD (flags+34),A; LD (flags+25),A; LD (flags+26),A on the
+ * Spectrum (0x6382 in The Big Sleaze, flags at 0x5B00) and the CPC (flags at
+ * 0xA6AE), LDA #FF and three STAs on the C64 (flags at 0xCAB0). Then the
+ * same word scanner as the noun's fills them in turn, skipping words that
+ * are not in the vocabulary, and stops at the end of the line. */
+static int has_extra_nouns(const uchar *buf, size_t len)
+{
+    size_t i;
+
+    for (i = 0; i + 11 <= len; i++)
+    {
+	ushort a = buf[i + 3] | buf[i + 4] << 8;
+
+	if (buf[i + 1] != 0xFF || buf[i + 6] + (buf[i + 7] << 8) != a - 9
+	    || buf[i + 9] + (buf[i + 10] << 8) != a - 8)
+	    continue;
+	if (buf[i] == 0x3E && buf[i + 2] == 0x32 && buf[i + 5] == 0x32
+	    && buf[i + 8] == 0x32)
+	    return 1;
+	if (buf[i] == 0xA9 && buf[i + 2] == 0x8D && buf[i + 5] == 0x8D
+	    && buf[i + 8] == 0x8D)
+	    return 1;
+    }
+    return 0;
+}
+
+/* Whether the game's runner has that parser: in memory, or, as on a CPC
+ * tape or disk, where the runner is a file of its own, in the game file. */
+static char find_extra_nouns(void)
+{
+    long pos = ftell(infile), len;
+    uchar *buf;
+    char found = 0;
+
+    if (has_extra_nouns(zxmemory, sizeof zxmemory))
+	return 1;
+    if (pos < 0 || fseek(infile, 0, SEEK_END) || (len = ftell(infile)) <= 0)
+	return 0;
+    if ((buf = malloc((size_t)len)) != NULL)
+    {
+	rewind(infile);
+	if (fread(buf, 1, (size_t)len, infile) == (size_t)len)
+	    found = (char)has_extra_nouns(buf, (size_t)len);
+	free(buf);
+    }
+    fseek(infile, pos, SEEK_SET);
+    return found;
+}
+
 static void load_database(void)
 {
     ushort db;
@@ -444,6 +496,7 @@ static void load_database(void)
     parse_header(db);
     fix_known_games(db);	/* repairs to broken databases */
     pause_functions = find_pause_functions();
+    extra_nouns = find_extra_nouns();
 }
 
 /* Load the game anew, from the file now in infile, ready to run. */

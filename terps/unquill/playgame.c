@@ -732,6 +732,11 @@ void playgame(void)
 	VERB = verb;
 	noun = matchword(&p);
 	NOUN = noun;	/* 0xFF if there was none */
+	if (extra_nouns)	/* The Big Sleaze, Wolfman */
+	{
+	    flags[25] = matchword(&p);
+	    flags[26] = matchword(&p);
+	}
 
 		/* v0.7.5: the response table runs after the attempt to move. */
 	if (try_move(verb))
