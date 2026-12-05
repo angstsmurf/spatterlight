@@ -136,6 +136,8 @@ get memo
 read memo
 wait
 east
+# the motto in the corridor: TRANSLATE scores 2 (each time; once here)
+translate
 north
 option 3
 drop pass

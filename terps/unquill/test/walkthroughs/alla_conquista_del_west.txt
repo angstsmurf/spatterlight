@@ -1,5 +1,6 @@
 # Alla Conquista del West (Load'n'Run, 1986, by Gentili Diego), Italian.
-# CASA 7922, solution 24388 by Sequor (March 2023). Followed as written.
+# CASA 7922, solution 24388 by Sequor (March 2023). Followed as written, but
+# for two changes that bring the score from 75% to 100% (marked below).
 # Key presses (empty lines): the loading screen, and the kills that end in
 # an ANYKEY with an empty "press a key" message.
 # key press: loading screen
@@ -19,9 +20,19 @@ esamina borraccia
 s
 o
 s
-lancia pugnale
-prendi pugnale
+# shoot the snake (+5) instead of throwing the dagger (no points); that uses
+# a shot, and the bear can only be shot with all six: back to the hut
+# (location 0), which puts the shots back to six
+uccido serpente
 prendi serpente
+n
+n
+n
+o
+e
+s
+s
+s
 s
 s
 lascia serpente
@@ -70,16 +81,27 @@ so
 o
 o
 s
+# not ENTRA TRONCO (a jump straight to the rocky valleys): cross the bridge
+# on foot, +20; it drops the rifle, shots, dagger and rope into the gorge,
+# none needed after this. The horse must stay behind.
 i
 lascia ferro
 prendi serpente
 mangio serpente
 prendi torcia
 prendi medaglione
-o
+n
+e
+e
+ne
+ne
+scendi cavallo
+ne
+ne
+e
 n
 n
-entra tronco
+n
 esamina roccie
 esamina roccia
 muove roccia

@@ -1,5 +1,5 @@
 # Moron (ZX, Atlantis). CASA solution 7194 (Dorothy Millard) as far as it goes,
-# the rest worked out from the database. 85%.
+# the rest worked out from the database. 100%.
 # key: title page
 
 
@@ -213,8 +213,129 @@ se
 change battery
 nw
 w
+# the rest of the spare tanks and batteries (one point each), the robots (one each), the droid's fuel cell and the chest
+d
+e
+ne
+examine row
+change oxygen
+sw
+w
+w
+sw
+fire rifle
+change battery
+ne
+nw
+n
+change oxygen
+s
+se
+e
 u
+u
+# wait on the flight deck for the robot at count 19, shoot it, then start the engine (needs count under 21)
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+fire rifle
+pull lever
+# second stage: robots come at counts 140, 118, 95, 71 and 68; each is shot as it appears
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+fire rifle
+d
+d
+d
+# the penny the Moron took: at 60 he moves it on to 14
+get penny
+n
+nw
+change battery
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+fire rifle
+# full hands: the rifle waits here while the fuel cell goes to the droid (1 point)
+drop rifle
+get fuel
+se
+s
+u
+u
+w
+sw
+e
+insert fuel
+w
+ne
+e
+# he lets you keep it now; it opens the chest at 51 (1 point)
+get penny
+d
+d
+n
+ne
+insert penny
+sw
+nw
+get rifle
+fire rifle
+se
+ne
+change battery
+sw
+nw
+w
+s
+change oxygen
+n
+e
+se
+s
+u
+u
+u
+i
+i
+i
+i
+i
+i
+i
+i
+fire rifle
+i
+i
+fire rifle
+# the sneaky robot, then the teleport before count 51 (the ship falls); all three pillars carried
 u
 fire rifle
-# all three pillars carried
 press button

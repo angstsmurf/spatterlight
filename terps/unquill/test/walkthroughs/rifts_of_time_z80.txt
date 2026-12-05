@@ -3,6 +3,8 @@
 
 
 get rations
+# the first line answers the instructions question; take the rations (+1) before eating them
+get rations
 eat rations
 s
 s
@@ -64,7 +66,8 @@ n
 w
 w
 w
-drop horn
+# the horn goes through the portal instead of the lantern (the far side is lit), so the light (-5) is not needed to fetch it; the sword stays carried to the end (+1)
+drop lantern
 get sword
 get shield
 s
@@ -105,16 +108,12 @@ e
 e
 s
 s
-go door
-drop sword
-w
 w
 d
 d
 e
 e
 e
-drop lantern
 drop rod
 s
 open door
@@ -132,23 +131,10 @@ w
 u
 n
 n
-get lantern
 get rod
 e
-go light
-s
-u
-get horn
-get amethyst
-s
-s
-go portal
-# key press: through the rifts of time
-
-e
-e
-s
-s
+nw
+# the door, with the sword carried, the horn and the helm worn, ends it
 go door
 score
 i

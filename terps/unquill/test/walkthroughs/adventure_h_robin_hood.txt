@@ -1,5 +1,8 @@
 # Adventure H: Robin Hood (Artic). From Tom Hayes's walkthrough (CASA 2453).
-# Key press for the title.
+# Two key presses: the loading screen, then the title's "Press any key"
+# (as on a Spectrum; checked in MAME). The lamp must be got and lit for
+# the safe (+8).
+
 
 get lamp
 s
