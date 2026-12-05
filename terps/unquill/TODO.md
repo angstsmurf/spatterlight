@@ -574,7 +574,10 @@ Father of Darkness files, whose solution is CASA 854). Still to finish:
       movement word keeps the position and ends the part before the next
       command, and the player's first LOAD in a part takes another part's
       position. The Boggit is won on ZX, C64 and the CPC disk.
-- [ ] Suspects: Witch Hunt's HELP number prompt.
+- [x] Suspects: Witch Hunt's HELP number prompt is the game's own: HELP
+      waits for a key, the number is then typed as a command, and the
+      answer comes out backwards. The 15 hints are in the head of
+      `walkthroughs/witch_hunt.txt`, for finishing it (a spade is missing).
 
 Stopped on 2026-12-03 at the weekly limit:
 - [ ] The unfinished games of b27 and b28 are in `test/walkjobs/b27r.json`

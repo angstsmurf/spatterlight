@@ -5,7 +5,7 @@
 
 
 
-# one more key: the first input after the opening room is read and ignored without a prompt message
+# one more key, for the loading picture
 
 examine lounge
 get ub40

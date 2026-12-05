@@ -6,8 +6,17 @@
 # chandelier (keys instead), the sack is a rucksack under the bed (WEAR it),
 # no sunglasses by the bush, no dial in the chimney (only the battery), the
 # hammer is among the barn's rusty tools, the horseshoe falls when you
-# EXAMINE DOOR. LOOK and HELP are not useful here (HELP asks for a number
-# that the prompt does not accept).
+# EXAMINE DOOR.
+# HELP lists 15 questions and waits for a key; then type the number as a
+# command, and the answer is printed backwards: 1 TURN BOTTLE IN WINE RACK,
+# 2 (torch) MOVE WELSH DRESSER AND DO A LITTLE DIGGING, 3 (rope) PULL ROPE
+# BEFORE YOU UNTIE IT, 4 (drawer) FIND A KNIFE, 5 (padlock) YOU NEED THE
+# RIGHT KEY, 6 (potion) WEAR KID GLOVES, 7 (coin) WEAR SPECS EXAM POOL,
+# 8 (lagoon) MAKE FIRE WAIT TWICE ON BEACH, 9 (monster) HE IS AMENABLE
+# TOWARDS WITCHES, 10 (hat) MOVE WELSH DRESSER TWICE, 11 (battery) SWEEP
+# CHIMNEY WITH BESOM, 12 (horse) FIT HORSESHOE, 13 (nails) WAVE BAR DOWN
+# WELL, 14 (horseshoe) EXAM BARN DOOR. DIG says "You've no tool." with the
+# hammer: a spade is still to be found.
 # Stops after dropping the rope into the dry well: the spade/torch part was
 # not worked out (the dresser passage closes after MOVE DRESSER twice).
  
