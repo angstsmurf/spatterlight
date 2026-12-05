@@ -477,17 +477,47 @@ static int abbreviation(const screen_row *row, int n)
     return n >= 3 && row->cells[n - 3] == '.';
 }
 
+/* Whether a row ends a word with a hyphen: it is held back, to be printed
+ * as hyphen_join() says if the next row goes on with the word. */
+static int row_hyphen(const screen_row *row, int n)
+{
+    return n >= 2 && row->cells[n - 1] == '-' && row->cells[n - 2] < 256
+	&& isalpha(row->cells[n - 2]);
+}
+
+/* The letters of a row's cells from `from` on, or back from `from`. */
+static int row_word(const screen_row *row, int n, int from, int back, char *w)
+{
+    int len = 0, i = from;
+
+    while (i >= 0 && i < n && len < 39 && row->cells[i] < 256
+	   && (isalpha(row->cells[i]) || row->cells[i] >= 0xC0))
+    {
+	w[len++] = (char)row->cells[i];
+	i += back ? -1 : 1;
+    }
+    for (i = 0; back && i < len / 2; i++)
+    {
+	char t = w[i];
+
+	w[i] = w[len - 1 - i];
+	w[len - 1 - i] = t;
+    }
+    return len;
+}
+
 /* Print rows of text as running text, as the padding tracker in output.c
  * would have: a row runs on into the next unless a line feed ended it, or
  * it ends a sentence with three columns or more to spare, or the next row's
  * first word and a space would have fitted in it with a column to spare.
- * A word broken with a hyphen at a row's end is joined, keeping one hyphen
- * (Subsunk's "majest-" "-ically"). Blank rows between text are one blank line, as are those before it if
+ * A word broken with a hyphen at a row's end is joined, keeping the hyphen
+ * as hyphen_join() says, and leaving out one that starts the next row
+ * as well (Subsunk's "majest-" "-ically"). Blank rows between text are one blank line, as are those before it if
  * rows were printed above (`printed`). */
 static void screen_print_prose(const screen_row *rows, int from, int nrows,
 			       int printed, int trim)
 {
-    int r, i, n, word, spare, blank = 0, prev_n = 0, skip;
+    int r, i, n, word, spare, blank = 0, prev_n = 0, skip, held = 0;
     const screen_row *prev = NULL;
 
     for (r = from; r < nrows; r++)
@@ -503,6 +533,8 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    blank = prev != NULL || printed;
 	    continue;
 	}
+	if (held && blank)
+	    out_char('-');
 	if (blank)
 	    out_string(prev ? "\n\n" : "\n");
 	else if (prev)
@@ -516,14 +548,38 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    if (prev->fed || word + 2 <= spare
 		|| (spare >= 3 && (last == '!' || last == '?'
 				   || (last == '.' && !abbreviation(prev, prev_n)))))
-		out_char('\n');
-	    else if (last == '-' && prev_n >= 2 && isalpha((uchar)prev->cells[prev_n - 2]))
-		skip += row->cells[skip] == '-';	/* a word broken, joined */
+		out_string(held ? "-\n" : "\n");
+	    else if (held)
+	    {
+		char left[40], right[40];
+		int ll, rl;
+
+		int dash;
+
+		while (skip < n && row->cells[skip] == ' ')
+		    skip++;	/* Regno di Ghorr's "appiso- " "  lato" */
+		dash = skip < n && row->cells[skip] == '-';
+		skip += dash;	/* a word broken, joined */
+		ll = row_word(prev, prev_n, prev_n - 2, 1, left);
+		rl = row_word(row, n, skip, 0, right);
+		if (!rl && dash && skip < n && row->cells[skip] == '-')
+		    out_char(EM_DASH), out_string(" -");	/* "out-" "---UM." */
+		else if (!rl && (dash || (skip < n && row->cells[skip] >= 256)))
+		    out_char('-');	/* "ZX-" "-80", or a drawn letter next */
+		else if (!rl)
+		    out_char(EM_DASH);
+		else
+		    out_string(hyphen_join(left, ll, right, rl,
+			(prev_n - 2 - ll >= 0
+			 && prev->cells[prev_n - 2 - ll] == '-')
+			| (skip + rl < n && row->cells[skip + rl] == '-') << 1));
+	    }
 	    else
 		out_char(' ');
 	}
 	blank = 0;
-	for (i = skip; i < n; i++)
+	held = row_hyphen(row, n);
+	for (i = skip; i < n - held; i++)
 	    if (row->cells[i] < 256)
 		out_char((uchar)row->cells[i]);
 	    else if (!draw_glyph_cell((uchar)(row->cells[i] - 256)))
@@ -531,6 +587,8 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	prev = row;
 	prev_n = n;
     }
+    if (held)
+	out_char('-');
 }
 
 /* A framed initial: a box of graphics at the start of row `r` and the rows
@@ -692,6 +750,7 @@ static int screen_pending;
 
 void screen_flush(void)
 {
+    op_flush();
     if (!screen_pending)
 	return;
     screen_pending = 0;

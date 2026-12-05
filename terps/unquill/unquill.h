@@ -61,6 +61,9 @@ void font_init(void);		/* find the game's fonts, after loading */
 void font_restart(void);	/* the font the game starts in */
 void charset_detect(void);	/* KOI-7? a lower-case vocabulary? */
 glui32 char_uni(uchar);		/* the character a byte of text is */
+/* An em dash, for a hyphen at a row's end that is one: a byte no game's
+ * text prints (its codes from 0x80 are graphics). */
+#define EM_DASH 0x97
 uchar uni_char(glui32);		/* the byte a typed character is, or '?' */
 extern char koi7, vocab_lower;
 int draw_glyph(uchar);		/* its picture; 0 if it can't be drawn */

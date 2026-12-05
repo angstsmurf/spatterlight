@@ -560,6 +560,7 @@ static void load_database(void)
     fix_known_games(db);	/* repairs to broken databases */
     pause_functions = find_pause_functions();
     extra_nouns = find_extra_nouns();
+    learn_words();	/* to join words broken at a row's end */
 }
 
 /* Load the game anew, from the file now in infile, ready to run. */
@@ -788,6 +789,7 @@ void glk_main(void)
     glk_put_string("\n");
 
     run_game();
+    screen_flush();	/* and a space held back (op_flush) */
 
     /* Flush and close any open transcript before we leave. */
     if (scriptstr)

@@ -460,6 +460,8 @@ glui32 char_uni(uchar c)
 	return koi7_lower[c - 0x60];
     if (koi7 && c == '\\' && koi7_backslash)
 	return 0x44A;	/* ъ */
+    if (c == EM_DASH)
+	return 0x2014;
     return c;
 }
 

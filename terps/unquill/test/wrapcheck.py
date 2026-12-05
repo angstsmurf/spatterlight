@@ -19,14 +19,15 @@ lists, for each place where the two differ in their spaces:
          word in /usr/share/dict/words, when its parts are not both words
          (in the dictionary or the game's text): edge_words in ../output.c
          lists those that are;
-  GLUE   a space or line end the game printed is gone;
+  GLUE   a space or line end the game printed is gone, but for one after
+         a hyphen at the row's end, as a word broken there is joined;
   BREAK  a line end was added in mid-sentence, before a word that does not
          start with a capital letter (with -b, every added line end), but
          not in text printed laid out as the screen, row by row.
 
 A kind ends in /screen in text printed laid out as the screen.
 
-Each with the game's text around it, the column the character before was
+Each with the game's text around it, the transcript's, the column the character before was
 printed at, and its line in the transcript.
 """
 
@@ -165,7 +166,8 @@ def check(name, rawdir, every_break):
                 if known(joined, set()) and not (
                         known(left, game) and known(right, game)):
                     kind = "SPLIT"
-        elif rsp and not tsp:
+        elif rsp and not tsp and not (rchars[ri] == "-"
+                                      and col >= cols - 2):
             kind = "GLUE"
         elif "\n" in tgap and "\n" not in rgap and not screen:
             nxt = rchars[rj]
@@ -182,8 +184,10 @@ def check(name, rawdir, every_break):
             continue
         seen.add(key)
         line = txt.count("\n", 0, a) + 1
+        tctx = (txt[max(0, a - 30):a + 1] + "|" +
+                txt[a + 1:b + 30]).replace("\n", "/")
         found.append((name, kind + ("/screen" if screen else ""), col,
-                      line, ctx))
+                      line, ctx, tctx))
     return found
 
 
@@ -200,8 +204,8 @@ def main():
                                if n.endswith(".raw"))
     total = 0
     for name in names:
-        for name_, kind, col, line, ctx in check(name, rawdir, every):
-            print(f"{kind}\t{name_}\t{line}\tcol {col}\t{ctx}")
+        for name_, kind, col, line, ctx, tctx in check(name, rawdir, every):
+            print(f"{kind}\t{name_}\t{line}\tcol {col}\t{ctx}\t{tctx}")
             total += 1
     print(f"{total} found", file=sys.stderr)
     return 0

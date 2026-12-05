@@ -85,6 +85,12 @@ extern int probe_glyph_run;	/* probe(): two graphics characters in a row */
 /* Run `print` on `n` printing nothing, to see what it would print. */
 void probe(void (*print)(uchar), uchar n);
 void pad_reset(void);		/* forget the rows padded with spaces */
+void learn_words(void);		/* the game's words, after loading */
+/* What goes between the halves of a word broken with a hyphen at the
+ * row's end: "", "-" or an em dash; compound: 1 a hyphen before the left
+ * half, 2 one after the right. */
+const char *hyphen_join(const char *left, int llen, const char *right,
+			int rlen, int compound);
 
 /* --- font.c: the game's character set ------------------------------------ */
 

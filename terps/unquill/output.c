@@ -261,9 +261,17 @@ static char edge_left[SCREEN_COLS_MAX];	/* the word so far on the row */
 static int edge_left_len = 0;
 static char edge_word_end[SCREEN_COLS_MAX];	/* the one that ended it */
 static int edge_word_end_len = 0;
-static char edge_held[16];	/* letters after the row's end, held back */
+static char edge_held[32];	/* letters after the row's end, held back */
 static int edge_held_len = 0;
 static int edge_holding = 0;	/* holding them, the space undecided */
+/* and a hyphen before them, undecided: 1 at the row's end, 2 a column
+ * before it, if a space at the end comes next */
+static int edge_hyphen = 0;
+static int edge_compound = 0;	/* a hyphen came before the word too */
+static char edge_next = 0;	/* what ended the letters held */
+static int edge_swallowed = 0;	/* a hyphen starting the next row left out */
+static int edge_spaces = 0;	/* spaces left out after the hyphen */
+static int edge_double = 0;	/* "--" came before the word */
 
 static int is_letter(char ch)
 {
@@ -287,14 +295,313 @@ static int edge_word(const char *left, int llen, const char *right, int rlen)
     return 0;
 }
 
-/* Print what was held back: the space, unless the letters after the row's
- * end finish the word listed, and then the letters. */
+/* The words of the game's texts, learned when it is loaded (learn_words),
+ * in lower case, to tell a hyphen that only breaks a word at the row's end
+ * from one that is the word's own. A word with a hyphen in it is left out:
+ * which hyphens in a text fall at a row's end depends on the column it
+ * starts at, which for most texts is not known here. */
+#define WORDS_SLOTS 16384
+#define WORD_MAX 40
+static char (*words)[WORD_MAX];
+static int learning = 0;
+static char learn_word[WORD_MAX];
+static int learn_len = 0, learn_hyphen = 0;
+static int learn_trail = 0;	/* the last character was a hyphen after it */
+static int learn_fragment = 0;	/* it follows "word- ": "CON- " "CLUSA" */
+
+static unsigned word_hash(const char *w, int len)
+{
+    unsigned h = 2166136261u;
+
+    for (int i = 0; i < len; i++)
+	h = (h ^ (uchar)w[i]) * 16777619u;
+    return h;
+}
+
+/* The slot word w (lower case) is in, or the empty one it would go in;
+ * -1 if the table is full. */
+static int word_slot(const char *w, int len)
+{
+    unsigned h = word_hash(w, len);
+
+    for (int k = 0; k < WORDS_SLOTS; k++)
+    {
+	int i = (h + k) % WORDS_SLOTS;
+
+	if (!words[i][0]
+	    || ((int)strlen(words[i]) == len && !memcmp(words[i], w, len)))
+	    return i;
+    }
+    return -1;
+}
+
+static int lower(char ch)
+{
+    return (ch >= 'A' && ch <= 'Z') ? ch + 32 : ch;
+}
+
+/* Whether the game has the word, in any case. */
+static int word_known(const char *w, int len)
+{
+    char low[WORD_MAX];
+    int i;
+
+    if (!words || len <= 0 || len >= WORD_MAX)
+	return 0;
+    for (i = 0; i < len; i++)
+	low[i] = (char)lower(w[i]);
+    i = word_slot(low, len);
+    return i >= 0 && words[i][0];
+}
+
+static int is_word_char(char ch)
+{
+    return (ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')
+	|| (uchar)ch >= 0xC0;
+}
+
+/* The word learned so far is done. */
+static void learn_end(void)
+{
+    int i;
+
+    if (learn_len && !learn_hyphen && !learn_fragment && learn_len < WORD_MAX
+	&& (i = word_slot(learn_word, learn_len)) >= 0)
+    {
+	memcpy(words[i], learn_word, learn_len);
+	words[i][learn_len] = 0;
+    }
+    if (learn_len)
+	learn_fragment = 0;
+    learn_len = learn_hyphen = 0;
+}
+
+/* A character of a text being learned, while probing. */
+static void learn_ch(char ch)
+{
+    int fragment = learn_trail && ch == ' ';
+
+    if (ch == 8)
+	return;
+    learn_trail = ch == '-' && learn_len;
+    if (is_word_char(ch))
+    {
+	if (learn_len < WORD_MAX - 1)
+	    learn_word[learn_len++] = (char)lower(ch);
+	else
+	    learn_hyphen = 1;	/* too long: left out */
+    }
+    else if (ch == '-' && learn_len)
+	learn_hyphen = 1;
+    else
+	learn_end();
+    if (fragment)
+	learn_fragment = 1;
+}
+
+static void learn_done(void)
+{
+    learn_end();
+    learn_trail = learn_fragment = 0;
+}
+
+static void learn_loc(uchar n) { oneitem(loctab, n); learn_done(); }
+static void learn_msg(uchar n) { oneitem(msgtab, n); learn_done(); }
+static void learn_obj(uchar n) { oneitem(objtab, n); learn_done(); }
+static void learn_sys(uchar n) { sysmess_text(n); learn_done(); }
+
+/* Learn the words of the game's locations, messages, objects and (in a
+ * later game, which says how many there are) system messages. */
+void learn_words(void)
+{
+    if (!words && !(words = calloc(WORDS_SLOTS, WORD_MAX)))
+	return;
+    memset(words, 0, (size_t)WORDS_SLOTS * WORD_MAX);
+    learning = 1;
+    for (int n = 0; n < nloc; n++)
+	probe(learn_loc, (uchar)n);
+    for (int n = 0; n < nmsg; n++)
+	probe(learn_msg, (uchar)n);
+    for (int n = 0; n < nobj; n++)
+	probe(learn_obj, (uchar)n);
+    for (int n = 0; dbver && n < nsys; n++)
+	probe(learn_sys, (uchar)n);
+    learning = 0;
+}
+
+/* Words broken with a hyphen at the row's end that hyphen_join() would
+ * get wrong, found in the walkthroughs: "left|right", in lower case, with
+ * "*" for any word. */
+static const char *const hyphen_joins[] = {	/* joined */
+    "any|thing", "any|way", "bed|room", "black|board", "con|sentirti",
+    "every|one", "fin|che", "green|which", "g\xe5r|den", "grass|land",
+    "over|head", "per|che", "per|messo", "presso|che", "some|body",
+    "some|thing", "some|where", "sun|light", "thome|thing", "under|ground",
+    "your|self",
+};
+static const char *const hyphen_dashes[] = {	/* an em dash between */
+    "broken|and", "carros|isto", "dig|even", "down|i", "ending|savvy",
+    "knobs|made", "ledge|masonry", "love|sorry", "marshons|small",
+    "panel|unfortunately", "places|but", "ready|whereupon", "road|being",
+    "ship|eastwards", "then|abracadabra", "zodiac|for",
+};
+static const char *const hyphen_keeps[] = {	/* "left-right" */
+    "*|coloured", "*|covered", "*|faced", "*|haired", "*|headed", "*|hearted",
+    "*|legged", "*|like", "*|lookin", "*|looking", "*|made", "*|shaped",
+    "*|sized", "*|soaked", "*|staffed", "*|strewn", "air|lock", "audio|visual",
+    "barbed|wire", "bin|men", "bird|song", "black|topped", "blood|filled",
+    "bluish|white", "breath|taking", "brief|case", "burnt|out", "bye|bye",
+    "chain|mail", "cheap|skate", "cum|*", "deep|piled", "dimly|lit",
+    "double|doors", "elf|boy", "ever|bungling", "fast|moving", "floor|board",
+    "force|field", "four|poster", "free|ware", "full|blown", "full|scale",
+    "hair|grip", "half|*", "hand|lettered", "hay|fever", "high|tail",
+    "history|yes", "ill|gotten", "jerry|built", "key|pad", "life|size",
+    "lower|half", "market|place", "middle|distance", "moon|wind", "much|used",
+    "never|ending", "night|club", "oft|trodden", "pass|card", "potato|head",
+    "pressure|mat", "prize|money", "prize|winning", "prop|forward", "ram|load",
+    "reception|room", "rock|face", "rope|ladder", "seed|stocks", "self|*",
+    "self|lighting", "service|stations", "slow|moving", "snow|plough",
+    "stair|well", "stamp|duty", "store|yard", "stream|bed", "three|legged",
+    "tommy|gun", "touch|sensitive", "treasure|hunter", "tumble|down",
+    "two|pit", "war|cry", "water|gasping", "water|hole", "well|*",
+    "where|ever", "whole|wheat", "window|sill", "wing|tip", "witch|doctor",
+    "wooden|backed", "work|weary",
+};
+
+static int hyphen_listed(const char *const *list, size_t n,
+			 const char *left, int llen, const char *right, int rlen)
+{
+    for (size_t i = 0; i < n; i++)
+    {
+	const char *w = list[i], *bar = strchr(w, '|');
+	int wl = (int)(bar - w), wr = (int)strlen(bar + 1), k;
+
+	if (!(wl == 1 && *w == '*'))
+	{
+	    if (wl != llen)
+		continue;
+	    for (k = 0; k < llen && lower(left[k]) == w[k]; k++)
+		;
+	    if (k < llen)
+		continue;
+	}
+	if (!(wr == 1 && bar[1] == '*'))
+	{
+	    if (wr != rlen)
+		continue;
+	    for (k = 0; k < rlen && lower(right[k]) == bar[1 + k]; k++)
+		;
+	    if (k < rlen)
+		continue;
+	}
+	return 1;
+    }
+    return 0;
+}
+
+#define LISTED(list) hyphen_listed(list, sizeof list / sizeof *list, \
+				   left, llen, right, rlen)
+
+static int compass(const char *w, int len)
+{
+    static const char *const points[] = { "north", "south", "east", "west",
+	"nord", "sud", "est", "ovest" };
+
+    for (size_t i = 0; i < sizeof points / sizeof *points; i++)
+	if ((int)strlen(points[i]) == len && word_known(points[i], len))
+	{
+	    int k;
+
+	    for (k = 0; k < len && lower(w[k]) == points[i][k]; k++)
+		;
+	    if (k == len)
+		return 1;
+	}
+    return 0;
+}
+
+/* What goes between the halves of a word broken with a hyphen at the row's
+ * end, left "-" right: "" to join them, "-" to keep the hyphen, EM_DASH for
+ * a dash. `compound` has 1 for a hyphen before left ("skull-and-"
+ * "crossbones"), 2 for one after right. Listed words go as hyphen_joins and
+ * the lists after it say; one of a compound keeps its hyphen, unless the
+ * game has the word whole or the right half is a short ending not a word
+ * ("disgruntled-look-" "ing"), as do two
+ * points of the compass ("south-east") and halves of which the second
+ * starts with a capital after a small letter ("Shopping-Precinct").
+ * Otherwise the hyphen goes if the game has the word whole ("drawbridge"),
+ * and stays if both halves are its words of three letters or more
+ * ("half-closed"); else it goes ("mira-culously"). */
+const char *hyphen_join(const char *left, int llen, const char *right,
+			int rlen, int compound)
+{
+    char w[2 * WORD_MAX];
+
+    if (LISTED(hyphen_joins))
+	return "";
+    if (LISTED(hyphen_dashes))
+	return "\x97";	/* EM_DASH */
+    memcpy(w, left, llen);
+    memcpy(w + llen, right, rlen);
+    if (compound && rlen > 2 && word_known(w, llen + rlen))
+	return "";	/* "dou-" "ble-agent" */
+    if (compound == 1 && rlen > 2 && rlen <= 4 && !word_known(right, rlen))
+	return "";	/* "disgruntled-look-" "ing" */
+    if (compound == 2 && !word_known(left, llen))
+	return "";	/* "dou-" "ble-agent" */
+    if (compound || LISTED(hyphen_keeps) || llen + rlen >= WORD_MAX
+	|| (compass(left, llen) && compass(right, rlen))
+	|| (left[llen - 1] >= 'a' && left[llen - 1] <= 'z'
+	    && right[0] >= 'A' && right[0] <= 'Z'))
+	return "-";
+    if (word_known(w, llen + rlen))
+	return "";
+    return llen > 2 && rlen > 2 && word_known(left, llen)
+	&& word_known(right, rlen) ? "-" : "";
+}
+
+/* A space printed outside a captured description, held back until the
+ * next character: a backspace and a letter may take it back (opch32). */
+static int op_space_held = 0;
+
+/* Print what was held back: a space; or the space at the row's end, unless
+ * the letters after it finish the word listed, and then the letters. */
 void op_flush(void)
 {
+    if (op_space_held)
+    {
+	op_space_held = 0;
+	put_ch(' ');
+    }
     if (!edge_holding)
 	return;
     edge_holding = 0;
-    if (!edge_word(edge_word_end, edge_word_end_len, edge_held,
+    if (edge_hyphen)
+    {
+	if (edge_hyphen == 2)
+	    put_ch('-');	/* not at the row's end after all */
+	else if (!edge_held_len && edge_swallowed && edge_next == '-')
+	    put_ch(EM_DASH), put_ch(' '), put_ch('-');	/* "out-" "---UM." */
+	else if (!edge_held_len && edge_swallowed)
+	    put_ch('-');	/* Bimbles's "ZX-" "-80" */
+	else if (!edge_held_len && (!edge_next || edge_next == '\n'))
+	    put_ch('-'), put_ch(' ');	/* the line's end: Moron's "-U-D-" */
+	else if (!edge_held_len)
+	    put_ch(EM_DASH);	/* a dash: "watch-" "11.45pm" */
+	else if (edge_swallowed && edge_double)
+	    put_ch('-'), put_ch('-');	/* "OPTIONS--SEARCH-" "-WAIT" */
+	else
+	    for (const char *j = hyphen_join(edge_word_end, edge_word_end_len,
+					     edge_held, edge_held_len,
+					     edge_compound | (edge_next == '-') << 1);
+		 *j; j++)
+		put_ch(*j);
+	edge_next = 0;
+	edge_swallowed = 0;
+	edge_spaces = 0;
+	edge_hyphen = 0;
+    }
+    else if (!edge_word(edge_word_end, edge_word_end_len, edge_held,
 		   edge_held_len))
 	put_ch(' ');
     for (int i = 0; i < edge_held_len; i++)
@@ -306,18 +613,36 @@ static void op_put(char ch)
 {
     if (edge_holding)
 	edge_held[edge_held_len++] = ch;
+    else if (ch == ' ' && !cap.on)
+    {
+	op_flush();
+	op_space_held = 1;
+    }
     else
 	put_ch(ch);
 }
+
+/* The last two characters opch32() was given, for a backspace. */
+static char op_prev = 0, op_prev2 = 0, op_prev3 = 0;
+static int op_back_over_space = 0;
+
+/* The letters of the word opch32() is printing, across rows. */
+static char op_word[SCREEN_COLS_MAX];
+static int op_word_len = 0;
+static int op_word_compound = 0;	/* after a hyphen: "skull-and" */
+static int op_word_double = 0;	/* after "--" */
 
 void opch32(char ch)
 {
     int space = op_space;
     int linefeed = op_linefeed;
     int col = xpos;
+    int hyphen_edge, swallow;
 
     if (probing)
     {
+	if (learning)
+	    learn_ch(ch);
 	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')
 	    || (uchar)ch >= 0xC0)
 	    probe_letters = 1;
@@ -328,9 +653,67 @@ void opch32(char ch)
 	sb_putc(&cap.raw, ch);
     part_text(ch);
     raw_log(ch);
-    if (edge_holding && (!is_letter(ch)
+    /* A word broken with a hyphen at the row's end ("draw-" "bridge"), or
+     * a column before it with a space after it (L'occhio del condor's
+     * "CON- " "CLUSA"): the hyphen is held back with the letters after it
+     * (edge_hyphen), and a hyphen that starts the next row as well
+     * ("majest-" "-ically") is left out, as are that space and spaces
+     * that start the next row (Regno di Ghorr's "appiso- " "  lato"), or
+     * fill it (Tower of Despair's "Sun-", a blank row, "Steel"). */
+    swallow = edge_hyphen && !edge_held_len
+	&& ((edge_hyphen == 1 && xpos == 0 && ch == '-')
+	    || (edge_hyphen == 1 && ch == ' ' && edge_spaces < SCREEN_COLS)
+	    || (edge_hyphen == 2 && xpos == SCREEN_COLS - 1 && ch == ' '));
+    if (swallow && edge_hyphen == 1 && ch == '-')
+	edge_swallowed = 1;
+    if (swallow && ch == ' ')
+	edge_spaces++;
+    if (swallow && edge_hyphen == 2)
+	edge_hyphen = 1;
+    if (edge_holding && !swallow
+	&& (!(edge_hyphen ? is_word_char(ch) : is_letter(ch))
 			 || edge_held_len == (int)sizeof edge_held))
+    {
+	edge_next = ch;
 	op_flush();
+    }
+    hyphen_edge = ch == '-' && op_word_len && !runner_wraps && !edge_holding
+	&& (xpos == SCREEN_COLS - 1 || xpos == SCREEN_COLS - 2);
+    if (hyphen_edge)
+    {
+	memcpy(edge_word_end, op_word, op_word_len);
+	edge_word_end_len = op_word_len;
+	edge_hyphen = xpos == SCREEN_COLS - 1 ? 1 : 2;
+	edge_compound = op_word_compound;
+	edge_double = op_word_double;
+	edge_holding = 1;	/* until the next row's word ends */
+    }
+
+    /* A backspace after a word and one space, then a character that isn't
+     * a space: on the screen that character overwrites the space. Muren's
+     * runner prints "J \bag kan \xe4ven se:" (translated from the "I \b can
+     * also see" of others, where the space comes back). Outside a captured
+     * description the space is still held back (op_put). */
+    if (op_back_over_space && ch != ' ' && ch != '\n' && ch != 8)
+    {
+	if (op_space_held)
+	{
+	    op_space_held = 0;
+	    space = 0;
+	}
+	else if (cap.on && !edge_holding && cap.text.len
+		 && cap.text.buf[cap.text.len - 1] == ' '
+		 && pad_at != (long)cap.text.len - 1)
+	{
+	    cap.text.len--;
+	    space = 0;
+	}
+    }
+    op_back_over_space = ch == 8 && op_prev == ' ' && op_prev2 != ' '
+	&& op_prev2 != '\n' && op_prev2 != 0;
+    op_prev3 = op_prev2;
+    op_prev2 = op_prev;
+    op_prev = ch;
 
     /* inhibit multiple spaces and linefeeds and spaces at the beginning of a
      * line. A backspace only moves the cursor left, onto a character the
@@ -340,9 +723,18 @@ void opch32(char ch)
     if (!(space && ch == ' ') && !(linefeed && ch == '\n')
 	&& !(xpos == 0 && ch == ' ' && !op_keep_space
 	     && (!runner_wraps || linefeed))
-	&& ch != 8)
+	&& !hyphen_edge && !swallow && ch != 8)
 	op_put(ch);
     op_keep_space = 0;
+    if (is_word_char(ch) && !op_word_len)
+    {
+	op_word_compound = op_prev2 == '-';
+	op_word_double = op_prev2 == '-' && op_prev3 == '-';
+    }
+    if (is_word_char(ch) && op_word_len < SCREEN_COLS_MAX)
+	op_word[op_word_len++] = ch;
+    else if (ch != 8)
+	op_word_len = 0;
 
     /* the word so far on the row, for the row's end */
     if (!is_letter(ch) || xpos == 0)
@@ -379,7 +771,9 @@ void opch32(char ch)
 	 * unless the runner would have moved the word down whole: then
 	 * the row's end says nothing, as the text was not laid out
 	 * for it */
-	if (!space && !runner_wraps)
+	if (hyphen_edge)
+	    ;			/* held back, with what comes next */
+	else if (!space && !runner_wraps)
 	{
 	    if (is_letter(ch)
 		&& edge_word(edge_left, edge_left_len, NULL, 0))
