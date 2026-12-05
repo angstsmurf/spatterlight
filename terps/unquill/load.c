@@ -384,7 +384,7 @@ static void load_d64(void)
 	snprintf(name, sizeof name, "%s", names[i]);
 	petscii_name(name);
 	if (strncmp(name, "TEXT.", 5) && strncmp(name, "DATA.", 5)
-	    && strncmp(name, "POINTERS.", 9))
+	    && strncmp(name, "POINTERS.", 9) && strncmp(name, "ADVWEDGE.", 9))
 	    continue;
 	prg = di_read_file_number(di, i, &len, &type);
 	if (type == 2)

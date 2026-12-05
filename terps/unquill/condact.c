@@ -16,6 +16,7 @@
     Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
+#include <ctype.h>
 #include "unquill.h"
 
 /* Bajke's runner (0x642F) prints a status line in TURNS: its colours and
@@ -311,7 +312,11 @@ uchar runact(ushort ccond,uchar noun)
 	case ACT_SCORE:
 	    sysmess_id(SM_SCORE);
 	    dec32(flags[30]);
-	    opch32(' ');	/* separator before " point(s)" - see TURNS above */
+	    /* A separator before " point(s)" - see TURNS above - unless the
+	     * message goes on with the number: Time Thief's score is ten
+	     * times flag 30, its message "0/2370." */
+	    if (dbver == 0 || !isdigit((uchar)~zmem(zword(sysbase + 2 * 22))))
+		opch32(' ');
 	    if(dbver > 0)
 		sysmess(22);
 	    else	opch32('.');

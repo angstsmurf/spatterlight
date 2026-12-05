@@ -556,9 +556,13 @@ Father of Darkness files, whose solution is CASA 854). Still to finish:
       megabyte printed past the end of stdin. Part 2's solution needed GET
       RING for the keys, skates before the forked icicle and one W fewer to
       the stairwell, plus blank lines for its pages.
-- [ ] Time Thief's wedge: two sentence objects inside a "You can see"
-      list in the church, lists with no commas ("a locked bureau matches
-      stuff": `has_colon`?), and "Score: 237 0/2370".
+- [x] Time Thief's wedge (ADVWEDGE.n, in Ghidra as `timethief1_wedge.bin`
+      in the `magnetic` project): its texts end in 0, where the wedge's
+      colon lookahead stops, and `has_colon` read on into the next objects,
+      so commas went missing. Objects below the wedge's CPY # at 0x6408
+      are sentences, 21 in part 1 but 27 in part 2: ADVWEDGE is now read
+      for it. SCORE leaves out its space before a message that goes on
+      with the number ("Score: 2370/2370").
 - [ ] Suspects: Yukon's ghost message (line 28) has glyphs in place of
       letters; Key to Time
       Sentient tzx does not load; The Boggit's ending needs part 1 again

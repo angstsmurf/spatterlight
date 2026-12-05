@@ -64,7 +64,7 @@
 static uchar *wmem;	/* the wedge's memory, apart from the database's */
 static int wedge_files;	/* WEDGE_ALL once all three are in */
 
-enum { W_TEXT = 1, W_DATA = 2, W_POINTERS = 4, WEDGE_ALL = 7 };
+enum { W_TEXT = 1, W_DATA = 2, W_POINTERS = 4, WEDGE_ALL = 7, W_CODE = 8 };
 
 static uchar wpeek(unsigned addr)
 {
@@ -75,14 +75,16 @@ static uchar wpeek(unsigned addr)
  * it is one of the part's. */
 void wedge_file(const char *name, int part, const uchar *prg, long len)
 {
-    static const char *const kinds[] = { "TEXT", "DATA", "POINTERS" };
+    static const char *const kinds[] = {
+	"TEXT", "DATA", "POINTERS", "ADVWEDGE"
+    };
     unsigned load;
     size_t n;
     int k;
 
     if (!prg || len < 3)
 	return;
-    for (k = 0; k < 3; k++)
+    for (k = 0; k < 4; k++)
     {
 	n = strlen(kinds[k]);
 	if (!strncmp(name, kinds[k], n) && name[n] == '.'
@@ -90,7 +92,7 @@ void wedge_file(const char *name, int part, const uchar *prg, long len)
 	    && name[n + 1] <= '9')
 	    break;
     }
-    if (k == 3)
+    if (k == 4)
 	return;
     if (!wmem && !(wmem = calloc(0x10000, 1)))
 	return;
@@ -113,7 +115,7 @@ void wedge_reset(void)
 
 int wedge_loaded(void)
 {
-    return wedge_files == WEDGE_ALL;
+    return (wedge_files & WEDGE_ALL) == WEDGE_ALL;
 }
 
 /* --- expanding a text ---------------------------------------------------- */
@@ -339,13 +341,15 @@ int wedge_room(void)
 /* --- the objects, as the wedge lists them --------------------------------- */
 
 /* Whether object n's text has a ':' (0x63B5 marks it, and no comma follows
- * it in a list). */
+ * it in a list). The wedge looks ahead to the end of each word, and stops
+ * at the text's end, 0 here. */
 static int has_colon(uchar n)
 {
     ushort a = zword(objtab + 2 * n);
     int i;
 
-    for (i = 0; i < 256 && (uchar)~zmem(a) != 0x1F; i++, a++)
+    for (i = 0; i < 256 && (uchar)~zmem(a) != 0x1F && (uchar)~zmem(a) != 0;
+	 i++, a++)
 	if ((uchar)~zmem(a) == ':')
 	    return 1;
     return 0;
@@ -364,13 +368,22 @@ static void list_item(uchar n, int *count, int *colon)
     *colon = has_colon(n);
 }
 
+/* The objects below this one are sentences of their own, until the list
+ * starts: ADVWEDGE's CPY # at 0x6408, 21 in part 1 and 27 in part 2. */
+static int wedge_sentences(void)
+{
+    if ((wedge_files & W_CODE) && wpeek(0x6408) == 0xC0)
+	return wpeek(0x6409);
+    return 21;
+}
+
 /* The objects in the room, once the process table has run (0x63E6, from
- * 0x90D1): only if flag 2 is 0, which it then sets to 1. Objects 0-20 are
- * sentences of their own; the others follow "You can see" in a list, with
- * commas and a full stop. */
+ * 0x90D1): only if flag 2 is 0, which it then sets to 1. Objects below
+ * wedge_sentences() are sentences of their own until the list starts; the
+ * others follow "You can see" in a list, with commas and a full stop. */
 void wedge_objects(void)
 {
-    int count = 0, colon = 0;
+    int count = 0, colon = 0, sentences = wedge_sentences();
     uchar n;
 
     char wraps = runner_wraps;
@@ -383,7 +396,7 @@ void wedge_objects(void)
     {
 	if (objpos[n] != CURLOC)
 	    continue;
-	if (!count && n < 21)
+	if (!count && n < sentences)
 	{
 	    oneitem(objtab, n);
 	    opch32('\n');
