@@ -255,9 +255,12 @@ initgame), each naming the sizes again.
       `cpc_unrun_b000` recognise the two unpackers by their code, unpack as
       they do, and the image is then checked as any other. All three parts
       are won (dracula_8).
+- [x] Mc Spe's French cracks (Marmelade, Rat Connection, Le Manoir du
+      Comte Frozarda) are one file loaded at 0x0040 and packed by a third
+      run-length packer, run from 0xBE80; `cpc_unrun_xn` unpacks them. All
+      three load; there are no scripts for them yet.
 - [ ] Not done: pen and paper colours, and the images that do not load:
-      the French cracks with the database at 0x0040, and Action Pack, CPC Computing 10 side A and Load'n'Run 4
-      side B. The +3 Zenobi disks are left out on purpose.
+      Action Pack, CPC Computing 10 side A and Load'n'Run 4 side B. The +3 Zenobi disks are left out on purpose.
 
 ## Spectrum tapes, +3 disks and early runners — done
 

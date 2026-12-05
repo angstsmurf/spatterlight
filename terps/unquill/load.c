@@ -1703,6 +1703,71 @@ static int cpc_unrun_b000(uchar *img, unsigned exec)
     return hl == dst;
 }
 
+/* The packer of Mc Spe's French cracks (Marmelade, Rat Connection, Le
+ * Manoir du Comte Frozarda), whose one file loads at 0x0040: the exec
+ * address copies the unpacker to 0xBE80 and runs it there. It works down
+ * from the packed data's last byte and the game's last until the game
+ * reaches 0x0040: "XN", a byte and a count (reading up) are a run of that
+ * byte; anything else is itself. Unpacks into `img` and returns 1 if the
+ * code at `exec` is that packer. */
+static int cpc_unrun_xn(uchar *img, unsigned exec)
+{
+    static const uchar stub[] = {
+	0x21, 0x00, 0x00, 0x11, 0x80, 0xBE, 0x01, 0x80, 0x00, 0xED, 0xB0,
+	0xC3, 0x80, 0xBE
+    };
+    static const uchar code[] = {
+	0x21, 0xFF, 0xA6, 0xDD, 0x21, 0x9C, 0x9D, 0x01, 0x3F, 0x00, 0xDD,
+	0x7E, 0xFD, 0xFE, 0x58, 0x28, 0x31, 0xDD, 0x7E, 0x00, 0x77, 0x2B,
+	0xDD, 0x2B, 0xF5, 0x7C, 0xB8, 0x20, 0x04, 0x7D, 0xB9, 0x28, 0x03,
+	0xF1, 0x18, 0xE6, 0xF1, 0xC3, 0x48, 0x0E, 0x11, 0x40, 0x00, 0x06,
+	0x08, 0xCD, 0x77, 0xBC, 0xD5, 0xE5, 0xDD, 0xE1, 0xDD, 0x46, 0x1B,
+	0xDD, 0x4E, 0x1A, 0xE1, 0xC5, 0xCD, 0x83, 0xBC, 0xC3, 0x7A, 0xBC,
+	0xDD, 0x7E, 0xFE, 0xFE, 0x4E, 0x20, 0xC8, 0xC5, 0xDD, 0x46, 0x00,
+	0xDD, 0x7E, 0xFF, 0x77, 0x2B, 0x10, 0xFC, 0xC1, 0xDD, 0x2B, 0xDD,
+	0x2B, 0xDD, 0x2B, 0x18, 0xB9
+    };
+    unsigned i, at;
+    long hl, ix, stop;
+    uchar *out;
+
+    if (exec + sizeof stub + sizeof code > 0x10000)
+	return 0;
+    for (i = 0; i < sizeof stub; i++)
+	if (i != 1 && i != 2 && img[exec + i] != stub[i])
+	    return 0;
+    at = exec + sizeof stub;
+    if ((unsigned)(img[exec + 1] | img[exec + 2] << 8) != at)
+	return 0;
+    for (i = 0; i < sizeof code; i++)
+	if (!(i >= 1 && i <= 2) && !(i >= 5 && i <= 6) && !(i >= 8 && i <= 9)
+	    && img[at + i] != code[i])
+	    return 0;
+    hl = img[at + 1] | img[at + 2] << 8;
+    ix = img[at + 5] | img[at + 6] << 8;
+    stop = img[at + 8] | img[at + 9] << 8;
+    if (!(out = malloc(0x10000)))
+	return 0;
+    memcpy(out, img, 0x10000);
+    while (hl > stop && ix >= 3)
+    {
+	if (img[ix - 3] == 'X' && img[ix - 2] == 'N')
+	{
+	    unsigned n = img[ix] ? img[ix] : 256;
+
+	    for (i = 0; i < n && hl >= 0; i++)
+		out[hl--] = img[ix - 1];
+	    ix -= 4;
+	}
+	else
+	    out[hl--] = img[ix--];
+    }
+    if (hl == stop)
+	memcpy(img, out, 0x10000);
+    free(out);
+    return hl == stop;
+}
+
 static void load_dsk(void)
 {
     long filelen;
@@ -1743,7 +1808,8 @@ static void load_dsk(void)
 		    (size_t)(data[64] | data[65] << 8));
 	    if (cpc_db_fits(img)
 		|| ((cpc_unrun(img, data[26] | data[27] << 8)
-		     || cpc_unrun_b000(img, data[26] | data[27] << 8))
+		     || cpc_unrun_b000(img, data[26] | data[27] << 8)
+		     || cpc_unrun_xn(img, data[26] | data[27] << 8))
 		    && cpc_db_fits(img)))
 	    {
 		cpc_take(img);
