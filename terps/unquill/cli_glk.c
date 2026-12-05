@@ -8,7 +8,8 @@
  *   - Char and line input both read one line of stdin, so a script is
  *     always line-oriented: an empty line is a Return keypress, otherwise
  *     the first character is the key. At the end of stdin the program
- *     exits.
+ *     exits, and so it does when a game goes on printing (a megabyte)
+ *     after stdin has ended without asking for input.
  *
  *   - Graphics windows are 512x384 pixels. What is drawn in one is hashed,
  *     and printed as "[pic HASH]" when the window is closed or before the
@@ -124,8 +125,35 @@ void glk_exit(void)
  * "[status] text", when the game sets another window. */
 static int in_grid = 0;
 
-void glk_put_char(unsigned char ch) { putchar(ch); }
-void glk_put_string(char *s) { fputs(s, stdout); }
+/* Some games end in a loop that prints for ever without reading input (The
+ * Snow Queen's endings PAUSE and DESC again and again; on a Spectrum they
+ * run until reset). With no timer here the pauses take no time, so once the
+ * script is used up the loop would only stop at the file-size limit. So when
+ * a megabyte has been printed since the last read, and stdin (a file or a
+ * pipe, not a terminal) has nothing left, the program exits. */
+#define OUTPUT_WITHOUT_READ_LIMIT (1L << 20)
+static long output_since_read = 0;
+
+static void count_output(size_t n)
+{
+    int c;
+
+    output_since_read += (long)n;
+    if (output_since_read < OUTPUT_WITHOUT_READ_LIMIT || isatty(0))
+	return;
+    output_since_read = 0;
+    if ((c = getc(stdin)) != EOF)
+    {
+	ungetc(c, stdin);
+	return;
+    }
+    fputs("\n[the game prints on without reading input; stdin has ended]\n",
+	  stdout);
+    glk_exit();
+}
+
+void glk_put_char(unsigned char ch) { putchar(ch); count_output(1); }
+void glk_put_string(char *s) { fputs(s, stdout); count_output(strlen(s)); }
 void glk_set_style(glui32 styl) { (void)styl; }
 void glk_set_window(winid_t win)
 {
@@ -379,6 +407,7 @@ void glk_request_line_event(winid_t win, char *buf, glui32 maxlen, glui32 initle
 static int read_line(char *buf, size_t cap)
 {
     size_t n;
+    output_since_read = 0;
     if (!fgets(buf, (int)cap, stdin))
 	return 0;
     n = strlen(buf);

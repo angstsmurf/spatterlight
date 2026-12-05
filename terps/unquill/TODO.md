@@ -298,7 +298,7 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1153 rows (1105 win, 48 partial; `make -C test
+`test/walkthroughs.tsv` has 1153 rows (1109 win, 44 partial; `make -C test
 walk`), counting batches b01–b38, and the games with no
 published solution, worked out from their databases or RZX recordings. The
 games with a solution still left, **78**, each with its solution file on disk, are listed in
@@ -490,13 +490,16 @@ Father of Darkness files, whose solution is CASA 854). Still to finish:
       rest of the solution, blank lines for the many key presses, and nine
       WAITs in the gallery so the monster follows to the cliff, where HOWL
       needs it. KILL GUARD itself moves south.
-- [ ] Snow Queen part 2 has only its opening; its part 1 ending loops
-      without reading input, so the script stops before VIGILUM VIGILORUM.
+- [x] Snow Queen: both parts won, ZX and C64. The endings loop (PAUSE 0,
+      DESC) without reading input, so the test CLI now exits after a
+      megabyte printed past the end of stdin. Part 2's solution needed GET
+      RING for the keys, skates before the forked icicle and one W fewer to
+      the stairwell, plus blank lines for its pages.
 - [ ] Time Thief's wedge: two sentence objects inside a "You can see"
       list in the church, lists with no commas ("a locked bureau matches
       stuff": `has_colon`?), and "Score: 237 0/2370".
 - [ ] Suspects: Yukon's ghost message (line 28) has glyphs in place of
-      letters; Snow Queen part 2 asks for PRIMULA three times; Key to Time
+      letters; Key to Time
       Sentient tzx does not load; The Boggit's ending needs part 1 again
       after part 3; Witch Hunt's HELP number prompt.
 

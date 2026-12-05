@@ -270,8 +270,7 @@ climb chair
 get lamp
 n
 n
-# The solution's last command is VIGILUM VIGILORUM. It wins Part I (password
-# PRIMULA, "You have completed Part I", 50%), but the game then repeats the
-# ending forever (process table: PAUSE 0, DESC) and never reads input again,
-# so EOF cannot stop it. It is left out; the script ends in the sleeping hall.
-# vigilum vigilorum
+# VIGILUM VIGILORUM wins Part I (password PRIMULA, 50%). The game then
+# repeats the ending forever (process table: PAUSE 0, DESC) without reading
+# input; the test CLI stops once it has printed a megabyte after stdin ends.
+vigilum vigilorum

@@ -1,8 +1,11 @@
 # The Snow Queen, part 2 (St. Bride's / Mosaic Publishing)
 # From CASA solution 7230 (games/solutions/casa/1309_Snow_Queen_The/Solution_7230_Snow_Queen.txt), walkthrough by Dorothy Millard (C64 version).
 # Part 2 asks for Part I's password; no saved position is needed.
-# Only the start of Part 2 is scripted (time budget ran out).
 primula
+# three pages
+
+
+
 talk to pigeons
 examine ankle
 examine bed
@@ -28,3 +31,272 @@ examine fire
 n
 e
 cut ropes
+w
+s
+s
+w
+examine reindeer
+cut thong
+ride reindeer
+e
+n
+n
+n
+examine pot
+eat stew
+n
+# the flight to Lapland: a page
+
+crawl north
+# the flight to Finland: a page
+
+examine house
+knock on chimney
+n
+give fish
+# her advice and the journey to the black bush: two pages
+
+
+n
+n
+n
+pray
+n
+w
+talk to ice flowers
+e
+e
+e
+look glass
+n
+get gloves
+s
+s
+examine table
+n
+u
+examine bed
+get box
+examine box
+d
+s
+clean boots
+get boots
+wear boots
+n
+w
+w
+s
+s
+wear gloves
+get icicle
+n
+n
+n
+cut rope
+drop icicle
+n
+n
+n
+climb buttress
+get e
+look window
+d
+examine barrel
+push barrel over
+roll barrel
+s
+w
+w
+w
+examine hive
+enter barrel
+examine statue
+twist tail
+e
+stop rolling barrel
+examine hive
+enter hive
+examine pillar
+get pillar
+inventory
+s
+enter barrel
+w
+w
+w
+examine tree
+examine ground
+open fat oblong present
+get book
+examine book
+read book
+w
+w
+examine pit
+d
+get tinderbox
+get file
+file ladder
+drop file
+get ladder
+u
+e
+e
+open long thin present
+get slide rule
+climb tree
+d
+n
+examine crates
+get candle
+s
+e
+e
+e
+e
+e
+e
+e
+drop book
+e
+e
+e
+# the stairwell is north of the dry chamber, two rooms west of Jack Frost
+w
+w
+n
+light candle
+u
+u
+u
+u
+u
+climb ladder
+w
+examine bundle
+untie string
+redescribe
+look picture
+look behind picture
+get cascade
+spin cascade
+
+get cushion
+examine cushion
+get cord
+tie cord
+to hook
+look behind picture
+examine cavity
+get brass key
+w
+d
+enter skylight
+examine embroidery
+get thimble
+examine thimble
+get scissors
+examine scissors
+u
+u
+e
+get cord
+s
+d
+n
+w
+w
+w
+w
+w
+w
+s
+d
+unlock door
+drop brass key
+n
+swim to island
+examine tree
+climb tree
+n
+# the workshop and Santa: two pages
+
+
+kay
+jack frost
+no
+# up the chimney: a page
+
+d
+w
+w
+w
+drop thimble
+examine tower
+get t
+w
+cut cushion
+
+drop scissors
+blow out candle
+get r
+w
+examine roots
+get i
+s
+examine sleigh
+enter sleigh
+get e
+leave sleigh
+e
+n
+w
+w
+w
+examine icicles
+inventory
+unwrap parcel
+get skates
+wear skates
+# the ice floor is too slippery to stand on without skates
+get forked icicle
+w
+remove skates
+drop skates
+w
+w
+examine fountain
+get n
+w
+w
+w
+
+inventory
+e
+e
+e
+s
+u
+examine gate
+unlock gate
+drop filigree key
+n
+e
+north pole
+redescribe
+# the ring has no noun of its own: GET RING
+get ring
+w
+u
+unlock door
+s
+get cord
+e
+d
+d
+s
+w
+n
+unlock door
+n
