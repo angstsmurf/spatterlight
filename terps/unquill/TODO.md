@@ -402,8 +402,8 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1153 rows (1109 win, 44 partial; `make -C test
-walk`), counting batches b01–b38, and the games with no
+`test/walkthroughs.tsv` has 1527 rows (1459 win, 68 partial; `make -C test
+walk`), counting batches b01–b59, and the games with no
 published solution, worked out from their databases or RZX recordings. The
 games with a solution still left, **78**, each with its solution file on disk, are listed in
 `test/walkjobs/remaining.json`,
@@ -550,6 +550,15 @@ the session scratchpad on 2026-12-02. `test/games/` and
       and a second game), Flook (One and Two) and The Boggit side A. Part 1
       of every `.cdt` plays as before; the `sleazecpc` golden gained the
       "part 1 of the 2" line.
+- [x] **A program after the game's lands on its database**: Bored of the
+      Rings side B (Delta 4 and Release 2) goes on with Delta 4's tape
+      magazine Sceptical, whose code loads at 40000 and 49000; CRL's and
+      Silversoft's side B with a QL ROM joke at 55000; Hero Parte 1's tape
+      with the next program of the EPIC 3000 magazine (40000, 49000). Every
+      word went unrecognised. A CODE block of a later program that would
+      overlap the database another program loaded, and holds no database
+      itself, is now held back, and put in place only if its program then
+      loads a database (load.c, `held`). Six rows win.
 - [ ] Not supported: `games/crl/Loads Of Midnight - Side 1.tzx` and
       `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
       large block, so there is no Quill signature to find without running

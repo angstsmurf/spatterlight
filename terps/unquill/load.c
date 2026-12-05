@@ -1058,6 +1058,10 @@ static void load_zx_tape(int tap)
     long want[LOADER_LOADS_MAX]; /* where the loader's LOADs put their blocks */
     int nwant = 0, nloaded = 0;
     size_t dbat = 0, dbend = 0; /* where it put the database */
+    size_t gdbat = 0, gdbend = 0; /* where the last database went */
+    struct { const uchar *at; size_t len; ushort addr; int part; }
+	held[16];              /* blocks kept off another program's database */
+    int nheld = 0;
     size_t dlen;
     uchar *data;
     struct zx_stub stub[ZX_STUBS_MAX];
@@ -1177,13 +1181,45 @@ static void load_zx_tape(int tap)
 			    img[k] = owner[k] = 0;
 		    moved = NULL;
 		}
+
+		/* A program after the game's that is no game itself would
+		 * land on its database: Bored of the Rings' side B goes on
+		 * with Delta 4's tape magazine, whose code sits at 40000, or
+		 * with CRL's QL ROM joke at 55000. Such a block is held back,
+		 * and only put in place if its program then loads a database
+		 * of its own. */
+		if (gdbend && pending_addr < gdbend && pending_addr + n > gdbat
+		    && owner[gdbat] && owner[gdbat] != curpart
+		    && !holds_signature(payload, n))
+		{
+		    if (nheld < 16)
+		    {
+			held[nheld].at = payload;
+			held[nheld].len = n;
+			held[nheld].addr = pending_addr;
+			held[nheld].part = curpart;
+			nheld++;
+		    }
+		    pending_code = pending_basic = 0;
+		    continue;
+		}
+		if (holds_signature(payload, n))
+		{
+		    int h;
+		    for (h = 0; h < nheld; h++)
+			if (held[h].part == curpart)
+			{
+			    memcpy(img + held[h].addr, held[h].at, held[h].len);
+			    memset(owner + held[h].addr, curpart, held[h].len);
+			}
+		}
 		memcpy(img + pending_addr, payload, n);
 		memset(owner + pending_addr, curpart, n);
 		packed = zx_unpack(img, pending_addr, n);
 		if (holds_signature(payload, n))
 		{
-		    dbat = pending_addr;
-		    dbend = pending_addr + n;
+		    gdbat = dbat = pending_addr;
+		    gdbend = dbend = pending_addr + n;
 		}
 
 		/* The loader may move it: Bugsy's .tap loads its code at
