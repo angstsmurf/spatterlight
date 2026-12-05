@@ -18,10 +18,8 @@ drop hammer
 examine wardrobe
 get jacket
 wear jacket
-# STOP: LOOK UNDER BED only redescribes the room here and GET UB40 says "It's not here."
-# (HELP says "Try searching the room."; SEARCH is not a word; no other verb with BED/FLOOR/UNDER/CLOTHING finds it)
-# Without the UB40 the clerk will not let you sign on, so the rest cannot be checked.
-look under bed
+# UNDER BED, with UNDER as the verb: in LOOK UNDER BED the verb is LOOK
+under bed
 get ub40
 east
 east
