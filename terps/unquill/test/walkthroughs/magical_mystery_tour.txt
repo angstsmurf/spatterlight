@@ -72,6 +72,8 @@ e
 n
 board bus
 
+# the Old Man answers once for a point; WAIT clears his flag again before the boxing
+say hello
 wait
 
 

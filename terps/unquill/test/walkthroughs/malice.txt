@@ -105,7 +105,10 @@ get necklace
 n
 e
 cross bridge
-throw football
+# THROW is a word with number 255 here, so THROW FOOTBALL runs the
+# _ FOOT entry, which has no PLUS 30 5; the FOOT _ entry gives the points.
+destroy bridge
+football
 e
 e
 e
@@ -132,8 +135,7 @@ e
 chan
 n
 e
-# waiting for the moon
-wait
+# waiting for the moon (10% a turn; 15 looks with the fixed RNG)
 look
 look
 look
@@ -141,7 +143,13 @@ look
 look
 look
 look
-wait
+look
+look
+look
+look
+look
+look
+look
 look
 catch moonbeam
 casket

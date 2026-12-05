@@ -111,6 +111,9 @@ up skin
 s
 w
 w
+# SAY WITCH is worth 1 point (SAY WITC, flag 19); its message waits for a key
+say witch
+
 give feather
 sw
 get torch
@@ -135,6 +138,8 @@ e
 e
 e
 n
+# one turn here so that the wind on the hill (10% a turn) leaves the torch alight
+look
 up
 e
 e

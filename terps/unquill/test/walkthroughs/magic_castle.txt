@@ -1,5 +1,8 @@
 # Magic Castle (Gilsoft, Graeme Yeandle). CASA 342, Solution_474_Magic_Castle.txt
 # by Zeljko Juric, solution I.
+# Cut to exactly 75 turns (the end gives 20 instead of 10 when flag 31 is 75):
+# no examining, USE KEY/SCREWDRIVER/AXE directly, mittens dropped for the
+# suitcase instead of removed and worn again.
 # four key presses for the title pages
 
 
@@ -15,7 +18,6 @@ get battery
 down
 east
 get torch
-switch on torch
 use battery
 switch on torch
 west
@@ -39,11 +41,8 @@ east
 east
 sharpen axe
 north
-examine suitcase
-remove mittens
-unlock suitcase
-with key
-wear mittens
+drop mittens
+use key
 get crucifix
 south
 west
@@ -56,17 +55,12 @@ south
 south
 down
 south
-examine coffin
-unscrew screws
-with screwdriver
-read paper
+use screwdriver
 get ring
 wear ring
 north
 get can
-examine door
-break door
-with axe
+use axe
 east
 drop axe
 drop screwdriver
@@ -74,7 +68,6 @@ east
 up
 swim
 east
-examine door
 oil hinges
 south
 up
@@ -90,3 +83,4 @@ west
 north
 west
 north
+

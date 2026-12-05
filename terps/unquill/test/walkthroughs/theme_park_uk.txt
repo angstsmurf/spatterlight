@@ -257,6 +257,8 @@ n
 n
 # EXAMINE VOLCANO (not DOOR) shows the stone door
 examine volcano
+# EXAMINE DOOR then sets the flag that makes BLOW HORN score its 5 points
+examine door
 get horn
 blow horn
 
@@ -396,8 +398,8 @@ d
 get spade
 dig
 examine chest
-get rock
-hit padlock with rock
+# the spade, not the rock, scores 5 for the padlock
+hit padlock with spade
 examine chest
 get fiddle
 examine fiddle

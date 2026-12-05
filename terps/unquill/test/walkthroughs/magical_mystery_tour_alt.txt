@@ -28,9 +28,10 @@ examine toad
 examine lilypad
 get gem
 examine gem
-kiss toad
+# DIG MUD scores 2 only at the pond with the toad, so before the kiss
 dig mud
 get pouch
+kiss toad
 open pouch
 # key press
 

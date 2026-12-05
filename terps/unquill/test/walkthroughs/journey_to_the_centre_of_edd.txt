@@ -44,7 +44,6 @@ unlock door
 drop big
 down
 get wine
-drink wine
 up
 east
 get torch
@@ -57,6 +56,9 @@ west
 north
 north
 say help
+# the wine is drunk after SAY HELP: on the C64 the samaritan gives 8 points
+# only if the wine flag is still 0 (6 after drinking); the thirst allows it
+drink wine
 get note
 south
 south
@@ -177,7 +179,9 @@ north
 east
 east
 east
-get condenser
+# PAY with the bank's 100 pounds instead of GET: the condenser is the same,
+# and paying scores 10
+pay condenser
 west
 west
 west

@@ -188,8 +188,9 @@ west
 north
 open locker
 use axe
-# Added: hands are full here; the axe is no longer needed.
-drop axe
+# Added: hands are full here. Eating the fruit makes room; dropping the axe
+# would take back its 3 points (DROP AXE: MINUS 30 3).
+eat fruit
 get sail
 go onboard
 # Added: the solution stops on board; CAST OFF with the sail sails home.

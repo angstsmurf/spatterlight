@@ -10,6 +10,31 @@ up
 north
 look under bed
 eat cheese
+# Departure: the shed comes first. CLIMB WINDOW (U GLAS) does LET 30 5,
+# setting the score to 5 rather than adding to it, so it is climbed while
+# the score is still the 5 from EAT CHEESE (itself a LET 30 5).
+south
+down
+north
+get rock
+north
+north
+sw
+west
+west
+throw rock
+climb window
+examine workbench
+get hammer
+climb window
+east
+east
+south
+drop hammer
+east
+south
+up
+north
 open wardrobe
 examine wardrobe
 south
@@ -80,22 +105,6 @@ south
 drop bar
 drop paddle
 drop ticket
-east
-get rock
-north
-north
-sw
-west
-west
-throw rock
-climb window
-examine workbench
-get hammer
-climb window
-east
-east
-south
-drop hammer
 east
 north
 east

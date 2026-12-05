@@ -17,7 +17,8 @@ south
 examine well
 examine bucket
 get fags
-get handle
+# TURN HANDLE breaks it off as GET HANDLE does, but only TURN HAND gives 2 points
+turn handle
 examine handle
 south
 west

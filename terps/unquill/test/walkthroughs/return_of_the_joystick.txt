@@ -66,6 +66,18 @@ wait
 quit
 load chublock
 
+# In Chublock Holmes, walk to Basil's house: EXAMINE GUN gives 5 points once
+# the game has been entered (flag 28 = 255).
+w
+d
+s
+call
+n
+train
+s
+s
+e
+examine gun
 quit
 load snowbol
 
@@ -129,6 +141,8 @@ in
 drop sword
 get can
 examine can
+# One turn here keeps the random penguin (DAM HIT, flag 17 = 6) away on arrival.
+look
 say delta 4
 out
 e
