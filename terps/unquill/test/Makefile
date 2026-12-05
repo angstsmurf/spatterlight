@@ -42,7 +42,7 @@ CPPFLAGS += $(INC) -DSPATTERLIGHT -MMD -MP
 
 SRC := ../unquill.c ../load.c ../c64find.c ../screen.c ../font.c ../glyphs.c ../output.c \
 	../input.c ../playgame.c ../condact.c ../text.c ../globals.c ../illustrator.c \
-	../vises.c ../gamefix.c ../parts.c
+	../vises.c ../gamefix.c ../parts.c ../wedge.c
 LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
 	$(TERPS)/common_zxscreen/zx_title.c $(TERPS)/common_utils/randomness.c \
 	$(TERPS)/common_utils/dsk_image.c \

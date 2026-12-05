@@ -71,6 +71,13 @@ void pic_relayout(void);		/* illustrator.c */
 int  picture_render(uchar loc, uchar *scr);	/* illustrator.c */
 void unquill_load(void);			/* unquill.c */
 void fix_known_games(ushort zxptr);	/* gamefix.c */
+void wedge_reset(void);
+void wedge_file(const char *name, int part, const uchar *prg, long len);
+int wedge_loaded(void);		/* wedge.c: Time Thief's text wedge */
+int wedge_note(void);
+int wedge_room(void);
+void wedge_objects(void);
+int wedge_inventory(void);
 int part_save(const uchar *buf, unsigned len);	/* parts.c */
 int part_load(uchar *buf, unsigned len, char *from, size_t cap);
 int part_kept(void);

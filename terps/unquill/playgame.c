@@ -515,6 +515,8 @@ static int is_dark(void)
  * redraws the whole picture and replays its reveal. */
 static void describe_location(void)
 {
+    if (wedge_note())	/* Time Thief's, as DESC does it */
+	return;
     if (!is_dark())
 	draw_location_graphic(CURLOC);
 
@@ -526,9 +528,13 @@ static void describe_location(void)
     }
     else
     {
-	oneitem(loctab, CURLOC);
-	opch32('\n');
-	listat(CURLOC);
+	if (!wedge_room())
+	{
+	    oneitem(loctab, CURLOC);
+	    opch32('\n');
+	}
+	if (!wedge_loaded())	/* the wedge's come after the process table */
+	    listat(CURLOC);
 	put_ch('\n');
     }
     status_end();
@@ -695,6 +701,7 @@ void playgame(void)
 	}
 	if (r == 3)		/* END */
 	    return;
+	wedge_objects();
 
 	tick_flags_each_turn();
 

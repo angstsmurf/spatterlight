@@ -217,6 +217,11 @@ uchar runact(ushort ccond,uchar noun)
 	switch(act)
 	{
 	case ACT_INVEN:
+	    if (wedge_inventory())	/* Time Thief's, in a list */
+	    {
+		cdone=1;
+		break;
+	    }
 	    nout=0;
 	    opch32('\n');
 	    sysmess(9);
@@ -245,7 +250,8 @@ uchar runact(ushort ccond,uchar noun)
 	    cdone=1;
 	    break;
 	case ACT_DESC:
-	    cdone=2;
+	    if (!wedge_note())	/* Time Thief's: a text, and go on */
+		cdone=2;
 	    break;
 	case ACT_QUIT:
 	    sysmess(12);
@@ -427,6 +433,11 @@ uchar runact(ushort ccond,uchar noun)
 	    CURLOC=zmem(++ccond);
 	    break;
 	case ACT_MESSAGE:
+	    if (wedge_note())
+	    {
+		ccond++;
+		break;
+	    }
 	    message(zmem(++ccond));
 	    opch32('\n');
 	    break;

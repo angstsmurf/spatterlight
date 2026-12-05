@@ -453,6 +453,7 @@ static void reload_database(void)
     memset(zxmemory, 0, sizeof zxmemory);
     ramsaved = 0;		/* a RAMSAVE was the old part's */
     vises_reset();
+    wedge_reset();
     glyphs_forget();
     load_database();
     show_zx_loadscreen();

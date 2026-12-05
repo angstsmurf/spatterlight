@@ -370,6 +370,24 @@ static void load_d64(void)
 	free(prg);
     }
     parts_end(&parts, "disk");
+    for (i = 0; parts.found && i < count; i++)
+    {
+	/* Time Thief's text wedge: its files for the part (wedge.c) */
+	size_t len;
+	int type;
+	uchar *prg;
+	char name[32];
+
+	snprintf(name, sizeof name, "%s", names[i]);
+	petscii_name(name);
+	if (strncmp(name, "TEXT.", 5) && strncmp(name, "DATA.", 5)
+	    && strncmp(name, "POINTERS.", 9))
+	    continue;
+	prg = di_read_file_number(di, i, &len, &type);
+	if (type == 2)
+	    wedge_file(name, tape_part, prg, (long)len);
+	free(prg);
+    }
     if (parts.found)
     {
 	petscii_name(names[taken]);

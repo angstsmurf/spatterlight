@@ -450,6 +450,17 @@ the session scratchpad on 2026-12-02. `test/games/` and
       `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
       large block, so there is no Quill signature to find without running
       the loader. The `Alternate.tzx` and `LOADSMI*.Z80` releases load.
+- [x] **Time Thief's text wedge** (C64, `TIMETHIE.D64`, b38): its
+      databases hold only room names and a placeholder message 0. The prose
+      is in TEXT.n, DATA.n and POINTERS.n on the disk, which a machine code
+      wedge (ADVWEDGE.n) prints in place of DESC, MESSAGE, movement and
+      the object lists. `wedge.c` loads those files and does the same; both
+      parts now play. The b38 scripts `time_thief.1`/`.2` were written
+      against the broken output and need doing again.
+- [ ] `oneitem()` sets `xpos` to 0, so a system message that starts with a
+      space loses it after an object: "a Hank Wangford sweatshirt(worn)"
+      (Spectrum, 24 times in `out/walk`). Check sysmess 10's bytes in a
+      Spectrum database before changing it: the goldens would change.
 
 Stopped on 2026-12-03 at the weekly limit:
 - [ ] The unfinished games of b27 and b28 are in `test/walkjobs/b27r.json`
