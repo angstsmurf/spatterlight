@@ -1,0 +1,167 @@
+# Videoworld (WOW Software, GONSOFT 1987), CPC, part 1. No published solution; route derived from the database. Empty lines are key presses.
+
+get video
+get bust
+ex
+comp
+vault horse
+vault horse
+peri
+join game
+get ball
+climb pole
+
+get pole
+get board
+comp
+gard
+get sweep
+
+get sweep
+drop pole
+en
+insert hand
+sweep chimney
+
+
+insert video
+
+bbc1
+get book
+ex
+comp
+en
+insert coin
+lift bed
+insert book
+get pot
+i
+wait
+wait
+move picture
+get knife
+wait
+move juke
+cover hole
+en
+move bed
+
+cover plastic
+bob down
+move picture
+cover puddle
+
+wait
+wait
+wait
+wait
+wait
+bob down
+move picture
+get pot
+ex
+ex
+gard
+en
+bbc2
+get book
+ex
+comp
+en
+en
+insert book
+ex
+ex
+gard
+en
+itv1
+get book
+ex
+comp
+en
+
+en
+en
+give book
+wait
+wait
+cut lime
+get map
+open map
+ex
+ex
+get shirts
+ex
+give annual
+wear crash
+gard
+approach
+kill triffid
+
+
+comp
+peri
+en
+get sheep
+ex
+comp
+gard
+en
+pull curtains
+ex
+sing
+en
+pull curtains
+ex
+comp
+
+
+en
+ex
+en
+ex
+en
+ex
+en
+ex
+en
+ex
+en
+ex
+en
+en
+lift horse
+
+anne
+give money
+
+
+
+
+wash shirts
+hut
+lower horse
+ex
+ex
+gard
+en
+pull curtains
+dry shirts
+pull curtains
+ex
+comp
+en
+
+p
+wear po
+get notice
+drop notice
+d
+
+tunnel
+cover track
+room
+sign in
+
+
+

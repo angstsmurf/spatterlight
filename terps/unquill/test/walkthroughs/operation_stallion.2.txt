@@ -1,0 +1,173 @@
+# Operation Stallion, part 2 (no published solution; route derived by playing).
+# PARTIAL: runs out of time (CJ's device) on the west wing landing (room 58),
+# after the lift, carrying everything for the finale. Still to do: shoot guard,
+# e, lock door, w, n, n, e (office, bookcase), e, press button, s, shoot kwok,
+# get all, press button, place plastic, set detonator, n, s, crawl east, u.
+# The route is too slow for the clock; turns must be trimmed.
+# First 3 lines: key presses after the load; then the security code (both words).
+k
+k
+k
+0060 f060
+k
+attach silencer
+n
+e
+e
+n
+n
+run west
+throw rope
+climb rope
+drop plastic
+drop recorder
+get rope
+careful crawl
+k
+get plastic
+get recorder
+se
+n
+nw
+sw
+sw
+file padlock
+drop file
+on flashlight
+d
+d
+turn pencil
+get lead
+drop pencil
+w
+w
+get skel
+get lead
+get flashlight
+unlock door
+e
+insert lead
+get pellets
+w
+drop skel
+get ko
+get rope
+get drill
+get camera
+i
+w
+s
+s
+e
+s
+roll canister
+hold hand
+s
+change uniform
+tie guard
+get dice
+drill dice
+weigh dice
+drop drill
+get bracelet
+i
+drag guard
+w
+n
+w
+get bug
+w
+s
+e
+e
+e
+n
+drop flashlight
+drop dice
+drop bracelet
+e
+e
+e
+get times
+n
+e
+e
+get syrup
+w
+w
+s
+w
+w
+w
+s
+use camera
+get photo
+n
+w
+w
+s
+w
+get ladder
+e
+n
+drop ladder
+climb ladder
+apply syrup
+stick times
+open window
+e
+e
+n
+e
+get glue
+glue photo
+hide curtain
+bug phone
+w
+s
+w
+w
+d
+drop camera
+e
+e
+get flashlight
+get dice
+get bracelet
+e
+s
+play dice
+get change
+insert coin
+3
+get coke
+bracelet coke
+wear bracelet
+drop dice
+n
+n
+n
+w
+w
+w
+on recorder
+listen recorder
+play recorder
+eject cassette
+get cassette
+get magnum
+get plastic
+get detonator
+i
+w
+e
+e
+n
+s
+w
+press button
+0170
+enter lift
+press button
+e
+e

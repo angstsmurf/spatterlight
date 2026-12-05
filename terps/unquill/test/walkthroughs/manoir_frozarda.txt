@@ -1,0 +1,163 @@
+# Le Manoir du Comte Frozarda (MBC Informatique 1988), CPC disk, French.
+# No published solution: route derived from the game's database (b53).
+# Doors opened with a key succeed only by chance, so each 'ouvre porte' after 'pose verte' is doubled.
+# After NOVA the fiancee's body must be carried back to the forest in time; the win comes on reaching the golden gate.
+n
+e
+examine mur
+prends ail
+o
+n
+prends boite
+n
+entre cabane
+frotte allumette
+prends passe
+pose boite
+sort cabane
+o
+n
+e
+n
+n
+examine manteau
+prends bronze
+o
+examine jeu
+ouvre reine
+prends petite
+n
+e
+ouvre porte
+s
+ouvre porte
+entre bureau
+prends rouge
+o
+n
+h
+ouvre porte
+ouvre porte
+e
+ouvre armoire
+prends verte
+o
+n
+ouvre porte
+ouvre porte
+s
+h
+ouvre porte
+ouvre porte
+n
+ouvre porte
+ouvre porte
+e
+prends bougie
+ouvre armoire
+examine armoire
+enleve double
+o
+n
+ouvre porte
+ouvre porte
+ouvre porte
+e
+donne ail
+prends or
+o
+o
+deplace glace
+prends blanche
+pose bronze
+pose verte
+prends blanche
+e
+s
+e
+s
+h
+ouvre porte
+ouvre porte
+n
+pose rouge
+ouvre porte
+ouvre porte
+o
+appuie sein
+ouvre porte
+ouvre porte
+o
+deplace bras
+pousse bouton
+ouvre porte
+ouvre porte
+s
+b
+prends noire
+h
+n
+n
+ouvre porte
+ouvre porte
+e
+ouvre porte
+ouvre porte
+e
+pose crucifix
+prends crucifix
+ouvre cerceuil
+nova
+pose blanche
+pose or
+o
+o
+s
+e
+e
+s
+b
+n
+o
+s
+b
+n
+e
+prends cadavre
+o
+s
+b
+n
+ouvre trappe
+b
+allume bougie
+enleve cageots
+bouge armoire
+e
+leve grille
+n
+n
+n
+ouvre porte
+n
+examine autel
+ouvre petite
+ouvre porte
+o
+pose crucifix
+prends marron
+e
+n
+n
+e
+tourne oreille
+e
+ouvre porte
+h
+pose cadavre
+prends levier
+prends cadavre
+utilise levier
+s
+e
+s

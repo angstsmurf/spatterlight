@@ -1,0 +1,89 @@
+# Marmelade (Stephane Merlo, MBC Informatique 1987), CPC disk, French.
+# No published solution: route derived from the game's database (b53).
+# The bomb goes off after 135 turns; this route takes about 85.
+# key for the title page
+x
+sud
+pousse tapis
+prends epingle
+porte epingle
+ouvre robinet
+examine miroir
+nord
+est
+est
+pousse cadavre
+prends carnet
+lis carnet
+pose carnet
+ouest
+sud
+sud
+ouest
+ouest
+pousse couvercle
+prends fleche
+nord
+ouest
+prends piece
+examine serie
+compose 3734446
+est
+sud
+est
+sud
+examine poubelle
+examine tas
+prends magnetophone
+prends pistolet
+porte pistolet
+nord
+est
+est
+donne 10f
+prends badge
+est
+dis woopy
+nord
+tire fleche
+ouvre serrure
+bas
+# key
+x
+devisse ampoule
+prends or
+haut
+sud
+ouest
+ouest
+ouest
+ouest
+sud
+achete cassette
+prends cassette
+nord
+est
+echange cassette
+prends dictaphone
+met audio
+est
+est
+est
+est
+dis cu99
+sud
+code 603
+appuie disjoncteur
+nord
+ouest
+sud
+saute grille
+pousse champignon
+tire champignon
+entre arbre
+# key
+x
+ouest
+mbcp 1532
+# key
+x

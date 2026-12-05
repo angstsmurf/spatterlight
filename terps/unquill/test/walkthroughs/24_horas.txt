@@ -1,0 +1,75 @@
+# 24 Horas (Nuno Miguel Leitao, Clube Nacional de Aventura). No published solution; route derived from the game's text.
+# 'k' lines are key presses. Don't examine the picture (quadro) in the hotel room: grenade. Avoid the boss's office (15): he takes the Magnum.
+# The loaded Magnum scares off the gang in the park (23). Rooms 15-22 print garbled descriptions (damaged text in the file).
+k
+k
+examina armario
+apanha calcas
+veste calcas
+apanha camisa
+veste camisa
+apanha casaco
+veste casaco
+apanha municoes
+carrega magnum
+i
+e
+apanha faca
+o
+n
+o
+so
+entra
+carrega botao
+sai
+se
+ne
+s
+entra carro
+liga carro
+guia esquadra
+k
+sai carro
+e
+ne
+n
+e
+n
+e
+se
+k
+so
+s
+o
+s
+o
+entra
+sidewarp
+k
+ne
+no
+examina pacotes
+e
+e
+e
+e
+examina ficheiros
+k
+k
+examina mesa
+k
+apanha magnum
+apanha distintivo
+apanha chaves
+apanha faca
+so
+mata guarda
+s
+entra
+mata chefe
+k
+corta cordas
+k
+k
+k
+k

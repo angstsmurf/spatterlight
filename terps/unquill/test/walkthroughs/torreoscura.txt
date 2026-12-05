@@ -1,0 +1,79 @@
+# Torreoscura (Commodore Plus / ESP Soft, 2020; CPC version by MiguelSky)
+# No published solution: route derived from the game's database.
+# The disk holds the second part only; it asks for the cat's name from part 1.
+# two title pages, each waits for a key
+
+
+edna
+
+# the medicine is no use and the carrying limit is three
+deja medicamento
+coge machete
+oeste
+# a platform hides in the pines; shake the branch to drop a pen
+examina pinos
+sube
+
+mueve rama
+baja
+
+examina suelo
+coge pluma
+coge plataforma
+norte
+# a broken flowerpot shows the roots; the cross is inside them
+coge maceta
+examina suelo
+corta raices
+deja machete
+coge cruz
+este
+sur
+tira puerta
+
+habla karla
+dar cruz
+norte
+usa plataforma
+coge tintero
+deja tintero
+deja pluma
+sur
+sur
+este
+coge pala
+coge cubo
+sur
+norte
+
+# the dark grotto: all east, all south... the key lies at the crossing
+este
+este
+este
+este
+cava
+cava
+examina suelo
+coge llave
+norte
+norte
+
+sur
+# the lock is on top of the column
+sube
+usa llave
+baja
+deja pala
+deja cubo
+deja anilla
+coge pergamino
+norte
+
+norte
+coge pluma
+coge tintero
+firma pergamino
+norte
+
+usa pergamino
+

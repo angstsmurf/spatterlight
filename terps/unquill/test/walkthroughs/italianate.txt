@@ -1,0 +1,114 @@
+# Italianate (Andy McDermott, 2022). No published solution; route derived from the game's own text and by playing.
+# 'k' lines are key presses (Press any key). No score; the ending says the adventure is completed.
+# The candle must be dropped before cutting the bell rope; jump at once after climbing down the well.
+k
+k
+get phone
+w
+n
+w
+e
+e
+w
+s
+s
+n
+w
+n
+se
+w
+examine boxes
+get ring
+e
+s
+s
+w
+s
+get candle
+s
+examine altar
+pull lever
+pull lever
+push lever
+push lever
+get cross
+n
+n
+n
+examine well
+use cross
+get shard
+n
+n
+sw
+examine house
+use ring
+u
+e
+get bottle
+w
+u
+get blanket
+d
+d
+s
+s
+e
+s
+s
+e
+drop candle
+u
+u
+use blanket
+use shard
+d
+d
+get rope
+w
+n
+n
+n
+use rope
+d
+jump
+k
+u
+e
+examine counter
+read note
+w
+d
+s
+type 6710
+w
+w
+w
+examine cars
+examine chest
+get keys
+examine door
+w
+w
+w
+kill man
+examine man
+get robe
+wear robe
+get mask
+wear mask
+w
+w
+n
+k
+k
+throw bottle
+k
+e
+e
+e
+e
+enter car
+drive car
+kill man
+k

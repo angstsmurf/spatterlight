@@ -1,0 +1,103 @@
+# Herrgarden (Clas Kristiansson, X-Cellent Software), Spectrum Quill, Swedish.
+# No published solution; route derived from the game's database and by play.
+# Ankh from the chapel crucifix, broom, tinderbox, fused powder barrel blown
+# up in the cellar, then holy water thrown at the Devil below.
+
+
+nv
+n
+in
+n
+vrid korset
+be
+s
+ut
+so
+s
+so
+o
+o
+n
+upp
+ta rep
+ned
+s
+upp
+ta facklan
+ned
+v
+v
+nv
+n
+knyt rep
+ned
+ta nyckel
+upp
+so
+oppna dorren
+in
+slapp nyckel
+upp
+v
+n
+ta vas
+ta ris
+s
+s
+o
+ta stubintrad
+v
+n
+o
+ned
+ta stang
+gor kvast
+o
+undersok bordet
+knuffa elddon
+ta elddon
+v
+n
+sopa golvet
+oppna luckan
+s
+v
+n
+n
+o
+o
+in
+ta tunnan
+ut
+v
+v
+s
+s
+v
+nv
+n
+in
+fyll vas
+ut
+so
+so
+in
+n
+tand facklan
+ned
+fast stubintrad
+o
+slapp tunnan
+tand stubintrad
+v
+r
+r
+r
+r
+r
+r
+o
+ned
+
+kasta vattnet
+

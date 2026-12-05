@@ -1,0 +1,49 @@
+# Mansion Kali, part 1 (Bieno, Commodore Plus 2012; CPC conversion by
+# MiguelSky). Spanish. No published solution: route derived from the
+# game's own database. Any word at the start runs the introduction,
+# which waits for five key presses.
+n
+ 
+ 
+ 
+ 
+ 
+# light the candlestick with the match: the armour appears in the cave
+enciende candelabro
+ 
+sur
+baja
+coge armadura
+vestir armadura
+ 
+sube
+norte
+norte
+# the herbs cure the poison once it starts to work (after turn 7)
+coge brebaje
+bebe brebaje
+este
+norte
+norte
+coge palo
+sur
+sur
+oeste
+oeste
+norte
+norte
+este
+inserta palo
+ 
+empuja palanca
+ 
+oeste
+sur
+sur
+este
+este
+norte
+norte
+sube
+coge libro
+ 

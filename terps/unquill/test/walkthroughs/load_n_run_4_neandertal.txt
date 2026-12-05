@@ -1,0 +1,88 @@
+# Neandertal (Miquel Pontes, 1986), from the Spanish CPC compilation Load 'n' Run 4, side A.
+# No published solution: route derived from the game's database (b53).
+# The first line is the key for the title/vocabulary page.
+# key
+x
+sur
+coge raton
+norte
+este
+sur
+este
+sur
+sur
+examina
+sur
+abajo
+coge rubi
+arriba
+sur
+oeste
+oeste
+deja raton
+oeste
+oeste
+norte
+coge collar
+sur
+este
+sur
+konga
+# key
+x
+este
+dar rubi
+oeste
+oeste
+dar collar
+este
+sur
+oeste
+llena olla
+este
+sur
+este
+bebe
+sur
+sur
+bebe
+este
+este
+sur
+este
+coge cuerda
+oeste
+sur
+sur
+oeste
+sur
+coge palo
+norte
+haz antorcha
+este
+sur
+sur
+arriba
+este
+este
+coge varillas
+frota varillas
+oeste
+sur
+este
+sur
+coge diamantes
+norte
+oeste
+sur
+este
+sur
+sur
+arriba
+sur
+abajo
+norte
+este
+sur
+oeste
+deja diamantes

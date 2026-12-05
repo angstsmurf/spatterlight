@@ -1,0 +1,317 @@
+# The House (C64, GB64 22874)
+# No published solution: route derived from the game's database.
+# Six valuables go on the trophy-room table (dagger 1, scroll 2, book 3,
+# goblet 4, ring 5, candlestick 6), then back to the front porch.
+# Taking the cloth in the trophy room (R UNDER) sets the flag that stops
+# the "house is not secured" alarm, so later doors may stay open.
+# key press
+
+# key press
+
+# the keys unlock the front door; lock it from inside before the alarm
+open door
+en
+lock door
+x door
+wear smock
+n
+feel under
+n
+n
+w
+x table
+x dial
+# unplug before POWER ON or the plug welds to the socket
+unplug radio
+get radio
+e
+n
+w
+n
+x scullery
+e
+e
+r under
+x sink
+x table
+x soup
+get bottle
+get knife
+s
+w
+s
+w
+s
+feel mantelpiece
+on crack
+press button
+# key press
+
+get bellows
+switch on
+en
+get crowbar
+e
+e
+n
+n
+# 15 is the magic number; the radio dial (X DIAL) enables the door
+dial 1215
+# key press
+
+n
+w
+squeeze bellows
+get screwdriver
+e
+e
+r under
+read message
+# key press
+
+w
+s
+s
+s
+w
+w
+le
+n
+remove plug
+fluid on cloth
+clean plug
+fluid on cloth
+drop radio
+drop bellows
+drop letter
+e
+s
+e
+clean mould
+x mould
+w
+s
+s
+w
+# pushes the paper into the cupboard
+screwdriver keyhole
+unlock door
+en
+x junk
+get paper
+unroll paper
+x scroll
+get hammer
+get chisel
+le
+plug cleaner
+get cleaner
+e
+n
+n
+n
+n
+w
+n
+power on
+s
+e
+s
+e
+plug cleaner
+use cleaner
+empty bag
+unplug cleaner
+get cleaner
+w
+s
+s
+u
+s
+e
+plug cleaner
+use cleaner
+lift floor
+# the strong-box grid code
+type 4975
+x box
+unplug cleaner
+w
+w
+x wall
+# TARANTULA letter numbers added up
+type 103
+get palette
+mix paint
+e
+n
+n
+e
+# lying on the guest bed reveals the bag of gold
+lay down
+x bed
+drop knife
+drop bottle
+drop cloth
+drop screwdriver
+w
+s
+d
+n
+n
+n
+n
+unlock door
+open door
+le
+x patio
+get slab
+open gate
+prop gate
+# key press
+
+n
+w
+give bag
+# key press
+
+en
+get spade
+le
+e
+e
+e
+s
+n
+ne
+e
+dig
+get candlestick
+drop spade
+w
+w
+w
+s
+en
+s
+s
+s
+s
+u
+u
+comp painting
+get painting
+d
+d
+n
+n
+w
+hang painting
+e
+s
+s
+s
+unlock door
+open door
+le
+d
+e
+n
+en
+row e
+# key press
+
+le
+e
+en
+feel presence
+# key press
+
+get spear
+le
+w
+en
+row w
+# key press
+
+le
+w
+w
+# hammer and chisel from the junk
+chip concrete
+# key press
+
+drop hammer
+drop chisel
+en
+s
+lift lid
+# key press
+
+en
+roll west
+# key press
+
+u
+get statue
+on bed
+roll east
+# key press
+
+le
+n
+u
+slide bolt
+w
+u
+w
+s
+w
+en
+aim spear
+# key press
+
+e
+s
+s
+u
+n
+give statue
+# key press
+
+w
+get goblet
+e
+s
+d
+n
+n
+w
+s
+en
+e
+e
+n
+n
+n
+e
+dagger 1
+scroll 2
+book 3
+goblet 4
+ring 5
+candlestick 6
+score
+w
+s
+s
+s
+w
+w
+le
+n
+e
+s
+s
+s
+le

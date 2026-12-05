@@ -1,0 +1,200 @@
+# Olga 1 (German, ZX Spectrum). No published solution: route derived from the game's database.
+# Garden -> Helmstedt train -> balloon via Braunschweig, Kassel (safe 8126), Bielefeld, Koeln,
+# Aachen (photos), Bruessel (Pekinese fills passports), Duesseldorf (roubles), Lille (pony signs) -> England.
+# two keys: loading screen, title
+
+
+w
+nimm seil
+o
+o
+oben
+auf kaspar
+zieh brett
+oben
+n
+w
+n
+o
+oben
+n
+nimm pistole
+s
+w
+oeffne schublade
+betrachte schublade
+oeffne boden
+nimm dietrich
+oeffne kaestchen
+nimm kdollar
+o
+unten
+w
+s
+s
+putz
+nimm schluessel
+fuell pistole
+n
+w
+s
+kaspar grab
+oeffne kiste
+nimm hdollar
+verl schluessel
+verl dietrich
+n
+n
+nimm stein
+w
+n
+nimm kissen
+s
+o
+s
+o
+o
+o
+o
+n
+gib hdollar
+n
+w
+verk
+quiek
+in koffer
+# key after the suitcase
+
+n
+n
+w
+durchsuche handtasche
+nimm muenze
+o
+o
+o
+kaspar lies
+14
+wirf seil
+oben
+schiess
+oben
+wink
+land
+verl pistole
+o
+o
+s
+auf bank
+nimm mark
+n
+w
+w
+rufe thursday
+1000
+land
+s
+w
+w
+quiek
+durch fenster
+oben
+n
+ja
+8126
+nimm paesse
+s
+unten
+durch fenster
+o
+o
+n
+rufe thursday
+500
+land
+w
+n
+n
+gib mark
+doll
+s
+s
+o
+rufe thursday
+1000
+500
+land
+o
+s
+wirf stein
+o
+s
+durchsuche schublade
+nimm stempel
+n
+w
+n
+w
+rufe thursday
+250
+land
+s
+s
+verk
+kaspar miau
+s
+unten
+verl kissen
+auf kissen
+blas kissen
+steck muenze
+drueck knopf
+nimm fotos
+oben
+n
+n
+n
+rufe thursday
+250
+land
+w
+n
+w
+s
+klopf
+kaspar bell
+gib dollar
+n
+o
+s
+o
+rufe thursday
+1000
+500
+1000
+land
+w
+s
+o
+gib mark
+rubel
+w
+n
+o
+rufe thursday
+500
+250
+250
+500
+land
+s
+klopf
+kaspar wieh
+gib rubel
+n
+rufe thursday
+500
+# keys: customs, England, congratulations
+
+
+

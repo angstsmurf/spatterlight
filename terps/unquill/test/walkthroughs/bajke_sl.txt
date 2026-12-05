@@ -1,0 +1,340 @@
+# Bajke (Slovene release, Bajke_Sl.tzx), ZXDB 5987. No published solution: route derived from the game's own text.
+# The Croatian route (bajke.txt) in Slovene words; this release carries only 5 objects (the Croatian 10),
+# so things are dropped and fetched again (metla at the mountain path, the bucket and the brandy at the inn).
+# First line: a key press for the introduction.
+j
+jz
+noter
+dela
+dela
+dela
+dela
+ven
+sv
+s
+sz
+j
+jv
+j
+jv
+vzem skar
+odre brad
+s
+s
+z
+v
+j
+sz
+vzem metl
+j
+j
+sv
+j
+zaja metl
+v
+j
+razj metl
+z
+jv
+daj odre
+daj skor
+j
+zaja metl
+v
+razj metl
+spus metl
+s
+sz
+s
+jz
+s
+noter
+vzem cuta
+ukra zida
+spus skar
+spus rdec
+ven
+jz
+z
+vzem vrc
+s
+sv
+jv
+vzem vedr
+p zep
+v
+jv
+jv
+v
+j
+v
+vzem kres
+z
+sv
+s
+s
+kolo
+spus cuta
+vzem drag
+jz
+sv
+vzem cuta
+jz
+j
+z
+z
+s
+jz
+j
+s
+s
+i
+caka
+zaku ogen
+s
+spus cuta
+vzem cuta
+zaje poln
+z
+j
+zaje pold
+s
+ugas ogen
+jz
+jv
+jv
+v
+j
+sv
+j
+daj pold
+daj kres
+daj prap
+daj cuta
+vzem metl
+zaja metl
+v
+j
+razj metl
+poli copr
+nalo copr
+zaja metl
+v
+razj metl
+s
+s
+daj copr
+i
+j
+j
+vzem pold
+vzem kres
+vzem cuta
+s
+sz
+jv
+j
+daj zele
+daj pold
+daj kres
+daj metl
+daj cuta
+j
+snem vlah
+nalo vlah
+jv
+vzem kres
+j
+sz
+jv
+sz
+s
+sv
+v
+sakr furb
+daj vlah
+vzem mrtv
+slec sukn
+oble mrtv
+spus sukn
+jz
+sz
+z
+j
+z
+j
+j
+jv
+jz
+jv
+vzem pold
+vzem cuta
+j
+sz
+jv
+sz
+s
+sv
+vzem ajdo
+j
+jz
+mirc tirc
+vzem bakl
+zaku bakl
+spus kres
+dol
+dol
+odve konj
+pove konj
+j
+vpre zlat
+noter zlat
+z
+ven
+z
+s
+jz
+j
+s
+sv
+jz
+s
+sz
+j
+jv
+j
+daj zlat
+jv
+vzem lonc
+s
+s
+z
+v
+jv
+v
+jv
+jv
+v
+z
+v
+zaje stud
+z
+s
+jz
+j
+j
+noter
+jz
+v
+j
+daj vodo
+vzem klob
+spi
+s
+jz
+sv
+ven
+s
+jv
+sz
+s
+sv
+sv
+noter
+daj ajdo
+daj pold
+daj cuta
+daj klob
+vzem sode
+ven
+s
+jz
+v
+v
+j
+odpr skri
+vzem perg
+beri perg
+spus perg
+v
+s
+sv
+ven
+z
+v
+s
+j
+vzem koso
+z
+v
+jz
+poko trav
+spus koso
+znos seno
+sple se
+jv
+sv
+daj sode
+vzem gnez
+sv
+noter
+v
+v
+jz
+v
+z
+z
+vzem hrus
+z
+ven
+j
+z
+j
+sz
+daj hrus
+vzem moli
+s
+jv
+v
+j
+sv
+sv
+moli sope
+jv
+sz
+j
+s
+sv
+sv
+noter
+vzem pold
+vzem cuta
+ven
+jv
+j
+sv
+poli se
+s
+sz
+s
+jz
+j
+s
+sv
+jz
+s
+jv
+beri list
+spi
+jz
+sz
+v
+sv
+gnez glav
+poto se
+vzem zakl
+vzem dekl
+ven
+v
+zida grad
+daj sope

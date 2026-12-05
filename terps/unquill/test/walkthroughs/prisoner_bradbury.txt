@@ -1,0 +1,165 @@
+# The Prisoner (Carol & Paul Bradbury), Spectrum Quill.
+# No published solution; route derived from the game's database and by play.
+# Badge must be dropped right after the hospital (a countdown flag gates it).
+# Ends 100% with "YOU HAVE ESCAPED THE VILLAGE".
+
+
+out
+
+
+drop badge
+sw
+se
+d
+se
+in
+get token
+out
+nw
+u
+nw
+s
+se
+in
+get key
+out
+nw
+open locker
+drop key
+se
+s
+w
+in blue
+examine clothes
+get glasses
+wear glasses
+out
+e
+e
+examine sand
+dig sand
+w
+n
+nw
+n
+nw
+s
+sw
+w
+u
+say education
+open cupboard
+n
+u
+say stalemate
+insert token
+search
+get scarf
+wear scarf
+s
+e
+d
+d
+n
+nw
+nw
+n
+n
+ne
+n
+e
+se
+examine rock
+pull lever
+e
+get umbrella
+press red
+
+n
+open cabinet
+get file
+press switch
+n
+u
+examine switch
+press button
+s
+d
+open umbrella
+drop umbrella
+drop file
+w
+w
+n
+nw
+get axe
+n
+nw
+s
+sw
+w
+sw
+w
+n
+ne
+n
+n
+nw
+chop tree
+make raft
+drop axe
+get raft
+s
+s
+e
+s
+s
+sw
+e
+w
+s
+n
+e
+drop raft
+ne
+e
+e
+get pawn
+w
+w
+n
+nw
+n
+ne
+e
+ne
+in
+replace pawn
+get tapestry
+out
+sw
+w
+sw
+s
+se
+s
+sw
+make sail
+get raft
+ne
+e
+e
+get file
+w
+get radio
+s
+get on raft
+
+
+u
+
+
+out
+
+
+

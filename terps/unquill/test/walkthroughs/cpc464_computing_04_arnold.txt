@@ -1,0 +1,28 @@
+# Arnold's Quest (Jez), Quill sample adventure on CPC 464 Computing 04,
+# side A. No published solution: route derived from the game's own
+# database. Only one thing can be carried at a time.
+west
+get brick
+east
+north
+east
+up
+east
+break case
+drop brick
+get drive
+west
+north
+drop drive
+go frosties
+east
+north
+get cpc464
+south
+south
+south
+west
+west
+north
+drop cpc464
+make cpc664

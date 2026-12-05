@@ -1,0 +1,118 @@
+# Strumpfovi (Serbian Latin), Strumpfovi.tzx: no loading screen, else as strumpfovi.txt
+# No published solution: route derived from the game's own text and tables.
+# Planks, dam repair, rainbow glasses, Mandzator, Azrael, book: 100 points.
+# Gargamel flees by himself when Mandzator (worn) enters the lab with you.
+i
+uzmi seki
+z
+j
+pose drvo
+spus seki
+s
+kod majs
+uzmi naoc
+uzmi ekse
+uzmi ceki
+iz
+j
+# in the forest, wait (any input) until the dam starts to give way (random)
+popr bran
+popr bran
+popr bran
+popr bran
+popr bran
+popr bran
+popr bran
+popr bran
+s
+s
+z
+popn se
+# in the forest, wait (any input) until the dam starts to give way (random)
+popr bran
+z
+s
+# wait at the lake for the stork to arrive
+ceka
+ceka
+ceka
+ceka
+zaja rodu
+ceka
+i
+s
+# jump across the stepping stones (three jumps each way)
+skoc
+skoc
+skoc
+i
+i
+odgr grm
+z
+z
+skoc
+skoc
+skoc
+j
+i
+skli d
+j
+z
+kod gric
+unut
+uzmi kola
+ispe kola
+iz
+s
+kola lamp
+j
+kod kefa
+upal lamp
+iz
+kuci
+uzmi pake
+iz
+j
+i
+unut
+mand naoc
+prat me
+iz
+z
+z
+z
+z
+unut
+s
+g
+s
+unut
+spus pake
+uzmi klju
+iz
+j
+d
+j
+j
+skoc sto
+skoc poli
+uzmi knji
+skoc d
+iz
+z
+otkl vrat
+otvo vrat
+unut
+u rupu
+s
+s
+iz
+i
+j
+i
+spus se
+i
+j
+kod papa
+unut
+daj knji

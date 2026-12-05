@@ -1,0 +1,231 @@
+# Mediterranean Mission (C64, Stephan de la Motte 1987)
+# No published solution: route derived from the game's database and by playing.
+# Line 1 is the key press for the title page; the empty line after ON TAPE is the
+# key press after the tape message; the two empty lines after PULL D are the key
+# presses during the whirlpool.  Air is refilled at the compressor in the submarine.
+
+on tape
+
+d
+open door
+cabin
+open wardrobe
+get torch
+get mask
+get air
+get flippers
+wear mask
+wear air
+wear flippers
+close e
+open w
+w
+open w
+w
+get stick
+get knife
+pull anchor
+sea
+d
+d
+hit shark
+drop stick
+d
+s
+s
+get net
+n
+n
+w
+catch herring
+e
+u
+u
+give herring
+d
+d
+e
+drop net
+n
+w
+get canister
+e
+deck
+open canister
+drop canister
+on torch
+d
+get package
+u
+off torch
+n
+s
+entrance
+on torch
+e
+off torch
+e
+get saw
+n
+n
+n
+e
+e
+open package
+gap
+n
+n
+n
+saw deck
+on torch
+pit
+get box
+s
+off torch
+s
+s
+e
+turn wheel
+hatch
+on torch
+press quill
+press green
+e
+drop saw
+s
+u
+pull lever
+off torch
+get key
+d
+unlock door
+open door
+door
+get helmet
+drop key
+door
+w
+get geiger
+e
+e
+drop box
+drop geiger
+remove tank
+drop tank
+connect tank
+on compressor
+cut tank
+get tank
+wear tank
+exam tank
+remove suit
+wear helmet
+get box
+get geiger
+w
+n
+hatch
+press red
+w
+w
+w
+s
+gap
+w
+w
+w
+s
+s
+s
+d
+on torch
+d
+pull scale
+drop knife
+get card
+u
+u
+off torch
+drop wet
+remove helmet
+drop helmet
+get wet
+wear wet
+e
+pull pin
+city
+e
+e
+exam geiger
+w
+n
+tower
+drop box
+get shovel
+entrance
+w
+e
+dig spot
+set card
+n
+pull d
+
+
+n
+get gun
+n
+open w
+w
+open drawer
+get syringe
+get ampoule
+get key
+fill syringe
+drop ampoule
+door
+unlock e
+open e
+e
+give syringe
+say man
+get card
+drop syringe
+w
+close e
+lock e
+n
+give card
+d
+open lid
+say rogers
+get torch
+get box
+drop key
+score
+n
+on torch
+w
+press red
+press yellow
+hatch
+drop box
+get pincers
+get helmet
+wear helmet
+s
+s
+e
+entrance
+wait
+kill berg
+get geiger
+entrance
+s
+s
+u
+s
+s
+w
+exam geiger
+kill spot
+cut red

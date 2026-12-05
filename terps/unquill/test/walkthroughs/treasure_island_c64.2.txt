@@ -1,0 +1,232 @@
+# Treasure Island, part 2 (C64, Jack A. Lockerby, River Software 1987; GB64 22518)
+# Solution source: none usable (the listed Dean Hodgson solution is for a
+# different game); route derived from the Quill database. 100%, 196 turns.
+# Blank lines answer "Press a key".
+# "search branches" hits a game bug (GET 19 instead of the caterpillar), so
+# "x branches" is used. The tree can only be climbed empty-handed.
+# Wall must be mended before Ben gets the cheese: the mutiny starts five turns
+# later and the doctor then waits in the stockade. Avoid the anchorage after.
+
+w
+s
+s
+w
+w
+w
+ne
+e
+d
+get spade
+get pickaxe
+get axe
+dig
+dig
+dig
+
+dig
+
+get bar
+get coin
+u
+w
+sw
+e
+ne
+nw
+ne
+n
+ne
+n
+e
+se
+u
+
+
+ask ben about silver
+
+d
+s
+dig
+
+get knife
+n
+nw
+e
+n
+se
+e
+in
+search cave
+
+drop coin
+drop bar
+out
+d
+
+w
+n
+hide
+out
+ne
+search body
+sw
+nw
+nw
+s
+
+s
+
+se
+drop spade
+drop pickaxe
+drop axe
+drop knife
+drop pail
+drop pistol
+u
+x branches
+pick leaf
+put caterpillar
+put leaf
+z
+
+get moth
+d
+
+get spade
+get pickaxe
+get axe
+get knife
+get pail
+get pistol
+s
+sw
+e
+e
+e
+se
+sharpen axe
+release moth
+
+ne
+nw
+cut tree
+
+drop axe
+get trunks
+w
+n
+w
+u
+nw
+mend wall
+
+drop pickaxe
+drop spade
+se
+sw
+in
+search stockade
+out
+d
+nw
+w
+pick berries
+n
+n
+drop berries
+
+milk goat
+
+
+stir milk
+
+z
+get cheese
+s
+s
+e
+ne
+n
+ne
+n
+e
+e
+n
+se
+e
+give cheese
+w
+nw
+s
+w
+w
+s
+sw
+s
+u
+se
+sw
+open door
+in
+tell doctor about cave
+
+drop pail
+drop spoon
+out
+d
+se
+se
+d
+in
+get coracle
+out
+sw
+launch coracle
+
+in
+paddle
+paddle
+cut rope
+
+paddle
+paddle
+paddle
+paddle
+paddle
+jump
+
+n
+nw
+d
+e
+
+turn wheel
+turn wheel
+turn wheel
+z
+z
+kill hands
+
+w
+u
+se
+s
+d
+
+nw
+w
+s
+
+se
+e
+ne
+n
+ne
+n
+e
+e
+n
+se
+e
+tell doctor about ship

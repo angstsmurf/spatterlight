@@ -1,0 +1,105 @@
+# Mansion Kali, parte 2 (Commodore Plus / ESP Soft, CPC conversion by MiguelSky)
+# No published solution: route derived from the game's database.
+# Goal: bring the three stones (jade, diamond, quartz) to the mausoleum.
+# intro text, then a key
+n
+# at the entrance: the letter under the mat holds the jade
+levanta alfombra
+
+coge carta
+lee carta
+
+
+coge jade
+
+# the car: key in the ignition, torch and screwdriver in the glove box
+abre coche
+entra coche
+
+examina coche
+coge llave
+abre guantera
+
+coge linterna
+cierra guantera
+
+sal coche
+
+# bedroom: battery under the bed, crank under the sofa cushion
+oeste
+norte
+oeste
+examina cama
+coge pila
+pon pila
+sienta
+
+examina sofa
+coge manivela
+levanta
+
+# the loft in the garden shed: wire brush
+este
+este
+norte
+norte
+sube
+coge cepillo
+
+baja
+sur
+sur
+oeste
+sur
+sur
+baja
+# cellar: the curtain hides a tunnel; light the torch first
+mueve cortina
+enciende linterna
+
+entra tunel
+
+oeste
+usa cepillo
+
+deja cepillo
+inserta manivela
+usa manivela
+coge diamante
+
+este
+entra tunel
+apaga linterna
+
+sube
+norte
+norte
+este
+norte
+este
+este
+baja
+examina suelo
+coge roca
+sube
+oeste
+sur
+sube
+
+lanza roca
+baja
+
+oeste
+sur
+oeste
+sur
+este
+coge cuarzo
+oeste
+norte
+este
+norte
+este
+este
+norte
+lee inscripcion

@@ -1,0 +1,365 @@
+# The Formula (C64, Chris Wilson, Guild 1987; GB64 11575)
+# No published solution: route derived from the game's database.
+# Score 100 = all four combination numbers, cabinet, safe, box, dinghy,
+# handing over the Formula, drugging the huge man, and driving Nic away.
+# Traps worked around: the meter ran out once (darkness is cleared for
+# good at the lane), the bullet stays in the arm until after EXAMINE
+# DINGHY (which clears the lead-poisoning cure flag), and the carry
+# limit counts the bullet.
+# key press (title page)
+x
+look
+# south from home to the pub; the next two lines are key presses
+south
+x
+x
+look
+inventory
+get coat
+wear coat
+examine coat
+get coins
+get hat
+east
+get knife
+examine knife
+west
+south
+get unit
+put coin
+north
+wear hat
+drop money
+west
+examine bed
+cut sheet
+get bandage
+wear bandage
+east
+nw
+get stick
+examine bed
+get boots
+wear boots
+get torch
+se
+drop torch
+go cupboard
+put coin
+go hall
+open metal
+get key
+down
+get key
+examine key
+turn key
+drop key
+get skeleton
+up
+drop stick
+drop unit
+drop coins
+up
+east
+get slippers
+west
+north
+open cabinet
+get tweezers
+inventory
+south
+remove boots
+wear slippers
+west
+# the small key for the black box
+get small
+east
+down
+drop tweezers
+drop skeleton
+remove slippers
+drop slippers
+wear boots
+get stick
+get unit
+down
+# the combination: hat 2, knife 7, key 6, TV 9
+2769
+open safe
+open box
+get formula
+get formula
+up
+drop stick
+drop small
+get torch
+get coins
+go cupboard
+put coin
+go hall
+torch on
+drop unit
+drop coins
+get tweezers
+get skeleton
+north
+drop skeleton
+east
+east
+get rope
+north
+cut string
+drop knife
+open door
+# creates the anchor; must come before removing the bullet
+examine dinghy
+get anchor
+tie rope
+get grapnel
+remove bandage
+remove bullet
+wear bandage
+drop tweezers
+go out
+south
+west
+west
+west
+south
+west
+north
+north
+west
+west
+west
+throw grapnel
+up rope
+get down
+south
+south
+torch off
+in
+examine car
+get ignition
+wear seat
+drive
+remove seat
+get out
+# the doctor takes the Formula; the next line is a key press
+ring
+examine cellar
+in
+wear seat
+drive
+remove seat
+get out
+north
+north
+north
+torch on
+north
+west
+west
+# opening both farm gates lets the bull out of the north field
+north gate
+south gate
+north
+north
+open gate
+north
+ne
+examine barn
+stack hay
+up
+east
+move hay
+get ladder
+west
+down
+sw
+south
+south
+south
+close gate
+east
+east
+south
+south
+torch off
+drop ladder
+up ladder
+up rope
+get shovel
+east
+east
+east
+south
+south
+east
+north
+east
+get skeleton
+east
+east
+north
+north
+east
+east
+dig
+get spanner
+undo nut
+get plank
+west
+west
+south
+south
+west
+west
+drop plank
+drop shovel
+drop spanner
+inventory
+south
+get unit
+get stick
+down
+examine wall
+press button
+go lab
+north
+north
+examine bench
+get hypo
+# answers GET HYPO's "Which one?"
+v
+fill hypo
+pull curtain
+examine man
+south
+south
+go cellar
+up
+drop stick
+drop unit
+drop torch
+drop vfull
+get money
+get coins
+north
+drop skeleton
+get plank
+west
+south
+west
+north
+north
+west
+drop plank
+west
+# answers "Are you sure?" crossing the plank bridge
+y
+west
+up rope
+get down
+north
+north
+west
+west
+north gate
+north
+north
+north
+ne
+up
+east
+move hay
+west
+down
+sw
+south
+south
+south
+close gate
+east
+give money
+give coins
+inventory
+east
+south
+south
+drop ladder
+south
+south
+in
+wear seat
+drive
+remove seat
+get out
+ring
+# key press
+
+in
+wear seat
+drive
+remove seat
+get out
+north
+north
+up ladder
+up rope
+east
+east
+east
+south
+south
+east
+north
+east
+get skeleton
+south
+fill hypo
+drop jar
+drop skeleton
+drop ignition
+get unit
+get stick
+down
+press button
+go lab
+north
+north
+inject nic
+get nic
+south
+south
+go cellar
+up
+drop stick
+drop unit
+drop a
+get skeleton
+get ignition
+vfull
+up
+west
+inject man
+east
+down
+north
+north
+north
+open gate
+north
+west
+west
+west
+south
+south
+inventory
+south
+south
+in
+wear seat
+drop skeleton
+drop v
+drive

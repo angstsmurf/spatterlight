@@ -1,0 +1,167 @@
+# Treasure Island, part 1 (C64, Jack A. Lockerby, River Software 1987; GB64 22518)
+# Solution source: none usable (the listed Dean Hodgson solution is for a
+# different game); route derived from the Quill database. 100%, 132 turns.
+# Blank lines answer "Press any key when ready".
+# Carrying the oilskin packet at the cove is fatal: take the map out and
+# "hide map" in the pocket; "get map" takes it out again in the church.
+# The ruffians halting you in the alley is a fixed event: "show spot".
+
+
+
+open door
+in
+u
+n
+open door
+in
+x bed
+
+open shirt
+
+open fingers
+
+get spot
+open cupboard
+in
+unlock chest
+
+get packet
+open packet
+
+get map
+hide map
+out
+out
+s
+d
+out
+close door
+e
+d
+look out
+
+u
+w
+hide
+out
+e
+d
+in
+search boat
+
+get penny
+out
+u
+w
+hide
+
+out
+search pew
+get map
+w
+w
+
+s
+knock
+
+
+give map
+
+n
+e
+
+e
+in
+z
+
+read letter
+out
+w
+w
+
+n
+u aboard
+
+
+drop letter
+drop key
+s
+n
+in
+buy patch
+
+wear patch
+out
+s
+s
+
+show spot
+
+e
+in
+give bag
+out
+w
+sw
+u
+u
+s
+w
+in
+give scroll
+give book
+out
+e
+d
+n
+d
+n
+ne
+e
+in
+
+u
+n
+w
+in
+report captain
+
+get tankard
+out
+e
+d
+give tankard
+
+open door
+in
+search shelves
+out
+u
+s
+s
+u
+u
+u
+sw
+s
+read notice
+feed rope
+release lever
+n
+ne
+d
+d
+n
+w
+in
+listen
+
+
+out
+e
+s
+d
+w
+in
+report mutiny
+

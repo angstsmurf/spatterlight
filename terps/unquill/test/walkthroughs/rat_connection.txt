@@ -1,0 +1,69 @@
+# Rat Connection (M. El Kadari and S. Uyttendaele, Softhawk), CPC disk, French.
+# No published solution: route derived from the game's database (b53).
+# Only two objects can be carried; in the toilets and the salon the first command must deal with the enemy.
+# key for the title page
+x
+ouest
+fouille bac
+prends fringues
+porte fringues
+est
+est
+fouille bureau
+ouvre armoire
+fouille dossiers
+fouille ritz
+sud
+est
+dis ratgout
+sud
+joue poker
+prends carte
+nord
+ouest
+ouest
+montre carte
+jette carte
+ouest
+sud
+frappe ratviolli
+fouille ratviolli
+prends fric
+fouille wc
+prends sachet
+nord
+est
+est
+sud
+dis chatrogne
+ouest
+donne sachet
+sud
+ouest
+achete telecommande
+achete telecommande
+prends telecommande
+est
+appuie bouton
+# key
+x
+tire fil
+sud
+appuie bouton
+# key
+x
+entre tonneau
+# key
+x
+etrangle garde
+ouest
+ouvre valise
+fouille valise
+fouille necessaire
+prends pince
+porte pince
+est
+ouvre porte
+# key
+x
+dis rendez-vous

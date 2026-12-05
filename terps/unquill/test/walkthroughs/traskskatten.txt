@@ -1,0 +1,177 @@
+# Träskskatten (Swedish, ZX Spectrum, 1985/1987)
+# No published solution: route derived from the game's own database.
+# Key press for the loading screen, then three for the word list pages.
+
+
+
+
+# the gold coins, to pay the dwarf
+vester
+soder
+soder
+tag guld
+norr
+norr
+oster
+# the life vest, out in the sea
+norr
+norr
+norr
+oster
+oster
+norr
+tag flyt
+pa flyt
+soder
+vester
+vester
+soder
+soder
+soder
+# the ladder, hanging from a tree in the forest; swim down the river
+oster
+oster
+oster
+oster
+soder
+tag reps
+norr
+vester
+vester
+vester
+vester
+norr
+norr
+norr
+# tie the ladder to the fence ("I vad?" -> STAK)
+bind reps
+stak
+ner
+ner
+soder
+tag plat
+oster
+oster
+soder
+oster
+flytta sten
+upp
+norr
+oster
+klip
+slep plat
+hal
+norr
+vester
+# the dwarf comes out (key press) and sells the magic potion: yes, pay with the gold
+
+ja
+guld
+dric flas
+vester
+# back to the river; dive through the hollow oak, without the vest on
+vester
+vester
+vester
+soder
+soder
+soder
+oster
+oster
+oster
+oster
+soder
+soder
+titta ek
+spri
+ner
+vester
+norr
+av flyt
+dyk
+norr
+tag nyck
+norr
+norr
+norr
+# the potion makes the stone light: a box with money, which protects from the lake monster
+flytta sten
+oppn skri
+tag peng
+tag skri
+upp
+upp
+upp
+pa flyt
+soder
+soder
+vester
+norr
+vester
+norr
+norr
+norr
+# the spade at the dried-up river (only reached by swimming), the diamond on the path
+oster
+oster
+oster
+norr
+norr
+tag spad
+vester
+av flyt
+slep flyt
+vester
+tag diam
+soder
+soder
+# the house
+vester
+vester
+norr
+las upp
+slep nyck
+norr
+norr
+flytta tavl
+# the code from the box lid: TE14SG17MU56
+te14
+tag gyll
+flytta matt
+las upp
+slep gyll
+ner
+soder
+vester
+soder
+upp
+vester
+# five harmless turns, so that no swamp warrior attacks on the way
+list
+list
+list
+list
+list
+soder
+soder
+soder
+soder
+soder
+oster
+norr
+# dig up the treasure; do not open it here
+grev
+tag kist
+soder
+vester
+norr
+norr
+# the diamond shows the way through the forest
+oster
+oster
+norr
+norr
+oster
+# pay the guards
+peng
+oster

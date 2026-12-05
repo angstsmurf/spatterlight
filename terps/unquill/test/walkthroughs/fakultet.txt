@@ -1,0 +1,108 @@
+# Fakultet (Croatian/Serbian Quill game, Ribic Samir), FAKULTET.TAP
+# No published solution: route derived from the game's own text and tables.
+# Key, textbook, mend the pipe for money, pen and forms, exercise (health),
+# pay at the post office, study (knowledge), certificate, entrance exam,
+# then report to the army office: 100 points.
+# key press for the title page
+
+i
+j
+z
+z
+j
+z
+uzmi klju
+i
+i
+j
+uzmi udzb
+i
+d
+popr cije
+g
+z
+s
+z
+s
+z
+s
+kupi olov
+kupi form
+popu form
+j
+i
+udji
+# exercise until it succeeds (random); extra tries are harmless
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+vjez skle
+j
+j
+z
+j
+i
+upla uvje
+z
+s
+i
+i
+i
+# study until it succeeds (random); extra tries are harmless
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+uci lekc
+z
+z
+s
+z
+z
+s
+uzmi uvje
+j
+i
+i
+i
+i
+i
+s
+pola prij
+j
+z
+z
+z
+z
+z
+j
+j
+obav sluz

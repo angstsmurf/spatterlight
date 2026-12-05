@@ -1,0 +1,43 @@
+# Double Fantasy (C64). No published solution; route derived from the game's database.
+# Get shot in the saloon (no poster) to get the bullet, escape the jail, win at poker,
+# buy a horse, shoot the turkey for the doctor, ride to the cabin, catch Brad Badman.
+west
+saloon
+bar
+whiskey
+look under
+get rod
+bend rod
+sleep
+get key
+open door
+get gun
+out
+store
+get hammer
+get rope
+out
+wall
+get nail
+look hole
+saloon
+play cards
+sit down
+get money
+out
+buy horse
+behind
+throw gun
+get turkey
+doctor
+drop turkey
+ride horse
+cabin
+in
+get board
+look hole
+get money
+hide
+out
+tie robber
+get brad

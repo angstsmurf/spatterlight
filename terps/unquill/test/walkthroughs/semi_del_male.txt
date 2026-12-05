@@ -1,0 +1,105 @@
+# I Semi del Male (Murray Shannon, Viking 1986, Italian)
+# No published solution; route derived from the game's own text and tables.
+# Ends with BRAVISSIMO at the service station (the game shows no score).
+# key: loading screen
+
+# key: title page
+
+# PROG is the magazine password
+prog
+apri cofano
+esci
+esamina cofano
+prendi tanica
+riempi tanica
+entra stazione
+scendi fossa
+esamina fossa
+prendi oliatore
+sali
+esci
+nord
+entra ufficio
+posa combustibile
+prendi pistola
+esci
+nord
+spara
+posa pistola
+posa tanica
+prendi carcassa
+entra pompe
+entra bara
+esamina bara
+prendi chiave
+esci
+esci
+nord
+nord
+esamina box
+olia box
+apri box
+posa oliatore
+esamina casa
+apri porta
+posa chiave
+entra negozio
+prendi ascia
+prendi pinza
+esci
+entra casa
+sali
+prendi fucile
+scendi
+esci
+entra box
+esamina auto
+svita candela
+posa pinza
+prendi candela
+esci
+sud
+entra negozio
+spara
+posa fucile
+esamina negozio
+prendi batteria
+esci
+nord
+nord
+scendi
+posa carcassa
+est
+sud
+entra
+est
+sali
+esamina schedario
+esamina schedario
+inserisci pila
+inserisci cassetta
+prendi registratore
+accendi registratore
+# key: the recording waits for a key
+
+gira cassetta
+accendi registratore
+inve
+scendi
+scendi
+esci
+nord
+scendi
+ovest
+sud
+sud
+sud
+entra chiesa
+esamina altare
+rompi porta
+entra
+rompi larve
+esci
+esci
+sud
+sud

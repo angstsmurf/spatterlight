@@ -1,0 +1,117 @@
+# Smrkci (Slovene release of Strumpfovi), Smrkci_Sl.tzx
+# No published solution: route derived from the game's own text and tables.
+# Same route as strumpfovi.txt in the Slovene words. 100 points.
+v
+vzem seki
+z
+j
+pose drev
+spus seki
+s
+k mojs
+vzem ocal
+vzem zebl
+vzem klad
+iz
+j
+# in the forest, wait (any input) until the dam starts to give way (random)
+popr jez
+popr jez
+popr jez
+popr jez
+popr jez
+popr jez
+popr jez
+popr jez
+s
+s
+z
+sple gor
+# in the forest, wait (any input) until the dam starts to give way (random)
+popr jez
+z
+s
+# wait at the lake for the stork to arrive
+caka
+caka
+caka
+caka
+zaja stor
+caka
+v
+s
+# jump across the stepping stones (three jumps each way)
+skoc
+skoc
+skoc
+v
+v
+odgr grm
+z
+z
+skoc
+skoc
+skoc
+j
+v
+zadr dol
+j
+z
+k slad
+note
+vzem kola
+spec kola
+iz
+s
+kola luc
+j
+k bist
+priz luc
+iz
+domo
+vzem zavo
+iz
+j
+v
+note
+lako ocal
+sled mi
+iz
+z
+z
+z
+z
+note
+s
+gor
+s
+note
+spus zavo
+vzem klju
+iz
+j
+dol
+j
+j
+skoc mizo
+skoc poli
+vzem knji
+skoc dol
+iz
+z
+odkl vrat
+odpr vrat
+note
+v lukn
+s
+s
+iz
+v
+j
+v
+sple dol
+v
+j
+k ata
+note
+daj knji

@@ -1,0 +1,103 @@
+# Adult One (Simon Avery), CPC.
+# No published solution: route derived from the game's own database.
+# The game has no score; it ends when DEATH takes the egg timer.
+buy drink
+north
+examine loo
+get ring
+examine urinal
+get block
+use machine
+get condom
+south
+east
+examine car
+get wheelbrace
+south
+east
+open drain
+down
+# key press after climbing down the hole
+ 
+east
+south
+give block
+drop shotgun
+drop wheelbrace
+north
+east
+east
+north
+get bikini
+south
+south
+east
+south
+strip
+follow lady
+ 
+wear condom
+screw lady
+examine cabinet
+get key
+south
+open door
+east
+south
+down
+north
+east
+east
+buy champagne
+west
+west
+south
+up
+up
+north
+open door
+east
+east
+give bikini
+give ring
+give champagne
+kiss model
+get flower
+get trunks
+west
+west
+south
+down
+down
+north
+east
+north
+north
+north
+east
+east
+east
+east
+give flower
+west
+west
+south
+pray
+ 
+east
+east
+jump tree
+ 
+down
+east
+south
+east
+south
+west
+wear trunks
+swim
+ 
+west
+north
+north
+give timer

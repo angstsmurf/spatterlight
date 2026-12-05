@@ -1,0 +1,93 @@
+# 99Y (Swedish, ZX Spectrum, UK Lead - Heavy Metal Software 1984). No published solution:
+# route derived from the game's database. The game types A-ring/A-umlaut/O-umlaut as 1/2/3, so east is 3.
+# five keys: loading screen and four TRYCK pages
+
+
+
+
+
+spy
+v
+n
+v
+ta fick
+t2nd fick
+3
+n
+ta navk
+in
+ta dunk
+ut
+v
+n
+3
+kast navk
+3
+3
+ta pist
+skju vakt
+3
+fyll dunk
+v
+v
+v
+v
+s
+3
+so
+no
+ta mynt
+s
+s
+3
+ta flyt
+p1 flyt
+d
+# key: the vest carries you to the harbour
+
+3
+ta spak
+# key
+
+v
+so
+3
+s
+d
+3
+n
+# key: out of the tunnel
+
+s
+ta rymd
+p1 rymd
+fyll rake
+in
+tryc knap
+# key; then wait for the rocket to land (one i is eaten by its key)
+
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+n
+n
+ta hack
+s
+v
+gr2v
+ta str1
+3
+3
+skju mons
+hack
+3
+plac 99y
+# key: the winning message follows
+

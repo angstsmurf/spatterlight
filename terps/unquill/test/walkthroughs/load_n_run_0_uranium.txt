@@ -1,0 +1,81 @@
+# Uranium (credits: "El Planeta Perdido", Miquel Pontes 1986), from the Spanish CPC compilation Load 'n' Run 0, side A.
+# No published solution: route derived from the game's database (b53).
+pone traje
+sur
+coge placa
+sur
+sur
+sur
+este
+coge radar
+tira placa
+oeste
+norte
+este
+este
+norte
+coge lata
+sur
+oeste
+oeste
+norte
+norte
+este
+este
+este
+este
+este
+coge machete
+oeste
+norte
+arriba
+pone cinturon
+abajo
+oeste
+sur
+oeste
+oeste
+oeste
+sur
+sur
+este
+este
+coge cuerda
+oeste
+oeste
+norte
+coge cabra
+tira machete
+tira cuerda
+norte
+este
+este
+sur
+coge llave
+tira cabra
+norte
+oeste
+arriba
+coge plutonio
+abajo
+oeste
+sur
+sur
+oeste
+coge uranio
+este
+sur
+abre lata
+come
+i
+llena lata
+sur
+este
+este
+abajo
+este
+este
+llena tubo
+abajo
+este
+entra

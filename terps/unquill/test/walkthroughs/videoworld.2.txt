@@ -1,0 +1,217 @@
+# Videoworld (WOW Software, GONSOFT 1987), CPC, part 2. No published solution; route derived from the database. Empty lines are key presses.
+# The extra 'p' before GIVE BAILS shifts the clock (flag 7) so Baker Street's clock keeps running.
+# The Press badge is picked up in the press box before the balloon flight (the balloon is left on the
+# platform), and worn at St. Pauls so the policeman lets the STAR see the boys: their jackets give
+# the number. The coin from the clock is picked up and goes in the kiosk.
+
+highgate
+ex
+ex
+
+get bat
+en
+en
+oval
+wear po
+ex
+ex
+
+
+
+
+
+
+en
+en
+remove po
+bank
+ex
+ex
+jail
+p
+give bails
+main
+bank
+lift beam
+
+get crook
+hit plaque
+
+ex
+en
+en
+barbican
+ex
+ex
+get heineken
+en
+en
+paddington
+ex
+ex
+
+
+tie cord
+en
+en
+w
+ex
+drop heineken
+ex
+l
+l
+l
+l
+get badge
+wear badge
+en
+get heineken
+ex
+
+
+en
+en
+baker
+ex
+ex
+get magnifier
+en
+en
+paddington
+ex
+ex
+u
+d
+n
+e
+s
+s
+n
+n
+give magnifier
+
+
+en
+en
+grange
+ex
+ex
+classroom
+get pencil
+give pan
+
+get cassette
+get desk
+corridor
+drop desk
+u
+insert crook
+get ghetto
+
+insert cassette
+get ghetto
+en
+en
+highgate
+ex
+ex
+
+get bone
+en
+en
+shepherd
+ex
+ex
+fill po
+en
+en
+barking
+ex
+ex
+s
+w
+e
+n
+e
+s
+throw bone
+
+
+
+get magazine
+give water
+call shep
+n
+en
+en
+barbican
+ex
+ex
+e
+s
+e
+e
+n
+get sheep
+get camera
+tunnel
+
+en
+shepherd
+ex
+ex
+
+get sandwiches
+en
+en
+paddington
+ex
+ex
+give sandwiches
+
+wear boots
+en
+en
+baker
+ex
+ex
+move picture
+move picture
+move picture
+move picture
+move picture
+move picture
+move picture
+get hammer
+hit clock
+rub pad
+get silver
+en
+en
+stpauls
+ex
+ex
+exam boy
+en
+en
+en
+waterloo
+ex
+d
+insert po
+u
+ex
+type 1815
+tunnel
+
+en
+lift receiver
+insert silver
+dial 4753
+l
+l
+ex
+heli
+german shepherd
+
+

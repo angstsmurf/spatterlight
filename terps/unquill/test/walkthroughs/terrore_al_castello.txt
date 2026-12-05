@@ -1,0 +1,94 @@
+# Terrore al Castello (Roy Norton = Bonaventura Di Bello, Viking 1986, Italian)
+# No published solution; route derived from the game's own text and tables.
+# Password ELISIR (the game checks only ELIS). No score is kept.
+# key: loading screen
+
+# key: title
+
+elisir
+# only four things can be carried: leave the pipe and the tobacco
+posa pipa
+posa tabacco
+ovest
+ovest
+nord
+nord
+sali
+esamina mura
+sali
+est
+est
+prendi spada
+est
+prendi candela
+ovest
+ovest
+ovest
+ovest
+esamina tenda
+tira cordone
+lega cordone
+est
+est
+accendi accendino
+accendi candela
+spegni accendino
+entra passaggio
+# key after the fall
+
+sposta ossa
+sposta ossa
+entra cunicolo
+est
+esamina scheletro
+prendi anello
+indossa anello
+inve
+sud
+spegni candela
+ovest
+ovest
+ovest
+prendi chiave
+accendi accendino
+accendi candela
+spegni accendino
+strofina anello
+# key after the ring's magic
+
+rompi botte
+posa spada
+prendi mantello
+ovest
+apri forziere
+posa chiave
+inve
+leggi incantesimo
+togli anello
+dici incantesimo
+indossa mantello
+posa libro
+prendi bottiglietta
+indossa anello
+inve
+strofina anello
+
+strofina anello
+
+sud
+togli anello
+# the potion's strength lasts only for the next command
+bevi pozione
+sposta masso
+posa bottiglietta
+prendi pugnale
+indossa anello
+scendi
+spegni candela
+ovest
+ovest
+nord
+ovest
+dici shek
+attacca mago
+

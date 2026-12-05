@@ -1,0 +1,174 @@
+# Magus Part 2: The Shadow Lands of Movements Apart (DND Software), from
+# CASA 1001 Solution_1356_Magus.txt (Terri Sheehan, 2006, Spectrum).
+# Empty lines are key presses: four for the title pages.
+# Diagonals must be NE, NW, SE, SW: the vocabulary reads SOUTHEAST as SOUT.
+
+
+
+
+inventory
+north
+north
+north
+north
+cast spell
+leni pals
+south
+east
+east
+take henbane
+take foxglove
+take witchhazel
+cast spell
+speak
+clearing
+take page
+open book
+page 10
+# four key presses for the page
+
+
+
+
+west
+north
+take woodruff
+take nightshade
+take willowherb
+south
+south
+take meadowsweet
+take cowslip
+north
+west
+west
+west
+take mandrake
+east
+east
+north
+pals
+give mandrake
+# two key presses
+
+
+take chest
+north
+north
+wear cloak
+north
+cast spell
+leni pals
+open
+south
+south
+south
+south
+south
+take nettle
+take dish
+take bottle
+north
+north
+east
+take betony
+west
+north
+ne
+open
+south
+take chickweed
+south
+south
+south
+south
+take dandelion
+cast spell
+leni plas
+north
+north
+north
+ne
+open
+sw
+south
+south
+east
+south
+open bottle
+fill bottle
+fill dish
+fill bottle
+close bottle
+north
+west
+north
+open chest
+open draw
+herb
+mix woodruff
+mix nightshade
+mix willowherb
+mix henbane
+mix foxglove
+mix betony
+mix nettle
+mix dandelion
+woodruff powder
+open bottle
+fill dish
+henbane powder
+fill dish
+dandelion powder
+fill dish
+willowherb powder
+close bottle
+close draw
+close chest
+north
+north
+north
+open
+south
+south
+south
+south
+south
+cast spell
+speak
+woldson
+translate translate
+look
+take page
+page 13
+north
+north
+cast spell
+speak
+woldson
+give woodruff
+cast spell
+think strength
+cast circle
+step inside
+north
+ne
+open
+south
+south
+south
+east
+take food
+west
+south
+south
+# The solution's SP, BELIAL must be one command.
+sp belial
+give henbane
+enter stones
+nopw
+south
+cast spell
+end
+take medal
+score

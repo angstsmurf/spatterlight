@@ -1,0 +1,150 @@
+# Street Trooper (Morgan Tyler, Viking 1987, Italian)
+# No published solution; route derived from the game's own text and tables.
+# Ends with the Jetkiller destroyed and the disk recovered (no score shown).
+# key: title page
+
+# GUERRA is the magazine password
+guerra
+# keys: the opening story
+
+# key
+
+# key
+
+sud
+esamina tavolini
+prendi bottiglia
+dietro bancone
+esamina bancone
+esamina pompa
+prendi tubo
+dietro bancone
+nord
+ovest
+sud
+esamina vicolo
+riempi bottiglia
+nord
+est
+nord
+lancia bottiglia
+esamina robot
+nord
+esamina cadavere
+esamina ristorante
+prendi stivali
+prendi coltello
+prendi cibo
+posa tubo
+nascondi coltello
+indossa stivali
+sud
+sud
+ovest
+nord
+esamina scaffali
+prendi uncino
+sposta scaffali
+nord
+dietro casse
+dai cibo
+prendi granata
+ringrazia donna
+prendi esplosivo
+nascondi granata
+nascondi esplosivo
+inve
+esci
+sud
+sud
+ovest
+arrenditi
+# key: the capture message waits
+
+liberati
+prendi visori
+prendi uncino
+# the button must be pressed on the 4th turn after the capture
+premi pulsante
+# key
+
+indossa visori
+lega uncino
+inve
+ovest
+prendi esplosivo
+piazza esplosivo
+sali
+entra
+esamina serbatoio
+prendi fagotto
+sud
+apri fagotto
+posa foglio
+prendi bomba
+prendi fucile
+inve
+scendi
+piazza bomba
+accendi bomba
+ovest
+scendi
+# the bomb goes off on the next turn, with you safe on the ledge
+aspetta
+sali
+est
+slega uncino
+scendi
+spara corda
+spara
+esamina cadavere
+prendi maschera
+indossa maschera
+prendi corda
+lega uncino
+posa fucile
+ovest
+esamina ufficio
+esamina armadietto
+digita ccn0
+digita zz15
+esamina armadietto
+esamina armadietto
+prendi dischetto
+prendi bomboletta
+est
+apri bomboletta
+lancia bomboletta
+scendi
+est
+esamina cadaveri
+prendi chiave
+ovest
+ovest
+rompi pannelli
+est
+scendi
+scendi
+ovest
+posa chiave
+togli maschera
+posa maschera
+scendi
+ovest
+# leave the disk here: the climb takes at most three things
+posa dischetto
+sali
+esamina trooper
+prendi bazooka
+prendi granata
+carica bazooka
+scendi
+prendi dischetto
+est
+sali
+est
+sud
+# DISTRUGGI gives the full ending (SPARA shows only its first half)
+distruggi jetkiller
+# key
+

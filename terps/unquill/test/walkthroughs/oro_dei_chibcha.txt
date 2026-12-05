@@ -1,0 +1,169 @@
+# Terry Jones: L'oro dei Chibcha (Italian, Viking). No published solution:
+# route derived from the game's own data (UnQuill dump). Carry limit is 5.
+# key: title
+
+# MESS is the magazine password
+mess
+inve
+nord
+prendi sasso
+nord
+est
+nord
+prendi mira
+lancia sasso
+guarda pozzo
+sud
+est
+esamina braciere
+prendi pietra
+ovest
+ovest
+nord
+esamina scavi
+prendi martello
+# the game calls it 'scarpello' but knows the word SCALPELLO
+prendi scalpello
+# room 10's only exit back to the temple is north
+nord
+sud
+est
+sali
+esamina ossa
+prendi stracci
+scendi
+ovest
+sud
+est
+sali
+esamina blocco
+spingi bastone
+scendi
+ovest
+entra
+accendi stracci
+scendi
+ovest
+nord
+ovest
+accendi fiaccola
+prendi fiaccola
+posa pietra
+sud
+nord
+spingi statua
+sud
+ovest
+nord
+entra
+esamina altare
+prendi testa
+esci
+ovest
+sud
+nord
+# the stone head on the statue opens a passage west
+metti testa
+ovest
+scendi
+sud
+trattieni fiato
+ovest
+
+sali
+prendi spada
+trattieni fiato
+tuffati
+sud
+nord
+sali
+est
+sud
+sud
+sud
+entra
+rompi parete
+entra
+sali
+esamina camino
+rompi muro
+# leave the tools here (they fall to the bottom of the chimney); only five things can be carried
+posa martello
+posa scalpello
+entra
+est
+rompi ragnatele
+est
+sud
+prendi scrigno
+apri scrigno
+prendi chiave
+entra
+ovest
+ovest
+sud
+scendi
+ovest
+esci
+nord
+nord
+prendi funghi
+nord
+ovest
+scendi
+sud
+sud
+sud
+apri grata
+scendi
+est
+# leave the treasures and the mushrooms at the end of the tunnel
+posa scrigno
+posa chiave
+posa funghi
+inve
+ovest
+sali
+nord
+nord
+nord
+sali
+est
+sud
+sud
+sud
+entra
+entra
+prendi martello
+prendi scalpello
+esci
+esci
+nord
+nord
+nord
+# take the head off the statue, break it for the ruby, and go west at once
+# (the passage closes a few turns later)
+posa martello
+posa scalpello
+prendi testa
+rompi testa
+prendi rubino
+ovest
+scendi
+sud
+sud
+sud
+scendi
+est
+posa frammenti
+prendi scrigno
+prendi chiave
+# no hands left for the torch: drop it and eat the mushrooms in the dark
+posa fiaccola
+prendi funghi
+nord
+mangia funghi
+# key: the vision
+
+# key: the score follows
+

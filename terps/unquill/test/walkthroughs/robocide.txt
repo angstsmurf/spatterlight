@@ -1,0 +1,269 @@
+# Robocide (CPC, Asclepios Software / Lee Foard)
+# No published solution: route derived from the game's database and by playing.
+# Empty lines are key presses (title page, chute, door, phone booth, manhole, ending).
+# After Com breaks the crystal you have 15 turns to reach the pod and press the button.
+
+hit button
+turn handle
+u
+n
+n
+e
+get tube
+w
+s
+w
+d
+lift stone
+fill tube
+u
+e
+e
+se
+drop tube
+s
+e
+n
+ne
+exam robot
+get plastic
+sw
+s
+e
+ne
+e
+ne
+w
+w
+nw
+get mask
+wear mask
+se
+e
+e
+sw
+w
+sw
+w
+w
+w
+nw
+insert plastic
+get wad
+se
+e
+e
+s
+get string
+w
+buy permit
+get wad
+e
+s
+s
+u
+e
+exam laser
+get tie
+w
+d
+n
+n
+w
+nw
+n
+e
+wear tie
+w
+s
+se
+e
+e
+e
+se
+d
+s
+buy drink
+get drink
+i
+sw
+u
+sw
+n
+put oil
+drop glass
+insert coin
+pull lever
+get apple
+eat apple
+s
+w
+w
+sw
+se
+put worm
+nw
+ne
+e
+e
+ne
+d
+ne
+n
+u
+nw
+ne
+e
+se
+e
+n
+get wax
+make candle
+s
+w
+nw
+ne
+w
+w
+n
+get visor
+wear visor
+s
+e
+e
+sw
+w
+sw
+w
+n
+ne
+nw
+n
+w
+d
+
+get wig
+wear wig
+get dress
+wear dress
+u
+
+e
+u
+e
+knock
+
+get stick
+s
+w
+d
+s
+se
+sw
+s
+w
+w
+sw
+e
+pray
+get lighter
+light candle
+w
+n
+e
+n
+nw
+drop lighter
+get knife
+se
+s
+e
+e
+se
+d
+s
+sw
+u
+se
+s
+insert permit
+dial 666
+
+w
+exam pile
+get brain
+e
+s
+cut alligator
+s
+u
+
+drop knife
+w
+nw
+d
+ne
+n
+u
+nw
+ne
+e
+ne
+w
+w
+n
+drop brain
+hit button
+s
+e
+e
+sw
+w
+sw
+se
+d
+s
+sw
+u
+sw
+w
+w
+sw
+se
+d
+drop candle
+s
+get crystal
+e
+se
+get camera
+nw
+drop camera
+se
+drop stick
+e
+n
+ne
+d
+ne
+n
+u
+nw
+ne
+e
+se
+e
+s
+n
+w
+nw
+w
+sw
+w
+w
+n
+nw
+d
+hit button
+
+

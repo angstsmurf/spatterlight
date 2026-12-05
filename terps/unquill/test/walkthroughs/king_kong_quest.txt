@@ -1,0 +1,18 @@
+# King-Kong Quest (C64, MarJon Bros, unpublished; GB64 14871)
+# No published solution. The disk holds five saved builds of an
+# unfinished game; the row plays the last and most complete one (#5).
+# Its response table holds only INVENTORY, LOOK, QUIT, SAVE and LOAD:
+# nothing can be taken or used, King Kong cannot be captured, and the
+# game has no winning message. The script walks the connected rooms.
+# any direction leaves the title room
+north
+north
+north
+north
+west
+south
+west
+# the lantern is here, but GET is not in the game
+get lantern
+north
+inventory

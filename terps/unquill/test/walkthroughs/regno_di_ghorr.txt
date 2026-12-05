@@ -1,0 +1,120 @@
+# Nigel Stevenson: Nel regno di Ghorr (Italian, Viking). No published solution:
+# route derived from the game's own data (UnQuill dump).
+# key: title
+
+# THOR is the magazine password
+thor
+nord
+sud
+scendi
+entra
+dai cavallo
+prendi sassolino
+esci
+nord
+est
+lancia sassolino
+est
+est
+sud
+dai cibo
+# key
+
+sud
+sud
+prendi bottiglia
+ovest
+est
+nord
+sud
+est
+# two waits here make the wrestling match (a 1-in-3 chance) go your way
+aspetta
+aspetta
+est
+aspetta
+sfida
+prendi moneta
+# key: a woman leads you into her caravan
+
+guarda occhi
+nord
+nord
+est
+nord
+chiama traghettatore
+paga traghettatore
+
+nord
+ovest
+sud
+sud
+est
+scava
+scava
+scava
+entra buca
+esamina cadavere
+prendi scudo
+sali
+# fill the grave again, or the dead knight's ghost follows you
+riempi buca
+ovest
+sud
+colpisci scudo
+sali
+prendi mantello
+indossa mantello
+scendi
+pulisci scudo
+nord
+est
+sud
+est
+nord
+est
+est
+segui luce
+alza scudo
+riempi bottiglia
+nascondi bottiglia
+# the bottle is hidden in the cloak; the witch comes back and whisks you
+# away to the path near the city (key)
+
+ovest
+nord
+chiama traghettatore
+# the sword pays the ferry this time
+dai spada
+
+nord
+ovest
+sud
+sud
+# hands must be free to lift the barrel (the cloak is worn)
+posa scudo
+inve
+ovest
+sali
+prendi botte
+scendi
+est
+svuota botte
+posa botte
+ovest
+sali
+entra botte
+ascolta
+ascolta
+ascolta
+esci
+esamina troll
+prendi chiave
+scendi
+apri cella
+segui elfo
+
+est
+sali
+entra
+

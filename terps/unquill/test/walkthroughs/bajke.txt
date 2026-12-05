@@ -1,0 +1,301 @@
+# Bajke (Croatian), ZXDB 5987. No published solution: route derived from the game's own text (database dump) and play.
+# Wins on BAJKE.TAP and Bajke_Hr.tzx with 96% (the sum of all the score awards).
+# First line: a key press for the introduction.
+j
+# Four RADI (work for the shoemaker) so the fire can be lit on 24.6 between 1 and 4 at night.
+jz
+unut
+radi
+radi
+radi
+radi
+van
+si
+s
+sz
+j
+ji
+j
+ji
+uzmi makaze
+odrezi bradu
+s
+s
+z
+i
+j
+sz
+uzmi metlu
+j
+j
+si
+j
+zajasi metlu
+i
+j
+razjasi metlu
+z
+ji
+daj odsecenu
+daj cizme
+inve
+j
+sz
+s
+sz
+s
+jz
+s
+unut
+uzmi rakiju
+ukradi jevreja
+van
+jz
+z
+uzmi krcag
+s
+si
+ji
+uzmi vedro
+trazi dzep
+i
+ji
+ji
+i
+j
+i
+uzmi trud
+z
+si
+s
+s
+kolo
+uzmi dragulje
+jz
+j
+z
+z
+s
+jz
+j
+s
+s
+inve
+ceka
+zapali vatru
+s
+zajemi ponocnu
+z
+j
+zajemi podnevnu
+s
+ugasi vatru
+jz
+ji
+ji
+i
+j
+si
+j
+daj makaze
+daj crveno
+daj podnevnu
+daj trud
+daj seme
+daj rakiju
+zajasi metlu
+i
+j
+razjasi metlu
+polij vesticu
+oprti vesticu
+sz
+s
+s
+daj vesticu
+inve
+j
+j
+uzmi podnevnu
+uzmi trud
+uzmi rakiju
+s
+sz
+ji
+j
+daj zeleno
+daj podnevnu
+daj trud
+daj metlu
+daj rakiju
+j
+skini vlaha
+nalozi vlaha
+ji
+uzmi podnevnu
+uzmi trud
+uzmi rakiju
+j
+sz
+ji
+sz
+s
+si
+uzmi brasno
+i
+sakr furb
+daj vlaha
+uzmi mrtvacku
+jz
+sz
+z
+j
+jz
+mirc tirc
+uzmi buktinju
+zapali buktinju
+svuci jaknu
+obuci mrtvacku
+d
+d
+odvedi konja
+povedi konja
+j
+zaprezi zlatnu
+udji zlatnu
+z
+van
+z
+s
+jz
+j
+s
+si
+jz
+s
+sz
+j
+ji
+j
+daj zlatnu
+ji
+uzmi casu
+s
+s
+z
+i
+ji
+i
+ji
+ji
+i
+z
+i
+zajemi izvor
+z
+s
+jz
+j
+j
+unut
+jz
+i
+j
+daj vodu
+uzmi kobasice
+lezi
+s
+jz
+si
+van
+s
+ji
+sz
+s
+si
+si
+unut
+daj brasno
+daj trud
+daj jaknu
+daj rakiju
+daj kobasice
+uzmi burad
+van
+s
+jz
+i
+i
+j
+odpri skrinju
+uzmi pergament
+citaj pergament
+i
+s
+si
+van
+z
+i
+s
+j
+uzmi koso
+z
+i
+jz
+kosi travu
+nosi seno
+popni se
+ji
+si
+daj burad
+uzmi gnezdo
+si
+unut
+i
+i
+jz
+i
+z
+z
+uzmi krusko
+z
+van
+j
+z
+j
+sz
+daj krusko
+uzmi molitvenik
+s
+ji
+i
+j
+si
+si
+moli buket
+polij se
+s
+sz
+s
+jz
+j
+s
+si
+jz
+s
+ji
+citaj dokument
+# sleep so that the ending comes in daylight (the end text is not shown in the dark)
+lezi
+jz
+sz
+i
+si
+gnezdo glava
+roni
+uzmi blago
+uzmi devojku
+van
+i
+izgradi zamak
+daj buket

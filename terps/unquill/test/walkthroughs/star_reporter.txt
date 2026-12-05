@@ -1,0 +1,241 @@
+# Star Reporter (no published solution; route derived from the game's own text and by playing).
+# First line: key after the introduction. 'k' lines are key presses (Press any key).
+# Four objects at most can be carried; the lift buttons are B G 1 2 P.
+k
+break glass
+w
+get keys
+e
+s
+s
+unlock door
+w
+examine body
+k
+get uniform
+e
+n
+press button
+w
+press 2
+e
+s
+e
+s
+e
+open envelope
+get invitation
+w
+n
+w
+n
+press button
+w
+press 1
+e
+s
+s
+w
+get suit
+wear suit
+e
+n
+k
+n
+press button
+w
+press b
+e
+e
+e
+n
+get badge
+wear badge
+s
+w
+w
+press button
+w
+press 2
+e
+e
+n
+get matches
+s
+w
+drop invitation
+remove suit
+drop suit
+wear uniform
+press button
+w
+press g
+e
+n
+e
+e
+unlock door
+s
+examine shelves
+drop keys
+get relay
+get motor
+n
+w
+w
+s
+press button
+w
+press 2
+e
+n
+w
+u
+e
+e
+e
+s
+s
+s
+w
+w
+w
+n
+n
+fix box
+s
+s
+e
+e
+e
+n
+n
+n
+w
+w
+w
+d
+e
+s
+press button
+w
+press 1
+e
+e
+e
+examine wallet
+get card
+w
+w
+k
+press button
+w
+press p
+e
+insert card
+press button
+w
+press g
+e
+s
+s
+examine optics
+drop matches
+get whiskey
+w
+get glass
+e
+n
+n
+press button
+w
+press b
+e
+s
+s
+fix mixer
+n
+e
+s
+roll carpet
+open trapdoor
+d
+w
+get lemonade
+e
+n
+turn tap
+get rum
+s
+u
+n
+w
+s
+make cocktail
+get cocktail
+n
+n
+press button
+w
+press g
+e
+s
+s
+get matches
+get bucket
+n
+e
+n
+turn tap
+get water
+s
+s
+e
+get dinner
+w
+n
+w
+n
+drop cocktail
+drop bucket
+press button
+w
+press b
+e
+n
+e
+get gloves
+wear gloves
+w
+w
+get trolley
+e
+s
+press button
+w
+press g
+e
+s
+e
+e
+turn knob
+light gas
+cook dinner
+get dinner
+drop matches
+w
+w
+n
+get cocktail
+get bucket
+press button
+w
+press p
+e
+drop trolley
+s
+e
+give dinner
+k
+n
+give cocktail

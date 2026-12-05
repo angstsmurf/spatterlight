@@ -1,0 +1,58 @@
+# Operation Stallion, part 1 (no published solution; route derived by playing).
+# 'k' lines are key presses; the code ZX01 must be typed after the 2nd key.
+# Ends by saving the position for part 2.
+k
+k
+zx01
+k
+k
+k
+k
+search pocket
+examine keyring
+unlock drawer
+open drawer
+get all
+unlock cabinet
+open cabinet
+get all
+i
+drop all
+get file
+get flashlight
+i
+i
+answer phone
+k
+s
+w
+n
+n
+u
+e
+e
+se
+open bureau
+get pencil
+i
+nw
+s
+k
+k
+k
+k
+6
+11
+12
+13
+17
+18
+19
+20
+21
+22
+23
+k
+k
+k
+save

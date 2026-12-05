@@ -1,0 +1,39 @@
+# Kreen II - Realm of the Subterrainian (C64, Michael C. Martin). No published
+# solution; route derived from the game's database.
+# PARTIAL: the file's response table at $081F-$08F8 has been overwritten by
+# BASIC line links (00 36 08, 00 4B 08 ... at $082C-$08F8, identical in VICE),
+# so DOWN at the Tiny Island (and the UP exits underground) never match:
+# the sewer cannot be entered.
+# two key presses: title page, introduction
+
+
+s
+e
+get cup
+e
+get water
+drink water
+get water
+e
+e
+s
+get key
+n
+e
+d
+get gun
+get flashlight
+u
+w
+w
+w
+drink water
+get water
+s
+s
+s
+s
+unlock lid
+turn on
+d
+score

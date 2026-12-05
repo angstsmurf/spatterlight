@@ -1,0 +1,5 @@
+# Sweet Sixteen (C64; GB64 7692)
+# Solution source: casa Solution_20815 (not followed).
+# Not scripted beyond the opening: the game is built around sexual content
+# involving a minor, so only the start is checked.
+look

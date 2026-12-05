@@ -1,0 +1,94 @@
+# Volk (Slovene), part 2 (VOLK2.Z80). No published solution: route derived from the game's database.
+# Blank lines are key presses ("dalje..." pages) or empty inputs. Starts with part 1's password PREHOD;
+# ends on the ship 'Stari Volk' with the password for part 3 (not in the corpus), ZAROG.
+# key press: the loading screen
+
+prehod
+j
+v
+spre
+
+
+tuli
+
+spre
+slec trup
+vzem hlax
+vzem sraj
+vzem xevl
+oble hlax
+oble sraj
+oble xevl
+spre
+
+
+jej trup
+spre
+vzem loba
+z
+j
+j
+spre
+
+
+stis poli
+tuli
+odgr glav
+
+vzem les
+priq les
+z
+s
+s
+xaka xaka
+xaka
+xaka
+maha bakl
+
+
+
+
+xaka
+xaka
+xaka
+xaka
+xaka
+xaka
+xaka
+spre
+
+
+
+spre
+obri vrat
+spre
+
+
+razb vrat
+
+skox qens
+
+spre
+prei poli
+vzem svex
+vsta svex
+vzem knji
+spre
+
+
+sple dimn
+
+
+vsta roko
+spre
+vrzi loba
+
+
+sple qleb
+
+spre
+
+
+skox ladj
+# key press: the ending's dalje...
+

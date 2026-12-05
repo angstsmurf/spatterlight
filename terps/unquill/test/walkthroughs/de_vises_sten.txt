@@ -1,0 +1,282 @@
+# De Vises Sten (Swedish), no published solution: route derived from the game's database
+# key press for the loading screen
+
+n
+nv
+in
+sag
+so
+ta ris
+v
+in
+ge ris
+ut
+no
+in
+ge past
+ut
+o
+in
+unde kist
+ut
+sv
+hugg
+gor flot
+ta flot
+so
+ta rep
+at dade
+no
+in
+sag
+at past
+ut
+nv
+in
+ta floj
+ut
+no
+in
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+# the smith has finished the sabre by turn 50
+ta svar
+ut
+o
+sjos flot
+# key press after the crossing
+
+ta svar
+ta yxa
+ta rep
+ta floj
+ta karn
+unde bank
+no
+unde svar
+unde trol
+ta ring
+ta trol
+n
+ta lamp
+gnid lamp
+las lapp
+s
+s
+i
+pa ring
+hugg fing
+ta fing
+in fing
+vrid fing
+slap trol
+in
+unde rum
+ta bok
+oppn bok
+ta doku
+las doku
+# key press after the document
+
+las bok
+slap bok
+slap doku
+slap svar
+ta eldd
+slap rep
+spel floj
+slap floj
+upp
+in
+n
+plan karn
+upp
+n
+ned
+oppn luck
+ned
+# the four elements and their mixtures, in the rooms under the house
+slap lamp
+slap eldd
+# the vessels for room 47
+ta karl
+o
+fyll karl
+v
+ta karl
+n
+fyll karl
+o
+terr aqua
+s
+v
+ta karl
+s
+fyll karl
+n
+ta karl
+n
+fyll karl
+n
+igni aqua
+n
+n
+ta karl
+s
+fyll karl
+n
+ta karl
+o
+fyll karl
+s
+igni terr
+o
+# the vessels for room 48
+n
+s
+v
+ta karl
+o
+fyll karl
+v
+ta karl
+n
+fyll karl
+o
+terr aqua
+s
+v
+ta karl
+v
+fyll karl
+o
+ta karl
+n
+fyll karl
+v
+aire aqua
+s
+o
+ta karl
+o
+fyll karl
+v
+ta karl
+v
+fyll karl
+v
+terr aire
+n
+# the vessels for room 49
+s
+n
+n
+ta karl
+s
+fyll karl
+n
+ta karl
+n
+fyll karl
+n
+igni aqua
+n
+n
+ta karl
+v
+fyll karl
+o
+ta karl
+n
+fyll karl
+v
+aire aqua
+s
+o
+ta karl
+s
+fyll karl
+n
+ta karl
+v
+fyll karl
+s
+igni aire
+v
+# the vessels for room 50
+n
+s
+o
+ta karl
+s
+fyll karl
+n
+ta karl
+o
+fyll karl
+s
+igni terr
+n
+v
+ta karl
+o
+fyll karl
+v
+ta karl
+v
+fyll karl
+v
+terr aire
+o
+v
+ta karl
+s
+fyll karl
+n
+ta karl
+v
+fyll karl
+s
+igni aire
+s
+n
+o
+v
+ta lamp
+ta eldd
+upp
+upp
+s
+ned
+inaq aite
+# out through the garden gate and back to the river bank
+oppn dorr
+s
+nv
+no
+n
+nv
+# light the lamp before the dark passage
+tand
+in
+n
+kast pulv
+s
+s
+# the river has dried up
+v
+sv
+# key press after the villagers throw you out
+

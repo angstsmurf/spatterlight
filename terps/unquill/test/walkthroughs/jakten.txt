@@ -1,0 +1,98 @@
+# Jakten i Knäckebrohult (Swedish, ZX Spectrum)
+# No published solution: route derived from the game's own database.
+# Only one thing can be carried at a time.
+# Key press for the loading screen, then one for the introduction.
+
+
+undersok vagg
+riv vagg
+# the heath: the crowbar to the east breaks up the brick floor
+oster
+ta brac
+vast
+vast
+bryt golv
+slap brac
+# the rope, thrown up the tall pine in the valley
+soder
+ta rep
+oster
+vast
+kast rep
+upp
+undersok holk
+ta stav
+ned
+undersok kall
+# say the word on the staff, wave it: the door in the cave
+sag mellon
+svang stav
+slap stav
+ta mynt
+oster
+soder
+ned
+soder
+oster
+in
+kop tand
+ut
+slap tand
+norr
+soder
+slap fack
+# the medallion on the old engine, worn (worn things are not carried)
+soder
+upp
+ta medaljong
+pa medaljong
+ned
+norr
+# water from the spring in the valley, into the engine's tank
+vast
+ta span
+norr
+upp
+vast
+vast
+fyll span
+oster
+soder
+ned
+soder
+oster
+soder
+upp
+tom span
+ned
+norr
+vast
+norr
+slap span
+soder
+oster
+# light the torch with the matches, both on the ground
+tand fack
+ta fack
+vast
+norr
+# through the magic door into the old coal mine; the torch lights it
+norr
+slap fack
+soder
+ta span
+norr
+fyll span
+soder
+soder
+oster
+soder
+upp
+tom span
+slap span
+ned
+norr
+ta tand
+soder
+upp
+star lok

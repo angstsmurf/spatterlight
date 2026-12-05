@@ -1,0 +1,117 @@
+# Volk (Slovene), part 1 (VOLK1.Z80). No published solution: route derived from the game's database.
+# Blank lines are key presses ("dalje..." pages; random lightning flashes also wait for a key).
+# Ends at the mirror in the secret room with the password for part 2, PREHOD.
+# key presses: the loading screen and two "dalje..." pages
+
+
+
+j
+pris
+# key press: dalje...
+
+reci dan
+reci pili
+x
+reci dva
+# key press: the old man takes his beer
+
+reci sobo
+# key presses: the long story, the night falls, the old man locks me in
+
+
+
+
+odpr kovx
+
+pret play
+
+
+
+vzem xaso
+vzem qico
+pori xaso
+
+pori qico
+prem xaso
+vzem klju
+odpr vrat
+
+vzem stek
+poyk ogle
+
+
+odlo kovx
+odlo stek
+odlo qico
+
+vzem kred
+s
+nari zvez
+z
+
+
+vzem stol
+v
+d
+v
+prei knji
+
+
+
+
+vzem knji
+prel knji
+vzem zlat
+z
+j
+vzdi vizi
+
+pori zlat
+
+prem suli
+pret slik
+j
+odlo stol
+stop stol
+vzem mex
+odlo klju
+odlo knji
+vzem mex
+s
+
+s
+g
+j
+vzem sraj
+
+
+slec hlax
+odlo hlax
+slec povr
+odlo povr
+slec play
+odlo play
+slec klob
+odlo klob
+
+
+slec xevl
+
+
+odlo xevl
+oble sraj
+spi
+
+
+x
+
+s
+d
+z
+
+x
+v
+j
+j
+vsto ogle
+

@@ -1,0 +1,146 @@
+# Magus Part 1: The Dark Halls (DND Software), from CASA 1001
+# Solution_1356_Magus.txt (Terri Sheehan, 2006, Spectrum).
+# Empty lines are key presses: four for the title pages.
+# Diagonals must be NE, NW, SE, SW: the vocabulary reads SOUTHEAST as SOUT.
+
+
+
+
+inventory
+north
+up
+up
+take scroll
+cast spell
+now
+open scroll
+# two key presses for the verse pages
+
+
+down
+down
+south
+se
+up
+up
+take book
+cast spell
+think strength
+take book
+open book
+turn over
+# key press
+
+page 1
+# key press
+
+cast spell
+nopw
+down
+down
+nw
+cast spell
+aloud
+take cloak
+take page
+page 4
+east
+east
+east
+take yellow
+cast spell
+around
+take blue
+take page
+page 2
+west
+west
+cast spell
+leni alps
+west
+north
+up
+up
+north
+cast spell
+leni psla
+take page
+page 5
+south
+ne
+cast spell
+leni spla
+sw
+east
+cast spell
+leni aspl
+west
+se
+cast spell
+leni lspa
+nw
+sw
+cast spell
+leni ples
+ne
+west
+cast spell
+leni plas
+east
+nw
+cast spell
+leni spal
+se
+down
+down
+west
+cast spell
+leni pals
+south
+cast spell
+leni laps
+down
+down
+# key press: the words on the floor
+
+take amulet
+cast spell
+speak
+out now
+take page
+page 7
+cast spell
+speak
+ether
+take page
+page 11
+cast spell
+aloud
+take cloak
+take page
+cast spell
+see
+cast spell
+speak
+sdrow eht
+# key press: page 14
+
+wear ring
+left hand
+right hand
+down
+north
+west
+west
+spiral
+take page
+page 9
+close book
+speak
+epno
+agap
+tvsa
+end
+open
+pnfo
+score

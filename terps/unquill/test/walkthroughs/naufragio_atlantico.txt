@@ -1,0 +1,108 @@
+# Naufragio nell'Atlantico (Ted Barret = Bonaventura Di Bello, Viking 1986, Italian)
+# No published solution; route derived from the game's own text and tables.
+# Fire must be out by turn 70 and the bomb defused by turn 90; carry limit 4.
+# key: loading screen
+
+# key: title
+
+# CAMBUSA is the magazine password
+cambusa
+nord
+ovest
+nord
+esamina brandine
+prendi martello
+sud
+ovest
+nord
+esamina brandine
+prendi respiratore
+sud
+est
+est
+sud
+est
+sud
+esamina cassa
+prendi chiave
+nord
+colpisci bulloni
+svita bandiera
+prendi asta
+posa martello
+posa chiave
+sud
+prendi cassa
+nord
+nord
+entra
+prendi bombola
+esci
+sud
+ovest
+nord
+ovest
+ovest
+ovest
+ovest
+sposta grata
+posa cassa
+est
+nord
+prendi lenzuola
+lega lenzuola
+sud
+ovest
+scendi
+# key after the descent
+
+entra apertura
+libera harry
+posa asta
+nord
+prendi cacciavite
+sud
+entra apertura
+sali
+esamina soffitto
+svita placca
+posa cacciavite
+sali
+gira maniglia
+scendi
+scendi
+# key after the descent
+
+entra apertura
+posa respiratore
+posa bombola
+est
+prendi remi
+sud
+prendi pinza
+esamina casse
+prendi pistola
+nord
+# the fire is out, so the way east to the ladder is open
+est
+est
+spara serratura
+sud
+esamina segnalatore
+esamina segnalatore
+prendi bussola
+disinnesca bomba
+posa pinza
+posa pistola
+nord
+ovest
+sud
+prendi viveri
+nord
+est
+est
+nord
+entra
+inve
+scendi scialuppa
+

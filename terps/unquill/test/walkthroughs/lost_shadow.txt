@@ -1,0 +1,169 @@
+# Lost Shadow (T. Kingsmill, Data PD Library 1990), CPC.
+# No published solution: route derived from the game's own database.
+# Collect the ten ingredients, STORE each in the pot (5 points each),
+# 99 points in all, then DRINK ANTIDOTE.
+examine road
+# key press after "You have found something!!"
+ 
+north
+north
+get bag
+open bag
+drop bag
+east
+wait
+examine guard
+ 
+get gem
+west
+south
+east
+get bottle
+west
+west
+north
+ring bell
+# the bell message waits for a key
+ 
+north
+get pot
+unlock door
+store gem
+drop key
+down
+fill bottle
+store bottle
+up
+south
+south
+south
+east
+east
+south
+move junk
+# key press after "You have found something!!"
+ 
+get ladder
+north
+west
+west
+south
+south
+east
+drop ladder
+climb ladder
+south
+shake tree
+ 
+get leaf
+store leaf
+west
+north
+east
+north
+east
+east
+south
+south
+wait
+west
+south
+get bone
+get meat
+store bone
+north
+east
+south
+west
+examine table
+ 
+get water
+store water
+east
+south
+west
+west
+west
+north
+examine hay
+ 
+get axe
+south
+hit door
+west
+open container
+ 
+get flour
+store flour
+east
+east
+east
+east
+north
+north
+north
+north
+east
+east
+get rod
+west
+move plank
+down
+north
+# only four things can be carried
+drop axe
+get sand
+store sand
+get axe
+south
+up
+west
+south
+south
+south
+south
+east
+east
+give meat
+east
+down
+cast rod
+get shell
+open shell
+ 
+get pearl
+store pearl
+drop rod
+up
+east
+north
+north
+west
+west
+north
+hit door
+north
+north
+examine shelf
+ 
+get acid
+store acid
+drop axe
+south
+south
+south
+east
+north
+east
+north
+west
+south
+get gloves
+wear gloves
+north
+examine bees
+ 
+get honey
+store honey
+score
+drink antidote
