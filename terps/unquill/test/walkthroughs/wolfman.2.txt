@@ -1,12 +1,6 @@
 # Wolfman (CRL), part 2
 # Solution: CASA 851, Wolfman, Jacob Gunness (17/2-1991, v2)
-# Stops at the questions: SAY HELLO and SAY WHO ARE YOU are answered, but
-# every other question (SAY WHERE DO YOU LIVE ..., also SAY WHERE, SAY HOME,
-# WHERE DO YOU LIVE) gets "I say that but there is no response.." and
-# SAY FOLLOW ME "No I cannot say that yet".
-# key press
 
-# key press
 
 north
 say hello
@@ -14,3 +8,127 @@ say who are you
 say where do you live
 say where are you going
 say are you hungry
+say are you thirsty
+say are you sick
+say are you  tired
+say are you cold
+say are you lost
+say what is wrong
+say can i help  you
+say follow me
+# three key presses
+
+
+
+n
+look around
+examine  window
+pull curtains
+remove clothes
+get in bed
+kiss david
+# six key presses
+
+
+
+
+
+
+answer ashenlea
+# three key presses
+
+
+
+pretend to die
+# three key presses
+
+
+
+look around
+examine ceiling
+jump
+# key press
+
+d
+n
+e
+n
+w
+n
+w
+s
+w
+s
+search alcove
+get net
+get nail
+bend nail
+unravel net
+tie  cord to hook
+n
+e
+n
+e
+e
+u
+w
+w
+d
+examine grill
+lower hook
+u
+e
+e
+d
+w
+w
+unlock door
+n
+get sword
+get armour
+examine peg
+s
+e
+e
+u
+w
+w
+s
+kill guard
+# three key presses
+
+
+
+wear armour
+n
+e
+e
+s
+s
+say olaf
+remove armour
+jump
+# four key presses
+
+
+
+
+w
+# three key presses
+
+
+
+look around
+step trap
+# three key presses
+
+
+
+shout
+# two key presses
+
+
+thank hermit
+
+
+

@@ -1,9 +1,7 @@
 # Wolfman (CRL), part 1
 # Solution: CASA 851, Wolfman, Jacob Gunness (17/2-1991, v2)
-# Stops at the glade: the white bloom turns "pale blue", but the solution's
-# SMELL BLUE BLOOM answers "I cannot.." and SMELL BLOOM "Please be more
-# specific..." (also SMELL FLOWER, EAT BLOOM; waiting or another loop
-# does not help). Part 1's GIVE BOOK ending is not reached.
+# Departs from it with nine WAITs in the gallery, not one, and blank lines
+# for the key presses.
 # key press
 
 search room
@@ -91,3 +89,76 @@ east
 south
 south
 smell blue bloom
+w
+n
+e
+s
+wait
+# the monk speaks, then teleports: two key presses
+
+
+s
+w
+examine pool
+get bullrush
+e
+s
+get flint
+n
+e
+cut crust
+hit flint
+light bullrush
+w
+n
+n
+e
+throw flint
+n
+n
+w
+get coffin
+e
+s
+e
+e
+# wait until the monster follows: flag 17 counts the turns in the gallery
+# from 1; it wakes at 10, and HOWL needs it at 14 to 27
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+w
+w
+w
+w
+howl
+e
+# the fight and the sleep after it: five key presses
+
+
+
+
+
+e
+e
+e
+put coffin upright
+# key press
+
+put coffin in river
+enter coffin
+# two key presses
+
+
+s
+s
+s
+give book
+
+

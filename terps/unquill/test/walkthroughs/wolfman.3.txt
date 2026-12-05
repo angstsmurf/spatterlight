@@ -1,8 +1,5 @@
 # Wolfman (CRL), part 3
 # Solution: CASA 851, Wolfman, Jacob Gunness (17/2-1991, v2)
-# Stops at the temple doorway: TIE CHAIN ACROSS DOORWAY (and TIE CHAIN,
-# HANG/FIX/ATTACH CHAIN ...) answers "I can't."; the chain is carried.
-# INSERT DIAMOND IN RECESS on the altar also answers "I can't.".
 # key press
 
 # key press
@@ -43,3 +40,95 @@ south
 west
 south
 tie chain across doorway
+s
+e
+u
+examine  altar
+examine carving
+insert diamond in  recess
+sleep
+# four key presses
+
+
+
+
+d
+w
+examine wall
+press button
+# key press
+
+u
+# key press
+
+u
+u
+u
+look around
+examine flagstones
+look at moon
+# four key presses
+
+
+
+
+n
+# key press
+
+look around
+u
+open pouch
+throw pouch
+# two key presses, and I am back in the camp (the solution's D)
+
+
+examine body
+get  dagger
+examine hand
+cut fingers
+get log
+burn door
+u
+# key press
+
+unlock door
+# six key presses
+
+
+
+
+
+
+n
+pick  flower
+smell flower
+n
+give cloak to nardia
+e
+n
+n
+e
+n
+w
+n
+w
+n
+n
+n
+n
+e
+# key press
+
+eat flower
+# five key presses
+
+
+
+
+
+kiss nardia
+# the ending: four key presses
+
+
+
+

@@ -298,7 +298,7 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1153 rows (1093 win, 60 partial; `make -C test
+`test/walkthroughs.tsv` has 1153 rows (1105 win, 48 partial; `make -C test
 walk`), counting batches b01–b38, and the games with no
 published solution, worked out from their databases or RZX recordings. The
 games with a solution still left, **78**, each with its solution file on disk, are listed in
@@ -463,8 +463,8 @@ the session scratchpad on 2026-12-02. `test/games/` and
       three stores to flags 34, 25, 26, or the 6502 LDA/STA form), in
       memory or in the raw game file, as the CPC keeps its runner in a file
       of its own. The CPC Big Sleaze's LOOK now describes the room
-      (`sleazecpc` golden). The b37 Big Sleaze and b38 Wolfman scripts stop
-      where the fault was and need finishing.
+      (`sleazecpc` golden). The b37 Big Sleaze and b38 Wolfman scripts are
+      finished.
 - [ ] `cpcquill/cpc_tapes/Wolfman _UK_/Wolfman__ENGLISH__Part_1..3.cdt`:
       "No Quill database found" (the other CPC Wolfman tapes and the disk
       load).
@@ -485,8 +485,11 @@ Father of Darkness files, whose solution is CASA 854). Still to finish:
       the next (`parts.c`). The `.z80` snapshots wait for one more key at
       the start (`big_sleaze_z80.*`). The CPC Side B tape is in another
       folder than Side A, so `big_sleaze_4.2`/`.3` stay partial.
-- [ ] Wolfman (12 rows) stops where flags 25 and 26 were missing;
-      `walkjobs/b38w.json` is its batch.
+- [x] Wolfman (12 rows) all win. With flags 25 and 26 the blue bloom,
+      the questions to David and the chain work; the scripts needed the
+      rest of the solution, blank lines for the many key presses, and nine
+      WAITs in the gallery so the monster follows to the cliff, where HOWL
+      needs it. KILL GUARD itself moves south.
 - [ ] Snow Queen part 2 has only its opening; its part 1 ending loops
       without reading input, so the script stops before VIGILUM VIGILORUM.
 - [ ] Time Thief's wedge: two sentence objects inside a "You can see"
