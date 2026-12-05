@@ -285,6 +285,43 @@ static ushort early_runner_sysbase(ushort zxptr)
     return sysbase;
 }
 
+/* Whether an early runner keeps Kontrabant 2's clock. Its interrupt (IM 2,
+ * through 0x5D22 to 0x6141) runs every frame:
+ *
+ *	LD IX,0x5B00 ; LD HL,frames ; DEC (HL) ; JR NZ,done ; LD (HL),50
+ *	DEC (IX+0x1B) ; JR NZ,done ; LD (IX+0x1B),60
+ *	DEC (IX+0x1C) ; JR NZ,done ; LD (IX+0x1C),60
+ *	DEC (IX+0x1D)
+ *
+ * so flags 27-29 count down the seconds, minutes and hours from 60. The
+ * game starts it with flags 27-29 at 60, then sets 26 and 27 to 1; the
+ * frame counter starts at the byte the snapshot holds. The sign room lets
+ * the player north only while the minutes read 31-44 ("open at a quarter,
+ * shut at half"), and the vault door opens only in the first two hours. */
+static int countdown_runner_clock(ushort zxptr)
+{
+    static const short tick[] = {
+	0xDD, 0x21, 0x00, 0x5B, 0x21, -1, -1, 0x35, 0x20, -1, 0x36, 0x32,
+	0xDD, 0x35, 0x1B, 0x20, -1, 0xDD, 0x36, 0x1B, 0x3C,
+	0xDD, 0x35, 0x1C, 0x20, -1, 0xDD, 0x36, 0x1C, 0x3C,
+	0xDD, 0x35, 0x1D };
+    ushort a;
+    size_t i;
+
+    for (a = mem_base; a + sizeof tick / sizeof tick[0] < zxptr; a++)
+    {
+	for (i = 0; i < sizeof tick / sizeof tick[0]; i++)
+	    if (tick[i] >= 0 && zmem(a + i) != tick[i])
+		break;
+	if (i < sizeof tick / sizeof tick[0])
+	    continue;
+	zx_clock = ZX_CLOCK_COUNTDOWN;
+	zx_clock_frames = zmem(zword(a + 5));
+	return 1;
+    }
+    return 0;
+}
+
 /* Whether an early Spectrum runner keeps a clock, and where it starts it.
  * Bajke's starts it at 0x5F38, with XOR A; LD B,hour; LD C,day, into flags
  * 27-29 (IX+0x1B-0x1D), and an interrupt every 50th frame (0x5F8D) moves
@@ -297,7 +334,9 @@ static void early_runner_clock(ushort zxptr)
     static const uchar tick[] = { 0x21, 0x1B, 0x5B, 0x3E, 0x3C, 0x34, 0xBE };
     ushort a, found = 0;
 
-    zx_clock = 0;
+    zx_clock = ZX_CLOCK_NONE;
+    if (countdown_runner_clock(zxptr))
+	return;
     for (a = mem_base; a + 16 < zxptr; a++)
 	if (!memcmp(zxmemory + (a - mem_base), tick, sizeof(tick)))
 	    found = 1;
@@ -305,7 +344,7 @@ static void early_runner_clock(ushort zxptr)
 	if (!memcmp(zxmemory + (a - mem_base), start, sizeof(start))
 	    && zmem(a - 5) == 0xAF && zmem(a - 4) == 0x06 && zmem(a - 2) == 0x0E)
 	{
-	    zx_clock = 1;
+	    zx_clock = ZX_CLOCK_BAJKE;
 	    zx_clock_hour = zmem(a - 3);
 	    zx_clock_day = zmem(a - 1);
 	    return;

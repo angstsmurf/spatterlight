@@ -169,9 +169,13 @@ extern FILE *infile;		/* the game file */
 
 /* The database header. */
 extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
-/* A runner's clock in flags 27-29, the minutes, hours and day, which a
- * real second moves on a minute (Bajke), and where it starts. */
-extern uchar zx_clock, zx_clock_hour, zx_clock_day;
+/* An early runner's clock in flags 27-29 (see early_runner_clock()):
+ * Bajke's minutes, hours and day, which a real second moves on a minute,
+ * and where it starts; or Kontrabant 2's seconds, minutes and hours, which
+ * count down from 60 in real time, and where its frame counter starts. */
+enum { ZX_CLOCK_NONE, ZX_CLOCK_BAJKE, ZX_CLOCK_COUNTDOWN };
+extern uchar zx_clock, zx_clock_hour, zx_clock_day, zx_clock_frames;
+void clock_after_tape(long frames);
 extern char dbver;		/* 0: an early Spectrum game; 5: C64;
 				 * 10: a later Spectrum game, or CPC */
 extern int early_counts[3];	/* an early game's objects, locations and

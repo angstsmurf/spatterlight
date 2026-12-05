@@ -280,13 +280,15 @@ uchar runact(ushort ccond,uchar noun)
 	    break;
 	case ACT_SAVE:
 	    cdone = savegame() ? 3 : 2;
+	    clock_after_tape(1500);
 	    break;
 	case ACT_LOAD:
 	    loadgame();
+	    clock_after_tape(170);
 	    cdone=2;
 	    break;
 	case ACT_TURNS:
-	    if (zx_clock)
+	    if (zx_clock == ZX_CLOCK_BAJKE)
 	    {
 		status_bar(clock_status, 1);	/* at AT 0,1 */
 		break;

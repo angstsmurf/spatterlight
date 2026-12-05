@@ -82,6 +82,7 @@
 - Where a game ends a line of a location description by filling the rest of the screen's row with spaces, the next line starts on a line of its own, as on the original screen. Before, it ran on in the same paragraph. *Blizzard Pass* on the C64 keeps the paragraphs of its introduction and puts each location's exits on a line of their own.
 - A ZX Spectrum game made with another system is no longer taken for a Quill game because a table in it happens to contain the byte pattern UnQuill looks for. *A Shadow on Glass*, a *Graphic Adventure Creator* game, now gets a message that it isn't a Quill game, instead of a few blank lines and "Invalid address requested".
 - Commodore 64 Quill games can be added to the library from their tape (.t64) and disk (.d64) images. These games are crunched, so the library now unpacks the image to find the game in it. Before, *Blizzard Pass* was the only C64 Quill game it recognised. Disks of the Scott Adams, Plus and TaylorMade games are still recognised first, so adding them is no slower.
+- *Kontrabant 2* keeps its runner's clock, which counts down the minutes from the start of the game, so the gate past the sign room opens at a quarter past the hour and the game can be finished. Before, the clock stood still and the way north stayed shut.
 
 ### General
 - Crunched Commodore 64 games of Scott Adams, TaylorMade and the Quill unpack about 40% faster on average, and a program that never finishes unpacking is given up on sooner: within a tenth of a second instead of up to a quarter of a second.

@@ -83,17 +83,33 @@ s
 s
 z
 jz
-# the sign room ("u cetvrt otvoren u pola zatvoren"): the response entry for
-# north needs CHANCE 20 and flag 28 in 31..44; flag 28 is never set by the
-# game and stays below 30 here, so north never opens (600 tries checked).
-# The rest of the translated list is kept but does not get anywhere.
+# the sign room ("u cetvrt otvoren u pola zatvoren"): north opens with CHANCE
+# 20 while the runner's clock (flag 28, minutes counting down from 60) is in
+# 31..44; at 10 seconds a command that is from about command 96 on
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
+s
 s
 s
 s
 s
 s
 baci spectrum
-uzmi jantar
+uzmi cilibar
 z
 j
 j
@@ -253,7 +269,7 @@ z
 si
 si
 unutra
-sadni lipu
+posadi lipu
 j
 j
 s
@@ -280,3 +296,4 @@ ubij posast
 uzmi kljuc
 z
 odkljucaj vrata
+

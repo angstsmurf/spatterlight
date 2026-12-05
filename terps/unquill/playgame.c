@@ -50,6 +50,7 @@ typedef struct UndoState {
 /* A ring of the last MAX_UNDOS snapshots: undo_count of them, the newest
  * just before undo_next. */
 static time_t clock_last;		/* when clock_tick() last ran */
+static uchar clock_frames;		/* the countdown clock's frame counter */
 static UndoState undos[MAX_UNDOS];
 static int undo_next = 0;
 static int undo_count = 0;
@@ -305,11 +306,12 @@ void initgame(void)
 
     if (zx_clock)
     {
-	/* As Bajke's runner starts it, then sets flags 26 and 27 to 1. */
+	/* As the runner starts it, then sets flags 26 and 27 to 1. */
 	flags[26] = 1;
 	flags[27] = 1;
-	flags[28] = zx_clock_hour;
-	flags[29] = zx_clock_day;
+	flags[28] = zx_clock == ZX_CLOCK_BAJKE ? zx_clock_hour : 60;
+	flags[29] = zx_clock == ZX_CLOCK_BAJKE ? zx_clock_day : 60;
+	clock_frames = zx_clock_frames;
 	clock_last = time(NULL);
     }
 
@@ -588,17 +590,49 @@ static void tick_flags_each_turn(void)
     if (is_dark() && flags[10]) flags[10]--;
 }
 
-/* Print one of the four prompts at random, and read the player's line. */
+/* The countdown clock's frames, as its interrupt counts them. */
+static void countdown_frames(long frames)
+{
+    while (frames-- > 0)
+    {
+	if (--clock_frames) continue;
+	clock_frames = 50;
+	if (--flags[27]) continue;
+	flags[27] = 60;
+	if (--flags[28]) continue;
+	flags[28] = 60;
+	flags[29]--;
+    }
+}
+
+/* The countdown runner stops its interrupts while the tape runs, then moves
+ * the clock on by a set number of frames: 1500 after SAVE (0x663A), 170
+ * after LOAD (0x65A0). The time the file dialog took does not count. */
+void clock_after_tape(long frames)
+{
+    if (zx_clock != ZX_CLOCK_COUNTDOWN)
+	return;
+    clock_last = time(NULL);
+    countdown_frames(frames);
+}
+
 /* Move the runner's clock on (see zx_clock) by the real seconds the
- * player took over a command, a game minute each, or by 10 in testing.
- * At the end of day 30 the runner resets the machine; here the game
- * starts again. */
+ * player took over a command, or by 10 in testing. Bajke's runner counts a
+ * game minute for each; at the end of day 30 it resets the machine, and
+ * here the game starts again. The countdown runner counts 50 frames a
+ * second. */
 static void clock_tick(void)
 {
     time_t now = time(NULL);
     long secs = gli_determinism ? 10 : (long)(now - clock_last);
 
     clock_last = now;
+    if (zx_clock == ZX_CLOCK_COUNTDOWN)
+    {
+	if (secs > 0)
+	    countdown_frames(secs * 50);
+	return;
+    }
     while (secs-- > 0)
     {
 	if (++flags[27] < 60) continue;
@@ -613,6 +647,7 @@ static void clock_tick(void)
     }
 }
 
+/* Print one of the four prompts at random, and read the player's line. */
 static void read_command(char *buf, int cap)
 {
     /* The CPC's prompts start with a row of spaces, to move the cursor down
