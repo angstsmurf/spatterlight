@@ -1,0 +1,123 @@
+# Enigma
+# From CASA solution 19654 "Enigma" (no author named)
+# for the C64 game by Wesley Noles; the Spectrum ENIGMA.SNA is a different game
+# key press for the title page
+
+s
+s
+talk bojo
+e
+e
+push pill
+get coin
+w
+w
+n
+n
+inse coin
+use phon
+make appo
+s
+w
+# key press: shown into the exam room
+
+get anes
+get equi
+s
+get pen
+e
+e
+e
+give anes
+pull teet
+drop anes
+drop equi
+get quil
+w
+w
+s
+e
+give teet
+go stor
+get bag
+s
+w
+w
+get kit
+w
+get file
+get cutt
+e
+e
+n
+n
+cut wire
+drop cutt
+get wire
+s
+s
+s
+get buck
+w
+get wate
+e
+e
+thro quil
+get helm
+wear helm
+e
+buil skys
+go skys
+u
+n
+go barr
+remo helm
+drop helm
+e
+n
+e
+get acid
+w
+w
+get copp
+get zinc
+e
+n
+w
+w
+s
+get cont
+pour acid
+n
+e
+e
+n
+make batt
+inse batt
+get elec
+s
+s
+w
+get scra
+get pipe
+e
+n
+w
+n
+smel meta
+cast meta
+wait
+get key
+s
+w
+n
+open cabi
+get bach
+s
+w
+inse pipe
+tune orga
+play bach
+go pass
+get cert
+writ name

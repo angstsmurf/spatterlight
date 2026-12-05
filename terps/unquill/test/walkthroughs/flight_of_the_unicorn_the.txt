@@ -1,0 +1,283 @@
+# The Flight of the Unicorn (Jeff Tullin, Flight 19 Software)
+# From CASA 2079, Solution_6854_Flight_of_the_Unicorn.txt, walkthrough by Dorothy Millard (C64 version)
+# key presses: the two introduction pages
+
+
+examine lily
+wait
+wait
+wait
+wait
+swim
+drink potion
+get potion
+look
+west
+raise portcullis
+west
+south
+up
+examine door
+get keys
+unlock door
+drop keys
+west
+get raven
+examine raven
+down
+south
+get spade
+north
+down
+north
+west
+south
+get horseshoe
+pull horseshoe
+get horseshoe
+north
+east
+north
+north
+get seed
+south
+west
+drop horseshoe
+redefine
+get ring
+wear ring
+east
+south
+west
+west
+west
+read noticeboard
+south
+drop seed
+help
+say toad
+remove ring
+drop ring
+west
+# the Princess has turned me into a frog: drink the potion, pick everything up
+drink potion
+get potion
+redefine
+get spade
+get raven
+down
+south
+dig
+drop spade
+redefine
+get file
+get soil
+north
+up
+east
+fill plantpot
+get seed
+plant seed
+south
+get cockerel
+north
+north
+north
+up
+up
+west
+read sign
+east
+north
+west
+drop cockerel
+get comb
+east
+east
+push statue
+north
+west
+get gown
+south
+south
+down
+down
+south
+east
+drop gown
+get knife
+east
+east
+east
+east
+# the Princess has turned me into a frog: drink the potion, pick up what I dropped
+drink potion
+get potion
+get comb
+get knife
+get raven
+get file
+east
+comb hair
+redefine
+get hairpin
+north
+up
+up
+get wig
+cut wig
+drop knife
+get wig
+down
+down
+south
+drop hairpin
+west
+west
+west
+west
+west
+drop raven
+get gown
+wear gown
+wear wig
+west
+south
+climb beanstalk
+west
+north
+up
+get harp
+examine harp
+down
+south
+east
+down
+remove wig
+drop wig
+remove gown
+drop gown
+drop harp
+north
+east
+east
+# the Princess has turned me into a frog: drink the potion, pick up what I dropped
+drink potion
+get potion
+get file
+east
+north
+up
+get hay
+redefine
+get saddle
+down
+south
+east
+east
+north
+north
+east
+north
+west
+north
+west
+read placard
+south
+west
+south
+south
+examine unicorn
+mount unicorn
+feed unicorn
+saddle unicorn
+mount unicorn
+get unicorn
+east
+east
+south
+west
+south
+south
+west
+west
+west
+west
+west
+drop unicorn
+south
+get harp
+west
+down
+west
+play harp
+south
+# the Princess has turned me into a frog: drink the potion, pick up what I dropped
+drink potion
+get potion
+get harp
+get file
+examine painting
+north
+north
+file bars
+drop file
+east
+get witch
+west
+south
+play harp
+east
+up
+east
+north
+east
+north
+north
+west
+get sovereign
+east
+get book
+read book
+drop book
+south
+get paper
+read paper
+drop paper
+south
+west
+south
+west
+south
+drop sovereign
+down
+get crown
+# four harmless turns: the Princess casts her spell every so often; this way she strikes outside the snake junction
+look
+look
+look
+look
+up
+north
+# departure: the solution says W, N, E; here the way to the witch is down the stairs and past the snake
+down
+west
+play harp
+north
+east
+# the Princess has turned me into a frog: drink the potion, pick up what I dropped
+drink potion
+get potion
+get harp
+get crown
+wear crown
+get witch
+west
+south
+east
+drop harp
+up
+east
+# departure: the unicorn waits in the passage north of the main yard, where it was dropped
+north
+mount unicorn

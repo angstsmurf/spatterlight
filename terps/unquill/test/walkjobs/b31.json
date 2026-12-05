@@ -1,0 +1,176 @@
+[
+ {
+  "id": 266,
+  "slug": "ice_station_zero",
+  "title": "Ice Station Zero",
+  "alts": [
+   "Ice Station Zero"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/268_Ice_Station_Zero/Solution_370_Ice_Station_Zero.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/8th Day/ICEZERO.SNA",
+   "c64quill/gb64-other/ICESTATZ_10606_01/ICESTATZ.D64"
+  ]
+ },
+ {
+  "id": 274,
+  "slug": "into_the_mystic",
+  "title": "Into the Mystic",
+  "alts": [
+   "Into the Mystic"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/280_Into_the_Mystic/Solution_15016_Into_the_Mystic.txt",
+   "games/solutions/casa/280_Into_the_Mystic/Solution_1954_Into_the_Mystic.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/INTOMYST_10397_01/INTOMYST.T64"
+  ]
+ },
+ {
+  "id": 276,
+  "slug": "island_of_spies",
+  "title": "Island of Spies",
+  "alts": [
+   "Espionage Island - Island of Spies",
+   "Island of Spies"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/187_Espionage_Island/Solution_249_Espionage_Island.txt",
+   "games/solutions/casa/187_Espionage_Island/Solution_8064_Espionage_Island.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/ESPIONI1_10172_02/ESPIONI1.T64",
+   "c64quill/gb64/ISLANDOS_03845_02/ISLANDOS.T64"
+  ]
+ },
+ {
+  "id": 279,
+  "slug": "jack_and_the_beanstalk",
+  "title": "Jack and the Beanstalk",
+  "alts": [
+   "Jack and the Beanstalk"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1160_Jack_and_the_Beanstalk/Solution_1570_Jack_and_the_Beanstalk.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JACKATB4_16665_01/JACKATB4.T64"
+  ]
+ },
+ {
+  "id": 285,
+  "slug": "jason_of_the_argonauts",
+  "title": "Jason of the Argonauts",
+  "alts": [
+   "Jason and the Argonauts",
+   "Jason of the Argonauts"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/292_Jason_of_the_Argonauts/Solution_400_Jason_of_Argonauts.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JASONOTA_10370_01/JASONOTA.D64",
+   "cpcquill/tosec_dsk/Jason of the Argonauts _1990__Simon Avery_/Jason of the Argonauts (1990)(Simon Avery).dsk",
+   "guild/Jason And The Argonauts.tzx"
+  ]
+ },
+ {
+  "id": 290,
+  "slug": "joe_dick_private_investigato",
+  "title": "Joe Dick - Private Investigator",
+  "alts": [
+   "Joe Dick - Private Investigator"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/4790_Joe_Dick_Private_Investigator/Solution_8235_Joe_Dick_Private_Investigator.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JOEDICK_10862_01/JOEDICK.T64"
+  ]
+ },
+ {
+  "id": 293,
+  "slug": "jolly_jack_s_run_ashore",
+  "title": "Jolly Jack's Run Ashore!",
+  "alts": [
+   "Jolly Jack's Run Ashore!"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/2973_Jolly_Jack_s_Run_Ashore/Solution_6969_Jolly_Jacks_Run_Ashore.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/JOLLYJCK_15095_01/JOLLYJCK.T64"
+  ]
+ },
+ {
+  "id": 296,
+  "slug": "journey_to_the_centre_of_edd",
+  "title": "Journey to the Centre of Eddie Smith's Head",
+  "alts": [
+   "Journey to the Centre of Eddie Smith's Head"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/296_Journey_to_the_Centre_of_Eddie_Smith_s_Head/Solution_6968_Journey_Centre_of_Eddie_Smiths_Head.txt"
+  ],
+  "other_refs": [
+   "Sinclair User 1992-2 p35; Sinclair User 1992-3 p46; Sinclair User 1992-4 p32; Sinclair User 1992-5 p38"
+  ],
+  "files": [
+   "c64quill/gb64/JOURNEYE_14770_01/JOURNEYE.T64",
+   "zxdb/0006518 Journey to the Centre of Eddie Smith_s Head/EDDIESMI.Z80",
+   "zxdb/0006518 Journey to the Centre of Eddie Smith_s Head/Journey To The Centre Of Eddie Smith's Head - Alternate.tzx",
+   "zxdb/0006518 Journey to the Centre of Eddie Smith_s Head/Journey To The Centre Of Eddie Smith's Head.tzx"
+  ]
+ },
+ {
+  "id": 315,
+  "slug": "land_of_the_giants",
+  "title": "Land of the Giants",
+  "alts": [
+   "Land of the Giants"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5061_Land_of_the_Giants/Solution_8774_Land_of_the_Giants_Dorothy_Millard.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/L-giants/L-GIANTS.D64"
+  ]
+ },
+ {
+  "id": 316,
+  "slug": "land_of_the_purple_sea",
+  "title": "Land of the Purple Sea",
+  "alts": [
+   "Land of the Purple Sea"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5062_Land_of_the_Purple_Sea/Solution_8746_Land_of_the_Purple_Sea_Dorothy_Millard.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Purp-sea/PURP-SEA.D64",
+   "c64quill/gb64/LANDOFPS_04248_01/LANDOFPS.T64"
+  ]
+ }
+]

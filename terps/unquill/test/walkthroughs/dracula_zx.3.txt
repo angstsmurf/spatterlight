@@ -1,0 +1,190 @@
+# Dracula (CRL), part 3: The Hunt (Spectrum)
+# From CASA solution 200 "Dracula" by Jacob Gunness (v2, 2010 fixes by Jim Grimwood)
+# the Spectrum snapshot/tape takes the first line as a key press
+
+# key press for the introduction
+
+w
+w
+look chair
+get coat
+look pocket
+e
+s
+e
+e
+n
+buy newspaper
+read news
+turn page
+read news
+e
+n
+w
+look s
+e
+s
+s
+n
+w
+w
+w
+n
+e
+e
+sleep
+# key press
+
+w
+w
+s
+e
+e
+e
+s
+stratford
+w
+s
+s
+# key press: the train
+
+hawkins and co
+# three key presses
+
+
+
+w
+w
+w
+n
+e
+e
+sleep
+w
+get notes
+look desk
+get key
+drop notes
+w
+u
+unlock door
+# key press
+
+look around
+get net
+w
+# key press
+
+w
+e
+d
+s
+w
+w
+w
+w
+climb tree
+throw net
+# two key presses
+
+
+w
+s
+w
+w
+w
+n
+w
+n
+w
+s
+e
+s
+s
+s
+w
+n
+w
+get stone
+s
+e
+e
+e
+e
+e
+look hut
+smash window
+w
+w
+w
+w
+w
+s
+s
+e
+e
+look around
+fell tree
+w
+s
+give axe
+n
+e
+u
+# key press
+
+n
+w
+look around
+d
+# key press
+
+get handle
+s
+get sack
+get hay
+n
+e
+e
+n
+get  drawer
+look cupboard
+sharpen handle
+s
+# key press: the drawer is discarded
+
+e
+e
+look around
+empty sack
+remove monocle
+# wait until the sun shines on the door
+wait
+wait
+wait
+wait
+wait
+focus monocle
+drop flowers
+d
+look around
+drop corn
+wait
+wait
+# two key presses: the Count
+
+
+u
+look around
+look tomb
+remove remains
+wait
+e
+e
+e
+e
+# key presses through the ending
+
+
+
+

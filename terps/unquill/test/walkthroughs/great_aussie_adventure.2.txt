@@ -1,0 +1,658 @@
+# The Great Aussie Adventure, Part 2: Treasure Hunt (C64 Quill, AUSSIE-A.D64 part 2)
+# Solution: CASA 235, Solution_7135_Great_Aussie.txt, walkthrough by Dorothy Millard (C64 version)
+# Diagonals must be typed SE/SW/NE/NW: the game reads SOUTHEAST as SOUTH (first four letters)
+# answer the "load a saved position?" question
+n
+examine ceiling
+examine beam
+examine signs
+get signs
+# key press (>>SPACE<<)
+
+west
+examine locals
+talk locals
+examine hat
+get hat
+listen
+talk owner
+buy beer
+get beer
+give beer
+get mat
+examine mat
+out
+read signpost
+# key press (>>SPACE<<)
+
+drop mat
+north
+# key press (>>SPACE<<)
+
+examine garden
+search garden
+get hammer
+examine hammer
+examine cottage
+examine door
+examine slats
+remove nails
+climb window
+examine table
+get glue
+examine table
+get mug
+examine mug
+out
+south
+drop glue
+drop mug
+east
+ne
+south
+south
+swim river
+east
+cross tree
+# key press (>>SPACE<<)
+
+cross tree
+west
+examine shelter
+enter shelter
+get rope
+help
+shout
+# key press (>>SPACE<<)
+
+east
+tie rope
+get rope
+throw rope
+cross tree
+get rope
+tie rope
+north
+east
+ne
+break tea
+get tea
+read sign
+examine kookaburra
+get whistle
+sw
+west
+south
+cross tree
+# key press (>>SPACE<<)
+
+west
+swim river
+north
+north
+sw
+west
+drop tea
+get glue
+east
+examine dogwood
+get axe
+north
+examine slit
+get cup
+examine cup
+pick fern
+north
+ne
+north
+move rock
+# key press (>>SPACE<<)
+
+get glass
+north
+search bark
+get rat
+get rat
+examine rat
+south
+west
+fill cup
+east
+south
+south
+up
+examine dingo
+give rat
+blow whistle
+up
+north
+north
+# key press (>>SPACE<<)
+
+north
+help
+blow whistle
+north
+get matchbox
+examine matchbox
+south
+south
+down
+drop whistle
+north
+up
+enter porthole
+light match
+examine corner
+get bucket
+# key press (>>SPACE<<)
+
+out
+examine bucket
+put glue
+in cup
+# key press (>>SPACE<<)
+
+fix bucket
+drop cup
+down
+north
+west
+fill bucket
+east
+south
+south
+west
+sw
+wash axe
+get axe
+ne
+east
+north
+up
+chop sapling
+get sapling
+drop axe
+down
+south
+west
+sw
+west
+drop glass
+north
+# key press (>>SPACE<<)
+
+examine tree
+examine nest
+climb tree
+poke nest
+drop sapling
+examine nest
+get button
+south
+south
+examine tree
+climb tree
+drop button
+climb tree
+se
+examine rubbish
+search rubbish
+get picture
+search rubbish
+get tweezers
+east
+south
+examine twigs
+get twig
+se
+examine swing
+get screw
+ride roundabout
+get box
+talk child
+swing swing
+slide slide
+north
+drop matchbox
+drop tweezers
+east
+cross tree
+# key press (>>SPACE<<)
+
+south
+examine haystack
+search haystack
+search haystack
+search haystack
+get knickers
+examine knickers
+wear knickers
+remove elastic
+drop knickers
+make sling
+# key press (>>SPACE<<)
+
+north
+north
+east
+sit seat
+get needle
+examine picture
+examine farmyard
+put needle
+in haystack
+# key press (>>SPACE<<)
+
+west
+south
+cross tree
+# key press (>>SPACE<<)
+
+west
+drop bucket
+drop apple
+drop rat
+drop box
+swim river
+north
+north
+sw
+west
+drop needle
+drop sling
+east
+ne
+south
+get branch
+south
+throw branch
+swim river
+get box
+swim river
+north
+north
+sw
+west
+get mat
+get glass
+read writing
+put mat
+in box
+drop box
+get mug
+east
+drop glass
+ne
+south
+south
+swim river
+get rat
+get apple
+drop mug
+east
+cross tree
+# key press (>>SPACE<<)
+
+east
+north
+pick flower
+north
+examine snake
+go path
+# key press (>>SPACE<<)
+
+throw rat
+go path
+down
+up
+west
+throw apple
+west
+search bush
+follow footprints
+examine table
+get knife
+examine knife
+search rubbish
+get glove
+examine koala
+south
+sw
+west
+south
+east
+down
+north
+crawl under
+get t
+wear t
+out
+north
+examine rocks
+get net
+examine net
+south
+up
+drop glove
+drop knife
+west
+cross tree
+# key press (>>SPACE<<)
+
+west
+swim river
+north
+north
+east
+north
+north
+west
+get bag
+examine bag
+east
+south
+sw
+south
+south
+west
+drop flower
+east
+ne
+south
+south
+swim river
+drop bag
+east
+cross tree
+# key press (>>SPACE<<)
+
+east
+get knife
+down
+get seaweed
+# The ledge is random (stay / slip back / wave into the sea / washed down the beach), and is
+# rolled again every turn spent on it. Two LOOKs here give: on the ledge, kelp cut, slip back down.
+look
+look
+climb ledge
+cut kelp
+# key press (>>SPACE<<) after slipping back down to the beach
+
+drop net
+drop kelp
+drop knife
+# two LOOKs: the wave washes you further down the beach, as the solution wants
+look
+look
+climb ledge
+# key press (>>SPACE<<)
+
+plait seaweed
+knot rope
+throw rope
+# key press (>>SPACE<<)
+
+climb rope
+get paper
+climb rope
+get paper
+climb rope
+nw
+east
+down
+# 20 LOOKs (found by trial): on the ledge, take the paper, then slip back to the beach
+# (most turns bring the wave, which soaks the paper)
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+climb ledge
+get paper
+# key press (>>SPACE<<)
+
+examine paper
+up
+west
+cross tree
+# key press (>>SPACE<<)
+
+west
+fold paper
+into plane
+# key press (>>SPACE<<)
+
+fly plane
+swim river
+get plane
+north
+north
+sw
+west
+unfold plane
+fold paper
+into boat
+drop boat
+east
+ne
+south
+south
+swim river
+east
+cross tree
+north
+east
+look under
+get money
+west
+south
+east
+down
+north
+north
+examine boat
+enter boat
+give money
+# key press (>>SPACE<<)
+
+get screw
+enter boat
+# key press (>>SPACE<<)
+
+south
+south
+examine pool
+get spade
+examine spade
+up
+north
+north
+# the solution goes N, N; from the closed path it is GO PATH again
+go path
+get watch
+down
+dig sand
+get penny
+west
+follow footprints
+south
+sw
+west
+examine tree
+south
+cross tree
+# key press (>>SPACE<<)
+
+west
+drop bark
+get bag
+drop spade
+drop screw
+put watch
+in bag
+swim river
+north
+north
+sw
+west
+drop bag
+east
+ne
+south
+south
+swim river
+get screw
+swim river
+north
+north
+sw
+west
+drop screw
+east
+ne
+south
+south
+swim river
+get spade
+enter shelter
+examine shelter
+examine droppings
+get droppings
+move droppings
+# key press (>>SPACE<<)
+
+get candle
+examine candle
+out
+get matchbox
+light match
+light fire
+drop matchbox
+get mug
+examine mug
+put candle
+in mug
+melt candle
+get tweezers
+get ball
+drop tweezers
+swim river
+north
+north
+sw
+west
+drop ball
+east
+ne
+south
+south
+swim river
+east
+cross tree
+# key press (>>SPACE<<)
+
+east
+get glove
+down
+get net
+north
+examine sea
+get jar
+south
+drop net
+up
+examine mound
+wear glove
+get ant
+drop glove
+west
+cross tree
+# key press (>>SPACE<<)
+
+west
+swim river
+north
+north
+sw
+west
+drop jar
+east
+ne
+south
+south
+swim river
+get bucket
+examine bucket
+east
+cross tree
+# key press (>>SPACE<<)
+
+east
+down
+get net
+get kelp
+plug hole
+# 5 LOOKs (found by trial) so that the wave washes Red into the sea
+look
+look
+look
+look
+look
+climb ledge
+# a turn on the ledge; the wave comes on this turn
+look
+# key press (>>SPACE<<)
+
+examine sea
+catch fish
+swim
+fill bucket
+put fish
+in bucket
+# key press (>>SPACE<<)
+
+# 6 LOOKs (found by trial) so that the wave washes Red further down the beach
+look
+look
+look
+look
+look
+look
+climb ledge
+# key press (>>SPACE<<)
+
+# harmless turn left from the search for the number of LOOKs
+look
+climb rope
+south
+north
+get bag
+get watch
+drop bag
+get jar
+get flower
+get tea
+get ball
+get screw
+get needle
+get sling
+get box
+get boat
+west
+# the win (YOU HAVE WON FIRST PRIZE) then waits for >>SPACE<<; EOF ends the run

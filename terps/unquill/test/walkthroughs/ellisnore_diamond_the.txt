@@ -1,0 +1,378 @@
+# The Ellisnore Diamond
+# From CASA solution 221 "Ellisnore Diamond" (Wibble and Blim)
+# the game does not know ENTER; IN is used for every ENTER of the solution
+# three key presses for the introduction
+
+
+
+# the solution's churchyard route (n, n, w, ne, s) does not reach the key in
+# this version; it lies under the grass n, n, n, sw from the first churchyard
+nw
+n
+n
+n
+n
+sw
+search grass
+# key press
+
+get key
+# back to the cottage: one more south than the solution
+s
+se
+s
+s
+unlock door
+# key press
+
+in
+u
+e
+in
+tidy room
+# key press
+
+get candle
+out
+w
+w
+in
+examine room
+out
+e
+d
+out
+drop key
+s
+in
+# SEARCH, not EXAMINE, finds the satchel
+search desks
+# key press
+
+get satchel
+wear satchel
+out
+# the slab churchyard is north of the cottage in this version, the church east
+n
+n
+examine slab
+sit on slab
+look
+u
+s
+e
+in
+n
+# three key presses: the knocking under the church
+
+
+
+n
+pray
+# two key presses
+
+
+s
+out
+w
+n
+d
+se
+examine casks
+search casks
+# key press
+
+get crowbar
+hide
+# five key presses: the smugglers
+
+
+
+
+
+d
+# key press: the fall
+
+get beard
+# key press
+
+get locket
+examine locket
+# too much to carry here: the crowbar goes into the satchel now, not later
+put crowbar in satchel
+open locket
+# key press
+
+read paper
+# two key presses
+
+
+u
+u
+u
+u
+put locket in satchel
+put key in satchel
+get bag
+examine bag
+d
+d
+d
+d
+nw
+u
+# the parson is in the market square, south-east of the cottage
+s
+s
+e
+show paper
+nw
+in
+u
+w
+in
+# SEARCH, not EXAMINE, finds the bible; key press
+search room
+
+# hands are full: the bag goes into the satchel first
+put bag in satchel
+get bible
+# CHECK VERSES, not EXAMINE BIBLE; key press
+check verses
+
+put bible in satchel
+get permit
+examine permit
+put permit in satchel
+out
+e
+d
+out
+# the chandler's shop is south then east twice from the cottage
+s
+e
+e
+in
+# the money bag is in the satchel
+get bag
+# hands are full: paper and candle go into the satchel
+put paper in satchel
+put candle in satchel
+buy knife
+buy tinderbox
+out
+n
+wear beard
+in
+n
+examine straw
+search straw
+# key press
+
+# PUT ALL is not understood: one at a time
+put knife in satchel
+put tinderbox in satchel
+put bag in satchel
+get spade
+s
+out
+# the quarry: west twice to the cottage, north three times, west, then down two flights
+w
+w
+n
+n
+n
+w
+d
+d
+n
+n
+drop spade
+s
+sw
+examine shaft
+feel ledge
+# key press
+
+get boots
+wear boots
+se
+n
+remove satchel
+drop satchel
+# to the castle ruins above the market square
+u
+u
+e
+s
+s
+s
+s
+e
+u
+examine ruins
+# SEARCH RUINS finds it; key press
+search ruins
+
+get hammer
+# back to the quarry
+d
+w
+n
+n
+n
+n
+w
+d
+d
+n
+n
+get spade
+break stones
+break stones
+break stones
+dig
+# key press
+
+drop hammer
+get pickaxe
+n
+dig
+# key press
+
+get cap
+s
+s
+sw
+e
+drop pickaxe
+examine cap
+wear cap
+drop spade
+get satchel
+wear satchel
+n
+n
+n
+d
+e
+s
+e
+s
+in
+get bag
+buy ale
+# two key presses
+
+
+embark
+# key press
+
+w
+w
+examine notice
+get permit
+insert permit
+# key press
+
+n
+n
+in
+read notice
+# key press
+
+put bag in satchel
+get candle
+get tinderbox
+light candle
+stick candle on cap
+drop tinderbox
+d
+# key press
+
+jump to bucket
+# key press
+
+get toggle
+examine toggle
+put toggle in satchel
+jump
+# key press
+
+u
+# key press
+
+examine lever
+get toggle
+insert toggle
+unlock lever
+release lever
+pull lever
+pull lever
+lock lever
+d
+# key press, then down the ladder until the bucket is level
+
+d
+d
+d
+d
+d
+d
+d
+d
+examine well
+jump
+# key press
+
+examine well
+get knife
+loosen mortar
+loosen mortar
+get crowbar
+remove brick
+feel hole
+# key press
+
+# both hands must be free on the ladder
+put knife in satchel
+put crowbar in satchel
+put diamond in satchel
+jump
+# key press, then up the ladder to the top, key press
+
+u
+u
+u
+u
+u
+u
+u
+u
+u
+
+out
+s
+s
+e
+e
+get bag
+embark
+# key press
+
+# wait for the mail coach (it comes on the fifth turn), key press
+wait
+wait
+wait
+wait
+wait
+
+in
+# key press; the church is south then west of the crossroads here
+
+s
+w
+get diamond
+in
+# key press; the game prints the score itself (255)
+

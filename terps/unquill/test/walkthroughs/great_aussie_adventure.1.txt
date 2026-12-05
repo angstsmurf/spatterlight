@@ -1,0 +1,424 @@
+# The Great Aussie Adventure, Part 1: Canberra (C64 Quill, AUSSIE-A.D64)
+# Solution: CASA 235, Solution_7135_Great_Aussie.txt, walkthrough by Dorothy Millard (C64 version)
+# Diagonals must be typed SE/SW/NE/NW: the game reads SOUTHEAST as SOUTH (first four letters)
+# answer the "load a saved position?" question
+n
+inventory
+# key press (>>SPACE<<)
+
+examine money
+examine camera
+examine parliament
+photograph parliament
+se
+east
+examine lady
+talk lady
+book tour
+1
+out
+nw
+north
+north
+north
+talk people
+examine people
+south
+south
+south
+se
+east
+talk lady
+# key press (>>SPACE<<)
+
+nw
+north
+north
+# the solution lists only two NORTHs here; the city centre is three away
+north
+# key press (>>SPACE<<)
+
+get branch
+west
+photograph tower
+enter lift
+# key press (>>SPACE<<)
+
+search lift
+get pen
+push alarm
+# key press (>>SPACE<<)
+
+photograph view
+buy postcard
+help
+write message
+throw message
+# key press (>>SPACE<<)
+
+east
+board bus
+# key press (>>SPACE<<)
+
+south
+south
+south
+se
+east
+book tour
+2
+out
+nw
+sw
+examine bus
+board bus
+# key press (>>SPACE<<)
+
+examine models
+get badge
+wear badge
+photograph tidbinbilla
+board bus
+# key press (>>SPACE<<)
+
+examine kangaroo
+photograph kangaroo
+board bus
+# key press (>>SPACE<<)
+
+ne
+se
+east
+book tour
+3
+out
+nw
+north
+north
+se
+west
+west
+examine slabs
+get ticket
+west
+nw
+east
+north
+north
+ne
+examine skeleton
+get ticket
+climb skeleton
+sw
+north
+photograph gardens
+examine lyre
+west
+west
+west
+examine tree
+get stick
+east
+south
+examine garden
+get torch
+examine torch
+listen birds
+north
+east
+east
+south
+ne
+examine button
+examine clock
+examine curator
+sw
+ne
+sw
+ne
+examine boy
+examine chair
+get keys
+stand chair
+change clock
+down
+# key press (>>SPACE<<)
+
+hide
+# key press (>>SPACE<<)
+
+on torch
+unlock door
+east
+examine skeleton
+get ticket
+poke skeleton
+drop stick
+down
+get ticket
+sw
+east
+search balcony
+# key press (>>SPACE<<)
+
+board bus
+# key press (>>SPACE<<)
+
+photograph village
+examine couple
+talk couple
+examine seat
+get container
+examine container
+ride train
+east
+examine table
+get hat
+order food
+order drink
+west
+board bus
+# key press (>>SPACE<<)
+
+north
+west
+east
+south
+south
+south
+west
+west
+examine athlete
+talk athlete
+give drink
+east
+east
+se
+north
+examine memorial
+photograph avenue
+north
+examine pool
+read sign
+photograph memorial
+paddle pool
+get paper
+south
+south
+se
+sw
+sw
+se
+examine dog
+pat dog
+nw
+ne
+ne
+nw
+north
+north
+throw branch
+get branch
+throw branch
+south
+south
+se
+examine youth
+talk youth
+give money
+sw
+examine girl
+talk girl
+sw
+west
+north
+read sign
+examine flowers
+pick flowers
+examine official
+talk official
+photograph yarralumba
+give hat
+wait
+give hat
+pick flowers
+south
+east
+ne
+ne
+give flowers
+examine voucher
+sw
+west
+photograph gallery
+nw
+photograph court
+enter court
+examine brooch
+nw
+examine maps
+examine book
+get bottle
+examine bottle
+se
+examine gent
+give bottle
+se
+photograph gallery
+east
+ne
+nw
+north
+north
+get paper
+read paper
+read timetable
+south
+south
+nw
+west
+examine ferry
+board ferry
+# key press (>>SPACE<<)
+
+examine island
+west
+photograph carillon
+east
+board ferry
+# key press (>>SPACE<<)
+
+east
+north
+north
+west
+examine woman
+talk bartender
+buy beer
+give beer
+give brooch
+# key press (>>SPACE<<)
+
+talk wife
+yes
+# key press (>>SPACE<<)
+
+talk wife
+examine ceiling
+photograph ceiling
+out
+west
+examine rafters
+examine jar
+out
+north
+west
+west
+unscrew lid
+dig
+# key press (>>SPACE<<)
+
+get worms
+east
+east
+south
+south
+south
+se
+west
+photograph farmhouse
+examine car
+west
+examine fisherman
+talk fisherman
+give worms
+east
+photograph farmhouse
+west
+west
+nw
+east
+north
+north
+north
+west
+north
+south
+east
+south
+south
+south
+south
+south
+sw
+west
+show pass
+# key press (>>SPACE<<)
+
+ne
+north
+north
+north
+north
+north
+west
+search rocks
+get file
+get rock
+east
+south
+south
+south
+west
+se
+photograph jet
+examine shed
+break padlock
+enter shed
+pull lever
+out
+photograph jet
+nw
+east
+south
+south
+west
+west
+examine lady
+talk lady
+east
+north
+north
+north
+north
+west
+examine individual
+talk individual
+# key press (>>SPACE<<)
+
+buy film
+# key press (>>SPACE<<)
+
+east
+north
+north
+north
+north
+west
+photograph inn
+out
+south
+south
+south
+south
+east
+open container
+examine watch
+east
+west
+west
+east
+east
+ring bell
+# The win continues after a >>SPACE<< key press with the CONGRATULATIONS screen, which then
+# repeats forever without reading input (see the manifest note), so the script stops before that key.

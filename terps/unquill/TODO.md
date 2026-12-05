@@ -298,10 +298,10 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 918 rows (915 win, 3 partial; `make -C test
-walk`), counting batches b01–b28 (b27 in part), and the games with no
+`test/walkthroughs.tsv` has 969 rows (959 win, 10 partial; `make -C test
+walk`), counting batches b01–b30, and the games with no
 published solution, worked out from their databases or RZX recordings. The
-games with a solution still left, **175**, each with its solution file on disk, are listed in
+games with a solution still left, **151**, each with its solution file on disk, are listed in
 `test/walkjobs/remaining.json`,
 one object per game:
 - `slug`, `title`, `plat`;
@@ -327,6 +327,24 @@ the session scratchpad on 2026-12-02. `test/games/` and
       number past 36 moves an object: Firelance); their system messages are
       where the runner's own code loads them from; Fortress of Keler and
       Firelance have their own text compressors. All four are fixed.
+- [x] **The C64 runner's PAUSE only waits**: it has no flag-28
+      subfunctions (its PAUSE at $B65D is a delay loop; the flags are at
+      $CAB0), so a C64 game keeps its own value in flag 28. I'm Innocent's
+      self-playing ending counts its steps there; it looped forever.
+- [ ] Batch reports still to look into:
+      - Dracula (Spectrum .z80 and .tzx) and Hampstead (Spectrum .z80):
+        the first command is taken as a key press and lost.
+      - Dreamworld (C64): Mugsy's sword kills you straight after his
+        arrival, with no prompt in between.
+      - Great Aussie Adventure part 1 (C64): a key after the win repeats
+        the CONGRATULATIONS screen forever.
+      - Giro Quest (C64): a blank line among the objects listed.
+      - Herpes or Bust (C64): the Loony meeting room describes four exits
+        but has none.
+      - Danger! Adventurer at Work! CPC .dsk: GET GAME and GET PILLS are
+        "not possible"; the .cdt wins (perhaps another build).
+      - CPC Dances with Bunny Rabbits and Danger 1: an opening quote prints
+        as a glyph image.
 - [x] CREATE of a carried object now lowers the carried count, as DESTROY
       and PLACE do (Ivan Turkjeff; the Spectrum and C64 runners do it).
 - [x] GET with the carry limit reached prints the "you can't carry any more"

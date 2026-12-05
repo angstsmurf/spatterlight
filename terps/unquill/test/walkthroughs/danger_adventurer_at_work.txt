@@ -1,0 +1,263 @@
+# Danger! Adventurer at Work! (Simon Avery)
+# From CASA solution 9509 (Dorothy Millard, C64 version), with CASA solution 164 (Kevin Oates)
+# key press for the title page; the LOOK is a second key press on versions that wait twice
+ 
+look
+examine window
+examine door
+get stool
+examine stool
+throw stool
+examine window
+climb window
+# key press
+
+get head
+e
+in
+get rope
+examine rope
+out
+n
+e
+get torso
+examine torso
+examine bull
+talk bull
+get bull
+w
+s
+e
+in
+get boltcutters
+examine boltcutters
+n
+w
+in
+examine telephone
+examine receiver
+cut wire
+get receiver
+examine receiver
+out
+e
+e
+s
+examine witch
+talk witch
+give receiver
+get broom
+examine broom
+n
+w
+w
+w
+w
+w
+examine hedgepig
+talk hedgepig
+give broom
+look
+get needle
+examine needle
+e
+e
+e
+n
+examine camel
+talk camel
+give needle
+look
+examine dung
+get coin
+examine coin
+n
+get leaflet
+read leaflet
+s
+s
+e
+e
+get lleg
+examine fence
+kick fence
+look
+get seed
+examine seed
+e
+d
+examine lady
+talk lady
+get tube
+examine tube
+examine kipper
+# up the steps first (not in the solution)
+u
+w
+w
+w
+w
+w
+w
+n
+get rleg
+s
+w
+get bucket
+e
+e
+e
+e
+e
+e
+e
+d
+fill bucket
+u
+w
+w
+w
+w
+# one more west than the solution says
+w
+s
+examine engineer
+talk engineer
+give bucket
+examine dynamite
+n
+w
+w
+s
+get rarm
+in
+get rock
+examine rock
+get gold
+examine gold
+examine dragon
+talk dragon
+lobe dragon
+look
+get game
+examine game
+out
+s
+in
+get larm
+examine bod
+talk bod
+give leaflet
+inventory
+out
+n
+n
+e
+e
+e
+e
+n
+n
+e
+examine humpty
+talk humpty
+push humpty
+drop rock
+push humpty
+examine bird
+look
+get eggshells
+examine eggshells
+w
+s
+s
+w
+w
+n
+in
+examine teacher
+talk teacher
+give gold
+out
+s
+w
+n
+examine man
+talk man
+give eggshells
+s
+w
+examine squirrel
+talk squirrel
+n
+n
+examine angus
+talk angus
+give coin
+n
+n
+examine bench
+loun bench
+look
+get pills
+examine pills
+make body
+look
+examine monster
+examine electrodes
+attach electrodes
+press switch
+n
+examine brick
+pull brick
+look
+get matches
+examine matches
+examine chasm
+throw seed
+look
+examine balrog
+talk balrog
+give game
+e
+e
+read sign
+examine rope
+cut rope
+# key press
+
+n
+examine rug
+get rug
+pull nails
+look
+get flashlight
+examine flashlight
+e
+light flashlight
+e
+examine river
+wear tube
+swim river
+# key press
+
+e
+read sign
+drop dynamite
+light dynamite
+w
+wait
+wait
+e
+s
+examine fireplace
+turn bracket
+e
+e
+examine pony
+talk pony
+eat pills
+ride pony
+
+# key press before the closing text
+

@@ -1,0 +1,275 @@
+# The Enchanted Cottage
+# From CASA solution 1172 "Enchanted Cottage" (Terri Sheehan)
+# two key presses for the introduction
+
+
+inventory
+examine book
+examine door
+examine cube
+read label
+press red side
+press green side
+press white side
+press yellow side
+# key press
+
+examine discs
+jump on white disc
+# key press
+
+n
+up
+look around
+down
+in
+# the mirror is taken on a second visit: both hands must be free to lift
+# the boulder, and a dropped mirror cracks
+examine cloth
+# the solution's visit to the dog (W, OPEN DOOR, N, S, E) is left out:
+# leaving with the door open lets the dog kill you
+out
+s
+s
+jump on red disc
+# key press
+
+# both hands must be free to lift the boulder
+drop book
+lift boulder
+take pebble
+take book
+examine pebble
+s
+exam ben
+climb oak
+drop pebble
+# back to the cottage for the mirror
+n
+nw
+jump on white disc
+# key press
+
+n
+in
+take mirror
+out
+s
+s
+jump on red disc
+# key press
+
+s
+s
+w
+search vegetation
+# key press
+
+take spade
+e
+examine giant
+# there is no stranger in this version: east is a quicksand; the watch part is left out
+# spells are cast by their names here; key press
+cast reflection
+
+s
+sw
+se
+take daisies
+examine daisies
+in
+take clock
+examine clock
+out
+ne
+# the mirror has already vanished
+e
+se
+down
+dig
+# key press
+
+take ore
+examine ore
+examine rock
+up
+nw
+w
+nw
+n
+n
+n
+nw
+drop spade
+drop clock
+jump on white disc
+# key press
+
+n
+in
+make daisy chain
+w
+open door
+n
+cast steel
+# key press
+
+chain dog
+# key press
+
+e
+examine safe
+up
+s
+down
+# the cot is a bed here; EXAMINE BED shows the boots
+move bed
+examine hole
+look through hole
+examine bed
+take boots
+examine boots
+wear boots
+up
+n
+down
+look under counter
+take hammer
+w
+s
+e
+out
+s
+s
+take clock
+drop ore
+jump on green disc
+# key press
+
+w
+w
+in
+examine boat
+# key press; this version has oars and no bag
+
+take oars
+row boat
+# key press
+
+out
+s
+e
+ne
+down
+n
+# HIDE behind the bush instead of getting into the bag
+hide
+out
+n
+e
+in
+take moss
+examine moss
+out
+w
+s
+s
+up
+sw
+w
+s
+up
+examine goat
+# DROP MOSS (FEED GOAT takes the moss but leaves no trumpet); key press
+drop moss
+
+take trumpet
+examine trumpet
+up
+read notice
+in
+examine guide
+exam bun
+take seed
+examine seed
+wind clock
+cast awaken
+# key press; the clock vanishes by itself
+
+lead me
+
+# key press, then follow the guide: each move he makes is followed by a key press
+out
+
+n
+
+nw
+# he waits outside the ice cavern; key press
+
+in
+# the icicle "likes applause"; key press
+clap hands
+
+out
+
+n
+
+e
+
+nw
+
+n
+
+e
+# key press: the guide leaves
+
+take bronze key
+sw
+w
+s
+s
+up
+sw
+w
+n
+in
+row boat
+# key press
+
+out
+drop oars
+e
+e
+ne
+insert bronze key
+# key press: an ear trumpet is thrown out
+
+# not in the solution: the icicle is the focus for FREEZE on the quicksands
+jump on red disc
+# key press
+
+s
+s
+e
+cast freeze
+# key press
+
+e
+w
+w
+n
+n
+nw
+take trumpet
+take spade
+jump on white disc
+# key press
+
+n
+in
+w
+n
+e
+# stuck: CAST ECHO at the safe is "not possible"; the rod a figure uses on the
+# left pillar (seen through the cellar hole) was not found
+score

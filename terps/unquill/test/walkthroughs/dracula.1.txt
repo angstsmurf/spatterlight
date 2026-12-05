@@ -1,0 +1,46 @@
+# Dracula (CRL), part 1: The First Night
+# From CASA solution 200 "Dracula" by Jacob Gunness (v2, 2010 fixes by Jim Grimwood)
+e
+pay coachman
+e
+s
+look desk
+ring bell
+sign register
+n
+e
+sit
+read menu
+lamb
+water
+w
+u
+unlock door
+open door
+n
+close door
+lock door
+close window
+sleep
+# key press after the dream
+
+wait
+wait
+wait
+wait
+# key press: morning
+
+unlock door
+open door
+s
+d
+w
+look around
+sit
+wait
+wait
+wait
+wait
+harker
+# key press after THE END
+

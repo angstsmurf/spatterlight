@@ -1,0 +1,222 @@
+# Hampstead (Melbourne House; ZX Spectrum Quill, Hampstead.z80)
+# Solution: CASA 247, Solution_337_Hampstead.txt, by Jacob Gunness (21/3-1990)
+# diagonals are typed NE/NW/SE/SW: the game reads NORTHEAST as NORTH (first four letters)
+# three title pages, each waits for a key
+
+
+
+# one more key: the first input after the opening room is read and ignored without a prompt message
+
+examine lounge
+get ub40
+up
+east
+open wardrobe
+get tracksuit
+wear tracksuit
+west
+down
+east
+search kitchen
+get key
+east
+unlock shed
+south
+get clips
+wear clips
+drop key
+get bike
+north
+open gate
+east
+south
+drop bike
+south
+join queue
+get giro
+north
+get bike
+north
+east
+north
+north
+east
+east
+ne
+east
+east
+ne
+north
+get lathe
+sw
+south
+drop bike
+south
+examine opportunities
+north
+get bike
+east
+drop bike
+north
+cash giro
+get notes
+south
+get bike
+east
+east
+north
+sit bench
+get credit
+south
+west
+south
+south
+drop bike
+west
+drop tracksuit
+get tweed
+wear tweed
+east
+east
+examine newsagent
+get mag
+west
+south
+east
+buy ticket
+get pass
+se
+board train
+get card
+read card
+give lathe
+get tie
+wear tie
+north
+board bus
+north
+north
+east
+buy suit
+get suit
+wear suit
+west
+north
+west
+north
+# the Spectrum version does not take the name JUSTIN PERRIER; it takes the calling card
+give card
+get job
+get letter
+south
+east
+south
+south
+east
+east
+open desk
+drop mag
+get screwdriver
+west
+west
+north
+north
+east
+east
+east
+drop credit
+up
+east
+west
+west
+force cabinet
+examine cabinet
+get report
+read report
+drop screwdriver
+examine desk
+get memo
+read memo
+wait
+east
+north
+option 3
+drop pass
+get draft
+south
+down
+west
+west
+west
+south
+south
+south
+east
+examine display
+buy cottage
+get deeds
+west
+north
+north
+north
+east
+se
+south
+south
+south
+east
+se
+drop card
+get pippa
+nw
+west
+north
+north
+west
+north
+nw
+east
+east
+down
+get car
+north
+north
+west
+south
+drop car
+ring bell
+meet chubby
+south
+marry pippa
+give memo
+give report
+north
+get car
+north
+east
+south
+south
+drop car
+up
+get credit
+down
+get car
+north
+north
+west
+west
+south
+south
+south
+drop car
+west
+drop suit
+get tracksuit
+wear tracksuit
+get dogs
+east
+get bike
+north
+north
+east
+east

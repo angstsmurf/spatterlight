@@ -1,0 +1,218 @@
+# Escape to Freedom
+# From CASA solution 8672 "Escape to Freedom" (walkthrough by Dorothy Millard, C64)
+# two key presses for the title pages
+
+
+inventory
+examine pistol
+get bullet
+eat bullet
+d
+e
+examine cockpit
+examine radio
+examine seat
+get rations
+n
+# key press: captured
+
+examine truck
+examine soldiers
+examine bench
+# WAIT is refused ("No need to WAIT"); any turn passes the time
+i
+# key press: marched to the hut
+
+move bed
+move floorboards
+s
+e
+n
+examine table
+# key press
+
+get knife
+get spoon
+s
+w
+n
+move floorboards
+knife
+drop knife
+d
+n
+e
+u
+# two key presses
+
+
+get bullet
+# talking opens a menu: A asks his name, key press, L leaves
+talk man
+a
+
+l
+give rations
+# key press
+
+d
+w
+s
+w
+n
+n
+w
+get silencer
+e
+s
+s
+e
+u
+drop spoon
+s
+w
+w
+n
+get head
+s
+e
+n
+open crates
+# key press
+
+drop head
+get cutters
+s
+e
+s
+s
+s
+w
+e
+e
+# menu: A (name), key press, B (escape), key press, L
+talk man
+a
+
+b
+
+l
+wait
+w
+w
+burn flag
+# key press
+
+drop lighter
+e
+n
+e
+cut fence
+# key press
+
+drop wirecutters
+e
+e
+get cigarettes
+examine cigarettes
+w
+w
+s
+# GIVE works without the TALK menu
+give cigarettes
+# key press
+
+w
+n
+n
+n
+n
+get spoon
+d
+s
+e
+s
+s
+w
+s
+s
+w
+dig soil
+# key press
+
+drop spoon
+w
+# key press
+
+e
+e
+e
+e
+attack soldier
+# key press
+
+use silencer
+get pistol
+n
+w
+w
+n
+w
+shoot soldier
+e
+n
+n
+n
+e
+examine paintings
+move paintings
+# key press
+
+examine safe
+w
+w
+examine desk
+remove drawer
+# key press
+
+examine drawer
+e
+e
+1236
+get grenade
+w
+s
+e
+examine jeep
+get jeep
+examine jeep
+w
+s
+s
+s
+s
+s
+# key press: through the checkpoint
+
+s
+throw grenade
+# key press
+
+drop jeep
+s
+u
+examine controls
+push blue
+# key press
+
+push yellow
+# key press
+
+use radio
+105
+henry giles
+# key presses to the end
+
+
+
+

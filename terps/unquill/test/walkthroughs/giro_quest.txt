@@ -1,0 +1,154 @@
+# Giro Quest (H. Hopkinson)
+# From CASA 5039, Solution_8680_Giro_Quest.txt, walkthrough by Dorothy Millard (C64 version)
+# key presses: the two introduction pages
+
+
+examine table
+south
+examine sink
+open drawer
+examine drawer
+get hammer
+get sandwiches
+north
+west
+open wardrobe
+smash wardrobe
+drop hammer
+examine wardrobe
+get jacket
+wear jacket
+# STOP: LOOK UNDER BED only redescribes the room here and GET UB40 says "It's not here."
+# (HELP says "Try searching the room."; SEARCH is not a word; no other verb with BED/FLOOR/UNDER/CLOTHING finds it)
+# Without the UB40 the clerk will not let you sign on, so the rest cannot be checked.
+look under bed
+get ub40
+east
+east
+south
+get spade
+north
+east
+south
+east
+cross road
+south
+examine garden
+yes
+west
+west
+south
+east
+east
+catch bus
+feed dog
+east
+northeast
+# the traffic island lies between the Town Hall and the graveyard
+east
+east
+south
+examine grave
+north
+west
+west
+southwest
+west
+south
+west
+south
+east
+up
+sign on
+down
+west
+west
+west
+get batteries
+inventory
+east
+south
+south
+examine bar
+drink beer
+east
+east
+east
+northeast
+southeast
+east
+north
+north
+west
+south
+get pen
+southwest
+west
+southwest
+west
+north
+west
+north
+west
+west
+west
+north
+west
+ring bell
+open letter
+inventory
+sign giro
+drop pen
+east
+south
+east
+east
+east
+northeast
+north
+east
+north
+north
+north
+north
+northwest
+west
+south
+get torch
+north
+west
+insert batteries
+get key
+south
+unlock door
+drop key
+open door
+down
+light torch
+get card
+up
+off torch
+drop torch
+north
+east
+east
+east
+south
+east
+cross road
+south
+west
+west
+west
+cash giro
+inventory
+east
+east
+east
+north
+cross road
+west
+north
+west
+west
+score

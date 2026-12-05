@@ -1,0 +1,315 @@
+# The Cup (Jack Lockerby), C64
+# From CASA solution 1188 (games/solutions/casa/865_Cup_The/Solution_1188_Cup.txt), Jacob Gunness, 1994
+# two key presses for the intro pages
+ 
+ 
+n
+n
+in
+examine chief
+get torch
+examine furs
+out
+n
+n
+e
+r
+r
+r
+n
+ne
+nw
+n
+ne
+e
+s
+# key press: the keeper takes the tusk
+
+examine keeper
+tell tale
+# key press
+
+d
+w
+n
+w
+w
+s
+s
+w
+examine tree
+hit tree
+# key press
+
+drop club
+get stone
+examine stone
+n
+n
+e
+examine soil
+w
+s
+s
+e
+n
+n
+e
+e
+s
+e
+u
+give stone
+d
+w
+n
+n
+n
+nw
+s
+examine junk
+get can
+shake can
+spray fur
+drop can
+wear fur
+u
+examine branches
+examine nest
+crawl limb
+get gauntlet
+wear gauntlet
+crawl limb
+r
+r
+r
+examine nest
+d
+get dice
+n
+se
+s
+s
+in
+give tusk
+get pot
+examine pot
+eat stew
+drop pot
+out
+w
+w
+s
+s
+w
+se
+se
+examine object
+pull plug
+# key press
+
+s
+dig
+get belt
+wear belt
+n
+nw
+nw
+n
+n
+examine boulder
+push boulder
+# key press
+
+get crowbar
+ne
+u
+u
+u
+u
+in
+read notice
+examine samurai
+throw dice
+# key press
+
+get mask
+wear mask
+get sword
+examine samurai
+get slippers
+wear slippers
+out
+d
+d
+d
+d
+sw
+s
+s
+e
+n
+n
+e
+e
+n
+e
+s
+examine reaper
+give salve
+get scythe
+n
+w
+n
+nw
+sw
+w
+w
+w
+n
+n
+cut bramble
+# key press
+
+in
+examine floorboard
+lift floorboard
+# key press
+
+drop crowbar
+get chalice
+drop scythe
+out
+w
+s
+s
+e
+e
+e
+ne
+s
+dig
+get sponge
+examine tree
+peel tree
+collect resin
+n
+se
+s
+s
+in
+examine chief
+collect tears
+out
+n
+n
+nw
+sw
+w
+w
+w
+w
+n
+u
+in
+examine priest
+n
+# key press
+
+read notice
+offer gift
+# key press
+
+kneel
+# key press
+
+w
+unlock door
+drop key
+in
+get knife
+examine knife
+out
+e
+s
+out
+d
+s
+e
+e
+s
+s
+s
+s
+s
+w
+n
+n
+nw
+nw
+n
+n
+in
+examine rock
+sharpen knife
+wet rock
+drop sponge
+sharpen knife
+out
+s
+s
+se
+se
+se
+in
+# three extra turns so that the (random) lion fight is won
+look
+look
+look
+kill lion
+kill lion
+kill lion
+# key press
+
+skin lion
+drop knife
+get skin
+get head
+remove belt
+remove fur
+wear skin
+remove mask
+wear head
+e
+n
+e
+# wait (R) for the hyena; the solution says until its wail is heard
+r
+r
+r
+r
+r
+w
+s
+s
+w
+n
+n
+# key press: the hyena
+
+# second key press: the hyena drops the cup
+
+get cup
+s
+s
+e
+n
+n
+e
+e
+s
+s
+in
+# two key presses for the closing pages
+
+

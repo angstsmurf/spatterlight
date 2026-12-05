@@ -1,0 +1,358 @@
+# Harboro (C64 Quill, HARBORO.D64)
+# Solution: CASA 248, Solution_7141_Harboro.txt, walkthrough by Dorothy Millard (C64 version)
+# four title pages, each waits for a key
+
+
+
+
+north
+examine cells
+south
+south
+west
+south
+south
+east
+east
+north
+east
+# the solution has a second EAST here; the plank must be stolen inside the hardware shop
+steal plank
+west
+south
+west
+west
+north
+sw
+north
+# the pond only leads back south; the solution goes on with NW from the path
+south
+nw
+west
+west
+west
+south
+south
+se
+se
+sw
+west
+south
+repair bridge
+south
+west
+sw
+west
+west
+get credit card
+east
+south
+south
+east
+east
+north
+east
+south
+east
+east
+get lever
+west
+west
+north
+west
+nw
+north
+east
+north
+east
+ne
+se
+east
+east
+south
+east
+ne
+north
+get haircut
+south
+sw
+west
+north
+west
+west
+nw
+nw
+nw
+north
+north
+west
+north
+north
+west
+west
+give letter
+east
+east
+east
+south
+examine flowers
+examine badge
+east
+south
+south
+south
+east
+east
+se
+ne
+south
+east
+east
+east
+east
+south
+south
+west
+north
+give note
+south
+west
+sw
+west
+north
+west
+west
+nw
+nw
+nw
+west
+buy bread
+east
+se
+se
+se
+give bread
+nw
+nw
+nw
+north
+north
+east
+east
+east
+ne
+se
+north
+north
+north
+wear badge
+west
+west
+north
+east
+get umbrella
+west
+south
+east
+east
+drop badge
+south
+west
+get book
+read book
+drop book
+examine ticket
+east
+north
+east
+east
+north
+buy torch
+south
+east
+se
+south
+east
+buy overcoat
+west
+south
+south
+west
+west
+west
+west
+north
+sw
+nw
+west
+west
+west
+west
+sw
+sw
+north
+read sign
+north
+read graffiti
+drop ticket
+south
+west
+insert disc
+west
+west
+east
+south
+get crowbar
+north
+north
+north
+east
+south
+south
+south
+se
+east
+south
+se
+se
+north
+buy drink
+# not in the solution: free a hand (the cross is needed later and Red can carry only eight things)
+drink drink
+south
+nw
+nw
+north
+west
+nw
+north
+north
+ne
+ne
+north
+wear overcoat
+west
+north
+say maliere
+north
+east
+drop umbrella
+drop overcoat
+south
+sw
+sw
+south
+south
+se
+east
+east
+ne
+se
+east
+east
+south
+south
+south
+west
+north
+look oval
+south
+east
+north
+north
+north
+west
+wear scarf
+north
+get penny
+remove scarf
+drop scarf
+south
+south
+east
+give penny
+east
+open gates
+drop key
+se
+get tinsnips
+nw
+west
+ne
+east
+east
+read sign
+east
+examine painting
+move painting
+read writing
+west
+# the solution has SOUTH here, which is not an exit; left out
+west
+west
+sw
+south
+east
+get cross
+south
+examine font
+put lever
+pull lever
+north
+west
+north
+west
+south
+south
+west
+south
+down
+move boulder
+drop crowbar
+light torch
+east
+north
+get black key
+east
+south
+show cross
+north
+south
+east
+north
+pull lever
+climb ladder
+north
+west
+north
+west
+north
+west
+west
+nw
+sw
+west
+west
+nw
+south
+look canal
+examine chest
+cut band
+# not in the solution: free a hand for the gun
+drop tinsnips
+open chest
+north
+north
+north
+ne
+ne
+east
+east
+east
+east
+se
+ne
+north
+east
+# key press after the win
+

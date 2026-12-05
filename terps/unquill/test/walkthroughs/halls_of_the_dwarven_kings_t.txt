@@ -1,0 +1,28 @@
+# Halls of the Dwarven Kings (C64 Quill, HALLSODK.T64)
+# Solution: CASA 5055, Solution_8770_Halls_of_the_Dwarven_Kings.txt, walkthrough by Dorothy Millard (C64 version)
+north
+examine statue
+get dagger
+east
+kill rat
+examine rat
+get key
+north
+west
+examine mouth
+yes
+eight
+get sword
+east
+south
+west
+west
+north
+kill skeleton
+open door
+east
+get treasure
+west
+south
+east
+finish

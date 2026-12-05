@@ -415,12 +415,16 @@ static void run_game(void)
  * later Spectrum runners do, with a dispatch that starts LD A,(5B1C); CP n
  * (Earthshock, The Big Sleaze). Plain runners, Brian the Bold's among them,
  * never read flag 28 and only pause, so a game there can keep its own
- * marker in flag 28. Other machines' runners keep the old behaviour. */
+ * marker in flag 28. The C64 runner's PAUSE is a delay loop and nothing
+ * else (I'm Innocent's self-playing ending keeps its step in flag 28).
+ * The CPC's keeps the old behaviour. */
 static char find_pause_functions(void)
 {
     static const uchar sig[] = { 0x3A, 0x1C, 0x5B, 0xFE };
     long i;
 
+    if (arch == ARCH_C64)
+	return 0;
     if (arch != ARCH_SPECTRUM)
 	return dbver > 0;
     for (i = 0; i + (long)sizeof sig <= 0x10000; i++)

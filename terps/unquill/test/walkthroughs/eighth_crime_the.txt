@@ -1,0 +1,75 @@
+# The Eighth Crime
+# From CASA solution 1204 "Eighth Crime" by Guido van Otterlo (PaLo), Darren Kuhn and Jacob Gunness
+# three key presses for the title pages
+
+
+
+break chair
+get leg
+examine window
+pull bars
+force bar
+get bar
+examine frame
+push door
+force door
+n
+get stool
+n
+# key press
+
+get string
+examine table
+get curtain
+d
+d
+examine door
+get kettle
+examine worktop
+get biscuits
+# LOUN is the game's own word (look under): finds the wrench
+loun sink
+w
+lift latch
+# key press
+
+hit wall
+get ice
+examine wall
+hit pipe
+sit stool
+wait
+# key press
+
+boil kettle
+examine window
+type 0666
+e
+unlock door
+n
+get rope
+get shot
+examine shot
+make net
+s
+examine well
+get plank
+drop plank
+climb wall
+get planks
+examine wall
+place plank
+climb wall
+# key press
+
+examine tree
+break biscuits
+drop biscuits
+throw net
+tie string
+throw net
+tie rope
+pull string
+climb rope
+# key press; the ending prints the score
+

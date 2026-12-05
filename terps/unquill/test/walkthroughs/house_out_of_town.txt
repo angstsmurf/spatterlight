@@ -1,0 +1,236 @@
+# House out of Town (C64 Quill, HOUSEOOT.T64)
+# Solution: CASA 2923, Solution_7147_House_Out_of_Town.txt, walkthrough by Dorothy Millard (C64 version)
+# title page waits for a key
+
+examine desk
+examine drawer
+open drawer
+examine drawer
+# "I find something useful. Press any key to continue": key press
+
+get briefcase
+examine briefcase
+get keys
+examine keys
+examine me
+examine office
+examine rack
+get coat
+examine coat
+wear coat
+examine door
+west
+examine door
+lock door
+north
+down
+north
+north
+south
+south
+south
+examine man
+talk man
+# solution: WAIT about seven times until the briefcase unlocks itself
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+examine briefcase
+# "I find something useful. Press any key to continue": key press
+
+get money
+examine money
+buy ticket
+east
+east
+show ticket
+east
+east
+get detector
+examine detector
+west
+wait
+examine train
+go train
+sit seat
+wait
+# the train ride ends with "Press any key to continue": key press
+
+stand up
+north
+east
+east
+north
+get knife
+examine knife
+use detector
+south
+use detector
+ne
+get matches
+examine matches
+use detector
+se
+use detector
+se
+use detector
+nw
+drop detector
+north
+east
+examine brush
+burn brush
+east
+get wood
+examine wood
+examine tree
+climb tree
+examine cleft
+get glass
+examine glass
+down
+west
+west
+examine door
+unlock door
+open door
+north
+# "the door slams shut ... Press any key to continue": key press
+
+west
+examine desk
+examine painting
+move painting
+climb desk
+# "Press any key to continue": key press
+
+move painting
+# "Press any key to continue": key press
+
+climb down
+get hacksaw
+examine hacksaw
+east
+east
+examine table
+examine bowl
+get lime
+examine lime
+north
+examine diagram
+make key
+west
+examine heads
+pull tiger
+# "Press any key to continue": key press
+
+west
+west
+examine chest
+cut lime
+drop hacksaw
+squeeze lime
+pour juice
+drop glass
+examine chest
+# "I find something useful. Press any key to continue": key press
+
+get camera
+examine camera
+east
+east
+north
+west
+get rope
+examine rope
+east
+up
+west
+examine rubbish
+# "I find something useful. Press any key to continue": key press
+
+get flashlight
+examine flashlight
+east
+north
+east
+examine wardrobe
+open wardrobe
+go wardrobe
+# "Press any key to continue": key press
+
+get batteries
+examine batteries
+insert batteries
+move rail
+# "Press any key to continue": key press
+
+out
+up
+up
+east
+get cage
+examine cage
+west
+down
+push panel
+# "Press any key to continue": key press
+
+east
+light flashlight
+down
+west
+south
+south
+examine monster
+use camera
+drop cage
+drop camera
+# the safe is in the small room east of the low chamber; the solution leaves out this move
+east
+examine safe
+unlock safe
+# "Press any key to continue": key press
+
+drop key
+get will
+examine will
+west
+north
+north
+east
+up
+west
+up
+east
+east
+tie rope
+climb rope
+# "Press any key to continue": key press
+
+west
+south
+south
+east
+west
+west
+go train
+sit seat
+wait
+# the train ride ends with "Press any key to continue": key press
+
+stand up
+north
+west
+west
+north
+north
+up
+south
+unlock door
+east
+# the game ends on entering the office: "CONGRATULATIONS!!! ... You have taken 199 turns"

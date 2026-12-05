@@ -1,0 +1,598 @@
+# Faerie (8th Day Software)
+# From CASA 855, Solution_9501_Faerie.txt, walkthrough by Dorothy Millard (C64 version)
+# The game knows the diagonal directions only as NE, NW, SE, SW.
+# five harmless turns so the random Sandman does not strike before the ring is worn
+look
+look
+look
+look
+look
+inventory
+get aspen
+examine aspen
+wave aspen
+# key press (MORE..)
+
+east
+open gate
+# key press (MORE..)
+
+south
+south
+south
+get glass
+examine glass
+north
+north
+north
+open gate
+# key press (MORE..)
+
+east
+read sign
+good morning
+# key press (MORE..)
+
+get scabbard
+examine scabbard
+down
+get leaf
+look
+up
+east
+east
+open windmill
+sw
+get ring
+wear ring
+get keys
+south
+drop scabbard
+drop leaf
+search rucksack
+drop rucksack
+search pocket
+examine runestone
+drop runestone
+remove sweater
+drop sweater
+west
+get rope
+west
+north
+open gate
+# key press (MORE..)
+
+up
+east
+eat fish
+north
+sw
+west
+nw
+east
+get twigs
+sw
+se
+south
+ne
+east
+get boots
+wear boots
+north
+examine witch
+tie twigs
+give besom
+get book
+read book
+get hand
+south
+west
+sw
+drop book
+drop hand
+ne
+south
+south
+down
+whistle tune
+# key press (MORE..)
+
+in
+# key press (MORE..)
+
+up
+up
+north
+get nuff
+south
+whistle tune
+# key press (MORE..)
+
+west
+north
+sw
+get book
+get hand
+north
+nw
+north
+drop nuff
+se
+east
+up
+open gate
+# key press (MORE..)
+
+south
+east
+east
+drop book
+drop keys
+north
+west
+open gate
+# key press (MORE..)
+
+east
+good morning
+# key press (MORE..)
+
+east
+east
+open windmill
+# key press (MORE..)
+
+get oars
+up
+cast yieice
+# key press (MORE..)
+
+get harp
+examine harp
+get shield
+examine shield
+down
+down
+south
+sw
+south
+east
+in
+say xaive
+drop harp
+drop shield
+out
+west
+drop hand
+drop oars
+get runestone
+get scabbard
+east
+in
+drop runestone
+drop scabbard
+out
+score
+west
+north
+west
+open gate
+# key press (MORE..)
+
+up
+down
+west
+open window
+# key press (MORE..)
+
+get shoes
+examine shoes
+get baby
+out
+east
+up
+open gate
+# key press (MORE..)
+
+south
+west
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+# key press (MORE..)
+
+get pearl
+examine pearl
+give baby
+examine pot
+east
+east
+east
+east
+in
+drop pot
+drop pearl
+drop shoes
+out
+west
+get keys
+get oars
+north
+west
+open gate
+# key press (MORE..)
+
+up
+down
+west
+nw
+get nuff
+south
+se
+south
+ne
+south
+south
+down
+east
+ne
+north
+east
+shake tree
+look
+in
+north
+north
+out
+drop oars
+east
+up
+up
+north
+give nuff
+get wych-hazel
+get queen
+drop queen
+look
+get portrait
+south
+drop portrait
+drop wych-hazel
+east
+examine picture
+# key press (MORE..)
+
+open door
+# key press (MORE..)
+
+down
+get box
+in
+south
+south
+south
+south
+south
+get beech
+north
+north
+north
+north
+north
+out
+up
+up
+up
+say ixnay
+look
+get brand
+up
+up
+drop box
+up
+up
+get tile
+down
+wave beech
+up
+open gate
+# key press (MORE..)
+
+south
+east
+east
+east
+in
+drop tile
+drop brand
+score
+get lamp
+out
+west
+drop keys
+drop beech
+drop ring
+get sweater
+wear sweater
+get knife
+get leaf
+west
+west
+south
+south
+in
+ne
+down
+light lamp
+down
+sw
+drop knife
+jump
+# key press (MORE..)
+
+get coal
+get ornament
+examine ornament
+jump
+# key press (MORE..)
+
+drop leaf
+get knife
+ne
+# the Ogre: throw the knife at it
+throw knife
+get knife
+up
+up
+nw
+out
+north
+ne
+in
+drop ornament
+out
+west
+drop coal
+east
+sw
+south
+in
+ne
+down
+down
+sw
+get leaf
+jump
+# key press (MORE..)
+
+south
+west
+west
+# key press (MORE..)
+
+pull left
+pull right
+pull left
+pull right
+pull left
+pull right
+pull left
+pull right
+# key press (MORE..)
+
+get pebble
+east
+# the Ogre: throw the knife at it
+throw knife
+get knife
+south
+jump
+# key press (MORE..)
+
+# the Ogre: throw the knife at it
+throw knife
+get knife
+north
+north
+north
+drop leaf
+drop knife
+south
+south
+jump
+# key press (MORE..)
+
+east
+off lamp
+north
+north
+north
+east
+east
+ne
+north
+out
+up
+east
+south
+se
+throw pebble
+get goblet
+nw
+north
+west
+out
+out
+west
+get portrait
+get wych-hazel
+down
+# solution says D, W, W: the pier is two steps down
+down
+west
+drop goblet
+get oars
+in
+south
+south
+out
+drop oars
+west
+south
+sw
+west
+up
+north
+north
+sw
+north
+nw
+north
+get willow
+wave willow
+light lamp
+get horn
+push lid
+examine horn
+off lamp
+se
+drop horn
+drop sweater
+get horn
+east
+up
+open gate
+# key press (MORE..)
+
+south
+east
+east
+east
+in
+drop horn
+drop portrait
+out
+west
+get coal
+west
+west
+north
+open gate
+# key press (MORE..)
+
+up
+down
+west
+get sweater
+wear sweater
+nw
+south
+se
+south
+ne
+south
+south
+down
+east
+ne
+north
+east
+get oars
+wave wych-hazel
+# key press (MORE..)
+
+west
+give coal
+look
+inventory
+east
+in
+south
+south
+drop oars
+say bbpb
+look
+get banana
+nw
+north
+north
+east
+south
+ne
+pick rose
+give heart
+look
+ne
+west
+west
+west
+south
+south
+south
+drop titanias
+west
+light lamp
+north
+get linden
+north
+north
+# departure: use the knife left in the gallery to drive off the Ogre
+drop linden
+get knife
+throw knife
+get knife
+drop knife
+get linden
+up
+up
+nw
+out
+off lamp
+north
+ne
+in
+drop banana
+out
+west
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+# key press (MORE..)
+
+east
+get titanias
+west
+south
+west
+se
+# key press (MORE..)
+
+in
+get phial
+out
+furl oberon
+# key press (MORE..)
+
+drop titanias
+get slipper
+east
+# STOP: next the solution takes the phial and the ruby, but the inventory is full here
+score

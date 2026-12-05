@@ -1,0 +1,190 @@
+# Herpes or Bust (C64 Quill, HERPBUST.T64)
+# Solution: CASA 3435, Solution_9407_Herpes_or_Bust.txt, walkthrough by Dorothy Millard (C64 version)
+# title page waits for a key
+
+# the game does not know BOWL ("I don't know what you are talking about")
+examine bowl
+read notice
+lift notice
+get match
+east
+get calendar
+examine calendar
+drop calendar
+south
+examine factory
+south
+south
+nw
+get key
+east
+east
+east
+get coin
+west
+west
+north
+east
+examine machine
+get pin
+north
+examine desk
+unlock drawer
+drop key
+get gloves
+examine drawer
+get joint
+north
+east
+look mirror
+break mirror
+wear gloves
+get glass
+smoke joint
+drop stub
+drop matches
+examine gate
+east
+examine dildo
+get knife
+west
+north
+south
+south
+west
+# the solution goes GO BUILDING, GO OUT here; GO OUT leads into the box maze of
+# the factory at the start, so the building is left out (nothing is needed from it)
+examine river
+get basket
+examine basket
+cut basket
+get vagina
+drop glass
+drop gloves
+north
+south
+west
+north
+rub penis
+up
+fuck girl
+get card
+examine card
+west
+examine case
+insert pin
+set dials
+ru12
+get mask
+wear mask
+east
+east
+east
+examine corridor
+get sucker
+west
+north
+south
+south
+fuck model
+south
+insert coin
+insert penis
+north
+north
+east
+east
+west
+north
+north
+drop mask
+north
+west
+east
+north
+# STUCK: in the Loony meeting room every exit (north, south, east, west, all
+# listed in its description) gives "I can't go in that direction"; the rest of
+# the solution is kept below as written
+east
+pull rope
+west
+north
+south
+south
+south
+south
+west
+push button
+west
+fuck bum
+east
+east
+south
+south
+move bed
+unscrew grill
+drop screwdriver
+down
+south
+north
+north
+south
+get bomb
+examine bomb
+south
+west
+east
+south
+east
+examine notice
+east
+hit tarantula
+get silver suit
+west
+west
+north
+east
+wear suit
+drop bomb
+pull string
+drop suit
+east
+east
+north
+tear paper
+south
+nw
+north
+north
+give card
+examine mode
+get telescope
+south
+east
+west
+south
+east
+get jock-strap
+examine jock
+drop jock
+west
+se
+south
+west
+south
+east
+get note
+look hole
+use telescope
+west
+north
+north
+ne
+scab crab
+east
+feel floor
+lift panel
+attach sucker
+pull sucker
+push button
+north

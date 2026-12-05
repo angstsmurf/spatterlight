@@ -1,0 +1,429 @@
+# The Dark Tower (Jack Lockerby), C64
+# From CASA solution 174 (Solution_174_Dark_Tower.txt), Dorothy Millard's C64 solution with fixes by Auraes;
+# also CASA 15534 (Gareth Pitchford, Spectrum)
+# key press for the title page
+
+w
+w
+u
+w
+examine branch
+# key press
+
+get nest
+e
+e
+examine bird
+w
+d
+e
+e
+n
+knock door
+open door
+u
+# key press
+
+examine chimney
+block chimney
+# key press
+
+push nest
+# key press
+
+d
+in
+get carpet
+examine mantelpiece
+get sack
+examine sack
+n
+examine wheel
+read notice
+examine carpet
+pull thread
+# key press
+
+spin wheel
+feed yarn
+# key press
+
+get cloak
+wear cloak
+examine cloak
+s
+out
+e
+examine man
+talk man
+# key press
+
+get specs
+wear specs
+examine specs
+s
+e
+e
+examine water
+paddle pool
+w
+w
+w
+w
+w
+u
+e
+# key press
+
+examine nest
+get dice
+w
+d
+drop cloak
+w
+examine bushes
+examine roses
+get rose
+# key press
+
+e
+e
+e
+e
+e
+e
+examine water
+get ring
+wear ring
+examine ring
+# key press
+
+w
+w
+s
+w
+s
+examine archway
+read runes
+drop sack
+climb in
+s
+# key press
+
+out
+get sack
+w
+s
+examine vegetation
+get spade
+n
+e
+drop sack
+climb in
+n
+# key press
+
+out
+get sack
+e
+n
+e
+examine grave
+dig grave
+# key press
+
+drop spade
+examine orc
+get phial
+w
+s
+w
+drop sack
+climb in
+s
+# key press
+
+out
+get sack
+s
+e
+examine bush
+get gloves
+examine horse
+ride horse
+# key press
+
+w
+s
+examine orc
+s
+rub ring
+# key press
+
+point ring
+strike orc
+# key press
+
+s
+s
+e
+sw
+in
+rub ring
+# key press
+
+s
+examine ladybird
+throw rose
+s
+s
+s
+out
+# 1 REDESCRIBE to dodge the orc band (RNG)
+redescribe
+w
+sw
+s
+se
+e
+rub ring
+# key press
+
+# key press
+
+in
+s
+examine orc
+point ring
+strike orc
+# key press
+
+examine orc
+get egg
+examine egg
+put egg
+n
+u
+read notice
+d
+examine cellar
+pull lever
+u
+open trapdoor
+u
+n
+e
+u
+w
+s
+nw
+examine rags
+get bottle
+examine bottle
+se
+n
+e
+d
+w
+s
+nw
+d
+d
+pull lever
+u
+u
+nw
+get meat
+se
+poison meat
+drop bottle
+feed dogs
+# key press
+
+d
+d
+s
+push orc
+examine phial
+drink potion
+push orc
+# key press
+
+drop phial
+drop dice
+wear gloves
+wear sack
+get table
+get dice
+n
+u
+u
+n
+e
+u
+w
+s
+ne
+get horn
+drop table
+drop dice
+climb on
+get horn
+examine horn
+d
+get dice
+sw
+n
+e
+d
+w
+s
+drop horn
+d
+d
+pull lever
+u
+u
+ne
+u
+get cross
+examine cross
+put cross
+d
+sw
+n
+e
+u
+u
+w
+s
+nw
+examine skeleton
+lift skeleton
+# key press
+
+get skull
+examine skull
+wear skull
+se
+ne
+examine platform
+switch on
+# key press
+
+examine dome
+turn dome
+# key press
+
+get chalice
+examine chalice
+put chalice
+drop gloves
+sw
+n
+e
+u
+w
+s
+nw
+give dice
+# key press
+
+get goblet
+examine goblet
+put goblet
+se
+ne
+get necklace
+n
+sw
+n
+e
+d
+w
+s
+ne
+climb on
+u
+# key press
+
+get necklace
+examine necklace
+put necklace
+d
+# key press
+
+d
+sw
+n
+e
+u
+u
+w
+turn ring
+# key press
+
+s
+u
+# key press
+
+swap skull
+# key press
+
+d
+# key press
+
+remove crown
+examine crown
+put crown
+n
+e
+d
+d
+d
+d
+w
+s
+get horn
+d
+d
+# 1 REDESCRIBE to dodge the orc band (RNG)
+redescribe
+out
+w
+nw
+n
+ne
+e
+in
+rub ring
+# key press
+
+n
+n
+n
+out
+ne
+w
+n
+n
+n
+n
+climb in
+n
+# key press
+
+out
+get sack
+wear sack
+w
+n
+w
+w
+examine horse
+examine hole
+insert horn
+# key press
+
+examine unicorn
+ride unicorn .

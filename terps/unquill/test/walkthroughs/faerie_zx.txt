@@ -1,0 +1,225 @@
+# Faerie (8th Day Software)
+# From CASA 855, Solution_9501_Faerie.txt, walkthrough by Dorothy Millard (C64 version)
+# Spectrum version: same route, without the C64 MORE.. key presses
+# The game knows the diagonal directions only as NE, NW, SE, SW.
+# five harmless turns so the random Sandman does not strike before the ring is worn
+look
+look
+look
+look
+look
+inventory
+get aspen
+examine aspen
+wave aspen
+east
+open gate
+south
+south
+south
+get glass
+examine glass
+north
+north
+north
+open gate
+east
+read sign
+good morning
+get scabbard
+examine scabbard
+down
+get leaf
+look
+up
+east
+east
+open windmill
+sw
+get ring
+wear ring
+get keys
+south
+drop scabbard
+drop leaf
+search rucksack
+drop rucksack
+search pocket
+examine runestone
+drop runestone
+remove sweater
+drop sweater
+west
+get rope
+west
+north
+open gate
+up
+east
+eat fish
+north
+sw
+west
+nw
+east
+get twigs
+sw
+se
+south
+ne
+east
+get boots
+wear boots
+north
+examine witch
+tie twigs
+give besom
+get book
+read book
+get hand
+south
+west
+sw
+drop book
+drop hand
+ne
+south
+south
+down
+whistle tune
+in
+up
+up
+north
+get nuff
+south
+whistle tune
+west
+north
+sw
+get book
+get hand
+north
+nw
+north
+drop nuff
+se
+east
+up
+open gate
+south
+east
+east
+drop book
+drop keys
+north
+west
+open gate
+east
+good morning
+east
+east
+open windmill
+get oars
+up
+cast yieice
+get harp
+examine harp
+get shield
+examine shield
+down
+down
+south
+sw
+south
+east
+in
+say xaive
+drop harp
+drop shield
+out
+west
+drop hand
+drop oars
+get runestone
+get scabbard
+east
+in
+drop runestone
+drop scabbard
+out
+score
+west
+north
+west
+open gate
+up
+down
+west
+open window
+get shoes
+examine shoes
+get baby
+out
+east
+up
+open gate
+south
+west
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+get changeling
+drop changeling
+get pearl
+examine pearl
+give baby
+examine pot
+east
+east
+east
+east
+in
+drop pot
+drop pearl
+drop shoes
+out
+west
+get keys
+get oars
+north
+west
+open gate
+up
+down
+west
+nw
+get nuff
+south
+se
+south
+ne
+south
+south
+down
+east
+ne
+north
+east
+shake tree
+look
+in
+north
+north
+out
+drop oars
+east
+# STOP: on the Spectrum UP from the steps below the skull building is not an exit (the map differs from the C64 here)
+score

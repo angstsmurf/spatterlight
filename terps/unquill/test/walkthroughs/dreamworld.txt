@@ -1,0 +1,182 @@
+# Dreamworld (Heath Kirby Miller)
+# From CASA solution 8724 "Dreamworld" walkthrough by Dorothy Millard (C64 version)
+examine trash
+examine rubbish
+search rubbish
+get dagger
+examine dagger
+n
+n
+# key press
+
+talk boy
+attack boy
+attack boy
+attack boy
+# key press
+
+search corpse
+get bucks
+s
+s
+w
+read magazines
+talk woman
+rent room
+sw
+# key press
+
+n
+w
+# key press
+
+get cassette
+s
+unlock door
+w
+lock door
+examine cassette
+wait
+drop key
+climb out
+# key press
+
+w
+w
+e
+n
+get glass
+e
+e
+examine customers
+examine waitress
+talk waitress
+examine table
+# key press
+
+sit table
+# key press
+
+examine flowers
+# key press
+
+get coin
+examine menu
+order hamburger
+w
+n
+e
+s
+examine woman
+talk woman
+examine children
+# key press
+
+untangle swing
+# key press
+
+n
+w
+w
+in
+examine barmaid
+talk barmaid
+examine men
+talk men
+out
+w
+examine crowd
+talk girl
+in
+# key press
+
+talk boy
+get newspaper
+read newspaper
+examine girl
+examine man
+examine calendars
+out
+w
+n
+e
+e
+n
+examine man
+talk man
+give cassette
+# key press
+
+n
+stack crates
+climb crates
+# key press
+
+smash window
+# key press
+
+climb in
+# key press
+
+s
+search platform
+get rope
+examine rope
+tie rope
+swing rope
+# key press
+
+jump
+# key press
+
+free tom
+# key press
+
+# Mugsy kills you in the turn he arrives (the next process pass after his
+# arrival), so leave through the roof before he gets up the ladder
+u
+# three key presses: Tom gives you the necklace
+
+
+
+s
+w
+w
+s
+examine building
+s
+knock door
+# key press
+
+sit armchair
+# key press
+
+examine man
+talk man
+# key press
+
+e
+e
+e
+in
+w
+talk man
+buy drink
+drink coke
+# key press
+
+stalker
+# key press
+
+examine package
+unwrap package
+examine shuriken
+w
+s
+w
+examine woman
+give necklace
+w
+throw shuriken
+# key press for the ending; the game keeps no score ("I haven't been keeping one")
+

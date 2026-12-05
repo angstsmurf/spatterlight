@@ -1,0 +1,141 @@
+# Dracula (CRL), part 2: The Arrival
+# From CASA solution 200 "Dracula" by Jacob Gunness (v2, 2010 fixes by Jim Grimwood)
+examine eyes
+# two key presses for the vision
+
+
+wake up
+wear cross
+wait
+wait
+wait
+wait
+wait
+yes
+board coach
+# key press
+
+look around
+lift seat
+remove cross
+look door
+insert cross
+turn cross
+open door
+look hold
+# key press: arrival at the castle
+
+w
+s
+look around
+u
+# key press
+
+examine frame
+examine bat
+touch mouth
+# four key presses: Dracula, then sleep
+
+
+
+
+look around
+look table
+get tray
+n
+get cloth
+polish tray
+# three key presses: the Count
+
+
+
+w
+w
+n
+look around
+open door
+n
+lift rail
+s
+move wardrobe
+s
+wait
+# key press: sleep
+
+wait
+wait
+wait
+wait
+wait
+look table
+get bottle
+smash bottle
+w
+s
+e
+look window
+cut cord
+w
+w
+get cord
+n
+drop cord
+# key press: night passes
+
+e
+w
+get cross
+wait
+wait
+wait
+wait
+wait
+# two key presses: the three women
+
+
+wave cross
+# key press
+
+e
+s
+e
+s
+w
+get lamp
+w
+s
+e
+n
+w
+n
+w
+n
+get cord
+d
+d
+d
+drop lamp
+w
+# key press
+
+tie cord
+look window
+wait
+d
+# key press
+
+look around
+move carpet
+open trapdoor
+d
+# key press
+
+look around
+open box
+look in box
+drop cross
+s
+s
+s
+# key press after THE END
+

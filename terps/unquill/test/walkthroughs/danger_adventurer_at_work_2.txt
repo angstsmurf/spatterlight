@@ -1,0 +1,261 @@
+# Danger! Adventurer at Work! 2 (Simon Avery), C64
+# From CASA solution 9510 (Solution_9510_Danger_Adventurer_at_Work_2.txt), walkthrough by Dorothy Millard (C64 version);
+# also CASA 1670 by Terri Sheehan (Amstrad)
+# key press for the title page
+
+look
+get clothes
+examine clothes
+examine desk
+get mug
+examine mug
+loin desk
+get flask
+examine flask
+examine transporter
+enter portal
+# key press
+
+examine nudists
+talk nudists
+dig sand
+get fork
+examine fork
+n
+w
+n
+get torch
+examine torch
+examine slug
+kill slug
+w
+s
+get icecube
+examine icecube
+w
+n
+s
+s
+s
+examine palm
+examine parrot
+hit parrot
+look
+examine horse
+loin mouth
+inventory
+say wizzle
+# key press
+
+examine devil
+talk devil
+inventory
+say wizzle
+# key press
+
+press blue
+enter portal
+# key press
+
+examine statue
+get hat
+examine hat
+n
+get powder
+steal powder
+examine powder
+s
+e
+# key press
+
+press red
+enter portal
+# key press
+
+wash clothes
+w
+# key press
+
+press white
+enter portal
+# key press
+
+# key press
+
+wear clothes
+push white
+enter portal
+# key press
+
+examine penguin
+talk penguin
+say nun
+inventory
+examine bat
+w
+examine palm
+get knife
+examine knife
+w
+examine snowman
+loin hat
+put hat
+look
+get books
+examine books
+e
+e
+e
+# key press
+
+press blue
+enter portal
+# key press
+
+n
+n
+examine pixie
+lobe pixie
+get barbie
+examine barbie
+s
+s
+w
+spray can
+examine key
+enter garage
+unlock door
+enter garage
+search garage
+examine car
+examine engine
+enter car
+examine dashboard
+read book
+hotwire car
+drive car
+out
+crawl under
+# key press
+
+examine engine
+look
+get spanner
+examine spanner
+crawl out
+out
+e
+e
+# key press
+
+remove clothes
+press red
+enter portal
+# key press
+
+s
+cut bamboo
+n
+w
+# key press
+
+press blue
+enter portal
+# key press
+
+examine manhole
+undo manhole
+drink whisky
+d
+examine bamboo
+make pipe
+play pipe
+get ken
+examine plant
+talk plant
+climb plant
+# key press
+
+n
+# wait for Ken and Barbie to make the baby doll (Sheehan); ZX needs the extra turns
+examine ken
+examine ken
+examine ken
+examine ken
+examine ken
+examine ken
+n
+join queue
+# key press
+
+inventory
+examine girl
+talk girl
+talk santa
+give baby
+inventory
+pray
+# key press
+
+examine angel
+talk angel
+inventory
+examine card
+pray
+# key press
+
+examine camera
+take photo
+enter portal
+# key press
+
+# one west only (solution says w, w)
+w
+examine splatter
+talk splatter
+examine bat
+wear bat
+s
+examine nobby
+talk nobby
+say yes
+examine passport
+s
+examine man
+talk man
+give card
+inventory
+examine gloves
+n
+n
+n
+examine doors
+open doors
+hit fork
+# in, not w, into reception
+in
+examine desk
+examine receptionist
+ring bell
+talk receptionist
+show passport
+give xpress
+n
+n
+w
+n
+s
+n
+examine controller
+talk controller
+give rabbit
+give mug
+wear gloves
+push button
+pray
+# key press
+
+pray
+# key press
+
+boot computer

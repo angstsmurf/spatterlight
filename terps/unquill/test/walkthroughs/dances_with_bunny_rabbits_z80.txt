@@ -1,0 +1,169 @@
+# Dances with Bunny Rabbits (Simon Avery), ZX Spectrum .z80 snapshot
+# From CASA solution 7069 (Dorothy Millard, C64 version), with CASA solution 8032 (Tom Hayes, ZX Spectrum)
+# Same commands as dances_with_bunny_rabbits.txt; the random events (two key presses each) fall elsewhere.
+# the .z80 waits for three key presses before the first prompt (the LOOKs are taken as keys)
+
+look
+look
+examine bed
+loun bed
+get gun
+examine gun
+examine wardrobe
+loin wardrobe
+examine clothes
+examine me
+get clothes
+wear clothes
+w
+get carrot
+get jar
+examine jar
+examine cabinet
+get cookies
+tip jar
+get cookies
+eat cookies
+inventory
+unlock cabinet
+examine ring
+examine hanky
+s
+get dress
+examine dress
+n
+n
+get stick
+examine stick
+n
+examine counter
+climb counter
+# key press
+
+examine safe
+turn dial
+open safe
+loin safe
+get magazine
+examine magazine
+climb counter
+# key press
+
+s
+w
+# the Milky Bar Kid comes twice (random event, two key presses each)
+
+
+
+
+n
+examine mirror
+get mirror
+cut mirror
+examine desk
+ring bell
+s
+n
+climb rubble
+examine sniper
+push sniper
+d
+s
+examine body
+get rifle
+examine rifle
+read inscription
+s
+examine boy
+# key press
+
+s
+examine bar
+examine lulu
+talk lulu
+give magazine
+lulu
+examine bottle
+examine man
+hit man
+# key press
+
+examine saddle
+saddle horse
+ride horse
+# key press
+
+examine indian
+talk indian
+give rifle
+# key press
+
+fill jar
+drink water
+# key press
+
+wear dress
+drop hanky
+wear clothes
+u
+examine snake
+use stick
+e
+e
+examine indian
+talk indian
+give mirror
+throw stick
+e
+e
+s
+# key press: into the mine
+
+eat carrot
+# key press
+
+examine sphinx
+examine nose
+shoot nose
+examine statue
+examine hole
+feel hole
+# two key presses: Ambrose the monk (random event)
+
+
+s
+examine door
+read writing
+eat door
+w
+examine pot
+melt wax
+open pot
+loin pot
+get dagger
+examine dagger
+e
+examine arab
+shoot arab
+examine arab
+move arab
+get lamp
+examine lamp
+s
+examine man
+s
+wave dagger
+s
+examine sign
+pour water
+rub lamp
+# key press
+
+talk genie
+say mummy
+# key press
+
+e
+s
+# key press before the closing text
+

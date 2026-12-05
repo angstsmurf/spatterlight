@@ -1,0 +1,211 @@
+# The Escaping Habit
+# From CASA solution 7097 "Escaping Habit" (walkthrough by Dorothy Millard, C64 version)
+# key press for the intro
+
+inventory
+examine uniform
+examine pockets
+examine boots
+w
+w
+w
+w
+n
+w
+follow monk
+# key press
+
+get bible
+examine bible
+in
+examine monk
+give bible
+in
+confess
+# four key presses
+
+
+
+
+out
+drop bible
+out
+w
+w
+s
+# six LOOKs so that no guard sees the tools on the way to the theatre (random guards)
+look
+look
+look
+look
+look
+look
+look behind
+get pick
+get spade
+# the C64 map differs: to the theatre via hut one
+n
+e
+e
+e
+e
+n
+n
+n
+e
+crawl under
+drop pick
+drop spade
+s
+w
+w
+w
+w
+s
+s
+in
+examine table
+# key press
+
+examine dishes
+examine radio
+get battery
+put battery
+out
+e
+e
+e
+e
+e
+e
+w
+w
+w
+w
+s
+in
+n
+n
+n
+n
+u
+feel rafters
+examine torch
+get battery
+fit battery
+put torch
+d
+n
+e
+examine bunk
+examine crowbar
+s
+s
+s
+examine bunk
+get slat
+w
+w
+n
+examine bunk
+get slat
+s
+s
+examine bunk
+get slat
+e
+s
+out
+e
+n
+n
+n
+e
+crawl under theatre
+# ROLL CALL has been called: drop everything here and go to the square
+drop crowbar
+drop slats
+s
+w
+s
+w
+s
+# back to the theatre
+n
+e
+n
+e
+crawl under theatre
+get crowbar
+examine floorboards
+break floorboards
+# key press
+
+u
+examine curtain
+open curtain
+e
+examine room
+# key press
+
+get beard
+put beard
+w
+d
+examine soil
+# key press
+
+examine cover
+lever cover
+# key press
+
+drop crowbar
+get spade
+examine spade
+get pick
+examine pick
+get torch
+on torch
+# key press
+
+get slats
+d
+dig
+drop slats
+dig
+s
+drop spade
+drop pick
+n
+u
+off torch
+# key press
+
+put torch
+s
+s
+s
+s
+w
+w
+w
+w
+in
+n
+n
+n
+n
+n
+e
+examine bunk
+get slat
+s
+s
+examine bunk
+examine book
+s
+# stuck here: "It's nearly mealtime!" and the next slat goes with you to the
+# cookhouse (caught with contraband); dropping a slat in the hut alerts a guard.
+# The C64 map and the guard/roll-call/meal timing differ from the solution, so
+# the rest of the solution has not been adapted.
+score

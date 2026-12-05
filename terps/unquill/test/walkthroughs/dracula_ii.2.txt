@@ -1,0 +1,135 @@
+# Dracula II (Mario Moeller), part 2
+# From CASA solution 8657 "Dracula II" walkthrough by Dorothy Millard (C64 version)
+# code word given at the end of part 1
+adventurer
+# two key presses
+
+
+s
+u
+s
+s
+s
+e
+examine desk
+# key press
+
+get matches
+e
+d
+examine rubbish
+# key press
+
+get torch
+u
+w
+w
+w
+examine bed
+# key press
+
+move pillow
+# key press
+
+get silver
+e
+d
+e
+u
+u
+get coin
+d
+d
+w
+u
+n
+n
+w
+go cupboard
+get batteries
+e
+e
+n
+d
+e
+move bookcase
+# key press
+
+e
+open door
+# key press
+
+drop silver
+e
+examine barrel
+# key press
+
+get gold
+w
+w
+w
+open door
+# key press
+
+drop gold
+light torch
+w
+d
+examine wall
+# key press
+
+insert coin
+# key press
+
+w
+examine chest
+# key press
+
+get treasure
+e
+u
+e
+u
+s
+s
+e
+examine toilet
+# key press
+
+get bucket
+w
+n
+e
+n
+fill bucket
+# key press
+
+get bucket
+s
+w
+s
+s
+d
+s
+light door
+# key press
+
+throw water
+# key press
+
+s
+examine pots
+# key press
+
+get key
+s
+w
+w
+# the gate is one more step north here
+n
+open gate
+# key presses through the ending
+
+
+
+

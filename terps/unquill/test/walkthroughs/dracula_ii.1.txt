@@ -1,0 +1,52 @@
+# Dracula II (Mario Moeller), part 1
+# From CASA solution 8657 "Dracula II" walkthrough by Dorothy Millard (C64 version)
+# two key presses for the introduction
+
+
+e
+e
+talk innkeeper
+# menu key: H for hello
+h
+# key press; the menu that comes back is only text
+
+get food
+e
+e
+u
+e
+untie rope
+# key press
+
+get rope
+w
+d
+w
+s
+s
+s
+# key press: the pit
+
+throw rope
+# key press
+
+climb rope
+# key press
+
+s
+e
+e
+e
+s
+s
+s
+s
+give food
+# key press
+
+s
+# four key presses through the ending of part 1 (password for part 2: ADVENTURER)
+
+
+
+

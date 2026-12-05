@@ -1,0 +1,91 @@
+# I'm Innocent (C64 Quill, IMINNOCE.D64)
+# Solution: CASA 4996, Solution_8619_Im_Innocent.txt, walkthrough by Dorothy Millard (C64 version)
+# title page and introduction each wait for a key
+
+
+examine wardrobe
+enter wardrobe
+examine player
+examine shelves
+get lace
+examine blanket
+examine project
+examine pile
+out
+use project
+drop project
+examine mess
+examine junk
+examine robot
+open flap
+examine bed
+# GOUN = go under; without light the game refuses (a run of joke refusals)
+goun bed
+examine cupboard
+open cupboard
+examine cupboard
+goun bed
+# "Press any key to continue" under the bed: key press
+
+get console
+examine slats
+remove slat
+out
+drop torch
+remove slat
+examine slat
+examine shelves
+inventory
+read how
+examine drawers
+examine stereo
+remove tape
+examine tape
+examine notch
+open drawer
+examine record
+examine shelves
+examine table
+examine lamp
+cut cable
+tie cable
+tie cord
+place slat
+up
+# "Press any key to continue" on the plank: key press
+
+examine shelf
+# "nail file" is two words; GET NAIL is what the parser sees
+get nail file
+down
+open box
+pick lock
+insert nail file
+look
+get iou
+examine iou
+drop iou
+examine console
+examine wire
+cut wire
+drop scissors
+examine plug
+break plug
+examine poster
+get poster
+cover notch
+insert tape
+play record
+replace needle
+play record
+replace fuse
+insert tape
+look
+get key
+examine key
+drop blaster
+unlock door
+# score before leaving (the solution gives 100%)
+score
+north
+# Mikey then plays the ending by himself, up to the film
