@@ -407,6 +407,16 @@ static const struct bytes danger[] = {
     AT_(0x8C16, "\xFF\x80\xFF\xC4\xFF\xFF\xFF\xFD")
 };
 
+/* Manor of Doom, the first release and Krypton Force's: two bytes of the
+ * location texts have lost their top bit (in the complemented text, so
+ * they print as 0x9F and 0xD9). On the motorbike in the lay-by, the end of
+ * the text is a UDG, so the runner goes on to print the next location's
+ * text as well, in which "You can" is the keyword INK, then "ou can". The
+ * three other releases have the end (0x1F) and the "Y" (0x59). */
+static const struct bytes manor_doom[] = {
+    AT_(0xA932, "\xE0"), AT_(0xA988, "\xA6")
+};
+
 #define FIX(zx, end, hash, list) FIXON(ARCH_SPECTRUM, zx, end, hash, list)
 #define FIXON(on, zx, end, hash, list) \
     { on, zx, end, hash, list, sizeof list / sizeof list[0] }
@@ -434,6 +444,7 @@ static const struct {
     FIX(0x6B92, 0xE365, 0xC7110A3CUL, mystery),
     FIX(0x6B92, 0xE4E5, 0x65D508DBUL, london),
     FIX(0x6D11, 0xE66D, 0x9B1AF8FDUL, jason),
+    FIX(0x6D11, 0xE677, 0xABE9E48EUL, manor_doom),
     FIXON(ARCH_C64, 0x0804, 0x82BC, 0xBBEF8E00UL, quann_tulla),
     FIXON(ARCH_CPC, 0x1BD1, 0x8C16, 0xB70966A1UL, danger),
     FIXON(ARCH_C64, 0x0804, 0x86D6, 0x3BE3AC0EUL, helm),

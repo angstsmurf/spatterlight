@@ -497,7 +497,8 @@ the session scratchpad on 2026-12-02. `test/games/` and
       SPYPLANE.Z80 is the exception: that snapshot holds no runner, and the
       zeroed bytes in it now print as COPY. Checked on MAME: the games'
       print routines show the same keywords (Soap Land's CONTINUE, Malice's
-      RESTORE, Manor of Doom's INK, The Spore's STOP). Don't Panic and The
+      RESTORE, Manor of Doom's INK, The Spore's STOP). Manor of Doom's INK
+      is a damaged byte, repaired since from the other releases (gamefix.c). Don't Panic and The
       Gates of Garralon pad rows with keywords in an ink the colour of the
       paper (in Gates, each CHR$ with the 6 after it); from such a keyword
       on, what stays unseen in that message prints as blanks. Other text in
