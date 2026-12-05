@@ -14,7 +14,7 @@
 
 #define FORMAT quill
 #define HOME_PAGE "http://ifarchive.org/if-archive/programming/quill/"
-#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx,.mgt,.trd,.cdt,.dsk"
+#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx,.tap,.mgt,.trd,.cdt,.dsk"
 #define NO_METADATA
 #define NO_COVER
 
@@ -199,6 +199,19 @@ static int z80_image_is_quill(const unsigned char *img, int32 len)
     return 0;
 }
 
+/* Whether a block's data holds the Quill colour-definition table. */
+static int block_is_quill(const unsigned char *data, int32 dlen)
+{
+    int32 n;
+
+    for (n = 0; n + 10 < dlen; n++)
+        if (data[n]   == 0x10 && data[n+2]  == 0x11 &&
+            data[n+4] == 0x12 && data[n+6]  == 0x13 &&
+            data[n+8] == 0x14 && data[n+10] == 0x15)
+            return 1;
+    return 0;
+}
+
 /* Walk a TZX tape image and scan every standard/turbo speed data block for the
  * Quill colour-definition table. Commercial loaders often use non-standard flag
  * bytes (e.g. 0xC7) rather than the ROM standard 0xFF, so we scan all block
@@ -256,15 +269,34 @@ static int tzx_is_quill(const unsigned char *sf, int32 extent)
 
         if (pos > extent || dlen < 2 || !data) { continue; }
 
-        if (dlen >= 12) { /* scan entire block for Quill colour table */
-            int32 n;
-            for (n = 0; n + 10 < dlen; n++) {
-                if (data[n]   == 0x10 && data[n+2]  == 0x11 &&
-                    data[n+4] == 0x12 && data[n+6]  == 0x13 &&
-                    data[n+8] == 0x14 && data[n+10] == 0x15)
-                    return 1;
-            }
-        }
+        if (dlen >= 12 && block_is_quill(data, dlen))
+            return 1;
+    }
+    return 0;
+}
+
+/* A Spectrum .tap tape image: the blocks of a TZX file without the block
+ * ids, each a 16-bit length and then that many bytes (flag, data,
+ * checksum). It has no signature, so the blocks must cover the file
+ * exactly before their data is scanned as tzx_is_quill scans a TZX's. */
+static int tap_is_quill(const unsigned char *sf, int32 extent)
+{
+    int32 pos = 0;
+
+    while (pos + 2 <= extent) {
+        int32 len = sf[pos] | (sf[pos+1] << 8);
+
+        if (len < 2 || pos + 2 + len > extent)
+            return 0;
+        pos += 2 + len;
+    }
+    if (pos != extent)
+        return 0;
+    for (pos = 0; pos < extent; pos += 2 + (sf[pos] | (sf[pos+1] << 8))) {
+        int32 len = sf[pos] | (sf[pos+1] << 8);
+
+        if (len >= 12 && block_is_quill(sf + pos + 2, len))
+            return !buffer_is_paw(sf + pos + 2, len);
     }
     return 0;
 }
@@ -374,6 +406,10 @@ static int32 claim_story_file(void *storyvp, int32 extent)
          return tzx_is_quill((const unsigned char *)zxmemory, extent) ||
                 cpc_file_has_quill((const unsigned char *)zxmemory, (size_t)extent)
                 ? VALID_STORY_FILE_RV : INVALID_STORY_FILE_RV;
+
+     /* A Spectrum .tap tape image: its blocks, which cover the file. */
+     if (tap_is_quill((const unsigned char *)zxmemory, extent))
+	 return VALID_STORY_FILE_RV;
 
      /* A CPC .dsk disk image, its files and then its sectors searched as
       * UnQuill searches them. */

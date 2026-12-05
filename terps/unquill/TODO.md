@@ -289,6 +289,12 @@ initgame), each naming the sizes again.
       a-code guessed at Welladay, so Babel now lets a module's guess yield
       to a later module that claims the file outright. The app's `.dsk`
       allow-list in GameImporter.m includes `quill`.
+- [x] Babel's `quill.c` claims a Spectrum `.tap` when its blocks cover
+      the file and one holds the colour table (and is no PAW snapshot):
+      155 of the test corpus's tapes, none of Level 9's, Scott's or
+      Taylor's. 23 of them do not load yet, as with `.tzx`, which is
+      claimed the same way: Behind Closed Doors 5 and 6, Theseus,
+      Survival, Bugsy's repacked tape, Ayforia Kingdom and others.
 - [x] Sub Sunk's rooms are walled with plain "/", "|", ":" and "( )"
       between rows of coloured graphics. Each plain punctuation mark made
       its row text, printed in the proportional font, and the coloured rows
