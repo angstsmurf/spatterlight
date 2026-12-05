@@ -250,7 +250,7 @@ initgame), each naming the sizes again.
       and neither the loader nor the game redefines a character. Only the
       colours are missing.
 - [ ] Not done: pen and paper colours, and the images that do not load:
-      Dracula, Wolfman, the Rod Pike sets, Prison Blues, The Prisoner/El
+      Dracula, Wolfman's `.dsk`, the Rod Pike sets (but Wolfman's side), Prison Blues, The Prisoner/El
       Prisionero, Mansion Kali, Torreoscura, the French cracks with the
       database at 0x0040, Robin of Sherlock's `.dsk`, some magazine
       compilations. The +3 Zenobi disks are left out on purpose.
@@ -465,9 +465,19 @@ the session scratchpad on 2026-12-02. `test/games/` and
       of its own. The CPC Big Sleaze's LOOK now describes the room
       (`sleazecpc` golden). The b37 Big Sleaze and b38 Wolfman scripts are
       finished.
-- [ ] `cpcquill/cpc_tapes/Wolfman _UK_/Wolfman__ENGLISH__Part_1..3.cdt`:
-      "No Quill database found" (the other CPC Wolfman tapes and the disk
-      load).
+- [x] `cpcquill/cpc_tapes/Wolfman _UK_/Wolfman__ENGLISH__Part_1..3.cdt`:
+      "No Quill database found". No CPC Wolfman loaded, not the TODO's "other
+      tapes". CRL's loader reads 15 headerless records (sync byte 0x00) into
+      0x0E10 on, and these runs are now taken as a part. Part 1 then printed
+      the inventory every turn: its runner's INK (0x13FB, `LD E,1 ... CALL
+      &BC32`) sets pen 1 from one operand, where other CPC runners take a pen
+      and a colour, so `ZERO 29 : INK 26` ran on into the next entry. The
+      runner is searched for that code (`cpc_ink_pen`). The `_UK_` tapes and
+      the Rod Pike compilation's side D win (`wolfman_5`, `wolfman_6`); the
+      Spanish tape's side A has no part 1 and side B no part 3. The TOSEC
+      `.dsk` still finds no database (it is at 73472, with no AMSDOS header),
+      and the compilation's Dracula (sides A, B) and Frankenstein (side C)
+      load the same way plus headered files `A`/`B`, still not found.
 - [x] `oneitem()` sets `xpos` to 0, so a text that starts with a space lost
       it when it went on from text already on the row: "a Hank Wangford
       sweatshirt(worn)", "A black maskwhich I'm wearin'", "inputsduring".

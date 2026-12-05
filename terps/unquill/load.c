@@ -230,6 +230,7 @@ struct parts
     uchar *img;		/* the memory of the part to play */
     int wanted, found;
     uchar arch;		/* and the machine it is for */
+    char ink_pen;	/* its runner's INK, on the CPC (cpc_ink_pen) */
     ushort mem_base, mem_size;
 };
 
@@ -259,6 +260,7 @@ static int parts_add(struct parts *p, size_t header)
 	return 0;
     memcpy(p->img, zxmemory, sizeof(zxmemory));
     p->arch = arch;
+    p->ink_pen = cpc_ink_pen;
     p->mem_base = mem_base;
     p->mem_size = mem_size;
     return 1;
@@ -271,6 +273,7 @@ static void parts_end(struct parts *p, const char *medium)
     {
 	memcpy(zxmemory, p->img, sizeof(zxmemory));
 	arch = p->arch;
+	cpc_ink_pen = p->ink_pen;
 	mem_base = p->mem_base;
 	mem_size = p->mem_size;
 	tape_parts = p->found;
@@ -1122,6 +1125,26 @@ static void pick_action_numbering(ushort zxptr)
 	fprintf(stderr, "Actions numbered as on the C64.\n");
 }
 
+/* Every CPC database is at this address; see below. */
+#define CPC_DB 0x1BD1
+
+/* Whether buf holds a CPC runner's INK that sets pen 1 only, with one
+ * operand: LD E,1; PUSH BC; LD C,A; LD B,A; LD A,E; CALL &BC32 (SCR SET INK),
+ * PAPER being the same with LD E,0 (Wolfman, 0x13FB). The other CPC runners
+ * read the pen from the database first, LD E,A; INC BC; LD A,(BC) (Sub Sunk,
+ * Videoworld, Orb Quest), so their INK has two. */
+static int has_ink_pen(const uchar *buf, size_t len)
+{
+    static const uchar sig[] = { 0x1E, 0x01, 0xC5, 0x4F, 0x47, 0x7B,
+				 0xCD, 0x32, 0xBC };
+    size_t i;
+
+    for (i = 0; i + sizeof sig <= len; i++)
+	if (!memcmp(buf + i, sig, sizeof sig))
+	    return 1;
+    return 0;
+}
+
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
  * fixed place in the file. The screen and the printer buffer, which hold
  * nothing of the game's, are skipped. */
@@ -1154,6 +1177,14 @@ static void load_snapshot(void)
     if (fseek(infile, seekpos, SEEK_SET)
 	|| fread(zxmemory, mem_size, 1, infile) != 1)
 	die("Cannot read '%s'.", inname);
+    if (arch == ARCH_CPC)	/* the runner, from 0 at 0x100 */
+    {
+	uchar low[CPC_DB];
+
+	if (fseek(infile, 0x100, SEEK_SET) == 0
+	    && fread(low, sizeof low, 1, infile) == 1)
+	    cpc_ink_pen = (char)has_ink_pen(low, sizeof low);
+    }
 }
 
 /* --- Amstrad CPC tapes and disks, and Spectrum +3 disks ------------------ *
@@ -1161,8 +1192,6 @@ static void load_snapshot(void)
  * at 0x1BD1 in every one (the CPCEMU snapshots, and the files on tape and
  * disk: some load at 0x0898, the runner and the database, others at 0x0E48).
  * On a tape or a disk each such file is a part. */
-
-#define CPC_DB 0x1BD1
 
 /* Whether the CPC RAM image `img` (64K) has a database at CPC_DB. */
 static int cpc_db_fits(const uchar *img)
@@ -1180,6 +1209,7 @@ static void cpc_take(const uchar *img)
     dbver    = 10;	/* the CPC engine is the later Spectrum one */
     memset(zxmemory, 0, sizeof(zxmemory));
     memcpy(zxmemory, img + mem_base, mem_size);
+    cpc_ink_pen = (char)has_ink_pen(img, CPC_DB);	/* the runner */
 }
 
 /* Hand a Spectrum RAM image to the interpreter from 0x5C00 up, as a .sna. */
@@ -1220,14 +1250,31 @@ static int amsdos_header(const uchar *h)
  * (sync 0x16: the record in 256-byte segments, each followed by a 2-byte
  * CRC). Each binary file's records are put in place in a RAM image; when its
  * last record is in, the image is tried. Each file that holds a database is
- * a part, but for a second copy of one (see parts_add). */
+ * a part, but for a second copy of one (see parts_add).
+ *
+ * CRL's Wolfman tapes load the game with a loader of their own (in the file
+ * WOLFMAN n, run at 0xA80C): 15 records of 0xA00 bytes with no header blocks
+ * and sync byte 0x00, put one after the other from 0x0E10, the runner
+ * starting at 0x0E48. Such a run of records is tried when it ends. */
+#define CDT_RUN_AT 0x0E10
+
+static void cdt_try_run(uchar *img, unsigned *run_len, struct parts *parts)
+{
+    if (*run_len && cpc_db_fits(img))
+    {
+	cpc_take(img);
+	parts_add(parts, CPC_DB - (size_t)mem_base);
+    }
+    *run_len = 0;
+}
+
 static void load_cdt(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".cdt", &filelen);
     uchar *img = calloc(0x10000, 1);
     size_t pos = 10, end = (size_t)filelen;
-    unsigned rec_at = 0, rec_len = 0;
+    unsigned rec_at = 0, rec_len = 0, run_len = 0;
     int rec_binary = 0, rec_last = 0, have_header = 0;
     struct parts parts;
 
@@ -1280,6 +1327,19 @@ static void load_cdt(void)
 	if (pos > end || dlen < 1)
 	    goto done;
 
+	if (data[0] == 0x00 && !have_header && dlen > 5)	/* no header */
+	{
+	    if (!run_len)
+		memset(img, 0, 0x10000);
+	    for (i = 0; 1 + i * 258 + 256 <= dlen - 4; i++)
+		img_put(img, CDT_RUN_AT + run_len + i * 256u,
+			data + 1 + i * 258, 256);
+	    run_len += (unsigned)i * 256;
+	    continue;
+	}
+	if (run_len)
+	    cdt_try_run(img, &run_len, &parts);
+
 	if (data[0] == 0x2C && dlen >= 65)	/* a record's header */
 	{
 	    const uchar *h = data + 1;
@@ -1308,6 +1368,7 @@ static void load_cdt(void)
 	}
     }
 done:
+    cdt_try_run(img, &run_len, &parts);
     free(img);
     free(raw);
     if (!parts.found)

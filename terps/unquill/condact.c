@@ -422,7 +422,8 @@ uchar runact(ushort ccond,uchar noun)
 	    do_pause((glui32)n * 1000);
 	    break;
 	case ACT_INK:
-	    if (arch == ARCH_CPC) ++ccond;	/* On CPCs, INK has 2 parameters */
+	    if (arch == ARCH_CPC && !cpc_ink_pen)
+		++ccond;	/* On CPCs, INK has 2 parameters: pen, colour */
 	    /* fall through */
 	case ACT_PAPER:
 	case ACT_BORDER: 	/* Ignore. */
