@@ -1142,8 +1142,7 @@ static void load_snapshot(void)
  * A CPC game is a binary file the runner loads below its database, which is
  * at 0x1BD1 in every one (the CPCEMU snapshots, and the files on tape and
  * disk: some load at 0x0898, the runner and the database, others at 0x0E48).
- * On a tape, the first file that has a database there is the game: of a tape
- * of several parts, part 1. On a disk each such file is a part. */
+ * On a tape or a disk each such file is a part. */
 
 #define CPC_DB 0x1BD1
 
@@ -1202,7 +1201,8 @@ static int amsdos_header(const uchar *h)
  * last-record flag, type, the record's length and address) and a data block
  * (sync 0x16: the record in 256-byte segments, each followed by a 2-byte
  * CRC). Each binary file's records are put in place in a RAM image; when its
- * last record is in, the image is tried. */
+ * last record is in, the image is tried. Each file that holds a database is
+ * a part, but for a second copy of one (see parts_add). */
 static void load_cdt(void)
 {
     long filelen;
@@ -1210,14 +1210,16 @@ static void load_cdt(void)
     uchar *img = calloc(0x10000, 1);
     size_t pos = 10, end = (size_t)filelen;
     unsigned rec_at = 0, rec_len = 0;
-    int rec_binary = 0, rec_last = 0, have_header = 0, found = 0;
+    int rec_binary = 0, rec_last = 0, have_header = 0;
+    struct parts parts;
 
     if (!img)
 	die("Out of memory loading '%s'.", inname);
     if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
 	die("'%s' is not a CPC .cdt tape image.", inname);
 
-    while (pos < end && !found)
+    parts_begin(&parts);
+    while (pos < end)
     {
 	uchar id = raw[pos++];
 	size_t dlen, skip, i;
@@ -1281,16 +1283,20 @@ static void load_cdt(void)
 		img_put(img, rec_at + i * 256u, data + 1 + i * 258,
 			rec_len - i * 256 < 256 ? rec_len - i * 256 : 256);
 	    if (rec_last && cpc_db_fits(img))
-		found = 1;
+	    {
+		cpc_take(img);
+		parts_add(&parts, CPC_DB - (size_t)mem_base);
+	    }
 	}
     }
 done:
-    if (!found)
-	die("No Quill database found in '%s' (unsupported tape loader?).", inname);
-    cpc_take(img);
     free(img);
     free(raw);
+    if (!parts.found)
+	die("No Quill database found in '%s' (unsupported tape loader?).", inname);
+    parts_end(&parts, "tape");
     glk_put_string(".cdt tape image loaded.\n");
+    tell_part();
 }
 
 /* A game saved from memory with a Multiface 3, as on the disk of Corporal

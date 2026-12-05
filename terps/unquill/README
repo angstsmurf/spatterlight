@@ -15,8 +15,9 @@ starting with # are the interpreter's own commands (#undo, #save, #restore,
 parts), and never reach the game.
 
 A tape or disk with several parts starts at the first. On a .t64 tape or
-.d64 disk each program with a database is a part, and on a CPC or +3 .dsk
-disk each such file, in the order of the directory. A part that
+.d64 disk each program with a database is a part, and on a CPC .cdt tape
+or a CPC or +3 .dsk disk each such file, in the order of the tape or the
+directory. A part that
 saves its position at the end is followed by the next one, which loads it. When
 any other part ends, the interpreter asks whether to load the next.
 

@@ -377,8 +377,14 @@ the session scratchpad on 2026-12-02. `test/games/` and
       Robot-PD compilations). The CPC Bugsy disk of CRL holds part 1 only;
       its `bugsy_4.2` row was dropped (`bugsy_3.2` covers the CPC part 2,
       from tape side B).
-- [ ] Not done: the same for a `.cdt` with several parts, which still loads
-      the first.
+- [x] **Several parts on a `.cdt`**: each file with a database is a part,
+      in tape order, a second copy of one not counted. Eleven tapes in the
+      corpus hold more than one: Orb Quest (4), The Big Sleaze side A,
+      Murder Off Miami side A, Videoworld, Bored of the Rings side A, The
+      Colour of Magic sides A and B, Fourmost Adventures side B (Project-X
+      and a second game), Flook (One and Two) and The Boggit side A. Part 1
+      of every `.cdt` plays as before; the `sleazecpc` golden gained the
+      "part 1 of the 2" line.
 - [ ] Not supported: `games/crl/Loads Of Midnight - Side 1.tzx` and
       `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
       large block, so there is no Quill signature to find without running
