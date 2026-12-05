@@ -47,6 +47,15 @@ extern Capture cap;
  * keeps reverse in $C7 and the ink in $0286. */
 uchar c64_paper(void);
 void set_attr(uchar a);		/* PRINT goes on in colours `a` */
+uchar plain_attr(void);		/* the colours of text with no codes */
+
+/* On the CPC, an attribute is the pen, 0-3, in bits 0-2 and the paper's pen
+ * in bits 3-5, as the firmware's TXT SET PEN and TXT SET PAPER leave them:
+ * its TXT INVERSE swaps the two, there and then. What a pen shows is its
+ * ink, one of the 27 colours (cpc_inks), which INK changes. */
+extern uchar cpc_inks[4];
+void cpc_inks_reset(void);	/* the inks the runner starts with */
+void cpc_set_ink(uchar pen, uchar colour);
 
 /* The screen's columns: 32 on the Spectrum, 40 on the C64 and the CPC. */
 #define SCREEN_COLS_MAX 40

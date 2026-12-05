@@ -48,7 +48,7 @@ static void glyph_rows(uchar ch, uchar rows[8])
 
     if (arch == ARCH_CPC)
     {
-	memcpy(rows, cpc_font + (ch - 0x80) * 8, 8);
+	memcpy(rows, cpc_font + (ch - 0x20) * 8, 8);
 	return;
     }
     if (arch == ARCH_C64)
@@ -438,6 +438,12 @@ static void colour_letter_rows(unsigned short cell, uchar rows[8])
     memset(rows, 0, 8);
     if (ch < 32 || ch > 127)
 	return;
+    if (arch == ARCH_CPC)
+    {
+	/* the firmware's letters: the runner draws text in them */
+	memcpy(rows, cpc_font + (cell - 0x20) * 8, 8);
+	return;
+    }
     font_rows((uchar)ch, rows);
 }
 
@@ -447,6 +453,43 @@ static const glui32 C64Palette[16] = {
     0xB8C76F, 0x6F4F25, 0x433900, 0x9A6759, 0x444444, 0x6C6C6C, 0x9AD284,
     0x6C5EB5, 0x959595
 };
+
+/* The CPC's 27 colours, as MAME shows them: firmware colour n is green
+ * n / 9, red n / 3 % 3 and blue n % 3, each off, half (0x60) or full. */
+static glui32 cpc_colour(uchar n)
+{
+    static const glui32 level[3] = { 0x00, 0x60, 0xFF };
+
+    return level[n / 3 % 3] << 16 | level[n / 9] << 8 | level[n % 3];
+}
+
+/* The inks of pens 0-3: blue, bright yellow, bright cyan and bright red
+ * are the firmware's own, for the runners that leave them. */
+uchar cpc_inks[4] = { 1, 24, 20, 6 };
+
+void cpc_inks_reset(void)
+{
+    static const uchar firmware[4] = { 1, 24, 20, 6 };
+    int i;
+
+    for (i = 0; i < 4; i++)
+	cpc_inks[i] = firmware[i];
+    if (arch == ARCH_CPC && cpc_runner_inks)
+	for (i = 0; i < 4; i++)
+	    cpc_set_ink((uchar)i, zmem((ushort)(0x1BCC + i)));
+}
+
+/* SCR SET INK: colours 27-31 are the hardware's spare codes, which show
+ * white, purple, pastel yellow, blue and sea green. Pens above 3 don't
+ * show in mode 1. */
+void cpc_set_ink(uchar pen, uchar colour)
+{
+    static const uchar spare[5] = { 13, 7, 25, 1, 19 };
+
+    colour &= 0x1F;
+    if (pen < 4)
+	cpc_inks[pen] = colour > 26 ? spare[colour - 27] : colour;
+}
 
 /* A cell's ink and paper as shown, reverse or inverse swapping them. */
 static void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
@@ -458,6 +501,12 @@ static void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
     {
 	*ink = C64Palette[attr & 0x0F];
 	*paper = C64Palette[c64_paper()];
+    }
+    else if (arch == ARCH_CPC)
+    {
+	*ink = cpc_colour(cpc_inks[attr & 3]);
+	*paper = cpc_colour(cpc_inks[attr >> 3 & 3]);
+	return;
     }
     else
     {
@@ -485,7 +534,7 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
     uchar *rgba;
     int first = SCREEN_COLS, last = -1;	/* the columns with colour */
 
-    if (arch == ARCH_CPC || !mainwin
+    if (!mainwin
 	|| !glk_gestalt(gestalt_DrawImage, wintype_TextBuffer))
 	return 0;
     cell_colours((uchar)(plain & 0x7F), &plain_ink, &plain_paper);
@@ -500,6 +549,9 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
     hash = memo_mix(memo_mix(hash, (unsigned)nrows), (unsigned)ncols);
     hash = memo_mix(hash, (unsigned)solid);
     hash = memo_mix(hash, zx_chars);
+    if (arch == ARCH_CPC)
+	for (r = 0; r < 4; r++)
+	    hash = memo_mix(hash, cpc_inks[r]);	/* INK changes what they show */
     for (r = 0; r < nrows; r++)
     {
 	hash = memo_mix(hash, (unsigned)rows[r].n);

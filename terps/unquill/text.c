@@ -182,6 +182,8 @@ static void print_text_at(ushort addr)
     uchar cch, last = 0;
 
     expch_reset();
+    if (arch == ARCH_CPC)
+	set_attr(plain_attr());	/* each text starts in the plain colours */
     lance_capital = 0x20;
     while (arch == ARCH_SPECTRUM || addr < mem_base + mem_size)
     {
@@ -307,7 +309,7 @@ static void expch_c64(uchar cch)
 /* The CPC's text, as the runner's print routine (0x1981 in Lords of Magic)
  * takes it: 0x20 and up go to the screen as they are, 0x7F-0xFF being the
  * CPC's graphics and symbols, codes 0-4 set the pen (code - 1, so 0 is
- * pen 3), 5-8 the paper, and 9 toggles inverse; these print nothing here.
+ * pen 3), 5-8 the paper, and 9 swaps the two (TXT INVERSE).
  * 0x0D starts a new line, 0x14 clears the rest of the row and moves to the
  * next, which here pads the row with spaces as the C64's row ends are, for
  * The Big Sleaze breaks its lines by hand with it, in mid-sentence too, and
@@ -331,7 +333,12 @@ static void expch_cpc(uchar cch)
     else if (cch >= 0x80) opgfx(cch);
     else if (cch == 0x7F) opch32('#');		/* a chequered block */
     else if (cch >= 0x20) opch32(cch);
-    else if (cch <= 9)   return;
+    else if (cch <= 4)
+	set_attr((uchar)((cap.attr & ~0x07) | ((cch + 3) & 3)));
+    else if (cch <= 8)
+	set_attr((uchar)((cap.attr & ~0x38) | (cch - 5) << 3));
+    else if (cch == 9)
+	set_attr((uchar)((cap.attr & 7) << 3 | (cap.attr >> 3 & 7)));
     else if (cch == 0x0D) opch32('\n');
     else if (cch == 0x14)
 	while (xpos)

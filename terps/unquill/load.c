@@ -231,6 +231,7 @@ struct parts
     int wanted, found;
     uchar arch;		/* and the machine it is for */
     char ink_pen;	/* its runner's INK, on the CPC (cpc_ink_pen) */
+    char runner_inks;	/* and where its inks start (cpc_runner_inks) */
     ushort mem_base, mem_size;
 };
 
@@ -261,6 +262,7 @@ static int parts_add(struct parts *p, size_t header)
     memcpy(p->img, zxmemory, sizeof(zxmemory));
     p->arch = arch;
     p->ink_pen = cpc_ink_pen;
+    p->runner_inks = cpc_runner_inks;
     p->mem_base = mem_base;
     p->mem_size = mem_size;
     return 1;
@@ -274,6 +276,7 @@ static void parts_end(struct parts *p, const char *medium)
 	memcpy(zxmemory, p->img, sizeof(zxmemory));
 	arch = p->arch;
 	cpc_ink_pen = p->ink_pen;
+	cpc_runner_inks = p->runner_inks;
 	mem_base = p->mem_base;
 	mem_size = p->mem_size;
 	tape_parts = p->found;
@@ -1248,6 +1251,29 @@ static int has_ink_pen(const uchar *buf, size_t len)
     return 0;
 }
 
+/* Whether buf holds a CPC runner that starts with the inks of pens 0-3 from
+ * 0x1BCC-0x1BCF, just below the database, and the border from 0x1BD0:
+ * LD BC,(0x1BCC); LD B,C; XOR A; CALL &BC32 (SCR SET INK), and so on for
+ * pens 1-3 (Sub Sunk's, at 0x1754). Every CPC runner on the tapes and disks
+ * does; a few tapes don't hold the runner. */
+static int has_runner_inks(const uchar *buf, size_t len)
+{
+    static const uchar sig[] = { 0xED, 0x4B, 0xCC, 0x1B };
+    size_t i;
+
+    for (i = 0; i + sizeof sig <= len; i++)
+	if (!memcmp(buf + i, sig, sizeof sig))
+	    return 1;
+    return 0;
+}
+
+/* What the CPC runner in buf, below the database, does with colours. */
+static void cpc_runner(const uchar *buf, size_t len)
+{
+    cpc_ink_pen = (char)has_ink_pen(buf, len);
+    cpc_runner_inks = (char)has_runner_inks(buf, len);
+}
+
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
  * fixed place in the file. The screen and the printer buffer, which hold
  * nothing of the game's, are skipped. */
@@ -1286,7 +1312,7 @@ static void load_snapshot(void)
 
 	if (fseek(infile, 0x100, SEEK_SET) == 0
 	    && fread(low, sizeof low, 1, infile) == 1)
-	    cpc_ink_pen = (char)has_ink_pen(low, sizeof low);
+	    cpc_runner(low, sizeof low);
     }
 }
 
@@ -1312,7 +1338,7 @@ static void cpc_take(const uchar *img)
     dbver    = 10;	/* the CPC engine is the later Spectrum one */
     memset(zxmemory, 0, sizeof(zxmemory));
     memcpy(zxmemory, img + mem_base, mem_size);
-    cpc_ink_pen = (char)has_ink_pen(img, CPC_DB);	/* the runner */
+    cpc_runner(img, CPC_DB);
 }
 
 /* Hand a Spectrum RAM image to the interpreter from 0x5C00 up, as a .sna. */

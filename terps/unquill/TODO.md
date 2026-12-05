@@ -266,7 +266,20 @@ initgame), each naming the sizes again.
       Colossus in its contents program (the game is on side B), and
       Load'n'Run 4 side B is Orion X, El Foso and Surveyor 6. None has
       Quill text, plain or inverted.
-- [ ] Not done: pen and paper colours. The +3 Zenobi disks are left out on purpose.
+- [x] Pen and paper colours, as MAME's cpc6128 shows Sub Sunk. Each text
+      starts in pen 1 on paper 0 (the runner's 0x1A6D). Codes 0-4 set the
+      pen (code n is pen n-1, 0 being pen 3), 5-8 set the paper, and 9 swaps
+      them (TXT INVERSE). The four inks are the runner's own, which it
+      sets from 0x1BCC-0x1BCF where it has the `LD BC,(1BCC)` signature.
+      Otherwise they are the firmware's (1, 24, 20, 6). INK pen,colour sets
+      one (SCR SET INK), and on Wolfman's runner INK sets pen 1 and PAPER
+      sets pen 0. Coloured cells are drawn in the CPC's own letters, now in
+      cpc_font.h from 0x20. Colours 27-31 are the hardware's spare codes.
+- [ ] Not done: an ink change only colours what is printed after it. On the
+      CPC it recolours the whole screen at once. Sub Sunk sets pen 3 to
+      pastel yellow after it describes the room, so its first room shows
+      bright yellow until the next turn. The +3 Zenobi disks are left out
+      on purpose.
 
 ## Spectrum tapes, +3 disks and early runners — done
 

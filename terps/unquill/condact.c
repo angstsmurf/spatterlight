@@ -18,6 +18,7 @@
 
 #include <ctype.h>
 #include "unquill.h"
+#include "display.h"
 
 /* Bajke's runner (0x642F) prints a status line in TURNS: its colours and
  * an AT 0,1 (message 16), the date from the clock, message 17 (".6 u ",
@@ -430,9 +431,23 @@ uchar runact(ushort ccond,uchar noun)
 	    break;
 	case ACT_INK:
 	    if (arch == ARCH_CPC && !cpc_ink_pen)
-		++ccond;	/* On CPCs, INK has 2 parameters: pen, colour */
-	    /* fall through */
+	    {
+		/* INK pen, colour: SCR SET INK (Sub Sunk's 0x139D) */
+		cpc_set_ink(zmem((ushort)(ccond + 1)), zmem((ushort)(ccond + 2)));
+		ccond += 2;
+		break;
+	    }
+	    if (arch == ARCH_CPC)
+		cpc_set_ink(1, zmem((ushort)(ccond + 1)));	/* pen 1 only */
+	    ++ccond;
+	    break;
 	case ACT_PAPER:
+	    /* On a CPC runner whose INK sets pen 1, PAPER sets pen 0's ink
+	     * (Wolfman's 0x13FB); the others skip it. */
+	    if (arch == ARCH_CPC && cpc_ink_pen)
+		cpc_set_ink(0, zmem((ushort)(ccond + 1)));
+	    ++ccond;
+	    break;
 	case ACT_BORDER: 	/* Ignore. */
 	    ++ccond;	/* (v0.5 Skip parameter byte!) */
 	    break;

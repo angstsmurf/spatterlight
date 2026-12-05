@@ -295,6 +295,7 @@ void initgame(void)
 
     alsosee = 1;	/* Options possibly set by later games */
     font_restart();
+    cpc_inks_reset();
     fileid  = 255;
     maxcar1 = maxcar;
 

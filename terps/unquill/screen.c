@@ -75,12 +75,15 @@ void put_line_break(void)
 
 /* The screen's own colours, ATTR_P as the snapshot left it, without flash:
  * those of text that no colour code has touched. On the C64, the ink the
- * game sets before it prints, from 0x801. */
-static uchar plain_attr(void)
+ * game sets before it prints, from 0x801. On the CPC, pen 1 on pen 0, which
+ * the runner sets before each text it prints (Sub Sunk's 0x1A6D). */
+uchar plain_attr(void)
 {
     if (arch == ARCH_C64)
 	return zmem(0x801) & 0x0F;
-    return arch == ARCH_SPECTRUM ? (zmem(23693) & 0x7F) : 0x38;
+    if (arch == ARCH_CPC)
+	return 0x01;
+    return zmem(23693) & 0x7F;
 }
 
 /* The C64 screen's paper: the game sets it, from 0x802, as it starts, and
@@ -725,7 +728,7 @@ static void laid_out(void (*print)(uchar), uchar n)
     Capture saved;
     int screen, saved_xpos = xpos;
 
-    if (arch == ARCH_CPC || cap.on || !mainwin)
+    if (cap.on || !mainwin)
     {
 	print(n);
 	return;
