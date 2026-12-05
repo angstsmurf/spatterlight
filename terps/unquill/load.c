@@ -1252,18 +1252,29 @@ static int amsdos_header(const uchar *h)
  * last record is in, the image is tried. Each file that holds a database is
  * a part, but for a second copy of one (see parts_add).
  *
- * CRL's Wolfman tapes load the game with a loader of their own (in the file
- * WOLFMAN n, run at 0xA80C): 15 records of 0xA00 bytes with no header blocks
- * and sync byte 0x00, put one after the other from 0x0E10, the runner
- * starting at 0x0E48. Such a run of records is tried when it ends. */
-#define CDT_RUN_AT 0x0E10
-
-static void cdt_try_run(uchar *img, unsigned *run_len, struct parts *parts)
+ * CRL's Rod Pike tapes load each part with a loader of their own (in the
+ * file WOLFMAN n, run at 0xA80C, on Wolfman): 15 to 17 records of 0xA00
+ * bytes with no header blocks and sync byte 0x00, put one after the other.
+ * Wolfman's go from 0x0E10, the runner starting at 0x0E48; Dracula's parts
+ * from 0x0708 and 0x055E. Such a run of records is kept apart, and when it
+ * ends it is tried at each address that puts a database at CPC_DB. */
+static void cdt_try_run(uchar *img, const uchar *run, unsigned *run_len,
+			struct parts *parts)
 {
-    if (*run_len && cpc_db_fits(img))
+    unsigned at, len;
+
+    for (at = 0; *run_len && at < CPC_DB && at + *run_len > CPC_DB + 0x100;
+	 at++)
     {
-	cpc_take(img);
-	parts_add(parts, CPC_DB - (size_t)mem_base);
+	len = *run_len < 0x10000u - at ? *run_len : 0x10000u - at;
+	memset(img, 0, 0x10000);
+	memcpy(img + at, run, len);
+	if (cpc_db_fits(img))
+	{
+	    cpc_take(img);
+	    parts_add(parts, CPC_DB - (size_t)mem_base);
+	    break;
+	}
     }
     *run_len = 0;
 }
@@ -1272,13 +1283,13 @@ static void load_cdt(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".cdt", &filelen);
-    uchar *img = calloc(0x10000, 1);
+    uchar *img = calloc(0x10000, 1), *run = malloc(0x10000);
     size_t pos = 10, end = (size_t)filelen;
     unsigned rec_at = 0, rec_len = 0, run_len = 0;
     int rec_binary = 0, rec_last = 0, have_header = 0;
     struct parts parts;
 
-    if (!img)
+    if (!img || !run)
 	die("Out of memory loading '%s'.", inname);
     if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
 	die("'%s' is not a CPC .cdt tape image.", inname);
@@ -1329,16 +1340,13 @@ static void load_cdt(void)
 
 	if (data[0] == 0x00 && !have_header && dlen > 5)	/* no header */
 	{
-	    if (!run_len)
-		memset(img, 0, 0x10000);
-	    for (i = 0; 1 + i * 258 + 256 <= dlen - 4; i++)
-		img_put(img, CDT_RUN_AT + run_len + i * 256u,
-			data + 1 + i * 258, 256);
-	    run_len += (unsigned)i * 256;
+	    for (i = 0; 1 + i * 258 + 256 <= dlen - 4
+			&& run_len + 256 <= 0x10000; i++, run_len += 256)
+		memcpy(run + run_len, data + 1 + i * 258, 256);
 	    continue;
 	}
 	if (run_len)
-	    cdt_try_run(img, &run_len, &parts);
+	    cdt_try_run(img, run, &run_len, &parts);
 
 	if (data[0] == 0x2C && dlen >= 65)	/* a record's header */
 	{
@@ -1368,7 +1376,8 @@ static void load_cdt(void)
 	}
     }
 done:
-    cdt_try_run(img, &run_len, &parts);
+    cdt_try_run(img, run, &run_len, &parts);
+    free(run);
     free(img);
     free(raw);
     if (!parts.found)

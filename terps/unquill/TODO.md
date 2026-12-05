@@ -250,7 +250,7 @@ initgame), each naming the sizes again.
       and neither the loader nor the game redefines a character. Only the
       colours are missing.
 - [ ] Not done: pen and paper colours, and the images that do not load:
-      Dracula, Wolfman's `.dsk`, the Rod Pike sets (but Wolfman's side), Prison Blues, The Prisoner/El
+      Wolfman's `.dsk`, Prison Blues, The Prisoner/El
       Prisionero, Mansion Kali, Torreoscura, the French cracks with the
       database at 0x0040, Robin of Sherlock's `.dsk`, some magazine
       compilations. The +3 Zenobi disks are left out on purpose.
@@ -475,9 +475,14 @@ the session scratchpad on 2026-12-02. `test/games/` and
       runner is searched for that code (`cpc_ink_pen`). The `_UK_` tapes and
       the Rod Pike compilation's side D win (`wolfman_5`, `wolfman_6`); the
       Spanish tape's side A has no part 1 and side B no part 3. The TOSEC
-      `.dsk` still finds no database (it is at 73472, with no AMSDOS header),
-      and the compilation's Dracula (sides A, B) and Frankenstein (side C)
-      load the same way plus headered files `A`/`B`, still not found.
+      `.dsk` still finds no database (it is at 73472, with no AMSDOS header).
+- [x] CPC Dracula: its tapes load each part the same way, but from 0x0708
+      (part 1) or 0x055E (part 2), so a headerless run is now tried at each
+      address that puts the database at 0x1BD1. Eight tapes load (the
+      compilation's sides A and B, the Spanish compilation's side 2A, both
+      Dracula (E) releases) and win all their parts with the Spectrum scripts
+      (`dracula_4` to `dracula_7`). The compilation's Frankenstein (side C)
+      is a Graphic Adventure Creator game, not a Quill one.
 - [x] `oneitem()` sets `xpos` to 0, so a text that starts with a space lost
       it when it went on from text already on the row: "a Hank Wangford
       sweatshirt(worn)", "A black maskwhich I'm wearin'", "inputsduring".
