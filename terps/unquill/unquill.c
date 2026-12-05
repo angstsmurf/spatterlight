@@ -190,8 +190,8 @@ static char dbver_option = 0;
 /* Say how to run UnQuill. The Glk library then ends without a window. */
 static int usage(const char *title)
 {
-    fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx, .mgt and\n"
-		    ".t64 files, and from CPCEMU and VICE snapshots.\n");
+    fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx, .mgt,\n"
+		    ".trd and .t64 files, and from CPCEMU and VICE snapshots.\n");
     fprintf(stderr, "Usage: %s [-l] [-p part] game\n", title);
     fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
     fprintf(stderr, "    -p  start at this part of a tape or disk that holds several\n");

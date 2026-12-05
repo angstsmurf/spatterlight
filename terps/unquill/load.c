@@ -1534,6 +1534,76 @@ static void load_mgt(void)
     tell_part();
 }
 
+/* --- TR-DOS (Beta Disk) disk images -------------------------------------- *
+ * A .trd holds its tracks one after another, 16 sectors of 256 bytes each.
+ * The catalogue is the first eight sectors: 16-byte entries of name (8),
+ * type ('B' BASIC, 'C' code...), start address, length, sector count, and
+ * the first sector and track. Each CODE file is put at its address, as the
+ * BASIC loader would; a game whose loader unpacks it from a BASIC file
+ * (Ayforia Kingdom) has no database to find. */
+
+#define TRD_SECTOR	256
+#define TRD_ENTRIES	128
+
+/* No system variables are loaded from a disk, so CHARS is set as the
+ * runner's own start-up sets it, LD HL,nn; LD (CHARS),HL (Diamond, at its
+ * entry 0x61A2, for its Cyrillic font), or else to the ROM's font. */
+static void trd_set_chars(uchar *img)
+{
+    unsigned a, chars = 0x3C00;
+
+    for (a = 0x5C00; a + 6 <= 0x10000; a++)
+	if (img[a] == 0x21 && img[a + 3] == 0x22 && img[a + 4] == 0x36
+	    && img[a + 5] == 0x5C)
+	{
+	    chars = img[a + 1] | img[a + 2] << 8;
+	    break;
+	}
+    img[0x5C36] = chars & 0xFF;
+    img[0x5C37] = chars >> 8;
+}
+
+static void load_trd(void)
+{
+    long filelen;
+    uchar *raw = read_whole_file(".trd", &filelen);
+    uchar *img = calloc(0x10000, 1);
+    size_t end = (size_t)filelen;
+    ushort sig;
+    int n;
+
+    if (!img)
+	die("Out of memory loading '%s'.", inname);
+    if (end < 9 * TRD_SECTOR || raw[8 * TRD_SECTOR + 0xE7] != 0x10)
+	die("'%s' is not a TR-DOS disk image.", inname);
+    for (n = 0; n < TRD_ENTRIES; n++)
+    {
+	const uchar *e = raw + n * 16;
+	size_t at, len;
+
+	if (e[0] == 0)
+	    break;	/* the end of the catalogue */
+	if (e[0] == 1 || e[8] != 'C')
+	    continue;	/* deleted, or not code */
+	at = (size_t)(e[15] * 16 + e[14]) * TRD_SECTOR;
+	len = (size_t)(e[11] | e[12] << 8);
+	if (at >= end)
+	    continue;
+	if (len > end - at)
+	    len = end - at;
+	img_put(img, e[9] | e[10] << 8, raw + at, len);
+    }
+    free(raw);
+    sig = find_signature(img, 0);
+    if (!sig || (!zx_quill_consistent(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00, 1)
+		 && !zx_quill_consistent(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00, 0)))
+	die("No Quill database found in '%s'.", inname);
+    trd_set_chars(img);
+    zx_take(img);
+    free(img);
+    glk_put_string(".trd disk image loaded.\n");
+}
+
 void load_game_file(void)
 {
     /* A Spectrum's RAM from 0x5C00 up, unless the loader says otherwise. */
@@ -1559,6 +1629,8 @@ void load_game_file(void)
 	load_dsk();
     else if (has_extension(inname, ".mgt"))
 	load_mgt();
+    else if (has_extension(inname, ".trd"))
+	load_trd();
     else
 	load_snapshot();
 }

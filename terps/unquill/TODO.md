@@ -283,8 +283,18 @@ initgame), each naming the sizes again.
       (not yet tried in the app).
 - [x] Beatle Quest's `.tzx` loads (pure data, tone and pulse blocks).
       BROOK.Z80 already did. AMIGAAD is a BASIC game, not a Quill one.
-- [ ] Not done: Ayforia Kingdom (a Russian release whose own loader unpacks
-      it) and the three `.trd` (TR-DOS) images.
+- [x] `.trd` (TR-DOS) disk images load: each CODE file is put at its
+      address, and CHARS is set the way the runner's entry sets it. Diamond
+      (Russian) plays (transcript `diamond`); Babel and the app know `.trd`
+      (not yet tried in the app).
+- [ ] Not done: Ayforia Kingdom (`.tap` and `.trd`) and CDINEUSU.TRD hold
+      only a BASIC boot whose own code unpacks the game; it would have to
+      be run.
+- [ ] Russian games write KOI-7: lower-case Latin letters stand for
+      Cyrillic, and `~` (ч) and the other symbols are glyphs from the
+      game's font. Cyrillic text would need a map on every text path
+      (the glk_put_char calls in screen.c, and input.c), switched on per
+      game.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 

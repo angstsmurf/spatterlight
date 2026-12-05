@@ -14,7 +14,7 @@
 
 #define FORMAT quill
 #define HOME_PAGE "http://ifarchive.org/if-archive/programming/quill/"
-#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx,.mgt"
+#define FORMAT_EXT ".quill,.sna,.s64,.z80,.t64,.d64,.tzx,.mgt,.trd"
 #define NO_METADATA
 #define NO_COVER
 
