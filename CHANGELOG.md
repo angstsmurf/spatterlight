@@ -83,6 +83,7 @@
 - A ZX Spectrum game made with another system is no longer taken for a Quill game because a table in it happens to contain the byte pattern UnQuill looks for. *A Shadow on Glass*, a *Graphic Adventure Creator* game, now gets a message that it isn't a Quill game, instead of a few blank lines and "Invalid address requested".
 - Commodore 64 Quill games can be added to the library from their tape (.t64) and disk (.d64) images. These games are crunched, so the library now unpacks the image to find the game in it. Before, *Blizzard Pass* was the only C64 Quill game it recognised. Disks of the Scott Adams, Plus and TaylorMade games are still recognised first, so adding them is no slower.
 - *Kontrabant 2* keeps its runner's clock, which counts down the minutes from the start of the game, so the gate past the sign room opens at a quarter past the hour and the game can be finished. Before, the clock stood still and the way north stayed shut.
+- A Quill game played again after it ends no longer repeats the same random chances. *The Magic Journey*, which picks the object at its start by chance, always gave the stick, and the stick only ends the game at the demon; now the next game can start with something else, so the demo can be finished.
 
 ### General
 - Crunched Commodore 64 games of Scott Adams, TaylorMade and the Quill unpack about 40% faster on average, and a program that never finishes unpacking is given up on sooner: within a tenth of a second instead of up to a quarter of a second.

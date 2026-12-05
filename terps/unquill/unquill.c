@@ -419,11 +419,18 @@ static int offer_next_part(void);
 
 static void run_game(void)
 {
+    int again = 0;
+
     ramsaved = 0;
     for (;;)
     {
+	/* A game played again after its end goes on with the random numbers,
+	 * so the chances that come before any input do not repeat (The Magic
+	 * Journey's start object). A part that is loaded starts them again. */
+	if (!again)
+	    set_erkyrath_random(gli_determinism ? 1234 : 0);
+	again = 0;
 	estop = 0;
-	set_erkyrath_random(gli_determinism ? 1234 : 0);
 	undo_reset();	/* a new game has no undo history */
 	initgame();
 	for (;;)
@@ -454,7 +461,8 @@ static void run_game(void)
 		sysmess(14);
 		return;
 	    default:
-		break;	/* END_AGAIN */
+		again = 1;	/* END_AGAIN */
+		break;
 	    }
 	    break;
 	}

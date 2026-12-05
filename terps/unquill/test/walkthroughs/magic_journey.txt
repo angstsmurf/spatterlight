@@ -1,13 +1,15 @@
 # The Magic Journey (C64 demo, Joseph Rezeau / Slide Editions 1984). Route derived from the
 # database: the CASA solution (casa/10459, Magical Journey by Peter Kirsch, TRS-80) is a
-# different game. Partial: the object found at the start is picked by CHANCE on the first
-# turn there, before any input, so with the fixed RNG it is always the stick. The demon can
-# only be passed by hiding in a boat/suitcase/coat or throwing a cake/key/watch; the stick
-# can only be thrown (fatal). So this stops at the demon.
-#
-# key press: title page
+# different game. The object found at the start is picked by CHANCE before any input: the
+# first game always gets the stick, and the stick can only be thrown at the demon, which
+# kills him and ends the game. Played again (the random numbers go on), the start gives the
+# small key: the XYZZY before the throw draws one more number, which makes it the
+# key. Thrown, the key turns you into a frog; the demon's presents include the cake (eat it
+# to be yourself again), the boat and the torch. The demo ends at the castle gate (IN) with
+# "buy the complete MAGIC JOURNEY". Empty lines are key presses.
+# title page, credits page
 
-# key press: credits page
+
 
 r
 get stic
@@ -17,4 +19,35 @@ s
 get torc
 torc on
 w
-hide
+xyzzy
+# the stick kills the demon: start again
+throw stic
+
+y
+
+
+r
+# the small key this time
+get key
+s
+s
+s
+get torc
+torc on
+w
+throw key
+# a frog in the presents room: take the boat, the cake and the torch
+
+get boat
+get cake
+get torc
+torc on
+out
+eat cake
+walk
+s
+ask
+ou est chateau
+hastings
+in
+
