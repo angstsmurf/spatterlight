@@ -311,11 +311,19 @@ static void expch_c64(uchar cch)
  * whose dictionary starts with the 0x80 that ends an empty entry, takes
  * codes above 164 as dictionary entries (The Big Sleaze's runner, 0x1742);
  * the others print them as graphics (Flook's title box). */
+/* The CPC's symbols 0xA0-0xAF in Latin-1: ^ ´ ¨ £ © ¶ § ‘ ¼ ½ ¾ ± ÷ ¬ ¿ ¡.
+ * Latin-1 has no opening quote, so 0xA7 is an apostrophe, which is what the
+ * games close their quotes with: "‘The Nobody Inn'" (Danger! Adventurer at
+ * Work!), "‘DANCES WITH BUNNY RABBITS'". */
+static const uchar cpc_symbols[16] = {
+    '^', 0xB4, 0xA8, 0xA3, 0xA9, 0xB6, 0xA7, '\'',
+    0xBC, 0xBD, 0xBE, 0xB1, 0xF7, 0xAC, 0xBF, 0xA1
+};
+
 static void expch_cpc(uchar cch)
 {
     if      (cch > 164 && zmem(dict) == 0x80) expdict(cch);
-    else if (cch == 0xA3) opch32((char)0xA3);	/* the pound sign */
-    else if (cch == 0xA4) opch32((char)0xA9);	/* the copyright sign */
+    else if (cch >= 0xA0 && cch <= 0xAF) opch32((char)cpc_symbols[cch - 0xA0]);
     else if (cch >= 0x80) opgfx(cch);
     else if (cch == 0x7F) opch32('#');		/* a chequered block */
     else if (cch >= 0x20) opch32(cch);

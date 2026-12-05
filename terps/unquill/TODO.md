@@ -357,13 +357,16 @@ the session scratchpad on 2026-12-02. `test/games/` and
       ISLANDOS's response table lacks the SOUTH entries for the mining
       ground that ESPIONI1 has. Night of the Walking Dead (C64) needs flag
       21 to be 3, which nothing sets.
+- [x] The CPC's symbols 0xA0-0xAF print as their Latin-1 characters
+      (text.c, `cpc_symbols`), no longer as glyph pictures; the opening
+      quote 0xA7, which Latin-1 lacks, as an apostrophe. Five CPC games
+      quote with it (Dances with Bunny Rabbits, Danger 1 and 2, Jason of the
+      Argonauts, Pre-History).
 - [ ] Batch reports still to look into:
       - Dreamworld (C64): Mugsy's sword kills you straight after his
         arrival, with no prompt in between.
       - Danger! Adventurer at Work! CPC .dsk: GET GAME and GET PILLS are
         "not possible"; the .cdt wins (perhaps another build).
-      - CPC Dances with Bunny Rabbits and Danger 1: an opening quote prints
-        as a glyph image.
 - [x] CREATE of a carried object now lowers the carried count, as DESTROY
       and PLACE do (Ivan Turkjeff; the Spectrum and C64 runners do it).
 - [x] GET with the carry limit reached prints the "you can't carry any more"
