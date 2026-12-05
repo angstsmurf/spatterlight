@@ -635,12 +635,19 @@ static int tape_header(const uchar *data, size_t dlen)
     return sum == 0;
 }
 
+#define LOADER_LOADS_MAX 16
+
 /* How often a BASIC program (len bytes, its variables from vars) says
- * LOAD ... CODE. */
-static int basic_code_loads(const uchar *prog, size_t len, size_t vars)
+ * LOAD ... CODE. Fills want[] with the address each LOAD ... CODE or
+ * LOAD ... SCREEN$ gives, in the order they come, or -1 where a CODE has
+ * none and the block goes where its header says; *nwant is how many. */
+static int basic_code_loads(const uchar *prog, size_t len, size_t vars,
+			    long *want, int *nwant)
 {
     size_t at = 0, end, i;
     int n = 0;
+
+    *nwant = 0;
 
     if (vars < len)
 	len = vars;
@@ -667,8 +674,26 @@ static int basic_code_loads(const uchar *prog, size_t len, size_t vars)
 		load = 1;
 	    else if (c == ':')
 		load = 0;
+	    else if (c == 0xAA && load)	/* SCREEN$ */
+	    {
+		if (*nwant < LOADER_LOADS_MAX)
+		    want[(*nwant)++] = 0x4000;
+		load = 0;
+	    }
 	    else if (c == 0xAF && load)	/* CODE */
 	    {
+		long addr = -1;
+		size_t k = i + 1;
+
+		while (k < end && prog[k] == ' ')
+		    k++;
+		if (k < end && prog[k] >= '0' && prog[k] <= '9')
+		    for (addr = 0; k < end && prog[k] >= '0' && prog[k] <= '9'; k++)
+			addr = addr * 10 + (prog[k] - '0');
+		if (addr > 0xFFFF)
+		    addr = -1;
+		if (*nwant < LOADER_LOADS_MAX)
+		    want[(*nwant)++] = addr;
 		n++;
 		load = 0;
 	    }
@@ -984,6 +1009,8 @@ static void load_zx_tape(int tap)
     size_t partcode = 0;      /* where the wanted part's blocks start */
     size_t loader_vars = 0;   /* length of the loader without variables */
     int loads = 0, ncode = 0; /* LOAD CODEs of the loader, blocks since */
+    long want[LOADER_LOADS_MAX]; /* where the loader's LOADs put their blocks */
+    int nwant = 0, nloaded = 0;
     size_t dbat = 0, dbend = 0; /* where it put the database */
     size_t dlen;
     uchar *data;
@@ -1033,7 +1060,7 @@ static void load_zx_tape(int tap)
 		    break;	/* the next part starts here */
 		if (tape_part > 1 && curpart == partprog[tape_part - 1])
 		    partcode = codelen;
-		loads = ncode = 0;
+		loads = ncode = nwant = nloaded = 0;
 		dbat = dbend = 0;
 		if (nparts < 16 && (!nparts || parts[nparts - 1] != codelen))
 		    parts[nparts++] = codelen;
@@ -1057,7 +1084,7 @@ static void load_zx_tape(int tap)
 	    if (pending_basic)
 	    {
 		loads = basic_code_loads(payload, paylen,
-					 loader_vars);
+					 loader_vars, want, &nwant);
 		nstubs = zx_loader_stubs(payload, paylen, stub);
 		nextstub = 0;
 	    }
@@ -1073,6 +1100,14 @@ static void load_zx_tape(int tap)
 	    {
 		size_t n = paylen, sigoff, k;
 		int packed;
+
+		/* LOAD "" CODE 60000 puts the block at 60000, whatever its
+		 * header says: 24 Horas's font, saved from 31744, would land
+		 * on the database's text. */
+		if (nloaded < nwant && want[nloaded] >= 0
+		    && want[nloaded] != 0x4000)
+		    pending_addr = (ushort)want[nloaded];
+		nloaded++;
 		if (n > (size_t)(0x10000 - pending_addr))
 		    n = (size_t)(0x10000 - pending_addr);
 
