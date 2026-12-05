@@ -805,6 +805,164 @@ static void zx_lumpsoft(uchar *img)
     free(copy);
 }
 
+/* A block a loader in the BASIC program reads with the ROM's LD-BYTES, and
+ * where it puts it. */
+struct zx_stub { ushort addr, len; };
+#define ZX_STUBS_MAX 8
+
+/* The ROM loads a loader asks for in its machine code: LD IX,addr; LD
+ * DE,length; LD A,0xFF; SCF, maybe a PUSH, then CALL or JP 0x0556. Gilsoft's
+ * own tapes (The Crystal Frog, The Globe, Murder Hunt, Time of the End) hide
+ * such loads in a REM and read the game as headerless blocks, the last of
+ * them onto the registers it then pops. Returns how many it found. */
+static int zx_loader_stubs(const uchar *p, size_t len, struct zx_stub *stub)
+{
+    size_t i, k;
+    int n = 0;
+
+    for (i = 0; i + 14 <= len && n < ZX_STUBS_MAX; i++)
+    {
+	if (p[i] != 0xDD || p[i+1] != 0x21 || p[i+4] != 0x11
+	    || p[i+7] != 0x3E || p[i+8] != 0xFF || p[i+9] != 0x37)
+	    continue;
+	k = i + 10;
+	if (p[k] == 0xC5 || p[k] == 0xD5 || p[k] == 0xE5)
+	    k++;			/* PUSH: where LD-BYTES returns to */
+	if (k + 3 > len || (p[k] != 0xCD && p[k] != 0xC3)
+	    || p[k+1] != 0x56 || p[k+2] != 0x05)
+	    continue;
+	stub[n].addr = p[i+2] | (ushort)(p[i+3] << 8);
+	stub[n].len = p[i+5] | (ushort)(p[i+6] << 8);
+	if (stub[n].addr >= 0x4000 && stub[n].len)
+	    n++;
+    }
+    return n;
+}
+
+/* A packer some tapes' CODE blocks unpack themselves with (Bugsy's and Star
+ * Reporter's, from 1998's .tap files): the block copies a stub to 0x5BC6
+ * and returns into it. The stub moves the packed data down, then unpacks it
+ * backwards to the top of memory, as literals up to a marker byte and copies
+ * of what it has already unpacked, and jumps to the unpacked code that undoes
+ * a second, run-length coding, also backwards. Each is done here on the 64K
+ * image, from the block at `at`, `n` bytes long. Returns 1 if it was done. */
+static const uchar zx_packer_entry[] = {	/* LD HL,stub ... */
+    0x21, 0x00, 0x00, 0x01, 0x34, 0x00, 0x11, 0xC6, 0x5B, 0xD5, 0xED, 0xB0,
+    0xB7, 0xC9 };
+static const uchar zx_packer_stub[] = {	/* LD DE,to; LD BC,count; LDIR ... */
+    0x11, 0x00, 0x00, 0x01, 0x00, 0x00, 0xED, 0xB0, 0xEB, 0x11, 0x00, 0x00,
+    0x2B, 0x7E, 0x1B, 0x12, 0xD6, 0x00, 0x20, 0xF8, 0x2B, 0xB6, 0x28, 0x14,
+    0x2B, 0xE5, 0x6E, 0x4F, 0xE6, 0x07, 0x67, 0x23, 0x19, 0xA9, 0x0F, 0x0F,
+    0x0F, 0xC6, 0x03, 0x4F, 0xED, 0xB8, 0x13, 0xE1, 0xED, 0x52, 0x19, 0x20,
+    0xDB, 0xC3 };
+static const uchar zx_packer_rle[] = {	/* ... LD HL,from; LD DE,to; LD BC,n */
+    0x21, 0x00, 0x00, 0x11, 0xCC, 0x5B, 0x01, 0x12, 0x00, 0xD5, 0xED, 0xB0,
+    0x21, 0x00, 0x00, 0x11, 0x00, 0x00, 0x01, 0x00, 0x00, 0xC9, 0x7E, 0x07,
+    0xCB, 0x3F, 0x2B, 0xED, 0xA8, 0xE0, 0x3D, 0xCB, 0xBF, 0x28, 0xF3, 0x30,
+    0xF6, 0x23, 0x18, 0xF3 };
+
+/* Whether `len` bytes at p match `pat`, but for the bytes at the offsets
+ * in `skip` (operands), which ends at a 0. */
+static int zx_code_is(const uchar *p, const uchar *pat, size_t len,
+		      const uchar *skip)
+{
+    size_t i;
+
+    for (i = 0; i < len; i++)
+	if (p[i] != pat[i] && !memchr(skip, (int)i, strlen((const char *)skip)))
+	    return 0;
+    return 1;
+}
+
+#define W(a) (img[(a)] | (unsigned)img[(a) + 1] << 8)
+
+static int zx_unpack(uchar *img, unsigned at, size_t n)
+{
+    static const uchar entry_ops[] = { 1, 2, 0 };
+    static const uchar stub_ops[] = { 1, 2, 4, 5, 10, 11, 17, 0 };
+    static const uchar rle_ops[] = { 1, 2, 13, 14, 16, 17, 19, 20, 0 };
+    unsigned stub, src, dst, cnt, hl, de, bc, rle, steps;
+    uchar marker, a, c, run;
+
+    if (n < sizeof zx_packer_entry || at + n > 0x10000
+	|| !zx_code_is(img + at, zx_packer_entry, sizeof zx_packer_entry,
+		       entry_ops))
+	return 0;
+    stub = W(at + 1);
+    if (stub < at || stub + 0x34 + 2 > at + n
+	|| !zx_code_is(img + stub, zx_packer_stub, sizeof zx_packer_stub,
+		       stub_ops))
+	return 0;
+    src = stub + 0x34;		/* the packed data follows the stub */
+    dst = W(stub + 1);
+    cnt = W(stub + 4);
+    de = W(stub + 10);		/* the top of the unpacked data */
+    marker = img[stub + 17];
+    rle = W(stub + sizeof zx_packer_stub);
+    if (dst < 0x4000 || dst > src || src + cnt > 0x10000 || de <= dst + cnt)
+	return 0;
+    memmove(img + dst, img + src, cnt);
+
+    /* Back from the end of the packed data, until the unpacked data meets
+     * it. */
+    hl = dst + cnt;
+    for (steps = 0; steps < 0x20000; steps++)
+    {
+	if (hl <= 0x4000 || de <= 0x4000)
+	    return 0;
+	a = img[--hl];
+	img[--de] = a;
+	if (a != marker)
+	    continue;
+	a = img[--hl];
+	if (a)		/* a copy; 0 is the marker byte itself */
+	{
+	    unsigned from = de + (img[--hl] | (unsigned)(a & 7) << 8) + 1;
+
+	    c = (uchar)((a >> 3) + 3);
+	    if (from >= 0x10000 || from < c || de < 0x4000 + c)
+		return 0;
+	    while (c--)
+		img[de--] = img[from--];
+	    de++;
+	}
+	if (hl == de)
+	    break;
+    }
+    if (hl != de || rle + sizeof zx_packer_rle > 0x10000
+	|| !zx_code_is(img + rle, zx_packer_rle, sizeof zx_packer_rle,
+		       rle_ops))
+	return 0;
+
+    /* Runs: a count byte, its top bit saying whether the one byte below it
+     * is repeated or that many bytes are copied. */
+    hl = W(rle + 13);
+    de = W(rle + 16);
+    bc = W(rle + 19);
+    while (bc)
+    {
+	c = img[hl];
+	run = c & 0x80;
+	c &= 0x7F;
+	hl--;
+	for (;;)
+	{
+	    if (hl < 0x4000 || de < 0x4000)
+		return 0;
+	    img[de--] = img[hl--];
+	    if (!--bc)
+		break;
+	    c = (uchar)(c - 1) & 0x7F;
+	    if (!c)
+		break;
+	    if (run)
+		hl++;
+	}
+    }
+    return 1;
+}
+#undef W
+
 static void load_zx_tape(int tap)
 {
     long filelen;
@@ -829,6 +987,8 @@ static void load_zx_tape(int tap)
     size_t dbat = 0, dbend = 0; /* where it put the database */
     size_t dlen;
     uchar *data;
+    struct zx_stub stub[ZX_STUBS_MAX];
+    int nstubs = 0, nextstub = 0;
 
     if (!tap && (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0))
 	die("'%s' is not a ZX Spectrum TZX tape image.", inname);
@@ -895,8 +1055,12 @@ static void load_zx_tape(int tap)
 	    }
 
 	    if (pending_basic)
+	    {
 		loads = basic_code_loads(payload, paylen,
 					 loader_vars);
+		nstubs = zx_loader_stubs(payload, paylen, stub);
+		nextstub = 0;
+	    }
 
 	    /* The Quill's source database, saved after the game on its tape
 	     * though the loader never asks for it (School II, The Envelope):
@@ -908,6 +1072,7 @@ static void load_zx_tape(int tap)
 	    else if (data[0] == 0xFF && pending_code) /* standard CODE data */
 	    {
 		size_t n = paylen, sigoff, k;
+		int packed;
 		if (n > (size_t)(0x10000 - pending_addr))
 		    n = (size_t)(0x10000 - pending_addr);
 
@@ -929,6 +1094,7 @@ static void load_zx_tape(int tap)
 		}
 		memcpy(img + pending_addr, payload, n);
 		memset(owner + pending_addr, curpart, n);
+		packed = zx_unpack(img, pending_addr, n);
 		if (holds_signature(payload, n))
 		{
 		    dbat = pending_addr;
@@ -940,13 +1106,22 @@ static void load_zx_tape(int tap)
 		for (sigoff = 0; sigoff + 12 < n; sigoff++)
 		    if (zx_signature(payload + sigoff))
 			break;
-		if (sigoff + 12 < n && !moved
+		if (sigoff + 12 < n && !moved && !packed
 		    && !zx_quill_consistent(payload, n, sigoff, pending_addr, 1)
 		    && !zx_quill_consistent(payload, n, sigoff, pending_addr, 0))
 		{
 		    moved = payload;
 		    movedlen = n;
 		}
+	    }
+	    else if (data[0] == 0xFF && !pending_basic && nextstub < nstubs
+		     && paylen == stub[nextstub].len
+		     && stub[nextstub].addr + paylen <= 0x10000)
+	    {
+		/* A block the loader's own code reads: where it says. */
+		memcpy(img + stub[nextstub].addr, payload, paylen);
+		memset(owner + stub[nextstub].addr, curpart, paylen);
+		nextstub++;
 	    }
 	    else if (!pending_basic &&                /* skip the BASIC loader */
 		     !(paylen >= ZX_SCREEN_SIZE && paylen <= ZX_SCREEN_SIZE + 0x40))

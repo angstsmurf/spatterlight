@@ -293,7 +293,7 @@ initgame), each naming the sizes again.
       the file and one holds the colour table (and is no PAW snapshot):
       155 of the test corpus's tapes, none of Level 9's, Scott's or
       Taylor's. 23 of them did not load: ten are PAW games (below) and
-      13 have loaders UnQuill does not follow yet.
+      13 have loaders UnQuill did not follow (below).
 - [x] PAW games are not claimed. PAW's runner has the colour table too,
       followed by the start and end of its fonts (0x944E, then one or
       more 0x300-byte fonts on), the test find_database makes. Babel
@@ -305,6 +305,29 @@ initgame), each naming the sizes again.
       Minotaur, Behind Closed Doors 5 and 6 (their runners name the
       overlay "A:PAWOVR.2"), the Zenobi tapes of River Software's games,
       El Gato con Botas and The Prince of Tyndal's side B.
+- [x] Of the 13 other tapes, five are not Quill games: Bukapao (two
+      tapes; Ultrasoft's own engine), Pripad II, Ayforia Kingdom and Mrazik
+      '88 (BASIC games behind loaders). Their colour table had values out
+      of range (ink 0x6E and the like), which Babel now rejects as
+      UnQuill's zx_signature does (`sig_at` in babel/quill.c): eight files
+      of the corpus are no longer claimed, none of which loaded.
+- [x] Gilsoft's tapes of The Crystal Frog, The Globe, Murder Hunt and
+      Time of the End hide LD-BYTES calls (LD IX,addr; LD DE,len; LD A,FF;
+      SCF; CALL/JP 0556) in the loader's REM, and read the game as
+      headerless blocks; zx_loader_stubs() in load.c reads them and puts
+      each block where its call does. This also loads Robyn Hode's A06
+      tapes (the Quill editor with the database; its test run starts with
+      the "You can also see" list, as UnQuill does), Operation Stallion
+      and Dome Trooper, which did not load before.
+- [x] Bugsy (both parts) and Star Reporter: the CODE block unpacks itself,
+      backwards LZ with a marker byte, then backwards run-length.
+      zx_unpack() in load.c does both statically from the stub's operands.
+- [ ] Die Strumpfovi (`.tap`, `.tzx` and `.z80` alike) has a modified
+      runner: header bytes sig+15/16 hold a pointer to its picture table
+      (0x6C94) instead of the location and message counts (57 and 31). The
+      early layout's table pointers are right, but UnQuill takes the late
+      one and fails with "Invalid address 0200". It needs the counts
+      derived from the tables.
 - [x] Sub Sunk's rooms are walled with plain "/", "|", ":" and "( )"
       between rows of coloured graphics. Each plain punctuation mark made
       its row text, printed in the proportional font, and the coloured rows
@@ -330,8 +353,8 @@ initgame), each naming the sizes again.
       Tale, Bulbo, Curse of Calutha, Deek's Deeds). (Behind Closed Doors 5
       and 6, once listed here, are PAW games.) They run a 128K runner that pages the game
       in from banks their own loaders lay out; their tapes and snapshots,
-      where there are any, load. Bugsy's `.tap` is a repacked turbo tape;
-      its `.tzx` loads. Side-2 and data tapes (Bored of the Rings, Bulbo,
+      where there are any, load. Bugsy's `.tap`, a repacked turbo tape,
+      loads now too. Side-2 and data tapes (Bored of the Rings, Bulbo,
       Cuddles, Astrologer's Crown, Harvesting Moon) hold no runner.
 - [x] `.mgt` (+D) disk images load: Zenobi's are 48K snapshots, one for
       each part, so the +3 titles above play from these (all but Behind
