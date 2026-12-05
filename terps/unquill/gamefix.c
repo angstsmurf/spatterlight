@@ -376,6 +376,24 @@ static const struct bytes jason[] = { AT_(0x7FF9, "\x6B\x6B\x6B\x6E\x68\xA6") };
  * Spectrum release have 4. */
 static const struct bytes quann_tulla[] = { AT_(0x0804, "\x04") };
 
+/* The Helm, the C64 release (GameBase64 3493): the connection pointer of
+ * the necropolis (37) is 0x8200, before the connection lists, not 0x82C1. 0x82C1 is where the list of location 36 ends, and the list there,
+ * up to 36 and on to 38, is the necropolis's: location 38 leads back to 37. */
+static const struct bytes helm[] = { AT_(0x837F, "\xC1") };
+
+/* The Temple Curse (C64, GameBase64 7808, the only copy): the second
+ * status entry, NOTAT 19 : CLEAR 0 DONE, ends the process table on every
+ * turn outside location 19, so the entries after it can never run: the
+ * win (AT 1 GT 30 50 : MESSAGE 40, "WELL DONE! YOU HAVE MANAGED TO ESCAPE
+ * WITH ENOUGH TREASURE...") and the death in location 25 (there twice).
+ * The entry is moved to the end of the status entries, where it does what
+ * it did and lets the others run. That it belongs there is an inference,
+ * but the win can't be reached any other way. */
+static const struct bytes temple_curse[] = {
+    AT_(0x100E, "\xFA\xFF\xBA\x0F\xFA\xFF\xC9\x0F\xFA\xFF\xDE\x0F"
+		"\xFA\xFF\xEB\x0F\xFA\xFF\xF5\x0F\xFA\xFF\xB3\x0F")
+};
+
 /* Danger! Adventurer at Work!, the TOSEC .dsk (CPC): the AMSDOS header of
  * its file gives a length 8 bytes short of the end of the database, so the
  * words of objects 50-57 (the pills and the game among them) are missing
@@ -413,6 +431,8 @@ static const struct {
     FIX(0x6D11, 0xE66D, 0x9B1AF8FDUL, jason),
     FIXON(ARCH_C64, 0x0804, 0x82BC, 0xBBEF8E00UL, quann_tulla),
     FIXON(ARCH_CPC, 0x1BD1, 0x8C16, 0xB70966A1UL, danger),
+    FIXON(ARCH_C64, 0x0804, 0x86D6, 0x3BE3AC0EUL, helm),
+    FIXON(ARCH_C64, 0x0804, 0x49D3, 0xC4C0AC9FUL, temple_curse),
 };
 
 static void fix_bytes(ushort zxptr)

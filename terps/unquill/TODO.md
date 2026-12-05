@@ -540,7 +540,12 @@ Stopped on 2026-12-03 at the weekly limit:
       by `add_entries`, which builds a new table after the object words
       (the free space the runner never reads) and points the header at it;
       Ship of Doom's CUT/TIE repair now goes through it too. Fixes can be
-      for any machine (`FIXON`). Left alone, with
+      for any machine (`FIXON`). Plain from the game itself: Helm C64 (the
+      necropolis's connection pointer, 0x8200 for 0x82C1, where its list
+      sits between those of locations 36 and 38) and The Temple Curse C64
+      (its `NOTAT 19: CLEAR 0 DONE` comes first among the status entries,
+      so the win and the death at 25 after it never run; it is moved to
+      the end, an inference, but nothing else prints the win). Left alone, with
       no working release to follow, because the repair would be a guess:
       The Globe (WIN needs the noun-less Three Ultra Globes carried, but the
       status entries `DESTROY 2; CREATE 11` and `DESTROY 11; CREATE 12` only
