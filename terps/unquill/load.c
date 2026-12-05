@@ -30,13 +30,20 @@
  * ZX_SCREEN_COLS) and the decode helpers come from decompressz80.h. */
 static uchar *zxloadscreen = NULL;
 
+/* Say what was loaded, unless load_quiet is set. */
+static void say(const char *s)
+{
+    if (!load_quiet)
+	glk_put_string((char *)s);
+}
+
 /* The most parts a tape or disk is taken to hold. */
 #define TAPE_PARTS_MAX 16
 
 /* Of a tape or disk with several parts, say which one this is. */
 static void tell_part(void)
 {
-    if (tape_parts > 1)
+    if (tape_parts > 1 && !load_quiet)
 	glk_printf("[This is part %d of the %d on the %s. \"#part\" and a number"
 		   " starts another.]\n",
 		   tape_part, tape_parts, parts_medium);
@@ -92,7 +99,7 @@ static void load_z80(void)
 
     free(uncompressed);
 
-    glk_put_string(".z80 snapshot loaded.\n");
+    say(".z80 snapshot loaded.\n");
 }
 
 /* --- ZX Spectrum loading-screen (SCREEN$) display ----------------------- *
@@ -1316,7 +1323,7 @@ tzx_found:
     free(img);
     free(codebuf);
     free(raw);
-    glk_put_string(tap ? ".tap tape image loaded.\n" : ".tzx tape image loaded.\n");
+    say(tap ? ".tap tape image loaded.\n" : ".tzx tape image loaded.\n");
     tell_part();
 }
 
@@ -1527,7 +1534,7 @@ static void load_snapshot(void)
 	mem_base = 0x1B00;
 	mem_size = 0xA500;
 	dbver    = 10;	/* the CPC engine is the later Spectrum one */
-	glk_put_string("CPC snapshot signature found.\n");
+	say("CPC snapshot signature found.\n");
     }
     if (!memcmp(snapid, "VICE Snapshot File\032", 19))
     {
@@ -1536,7 +1543,7 @@ static void load_snapshot(void)
 	mem_base = 0x800;
 	mem_size = 0xA500;
 	dbver    = 5;	/* the C64 engine is between the two Spectrum ones */
-	glk_put_string("C64 snapshot signature found.\n");
+	say("C64 snapshot signature found.\n");
     }
     if (fseek(infile, seekpos, SEEK_SET)
 	|| fread(zxmemory, mem_size, 1, infile) != 1)
@@ -1603,7 +1610,7 @@ static void load_cdt(void)
     if (!parts.found)
 	die("No Quill database found in '%s' (unsupported tape loader?).", inname);
     parts_end(&parts, "tape");
-    glk_put_string(".cdt tape image loaded.\n");
+    say(".cdt tape image loaded.\n");
     tell_part();
 }
 
@@ -1702,7 +1709,7 @@ static void load_dsk(void)
     parts_end(&parts, "disk");
     if (!parts.found)
 	die("No Quill database found in '%s'.", inname);
-    glk_put_string(".dsk disk image loaded.\n");
+    say(".dsk disk image loaded.\n");
     tell_part();
 }
 
@@ -1800,7 +1807,7 @@ static void load_mgt(void)
     parts_medium = "disk";
     zx_take(img);
     free(img);
-    glk_put_string(".mgt disk image loaded.\n");
+    say(".mgt disk image loaded.\n");
     tell_part();
 }
 
@@ -1871,7 +1878,7 @@ static void load_trd(void)
     trd_set_chars(img);
     zx_take(img);
     free(img);
-    glk_put_string(".trd disk image loaded.\n");
+    say(".trd disk image loaded.\n");
 }
 
 void load_game_file(void)

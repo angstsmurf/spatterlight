@@ -183,6 +183,7 @@ void opch32(char ch)
     }
     if (cap.on)
 	sb_putc(&cap.raw, ch);
+    part_text(ch);
 
     /* inhibit multiple spaces and linefeeds and spaces at the beginning of a
      * line. A backspace only moves the cursor left, onto a character the

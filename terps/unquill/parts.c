@@ -52,6 +52,11 @@
  * Boggit's part 3 says to load part 1 and reload the position there, where
  * the player types LOAD.
  *
+ * Before all that, a part that ends by naming the part to load ("LOAD GAME
+ * 2", "Now load PART TWO") gets the one it names (see part_named), counted
+ * through the game's files in order (see part_files): Robin of Sherlock's
+ * part 3 goes back to part 2, and its part 2 back to part 1.
+ *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include <ctype.h>
@@ -65,6 +70,7 @@
 #define SAVE_TAG "UnQuill"
 #define SAVE_TAG_VERSION 1
 #define PART_NAME_MAX 256
+#define PART_FILES_MAX 16
 
 /* Set when a SAVE at the end of a part has kept the position. */
 static int position_kept;
@@ -151,10 +157,11 @@ struct folders
     size_t at;			/* where the names differ */
 };
 
-/* Find the folders of the game's other parts (see struct folders). Returns
- * how many there are. */
-static int part_folders(struct folders *f)
+/* Find the folders of the other parts of the game whose file is path (see
+ * struct folders). Returns how many there are. */
+static int part_folders(const char *path, struct folders *f)
 {
+    const char *inname = path;	/* the file, not necessarily the game's */
     const char *base = base_name(inname), *p;
     struct dirent *ent;
     size_t plen, at;
@@ -203,7 +210,7 @@ static void part_file_name(char *buf, size_t cap)
     unsigned long hash = 0x811C9DC5UL;
     struct folders f;
     const char *p;
-    int skip = part_folders(&f);
+    int skip = part_folders(inname, &f);
 
     for (p = inname; p < base; p++)
 	hash = ((hash ^ (uchar)(skip && p == f.name + f.at ? '?' : *p))
@@ -484,29 +491,29 @@ static char *join_path(const char *dir, const char *name)
     return path;
 }
 
-/* The folder of the game's file, with its '/', into dir (cap bytes), or
+/* The folder of the file path, with its '/', into dir (cap bytes), or
  * empty. Returns 0 if it is too long. */
-static int game_folder(char *dir, size_t cap)
+static int game_folder(const char *path, char *dir, size_t cap)
 {
-    size_t dirlen = (size_t)(base_name(inname) - inname);
+    size_t dirlen = (size_t)(base_name(path) - path);
 
     if (dirlen >= cap)
 	return 0;
-    memcpy(dir, inname, dirlen);
+    memcpy(dir, path, dirlen);
     dir[dirlen] = 0;
     return 1;
 }
 
-/* The folder of the game's other parts (see part_folders) nearest to its
- * own in the direction of dir (1 later, -1 earlier), or the furthest one
- * if furthest is set, with its '/', into path (cap bytes). Returns 0 if
+/* The folder of the other parts of path's game (see part_folders) nearest
+ * to its own in the direction of dir (1 later, -1 earlier), or the furthest
+ * one if furthest is set, with its '/', into out (cap bytes). Returns 0 if
  * there is none. */
-static int part_folder(int dir, int furthest, char *path, size_t cap)
+static int part_folder(const char *path, int dir, int furthest, char *out, size_t cap)
 {
     struct folders f;
     int i, best = -1;
 
-    if (!part_folders(&f))
+    if (!part_folders(path, &f))
 	return 0;
     for (i = 0; i < f.n; i++)
 	if (f.step[i] * dir > 0
@@ -514,27 +521,48 @@ static int part_folder(int dir, int furthest, char *path, size_t cap)
 	    best = i;
     if (best < 0)
 	return 0;
-    snprintf(path, cap, "%s%s/", f.parent, f.other[best]);
+    snprintf(out, cap, "%s%s/", f.parent, f.other[best]);
     return 1;
+}
+
+/* The path of the part after the one in the file path, to be freed, or
+ * NULL: in path's folder (see next_in), or, if there is none there, in the
+ * next part's folder when the parts have a folder each (see part_folders). */
+static char *next_after(const char *path)
+{
+    const char *base = base_name(path);
+    char dir[1024], best[PART_NAME_MAX];
+
+    if (!game_folder(path, dir, sizeof dir))
+	return NULL;
+    if (next_in(dir, base, best))
+	return join_path(dir, best);
+    if (part_folder(path, 1, 0, dir, sizeof dir) && next_in(dir, base, best))
+	return join_path(dir, best);
+    return NULL;
+}
+
+/* The path of the first part of the game in the file path, to be freed, or
+ * NULL if path is it: in the folder of the first part, when the parts have
+ * a folder each (see part_folders), or else in path's (see first_in). */
+static char *first_of(const char *path)
+{
+    const char *base = base_name(path);
+    char dir[1024], best[PART_NAME_MAX];
+
+    if (part_folder(path, -1, 1, dir, sizeof dir) && first_in(dir, base, best))
+	return join_path(dir, best);
+    if (game_folder(path, dir, sizeof dir) && first_in(dir, base, best))
+	return join_path(dir, best);
+    return NULL;
 }
 
 /* The path of the next part's file, to be freed, once a part that kept its
  * position for the next one has ended (see part_kept); NULL if there is
- * none. It is in the game's folder (see next_in), or, if there is none
- * there, in the next part's folder when the parts have a folder each (see
- * part_folders). */
+ * none (see next_after). */
 char *next_part_file(void)
 {
-    const char *base = base_name(inname);
-    char dir[1024], best[PART_NAME_MAX];
-
-    if (!game_folder(dir, sizeof dir))
-	return NULL;
-    if (next_in(dir, base, best))
-	return join_path(dir, best);
-    if (part_folder(1, 0, dir, sizeof dir) && next_in(dir, base, best))
-	return join_path(dir, best);
-    return NULL;
+    return next_after(inname);
 }
 
 /* The path of the part that was skipped (see part_kept), to be freed, and
@@ -554,23 +582,126 @@ char *part_skipped(int *part)
 
 /* The path of the first part's file, to be freed, once the last part has
  * kept its position and there is no part after it (see part_skipped), or
- * NULL: once only. The first is in the folder of the first part, when the
- * parts have a folder each (see part_folders), or else in the game's (see
- * first_in). A part on the same tape or disk is the caller's to find: this
- * says only whether to go back, as the path of the file the game is in. */
+ * NULL: once only (see first_of). A part on the same tape or disk is the
+ * caller's to find: this says only whether to go back, as the path of the
+ * file the game is in. */
 char *first_part(void)
 {
-    const char *base = base_name(inname);
-    char dir[1024], best[PART_NAME_MAX];
+    char *path;
 
-    if (returned || !game_folder(dir, sizeof dir))
+    if (returned)
 	return NULL;
     returned = 1;
-    if (part_folder(-1, 1, dir, sizeof dir) && first_in(dir, base, best))
-	return join_path(dir, best);
-    if (!game_folder(dir, sizeof dir))
+    path = first_of(inname);
+    if (!path && tape_part > 1)
+    {
+	path = malloc(strlen(inname) + 1);
+	if (path)
+	    strcpy(path, inname);
+    }
+    return path;
+}
+
+/* The files of the game's parts, in order, from the first: the game's file
+ * among them. The list and each path are to be freed; *count says how many
+ * there are. NULL if there is only the game's file. */
+char **part_files(int *count)
+{
+    char **files = NULL, *path, *next;
+    int n = 0, i;
+
+    path = first_of(inname);
+    if (!path)
+    {
+	if (!(path = malloc(strlen(inname) + 1)))
+	    return NULL;
+	strcpy(path, inname);
+    }
+    while (path && n < PART_FILES_MAX)
+    {
+	char **more = realloc(files, (n + 1) * sizeof *files);
+
+	if (!more)
+	    break;
+	files = more;
+	files[n++] = path;
+	next = next_after(path);
+	for (i = 0; next && i < n; i++)
+	    if (!strcmp(files[i], next))
+	    {
+		free(next);
+		next = NULL;
+	    }
+	path = next;
+    }
+    free(path);
+    if (n < 2)
+    {
+	for (i = 0; i < n; i++)
+	    free(files[i]);
+	free(files);
 	return NULL;
-    if (!first_in(dir, base, best) && tape_part <= 1)
-	return NULL;
-    return join_path(dir, best);
+    }
+    *count = n;
+    return files;
+}
+
+/* The last of the text printed since the player last typed something, for
+ * part_named. */
+#define SAID_MAX 256
+static char said[SAID_MAX];
+static size_t said_len;
+static unsigned long said_at;
+
+/* Note a character of the game's text. */
+void part_text(char ch)
+{
+    if (said_at != input_count)
+    {
+	said_len = 0;
+	said_at = input_count;
+    }
+    if (said_len == SAID_MAX)
+	memmove(said, said + 1, --said_len);
+    said[said_len++] = ch;
+}
+
+/* The part the text since the player last typed names last, as a part
+ * that ends names the one to load next: "LOAD GAME 2" (Robin of
+ * Sherlock's part 3, which goes back to part 2), "This means going to part
+ * 2", "Now load PART TWO". 0 if it names none. */
+int part_named(void)
+{
+    static const char *const numbers[] = {
+	"one", "two", "three", "four", "five", "six", "seven", "eight", "nine"
+    };
+    int named = 0, k;
+    size_t i, j, n;
+
+    if (said_at != input_count)
+	return 0;
+    for (i = 0; i + 6 <= said_len; i++)
+    {
+	if ((i && isalpha((uchar)said[i - 1]))
+	    || (strncasecmp(said + i, "part", 4) && strncasecmp(said + i, "game", 4)))
+	    continue;
+	for (j = i + 4; j < said_len && said[j] == ' '; j++)
+	    ;
+	if (j == i + 4 || j == said_len)
+	    continue;
+	if (said[j] >= '1' && said[j] <= '9')
+	{
+	    if (j + 1 == said_len || !isalnum((uchar)said[j + 1]))
+		named = said[j] - '0';
+	    continue;
+	}
+	for (k = 0; k < 9; k++)
+	{
+	    n = strlen(numbers[k]);
+	    if (j + n <= said_len && !strncasecmp(said + j, numbers[k], n)
+		&& (j + n == said_len || !isalpha((uchar)said[j + n])))
+		named = k + 1;
+	}
+    }
+    return named;
 }

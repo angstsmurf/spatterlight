@@ -563,7 +563,7 @@ static void load_database(void)
 }
 
 /* Load the game anew, from the file now in infile, ready to run. */
-static void reload_database(void)
+static void reset_database(void)
 {
     dbver = dbver_option;
     memset(zxmemory, 0, sizeof zxmemory);
@@ -572,6 +572,12 @@ static void reload_database(void)
     wedge_reset();
     glyphs_forget();
     load_database();
+}
+
+/* The same, with its loading screen. */
+static void reload_database(void)
+{
+    reset_database();
     show_zx_loadscreen();
 }
 
@@ -614,20 +620,129 @@ static int offer_next_part(void)
     return answer;
 }
 
+/* Make the file next, to be freed, the game's, as part `part` of it: the
+ * path it had is freed if *owned. Returns 0 if it can't be opened. */
+static int open_part(char *next, int part, char **owned)
+{
+    const char *slash;
+    FILE *f;
+
+    if ((f = fopen(next, "rb")) == NULL)
+    {
+	free(next);
+	return 0;
+    }
+    slash = strrchr(next, '/');
+    glk_put_string("\n[The next part, ");
+    glk_put_string((char *)(slash ? slash + 1 : next));
+    glk_put_string(", is loaded.]\n\n");
+
+    fclose(infile);
+    infile = f;
+    free(*owned);
+    inname = *owned = next;
+    tape_part = part;
+    reload_database();
+    return 1;
+}
+
+/* How many parts the file path holds, loading it in place of the game
+ * without a word: the game is to be loaded again after. 0 if it can't be
+ * opened. */
+static int parts_in(char *path)
+{
+    FILE *f = fopen(path, "rb"), *was = infile;
+    char *name = inname;
+
+    if (!f)
+	return 0;
+    infile = f;
+    inname = path;
+    tape_part = 1;
+    memset(zxmemory, 0, sizeof zxmemory);
+    load_quiet = 1;
+    load_game_file();
+    load_quiet = 0;
+    fclose(f);
+    infile = was;
+    inname = name;
+    return tape_parts;
+}
+
+/* The file of the part the ending part named for the player to load next
+ * (see part_named), to be freed, with the part's number on its tape or
+ * disk in *part; NULL if it named none, named itself, or names one there
+ * isn't. Robin of Sherlock's part 3 goes back to part 2, and its part 2
+ * back to part 1, which the order of the parts wouldn't say; on the CPC's
+ * tapes, side A holds parts 1 and 2, side B part 3. */
+static char *named_part(int *part)
+{
+    char **files, *path = NULL;
+    int n = part_named(), count = 0, i, before = 0, here, was = tape_part;
+
+    if (n == 0)
+	return NULL;
+    files = part_files(&count);
+    if (!files)
+    {
+	if (n == tape_part || n > tape_parts)
+	    return NULL;
+	*part = n;
+	path = malloc(strlen(inname) + 1);
+	if (path)
+	    strcpy(path, inname);
+	return path;
+    }
+    for (i = 0; i < count && !path; i++)
+    {
+	here = parts_in(files[i]);
+	if (n <= before + here
+	    && (strcmp(files[i], inname) || n - before != was))
+	{
+	    path = files[i];
+	    files[i] = NULL;
+	    *part = n - before;
+	}
+	before += here;
+    }
+    for (i = 0; i < count; i++)
+	free(files[i]);
+    free(files);
+    if (!path)
+    {
+	/* the game, as it was */
+	tape_part = was;
+	load_quiet = 1;
+	reset_database();
+	load_quiet = 0;
+    }
+    return path;
+}
+
 /* When a part that kept its position for the next one has ended, start
- * the next part in its place: the next on the same tape, or else the next
+ * the next part in its place: the one it named (see named_part), or else
+ * the next on the same tape, or else the next
  * file, or else a part that was skipped, or else the first part, once (see
  * parts.c). Returns 0 if there is none. */
 static int load_next_part(void)
 {
     static char *owned = NULL;	/* inname, when it is ours */
     char *next;
-    const char *slash;
-    FILE *f;
     int part = 1;
 
     if (!part_kept())
 	return 0;
+    if ((next = named_part(&part)) != NULL)
+    {
+	if (!strcmp(next, inname))
+	{
+	    free(next);
+	    glk_printf("\n[Part %d on the %s is loaded.]\n\n", part, parts_medium);
+	    load_tape_part(part);
+	    return 1;
+	}
+	return open_part(next, part, &owned);
+    }
     if (tape_part < tape_parts)
     {
 	glk_printf("\n[The next part on the %s is loaded.]\n\n", parts_medium);
@@ -649,23 +764,7 @@ static int load_next_part(void)
 	load_tape_part(part);
 	return 1;
     }
-    if ((f = fopen(next, "rb")) == NULL)
-    {
-	free(next);
-	return 0;
-    }
-    slash = strrchr(next, '/');
-    glk_put_string("\n[The next part, ");
-    glk_put_string((char *)(slash ? slash + 1 : next));
-    glk_put_string(", is loaded.]\n\n");
-
-    fclose(infile);
-    infile = f;
-    free(owned);
-    inname = owned = next;
-    tape_part = part;
-    reload_database();
-    return 1;
+    return open_part(next, part, &owned);
 }
 
 /* Open the main window and load the game, ready to run. */

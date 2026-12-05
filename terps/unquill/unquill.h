@@ -89,6 +89,9 @@ int part_kept(void);
 char *next_part_file(void);	/* the next part, once this one has ended */
 char *part_skipped(int *part);
 char *first_part(void);		/* back to it, once the last has ended */
+char **part_files(int *count);	/* every part's file, in order */
+void part_text(char ch);	/* the text a part ends with */
+int part_named(void);		/* the part it says to load */
 enum {				/* what save_origin_read() returns */
     SAVED_UNKNOWN,		/* the file does not say */
     SAVED_HERE,			/* in this part, any release of it */
@@ -224,6 +227,7 @@ extern char pause_functions;	/* PAUSE extras: 1 by flag 28, 2 CPC 255/254 */
 extern char extra_nouns;	/* the 2nd and 3rd words go in flags 25, 26 */
 extern char cpc_ink_pen;	/* a CPC runner whose INK has no pen operand */
 extern char cpc_runner_inks;	/* one that starts its inks from 0x1BCC */
+extern int load_quiet;		/* load_game_file says nothing */
 extern char cpc_ram_pause;	/* one whose PAUSE 255/254 is RAMsave/RAMload */
 extern uchar fileid;		/* the save file's identity byte */
 extern uchar ramsave[STATE_LEN];	/* the RAMSAVE position */
