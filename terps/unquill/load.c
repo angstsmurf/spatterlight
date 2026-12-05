@@ -1107,6 +1107,32 @@ static int bad_action_entries(ushort zxptr)
     return bad;
 }
 
+/* Whether every entry of both tables, as dbver numbers the actions, has only
+ * known conditions (0 to 15) and actions, all of it in memory: a stricter
+ * test than zx_quill_consistent(), for a database looked for anywhere. */
+static int tables_sound(ushort zxptr)
+{
+    int t, n;
+    long e, c;
+
+    for (t = 0; t < 2; t++)
+	for (e = probe_word(zxptr + 1 + 4 + 2 * t); ; e += 4)
+	{
+	    if ((n = probe_byte(e)) < 0)
+		return 0;
+	    if (n == 0)
+		break;
+	    for (c = probe_word(e + 2); (n = probe_byte(c)) != 0xFF;
+		 c += 1 + (n >= 13 ? 2 : 1))
+		if (n < 0 || n > 15)
+		    return 0;
+	    for (c++; (n = probe_byte(c)) != 0xFF; c += 1 + n)
+		if (n < 0 || (n = act_operands((uchar)n)) < 0)
+		    return 0;
+	}
+    return 1;
+}
+
 /* A later Spectrum database whose actions are numbered as the C64's are,
  * without AUTOG..AUTOR (BEEP is 32, not 36): the text version of Gilsoft's
  * The Hollow. Read as a later game, its LET flag,100 is action 100. */
@@ -1436,6 +1462,37 @@ static int mf3_take(uchar *img, const uchar *data, size_t len)
  * headerless tape block: the Zenobi disks of April 7th and others hold the
  * game as such a file, beside banks for a 128K runner, whose database
  * points outside its file. */
+/* A game whose own loader reads it from sectors outside the file system
+ * (CRL's Wolfman disk: PART1.BIN and the others are only loaders, the parts
+ * being on tracks 14 to 39, sector ids 0x41 to 0x49, one after the other).
+ * The whole disk is searched for a CPC database at every place, the
+ * database and what comes before it laid down so that it is at CPC_DB. */
+static void dsk_search_raw(const struct dsk_image *disk, uchar *img,
+			   struct parts *parts)
+{
+    size_t len, p, lo = CPC_DB - 0x1B00, n, from;
+    uchar *flat = dsk_flatten(disk, DSK_SECTOR, &len);
+
+    if (!flat)
+	return;
+    for (p = lo; p + 0x200 < len; p++)
+    {
+	n = len - (p - lo) < 0xA500 ? len - (p - lo) : 0xA500;
+	if (!zx_quill_consistent(flat + p - lo, n, CPC_DB - 13 - 0x1B00,
+				 0x1B00, 1))
+	    continue;
+	memset(img, 0, 0x10000);
+	from = p > CPC_DB ? p - CPC_DB : 0;	/* disk offset of img[at] */
+	n = len - from < 0x10000 - (from + CPC_DB - p)
+	    ? len - from : 0x10000 - (from + CPC_DB - p);
+	memcpy(img + from + CPC_DB - p, flat + from, n);
+	cpc_take(img);
+	if (tables_sound(CPC_DB))
+	    parts_add(parts, CPC_DB - (size_t)mem_base);
+    }
+    free(flat);
+}
+
 static void load_dsk(void)
 {
     long filelen;
@@ -1513,6 +1570,8 @@ static void load_dsk(void)
 	    parts_add(&parts, arch == ARCH_CPC ? CPC_DB - (size_t)mem_base
 			      : find_signature(img, 0) + 13u - mem_base);
     }
+    if (!parts.found && first != 0x01)	/* a CPC disk */
+	dsk_search_raw(&disk, img, &parts);
     parts_end(&parts, "disk");
     free(flat);
     free(img);

@@ -250,10 +250,8 @@ initgame), each naming the sizes again.
       and neither the loader nor the game redefines a character. Only the
       colours are missing.
 - [ ] Not done: pen and paper colours, and the images that do not load:
-      Wolfman's `.dsk`, Prison Blues, The Prisoner/El
-      Prisionero, Mansion Kali, Torreoscura, the French cracks with the
-      database at 0x0040, Robin of Sherlock's `.dsk`, some magazine
-      compilations. The +3 Zenobi disks are left out on purpose.
+      Prison Blues, The Prisoner/El Prisionero, the French cracks with the
+      database at 0x0040, some magazine compilations. The +3 Zenobi disks are left out on purpose.
 
 ## Spectrum tapes, +3 disks and early runners — done
 
@@ -474,8 +472,17 @@ the session scratchpad on 2026-12-02. `test/games/` and
       and a colour, so `ZERO 29 : INK 26` ran on into the next entry. The
       runner is searched for that code (`cpc_ink_pen`). The `_UK_` tapes and
       the Rod Pike compilation's side D win (`wolfman_5`, `wolfman_6`); the
-      Spanish tape's side A has no part 1 and side B no part 3. The TOSEC
-      `.dsk` still finds no database (it is at 73472, with no AMSDOS header).
+      Spanish tape's side A has no part 1 and side B no part 3.
+- [x] CPC disks whose game is outside the file system: the TOSEC Wolfman
+      `.dsk` has only loaders as files (PART1.BIN ...), the parts being on
+      tracks 14 to 39 (sector ids 0x41-0x49). When no file holds a database,
+      a CPC disk's sectors are now searched for one at every place, each hit
+      checked again by its tables (`tables_sound`: conditions 0-15, known
+      actions), which drops Robin of Sherlock's eight false hits and the +3
+      BCD6's. Wolfman (`wolfman_7`, all three parts win), Robin of
+      Sherlock (3 parts), Mansion Kali and Torreoscura now load; the last
+      three have no walkthrough yet, and the Torreoscura disk holds only its
+      second part.
 - [x] CPC Dracula: its tapes load each part the same way, but from 0x0708
       (part 1) or 0x055E (part 2), so a headerless run is now tried at each
       address that puts the database at 0x1BD1. Eight tapes load (the
