@@ -367,9 +367,14 @@ the session scratchpad on 2026-12-02. `test/games/` and
       follows rolls CHANCE 50 for the sword before any prompt (the solution
       says to restore if he comes too soon). The script now moves the RNG
       on with LOOKs and follows the solution's ATTACK MUGSY.
-- [ ] Batch reports still to look into:
-      - Danger! Adventurer at Work! CPC .dsk: GET GAME and GET PILLS are
-        "not possible"; the .cdt wins (perhaps another build).
+- [x] Danger! Adventurer at Work! CPC .dsk (TOSEC): GET GAME and GET
+      PILLS fail because the disk's file is damaged, not the loader. Its
+      AMSDOS header gives 32206 bytes from 0x0E48 (to 0x8C15), 8 bytes short
+      of the end of the object-word table: this build's object texts are 15
+      bytes longer than the .cdt's. Objects 50-57 (the pills are 51, the
+      game 57) are left with no noun, and the bytes after the declared
+      length in the last record are junk, not the missing words. A real
+      CPC loads only the declared length too.
 - [x] CREATE of a carried object now lowers the carried count, as DESTROY
       and PLACE do (Ivan Turkjeff; the Spectrum and C64 runners do it).
 - [x] GET with the carry limit reached prints the "you can't carry any more"
