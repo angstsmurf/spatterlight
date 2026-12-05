@@ -11,6 +11,11 @@
 int op_space = 0;
 int op_linefeed = 0;
 
+/* A text that starts at column 0 by xpos but goes on from text already on
+ * the row: its leading space separates the two, so it is printed. Set by
+ * oneitem(), cleared by the next character. */
+int op_keep_space = 0;
+
 /* While probing, opch32() and opgfx() print nothing and only note whether a
  * letter went by, and whether two graphics characters came one after the
  * other. */
@@ -24,6 +29,7 @@ static int probe_last_glyph = 0;
 void probe(void (*print)(uchar), uchar n)
 {
     int x = xpos, space = op_space, linefeed = op_linefeed;
+    int keep = op_keep_space;
     uchar attr = cap.attr;
 
     probing = 1;
@@ -35,6 +41,7 @@ void probe(void (*print)(uchar), uchar n)
     xpos = x;
     op_space = space;
     op_linefeed = linefeed;
+    op_keep_space = keep;
     cap.attr = attr;
 }
 
@@ -183,9 +190,11 @@ void opch32(char ch)
      * see", or the colon Bajke's runner prints after the day; here, where
      * nothing printed can be taken back, it prints nothing. */
     if (!(space && ch == ' ') && !(linefeed && ch == '\n')
-	&& !(xpos == 0 && ch == ' ' && (!runner_wraps || linefeed))
+	&& !(xpos == 0 && ch == ' ' && !op_keep_space
+	     && (!runner_wraps || linefeed))
 	&& ch != 8)
 	put_ch(ch);
+    op_keep_space = 0;
 
     /* count spaces; a backspace leaves the count alone */
     if (ch == ' ')

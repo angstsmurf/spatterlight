@@ -67,6 +67,7 @@ int cell_coloured(uchar attr, uchar plain);
 
 extern int op_space;		/* opch32() last printed a space */
 extern int op_linefeed;		/* the line feeds it last printed in a row */
+extern int op_keep_space;	/* print a leading space: the text goes on a row */
 extern int probe_glyph_run;	/* probe(): two graphics characters in a row */
 
 /* Run `print` on `n` printing nothing, to see what it would print. */

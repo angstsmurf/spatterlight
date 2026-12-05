@@ -468,10 +468,14 @@ the session scratchpad on 2026-12-02. `test/games/` and
 - [ ] `cpcquill/cpc_tapes/Wolfman _UK_/Wolfman__ENGLISH__Part_1..3.cdt`:
       "No Quill database found" (the other CPC Wolfman tapes and the disk
       load).
-- [ ] `oneitem()` sets `xpos` to 0, so a system message that starts with a
-      space loses it after an object: "a Hank Wangford sweatshirt(worn)"
-      (Spectrum, 24 times in `out/walk`). Check sysmess 10's bytes in a
-      Spectrum database before changing it: the goldens would change.
+- [x] `oneitem()` sets `xpos` to 0, so a text that starts with a space lost
+      it when it went on from text already on the row: "a Hank Wangford
+      sweatshirt(worn)", "A black maskwhich I'm wearin'", "inputsduring".
+      `op_keep_space` now keeps that one space; the columns still count
+      from 0, as letting them run on made the wrap split words ("whi ch").
+      223 transcripts changed, by added spaces only (checked with spaces
+      and line ends removed); indented object lists move one column right,
+      as on the Spectrum's screen. Goldens `colour1`, `shaleth2` updated.
 
 Merged b35–b38 on 2026-12-05, without eleven rows whose file is another
 game than the solution's: Castle (C64, W. Pooley's), Treasure Island

@@ -204,9 +204,13 @@ static void print_text_at(ushort addr)
     }
 }
 
-/* Text number item from a table of pointers to texts. */
+/* Text number item from a table of pointers to texts. Its columns are
+ * counted from 0, as the games lay their texts out, but a text that goes on
+ * from one already on the row keeps its leading space: the worn object's
+ * " (worn)" after the object's name. */
 void oneitem(ushort table, uchar item)
 {
+    op_keep_space = xpos != 0;
     xpos = 0;
     print_text_at(zword(table + 2 * item));
 }
