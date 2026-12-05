@@ -171,6 +171,14 @@ get out
 drop oars
 w
 s
+# Not in the solution: down, then east twice into the flooded room for its
+# 5 points (the process table gives them on the first visit), and back.
+d
+e
+e
+w
+w
+u
 s
 s
 e

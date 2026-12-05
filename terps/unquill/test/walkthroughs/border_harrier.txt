@@ -66,6 +66,11 @@ kill guard
 kill guard
 kill guard
 kill guard
+# tying the dead guard scores 12 (TIE BIG with the dead guard present); untie him to
+# get the rope back, and put it on again
+tie guard
+untie guard
+tie rope
 up
 open cupboard
 look

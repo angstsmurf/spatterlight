@@ -27,6 +27,8 @@ west
 nw
 go shop
 buy newspaper
+# Not in the solution: matches, for the road lamp in the hut (5 points).
+buy matches
 read newspaper
 out
 # the shop assistant will not let it be dropped inside
@@ -35,6 +37,10 @@ west
 north
 ne
 go hut
+get lamp
+light lamp
+drop lamp
+drop matches
 out
 sw
 read sign

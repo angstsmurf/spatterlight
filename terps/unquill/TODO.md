@@ -579,6 +579,28 @@ the session scratchpad on 2026-12-02. `test/games/` and
       of them, and the next part, and the first, are looked for there too
       (`parts.c` `part_folders`). Boggit 5 and 8, Very Big Cave 5.2 and
       Robin of Sherlock 3.3 win; Robin 3.2 wins with the CPC disk's script.
+- [x] **The part a part names**: Robin of Sherlock's part 3 ends "This
+      will mean going to part 2 ... LOAD GAME 2" (rooms 98/121 are part
+      2's, which starts by loading the position), and its part 2 can say
+      "LOAD GAME 1", but UnQuill took the last part back to part 1 and
+      part 2 on to part 3. A part that keeps its position now loads the
+      part named last in the text of its final turn ("game"/"part" and a
+      digit or number word, `parts.c` `part_named`), counted across the
+      game's files in order (`part_files`, each file's parts counted by a
+      silent load): the ZX files, the CPC disk, and the CPC tape (side A
+      parts 1 and 2, side B part 3) all go 3 → 2.
+- [x] **Rows that win below the top score**, from each database's
+      awards: Dragon Slayer 3 (90 → 100, fetching the stick its GET TORCH
+      bug takes), Orc Slayer 1–3 (95 → 100, the flooded room), Kaa's Kingdom
+      (98 → 100, shooting the brigand), Molesworth (95 → 100, the lamp),
+      For Your Thighs Only (248 → 255, THUNDERBALL alone; the flag stops
+      at 255), Border Harrier (88 → 100, tying the guard), Birthday
+      Surprise's development release (85 → 100, "examine under": it has
+      no LOOK). At their most already, the notes now say why: Million
+      Dollar 192 (either/or awards; the .tzx's unguarded TURN RING could
+      be repeated to 200, not done), Ocean Dancer 95, Magical Mystery Tour
+      3 43 (LET awards, no way back), Necronomycon 99, St Jives 95 (more
+      only by repeats), Randy Warner 50% a side, Magic Journey none.
 - [ ] Not supported: `games/crl/Loads Of Midnight - Side 1.tzx` and
       `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
       large block, so there is no Quill signature to find without running

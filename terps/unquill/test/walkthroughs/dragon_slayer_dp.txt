@@ -1,7 +1,8 @@
 # Dragon Slayer (Double Play Adventures). From the CASA solution 12192,
 # walk-through by Dorothy Millard (Spectrum version).
 # This script is for the Double Play release (Dragon Slayer.tzx), which
-# has the GET TORCH bug; dragon_slayer.txt is for the fixed releases.
+# has the GET TORCH bug (worked round with the stick, see below);
+# dragon_slayer.txt is for the fixed releases.
 # Start-up runs ANYKEY then DESC: two key presses.
 
 
@@ -189,6 +190,17 @@ w
 s
 unlock door
 drop keys
+# Not in the solution: fetch the stick from the room south of the bend
+# (see GET TORCH below).
+n
+e
+u
+s
+get stick
+n
+d
+w
+s
 open door
 s
 s
@@ -199,13 +211,15 @@ w
 unlock chest
 drop key
 open chest
-# GET TORCH fails while the Kram is carried (the programming error the
-# solution notes), so the Kram is dropped first; the torch then never
-# becomes fire and CAST MAGIC can't work. Following the solution's
-# fallback, CAST MAGIC is left out and the three elements go into the
-# casket (90%). The torch still lights the hole for the spell.
-drop kram
+# The GET TORCH bug the solution notes: with the Kram carried, the entry
+# that makes the torch into fire gets the stick (object 38) instead of the
+# torch, so it fails unless the stick is lying here. With the stick dropped
+# here, the first GET TORCH picks up the stick and turns the torch into
+# fire; the second gets the burning torch (Fire), so CAST MAGIC works.
+drop stick
 get torch
+get torch
+inventory
 e
 e
 # The solution's 3 + 5 norths are one too many: seven reach the clearing.
@@ -226,6 +240,9 @@ n
 e
 n
 drop torch
+cast magic
+look
+get elements
 open casket
 put elements
 # Two key presses for the end of part 2 and the start of part 3.

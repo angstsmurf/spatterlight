@@ -89,7 +89,8 @@ examine drawer
 in
 
 
-say thunderball
+# plain THUNDERBALL is worth 21 points; SAY THUNDERBALL only 6
+thunderball
 
 
 get pill

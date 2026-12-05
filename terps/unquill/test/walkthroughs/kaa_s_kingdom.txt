@@ -1,5 +1,5 @@
 # Kaa's Kingdom - solution CASA 298, Solution 15017 (Dorothy Millard, Terri Sheehan)
-# departures: extra N from the river bank on the way back; UNLOCK CHEST instead of WAIT; LEVER LID repeated
+# departures: the brigand is shot, not paid; extra N from the river bank on the way back; UNLOCK CHEST instead of WAIT; LEVER LID repeated
 leave
 u
 s
@@ -43,7 +43,11 @@ get coins
 s
 s
 leave tower
-give coins
+# Not in the solution: shooting the brigand (2 points) instead of paying
+# him; the two bolts left are enough for the harpy. The coins, no longer
+# needed, are dropped so the carrying limit isn't reached later.
+fire crossbow
+drop coins
 s
 s
 e
@@ -59,7 +63,6 @@ n
 n
 n
 u
-fire crossbow
 load crossbow
 fire crossbow
 load crossbow
