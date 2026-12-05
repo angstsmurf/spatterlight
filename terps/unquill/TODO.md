@@ -298,7 +298,7 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1153 rows (1080 win, 73 partial; `make -C test
+`test/walkthroughs.tsv` has 1153 rows (1093 win, 60 partial; `make -C test
 walk`), counting batches b01–b38, and the games with no
 published solution, worked out from their databases or RZX recordings. The
 games with a solution still left, **78**, each with its solution file on disk, are listed in
@@ -478,9 +478,15 @@ game than the solution's: Castle (C64, W. Pooley's), Treasure Island
 (C64, a Stevenson adaptation), Twilight Zone (C64, an amateur game with no
 winning END), and Prisoner 4–11 (the C64 and Bradbury Prisoners, and six
 Father of Darkness files, whose solution is CASA 854). Still to finish:
-- [ ] The Big Sleaze (15 rows) and Wolfman (12 rows) stop where flags 25
-      and 26 were missing; `walkjobs/b37s.json` and `b38w.json` are their
-      batches.
+- [x] The Big Sleaze: 13 of its 15 rows win. Its parts go SLEAZE1,
+      SLEAZE3, SLEAZE2 (on the tapes and disks part 1, 3, 2), so a part
+      now takes a position kept by any other part of the game, and a part
+      that ends as soon as it has loaded one is skipped and played after
+      the next (`parts.c`). The `.z80` snapshots wait for one more key at
+      the start (`big_sleaze_z80.*`). The CPC Side B tape is in another
+      folder than Side A, so `big_sleaze_4.2`/`.3` stay partial.
+- [ ] Wolfman (12 rows) stops where flags 25 and 26 were missing;
+      `walkjobs/b38w.json` is its batch.
 - [ ] Snow Queen part 2 has only its opening; its part 1 ending loops
       without reading input, so the script stops before VIGILUM VIGILORUM.
 - [ ] Time Thief's wedge: two sentence objects inside a "You can see"

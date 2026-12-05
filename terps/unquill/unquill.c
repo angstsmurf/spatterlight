@@ -553,15 +553,19 @@ static int offer_next_part(void)
 
 /* When a part that kept its position for the next one has ended, start
  * the next part in its place: the next on the same tape, or else the next
- * file (see parts.c). Returns 0 if there is none. */
+ * file, or else a part that was skipped (see parts.c). Returns 0 if there
+ * is none. */
 static int load_next_part(void)
 {
     static char *owned = NULL;	/* inname, when it is ours */
     char *next;
     const char *slash;
     FILE *f;
+    int part = 1;
 
-    if (tape_part < tape_parts && part_kept())
+    if (!part_kept())
+	return 0;
+    if (tape_part < tape_parts)
     {
 	glk_printf("\n[The next part on the %s is loaded.]\n\n", parts_medium);
 	load_tape_part(tape_part + 1);
@@ -570,7 +574,16 @@ static int load_next_part(void)
 
     next = next_part_file();
     if (!next)
+	next = part_skipped(&part);
+    if (!next)
 	return 0;
+    if (!strcmp(next, inname))
+    {
+	free(next);
+	glk_printf("\n[Part %d on the %s is loaded.]\n\n", part, parts_medium);
+	load_tape_part(part);
+	return 1;
+    }
     if ((f = fopen(next, "rb")) == NULL)
     {
 	free(next);
@@ -585,7 +598,7 @@ static int load_next_part(void)
     infile = f;
     free(owned);
     inname = owned = next;
-    tape_part = 1;
+    tape_part = part;
     reload_database();
     return 1;
 }

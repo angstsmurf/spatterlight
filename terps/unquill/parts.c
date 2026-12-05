@@ -8,7 +8,7 @@
  * Sherlock part 2: ANYKEY LOAD). On tape the player saved, changed tapes
  * and loaded. Here the SAVE at the end of a part goes to a file of its own
  * with no dialog. The LOAD at the start of a later part takes that file,
- * also with no dialog, as long as it was saved by an earlier part of the
+ * also with no dialog, as long as it was saved by another part of the
  * same game.
  *
  * A LOAD or SAVE the player asks for (a response table entry, or #save and
@@ -20,8 +20,8 @@
  * A" and "Side B", "BugsyPart1.tap" and "BugsyPart2-TheCrimelord.tap". The
  * file is named after the folder, so each folder has one. Like every save
  * file it says which part saved it (see save_origin_write): a later part
- * only takes a position saved in another part, from a file named as an
- * earlier one. It is an ordinary save file, so the player can also load it
+ * only takes a position saved in another part, from a file named as another
+ * part's. It is an ordinary save file, so the player can also load it
  * through the dialog.
  *
  * Such a part ends at its END, or when it saves a second time with no input
@@ -30,6 +30,13 @@
  * When a part that kept its position ends, the next part starts at once,
  * in place of the old one, as Level 9's interpreter steps from one part's
  * file to the next: next_part_file() finds it in the same folder.
+ *
+ * The parts need not be played in the order of their names. A part that
+ * ends as soon as it has loaded the position, before the player has typed
+ * anything, was the wrong one: it passes the position on to the part after
+ * it, and is played once that one has kept its own. The Big Sleaze goes
+ * SLEAZE1, SLEAZE3, SLEAZE2 (and on its tapes and disks part 1, part 3,
+ * part 2): SLEAZE2, loaded after SLEAZE1, only says to load part 3.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -47,6 +54,16 @@
 
 /* Set when a SAVE at the end of a part has kept the position. */
 static int position_kept;
+
+/* input_count when this part last loaded the kept position, or -1. */
+static unsigned long loaded_at = (unsigned long)-1;
+
+/* A part that ended as soon as it loaded the kept position (see
+ * part_kept), to be played once a later part has kept another: its file,
+ * or NULL if none, and its part on the file's tape. retried is set once
+ * it has been. */
+static char *skipped;
+static int skipped_part, retried;
 
 /* The last component of a path, which may be the whole path. */
 static const char *base_name(const char *path)
@@ -152,16 +169,19 @@ static void part_name(char *buf, size_t cap)
 	snprintf(buf, cap, "%s", base_name(inname));
 }
 
-/* Whether the part saved under the name from comes before this one. */
-static int is_earlier_part(const char *from)
+/* Whether the part saved under the name from is another part of this game:
+ * one before or after it on the same tape, or a file whose name is an
+ * earlier or a later part's. A later one counts, as The Big Sleaze's parts
+ * are not played in the order of their names: SLEAZE1, SLEAZE3, SLEAZE2. */
+static int is_other_part(const char *from)
 {
     const char *base = base_name(inname), *rest;
     size_t n = strlen(base);
 
     if (strncmp(from, base, n) || (from[n] && from[n] != '#'))
-	return is_later_part(from, base);
+	return is_later_part(from, base) || is_later_part(base, from);
     rest = from + n;
-    return (*rest ? atoi(rest + 1) : 1) < tape_part;
+    return (*rest ? atoi(rest + 1) : 1) != tape_part;
 }
 
 /* After the position, the original runner's 0x102 bytes, a save file has
@@ -227,10 +247,10 @@ int part_save(const uchar *buf, unsigned len)
     return 1;
 }
 
-/* Read the position an earlier part of this game kept into buf (len bytes,
+/* Read the position another part of this game kept into buf (len bytes,
  * the save file's), and the name of the file that saved it into from (cap
  * bytes). Returns 0, with buf undefined, if there is none: no file, or one
- * saved in this part, or in a file whose name is not an earlier part's. */
+ * saved in this part, or in a file whose name is not another part's. */
 int part_load(uchar *buf, unsigned len, char *from, size_t cap)
 {
     frefid_t fref = part_fref();
@@ -251,7 +271,10 @@ int part_load(uchar *buf, unsigned len, char *from, size_t cap)
     if (glk_get_buffer_stream(str, (char *)buf, len) == len)
 	origin = save_origin_read(str, from, cap);
     glk_stream_close(str, NULL);
-    return origin == SAVED_ELSEWHERE && is_earlier_part(from);
+    if (origin != SAVED_ELSEWHERE || !is_other_part(from))
+	return 0;
+    loaded_at = input_count;
+    return 1;
 }
 
 /* Whether a file name ends in the extension ext (with its dot), ignoring
@@ -269,19 +292,34 @@ static int same_extension(const char *name, const char *ext)
 }
 
 /* Whether a part that has just ended kept its position for the next one;
- * asking forgets it. */
+ * asking forgets it. A part that ended as soon as it loaded the position,
+ * before the player typed anything, passes it on unchanged: The Big
+ * Sleaze's SLEAZE2, loaded after SLEAZE1, only says to load part 3, which
+ * is SLEAZE3. That part is skipped, and played after the next part has
+ * kept its position (see part_skipped), once. */
 int part_kept(void)
 {
     int kept = position_kept;
 
     position_kept = 0;
+    if (!kept && loaded_at == input_count && !skipped && !retried)
+    {
+	skipped = malloc(strlen(inname) + 1);
+	if (skipped)
+	{
+	    strcpy(skipped, inname);
+	    skipped_part = tape_part;
+	    kept = 1;
+	}
+    }
+    loaded_at = (unsigned long)-1;
     return kept;
 }
 
 /* The path of the next part's file, to be freed, once a part that kept its
- * position for the next one has ended; otherwise NULL. It is a file in the
- * game's folder, with the game's extension, whose name is a later part's
- * (see is_later_part). Of several, the one whose part number or letter is
+ * position for the next one has ended (see part_kept); NULL if there is
+ * none. It is a file in the game's folder, with the game's extension,
+ * whose name is a later part's (see is_later_part). Of several, the one whose part number or letter is
  * the next, then one whose name goes on as this one's does after it ("Part
  * 2.tzx" over "Part 2 - Alternate.tzx" after "Part 1.tzx"), then the
  * shortest name, then the first in order. */
@@ -294,8 +332,6 @@ char *next_part_file(void)
     struct dirent *ent;
     DIR *d;
 
-    if (!part_kept())
-	return NULL;
     if (dirlen >= sizeof dir)
 	return NULL;
     if (dirlen)
@@ -332,5 +368,20 @@ char *next_part_file(void)
 	snprintf(path, dirlen + strlen(best) + 2, "%s", best);
     else
 	snprintf(path, dirlen + strlen(best) + 2, "%.*s%s", (int)dirlen, inname, best);
+    return path;
+}
+
+/* The path of the part that was skipped (see part_kept), to be freed, and
+ * its part on the tape into part, once a part that kept its position for
+ * the next one has ended and there is no next part; otherwise NULL. */
+char *part_skipped(int *part)
+{
+    char *path = skipped;
+
+    if (!path || (!strcmp(path, inname) && skipped_part == tape_part))
+	return NULL;
+    *part = skipped_part;
+    skipped = NULL;
+    retried = 1;
     return path;
 }

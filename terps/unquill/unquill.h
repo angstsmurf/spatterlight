@@ -82,6 +82,7 @@ int part_save(const uchar *buf, unsigned len);	/* parts.c */
 int part_load(uchar *buf, unsigned len, char *from, size_t cap);
 int part_kept(void);
 char *next_part_file(void);	/* the next part, once this one has ended */
+char *part_skipped(int *part);
 enum {				/* what save_origin_read() returns */
     SAVED_UNKNOWN,		/* the file does not say */
     SAVED_HERE,			/* in this part, any release of it */

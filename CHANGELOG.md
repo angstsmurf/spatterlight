@@ -46,7 +46,7 @@
 - Pressing Return at a yes-or-no question no longer prints a stray "ú" before asking again.
 - ZX Spectrum +D disk images (.mgt) can be added to the library and played, such as the Zenobi releases of *Behind Closed Doors*, *Bored of the Rings* and *The Curse of Calutha*.
 - A tape or disk that holds several parts of a game starts at the first, where a tape used to start at the last, and goes on to the next when a part ends. The #part command starts another.
-- The position a part saves at its end is carried to the next part without a file dialog. If the parts are separate files in one folder, such as the two disks of *Very Big Cave Adventure*, the next one starts by itself. Restoring a position that was saved in another game says whose it is.
+- The position a part saves at its end is carried to the next part without a file dialog. If the parts are separate files in one folder, such as the two disks of *Very Big Cave Adventure*, the next one starts by itself. Parts that are played out of order, as in *The Big Sleaze* (part 1, then 3, then 2), are followed in the game's own order. Restoring a position that was saved in another game says whose it is.
 - More ZX Spectrum games load or show their text properly, among them the original release of *Beatle Quest*, *Crystal Quest*, *A Tangled Tale*, *Countdown*, *Fortress of Keler*, *Firelance* and *Timetrap*, which used to hang.
 - A Commodore 64 .t64 image that holds several parts, such as *Adventure in Time and Space*, offers all of them, where only the first could be played.
 - A cracked Commodore 64 copy of *Spy Plane* that is packed behind the cracker's own intro loads.

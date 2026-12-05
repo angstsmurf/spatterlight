@@ -1,2 +1,168 @@
-# The Big Sleaze, part 2 (CASA solution 55).
-# Not written: part 1 cannot be finished (see big_sleaze.1.txt), so there is no position to load.
+# The Big Sleaze, part 3 (SLEAZE3.SNA), played second: part 1 asks for it.
+# Loads the position part 1 kept. The blank lines are key presses: the introduction's and the ferry's.
+# The pawn shop on Kenmare Street opens at 6am: wait there for it. The cloth from Wang's
+# basement polishes the torch of the Statue of Liberty. The drive to Central Manhattan ends
+# the part and asks for part 2 (big_sleaze.3.txt).
+
+drop crowbar
+get out
+n
+get bills
+u
+w
+unlock door
+open door
+in
+answer phone
+out
+close door
+lock door
+e
+d
+s
+get in car
+drop flashlight
+drop bills
+get gun
+join wires
+drive to chinatown
+get out
+e
+s
+examine crates
+w
+say to wang open door
+s
+get cloth
+n
+out
+s
+e
+d
+shoot villain
+examine leg
+get photo
+u
+w
+n
+n
+w
+get in car
+drop gun
+drop cloth
+get photo
+get photo
+join wires
+drive to brooklyn heights
+get out
+n
+u
+w
+unlock door
+open door
+n
+get photo
+examine photo
+s
+close door
+lock door
+e
+d
+s
+get in car
+drop photo
+join wires
+drive to kenmare street
+get out
+get in car
+get key
+get out
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+n
+unlock door
+open door
+e
+examine banner
+examine flag
+w
+s
+get in car
+join wires
+get cloth
+drive to battery park
+get out
+s
+
+wait
+wait
+wait
+wait
+e
+in
+u
+u
+examine torch
+examine cloth
+rub torch with cloth
+read writing
+d
+d
+out
+w
+n
+
+wait
+wait
+wait
+wait
+get in car
+join wires
+drive to central manhattan
+y

@@ -1,0 +1,185 @@
+# The Big Sleaze, part 1, the .z80 release: big_sleaze.1.txt with one more key press at the start,
+# as the snapshot waits for a key before the introduction too.
+
+# The Big Sleaze, part 1 (Piranha / Delta 4, Fergus McNeill), SLEAZE1.SNA
+# The route of CASA solution 55 (games/solutions/casa/44_Big_Sleaze_The/Solution_55_Big_Sleaze.txt,
+# typed by Vaxalon 1994), replayed and reordered here: Sam carries six things, the mac
+# among them, so the car holds the rest. Each drive needs "join wires" first.
+# The parts go 1, 3, 2: driving home ends part 1 and asks for part 3 (big_sleaze.2.txt),
+# whose last drive, to Central Manhattan, asks for part 2 (big_sleaze.3.txt).
+# The first blank line is the introduction's key press; the second, and "get note" and "drop note",
+# do nothing (the dog brings the note later), but the turns they take keep the timing.
+
+examine desk
+get flashlight
+smoke lucky
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+
+get cheque
+n
+get mac
+wear mac
+get note
+read note
+decode note
+drop note
+get photo
+n
+d
+unlock door
+open door
+out
+s
+examine car
+get in car
+examine book
+drop photo
+drop cheque
+get out
+get dynamite
+n
+in
+u
+s
+s
+examine safe
+insert dynamite into keyhole
+light fuse
+n
+wait
+wait
+s
+drop lighter
+get battery
+insert battery into flashlight
+get key
+get gun
+n
+get cheque
+n
+d
+out
+close door
+lock door
+s
+get in car
+drop gun
+drop key
+get cheque
+get book
+join wires
+drive to astoria boulevard
+look
+get out
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+n
+n
+s
+s
+get in car
+join wires
+drive to joes place
+get out
+n
+n
+examine wall
+s
+s
+get in car
+join wires
+drive to imrand street
+get out
+get in car
+get key
+get out
+n
+u
+e
+unlock door
+open door
+n
+examine sofa
+take photo
+s
+w
+d
+s
+get in car
+drop photo
+drop book
+drop key
+join wires
+drive to 21st street
+get out
+examine mac
+get crowbar
+turn flashlight on
+w
+s
+open door
+e
+n
+push obelisk
+open grille with crowbar
+in
+s
+e
+u
+open grille with crowbar
+w
+examine desk
+get photo
+e
+d
+w
+n
+out
+s
+w
+n
+e
+get in car
+join wires
+drive to police station
+get out
+e
+e
+s
+n
+w
+w
+get in car
+join wires
+drive home
+y

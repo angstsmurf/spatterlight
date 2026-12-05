@@ -1,2 +1,74 @@
-# The Big Sleaze, part 3 (CASA solution 55).
-# Not written: part 1 cannot be finished (see big_sleaze.1.txt), so there is no position to load.
+# The Big Sleaze, part 2 (SLEAZE2.SNA), played last: part 3 asks for it.
+# Loads the position part 3 kept. The blank line is the introduction's key press.
+# Dropping the bills buys the model airplane. The lake must be done before 6pm: the park eats
+# Sam after dark. The battery comes out of the flashlight (the second "get battery" picks it
+# up), and King Kong strikes on the turn after Sam reaches the roof.
+
+drop cloth
+get bills
+get gun
+get flashlight
+get out
+s
+s
+in
+look
+drop bills
+out
+n
+e
+in
+s
+whisper to librarian bullfinch
+read paper
+n
+out
+w
+n
+get in car
+drop keys
+drop key
+join wires
+drive to central park
+get out
+n
+n
+w
+get net
+n
+e
+e
+n
+w
+n
+examine bridge
+shoot whale
+get whale
+get whale
+examine whale
+smash bullfinch
+read documents
+drop whale
+drop net
+s
+e
+s
+w
+s
+s
+s
+get in car
+join wires
+drive to times square
+get out
+s
+e
+s
+in
+push button
+get battery
+get battery
+in
+push button 102
+out
+put battery into model
