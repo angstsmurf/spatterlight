@@ -804,6 +804,56 @@ static int scan_tape_parts(uchar *raw, size_t filelen, int tap, int *start)
  * Of a tape with several parts, tape_part is loaded: the tape is read up to
  * the next part's program, so what the earlier parts left in memory is there
  * as it would be after loading them all. */
+/* Lumpsoft's protection (The Key to Time, the Sentient tape): the loader
+ * at 0xFB00 times the tones that end the tape for a key byte, XORs the
+ * 9744 bytes from 0x7D00 with it, and jumps to the runner. That timing is
+ * the ROM's and the tape's, so here each key is tried in turn: the one
+ * that starts the most texts just after another's end is taken. */
+static void zx_lumpsoft(uchar *img)
+{
+    static const uchar code[] = {	/* LD DE,from; LD BC,count; ... */
+	0x11, 0x00, 0x00, 0x01, 0x00, 0x00, 0x1A, 0xAE, 0x12, 0x13, 0x0D,
+	0x20, 0xF9, 0x10, 0xF7, 0xC9 };
+    static const uchar run[] = { 0xDD, 0xE5, 0xF5, 0xC5, 0xD5, 0xE5,
+	0x3E, 0x01, 0xD3, 0xFE };	/* at 0xFB00 */
+    unsigned from, len, i, key, sig, best_key = 0;
+    int best = 0;
+    uchar *copy;
+
+    if (memcmp(img + 0xFB00, run, sizeof run) || img[0xFBB7] != 0x11
+	|| memcmp(img + 0xFBB7 + 3, code + 3, 1)
+	|| memcmp(img + 0xFBB7 + 6, code + 6, sizeof code - 6))
+	return;
+    from = img[0xFBB8] | img[0xFBB9] << 8;
+    /* The inner loop runs C times first, then 256 times for each of B - 1. */
+    len = (img[0xFBBB] ? img[0xFBBB] : 256)
+	+ 256 * (unsigned)((img[0xFBBC] ? img[0xFBBC] : 256) - 1);
+    if (from < 0x5C00 || from + len > 0xFB00)
+	return;
+    copy = malloc(len);
+    if (!copy)
+	return;
+    memcpy(copy, img + from, len);
+    for (key = 0; key < 256; key++)
+    {
+	int late, n;
+
+	for (i = 0; i < len; i++)
+	    img[from + i] = copy[i] ^ key;
+	sig = find_signature(img, 0);
+	for (late = 0; sig && late < 2; late++)
+	    if (zx_quill_consistent(img, 0x10000, sig, 0, late)
+		&& (n = zx_text_starts(img, 0x10000, sig, 0, late)) > best)
+	    {
+		best = n;
+		best_key = key;
+	    }
+    }
+    for (i = 0; i < len; i++)
+	img[from + i] = copy[i] ^ best_key;
+    free(copy);
+}
+
 static void load_zx_tape(int tap)
 {
     long filelen;
@@ -960,6 +1010,7 @@ static void load_zx_tape(int tap)
     }
 
     free(owner);
+    zx_lumpsoft(img);
     /* Standard-loader game? The CODE blocks are already in place. Otherwise
      * rebuild from the gathered custom-loader code blocks. */
     if (moved)
