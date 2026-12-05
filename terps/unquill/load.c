@@ -233,6 +233,7 @@ struct parts
     uchar arch;		/* and the machine it is for */
     char ink_pen;	/* its runner's INK, on the CPC (cpc_ink_pen) */
     char runner_inks;	/* and where its inks start (cpc_runner_inks) */
+    char ram_pause;	/* and its PAUSE 255/254 (cpc_ram_pause) */
     ushort mem_base, mem_size;
 };
 
@@ -264,6 +265,7 @@ static int parts_add(struct parts *p, size_t header)
     p->arch = arch;
     p->ink_pen = cpc_ink_pen;
     p->runner_inks = cpc_runner_inks;
+    p->ram_pause = cpc_ram_pause;
     p->mem_base = mem_base;
     p->mem_size = mem_size;
     return 1;
@@ -278,6 +280,7 @@ static void parts_end(struct parts *p, const char *medium)
 	arch = p->arch;
 	cpc_ink_pen = p->ink_pen;
 	cpc_runner_inks = p->runner_inks;
+	cpc_ram_pause = p->ram_pause;
 	mem_base = p->mem_base;
 	mem_size = p->mem_size;
 	tape_parts = p->found;
@@ -1477,11 +1480,33 @@ static int has_runner_inks(const uchar *buf, size_t len)
     return 0;
 }
 
-/* What the CPC runner in buf, below the database, does with colours. */
+/* Whether the CPC runner in buf has the later PAUSE, which looks at its
+ * operand before the delay: CP FE; JP Z,ramload; JP NC,ramsave; then HALT
+ * six times, DEC A, JR NZ (0x1423 in The Very Big Cave Adventure, whose
+ * ramsave at 0x155C copies the 0x226 bytes of flags and objects from 0xA6AE
+ * to 0xA93A, and ramload back, both then going on to DESC). St. Brides',
+ * Delta 4's and Piranha's games of 1986-87 have it; the earlier runner's
+ * PAUSE is the delay alone. */
+static int has_ram_pause(const uchar *buf, size_t len)
+{
+    static const uchar delay[] = { 0x76, 0x76, 0x76, 0x76, 0x76, 0x76,
+				   0x3D, 0x20, 0xF7 };
+    size_t i;
+
+    for (i = 0; i + 8 + sizeof delay <= len; i++)
+	if (buf[i] == 0xFE && buf[i + 1] == 0xFE && buf[i + 2] == 0xCA
+	    && buf[i + 5] == 0xD2 && !memcmp(buf + i + 8, delay, sizeof delay))
+	    return 1;
+    return 0;
+}
+
+/* What the CPC runner in buf, below the database, does with colours and
+ * with PAUSE. */
 static void cpc_runner(const uchar *buf, size_t len)
 {
     cpc_ink_pen = (char)cpc_has_ink_pen(buf, len);
     cpc_runner_inks = (char)has_runner_inks(buf, len);
+    cpc_ram_pause = (char)has_ram_pause(buf, len);
 }
 
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a

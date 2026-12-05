@@ -475,17 +475,21 @@ static void run_game(void)
  * (Earthshock, The Big Sleaze). Plain runners, Brian the Bold's among them,
  * never read flag 28 and only pause, so a game there can keep its own
  * marker in flag 28. The C64 runner's PAUSE is a delay loop and nothing
- * else (I'm Innocent's self-playing ending keeps its step in flag 28).
- * The CPC's keeps the old behaviour. */
+ * else (I'm Innocent's self-playing ending keeps its step in flag 28), and
+ * so is the CPC's: HALT six times, DEC A, JR NZ (0x138D, action 17 of the
+ * table at 0x1580 in The Lost Phirious; the same bytes are in every CPC
+ * Quill file of the corpus). Lost Phirious 2's GET ROBOT sets flag 28 to 1
+ * before a PAUSE, and FIX ROBOT then needs it still 1. The later CPC runner's
+ * PAUSE 255 and 254 are RAMsave and RAMload instead (cpc_ram_pause): 2. */
 static char find_pause_functions(void)
 {
     static const uchar sig[] = { 0x3A, 0x1C, 0x5B, 0xFE };
     long i;
 
-    if (arch == ARCH_C64)
-	return 0;
+    if (arch == ARCH_CPC)
+	return cpc_ram_pause ? 2 : 0;
     if (arch != ARCH_SPECTRUM)
-	return dbver > 0;
+	return 0;
     for (i = 0; i + (long)sizeof sig <= 0x10000; i++)
 	if (!memcmp(&zxmemory[i], sig, sizeof sig))
 	    return 1;

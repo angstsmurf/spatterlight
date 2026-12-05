@@ -28,6 +28,8 @@ south
 south
 unlock grate
 down
+# a key for "Yippee!": the penny in the door left flag 28 at 1
+
 light lamp
 west
 get cage

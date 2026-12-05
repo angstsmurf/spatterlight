@@ -220,10 +220,11 @@ extern uchar *const objpos;	/* where each object is: flags + NFLAGS */
 extern uchar maxcar1;		/* the carrying capacity: later games can
 				 * change it as they go */
 extern uchar alsosee;		/* print "You can also see" */
-extern char pause_functions;	/* PAUSE runs the flag-28 extra functions */
+extern char pause_functions;	/* PAUSE extras: 1 by flag 28, 2 CPC 255/254 */
 extern char extra_nouns;	/* the 2nd and 3rd words go in flags 25, 26 */
 extern char cpc_ink_pen;	/* a CPC runner whose INK has no pen operand */
 extern char cpc_runner_inks;	/* one that starts its inks from 0x1BCC */
+extern char cpc_ram_pause;	/* one whose PAUSE 255/254 is RAMsave/RAMload */
 extern uchar fileid;		/* the save file's identity byte */
 extern uchar ramsave[STATE_LEN];	/* the RAMSAVE position */
 extern uchar ramsaved;		/* whether there is one */

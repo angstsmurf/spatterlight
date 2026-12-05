@@ -402,7 +402,7 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1527 rows (1459 win, 68 partial; `make -C test
+`test/walkthroughs.tsv` has 1527 rows (1461 win, 66 partial; `make -C test
 walk`), counting batches b01–b59, and the games with no
 published solution, worked out from their databases or RZX recordings. The
 games with a solution still left, **78**, each with its solution file on disk, are listed in
@@ -559,6 +559,17 @@ the session scratchpad on 2026-12-02. `test/games/` and
       overlap the database another program loaded, and holds no database
       itself, is now held back, and put in place only if its program then
       loads a database (load.c, `held`). Six rows win.
+- [x] **The CPC's PAUSE**: UnQuill ran the Spectrum's flag-28 PAUSE
+      extras on the CPC too, but no CPC runner has them. The earlier one's
+      PAUSE is a delay and nothing else (The Lost Phirious, 0x138D); the
+      later one's (St. Brides, Delta 4, Piranha, CRL 1986-87: The Very Big
+      Cave Adventure, Boggit, Bugsy, Big Sleaze, Colour of Magic, Robin of
+      Sherlock, Murder Off Miami) makes PAUSE 255 a RAMsave and PAUSE 254 a
+      RAMload, each then describing the room (load.c `has_ram_pause`,
+      `cpc_ram_pause`). Lost Phirious 2's FIX ROBOT needs the flag 28 that
+      GET ROBOT sets before a PAUSE: both rows win. The Very Big Cave
+      Adventure keeps its door in flag 28, so DOWN through the grate now
+      shows "Yippee!" and waits for a key, as on the CPC; its script has it.
 - [ ] Not supported: `games/crl/Loads Of Midnight - Side 1.tzx` and
       `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
       large block, so there is no Quill signature to find without running

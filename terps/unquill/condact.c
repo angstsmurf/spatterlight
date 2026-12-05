@@ -351,7 +351,25 @@ uchar runact(ushort ccond,uchar noun)
 	    break;
 	case ACT_PAUSE: /* and extra functions */
 	    n=zmem(++ccond);
-	    if (pause_functions && dbver > 0 && flags[28] < 0x17)
+	    if (pause_functions == 2 && n >= 254)
+	    {
+		/* The later CPC runner's PAUSE 255 is RAMsave, 254 RAMload;
+		 * both then describe the room, and 254 with nothing saved is
+		 * no action at all. */
+		if (n == 255)
+		{
+		    ramsaved = 1;
+		    pack_state(ramsave);
+		}
+		else if (!ramsaved)
+		    break;
+		else
+		    unpack_state(ramsave);
+		if (!wedge_note())
+		    cdone=2;
+		break;
+	    }
+	    if (pause_functions == 1 && dbver > 0 && flags[28] < 0x17)
 	    {
 		uchar ybrk=1;
 		switch(flags[28])
