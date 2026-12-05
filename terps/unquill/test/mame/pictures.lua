@@ -36,9 +36,21 @@
 --   De Vises Sten: 0xF7A9 with the location in 0x5B23, parked at 0xF834,
 --   where it would wait for a key with the picture drawn.
 --
+--   Die Strumpfovi: the routine that draws a location's picture when the
+--   location has changed (0x6230), with the location in 0x5B23 and the
+--   last one drawn (0x6D12) set to another, parked at 0x629B, where it goes
+--   on to print the location's text. Its frame (rows 0-11, columns 0-19) is
+--   the loading screen's, in colours that an interrupt routine (0x6931)
+--   turns one cell round the frame at every few interrupts. The script
+--   runs the picture routine in interrupt mode 1, so that nothing turns
+--   them, and then calls the game's routine until the top left cell is
+--   white and the next one red, as UnQuill shows it. Only those 20 columns
+--   are kept: to their right the game lists what the player carries.
+--
 -- Only the band a picture can draw into is kept (176 pixel rows for the
--- Illustrator, 96 for De Vises Sten): the rest of the bitmap and attributes
--- is zeroed, as unquill_cli does with UNQUILL_CLI_PICTURES, so that the files compare whole.
+-- Illustrator, 96 for De Vises Sten and Die Strumpfovi): the rest of the
+-- bitmap and attributes is zeroed, as unquill_cli does with
+-- UNQUILL_CLI_PICTURES, so that the files compare whole.
 
 local out = os.getenv("UQ_PIC_OUT")
 local wait = tonumber(os.getenv("UQ_PIC_WAIT") or "4")
@@ -56,7 +68,9 @@ local function log(s) io.stderr:write("pictures.lua: " .. s .. "\n") end
 
 -- Which engine the game has, and which locations have pictures.
 local engine, pics, stop_at, band = nil, {}, nil, nil
+local cols = 32
 local ill_setup, ill_draw
+local strumpf_draw, strumpf_last, strumpf_loc, strumpf_turn
 
 -- PUSH IX; CALL setup; CALL draw; CALL x; POP IX, in the Illustrator.
 local function find_illustrator_calls()
@@ -66,6 +80,43 @@ local function find_illustrator_calls()
        and rd(a + 11) == 0xDD and rd(a + 12) == 0xE1 then
       return rdw(a + 3), rdw(a + 6)
     end
+  end
+end
+
+-- Die Strumpfovi's picture routine: LD A,(last); LD BC,(location); CP C;
+-- JR Z,..; ...; LD HL,(table); ADD HL,BC; ADD HL,BC; LD E,(HL); INC HL;
+-- LD D,(HL); LD A,E; OR D; JR Z,..; EX DE,HL; LD BC,0xA708, as UnQuill's
+-- strumpf_table finds it. Returns the routine, the table, and where the
+-- picture is done: the LD HL,(texts) after its last JR.
+local function find_strumpf()
+  local pat = { 0x09, 0x09, 0x5E, 0x23, 0x56, 0x7B, 0xB2, 0x28, -1,
+                0xEB, 0x01, 0x08, 0xA7, 0x16, 0x00 }
+  for a = 0x5C00, 0x7FFF do
+    local ok = rd(a) == 0x2A
+    for i, b in ipairs(pat) do
+      if ok and b >= 0 and rd(a + 2 + i) ~= b then ok = false end
+    end
+    if ok and rd(a - 0x13) == 0x3A and rd(a - 0x10) == 0xED then
+      for e = a, a + 0x80 do
+        if rd(e) == 0x18 and rd(e + 1) == 0xE6 and rd(e + 2) == 0x2A then
+          return a - 0x13, rdw(a + 1), e + 2
+        end
+      end
+    end
+  end
+end
+
+-- The routine the interrupt calls to turn the frame's colours: PUSH AF;
+-- PUSH BC; PUSH DE; PUSH HL; LD HL,0x5801; LD DE,0x5800; LD BC,0x0013.
+local function find_strumpf_turn()
+  local pat = { 0xF5, 0xC5, 0xD5, 0xE5, 0x21, 0x01, 0x58, 0x11, 0x00, 0x58,
+                0x01, 0x13, 0x00 }
+  for a = 0x5C00, 0x7FFF do
+    local ok = true
+    for i, b in ipairs(pat) do
+      if ok and rd(a + i - 1) ~= b then ok = false end
+    end
+    if ok then return a end
   end
 end
 
@@ -83,6 +134,23 @@ local function find_pictures()
       table.insert(pics, n)
       hl = hl + rdw(hl)
       n = n + 1
+    end
+    return
+  end
+  local draw, table_, done = find_strumpf()
+  strumpf_turn = draw and find_strumpf_turn()
+  if strumpf_turn then
+    engine, stop_at, band, cols = "strumpf", done, 96, 20
+    strumpf_draw, strumpf_last, strumpf_loc = draw, rdw(draw + 1), rdw(draw + 5)
+    log(string.format("draw %04X, table %04X, turn %04X", draw, rdw(table_),
+                      strumpf_turn))
+    -- The table has a word for each location, 0 for none; the words after
+    -- it, which the game never reads, are not pictures.
+    local t = rdw(table_)
+    for loc = 0, 255 do
+      local p = rdw(t + 2 * loc)
+      if p ~= 0 and p < 0x5C00 then break end
+      if p ~= 0 then table.insert(pics, loc) end
     end
     return
   end
@@ -133,6 +201,13 @@ local function start_picture(loc)
     mem:write_u8(0x5B23, loc)
     push(0x0000)
     cpu.state["PC"].value = 0xF7A9
+  elseif engine == "strumpf" then
+    mem:write_u8(strumpf_loc, loc)
+    mem:write_u8(strumpf_loc + 1, 0)
+    mem:write_u8(strumpf_last, (loc + 1) & 0xFF)
+    cpu.state["IM"].value = 1
+    push(0x0000)
+    cpu.state["PC"].value = strumpf_draw
   else
     cpu.state["DE"].value = loc
     -- The game calls the picture routine with SP at ERR_SP - 2 (Quill's
@@ -155,12 +230,14 @@ local function save_picture(loc)
   local scr = {}
   for a = 0x4000, 0x5AFF do scr[a - 0x3FFF] = 0 end
   for r = 0, band - 1 do
-    for c = 0, 31 do
+    for c = 0, cols - 1 do
       local a = row_addr(r, c)
       scr[a - 0x3FFF] = rd(a)
     end
   end
-  for a = 0x5800, 0x5800 + band * 4 - 1 do scr[a - 0x3FFF] = rd(a) end
+  for a = 0x5800, 0x5800 + band * 4 - 1 do
+    if (a - 0x5800) % 32 < cols then scr[a - 0x3FFF] = rd(a) end
+  end
   local f = assert(io.open(string.format("%s/%03d.scr", out, loc), "wb"))
   for i = 1, #scr do f:write(string.char(scr[i])) end
   f:close()
@@ -183,8 +260,8 @@ local function step()
     -- program shows its pages, as a player would stop it ("PLEASE STOP THE
     -- TAPE" in The Philosopher's Stone); there N is pressed once a second,
     -- as no to its questions ("instructions or story? [Y/N]"). Once the
-    -- loader has been left with the Illustrator's tables in, the game has
-    -- loaded.
+    -- loader has been left with the Illustrator's tables or Die
+    -- Strumpfovi's picture routine in, the game has loaded.
     started = started or now
     local pc = cpu.state["PC"].value
     if state == "boot" then
@@ -201,8 +278,9 @@ local function step()
       out_since = out_since or now
       if now - out_since > 0.2 and tape.is_playing then tape:stop() end
       if now - out_since > 1 then
-        if rd(0xFABE) ~= 0 and rdw(0xFAB8) >= 0x5C00
-           and find_illustrator_calls() then
+        if (rd(0xFABE) ~= 0 and rdw(0xFAB8) >= 0x5C00
+            and find_illustrator_calls())
+           or (find_strumpf() and find_strumpf_turn()) then
           state, started, tape = "boot", nil, nil
         elseif tape.position >= tape.length - 0.5 then
           state, started, tape = "boot", nil, nil
@@ -239,9 +317,18 @@ local function step()
     take_over()
     cpu.debug:bpset(stop_at, "1",
                     string.format("pc = %X ; hl = %X ; go", PARK, PARK))
+    if engine == "strumpf" then
+      -- The frame's colours are turned by a call that returns to 0.
+      cpu.debug:bpset(0x0000, "1",
+                      string.format("pc = %X ; hl = %X ; go", PARK, PARK))
+    end
     state = "next"
   elseif state == "drawing" then
-    if parked() then
+    if parked() and engine == "strumpf"
+       and not (rd(0x5800) == 7 and rd(0x5801) == 2) then
+      push(0x0000)
+      cpu.state["PC"].value = strumpf_turn
+    elseif parked() then
       save_picture(pics[index])
       state = "next"
     elseif now > deadline then

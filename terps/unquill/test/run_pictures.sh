@@ -1,8 +1,9 @@
 #!/bin/sh
 #
 # run_pictures.sh -- picture tests for UnQuill: every location picture of a
-# Spectrum game, drawn by our code (The Illustrator in ../illustrator.c, De
-# Vises Sten's engine in ../vises.c), against the same picture drawn by the
+# Spectrum game, drawn by our code (The Illustrator and Die Strumpfovi's
+# pictures in ../illustrator.c, De Vises Sten's engine in ../vises.c), against
+# the same picture drawn by the
 # game's own Z80 code on MAME.
 #
 #   run_pictures.sh [--update] [folder ...]
@@ -21,7 +22,8 @@
 # are not in git either. A game without a golden gets one when MAME is
 # found, and is skipped otherwise. An NNN.scr is a 6912-byte
 # Spectrum screen that keeps only the picture band (the top 176 rows for
-# The Illustrator, 96 for De Vises Sten) and its attributes; the rest is
+# The Illustrator, 96 for De Vises Sten and Die Strumpfovi, whose 20 columns
+# with the frame are all that are kept) and its attributes; the rest is
 # zero. unquill_cli writes them (UNQUILL_CLI_PICTURES, see ../cli_glk.c),
 # and mame/mame_pictures.sh makes the same files on MAME.
 #

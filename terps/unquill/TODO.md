@@ -330,8 +330,12 @@ initgame), each naming the sizes again.
       Its system messages are found after the dark check's CP 0xFD; JR NC,
       and strumpf_sys_site (text.c) maps those it has; it lacks the
       inventory, QUIT, turns and PAUSE messages.
-      Open: its location pictures (table at 0x6C94, its own drawing code) and
-      the inventory panel it draws (0x6519) are not shown, and SMRKCI.Z80 is
+      Its location pictures (table at 0x6C94, drawn by 0x6230 into rows
+      1-10, columns 1-18) are shown in their frame (strumpf_render() in
+      illustrator.c); the frame's colours, which an interrupt routine
+      (0x6931) keeps turning, are shown still. The picture test checks them
+      against MAME (pictures.lua turns the frame with the game's routine).
+      Open: the inventory panel it draws (0x6519) is not shown, and SMRKCI.Z80 is
       a 128K snapshot saved at the BASIC's PAUSE 0, before RANDOMIZE USR 24200
       unpacks the game with a packer of its own (0xCDAD); Smrkci_Sl.tzx plays.
 - [x] Sub Sunk's rooms are walled with plain "/", "|", ":" and "( )"
