@@ -249,9 +249,14 @@ initgame), each naming the sizes again.
       character cell of the intro and the first room matches the ROM's font,
       and neither the loader nor the game redefines a character. Only the
       colours are missing.
+- [x] The Falcon Hacker crack of Dracula (`.dsk`) packs each part with a
+      run-length packer whose unpacker the file's exec address moves to
+      0x0040 (parts 1 and 3) or 0xB000 (part 2). `cpc_unrun` and
+      `cpc_unrun_b000` recognise the two unpackers by their code, unpack as
+      they do, and the image is then checked as any other. All three parts
+      are won (dracula_8).
 - [ ] Not done: pen and paper colours, and the images that do not load:
-      the Falcon Hacker crack of Dracula, the French cracks with the database at
-      0x0040, and Action Pack, CPC Computing 10 side A and Load'n'Run 4
+      the French cracks with the database at 0x0040, and Action Pack, CPC Computing 10 side A and Load'n'Run 4
       side B. The +3 Zenobi disks are left out on purpose.
 
 ## Spectrum tapes, +3 disks and early runners — done

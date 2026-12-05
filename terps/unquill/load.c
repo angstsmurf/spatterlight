@@ -1546,6 +1546,163 @@ static void dsk_search_raw(const struct dsk_image *disk, uchar *img,
     free(flat);
 }
 
+/* A cracked game packed by a run-length packer (the Falcon Hacker crack of
+ * Dracula): the file's exec address copies the unpacker to 0x0040 and runs
+ * it there. It works down from the packed data's last byte and the game's
+ * last, until the game's first: a byte other than the marker is itself;
+ * the marker after a count and a byte (reading down) is the count of that
+ * byte, and the marker after 2 is the marker. Unpacks into `img`, which
+ * holds the file, and returns 1, if the code at `exec` is that unpacker.
+ * 0xFF in the patterns matches any byte. */
+static int cpc_unrun(uchar *img, unsigned exec)
+{
+    static const uchar copier[] = {
+	0xF3, 0x21, 0xFF, 0xFF, 0x11, 0x40, 0x00, 0x01, 0x00, 0x01, 0xD5,
+	0xED, 0xB0, 0xC9
+    };
+    static const uchar unpacker[] = {
+	0xDD, 0x21, 0xFF, 0xFF, 0x21, 0xFF, 0xFF, 0x11, 0xFF, 0xFF, 0xDD,
+	0x7E, 0x00, 0xFE, 0xFF, 0x20, 0x22, 0xDD, 0x7E, 0xFF, 0xFE, 0x02,
+	0x28, 0x14, 0xD5, 0x4F, 0x06, 0x00, 0x54, 0x5D, 0x1B, 0xDD, 0x7E,
+	0xFE, 0x77, 0xED, 0xB8
+    };
+    unsigned code, i;
+    long ix, hl, stop;
+    uchar mark, *out;
+
+    if (exec + sizeof copier > 0x10000)
+	return 0;
+    for (i = 0; i < sizeof copier; i++)
+	if (copier[i] != 0xFF && img[exec + i] != copier[i])
+	    return 0;
+    code = img[exec + 2] | img[exec + 3] << 8;
+    if (code + sizeof unpacker > 0x10000)
+	return 0;
+    for (i = 0; i < sizeof unpacker; i++)
+	if (unpacker[i] != 0xFF && i != 19 && img[code + i] != unpacker[i])
+	    return 0;
+    if (img[code + 19] != 0xFF)	/* (ix-1): a real 0xFF in the code */
+	return 0;
+    ix = img[code + 2] | img[code + 3] << 8;
+    hl = img[code + 5] | img[code + 6] << 8;
+    stop = img[code + 8] | img[code + 9] << 8;
+    mark = img[code + 14];
+    if (!(out = malloc(0x10000)))
+	return 0;
+    memcpy(out, img, 0x10000);
+    while (hl != stop)
+    {
+	if (ix < 2 || hl < stop)
+	    break;
+	if (img[ix] != mark)
+	    out[hl--] = img[ix--];
+	else if (img[ix - 1] == 2)
+	{
+	    out[hl--] = mark;
+	    ix -= 2;
+	}
+	else
+	{
+	    unsigned n = img[ix - 1];
+
+	    if (n == 0 || hl - (long)n < stop)
+		break;
+	    for (i = 0; i < n; i++)
+		out[hl - i] = img[ix - 2];
+	    hl -= n;
+	    ix -= 3;
+	}
+    }
+    if (hl == stop)
+	memcpy(img, out, 0x10000);
+    free(out);
+    return hl == stop;
+}
+
+/* The packer of the Falcon Hacker crack's second Dracula part: the exec
+ * address copies the unpacker to 0xB000 and runs it there. Its parameters
+ * follow its code, at 0xB059: two marker bytes, then the packed data's
+ * address, the address it is first copied down to and its length less one,
+ * the game's start address, and the last bytes of the game and of the
+ * packed data. Working down from the last, the two markers (reading down)
+ * then a count and a byte are a run of that byte; anything else is itself.
+ * Unpacks into `img` and returns 1 if the code at `exec` is that packer. */
+static int cpc_unrun_b000(uchar *img, unsigned exec)
+{
+    static const uchar stub[] = {
+	0xED, 0x5B, 0x7D, 0xBE, 0x1A, 0xF5, 0x21, 0xFF, 0xB0, 0x11, 0x40,
+	0x00, 0x0E, 0x07, 0xCD, 0xCE, 0xBC, 0xF1, 0xED, 0x5B, 0x7D, 0xBE,
+	0x12, 0x21, 0x00, 0x00, 0x11, 0x00, 0xB0, 0x01, 0x68, 0x00, 0xED,
+	0xB0, 0xC3, 0x00, 0xB0
+    };
+    static const uchar code[] = {
+	0x2A, 0x5B, 0xB0, 0xED, 0x5B, 0x5D, 0xB0, 0xED, 0x4B, 0x5F, 0xB0,
+	0x03, 0xED, 0xB0, 0xDD, 0x2A, 0x63, 0xB0, 0x2A, 0x65, 0xB0, 0xED,
+	0x5B, 0x59, 0xB0, 0xED, 0x4B, 0x5D, 0xB0, 0x7E, 0xBB, 0x28, 0x1E,
+	0xDD, 0x77, 0x00, 0x2B, 0xDD, 0x2B, 0xF5, 0x7C, 0xB8, 0x20, 0x04,
+	0x7D, 0xB9, 0x28, 0x03, 0xF1, 0x18, 0xEA, 0xF1, 0x3A, 0x67, 0xB0,
+	0xB7, 0x20, 0x01, 0xC9, 0x2A, 0x61, 0xB0, 0xE9, 0x2B, 0x7E, 0xBA,
+	0x28, 0x04, 0x23, 0x7E, 0x18, 0xD9, 0x2B, 0xC5, 0x46, 0x2B, 0x7E,
+	0xDD, 0x77, 0x00, 0xDD, 0x2B, 0x10, 0xF9, 0xC1, 0xDD, 0x23, 0x18,
+	0xCE
+    };
+    unsigned at, src, dst, n, ix, hl;
+    uchar *p, m1, m2;
+    uchar *out;
+
+    if (exec + sizeof stub > 0x10000)
+	return 0;
+    for (n = 0; n < sizeof stub; n++)
+	if (n != 24 && n != 25 && img[exec + n] != stub[n])
+	    return 0;
+    at = img[exec + 24] | img[exec + 25] << 8;
+    if (at + 0x68 > 0x10000 || memcmp(img + at, code, sizeof code))
+	return 0;
+    p = img + at + 0x59;
+    m1 = p[0];
+    m2 = p[1];
+    src = p[2] | p[3] << 8;
+    dst = p[4] | p[5] << 8;
+    n = (p[6] | p[7] << 8) + 1u;
+    ix = p[10] | p[11] << 8;
+    hl = p[12] | p[13] << 8;
+    if (src + n > 0x10000 || dst + n > 0x10000 || hl <= dst || ix <= dst)
+	return 0;
+    if (!(out = malloc(0x10000)))
+	return 0;
+    memcpy(out, img, 0x10000);
+    memmove(out + dst, img + src, n);
+    /* Reads and writes are both downwards from separate pointers, so
+     * unpacking in place in `out` is what the Z80 does. */
+    for (;;)
+    {
+	uchar a = out[hl];
+
+	if (a == m1 && hl > dst + 2 && out[hl - 1] == m2)
+	{
+	    unsigned run = out[hl - 2] ? out[hl - 2] : 256;
+
+	    hl -= 3;
+	    a = out[hl];
+	    if (ix < run)
+		break;
+	    while (run--)
+		out[ix--] = a;
+	    ix++;
+	    if (hl == dst)
+		break;
+	    continue;
+	}
+	out[ix--] = a;
+	if (--hl == dst || ix == 0)
+	    break;
+    }
+    if (hl == dst)
+	memcpy(img, out, 0x10000);
+    free(out);
+    return hl == dst;
+}
+
 static void load_dsk(void)
 {
     long filelen;
@@ -1584,7 +1741,10 @@ static void load_dsk(void)
 	{
 	    img_put(img, data[21] | data[22] << 8, data + 128,
 		    (size_t)(data[64] | data[65] << 8));
-	    if (cpc_db_fits(img))
+	    if (cpc_db_fits(img)
+		|| ((cpc_unrun(img, data[26] | data[27] << 8)
+		     || cpc_unrun_b000(img, data[26] | data[27] << 8))
+		    && cpc_db_fits(img)))
 	    {
 		cpc_take(img);
 		found = 1;
