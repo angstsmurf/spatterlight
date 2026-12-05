@@ -333,6 +333,7 @@ static void tape_try_run(struct tape *t)
 int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 {
     uchar *all, *whole;		/* every data block's data; as it is stored */
+    uchar *fix;			/* a block's data with its sync bit dropped */
     size_t all_len = 0, whole_len = 0, pos = 10;
     unsigned rec_at = 0, rec_len = 0;
     int rec_binary = 0, rec_last = 0, have_header = 0;
@@ -344,11 +345,12 @@ int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
     t.run = malloc(0x10000);
     all = malloc(end);
     whole = malloc(end);
+    fix = malloc(end);
     t.run_len = 0;
     t.count = t.stop = 0;
     t.found = found;
     t.ctx = ctx;
-    if (!t.img || !t.run || !all || !whole)
+    if (!t.img || !t.run || !all || !whole || !fix)
 	goto out;
 
     while (pos < end && !t.stop)
@@ -393,6 +395,28 @@ int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 	pos += skip + dlen;
 	if (pos > end || dlen < 1)
 	    goto done;
+	/* The CPC reads pilot one bits until a zero bit, the sync, and the
+	 * data follows it. A turbo block whose sync pulses are a one bit (the
+	 * last block of Prison Blues: 1667 and 1825 T) holds that zero bit as
+	 * its first data bit: drop the ones before it and it. */
+	if (id == 0x11 && (raw[pos - dlen - 16] | raw[pos - dlen - 15] << 8)
+		+ (raw[pos - dlen - 14] | raw[pos - dlen - 13] << 8)
+		> (raw[pos - dlen - 12] | raw[pos - dlen - 11] << 8)
+		+ (raw[pos - dlen - 10] | raw[pos - dlen - 9] << 8))
+	{
+	    size_t bit = 0, nbits = dlen * 8;
+
+	    while (bit < nbits && (data[bit >> 3] >> (7 - (bit & 7)) & 1))
+		bit++;
+	    bit++;	/* the sync bit */
+	    if (bit + 8 > nbits)
+		continue;
+	    dlen = (nbits - bit) / 8;
+	    for (i = 0; i < dlen; i++, bit += 8)
+		fix[i] = (uchar)(data[bit >> 3] << (bit & 7)
+				 | (bit & 7 ? data[(bit >> 3) + 1] >> (8 - (bit & 7)) : 0));
+	    data = fix;
+	}
 	if (data[0] != 0x2C)
 	{
 	    for (i = 0; 1 + i * 258 + 256 <= dlen; i++, all_len += 256)
@@ -445,6 +469,7 @@ done:
     if (!t.count)	/* one that reads a block whole, without CRCs */
 	t.count = abs(search_raw(whole, whole_len, t.img, found, ctx));
 out:
+    free(fix);
     free(whole);
     free(all);
     free(t.run);
