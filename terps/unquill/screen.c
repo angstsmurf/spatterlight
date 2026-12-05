@@ -169,13 +169,24 @@ static int cell_inked(uchar attr, uchar plain)
 
 static int voiceover(void);
 
+/* Whether a graphic is a line or a shading printed as text, as frames are
+ * drawn: in a coloured ink it is still part of a frame of text (Diamond's
+ * yellow menu box), not of a picture. */
+static int frame_glyph(uchar ch)
+{
+    glui32 u = glyph_uni(ch);
+
+    return (u >= 0x2500 && u < 0x2580) || u == 0x2592;
+}
+
 /* Whether a row is a picture drawn in colours: graphics and spaces, some of
  * them on coloured paper or in a coloured ink. Letters on the plain colours
  * keep a row text, so that it can still be read (The Boggit's credits, Bored
  * of the Rings' runes). Coloured letters among at least twice as many
  * coloured graphics are a label painted in the picture (Sub Sunk's "COLD
  * ROOM" sign, the "N" on its map), unless VoiceOver is on: then the row is
- * printed cell by cell, its letters as text. */
+ * printed cell by cell, its letters as text. Lines and shading in a
+ * coloured ink are a frame, not a picture (frame_glyph). */
 static int row_coloured(const screen_row *row, uchar plain)
 {
     int i, coloured = 0, letters = 0, graphics = 0;
@@ -190,7 +201,9 @@ static int row_coloured(const screen_row *row, uchar plain)
 		return 0;
 	    letters++;
 	}
-	else if (row->cells[i] >= 256 && (c || cell_inked(row->attrs[i], plain)))
+	else if (row->cells[i] >= 256
+		 && (c || (cell_inked(row->attrs[i], plain)
+			   && !frame_glyph((uchar)(row->cells[i] - 256)))))
 	{
 	    graphics++;
 	    c = 1;
@@ -305,6 +318,10 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
 	    out_char((uchar)cell);
 	else if (i == cap && draw_dropcap((uchar)(cell - 256), bottom))
 	    ;
+	else if (glyph_uni((uchar)(cell - 256)))
+	    /* As text, in the font's columns; a space for VoiceOver, which
+	     * would read the lines' names out. */
+	    glk_put_char_uni(voiceover() ? ' ' : glyph_uni((uchar)(cell - 256)));
 	else if (!draw_glyph_cell((uchar)(cell - 256)))
 	    out_char('?');
     }

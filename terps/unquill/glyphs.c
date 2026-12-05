@@ -21,25 +21,6 @@
  * the session, and drawn inline in the text: the set pixels in the text's
  * colour, the rest transparent, a square as tall as the font is big. */
 
-#ifdef SPATTERLIGHT
-
-#include "gi_blorb.h"
-
-
-#define GLYPH_FIRST   128
-#define GLYPH_COUNT   128	/* the Spectrum's to 173, the C64's to 191, the CPC's to 255 */
-#define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
-#define GLYPH_SIDE    (8 * GLYPH_SCALE)
-
-static char   glyph_path[1024];
-static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
-static glui32 glyph_colour = 0xFFFFFFFF;	/* the text colour they were made in */
-
-/* Drop caps: two glyphs, one above the other, as one picture. */
-#define DROPCAP_MAX 16
-static struct { uchar top, bottom; glui32 image; } dropcaps[DROPCAP_MAX];
-static int ndropcaps = 0;
-
 /* The eight rows of a graphics character's glyph: a block graphic, a UDG,
  * or a symbol the game's font draws as a graphic. */
 static void glyph_rows(uchar ch, uchar rows[8])
@@ -75,6 +56,125 @@ static void glyph_rows(uchar ch, uchar rows[8])
     for (r = 0; r < 8; r++)
 	rows[r] = zmem(udgbase + (ch - 144) * 8 + r);
 }
+
+/* --- Graphics characters as Unicode characters ------------------------ *
+ * A graphic whose glyph is exactly a shape Unicode has a character for is
+ * printed as that character, in the text's own font, so that a frame of
+ * them in Preformatted text keeps its columns: Diamond's box is drawn with
+ * UDGs of lines along a cell's edges, and pictures each one cell wide don't
+ * quite add up to the font's columns (their width is whole points).
+ *
+ * The shapes: the quarters of a cell (the Spectrum's block graphics, U+2580
+ * on), a checkerboard (▒), and lines one or two pixels thick, across or
+ * down the cell or meeting in it, as the box-drawing characters. A line
+ * along an edge of the cell is taken as one through its middle: the box is
+ * the same box, half a cell in. */
+
+#define ARM_L 1
+#define ARM_R 2
+#define ARM_U 4
+#define ARM_D 8
+
+/* The glyph of lines through row `r` and column `c` (counting from the left),
+ * `t` pixels thick, with the given arms. */
+static void line_rows(int arms, int r, int c, int t, uchar rows[8])
+{
+    int y, x;
+
+    memset(rows, 0, 8);
+    for (y = 0; y < 8; y++)
+	for (x = 0; x < 8; x++)
+	{
+	    int in_row = y >= r && y < r + t, in_col = x >= c && x < c + t;
+	    int on = (in_row && (((arms & ARM_L) && x < c + t)
+				 || ((arms & ARM_R) && x >= c)))
+		  || (in_col && (((arms & ARM_U) && y < r + t)
+				 || ((arms & ARM_D) && y >= r)));
+	    if (on)
+		rows[y] |= (uchar)(0x80 >> x);
+	}
+}
+
+static glui32 rows_uni(const uchar rows[8])
+{
+    /* By arms: L 1, R 2, U 4, D 8. */
+    static const glui32 box[16] = {
+	0, 0, 0, 0x2500, 0, 0x2518, 0x2514, 0x2534,
+	0, 0x2510, 0x250C, 0x252C, 0x2502, 0x2524, 0x251C, 0x253C };
+    /* By quarters: top left 1, top right 2, bottom left 4, bottom right 8. */
+    static const glui32 quarter[16] = {
+	' ', 0x2598, 0x259D, 0x2580, 0x2596, 0x258C, 0x259E, 0x259B,
+	0x2597, 0x259A, 0x2590, 0x259C, 0x2584, 0x2599, 0x259F, 0x2588 };
+    static const int arm_sets[] = { 3, 12, 10, 9, 6, 5, 14, 13, 11, 7, 15 };
+    uchar want[8];
+    int r, c, t, k, q = 0;
+
+    for (r = 0; r < 8; r++)
+	if (rows[r] != rows[r < 4 ? 0 : 4])
+	    break;
+    if (r == 8)
+    {
+	for (k = 0; k < 2; k++)
+	{
+	    uchar half = rows[k * 4];
+	    if (half != 0 && half != 0xF0 && half != 0x0F && half != 0xFF)
+		break;
+	    q |= ((half & 0xF0) ? 1 : 0) << (k * 2);
+	    q |= ((half & 0x0F) ? 2 : 0) << (k * 2);
+	}
+	if (k == 2)
+	    return quarter[q];
+    }
+    for (r = 0; r < 8; r++)
+	if (rows[r] != ((r & 1) ? rows[1] : rows[0]))
+	    break;
+    if (r == 8 && ((rows[0] == 0xAA && rows[1] == 0x55)
+		   || (rows[0] == 0x55 && rows[1] == 0xAA)))
+	return 0x2592;	/* ▒ */
+    for (k = 0; k < (int)(sizeof arm_sets / sizeof arm_sets[0]); k++)
+	for (t = 1; t <= 2; t++)
+	    for (r = 0; r + t <= 8; r++)
+		for (c = 0; c + t <= 8; c++)
+		{
+		    line_rows(arm_sets[k], r, c, t, want);
+		    if (!memcmp(want, rows, 8))
+			return box[arm_sets[k]];
+		}
+    return 0;
+}
+
+/* The character a graphics character's glyph is, or 0. */
+glui32 glyph_uni(uchar ch)
+{
+    uchar rows[8];
+
+    if (ch < 128 || (arch == ARCH_C64 && ch >= C64_GLYPH + 0x40)
+	|| (arch == ARCH_SPECTRUM && ch >= 144 && ch < FONT_GLYPH
+	    && udgbase < 0x5C00)
+	|| (arch == ARCH_SPECTRUM && ch >= FONT_GLYPH + FONT_SYMBOL_COUNT))
+	return 0;
+    glyph_rows(ch, rows);
+    return rows_uni(rows);
+}
+
+#ifdef SPATTERLIGHT
+
+#include "gi_blorb.h"
+
+
+#define GLYPH_FIRST   128
+#define GLYPH_COUNT   128	/* the Spectrum's to 173, the C64's to 191, the CPC's to 255 */
+#define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
+#define GLYPH_SIDE    (8 * GLYPH_SCALE)
+
+static char   glyph_path[1024];
+static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
+static glui32 glyph_colour = 0xFFFFFFFF;	/* the text colour they were made in */
+
+/* Drop caps: two glyphs, one above the other, as one picture. */
+#define DROPCAP_MAX 16
+static struct { uchar top, bottom; glui32 image; } dropcaps[DROPCAP_MAX];
+static int ndropcaps = 0;
 
 static void put16(uchar *p, unsigned v) { p[0] = v & 0xFF; p[1] = v >> 8; }
 static void put32(uchar *p, glui32 v)

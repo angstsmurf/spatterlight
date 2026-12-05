@@ -103,6 +103,7 @@ void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */
 /* The C64's graphics characters, screen codes 0x40 to 0x7F of its character
  * set, are printed as graphics codes C64_GLYPH + the screen code - 0x40. */
 #define C64_GLYPH 128
+glui32 glyph_uni(uchar ch);	/* a graphic's glyph as a Unicode character, or 0 */
 char glyph_ascii(uchar ch);	/* a graphic as a character, where it can't be drawn */
 
 void glyph_font_changed(void);	/* forget the pictures made from the font */

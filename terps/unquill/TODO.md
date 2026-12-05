@@ -327,6 +327,14 @@ initgame), each naming the sizes again.
       Diamond's vocabulary is in lower case, and matchword uppercased the
       input, so before this no command was ever understood; input now takes
       the vocabulary's case.
+- [x] Frames line up: on the screen's rows, a graphic whose glyph is a
+      shape Unicode has is printed as that character in the Preformatted
+      text (glyph_uni in glyphs.c): quarter blocks, a checkerboard (▒), and
+      lines along or through a cell as box drawing. Pictures one cell wide
+      are whole points wide, so a row of them didn't match a row of text
+      (Diamond's boxes, Galaxias's, Sub Sunk's rules). Lines and shading in
+      a coloured ink no longer make a row a picture (Diamond's yellow menu
+      box). Under VoiceOver they are spaces.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
