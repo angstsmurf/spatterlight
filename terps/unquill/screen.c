@@ -28,6 +28,19 @@ winid_t statuswin = NULL;
  * so it is printed as that screen, from cap.raw. */
 Capture cap = { .attr = 0x38 };
 
+/* Text to the current window: the game's bytes as the characters they
+ * stand for (char_uni), so a KOI-7 game shows Cyrillic. */
+void out_char(uchar c)
+{
+    glk_put_char_uni(char_uni(c));
+}
+
+void out_string(const char *s)
+{
+    while (*s)
+	out_char((uchar)*s++);
+}
+
 void sb_putc(strbuf *sb, char c)
 {
     if (sb->len + 1 >= sb->cap)
@@ -50,7 +63,7 @@ void put_ch(char c)
     if (cap.on)
 	sb_putc(&cap.text, c);
     else
-	glk_put_char(c);
+	out_char(c);
 }
 
 void put_str(char *s)
@@ -59,7 +72,7 @@ void put_str(char *s)
 	while (*s)
 	    sb_putc(&cap.text, *s++);
     else
-	glk_put_string(s);
+	out_string(s);
 }
 
 
@@ -289,13 +302,13 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
 	    && draw_colour_cells(row, 1, i, 1, plain, i <= last))
 	    ;
 	else if (cell < 256)
-	    glk_put_char((uchar)cell);
+	    out_char((uchar)cell);
 	else if (i == cap && draw_dropcap((uchar)(cell - 256), bottom))
 	    ;
 	else if (!draw_glyph_cell((uchar)(cell - 256)))
-	    glk_put_char('?');
+	    out_char('?');
     }
-    glk_put_char('\n');
+    out_char('\n');
 }
 
 /* Lay cap.raw.buf out as the screen's rows, into *rowsp, and return how many.
@@ -461,7 +474,7 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    continue;
 	}
 	if (blank)
-	    glk_put_string(prev ? "\n\n" : "\n");
+	    out_string(prev ? "\n\n" : "\n");
 	else if (prev)
 	{
 	    unsigned short last = prev->cells[prev_n - 1];
@@ -473,18 +486,18 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    if (prev->fed || word + 2 <= spare
 		|| (spare >= 3 && (last == '!' || last == '?'
 				   || (last == '.' && !abbreviation(prev, prev_n)))))
-		glk_put_char('\n');
+		out_char('\n');
 	    else if (last == '-' && prev_n >= 2 && isalpha((uchar)prev->cells[prev_n - 2]))
 		skip += row->cells[skip] == '-';	/* a word broken, joined */
 	    else
-		glk_put_char(' ');
+		out_char(' ');
 	}
 	blank = 0;
 	for (i = skip; i < n; i++)
 	    if (row->cells[i] < 256)
-		glk_put_char((uchar)row->cells[i]);
+		out_char((uchar)row->cells[i]);
 	    else if (!draw_glyph_cell((uchar)(row->cells[i] - 256)))
-		glk_put_char((uchar)glyph_ascii((uchar)(row->cells[i] - 256)));
+		glk_put_char_uni((uchar)glyph_ascii((uchar)(row->cells[i] - 256)));
 	prev = row;
 	prev_n = n;
     }
@@ -554,14 +567,14 @@ static int screen_print_box(const screen_row *rows, int nrows, int r, int w,
     }
     glk_set_style(style_Normal);
     for (k = 0; k < h && row_text_len(&para[k]) == 0; k++)
-	glk_put_char('\n');	/* the frame's top, with nothing beside it */
+	out_char('\n');	/* the frame's top, with nothing beside it */
     if (voiceover())		/* the letter, which VoiceOver can't see */
 	for (int i = r + 1; i < r + h - 1; i++)
 	    for (c = 1; c < w - 1; c++)
 		if (rows[i].cells[c] < 256 && rows[i].cells[c] != ' ')
-		    glk_put_char((uchar)rows[i].cells[c]);
+		    out_char((uchar)rows[i].cells[c]);
     screen_print_prose(para, k, end - r, 0, 1);
-    glk_put_char('\n');
+    out_char('\n');
     glk_window_flow_break(mainwin);
     glk_set_style(style_Preformatted);
     free(para);
@@ -590,7 +603,7 @@ static void status_print_screen(void)
 	    continue;
 	}
 	if (blanks)
-	    glk_put_char('\n');
+	    out_char('\n');
 	blanks = 0;
 	if (screen_box(rows, nrows, r, &bw, &bh)
 	    && (next = screen_print_box(rows, nrows, r, bw, bh, plain)) > r)
@@ -615,7 +628,7 @@ static void status_print_screen(void)
 		&& !(end < nrows && row_has_coloured_graphic(&rows[end], plain))
 		&& draw_colour_cells(&rows[r], end - r, 0, SCREEN_COLS, plain, 1))
 	    {
-		glk_put_char('\n');
+		out_char('\n');
 		r = end - 1;
 		printed = 1;
 		continue;
@@ -634,9 +647,9 @@ static void status_print_screen(void)
     if (prose < nrows)
     {
 	screen_print_prose(rows, prose, nrows, printed, 0);
-	glk_put_char('\n');
+	out_char('\n');
     }
-    glk_put_char('\n');
+    out_char('\n');
     free(rows);
 }
 
@@ -666,8 +679,8 @@ void status_end(void)
 	while (cap.text.len && (cap.text.buf[cap.text.len - 1] == '\n' || cap.text.buf[cap.text.len - 1] == ' '))
 	    cap.text.len--;
 	sb_putc(&cap.text, '\0');
-	glk_put_string(cap.text.buf);
-	glk_put_string("\n\n");
+	out_string(cap.text.buf);
+	out_string("\n\n");
     }
 }
 
@@ -703,7 +716,7 @@ void status_bar(void (*print)(void), int col)
 	glk_set_window(statuswin);
 	glk_window_clear(statuswin);
 	glk_window_move_cursor(statuswin, (glui32)col, 0);
-	glk_put_string(cap.text.buf);
+	out_string(cap.text.buf);
 	glk_set_window(mainwin);
     }
     free(cap.raw.buf);
@@ -751,13 +764,13 @@ static void laid_out(void (*print)(uchar), uchar n)
 
     screen = cap.glyphs;
     if (screen && saved_xpos)
-	glk_put_char('\n');	/* laid out from a line of its own */
+	out_char('\n');	/* laid out from a line of its own */
     if (screen)
 	status_print_screen();
     else if (cap.text.buf)
     {
 	sb_putc(&cap.text, '\0');
-	glk_put_string(cap.text.buf);
+	out_string(cap.text.buf);
     }
     free(cap.raw.buf);
     free(cap.text.buf);

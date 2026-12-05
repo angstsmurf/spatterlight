@@ -48,6 +48,8 @@ extern Capture cap;
 uchar c64_paper(void);
 void set_attr(uchar a);		/* PRINT goes on in colours `a` */
 uchar plain_attr(void);		/* the colours of text with no codes */
+void out_char(uchar c);		/* a byte of the game's text, to Glk */
+void out_string(const char *s);
 
 /* On the CPC, an attribute is the pen, 0-3, in bits 0-2 and the paper's pen
  * in bits 3-5, as the firmware's TXT SET PEN and TXT SET PAPER leave them:

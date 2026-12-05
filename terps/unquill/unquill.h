@@ -55,6 +55,10 @@ uchar glyph_letter(uchar);	/* the accented letter a graphic draws, or 0 */
 void select_font(int);		/* PAUSE 7 or 8 */
 void font_init(void);		/* find the game's fonts, after loading */
 void font_restart(void);	/* the font the game starts in */
+void charset_detect(void);	/* KOI-7? a lower-case vocabulary? */
+glui32 char_uni(uchar);		/* the character a byte of text is */
+uchar uni_char(glui32);		/* the byte a typed character is, or '?' */
+extern char koi7, vocab_lower;
 int draw_glyph(uchar);		/* its picture; 0 if it can't be drawn */
 int draw_glyph_cell(uchar);	/* the same, one Preformatted cell wide */
 int draw_dropcap(uchar, uchar);	/* two of them stacked, hanging down */

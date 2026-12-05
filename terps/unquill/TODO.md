@@ -316,11 +316,17 @@ initgame), each naming the sizes again.
 - [ ] Not done: Ayforia Kingdom (`.tap` and `.trd`) and CDINEUSU.TRD hold
       only a BASIC boot whose own code unpacks the game; it would have to
       be run.
-- [ ] Russian games write KOI-7: lower-case Latin letters stand for
-      Cyrillic, and `~` (ч) and the other symbols are glyphs from the
-      game's font. Cyrillic text would need a map on every text path
-      (the glk_put_char calls in screen.c, and input.c), switched on per
-      game.
+- [x] Output is Unicode: every text goes to Glk through out_char() in
+      screen.c as glk_put_char_uni(char_uni(byte)), and command lines are
+      read with glk_request_line_event_uni and turned back into bytes
+      (uni_char). The CLI writes and reads UTF-8.
+- [x] Russian games write KOI-7: lower-case Latin letters (and `` ` ``
+      `{|}~`, and Diamond's `\`) stand for Cyrillic. charset_detect()
+      (font.c) takes a game's font as KOI-7 when b d h k l lack an
+      ascender. Cyrillic can be typed, and Latin letters stand for it too.
+      Diamond's vocabulary is in lower case, and matchword uppercased the
+      input, so before this no command was ever understood; input now takes
+      the vocabulary's case.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 

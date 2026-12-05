@@ -295,6 +295,7 @@ void initgame(void)
 
     alsosee = 1;	/* Options possibly set by later games */
     font_restart();
+    charset_detect();
     cpc_inks_reset();
     fileid  = 255;
     maxcar1 = maxcar;
@@ -818,8 +819,12 @@ static uchar matchword(char **wordbeg)
 
     for (;;)
     {
-	for (i = 0; i < 4; i++)	/* (v0.4.1) uppercase only letters */
-	    word[i] = ends_word(*p) ? ' ' : (char)toupper((uchar)*p++);
+	/* (v0.4.1) The letters in the case of the vocabulary: Diamond's is in
+	 * lower case, the KOI-7 letters for Cyrillic. */
+	for (i = 0; i < 4; i++)
+	    word[i] = ends_word(*p) ? ' '
+		    : vocab_lower ? (char)tolower((uchar)*p++)
+		    : (char)toupper((uchar)*p++);
 	while (!ends_word(*p))
 	    p++;
 	for (entry = vocab; zmem(entry); entry += 5)

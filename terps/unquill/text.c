@@ -483,7 +483,7 @@ static void expch_spectrum(uchar cch)
     }
     if (cch > 31)
 	spaced = cch == ' ';
-    if      (cch == 96)  opch32((char)0xA3);	/* the Spectrum's pound sign */
+    if      (cch == 96 && !koi7) opch32((char)0xA3);	/* the pound sign */
     else if ((cch > 31) && (cch < 127)) zx_char(cch);
     else if (cch == 127) opch32((char)0xA9);	/* its copyright sign */
     else if (cch > 127)  opgfx(cch);	/* block graphics and UDGs */

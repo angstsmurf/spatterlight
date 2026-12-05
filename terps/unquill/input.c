@@ -109,17 +109,17 @@ char yesno(void)
     /* The question and the answer go round opch32(), so its column and
      * spacing are set here as if they had not. */
     if (xpos)
-	glk_put_char(' ');
+	out_char(' ');
     while (1)
     {
-	glk_put_string("[yn] ");
+	out_string("[yn] ");
 	key = getch();
 	/* Return and the other special keys have codes above 255, which
 	 * cut down to a char are letters: they are not echoed */
 	n = key >= 0 && key < 256 ? (char)key : 0;
 	if (n)
-	    glk_put_char(n);
-	glk_put_char('\n');
+	    glk_put_char_uni((uchar)n);	/* as typed */
+	out_char('\n');
 	xpos = 0;
 	op_space = 0;
 	op_linefeed = 1;
@@ -138,10 +138,25 @@ void myreadline(char *buf, int cap)
     skip_pauses = 0;	/* a new turn re-enables scripted pauses */
 
     if (xpos == 0)
-	glk_put_string("> ");
+	out_string("> ");
 
-    glk_request_line_event(mainwin, buf, cap, 0);
-    wait_for_input(&ev, 0);
+    if (glk_gestalt(gestalt_Unicode, 0))
+    {
+	/* Typed characters become the bytes the game's text writes them as
+	 * (uni_char), so Cyrillic can be typed to a KOI-7 game. */
+	glui32 ubuf[256];
+	glui32 i, n = cap < 256 ? (glui32)cap : 256;
+
+	glk_request_line_event_uni(mainwin, ubuf, n, 0);
+	wait_for_input(&ev, 0);
+	for (i = 0; i < ev.val1; i++)
+	    buf[i] = (char)uni_char(ubuf[i]);
+    }
+    else
+    {
+	glk_request_line_event(mainwin, buf, cap, 0);
+	wait_for_input(&ev, 0);
+    }
     player_chose();
 
     /* The line is not null-terminated: val1 is its length. */

@@ -154,6 +154,27 @@ static void count_output(size_t n)
 
 void glk_put_char(unsigned char ch) { putchar(ch); count_output(1); }
 void glk_put_string(char *s) { fputs(s, stdout); count_output(strlen(s)); }
+
+/* A character, as UTF-8. */
+void glk_put_char_uni(glui32 ch)
+{
+    char b[4];
+    int n;
+
+    if (ch < 0x80)
+	b[0] = (char)ch, n = 1;
+    else if (ch < 0x800)
+	b[0] = (char)(0xC0 | ch >> 6), b[1] = (char)(0x80 | (ch & 0x3F)), n = 2;
+    else if (ch < 0x10000)
+	b[0] = (char)(0xE0 | ch >> 12), b[1] = (char)(0x80 | (ch >> 6 & 0x3F)),
+	b[2] = (char)(0x80 | (ch & 0x3F)), n = 3;
+    else
+	b[0] = (char)(0xF0 | ch >> 18), b[1] = (char)(0x80 | (ch >> 12 & 0x3F)),
+	b[2] = (char)(0x80 | (ch >> 6 & 0x3F)),
+	b[3] = (char)(0x80 | (ch & 0x3F)), n = 4;
+    fwrite(b, 1, (size_t)n, stdout);
+    count_output((size_t)n);
+}
 void glk_set_style(glui32 styl) { (void)styl; }
 void glk_set_window(winid_t win)
 {
@@ -262,6 +283,7 @@ glui32 glk_gestalt(glui32 sel, glui32 val)
     {
     case gestalt_Graphics:
     case gestalt_DrawImage:
+    case gestalt_Unicode:
 	return 1;
     default:
 	return 0;
@@ -403,6 +425,47 @@ void glk_cancel_char_event(winid_t win) { (void)win; pending_char = 0; }
 void glk_request_line_event(winid_t win, char *buf, glui32 maxlen, glui32 initlen)
 { (void)win; (void)initlen; pending_line = 1; line_buf = buf; line_cap = maxlen; }
 
+/* A line of Unicode: stdin is read as UTF-8 (a byte that isn't is taken as
+ * Latin-1). */
+static glui32 *line_ubuf = NULL;
+void glk_request_line_event_uni(winid_t win, glui32 *buf, glui32 maxlen,
+				glui32 initlen)
+{
+    (void)win; (void)initlen;
+    pending_line = 1;
+    line_ubuf = buf;
+    line_cap = maxlen;
+}
+
+static glui32 decode_utf8(const char *s, glui32 *out, glui32 cap)
+{
+    const unsigned char *p = (const unsigned char *)s;
+    glui32 n = 0;
+
+    while (*p && n < cap)
+    {
+	glui32 c = *p, k = 0, i;
+	if (c >= 0xF8)
+	    k = 0;
+	else if (c >= 0xF0)
+	    k = 3, c &= 0x07;
+	else if (c >= 0xE0)
+	    k = 2, c &= 0x0F;
+	else if (c >= 0xC0)
+	    k = 1, c &= 0x1F;
+	for (i = 1; i <= k; i++)
+	    if ((p[i] & 0xC0) != 0x80)
+		break;
+	if (i <= k)	/* not UTF-8 */
+	    k = 0, c = *p;
+	for (i = 1; i <= k; i++)
+	    c = c << 6 | (p[i] & 0x3F);
+	out[n++] = c;
+	p += k + 1;
+    }
+    return n;
+}
+
 /* Read one line of stdin, without its line feed. */
 static int read_line(char *buf, size_t cap)
 {
@@ -434,9 +497,18 @@ void glk_select(event_t *event)
     if (pending_line)
     {
 	pending_line = 0;
+	event->type = evtype_LineInput;
+	if (line_ubuf)
+	{
+	    char buf[1024];
+	    if (!read_line(buf, sizeof buf))
+		glk_exit();
+	    event->val1 = decode_utf8(buf, line_ubuf, line_cap);
+	    line_ubuf = NULL;
+	    return;
+	}
 	if (!read_line(line_buf, line_cap))
 	    glk_exit();
-	event->type = evtype_LineInput;
 	event->val1 = (glui32)strlen(line_buf);
 	return;
     }
