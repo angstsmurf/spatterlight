@@ -182,6 +182,24 @@ static int quill_header_plausible(const unsigned char *buf, int32 buflen,
     return 1;
 }
 
+/* Whether the 12 bytes at p are the Quill colour-definition table: the
+ * Spectrum's control codes INK, PAPER, FLASH, BRIGHT, INVERSE and OVER (0x10
+ * to 0x15), each followed by a value the Spectrum accepts, as UnQuill's
+ * zx_signature() checks. A table that only counts upwards through those
+ * numbers (0x10 0x10 0x11 0x11 ...) is no Quill game's: Pripad II, Bukapao,
+ * Ayforia Kingdom and Mrazik '88 have one. */
+static int sig_at(const unsigned char *p)
+{
+    int k;
+
+    for (k = 0; k < 6; k++)
+        if (p[2 * k] != 0x10 + k)
+            return 0;
+    return p[1] <= 9 && p[3] <= 9
+           && (p[5] <= 1 || p[5] == 8) && (p[7] <= 1 || p[7] == 8)
+           && p[9] <= 1 && p[11] <= 1;
+}
+
 /* Whether the colour table at `sig` is PAW's: its runner has the colours
  * too, followed by the start and end of its fonts, 0x944E and one or more
  * 0x300-byte fonts on (UnQuill's find_database tells them apart so). */
@@ -205,8 +223,7 @@ static int z80_image_is_quill(const unsigned char *img, int32 len)
     for (n = 0x5C00; n < 0xFFF5; n++) {
         int o = n - 0x4000;
         if (o + 10 >= len) break;
-        if (img[o] == 0x10 && img[o+2] == 0x11 && img[o+4] == 0x12 &&
-            img[o+6] == 0x13 && img[o+8] == 0x14 && img[o+10] == 0x15 &&
+        if (o + 11 < len && sig_at(img + o) &&
             quill_header_plausible(img, len, 0x4000, n + 13))
             return 1;
     }
@@ -221,10 +238,8 @@ static int block_is_quill(const unsigned char *data, int32 dlen)
     int32 n;
     int found = 0;
 
-    for (n = 0; n + 10 < dlen; n++)
-        if (data[n]   == 0x10 && data[n+2]  == 0x11 &&
-            data[n+4] == 0x12 && data[n+6]  == 0x13 &&
-            data[n+8] == 0x14 && data[n+10] == 0x15)
+    for (n = 0; n + 11 < dlen; n++)
+        if (sig_at(data + n))
         {
             if (sig_is_paw(data + n, dlen - n))
                 return -1;
@@ -526,9 +541,8 @@ static int32 claim_story_file(void *storyvp, int32 extent)
 	     
 	     for (n = 0x5C00; n < 0xFFF5; n++)
 	     {
-		 if ((zmem(n  ) == 0x10) && (zmem(n+2) == 0x11) &&
-		     (zmem(n+4) == 0x12) && (zmem(n+6) == 0x13) &&
-		     (zmem(n+8) == 0x14) && (zmem(n+10) == 0x15) &&
+		 if (n + 11 - mem_base < extent &&
+		     sig_at((const unsigned char *)zxmemory + (n - mem_base)) &&
 		     quill_header_plausible((const unsigned char *)zxmemory,
 					    extent, mem_base, n + 13))
 		 {
