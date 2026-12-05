@@ -1,0 +1,347 @@
+# The Jade Necklace (River Software), C64
+# From CASA solution 396 (games/solutions/casa/289_Jade_Necklace_The/Solution_396_Jade_Necklace.txt), by Phoebe M. Fuentes: the yellow-background version
+# three key presses: the opening story
+
+
+
+# The game knows SE and NW only as abbreviations (SOUTHEAST is read as SOUT(H)).
+# LOOK UNDER DESK already takes the keys, so the solution's GET KEYS is left out
+look under desk
+unlock drawer
+examine drawer
+wear vest
+east
+north
+push button
+# key press: Press any key to continue
+
+press g
+# key press: Press any key to continue
+
+north
+east
+# key press: Press any key to continue
+
+read letter
+drop letter
+south
+south
+east
+in
+question sergeant
+in
+question captain
+out
+out
+west
+# the burly man dropped his wallet here: it holds the Yale key for the cottage
+get wallet
+examine wallet
+# drop the wallet
+or its owner comes back for wallet and key
+drop wallet
+north
+north
+north
+north
+north
+north
+east
+east
+board boat
+start boat
+# key press: Press any key to continue
+
+question fats
+down
+feel tray
+south
+question croupier
+place bet
+# key press: Press any key to continue
+
+give five dollar bill
+examine twenty dollar bill
+north
+up
+board boat
+start boat
+# key press: Press any key to continue
+
+# key press: Press any key to continue
+
+south
+south
+question man
+buy matches
+west
+west
+# key press: Press any key to continue
+
+north
+west
+in
+show twenty dollar bill
+# key press: Press any key to continue
+
+out
+open package
+examine ious
+examine iou
+east
+north
+# key press: Press any key to continue
+
+north
+west
+west
+north
+its ok
+north
+north
+north
+west
+unlock door
+in
+north
+in
+examine body
+search body
+examine cabinet
+examine pocketbook
+drop pocketbook
+examine photo
+drop photo
+examine hair
+# key press: Press any key to continue
+
+get toupee
+examine toupee
+drop toupee
+get ticket
+out
+south
+out
+east
+south
+south
+south
+south
+east
+# key press: Press any key to continue
+
+east
+south
+south
+east
+in
+shout
+give ticket
+# key press: Press any key to continue
+
+examine goods
+# key press: Press any key to continue
+
+give twenty dollar bill
+# key press: Press any key to continue
+
+out
+west
+south
+south
+south
+south
+south
+south
+se
+chic 5683
+east
+east
+north
+ring bell
+in
+east
+pull cord
+question butler
+west
+out
+read note
+drop note
+south
+east
+east
+east
+north
+read memo
+down
+force door
+in
+up
+north
+# key press: Press any key to continue
+
+examine bed
+examine mattress
+examine bedspring
+get bedspring
+light match
+light mattress
+# key press: Press any key to continue
+
+hit orderly
+drop bedspring
+search orderly
+out
+east
+in
+question doctor
+give iou
+out
+west
+down
+out
+up
+south
+west
+west
+west
+west
+west
+nw
+north
+north
+north
+north
+west
+in
+up
+shoot bodyguard
+turn left
+turn right
+turn right
+turn left
+examine case
+up
+press record
+give draft
+# key press: Press any key to continue
+
+examine key
+down
+out
+east
+north
+east
+south
+in
+north
+west
+north
+north
+east
+north
+in
+get pass
+out
+south
+east
+north
+in
+north
+credit card
+south
+out
+south
+west
+west
+south
+south
+south
+south
+south
+south
+east
+in
+in
+press play
+# key press: Press any key to continue
+
+out
+examine sergeant
+need reference
+out
+west
+north
+north
+north
+north
+east
+east
+north
+north
+north
+in
+north
+show reference
+south
+out
+south
+west
+west
+south
+south
+south
+south
+west
+examine boxes
+# mail box 2 is ours (UNLOCK BOX asks "What number?")
+unlock 2
+# OPEN ENVELOPE says "You are overloaded": drop what is no longer needed.
+# Keep the IOUs: CHIC 5683 only wins with them and the necklace in hand.
+drop gun
+drop matches
+open envelope
+east
+north
+north
+north
+# key press: Press any key to continue
+
+north
+east
+north
+in
+show credit card
+out
+south
+east
+south
+south
+west
+south
+in
+east
+north
+unlock 25
+examine 25
+# key press: Press any key to continue
+
+south
+west
+out
+north
+west
+south
+south
+west
+south
+push button
+# key press: Press any key to continue
+
+push 3
+# key press: Press any key to continue
+
+south
+west
+chic 5683
+game over

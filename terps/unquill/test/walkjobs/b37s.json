@@ -1,0 +1,28 @@
+[
+ {
+  "id": 46,
+  "slug": "big_sleaze",
+  "title": "The Big Sleaze",
+  "alts": [
+   "Big Sleaze (E), The - Side B",
+   "The Big Sleaze"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/44_Big_Sleaze_The/Solution_55_Big_Sleaze.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Fergus M/SLEAZE1.SNA",
+   "48K/Fergus M/SLEAZE2.SNA",
+   "48K/Fergus M/SLEAZE3.SNA",
+   "c64quill/gb64-other/BIGSLEAZ_00753_01/BIGSLEAZ.D64",
+   "cpcquill/cdt_collection/Big Sleaze _E_, The - Side B/Big Sleaze (E), The - Side B.cdt",
+   "cpcquill/cpc_tapes/The_Big_Sleaze _UK_/The_Big_Sleaze__ENGLISH__Side_A.cdt",
+   "cpcquill/tosec_dsk/Big Sleaze, The _1987__Piranha_/Big Sleaze, The (1987)(Piranha).dsk",
+   "zx/The Big Sleaze Disk 1.z80",
+   "zx/The Big Sleaze Disk 2.z80",
+   "zx/The Big Sleaze Disk 3.z80"
+  ]
+ }
+]

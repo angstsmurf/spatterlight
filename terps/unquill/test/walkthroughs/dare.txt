@@ -1,0 +1,362 @@
+# The Dare (Base 7 Software, 1989), C64
+# From CASA solution 7070 (games/solutions/casa/124_Dare_The/Solution_7070_Dare.txt), walkthrough by Dorothy Millard.
+# key press: title page
+
+# key press: Base 7 notice
+
+help
+feel cubicle
+light torch
+get paper
+bandage head
+get paper
+examine door
+squeeze under
+# key press
+
+drop torch
+examine floor
+examine dirt
+get hairclip
+examine door
+pick lock
+drop hairclip
+s
+s
+look behind
+get steps
+n
+e
+drop steps
+climb steps
+w
+s
+go stairs
+d
+d
+n
+search floor
+get nails
+examine bench
+get hammer
+s
+u
+u
+w
+n
+e
+repair steps
+drop hammer
+examine shelves
+climb steps
+examine shelf
+get batteries
+examine shelf
+get silver
+d
+get steps
+w
+s
+examine door
+unlock door
+drop silver
+# note 1: the paper bandage is soaked; bandage again
+bandage head
+get paper
+examine office
+get notepad
+read notepad
+get small
+go stairs
+d
+d
+n
+drop steps
+examine door
+push switch
+climb steps
+push switch
+d
+open door
+open cupboard
+examine cupboard
+get jemmy
+jemmy door
+drop jemmy
+n
+read sign
+pull lever
+s
+in
+push g
+out
+s
+examine shelf
+get bandage
+bandage head
+get bloody
+drop paper
+examine counter
+get pills
+n
+n
+# key press
+
+throw bloody
+s
+# key press
+
+in
+push b
+out
+n
+# key press
+
+n
+pull lever
+s
+in
+push 3
+out
+get glass
+in
+push 2
+out
+s
+# key press
+
+s
+examine sink
+on tap
+fill glass
+eat pill
+drop glass
+n
+get shaver
+plug in
+switch on
+shave
+n
+# key press
+
+in
+push g
+out
+# note 3: the guard comes to the foyer; hide behind the bin
+hide
+n
+n
+get cassette
+play cassette
+insert batteries
+insert cassette
+play cassette
+rewind cassette
+play cassette
+# the solution's SD is S (the sporting goods department)
+s
+get rod
+s
+in
+push b
+out
+examine display
+get soap
+s
+# key press
+
+in
+push 5
+out
+get towel
+in
+push 6
+out
+fish key
+get small
+drop rod
+n
+n
+examine soap
+unwrap soap
+wash
+drop soap
+drop towel
+s
+e
+look behind
+get coat
+examine coat
+examine pocket
+get form
+examine form
+w
+s
+in
+push 1
+out
+drop form
+in
+# the solution's PUSH 6: jewellery & cosmetics is on the ground floor
+push g
+out
+get makeup
+in
+push b
+out
+examine rack
+get narrow
+unlock door
+drop narrow
+s
+get trousers
+get shirt
+wear shirt
+n
+n
+# key press
+
+in
+push 1
+out
+examine shoes
+wear shoes
+n
+examine basket
+get scissors
+examine trousers
+cut label
+drop scissors
+wear trousers
+get label
+examine head
+get wig
+wear wig
+open drawer
+drop small
+get moustache
+s
+in
+push g
+out
+throw label
+in
+push 4
+out
+examine furniture
+examine dressing
+look mirror
+examine wardrobe
+examine carpets
+move wardrobe
+open door
+u
+examine roof
+get coin
+d
+in
+# the solution's PUSH 6: the photographic department is on the ground floor
+push g
+out
+n
+n
+n
+w
+examine booth
+insert coin
+get photo
+wear moustache
+wear makeup
+# the solution has E, S, E, S; back to the foyer
+e
+s
+s
+s
+in
+push 2
+out
+look under
+get tie
+wear tie
+examine dummy
+get hat
+wear hat
+get jacket
+wear jacket
+s
+# key press
+
+in
+push 3
+out
+examine desk
+get pen
+in
+push 6
+out
+n
+examine table
+get knife
+examine knife
+s
+in
+push 1
+out
+examine computer
+examine scanner
+read sign
+get form
+complete form
+place form
+on computer
+place form
+get card
+examine card
+n
+sign card
+drop pen
+get bottle
+open bottle
+cut bottle
+drop knife
+stick photo
+drop glue
+s
+in
+push g
+out
+n
+# key press
+
+# the solution's PUSH 4: the garden centre is north of the kitchenware department (3rd floor)
+in
+push 3
+out
+n
+get spade
+s
+in
+push 2
+out
+s
+# key press
+
+in
+push 1
+out
+s
+use spade
+drop spade
+examine ticket
+n
+in
+push g
+out
+n
+# key press
+
+examine door
+insert card
+w
+# key press: after the win
+

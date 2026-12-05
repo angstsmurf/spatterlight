@@ -1,0 +1,190 @@
+# Yukon (David R. Moffatt)
+# From CASA solution 15198 (games/solutions/casa/605_Yukon/Solution_15198_Yukon.txt), walkthrough by Dorothy Millard (C64 version).
+get rifle
+land
+get out
+east
+east
+get boots
+wear boots
+get jacket
+wear jacket
+read paper
+west
+north
+west
+west
+north
+lift rock
+get keys
+south
+east
+east
+south
+south
+get shovel
+east
+get can
+east
+read cross
+dig
+west
+west
+west
+get gold
+west
+get lantern
+fill lantern
+drop can
+north
+shoot bear
+# the bear needs a second shot
+shoot bear
+drop rifle
+west
+get pan
+east
+south
+east
+pan gold
+drop pan
+west
+north
+west
+read sign
+north
+get matches
+south
+west
+open grating
+unlock grating
+drop keys
+open grating
+light lamp
+drop matches
+down
+down
+east
+down
+get gear
+up
+west
+south
+east
+dig
+drop shovel
+west
+north
+up
+up
+get harness
+get keys
+east
+north
+get ladder
+south
+east
+south
+east
+east
+south
+south
+drop ladder
+north
+north
+north
+north
+drop harness
+east
+east
+up
+get crowbar
+east
+north
+get trap
+south
+south
+unlock door
+drop keys
+open door
+south
+get furs
+get deed
+north
+north
+west
+down
+west
+west
+south
+south
+south
+south
+up
+drop trap
+trap wolverine
+get meat
+down
+north
+north
+drop meat
+north
+east
+pry floorboard
+get box
+open box
+drop crowbar
+west
+north
+drop gold
+south
+south
+west
+west
+north
+west
+west
+down
+down
+south
+east
+get shovel
+dig silver
+inventory
+west
+drop shovel
+north
+up
+up
+drop lantern
+east
+east
+south
+east
+east
+get meat
+north
+north
+west
+drop meat
+look
+get dogs
+east
+look
+get gold
+read sign
+ride sled
+mush
+west
+trade furs
+inventory
+east
+north
+north
+get off
+east
+deposit gold
+deposit silver
+deposit deed
+deposit statue
+deposit money

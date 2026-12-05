@@ -1,0 +1,150 @@
+[
+ {
+  "id": 535,
+  "slug": "temporal",
+  "title": "Temporal",
+  "alts": [
+   "Temporal"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5071_Temporal/Solution_8776_Temporal_David_R_Moffatt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TEMPORAL_11098_01/TEMPORAL.T64"
+  ]
+ },
+ {
+  "id": 91,
+  "slug": "colour_of_magic",
+  "title": "The Colour of Magic",
+  "alts": [
+   "Colour of Magic (E), The - Side A",
+   "The Colour of Magic"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/92_Colour_of_Magic_The/Solution_126_Colour_of_Magic.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/COLOUROF_01583_01/COLOUROF.T64",
+   "cpcquill/cdt_collection/Colour of Magic _E_, The - Side A/Colour of Magic (E), The - Side A.cdt",
+   "cpcquill/cdt_collection/Colour of Magic _E_, The - Side B/Colour of Magic (E), The - Side B.cdt",
+   "cpcquill/cpc_tapes/The_Colour_Of_Magic _UK_/The_Colour_Of_Magic__ENGLISH__Side_B.cdt",
+   "cpcquill/tosec_dsk/Colour of Magic, The _1986__Piranha_/Colour of Magic, The (1986)(Piranha).dsk",
+   "zx/The Colour of Magic Disk 1.z80",
+   "zx/The Colour of Magic Disk 3.z80",
+   "zx/The Colour of Magic Disk 4.z80",
+   "zx/The Colour of Magig Disk 2.z80"
+  ]
+ },
+ {
+  "id": 246,
+  "slug": "hammer_of_grimmold",
+  "title": "The Hammer of Grimmold",
+  "alts": [
+   "The Hammer of Grimmold"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_11140_Hammer_of_Grimmold.txt",
+   "games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_336_Hammer_of_Grimmold.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/HAMMEROG_11341_01/HAMMEROG.T64",
+   "river/HAMMERG2.Z80",
+   "river/The Hammer Of Grimmold.tzx"
+  ]
+ },
+ {
+  "id": 549,
+  "slug": "time_thief",
+  "title": "Time Thief",
+  "alts": [
+   "Time Thief"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/546_Time_Thief/Solution_8273_Time_Thief_Don_Macleod.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TIMETHIE_07963_01/TIMETHIE.D64"
+  ]
+ },
+ {
+  "id": 583,
+  "slug": "west",
+  "title": "West",
+  "alts": [
+   "West"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/5072_West/Solution_8777_West_David_R_Moffatt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WEST2_10604_01/WEST2.T64"
+  ]
+ },
+ {
+  "id": 584,
+  "slug": "westbury_mystery",
+  "title": "Westbury Mystery",
+  "alts": [
+   "Westbury Mystery"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/584_Westbury_Mystery/Solution_6917_Westbury_Mystery_Dorothy_Millard.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Westbury/WESTBURY.D64",
+   "c64quill/gb64/WESTBURY_08549_01/WESTBURY.D64"
+  ]
+ },
+ {
+  "id": 589,
+  "slug": "witch_hunt",
+  "title": "Witch Hunt",
+  "alts": [
+   "Witch Hunt"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1085_Witch_Hunt/Solution_1471_Witch_Hunt.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WITCH_08633_01/WITCH.T64",
+   "river/Witch Hunt - Quilled Version.tzx",
+   "river/Witch Hunt.tzx"
+  ]
+ },
+ {
+  "id": 595,
+  "slug": "wolfman",
+  "title": "Wolfman",
+  "alts": [
+   "Wolfman"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/599_Wolfman/Solution_851_Wolfman.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/WOLFMAN_08677_01/WOLFMAN.D64",
+   "crl/WOLFMAN.TAP",
+   "crl/Wolfman - Alternate - Side 1.tzx",
+   "crl/Wolfman - Alternate - Side 2.tzx",
+   "crl/Wolfman - Side 1.tzx",
+   "crl/Wolfman - Side 2.tzx"
+  ]
+ }
+]

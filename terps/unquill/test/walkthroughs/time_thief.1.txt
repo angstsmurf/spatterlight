@@ -1,0 +1,278 @@
+# Time Thief (Don Macleod, Big Sky Software, 1988), C64
+# From CASA solution 8273, Time Thief walk through by Dorothy Millard (C64 version):
+# games/solutions/casa/546_Time_Thief/Solution_8273_Time_Thief_Don_Macleod.txt
+# PUT X, INTO Y and CONNECT X, TO Y are two inputs as in the solution (the game asks "into what").
+# Empty lines are key presses for the game's "More..." pauses.
+# Part 1, Shadows & Light. The game starts beside the pillar on the hilltop.
+# Ends with the stranger in the garden and "To be concluded in ... part two";
+# part 1 saves nothing: part 2 starts fresh in the main hall.
+
+up
+examine lichen
+wear brooch
+get feather
+read word
+get feather
+get feather
+
+
+
+down
+down
+down
+down
+# five D as in the solution: the heathery ride takes three turns
+down
+north
+examine cairn
+look
+get bush
+examine bush
+se
+south
+south
+south
+east
+se
+se
+sw
+nw
+east
+examine box
+open box
+get chocolate
+examine chocolate
+# solution: N, NW; the wild garden exit is W (the X-marked tree is on the path NW)
+west
+nw
+se
+se
+ne
+nw
+nw
+west
+open manhole
+examine manhole
+give chocolate
+north
+north
+north
+enter hut
+get chainsaw
+yes
+se
+ne
+nw
+nw
+west
+wear bush
+down
+# the tunnels are one room counting the right moves (flag 23): S, W, SE, W, E, NW, NE, SW, N
+# (solution: SW, SE, W, ...)
+south
+west
+se
+west
+east
+nw
+ne
+sw
+north
+up
+examine flagstone
+close hole
+examine cellar
+look
+get drill
+open hole
+put drill
+into hole
+down
+# back through the tunnels: S, NW, NW, E, N, N, E, E (solution has three N)
+south
+nw
+nw
+east
+north
+north
+east
+east
+wait
+wait
+throw drill
+up
+get drill
+east
+se
+se
+sw
+nw
+nw
+west
+west
+drill lock
+in
+examine chest
+look
+examine sulphur
+examine syringe
+examine shelves
+examine candle holders
+examine cobweb
+examine tools
+examine lamps
+examine battery
+examine tobacco tins
+examine chairs
+examine fish hooks
+get all
+east
+east
+examine grating
+pull ring
+drop all
+down
+west
+sing
+west
+east
+east
+north
+ne
+east
+east
+up
+get sledge hammer
+examine sledgehammer
+down
+west
+west
+sw
+south
+put coin
+into bush
+put bush
+on sledgehammer
+throw sledgehammer
+up
+get all
+sw
+south
+put bush
+onto doors
+drill lock
+east
+wait
+west
+in
+examine fork
+examine scythe
+examine clothes
+rip clothes
+get all
+east
+north
+examine border
+look
+examine post
+hit post
+look
+examine bureau
+unlock desk
+get all
+up
+ne
+put letter
+into grating
+make fuse
+put rags
+into grating
+drop all
+down
+get all
+north
+put letter
+under water
+open letter
+read letter
+examine brooch
+clean brooch
+examine brooch
+drop all
+south
+up
+get all
+east
+se
+se
+wave brooch
+ne
+nw
+nw
+west
+north
+# key press: the eagle dives into the brooch
+
+north
+north
+sw
+dig
+get pebble
+examine pebble
+get brain
+ne
+south
+south
+south
+east
+se
+se
+sw
+cut rhododendrons
+cut rhododendrons
+nw
+nw
+drop all
+up
+in
+examine powder
+examine spell sheet
+bite sheet
+out
+down
+get all
+west
+sw
+west
+examine garden
+examine birdbath
+examine ashes
+examine carrot
+put charcoal
+into birdbath
+put saltpetre
+into birdbath
+put sulphur
+into birdbath
+crush charcoal
+mix
+put gunpowder
+into syringe
+east
+ne
+east
+se
+east
+examine parasol
+examine skull
+put gunpowder
+into skull
+put fuse
+into gunpowder
+light fuse
+west
+wait
+east
+put brain
+into skull
+

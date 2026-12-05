@@ -1,0 +1,152 @@
+# Temporal (David R. Moffatt), C64
+# From CASA solution 8776, walkthrough by Dorothy Millard (C64 version):
+# games/solutions/casa/5071_Temporal/Solution_8776_Temporal_David_R_Moffatt.txt
+# key press for the title page
+ 
+north
+get rod
+east
+open door
+in
+east
+get knife
+examine knife
+get rutabagas
+examine rutabagas
+west
+out
+west
+south
+east
+east
+examine lizard
+east
+examine dragon
+feed dragon
+east
+read message
+get wings
+examine wings
+west
+# key press: a voice calls your name
+ 
+west
+west
+west
+talk skydiver
+help skydiver
+look
+get bottle
+examine bottle
+drop wings
+east
+north
+east
+in
+west
+speak man
+east
+north
+# key press: the eyes in the picture
+ 
+up
+up
+down
+west
+north
+get book
+examine book
+south
+south
+get gloves
+lay bed
+# key press: the bed rises
+ 
+open trapdoor
+unlock trapdoor
+down
+down
+down
+east
+# the solution's W, S, W, W: back out of the house to the cliff
+west
+south
+out
+west
+south
+west
+west
+unlock door
+drop key
+east
+get wings
+west
+west
+north
+read inscription
+north
+use transporter
+south
+west
+# key press: the dark corridor
+ 
+west
+climb wall
+wear gloves
+climb wall
+get stick
+examine stick
+down
+east
+north
+on transporter
+use transporter
+# key press: the transporter
+ 
+use transporter
+ 
+south
+east
+south
+read inscription
+examine phonograph
+play record
+north
+east
+# the road end is one more step east here; then the bridge collapses
+east
+# key press
+ 
+read graffiti
+snap fingers
+# key press: back at the road end
+ 
+east
+# key press: the bridge again
+ 
+east
+uncork bottle
+drop knife
+drink liquid
+drop bottle
+east
+east
+west
+up
+up
+east
+drop gloves
+get note
+read note
+drop note
+get glass
+drink glass
+wear wings
+fly
+# key press: landing
+ 
+drop wings
+up
+hit gong
+# key press, then the end
+ 

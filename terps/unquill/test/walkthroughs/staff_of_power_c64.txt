@@ -1,0 +1,347 @@
+# The Staff of Power (Sue Medley, Zenobi Software)
+# From CASA solution 1116 (games/solutions/casa/806_Staff_of_Power_The/Solution_1116_Staff_of_Power.txt), 2003-12-26.
+# Commodore 64 version: you carry only four things, so a few objects are dropped earlier or fetched later than in the solution;
+# its title has "Press any key" pages instead of the Spectrum silent key waits.
+
+
+
+
+
+
+inventory
+north
+listen
+north
+take rope
+north
+west
+west
+down
+west
+take shield
+east
+east
+east
+down
+south
+tie rope to tree
+climb rope
+take rope
+west
+examine boulder
+hit boulder
+take light
+east
+east
+north
+tie rope
+climb rope
+spell light
+# the solution goes north before the light; it is dark, so north comes after it
+north
+east
+examine cave
+jump
+north
+west
+north
+examine boat
+move seats
+take water
+raise mast
+north
+west
+dig
+take iron key
+east
+north
+climb rock
+south
+east
+spell water
+# east over the waterfall (the solution leaves it out)
+east
+unlock door
+south
+# the C64 version carries only four things: the iron key goes here, not in the bear room
+drop iron key
+move sack
+take ring
+examine ring
+wear ring
+take compass
+examine compass
+up
+north
+north
+north
+examine guardian
+examine giant
+north
+north
+east
+north
+take bucket
+take meat
+examine firewood
+take scroll
+examine scroll
+south
+west
+move tapestries
+north
+north
+east
+open cupboard
+feed bear
+open cupboard
+take clothes
+examine clothes
+wear clothes
+drop compass
+take bear
+west
+north
+fill bucket
+south
+south
+south
+south
+west
+north
+take armour
+south
+south
+south
+# the C64 version carries only four things: leave the armour here and fetch it after bribing the guard
+drop armour
+take torch
+north
+north
+east
+north
+west
+light torch
+empty bucket
+drop bucket
+look
+open trapdoor
+east
+south
+east
+open chest
+take jewels
+west
+west
+south
+bribe guard
+south
+take armour
+north
+north
+east
+east
+east
+examine wall
+drop bear
+take box
+open box
+west
+west
+west
+unlock door
+drop small key
+west
+take sword
+examine sword
+wear sword
+east
+east
+north
+west
+down
+east
+take pink
+west
+west
+west
+south
+remove clothes
+drop clothes
+wear armour
+west
+west
+west
+
+
+north
+enter fireplace
+up
+west
+examine weapons
+drink pink
+look
+take glass key
+drop bottle
+east
+down
+out
+west
+examine picture
+west
+south
+take plank
+north
+east
+move picture
+east
+north
+up
+make bridge
+down
+examine shelf
+take book
+examine book
+up
+north
+down
+remove armour
+drop armour
+unlock door
+north
+east
+take blue
+wear sword
+# the C64 version carries only four things: the glass key goes here, not by the haze
+drop glass key
+take cold
+west
+south
+south
+drink blue
+drop bottle
+south
+south
+east
+east
+examine body
+# the C64 version carries only four things: the large key is fetched after Reya is freed
+east
+examine alcove
+south
+take harp
+north
+west
+west
+west
+north
+north
+north
+north
+play harp
+drop harp
+take silver key
+south
+south
+unlock door
+drop silver
+east
+examine statue
+spell restore
+take heat
+west
+south
+south
+# fetch the large key from the body two rooms east
+east
+east
+take large key
+west
+west
+west
+south
+examine haze
+spell cold
+examine light
+spell heat
+unlock door
+drop large key
+south
+take shield
+examine shield
+move grille
+south
+east
+east
+east
+down
+east
+east
+east
+north
+north
+spell unlock
+north
+down
+north
+up
+west
+examine table
+open trapdoor
+examine picture
+take spike
+east
+examine statue
+pull staff
+north
+north
+jam door
+open chest
+take robe
+take hat
+wear robe
+wear hat
+open door
+north
+take plaque
+examine plaque
+south
+south
+south
+east
+examine hive
+take parchment
+read parchment
+west
+west
+down
+dip plaque
+jump east
+read plaque
+examine well
+spell create
+take box
+open box
+examine warhorn
+remove hat
+drop hat
+remove robe
+drop robe
+west
+up
+east
+drop plaque
+say zyx
+remove ring
+give ring
+blow warhorn
+attack monster
+north
+take staff
+attack zyx
+attack zyx
+reflect light
+take staff
+east
+examine mirror
+east

@@ -1,0 +1,171 @@
+[
+ {
+  "id": 529,
+  "slug": "sword_of_the_storm_the",
+  "title": "Sword of the Storm, The",
+  "alts": [
+   "Sword of the Storm, The"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/1064_Sword_Storm/Solution_1442_Swordstorm.txt",
+   "games/solutions/casa/1064_Sword_Storm/Solution_9316_Sword_of_the_Storm_Doug_Hyatt.txt"
+  ],
+  "other_refs": [
+   [
+    "solution",
+    "https://solutionarchive.com/game/id%2C1064/",
+    "GB64 22880 author Doug Hyatt (Vaximian); CASA 1064 'Sword Storm' is a C64 game by Doug Hyatt, uploaded as Vaximian. Solutions are files 1442 and 9316, plus a map. GB64 entry also has documentation"
+   ]
+  ],
+  "files": [
+   "c64quill/gb64/SWORDOTS_22880_01/SWORDOTS.D64"
+  ]
+ },
+ {
+  "id": 20,
+  "slug": "amulet",
+  "title": "The Amulet",
+  "alts": [
+   "The Amulet"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/906_Amulet_The/Solution_1240_Amulet.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64-other/AMULET_07953_02/AMULET.T64",
+   "zxdb/0010722 The Amulet/The Amulet.tzx",
+   "zxdb/0010722 The Amulet/the amulet.tap"
+  ]
+ },
+ {
+  "id": 46,
+  "slug": "big_sleaze",
+  "title": "The Big Sleaze",
+  "alts": [
+   "Big Sleaze (E), The - Side B",
+   "The Big Sleaze"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/44_Big_Sleaze_The/Solution_55_Big_Sleaze.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Fergus M/SLEAZE1.SNA",
+   "48K/Fergus M/SLEAZE2.SNA",
+   "48K/Fergus M/SLEAZE3.SNA",
+   "c64quill/gb64-other/BIGSLEAZ_00753_01/BIGSLEAZ.D64",
+   "cpcquill/cdt_collection/Big Sleaze _E_, The - Side B/Big Sleaze (E), The - Side B.cdt",
+   "cpcquill/cpc_tapes/The_Big_Sleaze _UK_/The_Big_Sleaze__ENGLISH__Side_A.cdt",
+   "cpcquill/tosec_dsk/Big Sleaze, The _1987__Piranha_/Big Sleaze, The (1987)(Piranha).dsk",
+   "zx/The Big Sleaze Disk 1.z80",
+   "zx/The Big Sleaze Disk 2.z80",
+   "zx/The Big Sleaze Disk 3.z80"
+  ]
+ },
+ {
+  "id": 120,
+  "slug": "dare",
+  "title": "The Dare",
+  "alts": [
+   "The Dare"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/124_Dare_The/Solution_7070_Dare.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Thedare/THEDARE.D64"
+  ]
+ },
+ {
+  "id": 225,
+  "slug": "gerbil_riot_of_67",
+  "title": "The Gerbil Riot of '67",
+  "alts": [
+   "The Gerbil Riot of '67"
+  ],
+  "plat": "C64,CPC,ZX",
+  "sols": [
+   "games/solutions/casa/222_Gerbil_Riot_of_67_The/Solution_300_Gerbil_Riot.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/GERBIL67_22885_01/GERBIL67.T64",
+   "cpcquill/cdt_collection/Gerbil Riot of '67 _E_, The/Gerbil Riot of '67 (E), The.cdt",
+   "guild/GERBILRI.Z80",
+   "guild/The Gerbil Riot Of '67.tzx"
+  ]
+ },
+ {
+  "id": 503,
+  "slug": "snow_queen",
+  "title": "The Snow Queen",
+  "alts": [
+   "The Snow Queen"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/1309_Snow_Queen_The/Solution_7230_Snow_Queen.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/GI Games/St Brides/SQUEEN1.SNA",
+   "48K/GI Games/St Brides/SQUEEN2.SNA",
+   "c64quill/gb64-other/SNOWQUEE_06980_01/SNOWQUEE.T64"
+  ]
+ },
+ {
+  "id": 519,
+  "slug": "staff_of_power",
+  "title": "The Staff of Power",
+  "alts": [
+   "The Staff of Power"
+  ],
+  "plat": "C64,ZX",
+  "sols": [
+   "games/solutions/casa/806_Staff_of_Power_The/Solution_1116_Staff_of_Power.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "48K/Sue M/STAFF.SNA",
+   "c64quill/gb64/STAFFOFP_10716_01/STAFFOFP.D64"
+  ]
+ },
+ {
+  "id": 565,
+  "slug": "trouble_at_bridgton",
+  "title": "Trouble at Bridgton",
+  "alts": [
+   "Trouble at Bridgton"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/559_Trouble_at_Bridgeton/Solution_793_Trouble_Bridgeton.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/Bridgton/BRIDGTON.D64"
+  ]
+ },
+ {
+  "id": 601,
+  "slug": "yukon",
+  "title": "Yukon",
+  "alts": [
+   "Yukon"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/605_Yukon/Solution_15198_Yukon.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/YUKON1_08830_01/YUKON1.T64"
+  ]
+ }
+]

@@ -1,0 +1,263 @@
+# The Key to Time (Lumpsoft)
+# From CASA solution 8240 (games/solutions/casa/2988_Key_to_Time_The/Solution_8240_Key_to_Time_Lumpsoft.txt), walkthrough by Dorothy Millard (C64 version)
+start
+get crystal
+go archway
+put crystal
+# key press: Press any key to continue
+
+get scanner
+help scanner
+look mirror
+go archway
+look screen
+examine console
+push button
+pull lever
+# key press: Press any key to continue
+
+# part 1
+go door
+east
+north
+get tin
+south
+east
+south
+get hacksaw
+open tin
+# key press: Press any key to continue
+
+drop hacksaw
+north
+east
+# key press: Press any key to continue
+
+use tin
+# key press: Press any key to continue
+
+get statue
+west
+west
+west
+go tardis
+push lever
+# key press: Press any key to continue
+
+go archway
+touch statue
+drop crystal
+go archway
+push button
+push button
+pull lever
+# key press: Press any key to continue
+
+# part 2
+go door
+north
+go tent
+get torch
+south
+west
+go crack
+light torch
+east
+east
+go stream
+dive
+get nugget
+up
+west
+south
+# key press: Press any key to continue
+
+use nugget
+get core
+south
+use machine
+# key press: Press any key to continue
+
+get skull
+north
+drop core
+north
+west
+go hole
+south
+go tardis
+push lever
+# key press: Press any key to continue
+
+go archway
+touch skull
+drop crystal
+go archway
+push button
+push button
+pull lever
+# key press: Press any key to continue
+
+# part 3
+go door
+read sign
+drop torch
+drop scanner
+# the solution's S S N N does not reach the Acolytes in this maze but N N W does
+north
+north
+west
+get robes
+wear robes
+up
+examine painting
+up
+get beef
+north
+shout
+# key press: Press any key to continue
+
+go exit
+east
+get scanner
+go tardis
+push lever
+# key press: Press any key to continue
+
+go archway
+touch beef
+drop crystal
+drop robes
+go archway
+push button
+push button
+pull lever
+# key press: Press any key to continue
+
+# part 4
+go door
+read sign
+go turnstile
+east
+go animal house
+east
+get wellington boots
+get rope
+west
+south
+west
+go aquarium
+wear boots
+go pond
+get coin
+south
+drop boots
+south
+go cafe
+drop coin
+# key press: Press any key to continue
+
+north
+east
+go animal house
+go cage
+drop bananas
+# key press: Press any key to continue
+
+get key
+south
+unlock door
+go door
+get meat
+south
+south
+# TIE ROPE asks "To what?" (the solution has TIE ROPE TO TREE)
+tie rope
+to tree
+go pit
+go hole
+# key press: Press any key to continue
+
+drop meat
+# key press: Press any key to continue
+
+get porridge
+west
+climb rope
+drop key
+climb tree
+go nest
+read sign
+wait
+# key press: Press any key to continue
+
+go tardis
+push lever
+# key press: Press any key to continue
+
+go archway
+touch porridge
+drop crystal
+go archway
+push button
+push button
+pull lever
+# key press: Press any key to continue
+
+# part 5
+go door
+# key press: Press any key to continue
+
+east
+go door
+south
+sit chair
+get cushion
+# key press: Press any key to continue
+
+get sash
+drop cushion
+stand up
+south
+go bed
+get pillow
+# key press: Press any key to continue
+
+get rod
+drop pillow
+stand up
+wear sash
+north
+north
+go door
+east
+east
+south
+look screen
+north
+north
+go cell
+get key
+say prydonian
+south
+go dais
+put rod
+# key press: Press any key to continue
+
+get rod
+go staircase
+unlock safe
+go safe
+get readout
+north
+up
+down
+west
+west
+west
+go tardis
+push lever
+# key press: Press any key to continue
+
+go archway
+touch readout

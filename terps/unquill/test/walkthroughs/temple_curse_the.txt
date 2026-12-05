@@ -1,0 +1,112 @@
+# The Temple Curse (C64, Real Software, Quill version of Artic's Inca Curse)
+# from CASA 272: Solution_376_Inca_Curse.txt (Zeljko Juric) and
+# Solution_8056_Inca_Curse.txt (Tom Hayes), both for Artic's original.
+# This version's map and puzzles differ (no boat, porthole to the lower
+# level, win by returning to the clearing with more than 50 points), so the
+# route was re-derived from the game's own database.
+# key press for the opening text
+
+remove leaves
+take stick
+s
+break latch
+# "up" alone is not accepted here
+climb steps
+take rock
+break lock
+open door
+go door
+drop rock
+e
+e
+e
+take key
+s
+w
+take chisel
+e
+d
+d
+take blue stone
+u
+w
+take rope
+e
+u
+n
+w
+w
+w
+d
+d
+w
+row west
+chisel ring
+take ring
+drop chisel
+u
+e
+e
+e
+e
+s
+d
+w
+d
+unlock panel
+go panel
+take red stone
+w
+go porthole
+w
+take eagle
+d
+take coins
+u
+e
+s
+take chandeliers
+s
+take brush
+s
+n
+s
+w
+w
+e
+take knives
+e
+d
+n
+s
+w
+n
+take statue
+d
+take bowl
+d
+take bar
+e
+take thumbscrew
+e
+d
+n
+s
+w
+e
+n
+n
+go porthole
+up rope
+e
+u
+e
+u
+n
+w
+w
+w
+n
+d
+n
+score

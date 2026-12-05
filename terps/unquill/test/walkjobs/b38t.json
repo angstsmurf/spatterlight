@@ -1,0 +1,18 @@
+[
+ {
+  "id": 549,
+  "slug": "time_thief",
+  "title": "Time Thief",
+  "alts": [
+   "Time Thief"
+  ],
+  "plat": "C64",
+  "sols": [
+   "games/solutions/casa/546_Time_Thief/Solution_8273_Time_Thief_Don_Macleod.txt"
+  ],
+  "other_refs": [],
+  "files": [
+   "c64quill/gb64/TIMETHIE_07963_01/TIMETHIE.D64"
+  ]
+ }
+]

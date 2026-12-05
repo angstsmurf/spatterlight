@@ -1,0 +1,338 @@
+# Trouble at Bridgton (Dorothy Millard, 1990)
+# From CASA solution 793 (games/solutions/casa/559_Trouble_at_Bridgeton/Solution_793_Trouble_Bridgeton.txt), by Jacob Gunness, August 2003.
+# two key presses for the title pages, then NO to instructions and NO to loading a saved game
+
+
+no
+no
+examine desk
+read files
+examine trousers
+examine wallet
+drop wallet
+south
+# key press: the response pauses for a key
+
+south
+south
+south
+south
+south
+# into the bicycle shop (the solution leaves the move out)
+west
+buy pump
+east
+east
+north
+examine chair
+east
+east
+south
+buy book
+read book
+south
+buy blanket
+west
+north
+buy radio
+west
+west
+north
+north
+north
+north
+west
+west
+west
+give toffee
+carry angela
+south
+north
+west
+south
+west
+north
+read book
+drop book
+smash case
+drop pump
+get medal
+give medal
+south
+east
+south
+wait
+wait
+# key press: the response pauses for a key
+
+west
+get leash
+put leash on marlin
+lead marlin
+on radio
+east
+# key press: the response pauses for a key
+
+north
+north
+north
+knock door
+in
+talk keeper
+out
+south
+east
+east
+east
+east
+north
+east
+talk police
+# three key presses: the policeman, the keeper and the pond each end with PRESS ANY KEY
+
+
+
+north
+east
+east
+east
+north
+west
+enter lift
+press button
+# key press: the response pauses for a key
+
+# wait on the roof for the radio's soothing music, so that Leila follows
+wait
+wait
+enter lift
+press button
+# key press: the response pauses for a key
+
+east
+south
+west
+west
+west
+south
+wrap emily in blanket
+north
+north
+examine flowers
+# the flower bed's only exit is south (the solution leaves the move out)
+south
+east
+east
+east
+north
+north
+east
+# five key presses: each patient brought home ends with PRESS ANY KEY
+
+
+
+
+
+drop radio
+west
+south
+# key press: the response pauses for a key
+
+south
+west
+examine seat
+examine folder
+east
+east
+south
+east
+talk cook
+west
+north
+west
+south
+south
+south
+south
+south
+west
+get biro
+east
+north
+north
+east
+buy bread
+# answer to "Who is it for?"
+for cook
+west
+north
+east
+get form
+fill form
+give form
+drop biro
+west
+west
+buy clothes
+east
+north
+east
+buy chocolates
+west
+north
+east
+south
+east
+give bread
+west
+north
+up
+unlock door
+drop key
+get voucher
+east
+down
+west
+south
+south
+south
+west
+buy hamburger
+east
+south
+east
+east
+east
+north
+buy camera
+south
+south
+west
+west
+take photo
+drop camera
+north
+west
+south
+south
+south
+south
+west
+north
+west
+talk alan
+show accounts
+east
+south
+east
+north
+west
+talk clerk
+give chocolates
+up
+north
+west
+give photo
+give clothes
+give hamburger
+east
+south
+down
+east
+north
+north
+north
+north
+north
+north
+north
+north
+north
+east
+# key press: the response pauses for a key
+
+# key press: the response pauses for a key
+
+west
+south
+# key press: the response pauses for a key
+
+east
+get handcuffs
+west
+south
+south
+south
+south
+south
+east
+east
+north
+buy fireworks
+south
+south
+buy spade
+north
+west
+west
+south
+south
+east
+ring bell
+buy beer
+west
+light fireworks
+east
+enter bar
+untie man
+west
+put handcuffs on george
+down
+touch wall
+down
+south
+up
+up
+# key press: the response pauses for a key
+
+dig
+east
+east
+talk jane
+west
+west
+down
+down
+north
+up
+up
+get beer
+give beer
+# key press: the response pauses for a key
+
+take hand
+west
+west
+north
+knock door
+south
+down
+down
+north
+up
+up
+west
+north
+north
+north
+north
+north
+north
+north
+north
+east
+# four key presses: three more patients home (HOORAY pages), then the congratulations pages
+
+
+
+

@@ -1,0 +1,248 @@
+# Who Done It? (Sameen Ullah)
+# From CASA solution 8778 (games/solutions/casa/5053_Who_Done_It/Solution_8778_Who_Done_It_Sameen_Ullah.txt), walkthrough by Dorothy Millard (C64 version)
+# key press: Press any key to continue
+# TALK TO is the verb here: TALK X alone only says OK
+
+examine desk
+get money
+open door
+west
+talk to lady
+east
+south
+west
+open cabinet
+# EXAMINE FILING sees nothing: EXAMINE FILE (the files in the cabinet) shows the file
+examine file
+get file
+examine file
+drop file
+east
+north
+west
+west
+read sign
+west
+west
+read sign
+west
+talk to man
+buy torch
+east
+east
+south
+west
+west
+talk to lady
+buy todays
+read newspaper
+drop newspaper
+east
+east
+south
+bond street
+south
+south
+examine corner
+talk to tramp
+examine tramp
+north
+ne
+south
+examine dead
+examine cuts
+get paper
+read paper
+drop paper
+examine bushes
+get glove
+examine glove
+examine blood
+north
+examine door
+ring bell
+east
+open door
+south
+examine boob
+give glove
+talk to smith
+smith alibi
+south
+examine bookcase
+north
+# Fred Jones comes in without a message after eleven turns of waiting here
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+fred alibi
+examine fred
+fred address
+north
+up
+north
+examine window
+examine desk
+examine note
+read note
+south
+east
+open cabinet
+examine cabinet
+examine blade
+examine sink
+examine blood
+west
+south
+lisa help
+examine bed
+ask alibi
+north
+down
+west
+sw
+north
+king street
+east
+# Linda arrives on the second turn
+wait
+wait
+east
+south
+linda alibi
+talk to linda
+north
+up
+east
+get wine
+examine wine
+examine table
+examine envelope
+read address
+west
+down
+west
+west
+cater road
+south
+ne
+examine bell
+unscrew bell
+sw
+south
+examine wall
+examine slab
+dial blue
+east
+torch on
+look
+east
+north
+talk to bob
+north
+up
+east
+get another
+examine another
+drop another
+west
+down
+south
+east
+east
+open dustbin
+examine dustbin
+get map
+examine map
+west
+west
+south
+west
+west
+torch off
+drop torch
+north
+north
+bond street
+south
+south
+give wine
+talk to tramp
+north
+ne
+east
+south
+give map
+drop map
+# one NORTH reaches the entrance hall (the solution has two)
+north
+west
+sw
+north
+victoria street
+north
+north
+east
+east
+east
+get handcuffs
+west
+west
+west
+# two SOUTHs to get into the taxi (the solution has one)
+south
+south
+lewis road
+east
+# Fred Jones goes west on the seventh turn
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+east
+examine carpet
+remove carpet
+down
+get unused
+up
+south
+watch tv
+north
+west
+west
+cater road
+south
+south
+get torch
+torch on
+east
+east
+north
+cuff bob
+carry bob
+south
+west
+west
+torch off
+drop torch
+north
+north
+bond street
+south
+ne
+east
+south
+drop bob
+say bob

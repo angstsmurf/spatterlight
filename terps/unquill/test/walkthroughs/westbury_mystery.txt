@@ -1,0 +1,556 @@
+# The Westbury Mystery (Dorothy Millard), C64
+# From CASA solution 6917, Westbury Mystery walk through by Dorothy Millard (C64 version):
+# games/solutions/casa/584_Westbury_Mystery/Solution_6917_Westbury_Mystery_Dorothy_Millard.txt
+# Blank lines are key presses for PUSH SPACE. Extra EAST/WEST pairs wait for the shadow
+# in the kitchen (or the footsteps by the back door) to go, and WAIT 10, SOUTH for the
+# headless body, as the solution's notes say. Other departures are commented.
+ 
+examine window
+examine puddle
+examine rats
+get knife
+examine knife
+examine wall
+scrape mortar
+remove bricks
+up
+drop knife
+south
+ 
+examine stains
+west
+south
+get container
+read label
+examine container
+north
+east
+down
+enter hole
+sprinkle powder
+north
+drop container
+up
+up
+south
+examine chest
+open chest
+examine torch
+north
+north
+down
+west
+north
+examine plant
+examine pot
+get torch
+south
+east
+down
+enter hole
+get bottle
+examine bottle
+drop bottle
+move rack
+south
+on torch
+down
+east
+examine brush
+get can
+examine can
+west
+up
+north
+off torch
+north
+up
+east
+west
+west
+west
+search weeds
+get tin
+north
+east
+west
+east
+west
+east
+west
+east
+east
+examine shed
+north
+unbolt door
+oil bolt
+drop can
+unbolt door
+north
+on torch
+examine rubbish
+get lever
+south
+drop lever
+north
+get net
+get skimmer
+get whistle
+get broom
+examine corner
+get keys
+examine roof
+remove panel
+ 
+off torch
+drop snips
+get rose
+west
+west
+south
+south
+drop skimmer
+drop net
+north
+drop whistle
+get machete
+north
+examine seat
+get slat
+get line
+cut line
+get line
+south
+east
+east
+drop machete
+up
+east
+ 
+north
+open door
+prop open
+north
+examine clothes
+get gown
+examine gown
+wear gown
+get cord
+drop gown
+make rope
+open trapdoor
+down
+on torch
+examine walls
+up
+off torch
+south
+south
+drop rope
+down
+drop keys
+south
+examine bookcase
+examine head
+north
+examine wallpaper
+rip wallpaper
+push panel
+examine safe
+9538
+examine safe
+read papers
+east
+east
+get rag
+east
+get rag
+east
+get rag
+west
+west
+west
+get rag
+east
+east
+get rag
+east
+west
+west
+get rag
+west
+east
+east
+east
+get rag
+west
+west
+west
+west
+get machete
+down
+enter hole
+south
+on torch
+down
+east
+off torch
+chop brush
+drop machete
+east
+down
+dig
+east
+up
+east
+examine plaque
+clean plaque
+drop rag
+north
+north
+north
+west
+talk lady
+give rose
+east
+north
+west
+jack westbury
+east
+south
+south
+south
+south
+west
+down
+west
+up
+west
+west
+on torch
+up
+north
+off torch
+examine stain
+get ruby
+examine ruby
+north
+up
+up
+drop ruby
+down
+get knife
+east
+west
+east
+west
+west
+examine stove
+open stove
+examine sink
+examine window
+examine table
+examine dresser
+get needle
+west
+south
+get net
+examine net
+repair net
+drop needle
+get skimmer
+skim pond
+catch goldfish
+examine goldfish
+cut goldfish
+drop knife
+drop net
+north
+get whistle
+east
+get match
+north
+west
+east
+west
+east
+west
+east
+east
+get lever
+west
+south
+east
+drop all
+north
+examine head
+examine desk
+south
+ 
+get book
+south
+wait 10
+south
+replace book
+north
+get keys
+get torch
+north
+open desk
+get brooch
+west
+on torch
+north
+north
+open door
+get effigy
+examine effigy
+get curtain
+south
+south
+east
+off torch
+cover head
+south
+drop keys
+drop effigy
+examine statue
+get match
+down
+enter hole
+south
+on torch
+west
+east
+down
+east
+off torch
+east
+down
+east
+up
+east
+north
+north
+north
+ 
+north
+north
+west
+buy hammer
+offer brooch
+east
+north
+west
+west
+north
+east
+light candles
+yes
+west
+open gate
+drop key
+read inscriptions
+west
+whisper mist
+west
+open coffin
+examine coffin
+down
+ 
+on torch
+south
+south
+east
+get curtain
+west
+north
+north
+east
+off torch
+east
+south
+east
+east
+south
+south
+south
+south
+ 
+south
+south
+west
+down
+west
+up
+west
+west
+on torch
+up
+north
+off torch
+north
+up
+south
+ 
+wait 10
+south
+ 
+wait 10
+south
+east
+cover head
+drop all
+east
+east
+ 
+examine pots
+west
+west
+get torch
+get hammer
+north
+up
+get rope
+east
+east
+down
+tie rope
+balcony
+climb rope
+get spade
+up
+west
+examine bed
+get mattress
+yes
+get fleas
+west
+down
+down
+enter hole
+south
+on torch
+down
+east
+off torch
+east
+down
+east
+up
+east
+north
+move rock
+drop mattress
+climb tree
+break branch
+ 
+get branch
+north
+north
+north
+north
+north
+west
+up
+# the ring is out of reach in the bell tower: HIT BELL shakes it down to the church
+hit bell
+down
+get sapphire
+east
+south
+south
+south
+south
+south
+south
+west
+down
+west
+up
+west
+west
+on torch
+up
+north
+off torch
+north
+up
+get whistle
+blow whistle
+i
+# too much to carry for the keys: leave the branch, and the sapphire for after the attic
+drop branch
+drop sapphire
+get keys
+up
+east
+east
+throw spade
+throw hammer
+throw torch
+throw whistle
+throw keys
+west
+west
+down
+get key
+up
+up
+ 
+open suitcase
+drop key
+lower ladder
+climb ladder
+ 
+down
+get lever
+get emerald
+wear emerald
+get sapphire
+wear sapphire
+up
+get ruby
+wear ruby
+climb ladder
+open window
+lever window
+out
+jump
+ 
+down
+south
+get hammer
+get spade
+get whistle
+north
+# the game spells it PAILING
+get pailing
+drop hammer
+dig
+wear diamond
+drop spade
+south
+get torch
+get keys
+south
+examine boat
+launch boat
+south
+# ROW E is not understood
+row east
+ 
+east
+open door
+drop keys
+east
+ 
+blow whistle
+north
+on torch
+north
+north
+north
+north
+north
+ 

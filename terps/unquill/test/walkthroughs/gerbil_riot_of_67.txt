@@ -1,0 +1,221 @@
+# The Gerbil Riot of '67 (Simon Avery), release 2
+# From CASA solution 300 (games/solutions/casa/222_Gerbil_Riot_of_67_The/Solution_300_Gerbil_Riot.txt), by Duncan Cross.
+# The optional (bracketed) actions are included.
+# key press: the loading screen (Spectrum .z80); an empty command elsewhere
+
+# key press: Press any key to continue
+
+examine body
+take syringe
+south
+east
+south
+watch film
+north
+north
+take picture
+examine picture
+south
+east
+east
+north
+take top
+open fridge
+get garlic
+north
+get blanket
+wear blanket
+south
+south
+west
+north
+examine johnson
+push wall
+north
+# GET ALL is not understood
+get key
+get ink
+south
+south
+west
+west
+west
+north
+examine oswald
+get bucket
+south
+west
+north
+get horn
+south
+south
+show picture
+# not in the solution: the C64 version has a lower carrying limit
+drop picture
+south
+get acid
+north
+north
+east
+south
+down
+throw bucket
+drop bucket
+down
+loin crates
+get zinc
+east
+eat garlic
+examine shadows
+get glands
+east
+east
+east
+pull rope
+examine plug
+read plug
+east
+examine mud
+east
+examine tree
+listen
+talk tree
+hug tree
+get acorn
+eat acorn
+west
+west
+# one more WEST than the solution: the grassy spot has no exit south
+west
+south
+blow horn
+drop horn
+south
+take leek
+examine leek
+drop leek
+north
+north
+# one more NORTH: the dog is whistled to the electric sheep, north of the garden
+north
+whistle
+south
+# the solution's SOUTH after WHISTLE is left out: the tunnel is west of the garden
+west
+west
+west
+up
+up
+north
+east
+north
+unlock cupboard
+drop key
+loin cupboard
+take copper
+make battery
+# TIE is not in the vocabulary; ATTACH is
+attach wire
+south
+west
+south
+down
+down
+east
+east
+east
+east
+get rope
+east
+east
+throw rope
+climb rope
+drink glands
+climb rope
+# key press
+
+in
+talk squirrel
+give battery
+out
+down
+west
+west
+west
+west
+west
+west
+up
+up
+north
+west
+north
+spill ink
+give tissue
+# FUDGE is not in the vocabulary; the fudge is the sweetie
+inject sweetie
+south
+east
+east
+east
+east
+south
+give sweetie
+take jacket
+wear jacket
+north
+west
+west
+west
+south
+down
+down
+east
+east
+east
+south
+south
+east
+give jacket
+east
+north
+get matches
+south
+west
+west
+north
+north
+north
+north
+burn bush
+east
+east
+north
+examine pit
+examine hub
+push button
+give top
+south
+south
+show tattoo
+east
+get wad
+west
+north
+west
+west
+south
+south
+west
+west
+west
+up
+up
+north
+east
+east
+east
+east
+east
+give wad
+east

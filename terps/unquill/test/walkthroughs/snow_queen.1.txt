@@ -1,0 +1,277 @@
+# The Snow Queen, part 1 (St. Bride's / Mosaic Publishing)
+# From CASA solution 7230 (games/solutions/casa/1309_Snow_Queen_The/Solution_7230_Snow_Queen.txt), walkthrough by Dorothy Millard (C64 version).
+# key press: Please turn the page
+
+# key press: Please turn the page
+
+examine clock
+examine flowers
+examine window
+u
+examine wardrobe
+examine washstand
+examine grandmother
+e
+look under bed
+get shoes
+wear shoes
+examine washstand
+wash
+get doll
+examine doll
+w
+kiss grandmother
+d
+n
+open cupboard
+s
+s
+d
+e
+n
+examine ground
+get purse
+s
+w
+s
+give purse
+inventory
+n
+e
+e
+buy bread
+with coin
+w
+s
+s
+s
+give doll
+s
+enter boat
+examine boat
+remove shoes
+throw shoes
+
+call for help
+# EXAMINE LADY is not understood here; eating the cherries moves the story on
+eat cherries
+
+n
+n
+examine clock
+examine bookshelf
+get book
+get bird book
+s
+s
+s
+s
+s
+sit on seat
+read bird book
+read book again
+yes
+n
+n
+n
+n
+n
+put bird book back
+get plant book
+s
+s
+s
+s
+s
+sit on seat
+read plant book
+read book again
+yes
+n
+n
+n
+n
+n
+put plant book back
+w
+examine desk
+read scroll
+look glass
+e
+u
+e
+sleep
+w
+d
+s
+s
+s
+s
+examine well
+# the solution: CLIMB DOWN; this release takes ENTER WELL
+enter well
+yes
+climb
+examine nest
+get opal
+examine opal
+n
+n
+call for help
+redescribe
+look flowers
+talk to snowdrops
+talk to buttercups
+e
+look flowers
+talk to narcissi
+talk to tiger lily
+n
+talk to daisies
+s
+w
+s
+s
+get water
+bathe eyes
+bathe eyes
+bathe eyes
+n
+n
+n
+n
+w
+# the old lady is at her desk on this visit, so look at her first and read the scroll on the next
+look lady
+e
+s
+n
+w
+read scroll
+e
+s
+# only one soldier is at the porch now; the key is found when both are there
+n
+s
+look soldiers
+look jacket
+look pocket
+look ground
+get key
+s
+e
+n
+unlock gate
+n
+
+n
+n
+n
+n
+n
+n
+n
+look tree
+get nutmeg
+examine nutmeg
+get pear
+examine pear
+talk to raven
+give opal
+
+get chain
+examine chain
+n
+n
+n
+examine statue
+w
+w
+examine bottle
+get cork
+e
+e
+n
+n
+at the golden crown
+s
+s
+e
+e
+e
+e
+ask for a room
+with nutmeg
+look window
+open wardrobe
+take coathanger
+take mothball
+wait
+s
+d
+e
+e
+pull ring
+look barrel
+turn spigot
+cork barrel
+pull ring
+d
+climb ramp
+look trapdoor
+hook catch
+with coathanger
+u
+w
+w
+n
+n
+give pear to soldier
+n
+w
+look wall
+climb ladder
+open cupboard
+get telescope
+look grounds
+# PUT ... BACK is not understood here; the telescope must not leave the post
+drop telescope
+d
+n
+n
+n
+look behind box
+# GET KEY takes the first object called KEY (the iron key, gone by now); WIND names the winding-key
+get wind
+# a clockwork soldier carries me back to the palace gates; the soldiers run down after five turns
+look
+look
+look
+look
+look
+n
+n
+n
+n
+e
+drop mothball
+w
+u
+show chain to raven
+w
+look
+look fountain
+w
+get chair
+e
+e
+drop chair
+climb chair
+get lamp
+n
+n
+# The solution's last command is VIGILUM VIGILORUM. It wins Part I (password
+# PRIMULA, "You have completed Part I", 50%), but the game then repeats the
+# ending forever (process table: PAUSE 0, DESC) and never reads input again,
+# so EOF cannot stop it. It is left out; the script ends in the sleeping hall.
+# vigilum vigilorum

@@ -1,0 +1,45 @@
+# Wolfman (CRL), part 3
+# Solution: CASA 851, Wolfman, Jacob Gunness (17/2-1991, v2)
+# Stops at the temple doorway: TIE CHAIN ACROSS DOORWAY (and TIE CHAIN,
+# HANG/FIX/ATTACH CHAIN ...) answers "I can't."; the chain is carried.
+# INSERT DIAMOND IN RECESS on the altar also answers "I can't.".
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+say nezmoor
+# key press
+
+north
+north
+east
+south
+east
+look around
+up
+look around
+get cloak
+search floor
+get diamond
+down
+west
+north
+west
+west
+north
+search floor
+get pouch
+south
+west
+south
+west
+get chain
+east
+south
+west
+south
+tie chain across doorway

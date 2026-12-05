@@ -1,0 +1,689 @@
+# Yellow Peril (Dorothy Millard)
+# From CASA solution 857 (games/solutions/casa/604_Yellow_Peril/Solution_857_Yellow_Peril.txt), by Doreen Bardon (Spectrum version under emulation)
+# key press: Press any key to continue
+
+east
+examine pebbles
+get button
+west
+climb cliff
+west
+west
+nw
+examine statue
+read plaque
+west
+west
+north
+examine tree
+untie rope
+get rope
+south
+east
+east
+north
+pick berries
+north
+examine path
+get ornate key
+nw
+north
+examine tree
+climb tree
+get branch
+north
+north
+nw
+examine cat
+stroke cat
+get gold key
+sit chair
+get bible
+read bible
+out
+ne
+examine pond
+examine gate
+unlock gate
+enter gate
+north
+examine tombstone
+north
+unlock gate
+enter gate
+examine vicar
+talk vicar
+give bible
+se
+examine wall
+climb wall
+get jemmy
+climb wall
+nw
+out
+west
+south
+examine shed
+jemmy door
+enter shed
+get ladder
+get machete
+out
+north
+enter grave
+get book
+read book
+drop ladder
+climb ladder
+get ladder
+drop jemmy
+east
+enter gate
+se
+climb wall
+east
+north
+north
+talk storekeeper
+give ornate key
+enter store
+get screwdriver
+get hammer
+get wirecutters
+get nails
+out
+south
+south
+examine fence
+cut fence
+drop wirecutters
+enter hole
+examine chook
+get egg
+west
+north
+north
+east
+east
+# key press: Press any key to continue
+
+examine scarecrow
+get suit
+examine suit
+wear suit
+west
+west
+south
+south
+enter hole
+examine house
+examine window
+enter window
+examine table
+get fuel
+lift rug
+get large key
+examine fire
+move bowl
+get wick
+out
+examine barn
+# UNLOCK BARN is not possible: UNLOCK DOOR
+unlock door
+enter barn
+get plank
+examine hay
+get spectacles
+wear spectacles
+out
+west
+west
+climb wall
+nw
+west
+south
+south
+south
+sw
+south
+south
+south
+se
+south
+south
+unscrew plaque
+drop screwdriver
+se
+east
+east
+east
+chop bushes
+north
+north
+up
+west
+west
+examine fountain
+drink water
+read book
+south
+examine bushes
+get flute
+south
+west
+drop machete
+west
+west
+south
+examine snake
+play flute
+in
+get rod
+south
+open door
+south
+examine garden
+get spade
+examine flowers
+pick flower
+in
+east
+examine bed
+get lamp
+examine lamp
+put wick
+fill lamp
+examine cupboard
+move cupboard
+get tie
+west
+out
+drop flute
+north
+east
+east
+north
+north
+nw
+north
+north
+north
+ne
+east
+up
+examine whatsit
+up
+up
+dig
+get maggot
+down
+down
+down
+west
+catch fish
+# key press: Press any key to continue
+
+# the catch is an old boot: leave it here
+sw
+south
+south
+south
+se
+south
+south
+# the solution has S S S here: the statue clearing is left by SE
+se
+east
+east
+east
+north
+north
+up
+west
+south
+dig
+get worm
+nw
+fill jug
+south
+south
+west
+north
+north
+nw
+north
+north
+north
+ne
+catch fish
+get fish
+drop rod
+east
+east
+east
+east
+east
+examine rat
+drop fish
+tie rope
+climb rope
+up
+west
+west
+south
+examine hole
+dig
+enter hole
+examine rabbit
+give egg
+# key press: Press any key to continue
+
+get glass
+read book
+turn page
+out
+east
+examine figure
+throw water
+se
+south
+enter waterfall
+examine raft
+repair raft
+drop all
+# key press: DROP ALL waits for a key before it shows the room
+
+# DROP ALL drops the worn suit and spectacles too: wear them again
+get tie
+get button
+get suit
+wear suit
+get spectacles
+wear spectacles
+enter raft
+# key press: Press any key to continue
+
+south
+sw
+# the building in the jungle maze: three more moves south
+south
+south
+south
+knock door
+# key press: Press any key to continue
+
+give tie
+# key press: Press any key to continue
+
+talk peril
+# key press: Press any key to continue
+
+# to the wharf (the solution has NE N N NE W)
+west
+north
+ne
+west
+stamp wharf
+get ruby
+east
+east
+enter arch
+# key press: Press any key to continue
+
+down
+enter curtain
+say amber
+# the dwarf is two moves north
+north
+north
+give button
+nw
+get matches
+# back to the raft
+out
+south
+south
+west
+up
+south
+west
+north
+enter raft
+# key press: Press any key to continue
+
+west
+north
+nw
+west
+nw
+west
+west
+enter gate
+north
+north
+enter gate
+enter church
+examine altar
+get cross
+down
+open coffin
+# HOLD CROSS UP
+hold cross
+look
+get lapis
+drop cross
+up
+west
+west
+south
+south
+south
+sw
+south
+south
+south
+se
+south
+south
+get emerald
+# back to the raft behind the waterfall
+north
+north
+nw
+north
+north
+north
+ne
+east
+east
+se
+east
+se
+south
+enter waterfall
+enter raft
+# key press: Press any key to continue
+
+south
+sw
+# to the building as before
+south
+south
+south
+knock door
+# key press: Press any key to continue
+
+give emerald
+give ruby
+give lapis
+out
+# back to the raft
+west
+north
+ne
+north
+enter raft
+# key press: Press any key to continue
+
+# the raft tips everything into the river when overloaded: take only the spade and flower now
+get spade
+get flower
+west
+north
+east
+examine bridge
+get jade
+west
+south
+enter waterfall
+enter raft
+# key press: Press any key to continue
+
+south
+sw
+south
+south
+south
+knock door
+# key press: Press any key to continue
+
+give jade
+out
+# fetch the lamp from the raft
+west
+north
+ne
+north
+enter raft
+# key press: Press any key to continue
+
+get lamp
+enter raft
+# key press: Press any key to continue
+
+south
+sw
+south
+south
+south
+# the dark tunnel is behind the mysterious door near the building
+east
+north
+east
+enter door
+# key press: Press any key to continue
+
+light lamp
+down
+down
+se
+say xoned
+sw
+sw
+nw
+wave daisy
+west
+get opal
+east
+ne
+move tub
+enter opening
+# the dynamite only shows after EXAMINE ROCK
+examine rock
+get dynamite
+se
+sw
+se
+east
+# key press: Press any key to continue
+
+get sapphire
+dig
+enter hole
+north
+nw
+up
+up
+out
+off lamp
+# back from the mysterious door to the building
+west
+south
+south
+knock door
+# key press: Press any key to continue
+
+give sapphire
+give opal
+out
+# back to the raft
+west
+north
+ne
+north
+enter raft
+# key press: Press any key to continue
+
+west
+north
+nw
+west
+north
+east
+east
+climb rope
+drop dynamite
+light dynamite
+up
+west
+west
+east
+east
+climb rope
+enter opening
+light lamp
+up
+north
+examine tower
+say zender
+# the garnet is at the top of the stairs
+up
+# key press: Press any key to continue
+
+get garnet
+jump
+# key press: Press any key to continue
+
+# SWIM already lands on the west bank: no W
+swim
+off lamp
+nw
+west
+west
+south
+south
+enter hole
+enter window
+out
+west
+west
+climb wall
+# the cemetery is northwest and then west
+nw
+west
+south
+south
+south
+east
+east
+east
+south
+east
+se
+south
+enter waterfall
+drop lamp
+drop matches
+drop spade
+enter raft
+# key press: Press any key to continue
+
+south
+sw
+south
+south
+south
+knock door
+# key press: Press any key to continue
+
+give garnet
+out
+west
+north
+ne
+north
+enter raft
+# key press: Press any key to continue
+
+get ladder
+west
+west
+drop ladder
+climb ladder
+get topaz
+up
+east
+enter waterfall
+get branch
+# the whatsit is up the slope from the mountain foot
+west
+north
+nw
+west
+nw
+west
+up
+push whatsit
+# key press: Press any key to continue
+
+get moonstone
+# key press: Press any key to continue
+
+# the watching trees are down then west southwest southeast and east
+down
+west
+sw
+se
+east
+examine trees
+hit tree
+get diamond
+drop branch
+# take the boot from the pond for the end
+north
+ne
+get boot
+east
+east
+se
+east
+se
+south
+enter waterfall
+enter raft
+# key press: Press any key to continue
+
+south
+sw
+south
+south
+south
+knock door
+# key press: Press any key to continue
+
+give topaz
+give diamond
+give moonstone
+# key press: Press any key to continue
+
+# he sends you out himself
+# back to the whatsit
+west
+north
+ne
+north
+enter raft
+# key press: Press any key to continue
+
+west
+north
+nw
+west
+nw
+west
+up
+throw boot
+up
+up
+up
+shout swiftly

@@ -1,0 +1,56 @@
+# The Colour of Magic (Delta 4 / Piranha), part 1 only
+# From CASA solution 126, "The Colour of Magic" typed by Vaxalon (1994):
+# games/solutions/casa/92_Colour_of_Magic_The/Solution_126_Colour_of_Magic.txt
+# The solution is prose; this script reaches the Plaza of the Broken Moons,
+# where the solution's "wait, press lever" produces nothing (no lever found).
+# key presses: loading screen, title, movement note
+ 
+ 
+ 
+# "stand up" is not understood; STAND is
+stand
+wait
+translate
+yes
+# "talk to Broadman, ask him to show Twoflower to his room":
+# ASK BROADMAN prints nothing, SAY SHOW then works
+ask broadman
+say show
+widdershins
+get milk
+turnwise
+# Twoflower's room: behind the bar, up, widdershins
+rimward
+up
+widdershins
+turnwise
+down
+hubward
+# the fight
+wait
+wait
+up
+out
+rimward
+turnwise
+turnwise
+# the docks: say yes to Cripple Wa at once
+rimward
+yes
+hubward
+widdershins
+widdershins
+rimward
+rimward
+# "give the milk to the cat": GIVE is not possible, DROP works
+drop milk
+hubward
+widdershins
+yes
+turnwise
+rimward
+widdershins
+hubward
+# Plaza of the Broken Moons
+wait
+press lever

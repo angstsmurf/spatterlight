@@ -1,0 +1,179 @@
+# Total Reality Delusion (Simon Avery), from CASA 1379
+# Solution_6927_Total_Reality_Delusion_Simon_Avery.txt (walkthrough by Dorothy Millard, C64 version).
+# key press for the title page
+
+examine wood
+n
+n
+examine trees
+dance
+get starling
+examine starling
+examine blaster
+unplug blaster
+get tape
+examine tape
+s
+s
+e
+dig
+plant tape
+fill hole
+get saw
+examine saw
+start saw
+examine scarecrow
+get trousers
+examine trousers
+wear trousers
+w
+s
+s
+examine well
+examine rope
+pull rope
+get bucket
+examine bucket
+n
+e
+in
+examine shed
+get woodlouse
+examine woodlouse
+talk woodlouse
+out
+w
+n
+w
+wear bucket
+start saw
+drop saw
+drop trousers
+drop bucket
+w
+examine globe
+n
+n
+examine door
+eat door
+n
+w
+examine door
+drop woodlouse
+e
+n
+examine tree
+pick money
+inventory
+pick money
+inventory
+s
+s
+s
+s
+get beer
+examine beer
+drink beer
+n
+n
+n
+w
+wait
+wait
+wait
+s
+examine woodlouse
+s
+give coin
+s
+n
+n
+w
+drink beer
+
+n
+n
+s
+s
+n
+w
+get thrower
+s
+examine squirrel
+give starling
+# the Spectrum vocabulary has FUR but not COAT
+examine fur
+n
+n
+pull lever
+
+e
+s
+s
+get bridge
+examine bridge
+n
+n
+e
+e
+n
+n
+drop bridge
+s
+s
+s
+s
+e
+e
+n
+e
+fill bottle
+w
+s
+w
+w
+n
+n
+n
+n
+wet bridge
+drop bottle
+e
+s
+buy sunglasses
+n
+e
+n
+w
+examine bed
+get blanket
+examine blanket
+e
+e
+examine unit
+open drawer
+get string
+examine string
+w
+s
+e
+e
+make parachute
+wear parachute
+jump
+
+examine face
+e
+s
+wear fur
+s
+s
+examine snowman
+s
+use flame
+s
+wear sunglasses
+s
+s
+examine portal
+go portal

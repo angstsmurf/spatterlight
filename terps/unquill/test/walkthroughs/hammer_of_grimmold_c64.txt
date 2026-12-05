@@ -1,0 +1,40 @@
+# The Hammer of Grimmold (River Software), C64
+# From CASA solution 11140, "Hammer of Grimmold" solution (no author named):
+# games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_11140_Hammer_of_Grimmold.txt
+# The C64 release has the solution's giant, but its map and some words differ
+# (ROLL GIANT, leave the inn by EAST); this script stops across the river.
+# NE, NW, SE, SW: the game does not accept northeast etc.
+# key press: introduction
+ 
+east
+ne
+north
+in
+sit
+say grimmold
+# key press: the drunken traveller leaves
+ 
+stand up
+# OUT gets you killed by the hooded men; EAST escapes
+east
+north
+west
+examine giant
+roll giant
+get boots
+wear boots
+east
+south
+south
+east
+examine woodsman
+say grimmold
+west
+sw
+south
+se
+sw
+east
+# key press: the crossing
+ 
+score

@@ -1,0 +1,394 @@
+# The Staff of Power (Sue Medley, Zenobi Software)
+# From CASA solution 1116 (games/solutions/casa/806_Staff_of_Power_The/Solution_1116_Staff_of_Power.txt), 2003-12-26.
+# six key presses: the Spectrum title pages wait for a key without a prompt
+
+
+
+
+
+
+inventory
+north
+listen
+north
+take rope
+north
+west
+west
+down
+west
+take shield
+east
+east
+east
+down
+south
+tie rope to tree
+climb rope
+# key press: the response pauses for a key
+
+# key press: the rope falls (a pause waits for a key)
+take rope
+west
+examine boulder
+hit boulder
+take light
+east
+east
+north
+tie rope
+climb rope
+# key press: the response pauses for a key
+
+spell light
+# key press: the response pauses for a key
+
+# the solution goes north before the light; it is dark, so north comes after it
+north
+east
+examine cave
+jump
+north
+west
+north
+examine boat
+move seats
+take water
+raise mast
+north
+west
+dig
+take iron key
+east
+north
+climb rock
+south
+east
+spell water
+# key press: the response pauses for a key
+
+# east over the waterfall (the solution leaves it out)
+east
+# key press: the response pauses for a key
+
+unlock door
+south
+move sack
+take ring
+examine ring
+wear ring
+take compass
+examine compass
+up
+north
+north
+north
+examine guardian
+examine giant
+north
+# key press: the response pauses for a key
+
+north
+east
+north
+take bucket
+take meat
+examine firewood
+take scroll
+examine scroll
+south
+west
+move tapestries
+north
+north
+east
+drop iron key
+open cupboard
+feed bear
+# key press: the response pauses for a key
+
+open cupboard
+take clothes
+examine clothes
+wear clothes
+drop compass
+take bear
+west
+north
+fill bucket
+south
+south
+south
+south
+west
+north
+take armour
+south
+south
+south
+take torch
+north
+north
+east
+north
+west
+light torch
+empty bucket
+drop bucket
+look
+open trapdoor
+east
+south
+east
+open chest
+take jewels
+west
+west
+south
+bribe guard
+north
+east
+east
+east
+examine wall
+# key press: the response pauses for a key
+
+drop bear
+take box
+open box
+# key press: the response pauses for a key
+
+west
+west
+west
+unlock door
+# key press: the response pauses for a key
+
+drop small key
+west
+take sword
+examine sword
+wear sword
+east
+east
+north
+west
+down
+# key press: the response pauses for a key
+
+east
+take pink
+west
+west
+west
+south
+remove clothes
+drop clothes
+wear armour
+west
+west
+west
+# key press: the response pauses for a key
+
+# key press: the response pauses for a key
+
+north
+enter fireplace
+up
+west
+examine weapons
+drink pink
+look
+take glass key
+# key press: the response pauses for a key
+
+drop bottle
+east
+down
+out
+west
+examine picture
+west
+south
+take plank
+north
+east
+move picture
+east
+north
+up
+make bridge
+down
+examine shelf
+# key press: the response pauses for a key
+
+take book
+examine book
+up
+north
+# key press: the response pauses for a key
+
+down
+remove armour
+drop armour
+unlock door
+north
+east
+take blue
+wear sword
+take cold
+west
+south
+south
+drink blue
+drop glass key
+drop bottle
+south
+south
+east
+east
+examine body
+# key press: the response pauses for a key
+
+take large key
+east
+examine alcove
+south
+take harp
+north
+west
+west
+west
+north
+north
+north
+north
+play harp
+drop harp
+take silver key
+south
+south
+unlock door
+drop silver
+east
+examine statue
+spell restore
+# key press: the response pauses for a key
+
+# key press: the response pauses for a key
+
+take heat
+west
+south
+south
+west
+south
+examine haze
+spell cold
+examine light
+spell heat
+unlock door
+drop large key
+south
+take shield
+examine shield
+move grille
+south
+# key press: the response pauses for a key
+
+east
+east
+east
+down
+east
+east
+# key press: the response pauses for a key
+
+east
+# key press: the response pauses for a key
+
+north
+north
+spell unlock
+# key press: the response pauses for a key
+
+north
+down
+north
+up
+west
+examine table
+open trapdoor
+# key press: the response pauses for a key
+
+examine picture
+take spike
+east
+examine statue
+pull staff
+north
+north
+jam door
+# key press: the response pauses for a key
+
+open chest
+# key press: the response pauses for a key
+
+take robe
+take hat
+wear robe
+wear hat
+open door
+north
+take plaque
+examine plaque
+south
+south
+south
+east
+examine hive
+take parchment
+read parchment
+west
+west
+down
+dip plaque
+jump east
+read plaque
+examine well
+spell create
+# key press: the response pauses for a key
+
+take box
+open box
+# key press: the response pauses for a key
+
+examine warhorn
+remove hat
+drop hat
+remove robe
+drop robe
+west
+up
+east
+drop plaque
+say zyx
+# key press: the response pauses for a key
+
+remove ring
+give ring
+blow warhorn
+attack monster
+# key press: the response pauses for a key
+
+# key press: the response pauses for a key
+
+north
+take staff
+attack zyx
+attack zyx
+reflect light
+take staff
+east
+examine mirror
+east

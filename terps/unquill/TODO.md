@@ -298,10 +298,10 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1046 rows (1034 win, 12 partial; `make -C test
-walk`), counting batches b01–b34, and the games with no
+`test/walkthroughs.tsv` has 1153 rows (1080 win, 73 partial; `make -C test
+walk`), counting batches b01–b38, and the games with no
 published solution, worked out from their databases or RZX recordings. The
-games with a solution still left, **111**, each with its solution file on disk, are listed in
+games with a solution still left, **78**, each with its solution file on disk, are listed in
 `test/walkjobs/remaining.json`,
 one object per game:
 - `slug`, `title`, `plat`;
@@ -472,6 +472,24 @@ the session scratchpad on 2026-12-02. `test/games/` and
       space loses it after an object: "a Hank Wangford sweatshirt(worn)"
       (Spectrum, 24 times in `out/walk`). Check sysmess 10's bytes in a
       Spectrum database before changing it: the goldens would change.
+
+Merged b35–b38 on 2026-12-05, without eleven rows whose file is another
+game than the solution's: Castle (C64, W. Pooley's), Treasure Island
+(C64, a Stevenson adaptation), Twilight Zone (C64, an amateur game with no
+winning END), and Prisoner 4–11 (the C64 and Bradbury Prisoners, and six
+Father of Darkness files, whose solution is CASA 854). Still to finish:
+- [ ] The Big Sleaze (15 rows) and Wolfman (12 rows) stop where flags 25
+      and 26 were missing; `walkjobs/b37s.json` and `b38w.json` are their
+      batches.
+- [ ] Snow Queen part 2 has only its opening; its part 1 ending loops
+      without reading input, so the script stops before VIGILUM VIGILORUM.
+- [ ] Time Thief's wedge: two sentence objects inside a "You can see"
+      list in the church, lists with no commas ("a locked bureau matches
+      stuff": `has_colon`?), and "Score: 237 0/2370".
+- [ ] Suspects: Yukon's ghost message (line 28) has glyphs in place of
+      letters; Snow Queen part 2 asks for PRIMULA three times; Key to Time
+      Sentient tzx does not load; The Boggit's ending needs part 1 again
+      after part 3; Witch Hunt's HELP number prompt.
 
 Stopped on 2026-12-03 at the weekly limit:
 - [ ] The unfinished games of b27 and b28 are in `test/walkjobs/b27r.json`

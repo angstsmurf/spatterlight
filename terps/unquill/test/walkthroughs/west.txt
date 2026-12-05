@@ -1,0 +1,109 @@
+# West (David R. Moffatt), C64
+# From CASA solution 8777, West walk through by Dorothy Millard (C64 version):
+# games/solutions/casa/5072_West/Solution_8777_West_David_R_Moffatt.txt
+# Plays the main part and then ENDING 3 (rope Bart, rope Dick), the full ending.
+# Blank lines are key presses for "Press any key to continue".
+ 
+south
+east
+east
+get whisky
+west
+ 
+ 
+yes
+ 
+examine posters
+east
+ 
+east
+east
+up
+se
+search room
+get nickel
+# the solution says NE; the room door is to the northwest
+nw
+east
+ 
+north
+down
+ 
+south
+east
+east
+south
+use slot
+west
+play cards
+# the solution has N, N, W, W; one N reaches the saloon, the second is dropped
+north
+west
+west
+buy bridle
+talk owner
+west
+rope horse
+rope horse
+rope horse
+saddle horse
+ride horse
+south
+north
+north
+ 
+west
+west
+east
+north
+west
+rope bart
+east
+south
+east
+south
+dismount
+leave horse
+west
+east
+north
+north
+buy ticket
+north
+wait
+wait
+board train
+ 
+north
+north
+ 
+west
+north
+examine posters
+south
+west
+south
+buy revolver
+north
+west
+south
+buy licorice
+north
+east
+north
+south
+east
+south
+south
+up
+sw
+ 
+west
+east
+down
+north
+north
+west
+west
+north
+rope dick

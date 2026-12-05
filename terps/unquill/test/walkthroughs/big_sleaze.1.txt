@@ -1,0 +1,38 @@
+# The Big Sleaze, part 1 (Piranha / Delta 4, Fergus McNeill)
+# From CASA solution 55 (games/solutions/casa/44_Big_Sleaze_The/Solution_55_Big_Sleaze.txt, typed by Vaxalon 1994).
+# STOPS AT THE CAR: the runner's parser keeps the second and third nouns of a command in flags 25
+# and 26 (Spectrum runner code at 0x6383: LD (5B19),A / LD (5B1A),A), and the game tests them:
+# "get in car" is GET IN with flag 25 = CAR, "drive to astoria boulevard" is DRIVE ASTO with
+# flag 25 = BOUL. UnQuill leaves flags 25/26 alone, so the car cannot be entered.
+examine desk
+get flashlight
+smoke lucky
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# key press: the woman's visit
+
+get cheque
+n
+get mac
+wear mac
+get note
+get photo
+get cheque
+read note
+decode note
+n
+d
+unlock door
+open door
+out
+s
+examine car
+# the solution: get into your car (flag 25 = CAR is never set, see above)
+get in car
+climb in car
+examine book

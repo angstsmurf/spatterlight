@@ -1,0 +1,344 @@
+# The Sword of the Storm (C64, Doug Hyatt)
+# From CASA solution 9316 (games/solutions/casa/1064_Sword_Storm/Solution_9316_Sword_of_the_Storm_Doug_Hyatt.txt),
+# walkthrough by Dorothy Millard; riddle answers checked against CASA 1442 (Terri Sheehan).
+read sign
+s
+s
+s
+# key press: the seer's message waits for a key
+
+n
+n
+n
+n
+e
+n
+in
+examine ceiling
+examine wall
+n
+examine table
+# key press
+
+e
+open cupboard
+# key press
+
+examine drawer
+push button
+# key press
+
+w
+s
+e
+examine bed
+w
+out
+s
+e
+e
+give silver
+# key press
+
+aran
+# key press
+
+examine clothing
+examine belt
+n
+w
+w
+n
+in
+e
+cut pillow
+# key press
+
+drop knife
+w
+out
+s
+w
+s
+s
+w
+w
+w
+w
+w
+s
+fill flask
+# key press
+
+n
+e
+e
+e
+e
+e
+s
+e
+e
+e
+s
+s
+n
+give water
+sevrin
+# key press
+
+w
+w
+w
+n
+n
+n
+n
+n
+n
+sw
+show id
+ne
+n
+w
+examine wall
+peel paint
+e
+s
+ne
+say flail
+sw
+n
+ne
+yes
+accuse dealer
+examine dealer
+examine table
+accuse dealer
+# key press
+
+s
+s
+s
+s
+s
+s
+w
+w
+hit lizard
+# key press
+
+use flail
+# key press
+
+examine lizard
+rip fang
+# key press
+
+inventory
+look
+look
+look
+# key press
+
+look
+n
+e
+n
+n
+n
+w
+w
+n
+w
+s
+kill lion
+use flail
+use fang
+n
+e
+s
+e
+e
+s
+s
+s
+s
+s
+# key press
+
+examine potion
+examine scroll
+n
+n
+w
+w
+w
+w
+w
+n
+w
+sw
+talk king
+give scroll
+# key press
+
+se
+se
+get boots
+nw
+e
+n
+w
+examine slaves
+use shatterer
+# key press
+
+e
+e
+e
+e
+e
+e
+n
+n
+w
+w
+examine woman
+talk woman
+give bread
+# key press
+
+say dail
+# key press
+
+e
+e
+n
+n
+e
+talk woman
+show brooch
+w
+s
+s
+s
+w
+w
+w
+notice something
+# key press
+
+e
+e
+e
+n
+n
+n
+n
+nw
+# the altar is west of the temple door (CASA 1442)
+w
+wear mask
+wear gloves
+wear boots
+pray
+# key press
+
+# key press
+
+e
+se
+s
+w
+give money
+# key press
+
+examine dogs
+give bone
+examine hay
+# key press
+
+e
+e
+s
+s
+s
+s
+e
+e
+e
+e
+examine boulder
+put stone
+# key press
+
+drink fountain
+# key press
+
+n
+calendar
+# key press
+
+e
+coun
+# key press
+
+ne
+peninsula
+# key press
+
+s
+# key press
+
+# key press
+
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+n
+w
+sw
+insert key
+# key press
+
+examine beam
+enter beam
+# key press
+
+# key press
+
+listen sound
+examine sod
+get sod
+examine sun
+heat sod
+put sod
+# key press
+
+examine box
+grip handle
+put box
+# keep looking until the tortures end
+
+# key press
+
+look
+look
+look
+look
+look
+look
+look
+look
+look
+# key press before the closing message
+# key press before the closing message
+

@@ -1,0 +1,213 @@
+# Werner's Quest (Jan Aberg), from CASA 691
+# Solution_971_Werners_Quest.rtf (walkthrough by Terri Sheehan, 2002-08-24).
+# C64 version: part 1 ("BLACK LADDER") of the four games on the disk; one key press fewer.
+n
+n
+w
+up
+examine nest
+get coin
+down
+s
+s
+s
+examine skeleton
+examine map
+get map
+s
+s
+examine door
+ring bell
+knock door
+go door
+read sign
+e
+get disguise
+wear disguise
+w
+press button
+down
+examine troll
+examine machine
+insert coin
+take ticket
+give ticket
+examine brochure
+examine sign
+examine sofa
+e
+examine desk
+get card
+w
+s
+e
+s
+e
+e
+look under
+get coin
+w
+buy drink
+w
+n
+e
+insert card
+n
+wait
+give drink
+s
+# key press after leaving the bakery
+
+w
+s
+e
+e
+e
+w
+w
+w
+n
+w
+w
+duck
+duck
+e
+e
+s
+e
+e
+e
+n
+get telephone
+s
+w
+w
+w
+n
+w
+n
+w
+s
+w
+e
+n
+get statuette
+examine statuette
+s
+call 0832
+drop telephone
+drop card
+drop brochure
+s
+s
+w
+down
+s
+w
+n
+s
+s
+n
+w
+w
+press button
+e
+e
+e
+s
+s
+e
+examine diploma
+examine magazine
+e
+w
+n
+w
+n
+e
+n
+w
+w
+s
+examine thing
+raise hand
+# one key press during the Thing-Fish's speech on the C64 (two on the Spectrum)
+
+# the midget blocks the west exit until the statuette is dropped; the solution then goes east
+w
+drop statuette
+# a harmless turn, so that the wizard's random spell does not carry you off in the mirror room
+look
+e
+e
+n
+get rods
+s
+e
+w
+w
+w
+w
+w
+s
+wait
+wait
+wait
+take rod
+examine rod
+s
+percy
+n
+n
+e
+e
+e
+e
+e
+guard moose
+# key press when Richard III rushes in
+
+look
+get ladder
+w
+w
+w
+w
+drop ladder
+w
+w
+n
+n
+e
+examine poster
+wave rod
+n
+w
+down
+w
+press pad
+get tea
+e
+up
+flip switch
+# two key presses during the Vogon interlude
+
+
+s
+s
+e
+e
+up
+dip pastry
+give pastry
+give tea
+down
+w
+w
+s
+e
+up
+miriam sing
+# key press after the flight from the farm
+
+n

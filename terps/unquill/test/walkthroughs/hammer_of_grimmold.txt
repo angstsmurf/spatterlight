@@ -1,0 +1,99 @@
+# The Hammer of Grimmold (River Software), Spectrum
+# From CASA solution 11140, "Hammer of Grimmold" Spectrum solution (no author named):
+# games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_11140_Hammer_of_Grimmold.txt
+# with CASA solution 336 (prose). Both Spectrum files are a release whose map
+# differs from solution 11140 (no giant; the boots are on a dead dwarf in the
+# forest maze; LOOK is not a command), so the route is re-mapped.
+# NE, NW, SE, SW: the game does not accept northeast etc.
+# key presses: loading screen (snapshot only; on the tape this blank line is
+# an empty command) and introduction
+ 
+ 
+east
+ne
+north
+west
+sit
+read message
+# examine the landlord before saying the name; leave by EAST at once
+examine landlord
+say grimmold
+stand up
+east
+north
+kick stones
+get flint
+# the forest maze: the dead dwarf has the boots
+west
+west
+west
+south
+east
+examine dwarf
+get boots
+wear boots
+east
+north
+east
+# to the river and across the stepping stones
+south
+south
+sw
+south
+south
+se
+sw
+east
+north
+east
+north
+# no lid in this release
+open coffin
+examine coffin
+get cross
+south
+west
+up
+nw
+look under hut
+get stone
+east
+get lamp
+examine lamp
+west
+nw
+east
+examine woodsman
+give stone
+yes
+west
+north
+# BREAK DOOR is not understood; SMASH DOOR until it gives
+smash door
+smash door
+smash door
+# key press: the door falls
+ 
+west
+light lamp
+drop flint
+examine landlord
+get keys
+move landlord
+unlock trapdoor
+examine floor
+down
+unlock chest
+drop keys
+open chest
+examine chest
+get sunstone
+examine sunstone
+wear sunstone
+up
+# five things at most (worn ones count): leave the axe for the hood
+drop axe
+get hood
+east
+i
+score

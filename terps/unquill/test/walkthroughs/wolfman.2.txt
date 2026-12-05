@@ -1,0 +1,16 @@
+# Wolfman (CRL), part 2
+# Solution: CASA 851, Wolfman, Jacob Gunness (17/2-1991, v2)
+# Stops at the questions: SAY HELLO and SAY WHO ARE YOU are answered, but
+# every other question (SAY WHERE DO YOU LIVE ..., also SAY WHERE, SAY HOME,
+# WHERE DO YOU LIVE) gets "I say that but there is no response.." and
+# SAY FOLLOW ME "No I cannot say that yet".
+# key press
+
+# key press
+
+north
+say hello
+say who are you
+say where do you live
+say where are you going
+say are you hungry

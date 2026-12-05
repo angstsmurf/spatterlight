@@ -1,0 +1,203 @@
+# Time Thief (Don Macleod, Big Sky Software, 1988), C64
+# From CASA solution 8273, Time Thief walk through by Dorothy Millard (C64 version):
+# games/solutions/casa/546_Time_Thief/Solution_8273_Time_Thief_Don_Macleod.txt
+# PUT X, INTO Y and CONNECT X, TO Y are two inputs as in the solution (the game asks "into what").
+# Empty lines are key presses for the game's "More..." pauses.
+# Part 2, Ironhand (starts on its own in the main hall, no save needed).
+east
+get disc
+examine disc
+north
+east
+get cable
+west
+south
+west
+west
+north
+east
+east
+say hello
+say phaleg
+say fyrian
+open disc
+west
+west
+south
+east
+up
+north
+west
+wear helmet
+examine helmet
+examine visor
+think on
+examine visor
+think off
+east
+north
+east
+get pliers
+west
+south
+east
+move bed
+look
+examine letter
+kiss letter
+read letter
+look
+connect cable
+to rod
+west
+south
+east
+pull bookcase
+get manuscript
+examine manuscript
+bite green
+nominate spices
+rub hand
+eat gallein
+get all
+inventory
+west
+north
+west
+connect cable
+to portal
+think on
+wait
+wait
+eat zaffer
+bite blue
+nominate machine
+rub arm
+move machine
+think 2790
+touch machine
+think pell
+think 9163
+think perdura
+get all
+enter car
+examine man
+get canteen
+think return
+east
+down
+west
+west
+fill canteen
+east
+east
+up
+west
+think 9163
+think perdura
+enter car
+eat solferino
+# solution: BITE PERPLE
+bite purple
+nominate card
+rub eye
+get card
+examine card
+give water
+give card
+give helmet
+think return
+east
+down
+west
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+insert card
+
+east
+up
+west
+north
+down
+south
+east
+east
+north
+examine screen
+
+wait
+wait
+wait
+insert card
+
+insert card
+
+north
+east
+east
+east
+south
+east
+get portatrans
+examine portatrans
+enter ea31
+west
+south
+press button
+insert card
+examine screen
+touch d
+press button
+north
+north
+west
+north
+north
+east
+south
+touch b
+
+north
+east
+north
+nw
+sw
+west
+south
+south
+east
+west
+north
+north
+west
+south
+south
+help
+eat helianthin
+bite orange
+nominate chains
+rub mouth
+inject jocasta
+wait
+wait
+wait
+wait
+wait
+eat auramine
+wait
+bite yellow
+nominate slime
+rub nose
+
+
+
+
+score

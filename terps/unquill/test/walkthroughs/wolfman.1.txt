@@ -1,0 +1,93 @@
+# Wolfman (CRL), part 1
+# Solution: CASA 851, Wolfman, Jacob Gunness (17/2-1991, v2)
+# Stops at the glade: the white bloom turns "pale blue", but the solution's
+# SMELL BLUE BLOOM answers "I cannot.." and SMELL BLOOM "Please be more
+# specific..." (also SMELL FLOWER, EAT BLOOM; waiting or another loop
+# does not help). Part 1's GIVE BOOK ending is not reached.
+# key press
+
+search room
+examine chest
+open drawer
+get tunic
+remove doublet
+burn doublet
+wear tunic
+look mirror
+wash face
+examine hands
+wash hands
+east
+# key press
+
+north
+west
+examine shop
+examine lid
+get key
+east
+south
+south
+east
+examine chapel
+move board
+examine floor
+# key press
+
+open trapdoor
+down
+# key press
+
+examine crypt
+examine case
+insert key
+push key
+remove key
+get book
+read book
+open book
+read book
+up
+west
+north
+north
+# key press
+
+look
+wait
+wait
+wait
+wait
+wait
+wait
+close eyes
+# key press
+
+# key press
+
+north
+north
+east
+south
+get flask
+east
+south
+south
+south
+fill flask
+north
+north
+north
+north
+east
+south
+south
+water weed
+west
+north
+north
+north
+east
+south
+south
+smell blue bloom

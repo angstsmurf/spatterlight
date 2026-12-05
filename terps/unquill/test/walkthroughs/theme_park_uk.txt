@@ -1,0 +1,489 @@
+# Theme Park U.K. (River Software, Jack Lockerby), from CASA 3520
+# Solution_6937_Theme_Park_UK_Jack_Lockerby.txt (walkthrough by Dorothy Millard, C64 version).
+# Empty lines are key presses.
+# three key presses for the introduction pages
+
+
+
+inventory
+examine token
+examine slot
+enter
+
+n
+w
+w
+examine tree
+climb tree
+shake tree
+shake tree
+get banana
+n
+n
+ne
+e
+n
+enter
+
+n
+drop banana
+u
+wait
+jump
+
+s
+s
+s
+u
+u
+examine fork
+get carrion
+examine carrion
+d
+d
+s
+leave
+
+look
+s
+w
+sw
+n
+enter
+
+n
+nw
+wait
+w
+examine straw
+get bow
+e
+e
+e
+e
+examine straw
+get arrow
+w
+nw
+n
+examine straw
+get axe
+s
+se
+sw
+s
+leave
+
+s
+e
+e
+e
+e
+throw carrion into cave
+
+w
+w
+w
+sw
+w
+enter
+
+w
+examine bank
+examine reeds
+get hammer
+e
+leave
+
+e
+ne
+n
+e
+n
+enter
+
+drop bow
+n
+u
+u
+chop branch
+drop axe
+get branch
+d
+d
+s
+leave
+
+s
+e
+se
+e
+hit spider with branch
+
+examine spider
+dip arrow in sac
+move skeleton
+get backpack
+examine backpack
+u
+n
+n
+u
+get horn
+examine horn
+put horn in backpack
+e
+enter
+
+e
+e
+# a key press after the walk along the long road
+
+hit masonry with hammer
+drop hammer
+move masonry
+examine trapdoor
+get knife
+drop branch
+w
+# a key press after the walk along the long road
+
+w
+leave
+
+w
+d
+s
+s
+d
+w
+nw
+w
+n
+enter
+
+get bow
+n
+n
+n
+n
+n
+fire arrow at gorilla
+
+n
+skin gorilla
+
+get hide
+drop bow
+e
+examine vines
+cut vine
+get vine
+wait
+w
+s
+s
+s
+s
+s
+s
+leave
+
+s
+drop hide
+w
+sw
+drop vine
+s
+w
+enter
+
+w
+cut reed
+drop knife
+drop token
+get reed
+wear backpack
+enter
+put reed in mouth
+nw
+d
+get rock
+put rock in backpack
+u
+se
+leave
+get token
+remove reed
+drop reed
+e
+leave
+
+e
+n
+get vine
+n
+enter
+
+n
+nw
+w
+examine hut
+get torch
+examine torch
+e
+e
+light torch
+w
+se
+s
+leave
+
+s
+ne
+e
+n
+enter
+
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+# EXAMINE VOLCANO (not DOOR) shows the stone door
+examine volcano
+get horn
+blow horn
+
+
+put horn in backpack
+enter
+u
+u
+u
+put token in backpack
+get tusk
+examine tusk
+put tusk in backpack
+u
+u
+put torch in backpack
+wait
+wait
+jump
+
+get spade
+put spade in backpack
+w
+w
+w
+nw
+n
+# the token must be carried when stepping up to the entrance, or the ENTER sign is missing
+get token
+n
+enter
+
+n
+ne
+nw
+ne
+drop token
+put vine around neck
+d
+d
+d
+d
+get vine
+tie vine
+d
+
+get spade
+dig
+get blowpipe
+examine blowpipe
+put blowpipe in backpack
+put spade in backpack
+u
+
+u
+u
+u
+u
+get token
+sw
+s
+get torch
+light torch
+e
+sw
+s
+leave
+
+s
+ne
+e
+get hide
+s
+e
+e
+e
+u
+n
+n
+u
+e
+enter
+
+e
+e
+# a key press after the walk along the long road
+
+get branch
+put branch in ring
+get rock
+put rock under branch
+
+# PUSH BRANCH is not understood once the branch is in the ring; PUSH DOWN works
+push down
+
+get rock
+put rock in backpack
+d
+n
+e
+w
+examine goblin
+wear hide
+examine door
+s
+u
+w
+# a key press after the walk along the long road
+
+w
+leave
+
+w
+d
+s
+s
+d
+w
+w
+w
+w
+sw
+w
+enter
+
+drop token
+w
+drop torch
+remove hide
+drop hide
+get reed
+enter
+put reed in mouth
+ne
+nw
+d
+get spade
+dig
+examine chest
+get rock
+hit padlock with rock
+examine chest
+get fiddle
+examine fiddle
+put spade in backpack
+put fiddle in backpack
+u
+se
+sw
+leave
+remove reed
+drop reed
+get torch
+e
+get token
+leave
+
+# on the C64 the dropped torch stays out: relight it at the village fire (as in the OVL solution)
+e
+n
+n
+enter
+
+n
+nw
+e
+light torch
+w
+se
+s
+leave
+
+s
+s
+e
+e
+e
+e
+n
+e
+u
+n
+n
+u
+e
+enter
+
+e
+e
+# a key press after the walk along the long road
+
+d
+n
+e
+w
+# EXAMINE DOOR (from the OVL solution) is needed for the lute to appear
+examine door
+get fiddle
+play fiddle
+# the open door is entered with ENTER, not N
+enter
+play fiddle
+get lute
+examine lute
+play lute
+play fiddle
+leave
+s
+u
+w
+# a key press after the walk along the long road
+
+w
+leave
+
+w
+d
+s
+s
+d
+w
+w
+w
+s
+s
+s
+put fiddle in backpack
+put lute in backpack
+leave
+

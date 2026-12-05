@@ -1,0 +1,133 @@
+# Witch Hunt (Jack Lockerby), Spectrum "Quilled Version" (River)
+# Solution: CASA 1471, Witch Hunt, Terri Sheehan (Zenobi reissue)
+# This release differs a lot from the solution's: the cellar steps lead to
+# sewers, LIFT MANHOLE (not OPEN) leads to a garden maze where the boots are
+# (north, se); the house rooms are entered with IN/OUT; no knife in the
+# chandelier (keys instead), the sack is a rucksack under the bed (WEAR it),
+# no sunglasses by the bush, no dial in the chimney (only the battery), the
+# hammer is among the barn's rusty tools, the horseshoe falls when you
+# EXAMINE DOOR. LOOK and HELP are not useful here (HELP asks for a number
+# that the prompt does not accept).
+# Stops after dropping the rope into the dry well: the spade/torch part was
+# not worked out (the dresser passage closes after MOVE DRESSER twice).
+ 
+ 
+ 
+examine bottle
+take bottle
+turn bottle
+examine ring
+pull ring
+ 
+down
+west
+south
+west
+up
+lift manhole
+up
+north
+se
+take boots
+south
+west
+down
+down
+east
+north
+east
+up
+remove shoes
+wear boots
+drop shoes
+up
+push button
+search chandelier
+push button
+south
+in
+sit
+examine safe
+examine mirror
+out
+north
+west
+in
+examine dresser
+move dresser
+ 
+take rope
+north
+examine chimney
+south
+out
+east
+north
+in
+examine dishes
+examine cauldron
+out
+south
+up
+north
+in
+look under bed
+take rucksack
+take match
+examine rucksack
+wear rucksack
+out
+south
+down
+unlock door
+west
+in
+move dresser
+ 
+move dresser
+take hat
+out
+east
+east
+east
+south
+east
+examine bush
+take broom
+examine broom
+west
+north
+west
+west
+west
+in
+north
+sweep chimney
+take battery
+examine hearth
+south
+out
+east
+south
+in
+out
+north
+east
+east
+east
+south
+sw
+west
+north
+in
+examine tools
+take hammer
+out
+examine door
+take shoe
+tie rope
+down
+remove brick
+up
+untie rope
+score

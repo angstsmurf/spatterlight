@@ -1,0 +1,30 @@
+# The Snow Queen, part 2 (St. Bride's / Mosaic Publishing)
+# From CASA solution 7230 (games/solutions/casa/1309_Snow_Queen_The/Solution_7230_Snow_Queen.txt), walkthrough by Dorothy Millard (C64 version).
+# Part 2 asks for Part I's password; no saved position is needed.
+# Only the start of Part 2 is scripted (time budget ran out).
+primula
+talk to pigeons
+examine ankle
+examine bed
+get knife
+examine laths
+cut rope
+examine perches
+cut strings
+get file
+file chain
+drop file
+s
+open curtain
+get dress
+wear dress
+get boots
+wear boots
+get muff
+wear muff
+n
+n
+examine fire
+n
+e
+cut ropes

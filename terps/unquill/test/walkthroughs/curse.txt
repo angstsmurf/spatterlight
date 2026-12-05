@@ -1,0 +1,173 @@
+# The Curse (Tom Davies), from CASA 111 Solution_8668_Curse_Tom_Davies.txt
+# (walkthrough by Dorothy Millard, C64 version), checked against
+# Solution_150_Curse.txt (J. Barnsley). Empty lines are key presses.
+# five key presses for the instruction and introduction pages
+
+
+
+
+
+e
+examine reeds
+get wings
+e
+get quartz
+e
+get bone
+w
+w
+# the insects drive you back east to the cave
+w
+
+drop bone
+w
+w
+s
+s
+examine plants
+get mint
+n
+n
+e
+e
+get bone
+w
+# the mint keeps the insects off
+w
+
+s
+s
+e
+give bone
+drop bone
+e
+n
+e
+u
+# the wall painting: you sleep and wake beside the sarcophagus
+s
+
+u
+examine sarcophagus
+
+
+
+s
+w
+s
+e
+e
+examine garden
+get earth
+e
+examine box
+n
+w
+get robe
+e
+s
+w
+w
+examine cage
+unlock cage
+examine cage
+get mask
+drop key
+w
+n
+e
+n
+e
+u
+wear robe
+wear mask
+wear dust
+get eagle
+d
+w
+s
+w
+s
+e
+# into the river: you throw aside the robe
+s
+
+
+fly eagle
+# the eagle flies you west; you lose everything
+w
+
+w
+get jewels
+w
+e
+get dagger
+w
+d
+w
+s
+s
+e
+get flakes
+w
+n
+e
+w
+n
+e
+u
+e
+throw sand
+get dagger
+w
+d
+hit tree
+get sap
+u
+s
+e
+e
+drop sap
+e
+
+go flame
+
+inventory
+e
+e
+u
+e
+get kitten
+w
+d
+d
+examine mounds
+kill kitten
+go mound
+
+e
+# the sand storm, then the valley of the dead
+e
+
+
+n
+examine wall
+examine plant
+get berries
+s
+examine wall
+examine plant
+get flower
+s
+examine wall
+examine plant
+get leaves
+s
+examine wall
+examine plant
+get buds
+get buds
+
+
+
+

@@ -1,0 +1,185 @@
+# The Prisoner: Who Is Number 1? (Francis and Gregory Shailes), from CASA 1030
+# Solution_9921_Prisoner.txt (walkthrough by Alex Dijkstra for the Spectrum).
+# Empty lines are key presses.
+# three key presses for the title pages
+
+
+
+e
+n
+get knife
+get banana
+s
+open window
+get through
+s
+s
+d
+eat banana
+drop skin
+e
+n
+u
+u
+get torch
+flash torch
+d
+d
+s
+e
+se
+get in
+kill patrolmen
+examine body
+get out
+nw
+w
+ne
+sleep
+ne
+w
+look
+w
+nw
+d
+e
+insert card
+e
+get glasses
+wear glasses
+get wirecutter
+w
+w
+u
+se
+e
+get in
+beach
+e
+d
+get in
+get key
+get out
+nw
+n
+drop wirecutter
+n
+get soup
+drink soup
+drop flask
+s
+w
+n
+d
+unlock door
+drop key
+n
+get pass
+s
+kill rover
+drop knife
+u
+s
+e
+e
+n
+nw
+get biscuit
+get suit
+wear suit
+se
+w
+get lp
+n
+play lp
+s
+e
+drop lp
+sleep
+s
+w
+get wirecutter
+e
+e
+e
+n
+u
+cut mesh
+drop wirecutter
+w
+get printout
+exam printout
+drop printout
+e
+d
+s
+w
+w
+n
+n
+n
+n
+e
+e
+get in
+get out
+n
+e
+eat biscuit
+drop biscuit
+s
+e
+e
+n
+n
+get book
+examine book
+drop book
+s
+s
+w
+w
+ne
+w
+w
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+sleep
+nw
+d
+w
+d
+d
+s
+s
+e
+e
+s
+n
+e
+s
+7389 5764
+s
+remove 1
+remove 1
+n
+n
+w
+s
+s
+w
+s
+e
+get in
+ride truck

@@ -1,0 +1,228 @@
+# The Helm (Firebird, Simon Jay), from CASA 252 Solution_345_Helm.txt
+# (typed and solved by Ian, from the Spectrum Adventurer pages).
+# Empty lines are key presses.
+# two key presses for the introduction pages
+
+
+unlock chest
+open chest
+drop key
+get knife
+s
+e
+e
+s
+cut rope
+drop knife
+get rope
+n
+w
+w
+w
+w
+get hook
+tie rope
+e
+s
+go fishing
+drop rope
+get key
+n
+e
+unlock door
+open door
+s
+get shovel
+n
+w
+get bag
+s
+s
+w
+dig
+get board
+drop shovel
+e
+e
+get torch
+e
+n
+n
+get bulb
+s
+s
+put board down
+s
+drop bulb
+u
+get reed
+d
+s
+s
+# breathing through the reed in the spring
+s
+
+get salt
+n
+
+drop bag
+n
+n
+d
+w
+use salt
+n
+w
+get mirror
+w
+e
+shine torch
+
+e
+drop torch
+get stones
+w
+w
+put stones down
+n
+n
+get spectacles
+s
+s
+s
+e
+u
+get board
+u
+put board down
+d
+get bulb
+u
+# across the quicksand on the board
+e
+
+use spectacles
+
+drop spectacles
+get needle
+s
+w
+u
+drop bulb
+get dart
+d
+e
+s
+insert dart
+use blowpipe
+drop reed
+kazam
+
+get box
+get gramophone
+kazam
+
+# carrying four things already: put the box down first
+drop box
+get griffin
+put griffin on box
+# the splinters of wood stay on the floor, so the solution's DROP WOOD is left out
+get diamond
+n
+w
+u
+u
+s
+pick lock
+n
+d
+drop gramophone
+# the needle is bent now; it is not needed again
+drop needle
+get bulb
+u
+s
+open door
+s
+
+d
+s
+empty barrel
+get barrel
+n
+u
+w
+w
+drop barrel
+climb barrel
+get book
+# get off the barrel before moving (not in the solution)
+down
+s
+examine drawing
+s
+s
+e
+d
+drop bulb
+get sieve
+u
+w
+n
+w
+drop diamond
+# the solution's GET FLOUR: take the sack and sift it
+get sack
+sift sack
+drop sieve
+drop sack
+get diamond
+get key
+unlock book
+e
+s
+e
+pull chain
+get penny
+n
+n
+d
+s
+insert penny
+w
+get wand
+e
+kazam
+
+open book
+s
+use mirror
+type 2878
+s
+drop mirror
+drop book
+drop wand
+get helm
+insert diamond
+n
+n
+kazam
+
+n
+u
+s
+s
+d
+get bulb
+n
+d
+get octopus
+n
+w
+n
+u
+n
+e
+n
+drop helm
+
