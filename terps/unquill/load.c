@@ -1133,6 +1133,32 @@ static int tables_sound(ushort zxptr)
     return 1;
 }
 
+/* Out of every 100 characters of the first locations' texts of a later
+ * database, how many a CPC prints as text (expch_cpc): letters and the
+ * like, a new line, 0x14, and in a compressed game (its dictionary starting
+ * with 0x80) the codes above 164 that stand for words. Code and other data
+ * read as a database scores 0 on the tapes tried, the games 46 (Wolfman's
+ * disk) to 100. */
+static int text_score(ushort zxptr)
+{
+    int nloc = probe_byte(zxptr + 2), compressed = probe_byte(zxptr + 29) == 0x80;
+    long loctab = probe_word(zxptr + 11), a;
+    int i, k, c, good = 0, all = 0;
+
+    for (i = 0; i < nloc && i < 10; i++)
+	for (a = probe_word(loctab + 2 * i), k = 0; k < 400; k++, all++)
+	{
+	    if ((c = probe_byte(a + k)) < 0)
+		return 0;
+	    if ((c = 0xFF - c) == 0)
+		break;
+	    if ((c >= 0x20 && c < 0x7F) || c == 0x0D || c == 0x14
+		|| (compressed && c > 164))
+		good++;
+	}
+    return all < 20 ? 0 : good * 100 / all;
+}
+
 /* A later Spectrum database whose actions are numbered as the C64's are,
  * without AUTOG..AUTOR (BEEP is 32, not 36): the text version of Gilsoft's
  * The Hollow. Read as a later game, its LET flag,100 is action 100. */
@@ -1305,17 +1331,46 @@ static void cdt_try_run(uchar *img, const uchar *run, unsigned *run_len,
     *run_len = 0;
 }
 
+/* Search the `len` bytes at `flat` (a disk's sectors, or a tape's blocks,
+ * one after the other) for a CPC database at every place. Each one found is
+ * laid down with what comes before it so that it is at CPC_DB, and counted
+ * as a part if its tables hold only known conditions and actions and its
+ * locations read as text. */
+static void cpc_search_raw(const uchar *flat, size_t len, uchar *img,
+			   struct parts *parts)
+{
+    size_t p, lo = CPC_DB - 0x1B00, n, from;
+
+    for (p = lo; p + 0x200 < len; p++)
+    {
+	n = len - (p - lo) < 0xA500 ? len - (p - lo) : 0xA500;
+	if (!zx_quill_consistent(flat + p - lo, n, CPC_DB - 13 - 0x1B00,
+				 0x1B00, 1))
+	    continue;
+	memset(img, 0, 0x10000);
+	from = p > CPC_DB ? p - CPC_DB : 0;	/* offset of what goes in img */
+	n = len - from < 0x10000 - (from + CPC_DB - p)
+	    ? len - from : 0x10000 - (from + CPC_DB - p);
+	memcpy(img + from + CPC_DB - p, flat + from, n);
+	cpc_take(img);
+	if (tables_sound(CPC_DB) && text_score(CPC_DB) >= 30)
+	    parts_add(parts, CPC_DB - (size_t)mem_base);
+    }
+}
+
 static void load_cdt(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".cdt", &filelen);
     uchar *img = calloc(0x10000, 1), *run = malloc(0x10000);
+    uchar *all = malloc((size_t)filelen);	/* every data block's data */
+    size_t all_len = 0;
     size_t pos = 10, end = (size_t)filelen;
     unsigned rec_at = 0, rec_len = 0, run_len = 0;
     int rec_binary = 0, rec_last = 0, have_header = 0;
     struct parts parts;
 
-    if (!img || !run)
+    if (!img || !run || !all)
 	die("Out of memory loading '%s'.", inname);
     if (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
 	die("'%s' is not a CPC .cdt tape image.", inname);
@@ -1363,6 +1418,9 @@ static void load_cdt(void)
 	pos += skip + dlen;
 	if (pos > end || dlen < 1)
 	    goto done;
+	if (data[0] != 0x2C)
+	    for (i = 0; 1 + i * 258 + 256 <= dlen; i++, all_len += 256)
+		memcpy(all + all_len, data + 1 + i * 258, 256);
 
 	if (data[0] == 0x00 && !have_header && dlen > 5)	/* no header */
 	{
@@ -1403,6 +1461,9 @@ static void load_cdt(void)
     }
 done:
     cdt_try_run(img, run, &run_len, &parts);
+    if (!parts.found)	/* a loader of its own */
+	cpc_search_raw(all, all_len, img, &parts);
+    free(all);
     free(run);
     free(img);
     free(raw);
@@ -1464,32 +1525,16 @@ static int mf3_take(uchar *img, const uchar *data, size_t len)
  * points outside its file. */
 /* A game whose own loader reads it from sectors outside the file system
  * (CRL's Wolfman disk: PART1.BIN and the others are only loaders, the parts
- * being on tracks 14 to 39, sector ids 0x41 to 0x49, one after the other).
- * The whole disk is searched for a CPC database at every place, the
- * database and what comes before it laid down so that it is at CPC_DB. */
+ * being on tracks 14 to 39, sector ids 0x41 to 0x49, one after the other):
+ * the whole disk is searched. */
 static void dsk_search_raw(const struct dsk_image *disk, uchar *img,
 			   struct parts *parts)
 {
-    size_t len, p, lo = CPC_DB - 0x1B00, n, from;
+    size_t len;
     uchar *flat = dsk_flatten(disk, DSK_SECTOR, &len);
 
-    if (!flat)
-	return;
-    for (p = lo; p + 0x200 < len; p++)
-    {
-	n = len - (p - lo) < 0xA500 ? len - (p - lo) : 0xA500;
-	if (!zx_quill_consistent(flat + p - lo, n, CPC_DB - 13 - 0x1B00,
-				 0x1B00, 1))
-	    continue;
-	memset(img, 0, 0x10000);
-	from = p > CPC_DB ? p - CPC_DB : 0;	/* disk offset of img[at] */
-	n = len - from < 0x10000 - (from + CPC_DB - p)
-	    ? len - from : 0x10000 - (from + CPC_DB - p);
-	memcpy(img + from + CPC_DB - p, flat + from, n);
-	cpc_take(img);
-	if (tables_sound(CPC_DB))
-	    parts_add(parts, CPC_DB - (size_t)mem_base);
-    }
+    if (flat)
+	cpc_search_raw(flat, len, img, parts);
     free(flat);
 }
 

@@ -250,8 +250,10 @@ initgame), each naming the sizes again.
       and neither the loader nor the game redefines a character. Only the
       colours are missing.
 - [ ] Not done: pen and paper colours, and the images that do not load:
-      Prison Blues, The Prisoner/El Prisionero, the French cracks with the
-      database at 0x0040, some magazine compilations. The +3 Zenobi disks are left out on purpose.
+      The Prisoner/El Prisionero, Sub Sunk, the Mansion Kali tapes, the
+      Falcon Hacker crack of Dracula, the French cracks with the database at
+      0x0040, and Action Pack, CPC Computing 10 side A and Load'n'Run 4
+      side B. The +3 Zenobi disks are left out on purpose.
 
 ## Spectrum tapes, +3 disks and early runners — done
 
@@ -490,6 +492,16 @@ the session scratchpad on 2026-12-02. `test/games/` and
       Dracula (E) releases) and win all their parts with the Spectrum scripts
       (`dracula_4` to `dracula_7`). The compilation's Frankenstein (side C)
       is a Graphic Adventure Creator game, not a Quill one.
+- [x] A CPC tape whose game none of the loaders above finds is searched
+      as a disk is: its data blocks, one after the other, for a database
+      that sounds (`tables_sound`) and whose first locations read as text
+      (`text_score`, 46 to 100 for the games, 0 for the false hits on CPC
+      464 Computing 04 and Load'n'Run 0 side B). Three more tapes load:
+      Uranium (Load'n'Run 0 side A) and Neandertal (Load'n'Run 4 side A),
+      saved by the magazines' own loaders, have no solution to make a
+      walkthrough from. Prison Blues (E) is short: its one file ends at
+      0x8214, in the middle of the vocabulary (the database runs to 0x8DFC),
+      so GET, PULL and I are missing and it cannot be won.
 - [x] `oneitem()` sets `xpos` to 0, so a text that starts with a space lost
       it when it went on from text already on the row: "a Hank Wangford
       sweatshirt(worn)", "A black maskwhich I'm wearin'", "inputsduring".
