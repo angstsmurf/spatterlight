@@ -298,7 +298,7 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1046 rows (1031 win, 15 partial; `make -C test
+`test/walkthroughs.tsv` has 1046 rows (1034 win, 12 partial; `make -C test
 walk`), counting batches b01–b34, and the games with no
 published solution, worked out from their databases or RZX recordings. The
 games with a solution still left, **111**, each with its solution file on disk, are listed in
@@ -355,7 +355,9 @@ the session scratchpad on 2026-12-02. `test/games/` and
       can't be won, by their own databases. QUANNTU1's header sets the carry
       limit to 1: in VICE the runner refuses a second object too.
       ISLANDOS's response table lacks the SOUTH entries for the mining
-      ground that ESPIONI1 has. Night of the Walking Dead (C64) needs flag
+      ground that ESPIONI1 has, and its strong room's SOUTH leads back into
+      itself. Both are now repaired at load from their other releases (see
+      the `gamefix.c` item). Night of the Walking Dead (C64) needs flag
       21 to be 3, which nothing sets.
 - [x] The CPC's symbols 0xA0-0xAF print as their Latin-1 characters
       (text.c, `cpc_symbols`), no longer as glyph pictures; the opening
@@ -374,7 +376,8 @@ the session scratchpad on 2026-12-02. `test/games/` and
       bytes longer than the .cdt's. Objects 50-57 (the pills are 51, the
       game 57) are left with no noun, and the bytes after the declared
       length in the last record are junk, not the missing words. A real
-      CPC loads only the declared length too.
+      CPC loads only the declared length too. `gamefix.c` now puts the 8
+      bytes back from the .cdt, and the .dsk wins.
 - [x] CREATE of a carried object now lowers the carried count, as DESTROY
       and PLACE do (Ivan Turkjeff; the Spectrum and C64 runners do it).
 - [x] GET with the carry limit reached prints the "you can't carry any more"
@@ -526,7 +529,18 @@ Stopped on 2026-12-03 at the weekly limit:
       where seven faults in the pyramid, the counting of treasures and the
       gazette are put right, 15 × (5 + 10) + 10 coming to the 235 it asks
       for (that walking into the plover room is what sets flag 17, and that
-      the gazette belongs in the anteroom, are inferences). Left alone, with
+      the gazette belongs in the anteroom, are inferences). Also from a
+      working release: London Adventure .tzx (the QUEUE vocabulary record,
+      from the .z80; now 100/100), Jason and the Golden Fleece (6 bytes of
+      a description, from the Alternate tape), Danger! Adventurer at Work!
+      .dsk (8 bytes of object words, from the .cdt), Quann Tulla QUANNTU1
+      (carry limit 4, as QUANNTU2) and Island of Spies ISLANDOS (its
+      missing SOUTH entry for the mining ground and the strong room's
+      SOUTH, from ESPIONI1). Entries a C64 response table lacks are added
+      by `add_entries`, which builds a new table after the object words
+      (the free space the runner never reads) and points the header at it;
+      Ship of Doom's CUT/TIE repair now goes through it too. Fixes can be
+      for any machine (`FIXON`). Left alone, with
       no working release to follow, because the repair would be a guess:
       The Globe (WIN needs the noun-less Three Ultra Globes carried, but the
       status entries `DESTROY 2; CREATE 11` and `DESTROY 11; CREATE 12` only

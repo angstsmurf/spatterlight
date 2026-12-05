@@ -1,20 +1,22 @@
 /* gamefix.c -- repairs to known broken databases, made in memory at load.
  *
- * Several Spectrum games have a release or a snapshot that can't be won
- * and that a few changed bytes put right: see the table further down.
+ * A few games have a release or a copy that can't be won, or that is
+ * damaged, and that a few changed bytes put right: see the table of byte
+ * repairs further down. Each is made only where there is a working release
+ * or copy to follow, or where the fix is plain from the game itself; a game
+ * whose repair would be a guess is left alone (TODO.md lists them).
+ *
+ * Two C64 games lack response entries outright, and get them in a new copy
+ * of the response table:
  *
  * Ship of Doom (Artic Computing 1984), the C64 Quill port by A.W.J. Adam,
  * in the only copy there is (GameBase64 23697, SHIPOFD2.T64, a Desperado
- * crack), cannot be won. Its response table has no entries for CUT and
- * TIE. So the rope (object 27) and the rope with the hook (28) never come
- * to exist, THROW ROPE has nothing to throw, and the rooms past GO ROPE
- * (the bar, the prison, the control room whose button sets the
- * self-destruct) can't be reached. Message 37, "You cut the rope and the
- * android falls to the floor screaming.", is in the database but nothing
- * prints it.
- *
- * The repair copies the response table to the free memory above the
- * database (at the free pointer in the header, $57C7) and adds:
+ * crack), has no entries for CUT and TIE. So the rope (object 27) and the
+ * rope with the hook (28) never come to exist, THROW ROPE has nothing to
+ * throw, and the rooms past GO ROPE (the bar, the prison, the control room
+ * whose button sets the self-destruct) can't be reached. Message 37, "You
+ * cut the rope and the android falls to the floor screaming.", is in the
+ * database but nothing prints it. The repair adds:
  *
  *   GET  ROPE  PRESENT 28 : GET 28 OK
  *   DROP ROPE  CARRIED 28 : DROP 28 OK
@@ -23,22 +25,37 @@
  *   CUT  ROPE  PRESENT 44 CARRIED 22 : MESSAGE 37 DESTROY 44 CREATE 27 DONE
  *   CUT  ANDR  (the same)
  *
- * Each new entry goes before the old entries with the same words, or else
- * where its verb sorts: the table is in verb order. The game is recognised
- * by an FNV-1a hash of its database, from the header to the free pointer,
+ * Island of Spies, the ISLANDOS release (GameBase64 3845), has no SOUTH
+ * entry for the mining ground (42). PUSH PEDAL places the opening (object
+ * 26) to the south, and the room has no south connection, so the game
+ * stops there. The ESPIONI1 release (GameBase64 10172) has the entry, last
+ * of the SOUTH ones, and the repair adds it there:
+ *
+ *   S  AT 42 PRESENT 26 : GOTO 44 DESC
+ *
+ * (ESPIONI1's other entry there, for the opening absent, prints a message
+ * that ISLANDOS doesn't have; without it the runner says you can't go.)
+ * ISLANDOS's strong room (28) also has its SOUTH lead back into itself,
+ * not to the office (30) as in ESPIONI1: that byte is changed too.
+ *
+ * The new table goes in the free memory after the database: from the end
+ * of the table of the objects' words to the top of free memory, which the
+ * word at header + 0x18 gives. Each new entry goes before the old entries
+ * with the same words, or after them if it says so, or else where its verb
+ * sorts: the table is in verb order. A game is recognised by an FNV-1a
+ * hash of its database, from the header to the table of the objects' words,
  * so another release or a copy already repaired is left alone.
- * test/walkthroughs/ship_of_doom.txt plays the repaired game to its end.
+ * test/walkthroughs/ship_of_doom.txt and island_of_spies.txt play the
+ * repaired games to their ends.
  */
 
 #include <string.h>
 #include "unquill.h"
 
 /* C64 Quill condition and action numbers used below. */
-enum { C_PRESENT = 4, C_CARRIED = 8 };
-enum { A_DONE = 4, A_OK = 5, A_MESSAGE = 18, A_GET = 20, A_DROP = 21,
-       A_DESTROY = 23, A_CREATE = 24, A_SWAP = 25 };
-enum { V_GET = 100, V_DROP = 101, V_TIE = 138, V_CUT = 155,
-       N_HOOK = 122, N_ANDR = 126, N_ROPE = 137 };
+enum { C_AT = 0, C_PRESENT = 4, C_CARRIED = 8 };
+enum { A_DESC = 1, A_DONE = 4, A_OK = 5, A_GOTO = 17, A_MESSAGE = 18,
+       A_GET = 20, A_DROP = 21, A_DESTROY = 23, A_CREATE = 24, A_SWAP = 25 };
 
 static const uchar sod_get[] = { C_PRESENT, 28, 0xFF, A_GET, 28, A_OK, 0xFF };
 static const uchar sod_drop[] = { C_CARRIED, 28, 0xFF, A_DROP, 28, A_OK, 0xFF };
@@ -47,28 +64,52 @@ static const uchar sod_tie[] = { C_CARRIED, 27, C_CARRIED, 10, 0xFF,
 static const uchar sod_cut[] = { C_PRESENT, 44, C_CARRIED, 22, 0xFF,
 				 A_MESSAGE, 37, A_DESTROY, 44, A_CREATE, 27,
 				 A_DONE, 0xFF };
+static const uchar ios_south[] = { C_AT, 42, C_PRESENT, 26, 0xFF,
+				   A_GOTO, 44, A_DESC, 0xFF };
 
-static const struct {
+struct entry {
     uchar verb, noun;
+    uchar after;		/* after the old entries with these words */
     const uchar *body;
     size_t len;
-} sod_new[] = {
-    { V_GET, N_ROPE, sod_get, sizeof sod_get },
-    { V_DROP, N_ROPE, sod_drop, sizeof sod_drop },
-    { V_TIE, N_ROPE, sod_tie, sizeof sod_tie },
-    { V_TIE, N_HOOK, sod_tie, sizeof sod_tie },
-    { V_CUT, N_ROPE, sod_cut, sizeof sod_cut },
-    { V_CUT, N_ANDR, sod_cut, sizeof sod_cut },
 };
-#define SOD_NEW (sizeof sod_new / sizeof sod_new[0])
+#define ENTRY(verb, noun, after, body) { verb, noun, after, body, sizeof body }
 
-#define SOD_DB 0x0804		/* what find_database() gives (C64: header - 1) */
-#define SOD_HEADER 0x0805	/* where the database header starts */
-#define SOD_RESPTAB 0x0809	/* the header's response table pointer */
-#define SOD_FREE 0x081B		/* the free pointer: the end of the database */
-#define SOD_TOP 0x081D		/* the top of the free memory */
-#define SOD_HASH 0x1A4EC3A6UL	/* FNV-1a of SOD_HEADER up to the free pointer */
-#define SOD_ENTRIES 167		/* in the original response table */
+static const struct entry sod_new[] = {
+    ENTRY(100, 137, 0, sod_get),	/* GET ROPE */
+    ENTRY(101, 137, 0, sod_drop),	/* DROP ROPE */
+    ENTRY(138, 137, 0, sod_tie),	/* TIE ROPE */
+    ENTRY(138, 122, 0, sod_tie),	/* TIE HOOK */
+    ENTRY(155, 137, 0, sod_cut),	/* CUT ROPE */
+    ENTRY(155, 126, 0, sod_cut),	/* CUT ANDR */
+};
+static const struct entry ios_new[] = {
+    ENTRY(2, 255, 1, ios_south),	/* S */
+};
+
+#define C64_DB 0x0804		/* what find_database() gives (C64: header - 1) */
+#define C64_HEADER 0x0805	/* where the database header starts */
+#define C64_RESPTAB 0x0809	/* the header's response table pointer */
+#define C64_OBJMAP 0x081B	/* its pointer to the objects' words */
+#define C64_TOP 0x081D		/* its top of free memory */
+#define MAX_ENTRIES 256		/* in an old table, at most */
+
+#define ADD(hash, entries, list, at, with) \
+    { hash, entries, list, sizeof list / sizeof list[0], at, with }
+
+static const struct {
+    unsigned long hash;		/* FNV-1a of C64_HEADER up to the objects' words */
+    size_t entries;		/* in the old response table */
+    const struct entry *list;
+    size_t n;
+    ushort at;			/* and a byte to change there, if not 0 */
+    uchar with;
+} additions[] = {
+    ADD(0x1A4EC3A6UL, 167, sod_new, 0, 0),	/* Ship of Doom */
+    /* Island of Spies, ISLANDOS; also the strong room's (28) SOUTH, which
+     * leads back into it: ESPIONI1 has the office (30). */
+    ADD(0x432A20BBUL, 138, ios_new, 0x5CB5, 30),
+};
 
 static unsigned long fnv1a(ushort from, ushort to)
 {
@@ -85,49 +126,51 @@ static void poke(ushort addr, uchar value)
     zxmemory[addr - mem_base] = value;
 }
 
-static void fix_ship_of_doom(ushort zxptr)
+/* A new response table, the old one with the entries added. */
+static void add_entries(const struct entry *list, size_t count, size_t old)
 {
-    struct { uchar verb, noun; ushort cond; } entry[SOD_ENTRIES + SOD_NEW];
-    ushort free_at, top, table, code, a;
+    struct { uchar verb, noun; ushort cond; } entry[MAX_ENTRIES + 8];
+    ushort table, code, top, a;
     size_t n = 0, i, j, k;
 
-    if (arch != ARCH_C64 || zxptr != SOD_DB || mem_base > SOD_DB)
-	return;
-    free_at = zword(SOD_FREE);
-    top = zword(SOD_TOP);
-    /* The image must reach past the new table and its code. */
-    if (free_at < SOD_FREE || (long)free_at + 0x300 > (long)mem_base + mem_size
-	|| fnv1a(SOD_HEADER, free_at) != SOD_HASH)
-	return;
-
-    for (a = resptab; zmem(a) && n < SOD_ENTRIES; a += 4, n++)
+    for (a = resptab; zmem(a) && n < old; a += 4, n++)
     {
 	entry[n].verb = zmem(a);
 	entry[n].noun = zmem(a + 1);
 	entry[n].cond = zword(a + 2);
     }
-    if (n != SOD_ENTRIES || zmem(a))
+    if (n != old || zmem(a) || count > 8)
 	return;
 
-    table = free_at;
-    code = (ushort)(table + 4 * (SOD_ENTRIES + SOD_NEW) + 1);
-    if (code + 0x40 > top)
+    table = (ushort)(objmap + nobj);
+    code = (ushort)(table + 4 * (old + count) + 1);
+    top = zword(C64_TOP);
+    for (i = 0; i < count; i++)
+	code = (ushort)(code + list[i].len);
+    if (code > top || (long)code > (long)mem_base + mem_size)
 	return;
-    for (i = 0; i < SOD_NEW; i++)
+    code = (ushort)(table + 4 * (old + count) + 1);
+
+    for (i = 0; i < count; i++)
     {
+	const struct entry *e = &list[i];
+
 	for (j = 0; j < n; j++)
-	    if (entry[j].verb == sod_new[i].verb && entry[j].noun == sod_new[i].noun)
+	    if (entry[j].verb == e->verb && entry[j].noun == e->noun)
 		break;
-	if (j == n)
-	    for (j = 0; j < n && entry[j].verb <= sod_new[i].verb; j++)
+	if (j < n && e->after)
+	    while (j < n && entry[j].verb == e->verb && entry[j].noun == e->noun)
+		j++;
+	else if (j == n)
+	    for (j = 0; j < n && entry[j].verb <= e->verb; j++)
 		;
 	memmove(&entry[j + 1], &entry[j], (n - j) * sizeof entry[0]);
-	entry[j].verb = sod_new[i].verb;
-	entry[j].noun = sod_new[i].noun;
+	entry[j].verb = e->verb;
+	entry[j].noun = e->noun;
 	entry[j].cond = code;
 	n++;
-	for (k = 0; k < sod_new[i].len; k++)
-	    poke(code++, sod_new[i].body[k]);
+	for (k = 0; k < e->len; k++)
+	    poke(code++, e->body[k]);
     }
     for (i = 0, a = table; i < n; i++, a += 4)
     {
@@ -138,16 +181,34 @@ static void fix_ship_of_doom(ushort zxptr)
     }
     poke(a, 0);
     /* The header too, so that what the game's memory says agrees. */
-    poke(SOD_RESPTAB, table & 0xFF);
-    poke(SOD_RESPTAB + 1, table >> 8);
-    poke(SOD_FREE, code & 0xFF);
-    poke(SOD_FREE + 1, code >> 8);
+    poke(C64_RESPTAB, table & 0xFF);
+    poke(C64_RESPTAB + 1, table >> 8);
     resptab = table;
 }
 
-/* Spectrum databases broken in one release or snapshot of a game: each is
- * put right by changing a few bytes. A database is recognised by an FNV-1a
- * hash, from the header to the end of the last table it points to. */
+static void fix_c64_entries(ushort zxptr)
+{
+    size_t i;
+    unsigned long hash;
+
+    if (arch != ARCH_C64 || zxptr != C64_DB || mem_base > C64_DB
+	|| objmap < C64_HEADER || (long)objmap > (long)mem_base + mem_size)
+	return;
+    hash = fnv1a(C64_HEADER, objmap);
+    for (i = 0; i < sizeof additions / sizeof additions[0]; i++)
+	if (hash == additions[i].hash)
+	{
+	    add_entries(additions[i].list, additions[i].n, additions[i].entries);
+	    if (additions[i].at)
+		poke(additions[i].at, additions[i].with);
+	    return;
+	}
+}
+
+/* Databases broken in one release, snapshot or copy of a game: each is put
+ * right by changing a few bytes. A database is recognised by its machine,
+ * the address of its header and an FNV-1a hash, from the header to the end
+ * of the last table it points to. */
 struct bytes {
     ushort addr;
     uchar len;
@@ -302,10 +363,33 @@ static const struct bytes colossal[] = {
              "\x00\x39\x0D\x01\x01\x08\x2B\xFF\x1F\x11\x20\x00\x15\x3A\x01\x04\xFF")
 };
 
-#define FIX(zx, end, hash, list) \
-    { zx, end, hash, list, sizeof list / sizeof list[0] }
+/* London Adventure, the tape: three letters of the word QUEUE are damaged,
+ * so JOIN QUEUE at the theatre is not understood. The snapshot has them. */
+static const struct bytes london[] = { AT_(0xE31F, "\xAA\xBA\xAA") };
+
+/* Jason and the Golden Fleece, the tape: six bytes of an object's text are
+ * damaged. The Alternate tape, otherwise the same, has them. */
+static const struct bytes jason[] = { AT_(0x7FF9, "\x6B\x6B\x6B\x6E\x68\xA6") };
+
+/* Quann Tulla, the QUANNTU1 release (C64): the header sets the carrying
+ * limit to 1, so the second object can't be taken. QUANNTU2 and the
+ * Spectrum release have 4. */
+static const struct bytes quann_tulla[] = { AT_(0x0804, "\x04") };
+
+/* Danger! Adventurer at Work!, the TOSEC .dsk (CPC): the AMSDOS header of
+ * its file gives a length 8 bytes short of the end of the database, so the
+ * words of objects 50-57 (the pills and the game among them) are missing
+ * and GET can't take them. The tape has them. */
+static const struct bytes danger[] = {
+    AT_(0x8C16, "\xFF\x80\xFF\xC4\xFF\xFF\xFF\xFD")
+};
+
+#define FIX(zx, end, hash, list) FIXON(ARCH_SPECTRUM, zx, end, hash, list)
+#define FIXON(on, zx, end, hash, list) \
+    { on, zx, end, hash, list, sizeof list / sizeof list[0] }
 
 static const struct {
+    char arch;
     ushort header, end;
     unsigned long hash;
     const struct bytes *list;
@@ -325,17 +409,19 @@ static const struct {
     FIX(0x6B92, 0xC900, 0xF5DF5FEAUL, noah),
     FIX(0x6B92, 0x980A, 0x14F95C08UL, birthday),
     FIX(0x6B92, 0xE365, 0xC7110A3CUL, mystery),
+    FIX(0x6B92, 0xE4E5, 0x65D508DBUL, london),
+    FIX(0x6D11, 0xE66D, 0x9B1AF8FDUL, jason),
+    FIXON(ARCH_C64, 0x0804, 0x82BC, 0xBBEF8E00UL, quann_tulla),
+    FIXON(ARCH_CPC, 0x1BD1, 0x8C16, 0xB70966A1UL, danger),
 };
 
-static void fix_spectrum_bytes(ushort zxptr)
+static void fix_bytes(ushort zxptr)
 {
     size_t i, j, k;
 
-    if (arch != ARCH_SPECTRUM)
-	return;
     for (i = 0; i < sizeof fixes / sizeof fixes[0]; i++)
     {
-	if (zxptr != fixes[i].header || mem_base > zxptr
+	if (arch != fixes[i].arch || zxptr != fixes[i].header || mem_base > zxptr
 	    || (long)fixes[i].end > (long)mem_base + mem_size
 	    || fnv1a(zxptr, fixes[i].end) != fixes[i].hash)
 	    continue;
@@ -343,12 +429,15 @@ static void fix_spectrum_bytes(ushort zxptr)
 	    for (k = 0; k < fixes[i].list[j].len; k++)
 		poke((ushort)(fixes[i].list[j].addr + k),
 		     (uchar)fixes[i].list[j].with[k]);
+	/* The header has been read by now: of what a repair may change
+	 * there, only the carrying limit (its first byte) is kept apart. */
+	maxcar1 = maxcar = zmem(zxptr);
 	return;
     }
 }
 
 void fix_known_games(ushort zxptr)
 {
-    fix_ship_of_doom(zxptr);
-    fix_spectrum_bytes(zxptr);
+    fix_c64_entries(zxptr);
+    fix_bytes(zxptr);
 }
