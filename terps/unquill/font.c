@@ -138,9 +138,10 @@ int font_glyph(uchar ch)
 
 /* The marks: two blobs side by side, a diaeresis; one small blob or a
  * closed loop, a ring; a slope, an acute or grave accent; a peak, a
- * circumflex. */
+ * circumflex; a flat bar, any accent (24 Horas draws á, ã and â alike so);
+ * a tail below the letter, a cedilla. */
 enum { MARK_NONE, MARK_DIAERESIS, MARK_RING, MARK_ACUTE, MARK_GRAVE,
-       MARK_CIRCUMFLEX };
+       MARK_CIRCUMFLEX, MARK_BAR, MARK_CEDILLA };
 
 /* The pixels set in rows 0 to `n` - 1, as 8-connected blobs; at most 3
  * counted. */
@@ -207,8 +208,10 @@ static int mark_kind(const uchar *rows, int n)
 	if (row_right(rows[r]) - row_left(rows[r]) + 1
 	    > __builtin_popcount(rows[r]))
 	    hole = 1;
-    if (top == bottom)		/* a dash or a dot */
-	return row_right(rows[top]) - row_left(rows[top]) < 3 ? MARK_RING : MARK_NONE;
+    if (top == bottom)		/* a dot, or a bar over the letter */
+	return row_right(rows[top]) - row_left(rows[top]) < 3 ? MARK_RING
+	       : hole || bottom == n - 1 ? MARK_NONE	/* a 0 is no U */
+	       : MARK_BAR;
     if (hole && rows[top] == rows[bottom] && bottom - top >= 2)
 	return MARK_RING;	/* a loop */
     if (bottom - top == 1 && hole && __builtin_popcount(rows[top]) <= 2
@@ -228,18 +231,22 @@ static int mark_kind(const uchar *rows, int n)
     return r == bottom ? MARK_GRAVE : MARK_NONE;
 }
 
-/* The Latin-1 letters: the base letter and, for each mark, its code. */
-static const struct { char base; uchar code[6]; } accented[] = {
-    /*        none diaer ring acute grave circ */
-    { 'a', { 0, 0xE4, 0xE5, 0xE1, 0xE0, 0xE2 } },
-    { 'o', { 0, 0xF6, 0,    0xF3, 0xF2, 0xF4 } },
-    { 'e', { 0, 0xEB, 0,    0xE9, 0xE8, 0xEA } },
-    { 'u', { 0, 0xFC, 0,    0xFA, 0xF9, 0xFB } },
-    { 'y', { 0, 0xFF, 0,    0xFD, 0,    0    } },
-    { 'A', { 0, 0xC4, 0xC5, 0xC1, 0xC0, 0xC2 } },
-    { 'O', { 0, 0xD6, 0,    0xD3, 0xD2, 0xD4 } },
-    { 'E', { 0, 0xCB, 0,    0xC9, 0xC8, 0xCA } },
-    { 'U', { 0, 0xDC, 0,    0xDA, 0xD9, 0xDB } },
+/* The Latin-1 letters: the base letter and, for each mark, its code. A bar
+ * is taken as an acute, the accent Portuguese writes most: 24 Horas's
+ * barred a, e and o are á, é and ó in more of its words than ã, ê or õ. */
+static const struct { char base; uchar code[8]; } accented[] = {
+    /*        none diaer ring acute grave circ  bar   cedil */
+    { 'a', { 0, 0xE4, 0xE5, 0xE1, 0xE0, 0xE2, 0xE1, 0    } },
+    { 'o', { 0, 0xF6, 0,    0xF3, 0xF2, 0xF4, 0xF3, 0    } },
+    { 'e', { 0, 0xEB, 0,    0xE9, 0xE8, 0xEA, 0xE9, 0    } },
+    { 'u', { 0, 0xFC, 0,    0xFA, 0xF9, 0xFB, 0xFA, 0    } },
+    { 'y', { 0, 0xFF, 0,    0xFD, 0,    0,    0xFD, 0    } },
+    { 'c', { 0, 0,    0,    0,    0,    0,    0,    0xE7 } },
+    { 'A', { 0, 0xC4, 0xC5, 0xC1, 0xC0, 0xC2, 0xC1, 0    } },
+    { 'O', { 0, 0xD6, 0,    0xD3, 0xD2, 0xD4, 0xD3, 0    } },
+    { 'E', { 0, 0xCB, 0,    0xC9, 0xC8, 0xCA, 0xC9, 0    } },
+    { 'U', { 0, 0xDC, 0,    0xDA, 0xD9, 0xDB, 0xDA, 0    } },
+    { 'C', { 0, 0,    0,    0,    0,    0,    0,    0xC7 } },
 };
 
 /* Whether `glyph` is `letter` with marks above it, and which. */
@@ -255,7 +262,16 @@ static int letter_marked(const uchar glyph[8], const uchar letter[8])
 	return MARK_NONE;
     for (r = bottom + 1; r < 8; r++)
 	if (glyph[r])
-	    return MARK_NONE;
+	{
+	    /* a tail below the letter as it is: a cedilla */
+	    int k;
+
+	    for (k = 0; k < top; k++)
+		if (glyph[k])
+		    return MARK_NONE;
+	    return !memcmp(glyph + top, letter + top, (size_t)(bottom - top + 1))
+		       ? MARK_CEDILLA : MARK_NONE;
+	}
     /* the letter as it is */
     if (top > 0 && !memcmp(glyph + top, letter + top, (size_t)(bottom - top + 1)))
 	return mark_kind(glyph, top);
@@ -273,23 +289,13 @@ static int letter_marked(const uchar glyph[8], const uchar letter[8])
     return MARK_NONE;
 }
 
-/* The Latin-1 letter graphics character `ch` (a UDG, or a symbol the
- * game's font redefines) draws, or 0. */
-uchar glyph_letter(uchar ch)
+/* The Latin-1 letter an 8x8 glyph draws, or 0. */
+static uchar rows_letter(const uchar glyph[8])
 {
-    uchar glyph[8], letter[8];
+    uchar letter[8];
     size_t i;
-    int r, rom, mark;
+    int rom, mark;
 
-    if (arch != ARCH_SPECTRUM)
-	return 0;
-    if (ch >= FONT_GLYPH && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
-	font_rows((uchar)font_symbols[ch - FONT_GLYPH], glyph);
-    else if (ch >= 144 && ch < 165 && udgbase >= 0x4000)
-	for (r = 0; r < 8; r++)
-	    glyph[r] = zmem(udgbase + (ch - 144) * 8 + r);
-    else
-	return 0;
     for (i = 0; i < sizeof accented / sizeof accented[0]; i++)
 	for (rom = 0; rom < 2; rom++)
 	{
@@ -304,6 +310,93 @@ uchar glyph_letter(uchar ch)
 		return accented[i].code[mark];
 	}
     return 0;
+}
+
+/* The Latin-1 letter graphics character `ch` (a UDG, or a symbol the
+ * game's font redefines) draws, or 0. */
+uchar glyph_letter(uchar ch)
+{
+    uchar glyph[8];
+    int r;
+
+    if (arch != ARCH_SPECTRUM)
+	return 0;
+    if (ch >= FONT_GLYPH && ch < FONT_GLYPH + FONT_SYMBOL_COUNT)
+	font_rows((uchar)font_symbols[ch - FONT_GLYPH], glyph);
+    else if (ch >= 144 && ch < 165 && udgbase >= 0x4000)
+	for (r = 0; r < 8; r++)
+	    glyph[r] = zmem(udgbase + (ch - 144) * 8 + r);
+    else
+	return 0;
+    return rows_letter(glyph);
+}
+
+/* The quotation mark a glyph draws, or 0: ink in the top four rows only, as
+ * one or two small marks, each at most three pixels wide and at least two
+ * high (Fortress of Keler's ~ is an opening double quote). */
+static uchar rows_quote(const uchar glyph[8])
+{
+    uchar seen[8] = {0};
+    int marks = 0, r, c;
+
+    for (r = 4; r < 8; r++)
+	if (glyph[r])
+	    return 0;
+    for (r = 0; r < 4; r++)
+	for (c = 0; c < 8; c++)
+	{
+	    int stack[32], n = 0, top = 8, bottom = -1, left = 8, right = -1;
+
+	    if (!(glyph[r] & (0x80 >> c)) || (seen[r] & (0x80 >> c)))
+		continue;
+	    if (++marks > 2)
+		return 0;
+	    seen[r] |= (uchar)(0x80 >> c);
+	    stack[n++] = r * 8 + c;
+	    while (n)
+	    {
+		int at = stack[--n], y = at / 8, x = at % 8, dy, dx;
+
+		if (y < top) top = y;
+		if (y > bottom) bottom = y;
+		if (x < left) left = x;
+		if (x > right) right = x;
+		for (dy = -1; dy <= 1; dy++)
+		    for (dx = -1; dx <= 1; dx++)
+		    {
+			int ny = y + dy, nx = x + dx;
+
+			if (ny < 0 || ny > 3 || nx < 0 || nx > 7
+			    || !(glyph[ny] & (0x80 >> nx))
+			    || (seen[ny] & (0x80 >> nx)))
+			    continue;
+			seen[ny] |= (uchar)(0x80 >> nx);
+			stack[n++] = ny * 8 + nx;
+		    }
+	    }
+	    if (right - left > 2 || bottom == top)
+		return 0;
+	}
+    return marks == 2 ? '"' : marks == 1 ? '\'' : 0;
+}
+
+/* The accented letter or quotation mark a symbol or digit of the game's own
+ * font draws, or 0: 24 Horas writes á as #, é as %, ó as $ and ç as *; 99Y
+ * writes Å Ä Ö as 1 2 3 and Ü as ~; La Princesa á é ó ú as $ & _ ^;
+ * Fortress of Keler quotes with ~, Impact's apostrophe is @. */
+uchar font_letter(uchar ch)
+{
+    uchar glyph[8], letter;
+
+    if (arch != ARCH_SPECTRUM || zx_chars == ZXCHARS_ROM || koi7
+	|| ch < 33 || ch > 126 || isalpha(ch))
+	return 0;
+    font_rows(ch, glyph);
+    if (!memcmp(glyph, zx_rom_font + (ch - 32) * 8, 8))
+	return 0;
+    letter = rows_letter(glyph);
+    /* a quote stays as written, though Robin Hood draws its ' double */
+    return letter || ch == '"' || ch == '\'' ? letter : rows_quote(glyph);
 }
 
 /* --- The character set the game writes in ------------------------------ *
@@ -388,6 +481,20 @@ uchar uni_char(glui32 u)
 	for (i = 0; i < 31; i++)
 	    if (koi7_lower[i] == u)
 		return (uchar)(0x60 + i);
+    }
+    /* An accented letter typed is the symbol the game's font draws it with
+     * (99Y's Ö is 3), in either case: its words may be in capitals. */
+    if (u >= 0xC0 && u <= 0xFE && u != 0xD7 && u != 0xF7)
+    {
+	uchar c, other = (uchar)(u ^ 0x20);
+
+	for (c = 33; c <= 126; c++)
+	{
+	    uchar l = font_letter(c);
+
+	    if (l && (l == u || l == other))
+		return c;
+	}
     }
     return u < 0x100 ? (uchar)u : '?';
 }

@@ -423,7 +423,11 @@ static int has_dictionary(void)
  * other than a graphic prints as a blank. */
 static void zx_char(uchar cch)
 {
-    if (font_glyph(cch))
+    uchar letter = font_letter(cch);
+
+    if (letter)
+	opch32(filling && unseen() ? ' ' : (char)letter);	/* an accented letter */
+    else if (font_glyph(cch))
 	opgfx((uchar)font_glyph(cch));	/* a graphic in the game's font */
     else
 	opch32(filling && unseen() ? ' ' : cch);

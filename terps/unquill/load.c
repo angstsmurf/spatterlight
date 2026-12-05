@@ -703,6 +703,52 @@ static int basic_code_loads(const uchar *prog, size_t len, size_t vars,
     return n;
 }
 
+/* A tape gives no system variables, so a loader that points CHARS at a font
+ * of its own, POKE 23606,lo and POKE 23607,hi (24 Horas: 96 and 233; 99Y
+ * only the high byte, 200), has the pokes noted in chars[0] (low) and
+ * chars[1] (high), for the image once the game's own loader is known: as
+ * numbers written out, which is how they are. */
+static void basic_chars(const uchar *prog, size_t len, size_t vars,
+			int chars[2])
+{
+    size_t at = 0, end, i;
+
+    if (vars < len)
+	len = vars;
+    while (at + 4 <= len)
+    {
+	end = at + 4 + (prog[at+2] | ((size_t)prog[at+3] << 8));
+	if (end > len)
+	    end = len;
+	for (i = at + 4; i + 13 < end; i++)
+	{
+	    long addr = 0, v = 0;
+	    size_t k = i + 1;
+
+	    if (prog[i] == '"')
+		while (++i < end && prog[i] != '"')
+		    ;
+	    if (i >= end || prog[i] == 0xEA)	/* REM */
+		break;
+	    if (prog[i] != 0xF4)		/* POKE */
+		continue;
+	    while (k < end && prog[k] >= '0' && prog[k] <= '9')
+		addr = addr * 10 + (prog[k++] - '0');
+	    if ((addr != 23606 && addr != 23607) || k + 6 >= end
+		|| prog[k] != 0x0E)
+		continue;
+	    k += 6;
+	    if (prog[k++] != ',' || k >= end || prog[k] < '0' || prog[k] > '9')
+		continue;
+	    while (k < end && prog[k] >= '0' && prog[k] <= '9')
+		v = v * 10 + (prog[k++] - '0');
+	    if (k < end && prog[k] == 0x0E && v < 256)
+		chars[addr - 23606] = (int)v;
+	}
+	at = end;
+    }
+}
+
 static int holds_signature(const uchar *p, size_t len)
 {
     size_t i;
@@ -1016,6 +1062,8 @@ static void load_zx_tape(int tap)
     uchar *data;
     struct zx_stub stub[ZX_STUBS_MAX];
     int nstubs = 0, nextstub = 0;
+    int chars[256][2];        /* each program's CHARS pokes, -1 if none */
+    int charsby = 1;          /* the program that loaded the database */
 
     if (!tap && (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0))
 	die("'%s' is not a ZX Spectrum TZX tape image.", inname);
@@ -1028,6 +1076,7 @@ static void load_zx_tape(int tap)
     codebuf = malloc((size_t)filelen + 2);
     if (!img || !owner || !codebuf) die("Out of memory loading '%s'.", inname);
 
+    memset(chars, 0xFF, sizeof(chars));
     pos = tap ? 0 : 10; /* skip 10-byte TZX header */
 
     tape_parts = scan_tape_parts(raw, (size_t)filelen, tap, partprog);
@@ -1085,6 +1134,7 @@ static void load_zx_tape(int tap)
 	    {
 		loads = basic_code_loads(payload, paylen,
 					 loader_vars, want, &nwant);
+		basic_chars(payload, paylen, loader_vars, chars[curpart]);
 		nstubs = zx_loader_stubs(payload, paylen, stub);
 		nextstub = 0;
 	    }
@@ -1170,6 +1220,13 @@ static void load_zx_tape(int tap)
 	}
     }
 
+    /* Only the game's own loader sets its font: Zepherus's part 2 loader
+     * points CHARS at a font part 1 never sees. */
+    {
+	ushort at = find_signature(img, 0);
+	if (at && owner[at])
+	    charsby = owner[at];
+    }
     free(owner);
     zx_lumpsoft(img);
     /* Standard-loader game? The CODE blocks are already in place. Otherwise
@@ -1206,6 +1263,10 @@ static void load_zx_tape(int tap)
 	    inname);
     }
 tzx_found:
+    if (chars[charsby][0] >= 0)
+	img[23606] = (uchar)chars[charsby][0];
+    if (chars[charsby][1] >= 0)
+	img[23607] = (uchar)chars[charsby][1];
 
     /* Hand the RAM from 0x5C00 up to the interpreter, as a .sna does. */
     mem_base = 0x5C00;
