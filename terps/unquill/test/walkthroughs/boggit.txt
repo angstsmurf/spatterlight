@@ -235,9 +235,30 @@ west
 give barkenstone
 west
 west
-# answer the "are you sure?" question: part 3 saves its position
+# answer the "are you sure?" question, and a key press to save: part 3
+# keeps its position, and part 1 is loaded again
 y
-# The solution goes on in part 1 (W x8, S, W, W, CLIMB INTO CHEST, DROP
-# TREASURE) after loading part 3's position there; the parts only chain
-# forwards, so the script stops here.
-score
+
+# part 1 again: three key presses (title page, restore notice, picture),
+# then LOAD, as it says, for part 3's position
+
+
+
+load
+west
+west
+west
+west
+west
+# key press: picture
+
+west
+west
+west
+south
+# key press: picture
+
+west
+west
+climb into chest
+drop treasure

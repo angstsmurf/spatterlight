@@ -240,6 +240,13 @@ void undo_reset(void)
  * part (see savegame). */
 static unsigned long kept_at;
 
+/* Set when the response table has kept the position for the next part:
+ * the part ends when the game next waits for a command (see savegame). */
+static int end_at_prompt;
+
+/* Set once the player has typed LOAD in this part (see loadgame). */
+static int player_loaded;
+
 /* Handle the prompt shown after the game ends (death or victory), once the
  * game's own "would you like to play again?" message has been printed. Reads
  * a line and recognises three answers:
@@ -308,6 +315,8 @@ void initgame(void)
      * 0xFF, and what the copy reads past that is not objects (The Sea
      * Phantom has a stray 0xFE there at 225). */
     kept_at = (unsigned long)-1;
+    end_at_prompt = 0;
+    player_loaded = 0;
     NUMCAR = 0;
     for (n = 0; n < NOBJPOS; n++)
     {
@@ -369,15 +378,23 @@ int savegame(void)
 	xor ^= buf[n];
     buf[SAVE_FILE_LEN - 1] = xor;
 
-    if (in_process_table && part_save(buf, SAVE_FILE_LEN))
+    /* The game's own SAVE: from the process table, or from the response
+     * table for a way out (The Boggit's part 3, going west from the forest
+     * road, saves for part 1). */
+    if ((in_process_table || VERB < 20) && part_save(buf, SAVE_FILE_LEN))
     {
 	/* Some parts never END: the process table saves again and again
 	 * (Operation Berlin part 1), and on tape the player reset the
-	 * machine and loaded the next part. */
+	 * machine and loaded the next part. After a way out the turn goes
+	 * on, for the process table to say what to load next (Slack
+	 * Bladder's "NOW! LOAD PART TWO"), and the part ends before the
+	 * next command: The Boggit goes on as if nothing had happened. */
 	if (kept_at == input_count)
 	    return 1;
 	kept_at = input_count;
 	glk_put_string("[The position is kept for the next part.]\n");
+	if (!in_process_table)
+	    end_at_prompt = 1;
 	return 0;
     }
     fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
@@ -445,8 +462,14 @@ void loadgame(void)
 	 * for ever. A key the game asked for in between, as Robin of Sherlock
 	 * part 2 does, does not count (see input_count). */
 	/* Before the first turn (and after a restart), the game's own LOAD
-	 * takes the position the previous part kept, if there is one. */
-    if (in_process_table && TURNLO == 0 && TURNHI == 0 && load_part())
+	 * takes the position another part kept, if there is one; and so does
+	 * the player's first LOAD, whenever it comes, for the parts that say
+	 * to type LOAD when coming back from a later one (The Boggit, Slack
+	 * Bladder); on the CPC a title key press can reach the parser as a
+	 * turn first. */
+    if (((in_process_table && TURNLO == 0 && TURNHI == 0)
+	 || (!in_process_table && !player_loaded++))
+	&& load_part())
 	return;
     if (cancelled_at == input_count)
     {
@@ -701,6 +724,11 @@ void playgame(void)
 	}
 	if (r == 3)		/* END */
 	    return;
+	if (end_at_prompt)	/* the response table kept the position */
+	{
+	    end_at_prompt = 0;
+	    return;
+	}
 	wedge_objects();
 
 	tick_flags_each_turn();

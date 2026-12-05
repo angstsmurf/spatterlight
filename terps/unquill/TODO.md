@@ -563,10 +563,18 @@ Father of Darkness files, whose solution is CASA 854). Still to finish:
       are sentences, 21 in part 1 but 27 in part 2: ADVWEDGE is now read
       for it. SCORE leaves out its space before a message that goes on
       with the number ("Score: 2370/2370").
-- [ ] Suspects: Yukon's ghost message (line 28) has glyphs in place of
-      letters; Key to Time
-      Sentient tzx does not load; The Boggit's ending needs part 1 again
-      after part 3; Witch Hunt's HELP number prompt.
+- [x] Suspects, done: Yukon's ghost message had glyphs in place of "k
+      ple" in the only copy, in VICE too: repaired in gamefix.c. The Key
+      to Time Sentient tzx is Lumpsoft's: its loader XORs the text from
+      0x7D00 with a key the tape's closing tones give (0x2B); load.c tries
+      every key and keeps the one whose texts read (`zx_lumpsoft`), and the
+      game is won. The Boggit's ending needs part 1 again after part 3:
+      a last part that keeps its position now goes back to the first
+      (parts.c `first_part`), a SAVE from the response table after a
+      movement word keeps the position and ends the part before the next
+      command, and the player's first LOAD in a part takes another part's
+      position. The Boggit is won on ZX, C64 and the CPC disk.
+- [ ] Suspects: Witch Hunt's HELP number prompt.
 
 Stopped on 2026-12-03 at the weekly limit:
 - [ ] The unfinished games of b27 and b28 are in `test/walkjobs/b27r.json`

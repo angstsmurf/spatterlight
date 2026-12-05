@@ -553,8 +553,8 @@ static int offer_next_part(void)
 
 /* When a part that kept its position for the next one has ended, start
  * the next part in its place: the next on the same tape, or else the next
- * file, or else a part that was skipped (see parts.c). Returns 0 if there
- * is none. */
+ * file, or else a part that was skipped, or else the first part, once (see
+ * parts.c). Returns 0 if there is none. */
 static int load_next_part(void)
 {
     static char *owned = NULL;	/* inname, when it is ours */
@@ -575,6 +575,8 @@ static int load_next_part(void)
     next = next_part_file();
     if (!next)
 	next = part_skipped(&part);
+    if (!next)
+	next = first_part();
     if (!next)
 	return 0;
     if (!strcmp(next, inname))

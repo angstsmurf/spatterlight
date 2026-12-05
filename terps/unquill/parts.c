@@ -11,8 +11,14 @@
  * also with no dialog, as long as it was saved by another part of the
  * same game.
  *
- * A LOAD or SAVE the player asks for (a response table entry, or #save and
- * #restore) always opens the dialog.
+ * Some parts end at the player's command instead: a way out of the map
+ * asks "are you sure?" and saves from the response table (Slack Bladder,
+ * The Boggit's part 3), and some parts say to type LOAD when coming back
+ * from a later one. A SAVE from the response table after a movement word
+ * keeps the position the same way, and the part ends before the next
+ * command; the player's first LOAD in a part takes a position another part
+ * kept. Any other LOAD or SAVE the player asks for (a response table
+ * entry, or #save and #restore) opens the dialog.
  *
  * The parts' files are the same game when they are in the same folder and
  * their names only differ at the part's number or letter: "Very Big Cave
@@ -37,6 +43,10 @@
  * it, and is played once that one has kept its own. The Big Sleaze goes
  * SLEAZE1, SLEAZE3, SLEAZE2 (and on its tapes and disks part 1, part 3,
  * part 2): SLEAZE2, loaded after SLEAZE1, only says to load part 3.
+ *
+ * A last part that keeps its position goes back to the first, once: The
+ * Boggit's part 3 says to load part 1 and reload the position there, where
+ * the player types LOAD.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -64,6 +74,9 @@ static unsigned long loaded_at = (unsigned long)-1;
  * it has been. */
 static char *skipped;
 static int skipped_part, retried;
+
+/* Set once the last part has gone back to the first (see first_part). */
+static int returned;
 
 /* The last component of a path, which may be the whole path. */
 static const char *base_name(const char *path)
@@ -383,5 +396,51 @@ char *part_skipped(int *part)
     *part = skipped_part;
     skipped = NULL;
     retried = 1;
+    return path;
+}
+
+/* The path of the first part's file, to be freed, once the last part has
+ * kept its position and there is no part after it (see part_skipped), or
+ * NULL: once only. The first is the file in the game's folder, with its
+ * extension, whose name is an earlier part's than every other's; of
+ * several, the shortest name. A part on the same tape or disk is the
+ * caller's to find: this says only whether to go back, as the path of
+ * the file the game is in. */
+char *first_part(void)
+{
+    const char *base = base_name(inname), *ext = strrchr(base, '.');
+    size_t dirlen = (size_t)(base - inname);
+    char dir[1024], best[PART_NAME_MAX] = "", *path;
+    struct dirent *ent;
+    DIR *d;
+
+    if (returned || dirlen >= sizeof dir)
+	return NULL;
+    returned = 1;
+    snprintf(best, sizeof best, "%s", base);
+    if (dirlen)
+	memcpy(dir, inname, dirlen);
+    else
+	dir[dirlen++] = '.';
+    dir[dirlen] = 0;
+    if ((d = opendir(dir)) != NULL)
+    {
+	while ((ent = readdir(d)) != NULL)
+	    if (strlen(ent->d_name) < sizeof best
+		&& same_extension(ent->d_name, ext)
+		&& (is_later_part(ent->d_name, best)
+		    || (!is_later_part(best, ent->d_name)
+			&& is_later_part(ent->d_name, base)
+			&& strlen(ent->d_name) < strlen(best))))
+		snprintf(best, sizeof best, "%s", ent->d_name);
+	closedir(d);
+    }
+    if ((!strcmp(best, base) && tape_part <= 1)
+	|| !(path = malloc(dirlen + strlen(best) + 2)))
+	return NULL;
+    if (base == inname)
+	snprintf(path, dirlen + strlen(best) + 2, "%s", best);
+    else
+	snprintf(path, dirlen + strlen(best) + 2, "%.*s%s", (int)dirlen, inname, best);
     return path;
 }
