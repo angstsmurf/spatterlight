@@ -32,6 +32,7 @@ Capture cap = { .attr = 0x38 };
  * stand for (char_uni), so a KOI-7 game shows Cyrillic. */
 void out_char(uchar c)
 {
+    op_flush();
     screen_flush();
     glk_put_char_uni(char_uni(c));
 }
@@ -61,6 +62,7 @@ void sb_putc(strbuf *sb, char c)
  * that normal (non-description) output is unaffected. */
 void put_ch(char c)
 {
+    op_flush();
     if (cap.on)
 	sb_putc(&cap.text, c);
     else
@@ -69,6 +71,7 @@ void put_ch(char c)
 
 void put_str(char *s)
 {
+    op_flush();
     if (cap.on)
 	while (*s)
 	    sb_putc(&cap.text, *s++);
@@ -84,6 +87,7 @@ void put_line_break(void)
 {
     if (cap.on)
 	sb_putc(&cap.raw, '\n');
+    raw_log('\n');
     put_ch('\n');
 }
 
@@ -138,6 +142,7 @@ void opattr(uchar code, uchar value)
 
 void status_begin(void)
 {
+    op_flush();
     screen_flush();
     pad_reset();
     cap.text.len = 0;
@@ -145,6 +150,7 @@ void status_begin(void)
     cap.glyphs = 0;
     cap.attr = plain_attr();
     cap.on = 1;
+    raw_log_mark("begin");
 }
 
 /* Whether a cell has a paper of its own: its paper, or with inverse its ink,
@@ -704,6 +710,7 @@ void screen_flush(void)
  * sized by (glyph_cell_size). */
 void status_end(void)
 {
+    op_flush();
     cap.on = 0;
     xpos = 0;		/* buffer output that follows starts at column 0 */
 
@@ -715,6 +722,7 @@ void status_end(void)
     glk_set_window(mainwin);
     if (cap.glyphs || screen_laid_out())
     {
+	raw_log_mark("screen");
 	if (arch == ARCH_CPC)
 	    screen_pending = 1;	/* printed with the inks it is shown in */
 	else
@@ -742,6 +750,7 @@ void status_bar(void (*print)(void), int col)
     int x = xpos, space = op_space, linefeed = op_linefeed;
 
     screen_flush();
+    op_flush();
     saved = cap;
     memset(&cap, 0, sizeof cap);
     cap.attr = plain_attr();
@@ -749,6 +758,7 @@ void status_bar(void (*print)(void), int col)
     xpos = col;
     op_space = op_linefeed = 0;
     print();
+    op_flush();
     cap.on = 0;
     xpos = x;
     op_space = space;
@@ -806,14 +816,19 @@ static void laid_out(void (*print)(uchar), uchar n)
 
     /* Capture it as a description is, in buffers of its own: the
      * description's are kept for laying it out again. */
+    op_flush();
     saved = cap;
     memset(&cap, 0, sizeof cap);
     cap.attr = plain_attr();
     cap.on = 1;
+    raw_log_mark("begin");
     print(n);
+    op_flush();
     cap.on = 0;
 
     screen = cap.glyphs;
+    if (screen)
+	raw_log_mark("screen");
     if (screen && saved_xpos)
 	out_char('\n');	/* laid out from a line of its own */
     if (screen)

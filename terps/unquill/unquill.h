@@ -48,6 +48,9 @@ ushort zword(ushort);
 void clrscr(void);
 void oneitem(ushort,uchar);
 void opch32(char);
+void op_flush(void);		/* output.c: what opch32 holds back */
+void raw_log(char ch);		/* see UNQUILL_RAWLOG (output.c) */
+void raw_log_mark(const char *what);	/* see UNQUILL_RAWLOG (output.c) */
 void opgfx(uchar);		/* graphics character 128-164, inline */
 int glyph_drawable(uchar);	/* whether draw_glyph() can draw it */
 int font_glyph(uchar);		/* the graphic a font symbol is, or 0 */

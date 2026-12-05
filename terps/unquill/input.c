@@ -28,6 +28,7 @@ static void player_chose(void)
  * the caller to pass on itself. */
 static void wait_for_input(event_t *ev, int timer_ends)
 {
+    op_flush();
     screen_flush();
     while (1)
     {

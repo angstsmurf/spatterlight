@@ -68,6 +68,11 @@ if [ "$1" = --group ]; then
 		grep -v '^#' "walkthroughs/$script" > "$work/input"
 		# The glyph atlas UnQuill writes to TMPDIR goes into $work, removed
 		# at exit.
+		# With WALK_RAWLOG set to a folder, the game's text before it is
+		# reflowed goes to NAME.raw there, for wrapcheck.py.
+		if [ -n "$WALK_RAWLOG" ]; then
+			export UNQUILL_RAWLOG="$WALK_RAWLOG/$name.raw"
+		fi
 		(cd "$work/run" && export TMPDIR="$work" && ulimit -f 409600 && ulimit -t 60 && \
 			"$here/unquill_cli" $partopt "$path" < "$work/input" \
 			> "$here/out/walk/$name.txt" 2>/dev/null)
