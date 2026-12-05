@@ -289,6 +289,12 @@ initgame), each naming the sizes again.
       a-code guessed at Welladay, so Babel now lets a module's guess yield
       to a later module that claims the file outright. The app's `.dsk`
       allow-list in GameImporter.m includes `quill`.
+- [x] Sub Sunk's rooms are walled with plain "/", "|", ":" and "( )"
+      between rows of coloured graphics. Each plain punctuation mark made
+      its row text, printed in the proportional font, and the coloured rows
+      next to it could then not be one picture either, so the rows came out
+      different widths. Plain punctuation now counts as part of a picture
+      row (row_coloured in screen.c), unless VoiceOver is on.
 
 ## Spectrum tapes, +3 disks and early runners — done
 

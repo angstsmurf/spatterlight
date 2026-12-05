@@ -187,8 +187,11 @@ static int frame_glyph(uchar ch)
  * of the Rings' runes). Coloured letters among at least twice as many
  * coloured graphics are a label painted in the picture (Sub Sunk's "COLD
  * ROOM" sign, the "N" on its map), unless VoiceOver is on: then the row is
- * printed cell by cell, its letters as text. Lines and shading in a
- * coloured ink are a frame, not a picture (frame_glyph). */
+ * printed cell by cell, its letters as text. Punctuation on the plain
+ * colours is drawn with the picture: Sub Sunk's rooms are walled with "/"
+ * and "|" between rows of graphics, and printed as text those rows were a
+ * different width from the rest. Lines and shading in a coloured ink are a
+ * frame, not a picture (frame_glyph). */
 static int row_coloured(const screen_row *row, uchar plain)
 {
     int i, coloured = 0, letters = 0, graphics = 0;
@@ -199,6 +202,8 @@ static int row_coloured(const screen_row *row, uchar plain)
 
 	if (row->cells[i] < 256 && row->cells[i] != ' ')
 	{
+	    if (!c && ispunct(row->cells[i]) && !voiceover())
+		continue;	/* a line drawn with "/" and "|" (Sub Sunk) */
 	    if (!c || voiceover())
 		return 0;
 	    letters++;
