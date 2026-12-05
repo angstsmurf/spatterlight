@@ -292,9 +292,19 @@ initgame), each naming the sizes again.
 - [x] Babel's `quill.c` claims a Spectrum `.tap` when its blocks cover
       the file and one holds the colour table (and is no PAW snapshot):
       155 of the test corpus's tapes, none of Level 9's, Scott's or
-      Taylor's. 23 of them do not load yet, as with `.tzx`, which is
-      claimed the same way: Behind Closed Doors 5 and 6, Theseus,
-      Survival, Bugsy's repacked tape, Ayforia Kingdom and others.
+      Taylor's. 23 of them did not load: ten are PAW games (below) and
+      13 have loaders UnQuill does not follow yet.
+- [x] PAW games are not claimed. PAW's runner has the colour table too,
+      followed by the start and end of its fonts (0x944E, then one or
+      more 0x300-byte fonts on), the test find_database makes. Babel
+      makes it on every signature of a tape, a `.z80` and a raw snapshot:
+      one PAW signature makes the file PAW's, though a PAW block may also
+      hold a coincidental colour run (Na Balkanu Nista Novo). 27 files of
+      the corpus are no longer claimed, all PAW games, none of which
+      loaded: Survival, Na Balkanu Nista Novo, Nythyhel, Theseus and the
+      Minotaur, Behind Closed Doors 5 and 6 (their runners name the
+      overlay "A:PAWOVR.2"), the Zenobi tapes of River Software's games,
+      El Gato con Botas and The Prince of Tyndal's side B.
 - [x] Sub Sunk's rooms are walled with plain "/", "|", ":" and "( )"
       between rows of coloured graphics. Each plain punctuation mark made
       its row text, printed in the proportional font, and the coloured rows
@@ -317,15 +327,15 @@ initgame), each naming the sizes again.
 - [x] A backspace prints nothing and moves the column back; the early
       runners' cursor system message (28) is not printed.
 - [ ] Not done: the Zenobi +3 disks (April 7th, Behold Atlantis, A Serpentine
-      Tale, Bulbo, Curse of Calutha, Deek's Deeds) and Behind Closed Doors
-      5 and 6 (disk and tape). They run a 128K runner that pages the game
+      Tale, Bulbo, Curse of Calutha, Deek's Deeds). (Behind Closed Doors 5
+      and 6, once listed here, are PAW games.) They run a 128K runner that pages the game
       in from banks their own loaders lay out; their tapes and snapshots,
       where there are any, load. Bugsy's `.tap` is a repacked turbo tape;
       its `.tzx` loads. Side-2 and data tapes (Bored of the Rings, Bulbo,
       Cuddles, Astrologer's Crown, Harvesting Moon) hold no runner.
 - [x] `.mgt` (+D) disk images load: Zenobi's are 48K snapshots, one for
       each part, so the +3 titles above play from these (all but Behind
-      Closed Doors 5 and 6, whose snapshot is of the 128K runner). The
+      Closed Doors 5 and 6, PAW games). The
       eleven with a walkthrough win it. Babel and the app know `.mgt`
       (not yet tried in the app).
 - [x] Beatle Quest's `.tzx` loads (pure data, tone and pulse blocks).

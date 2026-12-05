@@ -58,6 +58,7 @@
 - Some ZX Spectrum games that store their text uncompressed use BASIC keywords in it, such as *Murder Hunt* and *Castle of the Skull Lord*. The keywords are printed.
 - "I don't understand" no longer runs into the next prompt.
 - Games made with Gilsoft's PAW are named as such in an error message, instead of failing with "Invalid address".
+- PAW games on tape (.tap and .tzx), such as *Theseus and the Minotaur* and the Zenobi re-releases of River Software's games, are no longer added to the library as Quill games.
 - The Commodore 64's graphics characters, reverse video and colours are drawn, so the title box of *Yellow Peril* and the rooms of *Subsunk* are pictures.
 - The Swedish game *De Vises Sten* shows its pictures, and it, *Brook the Barbarian* and *Herrgården* print their å, ä and ö.
 - ZX Spectrum games show their user-defined graphics and the block graphics in the text, drawn in the text's colour, where they printed question marks: *The Boggit* writes DELTA 4 and the first letters of its authors' names with them. The © and £ signs print as themselves.

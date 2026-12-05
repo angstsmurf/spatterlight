@@ -182,6 +182,20 @@ static int quill_header_plausible(const unsigned char *buf, int32 buflen,
     return 1;
 }
 
+/* Whether the colour table at `sig` is PAW's: its runner has the colours
+ * too, followed by the start and end of its fonts, 0x944E and one or more
+ * 0x300-byte fonts on (UnQuill's find_database tells them apart so). */
+static int sig_is_paw(const unsigned char *sig, int32 avail)
+{
+    unsigned start, end;
+
+    if (avail < 23)
+        return 0;
+    start = sig[19] | (sig[20] << 8);
+    end = sig[21] | (sig[22] << 8);
+    return start == 0x944E && end > start && (end - start) % 0x300 == 0;
+}
+
 /* Scan a decoded 48K Spectrum image (base address 0x4000) for the Quill
  * colour-definition table, then confirm a plausible database header follows
  * (skipping coincidental colour-table matches). */
@@ -199,17 +213,24 @@ static int z80_image_is_quill(const unsigned char *img, int32 len)
     return 0;
 }
 
-/* Whether a block's data holds the Quill colour-definition table. */
+/* Whether a block's data holds the Quill colour-definition table: 1 if it
+ * does, 0 if not, and -1 if it holds PAW's, which makes the tape a PAW
+ * game's whatever else it holds. */
 static int block_is_quill(const unsigned char *data, int32 dlen)
 {
     int32 n;
+    int found = 0;
 
     for (n = 0; n + 10 < dlen; n++)
         if (data[n]   == 0x10 && data[n+2]  == 0x11 &&
             data[n+4] == 0x12 && data[n+6]  == 0x13 &&
             data[n+8] == 0x14 && data[n+10] == 0x15)
-            return 1;
-    return 0;
+        {
+            if (sig_is_paw(data + n, dlen - n))
+                return -1;
+            found = 1;
+        }
+    return found;
 }
 
 /* Walk a TZX tape image and scan every standard/turbo speed data block for the
@@ -219,6 +240,7 @@ static int block_is_quill(const unsigned char *data, int32 dlen)
 static int tzx_is_quill(const unsigned char *sf, int32 extent)
 {
     int32 pos = 10; /* skip 10-byte TZX header */
+    int found = 0;
 
     while (pos < extent) {
         int id = sf[pos++];
@@ -269,10 +291,16 @@ static int tzx_is_quill(const unsigned char *sf, int32 extent)
 
         if (pos > extent || dlen < 2 || !data) { continue; }
 
-        if (dlen >= 12 && block_is_quill(data, dlen))
-            return 1;
+        if (dlen >= 12) {
+            int q = block_is_quill(data, dlen);
+
+            if (q < 0)
+                return 0;
+            if (q)
+                found = 1;
+        }
     }
-    return 0;
+    return found;
 }
 
 /* A Spectrum .tap tape image: the blocks of a TZX file without the block
@@ -282,6 +310,7 @@ static int tzx_is_quill(const unsigned char *sf, int32 extent)
 static int tap_is_quill(const unsigned char *sf, int32 extent)
 {
     int32 pos = 0;
+    int found = 0;
 
     while (pos + 2 <= extent) {
         int32 len = sf[pos] | (sf[pos+1] << 8);
@@ -294,11 +323,14 @@ static int tap_is_quill(const unsigned char *sf, int32 extent)
         return 0;
     for (pos = 0; pos < extent; pos += 2 + (sf[pos] | (sf[pos+1] << 8))) {
         int32 len = sf[pos] | (sf[pos+1] << 8);
+        int q = len >= 12 ? block_is_quill(sf + pos + 2, len) : 0;
 
-        if (len >= 12 && block_is_quill(sf + pos + 2, len))
-            return !buffer_is_paw(sf + pos + 2, len);
+        if (q < 0 || (q && buffer_is_paw(sf + pos + 2, len)))
+            return 0;
+        if (q)
+            found = 1;
     }
-    return 0;
+    return found;
 }
 
 /* An MGT (+D) disk image: Zenobi's Quill games are on them as 48K snapshots.
@@ -439,8 +471,9 @@ static int32 claim_story_file(void *storyvp, int32 extent)
 	 if (img)
 	 {
 	     /* A PAW development snapshot can carry the Quill colour-table
-	      * pattern by coincidence; reject it before claiming it as Quill. */
-	     int paw = buffer_is_paw(img, dlen);
+	      * pattern by coincidence, and a PAW game its runner's; reject
+	      * them before claiming it as Quill. */
+	     int paw = buffer_is_paw(img, dlen) || block_is_quill(img, dlen) < 0;
 	     int ok = !paw && z80_image_is_quill(img, dlen);
 	     free(img);
 	     if (paw)
@@ -473,9 +506,12 @@ static int32 claim_story_file(void *storyvp, int32 extent)
      if (extent < seekpos + mem_size)
 	 return INVALID_STORY_FILE_RV;
 
-     /* An uncompressed PAW snapshot exposes the editor text directly; reject
-      * it before the (loose) colour-table scan can misclaim it as Quill. */
-     if (arch == ARCH_SPECTRUM && buffer_is_paw((const unsigned char *)zxmemory, extent))
+     /* An uncompressed PAW snapshot exposes the editor text directly, and a
+      * PAW game its runner's colour table; reject either before the (loose)
+      * colour-table scan can misclaim it as Quill. */
+     if (arch == ARCH_SPECTRUM &&
+	 (buffer_is_paw((const unsigned char *)zxmemory, extent) ||
+	  block_is_quill((const unsigned char *)zxmemory, extent) < 0))
 	 return INVALID_STORY_FILE_RV;
 
      found = 0;
