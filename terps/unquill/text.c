@@ -65,7 +65,18 @@ static const ushort early_sys_site[EARLY_SYSMESS] = {
     0x6581, 0x65D5, 0x65E8, 0x6603, 0x6636, 0x663F, 0x6644, 0x664D,
     0x6656, 0x6681, 0x6693, 0x683E, 0x68D3
 };
-static char early_sys_sites;
+/* Die Strumpfovi's runner, which draws pictures and lists what is carried
+ * in a panel of its own, is the same code moved about, less the messages
+ * of the inventory, QUIT, the turns, PAUSE and wearing. Its "I'm not
+ * wearing it", "my hands are full" and "I'm already wearing it" sites load
+ * addresses its pictures have since taken over. Those are 0: none. */
+static const ushort strumpf_sys_site[EARLY_SYSMESS] = {
+    0x621D, 0x62E4, 0x634C, 0x6353, 0x635A, 0x6361, 0x6382, 0x63F1,
+    0x63FB, 0,      0,      0,      0,      0x6588, 0,      0x65A2,
+    0,      0,      0,      0x6616, 0,      0,      0x6668, 0x6671,
+    0x667A, 0x66A5, 0,      0x6870, 0
+};
+static const ushort *early_sys_sites;
 
 static int runner_has(ushort addr, const uchar *code, size_t len)
 {
@@ -103,8 +114,13 @@ void early_text_init(void)
 	runner_wraps = 1;
 	early_dict = zword(0x6D3B + sizeof lance_dict);
     }
-    early_sys_sites = zmem(early_sys_site[0]) == 0x21
-	&& zword(early_sys_site[0] + 1) == sysbase;
+    early_sys_sites = NULL;
+    if (zmem(early_sys_site[0]) == 0x21
+	&& zword(early_sys_site[0] + 1) == sysbase)
+	early_sys_sites = early_sys_site;
+    else if (zmem(strumpf_sys_site[0]) == 0x21
+	&& zword(strumpf_sys_site[0] + 1) == sysbase)
+	early_sys_sites = strumpf_sys_site;
 }
 
 /* Fortress of Keler's entries end in a 0. */
@@ -230,11 +246,17 @@ void sysmess_text(uchar sysno)
 	oneitem(sysbase, sysno);
 	return;
     }
-    if (early_sys_sites && sysno < EARLY_SYSMESS
-	&& zmem(early_sys_site[sysno]) == 0x21)
+    if (early_sys_sites && sysno < EARLY_SYSMESS)
     {
-	print_text_at(zword(early_sys_site[sysno] + 1));
-	return;
+	ushort site = early_sys_sites[sysno];
+
+	if (!site)
+	    return;
+	if (zmem(site) == 0x21)
+	{
+	    print_text_at(zword(site + 1));
+	    return;
+	}
     }
     while (sysno--)
 	while (0xFF - zmem(addr++) != 0x1F)

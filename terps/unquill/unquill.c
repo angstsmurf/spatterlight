@@ -242,7 +242,8 @@ int glkunix_startup_code(glkunix_startup_t *data)
  * LD BC,len, then a loop of LD A,(HL); XOR 0xFF; LD (HL),A, at 0x5F27. A
  * tape holds them as they were saved, so that is done here, unless they
  * already end in the complemented 0x1F, as in a snapshot of a game that has
- * started. */
+ * started. Die Strumpfovi's runner, which draws pictures, does other
+ * things between the JR NC and the LD HL,sysbase (0x699C), at 0x621D. */
 static ushort early_runner_sysbase(ushort zxptr)
 {
     static const uchar print[] = { 0xFE, 0xFD, 0x30, 0x11, 0x21 };
@@ -254,6 +255,11 @@ static ushort early_runner_sysbase(ushort zxptr)
     for (a = mem_base; a + 16 < zxptr && !sysbase; a++)
 	if (!memcmp(zxmemory + (a - mem_base), print, sizeof(print)))
 	    sysbase = zword(a + 5);
+    for (a = mem_base; a + 32 < zxptr && !sysbase; a++)
+	if (!memcmp(zxmemory + (a - mem_base), print, 3))
+	    for (at = a + 4; at < a + 20 && !sysbase; at++)
+		if (zmem(at) == 0x21 && zmem(at + 3) == 0xCD)
+		    sysbase = zword(at + 1);
     if (!sysbase)
 	return 0;
     for (a = mem_base; a + 16 < zxptr; a++)
@@ -328,6 +334,12 @@ static void parse_header(ushort zxptr)
     nobj = zmem(zxptr + 1);
     nloc = zmem(zxptr + 2);
     nmsg = zmem(zxptr + 3);
+    if (!dbver && early_counts[0])
+    {
+	nobj = early_counts[0];
+	nloc = early_counts[1];
+	nmsg = early_counts[2];
+    }
     if (dbver)
     {
 	++zxptr;	/* a later header has one byte more */

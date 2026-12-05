@@ -174,6 +174,9 @@ extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
 extern uchar zx_clock, zx_clock_hour, zx_clock_day;
 extern char dbver;		/* 0: an early Spectrum game; 5: C64;
 				 * 10: a later Spectrum game, or CPC */
+extern int early_counts[3];	/* an early game's objects, locations and
+				 * messages, when its header does not hold
+				 * them (Die Strumpfovi), or 0 */
 extern ushort vocab, dict;	/* the vocabulary; the text compression
 				 * dictionary (later games) */
 extern ushort loctab, objtab, msgtab;	/* location, object and message texts */

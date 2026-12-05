@@ -322,12 +322,18 @@ initgame), each naming the sizes again.
 - [x] Bugsy (both parts) and Star Reporter: the CODE block unpacks itself,
       backwards LZ with a marker byte, then backwards run-length.
       zx_unpack() in load.c does both statically from the stub's operands.
-- [ ] Die Strumpfovi (`.tap`, `.tzx` and `.z80` alike) has a modified
-      runner: header bytes sig+15/16 hold a pointer to its picture table
-      (0x6C94) instead of the location and message counts (57 and 31). The
-      early layout's table pointers are right, but UnQuill takes the late
-      one and fails with "Invalid address 0200". It needs the counts
-      derived from the tables.
+- [x] Die Strumpfovi has a modified runner: header bytes sig+14/15/16
+      hold the last location drawn and a pointer to its picture table
+      (0x6C94), not the counts. The counts now come from the tables, as each
+      table of texts is followed by the first text of the next
+      (early_derived_counts() in load.c, and zx_quill_consistent() for tapes).
+      Its system messages are found after the dark check's CP 0xFD; JR NC,
+      and strumpf_sys_site (text.c) maps those it has; it lacks the
+      inventory, QUIT, turns and PAUSE messages.
+      Open: its location pictures (table at 0x6C94, its own drawing code) and
+      the inventory panel it draws (0x6519) are not shown, and SMRKCI.Z80 is
+      a 128K snapshot saved at the BASIC's PAUSE 0, before RANDOMIZE USR 24200
+      unpacks the game with a packer of its own (0xCDAD); Smrkci_Sl.tzx plays.
 - [x] Sub Sunk's rooms are walled with plain "/", "|", ":" and "( )"
       between rows of coloured graphics. Each plain punctuation mark made
       its row text, printed in the proportional font, and the coloured rows

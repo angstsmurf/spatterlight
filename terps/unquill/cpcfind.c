@@ -18,42 +18,21 @@
 
 typedef unsigned char uchar;
 
-/* Test whether a Quill database is self-consistent when the buffer 'buf'
- * (length 'len', signature at byte offset 'sigoff') is loaded at absolute
- * address 'base', interpreted with the early (late=0) or later (late=1) header
- * layout. The header stores absolute addresses for its tables, so only the
- * correct base makes every table pointer -- and every word-sized entry within
- * the location, object, message and connection tables -- fall inside the loaded
- * image. Returns 1 when all those pointers are in range. */
-int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
-			unsigned base, int late)
+/* For zx_quill_consistent(): whether the tables of `nobj` objects,
+ * `nloc` locations and `nmsg` messages, and each of their entries, lie
+ * within the image. */
+static int tables_fit(const uchar *buf, size_t len, unsigned base,
+			    unsigned nobj, unsigned nloc, unsigned nmsg,
+			    unsigned objtab, unsigned loctab, unsigned msgtab,
+			    unsigned conntab)
 {
-    unsigned end = base + (unsigned)len;
-    size_t   zp  = sigoff + 13 + (late ? 1 : 0);   /* buffer offset of zxptr */
-    unsigned nobj, nloc, nmsg, i;
-    unsigned resptab, proctab, objtab, loctab, msgtab, conntab, vocab;
+    unsigned end = base + (unsigned)len, i;
 
 #define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
 #define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
-
-    if (sigoff + 34 >= len) return 0;              /* header must fit in buffer */
-
-    nobj = buf[sigoff + 14];
-    nloc = buf[sigoff + 15];
-    nmsg = buf[sigoff + 16];
     if (!nobj || !nloc || !nmsg) return 0;
-
-    resptab = W16(zp + 4);
-    proctab = W16(zp + 6);
-    objtab  = W16(zp + 8);
-    loctab  = W16(zp + 10);
-    msgtab  = W16(zp + 12);
-    conntab = W16(zp + 14 + (late ? 2 : 0));
-    vocab   = late ? W16(zp + 18) : W16(zp + 16);
-
     /* The header pointers, and the full extent of each word-pointer table,
      * must lie within the loaded image. */
-    if (!INIMG(resptab) || !INIMG(proctab) || !INIMG(vocab))   return 0;
     if (!INIMG(objtab)  || !INIMG(objtab  + 2*nobj))           return 0;
     if (!INIMG(loctab)  || !INIMG(loctab  + 2*nloc))           return 0;
     if (!INIMG(msgtab)  || !INIMG(msgtab  + 2*nmsg))           return 0;
@@ -66,6 +45,67 @@ int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
     for (i = 0; i < nloc; i++) if (!INIMG(W16(conntab - base + 2*i))) return 0;
 
     return 1;
+
+#undef W16
+#undef INIMG
+}
+
+/* Test whether a Quill database is self-consistent when the buffer 'buf'
+ * (length 'len', signature at byte offset 'sigoff') is loaded at absolute
+ * address 'base', interpreted with the early (late=0) or later (late=1) header
+ * layout. The header stores absolute addresses for its tables, so only the
+ * correct base makes every table pointer -- and every word-sized entry within
+ * the location, object, message and connection tables -- fall inside the loaded
+ * image. Returns 1 when all those pointers are in range. */
+int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
+			unsigned base, int late)
+{
+    unsigned end = base + (unsigned)len;
+    size_t   zp  = sigoff + 13 + (late ? 1 : 0);   /* buffer offset of zxptr */
+    unsigned nobj, nloc, nmsg;
+    unsigned resptab, proctab, objtab, loctab, msgtab, conntab, vocab;
+
+#define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
+#define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
+
+    if (sigoff + 34 >= len) return 0;              /* header must fit in buffer */
+
+    nobj = buf[sigoff + 14];
+    nloc = buf[sigoff + 15];
+    nmsg = buf[sigoff + 16];
+
+    resptab = W16(zp + 4);
+    proctab = W16(zp + 6);
+    objtab  = W16(zp + 8);
+    loctab  = W16(zp + 10);
+    msgtab  = W16(zp + 12);
+    conntab = W16(zp + 14 + (late ? 2 : 0));
+    vocab   = late ? W16(zp + 18) : W16(zp + 16);
+
+    if (!INIMG(resptab) || !INIMG(proctab) || !INIMG(vocab))   return 0;
+    if (!late && !tables_fit(buf, len, base, nobj, nloc, nmsg,
+				   objtab, loctab, msgtab, conntab))
+    {
+	/* Die Strumpfovi's runner keeps other things where the header has
+	 * the numbers; an early database's tables give them too (see
+	 * early_derived_counts() in load.c). */
+	unsigned t[4] = { objtab, loctab, msgtab, conntab }, n[3], k, nx;
+
+	for (k = 0; k < 3; k++)
+	{
+	    if (!INIMG(t[k + 1]) || t[k + 1] + 1 >= end)
+		return 0;
+	    nx = W16(t[k + 1] - base);
+	    if (nx <= t[k] || (nx - t[k]) % 2 || nx - t[k] > 2 * 255)
+		return 0;
+	    n[k] = (nx - t[k]) / 2;
+	}
+	nobj = n[0];
+	nloc = n[1];
+	nmsg = n[2];
+    }
+    return tables_fit(buf, len, base, nobj, nloc, nmsg,
+			    objtab, loctab, msgtab, conntab);
 
 #undef W16
 #undef INIMG

@@ -1212,11 +1212,10 @@ static int probe_in_ram(long addr)
     return addr >= mem_base && probe_byte(addr) >= 0;
 }
 
-static int early_layout_fits(ushort zxptr)
+static int early_layout_fits(ushort zxptr, int nloc_, int nmsg_)
 {
     long loc, msg;
     int n, i, ends = 0;
-    int nloc_ = probe_byte(zxptr + 2), nmsg_ = probe_byte(zxptr + 3);
 
     if (nloc_ < 0 || nmsg_ < 0)
 	return 0;
@@ -1240,6 +1239,34 @@ static int early_layout_fits(ushort zxptr)
     for (n = 1; n < nmsg_; n++)
 	ends += probe_byte(probe_word(msg + 2 * n) - 1) == 0xE0;
     return 2 * ends >= (nloc_ > 0 ? nloc_ - 1 : 0) + (nmsg_ > 0 ? nmsg_ - 1 : 0);
+}
+
+/* The numbers of objects, locations and messages of an early database,
+ * from where its tables are: each table of texts is followed by the first
+ * text of the next, and the message table by the first connection list.
+ * So it is in every early game; Die Strumpfovi's runner, which draws
+ * pictures, keeps a variable and its picture table's address where the
+ * header has the numbers. Returns 0 if they make no sense. */
+static int early_derived_counts(ushort zxptr, int *nobj_, int *nloc_,
+				int *nmsg_)
+{
+    long tab[4], next[3];
+    int k, n[3];
+
+    for (k = 0; k < 4; k++)
+	tab[k] = probe_word(zxptr + 8 + 2 * k);	/* obj, loc, msg, conn */
+    for (k = 0; k < 3; k++)
+    {
+	next[k] = probe_word(tab[k + 1]);
+	if (tab[k] < 0 || next[k] <= tab[k] || (next[k] - tab[k]) % 2
+	    || next[k] - tab[k] > 2 * 255)
+	    return 0;
+	n[k] = (int)(next[k] - tab[k]) / 2;
+    }
+    *nobj_ = n[0];
+    *nloc_ = n[1];
+    *nmsg_ = n[2];
+    return 1;
 }
 
 /* How many entries of a later Spectrum database's response and process
@@ -1747,8 +1774,25 @@ ushort find_database(void)
 	    die("%s is a PAW game, which UnQuill does not play.", inname);
 	fprintf(stderr, "Quill signature found.\n");
 	/* The header follows the 12-byte signature and one more byte. */
-	if (!dbver && !early_layout_fits((ushort)(sig + 13)))
-	    dbver = 10;
+	memset(early_counts, 0, sizeof early_counts);
+	if (!dbver)
+	{
+	    ushort h = (ushort)(sig + 13);
+	    int no, nl, nm;
+
+	    if (early_layout_fits(h, probe_byte(h + 2), probe_byte(h + 3)))
+		;
+	    else if (arch == ARCH_SPECTRUM
+		     && early_derived_counts(h, &no, &nl, &nm)
+		     && early_layout_fits(h, nl, nm))
+	    {
+		early_counts[0] = no;
+		early_counts[1] = nl;
+		early_counts[2] = nm;
+	    }
+	    else
+		dbver = 10;
+	}
 	if (dbver == 10)
 	    pick_action_numbering((ushort)(sig + 13));
 	return (ushort)(sig + 13);
