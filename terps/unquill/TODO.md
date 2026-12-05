@@ -231,8 +231,9 @@ initgame), each naming the sizes again.
 
 - [x] `.cdt` (TZX blocks) and `.dsk` (standard and extended, data, system
       and +3 formats) images load: the database is found in the AMSDOS
-      file loaded at 0x0898 or 0x0E48 and runs from 0x1BD1. Of 163 CPC
-      images in the corpus, 120 load.
+      file loaded at 0x0898 or 0x0E48 and runs from 0x1BD1. Of the 141 CPC
+      `.dsk` and `.cdt` images in the corpus, 135 load (2026-12-05); the
+      other six hold no Quill game (Frankenstein is GAC).
 - [x] `expch_cpc` follows the runner's print routine (Lords of Magic
       0x1981, Flook 0x1938): codes 0-9 set pen, paper and inverse, 0x0D
       ends the line, 0x14 pads the row, other codes below 0x20 move left.
@@ -259,8 +260,13 @@ initgame), each naming the sizes again.
       Comte Frozarda) are one file loaded at 0x0040 and packed by a third
       run-length packer, run from 0xBE80; `cpc_unrun_xn` unpacks them. All
       three load; there are no scripts for them yet.
-- [ ] Not done: pen and paper colours, and the images that do not load:
-      Action Pack, CPC Computing 10 side A and Load'n'Run 4 side B. The +3 Zenobi disks are left out on purpose.
+- [x] The three compilation sides that do not load hold no Quill game:
+      Action Pack side A is the Bleepload half of the compilation (its
+      adventure, on side B, loads), CPC Computing 10 side A only lists
+      Colossus in its contents program (the game is on side B), and
+      Load'n'Run 4 side B is Orion X, El Foso and Surveyor 6. None has
+      Quill text, plain or inverted.
+- [ ] Not done: pen and paper colours. The +3 Zenobi disks are left out on purpose.
 
 ## Spectrum tapes, +3 disks and early runners — done
 
