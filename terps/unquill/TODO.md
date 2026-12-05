@@ -275,11 +275,13 @@ initgame), each naming the sizes again.
       one (SCR SET INK), and on Wolfman's runner INK sets pen 1 and PAPER
       sets pen 0. Coloured cells are drawn in the CPC's own letters, now in
       cpc_font.h from 0x20. Colours 27-31 are the hardware's spare codes.
-- [ ] Not done: an ink change only colours what is printed after it. On the
-      CPC it recolours the whole screen at once. Sub Sunk sets pen 3 to
-      pastel yellow after it describes the room, so its first room shows
-      bright yellow until the next turn. The +3 Zenobi disks are left out
-      on purpose.
+- [x] An INK recolours the whole screen at once, and Sub Sunk's process
+      table sets each room's pens 2 and 3 every turn, after the room is
+      described: every room was drawn in the last room's colours. A CPC
+      description laid out as the screen now waits (screen_flush in
+      screen.c) until something else is printed, a beep, a clear, or the
+      game waits for the player, and is drawn with the inks of that moment.
+      Text printed before a later INK keeps its colours.
 
 ## Spectrum tapes, +3 disks and early runners — done
 

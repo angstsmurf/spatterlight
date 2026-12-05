@@ -28,6 +28,7 @@ static void player_chose(void)
  * the caller to pass on itself. */
 static void wait_for_input(event_t *ev, int timer_ends)
 {
+    screen_flush();
     while (1)
     {
 	glk_select(ev);

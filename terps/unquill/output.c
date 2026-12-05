@@ -267,6 +267,8 @@ void opgfx(uchar ch)
 	}
 	return;
     }
+    if (!cap.on)
+	screen_flush();
     if (cap.on && glyph_drawable(ch))
     {
 	sb_putc(&cap.text, CAP_GLYPH);

@@ -394,6 +394,7 @@ int savegame(void)
 	if (kept_at == input_count)
 	    return 1;
 	kept_at = input_count;
+	screen_flush();
 	glk_put_string("[The position is kept for the next part.]\n");
 	if (!in_process_table)
 	    end_at_prompt = 1;
@@ -437,6 +438,7 @@ static int load_part(void)
     if (!part_load(buf, SAVE_FILE_LEN, from, sizeof from) || !save_file_fits(buf))
 	return 0;
     unpack_state(buf + 3);
+    screen_flush();
     glk_put_string("[The position saved at the end of ");
     glk_put_string(from);
     glk_put_string(" is loaded.]\n");

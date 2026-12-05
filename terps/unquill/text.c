@@ -245,6 +245,7 @@ void sysmess_text(uchar sysno)
 
 void clrscr(void)
 {
+    screen_flush();	/* shown, if only until it is cleared */
     glk_window_clear(mainwin);
 }
 

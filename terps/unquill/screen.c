@@ -32,6 +32,7 @@ Capture cap = { .attr = 0x38 };
  * stand for (char_uni), so a KOI-7 game shows Cyrillic. */
 void out_char(uchar c)
 {
+    screen_flush();
     glk_put_char_uni(char_uni(c));
 }
 
@@ -137,6 +138,7 @@ void opattr(uchar code, uchar value)
 
 void status_begin(void)
 {
+    screen_flush();
     pad_reset();
     cap.text.len = 0;
     cap.raw.len = 0;
@@ -670,6 +672,25 @@ static void status_print_screen(void)
     free(rows);
 }
 
+/* A CPC description laid out as the screen waits to be printed until
+ * something else is printed or the game waits for the player: an INK
+ * changes the colour a pen shows over the whole screen at once, and Sub
+ * Sunk sets pen 3 to pastel yellow just after it describes its first room.
+ * The cells keep their pens (cap.raw) until then. */
+static int screen_pending;
+
+void screen_flush(void)
+{
+    if (!screen_pending)
+	return;
+    screen_pending = 0;
+    if (mainwin)
+    {
+	glk_set_window(mainwin);	/* status_bar() flushes before it */
+	status_print_screen();
+    }
+}
+
 /* The location's description, captured between status_begin() and
  * status_end(), is printed in the buffer when the game describes the
  * location, as the screen shows it: one with graphics characters, or one laid
@@ -688,7 +709,12 @@ void status_end(void)
 	return;
     glk_set_window(mainwin);
     if (cap.glyphs || screen_laid_out())
-	status_print_screen();
+    {
+	if (arch == ARCH_CPC)
+	    screen_pending = 1;	/* printed with the inks it is shown in */
+	else
+	    status_print_screen();
+    }
     else if (cap.text.buf && cap.text.len)
     {
 	/* Its line feeds at the end become one blank line, as after the
@@ -707,9 +733,11 @@ void status_end(void)
  * the story is left as it was. */
 void status_bar(void (*print)(void), int col)
 {
-    Capture saved = cap;
+    Capture saved;
     int x = xpos, space = op_space, linefeed = op_linefeed;
 
+    screen_flush();
+    saved = cap;
     memset(&cap, 0, sizeof cap);
     cap.attr = plain_attr();
     cap.on = 1;
@@ -763,6 +791,7 @@ static void laid_out(void (*print)(uchar), uchar n)
 	print(n);
 	return;
     }
+    screen_flush();
     probe(print, n);
     if (!probe_glyph_run)
     {

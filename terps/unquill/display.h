@@ -48,6 +48,7 @@ extern Capture cap;
 uchar c64_paper(void);
 void set_attr(uchar a);		/* PRINT goes on in colours `a` */
 uchar plain_attr(void);		/* the colours of text with no codes */
+void screen_flush(void);	/* a CPC screen waiting for its inks */
 void out_char(uchar c);		/* a byte of the game's text, to Glk */
 void out_string(const char *s);
 

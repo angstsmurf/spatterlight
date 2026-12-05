@@ -390,6 +390,7 @@ uchar runact(ushort ccond,uchar noun)
 		    estop=1;	/* Emergency stop */
 		    break;
 		case 13: /* Reboot the Spectrum */
+		    screen_flush();
 		    glk_put_string("\n\nGame terminated.\n");
 		    glk_exit();
 		case 14:  /* Increase number of portable objects */
@@ -530,6 +531,7 @@ uchar runact(ushort ccond,uchar noun)
 	    /* Play the actual ZX Spectrum tone. The sound system queues each
            * note to start when the previous one ends, so the interpreter
            * does not have to block to preserve a tune's rhythm. */
+	    screen_flush();
 	    win_beep_spectrum(bpitch, bdur);
 #else
 	    (void)bpitch;	/* the terminal bell has one pitch */
