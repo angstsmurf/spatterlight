@@ -1,0 +1,257 @@
+# Desert of Destiny (Stephan de la Motte, 1988)
+# CASA solution 20689 (Csabo/LOD 2020)
+# one key press at the title
+
+# Plane
+drop suit
+get newspaper
+read newspaper
+# key press
+
+drop newspaper
+get envelope
+open envelope
+read letter
+# key press
+
+drop letter
+insert cassette
+play tape
+# key press
+
+up
+n
+go door
+read dial
+push black
+get key
+exit
+s
+unlock door
+open door
+go door
+get parachute
+don parachute
+get canteen
+get match
+go hatch
+# key press after the landing
+
+# Oasis
+w
+get board
+n
+put board
+go board
+# key press
+
+n
+# wait for the nomad to come (random)
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+talk nomad
+s
+talk nomad
+say quill
+n
+w
+get robes
+e
+e
+don robe
+go tent
+hug girl
+exit
+drop robes
+n
+w
+w
+fill canteen
+e
+get fodd
+e
+cut rope
+drop fodd
+get rope
+n
+talk priest
+give canteen
+go tent
+get lamp
+get shovel
+exit
+w
+play flute
+play flute
+play flute
+play flute
+drop flute
+e
+s
+s
+up
+get nut
+eat nut
+get nut
+down
+n
+w
+drink water
+n
+go cave
+light match
+light lamp
+off match
+dig mark
+drop shovel
+get money
+off lamp
+w
+tie rope
+down
+# key press after the fall
+i
+# Siwah
+n
+n
+n
+go gate
+n
+n
+n
+n
+give nut
+w
+s
+s
+buy corn
+# wait for the nomad (random)
+i
+look
+look
+give gem
+s
+w
+unlock door
+drop key
+open door
+go door
+talk nomad
+give crystal
+exit
+e
+e
+pray
+go temple
+pray
+exit
+n
+drink water
+w
+w
+# Desert
+w
+drink tincture
+w
+w
+# "walking made you hungry"
+eat cereals
+examine compass
+w
+dig gap
+put crystal
+go door
+# Pyramid
+light match
+light flare
+off match
+get jar
+get cereals
+n
+pull gold
+get coat
+don coat
+n
+light match
+light lamp
+off match
+get bag
+fill lamp
+drop acid
+e
+climb pedestal
+e
+go gap
+down
+e
+fill jar
+get brush
+n
+paint statue
+exit
+w
+empty jar
+fill jar
+e
+n
+rub statue
+get globe
+examine globe
+rub globe
+exit
+w
+w
+get crown
+don crown
+say mars
+# key press after the fall
+
+# Endgame
+open sarcophagus
+get mummy
+go sarcophagus
+# key press
+
+get snake
+drop snake
+down
+e
+get nut
+eat nut
+go door
+e
+press black
+press white
+press red
+go door
+go door
+press
+go door
+get crystal
+get globe
+n
+put globe
+go door
+get space suit
+don space suit
+rub crystal
+go hatch
+press red
+e
+n
+n
+say earth
+go door
+# key press at the ending
+

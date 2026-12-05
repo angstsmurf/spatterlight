@@ -1,0 +1,150 @@
+# Diplomat's Dilemma (C64)
+# CASA solution 2747 (Alex Dijkstra)
+# two key presses: title page and introduction
+
+
+e
+e
+get rope
+get torch
+w
+w
+tie terrorist
+e
+examine table
+clean table
+s
+get marker
+examine marker
+e
+get machete
+w
+s
+e
+get tape
+w
+n
+e
+s
+e
+get crowbar
+w
+n
+n
+get saucer
+down
+n
+n
+open door
+drop crowbar
+e
+get milk
+pour milk
+drop carton
+w
+s
+s
+sw
+drop saucer
+get cat
+examine cat
+get locket
+examine locket
+get plastic
+drop locket
+e
+break vase
+move crate
+get key
+get paper
+w
+n
+e
+examine plastic
+w
+se
+read newspaper
+get camera
+s
+play cassete
+down
+e
+s
+light torch
+drop key
+drop cassete
+drop film
+n
+up
+w
+n
+nw
+get suit
+wear suit
+se
+n
+e
+e
+open cabinet
+examine holder
+get manuscript
+examine manuscript
+nw
+up
+s
+s
+examine paper
+n
+drop suit
+photograph map
+get photograph
+drop camera
+open cupboard
+examine panel
+2 off
+3 off
+n
+open fridge
+get meat
+down
+s
+w
+w
+s
+s
+e
+down
+s
+get key
+up
+feed dog
+open padlock
+get padlock
+down
+drop key
+drop padlock
+get film
+get cassete
+n
+up
+w
+n
+n
+e
+e
+ne
+move dartboard
+# solution says OPEN SAVE (typo)
+open safe
+drop marker
+get briefcase
+s
+w
+w
+s
+s
+e
+down
+s
+up
+w

@@ -1,0 +1,90 @@
+# Doctor's Demise (C64)
+# CASA solution 8656 (walkthrough by Dorothy Millard, game by John Dyson)
+# key press after the introduction
+
+get hat
+n
+n
+n
+n
+get plastic package
+s
+s
+s
+examine panel
+get device
+w
+get rug
+e
+s
+s
+s
+s
+n
+e
+se
+sw
+sw
+s
+s
+s
+s
+s
+s
+s
+down
+# key press after the parachute landing
+
+s
+s
+talk to people
+# the people leave you one room further south than the solution says:
+# three norths to the lasers, not two
+n
+n
+n
+get mining laser
+insert device
+ne
+s
+s
+se
+fire laser
+nw
+n
+n
+sw
+n
+n
+n
+w
+n
+nw
+ne
+n
+n
+push green button
+# two key presses: the lift, then the capture
+
+
+open door
+n
+n
+w
+n
+e
+n
+push green button
+# key press after the lift
+
+throw hat
+n
+n
+e
+n
+w
+sw
+s
+push red button
+# key press after the explosion
+

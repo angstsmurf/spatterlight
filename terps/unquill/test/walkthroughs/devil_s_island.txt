@@ -1,0 +1,97 @@
+# Devil's Island (Colin Smith / Gilsoft)
+# CASA solution 192 (Zeljko Juric)
+# two key presses at the title
+
+
+examine bed
+get sheets
+up
+pull bars
+get bar
+down
+open door
+w
+s
+kill guard
+drop bar
+get gun
+examine guard
+get key
+open chute
+put guard
+yes
+n
+e
+up
+tie sheets
+squeeze through bars
+avoid examination
+get sheets
+e
+examine sacks
+get torch
+w
+unlock gate
+open gate
+n
+on torch
+drop key
+e
+e
+shoot snake
+s
+examine leaves
+e
+s
+s
+s
+s
+examine native
+get beads
+n
+e
+n
+drop gun
+get mask
+wear mask
+s
+s
+s
+s
+w
+w
+w
+s
+w
+remove mask
+drop mask
+w
+give beads
+enter boat
+# two key presses on the river
+
+
+n
+leave boat
+get boat
+w
+examine bushes
+get water
+w
+hoist sheet
+drop boat
+enter boat
+# key press
+
+w
+drink water
+drink water
+w
+drink water
+w
+drink water
+w
+drink water
+w
+drink water
+w

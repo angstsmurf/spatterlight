@@ -1,0 +1,139 @@
+# Diamond Trail (Tim Gilberts / Gilsoft)
+# CASA solution 194 (Zeljko Juric), solution I
+# ZX release: four key presses at the title, and one more silent key
+# wait (empty "press any key" message) before the first command
+
+
+
+
+
+w
+n
+examine purse
+open purse
+get note
+s
+s
+e
+n
+drop note
+get coin
+s
+get ladder
+w
+n
+examine road
+cross zebra
+s
+enter delicatessen
+use coin
+get hamburger
+eat hamburger
+s
+get match
+n
+e
+s
+get mackintosh
+wear mackintosh
+n
+n
+w
+get gun
+n
+read book
+s
+e
+cross zebra
+s
+climb ladder
+get key
+down
+s
+e
+e
+climb ladder
+drop ladder
+climb dustbins
+get cutter
+unlock door
+drop key
+w
+get lamp
+e
+s
+w
+w
+n
+n
+e
+e
+# the man appears and shoots (random); shoot back
+shoot man
+s
+use cutter
+twiddle knobs
+drop cutter
+light match
+light lamp
+down
+e
+e
+e
+down
+get card
+s
+n
+n
+n
+e
+up
+n
+e
+buy ticket
+give card
+w
+w
+n
+get knife
+s
+w
+s
+read notice
+down
+give ticket
+wait train
+wait train
+enter train
+e
+examine crate
+open crate
+drop knife
+get diamond
+examine diamond
+w
+enter train
+up
+n
+e
+e
+s
+down
+e
+e
+e
+down
+s
+n
+e
+w
+up
+open door
+drop diamond
+get fake jewel
+down
+n
+n
+n
+cross zebra
+e

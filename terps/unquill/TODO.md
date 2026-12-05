@@ -298,10 +298,10 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 903 rows (900 win, 3 partial; `make -C test
-walk`), counting batches b01–b28 (b27 and b28 in part), and the games with no published solution,
-worked out from their databases or RZX recordings. The games
-with a solution still left, **181**, each with its solution file on disk, are listed in
+`test/walkthroughs.tsv` has 918 rows (915 win, 3 partial; `make -C test
+walk`), counting batches b01–b28 (b27 in part), and the games with no
+published solution, worked out from their databases or RZX recordings. The
+games with a solution still left, **175**, each with its solution file on disk, are listed in
 `test/walkjobs/remaining.json`,
 one object per game:
 - `slug`, `title`, `plat`;
