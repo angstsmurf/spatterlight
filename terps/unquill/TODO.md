@@ -402,7 +402,7 @@ initgame), each naming the sizes again.
 
 ## Walkthrough scripts from the remaining solutions (with agents)
 
-`test/walkthroughs.tsv` has 1527 rows (1461 win, 66 partial; `make -C test
+`test/walkthroughs.tsv` has 1527 rows (1466 win, 61 partial; `make -C test
 walk`), counting batches b01–b59, and the games with no
 published solution, worked out from their databases or RZX recordings. The
 games with a solution still left, **78**, each with its solution file on disk, are listed in
@@ -570,6 +570,15 @@ the session scratchpad on 2026-12-02. `test/games/` and
       GET ROBOT sets before a PAUSE: both rows win. The Very Big Cave
       Adventure keeps its door in flag 28, so DOWN through the grate now
       shows "Yippee!" and waits for a key, as on the CPC; its script has it.
+- [x] **Parts in folders of their own**: cdt_collection gives each tape
+      side a folder, "Boggit _E_, The - Part 1", "... - Part 2", "Robin of
+      Sherlock _E_ - Side A", "... - Side B", so a part found no position
+      kept by the one before it, and no next part. Folders beside the
+      game's whose names only differ at the part's number or letter now
+      count as the game's folder: the position is kept in one file for all
+      of them, and the next part, and the first, are looked for there too
+      (`parts.c` `part_folders`). Boggit 5 and 8, Very Big Cave 5.2 and
+      Robin of Sherlock 3.3 win; Robin 3.2 wins with the CPC disk's script.
 - [ ] Not supported: `games/crl/Loads Of Midnight - Side 1.tzx` and
       `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
       large block, so there is no Quill signature to find without running
@@ -656,7 +665,9 @@ Father of Darkness files, whose solution is CASA 854). Still to finish:
       that ends as soon as it has loaded one is skipped and played after
       the next (`parts.c`). The `.z80` snapshots wait for one more key at
       the start (`big_sleaze_z80.*`). The CPC Side B tape is in another
-      folder than Side A, so `big_sleaze_4.2`/`.3` stay partial.
+      folder than Side A, so `big_sleaze_4.2`/`.3` stay partial: each
+      collection has one side only (cdt_collection no Side A, cpc_tapes no
+      Side B).
 - [x] Wolfman (12 rows) all win. With flags 25 and 26 the blue bloom,
       the questions to David and the chain work; the scripts needed the
       rest of the solution, blank lines for the many key presses, and nine

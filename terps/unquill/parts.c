@@ -24,7 +24,10 @@
  * their names only differ at the part's number or letter: "Very Big Cave
  * Disk 1.z80" and "...Disk 2.z80", "SLEAZE1.SNA" and "SLEAZE2.SNA", "Side
  * A" and "Side B", "BugsyPart1.tap" and "BugsyPart2-TheCrimelord.tap". The
- * file is named after the folder, so each folder has one. Like every save
+ * file is named after the folder, so each folder has one. Collections that
+ * give each tape side a folder of its own ("Boggit _E_, The - Part 1" and
+ * "... - Part 2") count as one folder: their names, too, only differ at the
+ * part's number or letter (see part_folders). Like every save
  * file it says which part saved it (see save_origin_write): a later part
  * only takes a position saved in another part, from a file named as another
  * part's. It is an ordinary save file, so the player can also load it
@@ -35,7 +38,8 @@
  *
  * When a part that kept its position ends, the next part starts at once,
  * in place of the old one, as Level 9's interpreter steps from one part's
- * file to the next: next_part_file() finds it in the same folder.
+ * file to the next: next_part_file() finds it in the same folder, or in
+ * the next part's folder.
  *
  * The parts need not be played in the order of their names. A part that
  * ends as soon as it has loaded the position, before the player has typed
@@ -86,37 +90,13 @@ static const char *base_name(const char *path)
     return slash ? slash + 1 : path;
 }
 
-/* The file's name for the folder the game is in: "unquill-part-" and an
- * FNV-1a hash of the folder's path. */
-static void part_file_name(char *buf, size_t cap)
-{
-    const char *base = base_name(inname);
-    unsigned long hash = 0x811C9DC5UL;
-    const char *p;
-
-    for (p = inname; p < base; p++)
-	hash = ((hash ^ (uchar)*p) * 0x01000193UL) & 0xFFFFFFFFUL;
-    snprintf(buf, cap, "unquill-part-%08lx", hash);
-}
-
-static frefid_t part_fref(void)
-{
-    char name[40];
-
-    part_file_name(name, sizeof name);
-    return glk_fileref_create_by_name(fileusage_SavedGame | fileusage_BinaryMode,
-				      name, 0);
-}
-
 /* Whether the file named later is a later part than the one named earlier:
  * the names, without their extensions and ignoring case, are the same up to
  * a digit or a part letter (A to H, not inside a word), where later's is
  * the greater. */
-static int is_later_part_at(const char *earlier, const char *later, size_t *at)
+static int is_later_name_at(const char *earlier, size_t len_e,
+			    const char *later, size_t len_l, size_t *at)
 {
-    const char *dot_e = strrchr(earlier, '.'), *dot_l = strrchr(later, '.');
-    size_t len_e = dot_e ? (size_t)(dot_e - earlier) : strlen(earlier);
-    size_t len_l = dot_l ? (size_t)(dot_l - later) : strlen(later);
     size_t i;
     int e, l;
 
@@ -138,9 +118,106 @@ static int is_later_part_at(const char *earlier, const char *later, size_t *at)
     return 0;
 }
 
+static int is_later_part_at(const char *earlier, const char *later, size_t *at)
+{
+    const char *dot_e = strrchr(earlier, '.'), *dot_l = strrchr(later, '.');
+
+    return is_later_name_at(earlier, dot_e ? (size_t)(dot_e - earlier) : strlen(earlier),
+			    later, dot_l ? (size_t)(dot_l - later) : strlen(later), at);
+}
+
 static int is_later_part(const char *earlier, const char *later)
 {
     return is_later_part_at(earlier, later, NULL);
+}
+
+/* The folders beside the game's whose names are another part's, as
+ * collections that give each tape side a folder of its own have them: "Boggit
+ * _E_, The - Part 1" and "... - Part 2", "Robin of Sherlock _E_ - Side A" and
+ * "... - Side B". A name is a later part's as a file's is (is_later_part),
+ * whole: folders have no extensions. */
+#define PART_FOLDERS_MAX 8
+
+struct folders
+{
+    char parent[1024];		/* the game folder's folder, with its '/' or
+				 * empty for the current one */
+    const char *name;		/* the game folder's name, in inname */
+    size_t len;			/* and its length */
+    int n;			/* how many others there are */
+    char other[PART_FOLDERS_MAX][PART_NAME_MAX];
+    int step[PART_FOLDERS_MAX];	/* how many parts each is after the game's
+				 * (before it if less than 0) */
+    size_t at;			/* where the names differ */
+};
+
+/* Find the folders of the game's other parts (see struct folders). Returns
+ * how many there are. */
+static int part_folders(struct folders *f)
+{
+    const char *base = base_name(inname), *p;
+    struct dirent *ent;
+    size_t plen, at;
+    DIR *d;
+
+    f->n = 0;
+    if (base == inname)
+	return 0;		/* in the current folder */
+    for (p = base - 1; p > inname && p[-1] != '/'; p--)
+	;
+    f->name = p;
+    f->len = (size_t)(base - 1 - p);
+    plen = (size_t)(p - inname);
+    if (!f->len || plen >= sizeof f->parent)
+	return 0;
+    memcpy(f->parent, inname, plen);
+    f->parent[plen] = 0;
+    if ((d = opendir(plen ? f->parent : ".")) == NULL)
+	return 0;
+    while ((ent = readdir(d)) != NULL && f->n < PART_FOLDERS_MAX)
+    {
+	size_t len = strlen(ent->d_name);
+	int later;
+
+	if (len >= PART_NAME_MAX)
+	    continue;
+	later = is_later_name_at(f->name, f->len, ent->d_name, len, &at);
+	if (!later && !is_later_name_at(ent->d_name, len, f->name, f->len, &at))
+	    continue;
+	snprintf(f->other[f->n], PART_NAME_MAX, "%s", ent->d_name);
+	f->step[f->n] = tolower((uchar)ent->d_name[at]) - tolower((uchar)f->name[at]);
+	f->at = at;
+	f->n++;
+    }
+    closedir(d);
+    return f->n;
+}
+
+/* The file's name for the folder the game is in: "unquill-part-" and an
+ * FNV-1a hash of the folder's path. When the game's parts have a folder
+ * each (see part_folders), the part's number or letter in the folder's name
+ * is left out of the hash, so that they all keep the position in one. */
+static void part_file_name(char *buf, size_t cap)
+{
+    const char *base = base_name(inname);
+    unsigned long hash = 0x811C9DC5UL;
+    struct folders f;
+    const char *p;
+    int skip = part_folders(&f);
+
+    for (p = inname; p < base; p++)
+	hash = ((hash ^ (uchar)(skip && p == f.name + f.at ? '?' : *p))
+		* 0x01000193UL) & 0xFFFFFFFFUL;
+    snprintf(buf, cap, "unquill-part-%08lx", hash);
+}
+
+static frefid_t part_fref(void)
+{
+    char name[40];
+
+    part_file_name(name, sizeof name);
+    return glk_fileref_create_by_name(fileusage_SavedGame | fileusage_BinaryMode,
+				      name, 0);
 }
 
 /* An FNV-1a hash of the game's logic: its process and response tables, the
@@ -329,35 +406,27 @@ int part_kept(void)
     return kept;
 }
 
-/* The path of the next part's file, to be freed, once a part that kept its
- * position for the next one has ended (see part_kept); NULL if there is
- * none. It is a file in the game's folder, with the game's extension,
- * whose name is a later part's (see is_later_part). Of several, the one whose part number or letter is
+/* The name of the next part's file in the folder dir (a path, with its
+ * '/', or empty for the current folder) into best (PART_NAME_MAX bytes):
+ * a file with the game's extension whose name is a later part's than base
+ * (see is_later_part). Of several, the one whose part number or letter is
  * the next, then one whose name goes on as this one's does after it ("Part
  * 2.tzx" over "Part 2 - Alternate.tzx" after "Part 1.tzx"), then the
- * shortest name, then the first in order. */
-char *next_part_file(void)
+ * shortest name, then the first in order. Returns 0 if there is none. */
+static int next_in(const char *dir, const char *base, char *best)
 {
-    const char *base = base_name(inname), *ext = strrchr(base, '.');
-    size_t dirlen = (size_t)(base - inname), at = 0;
-    char dir[1024], best[PART_NAME_MAX] = "", *path;
+    const char *ext = strrchr(base, '.');
     int best_step = 0, best_same = 0, step, same;
     struct dirent *ent;
+    size_t at = 0;
     DIR *d;
 
-    if (dirlen >= sizeof dir)
-	return NULL;
-    if (dirlen)
-	memcpy(dir, inname, dirlen);
-    else
-	dir[dirlen++] = '.';
-    dir[dirlen] = 0;
-    d = opendir(dir);
-    if (!d)
-	return NULL;
+    *best = 0;
+    if ((d = opendir(*dir ? dir : ".")) == NULL)
+	return 0;
     while ((ent = readdir(d)) != NULL)
     {
-	if (strlen(ent->d_name) >= sizeof best || !same_extension(ent->d_name, ext)
+	if (strlen(ent->d_name) >= PART_NAME_MAX || !same_extension(ent->d_name, ext)
 	    || !is_later_part_at(base, ent->d_name, &at))
 	    continue;
 	step = tolower((uchar)ent->d_name[at]) - tolower((uchar)base[at]);
@@ -370,18 +439,102 @@ char *next_part_file(void)
 		: strcmp(ent->d_name, best) > 0)
 		continue;
 	}
-	snprintf(best, sizeof best, "%s", ent->d_name);
+	snprintf(best, PART_NAME_MAX, "%s", ent->d_name);
 	best_step = step;
 	best_same = same;
     }
     closedir(d);
-    if (!*best || !(path = malloc(dirlen + strlen(best) + 2)))
-	return NULL;
-    if (base == inname)
-	snprintf(path, dirlen + strlen(best) + 2, "%s", best);
-    else
-	snprintf(path, dirlen + strlen(best) + 2, "%.*s%s", (int)dirlen, inname, best);
+    return *best != 0;
+}
+
+/* The name of the first part's file in the folder dir (as for next_in)
+ * into best: the file with the game's extension whose name is an earlier
+ * part's than base and every other's; of several, the shortest name.
+ * Returns 0 if there is none. */
+static int first_in(const char *dir, const char *base, char *best)
+{
+    const char *ext = strrchr(base, '.');
+    struct dirent *ent;
+    DIR *d;
+
+    snprintf(best, PART_NAME_MAX, "%s", base);
+    if ((d = opendir(*dir ? dir : ".")) != NULL)
+    {
+	while ((ent = readdir(d)) != NULL)
+	    if (strlen(ent->d_name) < PART_NAME_MAX
+		&& same_extension(ent->d_name, ext)
+		&& (is_later_part(ent->d_name, best)
+		    || (!is_later_part(best, ent->d_name)
+			&& is_later_part(ent->d_name, base)
+			&& strlen(ent->d_name) < strlen(best))))
+		snprintf(best, PART_NAME_MAX, "%s", ent->d_name);
+	closedir(d);
+    }
+    return strcmp(best, base) != 0;
+}
+
+/* dir and name joined, in memory to be freed, or NULL. */
+static char *join_path(const char *dir, const char *name)
+{
+    size_t n = strlen(dir) + strlen(name) + 1;
+    char *path = malloc(n);
+
+    if (path)
+	snprintf(path, n, "%s%s", dir, name);
     return path;
+}
+
+/* The folder of the game's file, with its '/', into dir (cap bytes), or
+ * empty. Returns 0 if it is too long. */
+static int game_folder(char *dir, size_t cap)
+{
+    size_t dirlen = (size_t)(base_name(inname) - inname);
+
+    if (dirlen >= cap)
+	return 0;
+    memcpy(dir, inname, dirlen);
+    dir[dirlen] = 0;
+    return 1;
+}
+
+/* The folder of the game's other parts (see part_folders) nearest to its
+ * own in the direction of dir (1 later, -1 earlier), or the furthest one
+ * if furthest is set, with its '/', into path (cap bytes). Returns 0 if
+ * there is none. */
+static int part_folder(int dir, int furthest, char *path, size_t cap)
+{
+    struct folders f;
+    int i, best = -1;
+
+    if (!part_folders(&f))
+	return 0;
+    for (i = 0; i < f.n; i++)
+	if (f.step[i] * dir > 0
+	    && (best < 0 || (f.step[i] * dir < f.step[best] * dir) != furthest))
+	    best = i;
+    if (best < 0)
+	return 0;
+    snprintf(path, cap, "%s%s/", f.parent, f.other[best]);
+    return 1;
+}
+
+/* The path of the next part's file, to be freed, once a part that kept its
+ * position for the next one has ended (see part_kept); NULL if there is
+ * none. It is in the game's folder (see next_in), or, if there is none
+ * there, in the next part's folder when the parts have a folder each (see
+ * part_folders). */
+char *next_part_file(void)
+{
+    const char *base = base_name(inname);
+    char dir[1024], best[PART_NAME_MAX];
+
+    if (!game_folder(dir, sizeof dir))
+	return NULL;
+    if (next_in(dir, base, best))
+	return join_path(dir, best);
+    if (part_folder(1, 0, dir, sizeof dir) && next_in(dir, base, best))
+	return join_path(dir, best);
+    return NULL;
 }
 
 /* The path of the part that was skipped (see part_kept), to be freed, and
@@ -401,46 +554,23 @@ char *part_skipped(int *part)
 
 /* The path of the first part's file, to be freed, once the last part has
  * kept its position and there is no part after it (see part_skipped), or
- * NULL: once only. The first is the file in the game's folder, with its
- * extension, whose name is an earlier part's than every other's; of
- * several, the shortest name. A part on the same tape or disk is the
- * caller's to find: this says only whether to go back, as the path of
- * the file the game is in. */
+ * NULL: once only. The first is in the folder of the first part, when the
+ * parts have a folder each (see part_folders), or else in the game's (see
+ * first_in). A part on the same tape or disk is the caller's to find: this
+ * says only whether to go back, as the path of the file the game is in. */
 char *first_part(void)
 {
-    const char *base = base_name(inname), *ext = strrchr(base, '.');
-    size_t dirlen = (size_t)(base - inname);
-    char dir[1024], best[PART_NAME_MAX] = "", *path;
-    struct dirent *ent;
-    DIR *d;
+    const char *base = base_name(inname);
+    char dir[1024], best[PART_NAME_MAX];
 
-    if (returned || dirlen >= sizeof dir)
+    if (returned || !game_folder(dir, sizeof dir))
 	return NULL;
     returned = 1;
-    snprintf(best, sizeof best, "%s", base);
-    if (dirlen)
-	memcpy(dir, inname, dirlen);
-    else
-	dir[dirlen++] = '.';
-    dir[dirlen] = 0;
-    if ((d = opendir(dir)) != NULL)
-    {
-	while ((ent = readdir(d)) != NULL)
-	    if (strlen(ent->d_name) < sizeof best
-		&& same_extension(ent->d_name, ext)
-		&& (is_later_part(ent->d_name, best)
-		    || (!is_later_part(best, ent->d_name)
-			&& is_later_part(ent->d_name, base)
-			&& strlen(ent->d_name) < strlen(best))))
-		snprintf(best, sizeof best, "%s", ent->d_name);
-	closedir(d);
-    }
-    if ((!strcmp(best, base) && tape_part <= 1)
-	|| !(path = malloc(dirlen + strlen(best) + 2)))
+    if (part_folder(-1, 1, dir, sizeof dir) && first_in(dir, base, best))
+	return join_path(dir, best);
+    if (!game_folder(dir, sizeof dir))
 	return NULL;
-    if (base == inname)
-	snprintf(path, dirlen + strlen(best) + 2, "%s", best);
-    else
-	snprintf(path, dirlen + strlen(best) + 2, "%.*s%s", (int)dirlen, inname, best);
-    return path;
+    if (!first_in(dir, base, best) && tape_part <= 1)
+	return NULL;
+    return join_path(dir, best);
 }
