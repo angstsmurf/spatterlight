@@ -107,6 +107,25 @@ talk man
 give cassette
 # key press
 
+# Fourteen LOOKs to move the RNG on. On the platform each turn rolls
+# CHANCE 50 for Mugsy to arrive, and his arrival (ANYKEY; DESC) rolls
+# CHANCE 50 at once for his sword, before any prompt. That is the game
+# (the solution says to restore if he arrives too soon). With these he
+# arrives straight after FREE TOM and misses his first swing.
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
 n
 stack crates
 climb crates
@@ -132,8 +151,11 @@ jump
 free tom
 # key press
 
-# Mugsy kills you in the turn he arrives (the next process pass after his
-# arrival), so leave through the roof before he gets up the ladder
+# Mugsy arrives; key press
+
+attack mugsy
+# key press
+
 u
 # three key presses: Tom gives you the necklace
 

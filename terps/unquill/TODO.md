@@ -362,9 +362,12 @@ the session scratchpad on 2026-12-02. `test/games/` and
       quote 0xA7, which Latin-1 lacks, as an apostrophe. Five CPC games
       quote with it (Dances with Bunny Rabbits, Danger 1 and 2, Jason of the
       Argonauts, Pre-History).
+- [x] Dreamworld (C64): Mugsy's sword straight after his arrival is the
+      game's own. His arrival ends in DESC, and the process table that
+      follows rolls CHANCE 50 for the sword before any prompt (the solution
+      says to restore if he comes too soon). The script now moves the RNG
+      on with LOOKs and follows the solution's ATTACK MUGSY.
 - [ ] Batch reports still to look into:
-      - Dreamworld (C64): Mugsy's sword kills you straight after his
-        arrival, with no prompt in between.
       - Danger! Adventurer at Work! CPC .dsk: GET GAME and GET PILLS are
         "not possible"; the .cdt wins (perhaps another build).
 - [x] CREATE of a carried object now lowers the carried count, as DESTROY
