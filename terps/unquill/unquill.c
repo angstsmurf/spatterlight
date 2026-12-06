@@ -112,6 +112,7 @@ in the snapshots I have examined.
 
 #include "display.h"
 #include "load.h"
+#include "codescan.h"
 #include "vises.h"
 
 __attribute__((noreturn)) void die(char *fmt, ...)
@@ -259,25 +260,30 @@ int glkunix_startup_code(glkunix_startup_t *data)
  * things between the JR NC and the LD HL,sysbase (0x699C), at 0x621D. */
 static ushort early_runner_sysbase(ushort zxptr)
 {
-    static const uchar print[] = { 0xFE, 0xFD, 0x30, 0x11, 0x21 };
-    static const uchar flip[] = { 0x7E, 0xEE, 0xFF, 0x77, 0x23, 0x0B,
-				  0x78, 0xB1, 0x20, 0xF6 };
+    static const short print[] = {	/* CP 0xFD; JR NC,+0x11; */
+	0xFE, 0xFD, 0x30, 0x11, 0x21, ANY, ANY };	/* LD HL,sysbase */
+    static const short load[] = { 0x21, ANY, ANY, 0xCD };  /* LD HL,nn; CALL */
+    static const short flip[] = {	/* LD HL,sysbase; LD BC,len */
+	0x21, ANY, ANY, 0x01, ANY, ANY,
+	0x7E, 0xEE, 0xFF, 0x77, 0x23, 0x0B,	/* LD A,(HL); XOR 0xFF; LD (HL),A; */
+	0x78, 0xB1, 0x20, 0xF6 };		/* INC HL; DEC BC; LD A,B; OR C; JR NZ */
     ushort a, sysbase = 0, at, len, i;
     int plain = 0, flipped = 0;
 
     for (a = mem_base; a + 16 < zxptr && !sysbase; a++)
-	if (!memcmp(zxmemory + (a - mem_base), print, sizeof(print)))
+	if (code_at(zxmemory, mem_size, a - mem_base, print, PAT_LEN(print)))
 	    sysbase = zword(a + 5);
     for (a = mem_base; a + 32 < zxptr && !sysbase; a++)
-	if (!memcmp(zxmemory + (a - mem_base), print, 3))
+	if (code_at(zxmemory, mem_size, a - mem_base, print, 3))
 	    for (at = a + 4; at < a + 20 && !sysbase; at++)
-		if (zmem(at) == 0x21 && zmem(at + 3) == 0xCD)
+		if (code_at(zxmemory, mem_size, at - mem_base, load,
+			    PAT_LEN(load)))
 		    sysbase = zword(at + 1);
     if (!sysbase)
 	return 0;
     for (a = mem_base; a + 16 < zxptr; a++)
-	if (zmem(a) == 0x21 && zword(a + 1) == sysbase && zmem(a + 3) == 0x01
-	    && !memcmp(zxmemory + (a + 6 - mem_base), flip, sizeof(flip)))
+	if (code_at(zxmemory, mem_size, a - mem_base, flip, PAT_LEN(flip))
+	    && zword(a + 1) == sysbase)
 	{
 	    len = zword(a + 4);
 	    if ((long)sysbase + len > (long)mem_base + mem_size)
@@ -314,19 +320,15 @@ static ushort early_runner_sysbase(ushort zxptr)
 static int countdown_runner_clock(ushort zxptr)
 {
     static const short tick[] = {
-	0xDD, 0x21, 0x00, 0x5B, 0x21, -1, -1, 0x35, 0x20, -1, 0x36, 0x32,
-	0xDD, 0x35, 0x1B, 0x20, -1, 0xDD, 0x36, 0x1B, 0x3C,
-	0xDD, 0x35, 0x1C, 0x20, -1, 0xDD, 0x36, 0x1C, 0x3C,
+	0xDD, 0x21, 0x00, 0x5B, 0x21, ANY, ANY, 0x35, 0x20, ANY, 0x36, 0x32,
+	0xDD, 0x35, 0x1B, 0x20, ANY, 0xDD, 0x36, 0x1B, 0x3C,
+	0xDD, 0x35, 0x1C, 0x20, ANY, 0xDD, 0x36, 0x1C, 0x3C,
 	0xDD, 0x35, 0x1D };
     ushort a;
-    size_t i;
 
-    for (a = mem_base; a + sizeof tick / sizeof tick[0] < zxptr; a++)
+    for (a = mem_base; a + PAT_LEN(tick) < zxptr; a++)
     {
-	for (i = 0; i < sizeof tick / sizeof tick[0]; i++)
-	    if (tick[i] >= 0 && zmem(a + i) != tick[i])
-		break;
-	if (i < sizeof tick / sizeof tick[0])
+	if (!code_at(zxmemory, mem_size, a - mem_base, tick, PAT_LEN(tick)))
 	    continue;
 	zx_clock = ZX_CLOCK_COUNTDOWN;
 	zx_clock_frames = zmem(zword(a + 5));
@@ -342,24 +344,26 @@ static int countdown_runner_clock(ushort zxptr)
  * and night: with the flags at 0 it starts in the dark at midnight. */
 static void early_runner_clock(ushort zxptr)
 {
-    static const uchar start[] = { 0xDD, 0x77, 0x1B, 0xDD, 0x70, 0x1C,
-				   0xDD, 0x71, 0x1D };
-    static const uchar tick[] = { 0x21, 0x1B, 0x5B, 0x3E, 0x3C, 0x34, 0xBE };
+    static const short start[] = {	/* XOR A; LD B,hour; LD C,day; */
+	0xAF, 0x06, ANY, 0x0E, ANY,
+	0xDD, 0x77, 0x1B, 0xDD, 0x70, 0x1C,	/* LD (IX+0x1B),A ... */
+	0xDD, 0x71, 0x1D };
+    static const short tick[] = {	/* LD HL,0x5B1B; LD A,60; INC (HL); */
+	0x21, 0x1B, 0x5B, 0x3E, 0x3C, 0x34, 0xBE };	/* CP (HL) */
     ushort a, found = 0;
 
     zx_clock = ZX_CLOCK_NONE;
     if (countdown_runner_clock(zxptr))
 	return;
     for (a = mem_base; a + 16 < zxptr; a++)
-	if (!memcmp(zxmemory + (a - mem_base), tick, sizeof(tick)))
+	if (code_at(zxmemory, mem_size, a - mem_base, tick, PAT_LEN(tick)))
 	    found = 1;
-    for (a = mem_base + 5; found && a + 16 < zxptr; a++)
-	if (!memcmp(zxmemory + (a - mem_base), start, sizeof(start))
-	    && zmem(a - 5) == 0xAF && zmem(a - 4) == 0x06 && zmem(a - 2) == 0x0E)
+    for (a = mem_base; found && a + 21 < zxptr; a++)
+	if (code_at(zxmemory, mem_size, a - mem_base, start, PAT_LEN(start)))
 	{
 	    zx_clock = ZX_CLOCK_BAJKE;
-	    zx_clock_hour = zmem(a - 3);
-	    zx_clock_day = zmem(a - 1);
+	    zx_clock_hour = zmem(a + 2);
+	    zx_clock_day = zmem(a + 4);
 	    return;
 	}
 }
@@ -496,17 +500,13 @@ static void run_game(void)
  * PAUSE 255 and 254 are RAMsave and RAMload instead (cpc_ram_pause): 2. */
 static char find_pause_functions(void)
 {
-    static const uchar sig[] = { 0x3A, 0x1C, 0x5B, 0xFE };
-    long i;
+    static const short patch[] = { 0x3A, 0x1C, 0x5B, 0xFE };  /* LD A,(0x5B1C); CP */
 
     if (arch == ARCH_CPC)
 	return cpc_ram_pause ? 2 : 0;
     if (arch != ARCH_SPECTRUM)
 	return 0;
-    for (i = 0; i + (long)sizeof sig <= 0x10000; i++)
-	if (!memcmp(&zxmemory[i], sig, sizeof sig))
-	    return 1;
-    return 0;
+    return (char)code_has(zxmemory, sizeof zxmemory, patch, PAT_LEN(patch));
 }
 
 /* Whether buf holds a parser that keeps the second and third words after
@@ -519,20 +519,21 @@ static char find_pause_functions(void)
  * are not in the vocabulary, and stops at the end of the line. */
 static int has_extra_nouns(const uchar *buf, size_t len)
 {
+    static const short z80[] = {	/* LD A,0xFF; LD (nn),A three times */
+	0x3E, 0xFF, 0x32, ANY, ANY, 0x32, ANY, ANY, 0x32, ANY, ANY };
+    static const short m6502[] = {	/* LDA #0xFF; STA nn three times */
+	0xA9, 0xFF, 0x8D, ANY, ANY, 0x8D, ANY, ANY, 0x8D, ANY, ANY };
     size_t i;
 
-    for (i = 0; i + 11 <= len; i++)
+    for (i = 0; i + PAT_LEN(z80) <= len; i++)
     {
-	ushort a = buf[i + 3] | buf[i + 4] << 8;
+	ushort a = (ushort)le16(buf + i + 3);	/* the noun */
 
-	if (buf[i + 1] != 0xFF || buf[i + 6] + (buf[i + 7] << 8) != a - 9
-	    || buf[i + 9] + (buf[i + 10] << 8) != a - 8)
+	if ((long)le16(buf + i + 6) != (long)a - 9
+	    || (long)le16(buf + i + 9) != (long)a - 8)
 	    continue;
-	if (buf[i] == 0x3E && buf[i + 2] == 0x32 && buf[i + 5] == 0x32
-	    && buf[i + 8] == 0x32)
-	    return 1;
-	if (buf[i] == 0xA9 && buf[i + 2] == 0x8D && buf[i + 5] == 0x8D
-	    && buf[i + 8] == 0x8D)
+	if (code_at(buf, len, i, z80, PAT_LEN(z80))
+	    || code_at(buf, len, i, m6502, PAT_LEN(m6502)))
 	    return 1;
     }
     return 0;

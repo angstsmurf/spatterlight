@@ -148,9 +148,9 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       `goto done`) both know the block ids 0x10–0x35 and their lengths. One
       `tzx_next(raw, len, &pos, &block)` that returns the id, the data and
       the pilot/timing fields the CPC side needs.
-- [ ] **Two masked code matchers.** `zx_code_is` (load.c 947) and `code_is`
+- [x] **Two masked code matchers.** `zx_code_is` (load.c 947) and `code_is`
       (cpcfind.c 1017) are the same function. With §3's pattern matcher
-      there would be one.
+      there would be one. *Done: both are gone; see §3.*
 - [ ] **Three unpackers by hand** (`zx_unpack`, `trd_lz_unpack`,
       `z128_unpack`), plus `cpc_unrun`, `cpc_unrun_b000`, `cpc_unrun_xn`
       and c64find.c's mover/intro passes. They have nothing to share in
@@ -185,7 +185,7 @@ whatever file needed it first:
 | `strumpf_table`, `vises_detect`, `ill_present` | illustrator.c, vises.c |
 | `zx_loader_stubs`, `zx_lumpsoft`, packer stubs | load.c |
 
-- [ ] **One masked pattern matcher.** The general form is already in
+- [x] **One masked pattern matcher.** The general form is already in
       `countdown_runner_clock` (a `short tick[]` with -1 for "any byte").
       `int code_find(const uchar *mem, size_t len, const short *pat, size_t
       n)` and `code_at(...)` would replace `runner_has`, `zx_code_is`,
@@ -193,7 +193,14 @@ whatever file needed it first:
       `trd_set_chars`, `zx_loader_stubs`, and the scans in unquill.c that
       index `zxmemory + (a - mem_base)` directly. Patterns become data with
       the disassembly in a comment beside them, as `early_text_init` already
-      does well.
+      does well. *Done: `codescan.h` (header only, so babel's build of the
+      finders keeps working) has `ANY`, `PAT_LEN`, `le16`, `code_at`,
+      `code_find` and `code_has`. Converted: all of the above, plus
+      `early_runner_sysbase`, both clock scans, `find_pause_functions`,
+      `has_extra_nouns`, `cpc_has_ink_pen`, `cpc_unrun_b000`, `cpc_unrun_xn`,
+      `trd_lz_*`, `trd_boot_image`, c64find.c's `c64_code_at` and playgame.c's
+      `c64_save_addr`. `vises_detect` and the mf3 marker scan stay as
+      `memcmp` (fixed bytes at a fixed place). findcheck unchanged.*
 - [ ] **`runner.c`**: move the detection functions above into one file with
       one entry, `runner_detect()`, called once after `parse_header`. Today
       the order of the calls (some in `load_*`, before the database is

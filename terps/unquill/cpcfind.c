@@ -13,6 +13,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "codescan.h"
 #include "cpcfind.h"
 #include "../common_utils/dsk_image.h"
 
@@ -128,14 +129,10 @@ int cpc_db_fits(const uchar *img)
  * Videoworld, Orb Quest), so their INK has two. */
 int cpc_has_ink_pen(const uchar *buf, size_t len)
 {
-    static const uchar sig[] = { 0x1E, 0x01, 0xC5, 0x4F, 0x47, 0x7B,
+    static const short ink[] = { 0x1E, 0x01, 0xC5, 0x4F, 0x47, 0x7B,
 				 0xCD, 0x32, 0xBC };
-    size_t i;
 
-    for (i = 0; i + sizeof sig <= len; i++)
-	if (!memcmp(buf + i, sig, sizeof sig))
-	    return 1;
-    return 0;
+    return code_has(buf, len, ink, PAT_LEN(ink));
 }
 
 void img_put(uchar *img, unsigned at, const uchar *data, size_t len)
@@ -599,13 +596,13 @@ static int cpc_unrun(uchar *img, unsigned exec)
  * Unpacks into `img` and returns 1 if the code at `exec` is that packer. */
 static int cpc_unrun_b000(uchar *img, unsigned exec)
 {
-    static const uchar stub[] = {
+    static const short stub[] = {	/* LD HL,at at 23: the code */
 	0xED, 0x5B, 0x7D, 0xBE, 0x1A, 0xF5, 0x21, 0xFF, 0xB0, 0x11, 0x40,
 	0x00, 0x0E, 0x07, 0xCD, 0xCE, 0xBC, 0xF1, 0xED, 0x5B, 0x7D, 0xBE,
-	0x12, 0x21, 0x00, 0x00, 0x11, 0x00, 0xB0, 0x01, 0x68, 0x00, 0xED,
+	0x12, 0x21, ANY, ANY, 0x11, 0x00, 0xB0, 0x01, 0x68, 0x00, 0xED,
 	0xB0, 0xC3, 0x00, 0xB0
     };
-    static const uchar code[] = {
+    static const short code[] = {
 	0x2A, 0x5B, 0xB0, 0xED, 0x5B, 0x5D, 0xB0, 0xED, 0x4B, 0x5F, 0xB0,
 	0x03, 0xED, 0xB0, 0xDD, 0x2A, 0x63, 0xB0, 0x2A, 0x65, 0xB0, 0xED,
 	0x5B, 0x59, 0xB0, 0xED, 0x4B, 0x5D, 0xB0, 0x7E, 0xBB, 0x28, 0x1E,
@@ -620,13 +617,10 @@ static int cpc_unrun_b000(uchar *img, unsigned exec)
     uchar *p, m1, m2;
     uchar *out;
 
-    if (exec + sizeof stub > 0x10000)
+    if (!code_at(img, 0x10000, exec, stub, PAT_LEN(stub)))
 	return 0;
-    for (n = 0; n < sizeof stub; n++)
-	if (n != 24 && n != 25 && img[exec + n] != stub[n])
-	    return 0;
-    at = img[exec + 24] | img[exec + 25] << 8;
-    if (at + 0x68 > 0x10000 || memcmp(img + at, code, sizeof code))
+    at = le16(img + exec + 24);
+    if (at + 0x68 > 0x10000 || !code_at(img, 0x10000, at, code, PAT_LEN(code)))
 	return 0;
     p = img + at + 0x59;
     m1 = p[0];
@@ -682,12 +676,12 @@ static int cpc_unrun_b000(uchar *img, unsigned exec)
  * code at `exec` is that packer. */
 static int cpc_unrun_xn(uchar *img, unsigned exec)
 {
-    static const uchar stub[] = {
-	0x21, 0x00, 0x00, 0x11, 0x80, 0xBE, 0x01, 0x80, 0x00, 0xED, 0xB0,
+    static const short stub[] = {	/* LD HL,code; LD DE,0xBE80; ... */
+	0x21, ANY, ANY, 0x11, 0x80, 0xBE, 0x01, 0x80, 0x00, 0xED, 0xB0,
 	0xC3, 0x80, 0xBE
     };
-    static const uchar code[] = {
-	0x21, 0xFF, 0xA6, 0xDD, 0x21, 0x9C, 0x9D, 0x01, 0x3F, 0x00, 0xDD,
+    static const short code[] = {	/* LD HL,end; LD IX,data; LD BC,stop */
+	0x21, ANY, ANY, 0xDD, 0x21, ANY, ANY, 0x01, ANY, ANY, 0xDD,
 	0x7E, 0xFD, 0xFE, 0x58, 0x28, 0x31, 0xDD, 0x7E, 0x00, 0x77, 0x2B,
 	0xDD, 0x2B, 0xF5, 0x7C, 0xB8, 0x20, 0x04, 0x7D, 0xB9, 0x28, 0x03,
 	0xF1, 0x18, 0xE6, 0xF1, 0xC3, 0x48, 0x0E, 0x11, 0x40, 0x00, 0x06,
@@ -701,21 +695,16 @@ static int cpc_unrun_xn(uchar *img, unsigned exec)
     long hl, ix, stop;
     uchar *out;
 
-    if (exec + sizeof stub + sizeof code > 0x10000)
+    if (exec + PAT_LEN(stub) + PAT_LEN(code) > 0x10000
+	|| !code_at(img, 0x10000, exec, stub, PAT_LEN(stub)))
 	return 0;
-    for (i = 0; i < sizeof stub; i++)
-	if (i != 1 && i != 2 && img[exec + i] != stub[i])
-	    return 0;
-    at = exec + sizeof stub;
-    if ((unsigned)(img[exec + 1] | img[exec + 2] << 8) != at)
+    at = exec + (unsigned)PAT_LEN(stub);
+    if (le16(img + exec + 1) != at
+	|| !code_at(img, 0x10000, at, code, PAT_LEN(code)))
 	return 0;
-    for (i = 0; i < sizeof code; i++)
-	if (!(i >= 1 && i <= 2) && !(i >= 5 && i <= 6) && !(i >= 8 && i <= 9)
-	    && img[at + i] != code[i])
-	    return 0;
-    hl = img[at + 1] | img[at + 2] << 8;
-    ix = img[at + 5] | img[at + 6] << 8;
-    stop = img[at + 8] | img[at + 9] << 8;
+    hl = le16(img + at + 1);
+    ix = le16(img + at + 5);
+    stop = le16(img + at + 8);
     if (!(out = malloc(0x10000)))
 	return 0;
     memcpy(out, img, 0x10000);
@@ -999,31 +988,18 @@ int cpc_file_has_quill(const uchar *file, size_t len)
  * It ends by poking three bytes from a table (ROM addresses here, which
  * change nothing) and jumping to the game. */
 
-static const uchar trd_lz_entry[] = {
-    0xCD, 0, 0, 0xF3, 0xED, 0x73, 0, 0, 0x21, 0, 0, 0x11, 0, 0, 0x01, 0, 0,
-    0xD5, 0xED, 0xB0, 0x21, 0, 0, 0x11, 0, 0, 0x01, 0, 0, 0xC9 };
-static const uchar trd_lz_entry_ops[] = {
-    1, 2, 6, 7, 9, 10, 12, 13, 15, 16, 21, 22, 24, 25, 27, 28, 0 };
-static const uchar trd_lz_stub[] = {
-    0xED, 0xB8, 0x21, 0, 0, 0x11, 0, 0, 0x06, 0x00, 0x7E, 0xCB, 0x7F, 0x20,
-    0x1D, 0xE6, 0x0F, 0x47, 0xED, 0x6F, 0xC6, 0x03, 0x4F, 0x23, 0x7B, 0x96,
-    0x23, 0xF9, 0x66, 0x6F, 0x7A, 0x98, 0x44, 0x67, 0x78, 0x06, 0x00, 0xED,
-    0xB0, 0x60, 0x69, 0x39, 0x18, 0xDF, 0xE6, 0x7F, 0x28, 0x19, 0x23, 0xCB,
-    0x77, 0x20, 0x05, 0x4F, 0xED, 0xB0, 0x18, 0xD0, 0xE6, 0x3F, 0xC6, 0x03,
-    0x47, 0x7E, 0x23, 0x4E, 0x12, 0x13, 0x10, 0xFC, 0x79, 0x18, 0xC2 };
-static const uchar trd_lz_stub_ops[] = { 3, 4, 6, 7, 0 };
-
-/* Whether `len` bytes at p are `pat`, but for the offsets in `ops`. */
-static int code_is(const uchar *p, const uchar *pat, size_t len,
-		   const uchar *ops)
-{
-    size_t i;
-
-    for (i = 0; i < len; i++)
-	if (p[i] != pat[i] && !memchr(ops, (int)i, strlen((const char *)ops)))
-	    return 0;
-    return 1;
-}
+static const short trd_lz_entry[] = {
+    0xCD, ANY, ANY, 0xF3, 0xED, 0x73, ANY, ANY, 0x21, ANY, ANY, 0x11,
+    ANY, ANY, 0x01, ANY, ANY, 0xD5, 0xED, 0xB0, 0x21, ANY, ANY, 0x11,
+    ANY, ANY, 0x01, ANY, ANY, 0xC9 };
+static const short trd_lz_stub[] = {
+    0xED, 0xB8, 0x21, ANY, ANY, 0x11, ANY, ANY, 0x06, 0x00, 0x7E, 0xCB,
+    0x7F, 0x20, 0x1D, 0xE6, 0x0F, 0x47, 0xED, 0x6F, 0xC6, 0x03, 0x4F,
+    0x23, 0x7B, 0x96, 0x23, 0xF9, 0x66, 0x6F, 0x7A, 0x98, 0x44, 0x67,
+    0x78, 0x06, 0x00, 0xED, 0xB0, 0x60, 0x69, 0x39, 0x18, 0xDF, 0xE6,
+    0x7F, 0x28, 0x19, 0x23, 0xCB, 0x77, 0x20, 0x05, 0x4F, 0xED, 0xB0,
+    0x18, 0xD0, 0xE6, 0x3F, 0xC6, 0x03, 0x47, 0x7E, 0x23, 0x4E, 0x12,
+    0x13, 0x10, 0xFC, 0x79, 0x18, 0xC2 };
 
 /* Unpacks as the Z80 does, in place: a run reads its byte and the next
  * code before it writes, so the end code is read before the last run
@@ -1034,17 +1010,14 @@ static int trd_lz_unpack(uchar *img, unsigned entry)
     unsigned stub, from, to, cnt, hl, de, src, n, steps;
     uchar a, v;
 
-    if (entry + sizeof trd_lz_entry > 0x10000
-	|| !code_is(img + entry, trd_lz_entry, sizeof trd_lz_entry,
-		    trd_lz_entry_ops))
+    if (!code_at(img, 0x10000, entry, trd_lz_entry, PAT_LEN(trd_lz_entry)))
 	return 0;
     stub = W(entry + 9);
     from = W(entry + 21);	/* the packed data's last byte */
     to = W(entry + 24);		/* and where it is moved */
     cnt = W(entry + 27);
-    if (stub + sizeof trd_lz_stub + 0x30 > 0x10000
-	|| !code_is(img + stub, trd_lz_stub, sizeof trd_lz_stub,
-		    trd_lz_stub_ops)
+    if (stub + PAT_LEN(trd_lz_stub) + 0x30 > 0x10000
+	|| !code_at(img, 0x10000, stub, trd_lz_stub, PAT_LEN(trd_lz_stub))
 	|| !cnt || from < 0x4000 + cnt - 1 || to < from || to > 0xFFFF)
 	return 0;
     memmove(img + to - cnt + 1, img + from - cnt + 1, cnt);
@@ -1108,9 +1081,9 @@ static int trd_lz_unpack(uchar *img, unsigned entry)
 
 int trd_boot_image(const uchar *raw, size_t len, uchar *img)
 {
-    static const uchar read_ops[] = { 1, 2, 9, 0 };
-    static const uchar read_call[] = {
-	0x21, 0, 0, 0xED, 0x5B, 0xF4, 0x5C, 0x01, 0x05, 0, 0xCD, 0x13, 0x3D };
+    static const short read_call[] = {	/* LD HL,to; LD DE,(0x5CF4); */
+	0x21, ANY, ANY, 0xED, 0x5B, 0xF4, 0x5C,	/* LD BC,n*256+5; */
+	0x01, 0x05, ANY, 0xCD, 0x13, 0x3D };	/* CALL 0x3D13 */
     int n;
 
     if (len < 9 * 256 || raw[8 * 256 + 0xE7] != 0x10)
@@ -1129,12 +1102,12 @@ int trd_boot_image(const uchar *raw, size_t len, uchar *img)
 	/* The boot itself is read first; its reads go on from there. */
 	sector = at / 256 + (blen + 255) / 256;
 	memset(img, 0, 0x10000);
-	for (i = 0; i + sizeof read_call <= blen; i++)
+	for (i = 0; i + PAT_LEN(read_call) <= blen; i++)
 	{
 	    const uchar *p = raw + at + i;
 	    size_t from = sector * 256, nb = (size_t)p[9] * 256;
 
-	    if (!code_is(p, read_call, sizeof read_call, read_ops))
+	    if (!code_at(raw + at, blen, i, read_call, PAT_LEN(read_call)))
 		continue;
 	    if (from >= len)
 		break;
@@ -1143,9 +1116,9 @@ int trd_boot_image(const uchar *raw, size_t len, uchar *img)
 	    img_put(img, p[1] | p[2] << 8, raw + from, nb);
 	    sector += p[9];
 	    reads++;
-	    i += sizeof read_call - 1;
-	    if (i + 3 < blen && p[sizeof read_call] == 0xC3)
-		entry = p[sizeof read_call + 1] | p[sizeof read_call + 2] << 8;
+	    i += PAT_LEN(read_call) - 1;
+	    if (i + 3 < blen && p[PAT_LEN(read_call)] == 0xC3)
+		entry = le16(p + PAT_LEN(read_call) + 1);
 	}
 	if (reads && entry && trd_lz_unpack(img, entry))
 	    return 1;

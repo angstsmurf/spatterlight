@@ -18,6 +18,7 @@
 
 #include "unquill.h"
 #include "display.h"
+#include "codescan.h"
 
 
 /* How the game's text is encoded, chosen by text_init(): the decoder for
@@ -78,41 +79,39 @@ static const ushort strumpf_sys_site[EARLY_SYSMESS] = {
 };
 static const ushort *early_sys_sites;
 
-static int runner_has(ushort addr, const uchar *code, size_t len)
+static int runner_has(ushort addr, const short *code, size_t len)
 {
-    while (len--)
-	if (zmem(addr++) != *code++)
-	    return 0;
-    return 1;
+    return addr >= mem_base
+	&& code_at(zxmemory, mem_size, addr - mem_base, code, len);
 }
 
 void early_text_init(void)
 {
     /* Fortress of Keler: LD A,(HL); CPL; CP 0x1F; JR Z; INC HL; JP 0x6D84,
      * and there PUSH HL; BIT 7,A; JR Z; AND 0x7F; LD HL,dictionary. */
-    static const uchar keler[] = {
+    static const short keler[] = {
 	0x7E, 0x2F, 0xFE, 0x1F, 0x28, 0x04, 0x23, 0xC3, 0x84, 0x6D };
-    static const uchar keler_dict[] = {
+    static const short keler_dict[] = {
 	0xE5, 0xCB, 0x7F, 0x28, 0x1A, 0xE6, 0x7F, 0x21 };
     /* Firelance: PUSH BC; PUSH DE; CALL 0x6D29; POP DE; POP BC, and at
      * 0x6D3B PUSH HL; LD A,(HL); CPL; BIT 7,A; JR Z; LD DE,dictionary. */
-    static const uchar lance[] = {
+    static const short lance[] = {
 	0xC5, 0xD5, 0xCD, 0x29, 0x6D, 0xD1, 0xC1 };
-    static const uchar lance_dict[] = {
+    static const short lance_dict[] = {
 	0xE5, 0x7E, 0x2F, 0xCB, 0x7F, 0x28, 0x44, 0x11 };
 
-    if (runner_has(0x67B5, keler, sizeof keler)
-	&& runner_has(0x6D84, keler_dict, sizeof keler_dict))
+    if (runner_has(0x67B5, keler, PAT_LEN(keler))
+	&& runner_has(0x6D84, keler_dict, PAT_LEN(keler_dict)))
     {
 	early_pack = PACK_KELER;
-	early_dict = zword(0x6D84 + sizeof keler_dict);
+	early_dict = zword(0x6D84 + PAT_LEN(keler_dict));
     }
-    else if (runner_has(0x67B5, lance, sizeof lance)
-	&& runner_has(0x6D3B, lance_dict, sizeof lance_dict))
+    else if (runner_has(0x67B5, lance, PAT_LEN(lance))
+	&& runner_has(0x6D3B, lance_dict, PAT_LEN(lance_dict)))
     {
 	early_pack = PACK_FIRELANCE;
 	runner_wraps = 1;
-	early_dict = zword(0x6D3B + sizeof lance_dict);
+	early_dict = zword(0x6D3B + PAT_LEN(lance_dict));
     }
     early_sys_sites = NULL;
     if (zmem(early_sys_site[0]) == 0x21

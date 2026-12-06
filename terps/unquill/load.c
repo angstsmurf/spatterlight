@@ -15,6 +15,7 @@
 /* The C64 programs on .T64 tapes and .D64 disks are unpacked and searched
  * in c64find.c; c64diskimage reads the disks. */
 #include "../c64diskimage/c64diskimage.h"
+#include "codescan.h"
 #include "c64find.h"
 #include "cpcfind.h"
 
@@ -849,18 +850,17 @@ static int scan_tape_parts(uchar *raw, size_t filelen, int tap, int *start)
  * that starts the most texts just after another's end is taken. */
 static void zx_lumpsoft(uchar *img)
 {
-    static const uchar code[] = {	/* LD DE,from; LD BC,count; ... */
-	0x11, 0x00, 0x00, 0x01, 0x00, 0x00, 0x1A, 0xAE, 0x12, 0x13, 0x0D,
+    static const short code[] = {	/* LD DE,from; LD BC,count; ... */
+	0x11, ANY, ANY, 0x01, ANY, ANY, 0x1A, 0xAE, 0x12, 0x13, 0x0D,
 	0x20, 0xF9, 0x10, 0xF7, 0xC9 };
-    static const uchar run[] = { 0xDD, 0xE5, 0xF5, 0xC5, 0xD5, 0xE5,
+    static const short run[] = { 0xDD, 0xE5, 0xF5, 0xC5, 0xD5, 0xE5,
 	0x3E, 0x01, 0xD3, 0xFE };	/* at 0xFB00 */
     unsigned from, len, i, key, sig, best_key = 0;
     int best = 0;
     uchar *copy;
 
-    if (memcmp(img + 0xFB00, run, sizeof run) || img[0xFBB7] != 0x11
-	|| memcmp(img + 0xFBB7 + 3, code + 3, 1)
-	|| memcmp(img + 0xFBB7 + 6, code + 6, sizeof code - 6))
+    if (!code_at(img, 0x10000, 0xFB00, run, PAT_LEN(run))
+	|| !code_at(img, 0x10000, 0xFBB7, code, PAT_LEN(code)))
 	return;
     from = img[0xFBB8] | img[0xFBB9] << 8;
     /* The inner loop runs C times first, then 256 times for each of B - 1. */
@@ -904,22 +904,24 @@ struct zx_stub { ushort addr, len; };
  * them onto the registers it then pops. Returns how many it found. */
 static int zx_loader_stubs(const uchar *p, size_t len, struct zx_stub *stub)
 {
+    static const short load[] = {	/* LD IX,addr; LD DE,length; */
+	0xDD, 0x21, ANY, ANY, 0x11, ANY, ANY,	/* LD A,0xFF; SCF */
+	0x3E, 0xFF, 0x37 };
     size_t i, k;
     int n = 0;
 
     for (i = 0; i + 14 <= len && n < ZX_STUBS_MAX; i++)
     {
-	if (p[i] != 0xDD || p[i+1] != 0x21 || p[i+4] != 0x11
-	    || p[i+7] != 0x3E || p[i+8] != 0xFF || p[i+9] != 0x37)
+	if (!code_at(p, len, i, load, PAT_LEN(load)))
 	    continue;
-	k = i + 10;
+	k = i + PAT_LEN(load);
 	if (p[k] == 0xC5 || p[k] == 0xD5 || p[k] == 0xE5)
 	    k++;			/* PUSH: where LD-BYTES returns to */
 	if (k + 3 > len || (p[k] != 0xCD && p[k] != 0xC3)
-	    || p[k+1] != 0x56 || p[k+2] != 0x05)
+	    || le16(p + k + 1) != 0x0556)
 	    continue;
-	stub[n].addr = p[i+2] | (ushort)(p[i+3] << 8);
-	stub[n].len = p[i+5] | (ushort)(p[i+6] << 8);
+	stub[n].addr = (ushort)le16(p + i + 2);
+	stub[n].len = (ushort)le16(p + i + 5);
 	if (stub[n].addr >= 0x4000 && stub[n].len)
 	    n++;
     }
@@ -933,59 +935,43 @@ static int zx_loader_stubs(const uchar *p, size_t len, struct zx_stub *stub)
  * of what it has already unpacked, and jumps to the unpacked code that undoes
  * a second, run-length coding, also backwards. Each is done here on the 64K
  * image, from the block at `at`, `n` bytes long. Returns 1 if it was done. */
-static const uchar zx_packer_entry[] = {	/* LD HL,stub ... */
-    0x21, 0x00, 0x00, 0x01, 0x34, 0x00, 0x11, 0xC6, 0x5B, 0xD5, 0xED, 0xB0,
-    0xB7, 0xC9 };
-static const uchar zx_packer_stub[] = {	/* LD DE,to; LD BC,count; LDIR ... */
-    0x11, 0x00, 0x00, 0x01, 0x00, 0x00, 0xED, 0xB0, 0xEB, 0x11, 0x00, 0x00,
-    0x2B, 0x7E, 0x1B, 0x12, 0xD6, 0x00, 0x20, 0xF8, 0x2B, 0xB6, 0x28, 0x14,
-    0x2B, 0xE5, 0x6E, 0x4F, 0xE6, 0x07, 0x67, 0x23, 0x19, 0xA9, 0x0F, 0x0F,
-    0x0F, 0xC6, 0x03, 0x4F, 0xED, 0xB8, 0x13, 0xE1, 0xED, 0x52, 0x19, 0x20,
-    0xDB, 0xC3 };
-static const uchar zx_packer_rle[] = {	/* ... LD HL,from; LD DE,to; LD BC,n */
-    0x21, 0x00, 0x00, 0x11, 0xCC, 0x5B, 0x01, 0x12, 0x00, 0xD5, 0xED, 0xB0,
-    0x21, 0x00, 0x00, 0x11, 0x00, 0x00, 0x01, 0x00, 0x00, 0xC9, 0x7E, 0x07,
-    0xCB, 0x3F, 0x2B, 0xED, 0xA8, 0xE0, 0x3D, 0xCB, 0xBF, 0x28, 0xF3, 0x30,
-    0xF6, 0x23, 0x18, 0xF3 };
-
-/* Whether `len` bytes at p match `pat`, but for the bytes at the offsets
- * in `skip` (operands), which ends at a 0. */
-static int zx_code_is(const uchar *p, const uchar *pat, size_t len,
-		      const uchar *skip)
-{
-    size_t i;
-
-    for (i = 0; i < len; i++)
-	if (p[i] != pat[i] && !memchr(skip, (int)i, strlen((const char *)skip)))
-	    return 0;
-    return 1;
-}
+static const short zx_packer_entry[] = {	/* LD HL,stub ... */
+    0x21, ANY, ANY, 0x01, 0x34, 0x00, 0x11, 0xC6, 0x5B, 0xD5, 0xED,
+    0xB0, 0xB7, 0xC9 };
+static const short zx_packer_stub[] = {	/* LD DE,to; LD BC,count; LDIR ... */
+    0x11, ANY, ANY, 0x01, ANY, ANY, 0xED, 0xB0, 0xEB, 0x11, ANY, ANY,
+    0x2B, 0x7E, 0x1B, 0x12, 0xD6, ANY, 0x20, 0xF8, 0x2B, 0xB6, 0x28,
+    0x14, 0x2B, 0xE5, 0x6E, 0x4F, 0xE6, 0x07, 0x67, 0x23, 0x19, 0xA9,
+    0x0F, 0x0F, 0x0F, 0xC6, 0x03, 0x4F, 0xED, 0xB8, 0x13, 0xE1, 0xED,
+    0x52, 0x19, 0x20, 0xDB, 0xC3 };
+static const short zx_packer_rle[] = {	/* ... LD HL,from; LD DE,to; LD BC,n */
+    0x21, ANY, ANY, 0x11, 0xCC, 0x5B, 0x01, 0x12, 0x00, 0xD5, 0xED,
+    0xB0, 0x21, ANY, ANY, 0x11, ANY, ANY, 0x01, ANY, ANY, 0xC9, 0x7E,
+    0x07, 0xCB, 0x3F, 0x2B, 0xED, 0xA8, 0xE0, 0x3D, 0xCB, 0xBF, 0x28,
+    0xF3, 0x30, 0xF6, 0x23, 0x18, 0xF3 };
 
 #define W(a) (img[(a)] | (unsigned)img[(a) + 1] << 8)
 
 static int zx_unpack(uchar *img, unsigned at, size_t n)
 {
-    static const uchar entry_ops[] = { 1, 2, 0 };
-    static const uchar stub_ops[] = { 1, 2, 4, 5, 10, 11, 17, 0 };
-    static const uchar rle_ops[] = { 1, 2, 13, 14, 16, 17, 19, 20, 0 };
     unsigned stub, src, dst, cnt, hl, de, bc, rle, steps;
     uchar marker, a, c, run;
 
-    if (n < sizeof zx_packer_entry || at + n > 0x10000
-	|| !zx_code_is(img + at, zx_packer_entry, sizeof zx_packer_entry,
-		       entry_ops))
+    if (n < PAT_LEN(zx_packer_entry) || at + n > 0x10000
+	|| !code_at(img, 0x10000, at, zx_packer_entry,
+		    PAT_LEN(zx_packer_entry)))
 	return 0;
     stub = W(at + 1);
     if (stub < at || stub + 0x34 + 2 > at + n
-	|| !zx_code_is(img + stub, zx_packer_stub, sizeof zx_packer_stub,
-		       stub_ops))
+	|| !code_at(img, 0x10000, stub, zx_packer_stub,
+		    PAT_LEN(zx_packer_stub)))
 	return 0;
     src = stub + 0x34;		/* the packed data follows the stub */
     dst = W(stub + 1);
     cnt = W(stub + 4);
     de = W(stub + 10);		/* the top of the unpacked data */
     marker = img[stub + 17];
-    rle = W(stub + sizeof zx_packer_stub);
+    rle = W(stub + PAT_LEN(zx_packer_stub));
     if (dst < 0x4000 || dst > src || src + cnt > 0x10000 || de <= dst + cnt)
 	return 0;
     memmove(img + dst, img + src, cnt);
@@ -1016,9 +1002,8 @@ static int zx_unpack(uchar *img, unsigned at, size_t n)
 	if (hl == de)
 	    break;
     }
-    if (hl != de || rle + sizeof zx_packer_rle > 0x10000
-	|| !zx_code_is(img + rle, zx_packer_rle, sizeof zx_packer_rle,
-		       rle_ops))
+    if (hl != de
+	|| !code_at(img, 0x10000, rle, zx_packer_rle, PAT_LEN(zx_packer_rle)))
 	return 0;
 
     /* Runs: a count byte, its top bit saying whether the one byte below it
@@ -1484,13 +1469,9 @@ static void pick_action_numbering(ushort zxptr)
  * does; a few tapes don't hold the runner. */
 static int has_runner_inks(const uchar *buf, size_t len)
 {
-    static const uchar sig[] = { 0xED, 0x4B, 0xCC, 0x1B };
-    size_t i;
+    static const short inks[] = { 0xED, 0x4B, 0xCC, 0x1B };
 
-    for (i = 0; i + sizeof sig <= len; i++)
-	if (!memcmp(buf + i, sig, sizeof sig))
-	    return 1;
-    return 0;
+    return code_has(buf, len, inks, PAT_LEN(inks));
 }
 
 /* Whether the CPC runner in buf has the later PAUSE, which looks at its
@@ -1502,15 +1483,11 @@ static int has_runner_inks(const uchar *buf, size_t len)
  * PAUSE is the delay alone. */
 static int has_ram_pause(const uchar *buf, size_t len)
 {
-    static const uchar delay[] = { 0x76, 0x76, 0x76, 0x76, 0x76, 0x76,
-				   0x3D, 0x20, 0xF7 };
-    size_t i;
+    static const short pause[] = {
+	0xFE, 0xFE, 0xCA, ANY, ANY, 0xD2, ANY, ANY,
+	0x76, 0x76, 0x76, 0x76, 0x76, 0x76, 0x3D, 0x20, 0xF7 };
 
-    for (i = 0; i + 8 + sizeof delay <= len; i++)
-	if (buf[i] == 0xFE && buf[i + 1] == 0xFE && buf[i + 2] == 0xCA
-	    && buf[i + 5] == 0xD2 && !memcmp(buf + i + 8, delay, sizeof delay))
-	    return 1;
-    return 0;
+    return code_has(buf, len, pause, PAT_LEN(pause));
 }
 
 /* What the CPC runner in buf, below the database, does with colours and
@@ -1847,15 +1824,10 @@ static void load_mgt(void)
  * entry 0x61A2, for its Cyrillic font), or else to the ROM's font. */
 static void trd_set_chars(uchar *img)
 {
-    unsigned a, chars = 0x3C00;
+    static const short set[] = { 0x21, ANY, ANY, 0x22, 0x36, 0x5C };
+    long a = code_find(img, 0x10000, 0x5C00, set, PAT_LEN(set));
+    unsigned chars = a < 0 ? 0x3C00 : le16(img + a + 1);
 
-    for (a = 0x5C00; a + 6 <= 0x10000; a++)
-	if (img[a] == 0x21 && img[a + 3] == 0x22 && img[a + 4] == 0x36
-	    && img[a + 5] == 0x5C)
-	{
-	    chars = img[a + 1] | img[a + 2] << 8;
-	    break;
-	}
     img[0x5C36] = chars & 0xFF;
     img[0x5C37] = chars >> 8;
 }

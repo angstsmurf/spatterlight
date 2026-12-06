@@ -12,6 +12,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "codescan.h"
 #include "c64find.h"
 #include "../unp64/unp64_interface.h"
 #include "../c64diskimage/c64diskimage.h"
@@ -309,14 +310,11 @@ static long c64_embedded_basic(uchar *img, long len, uchar *out)
 
 /* Where `n` bytes of `what` are in the program at img, as an address, or
  * 0. */
-static long c64_code_at(uchar *img, long len, const uchar *what, long n)
+static long c64_code_at(uchar *img, long len, const short *what, size_t n)
 {
-    long load = img[0] | (img[1] << 8), i;
+    long i = len < 2 ? -1 : code_find(img, (size_t)len, 2, what, n);
 
-    for (i = 2; i + n <= len; i++)
-	if (!memcmp(img + i, what, n))
-	    return load + i - 2;
-    return 0;
+    return i < 0 ? 0 : (long)le16(img) + i - 2;
 }
 
 /* The game behind Spy Plane's cracker intro, which unp64 takes the packer
@@ -329,11 +327,11 @@ static long c64_code_at(uchar *img, long len, const uchar *what, long n)
 static long c64_intro_program(uchar *img, long len, uchar *out)
 {
     /* LDA $C5 : CMP #$3C : BNE : SEI */
-    static const uchar wait[] = { 0xA5, 0xC5, 0xC9, 0x3C, 0xD0, 0xFA, 0x78 };
+    static const short wait[] = { 0xA5, 0xC5, 0xC9, 0x3C, 0xD0, 0xFA, 0x78 };
     /* LDA $DC01 : CMP #$EF : BEQ */
-    static const uchar keys[] = { 0xAD, 0x01, 0xDC, 0xC9, 0xEF, 0xF0 };
-    long from = c64_code_at(img, len, wait, sizeof wait);
-    long to = c64_code_at(img, len, keys, sizeof keys);
+    static const short keys[] = { 0xAD, 0x01, 0xDC, 0xC9, 0xEF, 0xF0 };
+    long from = c64_code_at(img, len, wait, PAT_LEN(wait));
+    long to = c64_code_at(img, len, keys, PAT_LEN(keys));
     char settings[64];
     size_t restored = 0, unpacked = 0;
     uchar *m;

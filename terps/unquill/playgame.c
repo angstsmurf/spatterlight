@@ -21,6 +21,7 @@
 
 #include "unquill.h"
 #include "display.h"
+#include "codescan.h"
 
 static uchar doproc(ushort table, int all, uchar verb, uchar noun);
 static uchar matchword(char **wordbeg);
@@ -386,15 +387,16 @@ int c64_saves = 0;
  * game says, whatever address it has. *found says which. */
 ushort c64_save_addr(int *found)
 {
-    static const uchar sig[] = { 0xA9, 0xFB, 0x20, 0xD8, 0xFF };
+    static const short save[] = {
+	0xA9, ANY, 0x85, 0xFB,		/* LDA #lo; STA $FB */
+	0xA9, ANY, 0x85, 0xFC,		/* LDA #hi; STA $FC */
+	0xA2, ANY, 0xA0, ANY,		/* LDX #; LDY # (the end) */
+	0xA9, 0xFB, 0x20, 0xD8, 0xFF };	/* LDA #$FB; JSR SAVE */
     const uchar *m = zxmemory;
     long i;
 
     for (i = 0; i + 17 <= 0x10000; i++)
-	if (m[i] == 0xA9 && m[i + 2] == 0x85 && m[i + 3] == 0xFB
-	    && m[i + 4] == 0xA9 && m[i + 6] == 0x85 && m[i + 7] == 0xFC
-	    && m[i + 8] == 0xA2 && m[i + 10] == 0xA0
-	    && !memcmp(m + i + 12, sig, sizeof sig)
+	if (code_at(m, 0x10000, (size_t)i, save, PAT_LEN(save))
 	    && (m[i + 9] | m[i + 11] << 8) - (m[i + 1] | m[i + 5] << 8)
 	       == C64_SAVE_LEN - 2)
 	{
