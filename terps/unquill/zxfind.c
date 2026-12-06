@@ -206,38 +206,16 @@ int zx_is_paw(const uchar *mem, unsigned sig)
     return fonts == 0x944E && end > 0x944E && (end - 0x944E) % 0x300 == 0;
 }
 
-/* Whether the tables the header at `sig` points to, read with the early
- * or the later header, are in RAM. Their entries are not looked at: Robyn
- * Hode's header counts 198 messages and its table has 118, which do. */
-static int header_in_ram(const uchar *mem, unsigned sig)
-{
-    int late;
-
-    if (sig + 13 + 34 > 0xFFFF)
-	return 0;
-    for (late = 0; late < 2; late++)
-    {
-	const struct quill_header *h = quill_header(late);
-	const uchar *hp = mem + sig + 13;
-	const unsigned char at[] = { h->resptab, h->proctab, h->objtab,
-				     h->loctab, h->msgtab, h->conntab,
-				     h->vocab };
-	size_t k;
-
-	for (k = 0; k < sizeof at; k++)
-	    if (le16(hp + at[k]) < 0x5C00)
-		break;
-	if (k == sizeof at)
-	    return 1;
-    }
-    return 0;
-}
-
+/* The database must fit the RAM from 0x5C00, every table entry in it, so
+ * an unfinished one is not a game: the Robyn Hode A06 tapes hold the Quill
+ * editor with a database whose header counts 198 messages and whose
+ * table has 118, and whose vocabulary is Quill's default one. */
 int zx_image_has_quill(const uchar *mem)
 {
     ushort sig = zx_find_signature(mem);
 
-    return sig && !zx_is_paw(mem, sig) && header_in_ram(mem, sig);
+    return sig >= 0x5C00 && !zx_is_paw(mem, sig)
+	&& zx_db_fits(mem + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00);
 }
 
 /* How many of the location, object and message texts start just after a

@@ -25,8 +25,8 @@ uint16_t zx_find_signature(const uint8_t *mem);
  * the Quill's: they are followed by the start and end of its fonts. */
 int zx_is_paw(const uint8_t *mem, unsigned sig);
 
-/* Whether the 64K `mem` holds a Quill database, not a PAW one, whose
- * header's tables are in the RAM from 0x5C00. */
+/* Whether the 64K `mem` holds a Quill database, not a PAW one, that fits
+ * the RAM from 0x5C00 as zx_db_fits() checks. */
 int zx_image_has_quill(const uint8_t *mem);
 
 /* Whether a Quill database is self-consistent when the buffer `buf`

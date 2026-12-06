@@ -203,8 +203,10 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       z80snap.c for .z80, which its own decoder misread (the first block's
       page taken for the machine). Measured against findcheck.txt's 1539
       files: Babel used to agree with UnQuill on 1486, missing 48 and
-      claiming 5 UnQuill rejects; now on all 1539. On 1768 other systems'
-      files, 10 changed, each now as UnQuill has it.*
+      claiming 5 UnQuill rejects; now on all but the two Robyn Hode A06
+      tapes, the Quill editor with an unfinished database, which Babel
+      leaves out on purpose (`zx_db_fits`). On 1768 other systems' files,
+      10 changed, each now as UnQuill has it.*
 - [x] **Split:** `zxfind.c` (the Spectrum signature and consistency checks,
       tape walking, unpackers, +3/MGT/TR-DOS files) and `cpcfind.c` (CDT,
       AMSDOS, CP/M directory). `trd_boot_image` and `z128_*` are Spectrum
