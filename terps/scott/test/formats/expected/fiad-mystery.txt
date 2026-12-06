@@ -1,0 +1,14 @@
+game       -
+variant    sys=ti994a type=none subtype=0
+header     items=60 actions=0 words=84 rooms=20 maxcarry=6 start=1 treasures=10 wordlen=8 light=15 messages=133 treasureroom=12
+picture    width=256 height=96
+rooms        21 5dcaa3db
+items        61 b9a3dad1
+verbs        85 c2612752
+nouns        85 50d7714b
+messages    134 bd1015a9
+actions       1 190a55ad
+ti99impl   2096 8975402c
+ti99expl   1895 5e72706f
+sysmess      71 5a67f1ac
+titletext   984 5cb376ea

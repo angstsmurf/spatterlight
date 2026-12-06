@@ -316,3 +316,42 @@ d64-claymorgue-abc	d64-claymorgue-abc	Claymorgue Castle (ABC).d64	20430cd31fc919
 d64-claymorgue-us-olics	d64-claymorgue-us-olics	Sorcerer of Claymorgue Castle (US, OLICS, 40 tracks).d64	01786bef58c9e2ddf1af28503b889240da3df9d5408d1ea1e7a4327b77ed3666		C64 .d64 of 40 tracks; US release (8ef3)
 d64-claymorgue-us-florasoft	d64-claymorgue-us-florasoft	Sorcerer of Claymorgue Castle (US, Florasoft).d64	518aa3133a7c804c22d7a3852b803ae010bbba0b8fe990324388a740f3b8f0e8		C64 .d64; US release, interpreter and database packed into one file (4224)
 d64-time-machine-megabyte	d64-time-machine-megabyte	The Time Machine (Megabyte).d64	ae7e1f181cdabda6db06ed84907336e32530cbf61e56910dafff663e8968882e		C64 .d64 (4c9e)
+fiad-hulk	fiad-hulk	hulk.fiad	735f84f1b881ab3e0ada334cf2b85807eacf23f6fcaaee89ce6f59d5a6cb7bce		TI-99/4A FIAD file, The Hulk
+fiad-spidey	fiad-spidey	spidey.fiad	d3f73a064fbcc7f4e7f7b1f97983a5a5758a99712c845f14e100b2f888f4bd6a		TI-99/4A FIAD file, Spider-Man
+fiad-sorcerer	fiad-sorcerer	sorcerer.fiad	b6dfe4b82357145c36b1797062cbbb6d95c1fd77809c15b77167c9ce42e87f55		TI-99/4A FIAD file, Sorcerer of Claymorgue Castle
+fiad-june	fiad-june	june.fiad	2c438c94dd5f54a99667782f57c967b6fa039762637b976a50b89e7873f73ed0		TI-99/4A FIAD file, Discovery At June Lake - Kurt Browning
+fiad-loose	fiad-loose	loose.fiad	1848502d299eef3a83f72cfe43485d77edbc314f645c93e26f2e37cb30b18773		TI-99/4A FIAD file, On The Loose - Lucille F Rock
+fiad-bucky	fiad-bucky	bucky.fiad	5a519b3e05406b3353d36e99d553b9e41a120959aa0c49219664555e64c9f3cd		TI-99/4A FIAD file, The Adventures of Buckaroo Banzai - Scott Adams and Phillip Case
+fiad-doors-eden	fiad-doors-eden	doors-eden.fiad	f2487a61bd72a88a3a44ad3197c4b8afadc727c56cf0dfbe4677df5a471aaafb		TI-99/4A FIAD file, The Doors To Eden - L Steven Cheairs
+fiad-days-eden	fiad-days-eden	days-eden.fiad	21f2a604039a74205576cb96f2e37d5817fe46a12098c8782b30e05073e41041		TI-99/4A FIAD file, First Days In Eden - L Steven Cheairs
+fiad-witchsbrew	fiad-witchsbrew	witchsbrew.fiad	58f779f61e660928718305283beb25d8bef0276ae8cee9f3465133f1bb7d0609		TI-99/4A FIAD file, Witch's Brew - David Bishop
+fiad-wizardsend	fiad-wizardsend	wizardsend.fiad	20abdfa450ebbcc7ae8817a5a1acbc6d2258c6a13ec0fa7f625dfb3e7aa9ef93		TI-99/4A FIAD file, Wizard's End - The Test - David Bishop
+fiad-l-mission	fiad-l-mission	l-mission.fiad	d6141a171dec80a2d895cfc29f6fdf0c79fb4231d583fb6dfa3a09bd13fba98b		TI-99/4A FIAD file, Last Mission - CCK Adventure Production - Michael Zapf and Jochen Schmitt
+fiad-adultadv	fiad-adultadv	adultadv.fiad	841b4393759960640fce5818b7049f382f61b2486ebf4cae0f564d9304c170b8		TI-99/4A FIAD file, Adult Adventure V2 - Stephen Peacock
+fiad-deathwheel	fiad-deathwheel	deathwheel.fiad	5806710331461283dd7373994bbf7c9e19b37216e06276df7e80ecf839ee5563		TI-99/4A FIAD file, Adventure #3 Death Wheel - Foxware
+fiad-lostgold	fiad-lostgold	lostgold.fiad	b737d05e27b127386ed59e6a0d66abb6bbbe8d7a1a30c02453ba99b28ddc2500		TI-99/4A FIAD file, Lost Gold - Ray's Komputar Works - Ray Price
+fiad-canyon	fiad-canyon	canyon.fiad	7ad57bd32359b1d2e4cf4edc21ff96eafa1fb53420d97042b2de58d3c4ab89c6		TI-99/4A FIAD file, Cruel Canyon - Drax and Daredevil
+fiad-mine	fiad-mine	mine.fiad	2cc61d3539451e9396dfd8e238b6a9149532a7814eec3b4472a1f3c1e3e6d66d		TI-99/4A FIAD file, Mine - Drax
+fiad-chapter1	fiad-chapter1	chapter1.fiad	464dad7e70c165d07764e9c012d1b02e77ec3fe9cb57b388fe7e9ec8928e8aa0		TI-99/4A FIAD file, Chapter One - Crypt Of Pain
+fiad-chapter2	fiad-chapter2	chapter2.fiad	4df759d8cd86ec8b173ae2749d4a7757bcbbaa4ba176d7c6e103f84bdfe44bd3		TI-99/4A FIAD file, Chapter Two - Gateway to Darkness
+fiad-zoomflume	fiad-zoomflume	zoomflume.fiad	d31919ce36e8d97722e206a4a99e7376e5ee351168f58ee6d48bd7e740a39a9d		TI-99/4A FIAD file, Zoom Flume - MS Express Software - Lynn Gardner
+fiad-bend	fiad-bend	bend.fiad	42d61737c27d4dd7b420c8f7a50b610d6347a43aab6fa864b628c84e28a4127a		TI-99/4A FIAD file, Rattlesnake Bend - Notung Software - Mickey Schmitt
+fiad-simple	fiad-simple	simple.fiad	f5dc8068994b9d68c3c0965e2a154e1e76ee95e3423ea801695b12c7a43973b7		TI-99/4A FIAD file, Simple Adventure #1 - Ben & Julie Yates
+fiad-locked	fiad-locked	locked.fiad	0d68bf8032ff2246893fa9a2b4ea1a4897a938495a34c05e41fbf53a0dd35ea4		TI-99/4A FIAD file, The Locked Room - Chris Schneider
+fiad-staff	fiad-staff	staff.fiad	fb1b7aad42f16fbeca409824c1b0c614cdf7355aefe5c17646c6f8edb8f5c1a3		TI-99/4A FIAD file, The Stafford Predicament - Chris Schneider
+fiad-lakesan	fiad-lakesan	lakesan.fiad	30a69e56c3bb8bf2debb82a1f64cf0d66b09b9d62e9ed5072e0cb80583183616		TI-99/4A FIAD file, Adventure At Lake Santeetlah V1.3 - Fritz Langhart
+fiad-ridgemont	fiad-ridgemont	ridgemont.fiad	ef63dae27f434d83abc0f3eca6de90ebc505f3c2741823a219b02ba3a1560c7e		TI-99/4A FIAD file, ACME Misadventures at Ridgemont High - Sabotage Software
+fiad-bigfoot	fiad-bigfoot	bigfoot.fiad	2b690c897d0de618913242e8d6379f2514ca2095b5c0f65c0f34fbe0593b83b1		TI-99/4A FIAD file, Adventure Of Bigfoot - Curtis Borders
+fiad-cinderella	fiad-cinderella	cinderella.fiad	10f508c5a681a0b3d751f43fdce760df9b6d19d8f07e2e6212ae0f0f84a64e96		TI-99/4A FIAD file, Cinderella - Lucille Rock
+fiad-disaster	fiad-disaster	disaster.fiad	aef69bcb0048808a10e22d1119a5f0295ef934781929b45ce5d7fa1445c26e7b		TI-99/4A FIAD file, Disaster - Gerry
+fiad-avocado	fiad-avocado	avocado.fiad	266827fd61be3b9ab8ee18eca41e95851e706382f105441b5565263ac5692255		TI-99/4A FIAD file, G&T Software - The Great Avocado Adventure V1_2
+fiad-lostmine	fiad-lostmine	lostmine.fiad	b91a8a61d479fdbb18adeaebc4e65fddac9bb901135fcd0baf564e7cf83e4e18		TI-99/4A FIAD file, Lost Dutchman's Mine - Cleveland Blakemore
+fiad-bondo	fiad-bondo	bondo.fiad	a05b6a0c46d1ecdfa2ff6867fab8988750c033b4bb86736d6705d3febb1a63ce		TI-99/4A FIAD file, Matilda's Dilemma - Buffalo Chip Software - Bob Viering
+fiad-park	fiad-park	park.fiad	fcb8944515c23f0f01acd60c4729663c83a36e360207a009931111956bc1a50d		TI-99/4A FIAD file, The Amusement Park - Lucille Rock
+fiad-cave1-v2	fiad-cave1-v2	cave1-v2.fiad	ff4b1e68579ad98600506b2ac74dcccf40a9e9ee841acc496c150ff5c89f2a43		TI-99/4A FIAD file, The Colossal Cave
+fiad-cave2-v2	fiad-cave2-v2	cave2-v2.fiad	85305412de5e058632e38d1e849dd7e18b7c529a495f9d15e517600cf286a22a		TI-99/4A FIAD file, The Colossal Cave
+fiad-greatwhite	fiad-greatwhite	greatwhite.fiad	83ad393d18ab86f6e8f3823df250e93b57eab5ef891b24f4c1c87187cc8728a5		TI-99/4A FIAD file, The Great White North Adventure - Gadego Inc - Poor Richard
+fiad-investigat	fiad-investigat	investigat.fiad	bb90a0832e1970892cc20a171612d1045a5b38fd44e85c7abe5e84ded1aa8dbe		TI-99/4A FIAD file, The Investigator - Lucille Rock
+fiad-mystery	fiad-mystery	mystery.fiad	0a2bd650bd15a44c4c6389edf081174a5dd318f7de2cb0ba8eb8bca6f87d4801		TI-99/4A FIAD file, Welcome to Mystery Island V0_4 - Stu George
+fiad-world-dest	fiad-world-dest	world-dest.fiad	eb10e04f0332ad96ab97b7e5a48b9e2c019eaf4a4c290172ea04c12f201460a0		TI-99/4A FIAD file, World Destruction
+fiad-twist	fiad-twist	twist.fiad	8b07740717297dcf89de5fb66eb7ec03839dfc0fa5f29e6c327c6816c1a1a6a1		TI-99/4A FIAD file, 1988 Oliver's Twist - Mickey Schmitt_Lynn Gardner; redrawn ! and " glyphs, found by the second header signature

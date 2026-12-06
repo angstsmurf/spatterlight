@@ -130,12 +130,29 @@ GameIDType DetectTI994A(void)
     }
 
     /* Locate the header by searching for a known byte sequence that
-       appears at a fixed logical offset (0x589) in the GROM data. */
-    int signature_offset = FindCode(entire_file, file_length, "\x30\x30\x30\x30\x00\x30\x30\x00\x28\x28", 10);
+       appears at a fixed logical offset in the GROM data. The sequences
+       are glyphs of the character set that every game file carries: '!'
+       and the top of '"' at 0x589, and '#' and '$' at 0x599. Oliver's
+       Twist redraws '!' and '"', so the second pair is tried when the
+       first is not found. */
+    static const struct {
+        const char *bytes;
+        int length;
+        int logical_offset;
+    } signatures[] = {
+        { "\x30\x30\x30\x30\x00\x30\x30\x00\x28\x28", 10, 0x589 },
+        { "\x28\x28\x7c\x28\x7c\x28\x28\x00\x38\x54\x50\x38\x14\x54\x38\x00", 16, 0x599 },
+    };
+    int signature_offset = -1;
+    for (size_t i = 0; i < sizeof signatures / sizeof signatures[0]; i++) {
+        signature_offset = FindCode(entire_file, file_length, signatures[i].bytes, signatures[i].length);
+        if (signature_offset != -1) {
+            file_baseline_offset = signature_offset - signatures[i].logical_offset;
+            break;
+        }
+    }
     if (signature_offset == -1)
         return UNKNOWN_GAME;
-
-    file_baseline_offset = signature_offset - 0x589;
 
     size_t header_offset = 0x8a0 + file_baseline_offset;
     if (header_offset + sizeof(DATAHEADER) > file_length)

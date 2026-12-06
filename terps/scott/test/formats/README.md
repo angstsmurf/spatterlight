@@ -57,7 +57,7 @@ loader:
 | Apple II `.dsk`, `.do` | 28 | two-disk sets from either side, single boot disks, with and without descramble table |
 | Apple II `.woz` | 18 | WOZ1 and WOZ2 |
 | TI-99/4A `.dsk` | 11 | the ten cartridge-era adventures, *Return to Pirate's Isle* |
-| TI-99/4A `.fiad` | 26 | |
+| TI-99/4A `.fiad` | 65 | the twelve adventures, the later Adventure International titles, third-party and homebrew games |
 | TI-99/4A `.cart`, `.rpk`, `.zip` | 3 | *Return to Pirate's Isle*; `.rpk` and `.zip` go through the in-memory unzip |
 
 Not covered, for want of a sample: Apple II `.nib`. `.dat`, `.saga` and `.sag` are not containers (any of
