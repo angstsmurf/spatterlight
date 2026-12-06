@@ -82,7 +82,7 @@ int draw_dropcap(uchar, uchar);	/* two of them stacked, hanging down */
 void opattr(uchar code, uchar value);	/* a PRINTed colour code */
 void put_ch(char);
 void put_line_break(void);
-void put_str(char *);
+void put_str(const char *);
 void status_begin(void);
 void status_end(void);
 void status_bar(void (*print)(void), int col);	/* a line drawn at the top */

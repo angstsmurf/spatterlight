@@ -488,7 +488,7 @@ void dec32(ushort v)
     char decbuf[6];
     int i;
 
-    sprintf(decbuf,"%d",v);
+    snprintf(decbuf, sizeof decbuf, "%d", v);
     i=0;
     while (decbuf[i]) opch32(decbuf[i++]);
 }

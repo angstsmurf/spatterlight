@@ -72,7 +72,7 @@ void put_ch(char c)
 	out_char(c);
 }
 
-void put_str(char *s)
+void put_str(const char *s)
 {
     op_flush();
     if (cap.on)

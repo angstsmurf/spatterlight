@@ -134,10 +134,7 @@ static char *named_part(int *part)
 	if (n == tape_part || n > tape_parts)
 	    return NULL;
 	*part = n;
-	path = malloc(strlen(inname) + 1);
-	if (path)
-	    strcpy(path, inname);
-	return path;
+	return strdup(inname);
     }
     for (i = 0; i < count && !path; i++)
     {

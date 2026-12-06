@@ -727,13 +727,16 @@ narrower case, which that decision did not cover.
       `zx_quill_consistent`, `early_layout_fits`, `early_derived_counts`,
       `zx_text_starts` and gamefix.c's `C64_RESPTAB`/`C64_OBJMAP`/`C64_TOP`,
       which each know the header offsets on their own.
-- [ ] Small: hand-rolled `strdup`; `dec32` uses `sprintf` into 6 bytes
+- [x] Small: hand-rolled `strdup`; `dec32` uses `sprintf` into 6 bytes
       (`snprintf`); forward declarations of static functions in mid-file;
       an orphan comment "Read the game file and its database." above
       `find_pause_functions`; `die`, `glk_printf`, `put_str` take `char *`
       and have no `format` attribute (add `const` and
       `__attribute__((format(printf, 1, 2)))`, which makes
       `make warnings` check every call).
+      *Done:* `strdup` (four places), `snprintf`, `put_str(const char *)`.
+      The forward declarations and the orphan comment went with partflow.c;
+      `die`, `glk_printf` and `note` already had their `format` attributes.
 
 ## 9. `condact.c` (688 lines)
 

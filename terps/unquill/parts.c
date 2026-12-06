@@ -405,10 +405,9 @@ int part_kept(void)
     position_kept = 0;
     if (!kept && loaded_at == input_count && !skipped && !retried)
     {
-	skipped = malloc(strlen(inname) + 1);
+	skipped = strdup(inname);
 	if (skipped)
 	{
-	    strcpy(skipped, inname);
 	    skipped_part = tape_part;
 	    kept = 1;
 	}
@@ -598,11 +597,7 @@ char *first_part(void)
     returned = 1;
     path = first_of(inname);
     if (!path && tape_part > 1)
-    {
-	path = malloc(strlen(inname) + 1);
-	if (path)
-	    strcpy(path, inname);
-    }
+	path = strdup(inname);
     return path;
 }
 
@@ -617,9 +612,8 @@ char **part_files(int *count)
     path = first_of(inname);
     if (!path)
     {
-	if (!(path = malloc(strlen(inname) + 1)))
+	if (!(path = strdup(inname)))
 	    return NULL;
-	strcpy(path, inname);
     }
     while (path && n < PART_FILES_MAX)
     {
