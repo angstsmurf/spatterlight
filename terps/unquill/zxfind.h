@@ -1,0 +1,122 @@
+/* zxfind.h: finding a Quill database in Spectrum memory, tapes and disks.
+ *
+ * Part of UnQuill: see unquill.h for the copyright and licence. */
+
+#ifndef ZXFIND_H
+#define ZXFIND_H
+
+#include <stddef.h>
+#include <stdint.h>
+
+/* --- The database --------------------------------------------------------- */
+
+/* Whether the 12 bytes at p are the Quill database signature: the game's
+ * starting colours. */
+int zx_signature(const uint8_t *p);
+
+/* Whether a signature is anywhere in the `len` bytes at p. */
+int zx_holds_signature(const uint8_t *p, size_t len);
+
+/* The address of the Quill signature in the Spectrum memory `mem`, a whole
+ * 64K image, from 0x5C00 up, or 0. */
+uint16_t zx_find_signature(const uint8_t *mem);
+
+/* Whether a Quill database is self-consistent when the buffer `buf`
+ * (`len` bytes, its signature at offset `sigoff`) is at address `base`,
+ * read with the early (late 0) or the later (late 1) header. */
+int zx_quill_consistent(const uint8_t *buf, size_t len, size_t sigoff,
+			unsigned base, int late);
+
+/* Whether it is so with either header. */
+int zx_db_fits(const uint8_t *buf, size_t len, size_t sigoff, unsigned base);
+
+/* How many of the location, object and message texts start just after
+ * another's end, the database being placed as zx_quill_consistent() takes
+ * it, which it must have passed. */
+int zx_text_starts(const uint8_t *buf, size_t len, size_t sigoff,
+		   unsigned base, int late);
+
+/* Copy `len` bytes to `at` in a 64K image, cut at its top. */
+void img_put(uint8_t *img, unsigned at, const uint8_t *data, size_t len);
+
+/* --- Tapes ---------------------------------------------------------------- */
+
+/* The next data block of a .tap (`tap` 1) or .tzx tape from *pos, which is
+ * left past it. Returns 0 at the end of the tape, or at a block it does
+ * not know. */
+int zx_tape_block(const uint8_t *raw, size_t filelen, int tap, size_t *pos,
+		  const uint8_t **data, size_t *dlen);
+
+/* Whether a block is a standard tape header. */
+int zx_tape_header(const uint8_t *data, size_t dlen);
+
+/* Where The Quill's own "save database" puts a game's source, for loading
+ * back into the editor; "save adventure" saves from 25000 or so. */
+#define QUILL_EDITOR_DB 26931
+
+/* The most LOAD ... CODEs of a BASIC loader that are noted. */
+#define ZX_LOADS_MAX 16
+
+/* How often a BASIC program (len bytes, its variables from vars) says
+ * LOAD ... CODE; want[] gets the address of each LOAD ... CODE or SCREEN$,
+ * -1 where it gives none, and *nwant how many. */
+int zx_basic_code_loads(const uint8_t *prog, size_t len, size_t vars,
+			long *want, int *nwant);
+
+/* The POKEs of CHARS (23606, 23607) a BASIC program makes: chars[0] the
+ * low byte, chars[1] the high, each left alone if it makes none. */
+void zx_basic_chars(const uint8_t *prog, size_t len, size_t vars,
+		    int chars[2]);
+
+/* The most parts a tape or disk is taken to hold. */
+#define ZX_TAPE_PARTS_MAX 16
+
+/* The parts of a tape, each a program that loads a database unlike those
+ * before it: start[] gets the number of each part's program, from 1, up
+ * to ZX_TAPE_PARTS_MAX of them. Returns how many there are. */
+int zx_tape_parts(const uint8_t *raw, size_t filelen, int tap, int *start);
+
+/* Place headerless code blocks, `codelen` bytes, in the 64K `img` where
+ * the database in them fits. Returns 0 if it fits nowhere. */
+int zx_place_code(uint8_t *img, const uint8_t *codebuf, size_t codelen);
+
+/* A block a loader's machine code reads with the ROM's LD-BYTES. */
+struct zx_stub { uint16_t addr, len; };
+#define ZX_STUBS_MAX 8
+
+/* The LD-BYTES calls in a loader, up to ZX_STUBS_MAX. Returns how many. */
+int zx_loader_stubs(const uint8_t *p, size_t len, struct zx_stub *stub);
+
+/* Undo the packer some tapes' CODE blocks unpack themselves with, the
+ * block at `at`, `n` bytes, in the 64K `img`. Returns 1 if it did. */
+int zx_unpack(uint8_t *img, unsigned at, size_t n);
+
+/* Undo Lumpsoft's protection in the 64K `img`, if it is there. */
+void zx_lumpsoft(uint8_t *img);
+
+/* --- Disks ---------------------------------------------------------------- */
+
+/* Unpack a headerless Multiface 3 save into the 64K `img`. Returns 1 if it
+ * is one and a database fits in it. */
+int zx_mf3_unpack(uint8_t *img, const uint8_t *data, size_t len);
+
+/* An MGT (+D, DISCiPLE) disk image: its size, and its directory. */
+#define MGT_SIZE	(80 * 2 * 10 * 512)
+#define MGT_ENTRIES	80
+#define MGT_SNAP48	5
+#define MGT_SCREEN	7
+#define MGT_RAM		0xC000
+
+/* Directory entry `n` of an MGT image. */
+const uint8_t *zx_mgt_entry(const uint8_t *raw, int n);
+
+/* Read the first `len` bytes of the file of directory entry `n` into `out`.
+ * Returns 0 if the entry's sectors do not hold that much. */
+int zx_mgt_file(const uint8_t *raw, int n, uint8_t *out, size_t len);
+
+/* Build in `img` (64K) what a TR-DOS disk image's BASIC boot reads with
+ * the ROM and unpacks (CDINEUSU.TRD; see zxfind.c). Returns 1 if it
+ * recognised the boot and its unpacker, else 0. */
+int trd_boot_image(const uint8_t *raw, size_t len, uint8_t *img);
+
+#endif

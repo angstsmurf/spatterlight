@@ -38,7 +38,7 @@ Sizes now, for reference:
 comment, which is now out of date) to ten formats plus two unpackers, a
 BASIC parser and the database checks.
 
-- [ ] **Split by medium.** A split that follows the section comments already
+- [x] **Split by medium.** A split that follows the section comments already
       in the file:
       - `load_zxtape.c`: `tape_block`, `tape_header`, `basic_code_loads`,
         `basic_chars`, `scan_tape_parts`, `zx_loader_stubs`, `zx_lumpsoft`,
@@ -55,6 +55,12 @@ BASIC parser and the database checks.
         `draw_location_graphic` or in a small `loadscreen.c`, with
         `zxloadscreen` behind a `loadscreen_keep(const uchar *)` setter
         (three loaders malloc and memcpy it by hand: 96, 1142, 1810).
+      *Done, with the tape file called `load_tape.c` (it has `load_cdt`
+      too) and the buffer functions of the tape list in `zxfind.c` (§2), so
+      `load_tape.c` keeps only `load_zx_tape` and `load_cdt`. `loadscreen.c`
+      has `loadscreen_keep`, and the three loaders call it. What the loader
+      files share is in `loaders.h`; `load.h` stays the interface for the
+      rest. load.c is 442 lines.*
 - [ ] **`load_zx_tape` is 282 lines with about 40 locals** (1047–1328) and a
       `goto tzx_found`. The loop body handles five kinds of block. Make the
       locals a `struct zx_tape` and give each kind a function: `tape_program`
@@ -75,11 +81,14 @@ BASIC parser and the database checks.
       three `cpc_*` flags one by one (272–277) and `parts_end` copies them
       back (287–292): see §4, the runner traits struct, which would make
       that one struct assignment.
-- [ ] **"Consistent as early or as later" is written out six times:**
+- [x] **"Consistent as early or as later" is written out six times:**
       `!zx_quill_consistent(..., 1) && !zx_quill_consistent(..., 0)` at
       1241, 1649, 1672, 1690, 1891 and (looped) 536 and 877. One
       `zx_db_fits(buf, len, sigoff, base)` in the same file as
-      `zx_quill_consistent`.
+      `zx_quill_consistent`. *Done: `zx_db_fits` in zxfind.c, used by
+      `load_zx_tape`, `dsk_other` (twice), `zx_mf3_unpack` and `load_trd`.
+      The two loops (`zx_place_code`, `zx_lumpsoft`) keep `late` because
+      they score each reading with `zx_text_starts`.*
 - [ ] **"Take a 64K image" has three shapes.** `zx_take` (1580), `cpc_take`
       (1568), the tail of `load_zx_tape` (1318–1321, the same as `zx_take`)
       and `load_snapshot`'s CPC and C64 branches all set `arch`, `mem_base`,
@@ -96,6 +105,9 @@ BASIC parser and the database checks.
       (cpcfind.c 170), `safe_word` (c64find.c 21), `probe_word` (load.c
       1345), and `x | y << 8` inline in about thirty places. One
       `static inline unsigned le16(const uchar *p)` in a shared header.
+      *Partly done: `W16` and both `W`s are gone (zxfind.c uses
+      codescan.h's `le16`); `img_word`, `safe_word`, `probe_word` and the
+      inline forms remain.*
 - [ ] **`probe_byte`/`probe_word`/`probe_in_ram`** (1338–1355) are "zmem
       that returns -1 instead of dying". unquill.c's runner scans need the
       same thing and work round it with `zxmemory + (a - mem_base)`. Export
@@ -113,11 +125,15 @@ BASIC parser and the database checks.
 - [ ] `C64_HEADER 0x804` (load.c 301), a bare `0x804` in `find_database`
       (1940), and in gamefix.c `C64_DB 0x0804` with `C64_HEADER 0x0805`
       (the same name, another value). Name them once in c64find.h.
-- [ ] Small: `parts[16]` and `held[16]` in `load_zx_tape` should use
+      *Partly: `C64_HEADER` is in loaders.h now and `find_database` uses
+      it; gamefix.c's pair is still its own.*
+- [x] Small: `parts[16]` and `held[16]` in `load_zx_tape` should use
       `TAPE_PARTS_MAX`/a named constant; `mgt_file` computes the directory
       entry address that `load_mgt` computes again (1757, 1797); the long
       comment at 826–838 describes `load_zx_tape` but sits above
-      `zx_lumpsoft`.
+      `zx_lumpsoft`. *Done: `TAPE_PARTS_MAX` (from zxfind.h's
+      `ZX_TAPE_PARTS_MAX`), `zx_mgt_entry()`, and the comment went with
+      `load_zx_tape` to load_tape.c.*
 
 ## 2. `cpcfind.c` (1154 lines) is no longer about the CPC
 
@@ -129,7 +145,7 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
 `babel/quill.c` includes both headers for `cpc_file_has_quill` and
 `c64_file_has_quill`. Any move or rename here has to keep that build.
 
-- [ ] **Name the layer.** There are two kinds of file in this directory:
+- [x] **Name the layer.** There are two kinds of file in this directory:
       "finders" that take a buffer and return an image, with no globals and
       no Glk (cpcfind.c, c64find.c, and most of the tape code in load.c),
       and the interpreter. Say so in a short comment in each finder, and
@@ -138,11 +154,22 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       `zx_quill_consistent`, `zx_text_starts`, `tape_block`, `tape_header`,
       the BASIC scanners, `zx_unpack`, `zx_lumpsoft`, `mf3` unpacking,
       `mgt_file`. Then a `zx_file_has_quill()` for babel comes almost free,
-      and the finders can be unit-tested without a game running.
-- [ ] **Split:** `zxfind.c` (the Spectrum signature and consistency checks,
+      and the finders can be unit-tested without a game running. *Done:
+      zxfind.c's header comment says what the layer is, and all of those
+      moved there with a `zx_` prefix (`zx_find_signature`,
+      `zx_holds_signature`, `zx_tape_block`, `zx_tape_header`,
+      `zx_basic_code_loads`, `zx_basic_chars`, `zx_tape_parts`,
+      `zx_place_code` for `tzx_rebuild_custom`, `zx_mf3_unpack`,
+      `zx_mgt_file`). `zx_file_has_quill()` is not written yet.*
+- [x] **Split:** `zxfind.c` (the Spectrum signature and consistency checks,
       tape walking, unpackers, +3/MGT/TR-DOS files) and `cpcfind.c` (CDT,
       AMSDOS, CP/M directory). `trd_boot_image` and `z128_*` are Spectrum
-      code and go to `zxfind.c`.
+      code and go to `zxfind.c`. *Done, except `z128_*`: it reads its
+      files through cpcfind.c's `struct cpm_volume` and is called from
+      `cpc_dsk_find`, so it stays there until the CP/M reader has a header
+      of its own. `zx_quill_consistent`, `img_put` and `trd_boot_image`
+      moved; babel builds zxfind.c too (makefile `c64_objs`, Xcode babel
+      target).*
 - [ ] **Two TZX block walkers.** `tape_block` in load.c (554–625) and the
       switch inside `cpc_cdt_find` (cpcfind.c 333–515, 183 lines, with
       `goto done`) both know the block ids 0x10–0x35 and their lengths. One
@@ -161,9 +188,9 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       change, and each could have a test input.
 - [ ] `cpc_cdt_find` at 183 lines: the per-block work (header block, data
       block, speed-lock block) wants functions as in §1's `load_zx_tape`.
-- [ ] The `W16`/`INIMG` macro pair is defined twice 40 lines apart (31–49,
+- [x] The `W16`/`INIMG` macro pair is defined twice 40 lines apart (31–49,
       68–110) for two functions; make them static inline functions taking
-      the buffer.
+      the buffer. *Done: `in_image()` and codescan.h's `le16`.*
 
 ## 3. Runner detection is spread over five files
 

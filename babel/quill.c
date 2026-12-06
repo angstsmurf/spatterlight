@@ -26,6 +26,7 @@
 #include "md5.h"
 #include "../terps/unquill/c64find.h"
 #include "../terps/unquill/cpcfind.h"
+#include "../terps/unquill/zxfind.h"
 
 enum { ARCH_SPECTRUM = 'S', ARCH_CPC = 'C', ARCH_C64 = '6' };
 

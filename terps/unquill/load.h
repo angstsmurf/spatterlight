@@ -1,12 +1,14 @@
-/* load.h: reading a game file into zxmemory (load.c).
+/* load.h: reading a game file into zxmemory (load.c and the loaders of each
+ * medium, which share loaders.h).
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #ifndef UNQUILL_LOAD_H
 #define UNQUILL_LOAD_H
 
-/* Read the game file into zxmemory, by its extension: .z80, .tzx, .t64, or
- * else a .sna, CPCEMU or VICE snapshot. Sets arch, mem_base and mem_size,
+/* Read the game file into zxmemory, by its extension: .z80, .tzx, .tap,
+ * .cdt, .dsk, .mgt, .trd, .t64, .d64, or else a .sna, CPCEMU or VICE
+ * snapshot. Sets arch, mem_base and mem_size,
  * and dbver where the format decides it. */
 void load_game_file(void);
 
@@ -14,7 +16,11 @@ void load_game_file(void);
  * the database is an early one, unless -l already said. */
 ushort find_database(void);
 
+/* Show the loading screen the game file had, if any, and wait for a key
+ * (loadscreen.c). */
 void show_zx_loadscreen(void);
-const uchar *loaded_screen(void);	/* that screen, or NULL */	/* the loading screen a .z80 or .tzx had */
+
+/* That screen, or NULL. */
+const uchar *loaded_screen(void);
 
 #endif

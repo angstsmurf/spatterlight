@@ -42,6 +42,7 @@
 		C3C3795E2FD0DA290006039B /* xtc.c in Sources */ = {isa = PBXBuildFile; fileRef = C3EEEF58296C9CA30094DE93 /* xtc.c */; };
 		C3C3795F2FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
 		AA11UQ000000000000000218 /* cpcfind.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000216 /* cpcfind.c */; };
+		AA11UQ000000000000000227 /* zxfind.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000021F /* zxfind.c */; };
 		C3C379602FD0DA290006039B /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		C3C379612FD0DA290006039B /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
 		C3C379622FD0DA290006039B /* amiga_music.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001A2 /* amiga_music.c */; };
@@ -708,6 +709,11 @@
 		AA11UQ000000000000000215 /* wedge.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000115 /* wedge.c */; };
 		AA11UQ00000000000000021B /* dump.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000021A /* dump.c */; };
 		AA11UQ00000000000000021E /* runner.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000021D /* runner.c */; };
+		AA11UQ000000000000000226 /* zxfind.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000021F /* zxfind.c */; };
+		AA11UQ000000000000000228 /* load_tape.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000221 /* load_tape.c */; };
+		AA11UQ000000000000000229 /* load_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000222 /* load_disk.c */; };
+		AA11UQ00000000000000022A /* load_c64.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000223 /* load_c64.c */; };
+		AA11UQ00000000000000022B /* loadscreen.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000224 /* loadscreen.c */; };
 		AC710000000000000000B001 /* agtifid.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A001 /* agtifid.c */; settings = {COMPILER_FLAGS = "-DGLK -DMAXSTRUC=4194304L -w"; }; };
 		4D57444F53000000000000A4 /* loader_mw.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000A2 /* loader_mw.c */; };
 		4D57444F53000000000000B4 /* loaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000000B2 /* loaders.c */; };
@@ -3328,6 +3334,13 @@
 		AA11UQ000000000000000115 /* wedge.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = wedge.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000021A /* dump.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dump.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000021D /* runner.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = runner.c; sourceTree = "<group>"; };
+		AA11UQ00000000000000021F /* zxfind.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zxfind.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000220 /* zxfind.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = zxfind.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000221 /* load_tape.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = load_tape.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000222 /* load_disk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = load_disk.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000223 /* load_c64.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = load_c64.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000224 /* loadscreen.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = loadscreen.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000225 /* loaders.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = loaders.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000111 /* vises.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = vises.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000112 /* vises.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vises.h; sourceTree = "<group>"; };
 		AA889483D559290F70E80C64 /* scutils.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scutils.cpp; sourceTree = "<group>"; };
@@ -6137,10 +6150,17 @@
 				965036F809F29EE60083E64E /* playgame.c */,
 				965036FA09F29EE60083E64E /* text.c */,
 				AA11UQ000000000000000100 /* load.c */,
+				AA11UQ000000000000000221 /* load_tape.c */,
+				AA11UQ000000000000000222 /* load_disk.c */,
+				AA11UQ000000000000000223 /* load_c64.c */,
+				AA11UQ000000000000000224 /* loadscreen.c */,
+				AA11UQ000000000000000225 /* loaders.h */,
 				C3C379402FD0DA290006039B /* c64find.c */,
 				C3C379412FD0DA290006039B /* c64find.h */,
 				AA11UQ000000000000000216 /* cpcfind.c */,
 				AA11UQ000000000000000217 /* cpcfind.h */,
+				AA11UQ00000000000000021F /* zxfind.c */,
+				AA11UQ000000000000000220 /* zxfind.h */,
 				AA11UQ00000000000000021C /* codescan.h */,
 				AA11UQ000000000000000101 /* screen.c */,
 				AA11UQ000000000000000102 /* font.c */,
@@ -9061,6 +9081,11 @@
 				AA11UQ000000000000000215 /* wedge.c in Sources */,
 				AA11UQ00000000000000021B /* dump.c in Sources */,
 				AA11UQ00000000000000021E /* runner.c in Sources */,
+				AA11UQ000000000000000226 /* zxfind.c in Sources */,
+				AA11UQ000000000000000228 /* load_tape.c in Sources */,
+				AA11UQ000000000000000229 /* load_disk.c in Sources */,
+				AA11UQ00000000000000022A /* load_c64.c in Sources */,
+				AA11UQ00000000000000022B /* loadscreen.c in Sources */,
 				966EFA3D09F62D0D00FA7F19 /* unquill.c in Sources */,
 				C3FACE0200000000DEAD0002 /* zx_title.c in Sources */,
 				C3FACE0300000000DEAD0013 /* randomness.c in Sources */,
@@ -9274,6 +9299,7 @@
 				C3C3795E2FD0DA290006039B /* xtc.c in Sources */,
 				C3C3795F2FD0DA290006039B /* c64find.c in Sources */,
 				AA11UQ000000000000000218 /* cpcfind.c in Sources */,
+				AA11UQ000000000000000227 /* zxfind.c in Sources */,
 				C3C379602FD0DA290006039B /* m68k.c in Sources */,
 				C3C379612FD0DA290006039B /* amiga_disk.c in Sources */,
 				C3C379622FD0DA290006039B /* amiga_music.c in Sources */,

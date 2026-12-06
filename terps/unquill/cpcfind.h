@@ -11,12 +11,6 @@
 /* Every CPC database is at this address. */
 #define CPC_DB 0x1BD1
 
-/* Whether a Quill database is self-consistent when the buffer `buf`
- * (`len` bytes, its signature at offset `sigoff`) is at address `base`,
- * read with the early (late 0) or the later (late 1) header. */
-int zx_quill_consistent(const uint8_t *buf, size_t len, size_t sigoff,
-			unsigned base, int late);
-
 /* Whether the CPC RAM image `img` (64K) has a database at CPC_DB. */
 int cpc_db_fits(const uint8_t *img);
 
@@ -26,9 +20,6 @@ int cpc_has_ink_pen(const uint8_t *buf, size_t len);
 
 /* Whether the 128 bytes at h are an AMSDOS file header. */
 int amsdos_header(const uint8_t *h);
-
-/* Copy `len` bytes to `at` in a 64K image, cut at its top. */
-void img_put(uint8_t *img, unsigned at, const uint8_t *data, size_t len);
 
 /* Called with each 64K CPC image found with a database at CPC_DB. Returns
  * nonzero to stop the search there. */
@@ -58,10 +49,5 @@ int cpc_dsk_find(const uint8_t *raw, size_t len, cpc_found_fn found,
 /* Whether a .cdt tape or .dsk disk image holds a CPC Quill game that
  * UnQuill plays. */
 int cpc_file_has_quill(const uint8_t *file, size_t len);
-
-/* Build in `img` (64K) what a TR-DOS disk image's BASIC boot reads with
- * the ROM and unpacks (CDINEUSU.TRD; see cpcfind.c). Returns 1 if it
- * recognised the boot and its unpacker, else 0. */
-int trd_boot_image(const uint8_t *raw, size_t len, uint8_t *img);
 
 #endif

@@ -5,7 +5,7 @@
  * and disk: some load at 0x0898, the runner and the database, others at
  * 0x0E48). The search here puts each file, or what a loader of its own
  * reads, in a 64K RAM image and looks for a database at CPC_DB. UnQuill's
- * loader (load.c) plays each image found as a part; Babel's quill.c only
+ * loaders (load_tape.c, load_disk.c) play each image found as a part; Babel's quill.c only
  * asks whether there is one.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
@@ -15,102 +15,10 @@
 
 #include "codescan.h"
 #include "cpcfind.h"
+#include "zxfind.h"
 #include "../common_utils/dsk_image.h"
 
 typedef unsigned char uchar;
-
-/* For zx_quill_consistent(): whether the tables of `nobj` objects,
- * `nloc` locations and `nmsg` messages, and each of their entries, lie
- * within the image. */
-static int tables_fit(const uchar *buf, size_t len, unsigned base,
-			    unsigned nobj, unsigned nloc, unsigned nmsg,
-			    unsigned objtab, unsigned loctab, unsigned msgtab,
-			    unsigned conntab)
-{
-    unsigned end = base + (unsigned)len, i;
-
-#define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
-#define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
-    if (!nobj || !nloc || !nmsg) return 0;
-    /* The header pointers, and the full extent of each word-pointer table,
-     * must lie within the loaded image. */
-    if (!INIMG(objtab)  || !INIMG(objtab  + 2*nobj))           return 0;
-    if (!INIMG(loctab)  || !INIMG(loctab  + 2*nloc))           return 0;
-    if (!INIMG(msgtab)  || !INIMG(msgtab  + 2*nmsg))           return 0;
-    if (!INIMG(conntab) || !INIMG(conntab + 2*nloc))           return 0;
-
-    /* Each entry of those tables is itself a pointer into the image. */
-    for (i = 0; i < nloc; i++) if (!INIMG(W16(loctab  - base + 2*i))) return 0;
-    for (i = 0; i < nobj; i++) if (!INIMG(W16(objtab  - base + 2*i))) return 0;
-    for (i = 0; i < nmsg; i++) if (!INIMG(W16(msgtab  - base + 2*i))) return 0;
-    for (i = 0; i < nloc; i++) if (!INIMG(W16(conntab - base + 2*i))) return 0;
-
-    return 1;
-
-#undef W16
-#undef INIMG
-}
-
-/* Test whether a Quill database is self-consistent when the buffer 'buf'
- * (length 'len', signature at byte offset 'sigoff') is loaded at absolute
- * address 'base', interpreted with the early (late=0) or later (late=1) header
- * layout. The header stores absolute addresses for its tables, so only the
- * correct base makes every table pointer -- and every word-sized entry within
- * the location, object, message and connection tables -- fall inside the loaded
- * image. Returns 1 when all those pointers are in range. */
-int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
-			unsigned base, int late)
-{
-    unsigned end = base + (unsigned)len;
-    size_t   zp  = sigoff + 13 + (late ? 1 : 0);   /* buffer offset of zxptr */
-    unsigned nobj, nloc, nmsg;
-    unsigned resptab, proctab, objtab, loctab, msgtab, conntab, vocab;
-
-#define W16(o)   ((unsigned)buf[(o)] | ((unsigned)buf[(o)+1] << 8))
-#define INIMG(a) ((unsigned)(a) >= base && (unsigned)(a) < end)
-
-    if (sigoff + 34 >= len) return 0;              /* header must fit in buffer */
-
-    nobj = buf[sigoff + 14];
-    nloc = buf[sigoff + 15];
-    nmsg = buf[sigoff + 16];
-
-    resptab = W16(zp + 4);
-    proctab = W16(zp + 6);
-    objtab  = W16(zp + 8);
-    loctab  = W16(zp + 10);
-    msgtab  = W16(zp + 12);
-    conntab = W16(zp + 14 + (late ? 2 : 0));
-    vocab   = late ? W16(zp + 18) : W16(zp + 16);
-
-    if (!INIMG(resptab) || !INIMG(proctab) || !INIMG(vocab))   return 0;
-    if (!late && !tables_fit(buf, len, base, nobj, nloc, nmsg,
-				   objtab, loctab, msgtab, conntab))
-    {
-	/* Die Strumpfovi's runner keeps other things where the header has
-	 * the numbers; an early database's tables give them too (see
-	 * early_derived_counts() in load.c). */
-	unsigned t[4] = { objtab, loctab, msgtab, conntab }, n[3], k, nx;
-
-	for (k = 0; k < 3; k++)
-	{
-	    if (!INIMG(t[k + 1]) || t[k + 1] + 1 >= end)
-		return 0;
-	    nx = W16(t[k + 1] - base);
-	    if (nx <= t[k] || (nx - t[k]) % 2 || nx - t[k] > 2 * 255)
-		return 0;
-	    n[k] = (nx - t[k]) / 2;
-	}
-	nobj = n[0];
-	nloc = n[1];
-	nmsg = n[2];
-    }
-    return tables_fit(buf, len, base, nobj, nloc, nmsg,
-			    objtab, loctab, msgtab, conntab);
-
-#undef W16
-#undef INIMG
-}
 
 /* The CPC interpreter sees the RAM from 0x1B00 to 0xC000. */
 #define CPC_LO 0x1B00
@@ -133,15 +41,6 @@ int cpc_has_ink_pen(const uchar *buf, size_t len)
 				 0xCD, 0x32, 0xBC };
 
     return code_has(buf, len, ink, PAT_LEN(ink));
-}
-
-void img_put(uchar *img, unsigned at, const uchar *data, size_t len)
-{
-    if (at >= 0x10000)
-	return;
-    if (len > 0x10000 - at)
-	len = 0x10000 - at;
-    memcpy(img + at, data, len);
 }
 
 /* Its first 67 bytes sum to the word at 67. */
@@ -960,6 +859,8 @@ out:
     return count;
 }
 
+/* --- Whether a file holds a game ------------------------------------------ */
+
 static int found_one(void *ctx, const uchar *img)
 {
     (void)ctx;
@@ -974,154 +875,3 @@ int cpc_file_has_quill(const uchar *file, size_t len)
     return cpc_dsk_find(file, len, found_one, NULL, NULL) > 0;
 }
 
-/* --- A TR-DOS disk read by its BASIC boot -------------------------------- *
- * Crystal Dream's CDINEUSU.TRD has one file, a BASIC "boot" whose REM
- * code reads the rest of the file with the TR-DOS ROM, a run of sectors to
- * an address each time (LD HL,addr; LD DE,(5CF4); LD BC,nn05; CALL 3D13:
- * B sectors, C 5 for "read", from the sector after the last one read),
- * and jumps (JP) to the packed game. Its entry moves an unpacker to
- * 0x5B8D and the packed data to the top (LDDR), and the unpacker writes
- * the game upwards from the entry:
- *   0LLLOOOO oooooooo   copy L+3 bytes from O bytes back
- *   10nnnnnn ...        copy n literal bytes (n 0: the end)
- *   11nnnnnn b          n+3 copies of b
- * It ends by poking three bytes from a table (ROM addresses here, which
- * change nothing) and jumping to the game. */
-
-static const short trd_lz_entry[] = {
-    0xCD, ANY, ANY, 0xF3, 0xED, 0x73, ANY, ANY, 0x21, ANY, ANY, 0x11,
-    ANY, ANY, 0x01, ANY, ANY, 0xD5, 0xED, 0xB0, 0x21, ANY, ANY, 0x11,
-    ANY, ANY, 0x01, ANY, ANY, 0xC9 };
-static const short trd_lz_stub[] = {
-    0xED, 0xB8, 0x21, ANY, ANY, 0x11, ANY, ANY, 0x06, 0x00, 0x7E, 0xCB,
-    0x7F, 0x20, 0x1D, 0xE6, 0x0F, 0x47, 0xED, 0x6F, 0xC6, 0x03, 0x4F,
-    0x23, 0x7B, 0x96, 0x23, 0xF9, 0x66, 0x6F, 0x7A, 0x98, 0x44, 0x67,
-    0x78, 0x06, 0x00, 0xED, 0xB0, 0x60, 0x69, 0x39, 0x18, 0xDF, 0xE6,
-    0x7F, 0x28, 0x19, 0x23, 0xCB, 0x77, 0x20, 0x05, 0x4F, 0xED, 0xB0,
-    0x18, 0xD0, 0xE6, 0x3F, 0xC6, 0x03, 0x47, 0x7E, 0x23, 0x4E, 0x12,
-    0x13, 0x10, 0xFC, 0x79, 0x18, 0xC2 };
-
-/* Unpacks as the Z80 does, in place: a run reads its byte and the next
- * code before it writes, so the end code is read before the last run
- * covers it. */
-static int trd_lz_unpack(uchar *img, unsigned entry)
-{
-#define W(a) (img[(a)] | (unsigned)img[(a) + 1] << 8)
-    unsigned stub, from, to, cnt, hl, de, src, n, steps;
-    uchar a, v;
-
-    if (!code_at(img, 0x10000, entry, trd_lz_entry, PAT_LEN(trd_lz_entry)))
-	return 0;
-    stub = W(entry + 9);
-    from = W(entry + 21);	/* the packed data's last byte */
-    to = W(entry + 24);		/* and where it is moved */
-    cnt = W(entry + 27);
-    if (stub + PAT_LEN(trd_lz_stub) + 0x30 > 0x10000
-	|| !code_at(img, 0x10000, stub, trd_lz_stub, PAT_LEN(trd_lz_stub))
-	|| !cnt || from < 0x4000 + cnt - 1 || to < from || to > 0xFFFF)
-	return 0;
-    memmove(img + to - cnt + 1, img + from - cnt + 1, cnt);
-    hl = W(stub + 3);
-    de = W(stub + 6);
-    if (hl != to - cnt + 1 || de < 0x4000 || de >= hl)
-	return 0;
-
-    a = img[hl];
-    for (steps = 0; ; steps++)
-    {
-	if (steps > 0x10000 || hl > 0xFFFE || de > hl + 1)
-	    return 0;
-	if (!(a & 0x80))
-	{
-	    n = (unsigned)(a >> 4) + 3;
-	    src = de - ((unsigned)(a & 0x0F) << 8 | img[hl + 1]);
-	    if (src < 0x4000 || src >= de || de + n > 0x10000)
-		return 0;
-	    while (n--)
-		img[de++] = img[src++];
-	    hl += 2;
-	    a = img[hl];
-	    continue;
-	}
-	a &= 0x7F;
-	if (!a)
-	    break;
-	hl++;
-	if (a & 0x40)
-	{
-	    n = (unsigned)(a & 0x3F) + 3;
-	    v = img[hl++];
-	    a = img[hl];
-	    if (de + n > 0x10000)
-		return 0;
-	    while (n--)
-		img[de++] = v;
-	}
-	else
-	{
-	    if (de + a > 0x10000 || hl + a > 0xFFFF)
-		return 0;
-	    memmove(img + de, img + hl, a);
-	    de += a;
-	    hl += a;
-	    a = img[hl];
-	}
-    }
-    /* The poke table, after the stub's JP to the game. */
-    for (n = 0; n < 3; n++)
-    {
-	unsigned at = W(stub + 0x5B + 3 * n);
-
-	if (at >= 0x4000)
-	    img[at] = img[stub + 0x5B + 3 * n + 2];
-    }
-    return 1;
-#undef W
-}
-
-int trd_boot_image(const uchar *raw, size_t len, uchar *img)
-{
-    static const short read_call[] = {	/* LD HL,to; LD DE,(0x5CF4); */
-	0x21, ANY, ANY, 0xED, 0x5B, 0xF4, 0x5C,	/* LD BC,n*256+5; */
-	0x01, 0x05, ANY, 0xCD, 0x13, 0x3D };	/* CALL 0x3D13 */
-    int n;
-
-    if (len < 9 * 256 || raw[8 * 256 + 0xE7] != 0x10)
-	return 0;
-    for (n = 0; n < 128 && raw[n * 16]; n++)
-    {
-	const uchar *e = raw + n * 16;
-	size_t at = (size_t)(e[15] * 16 + e[14]) * 256, blen, i, sector;
-	unsigned entry = 0, reads = 0;
-
-	if (e[0] == 1 || e[8] != 'B' || at >= len)
-	    continue;
-	blen = (size_t)(e[9] | e[10] << 8);
-	if (blen > len - at)
-	    blen = len - at;
-	/* The boot itself is read first; its reads go on from there. */
-	sector = at / 256 + (blen + 255) / 256;
-	memset(img, 0, 0x10000);
-	for (i = 0; i + PAT_LEN(read_call) <= blen; i++)
-	{
-	    const uchar *p = raw + at + i;
-	    size_t from = sector * 256, nb = (size_t)p[9] * 256;
-
-	    if (!code_at(raw + at, blen, i, read_call, PAT_LEN(read_call)))
-		continue;
-	    if (from >= len)
-		break;
-	    if (nb > len - from)
-		nb = len - from;
-	    img_put(img, p[1] | p[2] << 8, raw + from, nb);
-	    sector += p[9];
-	    reads++;
-	    i += PAT_LEN(read_call) - 1;
-	    if (i + 3 < blen && p[PAT_LEN(read_call)] == 0xC3)
-		entry = le16(p + PAT_LEN(read_call) + 1);
-	}
-	if (reads && entry && trd_lz_unpack(img, entry))
-	    return 1;
-    }
-    return 0;
-}

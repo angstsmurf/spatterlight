@@ -3,7 +3,7 @@
  * A C64 Quill game is a crunched, self-extracting program. It is unpacked
  * with the shared unp64 library, then searched for the Quill database,
  * which is not necessarily at 0x804 yet: the game copies itself up as it
- * starts. UnQuill's loader (load.c) lays the image down as C64 memory;
+ * starts. UnQuill's loader (load_c64.c) lays the image down as C64 memory;
  * Babel's quill.c only asks whether there is a database.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */

@@ -48,9 +48,9 @@ endif
 treaty_objs = zcode${OBJ} magscrolls${OBJ} blorb${OBJ} glulx${OBJ} hugo${OBJ} agt${OBJ} level9${OBJ} html${OBJ} executable${OBJ} advsys${OBJ} tads${OBJ} tads2${OBJ} tads3${OBJ} adrift${OBJ} alan${OBJ} jacl${OBJ} quest4${OBJ} quest5${OBJ} quill${OBJ} archetype${OBJ} comprehend${OBJ} sagaplus${OBJ} scott${OBJ} taylor${OBJ} twine${OBJ}
 # quill.c unpacks C64 programs with UnQuill's search and the shared unp64
 # and c64diskimage libraries, and searches CPC tapes and disks with
-# UnQuill's cpcfind.c.
+# UnQuill's cpcfind.c and TR-DOS disks with its zxfind.c.
 vpath %.c ../terps/unquill ../terps/unp64 ../terps/unp64/scanners ../terps/c64diskimage
-c64_objs = c64find${OBJ} cpcfind${OBJ} c64diskimage${OBJ} unp64${OBJ} 6502_emu${OBJ} exo_util${OBJ} \
+c64_objs = c64find${OBJ} cpcfind${OBJ} zxfind${OBJ} c64diskimage${OBJ} unp64${OBJ} 6502_emu${OBJ} exo_util${OBJ} \
 	$(patsubst %.c,%${OBJ},$(notdir $(wildcard ../terps/unp64/scanners/*.c)))
 ${c64_objs}: COMPILER += -I../terps/unp64
 # magscrolls.c reads Magnetic Scrolls disk images with the interpreter's

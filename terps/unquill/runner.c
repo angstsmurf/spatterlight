@@ -26,8 +26,9 @@
  * all once the database header is read, from the 64K image the loader
  * leaves, which has the CPC runner below the database too.
  *
- * Still elsewhere: the loaders' own scans (trd_set_chars, the action
- * numbering, the packers and loader stubs in load.c), the picture
+ * Still elsewhere: the loaders' own scans (trd_set_chars in load_disk.c,
+ * the action numbering in load.c, the packers and loader stubs in
+ * zxfind.c), the picture
  * engines' (illustrator.c, vises.c), and c64_save_addr in playgame.c,
  * which belongs with the save format. */
 

@@ -8,7 +8,7 @@
  * the disassembly in a comment beside it.
  *
  * Header only, and needing nothing of the interpreter's, since Babel builds
- * cpcfind.c and c64find.c without it.
+ * zxfind.c, cpcfind.c and c64find.c without it.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
