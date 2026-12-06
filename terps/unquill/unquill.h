@@ -36,8 +36,13 @@
 typedef unsigned char uchar;     /* for brevity */
 typedef unsigned short ushort;   /* -- ditto -- */
 
-__attribute__((noreturn)) void die(char *fmt, ...);	/* a fatal error */
-void glk_printf(char *fmt, ...);
+__attribute__((noreturn, format(printf, 1, 2)))
+void die(const char *fmt, ...);	/* a fatal error */
+__attribute__((format(printf, 1, 2)))
+void glk_printf(const char *fmt, ...);
+/* A diagnostic, on stderr: what the loader made of a file. */
+__attribute__((format(printf, 1, 2)))
+void note(const char *fmt, ...);
 void myreadline(char *buf, int cap);
 int getch(void);
 char yesno(void);		/* 'Y' or 'N' */

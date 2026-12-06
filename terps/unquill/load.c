@@ -141,23 +141,23 @@ void parts_end(struct parts *p, const char *medium)
 
 /* A byte or word of the snapshot, or -1 outside it (where zmem() would
  * stop the game). */
-static int probe_byte(long addr)
+static int peek_byte(long addr)
 {
     if (addr < mem_base || addr >= (long)mem_base + mem_size)
 	return -1;
     return zxmemory[addr];
 }
 
-static long probe_word(long addr)
+static long peek_word(long addr)
 {
-    int lo = probe_byte(addr), hi = probe_byte(addr + 1);
+    int lo = peek_byte(addr), hi = peek_byte(addr + 1);
 
     return (lo < 0 || hi < 0) ? -1 : lo + 256L * hi;
 }
 
-static int probe_in_ram(long addr)
+static int peek_in_ram(long addr)
 {
-    return addr >= mem_base && probe_byte(addr) >= 0;
+    return addr >= mem_base && peek_byte(addr) >= 0;
 }
 
 static int early_layout_fits(ushort zxptr, int nloc_, int nmsg_)
@@ -168,24 +168,24 @@ static int early_layout_fits(ushort zxptr, int nloc_, int nmsg_)
     if (nloc_ < 0 || nmsg_ < 0)
 	return 0;
     for (i = 4; i <= 18; i += 2)
-	if (!probe_in_ram(probe_word(zxptr + i)))
+	if (!peek_in_ram(peek_word(zxptr + i)))
 	    return 0;
-    loc = probe_word(zxptr + 10);
-    msg = probe_word(zxptr + 12);
+    loc = peek_word(zxptr + 10);
+    msg = peek_word(zxptr + 12);
     for (n = 0; n < nloc_; n++)
-	if (!probe_in_ram(probe_word(loc + 2 * n)))
+	if (!peek_in_ram(peek_word(loc + 2 * n)))
 	    return 0;
     for (n = 0; n < nmsg_; n++)
-	if (!probe_in_ram(probe_word(msg + 2 * n)))
+	if (!peek_in_ram(peek_word(msg + 2 * n)))
 	    return 0;
     /* Pointers into a 48K Spectrum's RAM are no proof: Timetrap's later
      * header, read one byte early, gives tables that point at addresses all
      * above 0x5C00. The texts follow one another, so most of them start just
      * after the 0x1F (stored as 0xE0) that ends the one before. */
     for (n = 1; n < nloc_; n++)
-	ends += probe_byte(probe_word(loc + 2 * n) - 1) == 0xE0;
+	ends += peek_byte(peek_word(loc + 2 * n) - 1) == 0xE0;
     for (n = 1; n < nmsg_; n++)
-	ends += probe_byte(probe_word(msg + 2 * n) - 1) == 0xE0;
+	ends += peek_byte(peek_word(msg + 2 * n) - 1) == 0xE0;
     return 2 * ends >= (nloc_ > 0 ? nloc_ - 1 : 0) + (nmsg_ > 0 ? nmsg_ - 1 : 0);
 }
 
@@ -202,10 +202,10 @@ static int early_derived_counts(ushort zxptr, int *nobj_, int *nloc_,
     int k, n[3];
 
     for (k = 0; k < 4; k++)
-	tab[k] = probe_word(zxptr + 8 + 2 * k);	/* obj, loc, msg, conn */
+	tab[k] = peek_word(zxptr + 8 + 2 * k);	/* obj, loc, msg, conn */
     for (k = 0; k < 3; k++)
     {
-	next[k] = probe_word(tab[k + 1]);
+	next[k] = peek_word(tab[k + 1]);
 	if (tab[k] < 0 || next[k] <= tab[k] || (next[k] - tab[k]) % 2
 	    || next[k] - tab[k] > 2 * 255)
 	    return 0;
@@ -229,22 +229,22 @@ static int bad_action_entries(ushort zxptr)
 
     for (t = 0; t < 2; t++)
     {
-	tab = probe_word(zxptr + 1 + 4 + 2 * t);
+	tab = peek_word(zxptr + 1 + 4 + 2 * t);
 	for (e = tab; ; e += 4)
 	{
-	    n = probe_byte(e);
+	    n = peek_byte(e);
 	    if (n < 0)
 		return -1;
 	    if (n == 0)
 		break;
-	    c = probe_word(e + 2);
-	    while ((n = probe_byte(c)) != 0xFF)
+	    c = peek_word(e + 2);
+	    while ((n = peek_byte(c)) != 0xFF)
 	    {
 		if (n < 0)
 		    return -1;
 		c += 1 + (n >= 13 ? 2 : 1);
 	    }
-	    for (c++; (n = probe_byte(c)) != 0xFF; c += 1 + n)
+	    for (c++; (n = peek_byte(c)) != 0xFF; c += 1 + n)
 	    {
 		if (n < 0)
 		    return -1;
@@ -274,7 +274,7 @@ static void pick_action_numbering(ushort zxptr)
     if (middle != 0)
 	dbver = 10;
     else
-	fprintf(stderr, "Actions numbered as on the C64.\n");
+	note("Actions numbered as on the C64.\n");
 }
 
 /* --- Snapshots, and handing over an image -------------------------------- */
@@ -436,10 +436,10 @@ ushort find_database(void)
 	 * game" in The Cup, one font, at 0x9437). So are El Cruzado (three
 	 * fonts), and El Gato con Botas and La Ley del Mas Fuerte, 128K
 	 * games whose colours are at 0xD437 (two). */
-	if (probe_word(sig + 19) == 0x944E && probe_word(sig + 21) > 0x944E
-	    && (probe_word(sig + 21) - 0x944E) % 0x300 == 0)
+	if (peek_word(sig + 19) == 0x944E && peek_word(sig + 21) > 0x944E
+	    && (peek_word(sig + 21) - 0x944E) % 0x300 == 0)
 	    die("%s is a PAW game, which UnQuill does not play.", inname);
-	fprintf(stderr, "Quill signature found.\n");
+	note("Quill signature found.\n");
 	/* The header follows the 12-byte signature and one more byte. */
 	memset(early_counts, 0, sizeof early_counts);
 	if (!dbver)
@@ -447,7 +447,7 @@ ushort find_database(void)
 	    ushort h = (ushort)(sig + 13);
 	    int no, nl, nm;
 
-	    if (early_layout_fits(h, probe_byte(h + 2), probe_byte(h + 3)))
+	    if (early_layout_fits(h, peek_byte(h + 2), peek_byte(h + 3)))
 		;
 	    else if (arch == ARCH_SPECTRUM
 		     && early_derived_counts(h, &no, &nl, &nm)

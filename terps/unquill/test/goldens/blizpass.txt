@@ -1,3 +1,4 @@
+.t64 C64 Quill game loaded.
 
          WELCOME TO BLIZZARD PASS
 

@@ -84,7 +84,7 @@ void load_t64(void)
 	die("Bad file record in '%s'.", inname);
     if (!parts.found)
 	die("No C64 Quill database found in '%s'.", inname);
-    fprintf(stderr, ".t64 C64 Quill game loaded.\n");
+    say(".t64 C64 Quill game loaded.\n");
     tell_part();
 }
 
@@ -157,8 +157,9 @@ void load_d64(void)
     if (parts.found)
     {
 	petscii_name(names[taken]);
-	fprintf(stderr, ".d64 C64 Quill game loaded from \"%s\".\n",
-		names[taken]);
+	if (!load_quiet)
+	    glk_printf(".d64 C64 Quill game loaded from \"%s\".\n",
+		       names[taken]);
     }
     for (k = 0; k < count; k++)
 	free(names[k]);

@@ -573,7 +573,6 @@
   dump 1 83e31b372f163f6159c026363a43552fed12403a94326101fe6905129e6f50f0
 0a48833fdff2dcca7b98c466f5ce688f42efc953469382a4fc158abc5987f3e6 c64quill/gb64-other/DRACULA0_02302_03/DRACULA0.D64
   .d64 C64 Quill game loaded from "DRAC1".
-  .d64 C64 Quill game loaded from "DRAC2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg b2df sys 8423 vocab 8494 dict 0822 loc 2245 obj 1815 msg 7fd7 conn 8486 pos 8719 map 871f proc 16c4 resp 1096
@@ -1015,7 +1014,6 @@
   dump 2 9b908c706d5e3509eea103932cf6a37942bf469761384ad272b183d7443d8dba
 10bd7c642db8c8a1f6afaeb469f8af9c75217a25ad9467cc8fc4ded5cdb51ec5 c64quill/Aussie-a/AUSSIE-A.D64
   .d64 C64 Quill game loaded from "AA PART1".
-  .d64 C64 Quill game loaded from "AA PART2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg dfbb sys 8211 vocab 83e0 dict 0822 loc 4f0f obj 29b7 msg 7bcb conn 8344 pos 8872 map 88e7 proc 1deb resp 1645
@@ -1328,7 +1326,6 @@
   dump 1 ce5b41efada734c88b3c3d4ab68e44e8182dda1b2ae5ad2e99db1f09a74683e5
 15d414d1621d396d17bcaa5dbc709fc253622508ffa2b9dab29c96aac0127db7 c64quill/gb64/ADVTIME_00146_01/ADVTIME.T64
   .t64 C64 Quill game loaded.
-  .t64 C64 Quill game loaded.
   [This is part 1 of the 2 on the tape. "#part" and a number starts another.]
   part 1/2 tape arch c64 base 0000 size ffff dbver 5
    header udg afdf sys 6f91 vocab 718e dict 0822 loc 44aa obj 23b7 msg 6ab4 conn 7118 pos 7607 map 7652 proc 1e60 resp 176c
@@ -1408,7 +1405,6 @@
    memory f1c381f4 screen 312c1c8d
   dump 1 318eb0b68485600a4c335880b0e47ef682279325ada97342bc025db9cbfbf262
 17ba3940e40113e34b699142abef534cf7c974aa8267c8bd71f04b3efa784b46 c64quill/gb64/ESCAPETF_02565_01/ESCAPETF.T64
-  .t64 C64 Quill game loaded.
   .t64 C64 Quill game loaded.
   [This is part 1 of the 2 on the tape. "#part" and a number starts another.]
   part 1/2 tape arch c64 base 0000 size ffff dbver 5
@@ -1700,8 +1696,6 @@
   dump 1 bb6bb39710d3c138216def1fe74aac9469430eec48b59b69848463e7cff90545
 1cb250a5967f9296c3f1798cab8b74289a90670cfc9e5b1b414798664fb64467 c64quill/gb64-other/BOGGIT_00931_02/BOGGIT.D64
   .d64 C64 Quill game loaded from "THE BOGGIT P.1".
-  .d64 C64 Quill game loaded from "THE BOGGIT P.2".
-  .d64 C64 Quill game loaded from "THE BOGGIT P.3".
   [This is part 1 of the 3 on the disk. "#part" and a number starts another.]
   part 1/3 disk arch c64 base 0000 size ffff dbver 5
    header udg b0b2 sys 7271 vocab 74ae dict 0822 loc 3510 obj 1a7b msg 6e07 conn 73d8 pos 7931 map 7991 proc 15ac resp 0fbf
@@ -2335,8 +2329,6 @@
   dump 3 614cd8ef6c6d78047e1b89e0655ae516f28808e7bae1b765f23fb79c4d55829f
 287da2e611992f158dc83e8d9d3cfc6a20560416f44cc15d97139082c3b53967 c64quill/gb64/WOLFMAN_08677_01/WOLFMAN.D64
   .d64 C64 Quill game loaded from "WOLFMAN P.1".
-  .d64 C64 Quill game loaded from "WOLFMAN P.2".
-  .d64 C64 Quill game loaded from "WOLFMAN P.3".
   [This is part 1 of the 3 on the disk. "#part" and a number starts another.]
   part 1/3 disk arch c64 base 0000 size ffff dbver 5
    header udg b72b sys 83cd vocab 850b dict 0822 loc 37b8 obj 2192 msg 7f8f conn 84c3 pos 8894 map 88af proc 1bcf resp 14cf
@@ -2979,7 +2971,6 @@
   dump 1 5e91de4bda8a328e6563ffe15068684cf21b84797f2c670fa63d5ef70d612437
 342de7797ca8113631aa75793b459d579fe3959ecc7cfab4386cedfc8e99c6d9 c64quill/gb64/SHIFTING_11346_02/SHIFTING.T64
   .t64 C64 Quill game loaded.
-  .t64 C64 Quill game loaded.
   [This is part 1 of the 2 on the tape. "#part" and a number starts another.]
   part 1/2 tape arch c64 base 0000 size ffff dbver 5
    header udg a6bd sys 6f8c vocab 7132 dict 0822 loc 3acc obj 18bf msg 692f conn 70ce pos 73b7 map 73de proc 1558 resp 1091
@@ -3110,7 +3101,6 @@
   dump 1 b45ef893e80d42907de392f7aab34243f58befc532b899c5411f51cc667a8a68
 357b1e9a54164afc7a0fc8b587af577509e0039fe9cf433f93350a1da1bd4f10 c64quill/gb64-other/BUGSY_01168_02/BUGSY.D64
   .d64 C64 Quill game loaded from "BUGSY P.1".
-  .d64 C64 Quill game loaded from "BUGSY P.2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg bab8 sys 84d8 vocab 85f5 dict 0822 loc 3f59 obj 1895 msg 80ee conn 85a7 pos 88e8 map 88fd proc 14b2 resp 101a
@@ -3375,8 +3365,6 @@
   dump 1 60be8ce44307be69eb1d758bb3a80a55631a1ca72aa903d244525a4784098056
 3b24748981b8a4fb2976cc06a0b9e22e58481be2e4ed69b930ed64108838d35b c64quill/gb64-other/BIGSLEAZ_00753_01/BIGSLEAZ.D64
   .d64 C64 Quill game loaded from "BIG SLEAZE P.1".
-  .d64 C64 Quill game loaded from "BIG SLEAZE P.2".
-  .d64 C64 Quill game loaded from "BIG SLEAZE P.3".
   [This is part 1 of the 3 on the disk. "#part" and a number starts another.]
   part 1/3 disk arch c64 base 0000 size ffff dbver 5
    header udg d8b1 sys 8126 vocab 8356 dict 0822 loc 412a obj 2290 msg 7d3e conn 827a pos 888d map 88e0 proc 1d12 resp 143f
@@ -4755,7 +4743,6 @@
   dump 1 df771674a8af35fce16629064ccde91a3d2bcfdab9ce195ce047955e15ddcc6b
 54e971f4a702cd40b04e73b324d6031b9217c48d3f997da7da4f4d4d901c7021 c64quill/gb64/TIMETHIE_07963_01/TIMETHIE.D64
   .d64 C64 Quill game loaded from "SHADOWS & LIGHT".
-  .d64 C64 Quill game loaded from "IRONHAND".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg 273a sys 5877 vocab 59d3 dict 0822 loc 4ff5 obj 4d31 msg 5686 conn 597b pos 5fa0 map 5ffe proc 44d9 resp 3174
@@ -5279,10 +5266,6 @@
   dump 1 6599610f2340ed6446d6f1dd3f2c46dfa4686022334314586186f26e76d8d4c5
 5c8ae5d13bcf2d12eb34c17f40569e5e76390c3e4b0a87a2d1cd94e3d7270245 c64quill/gb64/KINGKQUE_14871_01/KINGKQUE.D64
   .d64 C64 Quill game loaded from "KING KONG QUST".
-  .d64 C64 Quill game loaded from "K K Q".
-  .d64 C64 Quill game loaded from "K K QR".
-  .d64 C64 Quill game loaded from "KK QR".
-  .d64 C64 Quill game loaded from "KK Q RV".
   [This is part 1 of the 5 on the disk. "#part" and a number starts another.]
   part 1/5 disk arch c64 base 0000 size ffff dbver 5
    header udg 0000 sys 29ca vocab 2aaa dict 0822 loc 26c9 obj 0860 msg 271c conn 2a6e pos 2b54 map 2b57 proc 084c resp 0833
@@ -5326,7 +5309,6 @@
   dump 1 4a8d8ae692cf52f6533261fc982930d555a4b387d6d8972bc179b0c45c07f354
 5ca6079d886418d14d90bcf996902bccdac2d63cec851a514a82859aaa1539fe c64quill/gb64/DRACUL-2_02304_01/DRACUL-2.D64
   .d64 C64 Quill game loaded from "DRACULA II P.1".
-  .d64 C64 Quill game loaded from "DRACULA II P.2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg 0000 sys 4286 vocab 4372 dict 0822 loc 1eda obj 0c77 msg 36e5 conn 433e pos 4502 map 450b proc 0b9b resp 0a54
@@ -8078,9 +8060,6 @@
   No Quill database found in 'zxdb/0006113 The Crown of Ramhotep/CRNRAMIN.TAP' (unsupported tape loader?).
 8f517c5dda8f70bd294834a12f052133ff65ccfdf7e272eedc35e3126780af66 c64quill/gb64-other/COLOUROF_01583_01/COLOUROF.T64
   .t64 C64 Quill game loaded.
-  .t64 C64 Quill game loaded.
-  .t64 C64 Quill game loaded.
-  .t64 C64 Quill game loaded.
   [This is part 1 of the 4 on the tape. "#part" and a number starts another.]
   part 1/4 tape arch c64 base 0000 size ffff dbver 5
    header udg acac sys 7a3a vocab 7cc0 dict 0822 loc 3335 obj 1551 msg 7635 conn 7bb8 pos 814d map 81a8 proc 11f6 resp 0d25
@@ -8387,7 +8366,6 @@
    memory bc8bc4a6 screen c843c4fe
   dump 1 b313b87a6e2c6599a6b969a27196e0ba3c098dde6a4a1170a0206560b483841f
 954b242e2d9b3d7ad2b4664e517deb3398d8c685d931dabb3fd0b6b7a06b15de c64quill/gb64/MERLIN2_11247_01/MERLIN2.T64
-  .t64 C64 Quill game loaded.
   .t64 C64 Quill game loaded.
   [This is part 1 of the 2 on the tape. "#part" and a number starts another.]
   part 1/2 tape arch c64 base 0000 size ffff dbver 5
@@ -8946,7 +8924,6 @@
   dump 1 2b60dae1f4dc3be0b779fd43e4f2803261ded7dbe2f1386e4d0548f1ed1075b3
 9f70f9b2f08ba1145420698b129fae48219c6e68c345811449ddbc895b71e2eb c64quill/gb64-other/SNOWQUEE_06980_01/SNOWQUEE.T64
   .t64 C64 Quill game loaded.
-  .t64 C64 Quill game loaded.
   [This is part 1 of the 2 on the tape. "#part" and a number starts another.]
   part 1/2 tape arch c64 base 0000 size ffff dbver 5
    header udg ab72 sys 837c vocab 8566 dict 0822 loc 47c1 obj 2522 msg 7ec2 conn 84d6 pos 88c7 map 88fc proc 1dba resp 152e
@@ -9406,7 +9383,6 @@ a896ba1be1845b240b90fe987f983a9087c141cfdb19f6639e416af62a9a2bfd zxdb/0006169 Th
   dump 1 c8622b56c372abc6d36b0d62541238ad23c263f5be0a40f46ff7e12094507f7a
 a8c576e8b6a763961c955ec748fdba43f6f4c268ee15ce459cfe6d9c974b2a65 c64quill/gb64/YUKON1_08830_01/YUKON1.T64
   .t64 C64 Quill game loaded.
-  .t64 C64 Quill game loaded.
   [This is part 1 of the 2 on the tape. "#part" and a number starts another.]
   part 1/2 tape arch c64 base 0000 size ffff dbver 5
    header udg beb7 sys 836f vocab 84f1 dict 0822 loc 4ee8 obj 2164 msg 7e11 conn 8499 pos 87ad map 87e5 proc 19be resp 1251
@@ -9465,7 +9441,6 @@ a989239e6a8ee127bb489ccf3766f5c8a00990184cd32b90a57a344b4fae05ab zxdb/0006353 Gi
   dump 1 3db4ec7ce467cb5a3cce062ef9b7b9561a0641b06a3f7bd29671171d99aecabf
 aa4bbcaa332f83b01b3da4e20f3b0d0cec905311180940c06fdb45ae6f1eaec6 c64quill/gb64/ZACARONM_10602_01/ZACARONM.D64
   .d64 C64 Quill game loaded from "1ZACARON P.1".
-  .d64 C64 Quill game loaded from "1ZACARON P.2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg dfb8 sys 6466 vocab 65f3 dict 0822 loc 3cc0 obj 18b0 msg 5f9a conn 6585 pos 6918 map 695a proc 1368 resp 0f3a
@@ -10087,7 +10062,6 @@ b8f9461e5fc6836cfb6af89f4febe4fbc747d0502ed5a42246c0e65c68d93759 zxdb/0010879 Ni
   dump 1 e410feefcbe7c2438aaa052139116cb444c37c9dd5500bf5280d80911f9c96eb
 b8f988705003ac58693f5ceb0ae1e35fa3895ec0281fd7fa87aac71dc2480d86 c64quill/gb64/TREASUR6_22518_01/TREASUR6.D64
   .d64 C64 Quill game loaded from "TREASURE ISL. P1".
-  .d64 C64 Quill game loaded from "TREASURE ISL. P2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg adaa sys 80a1 vocab 82c9 dict 0822 loc 40bd obj 1f2a msg 7c6b conn 8241 pos 85cb map 8600 proc 1abc resp 134f
@@ -12046,9 +12020,6 @@ dfdf94f44da7d96910b94ec0a8656e13e4ddf621dee703de56eb6d5da37491e1 48K/Fergus M/RO
   dump 1 12a7e2946b6ee633680889c5f5786a7f37c2bd0b9d2ba244232ce01e65585718
 e013c71c2cedbf4b7814d45f989e3a49d0e9ca55645bcd22efd3ef94042260fa c64quill/gb64/WERNERSQ_16983_01/WERNERSQ.D64
   .d64 C64 Quill game loaded from "1.BLACK LADDER".
-  .d64 C64 Quill game loaded from "2.THING-FISH".
-  .d64 C64 Quill game loaded from "3.DUNGEONKEEPER".
-  .d64 C64 Quill game loaded from "4.UNCHANTER".
   [This is part 1 of the 4 on the disk. "#part" and a number starts another.]
   part 1/4 disk arch c64 base 0000 size ffff dbver 5
    header udg dfab sys 83ee vocab 8605 dict 0822 loc 35c1 obj 1698 msg 80a0 conn 8587 pos 88d0 map 88ef proc 12e0 resp 0e3c
@@ -12251,7 +12222,6 @@ e4395315a07bf04c5064edfc90a639dce6d7befa52a181cfeb62da0c60110f66 zxdb/0010878 Th
   dump 1 af02c28672701348dcde2af3d6af946317bad72722a9be207bfbaadeb7bc7ec7
 e449e9a5bd4299ff52b15ef6d5348880d7d132b3f113f9bbab8c186b7dba33d8 c64quill/gb64/DAYBEFOR_23069_01/DAYBEFOR.D64
   .d64 C64 Quill game loaded from "DAY".
-  .d64 C64 Quill game loaded from "DAY2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg aab0 sys 61f7 vocab 6378 dict 0822 loc 4b6a obj 2525 msg 5e98 conn 6302 pos 66f2 map 6742 proc 1fae resp 1571
@@ -12527,7 +12497,6 @@ e784da5954b4ff6e71d6e0494ee22f0d40a957afa616d91813820cc50d7749eb zxdb/0016874 Lo
   dump 1 5ca66e61bc8f7173c6d9d342ae5651aa93f13ac063d334d1d6853f51f6830008
 e848182f1dbda51b313d089df7ccddfca78cebd961f9c226c782836396049c48 c64quill/gb64/SHERLHOR_23070_01/SHERLHOR.D64
   .d64 C64 Quill game loaded from "H1".
-  .d64 C64 Quill game loaded from "H2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg dfdf sys 8603 vocab 869a dict 0822 loc 419a obj 0d15 msg 83f1 conn 8664 pos 88e3 map 88e7 proc 0ce5 resp 0af0
@@ -12835,7 +12804,6 @@ ee885c378af1f59c6f997d55bac732002c0316c5e56ce022fe58356725d0674b zxdb/0010245 St
   dump 1 1eda41c3f1483560d782c230ba346e0a20feee8af94f4e79eaa3e509626f4549
 ee9fd934b4816cccd511b5dcb02859f04374568e3bfe83243709db6e4d535f4a c64quill/TandS/TIME&SPA.D64
   .d64 C64 Quill game loaded from "T/SPACE 1".
-  .d64 C64 Quill game loaded from "T/SPACE 2".
   [This is part 1 of the 2 on the disk. "#part" and a number starts another.]
   part 1/2 disk arch c64 base 0000 size ffff dbver 5
    header udg afdf sys 6f91 vocab 718e dict 0822 loc 44aa obj 23b7 msg 6ab4 conn 7118 pos 7607 map 7652 proc 1e60 resp 176c

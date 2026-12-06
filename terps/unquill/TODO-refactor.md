@@ -130,16 +130,24 @@ BASIC parser and the database checks.
       `probe_word` stay: each is a bounded read that gives -1 outside its
       buffer, not a byte-order helper. wedge.c's one `prg[0] | prg[1] << 8`
       is left; it does not include codescan.h.*
-- [ ] **`probe_byte`/`probe_word`/`probe_in_ram`** (1338–1355) are "zmem
+- [x] **`probe_byte`/`probe_word`/`probe_in_ram`** (1338–1355) are "zmem
       that returns -1 instead of dying". unquill.c's runner scans need the
       same thing and work round it with `zxmemory + (a - mem_base)`. Export
       them from one place (see §3) under a name that does not clash with
       output.c's `probe()`, which is something else entirely.
-- [ ] Messages go three ways: `say()` (to the game window, quiet when
+      *Done otherwise: the runner scans read zxmemory through `code_at`,
+      bounded by `MEM_END`, since zxmemory is the 64K image, so only load.c
+      needs these. Renamed `peek_byte`/`peek_word`/`peek_in_ram`.*
+- [x] Messages go three ways: `say()` (to the game window, quiet when
       `load_quiet`), `fprintf(stderr, ...)` (338, 411, 1471, 1955; not
       quiet) and `glk_printf`. `load_t64` says ".t64 C64 Quill game loaded"
       on stderr where every other loader uses `say()`. Pick one for
       "loaded" lines and one `note()` for diagnostics.
+      *Done: `note()` (unquill.c) for diagnostics on stderr, used by
+      load.c and condact.c; the C64 loaders' "loaded" lines go to the game
+      window as the others' do (three goldens and findcheck.txt changed by
+      exactly those lines). `die`, `glk_printf` and `note` take `const char
+      *` and have `format(printf)` (§8).*
 - [x] `show_zx_loadscreen` ends with `fprintf(stderr, ...); exit(1)` (181),
       the only `exit()` left outside cli_glk.c; unquill.c has the same
       window-open failure. One `open_main_window()` that dies through
@@ -585,8 +593,9 @@ narrower case, which that decision did not cover.
       (`DB_EARLY = 0, DB_C64 = 5, DB_LATER = 10`) keeps the ordering tests
       working and makes them readable; predicates (`has_autos()`,
       `has_cls()`) would be better where the test is about a feature.
-- [ ] `fprintf(stderr, ...)` for an invalid action or condition (2 places):
+- [x] `fprintf(stderr, ...)` for an invalid action or condition (2 places):
       through the same `note()` as §1.
+      *Done.*
 
 ## 10. `unquill.h` and the headers
 

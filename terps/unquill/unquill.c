@@ -114,7 +114,7 @@ in the snapshots I have examined.
 #include "load.h"
 #include "vises.h"
 
-__attribute__((noreturn)) void die(char *fmt, ...)
+__attribute__((noreturn)) void die(const char *fmt, ...)
 {
     char buf[256];
     va_list ap;
@@ -126,7 +126,15 @@ __attribute__((noreturn)) void die(char *fmt, ...)
     glk_exit();
 }
 
-void glk_printf(char *fmt, ...)
+void note(const char *fmt, ...)
+{
+    va_list ap;
+    va_start(ap, fmt);
+    vfprintf(stderr, fmt, ap);
+    va_end(ap);
+}
+
+void glk_printf(const char *fmt, ...)
 {
     char buf[1024];
     va_list ap;

@@ -1,3 +1,4 @@
+.d64 C64 Quill game loaded from "STAFF".
 
          THE ADVENTURE WORKSHOP
 

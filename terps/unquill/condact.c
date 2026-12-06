@@ -584,7 +584,7 @@ uchar runact(ushort ccond,uchar noun)
 	    break;
 	}
 	default:
-	    fprintf(stderr,"Invalid action %d\n",zmem(ccond));
+	    note("Invalid action %d\n", zmem(ccond));
 	}
 	++ccond;
     }
@@ -677,7 +677,7 @@ uchar condtrue(ushort ccond)
 	    ctrue=(flags[n] < zmem(++ccond));
 	    break;
 	default:
-	    fprintf(stderr,"Unknown condition %d in table\n",zmem(ccond));
+	    note("Unknown condition %d in table\n", zmem(ccond));
 	    ctrue=0;
 	}
 	cond=zmem(++ccond);
