@@ -32,8 +32,19 @@ static const char *const edge_words[] = {
     "to|wards", "T|URN", "up|wards", "wo|rks", "w|olf",
 };
 
+/* Whether the `len` characters at s, in lower case, are those of the
+ * lower-case `word`. */
+static int lower_is(const char *s, int len, const char *word)
+{
+    for (int k = 0; k < len; k++)
+	if (ascii_lower(s[k]) != word[k])
+	    return 0;
+    return 1;
+}
+
 /* Whether left is the first part of a word listed, broken where the row
- * ends, and if right is given, right the rest of it. */
+ * ends, and if right is given, right the rest of it. Unlike the lists
+ * below, case counts: "EN|TER" is a heading's, "en|ters" a sentence's. */
 int edge_word(const char *left, int llen, const char *right, int rlen)
 {
     for (size_t i = 0; i < sizeof edge_words / sizeof *edge_words; i++)
@@ -289,32 +300,22 @@ static const char *const hyphen_keeps[] = {	/* "left-right" */
     "wooden|backed", "work|weary",
 };
 
+/* Whether left "-" right is in the "left|right" list, in any case; a
+ * half that is "*" stands for any word. */
 static int hyphen_listed(const char *const *list, size_t n,
 			 const char *left, int llen, const char *right, int rlen)
 {
     for (size_t i = 0; i < n; i++)
     {
 	const char *w = list[i], *bar = strchr(w, '|');
-	int wl = (int)(bar - w), wr = (int)strlen(bar + 1), k;
+	int wl = (int)(bar - w), wr = (int)strlen(bar + 1);
 
-	if (!(wl == 1 && *w == '*'))
-	{
-	    if (wl != llen)
-		continue;
-	    for (k = 0; k < llen && ascii_lower(left[k]) == w[k]; k++)
-		;
-	    if (k < llen)
-		continue;
-	}
-	if (!(wr == 1 && bar[1] == '*'))
-	{
-	    if (wr != rlen)
-		continue;
-	    for (k = 0; k < rlen && ascii_lower(right[k]) == bar[1 + k]; k++)
-		;
-	    if (k < rlen)
-		continue;
-	}
+	if (!(wl == 1 && *w == '*')
+	    && (wl != llen || !lower_is(left, llen, w)))
+	    continue;
+	if (!(wr == 1 && bar[1] == '*')
+	    && (wr != rlen || !lower_is(right, rlen, bar + 1)))
+	    continue;
 	return 1;
     }
     return 0;
@@ -323,21 +324,16 @@ static int hyphen_listed(const char *const *list, size_t n,
 #define LISTED(list) hyphen_listed(list, sizeof list / sizeof *list, \
 				   left, llen, right, rlen)
 
+/* Whether w is a point of the compass, one the game has among its words. */
 static int compass(const char *w, int len)
 {
     static const char *const points[] = { "north", "south", "east", "west",
 	"nord", "sud", "est", "ovest" };
 
     for (size_t i = 0; i < sizeof points / sizeof *points; i++)
-	if ((int)strlen(points[i]) == len && word_known(points[i], len))
-	{
-	    int k;
-
-	    for (k = 0; k < len && ascii_lower(w[k]) == points[i][k]; k++)
-		;
-	    if (k == len)
-		return 1;
-	}
+	if ((int)strlen(points[i]) == len && word_known(points[i], len)
+	    && lower_is(w, len, points[i]))
+	    return 1;
     return 0;
 }
 

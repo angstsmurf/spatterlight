@@ -460,9 +460,14 @@ narrower case, which that decision did not cover.
       inlines in display.h, used by output.c, probe.c and words.c (the
       probing branch's inline copy went with it). screen.c's `row_word` and
       text.c's `lance_char` still have their own.*
-- [ ] `edge_word`, `hyphen_listed` and `compass` each loop over a
+- [x] `edge_word`, `hyphen_listed` and `compass` each loop over a
       "left|right" list with their own case-insensitive compare. One
       `list_has(list, left, right)`.
+      *Done differently: they are less alike than this says. `edge_word`
+      compares case for case on purpose ("EN|TER" beside "en|ters") and
+      takes no `*`; `compass` has plain words. What they shared, the
+      folded compare, is `lower_is()`, used by `hyphen_listed` and
+      `compass`; `edge_word` says why it is not.*
 - [x] `hyphen_join` returns the literal `"\x97"`; `EM_DASH` exists.
       *Done: it returns `EM_DASH_STR`, defined beside `EM_DASH` in
       unquill.h.*
