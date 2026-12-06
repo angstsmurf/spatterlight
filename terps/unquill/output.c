@@ -203,6 +203,43 @@ static int edge_double = 0;	/* "--" came before the word */
  * next character: a backspace and a letter may take it back (opch32). */
 static int op_space_held = 0;
 
+/* Print the hyphen held at the row's end, as edge_hyphen and what came
+ * after it say, and leave it decided. */
+static void edge_flush_hyphen(void)
+{
+    if (edge_hyphen == 2)
+	put_ch('-');		/* not at the row's end after all */
+    else if (!edge_held_len && edge_swallowed && edge_next == '-')
+    {
+	put_ch(EM_DASH);	/* "out-" "---UM." */
+	put_ch(' ');
+	put_ch('-');
+    }
+    else if (!edge_held_len && edge_swallowed)
+	put_ch('-');		/* Bimbles's "ZX-" "-80" */
+    else if (!edge_held_len && (!edge_next || edge_next == '\n'))
+    {
+	put_ch('-');		/* the line's end: Moron's "-U-D-" */
+	put_ch(' ');
+    }
+    else if (!edge_held_len)
+	put_ch(EM_DASH);	/* a dash: "watch-" "11.45pm" */
+    else if (edge_swallowed && edge_double)
+    {
+	put_ch('-');		/* "OPTIONS--SEARCH-" "-WAIT" */
+	put_ch('-');
+    }
+    else
+	for (const char *j = hyphen_join(edge_word_end, edge_word_end_len,
+					 edge_held, edge_held_len,
+					 edge_compound | (edge_next == '-') << 1);
+	     *j; j++)
+	    put_ch(*j);
+    edge_swallowed = 0;
+    edge_spaces = 0;
+    edge_hyphen = 0;
+}
+
 /* Print what was held back: a space; or the space at the row's end, unless
  * the letters after it finish the word listed, and then the letters. */
 void op_flush(void)
@@ -216,29 +253,7 @@ void op_flush(void)
 	return;
     edge_holding = 0;
     if (edge_hyphen)
-    {
-	if (edge_hyphen == 2)
-	    put_ch('-');	/* not at the row's end after all */
-	else if (!edge_held_len && edge_swallowed && edge_next == '-')
-	    put_ch(EM_DASH), put_ch(' '), put_ch('-');	/* "out-" "---UM." */
-	else if (!edge_held_len && edge_swallowed)
-	    put_ch('-');	/* Bimbles's "ZX-" "-80" */
-	else if (!edge_held_len && (!edge_next || edge_next == '\n'))
-	    put_ch('-'), put_ch(' ');	/* the line's end: Moron's "-U-D-" */
-	else if (!edge_held_len)
-	    put_ch(EM_DASH);	/* a dash: "watch-" "11.45pm" */
-	else if (edge_swallowed && edge_double)
-	    put_ch('-'), put_ch('-');	/* "OPTIONS--SEARCH-" "-WAIT" */
-	else
-	    for (const char *j = hyphen_join(edge_word_end, edge_word_end_len,
-					     edge_held, edge_held_len,
-					     edge_compound | (edge_next == '-') << 1);
-		 *j; j++)
-		put_ch(*j);
-	edge_swallowed = 0;
-	edge_spaces = 0;
-	edge_hyphen = 0;
-    }
+	edge_flush_hyphen();
     else if (!edge_joins(edge_word_end, edge_word_end_len, edge_held,
 			 edge_held_len, edge_word_before, edge_next))
 	put_ch(' ');
@@ -271,10 +286,144 @@ static int op_word_len = 0;
 static int op_word_compound = 0;	/* after a hyphen: "skull-and" */
 static int op_word_double = 0;	/* after "--" */
 
+/* A word broken with a hyphen at the row's end ("draw-" "bridge"), or a
+ * column before it with a space after it (L'occhio del condor's "CON- "
+ * "CLUSA"): the hyphen is held back with the letters after it
+ * (edge_hyphen), and a hyphen that starts the next row as well
+ * ("majest-" "-ically") is left out, as are that space and spaces that
+ * start the next row (Regno di Ghorr's "appiso- " "  lato"), or fill it
+ * (Tower of Despair's "Sun-", a blank row, "Steel"). Whether `ch` is left
+ * out so. */
+static int edge_swallow(char ch)
+{
+    int swallow = edge_hyphen && !edge_held_len
+	&& ((edge_hyphen == 1 && xpos == 0 && ch == '-')
+	    || (edge_hyphen == 1 && ch == ' ' && edge_spaces < SCREEN_COLS)
+	    || (edge_hyphen == 2 && xpos == SCREEN_COLS - 1 && ch == ' '));
+
+    if (swallow && edge_hyphen == 1 && ch == '-')
+	edge_swallowed = 1;
+    if (swallow && ch == ' ')
+	edge_spaces++;
+    if (swallow && edge_hyphen == 2)
+	edge_hyphen = 1;
+    return swallow;
+}
+
+/* Print what is held at the row's end if `ch` ends the letters after it. */
+static void edge_end_held(char ch, int swallow)
+{
+    if (edge_holding && !swallow
+	&& (!(edge_hyphen ? is_word_char(ch) : is_letter(ch))
+	    || edge_held_len == (int)sizeof edge_held))
+    {
+	edge_next = ch;
+	op_flush();
+    }
+}
+
+/* Whether `ch` is a hyphen after a word at the row's end or a column before
+ * it; if so, hold it back with the word, until the next row's word ends. */
+static int edge_hold_hyphen(char ch)
+{
+    if (ch != '-' || !op_word_len || runner.wraps || edge_holding
+	|| (xpos != SCREEN_COLS - 1 && xpos != SCREEN_COLS - 2))
+	return 0;
+    memcpy(edge_word_end, op_word, op_word_len);
+    edge_word_end_len = op_word_len;
+    edge_hyphen = xpos == SCREEN_COLS - 1 ? 1 : 2;
+    edge_compound = op_word_compound;
+    edge_double = op_word_double;
+    edge_holding = 1;
+    return 1;
+}
+
+/* A backspace after a word and one space, then a character that isn't a
+ * space: on the screen that character overwrites the space. Muren's runner
+ * prints "J \bag kan \xe4ven se:" (translated from the "I \b can also see"
+ * of others, where the space comes back). Outside a captured description
+ * the space is still held back (op_put). Returns 1 if `ch` takes the space
+ * back, and notes `ch` for the next one. */
+static int op_back_over(char ch)
+{
+    int taken = 0;
+
+    if (op_back_over_space && ch != ' ' && ch != '\n' && ch != 8)
+    {
+	if (op_space_held)
+	{
+	    op_space_held = 0;
+	    taken = 1;
+	}
+	else if (cap.on && !edge_holding && cap.text.len
+		 && cap.text.buf[cap.text.len - 1] == ' '
+		 && pad_at != (long)cap.text.len - 1)
+	{
+	    cap.text.len--;
+	    taken = 1;
+	}
+    }
+    op_back_over_space = ch == 8 && op_prev == ' ' && op_prev2 != ' '
+	&& op_prev2 != '\n' && op_prev2 != 0;
+    op_prev3 = op_prev2;
+    op_prev2 = op_prev;
+    op_prev = ch;
+    return taken;
+}
+
+/* Note `ch` in the word being printed, and in the word so far on the row,
+ * for the row's end. */
+static void op_track_words(char ch)
+{
+    if (is_word_char(ch) && !op_word_len)
+    {
+	op_word_compound = op_prev2 == '-';
+	op_word_double = op_prev2 == '-' && op_prev3 == '-';
+    }
+    if (is_word_char(ch) && op_word_len < SCREEN_COLS_MAX)
+	op_word[op_word_len++] = ch;
+    else if (ch != 8)
+	op_word_len = 0;
+
+    if (!is_letter(ch) || xpos == 0)
+    {
+	edge_left_len = 0;
+	edge_left_before = is_letter(ch) ? op_prev2 : ch;
+    }
+    if (is_letter(ch) && edge_left_len < SCREEN_COLS_MAX)
+	edge_left[edge_left_len++] = ch;
+}
+
+/* `ch`, not a space, reached the row's last column and the Spectrum wraps:
+ * a line ended directly after a word needs a space, unless the runner would
+ * have moved the word down whole: then the row's end says nothing, as the
+ * text was not laid out for it. A letter's word is held back, as it may go
+ * on at the next row's start. */
+static void op_row_end(char ch)
+{
+    if (runner.wraps)
+	return;
+    if (is_letter(ch) && (!edge_holding
+			  || edge_word(edge_left, edge_left_len, NULL, 0)))
+    {
+	memcpy(edge_word_end, edge_left, edge_left_len);
+	edge_word_end_len = edge_left_len;
+	edge_word_before = edge_left_before;
+	edge_holding = 1;	/* until the word ends */
+    }
+    else
+	put_ch(' ');
+}
+
 /* Output a character of the game's text. The text is reflowed: repeated
- * spaces and line feeds are dropped, as is a space at the start of a line, but
- * xpos still counts the screen's columns, so that a line the Spectrum wrapped
- * ends in a space and the padding tracker sees each row. */
+ * spaces and line feeds are dropped, as is a space at the start of a line,
+ * but xpos still counts the screen's columns, so that a line the Spectrum
+ * wrapped ends in a space and the padding tracker sees each row.
+ *
+ * A backspace only moves the cursor left, onto a character the next one
+ * overwrites: the space in the early games' "I \b can also see", or the
+ * colon Bajke's runner prints after the day; here, where nothing printed
+ * can be taken back, it prints nothing. */
 void opch32(char ch)
 {
     int space = op_space;
@@ -288,99 +437,22 @@ void opch32(char ch)
 	sb_putc(&cap.raw, ch);
     part_text(ch);
     raw_log(ch);
-    /* A word broken with a hyphen at the row's end ("draw-" "bridge"), or
-     * a column before it with a space after it (L'occhio del condor's
-     * "CON- " "CLUSA"): the hyphen is held back with the letters after it
-     * (edge_hyphen), and a hyphen that starts the next row as well
-     * ("majest-" "-ically") is left out, as are that space and spaces
-     * that start the next row (Regno di Ghorr's "appiso- " "  lato"), or
-     * fill it (Tower of Despair's "Sun-", a blank row, "Steel"). */
-    swallow = edge_hyphen && !edge_held_len
-	&& ((edge_hyphen == 1 && xpos == 0 && ch == '-')
-	    || (edge_hyphen == 1 && ch == ' ' && edge_spaces < SCREEN_COLS)
-	    || (edge_hyphen == 2 && xpos == SCREEN_COLS - 1 && ch == ' '));
-    if (swallow && edge_hyphen == 1 && ch == '-')
-	edge_swallowed = 1;
-    if (swallow && ch == ' ')
-	edge_spaces++;
-    if (swallow && edge_hyphen == 2)
-	edge_hyphen = 1;
-    if (edge_holding && !swallow
-	&& (!(edge_hyphen ? is_word_char(ch) : is_letter(ch))
-			 || edge_held_len == (int)sizeof edge_held))
-    {
-	edge_next = ch;
-	op_flush();
-    }
-    hyphen_edge = ch == '-' && op_word_len && !runner.wraps && !edge_holding
-	&& (xpos == SCREEN_COLS - 1 || xpos == SCREEN_COLS - 2);
-    if (hyphen_edge)
-    {
-	memcpy(edge_word_end, op_word, op_word_len);
-	edge_word_end_len = op_word_len;
-	edge_hyphen = xpos == SCREEN_COLS - 1 ? 1 : 2;
-	edge_compound = op_word_compound;
-	edge_double = op_word_double;
-	edge_holding = 1;	/* until the next row's word ends */
-    }
 
-    /* A backspace after a word and one space, then a character that isn't
-     * a space: on the screen that character overwrites the space. Muren's
-     * runner prints "J \bag kan \xe4ven se:" (translated from the "I \b can
-     * also see" of others, where the space comes back). Outside a captured
-     * description the space is still held back (op_put). */
-    if (op_back_over_space && ch != ' ' && ch != '\n' && ch != 8)
-    {
-	if (op_space_held)
-	{
-	    op_space_held = 0;
-	    space = 0;
-	}
-	else if (cap.on && !edge_holding && cap.text.len
-		 && cap.text.buf[cap.text.len - 1] == ' '
-		 && pad_at != (long)cap.text.len - 1)
-	{
-	    cap.text.len--;
-	    space = 0;
-	}
-    }
-    op_back_over_space = ch == 8 && op_prev == ' ' && op_prev2 != ' '
-	&& op_prev2 != '\n' && op_prev2 != 0;
-    op_prev3 = op_prev2;
-    op_prev2 = op_prev;
-    op_prev = ch;
+    swallow = edge_swallow(ch);
+    edge_end_held(ch, swallow);
+    hyphen_edge = edge_hold_hyphen(ch);
+    if (op_back_over(ch))
+	space = 0;
 
-    /* inhibit multiple spaces and linefeeds and spaces at the beginning of a
-     * line. A backspace only moves the cursor left, onto a character the
-     * next one overwrites: the space in the early games' "I \b can also
-     * see", or the colon Bajke's runner prints after the day; here, where
-     * nothing printed can be taken back, it prints nothing. */
     if (!(space && ch == ' ') && !(linefeed && ch == '\n')
 	&& !(xpos == 0 && ch == ' ' && !op_keep_space
 	     && (!runner.wraps || linefeed))
 	&& !hyphen_edge && !swallow && ch != 8)
 	op_put(ch);
     op_keep_space = 0;
-    if (is_word_char(ch) && !op_word_len)
-    {
-	op_word_compound = op_prev2 == '-';
-	op_word_double = op_prev2 == '-' && op_prev3 == '-';
-    }
-    if (is_word_char(ch) && op_word_len < SCREEN_COLS_MAX)
-	op_word[op_word_len++] = ch;
-    else if (ch != 8)
-	op_word_len = 0;
+    op_track_words(ch);
 
-    /* the word so far on the row, for the row's end */
-    if (!is_letter(ch) || xpos == 0)
-    {
-	edge_left_len = 0;
-	edge_left_before = is_letter(ch) ? op_prev2 : ch;
-    }
-    if (is_letter(ch) && edge_left_len < SCREEN_COLS_MAX)
-	edge_left[edge_left_len++] = ch;
-
-    /* count spaces; a backspace leaves the count alone */
+    /* a backspace leaves the count of spaces alone */
     if (ch == ' ')
 	space = 1;
     else if (ch != 8)
@@ -389,46 +461,25 @@ void opch32(char ch)
     if (ch == '\n')
     {
 	if (linefeed == 0)
-	    put_ch('\n'); // an extra paragraph breaking space
+	    put_ch('\n');	/* an extra paragraph breaking space */
 	if (linefeed == 5)
-	    put_ch('\n'); // a clear screen really ... just add some more space
-	linefeed ++;
+	    put_ch('\n');	/* a clear screen: some more space */
+	linefeed++;
 	xpos = 0;
     }
-
     else if (ch == 8)
     {
 	if (xpos)
 	    xpos--;
     }
-
-    /* autowrap ... in the original output  */
-    else if (xpos == SCREEN_COLS - 1)
+    else if (xpos == SCREEN_COLS - 1)	/* the Spectrum wraps */
     {
-	/* ended line directly after a word, so we need an extra space,
-	 * unless the runner would have moved the word down whole: then
-	 * the row's end says nothing, as the text was not laid out
-	 * for it */
-	if (hyphen_edge)
-	    ;			/* held back, with what comes next */
-	else if (!space && !runner.wraps)
-	{
-	    if (is_letter(ch) && (!edge_holding
-		    || edge_word(edge_left, edge_left_len, NULL, 0)))
-	    {
-		memcpy(edge_word_end, edge_left, edge_left_len);
-		edge_word_end_len = edge_left_len;
-		edge_word_before = edge_left_before;
-		edge_holding = 1;	/* until the word ends */
-	    }
-	    else
-		put_ch(' ');
-	}
+	if (!hyphen_edge && !space)	/* a held hyphen waits for the next */
+	    op_row_end(ch);
 	xpos = 0;
 	pad_track(ch, col, !runner.wraps);
 	col = -1;
     }
-
     else
     {
 	linefeed = 0;

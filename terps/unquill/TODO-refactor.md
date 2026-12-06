@@ -425,10 +425,14 @@ narrower case, which that decision did not cover.
       `edge_word`, `edge_joins` and `learn_ch` are words.c's public names;
       the edge holding state stays in output.c. Both files are in the Xcode
       target and test/Makefile.*
-- [ ] **`opch32` is about 180 lines** doing, in order: probing, capture,
+- [x] **`opch32` is about 180 lines** doing, in order: probing, capture,
       hyphen holding, backspace, space and line-feed folding, wrap, padding.
       Each is a candidate for a function returning "handled". `op_flush`'s
       seven-branch chain with comma expressions wants the same treatment.
+      *Done: `edge_swallow`, `edge_end_held`, `edge_hold_hyphen`,
+      `op_back_over`, `op_track_words` and `op_row_end`, called in the old
+      order; opch32 is about 70 lines. op_flush's chain is
+      `edge_flush_hyphen`, with braces in place of the comma expressions.*
 - [ ] **Each cluster as a struct** (`static struct { ... } pad, edge,
       learn;`) with one reset each, per §4. `probe()` saves and restores
       five globals by hand; with `xpos`, `op_space`, `op_linefeed`,
@@ -468,8 +472,10 @@ narrower case, which that decision did not cover.
 - [ ] `probe_glyph_run`, `probe_set_in`, `op_space`, `op_linefeed`,
       `op_keep_space` are written from screen.c, text.c and input.c as raw
       globals. After the split, accessors or the `struct column` above.
-- [ ] The comment "Output a character of the game's text…" is about 500
+- [x] The comment "Output a character of the game's text…" is about 500
       lines above `opch32`; `//` comments in `opch32`.
+      *Done: the comment is above opch32 since the split, and the `//`
+      comments are `/* */`.*
 
 ## 6. `screen.c` (1003 lines): layout rules and printing mixed
 
