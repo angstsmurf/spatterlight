@@ -123,7 +123,7 @@ regression test needs, but it covers less of the game.
 | `antica-grecia` | won | the Italian Perseus and Andromeda: `perseus-and-andromeda` put into Italian word for word |
 | `arrow-of-death-1`, `-2` | won | all 8 and all 7 |
 | `bunyon-adventureland` | won | `make holes` added after `get bees`: with the fixed seed they suffocate otherwise |
-| `bunyon-ghost-town` | won, all 3 | the bonus score is -81 on the TI-99/4A, whose counters go below -1, and -1 elsewhere |
+| `bunyon-ghost-town` | won, all 3 | the script takes far more turns than the bonus allows for, and counters have no floor: the bonus score is -81 on the TI-99/4A and -93 elsewhere |
 | `bunyon-golden-voyage` | won, both | |
 | `bunyon-mission-impossible` | won, all 11 | the saboteur dies one room earlier with this seed, so the detour to find him is shorter |
 | `bunyon-mystery-fun-house` | won, all 3 | |
@@ -137,7 +137,7 @@ regression test needs, but it covers less of the game.
 | `circus-c64`, `-zx` | won, all 5 | the solution of Jacob Gunness (solutionarchive.com) as written. The seal of the C64 release is a sea-lion on ZX, so one command differs |
 | `claymorgue` | won on 17 of 18 | one Atari image ends in the star room |
 | `escape-from-pulsar-7`, `-c64` | won, all 7 | the solution of Jacob Gunness as written. The C64 release has no watch to drop; its script looks around instead, which takes a turn and so keeps the dust in the air vent (one chance in ten a turn) from choking the player |
-| `feasibility-experiment` | won on C64 | the ZX images end mid-game |
+| `feasibility-experiment` | won on C64 | the ZX images end mid-game. The C64 original whispers "HURRY-DO NOT FAIL!" on two more turns late in the game, its decrement taking a counter from 0 to 255; here it goes to -1 as everywhere else |
 | `golden-baton` | won on C64 | dead on ZX (the Gorgon) |
 | `gremlins` | won on 6 of 8 | English only; the "alternate" ZX release stops one command short |
 | `gremlins-german` | won, all 4 | C64 and ZX. Changed from the wiki: `holen` for `nehmen`, which the game does not know; `anzeige` for `ladentisch`, which only the C64 knows; `taste druecken` once more at the pool; `laufen` for the waits |
@@ -147,12 +147,12 @@ regression test needs, but it covers less of the game.
 | `hulk` | won on 14 of 18 | old random numbers. The two C64 and two of the four ZX images end in limbo: Banner is gassed on another turn there |
 | `knight-ironheart` | won | TI-99/4A home-brew (M. Weiand, Tex-Comp 1984). The full ending: the princess and the bag of diamonds, then `say yes`. No random event fires on the way; the open trapdoor and the sandstorm could |
 | `perseus-and-andromeda` | won, all 7 | C64 and ZX. The solution of Jacob Gunness (solutionarchive.com) as written |
-| `robin-of-sherwood` | won, all 8 | old random numbers |
+| `robin-of-sherwood` | won, all 8 | old random numbers. Dawn breaks when the 18 turns of the night are over; it used to break as soon as Robin left the castle, when a counter of 0 was not decremented (see `OP_DEC_COUNTER` in `scott_actions.c`) |
 | `seas-of-blood-c64`, `-zx` | won | old random numbers and `AUTOWIN`. Each wins on its own platform (2 C64 images, 4 ZX) and gets lost on the other |
 | `secret-mission` | won, both | C64 only; every other release is covered by `bunyon-mission-impossible` |
 | `spider-man` | open | none finish; it is a script for the Plus release and wins there (`terps/plus/test/scripts`) |
 | `super-gran` | won | all 4 |
-| `ten-little-indians` | won | 4 of 5 |
+| `ten-little-indians` | won, all 5 | on the Z80 "Mysterious Adventure No.10" the mud timer (action 5) only runs if the counter is above 12, so it is never started. The original Spectrum interpreter lets counters go below 0, so the riverbank's "counter is 0" death never fires after the first decrement; ScottFree now does the same, for every game. The C64 releases wrap the low byte instead (0 becomes 255, checked in VICE and in the handler at $6090) and start the timer properly; that is not imitated |
 | `the-count` | won on 11 of 13 | old random numbers. Lost on the TI-99/4A image and one Apple II disk |
 | `time-machine-c64`, `-zx` | won, all 5 | the solution of Jacob Gunness. Where PRESS FOR lands is random until the three prisms are in, so each script has the number of presses that the random numbers of its release take |
 | `voodoo-castle` | won | all 15 |

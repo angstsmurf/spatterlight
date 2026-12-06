@@ -690,8 +690,19 @@ static int ExecuteOpcode(int op, LineState *line)
             should_look_in_transcript = 0;
             break;
         case OP_DEC_COUNTER:
-            if (CurrentCounter >= 1)
-                CurrentCounter--;
+            /* No test and no floor, as in the original interpreters:
+               decrementing 0 gives -1, -2 and so on. Scott Adams' TRS-80
+               interpreter (ADVENTURE 8.2) has a plain dec hl, and so have
+               Bruce Hansen's TRS-80 driver and Brian Howarth's Spectrum
+               interpreters. Games depend on it: Marooned decrements an
+               idle counter of 0 on its second turn and crashes the plane
+               unless that makes -1, Robin of Sherwood tests an idle
+               counter for 0 where it means its night timer, and the mud
+               timer of Ten Little Indians is never started.
+               (The C64 Mysterious Adventures only decrement the low byte,
+               so 0 becomes 255 there. That is not imitated: all it does in
+               the games is repeat a message in Feasibility Experiment.) */
+            CurrentCounter--;
             ACT_DEBUG(
                         "decrementing current counter. Current counter is now %d.\n",
                         CurrentCounter);
@@ -714,10 +725,6 @@ static int ExecuteOpcode(int op, LineState *line)
             break;
         case OP_SUB_COUNTER:
             CurrentCounter -= NextParam(line);
-            if (CurrentCounter < -1)
-                CurrentCounter = -1;
-            /* Note: This seems to be needed. I don't yet
-             know if there is a maximum value to limit too */
             break;
         case OP_PRINT_NOUN:
             PrintNoun();

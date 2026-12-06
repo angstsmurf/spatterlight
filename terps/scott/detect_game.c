@@ -48,15 +48,23 @@ const char *system_messages[NUM_SYSTEM_MESSAGES];
 char *title_screen = NULL;
 uint8_t *ZXLoadingScreen = NULL; /* ZX Spectrum SCREEN$ shown as a title image, or NULL */
 
-/* Check if the loaded game is a Mysterious Adventures title.
+/* Check if the loaded game is a Mysterious Adventures title. Returns its
+   subtype flags, or 0 if it is not one.
    Checks the current Game pointer first, then falls back to matching header
    values against the game database (for .dat plaintext format). */
-static int IsMysterious(void)
+static int MysteriousSubtype(void)
 {
     if (Game && (Game->subtype & MYSTERIOUS) != 0)
-        return 1;
-    for (int i = 0; games[i].Title != NULL; i++) {
-        if (games[i].subtype & MYSTERIOUS) {
+        return Game->subtype;
+    /* The .dat entries first: a database can have the same counts as the
+       release it was not converted from (the Circus .dat carries the
+       Spectrum data, and the C64 Circus has the same header) */
+    for (int pass = 0; pass < 2; pass++) {
+        for (int i = 0; games[i].Title != NULL; i++) {
+            if (!(games[i].subtype & MYSTERIOUS))
+                continue;
+            if (pass == 0 && games[i].gameID != SCOTTFREE)
+                continue;
             if (games[i].number_of_items == GameHeader.NumItems &&
                 games[i].number_of_actions == GameHeader.NumActions &&
                 games[i].number_of_words == GameHeader.NumWords &&
@@ -64,7 +72,7 @@ static int IsMysterious(void)
                 games[i].max_carried == GameHeader.MaxCarry &&
                 games[i].word_length == GameHeader.WordLength &&
                 games[i].number_of_messages == GameHeader.NumMessages)
-                return 1;
+                return games[i].subtype;
         }
     }
 
@@ -151,7 +159,12 @@ GameIDType DetectGame(const char *file_name)
     if (detectedGame == SCOTTFREE || detectedGame == TI994A)
         CurrentGame = detectedGame;
 
-    if (IsMysterious()) {
+    int mysterious = MysteriousSubtype();
+    if (mysterious) {
+        /* A plain-text .dat has no table entry of its own, so tell the
+           interpreter what the header matched */
+        if (Game)
+            Game->subtype |= mysterious;
         Options = Options | SCOTTLIGHT | PREHISTORIC_LAMP;
         ImageWidth = 255;
         ImageHeight = 95;
