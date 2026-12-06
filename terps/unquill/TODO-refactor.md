@@ -365,6 +365,14 @@ narrower case, which that decision did not cover.
       part; medium; traits; loadscreen; }` and a second step installed it,
       counting a file's parts would be a call with no side effects, and
       `load_quiet` could go.
+      *Measured 2026-12-06, left open:* the loaders (load*.c and the
+      finders, about 3,800 lines) write `arch`, `mem_base`, `mem_size`,
+      `dbver`, `tape_part(s)`, `parts_medium` and `zxmemory` directly in
+      load.c, load_c64.c and load_tape.c, besides their own scans (the
+      wedge files, `trd_set_chars`, `pick_action_numbering`, the load
+      screen). The one caller that gains is `parts_in`, which a rewrite of
+      every loader buys little for; worth doing only together with a
+      change to the loaders for another reason.
 - [x] **File statics with no reset.** `initgame` and `reset_database` reset
       some modules and not others. Not reset on restart or on loading the
       next part:
