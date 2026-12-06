@@ -12,7 +12,7 @@
  * and dbver where the format decides it. */
 void load_game_file(void);
 
-/* Set while a file is loaded only to count its parts (unquill.c), so that
+/* Set while a file is loaded only to count its parts (partflow.c), so that
  * load_game_file() says nothing. */
 extern int load_quiet;
 

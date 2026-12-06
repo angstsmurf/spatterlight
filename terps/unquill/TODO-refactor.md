@@ -657,18 +657,21 @@ narrower case, which that decision did not cover.
       *Done:* `save_sum` and `not_suitable` in savefile.c; `quit_game` in
       unquill.c, which `die` uses too, and nothing else calls `glk_exit`.
       `cancelled_at` stays a function static: only `loadgame` reads it.
-- [ ] Part-handoff state is in two files: `kept_at`, `end_at_prompt`,
+- [x] Part-handoff state is in two files: `kept_at`, `end_at_prompt`,
       `player_loaded`, `in_process_table` (playgame.c) and `position_kept`,
       `loaded_at`, `skipped`, `retried`, `returned` (parts.c). The rule
       "when does a part end" is split between them and unquill.c's
       `run_game`. See §8.
-- [ ] Wedge hooks (`wedge_note`, `wedge_room`, `wedge_loaded`,
+      *Done as far as §8 goes:* the "when does a part end" decisions
+      after a game are now one function, partflow.c's `after_play`.
+- [x] Wedge hooks (`wedge_note`, `wedge_room`, `wedge_loaded`,
       `wedge_objects`, `wedge_inventory`) are `if (wedge...)` special cases
       inside `describe_location`, `playgame` and `runact`. If a second
       game-specific runner extension appears, a small table of hooks
       (`describe`, `list_objects`, `inventory`) would be the way; for one
       game the ifs are fine. Noted so the second one is not added the same
       way.
+      *Nothing to do while there is one such game.*
 - [x] Line buffers are `char line[255]` with a literal 254 cap; `*F`/`*O`
       use `NFLAGS - 1` inline. Old "v0.7.5"/"v0.4.1" change notes in
       comments can go; git has them.
@@ -678,7 +681,7 @@ narrower case, which that decision did not cover.
 
 ## 8. `unquill.c` (840 lines) and `parts.c` (711): multi-part games
 
-- [ ] **Move the part orchestration out of unquill.c.** `run_game`,
+- [x] **Move the part orchestration out of unquill.c.** `run_game`,
       `load_tape_part`, `load_wanted_part`, `offer_next_part`, `open_part`,
       `parts_in`, `named_part`, `load_next_part` are half the file and all
       about parts. parts.c holds the file-name side. Suggested: `parts.c`
@@ -686,17 +689,34 @@ narrower case, which that decision did not cover.
       `is_later_name_at`, `part_folders`, `next_in`, `first_in`,
       `part_files`), and a new `partflow.c` holds the kept-position state
       and the "which part next" decisions from both files and playgame.c.
-- [ ] `load_next_part` has the same block twice ("`!strcmp(next, inname)`
+      *Done, first half:* partflow.c (with partflow.h) has `run_game`
+      and the "which part next" decisions: `load_wanted_part`,
+      `offer_next_part`, `open_part`, `parts_in`, `named_part`,
+      `load_next_part`. `reset_database`, `reload_database` and
+      `load_tape_part` stay in unquill.c, which `report_parts` uses too.
+      The kept-position state (parts.c's `position_kept`, `loaded_at`,
+      ..., savefile.c's `kept_at`, `end_at_prompt`, `player_loaded`)
+      has not moved: it is read and written by the SAVE and LOAD code
+      beside it, and moving it would only export it.
+- [x] `load_next_part` has the same block twice ("`!strcmp(next, inname)`
       → free, print 'Part %d on the %s is loaded', `load_tape_part`") and a
       function-static `owned`.
-- [ ] `run_game`'s loop mixes `break`/`continue` with `END_*` codes; a
+      *Done:* `start_part`, and a file static `owned_name`.
+- [x] `run_game`'s loop mixes `break`/`continue` with `END_*` codes; a
       switch on the code with one action per case.
-- [ ] parts.c's 60-line header comment is good, and is the only place the
+      *Done:* `after_play` decides (`GAME_NEW`, `GAME_UNDO`, `GAME_AGAIN`,
+      `GAME_QUIT`), and `run_game` is two plain loops.
+- [x] parts.c's 60-line header comment is good, and is the only place the
       whole flow is described. Keep it with `partflow.c`.
-- [ ] **The top-of-file comment of unquill.c is the 1996 disassembler's**
+      *Done:* it stays in parts.c, with the state it describes;
+      partflow.c's header points to it.
+- [x] **The top-of-file comment of unquill.c is the 1996 disassembler's**
       ("Pull Quill data from a .SNA file. Output to stdout.", fixed
       addresses that no longer hold). Replace with what the file does now;
       keep John Elliott's copyright block.
+      *Done:* a paragraph on what the file does, then his database notes
+      without the "I have assumed" fixed addresses and guesses at the CPC's
+      codes. (The copyright block is in unquill.h.)
 - [x] **`glkunix_arguments[]` lacks `-c` and `-p`** (added, with `-i`), which `getopt
       "cltp:"` and `usage()` have. `usage()` does not list `.dsk`, `.cdt`,
       `.d64`, `.mgt`, `.trd` (see the format table in §1).

@@ -708,6 +708,7 @@
 		AA11UQ000000000000000237 /* undo.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000236 /* undo.c */; };
 		AA11UQ000000000000000239 /* meta.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000238 /* meta.c */; };
 		AA11UQ00000000000000023B /* clock.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000023A /* clock.c */; };
+		AA11UQ00000000000000023F /* partflow.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000023E /* partflow.c */; };
 		AA11UQ000000000000000205 /* input.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000105 /* input.c */; };
 		AA11UQ000000000000000210 /* globals.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000110 /* globals.c */; };
 		AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11US7A09F29EE60083E64E /* illustrator.c */; };
@@ -3342,6 +3343,8 @@
 		AA11UQ00000000000000023A /* clock.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = clock.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000023C /* savefile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = savefile.h; sourceTree = "<group>"; };
 		AA11UQ00000000000000023D /* play.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = play.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000023E /* partflow.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = partflow.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000240 /* partflow.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = partflow.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000105 /* input.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = input.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000106 /* load.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = load.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000107 /* display.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = display.h; sourceTree = "<group>"; };
@@ -6172,6 +6175,8 @@
 				AA11UQ00000000000000023A /* clock.c */,
 				AA11UQ00000000000000023C /* savefile.h */,
 				AA11UQ00000000000000023D /* play.h */,
+				AA11UQ00000000000000023E /* partflow.c */,
+				AA11UQ000000000000000240 /* partflow.h */,
 				965036FA09F29EE60083E64E /* text.c */,
 				AA11UQ000000000000000100 /* load.c */,
 				AA11UQ000000000000000221 /* load_tape.c */,
@@ -9108,6 +9113,7 @@
 				AA11UQ000000000000000237 /* undo.c in Sources */,
 				AA11UQ000000000000000239 /* meta.c in Sources */,
 				AA11UQ00000000000000023B /* clock.c in Sources */,
+				AA11UQ00000000000000023F /* partflow.c in Sources */,
 				AA11UQ000000000000000205 /* input.c in Sources */,
 				AA11UQ000000000000000210 /* globals.c in Sources */,
 				AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */,

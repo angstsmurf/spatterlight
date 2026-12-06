@@ -1,7 +1,15 @@
-/* Pull Quill data from a .SNA file.  *
-* Output to stdout.                  */
+/* unquill.c: UnQuill's start. It reads the command line
+ * (glkunix_startup_code), loads the game file and finds its database
+ * (load_database, parse_header), and hands over to run_game (partflow.c).
+ * Here too are die(), note(), glk_printf(), the transcript toggle, the -i
+ * report of each part that test/findcheck.sh compares, and zmem()/zword(),
+ * the reads of the game's memory.
+ *
+ * UnQuill began in 1996 as John Elliott's disassembler of Quill games;
+ * see unquill.h for the copyright and licence. His notes on the database
+ * follow, as he wrote them, but for the parts that no longer hold.
 
-/* Format of the Quill database:
+Format of the Quill database:
 
 Somewhere in memory (6D04h for vanilla Quill with no Illustrator/Patch/Press)
 there is a colour definition table:
@@ -80,26 +88,19 @@ the system messages are at UDGs+168.
 
 CPC differences:
 
-* I don't know where the UDGs are.
 * Strings are terminated with 0xFF (0 after decoding) rather than 0xE0
 (0x1F).
-* No Spectrum colour codes in strings. Instead, the
-code 0x14 means "newline" and 0x09 means "toggle reverse video".
-There are other CPC colour codes in the range 0x01-0x0A, but I don't
-know their meaning.
-* I have assumed that the database always starts at 0x1BD1, which it does
-in the snapshots I have examined.
+* No Spectrum colour codes in strings; the CPC's own (pens, paper,
+inverse, 0x14 to end a row) are described at expch_cpc() in text.c.
 
 Commodore 64 differences:
 
-* I don't know where the UDGs are.
 * Strings are terminated with 0xFF (0 after decoding) rather than 0xE0
 (0x1F).
 * No Spectrum colour codes in strings.
-* I have assumed that the database always starts at 0x0804, which it does
-in the snapshots I have examined.
 
-
+On every machine find_database() (load.c) looks for the database; it is not
+at a fixed address.
 */
 
 
@@ -115,6 +116,7 @@ in the snapshots I have examined.
 #include "vises.h"
 #include "play.h"
 #include "savefile.h"
+#include "partflow.h"
 
 __attribute__((noreturn)) void die(const char *fmt, ...)
 {
@@ -317,66 +319,6 @@ static void parse_header(ushort zxptr)
     postab  = zword(zxptr + 18 + (dbver ? 2 : 0));
 }
 
-/* Play games until the player quits. A game that ends asks whether to play
- * again; besides yes and no it takes "#undo", which goes back to the move
- * before the end and plays on, without starting again (and so without the
- * introduction). */
-static int load_next_part(void);
-static int load_wanted_part(void);
-static int offer_next_part(void);
-
-static void run_game(void)
-{
-    int again = 0;
-
-    ramsaved = 0;
-    for (;;)
-    {
-	/* A game played again after its end goes on with the random numbers,
-	 * so the chances that come before any input do not repeat (The Magic
-	 * Journey's start object). A part that is loaded starts them again. */
-	if (!again)
-	    set_erkyrath_random(gli_determinism ? 1234 : 0);
-	again = 0;
-	estop = 0;
-	undo_reset();	/* a new game has no undo history */
-	initgame();
-	for (;;)
-	{
-	    playgame();
-	    if (load_wanted_part())
-		break;	/* another part of the tape starts */
-	    if (estop)
-		break;	/* an emergency stop: the game restarts */
-	    if (load_next_part())
-		break;	/* the next part starts, and loads the position */
-	    if (tape_part < tape_parts)
-	    {
-		int answer = offer_next_part();
-
-		if (answer == END_UNDO)
-		    continue;
-		if (answer == END_AGAIN)
-		    break;	/* the next part starts */
-	    }
-	    sysmess(13);
-	    opch32('\n');
-	    switch (end_game_prompt())
-	    {
-	    case END_UNDO:
-		continue;
-	    case END_QUIT:
-		sysmess(14);
-		return;
-	    default:
-		again = 1;	/* END_AGAIN */
-		break;
-	    }
-	    break;
-	}
-    }
-}
-
 /* Read the game file and its database. */
 static void load_database(void)
 {
@@ -393,7 +335,7 @@ static void load_database(void)
 }
 
 /* Load the game anew, from the file now in infile, ready to run. */
-static void reset_database(void)
+void reset_database(void)
 {
     dbver = dbver_option;
     memset(zxmemory, 0, sizeof zxmemory);
@@ -405,196 +347,18 @@ static void reset_database(void)
 }
 
 /* The same, with its loading screen. */
-static void reload_database(void)
+void reload_database(void)
 {
     reset_database();
     show_zx_loadscreen();
 }
 
 /* Start part n of the game's tape. */
-static void load_tape_part(int n)
+void load_tape_part(int n)
 {
     tape_part = n;
     rewind(infile);
     reload_database();
-}
-
-/* Start the part #part asked for. Returns 0 if it asked for none. */
-static int load_wanted_part(void)
-{
-    int n = part_wanted;
-
-    if (!n)
-	return 0;
-    part_wanted = 0;
-    glk_put_string("\n");
-    load_tape_part(n);
-    return 1;
-}
-
-/* A part has ended without keeping a position, and its tape holds another.
- * The game doesn't say whether it was won, so ask: END_AGAIN if the next
- * part has been loaded, END_QUIT if not, or END_UNDO. */
-static int offer_next_part(void)
-{
-    int answer;
-
-    glk_printf("\n[The %s holds part %d of %d next. Load it?] ",
-	       parts_medium, tape_part + 1, tape_parts);
-    answer = end_game_prompt();
-    if (answer == END_AGAIN)
-    {
-	glk_put_string("\n");
-	load_tape_part(tape_part + 1);
-    }
-    return answer;
-}
-
-/* Make the file next, to be freed, the game's, as part `part` of it: the
- * path it had is freed if *owned. Returns 0 if it can't be opened. */
-static int open_part(char *next, int part, char **owned)
-{
-    const char *slash;
-    FILE *f;
-
-    if ((f = fopen(next, "rb")) == NULL)
-    {
-	free(next);
-	return 0;
-    }
-    slash = strrchr(next, '/');
-    glk_put_string("\n[The next part, ");
-    glk_put_string((char *)(slash ? slash + 1 : next));
-    glk_put_string(", is loaded.]\n\n");
-
-    fclose(infile);
-    infile = f;
-    free(*owned);
-    inname = *owned = next;
-    tape_part = part;
-    reload_database();
-    return 1;
-}
-
-/* How many parts the file path holds, loading it in place of the game
- * without a word: the game is to be loaded again after. 0 if it can't be
- * opened. */
-static int parts_in(char *path)
-{
-    FILE *f = fopen(path, "rb"), *was = infile;
-    char *name = inname;
-
-    if (!f)
-	return 0;
-    infile = f;
-    inname = path;
-    tape_part = 1;
-    memset(zxmemory, 0, sizeof zxmemory);
-    load_quiet = 1;
-    load_game_file();
-    load_quiet = 0;
-    fclose(f);
-    infile = was;
-    inname = name;
-    return tape_parts;
-}
-
-/* The file of the part the ending part named for the player to load next
- * (see part_named), to be freed, with the part's number on its tape or
- * disk in *part; NULL if it named none, named itself, or names one there
- * isn't. Robin of Sherlock's part 3 goes back to part 2, and its part 2
- * back to part 1, which the order of the parts wouldn't say; on the CPC's
- * tapes, side A holds parts 1 and 2, side B part 3. */
-static char *named_part(int *part)
-{
-    char **files, *path = NULL;
-    int n = part_named(), count = 0, i, before = 0, here, was = tape_part;
-
-    if (n == 0)
-	return NULL;
-    files = part_files(&count);
-    if (!files)
-    {
-	if (n == tape_part || n > tape_parts)
-	    return NULL;
-	*part = n;
-	path = malloc(strlen(inname) + 1);
-	if (path)
-	    strcpy(path, inname);
-	return path;
-    }
-    for (i = 0; i < count && !path; i++)
-    {
-	here = parts_in(files[i]);
-	if (n <= before + here
-	    && (strcmp(files[i], inname) || n - before != was))
-	{
-	    path = files[i];
-	    files[i] = NULL;
-	    *part = n - before;
-	}
-	before += here;
-    }
-    for (i = 0; i < count; i++)
-	free(files[i]);
-    free(files);
-    if (!path)
-    {
-	/* the game, as it was */
-	tape_part = was;
-	load_quiet = 1;
-	reset_database();
-	load_quiet = 0;
-    }
-    return path;
-}
-
-/* When a part that kept its position for the next one has ended, start
- * the next part in its place: the one it named (see named_part), or else
- * the next on the same tape, or else the next
- * file, or else a part that was skipped, or else the first part, once (see
- * parts.c). Returns 0 if there is none. */
-static int load_next_part(void)
-{
-    static char *owned = NULL;	/* inname, when it is ours */
-    char *next;
-    int part = 1;
-
-    if (!part_kept())
-	return 0;
-    if ((next = named_part(&part)) != NULL)
-    {
-	if (!strcmp(next, inname))
-	{
-	    free(next);
-	    glk_printf("\n[Part %d on the %s is loaded.]\n\n", part, parts_medium);
-	    load_tape_part(part);
-	    return 1;
-	}
-	return open_part(next, part, &owned);
-    }
-    if (tape_part < tape_parts)
-    {
-	glk_printf("\n[The next part on the %s is loaded.]\n\n", parts_medium);
-	load_tape_part(tape_part + 1);
-	return 1;
-    }
-
-    next = next_part_file();
-    if (!next)
-	next = part_skipped(&part);
-    if (!next)
-	next = first_part();
-    if (!next)
-	return 0;
-    if (!strcmp(next, inname))
-    {
-	free(next);
-	glk_printf("\n[Part %d on the %s is loaded.]\n\n", part, parts_medium);
-	load_tape_part(part);
-	return 1;
-    }
-    return open_part(next, part, &owned);
 }
 
 winid_t mainwin = 0;
