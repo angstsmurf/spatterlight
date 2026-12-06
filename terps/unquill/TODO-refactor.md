@@ -451,15 +451,16 @@ narrower case, which that decision did not cover.
       test. One `row_runs_on(prev_len, last_char, next_word_len, cols)` and
       one `join_hyphen(...)` used by all three would stop them drifting
       apart; the suite's transcripts would catch a slip.
-- [ ] Character-class helpers are repeated: `is_letter`, `is_word_char`,
+- [x] Character-class helpers are repeated: `is_letter`, `is_word_char`,
       `lower` in output.c, an inline copy of `is_word_char` in the probing
       branch of `opch32`, `row_word`'s `isalpha(c) || c >= 0xC0` in
       screen.c (554), `lance_char`'s own test in text.c. One set in
       display.h.
       *Partly done: `is_letter`, `is_word_char` and `ascii_lower` are static
       inlines in display.h, used by output.c, probe.c and words.c (the
-      probing branch's inline copy went with it). screen.c's `row_word` and
-      text.c's `lance_char` still have their own.*
+      probing branch's inline copy went with it). screen.c's `row_word`,
+      `row_prose` and `row_hyphen` and text.c's `lance_char` use them too;
+      `isalpha` there was the same test, as UnQuill keeps the C locale.*
 - [x] `edge_word`, `hyphen_listed` and `compass` each loop over a
       "left|right" list with their own case-insensitive compare. One
       `list_has(list, left, right)`.

@@ -503,7 +503,7 @@ static int row_prose(const screen_row *row, uchar plain)
 		return 0;
 	    graphics++;
 	}
-	else if (isalpha((uchar)row->cells[i]))
+	else if (is_letter((char)row->cells[i]))
 	    letters++;
     return graphics < letters;
 }
@@ -543,7 +543,7 @@ static int abbreviation(const screen_row *row, int n)
 static int row_hyphen(const screen_row *row, int n)
 {
     return n >= 2 && row->cells[n - 1] == '-' && row->cells[n - 2] < 256
-	&& isalpha(row->cells[n - 2]);
+	&& is_letter((char)row->cells[n - 2]);
 }
 
 /* The letters of a row's cells from `from` on, or back from `from`. */
@@ -552,7 +552,7 @@ static int row_word(const screen_row *row, int n, int from, int back, char *w)
     int len = 0, i = from;
 
     while (i >= 0 && i < n && len < 39 && row->cells[i] < 256
-	   && (isalpha(row->cells[i]) || row->cells[i] >= 0xC0))
+	   && is_word_char((char)row->cells[i]))
     {
 	w[len++] = (char)row->cells[i];
 	i += back ? -1 : 1;

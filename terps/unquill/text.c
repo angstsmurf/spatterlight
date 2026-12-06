@@ -66,9 +66,7 @@ static uchar lance_capital;
 
 static void lance_char(uchar c)
 {
-    uchar lower = c | 0x20;
-
-    if (lower >= 'a' && lower <= 'z')
+    if (is_letter((char)c))
     {
 	c ^= lance_capital;
 	lance_capital = 0;
