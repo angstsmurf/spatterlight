@@ -1,275 +1,337 @@
-# The Enchanted Cottage
-# From CASA solution 1172 "Enchanted Cottage" (Terri Sheehan)
-# two key presses for the introduction
+# The Enchanted Cottage, C64 release (River Software)
+# CASA solution 1172 (Terri Sheehan) describes another release; this route
+# was rebuilt from the C64 database. Here the ear trumpet comes from the
+# goat (DROP MOSS, not FEED GOAT) and the hammer is thrown out of the green
+# door when the silver key is fitted; the watch is on the stranger beyond
+# the quicksands, which must be frozen within 40 turns of taking the icicle.
+# Six objects can be carried; a mirror put down cracks.
+# Empty lines are key presses ("Press any key to continue").
 
 
-inventory
-examine book
-examine door
-examine cube
-read label
-press red side
-press green side
-press white side
-press yellow side
-# key press
+press red
+press green
+press white
+press yellow
 
-examine discs
-jump on white disc
-# key press
+jump white
 
-n
+north
 up
-look around
+look
 down
 in
-# the mirror is taken on a second visit: both hands must be free to lift
-# the boulder, and a dropped mirror cracks
-examine cloth
-# the solution's visit to the dog (W, OPEN DOOR, N, S, E) is left out:
-# leaving with the door open lets the dog kill you
-out
-s
-s
-jump on red disc
-# key press
+look under
 
-# both hands must be free to lift the boulder
+get lantern
+out
+south
+south
+jump red
+
 drop book
-lift boulder
-take pebble
-take book
-examine pebble
-s
-exam ben
-climb oak
-drop pebble
-# back to the cottage for the mirror
-n
+drop lantern
+lift rock
+get pebble
+get book
+get lantern
 nw
-jump on white disc
-# key press
+jump white
 
-n
+north
 in
-take mirror
+get mirror
 out
-s
-s
-jump on red disc
-# key press
+south
+south
+jump red
 
-s
-s
-w
-search vegetation
-# key press
-
-take spade
-e
-examine giant
-# there is no stranger in this version: east is a quicksand; the watch part is left out
-# spells are cast by their names here; key press
+south
+drop pebble
+south
 cast reflection
 
-s
-sw
+west
+search vegetation
+
+get spade
+east
+south
 se
-take daisies
-examine daisies
+sw
+get daisies
+make chain
 in
-take clock
-examine clock
+get clock
+wind clock
 out
 ne
-# the mirror has already vanished
-e
+east
 se
 down
 dig
-# key press
 
-take ore
-examine ore
-examine rock
-up
-nw
-w
-nw
-n
-n
-n
-nw
-drop spade
-drop clock
-jump on white disc
-# key press
-
-n
-in
-make daisy chain
-w
-open door
-n
+get ore
 cast steel
-# key press
 
-chain dog
-# key press
-
-e
-examine safe
+drop lantern
 up
-s
+nw
+west
+nw
+north
+north
+drop spade
+north
+nw
+jump white
+
+north
+in
+west
+open door
+north
+chain dog
+
+east
+up
+south
 down
-# the cot is a bed here; EXAMINE BED shows the boots
-move bed
-examine hole
-look through hole
-examine bed
-take boots
-examine boots
+press bed
+
+look hole
+z
+z
+z
+
+x bed
+get boots
 wear boots
 up
-n
+north
 down
-look under counter
-take hammer
-w
-s
-e
+west
+south
+east
 out
-s
-s
-take clock
-drop ore
-jump on green disc
-# key press
+south
+south
+jump green
 
-w
-w
+west
+west
 in
-examine boat
-# key press; this version has oars and no bag
+x boat
 
-take oars
-row boat
-# key press
+get oars
+row
 
 out
-s
-e
+south
+east
 ne
 down
-n
-# HIDE behind the bush instead of getting into the bag
+north
 hide
 out
-n
-e
+north
+east
 in
-take moss
-examine moss
+get moss
 out
-w
-s
-s
+west
+south
+south
 up
 sw
-w
-s
+west
+south
 up
-examine goat
-# DROP MOSS (FEED GOAT takes the moss but leaves no trumpet); key press
 drop moss
 
-take trumpet
-examine trumpet
+get trumpet
 up
-read notice
 in
-examine guide
-exam bun
-take seed
-examine seed
-wind clock
+x bun
+get seed
 cast awaken
-# key press; the clock vanishes by itself
 
 lead me
 
-# key press, then follow the guide: each move he makes is followed by a key press
 out
 
-n
+north
 
 nw
-# he waits outside the ice cavern; key press
 
 in
-# the icicle "likes applause"; key press
 clap hands
 
 out
 
-n
+north
 
-e
+east
 
 nw
 
-n
+north
 
-e
-# key press: the guide leaves
+east
 
-take bronze key
+get key
 sw
-w
-s
-s
+west
+south
+south
 up
 sw
-w
-n
+west
+north
 in
-row boat
-# key press
+row
 
 out
 drop oars
-e
-e
+east
+east
 ne
-insert bronze key
-# key press: an ear trumpet is thrown out
+fit bronze
 
-# not in the solution: the icicle is the focus for FREEZE on the quicksands
-jump on red disc
-# key press
+jump red
 
-s
-s
-e
+south
+south
+east
 cast freeze
-# key press
 
-e
-w
-w
-n
-n
-nw
-take trumpet
-take spade
-jump on white disc
-# key press
+east
+east
+ne
+west
+east
+search stranger
 
-n
+west
+south
+south
+west
+west
+south
+se
+east
+se
+down
+get lantern
+light lantern
+
+cast open
+
 in
-w
-n
-e
-# stuck: CAST ECHO at the safe is "not possible"; the rod a figure uses on the
-# left pillar (seen through the cellar hole) was not found
-score
+east
+nw
+east
+cast hypnotize
+
+north
+up
+get coconut
+down
+south
+west
+se
+west
+out
+extinguish lantern
+
+up
+nw
+west
+nw
+north
+east
+east
+east
+ne
+west
+east
+give coconut
+
+west
+south
+south
+west
+west
+south
+se
+sw
+in
+heat parchment
+out
+nw
+ne
+north
+north
+give parchment
+
+get pebble
+up
+east
+drop pebble
+west
+down
+get spade
+dig
+
+north
+nw
+get trumpet
+jump white
+
+north
+in
+light lantern
+
+east
+east
+east
+east
+north
+up
+cast echo
+
+down
+south
+west
+west
+west
+west
+west
+north
+east
+turn left
+turn right
+turn left
+turn right
+
+x safe
+get silver
+west
+south
+east
+out
+south
+south
+fit silver
+
+get hammer
+jump red
+
+south
+hit padlock
+open chest
+
+
+x chest
+north
+nw
+fit gold

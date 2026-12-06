@@ -1,19 +1,134 @@
 # Diosa de Cozumel (Samusoft, 1987, Andres R. Samudio)
-# from "La Diosa de Cozumel" solution (Spectrum version) by boldir, January 2023,
-# games/solutions/web/Diosa-de-Cozumel-sol-zx.txt (CASA 2142)
-# That solution is for the 1990 Aventuras AD remake. This 1987 Quill game is
-# an earlier, different design: you start with 50 pesos, the jetty has no
-# trousers or stick, the barrel, school and shop puzzles are not there, so
-# only the opening of the solution fits.
-# key press: title page
+# The 1987 Quill game is a different design from the 1990 Aventuras AD remake
+# that the published solutions cover, so this route is worked out from the
+# game's own tables: win the drunkard's ring at cards, earn the priest's letter
+# for the schoolmaster (love potion), light the lamp, open the tomb in the
+# temple, take the jade statuette, forget the goddess with the necklace of
+# Oblivion, sell the statuette for 240 pesos, trade the ring for the parrot,
+# buy the boat and wait for it on the Cedral jetty.
+# key presses: title page, introduction; after "nadar costa": reaching the shore
 
-# key press: introduction
 
 nadar costa
-# key press: reaching the shore
 
 este
-examinar canoas
+coge baston
 sur
-# key press: the tavern picture
+
+habla borracho
+invita borracho
+dar peso
+si
+juega
+si
+juega
+si
+juega
+pone anillo
+oeste
+sur
+este
+
+dar peso
+dar baston
+come plato
+dar gracias
+coge sobre
+oeste
+
+oeste
+norte
+oeste
+habla maestro
+dar sobre
+coge frasco
+abre frasco
+este
+sur
+oeste
+
+paga lampara
+paga botella
+paga caja
+este
+abre deposito
+abre botella
+llena deposito
+cierra deposito
+deja botella
+abre caja
+coge cerilla
+enciende cerilla
+enciende lampara
+apaga cerilla
+deja caja
+sur
+se
+coge barra
+se
+sur
+
+ix chell
+este
+
+mueve losa
+ex tumba
+
+bebo frasco
+deja frasco
+deja barra
+coge estatua
+oeste
+norte
+
+norte
+noroeste
+noroeste
+so
+subir arbol
+coge collar
+baja arbol
+pone collar
+olvido total
+frota collar
+so
+sur
+coge cascabel
+sur
+oeste
+dar cascabel
+mostrar estatua
+no
+no
+no
+si
+este
+norte
+este
+habla borracho
+quita anillo
+dar anillo
+abre jaula
+oeste
+sur
+este
+habla propietario
+compra barca
+dar peso
+oeste
+sur
+espera
+espera
+espera
+espera
+espera
+sube barca
+# key presses: the voyage and the closing pages
+
+
+
+
+
+
+
 

@@ -374,18 +374,22 @@ int part_load(uchar *buf, unsigned len, char *from, size_t cap)
     return 1;
 }
 
+/* Whether ext (with its dot) is a Spectrum snapshot's extension. */
+static int is_snapshot(const char *ext)
+{
+    return !strcasecmp(ext, ".sna") || !strcasecmp(ext, ".z80");
+}
+
 /* Whether a file name ends in the extension ext (with its dot), ignoring
- * case. */
+ * case, or both are Spectrum snapshots: a set of parts may mix the two
+ * kinds ("Boggit Disk 1.sna", "Boggit Disk 2.z80"). */
 static int same_extension(const char *name, const char *ext)
 {
     const char *dot = strrchr(name, '.');
 
     if (!dot || !ext)
 	return !dot && !ext;
-    for (; *dot && *ext; dot++, ext++)
-	if (tolower((uchar)*dot) != tolower((uchar)*ext))
-	    return 0;
-    return !*dot && !*ext;
+    return !strcasecmp(dot, ext) || (is_snapshot(dot) && is_snapshot(ext));
 }
 
 /* Whether a part that has just ended kept its position for the next one;

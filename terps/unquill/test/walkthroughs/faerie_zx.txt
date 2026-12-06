@@ -1,8 +1,8 @@
 # Faerie (8th Day Software)
 # From CASA 855, Solution_9501_Faerie.txt, walkthrough by Dorothy Millard (C64 version)
-# Spectrum version: same route, without the C64 MORE.. key presses
+# Spectrum version: the route of faerie.txt without the C64 MORE.. key presses; on Buggon Island the
+# mossy staircase is EAST of the foot of the steps (UP on the C64), so pier to junction is E, E, U.
 # The game knows the diagonal directions only as NE, NW, SE, SW.
-# five harmless turns so the random Sandman does not strike before the ring is worn
 look
 look
 look
@@ -221,5 +221,749 @@ north
 out
 drop oars
 east
-# STOP: on the Spectrum UP from the steps below the skull building is not an exit (the map differs from the C64 here)
+east
+up
+north
+give nuff
+get wych-hazel
+get queen
+drop queen
+look
+get portrait
+south
+drop portrait
+drop wych-hazel
+east
+examine picture
+open door
+down
+get box
+in
+south
+south
+south
+south
+south
+get beech
+north
+north
+north
+north
+north
+out
+up
+up
+up
+say ixnay
+look
+get brand
+up
+up
+drop box
+up
+up
+get tile
+down
+wave beech
+up
+open gate
+south
+east
+east
+east
+in
+drop tile
+drop brand
 score
+get lamp
+out
+west
+drop keys
+drop beech
+drop ring
+get sweater
+wear sweater
+get knife
+get leaf
+west
+west
+south
+south
+in
+ne
+down
+light lamp
+down
+sw
+drop knife
+jump
+get coal
+get ornament
+examine ornament
+jump
+drop leaf
+get knife
+ne
+throw knife
+get knife
+up
+up
+nw
+out
+north
+ne
+in
+drop ornament
+out
+west
+drop coal
+east
+sw
+south
+in
+ne
+down
+down
+sw
+get leaf
+jump
+south
+west
+west
+pull left
+pull right
+pull left
+pull right
+pull left
+pull right
+pull left
+pull right
+get pebble
+east
+throw knife
+get knife
+south
+jump
+throw knife
+get knife
+north
+north
+north
+drop leaf
+drop knife
+south
+south
+jump
+east
+off lamp
+north
+north
+north
+east
+east
+ne
+north
+out
+up
+east
+south
+se
+throw pebble
+get goblet
+nw
+north
+west
+out
+out
+west
+get portrait
+get wych-hazel
+down
+west
+west
+drop goblet
+get oars
+in
+south
+south
+out
+drop oars
+west
+south
+sw
+west
+up
+north
+north
+sw
+north
+nw
+north
+get willow
+wave willow
+light lamp
+get horn
+push lid
+examine horn
+off lamp
+se
+drop horn
+drop sweater
+get horn
+east
+up
+open gate
+south
+east
+east
+east
+in
+drop horn
+drop portrait
+out
+west
+get coal
+west
+west
+north
+open gate
+up
+down
+west
+get sweater
+wear sweater
+nw
+south
+se
+south
+ne
+south
+south
+down
+east
+ne
+north
+east
+get oars
+wave wych-hazel
+west
+give coal
+look
+inventory
+east
+in
+south
+south
+drop oars
+drop talisman
+say bbpb
+look
+get banana
+nw
+north
+north
+east
+south
+ne
+pick rose
+give heart
+look
+ne
+west
+west
+west
+south
+south
+south
+drop titanias
+west
+light lamp
+north
+get linden
+north
+north
+get knife
+throw knife
+get knife
+drop knife
+up
+up
+nw
+out
+off lamp
+north
+ne
+in
+drop banana
+out
+west
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+east
+get titanias
+west
+south
+west
+se
+in
+get phial
+out
+furl oberon
+drop titanias
+get slipper
+east
+drop linden
+drop slipper
+get knife
+ne
+push wall
+get ruby
+east
+north
+ne
+throw phial
+look
+get daisy
+sw
+south
+west
+push wall
+sw
+drop knife
+get linden
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop ruby
+drop daisy
+out
+west
+remove sweater
+drop sweater
+north
+west
+open gate
+up
+down
+west
+nw
+south
+se
+south
+ne
+south
+south
+down
+east
+ne
+north
+east
+in
+get oars
+north
+north
+out
+drop oars
+get diamond
+get goblet
+wave linden
+drop diamond
+drop goblet
+out
+west
+get sweater
+wear sweater
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+east
+off lamp
+north
+north
+north
+east
+east
+east
+get cedar
+north
+north
+say xcay
+get medallion
+wave cedar
+touch pixie
+inventory
+west
+up
+get box
+down
+down
+down
+down
+down
+in
+south
+sw
+west
+west
+south
+south
+south
+west
+light lamp
+north
+north
+north
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop punch
+drop medallion
+out
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+east
+off lamp
+north
+north
+north
+east
+east
+east
+sw
+get coin
+ne
+west
+west
+west
+south
+south
+south
+west
+light lamp
+north
+north
+north
+get knife
+throw knife
+get slipper
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop coin
+drop slipper
+out
+west
+remove sweater
+drop sweater
+get beech
+north
+west
+open gate
+up
+down
+west
+nw
+south
+se
+south
+ne
+east
+up
+up
+drop box
+up
+get chrysanthenum
+get rook
+wave beech
+up
+open gate
+south
+east
+east
+east
+in
+drop chrysanthenum
+out
+west
+drop beech
+get sweater
+wear sweater
+get ring
+wear ring
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+east
+off lamp
+north
+north
+east
+south
+drop rook
+inventory
+ne
+se
+check mate
+inventory
+get figurine
+north
+north
+west
+west
+west
+south
+south
+south
+west
+light lamp
+north
+north
+north
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop figurine
+drop ingot
+out
+west
+remove sweater
+drop sweater
+north
+west
+open gate
+up
+down
+ne
+get fairy
+south
+west
+south
+east
+good morning
+down
+get purse
+up
+west
+west
+open gate
+south
+east
+east
+east
+in
+drop fairy
+drop purse
+out
+west
+get sweater
+wear sweater
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+get knife
+throw knife
+get knife
+east
+east
+east
+north
+get clock
+west
+say cruthan
+west
+west
+west
+drop clock
+remove ring
+drop ring
+se
+south
+hurl amock
+look
+get staff
+get statue
+north
+nw
+drop knife
+get ring
+wear ring
+get knife
+throw knife
+get clock
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop clock
+drop statue
+out
+sw
+south
+in
+ne
+light lamp
+down
+down
+get leaf
+sw
+jump
+south
+west
+remove heel
+wear heel
+west
+look
+wave staff
+look
+get urn
+drop staff
+get aspen
+east
+east
+north
+jump
+ne
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop urn
+out
+west
+drop leaf
+north
+west
+give aspen
+look
+get doll
+get cornflake
+get orb
+south
+east
+east
+east
+in
+drop doll
+drop cornflake
+drop orb
+out
+west
+get beech
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+east
+off lamp
+north
+north
+north
+east
+east
+east
+north
+north
+out
+up
+out
+out
+west
+down
+west
+west
+get oars
+in
+south
+south
+look
+get talisman
+north
+look
+out
+west
+drop oars
+remove sweater
+drop sweater
+get mirror
+wave beech
+up
+open gate
+south
+east
+east
+east
+in
+drop mirror

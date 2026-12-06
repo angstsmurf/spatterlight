@@ -1,0 +1,269 @@
+# The Boggit (Delta 4/CRL), all three parts in one session from "Boggit Disk 1.sna";
+# as boggit.txt, with a key press more for each .z80 part's loading screen
+# From CASA solution 66 (games/solutions/casa/52_Boggit_The/Solution_66_Boggit.txt), by Jacob Gunness
+# three key presses: title page, restore notice, picture
+
+
+
+open chest
+wait
+wait
+# key press after Grandalf drops the chocolates
+
+get box
+south
+drop box
+north
+climb into chest
+get diary
+read diary
+climb out
+set 29285
+east
+# two key presses: Bimbo passes out, Grandalf continues
+
+
+say nothing
+# ten key presses through the dwarves' song and the fight
+
+
+
+
+
+
+
+
+
+
+north
+talk grandalf
+say follow me
+talk thorny
+say follow me
+east
+# key press after the theologist's hint
+
+# the game knows NE, SW, SE, NW only as abbreviations: SOUTHWEST would be read as SOUT(H)
+ne
+# two key presses through the trolls' chatter
+
+
+say lux
+climb into cauldron
+get sword
+climb out
+get key
+north
+unlock door
+open door
+north
+get rope
+south
+south
+east
+east
+north
+wait
+wait
+wait
+get luncheon
+eat luncheon
+south
+east
+south
+south
+get credit card
+north
+get cigarette
+north
+east
+south
+get card
+down
+north
+west
+in
+get sandwich
+out
+west
+west
+north
+# wait until the goblins take Bimbo to their dungeon
+wait
+wait
+# five key presses: "Press a key to save", "Now Load Part 2", Disk 2's loading screen,
+# part 2's title page and its load notice
+
+
+
+
+
+# part 2: the goblin dungeon
+dig sand
+smash trapdoor
+get cash
+get torch
+examine torch
+# the rope is thrown before the battery goes in: the throw is a chance, and here it catches
+throw rope
+# PULL WINDOW is not understood; PULL ROPE drags the window down (and it gets dark)
+pull rope
+# key press: Bimbo is through the window, in the dark
+
+insert battery
+get rope
+sw
+get egg
+ne
+se
+# the solution's N, SE here walks into the insubordinate goblin; one WAIT lets him pass
+wait
+east
+se
+east
+get ring
+delta 4
+west
+south
+get vodka
+get knife
+boggit
+up
+wait
+wait
+wait
+wait
+wait
+wait
+# eight key presses: the eagle's flight, the save notice, Disk 3's loading screen,
+# part 3's title page and its load notice
+
+
+
+
+
+
+
+
+# part 3: Berkwood
+east
+climb into boat
+# two key presses: the minion's sales talk fills the screen
+
+
+drop credit card
+get duty free
+climb out
+# key press: the screen is full
+
+west
+south
+east
+# key press: the screen is full
+
+# KILL BEHOLDER: Bimbo uses the cigarette
+kill beholder
+south
+south
+south
+south
+insert card
+east
+untie drain
+look
+get curious key
+insert card
+# a fifth NORTH: one of the solution's four goes to a key wait on the way
+north
+north
+north
+north
+north
+# two key presses: the wooden elf takes Bimbo to the Elvenking's dungeon
+
+
+wear ring
+# wait until the pink door is opened
+wait
+wait
+wait
+wait
+wait
+wait
+sw
+wait
+wait
+climb into barrel
+# key press: the screen is full
+
+drink wine
+# wait until the barrel runs aground and falls open
+wait
+wait
+wait
+wait
+climb out
+# key press: the screen is full
+
+east
+east
+talk lard
+give duty free
+give curious key
+# key press: the screen is full
+
+get bow
+get arrow
+west
+north
+up
+north
+# key press after the dragon's boast
+
+west
+read notice
+give cash
+ne
+down
+shoot tail
+get treasure
+get barkenstone
+south
+south
+south
+down
+south
+south
+# key press: the screen is full
+
+west
+give barkenstone
+west
+west
+# answer the "are you sure?" question, and a key press to save: part 3
+# keeps its position, and part 1 is loaded again
+y
+
+# part 1 again: three key presses (title page, restore notice, picture),
+# then LOAD, as it says, for part 3's position
+
+
+
+load
+west
+west
+west
+west
+west
+# key press: picture
+
+west
+west
+west
+south
+# key press: picture
+
+west
+west
+climb into chest
+drop treasure

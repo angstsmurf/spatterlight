@@ -23,6 +23,46 @@ static int probing = 0;
 static int probe_letters = 0;
 int probe_glyph_run = 0;
 static int probe_last_glyph = 0;
+int probe_set_in = 0;		/* its rows are set in (rows_set_in) */
+static int probe_rows = 0;	/* rows of text */
+static int probe_set_rows = 0;	/* those set in from both sides */
+static int probe_chars = 0;	/* the columns from each row's first character to its last */
+static int probe_row_lead = 0;	/* the row's spaces before its text */
+static int probe_row_end = 0;	/* the column after its last character */
+
+/* Whether a text of `text` rows, `set` of them set in from both sides (two
+ * spaces or more before the text, which ends two columns or more before the
+ * edge), is laid out as a page: two such rows or more, half the rows at
+ * least, and the rows short, two thirds of the screen's columns on average
+ * (`chars` in all). A paragraph centred row by row has long rows, and reads
+ * better as running text (The Hollow's instructions). */
+int rows_set_in(int text, int set, int chars)
+{
+    return set >= 2 && set * 2 >= text && chars * 3 <= text * SCREEN_COLS * 2;
+}
+
+/* A character at column `col` of the text probed, a line feed, or one that
+ * takes a column: the rows are counted for rows_set_in(). */
+static void probe_row(char ch, int col)
+{
+    if (ch != '\n' && ch != ' ')
+    {
+	if (!probe_row_end)
+	    probe_row_lead = col;
+	probe_row_end = col + 1;
+    }
+    if (ch == '\n' || col == SCREEN_COLS - 1)
+    {
+	if (probe_row_end)
+	{
+	    probe_rows++;
+	    probe_chars += probe_row_end - probe_row_lead;
+	    if (probe_row_lead >= 2 && probe_row_end <= SCREEN_COLS - 2)
+		probe_set_rows++;
+	}
+	probe_row_end = probe_row_lead = 0;
+    }
+}
 
 /* Run `print` on `n` printing nothing, with the output state as it was
  * afterwards, to see what it would print. */
@@ -36,7 +76,11 @@ void probe(void (*print)(uchar), uchar n)
     probe_letters = 0;
     probe_glyph_run = 0;
     probe_last_glyph = 0;
+    probe_rows = probe_set_rows = probe_chars = 0;
+    probe_row_end = probe_row_lead = 0;
     print(n);
+    probe_row('\n', xpos);	/* its last row */
+    probe_set_in = rows_set_in(probe_rows, probe_set_rows, probe_chars);
     probing = 0;
     xpos = x;
     op_space = space;
@@ -763,17 +807,17 @@ void opch32(char ch)
 
     if (probing)
     {
+	/* the columns are counted, to know where the rows end */
 	if (learning)
-	{
-	    /* the columns are counted, to know where the rows end */
 	    learn_ch(ch);
-	    if (ch == '\n')
-		xpos = 0;
-	    else if (ch == 8)
-		xpos -= xpos > 0;
-	    else
-		xpos = (xpos + 1) % SCREEN_COLS;
-	}
+	if (ch != 8)
+	    probe_row(ch, xpos);
+	if (ch == '\n')
+	    xpos = 0;
+	else if (ch == 8)
+	    xpos -= xpos > 0;
+	else
+	    xpos = (xpos + 1) % SCREEN_COLS;
 	if ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')
 	    || (uchar)ch >= 0xC0)
 	    probe_letters = 1;
@@ -936,6 +980,19 @@ void opch32(char ch)
     op_linefeed = linefeed;
 }
 
+/* The rest of the row, as padding. To probe(), graphics on either side of
+ * it still come one after the other: the rows of a frame, each ended so
+ * (Sub Sunk's last message on the CPC). */
+void op_pad_row(void)
+{
+    int last = probe_last_glyph;
+
+    while (xpos)
+	opch32(' ');
+    if (probing)
+	probe_last_glyph = last;
+}
+
 /* Output a graphics character: one of the Spectrum ROM's block graphics
  * (128-143), a user-defined graphic (144-164), or one of the C64's, drawn
  * inline as a picture of its 8x8 glyph where pictures can go, else as a
@@ -958,8 +1015,8 @@ void opgfx(uchar ch)
 		probe_glyph_run = 1;
 	    probe_last_glyph = 1;
 	}
-	if (learning)
-	    xpos = (xpos + 1) % SCREEN_COLS;
+	probe_row('#', xpos);
+	xpos = (xpos + 1) % SCREEN_COLS;
 	return;
     }
     if (edge_holding)

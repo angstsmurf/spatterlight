@@ -1,0 +1,76 @@
+# The Colour of Magic (Delta 4 / Piranha), part 3
+# From CASA solution 126, "The Colour of Magic" typed by Vaxalon (1994):
+# games/solutions/casa/92_Colour_of_Magic_The/Solution_126_Colour_of_Magic.txt
+# The solution is prose; the route was worked out from the game's tables.
+# Starts by loading the position part 2 saved, ends by saving for part 4.
+# key presses: loading screen, title (the position is then loaded)
+ 
+# wait for the dragons, then twice Hubward into the trees before they strike
+wait
+wait
+wait
+wait
+hubward
+hubward
+pull kring
+rimward
+kill ksdra
+climb dragon
+# key press
+ 
+wait
+wait
+wait
+wait
+# key press: the Wyrmberg
+ 
+wait
+get boots
+wear boots
+# strength (flag 18) must be 10 to hang from the roof: meat 5, biscuits 4, water 1
+eat biscuits
+drink water
+hubward
+# key presses: the ladder, then three during Lio!rt's challenge
+ 
+ 
+ 
+ 
+kill lio!rt
+kill lio!rt
+remove boots
+# key press
+ 
+down
+hubward
+unbolt door
+open door
+in
+out
+close door
+bolt door
+hubward
+# the guards arrive two turns later: imagine the door at once
+imagine door
+in
+# key press
+ 
+hubward
+hubward
+up
+up
+rimward
+down
+# wait for Twoflower to catch up; he imagines Ninereeds
+wait
+climb dragon
+# key press
+ 
+wait
+wait
+# key press: they fall into the sea
+ 
+# wait for the Luggage
+wait
+# key press; the position is then saved for part 4
+ 

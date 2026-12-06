@@ -229,6 +229,8 @@ daj kasetar
 ven
 sz
 z
+# CAKAJ twice: the keyboard appears on the second (fixed RNG)
+cakaj
 cakaj
 vzemi hr
 v
@@ -284,12 +286,12 @@ j
 vzemi oklep
 gor
 j
-# The list has OBLECI CAROBNI OKLEP here, but the armour taken at the lake
-# stays a plain "oklep" in this Spectrum release, so CAROBNI is not known
-# ("Kje naj pa dobim ?"). Wearing the plain armour is accepted, but in the
-# duel room Predjama's treasure still kills you: "Pohlep brez oklepa je hudo
-# zalostna stvar" (55 points).
-obleci oklep
+# The plain armour becomes the magic one on the witches' mountain top (GOR
+# from the lake) when the turbo vacuum cleaner is carried too; the vacuum is
+# swapped for the HR keyboard, which appears at the SPARK factory on a CAKAJ
+# with a 1 in 5 chance (each appearance also scores 5, and the win needs
+# exactly 85 at home, so CAKAJ is typed just twice: one appearance).
+obleci carobni oklep
 z
 sv
 z
@@ -298,3 +300,109 @@ jz
 j
 gor
 sv
+zakoplji zaklad
+dol
+jz
+z
+s
+sv
+sz
+v
+jv
+jv
+sz
+s
+sv
+dol
+daj mec
+s
+sedi
+daj carobni oklep
+vzemi lopato
+jz
+j
+jz
+jz
+z
+jz
+s
+v
+j
+v
+odkoplji zaklad
+vzemi zaklad
+z
+s
+z
+z
+sv
+v
+sv
+v
+v
+v
+s
+s
+v
+dol
+prodaj zaklad
+s
+ceke tv
+j
+z
+z
+z
+j
+j
+vzemi baterijo
+vzemi sod
+vzemi potni list
+jz
+gor
+daj tv
+ven
+sz
+sz
+s
+s
+s
+s
+s
+v
+s
+sz
+s
+menjaj dinar
+sv
+s
+sv
+kupi spectrum
+skrij spectrum
+jz
+j
+z
+z
+sedi
+z
+j
+v
+j
+j
+v
+sedi
+jz
+vzemi spectruma
+v
+jv
+jv
+daj sod
+vzemi knjigo
+sz
+sz
+s
+sz
+z
+daj knjigo
+v
+jv
+gor

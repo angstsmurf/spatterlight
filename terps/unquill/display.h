@@ -81,6 +81,8 @@ extern int op_space;		/* opch32() last printed a space */
 extern int op_linefeed;		/* the line feeds it last printed in a row */
 extern int op_keep_space;	/* print a leading space: the text goes on a row */
 extern int probe_glyph_run;	/* probe(): two graphics characters in a row */
+extern int probe_set_in;	/* probe(): the text is laid out as a page */
+int rows_set_in(int text, int set, int chars);
 
 /* Run `print` on `n` printing nothing, to see what it would print. */
 void probe(void (*print)(uchar), uchar n);
@@ -100,7 +102,7 @@ extern ushort zx_chars;		/* CHARS, as the game has set it */
 /* The symbols a font may make into graphics, and the graphics codes they
  * are printed as, from FONT_GLYPH on. */
 #define FONT_GLYPH 165
-#define FONT_SYMBOL_COUNT 9
+#define FONT_SYMBOL_COUNT 18
 extern const char font_symbols[FONT_SYMBOL_COUNT + 1];
 
 void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */

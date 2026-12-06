@@ -2,12 +2,9 @@
 # From CASA 4838, Solution 8331 (John Olsen), walk-through followed in order.
 # Departures: carrying the caretaker's body from the dock to the crematory
 # needs five S (the solution says four S and E).
-# The game cannot be won in this release: crossing the south end of the
-# cemetery with the locket always has it stolen (process: AT 16 CARRIED 38
-# LT 18 255 -> DESTROY 38, LET 21 2), and EXAMINE BED in the shack only gives
-# it back when flag 21 is 3 (LOOK BED AT 37 EQ 21 3 -> CREATE 38), which
-# nothing in the database ever sets. The script plays on to DRIVE, which ends
-# with the jail ending.
+# Crossing the south end of the cemetery with the locket has it stolen,
+# and EXAMINE BED in the shack only gives it back when flag 21 is 3, which
+# the theft in this release sets to 2: UnQuill repairs it (gamefix.c).
 n
 w
 read plaque
@@ -494,7 +491,6 @@ tie rope
 w
 n
 n
-# EXAMINE BED finds nothing here (flag 21 is 2, needs 3); GET LOCKET fails
 examine bed
 get locket
 s

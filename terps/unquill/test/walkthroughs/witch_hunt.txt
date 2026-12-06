@@ -1,29 +1,22 @@
 # Witch Hunt (Jack Lockerby), Spectrum "Quilled Version" (River)
-# Solution: CASA 1471, Witch Hunt, Terri Sheehan (Zenobi reissue)
-# This release differs a lot from the solution's: the cellar steps lead to
-# sewers, LIFT MANHOLE (not OPEN) leads to a garden maze where the boots are
-# (north, se); the house rooms are entered with IN/OUT; no knife in the
-# chandelier (keys instead), the sack is a rucksack under the bed (WEAR it),
-# no sunglasses by the bush, no dial in the chimney (only the battery), the
-# hammer is among the barn's rusty tools, the horseshoe falls when you
-# EXAMINE DOOR.
-# HELP lists 15 questions and waits for a key; then type the number as a
-# command, and the answer is printed backwards: 1 TURN BOTTLE IN WINE RACK,
-# 2 (torch) MOVE WELSH DRESSER AND DO A LITTLE DIGGING, 3 (rope) PULL ROPE
-# BEFORE YOU UNTIE IT, 4 (drawer) FIND A KNIFE, 5 (padlock) YOU NEED THE
-# RIGHT KEY, 6 (potion) WEAR KID GLOVES, 7 (coin) WEAR SPECS EXAM POOL,
-# 8 (lagoon) MAKE FIRE WAIT TWICE ON BEACH, 9 (monster) HE IS AMENABLE
-# TOWARDS WITCHES, 10 (hat) MOVE WELSH DRESSER TWICE, 11 (battery) SWEEP
-# CHIMNEY WITH BESOM, 12 (horse) FIT HORSESHOE, 13 (nails) WAVE BAR DOWN
-# WELL, 14 (horseshoe) EXAM BARN DOOR. DIG says "You've no tool." with the
-# hammer: a spade is still to be found.
-# Stops after dropping the rope into the dry well: the spade/torch part was
-# not worked out (the dresser passage closes after MOVE DRESSER twice).
+# No published solution fits this release (CASA 1471, Terri Sheehan, is for
+# the Zenobi reissue, which differs a lot); the route is rebuilt from the
+# game's own database and its HELP answers (printed backwards).
+# The first line goes to the loading screen, the next two to the intro pages.
+# TURN BOTTLE before taking it: the rack swings aside, and the recess behind
+# it leads to the bottom of the dry well, where the brick, pellet and the
+# untied rope land. PUSH RACK afterwards frees the bottle.
+# First MOVE DRESSER, then IN at once (the tunnels: spade under the rags,
+# gloves at the dark dead end, DIG three times for the torch, out by the
+# cliff door); the second MOVE DRESSER gives the hat.
+# The dial (drawer, forced with the knife) must be found before SIT.
+# Things are dropped as soon as they are used up: the rucksack only raises
+# the carrying limit so far.
+# A blank line is a key press.
  
  
  
 examine bottle
-take bottle
 turn bottle
 examine ring
 pull ring
@@ -46,87 +39,61 @@ east
 north
 east
 up
-remove shoes
 wear boots
-drop shoes
 up
 push button
 search chandelier
 push button
-south
-in
-sit
-examine safe
-examine mirror
-out
-north
-west
-in
-examine dresser
-move dresser
- 
-take rope
-north
-examine chimney
-south
-out
-east
-north
-in
-examine dishes
-examine cauldron
-out
-south
+unlock door
+drop keys
 up
 north
 in
 look under bed
 take rucksack
 take match
-examine rucksack
 wear rucksack
 out
 south
 down
-unlock door
 west
 in
+take rope
+examine dresser
 move dresser
  
-move dresser
-take hat
-out
-east
-east
-east
-south
-east
-examine bush
-take broom
-examine broom
-west
-north
-west
-west
-west
 in
+ 
+west
 north
-sweep chimney
-take battery
-examine hearth
+down
+examine rags
+take spade
+up
 south
-out
-east
+west
 south
-in
-out
-north
-east
-east
-east
-south
+se
 sw
+take gloves
+ne
+nw
+north
+east
+up
+east
+se
+east
+dig
+dig
+dig
+take torch
+drop spade
 west
+nw
+west
+nw
+north
 north
 in
 examine tools
@@ -139,4 +106,231 @@ down
 remove brick
 up
 untie rope
-score
+se
+east
+south
+drop hammer
+drop shoe
+north
+ne
+north
+west
+nw
+north
+west
+nw
+take knife
+se
+east
+south
+se
+south
+east
+examine bush
+take broom
+search bush
+take specs
+wear specs
+west
+examine pool
+take coin
+remove specs
+drop specs
+north
+west
+west
+up
+north
+in
+open drawer
+examine drawer
+drop knife
+out
+south
+down
+south
+in
+examine mirror
+sit
+fit dial
+turn dial
+examine safe
+out
+north
+west
+in
+move dresser
+ 
+take hat
+north
+sweep chimney
+take battery
+fit battery
+switch torch
+south
+out
+east
+north
+in
+examine dishes
+take spoon
+out
+south
+down
+in
+down
+north
+take pellet
+take rope
+south
+up
+out
+push rack
+ 
+take bottle
+up
+east
+east
+nw
+north
+west
+nw
+unlock padlock
+drop key
+in
+feel beam
+down
+examine clothes
+take cloak
+wear gloves
+take potion
+up
+out
+se
+east
+south
+se
+west
+west
+north
+in
+tip potion
+add pellet
+stir rapidly
+ 
+ 
+take wand
+remove gloves
+drop gloves
+out
+south
+wear cloak
+wear hat
+down
+down
+west
+south
+east
+ne
+south
+east
+ 
+examine bones
+take book
+west
+north
+sw
+west
+north
+east
+up
+up
+east
+east
+east
+north
+north
+nw
+nw
+north
+give bottle
+give coin
+north
+in
+wave wand
+ 
+north
+up
+up
+up
+in
+take bar
+take axe
+out
+down
+down
+down
+south
+out
+south
+se
+tie rope
+down
+wave bar
+up
+take nails
+nw
+south
+se
+se
+south
+south
+west
+sw
+in
+cut wood
+take wood
+out
+ne
+east
+south
+sw
+south
+take hammer
+take shoe
+fit shoe
+drop hammer
+down
+down
+drop wood
+strike match
+light wood
+ 
+wait
+ 
+wait
+ 
+take skin
+wear skin
+east
+south
+east
+south
+ne
+nw
+down
+west
+in
+up
+up
+up
+out
+north
+wave wand
+ 
+in
+throw book
+ 
+ride broom
+ 
+north

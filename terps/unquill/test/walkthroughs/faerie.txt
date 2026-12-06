@@ -1,7 +1,9 @@
 # Faerie (8th Day Software)
 # From CASA 855, Solution_9501_Faerie.txt, walkthrough by Dorothy Millard (C64 version)
 # The game knows the diagonal directions only as NE, NW, SE, SW.
-# five harmless turns so the random Sandman does not strike before the ring is worn
+# Changed from the solution: the Snowman's talisman is left in the boat at the lakeside bank (the hand holds four things),
+# the ring is worn above ground against the random Sandman, the knife is thrown whenever the Ogre appears.
+# Empty lines are key presses (MORE..).
 look
 look
 look
@@ -11,11 +13,9 @@ inventory
 get aspen
 examine aspen
 wave aspen
-# key press (MORE..)
 
 east
 open gate
-# key press (MORE..)
 
 south
 south
@@ -26,12 +26,10 @@ north
 north
 north
 open gate
-# key press (MORE..)
 
 east
 read sign
 good morning
-# key press (MORE..)
 
 get scabbard
 examine scabbard
@@ -61,7 +59,6 @@ get rope
 west
 north
 open gate
-# key press (MORE..)
 
 up
 east
@@ -96,10 +93,8 @@ south
 south
 down
 whistle tune
-# key press (MORE..)
 
 in
-# key press (MORE..)
 
 up
 up
@@ -107,7 +102,6 @@ north
 get nuff
 south
 whistle tune
-# key press (MORE..)
 
 west
 north
@@ -122,7 +116,6 @@ se
 east
 up
 open gate
-# key press (MORE..)
 
 south
 east
@@ -132,21 +125,17 @@ drop keys
 north
 west
 open gate
-# key press (MORE..)
 
 east
 good morning
-# key press (MORE..)
 
 east
 east
 open windmill
-# key press (MORE..)
 
 get oars
 up
 cast yieice
-# key press (MORE..)
 
 get harp
 examine harp
@@ -178,13 +167,11 @@ west
 north
 west
 open gate
-# key press (MORE..)
 
 up
 down
 west
 open window
-# key press (MORE..)
 
 get shoes
 examine shoes
@@ -193,7 +180,6 @@ out
 east
 up
 open gate
-# key press (MORE..)
 
 south
 west
@@ -209,7 +195,6 @@ get changeling
 drop changeling
 get changeling
 drop changeling
-# key press (MORE..)
 
 get pearl
 examine pearl
@@ -230,7 +215,6 @@ get oars
 north
 west
 open gate
-# key press (MORE..)
 
 up
 down
@@ -270,10 +254,8 @@ drop portrait
 drop wych-hazel
 east
 examine picture
-# key press (MORE..)
 
 open door
-# key press (MORE..)
 
 down
 get box
@@ -306,7 +288,6 @@ down
 wave beech
 up
 open gate
-# key press (MORE..)
 
 south
 east
@@ -338,18 +319,15 @@ down
 sw
 drop knife
 jump
-# key press (MORE..)
 
 get coal
 get ornament
 examine ornament
 jump
-# key press (MORE..)
 
 drop leaf
 get knife
 ne
-# the Ogre: throw the knife at it
 throw knife
 get knife
 up
@@ -373,12 +351,10 @@ down
 sw
 get leaf
 jump
-# key press (MORE..)
 
 south
 west
 west
-# key press (MORE..)
 
 pull left
 pull right
@@ -388,18 +364,14 @@ pull left
 pull right
 pull left
 pull right
-# key press (MORE..)
 
 get pebble
 east
-# the Ogre: throw the knife at it
 throw knife
 get knife
 south
 jump
-# key press (MORE..)
 
-# the Ogre: throw the knife at it
 throw knife
 get knife
 north
@@ -410,7 +382,6 @@ drop knife
 south
 south
 jump
-# key press (MORE..)
 
 east
 off lamp
@@ -437,7 +408,6 @@ west
 get portrait
 get wych-hazel
 down
-# solution says D, W, W: the pier is two steps down
 down
 west
 drop goblet
@@ -472,7 +442,6 @@ get horn
 east
 up
 open gate
-# key press (MORE..)
 
 south
 east
@@ -488,7 +457,6 @@ west
 west
 north
 open gate
-# key press (MORE..)
 
 up
 down
@@ -509,7 +477,6 @@ north
 east
 get oars
 wave wych-hazel
-# key press (MORE..)
 
 west
 give coal
@@ -520,6 +487,7 @@ in
 south
 south
 drop oars
+drop talisman
 say bbpb
 look
 get banana
@@ -546,13 +514,10 @@ north
 get linden
 north
 north
-# departure: use the knife left in the gallery to drive off the Ogre
-drop linden
 get knife
 throw knife
 get knife
 drop knife
-get linden
 up
 up
 nw
@@ -575,7 +540,6 @@ down
 south
 south
 jump
-# key press (MORE..)
 
 east
 get titanias
@@ -583,16 +547,476 @@ west
 south
 west
 se
-# key press (MORE..)
 
 in
 get phial
 out
 furl oberon
-# key press (MORE..)
 
 drop titanias
 get slipper
 east
-# STOP: next the solution takes the phial and the ruby, but the inventory is full here
-score
+drop linden
+drop slipper
+get knife
+ne
+push wall
+
+get ruby
+east
+north
+ne
+throw phial
+look
+get daisy
+sw
+south
+west
+push wall
+
+sw
+drop knife
+get linden
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop ruby
+drop daisy
+out
+west
+remove sweater
+drop sweater
+north
+west
+open gate
+
+up
+down
+west
+nw
+south
+se
+south
+ne
+south
+south
+down
+east
+ne
+north
+east
+in
+get oars
+north
+north
+out
+drop oars
+get diamond
+get goblet
+wave linden
+
+drop diamond
+drop goblet
+out
+west
+get sweater
+wear sweater
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+
+east
+off lamp
+north
+north
+north
+east
+east
+east
+get cedar
+north
+north
+say xcay
+get medallion
+wave cedar
+
+touch pixie
+inventory
+west
+up
+get box
+down
+down
+down
+down
+down
+in
+south
+sw
+west
+west
+south
+south
+south
+west
+light lamp
+north
+north
+north
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop punch
+drop medallion
+out
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+
+east
+off lamp
+north
+north
+north
+east
+east
+east
+sw
+get coin
+ne
+west
+west
+west
+south
+south
+south
+west
+light lamp
+north
+north
+north
+get knife
+throw knife
+get slipper
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop coin
+drop slipper
+out
+west
+remove sweater
+drop sweater
+get beech
+north
+west
+open gate
+
+up
+down
+west
+nw
+south
+se
+south
+ne
+east
+up
+up
+drop box
+up
+get chrysanthenum
+get rook
+wave beech
+up
+open gate
+
+south
+east
+east
+east
+in
+drop chrysanthenum
+out
+west
+drop beech
+get sweater
+wear sweater
+get ring
+wear ring
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+
+east
+off lamp
+north
+north
+east
+south
+drop rook
+inventory
+ne
+se
+check mate
+
+inventory
+get figurine
+north
+north
+west
+west
+west
+south
+south
+south
+west
+light lamp
+north
+north
+north
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop figurine
+drop ingot
+out
+west
+remove sweater
+drop sweater
+north
+west
+open gate
+
+up
+down
+ne
+get fairy
+south
+west
+south
+east
+good morning
+
+down
+get purse
+up
+west
+west
+open gate
+
+south
+east
+east
+east
+in
+drop fairy
+drop purse
+out
+west
+get sweater
+wear sweater
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+get knife
+throw knife
+get knife
+east
+east
+east
+north
+get clock
+west
+say cruthan
+west
+west
+west
+drop clock
+remove ring
+drop ring
+se
+south
+hurl amock
+look
+get staff
+get statue
+north
+nw
+drop knife
+get ring
+wear ring
+get knife
+throw knife
+get clock
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop clock
+drop statue
+out
+sw
+south
+in
+ne
+light lamp
+down
+down
+get leaf
+sw
+jump
+
+south
+west
+remove heel
+wear heel
+west
+look
+wave staff
+look
+get urn
+drop staff
+get aspen
+east
+east
+north
+jump
+
+ne
+up
+up
+nw
+off lamp
+out
+north
+ne
+in
+drop urn
+out
+west
+drop leaf
+north
+west
+give aspen
+look
+get doll
+get cornflake
+get orb
+south
+east
+east
+east
+in
+drop doll
+drop cornflake
+drop orb
+out
+west
+get beech
+east
+sw
+south
+in
+ne
+light lamp
+down
+down
+south
+south
+jump
+
+east
+off lamp
+north
+north
+north
+east
+east
+east
+north
+north
+out
+up
+out
+out
+west
+down
+down
+west
+get oars
+in
+south
+south
+look
+get talisman
+north
+look
+out
+west
+drop oars
+remove sweater
+drop sweater
+get mirror
+wave beech
+up
+open gate
+
+south
+east
+east
+east
+in
+drop mirror

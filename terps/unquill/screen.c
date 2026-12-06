@@ -227,6 +227,48 @@ static int row_coloured(const screen_row *row, uchar plain)
     return coloured && letters * 2 <= graphics;
 }
 
+/* Whether a row is nothing but spaces, in whatever paper. */
+static int row_blank(const screen_row *row)
+{
+    int i;
+
+    for (i = 0; i < row->n; i++)
+	if (row->cells[i] != ' ')
+	    return 0;
+    return 1;
+}
+
+/* The paper a cell shows: with inverse, or reversed on the C64, its ink. */
+static int cell_paper(uchar attr)
+{
+    if (arch == ARCH_C64)
+	return attr >> 7 ? attr & 0x0F : c64_paper();
+    return (attr >> 7 & 1 ? attr : attr >> 3) & 7;
+}
+
+/* Whether the rows are a page the game colours from edge to edge, such as
+ * Twelve Days' title on green: every cell is in one paper of the game's
+ * own, and three rows or more have text. Its rows of spaces are blank rows
+ * of the page. Otherwise they are a picture: the red bars of Africa
+ * Gardens' sign, above and below its words. */
+static int rows_page(const screen_row *rows, int nrows, uchar plain)
+{
+    int r, i, text = 0, paper = -1;
+
+    for (r = 0; r < nrows; r++)
+    {
+	for (i = 0; i < rows[r].n; i++)
+	{
+	    if (!cell_coloured(rows[r].attrs[i], plain)
+		|| (paper >= 0 && cell_paper(rows[r].attrs[i]) != paper))
+		return 0;
+	    paper = cell_paper(rows[r].attrs[i]);
+	}
+	text += !row_blank(&rows[r]);
+    }
+    return text >= 3;
+}
+
 static int row_has_coloured_graphic(const screen_row *row, uchar plain)
 {
     int i;
@@ -398,23 +440,6 @@ static int screen_layout(screen_row **rowsp, uchar plain)
     return nrows;
 }
 
-/* Whether the description is laid out with spaces as a screen of its own:
- * two rows or more of text with columns blank on both sides of it, centred
- * or set in. Blizzard Pass on the C64 pads every line of its title page out
- * to the 40 columns, centring most of them. */
-static int screen_laid_out(void)
-{
-    screen_row *rows = NULL;
-    int nrows = screen_layout(&rows, plain_attr()), r, set = 0;
-
-    for (r = 0; r < nrows; r++)
-	if (rows[r].n > 0 && rows[r].n <= SCREEN_COLS - 2
-	    && rows[r].cells[0] == ' ' && rows[r].cells[1] == ' ')
-	    set++;
-    free(rows);
-    return set >= 2;
-}
-
 /* A row's length without its trailing spaces, coloured or not. */
 static int row_text_len(const screen_row *row)
 {
@@ -423,6 +448,42 @@ static int row_text_len(const screen_row *row)
     while (n > 0 && row->cells[n - 1] == ' ')
 	n--;
     return n;
+}
+
+/* Whether the text captured is laid out with spaces as a screen of its own:
+ * rows of text with columns blank on both sides of them, centred or set in.
+ * Blizzard Pass on the C64 pads every line of its title page out to the 40
+ * columns, centring most of them. Two such rows are enough in a description
+ * (`loose`), where spaces in a paper of the game's own count as text. A
+ * message has to pass rows_set_in(), and there such spaces still end a row
+ * blank: Twelve Days' title page is a message on green, every row padded
+ * out to the edge. */
+static int screen_laid_out(int loose)
+{
+    screen_row *rows = NULL;
+    int nrows = screen_layout(&rows, plain_attr()), r;
+    int text = 0, set = 0, set_plain = 0, chars = 0;
+
+    for (r = 0; r < nrows; r++)
+    {
+	int n = row_text_len(&rows[r]), lead = 0;
+
+	if (rows[r].n > 0 && rows[r].n <= SCREEN_COLS - 2
+	    && rows[r].cells[0] == ' ' && rows[r].cells[1] == ' ')
+	    set_plain++;
+	if (!n)
+	    continue;
+	while (rows[r].cells[lead] == ' ')
+	    lead++;
+	text++;
+	chars += n - lead;
+	if (lead < 2)
+	    continue;
+	if (n <= SCREEN_COLS - 2)
+	    set++;
+    }
+    free(rows);
+    return loose ? set_plain >= 2 : rows_set_in(text, set, chars);
 }
 
 /* Whether a row is text: not set in, its graphics, if any, uncoloured and
@@ -679,13 +740,31 @@ static void status_print_screen(void)
     uchar plain = plain_attr();
     int nrows = screen_layout(&rows, plain), r, blanks = 0, printed = 0;
     int prose = screen_prose_start(rows, nrows, plain), bw, bh, next;
+    int page = !cap.glyphs && rows_page(rows, nrows, plain);
+    int head, text = 0;
 
+    /* Rows of text that start the screen run on as text too, before its
+     * first picture or row set in: Twelve Days' courtyard, above a row of
+     * hearts drawn with its font. */
+    for (head = 0; head < prose && (rows[head].n == 0 || row_prose(&rows[head], plain))
+	 && !rows_dropcap(rows, nrows, head); head++)
+	text += rows[head].n != 0;
+    while (head > 0 && rows[head - 1].n == 0)
+	head--;
+    if (text && head < prose)
+    {
+	screen_print_prose(rows, 0, head, 0, 0);
+	out_char('\n');
+	printed = 1;
+    }
+    else
+	head = 0;
     glk_set_style(style_Preformatted);
-    for (r = 0; r < prose; r++)
+    for (r = head; r < prose; r++)
     {
 	int cap = -1;
 
-	if (rows[r].n == 0)
+	if (rows[r].n == 0 || (page && row_blank(&rows[r])))
 	{
 	    blanks = printed;
 	    continue;
@@ -779,7 +858,7 @@ void status_end(void)
     if (!mainwin)
 	return;
     glk_set_window(mainwin);
-    if (cap.glyphs || screen_laid_out())
+    if (cap.glyphs || screen_laid_out(1))
     {
 	raw_log_mark("screen");
 	if (arch == ARCH_CPC)
@@ -854,7 +933,9 @@ static void print_message(uchar n)
  * graphics on yellow, each row ended by the 32 columns, which as running
  * text ran into one another, and De Vises Sten's prompts start with a letter
  * in a frame of graphics three rows tall. A graphic on its own among
- * letters stays in the running text. */
+ * letters stays in the running text. So is a message laid out with spaces,
+ * as a description is (screen_laid_out): Twelve Days' title page is a
+ * message of centred rows, with blank rows between them. */
 static void laid_out(void (*print)(uchar), uchar n)
 {
     Capture saved;
@@ -867,7 +948,7 @@ static void laid_out(void (*print)(uchar), uchar n)
     }
     screen_flush();
     probe(print, n);
-    if (!probe_glyph_run)
+    if (!probe_glyph_run && !probe_set_in)
     {
 	print(n);
 	return;
@@ -885,7 +966,7 @@ static void laid_out(void (*print)(uchar), uchar n)
     op_flush();
     cap.on = 0;
 
-    screen = cap.glyphs;
+    screen = cap.glyphs || screen_laid_out(0);
     if (screen)
 	raw_log_mark("screen");
     if (screen && saved_xpos)

@@ -82,6 +82,22 @@ static int act_opcode(uchar code)
     return code < ACT_COUNT ? code : ACT_COUNT;
 }
 
+/* The name of the action a database byte stands for, or NULL (dump.c). */
+const char *act_name(uchar code)
+{
+    static const char *const names[ACT_COUNT] = {
+	"INVEN", "DESC", "QUIT", "END", "DONE", "OK", "ANYKEY",
+	"SAVE", "LOAD", "TURNS", "SCORE", "CLS", "DROPALL",
+	"AUTOG", "AUTOD", "AUTOW", "AUTOR", "PAUSE", "PAPER",
+	"INK", "BORDER", "GOTO", "MESSAGE", "REMOVE", "GET",
+	"DROP", "WEAR", "DESTROY", "CREATE", "SWAP", "PLACE",
+	"SET", "CLEAR", "PLUS", "MINUS", "LET", "BEEP"
+    };
+    int act = act_opcode(code);
+
+    return act < ACT_COUNT ? names[act] : NULL;
+}
+
 /* How many operands a Spectrum database's action byte takes, as dbver
  * numbers the actions, or -1 if it is no action. */
 int act_operands(uchar code)

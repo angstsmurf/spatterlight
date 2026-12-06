@@ -1,6 +1,6 @@
 # Project-X: The Micro Man, CPC release (Global Software 1986)
-# The CPC game is reworked: the tin foil is not on the kitchen worksurface,
-# so this script stops at the fireguard, where the heat kills the professor.
+# The CPC game is reworked: the tin foil lies on the kitchen floor, not on the
+# worksurface, and the developer is mixed from the red, cyan, white and black inks.
 # From the CASA solution 930 (Compass Software credit; no author named)
 # key: loading screen
 
@@ -131,7 +131,6 @@ se
 east
 south
 up
-take foil
 take cozy
 south
 climb out
@@ -139,6 +138,8 @@ look
 take pepper
 examine roll
 down
+# CPC: the tin foil lies on the kitchen floor
+take foil
 ne
 west
 nw
@@ -176,12 +177,13 @@ drop manual
 in
 east
 ne
-take blue
+# CPC: the manual's issue number 0 26 3 10 names the inks black, white, red and cyan
 take red
-take magenta
-take green
+take cyan
+take white
+take black
 examine tray
-empty bottles
+tip bottles
 examine tray
 develop  paper
 take photo

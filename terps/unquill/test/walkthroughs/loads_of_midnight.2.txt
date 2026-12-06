@@ -1,0 +1,115 @@
+# Loads of Midnight, part 2 (ZX). Solution: CASA 327, Solution 449 (Vaxalon)
+# Key presses added where the game waits: the Sulkrin ambush, the trolls,
+# Corklay's tower, Elanothing's tower, Xylem's tower and the rope.
+# key press
+
+# password from part I
+last time
+# key press
+
+s
+sw
+in
+take letter
+examine letter
+u
+take heater
+d
+out
+s
+s
+s
+se
+se
+e
+n
+nw
+# key press
+
+e
+take coins
+w
+n
+n
+ne
+# key press
+
+# key press
+
+throw coins at trolls
+take batteries
+insert batteries in heater
+sw
+s
+e
+s
+examine heater
+press blue button
+in
+# key press
+
+# key press
+
+# key press
+
+# key press
+
+take spring
+wear spring
+out
+n
+w
+w
+w
+w
+se
+s
+# key press
+
+insert card
+# key press
+
+examine bed
+wear crown
+out
+n
+nw
+e
+e
+e
+e
+e
+n
+take rope
+s
+e
+s
+jump window
+# key press
+
+# key press
+
+# key press
+
+out
+# key press
+
+n
+se
+ne
+n
+throw rope
+# key press
+
+# wait until the dragon comes
+wait
+wait
+wait
+# key press
+
+# key press
+
+# key press
+
+# key press
+

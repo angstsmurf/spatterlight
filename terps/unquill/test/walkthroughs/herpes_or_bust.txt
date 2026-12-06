@@ -180,8 +180,10 @@ east
 feel floor
 lift panel
 attach sucker
-# Unwinnable from here in this release: PULL SUCKER needs flag 16, which
-# only RUB PENIS (cleared by every flag reset at the city gate) and paying
-# the club bouncer (cleared on the way out) set, and PUSH BUTTON needs the
-# object PULL SUCKER creates. The rest of the solution is PULL SUCKER,
-# PUSH BUTTON, NORTH.
+# PULL SUCKER needs flag 16, set by paying the bouncer; the release clears
+# it again on the way out of the club, which UnQuill repairs (gamefix.c)
+pull sucker
+push button
+# key press
+
+north

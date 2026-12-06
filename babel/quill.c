@@ -469,6 +469,18 @@ static int32 claim_story_file(void *storyvp, int32 extent)
 	 mgt_is_quill((const unsigned char *)zxmemory))
 	 return VALID_STORY_FILE_RV;
 
+     /* A TR-DOS disk whose BASIC boot reads and unpacks the game. */
+     if (extent >= 9 * 256 && (unsigned char)zxmemory[8 * 256 + 0xE7] == 0x10)
+     {
+	 unsigned char *img = calloc(0x10000, 1);
+	 int ok = img && trd_boot_image((const unsigned char *)zxmemory,
+					(size_t)extent, img) &&
+		  block_is_quill(img + 0x5C00, 0xA400) > 0;
+	 free(img);
+	 if (ok)
+	     return VALID_STORY_FILE_RV;
+     }
+
      /* A C64 .t64 tape or .d64 disk holds a crunched program; the Quill
       * database only appears once it is unpacked. */
      if (((extent >= 96 && !memcmp(zxmemory, "C64", 3)) ||

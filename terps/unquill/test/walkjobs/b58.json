@@ -1,0 +1,59 @@
+[
+ {
+  "slug": "treasure_island_c64",
+  "title": "Treasure Island (C64, Dean Hodgson?)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/TREASUR6_22518_01/TREASUR6.D64"
+  ],
+  "sols": [
+   "games/solutions/casa/5002_Treasure_Island/Solution_8767_Treasure_Island_Dean_Hodgson.txt"
+  ],
+  "id": 1019
+ },
+ {
+  "slug": "sweet_sixteen",
+  "title": "Sweet Sixteen (C64)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/SWEET16_07692_01/SWEET16.T64"
+  ],
+  "sols": [
+   "games/solutions/casa/8503_Sweet_Sixteen/Solution_20815_sweet_sixteen_solution.txt"
+  ],
+  "id": 1020
+ },
+ {
+  "slug": "king_kong_quest",
+  "title": "King-Kong Quest (C64)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/KINGKQUE_14871_01/KINGKQUE.D64"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1021
+ },
+ {
+  "slug": "the_formula",
+  "title": "The Formula (C64)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/FORMULAA_11575_01/FORMULAA.T64"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1024
+ },
+ {
+  "slug": "the_house",
+  "title": "The House (C64)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/HOUSE4_22874_01/HOUSE4.T64"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1025
+ }
+]

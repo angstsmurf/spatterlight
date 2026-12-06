@@ -36,7 +36,9 @@ typedef int (*cpc_found_fn)(void *ctx, const uint8_t *img);
 
 /* Called with a disk's file that is no AMSDOS binary file: `data` holds
  * the `n` bytes read, of a file of `size`, and `img` is a cleared 64K
- * image to use. Returns nonzero if the file holds a game. */
+ * image to use. Returns nonzero if the file holds a game. If `data` is
+ * NULL, `img` already holds the Spectrum memory several files of a +3 disk
+ * make (Zenobi's 128K build: see cpcfind.c), to be checked for a game. */
 typedef int (*cpc_other_fn)(void *ctx, uint8_t *img, const uint8_t *data,
 			    size_t n, size_t size);
 
@@ -56,5 +58,10 @@ int cpc_dsk_find(const uint8_t *raw, size_t len, cpc_found_fn found,
 /* Whether a .cdt tape or .dsk disk image holds a CPC Quill game that
  * UnQuill plays. */
 int cpc_file_has_quill(const uint8_t *file, size_t len);
+
+/* Build in `img` (64K) what a TR-DOS disk image's BASIC boot reads with
+ * the ROM and unpacks (CDINEUSU.TRD; see cpcfind.c). Returns 1 if it
+ * recognised the boot and its unpacker, else 0. */
+int trd_boot_image(const uint8_t *raw, size_t len, uint8_t *img);
 
 #endif

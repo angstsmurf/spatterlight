@@ -27,6 +27,7 @@
 ushort zx_chars = ZXCHARS_ROM;	/* CHARS, as the game has set it */
 static ushort zx_font7 = 0, zx_font8 = 0;	/* 0: no such code */
 static ushort zx_chars_start = ZXCHARS_ROM;	/* as the game starts */
+static ushort zx_font_var = 0;	/* where the runtime notes PAUSE 7 or 8 */
 
 
 /* Find the runtime's PAUSE 7 and 8 code and the font it starts in. */
@@ -35,7 +36,7 @@ void font_init(void)
     ushort a;
     int i;
 
-    zx_font7 = zx_font8 = 0;
+    zx_font7 = zx_font8 = zx_font_var = 0;
     zx_chars_start = zx_chars = zword(23606);
     if (arch != ARCH_SPECTRUM)
 	return;
@@ -49,6 +50,7 @@ void font_init(void)
 	{
 	    zx_font7 = zword(a + 1);
 	    zx_font8 = zword(a + 12);
+	    zx_font_var = zword(a + 8);
 	    break;
 	}
     if (!zx_font8)
@@ -94,6 +96,39 @@ void select_font(int n)
     glyph_font_changed();
 }
 
+/* The runtime notes the font in a byte of its own, 0 after PAUSE 7 and 255
+ * after PAUSE 8, and after a LOAD it chooses the font by it. In the later
+ * runtime that byte is the last but one of the 256 a position is saved as,
+ * past any object a game has, and the last is how many objects can be
+ * carried (PAUSE 11, 14 and 15 change it): The Devil's Hand saves 255 and 7
+ * there. Without them the original, given a position UnQuill saved, came
+ * back in the ROM's font, carrying nothing more. */
+#define FONT_STATE_AT 254	/* in the saved state; the capacity is next */
+
+static int font_in_state(void)
+{
+    return zx_font8 && zx_font_var == 0x5B00 + FONT_STATE_AT;
+}
+
+void font_pack_state(uchar *state)
+{
+    if (!font_in_state())
+	return;
+    state[FONT_STATE_AT] = zx_chars == zx_font8 ? 255 : 0;
+    state[FONT_STATE_AT + 1] = maxcar1;
+}
+
+/* A position UnQuill saved before it wrote the two has 0 for both: it
+ * leaves the font and the capacity as they are. */
+void font_unpack_state(const uchar *state)
+{
+    if (!font_in_state()
+	|| (!state[FONT_STATE_AT] && !state[FONT_STATE_AT + 1]))
+	return;
+    select_font(state[FONT_STATE_AT] == 255 ? 8 : 7);
+    maxcar1 = state[FONT_STATE_AT + 1];
+}
+
 /* The eight rows of a character in the game's font. */
 void font_rows(uchar ch, uchar rows[8])
 {
@@ -105,9 +140,59 @@ void font_rows(uchar ch, uchar rows[8])
 }
 
 /* The symbols a font may make into graphics, and the graphics codes they
- * are printed as, from FONT_GLYPH on: those the Spectrum's keyboard has only
- * in its extended mode, which text seldom wants and fonts redefine. */
-const char font_symbols[FONT_SYMBOL_COUNT + 1] = "[\\]^_{|}~";
+ * are printed as, from FONT_GLYPH on. The first FONT_EXTENDED are those the
+ * Spectrum's keyboard has only in its extended mode, which text seldom wants
+ * and fonts redefine. The rest are symbols text does use, so a font that
+ * merely restyles them is common: see font_joined(). */
+const char font_symbols[FONT_SYMBOL_COUNT + 1] = "[\\]^_{|}~#$&*+<=>@";
+#define FONT_EXTENDED 9
+
+/* Whether one of those other symbols is half of a picture: the font has
+ * another of them, also unlike the ROM's, that meets it across the cells'
+ * shared edge in three rows or more. Twelve Days draws a heart with # and $,
+ * its left and right halves. A symbol that only reaches an edge, a wide
+ * arrow, stays text. The rule is a guess from the shapes; font_known[] holds
+ * the glyphs it guesses wrong. */
+/* The glyphs font_joined() gets wrong, by its rule, with what they are on
+ * the game's screen: a picture (1) or the symbol restyled (0). They are
+ * told by the glyph itself, which every release of a game shares. */
+static const struct {
+    char ch;
+    uchar rows[8];
+    char picture;
+} font_known[] = {
+    /* Murder Hunt's wide asterisk, around "HIT A KEY TO CARRY ON": its arms
+     * reach the corners and so meet the frame its font has for > */
+    { '*', { 0x92, 0x54, 0x38, 0xFE, 0x38, 0x54, 0x92, 0x00 }, 0 },
+};
+
+static int font_joined(uchar ch, const uchar rows[8])
+{
+    const char *p;
+    uchar other[8];
+    int r, c, right, left;
+
+    for (c = 0; c < (int)(sizeof font_known / sizeof font_known[0]); c++)
+	if (font_known[c].ch == ch && !memcmp(font_known[c].rows, rows, 8))
+	    return font_known[c].picture;
+    for (p = font_symbols + FONT_EXTENDED; *p; p++)
+    {
+	if ((uchar)*p == ch)
+	    continue;
+	font_rows((uchar)*p, other);
+	if (!memcmp(other, zx_rom_font + (*p - 32) * 8, 8))
+	    continue;
+	for (r = right = left = 0; r < 8; r++)
+	{
+	    /* next to each other: ch, then *p; and *p, then ch */
+	    right += rows[r] & other[r] >> 7 & 1;
+	    left += rows[r] >> 7 & other[r] & 1;
+	}
+	if (right >= 3 || left >= 3)
+	    return 1;
+    }
+    return 0;
+}
 
 /* Whether the game's font draws `ch` as a graphic: one of those symbols, in
  * a font of the game's own, unlike the ROM's. The Big Sleaze draws the
@@ -124,8 +209,10 @@ int font_glyph(uchar ch)
 	|| !(p = strchr(font_symbols, ch)))
 	return 0;
     font_rows(ch, rows);
-    return memcmp(rows, zx_rom_font + (ch - 32) * 8, 8)
-	       ? FONT_GLYPH + (int)(p - font_symbols) : 0;
+    if (!memcmp(rows, zx_rom_font + (ch - 32) * 8, 8)
+	|| (p - font_symbols >= FONT_EXTENDED && !font_joined(ch, rows)))
+	return 0;
+    return FONT_GLYPH + (int)(p - font_symbols);
 }
 
 /* --- Accented letters ------------------------------------------------------ *

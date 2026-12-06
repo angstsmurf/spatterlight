@@ -1,0 +1,94 @@
+# The Colour of Magic (Delta 4 / Piranha), part 1
+# From CASA solution 126, "The Colour of Magic" typed by Vaxalon (1994):
+# games/solutions/casa/92_Colour_of_Magic_The/Solution_126_Colour_of_Magic.txt
+# The solution is prose; the route was checked against the game's tables.
+# The part ends by saving the position, which part 2 loads.
+# key presses: loading screen, title, movement note
+ 
+ 
+ 
+# "stand up" is not understood; STAND is
+stand
+wait
+translate
+yes
+# "talk to Broadman, ask him to show Twoflower to his room":
+# ASK BROADMAN prints nothing, SAY SHOW then works
+ask broadman
+say show
+widdershins
+get milk
+turnwise
+# Twoflower's room: behind the bar, up, widdershins
+rimward
+up
+widdershins
+turnwise
+down
+hubward
+# the fight
+wait
+wait
+up
+out
+rimward
+turnwise
+turnwise
+# the docks: say yes to Cripple Wa at once
+rimward
+yes
+hubward
+widdershins
+widdershins
+rimward
+rimward
+# "give the milk to the cat": GIVE is not possible, DROP works
+drop milk
+hubward
+widdershins
+yes
+turnwise
+rimward
+widdershins
+hubward
+# the whore pits first: Twoflower takes out the iconograph there, and
+# without it the lever at the Plaza does nothing
+hubward
+wait
+# Plaza of the Broken Moons ("press" is not a word; PUSH is)
+rimward
+push lever
+# turn round to face Stren, then wait for the Luggage's distraction
+turnwise
+wait
+wait
+hubward
+wait
+examine luggage
+get bottle
+get biscuits
+# the guard in the shadow of the Leaning Tower
+turnwise
+turnwise
+ask guard
+say where
+# back to the Broken Drum; wait a turn inside for the Luggage to arrive
+rimward
+widdershins
+hubward
+in
+down
+wait
+up
+# two key presses (the oil in the cellar)
+ 
+ 
+out
+# two key presses (Stren trips Rincewind)
+ 
+ 
+wait
+wait
+# two key presses; the position is then saved for part 2
+ 
+ 

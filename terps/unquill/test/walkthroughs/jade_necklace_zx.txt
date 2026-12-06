@@ -27,6 +27,11 @@ read letter
 
 drop letter
 south
+# the burly man drops his wallet here on the way south (random, fixed RNG): it holds the Yale key for the cottage
+get wallet
+examine wallet
+# drop the wallet
+drop wallet
 south
 east
 in
@@ -36,12 +41,6 @@ question captain
 out
 out
 west
-# the burly man dropped his wallet here: it holds the Yale key for the cottage
-get wallet
-examine wallet
-# drop the wallet
-or its owner comes back for wallet and key
-drop wallet
 north
 north
 north
@@ -71,13 +70,13 @@ start boat
 # key press: Press any key to continue
 
 # key press: Press any key to continue
-
 south
 south
 question man
 buy matches
 west
 west
+
 north
 west
 in
@@ -92,7 +91,6 @@ east
 north
 north
 # key press: Press any key to continue
-
 west
 west
 north
@@ -113,6 +111,7 @@ drop pocketbook
 examine photo
 drop photo
 examine hair
+
 get toupee
 examine toupee
 drop toupee
@@ -128,15 +127,15 @@ south
 east
 east
 # key press: Press any key to continue
-
 # key press: Press any key to continue
-
 south
+
 south
 east
 in
 shout
 give ticket
+
 examine goods
 # key press: Press any key to continue
 
@@ -178,13 +177,16 @@ force door
 in
 up
 north
+
 examine bed
 examine mattress
 examine bedspring
 get bedspring
 light match
 light mattress
+
 hit orderly
+
 drop bedspring
 search orderly
 out
@@ -217,9 +219,11 @@ turn right
 turn right
 turn left
 examine case
+
 up
 press record
 give draft
+
 examine key
 down
 out
@@ -260,6 +264,8 @@ east
 in
 in
 press play
+
+
 out
 examine sergeant
 need reference
@@ -289,6 +295,37 @@ south
 west
 examine boxes
 # mail box 2 is ours (UNLOCK BOX asks "What number?")
+# the credit card is posted 38 room descriptions after the reference is shown
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+r
 unlock 2
 # OPEN ENVELOPE says "You are overloaded": drop what is no longer needed
 drop ious
@@ -313,7 +350,6 @@ west
 south
 in
 # key press: Press any key to continue
-
 east
 north
 unlock 25
@@ -326,6 +362,7 @@ west
 south
 south
 west
+get ious
 south
 push button
 # key press: Press any key to continue

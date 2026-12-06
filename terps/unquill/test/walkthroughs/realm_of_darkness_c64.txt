@@ -1,12 +1,14 @@
 # Realm of Darkness, C64 release (Jack Lockerby, River Software)
 # Solutions: CASA 11084 (walkthrough, Richard Bos) and CASA 1220 (hints,
-# Terri Sheehan). Both describe the PAW release, which has a tea chest and a
-# thief; this Quill release has neither, so the route was rebuilt from the
-# hints and the game's own database. Five objects can be carried, twelve
-# while wearing the bracelet.
-# key press: "Press any key"
+# Terri Sheehan) describe other releases; this route was rebuilt from the
+# C64 database. Here the spade is under a bush, the knife is in the robes,
+# the axe is bought from a gypsy with a coin from beyond the boulder, and
+# the bottle drifts ashore 23 turns after LOOK SEA on the beach.
+# Eight objects can be carried (worn ones do not count); the bracelet does
+# not raise that, so the treasures go to the castle in two trips.
+# Empty lines are key presses ("Press any key").
 
-# the rabbit only takes the carrot before the skeleton has been examined
+look sea
 east
 north
 ne
@@ -14,144 +16,96 @@ east
 east
 search grass
 get bean
-get spade
-west
-west
-dig
-get carrot
-sw
-drop carrot
-# key press after the rabbit takes the carrot
-
-get staff
-south
-west
-south
-south
-south
-south
-in
-get net
-wear net
-ne
-examine skeleton
-untie strap
-get key
+se
 east
-up
 east
-in
-unlock chest
-examine chest
-get bracelet
-wear bracelet
-drop key
-search hut
-get waders
-wear waders
-out
-east
-get paper
-read paper
-drop paper
-ne
-east
-ne
-ne
-west
-west
+get necklace
+down
+down
+down
+down
 search reeds
 get ring
 wear ring
-up
-up
-up
-up
-get necklace
-# key press after the necklace breaks
-# (the pearl drops to the bottom of the waterfall)
+sw
+examine bush
 
+get spade
+eat bean
+ne
+get tusk
+east
+get shield
+out
+up
+up
 west
 west
 nw
 west
 west
+dig
+
+get carrot
 sw
+drop carrot
+
+get staff
 south
 west
+drop spade
+drop shield
 south
 south
-south
-dig
 get bottle
-north
+in
+get net
+wear net
+out
 north
 north
 east
 up
-get bees
+get bee
 down
 west
 north
-north
-release bees
-# key press after the bees chase the bear
+free bee
 
-drop bottle
-north
 north
 jump boulder
-get axe
+get coin
 jump boulder
-south
-south
 south
 south
 east
 south
+give coin
+
+i
 east
 cut roots
-drop axe
 sw
 south
-east
 up
-get knife
-north
-south
-south
-ne
-cut reed
-get reed
-get pearl
-up
-eat bean
-up
-get tusk
-east
-get shield
-out
-down
-down
-sw
-up
-west
-up
-insert tusk
+fit tusk
+
 in
 north
 nw
 kneel
 pray
 in
-get robes
-wear robes
+get robe
+search robe
+wear robe
 out
 se
-turn ring
+rub ring
 down
 get sunstone
 up
+
 ne
 north
 get box
@@ -162,24 +116,49 @@ out
 down
 north
 ne
+cut roots
 west
+drop axe
+drop bottle
+remove net
+drop net
+remove robe
+drop robe
+remove ring
+drop ring
 north
 west
-north
-north
-north
-north
-jump boulder
-west
+get spade
+get shield
+south
+south
 in
-down
+ne
+examine skeleton
+cut strap
+get key
+east
+up
+east
 in
-search leaves
-get hammer
+unlock chest
+drop key
+examine chest
+get bracelet
+wear bracelet
+search hut
+get boots
+wear boots
 out
-down
+east
+move tree
+
 west
-sw
+dig
+down
+east
+east
+east
 north
 dig
 get diamond
@@ -188,6 +167,10 @@ south
 ne
 east
 up
+in
+search leaves
+get hammer
+out
 up
 out
 east
@@ -196,14 +179,12 @@ up
 up
 up
 east
+drop shield
 search rubbish
 get opener
 west
 north
 ne
-drop pearl
-# key press after each treasure is sent home
-
 drop diamond
 
 sw
@@ -219,23 +200,21 @@ east
 in
 push palm
 in
-search plants
+ask percy
 get bone
 move boulder
-down
-# key press after the boulder rolls over the hole
 
+down
 east
-push bell
 shot gun
 in
 hit urn
-# key press after the urn breaks
-
 get orb
 out
 east
 east
+drop orb
+drop opener
 south
 up
 examine split
@@ -253,13 +232,12 @@ nw
 east
 east
 sift ashes
+remove gloves
+drop gloves
 get screwdriver
 unscrew screw
 examine box
-# key press after the elfstone is found
-
 drop screwdriver
-drop box
 up
 search straw
 get bar
@@ -271,17 +249,25 @@ south
 west
 down
 down
+west
+get pearl
+cut reed
+east
 east
 sw
 sw
 hit boulder
-get emerald
 drop hammer
+get emerald
 ne
 ne
 ne
 north
 north
+drop amethyst
+drop bar
+drop pearl
+drop emerald
 nw
 down
 down
@@ -299,26 +285,16 @@ down
 east
 up
 se
-ne
-open can
-# make room for the ruby and the opal
-drop opener
-drop shield
+drop reed
 drop can
-in
-get sword
-push altar
-# key press after the altar moves
-
-hit slab
-get ruby
-get opal
-drop sword
-out
-sw
+get amethyst
+get bar
+get pearl
+get emerald
 south
 west
 jump ravine
+
 west
 down
 ne
@@ -330,6 +306,39 @@ drop emerald
 
 drop sapphire
 
+drop pearl
+
+sw
+up
+east
+jump ravine
+
+east
+north
+get opener
+get can
+ne
+open can
+drop opener
+drop can
+in
+get sword
+push altar
+
+hit slab
+get ruby
+get opal
+drop sword
+out
+sw
+get orb
+south
+west
+jump ravine
+
+west
+down
+ne
 drop ruby
 
 drop opal
@@ -337,9 +346,14 @@ drop opal
 sw
 nw
 drop staff
+
 drop sunstone
+
 drop orb
+
 drop elfstone
+
 drop bracelet
+
 north
 pull cord

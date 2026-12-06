@@ -1,10 +1,10 @@
-# Operation Stallion, part 2 (no published solution; route derived by playing).
-# PARTIAL: runs out of time (CJ's device) on the west wing landing (room 58),
-# after the lift, carrying everything for the finale. Still to do: shoot guard,
-# e, lock door, w, n, n, e (office, bookcase), e, press button, s, shoot kwok,
-# get all, press button, place plastic, set detonator, n, s, crawl east, u.
-# The route is too slow for the clock; turns must be trimmed.
-# First 3 lines: key presses after the load; then the security code (both words).
+# Operation Stallion, part 2 (no published solution; route derived from the game's database).
+# The clock allows about 170 turns (17 hours, 6 minutes a turn) and resting under too
+# much weight costs an hour, so nothing is carried that is not needed: more than 6 things
+# in a room (9 in the shafts) forces a rest. The finale gear and the recorder wait in the
+# shaft west of the base (20); the dice game comes after the last visit to the control room.
+# First 3 lines: key presses after the load; then the security code (both words); then a key.
+# The two k lines after the last 's' are key presses during Kwok's speech.
 k
 k
 k
@@ -21,7 +21,6 @@ throw rope
 climb rope
 drop plastic
 drop recorder
-get rope
 careful crawl
 k
 get plastic
@@ -32,59 +31,43 @@ nw
 sw
 sw
 file padlock
-drop file
 on flashlight
 d
 d
+w
 turn pencil
 get lead
 drop pencil
+drop magnum
+drop plastic
+drop detonator
+drop recorder
+drop drill
 w
-w
-get skel
-get lead
-get flashlight
 unlock door
+drop key
 e
 insert lead
 get pellets
 w
-drop skel
-get ko
-get rope
-get drill
-get camera
-i
 w
+drop pellets
 s
 s
 e
 s
-roll canister
+roll ko
 hold hand
 s
 change uniform
-tie guard
 get dice
-drill dice
-weigh dice
-drop drill
 get bracelet
-i
+wear bracelet
 drag guard
-w
-n
-w
-get bug
-w
-s
-e
-e
-e
-n
-drop flashlight
 drop dice
-drop bracelet
+e
+e
+n
 e
 e
 e
@@ -101,6 +84,7 @@ w
 w
 s
 use camera
+drop camera
 get photo
 n
 w
@@ -128,28 +112,19 @@ s
 w
 w
 d
-drop camera
 e
-e
-get flashlight
-get dice
-get bracelet
 e
 s
-play dice
-get change
-insert coin
-3
-get coke
-bracelet coke
-wear bracelet
-drop dice
-n
-n
-n
 w
 w
+get dice
 w
+n
+get pellets
+get drill
+drill dice
+weigh dice
+drop drill
 on recorder
 listen recorder
 play recorder
@@ -158,12 +133,17 @@ get cassette
 get magnum
 get plastic
 get detonator
-i
-w
-e
-e
-n
 s
+s
+n
+play dice
+drop dice
+get change
+insert coin
+3
+get coke
+bracelet coke
+n
 w
 press button
 0170
@@ -171,3 +151,25 @@ enter lift
 press button
 e
 e
+shoot guard
+e
+lock door
+w
+n
+n
+e
+e
+press button
+s
+k
+k
+shoot kwok
+get tape
+press button
+drop magnum
+place plastic
+set detonator
+n
+s
+crawl east
+u

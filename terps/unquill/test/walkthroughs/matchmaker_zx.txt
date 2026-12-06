@@ -1,42 +1,23 @@
 # Matchmaker (Jack Lockerby, River Software). CASA 879, Solution_1207_Matchmaker.txt
 # (solution author not named).
-# Diagonals must be NE/NW/SE/SW: "northeast" is read as NORTH (4 letters).
-# ZX Spectrum release (River). A different, earlier design: the library has
-# no notice and no overalls/ticket, TALK is not a word (QUESTION is), and the
-# magician is absent (his cloak lies in a forest clearing). The C64 route
-# below stops in the library. Two key presses for the title pages.
+# ZX Spectrum release (River). A different, earlier design than the C64 one
+# the solution describes: no magician, notice or overalls; TALK is not a
+# word; the cloak lies in the forest; the library ticket turns up in the
+# fortune teller's chimney. This route is rebuilt from the game's database.
+# Diagonals must be NE/NW/SE/SW. Two key presses for the title pages.
 
 
 examine shadow
 north
 north
-in
-read sign
-search overalls
-select book
-give book
-open book
-get page
-out
 nw
 east
-# departure: the magician is in the forest clearing to the north
-north
-talk magician
-say umbrella
-south
 east
 east
-east
-get umbrella
-west
 down
-examine prince
+examine water
 kiss prince
-# key press
-
 get frog
-search reeds
 west
 in
 dig
@@ -47,98 +28,79 @@ east
 up
 west
 west
+# the forest: the cloak lies in a clearing
 north
-give umbrella
-# key press
-
+west
+north
+east
+south
+get cloak
 wear cloak
 south
 west
 se
 sw
 in
-talk bootmaker
 give last
-# key press
-
 out
 se
-ne
-# departure: the florist is inside the shop
-in
-talk florist
-out
-sw
-in
-talk dressmaker
-out
-# departure: the solution leaves out this SOUTH to the jewellers' road
 south
 sw
 sw
 west
 in
-talk assistant
 get form
-sign form
+fill form
 give form
 out
 east
 se
 in
 swap lamp
+light lamp
 out
 se
 south
 in
-examine room
 clean chimney
-# two key presses (smoke clears, postman)
-
-
-look into ball
+# key press after the chimney is cleared
+k
+get ticket
+look ball
 out
 north
-open envelope
 ne
 in
-talk shopkeeper
 give coin
-# key press
-
 out
 ne
 east
 east
 north
 in
-talk dwarf
 examine floor
 out
 south
 east
 north
 in
-talk lady
 examine floor
-get purls
 out
 south
 west
 north
 in
-give purls
-# key press
-
+give purl
 out
 south
 east
 north
 in
 give bracelet
-# key press
-
-# solution: "keep typing R until it is ready"; 13 R here
+out
+open envelope
+examine envelope
+# the sweater takes twenty turns, and the lady keeps you until five more pass
 r
 r
 r
@@ -152,16 +114,25 @@ r
 r
 r
 r
+r
+r
+r
+r
+r
+r
+r
+r
+r
+in
 get sweater
 out
 south
 south
+# JUMP the river with the frog; key press
 jump
-# key press
-
+k
 get ball
 south
-light lamp
 south
 east
 east
@@ -172,23 +143,21 @@ west
 west
 west
 jump
-# key press
-
+k
+drop lamp
 north
 east
 east
 east
-read sign
 make wish
-# key press
-
+# a rider passes: key press
+k
 west
 nw
 water rose
-examine rose
 wave wand
-# key press
-
+k
+drop wand
 south
 west
 west
@@ -196,30 +165,42 @@ west
 west
 nw
 north
-nw
+north
+north
+north
+throw ball
+get stick
+north
+in
+push bell
+give ticket
+examine book
+get boy
+k
+out
+sw
 in
 get boots
 wear boots
 out
 ne
-south
-throw ball
-# key press
-
-get stick
-north
 nw
+# the page boy kicks the cat: key press
+k
 east
 east
 south
 in
-talk locksmith
-give filings
+give brass
 blink eyes
 get key
 out
 north
 east
+down
+cast rod
+cast rod
+drop rod
 up
 up
 up
@@ -230,11 +211,6 @@ down
 down
 down
 down
-down
-down
-catch fish
-catch fish
-up
 west
 west
 west
@@ -242,58 +218,45 @@ se
 se
 in
 give orchid
-# key press
-
+k
 out
 sw
 in
-# key press (the cat sees off the mice)
-
+k
 get gown
 out
 south
 sw
 in
-talk tobacconist
 give pipe
-# key press
-
 open box
 search snuff
+k
 out
 sw
 west
 in
-get suit
-# key press (the card buys the suit)
-
-dress page
-# key press
-
+show card
+dress boy
 out
 east
 ne
 ne
 in
-talk jeweller
 give nugget
-# key press
-
 out
 north
 north
 north
 drop frog
 kiss frog
-# key press
-
+k
+k
 give ring
-# key press
-
+k
 give bouquet
-give dress
-# key press
-
+give gown
+k
 south
 south
 south
@@ -302,4 +265,4 @@ east
 south
 unlock door
 in
-place page
+place boy

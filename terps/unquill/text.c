@@ -364,8 +364,7 @@ static void expch_cpc(uchar cch)
 	set_attr((uchar)((cap.attr & 7) << 3 | (cap.attr >> 3 & 7)));
     else if (cch == 0x0D) opch32('\n');
     else if (cch == 0x14)
-	while (xpos)
-	    opch32(' ');	/* the rest of the row, as padding */
+	op_pad_row();
     else opch32(8);
 }
 

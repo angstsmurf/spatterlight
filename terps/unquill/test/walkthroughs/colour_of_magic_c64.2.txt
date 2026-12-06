@@ -1,0 +1,86 @@
+# The Colour of Magic (Delta 4 / Piranha), part 2
+# From CASA solution 126, "The Colour of Magic" typed by Vaxalon (1994):
+# games/solutions/casa/92_Colour_of_Magic_The/Solution_126_Colour_of_Magic.txt
+# The solution is prose; the route was worked out from the game's tables.
+# Starts by loading the position part 1 saved, ends by saving for part 3.
+# key presses: loading screen, title (the position is then loaded)
+ 
+# to the stables for the horses, then back to Twoflower at the Broken Drum
+rimward
+turnwise
+turnwise
+hubward
+hubward
+hubward
+hubward
+buy horses
+get horses
+rimward
+rimward
+rimward
+rimward
+widdershins
+widdershins
+hubward
+# key press: they ride out of the city
+ 
+# Bravd and Weasel at the campfire
+widdershins
+rimward
+yes
+hubward
+widdershins
+# key press: the gods' game
+ 
+# the troll
+widdershins
+hit troll
+# key press
+ 
+# the bear takes the horse; on to the clearing with the wolves
+rimward
+widdershins
+hubward
+widdershins
+climb oak
+# key press
+ 
+jump
+# key press
+ 
+hit nest
+# key press
+ 
+# to the temple of Bel Shamharoth
+hubward
+widdershins
+widdershins
+# key press
+ 
+turnwise
+hubward
+ask death
+examine fragments
+get crystal
+# wait for Kring to say the number, then blind Bel Shamharoth
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+throw crystal
+# wait until Hrun summons his horse
+wait
+wait
+wait
+# key press: they ride out as the temple falls
+ 
+# Hrun kills a bear; eat (flag 18, Rincewind's strength, matters in part 3)
+wait
+get meat
+eat meat
+turnwise
+# leaving Rimward saves the position for part 3
+rimward

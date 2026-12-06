@@ -179,6 +179,7 @@ void script_toggle(void)
  * later game's. */
 glkunix_argumentlist_t glkunix_arguments[] = {
     { "-l", glkunix_arg_NoValue, "-l: Attempt to interpret as a 'later' type Quill file." },
+    { "-t", glkunix_arg_NoValue, "-t: Print the game's tables and texts, and stop." },
     { "", glkunix_arg_ValueFollows, "filename: The game file to load." },
     { NULL, glkunix_arg_End, NULL }
 };
@@ -192,8 +193,9 @@ static int usage(const char *title)
 {
     fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx, .mgt,\n"
 		    ".trd and .t64 files, and from CPCEMU and VICE snapshots.\n");
-    fprintf(stderr, "Usage: %s [-l] [-p part] game\n", title);
+    fprintf(stderr, "Usage: %s [-l] [-t] [-p part] game\n", title);
     fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
+    fprintf(stderr, "    -t  print the game's tables and texts, and stop\n");
     fprintf(stderr, "    -p  start at this part of a tape or disk that holds several\n");
     return FALSE;
 }
@@ -210,11 +212,12 @@ int glkunix_startup_code(glkunix_startup_t *data)
 #endif
 
 
-    while ((c = getopt(data->argc, data->argv, "lp:")) != -1)
+    while ((c = getopt(data->argc, data->argv, "ltp:")) != -1)
     {
 	switch (c)
 	{
 	case 'l': dbver = dbver_option = 10; break;
+	case 't': dump_wanted = 1; break;
 	case 'p': tape_part = atoi(optarg); break;
 	default: return usage(data->argv[0]);
 	}
@@ -785,6 +788,11 @@ void unquill_load(void)
 void glk_main(void)
 {
     unquill_load();
+    if (dump_wanted)
+    {
+	dump_tables();
+	glk_exit();
+    }
     show_zx_loadscreen();	/* a .z80's or .tzx's, if it had one */
     glk_put_string("\n");
 

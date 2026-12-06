@@ -1,6 +1,11 @@
-# The Escaping Habit
-# From CASA solution 7097 "Escaping Habit" (walkthrough by Dorothy Millard, C64 version)
-# key press for the intro
+# The Escaping Habit, C64 release
+# Opening from CASA solution 7097 (Dorothy Millard); the rest was rebuilt
+# from the database, since the solution's order runs into the first meal.
+# Timing: nothing may be carried (pockets are safe) at the meal on turn 178
+# or at a roll call in the square (every 105 turns until the habit is worn);
+# outdoors a guard may search you on any turn (random, so the order of
+# commands matters: the X HUT in hut three only shifts the random numbers).
+# Empty lines are key presses; a guard's search also eats one line.
 
 inventory
 examine uniform
@@ -13,7 +18,6 @@ w
 n
 w
 follow monk
-# key press
 
 get bible
 examine bible
@@ -22,7 +26,6 @@ examine monk
 give bible
 in
 confess
-# four key presses
 
 
 
@@ -33,7 +36,6 @@ out
 w
 w
 s
-# six LOOKs so that no guard sees the tools on the way to the theatre (random guards)
 look
 look
 look
@@ -43,7 +45,6 @@ look
 look behind
 get pick
 get spade
-# the C64 map differs: to the theatre via hut one
 n
 e
 e
@@ -65,7 +66,6 @@ s
 s
 in
 examine table
-# key press
 
 examine dishes
 examine radio
@@ -122,7 +122,6 @@ n
 n
 e
 crawl under theatre
-# ROLL CALL has been called: drop everything here and go to the square
 drop crowbar
 drop slats
 s
@@ -130,7 +129,6 @@ w
 s
 w
 s
-# back to the theatre
 n
 e
 n
@@ -139,25 +137,21 @@ crawl under theatre
 get crowbar
 examine floorboards
 break floorboards
-# key press
 
 u
 examine curtain
 open curtain
 e
 examine room
-# key press
 
 get beard
 put beard
 w
 d
 examine soil
-# key press
 
 examine cover
 lever cover
-# key press
 
 drop crowbar
 get spade
@@ -166,7 +160,6 @@ get pick
 examine pick
 get torch
 on torch
-# key press
 
 get slats
 d
@@ -179,33 +172,215 @@ drop pick
 n
 u
 off torch
-# key press
 
 put torch
 s
 s
 s
 s
+s
+s
+w
+
+search jacket
+put cigar
+n
+w
+w
+w
+w
+n
+n
+n
+n
+in
+get cigar
+give cigar
+
+out
+i
+i
+
+
+s
+s
+w
+in
+n
+e
+get slat
+n
+n
+x bunk
+n
+n
+get slat
+w
+s
+s
+s
+w
+get slat
+e
+s
+s
+out
+n
+n
+n
+e
+e
+e
+e
+crawl under
+get torch
+on torch
+
+d
+s
+drop slats
+drop book
+get spade
+get pick
+dig
+
+drop spade
+drop pick
+n
+u
+off torch
+
+put torch
+s
+w
+w
+s
+s
+e
+e
+s
+in
+w
+get slat
+e
+n
+n
+e
+get slat
+w
+n
+n
+w
+get slat
+e
+crawl under
+x table
+s
+s
+s
+s
+s
+x hut
+out
+n
+n
+n
+crawl under
+drop knife
+get torch
+on torch
+
+d
+s
+get spade
+get pick
+s
+drop slats
+dig
+
+s
+break floor
+
+u
+x shelves
+get sandals
+wear sandals
+drop boots
+drop spade
+drop pick
+d
+n
+n
+get book
+n
+u
+get knife
+u
+cut curtain
+
+get curtain
+drop knife
+d
+off torch
+
+put torch
+s
+w
 w
 w
 w
 w
 in
-n
-n
-n
-n
-n
+give curtain
+make habit
+i
+i
+i
+i
+i
+i
+i
+i
+i
+i
+get habit
+wear habit
+out
 e
-examine bunk
-get slat
+e
+e
+e
+e
+e
 s
 s
-examine bunk
-examine book
 s
-# stuck here: "It's nearly mealtime!" and the next slat goes with you to the
-# cookhouse (caught with contraband); dropping a slat in the hut alerts a guard.
-# The C64 map and the guard/roll-call/meal timing differ from the solution, so
-# the rest of the solution has not been adapted.
-score
+s
+in
+give book
+read book
+out
+w
+w
+w
+w
+n
+in
+get bible
+read bible
+e
+get cross
+wear cross
+get tube
+get beard
+gum beard
+wear beard
+w
+out
+n
+w
+w
+w
+w
+sc
+w

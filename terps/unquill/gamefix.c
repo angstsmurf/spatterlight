@@ -399,6 +399,23 @@ static const struct bytes temple_curse[] = {
  * "ased!", in VICE too. They are "k ple". */
 static const struct bytes yukon[] = { AT_(0x67ED, "\xB4\xDF\xAF\xB3\xBA") };
 
+/* Night of the Walking Dead (C64, GameBase64 5214, the only copy): flag
+ * 21 follows the locket. Crossing the south end of the cemetery with it
+ * has it stolen (process: AT 16 CARRIED 38 LT 18 255 : ... DESTROY 38
+ * LET 21 2 ...), and EXAMINE BED in the shack, where the thief leaves it,
+ * needs 3 (LOOK BED AT 37 EQ 21 3 : LET 21 2 CREATE 38 ...), which nothing
+ * sets. The theft sets 3. */
+static const struct bytes night_dead[] = { AT_(0x20EC, "\x03") };
+
+/* Herpes or Bust (C64, GameBase64 10400, the only copy): PULL SUCKER in
+ * the glass tube (84) needs flag 16, which paying the club's bouncer sets
+ * (N AT 81 CARRIED 43), but the way out north clears it again (N AT 81
+ * NOTZERO 16 : GOTO 80 CLEAR 16 DESC), so the game can't be won. The
+ * solution (CASA 3435) pays, leaves and pulls the sucker, so the flag was
+ * kept; without it, too, the club can't be left once the pound is spent.
+ * CLEAR 16 becomes a second GOTO 80. */
+static const struct bytes herpes[] = { AT_(0x0888, "\x11\x50") };
+
 /* Danger! Adventurer at Work!, the TOSEC .dsk (CPC): the AMSDOS header of
  * its file gives a length 8 bytes short of the end of the database, so the
  * words of objects 50-57 (the pills and the game among them) are missing
@@ -450,6 +467,8 @@ static const struct {
     FIXON(ARCH_C64, 0x0804, 0x86D6, 0x3BE3AC0EUL, helm),
     FIXON(ARCH_C64, 0x0804, 0x49D3, 0xC4C0AC9FUL, temple_curse),
     FIXON(ARCH_C64, 0x0804, 0x87E5, 0x979EDFABUL, yukon),
+    FIXON(ARCH_C64, 0x0804, 0x6533, 0xA3CD2554UL, night_dead),
+    FIXON(ARCH_C64, 0x0804, 0x84C9, 0x6FE8976CUL, herpes),
 };
 
 static void fix_bytes(ushort zxptr)

@@ -1,0 +1,76 @@
+# Crystal Dream Members in East Ukrainian State University (ZX, TR-DOS).
+# No published solution: derived from the database (unquill_cli -t).
+# Directions are Russian initials in KOI-7: s north, ` south, w east,
+# z west. The win is response entry 86 at location 19: the plane's engine
+# and batteries fitted (flags 20, 21), the lecturer Pozhedaev made to pass
+# you at gunpoint (flag 17), and the record book carried.
+# The producer has the key; the door north opens with it.
+osmo prod
+wzqt kl`~
+otpe dwer
+s
+# The screwdriver, in the store room off the dead end.
+z
+z
+z
+z
+z
+z
+`
+wzqt otwe
+s
+w
+# The student drops a pillow and the disk when kissed.
+`
+celo dewu
+wzqt disk
+s
+w
+# The lab assistant's body: an axe.
+s
+izu~ trup
+polo kl`~
+wzqt topo
+# Assemble the computer and run the disk: the way west opens.
+z
+sobr komp
+wsta disk
+polo otwe
+z
+# The safe: the record book and the BFG.
+izu~ sejf
+wzqt za~e
+wzqt awto
+w
+w
+`
+w
+w
+# Break the door north with the axe; the engine is in the physics room.
+slom dwer
+polo topo
+s
+w
+wzqt dwig
+z
+`
+w
+w
+w
+`
+# Hold Pozhedaev up with the BFG, record book in hand: he signs it.
+ubit pove
+s
+z
+s
+w
+wzqt bata
+z
+`
+z
+`
+z
+# Fit the engine and the batteries, and fly.
+wsta dwig
+wsta bata
+zapu samo

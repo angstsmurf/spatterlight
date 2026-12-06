@@ -1,0 +1,119 @@
+# The Colour of Magic (Delta 4 / Piranha), part 4
+# From CASA solution 126, "The Colour of Magic" typed by Vaxalon (1994):
+# games/solutions/casa/92_Colour_of_Magic_The/Solution_126_Colour_of_Magic.txt
+# The solution is prose; the route was worked out from the game's tables.
+# Starts by loading the position part 3 saved.
+# key presses: loading screen, title, the story so far (the position is then loaded)
+ 
+ 
+ 
+# below decks for the three bottles of rum and the bucket
+widdershins
+open trapdoor
+down
+get rum
+turnwise
+get rum
+get rum
+widdershins
+widdershins
+get bucket
+turnwise
+up
+# a bottle in each of the three starboard places; the pirate drinks himself overboard
+widdershins
+hubward
+hubward
+drop rum
+turnwise
+drop rum
+turnwise
+drop rum
+climb lifeboat
+# key press
+ 
+bail
+bail
+bail
+bail
+bail
+bail
+bail
+bail
+bail
+bail
+bail
+# the frog swims by for one turn only
+get frog
+bail
+bail
+# key presses: drowning, the other boat, meanwhile, the raft
+ 
+ 
+ 
+ 
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+open door
+rimward
+# wait in the shack: Tethis comes in, the bells clang, he says a flyer is coming
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+# outside for the flyer (key press on boarding)
+hubward
+ 
+# on the flyer until Krull (the arrival takes a key, absorbed by a wait)
+wait
+wait
+wait
+wait
+wait
+wait
+# the locked room: Garhartra looks in and leaves; the frog turns into the Lady's
+# messenger, Garhartra returns, the frog bites him: hit him on that very turn
+wait
+wait
+wait
+hit garhartra
+open door
+widdershins
+open white
+widdershins
+hit chelonauts
+get space
+wear space
+turnwise
+hubward
+widdershins
+# the hydrophobes cast on the second turn: hit at once
+hit hydrophobes
+widdershins
+rimward
+rimward
+rimward
+up
+score
+rimward
+# the Luggage and Tethis arrive; one more turn launches the ship (key press)
+wait
+ 

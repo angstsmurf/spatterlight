@@ -1,0 +1,58 @@
+[
+ {
+  "slug": "kreen_2",
+  "title": "Kreen II - Realm of the Subterrainian (C64)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/KREEN2_11737_01/KREEN2.T64"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1026
+ },
+ {
+  "slug": "double_fantasy",
+  "title": "Double Fantasy (C64)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/DOUBLEFA_11888_01/DOUBLEFA.T64"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1027
+ },
+ {
+  "slug": "mediterranean_mission",
+  "title": "Mediterranean Mission (C64)",
+  "plat": "C64",
+  "files": [
+   "c64quill/gb64/MEDIMISS_19004_01/MEDIMISS.T64"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1028
+ },
+ {
+  "slug": "robocide",
+  "title": "Robocide",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/cpc_tapes/Robocide _UK_/Robocide__ENGLISH.cdt",
+   "cpcquill/tosec_dsk/Robocide _19xx__Asclepios Software_/Robocide (19xx)(Asclepios Software).dsk"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1032
+ },
+ {
+  "slug": "videoworld",
+  "title": "Videoworld (WOW Software)",
+  "plat": "CPC",
+  "files": [
+   "cpcquill/cpc_tapes/Videoworld _Release_WOW_SOFTWARE_ _UK_/Videoworld__ENGLISH.cdt"
+  ],
+  "sols": [],
+  "sol_notes": "No published solution: derive the route (BRIEF2.md).",
+  "id": 1033
+ }
+]

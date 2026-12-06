@@ -359,11 +359,26 @@ initgame), each naming the sizes again.
       so the database is found from the runner's `LD DE,sig` (0x6775).
 - [x] A backspace prints nothing and moves the column back; the early
       runners' cursor system message (28) is not printed.
-- [ ] Not done: the Zenobi +3 disks (April 7th, Behold Atlantis, A Serpentine
-      Tale, Bulbo, Curse of Calutha, Deek's Deeds). (Behind Closed Doors 5
-      and 6, once listed here, are PAW games.) They run a 128K runner that pages the game
-      in from banks their own loaders lay out; their tapes and snapshots,
-      where there are any, load. Bugsy's `.tap`, a repacked turbo tape,
+- [x] The Zenobi +3 disks load. Their loaders build the game for a 128K
+      runner from files NAME0 to NAME7 and CODE1/CODE2. The database only
+      uses the 48K from 0x4000 (the banks hold the runner's own code), so
+      the loader (`z128_image` in cpcfind.c) builds it statically:
+      - NAME0 is unpacked to end at 0x5B00.
+      - NAME2's 0x22 to 0x6C9 go to 0x5B00.
+      - NAME1 is unpacked to end at 0x10000.
+
+      The packing is the Multiface 3's, read backwards. The builds are
+      tried first, by name: Curse of Calutha's directory puts TWO1 before
+      ONE1.
+      - Bulbo, Deek's Deeds and Curse part 1, which have nothing else on
+        disk, play and win: rows bulbo_and_the_lizard_king_5,
+        deek_s_deeds_4, curse_of_calutha_4.1.
+      - April 7th, Behold Atlantis, A Serpentine Tale and Curse part 2 have
+        a 48K file beside the build (APRILC, ATLANTC, WORMC, TWOC). It holds
+        the same database and is left out as a copy.
+
+      Babel still claims no +3 disk. (Behind Closed Doors 5 and 6, once
+      listed here, are PAW games.) Bugsy's `.tap`, a repacked turbo tape,
       loads now too. Side-2 and data tapes (Bored of the Rings, Bulbo,
       Cuddles, Astrologer's Crown, Harvesting Moon) hold no runner.
 - [x] `.mgt` (+D) disk images load: Zenobi's are 48K snapshots, one for
@@ -377,9 +392,16 @@ initgame), each naming the sizes again.
       address, and CHARS is set the way the runner's entry sets it. Diamond
       (Russian) plays (transcript `diamond`); Babel and the app know `.trd`
       (not yet tried in the app).
-- [ ] Not done: Ayforia Kingdom (`.tap` and `.trd`) and CDINEUSU.TRD hold
-      only a BASIC boot whose own code unpacks the game; it would have to
-      be run.
+- [x] CDINEUSU.TRD (Crystal Dream) holds only a BASIC boot, whose REM
+      code reads the rest of the disk with the TR-DOS ROM (LD HL,addr;
+      LD DE,(5CF4); LD BC,nn05; CALL 3D13) and jumps to an LZ unpacker.
+      trd_boot_image() in cpcfind.c follows the reads and unpacks it
+      statically, in place as the Z80 does (the last run covers the end
+      code after reading it). It is an early database, KOI-7, and plays
+      (check row `cdineusu`, walkthrough `cdineusu.txt` derived from the tables, 61 moves); Babel claims it. Ayforia Kingdom, the other
+      disk named here, is a BASIC kingdom-management game (Vasilevskij's
+      1992 loader RLE-unpacks a BASIC program), no adventure: removed from
+      the corpus (`games-nonquill`) 2026-12-06.
 - [x] Output is Unicode: every text goes to Glk through out_char() in
       screen.c as glk_put_char_uni(char_uni(byte)), and command lines are
       read with glk_request_line_event_uni and turned back into bytes
@@ -400,14 +422,43 @@ initgame), each naming the sizes again.
       a coloured ink no longer make a row a picture (Diamond's yellow menu
       box). Under VoiceOver they are spaces.
 
-## Walkthrough scripts from the remaining solutions (with agents)
+## Walkthrough scripts from the remaining solutions (with agents) — done
 
-`test/walkthroughs.tsv` has 1527 rows (1466 win, 61 partial; `make -C test
+`test/walkthroughs.tsv` has 1542 rows (1522 win, 20 partial; `make -C test
 walk`), counting batches b01–b59, and the games with no
-published solution, worked out from their databases or RZX recordings. The
-games with a solution still left, **78**, each with its solution file on disk, are listed in
-`test/walkjobs/remaining.json`,
-one object per game:
+published solution, worked out from their databases or RZX recordings. No
+game with a solution on disk is left without a script (checked 2026-12-05):
+all 78 games of `test/walkjobs/remaining.json`, the list the last batches
+were cut from, have a winning row. The partial rows were worked through on 2026-12-05/06 (61 to 24; The
+Colour of Magic became one row per part). The 20 left cannot be won:
+- part-only files, covered by their first-part rows: `boggit_2`, `_3`, `_6`,
+  `_7`, `_9`, `_12`, `_13`, `big_sleaze_4.2`/`.3`;
+- unwinnable or unfinished releases: `forest_of_shadows`, `globe`, `globe_2`,
+  `wight_smugglers.2`, `twilight_zone`, `king_kong_quest`;
+- damaged or wrong files: `robyn_hode_5.1`/`.2`, `spy_plane_2`, `kreen_2`
+  (the Robot-PD disk 2 that was `doomlords_3` holds no Doomlords, only
+  Tizpan, Jason of the Argonauts and a pub game: moved to
+  `games-nonquill` 2026-12-06);
+- `sweet_sixteen`, not scripted.
+
+The cpc_tapes Side B .cdt of The Colour of Magic has part 3's last header
+and data block dumped as one turbo block (TZX block 50, file offset 55402):
+the header's 256 bytes and CRC, 2052 pilot one bits, the zero bit and the
+sync byte 0x16 at a bit that is not a byte's first. `cpcfind.c` now goes on
+from a header block that long with the data block inside it, so both parts
+are found (no other `.cdt` of the corpus loads differently). The dump has
+no side A, so rows `colour_of_magic_4.1`/`.2` play the cdt_collection side
+A, and part 3's script (`colour_of_magic_cpc_tapes.3.txt`) has the
+`run_walkthroughs.sh` line `#@ load kept position`, which gives the load
+prompt part 2's kept position, as a player would pick it: parts in two
+folders are not chained.
+
+Checked: Escaping Habit (C64) prints message 9 ("caught carrying
+contraband") when a guard search ends the game (process entry 7, after
+entry 5's PAUSE). The tables are printed by `unquill_cli -t GAME` (dump.c),
+which reads every database the interpreter plays, early Spectrum ones
+(KONTRAB1.TAP, FAERIE.SNA) included.
+The list has one object per game:
 - `slug`, `title`, `plat`;
 - `sols`: solution files, under `test/`;
 - `files`: corpus files, under `test/games/`;
@@ -444,12 +495,14 @@ the session scratchpad on 2026-12-02. `test/games/` and
       the game's own. Process entry "EQ 30 20: PAUSE 2, GOTO 53, DESC" runs
       on every pass once the score is 20. In VICE (score poked to 20 at
       $894E) the runner redraws the screen slowly forever too, with no key.
-- [x] Herpes or Bust (C64) can't be won in this release, and the faults
+- [x] Herpes or Bust (C64) couldn't be won in this release, and the faults
       are the game's. The Loony meeting room (37) has an empty connection
       list, so the script goes round it. In the glass tube at the end,
       PULL SUCKER needs flag 16. Only two things set that flag: RUB PENIS,
       undone by the flag reset at the city gate, and paying the bouncer,
-      undone as you leave the club.
+      undone as you leave the club. The second is repaired at load
+      (`gamefix.c`, 2026-12-06): CLEAR 16 at 0x888 becomes a second GOTO 80,
+      as the CASA route plays it, and the row wins.
 - [x] A text that runs to the end of memory ends there instead of stopping
       the game (text.c). Land of the Purple Sea's windy path has a WEST to
       location 170, but the game has only 107. That pointer lands in C64 RAM
@@ -462,7 +515,8 @@ the session scratchpad on 2026-12-02. `test/games/` and
       ground that ESPIONI1 has, and its strong room's SOUTH leads back into
       itself. Both are now repaired at load from their other releases (see
       the `gamefix.c` item). Night of the Walking Dead (C64) needs flag
-      21 to be 3, which nothing sets.
+      21 to be 3, which nothing set: the locket's theft set 2. Repaired at
+      load (`gamefix.c`, 2026-12-06, byte 0x20EC), and the row wins.
 - [x] The CPC's symbols 0xA0-0xAF print as their Latin-1 characters
       (text.c, `cpc_symbols`), no longer as glyph pictures; the opening
       quote 0xA7, which Latin-1 lacks, as an apostrophe. Five CPC games
@@ -602,10 +656,16 @@ the session scratchpad on 2026-12-02. `test/games/` and
       be repeated to 200, not done), Ocean Dancer 95, Magical Mystery Tour
       3 43 (LET awards, no way back), Necronomycon 99, St Jives 95 (more
       only by repeats), Randy Warner 50% a side, Magic Journey none.
-- [ ] Not supported: `games/crl/Loads Of Midnight - Side 1.tzx` and
-      `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles the one
-      large block, so there is no Quill signature to find without running
-      the loader. The `Alternate.tzx` and `LOADSMI*.Z80` releases load.
+- [x] Not supported, and not needed: `games/crl/Loads Of Midnight - Side
+      1.tzx` and `Side 2.tzx`. Merlin's "Excelerator" turbo loader scrambles
+      the one large block with an R-register decryptor, so there is no Quill
+      signature to find without running it. Loaded in MAME (2026-12-06), the
+      three games (Side 1 holds parts 1 and 2, Side 2 part 3) are the
+      `Alternate.tzx` releases: the same tables and texts (`-t`), and the
+      same bytes at 0x6057-0xFED5 apart from the runner's input buffer and
+      work bytes (Side 2 the same throughout). Not worth a Z80 core.
+      Part 2 had no walkthrough row; `loads_of_midnight.2` now wins it at
+      60 of 60.
 - [x] **Time Thief's text wedge** (C64, `TIMETHIE.D64`, b38): its
       databases hold only room names and a placeholder message 0. The prose
       is in TEXT.n, DATA.n and POINTERS.n on the disk, which a machine code
@@ -724,13 +784,14 @@ Father of Darkness files, whose solution is CASA 854). Still to finish:
       answer comes out backwards. The 15 hints are in the head of
       `walkthroughs/witch_hunt.txt`, for finishing it (a spade is missing).
 
-Stopped on 2026-12-03 at the weekly limit:
-- [ ] The unfinished games of b27 and b28 are in `test/walkjobs/b27r.json`
-      and `b28r.json`; `b29.json` has no merged game.
-- [ ] `test/walkjobs/unfinished/` holds two scripts that do not win yet,
-      `desert_island.txt` (b28r) and `domes_of_sha_the.txt` (b29).
+Stopped on 2026-12-03 at the weekly limit, finished since:
+- [x] The unfinished games of b27, b28 and b29 (`b27r.json`, `b28r.json`,
+      `b29.json`) are merged; Desert Island and The Domes of Sha win.
 
 ### Running a batch
+
+Kept as the recipe, should more solutions turn up; the boxes are steps, not
+work left.
 
 - [ ] Split `remaining.json` into batches of 10 games, for example as
       `test/walkjobs/b10.json`. Keep a game's files together. Ten games take

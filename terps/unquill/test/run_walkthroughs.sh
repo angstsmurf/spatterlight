@@ -23,7 +23,11 @@
 # results are listed in the order of the manifest once all are done.
 #
 # A script has one input per line: a command, or an empty line for a key
-# press. Lines that start with '#' are comments and are not sent.
+# press. Lines that start with '#' are comments and are not sent. A line
+# "#@ load kept position" makes the position the last part kept the one the
+# game's load prompt reads, as a player picks it in the dialog when the
+# parts come from two dumps in two folders, which the parts' own chaining
+# does not link.
 # Transcripts go to out/walk/NAME.txt.
 #
 # walkthroughs.tsv columns, tab-separated:
@@ -66,6 +70,10 @@ if [ "$1" = --group ]; then
 		# A game that runs away is stopped at 200 MB of output (the glyph
 		# atlas in TMPDIR counts too, and grows past 80 MB) or 60 s.
 		grep -v '^#' "walkthroughs/$script" > "$work/input"
+		if grep -q '^#@ load kept position$' "walkthroughs/$script"; then
+			kept=$(ls -t "$work/run"/unquill-part-* 2>/dev/null | head -n 1)
+			[ -n "$kept" ] && cp "$kept" "$work/run/unquill-cli.sav"
+		fi
 		# The glyph atlas UnQuill writes to TMPDIR goes into $work, removed
 		# at exit.
 		# With WALK_RAWLOG set to a folder, the game's text before it is

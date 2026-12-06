@@ -52,6 +52,7 @@ void op_flush(void);		/* output.c: what opch32 holds back */
 void raw_log(char ch);		/* see UNQUILL_RAWLOG (output.c) */
 void raw_log_mark(const char *what);	/* see UNQUILL_RAWLOG (output.c) */
 void opgfx(uchar);		/* graphics character 128-164, inline */
+void op_pad_row(void);		/* spaces to the row's end */
 int glyph_drawable(uchar);	/* whether draw_glyph() can draw it */
 int font_glyph(uchar);		/* the graphic a font symbol is, or 0 */
 uchar glyph_letter(uchar);	/* the accented letter a graphic draws, or 0 */
@@ -59,6 +60,8 @@ uchar font_letter(uchar);	/* the accented letter or quote a font symbol draws, o
 void select_font(int);		/* PAUSE 7 or 8 */
 void font_init(void);		/* find the game's fonts, after loading */
 void font_restart(void);	/* the font the game starts in */
+void font_pack_state(uchar *state);	/* the font and capacity a save keeps */
+void font_unpack_state(const uchar *state);
 void charset_detect(void);	/* KOI-7? a lower-case vocabulary? */
 glui32 char_uni(uchar);		/* the character a byte of text is */
 /* An em dash, for a hyphen at a row's end that is one: a byte no game's
@@ -142,6 +145,9 @@ ushort cond_end(ushort);	/* past the 0xFF ending the conditions */
 uchar autobj(uchar);
 uchar runact(ushort,uchar);
 int act_operands(uchar);	/* -1: no action, as dbver numbers them */
+const char *act_name(uchar);	/* its name, or NULL */
+void dump_tables(void);		/* dump.c: -t prints the game's tables */
+extern int dump_wanted;		/* -t was given */
 void dec32(ushort);
 int savegame(void);	/* 1: the part is over */
 void loadgame(void);

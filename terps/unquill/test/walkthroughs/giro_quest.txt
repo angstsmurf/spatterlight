@@ -41,16 +41,15 @@ east
 catch bus
 feed dog
 east
-northeast
-# the traffic island lies between the Town Hall and the graveyard
-east
+ne
 east
 south
 examine grave
 north
 west
 west
-southwest
+# the game knows the diagonals only as NE, NW, SE, SW (NORTHEAST is read as NORTH)
+south
 west
 south
 west
@@ -72,17 +71,17 @@ drink beer
 east
 east
 east
-northeast
-southeast
+ne
+se
 east
 north
 north
 west
 south
 get pen
-southwest
+sw
 west
-southwest
+sw
 west
 north
 west
@@ -102,14 +101,14 @@ south
 east
 east
 east
-northeast
+ne
 north
 east
 north
 north
 north
 north
-northwest
+nw
 west
 south
 get torch
@@ -128,7 +127,6 @@ up
 off torch
 drop torch
 north
-east
 east
 east
 south

@@ -1663,7 +1663,20 @@ static int mf3_take(uchar *img, const uchar *data, size_t len)
 static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 		     size_t size)
 {
-    if (!memcmp(data, "PLUS3DOS\x1a", 9))
+    if (!data)
+    {
+	/* Zenobi's 128K build, its database in the 48K from 0x4000. */
+	ushort sig = find_signature(img, 0);
+
+	if (sig < 0x4000
+	    || (!zx_quill_consistent(img + 0x4000, 0xC000, sig - 0x4000,
+				     0x4000, 1)
+		&& !zx_quill_consistent(img + 0x4000, 0xC000, sig - 0x4000,
+					0x4000, 0)))
+	    return 0;
+	zx_take(img);
+    }
+    else if (!memcmp(data, "PLUS3DOS\x1a", 9))
     {
 	unsigned at = data[18] | data[19] << 8;
 	size_t flen = (size_t)(data[16] | data[17] << 8);
@@ -1816,8 +1829,9 @@ static void load_mgt(void)
  * The catalogue is the first eight sectors: 16-byte entries of name (8),
  * type ('B' BASIC, 'C' code...), start address, length, sector count, and
  * the first sector and track. Each CODE file is put at its address, as the
- * BASIC loader would; a game whose loader unpacks it from a BASIC file
- * (Ayforia Kingdom) has no database to find. */
+ * BASIC loader would. If that finds no database, a BASIC boot that reads
+ * the rest of the disk itself and unpacks it is followed, statically
+ * (trd_boot_image() in cpcfind.c: CDINEUSU.TRD). */
 
 #define TRD_SECTOR	256
 #define TRD_ENTRIES	128
@@ -1870,8 +1884,10 @@ static void load_trd(void)
 	    len = end - at;
 	img_put(img, e[9] | e[10] << 8, raw + at, len);
     }
-    free(raw);
     sig = find_signature(img, 0);
+    if (!sig && trd_boot_image(raw, end, img))
+	sig = find_signature(img, 0);
+    free(raw);
     if (!sig || (!zx_quill_consistent(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00, 1)
 		 && !zx_quill_consistent(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00, 0)))
 	die("No Quill database found in '%s'.", inname);

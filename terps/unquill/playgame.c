@@ -337,12 +337,14 @@ void pack_state(uchar *buf)
 {
     memcpy(buf, flags, NFLAGS);
     memcpy(buf + NFLAGS, objpos, SAVE_OBJS);
+    font_pack_state(buf);
 }
 
 void unpack_state(const uchar *buf)
 {
     memcpy(flags, buf, NFLAGS);
     memcpy(objpos, buf + NFLAGS, SAVE_OBJS);
+    font_unpack_state(buf);
 }
 
 /* A save file is the original runtime's, a Spectrum tape block:

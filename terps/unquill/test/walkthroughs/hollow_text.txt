@@ -1,0 +1,132 @@
+# The Hollow, text-only version (Gilsoft 1985)
+# Route worked out from the game's own tables: ten medallion fragments,
+# the Stone of Light and the oars take you to the Wizard's Tower.
+# keys: instructions and legend pages
+
+
+
+
+n
+n
+examine door
+get spells
+n
+e
+get coins
+w
+w
+examine box
+get stone
+w
+n
+spell
+
+drop spells
+e
+get bars
+s
+s
+s
+s
+s
+e
+examine dragon
+get fragment
+n
+get canary
+w
+pay bars
+e
+e
+n
+n
+drop stone
+e
+s
+e
+s
+get gloves
+wear gloves
+e
+n
+pay coins
+wear shoes
+n
+n
+w
+s
+examine debris
+get fragment
+n
+w
+get oars
+e
+e
+e
+s
+s
+s
+get worms
+feed canary
+n
+n
+n
+w
+s
+s
+w
+w
+n
+w
+get stone
+s
+s
+e
+examine pool
+send canary
+drop canary
+w
+n
+n
+w
+examine glow
+get fragment
+get flute
+w
+s
+examine stream
+get fragment
+w
+w
+get bottle
+e
+e
+fill bottle
+drink bottle
+drop bottle
+w
+s
+s
+play flute
+
+examine flame
+get fragment
+e
+n
+n
+w
+n
+n
+e
+e
+e
+n
+e
+get boat
+
+n
+close door
+get stone
+
+
+

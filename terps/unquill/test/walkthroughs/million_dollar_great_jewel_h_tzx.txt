@@ -1,0 +1,272 @@
+# The Million Dollar Great Jewel Heist (Dorothy Millard)
+# Copy of million_dollar_great_jewel_h.txt for the .tzx release (row million_dollar_great_jewel_h_3), whose ring can be turned for points again and again
+# From CASA solution 491 (games/solutions/casa/354_Million_Dollar_Great_Jewel_Heist_The/Solution_491_Million_Dollar_Heist.txt), by Terri Sheehan (Spectrum 48 version)
+# two key presses for the opening story pages (the Spectrum files show a loading screen and an instructions page as well, so there INVENTORY only turns that page)
+
+
+inventory
+examine string
+break string
+examine curtain
+take shiny key
+examine mantlepiece
+take jar
+examine jar
+unscrew lid
+examine mantlepiece
+take tin
+examine tin
+examine mantlepiece
+take cup
+examine cup
+examine chimney
+take box
+examine box
+unlock box
+drop shiny key
+drop box
+drop jar
+examine chair
+take torch
+light torch
+insert batteries
+unlock door
+west
+drop ornate key
+pick rose
+west
+examine thyme
+take opener
+examine opener
+east
+# SOUTHEAST is read as SOUTH (4-letter words) so the diagonals stay abbreviated
+se
+examine pool
+east
+take oil
+oil opener
+open tin
+feed dog
+examine kennel
+take emerald
+drop opener
+drop cup
+drop tin
+west
+south
+open cupboard
+take net
+examine cupboard
+take stool
+north
+use net
+# key press: Press any key to continue
+
+drop net
+take rusty key
+nw
+south
+go shed
+unlock shed
+drop rusty key
+south
+light torch
+examine bench
+take saw
+drop stool
+climb stool
+examine shelves
+examine rubbish
+take gloves
+wear gloves
+examine rubbish
+take screwdriver
+down
+examine tools
+take shovel
+move rake
+take shovel
+take ladder
+north
+north
+west
+dig
+drop shovel
+take iron key
+east
+off torch
+examine gate
+pick rose
+take rose
+take money
+east
+north
+east
+switch on radio
+west
+north
+examine floor
+take cheese
+examine plant
+move plant
+# TAKE GOLD WATCH says it is not here (GOLD is the gold key) so TAKE WATCH
+take watch
+east
+open door
+east
+light torch
+examine rack
+take tiara
+west
+off torch
+drop screwdriver
+south
+examine clock
+open clock
+north
+take screwdriver
+south
+unscrew panel
+drop screwdriver
+take pendant
+east
+examine painting
+move painting
+examine safe
+east
+south
+south
+east
+examine piano
+examine vase
+play music
+put rose
+drop gloves
+move piano
+go hole
+take poison
+up
+west
+north
+north
+east
+examine books
+take books
+press button
+push panel
+go passage
+# key press: Press any key to continue
+
+light torch
+take axe
+south
+# key press: Press any key to continue
+
+off torch
+west
+north
+north
+drop ladder
+west
+west
+north
+north
+move bins
+examine grating
+open grating
+saw padlock
+drop saw
+open grating
+go grating
+# key press: Press any key to continue
+
+take note
+read note
+drop note
+east
+light torch
+poison cheese
+give cheese
+north
+east
+open grating
+# key press: Press any key to continue
+
+take tweezers
+west
+up
+chop wood
+drop axe
+up
+south
+off torch
+examine toy box
+take pearl
+north
+west
+south
+unfold blankets
+take necklace
+north
+north
+examine bed
+turn knob
+take bracelet
+south
+west
+down
+east
+go panel
+examine workbench
+take ring
+drop tweezers
+north
+west
+west
+turn 9174
+take sapphire
+east
+# the C64 version carries at most 12 things (the ladder "slips from your fingers") so the money stays here
+drop money
+take ladder
+up
+east
+east
+east
+push door
+east
+drop ladder
+up ladder
+light torch
+examine chest
+examine cobwebs
+take gold key
+unlock chest
+# drop the gold key before taking the plate (12 things at most)
+drop gold key
+take plate
+down
+off torch
+# the torch is not needed any more: leave it to make room for the money
+drop torch
+west
+west
+west
+down
+# back in the hallway
+take money
+west
+west
+south
+west
+unlock gate
+turn ring
+# this release's TURN RING has no ABSENT 16 guard, so each turn of the ring at the open gate
+# scores 2 again: four more turns take 192 to the stated maximum of 200
+turn ring
+turn ring
+turn ring
+turn ring
+go gate
+# key press: Press any key to continue
+

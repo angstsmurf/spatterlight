@@ -3,7 +3,8 @@
 # games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_11140_Hammer_of_Grimmold.txt
 # with CASA solution 336 (prose). Both Spectrum files are a release whose map
 # differs from solution 11140 (no giant; the boots are on a dead dwarf in the
-# forest maze; LOOK is not a command), so the route is re-mapped.
+# forest maze; LOOK is not a command), so the route is re-mapped, and from the
+# inn cellar onward it is derived from the game's own database.
 # NE, NW, SE, SW: the game does not accept northeast etc.
 # key presses: loading screen (snapshot only; on the tape this blank line is
 # an empty command) and introduction
@@ -91,9 +92,177 @@ get sunstone
 examine sunstone
 wear sunstone
 up
-# five things at most (worn ones count): leave the axe for the hood
-drop axe
+# --- from here the route is derived from the game's database ---
+# five things at most (worn ones count); the boots are not needed again
+remove boots
+drop boots
 get hood
+wear hood
 east
-i
-score
+north
+east
+ne
+# the troll: a few turns only
+north
+cast on
+# key press
+ 
+hit troll
+get dust
+east
+# dark cave (lamp lit): the hooded man leaves, backpack
+south
+south
+east
+east
+# key press
+ 
+get backpack
+wear backpack
+west
+west
+north
+north
+# the wizard
+north
+cast on
+# key press
+ 
+get rope
+up
+ne
+throw rope
+# key press
+ 
+up
+# key press
+ 
+examine nest
+get diamond
+down
+get rope
+sw
+down
+south
+west
+south
+# the hollow oak
+up
+go heart
+down
+east
+east
+smell rubbish
+get cheese
+up
+throw rope
+# key press
+ 
+up
+say grimmold
+get knife
+get rope
+up
+# key press: the hooded men leave
+ 
+east
+north
+examine skeleton
+get paper
+read paper
+# key press
+ 
+drop paper
+south
+east
+east
+south
+se
+north
+east
+give diamond
+# key press
+ 
+up
+east
+south
+south
+# key press: the chute
+ 
+get sword
+north
+east
+north
+fight orc
+examine orc
+get corkscrew
+down
+unlock chain
+# key press
+ 
+get onion
+up
+south
+west
+west
+west
+down
+free dwarf
+up
+up
+east
+east
+south
+open cupboard
+examine cupboard
+get puller
+north
+west
+west
+north
+unlock door
+east
+throw cross
+pull tooth
+drop puller
+west
+south
+south
+unlock door
+east
+drop cheese
+cut tail
+get tail
+west
+south
+east
+east
+north
+unlock door
+west
+pull cork
+drop corkscrew
+get wish
+east
+north
+north
+unlock door
+west
+peel onion
+# key press
+ 
+get scale
+east
+south
+west
+west
+up
+read sign
+north
+push bell
+north
+throw dust
+throw rope
+get hammer
+north
+give hammer

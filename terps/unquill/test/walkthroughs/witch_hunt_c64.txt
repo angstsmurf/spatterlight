@@ -1,0 +1,307 @@
+# Witch Hunt (Jack Lockerby), Commodore 64 release.
+# Route rebuilt from the database: this release has its own map and words
+# (no door rooms, no rucksack, twelve things carried at most).
+ 
+ 
+examine bottle
+turn bottle
+ 
+examine ring
+pull ring
+ 
+down
+west
+south
+west
+up
+lift manhole
+up
+north
+se
+south
+take boots
+wear boots
+west
+down
+down
+east
+north
+east
+up
+up
+push bell
+search chandelier
+push bell
+unlock door
+drop keys
+up
+north
+look under bed
+out
+down
+west
+take rope
+examine dresser
+move dresser
+in
+ 
+west
+north
+down
+search rags
+take spade
+up
+south
+west
+south
+se
+sw
+take gloves
+ne
+nw
+north
+east
+up
+east
+se
+east
+dig
+dig
+dig
+take torch
+drop spade
+west
+nw
+west
+nw
+north
+north
+in
+examine tools
+take hammer
+out
+examine door
+take shoe
+tie rope
+ 
+down
+remove brick
+ 
+up
+untie rope
+ 
+se
+east
+south
+drop hammer
+drop shoe
+north
+ne
+north
+west
+nw
+north
+west
+nw
+take knife
+se
+east
+south
+se
+south
+east
+examine bush
+examine bush
+wear specs
+west
+look pool
+take coin
+remove specs
+drop specs
+north
+west
+west
+up
+north
+open drawer
+examine drawer
+drop knife
+out
+down
+south
+examine mirror
+sit
+ 
+fit dial
+turn dial
+examine safe
+out
+west
+move dresser
+take hat
+north
+sweep chimney
+take battery
+fit battery
+switch on
+south
+out
+north
+examine dishes
+take spoon
+out
+down
+in
+down
+north
+take pellet
+take rope
+south
+up
+out
+push rack
+take bottle
+up
+east
+east
+nw
+north
+west
+nw
+unlock padlock
+drop key
+in
+feel beam
+ 
+down
+examine clothes
+wear gloves
+take potion
+ 
+up
+out
+se
+east
+south
+se
+west
+west
+north
+tip potion
+add pellet
+stir rapidly
+ 
+ 
+take wand
+remove gloves
+drop gloves
+out
+wear cloak
+wear hat
+down
+down
+west
+south
+east
+ne
+south
+east
+ 
+examine lair
+west
+ 
+north
+sw
+west
+north
+east
+up
+up
+east
+east
+east
+north
+north
+nw
+nw
+north
+give bottle
+give coin
+north
+in
+wave wand
+ 
+north
+up
+up
+up
+in
+take bar
+take axe
+out
+down
+down
+down
+south
+out
+south
+se
+tie rope
+ 
+down
+wave bar
+up
+shake bar
+take nails
+nw
+south
+se
+se
+south
+south
+west
+sw
+in
+cut wood
+out
+ne
+east
+south
+sw
+south
+take hammer
+take shoe
+fit shoe
+drop hammer
+down
+down
+drop wood
+strike match
+light wood
+ 
+wait
+ 
+wait
+ 
+take skin
+wear skin
+east
+south
+east
+south
+ne
+nw
+down
+west
+in
+up
+up
+up
+out
+north
+wave wand
+in
+throw book
+ 
+ride besom
+north

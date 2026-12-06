@@ -1,8 +1,8 @@
 # The Hammer of Grimmold (River Software), C64
-# From CASA solution 11140, "Hammer of Grimmold" solution (no author named):
-# games/solutions/casa/246_Hammer_of_Grimmold_The/Solution_11140_Hammer_of_Grimmold.txt
-# The C64 release has the solution's giant, but its map and some words differ
-# (ROLL GIANT, leave the inn by EAST); this script stops across the river.
+# The C64 release differs from the published solutions (CASA 11140 and 336):
+# drunken traveller with a crowbar, coffin lid for the dwarfs' bridge, Orc
+# uniform, flagon of wine, dentist's chair. Route derived from the game's own
+# database.
 # NE, NW, SE, SW: the game does not accept northeast etc.
 # key press: introduction
  
@@ -18,12 +18,19 @@ stand up
 # OUT gets you killed by the hooded men; EAST escapes
 east
 north
+kick stones
+get flint
 west
 examine giant
 roll giant
 get boots
 wear boots
 east
+# the traveller at the ravine drops a crowbar
+north
+steady traveller
+get crowbar
+south
 south
 south
 east
@@ -37,4 +44,266 @@ sw
 east
 # key press: the crossing
  
-score
+north
+east
+north
+open coffin
+examine coffin
+get cross
+get lid
+west
+north
+west
+north
+look under hut
+get stone
+east
+get lamp
+light lamp
+west
+nw
+remove boots
+drop boots
+east
+give stone
+get axe
+west
+north
+hit door
+# key press: the door collapses
+ 
+drop axe
+west
+examine landlord
+get keys
+get note
+read note
+drop note
+move landlord
+# key press
+ 
+unlock trapdoor
+examine floor
+get hood
+wear hood
+down
+unlock chest
+examine chest
+get sunstone
+wear sunstone
+up
+drop keys
+drop flint
+east
+north
+east
+ne
+east
+# the troll
+north
+cast light
+# key press
+ 
+hit troll
+# key press
+ 
+get dust
+drop crowbar
+east
+# the dark cave: hooded men, sacks with an Orc uniform and a knife
+south
+south
+east
+east
+# key press
+ 
+examine sacks
+get uniform
+examine uniform
+get knife
+wear uniform
+west
+west
+north
+north
+# the wizard
+north
+cast light
+# key press
+ 
+get rope
+remove sunstone
+drop sunstone
+remove hood
+drop hood
+ne
+say grimmold
+give lid
+# key press: the bridge
+ 
+north
+throw rope
+# key press
+ 
+up
+# key press
+ 
+examine nest
+get diamond
+down
+get rope
+south
+sw
+south
+west
+south
+# the oak tree
+up
+in tree
+down
+east
+east
+smell rubbish
+get cheese
+up
+throw rope
+# key press
+ 
+up
+get rope
+up
+# the Citadel (uniform worn against the patrols); eight things at most, so
+# the dust and the rope wait here
+drop dust
+drop rope
+east
+north
+examine grille
+pull string
+get flagon
+south
+east
+east
+south
+se
+north
+east
+give diamond
+# key press
+ 
+get key
+up
+west
+south
+south
+# key press: the chute to the armoury
+ 
+fill flagon
+north
+east
+north
+place flagon
+# the Orc takes five turns to get drunk
+examine orc
+examine orc
+examine orc
+examine orc
+examine orc
+examine orc
+get corkscrew
+down
+unlock chains
+# key press
+ 
+get onion
+up
+south
+west
+west
+west
+up
+north
+unlock door
+east
+throw cross
+# key press
+ 
+get vampire
+west
+south
+south
+unlock door
+east
+give cheese
+# key press
+ 
+cut tail
+get tail
+west
+south
+east
+east
+north
+unlock door
+west
+pull cork
+# key press
+ 
+drop corkscrew
+get wish
+east
+north
+north
+unlock door
+west
+peel onion
+# key press
+ 
+get scale
+east
+# key press: an Orc patrol passes (random, fixed by the seed)
+ 
+south
+west
+south
+# the dentist's chair
+sit
+stand
+place vampire
+get forceps
+pull tooth
+drop forceps
+north
+west
+up
+read sign
+north
+drop tail
+drop wish
+drop scale
+drop tooth
+drop knife
+drop key
+south
+down
+west
+west
+down
+get dust
+get rope
+up
+east
+east
+up
+north
+press bell
+north
+throw dust
+# key press
+ 
+throw rope
+# key press
+ 
+get hammer
+north
+give hammer

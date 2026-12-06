@@ -14,7 +14,9 @@ examine machine
 buy condom
 get condom
 south
-buy drink
+# GET DRINK, not BUY DRINK: the disk release's BUY DRINK entry lacks the
+# PLUS 11 1 that lets you go down the drain; GET DRINK has it in both
+get drink
 east
 examine car
 look
