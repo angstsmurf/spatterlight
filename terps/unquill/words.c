@@ -90,13 +90,16 @@ static size_t word_pool_len, word_pool_size;
 #define W_EDGE 2	/* seen across a row's end: perhaps two words */
 static uchar letter_alone[256];	/* letters seen as words of their own */
 static int learning = 0;	/* learn_words() is probing */
-static char learn_word[WORD_MAX];
-static int learn_len = 0, learn_hyphen = 0;
-static int learn_trail = 0;	/* the last character was a hyphen after it */
-static int learn_fragment = 0;	/* it follows "word- ": "CON- " "CLUSA" */
-static int learn_edge = 0;	/* it runs across a row's end */
-static int learn_dash = -1;	/* where its one hyphen is; -2 for more */
-static int learn_run = 0;	/* letters since the last character not one */
+static struct {
+    char word[WORD_MAX];	/* the word being probed */
+    int len;
+    int hyphen;		/* it has a hyphen, or is too long: left out */
+    int trail;		/* the last character was a hyphen after it */
+    int fragment;	/* it follows "word- ": "CON- " "CLUSA" */
+    int edge;		/* it runs across a row's end */
+    int dash;		/* where its one hyphen is; -2 for more */
+    int run;		/* letters since the last character not one */
+} learn = { .dash = -1 };
 
 static unsigned word_hash(const char *w, int len)
 {
@@ -194,26 +197,26 @@ static void learn_end(void)
 {
     int i;
 
-    if (learn_len && !learn_hyphen && !learn_fragment && learn_len < WORD_MAX
-	&& (i = word_slot(learn_word, learn_len)) >= 0)
-	word_put(i, learn_word, learn_len, learn_edge ? W_EDGE : W_ROW);
-    else if (learn_dash > 0 && learn_dash < learn_len && !learn_edge
-	     && !learn_fragment && learn_len + 1 < WORD_MAX)
+    if (learn.len && !learn.hyphen && !learn.fragment && learn.len < WORD_MAX
+	&& (i = word_slot(learn.word, learn.len)) >= 0)
+	word_put(i, learn.word, learn.len, learn.edge ? W_EDGE : W_ROW);
+    else if (learn.dash > 0 && learn.dash < learn.len && !learn.edge
+	     && !learn.fragment && learn.len + 1 < WORD_MAX)
     {
 	/* "left-right" within a row */
 	char pair[WORD_MAX];
 
-	memcpy(pair, learn_word, learn_dash);
-	pair[learn_dash] = '-';
-	memcpy(pair + learn_dash + 1, learn_word + learn_dash,
-	       learn_len - learn_dash);
-	if ((i = word_slot(pair, learn_len + 1)) >= 0)
-	    word_put(i, pair, learn_len + 1, W_ROW);
+	memcpy(pair, learn.word, learn.dash);
+	pair[learn.dash] = '-';
+	memcpy(pair + learn.dash + 1, learn.word + learn.dash,
+	       learn.len - learn.dash);
+	if ((i = word_slot(pair, learn.len + 1)) >= 0)
+	    word_put(i, pair, learn.len + 1, W_ROW);
     }
-    if (learn_len)
-	learn_fragment = 0;
-    learn_len = learn_hyphen = learn_edge = 0;
-    learn_dash = -1;
+    if (learn.len)
+	learn.fragment = 0;
+    learn.len = learn.hyphen = learn.edge = 0;
+    learn.dash = -1;
 }
 
 /* A character of a text being learned, while probing. */
@@ -221,46 +224,46 @@ void learn_ch(char ch)
 {
     if (!learning)
 	return;
-    int fragment = learn_trail && ch == ' ';
+    int fragment = learn.trail && ch == ' ';
 
     if (ch == 8)
 	return;
-    learn_trail = ch == '-' && learn_len;
+    learn.trail = ch == '-' && learn.len;
     if (is_word_char(ch))
-	learn_run++;
+	learn.run++;
     else
     {
-	if (learn_run == 1)
-	    letter_alone[(uchar)learn_word[learn_len - 1]] = 1;
-	learn_run = 0;
+	if (learn.run == 1)
+	    letter_alone[(uchar)learn.word[learn.len - 1]] = 1;
+	learn.run = 0;
     }
     if (is_word_char(ch))
     {
-	if (learn_len && xpos == 0)
-	    learn_edge = 1;
-	if (learn_len < WORD_MAX - 1)
-	    learn_word[learn_len++] = (char)ascii_lower(ch);
+	if (learn.len && xpos == 0)
+	    learn.edge = 1;
+	if (learn.len < WORD_MAX - 1)
+	    learn.word[learn.len++] = (char)ascii_lower(ch);
 	else
-	    learn_hyphen = 1;	/* too long: left out */
+	    learn.hyphen = 1;	/* too long: left out */
     }
-    else if (ch == '-' && learn_len)
+    else if (ch == '-' && learn.len)
     {
-	learn_dash = learn_hyphen ? -2 : learn_len;
-	learn_hyphen = 1;
+	learn.dash = learn.hyphen ? -2 : learn.len;
+	learn.hyphen = 1;
     }
     else
 	learn_end();
     if (fragment)
-	learn_fragment = 1;
+	learn.fragment = 1;
 }
 
 static void learn_done(void)
 {
-    if (learn_run == 1 && learn_len)
-	letter_alone[(uchar)learn_word[learn_len - 1]] = 1;
-    learn_run = 0;
+    if (learn.run == 1 && learn.len)
+	letter_alone[(uchar)learn.word[learn.len - 1]] = 1;
+    learn.run = 0;
     learn_end();
-    learn_trail = learn_fragment = 0;
+    learn.trail = learn.fragment = 0;
 }
 
 static void learn_loc(uchar n) { oneitem(loctab, n); learn_done(); }

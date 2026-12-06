@@ -433,7 +433,7 @@ narrower case, which that decision did not cover.
       `op_back_over`, `op_track_words` and `op_row_end`, called in the old
       order; opch32 is about 70 lines. op_flush's chain is
       `edge_flush_hyphen`, with braces in place of the comma expressions.*
-- [ ] **Each cluster as a struct** (`static struct { ... } pad, edge,
+- [x] **Each cluster as a struct** (`static struct { ... } pad, edge,
       learn;`) with one reset each, per §4. `probe()` saves and restores
       five globals by hand; with `xpos`, `op_space`, `op_linefeed`,
       `op_keep_space` in one `struct column` it is one copy. screen.c's
@@ -446,7 +446,10 @@ narrower case, which that decision did not cover.
       and status_bar (which now puts `op_keep_space` back too; nothing in
       the suite changed), and `op_at_line_start()` names the three lines in
       screen.c and input.c. The globals keep their names, used in many
-      places. The pad/edge/learn clusters as structs are still to do.*
+      places.* *Done:* output.c's padding and row-end statics are `pad`
+      and `edge`, words.c's probe of a word is `learn`, each one struct.
+      No resets were added: §4's audit found none of them stale, and
+      `pad_reset` clears only what a line feed ends, as before.
 - [x] **The row-join rule exists twice.** `screen_print_prose` (screen.c
       578–653) re-implements for laid-out rows what the padding tracker and
       the edge code in output.c do for a stream: "a row runs on unless a
