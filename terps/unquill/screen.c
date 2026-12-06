@@ -157,16 +157,6 @@ void status_begin(void)
 }
 
 
-/* Whether VoiceOver is running: then letters stay text, which it can read,
- * even inside a picture. */
-int voiceover(void)
-{
-#ifdef SPATTERLIGHT
-    return gli_voiceover_on;
-#else
-    return 0;
-#endif
-}
 
 /* Print a row; a drop cap at column `cap` has `bottom` as its lower half.
  * The cells cell_in_picture() names are drawn in their colours, as a

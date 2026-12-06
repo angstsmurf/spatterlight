@@ -72,8 +72,7 @@ typedef struct
     int fed;				/* whether a line feed ended it */
 } screen_row;
 
-/* Whether VoiceOver is running: then letters stay text, which it can read,
- * even inside a picture. */
+/* Whether VoiceOver is running (settings.c). */
 int voiceover(void);
 
 /* --- layout.c: a screen's rows, and what each is -------------------------- */

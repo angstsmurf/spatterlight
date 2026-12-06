@@ -1034,11 +1034,7 @@ void draw_location_graphic(uchar loc)
 
     if (arch != ARCH_SPECTRUM)
 	return;
-#ifdef SPATTERLIGHT
-    if (!gli_enable_graphics)
-	return;
-#endif
-    if (!glk_gestalt(gestalt_Graphics, 0))
+    if (!setting_graphics() || !glk_gestalt(gestalt_Graphics, 0))
 	return;
 
     if (vises_detect())

@@ -119,9 +119,15 @@ int save_origin_read(strid_t str, char *from, size_t cap);
 glui32 pic_flash_interval(void);	/* illustrator.c */
 void pic_flash_advance(glui32 ms);	/* illustrator.c */
 void do_pause(glui32 millisecs);
+void beep(uchar pitch, uchar duration);	/* BEEP (input.c) */
 #ifdef SPATTERLIGHT
 void win_beep_spectrum(int pitch, int duration);
 #endif
+
+/* The player's settings (settings.c). */
+int setting_graphics(void);	/* pictures are on */
+int setting_delays(void);	/* pauses are on */
+int setting_slowdraw(void);	/* draw pictures slowly, as the original */
 
 /* The Glk library's settings. */
 extern glui32 gli_determinism;	/* deterministic, for tests */

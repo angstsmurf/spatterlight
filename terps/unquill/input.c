@@ -57,17 +57,34 @@ static void wait_for_input(event_t *ev, int timer_ends)
  * the user's "delays" preference and libraries without timer support (such as
  * the stdio CLI harness) return at once; in addition a keypress cuts the pause
  * short and skips any remaining pauses until the next command is entered. */
+/* BEEP: a note of `pitch` (as the Spectrum's BEEP takes it) lasting
+ * `duration` centiseconds. In Spatterlight the Spectrum's tone is played,
+ * the sound system queueing each note to start when the previous one ends,
+ * so the interpreter does not have to block to keep a tune's rhythm.
+ * Elsewhere the terminal bell, which has one pitch, rings, and the note's
+ * length is waited out so that a tune keeps its rhythm: the old code
+ * rounded every note up to a whole second, and the 15-note intro tune in
+ * Bored of the Rings dragged on for 15 s instead of about 2.4. */
+void beep(uchar pitch, uchar duration)
+{
+#ifdef SPATTERLIGHT
+    screen_flush();
+    win_beep_spectrum(pitch, duration);
+#else
+    (void)pitch;
+    fputc(7, stderr);
+    fflush(stderr);
+    do_pause((glui32)duration * 10);
+#endif
+}
+
 void do_pause(glui32 millisecs)
 {
     event_t ev;
 
     if (millisecs == 0 || skip_pauses)
 	return;
-#ifdef SPATTERLIGHT
-    if (!gli_sa_delays)
-	return;
-#endif
-    if (!glk_gestalt(gestalt_Timer, 0))
+    if (!setting_delays() || !glk_gestalt(gestalt_Timer, 0))
 	return;
 
     /* The pause borrows the timer from a flashing picture, so it waits in

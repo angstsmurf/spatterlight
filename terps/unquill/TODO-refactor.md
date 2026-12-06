@@ -562,13 +562,20 @@ narrower case, which that decision did not cover.
       `expch` already is; the predicates then have no arch tests.
 - [ ] `SCREEN_COLS` (display.h) tests `arch` at each use; a variable set
       with the decoder above.
-- [ ] `voiceover()` has a forward declaration at 178 and its body at 326;
+- [x] `voiceover()` has a forward declaration at 178 and its body at 326;
       move it up. It is one of seven `#ifdef SPATTERLIGHT` blocks, all of
       which read a `gli_*` setting: put them in one `settings.h`/`.c`
       (`setting_graphics()`, `setting_delays()`, `setting_voiceover()`,
       `setting_slowdraw()`) so the interpreter files have no ifdefs. The
       two adjacent `#ifdef`/`#ifndef` blocks in ACT_BEEP (condact.c) become
       a `beep(pitch, duration)` in input.c.
+      *Done:* settings.c has `setting_graphics()`, `setting_delays()`,
+      `setting_slowdraw()` and `voiceover()` (kept by that name: layout.c
+      and layoutcheck's stub use it), each with what it is outside
+      Spatterlight. input.c, illustrator.c and loadscreen.c lose their
+      ifdefs; ACT_BEEP calls `beep(pitch, duration)` in input.c. The
+      ifdef round `garglk_set_program_name` in unquill.c stays: it is not
+      a setting.
 - [x] `sb_putc` silently drops the character when `realloc` fails (53).
       Every other allocation failure in the loader dies. Pick one.
       *Done:* it dies, as the loader does.

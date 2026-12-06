@@ -49,14 +49,12 @@ void show_zx_loadscreen(void)
 
     if (!zxloadscreen)
 	return;
-#ifdef SPATTERLIGHT
-    if (!gli_enable_graphics)
+    if (!setting_graphics())
     {
 	free(zxloadscreen);
 	zxloadscreen = NULL;
 	return;
     }
-#endif
     if (!glk_gestalt(gestalt_Graphics, 0) || ZXScreenIsBlackOnWhite(zxloadscreen))
     {
 	free(zxloadscreen);
@@ -90,10 +88,8 @@ void show_zx_loadscreen(void)
 		keywin = zx_gw;
 	}
 
-#ifdef SPATTERLIGHT
 	/* Revealed slowly only when both slow drawing and delays are on */
-	slow = gli_slowdraw && gli_sa_delays;
-#endif
+	slow = setting_slowdraw() && setting_delays();
 	/* unquill uses the authentic ZX RGB palette and sits the picture a
 	 * little above centre (vcentre divisor 3); a NULL order reveals it
 	 * linearly, top to bottom, as a real Spectrum loaded from tape. */
