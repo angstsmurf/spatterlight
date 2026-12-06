@@ -639,9 +639,10 @@ static void report_parts(void)
 		   early_counts[1], early_counts[2], screen_colours);
 	glk_printf(" runner pause %d nouns %d inkpen %d inks %d rampause %d"
 		   " wraps %d clock %d %d %d %d koi7 %d lower %d wedge %d\n",
-		   pause_functions, extra_nouns, cpc_ink_pen, cpc_runner_inks,
-		   cpc_ram_pause, runner_wraps, zx_clock, zx_clock_hour,
-		   zx_clock_day, zx_clock_frames, koi7, vocab_lower,
+		   runner.pause_functions, runner.extra_nouns,
+		   runner.cpc.ink_pen, runner.cpc.inks, runner.cpc.ram_pause,
+		   runner.wraps, runner.clock, runner.clock_hour,
+		   runner.clock_day, runner.clock_frames, koi7, vocab_lower,
 		   wedge_loaded());
 	glk_printf(" memory %08lx screen %08lx\n",
 		   fnv1a_more(2166136261UL, zxmemory, len),

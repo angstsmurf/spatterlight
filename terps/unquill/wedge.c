@@ -234,11 +234,11 @@ static void print_text(unsigned a)
     size_t n = expand(a, t, sizeof t), i;
     int cap = 1, space = 0, quote = 0;	/* space: 1 after a word, 2 a mark */
     int held = 0;			/* the letters of the word so far */
-    char wraps = runner_wraps;
+    char wraps = runner.wraps;
 
     /* The wedge lays out whole words: the text goes out as it is, and
      * the window wraps it. */
-    runner_wraps = 1;
+    runner.wraps = 1;
     for (i = 0; i < n; i++)
     {
 	uchar c = t[i], letter;
@@ -306,7 +306,7 @@ static void print_text(unsigned a)
 	}
     }
     opch32('\n');
-    runner_wraps = wraps;
+    runner.wraps = wraps;
 }
 
 static unsigned pointer(int bank, uchar n)
@@ -356,7 +356,7 @@ static int has_colon(uchar n)
 }
 
 /* One object of a list: ", " between them (0x6420, 0x649A). The lists
- * are printed as the wedge's texts are, with runner_wraps set: oneitem()
+ * are printed as the wedge's texts are, with runner.wraps set: oneitem()
  * starts each text at column 0, where a space (as " which you are
  * wearing" starts with) would be dropped. */
 static void list_item(uchar n, int *count, int *colon)
@@ -386,12 +386,12 @@ void wedge_objects(void)
     int count = 0, colon = 0, sentences = wedge_sentences();
     uchar n;
 
-    char wraps = runner_wraps;
+    char wraps = runner.wraps;
 
     if (!wedge_loaded() || flags[2])
 	return;
     flags[2] = 1;
-    runner_wraps = 1;
+    runner.wraps = 1;
     for (n = 0; n < nobj; n++)
     {
 	if (objpos[n] != CURLOC)
@@ -411,7 +411,7 @@ void wedge_objects(void)
 	opch32('.');
 	opch32('\n');
     }
-    runner_wraps = wraps;
+    runner.wraps = wraps;
 }
 
 /* INVEN (0x649A, 0x6480): "You have" and the objects in a list. Returns 1
@@ -420,12 +420,12 @@ void wedge_objects(void)
 int wedge_inventory(void)
 {
     int count = 0, colon = 0;
-    char wraps = runner_wraps;
+    char wraps = runner.wraps;
     uchar n;
 
     if (!wedge_loaded())
 	return 0;
-    runner_wraps = 1;
+    runner.wraps = 1;
     for (n = 0; n < nobj; n++)
     {
 	if (objpos[n] != LOC_CARRIED && objpos[n] != LOC_WORN)
@@ -441,6 +441,6 @@ int wedge_inventory(void)
 	opch32('.');
 	opch32('\n');
     }
-    runner_wraps = wraps;
+    runner.wraps = wraps;
     return count != 0;
 }

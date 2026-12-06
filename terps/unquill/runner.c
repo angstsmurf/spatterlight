@@ -39,6 +39,8 @@
 #include "codescan.h"
 #include "cpcfind.h"
 
+struct runner runner;
+
 /* Where an early Spectrum runner keeps its system messages, from its own
  * code, or 0. The routine that prints one starts it with LD HL,sysbase
  * after a CP 0xFD; JR NC: 0x6273 in Sub Sunk, at 0x69DB, as the fixed place
@@ -121,8 +123,8 @@ static int countdown_runner_clock(ushort zxptr)
     {
 	if (!code_at(zxmemory, mem_size, a - mem_base, tick, PAT_LEN(tick)))
 	    continue;
-	zx_clock = ZX_CLOCK_COUNTDOWN;
-	zx_clock_frames = zmem(zword(a + 5));
+	runner.clock = ZX_CLOCK_COUNTDOWN;
+	runner.clock_frames = zmem(zword(a + 5));
 	return 1;
     }
     return 0;
@@ -143,7 +145,7 @@ static void early_runner_clock(ushort zxptr)
 	0x21, 0x1B, 0x5B, 0x3E, 0x3C, 0x34, 0xBE };	/* CP (HL) */
     ushort a, found = 0;
 
-    zx_clock = ZX_CLOCK_NONE;
+    runner.clock = ZX_CLOCK_NONE;
     if (countdown_runner_clock(zxptr))
 	return;
     for (a = mem_base; a + 16 < zxptr; a++)
@@ -152,9 +154,9 @@ static void early_runner_clock(ushort zxptr)
     for (a = mem_base; found && a + 21 < zxptr; a++)
 	if (code_at(zxmemory, mem_size, a - mem_base, start, PAT_LEN(start)))
 	{
-	    zx_clock = ZX_CLOCK_BAJKE;
-	    zx_clock_hour = zmem(a + 2);
-	    zx_clock_day = zmem(a + 4);
+	    runner.clock = ZX_CLOCK_BAJKE;
+	    runner.clock_hour = zmem(a + 2);
+	    runner.clock_day = zmem(a + 4);
 	    return;
 	}
 }
@@ -163,9 +165,6 @@ static void early_runner_clock(ushort zxptr)
  * of its own in place of the runner's loop at 0x67B5. In both a byte with
  * bit 7 set is an entry of a dictionary, number code & 0x7F, stored plain
  * after that routine. */
-char early_pack;		/* PACK_NONE, PACK_KELER or PACK_FIRELANCE */
-ushort early_dict;		/* the dictionary of its entries */
-char runner_wraps;		/* Firelance's does not split words */
 
 /* Where an early Spectrum runner loads the address of each system message,
  * with LD HL,addr, or 0 if this one does not. */
@@ -186,7 +185,6 @@ static const ushort strumpf_sys_site[EARLY_SYSMESS] = {
     0,      0,      0,      0x6616, 0,      0,      0x6668, 0x6671,
     0x667A, 0x66A5, 0,      0x6870, 0
 };
-const ushort *early_sys_sites;
 
 static int runner_has(ushort addr, const short *code, size_t len)
 {
@@ -214,23 +212,23 @@ static void early_text_detect(void)
     if (runner_has(0x67B5, keler, PAT_LEN(keler))
 	&& runner_has(0x6D84, keler_dict, PAT_LEN(keler_dict)))
     {
-	early_pack = PACK_KELER;
-	early_dict = zword(0x6D84 + PAT_LEN(keler_dict));
+	runner.pack = PACK_KELER;
+	runner.dict = zword(0x6D84 + PAT_LEN(keler_dict));
     }
     else if (runner_has(0x67B5, lance, PAT_LEN(lance))
 	&& runner_has(0x6D3B, lance_dict, PAT_LEN(lance_dict)))
     {
-	early_pack = PACK_FIRELANCE;
-	runner_wraps = 1;
-	early_dict = zword(0x6D3B + PAT_LEN(lance_dict));
+	runner.pack = PACK_FIRELANCE;
+	runner.wraps = 1;
+	runner.dict = zword(0x6D3B + PAT_LEN(lance_dict));
     }
-    early_sys_sites = NULL;
+    runner.sys_sites = NULL;
     if (zmem(early_sys_site[0]) == 0x21
 	&& zword(early_sys_site[0] + 1) == sysbase)
-	early_sys_sites = early_sys_site;
+	runner.sys_sites = early_sys_site;
     else if (zmem(strumpf_sys_site[0]) == 0x21
 	&& zword(strumpf_sys_site[0] + 1) == sysbase)
-	early_sys_sites = strumpf_sys_site;
+	runner.sys_sites = strumpf_sys_site;
 }
 
 /* Whether the runner has the extra PAUSE functions (selected by flag 28):
@@ -243,13 +241,14 @@ static void early_text_detect(void)
  * table at 0x1580 in The Lost Phirious; the same bytes are in every CPC
  * Quill file of the corpus). Lost Phirious 2's GET ROBOT sets flag 28 to 1
  * before a PAUSE, and FIX ROBOT then needs it still 1. The later CPC runner's
- * PAUSE 255 and 254 are RAMsave and RAMload instead (cpc_ram_pause): 2. */
+ * PAUSE 255 and 254 are RAMsave and RAMload instead (runner.cpc.ram_pause):
+ * 2. */
 static char find_pause_functions(void)
 {
     static const short patch[] = { 0x3A, 0x1C, 0x5B, 0xFE };  /* LD A,(0x5B1C); CP */
 
     if (arch == ARCH_CPC)
-	return cpc_ram_pause ? 2 : 0;
+	return runner.cpc.ram_pause ? 2 : 0;
     if (arch != ARCH_SPECTRUM)
 	return 0;
     return (char)code_has(zxmemory, sizeof zxmemory, patch, PAT_LEN(patch));
@@ -340,9 +339,9 @@ static int has_ram_pause(const uchar *buf, size_t len)
  * with PAUSE. The loaders call it, since the runner is below mem_base. */
 void runner_cpc(const uchar *buf, size_t len)
 {
-    cpc_ink_pen = (char)cpc_has_ink_pen(buf, len);
-    cpc_runner_inks = (char)has_runner_inks(buf, len);
-    cpc_ram_pause = (char)has_ram_pause(buf, len);
+    runner.cpc.ink_pen = (char)cpc_has_ink_pen(buf, len);
+    runner.cpc.inks = (char)has_runner_inks(buf, len);
+    runner.cpc.ram_pause = (char)has_ram_pause(buf, len);
 }
 
 /* Everything the runner says about itself, from its code, for the
@@ -351,13 +350,11 @@ void runner_cpc(const uchar *buf, size_t len)
  * game, the place after the UDGs) gives it. */
 void runner_detect(ushort db)
 {
+    struct cpc_runner cpc = runner.cpc;	/* the loader's */
     ushort base;
 
-    zx_clock = ZX_CLOCK_NONE;
-    early_pack = PACK_NONE;
-    early_dict = 0;
-    early_sys_sites = NULL;
-    runner_wraps = 0;
+    memset(&runner, 0, sizeof runner);
+    runner.cpc = cpc;
     if (!dbver && arch == ARCH_SPECTRUM)
     {
 	if ((base = early_runner_sysbase(db)) != 0)
@@ -365,6 +362,6 @@ void runner_detect(ushort db)
 	early_runner_clock(db);
 	early_text_detect();
     }
-    pause_functions = find_pause_functions();
-    extra_nouns = find_extra_nouns();
+    runner.pause_functions = find_pause_functions();
+    runner.extra_nouns = find_extra_nouns();
 }

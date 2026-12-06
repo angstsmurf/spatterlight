@@ -50,7 +50,7 @@ static int c64_row_wrap(ushort addr, uchar last)
 /* Fortress of Keler's entries end in a 0. */
 static void keler_entry(uchar n)
 {
-    ushort d = early_dict;
+    ushort d = runner.dict;
     uchar c;
 
     while (n--)
@@ -80,7 +80,7 @@ static void lance_char(uchar c)
 
 static void lance_entry(uchar n)
 {
-    ushort d = early_dict;
+    ushort d = runner.dict;
 
     while (n--)
 	while (!(zmem(d++) & 0x80))
@@ -135,9 +135,9 @@ static void print_text_at(ushort addr)
 		opch32(' ');	/* the rest of the row, as padding */
 	    continue;
 	}
-	if (early_pack == PACK_KELER && (cch & 0x80))
+	if (runner.pack == PACK_KELER && (cch & 0x80))
 	    keler_entry(cch & 0x7F);
-	else if (early_pack == PACK_FIRELANCE)
+	else if (runner.pack == PACK_FIRELANCE)
 	    lance_code(cch, addr);
 	else
 	    expch(cch);
@@ -170,9 +170,9 @@ void sysmess_text(uchar sysno)
 	oneitem(sysbase, sysno);
 	return;
     }
-    if (early_sys_sites && sysno < EARLY_SYSMESS)
+    if (runner.sys_sites && sysno < EARLY_SYSMESS)
     {
-	ushort site = early_sys_sites[sysno];
+	ushort site = runner.sys_sites[sysno];
 
 	if (!site)
 	    return;

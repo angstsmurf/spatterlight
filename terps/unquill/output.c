@@ -240,7 +240,7 @@ static FILE *raw_log_file(void)
 	if (path)
 	    log = fopen(path, "w");
 	if (log)
-	    fprintf(log, "# %d %d\n", SCREEN_COLS, runner_wraps);
+	    fprintf(log, "# %d %d\n", SCREEN_COLS, runner.wraps);
     }
     return log;
 }
@@ -852,7 +852,7 @@ void opch32(char ch)
 	edge_next = ch;
 	op_flush();
     }
-    hyphen_edge = ch == '-' && op_word_len && !runner_wraps && !edge_holding
+    hyphen_edge = ch == '-' && op_word_len && !runner.wraps && !edge_holding
 	&& (xpos == SCREEN_COLS - 1 || xpos == SCREEN_COLS - 2);
     if (hyphen_edge)
     {
@@ -897,7 +897,7 @@ void opch32(char ch)
      * nothing printed can be taken back, it prints nothing. */
     if (!(space && ch == ' ') && !(linefeed && ch == '\n')
 	&& !(xpos == 0 && ch == ' ' && !op_keep_space
-	     && (!runner_wraps || linefeed))
+	     && (!runner.wraps || linefeed))
 	&& !hyphen_edge && !swallow && ch != 8)
 	op_put(ch);
     op_keep_space = 0;
@@ -951,7 +951,7 @@ void opch32(char ch)
 	 * for it */
 	if (hyphen_edge)
 	    ;			/* held back, with what comes next */
-	else if (!space && !runner_wraps)
+	else if (!space && !runner.wraps)
 	{
 	    if (is_letter(ch) && (!edge_holding
 		    || edge_word(edge_left, edge_left_len, NULL, 0)))
@@ -965,7 +965,7 @@ void opch32(char ch)
 		put_ch(' ');
 	}
 	xpos = 0;
-	pad_track(ch, col, !runner_wraps);
+	pad_track(ch, col, !runner.wraps);
 	col = -1;
     }
 

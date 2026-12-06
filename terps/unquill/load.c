@@ -245,9 +245,7 @@ struct parts
     uchar *img;		/* the memory of the part to play */
     int wanted, found;
     uchar arch;		/* and the machine it is for */
-    char ink_pen;	/* its runner's INK, on the CPC (cpc_ink_pen) */
-    char runner_inks;	/* and where its inks start (cpc_runner_inks) */
-    char ram_pause;	/* and its PAUSE 255/254 (cpc_ram_pause) */
+    struct cpc_runner cpc;	/* and what its runner does, on the CPC */
     ushort mem_base, mem_size;
 };
 
@@ -277,9 +275,7 @@ static int parts_add(struct parts *p, size_t header)
 	return 0;
     memcpy(p->img, zxmemory, sizeof(zxmemory));
     p->arch = arch;
-    p->ink_pen = cpc_ink_pen;
-    p->runner_inks = cpc_runner_inks;
-    p->ram_pause = cpc_ram_pause;
+    p->cpc = runner.cpc;
     p->mem_base = mem_base;
     p->mem_size = mem_size;
     return 1;
@@ -292,9 +288,7 @@ static void parts_end(struct parts *p, const char *medium)
     {
 	memcpy(zxmemory, p->img, sizeof(zxmemory));
 	arch = p->arch;
-	cpc_ink_pen = p->ink_pen;
-	cpc_runner_inks = p->runner_inks;
-	cpc_ram_pause = p->ram_pause;
+	runner.cpc = p->cpc;
 	mem_base = p->mem_base;
 	mem_size = p->mem_size;
 	tape_parts = p->found;

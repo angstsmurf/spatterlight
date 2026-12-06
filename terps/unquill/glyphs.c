@@ -574,7 +574,7 @@ void cpc_inks_reset(void)
 
     for (i = 0; i < 4; i++)
 	cpc_inks[i] = firmware[i];
-    if (arch == ARCH_CPC && cpc_runner_inks)
+    if (arch == ARCH_CPC && runner.cpc.inks)
 	for (i = 0; i < 4; i++)
 	    cpc_set_ink((uchar)i, zmem((ushort)(0x1BCC + i)));
 }

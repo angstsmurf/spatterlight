@@ -114,7 +114,7 @@ int act_operands(uchar code)
     case ACT_LET: case ACT_BEEP:
 	return 2;
     case ACT_INK:	/* the pen and the colour, as ACT_INK takes them */
-	return arch == ARCH_CPC && !cpc_ink_pen ? 2 : 1;
+	return arch == ARCH_CPC && !runner.cpc.ink_pen ? 2 : 1;
     default:
 	return 1;
     }
@@ -304,7 +304,7 @@ uchar runact(ushort ccond,uchar noun)
 	    cdone=2;
 	    break;
 	case ACT_TURNS:
-	    if (zx_clock == ZX_CLOCK_BAJKE)
+	    if (runner.clock == ZX_CLOCK_BAJKE)
 	    {
 		status_bar(clock_status, 1);	/* at AT 0,1 */
 		break;
@@ -367,7 +367,7 @@ uchar runact(ushort ccond,uchar noun)
 	    break;
 	case ACT_PAUSE: /* and extra functions */
 	    n=zmem(++ccond);
-	    if (pause_functions == 2 && n >= 254)
+	    if (runner.pause_functions == 2 && n >= 254)
 	    {
 		/* The later CPC runner's PAUSE 255 is RAMsave, 254 RAMload;
 		 * both then describe the room, and 254 with nothing saved is
@@ -385,7 +385,7 @@ uchar runact(ushort ccond,uchar noun)
 		    cdone=2;
 		break;
 	    }
-	    if (pause_functions == 1 && dbver > 0 && flags[28] < 0x17)
+	    if (runner.pause_functions == 1 && dbver > 0 && flags[28] < 0x17)
 	    {
 		uchar ybrk=1;
 		switch(flags[28])
@@ -467,7 +467,7 @@ uchar runact(ushort ccond,uchar noun)
 	    do_pause((glui32)n * 1000);
 	    break;
 	case ACT_INK:
-	    if (arch == ARCH_CPC && !cpc_ink_pen)
+	    if (arch == ARCH_CPC && !runner.cpc.ink_pen)
 	    {
 		/* INK pen, colour: SCR SET INK (Sub Sunk's 0x139D) */
 		cpc_set_ink(zmem((ushort)(ccond + 1)), zmem((ushort)(ccond + 2)));
@@ -481,7 +481,7 @@ uchar runact(ushort ccond,uchar noun)
 	case ACT_PAPER:
 	    /* On a CPC runner whose INK sets pen 1, PAPER sets pen 0's ink
 	     * (Wolfman's 0x13FB); the others skip it. */
-	    if (arch == ARCH_CPC && cpc_ink_pen)
+	    if (arch == ARCH_CPC && runner.cpc.ink_pen)
 		cpc_set_ink(0, zmem((ushort)(ccond + 1)));
 	    ++ccond;
 	    break;

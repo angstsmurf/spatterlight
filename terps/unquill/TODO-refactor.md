@@ -240,7 +240,7 @@ whatever file needed it first:
 The first pass decided against database and game-state structs. This is a
 narrower case, which that decision did not cover.
 
-- [ ] **A `Runner` (or `traits`) struct for the quirk flags.** These are
+- [x] **A `Runner` (or `traits`) struct for the quirk flags.** These are
       separate `char` globals set by detection and read by the interpreter:
       `pause_functions`, `extra_nouns`, `cpc_ink_pen`, `cpc_runner_inks`,
       `cpc_ram_pause`, `runner_wraps` (defined in text.c 57), `zx_clock*`,
@@ -255,6 +255,14 @@ narrower case, which that decision did not cover.
         does that, so this is a latent fault, not a failing test.)
         *`runner_detect` now clears these; the CPC traits are still only
         set, by the CPC loaders.*
+      *Done: `struct runner runner` (unquill.h, defined in runner.c) holds
+      the PAUSE extras, extra nouns, wraps, the clock, the early packing
+      and system message sites, and a `struct cpc_runner cpc` that the
+      loaders fill and `struct parts` keeps as one member.
+      `runner_detect` clears all but `cpc` with one `memset`. Left out on
+      purpose: `koi7` and `vocab_lower` (the font's, set by font.c),
+      `early_counts` (the database's, set by the loader) and `c64_saves`
+      (a user option).*
       - `struct parts` keeps the candidate's traits with one member instead
         of three (`ink_pen`, `runner_inks`, `ram_pause`), and the next trait
         added does not need `parts_add`/`parts_end` edited.

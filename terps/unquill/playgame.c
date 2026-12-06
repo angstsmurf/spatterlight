@@ -305,14 +305,14 @@ void initgame(void)
     obase = postab; /* Object initial positions table */
     for (n = 0; n < 36; n++) flags[n] = 0;
 
-    if (zx_clock)
+    if (runner.clock)
     {
 	/* As the runner starts it, then sets flags 26 and 27 to 1. */
 	flags[26] = 1;
 	flags[27] = 1;
-	flags[28] = zx_clock == ZX_CLOCK_BAJKE ? zx_clock_hour : 60;
-	flags[29] = zx_clock == ZX_CLOCK_BAJKE ? zx_clock_day : 60;
-	clock_frames = zx_clock_frames;
+	flags[28] = runner.clock == ZX_CLOCK_BAJKE ? runner.clock_hour : 60;
+	flags[29] = runner.clock == ZX_CLOCK_BAJKE ? runner.clock_day : 60;
+	clock_frames = runner.clock_frames;
 	clock_last = time(NULL);
     }
 
@@ -718,13 +718,13 @@ static void countdown_frames(long frames)
  * after LOAD (0x65A0). The time the file dialog took does not count. */
 void clock_after_tape(long frames)
 {
-    if (zx_clock != ZX_CLOCK_COUNTDOWN)
+    if (runner.clock != ZX_CLOCK_COUNTDOWN)
 	return;
     clock_last = time(NULL);
     countdown_frames(frames);
 }
 
-/* Move the runner's clock on (see zx_clock) by the real seconds the
+/* Move the runner's clock on (see runner.clock) by the real seconds the
  * player took over a command, or by 10 in testing. Bajke's runner counts a
  * game minute for each; at the end of day 30 it resets the machine, and
  * here the game starts again. The countdown runner counts 50 frames a
@@ -735,7 +735,7 @@ static void clock_tick(void)
     long secs = gli_determinism ? 10 : (long)(now - clock_last);
 
     clock_last = now;
-    if (zx_clock == ZX_CLOCK_COUNTDOWN)
+    if (runner.clock == ZX_CLOCK_COUNTDOWN)
     {
 	if (secs > 0)
 	    countdown_frames(secs * 50);
@@ -769,7 +769,7 @@ static void read_command(char *buf, int cap)
      * Bajke. The input line has its own. */
     if (dbver == 0 && sysmess_has_letters(28)) sysmess(28);
     read_line(buf, cap);
-    if (zx_clock)
+    if (runner.clock)
 	clock_tick();
 }
 
@@ -907,7 +907,7 @@ void playgame(void)
 	VERB = verb;
 	noun = matchword(&p);
 	NOUN = noun;	/* 0xFF if there was none */
-	if (extra_nouns)	/* The Big Sleaze, Wolfman */
+	if (runner.extra_nouns)	/* The Big Sleaze, Wolfman */
 	{
 	    flags[25] = matchword(&p);
 	    flags[26] = matchword(&p);

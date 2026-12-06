@@ -129,19 +129,34 @@ extern char tempdir[];		/* the session's own temp folder, or "" */
 void gettempdir(void);		/* make tempdir; it goes at glk_exit() */
 #endif
 void text_init(void);		/* choose the text decoder, after loading */
-extern char runner_wraps;	/* its print routine wraps words itself */
 
 /* runner.c: what the runner's code says of it. */
-void runner_detect(ushort db);	/* after parse_header() */
-void runner_cpc(const uchar *buf, size_t len);	/* a CPC runner, by the loader */
-/* An early Spectrum runner that packs its text, with a dictionary of
- * entries, and where it loads each system message's address (EARLY_SYSMESS
- * of them), or NULL. */
 enum { PACK_NONE, PACK_KELER, PACK_FIRELANCE };
+/* An early runner's clock in flags 27-29: Bajke's minutes, hours and day,
+ * which a real second moves on a minute, and where it starts; or
+ * Kontrabant 2's seconds, minutes and hours, which count down from 60 in
+ * real time, and where its frame counter starts. */
+enum { ZX_CLOCK_NONE, ZX_CLOCK_BAJKE, ZX_CLOCK_COUNTDOWN };
 #define EARLY_SYSMESS 29
-extern char early_pack;
-extern ushort early_dict;
-extern const ushort *early_sys_sites;
+struct cpc_runner {		/* read by the CPC loaders (runner_cpc) */
+    char ink_pen;		/* INK has no pen operand */
+    char inks;			/* it starts its inks from 0x1BCC */
+    char ram_pause;		/* PAUSE 255/254 is RAMsave/RAMload */
+};
+struct runner {
+    char pause_functions;	/* PAUSE extras: 1 by flag 28, 2 CPC 255/254 */
+    char extra_nouns;		/* the 2nd and 3rd words go in flags 25-26 */
+    char wraps;			/* its print routine wraps words */
+    uchar clock, clock_hour, clock_day, clock_frames;	/* ZX_CLOCK_... */
+    char pack;			/* an early runner's: PACK_... */
+    ushort dict;		/* and the dictionary of its entries */
+    const ushort *sys_sites;	/* where an early runner loads each system
+				 * message's address (EARLY_SYSMESS), or NULL */
+    struct cpc_runner cpc;
+};
+extern struct runner runner;
+void runner_detect(ushort db);	/* after parse_header() */
+void runner_cpc(const uchar *buf, size_t len);	/* by the CPC loaders */
 
 char present(uchar);
 void listat(uchar);
@@ -198,12 +213,6 @@ extern FILE *infile;		/* the game file */
 
 /* The database header. */
 extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
-/* An early runner's clock in flags 27-29 (see runner.c):
- * Bajke's minutes, hours and day, which a real second moves on a minute,
- * and where it starts; or Kontrabant 2's seconds, minutes and hours, which
- * count down from 60 in real time, and where its frame counter starts. */
-enum { ZX_CLOCK_NONE, ZX_CLOCK_BAJKE, ZX_CLOCK_COUNTDOWN };
-extern uchar zx_clock, zx_clock_hour, zx_clock_day, zx_clock_frames;
 void clock_after_tape(long frames);
 extern char dbver;		/* 0: an early Spectrum game; 5: C64;
 				 * 10: a later Spectrum game, or CPC */
@@ -248,12 +257,7 @@ extern uchar *const objpos;	/* where each object is: flags + NFLAGS */
 extern uchar maxcar1;		/* the carrying capacity: later games can
 				 * change it as they go */
 extern uchar alsosee;		/* print "You can also see" */
-extern char pause_functions;	/* PAUSE extras: 1 by flag 28, 2 CPC 255/254 */
-extern char extra_nouns;	/* the 2nd and 3rd words go in flags 25, 26 */
-extern char cpc_ink_pen;	/* a CPC runner whose INK has no pen operand */
-extern char cpc_runner_inks;	/* one that starts its inks from 0x1BCC */
 extern int load_quiet;		/* load_game_file says nothing */
-extern char cpc_ram_pause;	/* one whose PAUSE 255/254 is RAMsave/RAMload */
 extern uchar fileid;		/* the save file's identity byte */
 extern uchar ramsave[STATE_LEN];	/* the RAMSAVE position */
 extern uchar ramsaved;		/* whether there is one */
