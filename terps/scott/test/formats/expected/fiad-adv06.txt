@@ -8,7 +8,7 @@ verbs        79 1bb91421
 nouns        79 77942425
 messages     97 35aa91da
 actions       1 190a55ad
-ti99impl   2006 7e76db8a
-ti99expl   1687 3e946f37
+ti99impl   1850 717dd898
+ti99expl   1531 3c09df60
 sysmess      71 5a67f1ac
 titletext   984 642f0b22

@@ -259,18 +259,36 @@ static void LoadTI994ADict(uint16_t table, int num_words,
     }
 }
 
-/* Copy the implicit (auto-run) action bytecode out of the game file.
-   Actions are stored as variable-length blocks: byte 0 is a tag and
-   byte 1 is the block length.  A zero length marks the last block,
-   whose own size is therefore not recorded, so everything up to the
-   end of the file is copied. */
-static void ReadTI99ImplicitActions(const DATAHEADER *dh)
+/* The end of the action bytecode that starts at `start`.  A zero
+   length byte marks the last block of a chain, whose own size is
+   therefore not recorded.  But the game data always ends with the
+   implicit actions, then the explicit actions, then the table of
+   per-verb pointers that p_explicit locates, so that table is where
+   the bytecode ends.  Stopping there rather than at the end of the
+   file keeps whatever the container padded its last sector with out
+   of the copies.  A file laid out some other way is copied to its
+   end. */
+static uint8_t *TI99ActionsEnd(const DATAHEADER *dh, const uint8_t *start)
 {
     uint8_t *endptr = entire_file + file_length;
+    size_t explicit_offset = FixAddress(READ_BE_UINT16(&dh->p_explicit));
+    if (explicit_offset < file_length && entire_file + explicit_offset > start)
+        return entire_file + explicit_offset;
+    return endptr;
+}
+
+/* Copy the implicit (auto-run) action bytecode out of the game file.
+   Actions are stored as variable-length blocks: byte 0 is a tag and
+   byte 1 is the block length.  The explicit actions that follow are
+   copied along with them (see TI99ActionsEnd()). */
+static void ReadTI99ImplicitActions(const DATAHEADER *dh)
+{
     uint8_t *block_start = entire_file + FixAddress(READ_BE_UINT16(&dh->p_implicit));
 
-    if (block_start >= endptr)
+    if (block_start >= entire_file + file_length)
         return;
+
+    uint8_t *endptr = TI99ActionsEnd(dh, block_start);
 
     ti99_implicit_extent = endptr - block_start;
     ti99_implicit_actions = MemAlloc(ti99_implicit_extent);
@@ -295,7 +313,7 @@ static void ReadTI99ExplicitActions(const DATAHEADER *dh)
     VerbActionOffsets = MemAlloc((dh->num_verbs + 1) * sizeof(uint8_t *));
 
     uint8_t *data_start = endptr;
-    uint8_t *data_end = entire_file;
+    uint8_t *highest = entire_file;
 
     for (int i = 0; i <= dh->num_verbs; i++) {
         VerbActionOffsets[i] = NULL;
@@ -312,16 +330,18 @@ static void ReadTI99ExplicitActions(const DATAHEADER *dh)
 
         if (scan < data_start)
             data_start = scan;
+        if (scan > highest)
+            highest = scan;
         VerbActionOffsets[i] = scan;
-
-        /* The last block of a chain has a zero length byte, so its own
-           size is not recorded: keep everything up to the end of the
-           file rather than cutting that block short. */
-        data_end = endptr;
     }
 
-    if (data_end <= data_start)
+    if (highest < data_start)
         return;
+
+    /* The last block of a chain has a zero length byte, so its own
+       size is not recorded: keep everything up to the verb table (see
+       TI99ActionsEnd()) rather than cutting that block short. */
+    uint8_t *data_end = TI99ActionsEnd(dh, highest);
 
     ti99_explicit_extent = data_end - data_start;
     ti99_explicit_actions = MemAlloc(ti99_explicit_extent);

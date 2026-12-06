@@ -8,7 +8,7 @@ verbs       134 c27ee909
 nouns       134 a8b1be16
 messages     98 e973b1ce
 actions       1 190a55ad
-ti99impl   1627 cf9ce167
-ti99expl   1623 195fe43b
+ti99impl   1336 0fcffd0b
+ti99expl   1332 4f1aaaa2
 sysmess      71 5a67f1ac
 titletext   984 83f74d60

@@ -8,7 +8,7 @@ verbs        82 24fe0216
 nouns        82 046a1120
 messages    103 39f6c793
 actions       1 190a55ad
-ti99impl   2410 d878f292
-ti99expl   1530 72025945
+ti99impl   2270 acaa7fde
+ti99expl   1390 ab8f45a7
 sysmess      71 5a67f1ac
 titletext   984 642f0b22

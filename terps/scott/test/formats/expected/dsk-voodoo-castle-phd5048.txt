@@ -8,7 +8,7 @@ verbs        88 302dfd7c
 nouns        88 be010903
 messages    100 7358466a
 actions       1 190a55ad
-ti99impl   74712 8e1f8fdf
-ti99expl   74578 93e6f355
+ti99impl   1428 2516ca73
+ti99expl   1294 610b96e7
 sysmess      71 5a67f1ac
 titletext   984 642f0b22

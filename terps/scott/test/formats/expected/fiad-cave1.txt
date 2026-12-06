@@ -8,7 +8,7 @@ verbs        61 c154accb
 nouns        61 90a27d4b
 messages     65 c46b7b61
 actions       1 190a55ad
-ti99impl   1870 5adfd10f
-ti99expl   1361 df6d627b
+ti99impl   1500 feb1ca1b
+ti99expl    991 4a4c9c8d
 sysmess      71 5a67f1ac
 titletext   984 480cc2c5
