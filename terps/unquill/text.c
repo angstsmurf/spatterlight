@@ -125,7 +125,7 @@ static void print_text_at(ushort addr)
     if (arch == ARCH_CPC)
 	set_attr(plain_attr());	/* each text starts in the plain colours */
     lance_capital = 0x20;
-    while (arch == ARCH_SPECTRUM || addr < mem_base + mem_size)
+    while (addr < MEM_END)
     {
 	if ((cch = 0xFF - zmem(addr++)) == text_term)
 	    break;

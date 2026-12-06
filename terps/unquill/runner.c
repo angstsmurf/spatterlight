@@ -23,8 +23,8 @@
  * text, keep a clock, have the PAUSE extras or the parser that fills
  * flags 25 and 26, and how a CPC runner sets its inks. Each is found by
  * looking for a piece of its code (codescan.h). runner_detect() does it
- * all once the database header is read; the CPC runner, which loads below
- * the memory UnQuill keeps, is read by the loaders with runner_cpc().
+ * all once the database header is read, from the 64K image the loader
+ * leaves, which has the CPC runner below the database too.
  *
  * Still elsewhere: the loaders' own scans (trd_set_chars, the action
  * numbering, the packers and loader stubs in load.c), the picture
@@ -280,28 +280,6 @@ static int has_extra_nouns(const uchar *buf, size_t len)
     return 0;
 }
 
-/* Whether the game's runner has that parser: in memory, or, as on a CPC
- * tape or disk, where the runner is a file of its own, in the game file. */
-static char find_extra_nouns(void)
-{
-    long pos = ftell(infile), len;
-    uchar *buf;
-    char found = 0;
-
-    if (has_extra_nouns(zxmemory, sizeof zxmemory))
-	return 1;
-    if (pos < 0 || fseek(infile, 0, SEEK_END) || (len = ftell(infile)) <= 0)
-	return 0;
-    if ((buf = malloc((size_t)len)) != NULL)
-    {
-	rewind(infile);
-	if (fread(buf, 1, (size_t)len, infile) == (size_t)len)
-	    found = (char)has_extra_nouns(buf, (size_t)len);
-	free(buf);
-    }
-    fseek(infile, pos, SEEK_SET);
-    return found;
-}
 
 /* Whether buf holds a CPC runner that starts with the inks of pens 0-3 from
  * 0x1BCC-0x1BCF, just below the database, and the border from 0x1BD0:
@@ -332,8 +310,8 @@ static int has_ram_pause(const uchar *buf, size_t len)
 }
 
 /* What the CPC runner in buf, below the database, does with colours and
- * with PAUSE. The loaders call it, since the runner is below mem_base. */
-void runner_cpc(const uchar *buf, size_t len)
+ * with PAUSE. */
+static void runner_cpc(const uchar *buf, size_t len)
 {
     runner.cpc.ink_pen = (char)cpc_has_ink_pen(buf, len);
     runner.cpc.inks = (char)has_runner_inks(buf, len);
@@ -346,11 +324,11 @@ void runner_cpc(const uchar *buf, size_t len)
  * game, the place after the UDGs) gives it. */
 void runner_detect(ushort db)
 {
-    struct cpc_runner cpc = runner.cpc;	/* the loader's */
     ushort base;
 
     memset(&runner, 0, sizeof runner);
-    runner.cpc = cpc;
+    if (arch == ARCH_CPC)
+	runner_cpc(zxmemory, CPC_DB);
     if (!dbver && arch == ARCH_SPECTRUM)
     {
 	if ((base = early_runner_sysbase(db)) != 0)
@@ -359,5 +337,5 @@ void runner_detect(ushort db)
 	early_text_detect();
     }
     runner.pause_functions = find_pause_functions();
-    runner.extra_nouns = find_extra_nouns();
+    runner.extra_nouns = (char)has_extra_nouns(zxmemory, sizeof zxmemory);
 }

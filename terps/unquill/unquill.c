@@ -683,7 +683,7 @@ void glk_main(void)
  * bad pointer in the database, or not a Quill game at all. */
 uchar zmem(ushort addr)
 {
-    if (addr < mem_base || (arch != ARCH_SPECTRUM && addr >= mem_base + mem_size))
+    if (addr < mem_base || addr >= MEM_END)
 	die("Invalid address %4.4x requested. Probably not a Quill game.", addr);
     return zxmemory[addr];
 }

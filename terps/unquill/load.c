@@ -97,7 +97,7 @@ static void load_z80(void)
     }
 
     memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory + mem_base, uncompressed + (mem_base - 0x4000), mem_size);
+    memcpy(zxmemory + 0x4000, uncompressed, 0xC000);
 
     /* Keep the SCREEN$ (display file at 0x4000, i.e. the first 6912 bytes of
      * the decompressed image) so it can be shown as a loading-screen title. */
@@ -246,7 +246,6 @@ struct parts
     uchar *img;		/* the memory of the part to play */
     int wanted, found;
     uchar arch;		/* and the machine it is for */
-    struct cpc_runner cpc;	/* and what its runner does, on the CPC */
     ushort mem_base, mem_size;
 };
 
@@ -276,7 +275,6 @@ static int parts_add(struct parts *p, size_t header)
 	return 0;
     memcpy(p->img, zxmemory, sizeof(zxmemory));
     p->arch = arch;
-    p->cpc = runner.cpc;
     p->mem_base = mem_base;
     p->mem_size = mem_size;
     return 1;
@@ -289,7 +287,6 @@ static void parts_end(struct parts *p, const char *medium)
     {
 	memcpy(zxmemory, p->img, sizeof(zxmemory));
 	arch = p->arch;
-	runner.cpc = p->cpc;
 	mem_base = p->mem_base;
 	mem_size = p->mem_size;
 	tape_parts = p->found;
@@ -1302,8 +1299,7 @@ tzx_found:
     /* Hand the RAM from 0x5C00 up to the interpreter, as a .sna does. */
     mem_base = 0x5C00;
     mem_size = 0xA400;
-    memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory + mem_base, img + mem_base, mem_size);
+    memcpy(zxmemory, img, sizeof(zxmemory));
 
     free(img);
     free(codebuf);
@@ -1463,6 +1459,7 @@ static void load_snapshot(void)
 {
     char snapid[20];
     long seekpos = 0x1C1B;	/* the Spectrum's 0x5C00 in a .sna */
+    ushort lo;
 
     if (fread(snapid, sizeof(snapid), 1, infile) != 1)
 	die("Not in Spectrum, CPC or C64 snapshot format.");
@@ -1489,14 +1486,13 @@ static void load_snapshot(void)
     if (fseek(infile, seekpos, SEEK_SET)
 	|| fread(zxmemory + mem_base, mem_size, 1, infile) != 1)
 	die("Cannot read '%s'.", inname);
-    if (arch == ARCH_CPC)	/* the runner, from 0 at 0x100 */
-    {
-	uchar low[CPC_DB];
-
-	if (fseek(infile, 0x100, SEEK_SET) == 0
-	    && fread(low, sizeof low, 1, infile) == 1)
-	    runner_cpc(low, sizeof low);
-    }
+    /* And the RAM below that, where the snapshot has it: the CPC's runner,
+     * from 0 at 0x100, and the Spectrum's screen and system variables. */
+    lo = arch == ARCH_CPC ? 0 : arch == ARCH_SPECTRUM ? 0x4000 : mem_base;
+    if (lo < mem_base
+	&& (fseek(infile, seekpos - (mem_base - lo), SEEK_SET)
+	    || fread(zxmemory + lo, mem_base - lo, 1, infile) != 1))
+	memset(zxmemory + lo, 0, mem_base - lo);
 }
 
 /* --- Amstrad CPC tapes and disks, and Spectrum +3 disks ------------------ *
@@ -1512,9 +1508,7 @@ static void cpc_take(const uchar *img)
     mem_base = 0x1B00;
     mem_size = 0xA500;
     dbver    = 10;	/* the CPC engine is the later Spectrum one */
-    memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory + mem_base, img + mem_base, mem_size);
-    runner_cpc(img, CPC_DB);
+    memcpy(zxmemory, img, sizeof(zxmemory));
 }
 
 /* Hand a Spectrum RAM image to the interpreter from 0x5C00 up, as a .sna. */
@@ -1523,8 +1517,7 @@ static void zx_take(const uchar *img)
     arch     = ARCH_SPECTRUM;
     mem_base = 0x5C00;
     mem_size = 0xA400;
-    memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory + mem_base, img + mem_base, mem_size);
+    memcpy(zxmemory, img, sizeof(zxmemory));
 }
 
 /* The CPC game found on a tape or a disk, as a part. */

@@ -138,7 +138,7 @@ enum { PACK_NONE, PACK_KELER, PACK_FIRELANCE };
  * real time, and where its frame counter starts. */
 enum { ZX_CLOCK_NONE, ZX_CLOCK_BAJKE, ZX_CLOCK_COUNTDOWN };
 #define EARLY_SYSMESS 29
-struct cpc_runner {		/* read by the CPC loaders (runner_cpc) */
+struct cpc_runner {		/* the CPC runner's, below the database */
     char ink_pen;		/* INK has no pen operand */
     char inks;			/* it starts its inks from 0x1BCC */
     char ram_pause;		/* PAUSE 255/254 is RAMsave/RAMload */
@@ -156,7 +156,6 @@ struct runner {
 };
 extern struct runner runner;
 void runner_detect(ushort db);	/* after parse_header() */
-void runner_cpc(const uchar *buf, size_t len);	/* by the CPC loaders */
 
 char present(uchar);
 void listat(uchar);

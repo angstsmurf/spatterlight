@@ -209,14 +209,14 @@ whatever file needed it first:
       reading four files. *Done: runner.c has the sysbase, clock, packing,
       PAUSE and extra-noun scans behind `runner_detect(db)` (called from
       `load_database` between `parse_header` and `fix_known_games`), and the
-      CPC traits as `runner_cpc()`, which the loaders call because that
-      runner is below `mem_base` until zxmemory is a 64K image. It clears
+      CPC traits as `runner_cpc()`, called from `runner_detect` on the
+      64K image (the loaders called it until zxmemory was one). It clears
       `zx_clock`, `early_pack`, `early_dict`, `early_sys_sites` and
       `runner_wraps` first. Left where they are: the loaders' own scans
       (`trd_set_chars`, `pick_action_numbering`, packers, stubs), the
       picture engines' and `c64_save_addr`, which goes with the save
       format.*
-- [ ] **`find_extra_nouns` re-opens and re-reads the whole game file**
+- [x] **`find_extra_nouns` re-opens and re-reads the whole game file**
       through `infile` to look at memory below `mem_base` that the loader
       threw away. The loaders all build a 64K image first (`img`) and then
       copy the part above `mem_base` into `zxmemory`. If `zxmemory` simply
@@ -230,10 +230,20 @@ whatever file needed it first:
       it touches `zmem`, the loaders' last step, `find_signature`'s `base`
       parameter and the image dumps the tests take (check
       `run_pictures.sh` and `--dump` users first).
-- [ ] `zmem()`'s upper bound is checked for the CPC and C64 but not for the
+      *Done in two steps. First zxmemory held each byte at its own address,
+      with only `[mem_base, MEM_END)` filled (`MEM_END` in unquill.h);
+      `find_signature` lost `base` and `parts_add` takes the header's
+      address. Then the loaders copy their whole image (the .z80 and .sna
+      their RAM from 0x4000, a CPC snapshot from 0), so `runner_detect`
+      reads the CPC runner itself and `struct parts` no longer keeps it;
+      `find_extra_nouns` and the snapshot's `low[]` are gone. `zmem` still
+      refuses addresses below `mem_base`, and -i hashes from `mem_base`,
+      so the findcheck lines did not change. No test or dump read
+      zxmemory by offset; babel/quill.c has its own.*
+- [x] `zmem()`'s upper bound is checked for the CPC and C64 but not for the
       Spectrum (unquill.c 820), and `print_text_at` (text.c 204) repeats
       the same arch test to stop at the end of memory. With a 64K image the
-      check is one comparison for all three.
+      check is one comparison for all three. *Done: `addr >= MEM_END`.*
 
 ## 4. Globals: the runner's traits, and state that is never reset
 
