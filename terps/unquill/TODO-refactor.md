@@ -786,9 +786,10 @@ narrower case, which that decision did not cover.
 
 ## 13. Tests and build
 
-- [ ] `test/Makefile` lists `SRC` by hand; each split above adds to it and
+- [x] `test/Makefile` lists `SRC` by hand; each split above adds to it and
       to the Xcode project. A `$(wildcard ../*.c)` minus `cli_glk.c` would
       keep the CLI build in step; the Xcode side stays manual.
+      *Done:* `SRC := $(filter-out ../cli_glk.c,$(sort $(wildcard ../*.c)))`.
 - [x] The finder layer (§2) has no direct tests: everything is tested
       through whole games. With the finders free of globals, a small
       `findcheck` (like Scott's formatcheck) could run each loader over the

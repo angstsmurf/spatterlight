@@ -54,10 +54,10 @@ INC := -I.. -I$(TERPS)/../glkimp -I$(TERPS)/decompressz80 -I$(TERPS)/unp64 \
 	-I$(TERPS)/common_utils -I$(TERPS)/common_zxscreen
 CPPFLAGS += $(INC) -DSPATTERLIGHT -MMD -MP
 
-SRC := ../unquill.c ../load.c ../load_tape.c ../load_disk.c ../load_c64.c \
-	../loadscreen.c ../zxfind.c ../c64find.c ../cpcfind.c ../screen.c ../font.c ../glyphs.c ../output.c ../probe.c ../words.c ../layout.c \
-	../input.c ../playgame.c ../condact.c ../text.c ../globals.c ../illustrator.c \
-	../vises.c ../gamefix.c ../parts.c ../wedge.c ../dump.c ../runner.c
+# Every source file of the interpreter but the Glk it is given here
+# (cli_glk.c, added to OBJ below). A new file needs adding to the Xcode
+# project's unquill target by hand.
+SRC := $(filter-out ../cli_glk.c,$(sort $(wildcard ../*.c)))
 LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
 	$(TERPS)/common_zxscreen/zx_title.c $(TERPS)/common_utils/randomness.c \
 	$(TERPS)/common_utils/dsk_image.c \
