@@ -253,6 +253,7 @@ int edge_joins(const char *left, int llen, const char *right, int rlen,
 
 #define ZXCHARS_ROM 0x3C00
 extern ushort zx_chars;		/* CHARS, as the game has set it */
+void font_set_chars(ushort chars);	/* back to a font it was in */
 
 /* The symbols a font may make into graphics, and the graphics codes they
  * are printed as, from FONT_GLYPH on. */

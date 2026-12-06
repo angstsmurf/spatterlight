@@ -26,9 +26,16 @@
  * and let "#undo" walk back through it one move at a time.
  *
  * A snapshot is captured once per real command prompt, immediately before the
- * player's line is read, mirroring the state shown to the player. */
+ * player's line is read, mirroring the state shown to the player.
+ *
+ * It keeps more than a save file: every object position, and what PAUSE
+ * and INK change (the capacity, the "also see" message, the save file's
+ * identity byte, the font, the CPC's inks). A SAVE or RAMSAVE keeps only
+ * what the runner's does (pack_state), and a restart starts them all
+ * afresh (initgame). */
 
 #include "unquill.h"
+#include "display.h"
 #include "play.h"
 
 #define MAX_UNDOS 64
@@ -39,6 +46,8 @@ typedef struct UndoState {
     uchar maxcar1;
     uchar alsosee;
     uchar fileid;
+    ushort chars;		/* the font: PAUSE 7 or 8 */
+    uchar inks[4];		/* the CPC's: INK */
 } UndoState;
 
 /* A ring of the last MAX_UNDOS snapshots: undo_count of them, the newest
@@ -61,6 +70,8 @@ static void apply_undo(const UndoState *s)
     maxcar1 = s->maxcar1;
     alsosee = s->alsosee;
     fileid  = s->fileid;
+    font_set_chars(s->chars);
+    memcpy(cpc_inks, s->inks, sizeof cpc_inks);
 }
 
 /* Push the current state onto the undo ring, overwriting the oldest once it
@@ -83,6 +94,8 @@ void save_undo(void)
     s->maxcar1 = maxcar1;
     s->alsosee = alsosee;
     s->fileid  = fileid;
+    s->chars   = zx_chars;
+    memcpy(s->inks, cpc_inks, sizeof cpc_inks);
     undo_next = (undo_next + 1) % MAX_UNDOS;
     if (undo_count < MAX_UNDOS)
 	undo_count++;

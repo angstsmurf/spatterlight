@@ -42,7 +42,8 @@ void initgame(void)
     maxcar1 = maxcar;
 
     obase = postab; /* Object initial positions table */
-    for (n = 0; n < 36; n++) flags[n] = 0;
+    for (n = 0; n < NFLAGS - 1; n++)	/* not flag 36, as before */
+	flags[n] = 0;
 
     clock_start();
     save_parts_reset();

@@ -400,10 +400,7 @@ uchar runact(ushort ccond,uchar noun)
 		case 11: /* Set maxcar1 */
 		    maxcar1=n;
 		    break;
-		case 12: /* Restart the game */
-		    alsosee=1;
-		    fileid=255;
-		    maxcar1=maxcar;
+		case 12: /* Restart the game: initgame() starts it */
 		    cdone=3;	/* End game */
 		    estop=1;	/* Emergency stop */
 		    break;

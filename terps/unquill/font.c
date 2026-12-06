@@ -85,6 +85,16 @@ void font_restart(void)
     }
 }
 
+/* Back to a font the game was in (an undo): CHARS as it was. */
+void font_set_chars(ushort chars)
+{
+    if (chars != zx_chars)
+    {
+	zx_chars = chars;
+	glyph_font_changed();
+    }
+}
+
 /* PAUSE 7 (n = 7) or PAUSE 8: the font they choose. */
 void select_font(int n)
 {

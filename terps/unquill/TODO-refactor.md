@@ -623,7 +623,7 @@ narrower case, which that decision did not cover.
       and `loadgame`, behind `save_parts_reset()` and `save_part_over()`;
       `in_process_table` is savefile.c's, set by the play loop. The
       end-of-game undo is `undo_fatal_move()`. playgame.c is 386 lines.
-- [ ] **Undo copies the state by hand** (`apply_undo`/`save_undo` copy
+- [x] **Undo copies the state by hand** (`apply_undo`/`save_undo` copy
       `flags`, `objpos`, `maxcar1`, `alsosee`, `fileid` field by field)
       beside `pack_state`/`unpack_state`, and it does not keep what
       `font_pack_state` keeps (the font, the capacity) or `cpc_inks`. One
@@ -631,9 +631,17 @@ narrower case, which that decision did not cover.
       restart would close that gap. (This is the narrow part of the
       `QuillState` idea that pays for itself: three callers, and one of
       them is incomplete.)
-- [ ] **Restart is written twice:** `alsosee = 1; fileid = 255; maxcar1 =
+      *Done for undo, which was the incomplete one: its snapshot keeps
+      the font (`zx_chars`, put back by the new `font_set_chars`) and the
+      CPC's inks too. RAMSAVE and SAVE keep only what the runner's do
+      (`pack_state`), on purpose, and a restart starts everything afresh
+      in `initgame`, so there is no shared struct for them to use.*
+- [x] **Restart is written twice:** `alsosee = 1; fileid = 255; maxcar1 =
       maxcar` and the flag clearing in `initgame` (with a literal `36`
       where `NFLAGS` exists) and again in condact.c's restart path.
+      *Done:* PAUSE 12 sets `estop`, after which `run_game` calls
+      `initgame`, so condact.c's three lines went. The loop is `NFLAGS -
+      1`: flag 36 was never cleared, and still isn't.
 - [ ] **`doproc` returns 0/1/2/3** and `runact` returns the same numbers in
       `cdone`. An enum (`ACT_CONTINUE`, `ACT_DONE`, `ACT_DESC`, `ACT_END`)
       shared by both.
