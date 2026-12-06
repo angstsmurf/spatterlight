@@ -606,9 +606,9 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    for (word = skip; word < n && row->cells[word] != ' '; word++)
 		;
 	    word -= skip;
-	    if (prev->fed || word + 2 <= spare
-		|| (spare >= 3 && (last == '!' || last == '?'
-				   || (last == '.' && !abbreviation(prev, prev_n)))))
+	    if (prev->fed || word_would_fit(word, spare)
+		|| (spare >= 3 && ends_sentence(last)
+		    && !(last == '.' && abbreviation(prev, prev_n))))
 		out_string(held ? "-\n" : "\n");
 	    else if (held)
 	    {

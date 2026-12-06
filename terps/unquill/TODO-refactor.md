@@ -447,7 +447,7 @@ narrower case, which that decision did not cover.
       the suite changed), and `op_at_line_start()` names the three lines in
       screen.c and input.c. The globals keep their names, used in many
       places. The pad/edge/learn clusters as structs are still to do.*
-- [ ] **The row-join rule exists twice.** `screen_print_prose` (screen.c
+- [x] **The row-join rule exists twice.** `screen_print_prose` (screen.c
       578–653) re-implements for laid-out rows what the padding tracker and
       the edge code in output.c do for a stream: "a row runs on unless a
       sentence ended with three columns to spare, or the next word would
@@ -457,6 +457,14 @@ narrower case, which that decision did not cover.
       test. One `row_runs_on(prev_len, last_char, next_word_len, cols)` and
       one `join_hyphen(...)` used by all three would stop them drifting
       apart; the suite's transcripts would catch a slip.
+      *Partly done: what the three really share is `word_would_fit(word,
+      spare)` (c64_row_wrap's `used + 1 + word >= 40` is its negation) and
+      `ends_sentence(ch)`, inlines in display.h used by all three. The rest
+      differs on purpose: the padding tracker's blank-row, CPC and
+      ':'-before-lower-case cases, screen_print_prose's `fed` and
+      abbreviation, so there is no one `row_runs_on`. The hyphen cases of
+      screen_print_prose and op_flush's `edge_flush_hyphen` are still two;
+      they differ too (a drawn letter next; the line's end, "--").*
 - [x] Character-class helpers are repeated: `is_letter`, `is_word_char`,
       `lower` in output.c, an inline copy of `is_word_char` in the probing
       branch of `opch32`, `row_word`'s `isalpha(c) || c >= 0xC0` in

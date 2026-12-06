@@ -89,6 +89,23 @@ static inline int is_word_char(char ch)
     return is_letter(ch) || (unsigned char)ch >= 0xC0;
 }
 
+/* Whether ch ends a sentence. */
+static inline int ends_sentence(int ch)
+{
+    return ch == '.' || ch == '!' || ch == '?';
+}
+
+/* The row-join rule: whether the next row's first word, `word` columns
+ * wide, and a space would have fitted in the `spare` columns a row ends
+ * with, one being left over. If so, the row ended where the game wanted a
+ * line to; if not, the row only ran out, and the text runs on. The padding
+ * tracker (output.c), screen_print_prose (screen.c) and c64_row_wrap
+ * (text.c) each add their own cases to it. */
+static inline int word_would_fit(int word, int spare)
+{
+    return word + 2 <= spare;
+}
+
 /* An ASCII letter in lower case; any other character as it is. */
 static inline int ascii_lower(char ch)
 {

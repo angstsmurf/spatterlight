@@ -38,13 +38,13 @@ static int c64_row_wrap(ushort addr, uchar last)
     int used = (xpos == 0 && !op_linefeed) ? 40 : xpos, word = 0;
     uchar c;
 
-    if (last == '.' || last == '!' || last == '?' || last == 0)
+    if (ends_sentence(last) || last == 0)
 	return 0;
     while ((c = 0xFF - zmem(addr++)) != text_term && c != ' '
 	   && c != 0x0D && c != 0x8D)
 	if ((c & 0x7F) >= 0x20 && (c & 0x7F) < 0x60)
 	    word++;
-    return word && used + 1 + word >= 40;
+    return word && !word_would_fit(word, 40 - used);
 }
 
 /* Fortress of Keler's entries end in a 0. */

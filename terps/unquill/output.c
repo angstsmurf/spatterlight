@@ -87,9 +87,10 @@ static void pad_resolve(void)
     pad_at = -1;
     if (at >= cap.text.len || cap.text.buf[at] != ' ')
 	return;
-    if (pad_last != '.' && pad_last != '!' && pad_last != '?')
+    if (!ends_sentence(pad_last))
     {
-	if (!pad_blank && (pad_word + 2 > pad_spaces || arch == ARCH_CPC))
+	if (!pad_blank && (!word_would_fit(pad_word, pad_spaces)
+			   || arch == ARCH_CPC))
 	    return;
 	if (pad_last != ':' && pad_first >= 'a' && pad_first <= 'z'
 	    && pad_spaces < SCREEN_COLS / 2)
