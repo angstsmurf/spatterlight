@@ -893,11 +893,15 @@ narrower case, which that decision did not cover.
       C64 hash range) would remove that special case.
 - [ ] gamefix.c's header comment says "TODO.md lists them" for the games
       left unrepaired; keep that true when TODO.md is next tidied.
-- [ ] **text.c: the Spectrum decoder's state** (`pend_code`, `pend_left`,
+- [x] **text.c: the Spectrum decoder's state** (`pend_code`, `pend_left`,
       `pend_value`, `spaced`, `colours_set`, `filling`, 376–386) plus
       `lance_capital` as one struct reset by `expch_reset`.
       `expch_spectrum` is an if-chain on the code with the pending-operand
       logic in front; the pending part is its own function.
+      *Done:* the six are the fields of one `static struct { ... } zx`,
+      which `expch_reset` clears; `zx_pending` takes the value of a
+      colour code or TAB. `lance_capital` went to earlytext.c, set by
+      `lance_start`.
 - [x] text.c's early packers (Keler, Firelance; 50–188) are a
       self-contained 140 lines that could be `earlytext.c` with the system
       message sites, leaving text.c as the three decoders.

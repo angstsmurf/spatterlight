@@ -17,6 +17,7 @@
 */
 
 #include <ctype.h>
+#include <string.h>
 
 #include "unquill.h"
 #include "chars.h"
@@ -234,28 +235,31 @@ static void expch_cpc(uchar cch)
     else opch32(8);
 }
 
-/* A colour code (INK to OVER) or TAB waiting for its value, which, as the
- * Spectrum's PRINT takes it, is the next character printed, from the text or
- * from a dictionary entry: The Big Sleaze's entry 0xFB is a whole INK 3, and
- * the "T" after it in a message is a letter. TAB takes two, the column and
- * one that is ignored. */
-static uchar pend_code = 0, pend_left = 0, pend_value = 0;
+/* What the Spectrum's PRINT keeps between the characters of one text. */
+static struct
+{
+    /* A colour code (INK to OVER) or TAB waiting for its value, which, as
+     * the Spectrum's PRINT takes it, is the next character printed, from
+     * the text or from a dictionary entry: The Big Sleaze's entry 0xFB is a
+     * whole INK 3, and the "T" after it in a message is a letter. TAB takes
+     * two, the column and one that is ignored. */
+    uchar pend_code, pend_left, pend_value;
 
-/* Whether the last character printed was a space: the ROM then gives a
- * keyword no space of its own before it (FLAGS bit 0). */
-static uchar spaced = 0;
+    /* Whether the last character printed was a space: the ROM then gives
+     * a keyword no space of its own before it (FLAGS bit 0). */
+    uchar spaced;
 
-/* Which of INK (1) and PAPER (2) the text being printed has set itself. */
-static uchar colours_set = 0;
+    /* Which of INK (1) and PAPER (2) the text being printed has set
+     * itself. */
+    uchar colours_set;
 
-/* Whether an unseen keyword has begun a run of filler. */
-static uchar filling = 0;
+    /* Whether an unseen keyword has begun a run of filler. */
+    uchar filling;
+} zx;
 
 static void expch_reset(void)
 {
-    pend_code = pend_left = 0;
-    spaced = 0;
-    colours_set = filling = 0;
+    memset(&zx, 0, sizeof zx);
 }
 
 /* Whether the Spectrum would print in an ink the colour of the paper, so that
@@ -268,11 +272,11 @@ static int unseen(void)
 {
     uchar ink = screen_colours & 7, paper = screen_colours >> 3 & 7;
 
-    if (!colours_set || (colours_set != 3 && ink == paper))
+    if (!zx.colours_set || (zx.colours_set != 3 && ink == paper))
 	return 0;
-    if (colours_set & 1)
+    if (zx.colours_set & 1)
 	ink = cap.attr & 7;
-    if (colours_set & 2)
+    if (zx.colours_set & 2)
 	paper = cap.attr >> 3 & 7;
     return ink == paper;
 }
@@ -291,12 +295,12 @@ static void zx_char(uchar cch)
     uchar letter = font_letter(cch);
 
     if (letter)
-	opch32(filling && unseen() ? ' ' : (char)letter);	/* an accented letter */
+	opch32(zx.filling && unseen() ? ' ' : (char)letter);	/* an accented letter */
     else if (font_glyph(cch))
 	opgfx((uchar)font_glyph(cch));	/* a graphic in the game's font */
     else
-	opch32(filling && unseen() ? ' ' : cch);
-    spaced = cch == ' ';
+	opch32(zx.filling && unseen() ? ' ' : cch);
+    zx.spaced = cch == ' ';
 }
 
 /* The BASIC keywords, codes 0xA5 on, which the runner of an uncompressed
@@ -323,8 +327,8 @@ static void zx_keyword(uchar cch)
     char last = 0;
 
     if (unseen())
-	filling = 1;
-    if (n >= 32 && *p >= 'A' && !spaced)
+	zx.filling = 1;
+    if (n >= 32 && *p >= 'A' && !zx.spaced)
 	zx_char(' ');
     while (*p)
 	zx_char((uchar)(last = *p++));
@@ -332,37 +336,44 @@ static void zx_keyword(uchar cch)
 	zx_char(' ');
 }
 
-static void expch_spectrum(uchar cch)
+/* The value cch of the colour code or TAB waiting for one. */
+static void zx_pending(uchar cch)
 {
     ushort tbsp;
+
+    if (zx.pend_code != 0x17)
+    {
+	opattr(zx.pend_code, cch);	/* stored complemented, as text is */
+	if (cch < 8 && zx.pend_code <= 0x11)
+	    zx.colours_set |= zx.pend_code == 0x10 ? 1 : 2;
+    }
+    else if (zx.pend_left == 2)
+	zx.pend_value = cch;
+    else
+    {
+	tbsp = zx.pend_value & 0x1F;
+	if (xpos > tbsp) opch32('\n');
+	for (;tbsp>0;tbsp--) opch32(' ');
+	zx.spaced = 1;
+    }
+    zx.pend_left--;
+}
+
+static void expch_spectrum(uchar cch)
+{
     int n;
 
     /* The runner expands a dictionary entry before the ROM prints any of
      * it, so a code's value can be an entry's first character: The Prince
      * of Tyndal's "You" is BRIGHT 1, INK, then the entry 6 "You". */
-    if (pend_left && cch > 164 && has_dictionary())
+    if (zx.pend_left && cch > 164 && has_dictionary())
     {
 	expdict(cch);
 	return;
     }
-    if (pend_left)
+    if (zx.pend_left)
     {
-	if (pend_code != 0x17)
-	{
-	    opattr(pend_code, cch);	/* stored complemented, as text is */
-	    if (cch < 8 && pend_code <= 0x11)
-		colours_set |= pend_code == 0x10 ? 1 : 2;
-	}
-	else if (pend_left == 2)
-	    pend_value = cch;
-	else
-	{
-	    tbsp = pend_value & 0x1F;
-	    if (xpos > tbsp) opch32('\n');
-	    for (;tbsp>0;tbsp--) opch32(' ');
-	    spaced = 1;
-	}
-	pend_left--;
+	zx_pending(cch);
 	return;
     }
     if (cch > 164)
@@ -374,7 +385,7 @@ static void expch_spectrum(uchar cch)
 	return;
     }
     if (cch > 31)
-	spaced = cch == ' ';
+	zx.spaced = cch == ' ';
     if      (cch == 96 && !koi7) opch32((char)0xA3);	/* the pound sign */
     else if ((cch > 31) && (cch < 127)) zx_char(cch);
     else if (cch == 127) opch32((char)0xA9);	/* its copyright sign */
@@ -386,19 +397,19 @@ static void expch_spectrum(uchar cch)
 	 * only being measured (probe()). */
 	for (n = 16 - xpos % 16; n > 0; n--)
 	    opch32(' ');
-	spaced = 1;
+	zx.spaced = 1;
     }
     else if (cch == 8)   opch32(8);
     else if (cch ==0x0D) opch32('\n');
     else if (cch == 0x17)
     {
-	pend_code = cch;	/* TAB: its column next */
-	pend_left = 2;
+	zx.pend_code = cch;	/* TAB: its column next */
+	zx.pend_left = 2;
     }
     else if ((cch > 0x0F) && (cch<0x16))
     {
-	pend_code = cch;	/* INK, PAPER, FLASH, BRIGHT, INVERSE, OVER */
-	pend_left = 1;
+	zx.pend_code = cch;	/* INK, PAPER, FLASH, BRIGHT, INVERSE, OVER */
+	zx.pend_left = 1;
     }
 }
 
