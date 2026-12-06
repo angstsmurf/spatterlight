@@ -266,79 +266,102 @@ int zx_place_code(uchar *img, const uchar *codebuf, size_t codelen)
     return 1;
 }
 
+int tzx_next(const uchar *raw, size_t len, size_t *pos, struct tzx_block *b)
+{
+    size_t p = *pos, skip;
+
+    while (p < len)
+    {
+	uchar id = raw[p++];
+
+	switch (id)
+	{
+	case 0x10: /* Standard Speed Data: pause(2) + len(2) + data */
+	    if (p + 4 > len) return 0;
+	    skip = 4;
+	    b->dlen = le16(raw + p + 2);
+	    break;
+	case 0x11: /* Turbo Speed Data: 15 timings + len(3) + data */
+	    if (p + 18 > len) return 0;
+	    skip = 18;
+	    b->dlen = le24(raw + p + 15);
+	    break;
+	case 0x14: /* Pure Data: 7 timings + len(3) + data */
+	    if (p + 10 > len) return 0;
+	    skip = 10;
+	    b->dlen = le24(raw + p + 7);
+	    break;
+	case 0x12: p += 4; continue;				/* Pure Tone */
+	case 0x13: if (p < len) p += 1 + 2 * (size_t)raw[p]; continue; /* Pulses */
+	case 0x15: /* Direct Recording: 5 params + len(3) + samples */
+	    if (p + 8 > len) return 0;
+	    p += 8 + le24(raw + p + 5);
+	    continue;
+	case 0x20: p += 2; continue;				/* Pause */
+	case 0x21: case 0x30:			/* Group Start, Text Description */
+	    if (p < len) p += 1 + raw[p];
+	    continue;
+	case 0x22: case 0x25: continue;			/* Group End, Loop End */
+	case 0x24: p += 2; continue;				/* Loop Start */
+	case 0x19: case 0x2A: case 0x2B: /* Generalized Data, Stop if 48K,
+					  * Signal Level: len(4) + data */
+	    if (p + 4 > len) return 0;
+	    p += 4 + (le24(raw + p) | (size_t)raw[p + 3] << 24);
+	    continue;
+	case 0x31: if (p + 1 < len) p += 2 + raw[p + 1]; continue; /* Message */
+	case 0x32: if (p + 1 < len) p += 2 + le16(raw + p); continue; /* Archive Info */
+	case 0x33: if (p < len) p += 1 + 3 * (size_t)raw[p]; continue; /* Hardware */
+	case 0x35: /* Custom Info: id(16) + len(4) + data */
+	    if (p + 20 > len) return 0;
+	    p += 20 + (le24(raw + p + 16) | (size_t)raw[p + 19] << 24);
+	    continue;
+	case 0x5A: p += 9; continue;				/* Glue */
+	default:
+	    return 0; /* a block it does not know: stop walking */
+	}
+	b->id = id;
+	b->params = raw + p;
+	b->data = raw + p + skip;
+	p += skip + b->dlen;
+	if (p > len)
+	    return 0;
+	*pos = p;
+	return 1;
+    }
+    return 0;
+}
+
 /* The next data block of a tape from *pos, which is left past it. A .tap
  * holds only the blocks, each len(2) + data; a .tzx has an id before each.
  * Returns 0 at the end of the tape, or at a block it does not know. */
 int zx_tape_block(const uchar *raw, size_t filelen, int tap, size_t *pos,
 		  const uchar **data, size_t *dlen)
 {
-    size_t p = *pos;
+    struct tzx_block b;
 
-    while (p < filelen)
+    if (tap)
     {
-	uchar id = tap ? 0 : raw[p++];
+	size_t p = *pos;
 
-	switch (id)
-	{
-	case 0: /* a .tap block */
-	    if (p + 2 > filelen) return 0;
-	    *dlen = le16(raw + p);
-	    *data = raw + p + 2;
-	    p += 2 + *dlen;
-	    break;
-	case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
-	    if (p + 4 > filelen) return 0;
-	    *dlen = le16(raw + p+2);
-	    *data = raw + p + 4;
-	    p += 4 + *dlen;
-	    break;
-	case 0x11: /* Turbo Speed Data Block: 15 params + len(3) + data */
-	    if (p + 18 > filelen) return 0;
-	    *dlen = le24(raw + p+15);
-	    *data = raw + p + 18;
-	    p += 18 + *dlen;
-	    break;
-	case 0x14: /* Pure Data Block: 7 params + len(3) + data */
-	    if (p + 10 > filelen) return 0;
-	    *dlen = le24(raw + p+7);
-	    *data = raw + p + 10;
-	    p += 10 + *dlen;
-	    /* A byte or two between a header and its block is part of the
-	     * loader's signal, not a block (Beatle Quest). */
-	    if (*dlen <= 2) continue;
-	    break;
-	case 0x12: p += 4;                           continue; /* Pure Tone */
-	case 0x13: if (p < filelen) p += 1 + 2 * (size_t)raw[p]; continue; /* Pulses */
-	case 0x20: p += 2;                           continue; /* Pause */
-	case 0x21: if (p < filelen) p += 1 + raw[p]; continue; /* Group Start */
-	case 0x22:                                   continue; /* Group End */
-	case 0x24: p += 2;                           continue; /* Loop Start */
-	case 0x25:                                   continue; /* Loop End */
-	case 0x2A: p += 4;                           continue; /* Stop if 48K mode */
-	case 0x2B: p += 5;                           continue; /* Set Signal Level */
-	case 0x30: if (p < filelen) p += 1 + raw[p]; continue; /* Text Description */
-	case 0x31: if (p + 1 < filelen) p += 2 + raw[p+1]; continue; /* Message */
-	case 0x32: /* Archive Info: len(2) + data */
-	    if (p + 1 < filelen) { size_t l = le16(raw + p); p += 2 + l; }
-	    continue;
-	case 0x33: /* Hardware Type: count + count*3 bytes */
-	    if (p < filelen) p += 1 + (size_t)raw[p] * 3;
-	    continue;
-	case 0x35: /* Custom Info Block: id(16) + len(4) + data */
-	    if (p + 20 <= filelen) {
-		size_t l = le24(raw + p+16) | ((size_t)raw[p+19] << 24);
-		p += 20 + l;
-	    }
-	    continue;
-	default:
-	    return 0; /* unknown block type: stop walking */
-	}
-
-	if (p > filelen) return 0;
+	if (p + 2 > filelen)
+	    return 0;
+	*dlen = le16(raw + p);
+	*data = raw + p + 2;
+	p += 2 + *dlen;
+	if (p > filelen)
+	    return 0;
 	*pos = p;
 	return 1;
     }
-    return 0;
+    do
+	if (!tzx_next(raw, filelen, pos, &b))
+	    return 0;
+    /* A byte or two between a header and its block is part of the
+     * loader's signal, not a block (Beatle Quest). */
+    while (b.id == 0x14 && b.dlen <= 2);
+    *data = b.data;
+    *dlen = b.dlen;
+    return 1;
 }
 
 /* Whether a block is a standard header: flag 0x00, type(1), name(10),

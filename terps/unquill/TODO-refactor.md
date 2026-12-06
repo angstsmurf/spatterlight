@@ -202,11 +202,16 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       of its own. `zx_quill_consistent`, `img_put` and `trd_boot_image`
       moved; babel builds zxfind.c too (makefile `c64_objs`, Xcode babel
       target).*
-- [ ] **Two TZX block walkers.** `tape_block` in load.c (554–625) and the
+- [x] **Two TZX block walkers.** `tape_block` in load.c (554–625) and the
       switch inside `cpc_cdt_find` (cpcfind.c 333–515, 183 lines, with
       `goto done`) both know the block ids 0x10–0x35 and their lengths. One
       `tzx_next(raw, len, &pos, &block)` that returns the id, the data and
       the pilot/timing fields the CPC side needs.
+      *Done: `tzx_next()` in zxfind.c, with `struct tzx_block` (id,
+      params, data, dlen). `zx_tape_block` reads .tap itself and calls it
+      for .tzx; `cpc_cdt_find` reads the turbo timings from `params`. The
+      Spectrum side now passes over 0x15, 0x19 and 0x5A blocks as the CPC
+      side did, instead of stopping at them (findcheck unchanged).*
 - [x] **Two masked code matchers.** `zx_code_is` (load.c 947) and `code_is`
       (cpcfind.c 1017) are the same function. With §3's pattern matcher
       there would be one. *Done: both are gone; see §3.*
@@ -218,8 +223,14 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       bounds checks". A file `unpackers.c` with one table
       `{ name, recognise, run }` would make adding the next one a local
       change, and each could have a test input.
-- [ ] `cpc_cdt_find` at 183 lines: the per-block work (header block, data
+- [x] `cpc_cdt_find` at 183 lines: the per-block work (header block, data
       block, speed-lock block) wants functions as in §1's `load_zx_tape`.
+      *Done: its state is in `struct tape`; `tape_sync_fix`,
+      `tape_keep`, `tape_header` (returning the Colour of Magic data block
+      found inside one, which `tape_block` then reads, in place of the
+      `goto block`), `tape_record` and `tape_block`, with `bit_at` and
+      `bytes_from_bit` for the two bit-shifted copies. `cpc_cdt_find` is
+      40 lines, without a goto.*
 - [x] The `W16`/`INIMG` macro pair is defined twice 40 lines apart (31–49,
       68–110) for two functions; make them static inline functions taking
       the buffer. *Done: `in_image()` and codescan.h's `le16`.*

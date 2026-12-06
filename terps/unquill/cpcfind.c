@@ -198,6 +198,12 @@ struct tape
     int count, stop;
     cpc_found_fn found;
     void *ctx;
+    uchar *all, *whole;		/* every data block's data; as it is stored */
+    size_t all_len, whole_len;
+    uchar *fix;			/* a block's data with its sync bit dropped */
+    uchar *tail;		/* a data block found inside a header block */
+    unsigned rec_at, rec_len;	/* the last header's record */
+    int rec_binary, rec_last, have_header;
 };
 
 static void tape_found(struct tape *t)
@@ -226,183 +232,178 @@ static void tape_try_run(struct tape *t)
     t->run_len = 0;
 }
 
+/* Whether bit `bit` (from the top of the first byte) of data is set. */
+static int bit_at(const uchar *data, size_t bit)
+{
+    return data[bit >> 3] >> (7 - (bit & 7)) & 1;
+}
+
+/* The bytes of data from bit `bit` on, of nbits, into out. Returns how
+ * many. */
+static size_t bytes_from_bit(uchar *out, const uchar *data, size_t bit,
+			     size_t nbits)
+{
+    size_t i, n = (nbits - bit) / 8;
+
+    for (i = 0; i < n; i++, bit += 8)
+	out[i] = (uchar)(data[bit >> 3] << (bit & 7)
+			 | (bit & 7 ? data[(bit >> 3) + 1] >> (8 - (bit & 7)) : 0));
+    return n;
+}
+
+/* The CPC reads pilot one bits until a zero bit, the sync, and the data
+ * follows it. A turbo block whose sync pulses are a one bit (the last block
+ * of Prison Blues: 1667 and 1825 T) holds that zero bit as its first data
+ * bit: drop the ones before it and it, into t->fix. Returns 0 if nothing is
+ * left. */
+static int tape_sync_fix(struct tape *t, const struct tzx_block *b,
+			 const uchar **data, size_t *dlen)
+{
+    size_t bit = 0, nbits = b->dlen * 8;
+
+    if (b->id != 0x11 || le16(b->params + 2) + le16(b->params + 4)
+	<= le16(b->params + 6) + le16(b->params + 8))
+	return 1;
+    while (bit < nbits && bit_at(b->data, bit))
+	bit++;
+    bit++;	/* the sync bit */
+    if (bit + 8 > nbits)
+	return 0;
+    *dlen = bytes_from_bit(t->fix, b->data, bit, nbits);
+    *data = t->fix;
+    return 1;
+}
+
+/* Keep a data block's 256-byte segments, and the block whole, for the
+ * loaders of their own that search_raw() looks through. */
+static void tape_keep(struct tape *t, const uchar *data, size_t dlen)
+{
+    size_t i;
+
+    for (i = 0; 1 + i * 258 + 256 <= dlen; i++, t->all_len += 256)
+	memcpy(t->all + t->all_len, data + 1 + i * 258, 256);
+    memcpy(t->whole + t->whole_len, data + 1, dlen - 1);
+    t->whole_len += dlen - 1;
+}
+
+/* A record's header block (sync 0x2C). One tape of The Colour of Magic
+ * (side B) has a header block and the data block after it dumped as one
+ * turbo block: the header's 256 bytes and CRC, then the pilot ones, the
+ * zero bit and the data's sync byte 0x16, at any bit. That data block is
+ * put in t->tail and its length returned; otherwise 0. */
+static size_t tape_header(struct tape *t, const uchar *data, size_t dlen)
+{
+    const uchar *h = data + 1;
+    size_t bit = 259 * 8, nbits = dlen * 8, ones = 0, n;
+
+    t->rec_binary = (h[18] & 0x0E) == 2;
+    t->rec_last = h[17] != 0;
+    t->rec_len = le16(h + 19);
+    t->rec_at = le16(h + 21);
+    if (h[23])	/* a file's first record: a fresh image */
+	memset(t->img, 0, 0x10000);
+    t->have_header = 1;
+    if (dlen <= 259 + 32 + 1 + 259)
+	return 0;
+    for (; bit + 9 <= nbits; bit++)
+    {
+	if (bit_at(data, bit))
+	{
+	    ones++;
+	    continue;
+	}
+	if (ones >= 256)
+	    break;
+	ones = 0;
+    }
+    bit++;	/* the zero bit */
+    if (bit + 8 * 259 > nbits)
+	return 0;
+    n = bytes_from_bit(t->tail, data, bit, nbits);
+    return t->tail[0] == 0x16 ? n : 0;
+}
+
+/* A record's data block (sync 0x16), after its header: put in the image,
+ * which is tried after a file's last record. */
+static void tape_record(struct tape *t, const uchar *data, size_t dlen)
+{
+    size_t i;
+
+    t->have_header = 0;
+    if (!t->rec_binary)
+	return;
+    for (i = 0; i * 256 < t->rec_len && 1 + i * 258 + 256 <= dlen; i++)
+	img_put(t->img, t->rec_at + i * 256u, data + 1 + i * 258,
+		t->rec_len - i * 256 < 256 ? t->rec_len - i * 256 : 256);
+    if (t->rec_last && cpc_db_fits(t->img))
+	tape_found(t);
+}
+
+/* One data block, from its sync byte. */
+static void tape_block(struct tape *t, const uchar *data, size_t dlen)
+{
+    size_t i, n;
+
+    if (data[0] != 0x2C)
+	tape_keep(t, data, dlen);
+    if (data[0] == 0x00 && !t->have_header && dlen > 5)	/* no header */
+    {
+	for (i = 0; 1 + i * 258 + 256 <= dlen - 4
+		    && t->run_len + 256 <= 0x10000; i++, t->run_len += 256)
+	    memcpy(t->run + t->run_len, data + 1 + i * 258, 256);
+	return;
+    }
+    if (t->run_len)
+	tape_try_run(t);
+    if (t->stop)
+	return;
+    if (data[0] == 0x2C && dlen >= 65)
+    {
+	if ((n = tape_header(t, data, dlen)) != 0)
+	    tape_block(t, t->tail, n);
+    }
+    else if (data[0] == 0x16 && t->have_header)
+	tape_record(t, data, dlen);
+}
+
 int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 {
-    uchar *all, *whole;		/* every data block's data; as it is stored */
-    uchar *fix;			/* a block's data with its sync bit dropped */
-    uchar *tail;		/* a data block found inside a header block */
-    size_t all_len = 0, whole_len = 0, pos = 10;
-    unsigned rec_at = 0, rec_len = 0;
-    int rec_binary = 0, rec_last = 0, have_header = 0;
+    size_t pos = 10;
     struct tape t;
+    struct tzx_block b;
 
     if (end < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0)
 	return -1;
-    t.img = calloc(0x10000, 1);
-    t.run = malloc(0x10000);
-    all = malloc(end);
-    whole = malloc(end);
-    fix = malloc(end);
-    tail = malloc(end);
-    t.run_len = 0;
-    t.count = t.stop = 0;
+    memset(&t, 0, sizeof t);
     t.found = found;
     t.ctx = ctx;
-    if (!t.img || !t.run || !all || !whole || !fix || !tail)
-	goto out;
-
-    while (pos < end && !t.stop)
+    t.img = calloc(0x10000, 1);
+    t.run = malloc(0x10000);
+    t.all = malloc(end);
+    t.whole = malloc(end);
+    t.fix = malloc(end);
+    t.tail = malloc(end);
+    if (t.img && t.run && t.all && t.whole && t.fix && t.tail)
     {
-	uchar id = raw[pos++];
-	size_t dlen, skip, i;
-	const uchar *data;
+	while (!t.stop && tzx_next(raw, end, &pos, &b) && b.dlen >= 1)
+	{
+	    const uchar *data = b.data;
+	    size_t dlen = b.dlen;
 
-	switch (id)
-	{
-	case 0x10: skip = 4;  if (pos + 4 > end) goto done;
-	    dlen = le16(raw + pos + 2); break;
-	case 0x11: skip = 18; if (pos + 18 > end) goto done;
-	    dlen = le24(raw + pos + 15); break;
-	case 0x14: skip = 10; if (pos + 10 > end) goto done;
-	    dlen = le24(raw + pos + 7); break;
-	case 0x12: pos += 4; continue;	/* pure tone */
-	case 0x13: if (pos < end) pos += 1 + 2 * (size_t)raw[pos]; continue;	/* pulses */
-	case 0x15: if (pos + 8 > end) goto done;	/* direct recording */
-	    pos += 8 + le24(raw + pos + 5);
-	    continue;
-	case 0x20: pos += 2; continue;	/* pause */
-	case 0x21: case 0x30: if (pos < end) pos += 1 + raw[pos]; continue;	/* group, text */
-	case 0x22: case 0x25: continue;	/* group end, loop end */
-	case 0x24: pos += 2; continue;	/* loop start */
-	case 0x2A: case 0x2B: case 0x19:	/* stop if 48K, signal level, generalized */
-	    if (pos + 4 > end) goto done;
-	    pos += 4 + (le24(raw + pos) | (size_t)raw[pos + 3] << 24);
-	    continue;
-	case 0x31: if (pos + 1 < end) pos += 2 + raw[pos + 1]; continue;	/* message */
-	case 0x32: if (pos + 1 < end) pos += 2 + le16(raw + pos); continue;
-	case 0x33: if (pos < end) pos += 1 + 3 * (size_t)raw[pos]; continue;	/* hardware */
-	case 0x35: if (pos + 20 > end) goto done;	/* custom info */
-	    pos += 20 + (le24(raw + pos + 16) | (size_t)raw[pos + 19] << 24);
-	    continue;
-	case 0x5A: pos += 9; continue;	/* glue */
-	default: goto done;
+	    if (tape_sync_fix(&t, &b, &data, &dlen))
+		tape_block(&t, data, dlen);
 	}
-	data = raw + pos + skip;
-	pos += skip + dlen;
-	if (pos > end || dlen < 1)
-	    goto done;
-	/* The CPC reads pilot one bits until a zero bit, the sync, and the
-	 * data follows it. A turbo block whose sync pulses are a one bit (the
-	 * last block of Prison Blues: 1667 and 1825 T) holds that zero bit as
-	 * its first data bit: drop the ones before it and it. */
-	if (id == 0x11 && le16(raw + pos - dlen - 16)
-		+ le16(raw + pos - dlen - 14)
-		> le16(raw + pos - dlen - 12)
-		+ le16(raw + pos - dlen - 10))
-	{
-	    size_t bit = 0, nbits = dlen * 8;
-
-	    while (bit < nbits && (data[bit >> 3] >> (7 - (bit & 7)) & 1))
-		bit++;
-	    bit++;	/* the sync bit */
-	    if (bit + 8 > nbits)
-		continue;
-	    dlen = (nbits - bit) / 8;
-	    for (i = 0; i < dlen; i++, bit += 8)
-		fix[i] = (uchar)(data[bit >> 3] << (bit & 7)
-				 | (bit & 7 ? data[(bit >> 3) + 1] >> (8 - (bit & 7)) : 0));
-	    data = fix;
-	}
-    block:
-	if (data[0] != 0x2C)
-	{
-	    for (i = 0; 1 + i * 258 + 256 <= dlen; i++, all_len += 256)
-		memcpy(all + all_len, data + 1 + i * 258, 256);
-	    memcpy(whole + whole_len, data + 1, dlen - 1);
-	    whole_len += dlen - 1;
-	}
-
-	if (data[0] == 0x00 && !have_header && dlen > 5)	/* no header */
-	{
-	    for (i = 0; 1 + i * 258 + 256 <= dlen - 4
-			&& t.run_len + 256 <= 0x10000; i++, t.run_len += 256)
-		memcpy(t.run + t.run_len, data + 1 + i * 258, 256);
-	    continue;
-	}
-	if (t.run_len)
+	if (!t.stop)
 	    tape_try_run(&t);
-	if (t.stop)
-	    break;
-
-	if (data[0] == 0x2C && dlen >= 65)	/* a record's header */
-	{
-	    const uchar *h = data + 1;
-
-	    rec_binary = (h[18] & 0x0E) == 2;
-	    rec_last = h[17] != 0;
-	    rec_len = le16(h + 19);
-	    rec_at = le16(h + 21);
-	    if (h[23])	/* a file's first record: a fresh image */
-		memset(t.img, 0, 0x10000);
-	    have_header = 1;
-	    /* One tape of The Colour of Magic (side B) has a header block
-	     * and the data block after it dumped as one turbo block: the
-	     * header's 256 bytes and CRC, then the pilot ones, the zero bit
-	     * and the data's sync byte 0x16, at any bit. Go on with that. */
-	    if (dlen > 259 + 32 + 1 + 259)
-	    {
-		size_t bit = 259 * 8, nbits = dlen * 8, ones = 0;
-
-		for (; bit + 9 <= nbits; bit++)
-		{
-		    if (data[bit >> 3] >> (7 - (bit & 7)) & 1)
-		    {
-			ones++;
-			continue;
-		    }
-		    if (ones >= 256)
-			break;
-		    ones = 0;
-		}
-		bit++;	/* the zero bit */
-		if (bit + 8 * 259 <= nbits)
-		{
-		    dlen = (nbits - bit) / 8;
-		    for (i = 0; i < dlen; i++, bit += 8)
-			tail[i] = (uchar)(data[bit >> 3] << (bit & 7)
-					  | (bit & 7 ? data[(bit >> 3) + 1] >> (8 - (bit & 7)) : 0));
-		    if (tail[0] == 0x16)
-		    {
-			data = tail;
-			goto block;
-		    }
-		}
-	    }
-	}
-	else if (data[0] == 0x16 && have_header)	/* its data */
-	{
-	    have_header = 0;
-	    if (!rec_binary)
-		continue;
-	    for (i = 0; i * 256 < rec_len && 1 + i * 258 + 256 <= dlen; i++)
-		img_put(t.img, rec_at + i * 256u, data + 1 + i * 258,
-			rec_len - i * 256 < 256 ? rec_len - i * 256 : 256);
-	    if (rec_last && cpc_db_fits(t.img))
-		tape_found(&t);
-	}
+	if (!t.count)	/* a loader of its own */
+	    t.count = abs(search_raw(t.all, t.all_len, t.img, found, ctx));
+	if (!t.count)	/* one that reads a block whole, without CRCs */
+	    t.count = abs(search_raw(t.whole, t.whole_len, t.img, found, ctx));
     }
-done:
-    if (!t.stop)
-	tape_try_run(&t);
-    if (!t.count)	/* a loader of its own */
-	t.count = abs(search_raw(all, all_len, t.img, found, ctx));
-    if (!t.count)	/* one that reads a block whole, without CRCs */
-	t.count = abs(search_raw(whole, whole_len, t.img, found, ctx));
-out:
-    free(tail);
-    free(fix);
-    free(whole);
-    free(all);
+    free(t.tail);
+    free(t.fix);
+    free(t.whole);
+    free(t.all);
     free(t.run);
     free(t.img);
     return t.count;

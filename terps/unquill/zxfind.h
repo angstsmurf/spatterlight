@@ -41,6 +41,21 @@ void img_put(uint8_t *img, unsigned at, const uint8_t *data, size_t len);
 
 /* --- Tapes ---------------------------------------------------------------- */
 
+/* A data block of a .tzx (or a CPC's .cdt): 0x10 standard, 0x11 turbo or
+ * 0x14 pure data. `params` is what comes after the id (a turbo block's
+ * timings: pilot, sync 1, sync 2, zero and one bit pulses, in T states). */
+struct tzx_block
+{
+    uint8_t id;
+    const uint8_t *params, *data;
+    size_t dlen;
+};
+
+/* The next data block of the TZX file `raw` from *pos, which is left past
+ * it; the other blocks are passed over. Returns 0 at the end, or at a
+ * block it does not know or one that runs past the end. */
+int tzx_next(const uint8_t *raw, size_t len, size_t *pos, struct tzx_block *b);
+
 /* The next data block of a .tap (`tap` 1) or .tzx tape from *pos, which is
  * left past it. Returns 0 at the end of the tape, or at a block it does
  * not know. */
