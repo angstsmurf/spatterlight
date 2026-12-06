@@ -998,9 +998,14 @@ narrower case, which that decision did not cover.
       `plain` (`+` for a span's later rows) against `layout/spans.txt`, in
       0.1 s. `make layoutcheck`, `make layoutcheck-update`; part of `make
       test`. `rows_set_in` moved from probe.c to layout.c for it.
-- [ ] `run_tests.sh`, `run_walkthroughs.sh` and `run_pictures.sh` (138,
+- [x] `run_tests.sh`, `run_walkthroughs.sh` and `run_pictures.sh` (138,
       210, 210 lines) share their manifest reading, game lookup and
       parallel-job code by copy. One `lib.sh` sourced by the three.
+      *Done:* test/lib.sh has `sums`/`sha`, `tab`, the `jobs` default,
+      `list_game_files` (the folders or $UNQUILL_GAMES or games/, as
+      absolute paths, so a relative folder now works for run_tests.sh
+      too), `find_game` and `collect_games`. findcheck.sh sources it as
+      well. The four scripts are 538 lines, from 704, plus lib.sh's 72.
 - [ ] cli_glk.c (678 lines) is a Glk stub written for this interpreter.
       Scott, Plus, Taylor and Bocfel have their own. Out of scope here, but
       a shared headless Glk in `common_utils/test` would remove about 600

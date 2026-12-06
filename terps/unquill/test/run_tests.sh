@@ -33,14 +33,7 @@
 cd "$(dirname "$0")" || exit 2
 here=$(pwd)
 manifest=manifest.tsv
-tab=$(printf '\t')
-# sha256sum starts far faster than shasum, which is a Perl script.
-if command -v sha256sum >/dev/null 2>&1; then
-	sums() { sha256sum "$@"; }
-else
-	sums() { shasum -a 256 "$@"; }
-fi
-sha() { sums "$@" | cut -d' ' -f1; }
+. ./lib.sh
 
 update=0 collect=0
 case "$1" in
@@ -48,46 +41,15 @@ case "$1" in
 --collect) collect=1; shift
 	   [ $# -gt 0 ] || { echo "usage: $0 --collect folder ..." >&2; exit 2; } ;;
 esac
-if [ $# -eq 0 ]; then
-	if [ -n "$UNQUILL_GAMES" ]; then
-		old=$IFS; IFS=:; set -- $UNQUILL_GAMES; IFS=$old
-	else
-		set -- "$here/games"
-	fi
-fi
 
 work=$(mktemp -d "${TMPDIR:-/tmp}/unquill-test.XXXXXX") || exit 2
 trap 'rm -rf "$work"' EXIT
 
 # Every file under the folders, once: the games are picked out by name.
-find "$@" -maxdepth 5 -type f 2>/dev/null > "$work/files"
-
-# The pinned game named in a manifest row, if it is under the folders.
-find_game() {
-	awk -F/ -v want="$1" 'tolower($NF) == tolower(want)' \
-		"$work/files" > "$work/candidates"
-	while IFS= read -r path; do
-		if [ "$(sha "$path")" = "$2" ]; then
-			echo "$path"
-			return
-		fi
-	done < "$work/candidates"
-}
+list_game_files "$@"
 
 if [ "$collect" = 1 ]; then
-	mkdir -p games
-	grep -v '^#' "$manifest" | while IFS=$tab read -r name file filesum rest; do
-		[ -n "$name" ] || continue
-		if [ -f "games/$file" ] && [ "$(sha "games/$file")" = "$filesum" ]; then
-			continue
-		fi
-		path=$(find_game "$file" "$filesum")
-		if [ -n "$path" ]; then
-			cp "$path" "games/$file" && echo "COPIED $name ($file)"
-		else
-			echo "MISSING $name ($file)"
-		fi
-	done
+	collect_games "$manifest"
 	exit 0
 fi
 

@@ -27,11 +27,7 @@
 
 cd "$(dirname "$0")" || exit 2
 here=$(pwd)
-if command -v sha256sum >/dev/null 2>&1; then
-	sums() { sha256sum "$@"; }
-else
-	sums() { shasum -a 256 "$@"; }
-fi
+. ./lib.sh
 
 # One file: its block, on stdout. Run by xargs, side by side.
 if [ "$1" = "--file" ]; then
@@ -81,7 +77,6 @@ find "$@" -maxdepth 8 -type f 2>/dev/null |
 [ -s "$work/sums" ] || { echo "no game files found" >&2; exit 2; }
 awk '!seen[$1]++' "$work/sums" > "$work/unique"
 
-jobs=${JOBS:-$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}
 mkdir "$work/blocks"
 while IFS= read -r line; do
 	sum=${line%% *}

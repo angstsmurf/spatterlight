@@ -52,14 +52,7 @@
 
 cd "$(dirname "$0")" || exit 2
 here=$(pwd)
-tab=$(printf '\t')
-# sha256sum starts far faster than shasum, which is a Perl script.
-if command -v sha256sum >/dev/null 2>&1; then
-	sums() { sha256sum "$@"; }
-else
-	sums() { shasum -a 256 "$@"; }
-fi
-sha() { sums "$@" | cut -d' ' -f1; }
+. ./lib.sh
 games=${UNQUILL_GAMES:-$here/games}
 games=${games%%:*}
 manifest=${WALK_MANIFEST:-walkthroughs.tsv}
@@ -176,7 +169,6 @@ while IFS= read -r line; do
 	rows=$((rows + 1))
 done < "$manifest"
 
-jobs=${JOBS:-$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}
 if [ "$rows" -gt 0 ]; then
 	find "$work" -type f | sort | tr '\n' '\0' | WALK_MANIFEST=$manifest \
 		xargs -0 -n 1 -P "$jobs" sh "$here/run_walkthroughs.sh" --group

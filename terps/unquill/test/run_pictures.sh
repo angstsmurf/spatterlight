@@ -44,14 +44,7 @@
 
 cd "$(dirname "$0")" || exit 2
 here=$(pwd)
-tab=$(printf '\t')
-# sha256sum starts far faster than shasum, which is a Perl script.
-if command -v sha256sum >/dev/null 2>&1; then
-	sums() { sha256sum "$@"; }
-else
-	sums() { shasum -a 256 "$@"; }
-fi
-sha() { sums "$@" | cut -d' ' -f1; }
+. ./lib.sh
 
 update=${UQ_UPDATE:-0} collect=0 one= update_one=
 case "$1" in
@@ -59,58 +52,21 @@ case "$1" in
 --collect) collect=1; shift
 	   [ $# -gt 0 ] || { echo "usage: $0 --collect folder ..." >&2; exit 2; } ;;
 esac
-if [ $# -eq 0 ]; then
-	if [ -n "$UNQUILL_GAMES" ]; then
-		old=$IFS; IFS=:; set -- $UNQUILL_GAMES; IFS=$old
-	else
-		set -- "$here/games"
-	fi
-fi
 
 work=$(mktemp -d "${TMPDIR:-/tmp}/unquill-pictures.XXXXXX") || exit 2
 trap 'rm -rf "$work"' EXIT
 
 # --one NAME FILE SHA256: check one game (see the end of this script, which
-# has set the variables this reads).
+# has set the variables this reads), among the files the whole run found.
 if [ "$1" = --one ]; then
 	one=$2 onefile=$3 onesum=$4
-	set --
 	cp "$UQ_PICTURE_FILES" "$work/files" || exit 2
+else
+	list_game_files "$@"
 fi
-
-# Absolute paths, as unquill_cli runs in a folder of its own.
-if [ -z "$one" ]; then
-	for d in "$@"; do
-		case "$d" in /*) ;; *) d=$here/$d ;; esac
-		find "$d" -maxdepth 5 -type f 2>/dev/null
-	done > "$work/files"
-fi
-
-find_game() {
-	awk -F/ -v want="$1" 'tolower($NF) == tolower(want)' \
-		"$work/files" > "$work/candidates"
-	while IFS= read -r path; do
-		if [ "$(sha "$path")" = "$2" ]; then
-			echo "$path"
-			return
-		fi
-	done < "$work/candidates"
-}
 
 if [ "$collect" = 1 ]; then
-	mkdir -p games
-	grep -v '^#' pictures.tsv | while IFS=$tab read -r name file filesum; do
-		[ -n "$name" ] || continue
-		if [ -f "games/$file" ] && [ "$(sha "games/$file")" = "$filesum" ]; then
-			continue
-		fi
-		path=$(find_game "$file" "$filesum")
-		if [ -n "$path" ]; then
-			cp "$path" "games/$file" && echo "COPIED $name ($file)"
-		else
-			echo "MISSING $name ($file)"
-		fi
-	done
+	collect_games pictures.tsv
 	exit 0
 fi
 
@@ -193,7 +149,6 @@ while IFS=$tab read -r name file filesum; do
 	# MAME is run one at a time.
 	[ -f "pictures/$name.txt" ] || update_one=1
 done < pictures.tsv
-jobs=${JOBS:-$(getconf _NPROCESSORS_ONLN 2>/dev/null || echo 4)}
 [ "$update" = 0 ] && [ -z "$update_one" -o "$havemame" = 0 ] || jobs=1
 
 mkdir "$work/results"
