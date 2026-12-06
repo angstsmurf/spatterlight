@@ -13,6 +13,7 @@
 - Restoring an Adrift 5 save keeps references to things the game never defines, such as a location named in *Lost Coastlines* that doesn't exist, where they used to be dropped.
 
 ### ScottFree
+- *Top Secret Adventure*: GET GUN now picks up the Luger. When an item lists several pick-up words, the one used is the first that is a noun of its own, as the game's original TRS-80 interpreter has it.
 - Spanish *Gremlins* understands Spanish filler words and command separators: the articles, "a", "al", "de", "del", "en", "hacia", "mi", "mis" and "ahora" are skipped, and "y" and "luego" separate commands. It used to use the English lists.
 - *Seas of Blood*: Clearing the result of a battle round in a narrow window no longer wraps onto the next row and erases the start of it.
 - TI-99/4A saves can be restored in another game of the same series, such as a *Colossal Cave* save from the first part in the second, as the original cartridge allows.

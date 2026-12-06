@@ -139,6 +139,16 @@ const char *MapSynonym(int noun)
     return (NULL);
 }
 
+/* Whether word is in the noun table as a word of its own, not as a synonym */
+static int IsCanonicalNoun(const char *word)
+{
+    for (int n = 1; n <= GameHeader.NumWords; n++) {
+        if (Nouns[n] && *Nouns[n] != '*' && xstrncasecmp(Nouns[n], word, GameHeader.WordLength) == 0)
+            return 1;
+    }
+    return 0;
+}
+
 /* Find the item whose AutoGet word matches the given noun at a given location.
    Returns the item index, or -1 if no match. loc=0 matches any location. */
 int MatchUpItem(int noun, int loc)
@@ -177,5 +187,29 @@ void ParseItemSlashAutoGet(int index)
     if (trailingslash != NULL)
         *trailingslash = 0;
     Items[index].AutoGet = word;
+
+    /* Top Secret Adventure writes its Luger as "Luger/LUGER/GUN/": two
+       words, of which only GUN is a noun of its own (LUGER is a synonym of
+       it). The game was written for Bruce Hansen's TRS-80 driver (ADVENTURE
+       1.00BH, 1981), which compares the canonical noun with the last word
+       between slashes, so GUN is the one that counts there. Scott Adams'
+       own interpreters use the first word instead (the Apple II SAGA one
+       replaces a typed synonym with its canonical word and compares that
+       with the text after the item's first slash), and none of them match
+       a synonym: the Spectrum and C64 Arrow of Death part 1 will not pick
+       up the Eagles Feathers, whose word FEAT is a synonym of EAGL. Taking
+       the first canonical noun of several serves both. */
+    if (trailingslash == NULL || Nouns == NULL || IsCanonicalNoun(word))
+        return;
+    char *next = trailingslash + 1;
+    char *end;
+    while ((end = strchr(next, '/')) != NULL) {
+        *end = 0;
+        if (IsCanonicalNoun(next)) {
+            Items[index].AutoGet = next;
+            return;
+        }
+        next = end + 1;
+    }
 }
 
