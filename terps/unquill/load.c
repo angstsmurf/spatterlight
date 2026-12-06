@@ -22,6 +22,8 @@
 #include "load.h"
 #include "loaders.h"
 
+int load_quiet = 0;	/* load_game_file says nothing */
+
 void say(const char *s)
 {
     if (!load_quiet)

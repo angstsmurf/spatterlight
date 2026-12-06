@@ -588,6 +588,8 @@ static int load_next_part(void)
     return open_part(next, part, &owned);
 }
 
+winid_t mainwin = 0;
+
 void open_main_window(void)
 {
     mainwin = glk_window_open(0, 0, 0, wintype_TextBuffer, 0);

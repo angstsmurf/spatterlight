@@ -1,10 +1,13 @@
-/* globals.c: the interpreter's global variables, which unquill.h describes.
+/* globals.c: the loaded game, which unquill.h describes: its memory, the
+ * database header read from it, which part of the file it is, and the
+ * state that a save, an undo and a restart copy (flags, object positions,
+ * RAM save). A variable of one module's, read by others (the status
+ * window, the input count, the CPC inks, the font's symbols, the C64 save
+ * option), is defined in that module and declared beside its functions.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
-
-winid_t mainwin = 0;
 
 uchar zxmemory[0x10000];
 ushort mem_base;
@@ -31,7 +34,6 @@ uchar flags[NFLAGS + NOBJPOS];	/* the object positions after them */
 uchar *const objpos = flags + NFLAGS;
 uchar maxcar1;
 uchar alsosee = 1;
-int load_quiet = 0;	/* load_game_file says nothing */
 uchar fileid = 0xFF;
 uchar ramsave[STATE_LEN];
 uchar ramsaved;

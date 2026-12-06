@@ -394,10 +394,17 @@ narrower case, which that decision did not cover.
       parts.c's statics are about chaining parts in a session and are meant
       to outlive a restart (`returned` is "once"). The runner's own traits
       are cleared by `runner_detect` (above).*
-- [ ] `globals.c` is 52 lines of definitions while `c64_saves`,
+- [x] `globals.c` is 52 lines of definitions while `c64_saves`,
       `runner_wraps`, `input_count`, `statuswin`, `cap`, `cpc_inks` and
       `font_symbols` are defined in other files. Either globals.c holds the
       shared state or it does not exist; today it is half of it.
+      *Done the other way round: globals.c is now said to be the loaded
+      game (memory, header, part, and the state saves, undo and restart
+      copy), and each of those others is one module's own, declared
+      beside its functions with the module named, which they already
+      were. `mainwin` moved to unquill.c (beside `open_main_window`) and
+      `load_quiet` to load.c (declared in load.h), the two that were not
+      the game's.*
 
 ## 5. `output.c` (1048 lines, 53 file statics): four subsystems
 

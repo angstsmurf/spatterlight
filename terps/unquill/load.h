@@ -12,6 +12,10 @@
  * and dbver where the format decides it. */
 void load_game_file(void);
 
+/* Set while a file is loaded only to count its parts (unquill.c), so that
+ * load_game_file() says nothing. */
+extern int load_quiet;
+
 /* List the formats load_game_file() knows, one to a line, for usage(). */
 void list_formats(FILE *f);
 

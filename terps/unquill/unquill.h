@@ -90,6 +90,7 @@ void pic_relayout(void);		/* illustrator.c */
 int  picture_render(uchar loc, uchar *scr);	/* illustrator.c */
 void unquill_load(void);			/* unquill.c */
 void open_main_window(void);		/* mainwin, or quit */
+extern winid_t mainwin;			/* the game's window (unquill.c) */
 void fix_known_games(ushort zxptr);	/* gamefix.c */
 void wedge_reset(void);
 void wedge_file(const char *name, int part, const uchar *prg, long len);
@@ -204,8 +205,6 @@ void script_toggle(void);
 
 /* --- Globals (defined in globals.c) -------------------------------------- */
 
-extern winid_t mainwin;
-
 /* The machine's 64K, each byte at its own address. Only what the loader
  * took is valid: the Spectrum's from 0x5C00 up, the CPC's from 0x1B00, or
  * the C64's whole 64K; the rest is zero. zmem() stops at anything else. */
@@ -264,7 +263,6 @@ extern uchar *const objpos;	/* where each object is: flags + NFLAGS */
 extern uchar maxcar1;		/* the carrying capacity: later games can
 				 * change it as they go */
 extern uchar alsosee;		/* print "You can also see" */
-extern int load_quiet;		/* load_game_file says nothing */
 extern uchar fileid;		/* the save file's identity byte */
 extern uchar ramsave[STATE_LEN];	/* the RAMSAVE position */
 extern uchar ramsaved;		/* whether there is one */
