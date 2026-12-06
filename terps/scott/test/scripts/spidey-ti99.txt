@@ -1,0 +1,247 @@
+go ceiling
+w
+look crib
+look crib
+get formula
+get gem
+e
+e
+open doors
+go shaft
+look niches
+u
+look niches
+u
+look niches
+push elevator
+u
+look niches
+w
+open desk
+open painting
+lower
+lower
+get gem
+get paper
+go shaft
+get gem
+d
+get gem
+d
+get gem
+d
+get gem
+w
+w
+n
+n
+drop gem
+drop gem
+drop gem
+drop gem
+drop gem
+drop gem
+s
+e
+get statue
+w
+s
+e
+go shaft
+u
+u
+w
+w
+s
+get chemicals
+n
+n
+mix web
+s
+s
+get acid
+get calcium
+n
+n
+mix acid
+get chloride
+s
+close eyes
+w
+push knob
+turn knob
+open eyes
+get gem
+e
+e
+go shaft
+d
+d
+w
+w
+n
+shoot web
+at gem
+get bio
+n
+drop gem
+drop bio
+s
+s
+s
+throw chloride at lizard
+look conners
+get conners
+get gem
+n
+n
+n
+drop gem
+drop gem
+i
+s
+s
+e
+go shaft
+u
+w
+w
+go ceiling
+open mesh
+go duct
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at fan
+shoot web
+at button
+get gem
+go fan
+get gem
+d
+d
+d
+d
+d
+get doctor
+hit electro
+look doctor
+look electro
+get doctor
+get electro
+w
+drop doctor
+drop electro
+drop conners
+drop statue
+get gem
+e
+get gem
+get gem
+u
+u
+u
+u
+n
+n
+n
+drop gem
+drop gem
+drop gem
+drop gem
+drop gem
+drop mesh
+s
+s
+e
+go shaft
+u
+u
+u
+w
+get desk
+get couch
+go shaft
+d
+d
+w
+w
+go ceiling
+go duct
+go fan
+d
+d
+d
+d
+d
+w
+drop desk
+drop couch
+e
+u
+u
+u
+u
+n
+e
+go shaft
+u
+u
+w
+w
+w
+type run
+type new
+get gem
+e
+e
+go shaft
+d
+w
+w
+jump
+feel north
+get gem
+s
+feel south
+get gem
+n
+e
+e
+go shaft
+u
+u
+w
+raise
+raise
+go shaft
+d
+d
+d
+w
+w
+n
+e
+empty aquarium
+get gem
+w
+n
+drop gem
+drop gem
+drop gem
+drop gem
+score

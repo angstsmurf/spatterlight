@@ -1,0 +1,160 @@
+climb tree
+take apple
+d
+n
+n
+n
+look grass
+take pass
+s
+go river
+e
+s
+go police
+w
+n
+open house
+go house
+look table
+take watch
+u
+take rod
+look table
+break drawer
+take knife
+d
+s
+go river
+cut apple
+fix worm
+on hook
+look
+fish
+reel in
+take shoe
+fix shoe
+on hook
+fish
+reel in
+empty shoe
+drop rod
+drop key
+drop pass
+eat apple
+take card
+e
+s
+s
+go hole
+insert card
+enter 6891
+go gate
+s
+s
+s
+go door
+open wardrobe
+look wardrobe
+take uniform
+wear uniform
+move chair
+take red
+go door
+n
+n
+w
+take screwdriver
+e
+e
+e
+go door
+e
+press start
+press fast
+press stop
+press stereo
+take book
+blow dust
+s
+open power
+repair fuse
+with coin
+go door
+w
+go door
+e
+press start
+press fast
+press stop
+w
+switch on
+call guards
+cut wire
+e
+press stereo
+s
+go door
+w
+w
+w
+w
+w
+go lift
+press 4
+go door
+sit down
+insert red
+look terminal
+take up
+go door
+drop screwdriver
+drop knife
+n
+e
+d
+d
+take crowbar
+u
+u
+w
+look flowers
+s
+e
+look wall
+break cover
+look hole
+take keys
+go door
+go desk
+open drawer
+move picture
+look drawer
+look drawer
+take blue
+s
+go door
+w
+n
+press button
+w
+s
+go door
+go lift
+press 2
+go door
+sit down
+insert blue
+look terminal
+take up
+go door
+e
+open door
+go door
+go door
+w
+go door
+go lift
+press 5
+go door
+s
+u

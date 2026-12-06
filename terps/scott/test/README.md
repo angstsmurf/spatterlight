@@ -3,6 +3,9 @@
 - `Makefile.headless` — builds `scott_hl`, a stdio (CheapGlk) build of the
   interpreter, and the test tools. They are built into `build/`, the objects
   into `build/obj`. `printf 'look\nquit\n' | build/scott_hl "<game file>"`.
+- `build/scott_game_dump <game file> </dev/null` (`test/game_dump.c`) — prints a
+  game's header, rooms, items, words, messages and actions (TI-99/4A bytecode
+  decoded), for deriving walkthroughs. Use `LC_ALL=C` with sed/grep on its output.
 - `make -f Makefile.headless check` — the regression suite. Replays scripted
   games and diffs the transcripts against golden files:
   - `test/regression.dat` — a hand-written plaintext Scott database that

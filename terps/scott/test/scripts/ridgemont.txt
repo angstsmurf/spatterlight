@@ -1,0 +1,106 @@
+shake can
+e
+get mask
+in mask
+use mask
+w
+drop pass
+drop mask
+drop can
+drop seik
+start beep
+go gym
+n
+s
+e
+w
+w
+kiss brun
+s
+get hair
+start hair
+n
+u
+w
+u
+u
+e
+e
+e
+open door
+drop hair
+go door
+get keys
+e
+n
+s
+e
+w
+w
+kiss brun
+get mari
+u
+w
+u
+u
+u
+u
+e
+get matc
+crash room
+go dodg
+drop keys
+turn whee
+drop mari
+go mari
+smoke mari
+s
+d
+n
+d
+e
+kiss redh
+e
+push redh
+go mezz
+go boot
+go esca
+look up
+smoke mari
+e
+get pois
+w
+go pizz
+d
+d
+d
+s
+get sign
+d
+kiss brun
+s
+drop sign
+n
+u
+kiss blon
+n
+s
+s
+e
+s
+get can
+e
+use pois
+move drum
+go elev
+e
+stop food
+shake can
+in doll
+in drum
+close door
+light doll
+go elev
+u
+s
+get tick

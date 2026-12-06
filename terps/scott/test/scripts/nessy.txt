@@ -1,0 +1,96 @@
+take net
+take harpoon
+look skeleton
+take dollar
+go window
+take mask
+e
+go corridor
+take flippers
+s
+u
+take aqualung
+take torch
+d
+d
+s
+light torch
+go trap
+take ring
+u
+unlight torch
+n
+w
+go door
+w
+u
+take cross
+d
+e
+s
+light torch
+go well
+take rubin
+u
+unlight torch
+n
+e
+n
+e
+n
+jump up
+go lake
+s
+drop ring
+drop dollar
+drop cross
+drop rubin
+n
+wear suit
+go sea
+take piece
+light torch
+d
+use net
+take gold
+u
+unlight torch
+w
+s
+drop piece
+drop gold
+go heli
+fly zoo
+w
+n
+go entry
+drop nessy
+go exit
+s
+e
+go heli
+fly home
+drop 2000
+go heli
+fly meadow
+n
+shoot snake
+go river
+n
+w
+go farm
+u
+take treasure
+open treasure
+take king
+d
+e
+e
+go river
+s
+s
+go heli
+fly home
+drop treasure
+drop king
+score

@@ -1,0 +1,118 @@
+w
+go ship
+break door
+get cutlass
+go cabin
+look table
+look table
+move bed
+get dish
+get key
+get bowl
+go bed
+cut mattress
+read paper
+move mattress
+get emerald
+s
+e
+n
+e
+drop cutlass
+n
+w
+dig
+get diamond
+e
+n
+say sesame
+go tunnel
+go river
+get ruby
+s
+go waterfall
+drop dish
+drop bowl
+drop emerald
+drop diamond
+drop ruby
+get pistol
+w
+go tunnel
+s
+s
+get cutlass
+shoot crab
+cut crab
+drop cutlass
+drop pistol
+get meat
+s
+dig
+get pearl
+move boulder
+get raft
+n
+w
+move rocks
+get planks
+e
+n
+w
+go hut
+unlock cupboard
+feed tiger
+look cupboard
+look cupboard
+get nails
+get pump
+pump raft
+drop pump
+e
+go river
+go clearing
+move rock
+get spraycan
+dig
+get lamp
+rub lamp
+
+e
+n
+go tunnel
+go lighthouse
+spray ring
+turn ring
+drop pearl
+drop lamp
+go trapdoor
+unlock chest
+look chest
+move chest
+get necklace
+get hammer
+u
+fix stairs
+go stairs
+spray safe
+open safe
+four
+nine
+five
+look safe
+move safe
+get gold
+get sapphire
+drop key
+drop spraycan
+drop hammer
+d
+get pearl
+get lamp
+e
+go waterfall
+drop necklace
+drop gold
+drop sapphire
+drop pearl
+drop lamp

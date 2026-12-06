@@ -1,0 +1,299 @@
+l1
+buy lam
+buy oil
+buy fli
+buy pic
+buy ski
+buy wat
+light lam
+d
+n
+w
+wait
+kil rat
+kil rat
+kil rat
+wait
+kil rat
+kil rat
+kil rat
+kil rat
+kil rat
+kil rat
+kil rat
+wait
+wait
+pic loc
+fil fou
+tur sta
+go gat
+get swo
+wait
+wait
+use swo
+e
+go doo
+e
+wait
+pic loc
+give gp
+wait
+look che
+wait
+wait
+give gp
+wait
+wait
+pic loc
+get wan
+get via
+go pas
+walk nor
+cast tel
+kil oct
+kil oct
+use wan
+kil oct
+kil oct
+kil oct
+kil oct
+kil oct
+kil oct
+kil oct
+kil oct
+dig
+dig
+get key
+cast tel
+s
+walk sou
+go doo
+e
+wait
+pic loc
+pic loc
+kil zom
+kil zom
+kil zom
+get eme
+go doo
+w
+s
+use key
+get rob
+go doo
+u
+sell rob
+buy hea
+buy pla
+buy shi
+wait
+buy lea
+wait
+drop ski
+drop via
+wear lea
+wait
+buy oil
+wait
+use shi
+light lam
+d
+n
+wait
+pic loc
+give gp
+give gp
+go pas
+wait
+cast tel
+e
+get wan
+wait
+w
+wait
+cast tel
+walk nor
+go riv
+light lam
+get pla
+wear pla
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+kil pir
+go boa
+get scr
+get pea
+go bea
+wait
+wait
+cast tel
+s
+walk sou
+go doo
+s
+u
+sell pea
+buy hea
+buy oil
+light lam
+d
+use key
+go cur
+use scr
+kil dra
+use wan
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+kil dra
+get jad
+go cur
+go doo
+u
+sell jad
+buy hea
+d
+use key
+go cur
+go pas
+pic loc
+wait
+cast tel
+kil wiz
+kil wiz
+use scr
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+kil wiz
+get rin
+wait
+wait
+wear rin
+say zoo
+go mir
+say zor
+wait
+get tap
+say zoo
+wait
+wait
+cast tel
+go doo
+e
+go cur
+go doo
+u
+sell eme
+sell tap
+get ski
+buy wat
+buy hea
+drop key
+buy oil
+light lam
+d
+n
+kil rat
+kil rat
+wait
+pic loc
+give gp
+go pas
+get clo
+walk nor
+cast tel
+get dia
+wait
+cast tel
+s
+walk sou
+go doo
+w
+kil rat
+kil rat
+kil rat
+kil rat
+kil rat
+kil rat
+wait
+wait
+pic loc
+fil fou
+tur sta
+go gat
+get rub
+drop ski
+e
+go doo
+e
+s
+jump eas
+push wal
+get med
+light lam
+say zeta
+jump wes
+u
+sell dia
+sell rub
+sell med
+sell clo
+wait
+wait
+remove rin
+sell rin

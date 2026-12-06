@@ -1,0 +1,187 @@
+open watc
+take whee
+take stra
+take sand
+go bay
+take flot
+take brea
+swim down
+look bott
+take clay
+swim up
+go beac
+w
+take rock
+go cave
+make pitc
+make fire
+burn pitc
+look hole
+take soot
+look wall
+take pitc
+s
+e
+go bay
+take wate
+go beac
+empt pitc
+with hand
+look hole
+go hut
+with hand
+look hole
+take bone
+drop flin
+drop whee
+go out
+w
+go jung
+w
+go tree
+look tree
+brea bran
+unti clim
+to hand
+go clim
+swin
+unti clim
+d
+drop bone
+go clif
+lay down
+look down
+look ledg
+look nest
+take feat
+take run
+jump
+go wrec
+look mast
+pull rope
+take flag
+roll cabi
+look pira
+with fing
+take patc
+make slin
+take slin
+roll back
+go bay
+go beac
+go palm
+look leav
+look scal
+take shel
+wax flag
+d
+go bay
+take wate
+make ink
+take pitc
+take brea
+swim down
+swim hole
+read book
+take wood
+take brea
+go hole
+swim up
+go beac
+go palm
+go ledg
+u
+d
+drop wood
+go tree
+to hand
+go clim
+swin
+unti clim
+d
+e
+s
+go cave
+draw it
+take diag
+in flag
+take diag
+drop pitc
+s
+e
+go hut
+take flin
+take whee
+go out
+take stra
+drop feat
+for turt
+go turt
+look ocea
+take inse
+look
+take brea
+swim down
+swim west
+move alga
+swim open
+dig ceil
+with hand
+move sand
+lift flag
+look hole
+look
+look
+look
+look
+unfo diag
+shoo medi
+go hole
+drop flag
+drop slin
+take flin
+w
+show diag
+wave cann
+n
+go cano
+padd
+go beac
+w
+go jung
+w
+go tree
+to hand
+go clim
+swin
+unti clim
+d
+take wood
+go temp
+point alta
+go stai
+make fire
+throw inse
+go door
+take stat
+n
+u
+w
+go tree
+d
+take stat
+take bone
+go tree
+to hand
+go clim
+swin
+unti clim
+reme book
+glue stat
+d
+e
+s
+e
+for stea
+yell
+tell stor

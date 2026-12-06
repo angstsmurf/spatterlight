@@ -1,0 +1,261 @@
+move mattress
+get up
+feel
+wear glasses
+move bunk
+down
+go engine
+look engine
+down
+up
+drop ring
+drop screwdriver
+drop booklet
+remove glasses
+drop glasses
+up
+go sea
+breathe deep
+get breath
+swim down
+swim west
+feel silt
+feel ship
+swim open
+go ship
+drop oyster
+go crawlway
+e
+get sign
+get clock
+w
+w
+drop sign
+drop clock
+go sea
+breathe deep
+get breath
+swim down
+swim east
+swim up
+go ship
+down
+feel
+wear glasses
+go ladder
+get mask
+get watch
+down
+remove frame
+look painting
+look painting
+drop watch
+drop mask
+drop map
+open porthole
+go porthole
+get oilskin
+go sea
+go ship
+down
+feel
+wear glasses
+roll painting
+to oilskin
+look ceiling
+move button
+wait
+wait
+look
+look
+look fan
+remove blade
+look fan
+move button
+drop brooch
+up
+go dock
+n
+dig
+go hill
+jump top
+look pirate
+look pirate
+go crack
+go shed
+get hammer
+n
+go crack
+drop rum
+wake pirate
+jump ledge
+down
+e
+get rock
+look rock
+look algae
+make glue
+drop rock
+drop blade
+go sea
+breathe deep
+get breath
+swim down
+feel silt
+swim up
+go beach
+wear glasses
+w
+s
+go sea
+breathe deep
+get breath
+swim down
+swim east
+swim up
+go dock
+wear glasses
+look dock
+get dollar
+down
+breathe deep
+get breath
+swim down
+swim west
+swim up
+go dock
+wear glasses
+go boat
+down
+wear glasses
+drop dubloons
+drop amber
+drop earring
+drop dollar
+drop pin
+get mask
+remove lens
+get lenses
+get wire
+glue lens
+to mask
+spit mask
+wear mask
+drop hammer
+drop box
+drop wire
+up
+go sea
+breathe deep
+get breath
+swim down
+swim west
+swim open
+go ship
+get oyster
+go sea
+breathe deep
+get breath
+swim down
+swim east
+swim up
+go ship
+go dock
+go sea
+breathe deep
+get breath
+swim down
+swim east
+look piling
+open oyster
+use snail
+swim up
+go dock
+down
+breathe deep
+get breath
+swim down
+swim west
+swim up
+go dock
+go boat
+down
+drop pearl
+drop snail
+drop oyster
+inventory
+look
+get map
+go engine
+down
+start engine
+up
+sail ship
+move button
+up
+go sea
+breathe deep
+get breath
+swim down
+go ship
+get chest
+up
+swim up
+go ship
+down
+drop map
+open box
+get stamps
+get dubloons
+get amber
+get watch
+get earring
+get brooch
+up
+go sea
+drop stamps
+breathe deep
+get breath
+swim down
+swim west
+swim open
+get stamps
+go ship
+drop stamps
+drop dubloons
+drop amber
+drop watch
+drop earring
+drop brooch
+open chest
+drop book
+drop chest
+go sea
+breathe deep
+get breath
+swim down
+swim east
+swim up
+go ship
+down
+get ring
+get pin
+get dollar
+get pearl
+get painting
+up
+go sea
+breathe deep
+get breath
+swim down
+swim west
+swim open
+go ship
+drop ring
+drop pin
+drop dollar
+drop pearl
+unroll painting
+drop painting
+drop rembrandt
+score

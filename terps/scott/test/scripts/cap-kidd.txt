@@ -1,0 +1,125 @@
+go bed
+take pillow
+open pillow
+take nippers
+take up
+drop pillow
+e
+pull nail
+go wind
+take stick
+go wind
+drop nippers
+w
+s
+take soap
+n
+e
+s
+s
+w
+pull bell
+go castle
+e
+s
+cut apple
+take worm
+n
+w
+w
+look
+buy milk
+drink milk
+wait
+take water
+go castle
+go dung
+follow rat
+move rock
+go hole
+drop water
+take stat
+s
+drop stat
+look wreck
+go rope
+loosen thre
+take thre
+look bag
+take hamm
+look bag
+take hook
+make rod
+on hook
+untie rope
+take rope
+jump
+go dock
+break plan
+e
+repair boat
+drop hamm
+take stat
+go dock
+take seaw
+fish
+look
+take fish
+e
+go boat
+go cliff
+n
+e
+drop rod
+tie rope
+go rope
+take arro
+go rope
+go castle
+n
+n
+w
+take pill
+go ward
+take bow
+say sesa
+go open
+drop fish
+drop seaw
+e
+drop pill
+shoot stat
+take stat
+drop bow
+w
+s
+go out
+e
+s
+s
+w
+go path
+move bush
+go crack
+drop stat
+drop stat
+take ches
+go crack
+e
+go castle
+take armo
+wear armo
+open ches
+take dubl
+e
+s
+take oil
+n
+w
+w
+go path
+w
+oil whee
+turn whee
+drop dubl
+go gate

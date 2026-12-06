@@ -51,6 +51,17 @@ One command per line. Three things are not commands:
   a compilation disk, "restore a saved game?") is answered by the runner, from
   the manifest row and from the optional fifth column of `scripts.tsv`, so the
   script itself starts at the first command. The TI-99/4A images need `_N`.
+  With `_Y` the runner answers yes to the restore question and the script's
+  first line is the save file's name, read from this folder (the runner runs
+  with this folder as its working directory). That is how `cave2` is played:
+  Colossal Cave part 2 only starts from a CAVE1 save. The chain is
+  `cave1-sign.glksave` (CAVE1 at the sign room) -> in CAVE2 take the chest at
+  r17 (`w e`, `get treasure`) and `d n d` to its sign room -> `cave1-chest.glksave`
+  -> `cave1-master` restores that in CAVE1, deposits all 15 treasures, waits
+  for the cave to close (a 2% per-turn event, padded with `look`) and saves
+  `cave1-closed.glksave` -> `cave2` restores it and says `blast`. The three
+  `.glksave` files are committed fixtures. fiad-cave2-v2 cannot be restored
+  from a cave1-v2 save (39 rooms against 91, so the save fails validation).
 - **Key pauses.** The runner sets `SCOTT_SCRIPT_KEYS`, which makes CheapGlk
   answer a `<HIT ENTER>` pause from the script as the app would. A pause
   swallows the whole next line, so a command that pauses is followed by an

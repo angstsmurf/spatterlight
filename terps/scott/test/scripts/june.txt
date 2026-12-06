@@ -1,0 +1,186 @@
+take rod
+n
+e
+n
+take boots
+wear boots
+s
+climb hill
+take axe
+d
+w
+w
+n
+take shovel
+chop shed
+take planks
+s
+e
+e
+climb hill
+dig hole
+take key
+drop axe
+drop shovel
+drop boots
+d
+w
+go store
+take line
+s
+e
+go shop
+take hook
+s
+tie rod
+tie hook
+go car
+drive east
+take out
+open door
+go door
+take cheese
+s
+tie cheese
+go car
+drive west
+take out
+w
+w
+look fence
+use rod
+drop key
+drop rod
+drop hook
+drop cheese
+drop paper
+e
+e
+go car
+drive east
+take out
+go car
+drive north
+take out
+drop planks
+go bridge
+n
+go casino
+n
+s
+gamble
+w
+w
+w
+e
+take torch
+drop chips
+w
+w
+go bar
+take leaflet
+n
+e
+s
+go motel
+take matches
+go room
+drop leaflet
+take card
+e
+e
+n
+w
+dial 683
+w
+take forceps
+light aspen
+e
+go house
+take stone
+s
+e
+e
+n
+n
+take stone
+s
+e
+say tinkerbell
+light torch
+insert card
+e
+d
+n
+e
+pray
+take stone
+e
+insert stone
+insert stone
+insert stone
+s
+hit fence
+d
+take stone
+drop forceps
+u
+w
+w
+take crowbar
+e
+n
+e
+e
+take stone
+n
+e
+insert stone
+insert stone
+n
+w
+s
+u
+unlight torch
+w
+w
+w
+w
+s
+s
+s
+go car
+drive south
+take out
+go car
+drive west
+take out
+w
+w
+w
+pry boulder
+take stone
+e
+e
+e
+go car
+drive east
+take out
+go car
+drive north
+take out
+go bridge
+n
+n
+e
+say tinkerbell
+take card
+light torch
+insert card
+e
+d
+n
+e
+e
+insert stone
+take wreath

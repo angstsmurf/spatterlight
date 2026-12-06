@@ -88,7 +88,7 @@ def transcript(binary, script, row, keys, games):
         out = subprocess.run(
             [binary, os.path.join(games, row.dir, row.file)],
             input=menu + commands, stdout=subprocess.PIPE, env=env,
-            stderr=subprocess.DEVNULL, timeout=TIMEOUT).stdout
+            stderr=subprocess.DEVNULL, timeout=TIMEOUT, cwd=HERE).stdout
     except subprocess.TimeoutExpired:
         return b"TIMEOUT\n"
     return NOISE.sub(b"", out)

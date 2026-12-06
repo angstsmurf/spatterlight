@@ -1,0 +1,137 @@
+go hotel
+look hole
+take letter
+look desk
+take matches
+s
+w
+s
+look creek
+take nugget
+drink water
+n
+go store
+to shop
+buy six
+buy cant
+buy boot
+buy bedr
+wear boot
+s
+s
+fill cant
+drink water
+n
+e
+e
+e
+drop letter
+drop bedr
+take rope
+w
+n
+to burro
+ride burro
+look tree
+look nest
+take key
+d
+take end
+s
+e
+go shack
+unlo door
+open door
+drop key
+take shov
+go door
+take pack
+sadd burro
+n
+n
+w
+w
+w
+s
+fill cant
+drink water
+s
+e
+e
+go mountain
+d
+climb range
+shoot indian
+s
+d
+e
+look boul
+fill cant
+e
+n
+climb ridge
+shoot indian
+look ridge
+look rock
+d
+s
+w
+w
+u
+desc trail
+look ledge
+desc path
+drink water
+drop cant
+drop six
+go cave
+take torc
+light torc
+drop match
+go cabin
+dig hole
+open trap
+drop shov
+take bar
+take bar
+take bar
+climb burro
+drop bar
+drop bar
+drop bar
+climb down
+take bar
+take bar
+climb burro
+drop bar
+drop bar
+climb down
+s
+w
+take cant
+drink water
+u
+u
+n
+d
+u
+n
+w
+n
+e
+go fargo
+drop cant
+drop torc
+climb burro
+take bar
+take bar
+take bar
+take bar
+take bar
+climb down
+depo gold
+depo gold
+depo gold
+depo gold
+depo gold
+score

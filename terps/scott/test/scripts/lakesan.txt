@@ -1,0 +1,245 @@
+e
+go store
+look shelves
+take dogfood
+w
+open cabinet
+take earrings
+e
+drop earrings
+e
+go stairs
+look desk
+take pendant
+go window
+feed squirrel
+take white
+go window
+d
+unlock door
+go door
+take axe
+s
+w
+drop pendant
+drop dogfood
+drop white
+n
+n
+u
+look tree
+cut branch
+drop axe
+d
+s
+e
+e
+e
+s
+climb down
+look pilings
+take green
+move rocks
+take garnet
+u
+s
+s
+w
+s
+throw branch
+go campsite
+feel apache
+take silver
+feel legs
+take broach
+unlock door
+go door
+take shovel
+look ice
+take glasses
+d
+drop silver
+u
+u
+dig ground
+take sapphire
+d
+d
+e
+s
+s
+e
+feel boulder
+take ruby
+e
+e
+s
+unlock door
+go door
+drop green
+drop sapphire
+drop ruby
+drop glasses
+drop garnet
+drop broach
+take gray
+take watch
+take flashlight
+turn on
+take garnet
+take glasses
+take broach
+n
+n
+w
+w
+w
+n
+n
+n
+e
+n
+n
+n
+e
+go dam
+unlock door
+go door
+lower lever
+drop gray
+n
+n
+w
+w
+w
+w
+go store
+drop watch
+drop garnet
+drop glasses
+drop broach
+n
+e
+e
+e
+s
+s
+s
+w
+go launch
+go path
+e
+dig mud
+take coin
+e
+u
+n
+dig ground
+take quartz
+go cabin
+look floor
+take plank
+go hole
+e
+n
+take bracelet
+s
+w
+u
+feel stove
+take charcoal
+drop plank
+drop flashlight
+s
+s
+d
+w
+w
+u
+u
+e
+look tree
+go dirt
+e
+dig fire
+take metal
+w
+w
+n
+n
+n
+e
+go dam
+go door
+raise lever
+n
+n
+w
+w
+w
+w
+go store
+drop coin
+drop quartz
+drop bracelet
+drop shovel
+n
+e
+e
+e
+s
+s
+s
+w
+s
+s
+s
+e
+e
+e
+e
+n
+look table
+take emerald
+w
+go river
+clean metal
+clean charcoal
+move rocks
+take necklace
+s
+w
+go building
+feel vent
+take ring
+e
+s
+e
+s
+go door
+take sapphire
+take ruby
+n
+n
+w
+w
+w
+n
+n
+n
+e
+n
+n
+n
+w
+w
+w
+go store
+drop sapphire
+drop ruby
+drop emerald
+drop horseshoe
+drop diamonds
+drop ring
+drop necklace
+score

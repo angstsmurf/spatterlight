@@ -1,0 +1,179 @@
+cave1-chest-v2
+e
+e
+xyzzy
+drop jewel
+drop coins
+drop chest
+drop rod
+xyzzy
+w
+w
+w
+d
+s
+get gold
+n
+w
+go bridge
+get diamo
+e
+e
+n
+n
+get silve
+n
+plugh
+drop gold
+drop diamo
+drop silve
+get water
+get keys
+get food
+plugh
+s
+d
+w
+d
+w
+s
+d
+d
+water plant
+u
+w
+u
+n
+n
+get water
+s
+s
+d
+d
+d
+water plant
+u
+e
+d
+get oil
+u
+w
+d
+climb plant
+w
+get eggs
+n
+oil door
+drop bottl
+go door
+get tride
+w
+d
+sw
+u
+throw eggs
+go bridge
+ne
+e
+ne
+e
+get rare
+w
+s
+se
+s
+e
+drop food
+open chain
+drop keys
+get chain
+get bear
+w
+w
+n
+w
+w
+drop bear
+go bridge
+se
+d
+se
+get ming
+se
+e
+get velve
+w
+ne
+e
+u
+e
+u
+n
+plugh
+drop velve
+drop ming
+drop rare
+drop chain
+plugh
+s
+d
+w
+d
+n
+open clam
+d
+d
+get pearl
+u
+u
+s
+u
+e
+u
+n
+plugh
+drop pearl
+drop tride
+plugh
+s
+d
+w
+d
+w
+s
+d
+d
+climb plant
+w
+get eggs
+s
+d
+u
+w
+u
+s
+kill dragon
+yes
+get persi
+n
+d
+n
+e
+u
+e
+u
+n
+plugh
+drop eggs
+drop persi
+plugh
+plover
+get emera
+ne
+get plati
+s
+plover
+plugh
+drop emera
+drop plati
+score

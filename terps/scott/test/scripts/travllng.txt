@@ -1,0 +1,43 @@
+look row
+get key
+e
+unl hat
+go hat
+get par
+wea par
+u
+w
+ope doo
+go doo
+pul lin
+land
+look pum
+get bat
+go sta
+ope ref
+look ref
+get but
+get lam
+put in
+dia 194
+lif cas
+get she
+light lam
+go fir
+go chi
+swi on
+pro con
+swi off
+d
+w
+go doo
+drop par
+go hel
+look con
+look out
+unl lam
+twi lam
+ope hat
+plu in
+swi bla
+lif off

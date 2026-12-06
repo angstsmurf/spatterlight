@@ -1,0 +1,206 @@
+n
+lift rock
+take coins
+e
+go barn
+e
+take pail
+w
+w
+s
+fill pail
+n
+n
+n
+n
+water garden
+w
+look well
+take rope
+e
+s
+s
+to plow
+pull plow
+look ruts
+take pearls
+s
+s
+w
+s
+drop coins
+drop pearls
+n
+n
+e
+go barn
+take cat
+w
+n
+n
+n
+n
+go farmhouse
+w
+feel hole
+take can
+e
+e
+n
+open faucet
+fill pail
+look cupboard
+open door
+look cupboard
+look shelf
+take note
+open can
+drop cat
+drop note
+drop can
+s
+water flowers
+take vase
+take key
+drop vase
+n
+fill pail
+s
+d
+look hook
+take pitchfork
+pull hook
+go passage
+unlock chest
+look chest
+take bars
+drop key
+w
+u
+w
+u
+look bed
+shake pillow
+take ruby
+d
+s
+look farmhouse
+look roof
+call cat
+s
+water garden
+take vegetables
+eat vegetables
+drop vegetables
+take diamonds
+s
+s
+s
+go barn
+drop pail
+u
+pitch hay
+pitch hay
+drop pitchfork
+take stocks
+d
+w
+s
+w
+s
+drop bars
+drop ruby
+drop stocks
+drop diamonds
+n
+n
+e
+go barn
+take pail
+u
+take ring
+take hay
+d
+w
+n
+n
+drop hay
+take amethyst
+w
+look car
+unlock door
+look car
+take hammer
+unlock trunk
+look trunk
+take shovel
+drop ring
+s
+s
+s
+break sign
+drop hammer
+take stick
+s
+drop amethyst
+n
+n
+e
+n
+n
+look
+e
+e
+go outhouse
+unroll paper
+feel paper
+take sapphire
+n
+e
+take water
+n
+drop shovel
+drop sapphire
+climb tree
+climb tree
+climb tree
+look tree
+take bag
+look cat
+take stamps
+d
+drop stick
+take bag
+open bag
+look bag
+take jewels
+drop bag
+take shovel
+take sapphire
+n
+fill trough
+drop pail
+push bull
+take emerald
+s
+s
+s
+push wood
+dig hole
+drop shovel
+take statue
+n
+w
+go outhouse
+go hole
+s
+s
+s
+w
+s
+drop stamps
+drop jewels
+drop sapphire
+drop emerald
+drop statue
+score

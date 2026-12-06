@@ -1,0 +1,109 @@
+get mat
+w
+get jar
+e
+s
+s
+go tre
+get lid
+get tor
+d
+n
+take fli
+s
+go tre
+give fli
+get flu
+drop jar
+d
+w
+pla flu
+go rav
+get cro
+n
+e
+go tre
+give cro
+d
+n
+n
+e
+lig tor
+go cav
+d
+kil dra
+drop swo
+drop flu
+get buc
+get rop
+u
+w
+w
+s
+fil buc
+n
+e
+go cav
+s
+e
+thr hoo
+go win
+wet wit
+get sho
+drop buc
+go win
+w
+n
+w
+w
+s
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+wad isl
+dig hol
+dig hol
+dig hol
+dig hol
+dig hol
+dig hol
+get key
+wad mar
+look
+look
+look
+look
+look
+look
+look
+look
+look
+n
+e
+go cav
+s
+e
+go win
+use key
+drop sho
+get sce
+go win
+w
+n
+w
+w
+s
+s
+go tre
+give sce
+kne pri

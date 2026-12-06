@@ -1,0 +1,293 @@
+rent lock
+get key
+unlock lock
+open lock
+go lock
+drop mone
+vacate lock
+close lock
+lock lock
+pin key
+to suit
+n
+w
+n
+get inne
+drop towe
+drop oil
+u
+go wate
+go inne
+d
+grab rock
+grab brea
+swim down
+look down
+get shov
+e
+look down
+get phil
+swim up
+go beac
+get towe
+dry off
+drop towe
+drop shov
+s
+w
+drop phil
+n
+u
+go slid
+look down
+get coin
+look coin
+go side
+get coup
+s
+get towe
+dry off
+get phil
+s
+e
+drop towe
+drop phil
+s
+unpin key
+unlock lock
+open lock
+go lock
+get mone
+vacate lock
+close lock
+lock lock
+drop key
+n
+e
+look waste
+get garb
+look waste
+get key
+in waste
+buy hamb
+get dime
+buy cone
+get quar
+w
+drop key
+w
+rent raft
+get raft
+e
+s
+drop raft
+get key
+unlock lock
+open lock
+go lock
+drop mone
+drop nick
+drop dime
+drop quar
+vacate lock
+close lock
+lock lock
+drop key
+get raft
+n
+get phil
+go pool
+go raft
+look pool
+get scre
+go side
+get towe
+dry off
+w
+drop raft
+drop scre
+e
+drop towe
+drop phil
+get key
+s
+get key
+unlock lock
+open lock
+go lock
+get mone
+get nick
+vacate lock
+close lock
+lock lock
+drop key
+n
+get phil
+get towe
+e
+n
+drop phil
+drop towe
+s
+w
+w
+n
+get oil
+e
+u
+grab rope
+swing
+swing
+drop rope
+d
+look step
+unlock door
+open door
+go door
+look equi
+oil leve
+turn leve
+read gaug
+drop oil
+drop key
+go door
+u
+grab rope
+swing
+drop rope
+look down
+get shel
+look down
+get coin
+look coin
+drop shel
+n
+get shov
+dig beac
+get nick
+drop shov
+rent bump
+go bump
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+bump bump
+get silv
+go beac
+s
+u
+grab rope
+swing
+swing
+swing
+swing
+drop rope
+d
+e
+n
+n
+insert silv
+insert nick
+insert nick
+insert penn
+look mach
+get sign
+look mach
+look retu
+get dime
+insert dime
+drop sign
+s
+s
+buy coff
+buy coff
+get coff
+drink coff
+get coff
+drink coff
+go turn
+drop cup
+drop cup
+get phil
+u
+go zoom
+grab tunn
+look tunn
+bump quar
+get quar
+d
+go side
+get towe
+dry off
+drop phil
+drop towe
+get cup
+get cup
+w
+talk picn
+open spig
+fill cup
+fill cup
+open lid
+get jug
+empty jug
+drop jug
+get half
+drop cup
+drop cup
+drop lid
+e
+get phil
+s
+w
+go pool
+look pool
+take scre
+drop scre
+get grat
+drop grat
+go hole
+turn swit
+look fan
+get penn
+vacate hole
+go side
+s
+drop phil
+get key
+unlock lock
+open lock
+go lock
+drop key
+get dime
+get quar
+vacate lock
+n
+w
+n
+e
+u
+grab rope
+swing
+swing
+drop rope
+d
+e
+n
+n
+insert half
+insert quar
+insert quar
+insert dime
+insert penn
+turn butt

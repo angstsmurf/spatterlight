@@ -15,6 +15,8 @@
 ### ScottFree
 - Spanish *Gremlins* understands Spanish filler words and command separators: the articles, "a", "al", "de", "del", "en", "hacia", "mi", "mis" and "ahora" are skipped, and "y" and "luego" separate commands. It used to use the English lists.
 - *Seas of Blood*: Clearing the result of a battle round in a narrow window no longer wraps onto the next row and erases the start of it.
+- TI-99/4A saves can be restored in another game of the same series, such as a *Colossal Cave* save from the first part in the second, as the original cartridge allows.
+- A word typed longer than a TI-99/4A game's command length matches only if its stored word is as long as that length, and the cartridge's Colossal Cave bird special case is gone.
 
 ### Hugo
 - The theme's text and background colours follow a switch between the light and dark side of the theme, so the help menus of several games no longer keep the old side's colours. The typed text on the black opening screen of *Will the Real Marjorie Hopkirk Please Stand Up?* is readable whatever the theme.
