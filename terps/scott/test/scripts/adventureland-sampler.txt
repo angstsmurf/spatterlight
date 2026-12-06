@@ -1,0 +1,37 @@
+e
+e
+get axe
+w
+s
+get mud
+climb tree
+get key
+d
+chop tree
+go stump
+d
+get rubies
+u
+drop rubies
+u
+w
+get fruit
+e
+go stump
+drop fruit
+u
+e
+n
+n
+say bunyon
+drop key
+swim
+w
+s
+w
+get ox
+get axe
+e
+go stump
+drop ox
+score

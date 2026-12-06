@@ -1,0 +1,202 @@
+south
+get pen
+south
+south
+break pen
+east
+north
+get martini
+south
+kick door
+go door
+kiss girl
+get card
+get book
+replace book
+get light
+up
+west
+west
+insert card
+go entrance
+east
+get paper
+west
+north
+west
+aim light
+get dart
+insert dart
+south
+west
+east
+east
+go entrance
+south
+shoot tube
+get body
+north
+north
+east
+go door
+get book
+replace book
+down
+drop body
+swim
+north
+get ball
+get chair
+drop card
+drop paper
+south
+swim
+up
+up
+west
+west
+go entrance
+south
+go helicopter
+drop tube
+drop martini
+drop flashlight
+drop chair
+drop ball
+pull lever
+west
+land
+get martini
+east
+east
+drop martini
+west
+go helicopter
+pull lever
+west
+land
+east
+south
+get tank
+north
+go helicopter
+drop tank
+pull lever
+east
+east
+land
+get tank
+east
+north
+east
+insert tank
+west
+south
+go helicopter
+get flashlight
+get chair
+get ball
+east
+north
+north
+west
+west
+down
+down
+east
+east
+north
+get rope
+east
+inflate ball
+get prod
+break prod
+get plug
+west
+south
+west
+west
+tie pipe
+swing rope
+south
+get grill
+go vent
+east
+south
+west
+west
+down
+down
+go rope
+drop chair
+west
+drop grill
+east
+go rope
+west
+go fence
+get battery
+go fence
+east
+swing rope
+pull fuel
+south
+go vent
+east
+south
+west
+west
+down
+down
+go rope
+tie fuel
+go rope
+pull rope
+untie fuel
+get fuel
+drop ball
+drop flashlight
+get fuel
+up
+up
+east
+east
+go entrance
+east
+insert fuel
+insert battery
+insert plug
+west
+north
+west
+west
+down
+down
+get ball
+up
+up
+east
+east
+east
+go door
+get book
+west
+west
+go entrance
+go rocket
+pull hatch
+up
+pull button
+down
+pull hatch
+go hatch
+east
+pull wheel
+throw ball
+go portal
+south
+east
+north
+get gun
+replace book
+shoot gun

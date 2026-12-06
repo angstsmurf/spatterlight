@@ -1,0 +1,112 @@
+light flashlight
+go ivy
+go window
+hit guard
+examine guard
+get note
+west
+examine cowboy
+examine indian
+get arrow
+get larriet
+get tomahawk
+get sticks
+east
+examine coat
+tie larriet
+to coat
+tie larriet
+to arrow
+shoot arrow
+drop note
+drop tomahawk
+get umbrella
+drop bow
+up
+get mirror
+down
+drop mirror
+south
+get dough
+north
+west
+rub sticks
+cook dough
+eat burritos
+east
+turn hands
+to 9
+north
+get saw
+south
+east
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+start saw
+saw door
+go door
+drop saw
+go vault
+get diamond
+get necklace
+south
+west
+west
+drop necklace
+get tomahawk
+inventory
+get mirror
+go lar
+south
+saw glass
+drop tomahawk
+go case
+examine cleopatra
+get tiara
+west
+north
+north
+drop mirror
+get painting
+south
+drop painting
+drop tiara
+south
+get tomahawk
+north
+east
+break ice
+examine mastodon
+get tusks
+drop tomahawk
+drop flashlight
+west
+get tiara
+get painting
+go lar
+drop umbrella
+get necklace
+go window
+down
+go car
+hotwire car
+drive car
+go door
+go shack
+drop diamond
+drop necklace
+drop tiara
+drop painting
+drop tusks
+score

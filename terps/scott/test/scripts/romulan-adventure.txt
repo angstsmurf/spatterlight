@@ -1,0 +1,111 @@
+n
+knock door
+open door
+go door
+talk admiral
+look desk
+get key
+sit desk
+look drawer
+get batteries
+u
+go door
+s
+e
+unlock shuttle
+drop key
+go shuttle
+go ship
+go out
+s
+go lift
+go engineering
+remove batteries
+insert batteries
+pull lever
+get batteries
+go lift
+get tribble
+go bridge
+look chair
+get communicator
+sit chair
+get manual
+read manual
+drop manual
+get up
+set course
+warp speed
+break orbit
+go lift
+go quarters
+go bed
+get bell
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+sleep
+get up
+go lift
+go transporter
+ring bell
+beam down
+n
+n
+w
+w
+go door
+get uniform
+wear uniform
+s
+e
+e
+s
+e
+s
+e
+look boxes
+get box
+w
+look food
+get toothpick
+n
+w
+n
+look door
+pick lock
+go door
+look generator
+charge batteries
+look tribble
+push button
+w
+s
+w
+w
+look console
+get wire
+w
+go door
+go closet
+make bomb
+get bomb
+set bomb
+drop bomb
+u

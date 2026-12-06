@@ -1,0 +1,33 @@
+go north
+get flower
+enter pool
+get tube
+play music
+drop flower
+examine piece
+get ball
+play music
+move rock
+get lamp
+drink water
+play flute
+say abre
+enter cave
+go down
+get sapphire
+play flute
+drop lamp
+drop sapphire
+go north
+go north
+play music
+enter cave
+get shovel
+play music
+drop ball
+play music
+dig
+get statue
+play music
+drop statue
+score

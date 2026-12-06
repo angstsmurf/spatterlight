@@ -1,0 +1,128 @@
+open drawer
+untape envelope
+get twine
+get envelope
+cut envelope
+get key
+drop envelope
+north
+get job
+light hat
+east
+unlock shed
+go shed
+get fuse
+get shovel
+drop key
+south
+go mine
+get coal
+down
+dig
+dig
+go hole
+north
+tie twine
+to key
+pull twine
+drop shovel
+get bowl
+get stone
+build bridge
+go bridge
+north
+get water
+south
+pour water
+get sulfur
+drop badge
+north
+drop fuse
+drop coal
+drop sulfur
+drop stone
+drop bowl
+drop hat
+go pond
+pull metal
+north
+get crystals
+go pond
+up
+get hat
+get coal
+get sulfur
+mix gunpowder
+look
+inventory
+get gunpowder
+get fuse
+get stone
+west
+get torch
+get bamboo
+shoot gun
+skin alligator
+drop stone
+drop gun
+drop gun
+get gun
+get hide
+east
+south
+touch lava
+with torch
+north
+west
+go tree
+look
+swing vine
+down
+north
+go cave
+go stal
+get pick
+dig
+drop pick
+get diamond
+down
+south
+south
+load cannon
+shoot mastodon
+follow mastodon
+examine mastodon
+get tusks
+west
+get rock
+go tree
+swing vine
+down
+east
+get bowl
+north
+west
+go tree
+swing vine
+down
+north
+go cave
+go stal
+get pole
+down
+go lava
+rub rock
+east
+vault lava
+go stairs
+pry rock
+up
+south
+west
+south
+west
+drop bowl
+drop tusks
+drop diamond
+drop hide
+score

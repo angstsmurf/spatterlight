@@ -1,0 +1,96 @@
+climb tree
+get branch
+d
+s
+look scarecrow
+get suit
+get corn
+wear suit
+n
+n
+get rock
+d
+get object
+look object
+u
+inventory
+e
+drop suit
+inventory
+jump
+swim west
+n
+with hand
+get flint
+light branch
+go mountain
+go cave
+s
+e
+throw rock
+s
+s
+w
+go bunker
+look debris
+get debris
+look debris
+look console
+get card
+d
+move bed
+insert card
+go trap
+pry door
+go door
+get can
+e
+look book
+s
+drop object
+drop flint
+drop debris
+get fuel
+n
+get book
+read book
+w
+go door
+u
+u
+n
+e
+go plane
+fill tank
+take off
+fly cliff
+jump
+get suit
+wear suit
+go plane
+take off
+fly bunker
+jump
+with hand
+drop book
+drop can
+get plutonium
+w
+go bunker
+d
+go trap
+go door
+n
+fuel reactor
+s
+go door
+u
+u
+n
+go silo
+remove plate
+fuel missile
+replace plate
+u
+go bunker
+press button
