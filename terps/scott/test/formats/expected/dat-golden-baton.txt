@@ -1,0 +1,11 @@
+game       -
+variant    sys=unknown type=none subtype=2
+header     items=48 actions=166 words=78 rooms=31 maxcarry=6 start=1 treasures=0 wordlen=4 light=200 messages=99 treasureroom=0
+picture    width=255 height=95
+rooms        32 b700ea81
+items        49 bb34bc71
+verbs        79 75a95934
+nouns        79 5a16d6be
+messages    100 6cbad61f
+actions     167 f90e4f3f
+sysmess      71 b649edd3

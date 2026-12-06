@@ -41,7 +41,7 @@ If one disk of a folder is missing the whole folder is skipped.
 
 ## Coverage
 
-302 rows, one per distinct loader result found among about a thousand local
+313 rows, one per distinct loader result found among about a thousand local
 images, and eleven more C64 releases that each take their own way through the
 loader:
 
@@ -58,6 +58,7 @@ loader:
 | Apple II `.woz` | 18 | WOZ1 and WOZ2 |
 | TI-99/4A `.dsk` | 11 | the ten cartridge-era adventures, *Return to Pirate's Isle* |
 | TI-99/4A `.fiad` | 65 | the twelve adventures, the later Adventure International titles, third-party and homebrew games |
+| Plain ScottFree `.dat` | 11 | the eleven Mysterious Adventures databases; five were converted from the Spectrum data, six from the C64's |
 | TI-99/4A `.cart`, `.rpk`, `.zip` | 3 | *Return to Pirate's Isle*; `.rpk` and `.zip` go through the in-memory unzip |
 
 Not covered, for want of a sample: Apple II `.nib`. `.dat`, `.saga` and `.sag` are not containers (any of
