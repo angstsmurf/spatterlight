@@ -33,7 +33,7 @@ void show_zx_loadscreen(void);
 const uchar *loaded_screen(void);
 
 /* Fix what is wrong in the games that need it, by their database at
- * zxptr (gamefix.c). */
+ * zxptr (gamefix.c, gamefixes.c): before parse_header() reads it. */
 void fix_known_games(ushort zxptr);
 
 #endif

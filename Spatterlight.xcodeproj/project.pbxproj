@@ -720,6 +720,7 @@
 		AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11US7A09F29EE60083E64E /* illustrator.c */; };
 		AA11UQ000000000000000211 /* vises.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000111 /* vises.c */; };
 		AA11UQ000000000000000213 /* gamefix.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000113 /* gamefix.c */; };
+		AA11UQ000000000000000270 /* gamefixes.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000269 /* gamefixes.c */; };
 		AA11UQ000000000000000214 /* parts.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000114 /* parts.c */; };
 		AA11UQ000000000000000215 /* wedge.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000115 /* wedge.c */; };
 		AA11UQ00000000000000021B /* dump.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000021A /* dump.c */; };
@@ -3383,6 +3384,8 @@
 		AA11UQ000000000000000110 /* globals.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = globals.c; sourceTree = "<group>"; };
 		AA11US7A09F29EE60083E64E /* illustrator.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = illustrator.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000113 /* gamefix.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = gamefix.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000268 /* gamefix.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = gamefix.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000269 /* gamefixes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = gamefixes.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000114 /* parts.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = parts.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000115 /* wedge.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = wedge.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000021A /* dump.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dump.c; sourceTree = "<group>"; };
@@ -6265,6 +6268,8 @@
 				AA11UQ000000000000000111 /* vises.c */,
 				AA11UQ000000000000000112 /* vises.h */,
 				AA11UQ000000000000000113 /* gamefix.c */,
+				AA11UQ000000000000000268 /* gamefix.h */,
+				AA11UQ000000000000000269 /* gamefixes.c */,
 				AA11UQ000000000000000114 /* parts.c */,
 				AA11UQ000000000000000115 /* wedge.c */,
 				AA11UQ00000000000000021A /* dump.c */,
@@ -9183,6 +9188,7 @@
 				AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */,
 				AA11UQ000000000000000211 /* vises.c in Sources */,
 				AA11UQ000000000000000213 /* gamefix.c in Sources */,
+				AA11UQ000000000000000270 /* gamefixes.c in Sources */,
 				AA11UQ000000000000000214 /* parts.c in Sources */,
 				AA11UQ000000000000000215 /* wedge.c in Sources */,
 				AA11UQ00000000000000021B /* dump.c in Sources */,

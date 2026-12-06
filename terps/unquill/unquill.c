@@ -334,9 +334,9 @@ static void load_database(void)
     db = find_database();
     if (arch == ARCH_SPECTRUM)	/* the signature's INK n, PAPER n */
 	screen_colours = (uchar)((zmem(db - 12) & 7) | (zmem(db - 10) & 7) << 3);
+    fix_known_games(db);	/* repairs to broken databases */
     parse_header(db);
     runner_detect(db);	/* what the runner's code says */
-    fix_known_games(db);	/* repairs to broken databases */
     learn_words();	/* to join words broken at a row's end */
 }
 

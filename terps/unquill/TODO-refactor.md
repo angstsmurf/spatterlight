@@ -882,7 +882,7 @@ narrower case, which that decision did not cover.
 
 ## 12. `gamefix.c`, `text.c`, `font.c`, `wedge.c`, `dump.c`
 
-- [ ] **gamefix.c: the fix data is most of the file** (roughly lines
+- [x] **gamefix.c: the fix data is most of the file** (roughly lines
       215–470). Move the tables to `gamefix_data.h` (or one `.inc` per
       game), leaving the 80 lines of mechanism readable. The two tables
       (`additions[]` for C64 response entries, `fixes[]` for bytes) could
@@ -891,7 +891,13 @@ narrower case, which that decision did not cover.
       because the header was parsed first; calling `fix_known_games`
       before `parse_header` (it only needs `zxptr`, and `objmap` for the
       C64 hash range) would remove that special case.
-- [ ] gamefix.c's header comment says "TODO.md lists them" for the games
+      *Done:* the data is gamefixes.c, one `game_fixes[]` of `struct
+      game_fix` (gamefix.h): machine, header, hash end, hash, bytes, and
+      entries to add. The two C64 games are hashed from `C64_DB` to their
+      objects' words like the rest (the end now fixed in the table).
+      `fix_known_games` runs before `parse_header`; `add_entries` reads the
+      header's fields itself, and the `maxcar` re-read is gone.
+- [ ] gamefixes.c's header comment says "TODO.md lists them" for the games
       left unrepaired; keep that true when TODO.md is next tidied.
 - [x] **text.c: the Spectrum decoder's state** (`pend_code`, `pend_left`,
       `pend_value`, `spaced`, `colours_set`, `filling`, 376–386) plus
