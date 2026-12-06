@@ -721,12 +721,22 @@ narrower case, which that decision did not cover.
       "cltp:"` and `usage()` have. `usage()` does not list `.dsk`, `.cdt`,
       `.d64`, `.mgt`, `.trd` (see the format table in §1).
       *Done: `usage()` lists the formats from §1's table.*
-- [ ] `parse_header` interleaves `dbver ? a : b` offsets and a `++zxptr`
+- [x] `parse_header` interleaves `dbver ? a : b` offsets and a `++zxptr`
       step. A table of header layouts (early, C64, later:
       `{ off_nobj, off_tables, ... }`) read by one loop would also serve
       `zx_quill_consistent`, `early_layout_fits`, `early_derived_counts`,
       `zx_text_starts` and gamefix.c's `C64_RESPTAB`/`C64_OBJMAP`/`C64_TOP`,
       which each know the header offsets on their own.
+      *Done:* quillhdr.h has `struct quill_header`, the offset of each
+      field from the header's first byte, and `quill_header(later)`, the
+      early or the later layout; it includes nothing, for Babel's build of
+      zxfind.c. parse_header, `zx_quill_consistent`, `zx_text_starts`,
+      `early_layout_fits`, `early_derived_counts`, `bad_action_entries`,
+      cpcfind.c's `tables_sound` and `text_score`, and gamefix.c's `C64_*`
+      read it. Left: the CPC's compression byte, one before `dict` (said
+      so where it is read), and the PAW test at `sig + 19` in
+      `find_database`, which reads PAW's font addresses, not a Quill
+      header.
 - [x] Small: hand-rolled `strdup`; `dec32` uses `sprintf` into 6 bytes
       (`snprintf`); forward declarations of static functions in mid-file;
       an orphan comment "Read the game file and its database." above

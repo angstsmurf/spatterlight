@@ -117,6 +117,7 @@ at a fixed address.
 #include "load.h"
 #include "output.h"
 #include "partflow.h"
+#include "quillhdr.h"
 #include "runner.h"
 #include "savefile.h"
 #include "screen.h"
@@ -290,39 +291,35 @@ static void parse_header(ushort zxptr)
     font_init();	/* the font it prints in */
     text_init();	/* how its text is encoded */
 
+    const struct quill_header *h = quill_header(dbver > DB_EARLY);
+
     maxcar1 = maxcar = zmem(zxptr);	/* the carrying capacity */
-    nobj = zmem(zxptr + 1);
-    nloc = zmem(zxptr + 2);
-    nmsg = zmem(zxptr + 3);
+    nobj = zmem(zxptr + h->nobj);
+    nloc = zmem(zxptr + h->nloc);
+    nmsg = zmem(zxptr + h->nmsg);
     if (dbver == DB_EARLY && early_counts[0])
     {
 	nobj = early_counts[0];
 	nloc = early_counts[1];
 	nmsg = early_counts[2];
     }
+    resptab = zword(zxptr + h->resptab);
+    proctab = zword(zxptr + h->proctab);
+    objtab  = zword(zxptr + h->objtab);
+    loctab  = zword(zxptr + h->loctab);
+    msgtab  = zword(zxptr + h->msgtab);
+    conntab = zword(zxptr + h->conntab);
+    vocab   = zword(zxptr + h->vocab);
+    postab  = zword(zxptr + h->postab);
     if (dbver > DB_EARLY)
     {
-	++zxptr;	/* a later header has one byte more */
-	nsys  = zmem(zxptr + 3);
-	vocab = zword(zxptr + 18);
-	dict  = zxptr + 29;
+	nsys    = zmem(zxptr + h->nsys);
+	sysbase = zword(zxptr + h->sysbase);
+	objmap  = zword(zxptr + h->objmap);
+	dict    = zxptr + h->dict;
     }
-    else
-	vocab = zword(zxptr + 16);
-
-    resptab = zword(zxptr + 4);
-    proctab = zword(zxptr + 6);
-    objtab  = zword(zxptr + 8);
-    loctab  = zword(zxptr + 10);
-    msgtab  = zword(zxptr + 12);
-    if (dbver > DB_EARLY)
-	sysbase = zword(zxptr + 14);
     else	/* just after the UDGs, unless the runner says (runner_detect) */
 	sysbase = udgbase + 168;
-    conntab = zword(zxptr + 14 + (dbver > DB_EARLY ? 2 : 0));
-    if (dbver > DB_EARLY)
-	objmap = zword(zxptr + 22);
-    postab  = zword(zxptr + 18 + (dbver > DB_EARLY ? 2 : 0));
 }
 
 /* Read the game file and its database. */

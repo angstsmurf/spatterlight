@@ -24,12 +24,13 @@
 #include "c64find.h"
 #include "gamefix.h"
 #include "load.h"
+#include "quillhdr.h"
 
 /* The C64 header's fields used here. */
-#define C64_NOBJ (C64_DB + 1)	/* the number of objects */
-#define C64_RESPTAB 0x0809	/* the response table pointer */
-#define C64_OBJMAP 0x081B	/* the pointer to the objects' words */
-#define C64_TOP 0x081D		/* the top of free memory */
+#define C64_NOBJ (C64_DB + quill_header(1)->nobj)	/* the number of objects */
+#define C64_RESPTAB (C64_DB + quill_header(1)->resptab)	/* the response table */
+#define C64_OBJMAP (C64_DB + quill_header(1)->objmap)	/* the objects' words */
+#define C64_TOP (C64_DB + quill_header(1)->top)		/* the top of free memory */
 #define MAX_ENTRIES 256		/* in an old table, at most */
 
 static void poke(ushort addr, uchar value)

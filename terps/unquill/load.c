@@ -24,6 +24,7 @@
 #include "load.h"
 #include "loaders.h"
 #include "play.h"
+#include "quillhdr.h"
 
 int load_quiet = 0;	/* load_game_file says nothing */
 
@@ -167,16 +168,17 @@ static int peek_in_ram(long addr)
 
 static int early_layout_fits(ushort zxptr, int nloc_, int nmsg_)
 {
+    const struct quill_header *h = quill_header(0);
     long loc, msg;
     int n, i, ends = 0;
 
     if (nloc_ < 0 || nmsg_ < 0)
 	return 0;
-    for (i = 4; i <= 18; i += 2)
+    for (i = h->resptab; i <= h->postab; i += 2)	/* every address */
 	if (!peek_in_ram(peek_word(zxptr + i)))
 	    return 0;
-    loc = peek_word(zxptr + 10);
-    msg = peek_word(zxptr + 12);
+    loc = peek_word(zxptr + h->loctab);
+    msg = peek_word(zxptr + h->msgtab);
     for (n = 0; n < nloc_; n++)
 	if (!peek_in_ram(peek_word(loc + 2 * n)))
 	    return 0;
@@ -203,11 +205,14 @@ static int early_layout_fits(ushort zxptr, int nloc_, int nmsg_)
 static int early_derived_counts(ushort zxptr, int *nobj_, int *nloc_,
 				int *nmsg_)
 {
+    const struct quill_header *h = quill_header(0);
     long tab[4], next[3];
     int k, n[3];
 
-    for (k = 0; k < 4; k++)
-	tab[k] = peek_word(zxptr + 8 + 2 * k);	/* obj, loc, msg, conn */
+    tab[0] = peek_word(zxptr + h->objtab);
+    tab[1] = peek_word(zxptr + h->loctab);
+    tab[2] = peek_word(zxptr + h->msgtab);
+    tab[3] = peek_word(zxptr + h->conntab);
     for (k = 0; k < 3; k++)
     {
 	next[k] = peek_word(tab[k + 1]);
@@ -235,7 +240,8 @@ static int bad_action_entries(ushort zxptr)
 
     for (t = 0; t < 2; t++)
     {
-	tab = peek_word(zxptr + 1 + 4 + 2 * t);
+	tab = peek_word(zxptr + (t ? quill_header(1)->proctab
+				   : quill_header(1)->resptab));
 	for (e = tab; ; e += 4)
 	{
 	    n = peek_byte(e);

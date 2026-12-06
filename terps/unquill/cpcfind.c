@@ -16,6 +16,7 @@
 #include "codescan.h"
 #include "condact.h"
 #include "cpcfind.h"
+#include "quillhdr.h"
 #include "zxfind.h"
 #include "../common_utils/dsk_image.h"
 
@@ -80,7 +81,9 @@ static int tables_sound(const uchar *img)
     long e, c;
 
     for (t = 0; t < 2; t++)
-	for (e = img_word(img, CPC_DB + 1 + 4 + 2 * t); ; e += 4)
+	for (e = img_word(img, CPC_DB + (t ? quill_header(1)->proctab
+					     : quill_header(1)->resptab));
+	     ; e += 4)
 	{
 	    if ((n = img_byte(img, e)) < 0)
 		return 0;
@@ -105,9 +108,11 @@ static int tables_sound(const uchar *img)
  * (Wolfman's disk) to 100. */
 static int text_score(const uchar *img)
 {
-    int nloc = img_byte(img, CPC_DB + 2);
-    int compressed = img_byte(img, CPC_DB + 29) == 0x80;
-    long loctab = img_word(img, CPC_DB + 11), a;
+    const struct quill_header *h = quill_header(1);
+    int nloc = img_byte(img, CPC_DB + h->nloc);
+    /* The CPC's dictionary starts a byte before a Spectrum game's. */
+    int compressed = img_byte(img, CPC_DB + h->dict - 1) == 0x80;
+    long loctab = img_word(img, CPC_DB + h->loctab), a;
     int i, k, c, good = 0, all = 0;
 
     for (i = 0; i < nloc && i < 10; i++)

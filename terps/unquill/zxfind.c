@@ -16,6 +16,7 @@
 #include <string.h>
 
 #include "codescan.h"
+#include "quillhdr.h"
 #include "zxfind.h"
 
 typedef unsigned char uchar;
@@ -75,24 +76,25 @@ int zx_quill_consistent(const uchar *buf, size_t len, size_t sigoff,
 			unsigned base, int late)
 {
     unsigned end = base + (unsigned)len;
-    const uchar *zp;	/* the header's table addresses, less 4 */
+    const struct quill_header *h = quill_header(late);
+    const uchar *hp;	/* the header */
     unsigned nobj, nloc, nmsg;
     unsigned resptab, proctab, objtab, loctab, msgtab, conntab, vocab;
 
     if (sigoff + 34 >= len) return 0;              /* header must fit in buffer */
 
-    zp = buf + sigoff + 13 + (late ? 1 : 0);
-    nobj = buf[sigoff + 14];
-    nloc = buf[sigoff + 15];
-    nmsg = buf[sigoff + 16];
+    hp = buf + sigoff + 13;
+    nobj = hp[h->nobj];
+    nloc = hp[h->nloc];
+    nmsg = hp[h->nmsg];
 
-    resptab = le16(zp + 4);
-    proctab = le16(zp + 6);
-    objtab  = le16(zp + 8);
-    loctab  = le16(zp + 10);
-    msgtab  = le16(zp + 12);
-    conntab = le16(zp + 14 + (late ? 2 : 0));
-    vocab   = late ? le16(zp + 18) : le16(zp + 16);
+    resptab = le16(hp + h->resptab);
+    proctab = le16(hp + h->proctab);
+    objtab  = le16(hp + h->objtab);
+    loctab  = le16(hp + h->loctab);
+    msgtab  = le16(hp + h->msgtab);
+    conntab = le16(hp + h->conntab);
+    vocab   = le16(hp + h->vocab);
 
     if (!in_image(resptab, base, len) || !in_image(proctab, base, len)
 	|| !in_image(vocab, base, len))
@@ -191,16 +193,17 @@ ushort zx_find_signature(const uchar *mem)
 int zx_text_starts(const uchar *buf, size_t len, size_t sigoff,
 		   unsigned base, int late)
 {
-    const uchar *zp = buf + sigoff + 13 + (late ? 1 : 0);
+    const struct quill_header *h = quill_header(late);
+    const uchar *hp = buf + sigoff + 13;
     unsigned count[3], table[3], i, k, at;
     int score = 0;
 
-    count[0] = buf[sigoff + 14];	/* objects */
-    count[1] = buf[sigoff + 15];	/* locations */
-    count[2] = buf[sigoff + 16];	/* messages */
-    table[0] = le16(zp + 8);
-    table[1] = le16(zp + 10);
-    table[2] = le16(zp + 12);
+    count[0] = hp[h->nobj];
+    count[1] = hp[h->nloc];
+    count[2] = hp[h->nmsg];
+    table[0] = le16(hp + h->objtab);
+    table[1] = le16(hp + h->loctab);
+    table[2] = le16(hp + h->msgtab);
     for (k = 0; k < 3; k++)
 	for (i = 0; i < count[k]; i++)
 	{
