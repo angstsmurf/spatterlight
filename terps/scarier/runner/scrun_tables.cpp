@@ -326,7 +326,7 @@ scr_commands_t STANDARD_COMMANDS[] = {
   {"get out of %object%", lib_cmd_get_out_of_object},
   {"get {down/up} off %object%", lib_cmd_get_off_object},
   {"get off", lib_cmd_get_off},
-  {"get down", lib_cmd_get_down},
+  {"get down", lib_cmd_get_off},
   {"get up", lib_cmd_stand_on_floor},
   {"sit {down/up} {[on/in] {the} [ground/floor]}", lib_cmd_sit_on_floor},
   {"stand {up/down} {[on/in] {the} [ground/floor]}", lib_cmd_stand_on_floor},
@@ -393,14 +393,31 @@ scr_commands_t STANDARD_COMMANDS[] = {
   {"fight %character% with %object%",
    lib_cmd_fight_npc_with, RUN_ROW_WITH_DEFERRED},
   /*
-   * `slap` is a pre-parse rewrite to `hit`, not a grammar verb, and it is
-   * space-bounded in 4.0 so a command-initial `slap` never fires there.
-   * `smack` is in no Runner at all.  See lib_cmd_slap_*() for the sites.
+   * `slap` is not a verb in any Runner's grammar.  It is a pre-parse text
+   * rewrite to `hit`, applied to the command line just after the game's own
+   * synonyms and alongside "everything" -> "all" and "except" -> "but":
+   *
+   *   run370 loc_43B430, run380 loc_441C50   change("slap", "hit")
+   *   run390 loc_45F246                      Replace("slap", "hit")
+   *   run400 loc_48A330                      Replace(" slap ", " hit ")
+   *
+   * 4.0's form is space-bounded on both sides, so a command that *begins*
+   * with `slap` is never rewritten.  That is why run400 answers `slap gizmo`
+   * with the "I'm afraid that I wasn't anticipating that particular input."
+   * a nonsense verb gets, while run390 gives it the combat dispatch (both
+   * measured live on easter.taf and The Town of Azra).
+   * Deliberate deviation: Scarier takes a leading `slap` at 4.0 too, so the
+   * `slap` rows here and in the verb table name the `hit` handlers -- not
+   * `attack` -- everywhere: `hit` carries battle attack index 2,
+   * `attack`/`kick` carry -1.
+   *
+   * `smack` and `strike` are synonyms at no version: neither literal occurs
+   * anywhere in run370.bas, run380.bas, run390 Form1.frm or run400.bas.
    */
   {"[attack/kick] %character%", lib_cmd_attack_npc, RUN_ROW_WITH_DEFERRED},
   {"slap %character% with %object%",
-   lib_cmd_slap_npc_with, RUN_ROW_WITH_DEFERRED},
-  {"slap %character%", lib_cmd_slap_npc, RUN_ROW_WITH_DEFERRED},
+   lib_cmd_hit_npc_with, RUN_ROW_WITH_DEFERRED},
+  {"slap %character%", lib_cmd_hit_npc, RUN_ROW_WITH_DEFERRED},
   {"chop %character%", lib_cmd_chop_npc, RUN_ROW_WITH_DEFERRED},
   {"cut %character%", lib_cmd_cut_npc, RUN_ROW_WITH_DEFERRED},
   {"shoot %character%", lib_cmd_shoot_npc, RUN_ROW_WITH_DEFERRED},
@@ -816,10 +833,10 @@ scr_commands_t STANDARD_FALLBACK_COMMANDS[] = {
   {"hit %text%", lib_cmd_verb_absent_400},
   {"hit %text%", lib_cmd_hit_other},
   {"hit", lib_cmd_hit_what},
-  {"slap %object% *", lib_cmd_slap_object},
+  {"slap %object% *", lib_cmd_hit_object},
   {"slap %text%", lib_cmd_verb_absent_400},
-  {"slap %text%", lib_cmd_slap_other},
-  {"slap", lib_cmd_slap_what},
+  {"slap %text%", lib_cmd_hit_other},
+  {"slap", lib_cmd_hit_what},
   {"hum *", lib_cmd_hum},
   {"jump *", nullptr, lib_print_message, "Wheee-boinng.\n"},
   {"kick %character%", lib_cmd_attack_npc, RUN_ROW_WITH_DEFERRED},

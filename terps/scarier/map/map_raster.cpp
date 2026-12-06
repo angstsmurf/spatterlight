@@ -548,13 +548,6 @@ glyph_advance (const map_font_t *f, unsigned char c)
   return rgbsurf_glyph_cols (f, c) + 1;
 }
 
-static void
-draw_glyph (map_surface_t *s, const map_font_t *f, unsigned char c, int x,
-            int y, unsigned int rgb, int alpha)
-{
-  rgbsurf_draw_glyph (s, f, c, x, y, rgb, alpha);
-}
-
 static int
 text_width (const map_font_t *f, const char *t, size_t len)
 {
@@ -572,7 +565,7 @@ draw_text (map_surface_t *s, const map_font_t *f, const char *t,
   size_t i;
   for (i = 0; i < len; i++)
     {
-      draw_glyph (s, f, (unsigned char) t[i], x, y, rgb, alpha);
+      rgbsurf_draw_glyph (s, f, (unsigned char) t[i], x, y, rgb, alpha);
       x += glyph_advance (f, (unsigned char) t[i]);
     }
 }

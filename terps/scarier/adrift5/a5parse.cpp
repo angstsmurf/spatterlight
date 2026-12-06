@@ -138,7 +138,7 @@ static std::string cached_dirs_re;
    non-empty, any input the regex could accept MUST start (ASCII
    case-insensitively) with one of these lowercase literals, so a cheap prefix
    test rejects most of the task list without touching std::regex execution --
-   which profiling showed dominating scan_tasks (50%+ of a stress replay).
+   which profiling showed dominating the task scan (50%+ of a stress replay).
    Empty means the filter could not be derived; the regex always runs. */
 struct a5_compiled_pattern
 {

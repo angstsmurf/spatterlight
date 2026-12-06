@@ -1722,16 +1722,3 @@ lib_cmd_get_off (scr_gameref_t game)
   gs_set_playerparent (game, -1);
   return TRUE;
 }
-
-/*
- * lib_cmd_get_down()
- *
- * `get down` shares the Runner's dismount branch with `get off`: both
- * arrived in 3.9, and Scarier takes both at every version (see
- * lib_cmd_get_off()).
- */
-scr_bool
-lib_cmd_get_down (scr_gameref_t game)
-{
-  return lib_cmd_get_off (game);
-}

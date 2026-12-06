@@ -2413,59 +2413,6 @@ lib_cmd_attack_npc_with (scr_gameref_t game)
   return lib_battle_attack_with (game, "attack", -1, TRUE);
 }
 
-/*
- * lib_cmd_slap_*()
- *
- * `slap` is not a verb in any Runner's grammar.  It is a pre-parse text
- * rewrite to `hit`, applied to the command line just after the game's own
- * synonyms and alongside "everything" -> "all" and "except" -> "but":
- *
- *   run370 loc_43B430, run380 loc_441C50   change("slap", "hit")
- *   run390 loc_45F246                      Replace("slap", "hit")
- *   run400 loc_48A330                      Replace(" slap ", " hit ")
- *
- * 4.0's form is space-bounded on both sides, so a command that *begins*
- * with `slap` is never rewritten.  That is why run400 answers `slap gizmo`
- * with the "I'm afraid that I wasn't anticipating that particular input."
- * a nonsense verb gets, while run390 gives it the combat dispatch (both
- * measured live on easter.taf and The Town of Azra).
- * Deliberate deviation: Scarier takes a leading `slap` at 4.0 too, so these
- * behave as `hit` -- not `attack` -- everywhere: `hit` carries battle attack
- * index 2, `attack`/`kick` carry -1.
- *
- * `smack` and `strike` are synonyms at no version: neither literal occurs
- * anywhere in run370.bas, run380.bas, run390 Form1.frm or run400.bas.
- */
-scr_bool
-lib_cmd_slap_npc (scr_gameref_t game)
-{
-  return lib_cmd_hit_npc (game);
-}
-
-scr_bool
-lib_cmd_slap_npc_with (scr_gameref_t game)
-{
-  return lib_cmd_hit_npc_with (game);
-}
-
-scr_bool
-lib_cmd_slap_object (scr_gameref_t game)
-{
-  return lib_cmd_hit_object (game);
-}
-
-scr_bool
-lib_cmd_slap_other (scr_gameref_t game)
-{
-  return lib_cmd_hit_other (game);
-}
-
-scr_bool
-lib_cmd_slap_what (scr_gameref_t game)
-{
-  return lib_cmd_hit_what (game);
-}
-
 scr_bool
 lib_cmd_chop_npc (scr_gameref_t game)
 {

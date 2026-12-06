@@ -602,7 +602,7 @@ emit_cantsee (a5_state_t *st, const amb_info *amb, sb_t *out)
   sb_puts (out, "!");
 }
 
-/* Re-match (ti,ci) against `in` with the wildcard-variant order scan_tasks
+/* Re-match (ti,ci) against `in` with the wildcard-variant order task_scan_t
    used, restoring the binding state of the variant it surfaced: the first
    variant with a real resolution, else the first NOREF variant. */
 static int
@@ -673,23 +673,43 @@ run_noref (a5_run_t *run, int ti, int ci, const std::string &in, sb_t *out)
   return has;
 }
 
+/* One processed input line, from the turn claim to finish_turn.  Built by
+   a5run_input_inner, which owns the sequence: prepare (the turn claim and
+   PrepareForNextTurn), clarify (a pending ambiguity's clarifier), scan
+   (the general task scan and a claimed turn), settle (the post-scan
+   ladder: fail text, re-prompt, cantsee, ambiguity, noref) and fallback
+   (system command, remembered-verb retry, NotUnderstood).  Every stage
+   after prepare returns the finished turn's text, or nullptr to hand on. */
+namespace {
+
+struct input_turn_t
+{
+  a5_run_t *run;
+  a5_state_t *st;
+  sb_t out;
+  std::string in, rverb, fail_text;
+  int have_fail, have_amb, amb_ti, amb_ci, amb_cantsee;
+  int have_noref, noref_ti, noref_ci;
+  amb_info amb;
+  int resolving_amb;
+  long amb_narrowed;
+
+  input_turn_t (a5_run_t *run_, const char *line);
+  void prepare ();
+  char *clarify ();
+  char *scan ();
+  char *settle ();
+  char *fallback ();
+};
+
 /*
- * One scan_tasks() pass over the general tasks: the input, where the output
- * and the recorded candidates go, and how far a ContinueAlways task or a
- * failing-with-output task has narrowed the tasks still eligible.
+ * One pass over the general tasks for a turn's input: the turn, whose output
+ * buffer and recorded candidates it fills in, and how far a ContinueAlways
+ * task or a failing-with-output task has narrowed the tasks still eligible.
  */
 struct task_scan_t {
+  input_turn_t &turn;
   a5_run_t *run;
-  const std::string &in;
-  sb_t *out;
-  int *have_amb;
-  amb_info *amb;
-  int *amb_ti, *amb_ci;
-  int *amb_cantsee;
-  int *have_fail;
-  std::string *fail_text;
-  int *have_noref;
-  int *noref_ti, *noref_ci;
   a5_state_t *st;
 
   int fail_priority;
@@ -712,7 +732,13 @@ struct task_scan_t {
   void record_noref (int ti, int ci);
   bool record_failure (const a5_task_t *t);
   int scan ();
+
+  explicit task_scan_t (input_turn_t &turn_)
+    : turn (turn_), run (turn_.run), st (turn_.st), fail_priority (0),
+      cont_active (0), cont_floor (0) {}
 };
+
+} /* namespace */
 
 void
 task_scan_t::leak_text_references (const a5_match_t &m)
@@ -761,7 +787,7 @@ task_scan_t::match_command (const a5_task_t *t, int ci, a5_match_t &m,
   int have_noref_var = 0;
   for (int vi = 0; ; vi++)
     {
-      int mr = a5parse_match_command_v (t->commands[ci], in.c_str (),
+      int mr = a5parse_match_command_v (t->commands[ci], turn.in.c_str (),
                                         &m, vi);
       if (mr < 0)
         break;
@@ -787,8 +813,8 @@ task_scan_t::match_command (const a5_task_t *t, int ci, a5_match_t &m,
       for (int mi = 0; mi < m.n_refs; mi++)
         if (strcmp (m.ref_name[mi], "characters") == 0)
           {
-            *have_amb = 0; *have_fail = 0; *have_noref = 0;
-            fail_text->clear ();
+            turn.have_amb = 0; turn.have_fail = 0; turn.have_noref = 0;
+            turn.fail_text.clear ();
             /* On a ContinueAlways continuation the claiming task
                already ran; the aborted continuation still reports the
                turn handled (NotUnderstood is gated on
@@ -821,11 +847,11 @@ task_scan_t::match_command (const a5_task_t *t, int ci, a5_match_t &m,
 bool
 task_scan_t::run_passing (int ti, const a5_task_t *t, a5_match_t &m)
 {
-  size_t out_before = out->len;
-  run_general (run, t, &m, out);
-  int produced = (out->len > out_before);
+  size_t out_before = turn.out.len;
+  run_general (run, t, &m, &turn.out);
+  int produced = (turn.out.len > out_before);
   st->task_done[ti] = 1;
-  ev_on_task_completed (run, t->key, out);
+  ev_on_task_completed (run, t->key, &turn.out);
   /* <Continue>ContinueAlways: run lower-priority matching tasks too
      (clsUserSession GetGeneralTask -> EvaluateInput(Priority+1)).
      E.g. GetOffBeforeMoving prints "(getting off X first)" then lets
@@ -856,7 +882,7 @@ task_scan_t::run_passing (int ti, const a5_task_t *t, a5_match_t &m)
          claim the turn -- the re-entry scans no further task. */
       if (st->game_over)
         {
-          sb_puts (out, "Please give one of the answers above.\n");
+          sb_puts (&turn.out, "Please give one of the answers above.\n");
           return true;
         }
       /* EvaluateInput(Priority+1): only strictly-higher-priority
@@ -872,8 +898,8 @@ task_scan_t::run_passing (int ti, const a5_task_t *t, a5_match_t &m)
          finds nothing.  (Candidates recorded AFTER this point are
          the continuation's own and DO surface -- see the
          cont_active return below.) */
-      *have_fail = 0; fail_text->clear ();
-      *have_amb = 0; *have_noref = 0;
+      turn.have_fail = 0; turn.fail_text.clear ();
+      turn.have_amb = 0; turn.have_noref = 0;
       return false;   /* stop trying this task's commands; keep scanning */
     }
   return true;
@@ -902,11 +928,11 @@ task_scan_t::record_noref (int ti, int ci)
      the latter.  The output gate keeps Axe of Kolt's `examine
      <unknown noun>` on its "You see no such thing." rather than
      yielding to a higher refless task that fails silently. */
-  if (!*have_noref)
-    { *have_noref = 1; *noref_ti = ti; *noref_ci = ci; }
+  if (!turn.have_noref)
+    { turn.have_noref = 1; turn.noref_ti = ti; turn.noref_ci = ci; }
   else if (st->adv->hp_passing
-           && run_noref (run, ti, ci, in, nullptr))
-    { *noref_ti = ti; *noref_ci = ci; }
+           && run_noref (run, ti, ci, turn.in, nullptr))
+    { turn.noref_ti = ti; turn.noref_ci = ci; }
 }
 
 /*
@@ -928,7 +954,8 @@ task_scan_t::record_failure (const a5_task_t *t)
       { a5_intro_guard ig (st, 1);
         fo = a5text_describe (st, run->pending_failover); }
       run->pending_failover = nullptr;
-      if (msg_has_output (fo)) { sb_pspace (out); sb_puts (out, fo); }
+      if (msg_has_output (fo))
+        { sb_pspace (&turn.out); sb_puts (&turn.out, fo); }
       free (fo);
       return true;
     }
@@ -998,10 +1025,10 @@ task_scan_t::record_failure (const a5_task_t *t)
              loop-top guard stops the scan once a strictly lower
              priority is reached, so keeping the first within the band
              is correct there. */
-          if (!*have_fail || st->adv->hp_passing)
+          if (!turn.have_fail || st->adv->hp_passing)
             {
-              *have_fail = 1;
-              *fail_text = fcombined;
+              turn.have_fail = 1;
+              turn.fail_text = fcombined;
               fail_priority = t->priority;
             }
         }
@@ -1010,6 +1037,13 @@ task_scan_t::record_failure (const a5_task_t *t)
   return false;
 }
 
+/* Scan the general tasks for the turn's input.  Runs (and returns 1) on the
+   first unique passing match.  Otherwise returns 0, recording in the turn --
+   for input_turn_t::settle to act on after the scan -- the first ambiguity
+   (have_amb/amb/amb_ti/amb_ci; amb_cantsee distinguishes the "can't see any"
+   out-of-scope case from a "which?" prompt), the first restriction-failure
+   message (have_fail/fail_text) and the first no-reference task
+   (have_noref/noref_ti/noref_ci). */
 int
 task_scan_t::scan ()
 {
@@ -1043,7 +1077,7 @@ task_scan_t::scan ()
          <char>)").  So keep scanning within the same priority band, but stop
          the moment we descend to a strictly lower priority: emit the recorded
          message. */
-      if (*have_fail && !st->adv->hp_passing && t->priority > fail_priority)
+      if (turn.have_fail && !st->adv->hp_passing && t->priority > fail_priority)
         return 0;
 
       /* HighestPriorityPassingTask: once a task fails *with output*, the
@@ -1054,7 +1088,7 @@ task_scan_t::scan ()
          the highest-priority failing task wins (below): a LowPriority failing
          task above the floor must not be recorded (and so claim/tick the turn)
          when the Runner would have skipped it outright. */
-      if (st->adv->hp_passing && *have_fail
+      if (st->adv->hp_passing && turn.have_fail
           && t->low_priority && t->priority > fail_priority)
         continue;
 
@@ -1078,7 +1112,7 @@ task_scan_t::scan ()
               break;
             }
           if (r == RR_CANTSEE
-              && (!*have_amb || (amb->second_chance && !this_amb.second_chance)))
+              && (!turn.have_amb || (turn.amb.second_chance && !this_amb.second_chance)))
             {
               /* "You can't see any <plural>!" -- an out-of-scope object
                  reference.  Like a "which?" ambiguity (sAmbTask), this does
@@ -1091,8 +1125,8 @@ task_scan_t::scan ()
                  keep scanning.  A genuine first-pass ambiguity replaces an
                  earlier *second-chance* one (the Runner finds all first-pass
                  results before the second-chance pass). */
-              *have_amb = 1; *amb_cantsee = 1; *amb = this_amb;
-              *amb_ti = ti; *amb_ci = ci;
+              turn.have_amb = 1; turn.amb_cantsee = 1; turn.amb = this_amb;
+              turn.amb_ti = ti; turn.amb_ci = ci;
               continue;
             }
           if (r == RR_NOREF)
@@ -1101,9 +1135,9 @@ task_scan_t::scan ()
               continue;
             }
           if (r == RR_AMBIG
-              && (!*have_amb || (amb->second_chance && !this_amb.second_chance)))
-            { *have_amb = 1; *amb_cantsee = 0; *amb = this_amb;
-              *amb_ti = ti; *amb_ci = ci; }
+              && (!turn.have_amb || (turn.amb.second_chance && !this_amb.second_chance)))
+            { turn.have_amb = 1; turn.amb_cantsee = 0; turn.amb = this_amb;
+              turn.amb_ti = ti; turn.amb_ci = ci; }
           if (r == RR_FAIL && record_failure (t))
             return 1;
           /* command matched but did not resolve to a unique pass: keep
@@ -1121,27 +1155,8 @@ task_scan_t::scan ()
      "I didn't understand" (that path is gated on iMinimumPriority=0), so
      report the turn as handled. */
   if (cont_active)
-    return (*have_fail || *have_amb || *have_noref) ? 0 : 1;
+    return (turn.have_fail || turn.have_amb || turn.have_noref) ? 0 : 1;
   return 0;
-}
-
-/* Scan general tasks for `in`.  Runs (and returns 1) on the first unique
-   passing match.  Otherwise returns 0, recording -- for the caller to act on
-   after the scan -- the first ambiguity (via have_amb/amb/amb_ti/amb_ci;
-   amb_cantsee distinguishes the "can't see any" out-of-scope case from a
-   "which?" prompt) and the first restriction-failure message (via
-   have_fail/fail_text). */
-static int
-scan_tasks (a5_run_t *run, const std::string &in, sb_t *out,
-            int *have_amb, amb_info *amb, int *amb_ti, int *amb_ci,
-            int *amb_cantsee,
-            int *have_fail, std::string *fail_text,
-            int *have_noref, int *noref_ti, int *noref_ci)
-{
-  task_scan_t scan = { run, in, out, have_amb, amb, amb_ti, amb_ci,
-                       amb_cantsee, have_fail, fail_text, have_noref,
-                       noref_ti, noref_ci, run->st, 0, 0, 0 };
-  return scan.scan ();
 }
 
 /* ------------------------------------------------------------- public turn */
@@ -1594,34 +1609,7 @@ remember_amb_and_prompt (a5_run_t *run, a5_state_t *st, const std::string &in,
 
 static char *a5run_input_inner (a5_run_t *run, const char *line);
 
-/* One processed input line, from the turn claim to finish_turn.  Built by
-   a5run_input_inner, which owns the sequence: prepare (the turn claim and
-   PrepareForNextTurn), clarify (a pending ambiguity's clarifier), scan
-   (the general task scan and a claimed turn), settle (the post-scan
-   ladder: fail text, re-prompt, cantsee, ambiguity, noref) and fallback
-   (system command, remembered-verb retry, NotUnderstood).  Every stage
-   after prepare returns the finished turn's text, or nullptr to hand on. */
 namespace {
-
-struct input_turn_t
-{
-  a5_run_t *run;
-  a5_state_t *st;
-  sb_t out;
-  std::string in, rverb, fail_text;
-  int have_fail, have_amb, amb_ti, amb_ci, amb_cantsee;
-  int have_noref, noref_ti, noref_ci;
-  amb_info amb;
-  int resolving_amb;
-  long amb_narrowed;
-
-  input_turn_t (a5_run_t *run_, const char *line);
-  void prepare ();
-  char *clarify ();
-  char *scan ();
-  char *settle ();
-  char *fallback ();
-};
 
 input_turn_t::input_turn_t (a5_run_t *run_, const char *line)
   : run (run_), st (run_->st), in (normalise_input (line)),
@@ -1730,7 +1718,7 @@ input_turn_t::scan ()
 {
   /* Adventure.sReferencedText: cleared right before a fresh GetGeneralTask
      scan (clsUserSession.vb:3389; the ambiguity-resolution path above keeps
-     the original command's slots).  scan_tasks refills the slots from every
+     the original command's slots).  task_scan_t refills the slots from every
      command-matched candidate's %text% captures; afterwards an empty slot 0
      defaults to the raw input (vb:3400) for the post-scan paths (noref/fail
      runs, event ticks). */
@@ -1738,9 +1726,7 @@ input_turn_t::scan ()
     st->scan_text[si][0] = '\0';
   st->turn_out_nonempty = 0;
 
-  int scan_claimed = scan_tasks (run, in, &out, &have_amb, &amb, &amb_ti,
-                                 &amb_ci, &amb_cantsee, &have_fail, &fail_text,
-                                 &have_noref, &noref_ti, &noref_ci);
+  int scan_claimed = task_scan_t (*this).scan ();
   if (st->scan_text[0][0] == '\0')
     {
       strncpy (st->scan_text[0], in.c_str (), sizeof st->scan_text[0] - 1);
