@@ -820,7 +820,8 @@ int WhichWord(const char *word, const char **list, int word_length,
            table entry longer than the header word length can never match.
            fiad-cap-kidd has NAILS (4-letter header) before NAIL: typed
            "nail" must reach NAIL. */
-        if (CurrentGame == TI994A && word_length == GameHeader.WordLength
+        if (CurrentGame == TI994A && (list == Verbs || list == Nouns)
+            && word_length == GameHeader.WordLength
             && (int)strlen(tp) > word_length)
             continue;
         if (xstrncasecmp(word, tp, word_length) == 0)

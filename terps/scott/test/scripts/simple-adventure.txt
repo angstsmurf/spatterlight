@@ -10,6 +10,9 @@ w
 trade doll
 wear ring
 e
+e
+take cage
+w
 s
 w
 read sign

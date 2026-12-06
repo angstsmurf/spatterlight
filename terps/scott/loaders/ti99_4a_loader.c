@@ -502,10 +502,6 @@ static int ReadNounLinks(uint8_t **data_ptr, const uint8_t *endptr)
         Item *item = &Items[idx];
         if (noun && noun <= GameHeader.NumWords) {
             item->AutoGet = Nouns[noun];
-            /* Colossal Cave item 3 ("bird") has no noun link in the data.
-               A hack like this is probably overkill for such a broken game. */
-            if (idx == 3 && strncmp("bird", item->Text, 4) == 0)
-                item->AutoGet = "BIRD";
         } else {
             item->AutoGet = NULL;
         }

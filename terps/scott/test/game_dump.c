@@ -250,7 +250,7 @@ static void DumpTI99(void)
         const uint8_t *block = ti99_implicit_actions;
         while (block + 1 < end) {
             printf("  [%d%% chance]%s\n", block[0],
-                   block[0] == 0 ? "   <-- the cartridge loop stops here" : "");
+                   block[0] == 0 ? "   <-- the cartridge skips this block" : "");
             DumpTI99Line(block + 2, end);
             if (block[1] == 0)
                 break;
