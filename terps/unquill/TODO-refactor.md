@@ -845,10 +845,13 @@ narrower case, which that decision did not cover.
       shared window code — or better, the window code (`pic_*`, 488–740)
       becomes `picwin.c` and each engine is pure "location → 6912-byte
       screen".
-- [ ] `ill_render` is 129 lines of one switch; fine as an opcode
+- [x] `ill_render` is 129 lines of one switch; fine as an opcode
       interpreter, but its pen state is twelve file statics (97–104) that a
       `struct pen` would let `ill_render`'s recursion save and restore
       explicitly.
+      *Done:* `static struct pen pen`, cleared with one `memset` per
+      picture; the GOSUB scale (`ill_sc`) is its `sc`, the one field a
+      GOSUB saves and restores (the rest carries on, as on the Spectrum).
 - [ ] vises.c keeps `static uchar vm[0x10000]`, a private 64K copy of
       memory, because `zxmemory` starts at 0x5C00. With §3's 64K image it
       could work on a copy only when it needs to write.

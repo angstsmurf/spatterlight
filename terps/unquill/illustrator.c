@@ -99,15 +99,25 @@ static uchar *ill_attrp(int x, int y)
     return &picscr[ZX_BITMAP_SIZE + (sy >> 3) * ZX_SCREEN_COLS + (x >> 3)];
 }
 
-/* Pen / attribute state while drawing one picture. */
-static int pen_x, pen_y, pen_ink, pen_paper, pen_bright, pen_flash;
-
-/* Per-component "transparent" flags, mirroring the Spectrum's MASK_T: INK/PAPER/
- * BRIGHT/FLASH 8 means "leave this component of the cell unchanged". When a
- * flag is set, drawing into a cell keeps that component of the cell's existing
- * attribute (e.g. the Fag End recess fill, drawn after PAPER 8, keeps the white
- * wall paper and only lays down black ink). */
-static int pen_ink_t, pen_paper_t, pen_bright_t, pen_flash_t;
+/* The pen while drawing one picture: its position, its attribute, and
+ * per-component "transparent" flags, mirroring the Spectrum's MASK_T:
+ * INK/PAPER/BRIGHT/FLASH 8 means "leave this component of the cell
+ * unchanged". When a flag is set, drawing into a cell keeps that component
+ * of the cell's existing attribute (e.g. the Fag End recess fill, drawn
+ * after PAPER 8, keeps the white wall paper and only lays down black ink).
+ * `sc` is the GOSUB scale factor (the command's sc field, 0 = unscaled):
+ * when non-zero the relative deltas of the sub-picture's commands are
+ * multiplied by sc/8, exactly as the Spectrum's coordinate routine (0xff5c
+ * -> 0xff7c, which multiplies by sc then shifts right three times) does, so
+ * scaled-down repeated sub-pictures (e.g. the trees) come out the right
+ * size. A GOSUB sets and restores `sc` only: the rest carries on from the
+ * sub-picture, as on the Spectrum. */
+static struct pen {
+    int x, y;
+    int ink, paper, bright, flash;
+    int ink_t, paper_t, bright_t, flash_t;
+    int sc;
+} pen;
 
 /* FLASH. A cell with the flash bit (0x80) set swaps its ink and paper every 16
  * frames of the Spectrum's 50 Hz display, so 320 ms each way. We keep the bit
@@ -118,13 +128,7 @@ static int pen_ink_t, pen_paper_t, pen_bright_t, pen_flash_t;
 static int    pic_flash_phase = 0;
 static glui32 pic_flash_ms = 0;
 
-/* GOSUB scale factor (the command's sc field, 0 = unscaled). When non-zero the
- * relative deltas of the sub-picture's commands are multiplied by sc/8, exactly
- * as the Spectrum's coordinate routine (0xff5c -> 0xff7c, which multiplies by
- * sc then shifts right three times) does, so scaled-down repeated sub-pictures
- * (e.g. the trees) come out the right size. */
-static int ill_sc = 0;
-static int ill_scaled(int v) { return ill_sc ? (v * ill_sc) >> 3 : v; }
+static int ill_scaled(int v) { return pen.sc ? (v * pen.sc) >> 3 : v; }
 
 /* The Illustrator keeps the pen position as a byte pair and the screen-address
  * arithmetic wraps it: x is taken modulo 256 and y modulo the 176-row plot area
@@ -155,10 +159,10 @@ static void ill_setcell(int x, int y)
     x = ill_wrapx(x); y = ill_wrapy(y);
     a = ill_attrp(x, y);
     v = *a;
-    if (!pen_ink_t)    v = (uchar)((v & ~0x07) | (pen_ink & 7));
-    if (!pen_paper_t)  v = (uchar)((v & ~0x38) | ((pen_paper & 7) << 3));
-    if (!pen_bright_t) v = (uchar)((v & ~0x40) | (pen_bright << 6));
-    if (!pen_flash_t)  v = (uchar)((v & ~0x80) | (pen_flash << 7));
+    if (!pen.ink_t)    v = (uchar)((v & ~0x07) | (pen.ink & 7));
+    if (!pen.paper_t)  v = (uchar)((v & ~0x38) | ((pen.paper & 7) << 3));
+    if (!pen.bright_t) v = (uchar)((v & ~0x40) | (pen.bright << 6));
+    if (!pen.flash_t)  v = (uchar)((v & ~0x80) | (pen.flash << 7));
     *a = v;
 }
 
@@ -377,9 +381,9 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	case 0:	/* PLOT x,y  (over+inverse => AMOVE: the pixel is left alone,
 		 * though the ROM still stamps its cell's attribute) */
 	    nargs = 2;
-	    pen_x = ill_wrapx(zmem(gptr + 1));
-	    pen_y = ill_wrapy(zmem(gptr + 2));
-	    ill_plot_mode(pen_x, pen_y, gflag);
+	    pen.x = ill_wrapx(zmem(gptr + 1));
+	    pen.y = ill_wrapy(zmem(gptr + 2));
+	    ill_plot_mode(pen.x, pen.y, gflag);
 	    break;
 
 	case 1:	/* LINE dx,dy  (over+inverse => MOVE only) */
@@ -388,14 +392,14 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	    a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
 	    if ((gflag & 0x08) && (gflag & 0x10))
 	    {
-		pen_x += a0; pen_y += a1;	/* MOVE */
+		pen.x += a0; pen.y += a1;	/* MOVE */
 	    }
 	    else
 	    {
-		ill_line(pen_x, pen_y, pen_x + a0, pen_y + a1, gflag);
-		pen_x += a0; pen_y += a1;
+		ill_line(pen.x, pen.y, pen.x + a0, pen.y + a1, gflag);
+		pen.x += a0; pen.y += a1;
 	    }
-	    pen_x = ill_wrapx(pen_x); pen_y = ill_wrapy(pen_y);
+	    pen.x = ill_wrapx(pen.x); pen.y = ill_wrapy(pen.y);
 	    break;
 
 	case 2:	/* FILL / BLOCK / SHADE / BSHADE */
@@ -406,7 +410,7 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 		nargs = 2;
 		a0 = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
 		a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
-		ill_fill(ill_wrapx(pen_x + a0), ill_wrapy(pen_y + a1), depth);
+		ill_fill(ill_wrapx(pen.x + a0), ill_wrapy(pen.y + a1), depth);
 		break;
 	    case 0x10:	/* BLOCK: recolour a rectangle of attribute cells. The ROM's
 			 * handler (0xfd1a) writes only the attribute file, never the
@@ -431,7 +435,7 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 		nargs = 3;
 		a0 = ill_scaled(zmem(gptr + 1)) * ((gflag & 0x40) ? -1 : 1);
 		a1 = ill_scaled(zmem(gptr + 2)) * ((gflag & 0x80) ? -1 : 1);
-		ill_shade(ill_wrapx(pen_x + a0), ill_wrapy(pen_y + a1), zmem(gptr + 3),
+		ill_shade(ill_wrapx(pen.x + a0), ill_wrapy(pen.y + a1), zmem(gptr + 3),
 			  (gflag & 0x10) != 0);
 		break;
 	    }
@@ -441,19 +445,19 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 		 * afterwards - as on the Spectrum, the sub-picture leaves it at
 		 * its last point, and the parent's next MOVE is relative to that. */
 	{
-	    int sub = zmem(gptr + 1), old_sc = ill_sc;
+	    int sub = zmem(gptr + 1), old_sc = pen.sc;
 	    nargs = 1;
-	    ill_sc = value & 7;
+	    pen.sc = value & 7;
 	    ill_render(gfx_ptrs, zword(gfx_ptrs + 2 * sub), depth + 1);
-	    ill_sc = old_sc;
+	    pen.sc = old_sc;
 	    break;
 	}
 
 	case 4:	/* RPLOT: plot one step in a direction */
 	    nargs = 0;
-	    pen_x = ill_wrapx(pen_x + ill_rmoves[(value >> 2) & 7][0]);
-	    pen_y = ill_wrapy(pen_y + ill_rmoves[(value >> 2) & 7][1]);
-	    ill_plot_mode(pen_x, pen_y, gflag);
+	    pen.x = ill_wrapx(pen.x + ill_rmoves[(value >> 2) & 7][0]);
+	    pen.y = ill_wrapy(pen.y + ill_rmoves[(value >> 2) & 7][1]);
+	    ill_plot_mode(pen.x, pen.y, gflag);
 	    break;
 
 	case 5:	/* PAPER / BRIGHT. The colour value is 0-7 to set, 8 = transparent
@@ -463,8 +467,8 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	    nargs = 0;
 	    {
 		int v = value & 0x0F;
-		if (gflag & 0x80) { pen_bright_t = (v == 8); if (v < 8) pen_bright = v & 1; }
-		else              { pen_paper_t  = (v == 8); if (v < 8) pen_paper  = v;     }
+		if (gflag & 0x80) { pen.bright_t = (v == 8); if (v < 8) pen.bright = v & 1; }
+		else              { pen.paper_t  = (v == 8); if (v < 8) pen.paper  = v;     }
 	    }
 	    break;
 
@@ -472,8 +476,8 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
 	    nargs = 0;
 	    {
 		int v = value & 0x0F;
-		if (gflag & 0x80) { pen_flash_t = (v == 8); if (v < 8) pen_flash = v & 1; }
-		else              { pen_ink_t   = (v == 8); if (v < 8) pen_ink   = v;     }
+		if (gflag & 0x80) { pen.flash_t = (v == 8); if (v < 8) pen.flash = v & 1; }
+		else              { pen.ink_t   = (v == 8); if (v < 8) pen.ink   = v;     }
 	    }
 	    break;
 
@@ -823,20 +827,16 @@ static int ill_render_location(uchar loc, uchar *scr, int *paper)
     /* The picture starts from the location's flag attribute: ink and paper come
      * from it, but not bright (pictures render without bright unless a BRIGHT
      * command turns it on). INK/PAPER/BRIGHT commands change these as it draws. */
-    pen_ink    = gflag & 7;
-    pen_paper  = (gflag >> 3) & 7;
-    pen_bright = 0;
-    pen_flash = 0;
-    pen_ink_t = pen_paper_t = pen_bright_t = pen_flash_t = 0;
-    pen_x = 0; pen_y = 0;
-    ill_sc = 0;
-    *paper = pen_paper;
+    memset(&pen, 0, sizeof pen);
+    pen.ink    = gflag & 7;
+    pen.paper  = (gflag >> 3) & 7;
+    *paper = pen.paper;
 
     /* Clear the bitmap and set every cell to the location's initial attribute,
      * so the picture starts as a blank field of its paper colour. */
     memset(scr, 0, ZX_BITMAP_SIZE);
     memset(scr + ZX_BITMAP_SIZE,
-	   (uchar)(pen_ink | (pen_paper << 3) | (pen_bright << 6)),
+	   (uchar)(pen.ink | (pen.paper << 3) | (pen.bright << 6)),
 	   ZX_SCREEN_SIZE - ZX_BITMAP_SIZE);
 
     keep = picscr;
