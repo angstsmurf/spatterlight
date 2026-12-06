@@ -165,44 +165,25 @@ int voiceover(void)
 #endif
 }
 
-/* Print a row; a drop cap at column `cap` has `bottom` as its lower half. A
- * graphic with a paper of its own is drawn in its colours, as a picture of
- * the cell. So is every coloured cell, and every graphic, up to the last
- * cell of a picture beside the text (Sub Sunk's locker room), the graphics
- * on the screen's paper too, as part of the picture, and its letters too,
- * unless VoiceOver is on. A space in the screen's
- * paper is left as text is, on the window's background (inside Hampstead's
- * frame). Letters, and spaces
- * outside pictures, stay text, without their colours. */
+/* Print a row; a drop cap at column `cap` has `bottom` as its lower half.
+ * The cells cell_in_picture() names are drawn in their colours, as a
+ * picture of each cell. Letters, and spaces outside pictures, stay text,
+ * without their colours, and graphics outside them are drawn in the text's
+ * colours. */
 static void screen_row_print(const screen_row *row, int cap, uchar bottom,
 			     uchar plain)
 {
-    int i, n = row->n, last = -1, run;
+    /* Trailing spaces were kept for their colour, which text hasn't. */
+    int i, n = row_text_len(row), last = row_picture_end(row, n, plain);
 
-    while (n > 0 && row->cells[n - 1] == ' ')
-	n--;			/* kept for their colour, which text hasn't */
-    /* The picture's last cell: the end of a run of coloured cells that
-     * starts with a graphic. Coloured text not joined to one stays text
-     * (Bored of the Rings' "* Part 3 *"). */
-    for (i = 0, run = 0; i < n; i++)
-	if (!cell_coloured(row->attrs[i], plain))
-	    run = 0;
-	else if (run || row->cells[i] >= 256)
-	{
-	    run = 1;
-	    last = i;
-	}
     for (i = 0; i < n; i++)
     {
 	unsigned short cell = row->cells[i];
-	int coloured = cell_coloured(row->attrs[i], plain);
 
-	if (i != cap
-	    && (cell >= 256 ? coloured || i <= last
-			    : coloured && i <= last && (cell == ' ' || !voiceover()))
+	if (i != cap && cell_in_picture(row, i, last, plain)
 	    && draw_colour_cells(row, 1, i, 1, plain, i <= last))
-	    ;
-	else if (cell < 256)
+	    continue;
+	if (cell < 256)
 	    out_char((uchar)cell);
 	else if (i == cap && draw_dropcap((uchar)(cell - 256), bottom))
 	    ;
@@ -221,9 +202,10 @@ static void screen_row_print(const screen_row *row, int cap, uchar bottom,
  * it ends a sentence with three columns or more to spare, or the next row's
  * first word and a space would have fitted in it with a column to spare.
  * A word broken with a hyphen at a row's end is joined, keeping the hyphen
- * as hyphen_join() says, and leaving out one that starts the next row
- * as well (Subsunk's "majest-" "-ically"). Blank rows between text are one blank line, as are those before it if
- * rows were printed above (`printed`). */
+ * as hyphen_join() says, and leaving out one that starts the next row as
+ * well (Subsunk's "majest-" "-ically"). Blank rows between text are one
+ * blank line, as are those before it if rows were printed above
+ * (`printed`). */
 static void screen_print_prose(const screen_row *rows, int from, int nrows,
 			       int printed, int trim)
 {
@@ -459,10 +441,11 @@ void screen_flush(void)
 
 /* The location's description, captured between status_begin() and
  * status_end(), is printed in the buffer when the game describes the
- * location, as the screen shows it: one with graphics characters, or one laid
- * out with spaces (screen_laid_out), on the screen's 32 or 40 columns. A text grid can't show the pictures, so the grid is kept
- * at no height, only to measure the grid font that the graphics cells are
- * sized by (glyph_cell_size). */
+ * location, as the screen shows it: one with graphics characters, or one
+ * laid out with spaces (screen_laid_out), on the screen's 32 or 40 columns.
+ * A text grid can't show the pictures, so the grid is kept at no height,
+ * only to measure the grid font that the graphics cells are sized by
+ * (glyph_cell_size). */
 void status_end(void)
 {
     op_flush();

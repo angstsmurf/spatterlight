@@ -81,6 +81,40 @@ int row_coloured(const screen_row *row, uchar plain)
     return coloured && letters * 2 <= graphics;
 }
 
+/* The last cell of a picture in a row's first `n` cells, or -1: the end of
+ * a run of coloured cells that starts with a graphic. Coloured text not
+ * joined to one stays text (Bored of the Rings' "* Part 3 *"). */
+int row_picture_end(const screen_row *row, int n, uchar plain)
+{
+    int i, run = 0, last = -1;
+
+    for (i = 0; i < n; i++)
+	if (!cell_coloured(row->attrs[i], plain))
+	    run = 0;
+	else if (run || row->cells[i] >= 256)
+	{
+	    run = 1;
+	    last = i;
+	}
+    return last;
+}
+
+/* Whether cell i of a row is drawn as a picture of the cell, a picture
+ * ending at cell `last` (row_picture_end). A graphic with a paper of its
+ * own is, and so is every coloured cell up to the last cell of a picture
+ * beside the text (Sub Sunk's locker room), and every graphic up to it,
+ * those on the screen's paper too, as part of the picture. Its coloured
+ * letters are too, unless VoiceOver is on. A space in the screen's paper is
+ * left as text is, on the window's background (inside Hampstead's frame). */
+int cell_in_picture(const screen_row *row, int i, int last, uchar plain)
+{
+    int coloured = cell_coloured(row->attrs[i], plain);
+
+    if (row->cells[i] >= 256)
+	return coloured || i <= last;
+    return coloured && i <= last && (row->cells[i] == ' ' || !voiceover());
+}
+
 /* Whether a row is nothing but spaces, in whatever paper. */
 int row_blank(const screen_row *row)
 {

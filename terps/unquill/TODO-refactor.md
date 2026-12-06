@@ -520,7 +520,7 @@ narrower case, which that decision did not cover.
       display.h. `screen_layout` takes the raw buffer, its length and the
       plain colours as arguments, so only `screen_laid_out` reads `cap`.
       `voiceover()` moved to display.h's declarations with them, which
-      ends its forward declaration. screen.c is 616 lines.
+      ends its forward declaration. screen.c is 614 lines.
 - [ ] **`status_print_screen` (737–821)** decides, per row, between five
       outputs (prose head, framed initial, colour picture run, drop-cap row,
       plain row, prose tail) with `r`, `prose`, `head`, `printed`, `blanks`
@@ -528,9 +528,13 @@ narrower case, which that decision did not cover.
       kind (an enum array), then a second that prints runs of the same
       kind, would separate "what is this row" from "how is it drawn" and
       make the labels dumpable in the raw log.
-- [ ] **`screen_row_print`'s condition** (367–371) is a five-line boolean
+- [x] **`screen_row_print`'s condition** (367–371) is a five-line boolean
       with an empty statement as its body, followed by an else-chain. Name
       the predicate (`cell_in_picture(row, i, last)`).
+      *Done:* `cell_in_picture(row, i, last, plain)` and
+      `row_picture_end(row, n, plain)` (the loop that found `last`) are in
+      layout.c, with the comment on which cells are drawn; a drawn cell
+      `continue`s instead of an empty statement.
 - [ ] **Capture swap is written three times:** `status_begin`,
       `status_bar` (887–923) and `laid_out` (957–983) each do "save `cap`,
       zero it, set `attr`, set `on`, print, flush, free both buffers,
@@ -554,8 +558,9 @@ narrower case, which that decision did not cover.
       a `beep(pitch, duration)` in input.c.
 - [ ] `sb_putc` silently drops the character when `realloc` fails (53).
       Every other allocation failure in the loader dies. Pick one.
-- [ ] Several comments in screen.c were re-wrapped by hand and now have
-      ragged lines (335–343, 570–577, 843–848).
+- [x] Several comments in screen.c were re-wrapped by hand and now have
+      ragged lines (335–343, 570–577, 843–848). *Done:* rewrapped; the
+      first moved to `cell_in_picture`.
 
 ## 7. `playgame.c` (1072 lines): five jobs
 

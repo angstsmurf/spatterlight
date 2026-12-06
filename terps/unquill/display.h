@@ -89,6 +89,8 @@ int row_blank(const screen_row *row);		/* only spaces */
 int row_has_coloured_graphic(const screen_row *row, uchar plain);
 int row_prose(const screen_row *row, uchar plain);	/* running text */
 int row_text_len(const screen_row *row);	/* without trailing spaces */
+int row_picture_end(const screen_row *row, int n, uchar plain);
+int cell_in_picture(const screen_row *row, int i, int last, uchar plain);
 int row_hyphen(const screen_row *row, int n);	/* ends "word-" */
 int abbreviation(const screen_row *row, int n);	/* ends "f.d." */
 int row_word(const screen_row *row, int n, int from, int back, char *w);
