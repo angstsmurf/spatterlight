@@ -188,20 +188,6 @@ const char *act_name(uchar);	/* its name, or NULL */
 void dump_tables(void);		/* dump.c: -t prints the game's tables */
 extern int dump_wanted;		/* -t was given */
 void dec32(ushort);
-int savegame(void);	/* 1: the part is over */
-void loadgame(void);
-ushort c64_save_addr(int *found);	/* the C64 runtime's flags */
-extern int c64_saves;		/* a C64 game saves as its runtime does */
-void pack_state(uchar *buf);		/* STATE_LEN bytes */
-void unpack_state(const uchar *buf);
-
-/* End-of-game prompt outcomes (playgame.c) */
-#define END_QUIT  0	/* stop playing */
-#define END_AGAIN 1	/* start a new game */
-#define END_UNDO  2	/* undo the fatal move and resume the same game */
-int end_game_prompt(void);
-void undo_reset(void);
-
 /* "#transcript" meta-command: start/stop a transcript of the session (unquill.c) */
 void script_toggle(void);
 
@@ -226,7 +212,6 @@ extern FILE *infile;		/* the game file */
 
 /* The database header. */
 extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
-void clock_after_tape(long frames);
 extern char dbver;		/* 0: an early Spectrum game; 5: C64;
 				 * 10: a later Spectrum game, or CPC */
 extern int early_counts[3];	/* an early game's objects, locations and

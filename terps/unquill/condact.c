@@ -19,26 +19,8 @@
 #include <ctype.h>
 #include "unquill.h"
 #include "display.h"
-
-/* Bajke's runner (0x642F) prints a status line in TURNS: its colours and
- * an AT 0,1 (message 16), the date from the clock, message 17 (".6 u ",
- * the 19th of June at), "hours:minutes", and messages 18-20 with the turns
- * and flag 30 between: "19.6 u 12:01,naredba 5; 0%." */
-static void clock_status(void)
-{
-    sysmess(16);
-    dec32(flags[29]);
-    sysmess(17);
-    dec32(flags[28]);
-    opch32(':');
-    if (flags[27] < 10) opch32('0');
-    dec32(flags[27]);
-    sysmess(18);
-    dec32(TURNLO+(256*TURNHI));
-    sysmess(19);
-    dec32(flags[30]);
-    sysmess(20);
-}
+#include "play.h"
+#include "savefile.h"
 
 /* The actions, numbered as in later Spectrum and CPC games. Early Spectrum
  * games and C64 games number them differently; act_opcode() translates. */

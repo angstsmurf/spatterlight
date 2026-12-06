@@ -20,6 +20,7 @@
 
 #include "unquill.h"
 #include "display.h"
+#include "savefile.h"
 
 int dump_wanted = 0;
 

@@ -600,7 +600,7 @@ narrower case, which that decision did not cover.
 
 ## 7. `playgame.c` (1072 lines): five jobs
 
-- [ ] **Split:**
+- [x] **Split:**
       - `savefile.c`: `pack_state`/`unpack_state`, the Spectrum tape-block
         format (`SAVE_FILE_LEN`), the C64 format (`c64_save_addr`, `_sum`,
         `_pack`, `_fits`, `_unpack`), `savegame`, `loadgame`, `load_part`,
@@ -614,6 +614,15 @@ narrower case, which that decision did not cover.
         in three files, and its statics are declared inside the undo
         comment block.
       - `playgame.c` keeps the loop, the parser and `doproc`.
+      *Done:* savefile.c (with `savefile.h`), undo.c, meta.c (which also
+      has `read_line` and `end_game_prompt`) and clock.c, declared in
+      `play.h`. The clock's detection was already in runner.c (§3), so
+      clock.c has `clock_start` (from `initgame`), `clock_tick`,
+      `clock_after_tape` and `clock_status`. The part-handoff statics
+      (`kept_at`, `end_at_prompt`, `player_loaded`) went with `savegame`
+      and `loadgame`, behind `save_parts_reset()` and `save_part_over()`;
+      `in_process_table` is savefile.c's, set by the play loop. The
+      end-of-game undo is `undo_fatal_move()`. playgame.c is 386 lines.
 - [ ] **Undo copies the state by hand** (`apply_undo`/`save_undo` copy
       `flags`, `objpos`, `maxcar1`, `alsosee`, `fileid` field by field)
       beside `pack_state`/`unpack_state`, and it does not keep what

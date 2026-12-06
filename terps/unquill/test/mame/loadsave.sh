@@ -7,7 +7,7 @@
 #
 # GAME is a .z80 snapshot, or a .tzx or .tap tape. SAVE is a file UnQuill
 # saved: it starts with the tape block the original SAVE writes (see
-# savegame() in ../../playgame.c), which is all the original reads.
+# savegame() in ../../savefile.c), which is all the original reads.
 #
 # $UQ_ENTERS  keys pressed to get past the title pages (default 6)
 # $UQ_LOAD    the game's word for LOAD (default load)

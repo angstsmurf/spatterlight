@@ -113,6 +113,8 @@ in the snapshots I have examined.
 #include "display.h"
 #include "load.h"
 #include "vises.h"
+#include "play.h"
+#include "savefile.h"
 
 __attribute__((noreturn)) void die(const char *fmt, ...)
 {
