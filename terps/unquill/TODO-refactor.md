@@ -201,12 +201,21 @@ whatever file needed it first:
       `trd_lz_*`, `trd_boot_image`, c64find.c's `c64_code_at` and playgame.c's
       `c64_save_addr`. `vises_detect` and the mf3 marker scan stay as
       `memcmp` (fixed bytes at a fixed place). findcheck unchanged.*
-- [ ] **`runner.c`**: move the detection functions above into one file with
+- [x] **`runner.c`**: move the detection functions above into one file with
       one entry, `runner_detect()`, called once after `parse_header`. Today
       the order of the calls (some in `load_*`, before the database is
       found; some in `parse_header`; `early_text_init` from `text_init`;
       `find_extra_nouns` re-reading the game file) is only visible by
-      reading four files.
+      reading four files. *Done: runner.c has the sysbase, clock, packing,
+      PAUSE and extra-noun scans behind `runner_detect(db)` (called from
+      `load_database` between `parse_header` and `fix_known_games`), and the
+      CPC traits as `runner_cpc()`, which the loaders call because that
+      runner is below `mem_base` until zxmemory is a 64K image. It clears
+      `zx_clock`, `early_pack`, `early_dict`, `early_sys_sites` and
+      `runner_wraps` first. Left where they are: the loaders' own scans
+      (`trd_set_chars`, `pick_action_numbering`, packers, stubs), the
+      picture engines' and `c64_save_addr`, which goes with the save
+      format.*
 - [ ] **`find_extra_nouns` re-opens and re-reads the whole game file**
       through `infile` to look at memory below `mem_base` that the loader
       threw away. The loaders all build a 64K image first (`img`) and then
@@ -244,6 +253,8 @@ narrower case, which that decision did not cover.
         `runner_wraps`, so after Firelance a different part loaded in the
         same session would still be read as packed. (No game in the suite
         does that, so this is a latent fault, not a failing test.)
+        *`runner_detect` now clears these; the CPC traits are still only
+        set, by the CPC loaders.*
       - `struct parts` keeps the candidate's traits with one member instead
         of three (`ink_pen`, `runner_inks`, `ram_pause`), and the next trait
         added does not need `parts_add`/`parts_end` edited.

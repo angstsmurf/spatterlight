@@ -129,8 +129,19 @@ extern char tempdir[];		/* the session's own temp folder, or "" */
 void gettempdir(void);		/* make tempdir; it goes at glk_exit() */
 #endif
 void text_init(void);		/* choose the text decoder, after loading */
-void early_text_init(void);	/* what an early Spectrum runner adds to it */
 extern char runner_wraps;	/* its print routine wraps words itself */
+
+/* runner.c: what the runner's code says of it. */
+void runner_detect(ushort db);	/* after parse_header() */
+void runner_cpc(const uchar *buf, size_t len);	/* a CPC runner, by the loader */
+/* An early Spectrum runner that packs its text, with a dictionary of
+ * entries, and where it loads each system message's address (EARLY_SYSMESS
+ * of them), or NULL. */
+enum { PACK_NONE, PACK_KELER, PACK_FIRELANCE };
+#define EARLY_SYSMESS 29
+extern char early_pack;
+extern ushort early_dict;
+extern const ushort *early_sys_sites;
 
 char present(uchar);
 void listat(uchar);
@@ -187,7 +198,7 @@ extern FILE *infile;		/* the game file */
 
 /* The database header. */
 extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
-/* An early runner's clock in flags 27-29 (see early_runner_clock()):
+/* An early runner's clock in flags 27-29 (see runner.c):
  * Bajke's minutes, hours and day, which a real second moves on a minute,
  * and where it starts; or Kontrabant 2's seconds, minutes and hours, which
  * count down from 60 in real time, and where its frame counter starts. */

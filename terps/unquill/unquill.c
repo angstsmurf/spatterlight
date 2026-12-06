@@ -112,7 +112,6 @@ in the snapshots I have examined.
 
 #include "display.h"
 #include "load.h"
-#include "codescan.h"
 #include "vises.h"
 
 __attribute__((noreturn)) void die(char *fmt, ...)
@@ -248,126 +247,6 @@ int glkunix_startup_code(glkunix_startup_t *data)
     return TRUE;
 }
 
-/* Where an early Spectrum runner keeps its system messages, from its own
- * code, or 0. The routine that prints one starts it with LD HL,sysbase
- * after a CP 0xFD; JR NC: 0x6273 in Sub Sunk, at 0x69DB, as the fixed place
- * gives it. Bajke's runner, translated, has its messages elsewhere (0x6B3B),
- * and plain: it complements them when the game starts, with LD HL,addr;
- * LD BC,len, then a loop of LD A,(HL); XOR 0xFF; LD (HL),A, at 0x5F27. A
- * tape holds them as they were saved, so that is done here, unless they
- * already end in the complemented 0x1F, as in a snapshot of a game that has
- * started. Die Strumpfovi's runner, which draws pictures, does other
- * things between the JR NC and the LD HL,sysbase (0x699C), at 0x621D. */
-static ushort early_runner_sysbase(ushort zxptr)
-{
-    static const short print[] = {	/* CP 0xFD; JR NC,+0x11; */
-	0xFE, 0xFD, 0x30, 0x11, 0x21, ANY, ANY };	/* LD HL,sysbase */
-    static const short load[] = { 0x21, ANY, ANY, 0xCD };  /* LD HL,nn; CALL */
-    static const short flip[] = {	/* LD HL,sysbase; LD BC,len */
-	0x21, ANY, ANY, 0x01, ANY, ANY,
-	0x7E, 0xEE, 0xFF, 0x77, 0x23, 0x0B,	/* LD A,(HL); XOR 0xFF; LD (HL),A; */
-	0x78, 0xB1, 0x20, 0xF6 };		/* INC HL; DEC BC; LD A,B; OR C; JR NZ */
-    ushort a, sysbase = 0, at, len, i;
-    int plain = 0, flipped = 0;
-
-    for (a = mem_base; a + 16 < zxptr && !sysbase; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, print, PAT_LEN(print)))
-	    sysbase = zword(a + 5);
-    for (a = mem_base; a + 32 < zxptr && !sysbase; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, print, 3))
-	    for (at = a + 4; at < a + 20 && !sysbase; at++)
-		if (code_at(zxmemory, mem_size, at - mem_base, load,
-			    PAT_LEN(load)))
-		    sysbase = zword(at + 1);
-    if (!sysbase)
-	return 0;
-    for (a = mem_base; a + 16 < zxptr; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, flip, PAT_LEN(flip))
-	    && zword(a + 1) == sysbase)
-	{
-	    len = zword(a + 4);
-	    if ((long)sysbase + len > (long)mem_base + mem_size)
-		break;
-	    for (i = 0; i < len; i++)
-	    {
-		plain += zmem(sysbase + i) == 0x1F;
-		flipped += zmem(sysbase + i) == 0xFF - 0x1F;
-	    }
-	    if (plain > flipped)
-		for (i = 0; i < len; i++)
-		{
-		    at = (ushort)(sysbase + i - mem_base);
-		    zxmemory[at] ^= 0xFF;
-		}
-	    break;
-	}
-    return sysbase;
-}
-
-/* Whether an early runner keeps Kontrabant 2's clock. Its interrupt (IM 2,
- * through 0x5D22 to 0x6141) runs every frame:
- *
- *	LD IX,0x5B00 ; LD HL,frames ; DEC (HL) ; JR NZ,done ; LD (HL),50
- *	DEC (IX+0x1B) ; JR NZ,done ; LD (IX+0x1B),60
- *	DEC (IX+0x1C) ; JR NZ,done ; LD (IX+0x1C),60
- *	DEC (IX+0x1D)
- *
- * so flags 27-29 count down the seconds, minutes and hours from 60. The
- * game starts it with flags 27-29 at 60, then sets 26 and 27 to 1; the
- * frame counter starts at the byte the snapshot holds. The sign room lets
- * the player north only while the minutes read 31-44 ("open at a quarter,
- * shut at half"), and the vault door opens only in the first two hours. */
-static int countdown_runner_clock(ushort zxptr)
-{
-    static const short tick[] = {
-	0xDD, 0x21, 0x00, 0x5B, 0x21, ANY, ANY, 0x35, 0x20, ANY, 0x36, 0x32,
-	0xDD, 0x35, 0x1B, 0x20, ANY, 0xDD, 0x36, 0x1B, 0x3C,
-	0xDD, 0x35, 0x1C, 0x20, ANY, 0xDD, 0x36, 0x1C, 0x3C,
-	0xDD, 0x35, 0x1D };
-    ushort a;
-
-    for (a = mem_base; a + PAT_LEN(tick) < zxptr; a++)
-    {
-	if (!code_at(zxmemory, mem_size, a - mem_base, tick, PAT_LEN(tick)))
-	    continue;
-	zx_clock = ZX_CLOCK_COUNTDOWN;
-	zx_clock_frames = zmem(zword(a + 5));
-	return 1;
-    }
-    return 0;
-}
-
-/* Whether an early Spectrum runner keeps a clock, and where it starts it.
- * Bajke's starts it at 0x5F38, with XOR A; LD B,hour; LD C,day, into flags
- * 27-29 (IX+0x1B-0x1D), and an interrupt every 50th frame (0x5F8D) moves
- * flag 27 on, carrying into 28 at 60 and into 29 after 23. Its game has day
- * and night: with the flags at 0 it starts in the dark at midnight. */
-static void early_runner_clock(ushort zxptr)
-{
-    static const short start[] = {	/* XOR A; LD B,hour; LD C,day; */
-	0xAF, 0x06, ANY, 0x0E, ANY,
-	0xDD, 0x77, 0x1B, 0xDD, 0x70, 0x1C,	/* LD (IX+0x1B),A ... */
-	0xDD, 0x71, 0x1D };
-    static const short tick[] = {	/* LD HL,0x5B1B; LD A,60; INC (HL); */
-	0x21, 0x1B, 0x5B, 0x3E, 0x3C, 0x34, 0xBE };	/* CP (HL) */
-    ushort a, found = 0;
-
-    zx_clock = ZX_CLOCK_NONE;
-    if (countdown_runner_clock(zxptr))
-	return;
-    for (a = mem_base; a + 16 < zxptr; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, tick, PAT_LEN(tick)))
-	    found = 1;
-    for (a = mem_base; found && a + 21 < zxptr; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, start, PAT_LEN(start)))
-	{
-	    zx_clock = ZX_CLOCK_BAJKE;
-	    zx_clock_hour = zmem(a + 2);
-	    zx_clock_day = zmem(a + 4);
-	    return;
-	}
-}
-
 /* Read the database header at `zxptr` into the globals. */
 static void parse_header(ushort zxptr)
 {
@@ -413,13 +292,8 @@ static void parse_header(ushort zxptr)
     msgtab  = zword(zxptr + 12);
     if (dbver)
 	sysbase = zword(zxptr + 14);
-    else if (arch != ARCH_SPECTRUM || !(sysbase = early_runner_sysbase(zxptr)))
-	sysbase = udgbase + 168;	/* just after the UDGs */
-    if (!dbver && arch == ARCH_SPECTRUM)
-    {
-	early_runner_clock(zxptr);
-	early_text_init();
-    }
+    else	/* just after the UDGs, unless the runner says (runner_detect) */
+	sysbase = udgbase + 168;
     conntab = zword(zxptr + 14 + (dbver ? 2 : 0));
     if (dbver)
 	objmap = zword(zxptr + 22);
@@ -487,81 +361,6 @@ static void run_game(void)
 }
 
 /* Read the game file and its database. */
-/* Whether the runner has the extra PAUSE functions (selected by flag 28):
- * later Spectrum runners do, with a dispatch that starts LD A,(5B1C); CP n
- * (Earthshock, The Big Sleaze). Plain runners, Brian the Bold's among them,
- * never read flag 28 and only pause, so a game there can keep its own
- * marker in flag 28. The C64 runner's PAUSE is a delay loop and nothing
- * else (I'm Innocent's self-playing ending keeps its step in flag 28), and
- * so is the CPC's: HALT six times, DEC A, JR NZ (0x138D, action 17 of the
- * table at 0x1580 in The Lost Phirious; the same bytes are in every CPC
- * Quill file of the corpus). Lost Phirious 2's GET ROBOT sets flag 28 to 1
- * before a PAUSE, and FIX ROBOT then needs it still 1. The later CPC runner's
- * PAUSE 255 and 254 are RAMsave and RAMload instead (cpc_ram_pause): 2. */
-static char find_pause_functions(void)
-{
-    static const short patch[] = { 0x3A, 0x1C, 0x5B, 0xFE };  /* LD A,(0x5B1C); CP */
-
-    if (arch == ARCH_CPC)
-	return cpc_ram_pause ? 2 : 0;
-    if (arch != ARCH_SPECTRUM)
-	return 0;
-    return (char)code_has(zxmemory, sizeof zxmemory, patch, PAT_LEN(patch));
-}
-
-/* Whether buf holds a parser that keeps the second and third words after
- * the verb in flags 25 and 26, as the runners of The Big Sleaze and Wolfman
- * do on all three machines. It starts by setting the noun and both flags to
- * 255: LD A,FF; LD (flags+34),A; LD (flags+25),A; LD (flags+26),A on the
- * Spectrum (0x6382 in The Big Sleaze, flags at 0x5B00) and the CPC (flags at
- * 0xA6AE), LDA #FF and three STAs on the C64 (flags at 0xCAB0). Then the
- * same word scanner as the noun's fills them in turn, skipping words that
- * are not in the vocabulary, and stops at the end of the line. */
-static int has_extra_nouns(const uchar *buf, size_t len)
-{
-    static const short z80[] = {	/* LD A,0xFF; LD (nn),A three times */
-	0x3E, 0xFF, 0x32, ANY, ANY, 0x32, ANY, ANY, 0x32, ANY, ANY };
-    static const short m6502[] = {	/* LDA #0xFF; STA nn three times */
-	0xA9, 0xFF, 0x8D, ANY, ANY, 0x8D, ANY, ANY, 0x8D, ANY, ANY };
-    size_t i;
-
-    for (i = 0; i + PAT_LEN(z80) <= len; i++)
-    {
-	ushort a = (ushort)le16(buf + i + 3);	/* the noun */
-
-	if ((long)le16(buf + i + 6) != (long)a - 9
-	    || (long)le16(buf + i + 9) != (long)a - 8)
-	    continue;
-	if (code_at(buf, len, i, z80, PAT_LEN(z80))
-	    || code_at(buf, len, i, m6502, PAT_LEN(m6502)))
-	    return 1;
-    }
-    return 0;
-}
-
-/* Whether the game's runner has that parser: in memory, or, as on a CPC
- * tape or disk, where the runner is a file of its own, in the game file. */
-static char find_extra_nouns(void)
-{
-    long pos = ftell(infile), len;
-    uchar *buf;
-    char found = 0;
-
-    if (has_extra_nouns(zxmemory, sizeof zxmemory))
-	return 1;
-    if (pos < 0 || fseek(infile, 0, SEEK_END) || (len = ftell(infile)) <= 0)
-	return 0;
-    if ((buf = malloc((size_t)len)) != NULL)
-    {
-	rewind(infile);
-	if (fread(buf, 1, (size_t)len, infile) == (size_t)len)
-	    found = (char)has_extra_nouns(buf, (size_t)len);
-	free(buf);
-    }
-    fseek(infile, pos, SEEK_SET);
-    return found;
-}
-
 static void load_database(void)
 {
     ushort db;
@@ -571,9 +370,8 @@ static void load_database(void)
     if (arch == ARCH_SPECTRUM)	/* the signature's INK n, PAPER n */
 	screen_colours = (uchar)((zmem(db - 12) & 7) | (zmem(db - 10) & 7) << 3);
     parse_header(db);
+    runner_detect(db);	/* what the runner's code says */
     fix_known_games(db);	/* repairs to broken databases */
-    pause_functions = find_pause_functions();
-    extra_nouns = find_extra_nouns();
     learn_words();	/* to join words broken at a row's end */
 }
 

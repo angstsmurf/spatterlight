@@ -1462,43 +1462,6 @@ static void pick_action_numbering(ushort zxptr)
 	fprintf(stderr, "Actions numbered as on the C64.\n");
 }
 
-/* Whether buf holds a CPC runner that starts with the inks of pens 0-3 from
- * 0x1BCC-0x1BCF, just below the database, and the border from 0x1BD0:
- * LD BC,(0x1BCC); LD B,C; XOR A; CALL &BC32 (SCR SET INK), and so on for
- * pens 1-3 (Sub Sunk's, at 0x1754). Every CPC runner on the tapes and disks
- * does; a few tapes don't hold the runner. */
-static int has_runner_inks(const uchar *buf, size_t len)
-{
-    static const short inks[] = { 0xED, 0x4B, 0xCC, 0x1B };
-
-    return code_has(buf, len, inks, PAT_LEN(inks));
-}
-
-/* Whether the CPC runner in buf has the later PAUSE, which looks at its
- * operand before the delay: CP FE; JP Z,ramload; JP NC,ramsave; then HALT
- * six times, DEC A, JR NZ (0x1423 in The Very Big Cave Adventure, whose
- * ramsave at 0x155C copies the 0x226 bytes of flags and objects from 0xA6AE
- * to 0xA93A, and ramload back, both then going on to DESC). St. Brides',
- * Delta 4's and Piranha's games of 1986-87 have it; the earlier runner's
- * PAUSE is the delay alone. */
-static int has_ram_pause(const uchar *buf, size_t len)
-{
-    static const short pause[] = {
-	0xFE, 0xFE, 0xCA, ANY, ANY, 0xD2, ANY, ANY,
-	0x76, 0x76, 0x76, 0x76, 0x76, 0x76, 0x3D, 0x20, 0xF7 };
-
-    return code_has(buf, len, pause, PAT_LEN(pause));
-}
-
-/* What the CPC runner in buf, below the database, does with colours and
- * with PAUSE. */
-static void cpc_runner(const uchar *buf, size_t len)
-{
-    cpc_ink_pen = (char)cpc_has_ink_pen(buf, len);
-    cpc_runner_inks = (char)has_runner_inks(buf, len);
-    cpc_ram_pause = (char)has_ram_pause(buf, len);
-}
-
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
  * fixed place in the file. The screen and the printer buffer, which hold
  * nothing of the game's, are skipped. */
@@ -1537,7 +1500,7 @@ static void load_snapshot(void)
 
 	if (fseek(infile, 0x100, SEEK_SET) == 0
 	    && fread(low, sizeof low, 1, infile) == 1)
-	    cpc_runner(low, sizeof low);
+	    runner_cpc(low, sizeof low);
     }
 }
 
@@ -1556,7 +1519,7 @@ static void cpc_take(const uchar *img)
     dbver    = 10;	/* the CPC engine is the later Spectrum one */
     memset(zxmemory, 0, sizeof(zxmemory));
     memcpy(zxmemory, img + mem_base, mem_size);
-    cpc_runner(img, CPC_DB);
+    runner_cpc(img, CPC_DB);
 }
 
 /* Hand a Spectrum RAM image to the interpreter from 0x5C00 up, as a .sna. */

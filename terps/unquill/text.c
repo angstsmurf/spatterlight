@@ -18,7 +18,6 @@
 
 #include "unquill.h"
 #include "display.h"
-#include "codescan.h"
 
 
 /* How the game's text is encoded, chosen by text_init(): the decoder for
@@ -46,80 +45,6 @@ static int c64_row_wrap(ushort addr, uchar last)
 	if ((c & 0x7F) >= 0x20 && (c & 0x7F) < 0x60)
 	    word++;
     return word && used + 1 + word >= 40;
-}
-
-/* Two early Spectrum games compress their text, each with a print routine
- * of its own in place of the runner's loop at 0x67B5. In both a byte with
- * bit 7 set is an entry of a dictionary, number code & 0x7F, stored plain
- * after that routine. */
-enum { PACK_NONE, PACK_KELER, PACK_FIRELANCE };
-static char early_pack;
-static ushort early_dict;
-char runner_wraps;		/* Firelance's does not split words */
-
-/* Where an early Spectrum runner loads the address of each system message,
- * with LD HL,addr, or 0 if this one does not. */
-#define EARLY_SYSMESS 29
-static const ushort early_sys_site[EARLY_SYSMESS] = {
-    0x6272, 0x62AE, 0x631D, 0x6324, 0x632B, 0x6332, 0x6354, 0x63C4,
-    0x63CE, 0x64EC, 0x6520, 0x6536, 0x653F, 0x6553, 0x6562, 0x6578,
-    0x6581, 0x65D5, 0x65E8, 0x6603, 0x6636, 0x663F, 0x6644, 0x664D,
-    0x6656, 0x6681, 0x6693, 0x683E, 0x68D3
-};
-/* Die Strumpfovi's runner, which draws pictures and lists what is carried
- * in a panel of its own, is the same code moved about, less the messages
- * of the inventory, QUIT, the turns, PAUSE and wearing. Its "I'm not
- * wearing it", "my hands are full" and "I'm already wearing it" sites load
- * addresses its pictures have since taken over. Those are 0: none. */
-static const ushort strumpf_sys_site[EARLY_SYSMESS] = {
-    0x621D, 0x62E4, 0x634C, 0x6353, 0x635A, 0x6361, 0x6382, 0x63F1,
-    0x63FB, 0,      0,      0,      0,      0x6588, 0,      0x65A2,
-    0,      0,      0,      0x6616, 0,      0,      0x6668, 0x6671,
-    0x667A, 0x66A5, 0,      0x6870, 0
-};
-static const ushort *early_sys_sites;
-
-static int runner_has(ushort addr, const short *code, size_t len)
-{
-    return addr >= mem_base
-	&& code_at(zxmemory, mem_size, addr - mem_base, code, len);
-}
-
-void early_text_init(void)
-{
-    /* Fortress of Keler: LD A,(HL); CPL; CP 0x1F; JR Z; INC HL; JP 0x6D84,
-     * and there PUSH HL; BIT 7,A; JR Z; AND 0x7F; LD HL,dictionary. */
-    static const short keler[] = {
-	0x7E, 0x2F, 0xFE, 0x1F, 0x28, 0x04, 0x23, 0xC3, 0x84, 0x6D };
-    static const short keler_dict[] = {
-	0xE5, 0xCB, 0x7F, 0x28, 0x1A, 0xE6, 0x7F, 0x21 };
-    /* Firelance: PUSH BC; PUSH DE; CALL 0x6D29; POP DE; POP BC, and at
-     * 0x6D3B PUSH HL; LD A,(HL); CPL; BIT 7,A; JR Z; LD DE,dictionary. */
-    static const short lance[] = {
-	0xC5, 0xD5, 0xCD, 0x29, 0x6D, 0xD1, 0xC1 };
-    static const short lance_dict[] = {
-	0xE5, 0x7E, 0x2F, 0xCB, 0x7F, 0x28, 0x44, 0x11 };
-
-    if (runner_has(0x67B5, keler, PAT_LEN(keler))
-	&& runner_has(0x6D84, keler_dict, PAT_LEN(keler_dict)))
-    {
-	early_pack = PACK_KELER;
-	early_dict = zword(0x6D84 + PAT_LEN(keler_dict));
-    }
-    else if (runner_has(0x67B5, lance, PAT_LEN(lance))
-	&& runner_has(0x6D3B, lance_dict, PAT_LEN(lance_dict)))
-    {
-	early_pack = PACK_FIRELANCE;
-	runner_wraps = 1;
-	early_dict = zword(0x6D3B + PAT_LEN(lance_dict));
-    }
-    early_sys_sites = NULL;
-    if (zmem(early_sys_site[0]) == 0x21
-	&& zword(early_sys_site[0] + 1) == sysbase)
-	early_sys_sites = early_sys_site;
-    else if (zmem(strumpf_sys_site[0]) == 0x21
-	&& zword(strumpf_sys_site[0] + 1) == sysbase)
-	early_sys_sites = strumpf_sys_site;
 }
 
 /* Fortress of Keler's entries end in a 0. */
