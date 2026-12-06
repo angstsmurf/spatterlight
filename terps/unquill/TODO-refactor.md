@@ -215,7 +215,7 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
 - [x] **Two masked code matchers.** `zx_code_is` (load.c 947) and `code_is`
       (cpcfind.c 1017) are the same function. With §3's pattern matcher
       there would be one. *Done: both are gone; see §3.*
-- [ ] **Three unpackers by hand** (`zx_unpack`, `trd_lz_unpack`,
+- [x] **Three unpackers by hand** (`zx_unpack`, `trd_lz_unpack`,
       `z128_unpack`), plus `cpc_unrun`, `cpc_unrun_b000`, `cpc_unrun_xn`
       and c64find.c's mover/intro passes. They have nothing to share in
       their inner loops, but they do share a frame: "recognise the stub by
@@ -223,6 +223,16 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       bounds checks". A file `unpackers.c` with one table
       `{ name, recognise, run }` would make adding the next one a local
       change, and each could have a test input.
+      *Done in part, and the rest left on purpose: only the three CPC
+      packers are tried the same way (`img`, the file's exec address, one
+      after another), and they now are a table `cpc_unpackers[] = { name,
+      run }` walked by `cpc_unpack()`. The others are each called from
+      one place with their own inputs (`zx_unpack` a CODE block,
+      `trd_lz_unpack` a TR-DOS entry, `z128_unpack` a stream to an end
+      address, the C64 passes a PRG), so a common `{ recognise, run }`
+      would be a forced fit, and a separate unpackers.c would be one more
+      object in Babel's build for no sharing. They stay beside their
+      finders.*
 - [x] `cpc_cdt_find` at 183 lines: the per-block work (header block, data
       block, speed-lock block) wants functions as in §1's `load_zx_tape`.
       *Done: its state is in `struct tape`; `tape_sync_fix`,

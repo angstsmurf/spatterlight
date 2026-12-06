@@ -625,6 +625,31 @@ static int cpc_unrun_xn(uchar *img, unsigned exec)
     return hl == stop;
 }
 
+/* The packers of cracked CPC games, each recognised by its unpacker at the
+ * file's exec address and run on the 64K image that holds the file. A new
+ * one is a function like those above and a line here. */
+static const struct
+{
+    const char *name;
+    int (*run)(uchar *img, unsigned exec);
+} cpc_unpackers[] = {
+    { "Falcon Hacker run-length", cpc_unrun },
+    { "0xB000 two-marker run-length", cpc_unrun_b000 },
+    { "Mc Spe XN run-length", cpc_unrun_xn },
+};
+
+/* Undo whichever packer the code at `exec` unpacks with. Returns 1 if one
+ * did. */
+static int cpc_unpack(uchar *img, unsigned exec)
+{
+    size_t k;
+
+    for (k = 0; k < sizeof cpc_unpackers / sizeof cpc_unpackers[0]; k++)
+	if (cpc_unpackers[k].run(img, exec))
+	    return 1;
+    return 0;
+}
+
 /* --- Zenobi's 128K +3 build --------------------------------------------- *
  * Zenobi's +3 disks of Bulbo, Deek's Deeds, the first part of the Curse of
  * Calutha and others hold the game as files NAME0 to NAME7 and CODE1 and
@@ -830,9 +855,7 @@ int cpc_dsk_find(const uchar *raw, size_t len, cpc_found_fn found,
 	    img_put(img, le16(data + 21), data + 128,
 		    le16(data + 64));
 	    if (cpc_db_fits(img)
-		|| ((cpc_unrun(img, exec) || cpc_unrun_b000(img, exec)
-		     || cpc_unrun_xn(img, exec))
-		    && cpc_db_fits(img)))
+		|| (cpc_unpack(img, exec) && cpc_db_fits(img)))
 	    {
 		count++;
 		if (found(ctx, img))
