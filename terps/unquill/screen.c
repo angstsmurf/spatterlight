@@ -43,14 +43,17 @@ void out_string(const char *s)
 	out_char((uchar)*s++);
 }
 
+/* Add c to sb, which grows as it needs to. Out of memory is fatal, as it
+ * is in the loader: a capture missing characters would print wrong text. */
 void sb_putc(strbuf *sb, char c)
 {
     if (sb->len + 1 >= sb->cap)
     {
 	size_t ncap = sb->cap ? sb->cap * 2 : 256;
 	char *nb = realloc(sb->buf, ncap);
+
 	if (!nb)
-	    return;
+	    die("Out of memory.");
 	sb->buf = nb;
 	sb->cap = ncap;
     }
@@ -439,6 +442,33 @@ void screen_flush(void)
     }
 }
 
+/* Capture output in buffers of its own, keeping the capture under way, if
+ * any, in *saved, as capture_pop() gives it back: a description's buffers
+ * are kept for laying it out again. */
+static void capture_push(Capture *saved)
+{
+    op_flush();
+    *saved = cap;
+    memset(&cap, 0, sizeof cap);
+    cap.attr = plain_attr();
+    cap.on = 1;
+}
+
+/* Stop capturing, the buffers kept to be printed. */
+static void capture_stop(void)
+{
+    op_flush();
+    cap.on = 0;
+}
+
+/* Free the buffers capture_push() began, and go back to *saved. */
+static void capture_pop(const Capture *saved)
+{
+    free(cap.raw.buf);
+    free(cap.text.buf);
+    cap = *saved;
+}
+
 /* The location's description, captured between status_begin() and
  * status_end(), is printed in the buffer when the game describes the
  * location, as the screen shows it: one with graphics characters, or one
@@ -448,8 +478,7 @@ void screen_flush(void)
  * (glyph_cell_size). */
 void status_end(void)
 {
-    op_flush();
-    cap.on = 0;
+    capture_stop();
     xpos = 0;		/* buffer output that follows starts at column 0 */
 
     if (!statuswin && mainwin)
@@ -470,7 +499,8 @@ void status_end(void)
     {
 	/* Its line feeds at the end become one blank line, as after the
 	 * game's other messages. */
-	while (cap.text.len && (cap.text.buf[cap.text.len - 1] == '\n' || cap.text.buf[cap.text.len - 1] == ' '))
+	while (cap.text.len && (cap.text.buf[cap.text.len - 1] == '\n'
+				|| cap.text.buf[cap.text.len - 1] == ' '))
 	    cap.text.len--;
 	sb_putc(&cap.text, '\0');
 	out_string(cap.text.buf);
@@ -488,15 +518,10 @@ void status_bar(void (*print)(void), int col)
     struct column was = op_column_save();
 
     screen_flush();
-    op_flush();
-    saved = cap;
-    memset(&cap, 0, sizeof cap);
-    cap.attr = plain_attr();
-    cap.on = 1;
+    capture_push(&saved);
     op_at_column(col);
     print();
-    op_flush();
-    cap.on = 0;
+    capture_stop();
     op_column_restore(was);
 
     if (!statuswin && mainwin)
@@ -514,9 +539,7 @@ void status_bar(void (*print)(void), int col)
 	out_string(cap.text.buf);
 	glk_set_window(mainwin);
     }
-    free(cap.raw.buf);
-    free(cap.text.buf);
-    cap = saved;
+    capture_pop(&saved);
 }
 
 static void print_message(uchar n)
@@ -551,17 +574,11 @@ static void laid_out(void (*print)(uchar), uchar n)
 	return;
     }
 
-    /* Capture it as a description is, in buffers of its own: the
-     * description's are kept for laying it out again. */
-    op_flush();
-    saved = cap;
-    memset(&cap, 0, sizeof cap);
-    cap.attr = plain_attr();
-    cap.on = 1;
+    /* Capture it as a description is, in buffers of its own. */
+    capture_push(&saved);
     raw_log_mark("begin");
     print(n);
-    op_flush();
-    cap.on = 0;
+    capture_stop();
 
     screen = cap.glyphs || screen_laid_out(0);
     if (screen)
@@ -575,13 +592,9 @@ static void laid_out(void (*print)(uchar), uchar n)
 	sb_putc(&cap.text, '\0');
 	out_string(cap.text.buf);
     }
-    free(cap.raw.buf);
-    free(cap.text.buf);
-    cap = saved;
+    capture_pop(&saved);
     if (screen)
-    {
 	op_at_line_start();	/* it ended with its line, and a blank one */
-    }
 }
 
 /* MESSAGE n. */

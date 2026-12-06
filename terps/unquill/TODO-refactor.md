@@ -535,10 +535,14 @@ narrower case, which that decision did not cover.
       `row_picture_end(row, n, plain)` (the loop that found `last`) are in
       layout.c, with the comment on which cells are drawn; a drawn cell
       `continue`s instead of an empty statement.
-- [ ] **Capture swap is written three times:** `status_begin`,
+- [x] **Capture swap is written three times:** `status_begin`,
       `status_bar` (887–923) and `laid_out` (957–983) each do "save `cap`,
       zero it, set `attr`, set `on`, print, flush, free both buffers,
       restore". `capture_push(&saved)`/`capture_pop(&saved)`.
+      *Done:* `capture_push`, `capture_stop` and `capture_pop` in screen.c,
+      used by `status_bar` and `laid_out`; `status_end` uses
+      `capture_stop`. `status_begin` is not a swap (it reuses the
+      description's buffers and saves nothing), so it stays as it is.
 - [ ] **Per-arch attribute decoding.** `cell_coloured`, `cell_inked`,
       `cell_paper`, `plain_attr` each start with `if (arch == ARCH_C64)`;
       glyphs.c's `cell_colours` (595) decodes the same attribute byte a
@@ -556,8 +560,9 @@ narrower case, which that decision did not cover.
       `setting_slowdraw()`) so the interpreter files have no ifdefs. The
       two adjacent `#ifdef`/`#ifndef` blocks in ACT_BEEP (condact.c) become
       a `beep(pitch, duration)` in input.c.
-- [ ] `sb_putc` silently drops the character when `realloc` fails (53).
+- [x] `sb_putc` silently drops the character when `realloc` fails (53).
       Every other allocation failure in the loader dies. Pick one.
+      *Done:* it dies, as the loader does.
 - [x] Several comments in screen.c were re-wrapped by hand and now have
       ragged lines (335–343, 570–577, 843–848). *Done:* rewrapped; the
       first moved to `cell_in_picture`.
