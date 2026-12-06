@@ -859,9 +859,15 @@ narrower case, which that decision did not cover.
       *Done:* `static struct pen pen`, cleared with one `memset` per
       picture; the GOSUB scale (`ill_sc`) is its `sc`, the one field a
       GOSUB saves and restores (the rest carries on, as on the Spectrum).
-- [ ] vises.c keeps `static uchar vm[0x10000]`, a private 64K copy of
+- [x] vises.c keeps `static uchar vm[0x10000]`, a private 64K copy of
       memory, because `zxmemory` starts at 0x5C00. With §3's 64K image it
       could work on a copy only when it needs to write.
+      *Done, the copy kept:* the engine writes the screen, PICNUM (0x5B23)
+      and its state block (0xFFBE), all inside the game's memory, where a
+      save or findcheck's memory hash would see them; copy-on-write would
+      need a dirty map to save a 48K memcpy per picture. `load_memory` is
+      one `memcpy` from the 64K image now, and the comment on `vm` says
+      why it is a copy.
 - [x] **glyphs.c is two files joined by `#ifdef SPATTERLIGHT … #else …
       #endif`** (160–836): the real drawing code and six stub functions
       for the CLI build. Put the stubs in `cli_glk.c` or a `glyphs_stub.c`

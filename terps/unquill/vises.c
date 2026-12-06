@@ -57,6 +57,9 @@
 #define COORDY 0x5C7E
 #define ATTR_P 0x5C8D
 
+/* The engine draws in a copy of memory, not in zxmemory: it writes the
+ * screen, PICNUM and its state block, which are the game's memory too, and
+ * a save or a walkthrough's memory hash would see them. */
 static uchar vm[0x10000];		/* the working copy of memory */
 static uchar vstate[0x10000 - 0xFFBE];	/* the state block, kept between calls */
 static int vstate_valid = 0;
@@ -804,13 +807,13 @@ static void draw_record(void)
  * the engine reads: the solid pattern at 0x3B00 and the character set. */
 static void load_memory(void)
 {
-    int a;
+    size_t lo = mem_base > 0x4000 ? mem_base : 0x4000;
+    size_t hi = MEM_END < 0x10000 ? MEM_END : 0x10000;
     memset(vm, 0, sizeof vm);
     memset(&vm[0x386E], 0xFF, 0x3D00 - 0x386E);
     memcpy(&vm[0x3D00], zx_rom_font, 0x300);
-    for (a = 0x4000; a < 0x10000; a++)
-	if (a >= mem_base && a < mem_base + mem_size)
-	    vm[a] = zxmemory[a];
+    if (hi > lo)
+	memcpy(&vm[lo], &zxmemory[lo], hi - lo);
 }
 
 /* Whether a picture record starts at `a` and the chain to it stays below
