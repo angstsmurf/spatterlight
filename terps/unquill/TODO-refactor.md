@@ -69,9 +69,10 @@ BASIC parser and the database checks.
       "hold back" and "moved" rules), `tape_stub_block`, `tape_loose_block`.
       The tail (1269–1315) is "choose the image": a function that returns 0
       or 1 removes the `goto` and the three-fold `free` + `die`.
-      *Done: `struct tape` (load_tape.c) with `tape_program`, `tape_loader`,
-      `tape_data`, `tape_code_block`, `tape_put` and `tape_image`;
-      `load_zx_tape` is 70 lines, no `goto`, one `free` path.*
+      *Done: `struct tape` (load_tape.c, since moved to zxfind.c) with
+      `tape_program`, `tape_loader`, `tape_data`, `tape_code_block`,
+      `tape_put` and `tape_image`; `load_zx_tape` is 70 lines, no `goto`,
+      one `free` path.*
 - [x] **`scan_tape_parts` and `load_zx_tape` walk the tape twice with two
       copies of the header/data state machine** (781–824 and 1104–1267).
       One walker that calls back with `(program number, header type, load
@@ -192,7 +193,18 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
       `zx_holds_signature`, `zx_tape_block`, `zx_tape_header`,
       `zx_basic_code_loads`, `zx_basic_chars`, `zx_tape_parts`,
       `zx_place_code` for `tzx_rebuild_custom`, `zx_mf3_unpack`,
-      `zx_mgt_file`). `zx_file_has_quill()` is not written yet.*
+      `zx_mgt_file`). *`zx_file_has_quill()` written 2026-12-07:* the
+      tape assembly (`struct tape` and its functions) moved from
+      load_tape.c to zxfind.c as `zx_tape_image()`, with the loading screen
+      handed back instead of kept; `dsk_other`'s Spectrum files became
+      `zx_plus3_file()` and `load_trd`'s catalogue `zx_trd_image()`; PAW's
+      test is `zx_is_paw()`. Babel's quill.c dropped its own Spectrum
+      scans (about 370 lines) for these and links decompressz80's
+      z80snap.c for .z80, which its own decoder misread (the first block's
+      page taken for the machine). Measured against findcheck.txt's 1539
+      files: Babel used to agree with UnQuill on 1486, missing 48 and
+      claiming 5 UnQuill rejects; now on all 1539. On 1768 other systems'
+      files, 10 changed, each now as UnQuill has it.*
 - [x] **Split:** `zxfind.c` (the Spectrum signature and consistency checks,
       tape walking, unpackers, +3/MGT/TR-DOS files) and `cpcfind.c` (CDT,
       AMSDOS, CP/M directory). `trd_boot_image` and `z128_*` are Spectrum

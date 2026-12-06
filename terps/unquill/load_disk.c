@@ -24,40 +24,9 @@
 static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 		     size_t size)
 {
-    if (!data)
-    {
-	/* Zenobi's 128K build, its database in the 48K from 0x4000. */
-	ushort sig = zx_find_signature(img);
-
-	if (sig < 0x4000
-	    || !zx_db_fits(img + 0x4000, 0xC000, sig - 0x4000, 0x4000))
-	    return 0;
-	take_image(ARCH_SPECTRUM, img);
-    }
-    else if (!memcmp(data, "PLUS3DOS\x1a", 9))
-    {
-	unsigned at = le16(data + 18);
-	size_t flen = le16(data + 16);
-	ushort sig;
-
-	if (data[15] != 3 || flen > n - 128)
-	    return 0;
-	img_put(img, at, data + 128, flen);
-	sig = zx_find_signature(img);
-	if (!sig || sig < at || !zx_db_fits(img + at, flen, sig - at, at))
-	    return 0;
-	take_image(ARCH_SPECTRUM, img);
-    }
-    else if (size <= n && zx_mf3_unpack(img, data, size))
-	take_image(ARCH_SPECTRUM, img);
-    else if (size <= n && (memset(img, 0, 0x10000),
-	     zx_place_code(img, data, size)))
-	/* A file with no header, which the game's own loader reads to
-	 * where it belongs: April 7th's APRILC. It is placed as a
-	 * headerless tape block is. */
-	take_image(ARCH_SPECTRUM, img);
-    else
+    if (!zx_plus3_file(img, data, n, size))
 	return 0;
+    take_image(ARCH_SPECTRUM, img);
     parts_add(ctx, zx_find_signature(img) + 13u);
     return 1;
 }
@@ -136,9 +105,6 @@ void load_mgt(void)
  * the rest of the disk itself and unpacks it is followed, statically
  * (trd_boot_image() in zxfind.c: CDINEUSU.TRD). */
 
-#define TRD_SECTOR	256
-#define TRD_ENTRIES	128
-
 /* No system variables are loaded from a disk, so CHARS is set as the
  * runner's own start-up sets it, LD HL,nn; LD (CHARS),HL (Diamond, at its
  * entry 0x61A2, for its Cyrillic font), or else to the ROM's font. */
@@ -158,36 +124,14 @@ void load_trd(void)
     uchar *raw = read_whole_file(".trd", &filelen);
     uchar *img = calloc(0x10000, 1);
     size_t end = (size_t)filelen;
-    ushort sig;
-    int n;
 
     if (!img)
 	die("Out of memory loading '%s'.", inname);
     if (end < 9 * TRD_SECTOR || raw[8 * TRD_SECTOR + 0xE7] != 0x10)
 	die("'%s' is not a TR-DOS disk image.", inname);
-    for (n = 0; n < TRD_ENTRIES; n++)
-    {
-	const uchar *e = raw + n * 16;
-	size_t at, len;
-
-	if (e[0] == 0)
-	    break;	/* the end of the catalogue */
-	if (e[0] == 1 || e[8] != 'C')
-	    continue;	/* deleted, or not code */
-	at = (size_t)(e[15] * 16 + e[14]) * TRD_SECTOR;
-	len = le16(e + 11);
-	if (at >= end)
-	    continue;
-	if (len > end - at)
-	    len = end - at;
-	img_put(img, le16(e + 9), raw + at, len);
-    }
-    sig = zx_find_signature(img);
-    if (!sig && trd_boot_image(raw, end, img))
-	sig = zx_find_signature(img);
-    free(raw);
-    if (!sig || !zx_db_fits(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00))
+    if (!zx_trd_image(raw, end, img))
 	die("No Quill database found in '%s'.", inname);
+    free(raw);
     trd_set_chars(img);
     take_image(ARCH_SPECTRUM, img);
     free(img);

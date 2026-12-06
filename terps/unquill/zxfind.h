@@ -21,6 +21,14 @@ int zx_holds_signature(const uint8_t *p, size_t len);
  * 64K image, from 0x5C00 up, or 0. */
 uint16_t zx_find_signature(const uint8_t *mem);
 
+/* Whether the colours at `sig` in the 64K `mem` are PAW's runner's, not
+ * the Quill's: they are followed by the start and end of its fonts. */
+int zx_is_paw(const uint8_t *mem, unsigned sig);
+
+/* Whether the 64K `mem` holds a Quill database, not a PAW one, whose
+ * header's tables are in the RAM from 0x5C00. */
+int zx_image_has_quill(const uint8_t *mem);
+
 /* Whether a Quill database is self-consistent when the buffer `buf`
  * (`len` bytes, its signature at offset `sigoff`) is at address `base`,
  * read with the early (late 0) or the later (late 1) header. */
@@ -122,6 +130,20 @@ void zx_basic_chars(const uint8_t *prog, size_t len, size_t vars,
  * to ZX_TAPE_PARTS_MAX of them. Returns how many there are. */
 int zx_tape_parts(const uint8_t *raw, size_t filelen, int tap, int *start);
 
+/* What a tape holds besides the game: its parts, and the first block the
+ * size of a screen (in the tape's own bytes), or NULL. */
+struct zx_tape_game
+{
+    int parts;
+    const uint8_t *screen;
+};
+
+/* Put together in the 64K `img` the memory a Spectrum holds once the tape
+ * `raw` (`tap`: a .tap) has loaded part `part` (see zxfind.c). Returns 1
+ * if that holds a database, 0 if not, -1 if out of memory. */
+int zx_tape_image(const uint8_t *raw, size_t len, int tap, int part,
+		  uint8_t *img, struct zx_tape_game *game);
+
 /* Place headerless code blocks, `codelen` bytes, in the 64K `img` where
  * the database in them fits. Returns 0 if it fits nowhere. */
 int zx_place_code(uint8_t *img, const uint8_t *codebuf, size_t codelen);
@@ -167,9 +189,33 @@ const uint8_t *zx_mgt_entry(const uint8_t *raw, int n);
  * Returns 0 if the entry's sectors do not hold that much. */
 int zx_mgt_file(const uint8_t *raw, int n, uint8_t *out, size_t len);
 
+/* TR-DOS disk images: tracks of 16 sectors of 256 bytes, a catalogue of
+ * 128 entries in the first eight sectors. */
+#define TRD_SECTOR	256
+#define TRD_ENTRIES	128
+
 /* Build in `img` (64K) what a TR-DOS disk image's BASIC boot reads with
  * the ROM and unpacks (CDINEUSU.TRD; see zxfind.c). Returns 1 if it
  * recognised the boot and its unpacker, else 0. */
 int trd_boot_image(const uint8_t *raw, size_t len, uint8_t *img);
+
+/* Put the CODE files of a TR-DOS disk image in the 64K `img` where they
+ * load, or failing that what its BASIC boot reads. Returns where the
+ * database's signature is, if one fits there, else 0. */
+uint16_t zx_trd_image(const uint8_t *raw, size_t len, uint8_t *img);
+
+/* Whether a file of a +3 disk holds a game, put in the cleared 64K `img`:
+ * `n` bytes of it read, of `size`. With `data` NULL, whether `img` (from
+ * zx_z128_image) does. */
+int zx_plus3_file(uint8_t *img, const uint8_t *data, size_t n, size_t size);
+
+/* A 48K .sna: a 27-byte header and the RAM from 0x4000. */
+#define ZX_SNA_HEADER	27
+#define ZX_SNA_SIZE	(ZX_SNA_HEADER + 0xC000)
+
+/* Whether a Spectrum .tzx or .tap tape, +3 .dsk, .mgt or .trd disk or
+ * .sna snapshot holds a Quill game that UnQuill plays, not a PAW one. A
+ * .z80 is left to the caller, to decode and hand to zx_image_has_quill. */
+int zx_file_has_quill(const uint8_t *file, size_t len);
 
 #endif

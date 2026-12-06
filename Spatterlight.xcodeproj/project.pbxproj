@@ -43,6 +43,7 @@
 		C3C3795F2FD0DA290006039B /* c64find.c in Sources */ = {isa = PBXBuildFile; fileRef = C3C379402FD0DA290006039B /* c64find.c */; };
 		AA11UQ000000000000000218 /* cpcfind.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000216 /* cpcfind.c */; };
 		AA11UQ000000000000000227 /* zxfind.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000021F /* zxfind.c */; };
+		AA11UQ000000000000000278 /* z80snap.c in Sources */ = {isa = PBXBuildFile; fileRef = C36797B12EF0241E008A6A0D /* z80snap.c */; };
 		C3C379602FD0DA290006039B /* m68k.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000132 /* m68k.c */; };
 		C3C379612FD0DA290006039B /* amiga_disk.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F5300000000000122 /* amiga_disk.c */; };
 		C3C379622FD0DA290006039B /* amiga_music.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D57444F53000000000001A2 /* amiga_music.c */; };
@@ -9426,6 +9427,7 @@
 				C3C3795F2FD0DA290006039B /* c64find.c in Sources */,
 				AA11UQ000000000000000218 /* cpcfind.c in Sources */,
 				AA11UQ000000000000000227 /* zxfind.c in Sources */,
+				AA11UQ000000000000000278 /* z80snap.c in Sources */,
 				C3C379602FD0DA290006039B /* m68k.c in Sources */,
 				C3C379612FD0DA290006039B /* amiga_disk.c in Sources */,
 				C3C379622FD0DA290006039B /* amiga_music.c in Sources */,

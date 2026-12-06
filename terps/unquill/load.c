@@ -442,14 +442,8 @@ ushort find_database(void)
 	if (!sig)
 	    die("%s does not seem to be a valid Quill .SNA file. "
 		"If you know it is, you have found a bug.", inname);
-	/* PAW's runner has colours too, followed by the start and end of its
-	 * fonts, 0x944E and one or more 0x300-byte fonts on: Zenobi's
-	 * re-releases of River Software's games are PAW games ("A PAWed
-	 * game" in The Cup, one font, at 0x9437). So are El Cruzado (three
-	 * fonts), and El Gato con Botas and La Ley del Mas Fuerte, 128K
-	 * games whose colours are at 0xD437 (two). */
-	if (peek_word(sig + 19) == 0x944E && peek_word(sig + 21) > 0x944E
-	    && (peek_word(sig + 21) - 0x944E) % 0x300 == 0)
+	/* PAW's runner has colours too: see zxfind.c. */
+	if (zx_is_paw(zxmemory, sig))
 	    die("%s is a PAW game, which UnQuill does not play.", inname);
 	note("Quill signature found.\n");
 	/* The header follows the 12-byte signature and one more byte. */

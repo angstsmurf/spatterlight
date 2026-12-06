@@ -8,8 +8,9 @@
  * Here: the signature and the test that a database fits where it is put;
  * the blocks of a tape, its BASIC loaders and the parts it holds; placing
  * headerless code, and the packers and protections some tapes undo as they
- * load; Multiface 3 saves, Zenobi's 128K build on a +3 disk, MGT
- * directories, and a TR-DOS disk's boot.
+ * load; a whole tape put together; Multiface 3 saves, Zenobi's 128K build
+ * and the other files of a +3 disk, MGT directories, and a TR-DOS disk's
+ * catalogue and boot. Last, zx_file_has_quill(), which is all Babel asks.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -19,6 +20,7 @@
 #include "codescan.h"
 #include "quillhdr.h"
 #include "zxfind.h"
+#include "cpcfind.h"
 #include "../common_utils/dsk_image.h"
 
 typedef unsigned char uchar;
@@ -186,6 +188,56 @@ ushort zx_find_signature(const uchar *mem)
 	    return at;
     }
     return 0;
+}
+
+/* PAW's runner has colours too, followed by the start and end of its fonts,
+ * 0x944E and one or more 0x300-byte fonts on: Zenobi's re-releases of River
+ * Software's games are PAW games ("A PAWed game" in The Cup, one font, at
+ * 0x9437). So are El Cruzado (three fonts), and El Gato con Botas and La
+ * Ley del Mas Fuerte, 128K games whose colours are at 0xD437 (two). */
+int zx_is_paw(const uchar *mem, unsigned sig)
+{
+    unsigned fonts, end;
+
+    if (sig < 0x5C00 || sig + 22 > 0xFFFF)
+	return 0;
+    fonts = mem[sig + 19] | mem[sig + 20] << 8;
+    end = mem[sig + 21] | mem[sig + 22] << 8;
+    return fonts == 0x944E && end > 0x944E && (end - 0x944E) % 0x300 == 0;
+}
+
+/* Whether the tables the header at `sig` points to, read with the early
+ * or the later header, are in RAM. Their entries are not looked at: Robyn
+ * Hode's header counts 198 messages and its table has 118, which do. */
+static int header_in_ram(const uchar *mem, unsigned sig)
+{
+    int late;
+
+    if (sig + 13 + 34 > 0xFFFF)
+	return 0;
+    for (late = 0; late < 2; late++)
+    {
+	const struct quill_header *h = quill_header(late);
+	const uchar *hp = mem + sig + 13;
+	const unsigned char at[] = { h->resptab, h->proctab, h->objtab,
+				     h->loctab, h->msgtab, h->conntab,
+				     h->vocab };
+	size_t k;
+
+	for (k = 0; k < sizeof at; k++)
+	    if (le16(hp + at[k]) < 0x5C00)
+		break;
+	if (k == sizeof at)
+	    return 1;
+    }
+    return 0;
+}
+
+int zx_image_has_quill(const uchar *mem)
+{
+    ushort sig = zx_find_signature(mem);
+
+    return sig && !zx_is_paw(mem, sig) && header_in_ram(mem, sig);
 }
 
 /* How many of the location, object and message texts start just after a
@@ -774,6 +826,316 @@ int zx_unpack(uchar *img, unsigned at, size_t n)
     return 1;
 }
 
+/* --- A tape put together ------------------------------------------------ */
+
+/* A loading screen's bitmap and attributes (decompressz80.h's
+ * ZX_SCREEN_SIZE, which Babel's build does not include). */
+#define ZX_SCREEN_LEN 6912
+
+/* Whether a block of `len` bytes may be a loading screen: custom loaders
+ * pad the 6912 bytes slightly. */
+static int screen_sized(size_t len)
+{
+    return len >= ZX_SCREEN_LEN && len <= ZX_SCREEN_LEN + 0x40;
+}
+
+/* What zx_tape_image() knows as it reads a tape. Programs (BASIC loaders)
+ * are numbered from 1, as zx_tape_walk counts them. */
+struct tape
+{
+    uchar *img;			/* the 64K Spectrum memory assembled */
+    uchar *owner;		/* which program loaded each byte, from 1 */
+    uchar *codebuf;		/* the headerless blocks, one after another */
+    size_t codelen;
+    size_t parts[ZX_TAPE_PARTS_MAX]; /* where each program's blocks start in it */
+    int nparts;
+    size_t partcode;		/* where the wanted part's blocks start */
+    int curpart;		/* the program being read */
+    int partprog[ZX_TAPE_PARTS_MAX], stop; /* each part's program; the next's */
+    const uchar *moved;		/* a CODE block whose database is not where */
+    size_t movedlen;		/* it loads */
+    size_t gdbat, gdbend;	/* where the last database went */
+    struct { const uchar *at; size_t len; ushort addr; int part; }
+	held[ZX_TAPE_PARTS_MAX];	/* blocks kept off another program's database */
+    int nheld;
+    int chars[256][2];		/* each program's CHARS pokes, -1 if none */
+    int part;			/* the part wanted, from 1 */
+    const uchar *screen;	/* the first block the size of a screen */
+
+    /* The current program's loader, and what it has loaded so far. */
+    int loads, ncode;		/* its LOAD CODEs, and the CODE blocks since */
+    long want[ZX_LOADS_MAX];	/* where its LOADs put their blocks */
+    int nwant, nloaded;
+    size_t dbat, dbend;		/* where it put the database */
+    struct zx_stub stub[ZX_STUBS_MAX]; /* the blocks its machine code reads */
+    int nstubs, nextstub;
+};
+
+/* A PROGRAM header: a new loader. Returns 0 if it starts the part after
+ * the wanted one, where the reading stops. */
+static int tape_program(struct tape *t, int prog)
+{
+    t->curpart = prog < 255 ? prog : 255;
+    if (t->stop && t->curpart == t->stop)
+	return 0;
+    if (t->part > 1 && t->curpart == t->partprog[t->part - 1])
+	t->partcode = t->codelen;
+    t->loads = t->ncode = t->nwant = t->nloaded = 0;
+    t->dbat = t->dbend = 0;
+    if (t->nparts < ZX_TAPE_PARTS_MAX
+	&& (!t->nparts || t->parts[t->nparts - 1] != t->codelen))
+	t->parts[t->nparts++] = t->codelen;
+    return 1;
+}
+
+/* The BASIC loader itself: what it LOADs, POKEs and reads by machine code. */
+static void tape_loader(struct tape *t, const uchar *p, size_t len,
+			size_t vars)
+{
+    t->loads = zx_basic_code_loads(p, len, vars, t->want, &t->nwant);
+    zx_basic_chars(p, len, vars, t->chars[t->curpart]);
+    t->nstubs = zx_loader_stubs(p, len, t->stub);
+    t->nextstub = 0;
+}
+
+/* Put `n` bytes at `addr` in the image, as the current program's. */
+static void tape_put(struct tape *t, ushort addr, const uchar *p, size_t n)
+{
+    memcpy(t->img + addr, p, n);
+    memset(t->owner + addr, t->curpart, n);
+}
+
+/* A standard CODE block, whose header says `addr`. */
+static void tape_code_block(struct tape *t, const uchar *payload,
+			    size_t paylen, ushort addr)
+{
+    size_t n = paylen, sigoff, k;
+    int packed, holds;
+
+    /* LOAD "" CODE 60000 puts the block at 60000, whatever its header
+     * says: 24 Horas's font, saved from 31744, would land on the
+     * database's text. */
+    if (t->nloaded < t->nwant && t->want[t->nloaded] >= 0
+	&& t->want[t->nloaded] != 0x4000)
+	addr = (ushort)t->want[t->nloaded];
+    t->nloaded++;
+    if (n > (size_t)(0x10000 - addr))
+	n = (size_t)(0x10000 - addr);
+    holds = zx_holds_signature(payload, n);
+
+    /* A tape may hold two versions of a game, each with its own loader:
+     * The Curse of Shaleth's alternate #2 has one with graphics and a
+     * shorter text-only one at the same address. Code from a later
+     * program that covers the database another program loaded clears what
+     * that program loaded, so the shorter version is not left with the
+     * longer one's tail. */
+    sigoff = zx_find_signature(t->img);
+    if (sigoff && sigoff >= addr && sigoff < addr + n
+	&& t->owner[sigoff] && t->owner[sigoff] != t->curpart)
+    {
+	uchar old = t->owner[sigoff];
+	for (k = 0; k < 0x10000; k++)
+	    if (t->owner[k] == old)
+		t->img[k] = t->owner[k] = 0;
+	t->moved = NULL;
+    }
+
+    /* A program after the game's that is no game itself would land on its
+     * database: Bored of the Rings' side B goes on with Delta 4's tape
+     * magazine, whose code sits at 40000, or with CRL's QL ROM joke at
+     * 55000. Such a block is held back, and only put in place if its
+     * program then loads a database of its own. */
+    if (t->gdbend && addr < t->gdbend && addr + n > t->gdbat
+	&& t->owner[t->gdbat] && t->owner[t->gdbat] != t->curpart && !holds)
+    {
+	if (t->nheld < ZX_TAPE_PARTS_MAX)
+	{
+	    t->held[t->nheld].at = payload;
+	    t->held[t->nheld].len = n;
+	    t->held[t->nheld].addr = addr;
+	    t->held[t->nheld].part = t->curpart;
+	    t->nheld++;
+	}
+	return;
+    }
+    if (holds)
+    {
+	int h;
+	for (h = 0; h < t->nheld; h++)
+	    if (t->held[h].part == t->curpart)
+		tape_put(t, t->held[h].addr, t->held[h].at, t->held[h].len);
+    }
+    tape_put(t, addr, payload, n);
+    packed = zx_unpack(t->img, addr, n);
+    if (holds)
+    {
+	t->gdbat = t->dbat = addr;
+	t->gdbend = t->dbend = addr + n;
+    }
+
+    /* The loader may move it: Bugsy's .tap loads its code at 0x6057, but
+     * its database's pointers fit elsewhere. */
+    for (sigoff = 0; sigoff + 12 < n; sigoff++)
+	if (zx_signature(payload + sigoff))
+	    break;
+    if (sigoff + 12 < n && !t->moved && !packed
+	&& !zx_db_fits(payload, n, sigoff, addr))
+    {
+	t->moved = payload;
+	t->movedlen = n;
+    }
+}
+
+/* A data block, after a header of type `type` (-1 if none) with `addr`. */
+static void tape_data(struct tape *t, const struct zx_tape_walk *w)
+{
+    const uchar *payload = w->payload;
+    size_t paylen = w->paylen;
+    int code = w->data[0] == 0xFF && w->type == 3;
+    int basic = w->type == 0;
+
+    if (!t->screen && screen_sized(paylen))
+	t->screen = payload;
+
+    if (basic)
+	tape_loader(t, payload, paylen, w->vars);
+
+    if (code && t->loads && ++t->ncode > t->loads
+	&& w->addr == QUILL_EDITOR_DB
+	&& w->addr >= t->dbat && w->addr < t->dbend)
+	/* The Quill's source database, saved after the game on its tape
+	 * though the loader never asks for it (School II, The Envelope):
+	 * it would land on top of the game. */
+	;
+    else if (code)
+	tape_code_block(t, payload, paylen, w->addr);
+    else if (w->data[0] == 0xFF && !basic && t->nextstub < t->nstubs
+	     && paylen == t->stub[t->nextstub].len
+	     && t->stub[t->nextstub].addr + paylen <= 0x10000)
+    {
+	/* A block the loader's own code reads: where it says. */
+	tape_put(t, t->stub[t->nextstub].addr, payload, paylen);
+	t->nextstub++;
+    }
+    else if (!basic && !screen_sized(paylen))
+    {
+	/* A headerless or non-standard block: a candidate piece of a
+	 * custom loader's code image. */
+	memcpy(t->codebuf + t->codelen, payload, paylen);
+	t->codelen += paylen;
+    }
+}
+
+/* Make t->img the game, once the tape is read. Returns 0 if no database is
+ * found in it. */
+static int tape_image(struct tape *t)
+{
+    int i;
+
+    zx_lumpsoft(t->img);
+    /* Standard-loader game? The CODE blocks are already in place. Otherwise
+     * rebuild from the gathered custom-loader code blocks. */
+    if (t->moved)
+    {
+	memset(t->img, 0, 0x10000);
+	if (!zx_place_code(t->img, t->moved, t->movedlen))
+	    memset(t->img, 0, 0x10000);
+    }
+    /* A later part in headerless blocks: its own come first. */
+    if (!zx_find_signature(t->img) && t->partcode)
+	zx_place_code(t->img, t->codebuf + t->partcode,
+		      t->codelen - t->partcode);
+    if (zx_find_signature(t->img)
+	|| zx_place_code(t->img, t->codebuf, t->codelen))
+	return 1;
+    /* A tape may hold several parts, each a program and its headerless
+     * blocks (Murder Off Miami's side 1): the first part that holds a
+     * database is the game. */
+    for (i = 0; i < t->nparts; i++)
+    {
+	size_t from = t->parts[i];
+	size_t end = i + 1 < t->nparts ? t->parts[i + 1] : t->codelen;
+
+	memset(t->img, 0, 0x10000);
+	if (end > from && zx_place_code(t->img, t->codebuf + from, end - from))
+	    return 1;
+    }
+    return 0;
+}
+
+/* Put together in the 64K `img` the memory a Spectrum holds once the tape
+ * `raw` (`tap`: a .tap, the blocks with no block ids) has loaded part
+ * `part`. Standard-loader games carry each CODE block behind a header
+ * giving its load address, and those are copied straight into place, as
+ * LOAD "" CODE puts them. Custom turbo-loader games (Bugsy) store the game
+ * as headerless blocks with no load address: when the standard blocks
+ * yield no database, those blocks are placed where their database fits.
+ *
+ * The tape is read up to the next part's program, so what the earlier
+ * parts left in memory is there as it would be after loading them all, and
+ * CHARS is set as the game's own loader POKEs it. Returns 1 if the image
+ * holds a database, 0 if not, -1 if out of memory. */
+int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
+		  uchar *img, struct zx_tape_game *game)
+{
+    struct tape *t = calloc(1, sizeof *t);
+    struct zx_tape_walk w;
+    int kind, found = -1;
+    int charsby = 1;		/* the program that loaded the database */
+    ushort at;
+
+    game->parts = 1;
+    game->screen = NULL;
+    if (!t)
+	return -1;
+    t->img = img;
+    t->owner = calloc(0x10000, 1);
+    /* Worst case the whole file is one code image; +2 guards the le16
+     * reads. */
+    t->codebuf = malloc(len + 2);
+    if (!t->owner || !t->codebuf)
+	goto out;
+    memset(t->img, 0, 0x10000);
+    memset(t->chars, 0xFF, sizeof t->chars);
+
+    game->parts = zx_tape_parts(raw, len, tap, t->partprog);
+    if (game->parts < 1)
+	game->parts = 1;
+    t->part = part < 1 || part > game->parts ? 1 : part;
+    if (t->part < game->parts)
+	t->stop = t->partprog[t->part];
+
+    zx_tape_walk_begin(&w, raw, len, tap);
+    while ((kind = zx_tape_next(&w)) != ZX_TAPE_END)
+    {
+	if (kind == ZX_TAPE_HEADER && w.type == 0 && !tape_program(t, w.prog))
+	    break;	/* the next part starts here */
+	if (kind == ZX_TAPE_DATA)
+	    tape_data(t, &w);
+    }
+    game->screen = t->screen;
+
+    /* Only the game's own loader sets its font: Zepherus's part 2 loader
+     * points CHARS at a font part 1 never sees. */
+    at = zx_find_signature(t->img);
+    if (at && t->owner[at])
+	charsby = t->owner[at];
+
+    found = tape_image(t);
+    if (found)
+    {
+	if (t->chars[charsby][0] >= 0)
+	    t->img[23606] = (uchar)t->chars[charsby][0];
+	if (t->chars[charsby][1] >= 0)
+	    t->img[23607] = (uchar)t->chars[charsby][1];
+    }
+out:
+    free(t->owner);
+    free(t->codebuf);
+    free(t);
+    return found;
+}
+
 /* --- Disks ---------------------------------------------------------------- */
 
 /* A game saved from memory with a Multiface 3, as on the disk of Corporal
@@ -971,6 +1333,41 @@ int zx_mgt_file(const uchar *raw, int n, uchar *out, size_t len)
     return at == len;
 }
 
+/* --- A +3 disk's files ------------------------------------------------- */
+
+int zx_plus3_file(uchar *img, const uchar *data, size_t n, size_t size)
+{
+    ushort sig;
+
+    if (!data)
+    {
+	/* Zenobi's 128K build, its database in the 48K from 0x4000. */
+	sig = zx_find_signature(img);
+	return sig >= 0x4000
+	    && zx_db_fits(img + 0x4000, 0xC000, sig - 0x4000, 0x4000);
+    }
+    if (n >= 128 && !memcmp(data, "PLUS3DOS\x1a", 9))
+    {
+	unsigned at = data[18] | data[19] << 8;
+	size_t flen = data[16] | data[17] << 8;
+
+	if (data[15] != 3 || flen > n - 128)
+	    return 0;
+	img_put(img, at, data + 128, flen);
+	sig = zx_find_signature(img);
+	return sig && sig >= at && zx_db_fits(img + at, flen, sig - at, at);
+    }
+    if (size > n)
+	return 0;
+    if (zx_mf3_unpack(img, data, size))
+	return 1;
+    /* A file with no header, which the game's own loader reads to where it
+     * belongs: April 7th's APRILC. It is placed as a headerless tape block
+     * is. */
+    memset(img, 0, 0x10000);
+    return zx_place_code(img, data, size);
+}
+
 /* --- A TR-DOS disk read by its BASIC boot -------------------------------- *
  * Crystal Dream's CDINEUSU.TRD has one file, a BASIC "boot" whose REM
  * code reads the rest of the file with the TR-DOS ROM, a run of sectors to
@@ -1119,4 +1516,114 @@ int trd_boot_image(const uchar *raw, size_t len, uchar *img)
 	    return 1;
     }
     return 0;
+}
+
+ushort zx_trd_image(const uchar *raw, size_t len, uchar *img)
+{
+    ushort sig;
+    int n;
+
+    if (len < 9 * TRD_SECTOR || raw[8 * TRD_SECTOR + 0xE7] != 0x10)
+	return 0;
+    for (n = 0; n < TRD_ENTRIES; n++)
+    {
+	const uchar *e = raw + n * 16;
+	size_t at, flen;
+
+	if (e[0] == 0)
+	    break;	/* the end of the catalogue */
+	if (e[0] == 1 || e[8] != 'C')
+	    continue;	/* deleted, or not code */
+	at = (size_t)(e[15] * 16 + e[14]) * TRD_SECTOR;
+	flen = e[11] | e[12] << 8;
+	if (at >= len)
+	    continue;
+	if (flen > len - at)
+	    flen = len - at;
+	img_put(img, e[9] | e[10] << 8, raw + at, flen);
+    }
+    sig = zx_find_signature(img);
+    if (!sig && trd_boot_image(raw, len, img))
+	sig = zx_find_signature(img);
+    if (!sig || !zx_db_fits(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00))
+	return 0;
+    return sig;
+}
+
+/* --- Whether a file holds a game ------------------------------------------ */
+
+/* A .dsk file: a Spectrum game is counted, a CPC one is not. */
+static int no_cpc(void *ctx, const uchar *img)
+{
+    (void)ctx;
+    (void)img;
+    return 0;
+}
+
+static int plus3_game(void *ctx, uchar *img, const uchar *data, size_t n,
+		      size_t size)
+{
+    if (!zx_plus3_file(img, data, n, size) || !zx_image_has_quill(img))
+	return 0;
+    ++*(int *)ctx;
+    return 1;
+}
+
+/* Whether the blocks of a .tap cover it exactly. */
+static int tap_blocks(const uchar *file, size_t len)
+{
+    size_t pos = 0;
+
+    while (pos + 2 <= len)
+    {
+	size_t n = file[pos] | file[pos + 1] << 8;
+
+	if (n < 2 || n > len - pos - 2)
+	    return 0;
+	pos += 2 + n;
+    }
+    return pos == len;
+}
+
+static int mgt_has_quill(const uchar *file, uchar *img)
+{
+    int n;
+
+    for (n = 0; n < MGT_ENTRIES; n++)
+	if ((zx_mgt_entry(file, n)[0] & 0x3F) == MGT_SNAP48
+	    && zx_mgt_file(file, n, img + 0x4000, MGT_RAM)
+	    && zx_image_has_quill(img))
+	    return 1;
+    return 0;
+}
+
+int zx_file_has_quill(const uchar *file, size_t len)
+{
+    uchar *img = calloc(0x10000, 1);
+    int found = 0;
+
+    if (!img)
+	return 0;
+    if (len >= 10 && !memcmp(file, "ZXTape!\x1a", 8))
+	found = zx_tape_image(file, len, 0, 1, img, &(struct zx_tape_game){0})
+	    > 0 && zx_image_has_quill(img);
+    else if (len >= 8 && (!memcmp(file, "MV - CPC", 8)
+			  || !memcmp(file, "EXTENDED", 8)))
+	cpc_dsk_find(file, len, no_cpc, plus3_game, &found);
+    else if (len == MGT_SIZE)
+	found = mgt_has_quill(file, img);
+    else if (len >= 9 * TRD_SECTOR && file[8 * TRD_SECTOR + 0xE7] == 0x10)
+	found = zx_trd_image(file, len, img) && zx_image_has_quill(img);
+    else if (tap_blocks(file, len))
+	found = zx_tape_image(file, len, 1, 1, img, &(struct zx_tape_game){0})
+	    > 0 && zx_image_has_quill(img);
+    else if (len >= ZX_SNA_SIZE && memcmp(file, "MV - SNA", 8)
+	     && memcmp(file, "VICE Snapshot File\x1a", 19))
+    {
+	/* A .sna: its header, then the RAM from 0x4000. */
+	memcpy(img + 0x4000, file + ZX_SNA_HEADER, 0xC000);
+	found = zx_image_has_quill(img);
+    }
+    free(img);
+    return found > 0;
 }
