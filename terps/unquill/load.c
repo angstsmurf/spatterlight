@@ -30,6 +30,12 @@
  * ZX_SCREEN_COLS) and the decode helpers come from decompressz80.h. */
 static uchar *zxloadscreen = NULL;
 
+/* The loading screen kept from the last file loaded, or NULL. */
+const uchar *loaded_screen(void)
+{
+    return zxloadscreen;
+}
+
 /* Say what was loaded, unless load_quiet is set. */
 static void say(const char *s)
 {

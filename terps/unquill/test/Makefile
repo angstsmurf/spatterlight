@@ -14,7 +14,14 @@
 #   make walk-update
 #                   run_walkthroughs.sh --update: pin the transcripts as
 #                   they come out now (read build/out/walk.diff first)
-#   make test       check, then walk
+#   make findcheck  build unquill_cli, then findcheck.sh: what the loaders
+#                   make of every game file under games/ and
+#                   games-nonquill/ (machine, memory hash, header, runner
+#                   traits, table dump hash, per part) against
+#                   findcheck.txt
+#   make findcheck-update
+#                   findcheck.sh --update: rewrite findcheck.txt
+#   make test       check, then walk, then findcheck
 #   make collect FROM=folder
 #                   copy the pinned games found under folder into games/
 #                   (those of manifest.tsv and of pictures.tsv)
@@ -111,13 +118,23 @@ walk-update:
 	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
 	JOBS=$(JOBS) ./run_walkthroughs.sh --update
 
+# What the loaders make of each game file (findcheck.txt).
+findcheck:
+	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
+	JOBS=$(JOBS) ./findcheck.sh
+
+findcheck-update:
+	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
+	JOBS=$(JOBS) ./findcheck.sh --update
+
 test:
 	@$(MAKE) --no-print-directory check
 	@$(MAKE) --no-print-directory walk
+	@$(MAKE) --no-print-directory findcheck
 
 clean:
 	rm -rf $(BUILD)
 
-.PHONY: unquill_cli check update warnings collect clean pictures pictures-update walk walk-update test
+.PHONY: unquill_cli check update warnings collect clean pictures pictures-update walk walk-update findcheck findcheck-update test
 
 -include $(OBJ:.o=.d)

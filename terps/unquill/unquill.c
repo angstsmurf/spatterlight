@@ -178,7 +178,10 @@ void script_toggle(void)
 /* The arguments: the game file, and -l to read a Spectrum database as a
  * later game's. */
 glkunix_argumentlist_t glkunix_arguments[] = {
+    { "-c", glkunix_arg_NoValue, "-c: A C64 game saves in its own runtime's format." },
+    { "-i", glkunix_arg_NoValue, "-i: Print what the loader found in each part, and stop." },
     { "-l", glkunix_arg_NoValue, "-l: Attempt to interpret as a 'later' type Quill file." },
+    { "-p", glkunix_arg_NumberValue, "-p: Start at this part of a tape or disk that holds several." },
     { "-t", glkunix_arg_NoValue, "-t: Print the game's tables and texts, and stop." },
     { "", glkunix_arg_ValueFollows, "filename: The game file to load." },
     { NULL, glkunix_arg_End, NULL }
@@ -188,13 +191,16 @@ glkunix_argumentlist_t glkunix_arguments[] = {
  * of a game starts from. */
 static char dbver_option = 0;
 
+static int report_wanted = 0;	/* -i was given */
+
 /* Say how to run UnQuill. The Glk library then ends without a window. */
 static int usage(const char *title)
 {
     fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx, .mgt,\n"
 		    ".trd and .t64 files, and from CPCEMU and VICE snapshots.\n");
-    fprintf(stderr, "Usage: %s [-c] [-l] [-t] [-p part] game\n", title);
+    fprintf(stderr, "Usage: %s [-c] [-i] [-l] [-t] [-p part] game\n", title);
     fprintf(stderr, "    -c  a C64 game saves in its own runtime's format\n");
+    fprintf(stderr, "    -i  print what the loader found in each part, and stop\n");
     fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
     fprintf(stderr, "    -t  print the game's tables and texts, and stop\n");
     fprintf(stderr, "    -p  start at this part of a tape or disk that holds several\n");
@@ -214,11 +220,12 @@ int glkunix_startup_code(glkunix_startup_t *data)
 
 
     c64_saves = getenv("UNQUILL_C64_SAVES") != NULL;
-    while ((c = getopt(data->argc, data->argv, "cltp:")) != -1)
+    while ((c = getopt(data->argc, data->argv, "ciltp:")) != -1)
     {
 	switch (c)
 	{
 	case 'c': c64_saves = 1; break;
+	case 'i': report_wanted = 1; break;
 	case 'l': dbver = dbver_option = 10; break;
 	case 't': dump_wanted = 1; break;
 	case 'p': tape_part = atoi(optarg); break;
@@ -788,9 +795,69 @@ void unquill_load(void)
     load_database();
 }
 
+/* FNV-1a of n bytes, continuing from h. */
+static unsigned long fnv1a_more(unsigned long h, const uchar *p, size_t n)
+{
+    while (n--)
+	h = ((h ^ *p++) * 16777619UL) & 0xFFFFFFFFUL;
+    return h;
+}
+
+/* For -i: one line about each part of the game file, as the loader and
+ * the database header leave it, for test/findcheck.sh to compare. The
+ * memory is hashed by address, from mem_base, so that the line doesn't
+ * depend on how zxmemory holds it. */
+static void report_parts(void)
+{
+    static const char *archs[] = { "zx", "cpc", "c64" };
+    int n, parts = tape_parts;
+    size_t len;
+    const uchar *scr;
+
+    for (n = 1; n <= parts; n++)
+    {
+	if (n > 1)
+	{
+	    load_quiet = 1;
+	    load_tape_part(n);
+	}
+	len = (size_t)mem_size;
+	if ((size_t)mem_base + len > sizeof zxmemory)
+	    len = sizeof zxmemory - mem_base;
+	scr = loaded_screen();
+	glk_printf("part %d/%d %s arch %s base %04x size %04x dbver %d\n",
+		   tape_part, tape_parts, parts_medium,
+		   arch >= 0 && arch < 3 ? archs[(int)arch] : "?",
+		   mem_base, mem_size, dbver);
+	glk_printf(" header udg %04x sys %04x vocab %04x dict %04x"
+		   " loc %04x obj %04x msg %04x conn %04x pos %04x map %04x"
+		   " proc %04x resp %04x\n",
+		   udgbase, sysbase, vocab, dict, loctab, objtab, msgtab,
+		   conntab, postab, objmap, proctab, resptab);
+	glk_printf(" counts obj %d loc %d msg %d sys %d carry %d"
+		   " early %d %d %d colours %02x\n",
+		   nobj, nloc, nmsg, nsys, maxcar, early_counts[0],
+		   early_counts[1], early_counts[2], screen_colours);
+	glk_printf(" runner pause %d nouns %d inkpen %d inks %d rampause %d"
+		   " wraps %d clock %d %d %d %d koi7 %d lower %d wedge %d\n",
+		   pause_functions, extra_nouns, cpc_ink_pen, cpc_runner_inks,
+		   cpc_ram_pause, runner_wraps, zx_clock, zx_clock_hour,
+		   zx_clock_day, zx_clock_frames, koi7, vocab_lower,
+		   wedge_loaded());
+	glk_printf(" memory %08lx screen %08lx\n",
+		   fnv1a_more(2166136261UL, zxmemory, len),
+		   scr ? fnv1a_more(2166136261UL, scr, 6912) : 0UL);
+    }
+}
+
 void glk_main(void)
 {
     unquill_load();
+    if (report_wanted)
+    {
+	report_parts();
+	glk_exit();
+    }
     if (dump_wanted)
     {
 	dump_tables();

@@ -14,6 +14,7 @@ void load_game_file(void);
  * the database is an early one, unless -l already said. */
 ushort find_database(void);
 
-void show_zx_loadscreen(void);	/* the loading screen a .z80 or .tzx had */
+void show_zx_loadscreen(void);
+const uchar *loaded_screen(void);	/* that screen, or NULL */	/* the loading screen a .z80 or .tzx had */
 
 #endif
