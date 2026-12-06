@@ -72,8 +72,39 @@ typedef struct
     int fed;				/* whether a line feed ended it */
 } screen_row;
 
-/* Whether a cell has a paper of its own. */
-int cell_coloured(uchar attr, uchar plain);
+/* Whether VoiceOver is running: then letters stay text, which it can read,
+ * even inside a picture. */
+int voiceover(void);
+
+/* --- layout.c: a screen's rows, and what each is -------------------------- */
+
+/* Lay raw (as cap.raw holds it) out as the screen's rows, into *rowsp (to
+ * be freed); returns how many. */
+int screen_layout(const char *raw, size_t len, uchar plain,
+		  screen_row **rowsp);
+
+int cell_coloured(uchar attr, uchar plain);	/* a paper of its own */
+int row_coloured(const screen_row *row, uchar plain);	/* a picture */
+int row_blank(const screen_row *row);		/* only spaces */
+int row_has_coloured_graphic(const screen_row *row, uchar plain);
+int row_prose(const screen_row *row, uchar plain);	/* running text */
+int row_text_len(const screen_row *row);	/* without trailing spaces */
+int row_hyphen(const screen_row *row, int n);	/* ends "word-" */
+int abbreviation(const screen_row *row, int n);	/* ends "f.d." */
+int row_word(const screen_row *row, int n, int from, int back, char *w);
+
+/* A page coloured edge to edge; the column of a drop cap, or -1; whether
+ * rows r, r + 1 hold one; a framed initial at row r, w by h. */
+int rows_page(const screen_row *rows, int nrows, uchar plain);
+int screen_dropcap(const screen_row *row, const screen_row *next);
+int rows_dropcap(const screen_row *rows, int nrows, int r);
+int screen_box(const screen_row *rows, int nrows, int r, int *w, int *h);
+
+/* The first of the rows of text that end the screen, or nrows. */
+int screen_prose_start(const screen_row *rows, int nrows, uchar plain);
+
+/* Whether cap.raw is laid out with spaces as a screen of its own. */
+int screen_laid_out(int loose);
 
 /* --- Characters ---------------------------------------------------------- */
 

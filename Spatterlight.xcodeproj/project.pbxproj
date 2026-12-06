@@ -702,6 +702,7 @@
 		AA11UQ000000000000000204 /* output.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000104 /* output.c */; };
 		AA11UQ00000000000000022E /* probe.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000022C /* probe.c */; };
 		AA11UQ00000000000000022F /* words.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ00000000000000022D /* words.c */; };
+		AA11UQ000000000000000231 /* layout.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000230 /* layout.c */; };
 		AA11UQ000000000000000205 /* input.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000105 /* input.c */; };
 		AA11UQ000000000000000210 /* globals.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000110 /* globals.c */; };
 		AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11US7A09F29EE60083E64E /* illustrator.c */; };
@@ -3328,6 +3329,7 @@
 		AA11UQ000000000000000104 /* output.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = output.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000022C /* probe.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = probe.c; sourceTree = "<group>"; };
 		AA11UQ00000000000000022D /* words.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = words.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000230 /* layout.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = layout.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000105 /* input.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = input.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000106 /* load.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = load.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000107 /* display.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = display.h; sourceTree = "<group>"; };
@@ -6172,6 +6174,7 @@
 				AA11UQ000000000000000104 /* output.c */,
 				AA11UQ00000000000000022C /* probe.c */,
 				AA11UQ00000000000000022D /* words.c */,
+				AA11UQ000000000000000230 /* layout.c */,
 				AA11UQ000000000000000105 /* input.c */,
 				AA11UQ000000000000000106 /* load.h */,
 				AA11UQ000000000000000107 /* display.h */,
@@ -9080,6 +9083,7 @@
 				AA11UQ000000000000000204 /* output.c in Sources */,
 				AA11UQ00000000000000022E /* probe.c in Sources */,
 				AA11UQ00000000000000022F /* words.c in Sources */,
+				AA11UQ000000000000000231 /* layout.c in Sources */,
 				AA11UQ000000000000000205 /* input.c in Sources */,
 				AA11UQ000000000000000210 /* globals.c in Sources */,
 				AA11US7B09F62D0D00FA7F19 /* illustrator.c in Sources */,

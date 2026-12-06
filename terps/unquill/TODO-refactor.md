@@ -507,7 +507,7 @@ narrower case, which that decision did not cover.
 
 ## 6. `screen.c` (1003 lines): layout rules and printing mixed
 
-- [ ] **Split the row classifier from the printer.** `cell_coloured`,
+- [x] **Split the row classifier from the printer.** `cell_coloured`,
       `cell_inked`, `cell_paper`, `row_coloured`, `row_blank`, `row_prose`,
       `rows_page`, `row_has_coloured_graphic`, `screen_dropcap`,
       `screen_box`, `rows_dropcap`, `screen_prose_start`, `screen_laid_out`
@@ -515,6 +515,12 @@ narrower case, which that decision did not cover.
       globals but `arch` and `cap.raw`. In a file of their own
       (`layout.c`) they could be tested directly on captured rows, which is
       where most of the screen bugs in TODO.md's history were.
+      *Done:* layout.c holds them, with `abbreviation`, `row_hyphen`,
+      `row_word`, `row_text_len` and the row open/close helpers, declared in
+      display.h. `screen_layout` takes the raw buffer, its length and the
+      plain colours as arguments, so only `screen_laid_out` reads `cap`.
+      `voiceover()` moved to display.h's declarations with them, which
+      ends its forward declaration. screen.c is 616 lines.
 - [ ] **`status_print_screen` (737–821)** decides, per row, between five
       outputs (prose head, framed initial, colour picture run, drop-cap row,
       plain row, prose tail) with `r`, `prose`, `head`, `printed`, `blanks`
