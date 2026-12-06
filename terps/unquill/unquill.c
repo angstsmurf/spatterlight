@@ -604,8 +604,7 @@ static unsigned long fnv1a_more(unsigned long h, const uchar *p, size_t n)
 
 /* For -i: one line about each part of the game file, as the loader and
  * the database header leave it, for test/findcheck.sh to compare. The
- * memory is hashed by address, from mem_base, so that the line doesn't
- * depend on how zxmemory holds it. */
+ * memory is hashed from mem_base up. */
 static void report_parts(void)
 {
     static const char *archs[] = { "zx", "cpc", "c64" };
@@ -645,7 +644,7 @@ static void report_parts(void)
 		   runner.clock_day, runner.clock_frames, koi7, vocab_lower,
 		   wedge_loaded());
 	glk_printf(" memory %08lx screen %08lx\n",
-		   fnv1a_more(2166136261UL, zxmemory, len),
+		   fnv1a_more(2166136261UL, zxmemory + mem_base, len),
 		   scr ? fnv1a_more(2166136261UL, scr, 6912) : 0UL);
     }
 }
@@ -686,7 +685,7 @@ uchar zmem(ushort addr)
 {
     if (addr < mem_base || (arch != ARCH_SPECTRUM && addr >= mem_base + mem_size))
 	die("Invalid address %4.4x requested. Probably not a Quill game.", addr);
-    return zxmemory[addr - mem_base];
+    return zxmemory[addr];
 }
 
 ushort zword(ushort addr)

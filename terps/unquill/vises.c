@@ -810,7 +810,7 @@ static void load_memory(void)
     memcpy(&vm[0x3D00], zx_rom_font, 0x300);
     for (a = 0x4000; a < 0x10000; a++)
 	if (a >= mem_base && a < mem_base + mem_size)
-	    vm[a] = zxmemory[a - mem_base];
+	    vm[a] = zxmemory[a];
 }
 
 /* Whether a picture record starts at `a` and the chain to it stays below
@@ -835,9 +835,8 @@ int vises_detect(void)
     if (arch != ARCH_SPECTRUM || mem_base > V_ENTRY
 	|| mem_base + mem_size < V_DISPATCH + (int)sizeof sig)
 	return 0;
-    return zxmemory[V_ENTRY - mem_base] == 0xF3
-	&& zxmemory[V_ENTRY + 1 - mem_base] == 0xD9
-	&& !memcmp(&zxmemory[V_DISPATCH - mem_base], sig, sizeof sig);
+    return zxmemory[V_ENTRY] == 0xF3 && zxmemory[V_ENTRY + 1] == 0xD9
+	&& !memcmp(&zxmemory[V_DISPATCH], sig, sizeof sig);
 }
 
 int vises_render(int pic, uchar *scr)

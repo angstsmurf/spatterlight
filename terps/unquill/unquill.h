@@ -201,11 +201,13 @@ void script_toggle(void);
 
 extern winid_t mainwin;
 
-/* The game's memory: the Spectrum's from 0x5C00 up, the CPC's from 0x1B00,
- * or the C64's whole 64K. zmem() reads it at mem_base + n. */
+/* The machine's 64K, each byte at its own address. Only what the loader
+ * took is valid: the Spectrum's from 0x5C00 up, the CPC's from 0x1B00, or
+ * the C64's whole 64K; the rest is zero. zmem() stops at anything else. */
 extern uchar zxmemory[0x10000];
 extern ushort mem_base;		/* the first address loaded */
 extern ushort mem_size;		/* how many bytes were loaded */
+#define MEM_END ((size_t)mem_base + mem_size)	/* and after the last */
 extern int tape_part, tape_parts, part_wanted;
 extern const char *parts_medium;
 extern char *inname;		/* the game file's name */

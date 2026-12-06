@@ -64,18 +64,17 @@ static ushort early_runner_sysbase(ushort zxptr)
     int plain = 0, flipped = 0;
 
     for (a = mem_base; a + 16 < zxptr && !sysbase; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, print, PAT_LEN(print)))
+	if (code_at(zxmemory, MEM_END, a, print, PAT_LEN(print)))
 	    sysbase = zword(a + 5);
     for (a = mem_base; a + 32 < zxptr && !sysbase; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, print, 3))
+	if (code_at(zxmemory, MEM_END, a, print, 3))
 	    for (at = a + 4; at < a + 20 && !sysbase; at++)
-		if (code_at(zxmemory, mem_size, at - mem_base, load,
-			    PAT_LEN(load)))
+		if (code_at(zxmemory, MEM_END, at, load, PAT_LEN(load)))
 		    sysbase = zword(at + 1);
     if (!sysbase)
 	return 0;
     for (a = mem_base; a + 16 < zxptr; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, flip, PAT_LEN(flip))
+	if (code_at(zxmemory, MEM_END, a, flip, PAT_LEN(flip))
 	    && zword(a + 1) == sysbase)
 	{
 	    len = zword(a + 4);
@@ -88,10 +87,7 @@ static ushort early_runner_sysbase(ushort zxptr)
 	    }
 	    if (plain > flipped)
 		for (i = 0; i < len; i++)
-		{
-		    at = (ushort)(sysbase + i - mem_base);
-		    zxmemory[at] ^= 0xFF;
-		}
+		    zxmemory[sysbase + i] ^= 0xFF;
 	    break;
 	}
     return sysbase;
@@ -121,7 +117,7 @@ static int countdown_runner_clock(ushort zxptr)
 
     for (a = mem_base; a + PAT_LEN(tick) < zxptr; a++)
     {
-	if (!code_at(zxmemory, mem_size, a - mem_base, tick, PAT_LEN(tick)))
+	if (!code_at(zxmemory, MEM_END, a, tick, PAT_LEN(tick)))
 	    continue;
 	runner.clock = ZX_CLOCK_COUNTDOWN;
 	runner.clock_frames = zmem(zword(a + 5));
@@ -149,10 +145,10 @@ static void early_runner_clock(ushort zxptr)
     if (countdown_runner_clock(zxptr))
 	return;
     for (a = mem_base; a + 16 < zxptr; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, tick, PAT_LEN(tick)))
+	if (code_at(zxmemory, MEM_END, a, tick, PAT_LEN(tick)))
 	    found = 1;
     for (a = mem_base; found && a + 21 < zxptr; a++)
-	if (code_at(zxmemory, mem_size, a - mem_base, start, PAT_LEN(start)))
+	if (code_at(zxmemory, MEM_END, a, start, PAT_LEN(start)))
 	{
 	    runner.clock = ZX_CLOCK_BAJKE;
 	    runner.clock_hour = zmem(a + 2);
@@ -189,7 +185,7 @@ static const ushort strumpf_sys_site[EARLY_SYSMESS] = {
 static int runner_has(ushort addr, const short *code, size_t len)
 {
     return addr >= mem_base
-	&& code_at(zxmemory, mem_size, addr - mem_base, code, len);
+	&& code_at(zxmemory, MEM_END, addr, code, len);
 }
 
 /* Whether the runner packs its text, and where it loads the system

@@ -6,8 +6,6 @@
 
 winid_t mainwin = 0;
 
-/* Full 64K, so that the C64 path (mem_base 0) can hold a whole RAM image:
- * larger C64 games such as Blizzard Pass use memory up past 0xC000. */
 uchar zxmemory[0x10000];
 ushort mem_base;
 ushort mem_size;

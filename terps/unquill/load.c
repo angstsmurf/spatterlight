@@ -96,7 +96,8 @@ static void load_z80(void)
 	die("'%s' is not a usable Spectrum .z80 snapshot.", inname);
     }
 
-    memcpy(zxmemory, uncompressed + (mem_base - 0x4000), mem_size);
+    memset(zxmemory, 0, sizeof(zxmemory));
+    memcpy(zxmemory + mem_base, uncompressed + (mem_base - 0x4000), mem_size);
 
     /* Keep the SCREEN$ (display file at 0x4000, i.e. the first 6912 bytes of
      * the decompressed image) so it can be shown as a loading-screen title. */
@@ -258,8 +259,8 @@ static void parts_begin(struct parts *p)
     p->found = 0;
 }
 
-/* Count the game now in zxmemory, whose database header is at `header` in
- * it, as a part if it has not been seen before. Returns 1 if it is the one
+/* Count the game now in zxmemory, whose database header is at `header`,
+ * as a part if it has not been seen before. Returns 1 if it is the one
  * to play, as far as is known: the first, until the wanted one turns up. */
 static int parts_add(struct parts *p, size_t header)
 {
@@ -441,14 +442,13 @@ static int zx_signature(const uchar *p)
 	   && p[9] <= 1 && p[11] <= 1;	/* INVERSE, OVER: 0 or 1 */
 }
 
-/* The address of the Quill signature in Spectrum memory from 0x5C00 up, or
- * 0. `mem` holds the memory from address `base`: 0 for a whole 64K image,
- * mem_base for zxmemory. */
-static ushort find_signature(const uchar *mem, ushort base)
+/* The address of the Quill signature in the Spectrum memory `mem`, a whole
+ * 64K image, from 0x5C00 up, or 0. */
+static ushort find_signature(const uchar *mem)
 {
     ushort n, at;
     for (n = 0x5C00; n < 0xFFF5; n++)
-	if (zx_signature(mem + (n - base)))
+	if (zx_signature(mem + n))
 	    return n;
     /* None: the early runner prints the colours with LD BC,12; LD DE,sig;
      * CALL. Bajke's Slovenian release has longer system messages than its
@@ -456,7 +456,7 @@ static ushort find_signature(const uchar *mem, ushort base)
      * byte; the runner still points there (0x6775), and so does this. */
     for (n = 0x5C00; n < 0x7000; n++)
     {
-	const uchar *p = mem + (n - base);
+	const uchar *p = mem + n;
 
 	if (p[0] != 0x01 || p[1] != 0x0C || p[2] != 0x00 || p[3] != 0x11 || p[6] != 0xCD)
 	    continue;
@@ -523,7 +523,7 @@ static int tzx_rebuild_custom(uchar *img, uchar *codebuf, size_t codelen)
 	if (codelen != 0xC000)
 	    return 0;
 	memcpy(img + 0x4000, codebuf, codelen);
-	return find_signature(img, 0) != 0;
+	return find_signature(img) != 0;
     }
 
     /* Of the self-consistent placements, from the highest base that keeps
@@ -872,7 +872,7 @@ static void zx_lumpsoft(uchar *img)
 
 	for (i = 0; i < len; i++)
 	    img[from + i] = copy[i] ^ key;
-	sig = find_signature(img, 0);
+	sig = find_signature(img);
 	for (late = 0; sig && late < 2; late++)
 	    if (zx_quill_consistent(img, 0x10000, sig, 0, late)
 		&& (n = zx_text_starts(img, 0x10000, sig, 0, late)) > best)
@@ -1166,7 +1166,7 @@ static void load_zx_tape(int tap)
 		 * Code from a later program that covers the database another
 		 * program loaded clears what that program loaded, so the
 		 * shorter version is not left with the longer one's tail. */
-		sigoff = find_signature(img, 0);
+		sigoff = find_signature(img);
 		if (sigoff && sigoff >= pending_addr && sigoff < pending_addr + n
 		    && owner[sigoff] && owner[sigoff] != curpart)
 		{
@@ -1254,7 +1254,7 @@ static void load_zx_tape(int tap)
     /* Only the game's own loader sets its font: Zepherus's part 2 loader
      * points CHARS at a font part 1 never sees. */
     {
-	ushort at = find_signature(img, 0);
+	ushort at = find_signature(img);
 	if (at && owner[at])
 	    charsby = owner[at];
     }
@@ -1269,9 +1269,9 @@ static void load_zx_tape(int tap)
 	    memset(img, 0, 0x10000);
     }
     /* A later part in headerless blocks: its own come first. */
-    if (!find_signature(img, 0) && partcode)
+    if (!find_signature(img) && partcode)
 	tzx_rebuild_custom(img, codebuf + partcode, codelen - partcode);
-    if (!find_signature(img, 0) && !tzx_rebuild_custom(img, codebuf, codelen))
+    if (!find_signature(img) && !tzx_rebuild_custom(img, codebuf, codelen))
     {
 	/* A tape may hold several parts, each a program and its headerless
 	 * blocks (Murder Off Miami's side 1): the first part that holds a
@@ -1303,7 +1303,7 @@ tzx_found:
     mem_base = 0x5C00;
     mem_size = 0xA400;
     memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory, img + mem_base, mem_size);
+    memcpy(zxmemory + mem_base, img + mem_base, mem_size);
 
     free(img);
     free(codebuf);
@@ -1324,7 +1324,7 @@ static int probe_byte(long addr)
 {
     if (addr < mem_base || addr >= (long)mem_base + mem_size)
 	return -1;
-    return zxmemory[addr - mem_base];
+    return zxmemory[addr];
 }
 
 static long probe_word(long addr)
@@ -1485,8 +1485,9 @@ static void load_snapshot(void)
 	dbver    = 5;	/* the C64 engine is between the two Spectrum ones */
 	say("C64 snapshot signature found.\n");
     }
+    memset(zxmemory, 0, sizeof(zxmemory));
     if (fseek(infile, seekpos, SEEK_SET)
-	|| fread(zxmemory, mem_size, 1, infile) != 1)
+	|| fread(zxmemory + mem_base, mem_size, 1, infile) != 1)
 	die("Cannot read '%s'.", inname);
     if (arch == ARCH_CPC)	/* the runner, from 0 at 0x100 */
     {
@@ -1512,7 +1513,7 @@ static void cpc_take(const uchar *img)
     mem_size = 0xA500;
     dbver    = 10;	/* the CPC engine is the later Spectrum one */
     memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory, img + mem_base, mem_size);
+    memcpy(zxmemory + mem_base, img + mem_base, mem_size);
     runner_cpc(img, CPC_DB);
 }
 
@@ -1523,14 +1524,14 @@ static void zx_take(const uchar *img)
     mem_base = 0x5C00;
     mem_size = 0xA400;
     memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory, img + mem_base, mem_size);
+    memcpy(zxmemory + mem_base, img + mem_base, mem_size);
 }
 
 /* The CPC game found on a tape or a disk, as a part. */
 static int cpc_found(void *ctx, const uchar *img)
 {
     cpc_take(img);
-    parts_add(ctx, CPC_DB - (size_t)mem_base);
+    parts_add(ctx, CPC_DB);
     return 0;
 }
 
@@ -1584,7 +1585,7 @@ static int mf3_take(uchar *img, const uchar *data, size_t len)
 	    img[at++] = data[i++];
     if (runs < MF3_MIN_RUNS)
 	return 0;
-    sig = find_signature(img, 0);
+    sig = find_signature(img);
     if (sig < MF3_BASE
 	|| (!zx_quill_consistent(img + MF3_BASE, at - MF3_BASE,
 				 sig - MF3_BASE, MF3_BASE, 1)
@@ -1606,7 +1607,7 @@ static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
     if (!data)
     {
 	/* Zenobi's 128K build, its database in the 48K from 0x4000. */
-	ushort sig = find_signature(img, 0);
+	ushort sig = find_signature(img);
 
 	if (sig < 0x4000
 	    || (!zx_quill_consistent(img + 0x4000, 0xC000, sig - 0x4000,
@@ -1625,7 +1626,7 @@ static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 	if (data[15] != 3 || flen > n - 128)
 	    return 0;
 	img_put(img, at, data + 128, flen);
-	sig = find_signature(img, 0);
+	sig = find_signature(img);
 	if (!sig || sig < at
 	    || (!zx_quill_consistent(img + at, flen, sig - at, at, 1)
 		&& !zx_quill_consistent(img + at, flen, sig - at, at, 0)))
@@ -1642,7 +1643,7 @@ static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 	zx_take(img);
     else
 	return 0;
-    parts_add(ctx, find_signature(img, 0) + 13u - mem_base);
+    parts_add(ctx, find_signature(img) + 13u);
     return 1;
 }
 
@@ -1737,7 +1738,7 @@ static void load_mgt(void)
 	int type = raw[(size_t)(n / 20) * 2 * 5120 + (n % 20) * 256] & 0x3F;
 
 	if (type == MGT_SNAP48 && mgt_file(raw, n, snap + 0x4000, MGT_RAM)
-	    && find_signature(snap, 0))
+	    && find_signature(snap))
 	{
 	    if (++found == 1 || found == wanted)
 		memcpy(img, snap, 0x10000);
@@ -1819,9 +1820,9 @@ static void load_trd(void)
 	    len = end - at;
 	img_put(img, e[9] | e[10] << 8, raw + at, len);
     }
-    sig = find_signature(img, 0);
+    sig = find_signature(img);
     if (!sig && trd_boot_image(raw, end, img))
-	sig = find_signature(img, 0);
+	sig = find_signature(img);
     free(raw);
     if (!sig || (!zx_quill_consistent(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00, 1)
 		 && !zx_quill_consistent(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00, 0)))
@@ -1874,7 +1875,7 @@ ushort find_database(void)
     case ARCH_C64:
 	return 0x804;	/* load_t64() moves it there; a VICE snapshot has it there */
     default:
-	sig = find_signature(zxmemory, mem_base);
+	sig = find_signature(zxmemory);
 	if (!sig)
 	    die("%s does not seem to be a valid Quill .SNA file. "
 		"If you know it is, you have found a bug.", inname);

@@ -117,13 +117,13 @@ static unsigned long fnv1a(ushort from, ushort to)
     ushort a;
 
     for (a = from; a < to; a++)
-	hash = ((hash ^ zxmemory[a - mem_base]) * 0x01000193UL) & 0xFFFFFFFFUL;
+	hash = ((hash ^ zxmemory[a]) * 0x01000193UL) & 0xFFFFFFFFUL;
     return hash;
 }
 
 static void poke(ushort addr, uchar value)
 {
-    zxmemory[addr - mem_base] = value;
+    zxmemory[addr] = value;
 }
 
 /* A new response table, the old one with the entries added. */
