@@ -171,22 +171,30 @@ int save_part_over(void)
     return over;
 }
 
+/* A save file's check byte, its last: the XOR of the bytes from the
+ * identity byte on. */
+static uchar save_sum(const uchar *buf)
+{
+    uchar xor = 0;
+    int n;
+
+    for (n = 2; n < SAVE_FILE_LEN - 1; n++)
+	xor ^= buf[n];
+    return xor;
+}
+
 int savegame(void)
 {
     uchar buf[SAVE_FILE_LEN];
-    uchar xor = 0;
     frefid_t fref;
     strid_t str;
-    int n;
 
     opch32('\n');
     buf[0] = 2;
     buf[1] = 1;
     buf[2] = fileid;
     pack_state(buf + 3);
-    for (n = 2; n < SAVE_FILE_LEN - 1; n++)
-	xor ^= buf[n];
-    buf[SAVE_FILE_LEN - 1] = xor;
+    buf[SAVE_FILE_LEN - 1] = save_sum(buf);
 
     /* The game's own SAVE: from the process table, or from the response
      * table for a way out (The Boggit's part 3, going west from the forest
@@ -238,13 +246,15 @@ int savegame(void)
 /* Whether a save file's bytes are one this game can load. */
 static int save_file_fits(const uchar *buf)
 {
-    uchar xor = 0;
-    int n;
+    return save_sum(buf) == buf[SAVE_FILE_LEN - 1] && buf[0] == 2
+	   && buf[1] == 1 && buf[2] == fileid;
+}
 
-    for (n = 2; n < SAVE_FILE_LEN - 1; n++)
-	xor ^= buf[n];
-    return xor == buf[SAVE_FILE_LEN - 1] && buf[0] == 2 && buf[1] == 1
-	   && buf[2] == fileid;
+/* The runner's answer to a file it cannot load. */
+static void not_suitable(void)
+{
+    glk_put_string("That is not a suitable save file\nPress RETURN...");
+    getch();
 }
 
 /* Load the position an earlier part of the game kept (see parts.c). */
@@ -297,7 +307,7 @@ void loadgame(void)
     {
 	glk_put_string("No saved position was loaded, and the game cannot "
 		       "go on without one.\n");
-	glk_exit();
+	quit_game();
     }
     fref = glk_fileref_create_by_prompt(fileusage_SavedGame | fileusage_BinaryMode,
 					filemode_Read, 0);
@@ -325,8 +335,7 @@ void loadgame(void)
 	    c64_save_unpack(buf);
 	    return;
 	}
-	glk_put_string("That is not a suitable save file\nPress RETURN...");
-	getch();
+	not_suitable();
 	return;
     }
     origin = got == SAVE_FILE_LEN ? save_origin_read(str, from, sizeof from)
@@ -339,8 +348,7 @@ void loadgame(void)
     }
     if (!save_file_fits(buf))
     {
-	glk_put_string("That is not a suitable save file\nPress RETURN...");
-	getch();
+	not_suitable();
 	return;
     }
     unpack_state(buf + 3);

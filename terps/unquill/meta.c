@@ -195,11 +195,11 @@ int handle_meta(const char *line, uchar *desc)
  * The game's *F / *O diagnostics work here too. */
 int end_game_prompt(void)
 {
-    char line[255];
+    char line[LINE_LEN];
 
     while (1)
     {
-	read_line(line, 254);
+	read_line(line, sizeof line - 1);
 
 	if (meta_command(line, 1) == META_UNDO)
 	{

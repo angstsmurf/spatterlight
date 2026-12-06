@@ -642,15 +642,21 @@ narrower case, which that decision did not cover.
       *Done:* PAUSE 12 sets `estop`, after which `run_game` calls
       `initgame`, so condact.c's three lines went. The loop is `NFLAGS -
       1`: flag 36 was never cleared, and still isn't.
-- [ ] **`doproc` returns 0/1/2/3** and `runact` returns the same numbers in
+- [x] **`doproc` returns 0/1/2/3** and `runact` returns the same numbers in
       `cdone`. An enum (`ACT_CONTINUE`, `ACT_DONE`, `ACT_DESC`, `ACT_END`)
       shared by both.
-- [ ] `savegame` and `save_file_fits` each have the XOR checksum loop;
+      *Done:* `enum run_result` in unquill.h (`RUN_ON`, `RUN_DONE`,
+      `RUN_DESC`, `RUN_END`; `ACT_` was taken by the action opcodes), also
+      returned by `do_get`/`do_drop`/`do_wear`/`do_remove`.
+- [x] `savegame` and `save_file_fits` each have the XOR checksum loop;
       `loadgame` has the "That is not a suitable save file / Press RETURN"
       block twice; `loadgame` keeps a function-static `cancelled_at` and
       calls `glk_exit()` itself. `glk_exit()` is called from four places
       (condact.c 431, playgame.c 575, unquill.c 126, 784, 797): one
       `quit_game()` so a later "close the transcript first" has one home.
+      *Done:* `save_sum` and `not_suitable` in savefile.c; `quit_game` in
+      unquill.c, which `die` uses too, and nothing else calls `glk_exit`.
+      `cancelled_at` stays a function static: only `loadgame` reads it.
 - [ ] Part-handoff state is in two files: `kept_at`, `end_at_prompt`,
       `player_loaded`, `in_process_table` (playgame.c) and `position_kept`,
       `loaded_at`, `skipped`, `retried`, `returned` (parts.c). The rule
@@ -663,9 +669,12 @@ narrower case, which that decision did not cover.
       (`describe`, `list_objects`, `inventory`) would be the way; for one
       game the ifs are fine. Noted so the second one is not added the same
       way.
-- [ ] Line buffers are `char line[255]` with a literal 254 cap; `*F`/`*O`
+- [x] Line buffers are `char line[255]` with a literal 254 cap; `*F`/`*O`
       use `NFLAGS - 1` inline. Old "v0.7.5"/"v0.4.1" change notes in
       comments can go; git has them.
+      *Done:* `LINE_LEN` in play.h, read with `sizeof line - 1`; the
+      version notes went. `*F` keeps `NFLAGS - 1`: flag 36 is not shown,
+      as before.
 
 ## 8. `unquill.c` (840 lines) and `parts.c` (711): multi-part games
 

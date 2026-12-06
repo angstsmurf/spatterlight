@@ -38,6 +38,7 @@ typedef unsigned short ushort;   /* -- ditto -- */
 
 __attribute__((noreturn, format(printf, 1, 2)))
 void die(const char *fmt, ...);	/* a fatal error */
+__attribute__((noreturn)) void quit_game(void);	/* every way out */
 __attribute__((format(printf, 1, 2)))
 void glk_printf(const char *fmt, ...);
 /* A diagnostic, on stderr: what the loader made of a file. */
@@ -182,7 +183,16 @@ void message(uchar);		/* MESSAGE: one with a picture as the screen */
 uchar condtrue(ushort);
 ushort cond_end(ushort);	/* past the 0xFF ending the conditions */
 uchar autobj(uchar);
-uchar runact(ushort,uchar);
+/* What running an entry's actions (runact) or a whole table (doproc) says
+ * the play loop does next. */
+enum run_result {
+    RUN_ON,			/* runact: go on to the next entry; doproc:
+				 * no entry ran, the table fell off its end */
+    RUN_DONE,			/* DONE, or what ends a turn the same way */
+    RUN_DESC,			/* describe the location (DESC, LOAD, ...) */
+    RUN_END			/* the game is over (END) */
+};
+enum run_result runact(ushort, uchar);
 int act_operands(uchar);	/* -1: no action, as dbver numbers them */
 const char *act_name(uchar);	/* its name, or NULL */
 void dump_tables(void);		/* dump.c: -t prints the game's tables */

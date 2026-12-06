@@ -125,6 +125,13 @@ __attribute__((noreturn)) void die(const char *fmt, ...)
     va_end(ap);
     glk_put_string("\n\n*** Fatal Error ***\n\n");
     glk_put_string(buf);
+    quit_game();
+}
+
+/* Leave the interpreter. Every way out comes here, so that anything to be
+ * done first (closing a transcript, say) has one place to go. */
+__attribute__((noreturn)) void quit_game(void)
+{
     glk_exit();
 }
 
@@ -599,7 +606,7 @@ void open_main_window(void)
     {
 	/* die() would print to no window. */
 	fprintf(stderr, "UnQuill could not open its window.\n");
-	glk_exit();
+	quit_game();
     }
     glk_set_window(mainwin);
 }
@@ -672,12 +679,12 @@ void glk_main(void)
     if (report_wanted)
     {
 	report_parts();
-	glk_exit();
+	quit_game();
     }
     if (dump_wanted)
     {
 	dump_tables();
-	glk_exit();
+	quit_game();
     }
     show_zx_loadscreen();	/* a .z80's or .tzx's, if it had one */
     glk_put_string("\n");

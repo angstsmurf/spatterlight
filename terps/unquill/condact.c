@@ -126,12 +126,12 @@ static void sysmess_id(int id)
 
 /* GET, DROP, WEAR and REMOVE, and their AUTOx forms. NO_OBJECT is what
  * autobj() gives when the noun is no object. Each returns what runact()
- * should: 0 if it worked and the entry goes on, 1 (DONE) if not. */
+ * should: RUN_ON if it worked and the entry goes on, RUN_DONE if not. */
 #define NO_OBJECT 0xFF
 
-static uchar do_get(uchar obj)
+static enum run_result do_get(uchar obj)
 {
-    uchar done = 1;
+    enum run_result done = RUN_DONE;
 
     if (obj == NO_OBJECT)			sysmess(8);
     else if (objpos[obj] == LOC_CARRIED)	sysmess_id(SM_ALREADY_HAVE);
@@ -142,7 +142,7 @@ static uchar do_get(uchar obj)
     {
 	objpos[obj] = LOC_CARRIED;
 	NUMCAR++;
-	done = 0;
+	done = RUN_ON;
     }
     opch32('\n');
     return done;
@@ -153,9 +153,9 @@ static uchar do_get(uchar obj)
  * the Spectrum runner (Alter Earth, 0x666D) and the C64 runner (Ship of
  * Doom, $963B) both do. Taking one off from the count let it wrap below
  * zero, and Alter Earth then found the player too heavy to fly. */
-static uchar do_drop(uchar obj)
+static enum run_result do_drop(uchar obj)
 {
-    uchar done = 1;
+    enum run_result done = RUN_DONE;
 
     if (obj == NO_OBJECT)			sysmess(8);
     else if (!is_carried_or_worn(obj))	sysmess_id(SM_DONT_HAVE);
@@ -165,7 +165,7 @@ static uchar do_drop(uchar obj)
     {
 	if (objpos[obj] == LOC_CARRIED) NUMCAR--;
 	objpos[obj] = CURLOC;
-	done = 0;
+	done = RUN_ON;
     }
     opch32('\n');
     return done;
@@ -174,9 +174,9 @@ static uchar do_drop(uchar obj)
 /* WEAR and REMOVE in a database always name an object, but AUTOW and
  * AUTOR may not find one: that is answered as AUTOG and AUTOD answer it.
  * (It used to read objpos[255], past the end.) */
-static uchar do_wear(uchar obj)
+static enum run_result do_wear(uchar obj)
 {
-    uchar done = 1;
+    enum run_result done = RUN_DONE;
 
     if (obj == NO_OBJECT)			sysmess(8);
     else if (objpos[obj] != LOC_CARRIED)	sysmess_id(SM_DONT_HAVE);
@@ -184,15 +184,15 @@ static uchar do_wear(uchar obj)
     {
 	objpos[obj] = LOC_WORN;
 	NUMCAR--;
-	done = 0;
+	done = RUN_ON;
     }
     opch32('\n');
     return done;
 }
 
-static uchar do_remove(uchar obj)
+static enum run_result do_remove(uchar obj)
 {
-    uchar done = 1;
+    enum run_result done = RUN_DONE;
 
     if (obj == NO_OBJECT)			sysmess(8);
     else if (objpos[obj] != LOC_WORN)	sysmess_id(SM_NOT_WORN);
@@ -201,19 +201,20 @@ static uchar do_remove(uchar obj)
     {
 	objpos[obj] = LOC_CARRIED;
 	NUMCAR++;
-	done = 0;
+	done = RUN_ON;
     }
     opch32('\n');
     return done;
 }
 
 /* Conditions have been met; execute the actions */
-uchar runact(ushort ccond,uchar noun)
+enum run_result runact(ushort ccond,uchar noun)
 {
-    uchar cdone=0, cobj, nout,n;
+    enum run_result cdone = RUN_ON;
+    uchar cobj, nout,n;
     int act;
 
-    while (zmem(ccond) != 0xFF && !cdone)
+    while (zmem(ccond) != 0xFF && cdone == RUN_ON)
     {
 	act = act_opcode(zmem(ccond));
 	switch(act)
@@ -221,7 +222,7 @@ uchar runact(ushort ccond,uchar noun)
 	case ACT_INVEN:
 	    if (wedge_inventory())	/* Time Thief's, in a list */
 	    {
-		cdone=1;
+		cdone = RUN_DONE;
 		break;
 	    }
 	    nout=0;
@@ -249,24 +250,24 @@ uchar runact(ushort ccond,uchar noun)
 	    /* The original runners leave INVEN through the exit of DONE
 	     * (Spectrum 0x6600 later and 0x6571 early, CPC 0x1260, C64
 	     * 0x93E3), so what follows it in the entry is not run */
-	    cdone=1;
+	    cdone = RUN_DONE;
 	    break;
 	case ACT_DESC:
 	    if (!wedge_note())	/* Time Thief's: a text, and go on */
-		cdone=2;
+		cdone = RUN_DESC;
 	    break;
 	case ACT_QUIT:
 	    sysmess(12);
-	    if (yesno()=='N') cdone=1;
+	    if (yesno()=='N') cdone = RUN_DONE;
 	    break;
 	case ACT_END:
-	    cdone=3;
+	    cdone = RUN_END;
 	    break;
 	case ACT_DONE:
-	    cdone=1;
+	    cdone = RUN_DONE;
 	    break;
 	case ACT_OK:
-	    cdone=1;
+	    cdone = RUN_DONE;
 	    sysmess(15);
 	    opch32('\n');
 	    break;
@@ -277,13 +278,13 @@ uchar runact(ushort ccond,uchar noun)
 	    opch32('\n');
 	    break;
 	case ACT_SAVE:
-	    cdone = savegame() ? 3 : 2;
+	    cdone = savegame() ? RUN_END : RUN_DESC;
 	    clock_after_tape(1500);
 	    break;
 	case ACT_LOAD:
 	    loadgame();
 	    clock_after_tape(170);
-	    cdone=2;
+	    cdone = RUN_DESC;
 	    break;
 	case ACT_TURNS:
 	    if (runner.clock == ZX_CLOCK_BAJKE)
@@ -340,11 +341,11 @@ uchar runact(ushort ccond,uchar noun)
 	    cdone = do_drop(autobj(noun));
 	    break;
 	case ACT_AUTOW:
-	    if (noun < 200) { sysmess(8); cdone = 1; break; } /* v0.5 */
+	    if (noun < 200) { sysmess(8); cdone = RUN_DONE; break; }
 	    cdone = do_wear(autobj(noun));
 	    break;
 	case ACT_AUTOR:
-	    if (noun < 200) { sysmess(8); cdone = 1; break; } /* v0.5 */
+	    if (noun < 200) { sysmess(8); cdone = RUN_DONE; break; }
 	    cdone = do_remove(autobj(noun));
 	    break;
 	case ACT_PAUSE: /* and extra functions */
@@ -364,7 +365,7 @@ uchar runact(ushort ccond,uchar noun)
 		else
 		    unpack_state(ramsave);
 		if (!wedge_note())
-		    cdone=2;
+		    cdone = RUN_DESC;
 		break;
 	    }
 	    if (runner.pause_functions == 1 && dbver > 0 && flags[28] < 0x17)
@@ -401,13 +402,13 @@ uchar runact(ushort ccond,uchar noun)
 		    maxcar1=n;
 		    break;
 		case 12: /* Restart the game: initgame() starts it */
-		    cdone=3;	/* End game */
+		    cdone = RUN_END;
 		    estop=1;	/* Emergency stop */
 		    break;
 		case 13: /* Reboot the Spectrum */
 		    screen_flush();
 		    glk_put_string("\n\nGame terminated.\n");
-		    glk_exit();
+		    quit_game();
 		case 14:  /* Increase number of portable objects */
 		    if ((255-n) >= maxcar1) maxcar1+=n;
 		    else maxcar1=255;
@@ -465,7 +466,7 @@ uchar runact(ushort ccond,uchar noun)
 	    ++ccond;
 	    break;
 	case ACT_BORDER: 	/* Ignore. */
-	    ++ccond;	/* (v0.5 Skip parameter byte!) */
+	    ++ccond;	/* its colour */
 	    break;
 	case ACT_GOTO:
 	    CURLOC=zmem(++ccond);

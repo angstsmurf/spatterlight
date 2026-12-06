@@ -14,6 +14,7 @@ int undo_fatal_move(void);	/* the same, at the end-of-game prompt */
 void undo_reset(void);		/* a new game has no history */
 
 /* meta.c */
+#define LINE_LEN 255		/* a typed line, with its terminator */
 void read_line(char *buf, int cap);	/* answering *F and *O itself */
 enum { LINE_PARSE, LINE_AGAIN, LINE_LEAVE };	/* what handle_meta() says
 						 * the play loop does next */

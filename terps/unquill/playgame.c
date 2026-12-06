@@ -26,7 +26,7 @@
 #include "play.h"
 #include "savefile.h"
 
-static uchar doproc(ushort table, int all, uchar verb, uchar noun);
+static enum run_result doproc(ushort table, int all, uchar verb, uchar noun);
 static uchar matchword(char **wordbeg);
 
 void initgame(void)
@@ -160,8 +160,9 @@ static int try_move(uchar verb)
 
 void playgame(void)
 {
-    uchar desc = 1, verb, noun, r;
-    char line[255], *p;
+    uchar desc = 1, verb, noun;
+    enum run_result r;
+    char line[LINE_LEN], *p;
 
 	/* The undo stack is *not* cleared here. playgame() is re-entered to
 	 * resume the same game after an undo-after-death (see end_game_prompt),
@@ -180,12 +181,12 @@ void playgame(void)
 	in_process_table = 1;
 	r = doproc(proctab, 1, 0xFF, 0xFF);	/* The Process Table */
 	in_process_table = 0;
-	if (r == 2)		/* DESC */
+	if (r == RUN_DESC)
 	{
 	    desc = 1;
 	    continue;
 	}
-	if (r == 3)		/* END */
+	if (r == RUN_END)
 	    return;
 	if (save_part_over())	/* the response table kept the position */
 	    return;
@@ -197,7 +198,7 @@ void playgame(void)
 		 * can roll this move back. */
 	save_undo();
 
-	read_command(line, 254);
+	read_command(line, sizeof line - 1);
 	switch (handle_meta(line, &desc))
 	{
 	case LINE_AGAIN:
@@ -226,18 +227,18 @@ void playgame(void)
 	    flags[26] = matchword(&p);
 	}
 
-		/* v0.7.5: the response table runs after the attempt to move. */
+		/* The response table runs after the attempt to move. */
 	if (try_move(verb))
 	{
 	    desc = 1;
 	    continue;
 	}
 	r = doproc(resptab, 0, verb, noun);	/* The Response Table */
-	if (r == 2)		/* DESC */
+	if (r == RUN_DESC)
 	    desc = 1;
-	else if (r == 3)	/* END */
+	else if (r == RUN_END)
 	    return;
-	else if (r == 0)	/* "I can't do that/go that way" */
+	else if (r == RUN_ON)	/* "I can't do that/go that way" */
 	{
 	    sysmess(verb < 20 ? 7 : 8);
 	    opch32('\n');
@@ -277,7 +278,7 @@ static uchar matchword(char **wordbeg)
 
     for (;;)
     {
-	/* (v0.4.1) The letters in the case of the vocabulary: Diamond's is in
+	/* The letters in the case of the vocabulary: Diamond's is in
 	 * lower case, the KOI-7 letters for Cyrillic. */
 	for (i = 0; i < 4; i++)
 	    word[i] = ends_word(*p) ? ' '
@@ -341,17 +342,15 @@ static uchar word_match(uchar typed, uchar entry)
 
 
 /* Run a table: every entry if `all` (the process table), else those whose
- * words match. */
-static uchar doproc(ushort table, int all, uchar verb, uchar noun)
+ * words match, until one's actions say to stop. RUN_ON if no entry's
+ * conditions held, and RUN_DONE if some did and none stopped. */
+static enum run_result doproc(ushort table, int all, uchar verb, uchar noun)
 {
     ushort ccond;
-    uchar done = 0; /* Done returns: 0 for fell off end of table
-                                        1 for DONE
-                                        2 for DESC
-                                        3 for END (end game) */
+    enum run_result done = RUN_ON;
     uchar t, tverb, tnoun, td1 = 0;
 
-    while ((zmem(table)) && !done)
+    while ((zmem(table)) && done == RUN_ON)
     {
 	tverb = zmem(table++);
 	tnoun = zmem(table++);
@@ -365,12 +364,11 @@ static uchar doproc(ushort table, int all, uchar verb, uchar noun)
 	    if (t)
 	    {
 		done = runact(ccond,noun);
-				/* Returned nonzero if should not scan */
 		td1 = 1;  /* Something was run */
 	    }
 	}
     }
-    if ((done==0) && (td1)) done=1;
+    if (done == RUN_ON && td1) done = RUN_DONE;
     return(done);
 }
 
