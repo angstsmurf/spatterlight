@@ -193,7 +193,8 @@ static int usage(const char *title)
 {
     fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx, .mgt,\n"
 		    ".trd and .t64 files, and from CPCEMU and VICE snapshots.\n");
-    fprintf(stderr, "Usage: %s [-l] [-t] [-p part] game\n", title);
+    fprintf(stderr, "Usage: %s [-c] [-l] [-t] [-p part] game\n", title);
+    fprintf(stderr, "    -c  a C64 game saves in its own runtime's format\n");
     fprintf(stderr, "    -l  read a Spectrum database as a later game's\n");
     fprintf(stderr, "    -t  print the game's tables and texts, and stop\n");
     fprintf(stderr, "    -p  start at this part of a tape or disk that holds several\n");
@@ -212,10 +213,12 @@ int glkunix_startup_code(glkunix_startup_t *data)
 #endif
 
 
-    while ((c = getopt(data->argc, data->argv, "ltp:")) != -1)
+    c64_saves = getenv("UNQUILL_C64_SAVES") != NULL;
+    while ((c = getopt(data->argc, data->argv, "cltp:")) != -1)
     {
 	switch (c)
 	{
+	case 'c': c64_saves = 1; break;
 	case 'l': dbver = dbver_option = 10; break;
 	case 't': dump_wanted = 1; break;
 	case 'p': tape_part = atoi(optarg); break;

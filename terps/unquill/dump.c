@@ -122,6 +122,16 @@ void dump_tables(void)
 	       "positions %04x, object words %04x\n",
 	       vocab, resptab, proctab, objtab, loctab, msgtab, sysbase,
 	       conntab, postab, objmap);
+    if (arch == ARCH_C64)
+    {
+	int found;
+	ushort addr = c64_save_addr(&found);
+
+	if (found)
+	    glk_printf("the runtime saves its flags from %04x\n", addr);
+	else
+	    glk_printf("no runtime SAVE found in memory\n");
+    }
 
     glk_printf("\nVocabulary\n");
     for (entry = vocab, count = 0; zmem(entry); entry += 5)

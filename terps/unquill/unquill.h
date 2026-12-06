@@ -151,6 +151,8 @@ extern int dump_wanted;		/* -t was given */
 void dec32(ushort);
 int savegame(void);	/* 1: the part is over */
 void loadgame(void);
+ushort c64_save_addr(int *found);	/* the C64 runtime's flags */
+extern int c64_saves;		/* a C64 game saves as its runtime does */
 void pack_state(uchar *buf);		/* STATE_LEN bytes */
 void unpack_state(const uchar *buf);
 

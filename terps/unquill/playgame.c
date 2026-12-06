@@ -362,6 +362,85 @@ DB xsum		;XOR of all bytes except the 0102h.
 */
 #define SAVE_FILE_LEN (3 + STATE_LEN + 1)
 
+/* A C64 runtime saves the same state as a program file of its own shape:
+
+DW addr		;Where the flags are in memory: the file's load address
+DS 37		;Flags 0-36, as above
+DS 256		;Object locations
+DW sum		;The 293 bytes before it, added up
+
+The runtime loads it over its flags wherever the file says it is from, and
+takes it if it ends where its own would and the sum is right (Blizzard
+Pass: SAVE at 0x941F, LOAD at 0x94AD, flags at 0x8930). UnQuill reads such
+a file in any C64 game, and writes one instead of the Spectrum's when
+c64_saves is set: the -c option, or UNQUILL_C64_SAVES in the environment.
+Nothing follows the sum, so the file doesn't say which game saved it. */
+#define C64_SAVE_OBJS 256
+#define C64_SAVE_LEN (2 + NFLAGS + C64_SAVE_OBJS + 2)
+
+int c64_saves = 0;
+
+/* Where the runtime in memory keeps its flags, from its SAVE: LDA #lo;
+ * STA FB; LDA #hi; STA FC; LDX #; LDY #; LDA #FB; JSR FFD8. Blizzard
+ * Pass's, if the runtime isn't in memory: a C64 loads the file where the
+ * game says, whatever address it has. *found says which. */
+ushort c64_save_addr(int *found)
+{
+    static const uchar sig[] = { 0xA9, 0xFB, 0x20, 0xD8, 0xFF };
+    const uchar *m = zxmemory;
+    long i;
+
+    for (i = 0; i + 17 <= 0x10000; i++)
+	if (m[i] == 0xA9 && m[i + 2] == 0x85 && m[i + 3] == 0xFB
+	    && m[i + 4] == 0xA9 && m[i + 6] == 0x85 && m[i + 7] == 0xFC
+	    && m[i + 8] == 0xA2 && m[i + 10] == 0xA0
+	    && !memcmp(m + i + 12, sig, sizeof sig)
+	    && (m[i + 9] | m[i + 11] << 8) - (m[i + 1] | m[i + 5] << 8)
+	       == C64_SAVE_LEN - 2)
+	{
+	    if (found) *found = 1;
+	    return (ushort)(m[i + 1] | m[i + 5] << 8);
+	}
+    if (found) *found = 0;
+    return 0x8930;
+}
+
+static unsigned c64_save_sum(const uchar *buf)
+{
+    unsigned sum = 0;
+    int n;
+
+    for (n = 2; n < C64_SAVE_LEN - 2; n++)
+	sum += buf[n];
+    return sum & 0xFFFF;
+}
+
+/* The position as a C64 save file, C64_SAVE_LEN bytes. */
+static void c64_save_pack(uchar *buf)
+{
+    ushort addr = c64_save_addr(NULL);
+    unsigned sum;
+
+    memset(buf, 0, C64_SAVE_LEN);
+    buf[0] = (uchar)addr;
+    buf[1] = (uchar)(addr >> 8);
+    memcpy(buf + 2, flags, NFLAGS + NOBJPOS);
+    sum = c64_save_sum(buf);
+    buf[C64_SAVE_LEN - 2] = (uchar)sum;
+    buf[C64_SAVE_LEN - 1] = (uchar)(sum >> 8);
+}
+
+static int c64_save_fits(const uchar *buf)
+{
+    return c64_save_sum(buf)
+	   == (unsigned)(buf[C64_SAVE_LEN - 2] | buf[C64_SAVE_LEN - 1] << 8);
+}
+
+static void c64_save_unpack(const uchar *buf)
+{
+    memcpy(flags, buf + 2, NFLAGS + NOBJPOS);
+}
+
 /* Set while the process table runs: a SAVE or LOAD there is the game's own,
  * and the only ones that hand the position from one part of a game to the
  * next (see parts.c). */
@@ -415,8 +494,18 @@ int savegame(void)
 	glk_put_string("Could not create the save file.\n");
 	return 0;
     }
-    glk_put_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
-    save_origin_write(str);
+    if (c64_saves && arch == ARCH_C64)
+    {
+	uchar c64[C64_SAVE_LEN];
+
+	c64_save_pack(c64);
+	glk_put_buffer_stream(str, (char *)c64, C64_SAVE_LEN);
+    }
+    else
+    {
+	glk_put_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+	save_origin_write(str);
+    }
     glk_stream_close(str, NULL);
     return 0;
 }
@@ -451,7 +540,7 @@ static int load_part(void)
 
 void loadgame(void)
 {
-    uchar buf[SAVE_FILE_LEN];
+    uchar buf[C64_SAVE_LEN + 1];
     char from[256];
     frefid_t fref;
     strid_t str;
@@ -500,6 +589,21 @@ void loadgame(void)
 	return;
     }
     got = glk_get_buffer_stream(str, (char *)buf, SAVE_FILE_LEN);
+    if (got == SAVE_FILE_LEN && arch == ARCH_C64 && !save_file_fits(buf))
+    {
+	/* A C64 runtime's file, if it is that long and no longer. */
+	got += glk_get_buffer_stream(str, (char *)buf + SAVE_FILE_LEN,
+				     C64_SAVE_LEN + 1 - SAVE_FILE_LEN);
+	glk_stream_close(str, NULL);
+	if (got == C64_SAVE_LEN && c64_save_fits(buf))
+	{
+	    c64_save_unpack(buf);
+	    return;
+	}
+	glk_put_string("That is not a suitable save file\nPress RETURN...");
+	getch();
+	return;
+    }
     origin = got == SAVE_FILE_LEN ? save_origin_read(str, from, sizeof from)
 				  : SAVED_UNKNOWN;
     glk_stream_close(str, NULL);
