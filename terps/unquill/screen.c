@@ -286,27 +286,18 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	out_char('-');
 }
 
-/* Print the framed initial at row `r`, `w` by `h`, as a picture in the
- * left margin, and the text beside and under it, set in by its width, as a
- * paragraph flowing round it. Returns the row after the paragraph, or r if
- * the picture can't be drawn. */
-static int screen_print_box(const screen_row *rows, int nrows, int r, int w,
-			    int h, uchar plain)
+/* Print the framed initial `span` (a ROWS_BOX) as a picture in the left
+ * margin, and the text beside and under it, set in by its width, as a
+ * paragraph flowing round it. Returns 0 if the picture can't be drawn. */
+static int screen_print_box(const screen_row *rows, const struct rows_span *span,
+			    uchar plain)
 {
     screen_row *para;
-    int end = r + h, k, c;
+    int r = span->from, end = span->to, w = span->w, h = span->h, k, c;
 
-    while (end < nrows && rows[end].n > w)
-    {
-	for (c = 0; c < w && rows[end].cells[c] == ' '; c++)
-	    ;
-	if (c < w)
-	    break;
-	end++;
-    }
     para = malloc(sizeof *para * (size_t)(end - r));
     if (!para)
-	return r;
+	return 0;
     memcpy(para, rows + r, sizeof *para * (size_t)(end - r));
     for (k = 0; k < h; k++)
 	for (c = 0; c < w; c++)
@@ -314,7 +305,7 @@ static int screen_print_box(const screen_row *rows, int nrows, int r, int w,
     if (!draw_colour_margin(rows + r, h, 0, w, plain))
     {
 	free(para);
-	return r;
+	return 0;
     }
     glk_set_style(style_Normal);
     for (k = 0; k < h && row_text_len(&para[k]) == 0; k++)
@@ -329,44 +320,64 @@ static int screen_print_box(const screen_row *rows, int nrows, int r, int w,
     glk_window_flow_break(mainwin);
     glk_set_style(style_Preformatted);
     free(para);
-    return end;
+    return 1;
 }
 
-/* Print cap.raw.buf as the screen's rows, in the Preformatted style. Blank rows
- * between text stay, one at most in a row; none lead or trail. A drop cap is
- * drawn as one picture hanging from its row, which grows to take the place
- * of the row of its lower half. */
+/* Print a span of rows as screen_span() says; 0 if it is a picture that
+ * can't be drawn. */
+static int screen_print_span(const screen_row *rows,
+			     const struct rows_span *span, uchar plain)
+{
+    const screen_row *row = &rows[span->from];
+
+    switch (span->kind)
+    {
+    case ROWS_BOX:
+	return screen_print_box(rows, span, plain);
+    case ROWS_PICTURE:
+	if (!draw_colour_cells(row, span->to - span->from, 0, SCREEN_COLS,
+			       plain, 1))
+	    return 0;
+	out_char('\n');
+	return 1;
+    case ROWS_DROPCAP:
+	screen_row_print(row, span->cap,
+			 (uchar)(row[1].cells[span->cap] - 256), plain);
+	return 1;
+    default:
+	screen_row_print(row, -1, 0, plain);
+	return 1;
+    }
+}
+
+/* Print cap.raw.buf as the screen's rows: those screen_plan() says run on
+ * as text as prose, the rest in the Preformatted style, span by span
+ * (screen_span). A span that can't be drawn is printed as the next kind it
+ * can be. Blank rows between them stay, one at most in a row; none lead or
+ * trail. */
 static void status_print_screen(void)
 {
     screen_row *rows = NULL;
     uchar plain = plain_attr();
-    int nrows = screen_layout(cap.raw.buf, cap.raw.len, plain, &rows), r, blanks = 0, printed = 0;
-    int prose = screen_prose_start(rows, nrows, plain), bw, bh, next;
-    int page = !cap.glyphs && rows_page(rows, nrows, plain);
-    int head, text = 0;
+    int nrows = screen_layout(cap.raw.buf, cap.raw.len, plain, &rows);
+    int r, blanks = 0, printed = 0;
+    struct screen_plan plan;
+    struct rows_span span;
 
-    /* Rows of text that start the screen run on as text too, before its
-     * first picture or row set in: Twelve Days' courtyard, above a row of
-     * hearts drawn with its font. */
-    for (head = 0; head < prose && (rows[head].n == 0 || row_prose(&rows[head], plain))
-	 && !rows_dropcap(rows, nrows, head); head++)
-	text += rows[head].n != 0;
-    while (head > 0 && rows[head - 1].n == 0)
-	head--;
-    if (text && head < prose)
+    screen_plan(rows, nrows, plain, cap.glyphs, &plan);
+    if (plan.head)
     {
-	screen_print_prose(rows, 0, head, 0, 0);
+	screen_print_prose(rows, 0, plan.head, 0, 0);
 	out_char('\n');
 	printed = 1;
     }
-    else
-	head = 0;
     glk_set_style(style_Preformatted);
-    for (r = head; r < prose; r++)
+    for (r = plan.head; r < plan.prose; r = span.to)
     {
-	int cap = -1;
+	unsigned skip = 0;
 
-	if (rows[r].n == 0 || (page && row_blank(&rows[r])))
+	screen_span(rows, nrows, plain, plan.page, r, 0, &span);
+	if (span.kind == ROWS_BLANK)
 	{
 	    blanks = printed;
 	    continue;
@@ -374,48 +385,19 @@ static void status_print_screen(void)
 	if (blanks)
 	    out_char('\n');
 	blanks = 0;
-	if (screen_box(rows, nrows, r, &bw, &bh)
-	    && (next = screen_print_box(rows, nrows, r, bw, bh, plain)) > r)
+	while (!screen_print_span(rows, &span, plain))
 	{
-	    r = next - 1;
-	    if (prose < next)
-		prose = next;
-	    printed = 1;
-	    continue;
+	    skip |= 1u << span.kind;
+	    screen_span(rows, nrows, plain, plan.page, r, skip, &span);
 	}
-	if (row_coloured(&rows[r], plain))
-	{
-	    /* A run of rows with colours in it is drawn as one picture, at
-	     * the Spectrum's proportions, unless it goes on into the rows of
-	     * text next to it (Hampstead's frame round its title): then each
-	     * row is printed as those are, cell by cell, so that they meet. */
-	    int end = r + 1;
-
-	    while (end < nrows && row_coloured(&rows[end], plain))
-		end++;
-	    if (!(r > 0 && row_has_coloured_graphic(&rows[r - 1], plain))
-		&& !(end < nrows && row_has_coloured_graphic(&rows[end], plain))
-		&& draw_colour_cells(&rows[r], end - r, 0, SCREEN_COLS, plain, 1))
-	    {
-		out_char('\n');
-		r = end - 1;
-		printed = 1;
-		continue;
-	    }
-	}
-	if (r + 1 < nrows)
-	    cap = screen_dropcap(&rows[r], &rows[r + 1]);
-	screen_row_print(&rows[r], cap,
-			 cap >= 0 ? (uchar)(rows[r + 1].cells[cap] - 256) : 0,
-			 plain);
-	if (cap >= 0)
-	    r++;		/* the drop cap's lower half is drawn */
+	if (span.kind == ROWS_BOX && plan.prose < span.to)
+	    plan.prose = span.to;	/* its paragraph ran into the text */
 	printed = 1;
     }
     glk_set_style(style_Normal);
-    if (prose < nrows)
+    if (plan.prose < nrows)
     {
-	screen_print_prose(rows, prose, nrows, printed, 0);
+	screen_print_prose(rows, plan.prose, nrows, printed, 0);
 	out_char('\n');
     }
     out_char('\n');

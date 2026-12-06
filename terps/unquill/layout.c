@@ -427,3 +427,102 @@ int screen_box(const screen_row *rows, int nrows, int r, int *w, int *h)
     *h = k - r + 1;
     return 1;
 }
+
+/* The row after the paragraph round a framed initial `w` columns wide and
+ * `h` rows tall at row r: the rows under it that are set in by its width
+ * go on with the text beside it. */
+static int screen_box_end(const screen_row *rows, int nrows, int r, int w,
+			  int h)
+{
+    int end = r + h, c;
+
+    while (end < nrows && rows[end].n > w)
+    {
+	for (c = 0; c < w && rows[end].cells[c] == ' '; c++)
+	    ;
+	if (c < w)
+	    break;
+	end++;
+    }
+    return end;
+}
+
+/* How the screen's rows divide: rows of text at the start that run on as
+ * text, before its first picture or row set in (Twelve Days' courtyard,
+ * above a row of hearts drawn with its font), those at the end
+ * (screen_prose_start), and between them the rows printed as the screen
+ * shows them, spans of the kinds screen_span() gives. */
+void screen_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
+		 struct screen_plan *plan)
+{
+    int head, text = 0;
+
+    plan->prose = screen_prose_start(rows, nrows, plain);
+    plan->page = !glyphs && rows_page(rows, nrows, plain);
+    for (head = 0; head < plan->prose
+		   && (rows[head].n == 0 || row_prose(&rows[head], plain))
+		   && !rows_dropcap(rows, nrows, head); head++)
+	text += rows[head].n != 0;
+    while (head > 0 && rows[head - 1].n == 0)
+	head--;
+    plan->head = text && head < plan->prose ? head : 0;
+}
+
+/* What row r starts, as *span: the first of the kinds it can be, leaving
+ * out those in `skip` (1 << kind each), which the printer could not draw.
+ *
+ * A row with nothing in it, or only spaces on a page (rows_page), is blank.
+ * A framed initial (screen_box) is drawn in the margin, with the rows beside
+ * and under it as a paragraph round it. A run of rows with colours in it is
+ * drawn as one picture, at the Spectrum's proportions, unless it goes on
+ * into the rows of text next to it (Hampstead's frame round its title):
+ * then each row is printed as those are, cell by cell, so that they meet.
+ * A drop cap is drawn as one picture hanging from its row, which takes the
+ * place of the row of its lower half. Any other row is printed as it is. */
+void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
+		 int r, unsigned skip, struct rows_span *span)
+{
+    int end;
+
+    span->from = r;
+    span->to = r + 1;
+    span->w = span->h = 0;
+    span->cap = -1;
+    if (rows[r].n == 0 || (page && row_blank(&rows[r])))
+    {
+	span->kind = ROWS_BLANK;
+	return;
+    }
+    if (!(skip & 1u << ROWS_BOX) && screen_box(rows, nrows, r, &span->w, &span->h))
+    {
+	span->kind = ROWS_BOX;
+	span->to = screen_box_end(rows, nrows, r, span->w, span->h);
+	return;
+    }
+    if (!(skip & 1u << ROWS_PICTURE) && row_coloured(&rows[r], plain))
+    {
+	for (end = r + 1; end < nrows && row_coloured(&rows[end], plain); end++)
+	    ;
+	if (!(r > 0 && row_has_coloured_graphic(&rows[r - 1], plain))
+	    && !(end < nrows && row_has_coloured_graphic(&rows[end], plain)))
+	{
+	    span->kind = ROWS_PICTURE;
+	    span->to = end;
+	    return;
+	}
+    }
+    if (r + 1 < nrows)
+	span->cap = screen_dropcap(&rows[r], &rows[r + 1]);
+    span->kind = span->cap >= 0 ? ROWS_DROPCAP : ROWS_PLAIN;
+    span->to = span->cap >= 0 ? r + 2 : r + 1;
+}
+
+/* A kind's name, for the raw log and layoutcheck. */
+const char *rows_kind_name(enum rows_kind kind)
+{
+    static const char *const names[] = {
+	"blank", "box", "picture", "dropcap", "plain"
+    };
+
+    return (unsigned)kind < sizeof names / sizeof *names ? names[kind] : "?";
+}

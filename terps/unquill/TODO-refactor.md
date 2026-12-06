@@ -521,13 +521,22 @@ narrower case, which that decision did not cover.
       plain colours as arguments, so only `screen_laid_out` reads `cap`.
       `voiceover()` moved to display.h's declarations with them, which
       ends its forward declaration. screen.c is 614 lines.
-- [ ] **`status_print_screen` (737–821)** decides, per row, between five
+- [x] **`status_print_screen` (737–821)** decides, per row, between five
       outputs (prose head, framed initial, colour picture run, drop-cap row,
       plain row, prose tail) with `r`, `prose`, `head`, `printed`, `blanks`
       all mutated in the loop. A first pass that labels each row with a
       kind (an enum array), then a second that prints runs of the same
       kind, would separate "what is this row" from "how is it drawn" and
       make the labels dumpable in the raw log.
+      *Done differently:* layout.c's `screen_plan()` finds the prose head
+      and tail and whether the rows are a page, and `screen_span(r, skip)`
+      says what row r starts (`ROWS_BLANK`, `_BOX`, `_PICTURE`, `_DROPCAP`,
+      `_PLAIN`) and where the span ends. The printer walks the spans; a
+      picture that can't be drawn asks again with its kind in `skip`, which
+      keeps the old fallback order. A span is decided as the loop reaches
+      it rather than in a first pass over all rows, because a framed
+      initial's paragraph moves where the prose tail starts.
+      `rows_kind_name()` names the kinds for layoutcheck.
 - [x] **`screen_row_print`'s condition** (367–371) is a five-line boolean
       with an empty statement as its body, followed by an else-chain. Name
       the predicate (`cell_in_picture(row, i, last)`).

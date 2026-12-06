@@ -108,6 +108,32 @@ int screen_prose_start(const screen_row *rows, int nrows, uchar plain);
 /* Whether cap.raw is laid out with spaces as a screen of its own. */
 int screen_laid_out(int loose);
 
+/* How a screen's rows divide (screen_plan): rows [0, head) and [prose,
+ * nrows) run on as text; those between are printed as spans of rows. */
+struct screen_plan
+{
+    int head;			/* rows of text that start it, or 0 */
+    int prose;			/* the first of those that end it */
+    int page;			/* coloured edge to edge (rows_page) */
+};
+
+enum rows_kind { ROWS_BLANK, ROWS_BOX, ROWS_PICTURE, ROWS_DROPCAP, ROWS_PLAIN };
+
+/* A span of rows [from, to) of one kind (screen_span). */
+struct rows_span
+{
+    enum rows_kind kind;
+    int from, to;
+    int w, h;			/* a framed initial's columns and rows */
+    int cap;			/* a drop cap's column, or -1 */
+};
+
+void screen_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
+		 struct screen_plan *plan);
+void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
+		 int r, unsigned skip, struct rows_span *span);
+const char *rows_kind_name(enum rows_kind kind);
+
 /* --- Characters ---------------------------------------------------------- */
 
 /* An ASCII letter. */
