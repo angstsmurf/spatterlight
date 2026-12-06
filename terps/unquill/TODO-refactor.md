@@ -478,9 +478,12 @@ narrower case, which that decision did not cover.
 - [x] `hyphen_join` returns the literal `"\x97"`; `EM_DASH` exists.
       *Done: it returns `EM_DASH_STR`, defined beside `EM_DASH` in
       unquill.h.*
-- [ ] `WORDS_SLOTS 16384 × WORD_MAX 40` is a 640 KB table allocated for
+- [x] `WORDS_SLOTS 16384 × WORD_MAX 40` is a 640 KB table allocated for
       every game. A string pool with 4-byte offsets would be a tenth of
       that; only worth doing with the split.
+      *Done: each slot is an offset into `word_pool`, a length and the
+      flags (8 bytes, 128 KB in all, the flags' own table gone); the pool
+      grows by doubling from 16 KB and holds only the words learned.*
 - [ ] `probe_glyph_run`, `probe_set_in`, `op_space`, `op_linefeed`,
       `op_keep_space` are written from screen.c, text.c and input.c as raw
       globals. After the split, accessors or the `struct column` above.

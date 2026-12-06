@@ -66,11 +66,19 @@ int edge_word(const char *left, int llen, const char *right, int rlen)
  * when printed (oneitem), so a word seen within a row (W_ROW) is known to
  * be one word; one that runs across a row's end may be two (W_EDGE). A
  * word with a hyphen in it is left out, but "left-right" is kept, hyphen
- * and all, if the hyphen is within a row and so the word's own. */
+ * and all, if the hyphen is within a row and so the word's own.
+ *
+ * A slot of the hash table holds where its word starts in `word_pool`
+ * (from 1; 0 for an empty slot), its length and its flags. */
 #define WORDS_SLOTS 16384
 #define WORD_MAX 40
-static char (*words)[WORD_MAX];
-static uchar *word_flags;	/* of each: W_ROW, W_EDGE */
+static struct word_entry
+{
+    uint32_t at;
+    uchar len, flags;		/* flags: W_ROW, W_EDGE */
+} *words;
+static char *word_pool;
+static size_t word_pool_len, word_pool_size;
 #define W_ROW 1		/* seen whole within a row */
 #define W_EDGE 2	/* seen across a row's end: perhaps two words */
 static uchar letter_alone[256];	/* letters seen as words of their own */
@@ -102,11 +110,35 @@ static int word_slot(const char *w, int len)
     {
 	int i = (h + k) % WORDS_SLOTS;
 
-	if (!words[i][0]
-	    || ((int)strlen(words[i]) == len && !memcmp(words[i], w, len)))
+	if (!words[i].at || (words[i].len == len
+			     && !memcmp(word_pool + words[i].at - 1, w, len)))
 	    return i;
     }
     return -1;
+}
+
+/* Put word w (lower case, shorter than WORD_MAX) in slot i, if it is
+ * empty, and give it `flag`. */
+static void word_put(int i, const char *w, int len, uchar flag)
+{
+    if (!words[i].at)
+    {
+	if (word_pool_len + len > word_pool_size)
+	{
+	    size_t size = word_pool_size ? word_pool_size * 2 : 16384;
+	    char *pool = realloc(word_pool, size);
+
+	    if (!pool)
+		return;
+	    word_pool = pool;
+	    word_pool_size = size;
+	}
+	memcpy(word_pool + word_pool_len, w, len);
+	words[i].at = (uint32_t)word_pool_len + 1;
+	words[i].len = (uchar)len;
+	word_pool_len += len;
+    }
+    words[i].flags |= flag;
 }
 
 /* The flags of the word, in any case, if the game has it. */
@@ -120,7 +152,7 @@ static int word_flag(const char *w, int len)
     for (i = 0; i < len; i++)
 	low[i] = (char)ascii_lower(w[i]);
     i = word_slot(low, len);
-    return i >= 0 && words[i][0] ? word_flags[i] : 0;
+    return i >= 0 && words[i].at ? words[i].flags : 0;
 }
 
 /* Whether the game has the word, in any case. */
@@ -157,11 +189,7 @@ static void learn_end(void)
 
     if (learn_len && !learn_hyphen && !learn_fragment && learn_len < WORD_MAX
 	&& (i = word_slot(learn_word, learn_len)) >= 0)
-    {
-	memcpy(words[i], learn_word, learn_len);
-	words[i][learn_len] = 0;
-	word_flags[i] |= learn_edge ? W_EDGE : W_ROW;
-    }
+	word_put(i, learn_word, learn_len, learn_edge ? W_EDGE : W_ROW);
     else if (learn_dash > 0 && learn_dash < learn_len && !learn_edge
 	     && !learn_fragment && learn_len + 1 < WORD_MAX)
     {
@@ -173,11 +201,7 @@ static void learn_end(void)
 	memcpy(pair + learn_dash + 1, learn_word + learn_dash,
 	       learn_len - learn_dash);
 	if ((i = word_slot(pair, learn_len + 1)) >= 0)
-	{
-	    memcpy(words[i], pair, learn_len + 1);
-	    words[i][learn_len + 1] = 0;
-	    word_flags[i] |= W_ROW;
-	}
+	    word_put(i, pair, learn_len + 1, W_ROW);
     }
     if (learn_len)
 	learn_fragment = 0;
@@ -241,16 +265,10 @@ static void learn_sys(uchar n) { sysmess_text(n); learn_done(); }
  * later game, which says how many there are) system messages. */
 void learn_words(void)
 {
-    if (!words && !(words = calloc(WORDS_SLOTS, WORD_MAX)))
+    if (!words && !(words = calloc(WORDS_SLOTS, sizeof *words)))
 	return;
-    if (!word_flags && !(word_flags = calloc(WORDS_SLOTS, 1)))
-    {
-	free(words);
-	words = NULL;
-	return;
-    }
-    memset(words, 0, (size_t)WORDS_SLOTS * WORD_MAX);
-    memset(word_flags, 0, WORDS_SLOTS);
+    memset(words, 0, WORDS_SLOTS * sizeof *words);
+    word_pool_len = 0;
     memset(letter_alone, 0, sizeof letter_alone);
     learning = 1;
     for (int n = 0; n < nloc; n++)
