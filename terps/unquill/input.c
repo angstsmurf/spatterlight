@@ -3,7 +3,7 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
-#include "font.h"
+#include "charset.h"
 #include "input.h"
 #include "output.h"
 #include "picture.h"

@@ -109,6 +109,7 @@ at a fixed address.
 #include <string.h>
 
 #include "unquill.h"
+#include "charset.h"
 #include "dump.h"
 #include "font.h"
 #include "glkstart.h"

@@ -15,10 +15,6 @@ void font_init(void);		/* find the game's fonts, after loading */
 void font_restart(void);	/* the font the game starts in */
 void font_pack_state(uchar *state);	/* the font and capacity a save keeps */
 void font_unpack_state(const uchar *state);
-void charset_detect(void);	/* KOI-7? a lower-case vocabulary? */
-glui32 char_uni(uchar);		/* the character a byte of text is */
-uchar uni_char(glui32);		/* the byte a typed character is, or '?' */
-extern char koi7, vocab_lower;
 
 #define ZXCHARS_ROM 0x3C00
 extern ushort zx_chars;		/* CHARS, as the game has set it */
@@ -31,5 +27,7 @@ void font_set_chars(ushort chars);	/* back to a font it was in */
 extern const char font_symbols[FONT_SYMBOL_COUNT + 1];
 
 void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */
+int font_redefines(uchar ch);	/* drawn unlike the ROM's */
+int font_starts_own(void);	/* the game starts in a font of its own */
 
 #endif /* UNQUILL_FONT_H */

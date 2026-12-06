@@ -10,6 +10,7 @@
 
 #include "unquill.h"
 #include "chars.h"
+#include "charset.h"
 #include "font.h"
 #include "glyphs.h"
 #include "output.h"

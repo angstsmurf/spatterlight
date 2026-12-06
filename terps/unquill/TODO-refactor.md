@@ -918,12 +918,26 @@ narrower case, which that decision did not cover.
       machines. See §3 on `zmem` bounds.
       *Done:* the walk stops at `MEM_END` and prints nothing, as
       `print_text_at` does, where it died in `zmem` before.
-- [ ] font.c mixes three things: the Spectrum font state (CHARS, PAUSE
+- [x] font.c mixes three things: the Spectrum font state (CHARS, PAUSE
       7/8, save state), recognising accented letters from glyph bitmaps
       (`mark_blobs`, `mark_kind`, `letter_marked`, `rows_letter`,
       `rows_quote`; pure, 230–470), and the KOI-7/Unicode mapping
       (`charset_detect`, `char_uni`, `uni_char`). The recogniser is the
       kind of code that wants a table-driven test of its own.
+      *Done:* accents.c (accents.h) is the recogniser with no state:
+      `accent_letter(glyph, font)`, given the game's `ACCENT_BASES`
+      letters (it has the ROM's itself), and `accent_quote(glyph)`.
+      charset.c (charset.h) has `koi7`, `vocab_lower`, `charset_detect`,
+      `char_uni` and `uni_char`, asking font.c through the new
+      `font_starts_own()` and `font_redefines(ch)` (which also replaces
+      four "unlike the ROM's" memcmps). font.c keeps the fonts and the
+      `glyph_letter`/`font_letter` wrappers. The test is `make
+      accentcheck` (in `make test`): test/accentcheck.c links accents.c
+      alone and re-reads `accents/glyphs.txt`, every distinct glyph the
+      walkthroughs gave the recogniser (4881, 123 fonts, ~160 of them
+      letters or quotes) with what it made of them. `make
+      accent-collect` gathers it again through `UNQUILL_ACCENTLOG`
+      (font.c's `accent_log`).
 - [x] dump.c is small and fine; it would use §9's condact table.
       *Done with §9.*
 

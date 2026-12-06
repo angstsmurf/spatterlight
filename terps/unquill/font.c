@@ -3,10 +3,13 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include <ctype.h>
+#include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "unquill.h"
-#include "chars.h"
+#include "accents.h"
+#include "charset.h"
 #include "font.h"
 #include "glyphs.h"
 
@@ -153,6 +156,21 @@ void font_rows(uchar ch, uchar rows[8])
 		      ? zmem(zx_chars + ch * 8 + r) : zx_rom_font[(ch - 32) * 8 + r];
 }
 
+/* Whether the game's font draws `ch` unlike the ROM's. */
+int font_redefines(uchar ch)
+{
+    uchar rows[8];
+
+    font_rows(ch, rows);
+    return memcmp(rows, zx_rom_font + (ch - 32) * 8, 8) != 0;
+}
+
+/* Whether the game starts in a font of its own. */
+int font_starts_own(void)
+{
+    return zx_chars_start != ZXCHARS_ROM;
+}
+
 /* The symbols a font may make into graphics, and the graphics codes they
  * are printed as, from FONT_GLYPH on. The first FONT_EXTENDED are those the
  * Spectrum's keyboard has only in its extended mode, which text seldom wants
@@ -193,9 +211,9 @@ static int font_joined(uchar ch, const uchar rows[8])
     {
 	if ((uchar)*p == ch)
 	    continue;
-	font_rows((uchar)*p, other);
-	if (!memcmp(other, zx_rom_font + (*p - 32) * 8, 8))
+	if (!font_redefines((uchar)*p))
 	    continue;
+	font_rows((uchar)*p, other);
 	for (r = right = left = 0; r < 8; r++)
 	{
 	    /* next to each other: ch, then *p; and *p, then ch */
@@ -222,195 +240,69 @@ int font_glyph(uchar ch)
     if (arch != ARCH_SPECTRUM || zx_chars == ZXCHARS_ROM || ch < 33
 	|| !(p = strchr(font_symbols, ch)))
 	return 0;
+    if (!font_redefines(ch))
+	return 0;
     font_rows(ch, rows);
-    if (!memcmp(rows, zx_rom_font + (ch - 32) * 8, 8)
-	|| (p - font_symbols >= FONT_EXTENDED && !font_joined(ch, rows)))
+    if (p - font_symbols >= FONT_EXTENDED && !font_joined(ch, rows))
 	return 0;
     return FONT_GLYPH + (int)(p - font_symbols);
 }
 
 /* --- Accented letters ------------------------------------------------------ *
- * The Spectrum has no accented letters, so a game in Swedish (De Vises Sten,
- * Herrgården) draws å, ä and ö as UDGs: a letter of its font with marks above
- * it, the letter at its own height (Herrgården's ä is the ROM's a with two
- * dots over it), or, where a capital fills the cell, with one of its rows
- * that repeats the next left out to make room (De Vises Sten's Ä). Such a
- * glyph is printed as the Latin-1 letter, which reads and wraps as text. */
+ * A glyph that draws an accented letter or a quotation mark (accents.c) is
+ * printed as that character, which reads and wraps as text. */
 
-/* The marks: two blobs side by side, a diaeresis; one small blob or a
- * closed loop, a ring; a slope, an acute or grave accent; a peak, a
- * circumflex; a flat bar, any accent (24 Horas draws á, ã and â alike so);
- * a tail below the letter, a cedilla. */
-enum { MARK_NONE, MARK_DIAERESIS, MARK_RING, MARK_ACUTE, MARK_GRAVE,
-       MARK_CIRCUMFLEX, MARK_BAR, MARK_CEDILLA };
-
-/* The pixels set in rows 0 to `n` - 1, as 8-connected blobs; at most 3
- * counted. */
-static int mark_blobs(const uchar *rows, int n)
+/* With UNQUILL_ACCENTLOG set to a file, each glyph given to accents.c is
+ * added to it as accentcheck (test/accentcheck.c) reads it: the glyph, the
+ * game's ACCENT_BASES, and what accent_letter() and accent_quote() make of
+ * it, in hex. */
+static void accent_log(const uchar glyph[8],
+		       const uchar font[ACCENT_BASE_COUNT][8])
 {
-    uchar seen[8] = { 0 };
-    int stack[64], sp, blobs = 0, r, c;
+    static FILE *log;
+    static int tried, logged;
+    static unsigned long seen[4096];	/* hashes of what is logged */
+    unsigned long h;
+    int i, r;
 
-    for (r = 0; r < n; r++)
-	for (c = 0; c < 8; c++)
-	{
-	    if (!(rows[r] & (0x80 >> c)) || (seen[r] & (0x80 >> c)))
-		continue;
-	    if (++blobs > 2)
-		return blobs;
-	    sp = 0;
-	    seen[r] |= 0x80 >> c;
-	    stack[sp++] = r * 8 + c;
-	    while (sp)
-	    {
-		int p = stack[--sp], dr, dc;
-
-		for (dr = -1; dr <= 1; dr++)
-		    for (dc = -1; dc <= 1; dc++)
-		    {
-			int rr = p / 8 + dr, cc = p % 8 + dc;
-
-			if (rr < 0 || rr >= n || cc < 0 || cc > 7
-			    || !(rows[rr] & (0x80 >> cc))
-			    || (seen[rr] & (0x80 >> cc)))
-			    continue;
-			seen[rr] |= 0x80 >> cc;
-			stack[sp++] = rr * 8 + cc;
-		    }
-	    }
-	}
-    return blobs;
-}
-
-/* The leftmost and rightmost pixel of a row. */
-static int row_left(uchar b) { int c = 0; while (!(b & (0x80 >> c))) c++; return c; }
-static int row_right(uchar b) { int c = 7; while (!(b & (0x80 >> c))) c--; return c; }
-
-/* The mark drawn in rows 0 to `n` - 1. */
-static int mark_kind(const uchar *rows, int n)
-{
-    int top = 0, bottom = n - 1, r, blobs, hole = 0;
-
-    while (top < n && !rows[top])
-	top++;
-    while (bottom >= top && !rows[bottom])
-	bottom--;
-    if (top > bottom)
-	return MARK_NONE;
-    for (r = top; r <= bottom; r++)
-	if (!rows[r])
-	    return MARK_NONE;		/* two marks, one above the other */
-    blobs = mark_blobs(rows, n);
-    if (blobs == 2)
-	return MARK_DIAERESIS;
-    if (blobs != 1)
-	return MARK_NONE;
-    for (r = top; r <= bottom; r++)
-	if (row_right(rows[r]) - row_left(rows[r]) + 1
-	    > __builtin_popcount(rows[r]))
-	    hole = 1;
-    if (top == bottom)		/* a dot, or a bar over the letter */
-	return row_right(rows[top]) - row_left(rows[top]) < 3 ? MARK_RING
-	       : hole || bottom == n - 1 ? MARK_NONE	/* a 0 is no U */
-	       : MARK_BAR;
-    if (hole && rows[top] == rows[bottom] && bottom - top >= 2)
-	return MARK_RING;	/* a loop */
-    if (bottom - top == 1 && hole && __builtin_popcount(rows[top]) <= 2
-	&& row_left(rows[top]) > row_left(rows[bottom])
-	&& row_right(rows[top]) < row_right(rows[bottom]))
-	return MARK_CIRCUMFLEX;
-    if (hole)
-	return MARK_NONE;
-    for (r = top; r < bottom; r++)
-	if (row_left(rows[r]) <= row_left(rows[r + 1]))
-	    break;
-    if (r == bottom)
-	return MARK_ACUTE;	/* rising to the right */
-    for (r = top; r < bottom; r++)
-	if (row_left(rows[r]) >= row_left(rows[r + 1]))
-	    break;
-    return r == bottom ? MARK_GRAVE : MARK_NONE;
-}
-
-/* The Latin-1 letters: the base letter and, for each mark, its code. A bar
- * is taken as an acute, the accent Portuguese writes most: 24 Horas's
- * barred a, e and o are á, é and ó in more of its words than ã, ê or õ. */
-static const struct { char base; uchar code[8]; } accented[] = {
-    /*        none diaer ring acute grave circ  bar   cedil */
-    { 'a', { 0, 0xE4, 0xE5, 0xE1, 0xE0, 0xE2, 0xE1, 0    } },
-    { 'o', { 0, 0xF6, 0,    0xF3, 0xF2, 0xF4, 0xF3, 0    } },
-    { 'e', { 0, 0xEB, 0,    0xE9, 0xE8, 0xEA, 0xE9, 0    } },
-    { 'u', { 0, 0xFC, 0,    0xFA, 0xF9, 0xFB, 0xFA, 0    } },
-    { 'y', { 0, 0xFF, 0,    0xFD, 0,    0,    0xFD, 0    } },
-    { 'c', { 0, 0,    0,    0,    0,    0,    0,    0xE7 } },
-    { 'A', { 0, 0xC4, 0xC5, 0xC1, 0xC0, 0xC2, 0xC1, 0    } },
-    { 'O', { 0, 0xD6, 0,    0xD3, 0xD2, 0xD4, 0xD3, 0    } },
-    { 'E', { 0, 0xCB, 0,    0xC9, 0xC8, 0xCA, 0xC9, 0    } },
-    { 'U', { 0, 0xDC, 0,    0xDA, 0xD9, 0xDB, 0xDA, 0    } },
-    { 'C', { 0, 0,    0,    0,    0,    0,    0,    0xC7 } },
-};
-
-/* Whether `glyph` is `letter` with marks above it, and which. */
-static int letter_marked(const uchar glyph[8], const uchar letter[8])
-{
-    int top = 0, bottom = 7, d, r;
-
-    while (top < 8 && !letter[top])
-	top++;
-    while (bottom > top && !letter[bottom])
-	bottom--;
-    if (top > bottom)
-	return MARK_NONE;
-    for (r = bottom + 1; r < 8; r++)
-	if (glyph[r])
-	{
-	    /* a tail below the letter as it is: a cedilla */
-	    int k;
-
-	    for (k = 0; k < top; k++)
-		if (glyph[k])
-		    return MARK_NONE;
-	    return !memcmp(glyph + top, letter + top, (size_t)(bottom - top + 1))
-		       ? MARK_CEDILLA : MARK_NONE;
-	}
-    /* the letter as it is */
-    if (top > 0 && !memcmp(glyph + top, letter + top, (size_t)(bottom - top + 1)))
-	return mark_kind(glyph, top);
-    /* the letter less a row that repeats the one after it, moved down one */
-    for (d = top; d < bottom; d++)
+    if (!tried)
     {
-	if (letter[d] != letter[d + 1])
-	    continue;
-	for (r = top; r <= bottom; r++)
-	    if (r != d && glyph[r < d ? r + 1 : r] != letter[r])
-		break;
-	if (r > bottom)
-	    return mark_kind(glyph, top + 1);
+	const char *path = getenv("UNQUILL_ACCENTLOG");
+
+	tried = 1;
+	if (path)
+	    log = fopen(path, "a");
     }
-    return MARK_NONE;
+    if (!log)
+	return;
+    h = fnv1a(fnv1a(FNV1A_BASIS, glyph, 8), font[0], sizeof font[0] * ACCENT_BASE_COUNT);
+    for (i = 0; i < logged; i++)
+	if (seen[i] == h)
+	    return;
+    if (logged < 4096)
+	seen[logged++] = h;
+    for (r = 0; r < 8; r++)
+	fprintf(log, "%02x", glyph[r]);
+    fputc(' ', log);
+    for (i = 0; i < ACCENT_BASE_COUNT; i++)
+	for (r = 0; r < 8; r++)
+	    fprintf(log, "%02x", font[i][r]);
+    fprintf(log, " %02x %02x\n", accent_letter(glyph, font),
+	    accent_quote(glyph));
+    fflush(log);
 }
 
-/* The Latin-1 letter an 8x8 glyph draws, or 0. */
-static uchar rows_letter(const uchar glyph[8])
+/* The Latin-1 letter `glyph` draws, from a letter of the game's font or of
+ * the ROM's. */
+static uchar glyph_accented(const uchar glyph[8])
 {
-    uchar letter[8];
-    size_t i;
-    int rom, mark;
+    uchar font[ACCENT_BASE_COUNT][8];
+    int i;
 
-    for (i = 0; i < sizeof accented / sizeof accented[0]; i++)
-	for (rom = 0; rom < 2; rom++)
-	{
-	    uchar b = (uchar)accented[i].base;
-
-	    if (rom)
-		memcpy(letter, zx_rom_font + (b - 32) * 8, 8);
-	    else
-		font_rows(b, letter);
-	    mark = letter_marked(glyph, letter);
-	    if (mark && accented[i].code[mark])
-		return accented[i].code[mark];
-	}
-    return 0;
+    for (i = 0; i < ACCENT_BASE_COUNT; i++)
+	font_rows((uchar)ACCENT_BASES[i], font[i]);
+    accent_log(glyph, font);
+    return accent_letter(glyph, font);
 }
 
 /* The Latin-1 letter graphics character `ch` (a UDG, or a symbol the
@@ -429,56 +321,7 @@ uchar glyph_letter(uchar ch)
 	    glyph[r] = zmem(udgbase + (ch - 144) * 8 + r);
     else
 	return 0;
-    return rows_letter(glyph);
-}
-
-/* The quotation mark a glyph draws, or 0: ink in the top four rows only, as
- * one or two small marks, each at most three pixels wide and at least two
- * high (Fortress of Keler's ~ is an opening double quote). */
-static uchar rows_quote(const uchar glyph[8])
-{
-    uchar seen[8] = {0};
-    int marks = 0, r, c;
-
-    for (r = 4; r < 8; r++)
-	if (glyph[r])
-	    return 0;
-    for (r = 0; r < 4; r++)
-	for (c = 0; c < 8; c++)
-	{
-	    int stack[32], n = 0, top = 8, bottom = -1, left = 8, right = -1;
-
-	    if (!(glyph[r] & (0x80 >> c)) || (seen[r] & (0x80 >> c)))
-		continue;
-	    if (++marks > 2)
-		return 0;
-	    seen[r] |= (uchar)(0x80 >> c);
-	    stack[n++] = r * 8 + c;
-	    while (n)
-	    {
-		int at = stack[--n], y = at / 8, x = at % 8, dy, dx;
-
-		if (y < top) top = y;
-		if (y > bottom) bottom = y;
-		if (x < left) left = x;
-		if (x > right) right = x;
-		for (dy = -1; dy <= 1; dy++)
-		    for (dx = -1; dx <= 1; dx++)
-		    {
-			int ny = y + dy, nx = x + dx;
-
-			if (ny < 0 || ny > 3 || nx < 0 || nx > 7
-			    || !(glyph[ny] & (0x80 >> nx))
-			    || (seen[ny] & (0x80 >> nx)))
-			    continue;
-			seen[ny] |= (uchar)(0x80 >> nx);
-			stack[n++] = ny * 8 + nx;
-		    }
-	    }
-	    if (right - left > 2 || bottom == top)
-		return 0;
-	}
-    return marks == 2 ? '"' : marks == 1 ? '\'' : 0;
+    return glyph_accented(glyph);
 }
 
 /* The accented letter or quotation mark a symbol or digit of the game's own
@@ -492,112 +335,10 @@ uchar font_letter(uchar ch)
     if (arch != ARCH_SPECTRUM || zx_chars == ZXCHARS_ROM || koi7
 	|| ch < 33 || ch > 126 || isalpha(ch))
 	return 0;
-    font_rows(ch, glyph);
-    if (!memcmp(glyph, zx_rom_font + (ch - 32) * 8, 8))
+    if (!font_redefines(ch))
 	return 0;
-    letter = rows_letter(glyph);
+    font_rows(ch, glyph);
+    letter = glyph_accented(glyph);
     /* a quote stays as written, though Robin Hood draws its ' double */
-    return letter || ch == '"' || ch == '\'' ? letter : rows_quote(glyph);
-}
-
-/* --- The character set the game writes in ------------------------------ *
- * Most games write Latin-1 (the Spectrum's pound sign and copyright sign
- * already turned into it by the text printers). Russian games write KOI-7:
- * the codes of the lower-case Latin letters stand for Cyrillic, ` for ю,
- * { | } ~ for ш э щ ч, and the game's font draws them so. Diamond's capitals
- * stay Latin, and its \ is ъ. A font is taken as KOI-7 when b, d, h, k and
- * l all lack the ascender Latin gives them (б д х к л have none). */
-
-char koi7 = 0;		/* the game writes KOI-7 */
-char vocab_lower = 0;	/* its vocabulary is in lower case */
-
-static const unsigned short koi7_lower[31] = {
-    0x44E, 0x430, 0x431, 0x446, 0x434, 0x435, 0x444, 0x433,	/* `abcdefg */
-    0x445, 0x438, 0x439, 0x43A, 0x43B, 0x43C, 0x43D, 0x43E,	/* hijklmno */
-    0x43F, 0x44F, 0x440, 0x441, 0x442, 0x443, 0x436, 0x432,	/* pqrstuvw */
-    0x44C, 0x44B, 0x437, 0x448, 0x44D, 0x449, 0x447		/* xyz{|}~ */
-};
-static char koi7_backslash = 0;	/* \ is ъ */
-
-static int no_ascender(uchar ch)
-{
-    uchar rows[8];
-
-    font_rows(ch, rows);
-    return !rows[0] && !rows[1] && (rows[2] || rows[3]);
-}
-
-/* Look at the font and the vocabulary the game starts with. */
-void charset_detect(void)
-{
-    ushort e;
-    int lower = 0, upper = 0, i;
-    uchar rows[8];
-
-    koi7 = arch == ARCH_SPECTRUM && zx_chars_start != ZXCHARS_ROM
-	   && no_ascender('b') && no_ascender('d') && no_ascender('h')
-	   && no_ascender('k') && no_ascender('l');
-    koi7_backslash = 0;
-    if (koi7)
-    {
-	font_rows('\\', rows);
-	koi7_backslash = memcmp(rows, zx_rom_font + ('\\' - 32) * 8, 8) != 0;
-    }
-    if (vocab)
-	for (e = vocab; zmem(e) && e < 0xFFF0; e += 5)
-	    for (i = 0; i < 4; i++)
-	    {
-		uchar c = (uchar)((0xFF - zmem((ushort)(e + i))) & 0x7F);
-		lower += c >= 'a' && c <= 'z';
-		upper += c >= 'A' && c <= 'Z';
-	    }
-    vocab_lower = lower > upper;
-}
-
-/* The character a byte of the game's text stands for. */
-glui32 char_uni(uchar c)
-{
-    if (koi7 && c >= 0x60 && c <= 0x7E)
-	return koi7_lower[c - 0x60];
-    if (koi7 && c == '\\' && koi7_backslash)
-	return 0x44A;	/* ъ */
-    if (c == EM_DASH)
-	return 0x2014;
-    return c;
-}
-
-/* The byte the game's text would write a typed character as, or '?'.
- * Cyrillic capitals are taken as the small letters KOI-7 has, and ё as е.
- * Latin letters typed stay as they are, the way the scripts spell Russian. */
-uchar uni_char(glui32 u)
-{
-    int i;
-
-    if (koi7)
-    {
-	if (u >= 0x410 && u <= 0x42F)
-	    u += 0x20;
-	else if (u == 0x401 || u == 0x451)
-	    u = 0x435;
-	if (u == 0x44A && koi7_backslash)
-	    return '\\';
-	for (i = 0; i < 31; i++)
-	    if (koi7_lower[i] == u)
-		return (uchar)(0x60 + i);
-    }
-    /* An accented letter typed is the symbol the game's font draws it with
-     * (99Y's Ö is 3), in either case: its words may be in capitals. */
-    if (u >= 0xC0 && u <= 0xFE && u != 0xD7 && u != 0xF7)
-    {
-	uchar c, other = (uchar)(u ^ 0x20);
-
-	for (c = 33; c <= 126; c++)
-	{
-	    uchar l = font_letter(c);
-
-	    if (l && (l == u || l == other))
-		return c;
-	}
-    }
-    return u < 0x100 ? (uchar)u : '?';
+    return letter || ch == '"' || ch == '\'' ? letter : accent_quote(glyph);
 }

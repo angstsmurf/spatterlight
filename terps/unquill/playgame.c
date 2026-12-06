@@ -23,6 +23,7 @@
 #include <ctype.h>
 
 #include "unquill.h"
+#include "charset.h"
 #include "colours.h"
 #include "font.h"
 #include "output.h"

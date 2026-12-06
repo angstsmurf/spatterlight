@@ -22,7 +22,13 @@
 #                   findcheck.txt
 #   make findcheck-update
 #                   findcheck.sh --update: rewrite findcheck.txt
-#   make test       check, then walk, then findcheck
+#   make test       check, then walk, findcheck, layoutcheck and
+#                   accentcheck
+#   make accentcheck
+#                   the accent recogniser (accents.c) on the glyphs in
+#                   accents/glyphs.txt; accentcheck-update rewrites it
+#   make accent-collect
+#                   play the walkthroughs to gather accents/glyphs.txt
 #   make collect FROM=folder
 #                   copy the pinned games found under folder into games/
 #                   (those of manifest.tsv and of pictures.tsv)
@@ -165,15 +171,46 @@ layout-collect: $(LAYOUTCHECK)
 	WALK_LAYOUTLOG=$(abspath $(BUILD)/out/layout) JOBS=$(JOBS) ./run_walkthroughs.sh
 	./layoutcollect.py $(BUILD)/out/layout $(LAYOUTCHECK) > layout/screens.txt
 
+# The accent recogniser (accents.c) on the glyphs the walkthroughs gave it
+# (accents/glyphs.txt, gathered by accent-collect): what it makes of each
+# glyph against what it made then.
+ACCENTCHECK := $(BUILD)/accentcheck
+$(ACCENTCHECK): accentcheck.c ../accents.c ../*.h | $(OBJDIR)
+	$(CC) $(INC) $(CFLAGS) $(WFLAGS) -o $@ accentcheck.c ../accents.c
+
+accentcheck: $(ACCENTCHECK)
+	@$(ACCENTCHECK) < accents/glyphs.txt > $(BUILD)/glyphs.txt
+	@if cmp -s $(BUILD)/glyphs.txt accents/glyphs.txt; then \
+		echo "accentcheck: $$(grep -vc '^font ' accents/glyphs.txt) glyphs same"; \
+	else \
+		diff accents/glyphs.txt $(BUILD)/glyphs.txt | head -40; \
+		echo "accentcheck: glyphs differ (diff accents/glyphs.txt $(BUILD)/glyphs.txt)"; \
+		exit 1; \
+	fi
+
+accentcheck-update: $(ACCENTCHECK)
+	$(ACCENTCHECK) < accents/glyphs.txt > $(BUILD)/glyphs.txt
+	mv $(BUILD)/glyphs.txt accents/glyphs.txt
+
+# Each distinct glyph once, under the font it was seen in.
+accent-collect:
+	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
+	rm -f $(BUILD)/out/accents.log && mkdir -p $(BUILD)/out
+	UNQUILL_ACCENTLOG=$(abspath $(BUILD)/out/accents.log) JOBS=$(JOBS) ./run_walkthroughs.sh
+	LC_ALL=C sort -u $(BUILD)/out/accents.log | LC_ALL=C sort -k2,2 -k1,1 | \
+		awk '$$2 != f { print "font " $$2; f = $$2 } { print $$1, $$3, $$4 }' \
+		> accents/glyphs.txt
+
 test:
 	@$(MAKE) --no-print-directory check
 	@$(MAKE) --no-print-directory walk
 	@$(MAKE) --no-print-directory findcheck
 	@$(MAKE) --no-print-directory layoutcheck
+	@$(MAKE) --no-print-directory accentcheck
 
 clean:
 	rm -rf $(BUILD)
 
-.PHONY: unquill_cli check update warnings check-headers collect clean pictures pictures-update walk walk-update findcheck findcheck-update layoutcheck layoutcheck-update layout-collect test
+.PHONY: unquill_cli check update warnings check-headers collect clean pictures pictures-update walk walk-update findcheck findcheck-update layoutcheck layoutcheck-update layout-collect accentcheck accentcheck-update accent-collect test
 
 -include $(OBJ:.o=.d)
