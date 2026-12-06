@@ -23,8 +23,8 @@
 #include <ctype.h>
 
 #include "unquill.h"
+#include "colours.h"
 #include "font.h"
-#include "glyphs.h"
 #include "output.h"
 #include "picture.h"
 #include "play.h"

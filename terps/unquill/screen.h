@@ -79,4 +79,5 @@ void clrscr(void);		/* CLS */
 
 void sysmess(uchar);		/* a system message, with a picture as the screen */
 void message(uchar);		/* MESSAGE: the same */
+
 #endif /* UNQUILL_SCREEN_H */

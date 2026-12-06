@@ -16,4 +16,5 @@ void beep(uchar pitch, uchar duration);	/* BEEP */
 #ifdef SPATTERLIGHT
 void win_beep_spectrum(int pitch, int duration);	/* the Glk library's */
 #endif
+
 #endif /* UNQUILL_INPUT_H */

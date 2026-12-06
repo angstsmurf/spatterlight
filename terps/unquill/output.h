@@ -39,4 +39,5 @@ void op_at_column(int col);
 /* A text whose columns are counted from 0 starts here: if the row already
  * has text, its leading space is kept (oneitem). */
 void op_text_from_column_0(void);
+
 #endif /* UNQUILL_OUTPUT_H */

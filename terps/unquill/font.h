@@ -31,4 +31,5 @@ void font_set_chars(ushort chars);	/* back to a font it was in */
 extern const char font_symbols[FONT_SYMBOL_COUNT + 1];
 
 void font_rows(uchar ch, uchar rows[8]);	/* a character's 8 rows */
+
 #endif /* UNQUILL_FONT_H */

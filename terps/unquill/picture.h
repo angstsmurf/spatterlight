@@ -13,4 +13,5 @@ void pic_relayout(void);	/* the window changed */
 int  picture_render(uchar loc, uchar *scr);	/* into a Spectrum screen */
 glui32 pic_flash_interval(void);
 void pic_flash_advance(glui32 ms);
+
 #endif /* UNQUILL_PICTURE_H */

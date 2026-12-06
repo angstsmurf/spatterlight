@@ -24,4 +24,5 @@ int probe_gfx(uchar ch);
  * put back, around spaces that end a row (op_pad_row). */
 int probe_glyph_mark(void);
 void probe_glyph_restore(int mark);
+
 #endif /* UNQUILL_PROBE_H */

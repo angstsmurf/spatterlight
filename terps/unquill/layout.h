@@ -76,4 +76,5 @@ void screen_plan(const screen_row *rows, int nrows, uchar plain, int glyphs,
 void screen_span(const screen_row *rows, int nrows, uchar plain, int page,
 		 int r, unsigned skip, struct rows_span *span);
 const char *rows_kind_name(enum rows_kind kind);
+
 #endif /* UNQUILL_LAYOUT_H */

@@ -852,7 +852,7 @@ narrower case, which that decision did not cover.
 - [ ] vises.c keeps `static uchar vm[0x10000]`, a private 64K copy of
       memory, because `zxmemory` starts at 0x5C00. With §3's 64K image it
       could work on a copy only when it needs to write.
-- [ ] **glyphs.c is two files joined by `#ifdef SPATTERLIGHT … #else …
+- [x] **glyphs.c is two files joined by `#ifdef SPATTERLIGHT … #else …
       #endif`** (160–836): the real drawing code and six stub functions
       for the CLI build. Put the stubs in `cli_glk.c` or a `glyphs_stub.c`
       listed in the test Makefile, and the `#ifdef` goes. Also separate:
@@ -861,6 +861,15 @@ narrower case, which that decision did not cover.
       `dropcaps[]`, `colour_memo[]`, the BMP writer `put16`/`put32`), and
       colours (`cpc_colour`, `cpc_inks`, `cpc_set_ink`, `C64Palette`,
       `cell_colours`), which belong with §6's attribute decoder.
+      *Done:* four files. glyphs.c (577) is the pictures, all of it inside
+      `#ifdef SPATTERLIGHT`; glyphs_stub.c the six stubs inside
+      `#ifndef SPATTERLIGHT`, so the Makefile's wildcard needs nothing;
+      glyph_shapes.c the shapes (`glyph_rows`, now in glyphs.h, the
+      Unicode and ASCII stand-ins); colours.c and a new colours.h the
+      palettes, `cpc_inks`, `cpc_set_ink`, `cpc_inks_reset` and
+      `cell_colours`, which uses layout.c's `cell_look`. `cpc_inks` was
+      only defined with SPATTERLIGHT, so a build without it didn't link;
+      it does now. The image cache stays in glyphs.c, the one user.
 - [x] Three FNV-style hashes: `fnv1a` (gamefix.c 114), `logic_hash`
       (parts.c 233), `memo_mix` (glyphs.c 498), plus `word_hash` in
       output.c and `fnv` in cli_glk.c. One `fnv1a(const uchar *, size_t)`

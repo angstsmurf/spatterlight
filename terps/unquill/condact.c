@@ -19,9 +19,9 @@
 #include <ctype.h>
 
 #include "unquill.h"
+#include "colours.h"
 #include "condact.h"
 #include "font.h"
-#include "glyphs.h"
 #include "input.h"
 #include "output.h"
 #include "play.h"

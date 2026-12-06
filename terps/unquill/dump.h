@@ -9,4 +9,5 @@
 
 void dump_tables(void);
 extern int dump_wanted;		/* -t was given */
+
 #endif /* UNQUILL_DUMP_H */

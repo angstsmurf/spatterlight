@@ -44,4 +44,5 @@ static inline int ascii_lower(char ch)
 {
     return (ch >= 'A' && ch <= 'Z') ? ch + 32 : ch;
 }
+
 #endif /* UNQUILL_CHARS_H */

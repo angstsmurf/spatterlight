@@ -37,8 +37,8 @@
 #include <string.h>
 
 #include "unquill.h"
+#include "colours.h"
 #include "font.h"
-#include "glyphs.h"
 #include "play.h"
 
 #define MAX_UNDOS 64

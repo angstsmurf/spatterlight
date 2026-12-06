@@ -32,4 +32,5 @@ struct runner {
 };
 extern struct runner runner;
 void runner_detect(ushort db);	/* after parse_header() */
+
 #endif /* UNQUILL_RUNNER_H */

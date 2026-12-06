@@ -25,4 +25,5 @@ glui32 gli_add_resource_from_path(glui32 usage, const char *path,
 extern char tempdir[];		/* the session's own temp folder, or "" */
 void gettempdir(void);		/* make tempdir; it goes at glk_exit() */
 #endif
+
 #endif /* UNQUILL_SETTINGS_H */

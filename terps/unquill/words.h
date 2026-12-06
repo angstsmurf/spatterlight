@@ -26,4 +26,5 @@ int edge_word(const char *left, int llen, const char *right, int rlen);
  * `next` the one after right. */
 int edge_joins(const char *left, int llen, const char *right, int rlen,
 	       char before, char next);
+
 #endif /* UNQUILL_WORDS_H */

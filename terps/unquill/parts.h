@@ -23,4 +23,5 @@ enum {				/* what save_origin_read() returns */
 };
 void save_origin_write(strid_t str);
 int save_origin_read(strid_t str, char *from, size_t cap);
+
 #endif /* UNQUILL_PARTS_H */

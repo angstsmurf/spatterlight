@@ -1,5 +1,6 @@
 /* glyphs.c: graphics characters, drop capitals and coloured cells as
- * inline pictures, written as TIFFs.
+ * inline pictures, written as TIFFs, with SPATTERLIGHT; glyphs_stub.c is
+ * what there is without it.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -8,15 +9,16 @@
 #include <unistd.h>
 
 #include "unquill.h"
+#include "colours.h"
 #include "c64_font.h"
 #include "cpc_font.h"
 #include "font.h"
 #include "glyphs.h"
 #include "layout.h"
-#include "runner.h"
 #include "screen.h"
 #include "settings.h"
-#include "zx_title.h"	/* ZXPalette */
+
+#ifdef SPATTERLIGHT
 
 /* --- Graphics characters as inline pictures ----------------------------- *
  * The Spectrum prints 128-143 as the ROM's block graphics, quarters of a
@@ -29,144 +31,6 @@
  * first time it is wanted, to the end of one temporary file that is kept for
  * the session, and drawn inline in the text: the set pixels in the text's
  * colour, the rest transparent, a square as tall as the font is big. */
-
-/* The eight rows of a graphics character's glyph: a block graphic, a UDG,
- * or a symbol the game's font draws as a graphic. */
-static void glyph_rows(uchar ch, uchar rows[8])
-{
-    int r;
-
-    if (arch == ARCH_CPC)
-    {
-	memcpy(rows, cpc_font + (ch - 0x20) * 8, 8);
-	return;
-    }
-    if (arch == ARCH_C64)
-    {
-	memcpy(rows, c64_font + (ch - C64_GLYPH + 0x40) * 8, 8);
-	return;
-    }
-    if (ch < 144)
-    {
-	/* Block graphics: bit 0 top right, 1 top left, 2 bottom right,
-	 * 3 bottom left. */
-	int b = ch - 128;
-	uchar top = (b & 2 ? 0xF0 : 0) | (b & 1 ? 0x0F : 0);
-	uchar bottom = (b & 8 ? 0xF0 : 0) | (b & 4 ? 0x0F : 0);
-	for (r = 0; r < 8; r++)
-	    rows[r] = r < 4 ? top : bottom;
-	return;
-    }
-    if (ch >= FONT_GLYPH)
-    {
-	font_rows((uchar)font_symbols[ch - FONT_GLYPH], rows);
-	return;
-    }
-    for (r = 0; r < 8; r++)
-	rows[r] = zmem(udgbase + (ch - 144) * 8 + r);
-}
-
-/* --- Graphics characters as Unicode characters ------------------------ *
- * A graphic whose glyph is exactly a shape Unicode has a character for is
- * printed as that character, in the text's own font, so that a frame of
- * them in Preformatted text keeps its columns: Diamond's box is drawn with
- * UDGs of lines along a cell's edges, and pictures each one cell wide don't
- * quite add up to the font's columns (their width is whole points).
- *
- * The shapes: the quarters of a cell (the Spectrum's block graphics, U+2580
- * on), a checkerboard (▒), and lines one or two pixels thick, across or
- * down the cell or meeting in it, as the box-drawing characters. A line
- * along an edge of the cell is taken as one through its middle: the box is
- * the same box, half a cell in. */
-
-#define ARM_L 1
-#define ARM_R 2
-#define ARM_U 4
-#define ARM_D 8
-
-/* The glyph of lines through row `r` and column `c` (counting from the left),
- * `t` pixels thick, with the given arms. */
-static void line_rows(int arms, int r, int c, int t, uchar rows[8])
-{
-    int y, x;
-
-    memset(rows, 0, 8);
-    for (y = 0; y < 8; y++)
-	for (x = 0; x < 8; x++)
-	{
-	    int in_row = y >= r && y < r + t, in_col = x >= c && x < c + t;
-	    int on = (in_row && (((arms & ARM_L) && x < c + t)
-				 || ((arms & ARM_R) && x >= c)))
-		  || (in_col && (((arms & ARM_U) && y < r + t)
-				 || ((arms & ARM_D) && y >= r)));
-	    if (on)
-		rows[y] |= (uchar)(0x80 >> x);
-	}
-}
-
-static glui32 rows_uni(const uchar rows[8])
-{
-    /* By arms: L 1, R 2, U 4, D 8. */
-    static const glui32 box[16] = {
-	0, 0, 0, 0x2500, 0, 0x2518, 0x2514, 0x2534,
-	0, 0x2510, 0x250C, 0x252C, 0x2502, 0x2524, 0x251C, 0x253C };
-    /* By quarters: top left 1, top right 2, bottom left 4, bottom right 8. */
-    static const glui32 quarter[16] = {
-	' ', 0x2598, 0x259D, 0x2580, 0x2596, 0x258C, 0x259E, 0x259B,
-	0x2597, 0x259A, 0x2590, 0x259C, 0x2584, 0x2599, 0x259F, 0x2588 };
-    static const int arm_sets[] = { 3, 12, 10, 9, 6, 5, 14, 13, 11, 7, 15 };
-    uchar want[8];
-    int r, c, t, k, q = 0;
-
-    for (r = 0; r < 8; r++)
-	if (rows[r] != rows[r < 4 ? 0 : 4])
-	    break;
-    if (r == 8)
-    {
-	for (k = 0; k < 2; k++)
-	{
-	    uchar half = rows[k * 4];
-	    if (half != 0 && half != 0xF0 && half != 0x0F && half != 0xFF)
-		break;
-	    q |= ((half & 0xF0) ? 1 : 0) << (k * 2);
-	    q |= ((half & 0x0F) ? 2 : 0) << (k * 2);
-	}
-	if (k == 2)
-	    return quarter[q];
-    }
-    for (r = 0; r < 8; r++)
-	if (rows[r] != ((r & 1) ? rows[1] : rows[0]))
-	    break;
-    if (r == 8 && ((rows[0] == 0xAA && rows[1] == 0x55)
-		   || (rows[0] == 0x55 && rows[1] == 0xAA)))
-	return 0x2592;	/* ▒ */
-    for (k = 0; k < (int)(sizeof arm_sets / sizeof arm_sets[0]); k++)
-	for (t = 1; t <= 2; t++)
-	    for (r = 0; r + t <= 8; r++)
-		for (c = 0; c + t <= 8; c++)
-		{
-		    line_rows(arm_sets[k], r, c, t, want);
-		    if (!memcmp(want, rows, 8))
-			return box[arm_sets[k]];
-		}
-    return 0;
-}
-
-/* The character a graphics character's glyph is, or 0. */
-glui32 glyph_uni(uchar ch)
-{
-    uchar rows[8];
-
-    if (ch < 128 || (arch == ARCH_C64 && ch >= C64_GLYPH + 0x40)
-	|| (arch == ARCH_SPECTRUM && ch >= 144 && ch < FONT_GLYPH
-	    && udgbase < 0x5C00)
-	|| (arch == ARCH_SPECTRUM && ch >= FONT_GLYPH + FONT_SYMBOL_COUNT))
-	return 0;
-    glyph_rows(ch, rows);
-    return rows_uni(rows);
-}
-
-#ifdef SPATTERLIGHT
 
 #include "gi_blorb.h"
 
@@ -555,71 +419,6 @@ static void colour_letter_rows(unsigned short cell, uchar rows[8])
     font_rows((uchar)ch, rows);
 }
 
-/* The C64's colours, as VICE shows them (its "pepto" palette). */
-static const glui32 C64Palette[16] = {
-    0x000000, 0xFFFFFF, 0x68372B, 0x70A4B2, 0x6F3D86, 0x588D43, 0x352879,
-    0xB8C76F, 0x6F4F25, 0x433900, 0x9A6759, 0x444444, 0x6C6C6C, 0x9AD284,
-    0x6C5EB5, 0x959595
-};
-
-/* The CPC's 27 colours, as MAME shows them: firmware colour n is green
- * n / 9, red n / 3 % 3 and blue n % 3, each off, half (0x60) or full. */
-static glui32 cpc_colour(uchar n)
-{
-    static const glui32 level[3] = { 0x00, 0x60, 0xFF };
-
-    return level[n / 3 % 3] << 16 | level[n / 9] << 8 | level[n % 3];
-}
-
-/* The inks of pens 0-3: blue, bright yellow, bright cyan and bright red
- * are the firmware's own, for the runners that leave them. */
-uchar cpc_inks[4] = { 1, 24, 20, 6 };
-
-void cpc_inks_reset(void)
-{
-    static const uchar firmware[4] = { 1, 24, 20, 6 };
-    int i;
-
-    for (i = 0; i < 4; i++)
-	cpc_inks[i] = firmware[i];
-    if (arch == ARCH_CPC && runner.cpc.inks)
-	for (i = 0; i < 4; i++)
-	    cpc_set_ink((uchar)i, zmem((ushort)(0x1BCC + i)));
-}
-
-/* SCR SET INK: colours 27-31 are the hardware's spare codes, which show
- * white, purple, pastel yellow, blue and sea green. Pens above 3 don't
- * show in mode 1. */
-void cpc_set_ink(uchar pen, uchar colour)
-{
-    static const uchar spare[5] = { 13, 7, 25, 1, 19 };
-
-    colour &= 0x1F;
-    if (pen < 4)
-	cpc_inks[pen] = colour > 26 ? spare[colour - 27] : colour;
-}
-
-/* A cell's ink and paper as shown, reverse or inverse swapping them. */
-static void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
-{
-    struct cell_look look = cell_look(attr);
-
-    if (arch == ARCH_C64)
-    {
-	*ink = C64Palette[look.ink];
-	*paper = C64Palette[look.paper];
-    }
-    else if (arch == ARCH_CPC)
-    {
-	*ink = cpc_colour(cpc_inks[look.ink & 3]);
-	*paper = cpc_colour(cpc_inks[look.paper & 3]);
-    }
-    else
-    {
-	*ink = ZXPalette[look.ink + 8 * look.bright];
-	*paper = ZXPalette[look.paper + 8 * look.bright];
-    }
-}
 
 static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 				 int ncols, uchar plain, int solid)
@@ -775,100 +574,4 @@ int draw_colour_margin(const screen_row *rows, int nrows, int col,
 				 (glui32)(cellh * nrows + 0.5)) != 0;
 }
 
-#else
-
-int draw_colour_cells(const screen_row *rows, int nrows, int col,
-		      int ncols, uchar plain, int solid)
-{
-    (void)solid;
-    (void)rows;
-    (void)nrows;
-    (void)col;
-    (void)ncols;
-    (void)plain;
-    return 0;
-}
-
-int draw_colour_margin(const screen_row *rows, int nrows, int col,
-		       int ncols, uchar plain)
-{
-    (void)rows;
-    (void)nrows;
-    (void)col;
-    (void)ncols;
-    (void)plain;
-    return 0;
-}
-
-int glyph_drawable(uchar ch)
-{
-    (void)ch;
-    return 0;
-}
-
-void glyph_font_changed(void)
-{
-}
-
-void glyphs_forget(void)
-{
-}
-
-int draw_glyph(uchar ch)
-{
-    (void)ch;
-    return 0;
-}
-
-int draw_glyph_cell(uchar ch)
-{
-    (void)ch;
-    return 0;
-}
-
-int draw_dropcap(uchar top, uchar bottom)
-{
-    (void)top;
-    (void)bottom;
-    return 0;
-}
-
-#endif
-
-/* A graphics character where it can't be drawn: the C64's lines and
- * corners as the nearest characters, which keep Yellow Peril's title box a
- * box, the CPC's likewise, and the rest as '?'. */
-char glyph_ascii(uchar ch)
-{
-    int sc = ch - C64_GLYPH + 0x40;
-
-    if (arch == ARCH_CPC && ch >= 0x80 && ch < 0xA0)
-    {
-	int b = ch & 0x0F;
-
-	if (ch < 0x90)
-	    return b ? '#' : ' ';
-	if ((b & 5) && (b & 10))
-	    return '+';
-	return b & 5 ? '|' : '-';
-    }
-    if (arch == ARCH_CPC)
-	return '#';
-    if (arch != ARCH_C64 || ch < C64_GLYPH || sc > 0x7F)
-	return '?';
-    switch (sc)
-    {
-    case 0x40: case 0x43: case 0x44: case 0x45: case 0x46: case 0x52:
-    case 0x63: case 0x64: case 0x6F: case 0x77:
-	return '-';
-    case 0x42: case 0x47: case 0x48: case 0x54: case 0x59: case 0x5D:
-    case 0x65: case 0x67: case 0x74:
-	return '|';
-    case 0x49: case 0x4A: case 0x4B: case 0x55: case 0x5B: case 0x6B:
-    case 0x6D: case 0x6E: case 0x70: case 0x71: case 0x72: case 0x73:
-    case 0x7D:
-	return '+';
-    default:
-	return '#';
-    }
-}
+#endif /* SPATTERLIGHT */

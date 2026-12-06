@@ -14,4 +14,5 @@ int wedge_note(void);
 int wedge_room(void);
 void wedge_objects(void);
 int wedge_inventory(void);
+
 #endif /* UNQUILL_WEDGE_H */
