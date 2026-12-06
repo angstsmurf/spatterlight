@@ -8,10 +8,15 @@
 #include <stddef.h>
 #include <stdint.h>
 
+/* Where the C64 runner has the database: the byte before its header, as
+ * find_database() gives it (the header is one byte longer than an early
+ * Spectrum's). The loaders lay each game down so it is there. */
+#define C64_DB		0x804
+
 /* Unpack a C64 program (`len` bytes, its 2-byte load address in front) and
  * search it for a Quill database. Returns the 64K image holding it, which
  * the caller frees, with *shift the amount that puts the database at
- * 0x804 and *moved the offset of a page the game moves down to 0x800, or
+ * C64_DB and *moved the offset of a page the game moves down to 0x800, or
  * -1. Returns NULL if no database turns up. */
 uint8_t *c64_find_quill(const uint8_t *prg, long len, long *shift,
 			long *moved);

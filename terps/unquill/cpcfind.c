@@ -51,7 +51,7 @@ int amsdos_header(const uchar *h)
 
     for (i = 0; i < 67; i++)
 	sum += h[i];
-    return sum && (sum & 0xFFFF) == (unsigned)(h[67] | h[68] << 8);
+    return sum && (sum & 0xFFFF) == le16(h + 67);
 }
 
 /* --- A database looked for anywhere -------------------------------------- */
@@ -260,15 +260,15 @@ int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 	switch (id)
 	{
 	case 0x10: skip = 4;  if (pos + 4 > end) goto done;
-	    dlen = raw[pos + 2] | (size_t)raw[pos + 3] << 8; break;
+	    dlen = le16(raw + pos + 2); break;
 	case 0x11: skip = 18; if (pos + 18 > end) goto done;
-	    dlen = raw[pos + 15] | (size_t)raw[pos + 16] << 8 | (size_t)raw[pos + 17] << 16; break;
+	    dlen = le24(raw + pos + 15); break;
 	case 0x14: skip = 10; if (pos + 10 > end) goto done;
-	    dlen = raw[pos + 7] | (size_t)raw[pos + 8] << 8 | (size_t)raw[pos + 9] << 16; break;
+	    dlen = le24(raw + pos + 7); break;
 	case 0x12: pos += 4; continue;	/* pure tone */
 	case 0x13: if (pos < end) pos += 1 + 2 * (size_t)raw[pos]; continue;	/* pulses */
 	case 0x15: if (pos + 8 > end) goto done;	/* direct recording */
-	    pos += 8 + (raw[pos + 5] | (size_t)raw[pos + 6] << 8 | (size_t)raw[pos + 7] << 16);
+	    pos += 8 + le24(raw + pos + 5);
 	    continue;
 	case 0x20: pos += 2; continue;	/* pause */
 	case 0x21: case 0x30: if (pos < end) pos += 1 + raw[pos]; continue;	/* group, text */
@@ -276,15 +276,13 @@ int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 	case 0x24: pos += 2; continue;	/* loop start */
 	case 0x2A: case 0x2B: case 0x19:	/* stop if 48K, signal level, generalized */
 	    if (pos + 4 > end) goto done;
-	    pos += 4 + (raw[pos] | (size_t)raw[pos + 1] << 8 | (size_t)raw[pos + 2] << 16
-			| (size_t)raw[pos + 3] << 24);
+	    pos += 4 + (le24(raw + pos) | (size_t)raw[pos + 3] << 24);
 	    continue;
 	case 0x31: if (pos + 1 < end) pos += 2 + raw[pos + 1]; continue;	/* message */
-	case 0x32: if (pos + 1 < end) pos += 2 + (raw[pos] | (size_t)raw[pos + 1] << 8); continue;
+	case 0x32: if (pos + 1 < end) pos += 2 + le16(raw + pos); continue;
 	case 0x33: if (pos < end) pos += 1 + 3 * (size_t)raw[pos]; continue;	/* hardware */
 	case 0x35: if (pos + 20 > end) goto done;	/* custom info */
-	    pos += 20 + (raw[pos + 16] | (size_t)raw[pos + 17] << 8 | (size_t)raw[pos + 18] << 16
-			 | (size_t)raw[pos + 19] << 24);
+	    pos += 20 + (le24(raw + pos + 16) | (size_t)raw[pos + 19] << 24);
 	    continue;
 	case 0x5A: pos += 9; continue;	/* glue */
 	default: goto done;
@@ -297,10 +295,10 @@ int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 	 * data follows it. A turbo block whose sync pulses are a one bit (the
 	 * last block of Prison Blues: 1667 and 1825 T) holds that zero bit as
 	 * its first data bit: drop the ones before it and it. */
-	if (id == 0x11 && (raw[pos - dlen - 16] | raw[pos - dlen - 15] << 8)
-		+ (raw[pos - dlen - 14] | raw[pos - dlen - 13] << 8)
-		> (raw[pos - dlen - 12] | raw[pos - dlen - 11] << 8)
-		+ (raw[pos - dlen - 10] | raw[pos - dlen - 9] << 8))
+	if (id == 0x11 && le16(raw + pos - dlen - 16)
+		+ le16(raw + pos - dlen - 14)
+		> le16(raw + pos - dlen - 12)
+		+ le16(raw + pos - dlen - 10))
 	{
 	    size_t bit = 0, nbits = dlen * 8;
 
@@ -342,8 +340,8 @@ int cpc_cdt_find(const uchar *raw, size_t end, cpc_found_fn found, void *ctx)
 
 	    rec_binary = (h[18] & 0x0E) == 2;
 	    rec_last = h[17] != 0;
-	    rec_len = h[19] | h[20] << 8;
-	    rec_at = h[21] | h[22] << 8;
+	    rec_len = le16(h + 19);
+	    rec_at = le16(h + 21);
 	    if (h[23])	/* a file's first record: a fresh image */
 		memset(t.img, 0, 0x10000);
 	    have_header = 1;
@@ -441,7 +439,7 @@ static int cpc_unrun(uchar *img, unsigned exec)
     for (i = 0; i < sizeof copier; i++)
 	if (copier[i] != 0xFF && img[exec + i] != copier[i])
 	    return 0;
-    code = img[exec + 2] | img[exec + 3] << 8;
+    code = le16(img + exec + 2);
     if (code + sizeof unpacker > 0x10000)
 	return 0;
     for (i = 0; i < sizeof unpacker; i++)
@@ -449,9 +447,9 @@ static int cpc_unrun(uchar *img, unsigned exec)
 	    return 0;
     if (img[code + 19] != 0xFF)	/* (ix-1): a real 0xFF in the code */
 	return 0;
-    ix = img[code + 2] | img[code + 3] << 8;
-    hl = img[code + 5] | img[code + 6] << 8;
-    stop = img[code + 8] | img[code + 9] << 8;
+    ix = le16(img + code + 2);
+    hl = le16(img + code + 5);
+    stop = le16(img + code + 8);
     mark = img[code + 14];
     if (!(out = malloc(0x10000)))
 	return 0;
@@ -524,11 +522,11 @@ static int cpc_unrun_b000(uchar *img, unsigned exec)
     p = img + at + 0x59;
     m1 = p[0];
     m2 = p[1];
-    src = p[2] | p[3] << 8;
-    dst = p[4] | p[5] << 8;
-    n = (p[6] | p[7] << 8) + 1u;
-    ix = p[10] | p[11] << 8;
-    hl = p[12] | p[13] << 8;
+    src = le16(p + 2);
+    dst = le16(p + 4);
+    n = le16(p + 6) + 1u;
+    ix = le16(p + 10);
+    hl = le16(p + 12);
     if (src + n > 0x10000 || dst + n > 0x10000 || hl <= dst || ix <= dst)
 	return 0;
     if (!(out = malloc(0x10000)))
@@ -654,7 +652,7 @@ static int z128_unpack(uchar *mem, unsigned at, const uchar *d, size_t len,
     if (len < 4 || at + len > 0x10000)
 	return 0;
     memcpy(mem + at, d, len);
-    packed = d[0] | (size_t)d[1] << 8;
+    packed = le16(d);
     if (packed + 2 > len)
 	return 0;
     hl = (long)(at + packed);
@@ -697,9 +695,9 @@ static size_t z128_file(const struct cpm_volume *vol, const char *name,
 	if (memcmp(this, name, 11))
 	    continue;
 	n = cpm_read(vol, i, buf, 0x10000 + 0x400, NULL);
-	flen = buf[16] | (size_t)buf[17] << 8;
+	flen = le16(buf + 16);
 	if (n < 128 || memcmp(buf, "PLUS3DOS\x1a", 9) || buf[15] != 3
-	    || (unsigned)(buf[18] | buf[19] << 8) != at || !flen
+	    || le16(buf + 18) != at || !flen
 	    || flen > n - 128)
 	    return 0;
 	*body = buf + 128;
@@ -827,9 +825,9 @@ int cpc_dsk_find(const uchar *raw, size_t len, cpc_found_fn found,
 	memset(img, 0, 0x10000);
 	if (amsdos_header(data) && (data[18] & 0x0E) == 2)
 	{
-	    exec = data[26] | data[27] << 8;
-	    img_put(img, data[21] | data[22] << 8, data + 128,
-		    (size_t)(data[64] | data[65] << 8));
+	    exec = le16(data + 26);
+	    img_put(img, le16(data + 21), data + 128,
+		    le16(data + 64));
 	    if (cpc_db_fits(img)
 		|| ((cpc_unrun(img, exec) || cpc_unrun_b000(img, exec)
 		     || cpc_unrun_xn(img, exec))

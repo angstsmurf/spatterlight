@@ -435,7 +435,7 @@ static void c64_save_pack(uchar *buf)
 static int c64_save_fits(const uchar *buf)
 {
     return c64_save_sum(buf)
-	   == (unsigned)(buf[C64_SAVE_LEN - 2] | buf[C64_SAVE_LEN - 1] << 8);
+	   == le16(buf + C64_SAVE_LEN - 2);
 }
 
 static void c64_save_unpack(const uchar *buf)

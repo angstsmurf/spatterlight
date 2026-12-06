@@ -424,7 +424,7 @@ ushort find_database(void)
     case ARCH_CPC:
 	return CPC_DB;
     case ARCH_C64:
-	return C64_HEADER; /* load_c64.c moves it there; a VICE snapshot has it there */
+	return C64_DB; /* load_c64.c moves it there; a VICE snapshot has it there */
     default:
 	sig = zx_find_signature(zxmemory);
 	if (!sig)

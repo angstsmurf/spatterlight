@@ -177,7 +177,7 @@ ushort zx_find_signature(const uchar *mem)
 
 	if (p[0] != 0x01 || p[1] != 0x0C || p[2] != 0x00 || p[3] != 0x11 || p[6] != 0xCD)
 	    continue;
-	at = (ushort)(p[4] | p[5] << 8);
+	at = (ushort)le16(p + 4);
 	if (at > n && at < 0xFF00)
 	    return at;
     }
@@ -282,25 +282,25 @@ int zx_tape_block(const uchar *raw, size_t filelen, int tap, size_t *pos,
 	{
 	case 0: /* a .tap block */
 	    if (p + 2 > filelen) return 0;
-	    *dlen = raw[p] | ((size_t)raw[p+1] << 8);
+	    *dlen = le16(raw + p);
 	    *data = raw + p + 2;
 	    p += 2 + *dlen;
 	    break;
 	case 0x10: /* Standard Speed Data Block: pause(2) + len(2) + data */
 	    if (p + 4 > filelen) return 0;
-	    *dlen = raw[p+2] | ((size_t)raw[p+3] << 8);
+	    *dlen = le16(raw + p+2);
 	    *data = raw + p + 4;
 	    p += 4 + *dlen;
 	    break;
 	case 0x11: /* Turbo Speed Data Block: 15 params + len(3) + data */
 	    if (p + 18 > filelen) return 0;
-	    *dlen = raw[p+15] | ((size_t)raw[p+16] << 8) | ((size_t)raw[p+17] << 16);
+	    *dlen = le24(raw + p+15);
 	    *data = raw + p + 18;
 	    p += 18 + *dlen;
 	    break;
 	case 0x14: /* Pure Data Block: 7 params + len(3) + data */
 	    if (p + 10 > filelen) return 0;
-	    *dlen = raw[p+7] | ((size_t)raw[p+8] << 8) | ((size_t)raw[p+9] << 16);
+	    *dlen = le24(raw + p+7);
 	    *data = raw + p + 10;
 	    p += 10 + *dlen;
 	    /* A byte or two between a header and its block is part of the
@@ -319,15 +319,14 @@ int zx_tape_block(const uchar *raw, size_t filelen, int tap, size_t *pos,
 	case 0x30: if (p < filelen) p += 1 + raw[p]; continue; /* Text Description */
 	case 0x31: if (p + 1 < filelen) p += 2 + raw[p+1]; continue; /* Message */
 	case 0x32: /* Archive Info: len(2) + data */
-	    if (p + 1 < filelen) { size_t l = raw[p] | ((size_t)raw[p+1] << 8); p += 2 + l; }
+	    if (p + 1 < filelen) { size_t l = le16(raw + p); p += 2 + l; }
 	    continue;
 	case 0x33: /* Hardware Type: count + count*3 bytes */
 	    if (p < filelen) p += 1 + (size_t)raw[p] * 3;
 	    continue;
 	case 0x35: /* Custom Info Block: id(16) + len(4) + data */
 	    if (p + 20 <= filelen) {
-		size_t l = raw[p+16] | ((size_t)raw[p+17] << 8) |
-			   ((size_t)raw[p+18] << 16) | ((size_t)raw[p+19] << 24);
+		size_t l = le24(raw + p+16) | ((size_t)raw[p+19] << 24);
 		p += 20 + l;
 	    }
 	    continue;
@@ -421,7 +420,7 @@ int zx_basic_code_loads(const uchar *prog, size_t len, size_t vars,
     {
 	int quoted = 0, load = 0;
 
-	end = at + 4 + (prog[at+2] | ((size_t)prog[at+3] << 8));
+	end = at + 4 + le16(prog + at+2);
 	if (end > len)
 	    end = len;
 	for (i = at + 4; i < end; i++)
@@ -483,7 +482,7 @@ void zx_basic_chars(const uchar *prog, size_t len, size_t vars,
 	len = vars;
     while (at + 4 <= len)
     {
-	end = at + 4 + (prog[at+2] | ((size_t)prog[at+3] << 8));
+	end = at + 4 + le16(prog + at+2);
 	if (end > len)
 	    end = len;
 	for (i = at + 4; i + 13 < end; i++)
@@ -581,7 +580,7 @@ void zx_lumpsoft(uchar *img)
     if (!code_at(img, 0x10000, 0xFB00, run, PAT_LEN(run))
 	|| !code_at(img, 0x10000, 0xFBB7, code, PAT_LEN(code)))
 	return;
-    from = img[0xFBB8] | img[0xFBB9] << 8;
+    from = le16(img + 0xFBB8);
     /* The inner loop runs C times first, then 256 times for each of B - 1. */
     len = (img[0xFBBB] ? img[0xFBBB] : 256)
 	+ 256 * (unsigned)((img[0xFBBC] ? img[0xFBBC] : 256) - 1);
@@ -766,7 +765,7 @@ int zx_mf3_unpack(uchar *img, const uchar *data, size_t len)
     for (i = 0; i < len && at < 0x10000; )
 	if (len - i >= 6 && !memcmp(data + i + 3, mark, sizeof(mark)))
 	{
-	    size_t n = data[i] | (size_t)data[i + 1] << 8;
+	    size_t n = le16(data + i);
 
 	    if (n > 0x10000 - at)
 		n = 0x10000 - at;
@@ -945,7 +944,7 @@ int trd_boot_image(const uchar *raw, size_t len, uchar *img)
 
 	if (e[0] == 1 || e[8] != 'B' || at >= len)
 	    continue;
-	blen = (size_t)(e[9] | e[10] << 8);
+	blen = le16(e + 9);
 	if (blen > len - at)
 	    blen = len - at;
 	/* The boot itself is read first; its reads go on from there. */
@@ -962,7 +961,7 @@ int trd_boot_image(const uchar *raw, size_t len, uchar *img)
 		break;
 	    if (nb > len - from)
 		nb = len - from;
-	    img_put(img, p[1] | p[2] << 8, raw + from, nb);
+	    img_put(img, le16(p + 1), raw + from, nb);
 	    sector += p[9];
 	    reads++;
 	    i += PAT_LEN(read_call) - 1;

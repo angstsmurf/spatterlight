@@ -119,14 +119,17 @@ BASIC parser and the database checks.
       `list_formats()` prints it for `usage()`. parts.c's `same_extension`
       is another question (a set of parts may mix .sna and .z80) and
       stays; babel's claim code is babel's.*
-- [ ] **Byte order helpers are redefined locally:** `W16` (load.c 480,
+- [x] **Byte order helpers are redefined locally:** `W16` (load.c 480,
       cpcfind.c 31 and 68), `W` (load.c 958, cpcfind.c 1033), `img_word`
       (cpcfind.c 170), `safe_word` (c64find.c 21), `probe_word` (load.c
       1345), and `x | y << 8` inline in about thirty places. One
       `static inline unsigned le16(const uchar *p)` in a shared header.
-      *Partly done: `W16` and both `W`s are gone (zxfind.c uses
-      codescan.h's `le16`); `img_word`, `safe_word`, `probe_word` and the
-      inline forms remain.*
+      *Done: `W16` and both `W`s are gone, and the inline forms in the
+      finders, load_disk.c and playgame.c are codescan.h's `le16` (or
+      `le24`, new, for TZX lengths). `img_word`, `safe_word` and
+      `probe_word` stay: each is a bounded read that gives -1 outside its
+      buffer, not a byte-order helper. wedge.c's one `prg[0] | prg[1] << 8`
+      is left; it does not include codescan.h.*
 - [ ] **`probe_byte`/`probe_word`/`probe_in_ram`** (1338–1355) are "zmem
       that returns -1 instead of dying". unquill.c's runner scans need the
       same thing and work round it with `zxmemory + (a - mem_base)`. Export
@@ -143,11 +146,11 @@ BASIC parser and the database checks.
       `die()`.
       *Done: `open_main_window()` in unquill.c, which says so on stderr
       and calls `glk_exit()` (`die()` would print to no window).*
-- [ ] `C64_HEADER 0x804` (load.c 301), a bare `0x804` in `find_database`
+- [x] `C64_HEADER 0x804` (load.c 301), a bare `0x804` in `find_database`
       (1940), and in gamefix.c `C64_DB 0x0804` with `C64_HEADER 0x0805`
       (the same name, another value). Name them once in c64find.h.
-      *Partly: `C64_HEADER` is in loaders.h now and `find_database` uses
-      it; gamefix.c's pair is still its own.*
+      *Done: `C64_DB` in c64find.h, used by c64find.c, the loaders,
+      `find_database` and gamefix.c (whose `C64_HEADER` is `C64_DB + 1`).*
 - [x] Small: `parts[16]` and `held[16]` in `load_zx_tape` should use
       `TAPE_PARTS_MAX`/a named constant; `mgt_file` computes the directory
       entry address that `load_mgt` computes again (1757, 1797); the long

@@ -34,8 +34,8 @@ static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
     }
     else if (!memcmp(data, "PLUS3DOS\x1a", 9))
     {
-	unsigned at = data[18] | data[19] << 8;
-	size_t flen = (size_t)(data[16] | data[17] << 8);
+	unsigned at = le16(data + 18);
+	size_t flen = le16(data + 16);
 	ushort sig;
 
 	if (data[15] != 3 || flen > n - 128)
@@ -173,12 +173,12 @@ void load_trd(void)
 	if (e[0] == 1 || e[8] != 'C')
 	    continue;	/* deleted, or not code */
 	at = (size_t)(e[15] * 16 + e[14]) * TRD_SECTOR;
-	len = (size_t)(e[11] | e[12] << 8);
+	len = le16(e + 11);
 	if (at >= end)
 	    continue;
 	if (len > end - at)
 	    len = end - at;
-	img_put(img, e[9] | e[10] << 8, raw + at, len);
+	img_put(img, le16(e + 9), raw + at, len);
     }
     sig = zx_find_signature(img);
     if (!sig && trd_boot_image(raw, end, img))

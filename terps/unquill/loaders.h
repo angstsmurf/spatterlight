@@ -8,6 +8,7 @@
 #define UNQUILL_LOADERS_H
 
 #include "zxfind.h"
+#include "c64find.h"
 
 /* The most parts a tape or disk is taken to hold. */
 #define TAPE_PARTS_MAX ZX_TAPE_PARTS_MAX
@@ -16,9 +17,6 @@
  * copies of one part have it alike (King Kong Quest, whose copies differ in
  * a byte further on); two parts don't. */
 #define DB_HEADER_LEN	26
-
-/* The C64 database's header, where load_c64.c moves it. */
-#define C64_HEADER	0x804
 
 /* A tape or disk may hold a game in parts (Bugsy, Wolfman) or several
  * games (Time and Space): each database is a part, and tape_part is the one

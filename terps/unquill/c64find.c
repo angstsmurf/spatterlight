@@ -23,7 +23,7 @@ static long safe_word(uchar *img, long size, long idx)
 {
     if (idx < 0 || idx + 1 >= size)
 	return -1;
-    return img[idx] | (img[idx + 1] << 8);
+    return le16(img + idx);
 }
 
 /* Whether a C64 text character is one a game would write: a printable
@@ -77,7 +77,7 @@ static int c64_text_clean(uchar *img, long size, long idx)
  * are all 0, and the bytes they then lead to can happen to decode. */
 static int c64_text_ptr(long ptr)
 {
-    return ptr > 0x804 && ptr < 0x10000;
+    return ptr > C64_DB && ptr < 0x10000;
 }
 
 /* Whether the n pointers of a table at offset idx each point higher than
@@ -160,12 +160,12 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
     long H, n;
     for (n = 0; n <= 0x2000; n++)
     {
-	H = n ? n - 1 : 0x804;
-	if (n && H == 0x804)
+	H = n ? n - 1 : C64_DB;
+	if (n && H == C64_DB)
 	    continue;
-	if (c64_db_at(img, size, H, 0x804 - H))
+	if (c64_db_at(img, size, H, C64_DB - H))
 	{
-	    *shift = 0x804 - H;
+	    *shift = C64_DB - H;
 	    return 1;
 	}
     }
@@ -180,7 +180,7 @@ static int c64_find_db_shift(uchar *img, long size, long *shift)
  * to the page's offset on success. */
 static int c64_find_moved_page(uchar *img, long *shift, long *from)
 {
-    long S = (img[0] | (img[1] << 8)) - 2, page;
+    long S = (long)le16(img) - 2, page;
 
     for (page = 0x900; page < 0x10000; page += 0x100)
 	if (page - S >= 0 && page - S + 0x100 <= 0x10000 &&
@@ -200,12 +200,12 @@ static int c64_find_moved_page(uchar *img, long *shift, long *from)
  * program. Returns 0 if it does not count. */
 static long c64_mover_pages(uchar *img, long len, long i)
 {
-    long load = img[0] | (img[1] << 8), hi = load - 2 + i + 5, j, k;
+    long load = le16(img), hi = load - 2 + i + 5, j, k;
 
     for (j = i + 6; j + 3 <= len && j < i + 24; j++)
-	if (img[j] == 0xEE && (img[j + 1] | (img[j + 2] << 8)) == hi)
+	if (img[j] == 0xEE && le16(img + j + 1) == hi)
 	    for (k = j + 3; k + 5 <= len && k < j + 16; k++)
-		if (img[k] == 0xAD && (img[k + 1] | (img[k + 2] << 8)) == hi
+		if (img[k] == 0xAD && le16(img + k + 1) == hi
 		    && img[k + 3] == 0xC9)
 		    return img[k + 4] > 0x08 ? img[k + 4] - 0x08 : 0;
     return 0;
@@ -217,7 +217,7 @@ static long c64_mover_pages(uchar *img, long len, long i)
 static long c64_moved_block(uchar *img, long len, uchar *out, long i,
 			    long pages)
 {
-    long load = img[0] | (img[1] << 8), src = img[i + 1] | (img[i + 2] << 8);
+    long load = le16(img), src = le16(img + i + 1);
     long end = load + len - 2, n = pages * 0x100;
     uchar *m;
 
@@ -253,7 +253,7 @@ static long c64_moved_block(uchar *img, long len, uchar *out, long i,
  * onto the rest of the program, which is in place. */
 static long c64_moved_program(uchar *img, long len, uchar *out)
 {
-    long load = img[0] | (img[1] << 8), i, from, pages, moved;
+    long load = le16(img), i, from, pages, moved;
 
     for (i = 2; i + 6 <= len; i++)
     {
@@ -286,7 +286,7 @@ static long c64_moved_program(uchar *img, long len, uchar *out)
  * program, loaded at 0x801, to `out` and returns its length, or 0. */
 static long c64_embedded_basic(uchar *img, long len, uchar *out)
 {
-    long load = img[0] | (img[1] << 8), i, j;
+    long load = le16(img), i, j;
 
     for (i = 0x900 - load + 2; i + 16 < len; i++)
     {
@@ -298,7 +298,7 @@ static long c64_embedded_basic(uchar *img, long len, uchar *out)
 	    continue;
 	while (j < len && j < i + 80 && img[j])
 	    j++;
-	if (j >= len || img[j] || (img[i] | (img[i + 1] << 8)) < 0x801 + (j + 1 - i))
+	if (j >= len || img[j] || le16(img + i) < 0x801 + (j + 1 - i))
 	    continue;
 	out[0] = 0x01;
 	out[1] = 0x08;
@@ -463,7 +463,7 @@ int c64_t64_entries(const uint8_t *raw, long filelen)
 
     if (filelen < 96)
 	return 0;
-    entries = raw[34] | (raw[35] << 8);
+    entries = le16(raw + 34);
     if (entries > (filelen - 64) / 32)
 	entries = (int)((filelen - 64) / 32);
     return entries > 0 ? entries : 1;
@@ -472,7 +472,7 @@ int c64_t64_entries(const uint8_t *raw, long filelen)
 /* Where the data of the T64 directory entry at e starts. */
 static long t64_offset(const uint8_t *e)
 {
-    return e[8] | (e[9] << 8) | ((long)e[10] << 16) | ((long)e[11] << 24);
+    return (long)(le24(e + 8) | (unsigned long)e[11] << 24);
 }
 
 uint8_t *c64_t64_program(const uint8_t *raw, long filelen, int n,
@@ -493,7 +493,7 @@ uint8_t *c64_t64_program(const uint8_t *raw, long filelen, int n,
     entry = raw + 64 + 32 * n;
     if (n && !entry[0])
 	return NULL;
-    start   = entry[2] | (entry[3] << 8);
+    start   = le16(entry + 2);
     dataoff = t64_offset(entry);
     if (dataoff < 96 || dataoff >= filelen)
 	return NULL;

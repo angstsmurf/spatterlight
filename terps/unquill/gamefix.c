@@ -51,6 +51,7 @@
 
 #include <string.h>
 #include "unquill.h"
+#include "c64find.h"
 
 /* C64 Quill condition and action numbers used below. */
 enum { C_AT = 0, C_PRESENT = 4, C_CARRIED = 8 };
@@ -87,8 +88,7 @@ static const struct entry ios_new[] = {
     ENTRY(2, 255, 1, ios_south),	/* S */
 };
 
-#define C64_DB 0x0804		/* what find_database() gives (C64: header - 1) */
-#define C64_HEADER 0x0805	/* where the database header starts */
+#define C64_HEADER (C64_DB + 1)	/* where the database header starts */
 #define C64_RESPTAB 0x0809	/* the header's response table pointer */
 #define C64_OBJMAP 0x081B	/* its pointer to the objects' words */
 #define C64_TOP 0x081D		/* its top of free memory */

@@ -29,6 +29,12 @@ static inline unsigned le16(const unsigned char *p)
     return p[0] | (unsigned)p[1] << 8;
 }
 
+/* The little-endian three-byte length at p (a TZX block's). */
+static inline unsigned long le24(const unsigned char *p)
+{
+    return le16(p) | (unsigned long)p[2] << 16;
+}
+
 /* Whether the n bytes of pat are at offset `at` of buf, which is len bytes
  * long. */
 static inline int code_at(const unsigned char *buf, size_t len, size_t at,

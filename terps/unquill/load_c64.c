@@ -21,7 +21,7 @@
 
 /* Unpack a C64 program (`len` bytes, its 2-byte load address in front)
  * and, if a Quill database turns up in it, lay it down as C64 memory with
- * the database at C64_HEADER. Returns 0, changing nothing, if none does. */
+ * the database at C64_DB. Returns 0, changing nothing, if none does. */
 static int c64_load_prg(const uchar *prg, long len)
 {
     long addr, shift, moved;
@@ -31,7 +31,7 @@ static int c64_load_prg(const uchar *prg, long len)
 	return 0;
 
     /* Lay the image down as C64 memory, shifted so the database is at
-     * C64_HEADER. */
+     * C64_DB. */
     arch     = ARCH_C64;
     mem_base = 0;
     mem_size = 0xFFFF;   /* mem_size is 16-bit; covers all RAM we touch (<0xD000) */
@@ -53,7 +53,7 @@ static int c64_load_prg(const uchar *prg, long len)
  * database. Returns 1 if it is the one to play, as parts_add() does. */
 static int c64_add_part(struct parts *p, const uchar *prg, long len)
 {
-    return prg && c64_load_prg(prg, len) && parts_add(p, C64_HEADER);
+    return prg && c64_load_prg(prg, len) && parts_add(p, C64_DB);
 }
 
 /* Each program on the tape is unpacked and searched. */
