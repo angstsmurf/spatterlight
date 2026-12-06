@@ -740,29 +740,48 @@ narrower case, which that decision did not cover.
 
 ## 9. `condact.c` (688 lines)
 
-- [ ] **One table per condact** `{ name, operands }` for conditions and
+- [x] **One table per condact** `{ name, operands }` for conditions and
       actions. Today the operand counts are known in four places:
       `runact`'s cases, `act_operands`, `cond_end` (hard-codes "13 and up
       take two"), and load.c's `bad_action_entries` (1439, the same 13
       again); dump.c has the names. The table would feed all five.
-- [ ] Conditions are bare numbers 0–15 in `condtrue`; actions have the
+      *Done:* condact.h (header only, so cpcfind.c in Babel's build can
+      use it) has the `COND_` and `ACT_` enums, `cond_operands()` and
+      `act_operands_of(act, ink_pairs)`, used by `cond_end`, `act_operands`,
+      dump.c, load.c's `bad_action_entries` and cpcfind.c's `tables_sound`
+      (its `cpc_act_operands` is gone). The names are condact.c's
+      `cond_name()`/`act_name()`.
+- [x] Conditions are bare numbers 0–15 in `condtrue`; actions have the
       `ACT_` enum. Give conditions a `COND_` enum. gamefix.c defines its
       own `C_AT`, `C_PRESENT`, `A_GET`… (56–58) with raw C64 numbers;
       they could come from the same place.
-- [ ] `runact` is one 360-line switch. `ACT_PAUSE` nests a 70-line switch
+      *Done:* gamefix.c uses `COND_` and `ACT_C64(ACT_GET)` etc.; the C64
+      numbering is the later one without AUTOG..AUTOR, so `act_map_c64[]`
+      went too.
+- [x] `runact` is one 360-line switch. `ACT_PAUSE` nests a 70-line switch
       on the subfunction with a `ybrk` flag: `pause_extra(n)`. RAMSAVE and
       RAMLOAD are written twice (the CPC 255/254 path at 377–383 and
       subfunction 21 at 443–449): `ram_save()`/`ram_load()`.
-- [ ] System message numbers are literals (0, 6–22, 28) except the eight
+      *Done:* `pause_function(n, &cdone)`, `ram_save()`, `ram_load()`.
+- [x] System message numbers are literals (0, 6–22, 28) except the eight
       in the `SM_` enum; flags 25–30 are numbers apart from the six named
       ones; `noun < 200` in AUTOW/AUTOR; `TURNLO + 256 * TURNHI` three
       times (`turns()`). Name them.
-- [ ] `dbver == 0`, `dbver > 0`, `dbver < 10`, `dbver == 5` are spread
+      *Done:* the `SYS_` enum in unquill.h, `DARK`, `NOUN2`, `NOUN3`,
+      `PAUSE_FN`, `SCORE` and `turns()`. Left as numbers: clock.c's flags
+      26–29 and messages 16–20, which Bajke's and the countdown runners
+      use for their own ends (its comments say which), the countdown flags
+      2–10 in playgame.c and wedge.c's Time Thief flags. `noun < 200` is
+      `WEARABLE`.
+- [x] `dbver == 0`, `dbver > 0`, `dbver < 10`, `dbver == 5` are spread
       over condact.c (10), unquill.c (11), load.c (10). The three values
       mean "early Spectrum", "C64 numbering", "later". An enum
       (`DB_EARLY = 0, DB_C64 = 5, DB_LATER = 10`) keeps the ordering tests
       working and makes them readable; predicates (`has_autos()`,
       `has_cls()`) would be better where the test is about a feature.
+      *Done with the enum:* every test is `== DB_EARLY`, `> DB_EARLY` or
+      `< DB_LATER`. No predicates: the feature tests are all in
+      `act_opcode`, whose maps say which actions each engine has.
 - [x] `fprintf(stderr, ...)` for an invalid action or condition (2 places):
       through the same `note()` as §1.
       *Done.*
@@ -853,7 +872,8 @@ narrower case, which that decision did not cover.
       `rows_quote`; pure, 230–470), and the KOI-7/Unicode mapping
       (`charset_detect`, `char_uni`, `uni_char`). The recogniser is the
       kind of code that wants a table-driven test of its own.
-- [ ] dump.c is small and fine; it would use §9's condact table.
+- [x] dump.c is small and fine; it would use §9's condact table.
+      *Done with §9.*
 
 ## 13. Tests and build
 

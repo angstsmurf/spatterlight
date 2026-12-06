@@ -245,7 +245,7 @@ int glkunix_startup_code(glkunix_startup_t *data)
 	{
 	case 'c': c64_saves = 1; break;
 	case 'i': report_wanted = 1; break;
-	case 'l': dbver = dbver_option = 10; break;
+	case 'l': dbver = dbver_option = DB_LATER; break;
 	case 't': dump_wanted = 1; break;
 	case 'p': tape_part = atoi(optarg); break;
 	default: return usage(data->argv[0]);
@@ -280,7 +280,7 @@ static void parse_header(ushort zxptr)
      * Manor of Madness, Herrgard). Shore Leave's tape has 0 there. */
     udgbase = zword(23675);
     if (arch == ARCH_SPECTRUM && (udgbase < 0x5C00 || udgbase == 0xFF58))
-	udgbase = dbver ? zxptr - 13 - 169 : zxptr - 0x3DE;
+	udgbase = dbver > DB_EARLY ? zxptr - 13 - 169 : zxptr - 0x3DE;
     font_init();	/* the font it prints in */
     text_init();	/* how its text is encoded */
 
@@ -288,13 +288,13 @@ static void parse_header(ushort zxptr)
     nobj = zmem(zxptr + 1);
     nloc = zmem(zxptr + 2);
     nmsg = zmem(zxptr + 3);
-    if (!dbver && early_counts[0])
+    if (dbver == DB_EARLY && early_counts[0])
     {
 	nobj = early_counts[0];
 	nloc = early_counts[1];
 	nmsg = early_counts[2];
     }
-    if (dbver)
+    if (dbver > DB_EARLY)
     {
 	++zxptr;	/* a later header has one byte more */
 	nsys  = zmem(zxptr + 3);
@@ -309,14 +309,14 @@ static void parse_header(ushort zxptr)
     objtab  = zword(zxptr + 8);
     loctab  = zword(zxptr + 10);
     msgtab  = zword(zxptr + 12);
-    if (dbver)
+    if (dbver > DB_EARLY)
 	sysbase = zword(zxptr + 14);
     else	/* just after the UDGs, unless the runner says (runner_detect) */
 	sysbase = udgbase + 168;
-    conntab = zword(zxptr + 14 + (dbver ? 2 : 0));
-    if (dbver)
+    conntab = zword(zxptr + 14 + (dbver > DB_EARLY ? 2 : 0));
+    if (dbver > DB_EARLY)
 	objmap = zword(zxptr + 22);
-    postab  = zword(zxptr + 18 + (dbver ? 2 : 0));
+    postab  = zword(zxptr + 18 + (dbver > DB_EARLY ? 2 : 0));
 }
 
 /* Read the game file and its database. */

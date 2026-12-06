@@ -18,21 +18,10 @@
 
 #include <ctype.h>
 #include "unquill.h"
+#include "condact.h"
 #include "display.h"
 #include "play.h"
 #include "savefile.h"
-
-/* The actions, numbered as in later Spectrum and CPC games. Early Spectrum
- * games and C64 games number them differently; act_opcode() translates. */
-enum {
-	ACT_INVEN, ACT_DESC, ACT_QUIT, ACT_END, ACT_DONE, ACT_OK, ACT_ANYKEY,
-	ACT_SAVE, ACT_LOAD, ACT_TURNS, ACT_SCORE, ACT_CLS, ACT_DROPALL,
-	ACT_AUTOG, ACT_AUTOD, ACT_AUTOW, ACT_AUTOR, ACT_PAUSE, ACT_PAPER,
-	ACT_INK, ACT_BORDER, ACT_GOTO, ACT_MESSAGE, ACT_REMOVE, ACT_GET,
-	ACT_DROP, ACT_WEAR, ACT_DESTROY, ACT_CREATE, ACT_SWAP, ACT_PLACE,
-	ACT_SET, ACT_CLEAR, ACT_PLUS, ACT_MINUS, ACT_LET, ACT_BEEP,
-    ACT_COUNT
-};
 
 /* Early Spectrum games (dbver 0) have no CLS, DROPALL, AUTOx, PAPER, INK,
  * BORDER or PLACE, and PAUSE comes straight after SCORE. */
@@ -44,23 +33,14 @@ static const uchar act_map_early[] = {
     ACT_MINUS, ACT_LET, ACT_BEEP
 };
 
-/* C64 games have no AUTOx: PAUSE comes straight after DROPALL. */
-static const uchar act_map_c64[] = {
-    ACT_INVEN, ACT_DESC, ACT_QUIT, ACT_END, ACT_DONE, ACT_OK, ACT_ANYKEY,
-    ACT_SAVE, ACT_LOAD, ACT_TURNS, ACT_SCORE, ACT_CLS, ACT_DROPALL,
-    ACT_PAUSE, ACT_PAPER, ACT_INK, ACT_BORDER, ACT_GOTO, ACT_MESSAGE,
-    ACT_REMOVE, ACT_GET, ACT_DROP, ACT_WEAR, ACT_DESTROY, ACT_CREATE,
-    ACT_SWAP, ACT_PLACE, ACT_SET, ACT_CLEAR, ACT_PLUS, ACT_MINUS, ACT_LET,
-    ACT_BEEP
-};
-
 /* The action a database byte stands for, or ACT_COUNT if none. */
 static int act_opcode(uchar code)
 {
-    if (dbver == 0)
+    if (dbver == DB_EARLY)
 	return code < sizeof act_map_early ? act_map_early[code] : ACT_COUNT;
-    if (dbver < 10)
-	return code < sizeof act_map_c64 ? act_map_c64[code] : ACT_COUNT;
+    if (dbver < DB_LATER)		/* ACT_C64() the other way round */
+	return code < ACT_AUTOG ? code
+	     : code + 4 < ACT_COUNT ? code + 4 : ACT_COUNT;
     return code < ACT_COUNT ? code : ACT_COUNT;
 }
 
@@ -84,22 +64,20 @@ const char *act_name(uchar code)
  * numbers the actions, or -1 if it is no action. */
 int act_operands(uchar code)
 {
-    int act = act_opcode(code);
+    return act_operands_of(act_opcode(code),
+			   arch == ARCH_CPC && !runner.cpc.ink_pen);
+}
 
-    if (act >= ACT_COUNT)
-	return -1;
-    if (act < ACT_PAUSE)
-	return 0;
-    switch (act)
-    {
-    case ACT_SWAP: case ACT_PLACE: case ACT_PLUS: case ACT_MINUS:
-    case ACT_LET: case ACT_BEEP:
-	return 2;
-    case ACT_INK:	/* the pen and the colour, as ACT_INK takes them */
-	return arch == ARCH_CPC && !runner.cpc.ink_pen ? 2 : 1;
-    default:
-	return 1;
-    }
+/* The name of a condition byte, or NULL (dump.c). */
+const char *cond_name(uchar code)
+{
+    static const char *const names[COND_COUNT] = {
+	"AT", "NOTAT", "ATGT", "ATLT", "PRESENT", "ABSENT", "WORN",
+	"NOTWORN", "CARRIED", "NOTCARR", "CHANCE", "ZERO", "NOTZERO",
+	"EQ", "GT", "LT"
+    };
+
+    return code < COND_COUNT ? names[code] : NULL;
 }
 
 /* The system messages that the actions print, which later games number
@@ -121,19 +99,21 @@ static const uchar sm_later[SM_COUNT] = { 23, 24, 25, 26, 28, 29, 21, 27 };
 
 static void sysmess_id(int id)
 {
-    sysmess(dbver ? sm_later[id] : sm_early[id]);
+    sysmess(dbver > DB_EARLY ? sm_later[id] : sm_early[id]);
 }
 
 /* GET, DROP, WEAR and REMOVE, and their AUTOx forms. NO_OBJECT is what
  * autobj() gives when the noun is no object. Each returns what runact()
  * should: RUN_ON if it worked and the entry goes on, RUN_DONE if not. */
 #define NO_OBJECT 0xFF
+#define WEARABLE 200	/* AUTOW and AUTOR: the nouns from here up can be
+			 * worn, as Quill numbers them */
 
 static enum run_result do_get(uchar obj)
 {
     enum run_result done = RUN_DONE;
 
-    if (obj == NO_OBJECT)			sysmess(8);
+    if (obj == NO_OBJECT)			sysmess(SYS_CANT);
     else if (objpos[obj] == LOC_CARRIED)	sysmess_id(SM_ALREADY_HAVE);
     else if (objpos[obj] == LOC_WORN)	sysmess_id(SM_ALREADY_WORN);
     else if (objpos[obj] != CURLOC)		sysmess_id(SM_NOT_HERE);
@@ -157,7 +137,7 @@ static enum run_result do_drop(uchar obj)
 {
     enum run_result done = RUN_DONE;
 
-    if (obj == NO_OBJECT)			sysmess(8);
+    if (obj == NO_OBJECT)			sysmess(SYS_CANT);
     else if (!is_carried_or_worn(obj))	sysmess_id(SM_DONT_HAVE);
     else if (objpos[obj] == LOC_WORN && NUMCAR >= maxcar1)
 					sysmess_id(SM_HANDS_FULL);
@@ -178,7 +158,7 @@ static enum run_result do_wear(uchar obj)
 {
     enum run_result done = RUN_DONE;
 
-    if (obj == NO_OBJECT)			sysmess(8);
+    if (obj == NO_OBJECT)			sysmess(SYS_CANT);
     else if (objpos[obj] != LOC_CARRIED)	sysmess_id(SM_DONT_HAVE);
     else
     {
@@ -194,7 +174,7 @@ static enum run_result do_remove(uchar obj)
 {
     enum run_result done = RUN_DONE;
 
-    if (obj == NO_OBJECT)			sysmess(8);
+    if (obj == NO_OBJECT)			sysmess(SYS_CANT);
     else if (objpos[obj] != LOC_WORN)	sysmess_id(SM_NOT_WORN);
     else if (maxcar1 == NUMCAR)		sysmess_id(SM_HANDS_FULL);
     else
@@ -204,6 +184,84 @@ static enum run_result do_remove(uchar obj)
 	done = RUN_ON;
     }
     opch32('\n');
+    return done;
+}
+
+/* RAMSAVE keeps the state in memory, and RAMLOAD puts it back if there is
+ * one, saying whether there was. */
+static void ram_save(void)
+{
+    ramsaved = 1;
+    pack_state(ramsave);
+}
+
+static int ram_load(void)
+{
+    if (!ramsaved)
+	return 0;
+    unpack_state(ramsave);
+    return 1;
+}
+
+/* The functions that a runner with pause_functions == 1 gives PAUSE n when
+ * flag 28 (PAUSE_FN) is below PAUSE_FN_COUNT. Clears flag 28, and returns
+ * 0 if n is a plain pause after all (functions 0, 23 and 24). */
+#define PAUSE_FN_COUNT 0x17
+
+static int pause_function(uchar n, enum run_result *cdone)
+{
+    int done = 1;
+
+    switch (PAUSE_FN)
+    {
+    /* Those that cannot be shown on a text terminal, or do nothing */
+    case 1: case 2: case 3: case 5: case 6:	/* sound effects */
+    case 16: case 17: case 18:	/* set the keyboard click */
+    case 4:			/* make the screen flicker */
+    case 19:			/* graphics on or off */
+    case 20:			/* nothing */
+	break;
+    case 7:			/* select font 1 */
+    case 8:			/* select font 2 */
+	select_font(PAUSE_FN);
+	break;
+    case 9:			/* clear the screen impressively */
+	clrscr();
+	break;
+    case 10:			/* set the "you can also see" message */
+	if (n < nsys) alsosee = n;
+	break;
+    case 11:			/* set maxcar1 */
+	maxcar1 = n;
+	break;
+    case 12:			/* restart the game: initgame() starts it */
+	*cdone = RUN_END;
+	estop = 1;		/* emergency stop */
+	break;
+    case 13:			/* reboot the Spectrum */
+	screen_flush();
+	glk_put_string("\n\nGame terminated.\n");
+	quit_game();
+    case 14:			/* more objects can be carried */
+	maxcar1 = 255 - n >= maxcar1 ? maxcar1 + n : 255;
+	break;
+    case 15:			/* fewer objects can be carried */
+	maxcar1 = maxcar1 < n ? 0 : maxcar1 - n;
+	break;
+    case 21:			/* RAMsave, or with 50 RAMload */
+	if (n == 50)
+	    ram_load();
+	else
+	    ram_save();
+	break;
+    case 22:			/* the identity byte of a save file */
+	fileid = n;
+	break;
+    default:			/* 0, 23 and 24: a pause as any other */
+	done = 0;
+	break;
+    }
+    PAUSE_FN = 0;
     return done;
 }
 
@@ -227,7 +285,7 @@ enum run_result runact(ushort ccond,uchar noun)
 	    }
 	    nout=0;
 	    opch32('\n');
-	    sysmess(9);
+	    sysmess(SYS_CARRYING);
 	    opch32('\n');
 	    for (n=0;n<nobj;n++)
 	    {
@@ -240,12 +298,12 @@ enum run_result runact(ushort ccond,uchar noun)
 		if (objpos[n]==LOC_WORN)
 		{
 		    oneitem(objtab,n);
-		    sysmess(10);
+		    sysmess(SYS_WORN);
 		    opch32('\n');
 		    nout++;
 		}
 	    }
-	    if (nout==0) sysmess(11);
+	    if (nout==0) sysmess(SYS_NOTHING);
 	    opch32('\n');
 	    /* The original runners leave INVEN through the exit of DONE
 	     * (Spectrum 0x6600 later and 0x6571 early, CPC 0x1260, C64
@@ -257,7 +315,7 @@ enum run_result runact(ushort ccond,uchar noun)
 		cdone = RUN_DESC;
 	    break;
 	case ACT_QUIT:
-	    sysmess(12);
+	    sysmess(SYS_QUIT_SURE);
 	    if (yesno()=='N') cdone = RUN_DONE;
 	    break;
 	case ACT_END:
@@ -268,12 +326,12 @@ enum run_result runact(ushort ccond,uchar noun)
 	    break;
 	case ACT_OK:
 	    cdone = RUN_DONE;
-	    sysmess(15);
+	    sysmess(SYS_OK);
 	    opch32('\n');
 	    break;
 	case ACT_ANYKEY:
-	    if (sysmess_has_letters(16))
-		sysmess(16);
+	    if (sysmess_has_letters(SYS_ANYKEY))
+		sysmess(SYS_ANYKEY);
 	    getch();
 	    opch32('\n');
 	    break;
@@ -292,35 +350,36 @@ enum run_result runact(ushort ccond,uchar noun)
 		status_bar(clock_status, 1);	/* at AT 0,1 */
 		break;
 	    }
-	    sysmess(17);
-	    dec32(TURNLO+(256*TURNHI));
+	    sysmess(SYS_TURNS);
+	    dec32(turns());
 	    /* Separate the count from the " turn(s)" message, which keeps its
 	     * own leading space (oneitem()) but in some games has none.
 	     * Duplicate spaces are collapsed, so this is harmless when the
 	     * message has its own. */
 	    opch32(' ');
-	    sysmess(18);
-	    if (TURNLO+(256*TURNHI) !=1)
+	    sysmess(SYS_TURN);
+	    if (turns() != 1)
 	    {
-		if(dbver > 0)
-		    sysmess(19);
+		if(dbver > DB_EARLY)
+		    sysmess(SYS_TURN_S);
 		else	opch32('s');
 	    }
-	    if (dbver > 0)
-		sysmess(20);
+	    if (dbver > DB_EARLY)
+		sysmess(SYS_TURN_END);
 	    else	opch32('.');
 	    opch32('\n');
 	    break;
 	case ACT_SCORE:
 	    sysmess_id(SM_SCORE);
-	    dec32(flags[30]);
+	    dec32(SCORE);
 	    /* A separator before " point(s)" - see TURNS above - unless the
 	     * message goes on with the number: Time Thief's score is ten
 	     * times flag 30, its message "0/2370." */
-	    if (dbver == 0 || !isdigit((uchar)~zmem(zword(sysbase + 2 * 22))))
+	    if (dbver == DB_EARLY
+		|| !isdigit((uchar)~zmem(zword(sysbase + 2 * SYS_SCORE_END))))
 		opch32(' ');
-	    if(dbver > 0)
-		sysmess(22);
+	    if(dbver > DB_EARLY)
+		sysmess(SYS_SCORE_END);
 	    else	opch32('.');
 	    opch32('\n');
 	    break;
@@ -341,11 +400,11 @@ enum run_result runact(ushort ccond,uchar noun)
 	    cdone = do_drop(autobj(noun));
 	    break;
 	case ACT_AUTOW:
-	    if (noun < 200) { sysmess(8); cdone = RUN_DONE; break; }
+	    if (noun < WEARABLE) { sysmess(SYS_CANT); cdone = RUN_DONE; break; }
 	    cdone = do_wear(autobj(noun));
 	    break;
 	case ACT_AUTOR:
-	    if (noun < 200) { sysmess(8); cdone = RUN_DONE; break; }
+	    if (noun < WEARABLE) { sysmess(SYS_CANT); cdone = RUN_DONE; break; }
 	    cdone = do_remove(autobj(noun));
 	    break;
 	case ACT_PAUSE: /* and extra functions */
@@ -356,91 +415,16 @@ enum run_result runact(ushort ccond,uchar noun)
 		 * both then describe the room, and 254 with nothing saved is
 		 * no action at all. */
 		if (n == 255)
-		{
-		    ramsaved = 1;
-		    pack_state(ramsave);
-		}
-		else if (!ramsaved)
+		    ram_save();
+		else if (!ram_load())
 		    break;
-		else
-		    unpack_state(ramsave);
 		if (!wedge_note())
 		    cdone = RUN_DESC;
 		break;
 	    }
-	    if (runner.pause_functions == 1 && dbver > 0 && flags[28] < 0x17)
-	    {
-		uchar ybrk=1;
-		switch(flags[28])
-		{
-/* The following subfunctions of PAUSE cannot be implemented on this style
-  of text-based terminal, or deliberately are no-ops. */
-
-		case 1: case 2: case 3: case 5: case 6:
-				/* Sound effects... */
-		case 16: case 17: case 18:
-				/* Set the keyboard click */
-		case 4: /* Make the screen flicker */
-		case 19: /* Graphics on/off */
-		case 20: /* No-op */
-		    break;
-
-/* Subfunctions which can be implemented */
-
-		case 7: /* Select font 1 */
-		case 8: /* Select font 2 */
-		    select_font(flags[28]);
-		    break;
-
-		case 9:
-		    clrscr();  /* Clear screen impressively */
-		    break;
-		case 10: /* Set the "you can also see" message */
-		    if (n<nsys) alsosee=n;
-		    break;
-		case 11: /* Set maxcar1 */
-		    maxcar1=n;
-		    break;
-		case 12: /* Restart the game: initgame() starts it */
-		    cdone = RUN_END;
-		    estop=1;	/* Emergency stop */
-		    break;
-		case 13: /* Reboot the Spectrum */
-		    screen_flush();
-		    glk_put_string("\n\nGame terminated.\n");
-		    quit_game();
-		case 14:  /* Increase number of portable objects */
-		    if ((255-n) >= maxcar1) maxcar1+=n;
-		    else maxcar1=255;
-		    break;
-		case 15:  /* Decrease number of portable objects */
-		    if (maxcar1<n) maxcar1=0;
-		    else maxcar1-=n;
-		    break;
-		case 21: /* RAMsave & RAMload */
-		    if (n==50) /* RAMload */
-		    {
-			if (ramsaved)
-			    unpack_state(ramsave);
-		    }
-		    else	/* RAMsave */
-		    {
-			ramsaved = 1;
-			pack_state(ramsave);
-		    }
-		    break;
-
-		case 22: /* Change identity byte in save file */
-		    fileid=n;
-		    break;
-
-		default: /* Cases 0, 23, 24 */
-		    ybrk = 0;
-		    break;	 /* Pretend it's a normal pause */
-		}
-		flags[28]=0;
-		if(ybrk) break;
-	    }
+	    if (runner.pause_functions == 1 && dbver > DB_EARLY
+		&& PAUSE_FN < PAUSE_FN_COUNT && pause_function(n, &cdone))
+		break;
 	    if (n>0) n--;
 	    n=n/50;
 	    n++;
@@ -563,16 +547,17 @@ enum run_result runact(ushort ccond,uchar noun)
 ushort cond_end(ushort ccond)
 {
     uchar cond;
+    int ops;
 
     while ((cond = zmem(ccond)) != 0xFF)
     {
-	if (cond > 15)		/* no condition: fall back on the end marker */
-	{
+	if ((ops = cond_operands(cond)) < 0)
+	{			/* no condition: fall back on the end marker */
 	    while (zmem(ccond) != 0xFF)
 		ccond++;
 	    break;
 	}
-	ccond += (cond >= 13) ? 3 : 2;
+	ccond += 1 + ops;
     }
     return (ushort)(ccond + 1);
 }
@@ -587,56 +572,56 @@ uchar condtrue(ushort ccond)
     {
 	switch(cond)
 	{
-	case 0:   /* AT */
+	case COND_AT:
 	    ctrue=(zmem(++ccond)==CURLOC);
 	    break;
-	case 1:   /* NOTAT */
+	case COND_NOTAT:
 	    ctrue=(zmem(++ccond)!=CURLOC);
 	    break;
-	case 2:   /* ATGT */
+	case COND_ATGT:
 	    ctrue=(zmem(++ccond) <CURLOC);
 	    break;
-	case 3:   /* ATLT */
+	case COND_ATLT:
 	    ctrue=(zmem(++ccond)> CURLOC);
 	    break;
-	case 4:   /* PRESENT */
+	case COND_PRESENT:
 	    cobj=zmem(++ccond);
 	    ctrue=present(cobj);
 	    break;
-	case 5:   /* ABSENT */
+	case COND_ABSENT:
 	    cobj=zmem(++ccond);
 	    ctrue=(!present(cobj));
 	    break;
-	case 6:   /* WORN */
+	case COND_WORN:
 	    ctrue=(objpos[zmem(++ccond)]==LOC_WORN);
 	    break;
-	case 7:   /* NOTWORN */
+	case COND_NOTWORN:
 	    ctrue=(objpos[zmem(++ccond)]!=LOC_WORN);
 	    break;
-	case 8:   /* CARRIED */
+	case COND_CARRIED:
 	    ctrue=(objpos[zmem(++ccond)]==LOC_CARRIED);
 	    break;
-	case 9:   /* NOTCARR */
+	case COND_NOTCARR:
 	    ctrue=(objpos[zmem(++ccond)]!=LOC_CARRIED);
 	    break;
-	case 10:  /* CHANCE */
+	case COND_CHANCE:
 	    ctrue=((erkyrath_random () % 100) < (zmem(++ccond)));
 	    break;
-	case 11:  /* ZERO */
+	case COND_ZERO:
 	    ctrue=(flags[zmem(++ccond)]==0);
 	    break;
-	case 12:  /* NOTZERO */
+	case COND_NOTZERO:
 	    ctrue=(flags[zmem(++ccond)]);
 	    break;
-	case 13:  /* EQ */
+	case COND_EQ:
 	    n=zmem(++ccond);
 	    ctrue=(flags[n] == zmem(++ccond));
 	    break;
-	case 14:  /* GT */
+	case COND_GT:
 	    n=zmem(++ccond);
 	    ctrue=(flags[n] > zmem(++ccond));
 	    break;
-	case 15:  /* LT */
+	case COND_LT:
 	    n=zmem(++ccond);
 	    ctrue=(flags[n] < zmem(++ccond));
 	    break;

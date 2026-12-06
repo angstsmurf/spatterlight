@@ -34,7 +34,7 @@ void initgame(void)
     uchar  n;
     ushort obase;
 
-    alsosee = 1;	/* Options possibly set by later games */
+    alsosee = SYS_ALSO_SEE;	/* Options possibly set by later games */
     font_restart();
     charset_detect();
     cpc_inks_reset();
@@ -70,7 +70,7 @@ char present(uchar obj)
  * unless it is here. */
 static int is_dark(void)
 {
-    return flags[0] && !present(0);
+    return DARK && !present(0);
 }
 
 /* Draw the location's picture and print its description and the objects
@@ -88,7 +88,7 @@ static void describe_location(void)
     status_begin();
     if (is_dark())
     {
-	sysmess(0);
+	sysmess(SYS_DARK);
 	opch32('\n');
     }
     else
@@ -112,7 +112,7 @@ static void describe_location(void)
 static void tick_flags_on_describe(void)
 {
     if (flags[2]) flags[2]--;
-    if (flags[0] && flags[3]) flags[3]--;
+    if (DARK && flags[3]) flags[3]--;
     if (is_dark() && flags[4]) flags[4]--;
 }
 
@@ -122,7 +122,7 @@ static void tick_flags_each_turn(void)
 
     for (n = 5; n <= 8; n++)
 	if (flags[n]) flags[n]--;
-    if (flags[0] && flags[9]) flags[9]--;
+    if (DARK && flags[9]) flags[9]--;
     if (is_dark() && flags[10]) flags[10]--;
 }
 
@@ -134,11 +134,12 @@ static void read_command(char *buf, int cap)
      * that"); a message starts at column 0 here, so it is ended now. */
     if (arch == ARCH_CPC && xpos)
 	opch32('\n');
-    sysmess((erkyrath_random() & 3) + 2);
+    sysmess(SYS_PROMPT + (erkyrath_random() & 3));
     opch32('\n');
     /* An early runner's cursor: an inverse space in Sub Sunk, "_" in
      * Bajke. The input line has its own. */
-    if (dbver == 0 && sysmess_has_letters(28)) sysmess(28);
+    if (dbver == DB_EARLY && sysmess_has_letters(SYS_EARLY_CURSOR))
+	sysmess(SYS_EARLY_CURSOR);
     read_line(buf, cap);
     clock_tick();
 }
@@ -214,7 +215,7 @@ void playgame(void)
 	verb = matchword(&p);
 	if (verb == 0xFF)
 	{
-	    sysmess(6);	/* Unknown verb */
+	    sysmess(SYS_NOT_UNDERSTOOD);
 	    opch32('\n');
 	    continue;
 	}
@@ -223,8 +224,8 @@ void playgame(void)
 	NOUN = noun;	/* 0xFF if there was none */
 	if (runner.extra_nouns)	/* The Big Sleaze, Wolfman */
 	{
-	    flags[25] = matchword(&p);
-	    flags[26] = matchword(&p);
+	    NOUN2 = matchword(&p);
+	    NOUN3 = matchword(&p);
 	}
 
 		/* The response table runs after the attempt to move. */
@@ -240,7 +241,7 @@ void playgame(void)
 	    return;
 	else if (r == RUN_ON)	/* "I can't do that/go that way" */
 	{
-	    sysmess(verb < 20 ? 7 : 8);
+	    sysmess(verb < 20 ? SYS_CANT_GO : SYS_CANT);
 	    opch32('\n');
 	}
     }
@@ -378,7 +379,7 @@ uchar autobj(uchar noun)  /* Find object number for AUTOx actions */
 {
     uchar n;
 
-    if (dbver == 0) return 0xFF;
+    if (dbver == DB_EARLY) return 0xFF;
     if (noun == 0xFF) return 0xFF;	/* no noun */
     for (n = 0; n < nobj; n++) if (noun == zmem(objmap + n)) return n;
     return 0xFF;

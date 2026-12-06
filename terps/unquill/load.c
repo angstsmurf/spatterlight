@@ -13,6 +13,7 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
+#include "condact.h"
 #include <sys/stat.h>
 #include <strings.h>
 
@@ -222,8 +223,9 @@ static int early_derived_counts(ushort zxptr, int *nobj_, int *nloc_,
 /* How many entries of a later Spectrum database's response and process
  * tables (header at `zxptr`) hold a byte that is no action, as dbver numbers
  * them, or -1 if a table runs outside the snapshot. Each entry is verb,
- * noun and a pointer to its conditions (CHANCE..LT take two operands from
- * 13 up, the rest one), 0xFF, its actions, 0xFF. */
+ * noun and a pointer to its conditions (EQ, GT and LT take two operands,
+ * the rest, and a byte that is no condition, one), 0xFF, its actions,
+ * 0xFF. */
 static int bad_action_entries(ushort zxptr)
 {
     int t, bad = 0, n;
@@ -244,7 +246,7 @@ static int bad_action_entries(ushort zxptr)
 	    {
 		if (n < 0)
 		    return -1;
-		c += 1 + (n >= 13 ? 2 : 1);
+		c += 1 + (cond_operands(n) == 2 ? 2 : 1);
 	    }
 	    for (c++; (n = peek_byte(c)) != 0xFF; c += 1 + n)
 	    {
@@ -271,10 +273,10 @@ static void pick_action_numbering(ushort zxptr)
     later = bad_action_entries(zxptr);
     if (later <= 0)
 	return;
-    dbver = 5;
+    dbver = DB_C64;
     middle = bad_action_entries(zxptr);
     if (middle != 0)
-	dbver = 10;
+	dbver = DB_LATER;
     else
 	note("Actions numbered as on the C64.\n");
 }
@@ -444,7 +446,7 @@ ushort find_database(void)
 	note("Quill signature found.\n");
 	/* The header follows the 12-byte signature and one more byte. */
 	memset(early_counts, 0, sizeof early_counts);
-	if (!dbver)
+	if (dbver == DB_EARLY)
 	{
 	    ushort h = (ushort)(sig + 13);
 	    int no, nl, nm;
@@ -460,9 +462,9 @@ ushort find_database(void)
 		early_counts[2] = nm;
 	    }
 	    else
-		dbver = 10;
+		dbver = DB_LATER;
 	}
-	if (dbver == 10)
+	if (dbver == DB_LATER)
 	    pick_action_numbering((ushort)(sig + 13));
 	return (ushort)(sig + 13);
     }

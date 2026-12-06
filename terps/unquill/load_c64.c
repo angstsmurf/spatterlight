@@ -35,7 +35,7 @@ static int c64_load_prg(const uchar *prg, long len)
     arch     = ARCH_C64;
     mem_base = 0;
     mem_size = 0xFFFF;   /* mem_size is 16-bit; covers all RAM we touch (<0xD000) */
-    dbver    = 5;
+    dbver = DB_C64;
     memset(zxmemory, 0, sizeof(zxmemory));
     for (addr = 0x800; addr < 0x10000; addr++)
     {

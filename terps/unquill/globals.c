@@ -33,7 +33,7 @@ uchar maxcar;
 uchar flags[NFLAGS + NOBJPOS];	/* the object positions after them */
 uchar *const objpos = flags + NFLAGS;
 uchar maxcar1;
-uchar alsosee = 1;
+uchar alsosee = SYS_ALSO_SEE;
 uchar fileid = 0xFF;
 uchar ramsave[STATE_LEN];
 uchar ramsaved;

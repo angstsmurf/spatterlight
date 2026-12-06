@@ -112,8 +112,8 @@ void clock_status(void)
     if (flags[27] < 10) opch32('0');
     dec32(flags[27]);
     sysmess(18);
-    dec32(TURNLO+(256*TURNHI));
+    dec32(turns());
     sysmess(19);
-    dec32(flags[30]);
+    dec32(SCORE);
     sysmess(20);
 }

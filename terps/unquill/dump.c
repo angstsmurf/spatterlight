@@ -19,15 +19,11 @@
  */
 
 #include "unquill.h"
+#include "condact.h"
 #include "display.h"
 #include "savefile.h"
 
 int dump_wanted = 0;
-
-static const char *const cond_names[16] = {
-    "AT", "NOTAT", "ATGT", "ATLT", "PRESENT", "ABSENT", "WORN", "NOTWORN",
-    "CARRIED", "NOTCARR", "CHANCE", "ZERO", "NOTZERO", "EQ", "GT", "LT"
-};
 
 /* The first word of the vocabulary with number n, in buf, or the number. */
 static const char *word_name(uchar n, char *buf)
@@ -81,13 +77,13 @@ static void dump_table(const char *title, ushort table, int words)
 		       word_name(zmem(t + 1), nb));
 	else
 	    glk_printf("%3d ", i);
-	for (c = zword(t + 2); (code = zmem(c)) != 0xFF && code < 16;
-	     c += code >= 13 ? 3 : 2)
+	for (c = zword(t + 2); (code = zmem(c)) != 0xFF
+		 && (ops = cond_operands(code)) >= 0; c += ops + 1)
 	{
-	    if (code >= 13)
-		glk_printf(" %s %d %d;", cond_names[code], zmem(c + 1), zmem(c + 2));
-	    else
-		glk_printf(" %s %d;", cond_names[code], zmem(c + 1));
+	    glk_printf(" %s", cond_name(code));
+	    for (k = 1; k <= ops; k++)
+		glk_printf(" %d", zmem(c + k));
+	    glk_printf(";");
 	}
 	glk_printf(" |");
 	for (a = cond_end(zword(t + 2)); (code = zmem(a)) != 0xFF; a += ops + 1)
@@ -116,8 +112,8 @@ void dump_tables(void)
 
     glk_printf("%s, %s database: %d objects, %d locations, %d messages, "
 	       "%d system messages; carries %d\n",
-	       machines[(int)arch], dbver ? "later" : "early", nobj, nloc,
-	       nmsg, dbver ? nsys : 0, maxcar);
+	       machines[(int)arch], dbver > DB_EARLY ? "later" : "early", nobj, nloc,
+	       nmsg, dbver > DB_EARLY ? nsys : 0, maxcar);
     glk_printf("vocabulary %04x, response %04x, process %04x, objects %04x, "
 	       "locations %04x, messages %04x, system %04x, connections %04x, "
 	       "positions %04x, object words %04x\n",
@@ -162,7 +158,7 @@ void dump_tables(void)
     {
 	where = zmem(postab + n);
 	glk_printf("-- object %d, word %s, starts ", n,
-		   dbver ? word_name(zmem(objmap + n), vb) : "-");
+		   dbver > DB_EARLY ? word_name(zmem(objmap + n), vb) : "-");
 	if (where == LOC_CARRIED) glk_printf("carried\n");
 	else if (where == LOC_WORN) glk_printf("worn\n");
 	else if (where == LOC_DESTROYED) glk_printf("nowhere\n");
@@ -178,7 +174,7 @@ void dump_tables(void)
     }
 
     glk_printf("\nSystem messages\n");
-    for (i = 0; i < (dbver ? nsys : 29); i++)
+    for (i = 0; i < (dbver > DB_EARLY ? nsys : SYS_EARLY_COUNT); i++)
     {
 	glk_printf("-- system message %d\n", i);
 	dump_text(sysmess_text, (uchar)i);

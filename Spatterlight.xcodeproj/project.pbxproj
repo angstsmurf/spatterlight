@@ -2068,6 +2068,7 @@
 		AA11UQ000000000000000216 /* cpcfind.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cpcfind.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000217 /* cpcfind.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = cpcfind.h; sourceTree = "<group>"; };
 		AA11UQ00000000000000021C /* codescan.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = codescan.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000241 /* condact.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = condact.h; sourceTree = "<group>"; };
 		01E120DB9AF3E1E490C38748 /* scrun_split.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scrun_split.cpp; sourceTree = "<group>"; };
 		03150D01535CEDEC5529A745 /* CoverImageStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoverImageStore.h; sourceTree = "<group>"; };
 		066545D7B54AED7A90A3003E /* scparser.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = scparser.cpp; sourceTree = "<group>"; };
@@ -6191,6 +6192,7 @@
 				AA11UQ00000000000000021F /* zxfind.c */,
 				AA11UQ000000000000000220 /* zxfind.h */,
 				AA11UQ00000000000000021C /* codescan.h */,
+				AA11UQ000000000000000241 /* condact.h */,
 				AA11UQ000000000000000101 /* screen.c */,
 				AA11UQ000000000000000102 /* font.c */,
 				AA11UQ000000000000000103 /* glyphs.c */,

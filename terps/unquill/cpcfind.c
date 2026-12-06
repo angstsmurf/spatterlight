@@ -14,6 +14,7 @@
 #include <string.h>
 
 #include "codescan.h"
+#include "condact.h"
 #include "cpcfind.h"
 #include "zxfind.h"
 #include "../common_utils/dsk_image.h"
@@ -70,26 +71,6 @@ static long img_word(const uchar *img, long addr)
     return lo < 0 || hi < 0 ? -1 : lo + 256L * hi;
 }
 
-/* How many operands a CPC database's action byte takes, or -1 if it is no
- * action: 0 to 16 none; SWAP, PLACE, PLUS, MINUS, LET and BEEP two; INK
- * (19) two unless the runner's takes the pen alone; the rest one. */
-static int cpc_act_operands(uchar code, int ink_pen)
-{
-    if (code > 36)
-	return -1;
-    if (code < 17)
-	return 0;
-    switch (code)
-    {
-    case 29: case 30: case 33: case 34: case 35: case 36:
-	return 2;
-    case 19:
-	return ink_pen ? 1 : 2;
-    default:
-	return 1;
-    }
-}
-
 /* Whether every entry of both tables of the database at CPC_DB has only
  * known conditions (0 to 15) and actions, all of it in memory: a stricter
  * test than cpc_db_fits(), for a database looked for anywhere. */
@@ -106,11 +87,11 @@ static int tables_sound(const uchar *img)
 	    if (n == 0)
 		break;
 	    for (c = img_word(img, e + 2); (n = img_byte(img, c)) != 0xFF;
-		 c += 1 + (n >= 13 ? 2 : 1))
-		if (n < 0 || n > 15)
+		 c += 1 + n)
+		if ((n = cond_operands(n)) < 0)
 		    return 0;
 	    for (c++; (n = img_byte(img, c)) != 0xFF; c += 1 + n)
-		if (n < 0 || (n = cpc_act_operands((uchar)n, ink_pen)) < 0)
+		if ((n = act_operands_of(n, !ink_pen)) < 0)
 		    return 0;
 	}
     return 1;

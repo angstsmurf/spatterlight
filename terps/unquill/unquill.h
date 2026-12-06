@@ -178,6 +178,32 @@ void initgame(void);
 void playgame(void);
 void sysmess(uchar);		/* one with a picture as the screen */
 void sysmess_text(uchar);	/* a system message, as it is */
+/* The system messages printed by number, numbered alike in every game
+ * unless it says "later". condact.c numbers those that early and later
+ * games number apart (sysmess_id). */
+enum {
+    SYS_DARK = 0,		/* "Everything is dark" */
+    SYS_ALSO_SEE = 1,		/* alsosee's first value */
+    SYS_PROMPT = 2,		/* the first of the four prompts */
+    SYS_NOT_UNDERSTOOD = 6,	/* an unknown verb */
+    SYS_CANT_GO = 7,		/* a movement verb that leads nowhere */
+    SYS_CANT = 8,		/* any other verb that does nothing */
+    SYS_CARRYING = 9,		/* INVEN: "You have with you" */
+    SYS_WORN = 10,		/* INVEN: " (worn)" */
+    SYS_NOTHING = 11,		/* INVEN: "Nothing at all" */
+    SYS_QUIT_SURE = 12,		/* QUIT */
+    SYS_PLAY_AGAIN = 13,	/* the end of the game */
+    SYS_BYE = 14,
+    SYS_OK = 15,
+    SYS_ANYKEY = 16,
+    SYS_TURNS = 17,		/* TURNS: "You have taken " */
+    SYS_TURN = 18,		/* TURNS: " turn" */
+    SYS_TURN_S = 19,		/* later TURNS: "s" */
+    SYS_TURN_END = 20,		/* later TURNS: "." */
+    SYS_SCORE_END = 22,		/* later SCORE: " points." */
+    SYS_EARLY_CURSOR = 28,	/* an early game's input cursor */
+    SYS_EARLY_COUNT = 29	/* an early game's system messages */
+};
 int sysmess_has_letters(uchar);	/* 0: a marker of no words */
 void message(uchar);		/* MESSAGE: one with a picture as the screen */
 uchar condtrue(ushort);
@@ -195,6 +221,7 @@ enum run_result {
 enum run_result runact(ushort, uchar);
 int act_operands(uchar);	/* -1: no action, as dbver numbers them */
 const char *act_name(uchar);	/* its name, or NULL */
+const char *cond_name(uchar);	/* a condition's name, or NULL */
 void dump_tables(void);		/* dump.c: -t prints the game's tables */
 extern int dump_wanted;		/* -t was given */
 void dec32(ushort);
@@ -222,8 +249,12 @@ extern FILE *infile;		/* the game file */
 
 /* The database header. */
 extern char arch;		/* ARCH_SPECTRUM, ARCH_CPC or ARCH_C64 */
-extern char dbver;		/* 0: an early Spectrum game; 5: C64;
-				 * 10: a later Spectrum game, or CPC */
+extern char dbver;		/* which engine the database is for: */
+enum {
+    DB_EARLY = 0,		/* an early Spectrum game */
+    DB_C64 = 5,			/* a C64 game, or numbered as one */
+    DB_LATER = 10		/* a later Spectrum game, or CPC */
+};
 extern int early_counts[3];	/* an early game's objects, locations and
 				 * messages, when its header does not hold
 				 * them (Die Strumpfovi), or 0 */
@@ -250,12 +281,18 @@ extern uchar maxcar;		/* how many objects the player can carry */
  * keep them ($5B00 and $5B25 in an early Spectrum one). A flag number past 36
  * is an object's position: Firelance's LET 57 15 moves object 20. */
 extern uchar flags[NFLAGS + NOBJPOS];
+#define DARK   flags[0]		/* the location is dark (without object 0) */
 #define NUMCAR flags[1]		/* how many objects are carried */
+#define NOUN2  flags[25]	/* the third and fourth words, in a runner */
+#define NOUN3  flags[26]	/* with runner.extra_nouns */
+#define PAUSE_FN flags[28]	/* PAUSE's function, with pause_functions */
+#define SCORE  flags[30]	/* the score SCORE prints */
 #define TURNLO flags[31]	/* the turn count */
 #define TURNHI flags[32]
 #define VERB   flags[33]	/* this turn's words */
 #define NOUN   flags[34]
 #define CURLOC flags[35]	/* where the player is */
+static inline unsigned turns(void) { return TURNLO + 256u * TURNHI; }
 extern uchar *const objpos;	/* where each object is: flags + NFLAGS */
 #define LOC_DESTROYED 252	/* object positions that are not locations */
 #define LOC_WORN      253

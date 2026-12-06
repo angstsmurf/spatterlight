@@ -403,7 +403,7 @@ void wedge_objects(void)
 	    continue;
 	}
 	if (!count)
-	    sysmess(1);
+	    sysmess(SYS_ALSO_SEE);
 	list_item(n, &count, &colon);
     }
     if (count)
@@ -431,10 +431,10 @@ int wedge_inventory(void)
 	if (objpos[n] != LOC_CARRIED && objpos[n] != LOC_WORN)
 	    continue;
 	if (!count)
-	    sysmess(9);
+	    sysmess(SYS_CARRYING);
 	list_item(n, &count, &colon);
 	if (objpos[n] == LOC_WORN)
-	    sysmess(10);
+	    sysmess(SYS_WORN);
     }
     if (count)
     {

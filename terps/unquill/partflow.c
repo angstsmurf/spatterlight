@@ -221,14 +221,14 @@ static int after_play(void)
 	    return GAME_NEW;	/* the next part */
 	}
     }
-    sysmess(13);
+    sysmess(SYS_PLAY_AGAIN);
     opch32('\n');
     switch (end_game_prompt())
     {
     case END_UNDO:
 	return GAME_UNDO;
     case END_QUIT:
-	sysmess(14);
+	sysmess(SYS_BYE);
 	return GAME_QUIT;
     default:
 	return GAME_AGAIN;

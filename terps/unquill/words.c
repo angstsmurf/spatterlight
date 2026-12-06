@@ -277,7 +277,7 @@ void learn_words(void)
 	probe(learn_msg, (uchar)n);
     for (int n = 0; n < nobj; n++)
 	probe(learn_obj, (uchar)n);
-    for (int n = 0; dbver && n < nsys; n++)
+    for (int n = 0; dbver > DB_EARLY && n < nsys; n++)
 	probe(learn_sys, (uchar)n);
     learning = 0;
 }

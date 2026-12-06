@@ -162,7 +162,7 @@ void sysmess_text(uchar sysno)
 {
     ushort addr = sysbase;
 
-    if (dbver > 0)
+    if (dbver > DB_EARLY)
     {
 	oneitem(sysbase, sysno);
 	return;
@@ -336,7 +336,7 @@ static int unseen(void)
  * dictionary starts with the 0x80 that ends an empty entry. */
 static int has_dictionary(void)
 {
-    return dbver > 0 && zmem(dict) == 0x80;
+    return dbver > DB_EARLY && zmem(dict) == 0x80;
 }
 
 /* A character the Spectrum's ROM prints, in the game's font; an unseen one

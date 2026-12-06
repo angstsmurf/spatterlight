@@ -330,7 +330,7 @@ void runner_detect(ushort db)
     memset(&runner, 0, sizeof runner);
     if (arch == ARCH_CPC)
 	runner_cpc(zxmemory, CPC_DB);
-    if (!dbver && arch == ARCH_SPECTRUM)
+    if (dbver == DB_EARLY && arch == ARCH_SPECTRUM)
     {
 	if ((base = early_runner_sysbase(db)) != 0)
 	    sysbase = base;

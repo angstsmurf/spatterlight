@@ -52,20 +52,28 @@
 #include <string.h>
 #include "unquill.h"
 #include "c64find.h"
+#include "condact.h"
 
-/* C64 Quill condition and action numbers used below. */
-enum { C_AT = 0, C_PRESENT = 4, C_CARRIED = 8 };
-enum { A_DESC = 1, A_DONE = 4, A_OK = 5, A_GOTO = 17, A_MESSAGE = 18,
-       A_GET = 20, A_DROP = 21, A_DESTROY = 23, A_CREATE = 24, A_SWAP = 25 };
+/* The C64 numbers of the actions used below; the conditions are numbered
+ * alike everywhere. */
+enum {
+    A_DESC = ACT_C64(ACT_DESC), A_DONE = ACT_C64(ACT_DONE),
+    A_OK = ACT_C64(ACT_OK), A_GOTO = ACT_C64(ACT_GOTO),
+    A_MESSAGE = ACT_C64(ACT_MESSAGE), A_GET = ACT_C64(ACT_GET),
+    A_DROP = ACT_C64(ACT_DROP), A_DESTROY = ACT_C64(ACT_DESTROY),
+    A_CREATE = ACT_C64(ACT_CREATE), A_SWAP = ACT_C64(ACT_SWAP)
+};
 
-static const uchar sod_get[] = { C_PRESENT, 28, 0xFF, A_GET, 28, A_OK, 0xFF };
-static const uchar sod_drop[] = { C_CARRIED, 28, 0xFF, A_DROP, 28, A_OK, 0xFF };
-static const uchar sod_tie[] = { C_CARRIED, 27, C_CARRIED, 10, 0xFF,
+static const uchar sod_get[] = { COND_PRESENT, 28, 0xFF,
+				 A_GET, 28, A_OK, 0xFF };
+static const uchar sod_drop[] = { COND_CARRIED, 28, 0xFF,
+				  A_DROP, 28, A_OK, 0xFF };
+static const uchar sod_tie[] = { COND_CARRIED, 27, COND_CARRIED, 10, 0xFF,
 				 A_DESTROY, 10, A_SWAP, 27, 28, A_OK, 0xFF };
-static const uchar sod_cut[] = { C_PRESENT, 44, C_CARRIED, 22, 0xFF,
+static const uchar sod_cut[] = { COND_PRESENT, 44, COND_CARRIED, 22, 0xFF,
 				 A_MESSAGE, 37, A_DESTROY, 44, A_CREATE, 27,
 				 A_DONE, 0xFF };
-static const uchar ios_south[] = { C_AT, 42, C_PRESENT, 26, 0xFF,
+static const uchar ios_south[] = { COND_AT, 42, COND_PRESENT, 26, 0xFF,
 				   A_GOTO, 44, A_DESC, 0xFF };
 
 struct entry {
