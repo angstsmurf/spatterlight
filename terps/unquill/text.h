@@ -10,5 +10,6 @@
 void text_init(void);		/* choose the text decoder, after loading */
 void oneitem(ushort table, uchar n);	/* text n of a table */
 void sysmess_text(uchar);	/* a system message, as it is */
+void text_char(uchar);		/* one character, through the decoder */
 
 #endif /* UNQUILL_TEXT_H */

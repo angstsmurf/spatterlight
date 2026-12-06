@@ -17,10 +17,10 @@
 */
 
 #include <ctype.h>
-#include <string.h>
 
 #include "unquill.h"
 #include "chars.h"
+#include "earlytext.h"
 #include "font.h"
 #include "glyphs.h"
 #include "output.h"
@@ -34,6 +34,13 @@ static void (*expch)(uchar);
 static uchar text_term;
 
 static void expch_reset(void);
+
+/* One character of the game's text, through the decoder text_init() chose:
+ * the early packers' entries (earlytext.c) come out through it. */
+void text_char(uchar c)
+{
+    expch(c);
+}
 
 /* Whether the C64 line end 0x8D at addr - 1 only wraps a row: The Witch and
  * The Cup end each row of their text with one, in mid-sentence too, and
@@ -55,68 +62,6 @@ static int c64_row_wrap(ushort addr, uchar last)
     return word && !word_would_fit(word, 40 - used);
 }
 
-/* Fortress of Keler's entries end in a 0. */
-static void keler_entry(uchar n)
-{
-    ushort d = runner.dict;
-    uchar c;
-
-    while (n--)
-	while (zmem(d++))
-	    ;
-    while ((c = zmem(d++)) != 0)
-	expch(c);
-}
-
-/* Firelance's entries have bit 7 set on their last character. Its routine
- * toggles the case of the first letter of a text and of each sentence. */
-static uchar lance_capital;
-
-static void lance_char(uchar c)
-{
-    if (is_letter((char)c))
-    {
-	c ^= lance_capital;
-	lance_capital = 0;
-    }
-    expch(c);
-    if (c == '.' || c == '!' || c == '?')
-	lance_capital = 0x20;
-}
-
-static void lance_entry(uchar n)
-{
-    ushort d = runner.dict;
-
-    while (n--)
-	while (!(zmem(d++) & 0x80))
-	    ;
-    do
-	lance_char(zmem(d) & 0x7F);
-    while (!(zmem(d++) & 0x80));
-}
-
-/* The character cch of a Firelance text, the next one being at addr. A space
- * follows an entry below 0xCE unless punctuation does; a dash with a space
- * after it counts as a word, and gets one. */
-static void lance_code(uchar cch, ushort addr)
-{
-    uchar next;
-
-    if (!(cch & 0x80))
-    {
-	lance_char(cch);
-	return;
-    }
-    lance_entry(cch & 0x7F);
-    if (cch >= 0xCE)
-	return;
-    next = 0xFF - zmem(addr);
-    if (next == 0 || !strchr("\"'),;:-!.?", next)
-	|| (next == '-' && (uchar)(0xFF - zmem(addr + 1)) == ' '))
-	lance_char(' ');
-}
-
 /* The text at addr, stored complemented, up to its terminator or the end
  * of memory. A database can point a text at memory the game never loaded:
  * WEST from Land of the Purple Sea's windy path goes to location 170 of
@@ -130,7 +75,7 @@ static void print_text_at(ushort addr)
     expch_reset();
     if (arch == ARCH_CPC)
 	set_attr(plain_attr());	/* each text starts in the plain colours */
-    lance_capital = 0x20;
+    lance_start();
     while (addr < MEM_END)
     {
 	if ((cch = 0xFF - zmem(addr++)) == text_term)

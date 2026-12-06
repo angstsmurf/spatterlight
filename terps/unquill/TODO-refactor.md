@@ -898,9 +898,14 @@ narrower case, which that decision did not cover.
       `lance_capital` as one struct reset by `expch_reset`.
       `expch_spectrum` is an if-chain on the code with the pending-operand
       logic in front; the pending part is its own function.
-- [ ] text.c's early packers (Keler, Firelance; 50–188) are a
+- [x] text.c's early packers (Keler, Firelance; 50–188) are a
       self-contained 140 lines that could be `earlytext.c` with the system
       message sites, leaving text.c as the three decoders.
+      *Done:* earlytext.c (earlytext.h) has `keler_entry` and Firelance's
+      `lance_*`, with `lance_start` for what `print_text_at` set by hand;
+      they print through text.c's `text_char`, the chosen decoder. The
+      system message sites stay in `sysmess_text`: eight lines that need
+      `print_text_at`.
 - [x] `clrscr()` lives in text.c (268); it belongs in screen.c.
       *Done:* after `screen_flush`, declared in screen.h.
 - [x] `sysmess_text` walks the messages from `sysbase` with a bare

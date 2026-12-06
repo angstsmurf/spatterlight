@@ -699,6 +699,7 @@
 		AA11UQ000000000000000201 /* screen.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000101 /* screen.c */; };
 		AA11UQ000000000000000202 /* font.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000102 /* font.c */; };
 		AA11UQ000000000000000203 /* glyphs.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000103 /* glyphs.c */; };
+		AA11UQ000000000000000261 /* earlytext.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000259 /* earlytext.c */; };
 		AA11UQ000000000000000256 /* colours.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000252 /* colours.c */; };
 		AA11UQ000000000000000257 /* glyph_shapes.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000253 /* glyph_shapes.c */; };
 		AA11UQ000000000000000258 /* glyphs_stub.c in Sources */ = {isa = PBXBuildFile; fileRef = AA11UQ000000000000000254 /* glyphs_stub.c */; };
@@ -3336,6 +3337,8 @@
 		AA11UQ000000000000000101 /* screen.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = screen.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000102 /* font.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = font.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000103 /* glyphs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = glyphs.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000259 /* earlytext.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = earlytext.c; sourceTree = "<group>"; };
+		AA11UQ000000000000000260 /* earlytext.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = earlytext.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000252 /* colours.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = colours.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000253 /* glyph_shapes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = glyph_shapes.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000254 /* glyphs_stub.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = glyphs_stub.c; sourceTree = "<group>"; };
@@ -6218,6 +6221,8 @@
 				AA11UQ000000000000000101 /* screen.c */,
 				AA11UQ000000000000000102 /* font.c */,
 				AA11UQ000000000000000103 /* glyphs.c */,
+				AA11UQ000000000000000259 /* earlytext.c */,
+				AA11UQ000000000000000260 /* earlytext.h */,
 				AA11UQ000000000000000252 /* colours.c */,
 				AA11UQ000000000000000253 /* glyph_shapes.c */,
 				AA11UQ000000000000000254 /* glyphs_stub.c */,
@@ -9147,6 +9152,7 @@
 				AA11UQ000000000000000201 /* screen.c in Sources */,
 				AA11UQ000000000000000202 /* font.c in Sources */,
 				AA11UQ000000000000000203 /* glyphs.c in Sources */,
+				AA11UQ000000000000000261 /* earlytext.c in Sources */,
 				AA11UQ000000000000000256 /* colours.c in Sources */,
 				AA11UQ000000000000000257 /* glyph_shapes.c in Sources */,
 				AA11UQ000000000000000258 /* glyphs_stub.c in Sources */,
