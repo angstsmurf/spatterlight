@@ -893,8 +893,7 @@ void status_bar(void (*print)(void), int col)
     memset(&cap, 0, sizeof cap);
     cap.attr = plain_attr();
     cap.on = 1;
-    xpos = col;
-    op_space = op_linefeed = 0;
+    op_at_column(col);
     print();
     op_flush();
     cap.on = 0;

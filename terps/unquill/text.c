@@ -150,8 +150,7 @@ static void print_text_at(ushort addr)
  * " (worn)" after the object's name. */
 void oneitem(ushort table, uchar item)
 {
-    op_keep_space = xpos != 0;
-    xpos = 0;
+    op_text_from_column_0();
     print_text_at(zword(table + 2 * item));
 }
 

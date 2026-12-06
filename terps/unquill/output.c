@@ -9,13 +9,13 @@
 #include "display.h"
 
 /* What opch32() last printed: a space, and how many line feeds in a row. */
-int op_space = 0;
+static int op_space = 0;
 int op_linefeed = 0;
 
 /* A text that starts at column 0 by xpos but goes on from text already on
  * the row: its leading space separates the two, so it is printed. Set by
  * oneitem(), cleared by the next character. */
-int op_keep_space = 0;
+static int op_keep_space = 0;
 
 struct column op_column_save(void)
 {
@@ -37,6 +37,18 @@ void op_at_line_start(void)
     xpos = 0;
     op_space = 0;
     op_linefeed = 1;
+}
+
+void op_at_column(int col)
+{
+    xpos = (char)col;
+    op_space = op_linefeed = 0;
+}
+
+void op_text_from_column_0(void)
+{
+    op_keep_space = xpos != 0;
+    xpos = 0;
 }
 
 /* --- Lines a description ends with spaces ------------------------------ *

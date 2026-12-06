@@ -492,9 +492,14 @@ narrower case, which that decision did not cover.
       *Done: each slot is an offset into `word_pool`, a length and the
       flags (8 bytes, 128 KB in all, the flags' own table gone); the pool
       grows by doubling from 16 KB and holds only the words learned.*
-- [ ] `probe_glyph_run`, `probe_set_in`, `op_space`, `op_linefeed`,
+- [x] `probe_glyph_run`, `probe_set_in`, `op_space`, `op_linefeed`,
       `op_keep_space` are written from screen.c, text.c and input.c as raw
       globals. After the split, accessors or the `struct column` above.
+      *Done: nothing outside output.c and probe.c writes them now.
+      `op_at_column()` (status_bar) and `op_text_from_column_0()`
+      (oneitem) join `op_at_line_start()` and the column save/restore;
+      `op_space` and `op_keep_space` are static. `op_linefeed`,
+      `probe_glyph_run` and `probe_set_in` are only read elsewhere.*
 - [x] The comment "Output a character of the game's text…" is about 500
       lines above `opch32`; `//` comments in `opch32`.
       *Done: the comment is above opch32 since the split, and the `//`

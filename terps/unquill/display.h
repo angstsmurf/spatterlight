@@ -114,9 +114,7 @@ static inline int ascii_lower(char ch)
 
 /* --- output.c ------------------------------------------------------------ */
 
-extern int op_space;		/* opch32() last printed a space */
-extern int op_linefeed;		/* the line feeds it last printed in a row */
-extern int op_keep_space;	/* print a leading space: the text goes on a row */
+extern int op_linefeed;		/* the line feeds opch32() last printed in a row */
 void pad_reset(void);		/* forget the rows padded with spaces */
 
 /* Where opch32() is on the row, and what it last printed, to be put back
@@ -132,6 +130,14 @@ void op_column_restore(struct column c);
 /* A line of the interpreter's own has ended the row, as a line feed would
  * have. */
 void op_at_line_start(void);
+
+/* Printing goes on from column `col` of a row, after nothing (the status
+ * bar's text). */
+void op_at_column(int col);
+
+/* A text whose columns are counted from 0 starts here: if the row already
+ * has text, its leading space is kept (oneitem). */
+void op_text_from_column_0(void);
 
 /* --- probe.c ------------------------------------------------------------- */
 
