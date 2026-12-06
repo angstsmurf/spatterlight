@@ -363,6 +363,46 @@ int zx_tape_header(const uchar *data, size_t dlen)
     return sum == 0;
 }
 
+void zx_tape_walk_begin(struct zx_tape_walk *w, const uchar *raw, size_t len,
+			int tap)
+{
+    memset(w, 0, sizeof *w);
+    w->raw = raw;
+    w->len = len;
+    w->tap = tap;
+    w->pos = tap ? 0 : 10;	/* past a .tzx's header */
+    w->type = -1;
+}
+
+/* A header holds for the one block after it, whatever that is. */
+int zx_tape_next(struct zx_tape_walk *w)
+{
+    if (w->payload)		/* a data block was the last */
+    {
+	w->type = -1;
+	w->payload = NULL;
+    }
+    if (!zx_tape_block(w->raw, w->len, w->tap, &w->pos, &w->data, &w->dlen))
+	return ZX_TAPE_END;
+    if (w->dlen < 2)
+    {
+	w->type = -1;
+	return ZX_TAPE_SHORT;
+    }
+    if (zx_tape_header(w->data, w->dlen))
+    {
+	w->type = w->data[1];
+	w->addr = le16(w->data + 14);
+	w->vars = le16(w->data + 16);
+	if (w->type == 0)
+	    w->prog++;
+	return ZX_TAPE_HEADER;
+    }
+    w->payload = w->data + 1;
+    w->paylen = w->dlen - 2;
+    return ZX_TAPE_DATA;
+}
+
 /* How often a BASIC program (len bytes, its variables from vars) says
  * LOAD ... CODE. Fills want[] with the address each LOAD ... CODE or
  * LOAD ... SCREEN$ gives, in the order they come, or -1 where a CODE has
@@ -494,43 +534,29 @@ int zx_holds_signature(const uchar *p, size_t len)
 int zx_tape_parts(const uchar *raw, size_t filelen, int tap, int *start)
 {
     const uchar *seen[ZX_TAPE_PARTS_MAX];
-    size_t seenlen[ZX_TAPE_PARTS_MAX], pos = tap ? 0 : 10, dlen;
-    const uchar *data;
-    int prog = 0, header = -1, n = 0, i;
-    ushort addr = 0;
+    size_t seenlen[ZX_TAPE_PARTS_MAX];
+    struct zx_tape_walk w;
+    int kind, n = 0, i;
 
-    while (zx_tape_block(raw, filelen, tap, &pos, &data, &dlen))
+    zx_tape_walk_begin(&w, raw, filelen, tap);
+    while ((kind = zx_tape_next(&w)) != ZX_TAPE_END)
     {
-	if (dlen < 2)
-	    header = -1;
-	else if (zx_tape_header(data, dlen))
-	{
-	    header = data[1];
-	    addr = data[14] | ((ushort)data[15] << 8);
-	    if (header == 0)
-		prog++;
-	}
-	else
-	{
-	    const uchar *p = data + 1;
-	    size_t len = dlen - 2;
+	const uchar *p = w.payload;
+	size_t len = w.paylen;
 
-	    if (header != 0 && n < ZX_TAPE_PARTS_MAX
-		&& (!n || start[n-1] != prog)
-		&& !(header == 3 && addr == QUILL_EDITOR_DB)
-		&& zx_holds_signature(p, len))
-	    {
-		for (i = 0; i < n; i++)
-		    if (seenlen[i] == len && !memcmp(seen[i], p, len))
-			break;
-		if (i == n)
-		{
-		    seen[n] = p;
-		    seenlen[n] = len;
-		    start[n++] = prog;
-		}
-	    }
-	    header = -1;
+	if (kind != ZX_TAPE_DATA || w.type == 0 || n >= ZX_TAPE_PARTS_MAX
+	    || (n && start[n-1] == w.prog)
+	    || (w.type == 3 && w.addr == QUILL_EDITOR_DB)
+	    || !zx_holds_signature(p, len))
+	    continue;
+	for (i = 0; i < n; i++)
+	    if (seenlen[i] == len && !memcmp(seen[i], p, len))
+		break;
+	if (i == n)
+	{
+	    seen[n] = p;
+	    seenlen[n] = len;
+	    start[n++] = w.prog;
 	}
     }
     return n;

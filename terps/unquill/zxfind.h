@@ -50,6 +50,37 @@ int zx_tape_block(const uint8_t *raw, size_t filelen, int tap, size_t *pos,
 /* Whether a block is a standard tape header. */
 int zx_tape_header(const uint8_t *data, size_t dlen);
 
+/* A walk over a tape's blocks, which knows each data block's header. */
+struct zx_tape_walk
+{
+    const uint8_t *raw;
+    size_t len, pos;
+    int tap;
+    int prog;		/* PROGRAM headers so far: the program, from 1 */
+    int type;		/* the header's type (0 PROGRAM, 3 CODE), or -1 */
+    uint16_t addr;	/* its load address (param 1) */
+    size_t vars;	/* a PROGRAM's length without variables (param 2) */
+    const uint8_t *data;	/* the block, from its flag byte */
+    size_t dlen;
+    const uint8_t *payload;	/* a data block without flag and checksum */
+    size_t paylen;
+};
+
+enum
+{
+    ZX_TAPE_END,	/* no more blocks */
+    ZX_TAPE_SHORT,	/* a block of less than two bytes */
+    ZX_TAPE_HEADER,	/* a standard header: type, addr, vars */
+    ZX_TAPE_DATA	/* any other block; type and addr are its header's */
+};
+
+/* Start a walk over the .tap (`tap` 1) or .tzx tape `raw`. */
+void zx_tape_walk_begin(struct zx_tape_walk *w, const uint8_t *raw,
+			size_t len, int tap);
+
+/* The next block, one of the ZX_TAPE_ kinds. */
+int zx_tape_next(struct zx_tape_walk *w);
+
 /* Where The Quill's own "save database" puts a game's source, for loading
  * back into the editor; "save adventure" saves from 25000 or so. */
 #define QUILL_EDITOR_DB 26931

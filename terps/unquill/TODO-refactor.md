@@ -61,7 +61,7 @@ BASIC parser and the database checks.
       has `loadscreen_keep`, and the three loaders call it. What the loader
       files share is in `loaders.h`; `load.h` stays the interface for the
       rest. load.c is 442 lines.*
-- [ ] **`load_zx_tape` is 282 lines with about 40 locals** (1047–1328) and a
+- [x] **`load_zx_tape` is 282 lines with about 40 locals** (1047–1328) and a
       `goto tzx_found`. The loop body handles five kinds of block. Make the
       locals a `struct zx_tape` and give each kind a function: `tape_program`
       (a new BASIC loader), `tape_code_block` (the standard CODE case,
@@ -69,10 +69,16 @@ BASIC parser and the database checks.
       "hold back" and "moved" rules), `tape_stub_block`, `tape_loose_block`.
       The tail (1269–1315) is "choose the image": a function that returns 0
       or 1 removes the `goto` and the three-fold `free` + `die`.
-- [ ] **`scan_tape_parts` and `load_zx_tape` walk the tape twice with two
+      *Done: `struct tape` (load_tape.c) with `tape_program`, `tape_loader`,
+      `tape_data`, `tape_code_block`, `tape_put` and `tape_image`;
+      `load_zx_tape` is 70 lines, no `goto`, one `free` path.*
+- [x] **`scan_tape_parts` and `load_zx_tape` walk the tape twice with two
       copies of the header/data state machine** (781–824 and 1104–1267).
       One walker that calls back with `(program number, header type, load
       address, payload)` would serve both.
+      *Done, as an iterator rather than a callback: `struct zx_tape_walk`,
+      `zx_tape_walk_begin` and `zx_tape_next` (zxfind.c) give each block's
+      kind with its header's type, address and the program number.*
 - [ ] **`struct parts` is used by four loaders, and two do it by hand.**
       `load_mgt` (1794–1820) counts `found`/`wanted` itself and sets
       `tape_parts`, `tape_part`, `parts_medium`; `load_zx_tape` sets them
