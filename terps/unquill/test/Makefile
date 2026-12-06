@@ -128,14 +128,41 @@ findcheck-update:
 	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
 	JOBS=$(JOBS) ./findcheck.sh --update
 
+# The row classifier (layout.c) on the screens the walkthroughs laid out
+# (layout/screens.txt, gathered by layout-collect): the kind of each row
+# against layout/spans.txt.
+LAYOUTCHECK := $(BUILD)/layoutcheck
+$(LAYOUTCHECK): layoutcheck.c ../layout.c ../display.h ../unquill.h | $(OBJDIR)
+	$(CC) $(INC) $(CFLAGS) $(WFLAGS) -o $@ layoutcheck.c ../layout.c
+
+layoutcheck: $(LAYOUTCHECK)
+	@$(LAYOUTCHECK) < layout/screens.txt > $(BUILD)/spans.txt
+	@if cmp -s $(BUILD)/spans.txt layout/spans.txt; then \
+		echo "layoutcheck: $$(grep -c '^== ' layout/spans.txt) screens same"; \
+	else \
+		diff layout/spans.txt $(BUILD)/spans.txt | head -40; \
+		echo "layoutcheck: spans differ (diff layout/spans.txt $(BUILD)/spans.txt)"; \
+		exit 1; \
+	fi
+
+layoutcheck-update: $(LAYOUTCHECK)
+	$(LAYOUTCHECK) < layout/screens.txt > layout/spans.txt
+
+layout-collect: $(LAYOUTCHECK)
+	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
+	rm -rf $(BUILD)/out/layout && mkdir -p $(BUILD)/out/layout
+	WALK_LAYOUTLOG=$(abspath $(BUILD)/out/layout) JOBS=$(JOBS) ./run_walkthroughs.sh
+	./layoutcollect.py $(BUILD)/out/layout $(LAYOUTCHECK) > layout/screens.txt
+
 test:
 	@$(MAKE) --no-print-directory check
 	@$(MAKE) --no-print-directory walk
 	@$(MAKE) --no-print-directory findcheck
+	@$(MAKE) --no-print-directory layoutcheck
 
 clean:
 	rm -rf $(BUILD)
 
-.PHONY: unquill_cli check update warnings collect clean pictures pictures-update walk walk-update findcheck findcheck-update test
+.PHONY: unquill_cli check update warnings collect clean pictures pictures-update walk walk-update findcheck findcheck-update layoutcheck layoutcheck-update layout-collect test
 
 -include $(OBJ:.o=.d)

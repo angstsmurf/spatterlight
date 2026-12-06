@@ -350,6 +350,49 @@ static int screen_print_span(const screen_row *rows,
     }
 }
 
+/* With UNQUILL_LAYOUTLOG set to a file, each screen laid out is written to
+ * it, as layoutcheck (test/layoutcheck.c) reads it: what the classifier in
+ * layout.c is given. The machine, the plain colours, whether it has
+ * graphics, the C64's paper, whether VoiceOver is on; each graphic's
+ * character as glyph_uni() gives it (0 if it has none), which depends on
+ * the game's font; cap.raw in hex. */
+static void layout_log(uchar plain)
+{
+    static FILE *log;
+    static int tried;
+    char seen[256] = { 0 };
+    size_t i;
+
+    if (!tried)
+    {
+	const char *path = getenv("UNQUILL_LAYOUTLOG");
+
+	tried = 1;
+	if (path)
+	    log = fopen(path, "w");
+    }
+    if (!log)
+	return;
+    fprintf(log, "screen %d %02x %d %x %d\nuni", arch, plain, cap.glyphs != 0,
+	    arch == ARCH_C64 ? c64_paper() : 0, voiceover());
+    for (i = 0; i + 1 < cap.raw.len; i++)
+	if (cap.raw.buf[i] == CAP_ATTR)
+	    i++;
+	else if (cap.raw.buf[i] == CAP_GLYPH)
+	{
+	    uchar ch = (uchar)cap.raw.buf[++i];
+
+	    if (!seen[ch])
+		fprintf(log, " %02x=%lx", ch, (unsigned long)glyph_uni(ch));
+	    seen[ch] = 1;
+	}
+    fputs("\nraw ", log);
+    for (i = 0; i < cap.raw.len; i++)
+	fprintf(log, "%02x", (uchar)cap.raw.buf[i]);
+    fputs("\n", log);
+    fflush(log);
+}
+
 /* Print cap.raw.buf as the screen's rows: those screen_plan() says run on
  * as text as prose, the rest in the Preformatted style, span by span
  * (screen_span). A span that can't be drawn is printed as the next kind it
@@ -364,6 +407,7 @@ static void status_print_screen(void)
     struct screen_plan plan;
     struct rows_span span;
 
+    layout_log(plain);
     screen_plan(rows, nrows, plain, cap.glyphs, &plan);
     if (plan.head)
     {

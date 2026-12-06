@@ -315,6 +315,17 @@ int screen_laid_out(int loose)
     return loose ? set_plain >= 2 : rows_set_in(text, set, chars);
 }
 
+/* Whether a text of `text` rows, `set` of them set in from both sides (two
+ * spaces or more before the text, which ends two columns or more before the
+ * edge), is laid out as a page: two such rows or more, half the rows at
+ * least, and the rows short, two thirds of the screen's columns on average
+ * (`chars` in all). A paragraph centred row by row has long rows, and reads
+ * better as running text (The Hollow's instructions). */
+int rows_set_in(int text, int set, int chars)
+{
+    return set >= 2 && set * 2 >= text && chars * 3 <= text * SCREEN_COLS * 2;
+}
+
 /* Whether a row is text: not set in, its graphics, if any, uncoloured and
  * fewer than its letters (Custerd's Quest's quotes round "Great"). Letters
  * may be coloured, as they print as plain text: Subsunk's on the C64 are

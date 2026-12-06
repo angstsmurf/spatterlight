@@ -803,9 +803,21 @@ narrower case, which that decision did not cover.
       `games/` and `games-nonquill/` (1539 distinct files, ~25 s) against
       `test/findcheck.txt`. `make findcheck`, `make findcheck-update`;
       part of `make test`.
-- [ ] Likewise a `layoutcheck` for §6: feed captured raw rows (the raw log
+- [x] Likewise a `layoutcheck` for §6: feed captured raw rows (the raw log
       already has "begin"/"screen" marks) to the row classifier and print
       the kinds.
+      *Done:* the raw log has no attributes or graphics, so
+      `UNQUILL_LAYOUTLOG` (screen.c's `layout_log`) writes each screen laid
+      out as `cap.raw` in hex, with the machine, plain colours, C64 paper,
+      VoiceOver and each graphic's `glyph_uni`. `make layout-collect` runs
+      the walkthroughs with it and `layoutcollect.py` keeps, per game, one
+      screen for each sequence of row kinds: 3878 of the 7412 distinct
+      screens, in `test/layout/screens.txt` (3.3 MB). `test/layoutcheck.c`
+      links layout.c alone, with stubs for what it reads, and prints each
+      screen's rows labelled `prose`/`blank`/`box`/`picture`/`dropcap`/
+      `plain` (`+` for a span's later rows) against `layout/spans.txt`, in
+      0.1 s. `make layoutcheck`, `make layoutcheck-update`; part of `make
+      test`. `rows_set_in` moved from probe.c to layout.c for it.
 - [ ] `run_tests.sh`, `run_walkthroughs.sh` and `run_pictures.sh` (138,
       210, 210 lines) share their manifest reading, game lookup and
       parallel-job code by copy. One `lib.sh` sourced by the three.

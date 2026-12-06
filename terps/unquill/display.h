@@ -105,6 +105,10 @@ int screen_box(const screen_row *rows, int nrows, int r, int *w, int *h);
 /* The first of the rows of text that end the screen, or nrows. */
 int screen_prose_start(const screen_row *rows, int nrows, uchar plain);
 
+/* Whether `text` rows, `set` of them set in, `chars` columns of text in
+ * all, are laid out as a page. */
+int rows_set_in(int text, int set, int chars);
+
 /* Whether cap.raw is laid out with spaces as a screen of its own. */
 int screen_laid_out(int loose);
 
@@ -202,7 +206,6 @@ void op_text_from_column_0(void);
 
 extern int probe_glyph_run;	/* probe(): two graphics characters in a row */
 extern int probe_set_in;	/* probe(): the text is laid out as a page */
-int rows_set_in(int text, int set, int chars);
 
 /* Run `print` on `n` printing nothing, to see what it would print. */
 void probe(void (*print)(uchar), uchar n);

@@ -99,6 +99,11 @@ if [ "$1" = --group ]; then
 		if [ -n "$WALK_RAWLOG" ]; then
 			export UNQUILL_RAWLOG="$WALK_RAWLOG/$name.raw"
 		fi
+		# With WALK_LAYOUTLOG set to a folder, each screen laid out goes to
+		# NAME.layout there, for layoutcollect.py.
+		if [ -n "$WALK_LAYOUTLOG" ]; then
+			export UNQUILL_LAYOUTLOG="$WALK_LAYOUTLOG/$name.layout"
+		fi
 		(cd "$work/run" && export TMPDIR="$work" && ulimit -f 409600 && ulimit -t 60 && \
 			"$here/build/unquill_cli" $partopt "$path" < "$work/input" \
 			> "$here/build/out/walk/$name.txt" 2>/dev/null)

@@ -23,17 +23,6 @@ static int probe_chars = 0;	/* the columns from each row's first character to it
 static int probe_row_lead = 0;	/* the row's spaces before its text */
 static int probe_row_end = 0;	/* the column after its last character */
 
-/* Whether a text of `text` rows, `set` of them set in from both sides (two
- * spaces or more before the text, which ends two columns or more before the
- * edge), is laid out as a page: two such rows or more, half the rows at
- * least, and the rows short, two thirds of the screen's columns on average
- * (`chars` in all). A paragraph centred row by row has long rows, and reads
- * better as running text (The Hollow's instructions). */
-int rows_set_in(int text, int set, int chars)
-{
-    return set >= 2 && set * 2 >= text && chars * 3 <= text * SCREEN_COLS * 2;
-}
-
 /* A character at column `col` of the text probed, a line feed, or one that
  * takes a column: the rows are counted for rows_set_in(). */
 static void probe_row(char ch, int col)
