@@ -701,12 +701,17 @@ static void ParseItemDotAutoGet(int index)
     if (word == NULL)
         return;
     *word++ = 0;
+    /* Skip the character between the dot and the word. A description that
+       ends at the dot, or right after it, has no word. */
+    if (word[0] == 0 || word[1] == 0)
+        return;
     word++;
     char *t = strchr(word, '.');
     if (t != NULL)
         *t = 0;
-    for (int i = 1; i < GameHeader.WordLength; i++)
-        word[i] = toupper(word[i]);
+    /* Stop at the end of the word: it may be shorter than WordLength. */
+    for (int i = 1; i < GameHeader.WordLength && word[i] != 0; i++)
+        word[i] = toupper((unsigned char)word[i]);
     Items[index].AutoGet = word;
 }
 
