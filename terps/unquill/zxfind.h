@@ -146,6 +146,13 @@ void zx_lumpsoft(uint8_t *img);
  * is one and a database fits in it. */
 int zx_mf3_unpack(uint8_t *img, const uint8_t *data, size_t len);
 
+struct cpm_volume;
+
+/* If directory entry `n` of the +3 disk `vol` is NAME1 of Zenobi's 128K
+ * build (see zxfind.c), put the 48K the game sees in `img` (64K) and
+ * return 1, else 0. */
+int zx_z128_image(const struct cpm_volume *vol, int n, uint8_t *img);
+
 /* An MGT (+D, DISCiPLE) disk image: its size, and its directory. */
 #define MGT_SIZE	(80 * 2 * 10 * 512)
 #define MGT_ENTRIES	80

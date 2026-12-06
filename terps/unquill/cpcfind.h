@@ -29,7 +29,7 @@ typedef int (*cpc_found_fn)(void *ctx, const uint8_t *img);
  * the `n` bytes read, of a file of `size`, and `img` is a cleared 64K
  * image to use. Returns nonzero if the file holds a game. If `data` is
  * NULL, `img` already holds the Spectrum memory several files of a +3 disk
- * make (Zenobi's 128K build: see cpcfind.c), to be checked for a game. */
+ * make (Zenobi's 128K build: see zxfind.c), to be checked for a game. */
 typedef int (*cpc_other_fn)(void *ctx, uint8_t *img, const uint8_t *data,
 			    size_t n, size_t size);
 

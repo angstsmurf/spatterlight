@@ -196,12 +196,13 @@ Zenobi's 128K +3 build (`z128_*`) and the TR-DOS boot unpacker
 - [x] **Split:** `zxfind.c` (the Spectrum signature and consistency checks,
       tape walking, unpackers, +3/MGT/TR-DOS files) and `cpcfind.c` (CDT,
       AMSDOS, CP/M directory). `trd_boot_image` and `z128_*` are Spectrum
-      code and go to `zxfind.c`. *Done, except `z128_*`: it reads its
-      files through cpcfind.c's `struct cpm_volume` and is called from
-      `cpc_dsk_find`, so it stays there until the CP/M reader has a header
-      of its own. `zx_quill_consistent`, `img_put` and `trd_boot_image`
-      moved; babel builds zxfind.c too (makefile `c64_objs`, Xcode babel
-      target).*
+      code and go to `zxfind.c`. *Done: `zx_quill_consistent`, `img_put`
+      and `trd_boot_image` moved; babel builds zxfind.c too (makefile
+      `c64_objs`, Xcode babel target). `z128_*` followed later: the CP/M
+      reader it uses is common_utils/dsk_image.h's, so zxfind.c includes
+      that, and `cpc_dsk_find` calls `zx_z128_image()` for a +3 disk's
+      entries. Its unpacker reads `zx_mf3_unpack`'s runs backwards, in
+      place, so the two loops stay apart.*
 - [x] **Two TZX block walkers.** `tape_block` in load.c (554–625) and the
       switch inside `cpc_cdt_find` (cpcfind.c 333–515, 183 lines, with
       `goto done`) both know the block ids 0x10–0x35 and their lengths. One
@@ -934,8 +935,11 @@ narrower case, which that decision did not cover.
       objects' words like the rest (the end now fixed in the table).
       `fix_known_games` runs before `parse_header`; `add_entries` reads the
       header's fields itself, and the `maxcar` re-read is gone.
-- [ ] gamefixes.c's header comment says "TODO.md lists them" for the games
+- [x] gamefixes.c's header comment says "TODO.md lists them" for the games
       left unrepaired; keep that true when TODO.md is next tidied.
+      *True as of 2026-12-06: TODO.md's "Releases that a few bytes put
+      right" names The Globe and Forest of Shadows as left alone. A
+      reminder for whoever next tidies TODO.md, not work to do now.*
 - [x] **text.c: the Spectrum decoder's state** (`pend_code`, `pend_left`,
       `pend_value`, `spaced`, `colours_set`, `filling`, 376–386) plus
       `lance_capital` as one struct reset by `expch_reset`.

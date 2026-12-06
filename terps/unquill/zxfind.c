@@ -8,7 +8,8 @@
  * Here: the signature and the test that a database fits where it is put;
  * the blocks of a tape, its BASIC loaders and the parts it holds; placing
  * headerless code, and the packers and protections some tapes undo as they
- * load; Multiface 3 saves, MGT directories, and a TR-DOS disk's boot.
+ * load; Multiface 3 saves, Zenobi's 128K build on a +3 disk, MGT
+ * directories, and a TR-DOS disk's boot.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -18,6 +19,7 @@
 #include "codescan.h"
 #include "quillhdr.h"
 #include "zxfind.h"
+#include "../common_utils/dsk_image.h"
 
 typedef unsigned char uchar;
 typedef unsigned short ushort;
@@ -807,6 +809,125 @@ int zx_mf3_unpack(uchar *img, const uchar *data, size_t len)
     sig = zx_find_signature(img);
     return sig >= MF3_BASE
 	   && zx_db_fits(img + MF3_BASE, at - MF3_BASE, sig - MF3_BASE, MF3_BASE);
+}
+
+/* --- Zenobi's 128K +3 build --------------------------------------------- *
+ * Zenobi's +3 disks of Bulbo, Deek's Deeds, the first part of the Curse of
+ * Calutha and others hold the game as files NAME0 to NAME7 and CODE1 and
+ * CODE2, which the BASIC loader reads: NAME2 (at 0x4000) is copied by CODE1
+ * to bank 7 at 0xD000, NAME0 (at 0x4000) is unpacked by CODE2 to end at
+ * 0x5B00, NAME1 (at 0x61A8) to end at 0x10000, and NAME3 to NAME7 go to
+ * other banks. CODE1 then starts the game: it moves 0xD022 to 0xD6C9 of
+ * bank 7, from NAME2, to 0x5B00. The game's database is all in the 48K
+ * from 0x4000 so made; the banks hold the runner's own code. A file is
+ * packed in zx_mf3_unpack's runs, but unpacked backwards in place, from
+ * its end down: its first word is its packed length, the word there being
+ * the one moved over it, and a run of a byte is 37 ED CB after the byte,
+ * its count high and low. */
+#define Z128_BLOCK	0x22	/* NAME2's bytes moved to 0x5B00 */
+#define Z128_BLOCK_LEN	0x6A8
+#define Z128_LOW	0x4000
+#define Z128_HIGH	0x61A8
+
+/* Unpack the file `d` of `len` bytes, read to `at`, to end at `end`, in
+ * the 64K `mem`. Returns 0 if it is not packed so. */
+static int z128_unpack(uchar *mem, unsigned at, const uchar *d, size_t len,
+		       unsigned end)
+{
+    long hl, de = (long)end - 1, stop = (long)at - 1;
+    size_t packed;
+
+    if (len < 4 || at + len > 0x10000)
+	return 0;
+    memcpy(mem + at, d, len);
+    packed = le16(d);
+    if (packed + 2 > len)
+	return 0;
+    hl = (long)(at + packed);
+    mem[at] = mem[hl];
+    mem[at + 1] = mem[hl + 1];
+    for (hl--; hl > stop; )
+	if (hl - 5 > stop && mem[hl] == 0xCB && mem[hl - 1] == 0xED
+	    && mem[hl - 2] == 0x37)
+	{
+	    uchar v = mem[hl - 3];
+	    long n = mem[hl - 4] << 8 | mem[hl - 5];
+
+	    if (!n || n > de + 1 - at)
+		return 0;
+	    hl -= 6;
+	    while (n--)
+		mem[de--] = v;
+	}
+	else if (de < (long)at)
+	    return 0;
+	else
+	    mem[de--] = mem[hl--];
+    return 1;
+}
+
+/* The +3DOS CODE file named `name` (11 characters, as cpm_name gives),
+ * read to `at`, into `buf` (64K and a block); its length, or 0. */
+static size_t z128_file(const struct cpm_volume *vol, const char *name,
+			unsigned at, uchar *buf, const uchar **body)
+{
+    char this[12];
+    size_t n, flen;
+    int i;
+
+    for (i = 0; i < CPM_DIR_ENTRIES; i++)
+    {
+	if (!cpm_first_entry(vol, i))
+	    continue;
+	cpm_name(cpm_entry(vol, i), this);
+	if (memcmp(this, name, 11))
+	    continue;
+	n = cpm_read(vol, i, buf, 0x10000 + 0x400, NULL);
+	flen = le16(buf + 16);
+	if (n < 128 || memcmp(buf, "PLUS3DOS\x1a", 9) || buf[15] != 3
+	    || le16(buf + 18) != at || !flen
+	    || flen > n - 128)
+	    return 0;
+	*body = buf + 128;
+	return flen;
+    }
+    return 0;
+}
+
+int zx_z128_image(const struct cpm_volume *vol, int n, uchar *img)
+{
+    char name[12];
+    uchar *buf = malloc(0x10000 + 0x400), *mem = calloc(0x10000, 1);
+    const uchar *body;
+    size_t len, last;
+    int ok = 0;
+
+    if (!buf || !mem)
+	goto out;
+    cpm_name(cpm_entry(vol, n), name);
+    for (last = 11; last && name[last - 1] == ' '; last--)
+	;
+    if (last < 2 || name[last - 1] != '1')
+	goto out;
+    memset(img, 0, 0x10000);
+    if (!(len = z128_file(vol, name, Z128_HIGH, buf, &body))
+	|| !z128_unpack(img, Z128_HIGH, body, len, 0x10000))
+	goto out;
+    name[last - 1] = '2';
+    if ((len = z128_file(vol, name, Z128_LOW, buf, &body))
+	< Z128_BLOCK + Z128_BLOCK_LEN)
+	goto out;
+    memcpy(img + 0x5B00, body + Z128_BLOCK, Z128_BLOCK_LEN);
+    name[last - 1] = '0';
+    if (!(len = z128_file(vol, name, Z128_LOW, buf, &body))
+	|| !z128_unpack(mem, Z128_LOW, body, len, 0x5B00))
+	goto out;
+    memcpy(img + Z128_LOW, mem + Z128_LOW, 0x5B00 - Z128_LOW);
+    ok = 1;
+out:
+    free(mem);
+    free(buf);
+    return ok;
 }
 
 /* --- MGT (+D, DISCiPLE) disks -------------------------------------------- *
