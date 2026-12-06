@@ -30,7 +30,7 @@ static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 	if (sig < 0x4000
 	    || !zx_db_fits(img + 0x4000, 0xC000, sig - 0x4000, 0x4000))
 	    return 0;
-	zx_take(img);
+	take_image(ARCH_SPECTRUM, img);
     }
     else if (!memcmp(data, "PLUS3DOS\x1a", 9))
     {
@@ -44,16 +44,16 @@ static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 	sig = zx_find_signature(img);
 	if (!sig || sig < at || !zx_db_fits(img + at, flen, sig - at, at))
 	    return 0;
-	zx_take(img);
+	take_image(ARCH_SPECTRUM, img);
     }
     else if (size <= n && zx_mf3_unpack(img, data, size))
-	zx_take(img);
+	take_image(ARCH_SPECTRUM, img);
     else if (size <= n && (memset(img, 0, 0x10000),
 	     zx_place_code(img, data, size)))
 	/* A file with no header, which the game's own loader reads to
 	 * where it belongs: April 7th's APRILC. It is placed as a
 	 * headerless tape block is. */
-	zx_take(img);
+	take_image(ARCH_SPECTRUM, img);
     else
 	return 0;
     parts_add(ctx, zx_find_signature(img) + 13u);
@@ -84,28 +84,29 @@ void load_mgt(void)
 {
     long filelen;
     uchar *raw = read_whole_file(".mgt", &filelen);
-    uchar *img, *snap;
-    int n, found = 0, wanted;
+    uchar *snap;
+    struct parts parts;
+    int n;
 
     if (filelen != MGT_SIZE)
 	die("'%s' is not an MGT disk image.", inname);
-    img = calloc(0x10000, 1);
     snap = calloc(0x10000, 1);
-    if (!img || !snap)
+    if (!snap)
 	die("Out of memory loading '%s'.", inname);
 
     /* The parts are the snapshots that hold a database, in directory order;
      * a snapshot of pictures alone (Bulbo) is none. */
-    wanted = tape_part < 1 ? 1 : tape_part;
-    for (n = 0; n < MGT_ENTRIES && found < TAPE_PARTS_MAX; n++)
+    parts_begin(&parts);
+    for (n = 0; n < MGT_ENTRIES; n++)
     {
 	int type = zx_mgt_entry(raw, n)[0] & 0x3F;
+	ushort sig;
 
 	if (type == MGT_SNAP48 && zx_mgt_file(raw, n, snap + 0x4000, MGT_RAM)
-	    && zx_find_signature(snap))
+	    && (sig = zx_find_signature(snap)) != 0)
 	{
-	    if (++found == 1 || found == wanted)
-		memcpy(img, snap, 0x10000);
+	    take_image(ARCH_SPECTRUM, snap);
+	    parts_add(&parts, sig + 13u);
 	}
 	else if (type == MGT_SCREEN && !loaded_screen())
 	{
@@ -117,13 +118,9 @@ void load_mgt(void)
     }
     free(snap);
     free(raw);
-    if (!found)
+    parts_end(&parts, "disk");
+    if (!parts.found)
 	die("No Quill database found in '%s'.", inname);
-    tape_parts = found;
-    tape_part = wanted > found ? 1 : wanted;
-    parts_medium = "disk";
-    zx_take(img);
-    free(img);
     say(".mgt disk image loaded.\n");
     tell_part();
 }
@@ -190,7 +187,7 @@ void load_trd(void)
     if (!sig || !zx_db_fits(img + 0x5C00, 0xA400, sig - 0x5C00, 0x5C00))
 	die("No Quill database found in '%s'.", inname);
     trd_set_chars(img);
-    zx_take(img);
+    take_image(ARCH_SPECTRUM, img);
     free(img);
     say(".trd disk image loaded.\n");
 }

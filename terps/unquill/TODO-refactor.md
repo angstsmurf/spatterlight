@@ -79,7 +79,7 @@ BASIC parser and the database checks.
       *Done, as an iterator rather than a callback: `struct zx_tape_walk`,
       `zx_tape_walk_begin` and `zx_tape_next` (zxfind.c) give each block's
       kind with its header's type, address and the program number.*
-- [ ] **`struct parts` is used by four loaders, and two do it by hand.**
+- [x] **`struct parts` is used by four loaders, and two do it by hand.**
       `load_mgt` (1794–1820) counts `found`/`wanted` itself and sets
       `tape_parts`, `tape_part`, `parts_medium`; `load_zx_tape` sets them
       from `scan_tape_parts`. Both could go through `parts_begin`/`parts_add`
@@ -87,6 +87,10 @@ BASIC parser and the database checks.
       three `cpc_*` flags one by one (272–277) and `parts_end` copies them
       back (287–292): see §4, the runner traits struct, which would make
       that one struct assignment.
+      *Done: `load_mgt` goes through `parts_begin`/`parts_add`/`parts_end`
+      (and so drops a copy of a snapshot, as the others do; no file in
+      findcheck has one). `load_zx_tape` keeps its own: its parts are
+      programs on the tape, which it reads up to the wanted one.*
 - [x] **"Consistent as early or as later" is written out six times:**
       `!zx_quill_consistent(..., 1) && !zx_quill_consistent(..., 0)` at
       1241, 1649, 1672, 1690, 1891 and (looped) 536 and 877. One
@@ -95,17 +99,26 @@ BASIC parser and the database checks.
       `load_zx_tape`, `dsk_other` (twice), `zx_mf3_unpack` and `load_trd`.
       The two loops (`zx_place_code`, `zx_lumpsoft`) keep `late` because
       they score each reading with `zx_text_starts`.*
-- [ ] **"Take a 64K image" has three shapes.** `zx_take` (1580), `cpc_take`
+- [x] **"Take a 64K image" has three shapes.** `zx_take` (1580), `cpc_take`
       (1568), the tail of `load_zx_tape` (1318–1321, the same as `zx_take`)
       and `load_snapshot`'s CPC and C64 branches all set `arch`, `mem_base`,
       `mem_size`, `dbver` and copy memory. The numbers 0x5C00/0xA400,
       0x1B00/0xA500, 0x800/0xA500 appear in each. One table of
       `{arch, mem_base, mem_size, dbver}` per machine and one `take_image()`.
-- [ ] **The format dispatch is an if-chain on the extension** (1909–1928),
+      *Done: `machines[]` and `set_machine()` in load.c, used by
+      `load_game_file`, `load_snapshot` (with each snapshot's file offset)
+      and `take_image(arch, img)`, which replaces `zx_take`/`cpc_take`. The
+      C64 programs of load_c64.c keep `mem_base` 0 and `mem_size` 0xFFFF,
+      unlike a VICE snapshot's 0x800/0xA500; findcheck pins both.*
+- [x] **The format dispatch is an if-chain on the extension** (1909–1928),
       `usage()` in unquill.c lists the extensions again, parts.c has its own
       `same_extension`/`is_snapshot` (378–393), and babel's claim code lists
       them a third time. One table `{ ".tzx", load_tzx, "tape" }` would feed
       `load_game_file` and `usage()`.
+      *Done: `formats[]` in load.c drives `load_game_file`, and
+      `list_formats()` prints it for `usage()`. parts.c's `same_extension`
+      is another question (a set of parts may mix .sna and .z80) and
+      stays; babel's claim code is babel's.*
 - [ ] **Byte order helpers are redefined locally:** `W16` (load.c 480,
       cpcfind.c 31 and 68), `W` (load.c 958, cpcfind.c 1033), `img_word`
       (cpcfind.c 170), `safe_word` (c64find.c 21), `probe_word` (load.c
@@ -124,10 +137,12 @@ BASIC parser and the database checks.
       quiet) and `glk_printf`. `load_t64` says ".t64 C64 Quill game loaded"
       on stderr where every other loader uses `say()`. Pick one for
       "loaded" lines and one `note()` for diagnostics.
-- [ ] `show_zx_loadscreen` ends with `fprintf(stderr, ...); exit(1)` (181),
+- [x] `show_zx_loadscreen` ends with `fprintf(stderr, ...); exit(1)` (181),
       the only `exit()` left outside cli_glk.c; unquill.c has the same
       window-open failure. One `open_main_window()` that dies through
       `die()`.
+      *Done: `open_main_window()` in unquill.c, which says so on stderr
+      and calls `glk_exit()` (`die()` would print to no window).*
 - [ ] `C64_HEADER 0x804` (load.c 301), a bare `0x804` in `find_database`
       (1940), and in gamefix.c `C64_DB 0x0804` with `C64_HEADER 0x0805`
       (the same name, another value). Name them once in c64find.h.
@@ -524,9 +539,10 @@ narrower case, which that decision did not cover.
       ("Pull Quill data from a .SNA file. Output to stdout.", fixed
       addresses that no longer hold). Replace with what the file does now;
       keep John Elliott's copyright block.
-- [~] **`glkunix_arguments[]` lacks `-c` and `-p`** (added, with `-i`), which `getopt
+- [x] **`glkunix_arguments[]` lacks `-c` and `-p`** (added, with `-i`), which `getopt
       "cltp:"` and `usage()` have. `usage()` does not list `.dsk`, `.cdt`,
       `.d64`, `.mgt`, `.trd` (see the format table in §1).
+      *Done: `usage()` lists the formats from §1's table.*
 - [ ] `parse_header` interleaves `dbver ? a : b` offsets and a `++zxptr`
       step. A table of header layouts (early, C64, later:
       `{ off_nobj, off_tables, ... }`) read by one loop would also serve

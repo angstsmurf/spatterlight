@@ -107,13 +107,7 @@ void show_zx_loadscreen(void)
     }
 
     /* Back to a fresh text window for the game itself. */
-    mainwin = glk_window_open(0, 0, 0, wintype_TextBuffer, 0);
-    if (!mainwin)
-    {
-	fprintf(stderr, "could not create glk window!\n");
-	exit(1);
-    }
-    glk_set_window(mainwin);
+    open_main_window();
 
     free(zxloadscreen);
     zxloadscreen = NULL;

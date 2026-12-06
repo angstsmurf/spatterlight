@@ -196,8 +196,8 @@ static int report_wanted = 0;	/* -i was given */
 /* Say how to run UnQuill. The Glk library then ends without a window. */
 static int usage(const char *title)
 {
-    fprintf(stderr, "UnQuill plays Quill adventure games from .sna, .z80, .tzx, .mgt,\n"
-		    ".trd and .t64 files, and from CPCEMU and VICE snapshots.\n");
+    fprintf(stderr, "UnQuill plays Quill adventure games from these files:\n");
+    list_formats(stderr);
     fprintf(stderr, "Usage: %s [-c] [-i] [-l] [-t] [-p part] game\n", title);
     fprintf(stderr, "    -c  a C64 game saves in its own runtime's format\n");
     fprintf(stderr, "    -i  print what the loader found in each part, and stop\n");
@@ -580,17 +580,22 @@ static int load_next_part(void)
     return open_part(next, part, &owned);
 }
 
-/* Open the main window and load the game, ready to run. */
-void unquill_load(void)
+void open_main_window(void)
 {
     mainwin = glk_window_open(0, 0, 0, wintype_TextBuffer, 0);
     if (!mainwin)
     {
-	fprintf(stderr, "could not create glk window!\n");
+	/* die() would print to no window. */
+	fprintf(stderr, "UnQuill could not open its window.\n");
 	glk_exit();
     }
     glk_set_window(mainwin);
+}
 
+/* Open the main window and load the game, ready to run. */
+void unquill_load(void)
+{
+    open_main_window();
     load_database();
 }
 

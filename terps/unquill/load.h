@@ -12,6 +12,9 @@
  * and dbver where the format decides it. */
 void load_game_file(void);
 
+/* List the formats load_game_file() knows, one to a line, for usage(). */
+void list_formats(FILE *f);
+
 /* The database header's address. On the Spectrum this also decides whether
  * the database is an early one, unless -l already said. */
 ushort find_database(void);

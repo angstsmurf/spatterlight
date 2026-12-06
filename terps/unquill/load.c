@@ -279,13 +279,49 @@ static void pick_action_numbering(ushort zxptr)
 
 /* --- Snapshots, and handing over an image -------------------------------- */
 
+/* What each machine's memory is to the interpreter: the part from
+ * mem_base, mem_size bytes, that the game is read from, and the database
+ * version its engine has (-1: the Spectrum's is decided by find_database).
+ * A snapshot has mem_base at `snapshot_at` in the file. */
+static const struct machine
+{
+    ushort mem_base, mem_size;
+    char dbver;
+    long snapshot_at;
+} machines[] = {
+    [ARCH_SPECTRUM] = { 0x5C00, 0xA400, -1, 0x1C1B },	/* .sna */
+    /* The CPC engine is the later Spectrum one. A CPC game is a binary
+     * file the runner loads below its database, which is at 0x1BD1 in
+     * every one (the CPCEMU snapshots, and the files on tape and disk:
+     * some load at 0x0898, the runner and the database, others at 0x0E48).
+     * On a tape or a disk each such file is a part. */
+    [ARCH_CPC]      = { 0x1B00, 0xA500, 10, 0x1C00 },	/* CPCEMU */
+    /* The C64 engine is between the two Spectrum ones. */
+    [ARCH_C64]      = { 0x0800, 0xA500, 5,  0x874 },	/* VICE */
+};
+
+static void set_machine(int a)
+{
+    arch = (char)a;
+    mem_base = machines[a].mem_base;
+    mem_size = machines[a].mem_size;
+    if (machines[a].dbver >= 0)
+	dbver = machines[a].dbver;
+}
+
+void take_image(int a, const uchar *img)
+{
+    set_machine(a);
+    memcpy(zxmemory, img, sizeof(zxmemory));
+}
+
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
  * fixed place in the file. The screen and the printer buffer, which hold
  * nothing of the game's, are skipped. */
 static void load_snapshot(void)
 {
     char snapid[20];
-    long seekpos = 0x1C1B;	/* the Spectrum's 0x5C00 in a .sna */
+    long seekpos;
     ushort lo;
 
     if (fread(snapid, sizeof(snapid), 1, infile) != 1)
@@ -293,22 +329,15 @@ static void load_snapshot(void)
 
     if (!memcmp(snapid, "MV - SNA", 9))
     {
-	arch     = ARCH_CPC;
-	seekpos  = 0x1C00;
-	mem_base = 0x1B00;
-	mem_size = 0xA500;
-	dbver    = 10;	/* the CPC engine is the later Spectrum one */
+	set_machine(ARCH_CPC);
 	say("CPC snapshot signature found.\n");
     }
     if (!memcmp(snapid, "VICE Snapshot File\032", 19))
     {
-	arch     = ARCH_C64;
-	seekpos  = 0x874;
-	mem_base = 0x800;
-	mem_size = 0xA500;
-	dbver    = 5;	/* the C64 engine is between the two Spectrum ones */
+	set_machine(ARCH_C64);
 	say("C64 snapshot signature found.\n");
     }
+    seekpos = machines[(int)arch].snapshot_at;
     memset(zxmemory, 0, sizeof(zxmemory));
     if (fseek(infile, seekpos, SEEK_SET)
 	|| fread(zxmemory + mem_base, mem_size, 1, infile) != 1)
@@ -322,30 +351,9 @@ static void load_snapshot(void)
 	memset(zxmemory + lo, 0, mem_base - lo);
 }
 
-/* A CPC game is a binary file the runner loads below its database, which is
- * at 0x1BD1 in every one (the CPCEMU snapshots, and the files on tape and
- * disk: some load at 0x0898, the runner and the database, others at 0x0E48).
- * On a tape or a disk each such file is a part. */
-void cpc_take(const uchar *img)
-{
-    arch     = ARCH_CPC;
-    mem_base = 0x1B00;
-    mem_size = 0xA500;
-    dbver    = 10;	/* the CPC engine is the later Spectrum one */
-    memcpy(zxmemory, img, sizeof(zxmemory));
-}
-
-void zx_take(const uchar *img)
-{
-    arch     = ARCH_SPECTRUM;
-    mem_base = 0x5C00;
-    mem_size = 0xA400;
-    memcpy(zxmemory, img, sizeof(zxmemory));
-}
-
 int cpc_found(void *ctx, const uchar *img)
 {
-    cpc_take(img);
+    take_image(ARCH_CPC, img);
     parts_add(ctx, CPC_DB);
     return 0;
 }
@@ -359,35 +367,52 @@ static int has_extension(const char *name, const char *ext)
     return n >= e && !strcasecmp(name + n - e, ext);
 }
 
+static void load_tzx(void) { load_zx_tape(0); }
+static void load_tap(void) { load_zx_tape(1); }
+
+/* The formats by extension; any other file is taken as a snapshot. */
+static const struct format
+{
+    const char *ext;
+    void (*load)(void);
+    const char *what;
+} formats[] = {
+    { ".sna", load_snapshot, "Spectrum snapshot (or CPCEMU, VICE)" },
+    { ".z80", load_z80,  "Spectrum snapshot" },
+    { ".tzx", load_tzx,  "Spectrum tape" },
+    { ".tap", load_tap,  "Spectrum tape" },
+    { ".mgt", load_mgt,  "Spectrum +D or DISCiPLE disk" },
+    { ".trd", load_trd,  "Spectrum TR-DOS disk" },
+    { ".dsk", load_dsk,  "Spectrum +3 or CPC disk" },
+    { ".cdt", load_cdt,  "CPC tape" },
+    { ".t64", load_t64,  "C64 tape" },
+    { ".d64", load_d64,  "C64 disk" },
+};
+
+void list_formats(FILE *f)
+{
+    size_t i;
+
+    for (i = 0; i < sizeof formats / sizeof *formats; i++)
+	fprintf(f, "    %s  %s\n", formats[i].ext, formats[i].what);
+}
+
 void load_game_file(void)
 {
+    size_t i;
+
     /* A Spectrum's RAM from 0x5C00 up, unless the loader says otherwise. */
-    arch     = ARCH_SPECTRUM;
-    mem_base = 0x5C00;
-    mem_size = 0xA400;
+    set_machine(ARCH_SPECTRUM);
     tape_parts = 1;
     parts_medium = "tape";
 
-    if (has_extension(inname, ".z80"))
-	load_z80();
-    else if (has_extension(inname, ".t64"))
-	load_t64();
-    else if (has_extension(inname, ".d64"))
-	load_d64();
-    else if (has_extension(inname, ".tzx"))
-	load_zx_tape(0);
-    else if (has_extension(inname, ".tap"))
-	load_zx_tape(1);
-    else if (has_extension(inname, ".cdt"))
-	load_cdt();
-    else if (has_extension(inname, ".dsk"))
-	load_dsk();
-    else if (has_extension(inname, ".mgt"))
-	load_mgt();
-    else if (has_extension(inname, ".trd"))
-	load_trd();
-    else
-	load_snapshot();
+    for (i = 0; i < sizeof formats / sizeof *formats; i++)
+	if (has_extension(inname, formats[i].ext))
+	{
+	    formats[i].load();
+	    return;
+	}
+    load_snapshot();
 }
 
 ushort find_database(void)

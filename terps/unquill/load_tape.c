@@ -310,7 +310,7 @@ void load_zx_tape(int tap)
 	    t->img[23606] = (uchar)t->chars[charsby][0];
 	if (t->chars[charsby][1] >= 0)
 	    t->img[23607] = (uchar)t->chars[charsby][1];
-	zx_take(t->img);
+	take_image(ARCH_SPECTRUM, t->img);
     }
     free(t->img);
     free(t->owner);

@@ -84,6 +84,7 @@ void draw_location_graphic(uchar loc);	/* illustrator.c */
 void pic_relayout(void);		/* illustrator.c */
 int  picture_render(uchar loc, uchar *scr);	/* illustrator.c */
 void unquill_load(void);			/* unquill.c */
+void open_main_window(void);		/* mainwin, or quit */
 void fix_known_games(ushort zxptr);	/* gamefix.c */
 void wedge_reset(void);
 void wedge_file(const char *name, int part, const uchar *prg, long len);

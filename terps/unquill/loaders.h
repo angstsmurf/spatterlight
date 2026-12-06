@@ -52,10 +52,9 @@ void tell_part(void);
  * the error message. */
 uchar *read_whole_file(const char *kind, long *len);
 
-/* Hand a 64K RAM image to the interpreter: a Spectrum's from 0x5C00 up, as
- * a .sna, or a CPC's, as a CPCEMU snapshot. */
-void zx_take(const uchar *img);
-void cpc_take(const uchar *img);
+/* Hand the 64K RAM image of a machine (ARCH_) to the interpreter, which
+ * reads it as it would that machine's snapshot. */
+void take_image(int arch, const uchar *img);
 
 /* The CPC game found on a tape or a disk, as a part (a cpc_found_fn). */
 int cpc_found(void *ctx, const uchar *img);
