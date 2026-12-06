@@ -275,7 +275,7 @@ narrower case, which that decision did not cover.
       part; medium; traits; loadscreen; }` and a second step installed it,
       counting a file's parts would be a call with no side effects, and
       `load_quiet` could go.
-- [ ] **File statics with no reset.** `initgame` and `reset_database` reset
+- [x] **File statics with no reset.** `initgame` and `reset_database` reset
       some modules and not others. Not reset on restart or on loading the
       next part:
       - output.c: the `edge_*`, `op_word*`, `op_prev*`, `learn_*` statics
@@ -292,6 +292,18 @@ narrower case, which that decision did not cover.
       Give each module `xxx_reset()` and call them all from one
       `reset_session()`/`reset_game()` pair, so "what does a restart clear"
       has one answer.
+      *Audited instead; nothing was stale, so no resets were added. The
+      learned words are not kept across parts: `learn_words()` clears the
+      table on every load. text.c's `lance_capital`, `pend_*`, `spaced`,
+      `colours_set` and `filling` are per text (`expch_reset`, and
+      `lance_capital` at each text's start). input.c's `skip_pauses` is
+      cleared every turn. output.c's `op_*`/`edge_*`/`pad_*` and screen.c's
+      `screen_pending` follow the screen and `xpos`, which a restart doesn't
+      clear either, and the prompt that ends a game flushes them. The pen
+      state and `ill_draw_h` in illustrator.c are set for each picture.
+      parts.c's statics are about chaining parts in a session and are meant
+      to outlive a restart (`returned` is "once"). The runner's own traits
+      are cleared by `runner_detect` (above).*
 - [ ] `globals.c` is 52 lines of definitions while `c64_saves`,
       `runner_wraps`, `input_count`, `statuswin`, `cap`, `cpc_inks` and
       `font_symbols` are defined in other files. Either globals.c holds the
