@@ -45,6 +45,21 @@ void note(const char *fmt, ...);
 
 uchar zmem(ushort);
 ushort zword(ushort);
+
+/* FNV-1a, 32 bits: the n bytes at p mixed into hash h, which starts at
+ * FNV1A_BASIS. The fixes know a game by it (gamefix.c), a save its part
+ * (parts.c), and findcheck the memory (unquill.c). */
+#define FNV1A_BASIS 0x811C9DC5UL
+static inline unsigned long fnv1a_byte(unsigned long h, uchar b)
+{
+    return ((h ^ b) * 0x01000193UL) & 0xFFFFFFFFUL;
+}
+static inline unsigned long fnv1a(unsigned long h, const uchar *p, size_t n)
+{
+    while (n--)
+	h = fnv1a_byte(h, *p++);
+    return h;
+}
 void dec32(ushort);		/* a number, printed by opch32() */
 
 void unquill_load(void);	/* load the game, from the command line */

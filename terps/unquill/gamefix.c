@@ -121,14 +121,10 @@ static const struct {
     ADD(0x432A20BBUL, 138, ios_new, 0x5CB5, 30),
 };
 
-static unsigned long fnv1a(ushort from, ushort to)
+/* The FNV-1a hash of memory from `from` up to `to`. */
+static unsigned long mem_hash(ushort from, ushort to)
 {
-    unsigned long hash = 0x811C9DC5UL;
-    ushort a;
-
-    for (a = from; a < to; a++)
-	hash = ((hash ^ zxmemory[a]) * 0x01000193UL) & 0xFFFFFFFFUL;
-    return hash;
+    return fnv1a(FNV1A_BASIS, zxmemory + from, to > from ? to - from : 0);
 }
 
 static void poke(ushort addr, uchar value)
@@ -204,7 +200,7 @@ static void fix_c64_entries(ushort zxptr)
     if (arch != ARCH_C64 || zxptr != C64_DB || mem_base > C64_DB
 	|| objmap < C64_HEADER || (long)objmap > (long)mem_base + mem_size)
 	return;
-    hash = fnv1a(C64_HEADER, objmap);
+    hash = mem_hash(C64_HEADER, objmap);
     for (i = 0; i < sizeof additions / sizeof additions[0]; i++)
 	if (hash == additions[i].hash)
 	{
@@ -489,7 +485,7 @@ static void fix_bytes(ushort zxptr)
     {
 	if (arch != fixes[i].arch || zxptr != fixes[i].header || mem_base > zxptr
 	    || (long)fixes[i].end > (long)mem_base + mem_size
-	    || fnv1a(zxptr, fixes[i].end) != fixes[i].hash)
+	    || mem_hash(zxptr, fixes[i].end) != fixes[i].hash)
 	    continue;
 	for (j = 0; j < fixes[i].n; j++)
 	    for (k = 0; k < fixes[i].list[j].len; k++)

@@ -466,6 +466,13 @@ void screen_flush(void)
     }
 }
 
+/* CLS: the window cleared, after what is waiting to be printed. */
+void clrscr(void)
+{
+    screen_flush();	/* shown, if only until it is cleared */
+    glk_window_clear(mainwin);
+}
+
 /* Capture output in buffers of its own, keeping the capture under way, if
  * any, in *saved, as capture_pop() gives it back: a description's buffers
  * are kept for laying it out again. */

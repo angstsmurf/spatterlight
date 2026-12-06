@@ -164,11 +164,12 @@ void oneitem(ushort table, uchar item)
 
 /* A system message, as it is printed. Early Spectrum games have no table of
  * pointers to them: the runner has the address of each in its code, and
- * without that they follow each other from sysbase. sysmess() (screen.c)
- * lays one with a picture in it out as the screen. */
+ * without that they follow each other from sysbase, each ending with 0x1F;
+ * one past the end of memory is nothing, as print_text_at() has it.
+ * sysmess() (screen.c) lays one with a picture in it out as the screen. */
 void sysmess_text(uchar sysno)
 {
-    ushort addr = sysbase;
+    size_t addr = sysbase;
 
     if (dbver > DB_EARLY)
     {
@@ -187,16 +188,11 @@ void sysmess_text(uchar sysno)
 	    return;
 	}
     }
-    while (sysno--)
-	while (0xFF - zmem(addr++) != 0x1F)
+    for (; sysno; sysno--)
+	while (addr < MEM_END && 0xFF - zmem((ushort)addr++) != 0x1F)
 	    ;
-    print_text_at(addr);
-}
-
-void clrscr(void)
-{
-    screen_flush();	/* shown, if only until it is cleared */
-    glk_window_clear(mainwin);
+    if (addr < MEM_END)
+	print_text_at((ushort)addr);
 }
 
 static void expdict(uchar cch)

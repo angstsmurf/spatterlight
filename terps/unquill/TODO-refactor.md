@@ -861,10 +861,15 @@ narrower case, which that decision did not cover.
       `dropcaps[]`, `colour_memo[]`, the BMP writer `put16`/`put32`), and
       colours (`cpc_colour`, `cpc_inks`, `cpc_set_ink`, `C64Palette`,
       `cell_colours`), which belong with §6's attribute decoder.
-- [ ] Three FNV-style hashes: `fnv1a` (gamefix.c 114), `logic_hash`
+- [x] Three FNV-style hashes: `fnv1a` (gamefix.c 114), `logic_hash`
       (parts.c 233), `memo_mix` (glyphs.c 498), plus `word_hash` in
       output.c and `fnv` in cli_glk.c. One `fnv1a(const uchar *, size_t)`
       in a shared place for the first three.
+      *Done:* `fnv1a(h, p, n)` and `fnv1a_byte(h, b)` from `FNV1A_BASIS`,
+      inline in unquill.h, for gamefix.c (`mem_hash`), parts.c's
+      `logic_hash` and unquill.c's -i hashes (which had `fnv1a_more`).
+      `memo_mix` and cli_glk.c's `fnv` are 64-bit, and the latter feeds
+      the pinned picture hashes, so they stay; `word_hash` is gone.
 
 ## 12. `gamefix.c`, `text.c`, `font.c`, `wedge.c`, `dump.c`
 
@@ -887,11 +892,14 @@ narrower case, which that decision did not cover.
 - [ ] text.c's early packers (Keler, Firelance; 50–188) are a
       self-contained 140 lines that could be `earlytext.c` with the system
       message sites, leaving text.c as the three decoders.
-- [ ] `clrscr()` lives in text.c (268); it belongs in screen.c.
-- [ ] `sysmess_text` walks the messages from `sysbase` with a bare
+- [x] `clrscr()` lives in text.c (268); it belongs in screen.c.
+      *Done:* after `screen_flush`, declared in screen.h.
+- [x] `sysmess_text` walks the messages from `sysbase` with a bare
       `while (0xFF - zmem(addr++) != 0x1F)` (262) that has no end-of-memory
       stop on the Spectrum, where `print_text_at` has one for the other
       machines. See §3 on `zmem` bounds.
+      *Done:* the walk stops at `MEM_END` and prints nothing, as
+      `print_text_at` does, where it died in `zmem` before.
 - [ ] font.c mixes three things: the Spectrum font state (CHARS, PAUSE
       7/8, save state), recognising accented letters from glyph bitmaps
       (`mark_blobs`, `mark_kind`, `letter_marked`, `rows_letter`,

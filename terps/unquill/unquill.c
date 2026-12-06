@@ -387,14 +387,6 @@ void unquill_load(void)
     load_database();
 }
 
-/* FNV-1a of n bytes, continuing from h. */
-static unsigned long fnv1a_more(unsigned long h, const uchar *p, size_t n)
-{
-    while (n--)
-	h = ((h ^ *p++) * 16777619UL) & 0xFFFFFFFFUL;
-    return h;
-}
-
 /* For -i: one line about each part of the game file, as the loader and
  * the database header leave it, for test/findcheck.sh to compare. The
  * memory is hashed from mem_base up. */
@@ -437,8 +429,8 @@ static void report_parts(void)
 		   runner.clock_day, runner.clock_frames, koi7, vocab_lower,
 		   wedge_loaded());
 	glk_printf(" memory %08lx screen %08lx\n",
-		   fnv1a_more(2166136261UL, zxmemory + mem_base, len),
-		   scr ? fnv1a_more(2166136261UL, scr, 6912) : 0UL);
+		   fnv1a(FNV1A_BASIS, zxmemory + mem_base, len),
+		   scr ? fnv1a(FNV1A_BASIS, scr, 6912) : 0UL);
     }
 }
 

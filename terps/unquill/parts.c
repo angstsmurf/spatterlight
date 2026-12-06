@@ -236,11 +236,11 @@ static frefid_t part_fref(void)
  * part has the same (a .tzx and a .z80 of it, say); two parts differ. */
 static unsigned long logic_hash(void)
 {
-    unsigned long hash = 0x811C9DC5UL;
+    unsigned long hash = FNV1A_BASIS;
     ushort tables[2], t, a, actions;
     int i, k;
 
-#define MIX(b) (hash = ((hash ^ (uchar)(b)) * 0x01000193UL) & 0xFFFFFFFFUL)
+#define MIX(b) (hash = fnv1a_byte(hash, (b)))
     tables[0] = proctab;
     tables[1] = resptab;
     for (i = 0; i < 2; i++)
