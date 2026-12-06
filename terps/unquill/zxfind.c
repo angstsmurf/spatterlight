@@ -3,7 +3,7 @@
  * This is the finder layer, as cpcfind.c and c64find.c are: each function
  * takes a buffer and gives what it finds, with no globals and no Glk, so
  * that Babel's quill.c can use them as well as UnQuill's loaders (load.c,
- * load_tape.c, load_disk.c), which lay the game down in zxmemory.
+ * load_tape.c, load_disk.c), which hand on the game found (struct loaded).
  *
  * Here: the signature and the test that a database fits where it is put;
  * the blocks of a tape, its BASIC loaders and the parts it holds; placing

@@ -31,7 +31,7 @@ const uchar *loaded_screen(void)
 void loadscreen_keep(const uchar *screen)
 {
     free(zxloadscreen);
-    zxloadscreen = malloc(ZX_SCREEN_SIZE);
+    zxloadscreen = screen ? malloc(ZX_SCREEN_SIZE) : NULL;
     if (zxloadscreen)
 	memcpy(zxloadscreen, screen, ZX_SCREEN_SIZE);
 }

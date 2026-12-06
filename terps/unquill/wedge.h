@@ -8,6 +8,9 @@
 #include "unquill.h"
 
 void wedge_reset(void);
+/* Which of the wedge's files (0-3) the disk's file `name` is, of part
+ * `part`; -1 if none. */
+int wedge_wants(const char *name, int part);
 void wedge_file(const char *name, int part, const uchar *prg, long len);
 int wedge_loaded(void);		/* the wedge is in */
 int wedge_note(void);

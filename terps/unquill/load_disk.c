@@ -26,48 +26,46 @@ static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 {
     if (!zx_plus3_file(img, data, n, size))
 	return 0;
-    take_image(ARCH_SPECTRUM, img);
-    parts_add(ctx, zx_find_signature(img) + 13u);
+    parts_add(ctx, ARCH_SPECTRUM, img, zx_find_signature(img) + 13u);
     return 1;
 }
 
 /* A CPC or +3 disk: see cpcfind.c. */
-void load_dsk(void)
+void load_dsk(struct loading *ld)
 {
     long filelen;
-    uchar *raw = read_whole_file(".dsk", &filelen);
+    uchar *raw = read_whole_file(ld, ".dsk", &filelen);
     struct parts parts;
     int n;
 
-    parts_begin(&parts);
+    parts_begin(&parts, ld);
     n = cpc_dsk_find(raw, (size_t)filelen, cpc_found, dsk_other, &parts);
     free(raw);
     if (n < 0)
-	die("'%s' is not a CPC or +3 .dsk disk image.", inname);
+	die("'%s' is not a CPC or +3 .dsk disk image.", ld->name);
     parts_end(&parts, "disk");
     if (!parts.found)
-	die("No Quill database found in '%s'.", inname);
-    say(".dsk disk image loaded.\n");
-    tell_part();
+	die("No Quill database found in '%s'.", ld->name);
+    loaded_say(ld->game, ".dsk disk image loaded.\n");
 }
 
-void load_mgt(void)
+void load_mgt(struct loading *ld)
 {
     long filelen;
-    uchar *raw = read_whole_file(".mgt", &filelen);
+    uchar *raw = read_whole_file(ld, ".mgt", &filelen);
     uchar *snap;
     struct parts parts;
     int n;
 
     if (filelen != MGT_SIZE)
-	die("'%s' is not an MGT disk image.", inname);
-    snap = calloc(0x10000, 1);
+	die("'%s' is not an MGT disk image.", ld->name);
+    snap = calloc(IMAGE_SIZE, 1);
     if (!snap)
-	die("Out of memory loading '%s'.", inname);
+	die("Out of memory loading '%s'.", ld->name);
 
     /* The parts are the snapshots that hold a database, in directory order;
      * a snapshot of pictures alone (Bulbo) is none. */
-    parts_begin(&parts);
+    parts_begin(&parts, ld);
     for (n = 0; n < MGT_ENTRIES; n++)
     {
 	int type = zx_mgt_entry(raw, n)[0] & 0x3F;
@@ -75,25 +73,21 @@ void load_mgt(void)
 
 	if (type == MGT_SNAP48 && zx_mgt_file(raw, n, snap + 0x4000, MGT_RAM)
 	    && (sig = zx_find_signature(snap)) != 0)
-	{
-	    take_image(ARCH_SPECTRUM, snap);
-	    parts_add(&parts, sig + 13u);
-	}
-	else if (type == MGT_SCREEN && !loaded_screen())
+	    parts_add(&parts, ARCH_SPECTRUM, snap, sig + 13u);
+	else if (type == MGT_SCREEN && !ld->game->screen)
 	{
 	    uchar file[9 + ZX_SCREEN_SIZE];
 
 	    if (zx_mgt_file(raw, n, file, sizeof file))
-		loadscreen_keep(file + 9);
+		loaded_screen_keep(ld->game, file + 9);
 	}
     }
     free(snap);
     free(raw);
     parts_end(&parts, "disk");
     if (!parts.found)
-	die("No Quill database found in '%s'.", inname);
-    say(".mgt disk image loaded.\n");
-    tell_part();
+	die("No Quill database found in '%s'.", ld->name);
+    loaded_say(ld->game, ".mgt disk image loaded.\n");
 }
 
 /* --- TR-DOS (Beta Disk) disk images -------------------------------------- *
@@ -118,22 +112,18 @@ static void trd_set_chars(uchar *img)
     img[0x5C37] = chars >> 8;
 }
 
-void load_trd(void)
+void load_trd(struct loading *ld)
 {
     long filelen;
-    uchar *raw = read_whole_file(".trd", &filelen);
-    uchar *img = calloc(0x10000, 1);
+    uchar *raw = read_whole_file(ld, ".trd", &filelen);
+    uchar *img = ld->game->img;
     size_t end = (size_t)filelen;
 
-    if (!img)
-	die("Out of memory loading '%s'.", inname);
     if (end < 9 * TRD_SECTOR || raw[8 * TRD_SECTOR + 0xE7] != 0x10)
-	die("'%s' is not a TR-DOS disk image.", inname);
+	die("'%s' is not a TR-DOS disk image.", ld->name);
     if (!zx_trd_image(raw, end, img))
-	die("No Quill database found in '%s'.", inname);
+	die("No Quill database found in '%s'.", ld->name);
     free(raw);
     trd_set_chars(img);
-    take_image(ARCH_SPECTRUM, img);
-    free(img);
-    say(".trd disk image loaded.\n");
+    loaded_say(ld->game, ".trd disk image loaded.\n");
 }

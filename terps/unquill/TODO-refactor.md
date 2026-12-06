@@ -374,7 +374,7 @@ narrower case, which that decision did not cover.
       - `parts_in()` and `named_part()` in unquill.c, which save and put
         back `infile`, `inname`, `tape_part` and `load_quiet` around a
         whole reload just to count parts, would have less to get wrong.
-- [ ] **A loader that returns its result.** `parts_in`/`named_part` exist
+- [x] **A loader that returns its result.** `parts_in`/`named_part` exist
       because loading writes the globals. If `load_game_file` filled a
       `struct loaded { uchar *img; arch; mem_base; mem_size; dbver; parts;
       part; medium; traits; loadscreen; }` and a second step installed it,
@@ -388,6 +388,25 @@ narrower case, which that decision did not cover.
       screen). The one caller that gains is `parts_in`, which a rewrite of
       every loader buys little for; worth doing only together with a
       change to the loaders for another reason.
+      *Done 2026-12-07:* the finder work for Babel (§2) had left the
+      loaders about 1,100 lines that wrote the globals in few places
+      (`take_image`, `set_machine`, `parts_end`, the C64's lay-down).
+      `load_file(&game, f, name, part)` fills a `struct loaded` (load.h:
+      image, machine, `parts`/`part`/`medium`, loading screen, the part's
+      wedge files, the message) and changes nothing else;
+      `loaded_install` makes it the game's, `loaded_tell` says what was
+      loaded. The loaders take a `struct loading` (file, name, part
+      wanted); `parts_add` takes the candidate image instead of reading
+      zxmemory. `load_quiet`, `say`, `tell_part` are gone; `parts_in` is a
+      load and a free, and `named_part` no longer reloads "the game, as it
+      was" when it finds no file. `wedge_wants()` (wedge.c) picks the
+      part's wedge files for the loader.
+      It fixed a fault: counting the parts left each counted file's
+      loading screen in the global, and the tape loader keeps the first
+      it sees, so the next part's file showed the screen of a file
+      counted before it (For Your Thighs Only and both Quest for the Holy
+      Something releases showed part 1's screen on loading part 2; their
+      three walkthrough sums were re-pinned). findcheck unchanged.
 - [x] **File statics with no reset.** `initgame` and `reset_database` reset
       some modules and not others. Not reset on restart or on loading the
       next part:
@@ -603,6 +622,10 @@ narrower case, which that decision did not cover.
       loads, and probe/screen code runs before `text_init`; a variable
       would need setting in each of those places (and in layoutcheck),
       against a macro that is never wrong. Left as it is.
+      *2026-12-07:* since `struct loaded`, `arch` is set in two places
+      only (`loaded_install`, layoutcheck), so a variable would be easy
+      now; it would still be a second copy of `arch` to keep in step,
+      for no gain over the macro. Still left as it is.
 - [x] `voiceover()` has a forward declaration at 178 and its body at 326;
       move it up. It is one of seven `#ifdef SPATTERLIGHT` blocks, all of
       which read a `gli_*` setting: put them in one `settings.h`/`.c`

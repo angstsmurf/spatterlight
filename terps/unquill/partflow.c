@@ -96,27 +96,21 @@ static int start_part(char *next, int part)
     return 1;
 }
 
-/* How many parts the file path holds, loading it in place of the game
- * without a word: the game is to be loaded again after. 0 if it can't be
- * opened. */
-static int parts_in(char *path)
+/* How many parts the file path holds; the game played is left as it is.
+ * 0 if it can't be opened. */
+static int parts_in(const char *path)
 {
-    FILE *f = fopen(path, "rb"), *was = infile;
-    char *name = inname;
+    FILE *f = fopen(path, "rb");
+    struct loaded file;
+    int n;
 
     if (!f)
 	return 0;
-    infile = f;
-    inname = path;
-    tape_part = 1;
-    memset(zxmemory, 0, sizeof zxmemory);
-    load_quiet = 1;
-    load_game_file();
-    load_quiet = 0;
+    load_file(&file, f, path, 1);
     fclose(f);
-    infile = was;
-    inname = name;
-    return tape_parts;
+    n = file.parts;
+    loaded_free(&file);
+    return n;
 }
 
 /* The file of the part the ending part named for the player to load next
@@ -128,7 +122,7 @@ static int parts_in(char *path)
 static char *named_part(int *part)
 {
     char **files, *path = NULL;
-    int n = part_named(), count = 0, i, before = 0, here, was = tape_part;
+    int n = part_named(), count = 0, i, before = 0, here;
 
     if (n == 0)
 	return NULL;
@@ -144,7 +138,7 @@ static char *named_part(int *part)
     {
 	here = parts_in(files[i]);
 	if (n <= before + here
-	    && (strcmp(files[i], inname) || n - before != was))
+	    && (strcmp(files[i], inname) || n - before != tape_part))
 	{
 	    path = files[i];
 	    files[i] = NULL;
@@ -155,14 +149,6 @@ static char *named_part(int *part)
     for (i = 0; i < count; i++)
 	free(files[i]);
     free(files);
-    if (!path)
-    {
-	/* the game, as it was */
-	tape_part = was;
-	load_quiet = 1;
-	reset_database();
-	load_quiet = 0;
-    }
     return path;
 }
 

@@ -322,12 +322,18 @@ static void parse_header(ushort zxptr)
 	sysbase = udgbase + 168;
 }
 
-/* Read the game file and its database. */
-static void load_database(void)
+/* Read the game file and its database; `quiet`: without telling the
+ * player what was loaded. */
+static void load_database(int quiet)
 {
+    struct loaded game;
     ushort db;
 
-    load_game_file();
+    load_file(&game, infile, inname, tape_part);
+    loaded_install(&game);
+    if (!quiet)
+	loaded_tell(&game);
+    loaded_free(&game);
     db = find_database();
     if (arch == ARCH_SPECTRUM)	/* the signature's INK n, PAPER n */
 	screen_colours = (uchar)((zmem(db - 12) & 7) | (zmem(db - 10) & 7) << 3);
@@ -338,7 +344,7 @@ static void load_database(void)
 }
 
 /* Load the game anew, from the file now in infile, ready to run. */
-void reset_database(void)
+static void reset_part(int quiet)
 {
     dbver = dbver_option;
     memset(zxmemory, 0, sizeof zxmemory);
@@ -346,7 +352,12 @@ void reset_database(void)
     vises_reset();
     wedge_reset();
     glyphs_forget();
-    load_database();
+    load_database(quiet);
+}
+
+void reset_database(void)
+{
+    reset_part(0);
 }
 
 /* The same, with its loading screen. */
@@ -382,7 +393,7 @@ void open_main_window(void)
 void unquill_load(void)
 {
     open_main_window();
-    load_database();
+    load_database(0);
 }
 
 /* For -i: one line about each part of the game file, as the loader and
@@ -399,8 +410,11 @@ static void report_parts(void)
     {
 	if (n > 1)
 	{
-	    load_quiet = 1;
-	    load_tape_part(n);
+	    /* as load_tape_part(n) would, without a word */
+	    tape_part = n;
+	    rewind(infile);
+	    reset_part(1);
+	    show_zx_loadscreen();
 	}
 	len = (size_t)mem_size;
 	if ((size_t)mem_base + len > sizeof zxmemory)

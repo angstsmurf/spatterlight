@@ -13,56 +13,54 @@
 #include "load.h"
 #include "loaders.h"
 
-/* Load a ZX Spectrum .tzx or .tap tape image (`tap`: a .tap), part
- * tape_part of it: see zx_tape_image() in zxfind.c, which Babel uses too.
+/* Load a ZX Spectrum .tzx or .tap tape image (`tap`: a .tap), the part
+ * wanted of it: see zx_tape_image() in zxfind.c, which Babel uses too.
  * The first block the size of a screen is kept as the loading screen. */
-void load_zx_tape(int tap)
+static void load_zx_tape(struct loading *ld, int tap)
 {
+    struct loaded *game = ld->game;
     long filelen;
-    uchar *raw = read_whole_file(tap ? ".tap" : ".tzx", &filelen);
-    uchar *img = malloc(0x10000);
-    struct zx_tape_game game;
+    uchar *raw = read_whole_file(ld, tap ? ".tap" : ".tzx", &filelen);
+    struct zx_tape_game tape;
     int found;
 
     if (!tap && (filelen < 10 || memcmp(raw, "ZXTape!\x1a", 8) != 0))
-	die("'%s' is not a ZX Spectrum TZX tape image.", inname);
-    if (!img)
-	die("Out of memory loading '%s'.", inname);
-    found = zx_tape_image(raw, (size_t)filelen, tap, tape_part, img, &game);
+	die("'%s' is not a ZX Spectrum TZX tape image.", ld->name);
+    found = zx_tape_image(raw, (size_t)filelen, tap, ld->want, game->img,
+			  &tape);
     if (found < 0)
-	die("Out of memory loading '%s'.", inname);
-    tape_parts = game.parts;
-    if (tape_part < 1 || tape_part > tape_parts)
-	tape_part = 1;
-    if (game.screen && !loaded_screen())
-	loadscreen_keep(game.screen);
-    if (found)
-	take_image(ARCH_SPECTRUM, img);
-    free(img);
+	die("Out of memory loading '%s'.", ld->name);
+    game->parts = tape.parts;
+    game->part = ld->want > tape.parts ? 1 : ld->want;
+    if (tape.screen)
+	loaded_screen_keep(game, tape.screen);
     free(raw);
     if (!found)
 	die("No Quill database found in '%s' (unsupported tape loader?).",
-	    inname);
-    say(tap ? ".tap tape image loaded.\n" : ".tzx tape image loaded.\n");
-    tell_part();
+	    ld->name);
+    loaded_say(game, tap ? ".tap tape image loaded.\n"
+		       : ".tzx tape image loaded.\n");
 }
 
+void load_tzx(struct loading *ld) { load_zx_tape(ld, 0); }
+void load_tap(struct loading *ld) { load_zx_tape(ld, 1); }
+
 /* A CPC tape: see cpcfind.c. */
-void load_cdt(void)
+void load_cdt(struct loading *ld)
 {
     long filelen;
-    uchar *raw = read_whole_file(".cdt", &filelen);
+    uchar *raw = read_whole_file(ld, ".cdt", &filelen);
     struct parts parts;
     int n;
 
-    parts_begin(&parts);
+    parts_begin(&parts, ld);
     n = cpc_cdt_find(raw, (size_t)filelen, cpc_found, &parts);
     free(raw);
     if (n < 0)
-	die("'%s' is not a CPC .cdt tape image.", inname);
+	die("'%s' is not a CPC .cdt tape image.", ld->name);
     if (!parts.found)
-	die("No Quill database found in '%s' (unsupported tape loader?).", inname);
+	die("No Quill database found in '%s' (unsupported tape loader?).",
+	    ld->name);
     parts_end(&parts, "tape");
-    say(".cdt tape image loaded.\n");
-    tell_part();
+    loaded_say(ld->game, ".cdt tape image loaded.\n");
 }

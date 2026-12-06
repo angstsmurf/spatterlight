@@ -77,28 +77,33 @@ static uchar wpeek(unsigned addr)
     return wmem[addr & 0xFFFF];
 }
 
-/* Take one of the wedge's files, by its name on the disk ("TEXT.1"), if
- * it is one of the part's. */
-void wedge_file(const char *name, int part, const uchar *prg, long len)
+int wedge_wants(const char *name, int part)
 {
     static const char *const kinds[] = {
 	"TEXT", "DATA", "POINTERS", "ADVWEDGE"
     };
-    unsigned load;
     size_t n;
     int k;
 
-    if (!prg || len < 3)
-	return;
     for (k = 0; k < 4; k++)
     {
 	n = strlen(kinds[k]);
 	if (!strncmp(name, kinds[k], n) && name[n] == '.'
 	    && atoi(name + n + 1) == part && name[n + 1] >= '0'
 	    && name[n + 1] <= '9')
-	    break;
+	    return k;
     }
-    if (k == 4)
+    return -1;
+}
+
+/* Take one of the wedge's files, by its name on the disk ("TEXT.1"), if
+ * it is one of the part's. */
+void wedge_file(const char *name, int part, const uchar *prg, long len)
+{
+    unsigned load;
+    int k = wedge_wants(name, part);
+
+    if (!prg || len < 3 || k < 0)
 	return;
     if (!wmem && !(wmem = calloc(0x10000, 1)))
 	return;

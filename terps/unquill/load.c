@@ -1,8 +1,9 @@
-/* load.c: reading a game file into zxmemory.
+/* load.c: reading a game file, and making it the one played.
  *
  * Which loader a file goes to, by its extension; the snapshots (.sna,
- * .z80, CPCEMU and VICE); the parts a tape or disk holds; and the database
- * once loaded: where its header is, and whether it is an early one.
+ * .z80, CPCEMU and VICE); the parts a tape or disk holds; what a loader
+ * fills in (struct loaded) becoming the game's; and the database once
+ * loaded: where its header is, and whether it is an early one.
  *
  * The tapes are in load_tape.c, the Spectrum and CPC disks in
  * load_disk.c, the C64's in load_c64.c, and the loading screen in
@@ -12,6 +13,7 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdarg.h>
 #include <stdlib.h>
 #include <string.h>
 #include <strings.h>
@@ -25,46 +27,51 @@
 #include "loaders.h"
 #include "play.h"
 #include "quillhdr.h"
+#include "wedge.h"
 
-int load_quiet = 0;	/* load_game_file says nothing */
-
-void say(const char *s)
+void loaded_say(struct loaded *game, const char *fmt, ...)
 {
-    if (!load_quiet)
-	glk_put_string((char *)s);
+    size_t n = strlen(game->said);
+    va_list ap;
+
+    va_start(ap, fmt);
+    vsnprintf(game->said + n, sizeof game->said - n, fmt, ap);
+    va_end(ap);
 }
 
-void tell_part(void)
-{
-    if (tape_parts > 1 && !load_quiet)
-	glk_printf("[This is part %d of the %d on the %s. \"#part\" and a number"
-		   " starts another.]\n",
-		   tape_part, tape_parts, parts_medium);
-}
-
-uchar *read_whole_file(const char *kind, long *len)
+uchar *read_whole_file(struct loading *ld, const char *kind, long *len)
 {
     struct stat st;
     uchar *raw;
 
-    if (fstat(fileno(infile), &st) != 0)
-	die("Cannot read %s file '%s'.", kind, inname);
+    if (fstat(fileno(ld->file), &st) != 0)
+	die("Cannot read %s file '%s'.", kind, ld->name);
     raw = malloc(st.st_size ? (size_t)st.st_size : 1);
-    if (!raw || fread(raw, (size_t)st.st_size, 1, infile) != 1)
-	die("Cannot read %s file '%s'.", kind, inname);
+    if (!raw || fread(raw, (size_t)st.st_size, 1, ld->file) != 1)
+	die("Cannot read %s file '%s'.", kind, ld->name);
     *len = (long)st.st_size;
     return raw;
+}
+
+void loaded_screen_keep(struct loaded *game, const uchar *screen)
+{
+    if (game->screen)
+	return;
+    game->screen = malloc(ZX_SCREEN_SIZE);
+    if (game->screen)
+	memcpy(game->screen, screen, ZX_SCREEN_SIZE);
 }
 
 /* Load a .z80 snapshot (the common Spectrum emulator format, which the
  * plain .SNA reader below cannot handle because it is usually compressed).
  * We decompress the whole 48K image with the shared decompressz80 library
  * and copy the part the Quill engine cares about (0x5C00 upwards) into
- * zxmemory, exactly as the .SNA path does. */
-static void load_z80(void)
+ * the game's memory, exactly as the .SNA path does. */
+static void load_z80(struct loading *ld)
 {
+    struct loaded *game = ld->game;
     long filelen;
-    uchar *raw = read_whole_file(".z80", &filelen);
+    uchar *raw = read_whole_file(ld, ".z80", &filelen);
     uchar *uncompressed;
     size_t len;
 
@@ -74,51 +81,46 @@ static void load_z80(void)
 
     /* DecompressZ80 returns the RAM image starting at 0x4000 (0xC000 bytes
      * for a 48K snapshot, more for 128K). We need everything from 0x5C00. */
-    if (!uncompressed || len < (size_t)((mem_base - 0x4000) + mem_size))
+    if (!uncompressed
+	|| len < (size_t)((game->mem_base - 0x4000) + game->mem_size))
     {
 	free(uncompressed);
-	die("'%s' is not a usable Spectrum .z80 snapshot.", inname);
+	die("'%s' is not a usable Spectrum .z80 snapshot.", ld->name);
     }
 
-    memset(zxmemory, 0, sizeof(zxmemory));
-    memcpy(zxmemory + 0x4000, uncompressed, 0xC000);
+    memcpy(game->img + 0x4000, uncompressed, 0xC000);
 
     /* Keep the SCREEN$ (display file at 0x4000, i.e. the first 6912 bytes of
      * the decompressed image) so it can be shown as a loading-screen title. */
-    loadscreen_keep(uncompressed);
+    loaded_screen_keep(game, uncompressed);
 
     free(uncompressed);
 
-    say(".z80 snapshot loaded.\n");
+    loaded_say(game, ".z80 snapshot loaded.\n");
 }
 
 /* --- The parts of a tape or disk ------------------------------------------ */
 
-void parts_begin(struct parts *p)
+void parts_begin(struct parts *p, struct loading *ld)
 {
-    p->img = malloc(sizeof(zxmemory));
-    if (!p->img)
-	die("Out of memory loading '%s'.", inname);
-    p->wanted = tape_part < 1 ? 1 : tape_part;
+    p->game = ld->game;
+    p->wanted = ld->want;
     p->found = 0;
 }
 
-int parts_add(struct parts *p, size_t header)
+int parts_add(struct parts *p, int arch_, const uchar *img, size_t header)
 {
     int k;
 
-    if (p->found >= TAPE_PARTS_MAX || header > sizeof(zxmemory) - DB_HEADER_LEN)
+    if (p->found >= TAPE_PARTS_MAX || header > IMAGE_SIZE - DB_HEADER_LEN)
 	return 0;
     for (k = 0; k < p->found; k++)
-	if (!memcmp(p->headers[k], zxmemory + header, DB_HEADER_LEN))
+	if (!memcmp(p->headers[k], img + header, DB_HEADER_LEN))
 	    return 0;	/* a copy */
-    memcpy(p->headers[p->found], zxmemory + header, DB_HEADER_LEN);
+    memcpy(p->headers[p->found], img + header, DB_HEADER_LEN);
     if (++p->found != 1 && p->found != p->wanted)
 	return 0;
-    memcpy(p->img, zxmemory, sizeof(zxmemory));
-    p->arch = arch;
-    p->mem_base = mem_base;
-    p->mem_size = mem_size;
+    take_image(p->game, arch_, img);
     return 1;
 }
 
@@ -126,15 +128,10 @@ void parts_end(struct parts *p, const char *medium)
 {
     if (p->found)
     {
-	memcpy(zxmemory, p->img, sizeof(zxmemory));
-	arch = p->arch;
-	mem_base = p->mem_base;
-	mem_size = p->mem_size;
-	tape_parts = p->found;
-	tape_part = p->wanted > p->found ? 1 : p->wanted;
-	parts_medium = medium;
+	p->game->parts = p->found;
+	p->game->part = p->wanted > p->found ? 1 : p->wanted;
+	p->game->medium = medium;
     }
-    free(p->img);
 }
 
 /* --- The database once loaded --------------------------------------------- */
@@ -312,61 +309,62 @@ static const struct machine
     [ARCH_C64]      = { 0x0800, 0xA500, 5,  0x874 },	/* VICE */
 };
 
-static void set_machine(int a)
+static void set_machine(struct loaded *game, int a)
 {
-    arch = (char)a;
-    mem_base = machines[a].mem_base;
-    mem_size = machines[a].mem_size;
-    if (machines[a].dbver >= 0)
-	dbver = machines[a].dbver;
+    game->arch = (char)a;
+    game->mem_base = machines[a].mem_base;
+    game->mem_size = machines[a].mem_size;
+    game->dbver = machines[a].dbver;
 }
 
-void take_image(int a, const uchar *img)
+void take_image(struct loaded *game, int a, const uchar *img)
 {
-    set_machine(a);
-    memcpy(zxmemory, img, sizeof(zxmemory));
+    set_machine(game, a);
+    memcpy(game->img, img, IMAGE_SIZE);
 }
 
 /* A .sna (Spectrum), CPCEMU (CPC) or VICE (C64) snapshot: memory from a
  * fixed place in the file. The screen and the printer buffer, which hold
  * nothing of the game's, are skipped. */
-static void load_snapshot(void)
+static void load_snapshot(struct loading *ld)
 {
+    struct loaded *game = ld->game;
+    FILE *f = ld->file;
     char snapid[20];
     long seekpos;
-    ushort lo;
+    ushort lo, base;
 
-    if (fread(snapid, sizeof(snapid), 1, infile) != 1)
+    if (fread(snapid, sizeof(snapid), 1, f) != 1)
 	die("Not in Spectrum, CPC or C64 snapshot format.");
 
     if (!memcmp(snapid, "MV - SNA", 9))
     {
-	set_machine(ARCH_CPC);
-	say("CPC snapshot signature found.\n");
+	set_machine(game, ARCH_CPC);
+	loaded_say(game, "CPC snapshot signature found.\n");
     }
     if (!memcmp(snapid, "VICE Snapshot File\032", 19))
     {
-	set_machine(ARCH_C64);
-	say("C64 snapshot signature found.\n");
+	set_machine(game, ARCH_C64);
+	loaded_say(game, "C64 snapshot signature found.\n");
     }
-    seekpos = machines[(int)arch].snapshot_at;
-    memset(zxmemory, 0, sizeof(zxmemory));
-    if (fseek(infile, seekpos, SEEK_SET)
-	|| fread(zxmemory + mem_base, mem_size, 1, infile) != 1)
-	die("Cannot read '%s'.", inname);
+    seekpos = machines[(int)game->arch].snapshot_at;
+    base = game->mem_base;
+    if (fseek(f, seekpos, SEEK_SET)
+	|| fread(game->img + base, game->mem_size, 1, f) != 1)
+	die("Cannot read '%s'.", ld->name);
     /* And the RAM below that, where the snapshot has it: the CPC's runner,
      * from 0 at 0x100, and the Spectrum's screen and system variables. */
-    lo = arch == ARCH_CPC ? 0 : arch == ARCH_SPECTRUM ? 0x4000 : mem_base;
-    if (lo < mem_base
-	&& (fseek(infile, seekpos - (mem_base - lo), SEEK_SET)
-	    || fread(zxmemory + lo, mem_base - lo, 1, infile) != 1))
-	memset(zxmemory + lo, 0, mem_base - lo);
+    lo = game->arch == ARCH_CPC ? 0
+	: game->arch == ARCH_SPECTRUM ? 0x4000 : base;
+    if (lo < base
+	&& (fseek(f, seekpos - (base - lo), SEEK_SET)
+	    || fread(game->img + lo, base - lo, 1, f) != 1))
+	memset(game->img + lo, 0, base - lo);
 }
 
 int cpc_found(void *ctx, const uchar *img)
 {
-    take_image(ARCH_CPC, img);
-    parts_add(ctx, CPC_DB);
+    parts_add(ctx, ARCH_CPC, img, CPC_DB);
     return 0;
 }
 
@@ -379,14 +377,11 @@ static int has_extension(const char *name, const char *ext)
     return n >= e && !strcasecmp(name + n - e, ext);
 }
 
-static void load_tzx(void) { load_zx_tape(0); }
-static void load_tap(void) { load_zx_tape(1); }
-
 /* The formats by extension; any other file is taken as a snapshot. */
 static const struct format
 {
     const char *ext;
-    void (*load)(void);
+    void (*load)(struct loading *ld);
     const char *what;
 } formats[] = {
     { ".sna", load_snapshot, "Spectrum snapshot (or CPCEMU, VICE)" },
@@ -409,22 +404,66 @@ void list_formats(FILE *f)
 	fprintf(f, "    %s  %s\n", formats[i].ext, formats[i].what);
 }
 
-void load_game_file(void)
+void load_file(struct loaded *game, FILE *f, const char *name, int part)
 {
+    struct loading ld = { f, name, part < 1 ? 1 : part, game };
     size_t i;
 
+    memset(game, 0, sizeof *game);
+    game->img = calloc(IMAGE_SIZE, 1);
+    if (!game->img)
+	die("Out of memory loading '%s'.", name);
     /* A Spectrum's RAM from 0x5C00 up, unless the loader says otherwise. */
-    set_machine(ARCH_SPECTRUM);
-    tape_parts = 1;
-    parts_medium = "tape";
+    set_machine(game, ARCH_SPECTRUM);
+    game->parts = game->part = 1;
+    game->medium = "tape";
 
     for (i = 0; i < sizeof formats / sizeof *formats; i++)
-	if (has_extension(inname, formats[i].ext))
+	if (has_extension(name, formats[i].ext))
 	{
-	    formats[i].load();
+	    formats[i].load(&ld);
 	    return;
 	}
-    load_snapshot();
+    load_snapshot(&ld);
+}
+
+void loaded_install(const struct loaded *game)
+{
+    int i;
+
+    memcpy(zxmemory, game->img, sizeof zxmemory);
+    arch = game->arch;
+    mem_base = game->mem_base;
+    mem_size = game->mem_size;
+    if (game->dbver >= 0)
+	dbver = game->dbver;
+    tape_parts = game->parts;
+    tape_part = game->part;
+    parts_medium = game->medium;
+    loadscreen_keep(game->screen);
+    for (i = 0; i < game->wedges; i++)
+	wedge_file(game->wedge[i].name, game->part, game->wedge[i].prg,
+		   game->wedge[i].len);
+}
+
+void loaded_tell(const struct loaded *game)
+{
+    glk_put_string((char *)game->said);
+    if (game->parts > 1)
+	glk_printf("[This is part %d of the %d on the %s. \"#part\" and a"
+		   " number starts another.]\n",
+		   game->part, game->parts, game->medium);
+}
+
+void loaded_free(struct loaded *game)
+{
+    int i;
+
+    free(game->img);
+    free(game->screen);
+    for (i = 0; i < game->wedges; i++)
+	free(game->wedge[i].prg);
+    memset(game, 0, sizeof *game);
 }
 
 ushort find_database(void)
