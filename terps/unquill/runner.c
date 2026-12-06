@@ -29,7 +29,7 @@
  * Still elsewhere: the loaders' own scans (trd_set_chars in load_disk.c,
  * the action numbering in load.c, the packers and loader stubs in
  * zxfind.c), the picture
- * engines' (illustrator.c, vises.c), and c64_save_addr in savefile.c,
+ * engines' (illustrator.c, strumpf.c, vises.c), and c64_save_addr in savefile.c,
  * which belongs with the save format. */
 
 #include <string.h>

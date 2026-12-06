@@ -26,7 +26,7 @@
  * they have graphics characters in them (status_end). */
 
 /* A text grid kept at no height, to measure the grid font by. Shared with
- * illustrator.c, which splits this window's parent to place the picture
+ * picwin.c, which splits this window's parent to place the picture
  * window above the whole text stack. */
 winid_t statuswin = NULL;
 

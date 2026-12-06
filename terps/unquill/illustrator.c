@@ -18,34 +18,26 @@
 */
 
 /* The Illustrator location graphics: decoding and rendering of the vector
- * pictures that Gilsoft's "The Illustrator" attaches to Quill games, plus the
- * Glk graphics-window plumbing that displays them. Split out of unquill.c.
- * Shared globals/prototypes (zmem, zword, mainwin, statuswin, arch,
- * draw_location_graphic, pic_relayout) come from unquill.h; the ZX display-file
- * geometry and palette come from decompressz80.h. */
+ * pictures that Gilsoft's "The Illustrator" attaches to Quill games, into
+ * a Spectrum screen that picwin.c shows. The ZX display-file geometry comes
+ * from decompressz80.h.
+ *
+ * Quill games drawn with Gilsoft's "The Illustrator" carry a vector picture
+ * per location: a list of drawing commands (plot, line, fill, ...) that the
+ * runtime walks to paint the screen. The command set and the 0xFAB8 pointer
+ * block were confirmed against Bored of the Rings by disassembling its renderer
+ * (an 8-way jump table at 0xfbef, low 3 bits of each command = opcode). */
 
 #include <stdlib.h>
 #include <string.h>
 
 #include "unquill.h"
 #include "decompressz80.h"
+#include "illustrator.h"
 #include "picture.h"
-#include "screen.h"
-#include "settings.h"
-#include "vises.h"
 
-/* --- The Illustrator location graphics ---------------------------------- *
- * Quill games drawn with Gilsoft's "The Illustrator" carry a vector picture
- * per location: a list of drawing commands (plot, line, fill, ...) that the
- * runtime walks to paint the screen. We decode that command list into an
- * offscreen framebuffer and blit it to a graphics window above the text. The command set and the 0xFAB8 pointer
- * block were confirmed against Bored of the Rings by disassembling its renderer
- * (an 8-way jump table at 0xfbef, low 3 bits of each command = opcode). */
-
-#define ILL_W    256
-#define ILL_H    176	/* ZX plot area; y is measured up from the bottom */
-#define ILL_CX   (ILL_W / 8)	/* attribute cells across (32) */
-#define ILL_CY   (ILL_H / 8)	/* attribute cells down (22) */
+#define ILL_W    PIC_W
+#define ILL_H    PIC_H	/* ZX plot area; y is measured up from the bottom */
 #define ILL_BASE 0xFAB8	/* Spectrum Illustrator graphics pointer block */
 
 /* We render the picture into a genuine Spectrum display file - a 6912-byte
@@ -54,26 +46,9 @@
  * attribute cells (ink, paper, bright). Drawing this way (rather than a private
  * colour-per-pixel buffer) lets the picture share the loading-screen blit and,
  * crucially, lets the fill be a faithful port of the ROM routine that walks the
- * same memory. The blit composes bitmap and attributes like the hardware: a set
- * bit shows ink, a clear bit shows paper. */
-static winid_t picwin = NULL;
-static uchar  *picscr = NULL;	/* ZX_SCREEN_SIZE display file (bitmap + attrs) */
-static int     pic_scale = 1, pic_xoff = 0, pic_yoff = 0;
-
-/* Split-screen detection. Fullscreen Illustrator games paint the whole 176-pixel
- * plot area; later "split screen" games (e.g. Bugsy) only draw into a fixed band
- * at the top and leave the rest for text, which would otherwise render as a black
- * lower half. After each picture we find the deepest screen row that shows
- * anything but the location's blank paper (ill_visible_depth) and keep the
- * session's running maximum, rounded up to a character cell, as the window
- * height (ill_draw_h). It is measured on the finished picture rather than on
- * every pixel or cell touched, because a fill can flood the whole empty area
- * below the band without changing how it looks: Robin of Sherlock's forest path
- * SHADEs the background with pattern 0 in black on black. It starts at 0
- * ("unknown" -> treat as full height) and only ever grows, so the graphics
- * window settles at the game's true picture-area height without flicking
- * shorter for sparsely drawn rooms. */
-static int     ill_draw_h = 0;	/* picture-area height in pixels (0 = unknown) */
+ * same memory. picwin.c shows it as the hardware does: a set bit shows ink,
+ * a clear bit shows paper. */
+static uchar *canvas;	/* the display file being drawn */
 
 /* The Illustrator plots in a 256x176 area with y measured up from the bottom;
  * the Spectrum screen is addressed top-down. These map a plot coordinate to a
@@ -85,18 +60,18 @@ static int ill_bmoff(int x, int y)	/* y is a top-down screen row 0..191 */
 static int ill_getpix(int x, int y)	/* y is a plot row (0 = bottom) */
 {
     int sy = ILL_H - 1 - y;
-    return (picscr[ill_bmoff(x, sy)] >> (7 - (x & 7))) & 1;
+    return (canvas[ill_bmoff(x, sy)] >> (7 - (x & 7))) & 1;
 }
 static void ill_putpix(int x, int y, int set)
 {
     int sy = ILL_H - 1 - y, off = ill_bmoff(x, sy), bit = 0x80 >> (x & 7);
-    if (set) picscr[off] |= (uchar)bit;
-    else     picscr[off] &= (uchar)~bit;
+    if (set) canvas[off] |= (uchar)bit;
+    else     canvas[off] &= (uchar)~bit;
 }
 static uchar *ill_attrp(int x, int y)
 {
     int sy = ILL_H - 1 - y;
-    return &picscr[ZX_BITMAP_SIZE + (sy >> 3) * ZX_SCREEN_COLS + (x >> 3)];
+    return &canvas[ZX_BITMAP_SIZE + (sy >> 3) * ZX_SCREEN_COLS + (x >> 3)];
 }
 
 /* The pen while drawing one picture: its position, its attribute, and
@@ -118,15 +93,6 @@ static struct pen {
     int ink_t, paper_t, bright_t, flash_t;
     int sc;
 } pen;
-
-/* FLASH. A cell with the flash bit (0x80) set swaps its ink and paper every 16
- * frames of the Spectrum's 50 Hz display, so 320 ms each way. We keep the bit
- * in the attribute file, show the cell swapped while pic_flash_phase is set,
- * and repaint only the flashing cells on a Glk timer. pic_flash_ms is the time
- * gathered towards the next swap. */
-#define PIC_FLASH_MS 320
-static int    pic_flash_phase = 0;
-static glui32 pic_flash_ms = 0;
 
 static int ill_scaled(int v) { return pen.sc ? (v * pen.sc) >> 3 : v; }
 
@@ -491,280 +457,6 @@ static void ill_render(ushort gfx_ptrs, ushort gptr, int depth)
     while (op != 7);
 }
 
-/* Recompute scaling/centring of the picture window, and crop the window's
- * height so the image fills it exactly (no empty vertical band above or below
- * the picture). */
-static void pic_layout(void)
-{
-    glui32 w = 0, h = 0;
-    int sx, sy, target_h;
-    int dh = (ill_draw_h > 0) ? ill_draw_h : ILL_H;	/* drawn picture height */
-    winid_t parent;
-
-    glk_window_get_size(picwin, &w, &h);
-    sx = (int)w / ILL_W;
-    sy = (int)h / dh;
-    pic_scale = (sx < sy) ? sx : sy;
-    if (pic_scale < 1)
-	pic_scale = 1;
-
-    /* Resize the window's height to the picture's exact rendered height (which,
-     * for a split-screen game, is only the top band it actually draws into). */
-    target_h = dh * pic_scale;
-    parent = glk_window_get_parent(picwin);
-    if (parent && target_h > 0 && (int)h != target_h)
-    {
-	glk_window_set_arrangement(parent,
-				   winmethod_Above | winmethod_Fixed, (glui32)target_h, picwin);
-	glk_window_get_size(picwin, &w, &h);
-	/* The arrangement may have been clamped; honour the actual size. */
-	sx = (int)w / ILL_W;
-	sy = (int)h / dh;
-	pic_scale = (sx < sy) ? sx : sy;
-	if (pic_scale < 1)
-	    pic_scale = 1;
-    }
-
-    pic_xoff = ((int)w - ILL_W * pic_scale) / 2;
-    pic_yoff = ((int)h - dh * pic_scale) / 2;
-    if (pic_xoff < 0) pic_xoff = 0;
-    if (pic_yoff < 0) pic_yoff = 0;
-}
-
-/* Repaint the picture after a window resize (evtype_Arrange) or a redraw
- * request (evtype_Redraw). The Fixed cropping we leave behind on pic_layout
- * makes the window stop growing when the parent does, so we first reset the
- * arrangement to the proportional default to let the layout pick up the
- * parent's new available space, then re-layout (which crops down) and re-blit
- * from the stored bitmap. Mirrors the Updates() / Look() flow used by the
- * Scott, Taylor and Plus interpreters. */
-static void pic_blit(void);
-
-void pic_relayout(void)
-{
-    winid_t parent;
-    if (!picwin || !picscr)
-	return;
-    parent = glk_window_get_parent(picwin);
-    if (parent)
-	glk_window_set_arrangement(parent,
-				   winmethod_Above | winmethod_Proportional, 55, picwin);
-    pic_layout();
-    pic_blit();
-}
-
-/* Resolve one pixel to a palette index by combining its bit with its cell's
- * attribute: a set bit shows ink, a clear bit shows paper, both shifted into
- * the bright half of the palette when the cell's bright flag is set. In the
- * swapped half of the flash cycle (`phase` set) a flashing cell shows its ink
- * where its bit is clear and its paper where it is set. */
-static int pic_pixel_phase(int x, int y, int phase)
-{
-    uchar a = *ill_attrp(x, y);
-    int bright = (a & 0x40) ? 8 : 0;
-    int ink = ill_getpix(x, y);
-    if (phase && (a & 0x80))
-	ink = !ink;
-    return ink
-	       ? ((a & 7) + bright)		/* ink */
-	       : (((a >> 3) & 7) + bright);	/* paper */
-}
-
-static int pic_pixel(int x, int y)
-{
-    return pic_pixel_phase(x, y, pic_flash_phase);
-}
-
-/* Paint screen row `sy` (0 = top) of the picture from column x0 up to x1,
- * one rectangle per run of a colour. */
-static void pic_blit_span(int sy, int x0, int x1)
-{
-    int y = ILL_H - 1 - sy, x = x0;
-    while (x < x1)
-    {
-	int c = pic_pixel(x, y);
-	int start = x;
-	while (x < x1 && pic_pixel(x, y) == c)
-	    x++;
-	glk_window_fill_rect(picwin, ZXPalette[c],
-			     pic_xoff + start * pic_scale, pic_yoff + sy * pic_scale,
-			     (x - start) * pic_scale, pic_scale);
-    }
-}
-
-/* Whether the cell at attribute row `row` (0 = top), column `col` flashes in
- * a way that shows: its flash bit is set and its ink and paper differ. */
-static int pic_cell_flashes(int row, int col)
-{
-    uchar a = picscr[ZX_BITMAP_SIZE + row * ZX_SCREEN_COLS + col];
-    int bright = (a & 0x40) ? 8 : 0;
-    return (a & 0x80)
-	   && ZXPalette[(a & 7) + bright] != ZXPalette[((a >> 3) & 7) + bright];
-}
-
-/* Whether a cell in the band the picture shows flashes. */
-static int pic_has_flash(void)
-{
-    int dh = (ill_draw_h > 0) ? ill_draw_h : ILL_H;
-    int row, col;
-    if (!picwin || !picscr)
-	return 0;
-    for (row = 0; row < dh / 8; row++)
-	for (col = 0; col < ILL_CX; col++)
-	    if (pic_cell_flashes(row, col))
-		return 1;
-    return 0;
-}
-
-/* The timer interval the picture needs: PIC_FLASH_MS while a cell of it
- * flashes, else 0. do_pause() hands the timer back with this when done. */
-glui32 pic_flash_interval(void)
-{
-    return pic_has_flash() ? PIC_FLASH_MS : 0;
-}
-
-/* Start the flash cycle afresh for a new picture, or stop the timer when
- * nothing flashes. A new picture is shown unswapped first. */
-static void pic_flash_restart(void)
-{
-    pic_flash_phase = 0;
-    pic_flash_ms = 0;
-    if (glk_gestalt(gestalt_Timer, 0))
-	glk_request_timer_events(pic_flash_interval());
-}
-
-/* Count `ms` towards the flash cycle, the time a timer event stood for. On
- * each full PIC_FLASH_MS the flashing cells swap, and only they are
- * repainted. */
-void pic_flash_advance(glui32 ms)
-{
-    int dh, row, col, sy, swaps = 0;
-    if (!pic_has_flash())
-	return;
-    pic_flash_ms += ms;
-    while (pic_flash_ms >= PIC_FLASH_MS)
-    {
-	pic_flash_ms -= PIC_FLASH_MS;
-	swaps++;
-    }
-    if (!(swaps & 1))
-	return;
-    pic_flash_phase = !pic_flash_phase;
-    dh = (ill_draw_h > 0) ? ill_draw_h : ILL_H;
-    for (row = 0; row < dh / 8; row++)
-	for (col = 0; col < ILL_CX; col++)
-	    if (pic_cell_flashes(row, col))
-		for (sy = row * 8; sy < row * 8 + 8; sy++)
-		    pic_blit_span(sy, col * 8, col * 8 + 8);
-}
-
-/* Blit the bitmap+attributes to the picture window (run-length per row; ZX y
- * is flipped). */
-static void pic_blit(void)
-{
-    int sy;
-    int dh = (ill_draw_h > 0) ? ill_draw_h : ILL_H;	/* drawn picture height */
-    glui32 bg;
-    if (!picwin || !picscr)
-	return;
-    /* The area outside the picture (margins and any band the image does not
-     * fill) should match the text window's Normal background rather than a
-     * fixed colour, as the Scott, Level9 and Magnetic interpreters do. Re-measure
-     * on every blit so it tracks light/dark theme changes (a Redraw event comes
-     * through pic_relayout -> pic_blit). */
-    if (mainwin && glk_style_measure(mainwin, style_Normal, stylehint_BackColor, &bg))
-	glk_window_set_background_color(picwin, bg);
-    glk_window_clear(picwin);
-    for (sy = 0; sy < dh; sy++)	/* only the band the picture draws into */
-	pic_blit_span(sy, 0, ILL_W);
-}
-
-/* The deepest screen row (0 = top) of the finished picture with a pixel that
- * looks different from `paper`, the location's starting paper without bright:
- * the blank field the picture was drawn on. Colours are compared, not palette
- * indices, since bright black is black. A flashing cell counts if it shows in
- * either half of its cycle. -1 if the whole picture is blank. */
-static int ill_visible_depth(int paper)
-{
-    int sy, x;
-    for (sy = ILL_H - 1; sy >= 0; sy--)
-	for (x = 0; x < ILL_W; x++)
-	    if (ZXPalette[pic_pixel_phase(x, ILL_H - 1 - sy, 0)] != ZXPalette[paper]
-		|| ZXPalette[pic_pixel_phase(x, ILL_H - 1 - sy, 1)] != ZXPalette[paper])
-		return sy;
-    return -1;
-}
-
-/* Close the picture window, if one is open, so the text reclaims its space
- * and a later resize cannot redraw a stale bitmap. */
-static void pic_close(void)
-{
-    if (picwin)
-    {
-	glk_window_close(picwin, NULL);
-	picwin = NULL;
-	pic_flash_restart();	/* nothing left to flash: stop the timer */
-    }
-}
-
-/* Make sure there is a bitmap to draw into and a window to show it in.
- * Returns 0 if either cannot be had. */
-static int pic_open(void)
-{
-    if (!picscr)
-    {
-	picscr = malloc(ZX_SCREEN_SIZE);
-	if (!picscr)
-	    return 0;
-    }
-    if (!picwin)
-    {
-	/* Put the picture at the very top: split the status window's parent
-	 * so the picture sits over the whole [grid + text buffer] stack
-	 * rather than between them. The grid has no height now (status_end),
-	 * but it is opened after the first picture. */
-	winid_t split = (statuswin && glk_window_get_parent(statuswin))
-			    ? glk_window_get_parent(statuswin) : mainwin;
-	picwin = glk_window_open(split,
-				 winmethod_Above | winmethod_Proportional, 55,
-				 wintype_Graphics, 0);
-	if (!picwin)
-	    return 0;
-    }
-    return 1;
-}
-
-/* Set the height of the band the picture shows. The window may have been
- * cropped to an old, shorter band, which would scale a deeper picture down
- * to fit it: hand back the full share first, as pic_relayout does, and let
- * pic_layout crop. */
-static void pic_set_height(int h)
-{
-    winid_t parent = glk_window_get_parent(picwin);
-    ill_draw_h = h;
-    if (parent)
-	glk_window_set_arrangement(parent,
-				   winmethod_Above | winmethod_Proportional, 55, picwin);
-}
-
-/* De Vises Sten draws its pictures with its own engine (vises.c) into the
- * top 12 character rows. */
-static void vises_location_graphic(uchar loc)
-{
-    if (!pic_open())
-	return;
-    if (!vises_render(loc, picscr))
-    {
-	pic_close();
-	return;
-    }
-    if (ill_draw_h != VISES_PIC_H)
-	pic_set_height(VISES_PIC_H);
-    pic_layout();
-    pic_flash_restart();
-    pic_blit();
-}
-
 /* Whether the game has The Illustrator at all. Its routine for a location's
  * picture (0xFAF5 in most versions) does PUSH IX; CALL setup; CALL draw;
  * CALL ..; POP IX, with the routines at addresses that differ between
@@ -813,10 +505,10 @@ static int ill_has_picture(uchar loc)
  * location's colours, a cleared screen, then the record. Sets *paper to the
  * starting paper colour. Returns 0, leaving `scr` alone, if the location has
  * no picture. */
-static int ill_render_location(uchar loc, uchar *scr, int *paper)
+int ill_render_location(uchar loc, uchar *scr, int *paper)
 {
     ushort gfx_ptrs, gptr;
-    uchar gflag, *keep;
+    uchar gflag;
 
     if (!ill_has_picture(loc))
 	return 0;
@@ -839,244 +531,7 @@ static int ill_render_location(uchar loc, uchar *scr, int *paper)
 	   (uchar)(pen.ink | (pen.paper << 3) | (pen.bright << 6)),
 	   ZX_SCREEN_SIZE - ZX_BITMAP_SIZE);
 
-    keep = picscr;
-    picscr = scr;
+    canvas = scr;
     ill_render(gfx_ptrs, gptr, 0);
-    picscr = keep;
     return 1;
-}
-
-/* --- Die Strumpfovi's pictures ------------------------------------------- *
- * Die Strumpfovi (and its Slovenian version, Smrkci) draw their pictures with
- * their own code in a modified runner, not The Illustrator. The routine (0x6230
- * on the tape) runs when the location changes: it clears the picture's
- * attributes, then takes the location's picture from a table of words (0 for
- * none) and unpacks it into a 144x80 pixel box at character rows 1-10, columns
- * 1-18, inside a frame that the loading screen draws and an interrupt routine
- * keeps cycling through colours. */
-
-#define STRUMPF_PIC_H 96	/* the frame and picture fill the top 12 rows */
-
-/* The address of the picture table, found from the routine's
- * LD HL,(table); ADD HL,BC; ADD HL,BC; LD E,(HL); INC HL; LD D,(HL);
- * LD A,E; OR D; JR Z,..; EX DE,HL; LD BC,0xA708; AND A; LD D,0.
- * 0 if the game doesn't have it. */
-static ushort strumpf_table(void)
-{
-    static const uchar pat[] = { 0x09, 0x09, 0x5E, 0x23, 0x56, 0x7B, 0xB2, 0x28,
-	0, 0xEB, 0x01, 0x08, 0xA7, 0x16, 0x00 };
-    unsigned a, i;
-
-    for (a = 0x5C00; a < 0x8000; a++)
-    {
-	if (zmem((ushort)a) != 0x2A)
-	    continue;
-	for (i = 0; i < sizeof pat; i++)
-	    if (i != 8 && zmem((ushort)(a + 3 + i)) != pat[i])
-		break;
-	if (i == sizeof pat)
-	    return zword(zword((ushort)(a + 1)));
-    }
-    return 0;
-}
-
-/* Offset in the display file of byte column `c` on screen pixel row `r`. */
-static int zx_byte_offset(int r, int c)
-{
-    return (r & 0xC0) << 5 | (r & 7) << 8 | (r & 0x38) << 2 | c;
-}
-
-/* The frame round the picture, as the loading screen draws it: a rounded
- * band of pixels round the edge of character rows 0-11, columns 0-19, the
- * same at the top and bottom, narrower at the sides in three places. Its
- * colours are those of one moment of the interrupt routine's cycle: a
- * repeating run of red to white round the 60 border cells. */
-static void strumpf_frame(uchar *scr)
-{
-    static const uchar top_mid[4] = { 0xFC, 0x3F, 0xFF, 0xFF };
-    int r, c, i;
-
-    for (r = 0; r < 8; r++)
-	for (c = 0; c < 20; c++)
-	{
-	    uchar v;
-	    if (r < 2)
-		v = 0;
-	    else if (r == 2)
-		v = c == 0 ? 0x1F : c == 19 ? 0xF8 : top_mid[(c - 1) & 3];
-	    else if (r < 7)
-		v = c == 0 ? 0x3F : c == 19 ? 0xFC : 0xFF;
-	    else
-		v = c == 0 ? 0x3E : c == 19 ? 0x7C : 0;
-	    scr[zx_byte_offset(r, c)] = v;
-	    scr[zx_byte_offset(STRUMPF_PIC_H - 1 - r, c)] = v;
-	}
-    for (r = 8; r < STRUMPF_PIC_H - 8; r++)
-    {
-	int narrow = (r + 18) % 32 < 4;	/* rows 14-17, 46-49, 78-81 */
-	scr[zx_byte_offset(r, 0)] = narrow ? 0x1E : 0x3E;
-	scr[zx_byte_offset(r, 19)] = narrow && r != 49 ? 0x78 : 0x7C;
-    }
-
-    /* Clockwise from the top left corner. */
-    for (i = 0; i < 60; i++)
-    {
-	uchar a = (uchar)(2 + (i + 5) % 6);
-	if (i < 20)
-	    r = 0, c = i;
-	else if (i < 31)
-	    r = i - 19, c = 19;
-	else if (i < 50)
-	    r = 11, c = 49 - i;
-	else
-	    r = 60 - i, c = 0;
-	scr[ZX_BITMAP_SIZE + r * 32 + c] = a;
-    }
-}
-
-/* Draw location `loc`'s picture and its frame into `scr`, a ZX_SCREEN_SIZE
- * display file, the rest of which is cleared. A location with no picture
- * shows an empty black box, as the game leaves it. Returns 0 if the game
- * doesn't draw pictures this way. */
-static int strumpf_render(uchar loc, uchar *scr)
-{
-    ushort table = strumpf_table(), p;
-    int y, x, n, row, col;
-
-    if (!table || loc >= nloc)
-	return 0;
-    memset(scr, 0, ZX_SCREEN_SIZE);
-    strumpf_frame(scr);
-    p = zword((ushort)(table + 2 * loc));
-    if (!p)
-	return 1;
-    /* The table has fewer entries than the game has locations, and the
-     * words after it are not pictures. */
-    if (p < 0x5C00)
-	return 0;
-
-    /* The bitmap, row by row from the top, 18 bytes to a row. A 0 byte is
-     * followed by a count of 0 bytes to write. */
-    n = 0;
-    for (y = 8; y < 88; y++)
-	for (x = 1; x <= 18; x++)
-	{
-	    uchar b = 0;
-	    if (n)
-		n--;
-	    else
-	    {
-		if (p >= 0xFFFF)
-		    return 1;
-		if ((b = zmem(p++)) == 0)
-		    n = (zmem(p++) - 1) & 0xFF;
-	    }
-	    scr[zx_byte_offset(y, x)] = b;
-	}
-
-    /* The attributes, as (attribute, count) pairs, written backwards from
-     * the bottom right cell. A count of 0 is 256. */
-    row = 10;
-    col = 18;
-    for (;;)
-    {
-	uchar a, c;
-	if (p >= 0xFFFF)
-	    return 1;
-	a = zmem(p);
-	c = zmem((ushort)(p + 1));
-	p += 2;
-	do
-	{
-	    scr[ZX_BITMAP_SIZE + row * 32 + col] = a;
-	    if (--col == 0)
-	    {
-		col = 18;
-		if (--row == 0)
-		    return 1;
-	    }
-	} while (--c);
-    }
-}
-
-/* Show location `loc`'s picture in its frame at the top of the window. */
-static void strumpf_location_graphic(uchar loc)
-{
-    if (!pic_open())
-	return;
-    strumpf_render(loc, picscr);
-    if (ill_draw_h != STRUMPF_PIC_H)
-	pic_set_height(STRUMPF_PIC_H);
-    pic_layout();
-    pic_flash_restart();
-    pic_blit();
-}
-
-/* Draw the picture for location `loc` into `scr`, a ZX_SCREEN_SIZE display
- * file, without touching any window: the picture test compares it with what
- * the game's own code draws on an emulated Spectrum. Returns the height in
- * pixel rows of the band the picture engine draws into (the rest of `scr` is
- * whatever the engine left there), or 0 if the location has no picture. */
-int picture_render(uchar loc, uchar *scr)
-{
-    int paper;
-
-    if (arch != ARCH_SPECTRUM)
-	return 0;
-    if (vises_detect())
-	return vises_render(loc, scr) ? VISES_PIC_H : 0;
-    if (strumpf_render(loc, scr))
-	return STRUMPF_PIC_H;
-    return ill_render_location(loc, scr, &paper) ? ILL_H : 0;
-}
-
-/* Draw the picture for location `loc`, if it has one, into a graphics window
- * above the text. Returns silently when graphics are unavailable or the game
- * has no pictures. */
-void draw_location_graphic(uchar loc)
-{
-    int paper0;
-
-    if (arch != ARCH_SPECTRUM)
-	return;
-    if (!setting_graphics() || !glk_gestalt(gestalt_Graphics, 0))
-	return;
-
-    if (vises_detect())
-    {
-	vises_location_graphic(loc);
-	return;
-    }
-    if (strumpf_table())
-    {
-	strumpf_location_graphic(loc);
-	return;
-    }
-
-    /* At a location with no picture, tear down any window left from a
-     * previous one, so the text reclaims that space and a later resize cannot
-     * redraw the stale bitmap. */
-    if (!ill_has_picture(loc))
-    {
-	pic_close();
-	return;
-    }
-    if (!pic_open())
-	return;
-    ill_render_location(loc, picscr, &paper0);
-
-    {
-	/* Grow the picture-area height to the deepest visible row so far,
-	 * rounded up to a character cell. Monotonic, so a split-screen game
-	 * settles on its fixed top band and a fullscreen game expands to the
-	 * full height. */
-	int sy = ill_visible_depth(paper0);
-	int h = ((sy >> 3) + 1) << 3;
-	if (sy >= 0 && h > ill_draw_h)
-	    pic_set_height(h);
-    }
-
-    pic_layout();
-    pic_flash_restart();
-    pic_blit();
 }

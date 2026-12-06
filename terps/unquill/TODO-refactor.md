@@ -834,7 +834,7 @@ narrower case, which that decision did not cover.
 
 ## 11. Pictures: `illustrator.c` (1081), `vises.c` (876), `glyphs.c` (874)
 
-- [ ] **Three picture engines, dispatched twice by hand.** `picture_render`
+- [x] **Three picture engines, dispatched twice by hand.** `picture_render`
       (1015) and `draw_location_graphic` (1031) each test `vises_detect()`,
       then Strumpfovi, then the Illustrator; `vises_location_graphic` and
       `strumpf_location_graphic` are near-copies of the Illustrator tail
@@ -845,6 +845,13 @@ narrower case, which that decision did not cover.
       shared window code — or better, the window code (`pic_*`, 488–740)
       becomes `picwin.c` and each engine is pure "location → 6912-byte
       screen".
+      *Done:* picwin.c has the window code, the FLASH and one
+      `engines[]` table of `{ detect, render, height, framed }` (Vises,
+      Strumpfovi, then the Illustrator as the default), which
+      `picture_render` and `draw_location_graphic` both walk. Strumpfovi
+      is strumpf.c; illustrator.c is the Illustrator alone, drawing into a
+      screen it is handed (illustrator.h). `framed` keeps Strumpfovi's
+      frame up at a location without a picture, as before.
 - [x] `ill_render` is 129 lines of one switch; fine as an opcode
       interpreter, but its pen state is twelve file statics (97–104) that a
       `struct pen` would let `ill_render`'s recursion save and restore

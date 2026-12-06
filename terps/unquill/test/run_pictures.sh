@@ -1,8 +1,9 @@
 #!/bin/sh
 #
 # run_pictures.sh -- picture tests for UnQuill: every location picture of a
-# Spectrum game, drawn by our code (The Illustrator and Die Strumpfovi's
-# pictures in ../illustrator.c, De Vises Sten's engine in ../vises.c), against
+# Spectrum game, drawn by our code (The Illustrator in ../illustrator.c, Die
+# Strumpfovi's pictures in ../strumpf.c, De Vises Sten's engine in
+# ../vises.c), against
 # the same picture drawn by the
 # game's own Z80 code on MAME.
 #
