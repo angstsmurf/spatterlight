@@ -75,24 +75,72 @@ typedef struct
 /* Whether a cell has a paper of its own. */
 int cell_coloured(uchar attr, uchar plain);
 
+/* --- Characters ---------------------------------------------------------- */
+
+/* An ASCII letter. */
+static inline int is_letter(char ch)
+{
+    return (ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z');
+}
+
+/* A letter of a word: an ASCII one, or an accented one (0xC0 up). */
+static inline int is_word_char(char ch)
+{
+    return is_letter(ch) || (unsigned char)ch >= 0xC0;
+}
+
+/* An ASCII letter in lower case; any other character as it is. */
+static inline int ascii_lower(char ch)
+{
+    return (ch >= 'A' && ch <= 'Z') ? ch + 32 : ch;
+}
+
 /* --- output.c ------------------------------------------------------------ */
 
 extern int op_space;		/* opch32() last printed a space */
 extern int op_linefeed;		/* the line feeds it last printed in a row */
 extern int op_keep_space;	/* print a leading space: the text goes on a row */
+void pad_reset(void);		/* forget the rows padded with spaces */
+
+/* --- probe.c ------------------------------------------------------------- */
+
 extern int probe_glyph_run;	/* probe(): two graphics characters in a row */
 extern int probe_set_in;	/* probe(): the text is laid out as a page */
 int rows_set_in(int text, int set, int chars);
 
 /* Run `print` on `n` printing nothing, to see what it would print. */
 void probe(void (*print)(uchar), uchar n);
-void pad_reset(void);		/* forget the rows padded with spaces */
+
+/* A character, or a graphics character, for opch32() or opgfx(): taken
+ * and counted while probing (returns 1), else left to print (0). */
+int probe_ch(char ch);
+int probe_gfx(uchar ch);
+
+/* Whether the last character probed was a graphics character, and that
+ * put back, around spaces that end a row (op_pad_row). */
+int probe_glyph_mark(void);
+void probe_glyph_restore(int mark);
+
+/* --- words.c ------------------------------------------------------------- */
+
 void learn_words(void);		/* the game's words, after loading */
+void learn_ch(char ch);		/* a character probed, while learning them */
+
 /* What goes between the halves of a word broken with a hyphen at the
  * row's end: "", "-" or an em dash; compound: 1 a hyphen before the left
  * half, 2 one after the right. */
 const char *hyphen_join(const char *left, int llen, const char *right,
 			int rlen, int compound);
+
+/* Whether the first part of a word broken at the row's end, left, is
+ * listed as such, and if right is given, right the rest of it. */
+int edge_word(const char *left, int llen, const char *right, int rlen);
+
+/* Whether the word that ends a row, left, and the letters that start the
+ * next, right, are one word: `before` is the character before left,
+ * `next` the one after right. */
+int edge_joins(const char *left, int llen, const char *right, int rlen,
+	       char before, char next);
 
 /* --- font.c: the game's character set ------------------------------------ */
 

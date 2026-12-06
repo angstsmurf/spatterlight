@@ -408,7 +408,7 @@ narrower case, which that decision did not cover.
 
 ## 5. `output.c` (1048 lines, 53 file statics): four subsystems
 
-- [ ] **Split into three files along the static clusters:**
+- [x] **Split into three files along the static clusters:**
       - `probe.c`: `probe()`, `probing`, the nine `probe_*` values. It
         measures a message without printing it.
       - `words.c`: the learned-words hash table (`words`, `word_flags`,
@@ -419,6 +419,12 @@ narrower case, which that decision did not cover.
         `screen_print_prose` already calls `hyphen_join` from outside.
       - `output.c` keeps `opch32`, `opgfx`, `op_flush`, the padding tracker
         and the raw log.
+      *Done: probe.c and words.c. opch32 and opgfx hand a character to
+      `probe_ch()`/`probe_gfx()` first; the probing branch's glyph-run save
+      is `probe_glyph_mark()`/`probe_glyph_restore()`. `edge_words`,
+      `edge_word`, `edge_joins` and `learn_ch` are words.c's public names;
+      the edge holding state stays in output.c. Both files are in the Xcode
+      target and test/Makefile.*
 - [ ] **`opch32` is about 180 lines** doing, in order: probing, capture,
       hyphen holding, backspace, space and line-feed folding, wrap, padding.
       Each is a candidate for a function returning "handled". `op_flush`'s
@@ -446,10 +452,16 @@ narrower case, which that decision did not cover.
       branch of `opch32`, `row_word`'s `isalpha(c) || c >= 0xC0` in
       screen.c (554), `lance_char`'s own test in text.c. One set in
       display.h.
+      *Partly done: `is_letter`, `is_word_char` and `ascii_lower` are static
+      inlines in display.h, used by output.c, probe.c and words.c (the
+      probing branch's inline copy went with it). screen.c's `row_word` and
+      text.c's `lance_char` still have their own.*
 - [ ] `edge_word`, `hyphen_listed` and `compass` each loop over a
       "left|right" list with their own case-insensitive compare. One
       `list_has(list, left, right)`.
-- [ ] `hyphen_join` returns the literal `"\x97"`; `EM_DASH` exists.
+- [x] `hyphen_join` returns the literal `"\x97"`; `EM_DASH` exists.
+      *Done: it returns `EM_DASH_STR`, defined beside `EM_DASH` in
+      unquill.h.*
 - [ ] `WORDS_SLOTS 16384 × WORD_MAX 40` is a 640 KB table allocated for
       every game. A string pool with 4-byte offsets would be a tenth of
       that; only worth doing with the split.

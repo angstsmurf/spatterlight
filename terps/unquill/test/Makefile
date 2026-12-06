@@ -55,7 +55,7 @@ INC := -I.. -I$(TERPS)/../glkimp -I$(TERPS)/decompressz80 -I$(TERPS)/unp64 \
 CPPFLAGS += $(INC) -DSPATTERLIGHT -MMD -MP
 
 SRC := ../unquill.c ../load.c ../load_tape.c ../load_disk.c ../load_c64.c \
-	../loadscreen.c ../zxfind.c ../c64find.c ../cpcfind.c ../screen.c ../font.c ../glyphs.c ../output.c \
+	../loadscreen.c ../zxfind.c ../c64find.c ../cpcfind.c ../screen.c ../font.c ../glyphs.c ../output.c ../probe.c ../words.c \
 	../input.c ../playgame.c ../condact.c ../text.c ../globals.c ../illustrator.c \
 	../vises.c ../gamefix.c ../parts.c ../wedge.c ../dump.c ../runner.c
 LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
