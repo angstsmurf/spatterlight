@@ -1,0 +1,204 @@
+.tzx tape image loaded.
+[pic 54d1900c8738597d]
+
+
+
+            BUGSY
+
+             or:
+
+The Struggle of One Small Rabbit
+to Build a Successful Career in
+   the Fascinating World of
+       Organised  Crime
+
+HIT THE KEYBOARD [pic 9372609005cb4211]
+
+
+It is an ordinary evening in the Common Room at St. Bride's.
+Girls are sipping a cosy suppertime cup of cocoa. In one corner a quiet game of poker is in progress, while at the little table Trixie Trinian is writing about her adventures in the Very Big Caves in the hope of selling them to a Sunday paper.
+
+HIT THE KEYBOARD [pic 109ebb5ec97be852]
+
+
+Suddenly the door bursts open and a rabbit staggers in. It is pale blue, three feet tall and as cute as they build 'em. It is bleeding from a gunshot wound. "Da name's Bugsy," says the rabbit. "Bugsy Maroon. I wanted ta take over da Chicago mobs but I blew it. It's all over now. I'm hurt bad. I'm gonna die."
+
+HIT THE KEYBOARD 
+
+"Bilge and balderdash," says Trixie in her best no-nonsense voice. "Never say die. I'll find you some sucker to advise you from a computer keyboard.
+With the right help you'll achieve your goals in no time."
+
+"T'anks fer da pep talk, Missy," says the rabbit, "but it's too late. I'm gonna die."
+
+"Of course," says Trixie, "but this is an adventure game. It's no hardship to die in an adventure game. You just get a message saying:
+
+HIT THE KEYBOARD 
+
+END OF GAME Do you want to try again?
+
+> 
+Sorry, kid, ya just stretched my vocabulary ta bustin' point.
+
+HIT THE KEYBOARD 
+
+END OF GAME Do you want to try again?
+
+> inventory
+I have managed to acquire:
+
+Some small change
+
+HIT THE KEYBOARD 
+
+END OF GAME Do you want to try again?
+
+> east
+
+
+            BUGSY
+
+             or:
+
+The Struggle of One Small Rabbit
+to Build a Successful Career in
+   the Fascinating World of
+       Organised  Crime
+
+HIT THE KEYBOARD [pic fc6cc755fc84ff18]
+
+
+Chicago. 1922. I'm in a street full of bars and pool halls.
+Shot in sepia. Very atmospheric, y'know?
+
+I'm outside Deviney's Bar. The street leads east and west.
+
+> [pic d4ab88a6a36cf4f4]
+east
+I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
+Strange. I didn't know I'd lost myself.
+
+> [pic 6f71e6fa916d6049]
+east
+Dis is a run-down area of town. Some stores are boarded up but the Post Office here seems ta be doin' good business.
+
+Glancing swiftly about me, I see 
+    A newsboy yelling "Myxomatosis scare in Noo Joisey! Extry!"
+
+
+
+> [pic ffc1d15245eb2e09]
+look
+Dis is a run-down area of town. Some stores are boarded up but the Post Office here seems ta be doin' good business.
+
+Glancing swiftly about me, I see 
+    A newsboy yelling "Myxomatosis scare in Noo Joisey! Extry!"
+
+
+
+> [pic ffc1d15245eb2e09]
+west
+I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
+Strange. I didn't know I'd lost myself.
+
+> [pic 6f71e6fa916d6049]
+west
+Chicago. 1922. I'm in a street full of bars and pool halls.
+Shot in sepia. Very atmospheric, y'know?
+
+I'm outside Deviney's Bar. The street leads east and west.
+
+> [pic d4ab88a6a36cf4f4]
+west
+The main street joins a smaller street lined wit' bars and pool halls. The main street runs north/south. The smaller street leads off east.
+
+> [pic 778ca1d17fe37047]
+west
+Ya can't go dat way.
+
+> examine change
+Dimes, cents, nickels.
+
+> #undo
+
+Move undone.
+The main street joins a smaller street lined wit' bars and pool halls. The main street runs north/south. The smaller street leads off east.
+
+> [pic 778ca1d17fe37047]
+save
+Tape or Ram?
+
+> t
+To whom are you talking?
+
+> east
+Chicago. 1922. I'm in a street full of bars and pool halls.
+Shot in sepia. Very atmospheric, y'know?
+
+I'm outside Deviney's Bar. The street leads east and west.
+
+> [pic d4ab88a6a36cf4f4]
+load
+Tape or Ram?
+
+> t
+To whom are you talking?
+
+> look
+Chicago. 1922. I'm in a street full of bars and pool halls.
+Shot in sepia. Very atmospheric, y'know?
+
+I'm outside Deviney's Bar. The street leads east and west.
+
+> [pic d4ab88a6a36cf4f4]
+save
+Tape or Ram?
+
+> r
+Sorry, kid, ya just stretched my vocabulary ta bustin' point.
+
+> east
+I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
+Strange. I didn't know I'd lost myself.
+
+> [pic 6f71e6fa916d6049]
+load
+Tape or Ram?
+
+> r
+Sorry, kid, ya just stretched my vocabulary ta bustin' point.
+
+> #save
+I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
+Strange. I didn't know I'd lost myself.
+
+> [pic 6f71e6fa916d6049]
+west
+Chicago. 1922. I'm in a street full of bars and pool halls.
+Shot in sepia. Very atmospheric, y'know?
+
+I'm outside Deviney's Bar. The street leads east and west.
+
+> [pic d4ab88a6a36cf4f4]
+#restore
+I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
+Strange. I didn't know I'd lost myself.
+
+> [pic 6f71e6fa916d6049]
+look
+I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
+Strange. I didn't know I'd lost myself.
+
+> [pic 6f71e6fa916d6049]
+score
+I have $0 .00 in banknotes.
+
+> quit
+Chuckin' da towel in? [yn] y
+I have $0 .00 in banknotes.
+
+I have tooken 24 0 game minutes.
+
+END OF GAME Game for another try? 
+
+> n
+See ya 'round, kid. 

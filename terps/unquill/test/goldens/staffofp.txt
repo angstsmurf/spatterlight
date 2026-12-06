@@ -1,0 +1,131 @@
+
+         THE ADVENTURE WORKSHOP
+
+              Presents...
+
+           THE STAFF OF POWER
+
+            By  Susan Medley
+
+ Many years ago, when King Arcon became king, the Gods gave him a Staff of Power. It was filled with strong magic for good or evil but King Arcon always used it for honest purposes and has been a good and just ruler.
+
+Press any key to continue
+
+
+Yesterday, in the guise of a beggar seeking justice from the king, the evil magician Zyx took the staff from his hands.
+
+Immediately Zyx revealed himself in his true form, cursed the king for his goodness and vowed to destroy the kingdom.
+
+Press any key to continue
+
+
+You have been chosen to regain the Staff and destroy Zyx but first you must find four magical weapons, a sword, shield, ring and warhorn.
+
+Press any key to continue
+
+
+In this adventure, be prepared for the unexpected and for illusions.
+
+Enter commands as two words or directions eg NORTH. You can also use EXAMINE or SEARCH.
+
+Press any key to continue
+
+
+To use magic, enter SPELL and it's name as given eg SPELL LIGHT and to take such a spell use TAKE or GET LIGHT SPELL.
+
+Spells and potions can only be used once.
+
+Press any key to continue
+
+
+There is a time limit of 400 moves, by which time you must return the Staff of Power to King Arcon otherwise Zyx will use the staff to take over the world.
+
+You have been warned!!!!!
+
+Press any key to continue
+
+You're at the Crossroads at the End of the World with paths to the east, west and south and a forest to the north.
+
+Tell me what to do.
+
+> e
+You are on a path in a misty meadow.
+
+Tell me what to do.
+
+> s
+I can't go in that direction.
+
+Tell me what to do.
+
+> w
+You're at the Crossroads at the End of the World with paths to the east, west and south and a forest to the north.
+
+Give me your command.
+
+> u
+I can't go in that direction.
+
+I'm ready for your instructions.
+
+> d
+I can't go in that direction.
+
+Give me your command.
+
+> get all
+I can't.
+
+I'm ready for your instructions.
+
+> i
+I have with me:-
+
+Nothing at all.
+
+Give me your command.
+
+> #undo
+
+Move undone.
+You're at the Crossroads at the End of the World with paths to the east, west and south and a forest to the north.
+
+Tell me what to do.
+
+> save
+You're at the Crossroads at the End of the World with paths to the east, west and south and a forest to the north.
+
+I await your command.
+
+> n
+You're in a dark, gloomy forest. Strange noises fill the air. Exit north or south.
+
+Tell me what to do.
+
+> load
+You're at the Crossroads at the End of the World with paths to the east, west and south and a forest to the north.
+
+Give me your command.
+
+> look
+You're at the Crossroads at the End of the World with paths to the east, west and south and a forest to the north.
+
+I await your command.
+
+> score
+You have scored 0 %
+
+I await your command.
+
+> quit
+Do you really want to quit now? [yn] y
+You have scored 0 %
+
+You have taken 10 turns.
+
+END OF GAME
+
+Do you want to try again?
+
+> n
+Bye. Have a nice day.

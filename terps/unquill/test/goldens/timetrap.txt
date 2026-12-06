@@ -1,0 +1,137 @@
+.tzx tape image loaded.
+[pic 4b7a8abd1d6648bb]
+
+You recently moved to a house near a small country village.
+
+Nearby is a dilapidated old bungalow owned by a recluse known locally as 'The Professor'
+
+There are many strange rumours about him and the villagers stay well away from the place, but you have decided to go along and introduce yourself.
+
+Press any key to continue
+
+You'll need me for support of course. I always seem to get the dirty work!.
+
+I wonder what happened to your last servant!.
+
+O.K. then. Just tell me what to do, and keep it simple wont you, 'cos I'm not feeling too bright today.
+
+I understand the first four letters of many words, and the first letters of compass points.
+
+You can use 'I' for INVENTORY, 'R' to RE-DESCRIBE a place, and 'SCORE' to see how you're doing.
+
+Press any key to continue
+
+I am on an e/w road with a lane to the south.
+
+A sign pointing west reads "TO VILLAGE ONLY"
+
+Tell me what to do.
+
+> look
+I am on an e/w road with a lane to the south.
+
+A sign pointing west reads "TO VILLAGE ONLY"
+
+Tell me what to do.
+
+> i
+I have with me:-
+
+A watch.
+
+Tell me what to do.
+
+> n
+I can't go in that direction.
+
+Now what?
+
+> e
+This is the way back home!.
+
+You don't think it's going to rain do you?.
+
+What shall I do now?
+
+> s
+I can't go in that direction.
+
+Now what?
+
+> w
+I am on an e/w road with a lane to the south.
+
+A sign pointing west reads "TO VILLAGE ONLY"
+
+What shall I do now?
+
+> u
+I can't go in that direction.
+
+Now what?
+
+> d
+I can't go in that direction.
+
+Tell me what to do.
+
+> get all
+I can't.
+
+What now?
+
+> i
+I have with me:-
+
+A watch.
+
+Tell me what to do.
+
+> #undo
+
+Move undone.
+I am on an e/w road with a lane to the south.
+
+A sign pointing west reads "TO VILLAGE ONLY"
+
+Now what?
+
+> save
+I am on an e/w road with a lane to the south.
+
+A sign pointing west reads "TO VILLAGE ONLY"
+
+What now?
+
+> n
+I can't go in that direction.
+
+What now?
+
+> load
+I am on an e/w road with a lane to the south.
+
+A sign pointing west reads "TO VILLAGE ONLY"
+
+What shall I do now?
+
+> look
+I am on an e/w road with a lane to the south.
+
+A sign pointing west reads "TO VILLAGE ONLY"
+
+What now?
+
+> score
+You have scored 0 %
+
+Now what?
+
+> quit
+Do you really want to quit now? [yn] y
+You have taken 13 turns.
+
+END OF GAME Do you want to try again?
+
+> n
+Bye. Have a nice day.

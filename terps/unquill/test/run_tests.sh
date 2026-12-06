@@ -6,28 +6,29 @@
 # this file, which .gitignore leaves out. manifest.tsv pins each one by
 # sha256; this script looks for the files, and for each game it finds,
 # plays the script from scripts/ with unquill_cli (built by the Makefile
-# beside this file), and compares the sha256 of what it printed with the
-# manifest. The transcript prints pictures and glyphs as hashes (see
-# ../cli_glk.c).
+# beside this file), and compares what it printed with the golden
+# transcript, goldens/NAME.txt. The transcript prints pictures and glyphs
+# as hashes (see ../cli_glk.c).
 #
 #   run_tests.sh [--update] [folder ...]
 #   run_tests.sh --collect folder ...
 #
 # Folders are searched five levels deep; without any, $UNQUILL_GAMES
 # (colon-separated) is used, or games/. Games that are not found are
-# skipped. --update rewrites the transcript hashes in the manifest.
+# skipped. --update rewrites the goldens of the games it finds: read the
+# diff (git diff goldens) before committing them.
 # --collect copies each pinned game it finds in the folders into games/,
 # under its manifest name, and runs nothing.
 #
-# Each transcript is kept in out/NAME.txt. A run that passes also copies it
-# to out/NAME.pass.txt, so after a failure
+# Each transcript is kept in build/out/NAME.txt (build/ is not in git). A
+# failure prints the first lines that differ;
 #
-#   diff out/NAME.pass.txt out/NAME.txt
+#   diff goldens/NAME.txt build/out/NAME.txt
 #
-# shows what changed (out/ is not in git).
+# shows the rest.
 #
 # manifest.tsv columns, tab-separated:
-#   name, game file name, its sha256, script (in scripts/), transcript sha256
+#   name, game file name, its sha256, script (in scripts/)
 
 cd "$(dirname "$0")" || exit 2
 here=$(pwd)
@@ -90,48 +91,48 @@ if [ "$collect" = 1 ]; then
 	exit 0
 fi
 
-[ -x ./unquill_cli ] || make -s unquill_cli || exit 2
-mkdir -p out
+[ -x ./build/unquill_cli ] || make -s unquill_cli || exit 2
+mkdir -p build/out goldens
+# Left by earlier versions, which kept a copy of each passing transcript.
+rm -f build/out/*.pass.txt
 
 pass=0 fail=0 skip=0
-newman=$work/manifest.new
 while IFS= read -r line; do
 	case "$line" in
-	'#'*|'')
-		echo "$line" >> "$newman"
-		continue ;;
+	'#'*|'') continue ;;
 	esac
-	IFS=$tab read -r name file filesum script playsum <<ROW
+	IFS=$tab read -r name file filesum script <<ROW
 $line
 ROW
 	found=$(find_game "$file" "$filesum")
 	if [ -z "$found" ]; then
 		echo "SKIP $name ($file not found)"
 		skip=$((skip + 1))
-		echo "$line" >> "$newman"
 		continue
 	fi
 	# A fresh folder each time, for the save file. A game that runs
 	# away is stopped at 10 MB of output.
 	rm -rf "$work/run" && mkdir "$work/run"
-	(cd "$work/run" && ulimit -f 20480 && "$here/unquill_cli" "$found" \
-		< "$here/scripts/$script" > "$here/out/$name.txt" 2>/dev/null)
-	got=$(sha "out/$name.txt")
+	(cd "$work/run" && ulimit -f 20480 && "$here/build/unquill_cli" "$found" \
+		< "$here/scripts/$script" > "$here/build/out/$name.txt" 2>/dev/null)
+	golden=goldens/$name.txt
 	if [ "$update" = 1 ]; then
-		[ "$got" = "$playsum" ] || echo "UPDATED $name"
-		playsum=$got
+		cmp -s "$golden" "build/out/$name.txt" || {
+			cp "build/out/$name.txt" "$golden" && echo "UPDATED $name"
+		}
 	fi
-	if [ "$got" = "$playsum" ]; then
+	if cmp -s "$golden" "build/out/$name.txt"; then
 		echo "PASS $name"
 		pass=$((pass + 1))
-		cp "out/$name.txt" "out/$name.pass.txt"
+	elif [ ! -f "$golden" ]; then
+		echo "FAIL $name (no $golden: make it with --update)"
+		fail=$((fail + 1))
 	else
-		echo "FAIL $name (transcript differs: out/$name.txt)"
+		echo "FAIL $name (diff $golden build/out/$name.txt)"
+		diff "$golden" "build/out/$name.txt" | head -20
 		fail=$((fail + 1))
 	fi
-	printf '%s\t%s\t%s\t%s\t%s\n' "$name" "$file" "$filesum" "$script" "$playsum" >> "$newman"
 done < "$manifest"
 
-[ "$update" = 1 ] && cp "$newman" "$manifest"
 echo "$pass passed, $fail failed, $skip skipped"
 [ "$fail" = 0 ]

@@ -1,0 +1,140 @@
+.dsk disk image loaded.
+
+Welcome to "LORDS OF MAGIC" created by Tony Kingsmill.
+The Story...
+You're on your way to a vital meeting involving your company,and you must be there for tomorrow.As you drive through an awful storm,you glance at your watch—11.45pm.The rain pounces harder upon the window screen as you travel along the narrow country lane.
+Suddenly the lights flicker and the engine splutters.A moment later the lights flicker again,before going out completly,with the engine.The car decreases to a halt.You glance out your window as thunder explodes above you to see nothing but rain.The last house was a good twenty miles back...
+"I must reach the meeting" you think as you turn the key.It's no use.You curse the car and chuck the keys across the passenger seat.You try several times again before giving up.
+
+
+You open your door step out into the rain.Suddenly you spot a telephone box! You rush inside it and begin to dial for help.
+After a moment you feel dizzy! A magical force pulls you to the ground.. You wake up in daylight, in another land.. You must now find out where you are and return home...
+
+Press any key to continue
+
+
+You are standing at a junction on a long single lane road.The sun's shining brightly above you.Exits:NORTH to a farm,WEST to a steep hill, and SOUTH to a small stream.
+
+You can also see:-
+    A Purple Stone
+
+What now?
+
+> 
+Don't understand that - try something else...
+
+What now?
+
+> 
+Don't understand that - try something else...
+
+What next?
+
+> look
+You are standing at a junction on a long single lane road.The sun's shining brightly above you.Exits:NORTH to a farm,WEST to a steep hill, and SOUTH to a small stream.
+
+You can also see:-
+    A Purple Stone
+
+What next?
+
+> i
+You have with you:-
+
+Nothing at all.
+
+What now?
+
+> n
+You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
+
+What now?
+
+> e
+You're at the end of a narrow road.You can see an rusty car in a ditch.It look as if it's been here for a good couple of years.All the tyres are flat,but the windows remain in good condition.Exits: WEST along a road.
+
+You can also see:-
+    Some yellow flowers
+
+What now?
+
+> s
+You can't go in that direction.
+
+What now?
+
+> w
+You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
+
+What now?
+
+> u
+You can't go in that direction.
+
+What now?
+
+> d
+You can't go in that direction.
+
+The place has a strange feeling to it... 
+
+What next?
+
+> get all
+You can't do that.
+
+What now?
+
+> i
+You have with you:-
+
+Nothing at all.
+
+Screams of pain echo in the distance... 
+
+What next?
+
+> #undo
+
+Move undone.
+You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
+
+What next?
+
+> save
+You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
+
+What next?
+
+> n
+You can't go in that direction.
+
+What now?
+
+> load
+You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
+
+What next?
+
+> look
+You're at a farm.You can't see any farm buildings except a shelter for a large pile of hay.Exits: Tracks lead SOUTH and EAST.
+
+What next?
+
+> score
+You have taken 14 turns.
+
+You have scored 0 points out of 120.
+
+What next?
+
+> quit
+Are you sure you want to quit? [yn] y
+You have taken 15 turns.
+
+You have scored 0 points out of 120.
+
+Game Over Would you like to play again? (Y/N)
+
+> n
+Press any key..

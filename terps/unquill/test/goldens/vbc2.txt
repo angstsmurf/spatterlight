@@ -1,0 +1,20 @@
+.z80 snapshot loaded.
+[pic c4a5b28a2add8033]
+
+
+
+            CAVES II
+
+         (Moron's Quest)
+
+     Please load your saved
+            position
+
+            CAVES II
+
+         (Moron's Quest)
+
+     Please load your saved
+            position
+
+No saved position was loaded, and the game cannot go on without one.

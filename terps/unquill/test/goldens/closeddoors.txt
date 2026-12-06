@@ -1,0 +1,74 @@
+.tzx tape image loaded.
+[pic dc5c70e353e55a2e]
+
+
+
+Sat here like this, with the sun shining through a hole in the roof and glinting off his bald spot, the Balrog felt serene and content. "It had been a great 'Blow-Out' last night," he mused and then, with a large grin on his face, he recalled the tasty snacks & the vast amount of ale that he had managed to consume. Though judging by the burning sensation in his nether regions, perhaps he should have stayed well clear of the 'Cat Vindaloo' after all.
+
+Just then he was sure he heard chuckling from the other side of the door!
+
+Suddenly there was quite a loud 'Click', followed by even more chuckling and Balrog experienced a funny sensation in his stomach that had nothing at all to do with 'Cat Vindaloo'.... Somebody had locked the door from the outside!
+
+Small flies buzzed over-head and numerous small ants scurried to and fro across the bare stone tiles that formed the floor of the small wooden dwelling that the mighty Balrog was presently occupying. Somebody had once made an attempt to add a touch of decorum but the coat of paint they had liberally applied to walls had seen better days and was peeling off in large flakes.
+
+> examine pencil
+Short and stubby with a very 'well-chewed' end.
+
+> examine door
+Sturdily constructed from oak planks and oval nails, there was a wooden handle about half-way down on the left-hand side and a small ornately carved hole smack bang in the centre. Just beneath the handle was something that could be lightly described as a 'keyhole'.
+
+> open door
+Balrog tried, but the door was well and truly locked!
+
+> examine walls
+Which one ?
+
+> get flakes
+Perhaps, later!
+
+> n
+Who needs 'compass directions' in the middle of a toilet ?
+
+> i
+Balrog was holding ... 
+
+A copy of the 'Goblin Gazzette' (folded open at the crossword).
+
+The stub of a 2B pencil
+
+> #undo
+
+Move undone.
+Small flies buzzed over-head and numerous small ants scurried to and fro across the bare stone tiles that formed the floor of the small wooden dwelling that the mighty Balrog was presently occupying. Somebody had once made an attempt to add a touch of decorum but the coat of paint they had liberally applied to walls had seen better days and was peeling off in large flakes.
+
+> save
+Sorry but you do it all in one go or you don't do it at all!
+
+> drop pencil
+He casually tossed it away ....
+
+Small flies buzzed over-head and numerous small ants scurried to and fro across the bare stone tiles that formed the floor of the small wooden dwelling that the mighty Balrog was presently occupying. Somebody had once made an attempt to add a touch of decorum but the coat of paint they had liberally applied to walls had seen better days and was peeling off in large flakes. 
+
+Balrog noticed ...
+
+
+    The stub of a 2B pencil
+
+
+
+> i
+Balrog was holding ... 
+
+A copy of the 'Goblin Gazzette' (folded open at the crossword).
+
+> score
+Balrog shook his head and looked totally bewildered!
+
+> quit
+
+Are you sure ? [yn] y
+
+Restart ?
+
+> n
+ZENOBI Software '88

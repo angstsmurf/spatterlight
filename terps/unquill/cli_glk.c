@@ -9,7 +9,10 @@
  *     always line-oriented: an empty line is a Return keypress, otherwise
  *     the first character is the key. At the end of stdin the program
  *     exits, and so it does when a game goes on printing (a megabyte)
- *     after stdin has ended without asking for input.
+ *     after stdin has ended without asking for input. A line read for
+ *     line input is printed after the prompt, as a Glk library echoes
+ *     what is typed, unless stdin is a terminal (which has shown it) or
+ *     UNQUILL_CLI_NOECHO is set; a key press is not shown.
  *
  *   - Graphics windows are 512x384 pixels. What is drawn in one is hashed,
  *     and printed as "[pic HASH]" when the window is closed or before the
@@ -36,7 +39,7 @@
  *
  * test/Makefile builds it (make -C test unquill_cli); see test/run_tests.sh. Then:
  *
- *   printf '\n\n\nwest\ninventory\n' | test/unquill_cli GAME.t64
+ *   printf '\n\n\nwest\ninventory\n' | test/build/unquill_cli GAME.t64
  */
 
 #include <stdio.h>
@@ -479,6 +482,16 @@ static int read_line(char *buf, size_t cap)
     return 1;
 }
 
+/* Show the line a line input read, so a transcript has the commands. */
+static void echo_line(const char *line)
+{
+    static int echo = -1;
+    if (echo < 0)
+	echo = !isatty(0) && !getenv("UNQUILL_CLI_NOECHO");
+    if (echo)
+	printf("%s\n", line);
+}
+
 void glk_select(event_t *event)
 {
     memset(event, 0, sizeof(*event));
@@ -503,12 +516,14 @@ void glk_select(event_t *event)
 	    char buf[1024];
 	    if (!read_line(buf, sizeof buf))
 		glk_exit();
+	    echo_line(buf);
 	    event->val1 = decode_utf8(buf, line_ubuf, line_cap);
 	    line_ubuf = NULL;
 	    return;
 	}
 	if (!read_line(line_buf, line_cap))
 	    glk_exit();
+	echo_line(line_buf);
 	event->val1 = (glui32)strlen(line_buf);
 	return;
     }

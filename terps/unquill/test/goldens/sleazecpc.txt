@@ -1,0 +1,169 @@
+.cdt tape image loaded.
+[This is part 1 of the 2 on the tape. "#part" and a number starts another.]
+
+            Piranha presents
+         ***"THE BIG SLEAZE"***
+          a DELTA 4 adventure
+       written by Fergus McNeill
+   Copyright (c) 1987 Macmillan Ltd.
+
+>>
+
+The office sprawled around me like the dump it was. My desk was beside a tall, arched window, looking out onto the busy city street below. The heavy old safe crouched in the corner and a frosted glass partition with a door led out to Velma's desk.
+
+The office had been quiet that day,
+
+just like it was all the other days.
+
+The neon sign outside the window blinked on, off, then on again, pushing some brand of beer.
+
+It was dark now. Outside, the glistening lights of the evening Big Apple winked at me, illuminating the poor mice trying to run the rat race. I watched as the smoke spiralled up from my second last Lucky, glowing a mournful purple in the sporadic neon. I let go of a sigh and posted my feet to desk duty. It looked like being a long evening.
+
+> 
+What?!
+
+> 
+What?!
+
+> look
+The office sprawled around me like the dump it was. My desk was beside a tall, arched window, looking out onto the busy city street below. The heavy old safe crouched in the corner and a frosted glass partition with a door led out to Velma's desk.
+
+> i
+I checked what I had with me-
+
+a bunch of keys
+
+my last Lucky
+
+a small, rust-plated lighter
+
+> n
+Reception was, as always, a tip. Some women keep their nests tidy, but not Velma. Her desk had so many cup-stains it looked as though she was holding the Olympics there.
+
+A hatstand was in one corner, the glass door led south into my office and a wood door opened out onto the hallway.
+
+I also noticed-
+    my trendy detective-style mac
+
+
+
+> e
+No go, pal.
+
+> s
+The office sprawled around me like the dump it was. My desk was beside a tall, arched window, looking out onto the busy city street below. The heavy old safe crouched in the corner and a frosted glass partition with a door led out to Velma's desk.
+
+> w
+No go, pal.
+
+> u
+No go, pal.
+
+Then, suddenly, SHE entered the story.
+
+Although we were still in part 1, I could tell that this was the obligatory female, about to cast a stunningly beautiful silhouette on the frosted glass of the door, then come in and intrigue me into some mystery...
+
+I watched her cast a stunningly beautiful silhouette on the frosted glass of the door, then she came in and intrigued me into a mystery.
+
+Here's what happened-
+
+>>
+
+
+The moment she came in, I knew there was something different about her.
+
+I figured it had something to do with the way she kicked the door off its hinges instead of just opening it with the handle like everbody else did but I'd been wrong before so I wasn't going to jump to conclusions now.
+
+I re-assembled the door.
+
+She was from out of town. She'd come to NY to meet her father who she hadn't seen for years. He'd made good, struck a million and he'd arranged for a reunion meal at Joe's diner.
+
+She'd been waiting there for 2 weeks now and still the old man hadn't showed.
+
+At least, that was my guess.
+
+"How did you know all that?" she asked.
+
+I told her it was my business to know.
+
+"Are you a private detective then?" she questioned,
+
+"Of course I am." I drawled,
+
+"What did you think 'private dick' was short for?" "I don't know," she said thoughtfully,
+
+"Maybe your mother made you wear tight underwear when you were a kid..." We agreed that I'd search her old man out, so she left a cheque by my desk and left, saying she'd be in touch.
+
+> get all
+I couldn't.
+
+> i
+I checked what I had with me-
+
+a bunch of keys
+
+my last Lucky
+
+a small, rust-plated lighter
+
+> #undo
+
+Move undone.
+The office sprawled around me like the dump it was. My desk was beside a tall, arched window, looking out onto the busy city street below. The heavy old safe crouched in the corner and a frosted glass partition with a door led out to Velma's desk.
+
+I also noticed-
+    a cheque
+
+
+
+> save
+The office sprawled around me like the dump it was. My desk was beside a tall, arched window, looking out onto the busy city street below. The heavy old safe crouched in the corner and a frosted glass partition with a door led out to Velma's desk.
+
+I also noticed-
+    a cheque
+
+
+
+> n
+Reception was, as always, a tip. Some women keep their nests tidy, but not Velma. Her desk had so many cup-stains it looked as though she was holding the Olympics there.
+
+A hatstand was in one corner, the glass door led south into my office and a wood door opened out onto the hallway.
+
+I also noticed-
+    my trendy detective-style mac
+
+
+
+> load
+Really LOAD?
+
+[yn] l
+[yn] s
+[yn] q
+[yn] y
+The office sprawled around me like the dump it was. My desk was beside a tall, arched window, looking out onto the busy city street below. The heavy old safe crouched in the corner and a frosted glass partition with a door led out to Velma's desk.
+
+I also noticed-
+    a cheque
+
+
+
+> n
+Reception was, as always, a tip. Some women keep their nests tidy, but not Velma. Her desk had so many cup-stains it looked as though she was holding the Olympics there.
+
+A hatstand was in one corner, the glass door led south into my office and a wood door opened out onto the hallway.
+
+I also noticed-
+    my trendy detective-style mac
+
+A small dog arrived.
+
+It was real cute, small, and patchworked in black and white. It had a couple of bits of paper in its mouth.
+
+It wagged its tail and dropped a note,
+
+a bit of photo, and - could that really be? - a cheque? on the floor.
+
+"Woof." it explained, and left.
+
+> 

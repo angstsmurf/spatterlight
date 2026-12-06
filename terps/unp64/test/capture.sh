@@ -43,7 +43,7 @@ if [ -d "$UQ/games" ]; then
     obj="$BUILD/capture_unquill"
     mkdir -p "$obj"
     cc -O0 -g -w -I"$HERE/.." -c "$HERE/capture_unp64.c" -o "$obj/unp64.o"
-    cc -o "$obj/unquill_cli" $(ls "$UQ"/obj/*.o | grep -v '/unp64\.o$') "$obj/unp64.o"
+    cc -o "$obj/unquill_cli" $(ls "$UQ"/build/obj/*.o | grep -v '/unp64\.o$') "$obj/unp64.o"
     find "$UQ/games" -type f \( -iname '*.t64' -o -iname '*.d64' \) | while IFS= read -r f; do
         printf 'quit\ny\nn\n' | UNP64_CAPTURE_DIR="$SAMPLES" "$obj/unquill_cli" "$f" >/dev/null 2>&1 || true
     done

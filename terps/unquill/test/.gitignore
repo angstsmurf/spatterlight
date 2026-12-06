@@ -1,6 +1,6 @@
-obj/
-out/
-unquill_cli
+# Everything the Makefile and the run_*.sh scripts make: the objects (obj/),
+# unquill_cli, and what the last runs printed and drew (out/)
+build/
 # The test games are copyrighted: local only (make collect FROM=folder)
 games/
 # Picture goldens, drawn on MAME from those games (run_pictures.sh)

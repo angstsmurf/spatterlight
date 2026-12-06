@@ -1,0 +1,172 @@
+
+         WELCOME TO BLIZZARD PASS
+
+               BY ALAN COX
+
+       FOR ADVENTURESOFT LTD 1986
+
+         DEDICATED TO HAWKWIND
+
+ANY RESEMBLANCE BETWEEN THE CHARACTERS
+AND YOUR MOTHER IN LAW IS COINCIDENTAL
+
+   TRANSFERRED FROM SPECTRUM 128
+
+   WITH A FEW SLIGHT ALTERATIONS
+
+Press any key to continue
+
+Oakleaf was an isolated town hidden away deep in the mountains in the valley.
+Access was only possible by a series of caves through the mountains.
+One day the village was visited by a band of sorcerors who helped the village by controlling the weather and curing plagues. One of the wizards though had become evil obtaining terrible and mighty powers. He had slain the other sorcerors and was now about to destroy the village.
+Cedric, the merchant, was unaware of all this as he trudged home after a long journey. He suddenly found himself in a fierce snowstorm, never before known in these parts and he decided to find some shelter in the caves but the gate was barred.
+Yes you have guessed this is where you take over. GOOD LUCK!!
+
+Press any key to continue
+
+To complete the game, you must solve all the problems that you will encounter and kill the evil wizard. There are also some treasures stolen by the evil one that must be recovered. When all these tasks have been completed then you must return to your home but you will not be allowed in until this has been achieved.
+
+So go forth Cedric and save your village
+
+Press any key to continue
+
+You are in a snowstorm outside the now barred Sorcerors gate.
+YOU CAN GO:- S E W
+
+Tell me what to do.
+
+> look
+You are in a snowstorm outside the now barred Sorcerors gate.
+YOU CAN GO:- S E W
+
+Tell me what to do.
+
+> i
+You have with you:-
+
+A HUNTING KNIFE
+
+A SPADE
+
+Tell me what to do.
+
+> n
+You can't go in that direction.
+
+Give me your command.
+
+> e
+You are lost in a freezing blizzard, blasted by snow and wind.
+YOU CAN GO:- N S E W
+
+I'm ready for your instructions.
+
+> s
+You are trudging through deep snow as you follow a narrow track that winds down a long pass leading ever southward. The cliffs are not as steep at this point.
+YOU CAN GO:- N S
+
+Give me your command.
+
+> w
+You can't go in that direction.
+
+I'm ready for your instructions.
+
+> u
+You are hanging onto a cliff beside a window. The pass is far below.
+YOU CAN GO:- D
+
+You can also see:-
+    A WINDOW
+
+You are freezing.
+
+Give me your command.
+
+> d
+You are trudging through deep snow as you follow a narrow track that winds down a long pass leading ever southward. The cliffs are not as steep at this point.
+YOU CAN GO:- N S
+
+You are freezing.
+
+Tell me what to do.
+
+> get all
+You can't.
+
+You are freezing.
+
+I await your command.
+
+> i
+You have with you:-
+
+A HUNTING KNIFE
+
+A SPADE
+
+You are freezing.
+
+Tell me what to do.
+
+> #undo
+
+Move undone.
+You are trudging through deep snow as you follow a narrow track that winds down a long pass leading ever southward. The cliffs are not as steep at this point.
+YOU CAN GO:- N S
+
+You are freezing.
+
+Give me your command.
+
+> save
+You are trudging through deep snow as you follow a narrow track that winds down a long pass leading ever southward. The cliffs are not as steep at this point.
+YOU CAN GO:- N S
+
+You are freezing.
+
+I await your command.
+
+> n
+You are lost in a freezing blizzard, blasted by snow and wind.
+YOU CAN GO:- N S E W
+
+You are freezing.
+
+I await your command.
+
+> load
+You are trudging through deep snow as you follow a narrow track that winds down a long pass leading ever southward. The cliffs are not as steep at this point.
+YOU CAN GO:- N S
+
+You are freezing.
+
+I'm ready for your instructions.
+
+> look
+You are trudging through deep snow as you follow a narrow track that winds down a long pass leading ever southward. The cliffs are not as steep at this point.
+YOU CAN GO:- N S
+
+You are freezing.
+
+I await your command.
+
+> score
+You have scored 0 %
+
+You are freezing.
+
+Give me your command.
+
+> quit
+Do you really want to quit now Cedric? [yn] y
+You have scored 0 %
+
+You have taken 13 turns.
+
+END OF GAME
+
+Do you want to try again Cedric?
+
+> n
+Bye. Have a nice day.

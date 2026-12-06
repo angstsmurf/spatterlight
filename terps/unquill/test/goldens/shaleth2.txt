@@ -1,0 +1,162 @@
+.tzx tape image loaded.
+[This is part 1 of the 2 on the tape. "#part" and a number starts another.]
+
+      THE CURSE OF SHALETH
+     by M.J.Gearing  © 1985
+
+Some words from vocabulary. EXAMINE LOOK TAKE GET DROP WEAR REMOVE KILL ATTACK MOVE SEARCH OPEN CLOSE SHUT BREAK WAIT WATER DIG PULL ENTER LEAVE JUMP SWIM FOLLOW READ DRINK UNLOCK FILL NO YES WAKE THROW LAND CLIMB LISTEN At any time type:- "I" for inventory of objects "R" to redescribe location. "DAY" for current day/time. "HELP" for a clue, maybe. "SCORE" for current score. "GRAPH" to re-draw graphics. "QUIT" to start again. "SAVE-LOAD" to save/load game. "SPELL" to see spells left. "WORDS" to see this page.
+
+Press any key 
+
+
+EVIL TAINTS THE AIR as you stand alone in the lair of Shaleth, Master Sorcerer and mightiest of the Dark Lords. To the north an iron door stands open, the dark passage beyond offering little in the way of escape. The bleak stone walls, unadorned but for years of dust, surround and seem to imprison you.
+
+You see:
+      The body of Shaleth
+      a Crystal Globe
+
+Now what?
+
+> [pic 1fe4e9ddc4f22f3e]
+
+Eh!
+
+Now what?
+
+> 
+Eh!
+
+Now what?
+
+> look
+You can't do that!
+
+What now?
+
+> i
+You wear the form of
+
+Maleth, and you have:
+
+The Collar(worn)
+
+What now?
+
+> n
+OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
+Crude tallow lamps cast a weird flickering light,makeing the shadows dance menacingly. Feeble light enters from small, barred windows at the far end.
+
+You see:
+     a rusty saw
+
+What now?
+
+> [pic 8b651ffeefbe06d6]
+e
+THE PASSAGE ENDS AT A SMALL and barred window. To the west the open door of Shaleths room seems to beckon you. Through the bars you can just see the mighty oaks of the forest rising through the mist.
+
+What now?
+
+> [pic f8b02b1efe52a570]
+s
+Not that way!
+
+What now?
+
+> w
+OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
+Crude tallow lamps cast a weird flickering light,makeing the shadows dance menacingly. Feeble light enters from small, barred windows at the far end.
+
+You see:
+     a rusty saw
+
+Now what?
+
+> [pic 8b651ffeefbe06d6]
+u
+Not that way!
+
+Now what?
+
+> d
+Not that way!
+
+Now what?
+
+> get all
+You can't do that!
+
+What now?
+
+> i
+You wear the form of
+
+Maleth, and you have:
+
+The Collar(worn)
+
+Now what?
+
+> #undo
+
+Move undone.
+OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
+Crude tallow lamps cast a weird flickering light,makeing the shadows dance menacingly. Feeble light enters from small, barred windows at the far end.
+
+You see:
+     a rusty saw
+
+Now what?
+
+> [pic 8b651ffeefbe06d6]
+save
+OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
+Crude tallow lamps cast a weird flickering light,makeing the shadows dance menacingly. Feeble light enters from small, barred windows at the far end.
+
+You see:
+     a rusty saw
+
+What now?
+
+> [pic 8b651ffeefbe06d6]
+n
+Not that way!
+
+Now what?
+
+> load
+OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
+Crude tallow lamps cast a weird flickering light,makeing the shadows dance menacingly. Feeble light enters from small, barred windows at the far end.
+
+You see:
+     a rusty saw
+
+What now?
+
+> [pic 8b651ffeefbe06d6]
+look
+You can't do that!
+
+What now?
+
+> score
+You have 0 points.
+
+What now?
+
+> quit
+Are you sure? y/n [yn] y
+
+And so it ends, this time!
+
+You have 0 points.
+
+
+[The tape holds part 2 of 2 next. Load it?] > n
+      YOUR QUEST IS OVER
+
+   Do you wish to re-start?
+
+             y/n
+
+> 

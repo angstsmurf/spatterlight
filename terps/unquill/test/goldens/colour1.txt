@@ -1,0 +1,121 @@
+.z80 snapshot loaded.
+[pic 00d309661ebb1a3d]
+
+THE COLOUR OF MAGIC
+
+
+Movement across the Disc is perhaps noteworthy at this point. Unlike the usual fantasy environment, The Discworld does not have a north, south, east or west. Instead, and more suitably, there are two main directions: Hubward & Rimward. However, as the Disc itself revolves at the rate of once every 800 days, there are two lesser directions: Turnwise & Widdershins.
+
+Rincewind sat at a little table in a dark corner of the Broken Drum.
+A fat and noisome candle spluttered above him, casting a dim glow across the alcove.
+
+Moodily, he sat, nursing a mug of very small beer. It had cost him the last of his money and he was becoming more certain by the moment that it wasn't really worth it.
+
+> look
+Rincewind sat at a little table in a dark corner of the Broken Drum.
+A fat and noisome candle spluttered above him, casting a dim glow across the alcove.
+
+Rincewind also noticed
+    a mug of very small beer
+
+Blind Hugh came down the steps from the courtyard outside. Looking very deliberately ahead of him, he walked across to the bar where the landlord Broadman greeted him, then gaped at the stairs. A small, strangely dressed man with what seemed to be four eyes came down them. He was followed by a large wooden chest, propelled by hundreds of tiny.... feet? It seemed to be some sort of luggage. It lurched confidently down the steps and followed the little man over to the bar and Hugh. The customers at their rough wooden tables, as one man, peered suspiciously into their drinks.
+
+All except Rincewind. He was staring at the chest. He knew sapient pearwood when he saw it and he was seeing it now. An archmage, by dint of great effort over many years, might obtain a small staff of the wood. But an entire chest? Even if the chest were filled with star opals, Rincewind calculated, the contents wouldn't value one tenth of the container. "His name's Twoflower." Hugh told Broadman confidentially, "A book tells him what to say. He's a bit funny, but he's got gold." Twoflower looked up from his little book and beamed. 
+
+Seeing the confusion on the landlord's face, the little man read aloud, "I wish for an accomodation, a room, the lodging house, full board, are your rooms clean." He looked up from the book again and smiled. Broadman gave Hugh a puzzled look. There was obviously a communications problem....
+
+> i
+Rincewind had 0 gold Rhinu.
+
+In addition to this, he carried
+
+some faded red robes (worn)
+
+a rather pathetic sword
+
+> n
+No? Oh, and I was so looking forward to it!
+
+> e
+Even the multi-lingual Rincewind didn't understand that!
+
+> s
+Even the multi-lingual Rincewind didn't understand that!
+
+> w
+However, Rincewind couldn't go in that direction.
+
+> u
+However, Rincewind couldn't go in that direction.
+
+> d
+However, Rincewind couldn't go in that direction.
+
+> get all
+This was not possible.
+
+> i
+Rincewind had 0 gold Rhinu.
+
+In addition to this, he carried
+
+some faded red robes (worn)
+
+a rather pathetic sword
+
+> #undo
+
+Move undone.
+Rincewind sat at a little table in a dark corner of the Broken Drum.
+A fat and noisome candle spluttered above him, casting a dim glow across the alcove.
+
+Rincewind also noticed
+    a mug of very small beer
+
+
+
+> save
+Rincewind sat at a little table in a dark corner of the Broken Drum.
+A fat and noisome candle spluttered above him, casting a dim glow across the alcove.
+
+Rincewind also noticed
+    a mug of very small beer
+
+
+
+> n
+No? Oh, and I was so looking forward to it!
+
+> load
+Rincewind sat at a little table in a dark corner of the Broken Drum.
+A fat and noisome candle spluttered above him, casting a dim glow across the alcove.
+
+Rincewind also noticed
+    a mug of very small beer
+
+
+
+> look
+Rincewind sat at a little table in a dark corner of the Broken Drum.
+A fat and noisome candle spluttered above him, casting a dim glow across the alcove.
+
+Rincewind also noticed
+    a mug of very small beer
+
+
+
+> score
+You have entered 12 commands.
+
+At this time, you are rated
+
+awesomely terrible!
+
+> quit
+Are you sure you want to quit now?
+
+[yn] y
+Thus, another epitomous escapade in the drama of the Discworld was ended. Another attempt could not conceivably be made. Could it?
+
+> n
+Thought not!

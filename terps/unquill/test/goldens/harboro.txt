@@ -1,0 +1,196 @@
+
+****************************************
+**                                    **
+**            WELCOME TO              **
+**                                    **
+**           H A R B O R O            **
+**                                    **
+****************************************
+
+           A TEXT ADVENTURE
+      Written for the Commodore 64
+          USING THE QUILL tm
+                  by
+            Dorothy Millard
+           Croydon Australia
+
+To start game
+
+Press any key to continue
+
+Press any key to continue
+
+          *******************
+          *  H A R B O R O  *
+          *******************
+
+You are Special Inspector Francis and have been sent  to Harboro,  a  small Market Town in England.
+
+A murder has been committed  and  the suspect arrested.   However, they are unable to convict him because of lack of evidence   -   "we need the murder weapon" you are told.
+
+You find yourself in the interview room of the local Police Station discussing the murder.  You are given a letter to enable you to get some money which you will need on your quest.
+
+Press any key to continue
+
+Some words which may help you in your adventure:
+
+         R     -  Redescribe
+         Q     -  Quit
+         SAVE  -  Save Game
+         LOAD  -  Load Game
+         I     -  Inventory
+
+North, South, East & West can all be abbreviated to their first letter.
+North West etc. should be entered as NW, SW, SE and SW.
+
+Other words which may be useful are, Look, Examine, Get, Drop, Move, Score, On, Off.  There are many other words in the adventure which you can try.
+
+Enjoy!
+
+Press any key to continue
+
+You are in the Police Station Interview Room. To the North are the cells, to the East an office and the front counter is South.
+
+You can go: NORTH, EAST AND SOUTH
+
+======================================== 
+
+Tell me what to do?
+
+> i
+I have with me:-
+
+A LETTER
+
+======================================== 
+
+Tell me what to do?
+
+> n
+You are in the Cells. To the South is the Interview Room.
+
+You can go: SOUTH
+
+======================================== 
+
+Tell me what to do?
+
+> e
+I can't go in that direction.
+
+======================================== 
+
+Give me your command.
+
+> s
+You are in the Police Station Interview Room. To the North are the cells, to the East an office and the front counter is South.
+
+You can go: NORTH, EAST AND SOUTH
+
+======================================== 
+
+I'm ready for your instructions.
+
+> w
+I can't go in that direction.
+
+======================================== 
+
+Give me your command.
+
+> u
+I can't go in that direction.
+
+======================================== 
+
+I'm ready for your instructions.
+
+> d
+I can't go in that direction.
+
+======================================== 
+
+Give me your command.
+
+> get all
+I can't.
+
+======================================== 
+
+Tell me what to do?
+
+> i
+I have with me:-
+
+A LETTER
+
+======================================== 
+
+I await your command.
+
+> #undo
+
+Move undone.
+You are in the Police Station Interview Room. To the North are the cells, to the East an office and the front counter is South.
+
+You can go: NORTH, EAST AND SOUTH
+
+======================================== 
+
+Tell me what to do?
+
+> save
+You are in the Police Station Interview Room. To the North are the cells, to the East an office and the front counter is South.
+
+You can go: NORTH, EAST AND SOUTH
+
+======================================== 
+
+Give me your command.
+
+> n
+You are in the Cells. To the South is the Interview Room.
+
+You can go: SOUTH
+
+======================================== 
+
+I await your command.
+
+> load
+You are in the Police Station Interview Room. To the North are the cells, to the East an office and the front counter is South.
+
+You can go: NORTH, EAST AND SOUTH
+
+======================================== 
+
+I await your command.
+
+> look
+I see nothing special.
+
+======================================== 
+
+I'm ready for your instructions.
+
+> score
+You have scored 0 %
+
+You have taken 11 turns.
+
+======================================== 
+
+I await your command.
+
+> quit
+Do you really want to quit now? [yn] y
+You have scored 0 %
+
+You have taken 12 turns.
+
+END OF GAME
+
+Do you want to try again?
+
+> n
+OK. then Goodbye.

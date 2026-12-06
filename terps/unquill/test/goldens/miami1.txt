@@ -1,0 +1,93 @@
+.tzx tape image loaded.
+[This is part 1 of the 2 on the tape. "#part" and a number starts another.]
+[pic 4b27718f0eab3685]
+
+       [img 8eec64e119ad2421 8x14]MURDER OFF MIAMI[img 8eec64e119ad2421 8x14]
+
+ Programmed by Jason Somerville
+       and Fergus McNeill
+
+ Copyright © 1986 @#[img 49dcdd2f2bc44edb 8x14] Group PLC
+
+Kettering sat at his desk by the window. Outside the city life of Miami rushed by.
+
+> 
+What?
+
+> look
+Kettering sat at his desk by the window. Outside the city life of Miami rushed by.
+
+> i
+Kettering had
+
+a packet of cigarettes
+
+a lighter
+
+a police ID card
+
+> n
+Kettering couldn't go in that direction.
+
+> e
+Kettering couldn't go in that direction.
+
+The door opened and an officer came in. He handed Kettering a radiogram and a memo, then left. 
+
+> s
+Kettering couldn't go in that direction.
+
+> w
+Kettering couldn't go in that direction.
+
+> u
+Kettering couldn't go in that direction.
+
+> d
+Kettering couldn't go in that direction.
+
+> get all
+This was not possible.
+
+> i
+Kettering had
+
+a packet of cigarettes
+
+a lighter
+
+a police ID card
+
+a memo
+
+a radiogram
+
+> #undo
+
+Move undone.
+Kettering sat at his desk by the window. Outside the city life of Miami rushed by.
+
+> save
+Kettering sat at his desk by the window. Outside the city life of Miami rushed by.
+
+> n
+Kettering couldn't go in that direction.
+
+> load
+Kettering sat at his desk by the window. Outside the city life of Miami rushed by.
+
+> look
+Kettering sat at his desk by the window. Outside the city life of Miami rushed by.
+
+> score
+You have solved 0 % of this case.
+
+You have taken 13 turns.
+
+> quit
+Really quit? [yn] y
+
+[The tape holds part 2 of 2 next. Load it?] > n
+So, for Kettering, the investigation was over. Was another attempt required?
+
+> 

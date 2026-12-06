@@ -28,9 +28,9 @@
 # and mame/mame_pictures.sh makes the same files on MAME.
 #
 # A run with every golden in place needs only unquill_cli. It keeps our screens in
-# out/pictures/NAME/. When a picture differs and MAME is found (see
+# build/out/pictures/NAME/. When a picture differs and MAME is found (see
 # mame/mame_pictures.sh), it also draws the game's screens into
-# out/pictures/NAME/mame/ and writes out/pictures/NAME/NNN.png for each
+# build/out/pictures/NAME/mame/ and writes build/out/pictures/NAME/NNN.png for each
 # picture that differs: ours, MAME's, and the difference (red: only in ours;
 # green: only in MAME's; grey: the attribute differs).
 #
@@ -113,7 +113,7 @@ if [ "$collect" = 1 ]; then
 	exit 0
 fi
 
-[ -x ./unquill_cli ] || make -s unquill_cli || exit 2
+[ -x ./build/unquill_cli ] || make -s unquill_cli || exit 2
 
 # Is MAME there? (mame_pictures.sh looks for it the same way.)
 mame=${MAME:-$(command -v mame || echo "$HOME/mame/mame")}
@@ -137,7 +137,7 @@ check_game() {
 		echo "SKIP $name ($file not found)"
 		return
 	fi
-	dir=out/pictures/$name
+	dir=build/out/pictures/$name
 	rm -rf "$dir" && mkdir -p "$dir"
 	if [ "$update" = 1 ] || [ ! -f "pictures/$name.txt" ]; then
 		if [ "$havemame" = 0 ]; then
@@ -157,7 +157,7 @@ check_game() {
 		fi
 		cp "$work/golden" "pictures/$name.txt"
 	fi
-	(cd "$work" && UNQUILL_CLI_PICTURES="$here/$dir" "$here/unquill_cli" \
+	(cd "$work" && UNQUILL_CLI_PICTURES="$here/$dir" "$here/build/unquill_cli" \
 		"$found" < /dev/null > /dev/null 2>&1)
 	hashes "$dir" > "$work/got"
 	if cmp -s "$work/got" "pictures/$name.txt"; then
@@ -182,7 +182,7 @@ if [ -n "$one" ]; then
 	exit 0
 fi
 
-mkdir -p out/pictures pictures
+mkdir -p build/out/pictures pictures
 n=10000
 : > "$work/rows"
 while IFS=$tab read -r name file filesum; do

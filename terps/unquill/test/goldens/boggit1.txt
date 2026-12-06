@@ -1,0 +1,113 @@
+
+           THE BOGGIT
+
+ Copyright © 1986 CRL Group PLC
+
+       Written by [img 00d1f8051dee1d8c 8x14][img 971d09a8d4590062 8x14][img 49d858f04ab0c77b 8x14][img 6c3c8b53b2ab964a 8x14][img aa997d0c67d0885b 8x14][img 26b97d5310cd4445 8x14]
+
+            Authors:
+
+       [img db5cd5fed2d6e875 8x34]udith Child
+         [img 7edf756a4b050f87 8x34]ergus McNeill
+
+
+If you wish to restore saved game data, type LOAD as a command. Then play the cassette you saved the position on.
+
+Bimbo stood in his comfortable tunnel like hall. To the east was the round green door and a small window was set high into the wall.
+To the south, was the round green toilet.
+
+Bimbo also noticed-
+    a large, wooden chest
+
+[pic 779974e9a41da402]
+
+
+> look
+Bimbo stood in his comfortable tunnel like hall. To the east was the round green door and a small window was set high into the wall.
+To the south, was the round green toilet.
+
+Bimbo also noticed-
+    a large, wooden chest
+
+
+
+> [pic 779974e9a41da402]
+i
+Craftily concealled about Bimbo's personage were-
+
+no magic rings
+
+> n
+But! Bimbo could not travel in yonder way!
+
+Suddenly, there was a resounding crash, and Grandalf tarzaned in through the window, collapsing elegantly on the floor beside Bimbo. He hastily fumbled about in his robes for something, then placed a box of chocolates and a card carefully on the carpet before scrambling out through the now broken window.
+
+[beep 80 50]
+[beep 100 100]
+[beep 96 10]
+[beep 94 10]
+[beep 96 50]
+[beep 90 100]
+> s
+Bimbo was in the round green toilet. Furnished with a basin, the obligatory bowl and a rather decrepit medicine cabinet, the room was floored with cream tiles.
+
+> w
+But! Bimbo could not travel in yonder way!
+
+> u
+But! Bimbo could not travel in yonder way!
+
+> d
+But! Bimbo could not travel in yonder way!
+
+> get all
+It would take about 4k to put a proper ALL command into a Quill adventure!
+
+> i
+Craftily concealled about Bimbo's personage were-
+
+no magic rings
+
+> #undo
+
+Move undone.
+Bimbo was in the round green toilet. Furnished with a basin, the obligatory bowl and a rather decrepit medicine cabinet, the room was floored with cream tiles.
+
+> save
+Bimbo was in the round green toilet. Furnished with a basin, the obligatory bowl and a rather decrepit medicine cabinet, the room was floored with cream tiles.
+
+> n
+Bimbo stood in his comfortable tunnel like hall. To the east was the round green door and a small window was set high into the wall.
+To the south, was the round green toilet.
+
+Bimbo also noticed-
+    a box of expensive chocolates
+    a small card
+    a large, wooden chest
+
+
+
+> [pic 779974e9a41da402]
+load
+Bimbo was in the round green toilet. Furnished with a basin, the obligatory bowl and a rather decrepit medicine cabinet, the room was floored with cream tiles.
+
+> look
+Bimbo was in the round green toilet. Furnished with a basin, the obligatory bowl and a rather decrepit medicine cabinet, the room was floored with cream tiles.
+
+> score
+For your attempts you are worth 0 lenslok devices.
+
+You have entered 11 profound utterances.
+
+> quit
+Certain, are we?
+
+[yn] y
+For your attempts you are worth 0 lenslok devices.
+
+You have entered 12 profound utterances.
+
+And so, amid assorted whoops, cheers, rasps, gongs and whistles, the sun set on another improbable chapter in Muddle Earth's sordid history.... Are you going to try again or can we go home now?
+
+> n
+All right. Be like that!

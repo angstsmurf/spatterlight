@@ -1,0 +1,115 @@
+.z80 snapshot loaded.
+[pic e0252c9d641f9348]
+
+[img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14]
+[img 8e646bd99a1f712a 8x14]                              [img 8e646bd99a1f712a 8x14]
+[img 8e646bd99a1f712a 8x14]   VÄLKOMMEN TILL HERRGÅRDEN  [img 8e646bd99a1f712a 8x14]
+[img 8e646bd99a1f712a 8x14]                              [img 8e646bd99a1f712a 8x14]
+[img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14][img 8e646bd99a1f712a 8x14]
+
+ Här kan vad som helst hända
+
+Herrgården är skriven av
+       Clas  Kristiansson
+              hos
+       X-CELLENT SOFTWARE
+              för
+           JOYSTICK
+
+Tryck valfri tangent 
+
+Jag står på en mjuk gräsmatta.
+
+Vilka är dina order? 
+
+> 
+Ursäkta jag förstår inte. 
+
+Försök med andra ord. 
+
+Ge mig en order. 
+
+> titta
+Jag står på en mjuk gräsmatta.
+
+Ge mig en order. 
+
+> i
+Jag bär på:- 
+
+En snörstump.
+
+Ge mig en order. 
+
+> n
+Jag står bredvid en brunn.
+
+Jag väntar på order. 
+
+> s
+Jag står på en mjuk gräsmatta.
+
+Ge mig en order. 
+
+> o
+Jag befinner mig på en altan.
+
+Jag ser också:-. 
+    En stängd dörr.
+
+
+
+Jag väntar på order. 
+
+> v
+Jag står på en mjuk gräsmatta.
+
+Jag väntar på order. 
+
+> ta allt
+Nej du, det kan jag inte plocka på mig.
+
+Jag är redo för instruktion. 
+
+> i
+Jag bär på:- 
+
+En snörstump.
+
+Vilka är dina order? 
+
+> #undo
+
+Move undone.
+Jag står på en mjuk gräsmatta.
+
+Jag väntar på order. 
+
+> spara
+Jag står på en mjuk gräsmatta.
+
+Jag är redo för instruktion. 
+
+> n
+Jag står bredvid en brunn.
+
+Jag väntar på order. 
+
+> ladda
+Jag står på en mjuk gräsmatta.
+
+Vilka är dina order? 
+
+> titta
+Jag står på en mjuk gräsmatta.
+
+Ge mig en order. 
+
+> sluta
+SPELET SLUT
+
+Ett försök till? 
+
+> j
+> n
+Hej då. Ha det bra. 

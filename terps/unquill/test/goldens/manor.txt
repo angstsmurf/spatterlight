@@ -1,0 +1,219 @@
+.z80 snapshot loaded.
+[pic 6e3f975f1209df82]
+
+QA1:MANOR OF MADNESS
+© 1984 CELTIC SOFTWARE
+WRITTEN BY C.MCCARTHY
+FOR TRACEY
+MADE PUBLIC DOMAIN 1996
+
+I AM IN A GREEN BEDROOM. THE SOUND OF RUNNING WATER COMES FROM THE EAST.
+
+EXITS:EAST,NORTH 
+
+You can also see:-
+    A LARGE GREEN BED
+    GREEN CURTAINS ON ONE WALL
+    A DOOR TO THE SOUTH
+
+
+
+What are your instructions?
+
+> 
+Sorry I don't understand that.
+
+Try some different words.
+
+What are your instructions?
+
+> look
+I CAN SEE NOTHING OF INTEREST 
+
+What are your instructions?
+
+> i
+You are carrying:-
+
+Nothing at all.
+
+Give me your command.
+
+> e
+I AM IN A GREEN BATHROOM.THE BATH IS FILLED WITH WARM WATER WHICH OVERFLOWS ONTO A VERY WET FLOOR.IN THE CEILING,OUT OF MY REACH,IS A LARGE HOLE LEADING TO ANOTHER ROOM
+
+EXITS:WEST 
+
+You can also see:-
+    A SHAVING MIRROR
+    A BATH MAT
+    A WET FLOOR
+
+
+
+Give me your command.
+
+> examine mirror
+I CAN SEE NOTHING OF INTEREST 
+
+Give me your command.
+
+> get mirror
+OK.
+
+I await your command.
+
+> i
+You are carrying:-
+
+A SHAVING MIRROR
+
+Give me your command.
+
+> w
+QA1:MANOR OF MADNESS
+© 1984 CELTIC SOFTWARE
+WRITTEN BY C.MCCARTHY
+FOR TRACEY
+MADE PUBLIC DOMAIN 1996
+
+I AM IN A GREEN BEDROOM. THE SOUND OF RUNNING WATER COMES FROM THE EAST.
+
+EXITS:EAST,NORTH 
+
+You can also see:-
+    A LARGE GREEN BED
+    GREEN CURTAINS ON ONE WALL
+    A DOOR TO THE SOUTH
+
+
+
+I await your command.
+
+> n
+I AM IN THE STORE ROOM.THE AIR HERE IS FILLED WITH THE SMELL OF WET SAWDUST
+
+EXITS:SOUTH 
+
+You can also see:-
+    A PILE OF WOOD
+    SOME NAILS
+    A SMALL HAMMER
+
+
+
+I await your command.
+
+> get hammer
+OK.
+
+I'm ready for your instructions. 
+
+> get nails
+OK.
+
+I await your command.
+
+> i
+You are carrying:-
+
+A SHAVING MIRROR
+
+SOME NAILS
+
+A SMALL HAMMER
+
+Give me your command.
+
+> #undo
+
+Move undone.
+I AM IN THE STORE ROOM.THE AIR HERE IS FILLED WITH THE SMELL OF WET SAWDUST
+
+EXITS:SOUTH 
+
+You can also see:-
+    A PILE OF WOOD
+
+
+
+I'm ready for your instructions. 
+
+> i
+You are carrying:-
+
+A SHAVING MIRROR
+
+SOME NAILS
+
+A SMALL HAMMER
+
+I'm ready for your instructions. 
+
+> save
+I AM IN THE STORE ROOM.THE AIR HERE IS FILLED WITH THE SMELL OF WET SAWDUST
+
+EXITS:SOUTH 
+
+You can also see:-
+    A PILE OF WOOD
+
+
+
+What are your instructions?
+
+> s
+QA1:MANOR OF MADNESS
+© 1984 CELTIC SOFTWARE
+WRITTEN BY C.MCCARTHY
+FOR TRACEY
+MADE PUBLIC DOMAIN 1996
+
+I AM IN A GREEN BEDROOM. THE SOUND OF RUNNING WATER COMES FROM THE EAST.
+
+EXITS:EAST,NORTH 
+
+You can also see:-
+    A LARGE GREEN BED
+    GREEN CURTAINS ON ONE WALL
+    A DOOR TO THE SOUTH
+
+
+
+I'm ready for your instructions. 
+
+> load
+You can't do that.
+
+I await your command.
+
+> look
+I CAN SEE NOTHING OF INTEREST 
+
+Give me your command.
+
+> drop all
+You can't do that.
+
+I'm ready for your instructions. 
+
+> look
+I CAN SEE NOTHING OF INTEREST 
+
+I'm ready for your instructions. 
+
+> score
+Sorry I don't understand that.
+
+Try some different words.
+
+I await your command.
+
+> quit
+Do you really want to quit now? [yn] y
+END OF GAME
+
+Do you want to try again?
+
+> n
+Bye. Have a nice day.

@@ -1,0 +1,165 @@
+.tzx tape image loaded.
+
+I N S T R U C T I O N S.
+
+DURING YOUR JOURNEY INTO TIME AND HISTORY YOU CAN EXAMine THINGS TO FIND OUT MORE ABOUT THEM, GET AND DROP OBJECTS, WEAR AND REMOVE SOME KINDS OF OBJECT, AND ALSO CAST A SPELL IF YOU HAVE MAGIC POWERS.
+
+IN YOUR JOURNEY YOU WILL NEED TO FIND A STONE OF DARKNESS AND A STONE OF LIGHT . YOU HAVE THREE FRAGMENTS OF A MAGICAL MEDALLION TO START YOUR JOURNEY AND MUST FIND THE OTHER SEVEN HIDDEN IN THE MYSTERIOUS LAND OF MOYLAN. HELP WILL PROVIDE YOU WITH CLUES.
+
+Press any key to continue
+
+I N S T R U C T I O N S.
+
+WHEN YOU'VE GATHERED THE TEN FRAGMENTS AND STONE OF LIGHT YOU CAN GAIN ENTRY TO THE WIZARD'S TOWER, AND FREE THE LAND OF MOYLAN FROM THE WIZARD'S SPELL AND SO RETURN TO YOUR OWN TIME.
+
+Press any key to continue
+
+THE LEGEND is set long ago in the time of Wizards and Magicians. An unwise Lord had ignored the demands of his followers who wanted greater power over the land they lived in. A war broke out between them, and the people sought the help of an unscrupulous Magician who saw his opportunity for power.
+When the people found that the Magician was as avaricious as the Lord they served, they tried to dismiss him. The Magician retaliated by casting a Spell over the land. He found the most perfectly rounded stone and imprisoned all light and darkness within it...
+
+Press any key to continue
+
+...the Magician then split the stone in two unequal parts.
+In the greater part he put the Darkness so that the Darkness would rule over the Light. In the lesser part he imprisoned the Light and hid it in a far area of the land.
+Now the Darkness could rule forever and Time could never change or alter the land.
+No one knew where the two parts of stone were hidden. Finding each part and joining them would break the Spell.
+
+Your journey now begins ...
+
+Press any key to continue
+
+You reassure yourself, as you walk along the increasingly wild cliff top path, that this shortcut back to your holiday hotel must get you there soon.
+
+It seems to be hours since a friendly local suggested you took this supposed quick route back from the beach.
+
+A hot summer breeze rustles the tufts of grass surrounding the sunken hollow you have wandered into. There seems to be no exit from the hollow other than the one you entered by.
+
+What do you want to do now ?
+
+> i
+You have nothing at all. 
+
+What do you want to do now ?
+
+> n
+This doesn't seem to be the path you used when you first entered the hollow. You shiver in the sudden coolness.
+
+Crumbling steps lead up a hill to the north.
+Branches heavy with hawthorn flowers fall over the edge of the steps, and large bees from the cool woodland to the south hum amongst the scented flowers.
+
+At your feet you see three FRAGMENTS of a gold medallion. You pick them up and join them, forming the name of MOYLAN. 
+
+What do you want to do now ?
+
+> e
+You're unable to go that way.
+
+What will you do now ?
+
+> s
+The trees pick up every movement in the strong breeze. The shadowy floor of the wood is covered by large fallen branches that make it difficult to follow the path as it travels southwards.
+
+Squirrels scuttle across an old well in the east of the wood and a small path goes west.
+
+What next ?
+
+> w
+You are standing at the top of a tall cliff. The breeze from the sea lifts clouds of fine sand into the air. 
+
+YOU CAN ALSO SEE ...
+
+
+    CLOTH of BLACK MAGIC
+
+What will you do now ?
+
+> u
+You're unable to go that way.
+
+What next ?
+
+> d
+You're unable to go that way.
+
+What will you do now ?
+
+> get all
+Doing that is of no use to you.
+
+What do you want to do now ?
+
+> i
+YOU HAVE 3 FRAGMENTS 
+
+You also have ...
+
+No useful objects.
+
+What do you want to do next ?
+
+> #undo
+
+Move undone.
+You are standing at the top of a tall cliff. The breeze from the sea lifts clouds of fine sand into the air. 
+
+YOU CAN ALSO SEE ...
+
+
+    CLOTH of BLACK MAGIC
+
+What do you want to do now ?
+
+> save
+You are standing at the top of a tall cliff. The breeze from the sea lifts clouds of fine sand into the air. 
+
+YOU CAN ALSO SEE ...
+
+
+    CLOTH of BLACK MAGIC
+
+What will you do now ?
+
+> n
+You're unable to go that way.
+
+What do you want to do next ?
+
+> load
+You are standing at the top of a tall cliff. The breeze from the sea lifts clouds of fine sand into the air. 
+
+YOU CAN ALSO SEE ...
+
+
+    CLOTH of BLACK MAGIC
+
+What do you want to do next ?
+
+> look
+There's nothing more to see. 
+
+What next ?
+
+> score
+YOU HAVE 3 FRAGMENTS 
+
+What do you want to do next ?
+
+> quit
+Are you sure you want to quit ? [yn] y
+
+
+
+YOU HAVE 3 FRAGMENTS 
+
+AFTER 12 TURNS. 
+
+THE HOLLOW was presented to you by THE QUILL. 
+
+            GAME ENDS
+[img c55f204bd88d29d8 269x8]
+  THE HOLLOW © Tom Davies 1985
+[img c55f204bd88d29d8 269x8]
+Another game ?
+
+> n
+GOODBYE

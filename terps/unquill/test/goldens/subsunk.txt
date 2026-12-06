@@ -1,0 +1,256 @@
+
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+[img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]SUBSUNK ADVENTURE[img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]
+[img 27cf55aebf2bcbb4 269x8]
+BY PETER TORRANCE & COLIN LIDDLE
+WRITTEN USING"THE QUILL"DATABASE
+────────────────────────────────
+H.M.Submarine "Sea Lion", sweeps majestically over the surface of the ocean. The crew have been at sea for too long and their only thought is of home. you are "ED LINES", the famous reporter for the "Seafarers Gazette".You have been assigned to study and write on the subject of life aboard a modern submarine. It's been interesting and exciting-but you're about to get a bit more excitement than you bargained for!!
+Something's wrong! An alarm bell rings!- Someone shouts out that the sub' is being attacked by an enemy power.......
+
+Press any key to continue
+
+[beep 220 20]
+Before the sub can submerge, the enemy are aboard and one by one the crew are captured.- You must find somewhere to hide!!
+You crawl under a bunk and miraculously you aren't spotted. You have been lying there for hours. You feel a bump. They must have sunk her! What now? - Let me see now. What have I learned about the procedures whilst I've been aboard? I think I've got to get to the TELEX ROOM and send the SUB-SUNK message!
+Now which way was it............
+
+Press any key to continue
+
+[beep 220 20]
+Guide me through the Adventure by typing in your commands. e.g. "N" or "NORTH" to move North.
+"E" or "EAST" to move East etc. "GO ENTRANCE":"CLIMB LADDER" "GET KNIFE":"EXAMINE LOCKER"etc. OBVIOUS EXITS are shown inside brackets-e.g.(N,S,E,W,U,D). "I" or"INVENTORY" will tell you what you are carrying.Always"EXAMINE" things. A command you will want to use often is:- "L" or "LOOK". Use this command when you have forgotten where you are & what you can see. In fact I know over 150 words!
+Above all have fun and try to imagine you are really there.
+BUT THEN YOU ARE!.......
+
+Press any key to continue
+
+[beep 220 20]
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+Tell me what to do.
+
+> look
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+Tell me what to do.
+
+> i
+I have with me:-
+
+Nothing at all.
+
+Tell me what to do.
+
+> n
+I'm standing ON A MATTRESS.
+
+Give me your command.
+
+> s
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+I'm ready for your instructions. 
+
+> e
+[img 73bcd5ca01fc543d 8x14][img 16ce1e962d04dc48 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14]I'm in the
+[img 73bcd5ca01fc543d 8x14][img 7e7aa47fdb8b4cc0 8x14][img 8f166d6fa2578a39 8x14][img 96f97b80682c7f4c 8x14] [img ff14c92aaf460999 8x14][img 8f166d6fa2578a39 8x14][img 96f97b80682c7f4c 8x14] [img ff14c92aaf460999 8x14][img 8f166d6fa2578a39 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img 2890e1fad4499771 8x14][img 26a764b333d0df0c 8x14][img 7dcff93d7c4e27ee 8x14][img 7f2ee678082f30f9 8x14][img 354cb396df3d16b3 8x14][img 26a764b333d0df0c 8x14][img 8a46415d608eb038 8x14]
+[img 73bcd5ca01fc543d 8x14][img 73bcd5ca01fc543d 8x14][img d7b50c6d290da971 8x14][img e434d7f3d0123647 8x14][img c3f8f6436523e7cb 8x14][img 3f7872c79e7c79f3 8x14][img 02f97507f57662dc 8x14][img ed3e0b758e855d48 8x14][img f024ddb34fec62ab 8x14][img c3f8f6436523e7cb 8x14][img c8a64ecd121c2713 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img 354cb396df3d16b3 8x14][img 26a764b333d0df0c 8x14][img 26a764b333d0df0c 8x14][img fa564222b17af270 8x14]
+[img 73bcd5ca01fc543d 8x14][img 73bcd5ca01fc543d 8x14][img a174dc66b9290502 8x14][img 06627d908ffedcb5 8x14][img 033f0fdd30add70f 8x14][img 3f7872c79e7c79f3 8x14][img c8a64ecd121c2713 8x14][img eeec265b9acddbb4 8x14][img ed3e0b758e855d48 8x14][img c612c4557b145f4f 8x14][img 6d836c5f3614cecd 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14]I can hear
+[img 73bcd5ca01fc543d 8x14][img e3f0ba6a8b6afd5c 8x14][img 8f166d6fa2578a39 8x14][img 632fe3e89387598d 8x14][img cc5915f654a43d9e 8x14][img edc8eea742363e70 8x14][img 8f166d6fa2578a39 8x14][img 632fe3e89387598d 8x14][img cc5915f654a43d9e 8x14][img edc8eea742363e70 8x14][img f71b96797519f548 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img debb04e33d4bbd47 8x14][img 2ce1dcc0b93cfc31 8x14][img 5bc6fe29cca3093b 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14]the steady
+[img 73bcd5ca01fc543d 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 577243e91619feae 8x14][img ac92ae5f1354d1c6 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 577243e91619feae 8x14][img ac92ae5f1354d1c6 8x14][img 3e812f05a8d081ea 8x14][img 577243e91619feae 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 1b01acbbb2c54f90 8x14][img 7790e05308af32c4 8x14][img ffb3d997b35b4edb 8x14][img 065568f64e6db204 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14]beeping of
+[img cb4c903e441569b0 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 3e812f05a8d081ea 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 1b01acbbb2c54f90 8x14][img 1b01acbbb2c54f90 8x14][img 7790e05308af32c4 8x14][img ffb3d997b35b4edb 8x14][img 065568f64e6db204 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14]the sonar
+[img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img 695d4677717070a9 8x14][img 95610f19aff52199 8x14][img ffb3d997b35b4edb 8x14][img 4666d88540da2d8f 8x14][img 14cc68660f965abe 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14]device.
+[img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img 8fdb1bd0a1574d6c 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 75db47520a47efd9 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img 8673e4f255f6da12 8x14][img b4055e3787c849d6 8x14][img ffb3d997b35b4edb 8x14][img 0c1f64d00584d7ad 8x14][img c4b6296fb3850548 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14](S,E,W,U)
+[img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ca33abf68905ea83 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14]
+I can also see:-
+SONAR DISPLAY
+
+[beep 210 5]
+[beep 230 2]
+[beep 210 5]
+[beep 230 2]
+[beep 210 5]
+[beep 230 2]
+
+
+Give me your command.
+
+> w
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+I'm ready for your instructions. 
+
+> examine mattress
+[beep 175 8]
+There's a label, it reads- "HAPPY LANDINGS BED Co"
+
+Give me your command.
+
+> get mattress
+I can't.
+
+Tell me what to do.
+
+> i
+I have with me:-
+
+Nothing at all.
+
+I await your command.
+
+> drop mattress
+I can't.
+
+Tell me what to do.
+
+> #undo
+
+Move undone.
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+Give me your command.
+
+> i
+I have with me:-
+
+Nothing at all.
+
+I await your command.
+
+> save
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+I await your command.
+
+> s
+[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img 6cfbffa217b7836e 8x14] I am in the
+[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 7115faad7b310c40 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 50a677f4ca5022a5 8x14] LOCKER ROOM.
+[img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 7115faad7b310c40 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6cfbffa217b7836e 8x14] There is a
+[img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 1972ff6c5efd4c99 8x14] strange potent
+[img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img f46f20a0a72565ca 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img dbfd7ac1b2fd70fa 8x14] smell drifting
+[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14] in the air.(N)
+[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img 09a96256ab800355 8x14]
+
+I can also see:-
+LARGE LOCKER
+TATTY OLD PACKING CASE
+
+
+
+I'm ready for your instructions. 
+
+> load
+I can't.
+
+I await your command.
+
+> look
+[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img 6cfbffa217b7836e 8x14] I am in the
+[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 7115faad7b310c40 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 50a677f4ca5022a5 8x14] LOCKER ROOM.
+[img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 7115faad7b310c40 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6cfbffa217b7836e 8x14] There is a
+[img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 1972ff6c5efd4c99 8x14] strange potent
+[img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img f46f20a0a72565ca 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img dbfd7ac1b2fd70fa 8x14] smell drifting
+[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14] in the air.(N)
+[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img 09a96256ab800355 8x14]
+
+I can also see:-
+LARGE LOCKER
+TATTY OLD PACKING CASE
+
+
+
+Give me your command.
+
+> score
+This is no arcade game!
+
+I'm ready for your instructions. 
+
+> #restart
+
+Restart from the beginning? [yn] y
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+[img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]SUBSUNK ADVENTURE[img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]
+[img 27cf55aebf2bcbb4 269x8]
+BY PETER TORRANCE & COLIN LIDDLE
+WRITTEN USING"THE QUILL"DATABASE
+────────────────────────────────
+H.M.Submarine "Sea Lion", sweeps majestically over the surface of the ocean. The crew have been at sea for too long and their only thought is of home. you are "ED LINES", the famous reporter for the "Seafarers Gazette".You have been assigned to study and write on the subject of life aboard a modern submarine. It's been interesting and exciting-but you're about to get a bit more excitement than you bargained for!!
+Something's wrong! An alarm bell rings!- Someone shouts out that the sub' is being attacked by an enemy power.......
+
+Press any key to continue
+
+[beep 220 20]
+Before the sub can submerge, the enemy are aboard and one by one the crew are captured.- You must find somewhere to hide!!
+You crawl under a bunk and miraculously you aren't spotted. You have been lying there for hours. You feel a bump. They must have sunk her! What now? - Let me see now. What have I learned about the procedures whilst I've been aboard? I think I've got to get to the TELEX ROOM and send the SUB-SUNK message!
+Now which way was it............
+
+Press any key to continue
+
+[beep 220 20]
+Guide me through the Adventure by typing in your commands. e.g. "N" or "NORTH" to move North.
+"E" or "EAST" to move East etc. "GO ENTRANCE":"CLIMB LADDER" "GET KNIFE":"EXAMINE LOCKER"etc. OBVIOUS EXITS are shown inside brackets-e.g.(N,S,E,W,U,D). "I" or"INVENTORY" will tell you what you are carrying.Always"EXAMINE" things. A command you will want to use often is:- "L" or "LOOK". Use this command when you have forgotten where you are & what you can see. In fact I know over 150 words!
+Above all have fun and try to imagine you are really there.
+BUT THEN YOU ARE!.......
+
+Press any key to continue
+
+[beep 220 20]
+[img 775cab60d105f906 269x67]
+I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
+I can also see:-
+A COMFY LOOKING MATTRESS
+
+
+
+Tell me what to do.
+
+> quit
+Do you really want to quit now? [yn] y
+You have taken 1 turn.
+
+END OF GAME
+
+Do you want to try again?
+
+> n
+Bye. Have a nice day.

@@ -1,0 +1,166 @@
+
+Welcome to "Bored Of The Rings"
+
+Designed by Fergus McNeill
+
+Copyright 1985 DELTA 4 Software
+
+Dedicated to : " you know who "
+
+Part 1
+
+[beep 120 10]
+[beep 126 10]
+[beep 134 30]
+[beep 126 10]
+[beep 136 10]
+[beep 126 10]
+[beep 118 30]
+[beep 112 10]
+[beep 120 10]
+[beep 126 10]
+[beep 112 30]
+[beep 126 10]
+[beep 120 10]
+[beep 144 10]
+[beep 120 40]
+Fordo stood in the party field under the great tent. Massive amounts of food lay heaped on the groaning tables. Hundreds of gatecrashing boggits floundered helplessly under the weight of their bloated stomachs.
+A hole in one side of the tent served as exit.
+
+What was Fordo to do ?
+
+> inventory
+At this time, Fordo was carrying 
+
+absolutely nothing.
+
+What was he to do ?
+
+> examine tables
+Fordo noticed nothing of any real interest.
+
+Bimbo stood up on his chair at the far end of the tent. The noise quietened down to a dull roar. "My fellow boggits", he began. There was a chorus of belching from the fellow boggits. "As much as I'd love to stay and annoy you, I can't. So, goodbye!" There was a large explosion (which killed several of the guests) and when the smoke cleared, Bimbo was gone! Fordo wandered outside.
+
+Fordo stood in the party field. A great tent had been erected and a hole in the thin fabric lead inside.
+The road skirted the west side of the field and beyond that stood Fag End at the end of Bogshot Row.
+
+What would Fordo do ?
+
+> out
+However, Fordo couldn't go in that direction.
+
+What was Fordo to do now ?
+
+> west
+Fordo was on the road beside the party field to the east and Fag End to the west.
+The road lead south through the quiet village of Boggiton.
+
+What would Fordo do ?
+
+> look
+Fordo was on the road beside the party field to the east and Fag End to the west.
+The road lead south through the quiet village of Boggiton.
+
+What was Fordo to do now ?
+
+> north
+However, Fordo couldn't go in that direction.
+
+What was Fordo to do now ?
+
+> south
+Fordo was at the road junction outside the "Lively Mush Inn". The East Road rolled over the hills to the east, a road led south and another north into Boggiton itself.
+
+What was he to do ?
+
+> south
+Fordo was travelling along the road, deep in the trees of the Green Hill Country.
+
+What was Fordo to do ?
+
+> [pic dbe91304fbbe7c75]
+get all
+Sadly, this was not possible.
+
+What was Fordo to do now ?
+
+> inventory
+At this time, Fordo was carrying 
+
+absolutely nothing.
+
+What was he to do ?
+
+> #undo
+
+Move undone.
+Fordo was travelling along the road, deep in the trees of the Green Hill Country.
+
+What was Fordo to do now ?
+
+> [pic dbe91304fbbe7c75]
+inventory
+At this time, Fordo was carrying 
+
+absolutely nothing.
+
+What was Fordo to do ?
+
+> save
+Fordo was travelling along the road, deep in the trees of the Green Hill Country.
+
+What would Fordo do ?
+
+> [pic dbe91304fbbe7c75]
+n
+However, Fordo couldn't go in that direction.
+
+What was Fordo to do now ?
+
+> w
+Fordo was at the road junction outside the "Lively Mush Inn". The East Road rolled over the hills to the east, a road led south and another north into Boggiton itself.
+
+What was he to do ?
+
+> load
+Fordo was travelling along the road, deep in the trees of the Green Hill Country.
+
+What was Fordo to do now ?
+
+> [pic dbe91304fbbe7c75]
+look
+Fordo was travelling along the road, deep in the trees of the Green Hill Country.
+
+What was Fordo to do now ?
+
+> [pic dbe91304fbbe7c75]
+#help
+
+Interpreter commands (type with the '#'):
+  #undo       undo the last move
+  #save       save your position to a file
+  #restore    restore a saved position
+  #restart    start the game again from the beginning
+  #quit       stop playing
+  #transcript start/stop recording a transcript (#script)
+  #help       show this list (#commands)
+What was he to do ?
+
+> score
+You have scored 0 points
+
+What was Fordo to do ?
+
+> drop all
+Sadly, this was not possible.
+
+What was he to do ?
+
+> quit
+Was this really the end ? [yn] y
+You have taken 15 turns.
+
+And so, the quest ended. Would another attempt be made ? (y/n)
+
+> n
+© 1985 DELTA 4 Software 

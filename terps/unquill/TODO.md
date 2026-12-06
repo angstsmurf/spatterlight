@@ -8,15 +8,16 @@ moves, so that each later step can be checked for unchanged output.
 ## 0. Safety net first
 
 - [x] **No tests or check target.** Done: `test/Makefile` builds
-      `test/unquill_cli` (the interpreter on `cli_glk.c`, with SPATTERLIGHT,
+      `test/build/unquill_cli` (the interpreter on `cli_glk.c`, with SPATTERLIGHT,
       so pictures, glyph images and beeps show up as hashes) and
       `make -C test check` runs `test/run_tests.sh`. `test/manifest.tsv`
       pins 15 games by sha256 (`.sna`, `.z80`, `.tzx`, `.t64`; early and
       later databases; Illustrator games; a Swedish game; fonts; beeps) and
-      holds the sha256 of each transcript. The games are looked for in
+      each transcript is compared with its golden, `test/goldens/NAME.txt`
+      (text since 2026-12-06; before, the manifest held only its sha256). The games are looked for in
       `$UNQUILL_GAMES` or in `test/games/`, which git ignores and
       `make -C test collect FROM=folder` fills; `make -C test update`
-      rewrites the transcript hashes.
+      rewrites the goldens.
       Two CPC games are pinned too: The Big Sleaze side A (`.cdt`,
       compressed text) and Lords of Magic (`.dsk`).
       Gaps: the part-2 games
@@ -425,11 +426,15 @@ initgame), each naming the sizes again.
 ## Walkthrough scripts from the remaining solutions (with agents) — done
 
 `test/walkthroughs.tsv` has 1542 rows (1522 win, 20 partial; `make -C test
-walk`), counting batches b01–b59, and the games with no
+walk`; since 2026-12-06 each transcript is also pinned by its sha256 in
+`test/walkthroughs.sums`, rewritten by `make -C test walk-update`), counting batches b01–b59, and the games with no
 published solution, worked out from their databases or RZX recordings. No
 game with a solution on disk is left without a script (checked 2026-12-05):
-all 78 games of `test/walkjobs/remaining.json`, the list the last batches
-were cut from, have a winning row. The partial rows were worked through on 2026-12-05/06 (61 to 24; The
+all 78 games of `remaining.json`, the list the last batches were cut from,
+have a winning row. That list, the batch files and the agents' briefs were
+in `test/walkjobs/`, removed on 2026-12-06 once the work was done; they are
+in git up to commit a93457c58 (`git show a93457c58:terps/unquill/test/walkjobs/BRIEF.md`).
+The paths below are as they were. The partial rows were worked through on 2026-12-05/06 (61 to 24; The
 Colour of Magic became one row per part). The 20 left cannot be won:
 - part-only files, covered by their first-part rows: `boggit_2`, `_3`, `_6`,
   `_7`, `_9`, `_12`, `_13`, `big_sleaze_4.2`/`.3`;
@@ -791,7 +796,8 @@ Stopped on 2026-12-03 at the weekly limit, finished since:
 ### Running a batch
 
 Kept as the recipe, should more solutions turn up; the boxes are steps, not
-work left.
+work left. `test/walkjobs/` has to be brought back from git first
+(see above).
 
 - [ ] Split `remaining.json` into batches of 10 games, for example as
       `test/walkjobs/b10.json`. Keep a game's files together. Ten games take
@@ -815,7 +821,7 @@ work left.
 
 - [ ] Run `WALK_MANIFEST=walkjobs/out/bNN.tsv ./run_walkthroughs.sh` and
       check that every row reports WIN or PART, none FAIL.
-- [ ] Open each new script and transcript (`out/walk/NAME.txt`):
+- [ ] Open each new script and transcript (`build/out/walk/NAME.txt`):
   - [ ] **Win.** The transcript has the real ending, not text the game also
         prints elsewhere.
   - [ ] **Same game.** The file in each row is the game named. In an earlier

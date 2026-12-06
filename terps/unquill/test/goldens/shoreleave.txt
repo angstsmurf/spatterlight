@@ -1,0 +1,89 @@
+.tzx tape image loaded.
+[pic 0091817a1d709af2]
+
+Welcome to 'Shore Leave', the most audacious adventure game this side of Heeley. Featuring not only no dark locations that would necessitate a torch, but also the long awaited adventure game debut of a sausage.
+The plot then: You are a bored crew member aboard the clapped out old cruiser, TSS Feynman.
+Having worked solidly for 18 months without a break, you decide to take your first shore leave on the nearby pleasure planet, Florana. The Captain, however, is a useless incompetent and is unable to steer the ship. You'll have to make your own way there.
+Good luck!
+
+© 2007 TSF's Workshop Plc
+
+Press any key to continue
+
+You are in your quarters. Above your bed is a large window offering you a great view of the outside world. Tatty posters are stuck higgledy-piggledy to the military grey walls and there is a small desk in the corner. Pants and socks are all over the floor. The exit is to the east.
+
+What are your instructions?
+
+> 
+Sorry I don't understand that.
+
+Try some different words.
+
+What are your instructions?
+
+> look
+You are in your quarters. Above your bed is a large window offering you a great view of the outside world. Tatty posters are stuck higgledy-piggledy to the military grey walls and there is a small desk in the corner. Pants and socks are all over the floor. The exit is to the east.
+
+What are your instructions?
+
+> inventory
+You are carrying:-
+
+Your ID card
+
+Give me your command.
+
+> examine me
+I see nothing special.
+
+I'm ready for your instructions. 
+
+> n
+You can't go in that direction.
+
+Give me your command.
+
+> s
+You can't go in that direction.
+
+I'm ready for your instructions. 
+
+> e
+You are in the corridor outside your quarters. The floor is littered with litter and the neon lighting flickers above your head. There is a cash machine on the wall and a lift to the north.
+
+Give me your command.
+
+> w
+You are in your quarters. Above your bed is a large window offering you a great view of the outside world. Tatty posters are stuck higgledy-piggledy to the military grey walls and there is a small desk in the corner. Pants and socks are all over the floor. The exit is to the east.
+
+What are your instructions?
+
+> e
+You are in the corridor outside your quarters. The floor is littered with litter and the neon lighting flickers above your head. There is a cash machine on the wall and a lift to the north.
+
+I await your command.
+
+> n
+You are in the lift. The air is filled with the sound of Reggie Wilson and the smell of old wee. This is definitely NOT a turbo elevator. A row of buttons is next to the door and an illuminated sign is above it.
+The exit is south.
+
+What are your instructions?
+
+> u
+You can't go in that direction.
+
+Give me your command.
+
+> d
+You can't go in that direction.
+
+I await your command.
+
+> score
+Sorry I don't understand that.
+
+Try some different words.
+
+I await your command.
+
+> 

@@ -1,0 +1,16 @@
+.z80 snapshot loaded.
+[pic bd362f749e0c0597]
+
+  WELCOME TO ROBIN OF SHERLOCK
+
+            PART TWO
+
+Load the data saved from the end of the last section you played.
+
+  WELCOME TO ROBIN OF SHERLOCK
+
+            PART TWO
+
+Load the data saved from the end of the last section you played.
+
+No saved position was loaded, and the game cannot go on without one.

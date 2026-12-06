@@ -1,0 +1,133 @@
+.tzx tape image loaded.
+[pic ebd9ab9537e1e339]
+
+
+
+You are standing outside the closed door of Tyndal Castle.
+The only path leads SOUTH.
+
+--------
+
+[beep 200 10]
+> [pic 146bfbbf38421108]
+
+Sorry, I don't understand
+
+[beep 200 10]
+> 
+Sorry, I don't understand
+
+[beep 200 10]
+> look
+
+You are standing outside the closed door of Tyndal Castle.
+The only path leads SOUTH.
+
+--------
+
+[beep 200 10]
+> [pic 146bfbbf38421108]
+i
+You have with you:-
+
+a Book
+
+[beep 200 10]
+> n
+You can't go that way
+
+[beep 200 10]
+> e
+You can't go that way
+
+[beep 200 10]
+> s
+You are amongst some tall trees in the castle grounds.
+Paths lead off to the NORTH, SOUTH, EAST & WEST.
+
+--------
+
+[beep 200 10]
+> w
+You are in a clearing amongst pine trees.
+Paths lead EAST & WEST.
+
+You see:-
+    a bell-tower
+
+--------
+
+[beep 200 10]
+> [pic 6e2f3bc7e51012cf]
+u
+You are inside an old bell tower. Thick cobwebs hang from the rafters.
+
+You see:-
+    steps leading Up
+    a Rope
+
+--------
+
+[beep 200 10]
+> [pic ce13618391ed9160]
+d
+You can't go that way
+
+[beep 200 10]
+> get all
+You can't!
+
+[beep 200 10]
+> i
+You have with you:-
+
+a Book
+
+[beep 200 10]
+> #undo
+
+Move undone.
+You are inside an old bell tower. Thick cobwebs hang from the rafters.
+
+You see:-
+    steps leading Up
+    a Rope
+
+--------
+
+[beep 200 10]
+> [pic ce13618391ed9160]
+save
+(T)ape or (M)emory? "C" will cancel.
+
+[beep 200 10]
+> n
+You can't go that way
+
+[beep 200 10]
+> load
+(T)ape or (M)emory? "C" will cancel.
+
+[beep 200 10]
+> look
+
+You are inside an old bell tower. Thick cobwebs hang from the rafters.
+
+You see:-
+    steps leading Up
+    a Rope
+
+--------
+
+[beep 200 10]
+> [pic ce13618391ed9160]
+score
+Sorry, I don't understand
+
+[beep 200 10]
+> quit
+Are you sure? [yn] y
+GAME OVER Play again?
+
+> n
+

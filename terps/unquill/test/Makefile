@@ -3,17 +3,23 @@
 # paths compiled in (SPATTERLIGHT), so that the goldens cover the pictures
 # and glyphs as hashes.
 #
-#   make            build unquill_cli
+#   make            build build/unquill_cli (the target is unquill_cli)
 #   make check      make warnings, build unquill_cli, then run_tests.sh and
 #                   run_pictures.sh
 #                   (games from $UNQUILL_GAMES, colon-separated, or
 #                   games/, which is not in git)
-#   make walk       build unquill_cli, then run_walkthroughs.sh
+#   make walk       build unquill_cli, then run_walkthroughs.sh: every game
+#                   must reach its end, with the transcript pinned in
+#                   walkthroughs.sums
+#   make walk-update
+#                   run_walkthroughs.sh --update: pin the transcripts as
+#                   they come out now (read build/out/walk.diff first)
 #   make test       check, then walk
 #   make collect FROM=folder
 #                   copy the pinned games found under folder into games/
 #                   (those of manifest.tsv and of pictures.tsv)
-#   make update     run_tests.sh --update: rewrite the goldens
+#   make update     run_tests.sh --update: rewrite the transcript goldens
+#                   (goldens/NAME.txt); read their git diff before committing
 #   make pictures   build unquill_cli, then run_pictures.sh: every location
 #                   picture of the games in pictures.tsv against goldens
 #                   drawn by the games' own code on MAME (in pictures/,
@@ -23,7 +29,8 @@
 #                   on MAME (see mame/mame_pictures.sh)
 #   make warnings   compile every source of the interpreter with -Wall
 #                   -Wextra -Werror, with and without SPATTERLIGHT, no linking
-#   make clean
+#   make clean      remove build/: the objects, the program and the last
+#                   runs' transcripts and pictures (build/out)
 #
 # check, walk and test compile and play JOBS at a time (by default one per
 # processor).
@@ -49,13 +56,20 @@ LIBSRC := $(wildcard $(TERPS)/decompressz80/*.c) \
 	$(TERPS)/c64diskimage/c64diskimage.c \
 	$(wildcard $(TERPS)/unp64/*.c) $(wildcard $(TERPS)/unp64/scanners/*.c)
 
-OBJDIR := obj
+# Everything made here goes under build/: the objects in build/obj, the
+# program, and (from the run_*.sh scripts) the transcripts and pictures of
+# the last runs in build/out.
+BUILD := build
+OBJDIR := $(BUILD)/obj
+BIN := $(BUILD)/unquill_cli
 OBJ := $(patsubst %.c,$(OBJDIR)/%.o,$(notdir $(SRC) $(LIBSRC) ../cli_glk.c))
 
 vpath %.c .. $(TERPS)/decompressz80 $(TERPS)/common_zxscreen $(TERPS)/common_utils \
 	$(TERPS)/c64diskimage $(TERPS)/unp64 $(TERPS)/unp64/scanners
 
-unquill_cli: $(OBJ)
+unquill_cli: $(BIN)
+
+$(BIN): $(OBJ)
 	$(CC) -o $@ $(OBJ)
 
 $(OBJDIR)/%.o: %.c | $(OBJDIR)
@@ -93,13 +107,17 @@ walk:
 	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
 	JOBS=$(JOBS) ./run_walkthroughs.sh
 
+walk-update:
+	@$(MAKE) --no-print-directory -j$(JOBS) unquill_cli
+	JOBS=$(JOBS) ./run_walkthroughs.sh --update
+
 test:
 	@$(MAKE) --no-print-directory check
 	@$(MAKE) --no-print-directory walk
 
 clean:
-	rm -rf $(OBJDIR) unquill_cli
+	rm -rf $(BUILD)
 
-.PHONY: check update warnings collect clean pictures pictures-update walk test
+.PHONY: unquill_cli check update warnings collect clean pictures pictures-update walk walk-update test
 
 -include $(OBJ:.o=.d)
