@@ -594,30 +594,22 @@ void cpc_set_ink(uchar pen, uchar colour)
 /* A cell's ink and paper as shown, reverse or inverse swapping them. */
 static void cell_colours(uchar attr, glui32 *ink, glui32 *paper)
 {
-    int b = attr >> 6 & 1;
-    glui32 t;
+    struct cell_look look = cell_look(attr);
 
     if (arch == ARCH_C64)
     {
-	*ink = C64Palette[attr & 0x0F];
-	*paper = C64Palette[c64_paper()];
+	*ink = C64Palette[look.ink];
+	*paper = C64Palette[look.paper];
     }
     else if (arch == ARCH_CPC)
     {
-	*ink = cpc_colour(cpc_inks[attr & 3]);
-	*paper = cpc_colour(cpc_inks[attr >> 3 & 3]);
-	return;
+	*ink = cpc_colour(cpc_inks[look.ink & 3]);
+	*paper = cpc_colour(cpc_inks[look.paper & 3]);
     }
     else
     {
-	*ink = ZXPalette[(attr & 7) + 8 * b];
-	*paper = ZXPalette[(attr >> 3 & 7) + 8 * b];
-    }
-    if (attr >> 7)
-    {
-	t = *ink;
-	*ink = *paper;
-	*paper = t;
+	*ink = ZXPalette[look.ink + 8 * look.bright];
+	*paper = ZXPalette[look.paper + 8 * look.bright];
     }
 }
 

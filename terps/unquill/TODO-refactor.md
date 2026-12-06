@@ -552,7 +552,7 @@ narrower case, which that decision did not cover.
       used by `status_bar` and `laid_out`; `status_end` uses
       `capture_stop`. `status_begin` is not a swap (it reuses the
       description's buffers and saves nothing), so it stays as it is.
-- [ ] **Per-arch attribute decoding.** `cell_coloured`, `cell_inked`,
+- [x] **Per-arch attribute decoding.** `cell_coloured`, `cell_inked`,
       `cell_paper`, `plain_attr` each start with `if (arch == ARCH_C64)`;
       glyphs.c's `cell_colours` (595) decodes the same attribute byte a
       fourth way, and glyphs.c has 16 `arch` tests in all. The attribute
@@ -560,8 +560,23 @@ narrower case, which that decision did not cover.
       ink, CPC pen/paper). Decode once into `{ ink, paper, bright,
       reversed }` with one function per machine chosen at `text_init`, as
       `expch` already is; the predicates then have no arch tests.
+      *Done differently:* `cell_look(attr)` in layout.c decodes the byte
+      into `{ ink, paper, bright }` as shown (inverse or reverse swapped),
+      as the machine's colour numbers, with one arch test; a function
+      pointer was not worth it for two cases. `cell_coloured` and
+      `cell_inked` compare a cell's look with the plain colours', so the
+      C64's rule ("only a reversed cell has a paper of its own") falls out
+      of the paper being the screen's. `cell_paper` is gone. glyphs.c's
+      `cell_colours` takes the look and keeps only the palette lookup per
+      machine. A CPC attribute never has bit 7 set (its codes touch bits
+      0–5), so swapping on it is the same on every machine. `plain_attr`
+      still tests arch: what the plain colours are is per machine.
 - [ ] `SCREEN_COLS` (display.h) tests `arch` at each use; a variable set
       with the decoder above.
+      *Not done:* `arch` is set by every loader and by the multi-part
+      loads, and probe/screen code runs before `text_init`; a variable
+      would need setting in each of those places (and in layoutcheck),
+      against a macro that is never wrong. Left as it is.
 - [x] `voiceover()` has a forward declaration at 178 and its body at 326;
       move it up. It is one of seven `#ifdef SPATTERLIGHT` blocks, all of
       which read a `gli_*` setting: put them in one `settings.h`/`.c`

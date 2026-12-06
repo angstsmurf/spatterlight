@@ -9,26 +9,56 @@
 #include "unquill.h"
 #include "display.h"
 
-/* Whether a cell has a paper of its own: its paper, or with inverse its ink,
- * is another colour than the screen's paper. Brightness doesn't count: Sub
- * Sunk prints its text on bright white, on a screen of white. Nor does ink: a
+/* A cell's colours as shown, from its attribute (cap.attr): the one place
+ * that knows what the byte means on each machine.
+ *
+ * On the Spectrum it is FBPPPIII: flash (here, inverse), bright, paper and
+ * ink. On the CPC, PPPIII as pens 0 to 3; the pens' colours are the INKs
+ * (glyphs.c), and bits 6 and 7 are never set. On the C64, the ink in the
+ * low nybble and bit 7 for reverse; the paper is the screen's
+ * (c64_paper). Inverse, or reverse, swaps ink and paper. */
+struct cell_look cell_look(uchar attr)
+{
+    struct cell_look look;
+    uchar t;
+
+    look.bright = attr >> 6 & 1;
+    if (arch == ARCH_C64)
+    {
+	look.ink = attr & 0x0F;
+	look.paper = c64_paper();
+	look.bright = 0;
+    }
+    else
+    {
+	look.ink = attr & 7;
+	look.paper = attr >> 3 & 7;
+    }
+    if (attr >> 7)
+    {
+	t = look.ink;
+	look.ink = look.paper;
+	look.paper = t;
+    }
+    return look;
+}
+
+/* Whether a cell has a paper of its own: the paper it shows is another
+ * colour than the screen's (`plain`). Brightness doesn't count: Sub Sunk
+ * prints its text on bright white, on a screen of white. Nor does ink: a
  * graphic on the screen's paper is drawn in the text colour, which shows on
  * any theme, where its own ink might not. On the C64, only a reversed cell
  * has a paper of its own: its ink (Yellow Peril's title box, yellow). */
 int cell_coloured(uchar attr, uchar plain)
 {
-    if (arch == ARCH_C64)
-	return attr >> 7 && (attr & 0x0F) != c64_paper();
-    return ((attr >> 7 & 1 ? attr : attr >> 3) & 7) != (plain >> 3 & 7);
+    return cell_look(attr).paper != cell_look(plain).paper;
 }
 
 /* Whether a cell's ink, as shown, is not the text's: Sub Sunk's torn map
  * piece is yellow teeth, INVERSE, on the white paper. */
 static int cell_inked(uchar attr, uchar plain)
 {
-    if (arch == ARCH_C64)
-	return (attr >> 7 ? c64_paper() : attr & 0x0F) != (plain & 0x0F);
-    return ((attr >> 7 & 1 ? attr >> 3 : attr) & 7) != (plain & 7);
+    return cell_look(attr).ink != cell_look(plain).ink;
 }
 
 /* Whether a graphic is a line or a shading printed as text, as frames are
@@ -126,14 +156,6 @@ int row_blank(const screen_row *row)
     return 1;
 }
 
-/* The paper a cell shows: with inverse, or reversed on the C64, its ink. */
-static int cell_paper(uchar attr)
-{
-    if (arch == ARCH_C64)
-	return attr >> 7 ? attr & 0x0F : c64_paper();
-    return (attr >> 7 & 1 ? attr : attr >> 3) & 7;
-}
-
 /* Whether the rows are a page the game colours from edge to edge, such as
  * Twelve Days' title on green: every cell is in one paper of the game's
  * own, and three rows or more have text. Its rows of spaces are blank rows
@@ -148,9 +170,9 @@ int rows_page(const screen_row *rows, int nrows, uchar plain)
 	for (i = 0; i < rows[r].n; i++)
 	{
 	    if (!cell_coloured(rows[r].attrs[i], plain)
-		|| (paper >= 0 && cell_paper(rows[r].attrs[i]) != paper))
+		|| (paper >= 0 && cell_look(rows[r].attrs[i]).paper != paper))
 		return 0;
-	    paper = cell_paper(rows[r].attrs[i]);
+	    paper = cell_look(rows[r].attrs[i]).paper;
 	}
 	text += !row_blank(&rows[r]);
     }

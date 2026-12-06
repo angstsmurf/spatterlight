@@ -82,6 +82,15 @@ int voiceover(void);
 int screen_layout(const char *raw, size_t len, uchar plain,
 		  screen_row **rowsp);
 
+/* A cell's colours as shown, inverse or reverse swapping them: the
+ * machine's colour numbers (the Spectrum's 0 to 7, the CPC's pens, the
+ * C64's 0 to 15), and the Spectrum's brightness. */
+struct cell_look
+{
+    uchar ink, paper, bright;
+};
+struct cell_look cell_look(uchar attr);
+
 int cell_coloured(uchar attr, uchar plain);	/* a paper of its own */
 int row_coloured(const screen_row *row, uchar plain);	/* a picture */
 int row_blank(const screen_row *row);		/* only spaces */
