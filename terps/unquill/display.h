@@ -102,6 +102,20 @@ extern int op_linefeed;		/* the line feeds it last printed in a row */
 extern int op_keep_space;	/* print a leading space: the text goes on a row */
 void pad_reset(void);		/* forget the rows padded with spaces */
 
+/* Where opch32() is on the row, and what it last printed, to be put back
+ * after printing that is not the story's (a probe, the status bar). */
+struct column
+{
+    char xpos;
+    int space, linefeed, keep_space;
+};
+struct column op_column_save(void);
+void op_column_restore(struct column c);
+
+/* A line of the interpreter's own has ended the row, as a line feed would
+ * have. */
+void op_at_line_start(void);
+
 /* --- probe.c ------------------------------------------------------------- */
 
 extern int probe_glyph_run;	/* probe(): two graphics characters in a row */

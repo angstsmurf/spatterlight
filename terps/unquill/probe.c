@@ -61,8 +61,7 @@ static void probe_row(char ch, int col)
  * afterwards, to see what it would print. */
 void probe(void (*print)(uchar), uchar n)
 {
-    int x = xpos, space = op_space, linefeed = op_linefeed;
-    int keep = op_keep_space;
+    struct column col = op_column_save();
     uchar attr = cap.attr;
 
     probing = 1;
@@ -75,10 +74,7 @@ void probe(void (*print)(uchar), uchar n)
     probe_row('\n', xpos);	/* its last row */
     probe_set_in = rows_set_in(probe_rows, probe_set_rows, probe_chars);
     probing = 0;
-    xpos = x;
-    op_space = space;
-    op_linefeed = linefeed;
-    op_keep_space = keep;
+    op_column_restore(col);
     cap.attr = attr;
 }
 

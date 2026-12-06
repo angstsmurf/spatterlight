@@ -885,7 +885,7 @@ void status_end(void)
 void status_bar(void (*print)(void), int col)
 {
     Capture saved;
-    int x = xpos, space = op_space, linefeed = op_linefeed;
+    struct column was = op_column_save();
 
     screen_flush();
     op_flush();
@@ -898,9 +898,7 @@ void status_bar(void (*print)(void), int col)
     print();
     op_flush();
     cap.on = 0;
-    xpos = x;
-    op_space = space;
-    op_linefeed = linefeed;
+    op_column_restore(was);
 
     if (!statuswin && mainwin)
 	statuswin = glk_window_open(mainwin, winmethod_Above | winmethod_Fixed,
@@ -983,10 +981,7 @@ static void laid_out(void (*print)(uchar), uchar n)
     cap = saved;
     if (screen)
     {
-	/* it ended with its line, and a blank one */
-	xpos = 0;
-	op_space = 0;
-	op_linefeed = 1;
+	op_at_line_start();	/* it ended with its line, and a blank one */
     }
 }
 

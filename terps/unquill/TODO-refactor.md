@@ -441,6 +441,12 @@ narrower case, which that decision did not cover.
       `yesno` (125–127) do the same save/restore or the same
       "`xpos = 0; op_space = 0; op_linefeed = 1`" three lines: an
       `op_at_line_start()` would name it.
+      *Partly done: `struct column` holds xpos and the three flags as
+      `op_column_save()`/`op_column_restore()` give them, used by probe()
+      and status_bar (which now puts `op_keep_space` back too; nothing in
+      the suite changed), and `op_at_line_start()` names the three lines in
+      screen.c and input.c. The globals keep their names, used in many
+      places. The pad/edge/learn clusters as structs are still to do.*
 - [ ] **The row-join rule exists twice.** `screen_print_prose` (screen.c
       578–653) re-implements for laid-out rows what the padding tracker and
       the edge code in output.c do for a stream: "a row runs on unless a

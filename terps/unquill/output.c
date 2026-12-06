@@ -17,6 +17,28 @@ int op_linefeed = 0;
  * oneitem(), cleared by the next character. */
 int op_keep_space = 0;
 
+struct column op_column_save(void)
+{
+    struct column c = { xpos, op_space, op_linefeed, op_keep_space };
+
+    return c;
+}
+
+void op_column_restore(struct column c)
+{
+    xpos = c.xpos;
+    op_space = c.space;
+    op_linefeed = c.linefeed;
+    op_keep_space = c.keep_space;
+}
+
+void op_at_line_start(void)
+{
+    xpos = 0;
+    op_space = 0;
+    op_linefeed = 1;
+}
+
 /* --- Lines a description ends with spaces ------------------------------ *
  * A game may lay its text out by hand, padding a line out to the screen's
  * edge with spaces where it wants the next to start on a line of its own.

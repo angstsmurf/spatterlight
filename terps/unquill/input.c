@@ -122,9 +122,7 @@ char yesno(void)
 	if (n)
 	    glk_put_char_uni((uchar)n);	/* as typed */
 	out_char('\n');
-	xpos = 0;
-	op_space = 0;
-	op_linefeed = 1;
+	op_at_line_start();
 	if (n == 'Y' || n == 'y' || n == 'N' || n == 'n')
 	{
 	    player_chose();	/* an answer, not just a key to go on */
