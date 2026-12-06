@@ -1,0 +1,121 @@
+take pigeon
+take id
+n
+show id
+go entry
+e
+take envelope
+look envelope
+take pen
+take case
+drop envelope
+w
+call cab
+w
+s
+go cab
+go night
+go night
+go bar
+go table
+go boot
+look phone
+take matches
+e
+go bar
+talk lady
+follow lady
+offer cigarette
+drop case
+go bedr
+look bed
+call cab
+s
+w
+go cab
+go airp
+go airp
+w
+buy ticket
+to australia
+go detector
+w
+w
+board plane
+look
+look
+look
+look
+look
+look
+drop ticket
+s
+w
+go mens
+talk man
+n
+e
+s
+open trunk
+look trunk
+take cutters
+go car
+go pass
+look dash
+cut wire
+drop cutters
+go driv
+flick blue
+start car
+drop keys
+drive highway
+take hitch
+for name
+flick red
+e
+n
+go rest
+order dinner
+take check
+pay check
+go exit
+s
+e
+s
+go theater
+go balcony
+light fire
+d
+go emergency
+go backdoor
+go elev
+look up
+remove panel
+jump hole
+push button
+drop pen
+d
+look
+jump hole
+go door
+w
+n
+untie girl
+take girl
+s
+shoot gunman
+take girl
+e
+e
+e
+go window
+jump down
+w
+go car
+flick yellow
+drop pigeon
+follow pigeon
+n
+show id
+go entry
+e

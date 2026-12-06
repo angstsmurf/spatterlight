@@ -1,0 +1,54 @@
+n
+get lock
+n
+n
+get book
+open book
+get mark
+s
+e
+n
+look chair
+get batt
+look plat
+get plat
+light flas
+s
+s
+s
+s
+climb tree
+u
+get egg
+d
+d
+e
+d
+s
+dig hole
+get nugg
+n
+u
+w
+n
+n
+e
+e
+s
+go curt
+drop lock
+drop mark
+drop plat
+drop egg
+drop nugg
+go curt
+n
+e
+get bug
+w
+s
+get coin
+go curt
+drop bug
+drop coin
+score

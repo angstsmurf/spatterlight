@@ -1,0 +1,70 @@
+drop tape
+climb tree
+look hole
+take key
+swing
+jump
+take fish
+e
+go cliff
+take torch
+go cave
+s
+d
+drop fish
+u
+n
+take pile
+say hsif
+go door
+take book
+open book
+cast spell
+take memo
+uncast spell
+drop book
+read watch
+n
+u
+drop torch
+d
+w
+w
+go ladder
+d
+smash chest
+take gun
+take clip
+u
+e
+start engine
+sail boat
+w
+go ladder
+s
+load gun
+w
+shoot tomato
+shoot gnome
+s
+e
+w
+s
+go hut
+read watch
+s
+e
+open safe
+look safe
+take diamonds
+w
+n
+e
+n
+e
+e
+n
+e
+e
+e
+drop diamonds

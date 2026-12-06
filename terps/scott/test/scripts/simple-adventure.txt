@@ -1,0 +1,24 @@
+n
+e
+take doll
+w
+n
+go chair
+take magn
+d
+w
+trade doll
+wear ring
+e
+s
+w
+read sign
+move fount
+d
+w
+u
+take rabbit
+d
+e
+e
+drop rabbit

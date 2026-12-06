@@ -1,0 +1,35 @@
+say repe
+say beli
+exam bron
+take bloo
+w
+exam basi
+take oil
+wash wate
+w
+say beli
+exam alta
+take ince
+exam coal
+burn ince
+exam tabl
+take brea
+eat brea
+exam lamp
+take tong
+say beli
+open ark
+exam ark
+exam ston
+take ston
+read ston
+take scro
+read scro
+exam bowl
+take bowl
+eat bowl
+drop oil
+drop bloo
+drop tong
+take staf
+exam staf

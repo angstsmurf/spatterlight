@@ -1,0 +1,83 @@
+please help
+n
+unlo door
+e
+u
+n
+e
+unlo door
+drop keys
+look cot
+get card
+get shee
+go door
+n
+n
+inse card
+drop card
+e
+n
+get food
+s
+look bull
+w
+go chai
+get tele
+look wind
+break wind
+go hole
+n
+e
+look desk
+look draw
+open draw
+look draw
+get keys
+w
+s
+s
+e
+e
+push butt
+e
+n
+get matc
+s
+e
+get buck
+w
+w
+w
+w
+w
+s
+s
+s
+s
+drop food
+look sink
+turn fauc
+get wate
+drop tele
+flush toil
+go door
+s
+go hole
+d
+jump
+look news
+get stic
+wrap stic
+light shee
+get up
+go corn
+get torc
+light torc
+s
+cut bars
+unli shee
+go wind
+w
+go boat
+start boat
+n

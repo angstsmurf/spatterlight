@@ -1,0 +1,39 @@
+get torc
+n
+look filt
+get cross
+n
+look pill
+u
+light torc
+d
+go pill
+look vict
+get key
+go pill
+s
+s
+w
+w
+open door
+go door
+open coff
+go coff
+take entr
+drop entr
+e
+look stra
+go tunn
+take wate
+s
+w
+s
+get stak
+e
+e
+e
+n
+n
+u
+drop wate
+go hole

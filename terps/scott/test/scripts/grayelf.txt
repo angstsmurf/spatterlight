@@ -1,0 +1,34 @@
+n
+n
+s
+w
+s
+murd
+s
+take staf
+take armb
+n
+n
+e
+n
+n
+e
+e
+s
+s
+pull ring
+go path
+go stai
+n
+e
+e
+pull book
+go trai
+s
+take drow
+say gray
+w
+n
+n
+go hall
+say esca

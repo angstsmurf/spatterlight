@@ -1,0 +1,116 @@
+s
+look desk
+take smar
+take pict
+insert smar
+press f6
+press 1319
+press ente
+take id
+take ti-9
+s
+take driv
+n
+n
+e
+s
+e
+drop driv
+look comp
+take disk
+take driv
+press b7
+take xb
+w
+n
+w
+s
+s
+s
+look bask
+take rca
+s
+s
+e
+e
+s
+unlo door
+go door
+drop ti-9
+drop driv
+drop xb
+drop disk
+drop rca
+n
+n
+w
+s
+look desk
+take flex
+n
+w
+s
+look desk
+take rs23
+n
+e
+e
+e
+s
+look desk
+take uds1
+n
+w
+s
+unlo door
+go door
+drop flex
+drop rs23
+drop uds1
+n
+n
+w
+w
+n
+look stag
+take moni
+n
+take din
+e
+s
+look cabi
+take 32k
+n
+e
+look podi
+take fdc
+w
+w
+s
+s
+e
+e
+s
+unlo door
+go door
+drop moni
+drop din
+drop 32k
+drop fdc
+inst flex
+inst fdc
+inst driv
+inst 32k
+inst rs23
+inst uds1
+inst ti-9
+sold cabl
+inst moni
+inse xb
+inse disk
+powe peb
+powe ti-9
+press a
+press -318
+press ente
+press f5

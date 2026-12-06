@@ -1,0 +1,279 @@
+drop will
+s
+take pebbles
+take medal
+wear medal
+take moss
+drop pebbles
+use magic
+e
+take weeds
+take ring
+wear ring
+drop weeds
+use magic
+n
+drop moss
+use magic
+go drawbridge
+n
+w
+s
+take package
+open package
+drop package
+drop diary
+cinap
+s
+take medal
+wear medal
+take moss
+use magic
+e
+take ring
+wear ring
+use magic
+n
+drop moss
+use magic
+go drawbridge
+n
+look wall
+take painting
+take crest
+hang crest
+drop painting
+drop rope
+take ball
+w
+w
+s
+d
+unlock ball
+drop key
+u
+n
+look table
+take candelabra
+look table
+take key
+w
+n
+n
+take book
+look fireplace
+look mantel
+take matches
+read book
+drop book
+go passage
+unlock toolbox
+drop key
+open toolbox
+look toolbox
+take hammer
+take nail
+go passage
+s
+s
+w
+w
+drop candelabra
+drop matches
+take painting
+take knight
+take marble
+w
+w
+n
+n
+n
+hang painting
+drop hammer
+s
+look games
+take darts
+look wall
+play darts
+play darts
+look table
+on chess
+in checkers
+drop darts
+s
+s
+e
+e
+take candelabra
+take matches
+e
+n
+n
+take chair
+s
+s
+w
+n
+n
+u
+n
+e
+drop chair
+go chair
+look chiffonier
+take candles
+in candelabra
+jump
+s
+look closet
+take blanket
+look closet
+take sheet
+look closet
+take corkscrew
+drop sheet
+n
+w
+w
+s
+take armor
+wear armor
+n
+e
+s
+d
+s
+s
+drop blanket
+take goblet
+e
+e
+s
+d
+light candles
+drop matches
+look cellar
+take wine
+open wine
+fill goblet
+with wine
+drop bottle
+drop corkscrew
+u
+n
+w
+n
+n
+drop goblet
+s
+s
+w
+take skull
+take crown
+e
+s
+d
+on skeleton
+drop skull
+look cobweb
+take jewel
+in crown
+take tarantula
+u
+n
+n
+n
+n
+drop crown
+e
+w
+n
+n
+u
+n
+w
+look canopy
+go bedpost
+look canopy
+take key
+jump
+look bed
+pull bell
+go steps
+look attic
+drop tarantula
+take bag
+unlight candles
+drop candelabra
+drop armor
+d
+e
+s
+d
+s
+s
+take deed
+w
+n
+n
+drop deed
+on deed
+s
+s
+w
+w
+n
+n
+unlock cabinet
+open cabinet
+in cabinet
+s
+s
+e
+e
+e
+take manuscript
+take urn
+take ashes
+in urn
+w
+w
+w
+n
+n
+in cabinet
+s
+s
+e
+e
+n
+n
+n
+drop urn
+pay respe
+drop key
+take gargoyle
+take egg
+take rope
+take blanket
+wrap egg
+n
+n
+u
+n
+n
+u
+n
+tie rope
+onto bell
+tie rope
+around banister
+look
+look
+go window
+drop gargoyle
+look
+help
+n
+e
+drop egg

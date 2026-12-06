@@ -1,0 +1,41 @@
+go door
+s
+take padd
+launch cano
+go cano
+paddle upst
+paddle upst
+land
+take shov
+dig sand
+take knif
+go cano
+paddle upst
+land
+go cabi
+e
+call cops
+w
+w
+go show
+kill deer
+take body
+s
+e
+move rug
+open trap
+go trap
+throw body
+d
+take gas
+take funn
+u
+u
+s
+launch cano
+go cano
+paddle down
+paddle down
+land
+fill tank
+go heli

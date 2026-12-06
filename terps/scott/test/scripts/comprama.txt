@@ -1,0 +1,22 @@
+n
+look dresser
+take key
+s
+w
+look desk
+take note
+read note
+e
+s
+s
+e
+unlock flip
+look file
+take disk
+say ti-99
+insert disk
+take printout
+w
+take picture
+open safe
+take million

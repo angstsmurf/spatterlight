@@ -1,0 +1,24 @@
+w
+take hamm
+take sawh
+push gate
+w
+w
+take boar
+take nail
+e
+build ladd
+take ladd
+n
+stan ladd
+take key
+d
+w
+unlo door
+n
+turn mold
+go pane
+w
+u
+w
+say gerr

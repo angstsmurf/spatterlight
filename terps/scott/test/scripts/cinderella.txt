@@ -1,0 +1,153 @@
+open door
+go door
+n
+go stai
+go stai
+go door
+look clos
+go wind
+look vine
+take hamm
+w
+go door
+d
+w
+take laun
+take scis
+e
+d
+s
+open door
+look duke
+open door
+go door
+w
+go tree
+saw stri
+saw stri
+d
+take kite
+saw tail
+take tail
+drop kite
+w
+go lake
+swim down
+look down
+swim up
+swim sout
+to hook
+fish lake
+take trou
+drop stri
+e
+e
+open door
+go door
+e
+drop trou
+look couch
+touch cush
+take need
+w
+drop scis
+drop tail
+drop need
+look wall
+take cand
+w
+n
+look cupb
+take matc
+light cand
+drop matc
+go door
+look cell
+look cell
+look bag
+take neck
+u
+s
+turn lion
+go wall
+push four
+look room
+pull nail
+take nail
+e
+take butt
+e
+unli cand
+drop cand
+e
+open door
+go door
+s
+hit sign
+saw post
+make benc
+take benc
+n
+open door
+go door
+n
+go stai
+e
+take box
+drop benc
+take thre
+take patt
+w
+go stai
+go door
+wear neck
+drop butt
+drop thre
+drop patt
+go door
+d
+d
+s
+take scis
+take tail
+take need
+n
+go stai
+go stai
+go door
+make dres
+wear dres
+call brun
+go door
+d
+d
+s
+open door
+go door
+w
+w
+look fair
+go coac
+e
+n
+n
+w
+go stai
+w
+look prin
+dance
+go coac
+get coac
+e
+e
+open door
+go door
+n
+go stai
+go stai
+go door
+go door
+d
+d
+s
+open door

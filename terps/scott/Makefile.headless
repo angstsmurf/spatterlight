@@ -160,6 +160,10 @@ $(eval $(call TOOL,scott_all_audit,all_audit))
 # that name an item, room or bit flag the game does not have.
 $(eval $(call TOOL,scott_cond_audit,cond_audit))
 
+# Decoded dump of a game's rooms, items, words, messages and actions, for
+# working out walkthroughs (test/game_dump.c).
+$(eval $(call TOOL,scott_game_dump,game_dump))
+
 # Loader fingerprint tool for the disk and tape image format tests
 # (test/formats/README.md): DetectGame() on one file, then a CRC of every table
 # and picture blob it loaded. Own glk_main, like the two tools above.

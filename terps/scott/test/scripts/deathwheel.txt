@@ -1,0 +1,95 @@
+take brie
+open brie
+drop brie
+drop manu
+drop adve
+drop test
+w
+w
+go desk
+take badg
+s
+s
+d
+d
+n
+take key
+s
+w
+w
+unlo door
+go door
+e
+exam cons
+exam draw
+take flas
+turn on
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+read watc
+slee
+w
+n
+e
+e
+wait
+wait
+wait
+wait
+wait
+wait
+go car
+wait
+wait
+wait
+wait
+go exit
+wait
+wait
+take scre
+wait
+wait
+wait
+go car
+wait
+wait
+go exit
+n
+e
+u
+u
+turn on
+w
+open pane
+go port
+d
+open pane
+break wire
+u
+w
+e
+d
+d
+w
+s
+w
+n
+u
+u
+n
+n
+n
+n
+d
+d
+n
+w
+exam pump
+break wire
+break whit

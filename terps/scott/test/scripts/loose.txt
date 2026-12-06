@@ -1,0 +1,207 @@
+w
+w
+w
+go ware
+s
+look desk
+open drawer
+look drawer
+take junk
+take brass
+drop junk
+d
+take wrench
+take hammer
+u
+n
+n
+e
+s
+touch heart
+take red
+s
+unbolt ladder
+drop wrench
+take ladder
+look slide
+take ring
+n
+n
+drop hammer
+drop brass
+unlock window
+go window
+look bed
+take chain
+take chain
+unlock window
+go window
+take chain
+take gold
+drop chain
+unlock chest
+look chest
+take knife
+w
+d
+s
+e
+e
+e
+drop ring
+drop knife
+drop red
+drop gold
+w
+w
+w
+s
+e
+sit bench
+look bench
+take matches
+s
+take sand
+sift sand
+drop sand
+take small
+e
+climb tree
+take stick
+n
+w
+w
+n
+go bord
+look chandelier
+take candle
+drop stick
+go stairs
+n
+go stairs
+unlock toolbox
+look toolbox
+take crowbar
+d
+s
+d
+s
+drop matches
+drop candle
+drop small
+take hammer
+s
+e
+e
+s
+e
+lay ladder
+break rock
+lift rock
+take large
+drop hammer
+drop crowbar
+lay ladder
+w
+w
+w
+n
+n
+drop ladder
+go bord
+go stairs
+n
+e
+unlock door
+go door
+take shirt
+w
+w
+s
+d
+s
+drop shirt
+drop large
+take ladder
+take matches
+take candle
+take brass
+s
+e
+e
+s
+e
+lay ladder
+drop ladder
+u
+u
+go ledge
+go ledge
+look rock
+open bag
+look bag
+take bonds
+go space
+e
+unlock shed
+drop brass
+go shed
+take hook
+w
+w
+take dog
+w
+u
+light candle
+drop matches
+go cave
+e
+n
+e
+n
+look hole
+open mouth
+take steel
+s
+w
+w
+drop candle
+d
+take ladder
+lay ladder
+w
+n
+take object
+take pend
+drop hook
+w
+w
+n
+w
+go ware
+unlock box
+look box
+take wire
+n
+e
+drop ladder
+go bord
+go stairs
+w
+pick lock
+look closet
+take necklace
+e
+d
+s
+drop steel
+drop wire
+take shirt
+e
+e
+e
+drop bonds
+drop pendant
+drop necklace
+drop shirt
+score

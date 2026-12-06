@@ -1,0 +1,34 @@
+s
+e
+s
+s
+look wreckage
+w
+w
+take gun
+e
+e
+n
+n
+w
+shoot lock
+take oxygen
+drop gun
+w
+take shield
+wear shield
+e
+e
+s
+e
+n
+look android
+push switch
+w
+n
+take food
+take water
+w
+n
+open vehicle
+push button

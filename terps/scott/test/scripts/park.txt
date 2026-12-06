@@ -1,0 +1,136 @@
+take stick
+w
+take bench
+e
+s
+drop dollar
+go horse
+take ring
+take ring
+take ring
+look ring
+take bill
+drop ring
+d
+s
+go seat
+pull tape
+take check
+d
+s
+take paper
+e
+e
+drop bench
+go window
+go stairs
+drop bill
+drop check
+drop bond
+n
+push casket
+in casket
+go casket
+look casket
+take pillow
+shake pillow
+take pick
+drop pillow
+d
+s
+d
+go window
+w
+n
+go orange
+hit yellow
+take square
+d
+e
+drop dollar
+wear wig
+w
+w
+n
+n
+n
+w
+w
+go mens
+go stall
+look toilet
+look tank
+take float
+n
+n
+e
+e
+s
+drop dollar
+e
+e
+s
+s
+go window
+go stairs
+n
+open door
+go door
+look shelf
+take box
+unlock box
+drop square
+look box
+drop box
+take coin
+s
+look rack
+remove hanger
+with hanger
+drop float
+drop hanger
+take round
+unlock trunk
+drop round
+open trunk
+take shoes
+take dress
+wear dress
+wear shoes
+unlatch door
+go door
+drop coin
+d
+go window
+w
+w
+n
+n
+n
+n
+w
+w
+go ladies
+go stall
+flush toilet
+look handle
+take gem
+n
+pick lock
+drop pick
+go window
+jump down
+take cert
+e
+e
+s
+drop dollar
+e
+e
+s
+s
+go window
+go stairs
+drop gem
+drop cert
+score

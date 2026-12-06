@@ -1,0 +1,87 @@
+go hous
+go door
+n
+take mous
+s
+s
+n
+w
+go fiel
+take bott
+in bott
+e
+go donu
+take donu
+n
+w
+n
+drop bott
+drop donu
+go door
+kick door
+say hows
+take rope
+w
+go blac
+s
+take unif
+look lock
+take puck
+e
+play game
+take coin
+w
+s
+throw rope
+climb rope
+go door
+take disk
+take bott
+belch
+s
+take leak
+take box
+e
+go van
+take bott
+brea bott
+take bott
+brea bott
+take bott
+brea bott
+swim up
+s
+go dime
+take coin
+take puck
+take disk
+e
+w
+go beer
+take beer
+w
+s
+e
+s
+go hous
+go door
+drop bott
+take off
+s
+n
+w
+w
+drop beer
+take baco
+e
+e
+s
+go hous
+go door
+n
+drop coin
+drop puck
+drop disk
+drop bott
+drop baco
+scor

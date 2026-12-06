@@ -1,0 +1,12 @@
+look bed
+take spring
+drink spring
+look calendar
+take dates
+eat dates
+look piano
+look ivory
+take key
+unlock door
+open door
+go door

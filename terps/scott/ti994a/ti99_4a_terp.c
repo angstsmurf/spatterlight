@@ -452,7 +452,11 @@ static ActionResultType PerformTI99Line(const uint8_t *action_line,
 /* Run all implicit (auto-run) actions once per turn.  Each action
    block is: byte 0 = probability (1–100), byte 1 = block length,
    bytes 2.. = bytecode.  A zero length marks the last block, which
-   is still a real action; a zero probability terminates the list. */
+   is still a real action.  A zero probability is not a terminator: the
+   cartridge (GPL >69AD..>69CE, with the block header read by >7532)
+   only ends the list at a zero length byte, and a block it does not
+   roll for is skipped, so a 0% block is a placeholder that is passed
+   over (fiad-staff has four, in the middle of the list). */
 void RunImplicitTI99Actions(void)
 {
     uint8_t *block = ti99_implicit_actions;
@@ -461,13 +465,10 @@ void RunImplicitTI99Actions(void)
         return;
 
     while (block + 1 < ti99_implicit_actions + ti99_implicit_extent) {
-        if (block[0] == 0)
-            break;
-
         /* Pass the end of the entire implicit buffer, not the end
            of this block — try-block fallbacks may cross block
            boundaries. */
-        if (RandomPercent(block[0]))
+        if (block[0] != 0 && RandomPercent(block[0]))
             PerformTI99Line(block + 2,
                 ti99_implicit_actions + ti99_implicit_extent);
 

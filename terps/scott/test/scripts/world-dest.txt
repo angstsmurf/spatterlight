@@ -1,0 +1,52 @@
+n
+w
+take knife
+take pistol
+e
+n
+n
+cut body
+take clip
+load pistol
+s
+e
+climb pile
+shoot hand
+take paper
+d
+w
+s
+n
+n
+go car
+drive north
+drive north
+drive north
+drive north
+drive east
+drive east
+take out
+e
+shoot dog
+take key
+w
+n
+n
+w
+w
+shoot mirror
+w
+go key
+unlock console
+look screen
+type 58tk
+s
+e
+s
+look floor
+take board
+pull lever
+go hole
+d
+press both
+w

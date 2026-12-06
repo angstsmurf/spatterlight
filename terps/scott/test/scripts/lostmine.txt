@@ -1,0 +1,46 @@
+get bottle
+get matchbook
+get revolver
+call gozer
+get torch
+light torch
+n
+whistle bottle
+drop bottle
+drop matchbook
+w
+get shovel
+e
+n
+get ruby
+d
+get bullets
+w
+shoot wolf
+d
+dig
+get nugget
+u
+e
+e
+drop revolver
+drop shovel
+drop matchbook
+drop torch
+drop bullets
+drop ruby
+drop nugget
+d
+turn wheel
+get diamond
+u
+get ruby
+get nugget
+w
+u
+u
+s
+call gozer
+drop ruby
+drop diamond
+drop nugget

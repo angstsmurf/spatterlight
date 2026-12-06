@@ -1,0 +1,56 @@
+n
+examine can
+take bottles
+take matches
+take box
+s
+take water
+w
+w
+w
+w
+w
+n
+enter window
+take lantern
+take shovel
+light lantern
+drop matches
+enter window
+s
+s
+w
+drink water
+enter mine
+dig
+take gold
+drop bottles
+take rope
+take axe
+dig out
+n
+w
+w
+w
+s
+chop tree
+tie logs
+to river
+go raft
+move off
+exit raft
+n
+enter hut
+drop gold
+take cage
+exit hut
+n
+u
+enter cave
+unlight lantern
+lock cage
+take cage
+exit cave
+u
+go path
+go town

@@ -1,0 +1,119 @@
+w
+s
+s
+s
+s
+help
+w
+take flour
+look flour
+drop flour
+w
+look down
+take boards
+look down
+take key
+take saddlebag
+e
+open saddlebag
+drop saddlebag
+drop boards
+e
+e
+open piano
+take key
+u
+go door
+look down
+go door
+d
+w
+n
+w
+go door
+take deck
+go door
+u
+go door
+look down
+go door
+d
+drop deck
+e
+s
+s
+s
+help
+w
+go cell
+unlock cell
+move cot
+take boards
+look down
+take map
+drop boards
+drop key
+exit cell
+e
+n
+w
+go vault
+exit vault
+e
+e
+w
+n
+n
+e
+look hay
+take shackles
+look oats
+take shells
+n
+look water
+take shovel
+s
+s
+n
+look
+w
+s
+s
+s
+s
+drop rope
+drop map
+drop shackles
+e
+dig boot
+take nails
+open crate
+take shotgun
+load shotgun
+w
+drop hammer
+drop nails
+take rope
+take map
+take shackles
+w
+dig gulc
+unlock stro
+open stro
+take hand
+e
+s
+go foot
+go map
+go map
+list
+list
+list
+list
+list
+list
+list
+list
+list
+go liza
+capt sant
