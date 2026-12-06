@@ -21,8 +21,14 @@
  * on a game minute, and Kontrabant 2's countdown, which its interrupt
  * counts down 50 frames a second. */
 
+#include <time.h>
+
 #include "unquill.h"
+#include "output.h"
 #include "play.h"
+#include "runner.h"
+#include "screen.h"
+#include "settings.h"
 
 static time_t clock_last;		/* when clock_tick() last ran */
 static uchar clock_frames;		/* the countdown clock's frame counter */

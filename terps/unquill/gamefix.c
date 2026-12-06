@@ -50,9 +50,11 @@
  */
 
 #include <string.h>
+
 #include "unquill.h"
 #include "c64find.h"
 #include "condact.h"
+#include "load.h"
 
 /* The C64 numbers of the actions used below; the conditions are numbered
  * alike everywhere. */

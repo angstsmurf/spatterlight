@@ -5,8 +5,20 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "chars.h"
+#include "font.h"
+#include "glyphs.h"
+#include "layout.h"
+#include "output.h"
+#include "probe.h"
+#include "screen.h"
+#include "settings.h"
+#include "text.h"
+#include "words.h"
 
 /* --- The location's description ------------------------------------------ *
  * The location description and the list of objects present are captured and
@@ -82,7 +94,6 @@ void put_str(const char *s)
 	out_string(s);
 }
 
-
 /* A line break of the interpreter's own, such as after each object listed:
  * a description laid out as the Spectrum's screen gets it too, where the game
  * starts each object on a line of its own (Sub Sunk's locker room). */
@@ -142,7 +153,6 @@ void opattr(uchar code, uchar value)
     set_attr(a);
 }
 
-
 void status_begin(void)
 {
     op_flush();
@@ -155,8 +165,6 @@ void status_begin(void)
     cap.on = 1;
     raw_log_mark("begin");
 }
-
-
 
 /* Print a row; a drop cap at column `cap` has `bottom` as its lower half.
  * The cells cell_in_picture() names are drawn in their colours, as a

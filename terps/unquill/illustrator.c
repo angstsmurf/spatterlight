@@ -24,8 +24,14 @@
  * draw_location_graphic, pic_relayout) come from unquill.h; the ZX display-file
  * geometry and palette come from decompressz80.h. */
 
+#include <stdlib.h>
+#include <string.h>
+
 #include "unquill.h"
 #include "decompressz80.h"
+#include "picture.h"
+#include "screen.h"
+#include "settings.h"
 #include "vises.h"
 
 /* --- The Illustrator location graphics ---------------------------------- *
@@ -111,7 +117,6 @@ static int pen_ink_t, pen_paper_t, pen_bright_t, pen_flash_t;
 #define PIC_FLASH_MS 320
 static int    pic_flash_phase = 0;
 static glui32 pic_flash_ms = 0;
-
 
 /* GOSUB scale factor (the command's sc field, 0 = unscaled). When non-zero the
  * relative deltas of the sub-picture's commands are multiplied by sc/8, exactly

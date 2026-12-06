@@ -3,13 +3,15 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+
 #include "unquill.h"
-
 #include "decompressz80.h"
-#include "zx_title.h"   /* shared ZX loading-screen title renderer */
-
 #include "load.h"
 #include "loaders.h"
+#include "settings.h"
+#include "zx_title.h"   /* shared ZX loading-screen title renderer */
 
 /* A ZX Spectrum loading screen (SCREEN$) is a 6912-byte dump of the display
  * file: 6144 bytes of bitmap followed by 768 bytes of colour attributes (one

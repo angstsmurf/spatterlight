@@ -6,7 +6,7 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
-#include "display.h"
+#include "settings.h"
 
 /* Whether pictures are shown: the loading screen, and the Illustrator's. */
 int setting_graphics(void)

@@ -20,10 +20,16 @@
  * and the C64's, and the position one part of a game keeps for the next
  * (parts.c keeps the file). */
 
+#include <string.h>
+
 #include "unquill.h"
-#include "display.h"
 #include "codescan.h"
+#include "font.h"
+#include "input.h"
+#include "output.h"
+#include "parts.h"
 #include "savefile.h"
+#include "screen.h"
 
 /* The part of the state that a saved position keeps, as the original
  * runtime saves it: the flags, then the first SAVE_OBJS object positions.

@@ -103,20 +103,26 @@ On every machine find_database() (load.c) looks for the database; it is not
 at a fixed address.
 */
 
-
-#include "unquill.h"
-
 #include <getopt.h>
-
+#include <stdarg.h>
 #include <stdlib.h>
 #include <string.h>
 
-#include "display.h"
+#include "unquill.h"
+#include "dump.h"
+#include "font.h"
+#include "glkstart.h"
+#include "glyphs.h"
 #include "load.h"
-#include "vises.h"
-#include "play.h"
-#include "savefile.h"
+#include "output.h"
 #include "partflow.h"
+#include "runner.h"
+#include "savefile.h"
+#include "screen.h"
+#include "text.h"
+#include "vises.h"
+#include "wedge.h"
+#include "words.h"
 
 __attribute__((noreturn)) void die(const char *fmt, ...)
 {
@@ -236,7 +242,6 @@ int glkunix_startup_code(glkunix_startup_t *data)
      * produces (see glkimp fileref.m gFolderMap). */
     garglk_set_program_name("UnQuill");
 #endif
-
 
     c64_saves = getenv("UNQUILL_C64_SAVES") != NULL;
     while ((c = getopt(data->argc, data->argv, "ciltp:")) != -1)
@@ -480,8 +485,6 @@ ushort zword(ushort addr)
 {
     return (ushort)(zmem(addr) + (256 * zmem(addr + 1)));
 }
-
-
 
 void dec32(ushort v)
 {

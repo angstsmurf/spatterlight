@@ -42,16 +42,19 @@
  *   printf '\n\n\nwest\ninventory\n' | test/build/unquill_cli GAME.t64
  */
 
+#include <dirent.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <dirent.h>
 #include <unistd.h>
 
+#include "unquill.h"
+#include "decompressz80.h"
 #include "glk.h"
 #include "glkstart.h"
-#include "decompressz80.h"
-#include "unquill.h"
+#include "input.h"
+#include "picture.h"
+#include "settings.h"
 
 glui32 gli_determinism = 1;   /* deterministic, for reproducible tests */
 int gli_enable_graphics = 1;

@@ -12,8 +12,14 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "glyphs.h"
+#include "layout.h"
+#include "screen.h"
+#include "settings.h"
 
 /* What layout.c uses of the rest of UnQuill, as the screen being read
  * gives it. */

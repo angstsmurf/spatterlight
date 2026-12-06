@@ -16,9 +16,17 @@
     Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
-#include "unquill.h"
-#include "display.h"
+#include <ctype.h>
+#include <string.h>
 
+#include "unquill.h"
+#include "chars.h"
+#include "font.h"
+#include "glyphs.h"
+#include "output.h"
+#include "runner.h"
+#include "screen.h"
+#include "text.h"
 
 /* How the game's text is encoded, chosen by text_init(): the decoder for
  * one character, and the character that ends a text. */
@@ -185,13 +193,11 @@ void sysmess_text(uchar sysno)
     print_text_at(addr);
 }
 
-
 void clrscr(void)
 {
     screen_flush();	/* shown, if only until it is cleared */
     glk_window_clear(mainwin);
 }
-
 
 static void expdict(uchar cch)
 {
@@ -206,8 +212,6 @@ static void expdict(uchar cch)
     while (zmem(d) < 0x80) expch(zmem(d++) & 0x7F);
     expch(zmem(d) & 0x7F);
 }
-
-
 
 /* The C64's colour codes, in the order of the inks they set: black, white,
  * red, cyan, purple, green, blue, yellow, orange, brown, light red, dark

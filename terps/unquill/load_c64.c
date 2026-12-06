@@ -2,13 +2,17 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+
 #include "unquill.h"
+#include "load.h"
+#include "wedge.h"
 
 /* The C64 programs on .T64 tapes and .D64 disks are unpacked and searched
  * in c64find.c; c64diskimage reads the disks. */
 #include "../c64diskimage/c64diskimage.h"
 #include "c64find.h"
-#include "load.h"
 #include "loaders.h"
 
 /* --- C64 .T64 (crunched Quill tape image) loading ---------------------- *

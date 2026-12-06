@@ -571,7 +571,7 @@ narrower case, which that decision did not cover.
       machine. A CPC attribute never has bit 7 set (its codes touch bits
       0–5), so swapping on it is the same on every machine. `plain_attr`
       still tests arch: what the plain colours are is per machine.
-- [ ] `SCREEN_COLS` (display.h) tests `arch` at each use; a variable set
+- [ ] `SCREEN_COLS` (screen.h) tests `arch` at each use; a variable set
       with the decoder above.
       *Not done:* `arch` is set by every loader and by the multi-part
       loads, and probe/screen code runs before `text_init`; a variable
@@ -788,7 +788,7 @@ narrower case, which that decision did not cover.
 
 ## 10. `unquill.h` and the headers
 
-- [ ] **`unquill.h` is the header for twelve modules.** About 110
+- [x] **`unquill.h` is the header for twelve modules.** About 110
       prototypes in one list, with the Glk-library externs (`gli_*`,
       `gcellw`, `tempdir`) and the globals. Every .c file includes
       everything, so a change to a picture function rebuilds the loader.
@@ -797,14 +797,40 @@ narrower case, which that decision did not cover.
       `parts.h`, `savefile.h`, `picture.h` (illustrator + vises +
       strumpf), `font.h`, `wedge.h`, `runner.h`; `unquill.h` keeps the
       types, `zmem`/`zword`, the globals and `die`.
-- [ ] `display.h` mixes screen.c, output.c, font.c and glyphs.c
+      *Done:* one header per module: `input.h`, `settings.h` (with the
+      Glk library's `gli_*`, `gcellw`, `tempdir`), `text.h`, `wedge.h`,
+      `picture.h` (illustrator.c; vises.h stays its own, and the Strumpf
+      pictures are static in illustrator.c), `dump.h`, `parts.h`,
+      `runner.h`, `font.h`, `glyphs.h`; `play.h` took playgame.c's and
+      condact.c's (`run_result`), `load.h` `fix_known_games`. `unquill.h`
+      keeps the types, `die`/`quit_game`/`note`/`glk_printf`,
+      `zmem`/`zword`/`dec32`, `mainwin`, the SYS_ numbers, the
+      architectures and the globals. Each .c includes the headers whose
+      names it uses, checked by dropping each one in turn (with
+      `-Wmissing-prototypes`) and keeping those it would not compile
+      without; `screen.h` is named even where `glyphs.h` or `layout.h`
+      bring it.
+- [x] `display.h` mixes screen.c, output.c, font.c and glyphs.c
       declarations; split with §5 and §6.
-- [ ] `unquill.h` includes stdio, stdlib, string, ctype, stdarg, time and
+      *Done:* gone, into `screen.h` (`strbuf`, `Capture`, `screen_row`,
+      the attributes, `put_*`, `status_*`, `sysmess`), `layout.h`,
+      `output.h`, `probe.h`, `words.h`, `font.h`, `glyphs.h` (with
+      `cpc_inks`, which glyphs.c defines) and `chars.h` (`is_letter`,
+      `word_would_fit`, `EM_DASH`, ...). layoutcheck.c includes the four
+      it stands in for.
+- [x] `unquill.h` includes stdio, stdlib, string, ctype, stdarg, time and
       unistd for everyone; parts.c then includes five of them again.
-- [ ] `clock_after_tape`'s prototype sits in the middle of the globals
-      block.
-- [ ] A `make check-headers` target (each header compiles on its own), as
+      *Done:* `unquill.h` includes stdio (`FILE`), stddef and glk.h; each
+      .c names its own, `randomness.h` and `glkstart.h` too. The system
+      headers that only compiled through another's (macOS's strings.h
+      brings string.h) were kept.
+- [x] `clock_after_tape`'s prototype sits in the middle of the globals
+      block. *Done:* it is in play.h with the clock's others.
+- [x] A `make check-headers` target (each header compiles on its own), as
       the Bocfel and Magnetic passes have.
+      *Done:* every ../*.h included twice, with and without SPATTERLIGHT,
+      with the flags of make warnings; `make check` runs it. It found
+      loaders.h using `uchar` without unquill.h.
 
 ## 11. Pictures: `illustrator.c` (1081), `vises.c` (876), `glyphs.c` (874)
 

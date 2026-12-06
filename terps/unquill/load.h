@@ -6,6 +6,8 @@
 #ifndef UNQUILL_LOAD_H
 #define UNQUILL_LOAD_H
 
+#include "unquill.h"
+
 /* Read the game file into zxmemory, by its extension: .z80, .tzx, .tap,
  * .cdt, .dsk, .mgt, .trd, .t64, .d64, or else a .sna, CPCEMU or VICE
  * snapshot. Sets arch, mem_base and mem_size,
@@ -29,5 +31,9 @@ void show_zx_loadscreen(void);
 
 /* That screen, or NULL. */
 const uchar *loaded_screen(void);
+
+/* Fix what is wrong in the games that need it, by their database at
+ * zxptr (gamefix.c). */
+void fix_known_games(ushort zxptr);
 
 #endif

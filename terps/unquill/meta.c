@@ -20,9 +20,13 @@
  * parser: the meta-commands (#undo, #save, ...), the old *F and *O
  * diagnostics, and the prompt after the game ends. */
 
+#include <ctype.h>
+
 #include "unquill.h"
+#include "input.h"
 #include "play.h"
 #include "savefile.h"
+#include "screen.h"
 
 /* Case-insensitively match word (which must be lower-case) at the front of
  * line; return the position just past it on success, or NULL. */

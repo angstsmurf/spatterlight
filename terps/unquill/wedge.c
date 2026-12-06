@@ -54,7 +54,13 @@
 
 #include <stdlib.h>
 #include <string.h>
+
 #include "unquill.h"
+#include "output.h"
+#include "runner.h"
+#include "screen.h"
+#include "text.h"
+#include "wedge.h"
 
 #define WEDGE_DICT	0x6A6E
 #define WEDGE_POINTERS	0x8400

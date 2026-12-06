@@ -20,8 +20,12 @@
 
 #include "unquill.h"
 #include "condact.h"
-#include "display.h"
+#include "dump.h"
+#include "output.h"
+#include "play.h"
+#include "runner.h"
 #include "savefile.h"
+#include "text.h"
 
 int dump_wanted = 0;
 
@@ -174,7 +178,7 @@ void dump_tables(void)
     }
 
     glk_printf("\nSystem messages\n");
-    for (i = 0; i < (dbver > DB_EARLY ? nsys : SYS_EARLY_COUNT); i++)
+    for (i = 0; i < (dbver > DB_EARLY ? nsys : EARLY_SYSMESS); i++)
     {
 	glk_printf("-- system message %d\n", i);
 	dump_text(sysmess_text, (uchar)i);

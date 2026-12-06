@@ -1,11 +1,36 @@
-/* UnQuill: what the play loop (playgame.c) has beside it: the undo ring
- * (undo.c), the meta-commands and the end-of-game prompt (meta.c), and the
- * early runners' clock (clock.c). */
+/* UnQuill: the play loop (playgame.c), the conditions and actions it runs
+ * (condact.c), and what it has beside it: the undo ring (undo.c), the
+ * meta-commands and the end-of-game prompt (meta.c), and the early
+ * runners' clock (clock.c). */
 
 #ifndef UNQUILL_PLAY_H
 #define UNQUILL_PLAY_H
 
 #include "unquill.h"
+
+/* playgame.c */
+void initgame(void);		/* the game's starting state */
+void playgame(void);		/* until the game ends or the player leaves */
+char present(uchar obj);	/* carried, worn or here */
+void listat(uchar loc);		/* the objects at loc */
+uchar autobj(uchar noun);	/* the object AUTOx means, or 0xFF */
+
+/* condact.c */
+uchar condtrue(ushort);		/* an entry's conditions hold */
+ushort cond_end(ushort);	/* past the 0xFF ending the conditions */
+/* What running an entry's actions (runact) or a whole table (doproc) says
+ * the play loop does next. */
+enum run_result {
+    RUN_ON,			/* runact: go on to the next entry; doproc:
+				 * no entry ran, the table fell off its end */
+    RUN_DONE,			/* DONE, or what ends a turn the same way */
+    RUN_DESC,			/* describe the location (DESC, LOAD, ...) */
+    RUN_END			/* the game is over (END) */
+};
+enum run_result runact(ushort, uchar);
+int act_operands(uchar);	/* -1: no action, as dbver numbers them */
+const char *act_name(uchar);	/* its name, or NULL */
+const char *cond_name(uchar);	/* a condition's name, or NULL */
 
 /* undo.c */
 void save_undo(void);		/* once per prompt */

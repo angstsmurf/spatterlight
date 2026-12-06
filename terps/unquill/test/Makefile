@@ -4,7 +4,8 @@
 # and glyphs as hashes.
 #
 #   make            build build/unquill_cli (the target is unquill_cli)
-#   make check      make warnings, build unquill_cli, then run_tests.sh and
+#   make check      make warnings and check-headers, build unquill_cli, then
+#                   run_tests.sh and
 #                   run_pictures.sh
 #                   (games from $UNQUILL_GAMES, colon-separated, or
 #                   games/, which is not in git)
@@ -36,6 +37,9 @@
 #                   on MAME (see mame/mame_pictures.sh)
 #   make warnings   compile every source of the interpreter with -Wall
 #                   -Wextra -Werror, with and without SPATTERLIGHT, no linking
+#   make check-headers
+#                   compile every header on its own, included twice, with
+#                   the flags of make warnings
 #   make clean      remove build/: the objects, the program and the last
 #                   runs' transcripts and pictures (build/out)
 #
@@ -93,8 +97,15 @@ warnings:
 		$(CC) $(INC) -DSPATTERLIGHT $(WFLAGS) -fsyntax-only $$f || exit 1; \
 	done
 
+check-headers:
+	@for h in ../*.h; do \
+		for d in -USPATTERLIGHT -DSPATTERLIGHT; do \
+			printf '#include "%s"\n#include "%s"\n' $$h $$h | \
+			$(CC) $(INC) $$d $(WFLAGS) -fsyntax-only -x c - || \
+			{ echo "check-headers: $$h"; exit 1; }; done; done
+
 check:
-	@$(MAKE) --no-print-directory -j$(JOBS) warnings unquill_cli
+	@$(MAKE) --no-print-directory -j$(JOBS) warnings check-headers unquill_cli
 	./run_tests.sh; t=$$?; JOBS=$(JOBS) ./run_pictures.sh && exit $$t
 
 update: unquill_cli
@@ -132,7 +143,7 @@ findcheck-update:
 # (layout/screens.txt, gathered by layout-collect): the kind of each row
 # against layout/spans.txt.
 LAYOUTCHECK := $(BUILD)/layoutcheck
-$(LAYOUTCHECK): layoutcheck.c ../layout.c ../display.h ../unquill.h | $(OBJDIR)
+$(LAYOUTCHECK): layoutcheck.c ../layout.c ../*.h | $(OBJDIR)
 	$(CC) $(INC) $(CFLAGS) $(WFLAGS) -o $@ layoutcheck.c ../layout.c
 
 layoutcheck: $(LAYOUTCHECK)
@@ -163,6 +174,6 @@ test:
 clean:
 	rm -rf $(BUILD)
 
-.PHONY: unquill_cli check update warnings collect clean pictures pictures-update walk walk-update findcheck findcheck-update layoutcheck layoutcheck-update layout-collect test
+.PHONY: unquill_cli check update warnings check-headers collect clean pictures pictures-update walk walk-update findcheck findcheck-update layoutcheck layoutcheck-update layout-collect test
 
 -include $(OBJ:.o=.d)

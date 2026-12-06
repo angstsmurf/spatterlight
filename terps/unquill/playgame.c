@@ -16,15 +16,25 @@
     Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
-
 /* The play loop: describing a location, the process and response tables,
  * and the parser. What the interpreter answers itself is in meta.c, the
  * undo ring in undo.c, SAVE and LOAD in savefile.c. */
 
+#include <ctype.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "font.h"
+#include "glyphs.h"
+#include "output.h"
+#include "picture.h"
 #include "play.h"
+#include "probe.h"
+#include "randomness.h"
+#include "runner.h"
 #include "savefile.h"
+#include "screen.h"
+#include "text.h"
+#include "wedge.h"
 
 static enum run_result doproc(ushort table, int all, uchar verb, uchar noun);
 static uchar matchword(char **wordbeg);
@@ -63,8 +73,6 @@ char present(uchar obj)
 {
     return is_carried_or_worn(obj) || objpos[obj] == CURLOC;
 }
-
-
 
 /* Object 0 is the light source: with flag 0 set the player is in the dark
  * unless it is here. */
@@ -247,7 +255,6 @@ void playgame(void)
     }
 }
 
-
 /* Whether the vocabulary entry at addr spells word, four characters padded
  * with spaces. Vocabulary is stored complemented. */
 static int vocab_word_is(ushort addr, const char *word)
@@ -303,7 +310,6 @@ static uchar matchword(char **wordbeg)
     }
 }
 
-
 void listat(uchar locno)
 {
 /* List items at location n */
@@ -328,8 +334,6 @@ void listat(uchar locno)
 	}
 }
 
-
-
 /* Does a table entry's word match the word typed? 0xFF in the entry (_)
  * matches any word, or none. 0xFF typed (no word) matches only that: a game
  * may give a real word the number 254 (Earthshock's COLLAR), so "no noun"
@@ -338,9 +342,6 @@ static uchar word_match(uchar typed, uchar entry)
 {
     return (uchar)(entry == 0xFF || entry == typed);
 }
-
-
-
 
 /* Run a table: every entry if `all` (the process table), else those whose
  * words match, until one's actions say to stop. RUN_ON if no entry's
@@ -372,8 +373,6 @@ static enum run_result doproc(ushort table, int all, uchar verb, uchar noun)
     if (done == RUN_ON && td1) done = RUN_DONE;
     return(done);
 }
-
-
 
 uchar autobj(uchar noun)  /* Find object number for AUTOx actions */
 {

@@ -61,11 +61,15 @@
 
 #include <ctype.h>
 #include <dirent.h>
-#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <strings.h>
+
 #include "unquill.h"
+#include "input.h"
+#include "parts.h"
+#include "play.h"
+#include "screen.h"
 
 #define SAVE_TAG "UnQuill"
 #define SAVE_TAG_VERSION 1

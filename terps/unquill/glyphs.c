@@ -3,11 +3,20 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+
 #include "unquill.h"
-#include "display.h"
-#include "zx_title.h"	/* ZXPalette */
 #include "c64_font.h"
 #include "cpc_font.h"
+#include "font.h"
+#include "glyphs.h"
+#include "layout.h"
+#include "runner.h"
+#include "screen.h"
+#include "settings.h"
+#include "zx_title.h"	/* ZXPalette */
 
 /* --- Graphics characters as inline pictures ----------------------------- *
  * The Spectrum prints 128-143 as the ROM's block graphics, quarters of a
@@ -160,7 +169,6 @@ glui32 glyph_uni(uchar ch)
 #ifdef SPATTERLIGHT
 
 #include "gi_blorb.h"
-
 
 #define GLYPH_FIRST   128
 #define GLYPH_COUNT   128	/* the Spectrum's to 173, the C64's to 191, the CPC's to 255 */

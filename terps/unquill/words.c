@@ -6,8 +6,15 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "chars.h"
+#include "probe.h"
+#include "screen.h"
+#include "text.h"
+#include "words.h"
 
 /* --- Words a game runs across the row's end ----------------------------- *
  * A word that ends at the last column has a space added after it, as the

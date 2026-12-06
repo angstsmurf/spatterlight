@@ -13,10 +13,14 @@
 #include <string.h>
 
 #include "unquill.h"
-#include "display.h"
 #include "load.h"
-#include "play.h"
+#include "output.h"
 #include "partflow.h"
+#include "parts.h"
+#include "play.h"
+#include "randomness.h"
+#include "screen.h"
+#include "settings.h"
 
 /* The game file's name, when a later part's file replaced the one given on
  * the command line: ours to free. */

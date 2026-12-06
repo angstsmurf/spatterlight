@@ -6,8 +6,15 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <ctype.h>
+#include <stdlib.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "chars.h"
+#include "glyphs.h"
+#include "layout.h"
+#include "screen.h"
+#include "settings.h"
 
 /* A cell's colours as shown, from its attribute (cap.attr): the one place
  * that knows what the byte means on each machine.

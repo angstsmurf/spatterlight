@@ -6,11 +6,13 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
-#include "unquill.h"
+#include <stdlib.h>
+#include <string.h>
 
-#include "decompressz80.h"	/* ZX_SCREEN_SIZE */
+#include "unquill.h"
 #include "codescan.h"
 #include "cpcfind.h"
+#include "decompressz80.h"	/* ZX_SCREEN_SIZE */
 #include "load.h"
 #include "loaders.h"
 

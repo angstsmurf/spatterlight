@@ -34,8 +34,11 @@
  * what the runner's does (pack_state), and a restart starts them all
  * afresh (initgame). */
 
+#include <string.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "font.h"
+#include "glyphs.h"
 #include "play.h"
 
 #define MAX_UNDOS 64

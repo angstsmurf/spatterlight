@@ -32,13 +32,12 @@
  * engines' (illustrator.c, vises.c), and c64_save_addr in savefile.c,
  * which belongs with the save format. */
 
-#include <stdio.h>
-#include <stdlib.h>
 #include <string.h>
 
 #include "unquill.h"
 #include "codescan.h"
 #include "cpcfind.h"
+#include "runner.h"
 
 struct runner runner;
 
@@ -280,7 +279,6 @@ static int has_extra_nouns(const uchar *buf, size_t len)
     }
     return 0;
 }
-
 
 /* Whether buf holds a CPC runner that starts with the inks of pens 0-3 from
  * 0x1BCC-0x1BCF, just below the database, and the border from 0x1BD0:

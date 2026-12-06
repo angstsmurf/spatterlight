@@ -7,7 +7,14 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
-#include "display.h"
+#include "chars.h"
+#include "glyphs.h"
+#include "layout.h"
+#include "output.h"
+#include "probe.h"
+#include "screen.h"
+#include "text.h"
+#include "words.h"
 
 /* While probing, opch32() and opgfx() print nothing and only note whether a
  * letter went by, and whether two graphics characters came one after the

@@ -12,16 +12,18 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+#include <strings.h>
+#include <sys/stat.h>
+
 #include "unquill.h"
 #include "condact.h"
-#include <sys/stat.h>
-#include <strings.h>
-
-#include "decompressz80.h"
 #include "cpcfind.h"
-
+#include "decompressz80.h"
 #include "load.h"
 #include "loaders.h"
+#include "play.h"
 
 int load_quiet = 0;	/* load_game_file says nothing */
 

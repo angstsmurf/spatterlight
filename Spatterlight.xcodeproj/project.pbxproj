@@ -3348,7 +3348,22 @@
 		AA11UQ000000000000000240 /* partflow.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = partflow.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000105 /* input.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = input.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000106 /* load.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = load.h; sourceTree = "<group>"; };
-		AA11UQ000000000000000107 /* display.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = display.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000242 /* chars.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = chars.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000243 /* dump.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dump.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000244 /* font.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = font.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000245 /* glyphs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = glyphs.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000246 /* input.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = input.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000247 /* layout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = layout.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000248 /* output.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = output.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000249 /* parts.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = parts.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000024A /* picture.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = picture.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000024B /* probe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = probe.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000024C /* runner.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = runner.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000024D /* screen.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = screen.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000024E /* settings.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = settings.h; sourceTree = "<group>"; };
+		AA11UQ00000000000000024F /* text.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = text.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000250 /* wedge.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = wedge.h; sourceTree = "<group>"; };
+		AA11UQ000000000000000251 /* words.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = words.h; sourceTree = "<group>"; };
 		AA11UQ000000000000000110 /* globals.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = globals.c; sourceTree = "<group>"; };
 		AA11US7A09F29EE60083E64E /* illustrator.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = illustrator.c; sourceTree = "<group>"; };
 		AA11UQ000000000000000113 /* gamefix.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = gamefix.c; sourceTree = "<group>"; };
@@ -6203,7 +6218,22 @@
 				AA11UQ000000000000000232 /* settings.c */,
 				AA11UQ000000000000000105 /* input.c */,
 				AA11UQ000000000000000106 /* load.h */,
-				AA11UQ000000000000000107 /* display.h */,
+				AA11UQ000000000000000242 /* chars.h */,
+				AA11UQ000000000000000243 /* dump.h */,
+				AA11UQ000000000000000244 /* font.h */,
+				AA11UQ000000000000000245 /* glyphs.h */,
+				AA11UQ000000000000000246 /* input.h */,
+				AA11UQ000000000000000247 /* layout.h */,
+				AA11UQ000000000000000248 /* output.h */,
+				AA11UQ000000000000000249 /* parts.h */,
+				AA11UQ00000000000000024A /* picture.h */,
+				AA11UQ00000000000000024B /* probe.h */,
+				AA11UQ00000000000000024C /* runner.h */,
+				AA11UQ00000000000000024D /* screen.h */,
+				AA11UQ00000000000000024E /* settings.h */,
+				AA11UQ00000000000000024F /* text.h */,
+				AA11UQ000000000000000250 /* wedge.h */,
+				AA11UQ000000000000000251 /* words.h */,
 				AA11UQ000000000000000110 /* globals.c */,
 				AA11US7A09F29EE60083E64E /* illustrator.c */,
 				AA11UQ000000000000000111 /* vises.c */,

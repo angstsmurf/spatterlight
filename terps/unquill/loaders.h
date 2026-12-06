@@ -7,6 +7,7 @@
 #ifndef UNQUILL_LOADERS_H
 #define UNQUILL_LOADERS_H
 
+#include "unquill.h"
 #include "zxfind.h"
 #include "c64find.h"
 

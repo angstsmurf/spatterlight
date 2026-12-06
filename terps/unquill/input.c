@@ -3,8 +3,12 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include "unquill.h"
-#include "display.h"
-#include <time.h>
+#include "font.h"
+#include "input.h"
+#include "output.h"
+#include "picture.h"
+#include "screen.h"
+#include "settings.h"
 
 /* Counts the player's commands and yes/no answers, so loadgame() can tell
  * whether the player chose to do anything between two LOAD requests. A key

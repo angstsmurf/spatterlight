@@ -17,11 +17,21 @@
 */
 
 #include <ctype.h>
+
 #include "unquill.h"
 #include "condact.h"
-#include "display.h"
+#include "font.h"
+#include "glyphs.h"
+#include "input.h"
+#include "output.h"
 #include "play.h"
+#include "probe.h"
+#include "randomness.h"
+#include "runner.h"
 #include "savefile.h"
+#include "screen.h"
+#include "text.h"
+#include "wedge.h"
 
 /* Early Spectrum games (dbver 0) have no CLS, DROPALL, AUTOx, PAPER, INK,
  * BORDER or PLACE, and PAUSE comes straight after SCORE. */
@@ -539,7 +549,6 @@ enum run_result runact(ushort ccond,uchar noun)
     return(cdone);
 }
 
-
 /* Where an entry's actions start: just past the 0xFF that ends its
  * conditions. The conditions are walked one by one with their operands
  * (two for EQ, GT and LT, one for the rest), as the runner does, since an
@@ -633,5 +642,4 @@ uchar condtrue(ushort ccond)
     }
     return(ctrue);
 }
-
 

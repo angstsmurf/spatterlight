@@ -2,8 +2,13 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <ctype.h>
+#include <string.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "chars.h"
+#include "font.h"
+#include "glyphs.h"
 
 /* --- The game's own character set -------------------------------------- *
  * A later Spectrum game may print in characters of its own. Its runtime
@@ -28,7 +33,6 @@ ushort zx_chars = ZXCHARS_ROM;	/* CHARS, as the game has set it */
 static ushort zx_font7 = 0, zx_font8 = 0;	/* 0: no such code */
 static ushort zx_chars_start = ZXCHARS_ROM;	/* as the game starts */
 static ushort zx_font_var = 0;	/* where the runtime notes PAUSE 7 or 8 */
-
 
 /* Find the runtime's PAUSE 7 and 8 code and the font it starts in. */
 void font_init(void)

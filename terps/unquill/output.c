@@ -5,8 +5,19 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
+#include <string.h>
+
 #include "unquill.h"
-#include "display.h"
+#include "chars.h"
+#include "font.h"
+#include "glyphs.h"
+#include "output.h"
+#include "parts.h"
+#include "probe.h"
+#include "runner.h"
+#include "screen.h"
+#include "words.h"
 
 /* What opch32() last printed: a space, and how many line feeds in a row. */
 static int op_space = 0;
