@@ -6,6 +6,7 @@
 
 #include <errno.h>
 #include <signal.h>
+#include <sys/stat.h>
 #include <unistd.h>
 
 char *autosavedir = NULL;
@@ -273,6 +274,36 @@ NSString *gli_restore_tempfile(NSString *oldpath, NSData *contents, BOOL overwri
     return path;
 }
 
+/* A bookmark for the file at URL. Every autosave archives every open stream,
+   and making a bookmark costs a LaunchServices quarantine lookup and a scan
+   of the mounted volumes (about 150 KB of allocations), so the last one made
+   for each path is kept and handed out again while the same file (device and
+   inode) is at that path. */
+static NSData *gli_file_bookmark(NSURL *URL, NSError **error)
+{
+    static NSMutableDictionary<NSString *, NSArray *> *cache;
+    NSString *path = URL.path;
+    struct stat st;
+    NSArray *key = nil;
+    if (path && stat(path.fileSystemRepresentation, &st) == 0) {
+        key = @[ @((unsigned long long)st.st_dev), @((unsigned long long)st.st_ino) ];
+        NSArray *entry = cache[path];
+        if (entry && [entry[0] isEqual:key])
+            return entry[1];
+    }
+
+    NSData *bookmark = [URL bookmarkDataWithOptions:NSURLBookmarkCreationSuitableForBookmarkFile
+                     includingResourceValuesForKeys:nil
+                                      relativeToURL:nil
+                                              error:error];
+    if (bookmark && key) {
+        if (!cache)
+            cache = [NSMutableDictionary dictionary];
+        cache[path] = @[ key, bookmark ];
+    }
+    return bookmark;
+}
+
 /* Archive the file of a stream or fileref: a bookmark, the URL as a fallback,
    and for a temp file what it holds (see gli_is_tempfile). */
 void gli_encode_file_url(NSCoder *encoder, NSURL *URL)
@@ -281,10 +312,7 @@ void gli_encode_file_url(NSCoder *encoder, NSURL *URL)
         return;
 
     NSError *error = nil;
-    NSData *bookmark = [URL bookmarkDataWithOptions:NSURLBookmarkCreationSuitableForBookmarkFile
-                     includingResourceValuesForKeys:nil
-                                      relativeToURL:nil
-                                              error:&error];
+    NSData *bookmark = gli_file_bookmark(URL, &error);
     if (bookmark)
         [encoder encodeObject:bookmark forKey:@"bookmark"];
     else

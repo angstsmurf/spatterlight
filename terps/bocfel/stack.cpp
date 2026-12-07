@@ -714,18 +714,40 @@ static void write_undo_msav(IO &savefile, SaveStackType type)
     }
 }
 
-static IFF::TypeID write_undo(IO &savefile)
+// The number of bytes write_undo_msav() writes for `type`.
+static uint32_t undo_msav_size(SaveStackType type)
 {
-    write_undo_msav(savefile, SaveStackType::Game);
+    const SaveStack &s = save_stacks[type];
+    uint32_t size = 8; // Version, count
 
-    return IFF::TypeID("Undo");
+    for (const auto &state : s.states) {
+        if (type == SaveStackType::Game) {
+            size += 1;
+        } else if (type == SaveStackType::User) {
+            size += 4 + state.desc.size();
+        }
+
+        size += 4 + state.quetzal.size();
+    }
+
+    return size;
 }
 
-static IFF::TypeID write_msav(IO &savefile)
+// Writes the Undo or MSav chunk straight into `io`, the same bytes
+// write_chunk() would. These chunks hold every state of a save stack (up to
+// half a megabyte, written on each autosave), so building them in a memory
+// buffer first and then copying it cost an allocation per doubling of the
+// buffer and a copy on every turn; their size is known in advance instead.
+static void write_undo_msav_chunk(IO &io, SaveStackType type, IFF::TypeID id)
 {
-    write_undo_msav(savefile, SaveStackType::User);
+    uint32_t size = undo_msav_size(type);
 
-    return IFF::TypeID("MSav");
+    io.write32(id.val());
+    io.write32(size);
+    write_undo_msav(io, type);
+    if ((size & 1) == 1) {
+        io.write8(0); // padding
+    }
 }
 
 template<typename... Types>
@@ -797,8 +819,8 @@ static void save_quetzal(IO &savefile, SaveType savetype, SaveOpcode saveopcode,
         }
 
         if (savetype == SaveType::Autosave || savetype == SaveType::AutosaveLib) {
-            write_chunk(savefile, write_undo);
-            write_chunk(savefile, write_msav);
+            write_undo_msav_chunk(savefile, SaveStackType::Game, IFF::TypeID("Undo"));
+            write_undo_msav_chunk(savefile, SaveStackType::User, IFF::TypeID("MSav"));
             write_chunk(savefile, random_write_rand);
         }
 

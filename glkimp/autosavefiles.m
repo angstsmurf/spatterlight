@@ -2,8 +2,11 @@
 
 #import <Foundation/Foundation.h>
 
+#include <errno.h>
+#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <unistd.h>
 
 #include "glkimp.h"
 #include "fileref.h"
@@ -75,32 +78,39 @@ void gli_autosave_discard(const char *gamepath)
 }
 
 /* Move any current "final" file to its -bak name and the freshly written
- * temp file into the final position. */
+ * temp file into the final position.
+ *
+ * Plain rename(2), not -[NSFileManager replaceItemAtURL:...]: that one
+ * asks LaunchServices and NetFS about the volume on every call (about
+ * 150 KB of allocations and a scan of the mounted file systems), and this
+ * runs twice a turn. All three names are in the same directory, so each
+ * rename is atomic. */
 static bool move_into_place(NSString *dirname, NSString *tmpname,
                             NSString *finalname, NSString *bakname)
 {
-    NSFileManager *fileManager = [NSFileManager defaultManager];
-    NSString *tmppath = [dirname stringByAppendingPathComponent:tmpname];
-    NSString *finalpath = [dirname stringByAppendingPathComponent:finalname];
-    NSString *bakpath = [dirname stringByAppendingPathComponent:bakname];
+    /* fileSystemRepresentation buffers live as long as the autorelease
+     * pool the callers run in. */
+    const char *tmppath = [dirname stringByAppendingPathComponent:tmpname].fileSystemRepresentation;
+    const char *finalpath = [dirname stringByAppendingPathComponent:finalname].fileSystemRepresentation;
+    const char *bakpath = [dirname stringByAppendingPathComponent:bakname].fileSystemRepresentation;
 
-    /* With no final file to back up, the replace below would leave a
-     * stale -bak from an earlier turn for roll_back to find. */
-    [fileManager removeItemAtPath:bakpath error:nil];
+    /* With no final file to back up, a stale -bak from an earlier turn
+     * would be left for roll_back to find. */
+    unlink(bakpath);
 
     /* The backup must outlive the call: roll_back needs it if the other
-     * file of the pair cannot follow. */
-    NSError *error = nil;
-    if (![fileManager replaceItemAtURL:[NSURL fileURLWithPath:finalpath isDirectory:NO]
-                         withItemAtURL:[NSURL fileURLWithPath:tmppath isDirectory:NO]
-                        backupItemName:bakname
-                               options:NSFileManagerItemReplacementWithoutDeletingBackupItem
-                      resultingItemURL:nil
-                                 error:&error]) {
-        NSLog(@"autosave: could not move %@ to final position: %@", tmpname, error);
+     * file of the pair cannot follow. No final file (the first autosave)
+     * means no backup. */
+    if (rename(finalpath, bakpath) != 0 && errno != ENOENT) {
+        NSLog(@"autosave: could not back up %@: %s", finalname, strerror(errno));
+        return false;
+    }
+
+    if (rename(tmppath, finalpath) != 0) {
+        NSLog(@"autosave: could not move %@ to final position: %s", tmpname, strerror(errno));
         /* Put the old file back so the previous autosave stays usable.
-         * This fails harmlessly if the final file was never moved away. */
-        [fileManager moveItemAtPath:bakpath toPath:finalpath error:nil];
+         * This fails harmlessly if there was no old file. */
+        rename(bakpath, finalpath);
         return false;
     }
     return true;
