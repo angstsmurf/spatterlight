@@ -393,6 +393,35 @@ void forget_sent_images(void) {
 static int flushed_pixmap_x = 0;
 static float flushed_pixmap_width = 0;
 
+// Zork Zero's map and encyclopedia are each composed in the pixmap from a
+// fixed frame picture with nothing that grows to fill a tall window or gives
+// way in a short one, so in a window wider than their proportions (16:10, at
+// square pixels) their bottom rows would be cut off: the name of the floor
+// on the map, the foot of the encyclopedia's frame and of its text. They are
+// shrunk to the window's height instead and centred. The game still works
+// in the full-width coordinates; pixmap_click_to_game() maps clicks back
+// into them, and the encyclopedia's text window is placed with the same
+// fit. (The title screen and the rebuses, single pictures, are drawn by
+// draw_centered_title_image(), which fits them already.)
+//
+// Returns the factor, at most 1, by which a pixmap `rows` rows tall is
+// shrunk on the current screen, and sets *x to its left edge. A pixmap is
+// never shorter than a new one, so neither is `rows`: that lets a caller
+// with no pixmap at hand pass the height of the picture that will fill it.
+float fit_fullscreen_pixmap(int rows, int *x) {
+    *x = 0;
+    rows = std::max(rows, kInitialPixmapRows);
+    if (!is_spatterlight_zork0 || (screenmode != MODE_MAP && screenmode != MODE_SLIDESHOW) ||
+        rows <= 0 || hw_screenwidth <= 0 || gscreenh <= 0)
+        return 1.0;
+    float height = (float)gscreenw / pixelwidth * rows / hw_screenwidth;
+    if (height <= gscreenh)
+        return 1.0;
+    float shrink = gscreenh / height;
+    *x = std::lround(gscreenw * (1 - shrink) / 2);
+    return shrink;
+}
+
 // Commit the accumulated pixmap to the Glk graphics window: hand it to
 // the image cache under one of the pixmap ring's resource numbers (see
 // send_pixmap()) and stretch-blit it to fill the destination. If
@@ -409,23 +438,13 @@ void flush_bitmap(winid_t winid) {
         return;
     }
 
-    // Stretch the pixmap to the full window width; its height follows from
-    // the number of pixmap rows and the pixel aspect ratio.
-    float width = gscreenw;
+    int x;
+    float shrink = fit_fullscreen_pixmap(pixmap.rows(), &x);
+    // Stretch the pixmap to the full window width (times the shrink); its
+    // height follows from the number of pixmap rows and the pixel aspect
+    // ratio.
+    float width = gscreenw * shrink;
     float height = width / pixelwidth * pixmap.rows() / pixmap.width_px;
-    int x = 0;
-    // The Zork Zero map is one fixed picture with nothing that grows to
-    // fill a tall window or gives way in a short one, so in a window wider
-    // than its proportions (16:10, at square pixels) its bottom rows, the
-    // name of the floor among them, would be cut off. Shrink it to the
-    // window's height instead and centre it; the game still works in the
-    // full-width coordinates, which pixmap_click_to_game() maps clicks
-    // back into.
-    if (is_spatterlight_zork0 && screenmode == MODE_MAP && height > gscreenh && gscreenh > 0) {
-        width *= gscreenh / height;
-        height = gscreenh;
-        x = std::lround((gscreenw - width) / 2);
-    }
 
     glk_window_set_background_color(winid, user_selected_background);
     // A move of the left edge uncovers what was drawn beside it.

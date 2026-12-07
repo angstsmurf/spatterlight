@@ -1158,8 +1158,14 @@ static void adjust_encyclopedia_text_window(void) {
     // V_REFRESH restores the normal hints when the screen is dismissed.
     glk_stylehint_set(wintype_TextBuffer, style_Normal, stylehint_TextColor, encycl_fgnd);
     glk_stylehint_set(wintype_TextBuffer, style_Normal, stylehint_BackColor, encycl_bgnd);
-    v6_define_window(&Z0_ENCYCLOPEDIA_WINDOW, x * imagescalex, y * imagescaley, width * imagescalex,
-                     height * imagescaley);
+    // Where flush_bitmap() puts the frame, which in a wide window is shrunk
+    // and centred. Worked out from the frame's own height, as the pixmap may
+    // not be drawn yet (after an autorestore, say).
+    int border_width, border_height, left;
+    get_image_size(zorkzero_encyclopedia_border, &border_width, &border_height);
+    float shrink = fit_fullscreen_pixmap(border_height, &left);
+    v6_define_window(&Z0_ENCYCLOPEDIA_WINDOW, left + x * imagescalex * shrink, y * imagescaley * shrink,
+                     width * imagescalex * shrink, height * imagescaley * shrink);
     win_setbgnd(Z0_ENCYCLOPEDIA_WINDOW.id->peer, encycl_bgnd);
     win_refresh(Z0_ENCYCLOPEDIA_WINDOW.id->peer, 0, 0);
 }
@@ -1403,10 +1409,7 @@ static bool redraw_slideshow_on_resize(void) {
         glk_window_clear(graphics_fg_glk);
         draw_centered_title_image(current_picture);
     } else if (is_zorkzero_rebus_image(current_picture)) {
-        clear_image_buffer();
-        ensure_pixmap(current_graphics_buf_win);
-        draw_to_pixmap_unscaled(current_picture, 0, 0);
-        flush_bitmap(current_graphics_buf_win);
+        draw_centered_title_image(current_picture);
         return true;
     }
     return false;
@@ -1716,9 +1719,11 @@ static void display_fullscreen_picture(int x, int y) {
         return;
     }
 
-    // Rebus image (the remaining case in this branch).
-    draw_to_buffer(current_graphics_buf_win, current_picture, x, y);
-    flush_bitmap(current_graphics_buf_win);
+    // Rebus image (the remaining case in this branch). Each is one picture
+    // the size of the whole screen, so like the title it is drawn straight
+    // into the window, as large as fits and centred, without the pixmap.
+    glk_window_clear(current_graphics_buf_win);
+    draw_centered_title_image(current_picture);
 }
 
 // Draws a picture in a text buffer window, as a margin image that the text
