@@ -223,6 +223,18 @@ def clean_autosave(terp, signature):
     shutil.rmtree(autosave_dir(terp, signature), ignore_errors=True)
 
 
+def clean_named_files(terp, names):
+    """Delete files a game makes with glk_fileref_create_by_name, which land
+    in the terp's own folder, outside the autosave folder, and so outlive
+    clean_autosave()."""
+    for name in names:
+        try:
+            os.remove(os.path.join(APP_SUPPORT, TERPS[terp_name(terp)][0],
+                                   name))
+        except FileNotFoundError:
+            pass
+
+
 def split_script(script, cuts):
     """Cut a script into sessions after the given counts of entries."""
     sessions, cur = [], []
@@ -284,12 +296,21 @@ def case_equivalence(terp, case, res, verbose):
     sig = "autosave-test-%s-%s" % (terp_name(terp), case["name"])
     seed = case.get("seed_input", False)
 
+    named = case.get("named_files", [])
+
     with tempfile.TemporaryDirectory() as work:
         clean_autosave(terp, sig)
+        clean_named_files(terp, named)
         control = run_session(terp, game, script, sig, work)
         check_process(res, control, "control")
         check_pair(res, terp, sig, "control")
         clean_autosave(terp, sig)
+        # Both runs must start without the named files, or the second one
+        # finds what the first left (autosavetest's filestream test then
+        # prints "(Deleting existing file: autofile)" in one run only).
+        # They are kept between the split run's sessions, as they would be
+        # across a relaunch.
+        clean_named_files(terp, named)
         _, want = control.chunks()
         for text in case.get("expect", []):
             if text not in "".join(want):
@@ -528,7 +549,8 @@ def build_cases(stage):
     equiv("glulxe", "autosavetest", os.path.join(UIGAMES,
                                                  "autosavetest.gblorb"),
           AUTOSAVETEST_SCRIPT, [1, 2, 7, 20, 23, 27, 30, 45, 49],
-          seed_input=True, mask=AUTOSAVETEST_MASK)
+          seed_input=True, mask=AUTOSAVETEST_MASK,
+          named_files=["autofile.txt", "autofref.txt"])
     equiv("glulxe", "sensory-every-command", SENSORY, SENSORY_SCRIPT[:8],
           every(SENSORY_SCRIPT[:8]), seed_input=True)
 
