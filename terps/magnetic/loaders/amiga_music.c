@@ -614,13 +614,19 @@ static void put32(type8 *p, type32 v)
 	put16(p + 2, v >> 16);
 }
 
-static type8 *wave(const short *sound, size_t frames, type32 *length)
+/* Makes the first frames of m->sound a WAV file, in the same block, which
+   it takes from m: the tunes are tens of megabytes, and a copy would
+   double that. */
+static type8 *wave(struct music *m, size_t frames, type32 *length)
 {
 	size_t bytes = frames * 4, i;
-	type8 *out = malloc(44 + bytes);
+	type8 *out = realloc(m->sound, 44 + bytes);
 
 	if (!out)
 		return 0;
+	m->sound = 0;
+	m->room = 0;
+	memmove(out + 44, out, bytes);
 	memcpy(out, "RIFF", 4);
 	put32(out + 4, (type32)(36 + bytes));
 	memcpy(out + 8, "WAVEfmt ", 8);
@@ -633,8 +639,14 @@ static type8 *wave(const short *sound, size_t frames, type32 *length)
 	put16(out + 34, 16);         /* bits a sample */
 	memcpy(out + 36, "data", 4);
 	put32(out + 40, (type32)bytes);
+	/* Little-endian, whatever the order of the host. */
 	for (i = 0; i < frames * 2; i++)
-		put16(out + 44 + i * 2, (type32)(unsigned short)sound[i]);
+	{
+		short sample;
+
+		memcpy(&sample, out + 44 + i * 2, sizeof(sample));
+		put16(out + 44 + i * 2, (type32)(unsigned short)sample);
+	}
 	*length = (type32)(44 + bytes);
 	return out;
 }
@@ -817,7 +829,7 @@ type8 *amiga_title_music(const type8 *disk, size_t disk_size,
 				repeat_from = quietest_seam(m, repeat_from);
 				keep = m->frames;
 			}
-			out = wave(m->sound, keep, length);
+			out = wave(m, keep, length);
 			if (out && repeats)
 				*repeat = (type32)(44 + repeat_from * 4);
 		}
