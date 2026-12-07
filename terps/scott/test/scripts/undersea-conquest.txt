@@ -1,5 +1,25 @@
+get tickets
+north
+look window
+get board
+hit bum
+west
+east
+south
+east
+look porter
+look suitcase
+get suitcase
+south
+get book
+flip pages
+north
+west
 north
 east
 go cab
 pay driver
+inventory
 look
+score
+help

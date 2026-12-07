@@ -356,15 +356,15 @@ fiad-mystery	fiad-mystery	mystery.fiad	0a2bd650bd15a44c4c6389edf081174a5dd318f7d
 fiad-world-dest	fiad-world-dest	world-dest.fiad	eb10e04f0332ad96ab97b7e5a48b9e2c019eaf4a4c290172ea04c12f201460a0		TI-99/4A FIAD file, World Destruction
 fiad-twist	fiad-twist	twist.fiad	8b07740717297dcf89de5fb66eb7ec03839dfc0fa5f29e6c327c6816c1a1a6a1		TI-99/4A FIAD file, 1988 Oliver's Twist - Mickey Schmitt_Lynn Gardner; redrawn ! and " glyphs, found by the second header signature
 dat-golden-baton	dat-golden-baton	1_baton.dat	747c32f3ea33f650afdf449ddb6779174e9c97d1a062e56592d419d196978743		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
-dat-time-machine	dat-time-machine	2_timemachine.dat	f672593358c609a02fee7244fe6d2ec303ce24364b0ed510bcb15cda2eca9b97		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
+dat-time-machine	dat-time-machine	2_timemachine.dat	f672593358c609a02fee7244fe6d2ec303ce24364b0ed510bcb15cda2eca9b97		Plain ScottFree .dat, Mysterious Adventure converted from the ZX Spectrum data
 dat-arrow-of-death-part-1	dat-arrow-of-death-part-1	3_arrow1.dat	b5f98a0da6f4f4366f785d82e1238e9a50a6380ea76999f0c719084a3ba0d972		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
 dat-arrow-of-death-part-2	dat-arrow-of-death-part-2	4_arrow2.dat	eaad6bc4f94c5bdf0ad38cb692c22db61139823d6f2fa058ce722a5ed52fa414		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
-dat-escape-from-pulsar-7	dat-escape-from-pulsar-7	5_pulsar7.dat	93721a0213ec25e0fe62f8ca492cc9fa8190443147208b0e10affec6cb610852		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
-dat-circus	dat-circus	6_circus.dat	3ee953a6b69956464b98f23768a0fe5b15394232e6915c8803d58c1811eb57eb		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
+dat-escape-from-pulsar-7	dat-escape-from-pulsar-7	5_pulsar7.dat	93721a0213ec25e0fe62f8ca492cc9fa8190443147208b0e10affec6cb610852		Plain ScottFree .dat, Mysterious Adventure converted from the ZX Spectrum data
+dat-circus	dat-circus	6_circus.dat	3ee953a6b69956464b98f23768a0fe5b15394232e6915c8803d58c1811eb57eb		Plain ScottFree .dat, Mysterious Adventure converted from the ZX Spectrum data
 dat-feasibility-experiment	dat-feasibility-experiment	7_feasibility.dat	4992e65695bd1982182eeea4e9448a73110b79042ac89d5851eabd7d68e9a6c4		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
-dat-wizard-of-akyrz	dat-wizard-of-akyrz	8_akyrz.dat	46fa29f11be3141a9b4ebb5714e099bf6c0ba975d1154626b23d417072b79964		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
+dat-wizard-of-akyrz	dat-wizard-of-akyrz	8_akyrz.dat	46fa29f11be3141a9b4ebb5714e099bf6c0ba975d1154626b23d417072b79964		Plain ScottFree .dat, Mysterious Adventure converted from the ZX Spectrum data
 dat-perseus-and-andromeda	dat-perseus-and-andromeda	9_perseus.dat	050111b15a6f8abe3df9c996bb63ef07644e94ef383fec6c986ebbadf19c2cdf		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
-dat-ten-little-indians	dat-ten-little-indians	A_tenlittleindians.dat	64ccc01fb56b552dc91a7c0153d443b17d3e21bed94791ed287d7fe971175b6c		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
+dat-ten-little-indians	dat-ten-little-indians	A_tenlittleindians.dat	64ccc01fb56b552dc91a7c0153d443b17d3e21bed94791ed287d7fe971175b6c		Plain ScottFree .dat, Mysterious Adventure converted from the ZX Spectrum data
 dat-waxworks	dat-waxworks	B_waxworks.dat	da32b53fecc0d6bcaf3ab77ec4a72e81876a6b06b603d9b742b112ff7fb08bb5		Plain ScottFree .dat, Mysterious Adventure converted from the C64 data
 dat-adventureland	dat-adventureland	adv01.dat	b6f9293bd3cf2759d2240d2ac9a2b55877d71d0d242116f816fe29b3c619dedf		Plain ScottFree .dat, Adventureland v4.16 (IF Archive scott-adams/games/scottfree)
 dat-pirate-adventure	dat-pirate-adventure	adv02.dat	e8f5099105147503be7d2dd663f3782573957eb5c8fee390722e17ca634728ce		Plain ScottFree .dat, Pirate Adventure v4.08 (IF Archive scott-adams/games/scottfree)
@@ -393,4 +393,5 @@ dat-romulan-adventure	dat-romulan-adventure	romulan.dat	74867ef0c0fda5f3a46918f4
 dat-top-secret-adventure	dat-top-secret-adventure	secret.dat	9ed57c89eaed6364e74a411d77680005aa24568e917d160fe3f988c02ab7ffff		Plain ScottFree .dat, Top Secret Adventure, Jim Veneskey (IF Archive scott-adams/games/scottfree)
 dat-gamma-world	dat-gamma-world	GAMMA.DAT	cfc2a618084a0b56bc425dd41dea662daaff7e865207bed0cd35a3fe42ef1437		Plain ScottFree .dat, Gamma World, Jim Veneskey (IF Archive scott-adams/games/scottfree)
 dat-marooned	dat-marooned	MAROONED.DAT	ae5e2271a77f76c6d0f1571035f675754a04dcb8368abd5942bf42d68cc2b8e2		Plain ScottFree .dat, Marooned, Kim Watt (IF Archive scott-adams/games/scottfree)
+dat-marooned-repaired	dat-marooned-repaired	ADVENT.D2	871840195896e8a8416a7c5c3a0a80943ae6319368e6abbd3bd0eafe23d9ac3c		Plain ScottFree .dat, Marooned, Kim Watt, the database repaired by exploradorrpg in 2025 (ADVENT/D2 of the LDOS disk ldMAR.dmk, Renga in Blue)
 dat-undersea-conquest	dat-undersea-conquest	CONQUEST.DAT	9745dcc93228636cf2b4ec4d75f2646bd0bdcd721e508f9634e836ed1e887b50		Plain ScottFree .dat, Undersea Conquest part I, Marc Mandel (IF Archive scott-adams/games/scottfree)

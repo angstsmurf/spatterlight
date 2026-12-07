@@ -69,8 +69,8 @@ def write_table(pairs):
 
 
 # The scripts that need the random numbers they were written with (README.md).
-OLD_RANDOM = {"hulk", "robin-of-sherwood", "seas-of-blood-c64", "seas-of-blood-zx",
-              "the-count", "waxworks"}
+OLD_RANDOM = {"hulk", "hulk-uk", "robin-of-sherwood", "seas-of-blood-c64", "seas-of-blood-zx",
+              "the-count", "the-count-ti99", "bunyon-the-count", "waxworks"}
 
 
 def transcript(binary, script, row, keys, games):

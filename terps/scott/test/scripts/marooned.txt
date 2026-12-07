@@ -1,0 +1,90 @@
+take seats
+s
+wear knapsack
+open box
+look box
+get cutters
+pull cable
+turn knob
+look door
+get plans
+n
+look around
+connect cord
+to ring
+open door
+drop parachute
+dive
+chop lock
+with cutters
+open chest
+look chest
+get coins
+drop cutters
+swim
+swim
+swim
+dig
+with hands
+look hole
+get flashlight
+look preserver
+load flashlight
+with batteries
+go forest
+climb tree
+look around
+swing vine
+look around
+swing vine
+go ocean
+swim
+swim
+swim
+climb coconut
+get leaves
+d
+climb palm
+get leaves
+d
+n
+frisk man
+get string
+move man
+empty bag
+w
+make hut
+go hut
+drop plans
+drop coins
+w
+n
+get pearls
+s
+light flashlight
+go cave
+go hole
+go hole
+look around
+reach hole
+get diamond
+chop diamond
+with chisel
+get diamond
+get diamond
+s
+s
+s
+w
+go w
+dig
+get treasure
+go hut
+drop pearls
+drop diamond
+drop diamond
+drop treasure
+score
+look light
+look light
+score

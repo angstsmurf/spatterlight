@@ -1,0 +1,162 @@
+dig sand
+with hands
+look hole
+get bottle
+s
+go volcano
+go volcano
+drop bottle
+go lake
+swim
+get bottle
+go cave
+empty bottle
+e
+drop bottle
+go lake
+swim west
+go crevice
+jump
+e
+e
+go tree
+get coconuts
+d
+wait
+drop coconuts
+get log
+w
+s
+go volcano
+get bottle
+go lake
+swim west
+drop log
+go crevice
+jump
+e
+d
+get water
+s
+s
+go volcano
+drop bottle
+go lake
+swim west
+get log
+e
+swim
+get bottle
+go cave
+go crevice
+empty bottle
+look
+look
+look
+look
+look
+get salt
+go crevice
+drop salt
+get rum
+e
+go lake
+drop log
+hold breath
+swim east
+swim north
+get knife
+get block
+swim up
+get log
+swim west
+wait
+wait
+sleep
+drop bottle
+drop knife
+drop block
+e
+swim
+u
+go lake
+swim west
+get bottle
+get knife
+get block
+go crevice
+jump
+e
+cut vines
+get vines
+e
+get log
+get coconuts
+w
+d
+drop log
+s
+s
+get log
+n
+d
+build raft
+go raft
+look
+paddle
+go atoll
+wait
+give bottle
+get bandanna
+get note
+read note
+go raft
+paddle
+go beach
+go cave
+with coconuts
+go crevice
+n
+w
+go force
+go force
+e
+s
+s
+s
+go raft
+look
+look
+look
+look
+paddle
+go tidepool
+drop knife
+drop coconuts
+s
+s
+go volcano
+go cave
+go opening
+s
+n
+dig
+with hands
+get wire
+w
+d
+go crevice
+n
+e
+s
+with wire
+n
+w
+s
+e
+push button
+w
+n
+w
+say free
+go force

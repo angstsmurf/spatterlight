@@ -26,6 +26,7 @@ push rod
 pull rod
 push rod
 touch plastic
+
 wear suit
 go light
 get painting
@@ -41,6 +42,7 @@ drop sculpture
 pull rod
 push rod
 touch plastic
+
 wear belt
 drop shovel
 twist buckle
@@ -61,10 +63,12 @@ get phaser
 to stun
 pull rod
 touch plastic
+
 push rod
 pull rod
 push rod
 touch plastic
+
 go light
 dig
 get pick
@@ -79,6 +83,7 @@ go light
 pull rod
 push rod
 touch plastic
+
 wear suit
 go light
 drop hound
@@ -101,8 +106,10 @@ get belt
 get painting
 pull rod
 touch plastic
+
 push rod
 touch plastic
+
 wear suit
 go light
 u

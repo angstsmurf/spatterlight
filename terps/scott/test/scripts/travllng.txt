@@ -30,6 +30,9 @@ pro con
 swi off
 d
 w
+w
+get div
+e
 go doo
 drop par
 go hel
@@ -41,3 +44,32 @@ ope hat
 plu in
 swi bla
 lif off
+swi gre
+thr key
+swi red
+drop div
+drop she
+go hol
+look
+swi yel
+look
+go hol
+look
+get div
+get she
+get bat
+put dow
+go out
+go bus
+s
+e
+e
+go lak
+wea div
+div
+swi on
+pro con
+look
+swi gro
+look
+hon
