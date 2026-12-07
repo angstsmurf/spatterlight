@@ -22,9 +22,8 @@ directory. A part that
 saves its position at the end is followed by the next one, which loads it. When
 any other part ends, the interpreter asks whether to load the next.
 
-Each source file opens with a comment saying what it holds. TODO.md says
-what has been done to the code and what is left, and test/ has the
-transcript tests:
+Each source file opens with a comment saying what it holds, and test/ has
+the transcript tests:
 make -C test check (see test/Makefile and test/manifest.tsv). The games are
 not in git: make -C test collect FROM=folder copies the pinned ones found
 under a folder into test/games/, which git ignores.

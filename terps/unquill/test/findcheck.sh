@@ -11,9 +11,8 @@
 # texts is kept as a sha256. A file the loader rejects gives its error.
 #
 # The result, one block per distinct file (by sha256, so it doesn't
-# matter where the file is), is compared with findcheck.txt. It is meant
-# to pin what the loader refactors (TODO-refactor.md §1-§3) must not
-# change, and is much faster than the walkthroughs.
+# matter where the file is), is compared with findcheck.txt. It pins what
+# the loaders find, and is much faster than the walkthroughs.
 #
 #   findcheck.sh [--update] [folder ...]
 #

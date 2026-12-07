@@ -2,8 +2,9 @@
  *
  * Each repair is made only where there is a working release or copy to
  * follow, or where the fix is plain from the game itself; a game whose
- * repair would be a guess is left alone (TODO.md lists them). Most are a
- * few bytes changed.
+ * repair would be a guess is left alone (its row in
+ * test/walkthroughs.tsv is partial, and its note says what is wrong). Most
+ * are a few bytes changed.
  *
  * Two C64 games lack response entries outright, and get them in a new copy
  * of the response table:
