@@ -34,6 +34,7 @@
     really a 16-bit unsigned integer type, and glsi16 to make sure
     it's really a 16-bit signed integer type. If they're not, horrible
     things will happen. */
+#include <stddef.h>
 #include <stdint.h>
 typedef uint16_t glui16;
 typedef int16_t glsi16;
@@ -77,6 +78,11 @@ typedef int16_t glsi16;
    operations, which will have to read the original state off disk
    every time. */
 #define SERIALIZE_CACHE_RAM (1)
+
+/* Spatterlight: with SERIALIZE_CACHE_RAM, map that original state of RAM
+   from the game file (spatterstart.m) instead of copying it into memory.
+   Comment this definition to copy it as usual. */
+#define SERIALIZE_CACHE_RAM_MAPPED (1)
 
 /* Some macros to read and write integers to memory, always in big-endian
    format. */
@@ -169,6 +175,12 @@ typedef struct operandlist_struct {
 extern int vm_exited_cleanly;
 extern strid_t gamefile;
 extern glui32 gamefile_start, gamefile_len;
+#ifdef SERIALIZE_CACHE_RAM_MAPPED
+/* spatterstart.m */
+extern unsigned char *spatterglk_map_gamefile(glui32 pos, glui32 len,
+  void **map, size_t *maplen);
+extern void spatterglk_unmap_gamefile(void *map, size_t maplen);
+#endif /* SERIALIZE_CACHE_RAM_MAPPED */
 extern char *init_err, *init_err2;
 
 extern unsigned char *memmap;

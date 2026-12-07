@@ -17,6 +17,10 @@
 #include "glulxe.h"
 #include "autosavefiles.h"
 
+#include <sys/mman.h>
+#include <sys/stat.h>
+#include <unistd.h>
+
 #if VM_DEBUGGER
 /* This header file may come with the Glk library. If it doesn't, comment
  out VM_DEBUGGER in glulxe.h -- you won't be able to use debugging. */
@@ -836,3 +840,35 @@ static void recover_library_state(LibraryState *library_state)
 
 @end
 
+
+/* Maps len bytes of the game file, from pos, read-only, for serial.c's
+   ramcache. Returns a pointer to the first byte, and in *map and *maplen
+   what to pass to spatterglk_unmap_gamefile(); or NULL, if the file cannot
+   be mapped or is shorter than that, and serial.c then reads a copy as
+   usual. Mapping a file that is too short would turn reads past its end
+   into a crash. */
+unsigned char *spatterglk_map_gamefile(glui32 pos, glui32 len, void **map, size_t *maplen)
+{
+    *map = NULL;
+    *maplen = 0;
+    if (!gamefile || gamefile->type != strtype_File || !gamefile->file || len == 0)
+        return NULL;
+    int fd = fileno(gamefile->file);
+    struct stat st;
+    if (fd < 0 || fstat(fd, &st) != 0 || (off_t)pos + len > st.st_size)
+        return NULL;
+    off_t page = (off_t)getpagesize();
+    off_t start = (off_t)pos / page * page;
+    size_t length = (size_t)((off_t)pos - start) + len;
+    void *addr = mmap(NULL, length, PROT_READ, MAP_PRIVATE, fd, start);
+    if (addr == MAP_FAILED)
+        return NULL;
+    *map = addr;
+    *maplen = length;
+    return (unsigned char *)addr + ((off_t)pos - start);
+}
+
+void spatterglk_unmap_gamefile(void *map, size_t maplen)
+{
+    munmap(map, maplen);
+}

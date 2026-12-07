@@ -39,6 +39,12 @@ static unsigned char **undo_chain = NULL;
 /* This will contain a copy of RAM (ramstate to endmem) as it exists
    in the game file. */
 static unsigned char *ramcache = NULL;
+#ifdef SERIALIZE_CACHE_RAM_MAPPED
+/* The mapping ramcache points into, when it is mapped from the game file
+   rather than copied (see spatterglk_map_gamefile()). */
+static void *ramcache_map = NULL;
+static size_t ramcache_maplen = 0;
+#endif /* SERIALIZE_CACHE_RAM_MAPPED */
 #endif /* SERIALIZE_CACHE_RAM */
 
 static glui32 write_memstate(dest_t *dest);
@@ -76,7 +82,18 @@ int init_serial()
   {
     glui32 len = (endmem - ramstart);
     glui32 res;
-    ramcache = (unsigned char *)glulx_malloc(sizeof(unsigned char *) * len);
+#ifdef SERIALIZE_CACHE_RAM_MAPPED
+    /* Map the RAM bytes of the game file instead of copying them. Only
+       the bytes before endgamefile are ever read. Clean pages of a
+       mapped file can be dropped and read again, so unlike a copy they
+       do not add to the footprint, which saves the whole RAM size (over
+       5 MB in large Inform 7 games). */
+    ramcache = spatterglk_map_gamefile(gamefile_start+ramstart,
+      endgamefile-ramstart, &ramcache_map, &ramcache_maplen);
+    if (ramcache)
+      return TRUE;
+#endif /* SERIALIZE_CACHE_RAM_MAPPED */
+    ramcache = (unsigned char *)glulx_malloc(sizeof(unsigned char) * len);
     if (!ramcache)
       return FALSE;
     glk_stream_set_position(gamefile, gamefile_start+ramstart, seekmode_Start);
@@ -107,6 +124,14 @@ void final_serial()
 
 #ifdef SERIALIZE_CACHE_RAM
   if (ramcache) {
+#ifdef SERIALIZE_CACHE_RAM_MAPPED
+    if (ramcache_map) {
+      spatterglk_unmap_gamefile(ramcache_map, ramcache_maplen);
+      ramcache_map = NULL;
+      ramcache_maplen = 0;
+    }
+    else
+#endif /* SERIALIZE_CACHE_RAM_MAPPED */
     glulx_free(ramcache);
     ramcache = NULL;
   }
@@ -604,7 +629,12 @@ static int write_buffer(dest_t *dest, unsigned char *ptr, glui32 len)
 {
   if (dest->ismem) {
     if (dest->pos+len > dest->size) {
+      /* Grow by doubling, so that an undo save of n bytes takes a few
+         reallocs rather than n/1024 of them. perform_saveundo() trims
+         the buffer to its final size. */
       dest->size = dest->pos+len+1024;
+      if (dest->size < 2 * dest->pos)
+        dest->size = 2 * dest->pos;
       if (!dest->ptr) {
         dest->ptr = glulx_malloc(dest->size);
       }
