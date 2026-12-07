@@ -301,8 +301,8 @@ static uint8_t *ReadRTPIDictionary(const GameInfo *info, uint8_t *ptr, uint8_t *
     /* Initialize all slots to "." (the Scott Adams placeholder for
        empty/unused dictionary entries). */
     for (int i = 0; i < nw + RTPI_DICT_PADDING; i++) {
-        Verbs[i] = ".";
-        Nouns[i] = ".";
+        Verbs[i] = DatabasePlaceholder;
+        Nouns[i] = DatabasePlaceholder;
     }
 
     for (int wordnum = 0; wordnum <= nv + nn; wordnum++) {

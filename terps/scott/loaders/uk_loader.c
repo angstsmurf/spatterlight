@@ -173,8 +173,8 @@ static uint8_t *ReadDictionary(const GameInfo *info, uint8_t *ptr)
     int nn = info->number_of_nouns;
 
     for (int i = 0; i < info->number_of_words + 2; i++) {
-        Verbs[i] = ".";
-        Nouns[i] = ".";
+        Verbs[i] = DatabasePlaceholder;
+        Nouns[i] = DatabasePlaceholder;
     }
 
     for (int wordnum = 0; wordnum <= nv + nn; wordnum++) {
@@ -588,6 +588,22 @@ static int ReadTerminatedStrings(uint8_t **ptr, const char **dest, int max_count
     return count;
 }
 
+/* The direction names of the game, which are put in sys[]. They are kept
+   here as well, because sys[] also holds literals and a game's own system
+   messages may replace them there, so this is where they are freed. */
+static const char *directions[NUM_EXITS];
+
+static void ReadDirections(uint8_t **ptr)
+{
+    for (int i = 0; i < NUM_EXITS; i++) {
+        free((char *)directions[i]);
+        directions[i] = NULL;
+    }
+    int count = ReadTerminatedStrings(ptr, directions, NUM_EXITS, "");
+    for (int i = 0; i < count; i++)
+        sys[i] = directions[i];
+}
+
 static char *ReadBinaryString(uint8_t **ptr)
 {
     size_t len = strlen((char *)*ptr);
@@ -844,7 +860,7 @@ static GameIDType TryLoadingOld(const GameInfo *info, int dict_start)
 
     SEEK_OR_FAIL(info->start_of_directions);
 
-    ReadTerminatedStrings(&ptr, sys, NUM_EXITS, "");
+    ReadDirections(&ptr);
 
     return info->gameID;
 }
@@ -1022,7 +1038,7 @@ GameIDType TryLoading(uint8_t *data, size_t datasize, const GameInfo *info, int 
         return info->gameID;
     }
 
-    ReadTerminatedStrings(&ptr, sys, NUM_EXITS, "");
+    ReadDirections(&ptr);
 
     return info->gameID;
 }

@@ -287,27 +287,27 @@ void Mysterious64Sysmess(void)
     switch (CurrentGame) {
     case BATON_C64:
         ReplaceWord(&Nouns[79], "CAST");
-        ReplaceWord(&Verbs[79], ".");
+        ReplaceWord(&Verbs[79], DatabasePlaceholder);
         GameHeader.NumWords = 79;
         break;
     case TIME_MACHINE_C64:
-        ReplaceWord(&Verbs[86], ".");
+        ReplaceWord(&Verbs[86], DatabasePlaceholder);
         break;
     case ARROW1_C64:
     case PERSEUS_C64:
-        ReplaceWord(&Nouns[82], ".");
+        ReplaceWord(&Nouns[82], DatabasePlaceholder);
         break;
     case ARROW2_C64:
-        ReplaceWord(&Verbs[80], ".");
+        ReplaceWord(&Verbs[80], DatabasePlaceholder);
         break;
     case PULSAR7_C64:
-        ReplaceWord(&Nouns[102], ".");
+        ReplaceWord(&Nouns[102], DatabasePlaceholder);
         break;
     case CIRCUS_C64:
-        ReplaceWord(&Nouns[96], ".");
+        ReplaceWord(&Nouns[96], DatabasePlaceholder);
         break;
     case FEASIBILITY_C64:
-        ReplaceWord(&Nouns[80], ".");
+        ReplaceWord(&Nouns[80], DatabasePlaceholder);
         break;
     default:
         break;

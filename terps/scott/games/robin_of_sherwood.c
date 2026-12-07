@@ -355,10 +355,12 @@ static int LoadSherwoodRoomDescs(int c64)
         ct++;
         if (ct == 11) {
             /* Rooms 11-71 share one description; the stored texts go
-               on with room 72 */
+               on with room 72. Each gets its own copy, as FreeDatabase
+               frees every room text. */
+            static const char forest[] = "in Sherwood Forest";
             for (int i = 0; i < 61; i++) {
                 rp++;
-                rp->Text = "in Sherwood Forest";
+                rp->Text = MemStrndup(forest, sizeof forest - 1);
             }
         }
         rp++;

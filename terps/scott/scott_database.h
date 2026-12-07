@@ -22,8 +22,15 @@ void SetGameHeader(const Header *h);
 /* Allocates the database arrays from the counts in GameHeader */
 void AllocateGameData(void);
 void FreeDatabase(void);
-/* Put word in a Verbs[] or Nouns[] slot, freeing the word the loader left there */
+/* The "." that stands for a missing string in the database arrays. It is
+   never freed, so every placeholder must be this one and not a "." literal. */
+extern char DatabasePlaceholder[];
+/* Put a string in a Verbs[], Nouns[] or Messages[] slot, freeing the one
+   the loader left there */
 void ReplaceWord(const char **slot, const char *word);
+/* Give an item a copy of text, freeing the text the loader left there. An
+   auto-get word, which may point into the old text, is copied along. */
+void ReplaceItemText(Item *item, const char *text);
 
 const char *MapSynonym(int noun);
 int MatchUpItem(int noun, int loc);

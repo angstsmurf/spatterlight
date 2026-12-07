@@ -253,7 +253,7 @@ static void LoadTI994ADict(uint16_t table, int num_words,
     uint16_t *word_table = (uint16_t *)(entire_file + FixAddress(READ_BE_UINT16(&table)));
 
     for (int i = 0; i <= num_words; i++) {
-        dict[i] = ".";
+        dict[i] = DatabasePlaceholder;
 
         if ((uint8_t *)&word_table[i + 1] + 1 >= endptr)
             continue;
@@ -435,7 +435,7 @@ static void LoadTI99Texts(const DATAHEADER *dh)
         Room *room = &Rooms[idx];
         room->Text = GetTI994AString(dh->p_room_descr, idx);
         if (room->Text == NULL)
-            room->Text = ".";
+            room->Text = DatabasePlaceholder;
         LoadTrace("Room %d: %s\n", idx, room->Text);
         room->Image = 255;
     }
@@ -443,7 +443,7 @@ static void LoadTI99Texts(const DATAHEADER *dh)
     for (int idx = 0; idx <= GameHeader.NumMessages; idx++) {
         Messages[idx] = GetTI994AString(dh->p_message, idx);
         if (Messages[idx] == NULL)
-            Messages[idx] = ".";
+            Messages[idx] = DatabasePlaceholder;
         LoadTrace("Message %d: %s\n", idx, Messages[idx]);
     }
 
@@ -455,7 +455,7 @@ static void LoadTI99Texts(const DATAHEADER *dh)
         Item *item = &Items[idx];
         item->Text = GetTI994AString(dh->p_obj_descr, idx);
         if (item->Text == NULL) {
-            item->Text = ".";
+            item->Text = DatabasePlaceholder;
             item->AutoGet = NULL;
         }
         if (item->Text[0] == '*')
@@ -476,10 +476,10 @@ static void LoadTI99Dictionary(const DATAHEADER *dh)
     LoadTI994ADict(dh->p_noun_table, dh->num_nouns + 1, Nouns);
 
     for (int i = 1; i <= dh->num_nouns - dh->num_verbs; i++)
-        Verbs[dh->num_verbs + i] = ".";
+        Verbs[dh->num_verbs + i] = DatabasePlaceholder;
 
     for (int i = 1; i <= dh->num_verbs - dh->num_nouns; i++)
-        Nouns[dh->num_nouns + i] = ".";
+        Nouns[dh->num_nouns + i] = DatabasePlaceholder;
 
     if (Options & DEBUGGING) {
         for (int i = 0; i <= GameHeader.NumWords; i++)

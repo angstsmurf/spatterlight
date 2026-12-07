@@ -249,7 +249,7 @@ static void FillInGermanSystemMessages(void)
     sys[EXITS] = "Ausgaenge: ";
 
     /* The empty pool was left in Spanish, "Piscina vacia" */
-    Items[ITEM_EMPTY_POOL].Text = "Leeres Schwimmbad";
+    ReplaceItemText(&Items[ITEM_EMPTY_POOL], "Leeres Schwimmbad");
     sys[WHAT] = sys[HUH];
 
     SetParserLanguage(PARSER_GERMAN);
@@ -313,7 +313,7 @@ void LoadExtraGermanGremlinsData(void)
     ReplaceWord(&Nouns[0], "ANY");
     ReplaceWord(&Nouns[28], "*Y.M.C");
 
-    Messages[90] = "Ehe ich etwas anderes mache, muss ich erst alles andere fallenlassen. ";
+    ReplaceWord(&Messages[90], "Ehe ich etwas anderes mache, muss ich erst alles andere fallenlassen. ");
     FillInGermanSystemMessages();
 }
 

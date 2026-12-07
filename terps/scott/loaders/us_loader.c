@@ -223,7 +223,7 @@ static uint8_t *ParseDictionary(uint8_t *ptr, uint8_t *endptr) {
 /* Read and return a length-prefixed string and update the pointer.
    If string length is 0, return a period string literal (".") */
 static char *ReadPascalString(uint8_t **inptr, uint8_t *endptr) {
-    char *string = ".";
+    char *string = DatabasePlaceholder;
     uint8_t *ptr = *inptr;
     uint8_t string_length = *ptr++;
     if (string_length != 0 && ptr + string_length < endptr) {

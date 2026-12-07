@@ -28,6 +28,7 @@ Item *Items = NULL;
 Room *Rooms = NULL;
 const char **Verbs = NULL;
 const char **Nouns = NULL;
+char DatabasePlaceholder[] = ".";
 const char **Messages = NULL;
 Action *Actions = NULL;
 
@@ -77,7 +78,7 @@ void AllocateGameData(void)
    placeholder. */
 static void FreeDatabaseString(char *string)
 {
-    if (string != NULL && string[0] != '.')
+    if (string != NULL && string != DatabasePlaceholder)
         free(string);
 }
 
@@ -126,6 +127,24 @@ void ReplaceWord(const char **slot, const char *word)
 {
     FreeDatabaseString((char *)*slot);
     *slot = word;
+}
+
+void ReplaceItemText(Item *item, const char *text)
+{
+    char *old = item->Text;
+    const char *autoget = item->AutoGet;
+    size_t len = strlen(text) + 1;
+    size_t extra = autoget ? strlen(autoget) + 1 : 0;
+    char *buf = MemAlloc(len + extra);
+    memcpy(buf, text, len);
+    /* The slash and dot readers leave the auto-get word inside the text,
+       so it goes into the new block, wherever it pointed */
+    if (autoget) {
+        memcpy(buf + len, autoget, extra);
+        item->AutoGet = buf + len;
+    }
+    item->Text = buf;
+    FreeDatabaseString(old);
 }
 
 /* Map a noun index to its canonical (non-synonym) word.

@@ -33,6 +33,7 @@
 #include "sagadraw.h"
 #include "seas_of_blood.h"
 #include "scott.h"
+#include "scott_database.h"
 #include "detect_game.h"
 #include "uk_loader.h"
 #include "scott_meta.h"
@@ -868,7 +869,7 @@ static void MapBloodSysMessages(int c64)
          Some Spectrum versions are missing strings
          for the last object (the plank.)
          */
-        Items[125].Text = "A loose plank";
+        ReplaceItemText(&Items[125], "A loose plank");
         Items[125].AutoGet = "PLAN";
     }
 }
