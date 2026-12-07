@@ -4,6 +4,7 @@
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
+#include <stdlib.h>
 #include <string.h>
 
 #include "unquill.h"
@@ -87,19 +88,81 @@ static void line_rows(int arms, int r, int c, int t, uchar rows[8])
 	}
 }
 
-static glui32 rows_uni(const uchar rows[8])
+/* The glyphs of all the lines rows_uni() knows, as 64-bit keys (row 0 in
+ * the top byte), sorted, each with its box-drawing character. Where two
+ * sets of lines give the same glyph, the one found first by the order of
+ * arm_sets, thickness, row and column is kept. Made on first use: matching
+ * a glyph against each line drawn afresh took a third of a walkthrough's
+ * time. */
+struct line_glyph
+{
+    unsigned long long key;
+    glui32 uni;
+};
+
+#define LINE_GLYPH_MAX (11 * (8 * 8 + 7 * 7))
+static struct line_glyph line_glyphs[LINE_GLYPH_MAX];
+static int line_glyph_count;
+
+static unsigned long long rows_key(const uchar rows[8])
+{
+    unsigned long long key = 0;
+    int r;
+
+    for (r = 0; r < 8; r++)
+	key = key << 8 | rows[r];
+    return key;
+}
+
+static int line_glyph_cmp(const void *a, const void *b)
+{
+    unsigned long long x = ((const struct line_glyph *)a)->key;
+    unsigned long long y = ((const struct line_glyph *)b)->key;
+
+    return x < y ? -1 : x > y;
+}
+
+static void make_line_glyphs(void)
 {
     /* By arms: L 1, R 2, U 4, D 8. */
     static const glui32 box[16] = {
 	0, 0, 0, 0x2500, 0, 0x2518, 0x2514, 0x2534,
 	0, 0x2510, 0x250C, 0x252C, 0x2502, 0x2524, 0x251C, 0x253C };
+    static const int arm_sets[] = { 3, 12, 10, 9, 6, 5, 14, 13, 11, 7, 15 };
+    uchar rows[8];
+    int r, c, t, k, i, n = 0;
+
+    for (k = 0; k < (int)(sizeof arm_sets / sizeof arm_sets[0]); k++)
+	for (t = 1; t <= 2; t++)
+	    for (r = 0; r + t <= 8; r++)
+		for (c = 0; c + t <= 8; c++)
+		{
+		    unsigned long long key;
+
+		    line_rows(arm_sets[k], r, c, t, rows);
+		    key = rows_key(rows);
+		    for (i = 0; i < n; i++)
+			if (line_glyphs[i].key == key)
+			    break;
+		    if (i == n)
+		    {
+			line_glyphs[n].key = key;
+			line_glyphs[n].uni = box[arm_sets[k]];
+			n++;
+		    }
+		}
+    qsort(line_glyphs, n, sizeof line_glyphs[0], line_glyph_cmp);
+    line_glyph_count = n;
+}
+
+static glui32 rows_uni(const uchar rows[8])
+{
     /* By quarters: top left 1, top right 2, bottom left 4, bottom right 8. */
     static const glui32 quarter[16] = {
 	' ', 0x2598, 0x259D, 0x2580, 0x2596, 0x258C, 0x259E, 0x259B,
 	0x2597, 0x259A, 0x2590, 0x259C, 0x2584, 0x2599, 0x259F, 0x2588 };
-    static const int arm_sets[] = { 3, 12, 10, 9, 6, 5, 14, 13, 11, 7, 15 };
-    uchar want[8];
-    int r, c, t, k, q = 0;
+    struct line_glyph want, *found;
+    int r, k, q = 0;
 
     for (r = 0; r < 8; r++)
 	if (rows[r] != rows[r < 4 ? 0 : 4])
@@ -123,16 +186,12 @@ static glui32 rows_uni(const uchar rows[8])
     if (r == 8 && ((rows[0] == 0xAA && rows[1] == 0x55)
 		   || (rows[0] == 0x55 && rows[1] == 0xAA)))
 	return 0x2592;	/* ▒ */
-    for (k = 0; k < (int)(sizeof arm_sets / sizeof arm_sets[0]); k++)
-	for (t = 1; t <= 2; t++)
-	    for (r = 0; r + t <= 8; r++)
-		for (c = 0; c + t <= 8; c++)
-		{
-		    line_rows(arm_sets[k], r, c, t, want);
-		    if (!memcmp(want, rows, 8))
-			return box[arm_sets[k]];
-		}
-    return 0;
+    if (!line_glyph_count)
+	make_line_glyphs();
+    want.key = rows_key(rows);
+    found = bsearch(&want, line_glyphs, line_glyph_count, sizeof line_glyphs[0],
+		    line_glyph_cmp);
+    return found ? found->uni : 0;
 }
 
 /* The character a graphics character's glyph is, or 0. */

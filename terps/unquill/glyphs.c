@@ -516,10 +516,16 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 		    }
 	    }
 	}
+	/* Each Spectrum pixel is a COLOUR_SCALE square of one colour: one
+	 * pixel of each says all, at a sixteenth of the cost. */
 	pixels = memo_mix(memo_mix(0xCBF29CE484222325ULL, W), H);
-	for (i = 0; i < (size_t)W * H * 4; i += 4)
-	    pixels = memo_mix(pixels, (unsigned)rgba[i] | rgba[i + 1] << 8
-				      | rgba[i + 2] << 16 | (unsigned)rgba[i + 3] << 24);
+	for (y = 0; y < (int)H; y += COLOUR_SCALE)
+	    for (x = 0; x < (int)W; x += COLOUR_SCALE)
+	    {
+		i = 4 * ((size_t)y * W + (size_t)x);
+		pixels = memo_mix(pixels, (unsigned)rgba[i] | rgba[i + 1] << 8
+					  | rgba[i + 2] << 16 | (unsigned)rgba[i + 3] << 24);
+	    }
 	for (r = 0; r < ncolour_memo && !image; r++)
 	    if (colour_memo[r].pixels == pixels)
 		image = colour_memo[r].image;

@@ -98,8 +98,7 @@ Fordo was travelling along the road, deep in the trees of the Green Hill Country
 
 What was Fordo to do now ?
 
-> [pic dbe91304fbbe7c75]
-inventory
+> inventory
 At this time, Fordo was carrying 
 
 absolutely nothing.
@@ -111,8 +110,7 @@ Fordo was travelling along the road, deep in the trees of the Green Hill Country
 
 What would Fordo do ?
 
-> [pic dbe91304fbbe7c75]
-n
+> n
 However, Fordo couldn't go in that direction.
 
 What was Fordo to do now ?
@@ -133,8 +131,7 @@ Fordo was travelling along the road, deep in the trees of the Green Hill Country
 
 What was Fordo to do now ?
 
-> [pic dbe91304fbbe7c75]
-#help
+> #help
 
 Interpreter commands (type with the '#'):
   #undo       undo the last move

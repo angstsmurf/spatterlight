@@ -108,8 +108,7 @@ You see:
 
 Now what?
 
-> [pic 8b651ffeefbe06d6]
-save
+> save
 OUTSIDE SHALETHS ROOM the dank passageway stretches east and west. The open door to the south seems to beckon you in!
 Crude tallow lamps cast a weird flickering light,makeing the shadows dance menacingly. Feeble light enters from small, barred windows at the far end.
 
@@ -118,8 +117,7 @@ You see:
 
 What now?
 
-> [pic 8b651ffeefbe06d6]
-n
+> n
 Not that way!
 
 Now what?
@@ -133,8 +131,7 @@ You see:
 
 What now?
 
-> [pic 8b651ffeefbe06d6]
-look
+> look
 You can't do that!
 
 What now?

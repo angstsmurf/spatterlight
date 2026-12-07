@@ -10,6 +10,7 @@
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
 #include <stdlib.h>
+#include <string.h>
 
 #include "unquill.h"
 #include "decompressz80.h"
@@ -58,17 +59,19 @@ static int     pic_draw_h = 0;	/* picture-area height in pixels (0 = unknown) */
 static int    pic_flash_phase = 0;
 static glui32 pic_flash_ms = 0;
 
-/* A pixel of the screen, `y` a plot row (0 = bottom), and its cell's
- * attribute. */
-static int pic_getpix(int x, int y)
-{
-    return (picscr[ZXBitmapOffset(PIC_H - 1 - y, x >> 3)] >> (7 - (x & 7))) & 1;
-}
-static uchar *pic_attrp(int x, int y)
-{
-    int sy = PIC_H - 1 - y;
-    return &picscr[ZX_BITMAP_SIZE + (sy >> 3) * ZX_SCREEN_COLS + (x >> 3)];
-}
+/* What the last full blit put in the window: the screen it was drawn from
+ * and how it was laid out. A location described again with the same picture
+ * (a LOOK, or a game whose process table describes every turn) is not
+ * redrawn: a third of all blits were the picture already showing. Cleared
+ * when the window closes and when a flash swap leaves the window showing
+ * something else. */
+static uchar *pic_shown = NULL;
+static int pic_shown_valid = 0;
+static struct pic_look {
+    int dh, scale, xoff, yoff;
+    glui32 w, h, bg;
+    int bg_known;
+} pic_shown_look;
 
 /* Recompute scaling/centring of the picture window, and crop the window's
  * height so the image fills it exactly (no empty vertical band above or below
@@ -132,38 +135,45 @@ void pic_relayout(void)
     pic_blit();
 }
 
-/* Resolve one pixel to a palette index by combining its bit with its cell's
- * attribute: a set bit shows ink, a clear bit shows paper, both shifted into
- * the bright half of the palette when the cell's bright flag is set. In the
- * swapped half of the flash cycle (`phase` set) a flashing cell shows its ink
- * where its bit is clear and its paper where it is set. */
-static int pic_pixel_phase(int x, int y, int phase)
+/* Resolve screen row `sy` (0 = top) of the picture, columns x0 to x1, to
+ * palette indices in out[x0..x1): each pixel's bit combined with its cell's
+ * attribute. A set bit shows ink, a clear bit shows paper, both shifted
+ * into the bright half of the palette when the cell's bright flag is set.
+ * In the swapped half of the flash cycle (`phase` set) a flashing cell
+ * shows its ink where its bit is clear and its paper where it is set.
+ * A row at a time, since a picture is redrawn at every location: a call
+ * per pixel was a tenth of a walkthrough's time. */
+static void pic_row(int sy, int phase, int x0, int x1, uchar out[PIC_W])
 {
-    uchar a = *pic_attrp(x, y);
-    int bright = (a & 0x40) ? 8 : 0;
-    int ink = pic_getpix(x, y);
-    if (phase && (a & 0x80))
-	ink = !ink;
-    return ink
-	       ? ((a & 7) + bright)		/* ink */
-	       : (((a >> 3) & 7) + bright);	/* paper */
-}
+    const uchar *bits = picscr + ZXBitmapOffset(sy, 0);
+    const uchar *attrs = picscr + ZX_BITMAP_SIZE + (sy >> 3) * ZX_SCREEN_COLS;
+    int x;
 
-static int pic_pixel(int x, int y)
-{
-    return pic_pixel_phase(x, y, pic_flash_phase);
+    for (x = x0; x < x1; x++)
+    {
+	uchar a = attrs[x >> 3];
+	int bright = (a & 0x40) ? 8 : 0;
+	int ink = (bits[x >> 3] >> (7 - (x & 7))) & 1;
+	if (phase && (a & 0x80))
+	    ink = !ink;
+	out[x] = (uchar)(ink ? (a & 7) + bright		/* ink */
+			 : ((a >> 3) & 7) + bright);	/* paper */
+    }
 }
 
 /* Paint screen row `sy` (0 = top) of the picture from column x0 up to x1,
  * one rectangle per run of a colour. */
 static void pic_blit_span(int sy, int x0, int x1)
 {
-    int y = PIC_H - 1 - sy, x = x0;
+    uchar row[PIC_W];
+    int x = x0;
+
+    pic_row(sy, pic_flash_phase, x0, x1, row);
     while (x < x1)
     {
-	int c = pic_pixel(x, y);
+	int c = row[x];
 	int start = x;
-	while (x < x1 && pic_pixel(x, y) == c)
+	while (x < x1 && row[x] == c)
 	    x++;
 	glk_window_fill_rect(picwin, ZXPalette[c],
 			     pic_xoff + start * pic_scale, pic_yoff + sy * pic_scale,
@@ -229,12 +239,38 @@ void pic_flash_advance(glui32 ms)
     if (!(swaps & 1))
 	return;
     pic_flash_phase = !pic_flash_phase;
+    pic_shown_valid = 0;
     dh = (pic_draw_h > 0) ? pic_draw_h : PIC_H;
     for (row = 0; row < dh / 8; row++)
 	for (col = 0; col < PIC_CX; col++)
 	    if (pic_cell_flashes(row, col))
 		for (sy = row * 8; sy < row * 8 + 8; sy++)
 		    pic_blit_span(sy, col * 8, col * 8 + 8);
+}
+
+/* How the picture would be drawn now. */
+static void pic_measure_look(struct pic_look *look)
+{
+    memset(look, 0, sizeof *look);
+    look->dh = (pic_draw_h > 0) ? pic_draw_h : PIC_H;
+    look->scale = pic_scale;
+    look->xoff = pic_xoff;
+    look->yoff = pic_yoff;
+    glk_window_get_size(picwin, &look->w, &look->h);
+    look->bg_known = mainwin
+	&& glk_style_measure(mainwin, style_Normal, stylehint_BackColor, &look->bg);
+}
+
+/* Whether the window already shows picscr as it would be drawn now. */
+static int pic_already_shown(void)
+{
+    struct pic_look look;
+
+    if (!pic_shown_valid || pic_flash_phase)
+	return 0;
+    pic_measure_look(&look);
+    return !memcmp(&look, &pic_shown_look, sizeof look)
+	&& !memcmp(pic_shown, picscr, ZX_SCREEN_SIZE);
 }
 
 /* Blit the bitmap+attributes to the picture window (run-length per row; ZX y
@@ -256,6 +292,15 @@ static void pic_blit(void)
     glk_window_clear(picwin);
     for (sy = 0; sy < dh; sy++)	/* only the band the picture draws into */
 	pic_blit_span(sy, 0, PIC_W);
+
+    if (!pic_shown)
+	pic_shown = malloc(ZX_SCREEN_SIZE);
+    pic_shown_valid = pic_shown && !pic_flash_phase;
+    if (pic_shown_valid)
+    {
+	memcpy(pic_shown, picscr, ZX_SCREEN_SIZE);
+	pic_measure_look(&pic_shown_look);
+    }
 }
 
 /* Close the picture window, if one is open, so the text reclaims its space
@@ -266,6 +311,7 @@ static void pic_close(void)
     {
 	glk_window_close(picwin, NULL);
 	picwin = NULL;
+	pic_shown_valid = 0;
 	pic_flash_restart();	/* nothing left to flash: stop the timer */
     }
 }
@@ -311,12 +357,17 @@ static void pic_set_height(int h)
  * either half of its cycle. -1 if the whole picture is blank. */
 static int pic_visible_depth(int paper)
 {
+    uchar steady[PIC_W], swapped[PIC_W];
     int sy, x;
     for (sy = PIC_H - 1; sy >= 0; sy--)
+    {
+	pic_row(sy, 0, 0, PIC_W, steady);
+	pic_row(sy, 1, 0, PIC_W, swapped);
 	for (x = 0; x < PIC_W; x++)
-	    if (ZXPalette[pic_pixel_phase(x, PIC_H - 1 - sy, 0)] != ZXPalette[paper]
-		|| ZXPalette[pic_pixel_phase(x, PIC_H - 1 - sy, 1)] != ZXPalette[paper])
+	    if (ZXPalette[steady[x]] != ZXPalette[paper]
+		|| ZXPalette[swapped[x]] != ZXPalette[paper])
 		return sy;
+    }
     return -1;
 }
 
@@ -423,6 +474,11 @@ void draw_location_graphic(uchar loc)
     }
 
     pic_layout();
+    if (pic_already_shown())
+    {
+	pic_flash_restart();
+	return;
+    }
     pic_flash_restart();
     pic_blit();
 }

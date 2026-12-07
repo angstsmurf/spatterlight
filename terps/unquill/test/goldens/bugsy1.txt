@@ -95,8 +95,7 @@ Glancing swiftly about me, I see
 
 
 
-> [pic ffc1d15245eb2e09]
-west
+> west
 I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
 Strange. I didn't know I'd lost myself.
 
@@ -123,8 +122,7 @@ Dimes, cents, nickels.
 Move undone.
 The main street joins a smaller street lined wit' bars and pool halls. The main street runs north/south. The smaller street leads off east.
 
-> [pic 778ca1d17fe37047]
-save
+> save
 Tape or Ram?
 
 > t
@@ -149,8 +147,7 @@ Shot in sepia. Very atmospheric, y'know?
 
 I'm outside Deviney's Bar. The street leads east and west.
 
-> [pic d4ab88a6a36cf4f4]
-save
+> save
 Tape or Ram?
 
 > r
@@ -171,8 +168,7 @@ Sorry, kid, ya just stretched my vocabulary ta bustin' point.
 I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
 Strange. I didn't know I'd lost myself.
 
-> [pic 6f71e6fa916d6049]
-west
+> west
 Chicago. 1922. I'm in a street full of bars and pool halls.
 Shot in sepia. Very atmospheric, y'know?
 
@@ -188,8 +184,7 @@ look
 I walk down the sepia-toned street. I find myself outside the sepia-toned gunsmith's.
 Strange. I didn't know I'd lost myself.
 
-> [pic 6f71e6fa916d6049]
-score
+> score
 I have $0 .00 in banknotes.
 
 > quit

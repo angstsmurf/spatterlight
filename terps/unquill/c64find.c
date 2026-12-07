@@ -374,21 +374,76 @@ static uchar *c64_first_pass(const uchar *prg, long len, long *inlen)
  * unpacks it to, or else the program it moves into place, or else a BASIC
  * program it carries. Returns a 64K buffer the caller frees, with *outlen
  * its length, or NULL. */
+/* The passes made last, each with its input: the same programs are unpacked
+ * again to probe a file, to load it and to load each later part, and
+ * unpacking is emulated 6502 code, most of the time it takes to start a C64
+ * game. A pass is the same for the same input, so one made before is
+ * copied. The ring holds what one game's files need. */
+#define PASS_MEMO 16
+static struct pass_memo
+{
+    uchar *in, *out;
+    long inlen, outlen;	/* outlen 0: the input has no next pass */
+} pass_memo[PASS_MEMO];
+static int pass_memo_next;
+
 static uchar *c64_next_pass(uchar *in, long inlen, long *outlen)
 {
     uchar *img = calloc(UNP64_OUTPUT_CAPACITY, 1);
     size_t len = 0;
+    struct pass_memo *m;
+    int i;
 
     if (!img)
 	return NULL;
+    for (i = 0; i < PASS_MEMO; i++)
+    {
+	m = &pass_memo[i];
+	if (m->in && m->inlen == inlen && !memcmp(m->in, in, (size_t)inlen))
+	{
+	    if (!m->outlen)
+	    {
+		free(img);
+		return NULL;
+	    }
+	    memcpy(img, m->out, (size_t)m->outlen);
+	    *outlen = m->outlen;
+	    return img;
+	}
+    }
     if (!(len = (size_t)c64_intro_program(in, inlen, img))
 	&& !unp64(in, inlen, img, &len, NULL)
 	&& !(len = (size_t)c64_moved_program(in, inlen, img))
 	&& !(len = (size_t)c64_embedded_basic(in, inlen, img)))
     {
 	free(img);
-	return NULL;
+	img = NULL;
+	len = 0;
     }
+
+    m = &pass_memo[pass_memo_next];
+    pass_memo_next = (pass_memo_next + 1) % PASS_MEMO;
+    free(m->in);
+    free(m->out);
+    m->in = malloc((size_t)inlen);
+    m->out = len ? malloc(len) : NULL;
+    if (m->in && (m->out || !len))
+    {
+	memcpy(m->in, in, (size_t)inlen);
+	if (len)
+	    memcpy(m->out, img, len);
+	m->inlen = inlen;
+	m->outlen = (long)len;
+    }
+    else
+    {
+	free(m->in);
+	free(m->out);
+	m->in = m->out = NULL;
+    }
+
+    if (!img)
+	return NULL;
     *outlen = (long)len;
     return img;
 }

@@ -17,8 +17,7 @@ To the North the Woodland Realm broods in ominous silence.
 
 [img a0bafc35bc050c53 269x8]
 
-> [pic 3741dc91a785c358]
-
+> 
 [img 5410490930ed18a2 14x14] HOCUS POCUS!
 
 [img a0bafc35bc050c53 269x8]
@@ -56,8 +55,7 @@ Exits are North and Northeast.
 
 [img a0bafc35bc050c53 269x8]
 
-> [pic db62142fc620eb5a]
-look
+> look
 [img 5410490930ed18a2 14x14] HOCUS POCUS!
 
 [img 6ef78e99aa0dc343 269x8]

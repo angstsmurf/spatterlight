@@ -26,8 +26,7 @@ The only path leads SOUTH.
 --------
 
 [beep 200 10]
-> [pic 146bfbbf38421108]
-i
+> i
 You have with you:-
 
 a Book
@@ -96,8 +95,7 @@ You see:-
 --------
 
 [beep 200 10]
-> [pic ce13618391ed9160]
-save
+> save
 (T)ape or (M)emory? "C" will cancel.
 
 [beep 200 10]
@@ -120,8 +118,7 @@ You see:-
 --------
 
 [beep 200 10]
-> [pic ce13618391ed9160]
-score
+> score
 Sorry, I don't understand
 
 [beep 200 10]

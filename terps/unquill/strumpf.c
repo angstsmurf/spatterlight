@@ -24,17 +24,27 @@ static ushort strumpf_table(void)
 {
     static const uchar pat[] = { 0x09, 0x09, 0x5E, 0x23, 0x56, 0x7B, 0xB2, 0x28,
 	0, 0xEB, 0x01, 0x08, 0xA7, 0x16, 0x00 };
-    unsigned a, i;
+    unsigned start = mem_base > 0x5C00 ? mem_base : 0x5C00;
+    unsigned end = 0x8000, i;
+    const uchar *p, *stop;
 
-    for (a = 0x5C00; a < 0x8000; a++)
+    /* Read zxmemory itself, not through zmem(): this runs at every
+     * location's picture, and a byte at a time it cost more than drawing
+     * the picture. The pattern's last byte must lie in what was loaded. */
+    if (end + 2 + sizeof pat > MEM_END)
+	end = MEM_END > 2 + sizeof pat ? (unsigned)(MEM_END - 2 - sizeof pat) : 0;
+    if (start >= end)
+	return 0;
+    p = zxmemory + start;
+    stop = zxmemory + end;
+    while ((p = memchr(p, 0x2A, (size_t)(stop - p))) != NULL)
     {
-	if (zmem((ushort)a) != 0x2A)
-	    continue;
 	for (i = 0; i < sizeof pat; i++)
-	    if (i != 8 && zmem((ushort)(a + 3 + i)) != pat[i])
+	    if (i != 8 && p[3 + i] != pat[i])
 		break;
 	if (i == sizeof pat)
-	    return zword(zword((ushort)(a + 1)));
+	    return zword(zword((ushort)(p - zxmemory + 1)));
+	p++;
     }
     return 0;
 }
