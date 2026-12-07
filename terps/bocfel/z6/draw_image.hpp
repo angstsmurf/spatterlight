@@ -64,6 +64,7 @@ ImageStruct *find_image(int picnum);
 bool get_image_size(int picnum, int *width, int *height);
 void clear_image_buffer(void);
 void flush_bitmap(winid_t winid);
+void pixmap_click_to_game(glui32 *x, glui32 *y);
 void extract_palette_from_picnum(int picnum);
 ImageStruct *recreate_image(glui32 picnum, int flipped);
 void forget_sent_images(void);

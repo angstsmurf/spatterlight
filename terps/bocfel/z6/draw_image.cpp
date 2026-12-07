@@ -30,6 +30,7 @@ extern "C" {
 #include "screen.h"
 #include "zterp.h"
 #include "draw_image.hpp"
+#include "v6_specific.h"
 
 // Loaded image table: parsed once at startup from the game's Blorb/image
 // resources. find_image() looks images up here by picture number.
@@ -252,13 +253,28 @@ struct SentImage {
 
 std::unordered_map<glui32, SentImage> sent_images;
 
-// 64-bit FNV-1a.
+// FNV-1a over 64-bit words in four independent lanes, then the leftover
+// bytes. The lanes keep four multiplies in flight instead of one chain of
+// them a byte long: a whole Zork Zero pixmap (320 x 200 RGBA) is about 30
+// times quicker than with byte-wise FNV-1a, and the map's blinking marker
+// flushes the pixmap three times a second. Only ever compared with digests
+// made here, so the value itself is of no account.
 uint64_t digest_pixels(const uint8_t *data, size_t size) {
-    uint64_t hash = 14695981039346656037ULL;
-    for (size_t i = 0; i < size; i++) {
-        hash ^= data[i];
-        hash *= 1099511628211ULL;
+    constexpr uint64_t kPrime = 1099511628211ULL;
+    uint64_t lanes[4] = { 14695981039346656037ULL, 1, 2, 3 };
+    size_t i = 0;
+    for (; i + sizeof lanes <= size; i += sizeof lanes) {
+        for (int k = 0; k < 4; k++) {
+            uint64_t word;
+            std::memcpy(&word, data + i + k * sizeof word, sizeof word);
+            lanes[k] = (lanes[k] ^ word) * kPrime;
+        }
     }
+    uint64_t hash = lanes[0];
+    for (int k = 1; k < 4; k++)
+        hash = (hash ^ lanes[k]) * kPrime;
+    for (; i < size; i++)
+        hash = (hash ^ data[i]) * kPrime;
     return hash;
 }
 
@@ -372,6 +388,11 @@ void forget_sent_images(void) {
     forget_pixmap_ring();
 }
 
+// Where flush_bitmap() last drew the pixmap: its left edge and width in
+// window pixels. Narrower than the window only when it was shrunk to fit.
+static int flushed_pixmap_x = 0;
+static float flushed_pixmap_width = 0;
+
 // Commit the accumulated pixmap to the Glk graphics window: hand it to
 // the image cache under one of the pixmap ring's resource numbers (see
 // send_pixmap()) and stretch-blit it to fill the destination. If
@@ -388,16 +409,47 @@ void flush_bitmap(winid_t winid) {
         return;
     }
 
+    // Stretch the pixmap to the full window width; its height follows from
+    // the number of pixmap rows and the pixel aspect ratio.
+    float width = gscreenw;
+    float height = width / pixelwidth * pixmap.rows() / pixmap.width_px;
+    int x = 0;
+    // The Zork Zero map is one fixed picture with nothing that grows to
+    // fill a tall window or gives way in a short one, so in a window wider
+    // than its proportions (16:10, at square pixels) its bottom rows, the
+    // name of the floor among them, would be cut off. Shrink it to the
+    // window's height instead and centre it; the game still works in the
+    // full-width coordinates, which pixmap_click_to_game() maps clicks
+    // back into.
+    if (is_spatterlight_zork0 && screenmode == MODE_MAP && height > gscreenh && gscreenh > 0) {
+        width *= gscreenh / height;
+        height = gscreenh;
+        x = std::lround((gscreenw - width) / 2);
+    }
+
     glk_window_set_background_color(winid, user_selected_background);
-    if (image_needs_redraw)
+    // A move of the left edge uncovers what was drawn beside it.
+    if (image_needs_redraw || x != flushed_pixmap_x)
         glk_window_clear(winid);
 
     if (send_pixmap(pixmap.data.data(), pixmap.data.size(), pixmap.width_px, pixmap.rows()) == 0)
         return;
-    // Stretch the pixmap to the full window width; its height follows from
-    // the number of pixmap rows and the pixel aspect ratio.
-    win_drawimage(winid->peer, 0, 0, gscreenw, (float)gscreenw / pixelwidth * pixmap.rows() / pixmap.width_px, 0, 0);
+    flushed_pixmap_x = x;
+    flushed_pixmap_width = width;
+    win_drawimage(winid->peer, x, 0, width, height, 0, 0);
     image_needs_redraw = false;
+}
+
+// Turn a click at (x, y) in the window the pixmap was last flushed to into
+// the coordinates the game drew the pixmap in: the same, unless
+// flush_bitmap() shrank the pixmap to fit the window.
+void pixmap_click_to_game(glui32 *x, glui32 *y) {
+    if (flushed_pixmap_width <= 0 || flushed_pixmap_width >= gscreenw)
+        return;
+    float scale = gscreenw / flushed_pixmap_width;
+    float game_x = std::max(0.0f, ((float)*x - flushed_pixmap_x) * scale);
+    *x = std::min((glui32)std::lround(game_x), (glui32)gscreenw - 1);
+    *y = std::lround(*y * scale);
 }
 
 // Look up an image by picture number and return its native dimensions in

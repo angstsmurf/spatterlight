@@ -4232,7 +4232,10 @@ static bool get_input(uint16_t timer, uint16_t routine, Input &input)
                 zterp_mouse_click(ev.val1 + 1, ev.val2 + 4);
             } else if (ev.win->type == wintype_Graphics) {
                 if (is_spatterlight_zork0) {
-                    zterp_mouse_click(ev.val1, ev.val2);
+                    glui32 x = ev.val1, y = ev.val2;
+                    if (screenmode == MODE_MAP)
+                        pixmap_click_to_game(&x, &y);
+                    zterp_mouse_click(x, y);
                 } else {
                     adjust_image_scale();
                     int16_t y = round((ev.val2) / imagescaley) - 1;
