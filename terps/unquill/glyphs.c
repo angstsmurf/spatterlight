@@ -7,6 +7,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
+#include <zlib.h>
 
 #include "unquill.h"
 #include "colours.h"
@@ -37,7 +38,6 @@
 #define GLYPH_FIRST   128
 #define GLYPH_COUNT   128	/* the Spectrum's to 173, the C64's to 191, the CPC's to 255 */
 #define GLYPH_SCALE   8			/* picture pixels per Spectrum pixel */
-#define GLYPH_SIDE    (8 * GLYPH_SCALE)
 
 static char   glyph_path[1024];
 static glui32 glyph_image[GLYPH_COUNT];	/* 0: not written yet */
@@ -55,35 +55,46 @@ static void put32(uchar *p, glui32 v)
     put16(p + 2, v >> 16);
 }
 
-/* Append a `width` by `height` RGBA picture to the temporary file as an
- * uncompressed TIFF. Returns where it starts and its length, or 0. */
+/* Append a `width` by `height` RGBA picture, each pixel drawn as a `scale`
+ * by `scale` square, to the temporary file as a TIFF, its pixels deflated.
+ * Returns where it starts and its length, or 0.
+ *
+ * Built at one pixel a Spectrum pixel and scaled only as it is written, a
+ * full screen of coloured cells is 192K in memory rather than 3M; and
+ * deflated (at the fastest level, which costs no more time than writing
+ * them whole did), its flat colours take a few K of the file rather than
+ * 3M: the file reached 30M in a game and 1.3G over the walkthroughs
+ * uncompressed, and is now at most 0.5M and 18M. */
 static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
-		      glui32 *offset, glui32 *length)
+		      unsigned scale, glui32 *offset, glui32 *length)
 {
     enum { ENTRIES = 11, IFD = 8, BPS = IFD + 2 + ENTRIES * 12 + 4,
-	   PIXELS = BPS + 8 };
-    const unsigned SIZE = PIXELS + width * height * 4;
-    const unsigned tags[ENTRIES][3] = {	/* tag, type, value */
-	{ 256, 3, width },		/* width */
-	{ 257, 3, height },		/* height */
+	   PIXELS = BPS + 8, CHUNK = 16384 };
+    const unsigned W = width * scale, H = height * scale;
+    unsigned tags[ENTRIES][3] = {	/* tag, type, value */
+	{ 256, 3, W },			/* width */
+	{ 257, 3, H },			/* height */
 	{ 258, 3, BPS },		/* bits per sample: 4 SHORTs, at BPS */
-	{ 259, 3, 1 },			/* no compression */
+	{ 259, 3, 8 },			/* deflated */
 	{ 262, 3, 2 },			/* RGB */
 	{ 273, 4, PIXELS },		/* the one strip */
 	{ 277, 3, 4 },			/* samples per pixel */
-	{ 278, 3, height },		/* rows per strip */
-	{ 279, 4, width * height * 4 },
+	{ 278, 3, H },			/* rows per strip */
+	{ 279, 4, 0 },			/* the strip's length, once deflated */
 	{ 284, 3, 1 },			/* interleaved */
 	{ 338, 3, 2 },			/* the fourth sample is alpha */
     };
-    uchar *tiff, *e;
+    uchar *tiff, *e, *row;
+    size_t size = PIXELS + CHUNK;
+    z_stream z;
     FILE *stream;
     long start;
-    int i;
+    unsigned x, y, k;
+    int i, ok;
 
     if (!glyph_path[0])
     {
-	/* The file grows with every glyph drawn, to 100 MB in a long game,
+	/* The file grows with every glyph drawn, to 0.5 MB in a long game,
 	 * and is read again whenever a picture in it is shown, so it stays
 	 * to the end. It goes in the Glk library's temp folder for the
 	 * session, which glk_exit() removes (and the next session sweeps up
@@ -110,9 +121,69 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
 	close(fd);
     }
 
-    tiff = calloc(1, PIXELS);
-    if (!tiff)
+    /* The header, then the rows deflated after it, in one buffer that
+     * grows as they come. */
+    tiff = calloc(1, size);
+    row = malloc((size_t)W * 4);
+    memset(&z, 0, sizeof z);
+    if (!tiff || !row || deflateInit(&z, Z_BEST_SPEED) != Z_OK)
+    {
+	free(tiff);
+	free(row);
 	return 0;
+    }
+    z.next_out = tiff + PIXELS;
+    z.avail_out = CHUNK;
+    ok = 1;
+    for (y = 0; y <= H && ok; y++)
+    {
+	if (y < H)
+	{
+	    const uchar *src = rgba + (size_t)(y / scale) * width * 4;
+
+	    for (x = 0; x < width; x++)
+		for (k = 0; k < scale; k++)
+		    memcpy(row + ((size_t)x * scale + k) * 4, src + (size_t)x * 4, 4);
+	    z.next_in = row;
+	    z.avail_in = W * 4;
+	}
+	for (;;)
+	{
+	    int zr;
+
+	    if (!z.avail_out)
+	    {
+		uchar *bigger = realloc(tiff, size * 2);
+
+		if (!bigger)
+		{
+		    ok = 0;
+		    break;
+		}
+		tiff = bigger;
+		z.next_out = tiff + size;
+		z.avail_out = (uInt)size;
+		size *= 2;
+	    }
+	    zr = deflate(&z, y < H ? Z_NO_FLUSH : Z_FINISH);
+	    if (zr == Z_STREAM_END || (y < H && !z.avail_in && z.avail_out))
+		break;
+	    if (zr != Z_OK && zr != Z_BUF_ERROR)
+	    {
+		ok = 0;
+		break;
+	    }
+	}
+    }
+    free(row);
+    deflateEnd(&z);
+    if (!ok)
+    {
+	free(tiff);
+	return 0;
+    }
+    tags[8][2] = (unsigned)z.total_out;
+
     tiff[0] = tiff[1] = 'I';		/* little-endian */
     put16(tiff + 2, 42);
     put32(tiff + 4, IFD);
@@ -139,14 +210,13 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
     }
     fseek(stream, 0, SEEK_END);
     start = ftell(stream);
-    i = start >= 0 && fwrite(tiff, 1, PIXELS, stream) == PIXELS
-	&& fwrite(rgba, 4, (size_t)width * height, stream)
-	       == (size_t)width * height;
+    size = PIXELS + z.total_out;
+    ok = start >= 0 && fwrite(tiff, 1, size, stream) == size;
     free(tiff);
-    if (fclose(stream) != 0 || !i)
+    if (fclose(stream) != 0 || !ok)
 	return 0;
     *offset = (glui32)start;
-    *length = SIZE;
+    *length = (glui32)size;
     return 1;
 }
 
@@ -156,22 +226,21 @@ static int tiff_write(const uchar *rgba, unsigned width, unsigned height,
 static int glyph_write(const uchar *rows, int nrows, glui32 colour,
 		       glui32 *offset, glui32 *length)
 {
-    const unsigned height = (unsigned)nrows * GLYPH_SCALE;
-    uchar *rgba = calloc((size_t)GLYPH_SIDE * height, 4), *px = rgba;
+    uchar *rgba = calloc((size_t)8 * nrows, 4), *px = rgba;
     int x, y, ok;
 
     if (!rgba)
 	return 0;
-    for (y = 0; y < (int)height; y++)
-	for (x = 0; x < GLYPH_SIDE; x++, px += 4)
-	    if (rows[y / GLYPH_SCALE] & (0x80 >> (x / GLYPH_SCALE)))
+    for (y = 0; y < nrows; y++)
+	for (x = 0; x < 8; x++, px += 4)
+	    if (rows[y] & (0x80 >> x))
 	    {
 		px[0] = (colour >> 16) & 0xFF;
 		px[1] = (colour >> 8) & 0xFF;
 		px[2] = colour & 0xFF;
 		px[3] = 0xFF;
 	    }
-    ok = tiff_write(rgba, GLYPH_SIDE, height, offset, length);
+    ok = tiff_write(rgba, 8, (unsigned)nrows, GLYPH_SCALE, offset, length);
     free(rgba);
     return ok;
 }
@@ -425,6 +494,7 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 {
     const unsigned W = (unsigned)ncols * 8 * COLOUR_SCALE;
     const unsigned H = (unsigned)nrows * 8 * COLOUR_SCALE;
+    const unsigned W1 = W / COLOUR_SCALE, H1 = H / COLOUR_SCALE;	/* built at 1x */
     int r, c, x, y;
     glui32 plain_ink, plain_paper;
     glui32 text, offset, length, image = 0;
@@ -463,7 +533,7 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 
     if (!image)
     {
-	rgba = calloc((size_t)W * H, 4);
+	rgba = calloc((size_t)W1 * H1, 4);
 	if (!rgba)
 	    return 0;
 	if (solid && nrows == 1 && ncols == 1)
@@ -499,12 +569,12 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 		    glyph_rows((uchar)(cell - 256), glyph);
 		else
 		    colour_letter_rows(cell, glyph);
-		for (y = 0; y < 8 * COLOUR_SCALE; y++)
-		    for (x = 0; x < 8 * COLOUR_SCALE; x++)
+		for (y = 0; y < 8; y++)
+		    for (x = 0; x < 8; x++)
 		    {
-			uchar *px = rgba + 4 * ((size_t)(r * 8 * COLOUR_SCALE + y) * W
-						+ (c - col) * 8 * COLOUR_SCALE + x);
-			int set = glyph[y / COLOUR_SCALE] & (0x80 >> (x / COLOUR_SCALE));
+			uchar *px = rgba + 4 * ((size_t)(r * 8 + y) * W1
+						+ (c - col) * 8 + x);
+			int set = glyph[y] & (0x80 >> x);
 			glui32 colour = set ? ink : paper;
 
 			if (!set && clear)
@@ -516,13 +586,12 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 		    }
 	    }
 	}
-	/* Each Spectrum pixel is a COLOUR_SCALE square of one colour: one
-	 * pixel of each says all, at a sixteenth of the cost. */
+	/* The picture as drawn, each pixel a COLOUR_SCALE square. */
 	pixels = memo_mix(memo_mix(0xCBF29CE484222325ULL, W), H);
-	for (y = 0; y < (int)H; y += COLOUR_SCALE)
-	    for (x = 0; x < (int)W; x += COLOUR_SCALE)
+	for (y = 0; y < (int)H1; y++)
+	    for (x = 0; x < (int)W1; x++)
 	    {
-		i = 4 * ((size_t)y * W + (size_t)x);
+		i = 4 * ((size_t)y * W1 + (size_t)x);
 		pixels = memo_mix(pixels, (unsigned)rgba[i] | rgba[i + 1] << 8
 					  | rgba[i + 2] << 16 | (unsigned)rgba[i + 3] << 24);
 	    }
@@ -531,7 +600,7 @@ static glui32 colour_cells_image(const screen_row *rows, int nrows, int col,
 		image = colour_memo[r].image;
 	if (!image)
 	{
-	    r = tiff_write(rgba, W, H, &offset, &length);
+	    r = tiff_write(rgba, W1, H1, COLOUR_SCALE, &offset, &length);
 	    if (r)
 		image = gli_add_resource_from_path(giblorb_ID_Pict, glyph_path,
 						   offset, length);

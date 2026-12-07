@@ -104,7 +104,7 @@ if [ "$1" = --group ]; then
 			export UNQUILL_LAYOUTLOG="$WALK_LAYOUTLOG/$name.layout"
 		fi
 		# A game that runs away is stopped at 200 MB of output (the glyph
-		# atlas in TMPDIR counts too, and grows past 80 MB) or 60 s. The
+		# atlas in TMPDIR counts too) or 60 s. The
 		# glyph atlas UnQuill writes to TMPDIR goes into $work, removed at
 		# exit.
 		(cd "$work/run" && export TMPDIR="$work" && ulimit -f 409600 && ulimit -t 60 && \

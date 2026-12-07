@@ -3,12 +3,12 @@
 
  Copyright © 1986 CRL Group PLC
 
-       Written by [img 00d1f8051dee1d8c 8x14][img 971d09a8d4590062 8x14][img 49d858f04ab0c77b 8x14][img 6c3c8b53b2ab964a 8x14][img aa997d0c67d0885b 8x14][img 26b97d5310cd4445 8x14]
+       Written by [img bfa37477cdaf0761 8x14][img aa2c8237ba4363cd 8x14][img 66defc20cb3a87ee 8x14][img 8693dca81759b7bf 8x14][img 2cdc983fbdb06ecf 8x14][img 3fb945a18711480d 8x14]
 
             Authors:
 
-       [img db5cd5fed2d6e875 8x34]udith Child
-         [img 7edf756a4b050f87 8x34]ergus McNeill
+       [img 8f67a9a424c1a764 8x34]udith Child
+         [img cc663bc1ba81efc2 8x34]ergus McNeill
 
 
 If you wish to restore saved game data, type LOAD as a command. Then play the cassette you saved the position on.

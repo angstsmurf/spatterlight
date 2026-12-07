@@ -156,9 +156,9 @@ AFTER 12 TURNS.
 THE HOLLOW was presented to you by THE QUILL. 
 
             GAME ENDS
-[img c55f204bd88d29d8 269x8]
+[img afd1d8534cf70a1e 269x8]
   THE HOLLOW © Tom Davies 1985
-[img c55f204bd88d29d8 269x8]
+[img afd1d8534cf70a1e 269x8]
 Another game ?
 
 > n

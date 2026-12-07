@@ -1,9 +1,9 @@
 .z80 snapshot loaded.
 [pic 92850cdd26cdc175]
 
-      [img 746f1282a62bc5bd 8x14][img a107aab59c3efd47 8x14] THE BIG SLEAZE [img 746f1282a62bc5bd 8x14][img a107aab59c3efd47 8x14]
+      [img dc69cd73e160236d 8x14][img 617a305e246e2dd8 8x14] THE BIG SLEAZE [img dc69cd73e160236d 8x14][img 617a305e246e2dd8 8x14]
 
-   A genuine [img 97becc8c3077934e 8x14][img 89028f59b4b3d52e 8x14][img c4aeb797aaeaa52e 8x14][img b1e08388ddd87ddc 8x14][img 3d3ae57df1e0ac3f 8x14][img fb30510c3f227a10 8x14]adventure.
+   A genuine [img 2e6b938c6b5fa694 8x14][img 861f6817a8e03ae4 8x14][img 88e89534cd2fdd69 8x14][img 3f8ce5b157724639 8x14][img 2c0c0096ab539931 8x14][img a5d3c093fe185511 8x14]adventure.
 
    Written by Fergus McNeill.
 
@@ -12,9 +12,9 @@ Copyright © 1987  Macmillan Ltd.
 
 To progress with the case, you must now reload the game data saved at the end of the last part. Once done, the investigation will continue from where you left off.
 
-      [img 746f1282a62bc5bd 8x14][img a107aab59c3efd47 8x14] THE BIG SLEAZE [img 746f1282a62bc5bd 8x14][img a107aab59c3efd47 8x14]
+      [img dc69cd73e160236d 8x14][img 617a305e246e2dd8 8x14] THE BIG SLEAZE [img dc69cd73e160236d 8x14][img 617a305e246e2dd8 8x14]
 
-   A genuine [img 97becc8c3077934e 8x14][img 89028f59b4b3d52e 8x14][img c4aeb797aaeaa52e 8x14][img b1e08388ddd87ddc 8x14][img 3d3ae57df1e0ac3f 8x14][img fb30510c3f227a10 8x14]adventure.
+   A genuine [img 2e6b938c6b5fa694 8x14][img 861f6817a8e03ae4 8x14][img 88e89534cd2fdd69 8x14][img 3f8ce5b157724639 8x14][img 2c0c0096ab539931 8x14][img a5d3c093fe185511 8x14]adventure.
 
    Written by Fergus McNeill.
 

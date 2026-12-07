@@ -2,12 +2,12 @@
 [This is part 1 of the 2 on the tape. "#part" and a number starts another.]
 [pic 4b27718f0eab3685]
 
-       [img 8eec64e119ad2421 8x14]MURDER OFF MIAMI[img 8eec64e119ad2421 8x14]
+       [img 2b4de8c957de8e9f 8x14]MURDER OFF MIAMI[img 2b4de8c957de8e9f 8x14]
 
  Programmed by Jason Somerville
        and Fergus McNeill
 
- Copyright © 1986 @#[img 49dcdd2f2bc44edb 8x14] Group PLC
+ Copyright © 1986 @#[img f2450d528df534e3 8x14] Group PLC
 
 Kettering sat at his desk by the window. Outside the city life of Miami rushed by.
 

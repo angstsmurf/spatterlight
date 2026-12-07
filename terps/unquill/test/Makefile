@@ -88,7 +88,7 @@ vpath %.c .. $(TERPS)/decompressz80 $(TERPS)/common_zxscreen $(TERPS)/common_uti
 unquill_cli: $(BIN)
 
 $(BIN): $(OBJ)
-	$(CC) -o $@ $(OBJ)
+	$(CC) -o $@ $(OBJ) -lz
 
 $(OBJDIR)/%.o: %.c | $(OBJDIR)
 	$(CC) $(CPPFLAGS) $(CFLAGS) -c -o $@ $<

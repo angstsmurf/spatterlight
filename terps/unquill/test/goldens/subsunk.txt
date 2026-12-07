@@ -1,11 +1,11 @@
 
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
 
-[img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]SUBSUNK ADVENTURE[img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]
-[img 27cf55aebf2bcbb4 269x8]
+[img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14]SUBSUNK ADVENTURE[img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14]
+[img b9e64e61d147b7e8 269x8]
 BY PETER TORRANCE & COLIN LIDDLE
 WRITTEN USING"THE QUILL"DATABASE
 ────────────────────────────────
@@ -30,7 +30,7 @@ BUT THEN YOU ARE!.......
 Press any key to continue
 
 [beep 220 20]
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
@@ -40,7 +40,7 @@ A COMFY LOOKING MATTRESS
 Tell me what to do.
 
 > look
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
@@ -62,7 +62,7 @@ I'm standing ON A MATTRESS.
 Give me your command.
 
 > s
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
@@ -72,16 +72,16 @@ A COMFY LOOKING MATTRESS
 I'm ready for your instructions. 
 
 > e
-[img 73bcd5ca01fc543d 8x14][img 16ce1e962d04dc48 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img b87178e6ffa6c3aa 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14]I'm in the
-[img 73bcd5ca01fc543d 8x14][img 7e7aa47fdb8b4cc0 8x14][img 8f166d6fa2578a39 8x14][img 96f97b80682c7f4c 8x14] [img ff14c92aaf460999 8x14][img 8f166d6fa2578a39 8x14][img 96f97b80682c7f4c 8x14] [img ff14c92aaf460999 8x14][img 8f166d6fa2578a39 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img 2890e1fad4499771 8x14][img 26a764b333d0df0c 8x14][img 7dcff93d7c4e27ee 8x14][img 7f2ee678082f30f9 8x14][img 354cb396df3d16b3 8x14][img 26a764b333d0df0c 8x14][img 8a46415d608eb038 8x14]
-[img 73bcd5ca01fc543d 8x14][img 73bcd5ca01fc543d 8x14][img d7b50c6d290da971 8x14][img e434d7f3d0123647 8x14][img c3f8f6436523e7cb 8x14][img 3f7872c79e7c79f3 8x14][img 02f97507f57662dc 8x14][img ed3e0b758e855d48 8x14][img f024ddb34fec62ab 8x14][img c3f8f6436523e7cb 8x14][img c8a64ecd121c2713 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img 354cb396df3d16b3 8x14][img 26a764b333d0df0c 8x14][img 26a764b333d0df0c 8x14][img fa564222b17af270 8x14]
-[img 73bcd5ca01fc543d 8x14][img 73bcd5ca01fc543d 8x14][img a174dc66b9290502 8x14][img 06627d908ffedcb5 8x14][img 033f0fdd30add70f 8x14][img 3f7872c79e7c79f3 8x14][img c8a64ecd121c2713 8x14][img eeec265b9acddbb4 8x14][img ed3e0b758e855d48 8x14][img c612c4557b145f4f 8x14][img 6d836c5f3614cecd 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img ffb3d997b35b4edb 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14]I can hear
-[img 73bcd5ca01fc543d 8x14][img e3f0ba6a8b6afd5c 8x14][img 8f166d6fa2578a39 8x14][img 632fe3e89387598d 8x14][img cc5915f654a43d9e 8x14][img edc8eea742363e70 8x14][img 8f166d6fa2578a39 8x14][img 632fe3e89387598d 8x14][img cc5915f654a43d9e 8x14][img edc8eea742363e70 8x14][img f71b96797519f548 8x14][img 577243e91619feae 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img debb04e33d4bbd47 8x14][img 2ce1dcc0b93cfc31 8x14][img 5bc6fe29cca3093b 8x14][img 85646c39f4baded4 8x14][img 85646c39f4baded4 8x14][img ad2e54f531bed812 8x14][img ad2e54f531bed812 8x14][img 85646c39f4baded4 8x14]the steady
-[img 73bcd5ca01fc543d 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 577243e91619feae 8x14][img ac92ae5f1354d1c6 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 577243e91619feae 8x14][img ac92ae5f1354d1c6 8x14][img 3e812f05a8d081ea 8x14][img 577243e91619feae 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 1b01acbbb2c54f90 8x14][img 7790e05308af32c4 8x14][img ffb3d997b35b4edb 8x14][img 065568f64e6db204 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14]beeping of
-[img cb4c903e441569b0 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 34a4212a5288d3aa 8x14][img 3e812f05a8d081ea 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 3e812f05a8d081ea 8x14][img 8c908013787235e2 8x14][img 1b01acbbb2c54f90 8x14][img 1b01acbbb2c54f90 8x14][img 1b01acbbb2c54f90 8x14][img 7790e05308af32c4 8x14][img ffb3d997b35b4edb 8x14][img 065568f64e6db204 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14]the sonar
-[img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img 695d4677717070a9 8x14][img 95610f19aff52199 8x14][img ffb3d997b35b4edb 8x14][img 4666d88540da2d8f 8x14][img 14cc68660f965abe 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14][img fdf24fe892afe08d 8x14]device.
-[img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img 8fdb1bd0a1574d6c 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 008436a3d1f190f9 8x14][img 75db47520a47efd9 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img 8673e4f255f6da12 8x14][img b4055e3787c849d6 8x14][img ffb3d997b35b4edb 8x14][img 0c1f64d00584d7ad 8x14][img c4b6296fb3850548 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14](S,E,W,U)
-[img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ab2b4ddb623083c4 8x14][img ca33abf68905ea83 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14][img cb4c903e441569b0 8x14]
+[img 03fa9014ffb26905 8x14][img 05a7e30d20de1cb6 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 5530a738baca7585 8x14][img 237790a4739b8967 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 598b843ce8cc436d 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 8a91f9638097d800 8x14][img 8a91f9638097d800 8x14][img 3dcc2536dffd7e0c 8x14]I'm in the
+[img 03fa9014ffb26905 8x14][img 2d07bd2ed6b59eb5 8x14][img 351e0a0a47712972 8x14][img d072036fac3c67eb 8x14] [img 5378a6d1ce0847a3 8x14][img 351e0a0a47712972 8x14][img d072036fac3c67eb 8x14] [img 5378a6d1ce0847a3 8x14][img 351e0a0a47712972 8x14][img 237790a4739b8967 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 598b843ce8cc436d 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 8a91f9638097d800 8x14][img 8a91f9638097d800 8x14][img 3dcc2536dffd7e0c 8x14][img 351e0a0a47712972 8x14][img 351e0a0a47712972 8x14][img 340f53f368efcfe8 8x14][img 523ef0519774a1b8 8x14][img c6b885724f360981 8x14][img 0f408cfcffb3e1b0 8x14][img ff7b68cbc2d26b5e 8x14][img 523ef0519774a1b8 8x14][img a2f6f0859deeddb3 8x14]
+[img 03fa9014ffb26905 8x14][img 03fa9014ffb26905 8x14][img 70fd2da569568c9f 8x14][img 6b174de48858b212 8x14][img fdfb6e7e871d3a2e 8x14][img 0ad901633bb4cb0a 8x14][img 5f47f05b0fa1dc25 8x14][img b5094a7625e9c0f2 8x14][img 03a25bfc368b049d 8x14][img fdfb6e7e871d3a2e 8x14][img 3d8f521a20fc1608 8x14][img 237790a4739b8967 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 598b843ce8cc436d 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 8a91f9638097d800 8x14][img 8a91f9638097d800 8x14][img 3dcc2536dffd7e0c 8x14][img 351e0a0a47712972 8x14][img 351e0a0a47712972 8x14][img 351e0a0a47712972 8x14][img ff7b68cbc2d26b5e 8x14][img 523ef0519774a1b8 8x14][img 523ef0519774a1b8 8x14][img 289197db3b2102ff 8x14]
+[img 03fa9014ffb26905 8x14][img 03fa9014ffb26905 8x14][img 16f11aafc4102ff5 8x14][img 2913fe7d33217eca 8x14][img dc598ae8b57b0502 8x14][img 0ad901633bb4cb0a 8x14][img 3d8f521a20fc1608 8x14][img d4d103bfb54ceed0 8x14][img b5094a7625e9c0f2 8x14][img bc2c3e4b4f256337 8x14][img b0e10f687fea2a3a 8x14][img 237790a4739b8967 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 598b843ce8cc436d 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 8a91f9638097d800 8x14][img 8a91f9638097d800 8x14][img 3dcc2536dffd7e0c 8x14]I can hear
+[img 03fa9014ffb26905 8x14][img 03f40532b60c9cc0 8x14][img 351e0a0a47712972 8x14][img 2f92b225b442624d 8x14][img 5ef19e3817e10459 8x14][img 768e9912dd3b9de8 8x14][img 351e0a0a47712972 8x14][img 2f92b225b442624d 8x14][img 5ef19e3817e10459 8x14][img 768e9912dd3b9de8 8x14][img d21f22eaa63496bf 8x14][img 237790a4739b8967 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 422c0c7463299cdb 8x14][img 9c9e17aa04c3cae0 8x14][img 45cfeadba386bd9e 8x14][img 3dcc2536dffd7e0c 8x14][img 3dcc2536dffd7e0c 8x14][img 8a91f9638097d800 8x14][img 8a91f9638097d800 8x14][img 3dcc2536dffd7e0c 8x14]the steady
+[img 03fa9014ffb26905 8x14][img ee9cb233d0257f6b 8x14][img 9985cda7cc636cc9 8x14][img 237790a4739b8967 8x14][img 6c0d4dd816aed70b 8x14][img ee9cb233d0257f6b 8x14][img 9985cda7cc636cc9 8x14][img 237790a4739b8967 8x14][img 6c0d4dd816aed70b 8x14][img 9985cda7cc636cc9 8x14][img 237790a4739b8967 8x14][img 2204fdcb709d5174 8x14][img a963c4be7abca557 8x14][img a963c4be7abca557 8x14][img 8075e30d0d87c104 8x14][img 598b843ce8cc436d 8x14][img 701c54e2dff221ef 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14]beeping of
+[img 0fa9cb10eaf10ebb 8x14][img ee9cb233d0257f6b 8x14][img 9985cda7cc636cc9 8x14][img 2204fdcb709d5174 8x14][img a963c4be7abca557 8x14][img ee9cb233d0257f6b 8x14][img 9985cda7cc636cc9 8x14][img 2204fdcb709d5174 8x14][img a963c4be7abca557 8x14][img 9985cda7cc636cc9 8x14][img 2204fdcb709d5174 8x14][img a963c4be7abca557 8x14][img a963c4be7abca557 8x14][img a963c4be7abca557 8x14][img 8075e30d0d87c104 8x14][img 598b843ce8cc436d 8x14][img 701c54e2dff221ef 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14]the sonar
+[img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img e2ab2520a312f20d 8x14][img a402ddd2aa6b1412 8x14][img 598b843ce8cc436d 8x14][img 58178dbbd3d019da 8x14][img 5106dd00fb432a65 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14][img 042a666933f8b963 8x14]device.
+[img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 05b9b370f6f29d1d 8x14][img 762826705944bbc1 8x14][img 762826705944bbc1 8x14][img 762826705944bbc1 8x14][img 762826705944bbc1 8x14][img 762826705944bbc1 8x14][img 762826705944bbc1 8x14][img 762826705944bbc1 8x14][img 8bbe54ba2ef50bee 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 24c449d23569e9c3 8x14][img 811614188f3ee805 8x14][img 598b843ce8cc436d 8x14][img 12cb29f123ebd2f1 8x14][img bfde69b48364747a 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14](S,E,W,U)
+[img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 63cfd6d058be12de 8x14][img 63cfd6d058be12de 8x14][img 63cfd6d058be12de 8x14][img 63cfd6d058be12de 8x14][img 63cfd6d058be12de 8x14][img 63cfd6d058be12de 8x14][img 63cfd6d058be12de 8x14][img 63cfd6d058be12de 8x14][img c5e1dd6e47ff140d 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14][img 0fa9cb10eaf10ebb 8x14]
 I can also see:-
 SONAR DISPLAY
 
@@ -96,7 +96,7 @@ SONAR DISPLAY
 Give me your command.
 
 > w
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
@@ -131,7 +131,7 @@ Tell me what to do.
 > #undo
 
 Move undone.
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
@@ -148,7 +148,7 @@ Nothing at all.
 I await your command.
 
 > save
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
@@ -158,13 +158,13 @@ A COMFY LOOKING MATTRESS
 I await your command.
 
 > s
-[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img 6cfbffa217b7836e 8x14] I am in the
-[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 7115faad7b310c40 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 50a677f4ca5022a5 8x14] LOCKER ROOM.
-[img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 7115faad7b310c40 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6cfbffa217b7836e 8x14] There is a
-[img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 1972ff6c5efd4c99 8x14] strange potent
-[img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img f46f20a0a72565ca 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img dbfd7ac1b2fd70fa 8x14] smell drifting
-[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14] in the air.(N)
-[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img 09a96256ab800355 8x14]
+[img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img 351e0a0a47712972 8x14][img 351e0a0a47712972 8x14][img 69beeebeefd34dc7 8x14][img 1358232eb0cf9436 8x14][img c52b3e711ac7f184 8x14][img 69beeebeefd34dc7 8x14][img 1358232eb0cf9436 8x14][img c52b3e711ac7f184 8x14][img 69beeebeefd34dc7 8x14][img c52b3e711ac7f184 8x14] I am in the
+[img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img 1b527f44508c5c17 8x14][img 8a5bee601ac10660 8x14][img be39bed63f693d94 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img be39bed63f693d94 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img bbfb2345a03e418d 8x14] LOCKER ROOM.
+[img bbf5cfc0d8789f54 8x14][img 63b5e3d142b331cb 8x14][img bbf5cfc0d8789f54 8x14][img 63b5e3d142b331cb 8x14][img bbf5cfc0d8789f54 8x14][img 63b5e3d142b331cb 8x14][img 1b527f44508c5c17 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img 1358232eb0cf9436 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 1358232eb0cf9436 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img c52b3e711ac7f184 8x14] There is a
+[img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img eab7618e3a1fc826 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img eab7618e3a1fc826 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 88642e163b67e7f9 8x14] strange potent
+[img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img f331416ac7119f26 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 5596fbe9c95b4343 8x14] smell drifting
+[img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 351e0a0a47712972 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img 6a0b76ba5812b21d 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 6a0b76ba5812b21d 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 6a0b76ba5812b21d 8x14] in the air.(N)
+[img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 351e0a0a47712972 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img b2a301d85cfc3abc 8x14][img 67fb98aba2093e1b 8x14][img 8d646f865544390f 8x14][img b2a301d85cfc3abc 8x14][img 67fb98aba2093e1b 8x14][img 8d646f865544390f 8x14][img b2a301d85cfc3abc 8x14][img 8d646f865544390f 8x14]
 
 I can also see:-
 LARGE LOCKER
@@ -180,13 +180,13 @@ I can't.
 I await your command.
 
 > look
-[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img 8f166d6fa2578a39 8x14][img 8f166d6fa2578a39 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img c99a4e3334cfe4c2 8x14][img 6cfbffa217b7836e 8x14][img e4f9161e93b90579 8x14][img 6cfbffa217b7836e 8x14] I am in the
-[img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 767b8f37e6ae28fa 8x14][img df419d50a6fb1b10 8x14][img 7115faad7b310c40 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 7596f7a79371b2fa 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 50a677f4ca5022a5 8x14] LOCKER ROOM.
-[img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 520a5d52fd85f268 8x14][img 4f8a8be0f91c25a9 8x14][img 7115faad7b310c40 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img c99a4e3334cfe4c2 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6cfbffa217b7836e 8x14] There is a
-[img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 6a465262912b7d09 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 1972ff6c5efd4c99 8x14] strange potent
-[img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img db2ea3aa910cd131 8x14][img f46f20a0a72565ca 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img 85646c39f4baded4 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img dbfd7ac1b2fd70fa 8x14] smell drifting
-[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14][img dbfd7ac1b2fd70fa 8x14][img a83c06cb41ddfb98 8x14][img bfe6e65537012285 8x14] in the air.(N)
-[img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 3847cfa089d2168c 8x14][img 8f166d6fa2578a39 8x14][img e5e9eca7a1566365 8x14][img e5e9eca7a1566365 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img c442dcd6c516fe98 8x14][img 09a96256ab800355 8x14][img e2ca441a6c82311e 8x14][img 09a96256ab800355 8x14]
+[img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img 351e0a0a47712972 8x14][img 351e0a0a47712972 8x14][img 69beeebeefd34dc7 8x14][img 1358232eb0cf9436 8x14][img c52b3e711ac7f184 8x14][img 69beeebeefd34dc7 8x14][img 1358232eb0cf9436 8x14][img c52b3e711ac7f184 8x14][img 69beeebeefd34dc7 8x14][img c52b3e711ac7f184 8x14] I am in the
+[img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img b0a55979077a4d7d 8x14][img e086968302f874ff 8x14][img 1b527f44508c5c17 8x14][img 8a5bee601ac10660 8x14][img be39bed63f693d94 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img be39bed63f693d94 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img bbfb2345a03e418d 8x14] LOCKER ROOM.
+[img bbf5cfc0d8789f54 8x14][img 63b5e3d142b331cb 8x14][img bbf5cfc0d8789f54 8x14][img 63b5e3d142b331cb 8x14][img bbf5cfc0d8789f54 8x14][img 63b5e3d142b331cb 8x14][img 1b527f44508c5c17 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img 1358232eb0cf9436 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 1358232eb0cf9436 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img c52b3e711ac7f184 8x14] There is a
+[img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img eab7618e3a1fc826 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img eab7618e3a1fc826 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 88642e163b67e7f9 8x14] strange potent
+[img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img 90383cec7b64b3c2 8x14][img f331416ac7119f26 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 3dcc2536dffd7e0c 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 5596fbe9c95b4343 8x14] smell drifting
+[img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 351e0a0a47712972 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img 8a5bee601ac10660 8x14][img 6a0b76ba5812b21d 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 6a0b76ba5812b21d 8x14][img 5596fbe9c95b4343 8x14][img 8a5bee601ac10660 8x14][img 6a0b76ba5812b21d 8x14] in the air.(N)
+[img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 26c429e707c6b9ac 8x14][img 351e0a0a47712972 8x14][img 4dc516a42b84c39e 8x14][img 4dc516a42b84c39e 8x14][img b2a301d85cfc3abc 8x14][img 67fb98aba2093e1b 8x14][img 8d646f865544390f 8x14][img b2a301d85cfc3abc 8x14][img 67fb98aba2093e1b 8x14][img 8d646f865544390f 8x14][img b2a301d85cfc3abc 8x14][img 8d646f865544390f 8x14]
 
 I can also see:-
 LARGE LOCKER
@@ -204,13 +204,13 @@ I'm ready for your instructions.
 > #restart
 
 Restart from the beginning? [yn] y
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
 
-[img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]SUBSUNK ADVENTURE[img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14][img 9e565434bb7879a5 8x14][img d6ffcbc5ada23c95 8x14]
-[img 27cf55aebf2bcbb4 269x8]
+[img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14]SUBSUNK ADVENTURE[img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14][img a3a301183b4c1b67 8x14][img c56713394587e22d 8x14]
+[img b9e64e61d147b7e8 269x8]
 BY PETER TORRANCE & COLIN LIDDLE
 WRITTEN USING"THE QUILL"DATABASE
 ────────────────────────────────
@@ -235,7 +235,7 @@ BUT THEN YOU ARE!.......
 Press any key to continue
 
 [beep 220 20]
-[img 775cab60d105f906 269x67]
+[img 50fc63a30642f961 269x67]
 I am in a cosy looking wardroom. There are rows and rows of bunk beds. Above me I can just see a thin shelf.(S,E,N)
 I can also see:-
 A COMFY LOOKING MATTRESS
