@@ -693,7 +693,17 @@ GameIDType DetectC64(uint8_t **sf, size_t *extent, const char *filename)
                    function, handle_all_in_one() in c64_small.c.
                  */
                 if (c64_registry[i].imgoffset && c64_registry[i].imgoffset < newlength) {
-                    return handle_all_in_one(&database_file, &newlength, c64_registry[i]);
+                    /* On success database_file is the database alone, which
+                       replaces the disk image, as for an all-in-one .t64 */
+                    GameIDType aio = handle_all_in_one(&database_file, &newlength, c64_registry[i]);
+                    if (aio == UNKNOWN_GAME) {
+                        free(database_file);
+                        return UNKNOWN_GAME;
+                    }
+                    free(*sf);
+                    *sf = database_file;
+                    *extent = newlength;
+                    return aio;
                 }
 
                 GameIDType result = LoadBinaryDatabase(database_file, newlength, *Game, 0);
@@ -712,11 +722,11 @@ GameIDType DetectC64(uint8_t **sf, size_t *extent, const char *filename)
                     LoadC64USImages(*sf, *extent);
                     SetC64USCloseups(*sf, *extent);
                     free(*sf);
-                    *sf = MemAlloc(newlength);
-                    memcpy(*sf, database_file, newlength);
+                    *sf = database_file;
                     *extent = newlength;
                     return CurrentGame;
                 }
+                free(database_file);
             }
             return ProcessC64(sf, extent, c64_registry[i]);
         }

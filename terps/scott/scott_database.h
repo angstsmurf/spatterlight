@@ -22,6 +22,8 @@ void SetGameHeader(const Header *h);
 /* Allocates the database arrays from the counts in GameHeader */
 void AllocateGameData(void);
 void FreeDatabase(void);
+/* Put word in a Verbs[] or Nouns[] slot, freeing the word the loader left there */
+void ReplaceWord(const char **slot, const char *word);
 
 const char *MapSynonym(int noun);
 int MatchUpItem(int noun, int loc);

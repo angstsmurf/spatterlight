@@ -18,6 +18,7 @@
 #include "apple2draw.h"
 #include "scott_parser.h"
 #include "scott.h"
+#include "scott_database.h"
 #include "detect_game.h"
 #include "sysmess_maps.h"
 
@@ -278,35 +279,35 @@ void Mysterious64Sysmess(void)
         dictword = MemAlloc(len + 1);
         strncpy(dictword, sys[i - 1], GameHeader.WordLength);
         dictword[len] = 0;
-        Nouns[i] = dictword;
+        ReplaceWord(&Nouns[i], dictword);
     }
 
-    Nouns[0] = "ANY";
+    ReplaceWord(&Nouns[0], "ANY");
 
     switch (CurrentGame) {
     case BATON_C64:
-        Nouns[79] = "CAST";
-        Verbs[79] = ".";
+        ReplaceWord(&Nouns[79], "CAST");
+        ReplaceWord(&Verbs[79], ".");
         GameHeader.NumWords = 79;
         break;
     case TIME_MACHINE_C64:
-        Verbs[86] = ".";
+        ReplaceWord(&Verbs[86], ".");
         break;
     case ARROW1_C64:
     case PERSEUS_C64:
-        Nouns[82] = ".";
+        ReplaceWord(&Nouns[82], ".");
         break;
     case ARROW2_C64:
-        Verbs[80] = ".";
+        ReplaceWord(&Verbs[80], ".");
         break;
     case PULSAR7_C64:
-        Nouns[102] = ".";
+        ReplaceWord(&Nouns[102], ".");
         break;
     case CIRCUS_C64:
-        Nouns[96] = ".";
+        ReplaceWord(&Nouns[96], ".");
         break;
     case FEASIBILITY_C64:
-        Nouns[80] = ".";
+        ReplaceWord(&Nouns[80], ".");
         break;
     default:
         break;

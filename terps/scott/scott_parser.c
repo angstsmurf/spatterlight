@@ -1299,8 +1299,11 @@ int GetInput(int *vb, int *no)
         CurrentCommand = CurrentCommand->next;
     } else {
         PrintPendingError();
+        /* A line that made no command left its words behind */
         if (CurrentCommand)
             FreeCommands();
+        else
+            FreeStrings();
         LineInput();
         CurrentCommand = CommandFromStrings(0, NULL);
     }

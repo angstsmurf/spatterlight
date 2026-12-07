@@ -3,7 +3,7 @@ variant    sys=ti994a type=none subtype=0
 header     items=52 actions=0 words=83 rooms=91 maxcarry=6 start=1 treasures=15 wordlen=5 light=25605 messages=57 treasureroom=2
 picture    width=256 height=96
 rooms        92 a28df51d
-items        53 eb181b02
+items        53 b6672a06
 verbs        84 ec3175cb
 nouns        84 5ae8370b
 messages     58 644ed710

@@ -122,6 +122,12 @@ void FreeDatabase(void)
     Messages = NULL;
 }
 
+void ReplaceWord(const char **slot, const char *word)
+{
+    FreeDatabaseString((char *)*slot);
+    *slot = word;
+}
+
 /* Map a noun index to its canonical (non-synonym) word.
    Synonyms in the dictionary are prefixed with '*' and share
    the word number of the preceding canonical entry. */

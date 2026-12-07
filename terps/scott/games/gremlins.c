@@ -14,6 +14,7 @@
 
 #include "sysmess_maps.h"
 #include "gremlins.h"
+#include "scott_database.h"
 
 #include "scott_parser.h"
 #include "sagadraw.h"
@@ -256,9 +257,9 @@ static void FillInGermanSystemMessages(void)
 
 void LoadExtraGermanGremlinsC64Data(void)
 {
-    Verbs[0] = "AUTO";
-    Nouns[0] = "ANY";
-    Nouns[28] = "*Y.M.C";
+    ReplaceWord(&Verbs[0], "AUTO");
+    ReplaceWord(&Nouns[0], "ANY");
+    ReplaceWord(&Nouns[28], "*Y.M.C");
 
     /* These are broken in some versions */
     Actions[0].Condition[0] = 1005;
@@ -308,9 +309,9 @@ void LoadExtraGermanGremlinsC64Data(void)
 
 void LoadExtraGermanGremlinsData(void)
 {
-    Verbs[0] = "AUTO";
-    Nouns[0] = "ANY";
-    Nouns[28] = "*Y.M.C";
+    ReplaceWord(&Verbs[0], "AUTO");
+    ReplaceWord(&Nouns[0], "ANY");
+    ReplaceWord(&Nouns[28], "*Y.M.C");
 
     Messages[90] = "Ehe ich etwas anderes mache, muss ich erst alles andere fallenlassen. ";
     FillInGermanSystemMessages();
