@@ -699,6 +699,27 @@ int zx_loader_stubs(const uchar *p, size_t len, struct zx_stub *stub)
     return n;
 }
 
+/* A loader that inverts a block in place before it runs it: LD HL,addr;
+ * LD BC,length; then LD A,(HL); CPL; LD (HL),A; INC HL; DEC BC; LD A,B;
+ * OR C (Runesoft's Robyn Hode, alternate #2). Returns 1 and the block if
+ * there is one. */
+int zx_loader_inverts(const uchar *p, size_t len, struct zx_stub *block)
+{
+    static const short flip[] = {	/* LD HL,addr; LD BC,length */
+	0x21, ANY, ANY, 0x01, ANY, ANY,
+	0x7E, 0x2F, 0x77, 0x23, 0x0B, 0x78, 0xB1 };
+    size_t i;
+
+    for (i = 0; i + PAT_LEN(flip) <= len; i++)
+	if (code_at(p, len, i, flip, PAT_LEN(flip)))
+	{
+	    block->addr = (ushort)le16(p + i + 1);
+	    block->len = (ushort)le16(p + i + 4);
+	    return block->addr >= 0x4000 && block->len;
+	}
+    return 0;
+}
+
 /* A packer some tapes' CODE blocks unpack themselves with (Bugsy's and Star
  * Reporter's, from 1998's .tap files): the block copies a stub to 0x5BC6
  * and returns into it. The stub moves the packed data down, then unpacks it
@@ -847,6 +868,9 @@ struct tape
     size_t dbat, dbend;		/* where it put the database */
     struct zx_stub stub[ZX_STUBS_MAX]; /* the blocks its machine code reads */
     int nstubs, nextstub;
+    struct zx_stub flip;	/* the block it inverts, len 0 if none */
+    uchar *flipped[ZX_STUBS_MAX]; /* inverted copies of such blocks */
+    int nflipped;
 };
 
 /* A PROGRAM header: a new loader. Returns 0 if it starts the part after
@@ -874,6 +898,25 @@ static void tape_loader(struct tape *t, const uchar *p, size_t len,
     zx_basic_chars(p, len, vars, t->chars[t->curpart]);
     t->nstubs = zx_loader_stubs(p, len, t->stub);
     t->nextstub = 0;
+    if (!zx_loader_inverts(p, len, &t->flip))
+	t->flip.len = 0;
+}
+
+/* The CODE block `payload` as the loader leaves it: inverted, if it is
+ * the block the loader inverts. The copy lives as long as `t`. */
+static const uchar *tape_unflip(struct tape *t, const uchar *payload,
+				size_t paylen, ushort addr)
+{
+    uchar *copy;
+    size_t i;
+
+    if (!t->flip.len || t->flip.addr != addr || t->flip.len != paylen
+	|| t->nflipped == ZX_STUBS_MAX || !(copy = malloc(paylen)))
+	return payload;
+    for (i = 0; i < paylen; i++)
+	copy[i] = payload[i] ^ 0xFF;
+    t->flipped[t->nflipped++] = copy;
+    return copy;
 }
 
 /* Put `n` bytes at `addr` in the image, as the current program's. */
@@ -986,7 +1029,8 @@ static void tape_data(struct tape *t, const struct zx_tape_walk *w)
 	 * it would land on top of the game. */
 	;
     else if (code)
-	tape_code_block(t, payload, paylen, w->addr);
+	tape_code_block(t, tape_unflip(t, payload, paylen, w->addr), paylen,
+			w->addr);
     else if (w->data[0] == 0xFF && !basic && t->nextstub < t->nstubs
 	     && paylen == t->stub[t->nextstub].len
 	     && t->stub[t->nextstub].addr + paylen <= 0x10000)
@@ -1108,6 +1152,8 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
 	    t->img[23607] = (uchar)t->chars[charsby][1];
     }
 out:
+    while (t->nflipped)
+	free(t->flipped[--t->nflipped]);
     free(t->owner);
     free(t->codebuf);
     free(t);

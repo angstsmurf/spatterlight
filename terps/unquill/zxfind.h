@@ -155,6 +155,10 @@ struct zx_stub { uint16_t addr, len; };
 /* The LD-BYTES calls in a loader, up to ZX_STUBS_MAX. Returns how many. */
 int zx_loader_stubs(const uint8_t *p, size_t len, struct zx_stub *stub);
 
+/* The block a loader inverts before it runs it (LD HL,addr; LD BC,length;
+ * a CPL loop), if any. Returns 1 if there is one. */
+int zx_loader_inverts(const uint8_t *p, size_t len, struct zx_stub *block);
+
 /* Undo the packer some tapes' CODE blocks unpack themselves with, the
  * block at `at`, `n` bytes, in the 64K `img`. Returns 1 if it did. */
 int zx_unpack(uint8_t *img, unsigned at, size_t n);

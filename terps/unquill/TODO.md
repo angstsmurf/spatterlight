@@ -317,9 +317,16 @@ initgame), each naming the sizes again.
       SCF; CALL/JP 0556) in the loader's REM, and read the game as
       headerless blocks; zx_loader_stubs() in load.c reads them and puts
       each block where its call does. This also loads Robyn Hode's A06
-      tapes (the Quill editor with the database; its test run starts with
-      the "You can also see" list, as UnQuill does), Operation Stallion
-      and Dome Trooper, which did not load before.
+      tapes, Operation Stallion and Dome Trooper, which did not load
+      before. The A06 tapes are a DISCiPLE snapshot of the Quill editor
+      whose database has the editor's starter adventure (the prison cell,
+      Quill's default vocabulary) over $E24B-$E677: the game's vocabulary,
+      end of connections and object positions. They load but cannot be
+      played past the first move.
+- [x] Robyn Hode's alternate #2 tapes (Runesoft) store the CODE block
+      inverted; the REM's code (LD HL,addr; LD BC,len; a CPL loop)
+      un-inverts it. zx_loader_inverts() in zxfind.c finds the loop and
+      tape_unflip() inverts the block before it is placed. Both parts win.
 - [x] Bugsy (both parts) and Star Reporter: the CODE block unpacks itself,
       backwards LZ with a marker byte, then backwards run-length.
       zx_unpack() in load.c does both statically from the stub's operands.

@@ -1759,8 +1759,14 @@
    memory e547bda7 screen 579e30f1
   dump 1 b05c22d97daed42365217ca2c9b751991f9876b7c54814a21e35005e5ddd9da2
 1d3cb7c6a4f1d6aa4640fab483cf1b05ee8d9415c0ac809711af5c6dc44f9ea0 zxdb/0006904 Robyn Hode/RobynHode(Part 2 - Alternate #2).tzx
-  *** Fatal Error ***
-  No Quill database found in 'zxdb/0006904 Robyn Hode/RobynHode(Part 2 - Alternate #2).tzx' (unsupported tape loader?).
+  Quill signature found.
+  .tzx tape image loaded.
+  part 1/1 tape arch zx base 5c00 size a400 dbver 0
+   header udg 6933 sys 69db vocab e339 dict 0000 loc ba3e obj 7f9f msg dbfa conn e18f pos e64a map 0000 proc 7cb6 resp 766b
+   counts obj 44 loc 213 msg 118 sys 0 carry 10 early 0 0 0 colours 0f
+   runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
+   memory 168d66b8 screen 00000000
+  dump 1 507bf04941e318bfbede34ed7e88b3cbfeda5c6869618ee4cf9202afe8cf3b49
 1d4bfcf548cbd75d1dad9406797e2edca34fa540d604fa96bd8a54c745d2fcd6 cpcquill/cpc_tapes/Robocide _UK_/Robocide__ENGLISH.cdt
   .cdt tape image loaded.
   part 1/1 tape arch cpc base 1b00 size a500 dbver 10
@@ -5235,8 +5241,14 @@
    memory 5384dddc screen 00000000
   dump 1 00fde5d67f695f883d129efaf6630fb03325a34744cfeeb536a3302b9de6d8ed
 5b581013dbc6c5e98f13fa4970b705a001711fa9c640fc51dae6325287d5e4a4 zxdb/0006904 Robyn Hode/RobynHode(Part 1 - Alternate #2).tzx
-  *** Fatal Error ***
-  No Quill database found in 'zxdb/0006904 Robyn Hode/RobynHode(Part 1 - Alternate #2).tzx' (unsupported tape loader?).
+  Quill signature found.
+  .tzx tape image loaded.
+  part 1/1 tape arch zx base 5c00 size a400 dbver 0
+   header udg 6933 sys 69db vocab e383 dict 0000 loc bf04 obj 7d9c msg dc2b conn e1f7 pos e649 map 0000 proc 796a resp 7433
+   counts obj 45 loc 198 msg 118 sys 0 carry 10 early 0 0 0 colours 09
+   runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
+   memory 57b8b5f0 screen 00000000
+  dump 1 eb5c4ff15995f472da879045ea20b7131fbca87f058a8758ea2df96ef90e8ecb
 5bcf88e32a9eaab0bdadf831f098669190dcf51a466979457ec911f506aba08c c64quill/Conblues/CONBLUES.D64
   *** Fatal Error ***
   No C64 Quill database found in 'c64quill/Conblues/CONBLUES.D64'.
