@@ -23,7 +23,11 @@
  * See a5blorb.h.  Modelled on Bocfel's iff.cpp/blorb.cpp.
  */
 
+#include <stdlib.h>
 #include <string.h>
+
+#include <unordered_map>
+#include <vector>
 
 #include "a5blorb.h"
 
@@ -147,6 +151,173 @@ a5blorb_find (const uint8_t *buf, uint32_t length,
     }
 
   return 0;
+}
+
+/* Write a big-endian 32-bit word. */
+static void
+a5_put_be32 (uint8_t *p, uint32_t v)
+{
+  p[0] = (uint8_t) (v >> 24);
+  p[1] = (uint8_t) (v >> 16);
+  p[2] = (uint8_t) (v >> 8);
+  p[3] = (uint8_t) v;
+}
+
+/* The whole file in one buffer: what a5blorb_read_slim falls back to. */
+static uint8_t *
+a5_read_whole (a5_read_at_fn read_at, void *ctx, uint32_t length,
+               uint32_t *out_len)
+{
+  uint8_t *buf = (uint8_t *) malloc (length);
+
+  if (buf == nullptr || !read_at (ctx, 0, buf, length))
+    {
+      free (buf);
+      return nullptr;
+    }
+  *out_len = length;
+  return buf;
+}
+
+uint8_t *
+a5blorb_read_slim (a5_read_at_fn read_at, void *ctx, uint32_t length,
+                   uint32_t *out_len)
+{
+  struct chunk_t
+  {
+    uint32_t type, pos, size;   /* pos is the chunk header's offset */
+  };
+  std::vector<chunk_t> chunks;
+  std::unordered_map<uint32_t, size_t> chunk_at;   /* pos -> chunks[] */
+  uint8_t head[12];
+  uint32_t pos;
+  size_t ridx = (size_t) -1;
+
+  if (length == 0)
+    return nullptr;
+  if (length < 12 || !read_at (ctx, 0, head, 12) || !a5_is_blorb (head, 12))
+    return a5_read_whole (read_at, ctx, length, out_len);
+
+  /* Walk the top-level chunks the way a5_each_chunk does, but stop short of
+     anything a5_each_chunk would stop at too: such a file is read whole. */
+  pos = 12;
+  while (pos + 8 <= length)
+    {
+      uint8_t header[8];
+      uint32_t csize, body, next;
+
+      if (!read_at (ctx, pos, header, 8))
+        return nullptr;
+      csize = a5_be32 (header + 4);
+      body = pos + 8;
+      if (csize > length - body)
+        return a5_read_whole (read_at, ctx, length, out_len);
+      if (a5_be32 (header) == a5_fourcc ('R', 'I', 'd', 'x')
+          && ridx == (size_t) -1)
+        ridx = chunks.size ();
+      chunk_at[pos] = chunks.size ();
+      chunks.push_back ({ a5_be32 (header), pos, csize });
+      next = body + csize + (csize & 1);
+      if (next < body)
+        return a5_read_whole (read_at, ctx, length, out_len);
+      pos = next;
+    }
+  if (pos < length || ridx == (size_t) -1)
+    return a5_read_whole (read_at, ctx, length, out_len);
+
+  /* The resource index, every entry of which has to name a chunk the walk
+     found. */
+  const chunk_t &index_chunk = chunks[ridx];
+  if (index_chunk.size < 4)
+    return a5_read_whole (read_at, ctx, length, out_len);
+  std::vector<uint8_t> index (index_chunk.size);
+  if (!read_at (ctx, index_chunk.pos + 8, index.data (), index_chunk.size))
+    return nullptr;
+  const uint32_t nresources = a5_be32 (index.data ());
+  if (nresources > (index_chunk.size - 4) / 12)
+    return a5_read_whole (read_at, ctx, length, out_len);
+
+  /* Drop a chunk only when every entry naming it is a picture or a sound. */
+  std::vector<int> media (chunks.size (), 0);   /* 1 media, 2 kept */
+  for (uint32_t i = 0; i < nresources; i++)
+    {
+      const uint8_t *entry = index.data () + 4 + 12 * i;
+      const uint32_t usage = a5_be32 (entry);
+      const auto found = chunk_at.find (a5_be32 (entry + 8));
+
+      if (found == chunk_at.end ())
+        return a5_read_whole (read_at, ctx, length, out_len);
+      if (usage == A5_USAGE_PICT || usage == A5_USAGE_SND)
+        {
+          if (media[found->second] == 0)
+            media[found->second] = 1;
+        }
+      else
+        media[found->second] = 2;
+    }
+  media[ridx] = 2;
+
+  uint32_t kept_entries = 0, dropped = 0;
+  for (uint32_t i = 0; i < nresources; i++)
+    if (media[chunk_at[a5_be32 (index.data () + 4 + 12 * i + 8)]] != 1)
+      kept_entries++;
+  for (int m : media)
+    dropped += m == 1;
+  if (dropped == 0)
+    return a5_read_whole (read_at, ctx, length, out_len);
+
+  /* Lay the kept chunks out in their old order.  Only the index changes
+     size, and it can only shrink, so the total stays within uint32. */
+  std::vector<uint32_t> new_pos (chunks.size (), 0);
+  uint32_t total = 12;
+  for (size_t c = 0; c < chunks.size (); c++)
+    {
+      if (media[c] == 1)
+        continue;
+      const uint32_t size = c == ridx ? 4 + 12 * kept_entries : chunks[c].size;
+      new_pos[c] = total;
+      total += 8 + size + (size & 1);
+    }
+
+  uint8_t *out = (uint8_t *) calloc (total, 1);
+  if (out == nullptr)
+    return nullptr;
+  memcpy (out, head, 12);
+  a5_put_be32 (out + 4, total - 8);
+  for (size_t c = 0; c < chunks.size (); c++)
+    {
+      if (media[c] == 1)
+        continue;
+      uint8_t *const at = out + new_pos[c];
+      a5_put_be32 (at, chunks[c].type);
+      if (c != ridx)
+        {
+          a5_put_be32 (at + 4, chunks[c].size);
+          if (!read_at (ctx, chunks[c].pos + 8, at + 8, chunks[c].size))
+            {
+              free (out);
+              return nullptr;
+            }
+          continue;
+        }
+      a5_put_be32 (at + 4, 4 + 12 * kept_entries);
+      a5_put_be32 (at + 8, kept_entries);
+      uint8_t *entry_out = at + 12;
+      for (uint32_t i = 0; i < nresources; i++)
+        {
+          const uint8_t *entry = index.data () + 4 + 12 * i;
+          const size_t target = chunk_at[a5_be32 (entry + 8)];
+
+          if (media[target] == 1)
+            continue;
+          memcpy (entry_out, entry, 8);
+          a5_put_be32 (entry_out + 8, new_pos[target]);
+          entry_out += 12;
+        }
+    }
+
+  *out_len = total;
+  return out;
 }
 
 int

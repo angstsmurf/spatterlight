@@ -23,9 +23,9 @@
  *
  * A small, self-contained reader for the Blorb (IFF "FORM"/"IFRS") wrapper
  * that ADRIFT 5 games ship in.  Modelled on Bocfel's iff.cpp/blorb.cpp, but
- * operating on an in-memory byte buffer with no I/O abstraction, so it is
- * trivial to link and reuse from both the headless harness and the interpreter
- * proper.
+ * operating on an in-memory byte buffer, so it is trivial to link and reuse
+ * from both the headless harness and the interpreter proper.  The one piece
+ * of I/O, a5blorb_read_slim, reads through a callback the caller supplies.
  *
  * This file is deliberately kept at the "container edge": plain stdint types,
  * no dependency on the rest of the engine.
@@ -100,6 +100,26 @@ extern int a5blorb_find_metadata (const uint8_t *buf, uint32_t length,
  */
 extern int a5blorb_find_layout (const uint8_t *buf, uint32_t length,
                                 a5_blorb_chunk_t *out);
+
+/*
+ * Read a game file for a5model_load_buffer, leaving out what the model never
+ * reads.  read_at(ctx, offset, buf, len) fills buf with len bytes from that
+ * offset of the file and returns nonzero when it got them all; length is the
+ * file's size.  Returns a malloc'd buffer (the caller frees it) and its size
+ * in *out_len, or NULL if a read fails.
+ *
+ * A Blorb comes back as a Blorb of its own without the chunks the resource
+ * index lists only as pictures or sounds, its index rewritten to match.  Those
+ * chunks can be most of the file (Tingalan is 260 MB of media around 1 MB of
+ * game), and the interpreter takes its media from the file through Glk, not
+ * from this copy.  Anything else -- a bare .taf, or a Blorb whose chunks or
+ * index do not line up -- is read whole, as it would have been before, so a
+ * damaged file meets the same checks it always did.
+ */
+typedef int (*a5_read_at_fn) (void *ctx, uint32_t offset, uint8_t *buf,
+                              uint32_t len);
+extern uint8_t *a5blorb_read_slim (a5_read_at_fn read_at, void *ctx,
+                                   uint32_t length, uint32_t *out_len);
 
 /*
  * Whether a docked pane is open in such a layout.  `xml` is the chunk body

@@ -199,6 +199,19 @@ a5_inflate (const uint8_t *data, uint32_t length, uint32_t *out_size)
     }
   out[stream.total_out] = '\0';
 
+  /* Hand back only what was used.  The buffer grew by doubling, so up to
+     half of it can be spare, and a game's XML buffer lives as long as the
+     game does (the parsed document points into it).  The spare tail was never
+     written, so on macOS it costs address space rather than memory (measured
+     on Lost Coastlines, 2026-12-07); trimming keeps heap reports honest and
+     costs nothing on an allocator that commits pages eagerly. */
+  if (stream.total_out + 1 < cap)
+    {
+      uint8_t *trimmed = (uint8_t *) realloc (out, stream.total_out + 1);
+      if (trimmed != nullptr)
+        out = trimmed;
+    }
+
   *out_size = (uint32_t) stream.total_out;
   inflateEnd (&stream);
   return out;

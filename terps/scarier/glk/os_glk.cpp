@@ -28,6 +28,7 @@
  */
 
 #include "os_glk_internal.h"
+#include "adrift5/a5blorb.h"
 
 #if defined (SPATTERLIGHT)
 /*
@@ -1014,12 +1015,21 @@ gsc_open_loading_window (void)
  * Loading from the Glk stream (rather than fopen of gsc_game_path) is required
  * for hosts like Emglken that open the story via Dialog with FILESYSTEM=0.
  */
+static int
+gsc_read_stream_at (void *ctx, uint32_t offset, uint8_t *buf, uint32_t len)
+{
+  strid_t stream = (strid_t) ctx;
+
+  glk_stream_set_position (stream, (glsi32) offset, seekmode_Start);
+  return glk_get_buffer_stream (stream, (char *) buf, len) == len;
+}
+
 static void
 gsc_load_adrift5 (strid_t game_stream)
 {
   glui32 file_len;
-  char *file_buf;
-  glui32 got;
+  uint8_t *file_buf;
+  uint32_t buf_len;
 
   glk_stream_set_position (game_stream, 0, seekmode_End);
   file_len = glk_stream_get_position (game_stream);
@@ -1027,17 +1037,14 @@ gsc_load_adrift5 (strid_t game_stream)
 
   if (file_len > 0)
     {
-      file_buf = (char *) malloc (file_len);
+      /* Not the whole file: a Blorb's pictures and sounds stay in the stream,
+         where the media code (os_glk_a5.cpp) reads them through Glk. */
+      file_buf = a5blorb_read_slim (gsc_read_stream_at, game_stream, file_len,
+                                    &buf_len);
+      /* Rewind for the ADRIFT <=4 path if A5 load fails. */
+      glk_stream_set_position (game_stream, 0, seekmode_Start);
       if (file_buf != nullptr)
-        {
-          got = glk_get_buffer_stream (game_stream, file_buf, file_len);
-          /* Rewind for the ADRIFT <=4 path if A5 load fails. */
-          glk_stream_set_position (game_stream, 0, seekmode_Start);
-          if (got == file_len)
-            gsc_a5_adv = a5model_load_buffer ((uint8_t *) file_buf, file_len);
-          else
-            free (file_buf);
-        }
+        gsc_a5_adv = a5model_load_buffer (file_buf, buf_len);
     }
 }
 

@@ -1482,33 +1482,41 @@ a5model_load_buffer (uint8_t *file_buf, uint32_t file_len)
   return adv;
 }
 
+/* a5blorb_read_slim's reader for a stdio file. */
+static int
+a5_read_file_at (void *ctx, uint32_t offset, uint8_t *buf, uint32_t len)
+{
+  FILE *fp = (FILE *) ctx;
+
+  return fseek (fp, (long) offset, SEEK_SET) == 0
+         && fread (buf, 1, len, fp) == len;
+}
+
 a5_adventure_t *
 a5model_load (const char *path)
 {
   FILE *fp;
   long size;
   uint8_t *file_buf;
+  uint32_t file_len;
 
   fp = fopen (path, "rb");
   if (fp == nullptr)
     return nullptr;
   fseek (fp, 0, SEEK_END);
   size = ftell (fp);
-  fseek (fp, 0, SEEK_SET);
-  if (size <= 0)
+  if (size <= 0 || (unsigned long) size > UINT32_MAX)
     {
       fclose (fp);
       return nullptr;
     }
-  file_buf = (uint8_t *) malloc ((size_t) size);
-  if (file_buf == nullptr || fread (file_buf, 1, (size_t) size, fp) != (size_t) size)
-    {
-      free (file_buf);
-      fclose (fp);
-      return nullptr;
-    }
+  /* Not the whole file: a Blorb's pictures and sounds are left on disk. */
+  file_buf = a5blorb_read_slim (a5_read_file_at, fp, (uint32_t) size,
+                                &file_len);
   fclose (fp);
-  return a5model_load_buffer (file_buf, (uint32_t) size);
+  if (file_buf == nullptr)
+    return nullptr;
+  return a5model_load_buffer (file_buf, file_len);
 }
 
 /* ---------------------------------------- "Adventure Upgrade" (FileIO.vb) */
