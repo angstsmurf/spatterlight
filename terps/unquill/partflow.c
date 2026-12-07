@@ -240,7 +240,7 @@ void run_game(void)
 	 * so the chances that come before any input do not repeat (The Magic
 	 * Journey's start object). A part that is loaded starts them again. */
 	if (next != GAME_AGAIN)
-	    set_erkyrath_random(gli_determinism ? 1234 : 0);
+	    set_erkyrath_random(setting_determinism() ? 1234 : 0);
 	estop = 0;
 	undo_reset();	/* a new game has no undo history */
 	initgame();

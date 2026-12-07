@@ -79,7 +79,7 @@ void clock_after_tape(long frames)
 void clock_tick(void)
 {
     time_t now = time(NULL);
-    long secs = gli_determinism ? 10 : (long)(now - clock_last);
+    long secs = setting_determinism() ? 10 : (long)(now - clock_last);
 
     if (!runner.clock)
 	return;

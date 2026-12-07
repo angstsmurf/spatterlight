@@ -11,10 +11,11 @@ int setting_graphics(void);	/* pictures are on */
 int setting_delays(void);	/* pauses are on */
 int setting_slowdraw(void);	/* draw pictures slowly, as the original */
 int voiceover(void);		/* VoiceOver is running */
+int setting_determinism(void);	/* testing: clock and dice repeat */
 
 /* The Glk library's settings. */
-extern glui32 gli_determinism;	/* deterministic, for tests */
 #ifdef SPATTERLIGHT
+extern glui32 gli_determinism;	/* deterministic, for tests */
 extern int gli_enable_graphics;	/* pictures are on */
 extern int gli_slowdraw;	/* draw pictures slowly, as the original */
 extern int gli_sa_delays;	/* pauses are on */

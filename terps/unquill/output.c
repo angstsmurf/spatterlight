@@ -18,6 +18,7 @@
 #include "probe.h"
 #include "runner.h"
 #include "screen.h"
+#include "settings.h"
 #include "words.h"
 
 /* What opch32() last printed: a space, and how many line feeds in a row. */
@@ -556,9 +557,9 @@ void op_pad_row(void)
 
 /* Output a graphics character: one of the Spectrum ROM's block graphics
  * (128-143), a user-defined graphic (144-164), or one of the C64's, drawn
- * inline as a picture of its 8x8 glyph where pictures can go, else as a
- * character (glyph_ascii). It takes a column as any
- * character does. */
+ * inline as a picture of its 8x8 glyph where pictures can go, else as the
+ * line or block character it is (glyph_uni), as in Gargoyle, else as the
+ * nearest ASCII (glyph_ascii). It takes a column as any character does. */
 void opgfx(uchar ch)
 {
     uchar letter = glyph_letter(ch);
@@ -574,7 +575,7 @@ void opgfx(uchar ch)
 	edge.next = 1;	/* not the line's end: a hyphen held is a dash */
     if (!cap.on)
 	screen_flush();
-    if (cap.on && glyph_drawable(ch))
+    if (cap.on && (glyph_drawable(ch) || glyph_uni(ch)))
     {
 	sb_putc(&cap.text, CAP_GLYPH);
 	sb_putc(&cap.text, (char)ch);
@@ -584,8 +585,15 @@ void opgfx(uchar ch)
     }
     else if (cap.on || !draw_glyph(ch))
     {
-	opch32(glyph_ascii(ch));
-	return;
+	glui32 u = cap.on || voiceover() ? 0 : glyph_uni(ch);
+
+	if (!u)
+	{
+	    opch32(glyph_ascii(ch));
+	    return;
+	}
+	op_flush();
+	glk_put_char_uni(u);
     }
     op_space = 0;
     op_linefeed = 0;

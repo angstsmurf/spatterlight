@@ -276,7 +276,14 @@ static void screen_print_prose(const screen_row *rows, int from, int nrows,
 	    if (row->cells[i] < 256)
 		out_char((uchar)row->cells[i]);
 	    else if (!draw_glyph_cell((uchar)(row->cells[i] - 256)))
-		glk_put_char_uni((uchar)glyph_ascii((uchar)(row->cells[i] - 256)));
+	    {
+		/* Not drawn (no glyph pictures, as in Gargoyle): its line or
+		 * block character, else the nearest ASCII. */
+		uchar g = (uchar)(row->cells[i] - 256);
+		glui32 u = voiceover() ? 0 : glyph_uni(g);
+
+		glk_put_char_uni(u ? u : (uchar)glyph_ascii(g));
+	    }
 	prev = row;
 	prev_n = n;
     }

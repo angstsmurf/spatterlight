@@ -238,11 +238,17 @@ int glkunix_startup_code(glkunix_startup_t *data)
 {
     int c;
 
-#ifdef SPATTERLIGHT
+#if defined(SPATTERLIGHT) || defined(GARGLK)
     /* Identify ourselves so save/work files land in "UnQuill Files" rather
      * than the "(null) Files" fallback a default "Unknown" program name
-     * produces (see glkimp fileref.m gFolderMap). */
+     * produces (see glkimp fileref.m gFolderMap). Gargoyle shows the name
+     * in its window title and its about box. */
     garglk_set_program_name("UnQuill");
+#endif
+#ifdef GARGLK
+    garglk_set_program_info("UnQuill by John Elliott\n"
+			    "Glk port by Tor Andersson\n"
+			    "Extended for Spatterlight\n");
 #endif
 
     c64_saves = getenv("UNQUILL_C64_SAVES") != NULL;
@@ -263,6 +269,18 @@ int glkunix_startup_code(glkunix_startup_t *data)
 	return usage(data->argv[0]);
 
     inname = data->argv[optind];
+
+#ifdef GARGLK
+    {
+	/* Gargoyle titles the window with the story name. */
+	const char *base = strrchr(inname, '/');
+	const char *bslash = strrchr(base ? base : inname, '\\');
+
+	if (bslash)
+	    base = bslash;
+	garglk_set_story_name(base ? base + 1 : inname);
+    }
+#endif
 
     if ((infile = fopen(inname,"rb")) == NULL)
     {

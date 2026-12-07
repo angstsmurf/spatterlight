@@ -1,7 +1,8 @@
 /* settings.c: the player's settings, as the Glk library has them. In
  * Spatterlight they are the app's preferences; built for any other Glk,
- * graphics, pauses and slow drawing are on and VoiceOver is off. The rest
- * of UnQuill asks here, so that it has no #ifdefs for them.
+ * graphics and pauses are on, and slow drawing, VoiceOver and testing mode
+ * are off. The rest of UnQuill asks here, so that it has no #ifdefs for
+ * them.
  *
  * Part of UnQuill: see unquill.h for the copyright and licence. */
 
@@ -34,6 +35,17 @@ int setting_slowdraw(void)
 {
 #ifdef SPATTERLIGHT
     return gli_slowdraw;
+#else
+    return 0;
+#endif
+}
+
+/* Whether the library is in testing mode: then the clock and the random
+ * numbers repeat from run to run. */
+int setting_determinism(void)
+{
+#ifdef SPATTERLIGHT
+    return gli_determinism != 0;
 #else
     return 0;
 #endif
