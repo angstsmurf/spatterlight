@@ -958,8 +958,6 @@ inline bool g_is_package = false;
 inline std::string g_story_dir;
 
 void init_resources(const char *storyfile);
-bool read_file_range(const std::string &path, size_t offset, size_t len,
-                     std::string &out);
 bool resource_bytes(const std::string &name, std::string &out);
 bool js_string_literal(const std::string &js, size_t &i, std::string &out);
 void js_scan_aslevents(const std::string &body, JsEvents &out);

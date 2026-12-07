@@ -115,22 +115,18 @@ int main(int argc, char **argv) {
     std::string transcript;
     // GetFileData reads the .quest package entry, or the file beside a bare
     // .aslx (as aslxglk's resource_bytes does).
-    std::string package;
-    {
-        std::ifstream f(argv[1], std::ios::binary);
-        package.assign(std::istreambuf_iterator<char>(f), {});
-    }
+    // Like the frontend, only the package's directory is held; an entry is
+    // read from the file when asked for.
+    const std::string package = argv[1];
     std::vector<ZipEntryInfo> entries;
-    bool is_package = zip_list_entries((const uint8_t *)package.data(),
-                                       package.size(), entries);
+    bool is_package = zip_list_entries_file(package, entries);
     std::string story_dir = argv[1];
     story_dir = story_dir.find('/') == std::string::npos
         ? "." : story_dir.substr(0, story_dir.rfind('/'));
     in.resource_provider = [&](const std::string &name, std::string &out) {
         if (is_package) {
             const ZipEntryInfo *e = zip_find_entry(entries, name);
-            return e && zip_extract_entry((const uint8_t *)package.data(),
-                                          package.size(), *e, out);
+            return e && zip_extract_entry_file(package, *e, out);
         }
         std::ifstream f(story_dir + "/" + name, std::ios::binary);
         if (!f) return false;

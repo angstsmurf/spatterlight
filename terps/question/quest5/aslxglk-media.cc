@@ -37,26 +37,9 @@ void init_resources(const char *storyfile)
     std::string path = storyfile;
     size_t slash = path.find_last_of("/\\");
     g_story_dir = slash == std::string::npos ? "." : path.substr(0, slash);
-    std::string buf;
-    if (!slurp_file(path, buf) || buf.size() < 4 ||
-        memcmp(buf.data(), "PK\x03\x04", 4) != 0)
-        return;
-    g_is_package = zip_list_entries((const uint8_t *) buf.data(), buf.size(),
-                                    g_package_entries);
-}
-
-/* Read one byte range of a file (a zip entry's payload). */
-bool read_file_range(const std::string &path, size_t offset, size_t len,
-                     std::string &out)
-{
-    FILE *f = fopen(path.c_str(), "rb");
-    if (!f)
-        return false;
-    out.resize(len);
-    bool ok = fseek(f, (long) offset, SEEK_SET) == 0 &&
-              fread(&out[0], 1, len, f) == len;
-    fclose(f);
-    return ok;
+    /* Only the package's directory is read here; each entry's bytes are
+     * read from the file when the game first asks for them. */
+    g_is_package = zip_list_entries_file(path, g_package_entries);
 }
 
 /* Bytes of a game resource by name: a package entry (exact match first,
@@ -71,15 +54,7 @@ bool resource_bytes(const std::string &name, std::string &out)
         const ZipEntryInfo *e = zip_find_entry(g_package_entries, name);
         if (!e)
             return false;
-        std::string comp;
-        if (!read_file_range(story_path(), e->offset,
-                             e->comp_size, comp))
-            return false;
-        if (e->method == 0) { out = std::move(comp); return true; }
-        if (e->method != 8)
-            return false;
-        return inflate_raw((const uint8_t *) comp.data(), comp.size(),
-                           e->raw_size, out);
+        return zip_extract_entry_file(story_path(), *e, out);
     }
     if (g_story_dir.empty())
         return false;

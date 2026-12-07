@@ -551,20 +551,33 @@ bool inflate_raw(const uint8_t *src, size_t srclen, size_t rawlen,
     return r == Z_STREAM_END || (r == Z_OK && zs.avail_out == 0);
 }
 
-bool zip_list_entries(const uint8_t *data, size_t len,
-                      std::vector<ZipEntryInfo> &out) {
+// The central-directory walk behind both zip_list_entries flavours. `read`
+// copies n bytes at offset `off` of a `len`-byte package into `dst` (the
+// caller has already checked off + n <= len), so the same checks run whether
+// the package is in memory or is read from its file a piece at a time: only
+// the tail holding the end record, the central directory and each entry's
+// 30-byte local header are ever read.
+template <typename Read>
+static bool zip_list_entries_via(size_t len, Read read,
+                                 std::vector<ZipEntryInfo> &out) {
     out.clear();
-    if (len < 22 || !(data[0] == 'P' && data[1] == 'K' && data[2] == 3 &&
-                      data[3] == 4))
+    uint8_t sig[4];
+    if (len < 22 || !read(0, 4, sig) ||
+        !(sig[0] == 'P' && sig[1] == 'K' && sig[2] == 3 && sig[3] == 4))
         return false;
 
-    // Find End Of Central Directory record (signature PK\05\06), scanning back.
-    const uint8_t *eocd = nullptr;
+    // Find End Of Central Directory record (signature PK\05\06), scanning back
+    // over the last 64 KB + 22 bytes (the record plus its longest comment).
     size_t maxback = len < 65557 ? len : 65557;
+    size_t tail_len = maxback + 22 < len ? maxback + 22 : len;
+    size_t tail_off = len - tail_len;
+    std::vector<uint8_t> tail(tail_len);
+    if (!read(tail_off, tail_len, tail.data())) return false;
+    const uint8_t *eocd = nullptr;
     for (size_t i = len - 22; i + 22 <= len && i + maxback + 22 >= len; --i) {
-        if (data[i] == 'P' && data[i + 1] == 'K' && data[i + 2] == 5 &&
-            data[i + 3] == 6) {
-            eocd = data + i;
+        const uint8_t *q = tail.data() + (i - tail_off);
+        if (q[0] == 'P' && q[1] == 'K' && q[2] == 5 && q[3] == 6) {
+            eocd = q;
             break;
         }
         if (i == 0) break;
@@ -575,11 +588,14 @@ bool zip_list_entries(const uint8_t *data, size_t len,
     uint32_t cd_off = rd32(eocd + 16);
     if (cd_off > len) return false;
 
-    // Offsets stay index-based so file-supplied uint32s are range-checked
-    // before any pointer is formed from them.
+    // Everything from the directory to the end of the package. Offsets stay
+    // index-based so file-supplied uint32s are range-checked before any
+    // pointer is formed from them.
+    std::vector<uint8_t> cd(len - cd_off);
+    if (!cd.empty() && !read(cd_off, cd.size(), cd.data())) return false;
     size_t pos = cd_off;
     for (uint16_t e = 0; e < count && pos + 46 <= len; ++e) {
-        const uint8_t *p = data + pos;
+        const uint8_t *p = cd.data() + (pos - cd_off);
         if (!(p[0] == 'P' && p[1] == 'K' && p[2] == 1 && p[3] == 2)) break;
         ZipEntryInfo info;
         info.method = rd16(p + 10);
@@ -600,17 +616,132 @@ bool zip_list_entries(const uint8_t *data, size_t len,
         // length, so the payload offset must come from it, not the central
         // directory.
         if ((size_t)local_off + 30 > len) continue;
-        const uint8_t *lh = data + local_off;
+        uint8_t lh[30];
+        if (!read(local_off, 30, lh)) continue;
         if (!(lh[0] == 'P' && lh[1] == 'K' && lh[2] == 3 && lh[3] == 4))
             continue;
         uint16_t l_name = rd16(lh + 26);
         uint16_t l_extra = rd16(lh + 28);
-        info.offset = (size_t)(lh - data) + 30 + l_name + l_extra;
+        info.offset = (size_t)local_off + 30 + l_name + l_extra;
         if (info.offset + info.comp_size > len) continue;
 
         out.push_back(std::move(info));
     }
     return true;
+}
+
+bool zip_list_entries(const uint8_t *data, size_t len,
+                      std::vector<ZipEntryInfo> &out) {
+    return zip_list_entries_via(
+        len,
+        [data](size_t off, size_t n, uint8_t *dst) {
+            std::memcpy(dst, data + off, n);
+            return true;
+        },
+        out);
+}
+
+// Byte length of an open file, or -1.
+static long long file_length(FILE *fp) {
+    if (fseeko(fp, 0, SEEK_END) != 0) return -1;
+    off_t sz = ftello(fp);
+    return sz < 0 ? -1 : (long long)sz;
+}
+
+static bool read_at(FILE *fp, size_t off, size_t n, void *dst) {
+    return fseeko(fp, (off_t)off, SEEK_SET) == 0 &&
+           (n == 0 || std::fread(dst, 1, n, fp) == n);
+}
+
+bool zip_list_entries_file(const std::string &path,
+                           std::vector<ZipEntryInfo> &out) {
+    out.clear();
+    FILE *fp = std::fopen(path.c_str(), "rb");
+    if (!fp) return false;
+    long long len = file_length(fp);
+    bool ok = len >= 0 &&
+              zip_list_entries_via(
+                  (size_t)len,
+                  [fp](size_t off, size_t n, uint8_t *dst) {
+                      return read_at(fp, off, n, dst);
+                  },
+                  out);
+    std::fclose(fp);
+    return ok;
+}
+
+// Hand entry `e` of the package at `path` to `sink(bytes, n)` a slice at a
+// time, inflating as it goes, so neither the compressed nor the inflated
+// entry is ever held whole. Output stops at the entry's declared raw size.
+// Fails if the method is unknown, the file is short, the deflate stream is
+// corrupt, or `sink` returns false.
+template <typename Sink>
+static bool zip_stream_entry_file(const std::string &path,
+                                  const ZipEntryInfo &e, Sink sink) {
+    if (e.method != 0 && e.method != 8) return false;
+    FILE *fp = std::fopen(path.c_str(), "rb");
+    if (!fp) return false;
+    const size_t kSlice = 64 * 1024;
+    std::vector<uint8_t> in(kSlice), outbuf(kSlice);
+    bool ok = fseeko(fp, (off_t)e.offset, SEEK_SET) == 0;
+    size_t left = e.comp_size;
+    if (ok && e.method == 0) {  // stored: comp_size is the bounds-checked one
+        while (ok && left) {
+            size_t n = std::min(left, kSlice);
+            ok = std::fread(in.data(), 1, n, fp) == n &&
+                 sink((const char *)in.data(), n);
+            left -= n;
+        }
+        std::fclose(fp);
+        return ok;
+    }
+    z_stream zs;
+    std::memset(&zs, 0, sizeof(zs));
+    if (!ok || inflateInit2(&zs, -MAX_WBITS) != Z_OK) {
+        std::fclose(fp);
+        return false;
+    }
+    size_t room = e.raw_size;  // output still allowed
+    int r = Z_OK;
+    while (ok && r != Z_STREAM_END && room) {
+        if (zs.avail_in == 0) {
+            if (!left) { ok = false; break; }  // input ran out mid-stream
+            size_t n = std::min(left, kSlice);
+            if (std::fread(in.data(), 1, n, fp) != n) { ok = false; break; }
+            left -= n;
+            zs.next_in = in.data();
+            zs.avail_in = (uInt)n;
+        }
+        size_t want = std::min(room, kSlice);
+        zs.next_out = outbuf.data();
+        zs.avail_out = (uInt)want;
+        r = inflate(&zs, Z_NO_FLUSH);
+        if (r != Z_OK && r != Z_STREAM_END) { ok = false; break; }
+        size_t got = want - zs.avail_out;
+        room -= got;
+        if (got && !sink((const char *)outbuf.data(), got)) ok = false;
+    }
+    inflateEnd(&zs);
+    std::fclose(fp);
+    return ok;
+}
+
+bool zip_extract_entry_file(const std::string &path, const ZipEntryInfo &e,
+                            std::string &out) {
+    out.clear();
+    if (e.method != 0 && e.method != 8) return false;
+    FILE *fp = std::fopen(path.c_str(), "rb");
+    if (!fp) return false;
+    std::string comp(e.comp_size, '\0');
+    bool ok = read_at(fp, e.offset, comp.size(), &comp[0]);
+    std::fclose(fp);
+    if (!ok) return false;
+    if (e.method == 0) {  // stored
+        out = std::move(comp);
+        return true;
+    }
+    return inflate_raw((const uint8_t *)comp.data(), comp.size(), e.raw_size,
+                       out);
 }
 
 bool zip_extract_entry(const uint8_t *data, size_t len, const ZipEntryInfo &e,
@@ -654,6 +785,33 @@ bool extract_game_aslx(const uint8_t *data, size_t len, std::string &out) {
     for (const ZipEntryInfo &e : entries)
         if (e.name == "game.aslx") return zip_extract_entry(data, len, e, out);
     return false;
+}
+
+// The package's game.aslx entry (exact name, like extract_game_aslx), or
+// nullptr. `entries` holds the listing the result points into.
+static const ZipEntryInfo *find_game_aslx_file(
+    const std::string &path, std::vector<ZipEntryInfo> &entries) {
+    if (!zip_list_entries_file(path, entries)) return nullptr;
+    for (const ZipEntryInfo &e : entries)
+        if (e.name == "game.aslx") return &e;
+    return nullptr;
+}
+
+bool extract_game_aslx_file(const std::string &path, std::string &out) {
+    out.clear();
+    std::vector<ZipEntryInfo> entries;
+    const ZipEntryInfo *e = find_game_aslx_file(path, entries);
+    return e && zip_stream_entry_file(path, *e, [&out](const char *b, size_t n) {
+               out.append(b, n);
+               return true;
+           });
+}
+
+bool package_has_game_aslx(const std::string &path) {
+    std::vector<ZipEntryInfo> entries;
+    const ZipEntryInfo *e = find_game_aslx_file(path, entries);
+    return e && zip_stream_entry_file(path, *e,
+                                      [](const char *, size_t) { return true; });
 }
 
 // ---------------------------------------------------------------------------
@@ -1501,30 +1659,59 @@ static void XMLCALL cb_char(void *ud, const XML_Char *s, int len) {
     static_cast<Loader *>(ud)->chardata(s, len);
 }
 
-// Parse one document into an existing Loader (shared World). A parse error is
-// recorded but leaves whatever was already loaded intact.
+// One document being parsed into an existing Loader (shared World), fed a
+// slice at a time. A parse error is recorded but leaves whatever was already
+// loaded intact. Slices keep expat from copying the whole document into its
+// own buffer (8 MB for a 7 MB game): each is tokenized in place and only a
+// token split across a boundary is kept. Text split by a boundary reaches
+// chardata() in two pieces, which it appends.
+class XmlFeed {
+public:
+    explicit XmlFeed(Loader &ld) : ld_(ld), p_(XML_ParserCreate("UTF-8")) {
+        if (!p_) {
+            ld_.world.errors.push_back("XML_ParserCreate failed");
+            return;
+        }
+        XML_SetUserData(p_, &ld_);
+        XML_SetElementHandler(p_, cb_start, cb_end);
+        XML_SetCharacterDataHandler(p_, cb_char);
+        // CDATA sections are delivered through the normal character handler,
+        // which is what we want (script bodies use CDATA).
+    }
+    ~XmlFeed() { if (p_) XML_ParserFree(p_); }
+    XmlFeed(const XmlFeed &) = delete;
+    XmlFeed &operator=(const XmlFeed &) = delete;
+
+    // False once the parser has failed (the error is recorded then).
+    bool feed(const char *data, size_t len, bool final) {
+        if (!p_ || failed_) return false;
+        const size_t kSlice = 64 * 1024;
+        size_t off = 0;
+        do {
+            size_t n = std::min(kSlice, len - off);
+            bool last = final && off + n == len;
+            if (XML_Parse(p_, data + off, (int)n, last) == XML_STATUS_ERROR) {
+                std::ostringstream o;
+                o << "XML parse error at line " << XML_GetCurrentLineNumber(p_)
+                  << ": " << XML_ErrorString(XML_GetErrorCode(p_));
+                ld_.world.errors.push_back(o.str());
+                failed_ = true;
+                return false;
+            }
+            off += n;
+        } while (off < len);
+        return true;
+    }
+
+private:
+    Loader &ld_;
+    XML_Parser p_;
+    bool failed_ = false;
+};
+
 static bool parse_buffer_into(Loader &ld, const char *data, size_t len) {
-    if (len > (size_t)INT_MAX) {  // XML_Parse takes an int
-        ld.world.errors.push_back("document too large");
-        return false;
-    }
-    XML_Parser p = XML_ParserCreate("UTF-8");
-    if (!p) { ld.world.errors.push_back("XML_ParserCreate failed"); return false; }
-    XML_SetUserData(p, &ld);
-    XML_SetElementHandler(p, cb_start, cb_end);
-    XML_SetCharacterDataHandler(p, cb_char);
-    // CDATA sections are delivered through the normal character handler, which
-    // is what we want (script bodies use CDATA).
-    bool ok = true;
-    if (XML_Parse(p, data, (int)len, 1) == XML_STATUS_ERROR) {
-        std::ostringstream o;
-        o << "XML parse error at line " << XML_GetCurrentLineNumber(p) << ": "
-          << XML_ErrorString(XML_GetErrorCode(p));
-        ld.world.errors.push_back(o.str());
-        ok = false;
-    }
-    XML_ParserFree(p);
-    return ok;
+    XmlFeed feed(ld);
+    return feed.feed(data, len, true);
 }
 
 bool slurp_file(const std::string &path, std::string &out) {
@@ -1651,29 +1838,59 @@ bool overlay_aslx_buffer(const char *data, size_t len, World &world,
 
 bool load_file(const std::string &path, World &world,
                const std::string &core_dir) try {
-    std::string buf;
-    if (!slurp_file(path, buf)) {
+    // A .quest package is read entry by entry rather than whole: its pictures
+    // and sounds (over 100 MB in some games) are never needed here, and the
+    // frontend reads each one from the file when it is first shown.
+    char head[4] = {0};
+    size_t head_len = 0;
+    if (FILE *fp = std::fopen(path.c_str(), "rb")) {
+        head_len = std::fread(head, 1, sizeof head, fp);
+        std::fclose(fp);
+    } else {
         world.errors.push_back("cannot open " + path);
         return false;
     }
-    if (buf.empty()) { world.errors.push_back("empty file"); return false; }
+    if (head_len == 0) { world.errors.push_back("empty file"); return false; }
 
     // The game's own directory is searched first for <include> refs.
     std::string game_dir;
     size_t slash = path.find_last_of("/\\");
     if (slash != std::string::npos) game_dir = path.substr(0, slash);
 
-    const uint8_t *u = reinterpret_cast<const uint8_t *>(buf.data());
-    if (buf.size() >= 4 && u[0] == 'P' && u[1] == 'K' && u[2] == 3 && u[3] == 4) {
-        std::string aslx;
-        if (!extract_game_aslx(u, buf.size(), aslx)) {
+    if (head_len == 4 && std::memcmp(head, "PK\x03\x04", 4) == 0) {
+        // game.aslx is inflated straight into the parser, never held whole.
+        // Packaged games may bundle their own libraries inside the zip; those
+        // are not extracted, so only the Core dir resolves.
+        std::vector<ZipEntryInfo> entries;
+        const ZipEntryInfo *e = find_game_aslx_file(path, entries);
+        if (!e) {
             world.errors.push_back("no game.aslx in package " + path);
             return false;
         }
-        // Packaged games may bundle their own libraries inside the zip; those
-        // are not extracted, so only the Core dir resolves.
-        return load_aslx_buffer(aslx.data(), aslx.size(), world, core_dir, "");
+        Loader ld(world);
+        ld.core_dir = resolve_core_dir(core_dir);
+        bool parsed = true;
+        bool read = false;
+        {
+            XmlFeed feed(ld);
+            read = zip_stream_entry_file(path, *e,
+                                         [&](const char *b, size_t n) {
+                                             return parsed = feed.feed(b, n, false);
+                                         });
+            if (read) parsed = feed.feed("", 0, true);
+        }
+        if (!read && parsed) {  // the read, not the parse, failed
+            world.errors.push_back("no game.aslx in package " + path);
+            return false;
+        }
+        return finish_load(ld, world);
     }
+    std::string buf;
+    if (!slurp_file(path, buf)) {
+        world.errors.push_back("cannot open " + path);
+        return false;
+    }
+    if (buf.empty()) { world.errors.push_back("empty file"); return false; }
     return load_aslx_buffer(buf.data(), buf.size(), world, core_dir, game_dir);
 } catch (const std::bad_alloc &) {
     // Untrusted length fields can demand absurd allocations; fail the load

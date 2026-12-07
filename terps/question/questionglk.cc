@@ -1577,8 +1577,8 @@ QuestionGlkInterface::set_background (const std::string &col)
 std::string
 QuestionGlkInterface::get_file (const std::string &fname) const
 {
-  std::ifstream ifs (fname.c_str(), std::ios::in | std::ios::binary);
-  if (! ifs.is_open())
+  FILE *fp = fopen (fname.c_str(), "rb");
+  if (fp == NULL)
     {
       /* Report to the log, not the game window: a missing file is usually a
        * standard Quest library the game !includes (e.g. Typelib.qlb) that Question
@@ -1587,9 +1587,21 @@ QuestionGlkInterface::get_file (const std::string &fname) const
       std::cerr << "Couldn't open " << fname << "\n";
       return "";
     }
-  std::ostringstream ss;
-  ss << ifs.rdbuf();
-  return ss.str();
+  /* Read at the file's size in one go: through a stringstream the buffer
+   * doubles as it fills and is then copied out, which for a 17 MB .cas
+   * (mostly its packed pictures) left ~60 MB of freed but dirty pages. */
+  std::string s;
+  if (fseeko (fp, 0, SEEK_END) == 0)
+    {
+      off_t len = ftello (fp);
+      if (len > 0 && fseeko (fp, 0, SEEK_SET) == 0)
+	{
+	  s.resize ((size_t) len);
+	  s.resize (fread (&s[0], 1, s.size(), fp));
+	}
+    }
+  fclose (fp);
+  return s;
 }
 
 /* Show the message (if any) and wait for a single keypress.  Used for the

@@ -1996,6 +1996,9 @@ void Interp::start_transaction(const std::string &command) {
 void Interp::end_transaction() {
     undo_logging_ = false;
     if (current_txn_ && !current_txn_->actions.empty()) {
+        // The log is kept for the whole session, so give back the spare
+        // capacity push_back left behind (up to half of a turn's records).
+        current_txn_->actions.shrink_to_fit();
         undo_stack_.push_back(current_txn_);
         redo_stack_.clear();
     }

@@ -33,6 +33,7 @@
 #ifndef HEADLESS_COMMON_HH
 #define HEADLESS_COMMON_HH
 
+#include <cstdio>
 #include <cstdlib>
 #include <deque>
 #include <fstream>
@@ -97,12 +98,21 @@ dirname_of (const std::string &p)
 inline bool
 read_whole_file (const std::string &fn, std::string &out)
 {
-  std::ifstream f (fn.c_str (), std::ios::binary);
-  if (!f)
+  /* At the file's size, as QuestionGlkInterface::get_file reads it. */
+  FILE *fp = fopen (fn.c_str (), "rb");
+  if (fp == NULL)
     return false;
-  std::ostringstream ss;
-  ss << f.rdbuf ();
-  out = ss.str ();
+  out.clear ();
+  if (fseeko (fp, 0, SEEK_END) == 0)
+    {
+      off_t len = ftello (fp);
+      if (len > 0 && fseeko (fp, 0, SEEK_SET) == 0)
+	{
+	  out.resize ((size_t) len);
+	  out.resize (fread (&out[0], 1, out.size (), fp));
+	}
+    }
+  fclose (fp);
   return true;
 }
 

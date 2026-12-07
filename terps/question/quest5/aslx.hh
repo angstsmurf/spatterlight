@@ -513,6 +513,19 @@ bool zip_list_entries(const uint8_t *data, size_t len,
 bool zip_extract_entry(const uint8_t *data, size_t len, const ZipEntryInfo &e,
                        std::string &out);
 
+// The same two, reading the package from its file: only the end record, the
+// central directory and the local headers (or the one entry's payload) are
+// read, so a package's media never has to sit in memory. extract_game_aslx_file
+// is extract_game_aslx for a package on disk.
+bool zip_list_entries_file(const std::string &path,
+                           std::vector<ZipEntryInfo> &out);
+bool zip_extract_entry_file(const std::string &path, const ZipEntryInfo &e,
+                            std::string &out);
+bool extract_game_aslx_file(const std::string &path, std::string &out);
+// Whether the package at `path` holds a game.aslx that inflates cleanly; it is
+// inflated a slice at a time and thrown away, never held whole.
+bool package_has_game_aslx(const std::string &path);
+
 // Find an entry by name: exact match first, then the first case-insensitive
 // match -- QuestViva keeps package resources in an OrdinalIgnoreCase
 // dictionary and resolves URLs the same way. Returns nullptr if absent.

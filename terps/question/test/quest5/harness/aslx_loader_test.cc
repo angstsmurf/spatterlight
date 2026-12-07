@@ -26,6 +26,9 @@
 #include "../../../quest5/aslx.hh"
 
 #include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <unistd.h>
 #include <iostream>
 
 static int g_failures = 0;
@@ -339,6 +342,51 @@ static void test_zip_package() {
 
     // Not a zip at all.
     CHECK(!zip_list_entries((const uint8_t *)"nope", 4, entries));
+
+    // The file-backed reader lists the same entries at the same offsets and
+    // extracts the same bytes, without holding the package.
+    std::vector<ZipEntryInfo> mem, file;
+    CHECK(zip_list_entries(data, buf.size(), mem));
+    CHECK(zip_list_entries_file("../fixtures/package.quest", file));
+    CHECK_EQ(file.size(), mem.size());
+    for (size_t i = 0; i < mem.size() && i < file.size(); ++i) {
+        CHECK_EQ(file[i].name, mem[i].name);
+        CHECK_EQ(file[i].method, mem[i].method);
+        CHECK_EQ(file[i].offset, mem[i].offset);
+        CHECK_EQ(file[i].comp_size, mem[i].comp_size);
+        CHECK_EQ(file[i].raw_size, mem[i].raw_size);
+        std::string a, b;
+        CHECK(zip_extract_entry(data, buf.size(), mem[i], a));
+        CHECK(zip_extract_entry_file("../fixtures/package.quest", file[i], b));
+        CHECK(a == b);
+    }
+    std::string game_file;
+    CHECK(extract_game_aslx_file("../fixtures/package.quest", game_file));
+    CHECK(game_file == direct);
+    CHECK(!zip_list_entries_file("../fixtures/hello.aslx", file));
+    CHECK(!zip_list_entries_file("../fixtures/absent.quest", file));
+    CHECK(!extract_game_aslx_file("../fixtures/absent.quest", game_file));
+    CHECK(package_has_game_aslx("../fixtures/package.quest"));
+    CHECK(!package_has_game_aslx("../fixtures/hello.aslx"));
+    CHECK(!package_has_game_aslx("../fixtures/absent.quest"));
+
+    // A package whose game.aslx deflate stream is corrupt is not claimed and
+    // does not load, now that it is inflated straight into the parser.
+    for (const ZipEntryInfo &e : mem) {
+        if (e.name != "game.aslx" || e.method != 8 || e.comp_size < 8) continue;
+        std::string bad = buf;
+        for (size_t k = 0; k < 4; ++k) bad[e.offset + k] = (char)0xff;
+        const char *tmp = std::getenv("TMPDIR");
+        std::string path = std::string(tmp ? tmp : "/tmp") +
+                           "/aslx_bad_deflate." + std::to_string(getpid());
+        FILE *fp = std::fopen(path.c_str(), "wb");
+        CHECK(fp && std::fwrite(bad.data(), 1, bad.size(), fp) == bad.size());
+        if (fp) std::fclose(fp);
+        CHECK(!package_has_game_aslx(path));
+        World w;
+        CHECK(!load_file(path, w));
+        std::remove(path.c_str());
+    }
 }
 
 // Hand-assembled hostile zips: .quest packages are downloaded files, so every
@@ -380,12 +428,37 @@ static void test_zip_hostile() {
         return z;
     };
 
+    // The same package written to a file, for the file-backed reader, which
+    // must fail closed on exactly the same inputs.
+    std::string tmp_dir = std::getenv("TMPDIR") ? std::getenv("TMPDIR") : "/tmp";
+    std::string tmp = tmp_dir + "/aslx_zip_hostile." + std::to_string(getpid());
+    auto to_file = [&](const std::string &bytes) {
+        FILE *fp = std::fopen(tmp.c_str(), "wb");
+        CHECK(fp != nullptr);
+        if (!fp) return;
+        std::fwrite(bytes.data(), 1, bytes.size(), fp);
+        std::fclose(fp);
+    };
+
     // Stored entry with a lying raw_size: extraction must copy the
     // bounds-checked comp_size, not read 4 GB past the buffer.
     std::string z = build(0xFFFFFFF0u, 1, 0);
     std::vector<ZipEntryInfo> entries;
     CHECK(zip_list_entries((const uint8_t *)z.data(), z.size(), entries));
     CHECK_EQ(entries.size(), (size_t)1);
+    {
+        to_file(z);
+        std::vector<ZipEntryInfo> fe;
+        std::string fout;
+        CHECK(zip_list_entries_file(tmp, fe));
+        CHECK(fe.size() == 1 && zip_extract_entry_file(tmp, fe[0], fout) &&
+              fout == "hello");
+        if (fe.size() == 1) {
+            fe[0].method = 8;
+            fe[0].raw_size = 0xFFFFFFFFu;
+            CHECK(!zip_extract_entry_file(tmp, fe[0], fout));
+        }
+    }
     std::string out;
     if (entries.size() == 1) {
         CHECK(zip_extract_entry((const uint8_t *)z.data(), z.size(),
@@ -405,10 +478,16 @@ static void test_zip_hostile() {
     z = build(5, 0xFFFF, 0);
     CHECK(zip_list_entries((const uint8_t *)z.data(), z.size(), entries));
     CHECK_EQ(entries.size(), (size_t)0);
+    to_file(z);
+    CHECK(zip_list_entries_file(tmp, entries));
+    CHECK_EQ(entries.size(), (size_t)0);
 
     // EOCD pointing the central directory far outside the file.
     z = build(5, 1, 0xFFFFFF00u);
     CHECK(!zip_list_entries((const uint8_t *)z.data(), z.size(), entries));
+    to_file(z);
+    CHECK(!zip_list_entries_file(tmp, entries));
+    std::remove(tmp.c_str());
 
     // <include ref> escaping the library search dirs is refused.
     World w;

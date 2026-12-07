@@ -1078,8 +1078,8 @@ using namespace aslxglk;
 /* ------------------------------------------------------------- entrypoints */
 
 /* Sniff: a PK zip containing game.aslx, or XML whose root element is <asl>.
- * Cheap enough to run on every Question start (only the zip case reads the whole
- * file, and only after the 4-byte magic matched). */
+ * Cheap enough to run on every Question start (the zip case reads the package's
+ * directory and its game.aslx, and only after the 4-byte magic matched). */
 extern "C" int aslx_is_quest5_file(const char *path)
 {
     FILE *f = fopen(path, "rb");
@@ -1088,21 +1088,10 @@ extern "C" int aslx_is_quest5_file(const char *path)
     unsigned char head[2048];
     size_t n = fread(head, 1, sizeof head, f);
     if (n >= 4 && memcmp(head, "PK\x03\x04", 4) == 0) {
-        /* .quest package: claim it only if game.aslx is really inside.  A
-         * failed ftell (-1) would otherwise become a (size_t)-1 vector. */
-        fseek(f, 0, SEEK_END);
-        long len = ftell(f);
-        fseek(f, 0, SEEK_SET);
-        if (len <= 0) {
-            fclose(f);
-            return 0;
-        }
-        std::vector<uint8_t> buf((size_t) len);
-        size_t got = fread(buf.data(), 1, (size_t) len, f);
+        /* .quest package: claim it only if game.aslx is really inside and
+         * inflates.  Only the zip directory and that entry are read. */
         fclose(f);
-        std::string out;
-        return got == (size_t) len &&
-               aslx::extract_game_aslx(buf.data(), got, out);
+        return aslx::package_has_game_aslx(path);
     }
     fclose(f);
     /* Raw .aslx: skip BOM/whitespace, require markup, then find the <asl
