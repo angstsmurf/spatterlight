@@ -26,6 +26,9 @@
 
 #include "os_glk_internal.h"
 
+#include <unordered_map>
+#include <vector>
+
 /* The map pane's state; its fields are described in os_glk_internal.h. */
 gsc_map_pane_t gsc_map_pane;
 
@@ -57,12 +60,58 @@ static int gsc_map_zoom_apply (int dir);
    when the pane is opened or cleared. */
 static map_surface_t *gsc_map_screen = nullptr;
 
+/*
+ * What gsc_map_screen was drawn from, so that a redraw that would draw the
+ * same pixels again can skip drawing them at all.
+ *
+ * map_render is a function of the map, the camera, the player's room, the
+ * palette, the surface size and what the view's callbacks answer -- nothing
+ * else -- so the redraw records every callback it made, with the answer, and
+ * the next redraw asks the same questions again first (gsc_map_drawn_holds).
+ * Same answers, same inputs otherwise: the same picture, already on screen.
+ * The replay asks nothing the render did not (the questions only read game
+ * state; ADRIFT 5's route memo is dropped before each redraw anyway), though
+ * on a redraw that does change it asks some of them twice.  The map is
+ * redrawn at every prompt and most prompts change nothing, so most redraws
+ * end there, before rasterising the map and comparing it row by row with the
+ * screen.
+ */
+typedef struct gsc_map_call_s
+{
+  enum { SEEN, NAME, EXIT_DEST, EVER_BLOCKED } kind;
+  std::string key;
+  int dir;
+  int answer;                   /* SEEN, EVER_BLOCKED */
+  std::string text;             /* NAME, EXIT_DEST, unless... */
+  int null;                     /* ...the answer was NULL */
+} gsc_map_call_t;
+
+static struct
+{
+  int valid;
+  const map_t *map;
+  map_camera_t cam;
+  map_chrome_t chrome;
+  int buttons;
+  std::string player;
+  int has_player;
+  unsigned int bg, fg;
+  std::vector<gsc_map_call_t> calls;
+  size_t n_calls;
+  int unreplayable;             /* a question that can't be asked again */
+  map_view_t real;              /* the view being recorded, while rendering */
+} gsc_map_drawn;
+
+/* The colours last handed to map_set_palette. */
+static unsigned int gsc_map_bg = 0xFFFFFF, gsc_map_fg = 0x000000;
+
 void
 gsc_map_screen_drop (void)
 {
   map_surface_free (gsc_map_screen);
   gsc_map_screen = nullptr;
   gsc_map_pane.full_flush = TRUE;
+  gsc_map_drawn.valid = FALSE;
 }
 
 /* A walk in progress, from clicking the map; see os_glk_internal.h. */
@@ -234,54 +283,109 @@ gsc_a5_map_seen (void *ctx, const char *lockey)
 }
 
 /*
- * Room labels.  a5text_location_short_plain allocates, but a5map wants a
- * borrowed string, so cache the names for the lifetime of one redraw.
+ * Room labels, cached by room key.
+ *
+ * a5map wants a borrowed string, so a name has to outlive the call that made
+ * it.  Rendering a name is also most of what a redraw costs in a big ADRIFT 5
+ * map: the text passes (functions, OO expressions, <#expressions#>, ALRs) scan
+ * every room's name for every variable and override in the game.  So:
+ *
+ *   - Within one redraw a name is rendered once (gsc_a5_map_gen marks the
+ *     redraw that made it), however many times the map asks for it.
+ *
+ *   - Across redraws a name is kept only if it is STATIC: its raw template --
+ *     a5text_location_short, which picks the alternate (darkness and the like)
+ *     and is re-evaluated every time -- is unchanged, and contains nothing the
+ *     text passes would act on.  Without '%' there are no functions or
+ *     variables, without '<' no expressions or tags, without '[' no
+ *     perspective groups, without '.' no OO chains; and with no ALR's OldText
+ *     in it no override fires.  The rest of the pipeline (capitalisation,
+ *     plain rendering) depends on the text alone, so the same template gives
+ *     the same name.  Anything else is rendered afresh at every redraw.
+ *
+ * Keyed by content rather than pointer, because a redraw's replay check
+ * (gsc_map_drawn) asks for names with copies of the keys.
  */
-#define GSC_A5_MAP_NAMES 512
-static char *gsc_a5_map_name_cache[GSC_A5_MAP_NAMES];
-static const char *gsc_a5_map_name_key[GSC_A5_MAP_NAMES];
-static int gsc_a5_map_n_names = 0;
+typedef struct gsc_a5_map_name_s
+{
+  std::string raw;              /* the template the name was rendered from */
+  std::string name;
+  int is_static;
+  unsigned gen;                 /* redraw that rendered it */
+} gsc_a5_map_name_t;
+
+static std::unordered_map<std::string, gsc_a5_map_name_t> gsc_a5_map_names;
+static unsigned gsc_a5_map_gen = 0;
 
 void
 gsc_a5_map_names_clear (void)
 {
+  gsc_a5_map_names.clear ();
+}
+
+static int
+gsc_a5_map_name_is_static (const a5_state_t *st, const char *raw)
+{
   int i;
 
-  for (i = 0; i < gsc_a5_map_n_names; i++)
-    free (gsc_a5_map_name_cache[i]);
-  gsc_a5_map_n_names = 0;
+  if (strpbrk (raw, "%<[.#") != nullptr)
+    return FALSE;
+  for (i = 0; i < st->adv->n_alrs; i++)
+    {
+      const char *old = st->adv->alrs[i].old_text;
+
+      if (old != nullptr && old[0] != '\0' && strstr (raw, old) != nullptr)
+        return FALSE;
+    }
+  return TRUE;
 }
 
 static const char *
 gsc_a5_map_name (void *ctx, const char *lockey)
 {
   a5_state_t *st = (a5_state_t *) ctx;
-  char *name;
-  int i;
+  char *raw, *proc, *name;
 
-  for (i = 0; i < gsc_a5_map_n_names; i++)
-    if (gsc_a5_map_name_key[i] == lockey)
-      return gsc_a5_map_name_cache[i];
-
-  name = a5text_location_short_plain (st, lockey);
-  if (name == nullptr)
+  if (lockey == nullptr)
     return nullptr;
+  auto found = gsc_a5_map_names.find (lockey);
+  if (found != gsc_a5_map_names.end () && found->second.gen == gsc_a5_map_gen)
+    return found->second.name.c_str ();
+
+  /* a5text_location_short_plain, in two steps so that the template can be
+     compared with the one the cached name came from. */
+  raw = a5text_location_short (st, lockey);
+  if (raw == nullptr)
+    return nullptr;
+  if (found != gsc_a5_map_names.end () && found->second.is_static
+      && found->second.raw == raw)
+    {
+      free (raw);
+      found->second.gen = gsc_a5_map_gen;
+      return found->second.name.c_str ();
+    }
+
+  proc = a5text_process (st, raw);
+  name = a5text_render_plain (proc);
+  free (proc);
+  if (name == nullptr)
+    {
+      free (raw);
+      return nullptr;
+    }
   /* Map labels are drawn outside the story window, where the turn loop's own
      strip pass never reaches: a room whose name lost a tag would otherwise
      carry the stripped-tag sentinel into the box. */
   a5text_strip_pres_marks (name);
-  if (gsc_a5_map_n_names >= GSC_A5_MAP_NAMES)
-    {
-      /* Cache full (a huge page): draw this one and drop it. */
-      static char scratch[128];
-      snprintf (scratch, sizeof scratch, "%s", name);
-      free (name);
-      return scratch;
-    }
-  gsc_a5_map_name_key[gsc_a5_map_n_names] = lockey;
-  gsc_a5_map_name_cache[gsc_a5_map_n_names] = name;
-  gsc_a5_map_n_names++;
-  return name;
+
+  gsc_a5_map_name_t &entry = gsc_a5_map_names[lockey];
+  entry.is_static = gsc_a5_map_name_is_static (st, raw);
+  entry.raw = raw;
+  entry.name = name;
+  entry.gen = gsc_a5_map_gen;
+  free (raw);
+  free (name);
+  return entry.name.c_str ();
 }
 
 static const char *
@@ -315,6 +419,192 @@ gsc_a5_map_view (a5_state_t *st, map_view_t *view)
   view->exit_dest = gsc_a5_map_exit_dest;
   view->ever_blocked = gsc_a5_map_ever_blocked;
   view->ctx = st;
+}
+
+/*
+ * gsc_map_same_layout()
+ *
+ * Whether two maps would draw the same: every page, room box and connector
+ * in the same place.  ADRIFT 4 lays its map out afresh at every redraw, and
+ * nearly always gets the same answer.
+ */
+static int
+gsc_map_same_str (const char *a, const char *b)
+{
+  return a == b || (a != nullptr && b != nullptr && strcmp (a, b) == 0);
+}
+
+static int
+gsc_map_same_link (const map_link_t *a, const map_link_t *b)
+{
+  int i;
+
+  if (a->dir != b->dir || a->dst_anchor != b->dst_anchor
+      || a->dotted != b->dotted || a->duplex != b->duplex
+      || a->has_compass_twin != b->has_compass_twin
+      || a->compass_twin != b->compass_twin || a->badge != b->badge
+      || a->n_mids != b->n_mids || !gsc_map_same_str (a->dest, b->dest))
+    return FALSE;
+  for (i = 0; i < a->n_mids; i++)
+    if (a->mids[i].x != b->mids[i].x || a->mids[i].y != b->mids[i].y)
+      return FALSE;
+  return TRUE;
+}
+
+static int
+gsc_map_same_node (const map_node_t *a, const map_node_t *b)
+{
+  int i;
+
+  if (a->x != b->x || a->y != b->y || a->z != b->z || a->w != b->w
+      || a->h != b->h || a->page != b->page || a->hidden != b->hidden
+      || a->n_links != b->n_links
+      || memcmp (a->has_badge, b->has_badge, sizeof a->has_badge) != 0
+      || !gsc_map_same_str (a->key, b->key))
+    return FALSE;
+  for (i = 0; i < a->n_links; i++)
+    if (!gsc_map_same_link (&a->links[i], &b->links[i]))
+      return FALSE;
+  return TRUE;
+}
+
+static int
+gsc_map_same_layout (const map_t *a, const map_t *b)
+{
+  int p, i;
+
+  if (a->n_pages != b->n_pages || a->line_links != b->line_links)
+    return FALSE;
+  for (p = 0; p < a->n_pages; p++)
+    {
+      const map_page_t *pa = &a->pages[p], *pb = &b->pages[p];
+
+      if (pa->key != pb->key || pa->n_nodes != pb->n_nodes)
+        return FALSE;
+      for (i = 0; i < pa->n_nodes; i++)
+        if (!gsc_map_same_node (&pa->nodes[i], &pb->nodes[i]))
+          return FALSE;
+    }
+  return TRUE;
+}
+
+/*
+ * The recording view: each callback asks the real one, and notes the
+ * question and the answer in gsc_map_drawn.
+ */
+static gsc_map_call_t &
+gsc_map_note (int kind, const char *key, int dir)
+{
+  if (gsc_map_drawn.n_calls == gsc_map_drawn.calls.size ())
+    gsc_map_drawn.calls.emplace_back ();
+  gsc_map_call_t &c = gsc_map_drawn.calls[gsc_map_drawn.n_calls++];
+  c.kind = (decltype (c.kind)) kind;
+  c.key.assign (key != nullptr ? key : "");
+  c.dir = dir;
+  c.answer = 0;
+  c.null = 0;
+  if (key == nullptr)
+    gsc_map_drawn.unreplayable = TRUE;
+  return c;
+}
+
+static int
+gsc_map_rec_seen (void * /* ctx */, const char *lockey)
+{
+  int seen = gsc_map_drawn.real.seen (gsc_map_drawn.real.ctx, lockey);
+
+  gsc_map_note (gsc_map_call_t::SEEN, lockey, 0).answer = seen;
+  return seen;
+}
+
+static int
+gsc_map_rec_ever_blocked (void * /* ctx */, const char *lockey, int dir)
+{
+  int blocked = gsc_map_drawn.real.ever_blocked (gsc_map_drawn.real.ctx,
+                                                 lockey, dir);
+
+  gsc_map_note (gsc_map_call_t::EVER_BLOCKED, lockey, dir).answer = blocked;
+  return blocked;
+}
+
+static const char *
+gsc_map_rec_text (int kind, const char *lockey, int dir, const char *text)
+{
+  gsc_map_call_t &c = gsc_map_note (kind, lockey, dir);
+
+  c.null = (text == nullptr);
+  c.text.assign (text != nullptr ? text : "");
+  return text;
+}
+
+static const char *
+gsc_map_rec_name (void * /* ctx */, const char *lockey)
+{
+  return gsc_map_rec_text (gsc_map_call_t::NAME, lockey, 0,
+                           gsc_map_drawn.real.name (gsc_map_drawn.real.ctx,
+                                                    lockey));
+}
+
+static const char *
+gsc_map_rec_exit_dest (void * /* ctx */, const char *lockey, int dir)
+{
+  return gsc_map_rec_text (gsc_map_call_t::EXIT_DEST, lockey, dir,
+                           gsc_map_drawn.real.exit_dest
+                             (gsc_map_drawn.real.ctx, lockey, dir));
+}
+
+/* Install the recording view over `view`, which it then reports to. */
+static void
+gsc_map_record (map_view_t *view)
+{
+  gsc_map_drawn.real = *view;
+  gsc_map_drawn.n_calls = 0;
+  gsc_map_drawn.unreplayable = FALSE;
+  if (view->seen != nullptr)
+    view->seen = gsc_map_rec_seen;
+  if (view->name != nullptr)
+    view->name = gsc_map_rec_name;
+  if (view->exit_dest != nullptr)
+    view->exit_dest = gsc_map_rec_exit_dest;
+  if (view->ever_blocked != nullptr)
+    view->ever_blocked = gsc_map_rec_ever_blocked;
+  view->ctx = nullptr;
+}
+
+/* Whether every question the last render asked still gets the same answer. */
+static int
+gsc_map_drawn_holds (const map_view_t *view)
+{
+  size_t i;
+
+  for (i = 0; i < gsc_map_drawn.n_calls; i++)
+    {
+      const gsc_map_call_t &c = gsc_map_drawn.calls[i];
+      const char *key = c.key.c_str ();
+      const char *text;
+
+      switch (c.kind)
+        {
+        case gsc_map_call_t::SEEN:
+          if (view->seen (view->ctx, key) != c.answer)
+            return FALSE;
+          break;
+        case gsc_map_call_t::EVER_BLOCKED:
+          if (view->ever_blocked (view->ctx, key, c.dir) != c.answer)
+            return FALSE;
+          break;
+        case gsc_map_call_t::NAME:
+        case gsc_map_call_t::EXIT_DEST:
+          text = c.kind == gsc_map_call_t::NAME
+                   ? view->name (view->ctx, key)
+                   : view->exit_dest (view->ctx, key, c.dir);
+          if ((text == nullptr) != (c.null != 0)
+              || (text != nullptr && c.text != text))
+            return FALSE;
+          break;
+        }
+    }
+  return TRUE;
 }
 
 /*
@@ -353,10 +643,16 @@ gsc_map_current (map_view_t *view, const char **player, char *keybuf,
 
   scmap_view ((scr_gameref_t) gsc_game, view);
   built = scmap_build ((scr_gameref_t) gsc_game, view);
-  if (built != nullptr)
+  if (built != nullptr && gsc_map_pane.map != nullptr
+      && gsc_map_same_layout (built, gsc_map_pane.map))
+    /* Nothing moved: keep the map that is on screen, so that the redraw can
+       tell that nothing did (gsc_map_drawn). */
+    map_free (built);
+  else if (built != nullptr)
     {
       map_free (gsc_map_pane.map);
       gsc_map_pane.map = built;
+      gsc_map_drawn.valid = FALSE;
     }
   else if (gsc_map_pane.map == nullptr)
     return FALSE;
@@ -501,7 +797,8 @@ gsc_map_rect (void * /* ctx */, unsigned int rgb, int x, int y, int w, int h)
  *
  * Only the rows that differ from what is already on screen (gsc_map_screen)
  * are flushed, so a turn that leaves the map alone -- most of them -- sends
- * nothing at all.
+ * nothing at all; and a redraw whose inputs are all unchanged (gsc_map_drawn)
+ * stops before rasterising.
  */
 void
 gsc_map_redraw (void)
@@ -512,6 +809,9 @@ gsc_map_redraw (void)
   char keybuf[16];
   glui32 w, h;
   int buttons;
+
+  /* Room names are rendered afresh (unless static) once per redraw. */
+  gsc_a5_map_gen++;
 
   /* A map that was asked for while there was nothing on it: try again now
      that the game has moved on.  (gsc_map_show comes straight back here, but
@@ -540,6 +840,8 @@ gsc_map_redraw (void)
     if (gsc_normal_measure (&fg, &bg))
       {
         map_set_palette (bg, fg);
+        gsc_map_bg = bg & 0xFFFFFF;
+        gsc_map_fg = fg & 0xFFFFFF;
         /* So the clear below, and any exposed edge, match the surface. */
         glk_window_set_background_color (gsc_map_pane.window, bg);
       }
@@ -571,23 +873,46 @@ gsc_map_redraw (void)
                 "%s", ploc);
     }
 
+  /* The pan/zoom buttons only earn their strip of the window where they can
+     be clicked.  Framing needs only the size of the surface. */
+  buttons = glk_gestalt (gestalt_MouseInput, wintype_Graphics) != 0;
+  gsc_map_pane.cam.chrome_h = buttons ? MAP_CHROME_H : 0;
+  {
+    map_surface_t size = { (int) w, (int) h, nullptr };
+
+    map_frame (gsc_map_pane.map, &view, ploc, &size, gsc_map_pane.zoom,
+               gsc_map_pane.follow, &gsc_map_pane.cam, &gsc_map_chrome);
+  }
+
+  /* The picture on screen already: nothing to do (gsc_map_drawn). */
+  if (gsc_map_drawn.valid && !gsc_map_pane.full_flush
+      && gsc_map_screen != nullptr
+      && gsc_map_screen->w == (int) w && gsc_map_screen->h == (int) h
+      && gsc_map_drawn.map == gsc_map_pane.map
+      && gsc_map_drawn.buttons == buttons
+      && memcmp (&gsc_map_drawn.cam, &gsc_map_pane.cam,
+                 sizeof gsc_map_drawn.cam) == 0
+      && memcmp (&gsc_map_drawn.chrome, &gsc_map_chrome,
+                 sizeof gsc_map_drawn.chrome) == 0
+      && gsc_map_drawn.bg == gsc_map_bg && gsc_map_drawn.fg == gsc_map_fg
+      && gsc_map_drawn.has_player == (ploc != nullptr)
+      && (ploc == nullptr || gsc_map_drawn.player == ploc)
+      && gsc_map_drawn_holds (&view))
+    {
+      if (glk_gestalt (gestalt_MouseInput, wintype_Graphics))
+        glk_request_mouse_event (gsc_map_pane.window);
+      return;
+    }
+
   surf = map_surface_new ((int) w, (int) h);
   if (surf == nullptr)
     return;
-
-  /* The pan/zoom buttons only earn their strip of the window where they can
-     be clicked. */
-  buttons = glk_gestalt (gestalt_MouseInput, wintype_Graphics) != 0;
-  gsc_map_pane.cam.chrome_h = buttons ? MAP_CHROME_H : 0;
-  map_frame (gsc_map_pane.map, &view, ploc, surf, gsc_map_pane.zoom,
-             gsc_map_pane.follow, &gsc_map_pane.cam, &gsc_map_chrome);
+  gsc_map_record (&view);
   map_render (gsc_map_pane.map, &view, ploc, &gsc_map_pane.cam, surf);
   if (buttons)
     map_chrome_draw (surf, &gsc_map_chrome);
   gsc_map_px_w = surf->w;
   gsc_map_px_h = surf->h;
-  if (gsc_is_a5)
-    gsc_a5_map_names_clear ();
 
   /* The window was resized under us, so the pixels we think are on screen are
      not the ones that are. */
@@ -603,6 +928,17 @@ gsc_map_redraw (void)
   map_surface_free (gsc_map_screen);
   gsc_map_screen = surf;
   gsc_map_pane.full_flush = FALSE;
+
+  /* ...drawn from these. */
+  gsc_map_drawn.valid = !gsc_map_drawn.unreplayable;
+  gsc_map_drawn.map = gsc_map_pane.map;
+  gsc_map_drawn.buttons = buttons;
+  gsc_map_drawn.cam = gsc_map_pane.cam;
+  gsc_map_drawn.chrome = gsc_map_chrome;
+  gsc_map_drawn.bg = gsc_map_bg;
+  gsc_map_drawn.fg = gsc_map_fg;
+  gsc_map_drawn.has_player = (ploc != nullptr);
+  gsc_map_drawn.player.assign (ploc != nullptr ? ploc : "");
 
   /* Arm the click that walks the player to a room.  Mouse requests are
      one-shot, so this is re-armed after every redraw. */
