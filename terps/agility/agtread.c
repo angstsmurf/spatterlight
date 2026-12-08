@@ -306,8 +306,11 @@ static void read_da2(fc_type fc)
       bp+=2;   /* Skip # of nouns in this room */
 	
       seti(points);seti(light);setb(end);setb(win);
-      if (aver!=AGT10) setb(killplayer); /* I'm guessing here */
-      else room[i].killplayer=room[i].end;
+      /* AGT 1.0 has no KILL_PLAYER: its rooms are GAME_END or GAME_WIN,
+	 and the 1988 RUN.EXE ends An Underground Adventure in a GAME_END
+	 room with the score alone, no word of death. */
+      if (aver!=AGT10) setb(killplayer);
+      else room[i].killplayer=0;
 
       if (aver>=AGTME10) 
 	{ seti(initdesc);seti(pict);}

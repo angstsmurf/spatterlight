@@ -37,6 +37,7 @@ from the sources; all are in `harness/games.sh`.
 | What Personal Computer | WON 300/300 | 144 moves of 240. |
 | Fast Lane | WON 200/200 | 188 from the 44 PlusScore actions plus the jacket, shoes and wallet still held.  Built with the two `COMMAND GO ON` headers kept, see below.  Three ANY rules swallow a command (attic, judge), so the script has a `look`, a `talk to judge` and five waits as filler. |
 | An Underground Adventure | NOWIN 11/11 | No winning room; the shack is the only ending. |
+| An Underground Adventure (AGT 1.0) | NOWIN 11/11 | The 1988 release as compiled with AGT 1.0. Its own `RUN.EXE` ends at 10 points and 42 locations where AGiliTy gives 11 and 43 (the last room seems not to be counted there); it prints no death line in the `GAME_END` room, which AGiliTy did until `agtread.c` stopped taking 1.0 end rooms for deadly ones. |
 | What - No Low Alcohol Mineral Water | NOWIN 4398/10000 | Unwinnable as written: `SITON CHAIR` needs the gray stone that `THROW SPELL AT STONES` (the only way in) destroys.  All PlusScore actions sum to 4882. |
 | Two Ways | WON 77/77 | Five rewarded deaths.  Bare `unlock case`/`unlock book` (as in the author's solution) ask for a tool, as the classic Unlock does (`EXECSUBS.PA4` wants WITH); the script names the key. |
 | Colossal Cave (350) | WON 350/350 | |

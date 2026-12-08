@@ -1,0 +1,77 @@
+# An Underground Adventure: no happy ending exists (the shack is a GAME_END room).
+# Kill the wolf with the bar, collect key, module and envelope, ride the elevator,
+# visit every scoring room, launch the shuttle, land the escape pod, enter the shack.
+
+
+get flashlight
+turn on flashlight
+get bar
+w
+kill wolf with bar
+get bar
+get gun
+w
+n
+n
+open drawer
+get key
+e
+get module
+w
+w
+w
+w
+w
+e
+s
+open envelope
+get envelope
+n
+e
+e
+e
+s
+s
+s
+s
+push square
+s
+s
+s
+s
+w
+u
+d
+e
+n
+n
+n
+e
+e
+u
+u
+e
+push diamond
+e
+e
+s
+s
+e
+w
+n
+n
+e
+e
+e
+w
+w
+w
+n
+n
+n
+turn key
+e
+push module
+w
+d
+n

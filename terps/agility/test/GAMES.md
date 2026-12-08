@@ -4,7 +4,9 @@ The walkthrough suite replays real AGT games -- every game in the IF Archive's
 `games/agt/` directory, plus the AGT entries scattered elsewhere on the Archive
 (the Dutch *Querido*, IFComp 2023's *LAKE Adventure* and *Creative Cooking*),
 and the 19 games that `games/source/agt/` holds only as AGT source, compiled
-here (see "Source-only games" below).  That is 142 releases in 1129 files.  The games are third-party and copyrighted,
+here (see "Source-only games" below), and the 1988 AGT 1.0 release of
+*An Underground Adventure* from the Internet Archive's copy of the AGT 1.0
+disk, the only game here compiled with 1.0.  That is 143 releases in 1135 files.  The games are third-party and copyrighted,
 so they are **not** committed: `games/` is gitignored, and the harness skips
 when it is absent.
 
