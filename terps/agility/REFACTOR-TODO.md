@@ -355,16 +355,63 @@ will.
   format change forces a visit. The Dutch detection inside `try_read_da1`
   (return -1 to restart, `agtread.c:1361-1370`, reset at `1541`) overloads a
   return value that otherwise carries an `aver`; give it its own flag.
+  *Dutch part done earlier:* `try_read_da1` returns `DA1_IS_DUTCH` /
+  `DA1_READ_OK` (`agtread.c:1200`), and `dutch_agt` is the flag.
 - [ ] **Globals**: roughly 190 variables declared through the `global` macro in
   `agility.h` (110), `interp.h` (70) and `exec.h` (7), defined by whichever
   file defines `global` empty. Not worth unpicking wholesale; do stop adding
   to it (`dutch_agt`, `title_anim`, `list_line`, `klaus_part` are all recent)
   and put new state in the module that owns it.
-- [ ] **PURE_* flags**: 22 behaviour switches, several of which now overlap
+- [x] **PURE_* flags**: 22 behaviour switches, several of which now overlap
   with version rules (`PURE_GRAMMAR` at `runverb.c:1062` together with
   `aver<=AGTCLASS`). Write down, in one table, which are user options and
   which are really "as the original did", since the second kind should be
   version predicates (section 2).
+  *Done*, as a table; no code changed. "1 = original" means the flag set
+  to 1 does what the AGT runtimes did. Options are `.cfg` keywords
+  (`auxfile.c:177-204`, `agil.c:282-283`).
+
+  | Flag | Default | Option | Set by version | Uses |
+  |---|---|---|---|---|
+  | `PURE_AFTER` | 1 | `pure_after` | 0 for 1.8x (`agtread.c:1593`, old AGX `agxfile.c:930`) | exec, runverb |
+  | `PURE_ROOMTITLE` | 1 | `roomtitle` | 0 for ME 1.0+ (`agtread.c:1607`) | exec |
+  | `PURE_DISAMBIG` | 1 | `smart_disambig` | 0 for 1.5+ (`auxfile.c:242`) | parser |
+  | `PURE_DOT` | — | none (`FORCE_PURE_DOT`) | from the dictionary; 0 for 1.8x (`agil.c:762`) | agil |
+  | `PURE_GRAMMAR` | 1 | `check_grammar` | no; `runverb.c:1059` adds `aver<=AGTCLASS` for the Push quirk | runverb |
+  | `PURE_ANSWER` | 0 | `pure_answer` | no | exec |
+  | `PURE_TIME` | 1 | `const_time` | no | exec |
+  | `PURE_AND` | 1 | `fix_multinoun` | no | exec |
+  | `PURE_METAVERB` | 1 | `fix_metaverb` | no | runverb |
+  | `PURE_SYN` | 0 | `pure_synonym` | no | parser |
+  | `PURE_NOUN` | 0 | none | no | parser |
+  | `PURE_ADJ` | 1 | `adj_noun` | no | parser |
+  | `PURE_DUMMY` | 0 | `pure_dummy` | no | agil, parser |
+  | `PURE_SUBNAME` | 0 | `pure_subroutine` | no | agil |
+  | `PURE_PROSUB` | 0 | `pronoun_subs` | no | exec |
+  | `PURE_HOSTILE` | 1 | `block_hostile` | no | runverb |
+  | `PURE_GETHOSTILE` | 1 | `get_hostile` | no | runverb |
+  | `PURE_ALL` | 1 | `expand_all` | no | parser |
+  | `PURE_OBJ_DESC` | 1 | `object_notes` | no | object |
+  | `PURE_ERROR` | 1 | `error` | no | exec, metacommand, token, runverb |
+  | `PURE_SIZE` | 1 | `ignore_size` | no | object |
+  | `PURE_SYSMSG` | 1 | `default_errors` | no | exec |
+  | `PURE_PROPER` | 1 | `proper_creature` | no | object |
+  | `PURE_INPUT` | 1 | `input_bold` | no | interface (display only) |
+  | `PURE_TONE` | 0 | `tone` | no | token, os_glk (sound only) |
+  | `PURE_WEAR` | `#define 1` | none | no | token, runverb |
+
+  Only the first four are really "as the original did" and set per version;
+  each is still also a user option, and most of the defaults are
+  `PURE_*=1` = original behaviour. Several defaults of 0 are not original:
+  `PURE_SYN`, `PURE_NOUN`, `PURE_DUMMY`, `PURE_SUBNAME`, `PURE_PROSUB` and
+  `PURE_ANSWER` are AGiliTy's own choices. `PURE_DISAMBIG` and
+  `PURE_ROOMTITLE` are not quite version rules either. `read_config` clears
+  `PURE_DISAMBIG` for 1.5+ at the start of every last-pass read, even with
+  no file, so the game's `.cfg` (`agil.c:934`) can keep 1.5+ disambiguation
+  pure, but the global one read before it (`agil.c:912`) cannot. Leave them as flags: turning them
+  into section 2 predicates would take the user option away. `PURE_BOLD` is
+  commented out in `auxfile.c:44`; `PURE_WEAR` is a constant whose 0 branch
+  is unfinished (`interp.h:65`), so both could go.
 - [x] Stray declarations in `.c` files: `extern parse_rec *save_lnoun`
   (`agil.c:1030`), `extern integer dobj, iobj, actor` (`disassemble.c:54`),
   `extern const char *extname[]` (`interface.c:705`), `extern rbool
