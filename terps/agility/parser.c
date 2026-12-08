@@ -60,7 +60,6 @@ int all_err_msg[]={73,83,113,103,   /* open, close, lock, unlock: 15 - 18 */
 		   123,125}; /* eat, drink: 23 - 24 */
 
 
-
 /*-------------------------------------------------------------------*/
 /* DEBUGGING OUTPUT FUNCTIONS & MISC UTILITIES                        */
 /*-------------------------------------------------------------------*/
@@ -159,7 +158,6 @@ static void restore_input(void)
 }
 
 
- 
 /*-------------------------------------------------------------------*/
 /* Misc. Parsing Routines (includes parsing of verbs and preps)      */
 /*-------------------------------------------------------------------*/
@@ -168,7 +166,6 @@ static void restore_input(void)
 #define w_but(w) (w==ext_code[wbut] || w==ext_code[wexcept])
 #define w_isterm(w) (w==ext_code[wp] || w==ext_code[wthen] || \
 		     w==ext_code[wsc] || w_and(w) || w==-1)
-
 
 
 static word check_comb(int combptr)
@@ -218,9 +215,6 @@ static int comb_verb(void)
    
   return input[ip];
 }
-
-
-
 
 
 /* This return true if the word in question is in the list
@@ -313,7 +307,6 @@ static int parse_prep(void)
 }
 
 
-
 static int noun_syn(word w,int obj)
 /* Is the word w  a synonym for the object obj? */
 /* obj is encoded as ususal. */
@@ -346,7 +339,6 @@ static int noun_syn(word w,int obj)
     }
   return 0; /* If the object doesn't exist, can't have synonyms */
 }
-
 
 
 /*-------------------------------------------------------------------*/
@@ -452,7 +444,6 @@ static parse_rec *copy_list(parse_rec *list)
   memcpy(cpy,list,(i+1)*sizeof(parse_rec));
   return cpy;
 }
-
 
 
 /* Among other things, this is used to add disambiguation information */
@@ -609,7 +600,6 @@ static parse_rec *convert_to_all(parse_rec *list, int *ofsref)
 }
 
 
-
 static parse_rec *add_disambig_info(parse_rec *ilist, int ofs, 
 				    parse_rec *truenoun)
      /* Basically, try to find interesection of tmp and truenoun,
@@ -713,7 +703,6 @@ static parse_rec *expand_all(parse_rec *lnoun)
   rfree(lnoun);
   return list;
 }
-
 
 
 /* disambig check checks for the various things that can eliminate a noun 
@@ -859,7 +848,6 @@ static parse_rec *disambig_a_noun(parse_rec *list, int ofs, int ambig_type)
 }
 
 
-
 /* Note that this routine must be _restartable_, when new input comes in. */
 /* Truenoun is 0 or else the "correct" noun for where disambig first
    got stuck. */
@@ -882,10 +870,6 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
   ofs=0;
   if (list[0].info==D_END) return -1; /* No nouns, so no ambiguity */
   if (list[0].info==D_ALL) ofs=1;  /* might have ALL EXCEPT construction */
-#ifdef OMEGA    
- return -1; /* No ambiguity over ALL, either */
-    /* (at least if it appears as the first element of the list) */
-#endif
 
   while(list[ofs].info!=D_END) { /* Go through each AND block */
     if (ofs==tn_ofs) {
@@ -950,8 +934,6 @@ static parse_rec *disambig(int ambig_set, parse_rec *list, parse_rec *truenoun)
   }
   return list;
 }
-
-
 
 
 /*-------------------------------------------------------------------*/
@@ -1185,7 +1167,6 @@ parse_rec *parse_disambig_answer(void)
   }
   return parse_noun(0,0);
 }
-
 
 
 /*-------------------------------------------------------------------*/
@@ -1552,8 +1533,6 @@ rbool parse(void)
 }
 
 
-
-
 void menu_cmd(void)
 {
   int i,j;
@@ -1665,14 +1644,6 @@ void menu_cmd(void)
   lnoun=NULL;  /* exec() is responsible for freeing lnoun */
 }
 
-
-
-
-
-
-
-
- 
 
 /* Grammer structures:
  sverb, dverb                     (n,s,e,w,...,q,l,....)

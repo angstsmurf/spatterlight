@@ -19,9 +19,6 @@
 
 #include "agility.h"
 
-#ifdef force16
-#undef int
-#endif
 
 #ifdef UNIX_IO
 #include <fcntl.h>
@@ -33,14 +30,7 @@ FILE *popen(char *s,char *how);
 int pclose(FILE *p);
 #endif
 
-#ifdef MSDOS16
-#include <io.h>
-#endif
 #endif /* UNIX_IO */
-
-#ifdef force16
-#define int short
-#endif
 
 
 /*----------------------------------------------------------------------*/
@@ -107,7 +97,6 @@ static rbool compat_ext(filetype ft, filetype ft_base)
 }
 
 
-
 /*----------------------------------------------------------------------*/
 /*  Misc. utilities                                                     */
 /*----------------------------------------------------------------------*/
@@ -149,7 +138,6 @@ char *assemble_filename(const char *path, const char *root,
 */
 
 
-
 /* This checks to see if c matches any of the characters in matchset */
 static rbool smatch(char c, const char *matchset)
 {
@@ -157,7 +145,6 @@ static rbool smatch(char c, const char *matchset)
     if (*matchset==c) return 1;
   return 0;
 }
-
 
 
 /*----------------------------------------------------------------------*/
@@ -470,14 +457,12 @@ static genfile try_open_file(const char *path, const char *root,
 
   name=assemble_filename(path,root,ext);
   f=fopen(name,how);
-#ifndef MSDOS
   if (f==NULL && !nofix) { /* Try uppercasing it. */
     char *s;
     for(s=name;*s!=0;s++)
       *s=toupper(*s);
     f=fopen(name,how);
   }
-#endif
   rfree(name);
   return f;
 }
@@ -593,7 +578,6 @@ rbool filevalid(genfile f, filetype ft)
 }
 
 
-
 void binseek(genfile f, long offset)
 {
   assert(f!=NULL);
@@ -615,13 +599,8 @@ long varread(genfile f, void *buff, long recsize, long recnum, char **errstr)
   *errstr=NULL;
   assert(f!=NULL);
 #ifdef UNIX_IO
-#ifdef MSDOS16
-  num=(unsigned int)read(fileno(f),buff,recsize*recnum);
-  if (num==(unsigned int)-1) 
-#else
-    num=read(fileno(f),buff,recsize*recnum);
-    if (num==-1) 
-#endif
+  num=read(fileno(f),buff,recsize*recnum);
+  if (num==-1) 
     {
       *errstr=rstrdup(strerror(errno));
       return 0;
@@ -741,7 +720,6 @@ genfile badfile(filetype ft)
 {
   return NULL;
 }
-
 
 
 /*----------------------------------------------------------------------*/

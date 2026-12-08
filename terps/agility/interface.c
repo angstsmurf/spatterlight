@@ -26,11 +26,6 @@
 #include "dutch.h"
 #include "klaus.h"
 
-#ifdef _DOS
-#ifdef UNIX_IO
-#undef UNIX_IO
-#endif
-#endif
 
 #ifndef REPLACE_GETFILE
 #ifdef UNIX_IO
@@ -94,7 +89,6 @@ void pictcmd(int cmd,int pict)
 }
 
 
-
 int musiccmd(int cmd,int song)
 /* For cmd=1 or 2, the name of the song is songlist[song]
   The other commands don't take an additional argument.
@@ -142,7 +136,6 @@ static rbool quotemode=0;
 #ifdef UNIX
 static rbool ispipe[3]={0,0,0}; /* script, log_in, log_out */
 #endif
-
 
 
 void debugout(const char *s)
@@ -194,7 +187,6 @@ int close_pfile(genfile f, int ft)
     readclose(f);
   return 0;
 }
-
 
 
 static char *get_log(void)
@@ -445,7 +437,6 @@ void writestr(const char *s)
 }
 
 
-
 void writeln(const char *s)
 {
   int i,pad;
@@ -623,7 +614,6 @@ int agt_menu(char *header,int size,int width,menuentry *menu)
 #endif /* REPLACE_MENU */
 
 
-
 void prompt_out(int n)
 /* n=1 standard prompt
    n=2 question prompt */
@@ -766,8 +756,6 @@ static void list_files(char *type, filetype ext)
 #endif /* UNIX_IO */
 
 
-
-
 /* This opens the file refered to by fname and returns it */
 static genfile uf_open(fc_type fc, filetype ext, rbool rw)
 {
@@ -906,10 +894,7 @@ void set_default_filenames(fc_type fc)
 }
 
 
-
 #endif  /* REPLACE_GETFILE */
-
-
 
 
 void script(uchar onp)

@@ -437,10 +437,13 @@ will.
   `extern const char *extname[]` (`interface.c:705`), `extern rbool
   use_bios` (`interface.c:1087`, DOS only). Move to headers or delete.
   *Done:* `dobj/iobj/actor` and `extname[]` are in `agility.h`, `save_lnoun` is in `exec.h`, and the MSDOS `/b` switch is gone.
-- [ ] Platform conditionals for systems nobody builds: `MSDOS`, `MSDOS16`,
+- [x] Platform conditionals for systems nobody builds: `MSDOS`, `MSDOS16`,
   `force16`, `LOWMEM`, `DOSFARDATA`, `OMEGA`, `NEXT`, `HPUX`, `SUN` in
   `config.h`, `filename.c` (30 `#if`s), `interface.c` (27) and `util.c` (18).
   Removing them is mechanical but touches most upstream files.
+  *Done* with `unifdef -U` for those plus `MSDOS32`, `__MSDOS__`, `_DOS`,
+  `AMIGA`, `_DCC` and `__DJGPP__`; `DOSFARDATA` and the orphaned comments
+  went by hand. `LINUX`, `_WIN32`, `PLAIN` and `UNIX` stay.
 
 
 ## 6. Files nothing builds

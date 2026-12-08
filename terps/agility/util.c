@@ -25,9 +25,6 @@
 #include <errno.h>
 #include "agility.h"
 
-#ifdef force16
-#undef int
-#endif
 
 #ifdef PROFILE_SUPPORT
 #include <sys/times.h>
@@ -35,10 +32,6 @@
 
 #ifdef MEM_INFO
 #include <malloc.h>
-#endif
-
-#ifdef force16
-#define int short
 #endif
 
 
@@ -80,7 +73,6 @@ long fixsign32(uchar n1,uchar n2,uchar n3,uchar n4)
   return n;
 }
 #endif
-
 
 
 /*----------------------------------------------------------------------*/
@@ -233,7 +225,6 @@ void r_free(void *p)
 }
 
 
-
 /*----------------------------------------------------------------------*/
 /* String utilities: These are utilities to manipulate strings.         */
 /*----------------------------------------------------------------------*/
@@ -266,8 +257,6 @@ rbool match_str(const char **pstr,const char *match)
   *pstr+=i;
   return 1;
 }
-
-
 
 
 /* Utility to concacate two strings with a space inserted */
@@ -400,7 +389,6 @@ genfile openbin(fc_type fc,filetype ext,char *err,rbool ferr)
 }
 
 
-
 /* This routine reads in a line from a 'text' file; it's designed to work
    regardless of the EOL conventions of the platform, at least up to a point. 
    It should work with files that have \n, \r, or \r\n termined lines.  */
@@ -523,7 +511,6 @@ static void buff_setrecsize(long recsize)
   if (!binread(bfile,buffer,record_size,real_buff_fcnt,&errstr))
     fatal(errstr);
 }
-
 
 
 long buffopen(fc_type fc,filetype ext,long minbuff,char *rectype,long recnum)
@@ -728,7 +715,6 @@ static void bw_flush(void)
 #endif
   bw_first=bw_last=0;
 }
-
 
 
 static void bw_setblock(long fofs, long recnum, long rsize)
@@ -1156,8 +1142,6 @@ static void write_filerec(const file_info *rec_desc, uchar *filedata)
 #undef p
 
 
-
-
 /* This reads in a structure array */
 /* base=the beginning of the array. If NULL, this is malloc'd and returned 
    eltsize = the size of each structure
@@ -1281,7 +1265,6 @@ long write_globalrec(file_info *global_info, long file_offset)
   write_filerec(global_info,file_data);
   return compute_recsize(global_info);
 }
-
 
 
 static file_info fi_temp[]={
@@ -1410,9 +1393,5 @@ char *stopwatch(void)
 /* 5+7+9+8+4*3+4*?? = 41+?? */
 
 #endif /* PROFILE_SUPPORT */
-
-
-
-
 
 

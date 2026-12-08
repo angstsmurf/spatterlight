@@ -89,7 +89,6 @@ const prop_struct attrlist[NUM_ATTR]={
 #undef n
 
 
-
 /* ------------------------------------------------------------- */
 /*  Tables of Opcodes                                            */
 /*   These gives the names and argument types of all of the AGT  */
@@ -108,17 +107,10 @@ const prop_struct attrlist[NUM_ATTR]={
 #define l (r|o|AGT_NONE|AGT_SELF|AGT_WORN)   /* "location" */
 
 
-
 /* opcode, argnum, arg1, arg2 */
-#ifdef LOWMEM
-#define a(s)  {"",0,0,0}  
-#define b(s,a1) {"",1,(a1),0}
-#define c(s,a1,a2) {"",2,(a1),(a2)}
-#else 
 #define a(s)  {#s,0,0,0}  
 #define b(s,a1) {#s,1,(a1),0}
 #define c(s,a1,a2) {#s,2,(a1),(a2)}
-#endif
 
 const opdef cond_def[]=
 {
@@ -154,8 +146,6 @@ typedef char agt_end_ops_end_at_MAX_ACT[ACT_DoneWithTurn==MAX_ACT ? 1 : -1];
 #undef i
 #undef o
 #undef l
-
-
 
 
 /* ------------------------------------------------------------- */
@@ -334,8 +324,6 @@ const char* exitname[13]=
         {"N","S","E","W","NE","NW","SE","SW","U","D","IN","OUT","SPC"};
 
 
-
-
 /* ------------------------------------------------------------- */
 /* Verblist is the  array of canonical forms of all the verbs    */
 /* ------------------------------------------------------------- */
@@ -400,7 +388,6 @@ char *old_agt_verb_str[]={
   "shoot","h","ins",NULL};	      
 
 
-
 /* ------------------------------------------------------------------- */
 /* Dictionary primitives: the basic functions for manipulating the     */
 /* dictionary data structures.                                         */
@@ -409,7 +396,7 @@ char *old_agt_verb_str[]={
 #define HASHMASK (HASHSIZE-1)
 
 #ifdef DOHASH
-static word DOSFARDATA hash[HASHSIZE];
+static word hash[HASHSIZE];
 #endif
 
 static int hashfunc(const char *s)
@@ -541,8 +528,6 @@ static void init0_dict(void)
 } 
 
 
-
-
 /* ------------------------------------------------------------------- */
 /* Higher level dictionary routines: Things that load initial vocab,   */
 /* and massage strings into the correct form for the dictionary        */
@@ -644,8 +629,6 @@ static void enter_verbs(int vp, const char *s)
 }
 
 
-
-
 /* The number of verbs a definition string like verbdef[] holds: each ends
    in '.', ';' or '!' (enter_verbs) */
 static int verb_entries(const char *s)
@@ -689,7 +672,6 @@ void build_verblist(void)
   }
 #endif
 }
-
 
 
 void set_verbflag(void)
@@ -774,8 +756,6 @@ void reinit_dict(void)
 }
 
 
-
-
 void free_dict(void)
 {
   rfree(dict);rfree(verblist);rfree(syntbl);
@@ -829,9 +809,6 @@ const char *gdict(word w)
   if (w==-1) return "___"; /* NONE */
   return dict[w];
 }
-
-
-
 
 
 /* ------------------------------------------------------------------- */
@@ -965,7 +942,6 @@ char *objname(int i)  /* returns malloc'd name string of object i */
 }
 
 
-
 /* ------------------------------------------------------------------- */
 /*  Routines to sort the command array and construct verbptr           */ 
 /* ------------------------------------------------------------------- */
@@ -980,7 +956,6 @@ char *objname(int i)  /* returns malloc'd name string of object i */
 /* See notes below before trying to decipher this routine;
    during the sort, many of the fields are being used for nonstandard
    purposes */
-
 
 
 #define s_verb(cmd) ( (cmd)->actor<0 ? (cmd)->data[0] : (cmd)->verbcmd)
@@ -1215,7 +1190,6 @@ void cmds_syns_canon(void)
 }
 
 
-
 /* ------------------------------------------------------------------- */
 /*  Functions for getting opcode information                           */
 /* ------------------------------------------------------------------- */
@@ -1235,7 +1209,6 @@ const opdef *get_opdef(integer op)
     return &act_def[op-START_ACT];
   return &cond_def[op];
 }
-
 
 
 /* ------------------------------------------------------------------- */
@@ -1283,7 +1256,6 @@ long new_str(char *buff,int max_leng,rbool pasc)
 }
 
 
-
 /* ------------------------------------------------------------------- */
 /* Functions for reading in descriptions                               */
 /* ------------------------------------------------------------------- */
@@ -1304,7 +1276,6 @@ void free_descr(descr_line *txt)
     rfree(txt[0]);  /* First free the string block containing the text...*/
   rfree(txt);    /* ... then the array of pointers to it */
 }
-
 
 
 /* ------------------------------------------------------------------- */
@@ -1402,7 +1373,6 @@ rbool have_objattr(rbool prop,integer obj,int id)
   else 
     return (lookup_objflag(id,t,&ofs)>=0);
 }
-
 
 
 rbool op_objflag(int op, integer obj, int id)

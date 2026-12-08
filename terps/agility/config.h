@@ -21,26 +21,14 @@
 
 
 /* Default to PLAIN platform */
-/* At the moment, you can replace this with LINUX, HPUX, AMIGA,     */
-/*   MSDOS, SUN, or NEXT; some of these may require the correct os_... */
-/*   file to work                                                   */
-/*   (In particular, AMIGA requires David Kinder's os_amiga.c file) */
+/* At the moment, you can replace this with LINUX or GLK.  (The      */
+/*   MS-DOS, Amiga, HP-UX, SunOS and NeXT configurations are gone.) */
 /* The actual platform specific defines don't start until a few     */
 /*   lines down, past the #includes and the definition of global    */
 #ifndef PLAIN 
 #define PLAIN
 #endif
 
-
-#if defined(__MSDOS__) || defined(_DOS)   
-    /* These work under Borland C and Visual C++ 1.52, respectively */
-#ifndef MSDOS
-#define MSDOS
-#endif
-#ifndef MSDOS32
-#define MSDOS16
-#endif
-#endif
 
 /* ------------------------------------------------------------------- */
 /* PLATFORM SPECIFIC DEFINITIONS, ETC. */
@@ -80,8 +68,6 @@
        be on this platform. This defaults to 1MB (i.e. no limit for 
        practical purposes). In practice I know of no game files that
        require any structures bigger than about 30K.  */
-/*   LOWMEM Define this if you are low on memory. At the moment this
-       only saves a few K.*/
 /*   PORTSTR Is the string describing this particular port.
         e.g. #define PORTSTR "OrfDOS Port by R.J. Wright" */ 
 /*   UNIX_IO  if you have Unix-like low level file I/O functions.
@@ -102,73 +88,7 @@
         this if you are replacing filename.c.  */
 /* ------------------------------------------------------------------- */
 
-/* force16 is used purely for debugging purposes, to make sure that
-   everything works okay even with 16-bit ints */
-/* #define force16  */
-
 #define DOHASH
-
-/* This is intended for DJGPP */
-#ifdef MSDOS32
-#define HAVE_STRDUP
-#define BUFF_SIZE (1024L*1024L) 
-#define INBUFF_SIZE (8*1024)     /* Used by Magx */
-#define MAXSTRUC (4*1024L*1024L) /* If we're asking for over 4 MB, something
-				  is wrong. */
-#define DESCR_BUFFSIZE (4*1025L*1024L)
-#define CBUF_SIZE (20000L)
-#define PORTSTR "DOS 386 Version"
-#define READFLAG O_RDONLY
-#define WRITEFLAG (O_WRONLY|O_CREAT|O_TRUNC)
-#define FILE_PERM (S_IRUSR | S_IWUSR | S_IRGRP | S_IROTH)
-#include <unistd.h>
-#ifndef MSDOS
-#define MSDOS
-#endif
-#ifdef __DJGPP__
-#define REPLACE_BNW /* Enable picture and font support */
-#endif
-#endif
-
-
-
-/* This works with Borland C; I don't know about other DOS C compilers  */
-#ifdef MSDOS16
-#define strcasecmp(s1,s2) stricmp(s1,s2)
-#define NEED_STRN_CMP
-#define BUFF_SIZE (16*1024L)
-#define INBUFF_SIZE (2*1024)     /* Used by Magx */
-#define CBUF_SIZE (10000L)     /* DOS file routines used signed ints, and
-				  so can only handle 32K sized blocks */
-#define MAXSTRUC (64L*1024L)  /* DOS 64K Limit */
-#define PORTSTR "DOS Version"
-#define READFLAG (O_RDONLY | O_BINARY)
-#define WRITEFLAG (O_WRONLY | O_BINARY | O_CREAT | O_TRUNC)
-#define FILE_PERM (S_IWRITE | S_IREAD)
-#define REPLACE_BNW
-/* #define LOWMEM*/
-#define DOSFARDATA far
-#define HASHBITS 13
-#ifndef MSDOS
-#define MSDOS
-#endif
-#endif
-
-
-/* This is common configuration information shared by both 
-   DOS16 and DOS32 */
-#ifdef MSDOS
-#define fnamecmp strcasecmp   /* Case insensitive file name comparison */
-#define fix_ascii 0  /* DON'T translate IBM character set */
-#define HAVE_SLEEP
-#define FAST_FIXSIGN
-#define UNIX_IO
-#define PATH_SEP ":\\"
-#define pathtest(s) (s[0]=='\\' || strchr(s,':')!=NULL);
-#undef PLAIN
-#endif 
-
-
 
 
 #ifdef LINUX
@@ -190,80 +110,6 @@
 #define REPLACE_BNW
 #undef PLAIN
 #endif
-
-
-/* The following configuration was contributed by Alexander Lehmann */
-/* It was originally written for 0.3, but it should work for later */
-/* versions as well. */ 
-#ifdef HPUX
-#define HAVE_TPARAM
-#define UNIX
-#define HAVE_STRDUP
-#define BUFF_SIZE (1024L*1024L)
-#define MAXSTRUCT (1024L*1024L)
-#define DESCR_BUFFSIZE (1024L*1024L)
-#define CBUF_SIZE (20000L)
-#define FAST_FIXSIGN
-#define PORTSTR "HP-UX Version"
-#undef PLAIN
-#endif
-
-
-
-#ifdef SUN
-#define NO_TERMCAP_H
-#define UNIX
-#define BUFF_SIZE (1024L*1024L)
-#define MAXSTRUC (1024L*1024L) 
-#define DESCR_BUFFSIZE (1024L*1024L) 
-#define CBUF_SIZE (20000L)  
-#define PORTSTR "UNIX Version"
-#undef PLAIN
-#endif
-
-
-/* This can presumably be tweaked to support various flavors of BSD */
-#ifdef NEXT
-#define NO_TERMCAP_H
-#define UNIX
-#define BSD_TERM
-#define BUFF_SIZE (1024L*1024L)
-#define MAXSTRUC (1024L*1024L) 
-#define DESCR_BUFFSIZE (1024L*1024L)
-#define CBUF_SIZE (20000L)  
-#define PORTSTR "NEXT/BSD Version"
-#define _POSIX_SOURCE
-#include <time.h>
-#include <sys/types.h>
-#undef PLAIN
-#endif
-
-
-/* From David Kinder's Amiga port; you'll also need his os_amiga.c file  */
-#ifdef AMIGA  
-#define NEED_STR_CMP
-#define NEED_STRN_CMP
-#undef HAVE_STRDUP
-#define REPLACE_GETFILE
-#define FAST_FIXSIGN
-#define BUFF_SIZE (256L*1024L)
-#define CBUF_SIZE (20000L)
-#define UNIX_IO
-#define PORTSTR "Amiga Version by David Kinder"
-#define READFLAG O_RDONLY
-#define WRITEFLAG (O_WRONLY|O_CREAT|O_TRUNC)  
-#define FILE_PERM 0
-#undef PLAIN
-/* Fix for DICE compiler problem */
-#ifdef _DCC
-#ifdef INT_MIN
-#undef INT_MIN
-#endif
-#define INT_MIN -2147483647
-#endif
-#endif
-
-
 
 
 /* For David Kinder's Windows port; you will also need his source files */
@@ -339,9 +185,6 @@
 #endif
 
 
-/* __GNUC__ */
-
-
 /* ------------------------------------------------------------------- */
 /* DEFAULTS FOR "PLATFORM SPECIFIC" DEFINES */
 /* ------------------------------------------------------------------- */
@@ -376,11 +219,7 @@
 #endif
 
 #ifndef BUFF_SIZE
-#ifdef LOWMEM
-#define BUFF_SIZE 0   /* i.e. unbuffered */
-#else
 #define BUFF_SIZE (32L*1024L)  /* 32K */
-#endif
 #endif /* BUFF_SIZE */
 
 #ifndef MAXSTRUC
@@ -392,11 +231,7 @@
 #endif
 
 #ifndef HASHBITS
-#ifdef LOWMEM
-#define HASHBITS 12   /* 4K entries */
-#else
 #define HASHBITS 13   /* 8K entries in hash table */
-#endif  
 #endif /* HASHBITS */
  
 #ifndef fnamecmp   /* Used to compare filenames */
@@ -407,10 +242,6 @@
 #define fnamencmp strncmp
 #endif
 
-/* If DOSFARDATA hasn't been defined, define it as the empty string. */
-#ifndef DOSFARDATA
-#define DOSFARDATA
-#endif 
 
 /* ---------------------------------------------------------------------- */
 /* FILENAME EXTENSIONS 						          */
@@ -462,9 +293,6 @@
 #ifndef pLOG
 #define pLOG ".log"  /* LOG/REPLAY file */
 #endif
-
-
-
 
 
 /* Finally, two potentially platform dependent type defintions, 

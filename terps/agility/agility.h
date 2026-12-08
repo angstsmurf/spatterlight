@@ -64,9 +64,6 @@
 /* These should by platform-independent.                               */
 /* ------------------------------------------------------------------- */
 
-#ifdef force16  /* This is for debugging purposes */   
-#define int short int
-#endif
 
 /* General data types */
 typedef unsigned char uchar;
@@ -120,7 +117,6 @@ typedef enum {fNONE,
 			  up */
 
 
-
 /* The following are defaults that can be overridden from the command line */
 /* The real variable has the name without the "def_"  */
 
@@ -135,11 +131,6 @@ typedef enum {fNONE,
 		   /* 2== Report any fall from perfection */
 
 
-
-
-
-
-
 /* ------------------------------------------------------------------- */
 /* DEFINES OF GLOBAL PARAMETERS                                        */
 /* ------------------------------------------------------------------- */
@@ -152,10 +143,8 @@ typedef enum {fNONE,
 #define LAST_TEXTCODE 8  /* Last ascii code to be used for text attributes */
 
 
-
 #define MAX_PIX 31
 #define MAX_FLAG_NOUN 31
-
 
 
 /* The player as a location: things carried are at LOC_PLAYER (which is
@@ -233,7 +222,6 @@ typedef enum {
 */
 
 
-
 /* --------------------------------------------------------------------- */
 /* DATA STRUCTURE DEFINITIONS                                            */
 /*                                                                       */
@@ -257,7 +245,6 @@ typedef struct {
   integer argnum;
   integer arg1,arg2;
 } opdef;  /* Opcode table entry */
-
 
 
 /* This is the data type for opcode correction entries */
@@ -464,7 +451,6 @@ typedef struct {
   void *ptr;   /* Pointer to variable */
   size_t offset; /* Offset of field in structure */ 
 } file_info;
-
 
 
 /* This contains all of the information needed to find files. */
@@ -684,7 +670,6 @@ global descr_ptr *quest_ptr, *ans_ptr; /* [MAX_QUEST] */
 global tline *question, *answer; /* [MAX_QUEST] */
 
 
-
 /* ------------------------------------------------------------------------ */
 /* Dynamically allocated data blocks (which are pointed to from elsewhere)  */
 
@@ -711,7 +696,6 @@ global long syntbl_size; /* Long so we can catch overflows */
 
 global long descr_maxmem;
 global char *mem_descr; /* Copy of descriptor in memory */
-
 
 
 /* ------------------------------------------------------------------------ */
@@ -787,7 +771,6 @@ global rbool open_as_binary;  /* Open text files as binary, anyhow. */
 #define agt_is_cosmos_runtime() (aver==AGTCOS && ver!=4)
 
 
-
 /* ------------------------------------------------------------------ */
 /* SYMBOLIC CONSTANTS: ARGUMENT TYPES                                 */
 /*   These are used to encode the argument types of metacommands for  */
@@ -846,7 +829,6 @@ global rbool open_as_binary;  /* Open text files as binary, anyhow. */
 
 
 #define AGT_DEFINE 256
-
 
 
 /* ------------------------------------------------------------------ */
@@ -1099,7 +1081,6 @@ void rprintf(const char *fmt, ...); /* General output routine, mainly used
 				       one in the middle of the string */
 
 
-
 /* Memory management variables and routines */
 
 extern rbool rm_trap; /* Trap memory allocation failures? */
@@ -1203,7 +1184,6 @@ char *timestring(void);
 #endif
 
 
-
 /* ------------------------------------------------------------------- */
 /* In FILENAME.C 						       */
 /*   The low-level file routines                                       */
@@ -1257,6 +1237,5 @@ char *game_folder_read(fc_type fc, const char *file, long *len);
 #undef global
 #undef global_defined_agtread
 #endif
-
 
 
