@@ -26,7 +26,7 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | `STATUS.md` | which games are won, partial or unwinnable and suspected engine bugs |
 | `harness/games.sh` | the table: label, game file, title, win marker |
 | `harness/run_walkthroughs.sh` | plays the table, checks marker + transcript |
-| `harness/os_glk_headless.c` | builds the shipping `../os_glk.c` against CheapGlk |
+| `harness/os_glk_headless.c` | links the shipping Glk port (`../os_glk*.c`) against CheapGlk |
 | `logs/` | command logs of games played by hand (MDThief, Shades of Gray); not part of the suite |
 | `build/` | `agil_glk` and its objects (gitignored) |
 
@@ -34,8 +34,8 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 
 `build/agil_glk` is the Spatterlight build of AGiliTy with CheapGlk in place
 of the app: the same sources and the same `GLK`, `__unix`, `GARGLK` defines as
-the Xcode `agility` target, and the real `os_glk.c` -- not a stand-in --
-compiled through `harness/os_glk_headless.c`.  That wrapper stubs the few
+the Xcode `agility` target, and the real Glk port (`os_glk.c` and the
+`os_glk_*.c` files) -- not a stand-in -- linked with `harness/os_glk_headless.c`.  That wrapper stubs the few
 garglk/Spatterlight calls CheapGlk lacks and, before `main`, sets
 
 - `gli_determinism`, so `get_random()` draws from `erkyrath_random()` seeded

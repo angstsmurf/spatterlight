@@ -567,7 +567,7 @@ global integer start_time, delta_time;
 typedef enum {
   TITLE_STILL,     /* All at once */
   TITLE_COSMOS97   /* Cosmoserve 97: its interpreter typed the title out
-		      letter by letter (GAGT_COSMOS97_TITLE, os_glk.c) */
+		      letter by letter (GAGT_COSMOS97_TITLE, os_glk_cosmos97.h) */
 } title_anim_t;
 global int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
 global title_anim_t title_anim;  /* Set by read_ttl() */

@@ -340,7 +340,7 @@ static const char *sog97last="and Hercules (a CIS GAMERS Forum SysOp)";
    interpreter (C_RUN.EXE) types the title into the box itself, as if at a
    terminal, and corrects "BBS-Addicted" to "BBS-Enslaved" on the way.
    These are the lines it leaves behind; the Glk port replays the typing
-   (GAGT_COSMOS97_TITLE in os_glk.c).  Positions are relative to the top
+   (GAGT_COSMOS97_TITLE in os_glk_cosmos97.h).  Positions are relative to the top
    left corner of the box, as there; these are the script's last state
    (its texts start one column early with a space, and it types each line
    on row 7 before moving it up).  Change the two together. */

@@ -483,6 +483,17 @@
 		AC710000000000000000B104 /* klaus.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A004 /* klaus.c */; };
 		AC710000000000000000B105 /* klausend.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A005 /* klausend.c */; };
 		AC710000000000000000B106 /* dutch.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A006 /* dutch.c */; };
+		AC710000000000000000B110 /* os_glk_util.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A010 /* os_glk_util.c */; };
+		AC710000000000000000B111 /* os_glk_charset.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A011 /* os_glk_charset.c */; };
+		AC710000000000000000B112 /* os_glk_status.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A012 /* os_glk_status.c */; };
+		AC710000000000000000B113 /* os_glk_style.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A013 /* os_glk_style.c */; };
+		AC710000000000000000B114 /* os_glk_buffer.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A014 /* os_glk_buffer.c */; };
+		AC710000000000000000B115 /* os_glk_reflow.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A015 /* os_glk_reflow.c */; };
+		AC710000000000000000B116 /* os_glk_display.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A016 /* os_glk_display.c */; };
+		AC710000000000000000B117 /* os_glk_title.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A017 /* os_glk_title.c */; };
+		AC710000000000000000B118 /* os_glk_commands.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A018 /* os_glk_commands.c */; };
+		AC710000000000000000B119 /* os_glk_input.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A019 /* os_glk_input.c */; };
+		AC710000000000000000B11A /* os_glk_files.c in Sources */ = {isa = PBXBuildFile; fileRef = AC710000000000000000A01A /* os_glk_files.c */; };
 		965038A409F2CD6D0083E64E /* savegame.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E309F29EE10083E64E /* savegame.c */; };
 		965038A509F2CD6D0083E64E /* token.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E409F29EE10083E64E /* token.c */; };
 		965038A609F2CD6D0083E64E /* util.c in Sources */ = {isa = PBXBuildFile; fileRef = 965031E509F29EE10083E64E /* util.c */; };
@@ -2640,6 +2651,17 @@
 		AC710000000000000000A004 /* klaus.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klaus.c; sourceTree = "<group>"; };
 		AC710000000000000000A005 /* klausend.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = klausend.c; sourceTree = "<group>"; };
 		AC710000000000000000A006 /* dutch.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dutch.c; sourceTree = "<group>"; };
+		AC710000000000000000A010 /* os_glk_util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_util.c; sourceTree = "<group>"; };
+		AC710000000000000000A011 /* os_glk_charset.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_charset.c; sourceTree = "<group>"; };
+		AC710000000000000000A012 /* os_glk_status.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_status.c; sourceTree = "<group>"; };
+		AC710000000000000000A013 /* os_glk_style.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_style.c; sourceTree = "<group>"; };
+		AC710000000000000000A014 /* os_glk_buffer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_buffer.c; sourceTree = "<group>"; };
+		AC710000000000000000A015 /* os_glk_reflow.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_reflow.c; sourceTree = "<group>"; };
+		AC710000000000000000A016 /* os_glk_display.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_display.c; sourceTree = "<group>"; };
+		AC710000000000000000A017 /* os_glk_title.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_title.c; sourceTree = "<group>"; };
+		AC710000000000000000A018 /* os_glk_commands.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_commands.c; sourceTree = "<group>"; };
+		AC710000000000000000A019 /* os_glk_input.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_input.c; sourceTree = "<group>"; };
+		AC710000000000000000A01A /* os_glk_files.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = os_glk_files.c; sourceTree = "<group>"; };
 		965031E309F29EE10083E64E /* savegame.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = savegame.c; sourceTree = "<group>"; };
 		965031E409F29EE10083E64E /* token.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = token.c; sourceTree = "<group>"; };
 		965031E509F29EE10083E64E /* util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = util.c; sourceTree = "<group>"; };
@@ -5278,6 +5300,17 @@
 				965031E509F29EE10083E64E /* util.c */,
 				965031CD09F29EE10083E64E /* interface.c */,
 				965031D809F29EE10083E64E /* os_glk.c */,
+				AC710000000000000000A010 /* os_glk_util.c */,
+				AC710000000000000000A011 /* os_glk_charset.c */,
+				AC710000000000000000A012 /* os_glk_status.c */,
+				AC710000000000000000A013 /* os_glk_style.c */,
+				AC710000000000000000A014 /* os_glk_buffer.c */,
+				AC710000000000000000A015 /* os_glk_reflow.c */,
+				AC710000000000000000A016 /* os_glk_display.c */,
+				AC710000000000000000A017 /* os_glk_title.c */,
+				AC710000000000000000A018 /* os_glk_commands.c */,
+				AC710000000000000000A019 /* os_glk_input.c */,
+				AC710000000000000000A01A /* os_glk_files.c */,
 				965031BE09F29EE10083E64E /* agilstub.c */,
 				965031C009F29EE10083E64E /* agtout.c */,
 				965031D609F29EE10083E64E /* os_curses.c */,
@@ -9285,6 +9318,17 @@
 				965038A009F2CD6D0083E64E /* object.c in Sources */,
 				965038B109F2CE1A0083E64E /* interface.c in Sources */,
 				965038A109F2CD6D0083E64E /* os_glk.c in Sources */,
+				AC710000000000000000B110 /* os_glk_util.c in Sources */,
+				AC710000000000000000B111 /* os_glk_charset.c in Sources */,
+				AC710000000000000000B112 /* os_glk_status.c in Sources */,
+				AC710000000000000000B113 /* os_glk_style.c in Sources */,
+				AC710000000000000000B114 /* os_glk_buffer.c in Sources */,
+				AC710000000000000000B115 /* os_glk_reflow.c in Sources */,
+				AC710000000000000000B116 /* os_glk_display.c in Sources */,
+				AC710000000000000000B117 /* os_glk_title.c in Sources */,
+				AC710000000000000000B118 /* os_glk_commands.c in Sources */,
+				AC710000000000000000B119 /* os_glk_input.c in Sources */,
+				AC710000000000000000B11A /* os_glk_files.c in Sources */,
 				C3FACE0300000000DEAD0014 /* randomness.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

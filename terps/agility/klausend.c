@@ -228,7 +228,7 @@ void klaus_endgame(long turns, long base)
   }
 
   /* A screen of its own, laid out by line, so in the fixed-width font */
-  agt_textcolor(10);  /* fixed-width font (os_glk.c AGT_FIXED_FONT) */
+  agt_textcolor(10);  /* fixed-width font (os_glk_style.c AGT_FIXED_FONT) */
   base += 9;
   for (p = order; *p != E_END; ) {
     switch (*p++) {

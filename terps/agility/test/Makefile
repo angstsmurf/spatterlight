@@ -1,6 +1,6 @@
 # AGiliTy regression suite.
 #
-#   make                build build/agil_glk (the shipping os_glk.c on CheapGlk)
+#   make                build build/agil_glk (the shipping Glk port on CheapGlk)
 #   make walkthroughs   replay every winning walkthrough and diff the transcripts
 #   make check          the same (the suite needs the corpus; see GAMES.md)
 #   make bless          re-record every golden transcript
@@ -11,8 +11,9 @@
 #
 # The interpreter is built from the same sources and with the same defines as
 # the Xcode "agility" target (GLK, __unix, GARGLK), plus
-# harness/os_glk_headless.c, which wraps ../os_glk.c for CheapGlk and switches
-# on determinism (erkyrath_random seeded 1234) and script-key handling.
+# harness/os_glk_headless.c, which supplies what CheapGlk lacks, wraps
+# agt_input, and switches on determinism (erkyrath_random seeded 1234) and
+# script-key handling.
 
 CC      ?= clang
 AGT      = ..
@@ -28,9 +29,12 @@ WARN     = -w
 ENGINE   = agtread gamedata util agxfile auxfile filename parser exec runverb \
            metacommand savegame debugcmd agil token disassemble object interface \
            classicsave klaus klausend dutch
-HEADERS  = $(wildcard $(AGT)/*.h) $(AGT)/os_glk.c
+GLKPORT  = os_glk os_glk_util os_glk_charset os_glk_status os_glk_style \
+           os_glk_buffer os_glk_reflow os_glk_display os_glk_title \
+           os_glk_commands os_glk_input os_glk_files
+HEADERS  = $(wildcard $(AGT)/*.h)
 
-OBJS      = $(ENGINE:%=$(B)/%.o) $(B)/os_glk_headless.o $(B)/randomness.o
+OBJS      = $(ENGINE:%=$(B)/%.o) $(GLKPORT:%=$(B)/%.o) $(B)/os_glk_headless.o $(B)/randomness.o
 ASAN_OBJS = $(OBJS:$(B)/%=$(B)/asan/%)
 ASANFLAGS = -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer
 
@@ -54,6 +58,8 @@ $(B)/asan/%.o: %.c $(HEADERS) | $(B)/asan
 OPT = $(CFLAGS)
 $(B)/asan/%.o: OPT = $(ASANFLAGS)
 $(B)/randomness.o $(B)/asan/randomness.o: DEFS =
+# The harness wraps agt_input (harness/os_glk_headless.c).
+$(B)/os_glk_input.o $(B)/asan/os_glk_input.o: DEFS += -Dagt_input=gagt_harness_agt_input
 
 $(B) $(B)/asan:
 	mkdir -p $@

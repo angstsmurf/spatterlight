@@ -1,16 +1,18 @@
 /*
- * os_glk_headless.c -- the shipping Glk port of AGiliTy (../../os_glk.c),
- * compiled against CheapGlk for the walkthrough suite.
+ * os_glk_headless.c -- the shipping Glk port of AGiliTy (../../os_glk*.c),
+ * linked against CheapGlk for the walkthrough suite.
  *
  * This file is a wrapper, not a second frontend: it supplies the handful of
- * Spatterlight/Gargoyle symbols os_glk.c calls and that CheapGlk lacks, and then
- * #includes os_glk.c itself, so every transcript in ../goldens is produced by the
- * same text layer (paragraph reflow, the title screen, the command escapes, the
- * yes/no and "press a key" handling) the app runs.  The status window is the one
- * thing that cannot appear: CheapGlk refuses a text grid, and os_glk.c already
- * copes with having none.
+ * Spatterlight/Gargoyle symbols the port calls and that CheapGlk lacks, and
+ * the Makefile links the port's own files beside it, so every transcript in
+ * ../goldens is produced by the same text layer (paragraph reflow, the title
+ * screen, the command escapes, the yes/no and "press a key" handling) the
+ * app runs.  The status window is the one thing that cannot appear: CheapGlk
+ * refuses a text grid, and the port already copes with having none.
  *
  * Built with the defines of the Xcode "agility" target: GLK, __unix, GARGLK.
+ * os_glk_input.c alone is compiled with agt_input renamed to
+ * gagt_harness_agt_input, so that the agt_input below can wrap it.
  */
 
 #include <stdio.h>
@@ -30,7 +32,7 @@ char *glkunix_fileref_get_filename(frefid_t fref)
     return fref ? fref->filename : NULL;
 }
 
-/* Spatterlight front-end globals os_glk.c reads.  gli_determinism comes from
+/* Spatterlight front-end globals the port reads.  gli_determinism comes from
    CheapGlk (cgmisc.c); the constructor below turns it on. */
 int gli_sa_delays = 0;              /* the "slow draw / delays" option: off */
 void win_beep_freq(int frequency, int millisecs)
@@ -38,7 +40,7 @@ void win_beep_freq(int frequency, int millisecs)
     (void)frequency; (void)millisecs;
 }
 
-/* glui32 to match os_glk.c's own declaration; CheapGlk defines it int, the
+/* glui32 to match os_glk_internal.h's declaration; CheapGlk defines it int, the
    same width, so the two link. */
 extern glui32 gli_determinism;
 /* Key presses out of a command script the way the app's CommandScriptHandler
@@ -56,11 +58,16 @@ __attribute__((constructor)) static void agil_headless_setup(void)
     gli_script_keys = 1;
 }
 
-/* agt_input is wrapped below, for the harness-only #classic commands. */
-#define agt_input gagt_harness_agt_input
-#include "../../os_glk.c"
-#undef agt_input
+#include <ctype.h>
+#include <string.h>
+#include <strings.h>
+#include "agility.h"
+#include "interp.h"
 #include "classicsave.h"
+
+/* The port's own agt_input, renamed when os_glk_input.c is built for the
+   suite; the agt_input below wraps it for the harness-only #classic commands. */
+char *gagt_harness_agt_input(int in_type);
 
 /* The name a #classic command gives, upper-cased, with .$AV unless it
    has an extension; a path may name a folder. */

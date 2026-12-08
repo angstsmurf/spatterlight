@@ -290,7 +290,7 @@
  * is to turn off IBM character translations; Glk works in ISO 8859
  * Latin-1, which can offer slightly closer translation of the IBM
  * code page 437 characters that the simpler mappings in the core
- * AGiliTy code.  The os_glk.c module handles the translations.
+ * AGiliTy code.  The Glk port (os_glk_charset.c) handles the translations.
  */
 #ifdef GLK  
 /*
@@ -304,7 +304,7 @@
 #define BUFF_SIZE	0		/* Inherited from PLAIN. */
 #define CBUF_SIZE	(5000L)		/* Inherited from PLAIN. */
 #define INBUFF_SIZE	(1024)		/* Inherited from PLAIN. */
-#define fix_ascii	0		/* os_glk.c does translations. */
+#define fix_ascii	0		/* os_glk_charset.c does translations. */
 #define MAXSTRUC	(1024L*1024L)	/* 32Kb from PLAIN is too small for
 					   several games (including Soggy). */
 #define PORTSTR		"Glk version"	/* Identify ourselves discreetly. */

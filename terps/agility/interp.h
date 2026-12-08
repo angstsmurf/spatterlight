@@ -468,7 +468,7 @@ global rbool list_line; /* The line being written is one entry of an object
 			   list; the front end may keep its line break.
 			   print_obj() (object.c) sets it; the front end
 			   reads and clears it as it ends the line
-			   (agt_newline, os_glk.c), so it covers
+			   (agt_newline, os_glk_buffer.c), so it covers
 			   one line only. */
 global rbool textbold;  /* Is the text currently bold? */
 

@@ -8,9 +8,8 @@ Introduction
 ------------
 
 This is a port of the AGiliTy interpreter to Glk.  The complete interface
-lives in the single file
-
-	os_glk.c
+lives in os_glk.c and the os_glk_*.c files beside it; os_glk_internal.h
+lists them and what each one holds.
 
 The main test and development system for the port is Linux, with Xglk as the
 Glk library.

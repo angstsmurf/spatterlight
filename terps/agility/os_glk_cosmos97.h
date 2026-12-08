@@ -1,7 +1,7 @@
 /*
  * os_glk_cosmos97.h -- the title typing of Cosmoserve 97's C_RUN.EXE.
  *
- * Data only, included once by os_glk.c after gagt_title_step_t; see the
+ * Data only, included once by os_glk_title.c after gagt_title_step_t; see the
  * comment there.  Each step rewrites the whole line as C_RUN.EXE does, so
  * the steps are not to be compressed.  auxfile.c (coscredit[]) holds the
  * finished lines; change the two together.

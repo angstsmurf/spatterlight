@@ -214,7 +214,7 @@ They are the same set only because `AGTCLASS+1==AGTME10`.
   into both, or rename one.
 
 
-## 4. `os_glk.c` (7708 lines, one file)
+## 4. `os_glk.c` (7708 lines, one file; now split, 4.1)
 
 Simon Baldwin's Glk port, since grown by about 2000 lines here (title screen
 in the grid, Cosmoserve typing, list handling, Unicode).
@@ -249,6 +249,11 @@ Costs to plan for:
 - each new file is a pbxproj entry.
 - Gargoyle's copy is one file; this ends line-level syncing with it.
 
+*Done:* split as in the table into eleven files plus `os_glk.c`, sharing
+`os_glk_internal.h` (types, shared state, prototypes by file). The harness
+links the parts; `test/Makefile` builds `os_glk_input.c` with
+`-Dagt_input=gagt_harness_agt_input`. The new files are in the pbxproj.
+
 ### 4.2 The reflow code
 
 - [x] **`gagt_assign_paragraph_font_hints` is 423 lines** (`os_glk.c:2588`):
@@ -260,9 +265,12 @@ Costs to plan for:
   is its own file (4.1), `fonthint_test.c` can link it in place of its copy
   (section 1).
   *Done:* moot: `tests/fonthint_test.c` is gone (section 1).
-- [ ] `gagt_find_paragraph_end` (108 lines, `os_glk.c:2190`) and
+- [x] `gagt_find_paragraph_end` (108 lines, `os_glk.c:2190`) and
   `gagt_select_style` (112 lines, `os_glk.c:1530`) are the next longest;
   lower priority.
+  *Done:* `gagt_select_style`'s two copies of the fixed-width fallback chain
+  are one `gagt_fixed_width_style`. `gagt_find_paragraph_end` is left as it
+  is: most of it is comments and ASCII pictures around a plain decision tree.
 
 ### 4.3 Title screen and delays
 
@@ -286,14 +294,24 @@ Costs to plan for:
   actively in the way: the macOS SDK defines `TARGET_OS_MAC`, and the test
   harness has to include `TargetConditionals.h` and `#undef` it
   (`os_glk_headless.c:16-25`) to keep that section out. Remove the three.
-- [ ] `gagt_workround_menus` / `gagt_workround_fileexist`
+- [x] `gagt_workround_menus` / `gagt_workround_fileexist`
   (`os_glk.c:386-460`) are workarounds for old library bugs; check whether
   either is still needed.
+  *Done:* both still needed; noted at each. `fileexist()` in `filename.c`
+  still passes nofix=1. With menus enabled (a game with a `.VOC` file, e.g.
+  Hotel), choosing a noun verb from the menu is a heap overflow under ASan:
+  `menu_cmd()` in `parser.c` leaves the parse records' noun and adj fields
+  unset and `num_name_func()` indexes `dict[]` with them. Filling them with
+  `make_parserec()` moves the failure on: a global or flag noun from the
+  menu reaches `genvisible()` as D_NOUN with a negative number and stops in
+  `fatal()`. Menus stay off; menu mode would need its noun records built as
+  the parser builds them.
 - [x] `gagt_command_help` is 198 lines of `if (strcmp...)` and print calls
   (`os_glk.c:5718`); a table of command name and help text would halve it.
   *Done:* a table of commands and their help text.
-- [ ] `gagt_styled_string` is declared at `os_glk.c:3426` and defined at
+- [x] `gagt_styled_string` is declared at `os_glk.c:3426` and defined at
   `3906`; goes away with 4.1.
+  *Done:* its prototype is in `os_glk_internal.h`.
 
 
 ## 5. Upstream engine code **[upstream]**

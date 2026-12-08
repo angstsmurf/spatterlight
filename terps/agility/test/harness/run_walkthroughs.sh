@@ -29,7 +29,7 @@
 # comments and are dropped before the script is played, except the harness's
 # own #classicsave and #classicrestore commands (see os_glk_headless.c).
 #
-# The interpreter is ../build/agil_glk: the shipping os_glk.c on CheapGlk with
+# The interpreter is ../build/agil_glk: the shipping Glk port on CheapGlk with
 # gli_determinism set, so get_random() draws from erkyrath_random() seeded
 # 1234 -- the same stream the Spatterlight build draws in testing mode.  The
 # transcript drops CheapGlk's one-line banner and squeezes runs of blank lines

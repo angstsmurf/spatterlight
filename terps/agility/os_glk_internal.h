@@ -1,0 +1,314 @@
+/* vi: set ts=2 shiftwidth=2 expandtab:
+ *
+ * Copyright (C) 2002-2006  Simon Baldwin, simon_baldwin@yahoo.com
+ * Mac portions Copyright (C) 2002  Ben Hines
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of version 2 of the GNU General Public License
+ * as published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301
+ * USA
+ */
+
+/*
+ * os_glk_internal.h -- what the parts of the Glk port share.
+ *
+ * The Glk port of AGiliTy is split over these files:
+ *
+ *   os_glk.c           module state, startup and options, glk_main
+ *   os_glk_util.c      fatal errors, malloc, case-blind compares, debug
+ *   os_glk_charset.c   code page 437 to Latin-1 and Unicode
+ *   os_glk_status.c    the status line
+ *   os_glk_style.c     AGT colours and attributes, Glk style selection
+ *   os_glk_buffer.c    the line and page buffers, agt_puts, agt_newline
+ *   os_glk_reflow.c    paragraphs, font hints and special paragraphs
+ *   os_glk_display.c   output of the analysed page, agt_clrscr
+ *   os_glk_title.c     delays, the title screen and box drawing
+ *   os_glk_commands.c  "glk ..." command escapes and abbreviations
+ *   os_glk_input.c     agt_input, agt_getkey and the event wait loop
+ *   os_glk_files.c     the file prompts (get_user_file)
+ *
+ * Everything not declared here is static to its file.
+ */
+
+#ifndef OS_GLK_INTERNAL_H
+#define OS_GLK_INTERNAL_H
+
+#include <assert.h>
+#include <errno.h>
+#include <stdlib.h>
+#include <stdarg.h>
+#include <string.h>
+#include <time.h>
+#include <ctype.h>
+#include <limits.h>
+#include <stddef.h>
+#include <stdio.h>
+
+#include "agility.h"
+#include "interp.h"
+
+#include "glk.h"
+
+/* Spatterlight's glk.h declares these; CheapGlk's, for the tests, does not. */
+extern char *glkunix_fileref_get_filename (frefid_t fref);
+extern void garglk_set_program_name (const char *name);
+extern void garglk_set_program_info (const char *info);
+extern void garglk_set_story_name (const char *name);
+
+extern glui32 gli_determinism;
+extern int gli_sa_delays;
+
+/* Synthesised square-wave tone (glkimp/connect.c); used by agt_tone(). */
+extern void win_beep_freq(int frequency, int millisecs);
+
+/*
+ * True and false definitions -- usually defined in glkstart.h, but we need
+ * them early, so we'll define them here too.
+ */
+#ifndef FALSE
+# define FALSE 0
+#endif
+#ifndef TRUE
+# define TRUE (!FALSE)
+#endif
+
+
+/*---------------------------------------------------------------------*/
+/*  Shared types                                                       */
+/*---------------------------------------------------------------------*/
+
+/* Font and delay options, set by command line flags and "glk" commands. */
+typedef enum {
+  FONT_AUTOMATIC, FONT_FIXED_WIDTH, FONT_PROPORTIONAL, FONT_DEBUG
+} gagt_font_mode_t;
+
+typedef enum {
+  DELAY_FULL, DELAY_SHORT, DELAY_OFF
+} gagt_delay_mode_t;
+
+/*
+ * AGiliTy colors and text attributes seem a bit confused.  Let's see if we
+ * can sort them out.  Sadly, once we have, it's often not possible to
+ * render the full range in all Glk's anyway.  Nevertheless...
+ */
+typedef struct {
+  int color;     /* Text color. */
+  int blink;     /* Text blinking flag. */
+  int fixed;     /* Text fixed font flag. */
+  int emphasis;  /* Text emphasized flag. */
+} gagt_attrset_t;
+
+/*
+ * Definition of font hints values.  Font hints may be:
+ *   o none, for lines not in a definite paragraph;
+ *   o proportional, for lines that can probably be safely rendered in a
+ *     proportional font (if the AGT game text attributes allow it) and
+ *     where the newline may be replaced by a space;
+ *   o proportional_newline, for lines that may be rendered using a
+ *     proportional font, but where the newline looks like it matters;
+ *   o proportional_newline_standout, for proportional_newline lines that
+ *     are also standout (for spacing in display functions);
+ *   o fixed_width, for tables and other text that looks like it is a
+ *     candidate for fixed font output.
+ */
+typedef enum {
+  HINT_NONE,
+  HINT_PROPORTIONAL,
+  HINT_PROPORTIONAL_NEWLINE,
+  HINT_PROPORTIONAL_NEWLINE_STANDOUT,
+  HINT_FIXED_WIDTH
+} gagt_font_hint_t;
+
+/*
+ * Definition of a single line buffer.  This is a growable string and a
+ * parallel growable attributes array.  The string is buffered without any
+ * null terminator -- not needed since we retain length.
+ */
+typedef struct {
+  glui32 *data;        /* Buffered character data. */
+  glui32 *attributes;  /* Parallel character attributes, packed. */
+  int allocation;             /* Bytes allocated to each of the above. */
+  int length;                 /* Amount of data actually buffered. */
+} gagt_string_t;
+typedef gagt_string_t * gagt_stringref_t;
+
+/*
+ * Definition of a page buffer entry.  This is a structure that holds the
+ * the result of a single line buffer above, plus additional areas that
+ * describe line text positioning, a blank line flag, a paragraph pointer
+ * (NULL if not in a paragraph), and a font hint.
+ */
+typedef struct gagt_line_s *gagt_lineref_t;
+typedef struct gagt_paragraph_s *gagt_paragraphref_t;
+
+struct gagt_line_s
+{
+  unsigned int magic;             /* Assertion check dog-tag. */
+
+  gagt_string_t buffer;           /* Buffered line string data. */
+
+  int indent;                     /* Line indentation. */
+  int outdent;                    /* Trailing line whitespace. */
+  int real_length;                /* Real line length. */
+  int is_blank;                   /* Line blank flag. */
+  int is_hyphenated;              /* Line hyphenated flag. */
+  int is_list_item;               /* Line begins an object list entry. */
+
+  gagt_paragraphref_t paragraph;  /* Paragraph containing the line. */
+  gagt_font_hint_t font_hint;     /* Line's font hint. */
+
+  gagt_lineref_t next;            /* List next element. */
+  gagt_lineref_t prior;           /* List prior element. */
+};
+
+/* Forward definition of special paragraph reference. */
+typedef const struct gagt_special_s *gagt_specialref_t;
+
+/*
+ * Definition of a paragraph entry.  This is a structure that holds a
+ * pointer to the first line buffer in the paragraph.
+ */
+struct gagt_paragraph_s
+{
+  unsigned int magic;             /* Assertion check dog-tag. */
+
+  gagt_lineref_t first_line;      /* First line in the paragraph. */
+  gagt_specialref_t special;      /* Special paragraph entry. */
+
+  int line_count;                 /* Number of lines in the paragraph. */
+  int id;                         /* Paragraph id, sequence, for debug only. */
+
+  gagt_paragraphref_t next;       /* List next element. */
+  gagt_paragraphref_t prior;      /* List prior element. */
+};
+
+/*---------------------------------------------------------------------*/
+/*  Shared state, defined in os_glk.c                                  */
+/*---------------------------------------------------------------------*/
+
+/*
+ * We use two Glk windows; one is two lines at the top of the display area
+ * for status, and the other is the remainder of the display area, used for,
+ * well, everything else.  Where a particular Glk implementation won't do
+ * more than one window, the status window remains NULL.
+ */
+extern winid_t gagt_main_window, gagt_status_window;
+
+/*
+ * State for showing the title screen in the (temporarily enlarged) status
+ * grid window, so it can be drawn frame-first then filled in, the way the
+ * original AGT runner does.  While gagt_title_in_grid is set, the title
+ * "owns" the grid and the normal status line is suppressed; gagt_title_paint
+ * repaints it (used both for the initial animation and on resize/redraw).
+ * See the gagt_title_* functions in os_glk_title.c.
+ */
+extern int gagt_title_in_grid;
+extern int gagt_title_animating;
+
+/*
+ * Transcript stream and input log.  These are NULL if there is no current
+ * collection of these strings.
+ */
+extern strid_t gagt_transcript_stream, gagt_inputlog_stream;
+
+/* Input read log stream, for reading back an input log. */
+extern strid_t gagt_readlog_stream;
+
+/* Options that may be turned off or set by command line flags. */
+extern gagt_font_mode_t gagt_font_mode;
+extern gagt_delay_mode_t gagt_delay_mode;
+extern int gagt_replacement_enabled,
+           gagt_extended_status_enabled,
+           gagt_abbreviations_enabled,
+           gagt_commands_enabled;
+
+
+/*---------------------------------------------------------------------*/
+/*  Functions                                                          */
+/*---------------------------------------------------------------------*/
+
+/* os_glk_util.c */
+void gagt_fatal (const char *string);
+void *gagt_malloc (size_t size);
+void *gagt_realloc (void *ptr, size_t size);
+int gagt_strncasecmp (const char *s1, const char *s2, size_t n);
+int gagt_strncasecmpuni (const glui32 *s1, const char *s2, size_t n);
+int gagt_strcasecmp (const char *s1, const char *s2);
+void gagt_debug (const char *function, const char *format, ...);
+
+/* os_glk.c */
+void gagt_exit (void);
+
+/* os_glk_charset.c */
+void gagt_cp_to_iso (const unsigned char *from_string, unsigned char *to_string);
+void gagt_cp_to_uni (const unsigned char *from_string, glui32 *to_string);
+void gagt_iso_to_cp (const unsigned char *from_string, unsigned char *to_string);
+
+/* os_glk_status.c */
+void gagt_status_notify (void);
+void gagt_status_redraw (void);
+void gagt_status_in_delay (int inside_delay);
+void gagt_status_cleanup (void);
+glui32 strlen_uni (glui32 *s);
+glsi32 strcmp_uni (glui32 *s1, glui32 *s2);
+
+/* os_glk_style.c */
+void gagt_coerce_fixed_font (int coerce);
+void gagt_unpack_attributes (unsigned char packed, gagt_attrset_t *attribute_set);
+unsigned char gagt_pack_current_attributes (void);
+void gagt_init_user_styles (void);
+glui32 gagt_select_style (gagt_attrset_t *attribute_set);
+
+/* os_glk_buffer.c */
+extern gagt_string_t gagt_current_buffer;
+void gagt_output_delete (void);
+gagt_lineref_t gagt_get_first_page_line (void);
+gagt_lineref_t gagt_get_next_page_line (const gagt_lineref_t line);
+gagt_lineref_t gagt_get_prior_page_line (const gagt_lineref_t line);
+
+/* os_glk_reflow.c */
+void gagt_paragraphs_delete (void);
+void gagt_paragraph_page (void);
+gagt_paragraphref_t gagt_get_first_paragraph (void);
+gagt_paragraphref_t gagt_get_next_paragraph (const gagt_paragraphref_t paragraph);
+gagt_lineref_t gagt_get_first_paragraph_line (const gagt_paragraphref_t paragraph);
+gagt_lineref_t gagt_get_next_paragraph_line (const gagt_lineref_t line);
+void gagt_assign_font_hints (void);
+void gagt_mark_specials (void);
+glui32 gagt_display_special (const gagt_specialref_t special, glui32 current_style);
+int gagt_special_number (const gagt_specialref_t special);
+
+/* os_glk_display.c */
+void gagt_display_register_help_request (void);
+void gagt_display_silence_help_hints (void);
+void gagt_styled_string (glui32 style, const char *message);
+void gagt_output_flush (void);
+void gagt_standout_string (const char *message);
+void gagt_standout_char (char c);
+void gagt_normal_string (const char *message);
+void gagt_normal_char (char c);
+void gagt_header_string (const char *message);
+
+/* os_glk_title.c */
+void gagt_delay_resume (void);
+void gagt_title_paint (int animate);
+void gagt_title_collapse (void);
+
+/* os_glk_commands.c */
+int gagt_command_escape (const char *string);
+
+/* os_glk_input.c */
+void gagt_event_wait (glui32 wait_type, event_t *event);
+void gagt_event_wait_2 (glui32 wait_type_1, glui32 wait_type_2, event_t *event);
+int gagt_event_in_glk_select (void);
+
+#endif /* OS_GLK_INTERNAL_H */
