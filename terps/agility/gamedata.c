@@ -227,7 +227,7 @@ const opdef act_def[]=
   b(SendAllToRoom,l),c(SendTreasuresToRoom,l,n),
   c(RelocateAll,l,l),
   b(Destroy,o),a(DestroyNOUN),
-  c(SwapLocations,o,o),c(SendToItem,o,o),b(SendNOUNtoItem,o),
+  c(SwapLocations,o,o|AGT_NONE),c(SendToItem,o,o),b(SendNOUNtoItem,o),
   b(AddToGroup,AGT_CREAT),b(RemoveFromGroup,AGT_CREAT),b(MoveTheGroup,l),
   a(RedirectTo),          
   c(RandomMessage,AGT_MSG,AGT_MSG), b(ShowContents,r|o|AGT_SELF|AGT_WORN),

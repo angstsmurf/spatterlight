@@ -585,8 +585,11 @@ static void exec_action(int op,int arg1,int arg2)
     case 1054:it_destroy(arg1);break;
     case 1055:it_destroy(dobj);break;
     case 1056:i=it_loc(arg1);
+      /* SwapLocations <item> 0 sends the item nowhere: AGT 1.7 takes
+	 ImmediateLocation(0), which is 0 (Grassy Knoll's push camera and
+	 give cooler, CMD 105/106). */
       it_move(arg1,it_loc(arg2));
-      it_move(arg2,i);
+      if (arg2!=0) it_move(arg2,i);
       break;
     case 1057:it_move(arg1,it_loc(arg2));break;
     case 1058:it_move(dobj,it_loc(arg2));break;

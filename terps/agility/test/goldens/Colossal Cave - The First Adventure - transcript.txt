@@ -728,7 +728,6 @@ You are in a secret north-south canyon above a large room.
 Secret Canyon
 You are in a secret canyon which exits to the north and east.
    The body of a huge green dead dragon is lying off to one side.
-   The dragon is sprawled out on a Persian rug!!
 
 > e
 [ Secret east-west canyon                             Score: 152  Moves: 114 ]
@@ -982,7 +981,6 @@ You are in a secret canyon which here runs east-west.  It crosses over a very ti
 Secret Canyon
 You are in a secret canyon which exits to the north and east.
    The body of a huge green dead dragon is lying off to one side.
-   The dragon is sprawled out on a Persian rug!!
 
 > n
 [ North-south canyon                                  Score: 182  Moves: 156 ]
@@ -1196,7 +1194,6 @@ You are in a secret north-south canyon above a large room.
 Secret Canyon
 You are in a secret canyon which exits to the north and east.
    The body of a huge green dead dragon is lying off to one side.
-   The dragon is sprawled out on a Persian rug!!
 
 > e
 [ Secret east-west canyon                             Score: 213  Moves: 190 ]
@@ -1463,7 +1460,6 @@ You are in a secret canyon which here runs east-west.  It crosses over a very ti
 Secret Canyon
 You are in a secret canyon which exits to the north and east.
    The body of a huge green dead dragon is lying off to one side.
-   The dragon is sprawled out on a Persian rug!!
 
 > n
 [ North-south canyon                                  Score: 243  Moves: 231 ]

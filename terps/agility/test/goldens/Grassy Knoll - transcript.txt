@@ -202,12 +202,12 @@ Pergolas.
   Illustrations:   scene
 
 > push camera
-[ Outside the SBD                                      Score: 110   12:30 pm ]
+[ Outside the SBD                                      Score: 105   12:30 pm ]
  The parade is passing by.
 And here's the president. Wait. He's been shot. More shots are ringing out. He's been shot in the head. The limo drives on. As you push the button in this location, the man standing here says, "Hey! You found it! My Camera! Thanks a lot!" And you get a warm, fuzzy feeling inside.
 
 > sw
-[ Pergolas                                             Score: 110   12:32 pm ]
+[ Pergolas                                             Score: 105   12:32 pm ]
  The parade is passing by.
 And here's the president.
 Wait.
@@ -226,7 +226,7 @@ School Book Depository, and to the southwest, there is a grassy knoll.
   Illustrations:   scene
 
 > sw
-[ Grassy Knoll                                         Score: 160   12:33 pm ]
+[ Grassy Knoll                                         Score: 155   12:33 pm ]
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Grassy Knoll
@@ -239,11 +239,11 @@ the east, there is a grassy field. To the south, there is a triple underpass
   Illustrations:   scene
 
 > ask name
-[ Grassy Knoll                                         Score: 210   12:33 pm ]
+[ Grassy Knoll                                         Score: 205   12:33 pm ]
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents. "Don't you recognize me? I'm Dana Wilkins!"
 
 > s
-[ Triple Underpass                                     Score: 210   12:36 pm ]
+[ Triple Underpass                                     Score: 205   12:36 pm ]
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Triple Underpass
@@ -256,7 +256,7 @@ a grassy field to the northeast, and a grassy knoll to the north.
   Illustrations:   scene
 
 > ne
-[ A Grassy Field                                       Score: 210   12:37 pm ]
+[ A Grassy Field                                       Score: 205   12:37 pm ]
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 A Grassy Field
@@ -271,7 +271,7 @@ the southwest, there is a triple underpass.
   Illustrations:   scene
 
 > n
-[ Outside the SBD                                      Score: 210   12:37 pm ]
+[ Outside the SBD                                      Score: 205   12:37 pm ]
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Outside the SBD
@@ -288,7 +288,7 @@ Pergolas.
   Illustrations:   scene
 
 > ne
-[ Elm and Main Street                                  Score: 210   12:39 pm ]
+[ Elm and Main Street                                  Score: 205   12:39 pm ]
 There is pandemonium on the streets, with people running all over the place, cops everywhere arresting people, and even some people who look like Secret Service agents.
 
 Elm and Main Street
@@ -301,7 +301,7 @@ you can go back to Dealy Plaza to the southeast.
   Illustrations:   scene
 
 > get on bus
-[ Paydras and Lamar Street                             Score: 210   12:44 pm ]
+[ Paydras and Lamar Street                             Score: 200   12:44 pm ]
 You get on the Bus, where the driver asks for a quarter. You give it to him, and then the bus goes to Paydras Street and Lamar Street. Then Oswald gets off the bus, as do you. Then Oswald goes to the southeast. You can also go to Dealy Plaza to the southwest.
 
 Paydras and Lamar Street
@@ -312,7 +312,7 @@ to Dealy Plaza.
   Illustrations:   scene
 
 > se
-[ Commerce and Lamar Street.                           Score: 210   12:47 pm ]
+[ Commerce and Lamar Street.                           Score: 200   12:47 pm ]
 
 Commerce and Lamar Street.
  Here, Oswald hails a cab. If you want, you can FOLLOW OSWALD.
@@ -321,7 +321,7 @@ Commerce and Lamar Street.
   Illustrations:   scene
 
 > follow oswald
-[ Beckley and Neely                                    Score: 210   12:54 pm ]
+[ Beckley and Neely                                    Score: 200   12:54 pm ]
 
 Beckley and Neely
  You grab the bottom of the cab, and get out from under it when it gets to
@@ -333,7 +333,7 @@ as well go North and follow him.
   Illustrations:   scene
 
 > n
-[ 1026 North Beckley Ave.                              Score: 210    1:03 pm ]
+[ 1026 North Beckley Ave.                              Score: 200    1:03 pm ]
 
 1026 North Beckley Ave.
  Here, at 1026 North Beckley Ave., is a rooming house. Oswald leaves here and
@@ -343,7 +343,7 @@ goes south. Never even saw you.
   Illustrations:   scene
 
 > s
-[ Davis and Beckley Street                             Score: 210    1:04 pm ]
+[ Davis and Beckley Street                             Score: 200    1:04 pm ]
 
 Davis and Beckley Street
  This is the intersection of Davis and Beckley Street. Oswald went east from
@@ -353,7 +353,7 @@ here.
   Illustrations:   scene
 
 > e
-[ Davis and Commerce Street                            Score: 210    1:05 pm ]
+[ Davis and Commerce Street                            Score: 200    1:05 pm ]
 
 Davis and Commerce Street
  This is the intersection of Davis and Crawford Street. Oswald went southeast
@@ -363,7 +363,7 @@ from here.
   Illustrations:   scene
 
 > se
-[ 10th and Commerce Street                             Score: 210    1:06 pm ]
+[ 10th and Commerce Street                             Score: 200    1:06 pm ]
 
 10th and Commerce Street
  This is the intersection of 10th and Crawford Street. Oswald went northeast
@@ -373,7 +373,7 @@ from here. From the northeast, you can hear gunshots. Great.
   Illustrations:   scene
 
 > ne
-[ 10th St. and Patton Ave.                             Score: 210    1:16 pm ]
+[ 10th St. and Patton Ave.                             Score: 200    1:16 pm ]
 
 10th St. and Patton Ave.
  This is the intersection of 10th St. and Patton Ave. You can see Oswald going
@@ -384,7 +384,7 @@ southeast.
   Illustrations:   scene
 
 > se
-[ Crawford St. and Jefferson Blv                       Score: 210    1:18 pm ]
+[ Crawford St. and Jefferson Blv                       Score: 200    1:18 pm ]
 
 Crawford St. and Jefferson Blv
  This is the intersection of Crawford St. and Jefferson Blvd. Oswald probably
@@ -395,7 +395,7 @@ went southwest from here
   Illustrations:   scene
 
 > sw
-[ Texas Theater                                        Score: 710    1:50 pm ]
+[ Texas Theater                                        Score: 700    1:50 pm ]
 
 Texas Theater
  This is the Texas Theater, where you think you just saw Oswald go into.
@@ -406,7 +406,7 @@ the north, or start heading back to the south.
   Illustrations:   scene
 
 > n
-[ Jail Cell                                            Score: 710    2:30 pm ]
+[ Jail Cell                                            Score: 700    2:30 pm ]
 "Well, since you obviously saw the incident, we have to take you in for questioning," says Officer Bill Cook. And with that, you are taken to jail.
 
 Jail Cell
@@ -418,13 +418,13 @@ is obvious that you will be here for a while.
 
 > z
 [z -> wait]
-[ Game Over.                                           Score: 710    2:30 pm ]
+[ Game Over.                                           Score: 700    2:30 pm ]
 Well, since this is a dark day in the history of America, it will take some time to sort things out. In Addition, it will be a long time, if ever, to prove that the man that you followed killed Kennedy. But you've got a date next weekend with Dana, so things could be worse. Time passes...
 
 Game Over.
    There is a woman here, staring at you.
 
-Your score is 710 (out of 715 possible). You have visited 27 locations (out of 48 in the game)
+Your score is 700 (out of 715 possible). You have visited 27 locations (out of 48 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]
