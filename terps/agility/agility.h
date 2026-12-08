@@ -564,6 +564,9 @@ global integer start_time, delta_time;
 /* ver contains the size of the game, aver indicates its version */
 /*  See the #define's below for details */
 global int ver,aver;  /* ver: 0=unknown, 1=small, 2=big, 4=masters1.5 */
+global int title_anim;  /* Set by read_ttl(): 1 if the title is that of
+			   Cosmoserve 97, which its interpreter typed out
+			   letter by letter; else 0 */
 global long game_sig; /* 2-byte quantity used to identify game files */
                    /* (It's declared long to avoid overflow problems when
 		      computing it) */

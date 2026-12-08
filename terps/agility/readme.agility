@@ -197,7 +197,8 @@ detailed metacommand tracing output.
  --COLORS is not supported, although on some systems equivalent
 functionality is supported in the configuration file.
  --The special title screen effects of the Shades of Gray and Cosmoserve97 
-interpreters aren't duplicated. 
+interpreters are only duplicated by the Glk port; elsewhere the finished
+title is shown.
  --Graphics, sound, and fonts are not supported on all platforms.
 
 

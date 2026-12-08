@@ -319,6 +319,60 @@ static const char *sogauthor[SOGCREDIT]={
   "Cindy \"Nearly Amelia\" Yans"
 };
 
+/* The 1997 re-release came with a newer interpreter (S_RUN.EXE) that
+   prints plainer names, three columns apart, and a last line of its own.
+   The two releases have the same title file, so the game is told by its
+   signature. */
+
+#define SOG97_SIG 0xE16CL
+#define SOG97CREDIT 6
+static const char *sog97author[SOG97CREDIT]={
+  "Mark Baker",
+  "Steve Bauman",
+  "Liz Ellison",
+  "Cindy Yans",
+  "Mike Laskey",
+  "Judith Pintar"
+};
+static const char *sog97last="and Hercules (a CIS GAMERS Forum SysOp)";
+
+/* The 1997 re-release of Cosmoserve has an empty box for a title: its
+   interpreter (C_RUN.EXE) types the title into the box itself, as if at a
+   terminal, and corrects "BBS-Addicted" to "BBS-Enslaved" on the way.
+   These are the lines it leaves behind; the Glk port replays the typing.
+   Positions are relative to the top left corner of the box. */
+
+#define COSBOX_WIDTH 53
+#define COSBOX_HEIGHT 16
+
+static const struct {int row, col; const char *text;} coscredit[]={
+  {5,17,"C O S M O S E R V E"},
+  {6,7,"An Adventure Game for the BBS-Enslaved"},
+  {7,15,"Written by Judith Pintar"},
+  {10,7,"/EXIT"}
+};
+
+static void cosmos97_title(descr_line *buff, int height)
+/* If the title is the empty box of Cosmoserve 97, fill it in */
+{
+  int top, left, i, j;
+  size_t k;
+
+  for(top=1;top<height;top++)  /* Line 0 is COLORS */
+    if (strlen(buff[top])>1) break;
+  if (top+COSBOX_HEIGHT>height+1) return;
+  for(left=0;rspace(buff[top][left]);left++);
+  for(i=2;i<COSBOX_HEIGHT-3;i++) {
+    if (strlen(buff[top+i])<(size_t)left+COSBOX_WIDTH) return;
+    for(j=4;j<COSBOX_WIDTH-5;j++)
+      if (buff[top+i][left+j]!=' ') return;
+  }
+  for(k=0;k<sizeof(coscredit)/sizeof(coscredit[0]);k++)
+    memcpy(buff[top+coscredit[k].row]+left+coscredit[k].col,
+	   coscredit[k].text,strlen(coscredit[k].text));
+  title_anim=1;
+}
+
 static rbool check_dollar(char *s)
 /* Determines if s consists of an empty string with a single dollar sign
  and possibly whitespace */
@@ -339,6 +393,7 @@ descr_line *read_ttl(fc_type fc)
 
   ttlfile=openfile(fc,fTTL,NULL,0);
 		   /* "Warning: Could not open title file '%s'." */ 
+  title_anim=0;
   if (!filevalid(ttlfile,fTTL)) return NULL;
   build_fixchar();
 
@@ -367,10 +422,21 @@ descr_line *read_ttl(fc_type fc)
   } 
   height=i;
 
-  if (aver==AGTCOS && ver==4 && height>=17) /* SOGGY */ 
-    for(i=0;i<SOGCREDIT;i++) 
-      if (strlen(sogauthor[i])+9+i<strlen(buff[i+7]))
-	memcpy(buff[i+7]+9+i,sogauthor[i],strlen(sogauthor[i]));
+  if (aver==AGTCOS && ver==4 && height>=17) { /* SOGGY */
+    if (game_sig==SOG97_SIG) {
+      for(i=0;i<SOG97CREDIT;i++) 
+	if (strlen(sog97author[i])+8+3*i<strlen(buff[i+8]))
+	  memcpy(buff[i+8]+8+3*i,sog97author[i],strlen(sog97author[i]));
+      if (strlen(sog97last)+6<strlen(buff[15]))
+	memcpy(buff[15]+6,sog97last,strlen(sog97last));
+    } else
+      for(i=0;i<SOGCREDIT;i++) 
+	if (strlen(sogauthor[i])+9+i<strlen(buff[i+8]))
+	  memcpy(buff[i+8]+9+i,sogauthor[i],strlen(sogauthor[i]));
+  }
+
+  if (aver==AGTCOS && ver!=4) /* COSMOS */
+    cosmos97_title(buff,height);
 
   return buff;
 }

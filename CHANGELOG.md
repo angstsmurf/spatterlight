@@ -97,6 +97,10 @@
 - Spectrum tapes whose loader gives a CODE block an address of its own (LOAD "" CODE 60000) load it there, not where the block was saved from. In *24 Horas* the font was saved from inside the game, and eight rooms showed garbage instead of their descriptions.
 - Spectrum tapes whose loader points CHARS at a font of its own (POKE 23606/23607) use that font, and symbols the font redraws as accented letters or quotation marks print as them: *24 Horas*'s á é ó ç, *99Y*'s Å Ä Ö Ü, *La Princesa*'s á é ó ú, and the opening quotes of *Fortress of Keler* and *Helm*.
 
+### AGiliTy
+- The 1997 release of *CosmoServe* types its title into the title box letter by letter, as its own interpreter did, when the Delays setting is on. Any key skips the typing. With the setting off the finished title is shown; the box used to be empty.
+- The 1997 release of *Shades of Gray* shows the credits of its own interpreter on the title screen: plain names, Liz Ellison in place of Belisana, and Hercules on a line of his own. In both releases the names start one line lower, as in the originals.
+
 ### General
 - Crunched Commodore 64 games of Scott Adams, TaylorMade and the Quill unpack about 40% faster on average, and a program that never finishes unpacking is given up on sooner: within a tenth of a second instead of up to a quarter of a second.
 - *Winter Wonderland*, a Spectrum game made with Incentive's Graphic Adventure Creator, is no longer taken for a Level 9 game.

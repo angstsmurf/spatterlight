@@ -4359,10 +4359,302 @@ gagt_title_paint (int animate)
 }
 
 /*
+ * The title of the 1997 re-release of Cosmoserve.  Its TTL file holds only
+ * an empty box; the interpreter that came with the game, C_RUN.EXE, types
+ * the title into it as if at a terminal, with a blinking underscore for a
+ * cursor, and goes back to change "BBS-Addicted" into "BBS-Enslaved".
+ *
+ * These are that program's own steps, taken from its code: wait for the
+ * given number of milliseconds (its Delay() arguments), then write the text
+ * at a column and row counted from the top left corner of the box.  Each
+ * step rewrites the whole of the line being typed.  read_ttl() has already
+ * put the finished lines into the box, for when the typing isn't shown.
+ */
+typedef struct {
+  int delay;          /* Milliseconds to wait before writing. */
+  int column, row;    /* Where to write, relative to the box. */
+  const char *text;
+} gagt_title_step_t;
+
+static const gagt_title_step_t GAGT_COSMOS97_TITLE[] = {
+  {300, 16,  7, " C  "},
+  {100, 16,  7, " C _ "},
+  {100, 16,  7, " C O "},
+  {100, 16,  7, " C O _"},
+  {100, 16,  7, " C O S  "},
+  {100, 16,  7, " C O S _ "},
+  {100, 16,  7, " C O S M  "},
+  {100, 16,  7, " C O S M _ "},
+  {100, 16,  7, " C O S M O  "},
+  {100, 16,  7, " C O S M O _ "},
+  {100, 16,  7, " C O S M O S "},
+  {100, 16,  7, " C O S M O S _"},
+  {100, 16,  7, " C O S M O S E  "},
+  {100, 16,  7, " C O S M O S E _ "},
+  {100, 16,  7, " C O S M O S E R  "},
+  {100, 16,  7, " C O S M O S E R _ "},
+  {100, 16,  7, " C O S M O S E R V  "},
+  {100, 16,  7, " C O S M O S E R V _ "},
+  {100, 16,  7, " C O S M O S E R V E "},
+  {300, 36,  7, "_"},
+  {300, 36,  7, " "},
+  {300, 36,  7, "_"},
+  {300, 36,  7, " "},
+  {300, 36,  7, "_"},
+  {300, 36,  7, " "},
+  {300, 36,  7, "_"},
+  {300, 36,  7, " "},
+  {300, 36,  7, "_"},
+  {300, 16,  7, "                      "},
+  {100, 16,  6, " C O S M O S E R V E"},
+  {100,  6,  7, " A_"},
+  {160,  6,  7, " An "},
+  {160,  6,  7, " An _"},
+  {160,  6,  7, " An A "},
+  {160,  6,  7, " An Ad_"},
+  {160,  6,  7, " An Adv "},
+  {160,  6,  7, " An Adve_"},
+  {160,  6,  7, " An Adven "},
+  {160,  6,  7, " An Advent_"},
+  {160,  6,  7, " An Adventu "},
+  {160,  6,  7, " An Adventur_"},
+  {160,  6,  7, " An Adventure  "},
+  {160,  6,  7, " An Adventure _ "},
+  {160,  6,  7, " An Adventure G "},
+  {160,  6,  7, " An Adventure Ga_"},
+  {160,  6,  7, " An Adventure Gam "},
+  {160,  6,  7, " An Adventure Game_"},
+  {160,  6,  7, " An Adventure Game  "},
+  {160,  6,  7, " An Adventure Game f_"},
+  {160,  6,  7, " An Adventure Game fo "},
+  {160,  6,  7, " An Adventure Game for_ "},
+  {160,  6,  7, " An Adventure Game for  "},
+  {160,  6,  7, " An Adventure Game for t_"},
+  {160,  6,  7, " An Adventure Game for th "},
+  {160,  6,  7, " An Adventure Game for the_ "},
+  {160,  6,  7, " An Adventure Game for the   "},
+  {160,  6,  7, " An Adventure Game for the B_"},
+  {160,  6,  7, " An Adventure Game for the BB "},
+  {160,  6,  7, " An Adventure Game for the BBS_"},
+  {160,  6,  7, " An Adventure Game for the BBS- "},
+  {160,  6,  7, " An Adventure Game for the BBS-A_"},
+  {160,  6,  7, " An Adventure Game for the BBS-Ad "},
+  {160,  6,  7, " An Adventure Game for the BBS-Add_"},
+  {160,  6,  7, " An Adventure Game for the BBS-Addi "},
+  {160,  6,  7, " An Adventure Game for the BBS-Addic_"},
+  {160,  6,  7, " An Adventure Game for the BBS-Addict "},
+  {160,  6,  7, " An Adventure Game for the BBS-Addicte_"},
+  {160,  6,  7, " An Adventure Game for the BBS-Addicted "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300,  6,  7, " An Adventure Game for the BBS-Addicte_  "},
+  {300,  6,  7, " An Adventure Game for the BBS-Addict_ "},
+  {300,  6,  7, " An Adventure Game for the BBS-Addic_  "},
+  {300,  6,  7, " An Adventure Game for the BBS-Addi_   "},
+  {300,  6,  7, " An Adventure Game for the BBS-Add_    "},
+  {300,  6,  7, " An Adventure Game for the BBS-Ad_     "},
+  {300,  6,  7, " An Adventure Game for the BBS-A_      "},
+  {300,  6,  7, " An Adventure Game for the BBS-        "},
+  {  0, 37,  7, "_"},
+  {300, 37,  7, " "},
+  {300, 37,  7, "_"},
+  {300,  6,  7, " An Adventure Game for the BBS-E "},
+  {160,  6,  7, " An Adventure Game for the BBS-En_"},
+  {200,  6,  7, " An Adventure Game for the BBS-Ens "},
+  {200,  6,  7, " An Adventure Game for the BBS-Ensl_"},
+  {200,  6,  7, " An Adventure Game for the BBS-Ensla "},
+  {200,  6,  7, " An Adventure Game for the BBS-Enslav_"},
+  {200,  6,  7, " An Adventure Game for the BBS-Enslave "},
+  {200,  6,  7, " An Adventure Game for the BBS-Enslaved_"},
+  {200, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 45,  7, " "},
+  {300, 45,  7, "_"},
+  {300, 16,  6, "                          "},
+  {  0,  6,  7, "                                         "},
+  {100, 16,  5, " C O S M O S E R V E"},
+  {  0,  6,  6, " An Adventure Game for the BBS-Enslaved"},
+  {300, 14,  7, " W "},
+  {160, 14,  7, " Wr_"},
+  {160, 14,  7, " Wri "},
+  {160, 14,  7, " Writ_"},
+  {160, 14,  7, " Writt "},
+  {160, 14,  7, " Writte_"},
+  {160, 14,  7, " Written "},
+  {160, 14,  7, " Written _"},
+  {160, 14,  7, " Written b "},
+  {160, 14,  7, " Written by_"},
+  {160, 14,  7, " Written by  "},
+  {160, 14,  7, " Written by J_"},
+  {160, 14,  7, " Written by Ju "},
+  {160, 14,  7, " Written by Jud_"},
+  {160, 14,  7, " Written by Judi "},
+  {160, 14,  7, " Written by Judit_"},
+  {160, 14,  7, " Written by Judith "},
+  {160, 14,  7, " Written by Judith _"},
+  {160, 14,  7, " Written by Judith P "},
+  {160, 14,  7, " Written by Judith Pi_"},
+  {160, 14,  7, " Written by Judith Pin "},
+  {160, 14,  7, " Written by Judith Pint_"},
+  {160, 14,  7, " Written by Judith Pinta "},
+  {160, 14,  7, " Written by Judith Pintar_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300, 39,  7, "_"},
+  {300, 39,  7, " "},
+  {300,  7, 10, "_"},
+  {300,  7, 10, " "},
+  {300,  7, 10, "_"},
+  {300,  7, 10, " "},
+  {300,  6, 10, " /_"},
+  {200,  6, 10, " /E "},
+  {200,  6, 10, " /EX "},
+  {200,  6, 10, " /EXI "},
+  {200,  6, 10, " /EXIT "},
+  {200,  0,  0, ""},
+};
+
+/*
+ * gagt_title_wait()
+ *
+ * Pause for the given number of milliseconds, halved in DELAY_SHORT mode.
+ * Returns TRUE if the pause ran to completion, or FALSE if the user pressed
+ * a key to skip it.
+ */
+static int
+gagt_title_wait (glui32 milliseconds)
+{
+  event_t event;
+
+  if (gagt_delay_mode == DELAY_SHORT)
+    milliseconds /= 2;
+  if (milliseconds == 0)
+    return TRUE;
+
+  glk_request_char_event (gagt_main_window);
+  glk_request_timer_events (milliseconds);
+  gagt_event_wait_2 (evtype_CharInput, evtype_Timer, &event);
+  glk_request_timer_events (0);
+
+  if (event.type == evtype_CharInput)
+    return FALSE;
+
+  glk_cancel_char_event (gagt_main_window);
+  return TRUE;
+}
+
+/*
+ * gagt_title_type()
+ *
+ * Draw the saved title into the grid window by replaying the steps of a
+ * typed title.  The cells the steps write to are blanked first, then each
+ * step is written both to the grid and to the saved lines, so that a repaint
+ * shows the title as far as it has been typed.  A keypress skips the rest
+ * of the typing and shows the finished title.
+ */
+static void
+gagt_title_type (const gagt_title_step_t *steps, int count)
+{
+  int top, left, step, i, skipped;
+
+  /* Find the top left corner of the box in the saved lines. */
+  for (top = 0; top < gagt_title_line_count; top++)
+    if (!gagt_title_line_is_blank (top))
+      break;
+  if (top == gagt_title_line_count)
+    return;
+  for (left = 0; gagt_title_lines[top][left] == ' '; left++)
+    ;
+
+  /* Take the typed text back out of the box, and draw what remains. */
+  for (step = 0; step < count; step++)
+    {
+      int row = top + steps[step].row;
+
+      for (i = 0; steps[step].text[i] != '\0'; i++)
+        {
+          int column = left + steps[step].column + i;
+
+          if (row < gagt_title_line_count
+              && column < gagt_title_line_length[row])
+            gagt_title_lines[row][column] = ' ';
+        }
+    }
+  gagt_title_paint (FALSE);
+
+  skipped = FALSE;
+  for (step = 0; step < count; step++)
+    {
+      int row = top + steps[step].row;
+
+      if (!skipped)
+        skipped = !gagt_title_wait (steps[step].delay);
+
+      if (row >= gagt_title_line_count)
+        continue;
+
+      if (!skipped)
+        {
+          glk_set_window (gagt_status_window);
+          glk_window_move_cursor (gagt_status_window,
+                                  left + steps[step].column, row);
+        }
+      for (i = 0; steps[step].text[i] != '\0'; i++)
+        {
+          int column = left + steps[step].column + i;
+
+          if (column >= gagt_title_line_length[row])
+            break;
+          gagt_title_lines[row][column] = (unsigned char) steps[step].text[i];
+          if (!skipped)
+            glk_put_char (steps[step].text[i]);
+        }
+      if (!skipped)
+        glk_set_window (gagt_main_window);
+    }
+
+  if (skipped)
+    gagt_title_paint (FALSE);
+}
+
+/*
  * gagt_title_reveal_grid()
  *
  * Show the just-built title box in the status grid window: grow the grid to
- * the title's height, then draw it frame-first and fill in the text.  The
+ * the title's height, then draw it frame-first and fill in the text, or type
+ * it in if it is a title the original interpreter typed.  The
  * grid is collapsed back to the normal status line later, by agt_clrscr(),
  * when the title is dismissed.
  */
@@ -4385,7 +4677,12 @@ gagt_title_reveal_grid (void)
                               gagt_title_line_count, NULL);
 
   gagt_title_animating = TRUE;
-  gagt_title_paint (TRUE);
+  if (title_anim == 1)
+    gagt_title_type (GAGT_COSMOS97_TITLE,
+                     sizeof (GAGT_COSMOS97_TITLE)
+                     / sizeof (GAGT_COSMOS97_TITLE[0]));
+  else
+    gagt_title_paint (TRUE);
   gagt_title_animating = FALSE;
 }
 

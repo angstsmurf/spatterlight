@@ -7,15 +7,15 @@ Loading game...
             ░░ ║     AN ADVENTURE IN BLACK AND WHITE      ║ ▓░░
             ░░ ║                                          ║ ▓░░
             ░░ ║   Created by...                          ║ ▓░░
-            ░░ ║     Mark "Sam" Baker                     ║ ▓░░
-            ░░ ║      Steve "Aaargh" Bauman               ║ ▓░░
-            ░░ ║       Belisana "The" Magnificent         ║ ▓░░
-            ░░ ║        Mike "of Locksley" Laskey         ║ ▓░░
-            ░░ ║         Judith "Teela Brown" Pintar      ║ ▓░░
-            ░░ ║          Hercules "The Loyal" SysOp      ║ ▓░░
-            ░░ ║           Cindy "Nearly Amelia" Yans     ║ ▓░░
             ░░ ║                                          ║ ▓░░
+            ░░ ║    Mark Baker                            ║ ▓░░
+            ░░ ║       Steve Bauman                       ║ ▓░░
+            ░░ ║          Liz Ellison                     ║ ▓░░
+            ░░ ║             Cindy Yans                   ║ ▓░░
+            ░░ ║                Mike Laskey               ║ ▓░░
+            ░░ ║                   Judith Pintar          ║ ▓░░
             ░░ ║                                          ║ ▓░░
+            ░░ ║  and Hercules (a CIS GAMERS Forum SysOp) ║ ▓░░
             ░░ ╚══════════════════════════════════════════╝ ▓░░
             ░░░░▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░
             ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
