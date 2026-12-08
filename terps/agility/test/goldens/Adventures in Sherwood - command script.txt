@@ -1,11 +1,17 @@
-# Partial (50/300): bridge, drawbridge and tax guards, tax collector, the
-# Sheriff and the dungeon jailer, all with the long sword (iron key from the
-# cave -> shiny key -> merchant's back room). Town work is done in day 1/night 1;
-# the castle is entered through the guard's day room at turn 124 (day 2), after
-# the night patrol has left it. Alan A'Dale's healing staff heals between fights.
-# Stops here: the dungeon guards at 285 cannot die under AGiliTy (CMDs 278-280
-# test IsLocated <room 285> <0>, a room in an object slot, which AGiliTy's
-# argvalid rejects), so they block the way to Marion's cell.
+# Win (300/300): bridge, drawbridge and tax guards, tax collector, the
+# Sheriff, the dungeon jailer, all three dungeon-guard fights (35/40/45 HP),
+# Marion's cell, and out through the sewer, all with the long sword.
+# Iron key from the cave -> shiny key (clear flask) -> merchant's back room for
+# the sword; the dark flask in the same warehouse holds the small key to the
+# brewer's shop. Town work is done in day 1/night 1; the castle is entered
+# through the guard's day room at turn 124 (day 2), after the night patrol has
+# left it. Alan A'Dale's healing staff heals between fights (blows need 25 HP).
+# Dungeon: guards killed at 285, then 296 (rusted key on the small keyring
+# opens Marion's cell north of 296), then 285 again. Out by the castle gate,
+# across town to the brewer's shop; "push cover" (the room's special key)
+# drops you into the moat under the drawbridge, avoiding the replacement
+# guards there. Back to the East-West Passage with Marion; the win fires on
+# the next turn (metacommands run before the move).
 x
 
 w
@@ -73,6 +79,9 @@ s
 get clear flask
 break clear flask
 get shiny key
+get dark flask
+break dark flask
+get small key
 n
 n
 extinguish torch
@@ -111,9 +120,6 @@ heal healing staff with healing staff
 heal healing staff with healing staff
 heal healing staff with healing staff
 e
-z
-z
-z
 z
 z
 z
@@ -193,3 +199,87 @@ attack jailer with long sword
 attack jailer with long sword
 attack jailer with long sword
 get small keyring
+n
+w
+w
+n
+n
+n
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+z
+heal healing staff with healing staff
+heal healing staff with healing staff
+heal healing staff with healing staff
+n
+n
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+z
+status
+unlock door with rusted key
+n
+s
+s
+s
+heal healing staff with healing staff
+heal healing staff with healing staff
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+z
+status
+s
+s
+s
+s
+s
+u
+u
+u
+u
+e
+e
+n
+n
+nw
+n
+e
+n
+w
+w
+w
+sw
+nw
+s
+unlock door with small key
+e
+push cover
+ne
+n
+n
+n
+n
+nw
+n
+n
+n
+w
+z

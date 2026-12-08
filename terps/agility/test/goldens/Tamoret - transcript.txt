@@ -252,7 +252,7 @@ Mustering up as much courage as you can, you offer the bone to the dog. The dog 
 [ Sporting Goods Store                                  Score: 15  Moves: 39 ]
 Suddenly the town's sheriff shows up.  He looks you over very carefully and then gruffly says, "We don't particularly care to have strangers in our town.  I suggest you high tail it out of town!  If you stay I will be watching you very closely.  And I best not catch you trying to steal anything."  The sheriff grunts and disappears as quick as he appeared.
 
-You watch the dog very closely in hopes that it may lead you somewhere. The dog seems to be getting angrier.
+You watch the dog very closely in hopes that it may lead you somewhere.
 
 > z
 [z -> wait]

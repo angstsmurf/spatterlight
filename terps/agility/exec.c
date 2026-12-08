@@ -1198,6 +1198,11 @@ void increment_turn(void)
 	    sysmsg(15,"$The_c$$c_name$ seems to be getting angrier.");
 	curr_creat_rec=NULL; /* tmpcreat goes out of scope */
       }
+    else  /* AGT 1.7 animate.pa4: the count starts over whenever the
+	     creature isn't a hostile timed attacker in the player's room
+	     (Adventures in Sherwood's dungeon guards are fought three times
+	     after being moved between rooms 285 and 296) */
+      creature[i].timecounter=0;
 }
 
 

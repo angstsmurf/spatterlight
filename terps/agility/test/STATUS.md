@@ -22,7 +22,7 @@ there; NOWIN games have no reachable win.
 | Sanity Clause | PARTIAL | 12 of 18 locations | Three trips, ending at the Royal Observatory. Missing Tokyo, Western Australia, Christmas Island, New York, Canada, Haiti; trip 3 cannot get home from Danger Island ($10 con artist, no small key from Italy, no translator ring). No solution available. |
 | Witchfinder | PARTIAL | 34/310 | Stops at the Cosy Burrow: "exit" gets the generic refusal before the game's own exit command (suspected command-order issue, open). |
 | Tamoret | PARTIAL | 140/500 | Cross, dog grave, vault, werewolf, sheriff cell, pigeon/statue, coffin ring; forest, lab and boat dock not attempted. |
-| Adventures in Sherwood | PARTIAL | 50/300 | Sheriff and jailer killed before day 2; the dungeon guards were unkillable until the IsLocated fix below; Marion and the win still to do |
+| Adventures in Sherwood | PARTIAL | 75/300 | Sheriff, jailer and the first dungeon-guard fight; two more guard fights (40 and 45 HP), Marion (+50) and the walk out via cistern and sewer (+125) still to do |
 
 ## Suspected AGiliTy bugs found along the way
 
@@ -44,6 +44,7 @@ Notes written down while each route was derived. All were checked against the or
 ## Open interpreter questions (2026-12-08)
 
 - Adventures in Sherwood: the dungeon-guard kill commands (CMD 278-280) test `IsLocated <room 285> 0`. AGiliTy rejected a room as the item (argvalid), so the guards never died. AGT 1.7 (command.pa4 ImmediateLocation) gives 0 for anything not a noun or creature, so the test holds. Fixed in gamedata.c: IsLocated accepts a room as its first argument. No other game changed.
+- Adventures in Sherwood again: a hostile creature's TimeThres count never started over, so the dungeon guards' second fight began with the first fight's count and they killed you mid-fight. AGT 1.7 (animate.pa4) resets it on every turn the creature isn't a hostile timed attacker in the player's room. Fixed in exec.c increment_turn. Only Tamoret changed: one "The dog seems to be getting angrier." line is gone.
 
 - Son of Stagefright: `propose girl` gets "you want to PROPOSE to WHOM?" though the game's commands are `propose girl -> girl`; `propose to girl` works. Probably the verb's own syntax (it wants an object after a preposition); not checked against the runtime.
 
