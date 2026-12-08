@@ -24,7 +24,8 @@
  *   PAUSE 7:  LD HL,font7   LD (CHARS),HL  XOR A     LD (nn),A  RET
  *   PAUSE 8:  LD HL,font8   LD (CHARS),HL  LD A,FFh  LD (nn),A
  *
- * and at start-up, before it calls the PAUSE 7 code, it writes another font
+ * (font8 is 0 where a runner has the PAUSE 7 half alone), and at start-up,
+ * before it calls the PAUSE 7 code, it writes another font
  * over font7 when a test on its database passes:
  *
  *   LD HL,(p)  INC HL  INC HL  INC HL  LD A,(HL)  CP v  JR Z,+15
@@ -72,7 +73,7 @@ static int font_startup_code(int a)
 /* Find the runtime's PAUSE 7 and 8 code and the font it starts in. */
 void font_init(void)
 {
-    int a, i, found = 0;
+    int a, i, found = 0, half = 0;
 
     zx_font7 = zx_font8 = zx_font_var = 0;
     zx_chars_start = zx_chars = zword(23606);
@@ -90,13 +91,22 @@ void font_init(void)
 	    if (i)
 		break;
 	}
+    /* Or a runner with the PAUSE 7 half alone, a font in RAM and its note
+     * in the printer buffer: The Quest for the Holy Something has a delay
+     * where the PAUSE 8 half was. */
+    for (a = 0x5C00; !found && a < 0xFFE0; a++)
+	if (zmem(a) == 0x21 && zmem(a + 2) >= 0x5C && zmem(a + 3) == 0x22
+	    && zmem(a + 4) == 0x36 && zmem(a + 5) == 0x5C
+	    && zmem(a + 6) == 0xAF && zmem(a + 7) == 0x32
+	    && zmem(a + 9) == 0x5B && zmem(a + 10) == 0xC9)
+	    found = a, half = 1;
     if (!found)
 	return;
     a = found;
     zx_font7 = zword(a + 1);
-    zx_font8 = zword(a + 12);
+    zx_font8 = half ? 0 : zword(a + 12);
     zx_font_var = zword(a + 8);
-    if (!zx_font8)
+    if (!half && !zx_font8)
 	return;
     i = font_startup_code(a);
     if (i && zmem(zword(i + 1) + 3) != zmem(i + 8) && zmem(zword(i + 12)) == 2)

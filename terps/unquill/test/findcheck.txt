@@ -815,7 +815,7 @@
    header udg 6adc sys cbc6 vocab cd5a dict 6bb0 loc 9819 obj 7fb4 msg c807 conn ccea pos cfc6 map d007 proc 780b resp 7335
    counts obj 64 loc 56 msg 106 sys 32 carry 4 early 0 0 0 colours 39
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 2094ba54 screen d17edd01
+   memory e8d6ca4d screen d17edd01
   dump 1 61157f5f83d491dc4ee6e5d7e0a0ea54e7bbd963aa87de650de87ba24817f2eb
 0d92a7ad3e9c39a6ed9e11e3acd7aae2d6ff345b545c1faa3479e93f88068f16 zxdb/0006036 Bored of the Rings/r3/Bored Of The Rings - Side 2 (GI Games).tzx
   Quill signature found.
@@ -1232,7 +1232,7 @@
    header udg 6adc sys d2b4 vocab d3ec dict 6bb0 loc b1db obj 7b8b msg cefd conn d394 pos d748 map d789 proc 777d resp 7266
    counts obj 64 loc 44 msg 149 sys 32 carry 10 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 6faf4de1 screen 00000000
+   memory 12e25e19 screen 00000000
   dump 1 fbd4057bda8653f3282750990a3730f3a2811e8338e7fed1fd7cf73dfd764657
 1499940a0f4adb5b49ca417d4b9eb998670b6e7a549c5c8da5197216ccae0713 zxdb/0027885 Forest of Evil/Forest Of Evil.z80
   Quill signature found.
@@ -2720,8 +2720,8 @@
    header udg 6adc sys a672 vocab a79f dict 6bb0 loc 84bf obj 7302 msg a3e7 conn a75d pos aa24 map aa3b proc 70a8 resp 6ef0
    counts obj 22 loc 33 msg 72 sys 32 carry 4 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 3dd33b3f screen 00000000
-  dump 1 adf6510f696fbaea64f97ef86583c2a56a328553b4551c837c864290c8407d31
+   memory a27c6643 screen 00000000
+  dump 1 59f60c864c8ba7fcf9d04325bd3f818710ff6fbb112518eabf466731aa6cb6cb
 2fc57f553d38fa627d429e854e32e0c5de0a1be443992c80a16acf72d73bc197 c64quill/gb64/DESERTIS_11490_01/DESERTIS.T64
   .t64 C64 Quill game loaded.
   part 1/1 tape arch c64 base 0000 size ffff dbver 5
@@ -2878,7 +2878,7 @@
    header udg 6adc sys dec9 vocab e035 dict 6bb0 loc a28a obj 7f74 msg d829 conn dfcd pos e2c4 map e2ef proc 7baf resp 76cf
    counts obj 42 loc 52 msg 120 sys 32 carry 6 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 6dd667f1 screen a387ad90
+   memory 365c0b97 screen a387ad90
   dump 1 7b6c3f908a809913427c70dc41e1b80c97ed59aea88ebe89ac7ab7b9c81ee72d
 3280b30b7645cdcc8b74ee85ef8c5cba82908519c5d4185ec065361241ca9353 zxdb/0039215 The Forest of Shadows/ForestOfShadowsThe.tzx
   Quill signature found.
@@ -3103,7 +3103,7 @@
    header udg 6adc sys d91b vocab da12 dict 6bb0 loc ad77 obj 7b24 msg d4f2 conn d9c8 pos dd0f map dd40 proc 787a resp 736c
    counts obj 48 loc 37 msg 162 sys 32 carry 9 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 2c35c53d screen 00000000
+   memory 0f04d7f5 screen 00000000
   dump 1 45dfdb8b1b4dea004abd4ea8e1d3da3c1420ad823b079a6adb5fd24aa6945a3d
 357b1e9a54164afc7a0fc8b587af577509e0039fe9cf433f93350a1da1bd4f10 c64quill/gb64-other/BUGSY_01168_02/BUGSY.D64
   .d64 C64 Quill game loaded from "BUGSY P.1".
@@ -3155,7 +3155,7 @@
    header udg 6933 sys 69db vocab e3fb dict 0000 loc b2ff obj 7e81 msg e15f conn e377 pos e63f map 0000 proc 7b87 resp 76b1
    counts obj 29 loc 66 msg 106 sys 0 carry 5 early 0 0 0 colours 09
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 9b4855fe screen be50a160
+   memory 259eb22a screen be50a160
   dump 1 e6d84c5a71cec0fa7ae06019116c8bfb52e3db993c71d6f60e67356b5655650f
 36450c8f4c64f7b471494151a5ba6603556e99851573b42bef1729c32a3ad467 zxdb/0010580 Magical Mystery Tour/Magical Mystery Tour - Revised.tzx
   Quill signature found.
@@ -3333,7 +3333,7 @@
    counts obj 86 loc 172 msg 215 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 23441f46 screen 00000000
-  dump 1 3b996f92675412a6cb0d7bc4d074a156f177e4de82a77aac95060bdb26cab821
+  dump 1 b6cbe8771cde705b844a544bf39ce678bc93bfd73426c6c9fbe67106728f3443
 3a64e48ed771b633f4b35d6346aa395ed6f6cb8554c23939d5d61705a18f4fc8 zxdb/0006116 The Crystal Frog/The Crystal Frog - Alternate.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -3537,8 +3537,8 @@
    header udg 6adc sys dc82 vocab e167 dict 6bb0 loc c3cd obj 9437 msg d869 conn e07d pos e428 map e47b proc 8899 resp 7dc3
    counts obj 82 loc 117 msg 118 sys 32 carry 5 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory d6c41032 screen 05a887d7
-  dump 1 e70449f2b3ca4cd9884056f043af6d8442e085b46506a188200a00d215a4adf4
+   memory 8c4a20c1 screen 05a887d7
+  dump 1 2c976833f4021974a41698a8240feb935f9da2ad060948d54da4523d6b582bb6
 3ddf9d3f0c30ee826cf824dcbee4286de7db42163396f48ce2cc8a09156c4596 cpcquill/tosec_dsk/Jason of the Argonauts _1990__Simon Avery_/Jason of the Argonauts (1990)(Simon Avery).dsk
   .dsk disk image loaded.
   part 1/1 disk arch cpc base 1b00 size a500 dbver 10
@@ -4171,8 +4171,8 @@
    header udg 6adc sys ad6a vocab aebb dict 6bb0 loc 9441 obj 700e msg aa9a conn ae75 pos b091 map b0a0 proc 6efb resp 6d99
    counts obj 14 loc 35 msg 45 sys 32 carry 5 early 0 0 0 colours 09
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 25d1a673 screen 00000000
-  dump 1 f1d47970df0069d80c6fa3ccd5978a03466571964ce8f80bb2f64777acdcc549
+   memory 6e374540 screen 00000000
+  dump 1 93a379048a905839f001334a1e010a877c70a3929603bc04baf014448a84ca8c
 4a2889ab7a19050db55533144f9650333fc0f7d0ea4ee27ab2e981ca5b867950 c64quill/gb64/MANSIONQ_11249_01/MANSIONQ.T64
   .t64 C64 Quill game loaded.
   part 1/1 tape arch c64 base 0000 size ffff dbver 5
@@ -4653,7 +4653,7 @@
    counts obj 86 loc 172 msg 221 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 896468d5 screen 404e7b1c
-  dump 1 3e95dd4d63629895369c835e1bfd8ae5cd2174e2094e43f5f18a57be28bd75d2
+  dump 1 60c9b67293fc028e80651193dafe1b939761a727b0cee3d2b4f8d87919bc7f60
 52ef11eeab7650fed61ca93a3fd9f952808960aea625105647087cbb849ca83c zxdb/0010840 The Jewels of Honour/r1/The Jewels Of Honour - Part 2 (Global).tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -4661,7 +4661,7 @@
    header udg 6adc sys d2ef vocab d427 dict 6bb0 loc b1db obj 7b8b msg cefd conn d3cf pos d77e map d7bf proc 777d resp 7266
    counts obj 64 loc 44 msg 149 sys 32 carry 10 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 50c88c3a screen 00000000
+   memory 5f74f292 screen 00000000
   dump 1 816a8a5db2f635c6cfccd9088317381eb57c199e81b29e6c53cc7e176b3f48e7
 52f63561cd3f5ca96748549febc288979a4914f818c1f945c524dff9adcae23b c64quill/gb64/ESCAPING_22872_01/ESCAPING.T64
   .t64 C64 Quill game loaded.
@@ -4839,7 +4839,7 @@
    header udg 6adc sys bc20 vocab be5b dict 6bb0 loc a730 obj 96e7 msg b985 conn bda5 pos c284 map c2f4 proc 8f9e resp 83d6
    counts obj 111 loc 91 msg 211 sys 32 carry 6 early 0 0 0 colours 01
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 8b8cee93 screen 00000000
+   memory 4772dab7 screen 00000000
   dump 1 74731f2a565b97c817a30c9068c073734395f23682b761be18cfb8938de8368d
 5639f16599435417ad5c1779fda0b233747cf2297332218755b137a90fe98d5b zxdb/0010750 Countdown/Countdown (Carol And Paul Bradbury) - Alternate.tzx
   Quill signature found.
@@ -5086,7 +5086,7 @@
    counts obj 86 loc 172 msg 221 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 80c3c909 screen 318ca7e9
-  dump 1 3e95dd4d63629895369c835e1bfd8ae5cd2174e2094e43f5f18a57be28bd75d2
+  dump 1 60c9b67293fc028e80651193dafe1b939761a727b0cee3d2b4f8d87919bc7f60
 596c20dd38ef4ca203cb81d4251ed60b35466b773e514ceaed06d2075dc0bf60 zxdb/0010836 Jason and the Golden Fleece/Jason & The Golden Fleece - Alternate.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -6293,8 +6293,8 @@
    header udg 6933 sys 69db vocab e287 dict 0000 loc a8a4 obj 9065 msg dfd5 conn e227 pos e5b1 map 0000 proc 879e resp 7816
    counts obj 75 loc 48 msg 198 sys 0 carry 15 early 0 0 0 colours 39
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 0e8df6a3 screen 00000000
-  dump 1 951439e29b9fd17df3abc023fc195c1817917b774b012d75ff526f67458ff5b1
+   memory a763efd3 screen 00000000
+  dump 1 8e4e5f64db33d05640f412398c49c5680c964b4e6ab7c7b0fecb27b1b0a65b81
 707d1707ad741ae995b13f72edf7e66a7209c4e58a3cbc619be763c4a7ac7050 zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 2 - Side 1.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -6592,7 +6592,7 @@
    header udg 6adc sys c918 vocab cae4 dict 6bb0 loc a412 obj 7e0f msg c644 conn ca64 pos cdb4 map ce07 proc 770d resp 7318
    counts obj 82 loc 64 msg 81 sys 32 carry 10 early 0 0 0 colours 38
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 8194f93b screen bc3936f8
+   memory 3119bb99 screen bc3936f8
   dump 1 4b92276140cc281f73c72b9685a88bc5d271548b0c9d20b30ebc2b5af82fc40c
 759772918dca6486bd7423ebd282045db90426bc9782c7ca3d1a8ccc9aa73b26 zxdb/0009729 The Fantasy/Fantasy - Part 1.tzx
   Quill signature found.
@@ -6685,7 +6685,7 @@
    counts obj 86 loc 172 msg 221 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 994be17d screen 00000000
-  dump 1 9e16250fc2e9b82687737eb145bd3472999e9b1c4f790cfeaa9f09802c1d377a
+  dump 1 4d4f4183e81ed2f6944bbb2662d6bf67c7a21b5b3282962a3f8999aee8597f83
 7727bfc95b74a62698a44f521b4b4f51cdb56903b95a3d436056ba83e40292b6 zxdb/0006002 Behold Atlantis/Behold Atlantis - Alternate.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -6781,8 +6781,8 @@
    header udg 6933 sys 69db vocab e18d dict 0000 loc a88b obj 8c87 msg de69 conn e111 pos e575 map 0000 proc 8705 resp 7bdc
    counts obj 50 loc 62 msg 207 sys 0 carry 6 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 0d4b58c2 screen 27ac77c6
-  dump 1 1626987a16b46cdfadf696b986098c0882f92d5967f399e7c025a0f6baa39810
+   memory bdb11ba7 screen 27ac77c6
+  dump 1 684e8ca890735163179c7646f8d6fadb7ccfd6620deb8ac9c73001ed7598bc00
 79429c73f715556a60edf01fdf719a2f57124e48dac75ef61232bf5e18788ec0 cpcquill/tosec2012/Robot-PD 16104 _19xx__Robot-PD__Disk 1 of 2_/Robot-PD 16104 (19xx)(Robot-PD)(Disk 1 of 2).dsk
   .dsk disk image loaded.
   part 1/1 disk arch cpc base 1b00 size a500 dbver 10
@@ -7788,8 +7788,8 @@
    header udg 6adc sys dc82 vocab e167 dict 6bb0 loc c3cd obj 9437 msg d869 conn e07d pos e428 map e47b proc 8899 resp 7dc3
    counts obj 82 loc 117 msg 118 sys 32 carry 5 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory d6c41032 screen 05a887d7
-  dump 1 4288541a5a908b86c1f9dd33f0bc11ddd880cf2f12be50bc51f3e37207dd5f81
+   memory 8c4a20c1 screen 05a887d7
+  dump 1 d66be0e4e661eeec6c3d65e2c35a325dfac7230b0904bd71a8900f3ee72fc8f5
 8a01f36e815f7661b70602ef109da7edc8a637f08476268fca1db9fbdd594e0e c64quill/gb64/INTOMYST_10397_01/INTOMYST.T64
   .t64 C64 Quill game loaded.
   part 1/1 tape arch c64 base 0000 size ffff dbver 5
@@ -7901,7 +7901,7 @@
    header udg 6adc sys da17 vocab db0e dict 6bb0 loc ae2c obj 7b1a msg d5a7 conn dac4 pos de06 map de37 proc 7874 resp 736c
    counts obj 48 loc 37 msg 162 sys 32 carry 9 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 3c6bc9b9 screen 00000000
+   memory d59af731 screen 00000000
   dump 1 340a7554b2aeff2fde078d3f615af7f3b4b65e2d7fad287b2e95d0dd5723bf39
 8c0282d3ac16895c8e4311ed4c15e0373b2dbbc10d0b39058eae7cef97498b36 zxdb/0006754 Ocean Dancer/The Ocean Dancer.tzx
   Quill signature found.
@@ -8579,7 +8579,7 @@
    header udg 6933 sys 69db vocab e245 dict 0000 loc a1c0 obj 85c8 msg dea7 conn e1d9 pos e65a map 0000 proc 820d resp 7888
    counts obj 26 loc 54 msg 178 sys 0 carry 11 early 0 0 0 colours 0f
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 6f646a84 screen 00000000
+   memory 8e660cd7 screen 00000000
   dump 1 5cb29e02fe1dc162179ce16cb167c353f2dd4aaff5f71a742ea78f54d7e08aa5
 9a2090ce118b1d7888dc694b63f6297f19bf759591c3fa2f9bb468494c432976 48K/Craig D/MHUNT.SNA
   Quill signature found.
@@ -8749,7 +8749,7 @@
    header udg 6adc sys a136 vocab a226 dict 6bb0 loc 88b2 obj 76ea msg 9e5e conn a1ea pos a492 map a4b0 proc 743f resp 70fc
    counts obj 29 loc 30 msg 88 sys 32 carry 3 early 0 0 0 colours 38
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 135c5373 screen f71961b5
+   memory 78e5f4e0 screen f71961b5
   dump 1 bea02caf8d5267e0f3e1894739d10afe20c150934c26a6fea145efb3494b43fb
 9b8e1dd0acfbff4f6f04e3f118cdcfb68ac01283f5de93ea65cfc7328686263e zxdb/0035098 The Quest for the Sacred Flame of Hestia/QuestForTheSacredFlameOfHestiaThe.tzx
   Quill signature found.
@@ -8758,7 +8758,7 @@
    header udg 6adc sys dec9 vocab e035 dict 6bb0 loc a28a obj 7f74 msg d829 conn dfcd pos e2c4 map e2ef proc 7baf resp 76cf
    counts obj 42 loc 52 msg 120 sys 32 carry 6 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 6dd667f1 screen a387ad90
+   memory 365c0b97 screen a387ad90
   dump 1 c0f2ac3a3ed0bcd1e6e08c8c4f650a94ae059f90944ba79785f5c32fd3eca1f1
 9c4276e49b4cd4f8590fb749129938070a436f3b2eb607a339556e28c3f163db zxdb/0010893 The Pentacle/The Penticle.tzx
   Quill signature found.
@@ -8890,17 +8890,17 @@
    header udg 6adc sys b8e4 vocab bb4a dict 6bb0 loc 9675 obj 7357 msg b4e8 conn bac2 pos be56 map be70 proc 7106 resp 6dc4
    counts obj 25 loc 68 msg 77 sys 32 carry 4 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 912c60b3 screen 00000000
+   memory 1e8d595b screen 00000000
   part 2/3 disk arch zx base 5c00 size a400 dbver 10
    header udg 6adc sys bd6f vocab bf53 dict 6bb0 loc 96c3 obj 76c8 msg b92d conn becb pos c3c2 map c3e4 proc 73fd resp 6f93
    counts obj 33 loc 68 msg 110 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 6d72593a screen 00000000
+   memory def0d08c screen 00000000
   part 3/3 disk arch zx base 5c00 size a400 dbver 10
    header udg 6adc sys d13e vocab d3b5 dict 6bb0 loc a3c6 obj 7836 msg cd3d conn d313 pos d824 map d842 proc 7537 resp 70b9
    counts obj 29 loc 81 msg 112 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 86d75b25 screen 00000000
+   memory 8b613b09 screen 00000000
   dump 1 1ea291d97ae1103f8f9c2df93f351ae482d0fb2f6eeda46ebb0dcaf1a0577895
   dump 2 44cfdd7d26057b7caab6a79588b2f4ebbf9ffa156306865141191b2944dc32c8
   dump 3 bba85bab3244b6111f0a9c5ce825b3769908bc0d6cd085cb98b3935acfbefec4
@@ -9926,7 +9926,7 @@ b5decb5cb940461f241f029f25393a4adb6ba32a23a37d195bd72921e20c7b05 tartan/The Prin
    header udg 6adc sys bc20 vocab be5b dict 6bb0 loc a730 obj 96e7 msg b985 conn bda5 pos c284 map c2f4 proc 8f9e resp 83d6
    counts obj 111 loc 91 msg 211 sys 32 carry 6 early 0 0 0 colours 01
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 8b8cee93 screen 00000000
+   memory 4772dab7 screen 00000000
   dump 1 9c031318a55cf8bb4aa62422d9992c3af75944fe04e5cf7799f12fe1c9e2a787
 b5f16924b6c4b6aedd06835198be6f3b169a919cd8d9529f46187c11039ccf37 river/MUTANT_1.TAP
   Quill signature found.
@@ -10360,7 +10360,7 @@ bc39f68fe9ca0df198a4d7db53cb93f130f2447d7fc24bdf6e5f029a1d36f62a zenobi/Quest Fo
    counts obj 86 loc 172 msg 215 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 7e75f31d screen 28445808
-  dump 1 a58ab3aea6a16baaba2f037f21a1e25d7c6ff480039f2e6b90722265c46dc0b2
+  dump 1 bca1fcea7801d9ee183467acab83a7f702b2755145ee646fb29aad6a828ef76f
 bc3c1a0f3ac56a4795c3a8109134825d4df6b6ec9f369e2b52f47e0603f18ad9 zxdb/0027167 Ted Barret_ Lager/Lager.tap
   Quill signature found.
   .tap tape image loaded.
@@ -10412,8 +10412,8 @@ bcb5d98c8ddb86fd290e5afc5dfc7ebc520a593e83114b8f786bb26e87d68381 zxdb/0006220 Dr
    header udg 6933 sys 69db vocab d7ba dict 0000 loc c22e obj 81f5 msg d3ab conn d6a8 pos da21 map 0000 proc 7c77 resp 76af
    counts obj 70 loc 137 msg 82 sys 0 carry 4 early 0 0 0 colours 05
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 2b62eedb screen 00000000
-  dump 1 afd0b2dada1503fdac5bad4b60353974e995462db1578d21392a5b08c4278c2c
+   memory e29af219 screen 00000000
+  dump 1 8a0996c2591a616dda3e3c13087a850c44f0b67fde6a4ca8d953cd4cd69d3a7c
 bd0b751a75469bfc0867e02ce52cfc7113f1dc9795fc547b127295c3d2cc119a central/Murder + Father of Darkness Side 1.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -10632,8 +10632,8 @@ c1cb0de9f97361041234aab41ff10450e6918144fc5357cfac44bd07d2652d7a zxdb/0042071 Ol
    header udg 6adc sys d01f vocab d29b dict 6bb0 loc 9f75 obj 866d msg cb5b conn d1c3 pos d543 map d58a proc 800d resp 77f0
    counts obj 70 loc 108 msg 153 sys 32 carry 7 early 0 0 0 colours 01
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 336c3c8e screen 00000000
-  dump 1 c9c7fc11a03f5de74a9c31831772146e22fa103960f19718bb6b7bf7127485d6
+   memory b088a146 screen 00000000
+  dump 1 2bf070f65f767cab27245f2394c08d4e007df577f864608c17c96bce4bb5a2e0
 c1d1773850aa85c1a5e23a058f1a96819b79c82dd009daf7696823a23a233bec zxdb/0006113 The Crown of Ramhotep/CrownOfRamhotepThe.tzx
   Quill signature found.
   .tzx tape image loaded.
@@ -10987,7 +10987,7 @@ ca1a3cffbeb862838eccc17f92300f13319a3e71f520eb1af43f831034b986d6 zxdb/0006746 No
    header udg 6adc sys c2b1 vocab c509 dict 6bb0 loc b071 obj 8b99 msg c020 conn c471 pos c860 map c8b0 proc 861c resp 7d3f
    counts obj 79 loc 76 msg 99 sys 32 carry 5 early 0 0 0 colours 06
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 30d63c7c screen 920dc37c
+   memory 2d04215b screen 920dc37c
   dump 1 5580acc591fe8b9b6147051801e24a8e41bf75b5750ca70552628b66b37fd040
 ca25fa04265c5257ac42e5718a4e9f8b3897a5e127855b6b3c45ff70c581ab9a zxdb/0015431 Robo-City/Robo City.z80
   Quill signature found.
@@ -11267,7 +11267,7 @@ cf8fc52b67251a4d93048eacab1ee79fc98e62eb38f6794700ed7eaacb7d2518 TowerOfDespair/
    header udg 6933 sys 69db vocab db6f dict 0000 loc a1e2 obj 856e msg d797 conn db07 pos df6b map 0000 proc 81f1 resp 79de
    counts obj 22 loc 52 msg 148 sys 0 carry 11 early 0 0 0 colours 0f
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory cb5f4680 screen 8174a541
+   memory 532fe17c screen 8174a541
   dump 1 9922a32108608d5c9487da1322ae8065257099f40288765b2db766da53b2db18
 cfa29f66d2644d5c9b19dc6af141c01218758b9378c070c1437b01dff08df733 zxdb/0006164 Denis through the Drinking Glass/Denis Through The Drinking Glass - Alternate.tzx
   Quill signature found.
@@ -11294,7 +11294,7 @@ cffc951327eed9cf32d6abb5614ec8293c27031943fa5113720dc9e23b6151f4 zxdb/0017548 Th
    header udg 6adc sys d0ec vocab d32e dict 6bb0 loc a3eb obj 7f65 msg cd71 conn d2aa pos d559 map d58f proc 773a resp 7311
    counts obj 53 loc 66 msg 89 sys 32 carry 5 early 0 0 0 colours 39
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 0ea77efb screen 5ef7b319
+   memory b9457b32 screen 5ef7b319
   dump 1 640dc61204ac57b57acbb6eb2800a939690f3a93324c8fce0b776b269bc2d3cc
 d0102a4c6bf44c846b0b03539a13287887d5e9d3f83134d005bc311f4f1901e1 zxdb/0005946 Alter Earth/ALTEARTH.Z80
   Quill signature found.
@@ -11500,8 +11500,8 @@ d402608df33688d64511d3e6d7535dca014cae5ee036b27c78729dc5b9e6cf65 zxdb/0006220 Dr
    header udg 6933 sys 69db vocab d7ba dict 0000 loc c22e obj 81f5 msg d3ab conn d6a8 pos da21 map 0000 proc 7c77 resp 76af
    counts obj 70 loc 137 msg 82 sys 0 carry 4 early 0 0 0 colours 05
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 2b62eedb screen 20d6d5c6
-  dump 1 2f27bc9731f4a26ebd19bfe8c3f1c50cb41909cf6c196c89d64872b0b059b422
+   memory e29af219 screen 20d6d5c6
+  dump 1 63f6b66f72237fa52309fe899049cdcbdde13a87371b6592ad9fede2d3a3fd26
 d4347e4472e58df18e83f2b749011c47d8bd062643548f976be5ad595a76834c zxdb/0006006 Beyond El Dorado/BEYONDEL.Z80
   Quill signature found.
   .z80 snapshot loaded.
@@ -11985,7 +11985,7 @@ de62a5f3375fe49a491b3bb64e1c07bfacd32f6db5846839c469b5f87dc36acf zxdb/0006980 Sk
    header udg 6adc sys de4f vocab df8d dict 6bb0 loc 9ec6 obj 7a2b msg d9c7 conn df39 pos e39d map e3b5 proc 76db resp 7282
    counts obj 23 loc 42 msg 137 sys 32 carry 20 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 0f604622 screen 6a6b547a
+   memory 1cfb6ab3 screen 6a6b547a
   dump 1 c631934fc73850e47416cca1b6b0ad91ec7f872f8ef6b9a0343f2b231e33d5e4
 def46a5c26b152f2ec854a42a408d32bb3d32253ca9027785f5d309bebefefb7 cpcquill/cdt_collection/Prison Blues _E_/Prison Blues (E).cdt
   .cdt tape image loaded.
@@ -12307,7 +12307,7 @@ e4f4044ed7072c34d9ddb00e8f1b26a8c91a6ddf788cc1942d78c27298946a8f TowerOfDespair/
    header udg 6933 sys 69db vocab db6f dict 0000 loc a1e2 obj 856e msg d797 conn db07 pos df6b map 0000 proc 81f1 resp 79de
    counts obj 22 loc 52 msg 148 sys 0 carry 11 early 0 0 0 colours 0f
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory cb5f4680 screen 8174a541
+   memory 532fe17c screen 8174a541
   dump 1 b2a5d48e54d967d1efbfad7c41e2d7801d203c833c3d85a289bbc7445b1bb61d
 e506c04fb86c7120d6638a338b4474c1bc9a47ac2b76f6446a43e2b3599df4cb cpcquill/tosec_dsk/Island of Chaos _1990__The Guild__GB_/Island of Chaos (1990)(The Guild)(GB).dsk
   .dsk disk image loaded.
@@ -13406,7 +13406,7 @@ fbd904ea428d4e8d58b7391b87692742f840d134adcdfc1d1b7bef90c544b4f9 zxdb/0006980 Sk
    header udg 6adc sys de4f vocab df8d dict 6bb0 loc 9ec6 obj 7a2b msg d9c7 conn df39 pos e39d map e3b5 proc 76db resp 7282
    counts obj 23 loc 42 msg 137 sys 32 carry 20 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory 0f604622 screen ea260753
+   memory 1cfb6ab3 screen ea260753
   dump 1 c631934fc73850e47416cca1b6b0ad91ec7f872f8ef6b9a0343f2b231e33d5e4
 fbdd66e4962eb59c5f7aa3a135681d7018c4c08fcfcdb824ed1d02a590365d17 zxdb/0007064 The Swamp/THESWAMP.TAP
   Quill signature found.
@@ -13602,7 +13602,7 @@ ff90b6fd089953e75ece127b6210830cce6a5ea97521aed22225c74b69f3f08c zenobi/Quest Fo
    counts obj 86 loc 172 msg 215 sys 32 carry 254 early 0 0 0 colours 07
    runner pause 1 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
    memory 7e75f31d screen 28445808
-  dump 1 a58ab3aea6a16baaba2f037f21a1e25d7c6ff480039f2e6b90722265c46dc0b2
+  dump 1 bca1fcea7801d9ee183467acab83a7f702b2755145ee646fb29aad6a828ef76f
 ff97780c723483f6d3982f4e08235abb8f28999101de1276ddf52009456c4513 zxdb/0027168 Morris Weaver_ Vuoto Mentale/VuotoMentale.tap
   Quill signature found.
   .tap tape image loaded.

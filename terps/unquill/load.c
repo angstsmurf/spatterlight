@@ -89,6 +89,7 @@ static void load_z80(struct loading *ld)
     }
 
     memcpy(game->img + 0x4000, uncompressed, 0xC000);
+    zx_snapshot_chars(game->img);
 
     /* Keep the SCREEN$ (display file at 0x4000, i.e. the first 6912 bytes of
      * the decompressed image) so it can be shown as a loading-screen title. */
@@ -360,6 +361,8 @@ static void load_snapshot(struct loading *ld)
 	&& (fseek(f, seekpos - (base - lo), SEEK_SET)
 	    || fread(game->img + lo, base - lo, 1, f) != 1))
 	memset(game->img + lo, 0, base - lo);
+    if (game->arch == ARCH_SPECTRUM)
+	zx_snapshot_chars(game->img);
 }
 
 int cpc_found(void *ctx, const uchar *img)

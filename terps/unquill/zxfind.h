@@ -122,6 +122,13 @@ int zx_basic_code_loads(const uint8_t *prog, size_t len, size_t vars,
 void zx_basic_chars(const uint8_t *prog, size_t len, size_t vars,
 		    int chars[2]);
 
+/* Whether CHARS as `chars` would point at a font in the 64K `img`. */
+int zx_font_fits(const uint8_t *img, unsigned chars);
+
+/* Set CHARS in a snapshot that has the ROM's, as the BASIC loader still
+ * in it would, if that points at a font. */
+void zx_snapshot_chars(uint8_t *img);
+
 /* The most parts a tape or disk is taken to hold. */
 #define ZX_TAPE_PARTS_MAX 16
 

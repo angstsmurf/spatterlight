@@ -526,11 +526,32 @@ int zx_basic_code_loads(const uchar *prog, size_t len, size_t vars,
     return n;
 }
 
+/* A number a BASIC line gives at *k, written out (its digits, then the
+ * hidden five-byte form) or as VAL "digits", which saves the five bytes:
+ * Colossal Cave's loader has POKE VAL "23606", VAL "120". Returns 0 if
+ * there is none, else 1 with *k after it. */
+static int basic_number(const uchar *prog, size_t *k, size_t end, long *v)
+{
+    size_t at = *k;
+    int val = at + 1 < end && prog[at] == 0xB0 && prog[at + 1] == '"';
+
+    if (val)
+	at += 2;
+    if (at >= end || prog[at] < '0' || prog[at] > '9')
+	return 0;
+    *v = 0;
+    while (at < end && prog[at] >= '0' && prog[at] <= '9' && *v < 100000)
+	*v = *v * 10 + (prog[at++] - '0');
+    if (at >= end || prog[at] != (val ? '"' : 0x0E) || at + (val ? 1 : 6) > end)
+	return 0;
+    *k = at + (val ? 1 : 6);
+    return 1;
+}
+
 /* A tape gives no system variables, so a loader that points CHARS at a font
  * of its own, POKE 23606,lo and POKE 23607,hi (24 Horas: 96 and 233; 99Y
  * only the high byte, 200), has the pokes noted in chars[0] (low) and
- * chars[1] (high), for the image once the game's own loader is known: as
- * numbers written out, which is how they are. */
+ * chars[1] (high), for the image once the game's own loader is known. */
 void zx_basic_chars(const uchar *prog, size_t len, size_t vars,
 		    int chars[2])
 {
@@ -555,20 +576,52 @@ void zx_basic_chars(const uchar *prog, size_t len, size_t vars,
 		break;
 	    if (prog[i] != 0xF4)		/* POKE */
 		continue;
-	    while (k < end && prog[k] >= '0' && prog[k] <= '9')
-		addr = addr * 10 + (prog[k++] - '0');
-	    if ((addr != 23606 && addr != 23607) || k + 6 >= end
-		|| prog[k] != 0x0E)
+	    if (!basic_number(prog, &k, end, &addr)
+		|| (addr != 23606 && addr != 23607)
+		|| k >= end || prog[k++] != ','
+		|| !basic_number(prog, &k, end, &v) || v > 255)
 		continue;
-	    k += 6;
-	    if (prog[k++] != ',' || k >= end || prog[k] < '0' || prog[k] > '9')
-		continue;
-	    while (k < end && prog[k] >= '0' && prog[k] <= '9')
-		v = v * 10 + (prog[k++] - '0');
-	    if (k < end && prog[k] == 0x0E && v < 256)
-		chars[addr - 23606] = (int)v;
+	    chars[addr - 23606] = (int)v;
 	}
 	at = end;
+    }
+}
+
+/* Whether CHARS as `chars` would point at a font in the 64K `img`: in RAM,
+ * a blank space, and most of the other characters drawn. */
+int zx_font_fits(const uchar *img, unsigned chars)
+{
+    static const uchar blank[8] = { 0 };
+    int c, drawn = 0;
+
+    if (chars + 256 < 0x5C00 || chars + 1024 > 0x10000
+	|| memcmp(img + chars + 256, blank, 8))
+	return 0;
+    for (c = 33; c < 128; c++)
+	if (memcmp(img + chars + c * 8, blank, 8))
+	    drawn++;
+    return drawn >= 64;
+}
+
+/* A snapshot whose CHARS is still the ROM's, though the BASIC loader in it
+ * POKEs CHARS at a font that is there (V - The Silver Saucer, Earthbound),
+ * was made before the loader ran: CHARS is set as the loader would. */
+void zx_snapshot_chars(uchar *img)
+{
+    unsigned prog = le16(img + 23635), vars = le16(img + 23627), to;
+    int chars[2] = { -1, -1 };
+
+    if (le16(img + 23606) != 0x3C00 || prog < 0x5C00 || vars <= prog)
+	return;
+    zx_basic_chars(img + prog, vars - prog, vars - prog, chars);
+    if (chars[0] < 0 && chars[1] < 0)
+	return;
+    to = (unsigned)(chars[1] < 0 ? 0x3C : chars[1]) << 8
+	| (unsigned)(chars[0] < 0 ? 0 : chars[0]);
+    if (zx_font_fits(img, to))
+    {
+	img[23606] = to & 0xFF;
+	img[23607] = to >> 8;
     }
 }
 
@@ -1137,8 +1190,10 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
     }
     game->screen = t->screen;
 
-    /* Only the game's own loader sets its font: Zepherus's part 2 loader
-     * points CHARS at a font part 1 never sees. */
+    /* The game's own loader sets its font, or a program before it that
+     * LOADs it does (The Tower of Despair, Olga 1), back to the last part's
+     * loader. No later one: Zepherus's part 2 loader points CHARS at a font
+     * part 1 never sees. */
     at = zx_find_signature(t->img);
     if (at && t->owner[at])
 	charsby = t->owner[at];
@@ -1146,10 +1201,27 @@ int zx_tape_image(const uchar *raw, size_t len, int tap, int part,
     found = tape_image(t);
     if (found)
     {
-	if (t->chars[charsby][0] >= 0)
-	    t->img[23606] = (uchar)t->chars[charsby][0];
-	if (t->chars[charsby][1] >= 0)
-	    t->img[23607] = (uchar)t->chars[charsby][1];
+	int p = t->part > 1 ? t->partprog[t->part - 2] + 1 : 1;
+
+	if (p > charsby)
+	    p = charsby;
+	for (; p <= charsby; p++)
+	{
+	    unsigned lo = t->img[23606], hi = t->img[23607], to;
+
+	    if (t->chars[p][0] >= 0)
+		lo = (unsigned)t->chars[p][0];
+	    if (t->chars[p][1] >= 0)
+		hi = (unsigned)t->chars[p][1];
+	    /* Not where no font is: Avior's instructions have a font the
+	     * game loads over, and Fakultet's is made by code. */
+	    to = hi << 8 | lo;
+	    if (to == 0x3C00 || zx_font_fits(t->img, to))
+	    {
+		t->img[23606] = (uchar)lo;
+		t->img[23607] = (uchar)hi;
+	    }
+	}
     }
 out:
     while (t->nflipped)

@@ -16,36 +16,79 @@
 #include "load.h"
 #include "loaders.h"
 
+/* What a .dsk is searched with: the parts, and the CHARS POKEs of the +3
+ * BASIC loaders on it (low and high byte, -1 where one makes none). */
+struct dsk_search
+{
+    struct parts parts;		/* first: cpc_found() is given this */
+    int chars[ZX_TAPE_PARTS_MAX][2];
+    int nchars;
+};
+
 /* A disk's file that is no AMSDOS binary file: a +3DOS CODE file is tried
  * as a Spectrum game, whose database must fit the file at its address, and
  * a file with no header as a headerless tape block: the Zenobi disks of
  * April 7th and others hold the game as such a file, beside banks for a
- * 128K runner, whose database points outside its file. */
+ * 128K runner, whose database points outside its file. A +3DOS BASIC file
+ * has its POKEs of CHARS noted. */
 static int dsk_other(void *ctx, uchar *img, const uchar *data, size_t n,
 		     size_t size)
 {
+    struct dsk_search *s = ctx;
+
+    if (data && n >= 128 && !memcmp(data, "PLUS3DOS\x1a", 9) && data[15] == 0
+	&& s->nchars < ZX_TAPE_PARTS_MAX)
+    {
+	size_t len = data[16] | data[17] << 8;
+	int *chars = s->chars[s->nchars];
+
+	if (len > n - 128)
+	    len = n - 128;
+	chars[0] = chars[1] = -1;
+	zx_basic_chars(data + 128, len, data[20] | data[21] << 8, chars);
+	if (chars[0] >= 0 || chars[1] >= 0)
+	    s->nchars++;
+	return 0;
+    }
     if (!zx_plus3_file(img, data, n, size))
 	return 0;
-    parts_add(ctx, ARCH_SPECTRUM, img, zx_find_signature(img) + 13u);
+    parts_add(&s->parts, ARCH_SPECTRUM, img, zx_find_signature(img) + 13u);
     return 1;
 }
 
-/* A CPC or +3 disk: see cpcfind.c. */
+/* A CPC or +3 disk: see cpcfind.c. A disk gives no system variables, so a
+ * +3 game's CHARS is set as a BASIC loader on the disk POKEs it, the one
+ * that points it at a font in this part's memory: Bored of the Rings has a
+ * loader and a font for each of its three parts. */
 void load_dsk(struct loading *ld)
 {
     long filelen;
     uchar *raw = read_whole_file(ld, ".dsk", &filelen);
-    struct parts parts;
-    int n;
+    struct dsk_search s;
+    uchar *img = ld->game->img;
+    int n, k;
 
-    parts_begin(&parts, ld);
-    n = cpc_dsk_find(raw, (size_t)filelen, cpc_found, dsk_other, &parts);
+    parts_begin(&s.parts, ld);
+    s.nchars = 0;
+    n = cpc_dsk_find(raw, (size_t)filelen, cpc_found, dsk_other, &s);
     free(raw);
     if (n < 0)
 	die("'%s' is not a CPC or +3 .dsk disk image.", ld->name);
-    parts_end(&parts, "disk");
-    if (!parts.found)
+    parts_end(&s.parts, "disk");
+    if (!s.parts.found)
 	die("No Quill database found in '%s'.", ld->name);
+    for (k = 0; k < s.nchars && ld->game->arch == ARCH_SPECTRUM; k++)
+    {
+	unsigned chars = (unsigned)(s.chars[k][1] < 0 ? 0x3C : s.chars[k][1]) << 8
+	    | (unsigned)(s.chars[k][0] < 0 ? 0 : s.chars[k][0]);
+
+	if (zx_font_fits(img, chars))
+	{
+	    img[23606] = chars & 0xFF;
+	    img[23607] = chars >> 8;
+	    break;
+	}
+    }
     loaded_say(ld->game, ".dsk disk image loaded.\n");
 }
 
