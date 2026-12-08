@@ -133,6 +133,18 @@ look
 open door
 down
 go car
+get trap
+go park
+n
+open gate
+look
+put trap in drain
+open gate
+s
+go car
+go store
+show end to kid
+go car
 go park
 n
 open gate

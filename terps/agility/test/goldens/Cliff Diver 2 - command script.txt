@@ -37,7 +37,6 @@ north
 north
 east
 east
-open the drawer
 drop the caviar
 examine the drawer
 get the magazine

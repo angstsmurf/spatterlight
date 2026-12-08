@@ -637,12 +637,16 @@ to the south.
 [ Writing Class - NUMC 210                              Score: 33  Moves: 98 ]
 You kill the teacher; she vanishes in a cloud of red smoke.
 
-> get umbrella
+> get note
 [ Writing Class - NUMC 210                              Score: 33  Moves: 99 ]
+You pick up the doctor's note.
+
+> get umbrella
+[ Writing Class - NUMC 210                             Score: 33  Moves: 100 ]
 You pick up the stylish umbrella.
 
 > s
-[ Halloween party                                      Score: 28  Moves: 100 ]
+[ Halloween party                                      Score: 33  Moves: 101 ]
 You are attending the annual ELI Halloween party.  Around you are
 all kinds of creatures  -- three pirates, the Joker and Queen of
 Spades, Tom Sawyer, the Statue of Liberty, a fisherman, two Indian
@@ -654,26 +658,26 @@ the northeast is the parking lot.
    There is a delicious pan pizza here
 
 > ne
-[ Parking lot                                          Score: 33  Moves: 101 ]
+[ Parking lot                                          Score: 38  Moves: 102 ]
 You are in the parking lot of the church. Southwest is the
 Halloween party.  Northeast is a UD bus and the beginning of some
 exciting ELI trips.
    A menacing vampire suddenly jumps in front of you.
 
 > attack vampire with stick
-[ Parking lot                                          Score: 28  Moves: 102 ]
+[ Parking lot                                          Score: 33  Moves: 103 ]
 You kill the vampire; it vanishes in a cloud of red smoke.
 
 > ne
-[ UD bus                                               Score: 28  Moves: 103 ]
+[ UD bus                                               Score: 33  Moves: 104 ]
 You are now inside a UD blue bus. Southwest is the church parking lot.  It's time to relax and take some trips.  In various directions are a number of interesting places to go to.  South is Washington D.C.  North is New York City.   Southeast is the ELI Christmas party.  And west is a hayride at Dempsey's Farm.
 
 > s
-[ Washington DC                                        Score: 28  Moves: 104 ]
+[ Washington DC                                        Score: 33  Moves: 105 ]
 You are in Washington D.C. at the Lincoln Memorial. The UD bus is north. To the east is the Natural History Museum.  To the West is the Meskerem Restaurant.  You heard that Linda Bigler, Chris Wolfe, and Lowell are going there for dinner this evening.  You want to go there too.
 
 > w
-[ Meskerem Restaurant                                  Score: 33  Moves: 105 ]
+[ Meskerem Restaurant                                  Score: 38  Moves: 106 ]
 You are in the Meskerem Restaurant.  It serves Ethiopian food.
 The hostess has seated you in the upstairs dining room.  There are
 no chairs.  You and 13 others are sitting on the floor with small
@@ -684,29 +688,29 @@ explaining the restaurant food to you as you look at the menu.
    There is a small envelope here
 
 > get small envelope
-[ Meskerem Restaurant                                  Score: 33  Moves: 106 ]
+[ Meskerem Restaurant                                  Score: 38  Moves: 107 ]
 You pick up the small envelope.
 
 > open small envelope
-[ Meskerem Restaurant                                  Score: 33  Moves: 107 ]
+[ Meskerem Restaurant                                  Score: 38  Moves: 108 ]
 You have opened the envelope.
 Inside, you see the following:
    party invitation
 
 > get invitation
-[ Meskerem Restaurant                                  Score: 33  Moves: 108 ]
+[ Meskerem Restaurant                                  Score: 38  Moves: 109 ]
 You pick up the party invitation.
 
 > e
-[ Washington DC                                        Score: 33  Moves: 109 ]
+[ Washington DC                                        Score: 38  Moves: 110 ]
 You are in Washington D.C. at the Lincoln Memorial. The UD bus is north. To the east is the Natural History Museum.  To the West is the Meskerem Restaurant.  You heard that Linda Bigler, Chris Wolfe, and Lowell are going there for dinner this evening.  You want to go there too.
 
 > n
-[ UD bus                                               Score: 33  Moves: 110 ]
+[ UD bus                                               Score: 38  Moves: 111 ]
 You are now inside a UD blue bus. Southwest is the church parking lot.  It's time to relax and take some trips.  In various directions are a number of interesting places to go to.  South is Washington D.C.  North is New York City.   Southeast is the ELI Christmas party.  And west is a hayride at Dempsey's Farm.
 
 > se
-[ ELI Xmas party                                       Score: 43  Moves: 111 ]
+[ ELI Xmas party                                       Score: 48  Moves: 112 ]
 You have just presented your invitation at the door and you are now in the Christmas party room with all your ELI friends.  To the northwest is the bus.  You hear a thunderous applause as the faculty has just performed their famous "Twelve Days of Christmas" for the EIGHTH consecutive year.  You heard from previous students that this performance is always a highlight of the school year.
 
 Santa Claus is sitting on the stage handing out gifts to everyone.  You are happy that Session II is over and you wonder what you can do during the Christmas vacation.  Some ELI friends say Niagra Falls is very beautiful in the winter.  They are going there and have invited you to go along.  Since this is during the vacation you won't get in trouble with Mrs. Schneider for being absent from class.
@@ -714,41 +718,41 @@ Santa Claus is sitting on the stage handing out gifts to everyone.  You are happ
      You decide to go.  Niagra Falls, Ontario is to the north.
 
 > n
-[ Niagra Falls, Ontario                                Score: 43  Moves: 112 ]
+[ Niagra Falls, Ontario                                Score: 48  Moves: 113 ]
 You are in Niagra Falls, Ontario.  To the south is the Christmas party you left a few days ago.  Now you are overlooking the Horseshoe Falls.  It's spectacular.  The trees along the street behind you are coated with ice, as the mist from the Falls freezes on the branches.  Across the street is the Skylon Tower.  You were up there earlier to see the panoramic view of the Falls.
 
 Now it's time to return to Newark for Session III.  To the east is the USA Immigration office on Rainbow Bridge.  This is the only way you can get back to Newark and continue your studies.
 
 > e
-[ US Immigration Office                                Score: 53  Moves: 113 ]
+[ US Immigration Office                                Score: 58  Moves: 114 ]
 You are sitting on a bench in the office of the US Immigration Service at the end of the Rainbow Bridge.  West is Niagra Falls, Ontario and the memories of a nice vacation in Canada.  East is Niagra Falls New York.  You have shown your passport to the immigration official, but he won't let you through to Niagra Falls, New York.  He has told you to sit on the bench and wait. Above you is an American Flag.
 
 > get passport
-[ US Immigration Office                                Score: 53  Moves: 114 ]
+[ US Immigration Office                                Score: 58  Moves: 115 ]
 You pick up the valid passport.
 
 > open passport
-[ US Immigration Office                                Score: 53  Moves: 115 ]
+[ US Immigration Office                                Score: 58  Moves: 116 ]
 You have opened the passport.
 Inside, you see the following:
    f-1 visa
 
 > get visa
-[ US Immigration Office                                Score: 53  Moves: 116 ]
+[ US Immigration Office                                Score: 58  Moves: 117 ]
 You pick up the f-1 visa.
 
 > show visa
-[ Niagra Falls, NY.                                    Score: 68  Moves: 117 ]
+[ Niagra Falls, NY.                                    Score: 73  Moves: 118 ]
 You show your F-1 visa to the official.  It is valid and everything is OK.  He thanks you and says you can leave.  You go outside to Niagra Falls, NY.  You are relieved.
 
 You are in Niagra Falls, New York.  West is the Immigration office.  South is Newark.
 
 > s
-[ ELI Student Council                                  Score: 68  Moves: 118 ]
+[ ELI Student Council                                  Score: 73  Moves: 119 ]
 You are back in Newark now.  To the north is Niagra Falls, New York.  Six weeks have passed.  Session III will be over in two weeks.  You are sitting in a meeting of the ELI Student Council. Vania Hu, Chris Wolfe, and Dr. Stevens are explaining what needs to be done before you can graduate.  First, you must take the Michigan Test.  Second, you have to write your final essay in your writing class.  Third, you must fill out a departure form and give it to Diane Baker.  Finally, before you can graduate you have to have an official letter from Dr. Stevens stating that you have had at least 90% attendance during your time at the ELI.  To the west is the room for your final essay.
 
 > w
-[ Final Essay                                          Score: 68  Moves: 119 ]
+[ Final Essay                                          Score: 73  Moves: 120 ]
 You are in your reading/writing class writing your final essay.
 Even though you "killed" Jeanette earlier in the game, her ghost
 has returned to give you the essay assignment.  The topic is "How
@@ -760,21 +764,21 @@ to take the Michigan Test.  Her desk is to the south.
    An official ELI departure form is here.
 
 > get form
-[ Final Essay                                          Score: 68  Moves: 120 ]
+[ Final Essay                                          Score: 73  Moves: 121 ]
 You pick up the departure form.
 
 > s
-[ Diane Baker's desk                                   Score: 68  Moves: 121 ]
+[ Diane Baker's desk                                   Score: 73  Moves: 122 ]
 You're in the ELI office standing at Diane Baker's desk.  She's talking on the phone with a teacher.  You wait a minute or so. She hangs up and says to you, "Hi.  Can I help you?"
 
 > give form
-[ Michigan Test room                                   Score: 78  Moves: 122 ]
+[ Michigan Test room                                   Score: 83  Moves: 123 ]
 You have given Diane Baker your departure form.  She checked it and looked at your file.  Everything is okay.  Now you're in the listening lab taking the Michigan Test.  It is a lot easier today than it was the first time you took it because you've learned a lot of English since then.
 
 You are almost finished with the Michigan Test. You're going to be very busy between now and graduation.  You have to go to the Christiana Mall to buy some souvenirs for your friends and family. You also have to buy some clothing.  In addition there's a party in Rodney F dormitory given by the Cool Dude.  You decide to go to the party next.  The party is to the northeast.
 
 > ne
-[ Cool Dude's party                                    Score: 78  Moves: 123 ]
+[ Cool Dude's party                                    Score: 83  Moves: 124 ]
 You are at a party in Rodney F dorm.  The Cool Dude and Tatsu are
 the hosts.  Everyone is laughing and having a good time.  You are
 a little sad because soon you will have to say goodbye to your
@@ -783,7 +787,7 @@ the east.
    There is a plate of tasty sushi here
 
 > e
-[ Christiana Mall                                      Score: 78  Moves: 124 ]
+[ Christiana Mall                                      Score: 83  Moves: 125 ]
 You are in the Christiana Mall to do some shopping.  It's not
 nearly as crowded now as it was when you were here in December.
 You remember that your teacher Lowell warned you never to go to
@@ -797,7 +801,7 @@ different directions.
    There is a photography book here
 
 > s
-[ College Town apartment                               Score: 93  Moves: 125 ]
+[ College Town apartment                               Score: 98  Moves: 126 ]
 You are back in your apartment now and have a lot of things to pack
 up.  Your Costa Rican roommate is sad to see you go.  There are a
 lot of memories of the ELI that you will take with you. You won't
@@ -807,7 +811,7 @@ Kirkbride 204.
    There is a friendly message here
 
 > e
-[ Kirkbride 204 - Graduation Roo                      Score: 113  Moves: 126 ]
+[ Kirkbride 204 - Graduation Roo                      Score: 118  Moves: 127 ]
 You finally made it.  You are in Kirkbride 204.  The graduation
 ceremony has started.  Ruth's class has just performed "Madam
 Butterfly."  Dr. Stevens is passing out the legendary ELI T-shirts
@@ -818,7 +822,7 @@ name as class valedictorian and hands you your certificate .  .
    There is an ELI T-shirt here
 
 > open large envelope
-[ Kirkbride 204 - Graduation Roo                      Score: 113  Moves: 127 ]
+[ Kirkbride 204 - Graduation Roo                      Score: 118  Moves: 128 ]
 You have opened the envelope.
 Inside, you see the following:
    Your ELI certificate is here
@@ -828,7 +832,7 @@ You pick up the eli certificate.
 
 ***** You have won! *****
 
-Your score is 113 (out of 133 possible). You have visited 69 locations (out of 88 in the game)
+Your score is 118 (out of 133 possible). You have visited 69 locations (out of 88 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

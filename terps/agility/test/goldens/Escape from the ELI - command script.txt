@@ -99,6 +99,7 @@ e
 s
 u
 attack teacher with note
+get note
 get umbrella
 s
 ne

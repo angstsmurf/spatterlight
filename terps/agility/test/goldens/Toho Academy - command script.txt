@@ -1,12 +1,43 @@
-# Direct route to the Operations Room; waits (z) steer the random encounters.
+# Collects the scoring items within reach of the direct route and keeps Broohilda
+# alive to the Operations Room. Giant insects attack outdoors after turn 120, so the
+# route stays short; drink water at the river bank stands in for food.
 x
 
+open locker
+get uniform
+get databook
+open databook
+get old batteries
+drop old batteries
 e
 n
+e
+open fridge
+eat curry
+get durian
+w
 n
+e
+get towel
+w
 u
+w
+get rucksack
+wear rucksack
+get shirt
+open radio
+get new batteries
+put new batteries in databook
+e
+e
+get kit
+w
 s
 get extinguisher
+w
+open wardrobe
+get pass
+e
 n
 d
 s
@@ -16,6 +47,16 @@ nw
 n
 n
 n
+e
+get glasses
+w
+w
+get pamphlet
+give durian to broohilda
+e
+ne
+get shield
+sw
 n
 e
 open crate
@@ -25,18 +66,36 @@ wear jacket
 w
 d
 w
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+drink water
+dry self with towel
 w
 n
 n
 u
+get sledgehammer
 u
 n
 attack monster with extinguisher
+get red extinguisher
 n
 n
+e
+e
+get black extinguisher
+w
+w
 n
+e
+attack fire with black extinguisher
+get black extinguisher
+w
 n
-z
 n
 n
 arm panzerfaust
@@ -44,7 +103,6 @@ fire beetle with panzerfaust
 e
 n
 n
-z
 w
 n
 nw
@@ -54,9 +112,17 @@ n
 n
 e
 e
+drop black extinguisher
+drop red extinguisher
+drop sledgehammer
+drop shield
 get hose
 put hose in squarefuelport
 drop hose
 get key
+get black extinguisher
+get red extinguisher
+get sledgehammer
+get shield
 n
 push key

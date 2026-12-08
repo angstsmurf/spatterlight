@@ -112,12 +112,16 @@ enough space in here to put away the cloaks of an entire army. To the east is
 a small doorway, leading back into the hall.
    There is a long, green cloak here.
 
-> put hole on west wall
+> take all
 [ Cloakroom                                              Score: 6  Moves: 13 ]
+green cloak: taken.
+
+> put hole on west wall
+[ Cloakroom                                              Score: 6  Moves: 14 ]
 With a soft "pop", the portable hole creates an exit in the wall.
 
 > hole
-[ Temple                                                 Score: 3  Moves: 14 ]
+[ Temple                                                 Score: 6  Moves: 15 ]
 You climb through the portable hole.
 
 Temple
@@ -132,27 +136,27 @@ small, darkened doorways between the pillars.
    You can climb through the portable hole to the east, into the next room.
 
 > take hole
-[ Temple                                                 Score: 3  Moves: 15 ]
+[ Temple                                                 Score: 6  Moves: 16 ]
 As you remove the hole, the exit it had created in the wall vanishes.
 
 > west
-[ High Passageway                                        Score: 6  Moves: 16 ]
+[ High Passageway                                        Score: 9  Moves: 17 ]
 High Passageway
 You are in a high-roofed passage, with heavy stone blocks making up the walls.
 From here you can go east or west.
    There is a wooden pail here.
 
 > take pail
-[ High Passageway                                        Score: 6  Moves: 17 ]
+[ High Passageway                                        Score: 9  Moves: 18 ]
 Taken.
 
 > east
-[ Temple                                                 Score: 6  Moves: 18 ]
+[ Temple                                                 Score: 9  Moves: 19 ]
 Temple
 Huge stone pillars are spaced evenly around the room to support the very high roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare back at you malevolently as you look at them. Against the north wall there is a large, high-backed seat, also carved out of stone. Presumably a person of great power would sit in this seat, and all the other, less powerful people would come and pray to him or her. Those days are long since past, however, and no-one has used this temple in quite some time. To the south and west there are small, darkened doorways between the pillars.
 
 > south
-[ Forest                                                 Score: 6  Moves: 19 ]
+[ Forest                                                 Score: 9  Moves: 20 ]
 Forest
 This area looks just like an old English forest. In fact, given the abilities
 of those testing you, it probably IS an old English forest. Small trails twist
@@ -160,7 +164,7 @@ off between the trees to the north, south, east, and west.
    The trees tower above you, casting dappled shadows on the ground.
 
 > west
-[ Dim Room                                               Score: 9  Moves: 20 ]
+[ Dim Room                                              Score: 12  Moves: 21 ]
 Dim Room
 The lighting in this room is poor, hence the title. It's difficult to see in
 here, with large dark areas and huge shadows cast from the adjoining rooms.
@@ -168,20 +172,20 @@ Straining your eyes in the gloom, you make out exits to the east and south.
    There is a magic crank here.
 
 > take crank
-[ Dim Room                                               Score: 9  Moves: 21 ]
+[ Dim Room                                              Score: 12  Moves: 22 ]
 Taken.
 
 > south
-[ Kitchen                                                Score: 9  Moves: 22 ]
+[ Kitchen                                               Score: 12  Moves: 23 ]
 Kitchen
 Now this game has everything, INCLUDING the kitchen sink. It's against the south wall, sparkling in the light. It looks almost brand new. The rest of the room is fairly unremarkable, and not worth bothering with, so I'm not going to. There are doorways to the north, east, and west.
 
 > put hole on south wall
-[ Kitchen                                                Score: 9  Moves: 23 ]
+[ Kitchen                                               Score: 12  Moves: 24 ]
 An exit to the next room is opened with a soft "pop".
 
 > hole
-[ Turnstile                                              Score: 9  Moves: 24 ]
+[ Turnstile                                             Score: 12  Moves: 25 ]
 You climb through the portable hole.
 
 Turnstile
@@ -191,16 +195,16 @@ the west. Alternatively, it could curve from the west and go to the south.
    You can climb through the portable hole attached to the north wall.
 
 > take hole
-[ Turnstile                                              Score: 9  Moves: 25 ]
+[ Turnstile                                             Score: 12  Moves: 26 ]
 As you remove the hole, the exit it had created in the wall vanishes.
 
 > south
-[ Chute Room                                             Score: 9  Moves: 26 ]
+[ Chute Room                                            Score: 12  Moves: 27 ]
 Chute Room
 Built into the south wall here is a small metal chute of the kind used for delivering dirty clothes to the laundry. The chute leads steeply upward from here. There are exits to the north, east, and west.
 
 > east
-[ Plain Room                                            Score: 12  Moves: 27 ]
+[ Plain Room                                            Score: 15  Moves: 28 ]
 Plain Room
 This, as it's title would tend to suggest, is a plain room. There's nothing
 more to say, really. It's just.... plain. The walls are plain, the ceiling is
@@ -210,18 +214,18 @@ east, and west.
    There is an opal ring here.
 
 > north
-[ Small Room                                             Score: 9  Moves: 28 ]
+[ Small Room                                            Score: 12  Moves: 29 ]
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
    To the north there's a large arched door set into the wall. It's closed.
 
 > put crank in slot
-[ Small Room                                             Score: 9  Moves: 29 ]
+[ Small Room                                            Score: 12  Moves: 30 ]
 You slide the crank into the slot next to the door and it begins to turn, all by itself. The door rises rapidly in its grooves, and soon it has retracted entirely into the ceiling. The crank falls out of the slot when it's finished.
 
 > north
-[ Large Room                                             Score: 6  Moves: 30 ]
+[ Large Room                                             Score: 9  Moves: 31 ]
 Large Room
 This is a cavernous room with an enormously high ceiling. It is stupendously
 large. The walls are smooth and white, as is the floor. It's hard to tell with
@@ -234,12 +238,12 @@ doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > east
-[ Plant Room                                             Score: 6  Moves: 31 ]
+[ Plant Room                                             Score: 9  Moves: 32 ]
 Plant Room
 In the middle of the room is a gigantic plant, a kind of exotic Venus Flytrap, I guess. It's about seven feet tall, including its red ceramic pot, and has long thin runners spreading out across the whole floor. The plant seems to be moving slightly, and there's a faint murmuring sound. There are doorways to the north, east and west.
 
 > east
-[ Antechamber                                            Score: 6  Moves: 32 ]
+[ Antechamber                                            Score: 9  Moves: 33 ]
 Antechamber
 This room is the reception area for a large hall. Marks on the walls indicate
 where posters once hung, advertising functions in the hall, but they have long
@@ -248,11 +252,11 @@ doorway to the north, leading into the hall, and another to the west.
    There is a very large stool sitting here.
 
 > put hole on east wall
-[ Antechamber                                            Score: 6  Moves: 33 ]
+[ Antechamber                                            Score: 9  Moves: 34 ]
 With a soft "pop", the portable hole creates an exit in the wall.
 
 > hole
-[ Waterfall Room                                         Score: 6  Moves: 34 ]
+[ Waterfall Room                                         Score: 9  Moves: 35 ]
 You climb through the portable hole.
 
 Waterfall Room
@@ -265,7 +269,7 @@ here a fresh, clean smell.
    To the west is a portable hole. You can climb through into the next room.
 
 > swim
-[ In The Waterfall                                       Score: 3  Moves: 35 ]
+[ In The Waterfall                                       Score: 3  Moves: 36 ]
 You leave your belongings near the edge of the pool, to avoid ruining anything, and jump into the pool.
 
 In The Waterfall
@@ -274,11 +278,11 @@ refreshing with the water splashing pleasantly over your face.
    There is a large sapphire here.
 
 > take sapphire
-[ In The Waterfall                                       Score: 3  Moves: 36 ]
+[ In The Waterfall                                       Score: 3  Moves: 37 ]
 Taken.
 
 > get out
-[ Waterfall Room                                         Score: 9  Moves: 37 ]
+[ Waterfall Room                                        Score: 12  Moves: 38 ]
 You get out of the pool and dry yourself off.
 
 Waterfall Room
@@ -290,18 +294,19 @@ and drains away through a tiny opening to the east. The plants give the air
 here a fresh, clean smell.
    To the west is a portable hole. You can climb through into the next room.
    There is a pair of beautiful ruby slippers here.
+   There is a long, green cloak here.
    There is a wooden pail here.
 
 > take all
-[ Waterfall Room                                         Score: 9  Moves: 38 ]
-portable hole: the hole is special. If you want it, you'll have to ask for it. ruby slippers: taken. wooden pail: taken.
+[ Waterfall Room                                        Score: 12  Moves: 39 ]
+portable hole: the hole is special. If you want it, you'll have to ask for it. ruby slippers: taken. green cloak: taken. wooden pail: taken.
 
 > fill pail with water
-[ Waterfall Room                                        Score: 12  Moves: 39 ]
+[ Waterfall Room                                        Score: 15  Moves: 40 ]
 You fill the pail from the waterfall.
 
 > hole
-[ Antechamber                                           Score: 12  Moves: 40 ]
+[ Antechamber                                           Score: 15  Moves: 41 ]
 You climb through the portable hole.
 
 Antechamber
@@ -313,20 +318,20 @@ doorway to the north, leading into the hall, and another to the west.
    There is a very large stool sitting here.
 
 > take hole
-[ Antechamber                                           Score: 12  Moves: 41 ]
+[ Antechamber                                           Score: 15  Moves: 42 ]
 As you remove the hole, the exit it had created in the wall vanishes.
 
 > take stool
-[ Antechamber                                           Score: 12  Moves: 42 ]
+[ Antechamber                                           Score: 15  Moves: 43 ]
 Taken.
 
 > west
-[ Plant Room                                            Score: 12  Moves: 43 ]
+[ Plant Room                                            Score: 15  Moves: 44 ]
 Plant Room
 In the middle of the room is a gigantic plant, a kind of exotic Venus Flytrap, I guess. It's about seven feet tall, including its red ceramic pot, and has long thin runners spreading out across the whole floor. The plant seems to be moving slightly, and there's a faint murmuring sound. There are doorways to the north, east and west.
 
 > west
-[ Large Room                                            Score: 12  Moves: 44 ]
+[ Large Room                                            Score: 15  Moves: 45 ]
 Large Room
 This is a cavernous room with an enormously high ceiling. It is stupendously
 large. The walls are smooth and white, as is the floor. It's hard to tell with
@@ -339,7 +344,7 @@ doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > south
-[ Small Room                                            Score: 15  Moves: 45 ]
+[ Small Room                                            Score: 18  Moves: 46 ]
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
@@ -347,19 +352,19 @@ this room lies in its exits. There are doorways to the south and east.
    There is a magic crank here.
 
 > drop stool
-[ Small Room                                            Score: 15  Moves: 46 ]
+[ Small Room                                            Score: 18  Moves: 47 ]
 Dropped.
 
 > stand on stool
-[ Small Room                                            Score: 15  Moves: 47 ]
+[ Small Room                                            Score: 18  Moves: 48 ]
 You are now on the very large stool, for whatever good it does you.
 
 > put hole on roof
-[ Small Room                                            Score: 15  Moves: 48 ]
+[ Small Room                                            Score: 18  Moves: 49 ]
 You stretch up and apply the portable hole to the ceiling. It makes a sound like a champagne bottle being opened as it connects to whatever is above.
 
 > hole
-[ Heaven                                                Score: 15  Moves: 49 ]
+[ Heaven                                                Score: 18  Moves: 50 ]
 You climb through the portable hole.
 
 Heaven
@@ -371,11 +376,11 @@ feeling of peace and happiness in the air, along with some nice harp music.
    There is a lightsabre here.
 
 > take lightsabre
-[ Heaven                                                Score: 15  Moves: 50 ]
+[ Heaven                                                Score: 18  Moves: 51 ]
 Taken.
 
 > hole
-[ Small Room                                            Score: 18  Moves: 51 ]
+[ Small Room                                            Score: 21  Moves: 52 ]
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
@@ -385,31 +390,31 @@ this room lies in its exits. There are doorways to the south and east.
    You are currently standing on the very large wooden stool.
 
 > take hole
-[ Small Room                                            Score: 18  Moves: 52 ]
+[ Small Room                                            Score: 21  Moves: 53 ]
 Balancing precariously on the stool, you reach up and take the portable hole off the roof. There is a loud noise like a gumboot being pulled out of a mud patch, and the hole comes free.
 
 > down
-[ Small Room                                            Score: 18  Moves: 53 ]
+[ Small Room                                            Score: 21  Moves: 54 ]
 Carefully avoiding splinters, you climb down from the stool.
 
 > east
-[ Low Passageway                                        Score: 15  Moves: 54 ]
+[ Low Passageway                                        Score: 18  Moves: 55 ]
 Low Passageway
 You are currently in a low passage running east-west. The walls are made of heavy stone blocks, fitted tightly together. To the west is the Small Room that you started in. Who knows what lies to the east....?
 
 > east
-[ Laboratory                                            Score: 15  Moves: 55 ]
+[ Laboratory                                            Score: 18  Moves: 56 ]
 Laboratory
 This room is set up as some kind of inventors' workshop. There are a number of benches around the room with various small pieces of electronic equipment on them, but they're insignificant. The room is dominated by an ungainly machine against the east wall; a modified robotic arm, with leads and cables snaking everywhere, and a pointy, laser-like object on the end. There's a doorway to the west, and a smaller exit marked "Storeroom" to the south.
 
 > push lever down
-[ Laboratory                                            Score: 15  Moves: 56 ]
+[ Laboratory                                            Score: 18  Moves: 57 ]
 The arm starts to move, swaying this way and that. From deep inside the machine there comes a growing hum, and the pointy laser-nozzle thing on the end of the arm begins to glow yellow. Then, without warning, it points directly at you, and a beam of bright yellow light lances out and strikes you. Satisfied that it has made its point, the machine falls quiet.
 
 The room appears to be growing larger.
 
 > wait
-[ Inch Tall: Laboratory                                  Score: 0  Moves: 57 ]
+[ Inch Tall: Laboratory                                  Score: 0  Moves: 58 ]
 Pay attention! The room continues to grow smoothly in size (or are you shrinking?) until it is difficult to make out the roof any longer. The walls seem a huge distance away. Finally, the change comes to a halt. Things look totally different from down here. Unfortunately, whatever you were carrying didn't shrink along with you.
 
 You're now an inch tall.
@@ -421,17 +426,18 @@ that got you into this mess now looks like a thirty-five storey piece of modern
 sculpture. To the south and west are openings, which you assume to be doorways.
    There is a sixty foot high pair of shoes here.
    There is a long, twelve foot high metal cylinder here.
+   There is a gigantic expanse of coarse green cloth here.
    There is a sapphire of obscene size here.
    There is a gigantic wooden pail here. You can't tell if it's full or not.
    Your portable hole, now some fifty yards across, is lying on the floor.
 
 > west
-[ Inch Tall: Low Passageway                              Score: 0  Moves: 58 ]
+[ Inch Tall: Low Passageway                              Score: 0  Moves: 59 ]
 Inch Tall: Low Passageway
 This is a large room, open to the east and west. Normally it would be a perfectly ordinary east-west passageway, but at your present height the stone blocks that make up the walls seem like five-storey buildings.
 
 > west
-[ Inch Tall: Small Room                                  Score: 0  Moves: 59 ]
+[ Inch Tall: Small Room                                  Score: 0  Moves: 60 ]
 Inch Tall: Small Room
 It may have been small before you shrank, but now you could hang-glide in here
 without difficulty. There's very little here worthy of note. There are
@@ -441,22 +447,22 @@ relatively small rectangular gaps in the walls to the south and east.
    An enormous stool of very coarse wood towers over you.
 
 > north
-[ Inch Tall: Large Room                                  Score: 0  Moves: 60 ]
+[ Inch Tall: Large Room                                  Score: 0  Moves: 61 ]
 Inch Tall: Large Room
 If this room was large before, it comes close to infinite now. This place is so BIG that you might as well be outdoors. There appears to be no roof at all. Straining your eyes, you can just make out the walls to the east and west, with the huge rectangular gaps the exits have become. There's also a gigantic archshaped opening to the south. You can't actually see the north wall, but I'll make it a little bit easier on you: You can go that way. Don't say I never do anything for you.
 
 > west
-[ Inch Tall: Kitchen                                     Score: 0  Moves: 61 ]
+[ Inch Tall: Kitchen                                     Score: 0  Moves: 62 ]
 Inch Tall: Kitchen
 All you can see of the kitchen sink from your inch-high vantage point is the metal lip that sticks out over the edge of the cabinet. Not a very exciting view, really. There's not much else of interest here, except for the large rectangular openings in the north, east, and west walls, forming exits.
 
 > west
-[ Inch Tall: Guardsman's Room                            Score: 0  Moves: 62 ]
+[ Inch Tall: Guardsman's Room                            Score: 0  Moves: 63 ]
 Inch Tall: Guardsman's Room
 The first thing to catch your attention here is the huge silver figure to the west. It's standing in front of the west exit with its legs apart and arms crossed; forty storeys of alert aggression. After that there really isn't much to tell. The room is large, like everything else you've seen, and has other exits to the north and east.
 
 > west
-[ Inch Tall: Treasure Room                               Score: 0  Moves: 63 ]
+[ Inch Tall: Treasure Room                               Score: 0  Moves: 64 ]
 Inch Tall: Treasure Room
 The floor is covered with expensive rugs and the walls are decorated with
 beautiful tapestries. At least, that's what you assume they are; the rugs are
@@ -468,10 +474,6 @@ outside. Of course, that doesn't present a problem for you.
    Hanging in the middle of the room is a huge, ten yard wide, golden disk.
 
 > wait
-[ Inch Tall: Treasure Room                               Score: 0  Moves: 64 ]
-Time passes.
-
-> wait
 [ Inch Tall: Treasure Room                               Score: 0  Moves: 65 ]
 Time passes.
 
@@ -480,7 +482,11 @@ Time passes.
 Time passes.
 
 > wait
-[ Treasure Room                                          Score: 0  Moves: 67 ]
+[ Inch Tall: Treasure Room                               Score: 0  Moves: 67 ]
+Time passes.
+
+> wait
+[ Treasure Room                                          Score: 0  Moves: 68 ]
 Without warning, you begin to get taller again. The room seems to be shrinking smoothly back to its usual size around you, and in seconds you have returned to your normal height. What a relief!
 
 You're no longer an inch tall.
@@ -494,27 +500,27 @@ to the east, with a Silver Guardsman posted outside.
    Dangling in the middle of the room is a golden amulet.
 
 > take amulet
-[ Treasure Room                                          Score: 3  Moves: 68 ]
+[ Treasure Room                                          Score: 3  Moves: 69 ]
 Taken.
 
 > push button
-[ Treasure Room                                          Score: 3  Moves: 69 ]
+[ Treasure Room                                          Score: 3  Moves: 70 ]
 You push the button and hear a faint click.
 
 > east
-[ Guardsman's Room                                       Score: 3  Moves: 70 ]
+[ Guardsman's Room                                       Score: 3  Moves: 71 ]
 The Silver Guardsman remains motionless as you pass by.
 
 Guardsman's Room
 This particular room has a very austere feel about it, like a bank or a museum, which is almost certainly due to the Silver Guardsman standing in front of the doorway to the west. There is the feeling that if you were to step out of line, you'd be in trouble. There are other, unguarded doorways to the north and east, which you can use without fear. Probably.
 
 > east
-[ Kitchen                                                Score: 3  Moves: 71 ]
+[ Kitchen                                                Score: 3  Moves: 72 ]
 Kitchen
 Now this game has everything, INCLUDING the kitchen sink. It's against the south wall, sparkling in the light. It looks almost brand new. The rest of the room is fairly unremarkable, and not worth bothering with, so I'm not going to. There are doorways to the north, east, and west.
 
 > east
-[ Large Room                                             Score: 3  Moves: 72 ]
+[ Large Room                                             Score: 3  Moves: 73 ]
 Large Room
 This is a cavernous room with an enormously high ceiling. It is stupendously
 large. The walls are smooth and white, as is the floor. It's hard to tell with
@@ -527,11 +533,11 @@ doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > south
-[ Large Room                                             Score: 3  Moves: 73 ]
+[ Large Room                                             Score: 3  Moves: 74 ]
 Suddenly a four foot egg with arms and legs rushes into the room. It's dressed in a purple velvet waistcoat, with black shoes and knee high socks. It runs around for a while clutching its head and screaming incoherently about the cracks in its shell, proclaiming its hatred for all brick walls everywhere. It also mentions something about the total incompetence of the equestrian mounts and male employees of some obscure King. Finally, after bumping into the walls a few times and cursing with words you didn't think eggs knew, it runs from the room, still yelling.
 
 > south
-[ Small Room                                             Score: 6  Moves: 74 ]
+[ Small Room                                             Score: 6  Moves: 75 ]
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
@@ -540,7 +546,7 @@ this room lies in its exits. There are doorways to the south and east.
    There is a very large stool sitting here.
 
 > south
-[ Plain Room                                             Score: 6  Moves: 75 ]
+[ Plain Room                                             Score: 6  Moves: 76 ]
 Plain Room
 This, as it's title would tend to suggest, is a plain room. There's nothing
 more to say, really. It's just.... plain. The walls are plain, the ceiling is
@@ -550,12 +556,12 @@ east, and west.
    There is an opal ring here.
 
 > west
-[ Chute Room                                             Score: 3  Moves: 76 ]
+[ Chute Room                                             Score: 3  Moves: 77 ]
 Chute Room
 Built into the south wall here is a small metal chute of the kind used for delivering dirty clothes to the laundry. The chute leads steeply upward from here. There are exits to the north, east, and west.
 
 > west
-[ Gallery                                                Score: 3  Moves: 77 ]
+[ Gallery                                                Score: 3  Moves: 78 ]
 Gallery
 This room was obviously an art gallery at some time in the past. There are
 not-so-faded patches on the walls to show where paintings were once hung, and
@@ -565,15 +571,11 @@ stripped of almost all its treasures. There is a doorway to the east.
    Hanging on the south wall is the only surviving painting.
 
 > step into picture
-[ Kansas                                                 Score: 3  Moves: 78 ]
+[ Kansas                                                 Score: 3  Moves: 79 ]
 You step into the painting, passing through the surface of the canvas as if it were fluid, and find yourself in the middle of the scene it depicted.
 
 Kansas
 You are in the yard of a small farmhouse. To the east is a big red barn, while to the south is the house itself. To the north is a gate, which I'll tell you now is closed, and will remain so. Behind the house you can see the black funnel of a tornado, approaching rapidly. Understandably, there is a great deal of wind, blowing leaves hither and thither.
-
-> wait
-[ Kansas                                                 Score: 3  Moves: 79 ]
-Time passes.
 
 > wait
 [ Kansas                                                 Score: 3  Moves: 80 ]
@@ -600,19 +602,23 @@ Time passes.
 Time passes.
 
 > wait
-[ The Yellow Brick Road                                  Score: 3  Moves: 86 ]
+[ Kansas                                                 Score: 3  Moves: 86 ]
+Time passes.
+
+> wait
+[ The Yellow Brick Road                                  Score: 3  Moves: 87 ]
 The tornado roars in, picking up the house, the barn, even the gate that was supposed to stay shut (darn it!). Everything is swept up by the fury of the twister. You spin in the air, faster and faster, and finally faint with dizziness. When you awaken, you find yourself in a bright, Technicolor land.
 
 The Yellow Brick Road
 You're standing on a winding path, built of golden bricks, that vanishes off toward a faintly green city on the horizon. It is a truly beautiful piece of countryside. There are some nice, rolling green hills, and a feeling of contentment in the air.
 
 > follow
-[ The Yellow Brick Road                                  Score: 3  Moves: 87 ]
+[ The Yellow Brick Road                                  Score: 3  Moves: 88 ]
 The Yellow Brick Road
 This is another part of the Yellow Brick Road. The sparkling green city on the horizon seems a little nearer, and becomes more magnificent the closer you get. There is a cornfield nearby, with a drooping, straw-stuffed scarecrow standing in the middle of it.
 
 > follow
-[ The Yellow Brick Road                                  Score: 3  Moves: 88 ]
+[ The Yellow Brick Road                                  Score: 3  Moves: 89 ]
 Just as you're leaving, the Scarecrow jumps down from his pole and shouts,
  "Hey, wait a minute! Aren't you supposed to take me to the Emerald City to
 get some brains? Isn't that how it goes? Hey, wait up!" He runs after you.
@@ -627,7 +633,7 @@ out of tin. He's carrying a large axe, and there's a can of oil at his feet.
    The Scarecrow is here, smiling inanely.
 
 > follow
-[ The Yellow Brick Road                                  Score: 3  Moves: 89 ]
+[ The Yellow Brick Road                                  Score: 3  Moves: 90 ]
 As you walk away, the Tinman suddenly starts to move.
  "Ha ha!" he says. "I was only fooling! I'm going with you to the Emerald City,
 to ask for a heart." He picks up his oil can and follows you through the trees.
@@ -645,7 +651,7 @@ distance away.
    The Tinman is here too.
 
 > follow
-[ The Wicked Witch's Castle                              Score: 3  Moves: 90 ]
+[ The Wicked Witch's Castle                              Score: 3  Moves: 91 ]
 As you walk off, the Cowardly Lion stumbles meekly after you, mumbling something about wanting some courage, but always being too scared to do anything about it. Just as the four of you set out toward the Emerald City, a dark shadow sweeps across the sun. A swarm of winged monkeys swoops from the sky, lifting you and your companions. You consider struggling, but it would defeat the purpose if you actually managed to escape while you were still 200 feet above the ground. Soon you are heading toward the bleak castle you saw to the west. When you finally arrive, after hours in the air, your companions are flown into the castle through a lower window, while you are taken less-than-gently to the top of the castle's tower, to be horribly tortured by the Wicked Witch of the West, I expect.
 
 You are thrust through the only window of the tower. The monkey who carried you all this way gives you a wink and flaps off.
@@ -661,16 +667,12 @@ non-existent, storybook lands.
    The Wicked Witch of the West looks at you and cackles evilly.
 
 > wait
-[ The Wicked Witch's Castle                              Score: 3  Moves: 91 ]
-Time passes.
-
-> wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 92 ]
-You are interrupted by a sudden cry from below. The Scarecrow is screaming in terror as his straw stuffing is pulled out by the Witch's assistants and used to start a barbecue. You stand frozen by the horror of what you are hearing as the Scarecrow gives his all to cook fifteen sausages and a nice piece of fillet steak. The Wicked Witch begins cackling uncontrollably.
+Time passes.
 
 > wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 93 ]
-Time passes.
+You are interrupted by a sudden cry from below. The Scarecrow is screaming in terror as his straw stuffing is pulled out by the Witch's assistants and used to start a barbecue. You stand frozen by the horror of what you are hearing as the Scarecrow gives his all to cook fifteen sausages and a nice piece of fillet steak. The Wicked Witch begins cackling uncontrollably.
 
 > wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 94 ]
@@ -678,11 +680,11 @@ Time passes.
 
 > wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 95 ]
-Again you are interrupted by the sound of screaming from below. The Witch's assistants are picking on the Tinman this time. He is being used to make the tin coating on a batch of soup cans, electroplating the plain steel. Inch by agonising inch the Tinman is eaten away, and you can only stand by, listening helplessly. The Witch, meanwhile, is having another laughing fit.
+Time passes.
 
 > wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 96 ]
-Time passes.
+Again you are interrupted by the sound of screaming from below. The Witch's assistants are picking on the Tinman this time. He is being used to make the tin coating on a batch of soup cans, electroplating the plain steel. Inch by agonising inch the Tinman is eaten away, and you can only stand by, listening helplessly. The Witch, meanwhile, is having another laughing fit.
 
 > wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 97 ]
@@ -690,11 +692,11 @@ Time passes.
 
 > wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 98 ]
-This time it is the roars of the Cowardly Lion that stop you in mid-action. The poor creature dies of heart failure as he is strapped down and forced to watch an entire late night horror movie marathon. The Wicked Witch finds the whole thing incredibly amusing, and almost ends up rolling on the floor.
+Time passes.
 
 > wait
 [ The Wicked Witch's Castle                              Score: 3  Moves: 99 ]
-Time passes.
+This time it is the roars of the Cowardly Lion that stop you in mid-action. The poor creature dies of heart failure as he is strapped down and forced to watch an entire late night horror movie marathon. The Wicked Witch finds the whole thing incredibly amusing, and almost ends up rolling on the floor.
 
 > wait
 [ The Wicked Witch's Castle                             Score: 3  Moves: 100 ]
@@ -705,7 +707,11 @@ Time passes.
 Time passes.
 
 > wait
-[ Plain Room                                            Score: 6  Moves: 102 ]
+[ The Wicked Witch's Castle                             Score: 3  Moves: 102 ]
+Time passes.
+
+> wait
+[ Plain Room                                            Score: 6  Moves: 103 ]
 The Wicked Witch yawns loudly at this point, displaying teeth that would give
 the most hardened dentist nightmares.
  "I'm beginning to tire of this," she says in a bored voice. "Adventurers are
@@ -723,7 +729,7 @@ east, and west.
    There is an opal ring here.
 
 > north
-[ Small Room                                            Score: 6  Moves: 103 ]
+[ Small Room                                            Score: 6  Moves: 104 ]
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
@@ -732,12 +738,12 @@ this room lies in its exits. There are doorways to the south and east.
    There is a very large stool sitting here.
 
 > east
-[ Low Passageway                                        Score: 3  Moves: 104 ]
+[ Low Passageway                                        Score: 3  Moves: 105 ]
 Low Passageway
 You are currently in a low passage running east-west. The walls are made of heavy stone blocks, fitted tightly together. To the west is the Small Room that you started in. Who knows what lies to the east....?
 
 > east
-[ Laboratory                                           Score: 18  Moves: 105 ]
+[ Laboratory                                           Score: 21  Moves: 106 ]
 Laboratory
 This room is set up as some kind of inventors' workshop. There are a number of
 benches around the room with various small pieces of electronic equipment on
@@ -747,26 +753,28 @@ everywhere, and a pointy, laser-like object on the end. There's a doorway to
 the west, and a smaller exit marked "Storeroom" to the south.
    There is a pair of beautiful ruby slippers here.
    There is a lightsabre here.
+   There is a long, green cloak here.
    There is a large sapphire here.
    There is a wooden pail here.
       There is some water.
    There is a portable hole here.
 
 > take all
-[ Laboratory                                           Score: 18  Moves: 106 ]
+[ Laboratory                                           Score: 21  Moves: 107 ]
 ruby slippers: taken.
 (off) lightsabre: taken.
+green cloak: taken.
 large sapphire: taken.
 wooden pail: taken.
 portable hole: taken.
 
 > west
-[ Low Passageway                                       Score: 18  Moves: 107 ]
+[ Low Passageway                                       Score: 21  Moves: 108 ]
 Low Passageway
 You are currently in a low passage running east-west. The walls are made of heavy stone blocks, fitted tightly together. To the west is the Small Room that you started in. Who knows what lies to the east....?
 
 > west
-[ Small Room                                           Score: 21  Moves: 108 ]
+[ Small Room                                           Score: 24  Moves: 109 ]
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
@@ -775,7 +783,7 @@ this room lies in its exits. There are doorways to the south and east.
    There is a very large stool sitting here.
 
 > south
-[ Plain Room                                           Score: 21  Moves: 109 ]
+[ Plain Room                                           Score: 24  Moves: 110 ]
 Plain Room
 This, as it's title would tend to suggest, is a plain room. There's nothing
 more to say, really. It's just.... plain. The walls are plain, the ceiling is
@@ -785,16 +793,16 @@ east, and west.
    There is an opal ring here.
 
 > drop hole
-[ Plain Room                                           Score: 21  Moves: 110 ]
+[ Plain Room                                           Score: 24  Moves: 111 ]
 Dropped.
 
 > west
-[ Chute Room                                           Score: 18  Moves: 111 ]
+[ Chute Room                                           Score: 21  Moves: 112 ]
 Chute Room
 Built into the south wall here is a small metal chute of the kind used for delivering dirty clothes to the laundry. The chute leads steeply upward from here. There are exits to the north, east, and west.
 
 > west
-[ Gallery                                              Score: 18  Moves: 112 ]
+[ Gallery                                              Score: 21  Moves: 113 ]
 Gallery
 This room was obviously an art gallery at some time in the past. There are
 not-so-faded patches on the walls to show where paintings were once hung, and
@@ -804,48 +812,48 @@ stripped of almost all its treasures. There is a doorway to the east.
    Hanging on the south wall is the only surviving painting.
 
 > step into painting
-[ Kansas                                               Score: 18  Moves: 113 ]
+[ Kansas                                               Score: 21  Moves: 114 ]
 You step into the painting, passing through the surface of the canvas as if it were fluid, and find yourself in the middle of the scene it depicted.
 
 Kansas
 You are standing amongst what remains of a farm. Bits and pieces lie in heaps everywhere, indicating the savage fury of the tornado that caused all this. The way south seems relatively clear of debris; all the other directions are blocked by wreckage.
 
 > wait
-[ Kansas                                               Score: 18  Moves: 114 ]
+[ Kansas                                               Score: 21  Moves: 115 ]
 Time passes.
 
 > wait
-[ Kansas                                               Score: 18  Moves: 115 ]
+[ Kansas                                               Score: 21  Moves: 116 ]
 Time passes.
 
 > wait
-[ Kansas                                               Score: 18  Moves: 116 ]
+[ Kansas                                               Score: 21  Moves: 117 ]
 Time passes.
 
 > wait
-[ The Yellow Brick Road                                Score: 18  Moves: 117 ]
+[ The Yellow Brick Road                                Score: 21  Moves: 118 ]
 The wind picks up suddenly; the tornado is coming back! It whirls in, picking up most of the wreckage, and you along with it. Again you faint with dizziness, and again you awake to find that your surroundings are completely different. The tornado is a fairly predictable one: you are back on the Yellow Brick Road.
 
 The Yellow Brick Road
 You're standing on a winding path, built of golden bricks, that vanishes off toward a faintly green city on the horizon. It is a truly beautiful piece of countryside. There are some nice, rolling green hills, and a feeling of contentment in the air.
 
 > follow
-[ The Yellow Brick Road                                Score: 18  Moves: 118 ]
+[ The Yellow Brick Road                                Score: 21  Moves: 119 ]
 The Yellow Brick Road
 This is another part of the Yellow Brick Road. The sparkling green city on the horizon seems a little nearer, and becomes more magnificent the closer you get. There is a cornfield nearby, where the Scarecrow used to work, before the Wicked Witch of the West so callously killed him.
 
 > follow
-[ The Yellow Brick Road                                Score: 18  Moves: 119 ]
+[ The Yellow Brick Road                                Score: 21  Moves: 120 ]
 The Yellow Brick Road
 Here, the road passes through the woods. It's cool and shady, with a pleasant fragrance in the air. The path is forced to twist in and out, yet it remains smooth and unbroken. Through occasional gaps in the trees you can see the shining, emerald-coloured city, closer and more beautiful than ever. You can also see a slightly flattened patch of grass where the Tinman used to stand, and you feel saddened for a moment as you remember how he died. The Wicked Witch is going to pay for that! Right?
 
 > follow
-[ The Yellow Brick Road                                Score: 18  Moves: 120 ]
+[ The Yellow Brick Road                                Score: 21  Moves: 121 ]
 The Yellow Brick Road
 On this stretch of the Yellow Brick Road, the view is filled by the Emerald City. It glints and sparkles in the sunlight, casting a beautiful soft green light out across the countryside. Spoiling an otherwise perfect scene is the grey stone castle far off to the west. This is the exact spot where the lion used to cower so successfully, before he was brutally slaughtered by minions of the Wicked Witch.
 
 > follow
-[ The Edge Of The Emerald City                         Score: 21  Moves: 121 ]
+[ The Edge Of The Emerald City                         Score: 24  Moves: 122 ]
 The Edge Of The Emerald City
 You are now standing on the outskirts of the Emerald City you have come so far
 to find. There's a beautiful green light sparkling all around you. The Yellow
@@ -854,11 +862,11 @@ large, emerald-coloured buildings can be seen.
    There is a large emerald here.
 
 > take emerald
-[ The Edge Of The Emerald City                         Score: 21  Moves: 122 ]
+[ The Edge Of The Emerald City                         Score: 24  Moves: 123 ]
 Taken.
 
 > follow
-[ The Wicked Witch's Castle                            Score: 21  Moves: 123 ]
+[ The Wicked Witch's Castle                            Score: 24  Moves: 124 ]
 As you begin the walk into the centre of the city, you hear the flapping of
 leathery wings from behind you. You turn in time to see the swarm of winged
 monkeys start their dive toward you. They all appear quite weary. One of them
@@ -881,7 +889,7 @@ non-existent, storybook lands.
    The Wicked Witch of the West looks at you and cackles evilly.
 
 > throw water on witch
-[ The Wicked Witch's Castle                            Score: 18  Moves: 124 ]
+[ The Wicked Witch's Castle                            Score: 21  Moves: 125 ]
 You throw the bucket of water over the Witch, and she screams out in pain.
  "Oh, no, you've seen the movie! Noooo! Help me. I'm melting. I'm melting.
 Aah! Oh you wicked person! I'm mlmmmfmmmg. mmmmm mlll...." The Wicked Witch of
@@ -891,27 +899,27 @@ on the floor, and some very ugly clothes.
 It was a good thing you killed the Witch when you did. She was getting set to turn you into something horrid, just as you drenched her. You were very lucky.
 
 > move clothes
-[ The Wicked Witch's Castle                            Score: 21  Moves: 125 ]
+[ The Wicked Witch's Castle                            Score: 24  Moves: 126 ]
 You give the pile of clothes a tentative prod, and it moves a little to the side. Underneath is a small pot of quite disgusting purple cream. Who'd have guessed the Witch was into cosmetics? It sure didn't look like it.
 
 > take pot
-[ The Wicked Witch's Castle                            Score: 21  Moves: 126 ]
+[ The Wicked Witch's Castle                            Score: 24  Moves: 127 ]
 Taken.
 
 > wear slippers
-[ The Wicked Witch's Castle                            Score: 21  Moves: 127 ]
+[ The Wicked Witch's Castle                            Score: 24  Moves: 128 ]
 You're now wearing the ruby slippers.
 
 > click heels
-[ The Wicked Witch's Castle                            Score: 21  Moves: 128 ]
+[ The Wicked Witch's Castle                            Score: 24  Moves: 129 ]
 Click.
 
 > click heels
-[ The Wicked Witch's Castle                            Score: 21  Moves: 129 ]
+[ The Wicked Witch's Castle                            Score: 24  Moves: 130 ]
 Click.
 
 > click heels
-[ Kansas                                               Score: 21  Moves: 130 ]
+[ Kansas                                               Score: 24  Moves: 131 ]
 Click.
 
 The ruby slippers sparkle even more brightly for a moment, and the world starts to spin around you. Everything becomes a whirl: colours and shapes blur together. Eventually the spinning stops, and you manage to catch your breath. You're back in Kansas. And now there's no tornado damage at all! Astonishing! These shoes are a great find.
@@ -919,13 +927,30 @@ The ruby slippers sparkle even more brightly for a moment, and the world starts 
 Kansas
 You are in the yard of a small farmhouse. To the east is a big red barn, while to the south is the house itself. To the north is a gate, which I'll tell you now is closed, and will remain so. The tornado that previously threatened the farm has disappeared over the horizon.
 
+> east
+[ Inside A Barn In Kansas                              Score: 27  Moves: 132 ]
+Inside A Barn In Kansas
+This is the interior of the big red barn. It smells very musty and disused.
+There's nothing exciting to be seen here, just the usual old-red-barn-in-
+the-country stuff. The only exit is through the barn door to the west.
+   There is a small coin here.
+
+> take coin
+[ Inside A Barn In Kansas                              Score: 27  Moves: 133 ]
+Taken.
+
+> west
+[ Kansas                                               Score: 27  Moves: 134 ]
+Kansas
+You are in the yard of a small farmhouse. To the east is a big red barn, while to the south is the house itself. To the north is a gate, which I'll tell you now is closed, and will remain so. The tornado that previously threatened the farm has disappeared over the horizon.
+
 > south
-[ In A Farmhouse In Kansas                             Score: 21  Moves: 131 ]
+[ In A Farmhouse In Kansas                             Score: 27  Moves: 135 ]
 In A Farmhouse In Kansas
 You are standing in the hall of the farmhouse. It's well lit with a bright, cheerful air about it. There is an open doorway to the west, and to the east, and the hall continues to the south.
 
 > west
-[ In A Living Room In Kansas                           Score: 21  Moves: 132 ]
+[ In A Living Room In Kansas                           Score: 27  Moves: 136 ]
 In A Living Room In Kansas
 Strangely, the living room is quite bare. There are none of the usual rugs and
 lamps and so forth that living rooms usually have. It's almost as if someone
@@ -934,7 +959,7 @@ to the east leads back to the hall.
    There is a large painting here.
 
 > step into painting
-[ Forest                                               Score: 21  Moves: 133 ]
+[ Forest                                               Score: 27  Moves: 137 ]
 You step into the painting, passing through the surface of the canvas as if it were fluid, and find yourself in the middle of the scene it depicted.
 
 Forest
@@ -944,7 +969,7 @@ off between the trees to the north, south, east, and west.
    The trees tower above you, casting dappled shadows on the ground.
 
 > east
-[ Statue Room                                          Score: 24  Moves: 134 ]
+[ Statue Room                                          Score: 30  Moves: 138 ]
 Statue Room
 A bronze statue of a man on horseback is displayed against the north wall. It
 shows the horse rearing up on its hind legs in an aggressive pose, while the
@@ -953,14 +978,14 @@ is likely a war memorial of some kind. There are exits to the south and west.
    There is a thin leaflet lying here.
 
 > order 2471
-[ Statue Room                                           Score: 3  Moves: 135 ]
+[ Statue Room                                           Score: 3  Moves: 139 ]
 Suddenly, a hoard of tiny red imps, armed with pitchforks, appears in the room. They swarm all over you, knock you to the ground, and begin kicking and prodding you in a number of sensitive areas. Then, just as suddenly as they appeared, the imps are gone. You get to your feet, rubbing the sore spots, and only then do you realise that the imps have stolen some of your possessions.
 
 > order object
 I hope you have your account number handy (0 cancels).
 
 Enter a number: 55748761
-[ Statue Room                                           Score: 3  Moves: 136 ]
+[ Statue Room                                           Score: 3  Moves: 140 ]
 There is a puff of blue smoke, and the object appears in the room. A message in large, glowing red letters slowly forms in the air above it:
 
                         "THANK YOU FOR SHOPPING WITH US"
@@ -969,11 +994,11 @@ There is a puff of blue smoke, and the object appears in the room. A message in 
 You notice that the catalogue has quietly vanished into thin air whilst all this is happening. Still, you got the object.
 
 > take object
-[ Statue Room                                           Score: 3  Moves: 137 ]
+[ Statue Room                                           Score: 3  Moves: 141 ]
 Taken.
 
 > west
-[ Forest                                                Score: 3  Moves: 138 ]
+[ Forest                                                Score: 3  Moves: 142 ]
 Forest
 This area looks just like an old English forest. In fact, given the abilities
 of those testing you, it probably IS an old English forest. Small trails twist
@@ -981,7 +1006,7 @@ off between the trees to the north, south, east, and west.
    The trees tower above you, casting dappled shadows on the ground.
 
 > south
-[ Large Room                                            Score: 3  Moves: 139 ]
+[ Large Room                                            Score: 3  Moves: 143 ]
 Large Room
 This is a cavernous room with an enormously high ceiling. It is stupendously
 large. The walls are smooth and white, as is the floor. It's hard to tell with
@@ -994,7 +1019,7 @@ doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > south
-[ Small Room                                            Score: 6  Moves: 140 ]
+[ Small Room                                            Score: 6  Moves: 144 ]
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
@@ -1003,7 +1028,7 @@ this room lies in its exits. There are doorways to the south and east.
    There is a very large stool sitting here.
 
 > south
-[ Plain Room                                            Score: 6  Moves: 141 ]
+[ Plain Room                                            Score: 6  Moves: 145 ]
 Plain Room
 This, as it's title would tend to suggest, is a plain room. There's nothing
 more to say, really. It's just.... plain. The walls are plain, the ceiling is
@@ -1014,15 +1039,15 @@ east, and west.
    There is a portable hole here.
 
 > take hole
-[ Plain Room                                            Score: 6  Moves: 142 ]
+[ Plain Room                                            Score: 6  Moves: 146 ]
 Taken.
 
 > put hole on floor
-[ Plain Room                                            Score: 6  Moves: 143 ]
+[ Plain Room                                            Score: 6  Moves: 147 ]
 You place the portable hole carefully on the ground, and hear a "pop" as it connects to whatever is below.
 
 > hole
-[ Hell                                                  Score: 3  Moves: 144 ]
+[ Hell                                                  Score: 3  Moves: 148 ]
 You climb through the portable hole.
 
 Hell
@@ -1037,12 +1062,12 @@ south, winding between the trees and rocks.
    A portable hole is hanging in mid air, about five feet off the ground.
 
 > south
-[ A Horrible Place In Hell                              Score: 3  Moves: 145 ]
+[ A Horrible Place In Hell                              Score: 3  Moves: 149 ]
 A Horrible Place In Hell
 The devastated landscape extends all around you. A path weaves in and out of spurts of flame to the south, and to the east is some sort of clearing. At the end of a short walk to the west you can see a huge, jagged boulder, while to the north a path twists through the warped trees, back to where the portable hole is. Boy, is this place ever depressing!
 
 > south
-[ Another Part Of Hell                                  Score: 6  Moves: 146 ]
+[ Another Part Of Hell                                  Score: 6  Moves: 150 ]
 Another Part Of Hell
 The trail fades away, leaving you no option but to go north again. The view is
 just as bleak and uninteresting here as it is everywhere else in this place.
@@ -1053,43 +1078,45 @@ you're just imagining them.
    There is a large ruby here.
 
 > take ruby
-[ Another Part Of Hell                                  Score: 6  Moves: 147 ]
+[ Another Part Of Hell                                  Score: 6  Moves: 151 ]
 Taken.
 
 > north
-[ A Horrible Place In Hell                              Score: 6  Moves: 148 ]
+[ A Horrible Place In Hell                              Score: 6  Moves: 152 ]
 A Horrible Place In Hell
 The devastated landscape extends all around you. A path weaves in and out of spurts of flame to the south, and to the east is some sort of clearing. At the end of a short walk to the west you can see a huge, jagged boulder, while to the north a path twists through the warped trees, back to where the portable hole is. Boy, is this place ever depressing!
 
 > east
-[ A Clearing In Hell                                    Score: 6  Moves: 149 ]
+[ A Clearing In Hell                                    Score: 6  Moves: 153 ]
 A Clearing In Hell
 This is a flat place with no trees and only a few rocks, which is probably about as close as you're going to get to a clearing in Hell. Even the flames aren't as high here. The only path out of this almost-clearing leads off to the west. Sitting on the ground are three large leather-bound chests. They're embossed with their owners' names: ∙H Sibbur∙, ~S Lived~, and -N O'Mead-.
 
 > open h sibbur
-[ A Clearing In Hell                                   Score: 27  Moves: 150 ]
+[ A Clearing In Hell                                   Score: 33  Moves: 154 ]
 The chest marked ∙H Sibbur∙ is now open. You'd better look inside to see
 what you've found.
 Inside, you see the following:
    There is a golden amulet lying here. (Inside h h sibbur)
    There is a pair of beautiful ruby slippers here. (Inside h h sibbur)
    There is a lightsabre here. (Inside h h sibbur)
+   There is a long, green cloak here. (Inside h h sibbur)
+   There is a small coin here. (Inside h h sibbur)
    There is a large emerald here. (Inside h h sibbur)
    There is a small pot of purple goo here. (Inside h h sibbur)
    There is a large sapphire here. (Inside h h sibbur)
    There is a wooden pail here. (Inside h h sibbur)
 
 > take all from h sibbur
-[ A Clearing In Hell                                   Score: 27  Moves: 151 ]
+[ A Clearing In Hell                                   Score: 33  Moves: 155 ]
 You take everything out of the chest.
 
 > west
-[ A Horrible Place In Hell                             Score: 27  Moves: 152 ]
+[ A Horrible Place In Hell                             Score: 33  Moves: 156 ]
 A Horrible Place In Hell
 The devastated landscape extends all around you. A path weaves in and out of spurts of flame to the south, and to the east is some sort of clearing. At the end of a short walk to the west you can see a huge, jagged boulder, while to the north a path twists through the warped trees, back to where the portable hole is. Boy, is this place ever depressing!
 
 > north
-[ Hell                                                 Score: 27  Moves: 153 ]
+[ Hell                                                 Score: 33  Moves: 157 ]
 Hell
 You are currently in Hell, and as you might expect, the landscape is quite
 desolate. Huge flames spout from cracks in the ground, casting a horrible red
@@ -1102,7 +1129,7 @@ south, winding between the trees and rocks.
    A portable hole is hanging in mid air, about five feet off the ground.
 
 > hole
-[ Plain Room                                           Score: 30  Moves: 154 ]
+[ Plain Room                                           Score: 36  Moves: 158 ]
 Plain Room
 This, as it's title would tend to suggest, is a plain room. There's nothing
 more to say, really. It's just.... plain. The walls are plain, the ceiling is
@@ -1113,26 +1140,26 @@ east, and west.
    There is an opal ring here.
 
 > take hole
-[ Plain Room                                           Score: 30  Moves: 155 ]
+[ Plain Room                                           Score: 36  Moves: 159 ]
 You peel the hole carefully off the floor, and the exit vanishes.
 
 > rub lightsabre with cream
-[ Plain Room                                           Score: 27  Moves: 156 ]
+[ Plain Room                                           Score: 33  Moves: 160 ]
 Suddenly it seems to come alive, making several quick darting movements around the room, before finally vanishing in a puff of white smoke. The smoke drifts into a vague "S" shape before it disperses. The lightsabre is gone.
 
 > rub pot with cream
-[ Plain Room                                           Score: 24  Moves: 157 ]
+[ Plain Room                                           Score: 30  Moves: 161 ]
 Suddenly it seems to come alive, making several quick darting movements around the room, before finally vanishing in a puff of white smoke. The smoke drifts into a vague "S" shape before it disperses. The pot is gone.
 
 > push switch
-[ Temple                                                Score: 3  Moves: 158 ]
+[ Temple                                                Score: 3  Moves: 162 ]
 A swirl of colour gathers in the air around you, momentarily cutting off your view. There is a humming noise from the mystery object to accompany this process. The colour quickly fades away, and you find yourself in another room.
 
 Temple
 Huge stone pillars are spaced evenly around the room to support the very high roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare back at you malevolently as you look at them. Against the north wall there is a large, high-backed seat, also carved out of stone. Presumably a person of great power would sit in this seat, and all the other, less powerful people would come and pray to him or her. Those days are long since past, however, and no-one has used this temple in quite some time. To the south and west there are small, darkened doorways between the pillars.
 
 > push seat
-[ Temple                                                Score: 3  Moves: 159 ]
+[ Temple                                                Score: 3  Moves: 163 ]
 With every muscle straining, you manage to move the seat a short way to the side, scratching the floor as you do. Behind the seat is a large opening, leading north. (By the way, your arms hurt.)
 
 Temple
@@ -1147,12 +1174,12 @@ small, darkened doorways between the pillars.
    There's also an opening in the north wall, now that you've moved the seat.
 
 > north
-[ Dusty Room                                            Score: 3  Moves: 160 ]
+[ Dusty Room                                            Score: 3  Moves: 164 ]
 Dusty Room
 As you might expect, there is a great deal of dust here. The room is large, high roofed, and obviously hasn't been used in quite some time. The dust on the floor is thick and mostly undisturbed. The only footprints are your own. To the south is the opening through which you entered.
 
 > push switch
-[ Sealed Room                                           Score: 9  Moves: 161 ]
+[ Sealed Room                                           Score: 9  Moves: 165 ]
 A swirl of colour gathers in the air around you, momentarily cutting off your view. There is a humming noise from the mystery object to accompany this process. The colour quickly fades away, and you find yourself in another room.
 
 Sealed Room
@@ -1164,30 +1191,38 @@ walls, providing just enough light to see by. There are no exits.
    There is a small pot of purple goo here.
 
 > take all
-[ Sealed Room                                           Score: 9  Moves: 162 ]
+[ Sealed Room                                           Score: 9  Moves: 166 ]
 white sphere: you can't. It's attached to the roof by a tough string. (off) lightsabre: taken. small pot: taken.
 
 > (on)
-[ Sealed Room                                           Score: 9  Moves: 163 ]
+[ Sealed Room                                           Score: 9  Moves: 167 ]
 You push the (on) stud, and, with a hum of ionizing air, a three foot blue beam leaps from one end of the lightsabre to form the blade. You wave it around (rather carelessly, I might add), and it makes a "vvvshuuww" noise as it scythes through the air.
 
 > cut string with lightsabre
-[ Sealed Room                                          Score: 12  Moves: 164 ]
+[ Sealed Room                                          Score: 12  Moves: 168 ]
 The extra three feet provided by the lightsabre is enough to reach the string supporting the white sphere. You bring the blade around in an overly dramatic sweeping motion, and there is a slight fizzling noise as it cuts the string. Luckily, the sphere doesn't break when it hits the ground.
 
 > rub sphere with cream
-[ Sealed Room                                           Score: 9  Moves: 165 ]
+[ Sealed Room                                           Score: 9  Moves: 169 ]
 Suddenly it seems to come alive, making several quick darting movements around the room, before finally vanishing in a puff of white smoke. The smoke drifts into a vague "N" shape before it disperses. The sphere is gone.
 
+> rub lightsabre with cream
+[ Sealed Room                                           Score: 6  Moves: 170 ]
+Suddenly it seems to come alive, making several quick darting movements around the room, before finally vanishing in a puff of white smoke. The smoke drifts into a vague "N" shape before it disperses. The lightsabre is gone.
+
+> rub pot with cream
+[ Sealed Room                                           Score: 3  Moves: 171 ]
+Suddenly it seems to come alive, making several quick darting movements around the room, before finally vanishing in a puff of white smoke. The smoke drifts into a vague "N" shape before it disperses. The pot is gone.
+
 > push switch
-[ Dusty Room                                            Score: 3  Moves: 166 ]
+[ Dusty Room                                            Score: 3  Moves: 172 ]
 A swirl of colour gathers in the air around you, momentarily cutting off your view. There is a humming noise from the mystery object to accompany this process. The colour quickly fades away, and you find yourself in another room.
 
 Dusty Room
 As you might expect, there is a great deal of dust here. The room is large, high roofed, and obviously hasn't been used in quite some time. The dust on the floor is thick and mostly undisturbed. The only footprints are your own. To the south is the opening through which you entered.
 
 > south
-[ Temple                                                Score: 3  Moves: 167 ]
+[ Temple                                                Score: 3  Moves: 173 ]
 Temple
 Huge stone pillars are spaced evenly around the room to support the very high
 roof. Incredibly ugly gargoyle faces, carved into the pillars, seem to glare
@@ -1200,7 +1235,7 @@ small, darkened doorways between the pillars.
    There's also an opening in the north wall, now that you've moved the seat.
 
 > push switch
-[ Plain Room                                           Score: 27  Moves: 168 ]
+[ Plain Room                                           Score: 39  Moves: 174 ]
 A swirl of colour gathers in the air around you, momentarily cutting off your view. There is a humming noise from the mystery object to accompany this process. The colour quickly fades away, and you find yourself in another room.
 
 Plain Room
@@ -1211,28 +1246,27 @@ that makes this room at all bearable is that you can leave it to the north,
 east, and west.
    There is a golden amulet lying here.
    There is a pair of beautiful ruby slippers here.
+   There is a lightsabre here, with a glowing blue blade.
    There is a smooth white sphere here.
+   There is a long, green cloak here.
    There is a large ruby here.
+   There is a small coin here.
    There is a large emerald here.
+   There is a small pot of purple goo here.
    There is a large sapphire here.
    There is a wooden pail here.
    There is an opal ring here.
    There is a portable hole here.
 
 > take all
-[ Plain Room                                           Score: 27  Moves: 169 ]
+[ Plain Room                                           Score: 39  Moves: 175 ]
 golden amulet: taken.
-ruby slippers: taken.
-white sphere: taken.
-large ruby: taken.
-large emerald: taken.
-large sapphire: taken.
-wooden pail: taken.
-opal ring: taken.
-portable hole: taken.
+ruby slippers: taken. (on) lightsabre: taken. white sphere: taken. green cloak: taken. large ruby: taken. small coin: taken. large emerald: taken. small pot: taken. large sapphire: taken. You're carrying too much to take the $adjective noun$. opal ring: taken. You're carrying too much to take the $adjective noun$.
 
 > north
-[ Small Room                                           Score: 30  Moves: 170 ]
+[ Small Room                                           Score: 39  Moves: 176 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Small Room
 You are in a small room with a low roof. The real distinguishing feature of
 this room lies in its exits. There are doorways to the south and east.
@@ -1241,7 +1275,7 @@ this room lies in its exits. There are doorways to the south and east.
    There is a very large stool sitting here.
 
 > north
-[ Large Room                                           Score: 27  Moves: 171 ]
+[ Large Room                                           Score: 36  Moves: 177 ]
 Large Room
 This is a cavernous room with an enormously high ceiling. It is stupendously
 large. The walls are smooth and white, as is the floor. It's hard to tell with
@@ -1254,17 +1288,23 @@ doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > west
-[ Kitchen                                              Score: 27  Moves: 172 ]
+[ Kitchen                                              Score: 36  Moves: 178 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Kitchen
 Now this game has everything, INCLUDING the kitchen sink. It's against the south wall, sparkling in the light. It looks almost brand new. The rest of the room is fairly unremarkable, and not worth bothering with, so I'm not going to. There are doorways to the north, east, and west.
 
 > west
-[ Guardsman's Room                                     Score: 27  Moves: 173 ]
+[ Guardsman's Room                                     Score: 36  Moves: 179 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Guardsman's Room
 This particular room has a very austere feel about it, like a bank or a museum, which is almost certainly due to the Silver Guardsman standing in front of the doorway to the west. There is the feeling that if you were to step out of line, you'd be in trouble. There are other, unguarded doorways to the north and east, which you can use without fear. Probably.
 
 > north
-[ Mosaic Room                                          Score: 27  Moves: 174 ]
+[ Mosaic Room                                          Score: 36  Moves: 180 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Mosaic Room
 The floor here is distinctive; a colourful mosaic pattern made up of thousands
 of tiny ceramic tiles, meticulously fitted together by hand (or possibly even
@@ -1272,35 +1312,35 @@ several) to give a perfectly smooth surface. The doorway is to the south.
    On the floor is a huge stone cube, with an ornate mirror on the east face.
 
 > wait
-[ Mosaic Room                                          Score: 27  Moves: 175 ]
+[ Mosaic Room                                          Score: 36  Moves: 181 ]
 Time passes.
 
 > wait
-[ Mosaic Room                                          Score: 27  Moves: 176 ]
+[ Mosaic Room                                          Score: 36  Moves: 182 ]
 Time passes.
 
 > wait
-[ Mosaic Room                                          Score: 27  Moves: 177 ]
+[ Mosaic Room                                          Score: 36  Moves: 183 ]
 Time passes.
 
 > wait
-[ Mosaic Room                                          Score: 27  Moves: 178 ]
+[ Mosaic Room                                          Score: 36  Moves: 184 ]
 Time passes.
 
 > wait
-[ Void                                                 Score: 27  Moves: 179 ]
+[ Void                                                 Score: 36  Moves: 185 ]
 At that moment, the ornate mirror stops reflecting and turns completely black. There is a sudden gale-force wind, pulling you toward the stone cube, and you are sucked through the surface of the mirror.
 
 You are floating in a dark, endless void.
 
 > put ruby and emerald and sapphire in sphere
-[ Void                                                 Score: 27  Moves: 182 ]
+[ Void                                                 Score: 36  Moves: 188 ]
 The ruby is now in the sphere.
 The emerald is now in the sphere.
 The sapphire is now in the sphere.
 
 > wait
-[ Inside The Containment Cube                          Score: 21  Moves: 183 ]
+[ Inside The Containment Cube                          Score: 30  Moves: 189 ]
 The white sphere suddenly gives off an incredibly bright flash of light. The black void surrounding and restraining you is unable to stand up to the intensity of the magical burst, and instantly evaporates. With nothing to support you any longer, you fall to the floor of your former prison with a thud and an interesting "ooff" noise.
 
 Inside The Containment Cube
@@ -1311,11 +1351,13 @@ to. There really isn't much else to do here.
    There is a pair of eyeglasses here.
 
 > take glasses
-[ Inside The Containment Cube                          Score: 21  Moves: 184 ]
+[ Inside The Containment Cube                          Score: 30  Moves: 190 ]
 Taken.
 
 > east
-[ Mosaic Room                                          Score: 21  Moves: 185 ]
+[ Mosaic Room                                          Score: 30  Moves: 191 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Mosaic Room
 The floor here is distinctive; a colourful mosaic pattern made up of thousands
 of tiny ceramic tiles, meticulously fitted together by hand (or possibly even
@@ -1323,17 +1365,189 @@ several) to give a perfectly smooth surface. The doorway is to the south.
    On the floor is a huge stone cube, with an ornate mirror on the east face.
 
 > south
-[ Guardsman's Room                                     Score: 21  Moves: 186 ]
+[ Guardsman's Room                                     Score: 30  Moves: 192 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Guardsman's Room
 This particular room has a very austere feel about it, like a bank or a museum, which is almost certainly due to the Silver Guardsman standing in front of the doorway to the west. There is the feeling that if you were to step out of line, you'd be in trouble. There are other, unguarded doorways to the north and east, which you can use without fear. Probably.
 
 > east
-[ Kitchen                                              Score: 21  Moves: 187 ]
+[ Kitchen                                              Score: 30  Moves: 193 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Kitchen
 Now this game has everything, INCLUDING the kitchen sink. It's against the south wall, sparkling in the light. It looks almost brand new. The rest of the room is fairly unremarkable, and not worth bothering with, so I'm not going to. There are doorways to the north, east, and west.
 
 > east
-[ Large Room                                           Score: 21  Moves: 188 ]
+[ Large Room                                           Score: 30  Moves: 194 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Large Room
+This is a cavernous room with an enormously high ceiling. It is stupendously
+large. The walls are smooth and white, as is the floor. It's hard to tell with
+the roof; at that distance it could be blue with pink stripes and you still
+wouldn't be able to make it out clearly. You could build a tennis court in here
+without difficulty, with enough room left over for an Olympic swimming pool
+(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
+rink over THERE). When you get bored with this prodigious size, there are
+doorways leading to the north, east, and west.
+   The arched door to the south is currently open.
+
+> south
+[ Small Room                                           Score: 33  Moves: 195 ]
+Small Room
+You are in a small room with a low roof. The real distinguishing feature of
+this room lies in its exits. There are doorways to the south and east.
+   To the north there's a large archway in the wall there, allowing passage.
+   There is a magic crank here.
+   There is a very large stool sitting here.
+
+> take crank
+[ Small Room                                           Score: 33  Moves: 196 ]
+Taken.
+
+> south
+[ Plain Room                                           Score: 36  Moves: 197 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Plain Room
+This, as it's title would tend to suggest, is a plain room. There's nothing
+more to say, really. It's just.... plain. The walls are plain, the ceiling is
+plain. The floor's a little dusty, but it's very plain dust. The only feature
+that makes this room at all bearable is that you can leave it to the north,
+east, and west.
+   There is a wooden pail here.
+   There is a portable hole here.
+
+> wear glasses
+[ Plain Room                                           Score: 36  Moves: 198 ]
+Your vision seems to sparkle for an instant as you put on the eyeglasses.
+
+> wear slippers
+[ Plain Room                                           Score: 36  Moves: 199 ]
+You're now wearing the ruby slippers.
+
+> drop crank
+[ Plain Room                                           Score: 36  Moves: 200 ]
+Dropped.
+
+> drop lightsabre
+[ Plain Room                                           Score: 36  Moves: 201 ]
+Dropped.
+
+> wear cloak
+[ Plain Room                                           Score: 36  Moves: 202 ]
+You're now wearing the green cloak.
+
+> take all
+[ Plain Room                                           Score: 36  Moves: 203 ]
+magic crank: taken.
+(on) lightsabre: taken.
+wooden pail: taken.
+portable hole: taken.
+
+> north
+[ Small Room                                           Score: 36  Moves: 204 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Small Room
+You are in a small room with a low roof. The real distinguishing feature of
+this room lies in its exits. There are doorways to the south and east.
+   To the north there's a large archway in the wall there, allowing passage.
+   There is a very large stool sitting here.
+
+> north
+[ Large Room                                           Score: 36  Moves: 205 ]
+Large Room
+This is a cavernous room with an enormously high ceiling. It is stupendously
+large. The walls are smooth and white, as is the floor. It's hard to tell with
+the roof; at that distance it could be blue with pink stripes and you still
+wouldn't be able to make it out clearly. You could build a tennis court in here
+without difficulty, with enough room left over for an Olympic swimming pool
+(and I think we'll put a spa and sauna in THAT corner, and maybe an ice-skating
+rink over THERE). When you get bored with this prodigious size, there are
+doorways leading to the north, east, and west.
+   The arched door to the south is currently open.
+
+> west
+[ Kitchen                                              Score: 36  Moves: 206 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Kitchen
+Now this game has everything, INCLUDING the kitchen sink. It's against the south wall, sparkling in the light. It looks almost brand new. The rest of the room is fairly unremarkable, and not worth bothering with, so I'm not going to. There are doorways to the north, east, and west.
+
+> west
+[ Guardsman's Room                                     Score: 36  Moves: 207 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Guardsman's Room
+This particular room has a very austere feel about it, like a bank or a museum, which is almost certainly due to the Silver Guardsman standing in front of the doorway to the west. There is the feeling that if you were to step out of line, you'd be in trouble. There are other, unguarded doorways to the north and east, which you can use without fear. Probably.
+
+> put hole on south wall
+[ Guardsman's Room                                     Score: 36  Moves: 208 ]
+The portable hole connects to the next room with a barely audible "pop".
+
+> hole
+[ Railway Station                                      Score: 39  Moves: 209 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+You climb through the portable hole.
+
+Railway Station
+This is the platform of a suburban railway station. The rails are to the west,
+three feet lower than the level of the platform. There is a bench of the
+extremely uncomfortable type that Railway Authorities around the world seem to
+delight in providing, fixed to the platform to prevent it being stolen, I
+suppose. As if anyone would bother. To the north and south, the platform is
+abruptly cut off by stone walls, while to the east is a doorway labelled
+"Exit". The rails lie to the west, as I said, but there's also a large sign
+ordering you to stay away, it might be dangerous.
+   You can climb through the portable hole attached to the north wall.
+   There is a piece of paper here.
+
+> take hole
+[ Railway Station                                      Score: 39  Moves: 210 ]
+You get your fingers under the edge of the portable hole and peel it off the wall. It comes free with a sound like soapy bathwater being drained.
+
+> take paper
+[ Railway Station                                      Score: 39  Moves: 211 ]
+Taken.
+
+> east
+[ Turnstile                                            Score: 39  Moves: 212 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Turnstile
+This is more of a passageway than a room. It curves from the south and goes to
+the west. Alternatively, it could curve from the west and go to the south.
+   Barring the western exit is a shiny metal turnstile.
+
+> south
+[ Chute Room                                           Score: 39  Moves: 213 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Chute Room
+Built into the south wall here is a small metal chute of the kind used for delivering dirty clothes to the laundry. The chute leads steeply upward from here. There are exits to the north, east, and west.
+
+> east
+[ Plain Room                                           Score: 39  Moves: 214 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Plain Room
+This, as it's title would tend to suggest, is a plain room. There's nothing more to say, really. It's just.... plain. The walls are plain, the ceiling is plain. The floor's a little dusty, but it's very plain dust. The only feature that makes this room at all bearable is that you can leave it to the north, east, and west.
+
+> north
+[ Small Room                                           Score: 39  Moves: 215 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
+Small Room
+You are in a small room with a low roof. The real distinguishing feature of
+this room lies in its exits. There are doorways to the south and east.
+   To the north there's a large archway in the wall there, allowing passage.
+   There is a very large stool sitting here.
+
+> north
+[ Large Room                                           Score: 39  Moves: 216 ]
 Large Room
 This is a cavernous room with an enormously high ceiling. It is stupendously
 large. The walls are smooth and white, as is the floor. It's hard to tell with
@@ -1346,42 +1560,247 @@ doorways leading to the north, east, and west.
    The arched door to the south is currently open.
 
 > east
-[ Plant Room                                           Score: 21  Moves: 189 ]
+[ Plant Room                                           Score: 39  Moves: 217 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Plant Room
 In the middle of the room is a gigantic plant, a kind of exotic Venus Flytrap, I guess. It's about seven feet tall, including its red ceramic pot, and has long thin runners spreading out across the whole floor. The plant seems to be moving slightly, and there's a faint murmuring sound. There are doorways to the north, east and west.
 
 > east
-[ Antechamber                                          Score: 21  Moves: 190 ]
+[ Antechamber                                          Score: 39  Moves: 218 ]
 The plant moves its pod slightly to one side, and regards you for a moment.
  "Guy sure looks like plant food to me," it says in a deep, menacing voice.
+
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
 
 Antechamber
 This room is the reception area for a large hall. Marks on the walls indicate where posters once hung, advertising functions in the hall, but they have long since been stripped down. You can hear a strange muffled noise here. There is a doorway to the north, leading into the hall, and another to the west.
 
 > north
-[ Hall, South End                                      Score: 21  Moves: 191 ]
+[ Hall, South End                                      Score: 39  Moves: 219 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Hall, South End
 This is the south end of a large, empty stone hall with a rather high roof. There are no furnishings: the hall appears quite stark and cold. There is a small doorway to the south, while to the north, the hall continues.
 
 > north
-[ Hall, North End                                      Score: 21  Moves: 192 ]
+[ Hall, North End                                      Score: 39  Moves: 220 ]
+As you move, the lightsabre makes its characteristic "zzzshuuww" noise.
+
 Hall, North End
-You are standing at the northern end of a large, high-roofed stone hall. It's unfurnished and appears to have been used in the past for some kind of dancing, judging by the scuff-marks on the floor. Something to the north catches your eye, but when you turn to look, there's nothing there. The hall continues to the south, and there's also a doorway marked "Cloakroom" to the west.
+You are standing at the northern end of a large, high-roofed stone hall. It's
+unfurnished and appears to have been used in the past for some kind of dancing,
+judging by the scuff-marks on the floor. Something to the north catches your
+eye, but when you turn to look, there's nothing there. The hall continues to
+the south, and there's also a doorway marked "Cloakroom" to the west.
+   Looking through the glasses, you can see a small golden door to the north.
 
 > wear glasses
-[ Hall, North End                                      Score: 21  Moves: 193 ]
-Your vision seems to sparkle for an instant as you put on the eyeglasses. A small golden door becomes visible in the north wall. You couldn't see it previously, but these delicate gold spectacles must have abilities far beyond those of ordinary delicate gold spectacles.
+[ Hall, North End                                      Score: 39  Moves: 221 ]
+You already have the glasses on. Keep track of your wardrobe, huh?
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 222 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 223 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 224 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 225 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 226 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 227 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 228 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 229 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 230 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 231 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 232 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 233 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 234 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 235 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 236 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 237 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 238 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 239 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 240 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 241 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 242 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 243 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 244 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 245 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 246 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 247 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 248 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 249 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 250 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 251 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 252 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 253 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 254 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 255 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 256 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 257 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 258 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 259 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 260 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 261 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 262 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 263 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 264 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 265 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 266 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 39  Moves: 267 ]
+Time passes.
+
+> wait
+[ Hall, North End                                      Score: 42  Moves: 268 ]
+Just at that moment, a troupe of dwarves files into the room. They each have a pick and a white beard, and are singing a song about going off to work, or something. You count seven of them, all told. You can't understand why they are all so happy about working, until the one on the end of the line drops a huge diamond on the floor, and you realise just where they work. After marching around for a while, singing, they wander out of the room again, leaving the diamond behind. They don't seem at all concerned about it.
+
+> take diamond
+[ Hall, North End                                      Score: 42  Moves: 269 ]
+Taken.
 
 > put amulet in indentation
-[ Hall, North End                                      Score: 18  Moves: 194 ]
+[ Hall, North End                                      Score: 39  Moves: 270 ]
 Hesitantly, you push the amulet into the indentation on the small golden door. It fits perfectly, meshing with the surface so well that it becomes totally indistinguishable from the door itself. There is a click, and the door pops slightly ajar. You pull it all the way open to reveal.... a brick wall. A solid, blank, brick wall, with no way through. All this effort for a brick wall. What a shame! It led you a merry chase, though, didn't it? From Hell to Oz and back again. What more could you ask for in a game? Of course, you still have to get out of this place. There has to be a way.... right?
 
 > put hole on north wall
-[ Hall, North End                                      Score: 18  Moves: 195 ]
+[ Hall, North End                                      Score: 39  Moves: 271 ]
 You apply the portable hole to the blank brick wall inside the door frame, and, with a loud "pop", it creates an exit in the north wall.
 
 > hole
-[ End                                                  Score: 18  Moves: 195 ]
+[ End                                                  Score: 39  Moves: 271 ]
 You climb through the portable hole.
 
 The End-Of-The-Game Room
@@ -1392,8 +1811,8 @@ You pass the test and are accepted by the Multi-Dimensional Thieves' Guild. A lo
 
 Your ranking is Multi-Dimensional Thief.
 
-Your score is 18 (out of 50 possible).
-You have visited 58 locations (out of 100 in the game)
+Your score is 39 (out of 50 possible).
+You have visited 60 locations (out of 100 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

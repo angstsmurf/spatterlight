@@ -23,6 +23,10 @@ e
 # heal the arm
 u
 n
+# a ration bar under the pillow
+get pillow
+get ration bar
+drop pillow
 sw
 sit on bed
 z
@@ -100,6 +104,10 @@ drop ball
 open tray
 get red chip
 put red chip in panel
+get green chip
+put green chip in panel
+get white chip
+put white chip in panel
 close tray
 n
 e
@@ -113,8 +121,96 @@ e
 n
 n
 w
-# second hop, for a usable offset
+# kitchen (the green chip runs it): empty the oven, cook a meal
+e
+n
+turn on cooking console
+read cooking console
+open microwave
+get flashlight
+close microwave
+drop flashlight
+push 1
+z
+z
+z
+z
+z
+open microwave
+get meal
+# mining console (the white chip): short range scan finds the alien ship
 s
+w
+d
+s
+turn on console
+read console
+push 2
+# fly to it in normal space
+n
+u
+s
+read console
+push 3
+push 1
+vector 4867
+push 3
+distance 40
+push 4
+z
+eat ration bar
+# suit up
+n
+d
+n
+open suit
+affix patch
+close suit
+connect suit
+wear suit
+s
+e
+# across to the alien ship, the warped gadget is nine bubbles in
+push hatch
+out
+jump
+e
+e
+u
+ne
+se
+s
+u
+se
+u
+get gadget
+d
+nw
+d
+n
+nw
+sw
+d
+w
+w
+out
+enter
+# three hops away re-roll the vector until the home marker plus it fits in four digits
+w
+u
+s
+read console
+push 3
+push 1
+vector 1000
+push 4
+z
+read console
+push 3
+push 1
+vector 1000
+push 4
+z
 read console
 push 3
 push 1
@@ -131,6 +227,7 @@ read charts
 
 
 s
+eat meal
 # swap the damaged chips in the three cores
 d
 d
@@ -171,20 +268,13 @@ s
 read console
 push 3
 push 2
-marker 6898
+marker 8071
 push 2
 push 4
 z
-# suit up while in Skip-Space
+# down to the hatch while in Skip-Space
 n
 d
-n
-open suit
-affix patch
-close suit
-connect suit
-wear suit
-s
 e
 z
 z

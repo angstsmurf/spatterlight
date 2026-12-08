@@ -28,6 +28,7 @@ get stone
 n
 get sandwich
 n
+get ghost
 e
 d
 get crossbow

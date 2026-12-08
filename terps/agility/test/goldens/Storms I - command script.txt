@@ -57,7 +57,7 @@ give license
 get envelope
 open envelope
 get letter
-drop envelope
+z
 n
 e
 s
@@ -166,7 +166,6 @@ n
 e
 s
 push button
-drop cutters
 n
 w
 w
@@ -174,6 +173,7 @@ s
 s
 w
 w
+drop cutters
 w
 n
 n
@@ -340,11 +340,11 @@ wait
 w
 wait
 w
-look
 wait
 w
 get brass key
 e
+get pamphlet
 s
 s
 e
@@ -357,7 +357,7 @@ w
 n
 e
 unlock door
-drop brass key
+drop license
 e
 get form
 turn panel
@@ -396,17 +396,28 @@ give urn
 s
 look
 s
+buy balloon
+y
 w
 w
 s
 s
+get cutters
 s
 s
+e
+s
+w
+get newspaper
+e
+n
+w
 w
 n
 n
 w
 n
+e
 e
 e
 turn panel
@@ -414,11 +425,18 @@ turn panel
 look
 get black key
 i
+z
+z
+z
+z
+z
+z
+z
 wave wand
+e
 e
 n
 n
-w
 w
 w
 n
@@ -451,6 +469,7 @@ s
 w
 w
 s
+e
 e
 e
 e
@@ -486,6 +505,7 @@ in
 open machine
 put cat in machine
 pull lever
+get silver key
 out
 n
 n
@@ -499,6 +519,14 @@ s
 e
 e
 e
+e
+e
+s
+wave wand at wood
+get device
+n
+w
+w
 n
 e
 ne

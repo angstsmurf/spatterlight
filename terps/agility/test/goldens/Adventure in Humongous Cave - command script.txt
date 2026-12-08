@@ -1,6 +1,7 @@
 # Wizard mode (foobar/agt). All 37 treasures: 35 dropped in the building or the walk-in safe,
 # eggs paid to the troll and recovered with fee/fie/foe/foo, ring dropped last. The cave then
-# closes and xyzzy leads out of the cylindrical chamber; the game has no win action, so 829/1000.
+# closes and xyzzy leads out of the cylindrical chamber; s, s, d from End of road then dives through
+# the slit in the streambed into the Treasure room (room 53, WIN END, 30 points): 859/1000.
 foobar
 agt
 in
@@ -108,6 +109,8 @@ drop all
 e
 get emerald
 w
+open knapsack
+get matches
 get lamp
 get pillow
 get eggs
@@ -126,6 +129,11 @@ get pearl
 u
 u
 s
+e
+get magazine
+e
+drop magazine
+e
 w
 s
 u
@@ -163,6 +171,17 @@ get chest
 n
 d
 w
+w
+w
+d
+d
+d
+d
+d
+ring
+u
+e
+e
 d
 n
 n
@@ -185,6 +204,7 @@ w
 get pitcher
 put rose in pitcher
 get water
+smell rose
 e
 n
 e
@@ -194,21 +214,42 @@ n
 n
 e
 e
+n
+get candle
+light candle
+pray
+s
 s
 s
 get cross
 n
 e
 s
+pull rope
 climb rope
 get weathercock
 climb rope
 n
+u
+w
+read faded sign
+e
+d
 d
 get urn
 open urn
 get ashes
 drop ashes
+get ashes
+open coffin
+d
+e
+s
+throw ashes
+help
+n
+w
+u
 u
 w
 n
@@ -293,6 +334,13 @@ drop parka
 inventory
 plugh
 s
+s
+nw
+e
+get mushroom
+s
+s
+n
 d
 w
 d
@@ -305,6 +353,7 @@ climb beanstalk
 w
 n
 n
+eat mushroom
 d
 y
 n
@@ -324,7 +373,6 @@ e
 n
 n
 plugh
-drop disk
 drop beads
 n
 get shovel
@@ -379,8 +427,10 @@ n
 n
 w
 s
+read disk
 s
 u
+drop disk
 drop helmet
 drop spyglass
 drop bag
@@ -392,6 +442,7 @@ s
 s
 nw
 e
+kiss toad
 eat mushroom
 s
 s
@@ -404,6 +455,11 @@ nw
 n
 get vial
 n
+z
+z
+e
+get mushroom
+s
 s
 n
 n
@@ -507,6 +563,9 @@ get bracelet
 e
 throw teeth
 e
+ne
+get flask
+s
 s
 nw
 nw
@@ -525,6 +584,9 @@ d
 examine yacht
 get yacht
 n
+drop flask
+open flask
+open pentagram
 n
 u
 s
@@ -552,6 +614,7 @@ s
 n
 e
 e
+eat mushroom
 get sceptre
 w
 w
@@ -644,4 +707,6 @@ z
 z
 zorton
 xyzzy
-score
+s
+s
+d

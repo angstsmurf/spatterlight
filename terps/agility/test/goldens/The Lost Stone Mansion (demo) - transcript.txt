@@ -208,14 +208,18 @@ You reach for the glint, grabbing a metal knob.  Turning the knob, you discover 
 
    A terrifying ghost floats nearby, glowing.
 
+> get ghost
+[ Portal                                               Score: 488  Moves: 28 ]
+You pick up the terrifying ghost.
+
 > e
-[ Plummeting foyer                                     Score: 483  Moves: 28 ]
+[ Plummeting foyer                                     Score: 488  Moves: 29 ]
 You've entered another room, quite a bit larger than the last.  A sharp ray of light penetrates through the floating dust from a crack twenty feet above you.  You notice a plummeting metal stairway directly in front of you. It descends, in a sharp spiral direction, directly into darkness--and the unknown.
 
    You weren't sure for a moment, but yes, a rat just scurried near you.
 
 > d
-[ Passage                                              Score: 693  Moves: 29 ]
+[ Passage                                              Score: 698  Moves: 30 ]
 You travelled round and round for minutes, feeling only the chill of the cold steel rail on the spiral staircase as you descended in the breezy dark. Now you stand firmly on the hard stone floor of an underground passageway.  By using your flashlight, you notice the walls are only seven feet high and the passage is only three feet wide--quite narrow.  Two dead sewer rats appear to the south.  To the north the passageway darkly extends.  You hear dripping sounds, probably water. The sounds echo in the underground corridor.  As you look around, you notice a small rivulet of dirty liquid running down the side of the clammy wall in front of you.
 
 You realize that the passageway extends north and south as you stand near the stairway.  You must either venture through the passage, or go back up the stairway--a long winding climb.
@@ -224,11 +228,11 @@ You realize that the passageway extends north and south as you stand near the st
    A small, helpless, leopard cub appears from up the corridor.
 
 > get crossbow
-[ Passage                                              Score: 693  Moves: 30 ]
+[ Passage                                              Score: 698  Moves: 31 ]
 You pick up the pistol-size crossbow.
 
 > n
-[ Bedroom                                              Score: 703  Moves: 31 ]
+[ Bedroom                                              Score: 708  Moves: 32 ]
 For a fraction of a second after you entered the room, you caught a glimpse of someone quickly leaving through the north doorway!
 
      As you entered the room, the opening by which you came slammed shut.
@@ -244,11 +248,11 @@ A single candle sits in a short brass candlestick on the end table. (Providing l
    You see a dark book.
 
 > get book
-[ Bedroom                                              Score: 703  Moves: 32 ]
+[ Bedroom                                              Score: 708  Moves: 33 ]
 You pick up the dark book.
 
 > w
-[ End Mansion Demo                                     Score: 693  Moves: 32 ]
+[ End Mansion Demo                                     Score: 698  Moves: 33 ]
 
          *** THANKS FOR PLAYING THE LOST STONE MANSION DEMO ***
 
@@ -263,7 +267,7 @@ If you enjoyed THE LOST STONE MANSION demo, please send $18.00 to the above addr
 
 ***** You have won! *****
 
-Your score is 693 (out of 888 possible). You have visited 15 locations (out of 25 in the game)
+Your score is 698 (out of 888 possible). You have visited 15 locations (out of 25 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

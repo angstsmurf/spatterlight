@@ -417,6 +417,7 @@ x beauty. x carpet. read carpet
 ask Legba about Erzulie.
 give orchids to beauty.
  y
+kiss beauty
  n. n.
  take dagger. x dagger. read dagger
 ask Legba about dagger

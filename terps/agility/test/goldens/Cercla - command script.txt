@@ -22,7 +22,7 @@ w
 w
 s
 w
-get skinny book
+get all
 e
 n
 e
@@ -121,6 +121,7 @@ get volume
 nw
 play harp
 w
+get sticky paper
 sw
 hang harp
 s

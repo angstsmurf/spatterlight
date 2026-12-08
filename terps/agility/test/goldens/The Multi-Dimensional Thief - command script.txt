@@ -13,6 +13,7 @@ north
 north
 take slippers
 west
+take all
 put hole on west wall
 hole
 take hole
@@ -131,6 +132,9 @@ wear slippers
 click heels
 click heels
 click heels
+east
+take coin
+west
 south
 west
 step into painting
@@ -167,6 +171,8 @@ take all
 (on)
 cut string with lightsabre
 rub sphere with cream
+rub lightsabre with cream
+rub pot with cream
 push switch
 south
 push switch
@@ -188,11 +194,81 @@ east
 south
 east
 east
+south
+take crank
+south
+wear glasses
+wear slippers
+drop crank
+drop lightsabre
+wear cloak
+take all
+north
+north
+west
+west
+put hole on south wall
+hole
+take hole
+take paper
+east
+south
+east
+north
+north
 east
 east
 north
 north
 wear glasses
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+take diamond
 put amulet in indentation
 put hole on north wall
 hole

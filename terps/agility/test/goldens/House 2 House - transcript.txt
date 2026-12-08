@@ -830,12 +830,12 @@ the pool.
    YOUR PET CAT IS HERE.
    THERE IS AN UGLY BACTERIUM HERE.
 
-> kill bacterium with axe
-[ POOL                                                Score: 175  Moves: 132 ]
-You kill the bacterium; it vanishes in a cloud of red smoke.
+> attack throneking
+[ POOL                                                Score: 195  Moves: 132 ]
+With a mighty blow you swing the THRONEKING at the creature.  With a sickening thud you slice into the bacterium's membrane.  You jump back as a pseudo-pod shoots out towards your head, you quickly swing out of the way, removing the pseudo-pod with your axe.  The bacterium gravely injured begins leaking protoplasm.  Suddenly a pseudo-pod grabs you as the bacterium a temps to engulf you. now having a direct angle of attack you quickly dispose of this insignificant manifestation of a biological defect.
 
 > e
-[ STREET                                              Score: 175  Moves: 133 ]
+[ STREET                                              Score: 195  Moves: 133 ]
 You find yourself on a street running north to south.  On the
 eastern side is a store.  A sign in the window draws your
 attention.  The sign is a special listing for this weeks specials
@@ -844,7 +844,7 @@ noting the pet food is on special for a dollar ninety-nine.
    YOUR PET CAT IS HERE.
 
 > e
-[ STORE                                               Score: 175  Moves: 134 ]
+[ STORE                                               Score: 195  Moves: 134 ]
 You find yourself in Joe's Pet store, all around you are animals
 of every type.  As you stand here in front of the counter you
 glance around the store.  You see cats, dogs, fish, snakes,
@@ -853,7 +853,7 @@ birds, and, mice and lots of other creatures.
    YOUR PET CAT IS HERE.
 
 > look
-[ STORE                                               Score: 175  Moves: 135 ]
+[ STORE                                               Score: 195  Moves: 135 ]
 The clerk seeing that you are waiting for service walks out from behind a stack of pet supplies. "How may I help you sir?
 
 You find yourself in Joe's Pet store, all around you are animals
@@ -865,33 +865,33 @@ birds, and, mice and lots of other creatures.
    YOUR PET CAT IS HERE.
 
 > e
-[ STORE                                               Score: 175  Moves: 136 ]
+[ STORE                                               Score: 195  Moves: 136 ]
 You can't go that way.
 
 > buy food
-[ STORE                                               Score: 215  Moves: 137 ]
+[ STORE                                               Score: 235  Moves: 137 ]
 You tell the clerk that you are looking for pet food for your pet cat.  "Well we have Meow Mix for a 1.99 and Tender vittles for 2.99."  You tell her that you will have the Meow Mix for 1.99. walking over to a rack she takes a can of pet food off the shelve and hands it to you.  You pass her the two dollar coin that you have.  "Thank you for shopping at Joe's Pet Supplies."
 
 > buy food
-[ STORE                                               Score: 215  Moves: 138 ]
+[ STORE                                               Score: 235  Moves: 138 ]
 You all ready have it, there is no need to buy more.
 
 > feed cat
-[ STORE                                               Score: 235  Moves: 139 ]
+[ STORE                                               Score: 255  Moves: 139 ]
 With a show of love you open the pet food and feed your cat. Your cat now satisfied wonders off, to a near by drain. Wondering what your pet is up to you follow and discover a brass key lieing under the edge of the drain.  Your cat leaves.
 
 > w
-[ STREET                                              Score: 235  Moves: 140 ]
+[ STREET                                              Score: 255  Moves: 140 ]
 You find yourself on a street running north to south.  On the eastern side is a store.  A sign in the window draws your attention.  The sign is a special listing for this weeks specials from joe's Pet Supplies.  You read down the listing quickly, noting the pet food is on special for a dollar ninety-nine.
 
 > n
-[ NORTH END OF STREET                                 Score: 235  Moves: 141 ]
+[ NORTH END OF STREET                                 Score: 255  Moves: 141 ]
 You are at the north end of the street.  To the west is a front yard to a house.  A sign here says that the house is up for sail.
 
 A police man is here directing traffic.
 
 > look
-[ NORTH END OF STREET                                 Score: 235  Moves: 142 ]
+[ NORTH END OF STREET                                 Score: 255  Moves: 142 ]
 The pastor of the new church in town, walks up to you and thanks you for attending the service last night.  It is so good to see lost souls in our services he states, handing you a letter, as he passes you.
 
 You are at the north end of the street.  To the west is a front yard to a house.  A sign here says that the house is up for sail.
@@ -899,7 +899,7 @@ You are at the north end of the street.  To the west is a front yard to a house.
 A police man is here directing traffic.
 
 > w
-[ FRONT YARD                                          Score: 235  Moves: 143 ]
+[ FRONT YARD                                          Score: 255  Moves: 143 ]
 This is a front yard of a house that is currently up for sail.
 As you can see the lawn needs a good trimming and the garden to
 the north is well over grown.  In the centre of the yard is a
@@ -907,7 +907,7 @@ large oak tree.
    THIS IS AN OAK TREE
 
 > s
-[ SHED                                                Score: 235  Moves: 144 ]
+[ SHED                                                Score: 255  Moves: 144 ]
 This is a well used shed in its time.  But now dust and mouse
 tracks litter the floor.  Three out of the four walls look quite
 ready to collapse inward from age, how ever you do noticed
@@ -915,11 +915,11 @@ something different about the south wall.
    AN EXTENDABLE LADDER IS LAYING HERE.
 
 > get ladder
-[ SHED                                                Score: 235  Moves: 145 ]
+[ SHED                                                Score: 255  Moves: 145 ]
 You pick up the extendable ladder.
 
 > n
-[ FRONT YARD                                          Score: 235  Moves: 146 ]
+[ FRONT YARD                                          Score: 255  Moves: 146 ]
 This is a front yard of a house that is currently up for sail.
 As you can see the lawn needs a good trimming and the garden to
 the north is well over grown.  In the centre of the yard is a
@@ -927,7 +927,7 @@ large oak tree.
    THIS IS AN OAK TREE
 
 > climb tree
-[ TREE                                                Score: 235  Moves: 147 ]
+[ TREE                                                Score: 255  Moves: 147 ]
 walking over to the tree, you look for a place to start climbing.
 
 Finding a large branch you begin to climb hand over hand until you reach the middle of the tree.  Glancing up you see that climbing beyond this point is impossible, many twigs and leaves block any further progress upward.
@@ -940,7 +940,7 @@ hold you.
    A PARROT LANDS NEAR BY.
 
 > look
-[ TREE                                                Score: 235  Moves: 148 ]
+[ TREE                                                Score: 255  Moves: 148 ]
 The parrot flies off into the distance.
 
 You find yourself up a tree about fifty feet off the ground.  To
@@ -950,7 +950,7 @@ hold you.
    A LARGE LIMB IS ATTACHED TO THE TREE.
 
 > look
-[ TREE                                                Score: 235  Moves: 149 ]
+[ TREE                                                Score: 255  Moves: 149 ]
 You find yourself up a tree about fifty feet off the ground.  To
 your right, and left, are leaves and branches of all sizes and
 shapes.  To the north of you is a large limb that may be able to
@@ -958,7 +958,7 @@ hold you.
    A LARGE LIMB IS ATTACHED TO THE TREE.
 
 > look
-[ TREE                                                Score: 235  Moves: 150 ]
+[ TREE                                                Score: 255  Moves: 150 ]
 You find yourself up a tree about fifty feet off the ground.  To
 your right, and left, are leaves and branches of all sizes and
 shapes.  To the north of you is a large limb that may be able to
@@ -966,7 +966,7 @@ hold you.
    A LARGE LIMB IS ATTACHED TO THE TREE.
 
 > look
-[ TREE                                                Score: 235  Moves: 151 ]
+[ TREE                                                Score: 255  Moves: 151 ]
 The parrot lands near by.
 
 You find yourself up a tree about fifty feet off the ground.  To
@@ -977,7 +977,7 @@ hold you.
    A PARROT LANDS NEAR BY.
 
 > look
-[ TREE                                                Score: 235  Moves: 152 ]
+[ TREE                                                Score: 255  Moves: 152 ]
 You find yourself up a tree about fifty feet off the ground.  To
 your right, and left, are leaves and branches of all sizes and
 shapes.  To the north of you is a large limb that may be able to
@@ -986,35 +986,35 @@ hold you.
    A PARROT LANDS NEAR BY.
 
 > feed parrot
-[ TREE                                                Score: 255  Moves: 153 ]
+[ TREE                                                Score: 275  Moves: 153 ]
 You feed the parrot the corn.  The parrot deeply grateful for your kind actions flies away and returns a few minutes later and drops a gold chain into your hand.
 
 > n
-[ LIMB                                                Score: 255  Moves: 154 ]
+[ LIMB                                                Score: 275  Moves: 154 ]
 You find yourself far out on a limb of the oak tree.  Far below you can see the front yard and the street.  Across to the north is the roof of a mansion.  You briefly think about trying to jump, across to the roof, ... but that wouldn't work, would it?
 
 > n
-[ LIMB                                                Score: 255  Moves: 155 ]
+[ LIMB                                                Score: 275  Moves: 155 ]
 You can't go that way.
 
 > extend ladder
-[ LIMB                                                Score: 280  Moves: 156 ]
+[ LIMB                                                Score: 300  Moves: 156 ]
 Being very careful not to drop the ladder in the yard below, you carefully extend the ladder from the limb to the roof of the mansion.  Very Clever.
 
 > n
-[ WEST SIDE OF ROOF                                   Score: 280  Moves: 157 ]
+[ WEST SIDE OF ROOF                                   Score: 300  Moves: 157 ]
 You are standing on a roof of a mansion.  The roof is decorated with many sloping tiles.  The roof continues east from here.
 
 > n
-[ WEST SIDE OF ROOF                                   Score: 280  Moves: 158 ]
+[ WEST SIDE OF ROOF                                   Score: 300  Moves: 158 ]
 You can't go that way.
 
 > e
-[ EAST SIDE OF ROOF                                   Score: 280  Moves: 159 ]
+[ EAST SIDE OF ROOF                                   Score: 300  Moves: 159 ]
 This is the eastern half of the mansion roof.  The tiles here are sloped in the opposite direction.
 
 > d
-[ BALCONY                                             Score: 280  Moves: 160 ]
+[ BALCONY                                             Score: 300  Moves: 160 ]
 You are standing on a balcony of a well ornamented mansion.  All
 around you, you can feel the richness of the former owners of
 this property.  All around you is a wooden railing carved with
@@ -1022,17 +1022,17 @@ many carvings of knights in armour.
    A LARGE STAINDGLASS WINDOW IS HERE
 
 > open window
-[ DRAWING ROOM                                        Score: 280  Moves: 161 ]
+[ DRAWING ROOM                                        Score: 300  Moves: 161 ]
 You open the window just far enough to allow you to enter. squeezing through the window you find.
 
 This is a tastefully decorated drawing room.  many pictures and works of art adorn the walls.
 
 > e
-[ SOUTH END OF HALL                                   Score: 280  Moves: 162 ]
+[ SOUTH END OF HALL                                   Score: 300  Moves: 162 ]
 You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
 
 > e
-[ SEWING ROOM                                         Score: 280  Moves: 163 ]
+[ SEWING ROOM                                         Score: 300  Moves: 163 ]
 This is a sewing room decorated in an oriental stile.  Each of
 the four walls are decorated in the stile of Japanese brush
 paintings.  As you scan the room you can make out the forms of
@@ -1043,15 +1043,15 @@ piano.
    THERE IS A LARGE GRAND PIANO HERE.
 
 > play piano
-[ SEWING ROOM                                         Score: 300  Moves: 164 ]
+[ SEWING ROOM                                         Score: 320  Moves: 164 ]
 You sit down at the piano intent on playing a tune.  Suddenly from the piano come a loud twang.  It appears that one of the piano strings has broken.  Getting up you open the top of the piano and retrieve the broken wire.
 
 > w
-[ SOUTH END OF HALL                                   Score: 300  Moves: 165 ]
+[ SOUTH END OF HALL                                   Score: 320  Moves: 165 ]
 You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
 
 > n
-[ MIDDLE OF HALL                                      Score: 300  Moves: 166 ]
+[ MIDDLE OF HALL                                      Score: 320  Moves: 166 ]
 This is the middle of a hall that runs north and south from
 here.  Doors open to the west and east.  Many carved figurines
 are engraved into the woodwork here, giving a feeling of
@@ -1059,11 +1059,11 @@ elegance.
    THERE IS A HATCH IN THE CEILING HERE.
 
 > open hatch
-[ MIDDLE OF HALL                                      Score: 320  Moves: 167 ]
+[ MIDDLE OF HALL                                      Score: 340  Moves: 167 ]
 With the piano wire in hand, you reach up and hook the edge of the hatch and give a gentle but firm tug.  With a screeching of old rusty hinges the hatch slowly opens revealing a flight of stairs leading upward.
 
 > u
-[ ATTIC                                               Score: 320  Moves: 168 ]
+[ ATTIC                                               Score: 340  Moves: 168 ]
 This is a rather small attic for the size of this mansion.  Just
 like your own attic this place has lots of junk, dust, and mouse
 tracks across the floor.  A small window here allows enough light
@@ -1072,15 +1072,15 @@ in so you can see.
    A SMALL VAMPIRE BAT IS FLYING AROUND.
 
 > kill bat with knife
-[ ATTIC                                               Score: 320  Moves: 169 ]
+[ ATTIC                                               Score: 340  Moves: 169 ]
 You kill the bat; it vanishes in a cloud of red smoke.
 
 > get wool
-[ ATTIC                                               Score: 320  Moves: 170 ]
+[ ATTIC                                               Score: 340  Moves: 170 ]
 You pick up the sheeps wool.
 
 > d
-[ MIDDLE OF HALL                                      Score: 320  Moves: 171 ]
+[ MIDDLE OF HALL                                      Score: 340  Moves: 171 ]
 This is the middle of a hall that runs north and south from
 here.  Doors open to the west and east.  Many carved figurines
 are engraved into the woodwork here, giving a feeling of
@@ -1088,11 +1088,11 @@ elegance.
    THERE IS A HATCH IN THE CEILING HERE.
 
 > s
-[ SOUTH END OF HALL                                   Score: 320  Moves: 172 ]
+[ SOUTH END OF HALL                                   Score: 340  Moves: 172 ]
 You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
 
 > e
-[ SEWING ROOM                                         Score: 320  Moves: 173 ]
+[ SEWING ROOM                                         Score: 340  Moves: 173 ]
 This is a sewing room decorated in an oriental stile.  Each of
 the four walls are decorated in the stile of Japanese brush
 paintings.  As you scan the room you can make out the forms of
@@ -1103,15 +1103,15 @@ piano.
    THERE IS A LARGE GRAND PIANO HERE.
 
 > spin wool
-[ SEWING ROOM                                         Score: 340  Moves: 174 ]
+[ SEWING ROOM                                         Score: 360  Moves: 174 ]
 You set the spinning wheel, flying, and very soon you have spinned all the wool into a nice long rope.
 
 > w
-[ SOUTH END OF HALL                                   Score: 340  Moves: 175 ]
+[ SOUTH END OF HALL                                   Score: 360  Moves: 175 ]
 You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
 
 > n
-[ MIDDLE OF HALL                                      Score: 340  Moves: 176 ]
+[ MIDDLE OF HALL                                      Score: 360  Moves: 176 ]
 This is the middle of a hall that runs north and south from
 here.  Doors open to the west and east.  Many carved figurines
 are engraved into the woodwork here, giving a feeling of
@@ -1119,11 +1119,11 @@ elegance.
    THERE IS A HATCH IN THE CEILING HERE.
 
 > n
-[ NORTH END OF HALL                                   Score: 340  Moves: 177 ]
+[ NORTH END OF HALL                                   Score: 360  Moves: 177 ]
 You are at the north end of the long hall.  Just like the rest of the hall way, this end is decorated with many paintings and carvings.  The skill need to carve such carvings must be something, you note on closer inspection.
 
 > e
-[ MASTER BATHROOM                                     Score: 340  Moves: 178 ]
+[ MASTER BATHROOM                                     Score: 360  Moves: 178 ]
 This is the master bathroom, strangely the air feels like it is
 filled with an electrical charge.  A well ornamented mirror is
 hanging on the wall.
@@ -1133,7 +1133,7 @@ hanging on the wall.
    A SILVER HAIR BRUSH IS LAYING HERE.
 
 > look
-[ MASTER BATHROOM                                     Score: 340  Moves: 179 ]
+[ MASTER BATHROOM                                     Score: 360  Moves: 179 ]
 This is the master bathroom, strangely the air feels like it is
 filled with an electrical charge.  A well ornamented mirror is
 hanging on the wall.
@@ -1143,7 +1143,7 @@ hanging on the wall.
    A SILVER HAIR BRUSH IS LAYING HERE.
 
 > look
-[ MASTER BATHROOM                                     Score: 340  Moves: 180 ]
+[ MASTER BATHROOM                                     Score: 360  Moves: 180 ]
 This is the master bathroom, strangely the air feels like it is
 filled with an electrical charge.  A well ornamented mirror is
 hanging on the wall.
@@ -1153,7 +1153,7 @@ hanging on the wall.
    A SILVER HAIR BRUSH IS LAYING HERE.
 
 > look
-[ MASTER BATHROOM                                     Score: 340  Moves: 181 ]
+[ MASTER BATHROOM                                     Score: 360  Moves: 181 ]
 This is the master bathroom, strangely the air feels like it is
 filled with an electrical charge.  A well ornamented mirror is
 hanging on the wall.
@@ -1163,7 +1163,7 @@ hanging on the wall.
    A SILVER HAIR BRUSH IS LAYING HERE.
 
 > look
-[ MASTER BATHROOM                                     Score: 340  Moves: 182 ]
+[ MASTER BATHROOM                                     Score: 360  Moves: 182 ]
 With a sweet smell of summer roses a lady in a long white gown appears in the room.  With a hair brush in her hand she is brushing her long wavy brown hair, while tears roll down her cheeks.  She looks at you as if she is crying for help.
 
 This is the master bathroom, strangely the air feels like it is
@@ -1176,19 +1176,19 @@ hanging on the wall.
    OLIVIA APPEARS IN THE ROOM.
 
 > tell olivia
-[ MASTER BATHROOM                                     Score: 365  Moves: 183 ]
+[ MASTER BATHROOM                                     Score: 385  Moves: 183 ]
 You kindly ask the young lady what is the matter.  With tears streaming down her cheeks she tells you this story.  Many years ago I was married to the nice man.  But just a few days after we were married, he had an affaire with another woman.  Naturally when I found out about this, there was a fight between us.  My husband who's name is pear became angry and took a weapon and ended both of our lives.  At this point the girl breaks down in tears.
 
 > give chain to olivia
-[ MASTER BATHROOM                                     Score: 385  Moves: 184 ]
+[ MASTER BATHROOM                                     Score: 405  Moves: 184 ]
 The girl for ever grateful to you, takes the gold chain and puts it around her neck.  For helping me, she says just remember this word "inowowwt."  She again thanks you for your kindness.  With a small laugh that makes your heart sing with joy, she fades into nothing.
 
 > w
-[ NORTH END OF HALL                                   Score: 385  Moves: 185 ]
+[ NORTH END OF HALL                                   Score: 405  Moves: 185 ]
 You are at the north end of the long hall.  Just like the rest of the hall way, this end is decorated with many paintings and carvings.  The skill need to carve such carvings must be something, you note on closer inspection.
 
 > s
-[ MIDDLE OF HALL                                      Score: 385  Moves: 186 ]
+[ MIDDLE OF HALL                                      Score: 405  Moves: 186 ]
 This is the middle of a hall that runs north and south from
 here.  Doors open to the west and east.  Many carved figurines
 are engraved into the woodwork here, giving a feeling of
@@ -1196,11 +1196,11 @@ elegance.
    THERE IS A HATCH IN THE CEILING HERE.
 
 > s
-[ SOUTH END OF HALL                                   Score: 385  Moves: 187 ]
+[ SOUTH END OF HALL                                   Score: 405  Moves: 187 ]
 You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
 
 > s
-[ LIBRARY                                             Score: 385  Moves: 188 ]
+[ LIBRARY                                             Score: 405  Moves: 188 ]
 This is a large library that holds many books.  Examining some of
 the books you see grate literary works as shakespeare, and hg.
 wells, and Charles Dickens.
@@ -1208,13 +1208,13 @@ wells, and Charles Dickens.
    THIS IS A BOOK CASE
 
 > push bookcase
-[ SECRET PASSAGE                                      Score: 385  Moves: 189 ]
+[ SECRET PASSAGE                                      Score: 405  Moves: 189 ]
 You give the bookcase a little push, to your surprise it swings inward.  You enter the opening made by the bookcase to find.
 
 This is a secret passage behind the bookcase.  Many layers of dust cover the floor, apparently this passage hasn't been used in quite a while.  Passages lead west and south.
 
 > s
-[ SOUTH END OF PASSAGE                                Score: 385  Moves: 190 ]
+[ SOUTH END OF PASSAGE                                Score: 405  Moves: 190 ]
 You find yourself at the south end of a secret passage.  The most
 notable feature of this room is the large hole in the floor.
 peering into the hole you can barely make out the bottom far
@@ -1222,49 +1222,50 @@ below.
    A HOOK IS EMBEDDED IN THE WALL HERE.
 
 > tie rope to hook
-[ SOUTH END OF PASSAGE                                Score: 405  Moves: 191 ]
+[ SOUTH END OF PASSAGE                                Score: 425  Moves: 191 ]
 Taking one end of the rope you tie it to the hook, and drop the other end into the hole in the floor.
 
 > d
-[ MANSION VAULT                                       Score: 405  Moves: 192 ]
+[ MANSION VAULT                                       Score: 425  Moves: 192 ]
 You find yourself in the mansion vault.  All of the riches have
 been removed long ago, by other adventurers.
    A LARGE TREASURE CHEST IS HERE.
 
 > unlock chest with brass key
-[ MANSION VAULT                                       Score: 405  Moves: 193 ]
+[ MANSION VAULT                                       Score: 425  Moves: 193 ]
 You unlock the chest with the key.
 
 > open chest
-[ MANSION VAULT                                       Score: 455  Moves: 194 ]
+[ MANSION VAULT                                       Score: 475  Moves: 194 ]
 You have opened the chest.
 Inside, you see the following:
    WOW A GOLD BAR
 
 > drop all
-[ MANSION VAULT                                       Score: 455  Moves: 195 ]
+[ MANSION VAULT                                       Score: 475  Moves: 195 ]
 You drop the letter.
 You drop the toilet-paper.
 You drop the key.
 You drop the jar.
+You drop the axe.
 You drop the cube.
 You drop the lamp.
 You drop the key.
 You drop the wire.
 
 > get bar
-[ MANSION VAULT                                       Score: 455  Moves: 196 ]
+[ MANSION VAULT                                       Score: 475  Moves: 196 ]
 You pick up the gold bar.
 
 > inowowwt
-[ WIN ROOM                                            Score: 455  Moves: 196 ]
+[ WIN ROOM                                            Score: 475  Moves: 196 ]
 As you say the word inowowwt, there is a bright flash of light. when your vision clears, you find.
 
 Wow you have finished the game... congratulations on having the skill to win.  This game was brought to you curtacy of Jason Billard and Keith Billard.  Thanks for playing House 2 House.
 
 ***** You have won! *****
 
-Your score is 455 (out of 480 possible). You have visited 55 locations (out of 70 in the game)
+Your score is 475 (out of 480 possible). You have visited 55 locations (out of 70 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

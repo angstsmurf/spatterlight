@@ -92,8 +92,58 @@ You are in the elevator standing at the fourth floor.
 [ Elevator at 5th Floor                                 Score: 20  Moves: 10 ]
 You are in the elevator standing at the fifth floor.
 
+> u
+[ Elevator at Top Floor                                 Score: 20  Moves: 11 ]
+You are in the elevator standing at the top floor.
+
 > out
-[ 5th Floor Lobby                                       Score: 20  Moves: 11 ]
+[ Lobby                                                 Score: 20  Moves: 12 ]
+You are in a lobby on the top floor outside the elevators.  This lobby is different from rooms you have visited on the other floors.  The walls are covered with carved wood panelling.  It seems as though you have been transported several centuries back in time.  To the north the lobby leads to another wood panelled room.
+
+> n
+[ Picture Gallery                                       Score: 20  Moves: 13 ]
+You are in a darkened picture gallery.  Old prints and paintings of the University are hung around the walls of this room.  It is very quiet here and there is a smell of antiquity about the place.  Several doors lead out of the picture gallery.  In the east corner of the gallery there is a door which leads to the Rare Book Reading Room.  A door in the north wall leads to the Furness Library, but unfortunately this door is locked.  In the northwest corner of the gallery a very narrow passage leads away.  To the south, the gallery opens into a wood panelled lobby.  And in the west wall there is a glass door.  You are fascinated by what you see through this door.
+
+> w
+[ Lea Library                                           Score: 30  Moves: 14 ]
+This room is a dark, wood panelled library.  The shelves contain ancient books
+and manuscripts on ghosts, magic, and witchcraft.  In the center of the room
+there is a white marble bust of Henry Charles Lea, the nineteenth century
+historian for whom the room is named.  The only exit from this room is the
+door through which you entered.
+   There is a jeweled crucifix on the wall here.
+   The ghost of Henry Charles Lea haunts this room.
+
+> get crucifix
+[ Lea Library                                           Score: 30  Moves: 15 ]
+You pick up the jeweled crucifix.
+
+> attack ghost with crucifix
+[ Lea Library                                           Score: 30  Moves: 16 ]
+You kill the ghost; it vanishes in a cloud of red smoke.
+
+> get crucifix
+[ Lea Library                                           Score: 30  Moves: 17 ]
+You pick up the jeweled crucifix.
+
+> out
+[ Picture Gallery                                       Score: 30  Moves: 18 ]
+You are in a darkened picture gallery.  Old prints and paintings of the University are hung around the walls of this room.  It is very quiet here and there is a smell of antiquity about the place.  Several doors lead out of the picture gallery.  In the east corner of the gallery there is a door which leads to the Rare Book Reading Room.  A door in the north wall leads to the Furness Library, but unfortunately this door is locked.  In the northwest corner of the gallery a very narrow passage leads away.  To the south, the gallery opens into a wood panelled lobby.  And in the west wall there is a glass door.  You are fascinated by what you see through this door.
+
+> s
+[ Lobby                                                 Score: 30  Moves: 19 ]
+You are in a lobby on the top floor outside the elevators.  This lobby is different from rooms you have visited on the other floors.  The walls are covered with carved wood panelling.  It seems as though you have been transported several centuries back in time.  To the north the lobby leads to another wood panelled room.
+
+> in
+[ Elevator at Top Floor                                 Score: 30  Moves: 20 ]
+You are in the elevator standing at the top floor.
+
+> d
+[ Elevator at 5th Floor                                 Score: 30  Moves: 21 ]
+You are in the elevator standing at the fifth floor.
+
+> out
+[ 5th Floor Lobby                                       Score: 30  Moves: 22 ]
 You are in a small lobby on the 5th floor outside the elevators.  To the north is an aisle running east-west between book stacks and to the south there is a lounge with large tables.  A notice says:
 
                             5TH FLOOR EAST
@@ -114,15 +164,15 @@ Library of Congress call numbers       Dewey Decimal call numbers
      V - VM
 
 > n
-[ East Aisle                                            Score: 20  Moves: 12 ]
+[ East Aisle                                            Score: 30  Moves: 23 ]
 This is an aisle running east-west through the stacks.  To the south is a small lobby and the elevators.
 
 > e
-[ 5th Floor E Stacks                                    Score: 20  Moves: 13 ]
+[ 5th Floor E Stacks                                    Score: 30  Moves: 24 ]
 You are in the 5th floor East stacks.  You are surrounded by book stacks which disappear into the distance.  An aisle leads out of the stacks to the west and a sign points east to "Computer Resource Center."  To the south there is a narrow aisle between the stacks.
 
 > s
-[ Narrow Aisle                                          Score: 20  Moves: 13 ]
+[ Narrow Aisle                                          Score: 30  Moves: 24 ]
 The book you are looking for is on the shelf in front of you.  On the spine of the book you read:
 
                     ┌──────────────────────────────────┐
@@ -145,8 +195,8 @@ You take the book from the shelf, return to the Circulation Desk on the 1st floo
 
 ***** You have won! *****
 
-Your score is 20 (out of 100 possible).
-You have visited 13 locations (out of 74 in the game)
+Your score is 30 (out of 100 possible).
+You have visited 17 locations (out of 74 in the game)
 
 Would you like to restart, restore, undo, or quit? q
 [q -> quit]

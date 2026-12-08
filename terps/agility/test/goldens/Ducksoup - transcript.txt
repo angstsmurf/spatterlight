@@ -1345,8 +1345,12 @@ Glove-soft leather is the ultimate touch.
    In the dashboard is a glove box.
       There is a unloaded trap here.
 
+> get trap
+[ Driver's cockpit                                    Score: 410  Moves: 135 ]
+You pick up the metal trap.
+
 > go park
-[ Vasona Park                                         Score: 410  Moves: 135 ]
+[ Vasona Park                                         Score: 410  Moves: 136 ]
 You're clipping along at 50 m.p.h. down
 Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
 
@@ -1359,7 +1363,7 @@ An aggregate walkway leads to the north.
    There is a large sign here.
 
 > n
-[ Aggregate walkway                                   Score: 410  Moves: 136 ]
+[ Aggregate walkway                                   Score: 410  Moves: 137 ]
 You are on walking on a aggregate sidewalk.
 To the south is where you parked your car.
    There is a wooden gate here.
@@ -1367,45 +1371,29 @@ To the south is where you parked your car.
    There is an oak tree here.
 
 > open gate
-[ Winchester Blvd.                                    Score: 410  Moves: 137 ]
-You open the gate and walk in.
-
-You are on the edge of Winchester Blvd.
-A gully runs down to the west.
-   You see an open drain.
-   You see a metal manhole cover here.
-   There is a wooden gate here.
-
-> look
 [ Winchester Blvd.                                    Score: 410  Moves: 138 ]
+You open the gate and walk in.
+
 You are on the edge of Winchester Blvd.
 A gully runs down to the west.
    You see an open drain.
    You see a metal manhole cover here.
    There is a wooden gate here.
 
-> jump dog
-[ Winchester Blvd.                                    Score: 435  Moves: 139 ]
-Pansy jumps up and hits the deck like she'd been crushed with a hydraulic press. The hair on the back of her neck sticks straight up. She snarls and lets out a vicious growl. Your brave dog pounces into the drain. After a few terrifiing moments Pansy jumps up out of the drain and drops something near your foot.
-
-> get clump
-[ Winchester Blvd.                                    Score: 435  Moves: 140 ]
-You pick up the mud clump.
-
-> close drain
-[ Winchester Blvd.                                    Score: 435  Moves: 141 ]
-You wheel the drain cover over to the drain and let it fall.
-
 > look
-[ Winchester Blvd.                                    Score: 435  Moves: 142 ]
+[ Winchester Blvd.                                    Score: 410  Moves: 139 ]
 You are on the edge of Winchester Blvd.
 A gully runs down to the west.
+   You see an open drain.
    You see a metal manhole cover here.
-   You see a closed drain.
    There is a wooden gate here.
 
+> put trap in drain
+[ Winchester Blvd.                                    Score: 410  Moves: 140 ]
+You lower the trap into the drain and hold on to the end.
+
 > open gate
-[ Aggregate walkway                                   Score: 435  Moves: 143 ]
+[ Aggregate walkway                                   Score: 410  Moves: 141 ]
 You open the gate and walk in.
 
 You are on walking on a aggregate sidewalk.
@@ -1413,17 +1401,19 @@ To the south is where you parked your car.
    There is a wooden gate here.
    You see a hole in the tree.
    There is an oak tree here.
+       (You are dragging a long chain behind you.)
 
 > s
-[ Vasona Park                                         Score: 435  Moves: 144 ]
+[ Vasona Park                                         Score: 410  Moves: 142 ]
 You are at Vasona Park leaning against a large sign.
 An aggregate walkway leads to the north.
    Your car is parked nearby.
    There is a park here.
    There is a large sign here.
+       (You are dragging a long chain behind you.)
 
 > go car
-[ Driver's cockpit                                    Score: 435  Moves: 145 ]
+[ Driver's cockpit                                    Score: 410  Moves: 143 ]
 You jump in the driver's cockpit and start the engine.
 
 This is where you perform, accompanied by
@@ -1434,10 +1424,139 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
+       (You are dragging a long chain behind you.)
+
+> go store
+[ Store                                               Score: 410  Moves: 144 ]
+You drive directly to the STORE, grab your car key, open the car door and hop out.
+
+You are on standing in front of a supermarket
+twiddling your thumbs contemplating what to do next.
+Hamilton Avenue continues to the east and west.
+To the north is the entrance to the store.
+   Your car is parked nearby.
+   There is a store here.
+   You see printing on the store window.
+   There is a kid here.
+       (You are dragging a long chain behind you.)
+
+> show end to kid
+[ Store                                               Score: 420  Moves: 145 ]
+"Excuse me Reginald, could you hold end of chain for me?"
+ "Sure mister, but it will cost you a dollar."
+You give him a fiver and hand end of chain to him.
+
+ "Just hurry it up mister. I ain't got all day."
+
+> go car
+[ Driver's cockpit                                    Score: 420  Moves: 146 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
+
+> go park
+[ Vasona Park                                         Score: 420  Moves: 147 ]
+You're clipping along at 50 m.p.h. down
+Winchester Blvd. and turn your wheels sharply to the left just missing an open manhole. Some stupid creep must of removed the cover. You know, someone could get killed around here.
+
+You drive directly to the PARK, grab your car key, open the car door and hop out.
+
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> n
+[ Aggregate walkway                                   Score: 420  Moves: 148 ]
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> open gate
+[ Winchester Blvd.                                    Score: 420  Moves: 149 ]
+You open the gate and walk in.
+
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see an open drain.
+   You see a metal manhole cover here.
+   There is a wooden gate here.
+   A chain is hanging down inside the drain.
+
+> look
+[ Winchester Blvd.                                    Score: 420  Moves: 150 ]
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see an open drain.
+   You see a metal manhole cover here.
+   There is a wooden gate here.
+   A chain is hanging down inside the drain.
+
+> jump dog
+[ Winchester Blvd.                                    Score: 445  Moves: 151 ]
+Pansy jumps up and hits the deck like she'd been crushed with a hydraulic press. The hair on the back of her neck sticks straight up. She snarls and lets out a vicious growl. Your brave dog pounces into the drain. After a few terrifiing moments Pansy jumps up out of the drain and drops something near your foot.
+
+> get clump
+[ Winchester Blvd.                                    Score: 445  Moves: 152 ]
+You pick up the mud clump.
+
+> close drain
+[ Winchester Blvd.                                    Score: 445  Moves: 153 ]
+You wheel the drain cover over to the drain and let it fall.
+
+> look
+[ Winchester Blvd.                                    Score: 445  Moves: 154 ]
+You are on the edge of Winchester Blvd.
+A gully runs down to the west.
+   You see a metal manhole cover here.
+   You see a closed drain.
+   There is a wooden gate here.
+   A chain is hanging down inside the drain.
+   There is a unloaded trap here.
+
+> open gate
+[ Aggregate walkway                                   Score: 445  Moves: 155 ]
+You open the gate and walk in.
+
+You are on walking on a aggregate sidewalk.
+To the south is where you parked your car.
+   There is a wooden gate here.
+   You see a hole in the tree.
+   There is an oak tree here.
+
+> s
+[ Vasona Park                                         Score: 445  Moves: 156 ]
+You are at Vasona Park leaning against a large sign.
+An aggregate walkway leads to the north.
+   Your car is parked nearby.
+   There is a park here.
+   There is a large sign here.
+
+> go car
+[ Driver's cockpit                                    Score: 445  Moves: 157 ]
+You jump in the driver's cockpit and start the engine.
+
+This is where you perform, accompanied by
+an advanced technology concert sound system.
+Glove-soft leather is the ultimate touch.
+   You are sitting confortably in the car seat.
+   There is a car stereo here.
+   On the stereo is a knob.
+   On the stereo is a dial.
+   In the dashboard is a glove box.
 
 > go cottage
-[ Cottage                                             Score: 435  Moves: 146 ]
+[ Cottage                                             Score: 445  Moves: 158 ]
 You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
 
 You are standing on El Camino Real in front of a little white cottage.
@@ -1447,7 +1566,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
    There is a door here.
 
 > knock door
-[ Cottage                                             Score: 445  Moves: 147 ]
+[ Cottage                                             Score: 455  Moves: 159 ]
 Okay... Knock.Knock.
 
 Flood opens the door and walks out. She strolls up to you
@@ -1461,7 +1580,7 @@ inside it and I want to wash the debris off."
 Oh my goodness, i'm so excited. Please let me see it."
 
 > look
-[ Cottage                                             Score: 445  Moves: 148 ]
+[ Cottage                                             Score: 455  Moves: 160 ]
 You are standing on El Camino Real in front of a little white cottage.
 The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
@@ -1470,12 +1589,12 @@ The cottage seems out of place sandwiched between two skyscrapers.
    Miss Flood is here.
 
 > show clump to miss flood
-[ Cottage                                             Score: 470  Moves: 149 ]
+[ Cottage                                             Score: 480  Moves: 161 ]
 You give the clump of debris to Flood.
  "Burke I don't even have a pan to carry water but there's bound to be something in this town that nobody wants. You know the old saying," "One person's junk is another person's treasure." She throws the clump of depris in the cottage and heads towards your car. "Come on Burke, lets go!"
 
 > look
-[ Cottage                                             Score: 470  Moves: 150 ]
+[ Cottage                                             Score: 480  Moves: 162 ]
 You are standing on El Camino Real in front of a little white cottage.
 The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
@@ -1485,7 +1604,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
      Flood follows along with you.
 
 > go car
-[ Driver's cockpit                                    Score: 470  Moves: 151 ]
+[ Driver's cockpit                                    Score: 480  Moves: 163 ]
 Flood opens the door and puts the clump of debris in the cottage. "Burke we won't need the clump of debris where we're going."
 
 You jump in the driver's cockpit and start the engine.
@@ -1498,11 +1617,10 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
      Flood follows along with you.
 
 > go store
-[ Store                                               Score: 470  Moves: 152 ]
+[ Store                                               Score: 480  Moves: 164 ]
 You drive directly to the STORE, grab your car key, open the car door and hop out.
 
 You are on standing in front of a supermarket
@@ -1516,22 +1634,22 @@ To the north is the entrance to the store.
      Flood follows along with you.
 
 > e
-[ Behind store                                        Score: 470  Moves: 153 ]
+[ Behind store                                        Score: 480  Moves: 165 ]
 You are behind the store. Trucks are lined up at the
 loading dock waiting for their supplies to be unloaded.
    There is a closed dumpster here.
      Flood follows along with you.
 
 > open dumpster
-[ Behind store                                        Score: 470  Moves: 154 ]
+[ Behind store                                        Score: 480  Moves: 166 ]
 You open the heavy metal lid and it sways back and forth precariously.
 
 > go dumpster
-[ Behind store                                        Score: 495  Moves: 155 ]
+[ Behind store                                        Score: 505  Moves: 167 ]
 Flood rushes over to the dumpster, "Here Burke, let me help you." Flood holds the heavy metal lid while you go in the dumpster. You search around in the dumpster but can't find anything of use. You climb out of the dumpster and Flood lowers the heavy metal lid down. You shrug your shoulders and Flood looks at you and giggles.
 
 > look
-[ Behind store                                        Score: 495  Moves: 156 ]
+[ Behind store                                        Score: 505  Moves: 168 ]
 You are behind the store. Trucks are lined up at the
 loading dock waiting for their supplies to be unloaded.
    There is a closed dumpster here.
@@ -1539,7 +1657,7 @@ loading dock waiting for their supplies to be unloaded.
       (Clickty clack--clickty clack.)
 
 > w
-[ Store                                               Score: 495  Moves: 157 ]
+[ Store                                               Score: 505  Moves: 169 ]
 You are on standing in front of a supermarket
 twiddling your thumbs contemplating what to do next.
 Hamilton Avenue continues to the east and west.
@@ -1552,7 +1670,7 @@ To the north is the entrance to the store.
       (Clickty clack--clickty clack.)
 
 > w
-[ Blue Willow Animal School                           Score: 495  Moves: 158 ]
+[ Blue Willow Animal School                           Score: 505  Moves: 170 ]
 You are in front of an old brick building. The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
@@ -1568,7 +1686,7 @@ To the east is the store.
       (Clickty clack--clickty clack.)
 
 > n
-[ Waiting room                                        Score: 495  Moves: 159 ]
+[ Waiting room                                        Score: 505  Moves: 171 ]
 You are in the waiting room.
 I guess the room measures about 30x30, white walls and black
 and white checkerboard tile floor. All the people are milling
@@ -1580,7 +1698,7 @@ red ticket.
       (Clickty clack--clickty clack.)
 
 > tell lollypop
-[ Waiting room                                        Score: 520  Moves: 160 ]
+[ Waiting room                                        Score: 530  Moves: 172 ]
 PopLolly tears over to you.
  "You think you're pretty smart Burke, coming in here with a bucket around your ankles."
 
@@ -1589,11 +1707,11 @@ Pop rears back with his cane and pounds the bucket off your foot. He gives you a
  "Now Burke, that'll give you a lesson to try to fool an old man."
 
 > get bucket
-[ Waiting room                                        Score: 520  Moves: 161 ]
+[ Waiting room                                        Score: 530  Moves: 173 ]
 You pick up the metal bucket.
 
 > look
-[ Waiting room                                        Score: 520  Moves: 162 ]
+[ Waiting room                                        Score: 530  Moves: 174 ]
 You are in the waiting room.
 I guess the room measures about 30x30, white walls and black
 and white checkerboard tile floor. All the people are milling
@@ -1604,7 +1722,7 @@ red ticket.
      Flood follows along with you.
 
 > s
-[ Blue Willow Animal School                           Score: 520  Moves: 163 ]
+[ Blue Willow Animal School                           Score: 530  Moves: 175 ]
 You are in front of an old brick building. The tarnished brassplate on the building reads:
 
              BLUE WILLOW ANIMAL SCHOOL
@@ -1619,7 +1737,7 @@ To the east is the store.
      Flood follows along with you.
 
 > e
-[ Store                                               Score: 520  Moves: 164 ]
+[ Store                                               Score: 530  Moves: 176 ]
 You are on standing in front of a supermarket
 twiddling your thumbs contemplating what to do next.
 Hamilton Avenue continues to the east and west.
@@ -1631,7 +1749,7 @@ To the north is the entrance to the store.
      Flood follows along with you.
 
 > go car
-[ Driver's cockpit                                    Score: 520  Moves: 165 ]
+[ Driver's cockpit                                    Score: 530  Moves: 177 ]
 You jump in the driver's cockpit and start the engine.
 
 This is where you perform, accompanied by
@@ -1642,11 +1760,10 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
      Flood follows along with you.
 
 > go park
-[ Vasona Park                                         Score: 520  Moves: 166 ]
+[ Vasona Park                                         Score: 530  Moves: 178 ]
 You drive directly to the PARK, grab your car key, open the car door and hop out.
 
 You are at Vasona Park leaning against a large sign.
@@ -1657,7 +1774,7 @@ An aggregate walkway leads to the north.
      Flood follows along with you.
 
 > go creek
-[ Creek                                               Score: 520  Moves: 167 ]
+[ Creek                                               Score: 530  Moves: 179 ]
 You hike it over to the duck races.
 
 A well traveled path leads to the north.
@@ -1669,11 +1786,11 @@ The park is to the west.
      Flood follows along with you.
 
 > fill bucket
-[ Creek                                               Score: 530  Moves: 168 ]
+[ Creek                                               Score: 540  Moves: 180 ]
 You fill the BUCKET with water.
 
 > look
-[ Creek                                               Score: 530  Moves: 169 ]
+[ Creek                                               Score: 540  Moves: 181 ]
 The creek comes boiling down from the south and roars to the north.
 The park is to the west.
    There is a roaring creek here.
@@ -1681,7 +1798,7 @@ The park is to the west.
      Flood follows along with you.
 
 > w
-[ Vasona Park                                         Score: 530  Moves: 170 ]
+[ Vasona Park                                         Score: 540  Moves: 182 ]
 You are at Vasona Park leaning against a large sign.
 An aggregate walkway leads to the north.
    Your car is parked nearby.
@@ -1690,7 +1807,7 @@ An aggregate walkway leads to the north.
      Flood follows along with you.
 
 > go car
-[ Driver's cockpit                                    Score: 530  Moves: 171 ]
+[ Driver's cockpit                                    Score: 540  Moves: 183 ]
 You jump in the driver's cockpit and start the engine.
 
 This is where you perform, accompanied by
@@ -1701,11 +1818,10 @@ Glove-soft leather is the ultimate touch.
    On the stereo is a knob.
    On the stereo is a dial.
    In the dashboard is a glove box.
-      There is a unloaded trap here.
      Flood follows along with you.
 
 > go cottage
-[ Cottage                                             Score: 530  Moves: 172 ]
+[ Cottage                                             Score: 540  Moves: 184 ]
 You drive directly to the COTTAGE, grab your car key, open the car door and hop out.
 
 Flood jumps out of the car and runs into the cottage. She comes back
@@ -1722,7 +1838,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
      Flood follows along with you.
 
 > look
-[ Cottage                                             Score: 530  Moves: 173 ]
+[ Cottage                                             Score: 540  Moves: 185 ]
 You are standing on El Camino Real in front of a little white cottage.
 The cottage seems out of place sandwiched between two skyscrapers.
    Your car is parked nearby.
@@ -1732,7 +1848,7 @@ The cottage seems out of place sandwiched between two skyscrapers.
      Flood follows along with you.
 
 > pour water on clump
-[ Cottage                                             Score: 580  Moves: 174 ]
+[ Cottage                                             Score: 590  Moves: 186 ]
 You pour the bucket of water on the clump and
 wash all the debris off. Flood bends over and picks
 up the yellow mass.
@@ -1761,7 +1877,7 @@ is come in for a nightcap."
 She reaches in your pocket and gets your car key. You watch her as she goes back into her cottage. She turns, flashes you a smile and says, "Come on in sweetsy pie."
 
 > open door
-[ BEDROOM                                             Score: 630  Moves: 174 ]
+[ BEDROOM                                             Score: 640  Moves: 186 ]
 You go up to the front door and just before you enter you think to yourself, if there is ever one thing in your life you want to do is make Flood forget about that dumb duck. And you know your the one that can do it. You open the front door and go in.
 
 Pansy is sitting in the middle of the room with a diamond studded collar around her neck chewing on a stack of steaks. Flood is laying on a duck-shaped bed affectionally cuddling Dumplings. You look around the room in amazement. Ducks everywhere -- a couple of duck-shaped chairs, a duck-shaped bathtub, a duck-shaped table, duck paintings cover the walls and even a couple of duck-shaped clocks.
@@ -1777,7 +1893,7 @@ You look at the duck and it's head looks like Maddona's. It's wearing a screamin
 
 ***** You have won! *****
 
-Your score is 630 (out of 550 possible). You have visited 25 locations (out of 36 in the game)
+Your score is 640 (out of 550 possible). You have visited 25 locations (out of 36 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

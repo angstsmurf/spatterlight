@@ -9,6 +9,19 @@ n
 get stick
 get water
 kill bat with stick
+get stick
+w
+get coins
+n
+get stone
+kill lizard with stone
+get stone
+n
+se
+get rucksack
+s
+sw
+e
 n
 get dagger
 get jewelbox
@@ -18,6 +31,9 @@ look
 get marble
 n
 n
+climb ladder
+get parchment
+d
 get key
 n
 touch mirror
@@ -43,6 +59,7 @@ get crossbow
 fire crossbow to leopard
 n
 get book
+fire crossbow to leopard
 w
 get bow
 n
@@ -51,22 +68,30 @@ get brick
 fire crossbow to leopard
 w
 kill rattlesnake with sword
+get sword
 fire bow to corpse
 n
+examine grill
 open grill
 n
 n
 n
 n
-get bag
-open bag
+get plastic bag
+open plastic bag
+n
 u
+e
+s
+d
 s
 w
 w
 get diamond
+fire crossbow to leopard
 s
 get bandage
+fire crossbow to leopard
 sw
 s
 n

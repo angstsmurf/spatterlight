@@ -317,48 +317,49 @@ Inside, you see the following:
 [ Post Office                                           Score: 18  Moves: 56 ]
 You pick up the yellowed letter.
 
-> drop envelope
+> z
+[z -> wait]
 [ Post Office                                           Score: 18  Moves: 57 ]
-You drop the envelope.
+Time passes...
 
 > n
-[ Creek Road                                            Score: 13  Moves: 58 ]
+[ Creek Road                                            Score: 18  Moves: 58 ]
 This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > e
-[ Creek Road/Fleming                                    Score: 13  Moves: 59 ]
+[ Creek Road/Fleming                                    Score: 18  Moves: 59 ]
 The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
-[ Fleming Avenue                                        Score: 13  Moves: 60 ]
+[ Fleming Avenue                                        Score: 18  Moves: 60 ]
 You are standing on a long road stretching out of sight to the south. The grass growing along the edge of the road is well manicured, but the street still looks shabby due to old dilapidated buildings rising up around it.
 
 > s
-[ Intersection                                          Score: 13  Moves: 61 ]
+[ Intersection                                          Score: 18  Moves: 61 ]
 You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
 
 > s
-[ Fleming Avenue                                        Score: 13  Moves: 62 ]
+[ Fleming Avenue                                        Score: 18  Moves: 62 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > s
-[ Fleming/Pheauzalt                                     Score: 13  Moves: 63 ]
+[ Fleming/Pheauzalt                                     Score: 18  Moves: 63 ]
 You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
 
 > w
-[ Pheazault Avenue                                      Score: 13  Moves: 64 ]
+[ Pheazault Avenue                                      Score: 18  Moves: 64 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > w
-[ Pheazault Avenue                                      Score: 13  Moves: 65 ]
+[ Pheazault Avenue                                      Score: 18  Moves: 65 ]
 You are on a broad, three-lane side street which continues on to the west, over a bridge. A beautiful three story mansion with two towers expands across several acres on the south side of the street.
 
 > s
-[ Front Door                                            Score: 13  Moves: 66 ]
+[ Front Door                                            Score: 18  Moves: 66 ]
 You are standing in front of a large white door. A road runs past the house to the south. You may enter the house to the east.
 
 > e
-[ Entry Hall                                            Score: 18  Moves: 67 ]
+[ Entry Hall                                            Score: 23  Moves: 67 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
 an ornate little corner table with ball and claw legs in a corner. Through a
 magnificent archway to the south there is a brightly lit dining room, to the
@@ -367,13 +368,13 @@ leave the house to the west, through a large white door.
    Freeman, Professor Nightshade's butler, is in the room.
 
 > give letter to butler
-[ Entry Hall                                            Score: 18  Moves: 68 ]
+[ Entry Hall                                            Score: 23  Moves: 68 ]
 The butler takes the letter and briefly glances at it. "Oh, you're his nephew?"  You nod.  "Well, then I shall leave you alone. Try not to break anything, please."
 
 The butler goes upstairs.
 
 > s
-[ Dining Room                                           Score: 18  Moves: 69 ]
+[ Dining Room                                           Score: 23  Moves: 69 ]
 This is the dining room of the Nightshade estate, with a high ceiling
 supported by dark brown beams. Suspended from the highest point of the arch is
 an expensive 1845 Tiffany Lamp, adding an elegant atmosphere where none is
@@ -383,96 +384,96 @@ swinging door to the east is the kitchen; to the north is the entry hall.
    There is a green china cat here. (  on the table )
 
 > get cat
-[ Dining Room                                           Score: 18  Moves: 70 ]
+[ Dining Room                                           Score: 23  Moves: 70 ]
 You pick up the china cat.
 
 > n
-[ Entry Hall                                            Score: 18  Moves: 71 ]
+[ Entry Hall                                            Score: 23  Moves: 71 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
 
 > e
-[ Short Hallway                                         Score: 18  Moves: 72 ]
+[ Short Hallway                                         Score: 23  Moves: 72 ]
 You have entered a small, octagonal hallway with several paintings on the wall. There is a master bedroom to the north, a parlor to the east, and another hall to the west.
 
 > e
-[ Living Room                                           Score: 18  Moves: 73 ]
+[ Living Room                                           Score: 23  Moves: 73 ]
 You have entered the living room, which consists of nothing but a couch and a few chairs. Arched doorways open to the west and east. A pair of double doors opens into the study to the north.
 
 > e
-[ Parlor                                                Score: 18  Moves: 74 ]
+[ Parlor                                                Score: 23  Moves: 74 ]
 This is the parlor, an antiquely-decorated room with several spiral floor lamps and a small paisley couch; next to the couch is an antique King Louis the IV table. A stained cedar door opens onto the back porch to the east.
 
 > e
-[ Back Porch                                            Score: 18  Moves: 75 ]
+[ Back Porch                                            Score: 23  Moves: 75 ]
 You are standing on a large cement porch in the back lawn of the mansion. You see green, rolling hills to the east, which look a little bit overgrown. An enormous woodpile to the south has enough firewood to last three winters.
 
 > s
-[ Back Porch                                            Score: 18  Moves: 76 ]
+[ Back Porch                                            Score: 23  Moves: 76 ]
 
 > s
-[ Woodpile                                              Score: 18  Moves: 77 ]
+[ Woodpile                                              Score: 23  Moves: 77 ]
 You are standing beneath a huge stack of wood, almost entirely obscuring the back porch to the north. A shed stands here, probably once used for storing lawn tools.
 
 > w
-[ Shed                                                  Score: 23  Moves: 78 ]
+[ Shed                                                  Score: 28  Moves: 78 ]
 You have entered a small shed in the back of the woodpile. Everything is very
 dusty. Sunlight shines through cracks in the structure.
    A pair of metal cutters has been dropped here.
 
 > get cutters
-[ Shed                                                  Score: 23  Moves: 79 ]
+[ Shed                                                  Score: 28  Moves: 79 ]
 You pick up the metal cutters.
 
 > e
-[ Woodpile                                              Score: 23  Moves: 80 ]
+[ Woodpile                                              Score: 28  Moves: 80 ]
 You are standing beneath a huge stack of wood, almost entirely obscuring the back porch to the north. A shed stands here, probably once used for storing lawn tools.
 
 > n
-[ Back Porch                                            Score: 23  Moves: 81 ]
+[ Back Porch                                            Score: 28  Moves: 81 ]
 You are standing on a large cement porch in the back lawn of the mansion. You see green, rolling hills to the east, which look a little bit overgrown. An enormous woodpile to the south has enough firewood to last three winters.
 
 > w
-[ Parlor                                                Score: 23  Moves: 82 ]
+[ Parlor                                                Score: 28  Moves: 82 ]
 This is the parlor, an antiquely-decorated room with several spiral floor lamps and a small paisley couch; next to the couch is an antique King Louis the IV table. A stained cedar door opens onto the back porch to the east.
 
 > w
-[ Living Room                                           Score: 23  Moves: 83 ]
+[ Living Room                                           Score: 28  Moves: 83 ]
 You have entered the living room, which consists of nothing but a couch and a few chairs. Arched doorways open to the west and east. A pair of double doors opens into the study to the north.
 
 > w
-[ Short Hallway                                         Score: 23  Moves: 84 ]
+[ Short Hallway                                         Score: 28  Moves: 84 ]
 You have entered a small, octagonal hallway with several paintings on the wall. There is a master bedroom to the north, a parlor to the east, and another hall to the west.
 
 > w
-[ Entry Hall                                            Score: 23  Moves: 85 ]
+[ Entry Hall                                            Score: 28  Moves: 85 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
 
 > n
-[ Bottom of Stairs                                      Score: 23  Moves: 86 ]
+[ Bottom of Stairs                                      Score: 28  Moves: 86 ]
 You are at the bottom of a broad flight of stairs, curving around an intricately carved marble pillar. A beautiful crystal chandelier hangs over the middle of the staircase. To the south is the elegantly decorated entry hall.
 
 > u
-[ Middle of Stairs                                      Score: 23  Moves: 87 ]
+[ Middle of Stairs                                      Score: 28  Moves: 87 ]
 You are on a curving flight of stairs going up to the second floor and down to the ground floor. An enormous, beautiful crystal chandelier is suspended above the middle of the stairs, hanging from a crosspiece in the beams above.
 
 > u
-[ Top of Stairs                                         Score: 23  Moves: 88 ]
+[ Top of Stairs                                         Score: 28  Moves: 88 ]
 You are at the top of a broad, curving staircase. To the north the stairs break off into a richly colored hallway. The staircase continues down, around an intricately carved marble pillar to the ground floor.
 
 > n
-[ Upstairs Hallway                                      Score: 23  Moves: 89 ]
+[ Upstairs Hallway                                      Score: 28  Moves: 89 ]
 You are walking down an upstairs hallway decorated in rich pastel colors accented by a long quilted rug stretching the length of the hall. To the north you can see an empty bedroom, and to the south curves a grand staircase.
 
 > e
-[ Upstairs Hallway                                      Score: 23  Moves: 90 ]
+[ Upstairs Hallway                                      Score: 28  Moves: 90 ]
 You are walking down an upstairs hallway, decorated in rich pastel colors and accented by a long quilted rug stretching the length of the hallway. A bedroom lies to the south, and another doorway is to the north.
 
 > e
-[ Upstairs Hallway                                      Score: 23  Moves: 91 ]
+[ Upstairs Hallway                                      Score: 28  Moves: 91 ]
 You are walking down an upstairs hallway, decorated in rich pastel colors and accented by a long quilted rug stretching the length of the hallway. To the north is a steel door. To the south, another empty bedroom. The hallway continues to the west and east.
 
 > n
-[ Bedroom                                               Score: 28  Moves: 92 ]
+[ Bedroom                                               Score: 33  Moves: 92 ]
 You have entered a nicely decorated bedroom, done in golden tones. A large bed
 takes up most of the room. There is a dresser in the corner, and on it rests a
 beautiful gold statue of a soaring eagle. The only exit is through the doorway,
@@ -480,99 +481,99 @@ into the hall to the south.
    A small box from which scratching noises can be heard is here.
 
 > get box
-[ Bedroom                                               Score: 28  Moves: 93 ]
+[ Bedroom                                               Score: 33  Moves: 93 ]
 You pick up the small box.
 
 > s
-[ Upstairs Hallway                                      Score: 28  Moves: 94 ]
+[ Upstairs Hallway                                      Score: 33  Moves: 94 ]
 You are walking down an upstairs hallway, decorated in rich pastel colors and accented by a long quilted rug stretching the length of the hallway. To the north is a steel door. To the south, another empty bedroom. The hallway continues to the west and east.
 
 > w
-[ Upstairs Hallway                                      Score: 28  Moves: 95 ]
+[ Upstairs Hallway                                      Score: 33  Moves: 95 ]
 You are walking down an upstairs hallway, decorated in rich pastel colors and accented by a long quilted rug stretching the length of the hallway. A bedroom lies to the south, and another doorway is to the north.
 
 > w
-[ Upstairs Hallway                                      Score: 28  Moves: 96 ]
+[ Upstairs Hallway                                      Score: 33  Moves: 96 ]
 You are walking down an upstairs hallway decorated in rich pastel colors accented by a long quilted rug stretching the length of the hall. To the north you can see an empty bedroom, and to the south curves a grand staircase.
 
 > s
-[ Top of Stairs                                         Score: 28  Moves: 97 ]
+[ Top of Stairs                                         Score: 33  Moves: 97 ]
 You are at the top of a broad, curving staircase. To the north the stairs break off into a richly colored hallway. The staircase continues down, around an intricately carved marble pillar to the ground floor.
 
 > d
-[ Middle of Stairs                                      Score: 28  Moves: 98 ]
+[ Middle of Stairs                                      Score: 33  Moves: 98 ]
 You are on a curving flight of stairs going up to the second floor and down to the ground floor. An enormous, beautiful crystal chandelier is suspended above the middle of the stairs, hanging from a crosspiece in the beams above.
 
 > d
-[ Bottom of Stairs                                      Score: 28  Moves: 99 ]
+[ Bottom of Stairs                                      Score: 33  Moves: 99 ]
 You are at the bottom of a broad flight of stairs, curving around an intricately carved marble pillar. A beautiful crystal chandelier hangs over the middle of the staircase. To the south is the elegantly decorated entry hall.
 
 > s
-[ Entry Hall                                           Score: 28  Moves: 100 ]
+[ Entry Hall                                           Score: 33  Moves: 100 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
 
 > s
-[ Dining Room                                          Score: 28  Moves: 101 ]
+[ Dining Room                                          Score: 33  Moves: 101 ]
 This is the dining room of the Nightshade estate, with a high ceiling supported by dark brown beams. Suspended from the highest point of the arch is an expensive 1845 Tiffany Lamp, adding an elegant atmosphere where none is needed. There are several circular windows in the south wall of the dining room, shedding a greyish light on the long stone dining table. Through a swinging door to the east is the kitchen; to the north is the entry hall.
 
 > e
-[ Kitchen                                              Score: 28  Moves: 102 ]
+[ Kitchen                                              Score: 33  Moves: 102 ]
 You have entered a small kitchen with two sinks, one on each side, next to a long breakfast bar layered in marble. The only exit is to the west.
 
 > open box
-[ Kitchen                                              Score: 23  Moves: 103 ]
+[ Kitchen                                              Score: 28  Moves: 103 ]
 You open the box. A small, gray mouse leaps out and runs away.
 
 > w
-[ Dining Room                                          Score: 23  Moves: 104 ]
+[ Dining Room                                          Score: 28  Moves: 104 ]
 This is the dining room of the Nightshade estate, with a high ceiling supported by dark brown beams. Suspended from the highest point of the arch is an expensive 1845 Tiffany Lamp, adding an elegant atmosphere where none is needed. There are several circular windows in the south wall of the dining room, shedding a greyish light on the long stone dining table. Through a swinging door to the east is the kitchen; to the north is the entry hall.
 
 > n
-[ Entry Hall                                           Score: 23  Moves: 105 ]
+[ Entry Hall                                           Score: 28  Moves: 105 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
 
 > w
-[ Front Door                                           Score: 23  Moves: 106 ]
+[ Front Door                                           Score: 28  Moves: 106 ]
 You are standing in front of a large white door. A road runs past the house to the south. You may enter the house to the east.
 
 > n
-[ Pheazault Avenue                                     Score: 23  Moves: 107 ]
+[ Pheazault Avenue                                     Score: 28  Moves: 107 ]
 You are on a broad, three-lane side street which continues on to the west, over a bridge. A beautiful three story mansion with two towers expands across several acres on the south side of the street.
 
 > e
-[ Pheazault Avenue                                     Score: 23  Moves: 108 ]
+[ Pheazault Avenue                                     Score: 28  Moves: 108 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > e
-[ Fleming/Pheauzalt                                    Score: 23  Moves: 109 ]
+[ Fleming/Pheauzalt                                    Score: 28  Moves: 109 ]
 You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
 
 > n
-[ Fleming Avenue                                       Score: 23  Moves: 110 ]
+[ Fleming Avenue                                       Score: 28  Moves: 110 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > n
-[ Intersection                                         Score: 23  Moves: 111 ]
+[ Intersection                                         Score: 28  Moves: 111 ]
 You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
 
 > n
-[ Fleming Avenue                                       Score: 23  Moves: 112 ]
+[ Fleming Avenue                                       Score: 28  Moves: 112 ]
 You are standing on a long road stretching out of sight to the south. The grass growing along the edge of the road is well manicured, but the street still looks shabby due to old dilapidated buildings rising up around it.
 
 > n
-[ Creek Road/Fleming                                   Score: 23  Moves: 113 ]
+[ Creek Road/Fleming                                   Score: 28  Moves: 113 ]
 The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > w
-[ Creek Road                                           Score: 23  Moves: 114 ]
+[ Creek Road                                           Score: 28  Moves: 114 ]
 This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > w
-[ Creek Road                                           Score: 23  Moves: 115 ]
+[ Creek Road                                           Score: 28  Moves: 115 ]
 You are at the beginning of Creek Road, which continues to the east. Tall trees line the road on either side, shading the entire area. A dominant mansion adds a touch of splendor to the street. The Police Station is to the south.
 
 > n
-[ Portico                                              Score: 23  Moves: 116 ]
+[ Portico                                              Score: 28  Moves: 116 ]
 Tall, white columns hold up the roof of this fabulous mansion, accenting the
 gray stone bricks that form the walls of the structure. A marble archway
 surrounds the carved double mahogany doors to the north. Across the spacious
@@ -580,15 +581,15 @@ lawn, you can see Creek Road.
    A very big guard is pacing in front of the mansion.
 
 > n
-[ Foyer                                                Score: 23  Moves: 117 ]
+[ Foyer                                                Score: 28  Moves: 117 ]
 You have just entered a huge, domed foyer. At the top of the dome, a Tiffany chandelier hangs, brightly lit. Exquisite paintings on the wall complement the expensive Oriental rug covering the floor. The foyer opens out to the north, and there is a oak coat closet to the west.
 
 > n
-[ Foyer                                                Score: 23  Moves: 118 ]
+[ Foyer                                                Score: 28  Moves: 118 ]
 You have entered an extension of the foyer connecting the music room and living area, and it leads north to the bottom of a great staircase.
 
 > e
-[ Living Room                                          Score: 23  Moves: 119 ]
+[ Living Room                                          Score: 28  Moves: 119 ]
 This is the living room. It houses a small plaid couch, a table, and a marble
 fireplace.  To the north, through a pair of ornate doors, is the den. To the
 east, through another set of carved doors is the dining room, and the west,
@@ -596,11 +597,11 @@ the foyer.
    Richard Winterborn is here.
 
 > n
-[ Den                                                  Score: 23  Moves: 120 ]
+[ Den                                                  Score: 28  Moves: 120 ]
 You have entered a sizable paneled den with several leather couches and chairs. A large metal-like coffee table has the remnants of a late-night party. Several napkins, glasses and plates are scattered around the room. To the right, through a swinging door, is probably a kitchen. The south exit opens into a spacious living room.
 
 > e
-[ Kitchen                                              Score: 28  Moves: 121 ]
+[ Kitchen                                              Score: 33  Moves: 121 ]
 You have entered a sizable kitchen. The floor is tiled with cheap white
 plastic, and scars appear as you walk across it. Around the room runs a beige
 countertop. Above the marble sink is a tightly curtained window. Rays of
@@ -612,22 +613,22 @@ room.
    A noisy cook, banging pots and pans, is preparing something on the stove.
 
 > break pot
-[ Kitchen                                              Score: 28  Moves: 122 ]
+[ Kitchen                                              Score: 33  Moves: 122 ]
 You smash the flower pot into a million cheap pottery shards. There is a *clink* as an ornate key slips out from the mess onto the floor.
 
 > get ornate key
-[ Kitchen                                              Score: 28  Moves: 123 ]
+[ Kitchen                                              Score: 33  Moves: 123 ]
 You pick up the ornate key.
 
 > s
-[ Kitchen                                              Score: 28  Moves: 124 ]
+[ Kitchen                                              Score: 33  Moves: 124 ]
 
 > s
-[ Dining Room                                          Score: 28  Moves: 125 ]
+[ Dining Room                                          Score: 33  Moves: 125 ]
 You have entered a long room with a huge wood mahogany table in the direct center. Seated around the table are several gold inlaid chairs. Three beautiful crystal chandeliers are suspended above the table, dimly lit, because of a bright light shining through the stained glass window to the east. There are two stone fireplaces, one on each side of this room, giving an accent of splendor to the place. A swinging door to the north probably leads into the kitchen.
 
 > w
-[ Living Room                                          Score: 28  Moves: 126 ]
+[ Living Room                                          Score: 33  Moves: 126 ]
 This is the living room. It houses a small plaid couch, a table, and a marble
 fireplace.  To the north, through a pair of ornate doors, is the den. To the
 east, through another set of carved doors is the dining room, and the west,
@@ -635,94 +636,94 @@ the foyer.
    Richard Winterborn is here.
 
 > w
-[ Foyer                                                Score: 28  Moves: 127 ]
+[ Foyer                                                Score: 33  Moves: 127 ]
 You have entered an extension of the foyer connecting the music room and living area, and it leads north to the bottom of a great staircase.
 
 > n
-[ Bottom of Stairs                                     Score: 28  Moves: 128 ]
+[ Bottom of Stairs                                     Score: 33  Moves: 128 ]
 You are at the bottom of a very wide and richly carpeted stairway. To the south is a large hall.
 
 > u
-[ Middle of Stairs                                     Score: 28  Moves: 129 ]
+[ Middle of Stairs                                     Score: 33  Moves: 129 ]
 You are walking on a wide staircase covered with expensive carpeting and wood paneling. Various niches house several little but very detailed statues.
 
 > u
-[ Top of Stairs                                        Score: 28  Moves: 130 ]
+[ Top of Stairs                                        Score: 33  Moves: 130 ]
 You are standing at the top of a wide staircase, covered with expensive carpeting and wood paneling. Various niches contain several small but detailed statues. To the north, the stairway breaks into a long, gray hallway.
 
 > n
-[ Hallway                                              Score: 28  Moves: 131 ]
+[ Hallway                                              Score: 33  Moves: 131 ]
 You are in a long, barren hallway painted gray that continues to the north and east. There is an open doorway to the west, and a wide, carpeted flight of stairs to the south.
 
 > e
-[ Hallway                                              Score: 28  Moves: 132 ]
+[ Hallway                                              Score: 33  Moves: 132 ]
 You are in a long, barren hallway painted gray, that continues to the east and west. There is an open doorway to the south.
 
 > e
-[ Hallway                                              Score: 28  Moves: 133 ]
+[ Hallway                                              Score: 33  Moves: 133 ]
 You are walking down a long, barren hallway painted gray, that continues to the north and west. There is an open doorway to the south.
 
 > n
-[ Hallway                                              Score: 28  Moves: 134 ]
+[ Hallway                                              Score: 33  Moves: 134 ]
 This is a long, barren hallway painted gray that continues to the north and south. An expensive-looking set of oak doors leads east, into a study, and a metal door to the west probably opens to a bedroom.
 
 > n
-[ Hallway                                              Score: 28  Moves: 135 ]
+[ Hallway                                              Score: 33  Moves: 135 ]
 You are at the end of a long, barren hallway painted gray. To the right is a set of exquisitely carved mahogany doors leading into the library.
 
 > e
-[ Library                                              Score: 28  Moves: 136 ]
+[ Library                                              Score: 33  Moves: 136 ]
 You are in a small personal library with shelves lining the walls, and a large
 Oriental rug in the center. There are exquisitely carved mahogany doors to the
 west, and another pair to the south.
    A shiny needle is here. (  stuck in the wall )
 
 > get needle
-[ Library                                              Score: 28  Moves: 137 ]
+[ Library                                              Score: 33  Moves: 137 ]
 You pick up the shiny needle.
 
 > s
-[ Study                                                Score: 28  Moves: 138 ]
+[ Study                                                Score: 33  Moves: 138 ]
 You have entered an oak and wood-paneled study. A large leather couch takes up most of the room, along with the several bookshelves and a marble fireplace. A pair of mahogany doors leads north into a library, and a pair of oak doors open into a hallway to the west.
 
 > w
-[ Hallway                                              Score: 28  Moves: 139 ]
+[ Hallway                                              Score: 33  Moves: 139 ]
 This is a long, barren hallway painted gray that continues to the north and south. An expensive-looking set of oak doors leads east, into a study, and a metal door to the west probably opens to a bedroom.
 
 > s
-[ Hallway                                              Score: 28  Moves: 140 ]
+[ Hallway                                              Score: 33  Moves: 140 ]
 You are walking down a long, barren hallway painted gray, that continues to the north and west. There is an open doorway to the south.
 
 > w
-[ Hallway                                              Score: 28  Moves: 141 ]
+[ Hallway                                              Score: 33  Moves: 141 ]
 You are in a long, barren hallway painted gray, that continues to the east and west. There is an open doorway to the south.
 
 > w
-[ Hallway                                              Score: 28  Moves: 142 ]
+[ Hallway                                              Score: 33  Moves: 142 ]
 You are in a long, barren hallway painted gray that continues to the north and east. There is an open doorway to the west, and a wide, carpeted flight of stairs to the south.
 
 > s
-[ Top of Stairs                                        Score: 28  Moves: 143 ]
+[ Top of Stairs                                        Score: 33  Moves: 143 ]
 You are standing at the top of a wide staircase, covered with expensive carpeting and wood paneling. Various niches contain several small but detailed statues. To the north, the stairway breaks into a long, gray hallway.
 
 > d
-[ Middle of Stairs                                     Score: 28  Moves: 144 ]
+[ Middle of Stairs                                     Score: 33  Moves: 144 ]
 You are walking on a wide staircase covered with expensive carpeting and wood paneling. Various niches house several little but very detailed statues.
 
 > d
-[ Bottom of Stairs                                     Score: 28  Moves: 145 ]
+[ Bottom of Stairs                                     Score: 33  Moves: 145 ]
 You are at the bottom of a very wide and richly carpeted stairway. To the south is a large hall.
 
 > s
-[ Foyer                                                Score: 28  Moves: 146 ]
+[ Foyer                                                Score: 33  Moves: 146 ]
 You have entered an extension of the foyer connecting the music room and living area, and it leads north to the bottom of a great staircase.
 
 > s
-[ Foyer                                                Score: 28  Moves: 147 ]
+[ Foyer                                                Score: 33  Moves: 147 ]
 You have just entered a huge, domed foyer. At the top of the dome, a Tiffany chandelier hangs, brightly lit. Exquisite paintings on the wall complement the expensive Oriental rug covering the floor. The foyer opens out to the north, and there is a oak coat closet to the west.
 
 > s
-[ Portico                                              Score: 28  Moves: 148 ]
+[ Portico                                              Score: 33  Moves: 148 ]
 Tall, white columns hold up the roof of this fabulous mansion, accenting the
 gray stone bricks that form the walls of the structure. A marble archway
 surrounds the carved double mahogany doors to the north. Across the spacious
@@ -730,22 +731,22 @@ lawn, you can see Creek Road.
    A very big guard is pacing in front of the mansion.
 
 > s
-[ Creek Road                                           Score: 28  Moves: 149 ]
+[ Creek Road                                           Score: 33  Moves: 149 ]
 You are at the beginning of Creek Road, which continues to the east. Tall trees line the road on either side, shading the entire area. A dominant mansion adds a touch of splendor to the street. The Police Station is to the south.
 
 > s
-[ Police Station                                       Score: 28  Moves: 150 ]
+[ Police Station                                       Score: 33  Moves: 150 ]
 You have entered the Police Station of Winter Creek, a small, dark place with
 one small window. A cluttered desk sits against the far wall, and an iron
 holding cell lies to the west.
    A snoring police officer is slumped behind the desk.
 
 > drop needle
-[ Police Station                                       Score: 33  Moves: 151 ]
+[ Police Station                                       Score: 38  Moves: 151 ]
 You drop the needle. It lands with a tiny *tink* on the floor. Suddenly the police officer is awake snorting,"What?! Huh?! " He recovers from his stupor and looks up at you.
 
 > give letter to officer
-[ Police Station                                       Score: 33  Moves: 152 ]
+[ Police Station                                       Score: 38  Moves: 152 ]
 "What's this?" the officer asks, as you hand him the letter.
 
 His face turns white as you tell him your suspicions of Richard Winterborn. "I knew the Professor really well! He invited me over every now and then to play poker." the policeman remarks. He turns to you, voice dropping lower. "Don't tell anyone, but we've had suspicions there was foul play on Mr. Winterborn's part. We have other kinds of proof... Anyway, I'm going to go arrest him for suspicion." He walks out the door.
@@ -759,98 +760,98 @@ About 10 minutes later, he returns, leading Mr. Winterborn in by handcuffs.
 Richard Winterborn glares at both of you from the cell.
 
 > n
-[ Creek Road                                           Score: 33  Moves: 153 ]
+[ Creek Road                                           Score: 38  Moves: 153 ]
 You are at the beginning of Creek Road, which continues to the east. Tall trees line the road on either side, shading the entire area. A dominant mansion adds a touch of splendor to the street. The Police Station is to the south.
 
 > e
-[ Creek Road                                           Score: 33  Moves: 154 ]
+[ Creek Road                                           Score: 38  Moves: 154 ]
 This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > e
-[ Creek Road/Fleming                                   Score: 33  Moves: 155 ]
+[ Creek Road/Fleming                                   Score: 38  Moves: 155 ]
 The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
-[ Fleming Avenue                                       Score: 33  Moves: 156 ]
+[ Fleming Avenue                                       Score: 38  Moves: 156 ]
 You are standing on a long road stretching out of sight to the south. The grass growing along the edge of the road is well manicured, but the street still looks shabby due to old dilapidated buildings rising up around it.
 
 > s
-[ Intersection                                         Score: 33  Moves: 157 ]
+[ Intersection                                         Score: 38  Moves: 157 ]
 You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
 
 > e
-[ West Hensings                                        Score: 33  Moves: 158 ]
+[ West Hensings                                        Score: 38  Moves: 158 ]
 You are on Hensings, a narrow two-lane road leading to the east and west. Black marble rises to form the walls of Winter Creek's only bank, The Last National, to the north.
 
 > e
-[ East Hensings                                        Score: 33  Moves: 159 ]
+[ East Hensings                                        Score: 38  Moves: 159 ]
 You are on East Hensings, a narrow two-lane road extending to the west. The Tower Dam rises up to the north, and a tall arched gate leads into Winter Cemetery to the south.
 
 > n
-[ Dam Gate                                             Score: 33  Moves: 160 ]
+[ Dam Gate                                             Score: 38  Moves: 160 ]
 You are at the front of an elaborately carved iron gate. It opens into the
 small but efficient Tower dam.
    A rusty padlock anchors the gate shut.
 
 > break padlock
-[ Dam Gate                                             Score: 38  Moves: 161 ]
+[ Dam Gate                                             Score: 43  Moves: 161 ]
 You cut the padlock with the cutters. It falls to the ground with a loud *CLUNK* and disintegrates into rusty sand.
 
 > n
-[ Tower Dam                                            Score: 38  Moves: 162 ]
+[ Tower Dam                                            Score: 43  Moves: 162 ]
 You are standing in the Tower Dam. Closed doors lead to the north and west, and an open one leads to the east. The gate is to the south. A cascade of water is pouring down over the plexiglass windows to the north.
 
 > e
-[ Tower Dam                                            Score: 38  Moves: 163 ]
+[ Tower Dam                                            Score: 43  Moves: 163 ]
 You are standing in the Tower Dam. Closed doors lead to the north and east, and open ones lead to the west and south. A cascade of water is pouring down over the plexiglass windows to the north.
 
 > s
-[ Power Room                                           Score: 38  Moves: 164 ]
+[ Power Room                                           Score: 43  Moves: 164 ]
 This is the Power Room. It must be the room that controls all of the functions
 of the Tower Dam, and the electricity of Winter Creek.
    A purple button stands out among the wall.
 
 > push button
-[ Power Room                                           Score: 38  Moves: 165 ]
+[ Power Room                                           Score: 43  Moves: 165 ]
 You hear a soft *click*. A light above the button flashes.
 
-> drop cutters
-[ Power Room                                           Score: 38  Moves: 166 ]
-You drop the cutters.
-
 > n
-[ Tower Dam                                            Score: 33  Moves: 167 ]
+[ Tower Dam                                            Score: 43  Moves: 166 ]
 You are standing in the Tower Dam. Closed doors lead to the north and east, and open ones lead to the west and south. A cascade of water is pouring down over the plexiglass windows to the north.
 
 > w
-[ Tower Dam                                            Score: 33  Moves: 168 ]
-
-> w
-[ Tower Dam                                            Score: 33  Moves: 169 ]
+[ Tower Dam                                            Score: 43  Moves: 167 ]
 You are standing in the Tower Dam. Closed doors lead to the north and west, and an open one leads to the east. The gate is to the south. A cascade of water is pouring down over the plexiglass windows to the north.
 
+> w
+[ Tower Dam                                            Score: 43  Moves: 168 ]
+
 > s
-[ Dam Gate                                             Score: 33  Moves: 170 ]
+[ Dam Gate                                             Score: 43  Moves: 169 ]
 You are at the front of an elaborately carved iron gate. It opens into the small but efficient Tower dam.
 
 > s
-[ East Hensings                                        Score: 33  Moves: 171 ]
+[ East Hensings                                        Score: 43  Moves: 170 ]
 You are on East Hensings, a narrow two-lane road extending to the west. The Tower Dam rises up to the north, and a tall arched gate leads into Winter Cemetery to the south.
 
 > w
-[ West Hensings                                        Score: 33  Moves: 172 ]
+[ West Hensings                                        Score: 43  Moves: 171 ]
 You are on Hensings, a narrow two-lane road leading to the east and west. Black marble rises to form the walls of Winter Creek's only bank, The Last National, to the north.
 
 > w
-[ Intersection                                         Score: 33  Moves: 173 ]
+[ Intersection                                         Score: 43  Moves: 172 ]
 You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
 
+> drop cutters
+[ Intersection                                         Score: 43  Moves: 173 ]
+You drop the cutters.
+
 > w
-[ Greymist Road                                        Score: 33  Moves: 174 ]
+[ Greymist Road                                        Score: 38  Moves: 174 ]
 This is Greymist Road, an old, narrow two-lane road which heads off to the west and around a corner. Cracked asphalt covers the barren ground, badly in need of repair. You shudder to think what would happen if you drove a bicycle over it, much less a car. There is a mediocre two-story hotel to the north.
 
 > n
-[ Hotel Lobby                                          Score: 33  Moves: 175 ]
+[ Hotel Lobby                                          Score: 38  Moves: 175 ]
 This is the lobby of the Stars Hotel. (But it is more commonly referred to
 by passing tourists as The Roach Motel.) A dusty chandelier hangs over the
 almost-but-not-quite elegant room. An extremely steep and dangerous-looking
@@ -861,7 +862,7 @@ south.
    The desk clerk is puttering around behind the front desk.
 
 > n
-[ Hallway                                              Score: 38  Moves: 176 ]
+[ Hallway                                              Score: 43  Moves: 176 ]
 You quickly walk up the stairs.
 
 You are standing in the upstairs hallway of the Stars Hotel, which continues
@@ -870,31 +871,31 @@ descends into darkness.
    A yellow pamphlet has been left here.
 
 > n
-[ Hallway                                              Score: 33  Moves: 177 ]
+[ Hallway                                              Score: 38  Moves: 177 ]
 You are standing in the upstairs hallway of the Stars Hotel. There is a doorway to the west.
 
 > w
-[ Miss Frost's Room                                    Score: 33  Moves: 178 ]
+[ Miss Frost's Room                                    Score: 38  Moves: 178 ]
 This is another hotel room, exactly like yours. It appears to be occupied.
    A small matchbook is here.
 
 > get matchbook
-[ Miss Frost's Room                                    Score: 33  Moves: 179 ]
+[ Miss Frost's Room                                    Score: 38  Moves: 179 ]
 You pick up the small matchbook.
 
 > e
-[ Hallway                                              Score: 33  Moves: 180 ]
+[ Hallway                                              Score: 38  Moves: 180 ]
 You are standing in the upstairs hallway of the Stars Hotel. There is a doorway to the west.
 
 > s
-[ Hallway                                              Score: 38  Moves: 181 ]
+[ Hallway                                              Score: 43  Moves: 181 ]
 You are standing in the upstairs hallway of the Stars Hotel, which continues
 to the north. A rickety and dangerous-looking stairway, steeply inclined,
 descends into darkness.
    A yellow pamphlet has been left here.
 
 > s
-[ Hotel Lobby                                          Score: 33  Moves: 182 ]
+[ Hotel Lobby                                          Score: 38  Moves: 182 ]
 You quickly walk down the stairs.
 
 This is the lobby of the Stars Hotel. (But it is more commonly referred to
@@ -906,89 +907,91 @@ south.
    The desk clerk is puttering around behind the front desk.
 
 > s
-[ Greymist Road                                        Score: 33  Moves: 183 ]
+[ Greymist Road                                        Score: 38  Moves: 183 ]
 This is Greymist Road, an old, narrow two-lane road which heads off to the west and around a corner. Cracked asphalt covers the barren ground, badly in need of repair. You shudder to think what would happen if you drove a bicycle over it, much less a car. There is a mediocre two-story hotel to the north.
 
 > e
-[ Intersection                                         Score: 33  Moves: 184 ]
-You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
+[ Intersection                                         Score: 43  Moves: 184 ]
+You are at an intersection of four streets. Fleming Avenue to the north and
+south, Greymist Road to the west, and Hensings, east.
+   A pair of metal cutters has been dropped here.
 
 > s
-[ Fleming Avenue                                       Score: 33  Moves: 185 ]
+[ Fleming Avenue                                       Score: 38  Moves: 185 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > s
-[ Fleming/Pheauzalt                                    Score: 33  Moves: 186 ]
+[ Fleming/Pheauzalt                                    Score: 38  Moves: 186 ]
 You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
 
 > w
-[ Pheazault Avenue                                     Score: 33  Moves: 187 ]
+[ Pheazault Avenue                                     Score: 38  Moves: 187 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > w
-[ Pheazault Avenue                                     Score: 33  Moves: 188 ]
+[ Pheazault Avenue                                     Score: 38  Moves: 188 ]
 You are on a broad, three-lane side street which continues on to the west, over a bridge. A beautiful three story mansion with two towers expands across several acres on the south side of the street.
 
 > s
-[ Front Door                                           Score: 33  Moves: 189 ]
+[ Front Door                                           Score: 38  Moves: 189 ]
 You are standing in front of a large white door. A road runs past the house to the south. You may enter the house to the east.
 
 > e
-[ Entry Hall                                           Score: 33  Moves: 190 ]
+[ Entry Hall                                           Score: 38  Moves: 190 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
 
 > n
-[ Bottom of Stairs                                     Score: 33  Moves: 191 ]
+[ Bottom of Stairs                                     Score: 38  Moves: 191 ]
 You are at the bottom of a broad flight of stairs, curving around an intricately carved marble pillar. A beautiful crystal chandelier hangs over the middle of the staircase. To the south is the elegantly decorated entry hall.
 
 > u
-[ Middle of Stairs                                     Score: 33  Moves: 192 ]
+[ Middle of Stairs                                     Score: 38  Moves: 192 ]
 You are on a curving flight of stairs going up to the second floor and down to the ground floor. An enormous, beautiful crystal chandelier is suspended above the middle of the stairs, hanging from a crosspiece in the beams above.
 
 > u
-[ Top of Stairs                                        Score: 33  Moves: 193 ]
+[ Top of Stairs                                        Score: 38  Moves: 193 ]
 You are at the top of a broad, curving staircase. To the north the stairs break off into a richly colored hallway. The staircase continues down, around an intricately carved marble pillar to the ground floor.
 
 > n
-[ Upstairs Hallway                                     Score: 33  Moves: 194 ]
+[ Upstairs Hallway                                     Score: 38  Moves: 194 ]
 You are walking down an upstairs hallway decorated in rich pastel colors accented by a long quilted rug stretching the length of the hall. To the north you can see an empty bedroom, and to the south curves a grand staircase.
 
 > w
-[ Upstairs Hallway                                     Score: 33  Moves: 195 ]
+[ Upstairs Hallway                                     Score: 38  Moves: 195 ]
 You are at the end of the upstairs hallway decorated in rich pastel colors accented by a long quilted rug stretching the length of the hall. To the north you see a flight of stairs. The hallway continues to the east.
 
 > n
-[ Stairs                                               Score: 33  Moves: 196 ]
+[ Stairs                                               Score: 38  Moves: 196 ]
 You are at the foot of a narrow, short flight of stairs leading up to an attic. To the south, there is a hallway.
 
 > u
-[ Attic                                                Score: 38  Moves: 197 ]
+[ Attic                                                Score: 43  Moves: 197 ]
 You are in a tightly narrow room formed by the beams of the roof. Dust has
 settled over everything, giving the room a very dingy, dirty look.
    A burned and blackened torch has been left here.
 
 > get torch
-[ Attic                                                Score: 38  Moves: 198 ]
+[ Attic                                                Score: 43  Moves: 198 ]
 You pick up the burned torch.
 
 > light matchbook
-[ Attic                                                Score: 38  Moves: 199 ]
+[ Attic                                                Score: 43  Moves: 199 ]
 You strike a match against the matchbook. It lights with a brilliant flare.
 
 > light torch
-[ Attic                                                Score: 33  Moves: 200 ]
+[ Attic                                                Score: 38  Moves: 200 ]
 You are holding a lit match.
 
 You light the torch. It begins to burn with a flickering glow.
 
 > d
-[ Stairs                                               Score: 33  Moves: 201 ]
+[ Stairs                                               Score: 38  Moves: 201 ]
 You are holding a lit match.
 
 You are at the foot of a narrow, short flight of stairs leading up to an attic. To the south, there is a hallway.
 
 > s
-[ Upstairs Hallway                                     Score: 33  Moves: 202 ]
+[ Upstairs Hallway                                     Score: 38  Moves: 202 ]
 You are holding a lit match.
 
 The match burns your fingers, so you drop it.
@@ -996,163 +999,165 @@ The match burns your fingers, so you drop it.
 You are at the end of the upstairs hallway decorated in rich pastel colors accented by a long quilted rug stretching the length of the hall. To the north you see a flight of stairs. The hallway continues to the east.
 
 > e
-[ Upstairs Hallway                                     Score: 33  Moves: 203 ]
+[ Upstairs Hallway                                     Score: 38  Moves: 203 ]
 You are walking down an upstairs hallway decorated in rich pastel colors accented by a long quilted rug stretching the length of the hall. To the north you can see an empty bedroom, and to the south curves a grand staircase.
 
 > s
-[ Top of Stairs                                        Score: 33  Moves: 204 ]
+[ Top of Stairs                                        Score: 38  Moves: 204 ]
 You are at the top of a broad, curving staircase. To the north the stairs break off into a richly colored hallway. The staircase continues down, around an intricately carved marble pillar to the ground floor.
 
 > d
-[ Middle of Stairs                                     Score: 33  Moves: 205 ]
+[ Middle of Stairs                                     Score: 38  Moves: 205 ]
 You are on a curving flight of stairs going up to the second floor and down to the ground floor. An enormous, beautiful crystal chandelier is suspended above the middle of the stairs, hanging from a crosspiece in the beams above.
 
 > d
-[ Bottom of Stairs                                     Score: 33  Moves: 206 ]
+[ Bottom of Stairs                                     Score: 38  Moves: 206 ]
 You are at the bottom of a broad flight of stairs, curving around an intricately carved marble pillar. A beautiful crystal chandelier hangs over the middle of the staircase. To the south is the elegantly decorated entry hall.
 
 > s
-[ Entry Hall                                           Score: 33  Moves: 207 ]
+[ Entry Hall                                           Score: 38  Moves: 207 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on an ornate little corner table with ball and claw legs in a corner. Through a magnificent archway to the south there is a brightly lit dining room, to the north a broad flight of stairs, and to the east another short hallway. You can leave the house to the west, through a large white door.
 
 > w
-[ Front Door                                           Score: 33  Moves: 208 ]
+[ Front Door                                           Score: 38  Moves: 208 ]
 You are standing in front of a large white door. A road runs past the house to the south. You may enter the house to the east.
 
 > n
-[ Pheazault Avenue                                     Score: 33  Moves: 209 ]
+[ Pheazault Avenue                                     Score: 38  Moves: 209 ]
 You are on a broad, three-lane side street which continues on to the west, over a bridge. A beautiful three story mansion with two towers expands across several acres on the south side of the street.
 
 > e
-[ Pheazault Avenue                                     Score: 33  Moves: 210 ]
+[ Pheazault Avenue                                     Score: 38  Moves: 210 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > e
-[ Fleming/Pheauzalt                                    Score: 33  Moves: 211 ]
+[ Fleming/Pheauzalt                                    Score: 38  Moves: 211 ]
 You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
 
 > n
-[ Fleming Avenue                                       Score: 33  Moves: 212 ]
+[ Fleming Avenue                                       Score: 38  Moves: 212 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > e
-[ Amusement Park Gate                                  Score: 33  Moves: 213 ]
+[ Amusement Park Gate                                  Score: 38  Moves: 213 ]
 You are standing under a once gaudy park gate, now faded and splintered in spots. A once happy place, the park has fallen into debris over the years. The name of the park, written on the gate, it too faded to read.
 
 > e
-[ Midway                                               Score: 33  Moves: 214 ]
+[ Midway                                               Score: 38  Moves: 214 ]
 This is the midway of the amusement park. Broken walkways run across the
 ground, grass growing through the many cracks. A desolate roller-coaster is
 falling apart to the north. There is more of the midway to the south.
    Elizabeth Frost is here.
 
 > s
-[ Midway                                               Score: 33  Moves: 215 ]
+[ Midway                                               Score: 38  Moves: 215 ]
 You are on the midway of the forgotten amusement park. Broken walkways run across the ground, grass growing through the many cracks. A merry-go-round, in good condition, is to the west. There is more of the midway to the east.
 
 > e
-[ Midway                                               Score: 33  Moves: 216 ]
+[ Midway                                               Score: 38  Moves: 216 ]
 This is the midway of an abandoned amusement park. Broken walkways run across the ground, grass growing between the many cracks. A large building that appears to be in good condition sits to the north, its open door beckoning for you to enter.
 
 > n
-[ Waiting Room                                         Score: 33  Moves: 217 ]
+[ Waiting Room                                         Score: 38  Moves: 217 ]
 This is a small room with various mirrors on the wall. Some are cracked; but many are still preserved. An arched doorway, adorned with many glittering glass jewels, leads north into a dark space. An open door leads south to the midway.
 
 > n
-[ Hall of Mirrors                                      Score: 33  Moves: 218 ]
+[ Hall of Mirrors                                      Score: 38  Moves: 218 ]
 You are in a confusingly reflective room. Mirrors surround you above, below, and in all directions. An arched doorway adorned with glittering glassy jewels is to the south.
 
 > n
-[ Hall of Mirrors                                      Score: 33  Moves: 219 ]
+[ Hall of Mirrors                                      Score: 38  Moves: 219 ]
 It is dark. You can't see anything.
 
 > s
-[ Hall of Mirrors                                      Score: 33  Moves: 220 ]
+[ Hall of Mirrors                                      Score: 38  Moves: 220 ]
 It is dark. You can't see anything.
 
 > break mirror
-[ Hall of Mirrors                                      Score: 33  Moves: 221 ]
+[ Hall of Mirrors                                      Score: 38  Moves: 221 ]
 SMASH! The mirror shatters into thousands of pieces.
 
 > break mirror
-[ Hall of Mirrors                                      Score: 33  Moves: 222 ]
+[ Hall of Mirrors                                      Score: 38  Moves: 222 ]
 SMASH! The mirror shatters into thousands of pieces.
 
 > e
-[ Hall of Mirrors                                      Score: 33  Moves: 223 ]
+[ Hall of Mirrors                                      Score: 38  Moves: 223 ]
 It is dark. You can't see anything.
 
 > break mirror
-[ Hall of Mirrors                                      Score: 33  Moves: 224 ]
+[ Hall of Mirrors                                      Score: 38  Moves: 224 ]
 SMASH! The mirror shatters into thousands of pieces.
 
 > e
-[ Small Chamber                                        Score: 43  Moves: 225 ]
+[ Small Chamber                                        Score: 48  Moves: 225 ]
 You are in a small chamber in the hall of mirrors. A shattered mirror reveals
 an opening to the west.
    There is a small queen chess piece here.
 
 > get queen
-[ Small Chamber                                        Score: 43  Moves: 226 ]
+[ Small Chamber                                        Score: 48  Moves: 226 ]
 You pick up the small queen.
 
 > w
-[ Hall of Mirrors                                      Score: 43  Moves: 227 ]
+[ Hall of Mirrors                                      Score: 48  Moves: 227 ]
 It is dark. You can't see anything.
 
 > n
-[ Hall of Mirrors                                      Score: 43  Moves: 228 ]
+[ Hall of Mirrors                                      Score: 48  Moves: 228 ]
 It is dark. You can't see anything.
 
 > n
-[ Hall of Mirrors                                      Score: 43  Moves: 229 ]
+[ Hall of Mirrors                                      Score: 48  Moves: 229 ]
 You are in a confusingly reflective room. Mirrors surround you above, below, and in all directions. An arched doorway adorned with glittering glassy jewels is to the south.
 
 > s
-[ Waiting Room                                         Score: 43  Moves: 230 ]
+[ Waiting Room                                         Score: 48  Moves: 230 ]
 This is a small room with various mirrors on the wall. Some are cracked; but many are still preserved. An arched doorway, adorned with many glittering glass jewels, leads north into a dark space. An open door leads south to the midway.
 
 > drop torch
-[ Waiting Room                                         Score: 43  Moves: 231 ]
+[ Waiting Room                                         Score: 48  Moves: 231 ]
 You drop the torch.
 
 > drop stone
-[ Waiting Room                                         Score: 43  Moves: 232 ]
+[ Waiting Room                                         Score: 48  Moves: 232 ]
 You drop the stone.
 
 > s
-[ Midway                                               Score: 43  Moves: 233 ]
+[ Midway                                               Score: 48  Moves: 233 ]
 This is the midway of an abandoned amusement park. Broken walkways run across the ground, grass growing between the many cracks. A large building that appears to be in good condition sits to the north, its open door beckoning for you to enter.
 
 > w
-[ Midway                                               Score: 43  Moves: 234 ]
+[ Midway                                               Score: 48  Moves: 234 ]
 You are on the midway of the forgotten amusement park. Broken walkways run across the ground, grass growing through the many cracks. A merry-go-round, in good condition, is to the west. There is more of the midway to the east.
 
 > n
-[ Midway                                               Score: 43  Moves: 235 ]
+[ Midway                                               Score: 48  Moves: 235 ]
 This is the midway of the amusement park. Broken walkways run across the
 ground, grass growing through the many cracks. A desolate roller-coaster is
 falling apart to the north. There is more of the midway to the south.
    Elizabeth Frost is here.
 
 > w
-[ Amusement Park Gate                                  Score: 43  Moves: 236 ]
+[ Amusement Park Gate                                  Score: 48  Moves: 236 ]
 You are standing under a once gaudy park gate, now faded and splintered in spots. A once happy place, the park has fallen into debris over the years. The name of the park, written on the gate, it too faded to read.
 
 > w
-[ Fleming Avenue                                       Score: 43  Moves: 237 ]
+[ Fleming Avenue                                       Score: 48  Moves: 237 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > n
-[ Intersection                                         Score: 43  Moves: 238 ]
-You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
+[ Intersection                                         Score: 53  Moves: 238 ]
+You are at an intersection of four streets. Fleming Avenue to the north and
+south, Greymist Road to the west, and Hensings, east.
+   A pair of metal cutters has been dropped here.
 
 > w
-[ Greymist Road                                        Score: 43  Moves: 239 ]
+[ Greymist Road                                        Score: 48  Moves: 239 ]
 This is Greymist Road, an old, narrow two-lane road which heads off to the west and around a corner. Cracked asphalt covers the barren ground, badly in need of repair. You shudder to think what would happen if you drove a bicycle over it, much less a car. There is a mediocre two-story hotel to the north.
 
 > n
-[ Hotel Lobby                                          Score: 43  Moves: 240 ]
+[ Hotel Lobby                                          Score: 48  Moves: 240 ]
 This is the lobby of the Stars Hotel. (But it is more commonly referred to
 by passing tourists as The Roach Motel.) A dusty chandelier hangs over the
 almost-but-not-quite elegant room. An extremely steep and dangerous-looking
@@ -1163,7 +1168,7 @@ south.
    Gavin Temple, a rather nervous-looking young man, is lounging about.
 
 > n
-[ Hallway                                              Score: 48  Moves: 241 ]
+[ Hallway                                              Score: 53  Moves: 241 ]
 You quickly walk up the stairs.
 
 You are standing in the upstairs hallway of the Stars Hotel, which continues
@@ -1172,425 +1177,422 @@ descends into darkness.
    A yellow pamphlet has been left here.
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 242 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 242 ]
 This is another hotel room, exactly like yours. It appears to be occupied.
    A shiny brass key is here.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 243 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 243 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 244 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 244 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 245 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 245 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 246 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 246 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 247 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 247 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 248 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 248 ]
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 249 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 249 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 250 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 250 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 251 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 251 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 252 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 252 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 253 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 253 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 254 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 254 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 255 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 255 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 256 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 256 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 257 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 257 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 258 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 258 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 259 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 259 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 260 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 260 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 261 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 261 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 262 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 262 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 263 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 263 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 264 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 264 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 265 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 265 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 266 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 266 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 267 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 267 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 268 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 268 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 269 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 269 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 270 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 270 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 271 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 271 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 272 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 272 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 273 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 273 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 274 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 274 ]
 You can't go that way.
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 275 ]
-You can't go that way.
-
-> wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 276 ]
-Time passes...
-
-> w
-[ Gavin Temple's Room                                  Score: 48  Moves: 277 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 275 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 278 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 276 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 279 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 277 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 280 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 278 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 281 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 279 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 282 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 280 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 283 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 281 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 284 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 282 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 285 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 283 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 286 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 284 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 287 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 285 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 288 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 286 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 289 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 287 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 290 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 288 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 291 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 289 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 292 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 290 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 293 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 291 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 294 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 292 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 295 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 293 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 296 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 294 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 297 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 295 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 298 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 296 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 299 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 297 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 300 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 298 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 301 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 299 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 302 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 300 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 303 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 301 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 304 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 302 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 305 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 303 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 306 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 304 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 307 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 305 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 308 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 306 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 309 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 307 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 310 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 308 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 311 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 309 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 312 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 310 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 313 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 311 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 314 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 312 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 315 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 313 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 316 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 314 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 317 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 315 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 318 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 316 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 319 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 317 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 320 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 318 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 321 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 319 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 322 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 320 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 323 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 321 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 324 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 322 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 325 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 323 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 326 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 324 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 327 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 325 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 328 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 326 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 329 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 327 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 330 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 328 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 331 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 329 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 332 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 330 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 333 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 331 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 334 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 332 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 335 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 333 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 336 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 334 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 337 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 335 ]
 You can't go that way.
 
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 338 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 336 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 339 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 337 ]
 You can't go that way.
 
-> look
-[ Gavin Temple's Room                                  Score: 48  Moves: 340 ]
-This is another hotel room, exactly like yours. It appears to be occupied.
-   A shiny brass key is here.
-   Gavin Temple, a rather nervous-looking young man, is lounging about.
-
 > wait
-[ Gavin Temple's Room                                  Score: 48  Moves: 341 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 338 ]
 Time passes...
 
 > w
-[ Gavin Temple's Room                                  Score: 48  Moves: 342 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 339 ]
+You can't go that way.
+
+> wait
+[ Gavin Temple's Room                                  Score: 53  Moves: 340 ]
+
+> w
+[ Gavin Temple's Room                                  Score: 53  Moves: 341 ]
 You can't go that way.
 
 > get brass key
-[ Gavin Temple's Room                                  Score: 48  Moves: 343 ]
+[ Gavin Temple's Room                                  Score: 53  Moves: 342 ]
 You pick up the brass key.
 
 > e
-[ Hallway                                              Score: 53  Moves: 344 ]
+[ Hallway                                              Score: 58  Moves: 343 ]
 You are standing in the upstairs hallway of the Stars Hotel, which continues
 to the north. A rickety and dangerous-looking stairway, steeply inclined,
 descends into darkness.
    A yellow pamphlet has been left here.
    Elizabeth Frost is here.
 
+> get pamphlet
+[ Hallway                                              Score: 58  Moves: 344 ]
+You pick up the yellow pamphlet.
+
 > s
-[ Hotel Lobby                                          Score: 48  Moves: 345 ]
+[ Hotel Lobby                                          Score: 58  Moves: 345 ]
 You quickly walk down the stairs.
 
 This is the lobby of the Stars Hotel. (But it is more commonly referred to
@@ -1602,157 +1604,161 @@ south.
    The desk clerk is puttering around behind the front desk.
 
 > s
-[ Greymist Road                                        Score: 48  Moves: 346 ]
+[ Greymist Road                                        Score: 58  Moves: 346 ]
 This is Greymist Road, an old, narrow two-lane road which heads off to the west and around a corner. Cracked asphalt covers the barren ground, badly in need of repair. You shudder to think what would happen if you drove a bicycle over it, much less a car. There is a mediocre two-story hotel to the north.
 
 > e
-[ Intersection                                         Score: 48  Moves: 347 ]
-You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
+[ Intersection                                         Score: 63  Moves: 347 ]
+You are at an intersection of four streets. Fleming Avenue to the north and
+south, Greymist Road to the west, and Hensings, east.
+   A pair of metal cutters has been dropped here.
 
 > s
-[ Fleming Avenue                                       Score: 48  Moves: 348 ]
+[ Fleming Avenue                                       Score: 58  Moves: 348 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > s
-[ Fleming/Pheauzalt                                    Score: 48  Moves: 349 ]
+[ Fleming/Pheauzalt                                    Score: 58  Moves: 349 ]
 You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
 
 > w
-[ Pheazault Avenue                                     Score: 48  Moves: 350 ]
+[ Pheazault Avenue                                     Score: 58  Moves: 350 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > n
-[ Museum Lobby                                         Score: 48  Moves: 351 ]
+[ Museum Lobby                                         Score: 58  Moves: 351 ]
 You are standing in a luxurious lobby. Exquisite paintings and statues adorn
 the richly furnished room. A carpet of many colors covers the fine wood floor,
 forming a path leading through the museum.
    There is a steely-eyed guard here.
 
 > n
-[ Museum Hall                                          Score: 48  Moves: 352 ]
+[ Museum Hall                                          Score: 58  Moves: 352 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room. The museum lobby is to the south.
    A beautiful painting is here. (  hanging on the wall )
 
 > w
-[ Museum Hall                                          Score: 48  Moves: 353 ]
+[ Museum Hall                                          Score: 58  Moves: 353 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room.
    A gold statuette rests here. (  near the wall )
 
 > n
-[ Museum Hall                                          Score: 48  Moves: 354 ]
+[ Museum Hall                                          Score: 58  Moves: 354 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room.
    There is a bronze statue here. (  near the wall )
 
 > e
-[ Museum Hall                                          Score: 48  Moves: 355 ]
+[ Museum Hall                                          Score: 58  Moves: 355 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and statues adorn the room. A narrow doorway marked "Employees Only" is to the east.
 
 > unlock door
-[ Museum Hall                                          Score: 48  Moves: 356 ]
+[ Museum Hall                                          Score: 58  Moves: 356 ]
 You have now unlocked the door.
 
-> drop brass key
-[ Museum Hall                                          Score: 48  Moves: 357 ]
-You drop the key.
+> drop license
+[ Museum Hall                                          Score: 58  Moves: 357 ]
+You drop the license.
 
 > e
-[ Storage Room                                         Score: 47  Moves: 358 ]
+[ Storage Room                                         Score: 62  Moves: 358 ]
 You are in an "Employees Only" room in the Winter Creek museum.  Broken statues
 and clusters of junk hide the floor here. The only exit is to the west.
    A small form is here.
    The museum's security alarm panel is mounted on the wall.
 
 > get form
-[ Storage Room                                         Score: 47  Moves: 359 ]
+[ Storage Room                                         Score: 62  Moves: 359 ]
 You pick up the request form.
 
 > turn panel
 
 Enter a number from 1 to 1000: 367
-[ Storage Room                                         Score: 47  Moves: 360 ]
+[ Storage Room                                         Score: 62  Moves: 360 ]
 The alarm panel emits a short BEEP, and clicks.
 
 > w
-[ Museum Hall                                          Score: 52  Moves: 361 ]
+[ Museum Hall                                          Score: 62  Moves: 361 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room. A narrow doorway marked "Employees Only" is to the
 east.
-   A shiny brass key is here.
+   Your driver's license is here.
 
 > w
-[ Museum Hall                                          Score: 47  Moves: 362 ]
+[ Museum Hall                                          Score: 62  Moves: 362 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room.
    There is a bronze statue here. (  near the wall )
 
 > s
-[ Museum Hall                                          Score: 47  Moves: 363 ]
+[ Museum Hall                                          Score: 62  Moves: 363 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room.
    A gold statuette rests here. (  near the wall )
 
 > e
-[ Museum Hall                                          Score: 47  Moves: 364 ]
+[ Museum Hall                                          Score: 62  Moves: 364 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room. The museum lobby is to the south.
    A beautiful painting is here. (  hanging on the wall )
 
 > get painting
-[ Museum Hall                                          Score: 57  Moves: 365 ]
+[ Museum Hall                                          Score: 72  Moves: 365 ]
 You lift the painting off the wall. There is a tiny *clink* as if someone had dropped a coin. Looking down, see some sort of a pendant was put behind the painting and has now dropped onto the floor.
 
 > get pendant
-[ Museum Hall                                          Score: 57  Moves: 366 ]
+[ Museum Hall                                          Score: 72  Moves: 366 ]
 You pick up the moon pendant.
 
 > wear pendant
-[ Museum Hall                                          Score: 57  Moves: 367 ]
+[ Museum Hall                                          Score: 72  Moves: 367 ]
 You put on the pendant.
 
 > s
-[ Museum Lobby                                         Score: 57  Moves: 368 ]
+[ Museum Lobby                                         Score: 72  Moves: 368 ]
 You are standing in a luxurious lobby. Exquisite paintings and statues adorn
 the richly furnished room. A carpet of many colors covers the fine wood floor,
 forming a path leading through the museum.
    There is a steely-eyed guard here.
 
 > s
-[ Pheazault Avenue                                     Score: 57  Moves: 369 ]
+[ Pheazault Avenue                                     Score: 72  Moves: 369 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > look
-[ Pheazault Avenue                                     Score: 57  Moves: 370 ]
+[ Pheazault Avenue                                     Score: 72  Moves: 370 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > e
-[ Fleming/Pheauzalt                                    Score: 57  Moves: 371 ]
+[ Fleming/Pheauzalt                                    Score: 72  Moves: 371 ]
 You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
 
 > n
-[ Fleming Avenue                                       Score: 57  Moves: 372 ]
+[ Fleming Avenue                                       Score: 72  Moves: 372 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > n
-[ Intersection                                         Score: 57  Moves: 373 ]
-You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
+[ Intersection                                         Score: 77  Moves: 373 ]
+You are at an intersection of four streets. Fleming Avenue to the north and
+south, Greymist Road to the west, and Hensings, east.
+   A pair of metal cutters has been dropped here.
 
 > w
-[ Greymist Road                                        Score: 57  Moves: 374 ]
+[ Greymist Road                                        Score: 72  Moves: 374 ]
 This is Greymist Road, an old, narrow two-lane road which heads off to the west and around a corner. Cracked asphalt covers the barren ground, badly in need of repair. You shudder to think what would happen if you drove a bicycle over it, much less a car. There is a mediocre two-story hotel to the north.
 
 > w
-[ Greymist Road                                        Score: 57  Moves: 375 ]
+[ Greymist Road                                        Score: 72  Moves: 375 ]
 You are on Greymist Road, an old, narrow two-lane street that turns around a sharp corner to the north. Cracked asphalt covers the ground, badly in need of repair. It is much worse than it was to the east. A dumpy restaurant painted bright red is to the south.
 
 > n
-[ Greymist Road                                        Score: 57  Moves: 376 ]
+[ Greymist Road                                        Score: 72  Moves: 376 ]
 You are standing at the end of Greymist Road, an old, narrow two lane street that curves around a corner to the south. Barren ground is accented by several large slabs of broken asphalt, possibly once a street. A large tan house stands to the west, with its windows brightly lit. There is a faded sign hanging off the front porch that reads, "Antiques".
 
 > w
-[ Etta's Antiques                                      Score: 62  Moves: 377 ]
+[ Etta's Antiques                                      Score: 77  Moves: 377 ]
 This is an old house which has been changed into an antique shop. There is a
 roaring fire in the fireplace, but it gives no heat to warm the strange bitter
 chill in the room. Numerous items fill a row of shelves and display cases
@@ -1762,141 +1768,195 @@ inviting to the south. Everything looks very fragile and very expensive.
    An old woman is here, dusting the antiques.
 
 > give form
-[ Etta's Antiques                                      Score: 63  Moves: 378 ]
+[ Etta's Antiques                                      Score: 78  Moves: 378 ]
 You hand the request form to the woman. "Hmmm... Okay, you can have the urn. Just remember to tell the museum folks they owe me a favor..." She begins thinking. "I'll get it back tomorrow anyway..."
 
 > get urn
-[ Etta's Antiques                                      Score: 63  Moves: 379 ]
+[ Etta's Antiques                                      Score: 78  Moves: 379 ]
 You pick up the greek urn.
 
 > e
-[ Greymist Road                                        Score: 63  Moves: 380 ]
+[ Greymist Road                                        Score: 78  Moves: 380 ]
 You are standing at the end of Greymist Road, an old, narrow two lane street that curves around a corner to the south. Barren ground is accented by several large slabs of broken asphalt, possibly once a street. A large tan house stands to the west, with its windows brightly lit. There is a faded sign hanging off the front porch that reads, "Antiques".
 
 > s
-[ Greymist Road                                        Score: 63  Moves: 381 ]
+[ Greymist Road                                        Score: 78  Moves: 381 ]
 You are on Greymist Road, an old, narrow two-lane street that turns around a sharp corner to the north. Cracked asphalt covers the ground, badly in need of repair. It is much worse than it was to the east. A dumpy restaurant painted bright red is to the south.
 
 > e
-[ Greymist Road                                        Score: 63  Moves: 382 ]
+[ Greymist Road                                        Score: 78  Moves: 382 ]
 This is Greymist Road, an old, narrow two-lane road which heads off to the west and around a corner. Cracked asphalt covers the barren ground, badly in need of repair. You shudder to think what would happen if you drove a bicycle over it, much less a car. There is a mediocre two-story hotel to the north.
 
 > e
-[ Intersection                                         Score: 63  Moves: 383 ]
-You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
+[ Intersection                                         Score: 83  Moves: 383 ]
+You are at an intersection of four streets. Fleming Avenue to the north and
+south, Greymist Road to the west, and Hensings, east.
+   A pair of metal cutters has been dropped here.
 
 > n
-[ Fleming Avenue                                       Score: 63  Moves: 384 ]
+[ Fleming Avenue                                       Score: 78  Moves: 384 ]
 You are standing on a long road stretching out of sight to the south. The grass growing along the edge of the road is well manicured, but the street still looks shabby due to old dilapidated buildings rising up around it.
 
 > n
-[ Creek Road/Fleming                                   Score: 63  Moves: 385 ]
+[ Creek Road/Fleming                                   Score: 78  Moves: 385 ]
 The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > e
-[ Winter Park                                          Score: 63  Moves: 386 ]
+[ Winter Park                                          Score: 78  Moves: 386 ]
 You are standing underneath an elaborately carved gate. Trimmed hedges and bushes form a shady path to the east and north. The tall, ancient trees of the park tower above you, giving you a general feeling of unease. You catch the word,"Abracadabra!" from the center of the park.
 
 > look
-[ Winter Park                                          Score: 63  Moves: 387 ]
+[ Winter Park                                          Score: 78  Moves: 387 ]
 You are standing underneath an elaborately carved gate. Trimmed hedges and bushes form a shady path to the east and north. The tall, ancient trees of the park tower above you, giving you a general feeling of unease. You catch the word,"Abracadabra!" from the center of the park.
 
 > e
-[ Winter Park                                          Score: 63  Moves: 388 ]
+[ Winter Park                                          Score: 78  Moves: 388 ]
 The tall, ancient trees of the park tower above you, giving you a general feeling of unease. You catch the word,"Abracadabra!" from the center of the park.
 
 > n
-[ Shady Path                                           Score: 63  Moves: 389 ]
+[ Shady Path                                           Score: 78  Moves: 389 ]
 You are in Winter Park. Large beech trees flourish in all directions, and a low cut hedge snakes around the small path between them. Strains of off-key music are coming from the north.
 
 > n
-[ Park Fountain                                        Score: 63  Moves: 390 ]
+[ Park Fountain                                        Score: 78  Moves: 390 ]
 You are in the center of the park. The hedge opens up to form a wide circle, in the middle of which is a small platform with various equipment on it. Tall elm trees are growing around the hedge, clustered as if they were leaning in to listen.
 
    The crowd is growing around you.
    A strangely-garbed magician is on the platform.
 
 > give urn
-[ Park Fountain                                        Score: 63  Moves: 391 ]
+[ Park Fountain                                        Score: 78  Moves: 391 ]
 You show the urn to the magician. "Oh, this is great! Perfect! I've wanted one of these for a long time!" He turns the urn over and over, oohing and aahing over it. "Now I'll be able to perform that Disappearing Urn trick!" The magician waves his wand and the urn vanishes with a pop, like a soap bubble. He then hands you the wand. "Take this. It's the LEAST I can do!" He walks back up to the stage, leaving you confused and bewildered, but you have the wand.
 
 > s
-[ Shady Path                                           Score: 63  Moves: 392 ]
+[ Shady Path                                           Score: 78  Moves: 392 ]
 You are in Winter Park. Large beech trees flourish in all directions, and a low cut hedge snakes around the small path between them. Strains of off-key music are coming from the north.
 
 > look
-[ Shady Path                                           Score: 63  Moves: 393 ]
+[ Shady Path                                           Score: 78  Moves: 393 ]
 You are in Winter Park. Large beech trees flourish in all directions, and a low cut hedge snakes around the small path between them. Strains of off-key music are coming from the north.
 
 > s
-[ Winter Park                                          Score: 63  Moves: 394 ]
+[ Winter Park                                          Score: 78  Moves: 394 ]
 The tall, ancient trees of the park tower above you, giving you a general
 feeling of unease. You catch the word,"Abracadabra!" from the center of the
 park.
    A balloon vendor is walking about the park, hawking his wares.
 
+> buy balloon
+The balloon vendor pulls a balloon away from the others. "The balloons cost three dollars. Do you want to buy one? " he asks hopefully.
+
+Yes or no?  y
+[ Winter Park                                          Score: 83  Moves: 395 ]
+The balloon vendor takes your money and gives you the balloon. "Thanks!"
+
 > w
-[ Winter Park                                          Score: 63  Moves: 395 ]
+[ Winter Park                                          Score: 83  Moves: 396 ]
 You are standing underneath an elaborately carved gate. Trimmed hedges and bushes form a shady path to the east and north. The tall, ancient trees of the park tower above you, giving you a general feeling of unease. You catch the word,"Abracadabra!" from the center of the park.
 
 > w
-[ Creek Road/Fleming                                   Score: 63  Moves: 396 ]
+[ Creek Road/Fleming                                   Score: 83  Moves: 397 ]
 The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > s
-[ Fleming Avenue                                       Score: 63  Moves: 397 ]
+[ Fleming Avenue                                       Score: 83  Moves: 398 ]
 You are standing on a long road stretching out of sight to the south. The grass growing along the edge of the road is well manicured, but the street still looks shabby due to old dilapidated buildings rising up around it.
 
 > s
-[ Intersection                                         Score: 63  Moves: 398 ]
-You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
+[ Intersection                                         Score: 88  Moves: 399 ]
+You are at an intersection of four streets. Fleming Avenue to the north and
+south, Greymist Road to the west, and Hensings, east.
+   A pair of metal cutters has been dropped here.
+
+> get cutters
+[ Intersection                                         Score: 88  Moves: 400 ]
+You pick up the metal cutters.
 
 > s
-[ Fleming Avenue                                       Score: 63  Moves: 399 ]
+[ Fleming Avenue                                       Score: 88  Moves: 401 ]
 You are on a broad main street going straight to the north and south. A once brightly colored park gate, now dull and fading, allows passage into a ruined amusement park to the east.
 
 > s
-[ Fleming/Pheauzalt                                    Score: 63  Moves: 400 ]
+[ Fleming/Pheauzalt                                    Score: 88  Moves: 402 ]
+You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
+
+> e
+[ Library                                              Score: 88  Moves: 403 ]
+You are in the Winter Creek Town Library, founded by Professor Nightshade in 1938. The furnishings are all antique-looking and very expensive. A gently sloping staircase leads up to the second floor of books. The front desk, very plain looking compared to the rest of the library, lies to the south.
+
+> s
+[ Front Desk                                           Score: 88  Moves: 404 ]
+You are at the front desk of the library. An arched doorway leads west into
+the Nightshade Reading Room. There is more of the library to the north.
+   There is a stack of books here. (  on the desk )
+   A nosy librarian is standing behind the desk, sorting the books.
+
+> w
+[ Nightshade Reading Room                              Score: 93  Moves: 405 ]
+This is a sizable room filled with many antique benches, tables, and shelves
+of old books. An arched doorway heads east to the front desk.
+   A folded newspaper tabloid is here. (  on a table )
+
+> get newspaper
+[ Nightshade Reading Room                              Score: 93  Moves: 406 ]
+You pick up the folded newspaper.
+
+> e
+[ Front Desk                                           Score: 93  Moves: 407 ]
+You are at the front desk of the library. An arched doorway leads west into
+the Nightshade Reading Room. There is more of the library to the north.
+   There is a stack of books here. (  on the desk )
+   A nosy librarian is standing behind the desk, sorting the books.
+
+> n
+[ Library                                              Score: 93  Moves: 408 ]
+You are in the Winter Creek Town Library, founded by Professor Nightshade in 1938. The furnishings are all antique-looking and very expensive. A gently sloping staircase leads up to the second floor of books. The front desk, very plain looking compared to the rest of the library, lies to the south.
+
+> w
+[ Fleming/Pheauzalt                                    Score: 93  Moves: 409 ]
 You are on a broad main street, curving to the west and north. A plain, unadorned two story building rises to the east, nestled among many ruined houses.
 
 > w
-[ Pheazault Avenue                                     Score: 63  Moves: 401 ]
+[ Pheazault Avenue                                     Score: 93  Moves: 410 ]
 This is a broad, three-lane side street which continues to the west. Gabled arches hold up many exquisitely carved pillars, adorning a sizable museum. The entrance is to the north of the street.
 
 > n
-[ Museum Lobby                                         Score: 63  Moves: 402 ]
+[ Museum Lobby                                         Score: 93  Moves: 411 ]
 You are standing in a luxurious lobby. Exquisite paintings and statues adorn
 the richly furnished room. A carpet of many colors covers the fine wood floor,
 forming a path leading through the museum.
    There is a steely-eyed guard here.
 
 > n
-[ Museum Hall                                          Score: 63  Moves: 403 ]
+[ Museum Hall                                          Score: 93  Moves: 412 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room. The museum lobby is to the south.
    A beautiful painting is here. (  hanging on the wall )
 
 > w
-[ Museum Hall                                          Score: 63  Moves: 404 ]
+[ Museum Hall                                          Score: 93  Moves: 413 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room.
    A gold statuette rests here. (  near the wall )
 
 > n
-[ Museum Hall                                          Score: 63  Moves: 405 ]
+[ Museum Hall                                          Score: 93  Moves: 414 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room.
    There is a bronze statue here. (  near the wall )
 
 > e
-[ Museum Hall                                          Score: 68  Moves: 406 ]
+[ Museum Hall                                          Score: 93  Moves: 415 ]
 This is a wide, richly furnished hall in the Winter Creek Museum. Art and
 statues adorn the room. A narrow doorway marked "Employees Only" is to the
 east.
-   A shiny brass key is here.
+   Your driver's license is here.
 
 > e
-[ Storage Room                                         Score: 63  Moves: 407 ]
+[ Museum Hall                                          Score: 93  Moves: 416 ]
+
+> e
+[ Storage Room                                         Score: 93  Moves: 417 ]
 You are in an "Employees Only" room in the Winter Creek museum.  Broken statues
 and clusters of junk hide the floor here. The only exit is to the west.
    The museum's security alarm panel is mounted on the wall.
@@ -1904,11 +1964,11 @@ and clusters of junk hide the floor here. The only exit is to the west.
 > turn panel
 
 Enter a number from 1 to 1000: 1
-[ Storage Room                                         Score: 63  Moves: 408 ]
+[ Storage Room                                         Score: 93  Moves: 418 ]
 You can't turn the panel.
 
 > look
-[ Dark Cell                                            Score: 68  Moves: 409 ]
+[ Dark Cell                                            Score: 98  Moves: 419 ]
 The alarm panel begins to BEEP loudly. There is a sound of running feet, and you turn to leave. A guard walks down the hall and sees you standing there, hand poised above the alarm. "Stop right there!" he shouts.
 
 For some reason, you break and try to run to freedom. The guard, however, has other ideas. He grabs you and takes you, struggling, to the holding cell in the police station.
@@ -1919,56 +1979,97 @@ is filtered in from the narrow window above.
    Richard Winterborn is here.
 
 > get black key
-[ Dark Cell                                            Score: 68  Moves: 410 ]
+[ Dark Cell                                            Score: 98  Moves: 420 ]
 You pick up the black key.
 
 > i
 [i -> inventory]
-[ Dark Cell                                            Score: 68  Moves: 411 ]
+[ Dark Cell                                            Score: 98  Moves: 421 ]
 You're carrying:
    ornate key
+   folded newspaper
    small queen
    china cat
+   purple envelope
+   brass key
    small matchbook
-   driver's license
+   metal cutters
    black key
    ivory wand
+   orange balloon
+   yellow pamphlet
 You're wearing:
    moon pendant
 
-You have 17 dollars.
+You have 14 dollars.
+
+> z
+[z -> wait]
+[ Dark Cell                                            Score: 98  Moves: 422 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Dark Cell                                            Score: 98  Moves: 423 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Dark Cell                                            Score: 98  Moves: 424 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Dark Cell                                            Score: 98  Moves: 425 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Dark Cell                                            Score: 98  Moves: 426 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Dark Cell                                            Score: 98  Moves: 427 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Dark Cell                                            Score: 98  Moves: 428 ]
+Time passes...
 
 > wave wand
-[ Greymist Road                                        Score: 68  Moves: 412 ]
+[ Greymist Road                                        Score: 98  Moves: 429 ]
 The wand begins to glow with a bright silver light. It envelops you; the scene before you shimmers slightly as it is obscured in a thick cloud. There is a sense of motion  --  and the cloud dissipates.
 
+You are on Greymist Road, an old, narrow two-lane street that turns around a sharp corner to the north. Cracked asphalt covers the ground, badly in need of repair. It is much worse than it was to the east. A dumpy restaurant painted bright red is to the south.
+
+> e
+[ Greymist Road                                        Score: 98  Moves: 430 ]
 This is Greymist Road, an old, narrow two-lane road which heads off to the west and around a corner. Cracked asphalt covers the barren ground, badly in need of repair. You shudder to think what would happen if you drove a bicycle over it, much less a car. There is a mediocre two-story hotel to the north.
 
 > e
-[ Intersection                                         Score: 68  Moves: 413 ]
+[ Intersection                                         Score: 98  Moves: 431 ]
 You are at an intersection of four streets. Fleming Avenue to the north and south, Greymist Road to the west, and Hensings, east.
 
 > n
-[ Fleming Avenue                                       Score: 68  Moves: 414 ]
+[ Fleming Avenue                                       Score: 98  Moves: 432 ]
 You are standing on a long road stretching out of sight to the south. The grass growing along the edge of the road is well manicured, but the street still looks shabby due to old dilapidated buildings rising up around it.
 
 > n
-[ Creek Road/Fleming                                   Score: 68  Moves: 415 ]
+[ Creek Road/Fleming                                   Score: 98  Moves: 433 ]
 The road turns south to an intersection here, and continues on to the west. A large, gabled park gate is open to the east. There is a small crowd forming around it. You can hear strains of off-key show themes coming from the direction of the park.
 
 > w
-[ Creek Road/Fleming                                   Score: 68  Moves: 416 ]
-
-> w
-[ Creek Road                                           Score: 68  Moves: 417 ]
+[ Creek Road                                           Score: 98  Moves: 434 ]
 This is the middle of Creek Road. Tall trees line the street on each side, shading the area. Far to the west you can see a large mansion. A recentlybuilt flower shop to the north hawks its wares in its large show windows. The Post Office is to the south.
 
 > w
-[ Creek Road                                           Score: 68  Moves: 418 ]
+[ Creek Road                                           Score: 98  Moves: 435 ]
 You are at the beginning of Creek Road, which continues to the east. Tall trees line the road on either side, shading the entire area. A dominant mansion adds a touch of splendor to the street. The Police Station is to the south.
 
 > n
-[ Portico                                              Score: 68  Moves: 419 ]
+[ Portico                                              Score: 98  Moves: 436 ]
 Tall, white columns hold up the roof of this fabulous mansion, accenting the
 gray stone bricks that form the walls of the structure. A marble archway
 surrounds the carved double mahogany doors to the north. Across the spacious
@@ -1976,91 +2077,91 @@ lawn, you can see Creek Road.
    A very big guard is pacing in front of the mansion.
 
 > n
-[ Foyer                                                Score: 68  Moves: 420 ]
+[ Foyer                                                Score: 98  Moves: 437 ]
 You have just entered a huge, domed foyer. At the top of the dome, a Tiffany chandelier hangs, brightly lit. Exquisite paintings on the wall complement the expensive Oriental rug covering the floor. The foyer opens out to the north, and there is a oak coat closet to the west.
 
 > n
-[ Foyer                                                Score: 68  Moves: 421 ]
+[ Foyer                                                Score: 98  Moves: 438 ]
 You have entered an extension of the foyer connecting the music room and living area, and it leads north to the bottom of a great staircase.
 
 > n
-[ Bottom of Stairs                                     Score: 68  Moves: 422 ]
+[ Bottom of Stairs                                     Score: 98  Moves: 439 ]
 You are at the bottom of a very wide and richly carpeted stairway. To the south is a large hall.
 
 > u
-[ Middle of Stairs                                     Score: 68  Moves: 423 ]
+[ Middle of Stairs                                     Score: 98  Moves: 440 ]
 You are walking on a wide staircase covered with expensive carpeting and wood paneling. Various niches house several little but very detailed statues.
 
 > u
-[ Top of Stairs                                        Score: 68  Moves: 424 ]
+[ Top of Stairs                                        Score: 98  Moves: 441 ]
 You are standing at the top of a wide staircase, covered with expensive carpeting and wood paneling. Various niches contain several small but detailed statues. To the north, the stairway breaks into a long, gray hallway.
 
 > n
-[ Hallway                                              Score: 68  Moves: 425 ]
+[ Hallway                                              Score: 98  Moves: 442 ]
 You are in a long, barren hallway painted gray that continues to the north and east. There is an open doorway to the west, and a wide, carpeted flight of stairs to the south.
 
 > e
-[ Hallway                                              Score: 68  Moves: 426 ]
+[ Hallway                                              Score: 98  Moves: 443 ]
 You are in a long, barren hallway painted gray, that continues to the east and west. There is an open doorway to the south.
 
 > e
-[ Hallway                                              Score: 68  Moves: 427 ]
+[ Hallway                                              Score: 98  Moves: 444 ]
 You are walking down a long, barren hallway painted gray, that continues to the north and west. There is an open doorway to the south.
 
 > n
-[ Hallway                                              Score: 68  Moves: 428 ]
+[ Hallway                                              Score: 98  Moves: 445 ]
 This is a long, barren hallway painted gray that continues to the north and south. An expensive-looking set of oak doors leads east, into a study, and a metal door to the west probably opens to a bedroom.
 
 > unlock door
-[ Hallway                                              Score: 68  Moves: 429 ]
+[ Hallway                                              Score: 98  Moves: 446 ]
 You have now unlocked the door.
 
 > w
-[ Black Bedroom                                        Score: 68  Moves: 430 ]
+[ Black Bedroom                                        Score: 98  Moves: 447 ]
 You are in a small bedroom, but the bed is missing. It is painted black, and
 has a black carpet. A doorway leads east.
    Professor Nightshade is here.
 
 > e
-[ Hallway                                              Score: 68  Moves: 431 ]
+[ Hallway                                              Score: 98  Moves: 448 ]
 You are in a long, barren hallway painted gray, that continues to the east and
 west. There is an open doorway to the south.
    Professor Nightshade is here.
 
 > w
-[ Hallway                                              Score: 68  Moves: 432 ]
+[ Hallway                                              Score: 98  Moves: 449 ]
 You are in a long, barren hallway painted gray that continues to the north and
 east. There is an open doorway to the west, and a wide, carpeted flight of
 stairs to the south.
    Professor Nightshade is here.
 
 > s
-[ Top of Stairs                                        Score: 68  Moves: 433 ]
+[ Top of Stairs                                        Score: 98  Moves: 450 ]
 You are standing at the top of a wide staircase, covered with expensive
 carpeting and wood paneling. Various niches contain several small but detailed
 statues. To the north, the stairway breaks into a long, gray hallway.
    Professor Nightshade is here.
 
 > d
-[ Middle of Stairs                                     Score: 68  Moves: 434 ]
+[ Middle of Stairs                                     Score: 98  Moves: 451 ]
 You are walking on a wide staircase covered with expensive carpeting and wood
 paneling. Various niches house several little but very detailed statues.
    Professor Nightshade is here.
 
 > d
-[ Bottom of Stairs                                     Score: 68  Moves: 435 ]
+[ Bottom of Stairs                                     Score: 98  Moves: 452 ]
 You are at the bottom of a very wide and richly carpeted stairway. To the
 south is a large hall.
    Professor Nightshade is here.
 
 > s
-[ Foyer                                                Score: 68  Moves: 436 ]
+[ Foyer                                                Score: 98  Moves: 453 ]
 You have entered an extension of the foyer connecting the music room and
 living area, and it leads north to the bottom of a great staircase.
    Professor Nightshade is here.
 
 > s
-[ Foyer                                                Score: 68  Moves: 437 ]
+[ Foyer                                                Score: 98  Moves: 454 ]
 You have just entered a huge, domed foyer. At the top of the dome, a Tiffany
 chandelier hangs, brightly lit. Exquisite paintings on the wall complement the
 expensive Oriental rug covering the floor. The foyer opens out to the north,
@@ -2068,7 +2169,7 @@ and there is a oak coat closet to the west.
    Professor Nightshade is here.
 
 > s
-[ Portico                                              Score: 68  Moves: 438 ]
+[ Portico                                              Score: 98  Moves: 455 ]
 Tall, white columns hold up the roof of this fabulous mansion, accenting the
 gray stone bricks that form the walls of the structure. A marble archway
 surrounds the carved double mahogany doors to the north. Across the spacious
@@ -2077,7 +2178,7 @@ lawn, you can see Creek Road.
    Professor Nightshade is here.
 
 > s
-[ Creek Road                                           Score: 68  Moves: 439 ]
+[ Creek Road                                           Score: 98  Moves: 456 ]
 You are at the beginning of Creek Road, which continues to the east. Tall
 trees line the road on either side, shading the entire area. A dominant
 mansion adds a touch of splendor to the street. The Police Station is to
@@ -2085,7 +2186,7 @@ the south.
    Professor Nightshade is here.
 
 > e
-[ Creek Road                                           Score: 68  Moves: 440 ]
+[ Creek Road                                           Score: 98  Moves: 457 ]
 This is the middle of Creek Road. Tall trees line the street on each side,
 shading the area. Far to the west you can see a large mansion. A recently-
 built flower shop to the north hawks its wares in its large show windows.
@@ -2093,7 +2194,7 @@ The Post Office is to the south.
    Professor Nightshade is here.
 
 > e
-[ Creek Road/Fleming                                   Score: 68  Moves: 441 ]
+[ Creek Road/Fleming                                   Score: 98  Moves: 458 ]
 The road turns south to an intersection here, and continues on to the west.
 A large, gabled park gate is open to the east. There is a small crowd forming
 around it. You can hear strains of off-key show themes coming from the
@@ -2101,54 +2202,54 @@ direction of the park.
    Professor Nightshade is here.
 
 > s
-[ Fleming Avenue                                       Score: 68  Moves: 442 ]
+[ Fleming Avenue                                       Score: 98  Moves: 459 ]
 You are standing on a long road stretching out of sight to the south. The
 grass growing along the edge of the road is well manicured, but the street
 still looks shabby due to old dilapidated buildings rising up around it.
    Professor Nightshade is here.
 
 > s
-[ Intersection                                         Score: 68  Moves: 443 ]
+[ Intersection                                         Score: 98  Moves: 460 ]
 You are at an intersection of four streets. Fleming Avenue to the north and
 south, Greymist Road to the west, and Hensings, east.
    Professor Nightshade is here.
 
 > s
-[ Fleming Avenue                                       Score: 68  Moves: 444 ]
+[ Fleming Avenue                                       Score: 98  Moves: 461 ]
 You are on a broad main street going straight to the north and south. A once
 brightly colored park gate, now dull and fading, allows passage into a ruined
 amusement park to the east.
    Professor Nightshade is here.
 
 > s
-[ Fleming/Pheauzalt                                    Score: 68  Moves: 445 ]
+[ Fleming/Pheauzalt                                    Score: 98  Moves: 462 ]
 You are on a broad main street, curving to the west and north. A plain,
 unadorned two story building rises to the east, nestled among many ruined
 houses.
    Professor Nightshade is here.
 
 > w
-[ Pheazault Avenue                                     Score: 68  Moves: 446 ]
+[ Pheazault Avenue                                     Score: 98  Moves: 463 ]
 This is a broad, three-lane side street which continues to the west. Gabled
 arches hold up many exquisitely carved pillars, adorning a sizable museum. The
 entrance is to the north of the street.
    Professor Nightshade is here.
 
 > w
-[ Pheazault Avenue                                     Score: 68  Moves: 447 ]
+[ Pheazault Avenue                                     Score: 98  Moves: 464 ]
 You are on a broad, three-lane side street which continues on to the west,
 over a bridge. A beautiful three story mansion with two towers expands across
 several acres on the south side of the street.
    Professor Nightshade is here.
 
 > s
-[ Front Door                                           Score: 68  Moves: 448 ]
+[ Front Door                                           Score: 98  Moves: 465 ]
 You are standing in front of a large white door. A road runs past the house to
 the south. You may enter the house to the east.
    Professor Nightshade is here.
 
 > e
-[ Entry Hall                                           Score: 68  Moves: 449 ]
+[ Entry Hall                                           Score: 98  Moves: 466 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
 an ornate little corner table with ball and claw legs in a corner. Through a
 magnificent archway to the south there is a brightly lit dining room, to the
@@ -2157,21 +2258,24 @@ leave the house to the west, through a large white door.
    Professor Nightshade is here.
 
 > e
-[ Short Hallway                                        Score: 68  Moves: 450 ]
+[ Entry Hall                                           Score: 98  Moves: 467 ]
+
+> e
+[ Short Hallway                                        Score: 98  Moves: 468 ]
 You have entered a small, octagonal hallway with several paintings on the wall.
 There is a master bedroom to the north, a parlor to the east, and another hall
 to the west.
    Professor Nightshade is here.
 
 > e
-[ Living Room                                          Score: 68  Moves: 451 ]
+[ Living Room                                          Score: 98  Moves: 469 ]
 You have entered the living room, which consists of nothing but a couch and a
 few chairs. Arched doorways open to the west and east. A pair of double doors
 opens into the study to the north.
    Professor Nightshade is here.
 
 > n
-[ Study                                                Score: 68  Moves: 452 ]
+[ Study                                                Score: 98  Moves: 470 ]
 You have entered a wood-paneled study. Leather couches and chairs decorate the
 room, along with a stone fireplace and a beautiful French rug. An oak door is
 on the north wall, and a pair of mahogany doors are on the east wall. Through
@@ -2179,11 +2283,11 @@ an arch to the south, you can see the living room.
    Professor Nightshade is here.
 
 > unlock door
-[ Study                                                Score: 68  Moves: 453 ]
+[ Study                                                Score: 98  Moves: 471 ]
 You have now unlocked the door.
 
 > e
-[ Library                                              Score: 68  Moves: 454 ]
+[ Library                                              Score: 98  Moves: 472 ]
 You are in a dusty library. Bookshelves filled with ancient-looking books line
 the four walls, almost reaching the arched ceiling. A circular-woven rug is in
 the center of the room, and on that is a carved stone statue. To the west,
@@ -2192,34 +2296,34 @@ through a pair of mahogany doors, is the study.
    Professor Nightshade is here.
 
 > complete move
-[ Library                                              Score: 58  Moves: 455 ]
+[ Library                                              Score: 88  Moves: 473 ]
 You move the queen to pawn four. There is a loud click, and a section of the wall swings open, revealing a stairway to the northeast.
 
 > ne
-[ Bottom of Stairs                                     Score: 58  Moves: 456 ]
+[ Bottom of Stairs                                     Score: 88  Moves: 474 ]
 You are in a circular room at the bottom of a winding spiral staircase. To the
 southwest the room opens into a library.
    Professor Nightshade is here.
 
 > u
-[ Middle of Stairs                                     Score: 58  Moves: 457 ]
+[ Middle of Stairs                                     Score: 88  Moves: 475 ]
 You are in the middle of a winding iron staircase. Several windows around you,
 set deep into the rock walls of the tower show an overgrown lawn with many
 weeds.
    Professor Nightshade is here.
 
 > u
-[ Top of Stairs                                        Score: 58  Moves: 458 ]
+[ Top of Stairs                                        Score: 88  Moves: 476 ]
 You are walking on an iron spiral staircase winding up through a trap door into another room.
 
    Professor Nightshade is here.
 
 > nevermore
-[ Top of Stairs                                        Score: 63  Moves: 459 ]
+[ Top of Stairs                                        Score: 93  Moves: 477 ]
 You hear a faint cry, as if from a raven. The trap door drops open with a bang.
 
 > u
-[ Cupola                                               Score: 88  Moves: 460 ]
+[ Cupola                                              Score: 118  Moves: 478 ]
 You have entered a hexagonally-shaped room. Four windows overlook the town of
 Winter Creek, and another town on the horizon to the west. Each wall is
 painted a different color, and on them hang barometers, thermometers, and
@@ -2230,32 +2334,34 @@ stone pillar on top of it. A winding staircase leads downstairs.
    Professor Nightshade is here.
 
 > push black button
-[ Cupola                                               Score: 88  Moves: 461 ]
+[ Cupola                                              Score: 118  Moves: 479 ]
 You push the black button. The machine begins to glow brightly. Loud clicking noises come from it. The button is jammed! Suddenly there is a tremendous discharge of energy. The sky outside turns black as clouds form almost immediately, covering the sun. Lightning begins flashing outside  -- it looks like the weather has gone haywire!
 
 > d
-[ Top of Stairs                                        Score: 63  Moves: 462 ]
+[ Top of Stairs                                        Score: 93  Moves: 480 ]
+A snow flurry blows up into your face, making you cough and gasp.
+
 You are walking on an iron spiral staircase winding up through a trap door into another room.
 
    Professor Nightshade is here.
 
 > d
-[ Middle of Stairs                                     Score: 63  Moves: 463 ]
-A snow flurry blows up into your face, making you cough and gasp.
-
+[ Middle of Stairs                                     Score: 93  Moves: 481 ]
 You are in the middle of a winding iron staircase. Several windows around you,
 set deep into the rock walls of the tower show an overgrown lawn with many
 weeds.
    Professor Nightshade is here.
 
 > d
-[ Bottom of Stairs                                     Score: 63  Moves: 464 ]
+[ Bottom of Stairs                                     Score: 93  Moves: 482 ]
+Lightning forks across the sky, charging the air around you.
+
 You are in a circular room at the bottom of a winding spiral staircase. To the
 southwest the room opens into a library.
    Professor Nightshade is here.
 
 > sw
-[ Library                                              Score: 63  Moves: 465 ]
+[ Library                                              Score: 93  Moves: 483 ]
 You are in a dusty library. Bookshelves filled with ancient-looking books line
 the four walls, almost reaching the arched ceiling. A circular-woven rug is in
 the center of the room, and on that is a carved stone statue. To the west,
@@ -2264,7 +2370,7 @@ through a pair of mahogany doors, is the study.
    Professor Nightshade is here.
 
 > w
-[ Study                                                Score: 63  Moves: 466 ]
+[ Study                                                Score: 93  Moves: 484 ]
 You have entered a wood-paneled study. Leather couches and chairs decorate the
 room, along with a stone fireplace and a beautiful French rug. An oak door is
 on the north wall, and a pair of mahogany doors are on the east wall. Through
@@ -2272,16 +2378,14 @@ an arch to the south, you can see the living room.
    Professor Nightshade is here.
 
 > s
-[ Living Room                                          Score: 63  Moves: 467 ]
-KABOOM!!  Thunder booms throughout the area, rattling window panes.
-
+[ Living Room                                          Score: 93  Moves: 485 ]
 You have entered the living room, which consists of nothing but a couch and a
 few chairs. Arched doorways open to the west and east. A pair of double doors
 opens into the study to the north.
    Professor Nightshade is here.
 
 > w
-[ Short Hallway                                        Score: 63  Moves: 468 ]
+[ Short Hallway                                        Score: 93  Moves: 486 ]
 Rain begins to pour from the sky, thoroughly drenching you.
 
 You have entered a small, octagonal hallway with several paintings on the wall.
@@ -2290,9 +2394,7 @@ to the west.
    Professor Nightshade is here.
 
 > w
-[ Entry Hall                                           Score: 63  Moves: 469 ]
-A snow flurry blows up into your face, making you cough and gasp.
-
+[ Entry Hall                                           Score: 93  Moves: 487 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
 an ornate little corner table with ball and claw legs in a corner. Through a
 magnificent archway to the south there is a brightly lit dining room, to the
@@ -2301,79 +2403,83 @@ leave the house to the west, through a large white door.
    Professor Nightshade is here.
 
 > w
-[ Front Door                                           Score: 63  Moves: 470 ]
-A snow flurry blows up into your face, making you cough and gasp.
-
+[ Front Door                                           Score: 93  Moves: 488 ]
 You are standing in front of a large white door. A road runs past the house to
 the south. You may enter the house to the east.
    Professor Nightshade is here.
 
 > n
-[ Pheazault Avenue                                     Score: 63  Moves: 471 ]
+[ Pheazault Avenue                                     Score: 93  Moves: 489 ]
+A snow flurry blows up into your face, making you cough and gasp.
+
 You are on a broad, three-lane side street which continues on to the west,
 over a bridge. A beautiful three story mansion with two towers expands across
 several acres on the south side of the street.
    Professor Nightshade is here.
 
 > e
-[ Pheazault Avenue                                     Score: 63  Moves: 472 ]
+[ Pheazault Avenue                                     Score: 93  Moves: 490 ]
 This is a broad, three-lane side street which continues to the west. Gabled
 arches hold up many exquisitely carved pillars, adorning a sizable museum. The
 entrance is to the north of the street.
    Professor Nightshade is here.
 
 > e
-[ Fleming/Pheauzalt                                    Score: 63  Moves: 473 ]
+[ Fleming/Pheauzalt                                    Score: 93  Moves: 491 ]
+Lightning forks across the sky, charging the air around you.
+
 You are on a broad main street, curving to the west and north. A plain,
 unadorned two story building rises to the east, nestled among many ruined
 houses.
    Professor Nightshade is here.
 
 > n
-[ Fleming Avenue                                       Score: 63  Moves: 474 ]
-KABOOM!!  Thunder booms throughout the area, rattling window panes.
-
+[ Fleming Avenue                                       Score: 93  Moves: 492 ]
 You are on a broad main street going straight to the north and south. A once
 brightly colored park gate, now dull and fading, allows passage into a ruined
 amusement park to the east.
    Professor Nightshade is here.
 
 > n
-[ Intersection                                         Score: 63  Moves: 475 ]
+[ Intersection                                         Score: 93  Moves: 493 ]
 You are at an intersection of four streets. Fleming Avenue to the north and
 south, Greymist Road to the west, and Hensings, east.
    Professor Nightshade is here.
 
 > e
-[ West Hensings                                        Score: 63  Moves: 476 ]
+[ West Hensings                                        Score: 93  Moves: 494 ]
+Lightning forks across the sky, charging the air around you.
+
 You are on Hensings, a narrow two-lane road leading to the east and west.
 Black marble rises to form the walls of Winter Creek's only bank, The Last
 National, to the north.
    Professor Nightshade is here.
 
 > e
-[ East Hensings                                        Score: 63  Moves: 477 ]
+[ East Hensings                                        Score: 93  Moves: 495 ]
+A snow flurry blows up into your face, making you cough and gasp.
+
 You are on East Hensings, a narrow two-lane road extending to the west. The
 Tower Dam rises up to the north, and a tall arched gate leads into Winter
 Cemetery to the south.
    Professor Nightshade is here.
 
 > s
-[ Cemetery                                             Score: 63  Moves: 478 ]
-Rain begins to pour from the sky, thoroughly drenching you.
+[ Cemetery                                             Score: 93  Moves: 496 ]
+A snow flurry blows up into your face, making you cough and gasp.
 
 You are in the Winter Cemetery, a dark, gloomy place with many cracked and
 faded statues and tombstones scattered about.
    Professor Nightshade is here.
 
 > s
-[ Cemetery                                             Score: 63  Moves: 479 ]
+[ Cemetery                                             Score: 93  Moves: 497 ]
 You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded statues and tombstones scattered about. A gabled, ornate mausoleum has been built here.
 
    Professor Nightshade is here.
 
 > in
-[ Mausoleum                                            Score: 68  Moves: 480 ]
+[ Mausoleum                                            Score: 98  Moves: 498 ]
 This is the Mausoleum of the Professor Nightshade. A lone, broken light bulb
 hangs above the dirty, tiled stone floor. You do a double take, and realize
 that the mausoleum is EMPTY! Professor Nightshade's body is not in here!
@@ -2383,41 +2489,41 @@ that the mausoleum is EMPTY! Professor Nightshade's body is not in here!
    Professor Nightshade is here.
 
 > open machine
-[ Mausoleum                                            Score: 68  Moves: 481 ]
-Lightning forks across the sky, charging the air around you.
+[ Mausoleum                                            Score: 98  Moves: 499 ]
+KABOOM!!  Thunder booms throughout the area, rattling window panes.
 
 You have opened the machine.
 
 > put cat in machine
-[ Mausoleum                                            Score: 68  Moves: 482 ]
+[ Mausoleum                                            Score: 98  Moves: 500 ]
 You place the cat in the machine.
 
 > pull lever
-[ Mausoleum                                            Score: 68  Moves: 483 ]
-KABOOM!!  Thunder booms throughout the area, rattling window panes.
-
+[ Mausoleum                                            Score: 98  Moves: 501 ]
 There is a brilliant purple glow from the machine. Suddenly, a bright green cat bounds out and licks you on the face, meowing happily.
 
-> out
-[ Cemetery                                             Score: 63  Moves: 484 ]
-A snow flurry blows up into your face, making you cough and gasp.
+> get silver key
+[ Mausoleum                                            Score: 98  Moves: 502 ]
+KABOOM!!  Thunder booms throughout the area, rattling window panes.
 
+You pick up the silver key.
+
+> out
+[ Cemetery                                             Score: 98  Moves: 503 ]
 You are in the Winter Cemetery, a dark, gloomy place with many cracked and faded statues and tombstones scattered about. A gabled, ornate mausoleum has been built here.
 
    Professor Nightshade is here.
    A cute green cat is here.
 
 > n
-[ Cemetery                                             Score: 63  Moves: 485 ]
+[ Cemetery                                             Score: 98  Moves: 504 ]
 You are in the Winter Cemetery, a dark, gloomy place with many cracked and
 faded statues and tombstones scattered about.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > n
-[ East Hensings                                        Score: 63  Moves: 486 ]
-Lightning forks across the sky, charging the air around you.
-
+[ East Hensings                                        Score: 98  Moves: 505 ]
 You are on East Hensings, a narrow two-lane road extending to the west. The
 Tower Dam rises up to the north, and a tall arched gate leads into Winter
 Cemetery to the south.
@@ -2425,9 +2531,7 @@ Cemetery to the south.
    A cute green cat is here.
 
 > w
-[ West Hensings                                        Score: 63  Moves: 487 ]
-KABOOM!!  Thunder booms throughout the area, rattling window panes.
-
+[ West Hensings                                        Score: 98  Moves: 506 ]
 You are on Hensings, a narrow two-lane road leading to the east and west.
 Black marble rises to form the walls of Winter Creek's only bank, The Last
 National, to the north.
@@ -2435,14 +2539,16 @@ National, to the north.
    A cute green cat is here.
 
 > w
-[ Intersection                                         Score: 63  Moves: 488 ]
+[ Intersection                                         Score: 98  Moves: 507 ]
 You are at an intersection of four streets. Fleming Avenue to the north and
 south, Greymist Road to the west, and Hensings, east.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > s
-[ Fleming Avenue                                       Score: 63  Moves: 489 ]
+[ Fleming Avenue                                       Score: 98  Moves: 508 ]
+Lightning forks across the sky, charging the air around you.
+
 You are on a broad main street going straight to the north and south. A once
 brightly colored park gate, now dull and fading, allows passage into a ruined
 amusement park to the east.
@@ -2450,7 +2556,7 @@ amusement park to the east.
    A cute green cat is here.
 
 > s
-[ Fleming/Pheauzalt                                    Score: 63  Moves: 490 ]
+[ Fleming/Pheauzalt                                    Score: 98  Moves: 509 ]
 You are on a broad main street, curving to the west and north. A plain,
 unadorned two story building rises to the east, nestled among many ruined
 houses.
@@ -2458,7 +2564,7 @@ houses.
    A cute green cat is here.
 
 > w
-[ Pheazault Avenue                                     Score: 63  Moves: 491 ]
+[ Pheazault Avenue                                     Score: 98  Moves: 510 ]
 This is a broad, three-lane side street which continues to the west. Gabled
 arches hold up many exquisitely carved pillars, adorning a sizable museum. The
 entrance is to the north of the street.
@@ -2466,7 +2572,7 @@ entrance is to the north of the street.
    A cute green cat is here.
 
 > w
-[ Pheazault Avenue                                     Score: 63  Moves: 492 ]
+[ Pheazault Avenue                                     Score: 98  Moves: 511 ]
 You are on a broad, three-lane side street which continues on to the west,
 over a bridge. A beautiful three story mansion with two towers expands across
 several acres on the south side of the street.
@@ -2474,16 +2580,14 @@ several acres on the south side of the street.
    A cute green cat is here.
 
 > s
-[ Front Door                                           Score: 63  Moves: 493 ]
-Rain begins to pour from the sky, thoroughly drenching you.
-
+[ Front Door                                           Score: 98  Moves: 512 ]
 You are standing in front of a large white door. A road runs past the house to
 the south. You may enter the house to the east.
    Professor Nightshade is here.
    A cute green cat is here.
 
 > e
-[ Entry Hall                                           Score: 63  Moves: 494 ]
+[ Entry Hall                                           Score: 98  Moves: 513 ]
 You are standing in an elegantly decorated entry hall. A Tiffany lamp rests on
 an ornate little corner table with ball and claw legs in a corner. Through a
 magnificent archway to the south there is a brightly lit dining room, to the
@@ -2493,9 +2597,7 @@ leave the house to the west, through a large white door.
    A cute green cat is here.
 
 > e
-[ Short Hallway                                        Score: 63  Moves: 495 ]
-Lightning forks across the sky, charging the air around you.
-
+[ Short Hallway                                        Score: 98  Moves: 514 ]
 You have entered a small, octagonal hallway with several paintings on the wall.
 There is a master bedroom to the north, a parlor to the east, and another hall
 to the west.
@@ -2503,7 +2605,66 @@ to the west.
    A cute green cat is here.
 
 > e
-[ Living Room                                          Score: 63  Moves: 496 ]
+[ Living Room                                          Score: 98  Moves: 515 ]
+You have entered the living room, which consists of nothing but a couch and a
+few chairs. Arched doorways open to the west and east. A pair of double doors
+opens into the study to the north.
+   Professor Nightshade is here.
+   A cute green cat is here.
+
+> e
+[ Parlor                                               Score: 98  Moves: 516 ]
+This is the parlor, an antiquely-decorated room with several spiral floor
+lamps and a small paisley couch; next to the couch is an antique King Louis
+the IV table. A stained cedar door opens onto the back porch to the east.
+   Professor Nightshade is here.
+   A cute green cat is here.
+
+> e
+[ Back Porch                                           Score: 98  Moves: 517 ]
+Lightning forks across the sky, charging the air around you.
+
+You are standing on a large cement porch in the back lawn of the mansion. You
+see green, rolling hills to the east, which look a little bit overgrown. An
+enormous woodpile to the south has enough firewood to last three winters.
+   Professor Nightshade is here.
+   A cute green cat is here.
+
+> s
+[ Woodpile                                             Score: 98  Moves: 518 ]
+You are standing beneath a huge stack of wood, almost entirely obscuring the back porch to the north. A shed stands here, probably once used for storing lawn tools.
+
+   Professor Nightshade is here.
+   A cute green cat is here.
+
+> wave wand at wood
+[ Woodpile                                            Score: 108  Moves: 519 ]
+You wave the wand at the woodpile. At first, nothing happens, but then a soft silver light begins to glow from the wand, enveloping the woodpile. There is a tense moment as you suspect the wand is untangling forces tightly knotted together -- then suddenly the light vanishes and a loud * THUNK * is heard.
+
+> get device
+[ Woodpile                                            Score: 108  Moves: 520 ]
+You pick up the moebius device.
+
+> n
+[ Back Porch                                          Score: 108  Moves: 521 ]
+You are standing on a large cement porch in the back lawn of the mansion. You
+see green, rolling hills to the east, which look a little bit overgrown. An
+enormous woodpile to the south has enough firewood to last three winters.
+   Professor Nightshade is here.
+   A cute green cat is here.
+
+> w
+[ Parlor                                              Score: 108  Moves: 522 ]
+Rain begins to pour from the sky, thoroughly drenching you.
+
+This is the parlor, an antiquely-decorated room with several spiral floor
+lamps and a small paisley couch; next to the couch is an antique King Louis
+the IV table. A stained cedar door opens onto the back porch to the east.
+   Professor Nightshade is here.
+   A cute green cat is here.
+
+> w
+[ Living Room                                         Score: 108  Moves: 523 ]
 You have entered the living room, which consists of nothing but a couch and a
 few chairs. Arched doorways open to the west and east. A pair of double doors
 opens into the study to the north.
@@ -2511,7 +2672,7 @@ opens into the study to the north.
    A cute green cat is here.
 
 > n
-[ Study                                                Score: 63  Moves: 497 ]
+[ Study                                               Score: 108  Moves: 524 ]
 You have entered a wood-paneled study. Leather couches and chairs decorate the
 room, along with a stone fireplace and a beautiful French rug. An oak door is
 on the north wall, and a pair of mahogany doors are on the east wall. Through
@@ -2520,8 +2681,8 @@ an arch to the south, you can see the living room.
    A cute green cat is here.
 
 > e
-[ Library                                              Score: 63  Moves: 498 ]
-Rain begins to pour from the sky, thoroughly drenching you.
+[ Library                                             Score: 108  Moves: 525 ]
+Lightning forks across the sky, charging the air around you.
 
 You are in a dusty library. Bookshelves filled with ancient-looking books line
 the four walls, almost reaching the arched ceiling. A circular-woven rug is in
@@ -2532,8 +2693,8 @@ through a pair of mahogany doors, is the study.
    A cute green cat is here.
 
 > ne
-[ Bottom of Stairs                                     Score: 63  Moves: 499 ]
-KABOOM!!  Thunder booms throughout the area, rattling window panes.
+[ Bottom of Stairs                                    Score: 108  Moves: 526 ]
+A snow flurry blows up into your face, making you cough and gasp.
 
 You are in a circular room at the bottom of a winding spiral staircase. To the
 southwest the room opens into a library.
@@ -2541,9 +2702,7 @@ southwest the room opens into a library.
    A cute green cat is here.
 
 > u
-[ Middle of Stairs                                     Score: 63  Moves: 500 ]
-Rain begins to pour from the sky, thoroughly drenching you.
-
+[ Middle of Stairs                                    Score: 108  Moves: 527 ]
 You are in the middle of a winding iron staircase. Several windows around you,
 set deep into the rock walls of the tower show an overgrown lawn with many
 weeds.
@@ -2551,7 +2710,7 @@ weeds.
    A cute green cat is here.
 
 > u
-[ Top of Stairs                                        Score: 63  Moves: 501 ]
+[ Top of Stairs                                       Score: 108  Moves: 528 ]
 Lightning forks across the sky, charging the air around you.
 
 You are walking on an iron spiral staircase winding up through a trap door into another room.
@@ -2560,9 +2719,7 @@ You are walking on an iron spiral staircase winding up through a trap door into 
    A cute green cat is here.
 
 > u
-[ Cupola                                               Score: 88  Moves: 502 ]
-A snow flurry blows up into your face, making you cough and gasp.
-
+[ Cupola                                              Score: 133  Moves: 529 ]
 You have entered a hexagonally-shaped room. Four windows overlook the town of
 Winter Creek, and another town on the horizon to the west. Each wall is
 painted a different color, and on them hang barometers, thermometers, and
@@ -2602,8 +2759,7 @@ stone pillar on top of it. A winding staircase leads downstairs.
    Professor Nightshade is here.
    A cute green cat is here.
 
-Your score is 88 (out of 120 possible).
-You have visited 101 locations (out of 145 in the game)
+Your score is 133 (out of 120 possible). You have visited 102 locations (out of 145 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

@@ -149,7 +149,10 @@ help person
 help person
 help person
 help person
-get all
+# take only the point nouns out of the boat ("get all" picks up the whole rowboat, leaving no room for the mirror)
+get bread
+get lantern
+get key
 exit boat
 w
 w
@@ -161,4 +164,6 @@ climb mountain
 climb mountain
 climb mountain
 w
+# the golden mirror (120 points) only counts if it comes along to the Road
+get mirror
 w

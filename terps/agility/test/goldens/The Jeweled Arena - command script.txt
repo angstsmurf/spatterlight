@@ -1,11 +1,16 @@
-# Won 240/300. Chapter 1 (Gwenden): bus to Kumer and Stone, chase, bakery,
-# fine; dry off and sleep. Chapter 2 (Leron): grasshopper, oatmeal, records,
-# sketch, Filipe, Peri, muffin, Tira; warrant from Lida, Miranda joins, 212
+# Won 300/300. Chapter 1 (Gwenden): slippers into the backpack and the old
+# sandals from the attic (the rain ruins slippers; bare feet are fatal), boots,
+# stones game with the boy on the southbound bus (puzzle as pledge), chase,
+# bakery, fine; dry off and sleep. Chapter 2 (Leron): grasshopper, oatmeal,
+# records, sketch (the artist's house number is random: read it off the
+# newspaper), Filipe, Peri, muffin, Tira; warrant from Lida, Miranda joins, 212
 # (pen in hole), Arena's drawing via butler, skunk nest pin, jewelry to Thered.
 # Chapter 3 (Gwenden): hearing, guard and Kera, earring under the anvil,
 # Gelfri reads the bracelet, read healer, Roberto's warrant, whistle at 173,
-# Amanda to Clara, read Edgardo. Chapter 4 (Clara): sign papers, butler,
-# Leron, codicil, accuse Hudan, read Hudan, free Gwenden, Amanda to the clinic.
+# Amanda to Clara, read Edgardo, propose, clean slippers on in the Capitol
+# Foyer, read the Star of Talen. Chapter 4 (Clara): pay the boy, sign papers,
+# butler, Leron finds the codicil, green diary, secret door, green key, box on
+# the roof, accuse Hudan, read Hudan, free Gwenden, Amanda to the clinic.
 x
 
 wear backpack
@@ -16,15 +21,53 @@ look in bench
 get nightstick
 put nightstick in backpack
 s
+s
+look up
+push table under door
+remove slippers
+get slippers
+put slippers in backpack
+remove backpack
+drop all
+enter door
+get sandals
+wear sandals
+d
+get backpack
+wear backpack
+get umbrella
+n
 e
 open umbrella
 s
 se
 buy boots
-remove slippers
+remove sandals
 wear boots
 nw
 open umbrella
+z
+z
+z
+get puzzle
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
 z
 z
 z
@@ -32,17 +75,10 @@ z
 enter bus
 buy fare
 s
-z
-z
-z
-z
-z
-z
-z
-z
+play game
+give puzzle to boy
 exit
 open umbrella
-s
 sw
 s
 close umbrella
@@ -113,7 +149,7 @@ w
 w
 n
 put diary in backpack
-enter 134
+enter 74
 tell artist about thief
 out
 s
@@ -314,7 +350,20 @@ e
 e
 w
 w
+drop umbrella
+drop boots
+get slippers
 read edgardo
+marry edgardo
+y
+n
+wear slippers
+n
+n
+read star
+s
+s
+s
 enter carriage
 s
 s
@@ -332,6 +381,7 @@ s
 s
 s
 w
+buy boy
 w
 n
 read papers
@@ -364,7 +414,27 @@ wait
 wait
 wait
 wait
+wait
+read codicil
+find key
+unlock chest with key
+open chest
+drop chest key
+read green diary
 n
+find key
+drop codicil
+get chain
+find door
+ne
+read green key
+u
+connect chain to box
+pull box
+unlock box with green key
+open box
+d
+w
 n
 n
 ne

@@ -61,65 +61,288 @@ a single window.
 
   Illustrations:   scene  door-mounted mirror  closed window
 
+> open locker
+[ Suzuko's room                                          Score: 4    2:34 pm ]
+The storage locker is now open.
+Inside, you see the following:
+   A holiday snapshot. ( in the locker. )
+A set of uniform clothing is freshly folded.
+Examining the uniform, you notice it does have some small pockets.
+  A small case was carefully hidden under Suzuko's personal clothing.
+   A standard electronic databook. ( in the locker. )
+  Rummaging in the clothing, you find a small square of plastic, covered
+  in hologram logos. It is a credit card of standard design.
+
+> get uniform
+[ Suzuko's room                                          Score: 4    2:36 pm ]
+You are now carrying the uniform clothing.
+
+> get databook
+[ Suzuko's room                                          Score: 4    2:38 pm ]
+You are now carrying the inactive databook.
+
+> open databook
+The inactive databook is now open.
+Inside, you see the following:
+   Old batteries ( in the databook. )
+
+> get old batteries
+You are now carrying the old batteries.
+
+> drop old batteries
+You drop the old batteries.
+
 > e
-[ South end of corridor                                  Score: 0    2:34 pm ]
+[ South end of corridor                                  Score: 4    2:39 pm ]
 
 South end of corridor
 This is the outer end of the corridor. South are a pair of glass doors leading onto a porch outside. North, the corridor passes more doors before ending at a flight of stairs. East is a blank door; West is a door with "S.Hoki" on the nameplate.
 
+  Illustrations:   inactive databook
+
 > n
-[ Middle of corridor                                     Score: 0    2:36 pm ]
+[ Middle of corridor                                     Score: 4    2:39 pm ]
 
 Middle of corridor
 You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
 
+  Illustrations:   inactive databook
+
+> e
+[ The ground-floor kitchen.                              Score: 4    2:40 pm ]
+
+The ground-floor kitchen.
+As you enter, there is a quiet bubbling from a large urn.
+Perhaps some of that hot tea might do you some good. If only
+you'd had a pint of it rather than the last bottle of Saki last
+night...."
+   A small white refrigerator.
+
+  Illustrations:   inactive databook
+
+> open fridge
+The resident's fridge is now open.
+Inside, you see the following:
+   A covered dish of last nights curry.
+   In a hermetically sealed bag, is a fruit about the size of a small
+   melon, but studded with blunt spikes like a mace-head. You wonder
+   why it's sealed in like that....
+
+> eat curry
+[ The ground-floor kitchen.                              Score: 4    2:41 pm ]
+Yow ! The curry is red-hot ! Suddenly you get the impression that K.Leclerc must be one of the human Manga subspecies without noses. But after awhile, you feel stronger for it.
+
+> get durian
+[ The ground-floor kitchen.                              Score: 4    2:42 pm ]
+You are now carrying the ripe durian.
+
+> w
+[ Middle of corridor                                     Score: 4    2:44 pm ]
+
+Middle of corridor
+You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
+
+  Illustrations:   inactive databook
+
 > n
-[ North Corridor                                         Score: 0    2:36 pm ]
+[ North Corridor                                         Score: 4    2:44 pm ]
 
 North Corridor
 You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
 
+  Illustrations:   inactive databook
+
+> e
+[ The ground-floor Bathroom.                             Score: 9    2:44 pm ]
+
+The ground-floor Bathroom.
+A room which shows more evidence of hard use than hard cleaning.
+There is water on the floor, and the sinks and showers look as if
+they were used and left in a hurry. A medicine cabinet is on the
+wall, and some shower cubicles are behind you.
+   A mirror-fronted cabinet is in front of you.
+  A towel is draped over the radiator here. It looks fairly
+  ordinary, apart from heavily reinforced seams - and one corner that
+  seems to have been dipped in some sort of nourishing soup.
+
+  Illustrations:   inactive databook  medicine cabinet
+
+> get towel
+[ The ground-floor Bathroom.                             Score: 9    2:45 pm ]
+You are now carrying the dry towel.
+
+> w
+[ North Corridor                                         Score: 9    2:45 pm ]
+
+North Corridor
+You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
+
+  Illustrations:   inactive databook
+
 > u
-[ Upper corridor                                         Score: 0    2:38 pm ]
+[ Upper corridor                                         Score: 9    2:47 pm ]
 
 Upper corridor
 You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
 
+  Illustrations:   inactive databook
+
+> w
+[ Horst & Mangana's room.                               Score: 14    2:49 pm ]
+
+Horst & Mangana's room.
+This is a neatly kept room with a double-sized mattress rolled up
+against one wall. The windows are shuttered.
+  A large green military-style rucksack is hanging from a hook.
+   A small portable radio
+   A trendy "programmable" shirt ( behind the door )
+
+  Illustrations:   inactive databook
+
+> get rucksack
+[ Horst & Mangana's room.                               Score: 14    2:50 pm ]
+You are now carrying the large rucksack.
+
+> wear rucksack
+[ Horst & Mangana's room.                               Score: 14    2:51 pm ]
+You are now wearing the large rucksack.
+
+> get shirt
+[ Horst & Mangana's room.                               Score: 14    2:53 pm ]
+You are now carrying the programmable shirt.
+
+> open radio
+[ Horst & Mangana's room.                               Score: 19    2:53 pm ]
+The shirt suddenly changes colour. Now it says: ''BAVARIAN ILLUMINATI, 250th ANNIVERSARY. (But don't tell anyone....)''
+
+The small radio is now open.
+Inside, you see the following:
+   A set of shiny new batteries ( inside the clock. )
+
+> get new batteries
+[ Horst & Mangana's room.                               Score: 19    2:54 pm ]
+The shirt suddenly changes colour. Now it says: ''Mercenaries Never Die - they just go to Hell and Regroup !''
+
+You are now carrying the new batteries.
+
+> put new batteries in databook
+[ Horst & Mangana's room.                               Score: 57    2:55 pm ]
+The screen of the databook comes to life !
+               You see an index displayed.
+
+> e
+[ Upper corridor                                        Score: 57    2:56 pm ]
+
+Upper corridor
+You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
+
+  Illustrations:   working databook
+
+> e
+[ Upstairs bathroom                                     Score: 62    2:57 pm ]
+
+Upstairs bathroom
+You enter another bathroom. Testing the taps, you discover there is
+running water still.
+   A first-aid kit ( on the wall. )
+   A standard pan-species "loo".
+
+  Illustrations:   working databook  first-aid kit
+
+> get kit
+You are now carrying the first-aid kit.
+
+> w
+[ Upper corridor                                        Score: 62    2:57 pm ]
+
+Upper corridor
+You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
+
+  Illustrations:   first-aid kit  working databook
+
 > s
-[ Middle upper corridor                                 Score: 10    2:39 pm ]
+[ Middle upper corridor                                 Score: 72    2:58 pm ]
 
 Middle upper corridor
 You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!" A red fire Extinguisher is on a hook by Kazuko's doorway.
 
+  Illustrations:   first-aid kit  working databook
+
 > get extinguisher
+[ Middle upper corridor                                 Score: 72    3:00 pm ]
+The shirt suddenly changes colour. Now it says: ''Be Alert, JAPAN ! (Japan needs more lerts.)''
+
 You are now carrying the red extinguisher.
 
+> w
+[ Kazuko's room                                         Score: 72    3:02 pm ]
+
+Kazuko's room
+This room has been "Modified" a bit ! The floor is covered in some
+slippery black plastic that gives under your paws like a water-bed, while
+above you the ceiling is lined with mirror tiles. Here too are signs of a
+hasty departure; books and clothing are scattered on the floor, and a
+secure-looking wardrobe is left unlocked. There is a pleasant scent
+in the air.
+   A tall wardrobe, not standard equipment.
+It looks as if the early alarm this morning disturbed something; not ALL
+of the clothing on the floor is built to fit females......
+
+  Illustrations:   first-aid kit  working databook
+
+> open wardrobe
+[ Kazuko's room                                         Score: 87    3:02 pm ]
+The full-sized wardrobe is now open.
+Inside, you see the following:
+   A red security pass ( in the wardrobe. )
+   A classic military issue respirator ( in the wardrobe )
+
+> get pass
+[ Kazuko's room                                         Score: 87    3:04 pm ]
+You are now carrying the security pass.
+
+> e
+[ Middle upper corridor                                 Score: 87    3:06 pm ]
+
+Middle upper corridor
+You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!"
+
+  Illustrations:   first-aid kit  working databook
+
 > n
-[ Upper corridor                                        Score: 10    2:39 pm ]
+[ Upper corridor                                        Score: 87    3:08 pm ]
 
 Upper corridor
 You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
 
+  Illustrations:   first-aid kit  working databook
+
 > d
-[ North Corridor                                        Score: 10    2:41 pm ]
+[ North Corridor                                        Score: 87    3:09 pm ]
 
 North Corridor
 You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
 
+  Illustrations:   first-aid kit  working databook
+
 > s
-[ Middle of corridor                                    Score: 10    2:41 pm ]
+[ Middle of corridor                                    Score: 87    3:10 pm ]
 
 Middle of corridor
 You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
 
+  Illustrations:   first-aid kit  working databook
+
 > s
-[ South end of corridor                                 Score: 10    2:41 pm ]
+[ South end of corridor                                 Score: 87    3:10 pm ]
 
 South end of corridor
 This is the outer end of the corridor. South are a pair of glass doors leading onto a porch outside. North, the corridor passes more doors before ending at a flight of stairs. East is a blank door; West is a door with "S.Hoki" on the nameplate.
 
+  Illustrations:   first-aid kit  working databook
+
 > s
-[ Porch                                                 Score: 10    2:41 pm ]
+[ Porch                                                 Score: 87    3:12 pm ]
 
 Porch
 You are standing in a porch outside the dormitory . To the North you
@@ -128,38 +351,153 @@ path leads towards a wide road leading through the main Academy
 complex. Southwards the road winds out of sight along the beach.
    A bulletin board with several notices ( in a plexiglass case )
 
+  Illustrations:   first-aid kit  working databook
+
 > nw
-[ Road between dorm and Academy                         Score: 10    2:41 pm ]
+[ Road between dorm and Academy                         Score: 87    3:12 pm ]
 
 Road between dorm and Academy
 The road bends due North to the Academy buildings, and Southeast to a two-storey building with glass-fronted doors.
 
+  Illustrations:   first-aid kit  working databook
+
 > n
-[ Toho-San Street S                                     Score: 10    2:45 pm ]
+[ Toho-San Street S                                     Score: 87    3:14 pm ]
 
 Toho-San Street S
 The sturdy buildings of the Academy surround you, scarred with generations of assaults (by things with huge claws, by the signs). To your East you see a white building with steel shutters pulled tight over the windows, and to the NW there is a featureless grey concrete pyramid.
 
+  Illustrations:   first-aid kit  working databook
+
 > n
-[ Toho-San Street C                                     Score: 10    2:48 pm ]
+[ Toho-San Street C                                     Score: 87    3:17 pm ]
 
 Toho-San Street C
 The buildings open out with large gaps where weathered ruins tell of earlier structures that something "happened to". Fine coral sand blows in the wind from the lagoon. To the East is a battered wooden building. You can barely make out "In...ive Hi..ry De...ent" over the door.
 
+  Illustrations:   first-aid kit  working databook
+
 > n
-[ Toho-San Street N                                     Score: 10    2:48 pm ]
+[ Toho-San Street N                                     Score: 87    3:17 pm ]
 
 Toho-San Street N
 As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
 
-> n
-[ Remains of bridge                                     Score: 10    2:50 pm ]
-
-Remains of bridge
-From the distance you couldn't see that the central span of the bridge ends in a ragged hole ! All around is the remains of a hard-fought battle; ammunition cases and scorch marks show where this crossing was held for awhile. Across the gap you can see the main Academy buildings, while by the ravine is a hastily sandbagged bunker.
+  Illustrations:   first-aid kit  working databook
 
 > e
-[ Abandoned bunker                                      Score: 15    2:53 pm ]
+[ Experimental Mathematics Dept.                        Score: 97    3:20 pm ]
+
+Experimental Mathematics Dept.
+The Experimental Mathematics Department is a large building with
+displays of strange symbols on the walls, and exciting sights such as
+live Dragon Curves and delicious Mandelbrotchen cakes. Sample cases hold
+sparkling clouds of Kantor Dusts and wooden sculptures of square roots
+carved from Fegenbaum Trees.
+   To the East is a door with the following written in several languages:
+
+           << " WARNING ! WARNING ! WARNING ! WARNING !      >>
+           <<        DANGER AHEAD - UNEXPLODED THEORY        >>
+           <<   Penrose Faculty of Advanced Studies          >>
+           <<   Persons passing beyond this point may find   >>
+           <<   themselves exposed to theories beyond their  >>
+           <<   abilities to cope. Your life insurance does  >>
+           <<   NOT cover this. SO BE WARNED "               >>
+
+   A pair of three-D glasses ( on the moebius shelving )
+
+  Illustrations:   first-aid kit  working databook
+
+> get glasses
+[ Experimental Mathematics Dept.                        Score: 97    3:21 pm ]
+You are now carrying the three-d glasses.
+
+> w
+[ Toho-San Street N                                     Score: 97    3:21 pm ]
+
+Toho-San Street N
+As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
+
+  Illustrations:   first-aid kit  working databook
+
+> w
+[ Hospital Reception                                    Score: 98    3:23 pm ]
+
+Hospital Reception
+This is a waiting room. At one end is a medical computer, quietly
+beeping away as it runs its own system diagnostics to pass the time.
+From the amount of activity, you suspect it's running an Artificial
+Hypochondria program....
+   A benchtop Cray 50-50 Computer ( on the wall )
+   A free advice pamphlet ( on the desk. )
+
+  Illustrations:   first-aid kit  working databook
+
+> get pamphlet
+[ Hospital Reception                                   Score: 118    3:24 pm ]
+A friendly figure approaches. She appears to be one of the muchdespised Genemeld hybrids, but wears an Academy uniform. '   'Oh, my'... she says 'you got cut off too ? When they arrived this morning, we were meant to get to the airfield.. but then the bridge broke down. Can I come with you ? I can't fight, but I can heal you. You look like you need it.'' You are now carrying the medical pamphlet.
+
+> give durian to broohilda
+[ Hospital Reception                                   Score: 128    3:26 pm ]
+The shirt suddenly changes colour. Now it says: ''How do you tell a male from a female ermine ? Make a guess - and if your head's still on 2 seconds later - you were right.''
+
+''Thank you !' Broohilda gratefully accepts the Durian, and hungrily eats it. You can see she looks much better for that.'
+
+> e
+[ Toho-San Street N                                    Score: 128    3:26 pm ]
+
+Toho-San Street N
+As you stand here, you can see that the Academy is divided by a deep
+ravine that comes out of the central hills to the East. To the North
+is a bridge; to the North-East is a low concrete structure with a
+heavy metal door. To the West is a plain building with a red cross
+over the door, and East is a glass cube labelled "Mathematics Dept."
+   Broohilda Marn
+
+  Illustrations:   first-aid kit  working databook  sweet broohilda
+
+> ne
+[ The security office.                                 Score: 133    3:31 pm ]
+
+The security office.
+This is the office temporarily used by the security guards.
+   A full-length riot shield ( behind the door )
+   Broohilda Marn
+
+  Illustrations:   first-aid kit  working databook  sweet broohilda
+
+> get shield
+[ The security office.                                 Score: 133    3:33 pm ]
+You are now carrying the riot shield.
+
+> sw
+[ Toho-San Street N                                    Score: 133    3:34 pm ]
+
+Toho-San Street N
+As you stand here, you can see that the Academy is divided by a deep
+ravine that comes out of the central hills to the East. To the North
+is a bridge; to the North-East is a low concrete structure with a
+heavy metal door. To the West is a plain building with a red cross
+over the door, and East is a glass cube labelled "Mathematics Dept."
+   Broohilda Marn
+
+  Illustrations:   first-aid kit  working databook  sweet broohilda
+
+> n
+[ Remains of bridge                                    Score: 133    3:38 pm ]
+
+Remains of bridge
+From the distance you couldn't see that the central span of the bridge
+ends in a ragged hole ! All around is the remains of a hard-fought
+battle; ammunition cases and scorch marks show where this crossing was
+held for awhile. Across the gap you can see the main Academy
+buildings, while by the ravine is a hastily sandbagged bunker.
+   Broohilda Marn
+
+  Illustrations:   first-aid kit  working databook  sweet broohilda
+
+> e
+[ Abandoned bunker                                     Score: 138    3:42 pm ]
 
 Abandoned bunker
 This is a concrete pit looking out over the bridge and the swirling
@@ -167,10 +505,14 @@ waters of the ravine. The upper works are temporary sandbags - as if
 the place needs constant (occasional) use over the years.
    A roughly finished wooden crate ( in the corner. )
    A kevlar armoured jacket ( on a hook. )
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   first-aid kit  working databook  armoured jacket  sweet broohilda
 
 > open crate
+[ Abandoned bunker                                     Score: 138    3:44 pm ]
+The shirt suddenly changes colour. Now it says: ''BAVARIAN ILLUMINATI, 250th ANNIVERSARY. (But don't tell anyone....)''
+
 The wooden crate is now open.
 Inside, you see the following:
    An antique Panzerfaust ( in the crate )
@@ -179,49 +521,97 @@ Inside, you see the following:
 You are now carrying the replica panzerfaust.
 
 > get jacket
-[ Abandoned bunker                                      Score: 15    2:55 pm ]
-You try to pick up the Jacket, but your paws are already too full ! You are now carrying the armoured jacket.
+[ Abandoned bunker                                     Score: 138    3:45 pm ]
+You are now carrying the armoured jacket.
 
 > wear jacket
-[ Abandoned bunker                                      Score: 15    2:57 pm ]
+[ Abandoned bunker                                     Score: 138    3:47 pm ]
 You are now wearing the armoured jacket.
 
 > w
-[ Remains of bridge                                     Score: 15    2:58 pm ]
+[ Remains of bridge                                    Score: 138    3:48 pm ]
 
 Remains of bridge
-From the distance you couldn't see that the central span of the bridge ends in a ragged hole ! All around is the remains of a hard-fought battle; ammunition cases and scorch marks show where this crossing was held for awhile. Across the gap you can see the main Academy buildings, while by the ravine is a hastily sandbagged bunker.
+From the distance you couldn't see that the central span of the bridge
+ends in a ragged hole ! All around is the remains of a hard-fought
+battle; ammunition cases and scorch marks show where this crossing was
+held for awhile. Across the gap you can see the main Academy
+buildings, while by the ravine is a hastily sandbagged bunker.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   first-aid kit  replica panzerfaust  working databook armoured jacket  sweet broohilda
 
 > d
-[ The river !                                           Score: 15    2:59 pm ]
+[ The river !                                          Score: 138    3:51 pm ]
 
 The river !
-As you try and get down from the bridge, you slip and go tumbling into the ravine ! The swift current sweeps you away downstream several hundred metres, until the ravine opens out by the beach.
+As you try and get down from the bridge, you slip and go tumbling
+into the ravine ! The swift current sweeps you away downstream
+several hundred metres, until the ravine opens out by the beach.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   first-aid kit  replica panzerfaust  working databook armoured jacket  sweet broohilda
 
 > w
-[ River bank                                            Score: 15    3:01 pm ]
+[ River bank                                           Score: 120    3:51 pm ]
 As you are hurled down the ravine by the force of water, you are swept against rocks and tree roots. It Hurts....
 
-River bank
-There is a low bank of shingle cast up where the river comes out of a sharply cut ravine inland. West is a beach where the river spills out into the Lagoon.
+As the water reaches the databook, you hear an alarming hiss and
+fizzing noise......
+OWWWWWW ! That Hurt........
 
-  Illustrations:   replica panzerfaust  armoured jacket
+River bank
+There is a low bank of shingle cast up where the river comes
+out of a sharply cut ravine inland. West is a beach where the
+river spills out into the Lagoon.
+   Broohilda Marn
+
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
+
+> drink water
+[ River bank                                           Score: 120    3:55 pm ]
+The water is cold but refreshing.
+
+> drink water
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 120    3:56 pm ]
+The water is cold but refreshing.
+
+> drink water
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 120    3:57 pm ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 120    3:59 pm ]
+The water is cold but refreshing.
+
+> drink water
+[ River bank                                           Score: 120    4:03 pm ]
+The water is cold but refreshing.
+
+> dry self with towel
+[ River bank                                           Score: 120    4:07 pm ]
+Your fur eventually is dry. Ahhhh - that feels better.
 
 > w
-[ Beach North of river                                  Score: 15    3:01 pm ]
-Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
+[ Beach North of river                                 Score: 120    4:07 pm ]
 
 Beach North of river
-You stand on the bank of a rushing torrent to the South. It doesn't look very inviting - and neither does the churned waters to the West ! Northwards the beach continues, trapped by unbroken backs of tall buildings. Eastwards is a shingle bank on the river itself.
+You stand on the bank of a rushing torrent to the South. It doesn't
+look very inviting - and neither does the churned waters to the West !
+Northwards the beach continues, trapped by unbroken backs of tall
+buildings. Eastwards is a shingle bank on the river itself.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
 
 > n
-[ Beach behind Academy                                  Score: 15    3:01 pm ]
+[ Beach behind Academy                                 Score: 120    4:07 pm ]
 
 Beach behind Academy
 You stand on a narrow sand beach North of a river mouth. To the West
@@ -229,215 +619,356 @@ are the waters of the lagoon, while to the East is a blank wall of one
 of the Academy buildings. To the North you see the sand spit continue
 into the distance, after passing a break in the buildings.
    A pretty sea shell ( in the sand )
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
 
 > n
-[ Beach behind Academy N                                Score: 15    3:03 pm ]
-You are soaking wet .... as you move, your fur drips a trail of
-water on the ground behind you.
-As you look up, you see a huge explosion blossom where an aircraft
-has opened up on one of the flying monsters. Unfortunately, red-
-hot shrapnel now rains down on you !
-OWWWWWW ! That Hurt........
+[ Beach behind Academy N                               Score: 120    4:10 pm ]
+'I've heard there's a Teleport working in one of the Academy buildings,' Broohilda mentions 'though I think they had some trouble with it.'
+
+As you look up, you see a huge explosion blossom where an aircraft has opened up on one of the flying monsters. Unfortunately, redhot shrapnel now rains down on you !
 
 Beach behind Academy N
-The beach to the North is separated from the Academy by an arm of the lagoon, turning it into a long sand spit. You can see some sort of movement at the far end. There is a break in the buildings here, and you see a flight of steps leading up through an archway.
+The beach to the North is separated from the Academy by an arm of the
+lagoon, turning it into a long sand spit. You can see some sort of
+movement at the far end. There is a break in the buildings here, and
+you see a flight of steps leading up through an archway.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  sweet broohilda
 
 > u
-[ Stairs to main Academy                                Score: 20    3:07 pm ]
+[ Stairs to main Academy                               Score: 125    4:13 pm ]
 
 Stairs to main Academy
 The stairs lead from the beach towards the main Northern block of
 the Academy buildings.
    A large and heavy sledgehammer ( next to the boar )
+   Broohilda Marn
    A grey boar in field mecha
 
-Illustrations:   replica panzerfaust  armoured jacket  huge sledgehammer  grey boar
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust armoured jacket  huge sledgehammer  sweet broohilda  grey boar
+
+> get sledgehammer
+[ Stairs to main Academy                               Score: 125    4:15 pm ]
+''Hello there !' The boar seems surprised to see you. 'Afraid it's not as much fun round here as last night.' (Your ears flush as you remember him from last night's party...). 'In fact, we've got a major vermin problem in there. You might need this.' He hands you the sledgehammer.' You are now carrying the huge sledgehammer.
 
 > u
-[ Crossroads                                            Score: 15    3:10 pm ]
-''Hello there !' The boar seems surprised to see you. 'Afraid it's not as much fun round here as last night.' (Your ears flush as you remember him from last night's party...). 'In fact, we've got a major vermin problem in there. You might need this.' He hands you the sledgehammer.'
+[ Crossroads                                           Score: 125    4:19 pm ]
 
 Crossroads
-A major crossroad is here, with the main N-S street cut by a smaller one. Off to the North, what looks like a living ball of flame touches down as you watch. A battered road sign creaks in the wind.
+A major crossroad is here, with the main N-S street cut by a smaller
+one. Off to the North, what looks like a living ball of flame touches
+down as you watch.
+A battered road sign creaks in the wind.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Zero-san Street s.                                    Score: 15    3:10 pm ]
+[ Zero-san Street s.                                   Score: 125    4:23 pm ]
 
 Zero-san Street s.
 The street runs Northwards. To the East, there are shuttered shops,
 while to the West is one of the academy buildings ... it looks like
 somebody had a desperate attempt to spell "Archaelogy".
+   Broohilda Marn
    A flaming alien space monster
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > attack monster with extinguisher
+[ Zero-san Street s.                                   Score: 125    4:28 pm ]
 The extinguisher soars through the air toward the monster.  It's a direct hit! The monster screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
 
+> get red extinguisher
+[ Zero-san Street s.                                   Score: 125    4:29 pm ]
+You are now carrying the red extinguisher.
+
 > n
-[ Zero-San Street C.                                     Score: 5    3:13 pm ]
-OWWWWWW ! That Hurt........
+[ Zero-San Street C.                                   Score: 125    4:31 pm ]
 
 Zero-San Street C.
-You can see the Northern end of the Academy from here. To the East are more shops, while to the West is a commercial building labelled "PacZone Travel Centre."
+You can see the Northern end of the Academy from here. To the East
+are more shops, while to the West is a commercial building labelled
+"PacZone Travel Centre."
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Zero-San Street N.                                     Score: 5    3:17 pm ]
+[ Zero-San Street N.                                   Score: 125    4:33 pm ]
 
 Zero-San Street N.
-The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys. To the North, the buildings open out to a wide open area.
+The street stretches North to South. To the West is a building
+looking vaguely like a temple, and to the East a large industrial
+complex sprawls, with old-fashioned cranes and chimneys.
+To the North, the buildings open out to a wide open area.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+
+> e
+[ Historical Engineering                               Score: 125    4:37 pm ]
+
+Historical Engineering
+This is a huge lattice-roofed building, crowded with old-fashioned
+assembly jigs. You can't see a robot in the whole place ! Various
+vehicles are being assembled here. There is a small door to the East.
+   A half-finished classic tank ( on assembly jigs )
+   Broohilda Marn
+
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+
+> e
+[ Contemporary repair shop                             Score: 130    4:39 pm ]
+
+Contemporary repair shop
+This is more like it ! You realise this must be where the aircraft
+you have seen overhead get repaired and rebuilt. There are some
+decent modern pieces of kit here.
+   A black fire extinguisher ( on the floor. )
+   Broohilda Marn
+
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+
+> get black extinguisher
+[ Contemporary repair shop                             Score: 130    4:40 pm ]
+You are now carrying the black extinguisher.
+
+> w
+[ Historical Engineering                               Score: 130    4:41 pm ]
+
+Historical Engineering
+This is a huge lattice-roofed building, crowded with old-fashioned
+assembly jigs. You can't see a robot in the whole place ! Various
+vehicles are being assembled here. There is a small door to the East.
+   A half-finished classic tank ( on assembly jigs )
+   Broohilda Marn
+
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+
+> w
+[ Zero-San Street N.                                   Score: 130    4:43 pm ]
+
+Zero-San Street N.
+The street stretches North to South. To the West is a building
+looking vaguely like a temple, and to the East a large industrial
+complex sprawls, with old-fashioned cranes and chimneys.
+To the North, the buildings open out to a wide open area.
+   Broohilda Marn
+
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Zero-San Street end.                                   Score: 5    3:21 pm ]
+[ Zero-San Street end.                                 Score: 130    4:46 pm ]
 
 Zero-San Street end.
-The road opens out to a wide expanse to the North; through the smoke you can see an airfield, where various huge shapes are stomping around. To the West is a large building in corporate colours, while to the East is the rubble of a demolished building.
+The road opens out to a wide expanse to the North; through the smoke you
+can see an airfield, where various huge shapes are stomping around. To
+the West is a large building in corporate colours, while to the East is
+the rubble of a demolished building.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+
+> e
+[ Smashed building                                     Score: 130    4:48 pm ]
+Broohilda jumps at some sound behind you. You turn round - but there's nothing there you can see.
+
+Smashed building
+You can't see what this building was yesterday - something seems
+to have hit it RATHER hard.
+   An aircraft, its shape wreathed in flame ! ( crashed into building. )
+   Broohilda Marn
+The smell of spilled fuel suddenly turns to the scent of burning from
+all around the crash site. Oh, oh....
+
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
+
+> attack fire with black extinguisher
+[ Smashed building                                     Score: 130    4:52 pm ]
+The extinguisher soars through the air toward the fire.  It's a direct hit! The fire screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
+
+> get black extinguisher
+[ Smashed building                                     Score: 140    4:52 pm ]
+You are now carrying the black extinguisher.
+
+> w
+[ Zero-San Street end.                                 Score: 150    4:52 pm ]
+As you move off, you stagger slightly under the weight of your load.
+
+Zero-San Street end.
+The road opens out to a wide expanse to the North; through the smoke you
+can see an airfield, where various huge shapes are stomping around. To
+the West is a large building in corporate colours, while to the East is
+the rubble of a demolished building.
+   Broohilda Marn
+
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ E.side of runway                                       Score: 5    3:23 pm ]
+[ E.side of runway                                     Score: 150    4:52 pm ]
 
 E.side of runway
-The main runway is half obscured by smoke ahead of you. Bursts of cannon shells rip at random out of the distance !
+The main runway is half obscured by smoke ahead of you. Bursts of
+cannon shells rip at random out of the distance !
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
-
-> z
-[z -> wait]
-[ E.side of runway                                       Score: 5   12:14 am ]
-Time passes...
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ S.E. verge of runway                                   Score: 5   12:19 am ]
+[ S.E. verge of runway                                 Score: 150    4:57 pm ]
+Beside you, Broohilda looks up at the sky nervously.
 
 S.E. verge of runway
-The edge of the runway is beneath your paws. To the North, you can see maybe two kilometers of concrete being desperately fought over by large, agile monsters and heavily armed defenders. It is wide open land without a scrap of cover.
+The edge of the runway is beneath your paws. To the North, you can
+see maybe two kilometers of concrete being desperately fought over by
+large, agile monsters and heavily armed defenders. It is wide open
+land without a scrap of cover.
+   Broohilda Marn
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ S.E. runway concrete                                   Score: 5   12:24 am ]
+[ S.E. runway concrete                                 Score: 150    4:58 pm ]
+'I've heard there's a Teleport working in one of the Academy buildings,' Broohilda mentions 'though I think they had some trouble with it.'
 
 S.E. runway concrete
 This is the end of the runway, which runs SW - NE. Smoke and flame
 obscure parts of the area, but to the NE you see a pool of fuming
 liquid spreading across the runway. East is the grass verge of the
 strip.
+   Broohilda Marn
    A colossal mutant beetle
 
-  Illustrations:   replica panzerfaust  armoured jacket
+Illustrations:   inactive databook  first-aid kit  replica panzerfaust  huge sledgehammer  armoured jacket  sweet broohilda
 
 > arm panzerfaust
+[ S.E. runway concrete                                 Score: 150    5:00 pm ]
 The Panzerfaust is now ready to use at any time.
 
 The beetle seems to be getting angrier!
 
 > fire beetle with panzerfaust
-[ S.E. runway concrete                                   Score: 5   12:25 am ]
+[ S.E. runway concrete                                 Score: 150    5:02 pm ]
 You sight through the trigger guard along the curve of the bomb, and press the trigger stud. WHOMP ! Your ears ring as the recoilless charge fires - then a spit second later, three kilos of cyclonite blow the Beetle all over the landscape !
 
 > e
-[ SE grass verge                                         Score: 5   12:30 am ]
-There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel. The tanker seems to see something in the distance that takes its interest. With a rattle of tracks, it moves away from you. (Phew. It could have got dangerous standing out here next to so much fuel....)
-
-Your fur eventually is dry. Ahhhh - that feels better.
+[ SE grass verge                                       Score: 150    5:04 pm ]
 
 SE grass verge
-You stand on a grass verge at the SE corner of the airfield. To the NW you can see the grass at the edge of the concrete starting to burn as the spilled liquid touches it. The verge continues Northwards, while off to the East is a mysterious rift in the ground.
+You stand on a grass verge at the SE corner of the airfield. To the
+NW you can see the grass at the edge of the concrete starting to burn
+as the spilled liquid touches it. The verge continues Northwards, while
+off to the East is a mysterious rift in the ground.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ South C. grass verge                                   Score: 5   12:30 am ]
+[ South C. grass verge                                 Score: 150    5:08 pm ]
 
 South C. grass verge
-The grass verge runs N-S between the runway and the secure perimeter fence.
+The grass verge runs N-S between the runway and the secure perimeter
+fence.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Central Grass verge                                    Score: 5   12:33 am ]
-A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
+[ Central Grass verge                                  Score: 150    5:12 pm ]
 
 Central Grass verge
-The verge ends where the fence closes on the runway. To the North, you can see the airfield buildings some distance away through the smoke: there is clear runway to the West. Above you, Insects and reptiles dive and wheel between the lines of flak.
+The verge ends where the fence closes on the runway. To the North,
+you can see the airfield buildings some distance away through the
+smoke: there is clear runway to the West. Above you, Insects and
+reptiles dive and wheel between the lines of flak.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
-
-> z
-[z -> wait]
-[ Central Grass verge                                    Score: 5   12:12 am ]
-A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging. The chemical fumes from the crater make you start to choke. Out of the battle to the North you just glimpse something streaking towards you.... do something, quick !
-
-Time passes...
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > w
-[ Runway Central                                         Score: 5   12:14 am ]
+[ Runway Central                                       Score: 150    5:16 pm ]
 
 Runway Central
-You stand in the middle of the runway. To the NE is the centre of resistance on the island; it is absolutely SWARMING with monsters ! As you watch, some way to the North, a huge lizard overshoots its breath weapon, and sears the runway. The concrete glows brightly. To the South is a slick of fuming liquid.
+You stand in the middle of the runway. To the NE is the centre of
+resistance on the island; it is absolutely SWARMING with monsters !
+As you watch, some way to the North, a huge lizard overshoots its
+breath weapon, and sears the runway. The concrete glows brightly.
+To the South is a slick of fuming liquid.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Runway Central North                                   Score: 5   12:15 am ]
+[ Runway Central North                                 Score: 150    5:20 pm ]
+There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel. The tanker seems to see something in the distance that takes its interest. With a rattle of tracks, it moves away from you. (Phew. It could have got dangerous standing out here next to so much fuel....)
+
 A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
 
 Runway Central North
-You stand in the middle of the runway, in sight of the main buildings (and everyone for miles). To the North the concrete glows brightly. To the Northwest is a smoking crater.
+You stand in the middle of the runway, in sight of the main buildings
+(and everyone for miles). To the North the concrete glows brightly.
+To the Northwest is a smoking crater.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > nw
-[ Crater rim                                             Score: 5   12:15 am ]
+[ Crater rim                                           Score: 150    5:24 pm ]
+A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
 
 Crater rim
-The grass is torn apart in a huge crater, twelve metres across by five deep. At the bottom is a deeper hole, as if it had cut into a tunnel system below.
+The grass is torn apart in a huge crater, twelve metres across by
+five deep. At the bottom is a deeper hole, as if it had cut into a
+tunnel system below.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Auxiliary runway                                       Score: 5   12:16 am ]
-There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel.
+[ Auxiliary runway                                     Score: 150    5:27 pm ]
 
 Auxiliary runway
-You stand on the auxiliary runway, that runs NW-SE. To the North you can see a furious barrage as something VERY large and scaly fights its way towards the hangars. At your feet is an open manhole (morphhole ?), its cover blown away by the blast.
+You stand on the auxiliary runway, that runs NW-SE. To the North
+you can see a furious barrage as something VERY large and scaly
+fights its way towards the hangars. At your feet is an open manhole
+(morphhole ?), its cover blown away by the blast.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > d
-[ Storm drain                                            Score: 5   12:20 am ]
+[ Storm drain                                          Score: 130    5:29 pm ]
 It is pitch black.  You can see nothing, not even your hands.
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Centre of Northern drain                               Score: 5   12:22 am ]
+[ Centre of Northern drain                             Score: 130    5:29 pm ]
+You are now seriously hungry. If you don't eat soon you'll have difficulty keeping your strength up (that's one of the problems of being a sheep - you just HAVE to snack..)
+
 It is pitch black.  You can see nothing, not even your hands.
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > n
-[ Northern end of drain                                  Score: 5   12:22 am ]
+[ Northern end of drain                                Score: 150    5:29 pm ]
 
 Northern end of drain
-The drain opens out inside the defences of the airfield - you've made it ! To the North-West the concrete follows a road to the beach; something VERY large is moving offshore. To the East is the first of a row of hangars.
+The drain opens out inside the defences of the airfield - you've
+made it ! To the North-West the concrete follows a road to the beach;
+something VERY large is moving offshore. To the East is the first of
+a row of hangars.
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > e
-[ Hangar defences                                        Score: 5   12:22 am ]
+[ Hangar defences                                      Score: 150    5:30 pm ]
+As you move off, you stagger slightly under the weight of your load.
 
 Hangar defences
 You stand behind the sandbagged defences of the hangar complex. The
@@ -445,12 +976,13 @@ noise is deafening as about a dozen autocannon try and keep the
 runway clear for the defending aircraft ! To the East you see a small
 aircraft on the pad. To the West is a storm drain opening out to the
 harbour.
+   Broohilda Marn
    A hard-pressed defending team
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > e
-[ Hangar forecourt                                       Score: 5   12:24 am ]
+[ Hangar forecourt                                     Score: 150    5:32 pm ]
 
 Hangar forecourt
 A wide apron of concrete stands in front of the hangars, marred with
@@ -460,16 +992,31 @@ and a hose emerging from one end.
       A squareFuelPort ( on the left side )
       A roundFuelPort ( on the right side )
    A refuelling hose ( attatched to bowser )
+   Broohilda Marn
    In the cockpit is Mangana.
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
+
+> drop black extinguisher
+You drop the black extinguisher.
+
+> drop red extinguisher
+You drop the red extinguisher.
+
+> drop sledgehammer
+[ Hangar forecourt                                     Score: 150    5:34 pm ]
+You drop the huge sledgehammer.
+
+> drop shield
+[ Hangar forecourt                                     Score: 150    5:35 pm ]
+You drop the riot shield.
 
 > get hose
-[ Hangar forecourt                                       Score: 5   12:26 am ]
+[ Hangar forecourt                                     Score: 150    5:36 pm ]
 You are now carrying the refuelling hose.
 
 > put hose in squarefuelport
-[ Hangar forecourt                                      Score: 25   12:27 am ]
+[ Hangar forecourt                                     Score: 170    5:36 pm ]
 You put the hose into the oxidant tank, and in a couple of minutes the tank is full. 'Thanks a lot !' Mangana shouts back 'oh, and you'll need this in the hangar.' She throws you something before closing the canopy. A metal card key, its surface glittering with holographic printing.
 
 You stand well clear as the Walter motor ignites and the Komet screams
@@ -478,23 +1025,41 @@ the skies on a pillar of flame - you're glad it's on Your side !
           There doesn't seem to be many of the invaders left now.
 
 > drop hose
-[ Hangar forecourt                                      Score: 25   12:28 am ]
 You drop the refuelling hose.
 
 > get key
-[ Hangar forecourt                                      Score: 25   12:29 am ]
 You are now carrying the hangar key.
 
+> get black extinguisher
+[ Hangar forecourt                                     Score: 170    5:38 pm ]
+You are now carrying the black extinguisher.
+
+> get red extinguisher
+You are now carrying the red extinguisher.
+
+> get sledgehammer
+[ Hangar forecourt                                     Score: 170    5:39 pm ]
+You are now carrying the huge sledgehammer.
+
+> get shield
+[ Hangar forecourt                                     Score: 170    5:41 pm ]
+You are now carrying the riot shield.
+
 > n
-[ Hangar                                                Score: 25   12:31 am ]
+[ Hangar                                               Score: 170    5:43 pm ]
 
 Hangar
-The hangar is a vast arched structure of reinforced concrete. All the aircraft seem to be busy elsewhere right now (idly, you wonder why...) There are various tools, fuel drums and ammunition crates piled around the corners of the huge structure. At the North end is a heavily sealed steel door, marked "Key Holders Only: Operations Room".
+The hangar is a vast arched structure of reinforced concrete. All the
+aircraft seem to be busy elsewhere right now (idly, you wonder why...)
+There are various tools, fuel drums and ammunition crates piled around
+the corners of the huge structure. At the North end is a heavily
+sealed steel door, marked "Key Holders Only: Operations Room".
+   Broohilda Marn
 
-  Illustrations:   armoured jacket
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda
 
 > push key
-[ Operations room (at last)                             Score: 35   12:31 am ]
+[ Operations room (at last)                            Score: 180    5:43 pm ]
 As you push the key in the door, it swings open on huge hydraulic rams. Inside, you see a crowded room - most of them you recognise from last night. A ragged cheer goes up as they cluster round a display screen. "That's the last of them ! " somebody shouts. Then they see you standing there.
 
 Operations room (at last)
@@ -504,14 +1069,14 @@ the last of the Neighbours driven off - what a party we'll have
 tonight ! ". After a few hours cleaning up, you return with them to
 find the dorm intact - and you have survived your first day at TOHO
 ACADEMY.  ( But see what awaits tomorrow.......)
+   Broohilda Marn
    A friendly Psychic kitten
 
-  Illustrations:   armoured jacket  friendly mae
+Illustrations:   inactive databook  first-aid kit  huge sledgehammer  armoured jacket  sweet broohilda  friendly mae
 
 *** Congratulations.  You have won the game. ***
 
-Your score is 35 (out of 333 possible).
-You have visited 41 locations (out of 159 in the game)
+Your score is 180 (out of 333 possible). You have visited 52 locations (out of 159 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

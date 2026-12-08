@@ -225,8 +225,12 @@ n
 n
 plugh
 drop chest
-drop diamonds
+get eggs
 get emerald
+w
+drop diamonds
+drop emerald
+e
 plugh
 s
 s
@@ -242,7 +246,7 @@ sw
 sw
 look
 ne
-throw emerald
+throw eggs
 ne
 ne
 e
@@ -267,7 +271,42 @@ w
 w
 sw
 release bear
-z
+sw
+sw
+s
+se
+se
+ne
+s
+s
+d
+climb stalk
+w
+fee
+fie
+foe
+foo
+get eggs
+s
+e
+u
+w
+u
+s
+e
+e
+n
+n
+plugh
+drop eggs
+drop chain
+drop spices
+w
+get diamonds
+get emerald
+e
+drop diamonds
+drop emerald
 z
 z
 z

@@ -1420,28 +1420,58 @@ pair of 1 foot diameter sewer pipes.
 [ Inside building                                     Score: 243  Moves: 223 ]
 You drop the chest.
 
-> drop diamonds
+> get eggs
 [ Inside building                                     Score: 243  Moves: 224 ]
-You drop the diamonds.
+You pick up the golden eggs.
 
 > get emerald
 [ Inside building                                     Score: 243  Moves: 225 ]
 You pick up the egg-sized emerald.
 
+> w
+[ End of road                                         Score: 243  Moves: 226 ]
+End of Road
+You are standing at the end of a road before a small brick building.  Around you is a forest.  A small stream flows out of the building and down a gully to the south.
+
+> drop diamonds
+[ End of road                                         Score: 243  Moves: 227 ]
+You drop the diamonds.
+
+> drop emerald
+[ End of road                                         Score: 243  Moves: 228 ]
+You drop the emerald.
+
+> e
+[ Inside building                                     Score: 213  Moves: 229 ]
+Inside Building
+You are inside a building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.
+   There is a large sparkling nugget of gold here!
+   There are bars of silver here!
+   There is precious jewelry here!
+   There are many rare coins here!
+   The pirate's treasure chest is here!
+   There is a jewel-encrusted trident here!
+   The vase is now resting, delicately, on a velvet pillow.
+   There is a platinum pyramid here.
+   There is a glistening pearl lying off to the side.
+   There is a Persian rug spread out on the floor!
+
 > plugh
-[ "Y2"                                                Score: 243  Moves: 226 ]
+[ "Y2"                                                Score: 213  Moves: 230 ]
 You just finish uttering the word plugh, when wisps of wet smoke begin rising from the ground.  Soon it envelops you, and you can see nothing, taste nothing, feel nothing, hear nothing, and smell nothing . . . until the smoke fades away.
 
 "Y2" Room
 You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
 
 > s
-[ Low north - south passage                           Score: 243  Moves: 227 ]
+[ Low north - south passage                           Score: 213  Moves: 231 ]
 Low North-South Passage
 You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
 
 > s
-[ Hall of Mt. King                                    Score: 243  Moves: 228 ]
+[ Hall of Mt. King                                    Score: 213  Moves: 232 ]
 Hall of Mt. King
 You are in the hall of the mountain king, with passages off in all directions.
    There is a small wicker cage discarded nearby.
@@ -1449,40 +1479,38 @@ You are in the hall of the mountain king, with passages off in all directions.
    A cheerful little bird is sitting here singing.
 
 > sw
-[ Secret east-west canyon                             Score: 243  Moves: 229 ]
-There are faint rustling noises from the darkness behind you.
-
+[ Secret east-west canyon                             Score: 213  Moves: 233 ]
 Secret East-West Canyon
 You are in a secret canyon which here runs east-west.  It crosses over a very tight canyon 15 feet below.  If you go down, you may not be able to get back up.
 
 > w
-[ Secret canyon                                       Score: 243  Moves: 230 ]
+[ Secret canyon                                       Score: 213  Moves: 234 ]
 Secret Canyon
 You are in a secret canyon which exits to the north and east.
    The body of a huge green dead dragon is lying off to one side.
 
 > n
-[ North-south canyon                                  Score: 243  Moves: 231 ]
+[ North-south canyon                                  Score: 213  Moves: 235 ]
 North-South Canyon
 You are in a secret north-south canyon above a large room.
 
 > d
-[ Slab room                                           Score: 243  Moves: 232 ]
+[ Slab room                                           Score: 213  Moves: 236 ]
 Slab Room
 You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling (slab room).  East and west there once were large passages, but they are now filled with boulders.  Low small passages go north and south, and the south one quickly bends west around the boulders.
 
 > n
-[ Bedquilt                                            Score: 243  Moves: 233 ]
+[ Bedquilt                                            Score: 213  Moves: 237 ]
 Bedquilt
 You are in a bedquilt, a long east/west passage with holes everywhere.  To explore at random select north, south, up or down.
 
 > w
-[ Swiss cheese room                                   Score: 243  Moves: 234 ]
+[ Swiss cheese room                                   Score: 213  Moves: 238 ]
 Swiss Cheese Room
 You are in a room whose walls resemble swiss cheese.  Obvious passages go west, east, northeast, and northwest.  Part of the room is occupied by a large bedrock block.
 
 > nw
-[ Oriental room                                       Score: 243  Moves: 235 ]
+[ Oriental room                                       Score: 213  Moves: 239 ]
 Oriental Room
 This is the oriental room.  A gently sloping passage leads upward to the
 north, another passage leads southeast, and a hands and knees crawl leads
@@ -1490,17 +1518,17 @@ west.
    Ancient cave drawings cover the walls.
 
 > w
-[ Large low room                                      Score: 243  Moves: 236 ]
+[ Large low room                                      Score: 213  Moves: 240 ]
 Large Low Room
 You are in a large low room.  Crawls lead north, southeast, and southwest.
 
 > sw
-[ Sloping corridor                                    Score: 243  Moves: 237 ]
+[ Sloping corridor                                    Score: 213  Moves: 241 ]
 Sloping Corridor
 You are in a long winding north/south corridor sloping out of sight in both directions.
 
 > sw
-[ Southwest side of chasm                             Score: 243  Moves: 238 ]
+[ Southwest side of chasm                             Score: 213  Moves: 242 ]
 Southwest side of Chasm
 You are on one side of a large deep chasm.  A heavy white mist rising up from
 below obscures all view of the far side.  A southwest path leads away from the
@@ -1509,7 +1537,7 @@ chasm into a winding corridor.
    There is a small sign posted on the bridge.
 
 > look
-[ Southwest side of chasm                             Score: 243  Moves: 239 ]
+[ Southwest side of chasm                             Score: 213  Moves: 243 ]
 Southwest side of Chasm
 You are on one side of a large deep chasm.  A heavy white mist rising up from
 below obscures all view of the far side.  A southwest path leads away from the
@@ -1518,15 +1546,15 @@ chasm into a winding corridor.
    There is a small sign posted on the bridge.
 
 > ne
-[ Southwest side of chasm                             Score: 243  Moves: 240 ]
+[ Southwest side of chasm                             Score: 213  Moves: 244 ]
 A burly troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
 
-> throw emerald
-[ Southwest side of chasm                             Score: 228  Moves: 241 ]
+> throw eggs
+[ Southwest side of chasm                             Score: 198  Moves: 245 ]
 The troll catches your treasure and scurries away out of sight.
 
 > ne
-[ Northeast side of chasm                             Score: 228  Moves: 242 ]
+[ Northeast side of chasm                             Score: 198  Moves: 246 ]
 Quickly, you scamper across the bridge -- before the troll returns.
 
 Northeast Side of Chasm
@@ -1536,22 +1564,22 @@ chasm on this side.
    The troll is nowhere to be seen.
 
 > ne
-[ Corridor                                            Score: 228  Moves: 243 ]
+[ Corridor                                            Score: 198  Moves: 247 ]
 Corridor
 You're in a long east/west corridor.  A faint rumbling noise can be heard in the distance.
 
 > e
-[ Fork in path                                        Score: 228  Moves: 244 ]
+[ Fork in path                                        Score: 198  Moves: 248 ]
 Fork in Path
 The path forks here.  The left fork leads northeast.  A dull rumbling seems to get louder in that direction.  The right fork leads southeast down a gentle slope.  The main corridor enters from the west.
 
 > ne
-[ Area of warm walls                                  Score: 228  Moves: 245 ]
+[ Area of warm walls                                  Score: 198  Moves: 249 ]
 Area of Warm Walls
 The walls are quite warm here.  From the north can be heard a steady roar, so loud that the entire cave seems to be trembling.  Another passage leads south, and a low crawl goes east.
 
 > e
-[ Chamber of boulders                                 Score: 243  Moves: 246 ]
+[ Chamber of boulders                                 Score: 213  Moves: 250 ]
 Chamber of Boulders
 You are in a small chamber filled with large boulders.  The walls are very
 warm, causing the air in the room to be almost stifling from the heat.  The
@@ -1559,30 +1587,30 @@ only exit is a crawl heading west, through which is coming a low rumbling.
    There are rare spices here!
 
 > get spices
-[ Chamber of boulders                                 Score: 243  Moves: 247 ]
+[ Chamber of boulders                                 Score: 213  Moves: 251 ]
 You pick up the rare spices.
 
 > w
-[ Area of warm walls                                  Score: 243  Moves: 248 ]
+[ Area of warm walls                                  Score: 213  Moves: 252 ]
 Area of Warm Walls
 The walls are quite warm here.  From the north can be heard a steady roar, so loud that the entire cave seems to be trembling.  Another passage leads south, and a low crawl goes east.
 
 > w
-[ Area of warm walls                                  Score: 243  Moves: 249 ]
+[ Area of warm walls                                  Score: 213  Moves: 253 ]
 You can't go that way.
 
 > s
-[ Fork in path                                        Score: 243  Moves: 250 ]
+[ Fork in path                                        Score: 213  Moves: 254 ]
 Fork in Path
 The path forks here.  The left fork leads northeast.  A dull rumbling seems to get louder in that direction.  The right fork leads southeast down a gentle slope.  The main corridor enters from the west.
 
 > se
-[ Limestone passage                                   Score: 243  Moves: 251 ]
+[ Limestone passage                                   Score: 213  Moves: 255 ]
 Limestone Passage
 You are walking along a gently sloping north/south passage lined with oddly shaped limestone formations.
 
 > s
-[ Entry to barren room                                Score: 243  Moves: 252 ]
+[ Entry to barren room                                Score: 213  Moves: 256 ]
 Entry to Barren Room
 You are standing at the entrance to a large, barren room.  A sign posted above the entrance reads:
 
@@ -1591,7 +1619,7 @@ You are standing at the entrance to a large, barren room.  A sign posted above t
                 └──────────────────────────────────┘
 
 > e
-[ Barren room                                         Score: 243  Moves: 253 ]
+[ Barren room                                         Score: 213  Moves: 257 ]
 Barren Room
 You are inside a barren room.  The center of the room is completely empty
 except for some dust.  Marks in the dust lead away toward the far end of the
@@ -1600,27 +1628,27 @@ room.  The only exit is the way you came in.
    The bear is locked to the wall with a golden chain!
 
 > feed bear
-[ Barren room                                         Score: 253  Moves: 254 ]
+[ Barren room                                         Score: 223  Moves: 258 ]
 The bear eagerly wolfs down your food, after which he seems to calm down considerably, and even becomes rather friendly.
 
 > unlock chain
-[ Barren room                                         Score: 253  Moves: 255 ]
+[ Barren room                                         Score: 223  Moves: 259 ]
 The bear is now unlocked and is free to roam about the cave.
 
 > unlock chain
-[ Barren room                                         Score: 268  Moves: 256 ]
+[ Barren room                                         Score: 238  Moves: 260 ]
 The chain is now unlocked.
 
 > get chain
-[ Barren room                                         Score: 268  Moves: 257 ]
+[ Barren room                                         Score: 238  Moves: 261 ]
 You pick up the golden chain.
 
 > get bear
-[ Barren room                                         Score: 268  Moves: 258 ]
+[ Barren room                                         Score: 238  Moves: 262 ]
 You pet the bear affectionately and tickle it under its chin and behind its ears.  It seems very happy and licks your hand. (UGH!)  The bear likes you and will follow you anywhere.  (Lucky you!)
 
 > w
-[ Entry to barren room                                Score: 268  Moves: 259 ]
+[ Entry to barren room                                Score: 238  Moves: 263 ]
 You are being followed by a very large, tame bear.
 
 Entry to Barren Room
@@ -1631,28 +1659,28 @@ You are standing at the entrance to a large, barren room.  A sign posted above t
                 └──────────────────────────────────┘
 
 > n
-[ Limestone passage                                   Score: 268  Moves: 260 ]
+[ Limestone passage                                   Score: 238  Moves: 264 ]
 You are being followed by a very large, tame bear.
 
 Limestone Passage
 You are walking along a gently sloping north/south passage lined with oddly shaped limestone formations.
 
 > n
-[ Fork in path                                        Score: 268  Moves: 261 ]
+[ Fork in path                                        Score: 238  Moves: 265 ]
 You are being followed by a very large, tame bear.
 
 Fork in Path
 The path forks here.  The left fork leads northeast.  A dull rumbling seems to get louder in that direction.  The right fork leads southeast down a gentle slope.  The main corridor enters from the west.
 
 > w
-[ Corridor                                            Score: 268  Moves: 262 ]
+[ Corridor                                            Score: 238  Moves: 266 ]
 You are being followed by a very large, tame bear.
 
 Corridor
 You're in a long east/west corridor.  A faint rumbling noise can be heard in the distance.
 
 > w
-[ Northeast side of chasm                             Score: 268  Moves: 263 ]
+[ Northeast side of chasm                             Score: 238  Moves: 267 ]
 You are being followed by a very large, tame bear.
 
 Northeast Side of Chasm
@@ -1661,226 +1689,441 @@ chasm on this side.
    A rickety bridge extends across the chasm, vanishing into the mist.
 
 > sw
-[ Northeast side of chasm                             Score: 268  Moves: 264 ]
+[ Northeast side of chasm                             Score: 238  Moves: 268 ]
 You are being followed by a very large, tame bear.
 
 A burly troll steps out from beneath the bridge and blocks your way.  "You must give me something of great value or I won't let you cross my bridge.  Pay up or return from whence you came!", he says grumpily.
 
 > release bear
-[ Northeast side of chasm                             Score: 281  Moves: 265 ]
+[ Northeast side of chasm                             Score: 251  Moves: 269 ]
 The bear lumbers toward the troll, who lets out a startled shriek and scurries away.  The bear soon gives up pursuit and wanders back.
 
-> z
-[z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 266 ]
+> sw
+[ Southwest side of chasm                             Score: 251  Moves: 270 ]
+Quickly, you scamper across the bridge -- before the troll returns.
+
+Southwest side of Chasm
+You are on one side of a large deep chasm.  A heavy white mist rising up from
+below obscures all view of the far side.  A southwest path leads away from the
+chasm into a winding corridor.
+   A rickety bridge extends across the chasm, vanishing into the mist.
+   There is a small sign posted on the bridge.
+   The troll is nowhere to be seen.
+
+> sw
+[ Sloping corridor                                    Score: 251  Moves: 271 ]
+Sloping Corridor
+You are in a long winding north/south corridor sloping out of sight in both directions.
+
+> s
+[ Large low room                                      Score: 251  Moves: 272 ]
+Large Low Room
+You are in a large low room.  Crawls lead north, southeast, and southwest.
+
+> se
+[ Oriental room                                       Score: 251  Moves: 273 ]
+Oriental Room
+This is the oriental room.  A gently sloping passage leads upward to the
+north, another passage leads southeast, and a hands and knees crawl leads
+west.
+   Ancient cave drawings cover the walls.
+
+> se
+[ Swiss cheese room                                   Score: 251  Moves: 274 ]
+Swiss Cheese Room
+You are in a room whose walls resemble swiss cheese.  Obvious passages go west, east, northeast, and northwest.  Part of the room is occupied by a large bedrock block.
+
+> ne
+[ Bedquilt                                            Score: 251  Moves: 275 ]
+Bedquilt
+You are in a bedquilt, a long east/west passage with holes everywhere.  To explore at random select north, south, up or down.
+
+> s
+[ Slab room                                           Score: 251  Moves: 276 ]
+Slab Room
+You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling (slab room).  East and west there once were large passages, but they are now filled with boulders.  Low small passages go north and south, and the south one quickly bends west around the boulders.
+
+> s
+[ West end of two pit room                            Score: 251  Moves: 277 ]
+West End of Two pit Room
+You are at the west end of the two pit room.  There is a large hole in the wall above the pit at this end of the room.
+
+> d
+[ West pit                                            Score: 251  Moves: 278 ]
+West Pit
+You are at the bottom of the western pit in the two pit room.  There is a
+large hole in the wall about 25 feet above you.
+   There is a gigantic stalk stretching all the way up to the hole.
+
+> climb stalk
+[ Long narrow corridor                                Score: 251  Moves: 279 ]
+You climb up the stalk and scurry through the hole in the ceiling of the cavern.
+
+Long Narrow Corridor
+You are in a long, narrow corridor stretching out of sight to the west.  At
+the eastern end, there is a hole through which you can see a profusion of
+leaves.
+   There is a huge stalk growing out of the west pit up to the hole.
+
+> w
+[ Giant room                                          Score: 251  Moves: 280 ]
+Giant Room
+You are in the giant room.  The ceiling is too high up for your lamp to show it.  Cavernous passages lead east, north, and south.  On the west wall is scrawled the inscription:
+
+               Fee
+                 Fie
+                   Foe
+                     Foo  {sic}
+
+> fee
+[ Giant room                                          Score: 251  Moves: 281 ]
+Nothing happens.
+
+> fie
+[ Giant room                                          Score: 251  Moves: 282 ]
+Nothing happens.
+
+> foe
+[ Giant room                                          Score: 251  Moves: 283 ]
+Nothing happens.
+
+> foo
+[ Giant room                                          Score: 266  Moves: 284 ]
+As you finish speaking, the ground begins to shake, and you feel the tremors in your body.  Silence . . . until a strange voice echoes throughout the entire cave "They have been returned to their rightful place."
+
+> get eggs
+[ Giant room                                          Score: 266  Moves: 285 ]
+You pick up the golden eggs.
+
+> s
+[ Long narrow corridor                                Score: 266  Moves: 286 ]
+Long Narrow Corridor
+You are in a long, narrow corridor stretching out of sight to the west.  At
+the eastern end, there is a hole through which you can see a profusion of
+leaves.
+   There is a huge stalk growing out of the west pit up to the hole.
+
+> e
+[ West pit                                            Score: 266  Moves: 287 ]
+West Pit
+You are at the bottom of the western pit in the two pit room.  There is a
+large hole in the wall about 25 feet above you.
+   There is a gigantic stalk stretching all the way up to the hole.
+
+> u
+[ West end of two pit room                            Score: 266  Moves: 288 ]
+West End of Two pit Room
+You are at the west end of the two pit room.  There is a large hole in the wall above the pit at this end of the room.
+
+> w
+[ Slab room                                           Score: 266  Moves: 289 ]
+There are faint rustling noises from the darkness behind you.
+
+Slab Room
+You are in a large low circular chamber whose floor is an immense slab fallen from the ceiling (slab room).  East and west there once were large passages, but they are now filled with boulders.  Low small passages go north and south, and the south one quickly bends west around the boulders.
+
+> u
+[ North-south canyon                                  Score: 266  Moves: 290 ]
+North-South Canyon
+You are in a secret north-south canyon above a large room.
+
+> s
+[ Secret canyon                                       Score: 266  Moves: 291 ]
+Secret Canyon
+You are in a secret canyon which exits to the north and east.
+   The body of a huge green dead dragon is lying off to one side.
+
+> e
+[ Secret east-west canyon                             Score: 266  Moves: 292 ]
+Secret East-West Canyon
+You are in a secret canyon which here runs east-west.  It crosses over a very tight canyon 15 feet below.  If you go down, you may not be able to get back up.
+
+> e
+[ Hall of Mt. King                                    Score: 266  Moves: 293 ]
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   There is a small wicker cage discarded nearby.
+   A three foot black rod with a rusty star on one end lies nearby.
+   A cheerful little bird is sitting here singing.
+
+> n
+[ Low north - south passage                           Score: 266  Moves: 294 ]
+Low North-South Passage
+You are in a low north-south passage at a hole in the floor.  The hole goes down to an east-west passage.
+
+> n
+[ "Y2"                                                Score: 266  Moves: 295 ]
+"Y2" Room
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plugh
+[ Inside building                                     Score: 266  Moves: 296 ]
+You just finish uttering the word plugh, when wisps of wet smoke begin rising from the ground.  Soon it envelops you, and you can see nothing, taste nothing, feel nothing, hear nothing, and smell nothing . . . until the smoke fades away.
+
+Inside Building
+You are inside a building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.
+   There is a large sparkling nugget of gold here!
+   There are bars of silver here!
+   There is precious jewelry here!
+   There are many rare coins here!
+   The pirate's treasure chest is here!
+   There is a jewel-encrusted trident here!
+   The vase is now resting, delicately, on a velvet pillow.
+   There is a platinum pyramid here.
+   There is a glistening pearl lying off to the side.
+   There is a Persian rug spread out on the floor!
+
+> drop eggs
+[ Inside building                                     Score: 266  Moves: 297 ]
+You drop the eggs.
+
+> drop chain
+[ Inside building                                     Score: 266  Moves: 298 ]
+You drop the chain.
+
+> drop spices
+[ Inside building                                     Score: 266  Moves: 299 ]
+You drop the spices.
+
+> w
+[ End of road                                         Score: 296  Moves: 300 ]
+End of Road
+You are standing at the end of a road before a small brick building.  Around
+you is a forest.  A small stream flows out of the building and down a gully to
+the south.
+   There are several diamonds here!
+   There is an emerald here the size of a plover's egg!
+
+> get diamonds
+[ End of road                                         Score: 316  Moves: 301 ]
 A sepulchral voice reverberating through the cave says: "Cave closing soon. All adventurers exit immediately through main office."
 
-Time passes . . .
+You pick up the several diamonds.
 
-> z
-[z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 267 ]
-Time passes . . .
+> get emerald
+[ End of road                                         Score: 316  Moves: 302 ]
+You pick up the egg-sized emerald.
 
-> z
-[z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 268 ]
+> e
+[ Inside building                                     Score: 316  Moves: 303 ]
 The cave will close in 28 turns!
 
-Time passes . . .
+Inside Building
+You are inside a building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.
+   There is a large sparkling nugget of gold here!
+   There are bars of silver here!
+   There is precious jewelry here!
+   There are many rare coins here!
+   The pirate's treasure chest is here!
+   There is a large nest here, full of golden eggs!
+   There is a jewel-encrusted trident here!
+   The vase is now resting, delicately, on a velvet pillow.
+   There is a platinum pyramid here.
+   There is a glistening pearl lying off to the side.
+   There is a Persian rug spread out on the floor!
+   There are rare spices here!
+   There is a golden chain lying in a heap on the floor!
 
-> z
-[z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 269 ]
+> drop diamonds
+[ Inside building                                     Score: 316  Moves: 304 ]
 The cave will close in 27 turns!
 
-Time passes . . .
+You drop the diamonds.
 
-> z
-[z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 270 ]
+> drop emerald
+[ Inside building                                     Score: 316  Moves: 305 ]
 The cave will close in 26 turns!
 
-Time passes . . .
+You drop the emerald.
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 271 ]
+[ Inside building                                     Score: 316  Moves: 306 ]
 The cave will close in 25 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 272 ]
+[ Inside building                                     Score: 316  Moves: 307 ]
 The cave will close in 24 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 273 ]
+[ Inside building                                     Score: 316  Moves: 308 ]
 The cave will close in 23 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 274 ]
+[ Inside building                                     Score: 316  Moves: 309 ]
 The cave will close in 22 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 275 ]
+[ Inside building                                     Score: 316  Moves: 310 ]
 The cave will close in 21 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 276 ]
+[ Inside building                                     Score: 316  Moves: 311 ]
 The cave will close in 20 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 277 ]
+[ Inside building                                     Score: 316  Moves: 312 ]
 The cave will close in 19 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 278 ]
+[ Inside building                                     Score: 316  Moves: 313 ]
 The cave will close in 18 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 279 ]
+[ Inside building                                     Score: 316  Moves: 314 ]
 The cave will close in 17 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 280 ]
+[ Inside building                                     Score: 316  Moves: 315 ]
 The cave will close in 16 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 281 ]
+[ Inside building                                     Score: 316  Moves: 316 ]
 The cave will close in 15 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 282 ]
+[ Inside building                                     Score: 316  Moves: 317 ]
 The cave will close in 14 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 283 ]
+[ Inside building                                     Score: 316  Moves: 318 ]
 The cave will close in 13 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 284 ]
+[ Inside building                                     Score: 316  Moves: 319 ]
 The cave will close in 12 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 285 ]
+[ Inside building                                     Score: 316  Moves: 320 ]
 The cave will close in 11 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 286 ]
+[ Inside building                                     Score: 316  Moves: 321 ]
 The cave will close in 10 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 287 ]
+[ Inside building                                     Score: 316  Moves: 322 ]
 The cave will close in 9 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 288 ]
+[ Inside building                                     Score: 316  Moves: 323 ]
 The cave will close in 8 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 289 ]
+[ Inside building                                     Score: 316  Moves: 324 ]
 The cave will close in 7 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 290 ]
+[ Inside building                                     Score: 316  Moves: 325 ]
 The cave will close in 6 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 291 ]
+[ Inside building                                     Score: 316  Moves: 326 ]
 The cave will close in 5 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 292 ]
+[ Inside building                                     Score: 316  Moves: 327 ]
 The cave will close in 4 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 293 ]
+[ Inside building                                     Score: 316  Moves: 328 ]
 The cave will close in 3 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 294 ]
+[ Inside building                                     Score: 316  Moves: 329 ]
+Your lamp is getting dim.  You'd best start wrapping this up, unless you can find some fresh batteries.  I seem to recall there's a vending machine in the maze.  Bring some coins with you.
+
 The cave will close in 2 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast side of chasm                             Score: 301  Moves: 295 ]
+[ Inside building                                     Score: 316  Moves: 330 ]
+The batteries in your lamp are growing weaker.  They will probably only last for about 25 turns.
+
 The cave will close in 1 turns!
 
 Time passes . . .
 
 > z
 [z -> wait]
-[ Northeast end of repository                         Score: 281  Moves: 296 ]
+[ Northeast end of repository                         Score: 326  Moves: 331 ]
+The batteries in your lamp are growing weaker.  They will probably only last for about 24 turns.
+
 The sepulchral voice entones, "The cave is now closed."  As the echoes fade, there is a blinding flash of light (and a small puff of bright blue smoke). As your eyes refocus you look around and find . . .
 
 Northeast End of Repository
@@ -1900,12 +2143,32 @@ distance.
    You see a shiny mirror here.
    There is a tiny plant in the pit.  It is crying "Water . . . water . . . "
 
+> z
+[z -> wait]
+[ Northeast end of repository                         Score: 326  Moves: 332 ]
+Time passes . . .
+
+> z
+[z -> wait]
+[ Northeast end of repository                         Score: 326  Moves: 333 ]
+Time passes . . .
+
+> z
+[z -> wait]
+[ Northeast end of repository                         Score: 326  Moves: 334 ]
+Time passes . . .
+
+> z
+[z -> wait]
+[ Northeast end of repository                         Score: 326  Moves: 335 ]
+Time passes . . .
+
 > get lamp
-[ Northeast end of repository                         Score: 281  Moves: 297 ]
+[ Northeast end of repository                         Score: 326  Moves: 336 ]
 You pick up the shining lamp.
 
 > sw
-[ Southwest end of repository                         Score: 281  Moves: 298 ]
+[ Southwest end of repository                         Score: 326  Moves: 337 ]
 Southwest End of Repository
 You are at the southwest end of the repository.  To one side is a pit full of fierce green snakes.  On the other side is a row of small wicker cages, each of which contains a little sulking bird.  In one corner is a bundle of red rods with white marks on their ends.  A large number of velvet pillows are scattered about on the floor.  A vast mirror stretches off to the northeast. At your feet is a large steel grate, next to which is a sign which reads:
 
@@ -1916,7 +2179,7 @@ You are at the southwest end of the repository.  To one side is a pit full of fi
 An iron grate covers a hole in the concrete. A three foot rod with rusty marks on one end lies nearby. There is a little bird in a wicker cage. A small velvet pillow lies on the floor. A huge green fierce snake bars the way!
 
 > look
-[ Southwest end of repository                         Score: 281  Moves: 299 ]
+[ Southwest end of repository                         Score: 326  Moves: 338 ]
 Southwest End of Repository
 You are at the southwest end of the repository.  To one side is a pit full of fierce green snakes.  On the other side is a row of small wicker cages, each of which contains a little sulking bird.  In one corner is a bundle of red rods with white marks on their ends.  A large number of velvet pillows are scattered about on the floor.  A vast mirror stretches off to the northeast. At your feet is a large steel grate, next to which is a sign which reads:
 
@@ -1927,11 +2190,11 @@ You are at the southwest end of the repository.  To one side is a pit full of fi
 An iron grate covers a hole in the concrete. A three foot rod with rusty marks on one end lies nearby. There is a little bird in a wicker cage. A small velvet pillow lies on the floor. A huge green fierce snake bars the way!
 
 > get rod
-[ Southwest end of repository                         Score: 281  Moves: 300 ]
+[ Southwest end of repository                         Score: 326  Moves: 339 ]
 You pick up the rusty rod.
 
 > ne
-[ Northeast end of repository                         Score: 281  Moves: 301 ]
+[ Northeast end of repository                         Score: 326  Moves: 340 ]
 Northeast End of Repository
 You are at the northeast end of an immense room, even larger than the giant room.  It appears to be a repository for the "adventure" program.  Scattered about the room you can be seen a pile of bottles (all of them empty), a nursery of young beanstalks murmuring quietly, a bed of oysters, a bundle of black rods with rusty stars on their ends, and a collection of brass lanterns. Off to one side a great many Dwarves are sleeping on the floor, snoring loudly.  A sign nearby reads:
 
@@ -1949,11 +2212,11 @@ distance.
    There is a tiny plant in the pit.  It is crying "Water . . . water . . . "
 
 > drop rusty rod
-[ Northeast end of repository                         Score: 281  Moves: 302 ]
+[ Northeast end of repository                         Score: 326  Moves: 341 ]
 You drop the rod.
 
 > sw
-[ Southwest end of repository                         Score: 281  Moves: 303 ]
+[ Southwest end of repository                         Score: 326  Moves: 342 ]
 Southwest End of Repository
 You are at the southwest end of the repository.  To one side is a pit full of fierce green snakes.  On the other side is a row of small wicker cages, each of which contains a little sulking bird.  In one corner is a bundle of red rods with white marks on their ends.  A large number of velvet pillows are scattered about on the floor.  A vast mirror stretches off to the northeast. At your feet is a large steel grate, next to which is a sign which reads:
 
@@ -1964,14 +2227,14 @@ You are at the southwest end of the repository.  To one side is a pit full of fi
 An iron grate covers a hole in the concrete. There is a little bird in a wicker cage. A small velvet pillow lies on the floor. A huge green fierce snake bars the way!
 
 > blast
-[ Cave's Main Office                                  Score: 315  Moves: 303 ]
+[ Cave's Main Office                                  Score: 360  Moves: 342 ]
 There is a loud explosion, and a twenty-foot hole appears in the far wall, burying the Dwarves in the rubble.  You march through the hole and find yourself in the Cave's main office, where a cheering band of friendly elves carry the conquering adventurer around the room on their shoulders -- all the time singing "For he's a jolly good fellow!" at the top of their lungs.
 
 You are a conquering hero!  The elves pick you up, and gently place you on their shoulders, and carry you off to fame and glory!
 
 ***** You have won! *****
 
-Your score is 315 (out of 350 possible). You have visited 63 locations (out of 134 in the game)
+Your score is 360 (out of 350 possible). You have visited 63 locations (out of 134 in the game)
 
 Would you like to restart, restore, undo, or quit? 
 <end of input>

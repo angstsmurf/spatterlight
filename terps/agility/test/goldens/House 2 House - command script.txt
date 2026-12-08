@@ -136,7 +136,7 @@ get axe
 sandenith
 n
 e
-kill bacterium with axe
+attack throneking
 e
 e
 look

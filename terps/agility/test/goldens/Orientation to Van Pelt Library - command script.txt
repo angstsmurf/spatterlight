@@ -10,6 +10,17 @@ u
 u
 u
 u
+u
+out
+n
+w
+get crucifix
+attack ghost with crucifix
+get crucifix
+out
+s
+in
+d
 out
 n
 e

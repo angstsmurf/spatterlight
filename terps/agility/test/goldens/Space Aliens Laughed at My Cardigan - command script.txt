@@ -69,8 +69,8 @@ sw
 s
 e
 get device
-place batteries in device
 place coin in device
+place batteries in device
 give device to owner
 get pattern
 w

@@ -17,6 +17,33 @@ there; NOWIN games have no reachable win.
 | The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
 | Dragons in Chocolate Land | PARTIAL | 275/319 | Every PlusScore event collected. No WinGame: the Council Room is unreachable and the only EndGame is refusing the Council; the other 50 are Eclipse presence points. |
 
+## Wins below the listed maximum (2026-12-08)
+
+A pass over every won game whose script ended short of the header's maximum. The routes below are the best found without repeatable scoring loops or cheat verbs; the comment on each `harness/games.sh` row says what is left out and why.
+
+| game | before | now | what stops it |
+|---|---|---|---|
+| Colossal Cave - The First Adventure | 315/350 | 360/350 | Nothing: all 15 treasures. The troll gets the golden eggs, FEE FIE FOE FOO brings them back, and two treasures wait at End of road so the score stays at 271 or less (the cave closes above that, and PLUGH stops working) until everything is home. |
+| Storms I | 88/120 | 133/120 | Over the header: every scoring item is still held at the best ending, the Moebius device from the woodpile included. The Fortune Teller's crystal ball (+5) needs a mirror the game file doesn't contain. |
+| The Jeweled Arena | 240/300 | 300/300 | Full score. |
+| The Game of Recovery | 660/780 | 780/780 | Full score. |
+| House 2 House | 455/480 | 475/480 | Every PlusScore taken; the header's last 5 don't exist. |
+| Ducksoup | 630/550 | 640/550 | Over the header; every PlusScore fires. |
+| Shades of Gray 1997 / 1.0 | 991/1000, 990/1000 | 1001/1000, 1000/1000 | Anything above this needs the candle relight loop, which gives points without end. It is not used. |
+| Adventure in Humongous Cave | 829/1000 | 990/1000 | All 37 treasures. |
+| The Lost Stone Mansion 1.1 | 9890/12000 | 10420/12000 | Gold ducats are too heavy to carry out. |
+| The Lost Stone Mansion (demo) | 693/888 | 698/888 | Marble never placed, zombie never spawns, fixed scenery. |
+| Space Aliens Laughed at My Cardigan | 6179/10000 | 6388/10000 | The Pod strips everything carried; 10000 is nominal. |
+| Cercla | 390/410 | 400/410 | Data ceiling is 405, and the harp's 5 are traded for +10. |
+| Toho Academy | 35/333 | 180/333 | Town, hills and caverns: giant insects attack outdoors after turn 120. |
+| Escape from the ELI | 113/133 | 118/133 | Two creatures that can't be at the win room. |
+| Space Mule | 150/200 | 200/200 | Full. The 50 missing points were the warped gadget in the alien ship: green and white chips to the spider bring up the kitchen and mining consoles, the short range scan gives the ship's vector and range, and an EVA from there reaches it. The shuttle bonus rules never run (the win room ends the game first), and a hatched starfish would be 50 over the maximum; not attempted. |
+| Cliff Diver 2 | 275/1000 | 280/1000 | Leaves out the Eastside drawer the wolfhound guards (-5). Every one-off scoring command is taken; the rest of the 1000 is bus rides (+5 each, without limit; not farmed), the butler confrontation (+50, but it ends in the arrest END room) and get/drop pairs that cancel out. |
+| The Multi-Dimensional Thief | 18/50 | 39/50 | 3 per gadget held at the End, and nothing else scores; 13 held is the most there can be (the amulet goes in the door, the sphere burns the three gems, the catalogue allows one order), so 50 can't be reached. `tests/mdthief.log` ends at 30 with either the present or the pre-9e7f2f4b6 random numbers. |
+| Orientation to Van Pelt Library | 20/100 | 30/100 | Only three point nouns can be moved. |
+
+Checked and left at their ceiling: Elf Quest 2290, Crusade 400, Vita 215, Hurry 430. Not improved: Apprentice (3/83; no score commands at all, and the only point holder, the tamed camel, always leaves before the end), Gothic, Ghost Town, Lottery, Property, Pearl.
+
 ## Suspected AGiliTy bugs found along the way
 
 Notes written down while each route was derived. All were checked against the original runtimes; the verdicts and fixes are under "Bug confirmation" below. Hotel Notell, Hurry and PORK II now win, so their entries are gone.

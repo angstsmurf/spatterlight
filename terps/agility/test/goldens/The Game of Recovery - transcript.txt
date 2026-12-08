@@ -1125,66 +1125,78 @@ A cobbled road leads west.  In the distance you can see a high mountain.
       There is an iron key here.
       You see a silent stranger here.
 
-> get all
+> get bread
 [ Dock                                                Score: 660  Moves: 150 ]
-You pick up the wooden rowboat.
+You pick up the rye bread.
+
+> get lantern
+[ Dock                                                Score: 660  Moves: 151 ]
+You pick up the tin lantern.
+
+> get key
+[ Dock                                                Score: 660  Moves: 152 ]
+You pick up the iron key.
 
 > exit boat
-[ Dock                                                Score: 660  Moves: 151 ]
+[ Dock                                                Score: 660  Moves: 153 ]
 You are now standing on dry land.
 
 > w
-[ Village                                             Score: 660  Moves: 152 ]
+[ Village                                             Score: 660  Moves: 154 ]
 A cobbled road leads both east and west here.
    There is a rustic inn to the south.
    There is a stone chapel on the north side of the road.
 
 > w
-[ Village                                             Score: 660  Moves: 153 ]
+[ Village                                             Score: 660  Moves: 155 ]
 A cobbled road leads both east and west here.
    The village jail stands on the north side of the road.
 
 > w
-[ Village                                             Score: 660  Moves: 154 ]
+[ Village                                             Score: 660  Moves: 156 ]
 A cobbled road leads both east and west here.
 A narrow, grassy path leads south.
    There is a trading post to the north.
 
 > w
-[ Dark Forest                                         Score: 660  Moves: 155 ]
+[ Dark Forest                                         Score: 660  Moves: 157 ]
 All is silent in this gloomy place.
 Paths lead off in all directions through the tall pine trees and undergrowth.
 
 > w
-[ Mountain                                            Score: 660  Moves: 156 ]
+[ Mountain                                            Score: 660  Moves: 158 ]
 Rising before you is a tall and craggy mountain of granite.
    There is a granite mountain here.
 
 > climb mountain
-[ Mountain                                            Score: 660  Moves: 157 ]
+[ Mountain                                            Score: 660  Moves: 159 ]
 The mountainside is steep and craggy.
 Small rocks tumble down the slope as you climb.
 
 > climb mountain
-[ Mountain                                            Score: 660  Moves: 158 ]
+[ Mountain                                            Score: 660  Moves: 160 ]
 The mountain gets steeper and rockier here, very treacherous footing.
 
 > climb mountain
-[ Mountain                                            Score: 660  Moves: 159 ]
+[ Mountain                                            Score: 660  Moves: 161 ]
 The mountain is nearly impossible to climb here. You could fall to your death at any moment.
 
 > climb mountain
-[ Top of Mountain                                     Score: 660  Moves: 160 ]
+[ Top of Mountain                                     Score: 660  Moves: 162 ]
 Here, on the mountain peak, you would be able to see the entire countryside if not for the thick mist that surrounds you. Snow and ice cover the rocks here -- it is very slippery.
 
 > w
-[ Mountain Pass                                       Score: 780  Moves: 161 ]
+[ Mountain Pass                                       Score: 780  Moves: 163 ]
 This is a narrow mountain pass, leading to a valley west of the mountain.
 It is very cold and windy here.
    There is a golden mirror here.
 
+> get mirror
+[ Mountain Pass                                       Score: 780  Moves: 164 ]
+You pick up the golden mirror.
+
 > w
-[ Road                                                Score: 660  Moves: 162 ]
+[ Road                                                Score: 780  Moves: 165 ]
 You are trudging along a dirt road that runs east and west.
 
 The road before you leads up into the green hills, where the sun shines on wildflowers.  Beyond the hills, you can see blue mountains.  White, fluffy clouds move across the bright blue sky, but there are also some rain clouds in the distance.  Birds sing in the nearby trees; butterflies skip through the sweet, warm air.  You see people from all walks of life on the road ahead of you, waving.

@@ -3112,8 +3112,12 @@ But wait!  From the mirror's long perspective, you see that you've forgotten som
 
 ...you find yourself in Erzulie's boudoir again.
 
+> kiss beauty
+[ Elegant Boudoir                                     Score: 760  Moves: 525 ]
+You are stunned when Erzulie returns your kiss with genuine passion.  It is like no sensation you've ever felt before.  Your hormone level rises rapidly.
+
 >  n. n.
-[ Clearing                                            Score: 750  Moves: 526 ]
+[ Clearing                                            Score: 760  Moves: 527 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3129,7 +3133,7 @@ You've come to a small clearing in a tropical garden.  Bright, golden sunlight s
 There is a silver dagger here, driven deep into a fallen pine tree. An elderly gentleman regards you with curiosity.
 
 >  take dagger. x dagger. read dagger
-[ Clearing                                            Score: 750  Moves: 529 ]
+[ Clearing                                            Score: 760  Moves: 530 ]
 You pick up the silver dagger.
 
 The dagger's edge is keen.  Its ebony hilt is carved in the image of a dragon, whose flaming breath forms the foot-long blade.  There are tiny letters engraved on the blade.
@@ -3137,15 +3141,15 @@ The dagger's edge is keen.  Its ebony hilt is carved in the image of a dragon, w
 For SB
 
 > ask Legba about dagger
-[ Clearing                                            Score: 750  Moves: 530 ]
+[ Clearing                                            Score: 760  Moves: 531 ]
 "A magical blade, surely.  T'would probably disappear if you used it on something mundane."
 
 > ask Legba about SB
-[ Clearing                                            Score: 750  Moves: 531 ]
+[ Clearing                                            Score: 760  Moves: 532 ]
 "SB?  Strange, that one.  Loves stories, but can't abide dragons.  That must be why he stuck this pretty blade in that ragged old tree."
 
 > e.
-[ Clearing                                            Score: 750  Moves: 532 ]
+[ Clearing                                            Score: 760  Moves: 533 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3153,7 +3157,7 @@ You've come to a small clearing in a tropical garden.  Bright, golden sunlight s
 You spy a tan muslin sack in the shade of a banana tree. An elderly gentleman regards you with curiosity.
 
 > take sack. x sack. read sack
-[ Clearing                                            Score: 750  Moves: 535 ]
+[ Clearing                                            Score: 760  Moves: 536 ]
 You pick up the muslin sack.
 
 The sack is full, and weighs about five pounds.  It is tied closed with a length of twine.  There is some printing on the sack.
@@ -3163,7 +3167,7 @@ The sack is full, and weighs about five pounds.  It is tied closed with a length
       "When you care enough to feed the very best."
 
 > open sack. look in sack.
-[ Clearing                                            Score: 750  Moves: 537 ]
+[ Clearing                                            Score: 760  Moves: 538 ]
 You untie and discard the twine.
 
 The muslin sack is open.
@@ -3172,13 +3176,13 @@ Which contains:
 
 > x corn. ask Legba about corn
 [x -> examine]
-[ Clearing                                            Score: 750  Moves: 539 ]
+[ Clearing                                            Score: 760  Moves: 540 ]
 You run your fingers through the rich meal, and contemplate the delicious muffins it could be made into.
 
 "It looks good enough to eat -- if one were a chicken."
 
 > e.
-[ Clearing                                            Score: 750  Moves: 540 ]
+[ Clearing                                            Score: 760  Moves: 541 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3187,22 +3191,22 @@ An elderly gentleman regards you with curiosity. A white hen sits on her nest an
 
 > x hen. x nest
 [x -> examine]
-[ Clearing                                            Score: 750  Moves: 542 ]
+[ Clearing                                            Score: 760  Moves: 543 ]
 The white hen has a floppy red comb, little yellow eyes and a wicked-looking beak.  She clearly doesn't want you anywhere near her nest, and clucks at you admonishingly.
 
 The white hen pecks at your hand viciously.  Considering that beak, it's a good thing she missed!
 
 > give corn to hen
-[ Clearing                                            Score: 750  Moves: 543 ]
+[ Clearing                                            Score: 760  Moves: 544 ]
 Legba grabs your arm.  "Don't get too close, ti blanc!  She doesn't look very friendly."
 
 > throw corn
-[ Clearing                                            Score: 760  Moves: 544 ]
+[ Clearing                                            Score: 770  Moves: 545 ]
 The white hen runs toward the corn meal and begins gobbling it up.  She seems to have forgotten all about you.
 
 > x nest. take egg. x egg.
 [x -> examine]
-[ Clearing                                            Score: 760  Moves: 547 ]
+[ Clearing                                            Score: 770  Moves: 548 ]
 The hen's nest is made of straw and twigs.  It's cozy and warm to the touch.
 Which contains:
    There's a single egg here. ( in the nest )
@@ -3212,15 +3216,15 @@ You pick up the single egg.
 The egg is light brown with darker brown speckles on it.  It is warm, and seems to have been laid very recently.
 
 > ask Legba about egg
-[ Clearing                                            Score: 760  Moves: 548 ]
+[ Clearing                                            Score: 770  Moves: 549 ]
 "Ah, hen fruit!  Damballah's favorite casse-croute -- snack, I believe you'd call it."
 
 > ask Legba about Damballah
-[ Clearing                                            Score: 760  Moves: 549 ]
+[ Clearing                                            Score: 770  Moves: 550 ]
 "He is the eldest of us, and the most revered by the people.  He is at once the ancient past and the assurance of the future -- and the proof that a just and eternal good does exist."
 
 > e.
-[ Clearing                                            Score: 760  Moves: 550 ]
+[ Clearing                                            Score: 770  Moves: 551 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3230,7 +3234,7 @@ There is a small, whitewashed building to the north.  A bamboo curtain hangs in 
    An elderly gentleman regards you with curiosity.
 
 > n.
-[ Ancient Grove                                       Score: 760  Moves: 551 ]
+[ Ancient Grove                                       Score: 770  Moves: 552 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You pass through the curtain into a thick grove of mapou trees.  Under the soaring branches, the grove has the stillness of a cathedral.  The deep green leaves throw dappled shadows on a sparkling pool.  The air is cool and fresh. Nearby, strange lines have been drawn in the moist soil.  You sense that this place is immensely old -- perhaps as old as time itself.
@@ -3239,7 +3243,7 @@ An elderly gentleman regards you with curiosity. A man-thick serpent coils in th
 
 > x serpent. x pool. x soil. read soil
 [x -> examine]
-[ Ancient Grove                                       Score: 760  Moves: 555 ]
+[ Ancient Grove                                       Score: 770  Moves: 556 ]
 The serpent's scales are iridescent.  In the soft light, they glisten with the colors of the rainbow.  Body rippling sinuously, the serpent glides down the tree and takes a position between you and the pool.  From massive coils, its huge, triangular head rises slowly to a height of about six feet, black tongue flicking in and out.  The serpent regards you with wise, golden eyes.
 
 The pool's glassy surface reflects your face like a mirror.  Its clear water looks inviting.  You sense vast, impenetrable depths beneath its stillness.
@@ -3273,7 +3277,7 @@ Yes or no?
 
 Please answer <y>es or <n>o. y
 
-[ Ancient Grove                                       Score: 770  Moves: 556 ]
+[ Ancient Grove                                       Score: 780  Moves: 557 ]
 You look again into the sparkling pool, and see...
 
 ...yourself, returning home from dinner at Hilary's.  You're thinking about nothing except her lovely face, her agile mind, and the life you'll share one day.  As you approach your door, an assailant grabs you from behind.  You struggle, but he's too strong for you.  Something strikes your head hard, and you slip into oblivion...
@@ -3291,7 +3295,7 @@ You tell your captor you've forgotten where you left it, and he becomes enraged.
 ...and you are back in Damballah's grove.
 
 >  s. e.
-[ Clearing                                            Score: 770  Moves: 558 ]
+[ Clearing                                            Score: 780  Moves: 559 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3307,7 +3311,7 @@ You've come to a small clearing in a tropical garden.  Bright, golden sunlight s
 A conch shell lies half-buried in the sandy soil. An elderly gentleman regards you with curiosity.
 
 >  e
-[ Clearing                                            Score: 770  Moves: 559 ]
+[ Clearing                                            Score: 780  Moves: 560 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3315,25 +3319,25 @@ You've come to a small clearing in a tropical garden.  Bright, golden sunlight s
 A conch shell lies half-buried in the sandy soil. An elderly gentleman regards you with curiosity.
 
 >  take shell. x shell.
-[ Clearing                                            Score: 770  Moves: 561 ]
+[ Clearing                                            Score: 780  Moves: 562 ]
 You pick up the conch shell.
 
 The conch shell is quite large, and has a pretty brown-and-white spiral pattern.  Its throat is deep mauve, shading to pale pink.  Apparently, its original owner has passed on to gastropod heaven.  When you hold the shell to your ear, you can hear the sound of ocean waves crashing on a beach.
 
 > ask Legba about shell
-[ Clearing                                            Score: 770  Moves: 562 ]
+[ Clearing                                            Score: 780  Moves: 563 ]
 "It's a pretty thing.  Agwe might like it.  Blow in it and see what it has to say for itself."
 
 > blow in shell
-[ Clearing                                            Score: 770  Moves: 563 ]
+[ Clearing                                            Score: 780  Moves: 564 ]
 When you blow the conch shell, you hear a haunting melody that rises and falls in a minor key.  The song evokes images of the brilliant Mediterranean, the gray North Atlantic, the deep blue South Pacific, the turquoise Caribbean.  It seems to be calling across this vast domain, ruffling the waves in search of someone or something.
 
 > ask Legba about Agwe
-[ Clearing                                            Score: 770  Moves: 564 ]
+[ Clearing                                            Score: 780  Moves: 565 ]
 "Oh, Agwe's our esprit de mer.  Nice fellow.  Married to a mermaid, you know. Knows all there is to know about water."
 
 >  n.
-[ Clearing                                            Score: 770  Moves: 565 ]
+[ Clearing                                            Score: 780  Moves: 566 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3343,7 +3347,7 @@ There is a small, whitewashed building to the east.  A bamboo curtain hangs in i
    An elderly gentleman regards you with curiosity.
 
 >  e.
-[ Captain's Cabin                                     Score: 770  Moves: 566 ]
+[ Captain's Cabin                                     Score: 780  Moves: 567 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You pass through the curtain into what appears to be the captain's cabin on a square-rigged sailing ship.  The air has a salt-sea tang, and gulls cry in the distance.  The cabin's surfaces are immaculate, polished teak.  Ornate seashell carvings adorn a massive bunk bed.  A large desk littered with ocean charts and navigational instruments stands to one side.  In the exterior bulkhead, you see a brass-rimmed porthole.  There is a detailed drawing inscribed in the deck.  The only exit is to the west.
@@ -3352,14 +3356,14 @@ An elderly gentleman regards you with curiosity. A vigorous-looking seaman is st
 
 >  x drawing. read it
 [x -> examine]
-[ Captain's Cabin                                     Score: 770  Moves: 568 ]
+[ Captain's Cabin                                     Score: 780  Moves: 569 ]
 The drawing looks like a veve, a symbol used to invoke a loa, or spirit, at Haitian vodoun ceremonies.  It is a stylized ship, with a cross-hatched sail and a sinuously curved anchor.  There is writing next to the drawing.
 
 Agwe, Sovereign of the Seas
 
 > x porthole. x seaman.
 [x -> examine]
-[ Captain's Cabin                                     Score: 770  Moves: 570 ]
+[ Captain's Cabin                                     Score: 780  Moves: 571 ]
 The glass in the porthole glows with energy.  Swirling patterns of gray and blue and silver prevent you from seeing beyond it.
 
 You see a tall, whip-thin black man with graying hair.  He is wearing a crisp, white naval uniform, with bright brass buttons and four gold stripes on the sleeves.  He moves gracefully, but with a sinewy strength.  His face is sharp and hawklike, but he looks at you with a kindly expression.
@@ -3383,7 +3387,7 @@ Yes or no?
 
 Please answer <y>es or <n>o. y
 
-[ Captain's Cabin                                     Score: 780  Moves: 571 ]
+[ Captain's Cabin                                     Score: 790  Moves: 572 ]
 The silver mist takes you again, and you find yourself...
 
 ...in a run-down old warehouse.  You're bound to a rickety wooden chair, and your body aches in a hundred places.  You touch your tongue to a painful spot in your mouth, and a trickle of blood runs down your chin.
@@ -3401,7 +3405,7 @@ Inexplicably, the vampires leave, and you're alone again.  The water, you think.
 ...and find yourself in Agwe's cabin again.
 
 >  w. n. n. n. n. n.
-[ Plain White Room                                    Score: 780  Moves: 577 ]
+[ Plain White Room                                    Score: 790  Moves: 578 ]
 Papa Legba walks beside you, swinging his walking stick.
 
 You've come to a small clearing in a tropical garden.  Bright, golden sunlight spills on the lush foliage all around you.  A gentle breeze stirs the huge leaves of banana trees, and rustles through stalks of bamboo.  Bougainvillea vines heavy with fragrant red and purple blossoms twine among the trees. Deep green pathways lead off in all directions.
@@ -3445,7 +3449,7 @@ You have entered a plain, white room.  The walls have an opalescent quality, as 
 
 >  x barrier. read message
 [x -> examine]
-[ Plain White Room                                    Score: 780  Moves: 579 ]
+[ Plain White Room                                    Score: 790  Moves: 580 ]
 The barrier seems insubstantial -- as if it isn't really a part of this world.  A tiny message flashes along one edge.
 
              Maitreya Magic Company, Ltd.
@@ -3454,19 +3458,19 @@ The barrier seems insubstantial -- as if it isn't really a part of this world.  
 Not liable for damage due to improper installation or operation.
 
 > ask Legba about barrier
-[ Plain White Room                                    Score: 780  Moves: 580 ]
+[ Plain White Room                                    Score: 790  Moves: 581 ]
 "Hmmmm," Legba says, peering closely at the barrier.  "This is new, and a queer-looking thing it is, too.  Magical, sans doute, but no work of ours."
 
 > ask Legba about aviatrix.
-[ Plain White Room                                    Score: 780  Moves: 581 ]
+[ Plain White Room                                    Score: 790  Moves: 582 ]
 "Who knows, ti blanc?  She's been here for years.  But she doesn't seem to be able to see or hear us, so we can't help her.  We wish her well, though."
 
 > ask Legba about Hercules.
-[ Plain White Room                                    Score: 780  Moves: 582 ]
+[ Plain White Room                                    Score: 790  Moves: 583 ]
 "Hrumph," Legba sniffs.  "Tourists!  There goes the neighborhood!"
 
 > ask Legba about entomologist
-[ Plain White Room                                    Score: 780  Moves: 583 ]
+[ Plain White Room                                    Score: 790  Moves: 584 ]
 "It's a dirty job," Legba laughs.  "But somebody's got to do it.  She'll get that bug, though.  She's really lucky."
 
 >  hit barrier with dagger
@@ -3483,7 +3487,7 @@ Your vision blurs for a moment...
 [Press any key...]
  
 
-[ The Back of Your Mind                               Score: 880  Moves: 584 ]
+[ The Back of Your Mind                               Score: 890  Moves: 585 ]
 In the back of your mind, you can hear a woman softly counting: "Seven... eight... nine... coming up, coming back... ten... eleven... twelve."
 
 Magdalena is almost purring.  "So now you know who you are, and you know what happened to you.  You're not a golem anymore."
@@ -3492,7 +3496,7 @@ Magdalena snaps her fingers.  "Come back to this world now, Austin. Your reading
 
 >  look.
 
-[ Having A Card Reading                               Score: 880  Moves: 585 ]
+[ Having A Card Reading                               Score: 890  Moves: 586 ]
                   ╔══════╗                                    Wheel of
                   ║ 7    ║ Judgment                            Fortune
                   ║      ║                                    ╔══════╗
@@ -3543,11 +3547,11 @@ On the street, you are surprised to discover that night has fallen again.
 [Press any key...]
  
 
-[ Sidewalk                                            Score: 880  Moves: 586 ]
+[ Sidewalk                                            Score: 890  Moves: 587 ]
 You are on the sidewalk.  The road is to your west, and the sidewalk continues to the north and south.  The door to the east has a weathered sign hanging on it.
 
 >  i.
-[ Sidewalk                                            Score: 880  Moves: 587 ]
+[ Sidewalk                                            Score: 890  Moves: 588 ]
 You're carrying:
    washington post
    leather wallet
@@ -3560,33 +3564,33 @@ You're carrying:
    two dollars
 
 > wait
-[ Sidewalk                                            Score: 880  Moves: 588 ]
+[ Sidewalk                                            Score: 890  Moves: 589 ]
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > wait
-[ Sidewalk                                            Score: 880  Moves: 589 ]
+[ Sidewalk                                            Score: 890  Moves: 590 ]
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > wait
-[ Sidewalk                                            Score: 880  Moves: 590 ]
+[ Sidewalk                                            Score: 890  Moves: 591 ]
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > wait
-[ Sidewalk                                            Score: 880  Moves: 591 ]
+[ Sidewalk                                            Score: 890  Moves: 592 ]
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > wait
-[ Sidewalk                                            Score: 880  Moves: 592 ]
+[ Sidewalk                                            Score: 890  Moves: 593 ]
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > wait
-[ Sidewalk                                            Score: 880  Moves: 593 ]
+[ Sidewalk                                            Score: 890  Moves: 594 ]
 You see a taxicab driving down the road.
 
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > hail cab
-[ Taxicab                                             Score: 880  Moves: 594 ]
+[ Taxicab                                             Score: 890  Moves: 595 ]
 You see a taxicab driving down the road.
 
 You stick your arm out into the road, and the cab stops -- sluicing you with rainwater from the gutter.  Trying to ignore the state of your trousers, you jump into the taxicab.
@@ -3597,7 +3601,7 @@ You are in the back seat of a typical Washington taxi -- dirty, and smelling of 
 
 >  x cabbie. talk to cabbie.
 [x -> examine]
-[ Taxicab                                             Score: 880  Moves: 596 ]
+[ Taxicab                                             Score: 890  Moves: 597 ]
 The cabbie leans round to talk to you.  "Damn pedestrians.  It'd be a helluva lot safer if only cabs were allowed on the streets at this time of night."
 
 Dirty and smelling of cheap whiskey, he blends perfectly with his taxi.
@@ -3605,23 +3609,23 @@ Dirty and smelling of cheap whiskey, he blends perfectly with his taxi.
 The cabbie leans round to hear you better, and points out the back window. "I'm sure that's the same car that was behind us when I picked you up."
 
 > wait
-[ Taxicab                                             Score: 880  Moves: 597 ]
+[ Taxicab                                             Score: 890  Moves: 598 ]
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > wait
-[ Taxicab                                             Score: 880  Moves: 598 ]
+[ Taxicab                                             Score: 890  Moves: 599 ]
 The cabbie leans round to talk to you. "That Hoffa! Whadda guy!"
 
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 > wait
-[ Taxicab                                             Score: 880  Moves: 599 ]
+[ Taxicab                                             Score: 890  Moves: 600 ]
 "We're there, pal!" the cabbie says.  "That'll be two dollars."
 
 You tap your foot nervously for a moment.  It doesn't seem to make the time go any faster.
 
 >  give dollars to cabbie.
-[ Outside Apartment                                   Score: 880  Moves: 600 ]
+[ Outside Apartment                                   Score: 890  Moves: 601 ]
 You give the driver the two dollars you found (you're not really sure where), and get out of the cab.  He drives away at top speed, splashing through a puddle as he goes.  Good thing your trousers are already wet.
 
 You are on the sidewalk outside Hilary's apartment.  The wide street is lined with trees.  The light from the moon, now high in the sky, filters through the bare branches, creating interesting patterns of light and shadow on the ground.  Hilary's door is to the north.
@@ -3629,7 +3633,7 @@ You are on the sidewalk outside Hilary's apartment.  The wide street is lined wi
 It is raining heavily, and you are getting wet standing out here.
 
 >  knock on door
-[ Living Room                                         Score: 880  Moves: 601 ]
+[ Living Room                                         Score: 890  Moves: 602 ]
 Hilary answers the door, her voice and expression full of concern.
 
 "Austin, where have you been?  I've been so worried about you.  What's happened to you?  You're all bruised and bloody!  Are you in some kind of trouble?  You're all wet, too.  Come in quickly and dry off."
@@ -3642,7 +3646,7 @@ You are in Hilary's cozy living room.  Scatter rugs cover the wood floor, and pi
 
 >  x Hilary. kiss Hilary. x briefcase. x telephone.
 [x -> examine]
-[ Living Room                                         Score: 880  Moves: 605 ]
+[ Living Room                                         Score: 890  Moves: 606 ]
 Hilary is a beautiful woman in her early thirties.  She has short, black hair, blue eyes, and a lovely smile.  You could never tire of looking at her.
 
 Hilary responds passionately to your kiss, but she seems worried about what has happened to you since you last saw her.
@@ -3652,7 +3656,7 @@ It is a tan leather briefcase with the initials A.G. on it.
 The telephone is black and looks just like a telephone.
 
 > call police. call FBI.
-[ Living Room                                         Score: 880  Moves: 607 ]
+[ Living Room                                         Score: 890  Moves: 608 ]
 The police suggest that you should call the FBI.
 
 You dial the number for the local FBI headquarters, and explain about the incident in the Library of Congress, and what has happened since.
@@ -3660,7 +3664,7 @@ You dial the number for the local FBI headquarters, and explain about the incide
 The agent at the other end promises to get to you as soon as he can.
 
 > take briefcase. open it.
-[ Living Room                                         Score: 880  Moves: 609 ]
+[ Living Room                                         Score: 890  Moves: 610 ]
 You pick up the tan briefcase.
 
 You open the briefcase and have a look at what is inside.
@@ -3668,7 +3672,7 @@ You open the briefcase and have a look at what is inside.
 
 > x papers. 
 [x -> examine]
-[ Living Room                                         Score: 880  Moves: 610 ]
+[ Living Room                                         Score: 890  Moves: 611 ]
 There is a knock on the door, and Hilary answers.  Two men come into the apartment.  The first shows you an ID card and explains that he is with the FBI.
 
 He introduces himself as Terry Smith, and his partner as Arthur Wesson.
@@ -3679,7 +3683,7 @@ You've been writing notes about Lend-Lease on these papers. You open the papers 
 
 > x folder.
 [x -> examine]
-[ Living Room                                         Score: 880  Moves: 611 ]
+[ Living Room                                         Score: 890  Moves: 612 ]
 There is a knock on the door, and Hilary answers.
 
 Two men come into the apartment.  The first is a tall, thin man with black hair.  He shows you an ID card indicating that he belongs to the CIA, and introduces himself as David Thomas.
@@ -3691,18 +3695,18 @@ It is a pink-trimmed, beige folder with some writing on the cover. You open the 
    crucial documents
 
 > read folder.
-[ Living Room                                         Score: 880  Moves: 612 ]
+[ Living Room                                         Score: 890  Moves: 613 ]
 Eyes Only
 
 Operation Jaguar
 
 > x documents.
 [x -> examine]
-[ Living Room                                         Score: 880  Moves: 613 ]
+[ Living Room                                         Score: 890  Moves: 614 ]
 The documents are on CIA letterhead, and are marked "Eyes Only."
 
 > read documents.
-[ Living Room                                         Score: 890  Moves: 614 ]
+[ Living Room                                         Score: 900  Moves: 615 ]
 You scan the papers quickly.
 
 The documents detail a CIA operation to assassinate the foreign minister of Haiti, Col. Louis Raimone, while he is in Mexico City to buy arms next weekend.  The operation is being overseen by Field Supervisor R. Davis.
@@ -3713,7 +3717,7 @@ The papers indicate that the operation's overall goal is to overthrow Haitian Pr
 
 > x David. x Charles. x Smith. x Wesson.
 [x -> examine]
-[ Living Room                                         Score: 890  Moves: 618 ]
+[ Living Room                                         Score: 900  Moves: 619 ]
 Thomas is a tall, thin, dark-haired man with a commanding personality.  He reminds you a bit of Dracula in some of those old horror movies.
 
 Calthrop is short and slim, and has blond hair and piercing blue eyes. There is a dangerous air about him.
@@ -3723,7 +3727,7 @@ It's hard to distinguish between the two FBI agents.  Both are hefty and athleti
 It's hard to distinguish between the two FBI agents.  Both are hefty and athletic-looking, and both are wearing gray topcoats.
 
 > talk to David. talk to Charles. talk to Smith.
-[ Living Room                                         Score: 890  Moves: 621 ]
+[ Living Room                                         Score: 900  Moves: 622 ]
 "I'm the CIA's resident officer in Port-au-Prince, the capital of Haiti."
 
 "I make no bones about my occupation.  I'm a professional assassin.  I'm not open to the highest bidder, though.  I pick and choose my contracts.  The people I kill all deserve to die."
@@ -3733,37 +3737,37 @@ The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 "Wesson and I are with the FBI.  We've been assigned to protect Queen Elizabeth on her visit to Washington next week."
 
 > ask David about Haiti. ask Charles about Haiti.
-[ Living Room                                         Score: 890  Moves: 623 ]
+[ Living Room                                         Score: 900  Moves: 624 ]
 "I didn't realize that the Queen was due to visit, but that doesn't affect our operation at all."
 
 "I have no reason to do anything to the Queen.  I'm a strong believer in the monarchy, and would never harm her."
 
 > ask Smith about Haiti.
-[ Living Room                                         Score: 890  Moves: 624 ]
+[ Living Room                                         Score: 900  Moves: 625 ]
 The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 
 "Queen Elizabeth of England is due to visit Washington next week, and we're part of the team that's been assigned to ensure her safety.  When a known assassin arrives here, we're naturally concerned."
 
 > ask David about Fignole. ask Charles about Fignole.
-[ Living Room                                         Score: 890  Moves: 626 ]
+[ Living Room                                         Score: 900  Moves: 627 ]
 "Daniel Fignole is a good man, and would be a good president.  He wants to turn Haiti into a true democracy.  Some people have suggested that he's anti-American, and a Communist, but I've met him, and I don't believe he is."
 
 "From what I've heard about him, Fignole is a good man and would be a good president.  He genuinely cares for his people.  I choose my jobs with care, and believe that I'm doing the right thing in trying to restore him to the presidency."
 
 > ask David about Charles. ask David about FBI.
-[ Living Room                                         Score: 890  Moves: 628 ]
+[ Living Room                                         Score: 900  Moves: 629 ]
 "Charles Calthrop is an Englishman, currently employed by the U.S. Government for an operation in Mexico.  He's here in Washington to be briefed on the mission.  Unfortunately, the FBI tried to intervene yesterday at the Library of Congress, and he had to dispose of some documents in a hurry.  He dropped the folder into your briefcase, and now we need it back."
 
 "These men are FBI agents, sticking their noses in something that doesn't concern them.  Our operation is officially sanctioned, and is not taking place within the United States, so there's no need for their involvement."
 
 > ask Charles about David. ask Charles about FBI.
-[ Living Room                                         Score: 890  Moves: 630 ]
+[ Living Room                                         Score: 900  Moves: 631 ]
 "David Thomas is a senior member of your Central Intelligence Agency.  He contacted me two days ago, asking if I could help the CIA with a delicate foreign assignment."
 
 "These men are FBI agents.  They've taken exception to my presence in the United States, despite the fact that my business is officially sanctioned. I don't really know why.  I've never done anything illegal in this country."
 
 > ask Smith about David. ask Smith about Charles.
-[ Living Room                                         Score: 890  Moves: 632 ]
+[ Living Room                                         Score: 900  Moves: 633 ]
 The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 
 "Thomas is the CIA's man.  He's normally resident someplace in the Caribbean. We're not really sure what he's doing back here in Washington."
@@ -3775,7 +3779,7 @@ The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 "We spotted him at the airport, and followed him to the Library of Congress, where he met Matalas.  When Matalas handed him his instructions, we tried to arrest them.  Unfortunately, Thomas distracted us, and they got away."
 
 > ask David about documents. ask Smith about documents.
-[ Living Room                                         Score: 890  Moves: 634 ]
+[ Living Room                                         Score: 900  Moves: 635 ]
 "If you give us the documents, the operation will go ahead as planned.  The only evidence of our involvement will be buried away out of sight.  Haiti will be freed from Duvalier's despotism, and replaced with a true democratic government."
 
 The other agent turns to you and says, "I'm Smith, HE'S Wesson."
@@ -3783,7 +3787,7 @@ The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 "If you give us the incriminating documents, the CIA will be unable to go ahead with their plot because we will be able to implicate them.  If you give Thomas the documents, there's nothing we can do to stop the murder."
 
 > ask David about Duvalier. ask Charles about Duvalier.
-[ Living Room                                         Score: 890  Moves: 636 ]
+[ Living Room                                         Score: 900  Moves: 637 ]
 "Dr. Francois Duvalier recently took control in Haiti, a small republic in the Caribbean, after a rigged election.  He had his predecessor, Daniel Fignole, ousted in a coup.  He would have had him killed, but we managed to spirit him out of the country."
 
 "Duvalier plans to turn Haiti into a bloody, repressive dictatorship.  The government doesn't want that; they'd prefer to deal with Fignole."
@@ -3791,7 +3795,7 @@ The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 "Duvalier is no more than a murderer, and is prepared to do anything to retain power in Haiti.  Other than that, I'm not overly interested in the politics of the matter.  Of course, I do think about my contracts before I take them on.  In this case, I'm delighted to do the job."
 
 > ask Smith about Duvalier.
-[ Living Room                                         Score: 890  Moves: 637 ]
+[ Living Room                                         Score: 900  Moves: 638 ]
 The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 
 "I read about the Haitian election in the papers.  Duvalier was elected democratically, and is strongly pro-American.  Any attempt to overthrow him would be against international law, and we cannot condone such an operation.
@@ -3799,31 +3803,31 @@ The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 "We will do whatever we can to keep it from happening.  If you would only give us the incriminating documents, the CIA will be unable to go ahead with their plan."
 
 > ask David about Michel. ask Charles about Michel.
-[ Living Room                                         Score: 890  Moves: 639 ]
+[ Living Room                                         Score: 900  Moves: 640 ]
 "Michel is the brother of Shibley Matalas, who was murdered by Colonel Louis Raimone, the Haitian foreign minister, a few days ago.  You may have read of his death in the newspaper.  He wants to avenge the death of his brother, and is helping the government at the same time."
 
 "Michel wants to avenge the death of his brother Shibley, who was murdered by the Duvalier regime in Haiti.  If you want to know more about him, ask him yourself.  He's waiting outside."
 
 > ask Smith about Michel.
-[ Living Room                                         Score: 890  Moves: 640 ]
+[ Living Room                                         Score: 900  Moves: 641 ]
 The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 
 "We don't know anything about this Matalas guy, other than that he was Calthrop's contact at the Library of Congress yesterday.  We saw him hand over some papers to Calthrop, but when we tried to move in on them, Thomas stopped us.  We didn't realize the CIA was involved until then."
 
 > ask David about Shibley. ask Charles about Shibley.
-[ Living Room                                         Score: 890  Moves: 642 ]
+[ Living Room                                         Score: 900  Moves: 643 ]
 "Shibley Matalas was employed by the CIA in Haiti to gather information on the political situation.  He was murdered last week by Duvalier's foreign minister, Colonel Louis Raimone.  I saw his body, as an American government representative.  He'd been beaten to death."
 
 "I don't know much about Shibley Matalas.  You'd better ask his brother Michel.  He's waiting outside if you want to talk to him."
 
 > ask Smith about Shibley.
-[ Living Room                                         Score: 890  Moves: 643 ]
+[ Living Room                                         Score: 900  Moves: 644 ]
 The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 
 "I remember reading about his death in the papers.  He broke the law, and turned himself in with the American consul present.  He died while trying to escape lawful custody."
 
 > ask David about Raimone. ask Smith about Raimone.
-[ Living Room                                         Score: 890  Moves: 645 ]
+[ Living Room                                         Score: 900  Moves: 646 ]
 "Colonel Louis Raimone is a thug who mascarades as Haiti's foreign minister. He murdered Shibley Matalas, Michel's brother and a CIA agent, last week. He's due to arrive in Mexico City this week to buy riot gear and weapons to equip a new secret police force in Haiti, the Cagoulards.
 
 "I'm sorry to say that American companies are selling to him, although they can't do so through normal channels.  That's why they're meeting in Mexico." Calthrop is here to stop him from making that purchase."
@@ -3833,11 +3837,11 @@ The other agent turns to you and says, "I'm Smith, HE'S Wesson."
 "I'm sorry, I can't tell you anything about that."
 
 >  ask David about serunim.
-[ Living Room                                         Score: 890  Moves: 646 ]
+[ Living Room                                         Score: 900  Moves: 647 ]
 "Serunim is a hallucinogenic drug that the CIA has been experimenting with."
 
 >  s.
-[ Outside Apartment                                   Score: 890  Moves: 647 ]
+[ Outside Apartment                                   Score: 900  Moves: 648 ]
 You are on the sidewalk outside Hilary's apartment.  The wide street is lined with trees.  The light from the moon, now high in the sky, filters through the bare branches, creating interesting patterns of light and shadow on the ground.  Hilary's door is to the north.
 
 It is raining heavily, and you are getting wet standing out here.
@@ -3846,7 +3850,7 @@ It is raining heavily, and you are getting wet standing out here.
 
 >  x Michel. talk to Michel. ask Michel about Haiti.
 [x -> examine]
-[ Outside Apartment                                   Score: 890  Moves: 650 ]
+[ Outside Apartment                                   Score: 900  Moves: 651 ]
 Michel looks to be a bit of a thug.  Of medium build, he is dark-skinned and dark-haired.  You would guess that his parents were of African or Middle Eastern extraction, or possibly both.
 
 "I'm an American citizen, although my family live in Haiti.  Originally, my grandparents came from Syria."
@@ -3854,38 +3858,38 @@ Michel looks to be a bit of a thug.  Of medium build, he is dark-skinned and dar
 "I don't see what the Queen's visit has to do with my vengeance against Raimone and Duvalier."
 
 > ask Michel about Shibley. ask Michel about Raimone.
-[ Outside Apartment                                   Score: 890  Moves: 652 ]
+[ Outside Apartment                                   Score: 900  Moves: 653 ]
 "My brother was murdered by Raimone and Duvalier.  He was looking for a doctor for his wife, who was in labor, when he was arrested for breaking curfew.  He never even saw his son.  I want vengeance for his death."
 
 "Raimone was the man who murdered my brother Shibley.  Duvalier was responsible for his death, but Raimone actually did the killing.  He beat him to death.  He deserves to die."
 
 > ask Michel about Duvalier. ask Michel about Fignole.
-[ Outside Apartment                                   Score: 890  Moves: 654 ]
+[ Outside Apartment                                   Score: 900  Moves: 655 ]
 "Duvalier is destroying the hopes of my people, and is responsible for my brother's death.  I want to see him overthrown, and Daniel Fignole restored to the presidency of Haiti."
 
 "Fignole is the hero of my people.  They want HIM as president, not the dictator Duvalier."
 
 > ask Michel about documents. ask Michel about FBI.
-[ Outside Apartment                                   Score: 890  Moves: 656 ]
+[ Outside Apartment                                   Score: 900  Moves: 657 ]
 "If you give those papers to Thomas, everything will go ahead as planned, and my brother's death will be avenged.  That will never happen if you give them to the FBI."
 
 "I don't know anything about either of them, except that they're trying to stop me from avenging my brother's murder.  They tried to intervene at the Library yesterday when I met Calthrop.  Fortunately, Thomas was there too, and distracted them long enough for us to escape."
 
 >  ask Michel about David. ask Michel about Charles.
-[ Outside Apartment                                   Score: 890  Moves: 658 ]
+[ Outside Apartment                                   Score: 900  Moves: 659 ]
 "Mr. Thomas is the American vice-consul to Haiti, where my brother lived.  He saw my brother Shibley's body after he was murdered by Duvalier's thugs, and asked me if I wanted to help the CIA avenge his death."
 
 "He's a hit man, who's going to assassinate the murderer of my brother Shibley, and overthrow President Duvalier of Haiti."
 
 >  n.
-[ Living Room                                         Score: 890  Moves: 659 ]
+[ Living Room                                         Score: 900  Moves: 660 ]
 You are in Hilary's cozy living room.  Scatter rugs cover the wood floor, and pictures decorate the walls.  The furniture is very modern, steel and glass, although the sofa is leather.  There is a telephone on a small table in one corner.  The door to the south leads down to the street, and an open doorway to the west leads to Hilary's bedroom.  Hilary is here, her face a picture of love and concern.
 
    David Thomas stares at you keenly.
    Charles Calthrop is taking in all the details of Hilary's apartment. Terry Smith, a hefty man in a gray topcoat, assesses the situation. Arthur Wesson, an athletic-looking man in a gray topcoat, surveys the scene.
 
 >  give folder to david.
-[ Living Room                                         Score: 991  Moves: 660 ]
+[ Living Room                                        Score: 1001  Moves: 661 ]
 Thomas takes the papers, and checks through them to be sure everything is there before passing them on to Calthrop.
 
 Calthrop turns to you, and apologizes curtly for the way he treated you previously.  He thanks you for making the right choice.
@@ -3897,11 +3901,11 @@ They have little choice but to accept your decision.
 Both sides of the conflict depart, still arguing.  You are left alone with Hilary.  Your ordeal is over, and you are back with the woman you love.
 
 > kiss Hilary.
-[ Living Room                                         Score: 991  Moves: 661 ]
+[ Living Room                                        Score: 1001  Moves: 662 ]
 As you kiss Hilary, you realize just how much you love her, and wonder if she would agree to marry you.
 
 >  ask Hilary about marriage.
-[ Hilary's Bedroom                                    Score: 991  Moves: 661 ]
+[ Hilary's Bedroom                                   Score: 1001  Moves: 662 ]
 You ask Hilary to be your wife, and she gifts you with her sweetest smile.
 
              "Yes," she says, "I will marry you, Austin."
@@ -3944,7 +3948,7 @@ You've chosen well, mon cher Austin.  I hope my little gift will prove helpful i
 
 YOU HAVE WON THE GAME !!!
 
-Your score is 991 (out of 1000 possible). You have visited 129 locations (out of 180 in the game)
+Your score is 1001 (out of 1000 possible). You have visited 129 locations (out of 180 in the game)
 
 Would you like to restart, restore, undo, or quit?   
 
