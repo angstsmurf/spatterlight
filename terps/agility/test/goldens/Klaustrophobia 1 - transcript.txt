@@ -3020,12 +3020,59 @@ The noise and bustle is overwhelming.  The Concourse is to your east.
 [ Arrival Gate                                        Score: 266  Moves: 428 ]
 You put the fish in your ear.
 
-> limp
+> e
 [ Arrival Gate                                        Score: 266  Moves: 429 ]
 An airport tram appears out of the crowd.
 
+> e
+The tram goes on down the concourse
+
+[ Gate 17                                             Score: 266  Moves: 430 ]
+You are in a maze of twisty little passages all alike (oops..wrong game).....
+
+You are in a wave of busy little passengers all alike..
+
+> se
+[ Junction                                            Score: 266  Moves: 431 ]
+You are in a wave of busy little passengers all alike..
+
+> e
+[ Junction                                            Score: 266  Moves: 432 ]
+An airport tram appears out of the crowd.
+
+> e
+[ Junction                                            Score: 266  Moves: 433 ]
+The tram goes on down the concourse
+
+You are in a wave of busy little passengers all alike..
+
+> n
+[ Junction                                            Score: 266  Moves: 434 ]
+You are in a wave of busy little passengers all alike..
+   There is an AATM here.
+
+> put paass in slot
+[ Junction                                            Score: 266  Moves: 435 ]
+     Your paass slides into the slot
+
+> put stub in slot
+[ Junction                                            Score: 266  Moves: 436 ]
+     Your stub slides into the slot
+
+> push 2
+[ Junction                                            Score: 266  Moves: 437 ]
+An airport tram appears out of the crowd.
+
+> push 2
+[ Junction                                            Score: 266  Moves: 438 ]
+A message flashes on the screen.
+
+              You have a total of 6500 AAirPAAss miles.
+
+     Your AAirPAAss slides out of the slot
+
 > limp
-[ On the Tram                                         Score: 291  Moves: 430 ]
+[ On the Tram                                         Score: 291  Moves: 439 ]
 The tram screeches to a stop.
 
 The driver says - Here, let me help you. He takes your bag and clears a seat for you on the cart.
@@ -3035,8 +3082,12 @@ You are sitting on a tram at O'Hare Airport
 The driver asks - What gate are you going to ?
                       (Just answer GATE ...)
 
+> limp
+[ On the Tram                                         Score: 291  Moves: 440 ]
+You're already on the tram.  You don't need to fake it anymore !
+
 > goto 23
-[ Gate 23                                             Score: 291  Moves: 431 ]
+[ Gate 23                                             Score: 291  Moves: 441 ]
 The tram takes off down the concourse.  You smile graciously at all the passengers toiling along on foot.  After a brief stop at the rest rooms for those in need.  The tram delivers you to gate 23.
 
 The driver helps you off the tram, gives you your bag and drives away.
@@ -3047,76 +3098,82 @@ You are in a wave of busy little passengers all alike..
    There is an AABPM here.
 
 > sw
-[ Gate 22                                             Score: 291  Moves: 432 ]
+[ Gate 22                                             Score: 291  Moves: 442 ]
 You are in a wave of busy little passengers all alike..
 
 > sw
-[ Junction                                            Score: 291  Moves: 433 ]
+[ Junction                                            Score: 291  Moves: 443 ]
 You are in a wave of busy little passengers all alike..
 
 > nw
-[ Little Hall                                         Score: 291  Moves: 434 ]
+[ Little Hall                                         Score: 291  Moves: 444 ]
 You are in a little hall.
    There is a door here.
 
 > open door
-[ Little Hall                                         Score: 291  Moves: 435 ]
+[ Little Hall                                         Score: 291  Moves: 445 ]
 You have opened the door.
 
 > in
-[ Women's Restroom                                    Score: 291  Moves: 436 ]
+[ Women's Restroom                                    Score: 291  Moves: 446 ]
 This is the women's room.  There are lots of women here, some putting on
 makeup, some combing their hair and some using the facilities.  While you
 are here, you do all of the above.
    This is a rental car coupon
 
 > get coupon
-[ Women's Restroom                                    Score: 291  Moves: 437 ]
+[ Women's Restroom                                    Score: 291  Moves: 447 ]
 You pick up the rental coupon.
 
 > out
-[ Little Hall                                         Score: 291  Moves: 438 ]
+[ Little Hall                                         Score: 291  Moves: 448 ]
 You are in a little hall.
    There is a door here.
 
 > se
-[ Junction                                            Score: 291  Moves: 439 ]
+[ Junction                                            Score: 291  Moves: 449 ]
 You are in a wave of busy little passengers all alike..
 
 > ne
-[ Gate 22                                             Score: 291  Moves: 440 ]
+[ Gate 22                                             Score: 291  Moves: 450 ]
 You are in a wave of busy little passengers all alike..
 
 > ne
-[ Gate 23                                             Score: 291  Moves: 441 ]
+[ Gate 22                                             Score: 291  Moves: 451 ]
+An airport tram appears out of the crowd.
+
+> ne
+[ Gate 23                                             Score: 291  Moves: 452 ]
+The tram goes on down the concourse
+
 You are in a wave of busy little passengers all alike..
    There is an AABPM here.
 
 > put ticket in slot
-[ Departure Lounge                                    Score: 316  Moves: 442 ]
+[ Departure Lounge                                    Score: 316  Moves: 453 ]
 You put ticket for your next flight in the slot on the AAPBM.  It is sucked down the slot and the little gate opens up. You walk through to the Departure Lounge.  As you pass the gate, your boarding stub pops out of the slot on the other end of the AAPBM.  You take the stub.
 
 You sit down in the departure lounge and wait for your flight to be called.
    There is a group of SPWA members
 
 > wait
-[ Departure Lounge                                    Score: 316  Moves: 443 ]
+[ Departure Lounge                                    Score: 316  Moves: 454 ]
 Time passes...
 
 > wait
-[ Departure Lounge                                    Score: 316  Moves: 444 ]
+[ Departure Lounge                                    Score: 316  Moves: 455 ]
 Time passes...
 
 > wait
-[ Departure Lounge                                    Score: 316  Moves: 445 ]
+[ Departure Lounge                                    Score: 316  Moves: 456 ]
 Time passes...
 
 > wait
-[ Departure Lounge                                    Score: 316  Moves: 446 ]
+[ Departure Lounge                                    Score: 316  Moves: 457 ]
 Time passes...
 
 > wait
-[ Departure Lounge                                    Score: 316  Moves: 447 ]
+[ Departure Lounge                                    Score: 316  Moves: 458 ]
 Time passes...
 
 > wait
@@ -3126,7 +3183,7 @@ You proceed down the jetway, board your flight and find your seAAt.
 
 [Press any key...]
 
-[ Your Seat in the plAAne                             Score: 316  Moves: 448 ]
+[ Your Seat in the plAAne                             Score: 316  Moves: 459 ]
 You are flying from Chicago to New York.  Your seAAt is located near the front of the plane.  Your bag is stowed under the seAAt in front of you.  Most of the other passengers are either reading or napping, except the party crowd in front of you.
 
 You are sitting in your seat in the plane.  There are three buttons on your
@@ -3138,18 +3195,18 @@ armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
        There is a plastic wafer here. (Inside button panel)
 
 > open pocket
-[ Your Seat in the plAAne                             Score: 316  Moves: 449 ]
+[ Your Seat in the plAAne                             Score: 316  Moves: 460 ]
 You have opened the pocket.
 Inside, you see the following:
    There is an AAirline mAAgAAzine here
    There is a sicksAAck here
 
 > read maagaazine
-[ Your Seat in the plAAne                             Score: 316  Moves: 450 ]
+[ Your Seat in the plAAne                             Score: 316  Moves: 461 ]
 You start to read an article in AAir-Lines, but you can't concentrate, so you put it back in the seAAt pocket
 
 > unbuckle seaatbelt
-[ AAisle of the plAAne                                Score: 316  Moves: 451 ]
+[ AAisle of the plAAne                                Score: 316  Moves: 462 ]
 You unbuckle the seAAtbelt and stand up in the aisle
 
 Your are standing in the aaisle of the plane by your seat.  A rowdy party blocks your movement up the aaisle to the north.  The restrooms are to the south.
@@ -3260,7 +3317,7 @@ Bambi is standing in the middle of the AAisle, holding three sacks; a yellow sac
  WHICH SACK CONTAINS THE GOO DOODLES ?
 
 yellow
-[ Arrival Gate                                        Score: 336  Moves: 452 ]
+[ Arrival Gate                                        Score: 336  Moves: 463 ]
 Incredible - you got it right.  Of course, any idiot could have figured that out.....
 
 Congratulations, you've passed all the SPWA tests.  You are not only made an honorary member, but Ralphie-Poo gives you an official SPWA joy buzzer, complete with battery pack. The SPWA members are all so plastered at this point, that they don't really care whether you passed all the tests or not.  They break out the SNARFEMS and really begin to party hearty.  The rest of the flight passes in an alcoholic haze.   The next thing you remember is being handed your bag by Ralphie and stumbling off the plane surrounded by your new found friends.
@@ -3272,17 +3329,17 @@ the south.
    A uniformed GAAte AAttendAAnt is here
 
 > open buzzer
-[ Arrival Gate                                        Score: 336  Moves: 453 ]
+[ Arrival Gate                                        Score: 336  Moves: 464 ]
 You have opened the buzzer.
 Inside, you see the following:
    battery pack
 
 > get battery
-[ Arrival Gate                                        Score: 346  Moves: 454 ]
+[ Arrival Gate                                        Score: 346  Moves: 465 ]
 You pick up the battery pack.
 
 > open bag
-[ Arrival Gate                                        Score: 346  Moves: 455 ]
+[ Arrival Gate                                        Score: 346  Moves: 466 ]
 You have opened the bag.
 Inside, you see the following:
    your wallet
@@ -3307,7 +3364,7 @@ Inside, you see the following:
    rerebooked ticket
 
 > show ticket to aattendaant
-[ Arrival Gate                                        Score: 351  Moves: 456 ]
+[ Arrival Gate                                        Score: 351  Moves: 467 ]
 RAAndi tells you
 
            - You need to tAAke AA tAAxi cAAb from here to EWR to cAAtch
@@ -3318,22 +3375,38 @@ RAAndi tells you
 She gives you the chit.
 
 > s
-[ Concourse                                           Score: 351  Moves: 457 ]
+[ Concourse                                           Score: 351  Moves: 468 ]
 You are in the main concourse at LaGuardia Airport.  The exit door is to the
 west.
    There is an AATM here.
 
+> put paass in slot
+[ Concourse                                           Score: 351  Moves: 469 ]
+     Your paass slides into the slot
+
+> put stub in slot
+[ Concourse                                           Score: 351  Moves: 470 ]
+     Your stub slides into the slot
+
+> push 2
+[ Concourse                                           Score: 351  Moves: 471 ]
+A message flashes on the screen.
+
+              You have a total of 7500 AAirPAAss miles.
+
+     Your AAirPAAss slides out of the slot
+
 > w
-[ Curbside                                            Score: 351  Moves: 458 ]
+[ Curbside                                            Score: 351  Moves: 472 ]
 You are in front of LaGuardia Airport.
    There is a slot in the wall. There is a taxi cab here. ( at the curb )
 
 > put envelope in slot
-[ Curbside                                            Score: 376  Moves: 459 ]
+[ Curbside                                            Score: 376  Moves: 473 ]
 You put the envelope in the mail slot........
 
 > in
-[ In a Taxi                                           Score: 376  Moves: 459 ]
+[ In a Taxi                                           Score: 376  Moves: 473 ]
 As you get in the cab, the back door slams shut behind you and the driver screeches away from the curb.
 
 You are in the backseat of a taxi cab, driving around Manhattan.  There are
@@ -3348,10 +3421,10 @@ The cabbie says
                  - You don't happen to have a spare babel fish, do you ?
           --- HIT ANY KEY ---
 
-[ In a Taxi                                           Score: 376  Moves: 460 ]
+[ In a Taxi                                           Score: 376  Moves: 474 ]
 
 > give fish to driver
-[ In a Taxi                                           Score: 391  Moves: 461 ]
+[ In a Taxi                                           Score: 391  Moves: 475 ]
 He takes the fish and puts it in his ear
 
                - Thank you !!! You don't know how miserable I've been
@@ -3366,7 +3439,7 @@ He rattles on for some time, but finally ask you
                  Now, where do you want to go ??
 
 > show chit to driver
-[ In front of EWR                                     Score: 396  Moves: 462 ]
+[ In front of EWR                                     Score: 396  Moves: 476 ]
 The driver takes the chit and reads it.  He nods knowingly...
 
             - Ah, EWR
@@ -3377,12 +3450,12 @@ The cab drops you off in front of the airport and speeds back to New York.
 You are in front of Newark Airport.  You sure hope this is where you want to be .... Cars are driving up and dropping off passengers, while others pick up friends or relatives.  People are surging in and out of the doors to the east
 
 > e
-[ Main Lobby at EWR                                   Score: 396  Moves: 463 ]
+[ Main Lobby at EWR                                   Score: 396  Moves: 477 ]
 This is the main lobby at EWR.  The gates are to the east, past security.
    There is a monitor here.
 
 > read monitor
-[ Main Lobby at EWR                                   Score: 396  Moves: 464 ]
+[ Main Lobby at EWR                                   Score: 396  Moves: 478 ]
               FLT     GATE      DEST             ETD        STATUS
              -----    ----      -----------    -------      ------
              8065      A5       LAX             5:10 PM     BOARDING
@@ -3392,14 +3465,14 @@ This is the main lobby at EWR.  The gates are to the east, past security.
              7654      C1       BDL             6:35 PM     ON TIME
 
 > e
-[ Security at EWR                                     Score: 396  Moves: 465 ]
+[ Security at EWR                                     Score: 396  Moves: 479 ]
 This is the security checkpoint.  Only ticketed passengers can proceed past the
 gate.  There is an X-ray machine here and a metal detector gate.  The concourse
 is to the west and the gates are to the east.
    There is a security agent standing by the gate
 
 > show ticket to agent
-[ Main Concourse                                      Score: 396  Moves: 466 ]
+[ Main Concourse                                      Score: 396  Moves: 480 ]
 He checks your ticket and returns it. After inspecting your bag, he lets you through the gate.
 
          - You better hurry, your flight is boarding right now...
@@ -3411,7 +3484,7 @@ You take the security agent's advice and start running down the concourse to you
 
 [Press any key...]
 
-[ Your Seat in the plAAne                             Score: 396  Moves: 467 ]
+[ Your Seat in the plAAne                             Score: 396  Moves: 481 ]
 You are flying from Newark to Los Angeles.  You are sitting in a middle seAAt just behind the bulkhead row. Your bag is stowed under the seAAt in front of you.
 
 You are sitting in your seat in the plane.  There are three buttons on your
@@ -3425,13 +3498,13 @@ armrest.  There is a trAAy tAAble on the seAAtbAAck in front of you.
    There is a screaming baby sitting in his mother's lap.
 
 > get bag
-[ Your Seat in the plAAne                             Score: 396  Moves: 468 ]
+[ Your Seat in the plAAne                             Score: 396  Moves: 482 ]
 The baby's screams are getting louder and louder....... The rest of the passengers are all digging through their bags to try to find earplugs to block out the baby's screaming.
 
 You get the bag.
 
 > open bag
-[ Your Seat in the plAAne                             Score: 396  Moves: 469 ]
+[ Your Seat in the plAAne                             Score: 396  Moves: 483 ]
 The baby's screams are getting louder and louder....... The rest of the passengers are all digging through their bags to try to find earplugs to block out the baby's screaming.
 
 You have opened the bag.
@@ -3453,12 +3526,11 @@ Inside, you see the following:
    joy buzzer
    rubbisher stamps
    your aairpaass
-   boaarding stub
    rerebooked ticket
    battery pack
 
 > give wedgie to baby
-[ Your Seat in the plAAne                             Score: 396  Moves: 470 ]
+[ Your Seat in the plAAne                             Score: 396  Moves: 484 ]
 The baby's screams are getting louder and louder....... The rest of the passengers are all digging through their bags to try to find earplugs to block out the baby's screaming.
 
 The baby takes the wedgie and looks at it suspiciously, then pops it in his
@@ -3466,7 +3538,7 @@ mouth.....
               Nothing happens.....
 
 > wait
-[ Your Seat in the plAAne                             Score: 396  Moves: 471 ]
+[ Your Seat in the plAAne                             Score: 396  Moves: 485 ]
 The baby's screams are getting louder and louder.......
 The passengers are dropping like flies, dying from sonic brain syndrome.
     The baby's screams are destroying their very brain cells !!!!
@@ -3483,7 +3555,7 @@ air that nobody else can see.........  A cheer goes up from the surviving
 passengers and, by popular acclaim, you are promoted to FIRST CLASS !!!
           --- HIT ANY KEY ---
 
-[ In First Class                                      Score: 421  Moves: 472 ]
+[ In First Class                                      Score: 421  Moves: 486 ]
 This is the first class section of the plane.  The seats are upholstered in
 soft leather and are very comfortable.  The AAttendAAnt circulates with free
 drinks and hors d'oevers.  You think you could get used to this.....
@@ -3518,34 +3590,50 @@ The Flight AAttendAAnt personally awakens you and tells you to prepare for arriv
 
 [Press any key...]
 
-[ Arrival Gate at LAX                                 Score: 431  Moves: 473 ]
+[ Arrival Gate at LAX                                 Score: 431  Moves: 487 ]
 You are at your arrival gate at LAX (finally). There is a hallway to the
 southwest.
    A uniformed Flight AAttendAAnt is standing here
 
 > sw
-[ Hallway in LAX                                      Score: 431  Moves: 474 ]
+[ Hallway in LAX                                      Score: 431  Moves: 488 ]
 You are in a drab hallway in LAX. The hallway turns west here.  The Gate is to the northeast.  There is a little hatch in the wall here.
 
 > w
-[ Hallway in LAX                                      Score: 431  Moves: 475 ]
+[ Hallway in LAX                                      Score: 431  Moves: 489 ]
 You are in an east/west hallway in LAX. There are some stairs going down.
 
 > d
-[ Hallway in LAX                                      Score: 431  Moves: 476 ]
+[ Hallway in LAX                                      Score: 431  Moves: 490 ]
 You are at the bottom of a drab stairway in LAX. There is a security gate to
 the west, past a long table.
    There is an AATM here.
 
+> put paass in slot
+[ Hallway in LAX                                      Score: 431  Moves: 491 ]
+     Your paass slides into the slot
+
+> put stub in slot
+[ Hallway in LAX                                      Score: 431  Moves: 492 ]
+     Your stub slides into the slot
+
+> push 2
+[ Hallway in LAX                                      Score: 431  Moves: 493 ]
+A message flashes on the screen.
+
+              You have a total of 11000 AAirPAAss miles.
+
+     Your AAirPAAss slides out of the slot
+
 > w
-[ California Customs                                  Score: 431  Moves: 477 ]
+[ California Customs                                  Score: 431  Moves: 494 ]
 You have arrived at California Customs.  There is a long table here.  The
 security gate to the west is closed.
    There is a sign here
    There is a customs agent standing behind the table.
 
 > read sign
-[ California Customs                                  Score: 431  Moves: 478 ]
+[ California Customs                                  Score: 431  Moves: 495 ]
 The custom's agent points to the sign on the wall and asks for your bag.
 
 > give bag to agent
@@ -3595,7 +3683,6 @@ security gate to the west is closed.
    There is an Itty-bitty Crowbar here
    There is an SPWA joy buzzer here.
    There are some stamps
-   This is your BoAArding Stub
    There is a sign here
    There is a customs agent standing behind the table.
 He examines everything else on the table and tells you that it is illegal to
@@ -3610,7 +3697,7 @@ He gestures for you to proceed through the gate and you decide to go before he
 changes his mind and asks you to take off your clothes......
           --- HIT ANY KEY ---
 
-[ Intermission                                        Score: 500  Moves: 479 ]
+[ Intermission                                        Score: 500  Moves: 496 ]
 Well, you finally made it to LA
 
 In order to continue with Part II, you need to SAVE your game at this point.

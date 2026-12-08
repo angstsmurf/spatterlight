@@ -34,22 +34,22 @@ To continue a saved game from Part II - RESTORE the desired file.
 > 
 
 > #classicrestore START2
-[ Intermission                                        Score: 500  Moves: 479 ]
+[ Intermission                                        Score: 500  Moves: 496 ]
 
 [Classic save START2.$AV restored]
 
 Well, you finally made it to LA.  Intermission is over. All roads lead to the rest of the game.
 
 n
-[ Concourse                                           Score: 500  Moves: 480 ]
+[ Concourse                                           Score: 500  Moves: 497 ]
 You are in the central concourse at LAX.  The concourse continues south.
 
 > s
-[ South Concourse                                     Score: 500  Moves: 481 ]
+[ South Concourse                                     Score: 500  Moves: 498 ]
 You are in the south concourse at LAX.  The concourse continues north. There is an escalator here going down to Baggage Claim.
 
 > d
-[ Baggage Claim                                       Score: 500  Moves: 482 ]
+[ Baggage Claim                                       Score: 500  Moves: 499 ]
 You are in the Baggage Claim area at LAX.  There are some rental car desks to
 the west.  There is a baggage carousel here and a lost luggage complaint desk.
 There is an EXIT ONLY door to the north.  There is a smaller door northeast.
@@ -57,15 +57,15 @@ There is an EXIT ONLY door to the north.  There is a smaller door northeast.
    There is an AAttendAAnt at the lost luggAAge desk
 
 > talk to aattendaant
-[ Baggage Claim                                       Score: 500  Moves: 483 ]
+[ Baggage Claim                                       Score: 500  Moves: 500 ]
 The AAttendAAnt asks to see your ticket.
 
 > get suitcase
-[ Baggage Claim                                       Score: 500  Moves: 484 ]
+[ Baggage Claim                                       Score: 500  Moves: 501 ]
 You pick up the battered suitcase.
 
 > show copy to aattendaant
-[ Baggage Claim                                       Score: 500  Moves: 485 ]
+[ Baggage Claim                                       Score: 500  Moves: 502 ]
 You give your ticket to the LuggAAge AAttendAAnt.  She compares your baggage claim stub to the tag on your suitcase.
 
          - Yep, this is yours alright.
@@ -73,30 +73,30 @@ You give your ticket to the LuggAAge AAttendAAnt.  She compares your baggage cla
 She gives the ticket and suitcase back to you.
 
 > open suitcase
-[ Baggage Claim                                       Score: 500  Moves: 486 ]
+[ Baggage Claim                                       Score: 500  Moves: 503 ]
 You have opened the suitcase.
 Inside, you see the following:
    secret pocket
 
 > open pocket
-[ Baggage Claim                                       Score: 500  Moves: 487 ]
+[ Baggage Claim                                       Score: 500  Moves: 504 ]
 The pocket is already open.
 
 > get stamper
-[ Baggage Claim                                       Score: 510  Moves: 488 ]
+[ Baggage Claim                                       Score: 510  Moves: 505 ]
 You get the z stamper.
 
 > w
-[ Rental Car Desks                                    Score: 510  Moves: 489 ]
+[ Rental Car Desks                                    Score: 510  Moves: 506 ]
 There are a bunch of rental car desks here.  The only one without a long line in front of it is the Avid Rents Desk.  It is to the west.  There is an ENTER ONLY door to the north.
 
 > w
-[ Avid Rental Car Desk                                Score: 510  Moves: 490 ]
+[ Avid Rental Car Desk                                Score: 510  Moves: 507 ]
 You are at the Avid Rental Car Desk.
    There is an Avid Rental Clerk here.
 
 > talk to clerk
-[ Avid Rental Car Desk                                Score: 510  Moves: 491 ]
+[ Avid Rental Car Desk                                Score: 510  Moves: 508 ]
 The clerk says -
 
          - Let me tell you about our selection of rentals
@@ -116,10 +116,10 @@ She runs your Maxit card through a card reader -
                  Would you like the sub-compact ?
 
 Yes or no?  n
-[ Avid Rental Car Desk                                Score: 510  Moves: 492 ]
+[ Avid Rental Car Desk                                Score: 510  Moves: 509 ]
 
 > show coupon to clerk
-[ Avid Rental Car Desk                                Score: 515  Moves: 493 ]
+[ Avid Rental Car Desk                                Score: 515  Moves: 510 ]
 You give the coupon to the clerk -
 
              - Oh, one of our coupons....  This means you can have a
@@ -138,137 +138,137 @@ The clerk fills out the rental agreement and you sign it.  She gives you a copy 
                driver and he will drop you off at your car.
 
 > e
-[ Rental Car Desks                                    Score: 515  Moves: 494 ]
+[ Rental Car Desks                                    Score: 515  Moves: 511 ]
 There are a bunch of rental car desks here.  The only one without a long line in front of it is the Avid Rents Desk.  It is to the west.  There is an ENTER ONLY door to the north.
 
 > e
-[ Baggage Claim                                       Score: 515  Moves: 495 ]
+[ Baggage Claim                                       Score: 515  Moves: 512 ]
 You are in the Baggage Claim area at LAX.  There are some rental car desks to
 the west.  There is a baggage carousel here and a lost luggage complaint desk.
 There is an EXIT ONLY door to the north.  There is a smaller door northeast.
    There is an AAttendAAnt at the lost luggAAge desk
 
 > n
-[ Curbside at LAX                                     Score: 515  Moves: 496 ]
+[ Curbside at LAX                                     Score: 515  Moves: 513 ]
 You are outside Baggage Claim at LAX.  There is an EXIT ONLY door to the south. There is a crosswalk across the road to the north.  The sidewalk continues east and west
 
 > n
-[ Under the Aqua Pillar                               Score: 515  Moves: 497 ]
+[ Under the Aqua Pillar                               Score: 515  Moves: 514 ]
 You are outside at LAX, standing under an aqua pillar. The Goldenrod Shuttle stops at the Kiwi Pillar The Teal Shuttle stops at the Aqua Pillar The Mango Shuttle stops at the Fuschia Pillar
 
 The walk continues east and west.  Across the street to the south is the terminal.
 
 > s
-[ Curbside at LAX                                     Score: 515  Moves: 498 ]
+[ Curbside at LAX                                     Score: 515  Moves: 515 ]
 You are outside Baggage Claim at LAX.  There is an EXIT ONLY door to the south. There is a crosswalk across the road to the north.  The sidewalk continues east and west
 
 > e
-[ Curbside at LAX                                     Score: 515  Moves: 499 ]
+[ Curbside at LAX                                     Score: 515  Moves: 516 ]
 You are outside at LAX.  There is a crosswalk across the road to the north. The sidewalk continues to the east.  There is a door to the southwest.
 
 > sw
-[ Baggage Claim                                       Score: 515  Moves: 500 ]
+[ Baggage Claim                                       Score: 515  Moves: 517 ]
 You are in the Baggage Claim area at LAX.  There are some rental car desks to
 the west.  There is a baggage carousel here and a lost luggage complaint desk.
 There is an EXIT ONLY door to the north.  There is a smaller door northeast.
    There is an AAttendAAnt at the lost luggAAge desk
 
 > n
-[ Curbside at LAX                                     Score: 515  Moves: 501 ]
+[ Curbside at LAX                                     Score: 515  Moves: 518 ]
 You are outside Baggage Claim at LAX.  There is an EXIT ONLY door to the south. There is a crosswalk across the road to the north.  The sidewalk continues east and west
 
 > e
-[ Curbside at LAX                                     Score: 515  Moves: 502 ]
+[ Curbside at LAX                                     Score: 515  Moves: 519 ]
 You are outside at LAX.  There is a crosswalk across the road to the north. The sidewalk continues to the east.  There is a door to the southwest.
 
 > n
-[ Under the Kiwi Pillar                               Score: 515  Moves: 503 ]
+[ Under the Kiwi Pillar                               Score: 515  Moves: 520 ]
 You are outside at LAX, standing under a kiwi pillar. The Goldenrod Shuttle stops at the Fuschia Pillar The Teal Shuttle leaves for the parking lot The Mango Shuttle stops at the Kiwi Pillar
 
 The walk continues west. Across the street to the south is the terminal.
 
 > s
-[ Curbside at LAX                                     Score: 515  Moves: 504 ]
+[ Curbside at LAX                                     Score: 515  Moves: 521 ]
 You are outside at LAX.  There is a crosswalk across the road to the north. The sidewalk continues to the east.  There is a door to the southwest.
 
 > sw
-[ Baggage Claim                                       Score: 515  Moves: 505 ]
+[ Baggage Claim                                       Score: 515  Moves: 522 ]
 You are in the Baggage Claim area at LAX.  There are some rental car desks to
 the west.  There is a baggage carousel here and a lost luggage complaint desk.
 There is an EXIT ONLY door to the north.  There is a smaller door northeast.
    There is an AAttendAAnt at the lost luggAAge desk
 
 > n
-[ Curbside at LAX                                     Score: 515  Moves: 506 ]
+[ Curbside at LAX                                     Score: 515  Moves: 523 ]
 You are outside Baggage Claim at LAX.  There is an EXIT ONLY door to the south. There is a crosswalk across the road to the north.  The sidewalk continues east and west
 
 > e
-[ Curbside at LAX                                     Score: 515  Moves: 507 ]
+[ Curbside at LAX                                     Score: 515  Moves: 524 ]
 You are outside at LAX.  There is a crosswalk across the road to the north. The sidewalk continues to the east.  There is a door to the southwest.
 
 > n
-[ Under the Kiwi Pillar                               Score: 515  Moves: 508 ]
+[ Under the Kiwi Pillar                               Score: 515  Moves: 525 ]
 You are outside at LAX, standing under a kiwi pillar. The Goldenrod Shuttle stops at the Aqua Pillar The Teal Shuttle stops at the Fuschia Pillar The Mango Shuttle leaves for the parking lot
 
 The walk continues west. Across the street to the south is the terminal.
 
 > s
-[ Curbside at LAX                                     Score: 515  Moves: 509 ]
+[ Curbside at LAX                                     Score: 515  Moves: 526 ]
 You are outside at LAX.  There is a crosswalk across the road to the north. The sidewalk continues to the east.  There is a door to the southwest.
 
 > sw
-[ Baggage Claim                                       Score: 515  Moves: 510 ]
+[ Baggage Claim                                       Score: 515  Moves: 527 ]
 You are in the Baggage Claim area at LAX.  There are some rental car desks to
 the west.  There is a baggage carousel here and a lost luggage complaint desk.
 There is an EXIT ONLY door to the north.  There is a smaller door northeast.
    There is an AAttendAAnt at the lost luggAAge desk
 
 > n
-[ Curbside at LAX                                     Score: 515  Moves: 511 ]
+[ Curbside at LAX                                     Score: 515  Moves: 528 ]
 You are outside Baggage Claim at LAX.  There is an EXIT ONLY door to the south. There is a crosswalk across the road to the north.  The sidewalk continues east and west
 
 > e
-[ Curbside at LAX                                     Score: 515  Moves: 512 ]
+[ Curbside at LAX                                     Score: 515  Moves: 529 ]
 You are outside at LAX.  There is a crosswalk across the road to the north. The sidewalk continues to the east.  There is a door to the southwest.
 
 > n
-[ Under the Kiwi Pillar                               Score: 515  Moves: 513 ]
+[ Under the Kiwi Pillar                               Score: 515  Moves: 530 ]
 You are outside at LAX, standing under a kiwi pillar. The Goldenrod Shuttle stops at the Kiwi Pillar The Teal Shuttle stops at the Aqua Pillar The Mango Shuttle stops at the Fuschia Pillar
 
 The walk continues west. Across the street to the south is the terminal.
 
 > enter shuttle
-[ On the Avid Shuttle                                 Score: 525  Moves: 514 ]
+[ On the Avid Shuttle                                 Score: 525  Moves: 531 ]
 The driver takes your rental agreement and motions you to a seat. Time passes... The shuttle arrives at the parking lot.
 
 You are riding on the shuttle to the Avid Rental Car Lot
    There is a freeway map here. (on the floor)
 
 > get map
-[ On the Avid Shuttle                                 Score: 525  Moves: 515 ]
+[ On the Avid Shuttle                                 Score: 525  Moves: 532 ]
 You pick up the freeway map.
 
 > exit
-[ In the Avid Lot                                     Score: 525  Moves: 516 ]
+[ In the Avid Lot                                     Score: 525  Moves: 533 ]
 The shuttle drives away.
 
 You are in the Avid Rental Car Lot
    There is a luxury car parked here.
 
 > unlock car with keys
-[ In the Avid Lot                                     Score: 525  Moves: 517 ]
+[ In the Avid Lot                                     Score: 525  Moves: 534 ]
 You unlock the car with the keys.
 
 > enter car
-[ In Your Rental Car                                  Score: 525  Moves: 518 ]
+[ In Your Rental Car                                  Score: 525  Moves: 535 ]
 You are sitting in your luxury rental car.  There are buttons everywhere for the power everythings.
 
 > examine car
-[ In Your Rental Car                                  Score: 525  Moves: 519 ]
+[ In Your Rental Car                                  Score: 525  Moves: 536 ]
 You are sitting in your luxury rental car.  There are buttons everywhere for the power everythings.
 
 > start car
-[ Stopped at the Exit Gate                            Score: 525  Moves: 520 ]
+[ Stopped at the Exit Gate                            Score: 525  Moves: 537 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 You are in your rental car, stopped at the exit gate of the Avid Parking Lot.
@@ -276,7 +276,7 @@ You can TURN RIGHT or LEFT out of parking lot.
    There is an Avid Gate Guard here
 
 > ask guard about directions
-[ Stopped at the Exit Gate                            Score: 525  Moves: 521 ]
+[ Stopped at the Exit Gate                            Score: 525  Moves: 538 ]
 Rock tells you -
 
 Well, there's a lotta one-way streets around here, so you gotta be real careful you don't get lost.  Here's the best way to get up to Century Blvd.
@@ -284,58 +284,58 @@ Well, there's a lotta one-way streets around here, so you gotta be real careful 
 TURN RIGHT out of the parking lot.  LEFT at the light.  LEFT at the Stop-N-Rob Mart.  RIGHT on Wrong St and then you get to the All Night Taqueria.  You really want to go LEFT there, but you can't, so you gotta hang a RIGHT and then go LEFT three times. That should bring ya to the Three-Way Stop sign, so you turn RIGHT on Left St and then RIGHT on Century... Got it ?
 
 > turn right
-[ Driving near LAX                                    Score: 525  Moves: 522 ]
+[ Driving near LAX                                    Score: 525  Moves: 539 ]
 You turn right.
 You drive for a while and come to a stop light.
 
 You are driving your rental car, somewhere near LAX
 
 > turn left
-[ Driving near LAX                                    Score: 525  Moves: 523 ]
+[ Driving near LAX                                    Score: 525  Moves: 540 ]
 You are driving your rental car, somewhere near LAX You drive for a while and come to Stop-N-Rob Mart.
 
 > turn left
-[ Driving near LAX                                    Score: 525  Moves: 524 ]
+[ Driving near LAX                                    Score: 525  Moves: 541 ]
 You are driving your rental car, somewhere near LAX You drive for a while and get to Wrong St
 
 > turn right
-[ Driving near LAX                                    Score: 525  Moves: 525 ]
+[ Driving near LAX                                    Score: 525  Moves: 542 ]
 You are driving your rental car, somewhere near LAX You drive for a while and you get to the All Night Taqueria.
 
 > turn right
-[ Driving near LAX                                    Score: 525  Moves: 526 ]
+[ Driving near LAX                                    Score: 525  Moves: 543 ]
 You are driving your rental car, somewhere near LAX You drive for a while and you get to an intersection.
 
 > turn left
-[ Driving near LAX                                    Score: 525  Moves: 527 ]
+[ Driving near LAX                                    Score: 525  Moves: 544 ]
 You are driving your rental car, somewhere near LAX You drive for a while and you get to an intersection.
 
 > turn left
-[ Driving near LAX                                    Score: 525  Moves: 528 ]
+[ Driving near LAX                                    Score: 525  Moves: 545 ]
 You are driving your rental car, somewhere near LAX You drive for a while and you get to an intersection.
 
 > turn left
-[ Driving near LAX                                    Score: 525  Moves: 529 ]
+[ Driving near LAX                                    Score: 525  Moves: 546 ]
 You are driving your rental car, somewhere near LAX You drive for a while and you get to a Three-Way Stop sign
 
 > turn right
-[ Driving near LAX                                    Score: 525  Moves: 530 ]
+[ Driving near LAX                                    Score: 525  Moves: 547 ]
 You are driving your rental car, somewhere near LAX You drive for a while and you finally arrive at Century Blvd.
 
 > turn right
-[ Driving on Century Blvd                             Score: 550  Moves: 531 ]
+[ Driving on Century Blvd                             Score: 550  Moves: 548 ]
 You are driving east on Century Blvd.  The street continues eastward.
 
 > e
-[ Driving on Century Blvd                             Score: 550  Moves: 532 ]
+[ Driving on Century Blvd                             Score: 550  Moves: 549 ]
 You are driving east on Century Blvd.  The entrance to I-405 is north.
 
 > n
-[ Driving on I-405                                    Score: 550  Moves: 533 ]
+[ Driving on I-405                                    Score: 550  Moves: 550 ]
 You merge into traffic on I-405 North.  The freeway continues northwest.
 
 > nw
-[ Driving on I-405                                    Score: 550  Moves: 534 ]
+[ Driving on I-405                                    Score: 550  Moves: 551 ]
 You are driving your car on I-405 North.  You get behind a big tanker truck,
 which almost immediately comes to a dead stop.  You stop.    The back of the
 truck has a bumper sticker right beneath the sign which says FLAMMABLE.
@@ -343,7 +343,7 @@ You can't see around the truck ahead, but the lane to the left is open if you
 want to CHANGE LANES.
 
 > change lanes
-[ Driving on I-405                                    Score: 550  Moves: 535 ]
+[ Driving on I-405                                    Score: 550  Moves: 552 ]
 You are driving your car on I-405 North.  You are behind a yuppie in a Beamer.
 He gets a call on his car phone and slows down to about 45 MPH.  The lane to
 the left is clear.
@@ -351,11 +351,11 @@ the left is clear.
    You are behind a yuppie in a Beamer.
 
 > examine tanker
-[ Driving on I-405                                    Score: 550  Moves: 536 ]
+[ Driving on I-405                                    Score: 550  Moves: 553 ]
 This is a double trailer tank truck.  A sign on the side says FLAMMABLE. It is right beside you in the right lane.
 
 > change lanes
-[ Driving on I-405                                    Score: 550  Moves: 537 ]
+[ Driving on I-405                                    Score: 550  Moves: 554 ]
 You are driving your car on I-405 North.  As soon as you change lanes, the
 yuppie finishes his call and speeds up.  You are behind an old man in a hat.
 He sees you in his rear view mirror, panics and slows down to about 45 MPH.
@@ -363,7 +363,7 @@ The lane to your right is clear.
    You are behind an old man in a hat.
 
 > change lanes
-[ Driving on I-405                                    Score: 550  Moves: 538 ]
+[ Driving on I-405                                    Score: 550  Moves: 555 ]
 As soon as you change lanes, the old man speeds up.
 
 You are driving your car on I-405 North.  You are behind a yuppie in a Beamer.
@@ -373,11 +373,11 @@ the left is clear.
    You are behind a yuppie in a Beamer.
 
 > examine tanker
-[ Driving on I-405                                    Score: 550  Moves: 539 ]
+[ Driving on I-405                                    Score: 550  Moves: 556 ]
 This is a double trailer tank truck.  A sign on the side says INFLAMMABLE. It is right beside you in the right lane.
 
 > change lanes
-[ Driving on I-405                                    Score: 550  Moves: 540 ]
+[ Driving on I-405                                    Score: 550  Moves: 557 ]
 You are driving your car on I-405 North.  As soon as you change lanes, the
 yuppie finishes his call and speeds up.  You are behind an old man in a hat.
 He sees you in his rear view mirror, panics and slows down to about 45 MPH.
@@ -385,7 +385,7 @@ The lane to your right is clear.
    You are behind an old man in a hat.
 
 > change lanes
-[ Driving on I-405                                    Score: 550  Moves: 541 ]
+[ Driving on I-405                                    Score: 550  Moves: 558 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He ignores you As soon as you change lanes, the old man speeds up.
 
 You are driving your car on I-405 North.  You are behind a yuppie in a Beamer.
@@ -395,56 +395,56 @@ the left is clear.
    You are behind a yuppie in a Beamer.
 
 > examine tanker
-[ Driving on I-405                                    Score: 550  Moves: 542 ]
+[ Driving on I-405                                    Score: 550  Moves: 559 ]
 Some motorcycle riders squeeze by you between lanes. They look like your typical motorcycle riders.  Leather, tattoos, half naked women on the back seat..... They flip you off and roar away This is a double trailer tank truck.  A sign on the side says NONFLAMMABLE. It is right beside you in the right lane.
 
 > push x
-[ Driving on I-405                                    Score: 575  Moves: 543 ]
+[ Driving on I-405                                    Score: 575  Moves: 560 ]
 You push the X Button and a ground to ground ballistic missile is launched from the left headlight.  It homes in on the frequency of the yuppie's car phone and reduces his car (and him) to its component atoms.  Having a clear lane in front of you, you easily pass the tanker.
 
 You are driving your car on I-405 North.  All lanes are empty, so you get in the right lane to be sure you don't miss your exit. I-405 continues northwest.
 
 > nw
-[ Driving on I-405                                    Score: 575  Moves: 544 ]
+[ Driving on I-405                                    Score: 575  Moves: 561 ]
 You are driving your car on I-405 North.  The exit to 101 South is to the east. I-405 continues to the northwest.
 
 > e
-[ Driving on 101                                      Score: 575  Moves: 545 ]
+[ Driving on 101                                      Score: 575  Moves: 562 ]
 You are driving your car on 101 South.  101 South continues to the east.
 
 > e
-[ Driving on 101                                      Score: 575  Moves: 546 ]
+[ Driving on 101                                      Score: 575  Moves: 563 ]
 You are driving your car on 101 South.  The exit to 134 East is northeast. 101 South continues to the southeast.
 
 > ne
-[ Driving on 134                                      Score: 575  Moves: 547 ]
+[ Driving on 134                                      Score: 575  Moves: 564 ]
 You are driving your car on 134 East.  134 East continues east.
 
 > e
-[ Driving on 134                                      Score: 575  Moves: 548 ]
+[ Driving on 134                                      Score: 575  Moves: 565 ]
 You are driving your car on 134 East.  The exit to Bob Hope Blvd is south. 134 East continues east.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 575  Moves: 549 ]
+[ Driving on Bob Hope Blvd                            Score: 575  Moves: 566 ]
 You are driving your car on Bob Hope Blvd.  The Marvelous Griffon Studios parking lot is to the north
 
 > n
-[ MG Studios Parking Lot                              Score: 575  Moves: 550 ]
+[ MG Studios Parking Lot                              Score: 575  Moves: 567 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > park car
-[ MG Studios Parking Lot                              Score: 575  Moves: 551 ]
+[ MG Studios Parking Lot                              Score: 575  Moves: 568 ]
 You pull into a convenient parking place.  Turn off the car and get out.
 
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > lock car with keys
-[ MG Studios Parking Lot                              Score: 575  Moves: 552 ]
+[ MG Studios Parking Lot                              Score: 575  Moves: 569 ]
 You lock the car with the keys.
 
 > w
-[ MG Studios Lobby                                    Score: 575  Moves: 553 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 570 ]
 You are in the MG Studios lobby.  There is a door leading to the taping
 studios to the north and a door marked EMPLOYEES ONLY to the southwest. The
 door to the parking lot is to the east.
@@ -472,7 +472,7 @@ They all line up by the door to the north.  Loni turns back to you -
             around here with all those idiots in chicken suits !!!
           --- HIT ANY KEY ---
 
-[ MG Studios Lobby                                    Score: 575  Moves: 554 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 571 ]
          -  Anyway, here's your hotel reservation.  Go south out of the
             parking lot and take 101 South to Sunset.  Go west on Sunset
             until you see the Beverly Suites.  It's right near Rodeo Drive.
@@ -483,72 +483,72 @@ She hands you a hotel receipt.
             like such a geek, OK ?
 
 > join line
-[ MG Studios Lobby                                    Score: 575  Moves: 555 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 572 ]
 You join the line.  There are about a zillion people in line in front of you.
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 556 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 573 ]
 You wait in line.
 Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 557 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 574 ]
 You wait in line.
 Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 558 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 575 ]
 You wait in line.
 Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 559 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 576 ]
 You wait for what seems like hours, but finally there are only 10 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 560 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 577 ]
 The line moves, but there are still 9 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 561 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 578 ]
 An employee in slashed jeans, with turquoise dreds walks into the Employee's Only Restroom The line moves, but there are still 8 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 562 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 579 ]
 An employee in slashed jeans, with turquoise dreds walks into the Employee's Only Restroom The line moves, but there are still 7 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 563 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 580 ]
 An employee in a Dreadful Great T-Shirt with a puce natural walks into the Employee's Only Restroom The line moves, but there are still 6 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 564 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 581 ]
 An employee in a Dreadful Great T-Shirt with a puce natural walks into the Employee's Only Restroom The line moves, but there are still 5 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 565 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 582 ]
 The line moves, but there are still 4 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 566 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 583 ]
 The line moves, but there are still 3 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 567 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 584 ]
 An employee in leather & lace with crayola black hair walks into the Employee's Only Restroom The line moves, but there are still 2 people in front of you. Time passes...
 
 > wait
-[ MG Studios Lobby                                    Score: 575  Moves: 568 ]
+[ MG Studios Lobby                                    Score: 575  Moves: 585 ]
 An employee in slashed jeans, with turquoise dreds walks into the Employee's Only Restroom The line moves, there's only 1 person in front of you. Time passes...
 
 > wait
-[ Studio 1                                            Score: 575  Moves: 569 ]
+[ Studio 1                                            Score: 575  Moves: 586 ]
 This is Studio 1, where they tape Squeal of Fortune.  There is a sound proof
 booth here.
    The producer for Squeal of Fortune is here.
 
 > in
-[ Soundproof Booth                                    Score: 575  Moves: 570 ]
+[ Soundproof Booth                                    Score: 575  Moves: 587 ]
 The producer motions you to enter the booth.
 
 You are in a soundproof booth in the Squeal of Fortune Studio.  There is a
@@ -557,7 +557,7 @@ to the microphone.
    There is a set of earphones here.
 
 > wear earphones
-[ Soundproof Booth                                    Score: 575  Moves: 571 ]
+[ Soundproof Booth                                    Score: 575  Moves: 588 ]
 Over the earphones you hear -
 
           - Squeal of Fortune Try-Out 1498 - Take 0
@@ -568,7 +568,7 @@ A countdown begins -
           - A Beauoootiful FUR COAT from Bicker & Bicker of Deverly Rills !!
 
 > squeal
-[ MG Studios Lobby                                    Score: 580  Moves: 572 ]
+[ MG Studios Lobby                                    Score: 580  Moves: 589 ]
 SQQUUEEeeeAAaaallllllllll........
 
 The needle on the dial pegs out !!!!
@@ -590,60 +590,60 @@ There is a reception desk in the middle of the lobby.
    There is a security guard patrolling the lobby.
 
 > e
-[ MG Studios Parking Lot                              Score: 580  Moves: 573 ]
+[ MG Studios Parking Lot                              Score: 580  Moves: 590 ]
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > unlock car with keys
-[ MG Studios Parking Lot                              Score: 580  Moves: 574 ]
+[ MG Studios Parking Lot                              Score: 580  Moves: 591 ]
 You unlock the car with the keys.
 
 > enter car
-[ MG Studios Parking Lot                              Score: 580  Moves: 575 ]
+[ MG Studios Parking Lot                              Score: 580  Moves: 592 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > start car
-[ MG Studios Parking Lot                              Score: 580  Moves: 576 ]
+[ MG Studios Parking Lot                              Score: 580  Moves: 593 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 580  Moves: 577 ]
+[ Driving on Bob Hope Blvd                            Score: 580  Moves: 594 ]
 You are driving your car on Bob Hope Blvd.  The entrance to 134 West is to the south
 
 > s
-[ Driving on 134                                      Score: 580  Moves: 578 ]
+[ Driving on 134                                      Score: 580  Moves: 595 ]
 You are driving your car on 134 West.  134 West continues west.
 
 > w
-[ Driving on 134                                      Score: 580  Moves: 579 ]
+[ Driving on 134                                      Score: 580  Moves: 596 ]
 Some motorcycle riders squeeze by you between lanes. They look like your typical motorcycle riders.  Leather, tattoos, half naked women on the back seat..... They flip you off and roar away
 
 You are driving your car on 134 West. The cloverleaf to 101 South is northwest. 134 West continues southwest.
 
 > nw
-[ Driving on 101                                      Score: 580  Moves: 580 ]
+[ Driving on 101                                      Score: 580  Moves: 597 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He ignores you
 
 You are driving your car on 101 South.  101 South continues southeast.
 
 > se
-[ Driving on 101                                      Score: 580  Moves: 581 ]
+[ Driving on 101                                      Score: 580  Moves: 598 ]
 You are driving your car on 101 South.  The exit to Sunset Blvd is to the west. 101 South continues southeast.
 
 > w
-[ Driving on Sunset Blvd.                             Score: 580  Moves: 582 ]
+[ Driving on Sunset Blvd.                             Score: 580  Moves: 599 ]
 You are driving your car on Sunset Blvd.  Sunset Blvd continues west.
 
 > w
-[ Driving on Sunset Blvd                              Score: 580  Moves: 583 ]
+[ Driving on Sunset Blvd                              Score: 580  Moves: 600 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Rodeo Drive is to the north, but the street is closed to auto traffic for repairs.
 
 > s
-[ Beverly Suites Portico                              Score: 580  Moves: 584 ]
+[ Beverly Suites Portico                              Score: 580  Moves: 601 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > park car
-[ Beverly Suites Portico                              Score: 580  Moves: 585 ]
+[ Beverly Suites Portico                              Score: 580  Moves: 602 ]
 You drive up under the portico, turn off the car and get out.
 
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
@@ -652,11 +652,11 @@ the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 580  Moves: 586 ]
+[ Beverly Suites Portico                              Score: 580  Moves: 603 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > s
-[ Beverly Suites Lobby                                Score: 580  Moves: 587 ]
+[ Beverly Suites Lobby                                Score: 580  Moves: 604 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -666,7 +666,7 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > show receipt to clerk
-[ Beverly Suites Lobby                                Score: 580  Moves: 588 ]
+[ Beverly Suites Lobby                                Score: 580  Moves: 605 ]
 The desk clerk takes your reservation receipt.
 
           - Oh, one of our Schleopardy geeks, I mean, guests.  MG Productions
@@ -681,7 +681,7 @@ Here is your keycard for Room 1406.  The keycard also operates the elevator.  If
 Having completed his speech, the clerk hands you your keycard and points the way to the elevator.
 
 > n
-[ Beverly Suites Portico                              Score: 580  Moves: 589 ]
+[ Beverly Suites Portico                              Score: 580  Moves: 606 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    There is a luxury car parked here.
@@ -689,11 +689,11 @@ the south.
    A doorman is standing beside the front door.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 580  Moves: 590 ]
+[ Beverly Suites Portico                              Score: 580  Moves: 607 ]
 You show your keycard to the valet and give him your car keys.  He jumps in the car and screeches off toward the parking lot.
 
 > s
-[ Beverly Suites Lobby                                Score: 580  Moves: 591 ]
+[ Beverly Suites Lobby                                Score: 580  Moves: 608 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -703,14 +703,14 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > s
-[ South Lobby                                         Score: 580  Moves: 592 ]
+[ South Lobby                                         Score: 580  Moves: 609 ]
 You are in the south lobby of the Beverly Suites Hotel.  The lobby continues
 to the north.  There are some shops here; the hotel gift shop to the southwest,
 a travel agency to the south and an Avid Car Rental Office to the southeast.
    There is a slot on the wall beside the Avid Office
 
 > sw
-[ Beverley Suites Gift Shop                           Score: 580  Moves: 593 ]
+[ Beverley Suites Gift Shop                           Score: 580  Moves: 610 ]
 This is the Beverley Suites Gift Shop.  It offers the usual assortment of
 postcards, toiletries and reading materials.  There is a shelf here with
 lots of Beverley Suite souvenirs on it.
@@ -721,18 +721,18 @@ lots of Beverley Suite souvenirs on it.
    There is a Gift Shop Clerk behind the counter
 
 > buy mug
-[ Beverley Suites Gift Shop                           Score: 590  Moves: 594 ]
+[ Beverley Suites Gift Shop                           Score: 590  Moves: 611 ]
 The clerk takes your money and gives you the mug.
 
 > ne
-[ South Lobby                                         Score: 590  Moves: 595 ]
+[ South Lobby                                         Score: 590  Moves: 612 ]
 You are in the south lobby of the Beverly Suites Hotel.  The lobby continues
 to the north.  There are some shops here; the hotel gift shop to the southwest,
 a travel agency to the south and an Avid Car Rental Office to the southeast.
    There is a slot on the wall beside the Avid Office
 
 > n
-[ Beverly Suites Lobby                                Score: 590  Moves: 596 ]
+[ Beverly Suites Lobby                                Score: 590  Moves: 613 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -742,23 +742,23 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > e
-[ Beverly Suites Elevator                             Score: 590  Moves: 597 ]
+[ Beverly Suites Elevator                             Score: 590  Moves: 614 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 590  Moves: 598 ]
+[ Beverly Suites Elevator                             Score: 590  Moves: 615 ]
 The elevator rises soundlessly and smoothly to the 14th Floor
 
 > w
-[ 14th Floor Hallway                                  Score: 590  Moves: 599 ]
+[ 14th Floor Hallway                                  Score: 590  Moves: 616 ]
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The elevator is to the east.
 
 > se
-[ Beverly Suites Suite                                Score: 590  Moves: 600 ]
+[ Beverly Suites Suite                                Score: 590  Moves: 617 ]
 You in your suite at the Beverly Suites.  The room is very luxurious.  There is a king sized bed.  It looks so comfortable, you just want to lie down and take a nap.  The door is to the northwest.
 
 > sleep
-[ Beverly Suites Suite                                Score: 590  Moves: 601 ]
+[ Beverly Suites Suite                                Score: 590  Moves: 618 ]
 You look at the bed and it looks so comfortable that you decide to take a
 little nap..........
 
@@ -767,21 +767,21 @@ The next thing you know, the sun is streaming in through the windows and the mai
 After coffee, a shower and a room service breakfast, you feel ready to face the world again.
 
 > nw
-[ 14th Floor Hallway                                  Score: 590  Moves: 602 ]
+[ 14th Floor Hallway                                  Score: 590  Moves: 619 ]
 You decide to leave your suitcase in the room.
 
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The elevator is to the east.
 
 > e
-[ Beverly Suites Elevator                             Score: 590  Moves: 603 ]
+[ Beverly Suites Elevator                             Score: 590  Moves: 620 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 590  Moves: 604 ]
+[ Beverly Suites Elevator                             Score: 590  Moves: 621 ]
 The elevator descends soundlessly and smoothly to the Lobby
 
 > w
-[ Beverly Suites Lobby                                Score: 590  Moves: 605 ]
+[ Beverly Suites Lobby                                Score: 590  Moves: 622 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -791,21 +791,21 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > n
-[ Beverly Suites Portico                              Score: 590  Moves: 606 ]
+[ Beverly Suites Portico                              Score: 590  Moves: 623 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    A doorman is standing beside the front door.
 
 > n
-[ Rodeo Drive and Sunset                              Score: 590  Moves: 607 ]
+[ Rodeo Drive and Sunset                              Score: 590  Moves: 624 ]
 Your are standing on the corner of Rodeo and Sunset.  To the north are lots of terribly expensive stores.
 
 > n
-[ Rodeo Drive by Egregio's                            Score: 590  Moves: 608 ]
+[ Rodeo Drive by Egregio's                            Score: 590  Moves: 625 ]
 Your are on Rodeo Drive in the high rent district.  Egregio's is to the west and the Vapid Bassoon Salon is to the east.
 
 > w
-[ Egregio's                                           Score: 590  Moves: 609 ]
+[ Egregio's                                           Score: 590  Moves: 626 ]
 This is Egregio's, as featured on the Lifestyles of the Rich and Pretentious.
 The atmosphere is very conducive to spending money.  There are racks and racks
 of clothes and counters full of cosmetics.  Well dressed, unobtrusive sales
@@ -815,19 +815,19 @@ The exit is to the east.
    A salesgirl is circulating around the store behind you
 
 > get outfit
-[ Egregio's                                           Score: 590  Moves: 610 ]
+[ Egregio's                                           Score: 590  Moves: 627 ]
 You pick up the punk outfit.
 
 > sw
-[ Egregio's Dressing Room                             Score: 590  Moves: 611 ]
+[ Egregio's Dressing Room                             Score: 590  Moves: 628 ]
 The dressing room is quite spacious.  The walls are panelled with mirrors so that you can see how you look from all angles.
 
 > wear outfit
-[ Egregio's Dressing Room                             Score: 590  Moves: 612 ]
+[ Egregio's Dressing Room                             Score: 590  Moves: 629 ]
 You drop everything you are carrying and try on the outfit
 
 > get all
-[ Egregio's Dressing Room                             Score: 590  Moves: 613 ]
+[ Egregio's Dressing Room                             Score: 590  Moves: 630 ]
 You pick up the leather bag.
 You pick up the your wallet.
 You pick up the maxit card.
@@ -847,7 +847,7 @@ You pick up the beverly keycard.
 You pick up the studio permit.
 
 > ne
-[ Egregio's                                           Score: 590  Moves: 614 ]
+[ Egregio's                                           Score: 590  Moves: 631 ]
 This is Egregio's, as featured on the Lifestyles of the Rich and Pretentious.
 The atmosphere is very conducive to spending money.  There are racks and racks
 of clothes and counters full of cosmetics.  Well dressed, unobtrusive sales
@@ -856,7 +856,7 @@ The exit is to the east.
    A salesgirl is circulating around the store behind you
 
 > buy outfit
-[ Egregio's                                           Score: 595  Moves: 615 ]
+[ Egregio's                                           Score: 595  Moves: 632 ]
 She runs your Maxit card through a card reader, fills out the slip and you sign the charge slip.
 
               - Thank you.
@@ -865,11 +865,11 @@ She gives you your card back.
 She wraps up your old outfit and puts it in an Egregio's box.
 
 > e
-[ Rodeo Drive by Egregio's                            Score: 595  Moves: 616 ]
+[ Rodeo Drive by Egregio's                            Score: 595  Moves: 633 ]
 Your are on Rodeo Drive in the high rent district.  Egregio's is to the west and the Vapid Bassoon Salon is to the east.
 
 > e
-[ Vapid Bassoon Salon                                 Score: 595  Moves: 617 ]
+[ Vapid Bassoon Salon                                 Score: 595  Moves: 634 ]
 This is the Vapid Bassoon Salon.  It is decorated in the neo neo style.  There
 are miles of mirrors.  All of the actual hair styling takes place in discreet
 little booths.  The hum of blow dryers can be heard in the background.  Rodeo
@@ -877,7 +877,7 @@ Drive is seen, but not heard, to the west.
    A receptionist is behind the neo neo counter
 
 > talk to babs
-[ Vapid Bassoon Salon                                 Score: 595  Moves: 618 ]
+[ Vapid Bassoon Salon                                 Score: 595  Moves: 635 ]
 The receptionist looks at you, checks her appointment book and tells you that there are no appointments available, but they just had a cancellation, so one of the stylists could see you.
 
             - How would you like to pay for your appointment today ?
@@ -890,13 +890,13 @@ She runs your Maxit card through a card reader, fills out the slip and you sign 
 She gives you your card back.
           --- HIT ANY KEY ---
 
-[ Styling Booth                                       Score: 600  Moves: 619 ]
+[ Styling Booth                                       Score: 600  Moves: 636 ]
 A stylist comes out from one of the little booths.  Seeing your outfit, she knows exactly what kind of hair style you need.   She whisks you off to her little booth and begins to pour various cosmetilogical chemicals all over your hair.  After what seems like hours, she finally presents you with a mirror to see the finished product.
 
 You are in a styling booth in the Vapid Bassoon Hair Salon.  There are lots of bottles of hair products here.
 
 > exit
-[ Vapid Bassoon Salon                                 Score: 600  Moves: 620 ]
+[ Vapid Bassoon Salon                                 Score: 600  Moves: 637 ]
 This is the Vapid Bassoon Salon.  It is decorated in the neo neo style.  There
 are miles of mirrors.  All of the actual hair styling takes place in discreet
 little booths.  The hum of blow dryers can be heard in the background.  Rodeo
@@ -904,7 +904,7 @@ Drive is seen, but not heard, to the west.
    A receptionist is behind the neo neo counter
 
 > w
-[ Rodeo Drive by Egregio's                            Score: 600  Moves: 621 ]
+[ Rodeo Drive by Egregio's                            Score: 600  Moves: 638 ]
 As you leave, Babs tells you
 
               - Thank you. and remember our motto here at Vapid Bassoon
@@ -915,80 +915,80 @@ As you leave, Babs tells you
 Your are on Rodeo Drive in the high rent district.  Egregio's is to the west and the Vapid Bassoon Salon is to the east.
 
 > s
-[ Rodeo Drive and Sunset                              Score: 600  Moves: 622 ]
+[ Rodeo Drive and Sunset                              Score: 600  Moves: 639 ]
 Your are standing on the corner of Rodeo and Sunset.  To the north are lots of terribly expensive stores.
 
 > s
-[ Beverly Suites Portico                              Score: 600  Moves: 623 ]
+[ Beverly Suites Portico                              Score: 600  Moves: 640 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 600  Moves: 624 ]
+[ Beverly Suites Portico                              Score: 600  Moves: 641 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 600  Moves: 625 ]
+[ Beverly Suites Portico                              Score: 600  Moves: 642 ]
 You show your keycard to the valet.  He jogs back toward the parking lot, and after a few minutes, screeches up in your car.  He holds the door open for you while you get in.
 
 > enter car
-[ Beverly Suites Portico                              Score: 600  Moves: 626 ]
+[ Beverly Suites Portico                              Score: 600  Moves: 643 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > start car
-[ Beverly Suites Portico                              Score: 600  Moves: 627 ]
+[ Beverly Suites Portico                              Score: 600  Moves: 644 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > n
-[ Driving on Sunset Blvd                              Score: 600  Moves: 628 ]
+[ Driving on Sunset Blvd                              Score: 600  Moves: 645 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Sunset Blvd continues east.
 
 > e
-[ Driving on Sunset Blvd.                             Score: 600  Moves: 629 ]
+[ Driving on Sunset Blvd.                             Score: 600  Moves: 646 ]
 You are driving your car on Sunset Blvd.  The cloverleaf to 101 North is to the south.  Sunset Blvd continues east.
 
 > s
-[ Driving on 101                                      Score: 600  Moves: 630 ]
+[ Driving on 101                                      Score: 600  Moves: 647 ]
 You are driving your car on 101 North.  101 North continues northwest.
 
 > nw
-[ Driving on 101                                      Score: 600  Moves: 631 ]
+[ Driving on 101                                      Score: 600  Moves: 648 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He pulls you over to the side of the road, on suspicion of Grand Theft Auto, but you show him your rental agreement & ID, so he lets you go with a warning about driving with pink hair.
 
 > nw
-[ Driving on 101                                      Score: 600  Moves: 632 ]
+[ Driving on 101                                      Score: 600  Moves: 649 ]
 You are driving your car on 101 North.  The exit to 134 East is to the north. 101 North continues west
 
 > n
-[ Driving on 134                                      Score: 600  Moves: 633 ]
+[ Driving on 134                                      Score: 600  Moves: 650 ]
 You are driving your car on 134 East.  134 East continues east.
 
 > e
-[ Driving on 134                                      Score: 600  Moves: 634 ]
+[ Driving on 134                                      Score: 600  Moves: 651 ]
 You are driving your car on 134 East.  The exit to Bob Hope Blvd is south. 134 East continues east.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 600  Moves: 635 ]
+[ Driving on Bob Hope Blvd                            Score: 600  Moves: 652 ]
 You are driving your car on Bob Hope Blvd.  The Marvelous Griffon Studios parking lot is to the north
 
 > n
-[ MG Studios Parking Lot                              Score: 600  Moves: 636 ]
+[ MG Studios Parking Lot                              Score: 600  Moves: 653 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > park car
-[ MG Studios Parking Lot                              Score: 600  Moves: 637 ]
+[ MG Studios Parking Lot                              Score: 600  Moves: 654 ]
 You pull into a convenient parking place.  Turn off the car and get out.
 
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > lock car with keys
-[ MG Studios Parking Lot                              Score: 600  Moves: 638 ]
+[ MG Studios Parking Lot                              Score: 600  Moves: 655 ]
 You lock the car with the keys.
 
 > w
-[ MG Studios Lobby                                    Score: 600  Moves: 639 ]
+[ MG Studios Lobby                                    Score: 600  Moves: 656 ]
 You are in the MG Studios lobby.  There is a door leading to the taping
 studios to the north and a door marked EMPLOYEES ONLY to the southwest. The
 door to the parking lot is to the east.
@@ -999,16 +999,16 @@ There is a reception desk in the middle of the lobby.
    An audience scout is walking around the group, looking at the weird people.
 
 > sw
-[ Employees Only                                      Score: 600  Moves: 640 ]
+[ Employees Only                                      Score: 600  Moves: 657 ]
 This is the employees restroom.
    There is a chicken costume here
 
 > wear costume
-[ Employees Only                                      Score: 600  Moves: 641 ]
+[ Employees Only                                      Score: 600  Moves: 658 ]
 You take off your leather and chains and slip into the chicken costume.  The red coxcomb just fits over your spiked hair.
 
 > ne
-[ MG Studios Lobby                                    Score: 600  Moves: 642 ]
+[ MG Studios Lobby                                    Score: 600  Moves: 659 ]
 You are in the MG Studios lobby.  There is a door leading to the taping
 studios to the north and a door marked EMPLOYEES ONLY to the southwest. The
 door to the parking lot is to the east.
@@ -1025,7 +1025,7 @@ The scout looks at you.
 He directs you into the studio
           --- HIT ANY KEY ---
 
-[ Studio 4                                            Score: 600  Moves: 643 ]
+[ Studio 4                                            Score: 600  Moves: 660 ]
 You walk into Studio 4.  There are lots of people here in the audience.  An usher shows you to an aisle seat near the front of the studio.  The warm up act is just ending......
 
           - And now folks, here's MOUNTY !!!!!
@@ -1035,23 +1035,23 @@ Applause signs flash all over the studio as the theme music comes up, the stage 
 This is Studio 4, where they tape Let's Do a Deal.  There are lot's of people here in the audience.
 
 > wait
-[ Studio 4                                            Score: 600  Moves: 644 ]
+[ Studio 4                                            Score: 600  Moves: 661 ]
 Mounty walks around the audience picking out likely people to DO A DEAL.
 
 > wait
-[ Studio 4                                            Score: 600  Moves: 645 ]
+[ Studio 4                                            Score: 600  Moves: 662 ]
 A lady in a Cleopatra costume trades a used toaster for a BRAND NEW CAR !!!
 
 Applause signs flash all over the studio
 
 > wait
-[ Studio 4                                            Score: 600  Moves: 646 ]
+[ Studio 4                                            Score: 600  Moves: 663 ]
 A man in a cave man costume trades a $100 for a MEDITERRANEAN CRUISE !!!
 
 Applause signs flash all over the studio
 
 > wait
-[ Studio 4                                            Score: 600  Moves: 647 ]
+[ Studio 4                                            Score: 600  Moves: 664 ]
 A couple dressed like Tweedle Dee and Tweedle Dum trade their first born for a BEACH FRONT CONDOMINIUM !!!
 
 Applause signs flash all over the studio
@@ -1178,7 +1178,7 @@ But don't worry nobody goes away empty handed.  Here's a gift certificate to the
 Applause signs flash all over the studio
           --- HIT ANY KEY ---
 
-[ MG Studios Lobby                                    Score: 610  Moves: 648 ]
+[ MG Studios Lobby                                    Score: 610  Moves: 665 ]
 The theme music swells...
             - Well, folks, our time is up for today, but be sure to tune in
               tomorrow for LET'S DO A DEAL !!!!
@@ -1193,12 +1193,12 @@ There is a reception desk in the middle of the lobby.
    There is a security guard patrolling the lobby.
 
 > sw
-[ Employees Only                                      Score: 610  Moves: 649 ]
+[ Employees Only                                      Score: 610  Moves: 666 ]
 This is the employees restroom.
    There is a leather and chain outfit
 
 > female
-[ Employees Only                                      Score: 610  Moves: 650 ]
+[ Employees Only                                      Score: 610  Moves: 667 ]
 You're already a female.  You really are getting confused, aren't you ??
 
 > wear outfit
@@ -1214,7 +1214,7 @@ Yes or no?  y
 Do you know what men consider as a seven course meal ?
           --- HIT ANY KEY ---
 
-[ Employees Only                                      Score: 611  Moves: 651 ]
+[ Employees Only                                      Score: 611  Moves: 668 ]
 A hot dog and a six-pack !
             - Well, gotta' run now.... It's been real !
 
@@ -1223,7 +1223,7 @@ She takes the costume and leaves.
 Hey, you got a point for that !!!  OK, OK ... so I lied about there not being any advantage to playing the game as a FEMALE .  (It ought to drive those guys crazy trying to find that 1 point that they didn't get  - heh-heh-heh !!!)
 
 > ne
-[ MG Studios Lobby                                    Score: 611  Moves: 652 ]
+[ MG Studios Lobby                                    Score: 611  Moves: 669 ]
 You are in the MG Studios lobby.  There is a door leading to the taping
 studios to the north and a door marked EMPLOYEES ONLY to the southwest. The
 door to the parking lot is to the east.
@@ -1232,62 +1232,62 @@ There is a reception desk in the middle of the lobby.
    There is a security guard patrolling the lobby.
 
 > e
-[ MG Studios Parking Lot                              Score: 611  Moves: 653 ]
+[ MG Studios Parking Lot                              Score: 611  Moves: 670 ]
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > unlock car with keys
-[ MG Studios Parking Lot                              Score: 611  Moves: 654 ]
+[ MG Studios Parking Lot                              Score: 611  Moves: 671 ]
 You unlock the car with the keys.
 
 > enter car
-[ MG Studios Parking Lot                              Score: 611  Moves: 655 ]
+[ MG Studios Parking Lot                              Score: 611  Moves: 672 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > start car
-[ MG Studios Parking Lot                              Score: 611  Moves: 656 ]
+[ MG Studios Parking Lot                              Score: 611  Moves: 673 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 611  Moves: 657 ]
+[ Driving on Bob Hope Blvd                            Score: 611  Moves: 674 ]
 You are driving your car on Bob Hope Blvd.  The entrance to 134 West is to the south
 
 > s
-[ Driving on 134                                      Score: 611  Moves: 658 ]
+[ Driving on 134                                      Score: 611  Moves: 675 ]
 You are driving your car on 134 West.  134 West continues west.
 
 > w
-[ Driving on 134                                      Score: 611  Moves: 659 ]
+[ Driving on 134                                      Score: 611  Moves: 676 ]
 Some motorcycle riders squeeze by you between lanes. They look like your typical motorcycle riders.  Leather, tattoos, half naked women on the back seat..... They give you high fives and roar away
 
 You are driving your car on 134 West. The cloverleaf to 101 South is northwest. 134 West continues southwest.
 
 > nw
-[ Driving on 101                                      Score: 611  Moves: 660 ]
+[ Driving on 101                                      Score: 611  Moves: 677 ]
 You are driving your car on 101 South.  101 South continues southeast.
 
 > se
-[ Driving on 101                                      Score: 611  Moves: 661 ]
+[ Driving on 101                                      Score: 611  Moves: 678 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He pulls you over to the side of the road, on suspicion of Grand Theft Auto, but you show him your rental agreement & ID, so he lets you go with a warning about driving with pink hair.
 
 > se
-[ Driving on 101                                      Score: 611  Moves: 662 ]
+[ Driving on 101                                      Score: 611  Moves: 679 ]
 You are driving your car on 101 South.  The exit to Sunset Blvd is to the west. 101 South continues southeast.
 
 > w
-[ Driving on Sunset Blvd.                             Score: 611  Moves: 663 ]
+[ Driving on Sunset Blvd.                             Score: 611  Moves: 680 ]
 You are driving your car on Sunset Blvd.  Sunset Blvd continues west.
 
 > w
-[ Driving on Sunset Blvd                              Score: 611  Moves: 664 ]
+[ Driving on Sunset Blvd                              Score: 611  Moves: 681 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Rodeo Drive is to the north, but the street is closed to auto traffic for repairs.
 
 > s
-[ Beverly Suites Portico                              Score: 611  Moves: 665 ]
+[ Beverly Suites Portico                              Score: 611  Moves: 682 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > park car
-[ Beverly Suites Portico                              Score: 611  Moves: 666 ]
+[ Beverly Suites Portico                              Score: 611  Moves: 683 ]
 You drive up under the portico, turn off the car and get out.
 
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
@@ -1296,15 +1296,15 @@ the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 611  Moves: 667 ]
+[ Beverly Suites Portico                              Score: 611  Moves: 684 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 611  Moves: 668 ]
+[ Beverly Suites Portico                              Score: 611  Moves: 685 ]
 You show your keycard to the valet and give him your car keys.  He jumps in the car and screeches off toward the parking lot.
 
 > s
-[ Beverly Suites Lobby                                Score: 611  Moves: 669 ]
+[ Beverly Suites Lobby                                Score: 611  Moves: 686 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -1314,54 +1314,54 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > e
-[ Beverly Suites Elevator                             Score: 611  Moves: 670 ]
+[ Beverly Suites Elevator                             Score: 611  Moves: 687 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 611  Moves: 671 ]
+[ Beverly Suites Elevator                             Score: 611  Moves: 688 ]
 The elevator rises soundlessly and smoothly to the 14th Floor
 
 > w
-[ 14th Floor Hallway                                  Score: 611  Moves: 672 ]
+[ 14th Floor Hallway                                  Score: 611  Moves: 689 ]
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The
 elevator is to the east.
    There is a note pinned to your door
 
 > read note
-[ 14th Floor Hallway                                  Score: 611  Moves: 673 ]
+[ 14th Floor Hallway                                  Score: 611  Moves: 690 ]
 Hope that busted up old suitcase was trash, 'cause I threw it out.  You gotta problem with that - contact the union.... Carmen
 
 > se
-[ Beverly Suites Suite                                Score: 611  Moves: 674 ]
+[ Beverly Suites Suite                                Score: 611  Moves: 691 ]
 You in your suite at the Beverly Suites.  The room is very luxurious.  There is a king sized bed.  It looks so comfortable, you just want to lie down and take a nap.  The door is to the northwest.
 
 > open sack
-[ Beverly Suites Suite                                Score: 611  Moves: 675 ]
+[ Beverly Suites Suite                                Score: 611  Moves: 692 ]
 You drop the sack and undo the cinch tie.
 
 > examine sack
-[ Beverly Suites Suite                                Score: 611  Moves: 676 ]
+[ Beverly Suites Suite                                Score: 611  Moves: 693 ]
 The celebrity garbage is packed in a gold plastic garbage sack. It is closed
 with a red satin cinch tie. (Boy, these guys really know how to live !!)
 Which contains:
    There is celebrity garbage inside the sack
 
 > search garbage
-[ Beverly Suites Suite                                Score: 616  Moves: 677 ]
+[ Beverly Suites Suite                                Score: 616  Moves: 694 ]
 You search through the garbage (ycchh) and find some coffee grounds.
 
 > search grounds
-[ Beverly Suites Suite                                Score: 621  Moves: 678 ]
+[ Beverly Suites Suite                                Score: 621  Moves: 695 ]
 You search through the coffee grounds (ycchh) and find an empty can.
 
 > open can
-[ Beverly Suites Suite                                Score: 621  Moves: 679 ]
+[ Beverly Suites Suite                                Score: 621  Moves: 696 ]
 You have opened the can.
 Inside, you see the following:
    There is a page from the Hummacher Schlummacher catalog here.
 
 > examine can
-[ Beverly Suites Suite                                Score: 621  Moves: 680 ]
+[ Beverly Suites Suite                                Score: 621  Moves: 697 ]
 The empty Sheena can has the lid closed back over it.  Other than that, it
 looks kind of like the empty cans that you have after you are done feeding
 Klaus (You did remember to ask Fred and Ethel to feed Klaus while you were
@@ -1370,11 +1370,11 @@ Which contains:
    There is a page from the Hummacher Schlummacher catalog here.
 
 > get page
-[ Beverly Suites Suite                                Score: 626  Moves: 681 ]
+[ Beverly Suites Suite                                Score: 626  Moves: 698 ]
 You pick up the catalog page.
 
 > read page
-[ Beverly Suites Suite                                Score: 626  Moves: 682 ]
+[ Beverly Suites Suite                                Score: 626  Moves: 699 ]
 
                      BIG SAVINGS FOR OUR BEST CUSTOMERS
 
@@ -1386,7 +1386,7 @@ The NEW Innuendo Lame-Toy................. Suggested Retail price $1289.00
        - The rest of the page is smeared with celebrity grease. -
 
 > sleep
-[ Beverly Suites Suite                                Score: 626  Moves: 683 ]
+[ Beverly Suites Suite                                Score: 626  Moves: 700 ]
 You look at the bed and it looks so comfortable that you decide to take a
 little nap..........
 
@@ -1397,22 +1397,22 @@ After coffee, a shower and a room service breakfast, you feel ready to face the 
 During your shower, the pink and orange spikes washed out of your hair, so you decide to wear your good suit.
 
 > nw
-[ 14th Floor Hallway                                  Score: 626  Moves: 684 ]
+[ 14th Floor Hallway                                  Score: 626  Moves: 701 ]
 You have made an incredible mess all over the carpet.  You hope the maid won't
 be too mad........
 
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The elevator is to the east.
 
 > e
-[ Beverly Suites Elevator                             Score: 626  Moves: 685 ]
+[ Beverly Suites Elevator                             Score: 626  Moves: 702 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 626  Moves: 686 ]
+[ Beverly Suites Elevator                             Score: 626  Moves: 703 ]
 The elevator descends soundlessly and smoothly to the Lobby
 
 > w
-[ Beverly Suites Lobby                                Score: 626  Moves: 687 ]
+[ Beverly Suites Lobby                                Score: 626  Moves: 704 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -1422,74 +1422,74 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > n
-[ Beverly Suites Portico                              Score: 626  Moves: 688 ]
+[ Beverly Suites Portico                              Score: 626  Moves: 705 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 626  Moves: 689 ]
+[ Beverly Suites Portico                              Score: 626  Moves: 706 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 626  Moves: 690 ]
+[ Beverly Suites Portico                              Score: 626  Moves: 707 ]
 You show your keycard to the valet.  He jogs back toward the parking lot, and after a few minutes, screeches up in your car.  He holds the door open for you while you get in.
 
 > enter car
-[ Beverly Suites Portico                              Score: 626  Moves: 691 ]
+[ Beverly Suites Portico                              Score: 626  Moves: 708 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > start car
-[ Beverly Suites Portico                              Score: 626  Moves: 692 ]
+[ Beverly Suites Portico                              Score: 626  Moves: 709 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > n
-[ Driving on Sunset Blvd                              Score: 626  Moves: 693 ]
+[ Driving on Sunset Blvd                              Score: 626  Moves: 710 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Sunset Blvd continues east.
 
 > e
-[ Driving on Sunset Blvd.                             Score: 626  Moves: 694 ]
+[ Driving on Sunset Blvd.                             Score: 626  Moves: 711 ]
 You are driving your car on Sunset Blvd.  The cloverleaf to 101 North is to the south.  Sunset Blvd continues east.
 
 > s
-[ Driving on 101                                      Score: 626  Moves: 695 ]
+[ Driving on 101                                      Score: 626  Moves: 712 ]
 You are driving your car on 101 North.  101 North continues northwest.
 
 > nw
-[ Driving on 101                                      Score: 626  Moves: 696 ]
+[ Driving on 101                                      Score: 626  Moves: 713 ]
 You are driving your car on 101 North.  The exit to 134 East is to the north. 101 North continues west
 
 > n
-[ Driving on 134                                      Score: 626  Moves: 697 ]
+[ Driving on 134                                      Score: 626  Moves: 714 ]
 You are driving your car on 134 East.  134 East continues east.
 
 > e
-[ Driving on 134                                      Score: 626  Moves: 698 ]
+[ Driving on 134                                      Score: 626  Moves: 715 ]
 You are driving your car on 134 East.  The exit to Bob Hope Blvd is south. 134 East continues east.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 626  Moves: 699 ]
+[ Driving on Bob Hope Blvd                            Score: 626  Moves: 716 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He ignores you
 
 You are driving your car on Bob Hope Blvd.  The Marvelous Griffon Studios parking lot is to the north
 
 > n
-[ MG Studios Parking Lot                              Score: 626  Moves: 700 ]
+[ MG Studios Parking Lot                              Score: 626  Moves: 717 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > park car
-[ MG Studios Parking Lot                              Score: 626  Moves: 701 ]
+[ MG Studios Parking Lot                              Score: 626  Moves: 718 ]
 You pull into a convenient parking place.  Turn off the car and get out.
 
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > lock car with keys
-[ MG Studios Parking Lot                              Score: 626  Moves: 702 ]
+[ MG Studios Parking Lot                              Score: 626  Moves: 719 ]
 You lock the car with the keys.
 
 > w
-[ MG Studios Lobby                                    Score: 626  Moves: 703 ]
+[ MG Studios Lobby                                    Score: 626  Moves: 720 ]
 You are in the MG Studios lobby.  There is a door leading to the taping
 studios to the north and a door marked EMPLOYEES ONLY to the southwest. The
 door to the parking lot is to the east.
@@ -1506,7 +1506,7 @@ back tomorrow.
 
 Yes or no?  y
 
-[ Studio 2                                            Score: 626  Moves: 704 ]
+[ Studio 2                                            Score: 626  Moves: 721 ]
 Loni calls the security guard over to take you to Studio 2.
 
 The guard lets you into the studio, where a production assistant slaps a name tag on your shirt.  It says - BUBBA.  You try to explain that Bubba is not your name, but the staff is too busy to listen.  You are shown to a seat near the back of the audience.
@@ -1564,7 +1564,7 @@ is covering the key to the Catamaran.  She not only loses the Catamaran, she
 also loses $25.00
           --- HIT ANY KEY ---
 
-[ Studio 2                                            Score: 626  Moves: 705 ]
+[ Studio 2                                            Score: 626  Moves: 722 ]
 The producer signals for a commercial break.  When they come back, Hal says -
 
            - OK, Johnny, who's our next player ?
@@ -1579,7 +1579,7 @@ You scream, shout and jump out of your seat and run down to Contestant's Row,
 trampling anyone foolish enough to get in the way.
           --- HIT ANY KEY ---
 
-[ Studio 2                                            Score: 626  Moves: 706 ]
+[ Studio 2                                            Score: 626  Moves: 723 ]
 Johnny introduces the next prize for the contestants' bids
 
 A collection of HOSTESS SOAPS, in your favorite fruit shapes !!!
@@ -1601,7 +1601,7 @@ You jump up and down and scream.  The applause signs flash.
 
 [Press any key...]
 
-[ Studio 2                                            Score: 651  Moves: 707 ]
+[ Studio 2                                            Score: 651  Moves: 724 ]
 You run up and join Hal on stage to find out about the game you have to play to win the Lame Toy.
 
 A platform on stage turns around to reveal a game board with 9 Buttons.
@@ -1612,7 +1612,7 @@ Hal tells you that the buttons are marked in code, corresponding to the numbers 
            the buttons that reveal the price in order, with no mistakes.
 
 > examine board
-[ Studio 2                                            Score: 651  Moves: 708 ]
+[ Studio 2                                            Score: 651  Moves: 725 ]
                               $ XXXX.00
                            ---------------
                            |  A   B   C  |
@@ -1624,7 +1624,7 @@ Hal tells you that the buttons are marked in code, corresponding to the numbers 
                            ---------------
 
 > push c
-[ Studio 2                                            Score: 651  Moves: 709 ]
+[ Studio 2                                            Score: 651  Moves: 726 ]
 You pay Hal $5.00 and push the c button
 
 That must have been the right button, because a number lights up at the top of the Game Board.
@@ -1640,7 +1640,7 @@ That must have been the right button, because a number lights up at the top of t
                            ---------------
 
 > push g
-[ Studio 2                                            Score: 651  Moves: 710 ]
+[ Studio 2                                            Score: 651  Moves: 727 ]
 You pay Hal $5.00 and push the g button
 
 That must have been the right button, because a number lights up at the top of the Game Board.
@@ -1656,7 +1656,7 @@ That must have been the right button, because a number lights up at the top of t
                            ---------------
 
 > push a
-[ Studio 2                                            Score: 651  Moves: 711 ]
+[ Studio 2                                            Score: 651  Moves: 728 ]
 You pay Hal $5.00 and push the button
 
 That must have been the right button, because a number lights up at the top of the Game Board.
@@ -1672,7 +1672,7 @@ That must have been the right button, because a number lights up at the top of t
                            ---------------
 
 > push b
-[ Studio 2                                            Score: 651  Moves: 712 ]
+[ Studio 2                                            Score: 651  Moves: 729 ]
 You pay Hal $5.00 and push the b button
 
 That must have been the right button, because a number lights up at the top of the Game Board.
@@ -1705,7 +1705,7 @@ Hal runs off stage to confer with the producer.  The stage hands stand around ta
 Hal and the producer are behind the cameras talking to each other....
 
 > get toy
-[ MG Studios Lobby                                    Score: 661  Moves: 713 ]
+[ MG Studios Lobby                                    Score: 661  Moves: 730 ]
 You grab the Lame-Toy off of the display stand and head for the nearest exit.
 
 You are in the MG Studios lobby.  There is a door leading to the taping
@@ -1716,60 +1716,60 @@ There is a reception desk in the middle of the lobby.
    There is a security guard patrolling the lobby.
 
 > e
-[ MG Studios Parking Lot                              Score: 661  Moves: 714 ]
+[ MG Studios Parking Lot                              Score: 661  Moves: 731 ]
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > unlock car with keys
-[ MG Studios Parking Lot                              Score: 661  Moves: 715 ]
+[ MG Studios Parking Lot                              Score: 661  Moves: 732 ]
 You unlock the car with the keys.
 
 > enter car
-[ MG Studios Parking Lot                              Score: 661  Moves: 716 ]
+[ MG Studios Parking Lot                              Score: 661  Moves: 733 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > start car
-[ MG Studios Parking Lot                              Score: 661  Moves: 717 ]
+[ MG Studios Parking Lot                              Score: 661  Moves: 734 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 661  Moves: 718 ]
+[ Driving on Bob Hope Blvd                            Score: 661  Moves: 735 ]
 You are driving your car on Bob Hope Blvd.  The entrance to 134 West is to the south
 
 > s
-[ Driving on 134                                      Score: 661  Moves: 719 ]
+[ Driving on 134                                      Score: 661  Moves: 736 ]
 You are driving your car on 134 West.  134 West continues west.
 
 > w
-[ Driving on 134                                      Score: 661  Moves: 720 ]
+[ Driving on 134                                      Score: 661  Moves: 737 ]
 Some motorcycle riders squeeze by you between lanes. They look like your typical motorcycle riders.  Leather, tattoos, half naked women on the back seat..... They flip you off and roar away
 
 You are driving your car on 134 West. The cloverleaf to 101 South is northwest. 134 West continues southwest.
 
 > nw
-[ Driving on 101                                      Score: 661  Moves: 721 ]
+[ Driving on 101                                      Score: 661  Moves: 738 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He ignores you
 
 You are driving your car on 101 South.  101 South continues southeast.
 
 > se
-[ Driving on 101                                      Score: 661  Moves: 722 ]
+[ Driving on 101                                      Score: 661  Moves: 739 ]
 You are driving your car on 101 South.  The exit to Sunset Blvd is to the west. 101 South continues southeast.
 
 > w
-[ Driving on Sunset Blvd.                             Score: 661  Moves: 723 ]
+[ Driving on Sunset Blvd.                             Score: 661  Moves: 740 ]
 You are driving your car on Sunset Blvd.  Sunset Blvd continues west.
 
 > w
-[ Driving on Sunset Blvd                              Score: 661  Moves: 724 ]
+[ Driving on Sunset Blvd                              Score: 661  Moves: 741 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Rodeo Drive is to the north, but the street is closed to auto traffic for repairs.
 
 > s
-[ Beverly Suites Portico                              Score: 661  Moves: 725 ]
+[ Beverly Suites Portico                              Score: 661  Moves: 742 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > park car
-[ Beverly Suites Portico                              Score: 661  Moves: 726 ]
+[ Beverly Suites Portico                              Score: 661  Moves: 743 ]
 You drive up under the portico, turn off the car and get out.
 
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
@@ -1778,15 +1778,15 @@ the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 661  Moves: 727 ]
+[ Beverly Suites Portico                              Score: 661  Moves: 744 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 661  Moves: 728 ]
+[ Beverly Suites Portico                              Score: 661  Moves: 745 ]
 You show your keycard to the valet and give him your car keys.  He jumps in the car and screeches off toward the parking lot.
 
 > s
-[ Beverly Suites Lobby                                Score: 661  Moves: 729 ]
+[ Beverly Suites Lobby                                Score: 661  Moves: 746 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -1796,79 +1796,79 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > e
-[ Beverly Suites Elevator                             Score: 661  Moves: 730 ]
+[ Beverly Suites Elevator                             Score: 661  Moves: 747 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 661  Moves: 731 ]
+[ Beverly Suites Elevator                             Score: 661  Moves: 748 ]
 The elevator rises soundlessly and smoothly to the 14th Floor
 
 > w
-[ 14th Floor Hallway                                  Score: 661  Moves: 732 ]
+[ 14th Floor Hallway                                  Score: 661  Moves: 749 ]
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The
 elevator is to the east.
    There is a note pinned to your door
 
 > read note
-[ 14th Floor Hallway                                  Score: 661  Moves: 733 ]
+[ 14th Floor Hallway                                  Score: 661  Moves: 750 ]
 Hey, gringo, next time you dump garbage all over the floor, you gonna' get thrown outa this place !!!  I took the outfit from Egregio's and the box it was in for a tip.  It'll look real good in the 'hood...  Carmen
 
 > se
-[ Beverly Suites Suite                                Score: 661  Moves: 734 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 751 ]
 You in your suite at the Beverly Suites.  The room is very luxurious.  There is a king sized bed.  It looks so comfortable, you just want to lie down and take a nap.  The door is to the northwest.
 
 > examine toy
-[ Beverly Suites Suite                                Score: 661  Moves: 735 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 752 ]
 This is the new five function Innuendo Lame-Toy.  It has five games programmed into one little toy.  There is a switch to turn it on and off and a knob you can set from 1 to 5.  There is an opening on the back for the battery.
 
 > open toy
-[ Beverly Suites Suite                                Score: 661  Moves: 736 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 753 ]
 You have opened the toy.
 Inside, you see the following:
    lame-toy knob
 
 > put battery in toy
-[ Beverly Suites Suite                                Score: 661  Moves: 737 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 754 ]
 You place the battery in the toy.
 
 > turn on toy
-[ Beverly Suites Suite                                Score: 661  Moves: 738 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 755 ]
 You turn the Innuendo on.
 
 > turn knob to 1
-[ Beverly Suites Suite                                Score: 661  Moves: 739 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 756 ]
 You turn the knob to game 1 - It's Tetrarch !  You spend some time trying to line up little electronic provincial governors in a box, but you get bored and turn off the Innuendo.
 
 > turn on toy
-[ Beverly Suites Suite                                Score: 661  Moves: 740 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 757 ]
 You turn the Innuendo on.
 
 > turn knob to 2
-[ Beverly Suites Suite                                Score: 661  Moves: 741 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 758 ]
 You turn the knob to game 2 - It's Super Harry O !  You spend some time moving little electronic italians around a mafia fantasy land, but you get bored and turn off the Innuendo.
 
 > turn on toy
-[ Beverly Suites Suite                                Score: 661  Moves: 742 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 759 ]
 You turn the Innuendo on.
 
 > turn knob to 3
-[ Beverly Suites Suite                                Score: 661  Moves: 743 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 760 ]
 You turn the knob to game 3 - It's Zenda !  You spend some time moving little electronic prisoners around, but you get bored and turn off the Innuendo.
 
 > turn on toy
-[ Beverly Suites Suite                                Score: 661  Moves: 744 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 761 ]
 You turn the Innuendo on.
 
 > turn knob to 4
-[ Beverly Suites Suite                                Score: 661  Moves: 745 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 762 ]
 You turn the knob to game 4 - It's Pro Curling !  You spend some time trying to score a goal, but you can't make your little electronic broom work right, so you get bored and turn off the Innuendo.
 
 > turn on toy
-[ Beverly Suites Suite                                Score: 661  Moves: 746 ]
+[ Beverly Suites Suite                                Score: 661  Moves: 763 ]
 You turn the Innuendo on.
 
 > turn knob to 5
-[ Beverly Suites Suite                                Score: 666  Moves: 747 ]
+[ Beverly Suites Suite                                Score: 666  Moves: 764 ]
 You turn the knob to game 5 - It's the Innuendo version of Schleopardy ! Unfortunately, you battery seems to be going dead, because the only thing that shows up on the screen is some funny characters.
 
 Thσá fis⌠ crusadσ wa≤ ins 1 CLEREMONT pireΣ b∙ whicΦ churcΦ counci∞ ┐ Wha⌠á i≤á 2 ANDORRA thσ seconΣ oldes⌠ republiπ iε Europσá ┐á WhicΦ nephe≈ oµ ThirΣ wa≤ Hol∙ Romaε Empero  iε 3 FREDERICK 115╡ ┐á Wh∩ wa≤ establisheΣ 4 BALDWIN a≤ b∙ thσ 4tΦ Crusadσ ┐á Wha⌠ wa≤ thσ oµ thσ papa∞ seσ unde≥ Clemen⌠ thσ 5tΦ ┐ 5 AVIGNON
@@ -1876,7 +1876,7 @@ Thσá fis⌠ crusadσ wa≤ ins 1 CLEREMONT pireΣ b∙ whicΦ churcΦ counci�
 The screen fades to black as the battery finally dies ...........
 
 > sleep
-[ Beverly Suites Suite                                Score: 666  Moves: 748 ]
+[ Beverly Suites Suite                                Score: 666  Moves: 765 ]
 You look at the bed and it looks so comfortable that you decide to take a
 little nap..........
 
@@ -1885,21 +1885,21 @@ The next thing you know, the sun is streaming in through the windows and the mai
 After coffee, a shower and a room service breakfast, you feel ready to face the world again.
 
 > nw
-[ 14th Floor Hallway                                  Score: 666  Moves: 749 ]
+[ 14th Floor Hallway                                  Score: 666  Moves: 766 ]
 You decide to leave the Lame-Toy in the room.
 
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The elevator is to the east.
 
 > e
-[ Beverly Suites Elevator                             Score: 666  Moves: 750 ]
+[ Beverly Suites Elevator                             Score: 666  Moves: 767 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 666  Moves: 751 ]
+[ Beverly Suites Elevator                             Score: 666  Moves: 768 ]
 The elevator descends soundlessly and smoothly to the Lobby
 
 > w
-[ Beverly Suites Lobby                                Score: 666  Moves: 752 ]
+[ Beverly Suites Lobby                                Score: 666  Moves: 769 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -1909,74 +1909,74 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > n
-[ Beverly Suites Portico                              Score: 666  Moves: 753 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 770 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 666  Moves: 754 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 771 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 666  Moves: 755 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 772 ]
 You show your keycard to the valet.  He jogs back toward the parking lot, and after a few minutes, screeches up in your car.  He holds the door open for you while you get in.
 
 > enter car
-[ Beverly Suites Portico                              Score: 666  Moves: 756 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 773 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > start car
-[ Beverly Suites Portico                              Score: 666  Moves: 757 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 774 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > n
-[ Driving on Sunset Blvd                              Score: 666  Moves: 758 ]
+[ Driving on Sunset Blvd                              Score: 666  Moves: 775 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Sunset Blvd continues east.
 
 > e
-[ Driving on Sunset Blvd.                             Score: 666  Moves: 759 ]
+[ Driving on Sunset Blvd.                             Score: 666  Moves: 776 ]
 You are driving your car on Sunset Blvd.  The cloverleaf to 101 North is to the south.  Sunset Blvd continues east.
 
 > s
-[ Driving on 101                                      Score: 666  Moves: 760 ]
+[ Driving on 101                                      Score: 666  Moves: 777 ]
 You are driving your car on 101 North.  101 North continues northwest.
 
 > nw
-[ Driving on 101                                      Score: 666  Moves: 761 ]
+[ Driving on 101                                      Score: 666  Moves: 778 ]
 You are driving your car on 101 North.  The exit to 134 East is to the north. 101 North continues west
 
 > n
-[ Driving on 134                                      Score: 666  Moves: 762 ]
+[ Driving on 134                                      Score: 666  Moves: 779 ]
 You are driving your car on 134 East.  134 East continues east.
 
 > e
-[ Driving on 134                                      Score: 666  Moves: 763 ]
+[ Driving on 134                                      Score: 666  Moves: 780 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He ignores you
 
 You are driving your car on 134 East.  The exit to Bob Hope Blvd is south. 134 East continues east.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 666  Moves: 764 ]
+[ Driving on Bob Hope Blvd                            Score: 666  Moves: 781 ]
 You are driving your car on Bob Hope Blvd.  The Marvelous Griffon Studios parking lot is to the north
 
 > n
-[ MG Studios Parking Lot                              Score: 666  Moves: 765 ]
+[ MG Studios Parking Lot                              Score: 666  Moves: 782 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > park car
-[ MG Studios Parking Lot                              Score: 666  Moves: 766 ]
+[ MG Studios Parking Lot                              Score: 666  Moves: 783 ]
 You pull into a convenient parking place.  Turn off the car and get out.
 
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > lock car with keys
-[ MG Studios Parking Lot                              Score: 666  Moves: 767 ]
+[ MG Studios Parking Lot                              Score: 666  Moves: 784 ]
 You lock the car with the keys.
 
 > w
-[ MG Studios Lobby                                    Score: 666  Moves: 768 ]
+[ MG Studios Lobby                                    Score: 666  Moves: 785 ]
 You are in the MG Studios lobby.  There is a door leading to the taping
 studios to the north and a door marked EMPLOYEES ONLY to the southwest. The
 door to the parking lot is to the east.
@@ -1985,7 +1985,7 @@ There is a reception desk in the middle of the lobby.
    There is a security guard patrolling the lobby.
 
 > talk to receptionist
-[ MG Studios Lobby                                    Score: 666  Moves: 769 ]
+[ MG Studios Lobby                                    Score: 666  Moves: 786 ]
 Loni checks the taping schedule and tells you will not be on today, but to come back tomorrow.
 
 > show permit to guard
@@ -2019,7 +2019,7 @@ The staffer looks at her clipboard
 
 [Press any key...]
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 769 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 786 ]
 After a quick session with the make up man, you are led out onto the stage The staffer tells you to stand in space number 1, behind the Wheel.
 
           - Remember, now, contestants, no talking or consulting with
@@ -2034,7 +2034,7 @@ Applause signs flash all over the studio.  The stage lights come up and Matt Swa
 
 [Press any key...]
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 770 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 787 ]
 Squeal of Fortune set
    The Wheel is here. Matt Swayback, the host of Squeal of Fortune, is here Merlina Merkurikrome, contestant Number 2, is here. Nikos Akropolis, contestant Number 3, is here.
 
@@ -2106,7 +2106,7 @@ Nikos smiles and the audience applauds
 You smile and the audience applauds
           --- HIT ANY KEY ---
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 771 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 788 ]
 Matt turns back to the audience
 
              - OK, folks, let's get started with our first puzzle here on
@@ -2157,7 +2157,7 @@ Nikos guesses -
 
 [Press any key...]
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 772 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 789 ]
 Matt says -     Well, that's really close, but not the right solution.
                 That means your turn is over ......
 
@@ -2221,7 +2221,7 @@ Matt says -
        Wanna smiles her famous smile ... The audience applauds wildly !!!
           --- HIT ANY KEY ---
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 773 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 790 ]
 After a commercial break, Matt turns back to the audience
 
              - OK, folks, let's go on with with our second puzzle.
@@ -2283,7 +2283,7 @@ Nikos says -
 
 [Press any key...]
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 774 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 791 ]
 Matt looks cleverly confused -
 
               - Well, that's not exactly the solution we had in mind...
@@ -2313,7 +2313,7 @@ Matt says -
        Wanna smiles her famous smile ... The audience applauds wildly !!!
           --- HIT ANY KEY ---
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 775 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 792 ]
 After a commercial break, Matt turns back to the audience
 
              - OK, folks, let's go on with with our third puzzle.
@@ -2356,7 +2356,7 @@ Nikos leans over to Merlina -
 
 [Press any key...]
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 776 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 793 ]
 Matt looks cleverly confused -
 
               - Well, that's not exactly the solution we had in mind...
@@ -2414,7 +2414,7 @@ Nikos and Merlina wave goodbye to the audience and leave ....
 
 [Press any key...]
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 777 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 794 ]
 Matt forces himself to be cute and clever -
 
               - Well, Bubba, looks like it's all up to you to solve
@@ -2424,7 +2424,7 @@ Matt forces himself to be cute and clever -
 As the camera switches over to you, Matt makes frantic signs to the director in the booth.
 
 > spin wheel
-[ Squeal of Fortune Set                               Score: 666  Moves: 778 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 795 ]
 The Wheel stops on the Special Prize space !!!
 
 The audience applauds wildly....
@@ -2442,7 +2442,7 @@ You look at the Board, again.
 > guess delta
 [Press any key...]
 
-[ Squeal of Fortune Set                               Score: 666  Moves: 779 ]
+[ Squeal of Fortune Set                               Score: 666  Moves: 796 ]
 The remaining squares on the game board light up and Wanna turns the letters -
 
                    A  PAXMA  ΣAΦE  IΣ  A  PAXMA  EAPNE
@@ -2472,7 +2472,7 @@ Matt tells you -
 
 [Press any key...]
 
-[ MG Studios Lobby                                    Score: 666  Moves: 780 ]
+[ MG Studios Lobby                                    Score: 666  Moves: 797 ]
 Matt turns back to the audience -
 
                - Well, folks, we're almost out of time for today.
@@ -2497,58 +2497,58 @@ There is a reception desk in the middle of the lobby.
 > 
 
 > e
-[ MG Studios Parking Lot                              Score: 666  Moves: 781 ]
+[ MG Studios Parking Lot                              Score: 666  Moves: 798 ]
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > unlock car with keys
-[ MG Studios Parking Lot                              Score: 666  Moves: 782 ]
+[ MG Studios Parking Lot                              Score: 666  Moves: 799 ]
 You unlock the car with the keys.
 
 > enter car
-[ MG Studios Parking Lot                              Score: 666  Moves: 783 ]
+[ MG Studios Parking Lot                              Score: 666  Moves: 800 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > start car
-[ MG Studios Parking Lot                              Score: 666  Moves: 784 ]
+[ MG Studios Parking Lot                              Score: 666  Moves: 801 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 666  Moves: 785 ]
+[ Driving on Bob Hope Blvd                            Score: 666  Moves: 802 ]
 You are driving your car on Bob Hope Blvd.  The entrance to 134 West is to the south
 
 > s
-[ Driving on 134                                      Score: 666  Moves: 786 ]
+[ Driving on 134                                      Score: 666  Moves: 803 ]
 You are driving your car on 134 West.  134 West continues west.
 
 > w
-[ Driving on 134                                      Score: 666  Moves: 787 ]
+[ Driving on 134                                      Score: 666  Moves: 804 ]
 Some motorcycle riders squeeze by you between lanes. They look like your typical motorcycle riders.  Leather, tattoos, half naked women on the back seat..... They flip you off and roar away
 
 You are driving your car on 134 West. The cloverleaf to 101 South is northwest. 134 West continues southwest.
 
 > nw
-[ Driving on 101                                      Score: 666  Moves: 788 ]
+[ Driving on 101                                      Score: 666  Moves: 805 ]
 You are driving your car on 101 South.  101 South continues southeast.
 
 > se
-[ Driving on 101                                      Score: 666  Moves: 789 ]
+[ Driving on 101                                      Score: 666  Moves: 806 ]
 You are driving your car on 101 South.  The exit to Sunset Blvd is to the west. 101 South continues southeast.
 
 > w
-[ Driving on Sunset Blvd.                             Score: 666  Moves: 790 ]
+[ Driving on Sunset Blvd.                             Score: 666  Moves: 807 ]
 You are driving your car on Sunset Blvd.  Sunset Blvd continues west.
 
 > w
-[ Driving on Sunset Blvd                              Score: 666  Moves: 791 ]
+[ Driving on Sunset Blvd                              Score: 666  Moves: 808 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Rodeo Drive is to the north, but the street is closed to auto traffic for repairs.
 
 > s
-[ Beverly Suites Portico                              Score: 666  Moves: 792 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 809 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > park car
-[ Beverly Suites Portico                              Score: 666  Moves: 793 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 810 ]
 You drive up under the portico, turn off the car and get out.
 
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
@@ -2557,15 +2557,15 @@ the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 666  Moves: 794 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 811 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 666  Moves: 795 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 812 ]
 You show your keycard to the valet and give him your car keys.  He jumps in the car and screeches off toward the parking lot.
 
 > s
-[ Beverly Suites Lobby                                Score: 666  Moves: 796 ]
+[ Beverly Suites Lobby                                Score: 666  Moves: 813 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -2575,29 +2575,29 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > e
-[ Beverly Suites Elevator                             Score: 666  Moves: 797 ]
+[ Beverly Suites Elevator                             Score: 666  Moves: 814 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 666  Moves: 798 ]
+[ Beverly Suites Elevator                             Score: 666  Moves: 815 ]
 The elevator rises soundlessly and smoothly to the 14th Floor
 
 > w
-[ 14th Floor Hallway                                  Score: 666  Moves: 799 ]
+[ 14th Floor Hallway                                  Score: 666  Moves: 816 ]
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The
 elevator is to the east.
    There is a note pinned to your door
 
 > read note
-[ 14th Floor Hallway                                  Score: 666  Moves: 800 ]
+[ 14th Floor Hallway                                  Score: 666  Moves: 817 ]
 Thanks for the Lame-Toy.  I figured you left it for me to make up for the mess yesterday.  I got a cousin can fix it up like new.  Ya know, you're pretty OK, for a Geek..... Carmen
 
 > se
-[ Beverly Suites Suite                                Score: 666  Moves: 801 ]
+[ Beverly Suites Suite                                Score: 666  Moves: 818 ]
 You in your suite at the Beverly Suites.  The room is very luxurious.  There is a king sized bed.  It looks so comfortable, you just want to lie down and take a nap.  The door is to the northwest.
 
 > sleep
-[ Beverly Suites Suite                                Score: 666  Moves: 802 ]
+[ Beverly Suites Suite                                Score: 666  Moves: 819 ]
 You look at the bed and it looks so comfortable that you decide to take a
 little nap..........
 
@@ -2606,19 +2606,19 @@ The next thing you know, the sun is streaming in through the windows and the mai
 After coffee, a shower and a room service breakfast, you feel ready to face the world again.
 
 > nw
-[ 14th Floor Hallway                                  Score: 666  Moves: 803 ]
+[ 14th Floor Hallway                                  Score: 666  Moves: 820 ]
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The elevator is to the east.
 
 > e
-[ Beverly Suites Elevator                             Score: 666  Moves: 804 ]
+[ Beverly Suites Elevator                             Score: 666  Moves: 821 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 666  Moves: 805 ]
+[ Beverly Suites Elevator                             Score: 666  Moves: 822 ]
 The elevator descends soundlessly and smoothly to the Lobby
 
 > w
-[ Beverly Suites Lobby                                Score: 666  Moves: 806 ]
+[ Beverly Suites Lobby                                Score: 666  Moves: 823 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -2628,21 +2628,21 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > n
-[ Beverly Suites Portico                              Score: 666  Moves: 807 ]
+[ Beverly Suites Portico                              Score: 666  Moves: 824 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    A doorman is standing beside the front door.
 
 > n
-[ Rodeo Drive and Sunset                              Score: 666  Moves: 808 ]
+[ Rodeo Drive and Sunset                              Score: 666  Moves: 825 ]
 Your are standing on the corner of Rodeo and Sunset.  To the north are lots of terribly expensive stores.
 
 > n
-[ Rodeo Drive by Egregio's                            Score: 666  Moves: 809 ]
+[ Rodeo Drive by Egregio's                            Score: 666  Moves: 826 ]
 Your are on Rodeo Drive in the high rent district.  Egregio's is to the west and the Vapid Bassoon Salon is to the east.
 
 > w
-[ Egregio's                                           Score: 666  Moves: 810 ]
+[ Egregio's                                           Score: 666  Moves: 827 ]
 This is Egregio's, as featured on the Lifestyles of the Rich and Pretentious.
 The atmosphere is very conducive to spending money.  There are racks and racks
 of clothes and counters full of cosmetics.  Well dressed, unobtrusive sales
@@ -2652,37 +2652,37 @@ The exit is to the east.
    A salesgirl is circulating around the store behind you
 
 > ask shana about ensemble
-[ Egregio's                                           Score: 666  Moves: 811 ]
+[ Egregio's                                           Score: 666  Moves: 828 ]
 The clerk says
 
              - Oh, that'll look great on you.  Why don't you try it on ?
 
 > get ensemble
-[ Egregio's                                           Score: 666  Moves: 812 ]
+[ Egregio's                                           Score: 666  Moves: 829 ]
 You pick up the classic ensemble.
 
 > sw
-[ Egregio's Dressing Room                             Score: 666  Moves: 813 ]
+[ Egregio's Dressing Room                             Score: 666  Moves: 830 ]
 The dressing room is quite spacious.  The walls are panelled with mirrors so that you can see how you look from all angles.
 
 > wear ensemble
-[ Egregio's Dressing Room                             Score: 666  Moves: 814 ]
+[ Egregio's Dressing Room                             Score: 666  Moves: 831 ]
 You drop everything you are carrying and try on the ensemble
 
 > examine ensemble
-[ Egregio's Dressing Room                             Score: 666  Moves: 815 ]
+[ Egregio's Dressing Room                             Score: 666  Moves: 832 ]
 This is a classically styled ensemble, a beautifully tailored suit, fine silk shirt and a pair of italian leather shoes.  It would make anyone look like a million bucks.   Hopefully, it costs slightly less that. There is a price tag hidden in the sleeve.
 
 > get stamper
-[ Egregio's Dressing Room                             Score: 666  Moves: 816 ]
+[ Egregio's Dressing Room                             Score: 666  Moves: 833 ]
 You pick up the z stamper.
 
 > stamp tag with stamper
-[ Egregio's Dressing Room                             Score: 676  Moves: 817 ]
+[ Egregio's Dressing Room                             Score: 676  Moves: 834 ]
 You stamp little red-circles-with-lines-through-them all over the TAG.
 
 > get all
-[ Egregio's Dressing Room                             Score: 676  Moves: 818 ]
+[ Egregio's Dressing Room                             Score: 676  Moves: 835 ]
 You pick up the leather bag.
 You pick up the your wallet.
 You pick up the maxit card.
@@ -2703,7 +2703,7 @@ You pick up the gift certificate.
 You pick up the catalog page.
 
 > ne
-[ Egregio's                                           Score: 676  Moves: 819 ]
+[ Egregio's                                           Score: 676  Moves: 836 ]
 This is Egregio's, as featured on the Lifestyles of the Rich and Pretentious.
 The atmosphere is very conducive to spending money.  There are racks and racks
 of clothes and counters full of cosmetics.  Well dressed, unobtrusive sales
@@ -2712,7 +2712,7 @@ The exit is to the east.
    A salesgirl is circulating around the store behind you
 
 > buy ensemble
-[ Egregio's                                           Score: 686  Moves: 820 ]
+[ Egregio's                                           Score: 686  Moves: 837 ]
 Shana looks at the price tag...
 
                - Wow, what a good deal.  The price on this has been voided,
@@ -2721,11 +2721,11 @@ Shana looks at the price tag...
 She wraps up your old outfit and puts it in an Egregio's box.
 
 > e
-[ Rodeo Drive by Egregio's                            Score: 686  Moves: 821 ]
+[ Rodeo Drive by Egregio's                            Score: 686  Moves: 838 ]
 Your are on Rodeo Drive in the high rent district.  Egregio's is to the west and the Vapid Bassoon Salon is to the east.
 
 > e
-[ Vapid Bassoon Salon                                 Score: 686  Moves: 822 ]
+[ Vapid Bassoon Salon                                 Score: 686  Moves: 839 ]
 This is the Vapid Bassoon Salon.  It is decorated in the neo neo style.  There
 are miles of mirrors.  All of the actual hair styling takes place in discreet
 little booths.  The hum of blow dryers can be heard in the background.  Rodeo
@@ -2736,7 +2736,7 @@ Drive is seen, but not heard, to the west.
 You show the certificate to the babs.
           --- HIT ANY KEY ---
 
-[ Styling Booth                                       Score: 696  Moves: 823 ]
+[ Styling Booth                                       Score: 696  Moves: 840 ]
 A stylist comes out from one of the little booths.  Seeing your outfit, she knows exactly what kind of hair style you need.   She whisks you off to Vapid Bassoon's personal booth and begins to pour various cosmetilogical chemicals all over your hair.  After what seems like hours, Vapid makes his appearance. He takes out his personal gold scissors and his personal silver comb.  A hush falls over the entire salon.  Every breath is held, every movement stayed.....
 
 He combs a lock of hair, readies the scissors and .... SNIP !!!
@@ -2748,7 +2748,7 @@ The stylist blows your hair dry and presents you with a mirror to see the finish
 You are in a styling booth in the Vapid Bassoon Hair Salon.  There are lots of bottles of hair products here.
 
 > exit
-[ Vapid Bassoon Salon                                 Score: 696  Moves: 824 ]
+[ Vapid Bassoon Salon                                 Score: 696  Moves: 841 ]
 This is the Vapid Bassoon Salon.  It is decorated in the neo neo style.  There
 are miles of mirrors.  All of the actual hair styling takes place in discreet
 little booths.  The hum of blow dryers can be heard in the background.  Rodeo
@@ -2756,7 +2756,7 @@ Drive is seen, but not heard, to the west.
    A receptionist is behind the neo neo counter
 
 > w
-[ Rodeo Drive by Egregio's                            Score: 696  Moves: 825 ]
+[ Rodeo Drive by Egregio's                            Score: 696  Moves: 842 ]
 As you leave, Babs tells you
 
               - Thank you. and remember our motto here at Vapid Bassoon
@@ -2767,80 +2767,80 @@ As you leave, Babs tells you
 Your are on Rodeo Drive in the high rent district.  Egregio's is to the west and the Vapid Bassoon Salon is to the east.
 
 > s
-[ Rodeo Drive and Sunset                              Score: 696  Moves: 826 ]
+[ Rodeo Drive and Sunset                              Score: 696  Moves: 843 ]
 Your are standing on the corner of Rodeo and Sunset.  To the north are lots of terribly expensive stores.
 
 > s
-[ Beverly Suites Portico                              Score: 696  Moves: 827 ]
+[ Beverly Suites Portico                              Score: 696  Moves: 844 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 696  Moves: 828 ]
+[ Beverly Suites Portico                              Score: 696  Moves: 845 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 696  Moves: 829 ]
+[ Beverly Suites Portico                              Score: 696  Moves: 846 ]
 You show your keycard to the valet.  He jogs back toward the parking lot, and after a few minutes, screeches up in your car.  He holds the door open for you while you get in.
 
 > enter car
-[ Beverly Suites Portico                              Score: 696  Moves: 830 ]
+[ Beverly Suites Portico                              Score: 696  Moves: 847 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > start car
-[ Beverly Suites Portico                              Score: 696  Moves: 831 ]
+[ Beverly Suites Portico                              Score: 696  Moves: 848 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > n
-[ Driving on Sunset Blvd                              Score: 696  Moves: 832 ]
+[ Driving on Sunset Blvd                              Score: 696  Moves: 849 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Sunset Blvd continues east.
 
 > e
-[ Driving on Sunset Blvd.                             Score: 696  Moves: 833 ]
+[ Driving on Sunset Blvd.                             Score: 696  Moves: 850 ]
 You are driving your car on Sunset Blvd.  The cloverleaf to 101 North is to the south.  Sunset Blvd continues east.
 
 > s
-[ Driving on 101                                      Score: 696  Moves: 834 ]
+[ Driving on 101                                      Score: 696  Moves: 851 ]
 You are driving your car on 101 North.  101 North continues northwest.
 
 > nw
-[ Driving on 101                                      Score: 696  Moves: 835 ]
+[ Driving on 101                                      Score: 696  Moves: 852 ]
 Some motorcycle riders squeeze by you between lanes. They look like your typical motorcycle riders.  Leather, tattoos, half naked women on the back seat..... They flip you off and roar away
 
 You are driving your car on 101 North.  The exit to 134 East is to the north. 101 North continues west
 
 > n
-[ Driving on 134                                      Score: 696  Moves: 836 ]
+[ Driving on 134                                      Score: 696  Moves: 853 ]
 You are driving your car on 134 East.  134 East continues east.
 
 > e
-[ Driving on 134                                      Score: 696  Moves: 837 ]
+[ Driving on 134                                      Score: 696  Moves: 854 ]
 A CHP pulls up beside you with his lights flashing.... He looks just like Eric Whats-his-name. He winks at you.
 
 You are driving your car on 134 East.  The exit to Bob Hope Blvd is south. 134 East continues east.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 696  Moves: 838 ]
+[ Driving on Bob Hope Blvd                            Score: 696  Moves: 855 ]
 You are driving your car on Bob Hope Blvd.  The Marvelous Griffon Studios parking lot is to the north
 
 > n
-[ MG Studios Parking Lot                              Score: 696  Moves: 839 ]
+[ MG Studios Parking Lot                              Score: 696  Moves: 856 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > park car
-[ MG Studios Parking Lot                              Score: 696  Moves: 840 ]
+[ MG Studios Parking Lot                              Score: 696  Moves: 857 ]
 You pull into a convenient parking place.  Turn off the car and get out.
 
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > lock car with keys
-[ MG Studios Parking Lot                              Score: 696  Moves: 841 ]
+[ MG Studios Parking Lot                              Score: 696  Moves: 858 ]
 You lock the car with the keys.
 
 > w
-[ MG Studios Lobby                                    Score: 696  Moves: 842 ]
+[ MG Studios Lobby                                    Score: 696  Moves: 859 ]
 You are in the MG Studios lobby.  There is a door leading to the taping
 studios to the north and a door marked EMPLOYEES ONLY to the southwest. The
 door to the parking lot is to the east.
@@ -2860,7 +2860,7 @@ A harried looking girl comes out of Studio 3 and takes you back to the green roo
 
 [Press any key...]
 
-[ Green Room                                          Score: 696  Moves: 843 ]
+[ Green Room                                          Score: 696  Moves: 860 ]
 An MG staffer takes all your thing and locks them up for you.  Another Staffer starts to interview you so that Alec LeHunk, the Host of Schleopardy, can ask you incisive, intelligent questions during the show opening.  The other two contestants are here and they both look pretty smart.
 
 You sure hope you don't make as idiot of yourself on coast-to-coast TV.
@@ -2885,7 +2885,7 @@ Applause signs flash all over the studio.  The stage lights come up and Smart Al
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 696  Moves: 843 ]
+[ Schleopardy Set                                     Score: 696  Moves: 860 ]
 Alec flashes a sexy smile at the audience -
 
            - Welcome to Schleopardy and welcome to our three contestants for
@@ -2910,7 +2910,7 @@ Alec flashes a sexy smile at the audience -
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 696  Moves: 844 ]
+[ Schleopardy Set                                     Score: 696  Moves: 861 ]
 Alec flashes another sexy smile and turns to the game board
 
             - Now, let's look at the categories for our first round of
@@ -2949,7 +2949,7 @@ The score is now:
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 696  Moves: 845 ]
+[ Schleopardy Set                                     Score: 696  Moves: 862 ]
 He chooses the next category - May I have Physics for $100, please, Alec
 
 The $100 space under PHYSICS reveals the question, which Alec reads aloud -
@@ -2973,7 +2973,7 @@ The score is now:
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 696  Moves: 846 ]
+[ Schleopardy Set                                     Score: 696  Moves: 863 ]
 He chooses the next category - May I have the Actors & Roles for $100, Alec
 
 The $100 space under ACTORS reveals the question, which Alec reads aloud -
@@ -2997,7 +2997,7 @@ The score is now:
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 696  Moves: 847 ]
+[ Schleopardy Set                                     Score: 696  Moves: 864 ]
 He chooses the next category - May I have Opera for $100, please, Alec
 
 The $100 space under OPERA reveals the question, which Alec reads aloud -
@@ -3027,7 +3027,7 @@ During the commercial, technicians and staffers swarm all over the stage, redoin
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 696  Moves: 848 ]
+[ Schleopardy Set                                     Score: 696  Moves: 865 ]
 After the break, Alec turns to the game board -
 
             - Now, it's time for the second round of Schleopardy.  In our
@@ -3045,7 +3045,7 @@ As Alec announces the categories, the board lights up.
 > 
 
 > examine board
-[ Schleopardy Set                                     Score: 696  Moves: 849 ]
+[ Schleopardy Set                                     Score: 696  Moves: 866 ]
                RELIGION  WEATHER  HAPPY HOUR   SIT COMS   AIRPORTS
               ----------------------------------------------------
                  $200     $200       $200        $200        $200
@@ -3056,7 +3056,7 @@ As Alec announces the categories, the board lights up.
               ----------------------------------------------------
 
 > pick airports for 200
-[ Schleopardy Set                                     Score: 706  Moves: 850 ]
+[ Schleopardy Set                                     Score: 706  Moves: 867 ]
 You choose the next category - May I have Airports for $200, please, Alec
 
 The $200 space under AIRPORTS reveals the question, which Alec reads aloud
@@ -3064,11 +3064,11 @@ The $200 space under AIRPORTS reveals the question, which Alec reads aloud
           - Which abbreviation is used for Dallas-Fort Worth Airport ?
 
 > push buzzer
-[ Schleopardy Set                                     Score: 706  Moves: 851 ]
+[ Schleopardy Set                                     Score: 706  Moves: 868 ]
 You ring in first ...That means you get to ANSWER !!
 
 > answer dfw
-[ Schleopardy Set                                     Score: 716  Moves: 852 ]
+[ Schleopardy Set                                     Score: 716  Moves: 869 ]
 Alec smiles - That's absolutely right, Bubba... Pick another question .... The score is now:
 
     GNORMAN : $4500          RALPH : $1500         BUBBA : $200
@@ -3078,7 +3078,7 @@ Alec smiles - That's absolutely right, Bubba... Pick another question .... The s
 > 
 
 > pick airports for 400
-[ Schleopardy Set                                     Score: 726  Moves: 853 ]
+[ Schleopardy Set                                     Score: 726  Moves: 870 ]
 You choose the next category - May I have Airports for $400, please, Alec
 
 The $400 space under AIRPORTS reveals the question, which Alec reads aloud
@@ -3086,11 +3086,11 @@ The $400 space under AIRPORTS reveals the question, which Alec reads aloud
                     - Which airport is abbreviated ATL ?
 
 > push buzzer
-[ Schleopardy Set                                     Score: 726  Moves: 854 ]
+[ Schleopardy Set                                     Score: 726  Moves: 871 ]
 You ring in first ...That means you get to ANSWER !!
 
 > answer atlanta
-[ Schleopardy Set                                     Score: 736  Moves: 855 ]
+[ Schleopardy Set                                     Score: 736  Moves: 872 ]
 Alec smiles - That's absolutely right, Bubba... Pick another question .... The score is now:
 
     GNORMAN : $4500          RALPH : $1500         BUBBA : $600
@@ -3100,7 +3100,7 @@ Alec smiles - That's absolutely right, Bubba... Pick another question .... The s
 > 
 
 > pick airports for 600
-[ Schleopardy Set                                     Score: 746  Moves: 856 ]
+[ Schleopardy Set                                     Score: 746  Moves: 873 ]
 You choose the next category - May I have Airports for $600, please, Alec
 
 The $600 space under AIRPORTS reveals the question, which Alec reads aloud
@@ -3108,11 +3108,11 @@ The $600 space under AIRPORTS reveals the question, which Alec reads aloud
           - What is the abbreviation for Chicago's O'Hare Airport ?
 
 > push buzzer
-[ Schleopardy Set                                     Score: 746  Moves: 857 ]
+[ Schleopardy Set                                     Score: 746  Moves: 874 ]
 You ring in first ...That means you get to ANSWER !!
 
 > answer ord
-[ Schleopardy Set                                     Score: 756  Moves: 858 ]
+[ Schleopardy Set                                     Score: 756  Moves: 875 ]
 Alec smiles - That's absolutely right, Bubba... Pick another question .... The score is now:
 
     GNORMAN : $4500          RALPH : $1500         BUBBA : $1200
@@ -3122,7 +3122,7 @@ Alec smiles - That's absolutely right, Bubba... Pick another question .... The s
 > 
 
 > pick airports for 800
-[ Schleopardy Set                                     Score: 766  Moves: 859 ]
+[ Schleopardy Set                                     Score: 766  Moves: 876 ]
 You choose the next category - May I have Airports for $800, please, Alec
 
 The $800 space under AIRPORTS reveals the question, which Alec reads aloud
@@ -3130,11 +3130,11 @@ The $800 space under AIRPORTS reveals the question, which Alec reads aloud
                   - Where would you arrive if you flew into EWR ?
 
 > push buzzer
-[ Schleopardy Set                                     Score: 766  Moves: 860 ]
+[ Schleopardy Set                                     Score: 766  Moves: 877 ]
 You ring in first ...That means you get to ANSWER !!
 
 > answer newark
-[ Schleopardy Set                                     Score: 776  Moves: 861 ]
+[ Schleopardy Set                                     Score: 776  Moves: 878 ]
 Alec smiles - That's absolutely right, Bubba... Pick another question .... The score is now:
 
     GNORMAN : $4500          RALPH : $1500         BUBBA : $2000
@@ -3144,7 +3144,7 @@ Alec smiles - That's absolutely right, Bubba... Pick another question .... The s
 > 
 
 > pick airports for 1000
-[ Schleopardy Set                                     Score: 786  Moves: 862 ]
+[ Schleopardy Set                                     Score: 786  Moves: 879 ]
 You choose the next category - May I have Airports for $1000, please, Alec
 
 The $1000 space under AIRPORTS reveals the question, which Alec reads aloud
@@ -3159,7 +3159,7 @@ Bells ring and lights flash .... Alec tells you -
                 What do you want to do, Bubba - DOUBLE or NOTHING ?
 
 > double
-[ Schleopardy Set                                     Score: 786  Moves: 863 ]
+[ Schleopardy Set                                     Score: 786  Moves: 880 ]
               - OK, Bubba, for $2000, here's your clue....
 
 The $1000 space under AIRPORTS reveals the question, which Alec reads aloud -
@@ -3168,13 +3168,13 @@ The $1000 space under AIRPORTS reveals the question, which Alec reads aloud -
                Airport ?
 
 > answer lga
-[ Schleopardy Set                                     Score: 796  Moves: 864 ]
+[ Schleopardy Set                                     Score: 796  Moves: 881 ]
 Alec smiles - That's absolutely right, Bubba... Pick another question .... The score is now:
 
     GNORMAN : $4500          RALPH : $1500         BUBBA : $4000
 
 > pick religion for 200
-[ Schleopardy Set                                     Score: 796  Moves: 865 ]
+[ Schleopardy Set                                     Score: 796  Moves: 882 ]
 He chooses the next category - May I have Religion for $200, please, Alec
 
 The $200 space under RELIGION reveals the question, which Alec reads aloud -
@@ -3198,7 +3198,7 @@ The score is now:
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 796  Moves: 866 ]
+[ Schleopardy Set                                     Score: 796  Moves: 883 ]
 He chooses the next category - May I have Sit Coms for $200, please, Alec
 
 The $200 space under SIT COMS reveals the question, which Alec reads aloud -
@@ -3222,7 +3222,7 @@ The score is now:
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 796  Moves: 867 ]
+[ Schleopardy Set                                     Score: 796  Moves: 884 ]
 He chooses the next category - May I have Happy Hour for $200, please, Alec
 
 The $200 space under HAPPY HOUR reveals the question, which Alec reads aloud -
@@ -3246,7 +3246,7 @@ The score is now:
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 796  Moves: 868 ]
+[ Schleopardy Set                                     Score: 796  Moves: 885 ]
 He chooses the next category - May I have the Weather for $200, Alec
 
 The $200 space under WEATHER reveals the question, which Alec reads aloud -
@@ -3298,7 +3298,7 @@ The audience applauds .......
 
 [Press any key...]
 
-[ Schleopardy Set                                     Score: 796  Moves: 869 ]
+[ Schleopardy Set                                     Score: 796  Moves: 886 ]
 Alec thanks the announcer and turns to the camera -
 
                Now, let's see what our category is for Round #3 -
@@ -3329,7 +3329,7 @@ The space under MEDIEVAL MINUTIA reveals the question,
  WHAT WAS THE LOCATION OF THE PAPAL SEE UNDER CLEMENT THE 5TH ?
 
 avignon
-[ Schleopardy Set                                     Score: 796  Moves: 870 ]
+[ Schleopardy Set                                     Score: 796  Moves: 887 ]
 The music stops and Alec turns to the players -
 
               - Ok, contestants, you time is up.  Bubba, let's start with
@@ -3385,7 +3385,7 @@ The audience applauds wildly.  You and Ralph shake hands with Gnorman, and Alec 
 
 [Press any key...]
 
-[ MG Studios Lobby                                    Score: 846  Moves: 871 ]
+[ MG Studios Lobby                                    Score: 846  Moves: 888 ]
 An MG Staffer takes you back to the green room to return your things and
 tell you how to claim your prize...
             - Here is a voucher for your Club Merde vacation and your money.
@@ -3406,58 +3406,58 @@ There is a reception desk in the middle of the lobby.
    There is a security guard patrolling the lobby.
 
 > e
-[ MG Studios Parking Lot                              Score: 846  Moves: 872 ]
+[ MG Studios Parking Lot                              Score: 846  Moves: 889 ]
 You are in the MG Parking Lot.  The door to the studio lobby is to the west.
    There is a luxury car parked here.
 
 > unlock car with keys
-[ MG Studios Parking Lot                              Score: 846  Moves: 873 ]
+[ MG Studios Parking Lot                              Score: 846  Moves: 890 ]
 You unlock the car with the keys.
 
 > enter car
-[ MG Studios Parking Lot                              Score: 846  Moves: 874 ]
+[ MG Studios Parking Lot                              Score: 846  Moves: 891 ]
 You are in your car in the MG Parking Lot.  The door to the studio lobby is to the west.
 
 > start car
-[ MG Studios Parking Lot                              Score: 846  Moves: 875 ]
+[ MG Studios Parking Lot                              Score: 846  Moves: 892 ]
 You put the keys in the ignition and start the car.  An automatic seatbelt and shoulder harness slide into place.  You drive to the exit of the parking lot.
 
 > s
-[ Driving on Bob Hope Blvd                            Score: 846  Moves: 876 ]
+[ Driving on Bob Hope Blvd                            Score: 846  Moves: 893 ]
 You are driving your car on Bob Hope Blvd.  The entrance to 134 West is to the south
 
 > s
-[ Driving on 134                                      Score: 846  Moves: 877 ]
+[ Driving on 134                                      Score: 846  Moves: 894 ]
 You are driving your car on 134 West.  134 West continues west.
 
 > w
-[ Driving on 134                                      Score: 846  Moves: 878 ]
+[ Driving on 134                                      Score: 846  Moves: 895 ]
 Some motorcycle riders squeeze by you between lanes. They look like your typical motorcycle riders.  Leather, tattoos, half naked women on the back seat..... They flip you off and roar away
 
 You are driving your car on 134 West. The cloverleaf to 101 South is northwest. 134 West continues southwest.
 
 > nw
-[ Driving on 101                                      Score: 846  Moves: 879 ]
+[ Driving on 101                                      Score: 846  Moves: 896 ]
 You are driving your car on 101 South.  101 South continues southeast.
 
 > se
-[ Driving on 101                                      Score: 846  Moves: 880 ]
+[ Driving on 101                                      Score: 846  Moves: 897 ]
 You are driving your car on 101 South.  The exit to Sunset Blvd is to the west. 101 South continues southeast.
 
 > w
-[ Driving on Sunset Blvd.                             Score: 846  Moves: 881 ]
+[ Driving on Sunset Blvd.                             Score: 846  Moves: 898 ]
 You are driving your car on Sunset Blvd.  Sunset Blvd continues west.
 
 > w
-[ Driving on Sunset Blvd                              Score: 846  Moves: 882 ]
+[ Driving on Sunset Blvd                              Score: 846  Moves: 899 ]
 You are driving your car on Sunset Blvd.  The Beverly Suites Hotel is to the south.  Rodeo Drive is to the north, but the street is closed to auto traffic for repairs.
 
 > s
-[ Beverly Suites Portico                              Score: 846  Moves: 883 ]
+[ Beverly Suites Portico                              Score: 846  Moves: 900 ]
 You are in your car in front of the Beverly Suites Hotel.
 
 > park car
-[ Beverly Suites Portico                              Score: 846  Moves: 884 ]
+[ Beverly Suites Portico                              Score: 846  Moves: 901 ]
 You drive up under the portico, turn off the car and get out.
 
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
@@ -3466,15 +3466,15 @@ the south.
    A doorman is standing beside the front door.
 
 > tip doorman
-[ Beverly Suites Portico                              Score: 846  Moves: 885 ]
+[ Beverly Suites Portico                              Score: 846  Moves: 902 ]
 You hand the doorman a discretely folded bill. He pockets the tip and blows his little doorman's whistle.  A parking valet comes jogging around the corner.
 
 > show keycard to valet
-[ Beverly Suites Portico                              Score: 846  Moves: 886 ]
+[ Beverly Suites Portico                              Score: 846  Moves: 903 ]
 You show your keycard to the valet and give him your car keys.  He jumps in the car and screeches off toward the parking lot.
 
 > s
-[ Beverly Suites Lobby                                Score: 846  Moves: 887 ]
+[ Beverly Suites Lobby                                Score: 846  Moves: 904 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -3484,23 +3484,23 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > e
-[ Beverly Suites Elevator                             Score: 846  Moves: 888 ]
+[ Beverly Suites Elevator                             Score: 846  Moves: 905 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 846  Moves: 889 ]
+[ Beverly Suites Elevator                             Score: 846  Moves: 906 ]
 The elevator rises soundlessly and smoothly to the 14th Floor
 
 > w
-[ 14th Floor Hallway                                  Score: 846  Moves: 890 ]
+[ 14th Floor Hallway                                  Score: 846  Moves: 907 ]
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The elevator is to the east.
 
 > se
-[ Beverly Suites Suite                                Score: 846  Moves: 891 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 908 ]
 You in your suite at the Beverly Suites.  The room is very luxurious.  There is a king sized bed.  It looks so comfortable, you just want to lie down and take a nap.  The door is to the northwest.
 
 > sleep
-[ Beverly Suites Suite                                Score: 846  Moves: 892 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 909 ]
 You look at the bed and it looks so comfortable that you decide to take a
 little nap..........
 
@@ -3513,7 +3513,7 @@ You check your hair after your shower and it looks even better than before. Vapi
 As you finish your breakfast, the bellboy knocks on the door and delivers the luggage and the wardrobe you won on Schleopardy.
 
 > inventory
-[ Beverly Suites Suite                                Score: 846  Moves: 893 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 910 ]
 You're carrying:
    leather bag
    your wallet
@@ -3538,7 +3538,7 @@ You're wearing:
    classic ensemble
 
 > look
-[ Beverly Suites Suite                                Score: 846  Moves: 894 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 911 ]
 You in your suite at the Beverly Suites.  The room is very luxurious.  There is
 a king sized bed.  It looks so comfortable, you just want to lie down and take
 a nap.  The door is to the northwest.
@@ -3547,35 +3547,35 @@ a nap.  The door is to the northwest.
    There is a new wardrobe here.
 
 > open suitcase
-[ Beverly Suites Suite                                Score: 846  Moves: 895 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 912 ]
 You have opened the suitcase.
 
 > put wardrobe in suitcase
-[ Beverly Suites Suite                                Score: 846  Moves: 896 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 913 ]
 You place the wardrobe in the suitcase.
 
 > close suitcase
-[ Beverly Suites Suite                                Score: 846  Moves: 897 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 914 ]
 You have closed the suitcase.
 
 > get suitcase
-[ Beverly Suites Suite                                Score: 846  Moves: 898 ]
+[ Beverly Suites Suite                                Score: 846  Moves: 915 ]
 You pick up the new suitcase.
 
 > nw
-[ 14th Floor Hallway                                  Score: 846  Moves: 899 ]
+[ 14th Floor Hallway                                  Score: 846  Moves: 916 ]
 You are on the balcony of the 14th floor.  Your room is to the southeast.  The elevator is to the east.
 
 > e
-[ Beverly Suites Elevator                             Score: 846  Moves: 900 ]
+[ Beverly Suites Elevator                             Score: 846  Moves: 917 ]
 You in one of the Beverly Suites elevators.  The elevator is panelled in rose wood, and music softly plays in the background.  There is a slot in the control panel in which to insert your keycard.  The door is to the west.
 
 > put keycard in slot
-[ Beverly Suites Elevator                             Score: 846  Moves: 901 ]
+[ Beverly Suites Elevator                             Score: 846  Moves: 918 ]
 The elevator descends soundlessly and smoothly to the Lobby
 
 > w
-[ Beverly Suites Lobby                                Score: 846  Moves: 902 ]
+[ Beverly Suites Lobby                                Score: 846  Moves: 919 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -3585,21 +3585,21 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > s
-[ South Lobby                                         Score: 846  Moves: 903 ]
+[ South Lobby                                         Score: 846  Moves: 920 ]
 You are in the south lobby of the Beverly Suites Hotel.  The lobby continues
 to the north.  There are some shops here; the hotel gift shop to the southwest,
 a travel agency to the south and an Avid Car Rental Office to the southeast.
    There is a slot on the wall beside the Avid Office
 
 > s
-[ Good Trips Travel Agency                            Score: 846  Moves: 904 ]
+[ Good Trips Travel Agency                            Score: 846  Moves: 921 ]
 This is the Good Trips Travel Agency.   There are posters all over the walls
 advertising various scenic and romantic holiday destinations.
    There are lots of travel posters on the walls
    There is a Good Trips Travel Agent sitting at the desk
 
 > show voucher to trips
-[ Good Trips Travel Agency                            Score: 856  Moves: 905 ]
+[ Good Trips Travel Agency                            Score: 856  Moves: 922 ]
 You show the voucher to the trips.
 The travel agent turns to her computer terminal and types away madly on the keyboard.  After a few minutes, she gets a listing on your ticket. She looks at it and tells you -
 
@@ -3610,7 +3610,7 @@ The travel agent turns to her computer terminal and types away madly on the keyb
 She hands you a brochure about Club Merde and turns back to her terminal -
 
 > wait
-[ Good Trips Travel Agency                            Score: 856  Moves: 906 ]
+[ Good Trips Travel Agency                            Score: 856  Moves: 923 ]
 Time passes...
 
 > wait
@@ -3637,7 +3637,7 @@ She turns back to her terminal -
              today... How's that ?
 
 Yes or no?  y
-[ Good Trips Travel Agency                            Score: 866  Moves: 907 ]
+[ Good Trips Travel Agency                            Score: 866  Moves: 924 ]
 Alice let's her fingers fly like quicksilver over the keyboard and finally announces -
 
            - There we are, all set !  Just check in for your flight at LAX at
@@ -3645,14 +3645,14 @@ Alice let's her fingers fly like quicksilver over the keyboard and finally annou
              meet you at the airport in Mazatlan.  Have a good time !!!
 
 > n
-[ South Lobby                                         Score: 866  Moves: 908 ]
+[ South Lobby                                         Score: 866  Moves: 925 ]
 You are in the south lobby of the Beverly Suites Hotel.  The lobby continues
 to the north.  There are some shops here; the hotel gift shop to the southwest,
 a travel agency to the south and an Avid Car Rental Office to the southeast.
    There is a slot on the wall beside the Avid Office
 
 > n
-[ Beverly Suites Lobby                                Score: 866  Moves: 909 ]
+[ Beverly Suites Lobby                                Score: 866  Moves: 926 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -3665,7 +3665,7 @@ The elevators are to the east.  The main doors are north.
           - Good morning, are you ready to check out ?
 
 Yes or no?  y
-[ Beverly Suites Lobby                                Score: 871  Moves: 910 ]
+[ Beverly Suites Lobby                                Score: 871  Moves: 927 ]
 You give your keycard to the desk clerk.  He reviews your hotel record for any additional charges, gets your car keys from behind the counter and hands them to you.
 
           - I hope you have had a pleasant stay with us and will consider the
@@ -3681,27 +3681,27 @@ You give your car rental contract to the desk clerk.  He validates it with your 
             the airport ?
 
 Yes or no?  y
-[ Beverly Suites Lobby                                Score: 876  Moves: 911 ]
+[ Beverly Suites Lobby                                Score: 876  Moves: 928 ]
 
 > s
-[ South Lobby                                         Score: 876  Moves: 912 ]
+[ South Lobby                                         Score: 876  Moves: 929 ]
 You are in the south lobby of the Beverly Suites Hotel.  The lobby continues
 to the north.  There are some shops here; the hotel gift shop to the southwest,
 a travel agency to the south and an Avid Car Rental Office to the southeast.
    There is a slot on the wall beside the Avid Office
 
 > put agreement in slot
-[ South Lobby                                         Score: 876  Moves: 913 ]
+[ South Lobby                                         Score: 876  Moves: 930 ]
 You put the agreement in the slot.
             - Bye-bye, Agreement.......
 
 > put keys in slot
-[ South Lobby                                         Score: 881  Moves: 914 ]
+[ South Lobby                                         Score: 881  Moves: 931 ]
 You put the keys in the slot.
             - Bye-bye, Keys.......
 
 > n
-[ Beverly Suites Lobby                                Score: 881  Moves: 915 ]
+[ Beverly Suites Lobby                                Score: 881  Moves: 932 ]
 You are in the lobby of the Beverly Suites Hotel.  There is a fountain playing
 quietly in the atrium, which is open to the skylights 20 stories above.  The
 balconies surrounding the atrium have plants hanging over the edges, giving a
@@ -3711,7 +3711,7 @@ The elevators are to the east.  The main doors are north.
    A desk clerk is standing behind the check-in desk.
 
 > n
-[ Beverly Suites Portico                              Score: 881  Moves: 916 ]
+[ Beverly Suites Portico                              Score: 881  Moves: 933 ]
 You standing in front of the Beverly Suites Hotel.  The entrance doors are to
 the south.
    There is a limousine parked under the portico
@@ -3724,7 +3724,7 @@ into the limo, lean back and enjoy the luxury........
 
 [Press any key...]
 
-[ Curbside at LAX                                     Score: 881  Moves: 917 ]
+[ Curbside at LAX                                     Score: 881  Moves: 934 ]
 Before you know it, you are pulling up in front of the airport.
 
 The chauffeur holds the door for you as your climb and out, checks your luggage with the SkyCAAp. He tips the SkycAAp, tips his cap, winks and drives off
@@ -3749,7 +3749,7 @@ She clutches at you in desperation....
 
 [Press any key...]
 
-[ Curbside at LAX                                     Score: 886  Moves: 918 ]
+[ Curbside at LAX                                     Score: 886  Moves: 935 ]
 
                             IS IT ??? .......
 
@@ -3761,7 +3761,7 @@ Well, you don't have to worry about that, do you ? Because you always register y
 Keep those cards and letters coming .....
 
 > e
-[ Airport Lobby                                       Score: 886  Moves: 919 ]
+[ Airport Lobby                                       Score: 886  Moves: 936 ]
 You are in the AAlied AAirlines Departures Lobby.  There is a long counter to
 the south with lots of stations.  There are lines in front of all the stations,
 except for the one marked FIRST CLASS PASSENGERS ONLY.
@@ -3769,14 +3769,14 @@ An escalator leads up to the Security check point and concourse.
    There is a uniformed Lobby AAtendAAnt here.
 
 > s
-[ First Class Check-In                                Score: 886  Moves: 920 ]
+[ First Class Check-In                                Score: 886  Moves: 937 ]
 You walk up to the First Class Desk, smiling graciously at all the peons waiting in line for Coach !
 
 You are standing at the First Class Check-In Counter.
    There is a uniformed Desk AAttendAAnt here.
 
 > show ticket to maandi
-[ First Class Check-In                                Score: 886  Moves: 921 ]
+[ First Class Check-In                                Score: 886  Moves: 938 ]
 She takes your ticket and looks at it.
 
              - Oh, one of our First ClAAss pAAssengers ! I see you AAre
@@ -3784,7 +3784,7 @@ She takes your ticket and looks at it.
                your Visitor's Permit, I will need to see AA picture ID.
 
 > show badge to maandi
-[ First Class Check-In                                Score: 886  Moves: 922 ]
+[ First Class Check-In                                Score: 886  Moves: 939 ]
 She punches a few buttons on her computer terminal and hands you a Mexican Visitor's Permit.
 
              - Keep this Permit with you at all times, just like a Passport.
@@ -3793,7 +3793,7 @@ She punches a few buttons on her computer terminal and hands you a Mexican Visit
                today ?
 
 > give paass to maandi
-[ First Class Check-In                                Score: 896  Moves: 923 ]
+[ First Class Check-In                                Score: 896  Moves: 940 ]
 She takes your AAirpAAss and runs it through a card reader.
 
        - There, now AAll you hAAve to do is put the AAirpAAss in AAny
@@ -3803,7 +3803,7 @@ She takes your AAirpAAss and runs it through a card reader.
 She returns the AAirpAAss to you.
 
 > n
-[ Airport Lobby                                       Score: 896  Moves: 924 ]
+[ Airport Lobby                                       Score: 896  Moves: 941 ]
 As you start to leave the desk, she tells you.
 
              - We hope you enjoy your journey to Mexico, just remember to
@@ -3817,18 +3817,18 @@ An escalator leads up to the Security check point and concourse.
    There is a uniformed Lobby AAtendAAnt here.
 
 > u
-[ Upper Lobby                                         Score: 896  Moves: 925 ]
+[ Upper Lobby                                         Score: 896  Moves: 942 ]
 You have arrived in the upper lobby of the airport.  The Security Gate is to the east.  An escalator leads down to the Lower Lobby.
 
 > e
-[ Security Gate                                       Score: 896  Moves: 926 ]
+[ Security Gate                                       Score: 896  Moves: 943 ]
 This is the security checkpoint.  Only ticketed passengers can proceed past the
 gate.  There is an X-ray machine here and a metal detector gate.  The upper
 lobby is to the west.
    There is a security agent standing by the gate
 
 > show ticket to agent
-[ Main Concourse                                      Score: 896  Moves: 927 ]
+[ Main Concourse                                      Score: 896  Moves: 944 ]
 He takes your ticket and looks at it.
 
              - Oh, one of our First Class passengers ! The First Class
@@ -3840,41 +3840,41 @@ He ushers you though the Security Gate without even putting your bag through the
 You are in the main concourse of the airport.  Departure gates are to the north and south.  The concourse is continues southeast. Security is to the west.
 
 > se
-[ Main Concourse                                      Score: 896  Moves: 928 ]
+[ Main Concourse                                      Score: 896  Moves: 945 ]
 You are in the main concourse of the airport.  Departure gates are to the north and south.  The concourse is continues southeast.
 
 > se
-[ Main Concourse                                      Score: 896  Moves: 929 ]
+[ Main Concourse                                      Score: 896  Moves: 946 ]
 You are in the main concourse of the airport.  Departure gates are to the north and south.  The concourse turns to the east.
 
 > e
-[ End of the Main Concourse                           Score: 896  Moves: 930 ]
+[ End of the Main Concourse                           Score: 896  Moves: 947 ]
 This is the end of the main concourse.  It opens out into a large circular room with gates to the east, south and north.  The First Class Departure Lounge is to the northeast.
 
 > ne
-[ First Class Departure Lounge                        Score: 896  Moves: 931 ]
+[ First Class Departure Lounge                        Score: 896  Moves: 948 ]
 The First Class lounge looks more like a private club.  There are leather arm chair groupings, oak tables and sculptured carpets on the floor.
 
 > sit
-[ First Class Departure Lounge                        Score: 896  Moves: 932 ]
+[ First Class Departure Lounge                        Score: 896  Moves: 949 ]
 You sit down in a nice leather chair in the departure lounge and wait for your flight to be called.  An AAtendAAnt brings you a cocktail and let's you know that she will call you when it is time to board the plane. (Boy, this sure beats the plastic chairs and paper cups in coach !) You need to specify a noun!
 
 > drink cocktail
-[ First Class Departure Lounge                        Score: 896  Moves: 933 ]
+[ First Class Departure Lounge                        Score: 896  Moves: 950 ]
 You drink the cocktail.  It has a kind of a citrus flavor, like orange juice with a kick !!!
 
 The First Class Flight AAttendAAnt brings you another cocktail.
 
 > wait
-[ First Class Departure Lounge                        Score: 896  Moves: 934 ]
+[ First Class Departure Lounge                        Score: 896  Moves: 951 ]
 Time passes...
 
 > wait
-[ First Class Departure Lounge                        Score: 896  Moves: 935 ]
+[ First Class Departure Lounge                        Score: 896  Moves: 952 ]
 Time passes...
 
 > wait
-[ First Class Departure Lounge                        Score: 896  Moves: 936 ]
+[ First Class Departure Lounge                        Score: 896  Moves: 953 ]
 Time passes...
 
 > wait
@@ -3884,7 +3884,7 @@ You proceed down the jetway, board your flight and find your seAAt.
 
 [Press any key...]
 
-[ In First Class                                      Score: 896  Moves: 937 ]
+[ In First Class                                      Score: 896  Moves: 954 ]
 You are flying from Los Angeles to Mazatlan in First Class.
 
 This is the first class section of the plane.  The seats are upholstered in
@@ -3893,11 +3893,11 @@ drinks and hors d'oevers.  You think you could get used to this.....
    There is a leather bag under the seat in front of you.
 
 > examine seat
-[ In First Class                                      Score: 896  Moves: 938 ]
+[ In First Class                                      Score: 896  Moves: 955 ]
 After you get settled in your comfortable First Class seat.  The First Class Flight AAttendAAnt comes around with cocktails and gives you a copy of the latest issue of AAirline magazine.
 
 > get bag
-[ In First Class                                      Score: 896  Moves: 939 ]
+[ In First Class                                      Score: 896  Moves: 956 ]
 You pick up the stowed bag.
 
 > read magazine
@@ -3912,7 +3912,7 @@ You settle back into your cushy First Class seat, get a soft First Class pillow 
 
 [Press any key...]
 
-[ Arrival Gate in Mazatlan                            Score: 896  Moves: 940 ]
+[ Arrival Gate in Mazatlan                            Score: 896  Moves: 957 ]
 The Flight AAttendAAnt personally awakens you and tells you to prepare for arrival.  When you wake up, you notice that your classic hairstyle has gotten mussed up, but a quick shake of your head leaves your hair still looking nice.
 
 Before you know it, the plane is parked at the gate and everyone else on the plane has to wait while you and the rest of the First Class passengers head up the jetway....
@@ -3920,25 +3920,66 @@ Before you know it, the plane is parked at the gate and everyone else on the pla
 You are at your arrival gate at Mazatlan.  There is a hallway to the south.
 
 > look
-[ Arrival Gate in Mazatlan                            Score: 896  Moves: 941 ]
+[ Arrival Gate in Mazatlan                            Score: 896  Moves: 958 ]
 You are at your arrival gate at Mazatlan.  There is a hallway to the south.
 
 > s
-[ Hallway in Mazatlan                                 Score: 896  Moves: 942 ]
+[ Hallway in Mazatlan                                 Score: 896  Moves: 959 ]
 You are in a drab hallway in Mazatlan Airport.  The hallway turns east here. The Gate is to north.
 
 > e
-[ Hallway in Mazatlan                                 Score: 896  Moves: 943 ]
+[ Hallway in Mazatlan                                 Score: 896  Moves: 960 ]
 You are in an east/west hallway at Mazatlan Airport.  There are some stairs
 going up.
    There is an AATM here.
 
+> open leather bag
+[ Hallway in Mazatlan                                 Score: 896  Moves: 961 ]
+You have opened the bag.
+Inside, you see the following:
+   your wallet
+   maxit card
+   full checkbook
+   icon badge
+   egregio's box
+   merde brochure
+   gameshow letter
+   ceramic dalmatian
+   z stamper
+   your money
+   travel mug
+   airline ticket
+   your aairpaass
+   ticket copy
+   freeway map
+   visitor's permit
+   catalog page
+
+> put paass in slot
+[ Hallway in Mazatlan                                 Score: 896  Moves: 962 ]
+     Your paass slides into the slot
+
+> put stub in slot
+[ Hallway in Mazatlan                                 Score: 896  Moves: 963 ]
+     Your stub slides into the slot
+
+> push 2
+[ Hallway in Mazatlan                                 Score: 896  Moves: 964 ]
+A message flashes on the screen.
+
+              Miles for this flight:  500
+                  First Class Bonus: 3500
+
+              You have a total of 15000 AAirPAAss miles.
+
+     Your AAirPAAss slides out of the slot
+
 > u
-[ Hallway in Mazatlan                                 Score: 896  Moves: 944 ]
+[ Hallway in Mazatlan                                 Score: 896  Moves: 965 ]
 You are at the top of a drab stairway at Mazatlan Airport.  There is a customs area to the east.
 
 > e
-[ Mexican Customs                                     Score: 896  Moves: 945 ]
+[ Mexican Customs                                     Score: 896  Moves: 966 ]
 You have arrived at Mexican Customs.  There is a long table here.  There is a
 sign on the wall above the table.  The gate to the east is closed.
    There is a suitcase
@@ -3946,11 +3987,11 @@ sign on the wall above the table.  The gate to the east is closed.
    There is a customs agent standing behind the table.
 
 > examine agent
-[ Mexican Customs                                     Score: 896  Moves: 946 ]
+[ Mexican Customs                                     Score: 896  Moves: 967 ]
 The custom's agent points to the sign on the wall and asks for your bag.
 
 > read sign
-[ Mexican Customs                                     Score: 896  Moves: 947 ]
+[ Mexican Customs                                     Score: 896  Moves: 968 ]
 
             THE FOLLOWING ITEMS MAY NOT BE BROUGHT INTO MEXICO
 
@@ -3990,7 +4031,7 @@ available credit and returns it to you.
 He looks in your checkbook, sneers at the balance and returns it to you.
           --- HIT ANY KEY ---
 
-[ Mexican Customs                                     Score: 896  Moves: 948 ]
+[ Mexican Customs                                     Score: 896  Moves: 969 ]
 He counts your money and tells you -
 
               - You are only allowed to bring $500.00 in foreign currency
@@ -3999,7 +4040,7 @@ He counts your money and tells you -
 He puts his hand out .....
 
 > give money to agent
-[ Mexican Customs                                     Score: 906  Moves: 949 ]
+[ Mexican Customs                                     Score: 906  Moves: 970 ]
 He returns $500 to you and slips the rest into his pocket
 
               - Oh, I'm so sorry.  I must have miscounted.  There is
@@ -4030,7 +4071,7 @@ He slips your money into his pocket and tells you -
 He graciously returns your property.
           --- HIT ANY KEY ---
 
-[ Mexican Customs                                     Score: 916  Moves: 950 ]
+[ Mexican Customs                                     Score: 916  Moves: 971 ]
 He examines your AAirpAAss and tells you -
 
               - This pass has magnetic coding on the back.  It could
@@ -4053,7 +4094,7 @@ He slips your money into his pocket and tells you -
 He graciously returns your property.
           --- HIT ANY KEY ---
 
-[ Mexican Customs                                     Score: 926  Moves: 951 ]
+[ Mexican Customs                                     Score: 926  Moves: 972 ]
 He examines your travel mug and tells you -
 
               - This mug could have a false bottom.  I will have to
@@ -4079,7 +4120,7 @@ He slips your money into his pocket and tells you -
 He graciously returns your property.
           --- HIT ANY KEY ---
 
-[ Mexican Customs                                     Score: 936  Moves: 952 ]
+[ Mexican Customs                                     Score: 936  Moves: 973 ]
 He checks your ID badge and tells you -
 
               - This ID does not look like you.  I suspect it is fake .
@@ -4102,7 +4143,7 @@ He slips your money into his pocket and tells you -
 He graciously returns your property.
           --- HIT ANY KEY ---
 
-[ Mexican Customs                                     Score: 946  Moves: 953 ]
+[ Mexican Customs                                     Score: 946  Moves: 974 ]
 He examines your ceramic dalmatian and tells you -
 
               - This ceramic dalmatian could be full of drugs.  I will
@@ -4129,7 +4170,7 @@ He slips your money into his pocket and tells you -
 He graciously returns your property.
           --- HIT ANY KEY ---
 
-[ Mexican Customs                                     Score: 956  Moves: 954 ]
+[ Mexican Customs                                     Score: 956  Moves: 975 ]
 He examines your Z-Stamper and tells you -
 
               - It is illegal for non-authorized persons to possess
@@ -4162,7 +4203,6 @@ sign on the wall above the table.  The gate to the east is closed.
    There is a letter here.
    There is a sign here
    There is a leather bag under the seat in front of you.
-   This is your BoAArding Stub
    This is your copy of your ticket to LA
    There is a freeway map here.
    There is a page from the Hummacher Schlummacher catalog here.
@@ -4173,7 +4213,7 @@ the gate and you decide to go before he changes his mind and asks you for more
 money .....
           --- HIT ANY KEY ---
 
-[ Intermission                                        Score: 966  Moves: 954 ]
+[ Intermission                                        Score: 966  Moves: 975 ]
           CONGRATULATIONS !!! You finally made it through Los Angeles !!
 
 You have completed the second part of Klaustrophobia . Your score is 1000 (out of 500 possible). You have visited 82 locations (out of 101 in the game)
@@ -4181,7 +4221,7 @@ You have completed the second part of Klaustrophobia . Your score is 1000 (out o
            Do you want to restore and replay any scenes from Part II ?
 
 Yes or no?  n
-[ Intermission                                       Score: 1000  Moves: 955 ]
+[ Intermission                                       Score: 1000  Moves: 976 ]
 Here you are in Mexico !!!
 
 In order to continue with Part III, you need to SAVE your game at this point.

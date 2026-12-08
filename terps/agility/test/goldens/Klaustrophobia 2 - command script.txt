@@ -13,6 +13,9 @@
 # comes from the Lame-Toy clues.  Customs bribes are $10, or $20 while the
 # mug, Dalmatian or stamper is held.  Yes/no prompts read one character per
 # line and key prompts eat a whole line, hence the single letters and blanks.
+# At the Mazatlan AATM the Mexico flight's 4000 miles are recorded, which
+# brings the AirPass to the 15000 that part 3's free ticket needs (part 1
+# records every one of its flights for 11000).
 # Ends at the Intermission save prompt with 1000 points and saves DONE2.
 
 
@@ -596,6 +599,10 @@ n
 look
 s
 e
+open leather bag
+put paass in slot
+put stub in slot
+push 2
 u
 e
 examine agent

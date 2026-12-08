@@ -453,6 +453,16 @@ put fish in ear
 
 
 put fish in my ear
+e
+e
+se
+e
+e
+n
+put paass in slot
+put stub in slot
+push 2
+push 2
 limp
 limp
 goto 23
@@ -464,6 +474,7 @@ in
 get coupon
 out
 se
+ne
 ne
 ne
 put ticket in slot
@@ -491,6 +502,9 @@ get battery
 open bag
 show ticket to aattendaant
 s
+put paass in slot
+put stub in slot
+push 2
 w
 put envelope in slot
 in
@@ -516,6 +530,9 @@ talk to passenger
 sw
 w
 d
+put paass in slot
+put stub in slot
+push 2
 w
 read sign
 give bag to agent

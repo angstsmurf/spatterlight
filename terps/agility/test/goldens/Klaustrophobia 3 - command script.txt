@@ -1,2 +1,1026 @@
+# Klaustrophobia part 3 starts in the Restoration Room and needs START3.$AV,
+# which run_walkthroughs.sh builds from part 2's DONE2 save via
+# harness/klaus_inter.py.  The four blank lines answer the opening key
+# prompts; restore at the Restoration Room prompt.
+#
+# Route: Club Merde Sunday-Wednesday (cabin chores, transmutations, costume
+# contest, treasure hunt, disco), burro ride and raft (open/close the soda
+# can before boarding so the raft load stays at 14), jump to the bayou,
+# jokes, boots, cantina, banditos, cream off with soda, dwarves' cave,
+# derail the train, handcar, truck to the border (B C A, SPEED RIGHT SLOW N
+# so Billie Jo pays the $50), AATM voucher, flight, taxi to Big Sur, Aunt
+# Edna's house (transmute the empty can for the dalmatian, feed Clause),
+# and the will reading in the Study.  The Winner's Circle says to save as
+# CLAUSE and quit, and KLAUS.BAT then runs ENDGAME.EXE on CLAUSE.$AV; the
+# harness's #endgame prints what that program shows (+119, so 1500/1500).
+
+
+
+
+#classicrestore START3
+n
+d
+w
+s
+close door
+read door
+open suitcase
+wear casual outfit
+get all
+open door
+n
+e
+talk to biff
+show permit to biff
+wear button
+s
+enter bus
+w
+n
+look under seat
+get book
+read about spells
+read about nouns
+read about verbs
+z
+z
+z
+z
+z
+z
+
+
+
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+exit bus
+e
+compra sombrero
+translate
+compra serape
+translate
+compra frasco
+translate
+read jar
+translate jar
+inventory
+w
+w
+w
+read menu
+pida pollo
+translate
+pida balde
+translate
+responde no
+e
+e
+s
+enter boat
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+exit
+examine key
+inventory
+w
+n
+n
+dig in sand
+get glasses
+n
+knock on door
+open door
+s
+n
+e
+give chicken to alligator
+
+
+w
+n
+read pamphlet
+examine stand
+open safe
+e
+open box
+get tape
+put tape on glasses
+examine serape
+get yarn
+tie yarn on stalactite
+open window
+open tank
+examine flap
+lift flap
+get bead
+w
+examine dresser
+open drawer
+wear evening attire
+get all
+s
+s
+s
+w
+examine bartender
+wait for sunset
+w
+n
+examine staff member
+ask buffy about bingo
+answer 4
+s
+s
+dance with todd
+n
+e
+e
+n
+n
+n
+transmute dalmatian
+get sliderule
+put sliderule in bucket
+transmute schedule
+get hairball
+put hairball in bucket
+transmute copy
+get coin
+put coin in bucket
+put hat in bucket
+put serape in bucket
+put money in bucket
+put card in bucket
+put jar in bucket
+put book in bucket
+put beads in bucket
+put glasses in bucket
+put mug in bucket
+put pass in bucket
+put stamper in bucket
+put badge in bucket
+put permit in bucket
+put wallet in bucket
+put checkbook in bucket
+put bag in bucket
+put bucket in safe
+look in safe
+remove attire
+put attire in drawer
+put casual outfit in drawer
+close safe
+lock safe with key
+hide safe key in sneakers
+close drawer
+wait for bedtime
+sleep
+z
+z
+z
+z
+
+
+open drawer
+wear casual outfit
+e
+examine window
+w
+s
+s
+s
+w
+w
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+
+mount burro
+s
+
+
+e
+e
+n
+w
+n
+n
+e
+n
+e
+e
+s
+s
+w
+s
+e
+e
+s
+e
+se
+open door
+open door
+w
+get shirt
+n
+get tub
+s
+e
+ne
+n
+e
+n
+n
+n
+wait for bedtime
+sleep
+wear shorts
+s
+s
+s
+w
+n
+ask cecily about volleyball
+serve
+spike
+pass
+set
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+serve
+
+
+
+pass
+
+
+
+
+spike
+
+spike
+
+
+
+
+set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+s
+e
+n
+n
+n
+wear swimsuit
+s
+s
+s
+swim
+dive
+get protector
+u
+exit
+n
+n
+n
+wear casual outfit
+look
+s
+s
+s
+w
+s
+n
+e
+n
+n
+n
+wait for dinner
+s
+s
+s
+w
+s
+sw
+ask jessica about dye
+y
+inventory
+ne
+n
+e
+n
+n
+n
+wait for sunset
+wait for bedtime
+sleep
+z
+z
+look
+open drawer
+wear casual outfit
+s
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+examine cart
+examine laundry
+search laundry
+get pants
+inventory
+n
+open closet
+look in closet
+get key from sneakers
+unlock safe with key
+open safe
+open safe
+look in safe
+get bucket
+look in bucket
+get sliderule from bucket
+get glasses from bucket
+put bucket in safe
+get shirt
+get protector
+wait for dinner
+wear pants
+wear shirt
+wear glasses
+wear sliderule
+wear protector
+look in mirror
+inventory
+get button
+wear button
+s
+s
+s
+w
+s
+sw
 
 look
+inventory
+dance with todd
+n
+look
+e
+e
+n
+n
+n
+wait for bedtime
+sleep
+look
+wear swimsuit
+s
+s
+s
+w
+s
+look
+swim
+dive
+look
+get key
+u
+exit
+s
+se
+unlock gate with key
+open gate
+look
+get stripey towel
+exit
+n
+e
+nw
+put key in pool
+n
+e
+n
+z
+z
+z
+z
+z
+z
+z
+open door
+drop towel
+get jumper
+s
+s
+put jumper in laundry
+n
+n
+wear casual outfit
+z
+s
+sw
+s
+s
+sw
+examine clue
+ask jessica about clue
+ne
+e
+se
+
+sw
+examine clue
+ne
+nw
+nw
+w
+
+n
+ask fanatic about clue
+s
+w
+z
+n
+w
+
+nw
+examine clue
+se
+se
+s
+e
+se
+
+e
+search sand
+open chest
+examine chest
+examine treasure
+get treasure
+n
+n
+n
+n
+wear attire
+get beads
+get mug
+s
+s
+s
+w
+s
+sw
+look
+ne
+n
+w
+wait for sunset
+s
+look
+dance with todd
+get key
+n
+se
+e
+se
+se
+unlock gate with key
+open gate
+get phone
+call landlord
+leave message
+drop phone
+exit
+nw
+nw
+w
+n
+w
+s
+drop key
+look
+look
+order soda
+inventory
+n
+se
+open door
+w
+open freezer
+examine freezer
+examine tray
+put cubes in mug
+e
+ne
+n
+e
+n
+wait for bedtime
+open door
+put ice in cup
+look
+n
+n
+sleep
+look
+wear shorts
+inventory
+s
+e
+look
+get bucket
+get cutters
+w
+w
+w
+look
+cut fence with cutters
+e
+e
+n
+get bucket
+get bottle
+get mug
+e
+open cooler
+fill bucket with water
+open bottle
+pour dye in bucket
+fill mug with water
+w
+drop bottle
+drop cutters
+get tub
+open dresser
+get sneakers
+get can
+get beads
+look
+z
+z
+z
+s
+w
+w
+w
+s
+w
+nw
+open sack
+get chow
+se
+se
+look
+give chow to burro
+pour liquid over burro
+put serape on burro
+look
+n
+e
+e
+e
+s
+s
+s
+e
+look
+ask todd about race
+get badge
+get stamper
+get pass
+get permit
+get coin
+get jar
+get hat
+get book
+drop bucket
+drop beads
+remove top
+remove shorts
+open jar
+wear cream
+drop jar
+wear hat
+open can
+close can
+put tub on your raft
+wait for lunch
+enter your raft
+
+
+e
+ne
+n
+nw
+w
+sw
+s
+jump off raft
+mount burro
+e
+e
+n
+ne
+tell joke
+tell joke
+tell joke
+e
+n
+e
+e
+n
+e
+s
+e
+ask peasant about boots
+trade burro
+wear boots
+w
+n
+n
+w
+
+spit
+y
+burp
+
+talk to customers
+ask customers about bandits
+trade permit
+wear lens
+e
+s
+e
+ne
+e
+put hands up
+give badge to banditos
+give sneakers to banditos
+
+e
+e
+d
+w
+open can
+remove cream with soda
+d
+d
+d
+get handbook
+
+
+z
+z
+remove contacts
+e
+u
+read handbook
+get license
+n
+n
+w
+u
+w
+put coin on tracks
+e
+feel tracks
+e
+e
+e
+enter handcar
+push handle
+push handle
+push handle
+drink water
+push handle
+push handle
+push handle
+push handle
+push handle
+exit
+e
+ne
+n
+w
+examine board
+read poster
+read note
+read ad
+e
+n
+ask trucker for job
+give license to trucker
+enter truck
+turn on cb
+turn on radio
+ne
+answer bubba
+n
+b
+c
+a
+speed
+right
+slow
+n
+give badge to guard
+
+give badge to guard
+e
+n
+read monitor
+n
+give pass to stu
+s
+w
+put pass in slot
+push 3
+y
+e
+n
+give voucher to stu
+s
+e
+e
+e
+e
+e
+s
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+
+look
+examine pocket
+unbuckle seatbelt
+n
+n
+n
+n
+
+s
+s
+se
+se
+e
+enter taxi
+examine alien
+ask alien about sur
+pay driver
+get newspaper
+read newspaper
+wait
+open mailbox
+get envelope
+w
+d
+ne
+enter
+w
+transmute empty can
+get dog
+open can with opener
+open door
+block door with dog
+s
+s
+s
+get cloak
+n
+w
+s
+e
+examine book
+examine lawyer
+talk to lawyer
+
+give badge to lawyer
+give envelope to lawyer
+stamp bill with stamper
+give bill to lawyer
+#classicsave CLAUSE
+#endgame CLAUSE

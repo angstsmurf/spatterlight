@@ -404,6 +404,75 @@ static void classic_restore(const char *arg)
     set_statline();
 }
 
+/*
+ * "#endgame NAME" plays Klaustrophobia's ending.  The Winner's Circle in part 3
+ * says to save as CLAUSE and quit; KLAUS.BAT then runs ENDGAME.EXE, a
+ * separate program that reads CLAUSE.$AV and shows a tour of the house.  The
+ * script saves with #classicsave CLAUSE and then gives #endgame CLAUSE, which
+ * prints the same text (klaus_endgame.h) without the keypress waits or the
+ * music.
+ *
+ * Checked by running ENDGAME.EXE on edited saves:
+ *   - It starts the score at the save's sixth line (the score adjustment)
+ *     plus 9 and adds 110 over the tour, so 1381 ends at 1500 of 1500.
+ *   - Its "turns" is the save's second line, the .D$$ size in records: 4519
+ *     for KLAUS3 whatever the real turn count is.
+ */
+#include "klaus_endgame.h"
+
+static void klaus_endgame(const char *arg)
+{
+    char name[256], *p, out[400];
+    FILE *f;
+    long turns = 0, base = 0;
+    size_t i;
+    int n;
+
+    while (*arg == ' ') arg++;
+    snprintf(name, sizeof name, "%s", *arg ? arg : "CLAUSE");
+    for (p = name; *p; p++)
+        if (*p == ' ' || *p == '\r' || *p == '\n') *p = 0;
+    if (!strchr(name, '.')) {
+        for (p = name; *p; p++) *p = toupper((unsigned char)*p);
+        strncat(name, ".$AV", sizeof name - strlen(name) - 1);
+    }
+    f = fopen(name, "r");
+    if (f == NULL) {
+        snprintf(out, sizeof out, "[#endgame: cannot read %s]", name);
+        writeln(out);
+        return;
+    }
+    classic_in = f;
+    classic_line_no = 0;
+    for (n = 1; n <= 6; n++) {
+        long v = classic_num();
+        if (n == 2) turns = v;
+        if (n == 6) base = v + 9;
+    }
+    fclose(f);
+    classic_in = NULL;
+
+    for (i = 0; i < sizeof klaus_endgame_text / sizeof *klaus_endgame_text; i++) {
+        const char *s = klaus_endgame_text[i];
+        char *o = out;
+        while (*s && o < out + sizeof out - 16) {
+            long add;
+            char kind;
+            if (*s == '@' && (s[1] == 'S' || s[1] == 's' || s[1] == 'T' || s[1] == 't')) {
+                kind = s[1];
+                s += 2;
+                add = strtol(s, (char **)&s, 10);
+                if (*s == '@') s++;
+                o += sprintf(o, kind == 'S' ? "%4ld" : kind == 'T' ? "%5ld" : "%ld",
+                             kind == 'S' || kind == 's' ? base + add : turns);
+            } else
+                *o++ = *s++;
+        }
+        *o = 0;
+        writeln(out);
+    }
+}
+
 char *agt_input(int in_type)
 {
     for (;;) {
@@ -414,6 +483,8 @@ char *agt_input(int in_type)
             classic_save(s + 12);
         else if (strncasecmp(s, "#classicrestore", 15) == 0)
             classic_restore(s + 15);
+        else if (strncasecmp(s, "#endgame", 8) == 0)
+            klaus_endgame(s + 8);
         else
             return s;
         free(s);

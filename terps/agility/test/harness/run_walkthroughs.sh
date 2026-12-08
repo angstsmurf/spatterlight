@@ -27,7 +27,8 @@
 # <I>nstructions menu, a yes/no question) takes one line and uses its first
 # character, so an empty line is a bare Return.  Lines starting with "#" are
 # comments and are dropped before the script is played, except the harness's
-# own #classicsave and #classicrestore commands (see os_glk_headless.c).
+# own #classicsave, #classicrestore and #endgame commands (see
+# os_glk_headless.c).
 #
 # The interpreter is ../build/agil_glk: the shipping os_glk.c on CheapGlk with
 # gli_determinism set, so get_random() draws from erkyrath_random() seeded
@@ -74,7 +75,7 @@ pass=0; fail=0; skip=0; last_label=; last_game=; last_wtfile=
 
 transcript() {   # transcript <game> <script>
     (cd "$chain" &&
-     sed -e '/^#classic/b' -e '/^#/d' "$2" | "$AGIL_BIN" -u "$1" 2>&1 | head -c 20000000 | sed 1d | cat -s)
+     sed -e '/^#classic/b' -e '/^#endgame/b' -e '/^#/d' "$2" | "$AGIL_BIN" -u "$1" 2>&1 | head -c 20000000 | sed 1d | cat -s)
 }
 
 selected() {   # selected <label>: does --only pick this game?
@@ -85,16 +86,22 @@ selected() {   # selected <label>: does --only pick this game?
     return 1
 }
 
-# chain_save <part> <next> <step> <template> <START name>
+# chain_save <part> <next> <step> <template> <START name> [<later part>...]
 #
 # Klaustrophobia is three games.  The end of part <step> saves DONE<step>.$AV
 # (the script's #classicsave), and the DOS INTER<step>.EXE merged that into
 # the author's template save to make the START file the next part restores.
 # harness/klaus_inter.py does the same here, in $chain.  If --only skipped
-# <part> but picks <next>, <part> is replayed first to get its DONE save.
+# <part> but picks <next> or one of the later parts, <part> is replayed
+# first to get its DONE save.
 chain_save() {
     cs_part=$1; cs_next=$2; cs_step=$3; cs_tmpl=$4; cs_out=$5
-    selected "$cs_next" || return 0
+    shift 5
+    cs_want=no
+    for cs_p in "$cs_next" "$@"; do
+        selected "$cs_p" && cs_want=yes
+    done
+    [ "$cs_want" = yes ] || return 0
     if [ ! -f "$chain/DONE$cs_step.\$AV" ] && [ "$last_label" = "$cs_part" ] &&
        [ -f "$last_game" ] && [ -f "$last_wtfile" ]; then
         transcript "$last_game" "$last_wtfile" >/dev/null
