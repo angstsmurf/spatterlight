@@ -358,10 +358,15 @@ will.
   *Done:* `meta_result` in `exec.h` serves both (scan returns four of its
   values); `exec_instr`'s 100-103 are `INSTR_END+META_*`, with `INSTR_OK`
   and `INSTR_FAIL`. The AFTER scan's bare 57 is `VERB_AFTER`.
-- [ ] **`parse_cmd` (`parser.c:1195`, 162 lines, one `goto TELLHack`)** is a
+- [x] **`parse_cmd` (`parser.c:1195`, 162 lines, one `goto TELLHack`)** is a
   sequence of rewrite rules (TELL x TO, TURN x ON, pre-Magx preposition
   reparse, SHOW, smart LOOK). One function per rule, applied in order, would
   make the version conditions on each visible and remove the goto.
+  *Done:* `parse_actor_and_verb`, `parse_verb_args`, the rules
+  `rule_tell_to` (true = rescan, replacing the goto with a loop),
+  `rule_turn_noun_on`, `rule_premagx_noun_as_prep`,
+  `rule_premagx_copy_object`, `rule_show_and_look`, then
+  `check_parsed_cmd`. `parse_cmd` is 15 lines.
 - [ ] **`read_agx` (350 lines), `try_read_da1` (273), `deduce_sizes` (161)**
   in `agxfile.c` / `agtread.c`: long, but linear and stable; leave unless a
   format change forces a visit. The Dutch detection inside `try_read_da1`

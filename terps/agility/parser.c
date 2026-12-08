@@ -1193,16 +1193,13 @@ parse_rec *parse_disambig_answer(void)
 /*-------------------------------------------------------------------*/
  
 
-static int parse_cmd(void)
-/* Parse entered text and execute it, one statement at a time */
-/* Needs to leave ip pointing at beginning of next statement */
+/* parse_cmd's first step: an actor, if the command starts with one, and
+   the verb.  Returns -1 after an error message, 0 otherwise. */
+static int parse_actor_and_verb(void)
 {
-  rbool new_actor; /* This is used for some error checking; it is set
-		     if we just found an actor on this command
-		     (as opposed to inheriting one from a previous
-		     command in a multiple statement) */
-  parse_rec *tmp;
-  int tp;
+  rbool new_actor; /* Set if this command names its own actor, rather
+		     than inheriting one from a previous command in a
+		     multiple statement */
 
  /* First go looking for an actor. */
   ap=ip;
@@ -1238,15 +1235,14 @@ static int parse_cmd(void)
 	vp=ap; 
       }
     }
+  return 0;
+}
 
-TELLHack:  /* This is used to restart the noun/prep/object scan
-	      if we find a TELL <actor> TO <verb> ... command */
 
-  if (vnum==0)
-      return parseerr(230,"I don't understand '$word$' as a verb.",ip);
-
-  /* Now we need to find noun, obj, and prep (if they all exist) */
-  /* standard grammer:  verb noun prep obj */
+/* parse_cmd's scan for noun, preposition and object after the verb, in
+   the standard grammar: verb noun prep obj */
+static void parse_verb_args(void)
+{
   prep=0;
   np=++ip;  /* ip now points just _after_ verb */
   lnoun=parse_noun( (verbflag[vnum]&VERB_MULTI)!=0, 0);  
@@ -1256,83 +1252,112 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
     pp=ip;prep=parse_prep();  /* Should be trivial */
     op=ip;lobj=parse_noun(prep==0,0); /* and_ok if no prep */
   }
+}
 
-  /* Check for TELL <actor> TO <verb> ... construction */ 
-  /* If found, convert to <actor>, <verb> ... construction */
-  if (lactor[0].info==D_END && lnoun[0].info!=D_END && 
-      vnum==VERB_TELL && prep==ext_code[wto] && !multinoun(lnoun))  
-    {
-      int save_ip=ip;
-      int newverb;
-      ip=op; /* Back up */
-      newverb=id_verb(); /* May increment ip (ip points at last word in verb) */
-      /* TELL <actor> TO <noun> stays as it is.  The classic parser
-	 (AGT 1.7 PARSE.PA4) knows nothing of actors: it wants a noun
-	 after the preposition, and Andkara supplies them, with nouns
-	 named SIT, ATTACK, OPEN and ENTER for its TELL ANY TO ...
-	 metacommands.  And there is nothing for an actor to do with a
-	 word that is not a verb. */
-      if (newverb==0 || (aver<=AGTCLASS && lobj[0].info!=D_END)) ip=save_ip;
-      else {
-	rfree(lactor);rfree(lobj);
-	lactor=lnoun;lnoun=NULL;
-	vp=op;  /* Replace TELL with new verb */
-	vnum=newverb;
-	goto TELLHack;  /* Go back up and reparse the sentence from
-			   the new start point. */
-      }
-    }
 
-  /* Convert TURN <noun> ON to TURN ON <noun> */
+/* The rewrite rules parse_cmd applies, in order, to the scanned command. */
+
+/* TELL <actor> TO <verb> ... becomes <actor>, <verb> ...  Returns true if
+   it rewrote the command, which then has to be scanned again from the
+   new verb. */
+static rbool rule_tell_to(void)
+{
+  int save_ip;
+  int newverb;
+
+  if (!(lactor[0].info==D_END && lnoun[0].info!=D_END && 
+	vnum==VERB_TELL && prep==ext_code[wto] && !multinoun(lnoun)))
+    return 0;
+  save_ip=ip;
+  ip=op; /* Back up */
+  newverb=id_verb(); /* May increment ip (ip points at last word in verb) */
+  /* TELL <actor> TO <noun> stays as it is.  The classic parser
+     (AGT 1.7 PARSE.PA4) knows nothing of actors: it wants a noun
+     after the preposition, and Andkara supplies them, with nouns
+     named SIT, ATTACK, OPEN and ENTER for its TELL ANY TO ...
+     metacommands.  And there is nothing for an actor to do with a
+     word that is not a verb. */
+  if (newverb==0 || (aver<=AGTCLASS && lobj[0].info!=D_END)) {
+    ip=save_ip;
+    return 0;
+  }
+  rfree(lactor);rfree(lobj);
+  lactor=lnoun;lnoun=NULL;
+  vp=op;  /* Replace TELL with new verb */
+  vnum=newverb;
+  return 1;
+}
+
+/* TURN <noun> ON becomes TURN ON <noun> */
+static void rule_turn_noun_on(void)
+{
+  parse_rec *tmp;
+  int tp;
+
   if ( vnum==VERB_TURN && (prep==ext_code[won] || prep==ext_code[woff])
 	        && lobj[0].info==D_END )
 	{
 	  tmp=lobj; lobj=lnoun; lnoun=tmp;
 	  tp=op; np=op; op=tp;
 	}
+}
 
+/* Pre-Magx AGT (parse.pa4) tries the word after the verb as a noun
+   and, failing that, as a preposition.  We accept direction words and
+   bare adjectives as nouns, so "CLIMB UP THE TREE" comes out as
+   <verb> <noun> <noun>, with "up" as the first noun (and "down" as
+   the drawbridge in Squynchia).  Two nouns with no preposition
+   between them can only be this, so reparse as <verb> <prep> <noun>. */
+static void rule_premagx_noun_as_prep(void)
+{
+  int save_ip;
+  word w;
 
-  /* Pre-Magx AGT (parse.pa4) tries the word after the verb as a noun
-     and, failing that, as a preposition.  We accept direction words and
-     bare adjectives as nouns, so "CLIMB UP THE TREE" comes out as
-     <verb> <noun> <noun>, with "up" as the first noun (and "down" as
-     the drawbridge in Squynchia).  Two nouns with no preposition
-     between them can only be this, so reparse as <verb> <prep> <noun>. */
-  if (aver<AGX00 && prep==0 && lnoun[0].info!=D_END 
-      && lobj[0].info!=D_END) {
-    int save_ip=ip;
-    word w;
-    ip=np;
-    w=parse_prep();
-    if (w!=0) {
-      rfree(lnoun);rfree(lobj);
-      lnoun=new_list();
-      prep=w; pp=np;
-      op=ip;lobj=parse_noun(0,0);
-    } else ip=save_ip;
-  }
+  if (!(aver<AGX00 && prep==0 && lnoun[0].info!=D_END 
+	&& lobj[0].info!=D_END))
+    return;
+  save_ip=ip;
+  ip=np;
+  w=parse_prep();
+  if (w!=0) {
+    rfree(lnoun);rfree(lobj);
+    lnoun=new_list();
+    prep=w; pp=np;
+    op=ip;lobj=parse_noun(0,0);
+  } else ip=save_ip;
+}
 
-  /* For pre-Magx versions of AGT, 
-        convert <verb> <prep> <noun>  ==>  <verb> <noun> <prep> <noun> */
+/* For pre-Magx versions of AGT, 
+      convert <verb> <prep> <noun>  ==>  <verb> <noun> <prep> <noun> */
+static void rule_premagx_copy_object(void)
+{
   if (aver<AGX00 && lnoun[0].info==D_END && lobj[0].info!=D_END)
       {       
 	rfree(lnoun);      
 	lnoun=copy_list(lobj);
 	np=op;
       }
+}
 
- /* SHOOT <weapon> AT <target> is left as typed: metacommands must
-    match it in that form (AGT 1.35 RUN.EXE does not swap it to
-    SHOOT <target> WITH <weapon>), and the built-in SHOOT in runverb.c
-    handles both the AT and WITH forms itself. */
+/* SHOOT <weapon> AT <target> is left as typed: metacommands must
+   match it in that form (AGT 1.35 RUN.EXE does not swap it to
+   SHOOT <target> WITH <weapon>), and the built-in SHOOT in runverb.c
+   handles both the AT and WITH forms itself. */
 
-  /* Now to convert SHOW <*nothing*> to SHOW EXITS */
+/* SHOW <*nothing*> becomes SHOW EXITS; LOOK <something> becomes
+   EXAMINE <something> if smart_look is on */
+static void rule_show_and_look(void)
+{
   if (vnum==VERB_SHOW && prep==0 && lnoun[0].info==D_END && lobj[0].info==D_END)
-    vnum=VERB_LISTEXIT; /* LISTEXITS */
-
-  /* Convert LOOK <something> into EXAMINE <something> */
+    vnum=VERB_LISTEXIT;
   if (smart_look && vnum==VERB_LOOK && lnoun[0].info!=D_END) vnum=VERB_EXAMINE;
+}
 
+
+/* parse_cmd's last step: what is left that the verb cannot take.
+   Returns -1 after an error message, 0 if the command is good. */
+static int check_parsed_cmd(void)
+{
   /* need better error msgs */
   if ( (verbflag[vnum]&VERB_MULTI)==0 && multinoun(lnoun) ) {
     /* Multiple objects when they are not allowed */
@@ -1358,6 +1383,25 @@ TELLHack:  /* This is used to restart the noun/prep/object scan
     return parseerr(238,"Extra input found: \"$word$...\"",ip);
   
   return 0;
+}
+
+
+static int parse_cmd(void)
+/* Parse entered text and execute it, one statement at a time */
+/* Needs to leave ip pointing at beginning of next statement */
+/* Returns -1 after an error message, 0 otherwise. */
+{
+  if (parse_actor_and_verb()==-1) return -1;
+  do {
+    if (vnum==0)
+      return parseerr(230,"I don't understand '$word$' as a verb.",ip);
+    parse_verb_args();
+  } while (rule_tell_to());  /* Rescan from the verb after TELL x TO */
+  rule_turn_noun_on();
+  rule_premagx_noun_as_prep();
+  rule_premagx_copy_object();
+  rule_show_and_look();
+  return check_parsed_cmd();
 }
 
 
