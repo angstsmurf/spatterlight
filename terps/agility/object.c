@@ -231,12 +231,15 @@ static void set_location(int item, int newloc)
 }
 
 
+static long contweight(integer obj);
+
 void it_reposition(int item,int newloc,rbool save_pos)
 {
   integer i;
 
   if (tnoun(item)) {
-    if (player_has(item)) totwt-=noun[item-first_noun].weight;
+    /* A container takes the weight of its contents with it */
+    if (player_has(item)) totwt-=noun[item-first_noun].weight+contweight(item);
     if (it_loc(item)==1) totsize-=noun[item-first_noun].size;
     
     /* Set position to NULL */
@@ -254,7 +257,7 @@ void it_reposition(int item,int newloc,rbool save_pos)
 
     if (player_has(item))
       {
-	totwt+=noun[item-first_noun].weight;
+	totwt+=noun[item-first_noun].weight+contweight(item);
 	if (noun[item-first_noun].win)
 	  winflag=1;
       }
@@ -353,7 +356,7 @@ int check_fit(int obj1, int obj2)
   }
 
   /* Weight */
-  if (obj2==1 || (aver>AGTME15 && aver<AGX00) ) {
+  if (obj2==1 || (aver>AGTME155 && aver<AGX00) ) {
     /* Pre-1.56 interpreters forgot to check this;
        Magx deliberatly *doesn't* check this */
 
@@ -379,7 +382,7 @@ int check_fit(int obj1, int obj2)
 
   if (obj2==1 && !PURE_SIZE) return FIT_OK;
 
-  if (obj2==1 || aver>AGTME15) {
+  if (obj2==1 || aver>AGTME155) {
     /* Pre-ME/1.56 interpreters didn't check this except for the player's
        inventory */
     if (it_loc(obj1)==obj2 

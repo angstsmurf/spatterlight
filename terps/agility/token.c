@@ -393,7 +393,8 @@ static int exec_cond(int op, int arg1, int arg2)
     case 95:cret(get_random(1,100)<=arg1);
     case 96:cret(yesno("Yes or no? "));
     case 97:cret(!yesno("Yes or no? "));
-    case 98:cret(vb>0 && vb<=13);
+    /* The Dutch RUN.EXE does not count ENTER/EXIT with a noun as a direction */
+    case 98:cret(vb>0 && vb<=13 && !(dutch_agt && (vb==11 || vb==12) && dobj>0));
     case 99:cret(tcreat(dobj));
     case 100:cretc(dobj,gender==2); /* man */
     case 101:cretc(dobj,gender==1); /* woman */
@@ -752,7 +753,7 @@ int exec_instr(op_rec *oprec)
   rbool r;
 
   if (oprec->op<1000) {
-    r=exec_cond(oprec->op,oprec->arg1,oprec->arg2);
+    r=(exec_cond(oprec->op,oprec->arg1,oprec->arg2)!=0); /* Bit tests */
     return (oprec->negate ? r : !r); /* Is it prefixed by NOT? */
   }
   switch(oprec->op)

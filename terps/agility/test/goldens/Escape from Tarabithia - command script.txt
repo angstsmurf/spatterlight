@@ -1,0 +1,205 @@
+# The shareware 75-turn cutoff is skipped: turn 75 is spent on first arrival in the tundra.
+# The facility has no way back out; dying on the airless crater returns you to the ship.
+
+
+s
+w
+open closet
+get device
+e
+n
+push device
+open locker
+get pistol
+drop device
+s
+push button
+push button
+n
+w
+e
+n
+w
+d
+d
+get shovel
+u
+u
+w
+dig
+dig
+dig
+dig
+get knife
+drop shovel
+s
+u
+u
+e
+s
+s
+s
+s
+open panel
+push button
+push button
+s
+chop net
+n
+push button
+push button
+n
+w
+e
+n
+e
+weave rope
+drop knife
+e
+throw net
+drop net
+w
+w
+w
+u
+u
+push circle
+push square
+n
+n
+shoot robot
+shoot robot
+e
+s
+look
+open transporter
+drop pistol
+get return device
+type q5w6e7r8
+push mural
+look
+pull device
+n
+w
+drop sword
+drop rope
+e
+e
+get silver key
+w
+w
+w
+w
+unlock cabinet with silver key
+open cabinet
+get card
+get brass key
+drop silver key
+e
+s
+unlock cupboard with brass key
+open cupboard
+get radiation suit
+wear radiation suit
+drop brass key
+n
+e
+insert card
+push pad
+w
+feed worm
+get cartridge
+e
+e
+open panel
+reset circuit
+w
+s
+get flashlight
+n
+remove radiation suit
+sw
+sw
+w
+open locker
+get pressurization suit
+e
+ne
+ne
+insert card
+push pad
+drop card
+e
+n
+insert cartridge
+drop cartridge
+s
+w
+get rope
+e
+s
+type a1s2d3f4
+wear pressurization suit
+push mural
+look
+e
+tie rope
+light flashlight
+climb rope
+d
+n
+n
+w
+w
+n
+n
+w
+open engine
+get coil
+e
+s
+s
+s
+s
+s
+u
+drop flashlight
+climb rope
+pull device
+remove pressurization suit
+n
+w
+w
+n
+get antigravity unit
+s
+e
+get sword
+e
+s
+type q5w6e7r8
+push mural
+look
+s
+e
+attack alien
+get support
+w
+n
+n
+pull device
+type a1s2d3f4
+push mural
+look
+y
+d
+fix console
+u
+s
+s
+open hatch
+fix engine
+u
+n
+n
+launch ship

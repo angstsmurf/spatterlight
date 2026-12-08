@@ -1,0 +1,138 @@
+
+Loading game...
+
+                          CASTLE OF THE ALCHEMISTS
+
+                                Version 1.2
+                  Copyright 1991 Super Chicken Productions
+                            All Rights Reserved
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Alone in the distance, under a misty mountain range, stands the Castle of the Alchemists.  In hundreds of years, only the bravest of souls have ventured through its great iron gateways, though its previous inhabitants have never locked them.  The alchemists, the kings, and the wizards of yore who formerly resided within it have long since faded into forgotten dreams, but its magic, though merely a fraction of the fantastic power that was once unleashed there, still remains.
+
+Early one morning, you walk across the sturdy planks of the drawbridge, and
+through the expansive but deserted courtyard.  You amble past the grand spiral
+staircase and into the Main Entrance.  As you stand and slowly look around,
+you feel the room begin to whirl, and the colors of the outside light
+dissolve.  Then, as the entire scene seems to materialize in the same place
+but in some other time, you suddenly find yourself clothed in a long, flowing
+robe, with amulets and charms of all sorts hanging from your neck.  You could
+be pummeled by an Ogre's club, changed into a frog through the sorcery of
+Circe, or sickled by the Black Death.  You might also fall in love with a
+Nymph, conjure up a Demon to serve you, or engage in a battle of wits with the
+Mad Scientist.  Your adventure in the Castle of the Alchemists has begun.
+          --- HIT ANY KEY ---
+
+[ Main Entrance                                           Score: 0  Moves: 0 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
+
+> w
+[ West End of Entry Chamber                               Score: 0  Moves: 1 ]
+Creaking as it moves, the south door swings closed and slams shut with a mighty crash!
+
+This is the west end of the Entry Chamber.  There is a painting of some unknown count on the north wall, and his eyes look like they are studying you intently.  There is a dark, foreboding hallway to the west.  You decide to walk toward the painting, and after studying it turn around.  You see some words on the wall:
+
+   THOU
+   EVERMORE
+   MONARCH
+   THIS DOOR
+
+   There is a small brass lamp here.
+
+> get lamp
+[ West End of Entry Chamber                               Score: 0  Moves: 2 ]
+You pick up the small lamp.
+
+> e
+[ Main Entrance                                           Score: 0  Moves: 3 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
+
+> n
+[ Staircase (Entry Level)                                 Score: 0  Moves: 4 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> u
+[ Staircase (Level II)                                    Score: 0  Moves: 5 ]
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
+
+> s
+[ Audience Hall                                           Score: 0  Moves: 6 ]
+You are in a long, carpeted hallway running north and south.  There is a spiral staircase to the north.  You can see a throne at the south end of this hallway.  There is a doorway to the west.
+
+> w
+[ Armory                                                 Score: 50  Moves: 7 ]
+This is the Armory.  The Castle's knights of old kept some of their weapons
+here.  You can see a large hall to the east.  There is a small storeroom to
+the north.  Another doorway leads northwest.
+   There is a lance here with a red stain on it. (  beside the armor )
+   There is a rusty suit of armor here.
+   There is a large wooden wheel attached to the wall.
+
+> get lance
+[ Armory                                                 Score: 50  Moves: 8 ]
+You pick up the bleeding lance.
+
+> e
+[ Audience Hall                                          Score: 50  Moves: 9 ]
+You are in a long, carpeted hallway running north and south.  There is a spiral staircase to the north.  You can see a throne at the south end of this hallway.  There is a doorway to the west.
+
+> n
+[ Staircase (Level II)                                  Score: 50  Moves: 10 ]
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
+
+> d
+[ Staircase (Entry Level)                               Score: 50  Moves: 11 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> s
+[ Main Entrance                                         Score: 50  Moves: 12 ]
+This is the Main Entrance to the Castle.  It is at the center of an Entry Chamber that stretches off to the east and west.  There is a doorway to the north through which you can see stairs.  An enormous crystal chandelier hangs suspended above.  Against the south wall of the castle is a huge oaken door.  There is some writing on the south wall.
+
+> n
+[ Staircase (Entry Level)                               Score: 50  Moves: 13 ]
+A huge spiral staircase has its foot here, and seems to ascend endlessly. There is a huge gateway to the north, and a doorway to the south. A sign plastered to the wall says:
+
+           WARNING
+     Monsters Upstairs!!
+     You had better have
+     all of your weapons!
+
+> u
+[ Staircase (Level II)                                  Score: 50  Moves: 14 ]
+A huge spiral staircase here seems to ascend and descend endlessly.  There is a doorway to the east.  A long hall goes south.
+
+> e
+[ Art Chamber                                           Score: 65  Moves: 15 ]
+This is the art chamber, with several paintings here.  You look at the
+portraits and are suddenly taken aback when you see yourself!  But that is not
+a painting, it is a floor-to-ceiling mirror covering part of the east wall.
+   There is a valuable mural here!
+   There is a red Manticore here, growling and shooting quills at you!
+
+> get mural
+[ Art Chamber                                           Score: 65  Moves: 16 ]
+You pick up the valuable mural.
+
+> score
+Your score is 65 (out of 1000 possible). You have visited 7 locations (out of 117 in the game)
+
+> 
+<end of input>

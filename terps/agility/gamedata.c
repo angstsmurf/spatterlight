@@ -13,6 +13,8 @@
 */
 
 #include "agility.h"
+#define DUTCH_VERBS
+#include "dutch.h"
 #include <ctype.h>
 #include <assert.h>
 #include <stddef.h>
@@ -864,12 +866,14 @@ void reinit_dict(void)
   auxsyn[0]=synptr;
   addsyn(-1);
   
-  enter_verbs(1,verbdef); 
+  enter_verbs(1,dutch_agt ? dutch_verbdef : verbdef); 
   set_verbflag(); /* Do additional verbflag initialization */
 
   for(i=0;i<DVERB;i++)
     {
-      snprintf(buff,sizeof(buff),"dummy_verb%d",i+1);
+      if (dutch_agt && i>=50)
+	snprintf(buff,sizeof(buff),"%s",dutch_extra_verb[i-50]);
+      else snprintf(buff,sizeof(buff),"dummy_verb%d",i+1);
       auxsyn[i+BASE_VERB]=synptr;
       addsyn(add0_dict(buff));
       addsyn(-1);
@@ -885,14 +889,18 @@ void reinit_dict(void)
   verblist=NULL;
 
   /* Now initialize old_agt_verb array */
-  for(i=0;old_agt_verb_str[i]!=NULL;i++);
+  {
+  const char *const *old_str=dutch_agt ? dutch_old_verb_str
+    : (const char *const *)old_agt_verb_str;
+  for(i=0;old_str[i]!=NULL;i++);
   rfree(old_agt_verb);
   old_agt_verb=rmalloc(sizeof(word)*(i+1)); 
-  for(i=0;old_agt_verb_str[i]!=NULL;i++) {
-    old_agt_verb[i]=search_dict(old_agt_verb_str[i]);
+  for(i=0;old_str[i]!=NULL;i++) {
+    old_agt_verb[i]=search_dict(old_str[i]);
     assert(old_agt_verb[i]!=-1);
   }
   old_agt_verb[i]=-1; /* Mark end of list */
+  }
 }
 
 

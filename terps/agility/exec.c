@@ -18,6 +18,8 @@
 
 #include "agility.h"
 #include "interp.h"
+#define DUTCH_MSGS
+#include "dutch.h"
 #include "exec.h"
 
 static rbool pronoun_mode;
@@ -237,6 +239,11 @@ static void num_name_func(parse_rec *obj_rec,char *fill_buff, word prev_adj)
 static word get_adj( parse_rec *obj_rec, char *buff)
 {
   word w;
+
+  if (obj_rec==NULL) { /* e.g. a room description before any command */
+    buff[0]=0;
+    return 0;
+  }
 
   if (obj_rec->adj!=0) w=obj_rec->adj;
   else w=it_adj(obj_rec->obj);
@@ -662,6 +669,17 @@ void gen_sysmsg(int msgid,char *s,int context,const char *pword)
 		 && msgid!=0 && msgid<=NUM_ERR 
 		 && err_ptr!=NULL );
 
+  /* The Dutch runtime has its own standard messages */
+  if (dutch_agt && msgid!=0) {
+    int i;
+    for(i=0;dutch_msg_table[i].s!=NULL;i++)
+      if (dutch_msg_table[i].id==msgid) {
+	s=(char*)dutch_msg_table[i].s;
+	use_game_msg=0;
+	break;
+      }
+  }
+
   if (use_game_msg) {
     /* Check for fall-back messages */
     if (err_ptr[msgid-1].size<=0 
@@ -888,6 +906,21 @@ void print_score(void)
 {
   char s[80];
   int i,rmcnt, totroom;
+
+  if (dutch_agt) {
+    for(rmcnt=totroom=0,i=0;i<=maxroom-first_room;i++)
+      if (!room[i].unused) {
+	totroom++;
+	if (room[i].seen) rmcnt++;
+      }
+    snprintf(s,sizeof(s),"Je hebt %d locatie(s) bezocht (uit een totaal van %d), "
+	     "in %ld beurt(en).",rmcnt,totroom,(long)turncnt);
+    writeln(s);
+    snprintf(s,sizeof(s),"Je score bedraagt %ld uit een mogelijk totaal van %ld "
+	     "punten.",(long)tscore,(long)max_score);
+    writeln(s);
+    return;
+  }
 
   if (score_mode<5) {
     if (score_mode==0 || score_mode==1 || score_mode==4)

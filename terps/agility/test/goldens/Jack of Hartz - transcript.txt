@@ -1,0 +1,1560 @@
+
+Loading game...
+
+                                VERSION MAGX
+
+                           **********************      
+                           J A C K  OF  H A R T Z      
+                           **********************      
+
+                     A fantasy/adventure text-only game
+
+                           Written by Bev Truter
+                         Playtested by Lyn Strachan
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+                                JACK OF HARTZ
+
+Aye. You've done it again. Managed to get yourself roped into setting off on yet another wild goose chase for your King. This time it's Princess Zandria who's gone missing - kidnapped, it's thought. Given how distraught the King sounded when you were summoned to the Royal Palace she must be one of his favourite daughters; which is odd, as you are unable to recall the name Zandria, try as you might. But then the King has so many daughters it's difficult keeping track of them all. As a nobleman (Sir Jack) of the small kingdom of Hartz you are expected to do the King's bidding instantly and without question, which is why you're here, at the start of your quest. As an afterthought the King presented you with his very own hunting horn before you set off, with vague instructions to use it only after you have found the missing Princess. He also mentioned that the Queen of Hartz has lost her favourite brooch while on a picnic, and is offering a reward for its return.
+
+According to local legend there is an underground realm somewhere beyond the
+forests, ruled by a strange dragon-like creature. No-one living can remember
+where the entrance to this underworld is supposed to be; and anyway, it all
+sounds a very unlikely tale - the stuff of dreams and fairy stories....
+          --- HIT ANY KEY ---
+
+[ ROYAL FOREST                                            Score: 0  Moves: 0 ]
+A sheltered glade in the Royal Forests, surrounded on all sides by tall, graceful trees. One in particular stands out because of its immense size. To the east a path meanders through the forest, while to the south can be seen a pit.  Northwards further progress is barred by high mountains, and dense forest stretches away as far as the eye can see to the west. The pleasant sound of chirping birds fills the air.
+
+> 
+
+> open knapsack
+[ ROYAL FOREST                                            Score: 0  Moves: 1 ]
+You have opened the knapsack.
+Inside, you see the following:
+   wooden matches
+   hunting horn
+   handwritten letter
+   clean rag
+
+> get matches
+[ ROYAL FOREST                                            Score: 0  Moves: 2 ]
+You pick up the wooden matches.
+
+> drop matches
+[ ROYAL FOREST                                            Score: 0  Moves: 3 ]
+You drop the matches.
+
+> get horn
+[ ROYAL FOREST                                            Score: 0  Moves: 4 ]
+You pick up the hunting horn.
+
+> drop horn
+[ ROYAL FOREST                                            Score: 0  Moves: 5 ]
+You drop the horn.
+
+> get letter
+[ ROYAL FOREST                                            Score: 0  Moves: 6 ]
+You pick up the handwritten letter.
+
+> drop letter
+[ ROYAL FOREST                                            Score: 0  Moves: 7 ]
+You drop the letter.
+
+> get rag
+[ ROYAL FOREST                                            Score: 0  Moves: 8 ]
+You pick up the clean rag.
+
+> drop rag
+[ ROYAL FOREST                                            Score: 0  Moves: 9 ]
+You drop the rag.
+
+> remove knapsack
+[ ROYAL FOREST                                           Score: 0  Moves: 10 ]
+You take off the knapsack.
+
+> climb tree
+[ TOP OF TREE                                            Score: 0  Moves: 11 ]
+After walking around the tree to find the best footholds you haul yourself up into the lower branches. The bark feels rough under your hands as you climb to the very top and sit astride a branch.
+
+Sitting on a branch at the top of an ancient oak tree you have an excellent
+view of the countryside that lies beyond the Royal Forests.
+   a bird's nest has been built on a branch
+      there is a small wooden object here ( in the nest )
+
+> get dagger
+[ TOP OF TREE                                            Score: 0  Moves: 12 ]
+You pick up the wooden dagger.
+
+> d
+[ ROYAL FOREST                                           Score: 0  Moves: 13 ]
+A sheltered glade in the Royal Forests, surrounded on all sides by tall,
+graceful trees. One in particular stands out because of its immense size. To
+the east a path meanders through the forest, while to the south can be seen a
+pit.  Northwards further progress is barred by high mountains, and dense
+forest stretches away as far as the eye can see to the west. The pleasant
+sound of chirping birds fills the air.
+   some wooden matches are here
+   a hunting horn is here
+   you see a letter here
+   there's a clean rag here
+   this is a canvas knapsack
+
+> get letter
+[ ROYAL FOREST                                           Score: 0  Moves: 14 ]
+You pick up the handwritten letter.
+
+> tear letter
+[ ROYAL FOREST                                           Score: 3  Moves: 15 ]
+Using the wooden dagger, you carefully tear the letter along the fold lines, until you have four neat rectangles of thin paper.
+
+> get papers
+[ ROYAL FOREST                                           Score: 3  Moves: 16 ]
+You already have the papers.
+
+> get matches
+[ ROYAL FOREST                                           Score: 3  Moves: 17 ]
+You pick up the wooden matches.
+
+> get rag
+[ ROYAL FOREST                                           Score: 3  Moves: 18 ]
+You pick up the clean rag.
+
+> get horn
+[ ROYAL FOREST                                           Score: 3  Moves: 19 ]
+You pick up the hunting horn.
+
+> e
+[ FOREST PATH                                            Score: 3  Moves: 20 ]
+A stony east-west path splits here to turn south through the forest and
+continue eastwards. To the west is a clearing in the forest. The trees huddle
+closer together here, blotting the sky from view.
+   a grey stone lies here
+
+> get stone
+[ FOREST PATH                                            Score: 3  Moves: 21 ]
+You pick up the grey stone.
+
+> s
+[ SHADY TRAIL                                            Score: 3  Moves: 22 ]
+You walk along a shady forest trail which peters out in a small clearing at a
+thick tangle of impenetrable undergrowth. Only a few trees grow here, which
+allows the sunlight to filter through in bright patches of warmth. The air is
+fragrant with the smell of herbs. The only exit is back the way you came.
+   A venomous rattlesnake is coiled on the ground
+
+> attack snake
+[ SHADY TRAIL                                            Score: 4  Moves: 23 ]
+O.K. - if you *must*. Quickly and efficiently you crush its skull.
+
+> get snake
+[ SHADY TRAIL                                            Score: 4  Moves: 24 ]
+You pick up the dead snake.
+
+> x undergrowth
+[x -> examine]
+[ SHADY TRAIL                                            Score: 4  Moves: 25 ]
+The undergrowth is a dense green tangle of shrubs and bushes. As you look at the undergrowth, you notice a few odd plants that you hadn't seen before.
+
+> n
+[ FOREST PATH                                            Score: 4  Moves: 26 ]
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
+
+> e
+[ TULIP FIELDS                                           Score: 4  Moves: 27 ]
+Standing at the edge of the King's tulip fields you can't help but admire the expanse of tulips which carpet the area all around you, except for the path which leads back west into the forest. These are the King's most prized flowers, and woe betide anyone who damages them.
+
+> pick tulip
+[ TULIP FIELDS                                           Score: 4  Moves: 28 ]
+Grasping a tulip stem between your fingers, you snap it off cleanly.
+
+> tiptoe through tulips
+[ BOTTOM OF HILL                                         Score: 7  Moves: 29 ]
+You slowly edge your way through the tulip fields on tiptoe, being very careful not to squash or damage the lovely blooms. At last you emerge on the other side. There's now a barely visible track through the tulips that you will be able to follow on your return trip.
+
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
+
+> n
+[ AIRY PASSAGE                                           Score: 7  Moves: 30 ]
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
+
+> n
+[ MISTY CAVE                                             Score: 7  Moves: 31 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> w
+[ SUNLIT CHAMBER                                         Score: 7  Moves: 32 ]
+You have reached a high rocky chamber just west of the misty cave. It is uncomfortably hot in here as brilliant sunlight pours down through a circular glass dome in the chamber ceiling, falling directly on a long, dark altar in the centre of the room and bathing everything in a hot yellow glow. Taking a look around you feel this is a place where you could perhaps sit and think, or just rest for a while.
+
+> z
+[z -> wait]
+[ SUNLIT CHAMBER                                         Score: 7  Moves: 33 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SUNLIT CHAMBER                                         Score: 7  Moves: 34 ]
+Time passes...
+
+> z
+[z -> wait]
+[ SUNLIT CHAMBER                                         Score: 7  Moves: 35 ]
+Time passes...
+
+> talk to sage
+[ SUNLIT CHAMBER                                         Score: 7  Moves: 36 ]
+Suddenly, as if from nowhere, an elderly sage appears. He hovers quietly to one side, observing you thoughtfully.
+
+The Sage says to you: "I have seen many things in a vision. The quest you have undertaken for your King will be successful if you can overcome the challenges and trials that lie ahead. Remember this: Some things are not as they seem, and I foresee an unexpected turn of events in the future." After this enigmatic little speech he hands you a torch, then falls silent. You thank him for his gift.
+
+> e
+[ MISTY CAVE                                             Score: 7  Moves: 37 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> e
+[ SANDY PASSAGE                                          Score: 7  Moves: 38 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> e
+[ WINDSWEPT BEACH                                        Score: 7  Moves: 39 ]
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
+
+> n
+[ SHELTERED BEACH                                        Score: 7  Moves: 40 ]
+This is the northern section of beach surrounding the lake. To the west and
+north are sheer cliffs that rear upwards towards the sky.  The only exit is
+back to the windswept beach.
+   a dirty shovel is here
+
+> get shovel
+[ SHELTERED BEACH                                        Score: 7  Moves: 41 ]
+You pick up the dirty shovel.
+
+> s
+[ WINDSWEPT BEACH                                        Score: 7  Moves: 42 ]
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
+
+> w
+[ SANDY PASSAGE                                          Score: 7  Moves: 43 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> w
+[ MISTY CAVE                                             Score: 7  Moves: 44 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> s
+[ AIRY PASSAGE                                           Score: 7  Moves: 45 ]
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
+
+> s
+[ BOTTOM OF HILL                                         Score: 7  Moves: 46 ]
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
+
+> s
+[ TULIP FIELDS                                           Score: 7  Moves: 47 ]
+Standing at the edge of the King's tulip fields you can't help but admire the expanse of tulips which carpet the area all around you, except for the path which leads back west into the forest. These are the King's most prized flowers, and woe betide anyone who damages them.
+
+> w
+[ FOREST PATH                                            Score: 7  Moves: 48 ]
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
+
+> s
+[ SHADY TRAIL                                            Score: 7  Moves: 49 ]
+You walk along a shady forest trail which peters out in a small clearing at a
+thick tangle of impenetrable undergrowth. Only a few trees grow here, which
+allows the sunlight to filter through in bright patches of warmth. The air is
+fragrant with the smell of herbs. The only exit is back the way you came.
+   you see a cluster of straggly plants
+
+> dig
+[ SHADY TRAIL                                            Score: 7  Moves: 50 ]
+You dig for a while, and find something!
+
+> get bulb
+[ SHADY TRAIL                                            Score: 7  Moves: 51 ]
+You pick up the garlic bulb.
+
+> n
+[ FOREST PATH                                            Score: 7  Moves: 52 ]
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
+
+> e
+[ TULIP FIELDS                                           Score: 7  Moves: 53 ]
+Standing at the edge of the King's tulip fields you can't help but admire the expanse of tulips which carpet the area all around you, except for the path which leads back west into the forest. These are the King's most prized flowers, and woe betide anyone who damages them.
+
+> tiptoe through tulips
+[ BOTTOM OF HILL                                         Score: 7  Moves: 54 ]
+You slowly edge your way through the tulip fields on tiptoe, being very careful not to squash or damage the lovely blooms. At last you emerge on the other side. There's now a barely visible track through the tulips that you will be able to follow on your return trip.
+
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
+
+> n
+[ AIRY PASSAGE                                           Score: 7  Moves: 55 ]
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
+
+> n
+[ MISTY CAVE                                             Score: 7  Moves: 56 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> light torch
+[ MISTY CAVE                                             Score: 7  Moves: 57 ]
+You light the torch.
+
+> ne
+[ STALAGMITE CHAMBER                                     Score: 7  Moves: 58 ]
+The cave widens here to form a large chamber filled with a myriad of limestone formations. Stalactites cascade from the ceiling, and a particularly large stalagmite towers above your head. Your flickering torch barely lights this chamber, and you are aware of deep shadowy corners beyond the range of your feeble light. The only exit is the way you entered. Your sudden appearance has disturbed a large vampire bat, which flies around in slow, watchful circles near the chamber roof.
+
+> search shadows
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 59 ]
+Holding your torch aloft, you hunt about in some of the shadowy corners. Aha! You pull out something that was hidden in one of the small crevices.
+
+> drop stone
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 60 ]
+You drop the stone.
+
+> drop matches
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 61 ]
+You drop the matches.
+
+> drop shovel
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 62 ]
+You drop the shovel.
+
+> drop snake
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 63 ]
+You drop the snake.
+
+> drop horn
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 64 ]
+You drop the horn.
+
+> drop tulip
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 65 ]
+You drop the tulip.
+
+> drop papers
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 66 ]
+You drop the papers.
+
+> drop dagger
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 67 ]
+You drop the dagger.
+
+> drop rag
+[ STALAGMITE CHAMBER                                     Score: 9  Moves: 68 ]
+You drop the rag.
+
+> climb stalagmite
+[ TOP OF STALAGMITE                                     Score: 10  Moves: 69 ]
+You climb up and over the layers of limestone that form "steps" in the side of the stalagmite, and soon reach the very top.
+
+It's rather disappointing up here. You can't see much in the surrounding gloom, and the flat area on top of the stalagmite is covered in a thick layer of slippery bat guano. The vampire bat flaps about near the ceiling.
+
+> lift guano
+[ TOP OF STALAGMITE                                     Score: 10  Moves: 70 ]
+You poke about in the guano with the fork and soon uncover something that was hidden in all that muck. Fastidiously you wipe the fork clean on your tunic.
+
+   you see some chocolates (Inside bat guano)
+
+> get chocolates
+[ TOP OF STALAGMITE                                     Score: 10  Moves: 71 ]
+You pick up the yummy chocolates.
+
+> d
+[ STALAGMITE CHAMBER                                    Score: 10  Moves: 72 ]
+The cave widens here to form a large chamber filled with a myriad of limestone formations. Stalactites cascade from the ceiling, and a particularly large stalagmite towers above your head. Your flickering torch barely lights this chamber, and you are aware of deep shadowy corners beyond the range of your feeble light. The only exit is the way you entered. Your sudden appearance has disturbed a large vampire bat, which flies around in slow, watchful circles near the chamber roof.
+
+   a grey stone lies here
+   some wooden matches are here
+   a dirty shovel is here
+   a dead snake is here
+   a hunting horn is here
+   a tulip is here
+   there are four torn bits of paper here
+   there is a small wooden object here
+   there's a clean rag here
+
+> walk around stalagmite
+[ BEHIND STALAGMITE                                     Score: 11  Moves: 73 ]
+You walk slowly around the huge stalagmite until you reach the opposite side.
+
+The stalagmite towers above you as you crouch in this cramped area between
+stalagmite and cave wall, while the bat flutters about overhead.
+   you see a length of cord
+
+> get cord
+[ BEHIND STALAGMITE                                     Score: 11  Moves: 74 ]
+You pick up the white cord.
+
+> walk around stalagmite
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 75 ]
+You continue walking around the huge stalagmite until you have circled it.
+
+The cave widens here to form a large chamber filled with a myriad of limestone formations. Stalactites cascade from the ceiling, and a particularly large stalagmite towers above your head. Your flickering torch barely lights this chamber, and you are aware of deep shadowy corners beyond the range of your feeble light. The only exit is the way you entered. Your sudden appearance has disturbed a large vampire bat, which flies around in slow, watchful circles near the chamber roof.
+
+   a grey stone lies here
+   some wooden matches are here
+   a dirty shovel is here
+   a dead snake is here
+   a hunting horn is here
+   a tulip is here
+   there are four torn bits of paper here
+   there is a small wooden object here
+   there's a clean rag here
+
+> get stone
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 76 ]
+You pick up the grey stone.
+
+> get matches
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 77 ]
+You pick up the wooden matches.
+
+> get shovel
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 78 ]
+You pick up the dirty shovel.
+
+> get snake
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 79 ]
+You pick up the dead snake.
+
+> get horn
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 80 ]
+You pick up the hunting horn.
+
+> get tulip
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 81 ]
+You pick up the perfect tulip.
+
+> get papers
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 82 ]
+You pick up the torn papers.
+
+> get dagger
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 83 ]
+You pick up the wooden dagger.
+
+> get rag
+[ STALAGMITE CHAMBER                                    Score: 11  Moves: 84 ]
+You pick up the clean rag.
+
+> sw
+[ MISTY CAVE                                            Score: 11  Moves: 85 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> drop papers
+[ MISTY CAVE                                            Score: 11  Moves: 86 ]
+You drop the papers.
+
+> e
+[ SANDY PASSAGE                                         Score: 11  Moves: 87 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> e
+[ WINDSWEPT BEACH                                       Score: 11  Moves: 88 ]
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
+
+> wash chocolates
+[ WINDSWEPT BEACH                                       Score: 13  Moves: 89 ]
+Humming to yourself, you swish the ruffled net bag about in the lake, until all traces of guano have been washed away and the chocolates are clean.
+
+> w
+[ SANDY PASSAGE                                         Score: 13  Moves: 90 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> w
+[ MISTY CAVE                                            Score: 13  Moves: 91 ]
+This is a circular cave filled with wispy strands of mist drifting up from
+somewhere below. It's pleasantly warm in here, with sunlight entering from
+both east and west. Smaller passages and tunnels lead in most directions.
+   there are four torn bits of paper here
+
+> d
+[ LOWER GROTTO                                          Score: 13  Moves: 92 ]
+The reason for the mist above suddenly becomes very apparent. A hot spring gushing from a fissure in the centre of the grotto belches out steam and vapour as it pours across the grotto and drains away under the south wall. The only way out is upwards.
+
+> wash horn
+[ LOWER GROTTO                                          Score: 16  Moves: 93 ]
+Taking care not to scald your fingers in the hot spring you fill the horn with water and shake it vigorously. After repeating this several times a lump of dirt falls out and is carried away by the water.
+
+> u
+[ MISTY CAVE                                            Score: 16  Moves: 94 ]
+This is a circular cave filled with wispy strands of mist drifting up from
+somewhere below. It's pleasantly warm in here, with sunlight entering from
+both east and west. Smaller passages and tunnels lead in most directions.
+   there are four torn bits of paper here
+
+> nw
+[ MUDDY CAVE                                            Score: 16  Moves: 95 ]
+The passage through which you entered comes to a sudden dead-end in a nondescript mud-filled cave.
+
+> dig
+[ WINDSWEPT BEACH                                       Score: 16  Moves: 96 ]
+You dig about in the mud until you hear the "clunk" of your shovel hitting something metal, which you pull from the mud.
+
+Returning to the windswept beach you swish the object about in the water until it's free of mud. Aha! What's this you've found?
+
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
+
+> w
+[ SANDY PASSAGE                                         Score: 16  Moves: 97 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> w
+[ MISTY CAVE                                            Score: 16  Moves: 98 ]
+This is a circular cave filled with wispy strands of mist drifting up from
+somewhere below. It's pleasantly warm in here, with sunlight entering from
+both east and west. Smaller passages and tunnels lead in most directions.
+   there are four torn bits of paper here
+
+> drop stone
+[ MISTY CAVE                                            Score: 16  Moves: 99 ]
+You drop the stone.
+
+> drop snake
+[ MISTY CAVE                                           Score: 16  Moves: 100 ]
+You drop the snake.
+
+> drop horn
+[ MISTY CAVE                                           Score: 16  Moves: 101 ]
+You drop the horn.
+
+> drop cord
+[ MISTY CAVE                                           Score: 16  Moves: 102 ]
+You drop the cord.
+
+> drop fork
+[ MISTY CAVE                                           Score: 16  Moves: 103 ]
+You drop the fork.
+
+> drop rag
+[ MISTY CAVE                                           Score: 16  Moves: 104 ]
+You drop the rag.
+
+> drop bulb
+[ MISTY CAVE                                           Score: 16  Moves: 105 ]
+You drop the bulb.
+
+> drop dagger
+[ MISTY CAVE                                           Score: 16  Moves: 106 ]
+You drop the dagger.
+
+> s
+[ AIRY PASSAGE                                         Score: 16  Moves: 107 ]
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
+
+> s
+[ BOTTOM OF HILL                                       Score: 16  Moves: 108 ]
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
+
+> s
+[ TULIP FIELDS                                         Score: 16  Moves: 109 ]
+Standing at the edge of the King's tulip fields you can't help but admire the expanse of tulips which carpet the area all around you, except for the path which leads back west into the forest. These are the King's most prized flowers, and woe betide anyone who damages them.
+
+> w
+[ FOREST PATH                                          Score: 16  Moves: 110 ]
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
+
+> w
+[ ROYAL FOREST                                         Score: 16  Moves: 111 ]
+A sheltered glade in the Royal Forests, surrounded on all sides by tall,
+graceful trees. One in particular stands out because of its immense size. To
+the east a path meanders through the forest, while to the south can be seen a
+pit.  Northwards further progress is barred by high mountains, and dense
+forest stretches away as far as the eye can see to the west. The pleasant
+sound of chirping birds fills the air.
+   this is a canvas knapsack
+
+> s
+[ BRINK OF PIT                                         Score: 16  Moves: 112 ]
+You are standing near the edge of a wide pit which blocks further progress south. You *might* be able to scramble into it, but how would you climb out?
+
+> scramble into pit
+You scramble and slide your way to the bottom.
+
+[ DEEP PIT                                             Score: 16  Moves: 113 ]
+You have scrambled into a pit in the middle of the forest, and it looks like there is no way out. Above you looms the edge of the pit, but you are unable to claw your way to the top as the sides of the pit are too sheer and crumbly. The pit measures about twenty feet across, with a sandy bottom.
+
+> dig
+[ DEEP PIT                                             Score: 16  Moves: 114 ]
+You have dug a small hole in the sand.
+
+> dig
+[ DEEP PIT                                             Score: 16  Moves: 115 ]
+The hole is much larger now.
+
+> dig
+[ DEEP PIT                                             Score: 16  Moves: 116 ]
+The hole is now huge.  Without warning the ground gives way and you slip and slide downwards for a short distance. Luckily for you there appears to be a layer of soft sand at the bottom.
+
+> dig
+Suddenly the bottom of the hole gives way, and you feel yourself sliding yet
+further down, this time through a rocky funnel in the ground. You feel the
+rock crumbling under your fingers as you try to slow your fall, and then with
+a final thud you land feet-first in a room far below, with all your
+possessions scattered around you.
+          --- HIT ANY KEY ---
+
+s
+[ WIDE TUNNEL                                          Score: 17  Moves: 117 ]
+Ooops. Your torch goes out. Looks like it's not literally everlasting.
+
+You find yourself in a wide rock tunnel that runs as far as you can see in
+either direction. The sides of the tunnel have a wet, earthy smell, and tree
+roots protrude through the walls and ceiling in great dangling clusters. Dim
+light filters down through a hole far above your head.
+   some wooden matches are here
+   a dirty shovel is here
+   you see a metal strainer
+   a tulip is here
+   this is an unlit torch
+   you see some chocolates
+
+> search roots
+[ WIDE TUNNEL                                          Score: 19  Moves: 118 ]
+You search the roots and find something, which you take.
+
+> get all
+[ WIDE TUNNEL                                          Score: 19  Moves: 119 ]
+You pick up the wooden matches.
+You pick up the dirty shovel.
+You pick up the metal strainer.
+You pick up the perfect tulip.
+You pick up the unlit torch.
+You pick up the yummy chocolates.
+
+> drop shovel
+[ WIDE TUNNEL                                          Score: 19  Moves: 120 ]
+You drop the shovel.
+
+> light torch
+[ WIDE TUNNEL                                          Score: 19  Moves: 121 ]
+You light the torch.
+
+> n
+[ SPACIOUS TUNNEL                                      Score: 19  Moves: 122 ]
+The rock tunnel is much broader and higher here; almost spacious in fact. You have the impression that this tunnel wasn't made by the forces of nature, but was hewn through the rock by someone or something. A vast cavern looms to the north, or you can trudge back south again.
+
+> n
+[ VAST CAVERN                                          Score: 19  Moves: 123 ]
+You have entered a vast underground cavern decorated with crystalline
+formations that must have taken millions of years to form. The ceiling and
+walls are too far away to be lit by the feeble light from your torch, but
+there is an atmosphere of great age and power here, accentuated by the
+presence of a dark throne situated in the centre of the cavern. Rocky tunnels
+lead east and south, while an imposing archway is barely perceptible in the
+far western wall of the cavern.
+   The Mountain Monarch is sitting on his throne.
+
+> give tulip to monarch
+[ VAST CAVERN                                          Score: 24  Moves: 124 ]
+You offer the tulip, and the Mountain Monarch is overwhelmed. "....lovely.." he murmurs. "...and red is my very favourite colour too...". He swishes his tail and scuttles off towards the archway to find a vase for the tulip, dropping his hammer with a loud thump. There's a faint `clink' too, as something clatters to the floor and rolls away. "Help yourself to anything you fancy" he adds, waving a nonchalant claw before disappearing through the archway.
+
+> get hammer
+[ VAST CAVERN                                          Score: 24  Moves: 125 ]
+You pick up the platinum hammer.
+
+> sit on throne
+[ ON THE THRONE                                        Score: 25  Moves: 126 ]
+Even though you feel overawed by its immense proportions, you tentatively start climbing up one carved leg towards the seat.
+
+You are sitting on the Mountain Monarch's ebony throne, completely dwarfed by an expanse of black wood littered with soft red cushions.
+
+> look under cushions
+[ ON THE THRONE                                        Score: 26  Moves: 127 ]
+You lift the edge of one hefty cushion, and look underneath it. There's something there!
+
+> push disk
+[Press any key...]
+g
+[ PRIVATE CHAMBER                                      Score: 29  Moves: 128 ]
+Stretching out a forefinger, you push the black disk. You hear a quiet humming sound and simultaneously you experience a pleasant lifting sensation. Then, quite gently, every molecule in your body is scrambled, mixed up, and reassembled in a different location.
+
+This is the private chamber of the Mountain Monarch. The walls are studded
+with precious stones, and the high, curved ceiling and rich woven tapestries
+give this room a feeling of comfort and luxury. A large gilt-edged mirror
+adorns the south wall.
+   there is a heavy jade amulet here
+
+> get amulet
+[ PRIVATE CHAMBER                                      Score: 29  Moves: 129 ]
+You pick up the jade amulet.
+
+> wear amulet
+[ PRIVATE CHAMBER                                      Score: 29  Moves: 130 ]
+You put on the amulet.
+
+> lift tapestries
+[ PRIVATE CHAMBER                                      Score: 31  Moves: 131 ]
+Carefully lifting a corner of the central tapestry you peer behind it. There's an open doorway in the north wall!
+
+> n
+[ HIDDEN DEN                                           Score: 32  Moves: 132 ]
+This must once have been a sort of study or den for the Mountain King to retreat to when he wanted some peace and quiet. Now it is empty of furniture, and thick layers of dust cover the floor and empty rock ledges. The dust swirls about as you move around, making you want to sneeze.
+
+> sneeze
+[ HIDDEN DEN                                           Score: 32  Moves: 133 ]
+"Ah-ah-chooooooo!"
+
+Dust swirls around everywhere as it is disturbed by your sudden sneeze.
+
+> search ledges
+[ HIDDEN DEN                                           Score: 34  Moves: 134 ]
+While the dust still swirls around you search the nearest ledges thoroughly. Aha! Something shines as the light from your torch passes close to it.
+
+> get opal
+[ HIDDEN DEN                                           Score: 34  Moves: 135 ]
+You pick up the black opal.
+
+> s
+[ PRIVATE CHAMBER                                      Score: 34  Moves: 136 ]
+This is the private chamber of the Mountain Monarch. The walls are studded with precious stones, and the high, curved ceiling and rich woven tapestries give this room a feeling of comfort and luxury. A large gilt-edged mirror adorns the south wall.
+
+> say sunset
+[ PRIVATE CHAMBER                                      Score: 39  Moves: 137 ]
+"Plink!" Something falls.
+
+> get amethyst
+[ PRIVATE CHAMBER                                      Score: 39  Moves: 138 ]
+You pick up the glowing amethyst.
+
+> push mirror
+
+[ TIGHT SQUEEZE                                        Score: 39  Moves: 139 ]
+You reach out to touch the mirror, and are shocked to find that your hand passes through the surface.  You try to pull your fingers away, but find yourself drawn into the mirror; into a dark nothingness. You try to ease away from the mirror but you are sucked relentlessly into the void. A few seconds later you land gently somewhere completely different.
+
+Scrambling along on hands and knees you shuffle awkwardly along a narrow downward-sloping tunnel which opens to the west. The tunnel turns sharply south here, and in that direction you notice the air is thick with dust, while a faint rumbling sound echoes in the distance.
+
+> s
+[ COLLAPSED TUNNEL                                     Score: 39  Moves: 140 ]
+The tunnel is blocked here by a cave-in, where a massive pile of rubble and rocks have fallen down from the roof of the tunnel. Further travel in any direction is impossible, and the only exit is north.
+
+> search rubble
+[ COLLAPSED TUNNEL                                     Score: 39  Moves: 141 ]
+You search the rubble and find something, which you take.
+
+> n
+[ TIGHT SQUEEZE                                        Score: 39  Moves: 142 ]
+Scrambling along on hands and knees you shuffle awkwardly along a narrow downward-sloping tunnel which opens to the west. The tunnel turns sharply south here, and in that direction you notice the air is thick with dust, while a faint rumbling sound echoes in the distance.
+
+> w
+[ EAST OF BRIDGE                                       Score: 39  Moves: 143 ]
+This is the east side of a rickety bridge which crosses over a deep chasm.
+Far below a fast-flowing river churns along on its journey underground.
+   An ugly troll lurks near the bridge.
+
+> give chocolates to troll
+[ EAST OF BRIDGE                                       Score: 42  Moves: 144 ]
+You offer the bag of chocolate coins, and the Troll's eyes glow with delight. He snatches the gift from your hands, and with a muttered "Thanks!" he scrambles back down to his lair somewhere under the bridge. In his haste to stash away his latest bit of treasure he drops something, and there is the faint `plinketty-plink' of something else rolling along the ground.
+
+> get axe
+[ EAST OF BRIDGE                                       Score: 42  Moves: 145 ]
+You pick up the sharp axe.
+
+> w
+[ CROSSING THE BRIDGE                                  Score: 44  Moves: 146 ]
+You are standing on a flimsy rope and wood bridge suspended across the chasm.
+   there is a green button here
+
+> get emerald
+[ CROSSING THE BRIDGE                                  Score: 44  Moves: 147 ]
+You pick up the gleaming emerald.
+
+> w
+[ WEST OF BRIDGE                                       Score: 44  Moves: 148 ]
+This is the west side of rickety bridge which crosses over a deep chasm. Far below a fast-flowing river churns along on its journey underground.
+
+> w
+[ VAST CAVERN                                          Score: 44  Moves: 149 ]
+You have entered a vast underground cavern decorated with crystalline formations that must have taken millions of years to form. The ceiling and walls are too far away to be lit by the feeble light from your torch, but there is an atmosphere of great age and power here, accentuated by the presence of a dark throne situated in the centre of the cavern. Rocky tunnels lead east and south, while an imposing archway is barely perceptible in the far western wall of the cavern.
+
+> crawl under throne
+[ UNDERNEATH THRONE                                    Score: 47  Moves: 150 ]
+Bending down low you crawl forwards on hands and knees...
+
+Dark shadows surround you, and you can see the four carved legs of the throne
+looming at each corner of the throne's seat like four strange guardians.
+   a dragon's scale is here
+
+> get ruby
+[ UNDERNEATH THRONE                                    Score: 47  Moves: 151 ]
+You pick up the fiery ruby.
+
+> crawl
+[ VAST CAVERN                                          Score: 47  Moves: 152 ]
+You crawl forwards, then straighten up from your cramped position.
+
+You have entered a vast underground cavern decorated with crystalline formations that must have taken millions of years to form. The ceiling and walls are too far away to be lit by the feeble light from your torch, but there is an atmosphere of great age and power here, accentuated by the presence of a dark throne situated in the centre of the cavern. Rocky tunnels lead east and south, while an imposing archway is barely perceptible in the far western wall of the cavern.
+
+> s
+[ SPACIOUS TUNNEL                                      Score: 47  Moves: 153 ]
+The rock tunnel is much broader and higher here; almost spacious in fact. You have the impression that this tunnel wasn't made by the forces of nature, but was hewn through the rock by someone or something. A vast cavern looms to the north, or you can trudge back south again.
+
+> s
+[ WIDE TUNNEL                                          Score: 47  Moves: 154 ]
+You find yourself in a wide rock tunnel that runs as far as you can see in
+either direction. The sides of the tunnel have a wet, earthy smell, and tree
+roots protrude through the walls and ceiling in great dangling clusters. Dim
+light filters down through a hole far above your head.
+   a dirty shovel is here
+
+> s
+[ DARK TUNNEL                                          Score: 47  Moves: 155 ]
+This is the south end of a dark tunnel which continues north. The tunnel makes a sharp turn to the east, where you see light at the end of the tunnel.
+
+> e
+[ CLIFF TOP                                            Score: 47  Moves: 156 ]
+You exit the tunnel on a cliff top.  Far below the lake sparkles in the sunlight, with a narrow strip of sand forming a tiny beach. Rocky outcroppings block further progress along the cliff, but you catch a glimpse of a curving bay somewhere to the northeast on the far shore of the lake. The only path from here goes back west into the tunnel.
+
+> throw torch to beach
+[ CLIFF TOP                                            Score: 47  Moves: 157 ]
+The torch sails through the air in a graceful arc, and lands on the strip of sand far below.
+
+> jump
+
+Taking a running leap, you dive from the cliff.  Your body sails through the
+air and plummets toward the water at a frightening speed. You hit the surface
+of the lake with an enormous splash.
+          --- HIT ANY KEY ---
+
+g
+[ SWIMMING IN LAKE                                     Score: 47  Moves: 158 ]
+After landing in the lake you look around. The water you are floating in is surprisingly warm.  As you swim about you notice a thin strip of beach to the south, while further north a jagged line of rocks breaks through the smooth surface of the lake.
+
+> get matches
+[ SWIMMING IN LAKE                                     Score: 47  Moves: 159 ]
+Uh-oh. The matches apparently were not the waterproof variety.
+
+You don't see any matches here.
+
+> s
+[ THIN STRIP OF BEACH                                  Score: 47  Moves: 160 ]
+After clambering out of the lake you find yourself on a thin strip of beach
+which is fringed with a belt of tall, white trees to the south. Above you to
+the west looms the cliff that you jumped from, and far away to the northeast
+stands a high headland, with an old building perched precariously close to
+the edge. This would be an ideal spot for a picnic, if it was more
+accessible. You notice a long cleft in the rock to the west, little more than
+a dark shadow in the cliff face.
+   this is an unlit torch
+
+> get torch
+[ THIN STRIP OF BEACH                                  Score: 47  Moves: 161 ]
+You pick up the unlit torch.
+
+> sieve sand
+[ THIN STRIP OF BEACH                                  Score: 50  Moves: 162 ]
+You put a handful of sand in the strainer, swirl it around, and find nothing of interest. Repeating this procedure several times you eventually find something rather intriguing, and pick it up to have a closer look.
+
+> chop trees
+[ THIN STRIP OF BEACH                                  Score: 52  Moves: 163 ]
+You set to work chopping down some trees. Soon the cliffs ring with the sound of your axe biting into the trunks, and you continue until there is a sizeable pile of felled logs on the sand.
+
+> drop strainer
+[ THIN STRIP OF BEACH                                  Score: 52  Moves: 164 ]
+You drop the strainer.
+
+> get logs
+[ THIN STRIP OF BEACH                                  Score: 52  Moves: 165 ]
+You pick up the wooden logs.
+
+> w
+[ SECRET CAVE                                          Score: 52  Moves: 166 ]
+This is just a shallow rock shelter in the face of the cliff. The only exit is east, across the sandy floor of the cave. A smell of dampness and something else unfamiliar drifts around in the air.
+
+> say xoxo
+[ TOP OF HILL                                          Score: 55  Moves: 167 ]
+As you say the word XOXO the scenery around you seems to shift eerily.
+
+You arrive at the top of a low hill, with a magnificent view of the surrounding countryside spread out below. It's a clear day, and you can see everything for miles around. You pause for a few minutes to admire the view.
+
+> d
+[ BOTTOM OF HILL                                       Score: 55  Moves: 168 ]
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
+
+> n
+[ AIRY PASSAGE                                         Score: 55  Moves: 169 ]
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
+
+> n
+[ MISTY CAVE                                           Score: 55  Moves: 170 ]
+This is a circular cave filled with wispy strands of mist drifting up from
+somewhere below. It's pleasantly warm in here, with sunlight entering from
+both east and west. Smaller passages and tunnels lead in most directions.
+   a grey stone lies here
+   a dead snake is here
+   a hunting horn is here
+   you see a white bulb
+   there are four torn bits of paper here
+   there is a small wooden object here
+   you see a length of cord
+   there's an old fork lying here
+   there's a clean rag here
+
+> e
+[ SANDY PASSAGE                                        Score: 55  Moves: 171 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> e
+[ WINDSWEPT BEACH                                      Score: 55  Moves: 172 ]
+You are standing on a wide sandy beach, on the shore of a clear blue lake which looks clean and crystal clear. There is more beach north and south of you, and as you glance across the lake you notice a distant shore on the opposite side. A trail of footprints leads to the edge of the lake.
+
+> drop logs
+[ WINDSWEPT BEACH                                      Score: 55  Moves: 173 ]
+You drop the logs.
+
+> w
+[ SANDY PASSAGE                                        Score: 55  Moves: 174 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> w
+[ MISTY CAVE                                           Score: 55  Moves: 175 ]
+This is a circular cave filled with wispy strands of mist drifting up from
+somewhere below. It's pleasantly warm in here, with sunlight entering from
+both east and west. Smaller passages and tunnels lead in most directions.
+   a grey stone lies here
+   a dead snake is here
+   a hunting horn is here
+   you see a white bulb
+   there are four torn bits of paper here
+   there is a small wooden object here
+   you see a length of cord
+   there's an old fork lying here
+   there's a clean rag here
+
+> get all
+[ MISTY CAVE                                           Score: 55  Moves: 176 ]
+You pick up the grey stone.
+You pick up the dead snake.
+You pick up the hunting horn.
+You pick up the garlic bulb.
+You pick up the torn papers.
+You pick up the wooden dagger.
+You pick up the white cord.
+You pick up the metal fork.
+You pick up the clean rag.
+
+> w
+[ SUNLIT CHAMBER                                       Score: 55  Moves: 177 ]
+You have reached a high rocky chamber just west of the misty cave. It is
+uncomfortably hot in here as brilliant sunlight pours down through a circular
+glass dome in the chamber ceiling, falling directly on a long, dark altar in
+the centre of the room and bathing everything in a hot yellow glow. Taking a
+look around you feel this is a place where you could perhaps sit and
+think, or just rest for a while.
+   An elderly sage is here.
+
+> put matches on altar
+[ SUNLIT CHAMBER                                       Score: 55  Moves: 178 ]
+You carefully position the wet matches on the centre of the altar, then you stand aside and wait several minutes while the matches dry out. When they are completely dry you pick them up.
+
+> e
+[ MISTY CAVE                                           Score: 55  Moves: 179 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> s
+[ AIRY PASSAGE                                         Score: 55  Moves: 180 ]
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
+
+> s
+[ BOTTOM OF HILL                                       Score: 55  Moves: 181 ]
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
+
+> s
+[ TULIP FIELDS                                         Score: 55  Moves: 182 ]
+Standing at the edge of the King's tulip fields you can't help but admire the expanse of tulips which carpet the area all around you, except for the path which leads back west into the forest. These are the King's most prized flowers, and woe betide anyone who damages them.
+
+> w
+[ FOREST PATH                                          Score: 55  Moves: 183 ]
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
+
+> s
+[ SHADY TRAIL                                          Score: 55  Moves: 184 ]
+You walk along a shady forest trail which peters out in a small clearing at a
+thick tangle of impenetrable undergrowth. Only a few trees grow here, which
+allows the sunlight to filter through in bright patches of warmth. The air is
+fragrant with the smell of herbs. The only exit is back the way you came.
+   you see a cluster of straggly plants
+
+> chop plants
+[ SHADY TRAIL                                          Score: 57  Moves: 185 ]
+You set to work, swiftly chopping down all the hemp plants and stripping the leaves from the tough stems as you go. Soon there is a small pile of leaves and several fibrous stems scattered at your feet.
+
+> get leaves
+[ SHADY TRAIL                                          Score: 57  Moves: 186 ]
+You pick up the green leaves.
+
+> get stems
+[ SHADY TRAIL                                          Score: 57  Moves: 187 ]
+You pick up the hemp stems.
+
+> drop axe
+[ SHADY TRAIL                                          Score: 57  Moves: 188 ]
+You drop the axe.
+
+> drop all
+[ SHADY TRAIL                                          Score: 57  Moves: 189 ]
+You drop the stone.
+You drop the matches.
+You drop the snake.
+You drop the horn.
+You drop the emerald.
+You drop the brooch.
+You drop the bulb.
+You drop the torch.
+You drop the hammer.
+You drop the key.
+You drop the ruby.
+You drop the leaves.
+You drop the stems.
+You drop the papers.
+You drop the dagger.
+You drop the stick.
+You drop the opal.
+You drop the amethyst.
+You drop the cord.
+You drop the fork.
+You drop the rag.
+
+> get stems
+[ SHADY TRAIL                                          Score: 57  Moves: 190 ]
+You pick up the hemp stems.
+
+> plait stems
+[ SHADY TRAIL                                          Score: 60  Moves: 191 ]
+You spend some time plaiting and weaving the strands of hemp into a length of thick twine.
+
+> get all
+[ SHADY TRAIL                                          Score: 60  Moves: 192 ]
+You pick up the grey stone.
+You pick up the wooden matches.
+You pick up the dead snake.
+You pick up the hunting horn.
+You pick up the gleaming emerald.
+You pick up the ivory brooch.
+You pick up the garlic bulb.
+You pick up the sharp axe.
+You pick up the unlit torch.
+You pick up the platinum hammer.
+You pick up the iron key.
+You pick up the fiery ruby.
+You pick up the green leaves.
+You pick up the torn papers.
+You pick up the wooden dagger.
+You pick up the gnarled stick.
+You pick up the black opal.
+You pick up the glowing amethyst.
+You pick up the white cord.
+You pick up the metal fork.
+You pick up the clean rag.
+
+> n
+[ FOREST PATH                                          Score: 60  Moves: 193 ]
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
+
+> w
+[ ROYAL FOREST                                         Score: 60  Moves: 194 ]
+A sheltered glade in the Royal Forests, surrounded on all sides by tall,
+graceful trees. One in particular stands out because of its immense size. To
+the east a path meanders through the forest, while to the south can be seen a
+pit.  Northwards further progress is barred by high mountains, and dense
+forest stretches away as far as the eye can see to the west. The pleasant
+sound of chirping birds fills the air.
+   this is a canvas knapsack
+
+> prise nails
+[ ROYAL FOREST                                         Score: 60  Moves: 195 ]
+Using the clawed end of the hammer you struggle to prise several nails out of the leafy oak branches.
+
+> get nails
+[ ROYAL FOREST                                         Score: 60  Moves: 196 ]
+You pick up the long nails.
+
+> e
+[ FOREST PATH                                          Score: 60  Moves: 197 ]
+A stony east-west path splits here to turn south through the forest and continue eastwards. To the west is a clearing in the forest. The trees huddle closer together here, blotting the sky from view.
+
+> e
+[ TULIP FIELDS                                         Score: 60  Moves: 198 ]
+Standing at the edge of the King's tulip fields you can't help but admire the expanse of tulips which carpet the area all around you, except for the path which leads back west into the forest. These are the King's most prized flowers, and woe betide anyone who damages them.
+
+> tiptoe through tulips
+[ BOTTOM OF HILL                                       Score: 60  Moves: 199 ]
+You slowly edge your way through the tulip fields on tiptoe, being very careful not to squash or damage the lovely blooms. At last you emerge on the other side. There's now a barely visible track through the tulips that you will be able to follow on your return trip.
+
+You are north of the tulip fields, standing at the bottom of a small hill. A barely visible trail winds south, and in the sheer cliff to the north you see the gaping entrance to a cave. A grassy path winds up to the summit of the hill.
+
+> n
+[ AIRY PASSAGE                                         Score: 60  Moves: 200 ]
+Standing just inside the cave entrance you see an airy passage stretching ahead, dimly-lit by sunlight shining in from the south. The air smells pleasantly damp here, and hazy tendrils of mist drift in from the north.
+
+> n
+[ MISTY CAVE                                           Score: 60  Moves: 201 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> w
+[ SUNLIT CHAMBER                                       Score: 60  Moves: 202 ]
+You have reached a high rocky chamber just west of the misty cave. It is
+uncomfortably hot in here as brilliant sunlight pours down through a circular
+glass dome in the chamber ceiling, falling directly on a long, dark altar in
+the centre of the room and bathing everything in a hot yellow glow. Taking a
+look around you feel this is a place where you could perhaps sit and
+think, or just rest for a while.
+   An elderly sage is here.
+
+> put leaves on altar
+[ SUNLIT CHAMBER                                       Score: 62  Moves: 203 ]
+You arrange the green hemp leaves on the centre of the altar, then stand aside and wait for a few minutes. When the leaves have dried out and turned a pale brown colour you remove them from the altar.
+
+> crush leaves
+[ SUNLIT CHAMBER                                       Score: 64  Moves: 204 ]
+After arranging the leaves in a compact pile on the altar, you use the stone to grind them into fine shreds that look exactly like tobacco, which you pick up and examine.
+
+> roll cigarettes
+[ SUNLIT CHAMBER                                       Score: 66  Moves: 205 ]
+You place a small quantity of tobacco on each square of paper, then roll each one up, lick the edge, and stick it down firmly. Congratulations! You now have four lumpy hand-rolled cigarettes.
+
+> e
+[ MISTY CAVE                                           Score: 66  Moves: 206 ]
+This is a circular cave filled with wispy strands of mist drifting up from somewhere below. It's pleasantly warm in here, with sunlight entering from both east and west. Smaller passages and tunnels lead in most directions.
+
+> e
+[ SANDY PASSAGE                                        Score: 66  Moves: 207 ]
+Entering a sandy east-west passage you see the misty cave to your west, while to the east you hear the sound of water lapping on a shore.
+
+> e
+[ WINDSWEPT BEACH                                      Score: 66  Moves: 208 ]
+You are standing on a wide sandy beach, on the shore of a clear blue lake
+which looks clean and crystal clear. There is more beach north and south of
+you, and as you glance across the lake you notice a distant shore on the
+opposite side. A trail of footprints leads to the edge of the lake.
+   you see a pile of logs
+
+> s
+[ ISOLATED BEACH                                       Score: 66  Moves: 209 ]
+At the southern end of a long beach that runs north, following the curve of the lake. To the west and south are sheer cliffs that extend upwards. A fast-flowing river rushes out from a hole in the western cliff face.
+
+> put stick into hole
+[ ISOLATED BEACH                                       Score: 68  Moves: 210 ]
+You insert the stick into the hole and jiggle it about. After a few minutes something is dislodged, and is forced out by the rush of water. It lands near your feet.
+
+At the southern end of a long beach that runs north, following the curve of
+the lake. To the west and south are sheer cliffs that extend upwards. A
+fast-flowing river rushes out from a hole in the western cliff face.
+   a long pole is here
+
+> get pole
+[ ISOLATED BEACH                                       Score: 68  Moves: 211 ]
+You pick up the bamboo pole.
+
+> n
+[ WINDSWEPT BEACH                                      Score: 68  Moves: 212 ]
+You are standing on a wide sandy beach, on the shore of a clear blue lake
+which looks clean and crystal clear. There is more beach north and south of
+you, and as you glance across the lake you notice a distant shore on the
+opposite side. A trail of footprints leads to the edge of the lake.
+   you see a pile of logs
+
+> make raft
+[ WINDSWEPT BEACH                                      Score: 72  Moves: 213 ]
+After making sure you have everything you need to construct a raft, you set to work. Many hours later you finish building the raft, and step back to admire your handiwork.
+
+> sail raft
+[ CRESCENT BAY                                         Score: 72  Moves: 214 ]
+You drag the raft down to the edge of the water and give it a shove to launch it. Then you wade in behind the raft, leap aboard, and use the pole to propel the raft across the lake. You keep to the shallow water near the lake edge and before long you reach the opposite shore, where you beach the raft.
+
+Standing on the beach of a small crescent-shaped bay at the far side of the
+lake. Two faint tracks slope upward from the beach - one to the north and the
+other south.
+   a long pole is here
+   a wooden raft is here
+   A large crocodile lies motionless here.
+
+> feed crocodile
+[ CRESCENT BAY                                         Score: 74  Moves: 215 ]
+Being very careful, you offer the crocodile the body of the dead snake.  The crocodile grabs the snake's carcass from your fingers, and prey in jaws, it slips silently back into the lake. You see something half-buried in the sand where the crocodile was resting.
+
+> get tin
+[ CRESCENT BAY                                         Score: 74  Moves: 216 ]
+You pick up the rusty tin.
+
+> rub fork
+[ CRESCENT BAY                                         Score: 77  Moves: 217 ]
+You open the tin of GLEAM-O and set to work on the old fork, rubbing and polishing it until it gleams with a bright silvery sheen. When it's polished to your satisfaction you close the tin again.
+
+> get fork
+[ CRESCENT BAY                                         Score: 77  Moves: 218 ]
+You already have the fork.
+
+> s
+[ DESERTED BLUFF                                       Score: 77  Moves: 219 ]
+From the heights of this lonely bluff you can look down over the blue lake to the west, or across an inaccessible valley to the east. The only exit is to retrace your steps. There is nothing on this windswept headland, except for a ramshackle shed to the southwest. It's only door is firmly shut.
+
+> kick wall
+[ DESERTED BLUFF                                       Score: 79  Moves: 220 ]
+You aim a kick to the shed, and a rotten plank disintegrates under the force. You quickly enlarge the opening, and several kicks later there's a gap, probably wide enough for you to enter the shed.
+
+> remove amulet
+[ DESERTED BLUFF                                       Score: 79  Moves: 221 ]
+You take off the amulet.
+
+> drop all
+[ DESERTED BLUFF                                       Score: 79  Moves: 222 ]
+You drop the stone.
+You drop the matches.
+You drop the horn.
+You drop the fork.
+You drop the emerald.
+You drop the brooch.
+You drop the bulb.
+You drop the axe.
+You drop the torch.
+You drop the hammer.
+You drop the key.
+You drop the ruby.
+You drop the cigarettes.
+You drop the dagger.
+You drop the stick.
+You drop the opal.
+You drop the amethyst.
+You drop the cord.
+You drop the rag.
+You drop the tin.
+
+> get matches
+[ DESERTED BLUFF                                       Score: 79  Moves: 223 ]
+You pick up the wooden matches.
+
+> get torch
+[ DESERTED BLUFF                                       Score: 79  Moves: 224 ]
+You pick up the unlit torch.
+
+> light torch
+[ DESERTED BLUFF                                       Score: 79  Moves: 225 ]
+You light the torch.
+
+> drop matches
+[ DESERTED BLUFF                                       Score: 79  Moves: 226 ]
+You drop the matches.
+
+> squeeze through gap
+[ DINGY BOATSHED                                       Score: 62  Moves: 227 ]
+Taking a deep breath, you ease yourself slowly through the narrow gap...
+
+Very little light enters through the narrow gap, but you see at a glance that this run-down little shed contains almost nothing of interest. It must have been built to protect the large wooden rowboat that almost fills the shed.
+
+> feel in boat
+[ DINGY BOATSHED                                       Score: 64  Moves: 228 ]
+Stretching your arm to its limits, you scrabble around on the floor underneath the upturned boat. At last your fingers encounter something, and you flick it sideways. It rolls along the ground and comes to a halt near your feet.
+
+> get pearl
+[ DINGY BOATSHED                                       Score: 64  Moves: 229 ]
+You pick up the lustrous pearl.
+
+> squeeze through gap
+[ DESERTED BLUFF                                       Score: 82  Moves: 230 ]
+Taking a deep breath, you ease yourself slowly through the narrow gap...
+
+From the heights of this lonely bluff you can look down over the blue lake
+to the west, or across an inaccessible valley to the east. The only exit is
+to retrace your steps. There is nothing on this windswept headland, except
+for a ramshackle shed to the southwest. It's only door is firmly shut.
+   a grey stone lies here
+   some wooden matches are here
+   a hunting horn is here
+   there's an antique fork lying here
+   there is a green button here
+   here is an ivory brooch
+   you see a white bulb
+   there is a heavy jade amulet here
+   an axe has been discarded here
+   there is a hammer here
+   you see a large iron key
+   a dragon's scale is here
+   here are four cigarettes
+   there is a small wooden object here
+   you see a knobbly stick
+   a beautiful opal lies here
+   you see a glowing amethyst
+   you see a length of cord
+   there's a clean rag here
+   there's a small tin here
+
+> get all
+[ DESERTED BLUFF                                       Score: 82  Moves: 231 ]
+You pick up the grey stone.
+You pick up the wooden matches.
+You pick up the hunting horn.
+You pick up the silver fork.
+You pick up the gleaming emerald.
+You pick up the ivory brooch.
+You pick up the garlic bulb.
+You pick up the jade amulet.
+You pick up the sharp axe.
+You pick up the platinum hammer.
+You pick up the iron key.
+You pick up the fiery ruby.
+You pick up the lumpy cigarettes.
+You pick up the wooden dagger.
+You pick up the gnarled stick.
+You pick up the black opal.
+You pick up the glowing amethyst.
+You pick up the white cord.
+You pick up the clean rag.
+You pick up the rusty tin.
+
+> n
+[ CRESCENT BAY                                         Score: 82  Moves: 232 ]
+Standing on the beach of a small crescent-shaped bay at the far side of the
+lake. Two faint tracks slope upward from the beach - one to the north and the
+other south.
+   a long pole is here
+   a wooden raft is here
+
+> n
+[ GRASSY MEADOW                                        Score: 82  Moves: 233 ]
+You arrive at a picturesque green meadow set between high cliffs on either
+side. A path meanders northwest through the lush grass, and a faint track
+leads south. Several ponies graze contentedly in the far distance.
+   A powerful-looking Gnome is on guard duty here.
+
+> give cigarettes to gnome
+[ GRASSY MEADOW                                        Score: 82  Moves: 234 ]
+The Gnome thanks you for your gift, and starts to leave. Then he pauses, thinks for a moment, and looks at you expectantly.
+
+> give matches to gnome
+[ GRASSY MEADOW                                        Score: 85  Moves: 235 ]
+The Gnome thanks you profusely, and immediately lights one of the cigarettes. You chat to him while he smokes all four in quick succession. He soon feels very drowsy, and slumps to the ground with a muttered "G'Night".
+
+> search gnome
+[ GRASSY MEADOW                                        Score: 85  Moves: 236 ]
+You search the Gnome thoroughly, until you hear a metallic "THUNK" and something falls from his belt.
+
+You arrive at a picturesque green meadow set between high cliffs on either
+side. A path meanders northwest through the lush grass, and a faint track
+leads south. Several ponies graze contentedly in the far distance.
+   a small brass key is here
+   A Gnome lies here, fast asleep.
+
+> get brass key
+[ GRASSY MEADOW                                        Score: 85  Moves: 237 ]
+You pick up the brass key.
+
+> search gnome
+[ GRASSY MEADOW                                        Score: 85  Moves: 238 ]
+Searching the Gnome a second time reveals your matches, which you take.
+
+> pick grass
+[ GRASSY MEADOW                                        Score: 85  Moves: 239 ]
+You bend down and pick a handful of grass.
+
+> nw
+[ OUTSIDE COTTAGE                                      Score: 85  Moves: 240 ]
+Towering cliffs surround you on three sides, and the meadow peters out in
+front of a square stone building. A grassy path leads southeast.
+   A solid oak door is set into the front wall of the building.
+
+> unlock door
+[ OUTSIDE COTTAGE                                      Score: 85  Moves: 241 ]
+You insert the iron key into the lock and twist it around until you hear a soft "click". A few seconds later the door swings open, revealing an entrance to the west.
+
+> w
+[ COMFY STABLE                                         Score: 86  Moves: 242 ]
+The single-room cottage has been altered into a comfy stable. A long, thin
+chain is fixed to the west wall.
+   A heavy stone trough stands in a corner of the stable.
+   The lovely Princess Zandria is here.
+
+> look under trough
+[ COMFY STABLE                                         Score: 88  Moves: 243 ]
+You peer under the trough and find something hidden in the shadows, which take.
+
+> unlock halter
+[ COMFY STABLE                                         Score: 90  Moves: 244 ]
+You insert the brass key into the small padlock, and with a satisfying "CLICK!!" the lock opens. You unfasten the chain which falls to the floor with a rattle. Zandria is now free!
+
+> feed zandria
+[ COMFY STABLE                                         Score: 93  Moves: 245 ]
+Greedily she snatches the grass from your hand, almost ripping off your little finger in the process.
+
+> remove amulet
+[ COMFY STABLE                                         Score: 93  Moves: 246 ]
+You're not wearing that.
+
+> drop all
+[ COMFY STABLE                                         Score: 93  Moves: 247 ]
+Ooops. Your torch goes out. Looks like it's not literally everlasting.
+
+> get cord
+[ COMFY STABLE                                         Score: 93  Moves: 248 ]
+You pick up the white cord.
+
+> tie cord to halter
+[ COMFY STABLE                                         Score: 95  Moves: 249 ]
+Zandria stands quietly munching the last few blades of grass while you tie the cord to her halter.
+
+> get all
+[ COMFY STABLE                                         Score: 95  Moves: 250 ]
+You pick up the grey stone.
+You pick up the wooden matches.
+You pick up the hunting horn.
+You pick up the silver fork.
+You pick up the gleaming emerald.
+You pick up the ivory brooch.
+You pick up the garlic bulb.
+You pick up the jade amulet.
+You pick up the sharp axe.
+You pick up the unlit torch.
+You pick up the platinum hammer.
+You pick up the iron key.
+You pick up the fiery ruby.
+You pick up the brass key.
+You pick up the wooden dagger.
+You pick up the gnarled stick.
+The trough is far too heavy to carry.
+You pick up the shining diamond.
+You pick up the black opal.
+You pick up the lustrous pearl.
+You pick up the glowing amethyst.
+You pick up the clean rag.
+You pick up the rusty tin.
+
+> e
+[ OUTSIDE COTTAGE                                      Score: 95  Moves: 251 ]
+Towering cliffs surround you on three sides, and the meadow peters out in
+front of a square stone building. A grassy path leads southeast.
+   A solid oak door is set into the front wall of the building.
+   The lovely Princess Zandria is here.
+
+> se
+[ GRASSY MEADOW                                        Score: 95  Moves: 252 ]
+You arrive at a picturesque green meadow set between high cliffs on either
+side. A path meanders northwest through the lush grass, and a faint track
+leads south. Several ponies graze contentedly in the far distance.
+   A Gnome lies here, fast asleep.
+   The lovely Princess Zandria is here.
+
+> s
+[ CRESCENT BAY                                         Score: 95  Moves: 253 ]
+Standing on the beach of a small crescent-shaped bay at the far side of the
+lake. Two faint tracks slope upward from the beach - one to the north and the
+other south.
+   a long pole is here
+   a wooden raft is here
+   The lovely Princess Zandria is here.
+
+> sail raft
+[ WINDSWEPT BEACH                                      Score: 95  Moves: 254 ]
+You drag the raft down to the edge of the water and give it a shove to launch it. Then you wade in behind the raft, leap aboard, and use the pole to propel the raft across the lake. You keep to the shallow water near the lake edge and before long you reach the opposite shore, where you beach the raft.
+
+You are standing on a wide sandy beach, on the shore of a clear blue lake
+which looks clean and crystal clear. There is more beach north and south of
+you, and as you glance across the lake you notice a distant shore on the
+opposite side. A trail of footprints leads to the edge of the lake.
+   a long pole is here
+   a wooden raft is here
+   The lovely Princess Zandria is here.
+
+> w
+[ SANDY PASSAGE                                        Score: 95  Moves: 255 ]
+Entering a sandy east-west passage you see the misty cave to your west, while
+to the east you hear the sound of water lapping on a shore.
+   The lovely Princess Zandria is here.
+
+> w
+[ MISTY CAVE                                           Score: 95  Moves: 256 ]
+This is a circular cave filled with wispy strands of mist drifting up from
+somewhere below. It's pleasantly warm in here, with sunlight entering from
+both east and west. Smaller passages and tunnels lead in most directions.
+   The lovely Princess Zandria is here.
+
+> s
+[ AIRY PASSAGE                                         Score: 95  Moves: 257 ]
+Standing just inside the cave entrance you see an airy passage stretching
+ahead, dimly-lit by sunlight shining in from the south. The air smells
+pleasantly damp here, and hazy tendrils of mist drift in from the north.
+   The lovely Princess Zandria is here.
+
+> s
+[ BOTTOM OF HILL                                       Score: 95  Moves: 258 ]
+You are north of the tulip fields, standing at the bottom of a small hill. A
+barely visible trail winds south, and in the sheer cliff to the north you
+see the gaping entrance to a cave. A grassy path winds up to the summit of
+the hill.
+   The lovely Princess Zandria is here.
+
+> s
+[ TULIP FIELDS                                         Score: 95  Moves: 259 ]
+Standing at the edge of the King's tulip fields you can't help but admire the
+expanse of tulips which carpet the area all around you, except for the path
+which leads back west into the forest. These are the King's most prized
+flowers, and woe betide anyone who damages them.
+   The lovely Princess Zandria is here.
+
+> w
+[ FOREST PATH                                          Score: 95  Moves: 260 ]
+A stony east-west path splits here to turn south through the forest and
+continue eastwards. To the west is a clearing in the forest. The trees huddle
+closer together here, blotting the sky from view.
+   The lovely Princess Zandria is here.
+
+> w
+[ ROYAL FOREST                                         Score: 95  Moves: 261 ]
+A sheltered glade in the Royal Forests, surrounded on all sides by tall,
+graceful trees. One in particular stands out because of its immense size. To
+the east a path meanders through the forest, while to the south can be seen a
+pit.  Northwards further progress is barred by high mountains, and dense
+forest stretches away as far as the eye can see to the west. The pleasant
+sound of chirping birds fills the air.
+   this is a canvas knapsack
+   The lovely Princess Zandria is here.
+
+> play horn
+
+[ PALACE COURTYARD                                    Score: 100  Moves: 262 ]
+
+"P-RRRR-AAA-A-ARPP"
+A mighty blast from the horn echoes all around you.
+
+Time passes...
+Three of the King's huntsmen arrive, and seeing Zandria with you, they congratulate you warmly and escort you back to the palace....
+
+You enter the palace courtyard with Zandria at your side, and as you approach
+the great wooden doors leading into the palace the King and Queen walk out to
+greet you. The King is overjoyed to see his precious Zandria safe and sound
+once more. He hugs and pats her, and is rewarded with a swift nip on the
+shoulder. Typical. You can't help thinking what an obnoxious little beast she
+is, but the King is so pleased to have Zandria back that he promises you
+riches and titles beyond your wildest dreams!
+   The lovely Princess Zandria is here.
+
+> look
+[Press any key...]
+
+CONGRATULATIONS!! YOU HAVE RESCUED PRINCESS ZANDRIA, FOUND THE QUEEN'S BROOCH
+AND FINISHED THE GAME FLUSHED WITH SUCCESS AND GLORY! YOU ARE A TRUE HERO, A
+WORTHY NOBLEMAN OF THE REALM OF HARTZ!
+
+You enter the palace courtyard with Zandria at your side, and as you approach
+the great wooden doors leading into the palace the King and Queen walk out to
+greet you. The King is overjoyed to see his precious Zandria safe and sound
+once more. He hugs and pats her, and is rewarded with a swift nip on the
+shoulder. Typical. You can't help thinking what an obnoxious little beast she
+is, but the King is so pleased to have Zandria back that he promises you
+riches and titles beyond your wildest dreams!
+   The lovely Princess Zandria is here.
+
+***** You have won! *****
+
+Your score is 100 (out of 100 possible). You have visited 45 locations (out of 47 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

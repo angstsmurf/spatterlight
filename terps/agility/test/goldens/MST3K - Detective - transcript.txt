@@ -1,0 +1,674 @@
+
+Loading game...
+
+            +--------------------------------------------------+
+            |           MYSTERY SCIENCE THEATER 3000           |
+            |                     presents                     |
+            |                                                  |
+            |             ┌─────────────────────┐              |
+            |             │░▒▓█  Detective █▓▒░ │              |
+            |             │A Text Adventure Game│              |
+            |             │         By          │              |
+            |             │   Matt Barringer    │              |
+            |             └─────────────────────┘              |
+            | Read Online Instructions to see the Introduction |
+            +--------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+               MYSTERY SCIENCE THEATER 3000, Adventure 101, Reel 1
+
+In a not too distant future, way down in Deep 13,
+     Dr. Forrester and TV's Frank were hatching an evil scheme.
+They hired a temp by the name of Mike, just a regular Joe they didn't like.
+Their experiment needed a good test case,
+
+     so they bonked him on the noggin and they shot him into space.
+
+"We'll send him cheesy movies, the worst we can find." (La la la) "He'll have to sit and watch them all, and we'll monitor his mind." (La la la) Now keep in mind Mike can't control when the movies begin or end. (La la la) He'll try to keep his sanity with the help of his robot friends.
+
+Robot Roll Call:  Cambot (show yourself), Gypsy (I'm not ready),
+                  Tom Servo (hello there), Croooow! (that's one "o").
+
+If you're wondering how he eats and breathes, and other science facts...
+     (La la la)
+Then repeat to yourself "it's just a show, I should really just relax,
+
+     for Mystery Science Theater 3000."
+          --- HIT ANY KEY ---
+
+[ Chief's Office                                         Score: 10  Moves: 0 ]
+
+Chief's Office
+
+G...6...5...4...3...2...1...
+
+     [Mike and the Bots enter the theater]
+
+"Detective"
+An Interactive MiSTing
+Original Inform version by C.E. Forman (ceforman@postoffice.worldnet.att.net) This AGT Master's Edition 1.56 port by Graeme Cree (72630.304@compuserve.com) Adapted from the Classic AGT version of Detective by Matt Barringer Release 101 / Serial Number 961025
+
+You are standing in the Chief's office.  He is telling you "The mayor was murdered yeaterday night
+
+MIKE:  Yeaterday?  Is that like Veterans' Day?
+
+at 12:03 am.  I want you to solve it before we get any bad publicity or the FBI has to come in."
+
+TOM:   Tonight on the X-Files!"
+
+"Yessir!" You reply.  He hands you a sheet of paper. Once you have read it, go north or west. It is a white sheet of paper.
+
+MIKE:  Thanks for clearing that up.
+
+> get paper
+[ Chief's Office                                         Score: 20  Moves: 1 ]
+You are now carrying the white paper.
+
+> w
+[ Closet                                                 Score: 30  Moves: 2 ]
+
+Closet
+You are in a closet.  There is a gun on the floor.  Better get it. To exit, go east. It is a small black pistol.
+
+CROW:  Hey, hey, hey!  That's "African-American pistol!"
+
+> get gun
+[ Closet                                                 Score: 30  Moves: 3 ]
+You are now carrying the black gun.
+
+> e
+[ Chief's Office                                         Score: 30  Moves: 4 ]
+
+Chief's Office
+You are standing in the Chief's office.
+
+MIKE:  So is this guy Commissioner Gordon, or what?
+
+He is telling you
+"The mayor was murdered yeaterday night at 12:03 am.  I want you to solve it before we get any bad publicity
+
+CROW:  Which would only serve to counteract the GOOD publicity brought about by
+       the mayor's death!
+
+or the FBI has to come in."
+"Yessir!" You reply.  He hands you a sheet of paper. Once you have read it, go north or west.
+
+TOM:   Uh...haven't we been through this already?
+
+> n
+[ Outside                                                Score: 30  Moves: 5 ]
+
+Outside
+You are outside in the cold.  To the east is a dead end.  To the west is the rest of the street.  Papers are blowing around.  It's amazingly cold for this time of year.
+
+MIKE:  [Minnesotan voice] Yah, that kinda weather'll take ya by surprise, all
+       right.
+CROW:  [Minnesotan voice] Oh, yah, I remember the summer of '58 when it got ta
+
+       be this cold.
+TOM:   [Minnesotan voice] Yah, we musta got at least 8 feet o' snow that day,
+
+       and all the streets was closed.
+
+> w
+[ Outside                                                Score: 40  Moves: 6 ]
+
+Outside
+You are still on the streets.  To the north is a restraunt
+
+MIKE:  Uh, I think you mean "restaurant," Matt.
+
+where the mayor ate often.  To the east is the Mayor's home.
+
+CROW:  Hey, isn't the _street_ back to the east?
+
+> e
+[ Mayor's house                                          Score: 50  Moves: 7 ]
+
+Mayor's house
+
+CROW:  I thought the _street_ was back this way! MIKE:  Nope, apparently we were mistaken.
+
+You are in the house, at the scene of the crime.  You enter
+
+TOM:   Didn't it just say we were already IN the house?!
+
+and flash
+your badge before a cop.  He admit's you.
+
+MIKE:  [As your character] Where's the body? CROW:  [As the cop] I ate it.
+
+To the north is the upstairs
+to the east is the living room and to the west is the dining room.
+
+TOM:   I thought we just CAME from the west! MIKE:  I don't think this author quite grasped the concept of a two-way door.
+
+> w
+[ Dining Room                                            Score: 55  Moves: 8 ]
+
+Dining Room
+You are in the dining room.  You look around and see a note on the table.  You can go back east.
+
+CROW:  Wow!  A two-way door!  We can go back!  Check it out, Mike!
+
+It is a note.  With writing on it.
+
+TOM:   Any questions?
+MIKE:  Yeah.  Could it technically be considered a note if it _didn't_ have
+       writing on it?
+
+> get note
+[ Dining Room                                            Score: 55  Moves: 9 ]
+You are now carrying the paper note.
+
+TOM:   I'd like a note, please.
+CROW:  Paper or plastic, sir?
+TOM:   Paper, please.
+
+> e
+[ Mayor's house                                         Score: 55  Moves: 10 ]
+
+Mayor's house
+You are in the house, at the scene of the crime.  You enter and flash your badge before a cop.  He admit's you.
+
+TOM:   But he _already_ admitted us!
+CROW:  Why, Mike?!  Why does it do this?! MIKE:  Shhh, it's okay, guys.
+
+To the north is the upstairs
+
+CROW:  Gee, you'd think the upstairs would be UP from here!
+
+to the east is the living room and to the west is the dining room.
+
+> e
+[ Living Room                                           Score: 65  Moves: 11 ]
+
+Living Room
+You are standing in the living room.  You see a battered piece of wood You wonder  "Should I pick this thing up?"
+
+MIKE:  Wow, it's like he's reading our minds.
+
+Well, wether you do or don't the only way out of the room is back west.
+   It is a battered brown piece of wood.
+
+> get wood
+[ Living Room                                           Score: 65  Moves: 12 ]
+You are now carrying the wooden wood.
+
+CROW:  Wooden wood -- as opposed to metal wood, stone wood, and plastic wood!
+
+> w
+[ Mayor's house                                         Score: 65  Moves: 13 ]
+
+Mayor's house
+You are in the house, at the scene of the crime.  You enter and flash your badge before a cop.  He admit's you.  To the north is the upstairs to the east is the living room and to the west is the dining room.
+
+> n
+[ Upstairs Hallway                                      Score: 75  Moves: 14 ]
+
+Upstairs Hallway
+You are in the hallway of the large house of the mayor.  It is an amazingly large house.
+
+CROW:  The house is so large it is amazing. TOM:   You are amazed by how large the mayor's large house is. MIKE:  The amazing largeness of the mayor's large house amazes you.
+
+You can go north, south, east or west.
+
+> n
+[ Hallway                                               Score: 75  Moves: 15 ]
+
+Hallway
+You are at the end of the hallway.  To the north is a room,  while to the west is the rest of the hallway.
+
+CROW:  Except the part that's to the south.
+
+> w
+[ Hallway                                               Score: 75  Moves: 16 ]
+
+Hallway
+You are in the hallway.  To the north is more hallway, and to the east is a door marked "Guests".
+
+CROW:  I'm starting to get really sick of this hallway. MIKE:  Patience, Crow.  It can't go on forever. CROW:  Tell me about it.
+
+> n
+[ Hallway                                               Score: 75  Moves: 17 ]
+
+Hallway
+You are STILL in the hallway.
+
+CROW:  Aaaaarrgh!  NO!!  Get me outta here!!
+
+There is EVEN MORE hallway to the north,
+
+CROW:  That's it.  I'm leaving.
+
+     [Crow tries to get up, but Mike holds him back]
+
+and a room to the west and a room to the east of you.
+
+> n
+[ Hallway                                               Score: 75  Moves: 18 ]
+
+Hallway
+You are still in the hallway.
+
+CROW:  AAAARRRGGHHH!!  MAKE IT STOP, MAKE IT STOP, MAKE IT STOP -- [Mike pats
+       Crow's shoulder reassuringly until he calms down]
+
+You can go north to where there is a police officer who will let you outside, or you can go east or west.
+
+CROW:  North!  Go north!  Get us out of here!!
+
+> w
+[ Bedroom                                               Score: 85  Moves: 19 ]
+
+Bedroom
+You are in the bedroom.  You noticed that there was a guard guarding the stairs to the 3rd story,
+
+MIKE:  Yeah, that's what guards typically do.  They guard things. CROW:  Hence the name.
+
+because there is remodelling going
+on there.
+
+TOM:   And remodelling is far more important than some petty murder
+       investigation.
+
+You see nothing of importance.  Go east.
+
+> e
+[ Hallway                                               Score: 85  Moves: 20 ]
+
+Hallway
+You are still in the hallway.  You can go north to where there is a police officer who will let you outside, or you can go east or west.
+
+> n
+[ Outside                                               Score: 95  Moves: 21 ]
+
+Outside
+
+CROW:  Oh, thank God that hallway's over with!
+
+You pass the guard.  He nods at you.  You are now outside standing on the street.  You can go north and east, your choice.
+
+MIKE:  It's good when a game lets players make a choice like this. CROW:  Matt Barringer made a wise creative decision here.
+
+To the north is more of the street, and to the east is a video store.
+
+> e
+[ Video Store                                           Score: 95  Moves: 22 ]
+
+Video Store
+You are in a video store called
+Brickbuster Video.
+
+MIKE:  Let's make it a Brickbuster night!
+
+There are about 3,000 videos here.  You can go north, or east.
+
+TOM:   But the door you came through has mysteriously disappeared. MIKE:  Hey, that really deters late-night robberies.
+
+> e
+[ Video Store                                          Score: 105  Moves: 23 ]
+
+Video Store
+You are still in the video store.
+
+MIKE:  Hey guys, there are a lot of movies here that I've never seen before:
+       The Amazing Colossal Man, Marooned, Castle of Fu Manchu,
+       Ring of Terror, The Sidehackers... Want to rent one?
+CROW & TOM:  Noooooooooo!!!!!!
+
+You can go north, or east.
+
+> e
+[ Outside                                              Score: 105  Moves: 24 ]
+
+Outside
+You are outside.  You can go north, south, east or west.
+
+> s
+[ McDonalds                                            Score: 115  Moves: 25 ]
+
+McDonalds
+
+CROW:  Boy, I could really go for a hamburger sandwich and some French-fried
+       potatoes!
+
+You are in a McDonalds.  You pay the guy behind the counter.
+
+MIKE:  Shouldn't you have ordered first? TOM:   Nah, this is fast food.  It all tastes the same.
+
+Now there is a hamburger there.  When you have picked it up, go north.
+   It is a hamburger wrapped in cheap paper.
+
+> get hamburger
+[ McDonalds                                            Score: 115  Moves: 26 ]
+You are now carrying the food hamburger.
+
+CROW:  Is that anything like "wooden wood"?
+TOM:   No, "wooden wood" is redundant, whereas calling a McDonalds hamburger
+       "food" is an oxymoron.
+CROW:  Ah.
+
+> n
+[ Outside                                              Score: 115  Moves: 27 ]
+CROW:  Hey, Mike, I just noticed that no one killed us in that restaurant. MIKE:  Those thugs probably find fast-food franchises to be too low-class.
+
+Outside
+You are outside.  You can go north, south, east or west.
+
+MIKE:  You know, it's the vivid descriptions that make this game come alive.
+
+> n
+[ Outside                                              Score: 125  Moves: 28 ]
+
+Outside
+You are still outside.  You hit a dead end, then notice that you can go east only.
+
+CROW:  Mike, I'm lost.  Where are we?
+
+> e
+[ Music Store                                          Score: 135  Moves: 29 ]
+
+Music Store
+You are in a music store.
+
+CROW & TOM:  No!  NO!!  NO!!
+CROW:  Not Mr. B Natural again!
+TOM:   Make it stop, Mike!!
+
+You ask the man behind the counter if he knew any information.
+
+MIKE:  So are we just grasping at straws now?
+
+"Uhh...nope! But the guy back there might be able ta help." You politly thank him and head to the back.  You can only go north.
+
+TOM:  So, was that man behind the counter the STAFF of the music store?
+      Staff??
+MIKE & CROW:  [Groan]
+
+> n
+[ Back of Music Store                                  Score: 145  Moves: 30 ]
+
+Back of Music Store
+You are in the back of the music store.
+
+MIKE:  Just like the name of this room says.
+
+You ask the guy who's looking
+at the cool tapes.  He looks up at you. "Duh.. no...don't t'ink so...lemme see..."
+
+CROW:  So what exactly did we ask him about?
+
+You decide that he's no help.  To the west there is a dazed looking man and to the north there is an exit.
+
+> n
+[ Alley                                                Score: 155  Moves: 31 ]
+
+Alley
+You are in an alley.  A drunken man stagers up to you and says Boycott FDR!" <HICKUP>." You just walk away.
+
+MIKE:  What was THAT all about?
+
+You can go north, east or west.  Your call.
+
+> n
+[ Police Station                                       Score: 165  Moves: 32 ]
+
+Police Station
+You are in the 3rd precinct police station.  This isn't your station.
+
+MIKE:  So don't put your feet up on the desks.
+
+You get admitance from the guy at the desk and go to the holding cells. You ask each offender if they know anything.
+
+TOM:   Man, you ARE getting desperate!
+
+You promise a lighter sentance for the ones who help.  But one guy really sets you straight. "I got caught wit' t'ree ounces o' crack.
+
+CROW:  Okay, so we've got crack _and_ FDR.  What decade is this supposed to be?
+
+I'm supposed to get 20 years but I'll be out in 2.
+
+TOM:  [As the prisoner] Cuz I've started diggin' this tunnel so I can-- [As if
+      covering his mouth to keep from saying any more] oop -- Damn!
+
+You can't make me talk cuz it don't matter to me. If I squeal, da guys who did it are gonna come lookin' for me.  I know but I ain't gonna tell ya.  Now git  outta my face." You are surprised but used to it. You can go north to the outside,south to go back to the alley and west or east to talk to more guys.
+
+> n
+[ Outside                                              Score: 175  Moves: 33 ]
+
+Outside
+You are outside.  it's bitter cold and you pull your jacket around yourself.  To the north is a nice, warm Holiday Inn hotel, where the killer is rumored to be staying.
+
+ALL:   WHAT?!?
+CROW:  Where did we hear THAT?!
+
+Or you could go to his favorite
+hang out, the Wall, to the west, or to the east is the place where he is supposed to be working, the Doughnut King.
+
+MIKE:  Wow!  And we figured all that out just by entering this room! TOM:   That was first-class detective work!
+
+> w
+[ The Wall                                             Score: 185  Moves: 34 ]
+
+The Wall
+
+ALL:   [Sing] "We don't need no ed-u-ca-tion!"
+
+You don't see him here.  You ought to go east.
+
+CROW:  Wow!  We entered a building without getting killed!
+TOM:   So how would we recognize the killer if we saw him?  We don't even know
+       who he is!
+
+> e
+[ Outside                                              Score: 185  Moves: 35 ]
+
+Outside
+You are outside.  it's bitter cold and you pull your jacket around yourself.  To the north is a nice, warm Holiday Inn hotel, where the killer is rumored to be staying.  Or you could go to his favorite hang out, the Wall, to the west, or to the east is the place where he is supposed to be working, the Doughnut King.
+
+> e
+[ Doughnut King                                        Score: 195  Moves: 36 ]
+
+Doughnut King
+
+MIKE:  "Cops" is filmed live on location at Doughnut King!
+
+You are in the Doughnut King, where the greasiest doughnuts on earth reside.  He isn't here, no one seems to be for that matter, so you should go west.
+
+TOM:   You mean no one's here, and they just left the doors wide open?! CROW:  Cool!  Free coffee for everyone! MIKE:  [Coffee Guy voice] Coffee?  I like coffee!
+
+> w
+[ Outside                                              Score: 195  Moves: 37 ]
+
+Outside
+You are outside.  it's bitter cold and you pull your jacket around yourself.  To the north is a nice, warm Holiday Inn hotel, where the killer is rumored to be staying.  Or you could go to his favorite hang out, the Wall, to the west, or to the east is the place where he is supposed to be working, the Doughnut King.
+
+> n
+[ Holiday Inn                                          Score: 205  Moves: 38 ]
+
+Holiday Inn
+You are in the Holiday Inn registration room.  You talk to some suspicious guys, but they don't talk until you hold your gun to there side "Allright! Allright!  I'll talk!  He's on the 15th floor! That's all I can tell ya!"
+
+TOM:   Geez, now you ARE acting like Mitchell!
+
+You shove them away.  you walk up to the registration desk and show the woman there your badge.  She gives you the master ring.
+
+CROW:  [Ominous] One Ring to bring them all and in the darkness bind them!
+
+You now have access to all of the facilitys on the 15th floor.  But the problem is that the 15th floor is the suite level, and there are 30 suites, and 5 pools, 2 saunas and 5 game rooms.  Big problem!  Well, you have all night.  You get a picture of all on the 15th floor, the people up there have to show there drivers license to be admitted, and the license is secretly xeroxed.
+
+ALL:   WHAT?!?
+MIKE:  Uh...folks, we're completely lost here too.
+CROW:  At this point the game has finally thrown up its hands and said, "I just
+       don't know.
+
+You look at them all.  Well, better
+get started.  You see one person who stands out.  You get his room number from the lady.  Room 30.  Now you have to find it.  To get started, go north.
+
+> n
+[ Holiday Inn 15th Floor                               Score: 215  Moves: 39 ]
+
+Holiday Inn 15th Floor
+You go up the elevator.  When you step out, you see the wallpaper is pink, with little flowers on it.
+
+MIKE:  You're a detective, so you're trained to notice stuff like that.
+
+You can go east or west.
+
+> w
+[ Hallway                                              Score: 225  Moves: 40 ]
+
+Hallway
+
+CROW & TOM:  No!  No!  Not MORE hallways!!  Aaaaagh!!
+
+You are in the hallway.  You see many doors...1...2...3...4...5...6....7
+
+MIKE:  [looking behind him] Huh?  Are the theater doors closing?
+
+boy, you have a long way to go.  You can only go north.
+
+MIKE:  But you can go north for a long way.
+
+> n
+[ Hallway                                              Score: 235  Moves: 41 ]
+
+Hallway
+You are still in the hallways.  You can go west or east.
+
+CROW:  Man, these hallways are the I-F equivalent of "rock-climbing."
+ALL:   DEEEEP HURRRRRTING!  DEEEEP HUURRRRRRTING!!
+
+> w
+[ Hallway                                              Score: 245  Moves: 42 ]
+
+Hallway
+You are in the hallway.  You see numbers flash by as you run through the halls.  19..
+
+CROW:  Hit me.
+
+20..
+
+CROW:  Hit me.
+
+21..
+
+CROW:  Hit me.
+
+22..
+
+CROW:  Damn, I'm busted.
+TOM:   Can _I_ hit him, Mike?  Please?? MIKE:  Sit tight, guys.  It's almost over.
+
+you are getting close! You can only go north.
+
+> n
+[ Hallway                                              Score: 255  Moves: 43 ]
+
+Hallway
+You are in the hallway. You fell the heat from the sauna to the west, and to the east is a door marked "Pool A". To the north is more hall.
+
+TOM:   Man, I'm starting to long for the good old days of Bert I. Gordon, Roger
+       Corman, and Sandy Frank.
+
+> n
+[ Room # 30                                            Score: 355  Moves: 44 ]
+
+Room # 30
+You enter room 30...after a harrowing gun battle you conk him on the head and take him in.
+
+TOM:   What the...?
+CROW:  That's IT?!? TOM:   We sat through the whole game for THIS?!?!
+
+You get promoted and suddenly, with the  "Jurrasic Park" theme song playing in your head, you feel proud to be an American.
+
+TOM:   So you go home and watch the Whitewater hearings and the O.J. Simpson
+       trial until the feeling passes.
+CROW:  And now we've got "Jurassic Park" and FDR!
+
+For special info about Exile Games, and to leave this darned game, press up.
+
+CROW:  Uh, guys..."darned" isn't exactly the adjective I'd choose here.
+
+> u
+
+[ Info                                                 Score: 355  Moves: 44 ]
+
+Info
+Exile Games is a group of people who like text games.
+
+CROW:  But just aren't very good at making them.
+
+We plan to get into graphic games sometime in 1995.
+
+TOM:   God help us all.
+
+We don't ask for money, we just want to know if you like it or not.
+
+TOM:   For the last time we don't!
+MIKE:  If I remember right, they DID ask for money way back at the start.
+
+Our support BBS is (510) 208-5657, the Ghostbuster Central BBS>
+
+MIKE:  Who ya gonna call?
+ALL:   GHOSTBUSTERS!
+
+We have accounts on Compuserve and Prodigy. Exile Games is curently made up of:
+
+Matt Barringer, president and head programmer
+
+ALL:   All hail, Matt Barringer!
+
+Nathaniel Smith, advisor
+
+TOM:   [As Nathaniel Smith] Hey, guys, let's make a really crappy text
+       adventure with no puzzles in it!
+
+Kurt Somogue, assistent programmer
+
+CROW:  If you ever meet any of these people, please do us all a favor and put
+       them out of their misery.
+
+And all the users of the Ghostbuster Central BBS, who give me ideas!
+
+MIKE:  Uh...Matt, buddy, I think it's time you got yourself some new idea
+       people.
+
+*** Congratulations. You have won the game. ***
+
+MIKE:  And the crowd goes wild!
+ALL:   [Subdued] Yaaaaay.
+CROW:  So, do you think this game was hard-boiled, like Dr. Forrester said? TOM:   No, I personally thought it was over-easy!
+MIKE:  D'OH!!
+CROW:  Lemme at him, Mike! Lemme at him!
+
+     [Crow tries to attack Tom, but Mike stops him]
+
+TOM:   So did either of you guys see anything here remotely connected to
+       detectives?
+MIKE:  Nope, can't say I did.
+CROW:  You know, the AGT parser was _ideal_ for making this game.
+MIKE:  I wonder if Matt Barringer ever considered making the killer more
+
+realistic. Like, I dunno, maybe giving him a _name_, or something. CROW:  I think there are some questions better left unasked. MIKE:  That's a good point, Crow.
+
+     [Tom sidles over into Mike's lap]
+
+TOM:   Well, c'mon, guys, we gotta go.
+MIKE:  I still liked this game WAY better than "Leather Goddesses of
+       Phobos 2."
+TOM:   Oh, yeah, definitely.
+CROW:  Shut up, Servo. That's not funny!
+TOM:   Geez, what's _your_ problem?
+          --- HIT ANY KEY ---
+
+<end of input>

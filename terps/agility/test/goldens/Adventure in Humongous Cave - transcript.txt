@@ -1,0 +1,389 @@
+
+Loading game...
+
+        +---------------------------------------------------------+
+        |        ADVENTURE IN HUMONGOUS CAVE (Version 2.0)        |
+        |                                                         |
+        |    Based on "public domain" games by Will Crowther,     |
+        |        Don Woods, David Platt and David Malmberg        |
+        |                                                         |
+        | This version adapted for the Adventure Game Toolkit and |
+        |               (c) 1993 by David Malmberg                |
+        +---------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Somewhere nearby is Humongous Cave, where others have found fortunes in treasure and gold, though it is rumored that some who enter are never seen again. The object of the game is for you to explore the cave and return (safely) with as much treasure as possible.  The cave is a mysterious and magical place.  You will face many puzzling and perilous challenges as you explore.
+
+[Press any key...]
+
+[ End of road                                             Score: 0  Moves: 0 ]
+
+End of road
+You are standing at the end of a road before a small brick building.  Around
+you is a forest.  A small stream flows out of the building and down a gully to
+the south.
+   Next to the door of the building, there is a faded sign.
+
+> in
+[ Inside building                                         Score: 0  Moves: 1 ]
+
+Inside building
+You are inside a small building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
+of the pipes.  There is a doorway in the middle of the north wall.  A huge
+steel safe has been installed into the brick wall on the east wall.
+   The safe door is closed.
+   A large grandfather clock stands against the wall.
+   There are some old, ugly, dirty tennis shoes here.
+   A Boy-Scout compass is lying nearby.
+   There are several iron keys on the ground here.
+   There is a shiny brass lamp nearby.  It is off.
+   There is tasty food here.
+   There is a small bottle of water here.
+   There is cloak made from a heavy metallic fabric here.
+
+> get lamp
+[ Inside building                                         Score: 0  Moves: 2 ]
+You are now carrying the brass lamp.
+
+> get keys
+[ Inside building                                         Score: 0  Moves: 3 ]
+You are now carrying the iron keys.
+
+> xyzzy
+[ Debris room                                             Score: 0  Moves: 4 ]
+        >>Foof!<<
+
+It is pitch black.  You can see nothing, not even your hands.
+
+> light lamp
+[ Debris room                                             Score: 0  Moves: 5 ]
+It is now pitch dark.  If you proceed you will likely fall into a pit. Your lamp is now shining brightly!
+
+> e
+[ Cobble crawlway                                         Score: 0  Moves: 6 ]
+
+Cobble crawlway
+You are crawling over cobbles in a low passage.  There is a dim light at the
+east end of the passage.
+   There is a small wicker cage discarded nearby.
+
+> get cage
+[ Cobble crawlway                                         Score: 0  Moves: 7 ]
+You are now carrying the wicker cage.
+
+> w
+[ Debris room                                             Score: 0  Moves: 8 ]
+
+Debris room
+You are in a debris room filled with stuff washed in from the surface.  A low
+wide passage with cobbles becomes plugged with mud and debris here, but an
+awkward canyon leads upward and west.  A note on the wall says:
+       Magic Word "XYZZY"
+   A three foot black rod with a rusty star on an end lies nearby.
+
+> w
+[ Awkward canyon                                          Score: 0  Moves: 9 ]
+
+Awkward canyon
+You are in an awkward sloping east/west canyon.
+
+> w
+[ Bird chamber                                           Score: 0  Moves: 10 ]
+
+Bird chamber
+You are in a splendid chamber thirty feet high.  The walls are frozen rivers
+of orange stone.  An awkward canyon and a good passage exit from east and west
+sides of the chamber.
+   A cheerful little bird is sitting here singing.
+
+> get bird
+[ Bird chamber                                           Score: 0  Moves: 11 ]
+You catch the bird and put it inside the wicker cage.
+
+> e
+[ Awkward canyon                                         Score: 0  Moves: 12 ]
+
+Awkward canyon
+You are in an awkward sloping east/west canyon.
+
+> e
+[ Debris room                                            Score: 0  Moves: 13 ]
+
+Debris room
+You are in a debris room filled with stuff washed in from the surface.  A low
+wide passage with cobbles becomes plugged with mud and debris here, but an
+awkward canyon leads upward and west.  A note on the wall says:
+       Magic Word "XYZZY"
+   A three foot black rod with a rusty star on an end lies nearby.
+
+> get rod
+[ Debris room                                            Score: 0  Moves: 14 ]
+You are now carrying the black rod.
+
+> w
+[ Awkward canyon                                         Score: 0  Moves: 15 ]
+
+Awkward canyon
+You are in an awkward sloping east/west canyon.
+
+> w
+[ Bird chamber                                           Score: 0  Moves: 16 ]
+
+Bird chamber
+You are in a splendid chamber thirty feet high.  The walls are frozen rivers of orange stone.  An awkward canyon and a good passage exit from east and west sides of the chamber.
+
+> w
+[ Top of small pit                                       Score: 0  Moves: 17 ]
+
+Top of small pit
+At your feet is a small pit breathing traces of white mist.  An east passage
+ends here except for a small "carpal tunnel" leading on.
+   Rough stone steps lead down to the pit.
+
+> d
+[ Hall of mists                                          Score: 0  Moves: 18 ]
+
+Hall of mists
+You are at one end of a vast hall stretching forward out of sight to the west,
+filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide
+staircase runs downward into the darkness; a chill wind blows up from below.
+There are small passages to the north and south, and a small crack leads east.
+   Rough stone steps lead up to the dome.
+
+> w
+[ East bank of fissure                                   Score: 0  Moves: 19 ]
+
+East bank of fissure
+You are on the east bank of a fissure slicing clear across the hall.  The mist
+is quite thick here, and the fissure is too wide to jump.
+   You see a book entitled "Adventure Guidebook".
+
+> inventory
+[ East bank of fissure                                   Score: 0  Moves: 20 ]
+You are carrying the following:
+   Shining lantern (Providing light)
+   Iron keys
+   Black rod
+   Caged bird
+You are wearing the following:
+   Brown knapsack
+
+> z
+[z -> wait]
+[ East bank of fissure                                   Score: 0  Moves: 21 ]
+Time passes...
+
+> inventory
+[ East bank of fissure                                   Score: 0  Moves: 22 ]
+You are carrying the following:
+   Shining lantern (Providing light)
+   Iron keys
+   Black rod
+   Caged bird
+You are wearing the following:
+   Brown knapsack
+
+> z
+[z -> wait]
+[ East bank of fissure                                   Score: 0  Moves: 23 ]
+Time passes...
+
+> inventory
+[ East bank of fissure                                   Score: 0  Moves: 24 ]
+A little dwarf just walked around a corner, saw you, threw a little axe at you which missed, cursed, and ran away.
+
+> z
+[z -> wait]
+[ East bank of fissure                                   Score: 0  Moves: 25 ]
+Time passes...
+
+> inventory
+[ East bank of fissure                                   Score: 0  Moves: 26 ]
+You are carrying the following:
+   Shining lantern (Providing light)
+   Iron keys
+   Black rod
+   Caged bird
+You are wearing the following:
+   Brown knapsack
+
+> z
+[z -> wait]
+[ East bank of fissure                                   Score: 0  Moves: 27 ]
+Time passes...
+
+> get axe
+[ East bank of fissure                                   Score: 0  Moves: 28 ]
+You are now carrying the dwarf's axe.
+
+> inventory
+[ East bank of fissure                                   Score: 0  Moves: 29 ]
+You are carrying the following:
+   Shining lantern (Providing light)
+   Iron keys
+   Black rod
+   Caged bird
+   Dwarf's axe
+You are wearing the following:
+   Brown knapsack
+
+> wave rod
+[ East bank of fissure                                   Score: 0  Moves: 30 ]
+
+East bank of fissure
+You are on the east bank of a fissure slicing clear across the hall.  The mist
+is quite thick here, and the fissure is too wide to jump.
+   You see a book entitled "Adventure Guidebook".
+   A crystal bridge now spans the fissure.
+
+> w
+[ West side of fissure                                  Score: 15  Moves: 31 ]
+
+West side of fissure
+You are on the west side of the fissure in the hall of mists.
+   There are several diamonds here!
+   A crystal bridge spans the fissure.
+
+> get diamonds
+[ West side of fissure                                  Score: 15  Moves: 32 ]
+You are now carrying the several diamonds.
+
+> e
+[ East bank of fissure                                   Score: 0  Moves: 33 ]
+Out from the shadows behind you pounces a bearded pirate!  "Har, har" he chortles, "I'll just take all this booty and hide it away with me chest deep in the maze!".  He snatches your treasure and vanishes into the gloom.
+
+East bank of fissure
+You are on the east bank of a fissure slicing clear across the hall.  The mist
+is quite thick here, and the fissure is too wide to jump.
+   You see a book entitled "Adventure Guidebook".
+   A crystal bridge now spans the fissure.
+
+> e
+[ Hall of mists                                          Score: 0  Moves: 34 ]
+
+Hall of mists
+You are at one end of a vast hall stretching forward out of sight to the west,
+filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide
+staircase runs downward into the darkness; a chill wind blows up from below.
+There are small passages to the north and south, and a small crack leads east.
+   Rough stone steps lead up to the dome.
+
+> s
+[ Nugget of gold room                                   Score: 15  Moves: 35 ]
+
+Nugget of gold room
+This is a low room with a crude note on the wall.  The note says:
+       You won't get it up the steps.
+   There is a large sparkling nugget of gold here!
+
+> get nugget
+[ Nugget of gold room                                   Score: 15  Moves: 36 ]
+You are now carrying the gold nugget.
+
+> n
+[ Hall of mists                                         Score: 15  Moves: 37 ]
+
+Hall of mists
+You are at one end of a vast hall stretching forward out of sight to the west,
+filled with wisps of white mist that sway to and fro almost as if alive.
+Rough stone steps lead up to a passage at the top of a dome above you.  A wide
+staircase runs downward into the darkness; a chill wind blows up from below.
+There are small passages to the north and south, and a small crack leads east.
+   Rough stone steps lead up to the dome.
+
+> d
+[ Vaulted ceiling room                                  Score: 15  Moves: 38 ]
+
+Vaulted ceiling room
+You are in a room with a high, vaulted ceiling.  A tunnel leads upwards and to
+the north.  Also, there is a walk-in safe to the north.
+   A massive walk-in safe takes up one entire wall.  It is tightly closed.
+
+> n
+[ Hall of Mt. King                                      Score: 15  Moves: 39 ]
+
+Hall of Mt. King
+You are in the hall of the mountain king, with passages off in all directions.
+   A huge green fierce snake bars the way!
+
+> free bird
+[ Hall of Mt. King                                      Score: 25  Moves: 40 ]
+From somewhere in the distance comes a heart-wrenching scream of mortal terror!  "NO!  DON'T!  NO!  NO!  HELP!!!!" cries the voice, and then lets out a wail of agony that is cut off abruptly.  Subdued crunching and slurping sounds can be heard for a minute or so, and then silence falls.
+
+You release the bird from the wicker cage. The little bird attacks the green snake, and in an astounding flurry drives the snake away.
+
+> n
+[ Low N-S passage                                       Score: 40  Moves: 41 ]
+
+Low N-S passage
+You are in a low north-south passage at a hole in the floor.  The hole goes
+down to an east-west passage.
+   There are bars of silver here!
+
+> get silver
+[ Low N-S passage                                       Score: 40  Moves: 42 ]
+You are now carrying the silver bars.
+
+> n
+[ "Y2"                                                  Score: 40  Moves: 43 ]
+
+"Y2"
+You are in a large room, with a passage to the south, a passage to the west, and a wall of broken rock to the east.  There is a large "Y2" on a rock in the room's center.
+
+> plugh
+[ Inside building                                       Score: 40  Moves: 44 ]
+        >>Foof!<<
+
+Inside building
+You are inside a small building, a well house for a large spring.  The stream
+bubbles up out of the ground and flows out the side of the building through a
+pair of 1 foot diameter sewer pipes.  The word "THURB" has been painted on one
+of the pipes.  There is a doorway in the middle of the north wall.  A huge
+steel safe has been installed into the brick wall on the east wall.
+   The safe door is closed.
+   A large grandfather clock stands against the wall.
+   There are some old, ugly, dirty tennis shoes here.
+   A Boy-Scout compass is lying nearby.
+   There is tasty food here.
+   There is a small bottle of water here.
+   There is cloak made from a heavy metallic fabric here.
+
+> drop silver
+[ Inside building                                       Score: 40  Moves: 45 ]
+As you drop the treasure, a voice booms out: "Well done!  You have collected 1 treasure(s) so far out of a total of 37."
+
+As the silver hits the floor, it disappears in a puff of blue smoke!
+
+> drop nugget
+[ Inside building                                       Score: 40  Moves: 46 ]
+As you drop the treasure, a voice booms out: "Well done!  You have collected 2 treasure(s) so far out of a total of 37."
+
+As the nugget hits the floor, it disappears in a puff of blue smoke!
+
+> get bottle
+[ Inside building                                       Score: 40  Moves: 47 ]
+You are now carrying the water bottle.
+
+> get food
+[ Inside building                                       Score: 40  Moves: 48 ]
+You are now carrying the tasty food.
+
+> score
+You are obviously a rank amateur.  Better luck next time.
+
+Your score is 40 (out of 1000 possible). You have visited 15 locations (out of 298 in the game)
+
+> 
+<end of input>

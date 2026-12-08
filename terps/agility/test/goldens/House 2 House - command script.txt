@@ -1,0 +1,202 @@
+
+
+get paper
+attack throneking
+open cabinet
+get jar
+open vanity
+get plunger
+w
+w
+kill bedbug with plunger
+love wife
+get key
+get blanket
+unlock dresser with key
+open dresser
+get gun
+e
+n
+w
+get remote
+get batteries
+e
+n
+get boots
+get coat
+unlock door
+s
+e
+look
+look
+# two meta-commands shift the random sequence so that turn 31 is taken by a random event
+score
+score
+look
+look
+open cupboard
+open drawer
+get knife
+get garlic
+w
+n
+wear coat
+wear boots
+n
+open can
+get bottle
+e
+kill dog with gun
+get flashlight
+put batteries in flashlight
+turn flashlight on
+w
+s
+remove boots
+drop remote
+s
+s
+u
+throw blanket
+attack ghost
+get knife
+open trunk
+get iron key
+w
+unlock chest with iron key
+open chest
+get sword
+e
+s
+kill bat with knife
+get knife
+get lamp
+put oil in lamp
+turn lamp on
+n
+n
+open box
+get fuse
+s
+u
+n
+open panel
+get rusty key
+s
+d
+d
+turn flashlight off
+drop flashlight
+drop iron key
+drop silver key
+drop bottle
+drop garlic
+n
+d
+kill purplepeopleeater with sword
+e
+open washer
+get pants
+wear pants
+e
+n
+kill electricalmonster with fuse
+get cleaver
+s
+s
+kill vegetable with cleaver
+get corn
+e
+w
+push wall
+w
+w
+n
+unlock panel with rusty key
+open panel
+get cube
+push square
+n
+get money
+s
+s
+e
+e
+e
+s
+push cube
+s
+open jar
+smell salve
+n
+w
+d
+get axe
+sandenith
+n
+e
+kill bacterium with axe
+e
+e
+look
+e
+buy food
+buy food
+feed cat
+w
+n
+look
+w
+s
+get ladder
+n
+climb tree
+look
+look
+look
+look
+look
+feed parrot
+n
+n
+extend ladder
+n
+n
+e
+d
+open window
+e
+e
+play piano
+w
+n
+open hatch
+u
+kill bat with knife
+get wool
+d
+s
+e
+spin wool
+w
+n
+n
+e
+look
+look
+look
+tell olivia
+give chain to olivia
+w
+s
+s
+s
+push bookcase
+s
+tie rope to hook
+d
+unlock chest with brass key
+open chest
+drop all
+get bar
+inowowwt

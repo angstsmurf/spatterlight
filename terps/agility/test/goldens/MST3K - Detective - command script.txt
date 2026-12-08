@@ -1,0 +1,47 @@
+
+
+get paper
+w
+get gun
+e
+n
+w
+e
+w
+get note
+e
+e
+get wood
+w
+n
+n
+w
+n
+n
+w
+e
+n
+e
+e
+e
+s
+get hamburger
+n
+n
+e
+n
+n
+n
+n
+w
+e
+e
+w
+n
+n
+w
+n
+w
+n
+n
+u

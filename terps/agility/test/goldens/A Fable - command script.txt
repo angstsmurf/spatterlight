@@ -1,0 +1,17 @@
+
+
+n
+get fish
+open fish
+get key
+s
+e
+get cigar
+n
+n
+e
+e
+get book
+unlock book with key
+n
+w

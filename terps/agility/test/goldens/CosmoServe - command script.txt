@@ -1,0 +1,138 @@
+# Partial route: ends after breaking the Virtual Reality vending machine.
+
+
+x papers
+x letter
+read card
+read letter
+w
+wash dishes
+read scrap
+open drain
+read letter
+n
+e
+open tank
+read ballcock
+s
+turn on computer
+cd orfland
+turborf
+y
+orfwrite essay
+n
+orfcom
+update optimization-diaphragm
+logon cis
+3
+1
+1
+y
+2
+download ovra
+y
+go venture
+download howto
+y
+go buggy
+download swat
+y
+go plumb
+download biblio
+y
+go jump
+1
+n
+go spend
+order 207
+order 208
+order 103
+logoff
+logoff
+cd downld
+swat
+y
+
+park
+w
+w
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+ask boy about adaptor
+take dollars
+ask boy about pizza
+take pizza
+open envelope
+open carton
+take all
+i
+e
+open microwave
+put pizza in microwave
+close microwave
+turn on microwave
+open microwave
+take pizza
+eat pizza
+e
+open box
+take screwdriver
+take interface card
+unscrew case
+push interface card into motherboard
+screw case
+plug cable into port
+take off clothes
+n
+piss
+s
+turn on computer
+cd orfland
+orfcom
+logon cis
+7
+male
+wear adaptor
+
+n
+push 101
+push 102
+push 104
+push 105
+push 206
+take incense
+take lantern
+take sign
+open kit
+take wire
+x grate
+put wire into grate
+push 311
+push 312
+take purse
+take watch
+i

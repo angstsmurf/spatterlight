@@ -68,6 +68,8 @@
 #include <ctype.h>
 #include "agility.h"
 #include "interp.h"
+#define DUTCH_VOC
+#include "dutch.h"
 
 /*   The following are AGT 'purity' flags; they turn off features of */
 /* my interpreter that are not fully consistent with the original AGT */
@@ -356,6 +358,63 @@ static rbool check_dot(char *prevtext, int prevcnt, char *lookahead)
 
 
 
+static rbool same_word(const char *s, int len, const char *word)
+{
+  for(;len>0;len--,s++,word++)
+    if (tolower((uchar)*s)!=*word) return 0;
+  return *word==0;
+}
+
+static void dutch_clause(char *s, int len)
+/* The Dutch runtime splits some verbs: LEG X NEER, TREK X AAN and TREK X UIT
+   are the verbs LEG NEER, TREK AAN and TREK UIT, while TREK AAN X means
+   "pull X". Reorder one clause in place into the form the parser knows. */
+{
+  int start[3], size[3];  /* First, second and last word */
+  int i, n, last, lastsize, out;
+  char *t;
+
+  n=0;last=lastsize=0;
+  for(i=0;i<len;) {
+    while(i<len && isspace((uchar)s[i])) i++;
+    if (i==len) break;
+    last=i;
+    while(i<len && !isspace((uchar)s[i])) i++;
+    lastsize=i-last;
+    if (n<2) {start[n]=last;size[n]=lastsize;}
+    n++;
+  }
+  if (n<3) return;
+
+  t=rmalloc(len);
+  memset(t,' ',len);
+  if ((same_word(s+start[0],size[0],"leg")
+       && same_word(s+last,lastsize,"neer"))
+      || (same_word(s+start[0],size[0],"trek")
+	  && (same_word(s+last,lastsize,"aan")
+	      || same_word(s+last,lastsize,"uit")))) {
+    out=start[0];
+    memcpy(t+out,s+start[0],size[0]);out+=size[0]+1;
+    memcpy(t+out,s+last,lastsize);out+=lastsize;
+    i=start[0]+size[0];  /* The words in between */
+    memcpy(t+out,s+i,last-i);
+    memcpy(s,t,len);
+  } else if (same_word(s+start[0],size[0],"trek")
+	     && same_word(s+start[1],size[1],"aan"))
+    memset(s+start[1],' ',size[1]);
+  rfree(t);
+}
+
+static void dutch_split_verbs(char *s)
+{
+  int len;
+
+  for(;*s!=0;s+=len+(s[len]!=0)) {
+    len=strcspn(s,".;");
+    dutch_clause(s,len);
+  }
+}
+
 static void tokenise(char *buff)
 /* Convert input string into vocabulary codes */
 /* 0 here denotes an unrecognized word and -1 marks the end. */
@@ -444,7 +503,7 @@ static void game_end(void)
 	do_look=do_autoverb=1; 
 	newroom();
 	return; 
-      } else writeln("As you wish...");
+      } else writeln(dutch_agt ? "Zoals je wilt..." : "As you wish...");
     }
     else if (max_lives>1) 
       gen_sysmsg(153,"$You$'ve used up all of $your$ lives.",MSG_MAIN,NULL);
@@ -454,6 +513,10 @@ static void game_end(void)
   writeln("");
   done_flag=quitflag;  /* If player has QUIT, don't ask again */
   while (!done_flag && !quitflag) {
+    if (dutch_agt) {
+      writestr("Wil je opnieuw beginnen (restart), een situatie terughalen "
+	       "(restore) of stoppen (einde)? ");
+    } else {
     writestr("Would you like to ");
     if (restart_state!=NULL) writestr("restart, ");
     writestr("restore");
@@ -461,6 +524,7 @@ static void game_end(void)
       writestr(", undo,");
     else if (restart_state!=NULL) writestr(",");
     writestr(" or quit? ");
+    }
     s=agt_readline(5);
     if (strncasecmp(s,"RESTART",7)==0)
       if (restart_state!=NULL)
@@ -473,7 +537,7 @@ static void game_end(void)
       if (can_undo && undo_state!=NULL)
 	{putstate(undo_state);done_flag=1;}
       else writeln("Insufficiant memory to support UNDO");
-    else if (toupper(s[0])=='Q')
+    else if (toupper(s[0])=='Q' || (dutch_agt && toupper(s[0])=='E'))
       {quitflag=1;done_flag=1;}
   }
   set_statline();
@@ -516,6 +580,7 @@ static void mainloop(void)
       if (!menu_mode) {
 	prompt_out(1);
 	s=agt_readline(0);
+	if (dutch_agt && !doing_restore) dutch_split_verbs(s);
 	if (!doing_restore) tokenise(s);   /* Tokenizes into input */
 	rfree(s);
 	if (!doing_restore) parse_loop();
@@ -623,7 +688,7 @@ static void ext_dict(void)
 {
   wtype i;
   for(i=wthe;i<=wabout;i++)
-    ext_code[i]=add_dict(ext_voc[i]);
+    ext_code[i]=add_dict(dutch_agt ? dutch_voc[i] : ext_voc[i]);
 }
 
 
@@ -638,7 +703,7 @@ static void fix_dummy(void)
     dictionary indices, not actual strings) */
 
   if (!PURE_DUMMY) {
-    for(i=0;i<DUMB_VERB;i++)
+    for(i=0;i<DUMB_VERB && i<50+MAX_SUB;i++)
       dict[ syntbl[auxsyn[i+BASE_VERB]] ][5]=' ';
 	   /* Convert underscores into spaces: 
 	      i.e. 'dummy_verb5' -> 'dummy verb5' */

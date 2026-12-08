@@ -1,0 +1,151 @@
+
+Loading game...
+
+                   ╔═══════════════════════════════════════╗
+                   ║ ┌───────────────────────────────────┐ ║
+                   ║ │               S O S               │ ║
+                   ║ │                                   │ ║
+                   ║ │         Son Of Stagefright        │ ║
+                   ║ │             The SEQUEL            │ ║
+                   ║ │   A pleasant day at the theatre   │ ║
+                   ║ │     in three paranatural acts     │ ║
+                   ║ │      c 1989 by Mike McCauley      │ ║
+                   ║ └───────────────────────────────────┘ ║
+                   ╚═══════════════════════════════════════╝
+                                       .                    
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
+
+                     S.O.S. Son of Stagefright, the SEQUEL
+                              c 1989 Mike McCauley Distributed as ShareWare  -  Not Public Domain
+
+This is your big day.  You've studied method acting, improv, mime, dance, movement, CPR and all the rest and now you're itching to take your place down center like all the famous actors and actresses before you.  You've heard about an audition down at the old theater at the lower end of the far reaches of the wrong side of...
+
+-Well, anyway, you thought that it had been closed after a series of very mysterious accidents and disappearances following their 13 week run of the `Scottish Tragedy'.  (If you don't know that one, just ask any actor.)
+
+When you arrive, the line of hopefuls wraps around the block. By the time you get signed in, the only seat left is up in the balcony.
+
+   Hour after hour the readings drone on and on and on and   on      and
+on                                                  *
+           and       *                                                *
+*                     z-z-z-Z-Z-Z-Z-z-z-z-Z-Z-Z-Z-z-z-z
+               *                                             *
+
+You wake with a start.  What time is it?  Did you miss the call for your reading?   You hear what sounds like muffled laughter somewhere.  Looking around for its source, it occurs to you that something is disturbingly wrong.
+
+   Finally it sinks in.  There isn't a living soul in sight.  Dust and cobwebs
+are everywhere.  There is only one thought racing through your little brain...
+                             "I WANT OUT!"
+          --- HIT ANY KEY ---
+
+[ THE MOMENT OF DECISION                                  Score: 0  Moves: 0 ]
+Oh, by the way, the game has been set up for you to play it as an ACTOR. Would you rather be an ACTRESS?  (Please enter YES or NO.)
+
+> no
+[ In the Balcony                                          Score: 0  Moves: 1 ]
+Feeling the need to gather your wits (such as they are) about you, you sit back down for a moment to collect your thoughts.  After mulling over your situation and coming up with a blank, you get back up.  The seat bottom again retracts.
+
+You find yourself in the balcony.  You look down over the railing to the North,
+and see the entire audience and stage apron area.  There is no one in sight and
+no sign of any activity.  Looking around, you see a staircase to the West and a
+small storage closet to the East with a switch just inside the door.
+   Your seat (THEATER seat, that is) has folded into the upright position
+   A wad of chewing gum is stuck to the bottom of the seat.
+   You see an old, weathered piece of paper beneath the seat.
+
+> get all
+[ In the Balcony                                          Score: 0  Moves: 2 ]
+You pick up the old paper.
+
+> e
+[ Storage Closet                                          Score: 0  Moves: 3 ]
+It is dark. You can't see anything.
+
+> get all
+[ Storage Closet                                          Score: 0  Moves: 4 ]
+You pick up the dim bulb.
+
+> w
+[ In the Balcony                                          Score: 0  Moves: 5 ]
+You find yourself in the balcony.  You look down over the railing to the North,
+and see the entire audience and stage apron area.  There is no one in sight and
+no sign of any activity.  Looking around, you see a staircase to the West and a
+small storage closet to the East with a switch just inside the door.
+   Your seat (THEATER seat, that is) has folded into the upright position
+   A wad of chewing gum is stuck to the bottom of the seat.
+
+> w
+[ Top of Grand Staircase                                  Score: 0  Moves: 6 ]
+You are standing at the top of a gently curving staircase leading down to the lobby.  You see a small balcony to the East.
+
+> d
+[ Lobby                                                   Score: 0  Moves: 7 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> e
+[ In the Lobby                                            Score: 0  Moves: 8 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> n
+[ Courtesy Area                                           Score: 0  Moves: 9 ]
+Suddenly, a wispy figure materializes before you dressed entirely in tatters and rags. He whispers hoarsely, "Kind and just soul, I am the poor author of this game.  Did you know that $5.00 could feed me and my two starving children for a week?  And my dog could afford the operation?"  With that he limps away and dissipates before your generous eyes.  (Nudge, nudge.)
+
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> n
+[ Center of Audience                                     Score: 0  Moves: 10 ]
+You are now in a middle-ish aisle in the audience area.
+   You see a small scrap of parchment with a secret written on it. ( on seat 86
+)
+
+> n
+[ Front Row of Audience                                  Score: 0  Moves: 11 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> e
+[ By Stairs                                              Score: 0  Moves: 12 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> u
+[ North End of Hall                                      Score: 0  Moves: 13 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of completely unmarked sliding doors standing open.
+
+> s
+[ South end of Hall                                      Score: 0  Moves: 14 ]
+At the South end of the hall you find doorways to the East and West.  The one
+to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is
+labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+   A packrat has emerged from a crack in the wall
+
+> e
+[ Pun Closet                                             Score: 0  Moves: 15 ]
+It is dark. You can't see anything.
+
+> turn on switch
+[ Pun Closet                                             Score: 0  Moves: 16 ]
+The switch is now on.
+
+> shake spear
+[ Pun Closet                                           Score: 100  Moves: 17 ]
+The PUN is the lowest form of humor (unless YOU think of it first).  In protest the packrat jumps out of a hole and replaces the spear with a bucket.
+
+You are in the closet.
+   There is that famous old oaken bucket
+
+> score
+You have earned 0 BONUS POINTS out of a possible 22,000 Your score is 100 (out of 19900 possible). You have visited 13 locations (out of 117 in the game)
+
+> 
+<end of input>

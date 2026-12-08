@@ -1,0 +1,130 @@
+
+Loading game...
+
+                   +-----------------------------------+
+                   | T H E   J E W E L E D   A R E N A |
+                   |                                   |
+                   |         by David S. Raley         |
+                   |                                   |
+                   |            Version 1.0            |
+                   | Copyright 1993 by David S. Raley  |
+                   +-----------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
+
+                        The Jeweled Arena
+
+                Chapter 1:  Commuting into Danger
+
+You let out a sigh of relief as you finish the last paper. "That's the lot."
+
+"Good work, ma'am," says Regalo, your squire. "I was almost afraid we'd be here until midnight."
+
+"Don't worry, Regalo, I wouldn't do a thing like that, especially on my first healthy day after the flu. In any case, Dora wants me home by eight. The papers look dry, so you can take them to Clara's office."
+
+As Regalo carries the papers to the adjoining office, you stand up and stretch your aching muscles. You then look through the window and see a flash of lightning outside. It looks like quite a storm is brewing.
+
+"I'm beginning to think my calendar is set wrong," you say as Regalo returns. "Dibre's supposed to be cool, dry, and full of good cheer; so far, we've had summer heat, constant rain, and far too many death certificates. Perhaps this storm will blow out the heat."
+
+"I hope it blows out the plague with it, ma'am. I've lost three friends already, and my wife just picked it up yesterday. No one likes it when the coroner's staff is overworked."
+
+"It doesn't help that Clara and Resa are both still sick. If we're lucky, we'll have Resa back tomorrow, which I'm sure your feet would appreciate. I presume Ernando and Miranda have already left for the day?"
+
+"Yes ma'am."
+
+"Now I'm really worried. The only thing worse than being the victim of one of Miranda's pranks is going a day without one of her pranks--it usually means you missed something. Perhaps she decided to be discrete for a change."
+
+"I didn't get the impression her sense of humor was taking the day off, but I don't know what she did. It can wait until tomorrow. Is there anything else you need me to do before I leave?"
+
+[Press any key...]
+
+[ Assistant Coroner's Office                             Score: 0    6:00 pm ]
+
+Assistant Coroner's Office
+You are in the assistant coroner's office. To the east is a door leading
+to the foyer. To the north is a door leading to the coroner's office.
+   A sign with a catchy phrase hangs on the north wall.
+   An oak desk is here.
+   A backpack, suitable for walking about town, is here.
+   A closed umbrella is here.
+   A desk plaque is here. ( on the desk )
+   A newspaper for Talsday, 10 Dibre 698, is here. ( on the desk )
+   An appointment calendar is here. ( on the desk )
+   Regalo, the assistant coroner's squire, is standing here.
+
+> get all
+[ Assistant Coroner's Office                             Score: 0    6:01 pm ]
+You are now carrying the town backpack.
+Your hands are too full to carry anything else. Your hands are too full to carry anything else. Your hands are too full to carry anything else. Your hands are too full to carry anything else.
+
+> e
+[ Coroner's Foyer                                        Score: 0    6:02 pm ]
+
+Coroner's Foyer
+You are in the foyer to the Vered County coroner's offices. A large pair of
+doors leads outside. To the north, a pair of double doors leads to the
+inquest hearing room. To the south, a smaller door leads to the coroner's
+library. To the west is the assistant coroner's office and to the northwest
+is the coroner's office. To the southwest is the room where the medical
+examiner conducts autopsies.
+   A map of the city hangs on the wall.
+   Regalo, the assistant coroner's squire, is standing here.
+
+> e
+[ Vered County Offices                                   Score: 0    6:03 pm ]
+As you step outside, you hear the crash of thunder in the distance. The rain that's been threatening all day has finally arrived. Along with the rain you feel a chilled breeze. It seems that a cold front is passing through the city. You can use the break from the heat, though you would have preferred if it waited until you were safely home.
+
+Your slippers are ruined as they become soaked in the rain. Regalo says, "Well, good night, ma'am, I'll see you tomorrow." He then opens his umbrella and heads for home.
+
+Vered County Offices
+You are at the northern part of Vered Road, where most of the offices for
+Vered County are located. To the north, Vered Road comes to an end at the
+Royal Circle. To the south, the road continues into the heart of the county.
+To the west are the coroner's offices. To the southwest is a path leading
+behind the coroner's offices. To the northwest is the county records hall.
+To the northeast is the protector's office and to the east is the county jail.
+   A sign indicates that the city bus line has a stop here.
+   Rain is falling all about you.
+
+> s
+[ Vered Road                                             Score: 0    6:14 pm ]
+Your tunic is getting a little damp from the rain. Your tunic is getting rather damp from the rain. Your tunic is getting wet. This is not good for your health, considering that this is your first day out of bed after a bout with the flu.
+
+Vered Road
+You are on the main road of Vered County. The road continues to the north
+and south. Amongst the shops here, there are several places of interest.
+To the east is Linda's Kitchen, a popular local restaurant. To the
+southeast is a cobbler's shop, and the southwest is a dry goods shop. To
+the west is the Vered Golden Harp, the best inn in the county.
+   A sign indicates that the city bus line has a stop here.
+   Rain is falling all about you.
+
+> se
+[ Cobbler's Shop                                         Score: 0    6:15 pm ]
+You hear the rumble of thunder in the distance.
+
+Cobbler's Shop
+You are in a cobbler's shop. There are a dozen pairs of boots and shoes on
+display, as well as several pairs of slippers. There is an exit to Vered Road.
+One pair of new boots is set aside from the rest. It bears a tag with
+your name on it, with an amount due of 50 penas.
+   A cobbler sits in the middle of the room, repairing a pair of shoes.
+
+> buy boots
+[ Cobbler's Shop                                        Score: 10    6:16 pm ]
+You take 50 penas from your purse and make the payment. You have 7 penas in your purse. "Thank you, ma'am," says the cobbler. "If you have any problems, you know where to find me." He then places the boots before you.
+
+> score
+[ Cobbler's Shop                                        Score: 10    6:17 pm ]
+Your score is 10 (out of 300 possible).
+You have visited 5 locations (out of 124 in the game)
+
+> 
+<end of input>

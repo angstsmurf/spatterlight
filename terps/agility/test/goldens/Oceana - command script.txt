@@ -1,0 +1,82 @@
+
+wear scuba gear
+open outer door
+e
+close outer door
+open inner door
+e
+remove scuba gear
+get flashlight
+turn on flashlight
+turn off flashlight
+s
+s
+s
+s
+push two button
+n
+ne
+nw
+get vial
+drink liquid
+se
+sw
+s
+push one button
+n
+w
+open door
+n
+get sphere
+get pink key
+s
+e
+s
+push four button
+n
+n
+n
+e
+push yellow button
+open sphere
+get module
+get blue card
+close sphere
+push yellow button
+w
+s
+s
+s
+push two button
+n
+ne
+ne
+se
+u
+s
+s
+get broken module
+put computer module in socket
+n
+n
+d
+nw
+sw
+sw
+s
+push four button
+n
+e
+e
+n
+e
+n
+e
+in
+get yellow card
+out
+w
+s
+s
+in
+put blue card in slot

@@ -1,0 +1,156 @@
+
+Loading game...
+
+               ╓─╖ ╥─╖ ╖  ╓ ╥─╖ ╥─╖ ─╥─ ╖ ╓ ╥─╖ ╥─╖ ╓─╖     ╥ ╥─╖
+               ╟─╢ ║ ║ ╙╖╓╜ ╟─  ║ ║  ║  ║ ║ ╟┬╜ ╟─  ╙─╖     ║ ║ ║
+               ╜ ╙ ╨─╜  ╙╜  ╨─╜ ╨ ╨  ╨  ╙─╜ ╨ \ ╨─╜ ╙─╜     ╨ ╨ ╨
+                       ╓─╖ ╖ ╓ ╥─╖ ╥─╖ ╖   ╓ ╓─╖ ╓─╖ ╥─╖         
+                       ╙─╖ ╟─╢ ╟─  ╟┬╜ ║ ║ ║ ║ ║ ║ ║ ║ ║         
+                       ╙─╜ ╜ ╙ ╨─╜ ╨ \ ╙─╨─╜ ╙─╜ ╙─╜ ╨─╜         
+
+                      AN INTERACTIVE ADVENTURE SIMULATION
+                          CREATED  AND  PRESENTED  BY
+
+                 A  £  t  Σ  Γ E D    P Σ  Γ C  E p T I O  n $
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
+
+You have just returned  from the Holy  Land where you fought alongside King Richard against the  Turks and Moslems.   Upon your return to England you discover that your  father has been murdered,  his and your  lands and estates have been forfeited to  the Crown (King Richard's brother, John), and that all the heirs to the House of Locksley have been branded as traitors to the Crown, and therefore  are considered outlaws, with an Order from the  Crown that they are to be "shot on sight".
+
+        King John has put the dastardly Sheriff, now of Nottingham Castle,  in
+your place.    The Sheriff has kidnapped the Lady Marion and holds her hostage
+in the lowest dungeon of Nottingham Castle.  He has issued a proclamation that
+if you,  Robert of Locksley,  will surrender  yourself  voluntarily,  the Lady
+Marion will be released. You know, however, that the Sheriff has a well-earned
+reputation for NOT being a man of his word.)
+
+The Sheriff  does not expect you to surrender  voluntarily,  so he has placed guards on the  bridge to town,  as well as guards on both of  the gates to town  and to the castle.   He has also  sent search  parties into  Sherwood Forest to find and capture you - dead or alive.
+
+        You are very familiar with the town  and Castle of Nottingham,  having
+spent your childhood playing there, but you will need assistance if you are to
+release the Lady Marion from the  Sheriff's dungeon and make your  way back to
+the safety of camp in Sherwood Forest.  GOOD LUCK!!!
+          --- HIT ANY KEY ---
+
+[ EAST-WEST ROAD                                          Score: 0  Moves: 0 ]
+You are standing in the middle of the only road leading to  Nottingham town and Castle.   The road goes to the east  and to the west.   To the north and to the south are sections of Sherwood Forest that are too dense to allow you to pass.
+
+> w
+[ TURN IN ROAD                                            Score: 0  Moves: 1 ]
+You're carrying:
+   small sword
+   small shield
+You're wearing:
+   crested robe
+   light chainmail
+You are enjoying the rays of the morning sun as it rises in the east.
+
+You are  standing in a  turn in the  only road leading to  Nottingham  town and Castle.   The road goes to the east on one hand, and to the south on the other. To the the  north and west is  more of  Sherwood Forest,  and you can  hear the sounds of rushing water from the west.
+
+> w
+[ EAST BANK OF RIVER                                      Score: 0  Moves: 2 ]
+You are enjoying the rays of the morning sun as it rises in the east.
+
+You are standing on the east bank of the  Locksley River.   The river is moving
+too swiftly for you to swim across and is too deep for you to wade across.   To
+to east,  south and  north is more of  Sherwood Forest, as well as  more of the
+forest across the river.   There are tall bushes lining the banks  of the river
+that are so overgrown they prevent you from being able to get to the water, but
+there is a large tree  that has fallen across the tall bushes as well as across
+the river that appears like it would hold your weight.
+   There is an oaken staff.
+
+> get staff
+[ EAST BANK OF RIVER                                      Score: 0  Moves: 3 ]
+You are enjoying the rays of the morning sun as it rises in the east. You pick up the oak staff.
+
+> w
+[ LOG BRIDGE OVER RIVER                                   Score: 0  Moves: 4 ]
+You are enjoying the rays of the morning sun as it rises in the east.
+
+You are standing on the log across the river trying to decide which side of the
+river to go towards.
+   Little John is curious as to what you are going to do next.
+
+> w
+[ WEST BANK OF RIVER                                      Score: 0  Moves: 5 ]
+You are enjoying the rays of the morning sun as it rises in the east.
+
+You are standing on the west bank of the Locksley River.   The river  is moving
+too swiftly for you to swim across and is too deep for you to wade across.   To
+to west,  south and  north is more of  Sherwood Forest,  as well as more of the
+forest across the river.   There are tall bushes  lining the banks of the river
+that are so overgrown they prevent you from being able to get to the water, but
+there is a large tree  that has fallen across the tall bushes as well as across
+the river that appears like it would hold your weight.
+   Little John is curious as to what you are going to do next.
+
+> n
+[ WEST BANK OF RIVER                                      Score: 0  Moves: 6 ]
+You are enjoying the rays of the morning sun as it rises in the east.
+
+You are standing on the west bank of the  Locksley River.   The river is moving
+too swiftly for you to swim across and is too deep for you to wade across.   To
+the west and  south is more of  Sherwood Forest,  as well as more of the forest
+across the river.  You are standing near the northern edge of  Sherwood Forest,
+which ends at the  base of a cliff that is too steep  to climb and  a waterfall
+falls from the top of the cliff into  the river at your feet.   There  are tall
+bushes  lining the banks  of the river  that are so overgrown they  prevent you
+from being able to get to the water.
+   Little John is curious as to what you are going to do next.
+
+> ne
+[ WATERFALL                                               Score: 0  Moves: 7 ]
+You are enjoying the rays of the morning sun as it rises in the east.
+
+You are standing  in a small depression in the rock wall behind  the waterfall.
+The water falls from the top of the cliff and splashes into the valley floor to
+the south to become the Locksley River.
+   There is a wooden staff.
+   There is a suit of green leathers.
+   There is a scroll.
+   Little John is curious as to what you are going to do next.
+
+> get green leathers
+[ WATERFALL                                               Score: 0  Moves: 8 ]
+You are enjoying the rays of the morning sun as it rises in the east. You pick up the green leathers.
+
+> wear leathers
+[ WATERFALL                                               Score: 0  Moves: 9 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You put on the leathers.
+
+> get scroll
+[ WATERFALL                                              Score: 0  Moves: 10 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You pick up the ancient scroll.
+
+> read scroll
+[ WATERFALL                                              Score: 0  Moves: 11 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+
+                THE STAFF THAT WAS WITH THIS SCROLL WILL ENABLE
+                 YOU TO RESTORE YOUR HEALTH POINTS AT A FASTER
+                RATE THAN YOU WOULD BE ABLE IF YOU DID NOT HAVE
+               THE HEALING STAFF.  TO RESTORE YOUR HEALTH POINTS
+                        without THE HEALING STAFF TYPE
+                                <heal me>
+             WHILE IN THE PRESENCE OF EITHER A PRIEST (FRIAR TUCK)
+                         OR A BARD (ALAN A'DALE).
+
+            IF YOU DO HAVE THE HEALING STAFF IN YOUR POSSESSION TYPE
+                             <heal me with staff>
+              THIS WILL RESTORE YOUR HEALTH POINTS VERY QUICKLY IN
+               ONE TURN AND WILL NOT COST EITHER TUCK OR ALAN ANY
+                                SPELL POINTS!!!
+
+> score
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. Your score is 0 (out of 300 possible). You have visited 7 locations (out of 298 in the game)
+
+> 
+<end of input>

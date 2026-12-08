@@ -1,0 +1,186 @@
+
+
+open saddlebags
+get matches
+push gate
+w
+s
+e
+w
+n
+n
+e
+w
+get broken pistol
+w
+shoot boar with flintlock pistol
+drop flintlock pistol
+drop letter
+get rusty key
+drop rusty key
+skin boar with dagger
+get boar
+s
+get lilies
+drop lilies
+w
+e
+u
+pick rose
+drop rose
+w
+s
+get lantern
+drop lantern
+w
+push rubble
+w
+ask man about murder
+e
+sw
+in
+u
+ne
+e
+e
+e
+n
+u
+push door
+get feathers
+drop feathers
+w
+n
+press roundel on table
+59
+get silver key
+n
+get torch
+light torch
+drop torch
+get torch
+move beams
+d
+u
+w
+ne
+attack snake with sword
+n
+move beams
+e
+s
+w
+s
+se
+ne
+attack bees with torch
+s
+n
+extinguish torch
+s
+s
+s
+turn cherub
+get book
+read book
+get page
+drop page
+drop book
+u
+n
+sw
+ne
+n
+e
+n
+s
+s
+n
+w
+n
+n
+n
+n
+e
+get brass key
+w
+s
+s
+e
+move beams
+attack bats with sword
+press crest
+get iron keys
+n
+w
+s
+s
+s
+s
+d
+w
+give boar to hound
+examine fireplace
+get parchment
+drop parchment
+e
+e
+n
+examine bookcases
+get volume
+read volume
+get paper
+drop paper
+drop volume
+move beams
+attack hound with dagger
+get dagger
+drop dagger
+examine bookcases
+get small key
+move beams
+examine bookcases
+get tome
+read tome
+get note
+drop note
+drop tome
+move beams
+examine fireplace
+get firedog
+move beams
+move debris
+unlock trapdoor with firedog
+drop firedog
+light torch
+open trapdoor
+d
+press stones
+17
+w
+attack rats with torch
+w
+unlock door with signet
+open door
+n
+unlock chests with iron keys
+open chests
+unlock boxes with iron keys
+open boxes
+unlock casket with silver key
+open casket
+get message
+unlock writing box with small key
+open writing box
+get document
+compare message with document
+out
+w
+w
+unlock gate with brass key
+w
+u
+ne
+solve murder
+6
+3

@@ -1,0 +1,473 @@
+
+Loading game...
+
+                  +--------------------------------------+
+                  |     MYSTERY SCIENCE THEATER 3000     |
+                  |               presents               |
+                  |                                      |
+                  |   A FABLE:  An Interactive MiSTing   |
+                  |            by Graeme Cree            |
+                  |       72630.304@compuserve.com       |
+                  |            copyright 1996            |
+                  |                                      |
+                  | Original GAGS version by Stan Heller |
+                  +--------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+               MYSTERY SCIENCE THEATER 3000, Adventure 102, Reel 1
+
+In a not too distant future, next Sunday A.D.,
+     there was a guy named Joel, not too different from you or me.
+He worked at Gizmonic Institute, just another face in a red jumpsuit.
+He did a good job cleaning up the place,
+
+     but his bosses didn't like him so they shot him into space.
+
+"We'll send him cheesy movies, the worst we can find." (La la la)
+"He'll have to sit and watch them all, and we'll monitor his mind." (La la la)
+Now keep in mind Joel can't control when the movies begin or end, (La la la)
+     because he used those special parts to make his robot friends.
+
+Robot Roll Call:  Cambot (pan left), Gypsy (Hi, girl),
+                  Tom Servo (what a cool guy), Croooow! (wisecracker).
+
+If you're wondering how he eats and breathes, and other science facts...
+     (La la la)
+Then repeat to yourself "it's just a show, I should really just relax,
+
+     for Mystery Science Theater 3000."
+
+1...2...3...4...5...6...G...
+
+     SATELLITE OF LOVE
+
+Crow and Tom are seated in front of a computer with the cover off. Gypsy looks on, and Joel is facing the camera
+
+MAGIC VOICE:  Thirty seconds to Commercial Sign.
+
+JOEL:  Hi folks, and welcome to the Satellite of Love.  I'm Joel Robinson, and these are my bots; Cambot, Gypsy, Tom Servo, and Crow T. Robot.  Crow here has been trying to access his new Cosmoserve account, but he's hit a little snag.  What's wrong Crow?
+
+CROW:  I don't know, Joel.  I'm putting in a SCSI hard drive to store my downloads, but I just can't get it to read.
+
+JOEL:  Well, let's see what we've got here.  System setup set on autodetect.  Cables all secure,...Crow, what's this?!  There's a big bullet hole right in the center of the drive!
+
+CROW:  Well jeez, Joel.  The technician on the 24-hour hotline told me that SCSI devices needed to be terminated.
+
+JOEL:  What?
+
+CROW:  It seemed like a good idea at the time...
+
+MAGIC VOICE:  Commercial Sign in 5, 4, 3, 2...Commercial Sign now.
+
+     Commercial Sign light begins flashing
+
+JOEL:  We'll be right back, folks.
+
+Important news about where to get a Barqtoo follows... Back on the SOL, Servo has a hunting rifle over his shoulder
+
+TOM:  Well, cheer up Crow.  It could have been worse.  You might have caught cold if he had told you to flash your BIOS.
+
+CROW:  Shut up Servo, and help me drain this sea moss out of the case.
+
+     The Mad Scientist's Light begins flashing
+
+JOEL:  Cool it guys, Shaggy and Scooby are calling.
+
+     DEEP 13
+
+DR. FORRESTER:  Greetings Joel, my little Ta-ra-ra-goon-dee-ay.  My invention for this week is...
+
+     SATELLITE OF LOVE
+
+JOEL:  It's just a TV set.
+
+     DEEP 13
+
+DR. FORRESTER:  It may look like "just a television set", but it's actually something much more fiendish.  You see, the first tenet of Mad Science states that world conquest can be facilitated by reducing the intelligence of the world's population.  In the pre-electronic age, mad scientists had to work with infant children, who as you know acquire their intelligence by draining it out of the adults around them, reducing them to gibbering simpletons. Unfortunately, these effects are temporary, lasting only so long as the infant is actually present.  However, the advent of artificial intelligence has provided a more lasting solution.  Enter "Dr. Forrester's Artificial Stupidity!"  To demonstrate, I have brought in the eminent Dr. Frankenheimer, of the University of Stuttgart.
+
+     TV's Frank walks onscreen in a suit and ridiculous looking false beard
+
+FRANK:  (in Cheesy German accent) Guten Tag.
+
+DR. FORRESTER:  Dr. Frankenheimer has degrees in Philosophy, Philology, and Metaphysico-theologico-cosmogony...
+
+FRANK:  You find the metape between the triglyphs and the frieze section of the entabulature of classical Greek Doric temples.
+
+DR. FORRESTER:  ...and is generally regarded as being one of the three cleverest men in Europe.
+
+FRANK:  All end terms distributed in the conclusion of a valid categorical syllogism must also be distributed in either the Major or Minor premises.
+
+DR. FORRESTER:  His autobiography, "Hello Professor" has been #1 on the New York Times bestseller list for the last 18 years.
+
+FRANK:  Capablanca could have avoided perpetual check and beaten Alekhine in the 27th game of the 1927 World Chess Championship by playing K-K2 rather than K-B2 on his final move.
+
+DR. FORRESTER:  But just watch what happens to him after only a brief exposure to Artificial Stupidity. (Dr. F puts the set in front of Frank)
+
+FRANK:  (normal voice) Oh, Baywatch!
+
+DR. FORRESTER:  The unsuspecting rube innocently sits down, and becomes enticed by the pretty colours.  The inane dialogue creeps into his synapses, the contrived plots work their way into his cerebral cortex, and before you know it...
+
+Frank (now in normal clothes and beardless) has begun drooling. His face has taken on a vacant stare
+
+DR. FORRESTER:  Well, the details are too disgusting even for me.  But you get the idea.  Oh Frank, how do you like the show?
+
+FRANK:  What's "show"?
+
+DR. FORRESTER:  You know, the show on the set.
+
+FRANK:  Duh, what's "set"?
+
+DR. FORRESTER:  Uh, back to you, Joel.
+
+     SATELLITE OF LOVE
+
+JOEL:  Well sirs, when I was on Earth my two favourite hobbies were wargaming and golfing.  Since I've been on the old Satellite of Love I don't get out much any more, so I've combined the two hobbies and produced "Miniature Golf."
+
+     DEEP 13
+
+DR. FORRESTER:  Boobie, there's nothing new about Miniature Golf.
+
+     SATELLITE OF LOVE
+
+JOEL:  Ah, but this is real Miniature Golf.  You see, I've taken these Ral Partha lead miniatures from my old Dungeons & Dragons campaign, covered this tabletop with green felt, built up dunes from styrofoam blocks, and put together a Combat Results Table.  I take my Character Sheet and these Lou Zocchi 10-sided dice and roll on the Drive Table.  My character, Stud Greyfang, has a dexterity of 89, so I apply the proper die roll modifiers; -12 for the wind, +5 for a favourable sun angle, and -6 because my character had a heavy lunch at the clubhouse and would rather be taking a nap.  Roll the percentile dice...69!  I got a 240 foot drive.  So I use this protractor to mark my ball's position, roll again on the Ball Scatter Table, applying the modifiers for slope, damp ground, and ruts left by the greenskeeper's mower, resulting in a 12 foot North by Northwest roll, making my final position...here.  Servo, your turn.
+
+TOM:  Okay, I roll the dice and get an...86!  Defender Liquified!  Lose half of your combat factors and retreat the survivors three hexes.
+
+JOEL:  Tom, that's not Miniature Golf.  You're using the Combat Results Table from Panzergruppe Guderian!
+
+CROW:  I'll bet he sells more Nike's with his version than you do, Joel.
+
+JOEL:  What do you think, sirs?
+
+     DEEP 13
+
+Frank, still drooling, has begun chewing on a reel of film. Dr. Forrester tries unsuccessfully to wrestle it away from him
+
+DR. FORRESTER:  FRANK, STOP THAT!  You're eating today's movie!  (Keeps trying to recover what's left of the film).  Your experiment today Joel is a stroke of luck for you.  It was supposed to be Saturn 3, starring Kirk Douglas and Farrah Fawcett-Majors.  But as a last minute substitution, we bring you a Deep 13 special.  It's another Interactive Fiction acid trip; a pretentious little AGT suppository that we like to call "A Fable."  You are now at Witt's End.  PAIN leads in all directions!
+
+     Dr. Forrester slams Frank's head into the Movie Sign button
+
+     SATELLITE OF LOVE
+
+     Movie Sign light is flashing
+
+JOEL:  Oh, we've got movie sign!
+
+G...6...5...4...3...2...1...
+     Joel (carrying Tom) and Crow enter the theater and sit down
+
+            * * * *  A    F A B L E  * * * *
+                     by Stan Heller
+          Copyright  November, 1985   San Francisco, CA
+                 MST3K version by Graeme Cree
+
+CROW:  (snobbily) Ohh, is the great Graeme Cree going to be writing this one?
+
+Waves of sorrow rushed over him for reasons he could not easily explain. Max decided he needed a walk in the night air. He needed to think. He bundled himself up in his coat, scarf and hat. He looked in on his wife asleep in their bed. His infant son also slept peacefully in the crib at the bed's foot. He surveyed them quietly, as if for the last time and then he left the second floor apartment, closing the door quietly behind him.
+
+TOM:   Dr. Richard Kimble left his house on that fateful night...
+
+The fog was heavy. He could barely see the familiar neighborhood. It did not matter. Max had his thoughts. The thoughts were of himself, as always. He was thinking of all the people he had once been.
+
+JOEL:  Who?  Shirley MacLaine?
+CROW:  No, no, I bet he's in the Witness Protection Program.
+
+For some reason he felt like they had all left him behind this evening. Sitting in his house he felt like it was someone else who was there. He had been lost somewhere. Perhaps that is why on this particular evening he was out walking in the fog. He was looking for himself.
+
+Perhaps that is why he didn't notice as the sounds of the neighborhood faded quietly away. The pavement was not even pavement anymore.
+
+JOEL:  When is a pavement not a pavement? CROW:  What is the sound of one hand clapping?
+
+Max was deep in reflection and never noticed he had wandered into someplace quite unusual.
+
+It occured to him after a while that he had been walking for quite some time. He scratched his head. He looked around for a familiar sign.
+
+TOM:   Ugh, buffalo tracks.  Two...maybe three days old.
+
+"Lost in my own neighborhood," he muttered. "Serves me right."
+
+The fog streched out in all directions. He looked for street lamps, mildly surprised that there were none.
+
+"Where am I," he wondered.
+
+JOEL:  He's fallen into Narnia!
+TOM:   Can't be.  No lamp posts.
+          --- HIT ANY KEY ---
+
+[ the foggy street                                        Score: 0  Moves: 0 ]
+
+the foggy street
+The is fog everywhere,
+
+TOM:   Uh, oh.  Typo in the first sentence.  I've gotta bad feeling about this.
+
+obscuring the entire landscape. Max feels suddenly like a huge cloud has lifted him up and taken him away.
+
+CROW:  (falsetto voice) "When I bite into a York Peppermint Patty..."
+
+He wonders where he has gone.
+
+TOM:   Never mind about Max, what about us?
+JOEL:  Uh, Tom.  This game seems to be written in third person.  So that
+       would mean that we're Max.
+TOM:   Third person?  In a text game?  Joel, isn't that kinda fruity?
+JOEL:  Oh, I don't know.  I never thought about it.
+CROW:  Joel.  It is.
+
+> n
+[ the theatre                                             Score: 5  Moves: 1 ]
+
+the theatre
+Max is onstage. He is dressed in kahki fatigues. His head is shaved.
+
+JOEL:  I hate Hell Week.
+
+He is playing the part of man trapped inside his own skin. Three other people, his "family" try to tell he is alright. But he is not alright. He is misunderstood. He cannot even begin to articulate how he feels.
+
+TOM:   (in Max voice)  I am so high!
+
+But there is a panic inside him, growing more desparate by the moment. He begins to scoop water out of a large metal pot and watch it trickle back.
+
+CROW:  Bad game?  Relax, you're soaking in it.
+
+he does this for some time. the movement comforts him. then the panic strikes again. He spies something shiny in the water. He reaches in and grasps the object and hurls it into the air. A huge fish flies across the stage and lands wetly a few feet away. Everyone is suddenly very quiet.
+
+TOM:   What the Sam Scratch is goin' on?
+
+   A huge fish lies at your feet.
+
+> get fish
+[ the theatre                                             Score: 5  Moves: 2 ]
+You are now carrying the huge fish.
+
+> open fish
+[ the theatre                                            Score: 20  Moves: 3 ]
+The huge fish opens easily in your hands. Inside the fish there
+is a silver key.
+The huge fish is now open.
+Inside, you see the following:
+   Silver key
+
+> get key
+[ the theatre                                            Score: 20  Moves: 4 ]
+You are now carrying the silver key.
+
+> s
+[ the foggy street                                       Score: 20  Moves: 5 ]
+
+the foggy street
+The is fog everywhere, obscuring the entire landscape. Max feels suddenly like a huge cloud has lifted him up and taken him away. He wonders where he has gone.
+
+> e
+[ the bedroom                                            Score: 30  Moves: 6 ]
+
+the bedroom
+Max is in bed with his grandfather Willie.
+
+TOM:   Shut up, Crow.
+CROW:  Whaaat?  I didn't say anything!
+JOEL:  Well, just don't.
+
+Willie is snoring quite loudly. Max turns over to tell his grandfather to be quiet when he is assailed by the smell of grandfather's breath. Willie is fond of cigars and they give his breath the aroma of used dragon smoke. Max starts to get out of bed, but finds he is surrounded by an impenetrable darkness. The bed seems to be floating.
+
+TOM:   (in Max voice) I knew I should have gone before I came to bed.
+
+Willie begins talking in his sleep.
+
+CROW:  (in sleepy Willie voice) No, mom!  Not the clown suit!
+
+"What's the matter with you," he says. "You never listen to anything I tell you. You think you're so smart. You're a bum just like your father. Never listen to me."
+
+Willie begins to swing his hands in his sleep. Max ducks and dodges. Finally he lifts his pillow in self defense. Under the pillow is a wet cigar.
+
+   The wet cigar is burnt on one end and chewed on the other.
+
+> get cigar
+[ the bedroom                                            Score: 30  Moves: 7 ]
+You are now carrying the wet cigar.
+
+> n
+[ the foggy street                                       Score: 30  Moves: 8 ]
+
+the foggy street
+The is fog everywhere, obscuring the entire landscape. Max feels suddenly like a huge cloud has lifted him up and taken him away. He wonders where he has gone.
+
+> n
+[ the theatre                                            Score: 30  Moves: 9 ]
+
+the theatre
+Max is onstage. He is dressed in kahki fatigues. His head is shaved. He is playing the part of man trapped inside his own skin.
+
+TOM:   Well, duh!  Where else would he go? CROW:  I'd like to help set him free.
+
+Three other people, his "family" try to tell he is alright.  But he is not alright.
+
+TOM:   Tell me about it.
+
+He is misunderstood. He cannot even begin to articulate how he feels. But there is a panic inside him, growing more desparate by the moment. He begins to scoop water out of a large metal pot and watch it trickle back. he does this for some time. the movement comforts him. then the panic strikes again. He spies something shiny in the water. He reaches in and grasps the object and hurls it into the air.
+
+JOEL:   That's a switch:  the actors are throwing junk at the crowd.
+
+A huge fish flies across the stage and lands wetly a few feet away. Everyone is suddenly very quiet.
+
+CROW:  Oh wow!  This is just sooo profound!  Lunch, anyone?
+
+> e
+[ the foggy street                                      Score: 30  Moves: 10 ]
+
+the foggy street
+The is fog everywhere, obscuring the entire landscape.
+
+CROW:  (Scottish accent) Stay off the moors!
+
+Max feels suddenly like a huge cloud has lifted him up and taken him away.
+
+TOM:   Hey guys, this game takes place in the fog, and it's a MiSTing! Get it? JOEL:  Shh, we're not supposed to know about that.
+
+He wonders where he has gone.
+
+CROW:  London?  (Embarrassed silence)  You know, heh, heh, because it's...
+       so...foggy there...
+
+> e
+[ the study                                             Score: 50  Moves: 11 ]
+
+the study
+Max is in cantor Diamond's study. The cantor is a tall man with an open face and kind eyes. Max is listening to him sing a passage from the haftorah.
+
+CROW:  Well, haftorah, will travel.
+JOEL:  The Half Torah?  Couldn't he find the whole thing?
+
+Morris Diamond has the most beautiful voice in the world. Long before Max has ever heard opera, he has heard enough of Morris Diamond to change his life forever. When he hears the cantor sing he is swept up in the peculair feeling of tremendous joy and unspeakable sorrow. The cantor's voice touches him in a way that Max can never forget.
+
+Morris asks Max to repeat the passage. Although he does not have a bad singing voice, his chanting cannot compare with the cantor's. Max begins to weep,
+
+TOM:  What a Grade-A Fem!
+
+not for his lack of talent, but for his lack of feeling. How could he follow such a voice.
+
+Morris Diamond goes to his desk and opens a drawer.
+
+CROW:  He's got a gun!!
+
+He takes out a small book
+
+CROW:  Oh.
+
+and places it on the table before Max.
+
+   The small book is locked.
+
+> get book
+[ the study                                             Score: 50  Moves: 12 ]
+You are now carrying the small book.
+
+> unlock book with key
+[ the study                                             Score: 50  Moves: 13 ]
+You unlock the book using the key.
+
+> n
+[ the frozen lake                                       Score: 75  Moves: 14 ]
+
+the frozen lake
+It is after the first snowfall of winter. The lake has frozen solid. Max stands on the newly formed ice and listens to the quietness.
+
+CROW:  (In Max voice)  Hmm, what's this sign say?  "Danger, thin...Ahhhhhh!"
+
+He can hear the tinkle of icecicles banging against each other in the wind as they hang off the evergreen brahcnes. Max feels he is at he center of the universe
+
+JOEL:  The chewy nougat center.
+
+and that center is calm. He thinks of Morris Diamond. Max can hear the faint sound of a dog barking two miles away.
+
+> w
+
+[ the front door                                        Score: 75  Moves: 14 ]
+
+the front door
+Quite unexpectedly, Max finds himself at his front door. How long has he been walking, he wonders. And what was he doing out on a night like this?
+
+JOEL:  And why does he have this splitting headache?  And where did he get that
+       policeman's badge?  And the traffic cone?
+
+He can't remember. The fog has obliterated the street behind him. He fumbles for his house keys, opens his door and climbs the steps.
+
+CROW:  Honey, put down that rolling pin!
+
+"A fine thing," he mumbles," to be walking around on such a night. A person could get lost."
+
+CROW:  So, was this fable by Aesop?
+TOM:   No, I think it was by "A sap"!
+CROW:  Dooh!
+
+                 ~~~~~~~~~~~~~~~~~~~~
+                   T H E      E N D
+
+                 ~~~~~~~~~~~~~~~~~~~~
+
+JOEL:  ...does not justify the means.
+
+[Press any key...]
+
+1...2...3...4...5...6...G...
+
+     SATELLITE OF LOVE
+
+TOM:   Joel, there was just one thing I didn't understand about that game.
+
+JOEL:  Yeah?
+
+TOM:   WHAT THE HECK WAS IT ABOUT!!
+
+CROW:  Yeah, like the Old Man who burns down the forest every year.  And the baby falling out of the window.  And worrying more about the poison ivy than the fact that you're in the middle of a raging forest fire, and a book that you can examine but can't read, even when it's unlocked, and a fish that opens up like it's on a hinge, and stuff.  Even the cleavage scene was completely gratuitous, so maybe it wasn't all bad...
+
+JOEL:  Well, it was just a maze you guys.  That's all, nothing more.  It was a maze that had a bunch of weird room descriptions instead of the old "You are in a maze of twisty little passages" stuff.  The author made the descriptions different so that you wouldn't notice right away that that's what it was, and then gave identical descriptions to three rooms to confuse you.  But then he gave you enough items to drop behind in the fog areas so that you could map the whole game in the traditional maze way once you figured it out.
+
+CROW:  But Joel, a maze isn't a game.  It's just part of a game.  And a really cheezy (tm) part at that.  So, if it was a Fable, then what was the moral?
+
+JOEL:  Don't you understand?  The silver key said "Wisdom".  And the locked book said "Understanding."  So, "Wisdom" is the "Key" to "Understanding."  You get it?
+
+TOM:   YOU MEAN WE PLAYED THROUGH THAT STINKBURGER JUST SO WE COULD GET A
+FORTUNE COOKIE MESSAGE!!!
+
+JOEL:  Hey yeah, what's the big idea sirs?
+
+     DEEP 13
+
+DR. FORRESTER:  Boobie, look.  The games are supposed to taste bad.  Otherwise they wouldn't be good for you.
+
+FRANK:  Yeah, I liked it.  It was bold.  It was stark.  It was progressive. A statement for the ages.  A bold and plucky expose of life in modern society.
+
+     SATELLITE OF LOVE
+
+JOEL:  No it wasn't.
+
+     DEEP 13
+
+DR. FORRESTER:  Look, what do you want from us?  We're Evil!
+
+BOTH:  EVIL!!
+
+DR. FORRESTER:  Well, until next time, Jumpsuit Joelie.  Push the button Frank.
+
+     Frank pushes the button
+
+     MST Love Theme plays
+
+Stinger:   "What's the matter with you," he says. "You never listen to anything I tell you. You think you're so smart. You're a bum just like your father. Never listen to me."
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 75 (out of 75 possible).
+You have visited 7 locations (out of 15 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

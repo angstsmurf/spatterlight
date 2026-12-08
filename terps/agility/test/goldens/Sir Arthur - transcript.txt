@@ -1,0 +1,1337 @@
+
+Loading game...
+
+                                SIR  ARTHUR
+
+                     colors lightgray brown black brown
+                                 Australia
+                             (C) Copyright 1999
+                                Version .0a
+
+                     colors lightgray green black brown
+                          Programmed by.....  Lyn
+
+                       Tested by........   Bev & Tom
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You have just received an urgent summons from the King. You immediately head off in the direction of the castle. What could be so important, you wonder, as you enter the castle and hurry along the cold stone passages? On reaching the King's chamber a page announces your arrival, "Sir Arthur, Sire." The King greets you and asks you to sit.
+
+Following the King's instruction you take a seat and wait for the King to explain why he has summoned you.  "I have some bad news Sir Arthur," he begins.  "Sometime last night someone entered the castle and took the Crown Jewels." You gasp in horror as the King pauses; "but that's not the worst of it," continues the King sadly.  "The Princess Sabina is also missing from her chambers.  We fear that she has been kidnapped along with the jewels. I have spoken to the guards, but no-one saw or heard anything strange last night.  Please, find my daughter and bring her back to the palace along with the Crown Jewels."
+
+All sorts of things begin to run through your mind.  How am I going to find the jewels and the Princess, and where do I start? Should I even accept the King's challenge? Then when the King mentions that he will give you the Princess's hand in marriage your mind goes into overdrive.  You think to yourself - I could become number one son, maybe the King, and I'm just a mere knight too. You cast your mind back to the many banquets you have attended at the castle and how you always admired the beautiful Princess from across the room, but you always had a strange feeling that for her you did not exist. You always thought she had eyes only for the handsome knight Sir Lancelot.
+
+"Do you accept the challenge?"  interrupts the King. You quickly come back from your daydreaming. "Yes, I will take it on, Sire," you reply.  The King wishes you good luck and a safe journey, and bids you goodbye.
+
+You go back to your home, pack a few things, and set off across the mountains towards the forest.
+
+[Press any key...]
+
+[ Edge of the Forest                                      Score: 0  Moves: 0 ]
+You are standing at the edge of the forest by an old oak tree. To the east is a path through the forest. To the south can be seen a large hole in the ground. Tall mountains are to the north and to the west. There is a winding track to the west crossing the mountains winding back towards the castle. The ground all around you is covered by a thick layer of forest debris.
+
+> open backpack
+[ Edge of the Forest                                      Score: 0  Moves: 1 ]
+You have opened the backpack.
+Inside, you see the following:
+   ball of twine
+   wooden matches
+   children's book
+
+> get twine
+[ Edge of the Forest                                      Score: 0  Moves: 2 ]
+You pick up the ball of twine.
+
+> get matches
+[ Edge of the Forest                                      Score: 0  Moves: 3 ]
+You pick up the wooden matches.
+
+> get book
+[ Edge of the Forest                                      Score: 0  Moves: 4 ]
+You pick up the children's book.
+
+> drop twine
+[ Edge of the Forest                                      Score: 0  Moves: 5 ]
+You drop the twine.
+
+> drop matches
+[ Edge of the Forest                                      Score: 0  Moves: 6 ]
+You drop the matches.
+
+> drop book
+[ Edge of the Forest                                      Score: 0  Moves: 7 ]
+You drop the book.
+
+> remove backpack
+[ Edge of the Forest                                      Score: 0  Moves: 8 ]
+You take off the backpack.
+
+> climb tree
+[ Near Top of Oak Tree                                    Score: 0  Moves: 9 ]
+You walk round the tree and find the best hand and footholds, then you begin to climb up the tree.
+
+You are sitting on a branch almost at the top of a very large oak tree. Far below though the thick foliage you can just see part of the forest floor.
+
+> move leaves
+[ Near Top of Oak Tree                                   Score: 0  Moves: 10 ]
+You move apart the foliage and notice a large bird's nest on a nearby branch.
+
+> get feather
+[ Near Top of Oak Tree                                   Score: 0  Moves: 11 ]
+As you take the feather from the large nest, the nest starts to slip off the branch, then it falls through the branches and lands on the forest floor below with a soft thud.
+
+> d
+[ Edge of the Forest                                     Score: 0  Moves: 12 ]
+  You are standing at the edge of the forest by an old oak tree. To the east
+  is a path through the forest. To the south can be seen a large hole in the
+  ground. Tall mountains are to the north and to the west. There is a winding
+  track to the west crossing the mountains winding back towards the castle.
+  The ground all around you is covered by a thick layer of forest debris.
+   A strong ball of twine is here.
+   A broken birds nest is here.
+   Some wooden matches are here.
+   A children's book is here.
+   There is a brown backpack here.
+
+> i
+[i -> inventory]
+[ Edge of the Forest                                     Score: 0  Moves: 13 ]
+You're carrying:
+   long feather
+
+> e
+[ Dull Forest Path                                       Score: 0  Moves: 14 ]
+You are standing on a rocky path within the forest. The path to the west leads to the forest edge. The trees are close together here, and a thick canopy prevents the sun's rays entering the area, making it rather dull.
+
+> look behind trees
+[ Dull Forest Path                                       Score: 0  Moves: 15 ]
+You look all about the trees but find nothing. Then just as you give up looking you notice a sturdy stick lying behind a small tree. You reach down behind the tree and pick it up. "Maybe it will come in handy" you think to yourself.
+
+> s
+[ Open Area                                              Score: 0  Moves: 16 ]
+  This area is covered with many rocks and boulders, and sparsely covered
+  with rough scrubby shrubs. The sun is shining brightly and its rays warm
+  the rocky surface, making this area quite warm. There is a narrow path
+  winding eastwards between the boulders and the scrubby shrubs.
+   There is a large black snake here sunbaking in the sun.
+
+> attack snake with stick
+[ Open Area                                              Score: 5  Moves: 17 ]
+You bring the stick crashing down on the snake's head. You hear a loud crunch, as the stick shatters the snake's skull. The black snake wriggles erratically for a few seconds, then lies motionless on the ground.
+
+> get snake
+[ Open Area                                              Score: 5  Moves: 18 ]
+You pick up the dead snake.
+
+> n
+[ Dull Forest Path                                       Score: 5  Moves: 19 ]
+You are standing on a rocky path within the forest. The path to the west leads to the forest edge. The trees are close together here, and a thick canopy prevents the sun's rays entering the area, making it rather dull.
+
+> n
+[ End of path at Cliff Face                              Score: 5  Moves: 20 ]
+  You are standing at the base of a cliff. The path to the south winds
+  back through trees into the forest. There are several footprints here.
+   The footprints stop at the base of the cliff.
+
+> push circle
+[ End of path at Cliff Face                              Score: 5  Moves: 21 ]
+You reach out your hand and press the red circle, and it lights up.
+
+> push octagon
+[ End of path at Cliff Face                              Score: 5  Moves: 22 ]
+You reach out your hand and press the yellow octagon, and it lights up.
+
+> push triangle
+[ End of path at Cliff Face                              Score: 5  Moves: 23 ]
+You reach out your hand and press the green triangle, and it lights up.
+
+> push square
+[ End of path at Cliff Face                              Score: 5  Moves: 24 ]
+You reach out your hand and press the blue square, and it lights up.
+
+> push oval
+[ End of path at Cliff Face                              Score: 5  Moves: 25 ]
+You reach out your hand and press the indigo oval, and it lights up. You hear a low rumble, which quickly turns to a very loud rumble as you watch a crack appear between the door and the cliff face. Slowly the crack widens until the door is open.
+
+> n
+[ Gloomy Passage                                        Score: 10  Moves: 26 ]
+You are standing just inside the stone doorway. A low passage leads north, or you can return to the forest by going south. It is pleasantly warm but a little bit damp in here.
+
+> n
+[ Hot and Misty Passage                                 Score: 10  Moves: 27 ]
+This is a large area filled with mist. The mist is very thick and it is hard to see. It is very warm and steamy, almost too warm you think, as you wipe your face with your hands. The walls are blackened as if they have been exposed to a great heat. You can just make out the passageways leading off the south, east, and west, a dark narrow passage leads north and a dark tunnel goes down.
+
+> e
+[ Sandy Passage                                         Score: 10  Moves: 28 ]
+You are in a small sandy passage that runs west and east. To the east you can hear the sound of water.
+
+> e
+[ Lake Shore                                            Score: 10  Moves: 29 ]
+You are standing on a wide sandy shore before a clear blue lake. The lake is to the east. There is a path running north and south parallel to the shore. The water is extremely clear and blue.
+
+> n
+[ Lake Shore                                            Score: 10  Moves: 30 ]
+You are standing at the north end of the lake. All around you cliffs extend upwards. The only path is the one to the south along the shore.
+
+> examine cliff
+[ Lake Shore                                            Score: 10  Moves: 31 ]
+As you look at the cliffs you notice a shovel in a narrow crevice within the cliff. You reach in and take it out.
+
+> s
+[ Lake Shore                                            Score: 10  Moves: 32 ]
+You are standing on a wide sandy shore before a clear blue lake. The lake is to the east. There is a path running north and south parallel to the shore. The water is extremely clear and blue.
+
+> s
+[ Lake Shore                                            Score: 10  Moves: 33 ]
+You are standing by the lake. To the south are large boulders blocking your way, and to the west there are tall rocky cliffs. The only path is the one to the north along the shore. The water is extremely blue and clear.
+
+> look behind boulders
+[ Lake Shore                                            Score: 10  Moves: 34 ]
+Your look behind several boulders and notice what looks like a piece of wood buried in the sand. Bending down, you pull it out and brush off the dry sand.
+
+> n
+[ Lake Shore                                            Score: 10  Moves: 35 ]
+You are standing on a wide sandy shore before a clear blue lake. The lake is to the east. There is a path running north and south parallel to the shore. The water is extremely clear and blue.
+
+> w
+[ Sandy Passage                                         Score: 10  Moves: 36 ]
+You are in a small sandy passage that runs west and east. To the east you can hear the sound of water.
+
+> w
+[ Hot and Misty Passage                                 Score: 10  Moves: 37 ]
+This is a large area filled with mist. The mist is very thick and it is hard to see. It is very warm and steamy, almost too warm you think, as you wipe your face with your hands. The walls are blackened as if they have been exposed to a great heat. You can just make out the passageways leading off the south, east, and west, a dark narrow passage leads north and a dark tunnel goes down.
+
+> w
+[ Small Chamber                                         Score: 10  Moves: 38 ]
+This is a small room to the west of the misty cave. The room is lit by candles up on an altar, and the room is filled with the smell of incense. There is a feeling of peace and tranquillity here.
+
+> pray
+[ Small Chamber                                         Score: 10  Moves: 39 ]
+You kneel down in front of the altar and pray.
+
+Time passes...
+A Tibetan Monk walks quietly into the room.
+
+> tell monk
+[ Small Chamber                                         Score: 15  Moves: 40 ]
+The Monk replies, "A few weeks ago during meditation I saw your mission in a vision. I know during this challenge you will have many obstacles to overcome, and if my vision is correct, the ending could be unusual. But this one thing I know - to continue on and find the jewels and the whereabouts of the Princess you will need this." The Monk then produces a torch from beneath his robe and hands it to you. "It will help you continue your quest."
+
+> e
+[ Hot and Misty Passage                                 Score: 15  Moves: 41 ]
+This is a large area filled with mist. The mist is very thick and it is hard to see. It is very warm and steamy, almost too warm you think, as you wipe your face with your hands. The walls are blackened as if they have been exposed to a great heat. You can just make out the passageways leading off the south, east, and west, a dark narrow passage leads north and a dark tunnel goes down.
+
+> i
+[i -> inventory]
+[ Hot and Misty Passage                                 Score: 15  Moves: 42 ]
+You're carrying:
+   long stick
+   tibetan torch
+   wooden paddle
+   long feather
+   dirty shovel
+   dead snake
+
+> s
+[ Gloomy Passage                                        Score: 15  Moves: 43 ]
+You are standing just inside the stone doorway. A low passage leads north, or you can return to the forest by going south. It is pleasantly warm but a little bit damp in here.
+
+> s
+[ End of path at Cliff Face                             Score: 15  Moves: 44 ]
+  You are standing at the base of a cliff. The path to the south winds
+  back through trees into the forest. There are several footprints here.
+   The footprints continue through the opening to the north.
+
+> s
+[ Dull Forest Path                                      Score: 15  Moves: 45 ]
+You are standing on a rocky path within the forest. The path to the west leads to the forest edge. The trees are close together here, and a thick canopy prevents the sun's rays entering the area, making it rather dull.
+
+> s
+[ Open Area                                             Score: 15  Moves: 46 ]
+This area is covered with many rocks and boulders, and sparsely covered with rough scrubby shrubs. The sun is shining brightly and its rays warm the rocky surface, making this area quite warm. There is a narrow path winding eastwards between the boulders and the scrubby shrubs.
+
+> e
+[ A Small Open Area                                     Score: 15  Moves: 47 ]
+This area is surrounded by rocks, boulders and rough shrubs on most sides. In the centre is a disused garden, almost unrecognisable as it has become overgrown with shrubs and weeds. The narrow path to the west leads back to the open area.
+
+> dig
+[ A Small Open Area                                     Score: 15  Moves: 48 ]
+You dig in the disused garden, and soon you come across an old carrot.
+
+> dig
+[ A Small Open Area                                     Score: 15  Moves: 49 ]
+You dig in the disused garden again, and find a clove of garlic.
+
+> get garlic
+[ A Small Open Area                                     Score: 15  Moves: 50 ]
+You pick up the clove of garlic.
+
+> w
+[ Open Area                                             Score: 15  Moves: 51 ]
+This area is covered with many rocks and boulders, and sparsely covered with rough scrubby shrubs. The sun is shining brightly and its rays warm the rocky surface, making this area quite warm. There is a narrow path winding eastwards between the boulders and the scrubby shrubs.
+
+> n
+[ Dull Forest Path                                      Score: 15  Moves: 52 ]
+You are standing on a rocky path within the forest. The path to the west leads to the forest edge. The trees are close together here, and a thick canopy prevents the sun's rays entering the area, making it rather dull.
+
+> w
+[ Edge of the Forest                                    Score: 15  Moves: 53 ]
+  You are standing at the edge of the forest by an old oak tree. To the east
+  is a path through the forest. To the south can be seen a large hole in the
+  ground. Tall mountains are to the north and to the west. There is a winding
+  track to the west crossing the mountains winding back towards the castle.
+  The ground all around you is covered by a thick layer of forest debris.
+   A strong ball of twine is here.
+   A broken birds nest is here.
+   Some wooden matches are here.
+   A children's book is here.
+   There is a brown backpack here.
+
+> get matches
+[ Edge of the Forest                                    Score: 15  Moves: 54 ]
+You pick up the wooden matches.
+
+> get book
+[ Edge of the Forest                                    Score: 15  Moves: 55 ]
+You pick up the children's book.
+
+> get twine
+[ Edge of the Forest                                    Score: 15  Moves: 56 ]
+You pick up the ball of twine.
+
+> light torch
+[ Edge of the Forest                                    Score: 15  Moves: 57 ]
+Using the matches you light the torch.
+
+> e
+[ Dull Forest Path                                      Score: 15  Moves: 58 ]
+You are standing on a rocky path within the forest. The path to the west leads to the forest edge. The trees are close together here, and a thick canopy prevents the sun's rays entering the area, making it rather dull.
+
+> n
+[ End of path at Cliff Face                             Score: 15  Moves: 59 ]
+  You are standing at the base of a cliff. The path to the south winds
+  back through trees into the forest. There are several footprints here.
+   The footprints continue through the opening to the north.
+
+> n
+[ Gloomy Passage                                        Score: 15  Moves: 60 ]
+You are standing just inside the stone doorway. A low passage leads north, or you can return to the forest by going south. It is pleasantly warm but a little bit damp in here.
+
+> n
+[ Hot and Misty Passage                                 Score: 15  Moves: 61 ]
+This is a large area filled with mist. The mist is very thick and it is hard to see. It is very warm and steamy, almost too warm you think, as you wipe your face with your hands. The walls are blackened as if they have been exposed to a great heat. You can just make out the passageways leading off the south, east, and west, a dark narrow passage leads north and a dark tunnel goes down.
+
+> drop paddle
+[ Hot and Misty Passage                                 Score: 15  Moves: 62 ]
+You drop the paddle.
+
+> drop shovel
+[ Hot and Misty Passage                                 Score: 15  Moves: 63 ]
+You drop the shovel.
+
+> drop stick
+[ Hot and Misty Passage                                 Score: 15  Moves: 64 ]
+You drop the stick.
+
+> drop snake
+[ Hot and Misty Passage                                 Score: 15  Moves: 65 ]
+You drop the snake.
+
+> drop feather
+[ Hot and Misty Passage                                 Score: 15  Moves: 66 ]
+You drop the feather.
+
+> drop book
+[ Hot and Misty Passage                                 Score: 15  Moves: 67 ]
+You drop the book.
+
+> drop twine
+[ Hot and Misty Passage                                 Score: 15  Moves: 68 ]
+You drop the twine.
+
+> d
+[ Hot Springs Cavern                                    Score: 15  Moves: 69 ]
+  The reason for all the mist above suddenly becomes very apparent. In the
+  middle of this room is a hot spring, that is releasing a great amount of
+  steam and mist. The mist is so thick here that you are soon covered with
+  water vapour. The hot spring exits through a large gap in the wall. You
+  hear an occasional low rumble below the ground, and with every rumble you
+  feel the floor vibrate.
+   A hammer is here. ( by the spring )
+
+> get hammer
+[ Hot Springs Cavern                                    Score: 15  Moves: 70 ]
+You pick up the iron hammer.
+
+> u
+[ Hot and Misty Passage                                 Score: 15  Moves: 71 ]
+  This is a large area filled with mist. The mist is very thick and it is
+  hard to see. It is very warm and steamy, almost too warm you think, as you
+  wipe your face with your hands. The walls are blackened as if they have been
+  exposed to a great heat. You can just make out the passageways leading off
+  the south, east, and west, a dark narrow passage leads north and a dark
+  tunnel goes down.
+   A strong ball of twine is here.
+   A long stick is lying here on the ground.
+   A wooden paddle is here.
+   A long feather is here.
+   A children's book is here.
+   A dirty shovel is here.
+   A dead black snake is here.
+
+> drop matches
+[ Hot and Misty Passage                                 Score: 15  Moves: 72 ]
+You drop the matches.
+
+> n
+[ Low Muddy Passage                                     Score: 15  Moves: 73 ]
+You are on your hands and knees in the mud. The passage runs north and south. To the north you can see what appears to be a cave. The mud is very thick and clings to you as you crawl through the passage.
+
+> n
+[ Muddy Cave                                            Score: 15  Moves: 74 ]
+  The passage widens here into a muddy cave. Huge piles of mud are everywhere.
+  Above you, flying about the cave, is a large and ugly-looking vampire bat.
+   A long stalactite is here.
+
+> get stalactite with hammer
+[ Muddy Cave                                            Score: 20  Moves: 75 ]
+With the hammer you chip away at the stalactite, and you soon remove it from the ceiling of the cave.
+
+> drop hammer
+[ Muddy Cave                                            Score: 20  Moves: 76 ]
+You drop the hammer.
+
+> s
+[ Low Muddy Passage                                     Score: 20  Moves: 77 ]
+You are on your hands and knees in the mud. The passage runs north and south. To the north you can see what appears to be a cave. The mud is very thick and clings to you as you crawl through the passage.
+
+> s
+[ Hot and Misty Passage                                 Score: 20  Moves: 78 ]
+  This is a large area filled with mist. The mist is very thick and it is
+  hard to see. It is very warm and steamy, almost too warm you think, as you
+  wipe your face with your hands. The walls are blackened as if they have been
+  exposed to a great heat. You can just make out the passageways leading off
+  the south, east, and west, a dark narrow passage leads north and a dark
+  tunnel goes down.
+   A strong ball of twine is here.
+   A long stick is lying here on the ground.
+   A wooden paddle is here.
+   A long feather is here.
+   Some wooden matches are here.
+   A children's book is here.
+   A dirty shovel is here.
+   A dead black snake is here.
+
+> drop stalactite
+[ Hot and Misty Passage                                 Score: 20  Moves: 79 ]
+You drop the stalactite.
+
+> n
+[ Low Muddy Passage                                     Score: 20  Moves: 80 ]
+You are on your hands and knees in the mud. The passage runs north and south. To the north you can see what appears to be a cave. The mud is very thick and clings to you as you crawl through the passage.
+
+> n
+[ Muddy Cave                                            Score: 20  Moves: 81 ]
+  The passage widens here into a muddy cave. Huge piles of mud are everywhere.
+  Above you, flying about the cave, is a large and ugly-looking vampire bat.
+   A hammer is here.
+
+> get hammer
+[ Muddy Cave                                            Score: 20  Moves: 82 ]
+You pick up the iron hammer.
+
+> s
+[ Low Muddy Passage                                     Score: 20  Moves: 83 ]
+You are on your hands and knees in the mud. The passage runs north and south. To the north you can see what appears to be a cave. The mud is very thick and clings to you as you crawl through the passage.
+
+> s
+[ Hot and Misty Passage                                 Score: 20  Moves: 84 ]
+  This is a large area filled with mist. The mist is very thick and it is
+  hard to see. It is very warm and steamy, almost too warm you think, as you
+  wipe your face with your hands. The walls are blackened as if they have been
+  exposed to a great heat. You can just make out the passageways leading off
+  the south, east, and west, a dark narrow passage leads north and a dark
+  tunnel goes down.
+   A strong ball of twine is here.
+   A long stick is lying here on the ground.
+   A wooden paddle is here.
+   A long feather is here.
+   A long stalactite is here.
+   Some wooden matches are here.
+   A children's book is here.
+   A dirty shovel is here.
+   A dead black snake is here.
+
+> get stalactite
+[ Hot and Misty Passage                                 Score: 20  Moves: 85 ]
+You pick up the long stalactite.
+
+> extinguish torch
+[ Hot and Misty Passage                                 Score: 20  Moves: 86 ]
+You blow the torch out.
+
+> drop garlic
+[ Hot and Misty Passage                                 Score: 20  Moves: 87 ]
+You drop the garlic.
+
+> get matches
+[ Hot and Misty Passage                                 Score: 20  Moves: 88 ]
+You pick up the wooden matches.
+
+> get paddle
+[ Hot and Misty Passage                                 Score: 20  Moves: 89 ]
+You pick up the wooden paddle.
+
+> get shovel
+[ Hot and Misty Passage                                 Score: 20  Moves: 90 ]
+You pick up the dirty shovel.
+
+> get stick
+[ Hot and Misty Passage                                 Score: 20  Moves: 91 ]
+You pick up the long stick.
+
+> get snake
+[ Hot and Misty Passage                                 Score: 20  Moves: 92 ]
+You pick up the dead snake.
+
+> get feather
+[ Hot and Misty Passage                                 Score: 20  Moves: 93 ]
+You pick up the long feather.
+
+> get book
+[ Hot and Misty Passage                                 Score: 20  Moves: 94 ]
+You pick up the children's book.
+
+> get twine
+[ Hot and Misty Passage                                 Score: 20  Moves: 95 ]
+You pick up the ball of twine.
+
+> s
+[ Gloomy Passage                                        Score: 20  Moves: 96 ]
+You are standing just inside the stone doorway. A low passage leads north, or you can return to the forest by going south. It is pleasantly warm but a little bit damp in here.
+
+> s
+[ End of path at Cliff Face                             Score: 20  Moves: 97 ]
+  You are standing at the base of a cliff. The path to the south winds
+  back through trees into the forest. There are several footprints here.
+   The footprints continue through the opening to the north.
+
+> s
+[ Dull Forest Path                                      Score: 20  Moves: 98 ]
+You are standing on a rocky path within the forest. The path to the west leads to the forest edge. The trees are close together here, and a thick canopy prevents the sun's rays entering the area, making it rather dull.
+
+> w
+[ Edge of the Forest                                    Score: 20  Moves: 99 ]
+  You are standing at the edge of the forest by an old oak tree. To the east
+  is a path through the forest. To the south can be seen a large hole in the
+  ground. Tall mountains are to the north and to the west. There is a winding
+  track to the west crossing the mountains winding back towards the castle.
+  The ground all around you is covered by a thick layer of forest debris.
+   A broken birds nest is here.
+   There is a brown backpack here.
+
+> s
+
+[ In a Large Pit                                       Score: 20  Moves: 100 ]
+You take several steps southwards and then jump into the pit. I hope you can find a way out.
+
+You can see the top of the pit above you. The sides are too crumbly to get a good grip. The pit is about 20 feet across and the bottom is sandy.
+
+> dig
+[ In a Large Pit                                       Score: 20  Moves: 101 ]
+You have dug a small hole in the sand.
+
+> dig
+[ In a Large Pit                                       Score: 20  Moves: 102 ]
+The hole is much larger now than it was.
+
+> dig
+[ In a Large Pit                                       Score: 20  Moves: 103 ]
+The sweat runs off your brow as you climb down into the hole and dig.
+
+> dig
+
+[ Dim Long Tunnel                                      Score: 20  Moves: 104 ]
+Suddenly the bottom of the hole gives way and you feel yourself falling, falling; down, down. With a thud you land in the area below. Luckily some of the sand fell before you and cushioned your fall.
+
+  You find yourself in a long tunnel. The tunnel is dim, and lit only by the
+  light coming through the hole in the ceiling. The sides of the tunnel
+  consist of wet sticky mud, and the roots of trees protrude through the damp
+  walls. You have a strange and uneasy feeling, but you can't put your finger
+  on why. Things seems just a bit unnatural for your liking. The tunnel runs
+  north and south. The south passage seems much steeper than the north.
+   A strong ball of twine is here.
+   A long stick is lying here on the ground.
+   A torch is here.
+   A hammer is here.
+   A wooden paddle is here.
+   A long feather is here.
+   A long stalactite is here.
+   Some wooden matches are here.
+   A children's book is here.
+   A dirty shovel is here.
+   A dead black snake is here.
+
+> get all
+[ Dim Long Tunnel                                      Score: 20  Moves: 105 ]
+You pick up the ball of twine.
+You pick up the long stick.
+You pick up the tibetan torch.
+You pick up the iron hammer.
+You pick up the wooden paddle.
+You pick up the long feather.
+You pick up the long stalactite.
+You pick up the wooden matches.
+You pick up the children's book.
+You pick up the dirty shovel.
+You pick up the dead snake.
+
+> drop shovel
+[ Dim Long Tunnel                                      Score: 20  Moves: 106 ]
+You drop the shovel.
+
+> n
+[ Dark Tunnel                                          Score: 20  Moves: 107 ]
+It is dark. You can't see anything.
+
+> light torch
+[ Dark Tunnel                                          Score: 20  Moves: 108 ]
+You fumble around in the dark and finally light your torch.
+
+Like the rest of the tunnel, this area seems to give you a strong uneasy feeling. Tree roots protrude through the sides of the tunnel walls.
+
+> examine roots
+[ Dark Tunnel                                          Score: 20  Moves: 109 ]
+Looking at the roots, you see something plastic caught among them. You grasp a corner and pull it out.
+
+> n
+[ Dark Tunnel                                          Score: 20  Moves: 110 ]
+After walking along the tunnel for a long time you find yourself at a dark tunnel end.
+
+You are at the northern end of the tunnel. Like the rest of the tunnel, this area seems to give you a strong uneasy feeling. The sides of the tunnel appear a little wider here, and to the north you can see what appears to be a huge cavern. Like the rest of the tunnel, tree roots protrude through the side of the tunnel. However, here the tunnel is almost blocked by them.
+
+> n
+[ The Cavern of the Dragon Queen                       Score: 20  Moves: 111 ]
+You are standing in the cavern of the Dragon Queen of the Underground. The room is lit by candles high up on the walls. The room is filled with large stalactites and stalagmites. They glisten in the light, reflecting rainbow colours onto the limestone walls. A huge throne sits in the middle of the cavern. There is a door on the north wall, and passages lead off to the south and west. A strong smell of smoke fills the room.
+
+> sit
+[ The Cavern of the Dragon Queen                       Score: 20  Moves: 112 ]
+As you go to sit on the throne the Dragon Queen enters. "Who are you?", she bellows. "What do you want?" she says, as she blows puffs of smoke in your direction.
+
+> give stalactite to queen
+[ The Cavern of the Dragon Queen                       Score: 25  Moves: 113 ]
+You give the stalactite to the Dragon Queen. "How do you know I collect stalactites?" she replies with delight, as she removes a ring from her clawed hand and gives it to you. "Wear this ring. It will protect you if you happen to come across my husband, the King. He is in a foul mood at present, and if he should see you he could do you harm and ask questions later. It will make you invisible, but only to him." With that she leaves the room.
+
+> wear ring
+[ The Cavern of the Dragon Queen                       Score: 25  Moves: 114 ]
+You put on the ring.
+
+> sit
+
+[ Sitting on the Queens Throne                         Score: 25  Moves: 115 ]
+It's a massive throne, but with an enormous heave ho, you manage to lift yourself onto the throne and sit down. You feel like a small child sitting in a grown up's chair.
+
+You are sitting on the throne of the Queen of the Underground. All around the room are stalactites and stalagmites.
+
+> push button
+
+You push the button. You hear loud snaps and crackles, and you are surrounded
+by a bright blue light. The light is so bright that you have to close your
+eyes. You feel a cool breeze, and your body becomes light. Suddenly it's
+quiet, the breeze stops, and you open your eyes.
+          --- HIT ANY KEY ---
+
+w
+
+[ Kings Private Chamber                                Score: 25  Moves: 116 ]
+  This is the private chamber of the Underground King. Even though there are
+  candles high up on the wall, the light it is somewhat dim. The dome ceiling
+  is covered in precious stones of all descriptions. Rich-looking tapestries
+  and a gilded framed mirror give this room a feeling of eloquence.
+   The Dragon King of the Underground is here sitting at his desk.
+
+> wait
+[ Kings Private Chamber                                Score: 25  Moves: 117 ]
+After a few minutes the King gets up from his desk, closes it, and walks out the room.
+
+> open desk
+[ Kings Private Chamber                                Score: 25  Moves: 118 ]
+You have opened the desk.
+Inside, you see the following:
+   An enormous diary is here. (Inside large desk)
+   A small coin is here. (Inside large desk)
+
+> get coin
+[ Kings Private Chamber                                Score: 25  Moves: 119 ]
+You pick up the small coin.
+
+> push mirror
+
+[ Warm Narrow Tunnel                                   Score: 25  Moves: 120 ]
+You reach out to touch the mirror, and your hand passes through its surface. You try to pull your hand back, but find yourself drawn into the mirror, and into a dark void.
+
+You get the feeling that you are falling and slowly spinning at the same time, then a few seconds later you land with a soft bump on some sand.
+
+  The tunnel feels comfortably warm here. It slopes down to the north and
+  continues eastwards into darkness. Far down the tunnel you hear low
+  rumbling sounds.
+   An ugly Troll is here
+
+> give hammer to troll
+[ Warm Narrow Tunnel                                   Score: 30  Moves: 121 ]
+You offer the hammer to the Troll. His eyes light up. "That's what I want!", he exclaims. "I left it down at the hot springs, but it had vanished when I went back to get it." He grabs the hammer and thrusts the handle of the axe into your hand, then wanders off.
+
+> n
+[ In Warm Cave                                         Score: 30  Moves: 122 ]
+  The cave is blocked here by a recent large cave-in.  Any further travel in
+  that direction is impossible. The only way out is the path up to the south.
+  It is very warm and a little misty in here.
+   An iron key is here. ( by the cave in )
+
+> get key
+[ In Warm Cave                                         Score: 30  Moves: 123 ]
+You pick up the iron key.
+
+> s
+[ Warm Narrow Tunnel                                   Score: 30  Moves: 124 ]
+The tunnel feels comfortably warm here. It slopes down to the north and continues eastwards into darkness. Far down the tunnel you hear low rumbling sounds.
+
+> e
+[ Underground at Bridge                                Score: 30  Moves: 125 ]
+  This is the west end of a very long bridge. The bridge is made out of old
+  wooden boards. The boards under your feet could be somewhat unstable. Far
+  below you is a very fast-flowing river. Steam rises from the river, making
+  it warm here.
+   An ugly Troll is here working on the bridge.
+
+> tell troll
+[ Underground at Bridge                                Score: 30  Moves: 126 ]
+As you talk to the Troll he takes an amulet from his pocket and hands it to you. "Wear this, Sir, it will get you across the bridge. I hope to have the bridge finished soon. If I had not misplaced my hammer it would have been repaired much earlier. Come back later for a chat when I am not so busy."
+
+> wear amulet
+[ Underground at Bridge                                Score: 30  Moves: 127 ]
+You put on the amulet.
+
+> e
+
+[ Underground at Bridge                                Score: 30  Moves: 128 ]
+You walk across the bridge. As you reach the other side you stumble on a loose plank. You are OK, but your hand catches the chain of the amulet and the chain breaks. The amulet slips from around your neck and falls through a crack in the bridge, where it is lost for ever.
+
+Well at least it got you across the bridge. It looks like the amulet has lost its luck too.
+
+This is the east end of a very long bridge. The bridge is made out of old wooden boards. The boards under your feet could be somewhat unstable. Far below you is a very fast-flowing river. Steam rises from the river, making it warm here.
+
+> e
+[ The Cavern of the Dragon Queen                       Score: 30  Moves: 129 ]
+  You are standing in the cavern of the Dragon Queen of the Underground. The
+  room is lit by candles high up on the walls. The room is filled with large
+  stalactites and stalagmites. They glisten in the light, reflecting rainbow
+  colours onto the limestone walls. A huge throne sits in the middle of the
+  cavern. There is a door on the north wall, and passages lead off to the
+  south and west. A strong smell of smoke fills the room.
+   A young and cheeky Dragon Prince is here.
+
+> tickle prince with feather
+[ The Cavern of the Dragon Queen                       Score: 35  Moves: 130 ]
+With the feather you tickle the Dragon Prince. He begins to laugh and laugh. "Oh stop!" he says. "Oh please stop!" He begins to giggle. "You  can go now, I haven't had so much fun for ages, but may I have the feather?", he asks. You quickly hand the feather over before the Dragon Prince changes his mind. He takes the feather. "I'm off now to find my little sister, oh what fun I will have." He tickles your face with the feather and leaves the room.
+
+> s
+[ Dark Tunnel                                          Score: 35  Moves: 131 ]
+You are at the northern end of the tunnel. Like the rest of the tunnel, this area seems to give you a strong uneasy feeling. The sides of the tunnel appear a little wider here, and to the north you can see what appears to be a huge cavern. Like the rest of the tunnel, tree roots protrude through the side of the tunnel. However, here the tunnel is almost blocked by them.
+
+> s
+[ Dark Tunnel                                          Score: 35  Moves: 132 ]
+Like the rest of the tunnel, this area seems to give you a strong uneasy feeling. Tree roots protrude through the sides of the tunnel walls.
+
+> s
+[ Dim Long Tunnel                                      Score: 35  Moves: 133 ]
+  You find yourself in a long tunnel. The tunnel is dim, and lit only by the
+  light coming through the hole in the ceiling. The sides of the tunnel
+  consist of wet sticky mud, and the roots of trees protrude through the damp
+  walls. You have a strange and uneasy feeling, but you can't put your finger
+  on why. Things seems just a bit unnatural for your liking. The tunnel runs
+  north and south. The south passage seems much steeper than the north.
+   A dirty shovel is here.
+
+> s
+[ Dark Tunnel                                          Score: 35  Moves: 134 ]
+Like the rest of the tunnel, tree roots protrude through the sides of the tunnel. It's a little bit drier here. The tunnel slopes up to the south and down to the north.
+
+> s
+[ Dark Tunnel Bend                                     Score: 35  Moves: 135 ]
+This is the southern end of a dark tunnel. The tunnel slopes down to the north, and also turns sharply to the northeast. Unlike the rest of the tunnel very few tree roots protrude through the walls here, and it is much dryer.
+
+> extinguish torch
+[ Dark Tunnel Bend                                     Score: 35  Moves: 136 ]
+You blow the torch out.
+
+> light torch
+[ Dark Tunnel Bend                                     Score: 35  Moves: 137 ]
+You fumble around in the dark and finally light your torch.
+
+This is the southern end of a dark tunnel. The tunnel slopes down to the north, and also turns sharply to the northeast. Unlike the rest of the tunnel very few tree roots protrude through the walls here, and it is much dryer.
+
+> ne
+[ Cliff Top End                                        Score: 35  Moves: 138 ]
+You are standing on top of a cliff. Far below you is the surface of the lake lapping at the base of the cliff. Looking east across the lake you can see a sandy bank on the other side. There are tall rocky outcrops in all other directions. The only way out seems to be the way you came, through the opening in the rocks to the southwest.
+
+> open bag
+[ Cliff Top End                                        Score: 35  Moves: 139 ]
+You have opened the bag.
+
+> put book in bag
+[ Cliff Top End                                        Score: 35  Moves: 140 ]
+You place the book in the bag.
+
+> put matches in bag
+[ Cliff Top End                                        Score: 35  Moves: 141 ]
+You place the matches in the bag.
+
+> close bag
+[ Cliff Top End                                        Score: 35  Moves: 142 ]
+You have closed the bag.
+
+> i
+[i -> inventory]
+[ Cliff Top End                                        Score: 35  Moves: 143 ]
+You're carrying:
+   ball of twine
+   long stick
+   battle axe
+   tibetan torch
+   wooden paddle
+   iron key
+   small coin
+   freezer bag
+   dead snake
+You're wearing:
+   ruby ring
+
+> jump
+
+[ In Lake                                              Score: 35  Moves: 144 ]
+Taking a running leap, you jump off the cliff. Your body sails through the air and plummets to the water at an alarming rate. Not knowing what awaits you at the bottom, you hit the surface of the lake with an enormous splash. As you hit the water your torch sputters and goes out.
+
+You are currently up to your neck in water that is surprisingly warm. You look around, and see the lake stretching to the horizon to the north. To the southwest is a thin strip of beach.
+
+> sw
+[ Narrow Beach                                         Score: 35  Moves: 145 ]
+You swim towards the shore and climb out of the lake.
+
+You find yourself on a thin strip of beach. All around you are tall cliffs, except to the east where there is the lake. From here you can see the top of the cliff that you jumped off. A small forest of trees is to the south, and there is a small cave in the cliff to the west. Across the lake to the east you can just make out the shoreline on the other side.
+
+> i
+[i -> inventory]
+[ Narrow Beach                                         Score: 35  Moves: 146 ]
+You're carrying:
+   ball of twine
+   long stick
+   battle axe
+   tibetan torch
+   wooden paddle
+   iron key
+   small coin
+   freezer bag
+   dead snake
+You're wearing:
+   ruby ring
+
+> chop trees
+[ Narrow Beach                                         Score: 40  Moves: 147 ]
+You set to work chopping down some trees. The cliffs ring with the sound of your axe biting into the trunks. Soon you have a small pile of logs.
+
+> build raft
+[ Narrow Beach                                         Score: 45  Moves: 148 ]
+Using the long twine and logs you set to work to make a raft. After a short time tying logs and twine together, the raft is finished.
+
+> open bag
+[ Narrow Beach                                         Score: 45  Moves: 149 ]
+You have opened the bag.
+Inside, you see the following:
+   wooden matches
+   children's book
+
+> get matches
+[ Narrow Beach                                         Score: 45  Moves: 150 ]
+You pick up the wooden matches.
+
+> get book
+[ Narrow Beach                                         Score: 45  Moves: 151 ]
+You pick up the children's book.
+
+> launch raft
+[ East Bank                                            Score: 45  Moves: 152 ]
+With much effort you push the raft down to the edge of the water, then pushing the raft into the water, you climb aboard.  You start paddling across the lake and soon reach the bank on the other side. You go ashore and drag the raft onto dry land.
+
+  You are on the east bank of the lake. To the west of you is the lake, and a
+  foreboding path goes into the forest to the east.
+   A wooden raft is here.
+   An angry crocodile is here.
+
+> throw snake at crocodile
+[ East Bank                                            Score: 50  Moves: 153 ]
+You throw the dead snake to the crocodile. He grabs the dead snake, and with his prize in his huge jaws slips quietly back into the lake.
+
+> e
+[ Path End                                             Score: 50  Moves: 154 ]
+This is a foreboding path in the middle of a dark forest. To the north of you is a door built into the face of the cliff. The path continues west back to the beach.
+
+> unlock door with key
+[ Path End                                             Score: 55  Moves: 155 ]
+As you insert the iron key into the lock on the door you hear a "click." A few seconds later the door swings open, revealing a passage to the north.
+
+> n
+[ Cold Cold Underground Passage                        Score: 55  Moves: 156 ]
+You are in a dark underground passage. It seems strangely cold here. The very cold passage is dimly lit by candles high up on the walls.
+
+> lotus
+[ Cold Cold Underground Passage                        Score: 60  Moves: 157 ]
+Holding the coin you say the word Lotus.
+
+The coin starts to vibrate. It slips from your hand and rolls to the east wall, where it mysteriously disappears. Then a small opening appears in the wall. As you watch, the opening becomes bigger, a gust of cold air rushes out through it and past you. Soon the it has become a large opening.
+
+> n
+[ Cold Passage Bend                                    Score: 60  Moves: 158 ]
+  You are in a cold underground passage. It is dimly lit by candles
+   high on the walls. There is a strong metal door here.
+   A Guard is here, standing by the door to the west.
+
+> give book to guard
+[ Cold Passage Bend                                    Score: 65  Moves: 159 ]
+The Guard accepts the gift. He opens the book, glances at a few pages and begins to laugh, and laugh, and laugh, till you think that he might burst. Then he unlocks and opens the door on the west wall, removes a silver key from the ring of keys, and throws it to you. "Good book, Sir. It's just made my day," he says as he leaves the room. You can hear his laughter echoing through the passage as he wanders away.
+
+> w
+[ Underground Passage                                  Score: 65  Moves: 160 ]
+  You are in an underground passage. It is dimly lit by candles
+   high on the walls. The door is open, revealing the passage beyond.
+
+> w
+
+[ Underground Passage                                  Score: 65  Moves: 161 ]
+As you walk along the passage you can hear someone crying. The sobbing seems to be coming from behind a door on the north wall. You stop in front of the door and listen. You hear the voice of the Princess.
+
+"Oh Lancelot! What are we going to do? If we had not tried to elope we might not be in this mess," she sobs. "Don't worry, Sabina, I'll think of something," is the reply. "How did we know that the Underground King would try to take your father's jewels when we were leaving the castle?", he adds.
+
+On hearing them speak your heart sinks. You always knew she had eyes for another. But you must complete your mission even if your heart is broken, and your dreams are shattered.
+
+You are in an underground passage dimly lit by candles high up on the walls. A door is to the north, and a passageway continues east and west.
+
+> unlock door with silver key
+[ Underground Passage                                  Score: 65  Moves: 162 ]
+With the key you unlock the door, and with a squeak the door swings open.
+
+> n
+[ Cold Underground Cell                                Score: 65  Moves: 163 ]
+The Princess looks up as you enter. Recognising you as one of her father's trusted knights she smiles.
+
+"Oh! I'm so glad you have found us" she says, as she glances at Lancelot and squeezes his hand.
+
+  The room is lit by one candle up on the wall. It is very cold and rather
+  depressing in here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> look
+[ Cold Underground Cell                                Score: 65  Moves: 164 ]
+  The room is lit by one candle up on the wall. It is very cold and rather
+  depressing in here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> s
+[ Underground Passage                                  Score: 65  Moves: 165 ]
+  You are in an underground passage dimly lit by candles high up on the
+  walls. A door is to the north, and a passageway continues east and west.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> w
+[ Warm Passage Bend                                    Score: 65  Moves: 166 ]
+  You are in an underground passage bend. It is dimly lit by candles high
+  above on the passage walls. It is warm in here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> n
+[ Kings Private Chamber                                Score: 65  Moves: 167 ]
+  This is the private chamber of the Underground King. Even though there are
+  candles high up on the wall, the light it is somewhat dim. The dome ceiling
+  is covered in precious stones of all descriptions. Rich-looking tapestries
+  and a gilded framed mirror give this room a feeling of eloquence.
+      An enormous diary is here. (Inside large desk)
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> light torch
+[ Kings Private Chamber                                Score: 65  Moves: 168 ]
+Using the matches you light the torch.
+
+> push mirror
+
+[ Warm Narrow Tunnel                                   Score: 65  Moves: 169 ]
+You reach out to touch the mirror, your hand passes through its surface. You find yourself drawn into the mirror, and into a dark void.
+
+You get the feeling that you are falling, slowly spinning at the same time, then a few seconds later you land with a soft bump on some sand. Two figures slowly materialise before your eyes. It's Sabina and Lancelot.
+
+Picking yourself up, you hear the Princess's voice.
+
+"Oh Lancelot, what happened?", she cries. "I think we've been transported to some place, my darling," he says as he helps her up.
+
+  The tunnel feels comfortably warm here. It slopes down to the north and
+  continues eastwards into darkness. Far down the tunnel you hear low
+  rumbling sounds.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> e
+[ Underground at Bridge                                Score: 65  Moves: 170 ]
+  This is the west end of a very long bridge. The bridge is made out of old
+  wooden boards. The boards under your feet could be somewhat unstable. Far
+  below you is a very fast-flowing river. Steam rises from the river, making
+  it warm here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+   An ugly Troll is here resting by the bridge.
+
+> tell troll
+[ Underground at Bridge                                Score: 70  Moves: 171 ]
+"I'm glad you came back. There is something I found when I was fixing the bridge." He hands you the amulet. "I found it when I replaced some planks at the other end. Luckily it got caught on an old nail, it almost fell in the river. I have also repaired its chain. There was something else I was going to say.  Oh bother, I've forgotten it again. It was about a knight I met recently. Now, let me think," he says, taking a drink from his bottle. "What's his name, Sir J, um, Sir J... It's on the tip of my tongue, nope, can't remember, sorry. Thought you might have known him. Anyway, must be off, the missus will have tea ready." Getting up, he staggers off over the bridge.
+
+> wear amulet
+[ Underground at Bridge                                Score: 70  Moves: 172 ]
+You put on the amulet.
+
+> e
+
+[ Underground at Bridge                                Score: 70  Moves: 173 ]
+You walk across the bridge to the other side of the river.
+
+  This is the east end of a very long bridge. The bridge is made out of old
+  wooden boards. The boards under your feet could be somewhat unstable. Far
+  below you is a very fast-flowing river. Steam rises from the river, making
+  it warm here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> e
+[ The Cavern of the Dragon Queen                       Score: 70  Moves: 174 ]
+  You are standing in the cavern of the Dragon Queen of the Underground. The
+  room is lit by candles high up on the walls. The room is filled with large
+  stalactites and stalagmites. They glisten in the light, reflecting rainbow
+  colours onto the limestone walls. A huge throne sits in the middle of the
+  cavern. There is a door on the north wall, and passages lead off to the
+  south and west. A strong smell of smoke fills the room.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> sit
+
+[ Sitting on the Queens Throne                         Score: 70  Moves: 175 ]
+With an enormous heave ho, you manage to lift yourself on to the throne, and sit down. The Princess and Lancelot follow you.
+
+  You are sitting on the throne of the Queen of the Underground.
+  All around the room are stalactites and stalagmites.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> push button
+
+You push the button. You hear loud snaps and crackles, and the Princess screaming. You are then surrounded by a bright blue light. The light is so bright that you have to close your eyes. You feel a cool breeze, and your body feels light. Suddenly all is quiet, the breeze stops, and you open your eyes. You see the Princess holding on to Lancelot. They both look pale. "Boy! That was something, Arthur", says Lancelot, as the colour begins to return to their faces.
+
+[Press any key...]
+
+[ Kings Private Chamber                                Score: 70  Moves: 176 ]
+  This is the private chamber of the Underground King. Even though there are
+  candles high up on the wall, the light it is somewhat dim. The dome ceiling
+  is covered in precious stones of all descriptions. Rich-looking tapestries
+  and a gilded framed mirror give this room a feeling of eloquence.
+      An enormous diary is here. (Inside large desk)
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> s
+[ Warm Passage Bend                                    Score: 70  Moves: 177 ]
+  You are in an underground passage bend. It is dimly lit by candles high
+  above on the passage walls. It is warm in here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> e
+[ Underground Passage                                  Score: 70  Moves: 178 ]
+  You are in an underground passage dimly lit by candles high up on the
+  walls. A door is to the north, and a passageway continues east and west.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> e
+[ Underground Passage                                  Score: 70  Moves: 179 ]
+  You are in an underground passage. It is dimly lit by candles
+   high on the walls. The door is open, revealing the passage beyond.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> e
+[ Cold Passage Bend                                    Score: 70  Moves: 180 ]
+  You are in a cold underground passage. It is dimly lit by candles
+   high on the walls. The door is open, revealing the passage beyond.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> s
+[ Cold Cold Underground Passage                        Score: 70  Moves: 181 ]
+As you enter this part of the tunnel the Princess comments: "Lancelot, it's very cold just here, don't you think?  Almost like the south pole?" Sir Lancelot nods and holds the Princess closer to keep her warm.
+
+  You are in a dark underground passage. It seems strangely cold here.
+  The very cold passage is dimly lit by candles high up on the walls.
+   There is a large opening on the east wall of the passage.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> drop axe
+[ Cold Cold Underground Passage                        Score: 70  Moves: 182 ]
+You drop the axe.
+
+> drop paddle
+[ Cold Cold Underground Passage                        Score: 70  Moves: 183 ]
+You drop the paddle.
+
+> drop iron key
+[ Cold Cold Underground Passage                        Score: 70  Moves: 184 ]
+You drop the key.
+
+> drop silver key
+[ Cold Cold Underground Passage                        Score: 70  Moves: 185 ]
+You drop the key.
+
+> drop matches
+[ Cold Cold Underground Passage                        Score: 70  Moves: 186 ]
+You drop the matches.
+
+> drop bag
+[ Cold Cold Underground Passage                        Score: 70  Moves: 187 ]
+You drop the bag.
+
+> remove ring
+[ Cold Cold Underground Passage                        Score: 70  Moves: 188 ]
+You take off the ring.
+
+> i
+[i -> inventory]
+[ Cold Cold Underground Passage                        Score: 70  Moves: 189 ]
+You're carrying:
+   long stick
+   tibetan torch
+You're wearing:
+   gold amulet
+
+> d
+[ Very Cold Sloping Passage                            Score: 70  Moves: 190 ]
+  You are in a dark underground sloping passage. It seems unusually cold
+  here. The walls are icy and the ground is very slippery.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> d
+[ Very Cold Sloping Passage                            Score: 70  Moves: 191 ]
+"Oh no! It's freezing here," says the Princess. "Do we have to go down here?" "Yes, it's freezing," interrupts Lancelot, holding the Princess even closer.
+
+Do you want us to come or wait, Arthur?
+
+> wait
+[ Very Cold Sloping Passage                            Score: 70  Moves: 192 ]
+"Go back to the passages above and wait," you reply. The Princess and Lancelot walk back to the passage above.
+
+> d
+
+[ Underground Ice Cave                                 Score: 70  Moves: 193 ]
+With the aid of the stick you slowly work your way down the slippery passageway.
+
+  You are in a dark underground ice cave. It is extremely cold in here.
+  The light of your torch reflects brightly off the icy walls of the cave.
+   On the ground you see a long length of rope.
+   A small coin is here.
+   A treasure chest is here. ( in the corner )
+
+> put hook on chest
+[ Underground Ice Cave                                 Score: 70  Moves: 194 ]
+You put the hook on the handle of the chest.
+
+> get loop
+[ Underground Ice Cave                                 Score: 70  Moves: 195 ]
+You pick up the rope end with loop.
+
+> u
+[ Very Cold Sloping Passage                            Score: 70  Moves: 196 ]
+You walk u the slippery passage with the aid of the stick, dragging the rope with you.
+
+You are in a dark underground sloping passage. It seems unusually cold here. The walls are icy and the ground is very slippery.
+
+> u
+[ Cold Cold Underground Passage                        Score: 70  Moves: 197 ]
+  You are in a dark underground passage. It seems strangely cold here.
+  The very cold passage is dimly lit by candles high up on the walls.
+   There is a large opening on the east wall of the passage.
+   An old axe is here.
+   A wooden paddle is here.
+   An iron key is here.
+   A ruby ring is here.
+   Some wooden matches are here.
+   A silver key is here
+   There is a disused plastic freezer bag here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> pull loop
+[ Cold Cold Underground Passage                        Score: 80  Moves: 198 ]
+You pull, and pull, then Lancelot decides to give a helping hand. He grabs hold of the rope and together you pull. It takes some time but finally you manage to get the rope and the chest up the slippery slope. Lancelot removes the rope from the chest. "It's my father's jewels!", cries Sabina, as you and Lancelot take a breather.
+
+> drop stick
+[ Cold Cold Underground Passage                        Score: 80  Moves: 199 ]
+You drop the stick.
+
+> drop torch
+[ Cold Cold Underground Passage                        Score: 80  Moves: 200 ]
+You drop the torch and it goes out.
+
+> get paddle
+[ Cold Cold Underground Passage                        Score: 80  Moves: 201 ]
+You pick up the wooden paddle.
+
+> get chest
+[ Cold Cold Underground Passage                        Score: 80  Moves: 202 ]
+As you bend down to pick up the heavy chest, Lancelot interrupts, and says "I'll give you a hand with that, Sir Arthur." He bends downs and picks up the other end of the chest.
+
+> drop loop
+[ Cold Cold Underground Passage                        Score: 80  Moves: 203 ]
+You drop the end of the rope.
+
+> s
+[ Path End                                             Score: 80  Moves: 204 ]
+  This is a foreboding path in the middle of a dark forest. To the north of
+  you is a door built into the face of the cliff. The path continues west
+  back to the beach.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> w
+[ East Bank                                            Score: 80  Moves: 205 ]
+  You are on the east bank of the lake. To the west of you is the lake, and a
+  foreboding path goes into the forest to the east.
+   A wooden raft is here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> put chest on raft
+[ East Bank                                            Score: 80  Moves: 206 ]
+Sir Lancelot helps you to put the chest on the raft. You place the chest on the raft.
+
+> launch raft
+Together you and Lancelot push the raft down to the edge of the water, and Lancelot helps Sabina aboard. Then you both push the raft into the water and climb aboard. "Oh, Lancelot, will we be all right?", cries the Princess as you start paddling across the lake. "It's the only way home, my darling," replies Lancelot, as he holds her tight.
+
+With the extra weight on board it takes more time to paddle across the lake, but soon you reach the bank on the other side. You and Lancelot go ashore and drag the raft on to the bank. Then Lancelot helps the relieved Princess off the raft and on to dry land.
+
+[Press any key...]
+
+[ Narrow Beach                                         Score: 80  Moves: 207 ]
+  You find yourself on a thin strip of beach. All around you are tall cliffs,
+  except to the east where there is the lake. From here you can see the top
+  of the cliff that you jumped off. A small forest of trees is to the south,
+  and there is a small cave in the cliff to the west. Across the lake to the
+  east you can just make out the shoreline on the other side.
+   A wooden raft is here.
+   A treasure chest is here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> get chest
+[ Narrow Beach                                         Score: 80  Moves: 208 ]
+As you bend down to pick up the heavy chest, Lancelot interrupts, and says "I'll give you a hand with that, Sir Arthur." He bends downs and picks up the other end of the chest.
+
+> w
+[ Secret Cave                                          Score: 80  Moves: 209 ]
+  This is a very small cave carved into the face of the cliff. Rocky walls
+  have been worn smooth. There is some graffiti on the walls. The floor of
+  the cave is covered with soft powdery white sand.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> move sand
+[ Secret Cave                                          Score: 80  Moves: 210 ]
+You move some of the sand and discover a large silver metal disc.
+
+> stand on disc
+[ Secret Cave                                          Score: 80  Moves: 211 ]
+You step on the disc, then Sir Lancelot and Princess Sabina follow.
+
+> home
+
+[ Edge of the Forest                                   Score: 80  Moves: 212 ]
+As you say the word "HOME" the area around you seems to shift...
+
+A few seconds later you find yourself in familiar surroundings.
+
+  You are standing at the edge of the forest by an old oak tree. To the east
+  is a path through the forest. To the south can be seen a large hole in the
+  ground. Tall mountains are to the north and to the west. There is a winding
+  track to the west crossing the mountains winding back towards the castle.
+  The ground all around you is covered by a thick layer of forest debris.
+   A broken birds nest is here.
+   There is a brown backpack here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> w
+
+[ Palace Courtyard                                     Score: 80  Moves: 213 ]
+You all walk out of the forest and along a dusty path through the hills
+towards the castle of the Kingdom of Cameless.
+  Time Passes.....
+You arrive at the gates to the castle. On entering the gateway you see the
+King looking very sad indeed, pacing up and down in the courtyard.
+
+He looks up as you all approach. The Princess runs to her father and gives him a hug, and begins to tell him what happened; how you rescued her and Lancelot, found the stolen jewels, and discovered a traitor among his men.
+
+  You are standing in the courtyard of the palace.
+   The King of Cameless is here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> look
+[ Palace Courtyard                                     Score: 80  Moves: 214 ]
+  You are standing in the courtyard of the palace.
+   The King of Cameless is here.
+   The Princess Sabina is here.
+   Sir Lancelot is here with the Princess.
+
+> tell king
+[ Palace Courtyard                                     Score: 80  Moves: 215 ]
+The King walks over to you and shakes your hand. "Well done, Sir Arthur! Thank you for bringing the jewels and my lovely daughter home. I am sorry that I can't give you my daughter's hand in marriage as I promised. As you can see, Sir Lancelot and Sabina are in love, but I will give you some of the jewels in return for your bravery, and a large plot of land in the west of my kingdom. There is one thing I would like to know. The Princess says that there is a traitor among my knights. Can you tell me his name?"
+
+> answer john
+
+[ Palace Courtyard                                     Score: 90  Moves: 216 ]
+"Sir John," you reply.
+
+"I knew there was something strange about Sir John", adds the King. "Guards," he calls, "go and find Sir John, and bring him to my chamber." He then turns to Sir Lancelot and shakes his hand. "Welcome to the family, Lancelot. Well, come on in and celebrate. Come on, Sir Arthur. I bet you could do with a drink too." You follow them all into the castle.
+
+No wedding for you, no beautiful Princess, but at least you will be a little richer than when you started, in more ways than one,
+
+Win some, lose some. Such is life.
+
+Now type SCORE..
+
+> score
+
+***** You have won! *****
+
+Your score is 90 (out of 90 possible).
+You have visited 44 locations (out of 47 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

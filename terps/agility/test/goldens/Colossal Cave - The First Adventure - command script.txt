@@ -1,0 +1,308 @@
+
+
+in
+get lamp
+get keys
+xyzzy
+light lamp
+e
+get cage
+w
+w
+w
+get bird
+e
+e
+get rod
+w
+w
+w
+d
+w
+inventory
+z
+inventory
+z
+inventory
+z
+inventory
+z
+get axe
+inventory
+wave rod
+w
+get diamonds
+e
+e
+s
+get nugget
+n
+d
+release bird
+drop cage
+drop rod
+kill dwarf with axe
+drop rod
+s
+get jewelry
+n
+w
+get coins
+e
+n
+get silver
+n
+plugh
+drop all
+get lamp
+get keys
+# second trip
+get axe
+get food
+get bottle
+plugh
+s
+s
+sw
+w
+attack dragon
+y
+get rug
+n
+d
+n
+w
+w
+w
+d
+water plant
+u
+w
+u
+n
+n
+fill bottle
+s
+s
+d
+s
+d
+water plant
+u
+e
+d
+fill bottle
+u
+w
+d
+climb stalk
+w
+get eggs
+n
+oil door
+n
+get trident
+drop bottle
+w
+d
+se
+get vase
+se
+e
+get pillow
+w
+ne
+s
+u
+s
+e
+e
+n
+n
+kill dwarf with axe
+n
+plugh
+kill dwarf with axe
+plugh
+drop pillow
+drop vase
+drop eggs
+drop rug
+plugh
+plover
+ne
+get pyramid
+s
+plover
+plugh
+drop pyramid
+plugh
+drop keys
+drop food
+drop trident
+drop axe
+plover
+drop lamp
+get emerald
+w
+drop emerald
+e
+get lamp
+plover
+get axe
+get keys
+get food
+get trident
+s
+s
+sw
+w
+n
+d
+n
+w
+nw
+n
+w
+get emerald
+nw
+s
+se
+ne
+e
+n
+open clam
+d
+d
+get pearl
+u
+u
+s
+e
+get magazine
+e
+kill dwarf with axe
+e
+drop magazine
+look
+n
+look
+w
+s
+u
+s
+e
+e
+n
+n
+plugh
+drop emerald
+drop pearl
+drop trident
+xyzzy
+w
+w
+w
+d
+w
+w
+w
+s
+w
+e
+get chest
+get diamonds
+w
+n
+n
+e
+e
+e
+kill dwarf with axe
+e
+d
+n
+n
+plugh
+drop chest
+drop diamonds
+get emerald
+plugh
+s
+s
+sw
+w
+n
+d
+n
+w
+nw
+w
+sw
+sw
+look
+ne
+throw emerald
+ne
+ne
+e
+ne
+e
+get spices
+w
+w
+s
+se
+s
+e
+feed bear
+unlock chain
+unlock chain
+get chain
+get bear
+w
+n
+n
+w
+w
+sw
+release bear
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+get lamp
+sw
+look
+get rod
+ne
+drop rusty rod
+sw
+blast

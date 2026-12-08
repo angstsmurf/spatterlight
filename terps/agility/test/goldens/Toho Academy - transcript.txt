@@ -1,0 +1,517 @@
+
+Loading game...
+
+    +-----------------------------------------------------------------+
+    |  A PLAIN AND ORDINARY DAY AT TOHO ACADEMY, HOME OF THE STRANGE  |
+    |                                                                 |
+    |       Game written, characters and situations created by        |
+    |                          Simon Barber                           |
+    |                                                                 |
+    |   (But let loose on an unsuspecting world as shareware . All    |
+    | responsibility for what you may or may not choose to do here is |
+    |                    ENTIRELY YOUR FAULT !!!                      |
+    |                           so there).                            |
+    |                                                                 |
+    |                    TOHO ACADEMY VERSION 2.11                    |
+    |                         September 1993                          |
+    +-----------------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the gamex
+
+The sound of running footsteps outside thunders in your poor aching
+head. As you open your eyes, you instantly regret it. This is NOT the
+best way to start your first day at TOHO ACADEMY!
+    You arrived yesterday, a week before the new term is due to start.
+Only a few people are here yet; it's the last days of their holidays
+and they're making the most of it. Dimly you remember being introduced
+to about a dozen other students - it all seems very hazy (possibly you
+shouldn't mix saki and absinthe on an empty stomach.) But you do
+remember being invited back by a friendly vixen - it seems most of the
+rooms aren't ready yet.
+    As you struggle to your feet and try to focus, you also remember
+hearing some sort of sirens a while ago. But there is nothing
+happening right now - and nobody around to ask. As you turn on the
+light switch, nothing happens. The power is off; luckily it's already
+getting light outside.
+          --- HIT ANY KEY ---
+
+[ Suzuko's room                                          Score: 0    7:02 am ]
+
+Suzuko's room
+With a sorely pounding head, you manage to force your eyes open. At
+least you did manage to find a bed of sorts before collapsing; right now
+you are lying on a thin red Futon, on the floor of a narrow room lit by
+a single window.
+   There is a small bookcase fixed to the wall.
+   There is a well-worn multi-lingual dictionary here. ( on the bookcase )
+   A plain locker.
+  The red futon is still warm, and seems to have no other scents than
+  your own on it (You breathe a sigh of relief.)
+   A thick green cotton-padded mattress. ( on the floor. )
+   A half-length mirror. ( on door )
+   A window looking Westwards.
+   A hand-written message. ( on bookcase )
+
+  Illustrations:   scene  door-mounted mirror  closed window
+
+> e
+[ South end of corridor                                  Score: 0    2:34 pm ]
+
+South end of corridor
+This is the outer end of the corridor. South are a pair of glass doors leading onto a porch outside. North, the corridor passes more doors before ending at a flight of stairs. East is a blank door; West is a door with "S.Hoki" on the nameplate.
+
+> n
+[ Middle of corridor                                     Score: 0    2:36 pm ]
+
+Middle of corridor
+You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
+
+> n
+[ North Corridor                                         Score: 0    2:36 pm ]
+
+North Corridor
+You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
+
+> u
+[ Upper corridor                                         Score: 0    2:38 pm ]
+
+Upper corridor
+You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
+
+> s
+[ Middle upper corridor                                 Score: 10    2:39 pm ]
+
+Middle upper corridor
+You are in the middle of a clean tiled corridor. (Perfect for skating on. Wheee !. Don't skate North; there's steps going down, but to the South you've only a pair of fragile glass doors with a big drop below to worry about.) To the East is a blank room; the door on the West side reads "K.Leclerc. Knock before entering!" A red fire Extinguisher is on a hook by Kazuko's doorway.
+
+> get extinguisher
+You are now carrying the red extinguisher.
+
+> n
+[ Upper corridor                                        Score: 10    2:39 pm ]
+
+Upper corridor
+You are at the end of a tiled corridor with some steps leading downwards. To the South the passage ends at a pair of glass doors. The door to the West is labelled "H.Graben / M.Kohaki", and opposite is another door labelled "BATHROOM".
+
+> d
+[ North Corridor                                        Score: 10    2:41 pm ]
+
+North Corridor
+You are at the end of a carpeted corridor. Stairs lead upwards, while to the South the passage ends at a pair of doors. To the West is a blank door; the door to the East is labelled "Bathroom".
+
+> s
+[ Middle of corridor                                    Score: 10    2:41 pm ]
+
+Middle of corridor
+You are in the middle of a corridor. To the South you see a pair of doors leading outside; North are a flight of stairs going up. To the West is a door labelled "H.R.H. Ctuline"; to the East the door is marked "Kitchen".
+
+> s
+[ South end of corridor                                 Score: 10    2:41 pm ]
+
+South end of corridor
+This is the outer end of the corridor. South are a pair of glass doors leading onto a porch outside. North, the corridor passes more doors before ending at a flight of stairs. East is a blank door; West is a door with "S.Hoki" on the nameplate.
+
+> s
+[ Porch                                                 Score: 10    2:41 pm ]
+
+Porch
+You are standing in a porch outside the dormitory . To the North you
+can see a corridor leading away inside the building. To the NW, the
+path leads towards a wide road leading through the main Academy
+complex. Southwards the road winds out of sight along the beach.
+   A bulletin board with several notices ( in a plexiglass case )
+
+> nw
+[ Road between dorm and Academy                         Score: 10    2:41 pm ]
+
+Road between dorm and Academy
+The road bends due North to the Academy buildings, and Southeast to a two-storey building with glass-fronted doors.
+
+> n
+[ Toho-San Street S                                     Score: 10    2:45 pm ]
+
+Toho-San Street S
+The sturdy buildings of the Academy surround you, scarred with generations of assaults (by things with huge claws, by the signs). To your East you see a white building with steel shutters pulled tight over the windows, and to the NW there is a featureless grey concrete pyramid.
+
+> n
+[ Toho-San Street C                                     Score: 10    2:48 pm ]
+
+Toho-San Street C
+The buildings open out with large gaps where weathered ruins tell of earlier structures that something "happened to". Fine coral sand blows in the wind from the lagoon. To the East is a battered wooden building. You can barely make out "In...ive Hi..ry De...ent" over the door.
+
+> n
+[ Toho-San Street N                                     Score: 10    2:48 pm ]
+
+Toho-San Street N
+As you stand here, you can see that the Academy is divided by a deep ravine that comes out of the central hills to the East. To the North is a bridge; to the North-East is a low concrete structure with a heavy metal door. To the West is a plain building with a red cross over the door, and East is a glass cube labelled "Mathematics Dept."
+
+> n
+[ Remains of bridge                                     Score: 10    2:50 pm ]
+
+Remains of bridge
+From the distance you couldn't see that the central span of the bridge ends in a ragged hole ! All around is the remains of a hard-fought battle; ammunition cases and scorch marks show where this crossing was held for awhile. Across the gap you can see the main Academy buildings, while by the ravine is a hastily sandbagged bunker.
+
+> e
+[ Abandoned bunker                                      Score: 15    2:53 pm ]
+
+Abandoned bunker
+This is a concrete pit looking out over the bridge and the swirling
+waters of the ravine. The upper works are temporary sandbags - as if
+the place needs constant (occasional) use over the years.
+   A roughly finished wooden crate ( in the corner. )
+   A kevlar armoured jacket ( on a hook. )
+
+  Illustrations:   armoured jacket
+
+> open crate
+The wooden crate is now open.
+Inside, you see the following:
+   An antique Panzerfaust ( in the crate )
+
+> get panzerfaust
+You are now carrying the replica panzerfaust.
+
+> get jacket
+[ Abandoned bunker                                      Score: 15    2:55 pm ]
+You try to pick up the Jacket, but your paws are already too full ! You are now carrying the armoured jacket.
+
+> wear jacket
+[ Abandoned bunker                                      Score: 15    2:57 pm ]
+You are now wearing the armoured jacket.
+
+> w
+[ Remains of bridge                                     Score: 15    2:58 pm ]
+
+Remains of bridge
+From the distance you couldn't see that the central span of the bridge ends in a ragged hole ! All around is the remains of a hard-fought battle; ammunition cases and scorch marks show where this crossing was held for awhile. Across the gap you can see the main Academy buildings, while by the ravine is a hastily sandbagged bunker.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> d
+[ The river !                                           Score: 15    2:59 pm ]
+
+The river !
+As you try and get down from the bridge, you slip and go tumbling into the ravine ! The swift current sweeps you away downstream several hundred metres, until the ravine opens out by the beach.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> w
+[ River bank                                            Score: 15    3:01 pm ]
+As you are hurled down the ravine by the force of water, you are swept against rocks and tree roots. It Hurts....
+
+River bank
+There is a low bank of shingle cast up where the river comes out of a sharply cut ravine inland. West is a beach where the river spills out into the Lagoon.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> w
+[ Beach North of river                                  Score: 15    3:01 pm ]
+Your stomach begins to rumble. You realise you're going to need a LOT of food to get through a day like this one promises to be.
+
+Beach North of river
+You stand on the bank of a rushing torrent to the South. It doesn't look very inviting - and neither does the churned waters to the West ! Northwards the beach continues, trapped by unbroken backs of tall buildings. Eastwards is a shingle bank on the river itself.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> n
+[ Beach behind Academy                                  Score: 15    3:01 pm ]
+
+Beach behind Academy
+You stand on a narrow sand beach North of a river mouth. To the West
+are the waters of the lagoon, while to the East is a blank wall of one
+of the Academy buildings. To the North you see the sand spit continue
+into the distance, after passing a break in the buildings.
+   A pretty sea shell ( in the sand )
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> n
+[ Beach behind Academy N                                Score: 15    3:03 pm ]
+You are soaking wet .... as you move, your fur drips a trail of
+water on the ground behind you.
+As you look up, you see a huge explosion blossom where an aircraft
+has opened up on one of the flying monsters. Unfortunately, red-
+hot shrapnel now rains down on you !
+OWWWWWW ! That Hurt........
+
+Beach behind Academy N
+The beach to the North is separated from the Academy by an arm of the lagoon, turning it into a long sand spit. You can see some sort of movement at the far end. There is a break in the buildings here, and you see a flight of steps leading up through an archway.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> u
+[ Stairs to main Academy                                Score: 20    3:07 pm ]
+
+Stairs to main Academy
+The stairs lead from the beach towards the main Northern block of
+the Academy buildings.
+   A large and heavy sledgehammer ( next to the boar )
+   A grey boar in field mecha
+
+Illustrations:   replica panzerfaust  armoured jacket  huge sledgehammer  grey boar
+
+> u
+[ Crossroads                                            Score: 15    3:10 pm ]
+''Hello there !' The boar seems surprised to see you. 'Afraid it's not as much fun round here as last night.' (Your ears flush as you remember him from last night's party...). 'In fact, we've got a major vermin problem in there. You might need this.' He hands you the sledgehammer.'
+
+Crossroads
+A major crossroad is here, with the main N-S street cut by a smaller one. Off to the North, what looks like a living ball of flame touches down as you watch. A battered road sign creaks in the wind.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> n
+[ Zero-san Street s.                                    Score: 15    3:10 pm ]
+
+Zero-san Street s.
+The street runs Northwards. To the East, there are shuttered shops,
+while to the West is one of the academy buildings ... it looks like
+somebody had a desperate attempt to spell "Archaelogy".
+   A flaming alien space monster
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> attack monster with extinguisher
+The extinguisher soars through the air toward the monster.  It's a direct hit! The monster screeches angrily and writhes in agony as it fades away in a cloud of green smoke.
+
+> n
+[ Zero-San Street C.                                     Score: 5    3:13 pm ]
+OWWWWWW ! That Hurt........
+
+Zero-San Street C.
+You can see the Northern end of the Academy from here. To the East are more shops, while to the West is a commercial building labelled "PacZone Travel Centre."
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> n
+[ Zero-San Street N.                                     Score: 5    3:17 pm ]
+
+Zero-San Street N.
+The street stretches North to South. To the West is a building looking vaguely like a temple, and to the East a large industrial complex sprawls, with old-fashioned cranes and chimneys. To the North, the buildings open out to a wide open area.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> n
+[ Zero-San Street end.                                   Score: 5    3:21 pm ]
+
+Zero-San Street end.
+The road opens out to a wide expanse to the North; through the smoke you can see an airfield, where various huge shapes are stomping around. To the West is a large building in corporate colours, while to the East is the rubble of a demolished building.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> n
+[ E.side of runway                                       Score: 5    3:23 pm ]
+
+E.side of runway
+The main runway is half obscured by smoke ahead of you. Bursts of cannon shells rip at random out of the distance !
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> z
+[z -> wait]
+[ E.side of runway                                       Score: 5   12:14 am ]
+Time passes...
+
+> n
+[ S.E. verge of runway                                   Score: 5   12:19 am ]
+
+S.E. verge of runway
+The edge of the runway is beneath your paws. To the North, you can see maybe two kilometers of concrete being desperately fought over by large, agile monsters and heavily armed defenders. It is wide open land without a scrap of cover.
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> n
+[ S.E. runway concrete                                   Score: 5   12:24 am ]
+
+S.E. runway concrete
+This is the end of the runway, which runs SW - NE. Smoke and flame
+obscure parts of the area, but to the NE you see a pool of fuming
+liquid spreading across the runway. East is the grass verge of the
+strip.
+   A colossal mutant beetle
+
+  Illustrations:   replica panzerfaust  armoured jacket
+
+> arm panzerfaust
+The Panzerfaust is now ready to use at any time.
+
+The beetle seems to be getting angrier!
+
+> fire beetle with panzerfaust
+[ S.E. runway concrete                                   Score: 5   12:25 am ]
+You sight through the trigger guard along the curve of the bomb, and press the trigger stud. WHOMP ! Your ears ring as the recoilless charge fires - then a spit second later, three kilos of cyclonite blow the Beetle all over the landscape !
+
+> e
+[ SE grass verge                                         Score: 5   12:30 am ]
+There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel. The tanker seems to see something in the distance that takes its interest. With a rattle of tracks, it moves away from you. (Phew. It could have got dangerous standing out here next to so much fuel....)
+
+Your fur eventually is dry. Ahhhh - that feels better.
+
+SE grass verge
+You stand on a grass verge at the SE corner of the airfield. To the NW you can see the grass at the edge of the concrete starting to burn as the spilled liquid touches it. The verge continues Northwards, while off to the East is a mysterious rift in the ground.
+
+  Illustrations:   armoured jacket
+
+> n
+[ South C. grass verge                                   Score: 5   12:30 am ]
+
+South C. grass verge
+The grass verge runs N-S between the runway and the secure perimeter fence.
+
+  Illustrations:   armoured jacket
+
+> n
+[ Central Grass verge                                    Score: 5   12:33 am ]
+A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
+
+Central Grass verge
+The verge ends where the fence closes on the runway. To the North, you can see the airfield buildings some distance away through the smoke: there is clear runway to the West. Above you, Insects and reptiles dive and wheel between the lines of flak.
+
+  Illustrations:   armoured jacket
+
+> z
+[z -> wait]
+[ Central Grass verge                                    Score: 5   12:12 am ]
+A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging. The chemical fumes from the crater make you start to choke. Out of the battle to the North you just glimpse something streaking towards you.... do something, quick !
+
+Time passes...
+
+> w
+[ Runway Central                                         Score: 5   12:14 am ]
+
+Runway Central
+You stand in the middle of the runway. To the NE is the centre of resistance on the island; it is absolutely SWARMING with monsters ! As you watch, some way to the North, a huge lizard overshoots its breath weapon, and sears the runway. The concrete glows brightly. To the South is a slick of fuming liquid.
+
+  Illustrations:   armoured jacket
+
+> n
+[ Runway Central North                                   Score: 5   12:15 am ]
+A gust of wind blows fumes from the fuel spill over you. You feel your eyes and nose stinging.
+
+Runway Central North
+You stand in the middle of the runway, in sight of the main buildings (and everyone for miles). To the North the concrete glows brightly. To the Northwest is a smoking crater.
+
+  Illustrations:   armoured jacket
+
+> nw
+[ Crater rim                                             Score: 5   12:15 am ]
+
+Crater rim
+The grass is torn apart in a huge crater, twelve metres across by five deep. At the bottom is a deeper hole, as if it had cut into a tunnel system below.
+
+  Illustrations:   armoured jacket
+
+> n
+[ Auxiliary runway                                       Score: 5   12:16 am ]
+There is a large robotic tanker wandering aimlessly, trying (you think) to find a customer for its several hundred litres of aviation fuel.
+
+Auxiliary runway
+You stand on the auxiliary runway, that runs NW-SE. To the North you can see a furious barrage as something VERY large and scaly fights its way towards the hangars. At your feet is an open manhole (morphhole ?), its cover blown away by the blast.
+
+  Illustrations:   armoured jacket
+
+> d
+[ Storm drain                                            Score: 5   12:20 am ]
+It is pitch black.  You can see nothing, not even your hands.
+
+  Illustrations:   armoured jacket
+
+> n
+[ Centre of Northern drain                               Score: 5   12:22 am ]
+It is pitch black.  You can see nothing, not even your hands.
+
+  Illustrations:   armoured jacket
+
+> n
+[ Northern end of drain                                  Score: 5   12:22 am ]
+
+Northern end of drain
+The drain opens out inside the defences of the airfield - you've made it ! To the North-West the concrete follows a road to the beach; something VERY large is moving offshore. To the East is the first of a row of hangars.
+
+  Illustrations:   armoured jacket
+
+> e
+[ Hangar defences                                        Score: 5   12:22 am ]
+
+Hangar defences
+You stand behind the sandbagged defences of the hangar complex. The
+noise is deafening as about a dozen autocannon try and keep the
+runway clear for the defending aircraft ! To the East you see a small
+aircraft on the pad. To the West is a storm drain opening out to the
+harbour.
+   A hard-pressed defending team
+
+  Illustrations:   armoured jacket
+
+> e
+[ Hangar forecourt                                       Score: 5   12:24 am ]
+
+Hangar forecourt
+A wide apron of concrete stands in front of the hangars, marred with
+tyre marks and long scorched streaks. There is a fuel bowser there,
+and a hose emerging from one end.
+   A replica Me. 163 "Komet" ( on the pad )
+      A squareFuelPort ( on the left side )
+      A roundFuelPort ( on the right side )
+   A refuelling hose ( attatched to bowser )
+   In the cockpit is Mangana.
+
+  Illustrations:   armoured jacket
+
+> get hose
+[ Hangar forecourt                                       Score: 5   12:26 am ]
+You are now carrying the refuelling hose.
+
+> put hose in squarefuelport
+[ Hangar forecourt                                      Score: 25   12:27 am ]
+You put the hose into the oxidant tank, and in a couple of minutes the tank is full. 'Thanks a lot !' Mangana shouts back 'oh, and you'll need this in the hangar.' She throws you something before closing the canopy. A metal card key, its surface glittering with holographic printing.
+
+You stand well clear as the Walter motor ignites and the Komet screams
+off the pad and into the fray. In a few seconds the aircraft blasts into
+the skies on a pillar of flame - you're glad it's on Your side !
+          There doesn't seem to be many of the invaders left now.
+
+> drop hose
+[ Hangar forecourt                                      Score: 25   12:28 am ]
+You drop the refuelling hose.
+
+> get key
+[ Hangar forecourt                                      Score: 25   12:29 am ]
+You are now carrying the hangar key.
+
+> n
+[ Hangar                                                Score: 25   12:31 am ]
+
+Hangar
+The hangar is a vast arched structure of reinforced concrete. All the aircraft seem to be busy elsewhere right now (idly, you wonder why...) There are various tools, fuel drums and ammunition crates piled around the corners of the huge structure. At the North end is a heavily sealed steel door, marked "Key Holders Only: Operations Room".
+
+  Illustrations:   armoured jacket
+
+> push key
+[ Operations room (at last)                             Score: 35   12:31 am ]
+As you push the key in the door, it swings open on huge hydraulic rams. Inside, you see a crowded room - most of them you recognise from last night. A ragged cheer goes up as they cluster round a display screen. "That's the last of them ! " somebody shouts. Then they see you standing there.
+
+Operations room (at last)
+"You did it !" You recognise your new roomate, Suzuko Hoki. She is a
+red-brown vixen, currently dressed in flying kit "And in time to see
+the last of the Neighbours driven off - what a party we'll have
+tonight ! ". After a few hours cleaning up, you return with them to
+find the dorm intact - and you have survived your first day at TOHO
+ACADEMY.  ( But see what awaits tomorrow.......)
+   A friendly Psychic kitten
+
+  Illustrations:   armoured jacket  friendly mae
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 35 (out of 333 possible).
+You have visited 41 locations (out of 159 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

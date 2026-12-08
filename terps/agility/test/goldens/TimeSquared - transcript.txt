@@ -1,0 +1,1289 @@
+
+Loading game...
+
+    There are worlds beside this world, other places with other rules; 
+    If you find the way there, take care to remember the way back home!
+     ================================================================= 
+     ------------------------------------------------------_______---- 
+     ---------____________________________________________/  __  /`.-- 
+     ------- /   ___________  __    __   ___    _____       __/ /` .-- 
+     ------ /   /____  ____/ / /`  /  | /  /`  / ___/`     /__ /`  --- 
+     ----- /    ```/ /```   / /`  / /||/ //`  / /_```    _____/`  ---- 
+     ---- /       / /`     / /`  / /`|/ //`  / __/`     /`````` ------ 
+     --- /       / /`     / /`  / /`   //`  / /```     /`------------- 
+     -- /       / /      / /`  / /`   //`  / /`__     /`-------------- 
+     - /       __/`     /_/`  /_/`   //`  /_____/`   /` -------------- 
+      /        ```      ```   ```    ``   ```````   /`---------------- 
+     /_____________________________________________/`----------------- 
+     ``````````````````````````````````````````````` ----------------- 
+
+                                TimeSquared
+                                CHAPTER ONE
+                              --Centroplis--
+
+                Game Design & Text Copyright 1993, Bert Lee            
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~              
+                 ...thanks to all futurist, fuzzy and fine             
+
+Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001 Robert Masenten
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You come awake suddenly, with the frightening certainty that there is someone else in your apartment. So great is the fear that you hesitate to open your eyes, and it seems you hear your unwelcome visitor, sensing your electric unease, retreating through your front door. You sit up in bed, listening as the quick footfalls fade down the hall... you hear what could only be the slamming of the stairwell door. Charged with adrenalin, you stand  up and take measure of yourself. You seem to have slept in your clothes. You try to remember why that would be, but you can't. You glance at your watch: 6:45. You take a step and find that it is only your mind that is awake. Your body drags leadenly. You feel terriblyhungry and your tongue is dry. As you step away from your bed you experience a dislocated feeling, as if you are not sure of the layout of your apartment. Of course, you remind yourself, you only recently moved here. But still, the layout seems odd, and some of the furnishings unfamiliar. The old brown dresser against the wall seems like the best of friends. But two sleek metal-plated platforms along the south wall, and the squat, efficient console between them seemed somehow minted on the spur of the moment. You look at them, and a voice in your mind, perhaps not a familiar voice, says, "That's a holophone!"
+
+Yes, of course, holophone. Everyday household item. It's June 22 2098, and you're Nicholas MacGear, and you are about to graduate from the Chronos Academy. Eight sharp this very morning! As these simple and immediate facts of your existence assemble themselves in your mind like tired soldiers on a wintery field, you continue to stand, studying, or perhaps just staring at the details of your room. Just to get your blood flowing you walk once around the place, beginning with the little room to the northeast. You don't recognize what you see there. There is a tiny cushioned booth, and a single button on the wall. You check out the little room in the northwest corner of your apartment. There's the old standup closet you found on the street just last week. It is ajar. You reach uneasily for the antique glass doorknob and shut the closet. You glance at the damaged wall, the crookedly hanging painting, then return to the central room of your apartment. This leaves only the little room to your west. You stand in that doorway and look within. What you see there baffles you. A single complex appliance dominates the room. Again, that dislocated voice within informs you: it's your Hygenomat. Of course, you say. That's where you shower. It'll all come back to you. Meanwhile, you know what to do:
+
+Shower, eat, get yourself looking presentable, check your list of
+things to do. Get them done, and get to the graduation ceremony
+before 8:00. You glance at your watch... you have an hour and
+fifteen minutes... if you complete the little chores, you'll be
+able to make the 7:30 or the 7:45 northbound skybus, no problem.
+Why is it, though, that things seem a little strange and unfamiliar?
+          --- HIT ANY KEY ---
+
+[ Your Apartment                                          Score: 0  Moves: 0 ]
+Your spartan flat: a bed, dresser, holo phone. You have your bathroom and a food dispensory. What else you need? Do you need help?
+
+   There is a crumpled note here. ( on the dresser )
+
+> remove suit
+[ Your Apartment                                          Score: 0  Moves: 1 ]
+You're naked.
+
+> nw
+[ Dressing room.                                          Score: 0  Moves: 2 ]
+This is a tiny cranny in the northwest corner. Just enough room for
+one piece of furniture. There are signs of a plumbing disaster here.
+   There is a wastepaper basket here.
+   There is a modern painting here.
+   There is a standup closet here.
+   There is extensive damage here.
+
+> open closet
+[ Dressing room.                                          Score: 0  Moves: 3 ]
+As you open the closet door, your eyes fall on the dress blacks hanging inside, and a strange vision flashes through your mind. It is of the Chronos Complex... the pavillion before the great hall. There is an explosion. You start, as if waking from a dream. What is wrong with you?
+
+There is a mirror on inside of the door. There is a ceremonial uniform here. There is some sort of fancy rifle here. There is a nondescript suit here.
+
+> get suit
+[ Dressing room.                                          Score: 0  Moves: 4 ]
+You pick up the nondescript suit.
+
+> wear suit
+[ Dressing room.                                          Score: 0  Moves: 5 ]
+You put on the NONDESCRIPT SUIT.
+
+> get uniform
+[ Dressing room.                                          Score: 0  Moves: 6 ]
+You pick up the ceremonial uniform.
+
+> straighten painting
+[ Dressing room.                                          Score: 0  Moves: 7 ]
+You try to straighten the painting, but it just rocks crazily on its mounting, and reveals the safe behind it.
+
+> say nick
+[ Dressing room.                                         Score: 50  Moves: 8 ]
+As you speak the your name the voice sampler determines that
+you are indeed Nick MacGear, owner of the safe. The door hisses
+open, revealing...
+   You have a trusty backup credcard.
+   There is a Kendall laser here.
+   There is an energy shield here.
+
+> get laser
+[ Dressing room.                                         Score: 50  Moves: 9 ]
+You pick up the kendall laser.
+
+> get backup credcard
+[ Dressing room.                                        Score: 50  Moves: 10 ]
+You pick up the backup credcard.
+
+> get shield
+[ Dressing room.                                        Score: 50  Moves: 11 ]
+You pick up the energy shield.
+
+> se
+You get the feeling you've been through all this before.
+
+[ Your Apartment                                        Score: 50  Moves: 12 ]
+Your spartan flat: a bed, dresser, holo phone. You have your
+bathroom and a food dispensory. What else you need? Do you
+need help?
+   There is a rumpled suit here.
+      There is an apartment key here.
+      There is an Omnibank Credcard here.
+
+   There is a crumpled note here. ( on the dresser )
+
+> ne
+Man, it's hot and stuffy in here. If you open that window you'd be doing your brain a big favor.
+
+[ Food dispensory                                       Score: 50  Moves: 13 ]
+You are in your cramped dispensory. There's a fooderizer and a
+little cushioned booth.
+   There is a wallmounted fooderizer here.
+
+> push fooderizer
+[ Food dispensory                                       Score: 50  Moves: 14 ]
+A previously invisible flap in the wall opens and a tray slides out. There is a food dispensor and a covered plastic cup on the tray.
+
+To enhance your morning digestion, bland music fills the air with a soft cushion of mush.
+
+> get dispensor
+[ Food dispensory                                       Score: 50  Moves: 15 ]
+You pick up the handy dispensor.
+
+> get cup
+[ Food dispensory                                       Score: 50  Moves: 16 ]
+You pick up the superplast cup.
+
+> eat dispensor
+[ Food dispensory                                       Score: 50  Moves: 17 ]
+You're not feeling very strong. You need new nutrisims, with fast energy action.
+
+You get a tablet from the Nutrisim dispensor and pop it in your mouth. Doesn't taste like much. You feel an instant surge of energy, though you are left unsatisfied. You can't help but feel that this is no substitute for food.
+
+> listen broadcast to broadcast
+[ Food dispensory                                       Score: 50  Moves: 18 ]
+The music gives way to the morning news. The announcer tells of several violent episodes in the last hour. It seems someone is trying to assassinate Chronos cadets. Several have been seriously wounded. The police are on full alert everywhere, looking out for the perpetrators. You find this interesting to say the least. After all, you are a Chronos cadet. A pop tune starts up...
+
+> push fooderizer
+[ Food dispensory                                       Score: 50  Moves: 19 ]
+The drawer starts to retract, then falters. Sparks jump out of the slot behind the tray, and you smell burned wires. This machine won't be doing any more dispensing for a while. The morning broadcast, which is triggered by the orange button, falls silent.
+
+> sw
+[ Your Apartment                                        Score: 50  Moves: 20 ]
+Your spartan flat: a bed, dresser, holo phone. You have your
+bathroom and a food dispensory. What else you need? Do you
+need help?
+   There is a rumpled suit here.
+      There is an apartment key here.
+      There is an Omnibank Credcard here.
+
+   There is a crumpled note here. ( on the dresser )
+
+   There is an insistent knocking at your door.
+
+> call superintendant
+[ Your Apartment                                        Score: 50  Moves: 21 ]
+You step up on the project platform, and call your Superintendant. The call goes through, but his form does not appear on the receive. He is probably answering from a portable phone. His sandpapered voice asks you what you want. What are you calling about... be quick about it!
+
+> ask superintendant about fooderizer
+[ Your Apartment                                        Score: 50  Moves: 22 ]
+The super tells you he will be up in a minute to have a look.
+
+> call superintendant
+[ Your Apartment                                        Score: 50  Moves: 23 ]
+You step up on the project platform, and call your Superintendant. The call goes through, but his form does not appear on the receive. He is probably answering from a portable phone. His sandpapered voice asks you what you want. What are you calling about... be quick about it!
+
+> w
+[ Bathroom                                              Score: 50  Moves: 24 ]
+The main feature of your bathroom is the hygenomat, standing ready to shower you with cleansing liquids. The wall towel dispenser is a huge continuous roll of elastic abosorbant polyspongene24. There is a mirror over a sink, and lots of blinding white tile... What else should be in here?
+
+> shower
+[ Bathroom                                              Score: 50  Moves: 25 ]
+Good idea, you take off what you're wearing, and you take a nice soothing shower. The warm (non-water) bathing spray engulfs you and you feel your sweat and grime melting away. You hum something, probably that tune they've been playing on the morning broadcast... amazing how you can recall things you didn't even think you'd noticed! Done with your shower, you dry off and get dressed again. Something is bothering you... something a little tenuous... an image of disaster, of ambulances and injured people. You shake your head to clear it. What next? You need to check your list.
+
+> e
+[ Your Apartment                                        Score: 50  Moves: 26 ]
+Your spartan flat: a bed, dresser, holo phone. You have your
+bathroom and a food dispensory. What else you need? Do you
+need help?
+   There is a rumpled suit here.
+      There is an apartment key here.
+      There is an Omnibank Credcard here.
+
+   There is a crumpled note here. ( on the dresser )
+
+   There is an insistent knocking at your door.
+
+> drink cup
+Man, it's hot and stuffy in here. If you open that window you'd be doing your brain a big favor.
+
+The super comes in... probably used his master key, unless you left the door open. He has a fairly hefty looking device with him. He tells you he doesn't have the right tools handy to install it, but that it will run fine as it is. He looks nervously around the room, and then leaves. He leaves the food synth on the floor.
+
+You are looking at a gleaming, high-tech kitchen appliance... for the nutrisim generation. This thing synthesizes nutrisim tablets out of free electrons, and fixes water out of the air. It's not too big, but quite heavy. There are words on the console.
+
+[ Your Apartment                                       Score: 100  Moves: 27 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 28 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 29 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 30 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 31 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 32 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 33 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 34 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 35 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 36 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 37 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 38 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 39 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 40 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 41 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 42 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 43 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 44 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 45 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 46 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 47 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 48 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 49 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 50 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 51 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 52 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+Man, it's hot and stuffy in here. If you open that window you'd be doing your brain a big favor.
+
+[ Your Apartment                                       Score: 100  Moves: 53 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 54 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 55 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 56 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 57 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 58 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 59 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+[ Your Apartment                                       Score: 100  Moves: 60 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> drink cup
+[ Your Apartment                                       Score: 100  Moves: 61 ]
+You gulp down the water. Clean, fresh water's a little hard to come by these day.
+
+> reload cup
+Man, it's hot and stuffy in here. If you open that window you'd be doing your brain a big favor.
+
+[ Your Apartment                                       Score: 100  Moves: 62 ]
+You put the CUP in the indicated slot and the synthesizer hums a moment, then returns the CUP, refilled. You wonder if they make larger CUPs.
+
+> open door
+[ Your Apartment                                       Score: 100  Moves: 63 ]
+You are looking at the inside of your front door. There are some messages you have written on the doorframe. One says, don't forget your key. Another says, call super if anything breaks. You stand staring at this a moment... You open the DOOR and see...
+
+A man in a brown delivery uniform. It must be quite important, otherwise it would have been sent by robot. This guy looks impatient. He thrusts a pen into your hand and shows you a place on his clip board. He seems anxious to be elsewhere. He looks vaguely familiar.
+
+> return pen
+[ Your Apartment                                       Score: 100  Moves: 64 ]
+The delivery man takes his pen, and then, from a black zipper sewn he amazes you by removing a rather large package. He hands it to you, and says, "Special Delivery from Deneb... looks like you got a flenzer... and one of them little guys." he chuckles, pats the zipperr on his sleeve, and confides, "Handy thing, them flenzers. You wouldn't believe how much I'm carrying in mine. Yes siree... But as for them little guys... I let mine go back to larva, and took him back to spaceport... quick as I could. I don't trust anything that, emm, cute." He clicks the pen, drops it in his pocket, and disappears down the hall. You see the super give you an appraising look, and step out of view.
+
+> open package
+[ Your Apartment                                       Score: 100  Moves: 65 ]
+You tear at the tape on the top of the box. It's fiber tape, and
+not too easy to break. It resists your efforts, then, all at once it
+tears, the box springs open and there are foam peanuts all over the
+floor. In the box, nestled among the foam pellets, is a spongy mass.
+   You eye is caught by a bright yellow packing slip.
+
+> pour cup on mass
+[ Your Apartment                                       Score: 150  Moves: 66 ]
+You pour the water from the cup onto the spongy mass. It writhes and takes on new form. In a moment you see before you...
+
+...a creature from Deneb, fresh out of its dormant stage. It is presently in the form of a small pink pig like creature with a remarkably prehensile nose, but you seem to recall they can change shape at will.
+
+In strangely accented English it introduces itself as Gmurr, and removes from a fold in its flesh a zipper like thing. "This is your flenzer," it says, handing it to you.
+
+> ask denebian about flenzer
+Were you raised in a barn? Your front door's wide open. Makes a mock of security, it does...
+
+[ Your Apartment                                       Score: 150  Moves: 67 ]
+The jolly looking alien demonstrates in supple gestures, how to flenz and unflenz... it appears to be easy. Even you can do it. From somewhere on himself he removes an object which looks like a hairbrush with exceedingly limp bristles. In broken English he explains that anything inorganic can be safely flenzed... He opens the zipper of the flenzer and slips the hairbrush into it. It seems to vanish as it goes through. The alien explains haltingly that the brush is now in a pocket universe... and can be removed by reaching back into the flenzer and taking it. He stretches the flenzer open and offers you a glimpse of the gray void within, and you see the hairbrush thing floating. He removes it, explaining that it will vibrate in an unpleasant way for a moment after removal. He slips the hairbrush out of sight somewhere on his own body, (perhaps he has a flenzer of his own hidden in the pudgy folds of his pinkish flesh), and explains that, actually, there is almost no limit to the size of the thing that can be slipped into the flenzer. The alien makes a few more gestures, which you don't quite get the jist of... some kind of warning. You nod, yeah, yeah, you'll be careful. Right now you are rarin' to flenz something. You cast an eye about the room.
+
+> open dresser
+[ Your Apartment                                       Score: 150  Moves: 68 ]
+You open the DRESSER and see...
+   There is a deadly looking pistol here.
+   There is a 3D photo here.
+   There is a repair receipt here.
+
+> get pistol
+[ Your Apartment                                       Score: 150  Moves: 69 ]
+You pick up the deadly pistol.
+
+> get omnibank credcard
+[ Your Apartment                                       Score: 150  Moves: 70 ]
+You pick up the omnibank credcard.
+
+> e
+[ Hallway                                              Score: 150  Moves: 71 ]
+You step through the door, and it slams shut behind you. The lock clicks solidly.
+
+This is the hallway of your building. There are three very different
+doors here. Yours is on the west wall. At the north end of the hall
+is a service door leading to a stairshaft. It is easier to use the
+elevator, which you operate by pushing a plastic rectangle next to it.
+   Your apartment door is here.
+   The building's elevator is here.
+   There is a friendly denebian here.
+
+> n
+[ Stairshaft, 3rd floor landing.                       Score: 150  Moves: 72 ]
+You step through the door, and it slams shut behind you. The lock clicks solidly.
+
+You are in an ill-lit stairshaft. Emergency stairs lead down from
+here. There is an echoing cavernous feel to the place. It makes you
+feel uneasy. The door to your apartment hallway is to your south.
+   There is a friendly denebian here.
+
+> d
+[ Stairshaft, 2nd floor landing.                       Score: 150  Moves: 73 ]
+You are in an ill-lit stairshaft. Emergency stairs lead up and
+down from here. There is an echoing cavernous feel to the place.
+It makes you most uneasy. On the south wall, there is a door that
+leads out to the hallway of the second floor.
+   There is a friendly denebian here.
+
+> drop laser
+[ Stairshaft, 2nd floor landing.                       Score: 150  Moves: 74 ]
+You drop the laser.
+
+> drop pistol
+[ Stairshaft, 2nd floor landing.                       Score: 150  Moves: 75 ]
+You drop the pistol.
+
+> d
+[ Stairshaft, ground floor.                            Score: 150  Moves: 76 ]
+You are at the bottom of your apartment building's stairshaft.
+You can go up from here. There is some sort of trash compacting
+device here, and several instrument panels, apparently for the
+boiler. There is also a door to your south that, you assume,
+must lead out to the lobby, and another to your north that must
+lead out to the utility lot behind your building.
+   There is a gray door here.
+   Your grouchy superintendant is here.
+   There is a friendly denebian here.
+
+> apologize superintendant to superintendant
+[ Stairshaft, ground floor.                            Score: 200  Moves: 77 ]
+Your super is operating the trash seperator console. He glances over your shoulder as you come up behind him...
+
+The super notices the denebian and clucks disapprovingly. "You know the owners don't want no pets."
+
+You apologize for the damage you caused when you attempted to install your safe last week. Clearly this has needed doing... the super's demeaner seems to change a little. Not that he thinks you're any brighter, but just that you might be a bit civil.
+
+> ask superintendant about structures
+[ Stairshaft, ground floor.                            Score: 200  Moves: 78 ]
+The super senses that you are concerned about something, and he unlocks the door out to the lot.
+
+> u
+[ Stairshaft, 2nd floor landing.                       Score: 200  Moves: 79 ]
+You are in an ill-lit stairshaft. Emergency stairs lead up and
+down from here. There is an echoing cavernous feel to the place.
+It makes you most uneasy. On the south wall, there is a door that
+leads out to the hallway of the second floor.
+   There is a deadly looking pistol here.
+   There is a Kendall laser here.
+   There is a friendly denebian here.
+
+> get laser
+[ Stairshaft, 2nd floor landing.                       Score: 200  Moves: 80 ]
+You pick up the kendall laser.
+
+> get pistol
+[ Stairshaft, 2nd floor landing.                       Score: 200  Moves: 81 ]
+You pick up the deadly pistol.
+
+> d
+[ Stairshaft, ground floor.                            Score: 200  Moves: 82 ]
+You are at the bottom of your apartment building's stairshaft.
+You can go up from here. There is some sort of trash compacting
+device here, and several instrument panels, apparently for the
+boiler. There is also a door to your south that, you assume,
+must lead out to the lobby, and another to your north that must
+lead out to the utility lot behind your building.
+   There is a gray door here.
+   Your grouchy superintendant is here.
+   There is a friendly denebian here.
+
+> n
+[ East end of utility lot.                             Score: 200  Moves: 83 ]
+The super eyes your weapon with some alarm.
+
+The lot is quite expansive. There are several structures, sheds and
+such, fenced off within the lot. Everywhere are weeds and piles
+of sand and gravel. To the west you can see some sort of pillbox
+shaped structure, and beyond that, through the chemical haze of the
+west end, you can make out the towers and ships of the starport.
+To the east you can see the narrow entrance of an alley beyond the
+chainlink fence. Your own apartment building borders the lot to the
+south, and there is a gray door on that wall, though from where you
+stand, it appears to be shut. A doubled wired fence runs along
+the northern side of the lot, and beyond, the great trucks of the
+intercity roar past.
+   There is a friendly denebian here.
+
+> drop omnibank credcard
+[ East end of utility lot.                             Score: 200  Moves: 84 ]
+You drop the credcard.
+
+> w
+[ West end of utility lot.                             Score: 200  Moves: 85 ]
+As you cross the lot to have a better look at what's on the other side, you see Bobbi, the extraterrestrial boy from down the hall. He is throwing rocks at the gray dome. There is something not at all idle about the way he does it; he seems to be studying the trajectories of the stones. He is so intent in his observations that he doesn't notice as you approach.
+
+You are at the west end of the utility lot.
+The weeds in this part of the lot are lusher. In some way that you
+cannot describe, they seem foreign, though you can't say you know
+enough about weeds to confidently make any such judgement. It's
+just a feeling. There's considerable haze here, drifting over from
+the industrial lots to the south, and from the space port complex
+across the channel that lies just beyond the fenced in western
+boundary of this place.
+   There is some sort of domeshaped structure here.
+   There is a very fancy hoverboard here.
+   There is a friendly denebian here.
+   There's an alien kid here.
+
+> return shield to kid
+[ West end of utility lot.                             Score: 200  Moves: 86 ]
+Bobbi notices your companion. "Wow, Mister, that's a Denebian..." He approaches and pets the creature, and exchanges a few words in a language you do not know. "You know, Gmurr here says that dome is wierd... I think he's right."
+
+You thoughtfully give the shield to the kid.
+
+> ask kid about structure
+[ West end of utility lot.                             Score: 200  Moves: 87 ]
+Bobbi tells you that he thinks the building is some kind of interdimensional anomoly, which seems to you big talk coming from a kid. He says he is afraid to go near it, because of the dead grass around it, but that some of his friends have gone so far as to touch it... and all were frightened by the experience. As he tells you this, he keeps scanning the high grass. It occurs to you that you must warn him about sneaking into utility lots, and you do so. You ask him if he is here alone, and, as he answers you catch an inflection of mounting concern in his voice. "Me and the guys came in here... we're playing hide and seek. I think they're teasing me, that they've found some perfect place to hide... cause I swear I've looked everywhere. Unless they got in there..." He points to the dome.
+
+As you stand there regarding the structure, something occurs that seems to confirm what the kid suggests. A tiny form appears at the apex of the dome. It grows rapidly larger, becoming a large metallic insect of some sort; just when it seems quite large enough it gets a little larger, till it is nearly man-sized. Then it strides from the top of the structure and onto the ground. It looks around... you see Bobbi ducking into high grass.
+
+There is a huge gleaming metal insect here. It bristles with menace and weaponry. The part of you that wants to think this is a robot of some sort is argued down by the frightening fluidity of its movements.
+
+> stun insect
+[ West end of utility lot.                             Score: 200  Moves: 88 ]
+The Denebian makes a small, terrified sound and abruptly changes back into its larval state.
+
+You choose to try to stun the insect. The violet beam hits it right between the antennae and the effect is immediate. It freezes right where it is.
+
+> borrow hoverboard
+[ West end of utility lot.                             Score: 250  Moves: 89 ]
+The insect scans the lot, its sensors bristling with alertness. They turn inexhorably on you. It rears up and levels the muzzle of some sort of weapon at you.
+
+Before you can act on that impulse, the kid steps out of the high grass. He is obviously impressed with the way you handled the situation, and also thankful for the protection you lent. He hands you back the shield.
+
+The boy is really quite thankful to you. As he hands over the board, he says, "Just take care of it Mister."
+
+> flenz insect
+[ West end of utility lot.                             Score: 250  Moves: 90 ]
+You open the flenzer, noting that there is a grey void behind the zipper. Turning the thing over, you see no hole at all... wierd. You turn it over again, and stretching it wider, you slip it over the INSECT, draw it down its length, and watch as the INSECT vanishes completely.
+
+> e
+[ East end of utility lot.                             Score: 250  Moves: 91 ]
+You wisely retreat from the scene of the encounter. Bobbi needs no further prompting to leave the lot. You see him running toward the fence, and crawling under it where it crosses the end of the alleyway on the north side of your building.
+
+The lot is quite expansive. There are several structures, sheds and
+such, fenced off within the lot. Everywhere are weeds and piles
+of sand and gravel. To the west you can see some sort of pillbox
+shaped structure, and beyond that, through the chemical haze of the
+west end, you can make out the towers and ships of the starport.
+To the east you can see the narrow entrance of an alley beyond the
+chainlink fence. Your own apartment building borders the lot to the
+south, and there is a gray door on that wall, though from where you
+stand, it appears to be shut. A doubled wired fence runs along
+the northern side of the lot, and beyond, the great trucks of the
+intercity roar past.
+   There is an Omnibank Credcard here.
+
+> e
+[ East end of utility lot.                             Score: 250  Moves: 92 ]
+You come up cold against a chainlink fence, preventing you from going further. There are high weeds at the base of the fence and deadly barbed wire across the top.
+
+> get omnibank credcard
+[ East end of utility lot.                             Score: 250  Moves: 93 ]
+You pick up the omnibank credcard.
+
+> crawl end to end
+[ Alley.                                               Score: 250  Moves: 94 ]
+You crawl under the fence, further destroying any semblance you have of presentability. You stand up in the alleyway and take a foolish moment straightening you clothes.
+
+You are in a narrow alleyway that runs along the north side of the
+closed warehouse. The alley dead-ends at a wire mesh fence to the
+west. Beyond this is the expanse of the utility lot. The north wall
+of the alley seperates you from the heavy traffic of the North One
+robo-gridway. The ground here is dusty.
+   There is a dead end here.
+
+> drop hoverboard
+[ Alley.                                               Score: 250  Moves: 95 ]
+Through the fence you can make out some details of the lot. Beyond the high weeds and structures at the east end of the lot, you see a grayish dome. For an instant, you catch sight of some sort of mechanical form, insect-like, but before you can get a better look, it disappears behind a shed... closer at hand, you see your super stepping into a door that seems to connect your building to the lot.
+
+You drop the hoverboard.
+
+> drop laser
+[ Alley.                                               Score: 250  Moves: 96 ]
+You drop the laser.
+
+> drop backup credcard
+[ Alley.                                               Score: 250  Moves: 97 ]
+You drop the credcard.
+
+> se
+[ Sidewalk.                                            Score: 250  Moves: 98 ]
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
+
+> look
+[ Sidewalk.                                            Score: 250  Moves: 99 ]
+As you step out on the street, a number of uniformed men emerge from the crowd. Rifles are lowered at you. A voice demands that you immediately drop your weapons.
+
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
+
+   There are security officers here.
+
+> drop pistol
+[ Sidewalk.                                           Score: 250  Moves: 100 ]
+Very well, you DROP the PISTOL.
+Two of the Security Officers step up to you and frisk you for any hidden weapons. One of them asks for your ID...
+
+> return credcard
+[ Seedy Lobby.                                        Score: 250  Moves: 101 ]
+The Security officer seems satisfied with your ID, but he advises you that there has been a rash of violence in the last several hours, most of it directed against Chronos cadets. He advises that you return home and change clothes into something more anonymous, or you will be endangering not only yourself, but innocent bystanders. Meekly, you comply by stepping back into your lobby.
+
+This is the lobby of your building, dominated by a huge, age-spotted mirror, across from the elevator door. There is a door at the back of the lobby, on the north wall, that leads to some service area. The way out to the street is east. Check yourself in the mirror.
+
+> e
+[ Sidewalk.                                           Score: 250  Moves: 102 ]
+The street in front of your building is a busy little spot. A
+steady flow of pedestrian and robotic traffic passes through,
+going to and from the bus confluence to the north, the subway
+entrance to your south, and the service bridge to the southeast.
+From here you can go north and south, depending on which mode of
+transportation you will require. To get over to the municipal
+complex you would have to cross the narrow covered walkbridge
+southeast. Southwest, you can see a quiet looking sidestreet,
+though to get to it, you will have to squeeze by the newly erected
+subway kisok. There is an alley, as well, to the  northwest, dead
+end, as far as you know. All along the eastern  side of the sidewalk
+is a rail, overlooking the whizzing traffic of the magnegrid. Your
+building shares the block with an abandoned warehouse.
+   You can see the Chronos Tower.
+
+> nw
+[ Alley.                                              Score: 250  Moves: 103 ]
+You are in a narrow alleyway that runs along the north side of the
+closed warehouse. The alley dead-ends at a wire mesh fence to the
+west. Beyond this is the expanse of the utility lot. The north wall
+of the alley seperates you from the heavy traffic of the North One
+robo-gridway. The ground here is dusty.
+   You have a trusty backup credcard.
+   There is a Kendall laser here.
+   There is a dead end here.
+   There is a very fancy hoverboard here.
+
+> get laser
+[ Alley.                                              Score: 250  Moves: 104 ]
+You pick up the kendall laser.
+
+> get backup credcard
+[ Alley.                                              Score: 250  Moves: 105 ]
+You pick up the backup credcard.
+
+> se
+[ Sidewalk.                                           Score: 250  Moves: 106 ]
+The street in front of your building is a busy little spot. A
+steady flow of pedestrian and robotic traffic passes through,
+going to and from the bus confluence to the north, the subway
+entrance to your south, and the service bridge to the southeast.
+From here you can go north and south, depending on which mode of
+transportation you will require. To get over to the municipal
+complex you would have to cross the narrow covered walkbridge
+southeast. Southwest, you can see a quiet looking sidestreet,
+though to get to it, you will have to squeeze by the newly erected
+subway kisok. There is an alley, as well, to the  northwest, dead
+end, as far as you know. All along the eastern  side of the sidewalk
+is a rail, overlooking the whizzing traffic of the magnegrid. Your
+building shares the block with an abandoned warehouse.
+   You can see the Chronos Tower.
+
+> x watch
+[x -> examine]
+[ Sidewalk.                                           Score: 250  Moves: 107 ]
+You study your inexpensive digital watch...
+
+The time is now 28 after 7 A.M.
+
+> wear shield
+[ Sidewalk.                                           Score: 250  Moves: 108 ]
+The energy shield is meant to be worn under your clothing.
+
+> wear shield
+[ Sidewalk.                                           Score: 250  Moves: 109 ]
+The energy shield is meant to be worn under your clothing.
+
+> wear shield
+[ Sidewalk.                                           Score: 250  Moves: 110 ]
+The energy shield is meant to be worn under your clothing.
+
+> wear shield
+[ Sidewalk.                                           Score: 250  Moves: 111 ]
+The energy shield is meant to be worn under your clothing.
+
+> x watch
+[x -> examine]
+[ Sidewalk.                                           Score: 250  Moves: 112 ]
+You study your inexpensive digital watch...
+
+The time is now 37 after 7 A.M.
+
+> n
+[ Crossing bridge.                                    Score: 250  Moves: 113 ]
+You are crossing a bridge over the 14th East-West robo-gridway. Underneath you the whizzing automated traffic threads its way through the city. To the south you can see your apartment building. The greater city extends to the southeast. North of you is the northside transpo confluence, where skybuses and cabs land and take off throughout the day and night. Far To your north you can see the Chronos tower.
+
+> n
+[ Transportation confluence.                          Score: 250  Moves: 114 ]
+As you step out onto the confluence you run into your neighbor, the extraterrestrial woman from down the hall, Mari (you can't pronounce her last name). She is boarding a cab, but takes a moment to speak with you. She wants to know if you've seen her son Bobbi. She seems concerned that he may be playing in the utility lot behind your building. She gives you a business card with her name and work number on it, then she glances at her watch and steps into the cab; you hear her directing it to the hospital before the door slides shut. The cab lifts quickly into the sky and disappears into the busy airways.
+
+You stand on a wide paved area where sky buses land. To the south you can see the towers of greater Centropolis. To the north are the rolling hills of the free range. On the northern horizon you can see the Chronos Tower. There is a sign by the skybus landing platform that tells you northbound skybuses come every half hour.
+
+> look
+[ Transportation confluence.                          Score: 250  Moves: 115 ]
+A skybus lands.
+
+You see your colleague Dr. Diggs emerge from the crowd and step up to the loading ramp.
+
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+
+   Your professor, Dr. Diggs, is here.
+   There is a northbound skybus here.
+
+> warn diggs about skybus
+[ Transportation confluence.                          Score: 300  Moves: 116 ]
+You call out urgently to Diggs not to board the skybus.
+
+Dr. Diggs takes heed of the urgency in your voice, and steps away from the ramp. Together you watch while the skybus rises into the air, and immediately is enveloped in smoke and flame. Diggs turns to you and levels a penetrating and questioning look at you.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 117 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 118 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 119 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 120 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 121 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 122 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 123 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 124 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 125 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 126 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 127 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 128 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+
+> x watch
+[x -> examine]
+[ Transportation confluence.                          Score: 300  Moves: 129 ]
+You study your inexpensive digital watch...
+
+The time is now 40 after 7 A.M.
+
+> look
+[ Transportation confluence.                          Score: 300  Moves: 130 ]
+A clunky old autovendor has rolled onto the scene, a wandering dogmatic. It is shaped like a hotdog, bun and all, under a yellow parasol. It broadcasts soothing music through a horn shaped speaker. Its 'head' swivels, sensors taking in the morning crowd, looking for a customer. Wouldn't you like a mouthwatering hot dog right about now?
+
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   You can see the Chronos Tower.
+   There is flaming wreckage here.
+
+   Your professor, Dr. Diggs, is here.
+   There is a wandering Dogmatic here.
+
+> borrow hotdog
+[ Transportation confluence.                          Score: 300  Moves: 131 ]
+Very well, you BORROW the HOTDOG.
+
+> eat hotdog
+[ Transportation confluence.                          Score: 300  Moves: 132 ]
+Very well, you EAT the HOTDOG.
+
+> s
+[ Crossing bridge.                                    Score: 300  Moves: 133 ]
+You are crossing a bridge over the 14th East-West robo-gridway. Underneath you the whizzing automated traffic threads its way through the city. To the south you can see your apartment building. The greater city extends to the southeast. North of you is the northside transpo confluence, where skybuses and cabs land and take off throughout the day and night. Far To your north you can see the Chronos tower.
+
+> s
+[ Sidewalk.                                           Score: 300  Moves: 134 ]
+As you make your way across the bridge, heading back to your block, you see a disturbing sight. Some boys have hopped the rail in front of your building, and are playing on their hoverboards on the gridway below, darting in and out of the automated traffic. One of them, a largeheaded lad with a bright orange ca is whizzing along the sidewalk ahead of you. He vanishes into the alleyway on the northwest  side of your building.
+
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
+
+> sw
+You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
+
+[ Slideway nexus.                                     Score: 300  Moves: 135 ]
+This is the entranceway to the intra-city slideways. Never your
+favorite way to travel... very claustrophobic, but, if you had
+some place to go in Centropolis, convenient and, very important
+sometimes, free. All you need is your central transpo card... There
+is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take
+you to the administrative district; 1, 3, 7 and 13 will take you to
+the business district; and 4, 11 and 15 will take you to the malls.
+Do you need to go to any of those places? From this far northwest
+corner of town, any of those trips will take about fifteen minutes
+by slideway. What interests you most is that there is a shuttle
+every fifteen minutes to the Chronos Complex.
+    All you need to travel is a transpo card.
+
+> u
+[ Subterraine ramp.                                   Score: 300  Moves: 136 ]
+You stand on a ramp down to the complex of subterrain slideways. Both humans and light servoids use this network to get around town. From here it looks like you may go only go down or back north. In any event, that's how the flow of people seems to go. So don't just stand there.
+
+> n
+[ Sidewalk.                                           Score: 300  Moves: 137 ]
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
+
+> sw
+You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
+
+[ Slideway nexus.                                     Score: 300  Moves: 138 ]
+This is the entranceway to the intra-city slideways. Never your
+favorite way to travel... very claustrophobic, but, if you had
+some place to go in Centropolis, convenient and, very important
+sometimes, free. All you need is your central transpo card... There
+is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take
+you to the administrative district; 1, 3, 7 and 13 will take you to
+the business district; and 4, 11 and 15 will take you to the malls.
+Do you need to go to any of those places? From this far northwest
+corner of town, any of those trips will take about fifteen minutes
+by slideway. What interests you most is that there is a shuttle
+every fifteen minutes to the Chronos Complex.
+    All you need to travel is a transpo card.
+
+> u
+[ Subterraine ramp.                                   Score: 300  Moves: 139 ]
+You stand on a ramp down to the complex of subterrain slideways. Both humans and light servoids use this network to get around town. From here it looks like you may go only go down or back north. In any event, that's how the flow of people seems to go. So don't just stand there.
+
+> n
+[ Sidewalk.                                           Score: 300  Moves: 140 ]
+The street in front of your building is a busy little spot. A steady flow of pedestrian and robotic traffic passes through, going to and from the bus confluence to the north, the subway entrance to your south, and the service bridge to the southeast. From here you can go north and south, depending on which mode of transportation you will require. To get over to the municipal complex you would have to cross the narrow covered walkbridge southeast. Southwest, you can see a quiet looking sidestreet, though to get to it, you will have to squeeze by the newly erected subway kisok. There is an alley, as well, to the  northwest, dead end, as far as you know. All along the eastern  side of the sidewalk is a rail, overlooking the whizzing traffic of the magnegrid. Your building shares the block with an abandoned warehouse.
+
+> wear shield
+[ Sidewalk.                                           Score: 300  Moves: 141 ]
+The energy shield is meant to be worn under your clothing.
+
+> wear shield
+[ Sidewalk.                                           Score: 300  Moves: 142 ]
+The energy shield is meant to be worn under your clothing.
+
+> sw
+You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
+
+[ Slideway nexus.                                     Score: 300  Moves: 143 ]
+This is the entranceway to the intra-city slideways. Never your
+favorite way to travel... very claustrophobic, but, if you had
+some place to go in Centropolis, convenient and, very important
+sometimes, free. All you need is your central transpo card... There
+is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take
+you to the administrative district; 1, 3, 7 and 13 will take you to
+the business district; and 4, 11 and 15 will take you to the malls.
+Do you need to go to any of those places? From this far northwest
+corner of town, any of those trips will take about fifteen minutes
+by slideway. What interests you most is that there is a shuttle
+every fifteen minutes to the Chronos Complex.
+    All you need to travel is a transpo card.
+
+> u
+[ Subterraine ramp.                                   Score: 300  Moves: 144 ]
+You stand on a ramp down to the complex of subterrain slideways. Both humans and light servoids use this network to get around town. From here it looks like you may go only go down or back north. In any event, that's how the flow of people seems to go. So don't just stand there.
+
+> n
+[ Sidewalk.                                           Score: 300  Moves: 145 ]
+The street in front of your building is a busy little spot. A
+steady flow of pedestrian and robotic traffic passes through,
+going to and from the bus confluence to the north, the subway
+entrance to your south, and the service bridge to the southeast.
+From here you can go north and south, depending on which mode of
+transportation you will require. To get over to the municipal
+complex you would have to cross the narrow covered walkbridge
+southeast. Southwest, you can see a quiet looking sidestreet,
+though to get to it, you will have to squeeze by the newly erected
+subway kisok. There is an alley, as well, to the  northwest, dead
+end, as far as you know. All along the eastern  side of the sidewalk
+is a rail, overlooking the whizzing traffic of the magnegrid. Your
+building shares the block with an abandoned warehouse.
+   You can see the Chronos Tower.
+
+> sw
+You find yourself caught in the surge of people going down into the underground. You have glimpse of a quiet street going off to the southwest, but it is lost as you are borne down the steps.
+
+[ Slideway nexus.                                     Score: 300  Moves: 146 ]
+This is the entranceway to the intra-city slideways. Never your
+favorite way to travel... very claustrophobic, but, if you had
+some place to go in Centropolis, convenient and, very important
+sometimes, free. All you need is your central transpo card... There
+is a gate with many passageways beyond it, and a city directory.
+The directory informs you that: Slideways 8, 10, 12 and 14 will take
+you to the administrative district; 1, 3, 7 and 13 will take you to
+the business district; and 4, 11 and 15 will take you to the malls.
+Do you need to go to any of those places? From this far northwest
+corner of town, any of those trips will take about fifteen minutes
+by slideway. What interests you most is that there is a shuttle
+every fifteen minutes to the Chronos Complex.
+    All you need to travel is a transpo card.
+
+> u
+[ Subterraine ramp.                                   Score: 300  Moves: 147 ]
+You stand on a ramp down to the complex of subterrain slideways. Both humans and light servoids use this network to get around town. From here it looks like you may go only go down or back north. In any event, that's how the flow of people seems to go. So don't just stand there.
+
+> n
+[ Sidewalk.                                           Score: 300  Moves: 148 ]
+The street in front of your building is a busy little spot. A
+steady flow of pedestrian and robotic traffic passes through,
+going to and from the bus confluence to the north, the subway
+entrance to your south, and the service bridge to the southeast.
+From here you can go north and south, depending on which mode of
+transportation you will require. To get over to the municipal
+complex you would have to cross the narrow covered walkbridge
+southeast. Southwest, you can see a quiet looking sidestreet,
+though to get to it, you will have to squeeze by the newly erected
+subway kisok. There is an alley, as well, to the  northwest, dead
+end, as far as you know. All along the eastern  side of the sidewalk
+is a rail, overlooking the whizzing traffic of the magnegrid. Your
+building shares the block with an abandoned warehouse.
+   You can see the Chronos Tower.
+
+> sw
+[ 334rth Street.                                      Score: 300  Moves: 149 ]
+This is a little pedestrian side street. This section of town used
+to be posh, and the shops on this street were once pricey antique
+shops and the like. Now all are closed but one, and that is a small
+anonymous looking store to the north. The street dead-ends at a
+wire mesh fence to the west. Beyond this you can see the utility
+lot. To your east you can see the entry ramp to the underground
+slideways.
+   There is a repair shop here.
+
+> n
+[ 334rth Street.                                      Score: 350  Moves: 150 ]
+You step into the shop and up to the counter. The shop keeper recognizes you and tells you that your probe is repaired. He finds it under the counter and tells you about the work that he did on its sensors and floaters.
+
+The shopkeeper takes your credcard and makes a transfer on his cash console. He takes your probe from the shelf behind him and hands it over to you. You step out onto the sidewalk, thinking, of course, about how late it is getting. You must have been the only customer he was expecting, because he closes up after your departure.
+
+> e
+[ Subterraine ramp.                                   Score: 350  Moves: 151 ]
+You stand on a ramp down to the complex of subterrain slideways. Both humans and light servoids use this network to get around town. From here it looks like you may go only go down or back north. In any event, that's how the flow of people seems to go. So don't just stand there.
+
+> n
+[ Sidewalk.                                           Score: 350  Moves: 152 ]
+The street in front of your building is a busy little spot. A
+steady flow of pedestrian and robotic traffic passes through,
+going to and from the bus confluence to the north, the subway
+entrance to your south, and the service bridge to the southeast.
+From here you can go north and south, depending on which mode of
+transportation you will require. To get over to the municipal
+complex you would have to cross the narrow covered walkbridge
+southeast. Southwest, you can see a quiet looking sidestreet,
+though to get to it, you will have to squeeze by the newly erected
+subway kisok. There is an alley, as well, to the  northwest, dead
+end, as far as you know. All along the eastern  side of the sidewalk
+is a rail, overlooking the whizzing traffic of the magnegrid. Your
+building shares the block with an abandoned warehouse.
+   You can see the Chronos Tower.
+
+> n
+[ Crossing bridge.                                    Score: 350  Moves: 153 ]
+You are crossing a bridge over the 14th East-West robo-gridway. Underneath you the whizzing automated traffic threads its way through the city. To the south you can see your apartment building. The greater city extends to the southeast. North of you is the northside transpo confluence, where skybuses and cabs land and take off throughout the day and night. Far To your north you can see the Chronos tower.
+
+> n
+[ Transportation confluence.                          Score: 350  Moves: 154 ]
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   There is flaming wreckage here.
+   There is a wandering Dogmatic here.
+
+> look
+[ Transportation confluence.                          Score: 350  Moves: 155 ]
+A skybus lands.
+
+You stand on a wide paved area where sky buses land. To the south
+you can see the towers of greater Centropolis. To the north are
+the rolling hills of the free range. On the northern horizon you
+can see the Chronos Tower. There is a sign by the skybus landing
+platform that tells you northbound skybuses come every half hour.
+   There is flaming wreckage here.
+
+   There is a wandering Dogmatic here.
+   There is an express skybus time.
+
+> board skybus
+[ The Chronos Pavillion.                              Score: 350  Moves: 156 ]
+You board the bus, pushing your credcard into the appropriate slot. You are beginning to realize there are not many people out and about... There are seats near the front. You take one. The bus lifts off and glides along fifty feet above the ground. Behind you can see the towers and smog of Centropolis. Ahead are the gleaming buildings of the Chronos Complex. It's really a very brief ride. In a few minutes the bus puts down on the wide pavilion before the Chronos Gates. You step down the ramp and into the morning sunlight.
+
+The Chronos Pavillion is a wide expanse of flagstone paving. There
+are rows of flowers, fountains, and pools with bridges. A great
+effort has gone into making this place splendorous. On the north
+side of the pavillion are the gates of the main building, and
+rising above them, the magnificent Chronos Tower. By the enormous
+clock on the tower you see the time. All around you is the bustle
+of excited activity, other cadets in graduation blacks, Chronos
+officers in finery, parents and friends of graduates. The pavillion
+is set among the fragrent pine woods of the Northern Preserve. There
+is a lone road stretching south toward the city, though overland
+traffic is fairly uncommon. There are exotic gardens to the west.
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ The Chronos Pavillion.                              Score: 350  Moves: 157 ]
+Your friend, Professor Diggs, approaches you. He expresses belated gratitude at your having saved his life. He asks you if you have managed to gather any evidence of the feared timeline invasion.
+
+The Chronos Pavillion is a wide expanse of flagstone paving. There
+are rows of flowers, fountains, and pools with bridges. A great
+effort has gone into making this place splendorous. On the north
+side of the pavillion are the gates of the main building, and
+rising above them, the magnificent Chronos Tower. By the enormous
+clock on the tower you see the time. All around you is the bustle
+of excited activity, other cadets in graduation blacks, Chronos
+officers in finery, parents and friends of graduates. The pavillion
+is set among the fragrent pine woods of the Northern Preserve. There
+is a lone road stretching south toward the city, though overland
+traffic is fairly uncommon. There are exotic gardens to the west.
+   You can see the Chronos Tower.
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ The Chronos Pavillion.                              Score: 350  Moves: 158 ]
+The Chronos Pavillion is a wide expanse of flagstone paving. There
+are rows of flowers, fountains, and pools with bridges. A great
+effort has gone into making this place splendorous. On the north
+side of the pavillion are the gates of the main building, and
+rising above them, the magnificent Chronos Tower. By the enormous
+clock on the tower you see the time. All around you is the bustle
+of excited activity, other cadets in graduation blacks, Chronos
+officers in finery, parents and friends of graduates. The pavillion
+is set among the fragrent pine woods of the Northern Preserve. There
+is a lone road stretching south toward the city, though overland
+traffic is fairly uncommon. There are exotic gardens to the west.
+   You can see the Chronos Tower.
+   Your professor, Dr. Diggs, is here.
+
+> look
+[ The Chronos Pavillion.                              Score: 350  Moves: 159 ]
+The Chronos Pavillion is a wide expanse of flagstone paving. There
+are rows of flowers, fountains, and pools with bridges. A great
+effort has gone into making this place splendorous. On the north
+side of the pavillion are the gates of the main building, and
+rising above them, the magnificent Chronos Tower. By the enormous
+clock on the tower you see the time. All around you is the bustle
+of excited activity, other cadets in graduation blacks, Chronos
+officers in finery, parents and friends of graduates. The pavillion
+is set among the fragrent pine woods of the Northern Preserve. There
+is a lone road stretching south toward the city, though overland
+traffic is fairly uncommon. There are exotic gardens to the west.
+   You can see the Chronos Tower.
+   Your professor, Dr. Diggs, is here.
+
+> tell diggs about structure
+[ The Chronos Pavillion.                              Score: 400  Moves: 160 ]
+You tell Diggs about the dome in the lot, describing how the insect seemed to appear on top of it, growing larger, as if it were coming from a great distance. He nods, "Yes, that would be it. Nick, your assistance has been invaluable... this is one of the most important events that has ever faced Chronos. I'm going to be sure you are assigned to the investigation."
+
+> unflenz insect
+[ The Chronos Pavillion.                              Score: 450  Moves: 161 ]
+Very well, you UNFLENZ the INSECT.
+
+Intently, Diggs studies the evidence you have brought, taking measurements with a powerful microsensor. "Nick, there's no question that this does not come from this universe. Now that we have it, we'll be able to analyze it for matter configuration... we'll then be able to isolate which parallel universe it comes from. And perhaps locate the intruding gate."
+
+> w
+[ Gardens of time...                                  Score: 450  Moves: 162 ]
+You are in the gardens on the west side of the Great Hall. You
+are surrounded by remarkable landscaping, redolent with plants
+from many worlds. To your northeast, there is a side door to the
+Hall, which is likely to be locked.
+   There is a beautiful fountain here.
+
+> look
+[ Gardens of time...                                  Score: 450  Moves: 163 ]
+You glimpse a saboteur, a sinister looking character, carrying an ominous device. He is also dressed in a black cloak. You do not get a clear look at his face, but the impression you get is of gauntness and age.
+
+He seems to be picking the lock of the side entrance to the Chronos Hall. Perhaps sensing your eyes on him, he turns and levels a very deadly looking handgun at you. His first shot is wide of the mark.
+
+You are in the gardens on the west side of the Great Hall. You
+are surrounded by remarkable landscaping, redolent with plants
+from many worlds. To your northeast, there is a side door to the
+Hall, which is likely to be locked.
+   There is a beautiful fountain here.
+   There is a cloaked saboteur here.
+
+> stun saboteur
+[ Gardens of time...                                  Score: 500  Moves: 164 ]
+Very well, you STUN the SABOTEUR.
+
+> remove suit
+[ Gardens of time...                                  Score: 500  Moves: 165 ]
+You're naked.
+
+> wear uniform
+[ Gardens of time...                                  Score: 500  Moves: 166 ]
+You put on the CEREMONIAL UNIFORM.
+
+> e
+[ The Chronos Pavillion.                              Score: 500  Moves: 167 ]
+The Chronos Pavillion is a wide expanse of flagstone paving. There
+are rows of flowers, fountains, and pools with bridges. A great
+effort has gone into making this place splendorous. On the north
+side of the pavillion are the gates of the main building, and
+rising above them, the magnificent Chronos Tower. By the enormous
+clock on the tower you see the time. All around you is the bustle
+of excited activity, other cadets in graduation blacks, Chronos
+officers in finery, parents and friends of graduates. The pavillion
+is set among the fragrent pine woods of the Northern Preserve. There
+is a lone road stretching south toward the city, though overland
+traffic is fairly uncommon. There are exotic gardens to the west.
+   You can see the Chronos Tower.
+   There is a stunned insect here.
+   Your professor, Dr. Diggs, is here.
+
+> x watch
+[x -> examine]
+[ The Great Hall                                      Score: 500  Moves: 167 ]
+The deep bells of the tower begin to toll, and the gates of the Great Hall open. The dean of the institute invites the guests and families to enter, and instructs all the graduates to line up and prepare to approach the dais. You step into line. The dean of students walks up and down the line, looking you over.
+
+At the head of the line of cadets, you march into the great hall.
+This is a proud moment for you, and though you are exhausted from
+the difficulties you encountered getting here today, you stand
+straight, strong and proud as you receive your diploma.
+   The only thing that mars the glory of the event is that, as
+Dean Grace hands you your diploma, you cut a loud and exceedingly
+odiferous fart... a result of the hot dog you ate earlier. Stick
+with your nutrisims, pal.
+   Congratulations, you are now an honored member of the timeline
+corps. In just a few days, you will receive your first assignment.
+In order to load TimeSquared Chapter Two, you will need to know
+that your partners are: Bobbi, Mari, Diggs and Gmurr.
+
+***** You have won! *****
+
+Your score is 500 (out of 500 possible). You have visited 21 locations (out of 31 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

@@ -1,0 +1,123 @@
+
+
+inventory
+x lint
+untangle lint
+plant seed
+get bearings
+n
+drink water
+get bearings
+e
+x spire
+remove shoes
+get shoes
+climb spire
+z
+z
+z
+drop shoes
+drop compass
+swim
+d
+get shoes
+get compass
+s
+ride seahorse
+wear shoes
+nw
+nw
+nw
+nw
+nw
+nw
+nw
+nw
+nw
+nw
+nw
+n
+n
+n
+n
+n
+n
+n
+n
+unload cart
+get mouse
+get stone
+lift cart
+n
+w
+s
+ask mendicant about himself
+ask mendicant about courtyard
+eat dates
+share dates with mouse
+give mouse to mendicant
+z
+z
+z
+ask mendicant about flame
+se
+n
+w
+fetch key
+put cheese in hole
+z
+z
+z
+z
+z
+z
+z
+z
+z
+fetch key
+unlock door with key
+get mouse
+e
+e
+n
+d
+close eyes
+visualize match
+summon match
+get match
+break hinges
+e
+get book
+memorize maps
+w
+u
+extinguish match
+s
+push brick
+lift board
+get stone
+get flute
+get bottle
+get lint
+get compass
+get shoes
+look
+n
+u
+s
+turn painting
+n
+throw compass at mirror
+get compass
+s
+s
+look
+se
+n
+n
+nw
+nw
+look
+nw
+look
+knock on door

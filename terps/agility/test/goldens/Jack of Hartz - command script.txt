@@ -1,0 +1,267 @@
+
+
+
+open knapsack
+get matches
+drop matches
+get horn
+drop horn
+get letter
+drop letter
+get rag
+drop rag
+remove knapsack
+climb tree
+get dagger
+d
+get letter
+tear letter
+get papers
+get matches
+get rag
+get horn
+e
+get stone
+s
+attack snake
+get snake
+x undergrowth
+n
+e
+pick tulip
+tiptoe through tulips
+n
+n
+w
+z
+z
+z
+talk to sage
+e
+e
+e
+n
+get shovel
+s
+w
+w
+s
+s
+s
+w
+s
+dig
+get bulb
+n
+e
+tiptoe through tulips
+n
+n
+light torch
+ne
+search shadows
+drop stone
+drop matches
+drop shovel
+drop snake
+drop horn
+drop tulip
+drop papers
+drop dagger
+drop rag
+climb stalagmite
+lift guano
+get chocolates
+d
+walk around stalagmite
+get cord
+walk around stalagmite
+get stone
+get matches
+get shovel
+get snake
+get horn
+get tulip
+get papers
+get dagger
+get rag
+sw
+drop papers
+e
+e
+wash chocolates
+w
+w
+d
+wash horn
+u
+nw
+dig
+w
+w
+drop stone
+drop snake
+drop horn
+drop cord
+drop fork
+drop rag
+drop bulb
+drop dagger
+s
+s
+s
+w
+w
+s
+scramble into pit
+dig
+dig
+dig
+dig
+search roots
+get all
+drop shovel
+light torch
+n
+n
+give tulip to monarch
+get hammer
+sit on throne
+look under cushions
+push disk
+get amulet
+wear amulet
+lift tapestries
+n
+sneeze
+search ledges
+get opal
+s
+say sunset
+get amethyst
+push mirror
+s
+search rubble
+n
+w
+give chocolates to troll
+get axe
+w
+get emerald
+w
+w
+crawl under throne
+get ruby
+crawl
+s
+s
+s
+e
+throw torch to beach
+jump
+get matches
+s
+get torch
+sieve sand
+chop trees
+drop strainer
+get logs
+w
+say xoxo
+d
+n
+n
+e
+e
+drop logs
+w
+w
+get all
+w
+put matches on altar
+e
+s
+s
+s
+w
+s
+chop plants
+get leaves
+get stems
+drop axe
+drop all
+get stems
+plait stems
+get all
+n
+w
+prise nails
+get nails
+e
+e
+tiptoe through tulips
+n
+n
+w
+put leaves on altar
+crush leaves
+roll cigarettes
+e
+e
+e
+s
+put stick into hole
+get pole
+n
+make raft
+sail raft
+feed crocodile
+get tin
+rub fork
+get fork
+s
+kick wall
+remove amulet
+drop all
+get matches
+get torch
+light torch
+drop matches
+squeeze through gap
+feel in boat
+get pearl
+squeeze through gap
+get all
+n
+n
+give cigarettes to gnome
+give matches to gnome
+search gnome
+get brass key
+search gnome
+pick grass
+nw
+unlock door
+w
+look under trough
+unlock halter
+feed zandria
+remove amulet
+drop all
+get cord
+tie cord to halter
+get all
+e
+se
+s
+sail raft
+w
+w
+s
+s
+s
+w
+w
+play horn
+look
+

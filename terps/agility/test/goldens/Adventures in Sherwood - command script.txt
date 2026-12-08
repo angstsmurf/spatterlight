@@ -1,0 +1,15 @@
+# Partial: staff, waterfall hideout, leathers and healing scroll.
+x
+
+w
+w
+get staff
+w
+w
+n
+ne
+get green leathers
+wear leathers
+get scroll
+read scroll
+score

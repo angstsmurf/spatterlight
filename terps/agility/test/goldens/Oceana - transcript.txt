@@ -1,0 +1,569 @@
+
+Loading game...
+
+    +------------------------------------------------------------------+
+    |       ╔════════════════╗  ╔═══════════╦══════╦═══════════╗       |
+    |    ┌──╢  ┌──────────┐  ╟──╢  ╔════════╝  An  ╚════════╗  ╟──┐    |
+    | ┌──┼──╢  │  OCEANA  │  ╟──╫──╢  adventure in a world  ╟──╫──┼──┐ |
+    | │  └──╢  └──────────┘  ╟──╢  ╚══╗  of the future.  ╔══╝  ╟──┘  │ |
+    | │     ╚═══╤════════════╝  ╚═════╩══════════════════╩═╤═══╝     │ |
+    | │         │   ╔══════════════════════════════════╗   │         │ |
+    | └─────────┼───╢  Written By    : Philip Boswell  ╟───┼─────────┘ |
+    |           └───╢  Play Tested By: Andrew Boswell  ╟───┘           |
+    |               ╚══════════════════════════════════╝               |
+    +------------------------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+In the year 2089 earth began its period of colonial expansion.  First colonized were the other planets in its own solar system.  These were the first permanent cities on other planets in which civilian personnel lived. Before then, the only off world civilian colony was on the moon.  As these colonies grew and prospered, mankind turned its efforts to exploring outside its own solar system and so the push was on to design and build interstellar spacecraft capable of moving man out into the galaxy.  In 2156, the first exploration craft were sent to Alpha-Centauri, earth's closest neighbor.  When they got there they reported that there were eleven planets it the system, two of which could support humans.  After the Centauri system was thoroughly explored, the exploration craft returned to earth's solar system and were readied for voyages to other stars.
+
+In the year 2201, the first colonies were set up on the third and fourth planets of the Centauri system.   The planets were named PIBOS and ERANOS.  One of the most startling discovers made by the colony on PIBOS was the finding of ruins of an ancient undersea civilization.  It was decided that to make excavations easier that an undersea base would be constructed to coordinate all excavations of the ruins.  The base was named OCEANA and became fully operational in the year 2245.  OCEANA remained operational and excavations continued for 12 years.
+
+While the excavations were going on at OCEANA, political conditions between PIBOS and ERANOS decayed to the point of war between the two planets. The goal of this war, it was said, was to determine which planet would control the Centauri system.  In the year 2257, OCEANA became the main base of operations for the PIBOS war effort.  Powerful weapons were created that could destroy missiles or ships in space.  One of the most powerful was an energy cannon that was built into the structure of OCEANA itself.  The cannon could hit an destroy any object on the surface or in orbit.  The energy cannaon at OCEANA was the only on ever built.  If not for some last minute negotiations between the leaderships of the two planets, war would have been inevitable. The negotiations were successful and a joint leadership council was set up to allow both planets to control their system together.  After the peace was established, it was decided that OCEANA would be shut down.  The commander of OCEANA resisted this and tried to take control of the base, but was unsuccessful.  He did manage to let a small portion of a lethal virus loose in the base.  After releasing the virus, OCEANA's commander disappeared.  The virus killed many members of OCEANA's crew before a cure was found.  A search was undertaken to locate the commander, but he was never found.  He was finally listed as missing and presumed dead.  OCEANA was shut down after that incident and has not been visited since.
+
+The year is now 2304 and political tensions between the two planets are growing.  Speculators say that war is inevitable and that with the more sophisticated weapons now available,  the results of such a war are beyond imagination.  The government of ERANOS has given indications that it is still willing to negotiate, but the government of PIBOS is refusing all attempts to negotiate.  There are rebel groups on PIBOS that have tried to overthrow the government but haven't had the power to do it.  In secret communications between ERANOS and these rebel groups, it was decided that the only way to convince the government of PIBOS to submit to negotiations was to destroy its war machines.  To do this, it was decided to send someone, you, back to OCEANA to repair, if necessary, and take control of the weapons there and use them to destroy the government's weapons.
+
+     You were given a submarine capable of making the journey to OCEANA and
+told that if you weren't able to complete your mission in fifteen hours, it
+would be too late to stop the war.  Three hours after you left in your sub,
+you located OCEANA.  It looked like a giant hemisphere on the ocean floor.  You
+found the airlock and maneuvered your sub to connect with it.  Your sub's
+automated docking system took over and docked your sub.  You are ready to
+explore OCEANA and complete your mission.  You have fifteen hours...GOOD LUCK!
+          --- HIT ANY KEY ---
+
+w
+
+[ Your Sub                                               Score: 0    6:00 am ]
+
+Your Sub
+You are in your submarine, a one-man craft designed for deep-sea exploration.
+Through the window in the front of the sub you can see the ocean floor and the
+smooth, silvery outer surface of OCEANA.  Directly in front of you is your
+chair.  In front of the chair, at arm's reach are your sub's controls.  The
+outer door is to the east.  The door is closed.
+   There is some scuba gear here.
+
+> wear scuba gear
+[ Your Sub                                               Score: 0    6:01 am ]
+You are now wearing the scuba gear.
+
+> open outer door
+[ Your Sub                                               Score: 0    6:02 am ]
+The outer door is now open.
+
+> e
+[ Airlock                                                Score: 0    6:03 am ]
+
+Airlock
+You are in OCEANA's airlock.  The outer airlock door is to the west and the inner airlock door is to the east.  The outer door is open and the inner door is closed.
+
+> close outer door
+[ Airlock                                                Score: 0    6:04 am ]
+The outer door is now closed.
+
+> open inner door
+[ Airlock                                                Score: 0    6:05 am ]
+The inner door is now open.
+
+> e
+[ Equipment Room                                         Score: 0    6:06 am ]
+
+Equipment Room
+The inhabitants of OCEANA must have used this room to put on their diving
+equipment before entering the airlock to the west.  The inner airlock door is
+open.  There is also an exit to the south.
+   There is a yellow flashlight here.
+
+> remove scuba gear
+[ Equipment Room                                         Score: 0    6:07 am ]
+You remove the scuba gear.
+
+> get flashlight
+[ Equipment Room                                         Score: 0    6:08 am ]
+You are now carrying the yellow flashlight.
+
+> turn on flashlight
+[ Equipment Room                                         Score: 0    6:09 am ]
+The flashlight is now on!
+
+> turn off flashlight
+[ Equipment Room                                         Score: 0    6:10 am ]
+The flashlight is now off!
+
+> s
+[ Corridor                                               Score: 0    6:11 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the south.  There are doors to the north and east.
+
+> s
+[ Corridor                                               Score: 0    6:12 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south. There are doors to the east and west.
+
+> s
+[ Corridor Junction                                      Score: 0    6:13 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> s
+[ Elevator                                               Score: 0    6:14 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push two button
+[ Elevator                                               Score: 0    6:15 am ]
+You press the two button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Northeast-Southwest Corridor                           Score: 0    6:16 am ]
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+
+> ne
+[ Northeast-Southwest Corridor                           Score: 0    6:17 am ]
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest. The corridor continues to the northeast and southwest.
+
+> nw
+[ Laboratory                                             Score: 0    6:18 am ]
+
+Laboratory
+This room is clearly a laboratory.  There are many workstations and there are
+test tubes, flasks, and beakers all over the place.  There are also devices
+which look like microscopes and balances.  The condition of the room leads to
+room leads to the conclusion that the last people to use this room were in a
+hurry to finish their experiments.  The only exit is to the southeast.
+   There is a small vial here.
+      There is a clear liquid here.
+
+> get vial
+[ Laboratory                                             Score: 0    6:19 am ]
+You are now carrying the small vial.
+
+> drink liquid
+[ Laboratory                                            Score: 10    6:20 am ]
+As you drink the liquid, a warm, tingling feeling comes over you.  When the feeling passes, you feel as healthy as you ever have.
+
+> se
+[ Northeast-Southwest Corridor                          Score: 10    6:21 am ]
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest. The corridor continues to the northeast and southwest.
+
+> sw
+[ Northeast-Southwest Corridor                          Score: 10    6:22 am ]
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+
+> s
+[ Elevator                                              Score: 10    6:23 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push one button
+[ Elevator                                              Score: 10    6:24 am ]
+You press the one button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ North-South Corridor                                  Score: 10    6:25 am ]
+
+North-South Corridor
+This is a wide n-s corridor.  There are doors to the east and west and the corridor continues to the north.  To the south is the elevator and next to the elevator is a white button.  A large 1 is printed on the western wall.
+
+> w
+[ Commander's Office                                    Score: 10    6:26 am ]
+
+Commander's Office
+This room must have been the office of OCEANA's commander.  He had an ornately
+carved desk with a tall chair behind it.  There is also a set of shelves in the
+northern wall and a painting hanging on the western wall.  The only exit is to
+the east.
+   There is a yellow crystal here. ( on the desk )
+
+> open door
+[ Commander's Office                                    Score: 15    6:27 am ]
+A hidden door in the northern wall swings open.
+
+> n
+[ Secret Room                                           Score: 15    6:28 am ]
+
+Secret Room
+This is a secret room that the commander must have used.  The room may have
+held something at one time, but now the room is quite empty.  The only exit is
+to the south.
+   There is a pink key here.
+   There is a silver sphere here.
+
+> get sphere
+[ Secret Room                                           Score: 15    6:29 am ]
+You are now carrying the silver sphere.
+
+> get pink key
+[ Secret Room                                           Score: 15    6:30 am ]
+You are now carrying the pink key.
+
+> s
+[ Commander's Office                                    Score: 15    6:31 am ]
+
+Commander's Office
+This room must have been the office of OCEANA's commander.  He had an ornately
+carved desk with a tall chair behind it.  There is also a set of shelves in the
+northern wall and a painting hanging on the western wall.  There is an open
+door in the northern wall and an exit to the the east.
+   There is a yellow crystal here. ( on the desk )
+
+> e
+[ North-South Corridor                                  Score: 15    6:32 am ]
+
+North-South Corridor
+This is a wide n-s corridor.  There are doors to the east and west and the corridor continues to the north.  To the south is the elevator and next to the elevator is a white button.  A large 1 is printed on the western wall.
+
+> s
+[ Elevator                                              Score: 15    6:33 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push four button
+[ Elevator                                              Score: 15    6:34 am ]
+You press the four button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                     Score: 15    6:35 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> n
+[ Corridor                                              Score: 15    6:36 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south. There are doors to the east and west.
+
+> n
+[ Corridor                                              Score: 15    6:37 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the south.  There are doors to the north and east.
+
+> e
+[ Small Room                                            Score: 15    6:38 am ]
+
+Small Room
+You are in a small room.  The walls, ceiling and floor of the room are made of metal several inches thick.  On the northern wall there is a yellow button. The only exit is to the west.
+
+> push yellow button
+[ Small Room                                            Score: 15    6:39 am ]
+You push the yellow button and the door to the west closes and seals.  Next, you here the sound of some kind of machine behind one of the walls.  Pressure gradually builds on you body and you realize that this is a pressurization chamber.  Your ears pop several times before the pressure stops building.  You now find it difficult to breath normally.
+
+> open sphere
+[ Small Room                                            Score: 15    6:40 am ]
+You are having difficulty breathing normally!
+The silver sphere is now open.
+Inside, you see the following:
+   Computer module
+   Blue card
+   Gray mass
+
+> get module
+[ Small Room                                            Score: 15    6:41 am ]
+You are having difficulty breathing normally! You are now carrying the computer module.
+
+> get blue card
+[ Small Room                                            Score: 15    6:42 am ]
+You are having difficulty breathing normally! You are now carrying the blue card.
+
+> close sphere
+[ Small Room                                            Score: 15    6:43 am ]
+You are having difficulty breathing normally! The silver sphere is now closed.
+
+> push yellow button
+[ Small Room                                            Score: 15    6:44 am ]
+You are having difficulty breathing normally! You push the yellow button and the air pressure begins to drop.  Soon, the pressure has returned to normal and you are able to breath normally.  The door to the west unseals and opens.
+
+> w
+[ Corridor                                              Score: 15    6:45 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the south.  There are doors to the north and east.
+
+> s
+[ Corridor                                              Score: 15    6:46 am ]
+
+Corridor
+This is a n-s corridor.  The corridor continues to the north and the south. There are doors to the east and west.
+
+> s
+[ Corridor Junction                                     Score: 15    6:47 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> s
+[ Elevator                                              Score: 15    6:48 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push two button
+[ Elevator                                              Score: 15    6:49 am ]
+You press the two button and wait.  The elevator doors close and the elevator begins to ascend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Northeast-Southwest Corridor                          Score: 15    6:50 am ]
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+
+> ne
+[ Northeast-Southwest Corridor                          Score: 15    6:51 am ]
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest. The corridor continues to the northeast and southwest.
+
+> ne
+[ Curve                                                 Score: 15    6:52 am ]
+
+Curve
+The corridor from the southwest curves to the southeast here.
+
+> se
+[ Ladder Room                                           Score: 15    6:53 am ]
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is a crawl leading southeast.  There are doors to the northeast and southwest.
+
+> u
+[ Top of Ladder                                         Score: 15    6:54 am ]
+
+Top of Ladder
+You are at the top of a ladder at the north end of an access passage.  The passage continues to the south.
+
+> s
+[ Access Passage                                        Score: 15    6:55 am ]
+
+Access Passage
+You are in a narrow access passage.  The passage continues to the north and south.
+
+> s
+[ Inside a Computer                                     Score: 15    6:56 am ]
+
+Inside a Computer
+You seem to be in an access room inside an emmense computer.  All around you
+are computer modules, wires, cables, microchips and circuit boards.  The only
+exit is to the north.
+   There is a computer socket in the floor.
+      There is a broken computer module here.
+
+> get broken module
+[ Inside a Computer                                     Score: 15    6:57 am ]
+You are now carrying the broken module.
+
+> put computer module in socket
+[ Inside a Computer                                     Score: 25    6:58 am ]
+You insert the computer module into the socket and then you hear a voice.  The voice says, "Thank you for repairing me.  I think I can help you complete your mission.  Please come to me as soon as you are able."
+
+> n
+[ Access Passage                                        Score: 25    6:59 am ]
+
+Access Passage
+You are in a narrow access passage.  The passage continues to the north and south.
+
+> n
+[ Top of Ladder                                         Score: 25    7:00 am ]
+
+Top of Ladder
+You are at the top of a ladder at the north end of an access passage.  The passage continues to the south.
+
+> d
+[ Ladder Room                                           Score: 25    7:01 am ]
+
+Ladder Room
+This is the end a nw-se corridor.  A ladder leads up from here and there is a crawl leading southeast.  There are doors to the northeast and southwest.
+
+> nw
+[ Curve                                                 Score: 25    7:02 am ]
+
+Curve
+The corridor from the southwest curves to the southeast here.
+
+> sw
+[ Northeast-Southwest Corridor                          Score: 25    7:03 am ]
+
+Northeast-Southwest Corridor
+You are in a northeast-southwest corridor.  There is a door to the northwest. The corridor continues to the northeast and southwest.
+
+> sw
+[ Northeast-Southwest Corridor                          Score: 25    7:04 am ]
+
+Northeast-Southwest Corridor
+This is a ne-sw corridor that curves to the south at its sw end.  The corridor
+leads off to the northeast and there is a door to the southeast.  A closed
+yellow door leads northwest.  To the south is the elevator and next to the
+elevator is a white button.  A large 2 has been printed on the western wall.
+   There is a yellow slot in the wall next to the yellow door.
+
+> s
+[ Elevator                                              Score: 25    7:05 am ]
+
+Elevator
+You seem to be in an elevator.  There are six buttons arranged in a single
+column on the western wall.  The top button is brown and the other five are
+are black.  Each of the black buttons have a number printed on them.  The
+numbers range from 1, on the top black button, to 5, on the bottom black
+button.  The only exit is to the north.
+   There is a brown slot on the western wall next to the brown button.
+
+> push four button
+[ Elevator                                              Score: 25    7:06 am ]
+You press the four button and wait.  The elevator doors close and the elevator begins to descend.  After a few moments, the elevator comes to a halt and the doors open.
+
+> n
+[ Corridor Junction                                     Score: 25    7:07 am ]
+
+Corridor Junction
+You are at the junction between a n-s corridor and an e-w corridor.  There is an elevator to the south.  The elevator must be at this floor because the elevator door is open.  Next to the elevator door is a white button.  Corridors lead off to the north and east.  There is a large 4 printed on the western wall.
+
+> e
+[ Long Corridor                                         Score: 25    7:08 am ]
+
+Long Corridor
+This is a long e-w corridor.  There is a closed purple door in the northern
+wall.
+   There is a purple slot in the wall next to the purple door.
+
+> e
+[ Corridor Junction                                     Score: 25    7:09 am ]
+
+Corridor Junction
+A corridor from the west meets a corridor from the north here.  There is a
+closed green door in the eastern wall.
+   There is a green slot in the wall next to the green door.
+
+> n
+[ Bend                                                  Score: 25    7:10 am ]
+
+Bend
+A n-s corridor bends to the east here and becomes an e-w corridor.  The corridor continues to the south and east.
+
+> e
+[ East-West Corridor                                    Score: 25    7:11 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> n
+[ Control Booth                                         Score: 25    7:12 am ]
+
+Control Booth
+You are in a control booth which was probably used to control activities on the hangar deck visible through the windows.  There are control panels in front of you.  You can enter the hangar deck through the door to the east.  The only other exit is to the south.
+
+> e
+[ Hangar Deck                                           Score: 25    7:13 am ]
+
+Hangar Deck
+You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
+
+> in
+[ Inside the Submarine                                  Score: 25    7:14 am ]
+
+Inside the Submarine
+You are inside a small submarine.  In front of you are the submarine's controls
+and the hatch is behind you.  You can look through the window and see the
+hangar deck and the big door.
+   There is an yellow card here.
+
+> get yellow card
+[ Inside the Submarine                                  Score: 25    7:15 am ]
+You are now carrying the yellow card.
+
+> out
+[ Hangar Deck                                           Score: 25    7:16 am ]
+
+Hangar Deck
+You are in OCEANA's hangar deck.  It is very large and could probably house several underwater craft.  Most prominant is the huge metal door to the north. There are two sets of large clamps in the hangar.  These clamps must be for holding craft that cannot support themselves when not submersed.  Over in one corner of the hangar deck, there is a small submarine.  The only exit is up the stairs to the west.
+
+> w
+[ Control Booth                                         Score: 25    7:17 am ]
+
+Control Booth
+You are in a control booth which was probably used to control activities on the hangar deck visible through the windows.  There are control panels in front of you.  You can enter the hangar deck through the door to the east.  The only other exit is to the south.
+
+> s
+[ East-West Corridor                                    Score: 25    7:18 am ]
+
+East-West Corridor
+You are in an east-west corridor.  The corridor continues to the east and west.  There are doors to the north and south.
+
+> s
+[ Circular Room                                         Score: 25    7:19 am ]
+
+Circular Room
+You are in a circular room about 30 yards in diameter.  The walls and ceiling are smooth and featureless.  In the center of the room there is a large cylindrical chamber that goes from the floor to the ceiling and is ten feet in diameter.  You notice that there are several tubes leading from the chamber to the ceiling.  There is a large door on the eastern side of the chamber.  The only exit is to the the north.
+
+> in
+[ Inside Chamber                                        Score: 25    7:20 am ]
+
+Inside Chamber
+The chamber is cylindrical with a diameter of ten yards.  The walls are smooth
+and are made from metal several inches thick.  The floor is a grating through
+which you can see nothing except darkness.  On the northern wall there are two
+buttons.  One button is blue and the other is red.  The buttons are side by
+side with the red button on the left.  The door in the eastern side of the
+chamber is the only exit.
+   There is a blue slot centerd beneath the two buttons.
+
+> put blue card in slot
+[ Inside Chamber                                        Score: 25    7:21 am ]
+You have put the card in the slot.
+
+> 
+<end of input>

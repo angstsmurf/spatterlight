@@ -1,0 +1,62 @@
+# Direct route to the Operations Room; waits (z) steer the random encounters.
+x
+
+e
+n
+n
+u
+s
+get extinguisher
+n
+d
+s
+s
+s
+nw
+n
+n
+n
+n
+e
+open crate
+get panzerfaust
+get jacket
+wear jacket
+w
+d
+w
+w
+n
+n
+u
+u
+n
+attack monster with extinguisher
+n
+n
+n
+n
+z
+n
+n
+arm panzerfaust
+fire beetle with panzerfaust
+e
+n
+n
+z
+w
+n
+nw
+n
+d
+n
+n
+e
+e
+get hose
+put hose in squarefuelport
+drop hose
+get key
+n
+push key

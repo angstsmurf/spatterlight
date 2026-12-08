@@ -1,0 +1,222 @@
+# Sir Arthur: full-score route (90/90)
+
+
+open backpack
+get twine
+get matches
+get book
+drop twine
+drop matches
+drop book
+remove backpack
+climb tree
+move leaves
+get feather
+d
+i
+e
+look behind trees
+s
+attack snake with stick
+get snake
+n
+n
+push circle
+push octagon
+push triangle
+push square
+push oval
+n
+n
+e
+e
+n
+examine cliff
+s
+s
+look behind boulders
+n
+w
+w
+w
+pray
+tell monk
+e
+i
+s
+s
+s
+s
+e
+dig
+dig
+get garlic
+w
+n
+w
+get matches
+get book
+get twine
+light torch
+e
+n
+n
+n
+drop paddle
+drop shovel
+drop stick
+drop snake
+drop feather
+drop book
+drop twine
+d
+get hammer
+u
+drop matches
+n
+n
+get stalactite with hammer
+drop hammer
+s
+s
+drop stalactite
+n
+n
+get hammer
+s
+s
+get stalactite
+extinguish torch
+drop garlic
+get matches
+get paddle
+get shovel
+get stick
+get snake
+get feather
+get book
+get twine
+s
+s
+s
+w
+s
+dig
+dig
+dig
+dig
+get all
+drop shovel
+n
+light torch
+examine roots
+n
+n
+sit
+give stalactite to queen
+wear ring
+sit
+push button
+wait
+open desk
+get coin
+push mirror
+give hammer to troll
+n
+get key
+s
+e
+tell troll
+wear amulet
+e
+e
+tickle prince with feather
+s
+s
+s
+s
+s
+extinguish torch
+light torch
+ne
+open bag
+put book in bag
+put matches in bag
+close bag
+i
+jump
+sw
+i
+chop trees
+build raft
+open bag
+get matches
+get book
+launch raft
+throw snake at crocodile
+e
+unlock door with key
+n
+lotus
+n
+give book to guard
+w
+w
+unlock door with silver key
+n
+look
+s
+w
+n
+light torch
+push mirror
+e
+tell troll
+wear amulet
+e
+e
+sit
+push button
+
+s
+e
+e
+e
+s
+drop axe
+drop paddle
+drop iron key
+drop silver key
+drop matches
+drop bag
+remove ring
+i
+d
+d
+wait
+d
+put hook on chest
+get loop
+u
+u
+pull loop
+drop stick
+drop torch
+get paddle
+get chest
+drop loop
+s
+w
+put chest on raft
+launch raft
+
+get chest
+w
+move sand
+stand on disc
+home
+w
+look
+tell king
+answer john
+score

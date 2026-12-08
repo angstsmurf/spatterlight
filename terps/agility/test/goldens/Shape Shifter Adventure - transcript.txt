@@ -1,0 +1,1707 @@
+
+Loading game...
+
+             +------------------------------------------------+
+             |            SHAPE SHIFTER ADVENTURE!            |
+             |                                                |
+             |           Written and programmed by:           |
+             |                                                |
+             |                  ERIC COLOMB                   |
+             |                                                |
+             |                 COPYRIGHT 1995                 |
+             |                                                |
+             | I hope you enjoy playing this great adventure. |
+             +------------------------------------------------+
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+[ THE DEN                                                 Score: 0  Moves: 0 ]
+
+THE DEN
+This is a magnificent looking den!  The walls are deep wood color paneling,
+with a oval shaped window.  The person who owns this house must be
+very wealthy and a hunter.  You see bearskin rugs, with all kinds
+of hunting trophies on a creatively carved shelf which rounds the whole
+room except for the doors which are on the north, east, and west
+walls. Also in one corner of the room is a antique chair.  You have
+never seen a chair like this ever before.  The chair has only two
+legs holding it up and it doesn't seem to tip at all.  You look at
+the seat of the chair and there doesn't seem to be one there, so
+you walk over and touch it, and......there is one there.  You step
+back and say, "I must have been dreaming or something".
+   You see an antique chair
+   You see a small metal box
+   You see a glass gun cabinet
+   You see a window in the south wall.
+
+What Is Your Move, Shifter? l
+[l -> look]
+Oh yeah, almost forgot  Before you do anything else, what is your first name?
+
+Alex
+[ THE DEN                                                 Score: 0  Moves: 1 ]
+
+THE DEN
+This is a magnificent looking den!  The walls are deep wood color paneling,
+with a oval shaped window.  The person who owns this house must be
+very wealthy and a hunter.  You see bearskin rugs, with all kinds
+of hunting trophies on a creatively carved shelf which rounds the whole
+room except for the doors which are on the north, east, and west
+walls. Also in one corner of the room is a antique chair.  You have
+never seen a chair like this ever before.  The chair has only two
+legs holding it up and it doesn't seem to tip at all.  You look at
+the seat of the chair and there doesn't seem to be one there, so
+you walk over and touch it, and......there is one there.  You step
+back and say, "I must have been dreaming or something".
+   You see an antique chair
+   You see a small metal box
+   You see a glass gun cabinet
+   You see a window in the south wall.
+
+What Is Your Move, Shifter? open gun cabinet
+[ THE DEN                                                 Score: 0  Moves: 2 ]
+The gun cabinet is now open.
+Inside, you see the following:
+   You see a shot gun ( in the gun cabinet )
+   You see a small drawer ( on the bottom of the gun cabi)
+
+What Is Your Move, Shifter? get gun
+[ THE DEN                                                 Score: 0  Moves: 3 ]
+You are now carrying the shot gun.
+
+What Is Your Move, Shifter? open small drawer
+[ THE DEN                                                 Score: 0  Moves: 4 ]
+The small drawer is now open.
+Inside, you see the following:
+   You see an oval key
+
+What Is Your Move, Shifter? get oval key
+[ THE DEN                                                 Score: 0  Moves: 5 ]
+You are now carrying the oval key.
+
+What Is Your Move, Shifter? sit on chair
+[ JUNGLE                                                 Score: 20  Moves: 6 ]
+You carefully sit in the chair, and as you start to sit, you look down and remember before when you touched the chair and there was one....well.....this time its gone!!  You are already to far to try to get back up.  You sit all the way down, and fall right through the chair!  You start spinning and swirling through darkness.  You can't see a thing.  You reach out your hands and try to grab something, but your effort is to no avail.  You finally stop spinning and find yourself in a jungle!
+
+JUNGLE
+This is a dense jungle.  There are vines and twigs hanging down from all the trees around you.  you think you see something to the north.
+
+What Is Your Move, Shifter? n
+[ JUNGLE                                                 Score: 20  Moves: 7 ]
+
+JUNGLE
+This is further down the path of the jungle. You still only see trees for miles. There is dew and moss on the damp ground. What a weird looking tree you see.
+
+   You see a ugly harry spider
+
+What Is Your Move, Shifter? shoot spider
+[ JUNGLE                                                 Score: 30  Moves: 8 ]
+You aim the gun at the spider, and pull the trigger!  It is a direct hit.  The spider leaps up at you once more trying to get one last attack in, but you jump out of the way and it falls to the ground.  You walk over and stomp on it, and then it just seems to fade away into the ground.
+
+What Is Your Move, Shifter? x tree
+[x -> examine]
+[ JUNGLE                                                 Score: 30  Moves: 9 ]
+This is a very large and strange looking tree.  It is very tall, and looks like it could be climbed by an experienced climber.
+
+What Is Your Move, Shifter? s
+[ JUNGLE                                                Score: 30  Moves: 10 ]
+
+JUNGLE
+This is dense jungle.  You can't really see too far because of the trees and bushes that seem to go on for miles and miles.  You aimlessly wonder around.
+
+What Is Your Move, Shifter? w
+[ JUNGLE                                                Score: 30  Moves: 11 ]
+You can't go w from here!
+
+What Is Your Move, Shifter? s
+[ JUNGLE                                                Score: 30  Moves: 12 ]
+
+JUNGLE
+This is more jungle.  You are just wondering around through a jungle.  trees and branches hanging down block your view.
+
+What Is Your Move, Shifter? s
+[ JUNGLE                                                Score: 30  Moves: 13 ]
+
+JUNGLE
+This is jungle.  Jungle, Jungle, Jungle, and more jungle.  Wow, you think to yourself, I really don't know what I'm doing here.
+
+What Is Your Move, Shifter? s
+[ JUNGLE                                                Score: 30  Moves: 14 ]
+
+JUNGLE
+Jungle, thats right, more jungle.  You can't really see too far because of the trees and bushes that seem to go on for miles and miles. You see a pair of boots hanging from a tree, but they are out of your reach.
+
+What Is Your Move, Shifter? s
+[ JUNGLE                                                Score: 30  Moves: 15 ]
+
+JUNGLE
+This is jungle.  You can't seem to go any farther down the path, if
+thats what you want to call this thing your walking on.  The only
+way back seems to be to the north.
+   You see a wet and soggy piece of paper ( on the ground )
+
+What Is Your Move, Shifter? s
+[ JUNGLE                                                Score: 30  Moves: 16 ]
+You can't go s from here!
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ JUNGLE                                                Score: 30  Moves: 17 ]
+
+JUNGLE
+This is jungle.  You can't seem to go any farther down the path, if
+thats what you want to call this thing your walking on.  The only
+way back seems to be to the north.
+   You see a wet and soggy piece of paper ( on the ground )
+
+What Is Your Move, Shifter? get paper
+[ JUNGLE                                                Score: 30  Moves: 18 ]
+You are now carrying the wet paper.
+
+What Is Your Move, Shifter? read paper
+[ JUNGLE                                                Score: 30  Moves: 19 ]
+
+F/R BOO/S
+09966991200991
+
+What Is Your Move, Shifter? n
+[ JUNGLE                                                Score: 30  Moves: 20 ]
+
+JUNGLE
+Jungle, thats right, more jungle.  You can't really see too far because of the trees and bushes that seem to go on for miles and miles. You see a pair of boots hanging from a tree, but they are out of your reach.
+
+What Is Your Move, Shifter? 09966991200991
+[ JUNGLE                                                Score: 30  Moves: 21 ]
+You say the magic word, and pooooooooof. You go flying through the air and land on your feet no less. You think you have seen enough jungle and want to get out of here.
+
+JUNGLE
+This is a jungle, yup, a jungle.
+You got it right.  You start thinking
+to yourself, "I have seen enough
+jungle"!
+   You see the leather boots
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ JUNGLE                                                Score: 30  Moves: 22 ]
+
+JUNGLE
+This is a jungle, yup, a jungle.
+You got it right.  You start thinking
+to yourself, "I have seen enough
+jungle"!
+   You see the leather boots
+
+What Is Your Move, Shifter? get boots
+[ JUNGLE                                                Score: 30  Moves: 23 ]
+You are now carrying the leather boots.
+
+What Is Your Move, Shifter? wear boots
+[ JUNGLE                                                Score: 30  Moves: 24 ]
+You are now wearing the leather boots.
+
+What Is Your Move, Shifter? n
+[ JUNGLE                                                Score: 30  Moves: 25 ]
+
+JUNGLE
+This is jungle.  Jungle, Jungle, Jungle, and more jungle.  Wow, you think to yourself, I really don't know what I'm doing here.
+
+What Is Your Move, Shifter? n
+[ JUNGLE                                                Score: 30  Moves: 26 ]
+
+JUNGLE
+This is more jungle.  You are just wondering around through a jungle.  trees and branches hanging down block your view.
+
+What Is Your Move, Shifter? n
+[ JUNGLE                                                Score: 30  Moves: 27 ]
+
+JUNGLE
+This is dense jungle.  You can't really see too far because of the trees and bushes that seem to go on for miles and miles.  You aimlessly wonder around.
+
+What Is Your Move, Shifter? n
+[ JUNGLE                                                Score: 30  Moves: 28 ]
+
+JUNGLE
+This is further down the path of the jungle. You still only see trees for miles. There is dew and moss on the damp ground. What a weird looking tree you see.
+
+What Is Your Move, Shifter? climb tree
+[ TREE HOUSE                                            Score: 35  Moves: 29 ]
+Since you have the boots, the experience of climbing, and trust in your balance, you start climbing up the tree. This tree is very very tall, and your getting tired. You must have climbed almost 100 feet so far.  Just before you pass out of tiredness, you reach the top.
+
+TREE HOUSE
+This is a tree house.  You can look out the window and see trees
+for miles.
+   You see a short rope
+   You see a smiley migit sitting in a corner
+
+What Is Your Move, Shifter? pull rope
+[ CRAWL SPACE                                           Score: 55  Moves: 30 ]
+As you pull the rope.
+You feel like your falling downwards.  Your eyes roll in the back of your head. You feel a sick sensation coming on, and just before you get sick all over the place, your eyes return to normal and your in the crawl space.
+
+CRAWL SPACE
+This is a crawl space with a dirt floor, and pipes running every which way but loose. These must be the pipes for the house's water and gas supply.
+
+The only exit is to the north.
+   You see a circular valve on one of the pipes
+
+What Is Your Move, Shifter? n
+[ THE LIBRARY                                           Score: 55  Moves: 31 ]
+
+THE LIBRARY
+This is the biggest room in the house.  Every wall is taken up with
+book shelves from floor to ceiling.  You don't think you have ever seen
+so many books...(because you never spent any time in the library at
+school)!
+The shelves seemed to be hand carved with all sorts of designs on
+them.  You examine the designs closer and see that they are medieval
+creatures.
+You begin to wonder if the owner of the house was a carver seeings
+though there are a lot of carvings in the house.
+   You see a wooden ruler
+   You see a window in the north wall.
+
+What Is Your Move, Shifter? get books
+[ THE LIBRARY                                           Score: 65  Moves: 32 ]
+You look through the titles of the book and one catches your eye. "The art of catching lightning bugs" You grab the book, and as you pull the book off the shelf, a bar falls to the floor.  Looking down at the bar, still holding the book, your fingers start to burn!  "ouch"!, you cry, dropping the book.  The book falls to the floor, and then bursts into a small flame, and disappears.
+
+What Is Your Move, Shifter? get bar
+[ THE LIBRARY                                           Score: 65  Moves: 33 ]
+You are now carrying the curved bar.
+
+What Is Your Move, Shifter? get ruler
+[ LAWN                                                  Score: 85  Moves: 34 ]
+You pick up the ruler, and feel the texture of it.  It feels of a very funny wood.  You can't tell what kind of wood it is.  Two minutes pass, and you are pulled downwards at a very rapid rate. You have no time to think or speak, and then you find yourself in a lawn.
+
+LAWN
+You are a tree on a lawn!  You see the grass beneath you and some park benches laying about the lawn.  You also see a couple of bicycles laying down on the grass.  A few minutes pass, and some kids come and grab the bikes and ride right by you.  You try to scream at the kids for help, but remember, your a tree, and trees don't talk. You can't believe this is happening to you!
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ LAWN                                                  Score: 85  Moves: 35 ]
+All of a sudden, a couple of women approach the bottom of you. They sit on your lap, your trunk, and proceed to open their lunch bags and begin eating there lunch.  You just sit there and listen to the women chatter about their boyfriends and all the things they do not like about them.  You have some great ideas to tell them, but of course you can't talk.  The women finally get done eating, and throw their rappers and garbage all over your trunk.  What a bunch of loiterers.
+
+LAWN
+You are a tree on a lawn.  You see some park benches scattered about the lawn.  You see the grass beneath you, and a couple of weeds.  You think to yourself, "Geeee, now I know what it is like to be a tree".
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ LAWN                                                  Score: 85  Moves: 36 ]
+A kid starts to approach you, and you think, "oh no, not a kid, I wonder what he is going to do to me?"  The young boy starts reaching into his pocket, and pulls out a knife.  He then pulls the blade out and begins to carve on your bark. "ooooooouuuuuuuuccccccccchhhhhhhhhhh!", you think to yourself.  The boy carves, "Jimmy loves Sharon", puts the knife back into his pocket and walks away whistling.
+
+LAWN
+You are a tree on a lawn.  You see the grass and a couple weeds beneath you.  You also see some park benches scattered about the lawn.
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ LAWN                                                  Score: 85  Moves: 37 ]
+You just sit there some more, waiting for something to happen, but don't hold your breath, your a tree, and trees don't really get much action.
+
+A few hours pass, and you see a dog wondering around the lawn.  You think, "I hope he stays away from me!"  The dog continues sniffing around and comes over near you.  He sniffs your trunk, and lifts his leg!  "oh no", you think nervously.  He begins peeing on you. You don't think you have ever been humiliated like this before, but remember, your a tree, and nobody knows you, thank god.
+
+LAWN
+You are a tree on a lawn.  You see the grass and weeds beneath you. A few park benches are scattered about the lawn.
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ PIER                                                  Score: 85  Moves: 38 ]
+You start to think what else could go wrong.  You have had people litter on you, carve in you, and you have gotten peed on.  Not a very successful day.
+
+Out of the blue, you start to see a man in the distance.  You think he is heading your way.  He seems to be carrying something, but you can't quite see it yet.  He gets closer to you, and you now see what he is carrying!  A chainsaw!  He sets the chainsaw down next to you, and pulls out a hanky from his pocket and blows his nose, and then wipes his forehead of sweat.  He then picks up the chainsaw and starts it up!  You think to yourself, "I'm dead wood".  Just before he tears into you with the saw, a gusting wind blows up. The man says, "my god, a huge storm is here, I better run for cover".  The man runs off and drops the chainsaw.  It starts raining, hailing, thundering, and lightening.  The wind is terrible, it whips up a few small tornadoes.  You see people running everywhere, trying to get out of the storm.  The wind gets stronger and stronger and starts blowing you back and forth.  You tense up your roots, trying to stay put in the ground, but the wind is too strong.  You start to loose your grip, and then your roots break!  You are rolling down the street crushing everything that is in your way!  You roll over garbage cans, mailboxes, fences, and more.  You can't see a thing you are rolling so fast.  All of a sudden, you come to a dead stop.  You have hit a metal sign, which is cemented into the ground.  You get up and look down at yourself. "wow! I'm normal again, I'm a human", you scream with joy!
+
+PIER
+this is a pier overlooking a  beautiful lake.
+The sun glares off the water creating little
+circles of light on the water.
+   You see a red sports car
+
+What Is Your Move, Shifter? get car in car
+[ ROAD                                                  Score: 85  Moves: 39 ]
+You hop in the car and start it up.  The engine is purring like a kitty cat.  You take off down the road.
+
+ROAD
+Your driving down the road heading away from the pier.
+
+What Is Your Move, Shifter? n
+[ ROAD                                                  Score: 85  Moves: 40 ]
+
+ROAD
+You are driving down a road.  You see nice houses all over the place.  Most of them white with two stories.
+
+What Is Your Move, Shifter? n
+[ ROAD                                                  Score: 85  Moves: 41 ]
+
+ROAD
+Your driving down a road.  You see houses and trees on both sides of you.
+
+What Is Your Move, Shifter? n
+[ ROAD                                                  Score: 85  Moves: 42 ]
+
+ROAD
+Your driving down a road.  You see houses and trees on both sides of you.  Once and a while, a dog or cat runs down the sidewalk.
+
+What Is Your Move, Shifter? e
+[ ROAD                                                  Score: 85  Moves: 43 ]
+
+ROAD
+Your driving down a road.  You see houses and trees all around you. A dog runs out in the road, and you swerve and miss it!
+
+What Is Your Move, Shifter? e
+[ ROAD                                                  Score: 85  Moves: 44 ]
+
+ROAD
+Your driving down a road.  You see houses and trees on both sides of you. You also see a yard sale!  Maybe you should stop.
+
+What Is Your Move, Shifter? stop car
+[ YARD SALE                                             Score: 90  Moves: 45 ]
+You stop your car and get out.  You look around and see that this is a good yard sale, so you will stay and look around.
+
+YARD SALE
+This is the lawn of the yard sale.  You see various tables and items on the tables.  You really don't see anything of interest yet.
+
+What Is Your Move, Shifter? n
+[ YARD SALE                                             Score: 90  Moves: 46 ]
+
+YARD SALE
+This is the lawn of the yard sale.  You see more tables, and more items along the tables.
+
+What Is Your Move, Shifter? e
+[ YARD SALE                                             Score: 90  Moves: 47 ]
+
+YARD SALE
+This is still the lawn of the yard sale.  Your looking
+around at all the items that are spread
+out along the tables.
+   You see a large box. ( on the table )
+
+What Is Your Move, Shifter? get large box
+[ YARD SALE                                             Score: 90  Moves: 48 ]
+You are now carrying the large box.
+
+What Is Your Move, Shifter? w
+[ YARD SALE                                             Score: 90  Moves: 49 ]
+
+YARD SALE
+This is the lawn of the yard sale.  You see more tables, and more items along the tables.
+
+What Is Your Move, Shifter? w
+[ YARD SALE                                             Score: 90  Moves: 50 ]
+
+YARD SALE
+This is the lawn of the yard sale.  You see many things laying across the tables.
+
+What Is Your Move, Shifter? w
+[ YARD SALE                                             Score: 90  Moves: 51 ]
+
+YARD SALE
+This is the lawn of the yard sale.  The owners are sitting here.
+They look like nice people.
+   You see your wallet ( in your pocket )
+
+What Is Your Move, Shifter? get wallet
+[ YARD SALE                                             Score: 90  Moves: 52 ]
+You are now carrying the leather wallet.
+
+What Is Your Move, Shifter? open wallet
+[ YARD SALE                                             Score: 90  Moves: 53 ]
+The leather wallet is now open.
+Inside, you see the following:
+   5dollar bill
+
+What Is Your Move, Shifter? get bill
+[ YARD SALE                                             Score: 90  Moves: 54 ]
+You are now carrying the 5dollar bill.
+
+What Is Your Move, Shifter? give money to owners
+[ YARD SALE                                             Score: 95  Moves: 55 ]
+You give the money to the owners, and they gladly accept your five dollars for the box of goodies.  They give you the key to unlock the box. You then turn around and walk back to your car.  When you get there, there is no car!  Someone stole your car!  Oh no!  What are you going to do now?
+
+YARD SALE
+This is the lawn of the yard sale.  You see various tables and items on the tables.  You really don't see anything of interest yet.
+
+What Is Your Move, Shifter? unlock box with brass key
+[ YARD SALE                                             Score: 95  Moves: 56 ]
+You unlock the box using the key.
+
+What Is Your Move, Shifter? open box
+[ YARD SALE                                             Score: 95  Moves: 57 ]
+The large box is now open.
+Inside, you see the following:
+   Weird carpet
+   Id card
+   Guitar pick
+   Rusted bolt
+
+What Is Your Move, Shifter? get carpet
+[ YARD SALE                                             Score: 95  Moves: 58 ]
+You are now carrying the weird carpet.
+
+What Is Your Move, Shifter? get pick
+[ YARD SALE                                             Score: 95  Moves: 59 ]
+You are now carrying the guitar pick.
+
+What Is Your Move, Shifter? get bolt
+[ YARD SALE                                             Score: 95  Moves: 60 ]
+You are now carrying the rusted bolt.
+
+What Is Your Move, Shifter? get id card
+[ YARD SALE                                             Score: 95  Moves: 61 ]
+You are now carrying the id card.
+
+What Is Your Move, Shifter? sit on carpet
+[ SKY                                                  Score: 115  Moves: 62 ]
+You sit on the carpet and discover its a magic carpet!  The carpet starts to shake, and then you take off! Your flying through the air on the carpet.  You think, "What a good deal for only five dollars".
+
+SKY
+You are flying through the sky on your
+magic carpet!  You look down and
+see tops of houses and trees.
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ SKY                                                  Score: 115  Moves: 63 ]
+Your flying some more.  How fun you
+think this is!
+
+SKY
+Your flying through the sky on your magic carpet.
+You look down and see your flying out to sea!
+Since you don't know how to navigate one of these carpets, there
+is nothing you can do about it.
+   You see a big bird swooping around your head
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ BOAT                                                 Score: 115  Moves: 64 ]
+The bird swoops at you trying to attack you, but you duck your head just in time.  You have no idea why the bird is mad but it is.  You can't really do anything, but try and dodge it.  The bird comes down for another attack, and booooooom...direct hit.  The bird hits you right in the forehead with it's beak.  You start to tip, and your carpet is shaking all over the place.  You try to keep your balance, but you can't.  You fall off the carpet, and your soaring through the air, downwards. Your getting closer and closer to the water, and all of a sudden, thud, thud, thud, thud!  You have landed and bounced in the back of a boat.
+
+BOAT
+You are in the middle of a boat.  You can see the water for miles. Your shipmates are walking around doing their chores.
+
+What Is Your Move, Shifter? d
+[ CONTROL ROOM                                         Score: 115  Moves: 65 ]
+
+CONTROL ROOM
+This is the control room for the boat.  You see many gages and controls.
+This must be where you have to navigate the boat back to shore.
+   You see the steering wheel
+
+What Is Your Move, Shifter? steer wheel
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 66 ]
+You grab the wheel and start steering the boat.  You realize your a pretty good captain seeings though you can steer a boat this size. After a couple of hours go by, land comes into your view.  Your almost there.  A couple of more minutes go by, and you can see the dock.  Your getting closer and closer and closer and Bang!  You ran right into the dock!  The boat starts filling up with water and you climb up on the deck and jump!  Splash! You start swimming and all of a sudden a current pulls you under! You don't know what to do.  The current just pulls you farther and farther under.  Finally you stop, your all dry, and where you are is very dark.
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel. It is really dark and damp down here. The dirt seems to be a little disturbed.
+
+What Is Your Move, Shifter? e
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 67 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? n
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 68 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? n
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 69 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+The dirt on the ground seems to be a
+little disturbed.
+   You see a handle of some sort sticking out of the ground
+
+What Is Your Move, Shifter? get shovel
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 70 ]
+You are now carrying the steel shovel.
+
+What Is Your Move, Shifter? s
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 71 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? s
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 72 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? e
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 73 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? s
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 74 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? e
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 75 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? s
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 76 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? e
+[ UNDERGROUND TUNNEL                                   Score: 115  Moves: 77 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+   You see an old rusty ladder
+
+What Is Your Move, Shifter? climb ladder
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 78 ]
+You start climbing the ladder rung by rung.  You look above you, and can't see a thing because its so dark.  Your hands are getting a rust color from gripping the rungs so tightly.  You take one more step, and you knew this was a bad idea.  You start to hear a crumbling noise.  Its the bolts coming out of the walls.  You start falling backwards, and thud, you hit the ground, and pieces of the ladder come falling down on top of you. You stand up brushing the pieces of ladder and rust off yourself, and discover a key.
+
+What Is Your Move, Shifter? get key
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 79 ]
+You are now carrying the rusted key.
+
+What Is Your Move, Shifter? w
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 80 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? n
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 81 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? w
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 82 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? n
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 83 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? w
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 84 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel.
+It is really dark and damp down here.
+
+What Is Your Move, Shifter? w
+[ UNDERGROUND TUNNEL                                   Score: 125  Moves: 85 ]
+
+UNDERGROUND TUNNEL
+Your in a underground tunnel. It is really dark and damp down here. The dirt seems to be a little disturbed.
+
+What Is Your Move, Shifter? dig
+[ UNDERGROUND TUNNEL                                   Score: 135  Moves: 86 ]
+You stick your shovel into the damp dirt. You dig for a few minutes, and then discover a cover.
+
+What Is Your Move, Shifter? unlock cover with rusted key
+[ UNDERGROUND TUNNEL                                   Score: 140  Moves: 87 ]
+You get on your knees, stick the rusty key into the cover, and try to turn it.  It won't budge.  The key is so rusty, it will barely fit all the way in the cover.  You take the key back out, and then put it back in.  You try and try to turn the key, and you finally made some progress.  The key turns and you hear a click.  You open the cover, and you don't watch your step, and fall right through the hole. Thud!  You land on some damp dir, then you get up and brush yourself off.
+
+UNDERGROUND TUNNEL
+This is an underground tunnel.
+It is really dark and damp down here.
+There seems to be light to the north.
+
+What Is Your Move, Shifter? get key
+[ UNDERGROUND TUNNEL                                   Score: 140  Moves: 88 ]
+You are now carrying the rusted key.
+
+What Is Your Move, Shifter? n
+[ UNDERGROUND TUNNEL                                   Score: 140  Moves: 89 ]
+
+UNDERGROUND TUNNEL
+Your in a small room.  There is a dim bulb shining down from the ceiling.
+There is also a door which is part way open.
+The ground is part dirt and part broken up wood.
+    (Providing light)
+
+What Is Your Move, Shifter? get bulb
+[ UNDERGROUND TUNNEL                                   Score: 140  Moves: 90 ]
+You are now carrying the small bulb.
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ UNDERGROUND TUNNEL                                   Score: 140  Moves: 91 ]
+
+UNDERGROUND TUNNEL
+Your in a small room.  There is a dim bulb shining down from the ceiling. There is also a door which is part way open. The ground is part dirt and part broken up wood.
+
+What Is Your Move, Shifter? n
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 92 ]
+
+INSIDE ELEVATOR
+This is the inside of the elevator.  It is very dusty and dirty in
+here.
+   You see a silver panel on the wall.
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 93 ]
+
+INSIDE ELEVATOR
+This is the inside of the elevator.  It is very dusty and dirty in
+here.
+   You see a silver panel on the wall.
+
+What Is Your Move, Shifter? open panel
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 94 ]
+The silver panel is now open.
+Inside, you see the following:
+   You see a green button
+   You see a red button
+
+What Is Your Move, Shifter? push red button
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 95 ]
+As you push the button, the elevator comes alive.  It starts creaking and shaking.  Then it plunges downwards. Finally it comes to a stop.
+
+INSIDE ELEVATOR
+This is the inside of the elevator.  It is dusty and dirty in here.
+   You see a silver panel on the wall.
+      You see a green button
+      You see a red button
+
+What Is Your Move, Shifter? push red button
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 96 ]
+As you push the button, the elevator comes alive.  It starts creaking and shaking.  Then it plunges downwards. Finally it comes to a stop.
+
+INSIDE ELEVATOR
+This is the inside of the elevator.  It is dusty and dirty in here.
+   You see a silver panel on the wall.
+      You see a green button
+      You see a red button
+
+What Is Your Move, Shifter? push red button
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 97 ]
+As you push the button, The elevator seems like it is stuck.  It creeks and shakes violently, throwing you to the ground.  The elevator continues to do this for a couple of minutes, then it plunges downwards.  It feels like your in a free fall.  The elevator cord as snapped. Finally, the elevator comes to a screeching hault, with a thud sending you bouncing all over the place.  You get up and brush yourself off and collect all your thoughts.
+
+INSIDE ELEVATOR
+This is the inside of the elevator.  It is dusty and dirty in here.
+   You see a silver panel on the wall.
+      You see a green button
+      You see a red button
+
+What Is Your Move, Shifter? push red button
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 98 ]
+As you push the red button, You hear a click.  You look above you and notice a hatch has opened up.
+
+INSIDE ELEVATOR
+This is the inside of the elevator.  It is dusty and dirty in here.
+
+What Is Your Move, Shifter? l
+[l -> look]
+[ INSIDE ELEVATOR                                      Score: 140  Moves: 99 ]
+
+INSIDE ELEVATOR
+This is the inside of the elevator.  It is dusty and dirty in here.
+
+What Is Your Move, Shifter? u
+[ ELEVATOR SHAFT                                      Score: 140  Moves: 100 ]
+
+ELEVATOR SHAFT
+This is the elevator shaft.  It is pretty dark in here. The ladder your climbing on continues up.
+
+What Is Your Move, Shifter? u
+[ ELEVATOR SHAFT                                      Score: 140  Moves: 101 ]
+
+ELEVATOR SHAFT
+This is the elevator shaft.  It is pretty dark in here. The ladder your climbing on continues up and down.
+
+What Is Your Move, Shifter? u
+[ TOP OF ELEVATOR SHAFT                               Score: 140  Moves: 102 ]
+
+TOP OF ELEVATOR SHAFT
+This is the top of the elevator shaft.  It is pretty dark in here.
+The ladder your climbing on continues down.
+   You see a silver cover above you
+
+What Is Your Move, Shifter? unlock cover with rusted key
+[ FOREST                                              Score: 150  Moves: 103 ]
+You take the rusted key and extend your and upwards to reach the
+cover.  You stick the key in the cover to unlock it, and its a
+direct hit!  You manage to get the key in the cover, and just as
+you turn the key to unlock it, you loose your grip and start
+falling.  You try to grab any thing you can, but you can't.  Your
+falling downwards rapidly, and you start saying your last
+prayers..................
+You wake up, and your a deer!
+
+FOREST
+This is a forest.  You see trees all around you. The ground is all beat up.
+
+What Is Your Move, Shifter? w
+[ FOREST                                              Score: 150  Moves: 104 ]
+
+FOREST
+This is a forest.  You see trees all around you. The ground is all beat up. You hear a twig snap in the distance.
+
+What Is Your Move, Shifter? w
+[ THE DEN                                             Score: 150  Moves: 105 ]
+From behind you a man jumps out of the bushes, and turns his gun towards
+you and pulls the trigger!  You don't have time to get out of the way.
+ The bullet hits you right in the neck, and you fall to the ground bleeding.
+ The man comes over to you, and shoots you once more to put you out of
+your misery.
+You now, the soul, is floating upwards, and look down upon your dead carcass.
+ You start to feel sad, and are reminded how much you hate hunters.  You
+keep floating up and up, and then you get a weird sensation.  You feel
+like your falling apart, but how can that be, your a soul now.  You keep
+getting these feelings for about 5 minutes, and then finally a rush of
+air sweeps you away, and then your slammed down to the ground.  You get
+up, and notice your human again.
+
+THE DEN
+This is a magnificent looking den!  The walls are deep wood color paneling,
+with a oval shaped window.  The person who owns this house must be
+very wealthy and a hunter.  You see bearskin rugs, with all kinds
+of hunting trophies on a creatively carved shelf which rounds the whole
+room except for the doors which are on the north, east, and west
+walls. Also in one corner of the room is a antique chair.  You have
+never seen a chair like this ever before.  The chair has only two
+legs holding it up and it doesn't seem to tip at all.  You look at
+the seat of the chair and there doesn't seem to be one there, so
+you walk over and touch it, and......there is one there.  You step
+back and say, "I must have been dreaming or something".
+   You see a small metal box
+   You see a glass gun cabinet
+      You see a small drawer ( on the bottom of the gun cabi)
+   You see a window in the south wall.
+
+What Is Your Move, Shifter? i
+[i -> inventory]
+[ THE DEN                                             Score: 150  Moves: 106 ]
+You are carrying the following:
+   Oval key
+   Large box
+   Leather wallet
+   Brass key
+   Weird carpet
+   Id card
+   Small bulb (Providing light)
+   Guitar pick
+   Rusted bolt
+   Curved bar
+
+What Is Your Move, Shifter? open metal box
+[ THE DEN                                             Score: 150  Moves: 107 ]
+The metal box is now open.
+Inside, you see the following:
+   You see a red button
+
+What Is Your Move, Shifter? push button
+[ INSIDE INTERCOM                                     Score: 150  Moves: 108 ]
+As you push the button, you start getting a headache.  Everything around you seems to be getting bigger and bigger, and the button seems to get farther and farther away from you.  Your shrinking! Once your about 5 inches high, all at once, you are sucked up into a vacuum and are pulled into a little slot. You finally settle down, and look around.
+
+INSIDE INTERCOM
+This is the inside of the intercom.  You are about 5 inches tall.
+Your not sure what happened, but you have to get out of here.  You
+can see the slots of the intercom with light peering through them.
+Your too short to see out of them, you just see light.  You also
+see the back of the button you push.  Its up pretty high, out of
+your reach.
+   You see a little hammer
+
+What Is Your Move, Shifter? get hammer
+[ INSIDE INTERCOM                                     Score: 150  Moves: 109 ]
+You are now carrying the little hammer.
+
+What Is Your Move, Shifter? n
+[ INSIDE INTERCOM                                     Score: 150  Moves: 110 ]
+
+INSIDE INTERCOM
+This is another compartment inside the intercom.  You see various
+wires and resisters.  These must be the wires and parts that run
+the intercom.  They are all out of your reach.
+   you see a small box
+
+What Is Your Move, Shifter? pry box
+[ INSIDE INTERCOM                                     Score: 155  Moves: 111 ]
+You pry the box open with the hammer.
+
+What Is Your Move, Shifter? get nails
+[ INSIDE INTERCOM                                     Score: 155  Moves: 112 ]
+You are now carrying the steele nails.
+
+What Is Your Move, Shifter? break box
+[ INSIDE INTERCOM                                     Score: 160  Moves: 113 ]
+You take the hammer to the box and start smashing the box into pieces.
+
+What Is Your Move, Shifter? get planks
+[ INSIDE INTERCOM                                     Score: 160  Moves: 114 ]
+You are now carrying the wood planks.
+
+What Is Your Move, Shifter? s
+[ INSIDE INTERCOM                                     Score: 160  Moves: 115 ]
+
+INSIDE INTERCOM
+This is the inside of the intercom.  You are about 5 inches tall. Your not sure what happened, but you have to get out of here.  You can see the slots of the intercom with light peering through them. Your too short to see out of them, you just see light.  You also see the back of the button you push.  Its up pretty high, out of your reach.
+
+What Is Your Move, Shifter? build ladder
+[ TOP OF LADDER                                       Score: 170  Moves: 116 ]
+Since you have all the tools, the brains, and the experience of building things, you start to build a ladder.  After your done building the ladder, you stand it up against the wall of the intercom, and start climbing.  You don't test the ladder first, because you are so sure of yourself.  once you reach the top, you look around.
+
+TOP OF LADDER
+This is the top of the ladder.
+You look down and see the bottom of the intercom
+where you were just standing.
+   You see the back of the red button
+
+What Is Your Move, Shifter? push button
+[ THE DEN                                             Score: 175  Moves: 117 ]
+You push the back of the red button, hoping it will make you big again.  After a few seconds of waiting, you are starting to feel a sucking sensation pulling your whole body.  You are twirled through the air, and when you land, you are instantly your original size.
+
+THE DEN
+This is a magnificent looking den!  The walls are deep wood color paneling,
+with a oval shaped window.  The person who owns this house must be
+very wealthy and a hunter.  You see bearskin rugs, with all kinds
+of hunting trophies on a creatively carved shelf which rounds the whole
+room except for the doors which are on the north, east, and west
+walls. Also in one corner of the room is a antique chair.  You have
+never seen a chair like this ever before.  The chair has only two
+legs holding it up and it doesn't seem to tip at all.  You look at
+the seat of the chair and there doesn't seem to be one there, so
+you walk over and touch it, and......there is one there.  You step
+back and say, "I must have been dreaming or something".
+   You see a small metal box
+      You see a red button
+   You see a glass gun cabinet
+      You see a small drawer ( on the bottom of the gun cabi)
+   You see an oval key
+   You see a large box.
+   You see your wallet
+
+   You see a weird looking carpet
+   You see a id card
+    (Providing light)
+   You see a guitar pick
+   You see a window in the south wall.
+   You see a rusted bolt
+   You see a thin curved bar
+
+What Is Your Move, Shifter? get all
+[ THE DEN                                             Score: 175  Moves: 118 ]
+You are now carrying the oval key.
+You are now carrying the large box. You are now carrying the leather wallet. You are now carrying the brass key. You are now carrying the weird carpet. You are now carrying the id card. You are now carrying the small bulb. You are now carrying the guitar pick. You are now carrying the rusted bolt. You are now carrying the curved bar.
+
+What Is Your Move, Shifter? i
+[i -> inventory]
+[ THE DEN                                             Score: 175  Moves: 119 ]
+You are carrying the following:
+   Oval key
+   Large box
+   Leather wallet
+   Brass key
+   Weird carpet
+   Id card
+   Small bulb (Providing light)
+   Guitar pick
+   Rusted bolt
+   Curved bar
+
+What Is Your Move, Shifter? n
+[ THE LIVING ROOM                                     Score: 175  Moves: 120 ]
+
+THE LIVING ROOM
+This is a beautiful living room with a white plush couch which occupies
+two whole walls.  One end of the Living room is a 70 inch projection
+screen T.V.  The floor, ceiling, and walls, are all carpeted with fluffy
+blue carpet.  As you look around, you think to yourself that this is
+the kind of living room you always wanted in your parent's house when
+you were little.  You look to your north and see a redwood door that
+extends from the floor right up to the ceiling.  The door doesn't seem
+to have any handle or knob to open it with.  One thing you do notice
+about the door is a hole about the size of a penny.  When you look closer
+though, it doesn't seem to go all the way through.
+You think to yourself, "thats odd".
+   The hole looks just big enough for a round object.
+
+What Is Your Move, Shifter? look behind television
+[ THE LIVING ROOM                                     Score: 185  Moves: 121 ]
+You peek your head behind the television, and discover a power cord.
+
+What Is Your Move, Shifter? get cord
+[ THE LIVING ROOM                                     Score: 185  Moves: 122 ]
+You are now carrying the power cord.
+
+What Is Your Move, Shifter? s
+[ THE DEN                                             Score: 185  Moves: 123 ]
+
+THE DEN
+This is a magnificent looking den!  The walls are deep wood color paneling,
+with a oval shaped window.  The person who owns this house must be
+very wealthy and a hunter.  You see bearskin rugs, with all kinds
+of hunting trophies on a creatively carved shelf which rounds the whole
+room except for the doors which are on the north, east, and west
+walls. Also in one corner of the room is a antique chair.  You have
+never seen a chair like this ever before.  The chair has only two
+legs holding it up and it doesn't seem to tip at all.  You look at
+the seat of the chair and there doesn't seem to be one there, so
+you walk over and touch it, and......there is one there.  You step
+back and say, "I must have been dreaming or something".
+   You see a small metal box
+      You see a red button
+   You see a glass gun cabinet
+      You see a small drawer ( on the bottom of the gun cabi)
+   You see a window in the south wall.
+
+What Is Your Move, Shifter? w
+[ STORAGE ROOM                                        Score: 185  Moves: 124 ]
+
+STORAGE ROOM
+This storage room is, to your surprise, quite dirty.  It's not very big, and it smells of all different kinds of chemicals.  They must be the chemicals the owner uses to clean the house with.  You start to get a headache from those strong chemicals.
+
+An exit leads east and north.
+
+What Is Your Move, Shifter? n
+[ THE PORCH                                           Score: 185  Moves: 125 ]
+
+THE PORCH
+This is a round porch.  There is lawn furniture stacked up in the
+middle of the porch and a box next to the pile of lawn furniture.  There
+isn't any exit except back to the south.
+   The box looks like it could be opened
+
+What Is Your Move, Shifter? open wood box
+[ THE PORCH                                           Score: 185  Moves: 126 ]
+The wood box is now open.
+Inside, you see the following:
+   You see a guitar
+
+What Is Your Move, Shifter? get guitar
+[ THE PORCH                                           Score: 185  Moves: 127 ]
+You are now carrying the old guitar.
+
+What Is Your Move, Shifter? play guitar
+[ THE AUDIENCE                                        Score: 205  Moves: 128 ]
+As you start playing the guitar, You realize you are pretty good at this!  You keep playing for about 5 minutes, and then you start to loose your vision.  As your vision gets worse, you feel your body being pulled and tugged.  When you regain your vision, you look up and you see about 50000 people in front of you screaming and yelling.  You look back and you see your band playing behind you.  You realize you are at a concert, and you are the artist playing!  You think to yourself, "this is pretty cool", so you keep on playing.  You get a urge. You start running for the end of the stage. You jump off and stagedive into the audience!  You get up and your in the middle of the crowd.
+
+THE AUDIENCE
+You are in the middle of the audience.
+People are screaming and yelling your name.
+They try to rip your clothes off.  You should
+expect this seeings though you are
+a super star!
+   You see a metal door in the floor
+
+What Is Your Move, Shifter? unlock door with oval key
+[ HALLWAY                                             Score: 210  Moves: 129 ]
+As you unlock the door.....
+You fall right through and land on your face. You get up and look and you are In The hallway.
+
+HALLWAY
+You are in a hallway.  This is a hallway underneath The concert hall you were just playing in.
+
+What Is Your Move, Shifter? e
+[ EAST HALLWAY                                        Score: 210  Moves: 130 ]
+
+EAST HALLWAY
+This is the eastern end of the hallway.  You see rafters and pipes
+running across the ceiling.  You also see various cleaning
+equipment laying about the hallway.
+   You see a glass box ( on the wall )
+
+What Is Your Move, Shifter? open glass box
+[ EAST HALLWAY                                        Score: 210  Moves: 131 ]
+You carefully open the glass box, trying not to break it.  Then, crash! you dropped it.  It smashed all over the ground in thousands of pieces.
+
+What Is Your Move, Shifter? pull lever
+[ OFFICE                                              Score: 210  Moves: 132 ]
+As you pull the red lever, you hear ear crushing alarms going off. They seem to come from everywhere.  You start to get a headache from the alarms because they are so loud.  You pull the lever again trying to stop the noise, but nothing happens.  You suddenly feel dizzy and loose your balance.  You fall down to the ground holding your ears.  You finally pass out from the pain in your ears.  When you wake up, you look around and think your dead.  But in fact, you are in a fire department.
+
+OFFICE
+This is the head office of the fire department.  You are sitting at
+the desk.  There is a phone here which emergency calls come in on.
+   You see the emergency phone ( on the desk )
+   You see your trusty fire suit. ( hanging from a hook )
+   You see a golden fire pole
+
+What Is Your Move, Shifter? get fire suit
+[ OFFICE                                              Score: 210  Moves: 133 ]
+You are now carrying the fire suit.
+
+What Is Your Move, Shifter? wear fire suit
+[ OFFICE                                              Score: 210  Moves: 134 ]
+You are now wearing the fire suit.
+
+What Is Your Move, Shifter? answer phone
+[ FIRE TRUCK BAY                                      Score: 215  Moves: 135 ]
+You answer the phone and there is a distress call on the other end. You hear a woman screaming at the top of her lungs, "FIRE FIRE FIRE FIRE, COME QUICK, FIRE FIRE FIRE".  You try to calm the woman down and get an address.  The woman just keeps screaming, "fire fire fire".  Then she hangs up the phone.  Excited, you don't really know what to do because you don't have an address.  So you get up, and slide down the pole, and pull the ringer for the other fire fighters to get a move on.  Just as you land in the fire truck bay, the other fire fighters almost land on top of you.  You get out of the way just in time. Well, go fight that fire, and I hope you find it alright.
+
+FIRE TRUCK BAY
+This is the bay FOR the fire truck.  The fire truck is here.
+The bay doors are right in front of the fire truck.
+   You see your trusty fire engine
+   You see the bay door
+
+What Is Your Move, Shifter? open bay door
+[ FIRE TRUCK BAY                                      Score: 215  Moves: 136 ]
+The bay door is now open.
+
+What Is Your Move, Shifter? get truck in truck
+[ CAB OF FIRE ENGINE                                  Score: 215  Moves: 137 ]
+You hop in your trusty fire engine.
+
+CAB OF FIRE ENGINE
+This is the cab of the fire engine.  You see various gages and controls.  Of course you see the steering wheel. So you start the old machine up and are ready to go.
+
+What Is Your Move, Shifter? e
+[ CAB OF FIRE ENGINE                                  Score: 215  Moves: 138 ]
+
+CAB OF FIRE ENGINE
+This is the cab of the fire engine.  You are driving down the road trying to find the fire.
+
+What Is Your Move, Shifter? e
+[ CAB OF FIRE ENGINE                                  Score: 215  Moves: 139 ]
+
+CAB OF FIRE ENGINE
+This is the cab of the fire engine.  You are still driving down the road trying to find the fire.  Better hurry! You think you see some houses right down the hill!
+
+What Is Your Move, Shifter? d
+[ HOUSE ON FIRE                                       Score: 215  Moves: 140 ]
+
+HOUSE ON FIRE
+Well, what a job, you found the fire, Alex.  There is a house here fully
+engulfed in flames.  The fire is quite hot.  I hope you brought
+your trusty fire suit.  You and the men climb down from the fire
+truck and assess the situation.  "what a fire", one of the men
+cries.
+   You see a fire hydrant
+   You see the fire hose ( on the truck )
+   You see your trusty fire axe ( on the fire truck )
+
+What Is Your Move, Shifter? connect hose
+[ BURNED HOUSE                                        Score: 225  Moves: 141 ]
+You and your men connect the hose to the fire hydrant and begin battling the blaze.  Since you or any of your men are not very strong, the power of the hose is blowing you guys all over the place.  You somehow manage to keep the hose semi pointed at the fire, and hours later, the fire is finally out.  You and your men pack up the gear back on the fire truck and go to investigate. Thats right, you are all investigators also.
+
+BURNED HOUSE
+This is the inside of the house.  Everything is black and crispy. You and your men look around for clues. You must find out how the fire was started.
+
+What Is Your Move, Shifter? n
+[ BURNED KITCHEN                                      Score: 225  Moves: 142 ]
+
+BURNED KITCHEN
+This is the burned kitchen of the house.  You can't believe how
+burnt this house is.  Your men follow you around looking for clues.
+   You see a breaker box
+
+What Is Your Move, Shifter? w
+[ BURNED HALLWAY                                      Score: 225  Moves: 143 ]
+
+BURNED HALLWAY
+This is a burnt hallway.  You see crunchy crispy black carpet underneath your feet.  The walls are a melted black and white vinyl material.
+
+What Is Your Move, Shifter? w
+[ BURNED HALLWAY                                      Score: 225  Moves: 144 ]
+
+BURNED HALLWAY
+This is further down the burnt hallway.  It looks like this half of
+the hallway was wood floor, and its totally black.  You see remains
+of pictures that have fallen down during the blaze.
+   You see a burned door
+
+What Is Your Move, Shifter? w
+[ BURNED MASTER BEDROOM                               Score: 225  Moves: 145 ]
+
+BURNED MASTER BEDROOM
+This is the master bedroom.  You see a frame of a burned dresser, and a bed.  You also see the floor which has curled up and is black from the fire.
+
+What Is Your Move, Shifter? pull mattress
+[ BURNED MASTER BEDROOM                               Score: 235  Moves: 146 ]
+You pull, tug, and push the mattress as hard as you can.  You finally get it off the box spring. The mattress falls to the floor revealing a key.
+
+What Is Your Move, Shifter? get thin key
+[ BURNED MASTER BEDROOM                               Score: 235  Moves: 147 ]
+You are now carrying the thin key.
+
+What Is Your Move, Shifter? e
+[ BURNED HALLWAY                                      Score: 235  Moves: 148 ]
+
+BURNED HALLWAY
+This is further down the burnt hallway.  It looks like this half of
+the hallway was wood floor, and its totally black.  You see remains
+of pictures that have fallen down during the blaze.
+   You see a burned door
+
+What Is Your Move, Shifter? unlock door
+[ BURNED LAUnDRY ROOM                                 Score: 235  Moves: 149 ]
+As you unlock the door, it falls
+right down because the door is so burnt. As you watch the door fall and crumble, you walk forward and move into the next room.
+
+BURNED LAUnDRY ROOM
+This is the laundry room. You see remains of a washer and dryer.  Also You look over to one side of the room, and see a frame with something inside it.  You can't really make it out.
+
+What Is Your Move, Shifter? get mirror
+[ BURNED LAUnDRY ROOM                                 Score: 235  Moves: 150 ]
+You are now carrying the burned mirror.
+
+What Is Your Move, Shifter? x mirror
+[x -> examine]
+[ DIRT ROAD                                           Score: 255  Moves: 151 ]
+You look in the mirror, and see yourself.  You are standing there, in the burnt laundry room.  You have on your trusty fire suit and your fire marshall hat. You look down in one corner of the mirror, and catch a glimce of part of a remaining picture back in the hallway to the south.  It seems to be a scene of a farm house.  You think back to when you were a kid and remember how much you loved being on a farm, with all the animals and the machinery your dad let you drive around in the fields.  You keep staring at the picture, and your reflection starts to fade.  You think its the mirror, so you look up and everything around you starts to fade.  You look back in the mirror and you see absolutely nothing.  You look back up again, and see nothing.  You are standing in whiteness.  You have no idea of where you are or what is happening.  You can't move a single muscle.  A few minutes pass, and you start to get scared.  You start thinking to yourself, "Am I dead?"  You don't know what to do because you still can't move your arms or eyes or anything.  About an hour passes, and you start to see something.  You can't really make anything out, its just faded colors.  A few more minutes pass and everything is starting to come back into view.  You think to yourself, "Thank god, I'm not dead".  Once your eyes regain sight, you look around and are pleased to be able to see again.
+
+DIRT ROAD
+This is the dirt road between your house and your farm.  You look
+to the north and see your house.  Its a white trailer with some
+bushes out in front of it.  There is a driveway leading up to your
+house.
+You look down to the south, and you see your farm.  Your farm is a
+big red building, and you see a white door which leads into the
+milk house.  You look a little to the east and west of the farm
+house, and see your fields where you grow corn, and mow the grass
+for hay.  You also see your tractors, and some hay wagons.
+A couple of cats scurry by you.
+   A shaggy dog is looking at you.
+
+What Is Your Move, Shifter? pet dog
+[ DIRT ROAD                                           Score: 255  Moves: 152 ]
+You reach down and start petting the dog.  The dog runs in circles, enjoying the petting he is getting.  The dog starts jumping with joy. You think that this dog has not gotten much attention lately. After the dog is satisfied, he goes running off down the road barking.
+
+What Is Your Move, Shifter? s
+[ IN FRONT OF MILK HOUSE                              Score: 255  Moves: 153 ]
+
+IN FRONT OF MILK HOUSE
+This is the driveway in front of the milk house door.  You see bushes and wild flowers growing all around the edge of the barn. the milk house door is in front of you to the south.
+
+What Is Your Move, Shifter? s
+[ MILK HOUSE                                          Score: 255  Moves: 154 ]
+
+MILK HOUSE
+This is the milk house.  You have your 100,000 gallon milk tank here.  There are hoses and pipes running all over the place processing the milk. You see most of your cats hanging out in this room and you know the milk inspector doesn't like that at all, seeins though the milk is in here.  You yourself know that they don't bother the milk, so you leave them be.
+
+What Is Your Move, Shifter? s
+[ MIDDLE OF WALK WAY                                  Score: 255  Moves: 155 ]
+
+MIDDLE OF WALK WAY
+This is the middle of the walk way.  Your cows are all lined up
+with milkers on some of them.  Your walk way extends east and west.
+   You see a small goat
+
+What Is Your Move, Shifter? s
+[ BACK ROOM                                           Score: 255  Moves: 156 ]
+
+BACK ROOM
+This is the back room.  This is where you unload and load your silo.  Your conveyer belt is here. You can go out to the west into part of your field or east into another part of the back room.
+
+What Is Your Move, Shifter? e
+[ BACK ROOM                                           Score: 255  Moves: 157 ]
+
+BACK ROOM
+This is another back room.  This is where you hang out when your
+resting or when some friends come up to visit you.  You have a
+cooler out here and a couple of buckets and chairs to sit on.  A
+door leads out into another part of your field.
+   You see your skoal can
+   You see your cooler
+
+What Is Your Move, Shifter? get skoal can
+[ BACK ROOM                                           Score: 255  Moves: 158 ]
+You are now carrying the skoal can.
+
+What Is Your Move, Shifter? w
+[ BACK ROOM                                           Score: 255  Moves: 159 ]
+
+BACK ROOM
+This is the back room.  This is where you unload and load your silo.  Your conveyer belt is here. You can go out to the west into part of your field or east into another part of the back room.
+
+What Is Your Move, Shifter? n
+[ MIDDLE OF WALK WAY                                  Score: 255  Moves: 160 ]
+
+MIDDLE OF WALK WAY
+This is the middle of the walk way.  Your cows are all lined up
+with milkers on some of them.  Your walk way extends east and west.
+   You see a small goat
+
+What Is Your Move, Shifter? feed goat
+[ MIDDLE OF WALK WAY                                  Score: 255  Moves: 161 ]
+The goat kicks you right in the ass!
+
+What Is Your Move, Shifter? feed goat
+[ MIDDLE OF WALK WAY                                  Score: 270  Moves: 162 ]
+To your surprise, the goat, turns into the most beautiful woman you ever laid eyes upon!  She proceeds to take your hand and brings you up into the hay loft where you make whoopy for hours.
+
+When your finished, you feel a sense of manhood!  You are swept into a wind and land back in the middle of the walk way just like it never happened.
+
+What Is Your Move, Shifter? e
+[ EAST END OF WALK WAY                                Score: 270  Moves: 163 ]
+
+EAST END OF WALK WAY
+This is the east end of the walk way.  Your cows are all lined up getting milked.  You step back and say to yourself, "Geee, this is great.  The farm life is so great".
+
+You can go east into part of your field where the cows walk out, or
+you can go back to the west down the walk way.
+   You see a cow without a milker on it
+   You see a milker hanging from the ceiling
+
+What Is Your Move, Shifter? get milker
+[ EAST END OF WALK WAY                                Score: 270  Moves: 164 ]
+You are now carrying the hanging milker.
+
+What Is Your Move, Shifter? connect milker to cow
+[ EAST END OF WALK WAY                                Score: 275  Moves: 165 ]
+You connect the milker to the cow.
+The milker starts sucking milk and sending it to the milk tank.  You step back and resume doing what you were doing.
+
+What Is Your Move, Shifter? w
+[ MIDDLE OF WALK WAY                                  Score: 275  Moves: 166 ]
+
+MIDDLE OF WALK WAY
+This is the middle of the walk way.  Your cows are all lined up
+with milkers on some of them.  Your walk way extends east and west.
+   You see a small goat
+
+What Is Your Move, Shifter? n
+[ MIDDLE OF WALK WAY                                  Score: 275  Moves: 167 ]
+The goat kicks you right in the ass!
+
+What Is Your Move, Shifter? n
+[ MIDDLE OF WALK WAY                                  Score: 275  Moves: 168 ]
+The goat kicks you right in the ass!
+
+What Is Your Move, Shifter? n
+[ MILK HOUSE                                          Score: 275  Moves: 169 ]
+
+MILK HOUSE
+This is the milk house.  You have your 100,000 gallon milk tank here.  There are hoses and pipes running all over the place processing the milk. You see most of your cats hanging out in this room and you know the milk inspector doesn't like that at all, seeins though the milk is in here.  You yourself know that they don't bother the milk, so you leave them be.
+
+What Is Your Move, Shifter? n
+[ IN FRONT OF MILK HOUSE                              Score: 275  Moves: 170 ]
+
+IN FRONT OF MILK HOUSE
+This is the driveway in front of the milk house door.  You see bushes and wild flowers growing all around the edge of the barn. the milk house door is in front of you to the south.
+
+What Is Your Move, Shifter? n
+[ DIRT ROAD                                           Score: 275  Moves: 171 ]
+
+DIRT ROAD
+This is the dirt road between your house and your farm.  You look to the north and see your house.  Its a white trailer with some bushes out in front of it.  There is a driveway leading up to your house. You look down to the south, and you see your farm.  Your farm is a big red building, and you see a white door which leads into the milk house.  You look a little to the east and west of the farm house, and see your fields where you grow corn, and mow the grass for hay.  You also see your tractors, and some hay wagons. A couple of cats scurry by you.
+
+What Is Your Move, Shifter? n
+[ DRIVEWAY                                            Score: 275  Moves: 172 ]
+
+DRIVEWAY
+This is your driveway.  Its dirt just like the road behind you. Your Chevy truck is here. Your house is to the north.
+
+What Is Your Move, Shifter? n
+[ LIVING ROOM                                         Score: 275  Moves: 173 ]
+
+LIVING ROOM
+This is your living room.  This is the only room in the house besides your bedroom.  Since you are a farmer, you spend most of your time in the barn, thats why you don't need a big house.  Your bedroom is to the east.
+
+What Is Your Move, Shifter? e
+[ BEDROOM                                             Score: 275  Moves: 174 ]
+
+BEDROOM
+This is your bedroom.  Not much to say about this room besides its a mess and you really don't care.  Your shower stall is in one corner, your dresser in another, and your bed in the middle of the room.  Your dirty clothes are laying everywhere.  I hope you make it to the laundry mat this week.
+
+What Is Your Move, Shifter? w
+[ LIVING ROOM                                         Score: 275  Moves: 175 ]
+
+LIVING ROOM
+As you return to your living room, you admire
+your 11 point buck hanging on the wall.
+   You see a weird hat on the buck's rack!
+
+What Is Your Move, Shifter? get hat
+[ LIVING ROOM                                         Score: 275  Moves: 176 ]
+You are now carrying the weird hat.
+
+What Is Your Move, Shifter? wear hat
+[ LEFT WAIST GUN POSITION                             Score: 295  Moves: 177 ]
+as you place the hat upon your head, your vision blurs and you become disoriented  momentarily.
+
+As you regain your composure you are annoyed by a bone rattling noise.  As your vision returns, you realize you are inside of a Boing B-17 bomber!
+
+You are quickly brought back to reality as bullets narrowly miss hitting you as they rip through the fuselage, of your bomber, just to the left of your head.  You instinctively grab hold of the grip on the .50 caliber machine gun directly in front of you. "bandit at 3 o'clock", your buddy yells!  You turn around in that direction to see a Focke Wulf 190 fighter heading directly towards you!
+
+LEFT WAIST GUN POSITION
+left waist gun position
+   You see the gun grip
+
+What Is Your Move, Shifter? shoot plane
+[ ANTI-SHARK CAGE                                     Score: 315  Moves: 178 ]
+as you grab the gun grip, you pull the trigger, sending a rapid burst of slugs into the German fighter.  The Focke Wulf bursts into flames and plummets towards the earth. Your short lived victory is spoiled when your bomber is hit by enemy fire from another direction.  You peer out the right gun port directly across from you and watch in horror as the right wing proceeds to seperate from the fuselage! You instinctively turn to the rear of the plane to locate the aft fuselage door.  After a few seconds of a great upwards struggle, you reach the door and see the handle.  Within seconds, you open the door and jump for your life!  You quickly pull your rip chord on your parachute and much to your chagrin, ......nothing happens. As you plummet towards the earth at 100 miles per hour, you notice a large area of blue directly beneath you.  As you get closer and closer, you notice that the blue you are seeing is a body of water. Within moments, you plunge into the water......splash.......!
+
+ANTI-SHARK CAGE
+You are pleasantly surprised to find yourself in an anti-shark
+cage, in Southern Australian waters, for you have always been
+fascinated with the undersea world.  For some reason your not quite
+sure, you turn around and in great excitement and fear, you see a
+large, gaping mouth, filled to the brim with razor sharp teeth!
+You quickly realize they belong to the greatest predator known to
+man, .......The Great White Shark!
+   You see a mesh bag next to you
+
+What Is Your Move, Shifter? get bag
+[ ANTI-SHARK CAGE                                     Score: 315  Moves: 179 ]
+You are now carrying the mesh bag.
+
+What Is Your Move, Shifter? open bag
+[ ANTI-SHARK CAGE                                     Score: 315  Moves: 180 ]
+The mesh bag is now open.
+Inside, you see the following:
+   Fresh fish
+
+What Is Your Move, Shifter? get fish
+[ ANTI-SHARK CAGE                                     Score: 315  Moves: 181 ]
+You are now carrying the fresh fish.
+
+What Is Your Move, Shifter? feed shark
+[ GROUND                                              Score: 325  Moves: 182 ]
+You sheepishly extend your hand with the fish through the bars of the cage and hold your breath in great apprehension as a 19 foot female great white swims past you, only inches from your face, and takes the fish out of your hand! After several more elated minutes of admiring the great whites beauty and grace, you reluctantly signal your fellow ship mates to bring you back aboard due to your lack of air in your scuba tanks, but just before you can signal your men, about seven Great Whites start circling your cage.  You don't know what to do.  You start getting nervous and scared. The sharks start circling your cage spinning you around. As they circle the cage, they attack and smash into the side of it, knocking it all over the place.  They keep circling and circling and you are now spinning very rapidly.  You get spinning so fast, you can't see anything.  You realize you are in a whirlpool. You have no idea what is going on and you start to feel sick your spinning so fast.  You start to think the cage is slowing down, and finally it comes to a stop!
+
+GROUND
+Your laying on the ground.  Its night time, and you can't see a thing.  You know your small, and your not a human, but your not sure what you are.
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ GROUND                                              Score: 325  Moves: 183 ]
+Something brushes up against you, and you get scared because you can't see a thing.
+
+GROUND
+Your laying on the ground.  Your still not sure of what you are. It feels like half of your body is covered with moist dirt.
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ GROUND                                              Score: 325  Moves: 184 ]
+You see a light in the distance, and hear a rumbling noise.  A couple of seconds go by and you can't hear it anymore.
+
+GROUND
+Your laying on the ground.  Your still not sure what you are or what your doing.
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ BUCKET                                              Score: 325  Moves: 185 ]
+A light seems to be getting closer and closer to you.  You start to make out things around you.  You see the ground, gras, a fence, and a human walking towards you.  You realize your a worm! The human walks towards you and you get scared, and freeze up.  The human grabs you and throws you into a bucket with a bunch of other worms.
+
+BUCKET
+Your in a bucket filled with a bunch of other worms you have never seen before.
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ BUCKET                                              Score: 325  Moves: 186 ]
+There is basicly nothing you can do so you just move around the dirt with the other worms.
+
+BUCKET
+You are in a bucket with other worms.
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ BUCKET                                              Score: 325  Moves: 187 ]
+You just move around the bucket some more feeling quite nervous, wondering what is going to happen to you.
+
+BUCKET
+your in a bucket with some other worms.
+
+What Is Your Move, Shifter? z
+[z -> wait]
+[ FOYER                                               Score: 325  Moves: 188 ]
+After a while of just being juggled around in the bucket, you start to loose your vision. When you regain your vision your human again, and your laying on a cold slate floor.  You get up and look around.
+
+FOYER
+This is a beautiful foyer with slate tiles for a floor.  The paneling on the walls are a deep wood color with lines running the whole length from floor to ceiling.  On one wall there is a fish tank built into the wall.  Right across from the fish tank in the other wall there is a small window looking out to the driveway and front lawn. You see a set of 4 stairs leading east.
+
+What Is Your Move, Shifter? e
+[ LIVING ROOM                                         Score: 325  Moves: 189 ]
+
+LIVING ROOM
+This is a magnificent living room.  There is red fluffy carpet
+extending from wall to wall.  On one wall there is a white plush
+couch, with all kinds of pictures hanging on the wall above it.
+Directly across the room from the couch is a 8 ft. by 5 ft. picture
+window overlooking the whole from yard.  You can see the road,
+trees, and a van sitting in the driveway.  On the last wall there
+is a huge cabinet with glass doors.  The cabinet is filled to the
+brim with shining crystal.
+   You see a cordless telephone ( on the charger )
+   You see a charger on a stand
+
+What Is Your Move, Shifter? get telephone
+[ LIVING ROOM                                         Score: 325  Moves: 190 ]
+You are now carrying the cordless telephone.
+
+What Is Your Move, Shifter? n
+[ DINING ROOM                                         Score: 325  Moves: 191 ]
+
+DINING ROOM
+This is the dining room of the house.  There is a white table in
+the middle of the room.  There are about 6 chairs around the
+table.You see the kitchen to your right, and a sliding glass door
+straight ahead.  To your left there is a black iron railing which
+you can look over and down into the family room.
+   You see a big fish tank
+   There is a tank stand holding the tank.
+
+What Is Your Move, Shifter? n
+[ BACK PORCH                                          Score: 325  Moves: 192 ]
+
+BACK PORCH
+This is a very large back porch.  There is a couch, and chairs all
+around.  The bottom half of the walls are wood, and the upper half
+is windows looking into the back yard.
+   You also see a desk
+
+What Is Your Move, Shifter? open wood drawer
+[ BACK PORCH                                          Score: 325  Moves: 193 ]
+The wood drawer is now open.
+Inside, you see the following:
+   You see a box of doggy biscuits
+
+What Is Your Move, Shifter? get biscuits
+[ BACK PORCH                                          Score: 325  Moves: 194 ]
+You are now carrying the doggy biscuits.
+
+What Is Your Move, Shifter? s
+[ DINING ROOM                                         Score: 325  Moves: 195 ]
+
+DINING ROOM
+This is the dining room of the house.  There is a white table in
+the middle of the room.  There are about 6 chairs around the
+table.You see the kitchen to your right, and a sliding glass door
+straight ahead.  To your left there is a black iron railing which
+you can look over and down into the family room.
+   You see a big fish tank
+   There is a tank stand holding the tank.
+
+What Is Your Move, Shifter? s
+[ LIVING ROOM                                         Score: 325  Moves: 196 ]
+
+LIVING ROOM
+This is a magnificent living room.  There is red fluffy carpet
+extending from wall to wall.  On one wall there is a white plush
+couch, with all kinds of pictures hanging on the wall above it.
+Directly across the room from the couch is a 8 ft. by 5 ft. picture
+window overlooking the whole from yard.  You can see the road,
+trees, and a van sitting in the driveway.  On the last wall there
+is a huge cabinet with glass doors.  The cabinet is filled to the
+brim with shining crystal.
+   You see a charger on a stand
+
+What Is Your Move, Shifter? w
+[ FOYER                                               Score: 325  Moves: 197 ]
+
+FOYER
+This is a beautiful foyer with slate tiles for a floor.  The paneling on the walls are a deep wood color with lines running the whole length from floor to ceiling.  On one wall there is a fish tank built into the wall.  Right across from the fish tank in the other wall there is a small window looking out to the driveway and front lawn. You see a set of 4 stairs leading east.
+
+What Is Your Move, Shifter? w
+[ BEDROOM                                             Score: 325  Moves: 198 ]
+
+BEDROOM
+This is a large bedroom with things strewn everywhere.  Looking to your right, you see a queen size bed, all messed up.  You also see a baby crib next to the bed accompanied by a love seat at the end of the crib.  As you look to your left, you see an entertainment center with all sorts of electronical equipment on it, and surrounded by speakers.  Also a dresser. The ceiling is suspended, and the floor is a color of carpet you can't describe.
+
+   You see a big black lab
+
+What Is Your Move, Shifter? open white drawer
+[ BEDROOM                                             Score: 330  Moves: 199 ]
+As you enter the room, the dog sees that you have a box of biscuits! His tail starts wagging, and runs towards you. He nearly knocks you down with excitement, grabs the box, and runs off.
+
+What Is Your Move, Shifter? open white drawer
+[ BEDROOM                                             Score: 330  Moves: 200 ]
+The white drawer is now open.
+Inside, you see the following:
+   You see a wrench
+
+What Is Your Move, Shifter? get wrench
+[ BEDROOM                                             Score: 330  Moves: 201 ]
+You are now carrying the silver wrench.
+
+What Is Your Move, Shifter? e
+[ FOYER                                               Score: 330  Moves: 202 ]
+
+FOYER
+This is a beautiful foyer with slate tiles for a floor.  The paneling on the walls are a deep wood color with lines running the whole length from floor to ceiling.  On one wall there is a fish tank built into the wall.  Right across from the fish tank in the other wall there is a small window looking out to the driveway and front lawn. You see a set of 4 stairs leading east.
+
+What Is Your Move, Shifter? e
+[ LIVING ROOM                                         Score: 330  Moves: 203 ]
+
+LIVING ROOM
+This is a magnificent living room.  There is red fluffy carpet
+extending from wall to wall.  On one wall there is a white plush
+couch, with all kinds of pictures hanging on the wall above it.
+Directly across the room from the couch is a 8 ft. by 5 ft. picture
+window overlooking the whole from yard.  You can see the road,
+trees, and a van sitting in the driveway.  On the last wall there
+is a huge cabinet with glass doors.  The cabinet is filled to the
+brim with shining crystal.
+   You see a charger on a stand
+
+What Is Your Move, Shifter? n
+[ DINING ROOM                                         Score: 330  Moves: 204 ]
+
+DINING ROOM
+This is the dining room of the house.  There is a white table in
+the middle of the room.  There are about 6 chairs around the
+table.You see the kitchen to your right, and a sliding glass door
+straight ahead.  To your left there is a black iron railing which
+you can look over and down into the family room.
+   You see a big fish tank
+   There is a tank stand holding the tank.
+
+What Is Your Move, Shifter? e
+[ KITCHEN                                             Score: 330  Moves: 205 ]
+
+KITCHEN
+This is the kitchen.  You see a stove, refrigerator, a microwave, sink, and all the things that belong in the kitchen.  There is a bar separating the kitchen from the dining room, with a walk way between the two rooms.
+
+What Is Your Move, Shifter? open refrigerator
+[ KITCHEN                                             Score: 330  Moves: 206 ]
+The large refrigerator is now open.
+Inside, you see the following:
+   You see a pepsi bottle
+
+What Is Your Move, Shifter? get pepsi bottle
+[ KITCHEN                                             Score: 330  Moves: 207 ]
+You are now carrying the pepsi bottle.
+
+What Is Your Move, Shifter? open cupboard door
+[ KITCHEN                                             Score: 330  Moves: 208 ]
+The cupboard door is now open.
+Inside, you see the following:
+   You see a white bowl
+
+What Is Your Move, Shifter? get bowl
+[ KITCHEN                                             Score: 330  Moves: 209 ]
+You are now carrying the white bowl.
+
+What Is Your Move, Shifter? open pepsi bottle
+[ KITCHEN                                             Score: 330  Moves: 210 ]
+The pepsi bottle is now open.
+Inside, you see the following:
+   Bubbly pepsi
+
+What Is Your Move, Shifter? pour pepsi into bowl
+[ KITCHEN                                             Score: 340  Moves: 211 ]
+You pour the pepsi into the bowl.
+
+What Is Your Move, Shifter? put bolt in bowl
+[ KITCHEN                                             Score: 350  Moves: 212 ]
+You drop the bolt into the bowl filled with pepsi. You wait a while to see if anything happens, and then you take the bolt back out, and its shiny!
+
+What Is Your Move, Shifter? get shiny bolt
+[ KITCHEN                                             Score: 350  Moves: 213 ]
+You already have the shiny bolt!
+
+What Is Your Move, Shifter? w
+[ DINING ROOM                                         Score: 350  Moves: 214 ]
+
+DINING ROOM
+This is the dining room of the house.  There is a white table in
+the middle of the room.  There are about 6 chairs around the
+table.You see the kitchen to your right, and a sliding glass door
+straight ahead.  To your left there is a black iron railing which
+you can look over and down into the family room.
+   You see a big fish tank
+   There is a tank stand holding the tank.
+
+What Is Your Move, Shifter? push stand
+[ DINING ROOM                                         Score: 360  Moves: 215 ]
+You grunt and strain trying to push the tank stand. After a few minutes of trying this, you manage to move the stand.
+
+What Is Your Move, Shifter? d
+[ TOP OF STAIRWELL                                    Score: 360  Moves: 216 ]
+
+TOP OF STAIRWELL
+This is the top of the stairwell, which continues down. It is very dark in here, but you can make out that more stairs lead down.
+
+What Is Your Move, Shifter? d
+[ BOTTOM OF STAIRWELL                                 Score: 360  Moves: 217 ]
+
+BOTTOM OF STAIRWELL
+This is the bottom of the stairwell, which continues up. It is very dark in here, but you can make out that more stairs lead up, and a passage leads north.
+
+What Is Your Move, Shifter? n
+[ COLD CHAMBER                                        Score: 360  Moves: 218 ]
+
+COLD CHAMBER
+This is a cold chamber.  It is well lit. The walls are made of stone with a few cracks here and there.  The floor and ceiling are made of mirror.  You see a large machine in one corner, and a wood bench in another corner. there is an outlet on the machine.  Also there is a outlet on the wall.  You also see a long slot, and a small hole on the machine.
+
+What Is Your Move, Shifter? plug cord
+[ COLD CHAMBER                                        Score: 370  Moves: 219 ]
+You plug the cord into the machine's outlet, and then you plug the other end into the wall outlet. Once your done, you hear a click from the machine.
+
+What Is Your Move, Shifter? screw bolt
+[ COLD CHAMBER                                        Score: 380  Moves: 220 ]
+You insert the bolt into the hole, then
+turn it and tighten it up with the wrench.
+
+What Is Your Move, Shifter? connect bar
+[ COLD CHAMBER                                        Score: 390  Moves: 221 ]
+You connect the curved bar by placing it in the slot. Now, it looks just like a lever.
+
+What Is Your Move, Shifter? pull lever
+[ COLD CHAMBER                                        Score: 400  Moves: 222 ]
+As you pull the lever, you hear a click from the machine, and then the
+machine starts to make a grinding noise.  A door slams behind you blocking
+the passage that leads to the bottom of the stairwell.
+The mirrored floor and ceiling start to glow brightly, and the walls start
+to shake.
+Now it is so bright in here, you can't see anything.  After a few minutes
+go by, the floor and ceiling and walls turn clear, and you can see right
+through them.  You start to look through the floor, ceiling, and walls,
+but its just nothing.
+All of a sudden, Music starts, and a picture starts to form in the walls.
+ You examine the picture closely and discover, its a movie starting.  This
+movie is your life.  You stand an watch your whole life story as a movie.
+ You can't believe this is happening, and once the movie is done, everything
+in the room turns back to normal.  The passage opens back up, the floor,
+ceiling, and walls turn back to the way they were.
+You start to realize, you must have cured yourself.  Now you just have
+to find your way home, and this whole weird experience will be behind you.
+
+What Is Your Move, Shifter? get card
+[ COLD CHAMBER                                        Score: 400  Moves: 223 ]
+You are now carrying the business card.
+
+What Is Your Move, Shifter? dial 5185552525
+[ HOME                                                Score: 420  Moves: 223 ]
+As you punch in the numbers for Joe's Taxi, you tell them you need a taxi to bring you home. They rush one right out to you, and you go out front and hop in it, and it brings you home!
+
+Your the winner!  I hope you enjoyed this great adventure!
+
+HOME
+This is your home!  You have finally made it! Congratulations!  You have won the game!!!
+
+Thank you for playing, and I hope you enjoyed playing this great adventure!
+
+*** Congratulations.  You have won the game. ***
+
+Your score is 420 (out of 420 possible). You have visited 103 locations (out of 213 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

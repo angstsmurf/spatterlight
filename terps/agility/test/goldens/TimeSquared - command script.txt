@@ -1,0 +1,170 @@
+
+
+remove suit
+nw
+open closet
+get suit
+wear suit
+get uniform
+straighten painting
+say nick
+get laser
+get backup credcard
+get shield
+se
+ne
+push fooderizer
+get dispensor
+get cup
+eat dispensor
+listen broadcast to broadcast
+push fooderizer
+sw
+call superintendant
+ask superintendant about fooderizer
+call superintendant
+w
+shower
+e
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+drink cup
+reload cup
+open door
+return pen
+open package
+pour cup on mass
+ask denebian about flenzer
+open dresser
+get pistol
+get omnibank credcard
+e
+n
+d
+drop laser
+drop pistol
+d
+apologize superintendant to superintendant
+ask superintendant about structures
+u
+get laser
+get pistol
+d
+n
+drop omnibank credcard
+w
+return shield to kid
+ask kid about structure
+stun insect
+borrow hoverboard
+flenz insect
+e
+e
+get omnibank credcard
+crawl end to end
+drop hoverboard
+drop laser
+drop backup credcard
+se
+look
+drop pistol
+return credcard
+e
+nw
+get laser
+get backup credcard
+se
+x watch
+wear shield
+wear shield
+wear shield
+wear shield
+x watch
+n
+n
+look
+warn diggs about skybus
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+look
+x watch
+look
+borrow hotdog
+eat hotdog
+s
+s
+sw
+u
+n
+sw
+u
+n
+wear shield
+wear shield
+sw
+u
+n
+sw
+u
+n
+sw
+n
+e
+n
+n
+n
+look
+board skybus
+look
+look
+look
+tell diggs about structure
+unflenz insect
+w
+look
+stun saboteur
+remove suit
+wear uniform
+e
+x watch

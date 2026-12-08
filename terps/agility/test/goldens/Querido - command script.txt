@@ -1,0 +1,638 @@
+
+
+# Querido: win. Scores 105/100: dying to Malwin once is unavoidable with this seed, and the second river crossing pays its 5 points again.
+w
+pak zakdoek
+n
+n
+n
+w
+w
+w
+n
+betreed hut
+verlaat hut
+gooi dobbelsteen
+gooi dobbelsteen
+gooi dobbelsteen
+vraag heks over zakdoek
+verlaat hut
+# kist
+z
+o
+o
+o
+n
+nw
+n
+n
+n
+n
+ontsluit kist met sleutel
+open kist
+pak armband
+pak mes
+leg zakdoek en koperen sleutel
+w
+w
+zw
+klim in boom
+pak broche
+omlaag
+n
+w
+w
+z
+z
+z
+z
+z
+zo
+z
+z
+o
+n
+snijd touw met mes
+leg mes
+z
+w
+z
+eet vis
+pak ring
+i
+n
+n
+n
+o
+o
+o
+o
+o
+n
+o
+o
+z
+l
+trek ketting
+trek ketting
+trek ketting
+pak munt
+h
+pak verbogen sleutel
+h
+n
+w
+n
+ontsluit hek met verbogen sleutel
+open hek
+leg verbogen sleutel
+n
+o
+open klok
+draai slinger
+pak gouden ketting
+n
+pak fles
+z
+w
+z
+z
+w
+nw
+n
+nw
+w
+w
+geef fles aan zwerver
+i
+o
+o
+z
+zo
+zo
+o
+n
+n
+n
+h
+z
+o
+leg kaas
+w
+o
+pak oorbel
+w
+n
+l
+z
+z
+z
+w
+z
+w
+w
+w
+w
+w
+nw
+n
+n
+stap in boot
+w
+geef armband aan bootsman
+geef ring aan bootsman
+geef munt aan bootsman
+geef gouden ketting aan bootsman
+geef broche aan bootsman
+geef oorbel aan bootsman
+w
+# draken
+verlaat boot
+w
+w
+n
+n
+n
+z
+z
+z
+w
+z
+z
+z
+n
+n
+n
+o
+n
+n
+n
+n
+pak handschoen
+pak bijl
+draag handschoen
+# boot
+z
+z
+z
+z
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+z
+betreed herberg
+pak kurk
+verlaat herberg
+n
+o
+o
+o
+o
+o
+n
+n
+n
+bekijk boot
+stop kurk in gat
+breek ketting met bijl
+stap in boot
+leg bijl
+n
+n
+n
+n
+no
+no
+n
+stap uit boot
+n
+pak emmer
+z
+stap in boot
+z
+w
+w
+zw
+w
+stap uit boot
+w
+w
+z
+pak lamp
+pak halsdoek
+n
+o
+o
+stap in boot
+o
+o
+o
+o
+o
+zo
+o
+stap uit boot
+vul emmer met water
+o
+o
+gooi water op vuur
+w
+w
+vul emmer met water
+o
+o
+gooi water op vuur
+stop kei in emmer
+w
+w
+i
+stap in boot
+w
+w
+w
+w
+z
+o
+stap uit boot
+o
+o
+gooi kei naar wezen
+o
+w
+w
+w
+stap in boot
+w
+n
+n
+no
+n
+stap uit boot
+n
+n
+betreed woning
+# graftombe
+leg emmer
+verlaat woning
+z
+z
+stap in boot
+z
+z
+zw
+z
+z
+zw
+z
+stap uit boot
+z
+z
+z
+w
+zw
+zw
+z
+ontsteek lamp
+geef halsdoek aan doodgraver
+Doodgraver, draai vaas
+n
+betreed graftombe
+o
+o
+pak munt
+o
+trek rotsblok
+w
+w
+w
+trek hendel
+verlaat graftombe
+doof lamp
+# bron en herberg
+leg handschoen
+no
+no
+o
+o
+z
+z
+betreed bron
+
+pak sleutel
+pak haarspeld
+verlaat bron
+n
+n
+w
+w
+w
+w
+w
+w
+z
+betreed herberg
+open deur met sleutel
+l
+open kast
+pak kiel
+pak breekijzer
+leg verroeste sleutel
+draag kiel
+# kasteel
+h
+verlaat herberg
+n
+o
+n
+n
+betreed slagerij
+geef munt aan slager
+verlaat slagerij
+z
+w
+k
+wacht
+klim in hooikar
+wacht
+wacht
+wacht
+wacht
+wacht
+wacht
+wacht
+verlaat hooikar
+# kelder van het kasteel
+w
+wacht
+wacht
+ontsluit deur
+wacht
+pak flesje
+pak oliekan
+vul lamp met oliekan
+leg oliekan
+open flesje
+pak pil
+leg flesje
+ontsteek lamp
+open deur
+o
+o
+o
+o
+trek grendel
+open luik
+o
+o
+omhoog
+doof lamp
+# landhuis
+verlaat herberg
+n
+o
+n
+n
+w
+n
+stop pil in biefstuk
+n
+geef biefstuk aan hond
+n
+betreed klimop
+betreed klimop
+pak plank
+w
+leg plank
+w
+pak plank
+w
+leg plank
+w
+pak plank
+gooi plank
+breek dakraam met breekijzer
+leg breekijzer
+betreed dakraam
+speel fluit
+o
+omlaag
+w
+pak koord
+o
+omlaag
+z
+w
+n
+nw
+pak tang
+zo
+pak plank
+z
+o
+o
+ontsluit middelste lade met haarspeld
+open middelste lade
+bind koord aan plank
+betreed klimop
+knip kabel met tang
+betreed klimop
+trek koord
+leg tang
+pak plank
+w
+leg plank
+w
+pak plank
+w
+leg plank
+w
+betreed dakraam
+speel fluit
+o
+omlaag
+omlaag
+z
+o
+ontsluit middelste lade met haarspeld
+open middelste lade
+pak loper
+w
+open deur
+z
+z
+z
+z
+o
+z
+z
+w
+z
+betreed herberg
+# doolhof
+omlaag
+ontsteek lamp
+w
+w
+w
+w
+ontsluit deur met loper
+open deur
+n
+n
+w
+w
+z
+w
+w
+n
+w
+n
+no
+o
+o
+n
+o
+zo
+z
+o
+z
+o
+n
+n
+n
+n
+w
+w
+n
+n
+o
+z
+o
+n
+onderzoek nis
+pak laarzen
+pak boek
+draag laarzen
+z
+w
+n
+w
+w
+w
+z
+z
+w
+z
+w
+n
+w
+n
+o
+n
+trek grendel
+open luik
+omhoog
+n
+toon boek
+w
+w
+# gevecht met Malwin
+dood malwin
+dood malwin
+# Malwin wins the first fight; accept resurrection
+j
+# terug vanaf de schuur
+w
+n
+n
+n
+w
+w
+w
+w
+w
+nw
+n
+n
+stap in boot
+w
+verlaat boot
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+w
+z
+betreed herberg
+omlaag
+w
+w
+w
+w
+ontsluit deur met loper
+open deur
+n
+n
+w
+w
+z
+w
+w
+n
+w
+n
+no
+o
+o
+n
+o
+zo
+z
+o
+z
+o
+n
+n
+n
+n
+w
+w
+n
+n
+w
+w
+z
+z
+w
+z
+w
+n
+w
+n
+o
+n
+omhoog
+n
+toon boek
+w
+w
+dood malwin
+w
+onderzoek tafel
+lees dokument
+
+

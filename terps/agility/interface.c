@@ -659,8 +659,10 @@ rbool yesno(const char *s)
   c='y';
   do {
     if (c!='y') 
-      writestr("Please answer <y>es or <n>o. ");
+      writestr(dutch_agt ? "Antwoord met ja of nee: "
+	       : "Please answer <y>es or <n>o. ");
     c=tolower(agt_getchar());
+    if (dutch_agt && c=='j') c='y';
   } while (c!='y' && c!='n' && !quitflag);
   return (c=='y');
 }

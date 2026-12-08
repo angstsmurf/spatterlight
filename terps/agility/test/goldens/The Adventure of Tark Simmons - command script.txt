@@ -1,0 +1,164 @@
+# The manacords are put down on the turns the magin is due.
+
+
+get heal manacord
+get bless manacord
+get cross
+wake jenlee
+get sword
+s
+drop heal manacord
+s
+get summon manacord
+get key
+w
+get light manacord
+w
+s
+u
+drop summon manacord
+conjure lantern
+get lantern
+w
+get brush
+e
+e
+drop bless manacord
+drop light manacord
+look
+look
+look
+look
+look
+look
+look
+get bless manacord
+get light manacord
+get water
+w
+look
+conjure lantern
+get lantern
+u
+e
+drop bless manacord
+drop light manacord
+look
+look
+get bless manacord
+get light manacord
+get vial
+cut self with sword
+put blood in vial
+drop sword
+wash altar
+conjure bless on cross
+w
+d
+look
+conjure lantern
+get lantern
+e
+get water
+w
+u
+e
+conjure bless on water
+s
+away ghost
+n
+w
+d
+d
+n
+away prisoner
+get shoes
+open shoes
+get jewelry
+get gold
+look in shoes
+s
+conjure lantern
+get lantern
+s
+use ornate key
+attack derro with blood
+get gold key
+w
+cannibal, make scissors
+get scissors
+e
+e
+e
+conjure lantern
+get lantern
+s
+get ichor
+n
+w
+n
+u
+get summon manacord
+get heal manacord
+conjure lantern
+get lantern
+d
+s
+drop bless manacord
+drop light manacord
+drop summon manacord
+drop heal manacord
+look
+look
+get bless manacord
+get light manacord
+get summon manacord
+get heal manacord
+e
+u
+unlock cabinet with gold key
+open cabinet
+get textbook
+look
+conjure lantern
+get lantern
+get charm manacord
+drop bless manacord
+drop light manacord
+drop summon manacord
+drop heal manacord
+drop charm manacord
+look
+get bless manacord
+get light manacord
+get summon manacord
+get heal manacord
+get charm manacord
+read textbook
+read jewelry
+n
+make pentagram
+conjure summon demon
+neanderthal
+conjure bless on demon
+conjure bless on demon
+s
+s
+conjure summon genii
+jeff, transport me
+conjure lantern
+get lantern
+pour water
+east
+blooder
+phelision
+neanderthal
+unlock cage with scissors
+open cage
+get dove
+get amulet
+w
+n
+score
+e
+l

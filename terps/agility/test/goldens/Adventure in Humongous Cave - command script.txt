@@ -1,0 +1,51 @@
+
+
+in
+get lamp
+get keys
+xyzzy
+light lamp
+e
+get cage
+w
+w
+w
+get bird
+e
+e
+get rod
+w
+w
+w
+d
+w
+inventory
+z
+inventory
+z
+inventory
+z
+inventory
+z
+get axe
+inventory
+wave rod
+w
+get diamonds
+e
+e
+s
+get nugget
+n
+d
+n
+free bird
+n
+get silver
+n
+plugh
+drop silver
+drop nugget
+get bottle
+get food
+score

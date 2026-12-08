@@ -466,6 +466,7 @@ global uchar DIAG, interp_arg, debug_da1, RAW_CMD_OUT;
 global int ERR_LEVEL;
 
 global rbool agx_file;  /* Are we reading an AGX file? */
+global rbool dutch_agt; /* Dutch-translated runtime (see dutch.h) */
 global rbool have_opt;      /* Do we have an OPT file? */
 global rbool skip_descr; /* Causes read_filerec() to skip over description
 			   pointers without actually reading them in.

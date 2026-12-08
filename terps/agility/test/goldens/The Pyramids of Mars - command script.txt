@@ -1,0 +1,274 @@
+
+
+# climb window is the only way out of the TARDIS here (see report)
+get circuit
+remove hat
+# stay in the TARDIS while the butler meets his end
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+climb window
+get brass key
+# wait for Namin to die, then open the chest
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+e
+unlock chest with brass key
+open chest
+x remains
+get ring
+get rifle
+w
+climb window
+# to the courtyard
+s
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+e
+wear ring
+e
+in
+x urn
+get pack
+out
+w
+remove ring
+i
+# to the force field
+w
+s
+e
+e
+e
+e
+s
+deactivate urn
+x urn
+# search the woods for the poacher
+n
+w
+w
+w
+s
+w
+s
+s
+s
+e
+e
+e
+e
+n
+n
+w
+n
+x poacher
+get iron key
+# the shed
+e
+e
+e
+unlock shed with iron key
+open shed
+in
+drop iron key
+drop brass key
+drop screwdriver
+get crowbar
+get shell
+get cage
+i
+out
+w
+w
+w
+w
+w
+w
+n
+n
+n
+in
+# open the mummy case
+pry case
+drop crowbar
+drop cage
+# back to the shed for the gelignite
+climb window
+s
+s
+s
+e
+e
+e
+e
+e
+e
+in
+get gelignite
+# wait for evening
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+out
+w
+w
+s
+w
+s
+get glass
+i
+n
+n
+n
+w
+w
+w
+n
+n
+in
+# the sitting room
+e
+e
+examine wall with glass
+push patch
+s
+get matches
+n
+i
+# blow up the ramp
+drop glass
+w
+w
+climb window
+s
+e
+wear ring
+e
+put gelignite on ramp
+w
+remove ring
+load rifle
+fire rifle at gelignite
+i
+# through the sarcophagus
+w
+n
+in
+e
+e
+push lodestone
+in
+open chest
+get vapourizer
+put pack in vapourizer
+e
+# recall the TARDIS
+w
+w
+turn circuit
+i
+# set off for Mars; the script ends here, the lever cannot leave the doors open
+in
+push button
+pull lever
+z
+out
+out

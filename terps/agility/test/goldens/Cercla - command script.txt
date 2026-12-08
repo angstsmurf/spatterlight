@@ -1,0 +1,156 @@
+
+
+get knapsack
+wear knapsack
+e
+n
+n
+n
+get booklet
+s
+e
+e
+n
+get flashlight
+s
+e
+n
+d
+s
+w
+w
+w
+s
+w
+get skinny book
+e
+n
+e
+e
+e
+n
+d
+s
+get cross
+n
+w
+s
+se
+n
+w
+w
+open drawer
+get knife
+s
+w
+u
+ne
+get coins
+sw
+d
+d
+push wall
+get badge
+w
+w
+n
+attack redcap with cross
+get investigation
+s
+w
+d
+drop coins
+get chest
+u
+e
+s
+give chest
+get qapp
+n
+w
+w
+w
+w
+w
+nw
+get water
+get large book
+se
+w
+w
+w
+w
+w
+open cubbyhole
+get true cross
+wear true cross
+e
+e
+look
+attack torred with knife
+get hasp
+e
+e
+e
+e
+n
+n
+n
+n
+ne
+get key
+se
+d
+w
+s
+get harp
+se
+sw
+se
+e
+ne
+e
+n
+ne
+nw
+n
+nw
+unlock large chest with key
+open large chest
+get volume
+nw
+play harp
+w
+sw
+hang harp
+s
+se
+get flyer
+ruckelshaus
+e
+u
+sw
+sw
+s
+s
+w
+s
+s
+show badge
+se
+ne
+e
+se
+s
+s
+s
+s
+w
+w
+s
+s
+s
+s
+nw
+excalibur
+throw water

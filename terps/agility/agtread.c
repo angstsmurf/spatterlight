@@ -10,6 +10,7 @@
 
 #include <ctype.h>
 #include "agility.h"
+#include "dutch.h"
 
 
 static void read_da6(fc_type fc);
@@ -518,6 +519,7 @@ static int translate_vnum(int vnum)
   } else redir=0;
 
   anycode=(aver<=AGT18MAX) ? 106 : 123;
+  if (dutch_agt) anycode+=DUTCH_EXTRA_VERBS;
 
   /* Now to correct ANYBODY to something consistent and set verb
      references to 1 since we don't need them and they just confuse things */ 
@@ -1091,6 +1093,7 @@ static void deduce_sizes(fc_type fc, rbool diag)
     NUM_ERR=0;
 
   DVERB=50;
+  if (dutch_agt) DVERB+=DUTCH_EXTRA_VERBS;
   FLAG_NUM=255;
   CNT_NUM=VAR_NUM=50;
   exitmsg_base=1000;
@@ -1350,6 +1353,21 @@ static int try_read_da1(fc_type fc,genfile fda1,rbool diag)
     for(i=0;i<15;i++)   /* Subroutines */
       synlist[i+BASE_VERB+50]=readslist(fda1);
   }
+  /* The Dutch runtime has extra verbs here, where the description pointers
+     (all numbers) would otherwise start.  Start over if we find them. */
+  if (dutch_agt)
+    for(i=0;i<DUTCH_EXTRA_VERBS;i++)
+      synlist[i+BASE_VERB+50]=readslist(fda1);
+  else if (aver<AGT15) {
+    read_line(fda1,NULL);
+    bhold=1;
+    if (!unexpected_eof && linebuffer[0]!='-' 
+	&& !(linebuffer[0]>='0' && linebuffer[0]<='9')) {
+      dutch_agt=1;
+      return -1;
+    }
+  }
+
   report("Reading DESC ptrs",fda1); 
   if (aver>=AGT15)
     for(i=0;i<NUM_ERR;i++) 
@@ -1517,9 +1535,11 @@ static rbool read_da1(fc_type fc, rbool diag)
     rfree(s);
   }
   set_da1_null();
+  dutch_agt=0;
   while( (i=try_read_da1(fc,fda1,diag))!=0)
     {
-      if (aver==i) {
+      if (i==-1) i=aver; /* Same version, but now known to be Dutch */
+      else if (aver==i) {
 	rprintf("[Recoginiton loop: AVER=%d]\n",aver);
 	fatal("AGT version not recognized\n");
       }

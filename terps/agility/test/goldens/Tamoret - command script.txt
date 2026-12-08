@@ -1,0 +1,15 @@
+# Partial: opening only (open the shaft under the church pulpit).
+
+x
+s
+s
+s
+s
+e
+go behind pulpit
+yell amen
+yell amen
+yell amen
+d
+get cross
+score

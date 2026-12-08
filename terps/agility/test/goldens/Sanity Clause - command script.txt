@@ -1,0 +1,11 @@
+
+climb pole
+s
+w
+w
+take all
+e
+e
+dig garden with spade
+take carrot
+inventory

@@ -5884,7 +5884,8 @@ agt_input (int in_type)
       else
         {
           /* Check for, and expand, any abbreviated commands. */
-          if (gagt_abbreviations_enabled)
+          /* The Dutch runtime has its own abbreviations. */
+          if (gagt_abbreviations_enabled && !dutch_agt)
             gagt_expand_abbreviations (buffer, length);
 
           /*

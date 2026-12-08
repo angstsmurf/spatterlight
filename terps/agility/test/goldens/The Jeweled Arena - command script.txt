@@ -1,0 +1,10 @@
+# Partial: chapter 1, first points at the cobbler.
+x
+
+get all
+e
+e
+s
+se
+buy boots
+score

@@ -1,0 +1,1487 @@
+
+Loading game...
+
+              ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+              ▓▓ ╔══════════════════════════════════════╗ ▓▓▓
+              ▓▓ ║          C o s m o S e r v e         ║ ░▓▓
+              ▓▓ ║                                      ║ ░▓▓
+              ▓▓ ║           AN ADVENTURE GAME          ║ ░▓▓
+              ▓▓ ║         FOR THE BBS-ENSLAVED         ║ ░▓▓
+              ▓▓ ║                                      ║ ░▓▓
+              ▓▓ ║       Written by Judith Pintar       ║ ░▓▓
+              ▓▓ ║ Copyright 1991 MadHatter Productions ║ ░▓▓
+              ▓▓ ╚══════════════════════════════════════╝ ░▓▓
+              ▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░▓▓
+              ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+It seemed like such a good idea at the time.
+
+As a self-employed computer consultant, working at home was the logical decision: no more long commutes, no expensive office to lease, no boss. Unfortunately you also have no secretary, no janitor and no weekends. Your living room has become a glorified break room and your only human contact is by Electronic Mail.
+
+Thank God for your computer.
+
+It is 3:30pm on Friday the 7th of September, 2001. Everyone else in your time zone is finishing up work and looking forward to a relaxing evening. But you, R.J. Wright, overtired undernourished overeager programmer that you are, have promised to deliver a finished program to a client by 8:00 tomorrow morning.
+
+Time to get to work....
+
+[Press any key...]
+
+[ Your Office                                             Score: 0  Moves: 0 ]
+You are in your office, which used to be a living room until the couch was taken over by a pile of papers and books. The spot in front of the computer is now the only unoccupied seat in the room. Lucky thing you don't do much entertaining. There is stack of papers teetering dangerously on the edge of your desk and your computer stares at you from the middle of it all, daring you to turn it on. There are escape routes to the north and the west.
+
+   There is a business card stuck to the floor underneath your desk.
+
+> x papers
+[x -> examine]
+[ Your Office                                             Score: 0  Moves: 1 ]
+You don't even want to get started on this stuff. There are overdue bills and important correspondence mixed up with hundreds of printed-out pages of Turborf Pascal code.
+
+> x letter
+[x -> examine]
+[ Your Office                                             Score: 0  Moves: 2 ]
+Apparently it is a letter from CosmoServe Information Service.
+
+> read card
+[ Your Office                                             Score: 0  Moves: 3 ]
+                  ╔═════════════════════════════════════════╗
+                  ║                                         ║
+                  ║     C O M P U T E R  -  R O O T E R     ║
+                  ║                                         ║
+                  ║        For ALL your Office Needs!       ║
+                  ║                                         ║
+                  ║   R.J. Wright                555-8726   ║
+                  ║                                         ║
+                  ║  CONSULTANT  -  PROGRAMMER  -  PLUMBER  ║
+                  ║                                         ║
+                  ╚═════════════════════════════════════════╝
+
+> read letter
+[ Your Office                                             Score: 0  Moves: 4 ]
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                  CosmoServe                                 │
+│                   THE INFORMATION SERVICE OF THE 21ST CENTURY               │
+│                                                                             │
+│          "...billions and billions of users."                               │
+│                                                    -- Carl Sagan            │
+│ ═══════════════════════════════════════════════════════════════════════════ │
+│                                                                             │
+│    2 September, 2001                                                        │
+│                                                                             │
+│    Dear User # 9933243,4508 [R.J. Wright],                                  │
+│                                                                             │
+│               Your new password is: [ proselytize-echidna ]                 │
+│                                                                             │
+│    Please record your password in a secure location and be sure to          │
+│    destroy this letter.                                                     │
+│                                   Thanks for Logging On!                    │
+│                                                                             │
+│                                              CosmoServe Customer Service    │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+> w
+[ Your Kitchen                                            Score: 0  Moves: 5 ]
+Your kitchen is only a little neater than your office which lies to the east. A large refrigerator dominates the room and a small microwave oven sits in its own small niche on the counter. Your sink is equipped with a garbage disposal. There are doorways to the north and west.
+
+> wash dishes
+[ Your Kitchen                                           Score: 20  Moves: 6 ]
+What a noble gesture!  As you begin to wash the dishes you notice a scrap of paper stuck fast to the bottom of a plate.
+
+> read scrap
+[ Your Kitchen                                           Score: 20  Moves: 7 ]
+                         /\
+                        /  \
+                       /     \
+                      /        \
+                    /  -- Carl S\
+                  / ════════════ \
+                /               /
+              /              /
+            /             /
+          /             /
+        /             /
+       \ization-diap/
+        \           \
+          \n and be/
+            \     /
+              \  /
+               ~
+
+> open drain
+[ Your Kitchen                                           Score: 40  Moves: 8 ]
+  You open the drain and look inside of it.
+
+   There is a soggy letter covered with garbage here. (Inside disposal drain)
+
+> read letter
+[ Your Kitchen                                           Score: 40  Moves: 9 ]
+ ┌─────────────────────────────────────────
+  \                                CosmoS/
+    \               THE INFORMATION SERV/
+      \                                /
+        \  "...billions and billions o/
+          \                            \
+         /═══════════════════════════════\
+        /                                  \
+       /eptember, 2001                     /
+      /                                   /
+     /ear User # 9933243,4508  [ R.J. Wrigh\
+    /                                        \
+   /                  Your new password is [ O/
+  /                                         /
+ /    Please record your password in a sec/
+|     destroy this letter.                 \
+|                                   Thanks fo\
+|                                              \
+|                                              Co\
+|                                                  \
+└───────────────────────────────────────────────────
+
+> n
+[ Your Bedroom                                          Score: 40  Moves: 10 ]
+This is your bedroom, a place you don't spend a lot of time, but your bed is wide and comfortable looking.  Doorways lie to the east and south.
+
+> e
+[ Your Bathroom                                         Score: 40  Moves: 11 ]
+You are in the bathroom, a spacious and well-decorated room conveniently accessible from both ends of the house: doors open to the west and south. The bathroom mirror hangs above the toilet which, predictably, is running.
+
+> open tank
+[ Your Bathroom                                         Score: 40  Moves: 12 ]
+Various bits of hardware can be seen in the murky water.
+
+> read ballcock
+[ Your Bathroom                                         Score: 60  Moves: 13 ]
+                                     optimiz
+
+> s
+[ Your Office                                           Score: 60  Moves: 14 ]
+You are in your office, which used to be a living room until the couch was taken over by a pile of papers and books. The spot in front of the computer is now the only unoccupied seat in the room. Lucky thing you don't do much entertaining. There is stack of papers teetering dangerously on the edge of your desk and your computer stares at you from the middle of it all, daring you to turn it on. There are escape routes to the north and the west.
+
+   There is a business card stuck to the floor underneath your desk.
+
+> turn on computer
+
+[ C:\                                                   Score: 60  Moves: 15 ]
+786 BIOS (c) 1999 ORFLAND INC.
+    786SX V3.3 04-23-1999
+      ORFDOS VER 1.3
+
+CHECKING MEMORY PLEASE WAIT...
+
+VOLUME in Drive C is ORFFUL
+Directory of C:\
+
+.                   COMMAND   COM       BEEP      COM       DOWNLD  <DIR>
+..                  ORFLAND <DIR>       PARK      COM       TIME      EXE
+AUTOEXEC  BAT       CONFIG    SYS       GAGS    <DIR>       CHKDSK    COM
+        9 Files(s)  9737411 Bytes Free
+
+C:\>
+
+> cd orfland
+[ C:\ORFLAND                                            Score: 60  Moves: 16 ]
+VOLUME in Drive C is ORFFUL
+Directory of C:\ORFLAND
+.                   COMMU5    DMT       TURBORF   EXE       BELG01    FNT
+..                  COMMU6    DMT       FILES$    XRC       BELG02    FNT
+ORFWRITE  EXE       COMMU7    DMT       FILES1    TRF       BELG03    FNT
+DIARY     TXT       ORFCOM    EXE       ORFTB     XRC       BELG04    FNT
+ESSAY     TXT       TPSCL1    QW2       ORFTB     BAK       BELG05    FNT
+OWW35     SYS       TURBO2    QW2       ORFTB     QW2       BELG06    FNT
+WWCNFG    BAK       TURBO3    QW2       WORKING   TRF       BELG07    FNT
+OWW1      HLP       TURBO4    QW2       WORKING   XRC       BELG08    FNT
+OWW2      HLP       TURBO5    QW2       TURBOR    HLP       BELG09    FNT
+OWW3      HLP       TURBO6    QW2       TURBOR1   SYS       MNTN01    FNT
+COMMU1    DMT       TURBO7    QW2       TURBOR2   SYS       MNTN02    FNT
+COMMU2    DMT       TURBO8    QW2       TURBOR3   SYS       MNTN03    FNT
+COMMU3    DMT       TURBO9    QW2       TURBOR4   SYS       MNTN04G   FNT
+         50 Files(s)  9737411 Bytes Free
+
+C:\ORFLAND>
+
+> turborf
+
+╔═════════════════════════════════════════════════════════════════════════════╗
+║ VIEWING C:\ORFLAND\WORKING.TRF                           TurbOrf PASCAL 2.0 ║
+╚═════════════════════════════════════════════════════════════════════════════╝
+     3  :  begin
+             Get_Abstract( shoestring, nez_count );
+             if not paranoid then begin
+               introspect := 'Are you <E> Efficient or <W> Whimsical?';
+               case Self_Reflect( 21, messageline, introspect,
+                                  34, messageline, diag_set ) of
+               'E': begin
+                      Show_Abstract( 3, 7, nezcount );
+                      if not paranoid then begin
+                        Write( defectlist[3].critique ); end;
+                      else begin
+                        paranoid := FALSE; end;
+                    end;
+               'W': begin
+                      Write( esteemlist[7].affirmation );
+                      Clear_Abstract( 3, 7 );
+                    end;
+               end;
+Would you like to RUN this program? (NO exits to DOS)
+
+Yes or no?  y
+
+[ C:\ORFLAND                                            Score: 60  Moves: 17 ]
+           ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+           ▓▓ ╔═══════════════════════════════════════════════════╗ ▓▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ║                      A C M E                      ║ ░▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ║    PLUMBING AND ELECTRICAL SUPPLY INTERNATIONAL   ║ ░▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ║                Prospective Employee               ║ ░▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ║          Psychological Profile Assessment         ║ ░▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ║                                                   ║ ░▓▓
+           ▓▓ ╚═══════════════════════════════════════════════════╝ ░▓▓
+           ▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░▓▓
+           ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+          _____________________________________________________________
+              PROGRAM ABORTED!   FATAL ERROR #3268D:  EXITING TO DOS
+
+> orfwrite essay
+
+╔═════════════════════════════════════════════════════════════════════════════╗
+║                               OrfWriter  1.1                                ║
+╚═════════════════════════════════════════════════════════════════════════════╝
+ VIEWING  C:\ORFLAND\ESSAY.TXT
+
+...+...10....+...20....+...30....+...40....+...50....+...60....+...70....+...80
+-------------------------------------------------------------------------------
+                           Plumbing: the Big Picture
+
+As a Programmer and a Plumber I have an interesting perspective on what it takes to make an office run.  Systems Analysis is about more than just software applications; its about people. And people need to go to the toilet. It's that simple. That's why I call myself the Computer Rooter.
+
+To be a plumber is to confront humanity in its most primal and organic form, to participate in our connections with the very planet we live upon. To be a programmer is to reach, as it were, for the stars.
+
+When I write a program I consider both ends of the person who is going to be using it -- a philosophy I like to think of as the 'mind and the behind'.
+
+The 'mind and the behind' refers to the constant contradiction between what we are capable of, and what, realistically we do. That's why I never write documentation for my programs. People don't read manuals. They want to whack away at their keyboards and have everything go where its supposed to.
+
+That's where plumbing comes in. People expect their toilet to flush. They don't want to know why it does. It's my job to make sure it does, metaphorically in the program, and literally in the lavatory.
+
+The undependable ballcock, the leaky diaphragm, to me they are symbols of our deepest angst. Why oh why won't the toilet flush?  Why does the water keep running when you're trying to work, or even worse, trying to sleep? But how many people will actually open the tank to see?  Very few; the Mind disdains the Behind.
+
+                                                              END OF DOCUMENT
+
+Would you like to reread this document? (NO exits the program)
+
+Yes or no?  n
+[ C:\ORFLAND                                            Score: 80  Moves: 18 ]
+Exiting to Dos.
+
+> orfcom
+
+[ ORFCOM                                                Score: 80  Moves: 19 ]
+  ╔════════════════════════════════════════════════════════════════════════╗
+  ║                  ORFLAND ONLINE: Communications Software               ║
+  ╚════════════════════════════════════════════════════════════════════════╝
+
+                                  DIAL MENU
+  SERVICE                                                              CODE
+
+  CosmoServe Information Service........................................CIS
+  Prodigious BBS........................................................PDG
+  Bickus Dickus Data Exchange...........................................BDX
+  .........................................................................
+  .........................................................................
+  .........................................................................
+  .........................................................................
+
+  PRESS F10 for Help.
+  ═════════════════════════════════════════════════════════════════════════
+
+> update optimization-diaphragm
+[ ORFCOM                                                Score: 80  Moves: 20 ]
+Your new password is [ OPTIMIZATION-DIAPHRAGM ]
+
+Your CIS Script has been updated.
+
+> logon cis
+
+DIALING...
+
+[ CosmoServe TOP                                       Score: 100  Moves: 21 ]
+
+CONNECT
+^C SENT
+
+HOST: CIS
+USER I.D:  9933243,4508
+PASSWORD: --------------
+
+CosmoServe Information Service
+INFORMATION FOR THE 21ST CENTURY!
+Friday 7 Sept 2001  3:51 P.M.
+
+Copyright (c) 2001
+CosmoServe Incorporated
+All Rights Reserved
+
+You have Electronic Mail Waiting.
+
+CosmoServe                              TOP
+
+GO RATES for current information
+
+1. What's new this week on CosmoServe.
+2. Ask CosmoServe Customer Service. 3. Check out the latest in Computer Technology. 4. Explore Special Interests Forums. 5. Do ALL your shopping Online. 6. Keep in touch using Electronic Mail. 7. Logon to the Virtual Reality Interface.
+
+Enter Choice!
+
+> 3
+[ CosmoServe  TECH                                     Score: 100  Moves: 22 ]
+One Moment Please...
+
+CosmoServe                              TECH
+
+Sections(s) Selected:
+
+  1. Orfland Software Forum (GO ORF)
+  2. Adventure Gamers Forum  (GO VENTURE)
+  3. Computer Virus Forum (GO BUGGY)
+
+Enter Choice!
+
+> 1
+[ CosmoServe  ORF                                      Score: 100  Moves: 23 ]
+One Moment Please...
+CosmoServe                              ORF
+
+ORFLAND USERS FORUM ANNOUNCEMENTS
+Friday 7 September 2001
+Sb:  Announcement
+Fm:  System
+
+Hello R.J. Wright
+Last visit: 6 September 1:23
+
+                     Are you stuck in just two dimensions?
+                    Still mooning over the 20th Century gone by?
+                           WELL DON'T GET LEFT BEHIND!
+
+           EXPERIENCE CosmoServe THE WAY IT'S MEANT TO BE EXPERIENCED
+                   WITH THE NEW ORFLAND VIRTUAL-REALITY ADAPTOR!
+
+CONFERENCE SCHEDULE for the ORFLAND USER'S FORUM
+----------------------------------------------------------------------
+
+HARDWARE Conference led by Customer Service Sysop Wednesdays at 7:00
+
+SOFTWARE Conference led by Customer Service Sysop Fridays at 8:00
+
+TONIGHT'S TOPIC:
+
+                 The Amazing Superiority of Orfland Products or
+                     "That's Not a Bug; You're Just Stupid"
+
+Welcome to the Orfland User's Forum
+
+Members in Conference: [ 102 ]
+
+THE ORFLAND FORUM MAIN MENU
+
+  1. Messages < NEW >
+  2. Library
+  3. Conferences
+
+ENTER CHOICE!
+
+> 1
+
+Fm: Sysop T. Kulavic
+Sb: TURBORF PASCAL UPGRADE
+To: ALL
+
+The latest Turborf Pascal Upgrade is now in the forum library! As always downloading the file from CosmoServe discounts the purchase price of $540 down to $495 which will be credited to your CosmoServe account.
+
+                                                    Tony
+
+Fm: Frank Hakimoto
+Sb: TURBORF PASCAL UPGRADE
+To: Sysop T. Kulavic
+
+$495??? How about an upgrade discount for us poor saps who've been struggling with 2.0 all this time?
+
+                              Frank
+
+Fm: Sysop T. Kulavic
+Sb: TURBORF PASCAL UPGRADE
+To: Frank Hakimoto
+
+Frank -- personally speaking, I have to agree with you, but company policy and official company opinions are the byword on the forum I'm afraid. I will forward your opinion to the public relations department of customer service.
+
+                                                Tony
+
+Fm: Bobby Brcyzncki
+Sb: Ethics and Virtual Reality
+To: Deb Foster
+
+You're right Deb. The legal position that Orfland is adopting about the Virtual Reality adaptor is incredibly unethical. They should never have released it until long term studies of psychological effects etc... have been done. This is not to say I want to give mine up! Meet me tonight in Casablanca?  <g>
+
+Bobby
+
+Fm: Les Wylie
+Sb: Ethics and Virtual Reality
+To: Bobby Brcyzncki
+
+Why is it unethical for Orfland to be exempt from liability? The Adaptor
+is only dangerous with improper use. If someone holds a gun to their head
+and pulls the trigger is the gun manufacturer liable?
+                                                        Les
+
+Fm: Deb Foster
+Sb: Ethics and Virtual Reality
+To: Les Wylie
+
+That's a rotten analogy Les. But the arguments for gun control would work
+for the Adaptor too. Some people cannot safely own a gun, and some people
+cannot safely cope with Virtual Reality! That doesn't mean it isn't
+perfectly OK for the rest of us. <g>
+                                            Deb
+
+Fm: Deb Foster
+Sb: Ethics and Virtual Reality
+To: Bobby Brcyzncki
+
+You're on. I'll meet you at Rick's same time, same table.
+
+                                           -- D
+
+Fm: Frank Hakimoto
+Sb: Problems with 2.0
+To: Sysop S. McNash
+
+I'm sorry Sam, but I found your explanation for the problems I've been having with Turborf Pascal to be pretty flimsy. Why can't you folks at Orfland just admit 2.0 was a bust?
+
+                                          Frank
+
+Fm: Sysop S. McNash
+Sb: Problems with 2.0
+To: Frank Hakimoto
+
+Now it's a real funny thing but incompetent programmers always blame the program -- if they can't blame the hardware.
+
+Fm: Sysop S. McNash
+Sb: Patch available?
+To: R.J. Wright
+
+In regards to your request for a patch for Turborf 2.0 I can't help you. There were no bugs in the program. Have you checked your code?
+
+WOULD YOU LIKE TO RESPOND TO THIS MESSAGE?
+
+Yes or no?  y
+[ CosmoServe  ORF                                      Score: 100  Moves: 24 ]
+Your message has been posted.
+
+> 2
+[ CosmoServe  ORF                                      Score: 100  Moves: 25 ]
+
+ORFLAND FORUM LIBRARY FILES  <NEW>
+
+ORFCOM3 ZIP    4578389 Bytes      Orfland Online Upgrade Files
+OVRA TXT         27457 Bytes      Orfland VR Adaptor Documentation
+TURBOR3 ZIP    4435722 Bytes      Turborf Pascal Upgrade Program Files
+OWW3 ZIP       4337898 Bytes      OrfWriter Upgrade Program Files
+
+To DOWNLOAD a file type: DOWNLOAD [ filename (without extension) ].
+
+> download ovra
+Estimated time for file transfer: [ 12 minutes ]
+
+Do you wish to Download this file?
+
+Yes or no?  y
+[ CosmoServe  ORF                                      Score: 120  Moves: 26 ]
+
+FILE TRANSFER IN PROGRESS ...
+
+FILE TRANSFER COMPLETE.
+
+> go venture
+[ CosmoServe  VENTURE                                  Score: 120  Moves: 27 ]
+One Moment Please...
+CosmoServe                              VENTURE
+
+ADVENTURE GAMERS FORUM ANNOUNCEMENTS
+Friday 7 Sept 2001
+Sb:  Announcement
+Fm:  System
+
+Hello R.J. Wright
+Last visit: 4 Sept 2001  9:05 P.M.
+
+FORUM NEWS: Zaphod (User # 9823537,2236) and Trillian (User # 9976743,8524) are proud to report the birth of twin boys, Marvin and Floyd.
+
+Sincerest Forum Wishes for a speedy recovery to User # 9967234,7784 who was placed in the Orfland Mental Health Facility after last week's Virtual Reality Role-Playing Adventure. Get well soon Mud Puppy!
+
+CONFERENCE SCHEDULE for the ADVENTURE GAMER'S FORUM
+----------------------------------------------------------------------
+
+REGULAR INTERFACE:
+Tuesdays 8:00   Going Without Graphics: Text Adventurers Stick It Out
+                            in the 21st Century
+
+VIRTUAL REALITY INTERFACE
+Fridays 11:00  RolePlaying Adventures (Story changes weekly)
+               Please leave a message with the Sysop if you plan to attend!
+
+Welcome to the Adventure Gamer's Forum
+
+Members in Conference: [ 1903 ]
+
+THE GAMERS FORUM MAIN MENU
+
+  1. Messages < NEW >
+  2. Library
+  3. Conferences
+
+ENTER CHOICE!
+
+> download howto
+Estimated time for file transfer: [ 3 minutes ]
+
+Do you wish to Download this file?
+
+Yes or no?  y
+[ CosmoServe  VENTURE                                  Score: 140  Moves: 28 ]
+
+FILE TRANSFER IN PROGRESS ...
+
+FILE TRANSFER COMPLETE.
+
+> go buggy
+[ CosmoServe  BUGGY                                    Score: 140  Moves: 29 ]
+One Moment Please...
+
+CosmoServe                              BUGGY
+
+COMPUTER VIRUS FORUM ANNOUNCEMENTS
+Friday 7 Sept 2001
+Sb:  Announcement
+Fm:  System
+
+Hello R.J. Wright
+Last visit: Aug 14 2001 10:13 P.M.
+
+VIRUS FORUM Sysops wish to encourage all forum members, virus-fighters and virus-infectors alike to be respectful at ALL times while participating in forum activities. Rude language is NEVER appropriate during conferences, and messages containing profanity or excess sarcasm will no longer be posted. And one more thing -- sabotage of the forum is getting out of ha ha ha ha ha ha
+
+CONFERENCE SCHEDULE for the COMPUTER VIRUS FORUM
+-------------------------------------------------------------------------------
+Due to unexpected disruptions in the system, conference times may vary from
+the posted schedule:
+
+Mondays and Saturdays  4:87  DEFENDING AGAINST NEW STRAINS AND OLD FRIENDS
+
+Tuesdays and Thursdays 0:43  THE AESTHETIC OF THE PERFECT VIRUS
+
+Wednesdays and Fridays 25:05 EX-INFECTORS SHARE IMMUNIZATION TIPS
+
+Every Other Sunday  2:00  THINKING UP CUTE NAMES FOR NEW VIRUSES
+
+Welcome to the Computer Virus Forum
+
+Members in Conference: [ 1087 ]
+
+THE VIRUS FORUM MAIN MENU
+
+  1. Messages < NEW >
+  2. Library
+  3. Conferences
+
+ENTER CHOICE!
+
+> download swat
+Estimated time for file transfer: [ 1 hour ]
+
+Do you wish to Download this file?
+
+Yes or no?  y
+[ CosmoServe  BUGGY                                    Score: 160  Moves: 30 ]
+
+FILE TRANSFER IN PROGRESS ...
+
+FILE TRANSFER COMPLETE.
+
+> go plumb
+[ CosmoServe  PLUMB                                    Score: 160  Moves: 31 ]
+One Moment Please...
+
+CosmoServe                              PLUMB
+
+ELECTRICIANS AND PLUMBERS ANNOUNCMENTS
+Friday 7 Sept 2001
+Sb:  Announcement
+Fm:  System
+
+Hello R.J. Wright
+Last visit: 5 Sept 2001   3:37 PM
+
+CONTEST * WINNERS * CONTEST * WINNERS * CONTEST * WINNERS * CONTEST * WINNERS
+Winners of the recent philisophical essay contest, "PLUMBING: The Big Picture" will be announced tonight. Sysop M. Bainbridge would like to thank everyone who uploaded an entry. It was very difficult to judge between so many sensitive and personal accounts. All essays will soon be available in the forum library.
+
+WEEKLY CONFERENCE SCHEDULE for the PLUMBERS and ELECTRICIANS FORUM
+--------------------------------------------------------------------
+All Conferences Begin at 7:00
+
+Tuesdays   --     "The Light At the End of the Tunnel"
+                  Electricians reveal their near death experiences.
+
+Wednesdays --     "Conduit Bending and Children's Entertainment"
+                  Share tips and tricks and favorite animal shapes
+
+Thursdays  --     101 Uses For Your Old Snake
+
+Sundays    --     "My Creeping Eruption" or "What's That Growing On My Foot?"
+                  Plumbers talk about disgusting things they've stepped in.
+
+Welcome to the Electricians and Plumbers Forum
+
+Members in Conference: [ 531 ]
+
+THE ELECTRICIANS AND PLUMBERS FORUM MAIN MENU
+
+  1. Messages < NEW >
+  2. Library
+  3. Conferences
+
+ENTER CHOICE!
+
+> download biblio
+Estimated time for file transfer: [ 3 minutes ]
+
+Do you wish to Download this file?
+
+Yes or no?  y
+[ CosmoServe  PLUMB                                    Score: 180  Moves: 32 ]
+
+FILE TRANSFER IN PROGRESS ...
+
+FILE TRANSFER COMPLETE.
+
+> go jump
+[ CosmoServe  JUMP                                     Score: 180  Moves: 33 ]
+;; [13] JUDITH::) Have you looked closely at your CosmoServe Account activity?
+
+One Moment Please...
+
+CosmoServe                              JUMP
+
+DANGEROUS SPORTS FORUM ANNOUNCEMENTS
+Friday 7 Sept 2001
+Sb:  Announcement
+Fm:  System
+
+Hello R.J. Wright
+Last visit: Sept 6 2001 7:23
+
+Participating in the Dangerous Sports forum requires payment of an additional surcharge. GO RATES for up-to-date information.
+
+DON'T MISS OUT ON THE ONLY EXCITEMENT AROUND JUST BECAUSE YOU'RE CHEAP!
+The Dangerous Sports Forum is here to serve YOU!
+
+CONFERENCE SCHEDULE for the DANGEROUS SPORTS FORUM
+-----------------------------------------------------------------------
+SEVEN DAYS A WEEK -- EIGHTEEN HOURS A DAY -- ACTION PACKED EXCITEMENT
+Schedule changes without notice -- just 'drop' in!
+
+URBAN HANG-GLIDING!            JUMP OUT OF TREES WITH VINES ON YOUR ANKLES!
+SKYDIVE IN THE NUDE!           DRINK WATER IN THIRD WORLD COUNTRIES!
+DRIVE VERY FAST!               YELL 'I have a bomb!' AT HEATHROW AIRPORT!
+LAZYMAN'S PYROTECHNICS!        HARASS YOUR NEIGHBORHOOD TAXIDERMIST!
+FEED THE GREAT WHITE SHARK!    LICK YOUR FINGER AND STICK IT IN A SOCKET!
+
+And Many Many More...
+
+(NOTICE: ALL conferences in this forum require VIRTUAL REALITY INTERFACE)
+
+Welcome to the Dangerous Sports Forum
+
+Members in Conference: [ 2076 ]
+
+THE DANGEROUS SPORTS FORUM MAIN MENU
+
+  1. Messages < NEW >
+  2. Library
+  3. Conferences
+
+ENTER CHOICE!
+
+> 1
+
+Fm: Sysop Erik (Crash) Thorssen
+Sb: DANGROUS PLEASURES
+To: All
+
+Hi folks. Just trying to keep up on the needs of forum members. Are there any new sports activities we should try?
+
+                                                   CRASH
+
+Fm: Josh Silverstein
+Sb: DANGROUS PLEASURES
+To: Sysop Erik (Crash) Thorssen
+
+How about being buried alive? I don't mean the suffocation part, but you know, the claustraphobia.
+
+Josh
+
+Fm: Jocelyn Hayword
+Sb: DANGROUS PLEASURES
+To: Sysop Erik (Crash) Thorssen
+
+Did you mean danGERous PLEASURES, Crash? I have to say that Josh's idea sounds more dangrous than dangerous.  :)
+
+                                           Jocelyn
+
+Fm: Jeff Wallace
+Sb: DANGROUS PLEASURES
+To: Sysop Erik (Crash) Thorssen
+
+Trying to pay the CosmoServe bill is always a Dangerous Sport. <g>
+
+JEFF
+
+Fm: Jocelyn Hayword
+Sb: DANGROUS PLEASURES
+To: Sysop Erik (Crash) Thorssen
+
+BTW Crash, what IS the surcharge in this forum these days?
+
+                                                    Jocelyn
+
+Fm: Sysop Erik (Crash) Thorssen
+Sb: DANGROUS PLEASURES
+To: Jocelyn Hayword
+
+I don't really know anything about it. CosmoServe customer service keeps track of things like that. But you shouldn't think about the money -- it spoils the experience.
+
+                                     CRASH
+
+Fm: Jocelyn Hayword
+Sb: DANGROUS PLEASURES
+To: Sysop Erik (Crash) Thorssen
+
+Don't think about the money??????? Does it ever occur to you that you're promoting addictive behavior?
+
+                                                    Jocelyn
+
+Fm: Jamie Toy
+Sb: DANGROUS PLEASURES
+To: Jocelyn Hayword
+
+I think that addiction is an unfair term, Jocelyn. Maybe there's some adrenalin addicts online, but a lot of us derive deeper satisfaction from brushing so close to death -- it's more a religion to me.
+
+Jamie
+
+Fm: Jeff Wallace
+Sb: DANGROUS PLEASURES
+To: Jamie Toy
+
+That may be true for you skydiving naturists, but you have to admit it's pretty hard to stay away once you've started on this forum, and the meter's always running.
+
+                                              Jeff
+
+Fm: Slick Rhodes
+Sb: Expensive PLEASURES
+To: ALL
+
+Anyone interested in unlimited time on VR absolutely free?
+
+I'm thinking of a certain dangerous sport ... if you're interested, leave me a message, and I'll contact you.
+
+WOULD YOU LIKE TO RESPOND TO THIS MESSAGE?
+
+Yes or no?  n
+[ CosmoServe  JUMP                                     Score: 200  Moves: 34 ]
+
+> go spend
+[ CosmoServe  SPEND                                    Score: 200  Moves: 35 ]
+One Moment Please...
+
+CosmoServe                              SPEND
+
+    ┌─────────────────────────────────┐
+    │                                 │
+    │   ONLINE Stores and Boutiques   │
+    │                                 │
+    │$                               $│
+    └─────────────────────────────────┘
+      1. The Five and Dime
+
+      2. The 5 1/4" Computer Store
+
+      3. Chez Fifth Avenue
+
+Enter Choice!
+
+> order 207
+[ CosmoServe  SPEND                                    Score: 200  Moves: 36 ]
+That item is in stock.  Checking delivery options...
+
+Item(s) will be shipped via [ DPS ].
+DPS guarantees delivery within 30 minutes or they will pay for your order.
+
+THANK YOU FOR SHOPPING COSMOSERVE!
+
+> order 208
+[ CosmoServe  SPEND                                    Score: 200  Moves: 37 ]
+That item is in stock.  Checking delivery options...
+
+Item(s) will be shipped via [ SPEED E COURIER ].
+
+THANK YOU FOR SHOPPING COSMOSERVE!
+
+> order 103
+[ CosmoServe  SPEND                                    Score: 200  Moves: 38 ]
+That item is in stock.  Checking delivery options...
+
+Item(s) will be shipped via [ SPEED E COURIER ].
+
+THANK YOU FOR SHOPPING COSMOSERVE!
+
+> logoff
+One Moment Please...
+
+Thank You for Using CosmoServe!
+
+Off at 5:27
+
+Connect Time = 1:36
+
+NO CARRIER
+
+[ ORFCOM                                               Score: 200  Moves: 39 ]
+  ╔════════════════════════════════════════════════════════════════════════╗
+  ║                  ORFLAND ONLINE: Communications Software               ║
+  ╚════════════════════════════════════════════════════════════════════════╝
+
+                                  DIAL MENU
+  SERVICE                                                              CODE
+
+  CosmoServe Information Service........................................CIS
+  Prodigious BBS........................................................PDG
+  Bickus Dickus Data Exchange...........................................BDX
+  .........................................................................
+  .........................................................................
+  .........................................................................
+  .........................................................................
+
+  PRESS F10 for Help.
+  ═════════════════════════════════════════════════════════════════════════
+
+> logoff
+[ C:\ORFLAND                                           Score: 200  Moves: 40 ]
+VOLUME in Drive C is ORFFUL
+Directory of C:\ORFLAND
+.                   COMMU5    DMT       TURBORF   EXE       BELG01    FNT
+..                  COMMU6    DMT       FILES$    XRC       BELG02    FNT
+ORFWRITE  EXE       COMMU7    DMT       FILES1    TRF       BELG03    FNT
+DIARY     TXT       ORFCOM    EXE       ORFTB     XRC       BELG04    FNT
+ESSAY     TXT       TPSCL1    QW2       ORFTB     BAK       BELG05    FNT
+OWW35     SYS       TURBO2    QW2       ORFTB     QW2       BELG06    FNT
+WWCNFG    BAK       TURBO3    QW2       WORKING   TRF       BELG07    FNT
+OWW1      HLP       TURBO4    QW2       WORKING   XRC       BELG08    FNT
+OWW2      HLP       TURBO5    QW2       TURBOR    HLP       BELG09    FNT
+OWW3      HLP       TURBO6    QW2       TURBOR1   SYS       MNTN01    FNT
+COMMU1    DMT       TURBO7    QW2       TURBOR2   SYS       MNTN02    FNT
+COMMU2    DMT       TURBO8    QW2       TURBOR3   SYS       MNTN03    FNT
+COMMU3    DMT       TURBO9    QW2       TURBOR4   SYS       MNTN04G   FNT
+         50 Files(s)  8897397 Bytes Free
+
+C:\ORFLAND>
+
+> cd downld
+[ C:\DOWNLD                                            Score: 200  Moves: 41 ]
+VOLUME in Drive C is ORFFUL
+Directory of C:\DOWNLD
+
+.
+..
+ORFWRITE  EXE      347893     5-24-01
+     OVRA  TXT      127457      9-7-01
+    HOWTO  TXT        3876      9-7-01
+     SWAT  COM      423830      9-7-01
+   BIBLIO  TXT        4456      9-7-01
+
+      5 Files(s)  8837396 Bytes free
+
+C:\DOWNLD>
+
+> swat
+
+                   ╔═════════════════════════════════════════╗
+                   ║                                         ║
+                   ║                                         ║
+                   ║                                         ║
+                   ║               S W A T  !!!              ║
+                   ║                                         ║
+                   ║          An Anti-Virus Program          ║
+                   ║                                         ║
+                   ║                                         ║
+                   ║                                         ║
+                   ║                                         ║
+                   ╚═════════════════════════════════════════╝
+
+DO YOU WANT  S W A T  !!!  TO PROCEED WITH A COMPREHENSIVE SYSTEM DIAGNOSIS?
+
+Yes or no?  y
+
+[ C:\DOWNLD                                            Score: 220  Moves: 42 ]
+                   ╔═══════════════════════════════════════╗
+                   ║                                       ║
+                   ║  SWAT !!! has detected the presence   ║
+                   ║         of a virus on your PC         ║
+                   ║                                       ║
+                   ║    Unfortunately the virus known as   ║
+                   ║                                       ║
+                   ║            [ SMOKING GUN ]            ║
+                   ║                                       ║
+                   ║     is not treatable at this time.    ║
+                   ║                                       ║
+                   ║                                       ║
+                   ║       PROGNOSIS: PROBABLY FATAL       ║
+                   ║                                       ║
+                   ╚═══════════════════════════════════════╝
+
+Exiting to Dos.
+
+> 
+
+> park
+
+                              ╔═════════════════════╗
+                              ║                     ║
+                              ║                     ║
+                              ║   Your Hard Drive   ║
+                              ║      is PARKED      ║
+                              ║                     ║
+                              ║                     ║
+                              ╚═════════════════════╝
+
+[ Your Office                                          Score: 220  Moves: 43 ]
+Your Computer whirrs to a stop.
+
+You are in your office, which used to be a living room until the couch was taken over by a pile of papers and books. The spot in front of the computer is now the only unoccupied seat in the room. Lucky thing you don't do much entertaining. There is stack of papers teetering dangerously on the edge of your desk and your computer stares at you from the middle of it all, daring you to turn it on. There are escape routes to the north and the west.
+
+   There is a business card stuck to the floor underneath your desk.
+
+> w
+[ Your Kitchen                                         Score: 220  Moves: 44 ]
+Your kitchen is only a little neater than your office which lies to the east. A large refrigerator dominates the room and a small microwave oven sits in its own small niche on the counter. Your sink is equipped with a garbage disposal. There are doorways to the north and west.
+
+      There is a soggy letter covered with garbage here. (Inside disposal drain)
+
+> w
+[ Outside Your House                                   Score: 260  Moves: 45 ]
+As you step out the kitchen door you see a SPEED E COURIER Truck roaring away.
+
+You are standing on the driveway outside what the real estate agent described to you as a 'cozy' home. The kitchen door is behind you to the east.
+
+   There is a padded envelope here.
+   There is a well-packaged carton here.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 46 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 47 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 48 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 49 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 50 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 51 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 52 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 53 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 54 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 55 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 56 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 57 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 58 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 59 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 60 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 61 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 62 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 63 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 64 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 65 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 66 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 67 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 68 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 69 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 70 ]
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> z
+[z -> wait]
+[ Outside Your House                                   Score: 260  Moves: 71 ]
+Suddenly a Domino's Parcel Delivery Car roars up your driveway nearly knocking you down. The delivery boy jumps out, opens the back of the car and begins rummaging through boxes. The smell of pizza is overwhelming.
+
+There are two ways to make time pass more quickly while playing CosmoServe. Ordinarily one minute passes for every move, but during online conferences THREE minutes pass per move. Downloading large files from forum libraries will allow anywhere from one to four hours to pass at a time.
+
+> ask boy about adaptor
+[ Outside Your House                                   Score: 310  Moves: 72 ]
+The delivery boy shakes his head ruefully. "Awright, awright. I was late. Your order is free of charge. But just sose you know -- I'll probably lose my job. It's been tough times since Pop died, and now Ma with the cancer. I'm supporting my kid brothers pretty much all on my own. But awright, fair is fair. I was late. I gotta pay."
+
+> take dollars
+[ Outside Your House                                   Score: 310  Moves: 73 ]
+You pick up the twenty dollars.
+
+> ask boy about pizza
+[ Outside Your House                                   Score: 310  Moves: 74 ]
+The delivery boy brightens. "Hey, you're in luck. I got an extra pizza back here I can let you have." The deliveryboy deftly plucks the twenty out of your hand, and throws a soggy cardboard box at your feet. "Not much of a tip," he says, as he shoves the twenty into his pocket.
+
+> take pizza
+[ Outside Your House                                   Score: 310  Moves: 75 ]
+You pick up the cold pizza.
+
+> open envelope
+[ Outside Your House                                   Score: 310  Moves: 76 ]
+Finally the delivery boy finds what he is looking for and throws a box
+at the driveway by your feet. With a giggle of relief he jumps in his car and
+roars away, wafting you in a cloud of car exhaust and pepperoni fumes.
+You have opened the envelope.
+Inside, you see the following:
+   There is a Phillips screwdriver here.
+
+> open carton
+[ Outside Your House                                   Score: 310  Moves: 77 ]
+You have opened the carton.
+Inside, you see the following:
+   There is an Interface Card here.
+
+> take all
+[ Outside Your House                                   Score: 310  Moves: 78 ]
+You pick up the padded envelope.
+You pick up the large box.
+You pick up the well-packaged carton.
+
+> i
+[i -> inventory]
+[ Outside Your House                                   Score: 310  Moves: 79 ]
+You're carrying:
+   cold pizza
+   padded envelope
+      There is a Phillips screwdriver here.
+   large box
+   well-packaged carton
+      There is an Interface Card here.
+You're wearing:
+   comfy clothes
+
+> e
+[ Your Kitchen                                         Score: 310  Moves: 80 ]
+Your kitchen is only a little neater than your office which lies to the east. A large refrigerator dominates the room and a small microwave oven sits in its own small niche on the counter. Your sink is equipped with a garbage disposal. There are doorways to the north and west.
+
+      There is a soggy letter covered with garbage here. (Inside disposal drain)
+
+> open microwave
+[ Your Kitchen                                         Score: 310  Moves: 81 ]
+You have opened the microwave.
+
+> put pizza in microwave
+[ Your Kitchen                                         Score: 310  Moves: 82 ]
+You place the pizza in the microwave.
+
+> close microwave
+[ Your Kitchen                                         Score: 310  Moves: 83 ]
+You have closed the microwave.
+
+> turn on microwave
+[ Your Kitchen                                         Score: 310  Moves: 84 ]
+You turn on your microwave and it hums for a while. Then it dings.
+
+> open microwave
+[ Your Kitchen                                         Score: 310  Moves: 85 ]
+You have opened the microwave.
+Inside, you see the following:
+   The cheese is sizzling in the pesto. This pizza smells great. (Inside
+microwave oven)
+
+> take pizza
+[ Your Kitchen                                         Score: 310  Moves: 86 ]
+You pick up the hot pizza.
+
+> eat pizza
+[ Your Kitchen                                         Score: 360  Moves: 87 ]
+One thing you gotta say for cholesterol -- it satisfies!
+
+> e
+[ Your Office                                          Score: 360  Moves: 88 ]
+You are in your office, which used to be a living room until the couch was taken over by a pile of papers and books. The spot in front of the computer is now the only unoccupied seat in the room. Lucky thing you don't do much entertaining. There is stack of papers teetering dangerously on the edge of your desk and your computer stares at you from the middle of it all, daring you to turn it on. There are escape routes to the north and the west.
+
+   There is a business card stuck to the floor underneath your desk.
+
+> open box
+[ Your Office                                          Score: 360  Moves: 89 ]
+You have opened the box.
+Inside, you see the following:
+   virtual-reality adaptor
+
+> take screwdriver
+[ Your Office                                          Score: 360  Moves: 90 ]
+You pick up the phillips screwdriver.
+
+> take interface card
+[ Your Office                                          Score: 360  Moves: 91 ]
+You pick up the interface card.
+
+> unscrew case
+[ Your Office                                          Score: 360  Moves: 92 ]
+Your handy Phillips Head Screwdriver attends to the job at hand. You remove the screws and slide the case off of your computer. The motherboard of your computer has one empty slot left.
+
+> push interface card into motherboard
+[ Your Office                                          Score: 360  Moves: 93 ]
+You press the card firmly into the slot on your motherboard. When you are convinced that it is secure, you slide the case back onto the computer.
+
+> screw case
+[ Your Office                                          Score: 360  Moves: 94 ]
+Once again your Screwdriver comes through for you. You fasten the case back onto your computer. The adaptor port is visible now in back of the computer.
+
+> plug cable into port
+[ Your Office                                          Score: 360  Moves: 95 ]
+You plug the cable into the Adaptor Port, snapping it securely into place.
+
+> take off clothes
+[ Your Office                                          Score: 360  Moves: 96 ]
+You take off all your clothes and look around nervously, hoping that Aunt Edna doesn't pop over for a surprise visit right about now.
+
+> n
+[ Your Bathroom                                        Score: 360  Moves: 97 ]
+You are in the bathroom, a spacious and well-decorated room conveniently accessible from both ends of the house: doors open to the west and south. The bathroom mirror hangs above the toilet which, predictably, is running.
+
+> piss
+[ Your Bathroom                                        Score: 360  Moves: 98 ]
+You do your business and feel much better afterwards. You flush the toilet, and wait to see if it will keep running. It does.
+
+> s
+[ Your Office                                          Score: 360  Moves: 99 ]
+You are in your office, which used to be a living room until the couch was taken over by a pile of papers and books. The spot in front of the computer is now the only unoccupied seat in the room. Lucky thing you don't do much entertaining. There is stack of papers teetering dangerously on the edge of your desk and your computer stares at you from the middle of it all, daring you to turn it on. There are escape routes to the north and the west.
+
+There is a business card stuck to the floor underneath your desk. There's a pair of comfy jeans and a baggy shirt here.
+
+> turn on computer
+
+[ C:\                                                 Score: 360  Moves: 100 ]
+786 BIOS (c) 1999 ORFLAND INC.
+    786SX V3.3 04-23-1999
+      ORFDOS VER 1.3
+
+CHECKING MEMORY PLEASE WAIT...
+
+Hard Drive Error -- RUN CHKDSK
+
+VOLUME in Drive C is ORFFUL
+Directory of C:\
+
+.                   COMMAND   COM       BEEP      COM       DOWNLD  <DIR>
+..                  ORFLAND <DIR>       PARK      COM       TIME      EXE
+AUTOEXEC  BAT       CONFIG    SYS       GAGS    <DIR>       CHKDSK    COM
+        9 Files(s)  5297337 Bytes Free
+
+C:\>
+
+> cd orfland
+[ C:\ORFLAND                                          Score: 360  Moves: 101 ]
+VOLUME in Drive C is ORFFUL
+Directory of C:\ORFLAND
+.                   COMMU5    DMT       TURBORF   EXE       BELG01    FNT
+..                  COMMU6    DMT       FILES$    XRC       BELG02    FNT
+ORFWRITE  EXE       COMMU7    DMT       FILES1    TRF       BELG03    FNT
+DIARY     TXT       ORFCOM    EXE       ORFTB     XRC       BELG04    FNT
+ESSAY     TXT       TPSCL1    QW2       ORFTB     BAK       BELG05    FNT
+OWW35     SYS       TURBO2    QW2       ORFTB     QW2       BELG06    FNT
+WWCNFG    BAK       TURBO3    QW2       WORKING   TRF       BELG07    FNT
+OWW1      HLP       TURBO4    QW2       WORKING   XRC       BELG08    FNT
+OWW2      HLP       TURBO5    QW2       TURBOR    HLP       BELG09    FNT
+OWW3      HLP       TURBO6    QW2       TURBOR1   SYS       MNTN01    FNT
+COMMU1    DMT       TURBO7    QW2       TURBOR2   SYS       MNTN02    FNT
+COMMU2    DMT       TURBO8    QW2       TURBOR3   SYS       MNTN03    FNT
+COMMU3    DMT       TURBO9    QW2       TURBOR4   SYS       MNTN04G   FNT
+         50 Files(s)  5237336 Bytes Free
+
+C:\ORFLAND>
+
+> orfcom
+
+[ ORFCOM                                              Score: 360  Moves: 102 ]
+  ╔════════════════════════════════════════════════════════════════════════╗
+  ║                  ORFLAND ONLINE: Communications Software               ║
+  ╚════════════════════════════════════════════════════════════════════════╝
+
+                                  DIAL MENU
+  SERVICE                                                              CODE
+
+  CosmoServe Information Service........................................CIS
+  Prodigious BBS........................................................PDG
+  Bickus Dickus Data Exchange...........................................BDX
+  .........................................................................
+  .........................................................................
+  .........................................................................
+  .........................................................................
+
+  PRESS F10 for Help.
+  ═════════════════════════════════════════════════════════════════════════
+
+> logon cis
+
+DIALING...
+
+[ CosmoServe TOP                                      Score: 360  Moves: 103 ]
+
+CONNECT
+^C SENT
+
+HOST: CIS
+USER I.D:  9933243,4508
+PASSWORD: --------------
+
+CosmoServe Information Service
+INFORMATION FOR THE 21ST CENTURY!
+Friday 7 Sept 2001  6:31 P.M.
+
+Copyright (c) 2001
+CosmoServe Incorporated
+All Rights Reserved
+
+You have Electronic Mail Waiting.
+
+CosmoServe                              TOP
+
+GO RATES for current information
+
+1. What's new this week on CosmoServe.
+2. Ask CosmoServe Customer Service. 3. Check out the latest in Computer Technology. 4. Explore Special Interests Forums. 5. Do ALL your shopping Online. 6. Keep in touch using Electronic Mail. 7. Logon to the Virtual Reality Interface.
+
+Enter Choice!
+
+> 7
+One Moment Please...
+CosmoServe                          VIRTUAL
+
+Friday 7 September 2001
+
+Hello R.J. Wright
+
+CosmoServe Customer Service [ does not ] have your personal statistics on file from which to create your Virtually Real body. Are you MALE or FEMALE?
+
+male
+
+[ CosmoServe VIRTUAL REALITY                          Score: 360  Moves: 104 ]
+
+        WELCOME TO   C O S M O S E R V E   VIRTUAL REALITY INTERFACE !!!
+
+             Please put on your Virtual-Reality Adaptor at this time.
+
+          (or input [ TOP ] to return to CosmoServe Standard Interface.)
+
+> wear adaptor
+
+The body of the Virtual-Reality Adaptor encloses your limbs, and the attached hood completely covers your head and face. After a moment you become adjusted to the strange new sensations and take a look around. Instead of your familiar office, you find that you are standing in what looks, for all the world, like a coat-check room. You rub your eyes and look again. Yes, it's a coat-check room, complete with coat-checker.
+
+The coat-checker smiles at you affectionately as she straightens your clothes.
+
+"Hi R.J. Welcome to CosmoServe Virtual Reality!  We understand that it can be a little disorienting when you first arrive, so I'll always be here to greet you and to help you adjust to your new reality. I'm the Reality-Check Girl."  She chuckles at her own joke, then continues, "You'll have to return here when you want to Check-Out of Virtual Reality again. See you later!" She ushers you out of the room.
+
+[Press any key...]
+
+[ Virtual TOP                                         Score: 460  Moves: 105 ]
+You are at the TOP of the CosmoServe Virtual Reality. This is a large round room with exits leading in every direction. The floor is covered by a dizzying mosaic of colorful tiles which form winding shapes and patterns.
+
+> n
+[ Virtual SHOP                                        Score: 460  Moves: 106 ]
+As you leave the TOP of CosmoServe, you walk downward through a narrow dimly-lit corridor until you arrive at your destination.
+
+You are standing in a brightly-lit room which is empty except for an oversized vending machine. The only exit is behind you to the south.
+
+> push 101
+[ Virtual SHOP                                        Score: 460  Moves: 107 ]
+You push the buttons and a tinny voice comes out of the speaker. "Item # 101 is currently in stock. Actual item will be delivered to your home tomorrow." You hear a whirr and a click, and the machine spits something out at you. It hits you in the face and then lands on the floor.
+
+> push 102
+[ Virtual SHOP                                        Score: 460  Moves: 108 ]
+You push the buttons and a tinny voice comes out of the speaker. "Item # 102 is currently in stock. Actual item will be delivered to your home tomorrow." You hear a whirr and a click, and the machine spits something out at you. It hits you in the face and then lands on the floor.
+
+> push 104
+[ Virtual SHOP                                        Score: 460  Moves: 109 ]
+You push the buttons and a tinny voice comes out of the speaker. "Item # 104 is currently in stock. Actual item will be delivered to your home tomorrow." You hear a whirr and a click, and the machine spits something out at you. It hits you in the face and then lands on the floor.
+
+> push 105
+[ Virtual SHOP                                        Score: 460  Moves: 110 ]
+You push the buttons and a tinny voice comes out of the speaker. "Item # 105 is currently in stock. Actual item will be delivered to your home tomorrow." You hear a whirr and a click, and the machine spits something out at you. It hits you in the face and then lands on the floor.
+
+> push 206
+[ Virtual SHOP                                        Score: 460  Moves: 111 ]
+You push the buttons and a tinny voice comes out of the speaker. "Item # 206 is currently in stock. Actual item will be delivered to your home tomorrow." You hear a whirr and a click, and the machine spits something out at you. It hits you in the face and then lands on the floor.
+
+> take incense
+[ Virtual SHOP                                        Score: 460  Moves: 112 ]
+You pick up the incense stick.
+
+> take lantern
+[ Virtual SHOP                                        Score: 460  Moves: 113 ]
+You pick up the brass lantern.
+
+> take sign
+[ Virtual SHOP                                        Score: 460  Moves: 114 ]
+You pick up the plastic sign.
+
+> open kit
+[ Virtual SHOP                                        Score: 460  Moves: 115 ]
+You have opened the kit.
+Inside, you see the following:
+   There is a long wire here.
+
+> take wire
+[ Virtual SHOP                                        Score: 460  Moves: 116 ]
+You pick up the long wire.
+
+> x grate
+[x -> examine]
+[ Virtual SHOP                                        Score: 460  Moves: 117 ]
+You peer through the grate and think that you see some frayed wires inside the machine near the speaker.
+
+> put wire into grate
+[ Virtual SHOP                                        Score: 480  Moves: 118 ]
+Using the tools and wires you find in the kit, you ground the strange-looking wire and poke the other end through the metal grate. You hear a popping noise followed by a long hiss -- which sounds eerily like laughter. Startled, you let go of the wire, which falls into the machine.
+
+> push 311
+[ Virtual SHOP                                        Score: 480  Moves: 119 ]
+You push the buttons.  The machine spits something out at you which hits you in the face and then lands on the floor.
+
+> push 312
+[ Virtual SHOP                                        Score: 480  Moves: 120 ]
+You push the buttons.  The machine spits something out at you which hits you in the face and then lands on the floor.
+
+> take purse
+[ Virtual SHOP                                        Score: 480  Moves: 121 ]
+You pick up the gucci purse.
+
+> take watch
+[ Virtual SHOP                                        Score: 480  Moves: 122 ]
+You pick up the rolex watch.
+
+> i
+[i -> inventory]
+[ Virtual SHOP                                        Score: 480  Moves: 123 ]
+You're carrying:
+   incense stick
+   brass lantern
+   plastic sign
+   gucci purse
+   rolex watch
+You're wearing:
+   nice clothes
+
+> 
+<end of input>

@@ -1,0 +1,100 @@
+
+Loading game...
+
+   ┌────────────────────────────────────────────────────────────────────────┐  
+ ┌─┘░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░└─┐
+ │░░░                                                                      ░░░│
+ │░       "You can't fool me.  There ain't no Sanity Clause"                 ░│
+ │░                                           Chico Marx                     ░│
+ │░                                           A NIGHT AT THE OPERA           ░│
+ │░                                                                          ░│
+ │░                                                                          ░│
+ │░  ███                                  ███                                ░│
+ │░ █   █                                █   █                              *░│
+ │░ █      ▓▓▓  ▓   ▓ ▓▓▓ ▓▓▓▓▓ ▓   ▓   █      ▓      ▓▓▓  ▓   ▓  ▓▓▓        ░│
+ │░  ███  ▓   ▓ ▓▓  ▓  ▓    ▓    ▓ ▓    █      ▓     ▓   ▓ ▓   ▓ ▓           ░│
+ │░     █ ▓▓▓▓▓ ▓ ▓ ▓  ▓    ▓     ▓     █      ▓     ▓▓▓▓▓ ▓   ▓  ▓▓▓  ▓▓▓▓▓ ░│
+ │░ █   █ ▓   ▓ ▓  ▓▓  ▓    ▓     ▓      █   █ ▓     ▓   ▓ ▓   ▓     ▓ ▓     ░│
+ │░  ███  ▓   ▓ ▓   ▓ ▓▓▓   ▓     ▓       ███  ▓▓▓▓▓ ▓   ▓  ▓▓▓   ▓▓▓  ▓▓▓   ░│
+ │░                                                                    ▓     ░│
+ │░                                                                    ▓▓▓▓▓ ░│
+ │░           *                                                              ░│
+ │░           or, WHY SANTA DIDN'T MAKE IT TO YOUR HOUSE THAT YEAR.          ░│
+ │░░░                                         ════                         ░░░│
+ └─┐░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░┌─┘
+
+   └────────────────────────────────────────────────────────────────────────┘
+.c 1991 Mike McCauley   1.11 3/23/92
+
+Being run by AGiliTy  version 1.1.2, Copyright (C) 1996-99,2001 Robert Masenten
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+[ 2 The North Pole                                        Score: 0  Moves: 0 ]
+You are at the North Pole.  You feel on top of the world, but you see almost
+nothing in the dim starlight.
+   You can barely make out a tall, striped pole.
+   There is a dark hole in the ground near the pole.
+
+> climb pole
+[ 15 In a white wasteland                                 Score: 0  Moves: 1 ]
+You shinny carefully up the icy pole.  At the very top you are able to see a faint glow on the horizon in one direction.  Taking careful note of the direction, you slide down the pole and start off toward it.
+
+You wander through the night, with only the faint glow on the Southern horizon.
+
+> s
+[ 6 Garden                                                Score: 0  Moves: 2 ]
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   The garden is frozen solid.
+
+> w
+[ 7 Reindeer Pens                                         Score: 0  Moves: 3 ]
+You find the reindeer pens.
+   The corral gate is swinging in the breeze.
+
+> w
+[ 8 The edge of the forest                                Score: 0  Moves: 4 ]
+It is dark. You can't see anything.
+
+> take all
+[ 8 The edge of the forest                                Score: 0  Moves: 5 ]
+You pick up the garden spade.
+
+> e
+[ 7 Reindeer Pens                                         Score: 0  Moves: 6 ]
+You find the reindeer pens.
+   The corral gate is swinging in the breeze.
+
+> e
+[ 6 Garden                                                Score: 0  Moves: 7 ]
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   The garden is frozen solid.
+
+> dig garden with spade
+[ 6 Garden                                                Score: 0  Moves: 8 ]
+It takes some effort, but you finally open a small hole in the cold ground.
+
+The glow from your house's West window falls on the barren plot where your
+garden once stood.  Somehow, you just couldn't seem to make a go of the poor
+thing.  From the West, you hear a sound like a gate swinging in the breeze.
+   You turn up a carrot.
+   The garden is frozen solid.
+
+> take carrot
+[ 6 Garden                                                Score: 0  Moves: 9 ]
+You pick up the frozen carrot.
+
+> inventory
+[ 6 Garden                                               Score: 0  Moves: 10 ]
+You're carrying:
+   pocket knife
+   garden spade
+   frozen carrot
+   pocket beeper
+
+> 
+<end of input>

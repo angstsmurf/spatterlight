@@ -1,0 +1,118 @@
+
+Loading game...
+
+                                --TAMORET--
+
+                  The Adventure to the Fourth Diminsion.
+
+                        Written by Michael J. Lyons
+                      Copyright 1988 - Version 1.0
+
+     Distrubuted as a supportware product.  If you like it please send
+   a $5.00 registration fee to Mike Lyons 329  E. 6th Street, Rushville,
+    Indiana, 46173.  Your support will make future products available.
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You have dreamt it for many nights now.  The shadowy figure of a woman
+appearing in your bedroom, waking you from your sleep.  She fades in and
+out in a white haze and tells you of a story of a small town, called
+Tamoret, that has been taken over by an evil being from the fourth
+dimension.  You toss and turn as she explains a scientist, named Dr.
+Braindead, had built a gateway to the fourth dimension and released this
+being who is now planning to spread his evil across your world.  Her
+voice quivers as she tells you that she is powerless in your dimension
+and she needs you to help send this being back to where he belongs.
+Then you wake up to find that the white shadow of a woman to be gone.
+That is until tonight.  As you slowly open your eyes, there she is,
+standing next to your bed, more solid than you had ever seen her
+before.  She leans close to you and says, "Please help us.  We are
+desperate and he must be returned to where he belongs.  Time is short
+now.  Within three of your weeks he will be strong and nothing will
+be able to stop him.  Take my hand and come with me to Tamoret.  You
+our are last hope."  You hesitate, but something deep from within you
+makes you stretch out your hand and slowly touch hers.  All goes black
+for a moment and then.......
+          --- HIT ANY KEY ---
+
+x
+
+[ North Main Street                                       Score: 0  Moves: 0 ]
+You are standing at the northern end of the main street of Tamoret.  You immediately notice the absence of noise and a quick scan around you reveals that you are the only person on the street, but you have a gnawing feeling inside you, that someone, or something, is watching your every movement. A sign near the street reads "YOU ARE ENTERING TAMORET.  WE HOPE YOU ARE GLAD TO BE HERE, BECAUSE WE ARE NOT GLAD TO HAVE YOU HERE". To the north you see an aged and cracked concrete road leading out of town.  To the south you see the main business district.  West, from here, you see a large block building that looks like an abandon warehouse.  To the east you see a gas station.
+
+> s
+[ North Main Street                                       Score: 0  Moves: 1 ]
+You glance up at the new morning sun and wonder just how you got here and just how you are going to get back home.
+
+The womanish form of the white shadow briefly appears and say, "I can help you for awhile, his power not being that strong here.  But be careful, he is growing in power every day.
+
+You are on the main street of Tamoret.  To the north and south the street continues.  To the west is a large limestone building.  A sign above the door of the building reads, "TAMORET LAST NATIONAL BANK".  To the east is another large building of brick composition.  A sign on that building reads "TAMORET HARDWARE".
+
+> s
+[ North Main Street                                       Score: 0  Moves: 2 ]
+You are on the main street of Tamoret.  To the north the street continues and to the south you see an intersection with another street.  West you see a small one story building with a large plate glass window occupying most of the front of the building.  In the window is a non-working neon sign that reads, "TAMORET CAFE".  East is a two story wood framed building that has a large mortar and pestle hanging from it near the top.
+
+> s
+[ Intersection                                            Score: 0  Moves: 3 ]
+You are standing in the middle of an intersection of two streets.  A street sign identifies the north-south streets as Main Street and the east-west streets as Park Drive.
+
+> s
+[ South Main Street                                       Score: 0  Moves: 4 ]
+You here a shrill laugh and a black shadow of a man appears before you. "So she sent you here.  Such weak looking specimens she collects to defeat me.  Go and try!  I need a laugh today.
+
+You are on the main street of Tamoret.  To the north you see an intersection
+with another street and to the south the street continues.  West of you,
+you see a small shop with a sign next to the door identifying it as a
+clothing store.  East of you, you see what looks like it once might
+have been a small church.
+   You see a merchant dressed in a business suit here.
+
+> e
+[ Small Church                                            Score: 0  Moves: 5 ]
+The merchant grabs you arm and asks desperately, "What has happen here? It is that Braindead.  I knew someday he would do something to destroy our town.  Werewolves in the park, zombies in streets, what will be next? There is little hope for any of us now."
+
+The floor boards creak as you enter this small chapel.  Dust covers the floor and pews but you noticed that the center aisle has less dust than the rest of the floor.  Toward the front center of the room is a massive teakwood pulpit.  At the west end of the church is an exit leading back out to the street.
+
+> go behind pulpit
+[ Pulpit                                                  Score: 0  Moves: 6 ]
+You walk down the dusty aisle and step up on the platform.  From behind the pulpit you find that you a have a clear view of all the church.
+
+You are standing behind a pulpit.  You have a feeling of power from this viewpoint as you look out over the church.  From here you can exit back into the aisle.
+
+> yell amen
+[ Pulpit                                                  Score: 0  Moves: 7 ]
+
+YAAAAEEEEEEEEOOOOOOUUUUUAAAAHHHHHH!!!!!
+
+> yell amen
+[ Pulpit                                                  Score: 0  Moves: 8 ]
+
+YAAAAEEEEEEEEOOOOOOUUUUUAAAAHHHHHH!!!!!
+
+> yell amen
+[ Pulpit                                                 Score: 15  Moves: 9 ]
+Suddenly the pulpit begins to vibrate. You jump back in amazement as the pulpit slowly slides forward, revealing a small shaft leading downwards.
+
+> d
+[ Beneath Pulpit                                        Score: 15  Moves: 10 ]
+You are in a small, musty chamber beneath the pulpit.  Earthen walls
+prevent passage anyway except up.
+   You see a jewel encrusted silver cross here.
+
+> get cross
+[ Beneath Pulpit                                        Score: 15  Moves: 11 ]
+You pick up the silver cross.
+
+> score
+Your score is 15 (out of 500 possible).
+You have visited 8 locations (out of 198 in the game)
+
+> 
+<end of input>

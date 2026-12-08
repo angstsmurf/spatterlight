@@ -1,0 +1,138 @@
+
+Loading game...
+
+                      * * * *  A    F A B L E  * * * *
+
+                         Copyright 1985
+                               by Stan Heller
+                             San Francisco, CA
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+            * * * *  A    F A B L E  * * * *
+                     by Stan Heller
+          Copyright  November, 1985   San Francisco, CA
+
+Waves of sorrow rushed over him for reasons he could not easily explain. Max decided he needed a walk in the night air. He needed to think. He bundled himself up in his coat, scarf and hat. He looked in on his wife asleep in their bed. His infant son also slept peacefully in the crib at the bed's foot. He surveyed them quietly, as if for the last time and then he left the second floor apartment, closing the door quietly behind him.
+
+The fog was heavy. He could barely see the familiar neighborhood. It did not matter. Max had his thoughts. The thoughts were of himself, as always. He was thinking of all the people he had once been. For some reason he felt like they had all left him behind this evening. Sitting in his house he felt like it was someone else who was there. He had been lost somewhere. Perhaps that is why on this particular evening he was out walking in the fog. He was looking for himself.
+
+Perhaps that is why he didn't notice as the sounds of the neighborhood faded quietly away. The pavement was not even pavement anymore. Max was deep in reflection and never noticed he had wandered into someplace quite unusual.
+
+It occured to him after a while that he had been walking for quite some time. He scratched his head. He looked around for a familiar sign.
+
+"Lost in my own neighborhood," he muttered. "Serves me right."
+
+The fog streched out in all directions. He looked for street lamps, mildly surprised that there were none.
+
+"Where am I," he wondered.
+
+[Press any key...]
+
+[ [ the foggy street]                                     Score: 0  Moves: 0 ]
+The is fog everywhere, obscuring the entire landscape. Max feels suddenly like a huge cloud has lifted him up and taken him away. He wonders where he has gone.
+
+> n
+[ [the theatre]                                           Score: 5  Moves: 1 ]
+Max is onstage. He is dressed in kahki fatigues. His head is
+shaved. He is playing the part of man trapped inside his own
+skin. Three other people, his "family" try to tell he is alright.
+But he is not alright. He is misunderstood. He cannot even begin
+to articulate how he feels. But there is a panic inside him,
+growing more desparate by the moment. He begins to scoop water
+out of a large metal pot and watch it trickle back. he does this
+for some time. the movement comforts him. then the panic strikes
+again. He spies something shiny in the water. He reaches in and
+grasps the object and hurls it into the air. A huge fish flies
+across the stage and lands wetly a few feet away. Everyone is
+suddenly very quiet.
+   A huge fish lies at your feet.
+
+> get fish
+[ [the theatre]                                           Score: 5  Moves: 2 ]
+You pick up the huge fish.
+
+> open fish
+[ [the theatre]                                          Score: 20  Moves: 3 ]
+You have opened the fish.
+Inside, you see the following:
+   silver key
+
+> get key
+[ [the theatre]                                          Score: 20  Moves: 4 ]
+You pick up the silver key.
+
+> s
+[ [ the foggy street]                                    Score: 20  Moves: 5 ]
+The is fog everywhere, obscuring the entire landscape. Max feels suddenly like a huge cloud has lifted him up and taken him away. He wonders where he has gone.
+
+> e
+[ [ the bedroom ]                                        Score: 30  Moves: 6 ]
+Max is in bed with his grandfather Willie. Willie is snoring quite loudly. Max turns over to tell his grandfather to be quiet when he is assailed by the smell of grandfather's breath. Willie is fond of cigars and they give his breath the aroma of used dragon smoke. Max starts to get out of bed, but finds he is surrounded by an impenetrable darkness. The bed seems to be floating.
+
+Willie begins talking in his sleep.
+"What's the matter with you," he says. "You never listen to anything I tell you. You think you're so smart. You're a bum just like your father. Never listen to me."
+
+Willie begins to swing his hands in his sleep. Max ducks and
+dodges. Finally he lifts his pillow in self defense. Under the
+pillow is a wet cigar.
+   The wet cigar is burnt on one end and chewed on the other.
+
+> get cigar
+[ [ the bedroom ]                                        Score: 30  Moves: 7 ]
+You pick up the wet cigar.
+
+> n
+[ [ the foggy street]                                    Score: 30  Moves: 8 ]
+The is fog everywhere, obscuring the entire landscape. Max feels suddenly like a huge cloud has lifted him up and taken him away. He wonders where he has gone.
+
+> n
+[ [the theatre]                                          Score: 30  Moves: 9 ]
+Max is onstage. He is dressed in kahki fatigues. His head is shaved. He is playing the part of man trapped inside his own skin. Three other people, his "family" try to tell he is alright. But he is not alright. He is misunderstood. He cannot even begin to articulate how he feels. But there is a panic inside him, growing more desparate by the moment. He begins to scoop water out of a large metal pot and watch it trickle back. he does this for some time. the movement comforts him. then the panic strikes again. He spies something shiny in the water. He reaches in and grasps the object and hurls it into the air. A huge fish flies across the stage and lands wetly a few feet away. Everyone is suddenly very quiet.
+
+> e
+[ [ the foggy street]                                   Score: 30  Moves: 10 ]
+The is fog everywhere, obscuring the entire landscape. Max feels suddenly like a huge cloud has lifted him up and taken him away. He wonders where he has gone.
+
+> e
+[ [the study]                                           Score: 50  Moves: 11 ]
+Max is in cantor Diamond's study. The cantor is a tall man with an open face and kind eyes. Max is listening to him sing a passage from the haftorah. Morris Diamond has the most beautiful voice in the world. Long before Max has ever heard opera, he has heard enough of Morris Diamond to change his life forever. When he hears the cantor sing he is swept up in the peculair feeling of tremendous joy and unspeakable sorrow. The cantor's voice touches him in a way that Max can never forget.
+
+Morris asks Max to repeat the passage. Although he does not have a bad singing voice, his chanting cannot compare with the cantor's. Max begins to weep, not for his lack of talent, but for his lack of feeling. How could he follow such a voice.
+
+Morris Diamond goes to his desk and opens a drawer. He takes out
+a small book and places it on the table before Max.
+   The small book is locked.
+
+> get book
+[ [the study]                                           Score: 50  Moves: 12 ]
+You pick up the small book.
+
+> unlock book with key
+[ [the study]                                           Score: 50  Moves: 13 ]
+You unlock the book with the key.
+
+> n
+[ [the frozen lake]                                     Score: 75  Moves: 14 ]
+It is after the first snowfall of winter. The lake has frozen solid. Max stands on the newly formed ice and listens to the quietness. He can hear the tinkle of icecicles banging against each other in the wind as they hang off the evergreen branches. Max feels he is at he center of the universe and that center is calm. He thinks of Morris Diamond. Max can hear the faint sound of a dog barking two miles away.
+
+> w
+[ [the front door]                                      Score: 75  Moves: 15 ]
+Quite unexpectedly, Max finds himself at his front door. How long has he been walking, he wonders. And what was he doing out on a night like this?  He can't remember. The fog has obliterated the street behind him. He fumbles for his house keys, opens his door and climbs the steps.
+
+"A fine thing," he mumbles," to be walking around on such a night. A person could get lost."
+
+                 ~~~~~~~~~~~~~~~~~~~~
+                   T H E      E N D
+
+                 ~~~~~~~~~~~~~~~~~~~~
+
+> 
+<end of input>

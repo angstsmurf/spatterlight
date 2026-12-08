@@ -1,0 +1,198 @@
+# Needs the RoomFlagOn truncation fix in token.c exec_instr to reach the win
+
+
+east
+east
+south
+take hole
+north
+put hole on north wall
+hole
+take hole
+north
+north
+take slippers
+west
+put hole on west wall
+hole
+take hole
+west
+take pail
+east
+south
+west
+take crank
+south
+put hole on south wall
+hole
+take hole
+south
+east
+north
+put crank in slot
+north
+east
+east
+put hole on east wall
+hole
+swim
+take sapphire
+get out
+take all
+fill pail with water
+hole
+take hole
+take stool
+west
+west
+south
+drop stool
+stand on stool
+put hole on roof
+hole
+take lightsabre
+hole
+take hole
+down
+east
+east
+push lever down
+wait
+west
+west
+north
+west
+west
+west
+wait
+wait
+wait
+wait
+take amulet
+push button
+east
+east
+east
+south
+south
+south
+west
+west
+step into picture
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+follow
+follow
+follow
+follow
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+wait
+north
+east
+east
+take all
+west
+west
+south
+drop hole
+west
+west
+step into painting
+wait
+wait
+wait
+wait
+follow
+follow
+follow
+follow
+take emerald
+follow
+throw water on witch
+move clothes
+take pot
+wear slippers
+click heels
+click heels
+click heels
+south
+west
+step into painting
+east
+order 2471
+order object
+55748761
+take object
+west
+south
+south
+south
+take hole
+put hole on floor
+hole
+south
+south
+take ruby
+north
+east
+open h sibbur
+take all from h sibbur
+west
+north
+hole
+take hole
+rub lightsabre with cream
+rub pot with cream
+push switch
+push seat
+north
+push switch
+take all
+(on)
+cut string with lightsabre
+rub sphere with cream
+push switch
+south
+push switch
+take all
+north
+north
+west
+west
+north
+wait
+wait
+wait
+wait
+wait
+put ruby and emerald and sapphire in sphere
+wait
+take glasses
+east
+south
+east
+east
+east
+east
+north
+north
+wear glasses
+put amulet in indentation
+put hole on north wall
+hole

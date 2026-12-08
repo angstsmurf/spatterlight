@@ -1,0 +1,945 @@
+
+Loading game...
+Warning: Header verb not in canonical form. Warning: Header verb not in internal list.
+
+                              CERCLA:THE GAME
+
+                        FANCIFUL FUN WITH SUPERFUND
+
+                          BROUGHT TO YOU TODAY BY
+
+                          PALADIN ASSOCIATES, INC.
+
+                    ENVIRONMENTAL AND HEALTH CONSULTANTS
+
+                              CREATED 1993 BY
+
+                            J.P. ROBINSON, Ph.D.
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+               CERCLA - FANCIFUL FUN WITH SUPERFUND
+
+You are an employee of a world renowned and extremely profitable consulting engineering firm.  Recently, you completed the remedial investigation of the McArdle hazardous waste site.  Following a wonderful vacation in the Caribbean, you have returned to work to find that disaster has struck.  All the copies of the documents critical to the remediation of the site have vanished.  Even the computer files containing the documents have been wiped clean.  What is worse is that your boss has a meeting with (GASP) the U.S. EPA in a matter of days.  You must recover the documents before that meeting, or regulatory hell will break loose.
+
+Unfortunately for you, some, well, shall we say, supernatural beings have made off with the documents for their own mystical, nefarious purposes.  It is your quest to outwit these creatures and recover the documents.  Be careful, but be quick.  Time's a-wastin'!
+
+This game is shareware.  If you are so inclined, please distribute it far and wide, over hill and dale, through marsh and meadow, and so on.  If inspired to do so (or to alleviate any guilt you may have over getting something free), you are perfectly welcome to send me some money, say about $5.00.  Just to cover the cost of pizzas, er, ah, software development, that is.  In any event, I hope you get some fun out of this, it sure was fun to write it!
+
+Charitable contributions may be sent to:
+
+                            Jeffrey P. Robinson
+                            Paladin Associates, Inc.
+                            P.O. Box 157
+                            Fayetteville, NY 13066
+          --- HIT ANY KEY ---
+
+[ Player's Office                                         Score: 0  Moves: 0 ]
+You are standing in your office on your first day back at work following a fantastic cruise to the eastern Caribbean.  You are rested and full of energy, but not entirely refocussed on your job.  Half of your mind is still wandering the hot, white beaches of the Virgin Islands.
+
+As usual, your desk is a mess, with papers, reports, and books scattered to and fro.  There is a HIGH QUALITY RISK ASSESSMENT on your desk from your favorite sub-contractor, PALADIN ASSOCIATES, INC.
+
+There is a door to the east.
+   There is a sheet of paper pinned to your cork board. There is a memorandum in your IN box. There is a green knapsack hanging from your chair.  It looks useful.
+
+> get knapsack
+[ Player's Office                                         Score: 0  Moves: 1 ]
+You pick up the green knapsack.
+
+> wear knapsack
+[ Player's Office                                         Score: 0  Moves: 2 ]
+You put on the knapsack.
+
+> e
+[ Hallway                                                 Score: 0  Moves: 3 ]
+You are standing in a carpeted hallway.  To the west is your office. The hallway stretches away from you to the north and south.
+
+There is an interesting looking sign on the wall.  For some bizarre reason, it is written in ancient English.  If you could read that language, the sign would inform you that stealing is frowned upon in this game.
+
+> n
+[ Hallway                                                 Score: 0  Moves: 4 ]
+You are standing in a carpeted hallway.  To the west is an office. The hallway stretches away from you to the north and south.
+
+> n
+[ Hallway                                                 Score: 0  Moves: 5 ]
+You are standing in a carpeted hallway.  To the north is the office of your boss and to the west is a door marked `Men.'  The hallway stretches away from you to the south and east.
+
+> n
+[ Boss's Office                                          Score: 10  Moves: 6 ]
+You are standing in your boss's office.  He is away at the moment at his
+weekly tryst with his administrative assistant, an attractive, but mentally
+vacant, blonde.  The office is huge, and contains a very expensive desk,
+with absolutely nothing upon it except a telephone and a desk blotter.
+The blotter looks unused.
+   There is a thin booklet peeking out from under the blotter.
+
+> get booklet
+[ Boss's Office                                          Score: 10  Moves: 7 ]
+You pick up the thin booklet.
+
+> s
+[ Hallway                                                Score: 10  Moves: 8 ]
+You are standing in a carpeted hallway.  To the north is the office of your boss and to the west is a door marked `Men.'  The hallway stretches away from you to the south and east.
+
+> e
+[ Hallway                                                Score: 10  Moves: 9 ]
+You are standing in a carpeted hallway.  To the north is a door marked "Women."  The hallway stretches away from you to the east and west.
+
+> e
+[ Hallway                                               Score: 10  Moves: 10 ]
+You are standing in a carpeted hallway.  There is a fancy, gold-plated water fountain here.  To the north is a storeroom.  The hallway stretches away from you to the west and east.
+
+> n
+[ Storeroom                                             Score: 15  Moves: 11 ]
+This is the storeroom of Vigilant Engineers, Inc.  The room is lined with metal
+shelves that are filled with a variety of technical gear.  You see respirators
+of all types.  There are countless sample bottles, with Teflon-lined caps.
+Electronic gear abounds.  You see HNu's by the score, and several portable gas
+chromatographs.  One section of shelves contains nothing but coolers for the
+storage of samples.
+   There is a large flashlight here.
+   There is a paper sign taped to the wall.
+
+> get flashlight
+[ Storeroom                                             Score: 15  Moves: 12 ]
+You pick up the large flashlight.
+
+> s
+[ Hallway                                               Score: 15  Moves: 13 ]
+You are standing in a carpeted hallway.  There is a fancy, gold-plated water fountain here.  To the north is a storeroom.  The hallway stretches away from you to the west and east.
+
+> e
+[ Hallway                                               Score: 15  Moves: 14 ]
+You are standing in a carpeted hallway.  There is a stairway to the north.  The hallway stretches away from you to the west.
+
+> n
+[ Stairs                                                Score: 15  Moves: 15 ]
+You are standing in the stairwell.  The hallway lies to the south. Stairs extend down from your current position.  You hear voices from below that are suddenly cut off as the stairwell door slams.  There is a door to the south.
+
+> d
+[ Stairs                                                Score: 15  Moves: 16 ]
+You are standing in the stairwell.  There is a door to the south. Stairs extend up and down from your current position.  You hear the sound of echoing footsteps above you.
+
+> s
+[ Hallway                                               Score: 15  Moves: 17 ]
+You are standing in a carpeted hallway.  Directly to the south is a door marked "Vigilant Laboratories, Inc."  There is a stairway to the north.  The hallway stretches away from you to the west.
+
+> w
+[ Hallway                                               Score: 15  Moves: 18 ]
+You are standing in a carpeted hallway.  There is a fancy, gold-plated water fountain here.  Directly to the north is a door marked "Mail Room."  The hallway stretches away from you to the east and west.
+
+> w
+[ Hallway                                               Score: 15  Moves: 19 ]
+You are standing in a carpeted hallway.  Directly to the north is a door marked "Women."  The hallway stretches away from you to the east and west.
+
+> w
+[ Hallway                                               Score: 15  Moves: 20 ]
+You are standing in a carpeted hallway.  Directly to the north is a door marked "Conference Room."  To the west is a door marked "Men." The hallway stretches away from you to the east and south.
+
+> s
+[ Hallway                                               Score: 15  Moves: 21 ]
+You are standing in a carpeted hallway.  Directly to the west is a door marked "Library."  The hallway stretches away from you to the north and south.
+
+> w
+[ Library                                               Score: 20  Moves: 22 ]
+You are standing in the corporate library.  Innumerable books line the
+long walls of the room.  A tall, wide cabinet stands off to the right, at
+the back of the room.  It has many drawers that contain a wide variety of
+topographical maps.  A tall file cabinet stands beside it.  The L-M drawer
+stands open.  There is an assortment of journals lying here and there. To
+the east lies the hallway from which you came.
+   There is a book here.
+   There is a single, green file folder lying at your feet.
+
+> get skinny book
+[ Library                                               Score: 20  Moves: 23 ]
+You can't, you don't have your Vigilant Engineers Library card with you.
+
+> e
+[ Hallway                                               Score: 15  Moves: 24 ]
+You are standing in a carpeted hallway.  Directly to the west is a door marked "Library."  The hallway stretches away from you to the north and south.
+
+> n
+[ Hallway                                               Score: 15  Moves: 25 ]
+You are standing in a carpeted hallway.  Directly to the north is a door marked "Conference Room."  To the west is a door marked "Men." The hallway stretches away from you to the east and south.
+
+> e
+[ Hallway                                               Score: 15  Moves: 26 ]
+You are standing in a carpeted hallway.  Directly to the north is a door marked "Women."  The hallway stretches away from you to the east and west.
+
+> e
+[ Hallway                                               Score: 15  Moves: 27 ]
+You are standing in a carpeted hallway.  There is a fancy, gold-plated water fountain here.  Directly to the north is a door marked "Mail Room."  The hallway stretches away from you to the east and west.
+
+> e
+[ Hallway                                               Score: 15  Moves: 28 ]
+You are standing in a carpeted hallway.  Directly to the south is a door marked "Vigilant Laboratories, Inc."  There is a stairway to the north.  The hallway stretches away from you to the west.
+
+> n
+[ Stairs                                                Score: 15  Moves: 29 ]
+You are standing in the stairwell.  There is a door to the south. Stairs extend up and down from your current position.  You hear the sound of echoing footsteps above you.
+
+> d
+[ Stairs                                                Score: 15  Moves: 30 ]
+You are standing in a drafty stairwell.  The stairs extend upwards. From above, you hear the clattering of light footsteps.  You look up to see a little man coming towards you.  He is less than two feet tall, and you shake your head in disbelief.  When you look again, he is gone, but a tinny voice echoes down to you, saying "Look for the Fool in CERCLA, and remember, always be prepared!"  There are doors to the south and west.
+
+> s
+[ Lunch Room                                            Score: 25  Moves: 31 ]
+This is the dining area of Vigilant Engineers, Inc.  It is large room,
+with many haphazardly places tables and chairs.  There are three small
+microwave ovens sitting on a counter on the west side of the room.  On
+the east side of the room is a bulletin board with many notes pinned down
+with colored thumb tacks.  Most of these are advertising this or that item
+for sale, or service available.
+     There is a larger sheet partially covered in the middle of the board.
+You look closer and read the following.
+
+                            As I was going up the stair
+                            I met a man who wasn't there.
+                            He wasn't there again today.
+                            I wish, I wish he'd stay away.
+
+                                                        Hughes Mearns
+
+Straight ahead of you, on the far wall, are two average-sized refrigerator To the north is the door through which you entered the lunch room. There is a silver cross hanging by a chain here.
+
+> get cross
+[ Lunch Room                                            Score: 25  Moves: 32 ]
+You pick up the silver cross.
+
+> n
+[ Stairs                                                Score: 25  Moves: 33 ]
+You are standing in a drafty stairwell.  The stairs extend upwards. From above, you hear the clattering of light footsteps.  You look up to see a little man coming towards you.  He is less than two feet tall, and you shake your head in disbelief.  When you look again, he is gone, but a tinny voice echoes down to you, saying "Look for the Fool in CERCLA, and remember, always be prepared!"  There are doors to the south and west.
+
+> w
+[ Garage                                                Score: 25  Moves: 34 ]
+Immediately upon entering this room, you are struck in the nose by the choking smell of auto exhaust.  There are many cars and trucks here.  It is a large room, complete with echoes from the distance.  To the east is the door through which you entered the garage.  There is a large door to the west through which you can see the parking lot.
+
+> s
+[ Parking Lot                                           Score: 25  Moves: 35 ]
+You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
+
+Your car is not here.  There is some broken glass in the parking space
+where you left it.  It looks to have been stolen, and that means you'll
+have to walk.  Too bad, but it is good for you, unless of course, you
+subscribe to the limited heartbeat theory.
+   There is a wrinkled piece of paper on the ground at your feet.
+
+> se
+[ Garage                                                Score: 25  Moves: 36 ]
+You are standing in the garage of someone's home.  There is a door to the north.  There is nothing here that you recognize.  The floor is stained with automatic transmission fluid.  The garage is a mess, with half-full cans of oil and pesticides scattered all around.  There is a pile of tools dumped in a heap in one corner.  Nothing that is here will be of any help to you in your quest.
+
+> n
+[ Laundry                                               Score: 25  Moves: 37 ]
+This is the laundry room.  It is still warm and somewhat humid from the last time the dryer was used.  You can smell the detergent that is stored in the cabinets.  There are doors to the south and west.
+
+> w
+[ Family room                                           Score: 25  Moves: 38 ]
+You are standing in the family room.  A large fireplace lines one wall. Facing the fireplace are an old couch and loveseat that have been repeatedly stained with an infinite variety of food and drink.  Double doors lead to the deck and the backyard to the north.  There are doors to the east and west.
+
+> w
+[ Kitchen                                               Score: 25  Moves: 39 ]
+This is the kitchen.  It is likely to be like most kitchens, so I don't have to
+tell you where things like eating utensils are located.  There are doors to the
+east, west, and south.
+   There is a drawer underneath the counter.
+
+> open drawer
+[ Kitchen                                               Score: 35  Moves: 40 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a steel knife here.
+
+> get knife
+[ Kitchen                                               Score: 35  Moves: 41 ]
+You pick up the steel knife.
+
+> s
+[ Dining room                                           Score: 35  Moves: 42 ]
+This is the dining room.  There is an expensive Pennsylvania House dining room suite that looks rarely used.  Hanging on the eastern wall is a spacy California painting that gives the room an interesting added dimension. There are doors to the north and west.
+
+> w
+[ Foyer                                                 Score: 35  Moves: 43 ]
+You are standing in the foyer.  Doors lead to the east, south, and west.  There are stairs leading up to the second floor, and down into the basement.
+
+> u
+[ Landing                                               Score: 35  Moves: 44 ]
+You are standing on the landing.  There are many doors here.
+
+> ne
+[ Bedroom                                               Score: 45  Moves: 45 ]
+This is obviously the bedroom of a child.  The walls are lined with posters
+of professional wrestlers and football players.  Baseball and football team
+pennants abound.
+   There are some candy coins here.
+
+> get coins
+[ Bedroom                                               Score: 45  Moves: 46 ]
+You pick up the candy coins.
+
+> sw
+[ Landing                                               Score: 45  Moves: 47 ]
+You are standing on the landing.  There are many doors here.
+
+> d
+[ Foyer                                                 Score: 45  Moves: 48 ]
+You are standing in the foyer.  Doors lead to the east, south, and west.  There are stairs leading up to the second floor, and down into the basement.
+
+> d
+[ Cellar                                                Score: 45  Moves: 49 ]
+You are standing in the cellar of the house.  It is a cool, damp room.
+There is a Sears dehumidifier chugging away in the corner.  It gurgles
+now and then as the condensed water flows away down the drain.  There are
+stairs leading back to the foyer.  Although your cellar is a single room,
+you could truthfully swear on a stack of bibles that you hear a noise coming
+from behind the wall to the east.  Intrigued, you go over to inspect it.
+   There is a damp wall here.
+
+> push wall
+[ Secret room                                           Score: 55  Moves: 50 ]
+You push the wall and it smoothly gives way.  Tumbling forward, you find yourself in a dimly lit room.
+
+You have found a secret room!  It is very quiet and cold here.  Along the walls are many coat hooks, some of which contain robes of an arcane variety. There  are also many strange looking hats.  There is an assortment of odd, but very deadly looking weapons lining the walls.
+
+There is a small table in the exact center of the room.
+
+Funny, the room seems to have no west wall!  In that direction, the room
+just extends into the darkness.  The source of the cold seems to be in that
+direction.
+   There is an official-looking badge lying on the table.
+
+> get badge
+[ Secret room                                           Score: 55  Moves: 51 ]
+You pick up the photo badge.
+
+> w
+[ Cave                                                  Score: 55  Moves: 52 ]
+The cave is cold and damp.  The floor of the cave is covered with a thin film of water that reflects the beam of your hard hat lantern.  From somewhere deep within, you hear water dripping.  Following the sound, you come to an echoing, cool chamber.  A stone table lies in the center of a pool of water before you. On the table lies a large stone, which is transfixed by a long, jewel encrusted sword.
+
+You notice an unusual pattern of moss on the cave wall.  Going closer, you are amazed to see that the moss spells out a message.  The moss says "Don't eat ANYTHING in Elfland."
+
+> w
+[ Grassy area                                           Score: 55  Moves: 53 ]
+You have come to a most unusual place.  It is a perfectly circular area floored with grass and clover.  To the south there is a cave.  The mouth of the cave is dim, and there are suggestions of shapes within.  You feel a cold current of air emanating from it.  To the east there is a vertical stone wall that is free of any vegetation.  What appear to be faint lines on the rock face may be doors, but when you push on them, nothing happens. On the north side of the clearing stands an old stone tower, wreathed in ivy. In spite of the fact that the sun is on the opposite side of the tower, it casts no shadow at your feet.
+
+> n
+[ Stone Tower                                           Score: 55  Moves: 54 ]
+The tower is hollow within.  There are no floors above you and you can see
+all the way to the top of the tower.  On the stone floor are uncountable human
+bones, skulls are especially prevalent.  You have an uneasy feeling about this
+place.
+   There is a bloodthirsty redcap here.
+
+> attack redcap with cross
+[ Stone Tower                                           Score: 95  Moves: 55 ]
+You hold up the cross so that its shadow falls upon the redcap.  With a terrifying shriek, the redcap writhes in agony and collapses quivering onto a pile of bones.  With its dying breath, it says, "The dwarf has the QAPP." Then, it collapses in upon itself, and vanishes.
+
+A blood-red cap lying upon a heap of bones is all that remains of the Redcap.
+   There is a Remedial Investigation here.
+
+> get investigation
+[ Stone Tower                                           Score: 95  Moves: 56 ]
+You pick up the remedial investigation.
+
+> s
+[ Grassy area                                           Score: 95  Moves: 57 ]
+You have come to a most unusual place.  It is a perfectly circular area floored with grass and clover.  To the south there is a cave.  The mouth of the cave is dim, and there are suggestions of shapes within.  You feel a cold current of air emanating from it.  To the east there is a vertical stone wall that is free of any vegetation.  What appear to be faint lines on the rock face may be doors, but when you push on them, nothing happens. On the north side of the clearing stands an old stone tower, wreathed in ivy. In spite of the fact that the sun is on the opposite side of the tower, it casts no shadow at your feet.
+
+> w
+[ Stone bridge                                          Score: 95  Moves: 58 ]
+You are standing upon a very old, ivy covered stone bridge.  It passes over a weed-filled gully that must have been a small stream at some time.  It is clear that no water has flowed under the bridge for a very long time.  The bridge is very wide, being 12 feet across.  The underside of the bridge is dark and moist, and exudes an unwholesome smell, as though some odious beast lives there.
+
+You lean over the side to try to see into the gloom, but you can see nothing from the bridge.
+
+> d
+[ Gully                                                 Score: 95  Moves: 59 ]
+You are standing in a dry creek bed spanned by an ancient stone bridge.  The dark area beneath the bridge is directly before you to the north.  You hear the sounds of some immense creature rustling around under the bridge.  There in the darkness you perceive the huge shape of a troll!  The wind bears its thoroughly disagreeable odor to you.  The sun shines very hot on your back as you contemplate what to do.
+
+> drop coins
+[ Gully                                                Score: 115  Moves: 60 ]
+You cautiously creep up to the bridge and place the gold colored chocolate coins on the ground a few yards from the underside of the bridge.  Not being too bright, and being VERY greedy, the troll ventures out to pick up the coins. For a moment, your plan to lure him into the sun is in jeopardy, as a cloud happens along and blocks the sun's rays.  You hold your breath and pray that he doesn't see you.  The troll is carrying his chest of gold, and as he stoops to pick up the coins, he places the chest on the ground.  Just then, the cloud moves away, and a brilliant beam of sunlight catches him dead-on.  With a basso profoundo shriek, suddenly cut off, he stiffens and turns to stone.
+
+The troll's inert, bent form casts a shadow V across the gully.  He still
+smells terrible, but is no longer a threat to you.
+   There is a small chest here.
+
+> get chest
+[ Gully                                                Score: 115  Moves: 61 ]
+You pick up the small chest.
+
+> u
+[ Stone bridge                                         Score: 115  Moves: 62 ]
+You are standing upon a very old, ivy covered stone bridge.  It passes over a weed-filled gully that must have been a small stream at some time.  It is clear that no water has flowed under the bridge for a very long time.  The bridge is very wide, being 12 feet across.  The underside of the bridge is dark and moist, and exudes an unwholesome smell, as though some odious beast lives there.
+
+You lean over the side to try to see into the gloom, but you can see nothing from the bridge.
+
+> e
+[ Grassy area                                          Score: 115  Moves: 63 ]
+You have come to a most unusual place.  It is a perfectly circular area floored with grass and clover.  To the south there is a cave.  The mouth of the cave is dim, and there are suggestions of shapes within.  You feel a cold current of air emanating from it.  To the east there is a vertical stone wall that is free of any vegetation.  What appear to be faint lines on the rock face may be doors, but when you push on them, nothing happens. On the north side of the clearing stands an old stone tower, wreathed in ivy. In spite of the fact that the sun is on the opposite side of the tower, it casts no shadow at your feet.
+
+> s
+[ Cave                                                 Score: 115  Moves: 64 ]
+You enter the cave and gasp.  Before you lies a wondrous array of finely
+sculpted stone columns.  The little sunlight that enters the cave is somehow
+amplified so much that you can see without difficulty.  You walk farther into
+the cave.  Lining the walls are veins of what are clearly gold and silver.
+   There is a tiny dwarf here.
+
+> give chest
+[ Cave                                                 Score: 155  Moves: 65 ]
+You offer the dwarf the troll's gold and he grins with delight and dances a highland fling.  Chortling with glee, he points toward the back of the cave and disappears into a hidden crack in the cave wall.
+
+The dwarf's cackles echo in the room.  You are alone.
+   There is a thick QAPP toward the back of the cave.
+
+> get qapp
+[ Cave                                                 Score: 155  Moves: 66 ]
+You pick up the thick qapp.
+
+> n
+[ Grassy area                                          Score: 155  Moves: 67 ]
+You have come to a most unusual place.  It is a perfectly circular area floored with grass and clover.  To the south there is a cave.  The mouth of the cave is dim, and there are suggestions of shapes within.  You feel a cold current of air emanating from it.  To the east there is a vertical stone wall that is free of any vegetation.  What appear to be faint lines on the rock face may be doors, but when you push on them, nothing happens. On the north side of the clearing stands an old stone tower, wreathed in ivy. In spite of the fact that the sun is on the opposite side of the tower, it casts no shadow at your feet.
+
+> w
+[ Stone bridge                                         Score: 155  Moves: 68 ]
+You are standing upon a very old, ivy covered stone bridge.  It passes over a weed-filled gully that must have been a small stream at some time.  It is clear that no water has flowed under the bridge for a very long time.  The bridge is very wide, being 12 feet across.  The underside of the bridge is dark and moist, and exudes an unwholesome smell, as though some odious beast lives there.
+
+You lean over the side to try to see into the gloom, but you can see nothing from the bridge.
+
+> w
+[ Clearing                                             Score: 155  Moves: 69 ]
+You are standing in a sunlit clearing.  The grass is a blinding green under the cloudless sky.  White and purple clover lend color to the grass. Fat bumblebees are hypnotically droning from flower to flower.  On either side of the clearing, tall oaks stand.  At their feet, raspberry brambles crowd out less vigorous plants.  You see an ancient stone bridge to the east.
+
+> w
+[ Abandoned McArdle farm                               Score: 155  Moves: 70 ]
+You see a forlorn, dissipated structure.  It is the McArdle farm house.  The
+front porch is sagging and the front door is gone.  Surprisingly, the roof is
+still present.  Lining the front porch is a tangle of blackberry bushes.  To
+the north lies the decontamination zone for the waste site.  To the east is a
+sunlit area.
+   There is a single piece of shiny paper glued to the door of the farmhouse.
+
+> w
+[ Staging area                                         Score: 155  Moves: 71 ]
+This is the staging area of the McArdle NPL site.  It consists of a 700 yard square of dusty gravel that crunches under your aching feet.  Directly to the east is an abandoned farm from which the site got its name.  Back in the early 1900's, the farm was owned by one Sean Michael McArdle.  Locally, the farm was famous for producing the area's best leeks.  Raspberries and blackberries were also produced.  The site is to the north.  There are no vehicles here now.
+
+> w
+[ Parking Lot                                          Score: 155  Moves: 72 ]
+You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
+
+Your car is not here.  There is some broken glass in the parking space
+where you left it.  It looks to have been stolen, and that means you'll
+have to walk.  Too bad, but it is good for you, unless of course, you
+subscribe to the limited heartbeat theory.
+   There is a wrinkled piece of paper on the ground at your feet.
+
+> nw
+[ McGillicudy's Pub                                    Score: 175  Moves: 73 ]
+You have attained McGillicudy's Pub, a haven of Celticism.  The tight sounds
+of The Chieftains surround you, and the heady aroma of beer and ale assails
+your nostrils.  The walls are lined with an astounding array of Irish para-
+phernalia.  There are shamrocks, Irish flags, and many, many photos of
+Ireland.  The bar stools sport gleaming green leather.  Small wooden lepre-
+chauns fill every available niche.  Then, there is McGillicudy himself.  He
+is huge.  A black-haired, blue-eyed Celt, he hulks over the bar with such an
+overpowering presence that none dare question his authority.  Tall, fat
+tankards look tiny in his hands.  He is the chief loremaster on Celtic beings
+hereabouts.  Many is the time he has filled the bar just by holding forth on
+such arcane topics as banshees, hobgoblins, and the irresistible, incredibly
+sensuous White Ladies.  He knows them all.
+   There is a small vial behind the bar.
+   There is a large book sitting on the bar surrounded by beer tankards.
+
+> get water
+[ McGillicudy's Pub                                    Score: 175  Moves: 74 ]
+You pick up the holy water.
+
+> get large book
+[ McGillicudy's Pub                                    Score: 175  Moves: 75 ]
+You pick up the large book.
+
+> se
+[ Parking Lot                                          Score: 175  Moves: 76 ]
+You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
+
+Your car is not here.  There is some broken glass in the parking space
+where you left it.  It looks to have been stolen, and that means you'll
+have to walk.  Too bad, but it is good for you, unless of course, you
+subscribe to the limited heartbeat theory.
+   There is a wrinkled piece of paper on the ground at your feet.
+
+> w
+[ Park                                                 Score: 175  Moves: 77 ]
+You are standing in a sunlit area of the local park.  Before you, you see many birds and bunnies.  There are also a large number of trees and bushes. There is a path leading to the west, and back to the east.
+
+> w
+[ Park                                                 Score: 175  Moves: 78 ]
+You are in a park.  Scattered about the perimeter of the clearing in which
+you are standing are a large number of peoples wearing tie-dyed clothes.
+They are all engaged in hugging trees.  Some of them are talking or singing
+to the trees.  You feel as though you have stepped into a time warp and ended
+up back in the Sixties.  Wait!  Could that be?  Just then, a newspaper blows
+against your feet.  Heart pounding and with a frisson of foreboding, you pick
+it up, expecting to see a 1960's dateline, but no, it portrays the current
+date.  Relieved, you toss the paper back to the ground, eliciting reproachful
+stares from the tree-huggers.  Paths lead off in several directions.
+   There is a tall tree here.  It is an Eastern Hophornbeam.
+
+> w
+[ Park                                                 Score: 175  Moves: 79 ]
+You pass into a quiet, dark grove of evergreens.  There is a small stone bench here under the trees.  Although no one is present, you have an odd feeling that you are being watched.  Perhaps you had better LOOK around (nudge, nudge, know what I mean?  Know what I mean?).
+
+> w
+[ Park                                                 Score: 175  Moves: 80 ]
+You are standing at the base of a small, grassy knoll.  Before you, to the west, lies an exquisite chapel.  It is blindingly white, and is surrounded by aromatic, shiny, dark green pines.  A cool breeze blows the enticing scent down the hill.
+
+> w
+[ Perilous Chapel                                      Score: 175  Moves: 81 ]
+As you enter the chapel, a deep voice intones,  `Who is it that dares enter The
+Chapel Perilous?'  Then, complete silence falls, the voice does not return, in
+spite of your quavering answer.  It is very dark inside.  The only light comes
+from seven, tall, white candles that sit upon a wax coated altar.  The shadows
+play across the wall behind the altar.  There you see the shadowy shape of a
+mighty sword, although there is no object in the room capable of casting such
+a shadow.  As you stare at the wall, you notice a small discontinuity about six
+feet up the wall on the left hand side of the altar.  Looking closer, you see a
+small door that is not shut tightly.
+   There is a small cubbyhole here.
+
+> open cubbyhole
+[ Perilous Chapel                                      Score: 185  Moves: 82 ]
+You have opened the cubbyhole.
+Inside, you see the following:
+   There is a sliver of wood here.
+
+> get true cross
+[ Perilous Chapel                                      Score: 185  Moves: 83 ]
+You pick up the true cross.
+
+> wear true cross
+[ Perilous Chapel                                      Score: 185  Moves: 84 ]
+You put on the cross.
+
+> e
+[ Park                                                 Score: 185  Moves: 85 ]
+You are standing at the base of a small, grassy knoll.  Before you, to the west, lies an exquisite chapel.  It is blindingly white, and is surrounded by aromatic, shiny, dark green pines.  A cool breeze blows the enticing scent down the hill.
+
+> e
+[ Park                                                 Score: 185  Moves: 86 ]
+You pass into a quiet, dark grove of evergreens.  There is a small stone bench here under the trees.  Although no one is present, you have an odd feeling that you are being watched.  Perhaps you had better LOOK around (nudge, nudge, know what I mean?  Know what I mean?).
+
+> look
+
+[ Park                                                 Score: 185  Moves: 87 ]
+Amazed, you see that a small, dwarfish-looking creature has appeared on the bench.  He has an extremely mischievous look on his face.  He is staring at you.
+
+As you look, he dances about on the bench and recites the following verse.
+
+                     I am a torred,
+                     as stealthy as can be.
+                     What can I do for you,
+                     or you for me?
+
+Thus saying, he stands upon his head, awaiting your answer.
+
+> attack torred with knife
+[ Park                                                 Score: 225  Moves: 88 ]
+You threaten the torred with the steel paring knife, and he cringes in abject terror.  As you watch, he slinks away and disappears from view.
+
+You are alone with the dark stone bench in the cool darkness that the
+evergreens cast upon your face and hands.
+   There is a thin HASP here.
+
+> get hasp
+[ Park                                                 Score: 225  Moves: 89 ]
+You pick up the thin hasp.
+
+> e
+[ Park                                                 Score: 225  Moves: 90 ]
+You are in a park.  Scattered about the perimeter of the clearing in which
+you are standing are a large number of peoples wearing tie-dyed clothes.
+They are all engaged in hugging trees.  Some of them are talking or singing
+to the trees.  You feel as though you have stepped into a time warp and ended
+up back in the Sixties.  Wait!  Could that be?  Just then, a newspaper blows
+against your feet.  Heart pounding and with a frisson of foreboding, you pick
+it up, expecting to see a 1960's dateline, but no, it portrays the current
+date.  Relieved, you toss the paper back to the ground, eliciting reproachful
+stares from the tree-huggers.  Paths lead off in several directions.
+   There is a tall tree here.  It is an Eastern Hophornbeam.
+
+> e
+[ Park                                                 Score: 225  Moves: 91 ]
+You are standing in a sunlit area of the local park.  Before you, you see many birds and bunnies.  There are also a large number of trees and bushes. There is a path leading to the west, and back to the east.
+
+> e
+[ Parking Lot                                          Score: 225  Moves: 92 ]
+You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
+
+Your car is not here.  There is some broken glass in the parking space
+where you left it.  It looks to have been stolen, and that means you'll
+have to walk.  Too bad, but it is good for you, unless of course, you
+subscribe to the limited heartbeat theory.
+   There is a wrinkled piece of paper on the ground at your feet.
+
+> e
+[ Staging area                                         Score: 225  Moves: 93 ]
+This is the staging area of the McArdle NPL site.  It consists of a 700 yard square of dusty gravel that crunches under your aching feet.  Directly to the east is an abandoned farm from which the site got its name.  Back in the early 1900's, the farm was owned by one Sean Michael McArdle.  Locally, the farm was famous for producing the area's best leeks.  Raspberries and blackberries were also produced.  The site is to the north.  There are no vehicles here now.
+
+> n
+[ Clean zone                                           Score: 225  Moves: 94 ]
+This is the decontamination for operations on the hazardous waste site. Scattered here and there are barrels for containing contaminated disposable equipment.  There are several portable toilets here.  Off to one side is a tent that covers the eating area containing several tables and many chairs.  To the west is an impenetrable forest.  You can't go that way.  The hazardous waste site stretches away from you to the north and east.
+
+> n
+[ NPL site                                             Score: 225  Moves: 95 ]
+This is the waste site proper.  I hope you are up-to-date in your health and safety training, you wouldn't want to be fined!  The ground is sporadically covered with grass, weeds, and gravel.  Here and there are patches of bare earth.  There are some straggly looking elderberry bushes on your right in front of the impenetrable forest.  The berries are not ripe yet, and are inedible.  The hazardous waste site stretches away from you to the north, south, and east.
+
+> n
+[ NPL site                                             Score: 225  Moves: 96 ]
+The forest is still dense to the west.  There are more elderberry bushes here, and the ground is mostly covered by grass here.  The hazardous waste site stretches away from you to the north, south, and east.
+
+> n
+[ NPL site                                             Score: 225  Moves: 97 ]
+You pass a small pond lying to the east.  The ground is soggy with water. Large cattails sway as you push by them.  The hazardous waste site stretches away from you to the north, south, and east.
+
+You see a strange figure by the pond.  He is wearing what appears to be an antique football helmet, and he has a woven basket on his back into which he is dumping a live frog.  There is an air of destiny about this man, as though he is on a mission.  He doesn't see you.
+
+> ne
+[ NPL site                                             Score: 235  Moves: 98 ]
+The eastern shore of the lake lies to the north.  You see a small stream
+flowing out of the lake to the east.  A raccoon is washing something in the
+stream.  When it sees you, the raccoon drops its treasure, and flees,
+chittering as it goes.
+   There is a key here.
+
+> get key
+[ NPL site                                             Score: 235  Moves: 99 ]
+You pick up the heavy key.
+
+> se
+[ NPL site                                            Score: 235  Moves: 100 ]
+There is a test pit here.  A ladder leads down into the shadows.  There is some noisome, muddy water at the bottom.
+
+> d
+[ Test Pit                                            Score: 235  Moves: 101 ]
+You are standing in a test pit.  It is very damp here, and the wiggling ends of worms protrude from the clayey pit walls.  In the western corner of the pit, there is a dark area.  Looking closer, you see that the shadows have hidden a small hole just big enough to crawl through.  There is nothing else of interest about this place.
+
+> w
+[ Dim grotto                                          Score: 235  Moves: 102 ]
+You are standing in a dim grotto.  What light there is comes down from the
+sloping passage up to the test pit to the east.  There is a path to the south.
+On the wall you see a small sign, with letters consisting of what appears to
+be dried blood.
+   There is a small sign here.
+
+> s
+[ Elfland                                             Score: 240  Moves: 103 ]
+A large, neon sign reads:
+
+                                   ELFLAND
+              The honorable lord high majesty OBERON presiding
+
+As you stand considering this sign, a vast array of very tiny individuals pass you carrying spades and singing a familiar tune.
+
+              Ding dong, the waste is gone
+              The toxic waste is gone.
+              Ding dong, the toxic waste is gone.
+
+So singing they proceed out of the room into the test pit beyond, and up the
+ladder.
+There is a path to the southeast.
+   There is a Celtic harp here.
+
+> get harp
+[ Elfland                                             Score: 240  Moves: 104 ]
+You pick up the celtic harp.
+
+> se
+[ Elfland                                             Score: 240  Moves: 105 ]
+Into your mind bursts vivid images and sensations of the prime moments of your life.  You are dazed and confused by a myriad of smells, tastes, and sounds from your past.  Your first kiss.  The music of your childhood, barely remembered, fills you with the remembrance of innocence.  The looseness and expansiveness of the first time you felt free and independent from your parents.  Your mind reels, and you feel dizzy for several moments until the passions subside and you feel normal once again.
+
+There is a path to the southwest.
+
+> sw
+[ Elfland                                             Score: 240  Moves: 106 ]
+You find yourself above ground.  The sky stretches above you to a far horizon on every side.  The moon and sun are both in the sky, and the light about you is so brilliant, that you must squint your eyes.  Slowly, as you become accustomed to the light, you begin to notice your surroundings.  You are in the midst of the most exotic vegetation you have ever seen.  The colors of the leaves and the most incredible green, and an impossible assortment of colors gleam from millions of large, sweetly scented flowers.  The assault of all these stimuli on your senses has you reeling slightly.  You are not sure, but you think you see several small creatures with furry feet pass quickly and quietly by you and into the undergrowth. The path meanders off to the southeast.
+
+> se
+[ Elfland                                             Score: 240  Moves: 107 ]
+It is dark.  The first thing you hear is the sound of gulls, then comes the unmistakable sound of waves splashing.  Unnaturally quickly, the sun rises above the horizon and zooms into the sky.  You see that you are on the seashore.  Before you on the water, you see a dilapidated raft in the distance. With the same unnatural quickness shown by the sun, the raft approaches you. Chained to what remains of its mast is a figure of heroic proportions.  He is dressed in brilliant plate mail, and his visor is down.  He is holding a naked sword in his hand.  Its killing point pricks the breast of a voluptuous woman, who crouches before him.  Her diaphanous, fiery green gown billows and flows with the wind.  She is blonde, and very, very lovely.  The two stare at each other wordlessly as the raft rapidly floats away towards the horizon.  The sun sets, leaving you alone in the darkness.
+
+The path follows the damp coastline to the east.
+
+> e
+[ Elfland                                             Score: 240  Moves: 108 ]
+You are in a great forest.  As you stand listening to the sounds of the forest, an old man dressed in white passes you by.  His head is bowed and his beard is very long.  He carries a black staff is his right hand and upon his finger is an intricate ring with a brilliant, deep red stone.  He says not a word and walks away from you.  You are about to speak, thinking you recognize him, when he turns to look at you, and, becoming insubstantial, his image wavers and vanishes.
+
+You see a densely overgrown path to the northeast.
+
+> ne
+[ Elfland                                             Score: 240  Moves: 109 ]
+Before you lies a high throne, upon which is seated a regal woman.  She is dressed in silk, green and gold in color.  Surrounding her is a retinue of very interesting creatures.  There are satyrs, centaurs, fauns, and several pure white bulls.  Behind her throne is a cyclops.  There is a large griffin circling over the woman's head.  A man wearing a lion's skin is standing next to the woman.  He appears to be immensely strong, and could likely give Arnold a run for his money.  These individuals appear odd, and after a minute you figure out why.  They are completely immobile.  Approaching them, you discover that they are not statues, however, but living breathing beings.  They are unaware of you.
+
+There is a path to the east.
+
+> e
+[ Elfland                                             Score: 240  Moves: 110 ]
+You enter an area of night.  The moon, larger and brighter than you have ever seen it, casts sufficient light to see quite clearly.  Oddly, this moonlight does not yield the altered colors normally seen at night.  There are brilliant reds and yellows, instead of the customary greys and whites.  This very odd effect gives you a disturbing disoriented feeling, and you shake your head several times.  Odd constellations of stars wheel quickly by overhead.
+
+In a clearing to your left is a ring of mushrooms.  Startled, you realize that each has a tiny creature dancing upon it.  Several of them are playing madly on fiddles.  The tune is Garry Owen.  In the exact middle of the ring is a weary man in tattered clothes.  He is dancing, with motions like a drunkard that you soon realize are caused by his fatigue.  He looks to have been dancing for years.  His shoes have been worn from his feet, and his clothes are in tatters.  The little men on the mushrooms shriek with glee as the man stumbles clumsily about.  Wisely, you decide your best course is to leave before the little men spot you. The path proceeds to the north.
+
+> n
+[ Elfland                                             Score: 240  Moves: 111 ]
+With the dreary aspect of a funeral procession, four exquisitely clad women pass you by bearing an injured man.  He is bleeding from a wound to the head. They place the man into a boat, board it, and slowly paddle away from the shore.  As you watch, an island appears from nowhere.  The boat approaches the island shore, and they disembark, again carrying the man above their heads. The island blinks out and is gone, taking them with it.
+
+The path wanders off to the northeast through a fetid marsh.
+
+> ne
+[ Elfland                                             Score: 240  Moves: 112 ]
+You are standing in a very large rectangular room.  The room is so large that you cannot see the far wall.  The ceiling is hung low, so that although you don't have to, you are tempted to duck your head to avoid a bump.  Running parallel to the long side of the room are innumerable oaken tables.  They are piled unbelievably high with food of an astounding variety.  Your nostrils are assailed by various and sundry potent, irresistible odors.  In a clearing amongst the tables, you see an area in which many tiny creatures are dancing madly.  Close by them is an equally tiny group of elven musicians.  They are playing traditional Irish instruments.  The Chieftains are standing near to them and shaking their heads in disbelief at the quality of the performance.
+
+You can see a path to the northwest.
+   There is a large amount of delicious food here.
+
+> nw
+[ Elfland                                             Score: 240  Moves: 113 ]
+You have done well!  You have made it past the party room of the Daione Sidhe. Fewer people have done so than can be counted on the hands of a man with no fingers.  You are to be congratulated.  Congratulations!  But don't forget, you still have your quest to achieve!
+
+There appears to be a path to the north.
+
+> n
+[ Elfland                                             Score: 240  Moves: 114 ]
+As you step into this room, you nearly die from a heart attack, for you realize that you are under water.  After this justifiable, momentary panic attack, you find that you can still breathe.  Enjoying this novel sensation, you inspect your surroundings.  Close by your head swim a vast number of brilliantly colored tropical fish.  Before your feet lies an intricate coral reef, with all its innumerable exquisite life forms.  The water is warm, and suffused with sunlight.  You feel small temperature differences as tiny microcurrents of water flow by your face.
+
+A break in the reef lies to the northwest.  It appears to be the only way to go.
+
+> nw
+[ Elfland                                             Score: 240  Moves: 115 ]
+This room contains an incredible array of exquisite treasures.  The walls are lined with statues by Michelangelo, Rodin, and anonymous Greek sculptors. Above the statuary are paintings of Van Gogh, Matisse, Da Vinci, and Botticelli, among others.  Scattered here and there across the open floor are very many chests, some open, some closed.  The open chests are overflowing with jewelry, unset gems, and various golden and silver objects.
+
+There is a door to the northwest.
+   There is a large chest here.
+
+> unlock large chest with key
+[ Elfland                                             Score: 240  Moves: 116 ]
+You unlock the chest with the key.
+
+> open large chest
+[ Elfland                                             Score: 280  Moves: 117 ]
+You have opened the chest.
+Inside, you see the following:
+   There is a thick volume here.
+
+> get volume
+[ Elfland                                             Score: 280  Moves: 118 ]
+You pick up the thick volume.
+
+> nw
+[ Elfland                                             Score: 280  Moves: 119 ]
+I hope you haven't dropped your harp, because this room is filled with angry inhabitants of Elfland who know you have taken the Work Plan, and would like nothing better than to take it back and turn you into a newt, or something even worse!  The angry faeries start towards you with evil grins on their faces.
+
+> play harp
+[ Elfland                                             Score: 280  Moves: 120 ]
+When you see the elves approaching, you frantically whip out your harp and play them a tune.  It is "Greensleeves" and in your panic, you are playing it at too fast a tempo.  Fortunately for you, the elves don't seem to mind. They are stupefied by the melody, and you are able to escape.
+
+Fleeing from the angry elves, you stumble blindly into this room.  Loud, very loud music pulses in your ears.  The room is filled with the eerie, blue glow or ultraviolet light.  Day-glo posters of all sorts gleam at you from the walls.  A small but brilliant strobe light flashes from the corner.  Leering at you are several faces from the Sixties you feel you should recognize. Wait!  You have it.  Here are Jim Morrison and Jimi Hendrix.  They are smoking marijuana with a large hookah on a Persian rug.  Janis Joplin is in the corner drinking Jack Daniels with John Lennon.  You feel a pounding headache coming on from the cloying odor of incense.
+
+There is an open door to the west.
+
+> w
+[ Elfland                                             Score: 285  Moves: 121 ]
+There is a bier here, and the room is somberly lit with the light of thirteen tall, white candles.  The smoky, waxy smell reminds you perversely of the birthday parties you parents used to throw for you as a child.  The walls are lined with black silk, and the air in the room feels dead and still.  You try snapping your fingers, but the sound is muted and dull.  As you watch, six black robe-clad individuals enter the room carrying a coffin.  They place it on the bier, and leave the room.  Approaching the bier, you gaze into the coffin with some trepidation, but it does not contain a body.
+
+There is a door to the southwest.
+   There is a sticky piece of paper in the coffin.
+
+> sw
+[ Elfland                                             Score: 280  Moves: 122 ]
+This room is filled with musical instruments of every kind.  It is the Elfland Conservatory.  The gleaming instruments are placed in classes in the various parts of the room.  There are percussion instruments on the east wall, next to the woodwinds.  On the north wall are the brass instruments, and on the south wall are placed the strings.  There on the south wall you notice a single empty hook.  It appears to be the spot where a harp, identical in size to the very harp you are now carrying, should be hung.
+
+There is an arch to the south leading from the room.
+
+> hang harp
+[ Elfland                                             Score: 285  Moves: 123 ]
+Very good.  Your honesty has been rewarded.  You just received 10 points!
+
+> s
+[ Elfland                                             Score: 285  Moves: 124 ]
+This is the library of Elfland.  It is a gigantic room.  The walls are at least twenty feet high, and the room stretches away from you into some unguessable distance.  There are shelves covering every inch of wall space, and each shelf is neatly filled with volumes bound in leathers of every conceivable color. You notice that there is no dust on any of the surfaces in this room, including the book bindings.
+
+A casual inspection of some titles reveals a startling array of first editions by virtually every author you have ever heard of, and many that you haven't.
+
+There is a door to the southeast.
+
+> se
+[ Elfland                                             Score: 290  Moves: 125 ]
+You find yourself at the landing of a funicular, high up on the side of an snow
+clad mountain.  It is very cold here.  Looking down, you see the car far below
+you heading your way.  Several thousand feet down, you see many dark evergreen
+trees that cover the lower slopes of the mountain.  The car is quite close now.
+There is no one in it.  Creaking ominously, the car crunches to a stop in the
+frigid air.  It is absolutely quiet here.
+   There is a small flyer stuck to the window of the car.
+
+> get flyer
+[ Elfland                                             Score: 290  Moves: 126 ]
+You pick up the small flyer.
+
+> ruckelshaus
+[ Dim grotto                                          Score: 290  Moves: 127 ]
+You type the magic word, and the car door slides open silently.  The car is empty, so you sit wherever you please.  Swaying with the wind, the car moves down the cable with an occasional scraping sound.  The ride is uneventful, and you soon find yourself deposited back where you began your travels through Elfland.
+
+You are standing in a dim grotto.  What light there is comes down from the
+sloping passage up to the test pit to the east.  There is a path to the south.
+On the wall you see a small sign, with letters consisting of what appears to
+be dried blood.
+   There is a small sign here.
+
+> e
+[ Test Pit                                            Score: 290  Moves: 128 ]
+You are standing in a test pit.  It is very damp here, and the wiggling ends of worms protrude from the clayey pit walls.  In the western corner of the pit, there is a dark area.  Looking closer, you see that the shadows have hidden a small hole just big enough to crawl through.  There is nothing else of interest about this place.
+
+> u
+[ NPL site                                            Score: 290  Moves: 129 ]
+There is a test pit here.  A ladder leads down into the shadows.  There is some noisome, muddy water at the bottom.
+
+> sw
+[ NPL site                                            Score: 290  Moves: 130 ]
+The hazardous waste site stretches away from you in all directions.  There is a small grove of stunted pine trees with yellow needles nearby.  Some elderberries are growing in a clump at your feet.
+
+> sw
+[ NPL site                                            Score: 290  Moves: 131 ]
+This is the waste site proper.  I hope you are up-to-date in your health and safety training, you wouldn't want to be fined!  The ground is sporadically covered with grass, weeds, and gravel.  Here and there are patches of bare earth.  There are some straggly looking elderberry bushes on your right in front of the impenetrable forest.  The berries are not ripe yet, and are inedible.  The hazardous waste site stretches away from you to the north, south, and east.
+
+> s
+[ Clean zone                                          Score: 290  Moves: 132 ]
+This is the decontamination for operations on the hazardous waste site. Scattered here and there are barrels for containing contaminated disposable equipment.  There are several portable toilets here.  Off to one side is a tent that covers the eating area containing several tables and many chairs.  To the west is an impenetrable forest.  You can't go that way.  The hazardous waste site stretches away from you to the north and east.
+
+> s
+[ Staging area                                        Score: 290  Moves: 133 ]
+This is the staging area of the McArdle NPL site.  It consists of a 700 yard square of dusty gravel that crunches under your aching feet.  Directly to the east is an abandoned farm from which the site got its name.  Back in the early 1900's, the farm was owned by one Sean Michael McArdle.  Locally, the farm was famous for producing the area's best leeks.  Raspberries and blackberries were also produced.  The site is to the north.  There are no vehicles here now.
+
+> w
+[ Parking Lot                                         Score: 290  Moves: 134 ]
+You are standing in the parking lot of Vigilant Engineers, Inc.  The lot is filled with various and sundry expensive motor vehicles, most of them Swedish or Japanese.  Scattered here and there are boat trailers.  To the north is the office building, which looks a great deal like an electric razor.  Just peeping around the back of the building, you seen an expanse of water.  This is the corporate trout pond/wetland.  In front of the lot is a large, stone sign with bold black letters spelling the name of the firm.  Also inscribed on the sign is the motto of the company, E pluribus lucrum (money out of many).
+
+Your car is not here.  There is some broken glass in the parking space
+where you left it.  It looks to have been stolen, and that means you'll
+have to walk.  Too bad, but it is good for you, unless of course, you
+subscribe to the limited heartbeat theory.
+   There is a wrinkled piece of paper on the ground at your feet.
+
+> s
+[ U.S. Environmental Protection                       Score: 290  Moves: 135 ]
+You are standing in the parking lot of the U.S. EPA.  There are many cars here. As you watch, you see one man being robbed by what appears to be a ten-yearold, and a teenager running away with a woman's purse.  The entrance is to the south.
+
+> s
+[ Entrance - U.S. EPA                                 Score: 290  Moves: 136 ]
+You are standing in the entrance of the U.S. EPA.  There is a guard here with his feet up on his desk.  He is reading a copy of Al Gore's "Earth in the Balance" and chuckling.  Looking around, you see escalators to nowhere to the east and west.  They are running, but only up to dead ends at the top.  To the south, you see a grocery store with long lines of suited men and women waiting to buy lottery tickets, or check out videos.  There are doors to the north, southeast, and southwest.
+
+> show badge
+[ Entrance - U.S. EPA                                 Score: 290  Moves: 137 ]
+The guard glances your way.  You hold up your U.S. EPA badge, and he casually waves you past his desk and goes back to his reading.
+
+The guard has waved you by, so you are free to enter the U.S. EPA.
+
+There are doors to the north, southeast, and southwest.
+
+> se
+[ USEPA                                               Score: 290  Moves: 138 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.
+
+> ne
+[ USEPA                                               Score: 290  Moves: 139 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.
+
+> e
+[ USEPA                                               Score: 290  Moves: 140 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.
+
+> se
+[ USEPA                                               Score: 290  Moves: 141 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.
+
+> s
+[ USEPA                                               Score: 290  Moves: 142 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.
+
+> s
+[ USEPA                                               Score: 290  Moves: 143 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.  There is a door to the south.
+
+> s
+[ USEPA                                               Score: 290  Moves: 144 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.
+
+> s
+[ USEPA                                               Score: 290  Moves: 145 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.  There is a door to the southeast.
+
+> w
+[ USEPA                                               Score: 290  Moves: 146 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.  There are doors to the north and south.
+
+> w
+[ USEPA                                               Score: 290  Moves: 147 ]
+You are standing in a long, winding corridor.  It is dimly lit.  The paint on the walls is a dingy off-white.  The flickering phosphorescent lights give the hallway a headachy surreal look.  There is a door to the south.
+
+> s
+[ USEPA                                               Score: 290  Moves: 148 ]
+You are standing in a long, narrow, straight corridor.  It is dimly lit, and the walls are a bilious green color.
+
+> s
+[ USEPA                                               Score: 290  Moves: 149 ]
+You are standing in a long, narrow, straight corridor.  It is dimly lit, and the walls are a bilious green color.  There is a door to the east.  It is marked "This way to the egress."
+
+> s
+[ USEPA                                               Score: 290  Moves: 150 ]
+You are standing at the end of a long, narrow, straight corridor.  It is dimly lit, and the walls are a bilious green color.  There is a door directly to the south.
+
+> s
+[ NORTH 126                                           Score: 290  Moves: 151 ]
+You have entered a large circular room with many doors.  This room is very brightly lit after the dismal corridor, and you must wait several minutes for your eyes to adjust to the brightness.  Starting from the northwest, the doors are labelled OSWER, OPP, OTS, EARTH, AIR, FIRE, AND WATER, in that order.  You have come to the heart of environmentalism in the United States. This is the sanctum sanctorum of that most august body, the United States Environmental Protection Agency.  Overcome with dread, you put off thy shoes from thy feet.
+
+> nw
+[ Office of Solid Waste and Emer                      Score: 290  Moves: 152 ]
+This is the war room of the U.S. EPA.  It is here that away teams are stationed in full readiness to rush off to remediate environmental problems of immediate concern.  Several teams are here at present, dressed in full battle outfits of camouflaged Tyvek suits.  They are wearing full-face respirators, and are equipped with the very latest in environmental remediation tools.
+
+There is a door to the northwest sporting a sign which says "Type the WORD to enter."
+
+> excalibur
+[ Comprehensive Environmental Re                      Score: 290  Moves: 153 ]
+You type the magic word, Excalibur, and the door opens silently.  With some trepidation, you enter the room.
+
+This room is filled with computer terminals.  They are all connected to the Air Toxics database filled with the industrial emissions data gathered under the Right to Know legislation.  There are no human beings present.  You have an uneasy feeling in this place, as though something evil is present, although you see nothing amiss.  You are just about to leave, when the air shimmers over in the corner of the room.  The phenomenon reminds you of the beaming process in Star Trek.
+
+   Suddenly, HE is here.  The Fool!
+
+> throw water
+
+The Fool snarls in frustation when he sees the piece of the true cross around your neck.  He backs away toward the table on which lies the Feasibility Study.  Before he can grab it and disappear, you toss the holy water at him. He screams in dismay as he is temporarily immobilized by the sanctified substance.  Taking advantage of his discomfiture, you dart around him, and grab the document.
+
+You have triumphed over the forces of chaos and waste.  Once again, the world is safe for little children, flowers, and harp seals.  Your heroic quest will become the stuff of legend.  Yea, even unto the penultimate generation, your name will be spoken with reverence and awe.
+
+A crowd of cheering little people, having discarded their shovels, issue forth from the walls.  They hoist you up on their tiny shoulders, and carry you off. As they go, they break into another chorus and what must be their favorite song (you have heard it before!).  It sounds like this:
+
+          Ding, dong, the waste is gone.
+          Ding, dong, the toxic waste is gone.
+
+They sing this repeatedly until your headache is quite pronounced.  In spite of this, however, you feel pretty good.  You wonder where they are taking you. As you go, you notice three individuals, one dressed in a Tyvek suit, one in a three-piece suit, and one wearing coveralls.  They sit with their heads bowed, weeping.
+
+Just when you think maybe the little men will never put you down, you notice you are approaching the seaside.  Lo and behold, the little critters have brought you to the Virgin Islands.  One month off here among the waves and scantily-clad and aromatically oiled bodies is your reward for a job well-done.
+
+[ Comprehensive Environmental Re                      Score: 390  Moves: 153 ]
+***** You have won! *****
+
+Your score is 390 (out of 410 possible). You have visited 97 locations (out of 169 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

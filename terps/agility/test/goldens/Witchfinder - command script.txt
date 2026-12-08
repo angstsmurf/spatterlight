@@ -1,0 +1,14 @@
+# Partial: opening only (locket to the Queen, then the King sets the quest).
+
+x
+n
+n
+look under bushes
+get locket
+s
+s
+push button
+e
+give locket to queen
+tell king
+score

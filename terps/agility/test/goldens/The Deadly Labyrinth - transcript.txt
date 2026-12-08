@@ -1,0 +1,1354 @@
+
+Loading game...
+
+                      Welcome to the Deadly Labyrinth
+
+                   Written by Frank West, copyright 1991
+
+                Inspired by the Death Gate Cycle, written by
+                       Margaret Weis & Tracy Hickman
+
+        This game may be distributed freely, but please, no changes.
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Centuries ago, we ruled the galaxy - as was right and proper for a race of our strength.  But the Enemies came and sundered our world, throwing us into this prison called the Labyrinth, in the vain hope that time and suffering would dampen our ambitions and selfish natures.  But somehow those who were to monitor the Labyrinth to keep its magic under control have disappeared. No longer is this merely a tortuous prison - now it a very deadly one.  The prison has gained a life of its own, and it knows only one rule - that of survival, and we are its chief threat.  After the Enemies abandoned us, the Labyrinth, driven by its fear and hatred of us, turned deadly.  Through centuries of struggle, many of the twisted puzzles and paths through the Labyrinth have been solved - but only by those strong enough and clever enough to beat it at its own game.  One has gone before and completely escaped the Labyrinth.  Only the Forerunner is strong enough to actually return to the Labyrinth and help those still struggling.  But even his help is limited and often thwarted by the forces at work in the Deadly Labyrinth.
+
+[Press any key...]
+
+[ Bottom of cliff                                         Score: 0  Moves: 0 ]
+The passage through the gate was more disorienting than normal, however there is no time to rest as you quickly scan the area for danger.  Unfortunately this gate did not pass any of your painfully gathered weapons and supplies. Once again you are alone with nothing but your wits to battle the traps set by the Enemies.  As the gate slowly fades to a dull black, you realize that there is no going back, you have to fight your way through the last nine gates - or die in the attempt!
+
+This is the bottom of a large, shear cliff.  Carved in the face         \|/
+of the cliff is the gate you used to arrive here.  As is usual,         - -
+it is a one-way gate and completely inactive from this side.  In
+front of you is a dry, dusty valley.
+
+> e
+[ Bottom of cliff                                        Score: 50  Moves: 1 ]
+This is the bottom of a large, shear cliff.  In front of you            \|/
+is a dry, dusty valley.                                                 - -
+
+> e
+[ Bottom of cliff                                        Score: 49  Moves: 2 ]
+This is the bottom of a large, shear cliff.  In front of you            \|
+is a dry, dusty valley.  To the east the sand is too soft to          U -
+walk through.  In the face of the cliff is a very narrow ledge          /
+leading upward.
+
+> u
+[ Top of ledge                                           Score: 48  Moves: 3 ]
+The ledge has narrowed down too far to be able to climb any more.         /
+You rest on a narrow lip of rock, just barely wide enough to stand        - D
+on.  From here you can look out over the entire valley.  Off to the
+west are three pools of water and further on a strange tree can be
+seen.  The entire area seems strangely empty - there are no creatures
+visible anywhere - although that does not mean that there are not
+dangerous animals hiding, waiting for you to make a single mistake.
+   There is an old, wooden staff here.
+
+> get staff
+[ Top of ledge                                           Score: 47  Moves: 4 ]
+You pick up the wooden staff.
+
+> d
+[ Bottom of cliff                                        Score: 46  Moves: 5 ]
+This is the bottom of a large, shear cliff.  In front of you            \|
+is a dry, dusty valley.  To the east the sand is too soft to          U -
+walk through.  In the face of the cliff is a very narrow ledge          /
+leading upward.
+
+> nw
+[ Water hole                                             Score: 44  Moves: 6 ]
+There is a large pool here.  The water is somewhat murky, with some     \|/
+odd shapes floating below the surface.  Around the banks of the pool    - -
+are several piles of bones.                                             /|\
+   There is an old, leather bag here.
+
+> get bag
+[ Water hole                                             Score: 43  Moves: 7 ]
+You pick up the empty bag.
+
+> nw
+[ Water hole                                             Score: 42  Moves: 8 ]
+There is a large pool here.  The water is looks cool and refreshing.    \|/
+It is clear enough to see a few fish in the shallows.  There are a      - -
+few plants growing around the banks with some game trails leading to    /|\
+the water.
+
+> fill bag
+[ Water hole                                             Score: 41  Moves: 9 ]
+The water bag is now full of water.
+
+> w
+[ Strange tree                                          Score: 41  Moves: 10 ]
+A strange tree grows here!  It is a massive stand with a girth much     \|/
+larger than your arms can encircle.  It is a dull black color with      - -
+hard metallic-like foliage.  Far up in the tree several fruit can be    /|\
+seen, although from the bones laying around the tree, it is fair to
+say that they are probably poisonous.  Also there are several small
+craters around the tree, but you cannot determine how they were
+formed.
+
+> climb tree
+[ Top of tree                                           Score: 41  Moves: 11 ]
+The tree branches are so thick, that you cannot make any further
+progress.  This small hallow in the midst of the thick black                D
+branches forms a comfortable nest, where you can stop and rest awhile.
+   There is a large, wide piece of fruit here.
+   There is a large, long piece of fruit here.
+   There is a small piece of fruit here.
+
+> get all
+[ Top of tree                                           Score: 40  Moves: 12 ]
+You pick up the wide fruit.
+You pick up the long fruit.
+You pick up the small fruit.
+
+> d
+[ Strange tree                                          Score: 40  Moves: 13 ]
+A strange tree grows here!  It is a massive stand with a girth much     \|/
+larger than your arms can encircle.  It is a dull black color with      - -
+hard metallic-like foliage.  Far up in the tree several fruit can be    /|\
+seen, although from the bones laying around the tree, it is fair to
+say that they are probably poisonous.  Also there are several small
+craters around the tree, but you cannot determine how they were
+formed.
+
+> ne
+[ End of ravine                                         Score: 40  Moves: 14 ]
+This is a vast area of empty sand.  The blazing sun makes it            \|/
+difficult to see the paths through the sand dunes.  The area            - - D
+is completely desolate - luckily for you!  To the southeast a           /|\
+small ravine begins.
+
+> se
+[ In the ravine                                         Score: 40  Moves: 15 ]
+The sides of the ravine are too steep to climb.  There is a large       \
+pile of rocks on the east side.
+                                                                          \
+
+> throw wide fruit at rocks
+[ In the ravine                                         Score: 40  Moves: 16 ]
+The fruit hits the rocks and explodes, creating a small hole that is almost large enough to climb into.
+
+> throw long fruit at rocks
+[ In the ravine                                         Score: 40  Moves: 17 ]
+The fruit hits the rocks and explodes, enlarging the hole enough to climb into.
+
+> climb rocks
+[ Cave entrance                                         Score: 39  Moves: 18 ]
+The cave is very small here, you have to squat down to move.  From
+behind you the daylight is sufficient to show the path forward, and     - -
+there seems to be a flickering light ahead.
+
+> e
+[ In the cave                                           Score: 39  Moves: 19 ]
+The cave opens up into a magnificent chamber, almost too large to
+see across.  But you are drawn immediately to the south wall, which     -
+contains a gate!  This gate is a simple arch, large enough to walk
+upright through, but where the field should be shimmering to indicate
+an active gate, this one is a dull black color.  Even worse, it is
+obvious that the gate is protected by a magic field.  The light in
+the room is coming from a large candle in front of the gate.  It is
+carved with a variety of swirls, spirals, and other figures, most of
+which are unknown to you.
+
+> pour water on candle
+[ In the cave                                           Score: 39  Moves: 20 ]
+With a small sizzle and a flash of smoke, the candle goes out.  By the daylight coming through the cave entrance, you can still see the gate, which while still black, now shows a small hole that is an intricate, figure eight type shape.
+
+> put staff in hole
+[ In the sinister maze                                  Score: 39  Moves: 21 ]
+As you turn the staff in the hole, the gate flickers to life.  Stepping through, you experience the same dizziness as before, but this time much more severe.  As you watch in amazement, tattoos begin appearing on your left arm. As the swirls and designs solidify, you recognize the spell for  casting lightning, as well as strength and protection (for the left arm only!).
+
+A dim, misty tunnel with several branching passageways greets you.      \|/
+There is barely enough light so see the tunnels and even that light     - -
+is distorted by the mist that swirls around, almost up to your knees.
+The gate behind you is the cold black metal of an inactive gate,
+assuring you that there is no way back.  Just above the gate,
+someone has scratched the word, "SINISTER".
+
+> w
+[ In the sinister maze                                  Score: 39  Moves: 22 ]
+A dim, misty tunnel with several branching passageways greets you.      \|/
+There is barely enough light so see the tunnels and even that light     - -
+is distorted by the mist that swirls around, almost up to your knees.    |\
+
+> w
+[ In the sinister maze                                  Score: 39  Moves: 23 ]
+A dim, misty tunnel with several branching passageways greets you.      \|/
+There is barely enough light so see the tunnels and even that light       -
+is distorted by the mist that swirls around, almost up to your knees.    |\
+   There is a pack of travel rations here.
+   There is a large snake here.
+
+> throw small fruit at snake
+[ In the sinister maze                                  Score: 38  Moves: 24 ]
+The grenade hit the snake dead on!
+It exploded with such force that the snake was blasted to pieces.  As you watch each piece slowly melts and is absorbed into the ground.
+
+> get foodpouch
+[ In the sinister maze                                  Score: 38  Moves: 25 ]
+You pick up the leather foodpouch.
+
+> open foodpouch
+[ In the sinister maze                                  Score: 38  Moves: 26 ]
+You have opened the foodpouch.
+Inside, you see the following:
+   dried food
+
+> nw
+[ In the sinister maze                                  Score: 39  Moves: 27 ]
+A dim, misty tunnel with several branching passageways greets you.      \|/
+There is barely enough light so see the tunnels and even that light     - -
+is distorted by the mist that swirls around, almost up to your knees.    |\
+
+> w
+[ In the sinister maze                                  Score: 40  Moves: 28 ]
+A dim, misty tunnel with several branching passageways greets you.       |/
+There is barely enough light so see the tunnels and even that light       -
+is distorted by the mist that swirls around, almost up to your knees.    |\
+
+> n
+[ In the sinister maze                                  Score: 41  Moves: 29 ]
+A dim, misty tunnel with several branching passageways greets you.      \|/
+There is barely enough light so see the tunnels and even that light     - -
+is distorted by the mist that swirls around, almost up to your knees.    |\
+
+> w
+[ In the sinister maze                                  Score: 42  Moves: 30 ]
+A dim, misty tunnel with several branching passageways greets you.      \|/
+There is barely enough light so see the tunnels and even that light     - -
+is distorted by the mist that swirls around, almost up to your knees.    |\
+
+> w
+[ In the sinister maze                                  Score: 43  Moves: 31 ]
+A dim, misty tunnel with several branching passageways greets you.      \|/
+There is barely enough light so see the tunnels and even that light       -
+is distorted by the mist that swirls around, almost up to your knees.    |\
+
+> nw
+[ At the gate to Level 3                                Score: 44  Moves: 32 ]
+The small passageway opens out into a large circular room, with
+swirls of mist obscuring the floor.  There are two gates here, both       -
+apparently active and to all appearances identical.
+   There is a large gate on your left.
+   There is a large gate on your right.
+
+> enter left
+[ Top of the rise                                       Score: 45  Moves: 33 ]
+As easily as stepping through an open doorway, you pass from the dark, misty cavern into bright sunshine.  Glancing down you notice that your right arm is now covered with tattoos similar to those on your left arm.  In addition to strength and protection, you recognize the signia for casting a zone of freezing cold temperature (CAST FREEZE).
+
+At the top of a slight grassy hill is a large metal archway, holding    \|/
+an inactive gate.  The black metal is completely covered with cryptic   - -
+carvings, whose meanings you can almost grasp.  However there does       |\
+not seem to be any way to activate the gate from this side.  To the
+west you can hear a large river.  To the north the grassy plain seems
+to come to an abrupt end.
+   There is a large gate in a black metal archway here.
+
+> n
+[ Top of the cliff                                      Score: 46  Moves: 34 ]
+You are standing on the top of a large cliff.  To the west a river       |
+blocks your path.  There is a small trail to the north leading down     - - D
+the cliff face.  From here you can see a small lake to the north,       /|\
+caused by a rock dam on the east side of the lake.
+   There is a large rock here.
+
+> push rock
+[ Top of the cliff                                      Score: 47  Moves: 35 ]
+As you push on the rock, it starts to roll down the path.  Gathering speed, it hits the log with a tremendous crash.  The log causes several more rocks to break free, and they all hurtle downward.  As the rocks crash down the cliff, several hit the dam at the east end of the lake, causing all of them to continue down the hill.  Soon the lake has drained almost completely, and instead there is a river flowing at the base of the cliff.
+
+You are standing on the top of a large cliff.  To the west a river       |
+blocks your path.  There is a small trail to the north leading down     - - D
+the cliff face.  From here you can see a small lake to the north,       /|\
+caused by a rock dam on the east side of the lake.
+
+> d
+[ Halfway down                                          Score: 48  Moves: 36 ]
+The path winds its way down the steep cliff.  It is narrow enough        |
+that you have to hug the cliff and move very slowly - one false move        D
+and it's a long way down!  Three paths come together here, but only     /|\
+one continues on down.
+
+> d
+[ Bottom of path                                        Score: 49  Moves: 37 ]
+The entire path is now accessible, although somewhat slippery where      |
+the moss still covers it.  At the bottom of the cliff, the path ends  U
+at the river, with no way to cross.
+   There is a red stone tablet here.
+   There is a huge alligator coming out of the river.
+
+> get red stone
+[ Bottom of path                                        Score: 50  Moves: 38 ]
+You pick up the red stone.
+
+> u
+[ Halfway down                                          Score: 51  Moves: 39 ]
+The path winds its way down the steep cliff.  It is narrow enough        |
+that you have to hug the cliff and move very slowly - one false move        D
+and it's a long way down!  Three paths come together here, but only     /|\
+one continues on down.
+
+> s
+[ Top of the cliff                                      Score: 52  Moves: 40 ]
+You are standing on the top of a large cliff.  To the west a river       |
+blocks your path.  There is a small trail to the north leading down     - - D
+the cliff face.  From here you can see a small lake to the north,       /|\
+caused by a rock dam on the east side of the lake.
+
+> s
+[ Top of the rise                                       Score: 53  Moves: 41 ]
+At the top of a slight grassy hill is a large metal archway, holding    \|/
+an inactive gate.  The black metal is completely covered with cryptic   - -
+carvings, whose meanings you can almost grasp.  However there does       |\
+not seem to be any way to activate the gate from this side.  To the
+west you can hear a large river.  To the north the grassy plain seems
+to come to an abrupt end.
+   There is a large gate in a black metal archway here.
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 54  Moves: 42 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 55  Moves: 43 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 56  Moves: 44 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 57  Moves: 45 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 58  Moves: 46 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 59  Moves: 47 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 60  Moves: 48 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 61  Moves: 49 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 62  Moves: 50 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 63  Moves: 51 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 64  Moves: 52 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 65  Moves: 53 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 66  Moves: 54 ]
+Time passes...
+
+> z
+[z -> wait]
+[ Top of the rise                                       Score: 67  Moves: 55 ]
+Time passes...
+
+> e
+[ Following the hill                                    Score: 68  Moves: 56 ]
+You are on top of a gently sloping, grassy hill.  There is nothing       |
+distinguishable about it, although you can see a drop-off to the        - -
+north.                                                                  /|
+
+> s
+[ Following the hill                                    Score: 69  Moves: 57 ]
+You are on top of a gently sloping, grassy hill.  There is nothing      \|/
+distinguishable about it, although you can see a drop-off to the        -
+north.                                                                   |
+
+> s
+[ Following the hill                                    Score: 70  Moves: 58 ]
+You are on top of a gently sloping, grassy hill.  There is nothing      \|
+distinguishable about it, although you can see a drop-off to the
+north.
+   There is a gray stone tablet here.
+
+> get gray stone
+[ Following the hill                                    Score: 70  Moves: 59 ]
+You pick up the gray stone.
+
+> n
+[ Following the hill                                    Score: 70  Moves: 60 ]
+You are on top of a gently sloping, grassy hill.  There is nothing      \|/
+distinguishable about it, although you can see a drop-off to the        -
+north.                                                                   |
+
+> ne
+[ Bottom of pit                                         Score: 70  Moves: 61 ]
+There is a deep pit here, and while you try, you cannot quite see to the bottom.  But the ground by the pit is too soft and starts to give way.  As you slide down in a cloud of dust and rocks, you use your magically protected arms to slow you down as much as possible. Still with the dirt in your eyes and mouth, you cannot see what is happening, as you tumble further down.
+
+Weakly you stand and take stock of yourself.  Luckily, while quite shaken, you are otherwise all right.
+
+You are standing in the bottom of a pit at least five meters deep,        /
+and a little too wide to try to climb (you already discovered that        -
+the sides cannot be climbed!).  To the east, it opens up somewhat,
+and there are two caves, one east, and one northeast, both of which
+are large enough to enter.  There is a large clump of bamboo growing
+between the two caves.  One of the stalks is two meters high!
+   There is a tall stalk of bamboo here.
+
+> get bamboo
+[ Bottom of pit                                         Score: 70  Moves: 62 ]
+The bamboo is extremely hard material, and normally could not be picked without any tools.  However your arms are now strong enough that you can manage to break this piece off.
+
+> e
+[ Inside the cave                                       Score: 70  Moves: 63 ]
+This is a dark hole carved out of solid rock.  The walls are very        |
+smooth and completely featureless.  The ground has been pack hard       -
+from a lot of traffic.  The cave continues on to the north.
+   There is a pile of spider web here.
+
+> get web
+[ Inside the cave                                       Score: 70  Moves: 64 ]
+You pick up the spider web.
+
+> n
+[ Inside the cave                                       Score: 70  Moves: 65 ]
+This is a dark hole carved out of solid rock.  The walls are very
+smooth and completely featureless.  The ground has been pack hard
+from a lot of traffic.  The cave continues on to the south.             /|
+   There is a green stone tablet here.
+   There is a giant spider here.
+
+> get green stone
+[ Inside the cave                                       Score: 70  Moves: 66 ]
+You pick up the green stone.
+
+> throw freeze at spider
+[ Inside the cave                                       Score: 55  Moves: 67 ]
+As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider. The spider received 42 damage points, its remaining total is 58.
+
+> throw freeze at spider
+[ Inside the cave                                       Score: 41  Moves: 68 ]
+As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider. The spider received 33 damage points, its remaining total is 25.
+
+> throw freeze at spider
+[ Inside the cave                                       Score: 27  Moves: 69 ]
+As you bend you elbow to complete the spell circle, the tattoo glows blue and a burst of freezing cold leaps forth striking the spider. The spider received 41 damage points, its remaining total is -16.
+
+The freeze spell struck the weakened spider with dire consequences.  It is frozen solid and slowly cracks apart.  As you watch each piece slowly melts and is absorbed into the ground.
+
+> sw
+[ Bottom of pit                                         Score: 28  Moves: 70 ]
+You are standing in the bottom of a pit at least five meters deep,        /
+and a little too wide to try to climb (you already discovered that        -
+the sides cannot be climbed!).  To the east, it opens up somewhat,
+and there are two caves, one east, and one northeast, both of which
+are large enough to enter.  There is a large clump of bamboo growing
+between the two caves.  One of the stalks is two meters high!
+
+> tie web to bamboo
+[ Bottom of pit                                         Score: 29  Moves: 71 ]
+The web is now securely tied to the piece of bamboo.
+
+> throw bamboo
+[ Bottom of pit                                         Score: 30  Moves: 72 ]
+The bamboo sails high over your head and catches on the top edges of the pit!  Testing the web that is now hanging down, you see that it can easily support your weight.
+
+> climb web
+[ Top of pit                                            Score: 31  Moves: 73 ]
+Climbing the rope hand over hand is remarkably easy with your enhanced strength, however the creaking from the bamboo makes you a little nervous. You scramble over the edge of the pit, just as the bamboo works free and falls to the bottom of the pit.
+
+What is worse is that in the scramble up, your waterbag brushed against some sharp rocks, and is now more full of holes than water!
+
+There is a deep pit here, and while you try, you cannot quite see
+to the bottom.  But the ground by the pit is very soft and you know     -
+better than to get to close.                                            /|
+
+> s
+[ Following the hill                                    Score: 30  Moves: 74 ]
+You are on top of a gently sloping, grassy hill.  There is nothing      \|/
+distinguishable about it, although you can see a drop-off to the        -
+north.                                                                   |
+
+> w
+[ At the entrance to the cave                           Score: 29  Moves: 75 ]
+To the south of you is a large cave.  The entrance to the cave seems    \|/
+to be covered by a shimmering curtain of energy.  As you watch, the       -
+the curtain gradually changes color, at first red, then green, and       |
+finally gray.
+   There is a giant worm, sleeping in front of the cave.
+
+> drop foodpouch
+[ At the entrance to the cave                           Score: 28  Moves: 76 ]
+You drop the foodpouch.
+
+The return home spell begins to glow red, and the foodpouch slowly fades away.
+
+> s
+[ At the fourth gate!                                   Score: 27  Moves: 77 ]
+As you walk through the energy curtain, the three stone tablets fly into the air ahead of you.  As each stone passes through the curtain, the colors on the curtain flash wildly for a brief moment, and then settle back down, so that the curtain displays its normal colors.  Each tablet however is compressed into a small stone, which flies through the entrance of the cave.
+
+The energy curtain is to the north, and by its flickering lights you     |
+can make out the details of the somewhat plain cavern.  It is just
+large enough to hold three gates, one red, one blue, and one green.
+All three are obviously activated, but other than the color, there is
+no way to tell them apart.
+   There is a large blue gate here.
+   There is a large green gate here.
+   There is a large red gate here.
+   There is a small gray rock here.
+   There is a small red rock here.
+   There is a small green rock here.
+
+> enter blue
+[ In the unique maze                                    Score: 26  Moves: 78 ]
+Stepping through the gate, you pass from the small, dark cavern into a bright, but cold light.  Glancing down you notice that the front of your left leg is now covered with tattoos.  In addition to strength and protection, you recognize the signia for creating water.
+
+A bright, damp stone room with several branching passageways greets     \|/
+you.  Stone bricks, half a meter square, were used to make the room.    - -
+Most of them are of a common gray material, but a few glow with a
+bright white light, providing a stark, cold illumination.  The chill
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling. The gate behind you is the cold black metal
+of an inactive gate, assuring you that there is no way back.  Just
+above the gate, someone has scratched the word, "UNIQUE".
+
+> w
+[ In the unique maze                                    Score: 26  Moves: 79 ]
+Stone bricks, half a meter square, were used to make this room.          |/
+Most of them are of a common gray material, but a few glow with a
+bright white light, providing a stark, cold illumination.  The chill
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> n
+[ In the unique maze                                    Score: 25  Moves: 80 ]
+Stone bricks, half a meter square, were used to make this room.         \|
+Most of them are of a common gray material, but a few glow with a         -
+bright white light, providing a stark, cold illumination.  The chill    /|
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> n
+[ In the unique maze                                    Score: 25  Moves: 81 ]
+Stone bricks, half a meter square, were used to make this room.          |/
+Most of them are of a common gray material, but a few glow with a
+bright white light, providing a stark, cold illumination.  The chill     |
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> n
+[ In the unique maze                                    Score: 25  Moves: 82 ]
+Stone bricks, half a meter square, were used to make this room.         \ /
+Most of them are of a common gray material, but a few glow with a         -
+bright white light, providing a stark, cold illumination.  The chill     |
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> e
+[ In the unique maze                                    Score: 25  Moves: 83 ]
+Stone bricks, half a meter square, were used to make this room.         \
+Most of them are of a common gray material, but a few glow with a       -
+bright white light, providing a stark, cold illumination.  The chill     |
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> nw
+[ In the unique maze                                    Score: 25  Moves: 84 ]
+Stone bricks, half a meter square, were used to make this room.          |/
+Most of them are of a common gray material, but a few glow with a       -
+bright white light, providing a stark, cold illumination.  The chill    /|\
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> ne
+[ In the unique maze                                    Score: 25  Moves: 85 ]
+Stone bricks, half a meter square, were used to make this room.         \ /
+Most of them are of a common gray material, but a few glow with a       - -
+bright white light, providing a stark, cold illumination.  The chill    /|
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> s
+[ In the unique maze                                    Score: 24  Moves: 86 ]
+Stone bricks, half a meter square, were used to make this room.          |/
+Most of them are of a common gray material, but a few glow with a       -
+bright white light, providing a stark, cold illumination.  The chill      \
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+> n
+[ In the unique maze                                    Score: 24  Moves: 87 ]
+Stone bricks, half a meter square, were used to make this room.          |
+Most of them are of a common gray material, but a few glow with a
+bright white light, providing a stark, cold illumination.  The chill
+in the room and the smoothness of the stones give each of them a
+clammy, slippery feeling.
+
+On the south wall is a deactivated gate and a figure-eight shaped hole!
+
+> put staff in hole
+[ Passing through the fifth gate                        Score: 24  Moves: 88 ]
+As you turn the staff in the hole, the gate flickers to life.  Stepping through, you experience the same dizziness as before, but by now you are getting used to it.  As you watch, the tattoos begin appearing - this time on the front of your right leg.  As the swirls and designs solidify, you recognize the spell for creating food, as well as strength and protection.
+
+A broad plain stretches before you, with a bright burning sun beating   \
+down.  The only thing to break up the monotony of this desert is a      -
+hazy structure to the west.  Behind you is the flat black surface       /
+of a deactivated gate.
+
+> w
+[ Following the wall                                    Score: 25  Moves: 89 ]
+To the west is a wall made of sturdy saplings, lashed together and      \|
+buried deep in the sandy ground.  The tops of each piece is at least      -
+4 meters high and sharpened carefully.  Additionally from the           /|
+discoloring on the point, it looks as if a poison has been applied.
+
+> sw
+[ Following the wall                                    Score: 26  Moves: 90 ]
+To the north is a wall made of sturdy saplings, lashed together and     \|/
+buried deep in the sandy ground.  The tops of each piece is at least    - -
+4 meters high and sharpened carefully.  Additionally from the
+discoloring on the point, it looks as if a poison has been applied.
+There is a door in the wall here, with a figure-eight shaped hole in
+the middle.
+
+> put staff in hole
+[ Following the wall                                    Score: 27  Moves: 91 ]
+The door is unlocked and swings open.
+
+> n
+[ In the settlement                                     Score: 28  Moves: 92 ]
+This is a crude settlement, built by a people more concerned with       \|/
+security than comfort.  In front of you is a tent made from the
+fur of a large, dark animal.                                             |
+
+> nw
+[ In the settlement                                     Score: 29  Moves: 93 ]
+This is a crude settlement, built by a people more concerned with         /
+security than comfort.  In front of you is a tent made from the           -
+fur of a large, dark animal.                                              \
+
+> in
+[ In the tent                                           Score: 30  Moves: 94 ]
+This is a very rough tent, with no luxuries whatsoever.  It was
+probably used for sleeping, but since everything has been removed,
+it is hard to be sure.                                                   |
+   There is a small compass here.
+
+> get compass
+[ In the tent                                           Score: 31  Moves: 95 ]
+You pick up the magic compass.
+
+> out
+[ In the settlement                                     Score: 32  Moves: 96 ]
+This is a crude settlement, built by a people more concerned with         /
+security than comfort.  In front of you is a tent made from the           -
+fur of a large, dark animal.                                              \
+
+> e
+[ In the settlement                                     Score: 33  Moves: 97 ]
+This is a crude settlement, built by a people more concerned with        |
+security than comfort.  In front of you is a tent made from the         - -
+fur of a large, dark animal.                                             |
+
+> in
+[ In the tent                                           Score: 34  Moves: 98 ]
+This is the largest tent in the village, possibly used for
+ceremonies.  There is a shrine in the back corner, holding a large
+book.  The book is chained to the shrine and cannot be removed.  Even    |
+if it could be, both it and the shrine are too large to carry around
+(especially while trying to escape).  The shrine is a simple wooden
+pillar, carved into a smooth cylinder.  In contrast the book is very
+elaborate, with gold engravings and clasps, and leather bindings and
+covers.
+
+> read book
+[ In the tent                                           Score: 35  Moves: 99 ]
+The final page of the book is more recent then the others, and the printing rather then being engraved into the page, has been scratched on some of which was done so quickly as to be illegible.
+
+     No time for a full text, must hurry before the .... find me
+  dangers are everywhere, be ever vigilant, give trust carefully,
+  if help is needed you can depend upon  .........
+
+I have produced a compass that should show the safest path through the rest of the labyrinth, if my enemies have not perverted it.  To be doubly sure, I laid a magic path outside the walls - the compass readings will be true there even if the compass was tampered with by the ..... or even the ....
+
+     Be careful of traps and counterfeits ......  mirror images ...
+  there is a safe gate to the next level located ...... ...
+  I have marked it with the sign for Forerunner - hopefully
+  the ..... will not remove the markings or .........
+  ....... ............ ... ... ........... ..... ...
+
+The remainder of the text cannot be made out.
+
+> out
+[ In the settlement                                    Score: 36  Moves: 100 ]
+This is a crude settlement, built by a people more concerned with        |
+security than comfort.  In front of you is a tent made from the         - -
+fur of a large, dark animal.                                             |
+
+> s
+[ In the settlement                                    Score: 37  Moves: 101 ]
+This is a crude settlement, built by a people more concerned with       \|/
+security than comfort.  In front of you is a tent made from the
+fur of a large, dark animal.                                             |
+
+> s
+[ Following the wall                                   Score: 38  Moves: 102 ]
+To the north is a wall made of sturdy saplings, lashed together and     \|/
+buried deep in the sandy ground.  The tops of each piece is at least    - -
+4 meters high and sharpened carefully.  Additionally from the
+discoloring on the point, it looks as if a poison has been applied.
+There is a door in the wall here, with a figure-eight shaped hole in
+the middle.
+
+> nw
+[ Following the wall                                   Score: 39  Moves: 103 ]
+To the east is a wall made of sturdy saplings, lashed together and       |/
+buried deep in the sandy ground.  The tops of each piece is at least
+4 meters high and sharpened carefully.  Additionally from the            |\
+discoloring on the point, it looks as if a poison has been applied.
+
+> n
+[ In the desert                                        Score: 40  Moves: 104 ]
+This is a featureless desert.  With the sun beating down, each sand     \|/
+dune blurs into strange wavy shapes.  To the southeast you can almost   - -
+make out a structure of some kind, but there is no way to go that       /|
+direction.
+   There is a huge scorpion here.
+
+> nw
+[ In the desert                                        Score: 41  Moves: 105 ]
+There is a large cliff here, with two gates that have been set into
+face of the cliff.  Both gates are active and appear to be almost
+identical.                                                                \
+   There is a large gate on your left.
+   There is a large gate on your right.
+
+> enter left
+[ In the cavernous maze                                Score: 42  Moves: 106 ]
+As easily as stepping through an open doorway, you pass from the bright sunshine into a dim cavern.  Glancing down you notice that the back of your left leg is now also covered with red and blue tattoos. In addition to strength and protection, you recognize the signia for detecting magic.
+
+You find yourself in a cramped tunnel, apparently formed from a          |
+lava flow.  The black deactivated gate is behind you, leaving only
+one exit available.  There is a message scratched above the gate
+but the only part you can decipher is:
+
+   ....... ....   .... count on your compass ..... .... ..
+
+Your new ability to detect magic shows a faint trace around the north exit.
+
+> n
+[ In the cavernous maze                                Score: 43  Moves: 107 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with three stalactites and stalagmites of    /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.  The flickering light, the
+rock columns, and the narrow passageways all make it difficult to
+see which ways the paths actually go.
+
+> e
+[ In the cavernous maze                                Score: 44  Moves: 108 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with twelve stalactites and stalagmites of   /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.  The flickering light, the
+rock columns, and the narrow passageways all make it difficult to
+see which ways the paths actually go.  You can detect magic around
+the exits to the north and southeast.
+
+> n
+[ In the cavernous maze                                Score: 45  Moves: 109 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with one stalactite and one broken           /|\
+stalagmite, both of various shades of red and orange, giving the
+room an almost fiery appearance, enhanced by the red glow coming from
+a river you can see far below in crevices in the floor.  You can
+detect magic around the southeast exit.
+
+> ne
+[ In the cavernous maze                                Score: 46  Moves: 110 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with twelve stalactites and stalagmites of   /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.  You can detect magic around
+the west and northwest exits.
+
+> n
+[ In the cavernous maze                                Score: 47  Moves: 111 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with ten stalactites and stalagmites and     /|\
+one broken column, all of various shades of red and orange, giving
+the room an almost fiery appearance, enhanced by the red glow coming
+from a river you can see far below in crevices in the floor.  You can
+detect magic around the northwest exit.
+
+> nw
+[ In the cavernous maze                                Score: 48  Moves: 112 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with nine stalactites and stalagmites of     /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.  You can detect magic around
+the north exit.
+
+> s
+[ In the cavernous maze                                Score: 49  Moves: 113 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with twelve stalactites and stalagmites of   /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.
+
+> n
+[ In the cavernous maze                                Score: 50  Moves: 114 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with nine stalactites and stalagmites of     /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.
+
+> w
+[ In the cavernous maze                                Score: 51  Moves: 115 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with six stalactites and stalagmites of      /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.  You can detect magic around
+the west exit.
+
+> s
+[ In the cavernous maze                                Score: 52  Moves: 116 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with four stalactites and stalagmites and    /|\
+one broken column, all of various shades of red and orange, giving
+the room an almost fiery appearance, enhanced by the red glow coming
+from a river you can see far below in crevices in the floor.  You can
+detect magic around the east, southeast, south, and southwest exits.
+
+> se
+[ In the cavernous maze                                Score: 53  Moves: 117 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with seven stalactites and stalagmites and   /|\
+one broken column, all of various shades of red and orange, giving
+the room an almost fiery appearance, enhanced by the red glow coming
+from a river you can see far below in crevices in the floor.  You can
+detect magic around the north and west exits.
+
+> sw
+[ In the cavernous maze                                Score: 54  Moves: 118 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with nine stalactites and stalagmites of     /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.  You can detect magic around
+the south exit.
+
+> w
+[ In the cavernous maze                                Score: 55  Moves: 119 ]
+This is a large volcanic cavern.  The dim lighting appears to be        \|/
+coming from the moss that occasionally grows on the walls.  You are     - -
+in an extremely large room with six stalactites and stalagmites of      /|\
+various shades of red and orange, giving the room an almost fiery
+appearance, enhanced by the red glow coming from a river you can
+see far below in crevices in the floor.  You can detect magic around
+the northeast exit.
+
+> s
+[ In the cavernous maze                                Score: 56  Moves: 120 ]
+This is a large volcanic cavern.  The dim lighting appears to be         |
+coming from the moss that occasionally grows on the walls.  You are
+in an extremely large room with no stalactites or stalagmites.
+The room has an almost fiery appearance, enhanced by the red glow
+coming from a river you can see far below in crevices in the floor.
+The gate to the next level is here!
+
+> enter gate
+[ Leaving the gate                                     Score: 57  Moves: 121 ]
+Stepping through the gate, you again experience the sever dizziness that sometimes accompanies the transition.  Glancing down you notice that the back of your right leg is now also covered with red and blue tattoos. In addition to strength and protection, you recognize the signia for casting fireballs.
+
+You find yourself in a metal tube, barely large enough to crawl
+through.  The black deactivated gate is behind you, and above it            D
+someone has scratched the word "three".  The only possible
+direction is down, which leads to a small dark hole with a faint
+trace of magic about it.  There is no way to tell how far you
+would fall upon entering the hole or if indeed you could survive
+the experience.
+
+> d
+[ In the maze of three's                               Score: 58  Moves: 122 ]
+This is a black, metallic room.  The shiny metal walls are completely    |/
+featureless, although the top, west, and south walls are a silver           D
+hue.  In the middle of the floor is a dark circle, probably leading       \
+to a different level.  With your enhanced senses, it is obvious that
+there is something magical about the circle.
+
+> n
+[ In the maze of three's                               Score: 59  Moves: 123 ]
+This is a black, metallic room.  The shiny metal walls are completely    |
+featureless, although the top and west walls are a silver hue.  In          D
+the middle of the floor is a dark circle, probably leading to a          |\
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> n
+[ In the maze of three's                               Score: 60  Moves: 124 ]
+This is a black, metallic room.  The shiny metal walls are completely
+featureless, although the top, west, and north walls are a silver         - D
+hue.  In the middle of the floor is a dark circle, probably leading      |\
+to a different level.  With your enhanced senses, it is obvious that
+there is something magical about the circle.
+
+> e
+[ In the maze of three's                               Score: 61  Moves: 125 ]
+This is a black, metallic room.  The shiny metal walls are completely
+featureless, although the top and north walls are a silver hue.  In     - - D
+the middle of the floor is a dark circle, probably leading to a         /
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> e
+[ In the maze of three's                               Score: 62  Moves: 126 ]
+This is a black, metallic room.  The shiny metal walls are completely
+featureless, although the top, east, and north walls are a silver       -   D
+hue.  In the middle of the floor is a dark circle, probably leading     /|
+to a different level.  With your enhanced senses, it is obvious that
+there is something magical about the circle.
+
+> s
+[ In the maze of three's                               Score: 63  Moves: 127 ]
+This is a black, metallic room.  The shiny metal walls are completely   \|
+featureless, although the top and east walls are a silver hue.  In          D
+the middle of the floor is a dark circle, probably leading to a          |
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> s
+[ In the maze of three's                               Score: 64  Moves: 128 ]
+This is a black, metallic room.  The shiny metal walls are completely   \|
+featureless, although the top, east, and south walls are a silver       -   D
+hue.  In the middle of the floor is a dark circle, probably leading
+to a different level.  With your enhanced senses, it is obvious that
+there is something magical about the circle.
+
+> w
+[ In the maze of three's                               Score: 65  Moves: 129 ]
+This is a black, metallic room.  The shiny metal walls are completely    |/
+featureless, although the top and south walls are a silver hue.  In       - D
+the middle of the floor is a dark circle, probably leading to a
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> d
+[ In the maze of three's                               Score: 66  Moves: 130 ]
+This is a black, metallic room. The shiny metal walls are completely      /
+featureless, although the north and west walls are a silver hue.  In        D
+the middle of the floor is a dark circle, probably leading to a          |\
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> s
+[ In the maze of three's                               Score: 67  Moves: 131 ]
+This is a black, metallic room. The shiny metal walls are completely     |/
+featureless, although the west wall is a silver hue.  In the middle         D
+of the floor is a dark circle, probably leading to a different level.    |
+With your enhanced senses, it is obvious that there is something
+magical about the circle.
+
+> s
+[ In the maze of three's                               Score: 68  Moves: 132 ]
+This is a black, metallic room. The shiny metal walls are completely     |/
+featureless, although the south and west walls are a silver hue.  In      - D
+the middle of the floor is a dark circle, probably leading to a
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> e
+[ In the maze of three's                               Score: 69  Moves: 133 ]
+This is a black, metallic room. The shiny metal walls are completely    \
+featureless, although the south wall is a silver hue.  In the middle    - - D
+of the floor is a dark circle, probably leading to a different level.
+With your enhanced senses, it is obvious that there is something
+magical about the circle.
+
+> e
+[ In the maze of three's                               Score: 70  Moves: 134 ]
+This is a black, metallic room. The shiny metal walls are completely    \|
+featureless, although the south and east walls are a silver hue.  In    -   D
+the middle of the floor is a dark circle, probably leading to a
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> n
+[ In the maze of three's                               Score: 71  Moves: 135 ]
+This is a black, metallic room. The shiny metal walls are completely     |
+featureless, although the east wall is a silver hue.  In the middle         D
+of the floor is a dark circle, probably leading to a different level.   /|
+With your enhanced senses, it is obvious that there is something
+magical about the circle.
+
+> n
+[ In the maze of three's                               Score: 72  Moves: 136 ]
+This is a black, metallic room. The shiny metal walls are completely
+featureless, although the north and east walls are a silver hue.  In    -   D
+the middle of the floor is a dark circle, probably leading to a         /|
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> d
+[ In the maze of three's                               Score: 73  Moves: 137 ]
+This is a black, metallic room. The shiny metal walls are completely      /
+featureless, although the south and bottom walls are a silver hue.      - - D
+In the middle of the floor is a dark circle, probably leading to a
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> w
+[ In the maze of three's                               Score: 74  Moves: 138 ]
+This is a black, metallic room. The shiny metal walls are completely     |/
+featureless, although the south, west, and bottom walls are a silver      - D
+hue.  In the middle of the floor is a dark circle, probably leading
+to a different level.  With your enhanced senses, it is obvious that
+there is something magical about the circle.
+
+> n
+[ In the maze of three's                               Score: 75  Moves: 139 ]
+This is a black, metallic room. The shiny metal walls are completely
+featureless, although the west and bottom walls are a silver hue.         - D
+In the middle of the floor is a dark circle, probably leading to a       |\
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> e
+[ In the maze of three's                               Score: 76  Moves: 140 ]
+This is a black, metallic room. The shiny metal walls are completely
+featureless, although the bottom wall is a silver hue.  In the middle   - - D
+of the floor is a dark circle, probably leading to a different level.     \
+With your enhanced senses, it is obvious that there is something
+magical about the circle.
+
+> e
+[ In the maze of three's                               Score: 77  Moves: 141 ]
+This is a black, metallic room. The shiny metal walls are completely     |
+featureless, although the east and bottom walls are a silver hue.       -   D
+In the middle of the floor is a dark circle, probably leading to a      /
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> n
+[ In the maze of three's                               Score: 78  Moves: 142 ]
+This is a black, metallic room. The shiny metal walls are completely
+featureless, although the north, east, and bottom walls are a silver    -   D
+hue.  In the middle of the floor is a dark circle, probably leading     /|
+to a different level.  With your enhanced senses, it is obvious that
+there is something magical about the circle.
+
+> w
+[ In the maze of three's                               Score: 79  Moves: 143 ]
+This is a black, metallic room. The shiny metal walls are completely
+featureless, although the north and bottom walls are a silver hue.      - - D
+In the middle of the floor is a dark circle, probably leading to a        \
+different level.  With your enhanced senses, it is obvious that there
+is something magical about the circle.
+
+> d
+[ In the final plain                                   Score: 80  Moves: 144 ]
+Falling through the gate, you again experience the sever dizziness that sometimes accompanies the transition, although this is the worst yet. Weakly rising to your feet, you notice that your stomach and chest are now also covered with red and blue tattoos.  In addition to strength and protection, you recognize the signia for extra speed, which you are quite sure will be necessary to reach the next gate - as you try to clear the lingering dizziness from your head.
+
+This is a vast open prairie, apparently empty - not even a boulder      \|/
+or a tree to shield you from enemies.  Vaguely on the northern          - -
+horizon, you can make out the final gate, but who knows what lies       /|\
+between you and that goal.  Behind you is a dark, malignant, and
+nearly impenetrable forest.  You can detect magic towards the
+northwest.
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 81  Moves: 145 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 82  Moves: 146 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 83  Moves: 147 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 84  Moves: 148 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 85  Moves: 149 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 86  Moves: 150 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 87  Moves: 151 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 88  Moves: 152 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 89  Moves: 153 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 90  Moves: 154 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 91  Moves: 155 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 92  Moves: 156 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 93  Moves: 157 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 94  Moves: 158 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 95  Moves: 159 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 96  Moves: 160 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 97  Moves: 161 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 98  Moves: 162 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                   Score: 99  Moves: 163 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 100  Moves: 164 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 101  Moves: 165 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 102  Moves: 166 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 103  Moves: 167 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 104  Moves: 168 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 105  Moves: 169 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 106  Moves: 170 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 107  Moves: 171 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 108  Moves: 172 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 109  Moves: 173 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 110  Moves: 174 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 111  Moves: 175 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 112  Moves: 176 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 113  Moves: 177 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 114  Moves: 178 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 115  Moves: 179 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 116  Moves: 180 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 117  Moves: 181 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 118  Moves: 182 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 119  Moves: 183 ]
+Time passes...
+
+> z
+[z -> wait]
+[ In the final plain                                  Score: 120  Moves: 184 ]
+Time passes...
+
+> n
+[ In the final plain                                  Score: 120  Moves: 185 ]
+This is a vast open prairie, apparently empty - not even a boulder       |/
+or a tree to shield you from enemies.  Vaguely on the northern          - -
+horizon, you can make out the final gate, but who knows what lies       /|\
+between you and that goal.  You can detect magic towards the
+north and west.
+
+> ne
+[ In the final plain                                  Score: 120  Moves: 186 ]
+This is a vast open prairie, apparently empty - not even a boulder       |/
+or a tree to shield you from enemies.  Vaguely on the northern          - -
+horizon, you can make out the final gate, but who knows what lies       /|\
+between you and that goal.  You can detect magic towards the
+north and west.
+   There is a large snake here.
+
+> ne
+[ In the final plain                                  Score: 120  Moves: 187 ]
+This is a vast open prairie, apparently empty - not even a boulder       |
+or a tree to shield you from enemies.  Vaguely on the northern          - -
+horizon, you can make out the final gate, but who knows what lies       /|\
+between you and that goal.  You can detect magic towards the
+east and west.
+   There is a ferocious chaodyn here.
+
+> n
+[ In the final plain                                  Score: 120  Moves: 188 ]
+The final gate is here!
+
+                                                                         |
+   There is a large gate here.
+   There is a ferocious chaodyn here.
+   There is a gigantic chaodyn here.
+
+> enter gate
+Passing through this gate was the most painful of all, but still sweet in victory.  The Forerunner is standing over you, healing the wounds.  As you fade off in a healing sleep, you can hear his words, "Remember, remember the pain THEY caused."
+
+***** You have won! *****
+
+Your score is 120 (out of 120 possible). You have visited 98 locations (out of 172 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

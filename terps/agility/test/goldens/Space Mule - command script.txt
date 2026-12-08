@@ -1,0 +1,214 @@
+
+
+# quiet the alarms
+s
+s
+turn on console
+# a short normal-space hop first (it reshuffles the nav computer)
+read console
+push 3
+push 1
+vector 1000
+push 4
+z
+n
+# tools
+d
+w
+open fourth drawer
+get rod
+open third drawer
+get patches
+e
+# heal the arm
+u
+n
+sw
+sit on bed
+z
+z
+z
+z
+z
+z
+z
+z
+out
+unlock panel with rod
+open panel
+open medical kit
+get bandages
+open bandages
+get cylinder
+open vial
+get pill
+eat pill
+drop bandages
+ne
+s
+# the hidden safe
+d
+w
+get third drawer
+unlock safe with cylinder
+open safe
+get leather bag
+open leather bag
+get nuggets
+drop third drawer
+drop cylinder
+drop leather bag
+e
+# patch the holes, find the evac bag
+e
+s
+affix patch
+push boxes
+get evac bag
+open evac bag
+affix patch
+drop evac bag
+n
+w
+d
+s
+affix patch
+n
+n
+w
+s
+s
+affix patch
+n
+n
+e
+s
+u
+# chips and the silver ball
+w
+open first drawer
+get tray
+open second drawer
+get ball
+e
+u
+w
+s
+unlock panel with rod
+open panel
+drop ball
+open tray
+get red chip
+put red chip in panel
+close tray
+n
+e
+# the cubby hole behind life support
+e
+s
+s
+unlock panel with rod
+change_location panel
+e
+n
+n
+w
+# second hop, for a usable offset
+s
+read console
+push 3
+push 1
+vector 1000
+push 4
+z
+n
+# star charts
+n
+turn on reading console
+push 1
+read charts
+
+
+
+s
+# swap the damaged chips in the three cores
+d
+d
+# move the accumulator switches over on the way
+s
+turn switch
+n
+n
+turn switch
+s
+s
+e
+n
+n
+open tray
+unlock e core with rod
+open e core
+put grey-brown chip in card
+close e core
+unlock n core with rod
+open n core
+put grey-green chip in card
+close n core
+unlock x core with rod
+open x core
+put grey-blue chip in card
+x x core
+close x core
+close tray
+s
+# lay in the course for home
+s
+w
+n
+u
+u
+s
+read console
+push 3
+push 2
+marker 6898
+push 2
+push 4
+z
+# suit up while in Skip-Space
+n
+d
+n
+open suit
+affix patch
+close suit
+connect suit
+wear suit
+s
+e
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+push hatch
+out

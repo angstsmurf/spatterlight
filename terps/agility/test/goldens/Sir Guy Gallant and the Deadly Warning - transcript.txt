@@ -1,0 +1,1609 @@
+
+Loading game...
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+Warning: File value out of range
+
+                    ╔═════════════════════════════════╗
+                    ║   ╔═════════════════════════╗   ║
+                    ║  ╔╝     SIR GUY GALLANT     ╚╗  ║
+                    ║  ║             &             ║  ║
+                    ║  ╚╗    The Deadly Warning   ╔╝  ║
+                    ║   ╚═════════════════════════╝   ║
+                    ╚═════════════════════════════════╝
+                    COPYRIGHT 1993--ALL RIGHTS RESERVED
+                                 by Eddie R. Wright    
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+INTRODUCTION
+  ╔════════════════════════════════════════════════════════════════════════╗
+  ║   *   ┌────────────────────────────────────────────────────────┐    *  ║
+  ║  * *  │                                                        │   * * ║
+  ║   ┌───┘                       LONDON 1660                      └────┐  ║
+  ║   │                                                                 │  ║
+  ║   │         With the restoration of the Stuart monarchy,            │  ║
+  ║   │    royalists crowd the halls of Whitehall Palace hoping to      │  ║
+  ║   │    gain favor from their new king. Many lost everything         │  ║
+  ║   │    during the civil war between the king's father and           │  ║
+  ║   │    Parliament. Some were even forced to flee England for        │  ║
+  ║   │    their lives.                                                 │  ║
+  ║   │        One such royalist is Sir Guy Gallant. The Gallants       │  ║
+  ║   │    of Gallant Hall worked their way from merchants to           │  ║
+  ║   │    gentry during the reign of Elizabeth I. John Gallant, a      │  ║
+  ║   │    wealthy merchant, was knighted by the queen in 1589.         │  ║
+  ║   │    His son Henry built Gallant Hall. However, the Gallants      │  ║
+  ║   │    never forsook their merchant background. Henry and his       │  ║
+  ║   │    younger brother John's profitable trade in Holland           │  ║
+  ║   │    greatly increased the family's holdings. Thereby giving      │  ║
+  ║   │    Henry the resources to build Gallant Hall during the         │  ║
+  ║   │    reign of King James I. His brother, John, settled in         │  ║
+  ║   │    Holland, managing the family's interests there.              │  ║
+  ║   │         Although at the time Charles I met his death, Sir       │  ║
+  ║   │    Guy was only nine, his father, James Gallant, had been       │  ║
+  ║   │    fighting for the king since the royal standard was           │  ║
+  ║   │    raised at Nottingham, on 22 August 1642. On more than        │  ║
+  ║   │    one occassion barely escaping with his life.                 │  ║
+  ║   │         After the capture of the king in 1647, Sir James        │  ║
+  ║   │    sent his wife and son to Holland for safety, while he        │  ║
+  ║   │    stayed in England. A little over a year later his wife       │  ║
+  ║   │    received word that Sir James was dead. Lady Gallant          │  ║
+  ║   │    never recovered from her grief. She died only a few          │  ║
+  ║   │    months later, leaving her son to be raised by his            │  ║
+  ║   │    grandfather's aging brother, John.                           │  ║
+  ║   │         After settling in Holland, John Gallant married a       │  ║
+  ║   │    woman from a prominent merchant family in Amsterdam.         │  ║
+  ║   │    She later bore him a daughter, Elizabeth. Since they         │  ║
+  ║   │    had no other children, Sir Guy was treated as though         │  ║
+  ║   │    he were their own son.                                       │  ║
+  ║   │         Upon reaching his majority, Sir Guy inherited           │  ║
+  ║   │    what few family possessions his mother had managed to        │  ║
+  ║   │    bring with her when she left England, two of which were      │  ║
+  ║   │    a signet ring and a letter written by his father a few       │  ║
+  ║   │    months before his death.                                     │  ║
+  ║   │         This letter is what brought Sir Guy to London           │  ║
+  ║   │    where he was able, because of his father's services to       │  ║
+  ║   │    the crown during the war, to secure confirmation of his      │  ║
+  ║   │    rights to the lands of Gallant Hall...                       │  ║
+  ║   └───┐                                                        ┌────┘  ║
+  ║  * *  │                                                        │   * * ║
+  ║   *   └────────────────────────────────────────────────────────┘    *  ║
+  ║                                                                        ║
+  ╚════════════════════════════════════════════════════════════════════════╝
+          --- HIT ANY KEY ---
+
+[ Dirt road                                               Score: 0  Moves: 0 ]
+This is the road in front of Gallant Hall. The Hall itself is just beyond
+a crumbling stone wall in which is set a rusting iron gate.
+                                    -<<*>>-
+   There's an iron gate located in the crumbling stone wall.
+   There's a tall tree across the road from the gate.
+   There's a sign nailed to the tree!
+   There's a horse tethered to the wall.
+   The horse is carrying leather saddlebags.
+
+> open saddlebags
+[ Dirt road                                               Score: 0  Moves: 1 ]
+You have opened the saddlebags.
+Inside, you see the following:
+   There are matches.
+
+> get matches
+[ Dirt road                                               Score: 0  Moves: 2 ]
+You pick up the wooden matches.
+
+> push gate
+[ Cobbled path just inside gate                         Score: 100  Moves: 3 ]
+Creeeeekkkkkk!
+     The gate opens with a loud squeal of its hinges and a shower of rust.
+
+This is a cobbled path leading from the front gate to the center of the
+forecourt.
+                                    -<<*>>-
+   There are overgrown gardens on either side of the path.
+
+> w
+[ Center of Forecourt                                   Score: 200  Moves: 4 ]
+This is a cobbled path at the center of the forecourt.
+                                    -<<*>>-
+   There are stone steps here.
+
+> s
+[ Long Walk                                             Score: 300  Moves: 5 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+
+> e
+[ Long Walk, east-end                                   Score: 400  Moves: 6 ]
+The long walk ends at a stone wall in this direction. The stone has crumbled
+here, leaving a gap big enough for someone to walk through.
+                                    -<<*>>-
+
+> w
+[ Long Walk                                             Score: 400  Moves: 7 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+
+> n
+[ Center of Forecourt                                   Score: 400  Moves: 8 ]
+This is a cobbled path at the center of the forecourt.
+                                    -<<*>>-
+   There are stone steps here.
+
+> n
+[ Long Walk                                             Score: 550  Moves: 9 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+   There's a broken pistol lying in the grass at the side of the path.
+
+> e
+[ Long Walk, east-end                                  Score: 600  Moves: 10 ]
+The long walk ends at a stone wall in this direction. The stone has crumbled
+here, leaving a gap big enough for someone to walk through.
+                                    -<<*>>-
+
+> w
+[ Long Walk                                            Score: 650  Moves: 11 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+   There's a broken pistol lying in the grass at the side of the path.
+
+> get broken pistol
+[ Long Walk                                            Score: 650  Moves: 12 ]
+You pick up the broken pistol.
+
+> w
+[ Long Walk                                            Score: 800  Moves: 13 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+   There's a rusty iron key lying in the grass.
+   There's a wild boar just under the trees.
+The boar seems to be getting angrier.
+
+> shoot boar with flintlock pistol
+[ Long Walk                                            Score: 900  Moves: 14 ]
+Sir Guy sucessfully shoots the wild boar.
+
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+   There's a rusty iron key lying in the grass.
+   There's a dead boar lying in the path.
+
+> drop flintlock pistol
+[ Long Walk                                            Score: 900  Moves: 15 ]
+You drop the pistol.
+
+> drop letter
+[ Long Walk                                            Score: 900  Moves: 16 ]
+You drop the letter.
+
+> get rusty key
+[ Long Walk                                            Score: 900  Moves: 17 ]
+You pick up the rusty key.
+
+> drop rusty key
+[ Long Walk                                            Score: 900  Moves: 18 ]
+You drop the key.
+
+> skin boar with dagger
+[ Long Walk                                           Score: 1000  Moves: 19 ]
+``I trust taking time to skin this boar be worth the trouble.''
+
+> get boar
+[ Long Walk                                           Score: 1000  Moves: 20 ]
+You pick up the skined boar.
+
+> s
+[ Cobbled path, Backcourt                             Score: 1100  Moves: 21 ]
+This is a cobbled path at the center of the backcourt of Gallant Hall.
+                                    -<<*>>-
+   There are steps here.
+   There are overgrown flower gardens here.
+   There are lilies in flower in the gardens.
+
+> get lilies
+[ Cobbled path, Backcourt                             Score: 1100  Moves: 22 ]
+You pick up the white lilies.
+
+> drop lilies
+[ Cobbled path, Backcourt                             Score: 1100  Moves: 23 ]
+You drop the lilies.
+
+> w
+[ Path outside Labrynth gate                          Score: 1150  Moves: 24 ]
+This is a cobbled path running from a closed iron gate to the center
+of the backcourt of Gallant Hall. Beyond the gate is a Labrynth of yew.
+                                    -<<*>>-
+   There's a closed gate set into the wall.
+
+> e
+[ Cobbled path, Backcourt                             Score: 1200  Moves: 25 ]
+This is a cobbled path at the center of the backcourt of Gallant Hall.
+                                    -<<*>>-
+   There are steps here.
+   There are overgrown flower gardens here.
+   There are lilies in flower in the gardens.
+
+> u
+[ Back Entrance                                       Score: 1250  Moves: 26 ]
+This is the back entrance of Gallant Hall. The door is slightly open.
+                                    -<<*>>-
+   There's a slightly open door here.
+   A vine of roses is located next to the door.
+
+> pick rose
+[ Back Entrance                                       Score: 1350  Moves: 27 ]
+Sir Guy picks one of the red roses from the rose vine sticking his finger on the thornes in the process.
+
+> drop rose
+[ Back Entrance                                       Score: 1350  Moves: 28 ]
+You drop the rose.
+
+> w
+[ Cobbled path, Backcourt                             Score: 1300  Moves: 29 ]
+This is a cobbled path at the center of the backcourt of Gallant Hall.
+                                    -<<*>>-
+   There are steps here.
+   There are overgrown flower gardens here.
+   There are lilies in flower in the gardens.
+
+> s
+[ Long Walk                                           Score: 1400  Moves: 30 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+   There's a lantern lying under the trees.
+
+> get lantern
+[ Long Walk                                           Score: 1400  Moves: 31 ]
+You pick up the broken lantern.
+
+> drop lantern
+[ Long Walk                                           Score: 1400  Moves: 32 ]
+You drop the lantern.
+
+> w
+[ Long Walk, west-end                                 Score: 1450  Moves: 33 ]
+The long walk ends at a stone wall in this direction. The stone has crumbled
+here, leaving a small gap filled with rubble.
+                                    -<<*>>-
+   There's a small gap in the stone wall.
+   The gap is filled with rubble!
+
+> push rubble
+[ Stables                                             Score: 1550  Moves: 34 ]
+Sir Guy pushes the rubble through to the other side of the wall. Crawling through the gap he sees...
+
+The stables of Gallant Hall. They're a group of several buildings all of
+which are now nothing more than a mass of burned wood. It appears they
+were burned at the same time the Hall was.
+    Off in the distance Sir Guy can just barely make out what looks to be
+a small cottage. Nearer at hand is a copse of oak trees.
+                                    -<<*>>-
+
+> w
+[ Cottage                                             Score: 1650  Moves: 35 ]
+This a typical wattle and plaster cottage, with a thatched roof.
+                                    -<<*>>-
+   There's an old man sitting on a bench near the door of the cottage.
+
+> ask man about murder
+[ Cottage                                             Score: 1650  Moves: 36 ]
+``Lad, are you sure you really want to know? It be a grim tale.
+     Alright, if you really insist on it. I remember it as though it were
+  only yesterday. Sir James had left Gallant Hall on business about a week
+  or so before. One morning I was out in the stables seeing about the few
+  horses that were left.
+
+I heard what sounded like a horseman coming along the road at a gallop. So I went through the labrynth toward the Hall thinking it might be your father. I'd gotten `bout half way through the labrynth to the back gate when I heard what sounded like a whole troop of horses a galloping along the road.
+
+By the time I got to the back gate, I could hear voices and shouting `round near the front of the Hall. I crept under the trees of the long walk to see if I could make out what they be saying.
+
+Well, lad, your father was there a'right. So was a whole troop of those roundhead soldiers. I recognized them by their uniforms. They had disarmed Sir James and had bound his hands behind his back. One of the soldiers was talking with someone on horseback just outta sight from where I was hid.
+
+I couldn't make out how he looked, but I did see part of his horse. It had a black saddle blanket with what looked to be some kind of animal sewn onto it.
+
+The rider handed what looked to be a pistol to the soldier and gestured at your father. I could hear Sir James saying something, so I edged a bit closer to see if I could make out what it was. I didn't catch all of it but I heard these words right good.
+
+        `...traitor. Savor your revenge, Sir, you'll not escape for long.
+         I knew you were not to be trusted. I should never have listened to...'
+
+Just then the rider of the horse gave an order to the one of the soldiers who aimed his pistol at your father. For some reason the pistol came apart in the soldiers hand as it fired. He threw it down as though he been bitten.
+
+It did its job though. I saw Sir James fall to the ground `an knew he'd been shot. After, the soldiers left I went to where your father lay. I felt mighty cowardly that I'd done nothing to help him. Though, If I had I'd also be dead.
+
+Well, I could make sure he was buried properly. So I went off to the family cemetery with the body. I buried him right proper `an said a prayer for him. I couldn't do more. I feared to bring in any outsiders cause they might think I killed Sir James.
+
+I was on my way back to the Hall when I heard a lot of noise coming from that direction. As I crept up toward the garden wall I saw a lot of men a going in `an out the front door of the Hall. They were carrying out whatever they could and piling it into wagons. I watched for a few minutes wondering what to do when I heard horsemen coming form the direction of the stables.
+
+Darting under the trees, I saw three horsemen ride by with your father's horses. I looked toward the stables `an could see they be afire. Unable to stop `em I had to watch helplessly as they set fire to the Hall as well.
+
+That's `bout it lad, except that it started to rain not long after the roof of the Hall collapsed. Hadn't been for that blessin' the whole building would `ave been destroyed!''
+
+> e
+[ Stables                                             Score: 1650  Moves: 37 ]
+The stables of Gallant Hall. They're a group of several buildings all of
+which are now nothing more than a mass of burned wood. It appears they
+were burned at the same time the Hall was.
+    Off in the distance Sir Guy can just barely make out what looks to be
+a small cottage. Nearer at hand is a copse of oak trees.
+                                    -<<*>>-
+
+> sw
+[ Copse of oak trees                                  Score: 1750  Moves: 38 ]
+This is a small copse of tall oak trees. It's around 100 yards wide.
+There are also a lot of small bushes underneath the trees.
+                                    -<<*>>-
+
+> in
+[ Small hollow                                        Score: 1850  Moves: 39 ]
+This is a small hollow about 8 foot deep. It has grassy, brush-covered, sides.
+At the far end is a closed gate set into the left bank of the hollow.
+                                    -<<*>>-
+   There's a brass gate set into the bank of the hollow.
+
+> u
+[ Copse of oak trees                                  Score: 1850  Moves: 40 ]
+This is a small copse of tall oak trees. It's around 100 yards wide.
+There are also a lot of small bushes underneath the trees.
+                                    -<<*>>-
+
+> ne
+[ Stables                                             Score: 1850  Moves: 41 ]
+The stables of Gallant Hall. They're a group of several buildings all of
+which are now nothing more than a mass of burned wood. It appears they
+were burned at the same time the Hall was.
+    Off in the distance Sir Guy can just barely make out what looks to be
+a small cottage. Nearer at hand is a copse of oak trees.
+                                    -<<*>>-
+
+> e
+[ Long Walk, west-end                                 Score: 1850  Moves: 42 ]
+The long walk ends at a stone wall in this direction. The stone has crumbled
+here, leaving a small gap filled with rubble.
+                                    -<<*>>-
+   There's a small gap in the stone wall.
+   The gap is filled with rubble!
+
+> e
+[ Long Walk                                           Score: 1900  Moves: 43 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+   There's a lantern lying under the trees.
+
+> e
+[ Long Walk                                           Score: 1850  Moves: 44 ]
+This is a long, cobbled, pathway between tall trees.
+                                    -<<*>>-
+
+> n
+[ Center of Forecourt                                 Score: 1850  Moves: 45 ]
+This is a cobbled path at the center of the forecourt.
+                                    -<<*>>-
+   There are stone steps here.
+
+> u
+[ Front Entrance                                      Score: 1950  Moves: 46 ]
+This is the front entrance of Gallant Hall. The front door is slightly open.
+                                    -<<*>>-
+   There's a, slightly, open door here.
+
+> push door
+[ Entrance hall, east end                             Score: 2100  Moves: 47 ]
+The door opens with a Squeakkkkk!
+Sir Guy is now...
+
+In the entrance hall. The walls are of carved oak panels. The ceiling here is
+decorated in a geometric strapwork style with engraved oak leaves inside each
+of the figures. At the far end is another door.
+                                    -<<*>>-
+   There are some red feathers lying on the floor.
+
+> get feathers
+[ Entrance hall, east end                             Score: 2100  Moves: 48 ]
+You pick up the red feathers.
+
+> drop feathers
+[ Entrance hall, east end                             Score: 2100  Moves: 49 ]
+You drop the feathers.
+
+> w
+[ Entrance hall, west end                             Score: 2150  Moves: 50 ]
+In the entrance hall. The walls are of carved oak panels. The ceiling here is
+decorated in a geometric strapwork style with engraved oak leaves inside each
+of the figures. At the far end is another door.  There are also open doorways
+in the wall on each side.
+                                    -<<*>>-
+
+> n
+[ Dinning Hall                                        Score: 2250  Moves: 51 ]
+This is the dinning hall. In this room the Gallants ate their meals, as well
+as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking a good portion of the front half
+of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. There are also two window bays in the west wall. The glass
+in the windows appears to be broken.
+                                    -<<*>>-
+   There's a long table located in the center of the room.
+   The table is decorated with carved roundels along the sides.
+
+> press roundel on table
+``Which One?''
+
+Enter a number from 1 to 62: 59
+[ Dinning Hall                                        Score: 2250  Moves: 52 ]
+This is the dinning hall. In this room the Gallants ate their meals, as well
+as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking a good portion of the front half
+of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. There are also two window bays in the west wall. The glass
+in the windows appears to be broken.
+                                    -<<*>>-
+   There's a long table located in the center of the room.
+   The table is decorated with carved roundels along the sides.
+   One of the roundels has come open, revealing a secret compartment!
+      There's a silver key here.
+
+> get silver key
+[ Dinning Hall                                        Score: 2250  Moves: 53 ]
+You pick up the silver key.
+
+> n
+[ Kitchen entrance                                    Score: 2400  Moves: 54 ]
+These are the kitchens of Gallant Hall. It was once a two-story tall room
+where food was prepared. It appears that fire has caused the roof and ceiling
+of the room to fall in. From where Sir Guy is standing, only a small part of
+the room, around the entrance, can be seen. The rest is blocked by fallen
+roof and ceiling beams & debris. There appear to be only a couple of small
+openings through which Sir Guy might be able to squeeze. The rest would have
+to be moved. The walls of this room are made of brick.
+                                    -<<*>>-
+   There's an abandoned, unlit, torch lying on the floor.
+
+> get torch
+[ Kitchen entrance                                    Score: 2400  Moves: 55 ]
+You pick up the unlit torch.
+
+> light torch
+[ Kitchen entrance                                    Score: 2450  Moves: 56 ]
+Sir Guy strikes a match and holds it to the oil soaked rags at the end of the torch. The torch starts to burn as the match goes out. The torch is now burning brightly.
+
+``That's better, I can see what's about me!''
+
+> drop torch
+[ Kitchen entrance                                    Score: 2450  Moves: 57 ]
+You drop the torch.
+
+> get torch
+[ Kitchen entrance                                    Score: 2450  Moves: 58 ]
+You pick up the burning torch.
+
+> move beams
+[ Kitchens                                            Score: 2550  Moves: 59 ]
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appears to be only one small opening through which
+Sir Guy might be able to squeeze.
+The walls of this room are made of brick. There are steps leading down from
+where Sir Guy is standing.
+                                    -<<*>>-
+
+> d
+[ Entrance to cellars                                 Score: 2650  Moves: 60 ]
+This is the entrance to the cellars below the kitchens. Stone steps lead up
+from a closed door.
+                                    -<<*>>-
+   The stairs end at a closed door.
+
+> u
+[ Kitchens                                            Score: 2650  Moves: 61 ]
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appears to be only one small opening through which
+Sir Guy might be able to squeeze.
+The walls of this room are made of brick. There are steps leading down from
+where Sir Guy is standing.
+                                    -<<*>>-
+
+> w
+[ Kitchen entrance                                    Score: 2650  Moves: 62 ]
+These are the kitchens of Gallant Hall. It was once a two-story tall room
+where food was prepared. It appears that fire has caused the roof and ceiling
+of the room to fall in. From where Sir Guy is standing, only a small part of
+the room, around the entrance, can be seen. The rest is blocked by fallen
+roof and ceiling beams & debris. There appear to be only a couple of small
+openings through which Sir Guy might be able to squeeze. The rest would have
+to be moved. The walls of this room are made of brick.
+                                    -<<*>>-
+
+> ne
+[ Kitchens                                            Score: 2750  Moves: 63 ]
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appear to be only a couple of small openings through
+which Sir Guy might be able to squeeze. The rest would have to be moved.
+The walls of this room are made of brick. There are three windows in the east
+wall. One is a few feet up from the floor, the other two are set side by side
+about six feet above it. The glass appears to be broken in all three.
+                                    -<<*>>-
+   There's a snake coiled up next to the fallen debris!
+
+> attack snake with sword
+[ Kitchens                                            Score: 2750  Moves: 64 ]
+Sir Guy manages to KILL the SNAKE with his SWORD!
+
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appear to be only a couple of small openings through
+which Sir Guy might be able to squeeze. The rest would have to be moved.
+The walls of this room are made of brick. There are three windows in the east
+wall. One is a few feet up from the floor, the other two are set side by side
+about six feet above it. The glass appears to be broken in all three.
+                                    -<<*>>-
+
+> n
+[ Kitchens                                            Score: 2850  Moves: 65 ]
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appears to be only one small opening through which
+Sir Guy might be able to squeeze. The rest would have to be moved.
+The walls of this room are made of brick. There are two windows in the east
+wall. One is a few feet up from the floor, the other is about six feet above
+it. The glass appears to be broken in both.
+                                    -<<*>>-
+   There's a fireplace in the north wall.
+
+> move beams
+[ Kitchens                                            Score: 2950  Moves: 66 ]
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appears to be only one small opening through which
+Sir Guy might be able to squeeze. The rest would have to be moved.
+The walls of this room are made of brick.
+There is a fireplace and a large baking oven in the north wall.
+                                    -<<*>>-
+   There's a fireplace in the north wall.
+   There's a large baking oven in the north wall.
+
+> e
+[ Kitchens                                            Score: 2950  Moves: 67 ]
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appears to be only one small opening through which
+Sir Guy might be able to squeeze. The rest would have to be moved.
+The walls of this room are made of brick. There are two windows in the east
+wall. One is a few feet up from the floor, the other is about six feet above
+it. The glass appears to be broken in both.
+                                    -<<*>>-
+   There's a fireplace in the north wall.
+
+> s
+[ Kitchens                                            Score: 2950  Moves: 68 ]
+This is part of the kitchens of Gallant Hall. It was once a two-story tall
+room where food was prepared. It appears that fire has caused the roof and
+ceiling of the room to fall in. From where Sir Guy is standing, only a small
+part of the room can be seen. The rest is blocked by fallen roof and ceiling
+beams & debris. There appear to be only a couple of small openings through
+which Sir Guy might be able to squeeze. The rest would have to be moved.
+The walls of this room are made of brick. There are three windows in the east
+wall. One is a few feet up from the floor, the other two are set side by side
+about six feet above it. The glass appears to be broken in all three.
+                                    -<<*>>-
+
+> w
+[ Kitchen entrance                                    Score: 2950  Moves: 69 ]
+These are the kitchens of Gallant Hall. It was once a two-story tall room
+where food was prepared. It appears that fire has caused the roof and ceiling
+of the room to fall in. From where Sir Guy is standing, only a small part of
+the room, around the entrance, can be seen. The rest is blocked by fallen
+roof and ceiling beams & debris. There appear to be only a couple of small
+openings through which Sir Guy might be able to squeeze. The rest would have
+to be moved. The walls of this room are made of brick.
+                                    -<<*>>-
+
+> s
+[ Dinning Hall                                        Score: 2950  Moves: 70 ]
+This is the dinning hall. In this room the Gallants ate their meals, as well
+as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking a good portion of the front half
+of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. There are also two window bays in the west wall. The glass
+in the windows appears to be broken.
+                                    -<<*>>-
+   There's a long table located in the center of the room.
+   The table is decorated with carved roundels along the sides.
+   One of the roundels has come open, revealing a secret compartment!
+
+> se
+[ Dinning Hall                                        Score: 3050  Moves: 71 ]
+This is a part of the dinning hall. In this room the Gallants ate their meals,
+as well as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking off this portion of the front
+half of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. On the south wall is a fireplace.
+                                    -<<*>>-
+   There's a fireplace in the south wall.
+
+> ne
+[ Dinning Hall                                        Score: 3150  Moves: 72 ]
+This is a part of the dinning hall. In this room the Gallants ate their meals,
+as well as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking off this portion of the front
+half of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. There are two window bays in the east wall. The glass in the
+windows appears to be broken.
+                                    -<<*>>-
+   There's a large nest of bees in the corner of this room!
+
+> attack bees with torch
+[ Dinning Hall                                        Score: 3150  Moves: 73 ]
+Brandishing his burning torch, Sir Guy manages to BURN-TO-DEATH some of the BEES. The rest flee out the broken window.
+
+This is a part of the dinning hall. In this room the Gallants ate their meals,
+as well as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking off this portion of the front
+half of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. There are two window bays in the east wall. The glass in the
+windows appears to be broken.
+                                    -<<*>>-
+
+> s
+[ Dinning Hall                                        Score: 3150  Moves: 74 ]
+This is a part of the dinning hall. In this room the Gallants ate their meals,
+as well as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking off this portion of the front
+half of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. On the south wall is a fireplace.
+                                    -<<*>>-
+   There's a fireplace in the south wall.
+
+> n
+[ Dinning Hall                                        Score: 3150  Moves: 75 ]
+This is the dinning hall. In this room the Gallants ate their meals, as well
+as held lavish feasts for their guests.
+The room has richly carved oak paneled walls. The ceiling is of plaster with
+decoration in a strapwork style. It is also decorated with plaster motifs
+of circular shape bearing flowering fruit trees.
+Part of the ceiling has fallen in, blocking a good portion of the front half
+of the room. There might be an opening between the fallen roof beams and
+other debris through which Sir Guy might be able to squeeze. The rest would
+have to be moved. There are also two window bays in the west wall. The glass
+in the windows appears to be broken.
+                                    -<<*>>-
+   There's a long table located in the center of the room.
+   The table is decorated with carved roundels along the sides.
+   One of the roundels has come open, revealing a secret compartment!
+
+> extinguish torch
+[ Dinning Hall                                        Score: 3100  Moves: 76 ]
+``The torch is out!''
+
+> s
+[ Entrance hall, west end                             Score: 3100  Moves: 77 ]
+In the entrance hall. The walls are of carved oak panels. The ceiling here is
+decorated in a geometric strapwork style with engraved oak leaves inside each
+of the figures. At the far end is another door.  There are also open doorways
+in the wall on each side.
+                                    -<<*>>-
+
+> s
+[ Great Hall                                          Score: 3200  Moves: 78 ]
+This is the great hall of Gallant Hall. The walls of this large room are of
+richly carved oak panels. The ceiling is of plaster decorated in a ribbed
+style with pendant oak bosses. On the west side of the room, from where
+Sir Guy is standing, are two large window bays. There are also two on the
+east side of the room. The glass in the windows has been broken. A fireplace
+is located in the middle of the north wall.
+                                    -<<*>>-
+   There's a fireplace located in the north wall.
+
+> s
+[ Short corridor                                      Score: 3300  Moves: 79 ]
+This passage, which leads from the great hall, has oak paneled walls and a
+strapwork decorated plaster ceiling. This passage ends at an oak staircase.
+There are openings in both the east & west walls.
+                                    -<<*>>-
+   The handrail of the staircase is supported by a newel post.
+   A carved figure of a cherub decorates the top of the newel post.
+
+> turn cherub
+[ Short corridor                                      Score: 3500  Moves: 80 ]
+This passage, which leads from the great hall, has oak paneled walls and a
+strapwork decorated plaster ceiling. This passage ends at an oak staircase.
+There are openings in both the east & west walls.
+                                    -<<*>>-
+   The handrail of the staircase is supported by a newel post with an open
+panel.
+      There's a small, leather-bound, book here.
+
+> get book
+[ Short corridor                                      Score: 3500  Moves: 81 ]
+You pick up the small book.
+
+> read book
+[ Short corridor                                      Score: 3550  Moves: 82 ]
+As Sir Guy opens the BOOK, something falls out of it onto the floor.
+
+This passage, which leads from the great hall, has oak paneled walls and a
+strapwork decorated plaster ceiling. This passage ends at an oak staircase.
+There are openings in both the east & west walls.
+                                    -<<*>>-
+   The handrail of the staircase is supported by a newel post with an open
+panel.
+   There's a folded page lying on the floor.
+
+> get page
+[ Short corridor                                      Score: 3550  Moves: 83 ]
+You pick up the folded page.
+
+> drop page
+[ Short corridor                                      Score: 3550  Moves: 84 ]
+You drop the page.
+
+> drop book
+[ Short corridor                                      Score: 3550  Moves: 85 ]
+You drop the book.
+
+> u
+[ Short corridor                                      Score: 3500  Moves: 86 ]
+This is a short hallway leading to the Long Gallery and the chambers of the
+lord of Gallant Hall.
+The walls once of carved oak panels are nothing more than burned wood. The
+ceiling is gone because the roof has fallen due to fire. A staircase leads
+downward.
+                                    -<<*>>-
+
+> n
+[ Short corridor                                      Score: 3600  Moves: 87 ]
+This is a short hallway leading to the Long Gallery and the chambers of the
+lord of Gallant Hall.
+The walls once of carved oak panels are nothing more than burned wood. The
+ceiling is gone because the roof has fallen due to fire. There are open
+doorways in the walls to the east and west.
+                                    -<<*>>-
+
+> sw
+[ Bed Chamber                                         Score: 3800  Moves: 88 ]
+This appears to be a small sleeping chamber. The walls here are badly burned.
+The ceiling has fallen due to the collapse of the roof during the fire.
+In the middle of the south wall is a fireplace. There are also casement windows
+in the west wall. They appear to be broken. There are a couple of openings in
+the fallen roof debris that Sir Guy might be able to squeeze through.
+                                    -<<*>>-
+   There's a fireplace in the south wall.
+
+> ne
+[ Short corridor                                      Score: 3800  Moves: 89 ]
+This is a short hallway leading to the Long Gallery and the chambers of the
+lord of Gallant Hall.
+The walls once of carved oak panels are nothing more than burned wood. The
+ceiling is gone because the roof has fallen due to fire. There are open
+doorways in the walls to the east and west.
+                                    -<<*>>-
+
+> n
+[ Long Gallery, south end                             Score: 3900  Moves: 90 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There is an open doorway
+leading east. There's a casement window in the west wall. The glass in the
+window appears to be broken. There's also a small opening in the fallen roof
+debris through which Sir Guy might be able to squeeze.
+                                    -<<*>>-
+
+> e
+[ Withdrawing Room                                    Score: 4000  Moves: 91 ]
+This room had walls of richly carved dark oak panels. It's ceiling was of
+plaster with oak mouldings done in a strapwork design. Now the ceiling has
+fallen in due to the fire that collapsed the roof. The walls of this part of
+the room are burned & blackened. The floor is littered with debris, fallen
+ceiling beams obscure the rest of the room from where Sir Guy is standing.
+There are a couple of small openings between the fallen beams thru which he
+might be able to squeeze. The rest would have to be moved.
+                                    -<<*>>-
+
+> n
+[ Withdrawing Room, north end                         Score: 4100  Moves: 92 ]
+This room had walls of richly carved dark oak panels. It's ceiling was of
+plaster with oak mouldings done in a strapwork design. Now the ceiling has
+fallen in due to the fire that collapsed the roof. The walls of this part of
+the room are burned & blackened. The floor is littered with debris, fallen
+ceiling beams obscure the rest of the room from where Sir Guy is standing.
+There is one small opening between the fallen beams thru which he might be
+able to squeeze. The rest would have to be moved. There's also a casement
+window in the east wall.
+                                    -<<*>>-
+   There's a fireplace in the north wall.
+
+> s
+[ Withdrawing Room                                    Score: 4100  Moves: 93 ]
+This room had walls of richly carved dark oak panels. It's ceiling was of
+plaster with oak mouldings done in a strapwork design. Now the ceiling has
+fallen in due to the fire that collapsed the roof. The walls of this part of
+the room are burned & blackened. The floor is littered with debris, fallen
+ceiling beams obscure the rest of the room from where Sir Guy is standing.
+There are a couple of small openings between the fallen beams thru which he
+might be able to squeeze. The rest would have to be moved.
+                                    -<<*>>-
+
+> s
+[ Withdrawing Room, south end                         Score: 4200  Moves: 94 ]
+This room had walls of richly carved dark oak panels. It's ceiling was of
+plaster with oak mouldings done in a strapwork design. Now the ceiling has
+fallen in due to the fire that collapsed the roof. The walls of this part of
+the room are burned & blackened. The floor is littered with debris, fallen
+ceiling beams obscure the rest of the room from where Sir Guy is standing.
+There is one small opening between the fallen beams thru which he might be
+able to squeeze. The rest would have to be moved. There's a casement window
+in the east wall.
+                                    -<<*>>-
+
+> n
+[ Withdrawing Room                                    Score: 4200  Moves: 95 ]
+This room had walls of richly carved dark oak panels. It's ceiling was of
+plaster with oak mouldings done in a strapwork design. Now the ceiling has
+fallen in due to the fire that collapsed the roof. The walls of this part of
+the room are burned & blackened. The floor is littered with debris, fallen
+ceiling beams obscure the rest of the room from where Sir Guy is standing.
+There are a couple of small openings between the fallen beams thru which he
+might be able to squeeze. The rest would have to be moved.
+                                    -<<*>>-
+
+> w
+[ Long Gallery, south end                             Score: 4200  Moves: 96 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There is an open doorway
+leading east. There's a casement window in the west wall. The glass in the
+window appears to be broken. There's also a small opening in the fallen roof
+debris through which Sir Guy might be able to squeeze.
+                                    -<<*>>-
+
+> n
+[ Long Gallery                                        Score: 4300  Moves: 97 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There is a large fireplace in
+the east wall, as well as a casement window in the west wall. The glass in the
+window appears to be broken.
+                                    -<<*>>-
+   There's a large fireplace in the east wall.
+
+> n
+[ Long Gallery                                        Score: 4400  Moves: 98 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There's a casement window in the
+west wall. The glass in the window appears to be broken.
+                                    -<<*>>-
+
+> n
+[ Long Gallery, north end                             Score: 4500  Moves: 99 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There's a casement window in
+the west wall. The glass appears to be broken. There are several openings in
+the fallen roof debris through which Sir Guy might be able to squeeze.
+                                    -<<*>>-
+
+> n
+[ Master Dressing room                               Score: 4600  Moves: 100 ]
+This is the private dressing room of the Master of Gallant Hall. The walls of
+this room are of light oak panels richly carved. The ceiling is of plaster
+with intersecting oak mouldings done in a geometric strapwork design.
+There's a small opening in the wall south of where Sir Guy is standing.
+There's an open doorway in the east wall. A couple of casement windows are
+located in the west wall.
+                                    -<<*>>-
+   There's a large mirror fastened to the wall.
+
+> e
+[ Master Bed Chamber                                 Score: 4750  Moves: 101 ]
+This is the master bed chamber, where the master of Gallant Hall slept.
+The walls here are badly burned. They were once made of richly carved oak
+panels. The plaster ceiling has fallen due to the collapse of the roof
+during the fire. There's a couple of casement windows in the east wall.
+                                    -<<*>>-
+   There's a small brass key lying on the floor.
+
+> get brass key
+[ Master Bed Chamber                                 Score: 4750  Moves: 102 ]
+You pick up the brass key.
+
+> w
+[ Master Dressing room                               Score: 4750  Moves: 103 ]
+This is the private dressing room of the Master of Gallant Hall. The walls of
+this room are of light oak panels richly carved. The ceiling is of plaster
+with intersecting oak mouldings done in a geometric strapwork design.
+There's a small opening in the wall south of where Sir Guy is standing.
+There's an open doorway in the east wall. A couple of casement windows are
+located in the west wall.
+                                    -<<*>>-
+   There's a large mirror fastened to the wall.
+
+> s
+[ Long Gallery, north end                            Score: 4750  Moves: 104 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There's a casement window in
+the west wall. The glass appears to be broken. There are several openings in
+the fallen roof debris through which Sir Guy might be able to squeeze.
+                                    -<<*>>-
+
+> s
+[ Long Gallery                                       Score: 4750  Moves: 105 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There's a casement window in the
+west wall. The glass in the window appears to be broken.
+                                    -<<*>>-
+
+> e
+[ Master's Sitting Room                              Score: 4850  Moves: 106 ]
+This is the private sitting room of the Master of Gallant Hall. The walls of
+this room are of light oak panels richly carved. The ceiling, once of plaster
+with intersecting oak mouldings done in a geometric strapwork design, has
+fallen in. Debris and fallen ceiling beams hide the rest of the room from
+where Sir Guy is standing. There's an open doorway in the north wall. A large
+oriel window is located in the east wall.
+                                    -<<*>>-
+
+> move beams
+[ Master's Sitting Room                              Score: 4950  Moves: 107 ]
+This is the private sitting room of the Master of Gallant Hall. The walls of
+this room are of light oak panels richly carved. The ceiling, once of plaster
+with intersecting oak mouldings done in a geometric strapwork design, has
+fallen in. Debris and fallen ceiling beams hide the rest of the room from
+where Sir Guy is standing. There's a fireplace in the south wall. There's a
+small opening between the fallen ceiling beams.
+                                    -<<*>>-
+   There's a fireplace in the south wall.
+   The fireplace is decorated with an armorial shield of the Gallant arms.
+   The armorial shield is topped by a knight's helmet with a dragon crest.
+   There's a large bunch of bats in the corner of this room!
+
+> attack bats with sword
+[ Master's Sitting Room                              Score: 4950  Moves: 108 ]
+Using his SWORD, Sir Guy KILLS several of the BATS, as they FLY close enough! The rest FLEE up the chimney of the fireplace!!
+
+This is the private sitting room of the Master of Gallant Hall. The walls of
+this room are of light oak panels richly carved. The ceiling, once of plaster
+with intersecting oak mouldings done in a geometric strapwork design, has
+fallen in. Debris and fallen ceiling beams hide the rest of the room from
+where Sir Guy is standing. There's a fireplace in the south wall. There's a
+small opening between the fallen ceiling beams.
+                                    -<<*>>-
+   There's a fireplace in the south wall.
+   The fireplace is decorated with an armorial shield of the Gallant arms.
+   The armorial shield is topped by a knight's helmet with a dragon crest.
+
+> press crest
+[ Master's Sitting Room                              Score: 5000  Moves: 109 ]
+When he presses the dragon crest Sir Guy hears a soft click. The armorial shield swings open to reveal a secret compartment! There appears to be something inside!
+
+> get iron keys
+[ Master's Sitting Room                              Score: 5000  Moves: 110 ]
+You pick up the iron keys.
+
+> n
+[ Master's Sitting Room                              Score: 5000  Moves: 111 ]
+This is the private sitting room of the Master of Gallant Hall. The walls of
+this room are of light oak panels richly carved. The ceiling, once of plaster
+with intersecting oak mouldings done in a geometric strapwork design, has
+fallen in. Debris and fallen ceiling beams hide the rest of the room from
+where Sir Guy is standing. There's an open doorway in the north wall. A large
+oriel window is located in the east wall.
+                                    -<<*>>-
+
+> w
+[ Long Gallery                                       Score: 5000  Moves: 112 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There's a casement window in the
+west wall. The glass in the window appears to be broken.
+                                    -<<*>>-
+
+> s
+[ Long Gallery                                       Score: 5000  Moves: 113 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There is a large fireplace in
+the east wall, as well as a casement window in the west wall. The glass in the
+window appears to be broken.
+                                    -<<*>>-
+   There's a large fireplace in the east wall.
+
+> s
+[ Long Gallery, south end                            Score: 5000  Moves: 114 ]
+This is main room the Gallants used for everyday life. At one time it had
+half wainscotted walls, the rest done in plaster freizes. They're now only
+masses of burned wood and fallen plaster. The ceiling is gone due to the fire
+which collapsed the roof. It was once finely decorated with oak mouldings in
+an intricate geometric style called strapwork. There is an open doorway
+leading east. There's a casement window in the west wall. The glass in the
+window appears to be broken. There's also a small opening in the fallen roof
+debris through which Sir Guy might be able to squeeze.
+                                    -<<*>>-
+
+> s
+[ Short corridor                                     Score: 5000  Moves: 115 ]
+This is a short hallway leading to the Long Gallery and the chambers of the
+lord of Gallant Hall.
+The walls once of carved oak panels are nothing more than burned wood. The
+ceiling is gone because the roof has fallen due to fire. There are open
+doorways in the walls to the east and west.
+                                    -<<*>>-
+
+> s
+[ Short corridor                                     Score: 5000  Moves: 116 ]
+This is a short hallway leading to the Long Gallery and the chambers of the
+lord of Gallant Hall.
+The walls once of carved oak panels are nothing more than burned wood. The
+ceiling is gone because the roof has fallen due to fire. A staircase leads
+downward.
+                                    -<<*>>-
+
+> d
+[ Short corridor                                     Score: 5000  Moves: 117 ]
+This passage, which leads from the great hall, has oak paneled walls and a
+strapwork decorated plaster ceiling. This passage ends at an oak staircase.
+There are openings in both the east & west walls.
+                                    -<<*>>-
+   The handrail of the staircase is supported by a newel post.
+   A carved figure of a cherub decorates the top of the newel post.
+
+> w
+[ Withdrawing room                                   Score: 5150  Moves: 118 ]
+This is the room where the master of Gallant Hall came to get away from others
+and conduct personal as well as family business.
+The walls are of dark oak panels. The ceiling is of plaster decorated in a
+stapwork design of intersecting oak mouldings. There's a window bay in the
+west wall. The ceiling has fallen in blocking the northern half of the room.
+                                    -<<*>>-
+   There's a fireplace in the south wall.
+      There's a,burned, piece of parchment here.
+   There's a growling bitch hound here.
+The hound seems to be getting angrier.
+
+> give boar to hound
+[ Withdrawing room                                   Score: 4950  Moves: 119 ]
+As soon as Sir Guy gives the boar meat to the bitch hound, she starts eating. Sir Guy then hears several small whimpering noises. Looking around he sees a litter of hound pups hidden under some rubble just beyond the bitch hound.
+
+> examine fireplace
+[ Withdrawing room                                   Score: 4950  Moves: 120 ]
+The fireplace is two-tiered. The bottom tier, which includes the firegrate,
+is made of brick. On each side of the firegrate are two carved oak posts
+supporting the upper tier, which projects outward from the wall. The same
+two sets of carved posts are repeated on a strapwork carved oak pediment
+that separates the upper from the lower tier. Between each set of
+posts on the upper tier is a carved figure of an armored knight holding a
+sword. In the center of this tier is an plaster mounted knight attacking a
+griffin. The upper tier is topped by a strapwork carved oak mantle.
+Which contains:
+   There's a,burned, piece of parchment here.
+
+> get parchment
+[ Withdrawing room                                   Score: 4950  Moves: 121 ]
+You pick up the burned parchment.
+
+> drop parchment
+[ Withdrawing room                                   Score: 4950  Moves: 122 ]
+You drop the parchment.
+
+> e
+[ Short corridor                                     Score: 4900  Moves: 123 ]
+This passage, which leads from the great hall, has oak paneled walls and a
+strapwork decorated plaster ceiling. This passage ends at an oak staircase.
+There are openings in both the east & west walls.
+                                    -<<*>>-
+   The handrail of the staircase is supported by a newel post.
+   A carved figure of a cherub decorates the top of the newel post.
+
+> e
+[ Library                                            Score: 5000  Moves: 124 ]
+It appears that the ceiling of this room has completely fallen in. There's
+only one small opening through which Sir Guy might be able to squeeze.
+The walls on either side of the doorway have carved oak panels.
+                                    -<<*>>-
+
+> n
+[ Library                                            Score: 5200  Moves: 125 ]
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There's only one small
+opening through which Sir Guy might be able to squeeze. The rest would have to
+be moved. There are ceiling high bookcases along the walls.
+                                    -<<*>>-
+   There are wooden bookcases along the walls.
+      There's a leather volume here.
+
+> examine bookcases
+[ Library                                            Score: 5200  Moves: 126 ]
+These bookcases are made of oak.
+Which contains:
+   There's a leather volume here.
+
+> get volume
+[ Library                                            Score: 5200  Moves: 127 ]
+You pick up the leather volume.
+
+> read volume
+[ Library                                            Score: 5250  Moves: 128 ]
+As Sir Guy opens the VOLUME, something falls out of it onto the floor.
+
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There's only one small
+opening through which Sir Guy might be able to squeeze. The rest would have to
+be moved. There are ceiling high bookcases along the walls.
+                                    -<<*>>-
+   There's a piece of folded paper lying on the floor.
+   There are wooden bookcases along the walls.
+
+> get paper
+[ Library                                            Score: 5250  Moves: 129 ]
+You pick up the folded paper.
+
+> drop paper
+[ Library                                            Score: 5250  Moves: 130 ]
+You drop the paper.
+
+> drop volume
+[ Library                                            Score: 5250  Moves: 131 ]
+You drop the volume.
+
+> move beams
+[ Library                                            Score: 5200  Moves: 132 ]
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There appears to be
+only one way out of this part of the room. There are ceiling high bookcases
+along the walls.
+                                    -<<*>>-
+   There are wooden bookcases along the walls.
+      There's a small key here.
+   There's a snarling hound here.
+The hound seems to be getting angrier.
+
+> attack hound with dagger
+[ Library                                            Score: 5200  Moves: 133 ]
+Sir Guy throws his dagger at the rabid hound. The dagger sails through the air HITTING the hound between the eyes. The hound falls over DEAD!
+
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There appears to be
+only one way out of this part of the room. There are ceiling high bookcases
+along the walls.
+                                    -<<*>>-
+   There's a dagger here.
+   There are wooden bookcases along the walls.
+      There's a small key here.
+
+> get dagger
+[ Library                                            Score: 5200  Moves: 134 ]
+You pick up the short dagger.
+
+> drop dagger
+[ Library                                            Score: 5200  Moves: 135 ]
+You drop the dagger.
+
+> examine bookcases
+[ Library                                            Score: 5200  Moves: 136 ]
+These bookcases are made of oak.
+Which contains:
+   There's a small key here.
+
+> get small key
+[ Library                                            Score: 5200  Moves: 137 ]
+You pick up the small key.
+
+> move beams
+[ Library                                            Score: 5400  Moves: 138 ]
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There appears to be
+only one way out of this part of the room. There are ceiling high bookcases
+along the walls.
+                                    -<<*>>-
+   There are wooden bookcases along the walls.
+      There's a red tome here.
+
+> examine bookcases
+[ Library                                            Score: 5400  Moves: 139 ]
+These bookcases are made of oak.
+Which contains:
+   There's a red tome here.
+
+> get tome
+[ Library                                            Score: 5400  Moves: 140 ]
+You pick up the red tome.
+
+> read tome
+[ Library                                            Score: 5450  Moves: 141 ]
+As Sir Guy opens the TOME, something falls out of it onto the floor.
+
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There appears to be
+only one way out of this part of the room. There are ceiling high bookcases
+along the walls.
+                                    -<<*>>-
+   There's a note lying on the floor.
+   There are wooden bookcases along the walls.
+
+> get note
+[ Library                                            Score: 5450  Moves: 142 ]
+You pick up the anonymous note.
+
+> drop note
+[ Library                                            Score: 5450  Moves: 143 ]
+You drop the note.
+
+> drop tome
+[ Library                                            Score: 5450  Moves: 144 ]
+You drop the tome.
+
+> move beams
+[ Library                                            Score: 5500  Moves: 145 ]
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There appears to be no
+way out of this part of the room. There are ceiling high bookcases along the
+walls, on either side of a fireplace, in the south wall.
+                                    -<<*>>-
+   There's a fireplace in the south wall.
+      There's a firedog.
+   The fireplace is decorated with a plaster scroll.
+   There are wooden bookcases on either side of the fireplace.
+
+> examine fireplace
+[ Library                                            Score: 5500  Moves: 146 ]
+The fireplace is two-tiered. The bottom tier, which includes the firegrate,
+is made of brick. On each side of the firegrate are two carved oak posts
+supporting the upper tier, which projects outward from the wall. The same
+two sets of carved posts are repeated on a guilloche carved oak pediment
+that separates the upper from the lower tier. Between each set of carved
+posts on the upper tier is a plaster figure of a cavalier soldier. In the
+center of this tier is a partially unrolled plaster scroll.
+The upper tier is topped by a guilloche carved oak mantle.
+Which contains:
+   There's a firedog.
+
+> get firedog
+[ Library                                            Score: 5500  Moves: 147 ]
+You pick up the iron firedog.
+
+> move beams
+[ Library                                            Score: 5600  Moves: 148 ]
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with fallen debris. There appears to be only one way out of this
+part of the room. There are ceiling high bookcases along the walls.
+                                    -<<*>>-
+   The floor is littered with fallen debris from the ceiling.
+   There are wooden bookcases along the wall.
+
+> move debris
+[ Library                                            Score: 5700  Moves: 149 ]
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There appears to be
+only one way out of this part of the room. There are ceiling high bookcases
+along the walls. Part of the debris has been moved aside to reveal a trapdoor
+in the floor.
+                                    -<<*>>-
+   A trapdoor is located in the floor.
+
+> unlock trapdoor with firedog
+[ Library                                            Score: 5700  Moves: 150 ]
+You unlock the trapdoor with the firedog.
+
+> drop firedog
+[ Library                                            Score: 5700  Moves: 151 ]
+You drop the firedog.
+
+> light torch
+[ Library                                            Score: 5750  Moves: 152 ]
+Sir Guy strikes a match and holds it to the oil soaked rags at the end of the torch. The torch starts to burn as the match goes out. The torch is now burning brightly.
+
+``That's better, I can see what's about me!''
+
+> open trapdoor
+[ Library                                            Score: 5750  Moves: 153 ]
+It appears that the ceiling of this room has completely fallen in. The room
+is littered with burned beams and other fallen debris. There are ceiling high
+bookcases along the wall. There is an open trapdoor in the floor.
+                                    -<<*>>-
+
+> d
+[ Small cellar                                       Score: 5950  Moves: 154 ]
+Sir Guy is now in a small room under a trapdoor located in the library.
+The walls of this room are made of rough stones. The ceiling is the wooden
+floor of the library. There's a closed wooden door in the west wall. An open
+trapdoor is located above.
+                                    -<<*>>-
+   The wall of this room is made of rough stone.
+   There's a wooden door in the west wall.
+
+> press stones
+``Which One?''
+
+Enter a number from 1 to 200: 17
+[ Small cellar                                       Score: 6150  Moves: 155 ]
+The door opens!
+
+Sir Guy is now in a small room under a trapdoor located in the library.
+The walls of this room are made of rough stones. The ceiling is the wooden
+floor of the library. There's an open door in the west wall. An open
+trapdoor is located above.
+                                    -<<*>>-
+
+> w
+[ Secret tunnel                                      Score: 6350  Moves: 156 ]
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through.
+                                    -<<*>>-
+   There's a lot of rats scurrying around on the floor of the tunnel!
+
+> attack rats with torch
+[ Secret tunnel                                      Score: 6350  Moves: 157 ]
+BRANDISHING his BURNING TORCH, Sir Guy KILLS several of the RATS. The rest FLEE!!
+
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through.
+                                    -<<*>>-
+
+> w
+[ Secret tunnel                                      Score: 6550  Moves: 158 ]
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through.
+                                    -<<*>>-
+   There's an iron door located in the north wall of the tunnel.
+   The iron door is engraved with small dragons.
+
+> unlock door with signet
+[ Secret tunnel                                      Score: 6550  Moves: 159 ]
+You unlock the door with the signet.
+
+> open door
+[ Secret tunnel                                      Score: 6750  Moves: 160 ]
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through. There's an open door in the
+north wall.
+                                    -<<*>>-
+
+> n
+[ Secret room                                        Score: 7250  Moves: 161 ]
+This is a large room about 30 feet from wall to wall in any direction. The
+walls are made of stone, the ceiling of wood, just like the tunnel. The room
+is nearly full of wooden boxes and chests.
+                                    -<<*>>-
+   There's a small iron-studded casket here.
+   There's a writing box in the corner.
+   There are a lot of wooden chests in this room!
+   There are also a lot of wooden boxes in this room!
+
+> unlock chests with iron keys
+[ Secret room                                        Score: 7250  Moves: 162 ]
+The CHESTS are now unlocked.
+
+> open chests
+[ Secret room                                        Score: 7750  Moves: 163 ]
+``GASP! The chests are full of gold!''
+
+> unlock boxes with iron keys
+[ Secret room                                        Score: 7750  Moves: 164 ]
+The BOXES are now unlocked.
+
+> open boxes
+[ Secret room                                        Score: 8250  Moves: 165 ]
+``These boxes are full of valuable items I remember my family owning.
+  It appears the damned roundheads didn't get everything afterall.''
+
+> unlock casket with silver key
+[ Secret room                                        Score: 8250  Moves: 166 ]
+You unlock the casket with the key.
+
+> open casket
+[ Secret room                                        Score: 8750  Moves: 167 ]
+You have opened the casket.
+Inside, you see the following:
+   There's a handwritten message here.
+
+> get message
+[ Secret room                                        Score: 8750  Moves: 168 ]
+You pick up the handwritten message.
+
+> unlock writing box with small key
+[ Secret room                                        Score: 8750  Moves: 169 ]
+You unlock the box with the key.
+
+> open writing box
+[ Secret room                                        Score: 8800  Moves: 170 ]
+You have opened the box.
+Inside, you see the following:
+   There's an, official-looking, document here.
+
+> get document
+[ Secret room                                        Score: 8800  Moves: 171 ]
+You pick up the official document.
+
+> compare message with document
+[ Secret room                                        Score: 8800  Moves: 172 ]
+The handwriting of the message is somewhat similar to that in the Baron of Exmoor's orders to Sir James. But there's no proof that the Baron actually wrote either letter.
+
+> out
+[ Secret tunnel                                      Score: 8800  Moves: 173 ]
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through.
+                                    -<<*>>-
+   There's an iron door located in the north wall of the tunnel.
+   The iron door is engraved with small dragons.
+
+> w
+[ Secret tunnel                                      Score: 9000  Moves: 174 ]
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through.
+                                    -<<*>>-
+
+> w
+[ Secret tunnel, west end                            Score: 9200  Moves: 175 ]
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through. This end is barred by a closed
+brass gate.
+                                    -<<*>>-
+   There's a brass gate barring the end of the tunnel.
+
+> unlock gate with brass key
+[ Secret tunnel, west end                            Score: 9400  Moves: 176 ]
+As soon as Sir Guy turns the brass key in the lock, the gate swings open.
+
+This appears to be a small tunnel of some kind. The walls here are made of
+rough cut stone. The roof of the tunnel is of wood. It's just wide enough
+& high enough for one person to pass through. There is an open brass gate.
+                                    -<<*>>-
+
+> w
+[ Small hollow                                       Score: 9400  Moves: 177 ]
+This is a small hollow about 8 foot deep. It has grassy, brush-covered, sides.
+At the far end is a closed gate set into the left bank of the hollow.
+                                    -<<*>>-
+   There's a brass gate set into the bank of the hollow.
+
+> u
+[ Copse of oak trees                                 Score: 9400  Moves: 178 ]
+This is a small copse of tall oak trees. It's around 100 yards wide.
+There are also a lot of small bushes underneath the trees.
+                                    -<<*>>-
+
+> ne
+[ Stables                                            Score: 9400  Moves: 179 ]
+The stables of Gallant Hall. They're a group of several buildings all of
+which are now nothing more than a mass of burned wood. It appears they
+were burned at the same time the Hall was.
+    Off in the distance Sir Guy can just barely make out what looks to be
+a small cottage. Nearer at hand is a copse of oak trees.
+                                    -<<*>>-
+
+> solve murder
+
+WHO IS RESPONSIBLE FOR THE DEATH OF SIR JAMES GALLANT?
+
+1.William Denisson:
+  [Motive: Was the bastard half-brother of Sir James. Was left large sum
+           of money by his father Sir Henry Gallant.]
+
+2.Sir Arthur Mobrey:
+  [Motive: Revenge for loss of land he claimed was rightfully his.]
+
+3.Sir Edward Parry:
+  [Motive: Puritan, member of House of Commons. Sir James supported his rival,
+           as well as the king's policies.]
+
+4.Sir John Waverly:
+  [Motive: Court official successfully accused of corruption by Sir James.]
+
+5.Richard Sheldon:
+  [Motive: Nearly ruined in trade venture with Sir James.]
+
+6.Baron Henry Charles Grey, of Exmoor:
+  [Motive: Sir James married the lady he was courting. Dishonoured in a duel.]
+
+Enter a number from 1 to 6: 6
+
+SIR GUY HAS IDENTIFIED THE MAN RESPONSIBLE FOR HIS FATHER'S DEATH!
+NOW WHAT SHOULD HE DO ABOUT IT?
+
+1. Confront the Baron of Exmoor about his crime... 2. Challenge the Baron of Exmoor to a duel... 3. Make the Baron's guilt known to King Charles... 4. Do nothing...
+
+Enter a number from 1 to 4: 3
+[ Stables                                           Score: 10400  Moves: 179 ]
+Sir Guy takes his evidence of the Barons involvment in the death of Sir James Gallant to King Charles II. The Baron, is tried for treason by the House of Lords. Although, he is aquitted of Sir James' death. King Charles banishes him for life.
+
+Your score is 10400 (out of 9650 possible). You have visited 64 locations (out of 69 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

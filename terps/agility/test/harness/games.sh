@@ -94,3 +94,39 @@ play wok 'wok/wok.d$$' 'Sir Ramic Hobbs and the Oriental Wok' '*** Congratulatio
 play xanth 'xanth/XANTH.D$$' 'A Journey into Xanth' '***** You have won! *****'   # WON 126/126 Eat bread before move ~90 (hunger death at Cnt6=100); river crossings rely on fixed RNG; o
 play zanfar 'zanfar/ZANFAR.D$$' 'Zanfar' '***** You have won! *****'   # WON 550/550 All 34 treasures carried (rucksack worn to dodge weight limit); turn carkeys in car (room 
 play dragons 'dragons/DCL.D$$' 'Dragons in Chocolate Land' 'Score: 241  Moves: 163'   # PARTIAL 241/? worker stopped mid-route; not yet won
+play fable 'fable/FABLE.D$$' 'A Fable' 'T H E      E N D'   # WON 75/75 max score; ending is a final room with THE END text (no WinGame)
+play mst3k2 'mst3k2/MST3K2.D$$' 'MST3K - A Fable' 'Congratulations.  You have won the game.'   # WON 75/75 max score
+play detect13 'detect13/DETECT.D$$' 'Detective' '***** You have won! *****'   # WON 355/355 max score
+play mst1agt 'mst1agt/MST3K1.D$$' 'MST3K - Detective' 'Congratulations. You have won the game.'   # WON 355/355 max score
+play soggy 'soggy/SOGGY.D$$' 'Shades of Gray' 'YOU HAVE WON THE GAME'   # WON 990/1000 same script as the 1997 release (which scores 991)
+play cosmosrv 'cosmosrv/COSMOS.D$$' 'CosmoServe' 'eerily like laughter'   # PARTIAL 480/1000 Offline password puzzles, forum downloads, shop, delivery, pizza, adaptor install, VR login, vending machine. Not done: timed forum conferences, theatre/casino, hotel, skydive, duct maze, endgame. Marker is last milestone, not a win.
+play cosmos97 'cosmos97/COSMOS.D$$' 'CosmoServe 1997' 'eerily like laughter'   # PARTIAL 440/1000 Offline password puzzles, forum downloads, shop, delivery, pizza, adaptor install, VR login, vending machine. Not done: timed forum conferences, theatre/casino, hotel, skydive, duct maze, endgame. Marker is last milestone, not a win.
+play apprenti 'apprenti/APPRENTI.D$$' 'Apprentice' 'grand wizard king of New Dardhek'   # WON 3/83 author-described basic route (mirror destroyed, WinGame); score is carried-treasure based and the street of thieves robs you; grand ending (dream/blue flower) not pursued
+play firstadv 'firstadv/FIRSTADV.D$$' 'Colossal Cave - The First Adventure' 'conquering adventurer'   # WON 315/350 full cave-closing endgame; throw-emerald troll toll and unvisited extras account for missing points
+play mdthief1 'mdthief1/THIEF.D$$' 'The Multi-Dimensional Thief' 'just beaten the game'   # WON 18/50 
+play hugecave 'hugecave/HUGECAVE.D$$' 'Adventure in Humongous Cave' '2 treasure(s) so far'   # PARTIAL 40/1000 Short opening route only (2 of 37 treasures); full solution not derived. No bug found.
+play clause 'clause/CLAUSE.D$$' 'Sanity Clause' 'pick up the frozen carrot'   # PARTIAL 0 (0 of 18 locations) Opening only; no solution available, game needs ~5 trips round the world. No bug found.
+play library 'library/LIBRARY.D$$' 'Library' '***** You have won! *****'   # WON 300/300 max score
+play toho 'toho/TOHO.D$$' 'Toho Academy' 'Congratulations.  You have won the game.'   # WON 35/333 shortest winning route (optional rescues/scoring skipped); random encounters, script is RNG-sensitive
+play hou2hou 'hou2hou/HOU2HOU.D$$' 'House 2 House' 'Wow you have finished the game'   # WON 455/480 Script has timing-sensitive waits for random events; two "score" commands shift RNG past the turn-30 shareware cutoff
+play cercla 'cercla/CERCLA.D$$' 'Cercla' 'triumphed over the forces of chaos'   # WON 390/410 "throw water" wins from anywhere (unconditional metacommand in game data); script takes the intended full route
+play tsquared 'tsquared/TSQUARED.D$$' 'TimeSquared' 'honored member of the timeline'   # WON 500/500 full score, best ending; timing/RNG sensitive (watch checks and waits matter)
+play joh 'joh/JOH.D$$' 'Jack of Hartz' 'YOU HAVE RESCUED PRINCESS ZANDRIA'   # WON 100/100 full score
+play arthur 'arthur/ART.D$$' 'Sir Arthur' 'No wedding for you'   # WON 90/90 WinGame banner fires on final "score"
+play alchemist 'alchemist/ALCHEMST.D$$' 'Castle of the Alchemists' 'Your score is 65'   # PARTIAL 65/1000 Short smoke route only (lance, mural); full win needs most of a very large combat game, not derived
+play sirguy 'sirguy/GALLANT.AGX' 'Sir Guy Gallant and the Deadly Warning' 'Sir Guy takes his evidence of the Barons'   # WON 10400/9650 full route; final score exceeds stated max (game scoring)
+play mule 'mule/MULE.D$$' 'Space Mule' 'interior of the shuttle to your home world'   # WON 150/200 skip marker typed offset (the game adds the normal-course offset); the win room ends the game before the shuttle bonus rules run
+play labyrint 'labyrint/LAB.D$$' 'The Deadly Labyrinth' 'Remember, remember the pain'   # WON 120/120 food regenerates health only after open foodpouch
+play mars 'mars/MARS.D$$' 'The Pyramids of Mars' 'As you press the dematerialization button'   # PARTIAL 59/105 AGiliTy bug: TARDIS "pull lever" closes the doors again in the same turn, so Mars cannot be explored
+play shifter 'shifter/!SHIFTER.D$$' 'Shape Shifter Adventure' 'Your the winner!  I hope you enjoyed'   # WON 420/420 uses "get car in car" / "get truck in truck"
+play oceana 'oceana/OCEANA.D$$' 'Oceana' 'You have put the card in the slot.'   # PARTIAL 25/300 the blue card goes into the blue slot; rest of the game not solved
+play tark 'tark/TARK.D$$' 'The Adventure of Tark Simmons' 'With a soft trill of delighted freedom'   # WON 50/50 max score (final screen prints 0 as the ending moves the manacords away); spirituality 95/100
+play tarab_sw 'tarab_sw/TARABITH.D$$' 'Escape from Tarabithia' 'successfully over come all the hazards'   # WON 200/200 shareware 75-turn EndGame skipped by game-logic ordering (earlier any-command ends turn 75); one deliberate death to get back to ship
+play storms 'storms/STORMS.D$$' 'Storms I' 'The (Final) End.'   # WON 88/120 best ending; deliberate wrong alarm number to fetch black key, wand teleport out
+play witch 'witch/WFINDER.D$$' 'Witchfinder' 'set out immediately on a rescue attempt'   # PARTIAL 15/310 opening only, not solved for lack of time budget; no interpreter fault seen
+play tamoret 'tamoret/TAMORET.D$$' 'Tamoret' 'revealing a small shaft leading downwards'   # PARTIAL 15/500 opening only, large game not solved for lack of time budget; no interpreter fault seen
+play wraith 'wraith/WB.D$$' 'Wraith Blaster' 'The RAPIER is damaged'   # PARTIAL - opening only; win needs 30000 credits plus top rank (long random trading/combat grind), not attempted
+play querido 'querido/QUERIDO.D$$' 'Querido' 'U realiseert zich verheugd dat uw rechtmatig eigendom'   # WON 105/100 Dies once to Malwin (fixed RNG), resurrects, returns and wins; score exceeds max because the game re-awards 5 for the second river crossing
+play sherwood 'sherwood/SHERWOOD.D$$' 'Adventures in Sherwood' 'WHILE IN THE PRESENCE OF EITHER A PRIEST'   # PARTIAL 0/300 large RPG-style game; staff, waterfall hideout, leathers, scroll; random search parties kill
+play sos 'sos/SOS.D$$' 'Son of Stagefright' 'Your score is 100 (out of 19900 possible)'   # PARTIAL 100/19900 first scoring puzzle only; win needs nearly the whole game
+play tja 'tja/TJA.D$$' 'The Jeweled Arena' 'Your score is 10 (out of 300 possible)'   # PARTIAL 10/300 chapter 1 of 4 opening only

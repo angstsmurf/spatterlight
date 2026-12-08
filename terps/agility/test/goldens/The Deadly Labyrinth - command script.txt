@@ -1,0 +1,199 @@
+
+
+# Level 1: staff, water, fruit
+e
+e
+u
+get staff
+d
+nw
+get bag
+nw
+fill bag
+w
+climb tree
+get all
+d
+ne
+se
+throw wide fruit at rocks
+throw long fruit at rocks
+climb rocks
+e
+pour water on candle
+put staff in hole
+# Level 2
+w
+w
+throw small fruit at snake
+get foodpouch
+open foodpouch
+nw
+w
+n
+w
+w
+nw
+enter left
+# Level 3: three tablets
+n
+push rock
+d
+d
+get red stone
+u
+s
+s
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+e
+s
+s
+get gray stone
+n
+ne
+get bamboo
+e
+get web
+n
+get green stone
+throw freeze at spider
+throw freeze at spider
+throw freeze at spider
+sw
+tie web to bamboo
+throw bamboo
+climb web
+s
+w
+drop foodpouch
+s
+enter blue
+# Level 4: the unique maze
+w
+n
+n
+n
+e
+nw
+ne
+s
+n
+put staff in hole
+# Level 5: wall, settlement, desert
+w
+sw
+put staff in hole
+n
+nw
+in
+get compass
+out
+e
+in
+read book
+out
+s
+s
+nw
+n
+nw
+enter left
+# Level 6: the cavernous maze
+n
+e
+n
+ne
+n
+nw
+s
+n
+w
+s
+se
+sw
+w
+s
+enter gate
+# The maze of threes
+d
+n
+n
+e
+e
+s
+s
+w
+d
+s
+s
+e
+e
+n
+n
+d
+w
+n
+e
+e
+n
+w
+d
+# The final plain: rest until fully healed
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+n
+ne
+ne
+n
+enter gate

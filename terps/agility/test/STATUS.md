@@ -18,6 +18,19 @@ there; NOWIN games have no reachable win.
 | Whatever We Decide to Call This Game | PARTIAL | 37/50 | No solution file; derived from dump. Win needs 50 points, but the Shrine (pot plant -> dried leaves -> toilet guard -> brass key -> car-park door/Volvo/sticker, 13 pts) is unreachable: all 8 "chop bushes" ChangePassageway commands have destination room 0 in the game data, so the passage is closed instead of opened. Looks like a game-data (or AGT 1.35 encoding) issue, not verified in the original RUN.EXE |
 | The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
 | Dragons in Chocolate Land | PARTIAL | 241/? | work stopped mid-route |
+| CosmoServe | PARTIAL | 480/1000 | Offline password puzzles, forum downloads, shop, delivery, pizza, adaptor install, VR login, vending machine. Not done: timed forum conferences, theatre/casino, hotel, skydive, duct maze, endgame. Marker is last milestone, not a win. |
+| CosmoServe 1997 | PARTIAL | 440/1000 | Offline password puzzles, forum downloads, shop, delivery, pizza, adaptor install, VR login, vending machine. Not done: timed forum conferences, theatre/casino, hotel, skydive, duct maze, endgame. Marker is last milestone, not a win. |
+| Adventure in Humongous Cave | PARTIAL | 40/1000 | Short opening route only (2 of 37 treasures); full solution not derived. No bug found. |
+| Sanity Clause | PARTIAL | 0 (0 of 18 locations) | Opening only; no solution available, game needs ~5 trips round the world. No bug found. |
+| Castle of the Alchemists | PARTIAL | 65/1000 | Short smoke route only (lance, mural); full win needs most of a very large combat game, not derived |
+| The Pyramids of Mars | PARTIAL | 59/105 | AGiliTy bug: TARDIS "pull lever" closes the doors again in the same turn, so Mars cannot be explored |
+| Oceana | PARTIAL | 25/300 | the blue card goes into the blue slot; rest of the game not solved |
+| Witchfinder | PARTIAL | 15/310 | opening only, not solved for lack of time budget; no interpreter fault seen |
+| Tamoret | PARTIAL | 15/500 | opening only, large game not solved for lack of time budget; no interpreter fault seen |
+| Wraith Blaster | PARTIAL | - | opening only; win needs 30000 credits plus top rank (long random trading/combat grind), not attempted |
+| Adventures in Sherwood | PARTIAL | 0/300 | large RPG-style game; staff, waterfall hideout, leathers, scroll; random search parties kill |
+| Son of Stagefright | PARTIAL | 100/19900 | first scoring puzzle only; win needs nearly the whole game |
+| The Jeweled Arena | PARTIAL | 10/300 | chapter 1 of 4 opening only |
 
 ## Suspected AGiliTy bugs found along the way
 
@@ -36,44 +49,12 @@ Notes written down while each route was derived. All were checked against the or
 - **Quest for the Black Pearl**: Magic words (ykkviz/xanord/wresto/zivkky) never fire their CMDs in AGiliTy (all on DUMMY_VERB4 = MAGIC_WORD synonym list; only CMD 126 answers), so the gun cannot vanish and Smythe is killed by the built-in throw-knife path (-20). Two planned volcano deaths (rim, ash).
 - **Pastoral Pitfalls**: Win = QUIT in End of the Day after the 8 PM council. Score exceeds max because CMD 236 re-awards 10 for every second "tell kowalski" (game design). All other tasks done incl. Joe Patterson (needs >350 turns; idle in office) and homeless person (5%/turn on sidewalk). Driving needs "go to the X" (CMD headers carry X as both noun and object; bare "go X" gives sysmsg 185 - game data, not an interpreter bug).
 
-## No walkthrough yet
+## Open interpreter questions (2026-12-08)
 
-- Querido (`querido`): crashes on load (NULL object in `get_adj` from `look_room` during `setup_game`); its description pointers read as garbage, so this looks like the format being misdetected ("AGT Version 1.2 (BIG)").  Also crashes after agt2agx.
-- CosmoServe (`cosmosrv/COSMOS.D$$`)
-- CosmoServe 1997 (`cosmos97/COSMOS.D$$`)
-- Shades of Gray (`soggy/SOGGY.D$$`)
-- Apprentice (`apprenti/APPRENTI.D$$`)
-- Adventure in Humongous Cave (`hugecave/HUGECAVE.D$$`)
-- Colossal Cave - The First Adventure (`firstadv/FIRSTADV.D$$`)
-- The Multi-Dimensional Thief (`mdthief1/THIEF.D$$`)
-- MST3K - Detective (`mst1agt/MST3K1.D$$`)
-- MST3K - A Fable (`mst3k2/MST3K2.D$$`)
-- A Fable (`fable/FABLE.D$$`)
-- Detective (`detect13/DETECT.D$$`)
-- The Jeweled Arena (`tja/TJA.D$$`)
-- Son of Stagefright (`sos/SOS.D$$`)
-- Sanity Clause (`clause/CLAUSE.D$$`)
-- Library (`library/LIBRARY.D$$`)
-- Adventures in Sherwood (`sherwood/SHERWOOD.D$$`)
-- Toho Academy (`toho/TOHO.D$$`)
-- TimeSquared (`tsquared/TSQUARED.D$$`)
-- Castle of the Alchemists (`alchemist/ALCHEMST.D$$`)
-- Sir Arthur (`arthur/ART.D$$`)
-- Cercla (`cercla/CERCLA.D$$`)
-- House 2 House (`hou2hou/HOU2HOU.D$$`)
-- Jack of Hartz (`joh/JOH.D$$`)
-- The Deadly Labyrinth (`labyrint/LAB.D$$`)
-- The Pyramids of Mars (`mars/MARS.D$$`)
-- Space Mule (`mule/MULE.D$$`)
-- Oceana (`oceana/OCEANA.D$$`)
-- Shape Shifter Adventure (`shifter/!SHIFTER.D$$`)
-- Sir Guy Gallant and the Deadly Warning (`sirguy/GALLANT.AGX`)
-- Storms I (`storms/STORMS.D$$`)
-- Tamoret (`tamoret/TAMORET.D$$`)
-- Escape from Tarabithia (`tarab_sw/TARABITH.D$$`)
-- The Adventure of Tark Simmons (`tark/TARK.D$$`)
-- Witchfinder (`witch/WFINDER.D$$`)
-- Wraith Blaster (`wraith/WB.D$$`)
+- The Pyramids of Mars: `pull lever` opens and closes the TARDIS doors in one turn; AGT 1.35 only opens them. Confirmed, not fixed.
+- The Multi-Dimensional Thief: `order 2471` takes the number, not the object with that synonym (`order #2471` works). Not compared with the original.
+- Shape Shifter: `get in car` is read as "enter"; the game's command is `get car in car`. Not compared with the original.
+- Space Mule: `push 4` also prints "What do you want to push?". Not compared with the original.
 
 ## Bug confirmation (2026-12-07, original DOS runtimes in DOSBox)
 

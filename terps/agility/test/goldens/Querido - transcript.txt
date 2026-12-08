@@ -1,0 +1,3714 @@
+
+Loading game...
+
+/Users/administrator/spatterlight/terps/agility/test/harness/../games/querido/QU
+ERIDO
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+     ▄▄▄▄▄▄▄▄   ▄▄    ▄▄   ▄▄▄▄▄▄▄   ▄▄▄▄▄▄▄▄   ▄▄▄▄   ▄▄▄▄▄▄     ▄▄▄▄▄▄▄▄
+     ░░░░░░░█   ░█    ░█   ░░░░░░█   ░░░░░░░█   ░░░█   ░░░░░░█    ░░░░░░░█
+     ░█    ░█   ░█    ░█   ░▄▄▄▄▄▄   ░█▄▄▄▄░█    ░█    ░█    ░█   ░█    ░█
+     ░█    ░█   ░█    ░█   ░░░░░░█   ░░░░░░░█    ░█    ░█    ░█   ░█    ░█
+     ░█▄▄▄▄░█   ░█▄▄▄▄░█   ░▄▄▄▄▄▄   ░█ ░█▄▄     ░█▄   ░█▄▄▄▄░█   ░█▄▄▄▄░█
+     ░░░░░░░█    ░░░░░█    ░░░░░░█   ░█    ░█   ░░░█   ░░░░░░█    ░░░░░░░█
+         ░█
+
+                  *** een nederlandstalige tekst-adventure ***
+
+                        (C) 1991  Martin Schrijver
+
+[Press any key...]
+
+[ ?????                                                   Score: 0  Moves: 0 ]
+Je droomt dat je wakker wordt en besluit je ogen te openen. Je hoort een concert van krekels, maar ziet in eerste instantie niets. Het is aardedonker en je hoofd bonkt. Je voelt je tamelijk beroerd. Zo te voelen lig je op een hoop stro, die een onaangename geur verspreidt. In het westen schemert licht.
+
+Wat ga je nu doen? > w
+
+[ in oude schuur                                          Score: 0  Moves: 1 ]
+Je hebt duidelijk een kater en zoekt nogal wankelend je weg. De ruimte om je heen komt je volslagen onbekend voor. Terwijl je langzamerhand weer enigszins bij je positieven komt, doe je de onaangename ontdekking dat je geestelijk volkomen "leeg" bent; je geheugen lijkt volledig te zijn uitgewist.
+
+Je bevindt je in een oude schuur. In het midden staat een tafel met twee houten
+stoelen. Op de tafel staan twee glazen. De rest van de ruimte wordt ingenomen
+door gebruiksvoorwerpen die deze naam nauwelijks meer verdienen. In het noorden
+is een uitgang zichtbaar.
+   Er ligt een glazen tube op de grond.
+   Je ziet een zakdoek liggen.
+
+Wat ga je nu doen? > pak zakdoek
+[ in oude schuur                                          Score: 0  Moves: 2 ]
+Je voegt een zijden zakdoek toe aan je bezit.
+
+Wat ga je nu doen? > n
+
+[ op een smal pad                                         Score: 0  Moves: 3 ]
+Je bevindt je op een smal pad. In het zuiden ligt een oude schuur.
+
+Wat ga je nu doen? > n
+
+[ op een smal pad                                         Score: 0  Moves: 4 ]
+Je bevindt je op een smal pad. Het verbreedt zich in het noorden.
+
+Wat ga je nu doen? > n
+
+[ op een pad                                              Score: 0  Moves: 5 ]
+Je bevindt je op een pad dat zich naar het westen en noorden uitstrekt. Naar het zuiden leidt een smal pad.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                              Score: 0  Moves: 6 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                              Score: 0  Moves: 7 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Het bevat hier erg veel kuilen en is daardoor moeilijk begaanbaar.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                              Score: 0  Moves: 8 ]
+De lucht begint te betrekken. Het begint ineens te waaien.
+
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Noordelijk van de weg is tussen de rotsen een opening te zien.
+
+Wat ga je nu doen? > n
+
+[ noordelijk van pad                                      Score: 0  Moves: 9 ]
+Je bevindt je op een begroeid stukje grond tussen de rotsen. De begroeiing
+heeft hier een vreemd, maar wel aantrekkelijk en haast betoverend karakter.
+In het zuiden zie je een pad lopen.
+   Tussen een paar bomen staat een armzalige hut.
+
+Wat ga je nu doen? > betreed hut
+
+[ in hut van heks                                        Score: 0  Moves: 10 ]
+Je bent in een hut die van binnen is opgetuigd met allerlei vreemdsoortige
+snuisterijen. Er hangt een wat beklemmende, zij het toch wel sprookjes-
+achtige sfeer. Op een vuur staat een vreemd brouwsel te pruttelen, van
+waaruit ondefinieerbare dampen opstijgen.
+   Je ziet een oude en lelijke vrouw, een heks zogezegd.
+
+Wat ga je nu doen? > verlaat hut
+[ in hut van heks                                        Score: 0  Moves: 11 ]
+Op het moment dat je aanstalten maakt om de hut weer te verlaten mompelt de oude vrouw enkele onverstaanbare spreuken. Het is vervolgens alsof een onzichtbare hand je tegenhoudt. De vrouw vertelt je hoeveel genoegen ze aan je gezelschap beleeft en lijkt niet van plan je te laten vertrekken...
+
+Tenslotte geeft zij je toch een kans: je mag driemaal gooien met een dobbelsteen die zij op tafel legt. Ze belooft je te laten gaan als je een 6 gooit.
+
+Wat ga je nu doen? > gooi dobbelsteen
+[ in hut van heks                                        Score: 0  Moves: 12 ]
+De dobbelsteen rolt over de tafel...
+
+Je gooit een 3.
+
+Mis, zegt de oude vrouw vol leedvermaak en ze laat een kakelende lach horen.
+
+Wat ga je nu doen? > gooi dobbelsteen
+[ in hut van heks                                        Score: 0  Moves: 13 ]
+De dobbelsteen rolt over de tafel...
+
+Je gooit een 1.
+
+Mis, zegt de oude vrouw vol leedvermaak en ze laat een kakelende lach horen.
+
+Wat ga je nu doen? > gooi dobbelsteen
+[ in hut van heks                                        Score: 0  Moves: 14 ]
+De dobbelsteen rolt over de tafel...
+
+Je gooit een 6.
+
+De vrouw kijkt zwaar teleurgesteld. Je krijgt bijna medelijden met haar. Ze pakt de dobbelsteen en besluit je overeenkomstig haar belofte te laten gaan.
+
+Wat ga je nu doen? > vraag heks over zakdoek
+[ in hut van heks                                        Score: 3  Moves: 15 ]
+De vrouw blijkt de naam die op de zakdoek is geborduurd te kennen. Na enig aandringen vertelt ze bezoek te hebben gehad van een man genaamd Malwin. Deze vertelde haar o.a. dat zijn oorspronkelijke metgezel - na samen wat gedronken te hebben - was achtergebleven in een oude schuur.
+
+In een vlaag van weekhartigheid geeft zij je vervolgens een koperen sleutel. Daarna gedraagt ze zich weer zoals van een rechtgeaarde heks verwacht mag worden.
+
+Wat ga je nu doen? > verlaat hut
+[ noordelijk van pad                                     Score: 3  Moves: 16 ]
+Je bevindt je op een begroeid stukje grond tussen de rotsen. De begroeiing
+heeft hier een vreemd, maar wel aantrekkelijk en haast betoverend karakter.
+In het zuiden zie je een pad lopen.
+   Tussen een paar bomen staat een armzalige hut.
+
+Wat ga je nu doen? > z
+
+[ op een pad                                             Score: 3  Moves: 17 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Noordelijk van de weg is tussen de rotsen een opening te zien.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                             Score: 3  Moves: 18 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Het bevat hier erg veel kuilen en is daardoor moeilijk begaanbaar.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                             Score: 3  Moves: 19 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                             Score: 3  Moves: 20 ]
+Je bevindt je op een pad dat zich naar het westen en noorden uitstrekt. Naar het zuiden leidt een smal pad.
+
+Wat ga je nu doen? > n
+
+[ op een pad                                             Score: 3  Moves: 21 ]
+Je bevindt je op een pad dat naar het oosten en het zuiden afbuigt. Een nauwelijks begaanbare doorgang tussen rotsen en dicht struikgewas geeft uitzicht op een uitgestrekt heideveld in het noordwesten.
+
+Wat ga je nu doen? > nw
+
+[ op de heide                                            Score: 3  Moves: 22 ]
+Je bevindt je op een uitgestrekt heideveld, in het oosten en zuiden begrensd door rotsen. In het zuidoosten zie je een smalle doorgang.
+
+Wat ga je nu doen? > n
+
+[ op de heide                                            Score: 3  Moves: 23 ]
+Je bevindt je op een uitgestrekt heideveld, in het oosten begrensd door rotsen. In het noorden zijn de contouren van een uitgestrekt bos te zien.
+
+Wat ga je nu doen? > n
+
+[ in het bos                                             Score: 3  Moves: 24 ]
+In een donker bos. Het wordt in het oosten begrensd door rotsen. Door de bomen zie je in het zuiden een heideveld schemeren.
+
+Wat ga je nu doen? > n
+
+[ in het bos                                             Score: 3  Moves: 25 ]
+In een donker bos. Behalve ondoorgankelijke rotsen in het oosten zie je alleen maar bomen. Een eekhoorn vlucht verschrikt een boom in.
+
+Wat ga je nu doen? > n
+
+[ in het bos                                             Score: 3  Moves: 26 ]
+In een donker bos. Een kristalhelder beekje slingert zich door dit gebied.
+Het ruikt hier verrassend lekker.
+   Je oog valt op een half onder bladeren verborgen houten kist.
+
+Wat ga je nu doen? > ontsluit kist met sleutel
+[ in het bos                                             Score: 3  Moves: 27 ]
+OK (kist nu met sleutel ontsloten).
+
+Wat ga je nu doen? > open kist
+[ in het bos                                             Score: 6  Moves: 28 ]
+Je opent de KIST.
+   Je ziet een gouden armband.
+   Je ziet een mes.
+
+Wat ga je nu doen? > pak armband
+[ in het bos                                             Score: 6  Moves: 29 ]
+Je voegt een gouden armband toe aan je bezit.
+
+Wat ga je nu doen? > pak mes
+[ in het bos                                             Score: 6  Moves: 30 ]
+Je voegt een verroest mes toe aan je bezit.
+
+Wat ga je nu doen? > leg zakdoek en koperen sleutel
+[ in het bos                                             Score: 6  Moves: 32 ]
+Je legt een zijden zakdoek neer.
+Je legt een koperen sleutel neer.
+
+Wat ga je nu doen? > w
+
+[ in het bos                                             Score: 6  Moves: 33 ]
+In een donker bos.
+
+Wat ga je nu doen? > w
+
+[ in het bos                                             Score: 6  Moves: 34 ]
+In een donker bos. Je wordt aangenaam getroffen door de grote verscheidenheid aan prachtige paddestoelen hier. Een konijn zoekt verstoord zijn hol weer op.
+
+Wat ga je nu doen? > zw
+
+[ in het bos                                             Score: 6  Moves: 35 ]
+Donkere wolken pakken zich boven je hoofd samen. Het lijkt te gaan regenen.
+
+In een donker bos. Rode mieren zorgen hier voor een bloeiende bedrijfscultuur.
+   Er staat hier een uitzonderlijk hoge boom.
+
+Wat ga je nu doen? > klim in boom
+[ boven in een boom                                      Score: 6  Moves: 36 ]
+Na een flinke klimpartij heb je de top van de boom bereikt. Je hebt een prachtig uitzicht. Ten oosten van het bos zie je een oud landhuis. In het westen loopt een rivier. Ten westen daarvan ligt o.a. een dorp en een meer. Heel ver weg zie je in het westen de vage omtrekken van een kasteel. Het maakt iets los in je herinnering, maar je hebt geen idee wat en waarom.
+
+Vlak onder je bevindt zich een vogelnest, zo te zien toebehorend aan een
+vogel met een gepassioneerde verzameldrift, zich voornamelijk richtend op
+blinkende voorwerpen.
+   Je ziet een gouden broche.
+
+Wat ga je nu doen? > pak broche
+[ boven in een boom                                      Score: 7  Moves: 37 ]
+Je voegt een gouden broche toe aan je bezit.
+
+Wat ga je nu doen? > omlaag
+
+[ in het bos                                             Score: 7  Moves: 38 ]
+Je klimt weer uit de boom.
+
+In een donker bos. Rode mieren zorgen hier voor een bloeiende bedrijfscultuur.
+   Er staat hier een uitzonderlijk hoge boom.
+
+Wat ga je nu doen? > n
+
+[ in het bos                                             Score: 7  Moves: 39 ]
+In een donker bos. In het westen verdunt het zich en is het minder donker.
+
+Wat ga je nu doen? > w
+
+[ temidden van struikgewas                               Score: 7  Moves: 40 ]
+Je baant je een weg door struiken en andere lage begroeiing. Vogels vliegen verschrikt op en je hoort kikkers kwaken. In het westen zie je een rivier. In het oosten ligt een uitgestrekt bos.
+
+Wat ga je nu doen? > w
+
+[ op de oever                                            Score: 7  Moves: 41 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier. De oever is in noordelijke richting verder ontoegankelijk. In het oosten heeft de rotsmassa plaatsgemaakt voor struikgewas.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                            Score: 7  Moves: 42 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                            Score: 7  Moves: 43 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier. De bodem is hier nogal drassig en je hebt veel moeite om op de been te blijven.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                            Score: 7  Moves: 44 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier.
+   Aan de oever ligt een houten boot.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                            Score: 7  Moves: 45 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                            Score: 7  Moves: 46 ]
+Je bevindt je op de oostelijke oever van een rivier. De stroom buigt hier af van het zuidoosten naar het noorden.
+
+Wat ga je nu doen? > zo
+
+[ op de oever                                            Score: 7  Moves: 47 ]
+Je bevindt je op de oostelijke oever van een rivier. De stroom buigt hier af van het zuiden naar het noordwesten. In oostelijke richting strekt zich een pad uit.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                            Score: 7  Moves: 48 ]
+Je bevindt je op de oostelijke oever van een rivier.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                            Score: 7  Moves: 49 ]
+Je bevindt je op de oostelijke oever van een rivier. In het oosten is een opening in de rotsmassa zichtbaar.
+
+Wat ga je nu doen? > o
+
+[ temidden van rotsen                                    Score: 7  Moves: 50 ]
+Je bent omgeven door rotsen. In het westen zie je een rivier. In het noorden gaapt de opening van een grot.
+
+Wat ga je nu doen? > n
+
+[ in een grot                                            Score: 7  Moves: 51 ]
+Je voelt de eerste regendruppels.
+
+Je bent in een grot die in het verleden wel eens als (tijdelijk) onderdak
+gediend schijnt te hebben, gezien enkele achtergelaten voorwerpen en wat
+bedorven etensresten.
+   In een hoek van de grot zie je een touw ...
+   ... waaraan een hond vastgebonden blijkt te zijn.
+
+Wat ga je nu doen? > snijd touw met mes
+[ in een grot                                           Score: 10  Moves: 52 ]
+Je snijdt het touw volledig aan stukken en bevrijdt de hond. Hoewel erg verzwakt, slaagt de hond erin nog te kwispelstaarten en tegen je op te springen. Blijkbaar is hij (zij?) van plan om je op je tocht verder te vergezellen.
+
+Wat ga je nu doen? > leg mes
+[ in een grot                                           Score: 10  Moves: 53 ]
+Je legt een verroest mes neer.
+
+Wat ga je nu doen? > z
+
+[ temidden van rotsen                                   Score: 10  Moves: 54 ]
+Je bent omgeven door rotsen. In het westen zie je een rivier. In het noorden
+gaapt de opening van een grot.
+   De hond blaft een paar maal.
+
+Wat ga je nu doen? > w
+
+[ op de oever                                           Score: 10  Moves: 55 ]
+Je bevindt je op de oostelijke oever van een rivier. In het oosten is een
+opening in de rotsmassa zichtbaar.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > z
+
+[ op de oever                                           Score: 10  Moves: 56 ]
+Je bevindt je op de oostelijke oever van een rivier. De oever is naar het
+zuiden verder ontoegankelijk.
+   Je ziet een dode vis.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > eet vis
+[ op de oever                                           Score: 13  Moves: 57 ]
+Al bij de eerste hap stuiten je tanden op iets hards...
+   Je ziet een gouden ring.
+
+Wat ga je nu doen? > pak ring
+[ op de oever                                           Score: 13  Moves: 58 ]
+Je voegt een gouden ring toe aan je bezit.
+
+Wat ga je nu doen? > i
+[ op de oever                                           Score: 13  Moves: 59 ]
+Je bezit het volgende:
+   gouden armband
+   gouden ring
+   gouden broche
+
+Wat ga je nu doen? > n
+
+[ op de oever                                           Score: 13  Moves: 60 ]
+Je bevindt je op de oostelijke oever van een rivier. In het oosten is een
+opening in de rotsmassa zichtbaar.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > n
+
+[ op de oever                                           Score: 13  Moves: 61 ]
+Je bevindt je op de oostelijke oever van een rivier.
+   De hond blaft een paar maal.
+
+Wat ga je nu doen? > n
+
+[ op de oever                                           Score: 13  Moves: 62 ]
+Je bevindt je op de oostelijke oever van een rivier. De stroom buigt hier
+af van het zuiden naar het noordwesten. In oostelijke richting strekt zich
+een pad uit.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                            Score: 13  Moves: 63 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                            Score: 13  Moves: 64 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+Noordelijk van de weg is tussen de rotsen een opening te zien.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                            Score: 13  Moves: 65 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+Het bevat hier erg veel kuilen en is daardoor moeilijk begaanbaar.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                            Score: 13  Moves: 66 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                            Score: 13  Moves: 67 ]
+Je bevindt je op een pad dat zich naar het westen en noorden uitstrekt.
+Naar het zuiden leidt een smal pad.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > n
+
+[ op een pad                                            Score: 13  Moves: 68 ]
+Je bevindt je op een pad dat naar het oosten en het zuiden afbuigt. Een
+nauwelijks begaanbare doorgang tussen rotsen en dicht struikgewas geeft
+uitzicht op een uitgestrekt heideveld in het noordwesten.
+   De hond zoekt even een boom op.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                            Score: 13  Moves: 69 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+Een zandpad met veel boomwortels en keien leidt naar het noorden.
+   De hond zoekt je gezelschap weer op.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                            Score: 13  Moves: 70 ]
+Het begint nu echt te regenen. Je bent hier eigenlijk niet echt op gekleed.
+
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+Ten zuiden van het pad zie je tussen de bomen een ruïne liggen.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > z
+
+[ in ruïne                                              Score: 13  Moves: 71 ]
+In een ruïne. Het is volstrekt onduidelijk wat deze bouwval in het
+verleden heeft voorgesteld. Tussen de brokstukken is een opening te
+zien met restanten van een trap die naar beneden leidt.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > l
+
+[ in kelder van ruïne                                   Score: 13  Moves: 72 ]
+Je bevindt je in de kelder van de ruïne. Er dringt net voldoende licht
+naar binnen om de vage omtrekken van deze ruimte te zien. Er hangt een
+muffe, misselijkmakende lucht. De muren zijn beschimmeld en tonen scheuren.
+   Een van de muren bevat vlak boven de grond een opening.
+   Aan een andere muur is een ijzeren ketting bevestigd.
+   Je wordt vergezeld door een magere hond.
+
+Wat ga je nu doen? > trek ketting
+[ in kelder van ruïne                                   Score: 13  Moves: 73 ]
+Je trekt eens flink aan de ketting, maar meer dan een pijnscheut in je schouder en wat op de grond neervallend gruis levert dit niet op.
+
+Wat ga je nu doen? > trek ketting
+[ in kelder van ruïne                                   Score: 13  Moves: 74 ]
+Je trekt nogmaals aan de ketting. Er lijkt nu enige beweging in de steen te komen.
+
+Wat ga je nu doen? > trek ketting
+[ in kelder van ruïne                                   Score: 16  Moves: 75 ]
+Bij je derde poging trek je de ketting met steen en al uit de muur. Door al dat geweld breekt de ketting en ook de steen daarbij in vele stukken. * Achter de steen blijkt zich een gouden munt te bevinden.
+
+Wat ga je nu doen? > pak munt
+[ in kelder van ruïne                                   Score: 16  Moves: 76 ]
+Je voegt een gouden munt toe aan je bezit.
+
+Wat ga je nu doen? > h
+
+[ in kelder van ruïne                                   Score: 17  Moves: 77 ]
+Op het moment dat je de trap wilt beklimmen kruipt de hond in de opening in de muur en keert terug met in zijn bek een verbogen sleutel. Kwispelstaartend legt hij hem voor je voeten neer. Hij is blijkbaar in de veronderstelling dat hij hiermee voldoende dankbaarheid voor zijn bevrijding heeft getoond, want hij blaft nog een laatste keer en verdwijnt voorgoed uit het zicht.
+
+Wat ga je nu doen? > pak verbogen sleutel
+[ in kelder van ruïne                                   Score: 17  Moves: 78 ]
+Je voegt een verbogen sleutel toe aan je bezit.
+
+Wat ga je nu doen? > h
+
+[ in ruïne                                              Score: 17  Moves: 79 ]
+In een ruïne. Het is volstrekt onduidelijk wat deze bouwval in het verleden heeft voorgesteld. Tussen de brokstukken is een opening te zien met restanten van een trap die naar beneden leidt.
+
+Wat ga je nu doen? > n
+
+[ op een pad                                            Score: 17  Moves: 80 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Ten zuiden van het pad zie je tussen de bomen een ruïne liggen.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                            Score: 17  Moves: 81 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Een zandpad met veel boomwortels en keien leidt naar het noorden.
+
+Wat ga je nu doen? > n
+
+[ op een zandpad                                        Score: 17  Moves: 82 ]
+Je bevindt je op een zandpad. In het noorden zie je een oud en vervallen huis
+liggen. Gezien het welig tierende onkruid en de staat waarin het nu verkeert
+is het kennelijk niet bewoond.
+   Een ijzeren hek omsluit het huis.
+
+Wat ga je nu doen? > ontsluit hek met verbogen sleutel
+[ op een zandpad                                        Score: 17  Moves: 83 ]
+OK (hek nu met sleutel ontsloten).
+
+Wat ga je nu doen? > open hek
+[ op een zandpad                                        Score: 17  Moves: 84 ]
+OK (hek nu open).
+
+Wat ga je nu doen? > leg verbogen sleutel
+[ op een zandpad                                        Score: 17  Moves: 85 ]
+Je legt een verbogen sleutel neer.
+
+Wat ga je nu doen? > n
+
+[ in de hal                                             Score: 17  Moves: 86 ]
+Je loopt in de richting van het huis en passeert een half overwoekerde vijver met een allang niet meer functionerende, maar wel erg kunstzinnig vormgegeven fontein in het midden. Bijna struikelend over de deels verbrokkelde stoep ga je het huis binnen via de onafgesloten voordeur.
+
+Je bevindt je in de stoffige hal van het oude huis. Vale plekken op de muur wekken de indruk dat daar in betere tijden schilderijen hebben gehangen. De betegelde vloer verkeert nog in tamelijk goede staat. Een open deur in het oosten geeft zicht op wat een woonkamer lijkt. Een gang leidt verder noordwaarts. Een halfopenstaande deur leidt zuidwaarts het huis uit.
+
+Wat ga je nu doen? > o
+
+[ woonkamer                                             Score: 20  Moves: 87 ]
+In de woonkamer. Er staan wat oude meubels, die echter wel hun beste tijd
+gehad hebben. Alles is bedekt met een dikke laag stof. In het noorden ligt
+een keuken. Een open deur in het westen geeft uitzicht op de hal.
+   In een hoek van de kamer zie je een staande klok.
+
+Wat ga je nu doen? > open klok
+[ woonkamer                                             Score: 20  Moves: 88 ]
+Je opent de KLOK.
+   Je ziet een koperen slinger.
+
+Wat ga je nu doen? > draai slinger
+[ woonkamer                                             Score: 23  Moves: 89 ]
+Je draait de slinger een aantal malen en de klok begint weer te lopen. Even later slaat de klok luid driemaal. Het onverwachte geluid doet je schrikken. Er valt iets op de grond, blijkbaar losgeraakt door dit geweld. * Je ziet een gouden ketting.
+
+Wat ga je nu doen? > pak gouden ketting
+[ woonkamer                                             Score: 23  Moves: 90 ]
+Je voegt een gouden ketting toe aan je bezit.
+
+Wat ga je nu doen? > n
+
+[ keuken                                                Score: 23  Moves: 91 ]
+In de keuken. Op een aanrecht staan wat gedeukte potten en pannen. De vloer
+is bedekt met vervuilde tegels. Een wand bevat een openstaande keukenkast.
+   Je ziet een bolvormige fles.
+
+Wat ga je nu doen? > pak fles
+[ keuken                                                Score: 23  Moves: 92 ]
+Je voegt een bolvormige fles toe aan je bezit.
+
+Wat ga je nu doen? > z
+
+[ woonkamer                                             Score: 23  Moves: 93 ]
+In de woonkamer. Er staan wat oude meubels, die echter wel hun beste tijd
+gehad hebben. Alles is bedekt met een dikke laag stof. In het noorden ligt
+een keuken. Een open deur in het westen geeft uitzicht op de hal.
+   In een hoek van de kamer zie je een staande klok.
+      Je ziet een koperen slinger.
+
+Wat ga je nu doen? > w
+
+[ in de hal                                             Score: 23  Moves: 94 ]
+Je bevindt je in de stoffige hal van het oude huis. Vale plekken op de muur wekken de indruk dat daar in betere tijden schilderijen hebben gehangen. De betegelde vloer verkeert nog in tamelijk goede staat. Een open deur in het oosten geeft zicht op wat een woonkamer lijkt. Een gang leidt verder noordwaarts. Een halfopenstaande deur leidt zuidwaarts het huis uit.
+
+Wat ga je nu doen? > z
+
+[ op een zandpad                                        Score: 23  Moves: 95 ]
+Je verlaat het huis en loopt langs de vijver en het hek naar het zuiden.
+
+Je bevindt je op een zandpad. In het noorden zie je een oud en vervallen huis
+liggen. Gezien het welig tierende onkruid en de staat waarin het nu verkeert
+is het kennelijk niet bewoond.
+   Je ziet een verbogen sleutel.
+   Een ijzeren hek omsluit het huis.
+
+Wat ga je nu doen? > z
+
+[ op een pad                                            Score: 23  Moves: 96 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Een zandpad met veel boomwortels en keien leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                            Score: 23  Moves: 97 ]
+Je bevindt je op een pad dat naar het oosten en het zuiden afbuigt. Een nauwelijks begaanbare doorgang tussen rotsen en dicht struikgewas geeft uitzicht op een uitgestrekt heideveld in het noordwesten.
+
+Wat ga je nu doen? > nw
+
+[ op de heide                                           Score: 23  Moves: 98 ]
+Je bevindt je op een uitgestrekt heideveld, in het oosten en zuiden begrensd door rotsen. In het zuidoosten zie je een smalle doorgang.
+
+Wat ga je nu doen? > n
+
+[ op de heide                                           Score: 23  Moves: 99 ]
+Je bevindt je op een uitgestrekt heideveld, in het oosten begrensd door rotsen. In het noorden zijn de contouren van een uitgestrekt bos te zien.
+
+Wat ga je nu doen? > nw
+
+[ in het bos                                           Score: 23  Moves: 100 ]
+In een donker bos. In het zuiden zie je vaag een uitgestrekt heideveld.
+
+Wat ga je nu doen? > w
+
+[ in het bos                                           Score: 23  Moves: 101 ]
+In een donker bos.
+
+Wat ga je nu doen? > w
+
+[ in het bos                                           Score: 23  Moves: 102 ]
+In een donker bos. De bodem is hier bedekt met een mosachtige en verende laag.
+   Tegen een van de bomen ligt een oude, magere zwerver.
+
+Wat ga je nu doen? > geef fles aan zwerver
+[ in het bos                                           Score: 26  Moves: 103 ]
+De man steekt zijn handen reikhalzend uit naar de fles en neemt een paar flinke slokken. Enige tijd later lijkt zijn blik op de wereld aanzienlijk begripvoller te zijn geworden. Hij maakt je deelgenoot van zijn filosofische levensbeschouwing en biedt je een slok uit de fles aan. Vriendelijk maar beslist weiger je. Hij staat er echter op zijn dankbaarheid te tonen. Als blijk daarvan overhandigt hij je tenslotte een stukje kaas.
+
+Wat ga je nu doen? > i
+[ in het bos                                           Score: 26  Moves: 104 ]
+Je bezit het volgende:
+   gouden armband
+   gouden ring
+   gouden munt
+   gouden ketting
+   stukje kaas
+   gouden broche
+
+Wat ga je nu doen? > o
+
+[ in het bos                                           Score: 26  Moves: 105 ]
+In een donker bos.
+
+Wat ga je nu doen? > o
+
+[ in het bos                                           Score: 26  Moves: 106 ]
+In een donker bos. In het zuiden zie je vaag een uitgestrekt heideveld.
+
+Wat ga je nu doen? > z
+
+[ op de heide                                          Score: 26  Moves: 107 ]
+Je bevindt je op een uitgestrekt heideveld, in het westen begrensd door rotsen. In het noorden zijn de contouren van een uitgestrekt bos te zien.
+
+Wat ga je nu doen? > zo
+
+[ op de heide                                          Score: 26  Moves: 108 ]
+Het regent behoorlijk. Je wordt door- en doornat.
+
+Je bevindt je op een uitgestrekt heideveld, in het oosten en zuiden begrensd door rotsen. In het zuidoosten zie je een smalle doorgang.
+
+Wat ga je nu doen? > zo
+
+[ op een pad                                           Score: 26  Moves: 109 ]
+Je bevindt je op een pad dat naar het oosten en het zuiden afbuigt. Een nauwelijks begaanbare doorgang tussen rotsen en dicht struikgewas geeft uitzicht op een uitgestrekt heideveld in het noordwesten.
+
+Wat ga je nu doen? > o
+
+[ op een pad                                           Score: 26  Moves: 110 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Een zandpad met veel boomwortels en keien leidt naar het noorden.
+
+Wat ga je nu doen? > n
+
+[ op een zandpad                                       Score: 26  Moves: 111 ]
+Je bevindt je op een zandpad. In het noorden zie je een oud en vervallen huis
+liggen. Gezien het welig tierende onkruid en de staat waarin het nu verkeert
+is het kennelijk niet bewoond.
+   Je ziet een verbogen sleutel.
+   Een ijzeren hek omsluit het huis.
+
+Wat ga je nu doen? > n
+
+[ in de hal                                            Score: 26  Moves: 112 ]
+Je loopt in de richting van het huis en passeert een half overwoekerde vijver met een allang niet meer functionerende, maar wel erg kunstzinnig vormgegeven fontein in het midden. Bijna struikelend over de deels verbrokkelde stoep ga je het huis binnen via de onafgesloten voordeur.
+
+Je bevindt je in de stoffige hal van het oude huis. Vale plekken op de muur wekken de indruk dat daar in betere tijden schilderijen hebben gehangen. De betegelde vloer verkeert nog in tamelijk goede staat. Een open deur in het oosten geeft zicht op wat een woonkamer lijkt. Een gang leidt verder noordwaarts. Een halfopenstaande deur leidt zuidwaarts het huis uit.
+
+Wat ga je nu doen? > n
+
+[ gang / trapportaal                                   Score: 26  Moves: 113 ]
+In de gang. In het oosten ligt een keuken. Een trap leidt naar boven.
+
+Wat ga je nu doen? > h
+
+[ gang / trapportaal                                   Score: 26  Moves: 114 ]
+In de gang, die zich verder uitstrekt naar het zuiden. Een trap leidt omlaag. In het oosten ligt een slaapkamer.
+
+Wat ga je nu doen? > z
+
+[ gang                                                 Score: 26  Moves: 115 ]
+In de gang, die zich verder uitstrekt naar het noorden. In het oosten ligt een slaapkamer.
+
+Wat ga je nu doen? > o
+
+[ zuidelijke slaapkamer                                Score: 26  Moves: 116 ]
+In de zuidelijke slaapkamer. In het midden van de kamer staan een bed en twee
+stoelen. In een hoek staat een tafeltje met daarop een lege waterkan en een
+kandelaar met een stompje kaars erin. Verspreid over de vloer liggen enkele
+muizekeutels en - inderdaad - in de oostelijke wand is een muizehol te zien.
+   Een grijze muis verdwijnt bij je binnenkomst razendsnel in zijn hol.
+
+Wat ga je nu doen? > leg kaas
+[ zuidelijke slaapkamer                                Score: 26  Moves: 117 ]
+Je legt een stukje kaas neer.
+
+Wat ga je nu doen? > w
+
+[ gang                                                 Score: 29  Moves: 118 ]
+In de gang, die zich verder uitstrekt naar het noorden. In het oosten ligt een slaapkamer.
+
+Wat ga je nu doen? > o
+
+[ zuidelijke slaapkamer                                Score: 29  Moves: 119 ]
+In de zuidelijke slaapkamer. In het midden van de kamer staan een bed en twee
+stoelen. In een hoek staat een tafeltje met daarop een lege waterkan en een
+kandelaar met een stompje kaars erin. Verspreid over de vloer liggen enkele
+muizekeutels en - inderdaad - in de oostelijke wand is een muizehol te zien.
+   Waar je eerder de kaas had neergelegd, ligt nu een gouden oorbel!
+   Een grijze muis verdwijnt bij je binnenkomst razendsnel in zijn hol.
+
+Wat ga je nu doen? > pak oorbel
+[ zuidelijke slaapkamer                                Score: 29  Moves: 120 ]
+Je PAKt de GOUDEN OORBEL.
+
+Wat ga je nu doen? > w
+
+[ gang                                                 Score: 29  Moves: 121 ]
+In de gang, die zich verder uitstrekt naar het noorden. In het oosten ligt een slaapkamer.
+
+Wat ga je nu doen? > n
+
+[ gang / trapportaal                                   Score: 29  Moves: 122 ]
+In de gang, die zich verder uitstrekt naar het zuiden. Een trap leidt omlaag. In het oosten ligt een slaapkamer.
+
+Wat ga je nu doen? > l
+
+[ gang / trapportaal                                   Score: 29  Moves: 123 ]
+In de gang. In het oosten ligt een keuken. Een trap leidt naar boven.
+
+Wat ga je nu doen? > z
+
+[ in de hal                                            Score: 29  Moves: 124 ]
+Je bevindt je in de stoffige hal van het oude huis. Vale plekken op de muur wekken de indruk dat daar in betere tijden schilderijen hebben gehangen. De betegelde vloer verkeert nog in tamelijk goede staat. Een open deur in het oosten geeft zicht op wat een woonkamer lijkt. Een gang leidt verder noordwaarts. Een halfopenstaande deur leidt zuidwaarts het huis uit.
+
+Wat ga je nu doen? > z
+
+[ op een zandpad                                       Score: 29  Moves: 125 ]
+Je verlaat het huis en loopt langs de vijver en het hek naar het zuiden.
+
+Je bevindt je op een zandpad. In het noorden zie je een oud en vervallen huis
+liggen. Gezien het welig tierende onkruid en de staat waarin het nu verkeert
+is het kennelijk niet bewoond.
+   Je ziet een verbogen sleutel.
+   Een ijzeren hek omsluit het huis.
+
+Wat ga je nu doen? > z
+
+[ op een pad                                           Score: 29  Moves: 126 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Een zandpad met veel boomwortels en keien leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 29  Moves: 127 ]
+Je bevindt je op een pad dat naar het oosten en het zuiden afbuigt. Een nauwelijks begaanbare doorgang tussen rotsen en dicht struikgewas geeft uitzicht op een uitgestrekt heideveld in het noordwesten.
+
+Wat ga je nu doen? > z
+
+[ op een pad                                           Score: 29  Moves: 128 ]
+Je bevindt je op een pad dat zich naar het westen en noorden uitstrekt. Naar het zuiden leidt een smal pad.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 29  Moves: 129 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 29  Moves: 130 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Het bevat hier erg veel kuilen en is daardoor moeilijk begaanbaar.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 29  Moves: 131 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Noordelijk van de weg is tussen de rotsen een opening te zien.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 29  Moves: 132 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+
+Wat ga je nu doen? > w
+
+[ op de oever                                          Score: 29  Moves: 133 ]
+Je bevindt je op de oostelijke oever van een rivier. De stroom buigt hier af van het zuiden naar het noordwesten. In oostelijke richting strekt zich een pad uit.
+
+Wat ga je nu doen? > nw
+
+[ op de oever                                          Score: 29  Moves: 134 ]
+Je bevindt je op de oostelijke oever van een rivier. De stroom buigt hier af van het zuidoosten naar het noorden.
+
+Wat ga je nu doen? > n
+
+[ op de oever                                          Score: 29  Moves: 135 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier.
+
+Wat ga je nu doen? > n
+
+[ op de oever                                          Score: 29  Moves: 136 ]
+De regen valt nu bij bakken uit de hemel. Je druipt.
+
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier.
+   Aan de oever ligt een houten boot.
+
+Wat ga je nu doen? > stap in boot
+[ op de oever                                          Score: 29  Moves: 137 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > w
+
+[ op de oever                                          Score: 29  Moves: 138 ]
+Je maakt aanstalten om weg te varen. Je wordt echter tegengehouden. Een man houdt de boot vast en verlangt in eerste instantie een kleine tegemoetkoming voor het gebruik van zijn boot. Na je wat beter bekeken te hebben lijkt hij echter enigszins te schrikken en vertelt hij zijn boot niet aan jou ter beschikking te willen stellen.
+
+Na enig aandringens vertelt hij dat onlangs een man met de naam Malwin voor het gebruik van zijn boot rijkelijk had betaald, onder voorwaarde dat hij jou niet zou doorlaten. Maar hij is - goedhartig als de man zegt te zijn - bereid van die toezegging af te zien, mits daar iets tegenover staat. Hij lijkt in dit verband een voorkeur te hebben voor gouden voorwerpen.
+
+Wat ga je nu doen? > geef armband aan bootsman
+[ op de oever                                          Score: 30  Moves: 139 ]
+Je geeft de gouden ARMBAND aan de bootsman.
+
+Wat ga je nu doen? > geef ring aan bootsman
+[ op de oever                                          Score: 31  Moves: 140 ]
+Je geeft de gouden RING aan de bootsman.
+
+Wat ga je nu doen? > geef munt aan bootsman
+[ op de oever                                          Score: 32  Moves: 141 ]
+Je geeft de gouden MUNT aan de bootsman.
+
+Wat ga je nu doen? > geef gouden ketting aan bootsman
+[ op de oever                                          Score: 33  Moves: 142 ]
+Je geeft de gouden KETTING aan de bootsman.
+
+Wat ga je nu doen? > geef broche aan bootsman
+[ op de oever                                          Score: 34  Moves: 143 ]
+Je geeft de gouden BROCHE aan de bootsman.
+
+Wat ga je nu doen? > geef oorbel aan bootsman
+[ op de oever                                          Score: 35  Moves: 144 ]
+Je geeft de gouden OORBEL aan de bootsman. De man is tevreden met de ontvangen voorwerpen en biedt je de gelegenheid naar de overkant van de rivier te varen...
+
+Wat ga je nu doen? > w
+
+[ oever                                                Score: 40  Moves: 145 ]
+Je vaart naar de overzijde van de rivier...
+
+Je voelt je tamelijk voldaan, aangezien je het eerste gedeelte van je tocht succesvol hebt afgerond. Hoewel je geheugen nog lang niet in orde is, voel je je geestelijk al weer wat opgeknapt. Duidelijk is in ieder geval geworden dat je tijdens je tocht een man genaamd Malwin hebt ontmoet, die je blijkbaar voor oud vuil in een schuur heeft achtergelaten. De reden van e.e.a. roept echter nog veel vraagtekens bij je op.
+
+Je bevindt je op de westelijke oever van de rivier. Een zo op het oog goed
+begaanbare, maar stoffige landweg strekt zich uit in westelijke richting.
+   Je zit in een houten boot.
+
+Wat ga je nu doen? > verlaat boot
+[ oever                                                Score: 40  Moves: 146 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 40  Moves: 147 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 40  Moves: 148 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het noorden.
+
+Wat ga je nu doen? > n
+
+[ smal paadje                                          Score: 40  Moves: 149 ]
+Je bevindt je op een smal paadje.
+
+Wat ga je nu doen? > n
+
+[ smal paadje                                          Score: 40  Moves: 150 ]
+Je bevindt je op een smal paadje. De grond is hier op sommige plaatsen zwartgeblakerd. Het paadje eindigt verder in het noorden in een grot.
+
+Wat ga je nu doen? > n
+
+[ in grot van rode draak                               Score: 40  Moves: 151 ]
+Je staat oog in oog met een indrukwekkende, roodkleurige draak. Hij brult op angstaanjagende wijze en uit zijn bek lekken vlammen. Deze staan weliswaar nu nog op de spaarbrander, maar daar lijkt spoedig verandering in te komen.
+
+Je bevindt je in een grot, die zich naar het noorden nog enigszins
+verdiept. De grot heeft zwartgeblakerde wanden en ruikt aangebrand.
+   In de grot bevindt zich een rode draak.
+
+Wat ga je nu doen? > z
+
+[ smal paadje                                          Score: 40  Moves: 152 ]
+Je bevindt je op een smal paadje. De grond is hier op sommige plaatsen zwartgeblakerd. Het paadje eindigt verder in het noorden in een grot.
+
+Wat ga je nu doen? > z
+
+[ smal paadje                                          Score: 40  Moves: 153 ]
+Je bevindt je op een smal paadje.
+
+Wat ga je nu doen? > z
+
+[ op een landweg                                       Score: 40  Moves: 154 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 40  Moves: 155 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het zuiden.
+
+Wat ga je nu doen? > z
+
+[ smal paadje                                          Score: 40  Moves: 156 ]
+Je bevindt je op een smal paadje.
+
+Wat ga je nu doen? > z
+
+[ smal paadje                                          Score: 40  Moves: 157 ]
+Je bevindt je op een smal paadje. De grond is hier op sommige plaatsen zwartgeblakerd. Het paadje eindigt verder in het zuiden in een grot.
+
+Wat ga je nu doen? > z
+
+[ in grot van groene draak                             Score: 41  Moves: 158 ]
+Een indrukwekkende, groenkleurige draak verheft zich voor je. Hij staart je aan met een vlammende blik en bek, op een tamelijk angstaanjagende en hoogst ongastvrije wijze.
+
+Na enig flink gesnuif ontdekt de draak dat je bij zijn aartsvijand op bezoek bent geweest. Je hebt terstond volledig voor hem afgedaan en hij komt nogal heetgebakerd je richting uit, vastbesloten om je niet alleen te verjagen, maar ook om meer definitieve maatregelen te treffen...
+
+Je bevindt je in een zwartgeblakerde grot.
+   Je voelt de hete adem van de groene draak in je nek.
+
+Wat ga je nu doen? > n
+
+[ smal paadje                                          Score: 41  Moves: 159 ]
+Je bevindt je op een smal paadje. De grond is hier op sommige plaatsen
+zwartgeblakerd. Het paadje eindigt verder in het zuiden in een grot.
+   Je voelt de hete adem van de groene draak in je nek.
+
+Wat ga je nu doen? > n
+
+[ smal paadje                                          Score: 41  Moves: 160 ]
+Je bevindt je op een smal paadje.
+   Je voelt de hete adem van de groene draak in je nek.
+
+Wat ga je nu doen? > n
+
+[ op een landweg                                       Score: 41  Moves: 161 ]
+De zon verdwijnt achter het wolkendek.
+
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het zuiden.
+   Je voelt de hete adem van de groene draak in je nek.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 41  Moves: 162 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het noorden.
+   Je voelt de hete adem van de groene draak in je nek.
+
+Wat ga je nu doen? > n
+
+[ smal paadje                                          Score: 41  Moves: 163 ]
+Je bevindt je op een smal paadje.
+   Je voelt de hete adem van de groene draak in je nek.
+
+Wat ga je nu doen? > n
+
+[ smal paadje                                          Score: 41  Moves: 164 ]
+Je bevindt je op een smal paadje. De grond is hier op sommige plaatsen
+zwartgeblakerd. Het paadje eindigt verder in het noorden in een grot.
+   Je voelt de hete adem van de groene draak in je nek.
+
+Wat ga je nu doen? > n
+
+[ in grot van rode draak                               Score: 44  Moves: 165 ]
+Je staat oog in oog met een indrukwekkende, roodkleurige draak. Hij brult op angstaanjagende wijze en uit zijn bek lekken vlammen. Deze staan weliswaar nu nog op de spaarbrander, maar daar lijkt spoedig verandering in te komen.
+
+Zodra hij echter je achtervolger in het oog krijgt, verliest hij alle aandacht voor jou. Dit laatste geldt overigens ook voor je achtervolger. De beide monsters stormen op elkaar af en raken onderling verwikkeld in een vurige strijd, vergezeld van indrukwekkend gebrul. Als de stof- en rookwolken zijn opgetrokken, blijkt dat alleen jij het geweld hebt overleefd.
+
+Je bevindt je in een grot, die zich naar het noorden nog enigszins
+verdiept. De grot heeft zwartgeblakerde wanden en ruikt aangebrand.
+   Er liggen twee dode draken op de grond.
+
+Wat ga je nu doen? > n
+
+[ in grot van rode draak                               Score: 44  Moves: 166 ]
+Je bevindt je in het noordelijke gedeelte van de grot. Dit is blijkbaar een
+soort 'provisiekamer', gezien de deels aangebrande botten die hier liggen.
+   Je ziet een handschoen liggen.
+   Je ziet een scherpe bijl.
+
+Wat ga je nu doen? > pak handschoen
+[ in grot van rode draak                               Score: 44  Moves: 167 ]
+Je voegt een zwarte handschoen toe aan je bezit.
+
+Wat ga je nu doen? > pak bijl
+[ in grot van rode draak                               Score: 44  Moves: 168 ]
+Je voegt een scherpe bijl toe aan je bezit.
+
+Wat ga je nu doen? > draag handschoen
+[ in grot van rode draak                               Score: 44  Moves: 169 ]
+Je draagt nu een handschoen.
+
+Wat ga je nu doen? > z
+
+[ in grot van rode draak                               Score: 44  Moves: 170 ]
+Je bevindt je in een grot, die zich naar het noorden nog enigszins
+verdiept. De grot heeft zwartgeblakerde wanden en ruikt aangebrand.
+   Er liggen twee dode draken op de grond.
+
+Wat ga je nu doen? > z
+
+[ smal paadje                                          Score: 44  Moves: 171 ]
+Je bevindt je op een smal paadje. De grond is hier op sommige plaatsen zwartgeblakerd. Het paadje eindigt verder in het noorden in een grot.
+
+Wat ga je nu doen? > z
+
+[ smal paadje                                          Score: 44  Moves: 172 ]
+Je bevindt je op een smal paadje.
+
+Wat ga je nu doen? > z
+
+[ op een landweg                                       Score: 44  Moves: 173 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 174 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het zuiden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 175 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 176 ]
+Je bevindt je op een stoffige landweg. Aan weerszijden ervan staan op dit gedeelte prachtig gekleurde bloemen, die een heerlijke geur verspreiden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 177 ]
+Je bevindt je op een stoffige landweg. Tussen de begroeiing is een smal pad te zien dat naar het zuiden loopt. De omgeving is hier schitterend.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 178 ]
+Je bevindt je op een stoffige landweg. Aan weerszijden ligt een prachtig en overweldigend landschap. Een smalle aftakking leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 179 ]
+Je bevindt je op een stoffige landweg. De weg is hier tamelijk slecht begaanbaar door boomstronken. Een aftakking leidt naar het zuidwesten.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 180 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 181 ]
+Je bevindt je op een stoffige landweg. In het westen ligt een dorp.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 182 ]
+Je bevindt je op een landweg die hier met keien is geplaveid. Tussen de keien groeit gras. Een zijstraatje leidt noordwaarts een klein dorp in.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 44  Moves: 183 ]
+Je bevindt je op een met keien geplaveide weg, in het noorden begrensd door enkele oude huizen. De weg buigt af naar het zuidwesten. Een smal straatje loopt zuidwaarts.
+
+Wat ga je nu doen? > z
+
+[ doodlopend straatje                                  Score: 44  Moves: 184 ]
+Je bevindt je in een smal en doodlopend straatje, een zuidelijke aftakking
+van de weg in het noorden. Het is maar erg kort en er groeit gras tussen de
+keien. Aan weerszijden staan enkele bouwvallige en kleine woningen.
+   Op het einde van het straatje ligt een bouwvallig gebouw.
+
+Wat ga je nu doen? > betreed herberg
+
+[ oude herberg                                         Score: 44  Moves: 185 ]
+Je bevindt je in een bouwvallige ruimte, waarvan deuren en ramen zijn
+verdwenen. Wat over is van de inrichting doet je denken aan een herberg,
+die tijden geleden bij gebrek aan klandizie (althans betalende klanten)
+is gesloten. De ruimte wordt nog slechts bewoond door minvermogende
+schepsels als muizen en andere op meer dan twee benen lopende wezens.
+   Je ziet een gespikkelde kurk liggen.
+   De muur achter de bar bevat een houten deur.
+
+Wat ga je nu doen? > pak kurk
+[ oude herberg                                         Score: 44  Moves: 186 ]
+Je voegt een gespikkelde kurk toe aan je bezit.
+
+Wat ga je nu doen? > verlaat herberg
+[ doodlopend straatje                                  Score: 44  Moves: 187 ]
+Je bevindt je in een smal en doodlopend straatje, een zuidelijke aftakking
+van de weg in het noorden. Het is maar erg kort en er groeit gras tussen de
+keien. Aan weerszijden staan enkele bouwvallige en kleine woningen.
+   Op het einde van het straatje ligt een bouwvallig gebouw.
+
+Wat ga je nu doen? > n
+
+[ op een landweg                                       Score: 44  Moves: 188 ]
+Je bevindt je op een met keien geplaveide weg, in het noorden begrensd door enkele oude huizen. De weg buigt af naar het zuidwesten. Een smal straatje loopt zuidwaarts.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 44  Moves: 189 ]
+Je bevindt je op een landweg die hier met keien is geplaveid. Tussen de keien groeit gras. Een zijstraatje leidt noordwaarts een klein dorp in.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 44  Moves: 190 ]
+Je bevindt je op een stoffige landweg. In het westen ligt een dorp.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 44  Moves: 191 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 44  Moves: 192 ]
+Je bevindt je op een stoffige landweg. De weg is hier tamelijk slecht begaanbaar door boomstronken. Een aftakking leidt naar het zuidwesten.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 44  Moves: 193 ]
+De zon laat zich weer zien, zij het zeer bescheiden.
+
+Je bevindt je op een stoffige landweg. Aan weerszijden ligt een prachtig en overweldigend landschap. Een smalle aftakking leidt naar het noorden.
+
+Wat ga je nu doen? > n
+
+[ smalle weg                                           Score: 44  Moves: 194 ]
+Je bevindt je op een smalle weg, volledig omgeven door brandnetels. De weg zet zich voort naar het noorden en komt in het zuiden uit bij een landweg.
+
+Wat ga je nu doen? > n
+
+[ smalle weg                                           Score: 44  Moves: 195 ]
+Je bevindt je op een smalle weg, volledig omgeven door brandnetels. De weg eindigt in het noorden bij een meer.
+
+Wat ga je nu doen? > n
+
+[ aanlegsteiger                                        Score: 44  Moves: 196 ]
+Bij een aanlegsteiger aan de oever van het meer. Naar het zuiden loopt
+een smalle weg.
+   Je ziet een oude boot.
+   Je ziet een verroeste ketting.
+
+Wat ga je nu doen? > bekijk boot
+[ aanlegsteiger                                        Score: 44  Moves: 197 ]
+De boot heeft weliswaar een respectabele leeftijd, maar lijkt op het eerste gezicht als vaartuig nog wel bruikbaar. * Vlak boven de waterspiegel zie je een klein gat.
+
+Wat ga je nu doen? > stop kurk in gat
+[ aanlegsteiger                                        Score: 45  Moves: 198 ]
+U stopt de kurk in het gat.
+
+Wat ga je nu doen? > breek ketting met bijl
+[ aanlegsteiger                                        Score: 45  Moves: 199 ]
+Met een forse klap sla je met de bijl de ketting doormidden. Sterker nog, de schakels vliegen je om de oren en er blijft niets van de ketting over.
+
+Wat ga je nu doen? > stap in boot
+[ aanlegsteiger                                        Score: 45  Moves: 200 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > leg bijl
+[ aanlegsteiger                                        Score: 45  Moves: 201 ]
+Je legt een scherpe bijl neer.
+
+Wat ga je nu doen? > n
+
+[ op het water                                         Score: 45  Moves: 202 ]
+Je vaart op korte afstand van de zuidelijke oever van het meer. Aan de oever ligt een aanlegsteiger.
+
+Wat ga je nu doen? > n
+
+[ op het water                                         Score: 45  Moves: 203 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > n
+
+[ op het water                                         Score: 45  Moves: 204 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > n
+
+[ op het water                                         Score: 45  Moves: 205 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > no
+
+[ op het water                                         Score: 45  Moves: 206 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > no
+
+[ op het water                                         Score: 45  Moves: 207 ]
+Je vaart op korte afstand van de noordelijke oever van het meer. Aan de oever ligt een aanlegsteiger.
+
+Wat ga je nu doen? > n
+
+[ aanlegsteiger                                        Score: 45  Moves: 208 ]
+Hoog boven je zweeft een roofvogel.
+
+Bij een aanlegsteiger aan de noordelijke oever van het meer. Naar het noorden
+loopt een smal grindpad.
+   Je zit in een oude boot.
+
+Wat ga je nu doen? > stap uit boot
+[ aanlegsteiger                                        Score: 45  Moves: 209 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > n
+
+[ grindpad                                             Score: 46  Moves: 210 ]
+Je loopt op een knersend grindpad. Het slingert zich naar het noorden en
+zuiden. In het zuiden ligt een meer en je ziet daar een aanlegsteiger.
+   Je ziet een gedeukte emmer.
+
+Wat ga je nu doen? > pak emmer
+[ grindpad                                             Score: 46  Moves: 211 ]
+Je voegt een gedeukte emmer toe aan je bezit.
+
+Wat ga je nu doen? > z
+
+[ aanlegsteiger                                        Score: 46  Moves: 212 ]
+Bij een aanlegsteiger aan de noordelijke oever van het meer. Naar het noorden
+loopt een smal grindpad.
+   Je ziet een oude boot.
+
+Wat ga je nu doen? > stap in boot
+[ aanlegsteiger                                        Score: 46  Moves: 213 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > z
+
+[ op het water                                         Score: 46  Moves: 214 ]
+Je vaart op korte afstand van de noordelijke oever van het meer. Aan de oever ligt een aanlegsteiger.
+
+Wat ga je nu doen? > w
+
+[ op het water                                         Score: 46  Moves: 215 ]
+Je vaart op korte afstand van de noordelijke oever van het meer.
+
+Wat ga je nu doen? > w
+
+[ op het water                                         Score: 46  Moves: 216 ]
+Je vaart op korte afstand van de noordelijke oever van het meer.
+
+Wat ga je nu doen? > zw
+
+[ op het water                                         Score: 46  Moves: 217 ]
+Je vaart op korte afstand van de westelijke oever van het meer. Aan de oever ziet je een aanlegsteiger.
+
+Wat ga je nu doen? > w
+
+[ aanlegsteiger                                        Score: 46  Moves: 218 ]
+Bij een aanlegsteiger aan de westelijke oever van het meer. Naar het westen
+loopt een smalle weg.
+   Je zit in een oude boot.
+
+Wat ga je nu doen? > stap uit boot
+[ aanlegsteiger                                        Score: 46  Moves: 219 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > w
+
+[ smalle weg                                           Score: 47  Moves: 220 ]
+Je bevindt je op een smalle weg. In het oosten ligt een meer.
+
+Wat ga je nu doen? > w
+
+[ smalle weg                                           Score: 47  Moves: 221 ]
+Je bevindt je op een smalle weg, die hier doodloopt. In het westen is vaag een oud landhuis te zien, maar dat is van hieruit niet te bereiken. In het zuiden ligt een houten keet.
+
+Wat ga je nu doen? > z
+
+[ houten keet                                          Score: 47  Moves: 222 ]
+Je bevindt je in een houten keet. Volstrekt onduidelijk is waarbij of
+bij wie de keet hoort, gezien de afgelegen ligging ervan. Op een plank
+langs een wand ligt wat verroest en daardoor onbruikbaar gereedschap.
+   Je ziet een koperen olielamp.
+   Er ligt een bonte halsdoek.
+
+Wat ga je nu doen? > pak lamp
+[ houten keet                                          Score: 47  Moves: 223 ]
+Je voegt een koperen lamp toe aan je bezit.
+
+Wat ga je nu doen? > pak halsdoek
+[ houten keet                                          Score: 47  Moves: 224 ]
+Je voegt een bonte halsdoek toe aan je bezit.
+
+Wat ga je nu doen? > n
+
+[ smalle weg                                           Score: 47  Moves: 225 ]
+Je bevindt je op een smalle weg, die hier doodloopt. In het westen is vaag een oud landhuis te zien, maar dat is van hieruit niet te bereiken. In het zuiden ligt een houten keet.
+
+Wat ga je nu doen? > o
+
+[ smalle weg                                           Score: 47  Moves: 226 ]
+Je bevindt je op een smalle weg. In het oosten ligt een meer.
+
+Wat ga je nu doen? > o
+
+[ aanlegsteiger                                        Score: 47  Moves: 227 ]
+De lucht begint langzaam op te klaren. Het wordt iets warmer.
+
+Bij een aanlegsteiger aan de westelijke oever van het meer. Naar het westen
+loopt een smalle weg.
+   Je ziet een oude boot.
+
+Wat ga je nu doen? > stap in boot
+[ aanlegsteiger                                        Score: 47  Moves: 228 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > o
+
+[ op het water                                         Score: 47  Moves: 229 ]
+Je vaart op korte afstand van de westelijke oever van het meer. Aan de oever ziet je een aanlegsteiger.
+
+Wat ga je nu doen? > o
+
+[ op het water                                         Score: 47  Moves: 230 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > o
+
+[ op het water                                         Score: 47  Moves: 231 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > o
+
+[ op het water                                         Score: 47  Moves: 232 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > o
+
+[ op het water                                         Score: 47  Moves: 233 ]
+Je vaart op het meer.
+
+Wat ga je nu doen? > zo
+
+[ op het water                                         Score: 47  Moves: 234 ]
+Je vaart op korte afstand van de oostelijke oever van het meer. Aan de oever is een mogelijkheid om aan te leggen. In het zuidwesten ligt een klein eiland.
+
+Wat ga je nu doen? > o
+
+[ vaargeul                                             Score: 47  Moves: 235 ]
+In een vaargeul op de oostelijke oever van het meer. Op het einde ligt in
+het oosten een kiezelstrand.
+   Je zit in een oude boot.
+
+Wat ga je nu doen? > stap uit boot
+[ vaargeul                                             Score: 47  Moves: 236 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > vul emmer met water
+[ vaargeul                                             Score: 48  Moves: 237 ]
+Je vult de emmer met water.
+
+Wat ga je nu doen? > o
+
+[ kiezelstrand                                         Score: 48  Moves: 238 ]
+Je bevindt je op een smal kiezelstrand, omgeven door ondoordringbare rotsmassa's. In het oosten geeft een kloof uitzicht op een vallei.
+
+Wat ga je nu doen? > o
+
+[ vallei                                               Score: 48  Moves: 239 ]
+Je bevindt je in een vallei. De bodem is rotsachtig. De vallei is omzoomd
+door rotsen. Een kloof in het westen geeft uitzicht op een kiezelstrand.
+   Midden op de zandvlakte brandt een laaiend vuur.
+
+Wat ga je nu doen? > gooi water op vuur
+[ vallei                                               Score: 48  Moves: 240 ]
+U gooit water op het vuur.
+
+Wat ga je nu doen? > w
+
+[ kiezelstrand                                         Score: 48  Moves: 241 ]
+Een zwerm vogels doorkruist het luchtruim.
+
+Je bevindt je op een smal kiezelstrand, omgeven door ondoordringbare rotsmassa's. In het oosten geeft een kloof uitzicht op een vallei.
+
+Wat ga je nu doen? > w
+
+[ vaargeul                                             Score: 48  Moves: 242 ]
+In een vaargeul op de oostelijke oever van het meer. Op het einde ligt in
+het oosten een kiezelstrand.
+   Je ziet een oude boot.
+
+Wat ga je nu doen? > vul emmer met water
+[ vaargeul                                             Score: 48  Moves: 243 ]
+Je vult de emmer met water.
+
+Wat ga je nu doen? > o
+
+[ kiezelstrand                                         Score: 48  Moves: 244 ]
+Je bevindt je op een smal kiezelstrand, omgeven door ondoordringbare rotsmassa's. In het oosten geeft een kloof uitzicht op een vallei.
+
+Wat ga je nu doen? > o
+
+[ vallei                                               Score: 48  Moves: 245 ]
+Je bevindt je in een vallei. De bodem is rotsachtig. De vallei is omzoomd
+door rotsen. Een kloof in het westen geeft uitzicht op een kiezelstrand.
+   Midden op de zandvlakte brandt een bescheiden vuur.
+
+Wat ga je nu doen? > gooi water op vuur
+[ vallei                                               Score: 51  Moves: 246 ]
+Je gooit nogmaals water op het vuur. Het vuur is nu gedoofd. * Je ziet een gloeiende kei.
+
+Wat ga je nu doen? > stop kei in emmer
+[ vallei                                               Score: 51  Moves: 247 ]
+Je legt de kei in de emmer.
+
+Wat ga je nu doen? > w
+
+[ kiezelstrand                                         Score: 51  Moves: 248 ]
+Je bevindt je op een smal kiezelstrand, omgeven door ondoordringbare rotsmassa's. In het oosten geeft een kloof uitzicht op een vallei.
+
+Wat ga je nu doen? > w
+
+[ vaargeul                                             Score: 51  Moves: 249 ]
+In een vaargeul op de oostelijke oever van het meer. Op het einde ligt in
+het oosten een kiezelstrand.
+   Je ziet een oude boot.
+
+Wat ga je nu doen? > i
+[ vaargeul                                             Score: 51  Moves: 250 ]
+Je bezit het volgende:
+   gedeukte emmer
+   gloeiende kei
+   koperen olielamp
+   bonte halsdoek
+Je draagt het volgende:
+   zwarte handschoen
+
+Wat ga je nu doen? > stap in boot
+[ vaargeul                                             Score: 51  Moves: 251 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > w
+
+[ op het water                                         Score: 51  Moves: 252 ]
+Je vaart op korte afstand van de oostelijke oever van het meer. Aan de oever is een mogelijkheid om aan te leggen. In het zuidwesten ligt een klein eiland.
+
+Wat ga je nu doen? > w
+
+[ op het water                                         Score: 51  Moves: 253 ]
+Je vaart op het meer. In het zuiden ligt een klein eiland.
+
+Wat ga je nu doen? > w
+
+[ op het water                                         Score: 51  Moves: 254 ]
+Je vaart op het meer. In het zuiden ligt een klein eiland.
+
+Wat ga je nu doen? > w
+
+[ op het water                                         Score: 51  Moves: 255 ]
+Je vaart op het meer. In het zuidoosten ligt een klein eiland.
+
+Wat ga je nu doen? > z
+
+[ op het water                                         Score: 51  Moves: 256 ]
+De lucht klaart steeds meer op. Je begint wat op te drogen.
+
+Je vaart op het meer. In het oosten ligt een klein eiland. Je ziet een smalle, omgroeide inham in het eiland, die blijkbaar alleen van deze zijde is te zien.
+
+Wat ga je nu doen? > o
+
+[ inham van eiland                                     Score: 51  Moves: 257 ]
+Je bevindt je in een smalle inham van het eiland, dat zich naar het oosten
+verder uitstrekt.
+   Je zit in een oude boot.
+
+Wat ga je nu doen? > stap uit boot
+[ inham van eiland                                     Score: 51  Moves: 258 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > o
+
+[ eiland                                               Score: 52  Moves: 259 ]
+Je bevindt je op het westelijke gedeelte van het eiland. Het is dichtbegroeid en bevolkt met diverse vogelsoorten. Een open plek in het struikgewas geeft uitzicht op het oostelijk gedeelte. In het westen zie je een meer liggen.
+
+Wat ga je nu doen? > o
+
+[ eiland                                               Score: 52  Moves: 260 ]
+Je bevindt je op het oostelijke gedeelte van het eiland. Het gebied is hier
+rotsachtig, stoffig en het is merkwaardig stil: geen vogel laat zich horen.
+In het oosten gaapt de duistere opening van een half ondergrondse grot.
+   Je ziet een tamelijk nevelig wezen.
+
+Wat ga je nu doen? > gooi kei naar wezen
+[ eiland                                               Score: 55  Moves: 261 ]
+De gloeiende kei treft de watergeest. De botsing van elementen gaat gepaard met een luid gesis en een grote wolk waterdamp. Na verdamping van de wolk herinnert alleen een vochtige plek op de bodem nog aan het gebeurde.
+
+Wat ga je nu doen? > o
+
+[ ondergrondse grot                                    Score: 55  Moves: 262 ]
+Bij het binnengaan van de grot valt een meisje in je armen en overlaadt je met niet nader te omschrijven dankbetuigingen, blij vanwege haar bevrijding.
+
+Je bevindt je in een gedeeltelijk onder water staande grot.
+   Je ziet een jong meisje.
+
+Wat ga je nu doen? > w
+
+[ eiland                                               Score: 56  Moves: 263 ]
+Je bevindt je op het oostelijke gedeelte van het eiland. Het gebied is hier
+rotsachtig, stoffig en het is merkwaardig stil: geen vogel laat zich horen.
+In het oosten gaapt de duistere opening van een half ondergrondse grot.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > w
+
+[ eiland                                               Score: 56  Moves: 264 ]
+Je bevindt je op het westelijke gedeelte van het eiland. Het is dichtbegroeid
+en bevolkt met diverse vogelsoorten. Een open plek in het struikgewas geeft
+uitzicht op het oostelijk gedeelte. In het westen zie je een meer liggen.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > w
+
+[ inham van eiland                                     Score: 56  Moves: 265 ]
+Je bevindt je in een smalle inham van het eiland, dat zich naar het oosten
+verder uitstrekt.
+   Je ziet een oude boot.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > stap in boot
+[ inham van eiland                                     Score: 56  Moves: 266 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > w
+
+[ op het water                                         Score: 56  Moves: 267 ]
+Je vaart op het meer. In het oosten ligt een klein eiland. Je ziet een smalle,
+omgroeide inham in het eiland, die blijkbaar alleen van deze zijde is te zien.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > n
+
+[ op het water                                         Score: 56  Moves: 268 ]
+Je vaart op het meer. In het zuidoosten ligt een klein eiland.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > n
+
+[ op het water                                         Score: 56  Moves: 269 ]
+Je vaart op het meer.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > no
+
+[ op het water                                         Score: 56  Moves: 270 ]
+Je vaart op korte afstand van de noordelijke oever van het meer.
+Aan de oever ligt een aanlegsteiger.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > n
+
+[ aanlegsteiger                                        Score: 56  Moves: 271 ]
+Bij een aanlegsteiger aan de noordelijke oever van het meer. Naar het noorden
+loopt een smal grindpad.
+   Je zit in een oude boot.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > stap uit boot
+[ aanlegsteiger                                        Score: 56  Moves: 272 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > n
+
+[ grindpad                                             Score: 56  Moves: 273 ]
+Je loopt op een knersend grindpad. Het slingert zich naar het noorden en
+zuiden. In het zuiden ligt een meer en je ziet daar een aanlegsteiger.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > n
+
+[ einde grindpad                                       Score: 56  Moves: 274 ]
+Je bevindt je op een kleine, nauwelijks begroeide vlakte. Het ruikt hier
+duidelijk naar vis. Het losse grind gaat naar het zuiden over in een pad.
+   Je ziet een schamele woning.
+   In je gezelschap bevindt zich een meisje.
+
+Wat ga je nu doen? > betreed woning
+
+[ in visserswoning                                     Score: 59  Moves: 275 ]
+Bij het binnengaan van de woning zie je een man. Hij springt op wanneer hij zijn dochter in je gezelschap ziet. Vader en dochter vallen elkaar in de armen. Uit dankbaarheid voor de bevrijding van zijn dochter geeft de man je een mooie koperen fluit.
+
+Je bevindt je in een kleine woonruimte, die voor een deel in beslag wordt
+genomen door opgevouwen netten en allerlei ander vissersgereedschap.
+   In de woning bevindt zich een visser.
+   Je ziet een jong meisje.
+
+Wat ga je nu doen? > leg emmer
+[ in visserswoning                                     Score: 59  Moves: 276 ]
+Je legt een gedeukte emmer neer.
+
+Wat ga je nu doen? > verlaat woning
+[ einde grindpad                                       Score: 59  Moves: 277 ]
+Je bevindt je op een kleine, nauwelijks begroeide vlakte. Het ruikt hier
+duidelijk naar vis. Het losse grind gaat naar het zuiden over in een pad.
+   Je ziet een schamele woning.
+
+Wat ga je nu doen? > z
+
+[ grindpad                                             Score: 59  Moves: 278 ]
+Je loopt op een knersend grindpad. Het slingert zich naar het noorden en zuiden. In het zuiden ligt een meer en je ziet daar een aanlegsteiger.
+
+Wat ga je nu doen? > z
+
+[ aanlegsteiger                                        Score: 59  Moves: 279 ]
+Bij een aanlegsteiger aan de noordelijke oever van het meer. Naar het noorden
+loopt een smal grindpad.
+   Je ziet een oude boot.
+
+Wat ga je nu doen? > stap in boot
+[ aanlegsteiger                                        Score: 59  Moves: 280 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > z
+
+[ op het water                                         Score: 59  Moves: 281 ]
+Je vaart op korte afstand van de noordelijke oever van het meer. Aan de oever ligt een aanlegsteiger.
+
+Wat ga je nu doen? > z
+
+[ op het water                                         Score: 59  Moves: 282 ]
+Gefluit van vogels weerklinkt.
+
+Je vaart op het meer.
+
+Wat ga je nu doen? > zw
+
+[ op het water                                         Score: 59  Moves: 283 ]
+Je vaart op het meer. In het zuidoosten ligt een klein eiland.
+
+Wat ga je nu doen? > z
+
+[ op het water                                         Score: 59  Moves: 284 ]
+Je vaart op het meer. In het oosten ligt een klein eiland. Je ziet een smalle, omgroeide inham in het eiland, die blijkbaar alleen van deze zijde is te zien.
+
+Wat ga je nu doen? > z
+
+[ op het water                                         Score: 59  Moves: 285 ]
+Je vaart op het meer. In het noordoosten ligt een klein eiland.
+
+Wat ga je nu doen? > zw
+
+[ op het water                                         Score: 59  Moves: 286 ]
+Je vaart op korte afstand van de zuidelijke oever van het meer. Aan de oever ligt een aanlegsteiger.
+
+Wat ga je nu doen? > z
+
+[ aanlegsteiger                                        Score: 59  Moves: 287 ]
+Bij een aanlegsteiger aan de oever van het meer. Naar het zuiden loopt
+een smalle weg.
+   Je zit in een oude boot.
+   Je ziet een scherpe bijl.
+
+Wat ga je nu doen? > stap uit boot
+[ aanlegsteiger                                        Score: 59  Moves: 288 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > z
+
+[ smalle weg                                           Score: 59  Moves: 289 ]
+Je bevindt je op een smalle weg, volledig omgeven door brandnetels. De weg eindigt in het noorden bij een meer.
+
+Wat ga je nu doen? > z
+
+[ smalle weg                                           Score: 59  Moves: 290 ]
+Je bevindt je op een smalle weg, volledig omgeven door brandnetels. De weg zet zich voort naar het noorden en komt in het zuiden uit bij een landweg.
+
+Wat ga je nu doen? > z
+
+[ op een landweg                                       Score: 59  Moves: 291 ]
+Je bevindt je op een stoffige landweg. Aan weerszijden ligt een prachtig en overweldigend landschap. Een smalle aftakking leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 59  Moves: 292 ]
+Je bevindt je op een stoffige landweg. De weg is hier tamelijk slecht begaanbaar door boomstronken. Een aftakking leidt naar het zuidwesten.
+
+Wat ga je nu doen? > zw
+
+[ smalle landweg                                       Score: 59  Moves: 293 ]
+Je bevindt je op een smalle landweg, een aftakking van een landweg in het noordoosten. In het zuidwesten doemen de omtrekken van een kerkhof op.
+
+Wat ga je nu doen? > zw
+
+[ kerkhof                                              Score: 59  Moves: 294 ]
+Je bevindt je in het noordelijke gedeelte van een kerkhof. Het ziet er
+goed onderhouden uit. De meeste graven zijn voorzien van een grafsteen
+met inscriptie. Het kerhof strekt zich verder uit naar het zuiden.
+   Je ziet een gemetselde graftombe.
+
+Wat ga je nu doen? > z
+
+[ kerkhof                                              Score: 59  Moves: 295 ]
+Je bevindt je in het zuidelijke gedeelte van het kerkhof. Dit gedeelte ligt
+in de schaduw van eeuwenoude eikebomen. Het ruisen van de bomen veroorzaakt
+een rustgevend gevoel. Het kerkhof strekt zich verder uit naar het noorden.
+   Op een sokkel staat een vaas.
+   Een oude doodgraver is een graf aan 't delven.
+
+Wat ga je nu doen? > ontsteek lamp
+[ kerkhof                                              Score: 59  Moves: 296 ]
+U ontsteekt de olielamp. Deze verspreidt nu een helder licht.
+
+Je bevindt je in het zuidelijke gedeelte van het kerkhof. Dit gedeelte ligt
+in de schaduw van eeuwenoude eikebomen. Het ruisen van de bomen veroorzaakt
+een rustgevend gevoel. Het kerkhof strekt zich verder uit naar het noorden.
+   Op een sokkel staat een vaas.
+   Een oude doodgraver is een graf aan 't delven.
+
+Wat ga je nu doen? > geef halsdoek aan doodgraver
+[ kerkhof                                              Score: 60  Moves: 297 ]
+Opgewonden laat de doodgraver blijken dat de halsdoek van hem is. De doodgraver neemt de halsdoek dankbaar in ontvangst en toont zich vervolgens bereid u op zijn beurt ergens mee van dienst te zijn. Hij veegt zijn bezwete gezicht af met de halsdoek en hervat zijn bijna voltooide arbeid.
+
+Wat ga je nu doen? > Doodgraver, draai vaas
+[ kerkhof                                              Score: 60  Moves: 298 ]
+Behulpzaam voldoet hij aan uw verzoek en draait aan de vaas. U hoort in de verte een krakend en piepend geluid en ziet hoe de graftombe in het noorden zich langzaam opent. Hij maant u wel aan om een beetje voort te maken.
+
+Wat ga je nu doen? > n
+
+[ kerkhof                                              Score: 60  Moves: 299 ]
+Je bevindt je in het noordelijke gedeelte van een kerkhof. Het ziet er
+goed onderhouden uit. De meeste graven zijn voorzien van een grafsteen
+met inscriptie. Het kerhof strekt zich verder uit naar het zuiden.
+   Je ziet een gemetselde graftombe. De voorzijde toont een ingang.
+
+Wat ga je nu doen? > betreed graftombe
+[ in graftombe                                         Score: 63  Moves: 300 ]
+U loopt de graftombe binnen. Hij sluit zich weer achter u.
+
+Je bevindt je in een graftombe. Er staan twee zwarte doodskisten, die echter
+weinig belangstelling bij je opwekken. Er heerst een ietwat lugubere sfeer.
+Schuin omlaag loopt een nogal nauwe en erg duistere gang naar het oosten.
+   Een holte in een van de wanden bevat een hendel.
+
+Wat ga je nu doen? > o
+
+[ onderaardse gang                                     Score: 63  Moves: 301 ]
+Je bevindt je in een nauwe onderaardse gang, nauwelijks anderhalve meter hoog. Het licht van de lamp werpt spookachtige beelden voor zich uit. De gang loopt naar het westen omhoog en naar het oosten omlaag.
+
+Wat ga je nu doen? > o
+
+[ onderaardse gang                                     Score: 63  Moves: 302 ]
+Je bevindt je in een nauwe onderaardse gang. De gang loopt naar het westen
+omhoog en strekt zich zo te zien verder uit naar het oosten.
+   Je ziet een zilveren munt.
+
+Wat ga je nu doen? > pak munt
+[ onderaardse gang                                     Score: 63  Moves: 303 ]
+Je voegt een zilveren munt toe aan je bezit.
+
+Wat ga je nu doen? > o
+
+[ onderaardse gang                                     Score: 63  Moves: 304 ]
+Je bevindt je in een onderaardse gang. De gang loopt in het oosten dood.
+Op de grond ligt een gebleekt skelet, dat door je wat zwaaiende olielamp
+de indruk wekt weer tot leven te komen. Je verbeelding speelt je parten.
+   Op het einde van de gang in het oosten ligt een massief rotsblok.
+
+Wat ga je nu doen? > trek rotsblok
+[ onderaardse gang                                     Score: 64  Moves: 305 ]
+Met al uw krachten trekt u aan het rotsblok. U slaagt erin het blok een klein stukje naar voren te schuiven. Uw moeite wordt beloond met een golf smerig en stinkend water, die uit een zich achter het rotsblok in de wand bevindende opening gulpt. De golf verbreedt zich tot een stroompje, dat korte tijd aanhoudt en de gang gedeeltelijk onder water zet.
+
+Wat ga je nu doen? > w
+
+[ onderaardse gang                                     Score: 64  Moves: 306 ]
+Je bevindt je in een nauwe onderaardse gang. De gang loopt naar het westen omhoog en strekt zich zo te zien verder uit naar het oosten.
+
+Wat ga je nu doen? > w
+
+[ onderaardse gang                                     Score: 64  Moves: 307 ]
+Je bevindt je in een nauwe onderaardse gang, nauwelijks anderhalve meter hoog. Het licht van de lamp werpt spookachtige beelden voor zich uit. De gang loopt naar het westen omhoog en naar het oosten omlaag.
+
+Wat ga je nu doen? > w
+
+[ in graftombe                                         Score: 64  Moves: 308 ]
+Je bevindt je in een graftombe. Er staan twee zwarte doodskisten, die echter
+weinig belangstelling bij je opwekken. Er heerst een ietwat lugubere sfeer.
+Schuin omlaag loopt een nogal nauwe en erg duistere gang naar het oosten.
+   Een holte in een van de wanden bevat een hendel.
+
+Wat ga je nu doen? > trek hendel
+[ in graftombe                                         Score: 64  Moves: 309 ]
+Met een geluid dat van hieruit nog indrukwekkender klinkt, opent de graftombe zich en gunt u een blik op het kerkhof. Binnen korte tijd begint de tombe zich echter al weer te sluiten.
+
+Wat ga je nu doen? > verlaat graftombe
+[ kerkhof                                              Score: 64  Moves: 310 ]
+Je bevindt je in het noordelijke gedeelte van een kerkhof. Het ziet er
+goed onderhouden uit. De meeste graven zijn voorzien van een grafsteen
+met inscriptie. Het kerhof strekt zich verder uit naar het zuiden.
+   Je ziet een gemetselde graftombe.
+
+Wat ga je nu doen? > doof lamp
+[ kerkhof                                              Score: 64  Moves: 311 ]
+U dooft de olielamp.
+
+Wat ga je nu doen? > leg handschoen
+[ kerkhof                                              Score: 64  Moves: 312 ]
+(Je trekt het eerst uit)
+Je legt een zwarte handschoen neer.
+
+Wat ga je nu doen? > no
+
+[ smalle landweg                                       Score: 64  Moves: 313 ]
+Je bevindt je op een smalle landweg, een aftakking van een landweg in het noordoosten. In het zuidwesten doemen de omtrekken van een kerkhof op.
+
+Wat ga je nu doen? > no
+
+[ op een landweg                                       Score: 64  Moves: 314 ]
+Je bevindt je op een stoffige landweg. De weg is hier tamelijk slecht begaanbaar door boomstronken. Een aftakking leidt naar het zuidwesten.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 64  Moves: 315 ]
+Je bevindt je op een stoffige landweg. Aan weerszijden ligt een prachtig en overweldigend landschap. Een smalle aftakking leidt naar het noorden.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 64  Moves: 316 ]
+Het begint nu echt mooi weer te worden. Je kleding is nu bijna droog.
+
+Je bevindt je op een stoffige landweg. Tussen de begroeiing is een smal pad te zien dat naar het zuiden loopt. De omgeving is hier schitterend.
+
+Wat ga je nu doen? > z
+
+[ smal pad                                             Score: 64  Moves: 317 ]
+Je bevindt je op een smal pad, omzoomd door struikgewas.
+
+Wat ga je nu doen? > z
+
+[ oude waterbron                                       Score: 64  Moves: 318 ]
+Je bevindt je op een open plek temidden van verder ondoordringbaar en
+erg imposant struikgewas. Een smal pad slingert zich naar het noorden.
+   In het midden van de open plek staat een oude waterbron.
+
+Wat ga je nu doen? > betreed bron
+U klimt in de bron en daalt af naar de bodem. Halverwege merkt u dat de wanden nog nat en glibberig zijn van het water dat tot voor kort in de bron heeft gestaan. De wanden bevatten echter genoeg uitsteeksels om uw houvast te bewaren.
+
+[Press any key...]
+
+[ bodem van bron                                       Score: 64  Moves: 319 ]
+Je bevindt je op de drassige bodem van de oude waterbron. Vlak boven de
+bodem zit een gat, waardoor het water lijkt te zijn weggestroomd. Achter
+het gat is een massief rotsblok te zien.
+   Je ziet een verroeste haarspeld.
+   Je ziet een verroeste sleutel.
+
+Wat ga je nu doen? > pak sleutel
+[ bodem van bron                                       Score: 64  Moves: 320 ]
+Je voegt een verroeste sleutel toe aan je bezit.
+
+Wat ga je nu doen? > pak haarspeld
+[ bodem van bron                                       Score: 64  Moves: 321 ]
+Je voegt een verroeste haarspeld toe aan je bezit.
+
+Wat ga je nu doen? > verlaat bron
+[ oude waterbron                                       Score: 64  Moves: 322 ]
+Je bevindt je op een open plek temidden van verder ondoordringbaar en
+erg imposant struikgewas. Een smal pad slingert zich naar het noorden.
+   In het midden van de open plek staat een oude waterbron.
+
+Wat ga je nu doen? > n
+
+[ smal pad                                             Score: 64  Moves: 323 ]
+Je bevindt je op een smal pad, omzoomd door struikgewas.
+
+Wat ga je nu doen? > n
+
+[ op een landweg                                       Score: 64  Moves: 324 ]
+Je bevindt je op een stoffige landweg. Tussen de begroeiing is een smal pad te zien dat naar het zuiden loopt. De omgeving is hier schitterend.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 64  Moves: 325 ]
+Je bevindt je op een stoffige landweg. Aan weerszijden ligt een prachtig en overweldigend landschap. Een smalle aftakking leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 64  Moves: 326 ]
+Je bevindt je op een stoffige landweg. De weg is hier tamelijk slecht begaanbaar door boomstronken. Een aftakking leidt naar het zuidwesten.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 64  Moves: 327 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 64  Moves: 328 ]
+Je bevindt je op een stoffige landweg. In het westen ligt een dorp.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 64  Moves: 329 ]
+Je bevindt je op een landweg die hier met keien is geplaveid. Tussen de keien groeit gras. Een zijstraatje leidt noordwaarts een klein dorp in.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 64  Moves: 330 ]
+Je bevindt je op een met keien geplaveide weg, in het noorden begrensd door enkele oude huizen. De weg buigt af naar het zuidwesten. Een smal straatje loopt zuidwaarts.
+
+Wat ga je nu doen? > z
+
+[ doodlopend straatje                                  Score: 64  Moves: 331 ]
+Je bevindt je in een smal en doodlopend straatje, een zuidelijke aftakking
+van de weg in het noorden. Het is maar erg kort en er groeit gras tussen de
+keien. Aan weerszijden staan enkele bouwvallige en kleine woningen.
+   Op het einde van het straatje ligt een bouwvallig gebouw.
+
+Wat ga je nu doen? > betreed herberg
+
+[ oude herberg                                         Score: 64  Moves: 332 ]
+Je bevindt je in een bouwvallige ruimte, waarvan deuren en ramen zijn
+verdwenen. Wat over is van de inrichting doet je denken aan een herberg,
+die tijden geleden bij gebrek aan klandizie (althans betalende klanten)
+is gesloten. De ruimte wordt nog slechts bewoond door minvermogende
+schepsels als muizen en andere op meer dan twee benen lopende wezens.
+   De muur achter de bar bevat een houten deur.
+
+Wat ga je nu doen? > open deur met sleutel
+[ oude herberg                                         Score: 65  Moves: 333 ]
+De deur laat zich moeilijk openen. Wanneer de deur half is geopend krijgt u er totaal geen beweging meer in. De opening is echter groot genoeg om u door te laten. In het half-duister is een met mos begroeide stenen trap te zien; de trap leidt omlaag.
+
+Wat ga je nu doen? > l
+
+[ kelder van herberg                                   Score: 65  Moves: 334 ]
+Voorzichtig gaat u langs de gladde trap omlaag.
+
+Je bevindt je in een vochtige en muf aandoende kelder.  De kelder loopt
+verder naar het westen. Een met mos begroeide stenen trap leidt omhoog.
+   Tegen de zuidelijke wand staat een bruine kast.
+
+Wat ga je nu doen? > open kast
+[ kelder van herberg                                   Score: 68  Moves: 335 ]
+Met enige moeite opent u de kast.
+   Je ziet een blauwe boerenkiel.
+   Je ziet een breekijzer.
+
+Wat ga je nu doen? > pak kiel
+[ kelder van herberg                                   Score: 68  Moves: 336 ]
+Je voegt een blauwe kiel toe aan je bezit.
+
+Wat ga je nu doen? > pak breekijzer
+[ kelder van herberg                                   Score: 68  Moves: 337 ]
+Je voegt een stevig breekijzer toe aan je bezit.
+
+Wat ga je nu doen? > leg verroeste sleutel
+[ kelder van herberg                                   Score: 68  Moves: 338 ]
+Je legt een verroeste sleutel neer.
+
+Wat ga je nu doen? > draag kiel
+[ kelder van herberg                                   Score: 68  Moves: 339 ]
+Je draagt nu een kiel.
+
+Wat ga je nu doen? > h
+
+[ oude herberg                                         Score: 68  Moves: 340 ]
+U beklimt de stenen trap.
+
+Je bevindt je in een bouwvallige ruimte, waarvan deuren en ramen zijn
+verdwenen. Wat over is van de inrichting doet je denken aan een herberg,
+die tijden geleden bij gebrek aan klandizie (althans betalende klanten)
+is gesloten. De ruimte wordt nog slechts bewoond door minvermogende
+schepsels als muizen en andere op meer dan twee benen lopende wezens.
+   Een half open deur toont een stenen trap die naar beneden leidt.
+
+Wat ga je nu doen? > verlaat herberg
+[ doodlopend straatje                                  Score: 68  Moves: 341 ]
+Je bevindt je in een smal en doodlopend straatje, een zuidelijke aftakking
+van de weg in het noorden. Het is maar erg kort en er groeit gras tussen de
+keien. Aan weerszijden staan enkele bouwvallige en kleine woningen.
+   Op het einde van het straatje ligt een bouwvallig gebouw.
+
+Wat ga je nu doen? > n
+
+[ op een landweg                                       Score: 68  Moves: 342 ]
+Je bevindt je op een met keien geplaveide weg, in het noorden begrensd door enkele oude huizen. De weg buigt af naar het zuidwesten. Een smal straatje loopt zuidwaarts.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 68  Moves: 343 ]
+Je bevindt je op een landweg die hier met keien is geplaveid. Tussen de keien groeit gras. Een zijstraatje leidt noordwaarts een klein dorp in.
+
+Wat ga je nu doen? > n
+
+[ in het dorp                                          Score: 68  Moves: 344 ]
+Gekleed in boerenkiel voldoet u blijkbaar aan het modebeeld van dit dorp, gelet op de kleding van sommige dorpelingen en hun (gebrek aan) reaktie.
+
+Je bevindt je in het zuidoostelijke gedeelte van het dorp. Het wekt een tamelijk ingeslapen indruk. Er bevinden zich nauwelijks mensen op straat.
+
+Wat ga je nu doen? > n
+
+[ in het dorp                                          Score: 68  Moves: 345 ]
+Je bevindt je in het noordoostelijke gedeelte van het dorp. Er liggen
+hier enkele winkels, die op één na allemaal gesloten blijken te zijn.
+   Een slagerij is zo te zien geopend.
+
+Wat ga je nu doen? > betreed slagerij
+[ slagerij                                             Score: 68  Moves: 346 ]
+Je bevindt je in een bescheiden slagerij. Erg veel is hier niet te koop
+en wat er ligt lijkt niet direct dagvers. Een vlieg zoekt je gezelschap.
+   Er ligt een malse biefstuk.
+   Achter een toonbank staat een wat morsige slager.
+
+Wat ga je nu doen? > geef munt aan slager
+[ slagerij                                             Score: 69  Moves: 347 ]
+In ruil voor de munt overhandigt de slager u de biefstuk.
+
+Wat ga je nu doen? > verlaat slagerij
+[ in het dorp                                          Score: 69  Moves: 348 ]
+Je bevindt je in het noordoostelijke gedeelte van het dorp. Er liggen
+hier enkele winkels, die op één na allemaal gesloten blijken te zijn.
+   Een slagerij is zo te zien geopend.
+
+Wat ga je nu doen? > z
+
+[ in het dorp                                          Score: 69  Moves: 349 ]
+Je bevindt je in het zuidoostelijke gedeelte van het dorp. Het wekt een tamelijk ingeslapen indruk. Er bevinden zich nauwelijks mensen op straat.
+
+Wat ga je nu doen? > w
+
+[ op de markt                                          Score: 69  Moves: 350 ]
+Je bevindt je op een marktplein in het zuidwestelijke gedeelte van het dorp. Op de markt is nauwelijks sprake van enige activiteit. In een hoek van het plein is een behoorlijke hoeveelheid hooi opgeslagen. Het hooi is bedekt met een zeil. Een stoffige landweg loopt in westelijke richting.
+
+Wat ga je nu doen? > k
+[ op de markt                                          Score: 69  Moves: 351 ]
+Je bevindt je op een marktplein in het zuidwestelijke gedeelte van het dorp. Op de markt is nauwelijks sprake van enige activiteit. In een hoek van het plein is een behoorlijke hoeveelheid hooi opgeslagen. Het hooi is bedekt met een zeil. Een stoffige landweg loopt in westelijke richting.
+
+Wat ga je nu doen? > wacht
+[ op de markt                                          Score: 69  Moves: 352 ]
+De tijd verstrijkt...
+
+Wat ga je nu doen? > klim in hooikar
+[ op de markt                                          Score: 69  Moves: 353 ]
+Een boer nadert uit het westen.
+U klimt in de hooikar en verbergt u onder het hooi.
+
+Wat ga je nu doen? > wacht
+[ op de markt                                          Score: 70  Moves: 354 ]
+De tijd verstrijkt...
+
+Je bevindt je op een marktplein in het zuidwestelijke gedeelte van het
+dorp. Op de markt is nauwelijks sprake van enige activiteit. In een hoek
+van het plein is een behoorlijke hoeveelheid hooi opgeslagen. Het hooi is
+bedekt met een zeil. Een stoffige landweg loopt in westelijke richting.
+   Je ligt verborgen onder het hooi in de wagen van de boer.
+
+Wat ga je nu doen? > wacht
+[ op de markt                                          Score: 70  Moves: 355 ]
+De tijd verstrijkt...
+
+Je bevindt je op een marktplein in het zuidwestelijke gedeelte van het
+dorp. Op de markt is nauwelijks sprake van enige activiteit. In een hoek
+van het plein is een behoorlijke hoeveelheid hooi opgeslagen. Het hooi is
+bedekt met een zeil. Een stoffige landweg loopt in westelijke richting.
+   Je ligt verborgen onder het hooi in de wagen van de boer.
+
+Wat ga je nu doen? > wacht
+[ op de markt                                          Score: 70  Moves: 356 ]
+De tijd verstrijkt...
+
+Je bevindt je op een marktplein in het zuidwestelijke gedeelte van het
+dorp. Op de markt is nauwelijks sprake van enige activiteit. In een hoek
+van het plein is een behoorlijke hoeveelheid hooi opgeslagen. Het hooi is
+bedekt met een zeil. Een stoffige landweg loopt in westelijke richting.
+   Je ligt verborgen onder het hooi in de wagen van de boer.
+
+Wat ga je nu doen? > wacht
+[ op een landweg                                       Score: 70  Moves: 357 ]
+De tijd verstrijkt...
+
+Je bevindt je op een stoffige landweg. In het oosten ligt een dorp.
+   Je ligt verborgen onder het hooi in de wagen van de boer.
+
+Wat ga je nu doen? > wacht
+[ op een landweg                                       Score: 70  Moves: 358 ]
+De tijd verstrijkt...
+
+Je bevindt je op een stoffige landweg.
+   Je ligt verborgen onder het hooi in de wagen van de boer.
+
+Wat ga je nu doen? > wacht
+[ op een landweg                                       Score: 70  Moves: 359 ]
+De tijd verstrijkt...
+
+Je bevindt je op een stoffige landweg. Het mulle zand vertoont diepe
+karresporen. Langs de weg staat een aantal kleine dennebomen.
+   Je ligt verborgen onder het hooi in de wagen van de boer.
+
+Wat ga je nu doen? > wacht
+[ op een landweg                                       Score: 70  Moves: 360 ]
+De boer en de schildwacht begroeten elkaar vriendelijk. De tijd verstrijkt...
+
+Je bevindt je op een stoffige landweg. De weg wordt hier aan weerszijden
+begrensd door ondoordringbaar struikgewas. In het westen ligt een kasteel.
+   Je ligt verborgen onder het hooi in de wagen van de boer.
+   Een schildwacht bewaakt de ingang van het kasteel.
+
+Wat ga je nu doen? > verlaat hooikar
+[ binnenplaats kasteel                                 Score: 70  Moves: 361 ]
+U klimt uit de hooikar.
+
+Je bevindt je op de binnenplaats van een kasteel. Een poort in het westen
+geeft toegang tot het kasteel. In het zuiden ligt een openstaand berghok.
+Een stoffige landweg leidt naar het oosten.
+   Een wachter bewaakt de toegang tot de poort in het westen.
+
+Wat ga je nu doen? > w
+
+[ binnenplaats kasteel                                 Score: 73  Moves: 362 ]
+De wachter vraagt u om een legitimatie.
+
+Wat ga je nu doen? > wacht
+[ binnenplaats kasteel                                 Score: 73  Moves: 363 ]
+De tijd verstrijkt...
+
+Wat ga je nu doen? > wacht
+[ in een kelderruimte                                  Score: 73  Moves: 364 ]
+Aangezien u zich niet kunt legitimeren beschouwt de wachter u als een ongewenste indringer. Hij sleept u mee naar een kelder in het kasteel en laat u daar voor oud vuil achter...
+
+Je bevindt je in een van de kelders van het kasteel. In de noordelijke wand
+zie je de kelderdeur waardoor je eerder naar binnen bent gesmeten en die
+daarna aan de andere kant is vergrendeld. Aan het plafond hangen stoffige
+spinnewebben. Door een piepklein raampje in de kelderdeur valt wat licht.
+   De oostelijke kelderwand bevat een kleine deur.
+   Er ligt een glazen flesje.
+   Je ziet een vettige oliekan.
+
+Wat ga je nu doen? > ontsluit deur
+[ in een kelderruimte                                  Score: 73  Moves: 365 ]
+Je moet aangeven waarmee.
+
+Wat ga je nu doen? > wacht
+[ in een kelderruimte                                  Score: 74  Moves: 366 ]
+Een dienstmeisje verschijnt door de kelderdeur om u van wat eten en drinken te voorzien.  Wanneer ze u ziet schrikt ze en raakt ze in verwarring. Ze opent haar mond om wat te zeggen, maar blijft toch zwijgen. Na een tijdje loopt ze naar de deur in het oosten en draait een sleutel om in het slot. Vervolgens vertrekt zij weer, ook u in verwarring achterlatend.
+
+Wat ga je nu doen? > pak flesje
+[ in een kelderruimte                                  Score: 74  Moves: 367 ]
+Je voegt een glazen flesje toe aan je bezit.
+
+Wat ga je nu doen? > pak oliekan
+[ in een kelderruimte                                  Score: 74  Moves: 368 ]
+Je voegt een vettige oliekan toe aan je bezit.
+
+Wat ga je nu doen? > vul lamp met oliekan
+[ in een kelderruimte                                  Score: 74  Moves: 369 ]
+Je vult de lamp met olie.
+
+Wat ga je nu doen? > leg oliekan
+[ in een kelderruimte                                  Score: 74  Moves: 370 ]
+Je legt een vettige oliekan neer.
+
+Wat ga je nu doen? > open flesje
+[ in een kelderruimte                                  Score: 74  Moves: 371 ]
+Met enige moeite open je het flesje.
+   ronde pil
+
+Wat ga je nu doen? > pak pil
+[ in een kelderruimte                                  Score: 75  Moves: 372 ]
+Je voegt een ronde pil toe aan je bezit.
+
+Wat ga je nu doen? > leg flesje
+[ in een kelderruimte                                  Score: 75  Moves: 373 ]
+Je legt een glazen flesje neer.
+
+Wat ga je nu doen? > ontsteek lamp
+[ in een kelderruimte                                  Score: 75  Moves: 374 ]
+U ontsteekt de olielamp. Deze verspreidt nu een helder licht.
+
+Je bevindt je in een van de kelders van het kasteel. In de noordelijke wand
+zie je de kelderdeur waardoor je eerder naar binnen bent gesmeten en die
+daarna aan de andere kant is vergrendeld. Aan het plafond hangen stoffige
+spinnewebben. Door een piepklein raampje in de kelderdeur valt wat licht.
+   De oostelijke kelderwand bevat een kleine deur.
+   Er ligt een glazen flesje.
+   Je ziet een vettige oliekan.
+
+Wat ga je nu doen? > open deur
+[ in een kelderruimte                                  Score: 75  Moves: 375 ]
+Wanneer u de deur opent ziet u een gang die naar het oosten leidt. De deur valt langzaam weer dicht, zij het niet helemaal.
+
+Wat ga je nu doen? > o
+
+[ in een onderaardse gang                              Score: 75  Moves: 376 ]
+Je bevindt je in een onderaardse gang, die zich verder uitstrekt naar het
+oosten. De gang is huiveringwekkend vochtig en kil.
+   De westelijke muur bevat een kleine deur.
+
+Wat ga je nu doen? > o
+
+[ in een onderaardse gang                              Score: 75  Moves: 377 ]
+Je bevindt je in een onderaardse gang, die zich zowel naar het westen als het
+oosten verder uitstrekt. Je hoort water druppelen. Het is hier vochtig en kil.
+   In de noordelijke wand zit een ijzeren deur.
+
+Wat ga je nu doen? > o
+
+[ in een onderaardse gang                              Score: 75  Moves: 378 ]
+Je bevindt je in een onderaardse gang, die zich zowel naar het westen als het oosten verder uitstrekt. Op de grond ligt water. Het is hier vochtig en kil.
+
+Wat ga je nu doen? > o
+
+[ in een onderaardse gang                              Score: 75  Moves: 379 ]
+Je bevindt je in een onderaardse gang, die zich naar het westen verder
+uitstrekt en in het oosten doodloopt. Het is hier erg vochtig en kil.
+   In de oostelijke muur zit een luik.
+
+Wat ga je nu doen? > trek grendel
+[ in een onderaardse gang                              Score: 75  Moves: 380 ]
+Met enige moeite verschuift u de tamelijk vastgeroeste grendel.
+
+Wat ga je nu doen? > open luik
+[ in een onderaardse gang                              Score: 75  Moves: 381 ]
+U opent het luik. Door de opening ziet u in het oosten een kelder.
+
+Wat ga je nu doen? > o
+
+[ kelder van herberg                                   Score: 76  Moves: 382 ]
+Je bevindt je in een vochtige en muf aandoende kelder. De muren zijn
+nogal uitgeslagen. De kelder strekt zich verder uit naar het oosten.
+   Een geopend luik biedt doorgang naar het westen.
+
+Wat ga je nu doen? > o
+
+[ kelder van herberg                                   Score: 76  Moves: 383 ]
+Je bevindt je in een vochtige en muf aandoende kelder.  De kelder loopt
+verder naar het westen. Een met mos begroeide stenen trap leidt omhoog.
+   Tegen de zuidelijke wand staat een bruine kast.
+   Je ziet een verroeste sleutel.
+
+Wat ga je nu doen? > omhoog
+
+[ oude herberg                                         Score: 76  Moves: 384 ]
+U beklimt de stenen trap.
+
+Je bevindt je in een bouwvallige ruimte, waarvan deuren en ramen zijn
+verdwenen. Wat over is van de inrichting doet je denken aan een herberg,
+die tijden geleden bij gebrek aan klandizie (althans betalende klanten)
+is gesloten. De ruimte wordt nog slechts bewoond door minvermogende
+schepsels als muizen en andere op meer dan twee benen lopende wezens.
+   Een half open deur toont een stenen trap die naar beneden leidt.
+
+Wat ga je nu doen? > doof lamp
+[ oude herberg                                         Score: 76  Moves: 385 ]
+U dooft de olielamp.
+
+Wat ga je nu doen? > verlaat herberg
+[ doodlopend straatje                                  Score: 76  Moves: 386 ]
+Je bevindt je in een smal en doodlopend straatje, een zuidelijke aftakking
+van de weg in het noorden. Het is maar erg kort en er groeit gras tussen de
+keien. Aan weerszijden staan enkele bouwvallige en kleine woningen.
+   Op het einde van het straatje ligt een bouwvallig gebouw.
+
+Wat ga je nu doen? > n
+
+[ op een landweg                                       Score: 76  Moves: 387 ]
+Je bevindt je op een met keien geplaveide weg, in het noorden begrensd door enkele oude huizen. De weg buigt af naar het zuidwesten. Een smal straatje loopt zuidwaarts.
+
+Wat ga je nu doen? > o
+
+[ op een landweg                                       Score: 76  Moves: 388 ]
+Je bevindt je op een landweg die hier met keien is geplaveid. Tussen de keien groeit gras. Een zijstraatje leidt noordwaarts een klein dorp in.
+
+Wat ga je nu doen? > n
+
+[ in het dorp                                          Score: 76  Moves: 389 ]
+Gekleed in boerenkiel voldoet u blijkbaar aan het modebeeld van dit dorp, gelet op de kleding van sommige dorpelingen en hun (gebrek aan) reaktie.
+
+Je bevindt je in het zuidoostelijke gedeelte van het dorp. Het wekt een tamelijk ingeslapen indruk. Er bevinden zich nauwelijks mensen op straat.
+
+Wat ga je nu doen? > n
+
+[ in het dorp                                          Score: 76  Moves: 390 ]
+Je bevindt je in het noordoostelijke gedeelte van het dorp. Er liggen
+hier enkele winkels, die op één na allemaal gesloten blijken te zijn.
+   Een slagerij is zo te zien geopend.
+
+Wat ga je nu doen? > w
+
+[ in het dorp                                          Score: 76  Moves: 391 ]
+Je bevindt je in het noordwestelijke gedeelte van het dorp. Er bevinden zich nauwelijks mensen op straat. Een smalle laan loopt naar het noorden.
+
+Wat ga je nu doen? > n
+
+[ smalle laan                                          Score: 76  Moves: 392 ]
+Je bevindt je op een smalle, maar toch tamelijk statig aandoende laan, omzoomd door rijzige populieren. Gefluit van vogels weerklinkt.
+
+Wat ga je nu doen? > stop pil in biefstuk
+[ smalle laan                                          Score: 76  Moves: 393 ]
+Zorgvuldig duwt u de pil diep in het stuk vlees.
+
+Wat ga je nu doen? > n
+
+[ smalle laan                                          Score: 76  Moves: 394 ]
+Je bevindt je op een smalle, maar toch tamelijk statig aandoende laan,
+omzoomd door rijzige populieren. Gefluit van vogels weerklinkt. Op het
+einde van de laan ligt in het noorden een oud landhuis.
+   Je ziet een hond.
+
+Wat ga je nu doen? > geef biefstuk aan hond
+[ smalle laan                                          Score: 76  Moves: 395 ]
+De hond slokt het vlees in twee happen naar binnen. Hoewel het hem duidelijk gesmaakt lijkt te hebben, is hij na zijn maaltijd nauwelijks milder gestemd. Na korte tijd begint het beest echter te rochelen. Zijn zelfverzekerde blik is volledig verdwenen en het beest sleept zich met zijn laatste krachten in het struikgewas langs de laan, zo te zien om zich daar voor te bereiden op zijn gang naar de eeuwige jachtvelden.
+
+Wat ga je nu doen? > n
+
+[ voor landhuis                                        Score: 76  Moves: 396 ]
+Je staat voor een oud landhuis. Het ademt een ouderwetse, voorname sfeer uit.
+Onduidelijk is of het huis is bewoond. Een smalle laan leidt naar het zuiden.
+   De rechterhoek van de muur is begroeid met klimop.
+   Je ziet een eikehouten deur.
+
+Wat ga je nu doen? > betreed klimop
+[ halverwege klimop                                    Score: 76  Moves: 397 ]
+De klimop biedt voldoende houvast om naar boven te klimmen.
+
+Je bent halverwege. De oostelijke muur van het landhuis is hier enigszins
+beschadigd, maar de klimop is ook hier zeer stevig en kan je gewicht goed
+dragen.
+   Door een holte in de muur zie je een dunne kabel lopen.
+
+Wat ga je nu doen? > betreed klimop
+[ op een smalle richel                                 Score: 76  Moves: 398 ]
+Na enig verder klimmen bereikt u het dak van het landhuis.
+
+Je bevindt je op het oostelijke uiteinde van een smalle richel. De richel
+loopt langs de gehele noordelijke dakrand van het landhuis en strekt zich
+verder uit naar het westen. Beneden je ligt een prachtige tuin. Je voelt je
+tamelijk duizelig.
+   Je ziet een houten plank.
+
+Wat ga je nu doen? > pak plank
+[ op een smalle richel                                 Score: 76  Moves: 399 ]
+Je voegt een houten plank toe aan je bezit.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 76  Moves: 400 ]
+Stapje voor stapje loopt u over de richel.
+
+Je bevindt je op een smalle richel, lopend langs de noordelijke dakrand van het landhuis. In het westen is een klein gedeelte van de richel afgebrokkeld. Beneden je ligt een prachtige tuin. Je voelt je tamelijk duizelig.
+
+Wat ga je nu doen? > leg plank
+[ op een smalle richel                                 Score: 76  Moves: 401 ]
+U legt de plank over het ontbrekende gedeelte van de richel.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 76  Moves: 402 ]
+Voorzichtig balancerend op de plank overbrugt u het gat in de richel.
+
+Je bevindt je op een smalle richel, lopend langs de noordelijke dakrand van
+het landhuis. In het oosten is een klein gedeelte van de richel afgebrokkkeld.
+Beneden je ligt een prachtige tuin. Je voelt je tamelijk duizelig.
+   Je ziet een houten plank.
+
+Wat ga je nu doen? > pak plank
+[ op een smalle richel                                 Score: 76  Moves: 403 ]
+Je voegt een houten plank toe aan je bezit.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 76  Moves: 404 ]
+Stapje voor stapje loopt u over de richel.
+
+Je bevindt je op een smalle richel, lopend langs de noordelijke dakrand van het landhuis. De richel lijkt westwaarts wel begaanbaar, maar ziet er op een bepaald gedeelte toch niet erg betrouwbaar uit. Beneden je ligt een prachtige tuin. Je voelt je tamelijk duizelig.
+
+Wat ga je nu doen? > leg plank
+[ op een smalle richel                                 Score: 76  Moves: 405 ]
+U legt de plank over het ontbrekende gedeelte van de richel.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 76  Moves: 406 ]
+Voorzichtig balancerend op de plank overbrugt u het gat in de richel.
+
+Je bevindt je op het westelijke uiteinde van een smalle richel. De richel
+loopt langs de gehele noordelijke dakrand van het landhuis en strekt zich
+verder uit naar het oosten, maar ziet er op een bepaald gedeelte niet erg
+betrouwbaar uit. Beneden je ligt een prachtige tuin. Je voelt je tamelijk
+duizelig.
+   Je ziet een houten plank.
+   Je ziet een dakraam.
+
+Wat ga je nu doen? > pak plank
+[ op een smalle richel                                 Score: 76  Moves: 407 ]
+Je voegt een houten plank toe aan je bezit.
+
+Wat ga je nu doen? > gooi plank
+[ op een smalle richel                                 Score: 76  Moves: 408 ]
+De plank belandt met een doffe klap in de tuin beneden u.
+
+Wat ga je nu doen? > breek dakraam met breekijzer
+[ op een smalle richel                                 Score: 76  Moves: 409 ]
+Met het breekijzer forceert u de tralies.
+
+Wat ga je nu doen? > leg breekijzer
+[ op een smalle richel                                 Score: 76  Moves: 410 ]
+Je legt een stevig breekijzer neer.
+
+Wat ga je nu doen? > betreed dakraam
+[ zolder van landhuis                                  Score: 76  Moves: 411 ]
+U wurmt zich door het dakraam en laat zich vallen.
+
+Je bevindt je op de zolder van het landhuis. Boven je is een (van hieruit
+onbereikbaar) dakraam te zien, dat duidelijk de sporen draagt van je ver-
+nielzuchtige activiteiten. De zolder strekt zich uit naar het oosten.
+   Op een balk in het midden van de zolder zit een grote vleermuis.
+
+Wat ga je nu doen? > speel fluit
+[ zolder van landhuis                                  Score: 77  Moves: 412 ]
+Eindelijk een dankbaar gehoor. Het is niet duidelijk of het beest de melodie op prijs stelt dan wel aangenaam getroffen wordt door de geluidstrillingen die u met uw fluitspel teweegbrengt. De vleermuis neemt een gemakkelijke houding aan en lijkt in slaap te zijn gevallen.
+
+Wat ga je nu doen? > o
+
+[ zolder van landhuis                                  Score: 77  Moves: 413 ]
+Je bevindt je op de zolder van het landhuis, die zich verder uitstrekt naar het westen. Er hangen hier veel spinnewebben. Een houten trap leidt omlaag.
+
+Wat ga je nu doen? > omlaag
+
+[ gang                                                 Score: 78  Moves: 414 ]
+Je bevindt je in een gang, die verder loopt naar het zuiden. Een trap leidt zowel omhoog als omlaag. In het westen ligt een kleine slaapkamer.
+
+Wat ga je nu doen? > w
+
+[ kleine slaapkamer                                    Score: 78  Moves: 415 ]
+Je bevindt je in een kleine slaapkamer. De openstaande deur geeft uitzicht
+op de gang in het oosten. In een hoek van de kamer staat een smal ledikant.
+   Er ligt een lang gordijnkoord op de grond.
+
+Wat ga je nu doen? > pak koord
+[ kleine slaapkamer                                    Score: 78  Moves: 416 ]
+Je voegt een lang koord toe aan je bezit.
+
+Wat ga je nu doen? > o
+
+[ gang                                                 Score: 78  Moves: 417 ]
+Je bevindt je in een gang, die verder loopt naar het zuiden. Een trap leidt zowel omhoog als omlaag. In het westen ligt een kleine slaapkamer.
+
+Wat ga je nu doen? > omlaag
+
+[ gang                                                 Score: 78  Moves: 418 ]
+Je bevindt je in een gang. Een trap leidt omhoog. Een open deur geeft uitzicht op een keuken in het oosten. In het zuiden ligt een hal.
+
+Wat ga je nu doen? > z
+
+[ hal van landhuis                                     Score: 78  Moves: 419 ]
+Je bevindt je in de hal van een landhuis. Aan een muur hangt een gewei dat
+blijkbaar dienst doet als kapstok. Een brede gang leidt naar het noorden.
+Openstaande deuren geven uitzicht op een huiskamer in het westen en een
+kantoorruimte in het oosten.
+   Een eikehouten deur leidt zuidwaarts naar buiten.
+
+Wat ga je nu doen? > w
+
+[ woonkamer                                            Score: 78  Moves: 420 ]
+Je bevindt je in een ruime woonkamer. Het meubilair nodigt uit tot een langer verblijf. Verschillende prachtige schilderijen sieren de muren. Openstaande deuren leiden zowel naar het oosten (de gang) als naar het noorden (de tuin).
+
+Wat ga je nu doen? > n
+
+[ tuin van landhuis                                    Score: 78  Moves: 421 ]
+Je bevindt je in een prachtige tuin. De kleurenpracht van de bloemen is
+overweldigend. Er hangt een haast bedwelmende geur. De tuin is aan alle
+kanten afgesloten van de buitenwereld en vormt een paradijs op zich. In
+het noordwesten ligt een schuurtje.
+   Je ziet een houten plank.
+
+Wat ga je nu doen? > nw
+
+[ schuurtje                                            Score: 78  Moves: 422 ]
+Je bevindt je in een klein schuurtje, dat er niet al te stevig uitziet.
+Het bevat voornamelijk tuingereedschap. In het dak zit een groot gat.
+   Er ligt een stevige tang.
+
+Wat ga je nu doen? > pak tang
+[ schuurtje                                            Score: 78  Moves: 423 ]
+Je voegt een stevige tang toe aan je bezit.
+
+Wat ga je nu doen? > zo
+
+[ tuin van landhuis                                    Score: 78  Moves: 424 ]
+Je bevindt je in een prachtige tuin. De kleurenpracht van de bloemen is
+overweldigend. Er hangt een haast bedwelmende geur. De tuin is aan alle
+kanten afgesloten van de buitenwereld en vormt een paradijs op zich. In
+het noordwesten ligt een schuurtje.
+   Je ziet een houten plank.
+
+Wat ga je nu doen? > pak plank
+[ tuin van landhuis                                    Score: 78  Moves: 425 ]
+Je voegt een houten plank toe aan je bezit.
+
+Wat ga je nu doen? > z
+
+[ woonkamer                                            Score: 78  Moves: 426 ]
+Je bevindt je in een ruime woonkamer. Het meubilair nodigt uit tot een langer verblijf. Verschillende prachtige schilderijen sieren de muren. Openstaande deuren leiden zowel naar het oosten (de gang) als naar het noorden (de tuin).
+
+Wat ga je nu doen? > o
+
+[ hal van landhuis                                     Score: 78  Moves: 427 ]
+Je bevindt je in de hal van een landhuis. Aan een muur hangt een gewei dat
+blijkbaar dienst doet als kapstok. Een brede gang leidt naar het noorden.
+Openstaande deuren geven uitzicht op een huiskamer in het westen en een
+kantoorruimte in het oosten.
+   Een eikehouten deur leidt zuidwaarts naar buiten.
+
+Wat ga je nu doen? > o
+
+[ kantoor / bibliotheek                                Score: 78  Moves: 428 ]
+Je bevindt je in een kantoorruimte annex bibliotheek. De ruimte is zwaar
+gestoffeerd en bevat een aantal uitnodigende fauteuils. Het lijkt meer dan
+een pure werkruimte. Door de open deur in het westen is de gang te zien.
+   Tegen de oostelijke wand staat een houten bureau.
+
+Wat ga je nu doen? > ontsluit middelste lade met haarspeld
+[ kantoor / bibliotheek                                Score: 78  Moves: 429 ]
+OK (lade nu met haarspeld ontsloten).
+
+Wat ga je nu doen? > open middelste lade
+[ voor landhuis                                        Score: 78  Moves: 430 ]
+Wanneer u de lade opent hoort u ergens in huis het geluid van een bel. Niet veel later verschijnt er een reusachtige man, die u zonder vorm van proces proces oppakt als ware u een binnengedrongen insekt en u het huis uitzet.
+
+Even later volgt de plank die u bij u had. Hij mist ternauwernood uw hoofd.
+
+Je staat voor een oud landhuis. Het ademt een ouderwetse, voorname sfeer uit.
+Onduidelijk is of het huis is bewoond. Een smalle laan leidt naar het zuiden.
+   De rechterhoek van de muur is begroeid met klimop.
+   Je ziet een houten plank.
+   Je ziet een eikehouten deur.
+
+Wat ga je nu doen? > bind koord aan plank
+[ voor landhuis                                        Score: 79  Moves: 431 ]
+U bevestigt het koord aan de plank.
+
+Wat ga je nu doen? > betreed klimop
+[ halverwege klimop                                    Score: 79  Moves: 432 ]
+De klimop biedt voldoende houvast om naar boven te klimmen.
+
+Je bent halverwege. De oostelijke muur van het landhuis is hier enigszins
+beschadigd, maar de klimop is ook hier zeer stevig en kan je gewicht goed
+dragen.
+   Door een holte in de muur zie je een dunne kabel lopen.
+
+Wat ga je nu doen? > knip kabel met tang
+[ halverwege klimop                                    Score: 80  Moves: 433 ]
+Met de tang knipt u de kabel door.
+
+Wat ga je nu doen? > betreed klimop
+[ op een smalle richel                                 Score: 80  Moves: 434 ]
+Na enig verder klimmen bereikt u het dak van het landhuis.
+
+Je bevindt je op het oostelijke uiteinde van een smalle richel. De richel loopt langs de gehele noordelijke dakrand van het landhuis en strekt zich verder uit naar het westen. Beneden je ligt een prachtige tuin. Je voelt je tamelijk duizelig.
+
+Wat ga je nu doen? > trek koord
+[ op een smalle richel                                 Score: 80  Moves: 435 ]
+U trekt de plank naar boven. Wanneer de plank de dakrand heeft bereikt knapt het gordijnkoord. U hebt voldoende tegenwoordigheid van geest om de plank te kunnen grijpen, zij het op het nippertje.
+
+Wat ga je nu doen? > leg tang
+[ op een smalle richel                                 Score: 80  Moves: 436 ]
+Je legt een stevige tang neer.
+
+Wat ga je nu doen? > pak plank
+[ op een smalle richel                                 Score: 80  Moves: 437 ]
+Je voegt een houten plank toe aan je bezit.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 80  Moves: 438 ]
+Stapje voor stapje loopt u over de richel.
+
+Je bevindt je op een smalle richel, lopend langs de noordelijke dakrand van het landhuis. In het westen is een klein gedeelte van de richel afgebrokkeld. Beneden je ligt een prachtige tuin. Je voelt je tamelijk duizelig.
+
+Wat ga je nu doen? > leg plank
+[ op een smalle richel                                 Score: 80  Moves: 439 ]
+U legt de plank over het ontbrekende gedeelte van de richel.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 80  Moves: 440 ]
+Voorzichtig balancerend op de plank overbrugt u het gat in de richel.
+
+Je bevindt je op een smalle richel, lopend langs de noordelijke dakrand van
+het landhuis. In het oosten is een klein gedeelte van de richel afgebrokkkeld.
+Beneden je ligt een prachtige tuin. Je voelt je tamelijk duizelig.
+   Je ziet een houten plank.
+
+Wat ga je nu doen? > pak plank
+[ op een smalle richel                                 Score: 80  Moves: 441 ]
+Je voegt een houten plank toe aan je bezit.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 80  Moves: 442 ]
+Stapje voor stapje loopt u over de richel.
+
+Je bevindt je op een smalle richel, lopend langs de noordelijke dakrand van het landhuis. De richel lijkt westwaarts wel begaanbaar, maar ziet er op een bepaald gedeelte toch niet erg betrouwbaar uit. Beneden je ligt een prachtige tuin. Je voelt je tamelijk duizelig.
+
+Wat ga je nu doen? > leg plank
+[ op een smalle richel                                 Score: 80  Moves: 443 ]
+U legt de plank over het ontbrekende gedeelte van de richel.
+
+Wat ga je nu doen? > w
+
+[ op een smalle richel                                 Score: 80  Moves: 444 ]
+Voorzichtig balancerend op de plank overbrugt u het gat in de richel.
+
+Je bevindt je op het westelijke uiteinde van een smalle richel. De richel
+loopt langs de gehele noordelijke dakrand van het landhuis en strekt zich
+verder uit naar het oosten, maar ziet er op een bepaald gedeelte niet erg
+betrouwbaar uit. Beneden je ligt een prachtige tuin. Je voelt je tamelijk
+duizelig.
+   Je ziet een breekijzer.
+   Je ziet een houten plank.
+   Je ziet een dakraam.
+
+Wat ga je nu doen? > betreed dakraam
+[ zolder van landhuis                                  Score: 80  Moves: 445 ]
+U wurmt zich door het dakraam en laat zich vallen.
+
+Je bevindt je op de zolder van het landhuis. Boven je is een (van hieruit
+onbereikbaar) dakraam te zien, dat duidelijk de sporen draagt van je ver-
+nielzuchtige activiteiten. De zolder strekt zich uit naar het oosten.
+   Aan een balk van de zolder hangt een slapende vleermuis.
+
+Wat ga je nu doen? > speel fluit
+[ zolder van landhuis                                  Score: 80  Moves: 446 ]
+Bij gebrek aan applaus laat u het hier maar bij.
+
+Wat ga je nu doen? > o
+
+[ zolder van landhuis                                  Score: 80  Moves: 447 ]
+Je bevindt je op de zolder van het landhuis, die zich verder uitstrekt naar het westen. Er hangen hier veel spinnewebben. Een houten trap leidt omlaag.
+
+Wat ga je nu doen? > omlaag
+
+[ gang                                                 Score: 80  Moves: 448 ]
+Je bevindt je in een gang, die verder loopt naar het zuiden. Een trap leidt zowel omhoog als omlaag. In het westen ligt een kleine slaapkamer.
+
+Wat ga je nu doen? > omlaag
+
+[ gang                                                 Score: 80  Moves: 449 ]
+Je bevindt je in een gang. Een trap leidt omhoog. Een open deur geeft uitzicht op een keuken in het oosten. In het zuiden ligt een hal.
+
+Wat ga je nu doen? > z
+
+[ hal van landhuis                                     Score: 80  Moves: 450 ]
+Je bevindt je in de hal van een landhuis. Aan een muur hangt een gewei dat
+blijkbaar dienst doet als kapstok. Een brede gang leidt naar het noorden.
+Openstaande deuren geven uitzicht op een huiskamer in het westen en een
+kantoorruimte in het oosten.
+   Een eikehouten deur leidt zuidwaarts naar buiten.
+
+Wat ga je nu doen? > o
+
+[ kantoor / bibliotheek                                Score: 80  Moves: 451 ]
+Je bevindt je in een kantoorruimte annex bibliotheek. De ruimte is zwaar
+gestoffeerd en bevat een aantal uitnodigende fauteuils. Het lijkt meer dan
+een pure werkruimte. Door de open deur in het westen is de gang te zien.
+   Tegen de oostelijke wand staat een houten bureau.
+
+Wat ga je nu doen? > ontsluit middelste lade met haarspeld
+[ kantoor / bibliotheek                                Score: 80  Moves: 452 ]
+OK (lade nu met haarspeld ontsloten).
+
+Wat ga je nu doen? > open middelste lade
+[ kantoor / bibliotheek                                Score: 80  Moves: 453 ]
+Je opent de middelste la.
+   Je ziet een bekraste loper.
+
+Wat ga je nu doen? > pak loper
+[ kantoor / bibliotheek                                Score: 80  Moves: 454 ]
+Je voegt een bekraste loper toe aan je bezit.
+
+Wat ga je nu doen? > w
+
+[ hal van landhuis                                     Score: 83  Moves: 455 ]
+Je bevindt je in de hal van een landhuis. Aan een muur hangt een gewei dat
+blijkbaar dienst doet als kapstok. Een brede gang leidt naar het noorden.
+Openstaande deuren geven uitzicht op een huiskamer in het westen en een
+kantoorruimte in het oosten.
+   Een eikehouten deur leidt zuidwaarts naar buiten.
+
+Wat ga je nu doen? > open deur
+[ hal van landhuis                                     Score: 83  Moves: 456 ]
+U opent de deur, wat zo te zien alleen van deze zijde mogelijk is.
+
+Wat ga je nu doen? > z
+
+[ voor landhuis                                        Score: 83  Moves: 457 ]
+De deur klapt weer achter u dicht.
+
+Je staat voor een oud landhuis. Het ademt een ouderwetse, voorname sfeer uit.
+Onduidelijk is of het huis is bewoond. Een smalle laan leidt naar het zuiden.
+   De rechterhoek van de muur is begroeid met klimop.
+   Je ziet een eikehouten deur.
+
+Wat ga je nu doen? > z
+
+[ smalle laan                                          Score: 83  Moves: 458 ]
+Je bevindt je op een smalle, maar toch tamelijk statig aandoende laan, omzoomd door rijzige populieren. Gefluit van vogels weerklinkt. Op het einde van de laan ligt in het noorden een oud landhuis.
+
+Wat ga je nu doen? > z
+
+[ smalle laan                                          Score: 83  Moves: 459 ]
+Je bevindt je op een smalle, maar toch tamelijk statig aandoende laan, omzoomd door rijzige populieren. Gefluit van vogels weerklinkt.
+
+Wat ga je nu doen? > z
+
+[ in het dorp                                          Score: 83  Moves: 460 ]
+Je bevindt je in het noordwestelijke gedeelte van het dorp. Er bevinden zich nauwelijks mensen op straat. Een smalle laan loopt naar het noorden.
+
+Wat ga je nu doen? > o
+
+[ in het dorp                                          Score: 83  Moves: 461 ]
+Je bevindt je in het noordoostelijke gedeelte van het dorp. Er liggen
+hier enkele winkels, die op één na allemaal gesloten blijken te zijn.
+   Een slagerij is zo te zien geopend.
+
+Wat ga je nu doen? > z
+
+[ in het dorp                                          Score: 83  Moves: 462 ]
+Je bevindt je in het zuidoostelijke gedeelte van het dorp. Het wekt een tamelijk ingeslapen indruk. Er bevinden zich nauwelijks mensen op straat.
+
+Wat ga je nu doen? > z
+
+[ op een landweg                                       Score: 83  Moves: 463 ]
+Je bevindt je op een landweg die hier met keien is geplaveid. Tussen de keien groeit gras. Een zijstraatje leidt noordwaarts een klein dorp in.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 83  Moves: 464 ]
+Je bevindt je op een met keien geplaveide weg, in het noorden begrensd door enkele oude huizen. De weg buigt af naar het zuidwesten. Een smal straatje loopt zuidwaarts.
+
+Wat ga je nu doen? > z
+
+[ doodlopend straatje                                  Score: 83  Moves: 465 ]
+Je bevindt je in een smal en doodlopend straatje, een zuidelijke aftakking
+van de weg in het noorden. Het is maar erg kort en er groeit gras tussen de
+keien. Aan weerszijden staan enkele bouwvallige en kleine woningen.
+   Op het einde van het straatje ligt een bouwvallig gebouw.
+
+Wat ga je nu doen? > betreed herberg
+
+[ oude herberg                                         Score: 83  Moves: 466 ]
+Je bevindt je in een bouwvallige ruimte, waarvan deuren en ramen zijn
+verdwenen. Wat over is van de inrichting doet je denken aan een herberg,
+die tijden geleden bij gebrek aan klandizie (althans betalende klanten)
+is gesloten. De ruimte wordt nog slechts bewoond door minvermogende
+schepsels als muizen en andere op meer dan twee benen lopende wezens.
+   Een half open deur toont een stenen trap die naar beneden leidt.
+
+Wat ga je nu doen? > omlaag
+
+[ kelder van herberg                                   Score: 83  Moves: 467 ]
+Voorzichtig gaat u langs de gladde trap omlaag.
+
+Je bevindt je in een vochtige en muf aandoende kelder.  De kelder loopt
+verder naar het westen. Een met mos begroeide stenen trap leidt omhoog.
+   Tegen de zuidelijke wand staat een bruine kast.
+   Je ziet een verroeste sleutel.
+
+Wat ga je nu doen? > ontsteek lamp
+[ kelder van herberg                                   Score: 83  Moves: 468 ]
+U ontsteekt de olielamp. Deze verspreidt nu een helder licht.
+
+Je bevindt je in een vochtige en muf aandoende kelder.  De kelder loopt
+verder naar het westen. Een met mos begroeide stenen trap leidt omhoog.
+   Tegen de zuidelijke wand staat een bruine kast.
+   Je ziet een verroeste sleutel.
+
+Wat ga je nu doen? > w
+
+[ kelder van herberg                                   Score: 83  Moves: 469 ]
+Je bevindt je in een vochtige en muf aandoende kelder. De muren zijn
+nogal uitgeslagen. De kelder strekt zich verder uit naar het oosten.
+   Een geopend luik biedt doorgang naar het westen.
+
+Wat ga je nu doen? > w
+
+[ in een onderaardse gang                              Score: 83  Moves: 470 ]
+Je bevindt je in een onderaardse gang, die zich naar het westen verder
+uitstrekt en in het oosten doodloopt. Het is hier erg vochtig en kil.
+   Een geopend luik biedt doorgang naar het oosten.
+
+Wat ga je nu doen? > w
+
+[ in een onderaardse gang                              Score: 83  Moves: 471 ]
+Je bevindt je in een onderaardse gang, die zich zowel naar het westen als het oosten verder uitstrekt. Op de grond ligt water. Het is hier vochtig en kil.
+
+Wat ga je nu doen? > w
+
+[ in een onderaardse gang                              Score: 83  Moves: 472 ]
+Je bevindt je in een onderaardse gang, die zich zowel naar het westen als het
+oosten verder uitstrekt. Je hoort water druppelen. Het is hier vochtig en kil.
+   In de noordelijke wand zit een ijzeren deur.
+
+Wat ga je nu doen? > ontsluit deur met loper
+[ in een onderaardse gang                              Score: 83  Moves: 473 ]
+OK (deur nu met loper ontsloten).
+
+Wat ga je nu doen? > open deur
+[ in een onderaardse gang                              Score: 83  Moves: 474 ]
+U opent de deur. U ziet in het noorden een gang.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 475 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel.
+De gang loopt naar het noorden en oosten.
+   In de zuidelijke wand zit een ijzeren deur.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 476 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 477 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en noorden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 478 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 479 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en noorden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 480 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en oosten.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 481 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en noorden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 482 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 483 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 484 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een splitsing leidt naar het noorden, zuiden en noordoosten.
+
+Wat ga je nu doen? > no
+
+[ in een gangenstelsel                                 Score: 83  Moves: 485 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het zuidwesten en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 486 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang leidt naar het westen en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 487 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 488 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het oosten en zuiden.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 489 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een splitsing leidt naar het westen, noorden en zuidoosten.
+
+Wat ga je nu doen? > zo
+
+[ in een gangenstelsel                                 Score: 83  Moves: 490 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noordwesten en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 491 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 492 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 493 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 494 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 495 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en zuiden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 496 ]
+Ke bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 497 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en zuiden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 498 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 499 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en oosten.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 500 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 501 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt omhoog naar het noorden en omlaag naar het zuiden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 502 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt maar het westen, oosten en zuiden.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 503 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 504 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 505 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 506 ]
+De gang loopt hier dood, je kunt niet verder. Voetsporen op de bodem
+wekken de indruk dat hier nog niet lang geleden iemand is geweest.
+   Een van de wanden bevat een nis.
+
+Wat ga je nu doen? > onderzoek nis
+[ in een gangenstelsel                                 Score: 83  Moves: 507 ]
+   Je ziet een paar laarzen.
+   Je ziet een dik boek.
+
+Wat ga je nu doen? > pak laarzen
+[ in een gangenstelsel                                 Score: 83  Moves: 508 ]
+Je voegt een paar laarzen toe aan je bezit.
+
+Wat ga je nu doen? > pak boek
+[ in een gangenstelsel                                 Score: 83  Moves: 509 ]
+Je voegt een dik boek toe aan je bezit.
+
+Wat ga je nu doen? > draag laarzen
+[ in een gangenstelsel                                 Score: 83  Moves: 510 ]
+Je draagt nu een laarzen.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 511 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 512 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 513 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 514 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt maar het westen, oosten en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 515 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt omhoog naar het westen en omlaag naar het oosten.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 516 ]
+Uw pasverworven laarzen bieden voldoende grip om de gladde helling te kunnen overwinnen.
+
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt verder naar het zuiden en oosten.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 517 ]
+Je bevindt je op een kruispunt van een tamelijk vochtig en kil onderaards gangenstelsel.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 518 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 519 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Het tocht hier nogal. Een T-splitsing leidt naar het westen, oosten en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 83  Moves: 520 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 521 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 522 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Het tocht hier nogal. Een T-splitsing leidt naar het westen, noorden en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 83  Moves: 523 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 524 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 83  Moves: 525 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 83  Moves: 526 ]
+De gang eindigt hier in het noorden en loopt verder naar het zuiden.
+   Je ziet vlak boven je een ijzeren luik.
+
+Wat ga je nu doen? > trek grendel
+[ in een gangenstelsel                                 Score: 83  Moves: 527 ]
+Met enige moeite verschuift u de tamelijk vastgeroeste grendel.
+
+Wat ga je nu doen? > open luik
+[ in een gangenstelsel                                 Score: 83  Moves: 528 ]
+U opent het luik. U kunt erdoor naar boven.
+
+Wat ga je nu doen? > omhoog
+
+[ in een berghok                                       Score: 83  Moves: 529 ]
+Je bevindt je in een tamelijk smerig berghok. Er ligt een hoop rommel, die
+je interesse echter nauwelijks weet te wekken. Door de openstaande deur van
+het berghok zie je in het noorden de binnenplaats van het kasteel.
+   In de vloer van het hok zie je een geopend luik. Je kunt erdoor omlaag.
+
+Wat ga je nu doen? > n
+
+[ binnenplaats kasteel                                 Score: 86  Moves: 530 ]
+Je bevindt je op de binnenplaats van een kasteel. Een poort in het westen
+geeft toegang tot het kasteel. In het zuiden ligt een openstaand berghok.
+Een stoffige landweg leidt naar het oosten.
+   Een wachter bewaakt de toegang tot de poort in het westen.
+
+Wat ga je nu doen? > toon boek
+[ binnenplaats kasteel                                 Score: 86  Moves: 531 ]
+De wachter bladert in het boek. Het bezit ervan verleent u blijkbaar zoveel vertrouwen dat hij uit ontzag terugwijkt en u vrije doorgang verleent.
+
+Wat ga je nu doen? > w
+
+[ voorportaal kasteel                                  Score: 86  Moves: 532 ]
+Je bevindt je in een soort voorportaal. In het westen ligt de hal.
+
+Wat ga je nu doen? > w
+
+[ in hal kasteel                                       Score: 87  Moves: 533 ]
+Na het betreden van de ruimte staat u oog in oog met een man die door u ogenblikkelijk wordt herkend. Het is Malwin, met wie u gezamenlijk hebt geschuild tegen de regen in een oude schuur aan de overzijde van de rivier in het oosten. U herinnert zich in dit verband ook het verhaal van de heks. Ook de man toont duidelijk tekenen van herkenning. Deze gaan bij hem echter gepaard met een ongelovige en steeds boosaardiger blik.
+
+Je bevindt je in een soort hal. Toortsen flakkeren en geven zicht op met
+jachttrofeeën gesierde muren. In het oosten zie je het voorportaal waardoor
+je bent binnengekomen. Een open deur in het westen geeft uitzicht op een
+grotere ruimte.
+   Je ziet Malwin.
+
+Wat ga je nu doen? > dood malwin
+[ in hal kasteel                                       Score: 87  Moves: 534 ]
+U haalt uit naar Malwin.
+De klap schampt af.
+
+Malwin haalt naar u uit.
+Het is een volslagen misser.
+
+U haalt uit naar Malwin.
+Het is een volslagen misser.
+
+Malwin haalt naar u uit.
+Het is een volslagen misser.
+
+U haalt uit naar Malwin.
+Het is een volslagen misser.
+
+Malwin haalt naar u uit.
+Het is een voltreffer!
+U bent licht aangeslagen.
+
+U haalt uit naar Malwin.
+Het is een voltreffer!
+Malwin is licht aangeslagen.
+
+Malwin haalt naar u uit.
+Het is een voltreffer!
+U bent behoorlijk duizelig.
+
+De strijd is nog niet beslist...
+
+Wat ga je nu doen? > dood malwin
+U haalt uit naar Malwin.
+Dat was meer een aaiende beweging.
+
+Malwin haalt naar u uit.
+Dat was meer een aaiende beweging.
+
+U haalt uit naar Malwin.
+Het is een volslagen misser.
+
+Malwin haalt naar u uit.
+Het is een voltreffer!
+U waggelt als een dronkeman.
+
+U haalt uit naar Malwin.
+Dat was meer een aaiende beweging.
+
+Malwin haalt naar u uit.
+Het is een voltreffer!
+
+Het licht gaat nu volledig bij u uit.
+Gelukkig gelooft u in reïncarnatie.
+
+Je bent het hoekje omgegaan.
+
+Wil je weer tot leven worden gebracht
+
+?  j
+[ ?????                                                Score: 87  Moves: 534 ]
+Het is je weer gelukt!
+
+Je droomt dat je wakker wordt en besluit je ogen te openen. Je hoort een concert van krekels, maar ziet in eerste instantie niets. Het is aardedonker en je hoofd bonkt. Je voelt je tamelijk beroerd. Zo te voelen lig je op een hoop stro, die een onaangename geur verspreidt. In het westen schemert licht.
+
+Wat ga je nu doen? > w
+
+[ in oude schuur                                       Score: 87  Moves: 535 ]
+Je bevindt je in een oude schuur. In het midden staat een tafel met twee houten
+stoelen. Op de tafel staan twee glazen. De rest van de ruimte wordt ingenomen
+door gebruiksvoorwerpen die deze naam nauwelijks meer verdienen. In het noorden
+is een uitgang zichtbaar.
+   Er ligt een glazen tube op de grond.
+
+Wat ga je nu doen? > n
+
+[ op een smal pad                                      Score: 87  Moves: 536 ]
+Je bevindt je op een smal pad. In het zuiden ligt een oude schuur.
+
+Wat ga je nu doen? > n
+
+[ op een smal pad                                      Score: 87  Moves: 537 ]
+Het is stralend weer geworden. Je begint het warm te krijgen.
+
+Je bevindt je op een smal pad. Het verbreedt zich in het noorden.
+
+Wat ga je nu doen? > n
+
+[ op een pad                                           Score: 87  Moves: 538 ]
+Je begint moe te worden.
+
+Je bevindt je op een pad dat zich naar het westen en noorden uitstrekt. Naar het zuiden leidt een smal pad.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 87  Moves: 539 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 87  Moves: 540 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Het bevat hier erg veel kuilen en is daardoor moeilijk begaanbaar.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 87  Moves: 541 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt. Noordelijk van de weg is tussen de rotsen een opening te zien.
+
+Wat ga je nu doen? > w
+
+[ op een pad                                           Score: 87  Moves: 542 ]
+Je bevindt je op een pad dat zich in oost-west richting uitstrekt.
+
+Wat ga je nu doen? > w
+
+[ op de oever                                          Score: 87  Moves: 543 ]
+Je bevindt je op de oostelijke oever van een rivier. De stroom buigt hier af van het zuiden naar het noordwesten. In oostelijke richting strekt zich een pad uit.
+
+Wat ga je nu doen? > nw
+
+[ op de oever                                          Score: 87  Moves: 544 ]
+Je bevindt je op de oostelijke oever van een rivier. De stroom buigt hier af van het zuidoosten naar het noorden.
+
+Wat ga je nu doen? > n
+
+[ op de oever                                          Score: 87  Moves: 545 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier.
+
+Wat ga je nu doen? > n
+
+[ op de oever                                          Score: 87  Moves: 546 ]
+Je bevindt je op de oostelijke oever van een naar het noorden stromende rivier.
+   Je ziet een zwaar bebaarde bootsman.
+
+Wat ga je nu doen? > stap in boot
+[ op de oever                                          Score: 87  Moves: 547 ]
+Je stapt in de boot.
+
+Wat ga je nu doen? > w
+
+[ oever                                                Score: 92  Moves: 548 ]
+Je vaart naar de overzijde van de rivier...
+
+Je voelt je tamelijk voldaan, aangezien je het eerste gedeelte van je tocht succesvol hebt afgerond. Hoewel je geheugen nog lang niet in orde is, voel je je geestelijk al weer wat opgeknapt. Duidelijk is in ieder geval geworden dat je tijdens je tocht een man genaamd Malwin hebt ontmoet, die je blijkbaar voor oud vuil in een schuur heeft achtergelaten. De reden van e.e.a. roept echter nog veel vraagtekens bij je op.
+
+Je bevindt je op de westelijke oever van de rivier. Een zo op het oog goed
+begaanbare, maar stoffige landweg strekt zich uit in westelijke richting.
+   Je zit in een houten boot.
+
+Wat ga je nu doen? > verlaat boot
+[ oever                                                Score: 92  Moves: 549 ]
+Je stapt uit de boot.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 550 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 551 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 552 ]
+Je bevindt je op een stoffige landweg. Een smal paadje leidt naar het zuiden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 553 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 554 ]
+Gefluit van vogels weerklinkt.
+
+Je bevindt je op een stoffige landweg. Aan weerszijden ervan staan op dit gedeelte prachtig gekleurde bloemen, die een heerlijke geur verspreiden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 555 ]
+Je bevindt je op een stoffige landweg. Tussen de begroeiing is een smal pad te zien dat naar het zuiden loopt. De omgeving is hier schitterend.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 556 ]
+Je bevindt je op een stoffige landweg. Aan weerszijden ligt een prachtig en overweldigend landschap. Een smalle aftakking leidt naar het noorden.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 557 ]
+Je bevindt je op een stoffige landweg. De weg is hier tamelijk slecht begaanbaar door boomstronken. Een aftakking leidt naar het zuidwesten.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 558 ]
+Je bevindt je op een stoffige landweg.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 559 ]
+Je bevindt je op een stoffige landweg. In het westen ligt een dorp.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 560 ]
+Je bevindt je op een landweg die hier met keien is geplaveid. Tussen de keien groeit gras. Een zijstraatje leidt noordwaarts een klein dorp in.
+
+Wat ga je nu doen? > w
+
+[ op een landweg                                       Score: 92  Moves: 561 ]
+Je bevindt je op een met keien geplaveide weg, in het noorden begrensd door enkele oude huizen. De weg buigt af naar het zuidwesten. Een smal straatje loopt zuidwaarts.
+
+Wat ga je nu doen? > z
+
+[ doodlopend straatje                                  Score: 92  Moves: 562 ]
+Je bevindt je in een smal en doodlopend straatje, een zuidelijke aftakking
+van de weg in het noorden. Het is maar erg kort en er groeit gras tussen de
+keien. Aan weerszijden staan enkele bouwvallige en kleine woningen.
+   Op het einde van het straatje ligt een bouwvallig gebouw.
+
+Wat ga je nu doen? > betreed herberg
+
+[ oude herberg                                         Score: 92  Moves: 563 ]
+Je bevindt je in een bouwvallige ruimte, waarvan deuren en ramen zijn
+verdwenen. Wat over is van de inrichting doet je denken aan een herberg,
+die tijden geleden bij gebrek aan klandizie (althans betalende klanten)
+is gesloten. De ruimte wordt nog slechts bewoond door minvermogende
+schepsels als muizen en andere op meer dan twee benen lopende wezens.
+   Een half open deur toont een stenen trap die naar beneden leidt.
+
+Wat ga je nu doen? > omlaag
+
+[ kelder van herberg                                   Score: 92  Moves: 564 ]
+Voorzichtig gaat u langs de gladde trap omlaag.
+
+Je bevindt je in een vochtige en muf aandoende kelder.  De kelder loopt
+verder naar het westen. Een met mos begroeide stenen trap leidt omhoog.
+   Tegen de zuidelijke wand staat een bruine kast.
+   Je ziet een verroeste sleutel.
+
+Wat ga je nu doen? > w
+
+[ kelder van herberg                                   Score: 92  Moves: 565 ]
+Je bevindt je in een vochtige en muf aandoende kelder. De muren zijn
+nogal uitgeslagen. De kelder strekt zich verder uit naar het oosten.
+   Een geopend luik biedt doorgang naar het westen.
+
+Wat ga je nu doen? > w
+
+[ in een onderaardse gang                              Score: 92  Moves: 566 ]
+Je bevindt je in een onderaardse gang, die zich naar het westen verder
+uitstrekt en in het oosten doodloopt. Het is hier erg vochtig en kil.
+   Een geopend luik biedt doorgang naar het oosten.
+
+Wat ga je nu doen? > w
+
+[ in een onderaardse gang                              Score: 92  Moves: 567 ]
+Je bevindt je in een onderaardse gang, die zich zowel naar het westen als het oosten verder uitstrekt. Op de grond ligt water. Het is hier vochtig en kil.
+
+Wat ga je nu doen? > w
+
+[ in een onderaardse gang                              Score: 92  Moves: 568 ]
+Je bevindt je in een onderaardse gang, die zich zowel naar het westen als het
+oosten verder uitstrekt. Je hoort water druppelen. Het is hier vochtig en kil.
+   In de noordelijke wand zit een ijzeren deur.
+
+Wat ga je nu doen? > ontsluit deur met loper
+[ in een onderaardse gang                              Score: 92  Moves: 569 ]
+??? (dat is al gebeurd!)
+
+Wat ga je nu doen? > open deur
+[ in een onderaardse gang                              Score: 92  Moves: 570 ]
+U opent de deur. U ziet in het noorden een gang.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 571 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel.
+De gang loopt naar het noorden en oosten.
+   In de zuidelijke wand zit een ijzeren deur.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 572 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 573 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en noorden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 574 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 92  Moves: 575 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en noorden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 576 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en oosten.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 577 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het westen, oosten en noorden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 578 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 579 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 580 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een splitsing leidt naar het noorden, zuiden en noordoosten.
+
+Wat ga je nu doen? > no
+
+[ in een gangenstelsel                                 Score: 92  Moves: 581 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het zuidwesten en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 92  Moves: 582 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang leidt naar het westen en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 92  Moves: 583 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 584 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het oosten en zuiden.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 92  Moves: 585 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een splitsing leidt naar het westen, noorden en zuidoosten.
+
+Wat ga je nu doen? > zo
+
+[ in een gangenstelsel                                 Score: 92  Moves: 586 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noordwesten en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 92  Moves: 587 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 92  Moves: 588 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 92  Moves: 589 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 92  Moves: 590 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 591 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en zuiden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 592 ]
+Ke bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 593 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en zuiden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 594 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 595 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het westen en oosten.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 596 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 597 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt omhoog naar het noorden en omlaag naar het zuiden.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 598 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt maar het westen, oosten en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 599 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt omhoog naar het westen en omlaag naar het oosten.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 600 ]
+Uw pasverworven laarzen bieden voldoende grip om de gladde helling te kunnen overwinnen.
+
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt verder naar het zuiden en oosten.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 92  Moves: 601 ]
+Je bevindt je op een kruispunt van een tamelijk vochtig en kil onderaards gangenstelsel.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 92  Moves: 602 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 603 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Het tocht hier nogal. Een T-splitsing leidt naar het westen, oosten en zuiden.
+
+Wat ga je nu doen? > z
+
+[ in een gangenstelsel                                 Score: 92  Moves: 604 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 605 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 606 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Het tocht hier nogal. Een T-splitsing leidt naar het westen, noorden en zuiden.
+
+Wat ga je nu doen? > w
+
+[ in een gangenstelsel                                 Score: 92  Moves: 607 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en oosten.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 608 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. Een T-splitsing leidt naar het noorden, zuiden en oosten.
+
+Wat ga je nu doen? > o
+
+[ in een gangenstelsel                                 Score: 92  Moves: 609 ]
+Je bevindt je in een vochtig en kil onderaards gangenstelsel. De gang loopt naar het noorden en westen.
+
+Wat ga je nu doen? > n
+
+[ in een gangenstelsel                                 Score: 92  Moves: 610 ]
+De gang eindigt hier in het noorden en loopt verder naar het zuiden.
+   Je ziet vlak boven je een ijzeren luik. Het staat open.
+
+Wat ga je nu doen? > omhoog
+
+[ in een berghok                                       Score: 92  Moves: 611 ]
+Je bevindt je in een tamelijk smerig berghok. Er ligt een hoop rommel, die
+je interesse echter nauwelijks weet te wekken. Door de openstaande deur van
+het berghok zie je in het noorden de binnenplaats van het kasteel.
+   In de vloer van het hok zie je een geopend luik. Je kunt erdoor omlaag.
+
+Wat ga je nu doen? > n
+
+[ binnenplaats kasteel                                 Score: 92  Moves: 612 ]
+Je bevindt je op de binnenplaats van een kasteel. Een poort in het westen
+geeft toegang tot het kasteel. In het zuiden ligt een openstaand berghok.
+Een stoffige landweg leidt naar het oosten.
+   Een wachter bewaakt de toegang tot de poort in het westen.
+
+Wat ga je nu doen? > toon boek
+[ binnenplaats kasteel                                 Score: 92  Moves: 613 ]
+De wachter bladert in het boek. Het bezit ervan verleent u blijkbaar zoveel vertrouwen dat hij uit ontzag terugwijkt en u vrije doorgang verleent.
+
+Wat ga je nu doen? > w
+
+[ voorportaal kasteel                                  Score: 92  Moves: 614 ]
+Je bevindt je in een soort voorportaal. In het westen ligt de hal.
+
+Wat ga je nu doen? > w
+
+[ in hal kasteel                                       Score: 92  Moves: 615 ]
+Je bevindt je in een soort hal. Toortsen flakkeren en geven zicht op met
+jachttrofeeën gesierde muren. In het oosten zie je het voorportaal waardoor
+je bent binnengekomen. Een open deur in het westen geeft uitzicht op een
+grotere ruimte.
+   Je ziet Malwin.
+
+Wat ga je nu doen? > dood malwin
+[ in hal kasteel                                       Score: 95  Moves: 616 ]
+U haalt uit naar Malwin.
+Het is een voltreffer!
+Malwin is licht aangeslagen.
+
+Malwin haalt naar u uit.
+Het is een volslagen misser.
+
+U haalt uit naar Malwin.
+Het is een voltreffer!
+Malwin is behoorlijk duizelig.
+
+Malwin haalt naar u uit.
+Dat was meer een aaiende beweging.
+
+U haalt uit naar Malwin.
+Het is een voltreffer!
+Malwin waggelt als een dronkeman.
+
+Malwin haalt naar u uit.
+Het is een voltreffer!
+U bent licht aangeslagen.
+
+U haalt uit naar Malwin.
+Het is een voltreffer!
+
+Malwin is nu volslagen knock-out. Een bediende snelt toe en sleept hem weg om te verzorgen. Na enige tijd bent u zelf weer redelijk ter been.
+
+Wat ga je nu doen? > w
+
+[ in woongedeelte kasteel                              Score: 95  Moves: 617 ]
+Dit is duidelijk het woongedeelte van het kasteel. De vloer is bedekt met
+dure tapijten. Een haardvuur straalt behaaglijke warmte uit. Het meubilair
+ademt een luxueuze en comfortabele sfeer.
+   Een zware tafel trekt je aandacht.
+
+Wat ga je nu doen? > onderzoek tafel
+[ in woongedeelte kasteel                              Score: 95  Moves: 618 ]
+Het is een zeer massieve en vrijwel lege mahoniehouten tafel.
+Which contains:
+   Je ziet een verkreukeld dokument liggen.
+   Je ziet een verkreukeld dokument liggen.
+
+Wat ga je nu doen? > lees dokument
+De laatste sluiers voor uw geheugen vallen nu weg. Het dokument is een soort
+testament, waaruit blijkt dat de eigenaar van het kasteel dit aan u heeft
+nagelaten. U herinnert zich dit dokument na diens overlijden in handen te
+hebben gekregen en op weg gegaan te zijn naar het kasteel.
+Het dokument moet u zijn ontfutseld door Malwin in de oude schuur. Denkend
+aan de capsule die u daar hebt gevonden moet hij u daar verdoofd hebben door
+ongemerkt iets in uw drankje te hebben gestopt.
+          --- HIT ANY KEY ---
+
+U realiseert zich verheugd dat uw rechtmatig eigendom met behulp van de familiebijbel en dit dokument nauwelijks meer te betwisten valt. U hebt het kasteel nog niet helemaal bezichtigd, maar het lijkt een waardevol bezit. U kunt het ook nog altijd verkopen...
+
+[Press any key...]
+
+[ in woongedeelte kasteel                             Score: 105  Moves: 618 ]
+Je hebt 203 locatie(s) bezocht (uit een totaal van 249), in 618 beurt(en). Je score bedraagt 105 uit een mogelijk totaal van 100 punten.
+
+Wil je opnieuw beginnen (restart), een situatie terughalen (restore) of stoppen
+
+(einde)? 
+<end of input>

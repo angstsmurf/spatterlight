@@ -399,6 +399,13 @@ static int v_remove(parse_rec *objrec)
   return 1;
 }
 
+static void drop_msg(parse_rec *objrec)
+{
+  if (dutch_agt)  /* The Dutch runtime doesn't use message 9 here */
+    sysmsgd(0,"Je legt een $adjective$ $noun$ neer.",objrec);
+  else sysmsgd(9,"$You$ $verb$ $the_n$$noun$.",objrec);
+}
+
 static void v_drop(parse_rec *objrec)
 {
   int i, j;
@@ -412,7 +419,7 @@ static void v_drop(parse_rec *objrec)
       parse_rec tmp;
       make_parserec(i,&tmp);
       drop_obj(i);
-      sysmsgd(9,"$You$ $verb$ $the_n$$noun$.",&tmp);
+      drop_msg(&tmp);
     }
     return;
   }
@@ -425,7 +432,7 @@ static void v_drop(parse_rec *objrec)
   if (it_loc(obj)==1000) {
     sysmsgd(216,"(Taking it off first)",objrec);
   }
-  sysmsgd(9,"$You$ $verb$ $the_n$$noun$.",objrec);  
+  drop_msg(objrec);
   drop_obj(obj);
 }
 
@@ -923,7 +930,7 @@ static void v_throw(parse_rec *nounrec,word prep,parse_rec *objrec)
 	it_destroy(dobj);
       } else { /* _Not_ a liquid: */
 	if (tnoun(iobj) && noun[iobj-first_noun].open) 
-	  if (check_fit(dobj,iobj)) {
+	  if (check_fit(dobj,iobj)==FIT_OK) {
 	    alt_sysmsg(60,"$The_n$$noun$ lands inside $the_o$$object$.",
 		       nounrec,objrec);
 	    it_move(dobj,iobj);
@@ -975,6 +982,10 @@ const char directions[12][10]={"north","south","east","west",
 			      "northeast","northwest","southeast","southwest",
 			      "up","down","in","out"};
 
+static const char *dutch_directions[12]={"noord","zuid","oost","west",
+  "noordoost","noordwest","zuidoost","zuidwest","omhoog","omlaag",
+  "binnen","buiten"};
+
 void v_listexit(void)
 {
   int i, j,k;
@@ -992,6 +1003,10 @@ void v_listexit(void)
       if (room[loc].path[i]!=0) {
 	j++;
 	if (j>1) writestr(", ");
+	if (dutch_agt) {
+	  writestr(dutch_directions[i]);
+	  continue;
+	}
 	if (j>1 && j==k) writestr("or ");
 	if (i<8) writestr("the ");
 	writestr(directions[i]);

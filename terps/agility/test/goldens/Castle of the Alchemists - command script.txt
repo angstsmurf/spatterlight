@@ -1,0 +1,20 @@
+# Partial route only: collect two treasures (not a win)
+
+
+w
+get lamp
+e
+n
+u
+s
+w
+get lance
+e
+n
+d
+s
+n
+u
+e
+get mural
+score

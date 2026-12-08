@@ -1,0 +1,10 @@
+# Partial: opening only (launch to orbit and hit the first pirate ship).
+
+x
+up
+w
+orbit
+look
+fire rapier with launcher
+rank
+credits

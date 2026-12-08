@@ -1,0 +1,1277 @@
+
+Loading game...
+
+                    HOUSE 2 HOUSE (by Jason Billard and Keith Billard)
+                          H O U S E  2  H O U S e
+        (C) Copyright Jason Billard, Keith Billard 1997, 1998 1999
+                                VERSION 2.0
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+It is another dreary monday morning,  and you wish you could stay in bed all day.  But you know you have a job to attend even though you don't feel like attending today.  Getting out of bed you head for the bathroom, to have your morning shower.  But something doesn't seem quite right.  The water is to cold and you have pains in your stomach.  As you step out of the shower you wonder what else could go wrong on a Monday morning, the worst day of the week.  Taking a towel you begin to dry yourself, Thinking about the strange dream you had last night, with its weird places, ugly creatures, and strange happenings.  You can vaguely recall struggling with a monster in your dream.  But your worst nightmare couldn't come true, could it! ....
+
+                          House 2 House
+
+         (c) Copywrite Jason Billard, Keith Billard 1997, 1998
+                       All Rights Reserved
+          --- HIT ANY KEY ---
+
+[ Bathroom                                                Score: 0  Moves: 0 ]
+You are in a bathroom.  Around you is a towel rack, Medicine
+Cabinet and a sink.  A vanity is to your right.  And
+unfortunately you are on the Toilet.  You
+feel constipated and think you are going to die.  A door leads to
+the west.
+   There is a large medicine cabinet here.
+   THERE IS A ROLL OF TOILET-PAPER HERE HMMMMM
+   THERE IS A VANITY HERE
+   THERE IS AN UGLY THRONE KING MONSTER HERE
+
+> get paper
+[ Bathroom                                                Score: 0  Moves: 1 ]
+You pick up the fluffy paper.
+
+> attack throneking
+[ Bathroom                                               Score: 20  Moves: 2 ]
+The Throne King being from the sewer, has quite a natural apatite for toiletries.  So naturally when the toilet paper hits the Throne king it tries to eat it.  The Throne King sputters and coughs to death on the cheep brand of toilet paper you like to by. You watch as the Throne King falls to the floor riving in its own innards, what you see is to disgusting to describe!, lets just say that it looks like something you dissected in biology class in high school.
+
+> open cabinet
+[ Bathroom                                               Score: 20  Moves: 3 ]
+You have opened the cabinet.
+Inside, you see the following:
+   There is a bottle of pills here.
+   THERE IS A SMALL WHITE JAR HERE
+
+> get jar
+[ Bathroom                                               Score: 20  Moves: 4 ]
+You pick up the small jar.
+
+> open vanity
+[ Bathroom                                               Score: 20  Moves: 5 ]
+You have opened the vanity.
+Inside, you see the following:
+   THERE IS A PLUNGER HERE
+
+> get plunger
+[ Bathroom                                               Score: 20  Moves: 6 ]
+You pick up the rubber plunger.
+
+> w
+[ HALLWAY                                                Score: 20  Moves: 7 ]
+You are now in the hallway.
+The End of the hallway leads to the north. passage ways also lead south, west, and east.  Stairs lead up from here.
+
+> w
+[ BEDROOM                                                Score: 20  Moves: 8 ]
+You are in the bed room,  an you see the usual things.
+   THIS IS A COMPACT STEREO
+   THIS IS A SOFT COMFORTABLE BED!!
+   THIS IS A COMFORTABLE WHITE PILLOW
+   THIS IS A WOODEN DRESSER
+   THERE IS A MODERN TELEPHONE WITH AN ANSWERING MACHINE HERE
+   THERE IS A RECEIVER ON THE TELEPHONE.
+   THERE IS A SILVER KEY HERE.
+   A HEAVY WOOL BLANKET IS HERE.
+   THERE IS A HUGE, UGLY BEDBUG HERE!
+
+> kill bedbug with plunger
+[ BEDROOM                                                Score: 20  Moves: 9 ]
+Your beautiful wife Lori, enters the room and hugs you. You kill the bedbug; it vanishes in a cloud of red smoke.
+
+> love wife
+[ BEDROOM                                               Score: 45  Moves: 10 ]
+You take lori into your arms and make slow and easy love to her. She responds fully to your caresses.
+
+> get key
+[ BEDROOM                                               Score: 45  Moves: 11 ]
+You pick up the silver key.
+
+> get blanket
+[ BEDROOM                                               Score: 45  Moves: 12 ]
+You pick up the wool blanket.
+
+> unlock dresser with key
+[ BEDROOM                                               Score: 45  Moves: 13 ]
+You unlock the dresser with the key.
+
+> open dresser
+[ BEDROOM                                               Score: 45  Moves: 14 ]
+You have opened the dresser.
+Inside, you see the following:
+   THERE IS A VERY LARGE GUN HERE.
+
+> get gun
+[ BEDROOM                                               Score: 45  Moves: 15 ]
+You pick up the bfg-9000 gun.
+
+> e
+[ HALLWAY                                               Score: 45  Moves: 16 ]
+You are now in the hallway.
+The End of the hallway leads to the north. passage ways also lead south, west, and east.  Stairs lead up from here.
+
+> n
+[ END  OF HALLWAY                                       Score: 45  Moves: 17 ]
+You are at the end of the hallway.  THE HALLWAY IS BARE!!!. Passages lead west, east, south, and north and stairs lead down from here.
+
+> w
+[ LIVING ROOM                                           Score: 45  Moves: 18 ]
+This is the living room.  This room feels quite lived in, you see
+a coffee table.  On the north side of the room
+ is a large screen tv.  To the south is a window that looks out
+upon the garden.
+   THERE IS A WIDE SCREEN TV HERE
+   THERE IS A WOODEN COFFEE-TABLE HERE.
+   THE WEEKLY NEWSPAPER IS HERE.
+   THERE IS A WINDOW LOOKING SOUTH HERE
+   THERE IS A TELEVISION REMOTE HERE.
+
+> get remote
+[ LIVING ROOM                                           Score: 45  Moves: 19 ]
+You pick up the small remote.
+
+> get batteries
+[ LIVING ROOM                                           Score: 55  Moves: 20 ]
+You remove the batteries from the remote.
+
+> e
+[ END  OF HALLWAY                                       Score: 55  Moves: 21 ]
+You are at the end of the hallway.  THE HALLWAY IS BARE!!!. Passages lead west, east, south, and north and stairs lead down from here.
+
+> n
+[ PORCH                                                 Score: 55  Moves: 22 ]
+This is the porch of your trusty shack you call a house.  I don't
+even know if it is worthy of that title.  You haven't painted in
+the last ten years and the mildew and mould is something else.
+The front door is to the north.
+   THERE IS A PAIR OF BRAND NEW BROOKS JOGGERS HERE.
+   THERE IS A JACKET HERE.
+   THERE IS AN OAK DOOR HERE.
+
+> get boots
+[ PORCH                                                 Score: 55  Moves: 23 ]
+You pick up the brooks boots.
+
+> get coat
+[ PORCH                                                 Score: 55  Moves: 24 ]
+You pick up the black coat.
+
+> unlock door
+[ PORCH                                                 Score: 65  Moves: 25 ]
+The door swings open with a screech.
+
+> s
+[ END  OF HALLWAY                                       Score: 65  Moves: 26 ]
+You are at the end of the hallway.  THE HALLWAY IS BARE!!!. Passages lead west, east, south, and north and stairs lead down from here.
+
+> e
+[ KITCHEN                                               Score: 65  Moves: 27 ]
+You find yourself in the kitchen, and a good thing too.  You are
+getting rather hungry from all this exploring. There is a
+microwave here as well as a table.  There is also a refrigerator
+here.
+   THERE IS A BROKEN MICROWAVE HERE.
+   THERE IS A FRIDGE HERE.
+   THERE IS A CUPBOARD HERE
+
+> look
+[ KITCHEN                                               Score: 65  Moves: 28 ]
+You find yourself in the kitchen, and a good thing too.  You are
+getting rather hungry from all this exploring. There is a
+microwave here as well as a table.  There is also a refrigerator
+here.
+   THERE IS A BROKEN MICROWAVE HERE.
+   THERE IS A FRIDGE HERE.
+   THERE IS A CUPBOARD HERE
+
+> look
+[ KITCHEN                                               Score: 65  Moves: 29 ]
+You find yourself in the kitchen, and a good thing too.  You are
+getting rather hungry from all this exploring. There is a
+microwave here as well as a table.  There is also a refrigerator
+here.
+   THERE IS A BROKEN MICROWAVE HERE.
+   THERE IS A FRIDGE HERE.
+   THERE IS A CUPBOARD HERE
+
+> score
+Your score is 65 (out of 480 possible).
+You have visited 7 locations (out of 70 in the game)
+
+> score
+Your score is 65 (out of 480 possible).
+You have visited 7 locations (out of 70 in the game)
+
+> look
+[ KITCHEN                                               Score: 65  Moves: 30 ]
+You find yourself in the kitchen, and a good thing too.  You are
+getting rather hungry from all this exploring. There is a
+microwave here as well as a table.  There is also a refrigerator
+here.
+   THERE IS A BROKEN MICROWAVE HERE.
+   THERE IS A FRIDGE HERE.
+   THERE IS A CUPBOARD HERE
+
+> look
+[ KITCHEN                                               Score: 65  Moves: 31 ]
+Your beautiful wife Lori, enters the room and hugs you.
+
+You find yourself in the kitchen, and a good thing too.  You are
+getting rather hungry from all this exploring. There is a
+microwave here as well as a table.  There is also a refrigerator
+here.
+   THERE IS A BROKEN MICROWAVE HERE.
+   THERE IS A FRIDGE HERE.
+   THERE IS A CUPBOARD HERE
+   YOUR DEAR SWEET WIFE LORI IS HERE.
+
+> open cupboard
+[ KITCHEN                                               Score: 65  Moves: 32 ]
+You have opened the cupboard.
+Inside, you see the following:
+   THERE IS A DRAWER HERE.
+   THERE IS A CLOVE OF GARLIC HERE.
+
+> open drawer
+[ KITCHEN                                               Score: 65  Moves: 33 ]
+You have opened the drawer.
+Inside, you see the following:
+   THERE IS A SWISS ARMY KNIFE HERE.
+
+> get knife
+[ KITCHEN                                               Score: 65  Moves: 34 ]
+You pick up the swiss knife.
+
+> get garlic
+[ KITCHEN                                               Score: 65  Moves: 35 ]
+You pick up the clove garlic.
+
+> w
+[ END  OF HALLWAY                                       Score: 65  Moves: 36 ]
+You are at the end of the hallway.  THE HALLWAY IS BARE!!!. Passages lead west, east, south, and north and stairs lead down from here.
+
+> n
+[ PORCH                                                 Score: 65  Moves: 37 ]
+This is the porch of your trusty shack you call a house.  I don't
+even know if it is worthy of that title.  You haven't painted in
+the last ten years and the mildew and mould is something else.
+The front door is to the north.
+   THERE IS AN OPEN DOOR HERE.
+
+> wear coat
+[ PORCH                                                 Score: 65  Moves: 38 ]
+You put on the coat.
+
+> wear boots
+[ PORCH                                                 Score: 65  Moves: 39 ]
+You put on the boots.
+
+> n
+[ FRONT LAWN                                            Score: 65  Moves: 40 ]
+This is the front lawn of your house.  To the east is a shack
+that looks exactly like your house does.  To the south you can
+reenter your home.
+   THERE IS A GARBAGE CAN HERE.
+   YOUR PET CAT IS HERE.
+
+> open can
+[ FRONT LAWN                                            Score: 65  Moves: 41 ]
+You have opened the can.
+Inside, you see the following:
+   THIS IS A BOTTLE OF MOTOR OIL
+
+> get bottle
+[ FRONT LAWN                                            Score: 65  Moves: 42 ]
+You pick up the sticky bottle.
+
+> e
+[ SHACK                                                 Score: 85  Moves: 43 ]
+This is the shack that is next to your front lawn.  This place is
+filled with lots of junk that I can't begin to describe.  Lets
+just say you are quite a pack rat!
+   THERE IS A HUGE PILE OF JUNK HERE.
+   THERE IS A FLASHLIGHT HERE
+   YOUR PET CAT IS HERE.
+   THERE IS A EVIL SMELLING DOG HERE.
+
+> kill dog with gun
+[ SHACK                                                 Score: 65  Moves: 44 ]
+You kill the dog; it vanishes in a cloud of red smoke.
+
+> get flashlight
+[ SHACK                                                 Score: 65  Moves: 45 ]
+You pick up the useful flashlight.
+
+> put batteries in flashlight
+[ SHACK                                                 Score: 75  Moves: 46 ]
+You put the batteries in the flashlight
+
+> turn flashlight on
+[ SHACK                                                 Score: 75  Moves: 47 ]
+The flashlight is now on.
+
+> w
+[ FRONT LAWN                                            Score: 75  Moves: 48 ]
+This is the front lawn of your house.  To the east is a shack
+that looks exactly like your house does.  To the south you can
+reenter your home.
+   THERE IS A GARBAGE CAN HERE.
+   YOUR PET CAT IS HERE.
+
+> s
+[ PORCH                                                 Score: 75  Moves: 49 ]
+This is the porch of your trusty shack you call a house.  I don't
+even know if it is worthy of that title.  You haven't painted in
+the last ten years and the mildew and mould is something else.
+The front door is to the north.
+   THERE IS AN OPEN DOOR HERE.
+   YOUR PET CAT IS HERE.
+
+> remove boots
+[ PORCH                                                 Score: 75  Moves: 50 ]
+You take off the boots.
+
+> drop remote
+[ PORCH                                                 Score: 75  Moves: 51 ]
+You drop the remote.
+
+> s
+[ END  OF HALLWAY                                       Score: 75  Moves: 52 ]
+You are at the end of the hallway.  THE HALLWAY IS BARE!!!.
+Passages lead west, east, south, and north and stairs lead down
+from here.
+   YOUR PET CAT IS HERE.
+
+> s
+[ HALLWAY                                               Score: 75  Moves: 53 ]
+You are now in the hallway.
+The End of the hallway leads to the north. passage ways also lead
+south, west, and east.  Stairs lead up from here.
+   YOUR PET CAT IS HERE.
+
+> u
+[ ATTIC                                                 Score: 75  Moves: 54 ]
+This is the attic of your house.  As you enter you noticed that
+it is quite dark.  Mouse tracks and dust are everywhere.
+   THERE IS A HEAVY TRUNK HERE.
+   YOUR PET CAT IS HERE.
+   THERE IS A SCARY GHOST HERE
+
+> throw blanket
+[ ATTIC                                                 Score: 95  Moves: 55 ]
+With all your might, you throw the blanket.  The blanket almost seems to have a mind of its own as it flies through the air. Suddenly the blanket catches on something in mid air.  The blanket remains suspended in mid air caught on the ghost.  The ghost realizing what has happened, tries to hide from you behind the trunk.
+
+> attack ghost
+[ ATTIC                                                Score: 115  Moves: 56 ]
+The knife flies through the air towards the ghost.  Suddenly you realize your aim was a little off the target.  As you continue to watch the knife at the last moment changes course and it plunges into the ghost.  The ghost lets out a screech and with a bright flash of light vanishes.
+
+> get knife
+[ ATTIC                                                Score: 115  Moves: 57 ]
+You pick up the swiss knife.
+
+> open trunk
+[ ATTIC                                                Score: 115  Moves: 58 ]
+You have opened the trunk.
+Inside, you see the following:
+   THERE IS AN IRON KEY HERE
+
+> get iron key
+[ ATTIC                                                Score: 115  Moves: 59 ]
+You pick up the iron key.
+
+> w
+[ BALCONY                                              Score: 115  Moves: 60 ]
+This is one of your most favourite rooms in your house.  You feel
+quite relaxed here.  Maybe it is because of the view, you can see
+all around you.  You see the ocean dotted with boats.  People
+walking dogs, and Your wife coming home from work, what will she
+think.
+   THERE IS A WOODEN CHEST HERE.
+   YOUR PET CAT IS HERE.
+
+> unlock chest with iron key
+[ BALCONY                                              Score: 115  Moves: 61 ]
+You unlock the chest with the key.
+
+> open chest
+[ BALCONY                                              Score: 115  Moves: 62 ]
+You have opened the chest.
+Inside, you see the following:
+   THERE IS A SWORD HERE
+
+> get sword
+[ BALCONY                                              Score: 115  Moves: 63 ]
+You pick up the awesome sword.
+
+> e
+[ ATTIC                                                Score: 115  Moves: 64 ]
+This is the attic of your house.  As you enter you noticed that
+it is quite dark.  Mouse tracks and dust are everywhere.
+   THERE IS A HEAVY TRUNK HERE.
+   A HEAVY WOOL BLANKET IS HERE.
+   YOUR PET CAT IS HERE.
+
+> s
+[ CLOSET                                               Score: 115  Moves: 65 ]
+This is a closet.  It is quite bare.
+   THERE IS AN OLD LAMP HERE.
+   YOUR PET CAT IS HERE.
+   THERE IS A LARGE VAMPIRE BAT HERE.
+
+> kill bat with knife
+[ CLOSET                                               Score: 115  Moves: 66 ]
+You kill the bat; it vanishes in a cloud of red smoke.
+
+> get knife
+[ CLOSET                                               Score: 115  Moves: 67 ]
+You pick up the swiss knife.
+
+> get lamp
+[ CLOSET                                               Score: 115  Moves: 68 ]
+You pick up the old lamp.
+
+> put oil in lamp
+[ CLOSET                                               Score: 125  Moves: 69 ]
+You pore the oil from the bottle into the opening on the lamp.
+
+> turn lamp on
+[ CLOSET                                               Score: 135  Moves: 70 ]
+The lamp is now on.
+
+> n
+[ ATTIC                                                Score: 135  Moves: 71 ]
+This is the attic of your house.  As you enter you noticed that
+it is quite dark.  Mouse tracks and dust are everywhere.
+   THERE IS A HEAVY TRUNK HERE.
+   A HEAVY WOOL BLANKET IS HERE.
+   YOUR PET CAT IS HERE.
+
+> n
+[ STORAGE ROOM                                         Score: 135  Moves: 72 ]
+This is a storage room where you keep lots of junk.  Boxes and
+trash litter the floor.  You can go south from here.
+   THERE IS A MICROWAVE BOX HERE
+   YOUR PET CAT IS HERE.
+
+> open box
+[ STORAGE ROOM                                         Score: 135  Moves: 73 ]
+You have opened the box.
+Inside, you see the following:
+   THERE IS A MICROWAVE FUSE HERE
+
+> get fuse
+[ STORAGE ROOM                                         Score: 135  Moves: 74 ]
+You pick up the small fuse.
+
+> s
+[ ATTIC                                                Score: 135  Moves: 75 ]
+This is the attic of your house.  As you enter you noticed that
+it is quite dark.  Mouse tracks and dust are everywhere.
+   THERE IS A HEAVY TRUNK HERE.
+   A HEAVY WOOL BLANKET IS HERE.
+   YOUR PET CAT IS HERE.
+
+> u
+[ ROOF                                                 Score: 135  Moves: 76 ]
+You are standing on the roof of your house.  You stand and
+admire the view from here.
+   YOUR PET CAT IS HERE.
+
+> n
+[ ROOF OF SHACK                                        Score: 135  Moves: 77 ]
+You are on the roof of the shack north of your front door.  The
+roof is made of cut slabs of board and is quite weathered.
+   THERE IS AN ELECTRICAL PANEL BOX HERE.
+   YOUR PET CAT IS HERE.
+
+> open panel
+[ ROOF OF SHACK                                        Score: 135  Moves: 78 ]
+You have opened the panel.
+Inside, you see the following:
+   THERE IS A RUSTY KEY HERE.
+   THERE IS A TANGLE OF COLOURED WIRES HERE.
+
+> get rusty key
+[ ROOF OF SHACK                                        Score: 135  Moves: 79 ]
+You pick up the rusty key.
+
+> s
+[ ROOF                                                 Score: 135  Moves: 80 ]
+You are standing on the roof of your house.  You stand and
+admire the view from here.
+   YOUR PET CAT IS HERE.
+
+> d
+[ ATTIC                                                Score: 135  Moves: 81 ]
+This is the attic of your house.  As you enter you noticed that
+it is quite dark.  Mouse tracks and dust are everywhere.
+   THERE IS A HEAVY TRUNK HERE.
+   A HEAVY WOOL BLANKET IS HERE.
+   YOUR PET CAT IS HERE.
+
+> d
+[ HALLWAY                                              Score: 135  Moves: 82 ]
+You are now in the hallway.
+The End of the hallway leads to the north. passage ways also lead
+south, west, and east.  Stairs lead up from here.
+   YOUR PET CAT IS HERE.
+
+> turn flashlight off
+[ HALLWAY                                              Score: 135  Moves: 83 ]
+You turn off the flashlight.
+
+> drop flashlight
+[ HALLWAY                                              Score: 135  Moves: 84 ]
+You drop the flashlight.
+
+> drop iron key
+[ HALLWAY                                              Score: 135  Moves: 85 ]
+You drop the key.
+
+> drop silver key
+[ HALLWAY                                              Score: 135  Moves: 86 ]
+You drop the key.
+
+> drop bottle
+[ HALLWAY                                              Score: 135  Moves: 87 ]
+You drop the bottle.
+
+> drop garlic
+[ HALLWAY                                              Score: 135  Moves: 88 ]
+You drop the garlic.
+
+> n
+[ END  OF HALLWAY                                      Score: 135  Moves: 89 ]
+You are at the end of the hallway.  THE HALLWAY IS BARE!!!.
+Passages lead west, east, south, and north and stairs lead down
+from here.
+   YOUR PET CAT IS HERE.
+
+> d
+[ BASEMENT                                             Score: 135  Moves: 90 ]
+This is the basement of your house.  Just like every other place
+you been this place is littered with junk of all kinds.  Passage
+ways lead north, south, west, east, and up.
+   THERE IS A BIG LOG HERE.
+   YOUR PET CAT IS HERE.
+   THERE IS A PURPLE PEOPLE EATER
+
+> kill purplepeopleeater with sword
+[ BASEMENT                                             Score: 135  Moves: 91 ]
+You kill the purplepeopleeater; it vanishes in a cloud of red smoke.
+
+> e
+[ LAUNDRY ROOM                                         Score: 135  Moves: 92 ]
+You find yourself in the laundry room.  There is not much to see
+here, just the usual.
+   THERE IS A WASHER HERE.
+   THERE IS A DRYER HERE.
+   YOUR PET CAT IS HERE.
+
+> open washer
+[ LAUNDRY ROOM                                         Score: 135  Moves: 93 ]
+You have opened the washer.
+Inside, you see the following:
+   THERE IS A PARE OF PANTS HERE
+
+> get pants
+[ LAUNDRY ROOM                                         Score: 135  Moves: 94 ]
+You pick up the wrinkled pants.
+
+> wear pants
+[ LAUNDRY ROOM                                         Score: 135  Moves: 95 ]
+You put on the pants.
+
+> e
+[ BASEMENT                                             Score: 135  Moves: 96 ]
+This is the basement of your house.  Just like every other place
+you been this place is littered with junk of all kinds.  Passage
+ways lead north, south, west, east, and up.
+   THERE IS A SWORD HERE
+   THERE IS A BIG LOG HERE.
+   YOUR PET CAT IS HERE.
+
+> n
+[ REC ROOM                                             Score: 135  Moves: 97 ]
+This is a rec room where you get together with your friends.
+There appears there has been quite a big show down in here
+recently.  Garbage is laying every where.
+   THERE IS A MEAT CLEAVER HERE.
+   YOUR PET CAT IS HERE.
+   THERE IS A SPARKING ELECTRICAL MONSTER HERE.
+
+> kill electricalmonster with fuse
+[ REC ROOM                                             Score: 135  Moves: 98 ]
+You kill the electricalmonster; it vanishes in a cloud of red smoke.
+
+> get cleaver
+[ REC ROOM                                             Score: 135  Moves: 99 ]
+You pick up the sharp cleaver.
+
+> s
+[ BASEMENT                                            Score: 135  Moves: 100 ]
+This is the basement of your house.  Just like every other place
+you been this place is littered with junk of all kinds.  Passage
+ways lead north, south, west, east, and up.
+   THERE IS A SWORD HERE
+   THERE IS A BIG LOG HERE.
+   YOUR PET CAT IS HERE.
+
+> s
+[ CELLAR                                              Score: 135  Moves: 101 ]
+This is a cellar.  This is where you keep all those vegetables
+that you grow in the garden beyond the south window in your
+living room.  Thinking about your garden you wunder if you have
+a green thumb.  Suddenly you realize that your thumb has really
+turned green, Yikes!
+   THERE IS AN EAR OF CORN HERE.
+   YOUR PET CAT IS HERE.
+   THERE IS A SLIMY VEGETABLE CREATURE HERE.
+
+> kill vegetable with cleaver
+[ CELLAR                                              Score: 135  Moves: 102 ]
+You kill the vegetable; it vanishes in a cloud of red smoke.
+
+> get corn
+[ CELLAR                                              Score: 135  Moves: 103 ]
+You pick up the yellow corn.
+
+> e
+[ UNDER GROUND CHAMBER                                Score: 135  Moves: 104 ]
+You find yourself in an under ground chamber.  The walls are wet
+and damp.  Passages lead south, and west.
+   YOUR PET CAT IS HERE.
+
+> w
+[ CRACK IN WALL                                       Score: 135  Moves: 105 ]
+You find yourself in a small crack in the wall, there is nothing
+here of interest. a large stone wall blocks any passage to the
+west.  a passage leads east.
+   YOUR PET CAT IS HERE.
+
+> push wall
+[ CRACK IN WALL                                       Score: 155  Moves: 106 ]
+As you push on the wall, you here a low rumbling sound. Suddenly the wall begins to move revealing a passage to the west
+
+> w
+[ TUNNEL                                              Score: 155  Moves: 107 ]
+You here the flapping of bat wings and glance up to see a bat flying around in this room.
+
+You find yourself in a small crack in the wall, there is nothing
+here of interest. a large stone wall blocks any passage to the
+west.  a passage leads east.
+   YOUR PET CAT IS HERE.
+   THERE IS AN UGLY BLACK BAT HERE.
+
+This is a tunnel carved out of the rock, The walls are damp and
+cold.  You can't help but notice that this room smells like an
+old rubber boot.
+   YOUR PET CAT IS HERE.
+
+> w
+[ WEST END OF TUNNEL                                  Score: 155  Moves: 108 ]
+You find yourself at the end of a long tunnel.  A passage leads
+to the north.
+   THERE IS A IRON HAMMER HERE.
+   YOUR PET CAT IS HERE.
+
+> n
+[ STONE ROOM                                          Score: 155  Moves: 109 ]
+You find yourself in a stone room, the floor, sealing, and all
+the walls are made of rock.  The passage is to the south.
+   THERE IS A RUSTY PANEL HERE
+   THERE IS A FUNNY WALL FULL OF LITTLE SQUARES AND BLOCKS.
+   YOUR PET CAT IS HERE.
+
+> unlock panel with rusty key
+[ STONE ROOM                                          Score: 155  Moves: 110 ]
+You unlock the panel with the key.
+
+> open panel
+[ STONE ROOM                                          Score: 155  Moves: 111 ]
+You have opened the panel.
+Inside, you see the following:
+   THERE IS A SILVER CUBE HERE.
+
+> get cube
+[ STONE ROOM                                          Score: 155  Moves: 112 ]
+You pick up the silver cube.
+
+> push square
+[ STONE ROOM                                          Score: 175  Moves: 113 ]
+You push the wall with all your mite.  As the wall begins to shift you here a pinging sound with in the wall.  There is a deafening crash and a bright flash of light.  Before your eyes the wall begins to disappear one square at a time.  At first slowly, but then faster and faster, until finally there is a passage to the north.
+
+> n
+[ SECRET ROOM                                         Score: 175  Moves: 114 ]
+You find yourself in a secret room that you never new was here
+before.  A passage is to the south.
+   THIS IS A TWO DOLLAR COIN
+   YOUR PET CAT IS HERE.
+
+> get money
+[ SECRET ROOM                                         Score: 175  Moves: 115 ]
+You pick up the tuney money.
+
+> s
+[ STONE ROOM                                          Score: 175  Moves: 116 ]
+You find yourself in a stone room, the floor, sealing, and all
+the walls are made of rock.  The passage is to the south.
+   THERE IS A RUSTY PANEL HERE
+   YOUR PET CAT IS HERE.
+
+> s
+[ WEST END OF TUNNEL                                  Score: 175  Moves: 117 ]
+You find yourself at the end of a long tunnel.  A passage leads
+to the north.
+   THERE IS A IRON HAMMER HERE.
+   YOUR PET CAT IS HERE.
+
+> e
+[ TUNNEL                                              Score: 175  Moves: 118 ]
+This is a tunnel carved out of the rock, The walls are damp and
+cold.  You can't help but notice that this room smells like an
+old rubber boot.
+   YOUR PET CAT IS HERE.
+
+> e
+[ CRACK IN WALL                                       Score: 175  Moves: 119 ]
+You find yourself in a small crack in the wall, there is nothing
+here of interest. a large stone wall blocks any passage to the
+west.  a passage leads east.
+   YOUR PET CAT IS HERE.
+   THERE IS AN UGLY BLACK BAT HERE.
+
+> e
+[ UNDER GROUND CHAMBER                                Score: 175  Moves: 120 ]
+You find yourself in an under ground chamber.  The walls are wet
+and damp.  Passages lead south, and west.
+   YOUR PET CAT IS HERE.
+
+> s
+[ CAVE                                                Score: 175  Moves: 121 ]
+This is a cave that has been worn out of the surrounding rock by
+erosion.  The walls are smooth and unclimbable.  Far above you
+you can see the light of day, but how?
+   THERE IS A HIGH STONE WALL HERE
+   YOUR PET CAT IS HERE.
+
+> push cube
+[ GARDEN                                              Score: 175  Moves: 122 ]
+As you push the cube, it begins to glow with a faint green glow. In the depths of your mind you can hear something buzzing. Suddenly something strange happens and you feel yourself being carried upward.  As you glance up you see yourself approaching the sunlit day.
+
+Garden, you find yourself in your garden.  To the north you can
+see into your living room.
+   THERE IS SOME GREEN PLANTS HERE.
+   YOUR PET CAT IS HERE.
+
+> s
+[ GARDEN SHED                                         Score: 175  Moves: 123 ]
+You find yourself in a garden shed.  Many layers of dirt cover
+everything here.
+   YOUR PET CAT IS HERE.
+
+> open jar
+[ GARDEN SHED                                         Score: 175  Moves: 124 ]
+You have opened the jar.
+Inside, you see the following:
+   cold salve
+
+> smell salve
+[ STRANGE ROOM                                        Score: 175  Moves: 125 ]
+As you smell the salve... a feeling of dreariness come over you. You feel like you are falling, falling down a long way, After a few hours you awake and find.
+
+You are in a strange room, you have never seen before.  As you
+take a step you feel a funny feeling, but you don't know why.
+Maybe it is because everything looks a like.  passages lead in
+all directions.
+   YOUR PET CAT IS HERE.
+
+> n
+[ STRANGE ROOM                                        Score: 175  Moves: 126 ]
+You are in a strange room, that you have never seen before.  As
+you take a step you feel a funny feeling come over you.  Maybe it
+is because everything here looks and feels a like.  Passages lead
+in all directions.
+   YOUR PET CAT IS HERE.
+
+> w
+[ STRANGE ROOM                                        Score: 175  Moves: 127 ]
+You are in a strange room that you have never seen before.  As
+you take a step you have a strange feeling come over you.  Maybe
+it is because everything looks and feels a like.  Passages lead
+in all directions.
+   YOUR PET CAT IS HERE.
+
+> d
+[ STRANGE ROOM                                        Score: 175  Moves: 128 ]
+You find yourself in a strange room that you have never seen
+before.  As you take a step you feel a funny feeling come over
+you.  Maybe it is because everything looks and feels a like in
+this room.  Passages lead in all directions.
+   THERE IS AN OLD STONE HERE
+   THERE IS A OLD RUSTY AXE HERE.
+   YOUR PET CAT IS HERE.
+
+> get axe
+[ STRANGE ROOM                                        Score: 175  Moves: 129 ]
+You pick up the rusty axe.
+
+> sandenith
+[ GARDEN SHED                                         Score: 175  Moves: 130 ]
+As you say the word SANDENITH a funny feeling comes over you, when you a waken.  You find that you are back in the natural world.
+
+You find yourself in a garden shed.  Many layers of dirt cover
+everything here.
+   YOUR PET CAT IS HERE.
+
+> n
+[ GARDEN                                              Score: 175  Moves: 131 ]
+Garden, you find yourself in your garden.  To the north you can
+see into your living room.
+   THERE IS SOME GREEN PLANTS HERE.
+   YOUR PET CAT IS HERE.
+
+> e
+[ POOL                                                Score: 175  Moves: 132 ]
+Of course it is a bad time of year for a swim, but that is what
+you are doing.  Not watching where you were walking you fell into
+the pool.
+   YOUR PET CAT IS HERE.
+   THERE IS AN UGLY BACTERIUM HERE.
+
+> kill bacterium with axe
+[ POOL                                                Score: 175  Moves: 133 ]
+You kill the bacterium; it vanishes in a cloud of red smoke.
+
+> e
+[ STREET                                              Score: 175  Moves: 134 ]
+You find yourself on a street running north to south.  On the
+eastern side is a store.  A sign in the window draws your
+attention.  The sign is a special listing for this weeks specials
+from joe's Pet Supplies.  You read down the listing quickly,
+noting the pet food is on special for a dollar ninety-nine.
+   YOUR PET CAT IS HERE.
+
+> e
+[ STREET                                              Score: 175  Moves: 135 ]
+A old man with a cane and a dog just walked past you up the street.
+
+> look
+[ STREET                                              Score: 175  Moves: 136 ]
+A young lady carrying a handbag and walking a dog just walk past you down the street.
+
+You find yourself on a street running north to south.  On the
+eastern side is a store.  A sign in the window draws your
+attention.  The sign is a special listing for this weeks specials
+from joe's Pet Supplies.  You read down the listing quickly,
+noting the pet food is on special for a dollar ninety-nine.
+   YOUR PET CAT IS HERE.
+
+> e
+[ STORE                                               Score: 175  Moves: 137 ]
+You find yourself in Joe's Pet store, all around you are animals
+of every type.  As you stand here in front of the counter you
+glance around the store.  You see cats, dogs, fish, snakes,
+birds, and, mice and lots of other creatures.
+   THERE IS A PRICE LIST ON THE COUNTER.
+   YOUR PET CAT IS HERE.
+
+> buy food
+[ STORE                                               Score: 175  Moves: 138 ]
+The clerk seeing that you are waiting for service walks out from behind a stack of pet supplies. "How may I help you sir?
+
+> buy food
+[ STORE                                               Score: 215  Moves: 139 ]
+You tell the clerk that you are looking for pet food for your pet cat.  "Well we have Meow Mix for a 1.99 and Tender vittles for 2.99."  You tell her that you will have the Meow Mix for 1.99. walking over to a rack she takes a can of pet food off the shelve and hands it to you.  You pass her the two dollar coin that you have.  "Thank you for shopping at Joe's Pet Supplies."
+
+> feed cat
+[ STORE                                               Score: 235  Moves: 140 ]
+With a show of love you open the pet food and feed your cat. Your cat now satisfied wonders off, to a near by drain. Wondering what your pet is up to you follow and discover a brass key lieing under the edge of the drain.  Your cat leaves.
+
+> w
+[ STREET                                              Score: 235  Moves: 141 ]
+You find yourself on a street running north to south.  On the eastern side is a store.  A sign in the window draws your attention.  The sign is a special listing for this weeks specials from joe's Pet Supplies.  You read down the listing quickly, noting the pet food is on special for a dollar ninety-nine.
+
+> n
+[ NORTH END OF STREET                                 Score: 235  Moves: 142 ]
+You are at the north end of the street.  To the west is a front yard to a house.  A sign here says that the house is up for sail.
+
+A police man is here directing traffic.
+
+> look
+[ NORTH END OF STREET                                 Score: 235  Moves: 143 ]
+The pastor of the new church in town, walks up to you and thanks you for attending the service last night.  It is so good to see lost souls in our services he states, handing you a letter, as he passes you.
+
+You are at the north end of the street.  To the west is a front yard to a house.  A sign here says that the house is up for sail.
+
+A police man is here directing traffic.
+
+> w
+[ FRONT YARD                                          Score: 235  Moves: 144 ]
+This is a front yard of a house that is currently up for sail.
+As you can see the lawn needs a good trimming and the garden to
+the north is well over grown.  In the centre of the yard is a
+large oak tree.
+   THIS IS AN OAK TREE
+
+> s
+[ SHED                                                Score: 235  Moves: 145 ]
+This is a well used shed in its time.  But now dust and mouse
+tracks litter the floor.  Three out of the four walls look quite
+ready to collapse inward from age, how ever you do noticed
+something different about the south wall.
+   AN EXTENDABLE LADDER IS LAYING HERE.
+
+> get ladder
+[ SHED                                                Score: 235  Moves: 146 ]
+You pick up the extendable ladder.
+
+> n
+[ FRONT YARD                                          Score: 235  Moves: 147 ]
+This is a front yard of a house that is currently up for sail.
+As you can see the lawn needs a good trimming and the garden to
+the north is well over grown.  In the centre of the yard is a
+large oak tree.
+   THIS IS AN OAK TREE
+
+> climb tree
+[ TREE                                                Score: 235  Moves: 148 ]
+walking over to the tree, you look for a place to start climbing.
+
+Finding a large branch you begin to climb hand over hand until you reach the middle of the tree.  Glancing up you see that climbing beyond this point is impossible, many twigs and leaves block any further progress upward.
+
+You find yourself up a tree about fifty feet off the ground.  To
+your right, and left, are leaves and branches of all sizes and
+shapes.  To the north of you is a large limb that may be able to
+hold you.
+   A LARGE LIMB IS ATTACHED TO THE TREE.
+   A PARROT LANDS NEAR BY.
+
+> look
+[ TREE                                                Score: 235  Moves: 149 ]
+The parrot flies off into the distance.
+
+You find yourself up a tree about fifty feet off the ground.  To
+your right, and left, are leaves and branches of all sizes and
+shapes.  To the north of you is a large limb that may be able to
+hold you.
+   A LARGE LIMB IS ATTACHED TO THE TREE.
+
+> look
+[ TREE                                                Score: 235  Moves: 150 ]
+You find yourself up a tree about fifty feet off the ground.  To
+your right, and left, are leaves and branches of all sizes and
+shapes.  To the north of you is a large limb that may be able to
+hold you.
+   A LARGE LIMB IS ATTACHED TO THE TREE.
+
+> look
+[ TREE                                                Score: 235  Moves: 151 ]
+You find yourself up a tree about fifty feet off the ground.  To
+your right, and left, are leaves and branches of all sizes and
+shapes.  To the north of you is a large limb that may be able to
+hold you.
+   A LARGE LIMB IS ATTACHED TO THE TREE.
+
+> look
+[ TREE                                                Score: 235  Moves: 152 ]
+You find yourself up a tree about fifty feet off the ground.  To
+your right, and left, are leaves and branches of all sizes and
+shapes.  To the north of you is a large limb that may be able to
+hold you.
+   A LARGE LIMB IS ATTACHED TO THE TREE.
+
+> look
+[ TREE                                                Score: 235  Moves: 153 ]
+The parrot lands near by.
+
+You find yourself up a tree about fifty feet off the ground.  To
+your right, and left, are leaves and branches of all sizes and
+shapes.  To the north of you is a large limb that may be able to
+hold you.
+   A LARGE LIMB IS ATTACHED TO THE TREE.
+   A PARROT LANDS NEAR BY.
+
+> feed parrot
+[ TREE                                                Score: 255  Moves: 154 ]
+You feed the parrot the corn.  The parrot deeply grateful for your kind actions flies away and returns a few minutes later and drops a gold chain into your hand.
+
+> n
+[ TREE                                                Score: 255  Moves: 155 ]
+The parrot lands near by.
+
+> n
+[ LIMB                                                Score: 255  Moves: 156 ]
+You find yourself far out on a limb of the oak tree.  Far below
+you can see the front yard and the street.  Across to the north
+is the roof of a mansion.  You briefly think about trying to
+jump, across to the roof, ... but that wouldn't work, would it?
+   A PARROT LANDS NEAR BY.
+
+> extend ladder
+[ LIMB                                                Score: 280  Moves: 157 ]
+Being very careful not to drop the ladder in the yard below, you carefully extend the ladder from the limb to the roof of the mansion.  Very Clever.
+
+> n
+[ LIMB                                                Score: 280  Moves: 158 ]
+The parrot flies off into the distance.
+
+> n
+[ WEST SIDE OF ROOF                                   Score: 280  Moves: 159 ]
+You are standing on a roof of a mansion.  The roof is decorated with many sloping tiles.  The roof continues east from here.
+
+> e
+[ EAST SIDE OF ROOF                                   Score: 280  Moves: 160 ]
+This is the eastern half of the mansion roof.  The tiles here are sloped in the opposite direction.
+
+> d
+[ BALCONY                                             Score: 280  Moves: 161 ]
+You are standing on a balcony of a well ornamented mansion.  All
+around you, you can feel the richness of the former owners of
+this property.  All around you is a wooden railing carved with
+many carvings of knights in armour.
+   A LARGE STAINDGLASS WINDOW IS HERE
+
+> open window
+[ DRAWING ROOM                                        Score: 280  Moves: 162 ]
+You open the window just far enough to allow you to enter. squeezing through the window you find.
+
+This is a tastefully decorated drawing room.  many pictures and works of art adorn the walls.
+
+> e
+[ SOUTH END OF HALL                                   Score: 280  Moves: 163 ]
+You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
+
+> e
+[ SEWING ROOM                                         Score: 280  Moves: 164 ]
+This is a sewing room decorated in an oriental stile.  Each of
+the four walls are decorated in the stile of Japanese brush
+paintings.  As you scan the room you can make out the forms of
+dancing animals hidden among the paintings on the walls.
+Sitting in the corner is a spinning wheel as well as a grand
+piano.
+   AN OLD FACTION SPINNING WHEEL IS HERE.
+   THERE IS A LARGE GRAND PIANO HERE.
+
+> play piano
+[ SEWING ROOM                                         Score: 300  Moves: 165 ]
+You sit down at the piano intent on playing a tune.  Suddenly from the piano come a loud twang.  It appears that one of the piano strings has broken.  Getting up you open the top of the piano and retrieve the broken wire.
+
+> w
+[ SOUTH END OF HALL                                   Score: 300  Moves: 166 ]
+You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
+
+> n
+[ MIDDLE OF HALL                                      Score: 300  Moves: 167 ]
+This is the middle of a hall that runs north and south from
+here.  Doors open to the west and east.  Many carved figurines
+are engraved into the woodwork here, giving a feeling of
+elegance.
+   THERE IS A HATCH IN THE CEILING HERE.
+
+> open hatch
+[ MIDDLE OF HALL                                      Score: 320  Moves: 168 ]
+With the piano wire in hand, you reach up and hook the edge of the hatch and give a gentle but firm tug.  With a screeching of old rusty hinges the hatch slowly opens revealing a flight of stairs leading upward.
+
+> u
+[ ATTIC                                               Score: 320  Moves: 169 ]
+This is a rather small attic for the size of this mansion.  Just
+like your own attic this place has lots of junk, dust, and mouse
+tracks across the floor.  A small window here allows enough light
+in so you can see.
+   THERE IS A BAG OF SHEEPS WOOL HERE.
+   A SMALL VAMPIRE BAT IS FLYING AROUND.
+
+> kill bat with knife
+[ ATTIC                                               Score: 320  Moves: 170 ]
+You kill the bat; it vanishes in a cloud of red smoke.
+
+> get wool
+[ ATTIC                                               Score: 320  Moves: 171 ]
+You pick up the sheeps wool.
+
+> d
+[ MIDDLE OF HALL                                      Score: 320  Moves: 172 ]
+This is the middle of a hall that runs north and south from
+here.  Doors open to the west and east.  Many carved figurines
+are engraved into the woodwork here, giving a feeling of
+elegance.
+   THERE IS A HATCH IN THE CEILING HERE.
+
+> s
+[ SOUTH END OF HALL                                   Score: 320  Moves: 173 ]
+You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
+
+> e
+[ SEWING ROOM                                         Score: 320  Moves: 174 ]
+This is a sewing room decorated in an oriental stile.  Each of
+the four walls are decorated in the stile of Japanese brush
+paintings.  As you scan the room you can make out the forms of
+dancing animals hidden among the paintings on the walls.
+Sitting in the corner is a spinning wheel as well as a grand
+piano.
+   AN OLD FACTION SPINNING WHEEL IS HERE.
+   THERE IS A LARGE GRAND PIANO HERE.
+
+> spin wool
+[ SEWING ROOM                                         Score: 340  Moves: 175 ]
+You set the spinning wheel, flying, and very soon you have spinned all the wool into a nice long rope.
+
+> w
+[ SOUTH END OF HALL                                   Score: 340  Moves: 176 ]
+You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
+
+> n
+[ MIDDLE OF HALL                                      Score: 340  Moves: 177 ]
+This is the middle of a hall that runs north and south from
+here.  Doors open to the west and east.  Many carved figurines
+are engraved into the woodwork here, giving a feeling of
+elegance.
+   THERE IS A HATCH IN THE CEILING HERE.
+
+> n
+[ NORTH END OF HALL                                   Score: 340  Moves: 178 ]
+You are at the north end of the long hall.  Just like the rest of the hall way, this end is decorated with many paintings and carvings.  The skill need to carve such carvings must be something, you note on closer inspection.
+
+> e
+[ MASTER BATHROOM                                     Score: 340  Moves: 179 ]
+This is the master bathroom, strangely the air feels like it is
+filled with an electrical charge.  A well ornamented mirror is
+hanging on the wall.
+   A MIRROR IS HERE.
+   THE FLUSH BOX ON THE TOILET IS RUNNING.
+   A LARGE VANITY IS HERE.
+   A SILVER HAIR BRUSH IS LAYING HERE.
+
+> look
+[ MASTER BATHROOM                                     Score: 340  Moves: 180 ]
+This is the master bathroom, strangely the air feels like it is
+filled with an electrical charge.  A well ornamented mirror is
+hanging on the wall.
+   A MIRROR IS HERE.
+   THE FLUSH BOX ON THE TOILET IS RUNNING.
+   A LARGE VANITY IS HERE.
+   A SILVER HAIR BRUSH IS LAYING HERE.
+
+> look
+[ MASTER BATHROOM                                     Score: 340  Moves: 181 ]
+This is the master bathroom, strangely the air feels like it is
+filled with an electrical charge.  A well ornamented mirror is
+hanging on the wall.
+   A MIRROR IS HERE.
+   THE FLUSH BOX ON THE TOILET IS RUNNING.
+   A LARGE VANITY IS HERE.
+   A SILVER HAIR BRUSH IS LAYING HERE.
+
+> look
+[ MASTER BATHROOM                                     Score: 340  Moves: 182 ]
+With a sweet smell of summer roses a lady in a long white gown appears in the room.  With a hair brush in her hand she is brushing her long wavy brown hair, while tears roll down her cheeks.  She looks at you as if she is crying for help.
+
+This is the master bathroom, strangely the air feels like it is
+filled with an electrical charge.  A well ornamented mirror is
+hanging on the wall.
+   A MIRROR IS HERE.
+   THE FLUSH BOX ON THE TOILET IS RUNNING.
+   A LARGE VANITY IS HERE.
+   A SILVER HAIR BRUSH IS LAYING HERE.
+   OLIVIA APPEARS IN THE ROOM.
+
+> tell olivia
+[ MASTER BATHROOM                                     Score: 365  Moves: 183 ]
+You kindly ask the young lady what is the matter.  With tears streaming down her cheeks she tells you this story.  Many years ago I was married to the nice man.  But just a few days after we were married, he had an affaire with another woman.  Naturally when I found out about this, there was a fight between us.  My husband who's name is pear became angry and took a weapon and ended both of our lives.  At this point the girl breaks down in tears.
+
+> give chain to olivia
+[ MASTER BATHROOM                                     Score: 385  Moves: 184 ]
+The girl for ever grateful to you, takes the gold chain and puts it around her neck.  For helping me, she says just remember this word "inowowwt."  She again thanks you for your kindness.  With a small laugh that makes your heart sing with joy, she fades into nothing.
+
+> w
+[ NORTH END OF HALL                                   Score: 385  Moves: 185 ]
+You are at the north end of the long hall.  Just like the rest of the hall way, this end is decorated with many paintings and carvings.  The skill need to carve such carvings must be something, you note on closer inspection.
+
+> s
+[ MIDDLE OF HALL                                      Score: 385  Moves: 186 ]
+This is the middle of a hall that runs north and south from
+here.  Doors open to the west and east.  Many carved figurines
+are engraved into the woodwork here, giving a feeling of
+elegance.
+   THERE IS A HATCH IN THE CEILING HERE.
+
+> s
+[ SOUTH END OF HALL                                   Score: 385  Moves: 187 ]
+You find yourself in a tastefully decorated hall that runs to the north from here.  High ornamented ceilings with crown moulding adorn the area.  Doors lead east, west, and, south from here.
+
+> s
+[ LIBRARY                                             Score: 385  Moves: 188 ]
+This is a large library that holds many books.  Examining some of
+the books you see grate literary works as shakespeare, and hg.
+wells, and Charles Dickens.
+   A WHITE BOOK IS LAYING ON THE FLOOR
+   THIS IS A BOOK CASE
+
+> push bookcase
+[ SECRET PASSAGE                                      Score: 385  Moves: 189 ]
+You give the bookcase a little push, to your surprise it swings inward.  You enter the opening made by the bookcase to find.
+
+This is a secret passage behind the bookcase.  Many layers of dust cover the floor, apparently this passage hasn't been used in quite a while.  Passages lead west and south.
+
+> s
+[ SOUTH END OF PASSAGE                                Score: 385  Moves: 190 ]
+You find yourself at the south end of a secret passage.  The most
+notable feature of this room is the large hole in the floor.
+peering into the hole you can barely make out the bottom far
+below.
+   A HOOK IS EMBEDDED IN THE WALL HERE.
+
+> tie rope to hook
+[ SOUTH END OF PASSAGE                                Score: 405  Moves: 191 ]
+Taking one end of the rope you tie it to the hook, and drop the other end into the hole in the floor.
+
+> d
+[ MANSION VAULT                                       Score: 405  Moves: 192 ]
+You find yourself in the mansion vault.  All of the riches have
+been removed long ago, by other adventurers.
+   A LARGE TREASURE CHEST IS HERE.
+
+> unlock chest with brass key
+[ MANSION VAULT                                       Score: 405  Moves: 193 ]
+You unlock the chest with the key.
+
+> open chest
+[ MANSION VAULT                                       Score: 455  Moves: 194 ]
+You have opened the chest.
+Inside, you see the following:
+   WOW A GOLD BAR
+
+> drop all
+[ MANSION VAULT                                       Score: 455  Moves: 195 ]
+You drop the letter.
+You drop the toilet-paper.
+You drop the key.
+You drop the jar.
+You drop the cube.
+You drop the lamp.
+You drop the key.
+You drop the wire.
+
+> get bar
+[ MANSION VAULT                                       Score: 455  Moves: 196 ]
+You pick up the gold bar.
+
+> inowowwt
+[ WIN ROOM                                            Score: 455  Moves: 196 ]
+As you say the word inowowwt, there is a bright flash of light. when your vision clears, you find.
+
+Wow you have finished the game... congratulations on having the skill to win.  This game was brought to you curtacy of Jason Billard and Keith Billard.  Thanks for playing House 2 House.
+
+***** You have won! *****
+
+Your score is 455 (out of 480 possible). You have visited 55 locations (out of 70 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

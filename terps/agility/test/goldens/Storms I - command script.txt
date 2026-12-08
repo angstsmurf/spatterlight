@@ -1,0 +1,503 @@
+# Best ending (Winterborn arrested). First line answers the title menu.
+
+look under bed
+w
+s
+s
+e
+n
+n
+e
+n
+get pear
+eat pear
+get stone
+s
+w
+s
+s
+s
+s
+e
+s
+get stack
+n
+w
+n
+n
+n
+n
+w
+n
+buy rose
+y
+get rose
+s
+e
+s
+s
+e
+e
+s
+e
+put rose in vase
+s
+dambani
+in
+out
+n
+n
+w
+w
+n
+n
+w
+s
+give license
+get envelope
+open envelope
+get letter
+drop envelope
+n
+e
+s
+s
+s
+s
+w
+w
+s
+e
+give letter to butler
+s
+get cat
+n
+e
+e
+e
+e
+s
+w
+w
+get cutters
+e
+n
+w
+w
+w
+w
+n
+u
+u
+n
+e
+e
+n
+get box
+s
+w
+w
+s
+d
+d
+s
+s
+e
+open box
+w
+n
+w
+n
+e
+e
+n
+n
+n
+n
+w
+w
+n
+n
+n
+e
+n
+e
+break pot
+get ornate key
+s
+w
+w
+n
+u
+u
+n
+e
+e
+n
+n
+e
+get needle
+s
+w
+s
+w
+w
+s
+d
+d
+s
+s
+s
+s
+s
+s
+drop needle
+give letter to officer
+n
+e
+e
+s
+s
+e
+e
+n
+break padlock
+n
+e
+s
+push button
+drop cutters
+n
+w
+s
+s
+w
+w
+w
+n
+n
+n
+w
+get matchbook
+e
+s
+s
+s
+e
+s
+s
+w
+w
+s
+e
+n
+u
+u
+n
+w
+n
+u
+get torch
+light matchbook
+light torch
+d
+s
+e
+s
+d
+d
+s
+w
+n
+e
+e
+n
+e
+e
+s
+e
+n
+n
+n
+s
+break mirror
+break mirror
+e
+break mirror
+e
+get queen
+w
+n
+n
+s
+s
+drop torch
+drop stone
+s
+w
+n
+w
+w
+n
+w
+n
+n
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+wait
+w
+get brass key
+e
+s
+s
+e
+s
+s
+w
+n
+n
+w
+n
+e
+unlock door
+drop brass key
+e
+get form
+turn panel
+367
+w
+w
+s
+e
+get painting
+get pendant
+wear pendant
+s
+s
+e
+n
+n
+w
+w
+n
+w
+give form
+get urn
+e
+s
+e
+e
+n
+n
+e
+e
+n
+n
+give urn
+s
+s
+w
+w
+s
+s
+s
+s
+w
+n
+n
+w
+n
+e
+e
+turn panel
+1
+look
+get black key
+i
+wave wand
+e
+n
+n
+w
+w
+n
+n
+n
+n
+u
+u
+n
+e
+e
+n
+unlock door
+w
+e
+w
+s
+d
+d
+s
+s
+s
+s
+e
+e
+s
+s
+s
+s
+w
+w
+s
+e
+e
+e
+n
+unlock door
+e
+complete move
+ne
+u
+u
+nevermore
+u
+push black button
+d
+d
+d
+sw
+w
+s
+w
+w
+w
+n
+e
+e
+n
+n
+e
+e
+s
+s
+in
+open machine
+put cat in machine
+pull lever
+out
+n
+n
+w
+w
+s
+s
+w
+w
+s
+e
+e
+e
+n
+e
+ne
+u
+u
+u
+look

@@ -1,0 +1,215 @@
+
+
+n
+n
+w
+w
+s
+e
+get padlock key
+get flashlight
+w
+n
+e
+e
+s
+s
+unlock drop with padlock key
+open drop
+get master key
+n
+n
+n
+n
+w
+s
+hit guard with flashlight
+hit guard with flashlight
+s
+u
+n
+n
+w
+drop master key
+drop padlock key
+drop flashlight
+get iron key
+e
+n
+unlock door with iron key
+open door
+n
+push button
+drop iron key
+s
+s
+w
+get master key
+get padlock key
+e
+s
+s
+d
+n
+e
+e
+n
+n
+unlock door with master key
+open door
+n
+unlock door with master key
+open door
+n
+push switch
+open pot
+get mug
+get coffee
+get plate
+s
+s
+s
+e
+pour coffee
+drop mug
+open door
+n
+get silver key
+s
+w
+s
+w
+w
+w
+n
+w
+s
+get kitten
+n
+e
+s
+s
+d
+unlock door with silver key
+open door
+n
+unlock door with master key
+open door
+n
+get incunabulum
+s
+s
+se
+get white cassette
+w
+w
+w
+put white cassette in player
+play white cassette
+e
+e
+u
+n
+e
+n
+n
+give incunabulum to librarian
+s
+s
+e
+e
+i
+get pentateuch
+i
+s
+u
+w
+n
+n
+give pentateuch to ghost
+e
+unlock door with padlock key
+open door
+drop padlock key
+drop kitten
+drop master key
+drop silver key
+drop plate
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+n
+read note
+open chifforobe
+get parchment
+get chifforobe
+
+n
+n
+n
+n
+n
+n
+n
+n
+n
+get plate
+get master key
+i
+w
+s
+n
+turn globe
+n
+e
+s
+u
+n
+n
+se
+fiat lux
+n
+s
+s
+d
+n
+w
+unlock door with master key
+open door
+n
+n
+n
+d
+s
+get paper
+n
+u
+s
+e
+s
+s
+s
+w
+s
+se
+get tablet
+nw
+n
+w
+n
+n
+put plate in aquarium
+i
+open safe
+57
+130
+73
+e
+get manuscript

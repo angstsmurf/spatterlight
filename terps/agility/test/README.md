@@ -21,7 +21,7 @@ sh harness/run_walkthroughs.sh --win-only            # win markers, no diffs
 | `games/` | the corpus, gitignored; `games.manifest.tsv` pins it, `fetch_games.sh` fetches and verifies it (GAMES.md) |
 | `goldens/<Title> - command script.txt` | our winning walkthrough for one game |
 | `goldens/<Title> - transcript.txt` | what AGiliTy prints replaying it |
-| `STATUS.md` | which games are won, partial or unwinnable, the ones with no walkthrough yet, and suspected engine bugs |
+| `STATUS.md` | which games are won, partial or unwinnable and suspected engine bugs |
 | `harness/games.sh` | the table: label, game file, title, win marker |
 | `harness/run_walkthroughs.sh` | plays the table, checks marker + transcript |
 | `harness/os_glk_headless.c` | builds the shipping `../os_glk.c` against CheapGlk |

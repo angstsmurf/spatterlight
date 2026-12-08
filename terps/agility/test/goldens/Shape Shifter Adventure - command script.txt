@@ -1,0 +1,226 @@
+
+l
+Alex
+open gun cabinet
+get gun
+open small drawer
+get oval key
+sit on chair
+n
+shoot spider
+x tree
+s
+w
+s
+s
+s
+s
+s
+l
+get paper
+read paper
+n
+09966991200991
+l
+get boots
+wear boots
+n
+n
+n
+n
+climb tree
+pull rope
+n
+get books
+get bar
+get ruler
+l
+l
+l
+l
+get car in car
+n
+n
+n
+e
+e
+stop car
+n
+e
+get large box
+w
+w
+w
+get wallet
+open wallet
+get bill
+give money to owners
+unlock box with brass key
+open box
+get carpet
+get pick
+get bolt
+get id card
+sit on carpet
+z
+z
+d
+steer wheel
+e
+n
+n
+get shovel
+s
+s
+e
+s
+e
+s
+e
+climb ladder
+get key
+w
+n
+w
+n
+w
+w
+dig
+unlock cover with rusted key
+get key
+n
+get bulb
+l
+n
+l
+open panel
+push red button
+push red button
+push red button
+push red button
+l
+u
+u
+u
+unlock cover with rusted key
+w
+w
+i
+open metal box
+push button
+get hammer
+n
+pry box
+get nails
+break box
+get planks
+s
+build ladder
+push button
+get all
+i
+n
+look behind television
+get cord
+s
+w
+n
+open wood box
+get guitar
+play guitar
+unlock door with oval key
+e
+open glass box
+pull lever
+get fire suit
+wear fire suit
+answer phone
+open bay door
+get truck in truck
+e
+e
+d
+connect hose
+n
+w
+w
+w
+pull mattress
+get thin key
+e
+unlock door
+get mirror
+x mirror
+pet dog
+s
+s
+s
+s
+e
+get skoal can
+w
+n
+feed goat
+feed goat
+e
+get milker
+connect milker to cow
+w
+n
+n
+n
+n
+n
+n
+n
+e
+w
+get hat
+wear hat
+shoot plane
+get bag
+open bag
+get fish
+feed shark
+z
+z
+z
+z
+z
+z
+e
+get telephone
+n
+n
+open wood drawer
+get biscuits
+s
+s
+w
+w
+open white drawer
+open white drawer
+get wrench
+e
+e
+n
+e
+open refrigerator
+get pepsi bottle
+open cupboard door
+get bowl
+open pepsi bottle
+pour pepsi into bowl
+put bolt in bowl
+get shiny bolt
+w
+push stand
+d
+d
+n
+plug cord
+screw bolt
+connect bar
+pull lever
+get card
+dial 5185552525

@@ -1,0 +1,237 @@
+
+Loading game...
+
+                          ┌─────────────────────┐
+                          │░▒▓█  Detective █▓▒░ │
+                          │A Text Adventure Game│
+                          │         By          │
+                          │   Matt Barringer    │
+                          └─────────────────────┘
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <A>GiliTy Information or <other> to start the game
+
+[ Chief's Office                                         Score: 10  Moves: 0 ]
+You are standing in the Chief's office.  He is telling you
+"The mayor was murdered yeaterday night
+at 12:03 am.  I want you to solve it before we get any bad
+publicity or the FBI has to come in."
+"Yessir!" You reply.  He hands you a sheet of paper.
+Once you have read it, go north or west.
+   It is a white sheet of paper.
+
+> get paper
+[ Chief's Office                                         Score: 10  Moves: 1 ]
+You pick up the white paper.
+
+> w
+[ Closet                                                 Score: 20  Moves: 2 ]
+You are in a closet.  There is a gun on the floor.  Better get it.
+To exit, go east.
+   It is a small black pistol.
+
+> get gun
+[ Closet                                                 Score: 20  Moves: 3 ]
+You pick up the black gun.
+
+> e
+[ Chief's Office                                         Score: 20  Moves: 4 ]
+You are standing in the Chief's office.  He is telling you "The mayor was murdered yeaterday night at 12:03 am.  I want you to solve it before we get any bad publicity or the FBI has to come in." "Yessir!" You reply.  He hands you a sheet of paper. Once you have read it, go north or west.
+
+> n
+[ Outside                                                Score: 30  Moves: 5 ]
+You are outside in the cold.  To the east is a dead end.  To the west is the rest of the street.  Papers are blowing around.  It's amazingly cold for this time of year.
+
+> w
+[ Outside                                                Score: 40  Moves: 6 ]
+You are still on the streets.  To the north is a restraunt where the mayor ate often.  To the East is the mayor's home.
+
+> e
+[ Mayor's house                                          Score: 50  Moves: 7 ]
+You are in the house, at the scene of the crime.  You enter and flash your badge before a cop.  He admit's you.  To the north is the upstairs to the east is the living room and to the west is the dining room.
+
+> w
+[ Dining Room                                            Score: 55  Moves: 8 ]
+You are in the dining room.  You look around and see a note on the
+table.  You can go back east.
+   It is a note.  With writing on it.
+
+> get note
+[ Dining Room                                            Score: 55  Moves: 9 ]
+You pick up the paper note.
+
+> e
+[ Mayor's house                                         Score: 55  Moves: 10 ]
+You are in the house, at the scene of the crime.  You enter and flash your badge before a cop.  He admit's you.  To the north is the upstairs to the east is the living room and to the west is the dining room.
+
+> e
+[ Living Room                                           Score: 65  Moves: 11 ]
+You are standing in the living room.  You see a battered piece of wood
+You wonder  "Should I pick this thing up?"
+Well, wether you do or don't the only way out of the room is back west.
+   It is a battered brown piece of wood.
+
+> get wood
+[ Living Room                                           Score: 65  Moves: 12 ]
+You pick up the wooden wood.
+
+> w
+[ Mayor's house                                         Score: 65  Moves: 13 ]
+You are in the house, at the scene of the crime.  You enter and flash your badge before a cop.  He admit's you.  To the north is the upstairs to the east is the living room and to the west is the dining room.
+
+> n
+[ Upstairs Hallway                                      Score: 75  Moves: 14 ]
+You are in the hallway of the large house of the mayor.  It is an amazingly large house.  You can go north, south, east or west.
+
+> e
+[ Bathroom                                              Score: 75  Moves: 15 ]
+You are in the first bathroom, out of the 5 there is.  You notice that it is almost as big as your apartment.  You see a knife on the floor here.
+
+> w
+[ Upstairs Hallway                                      Score: 75  Moves: 16 ]
+You are in the hallway of the large house of the mayor.  It is an amazingly large house.  You can go north, south, east or west.
+
+> n
+[ Hallway                                               Score: 75  Moves: 17 ]
+You are at the end of the hallway.  To the north is a room,  while to the west is the rest of the hallway.
+
+> w
+[ Hallway                                               Score: 75  Moves: 18 ]
+You are in the hallway.  To the north is more hallway, and to the east is a door marked "Guests".
+
+> n
+[ Hallway                                               Score: 75  Moves: 19 ]
+You are STILL in the hallway.  There is EVEN MORE hallway to the north, and a room to the west and a room to the east of you.
+
+> n
+[ Hallway                                               Score: 75  Moves: 20 ]
+You are still in the hallway.  You can go north to where there is a police officer who will let you outside, or you can go east or west.
+
+> w
+[ Bedroom                                               Score: 85  Moves: 21 ]
+You are in the bedroom.  You noticed that there was a guard guarding the stairs to the 3rd story, because there is remodelling going on there.  You see nothing of importance.  Go east.
+
+> e
+[ Hallway                                               Score: 85  Moves: 22 ]
+You are still in the hallway.  You can go north to where there is a police officer who will let you outside, or you can go east or west.
+
+> n
+[ Outside                                               Score: 95  Moves: 23 ]
+You pass the guard.  He nods at you.  You are now outside standing on the street.  You can go north and east, your choice. To the north is more of the street, and to the east is a video store.
+
+> e
+[ Video Store                                           Score: 95  Moves: 24 ]
+You are in a video store called
+Brickbuster Video.
+There are about 3,000 videos here.  You can go north, or east.
+
+> e
+[ Video Store                                          Score: 105  Moves: 25 ]
+You are still in the video store.  You can go north, or east.
+
+> e
+[ Outside                                              Score: 105  Moves: 26 ]
+You are outside.  You can go north, south, east or west.
+
+> s
+[ McDonalds                                            Score: 115  Moves: 27 ]
+You are in a McDonalds.  You pay the guy behind the counter.  Now there
+is a hamburger there.  When you have picked it up, go north.
+   It is a hamburger wrapped in cheap paper.
+
+> get hamburger
+[ McDonalds                                            Score: 115  Moves: 28 ]
+You pick up the food hamburger.
+
+> n
+[ Outside                                              Score: 115  Moves: 29 ]
+You are outside.  You can go north, south, east or west.
+
+> n
+[ Outside                                              Score: 125  Moves: 30 ]
+You are still outside.  You hit a dead end, then notice that you can go east only.
+
+> e
+[ Music Store                                          Score: 135  Moves: 31 ]
+You are in a music store.  You ask the man behind the counter if he knew any information. "Uhh...nope! But the guy back there might be able ta help." You politly thank him and head to the back.  You can only go north.
+
+> n
+[ Back of Music Store                                  Score: 145  Moves: 32 ]
+You are in the back of the music store.  You ask the guy who's looking at the cool tapes.  He looks up at you. "Duh.. no...don't t'ink so...lemme see..." You decide that he's no help.  To the west there is a dazed looking man and to the north there is an exit.
+
+> n
+[ Alley                                                Score: 155  Moves: 33 ]
+You are in an alley.  A drunken man stagers up to you and says Boycott FDR!" <HICKUP>." You just walk away.  You can go north, east or west.  Your call.
+
+> n
+[ Police Station                                       Score: 165  Moves: 34 ]
+You are in the 3rd precinct police station.  This isn't your station. You get admitance from the guy at the desk and go to the holding cells. You ask each offender if they know anything.  You promise a lighter sentance for the ones who help.  But one guy really sets you straight. "I got caught wit' t'ree ounces o' crack.  I'm supposed to get 20 years but I'll be out in 2.  You can't make me talk cuz it don't matter to me. If I squeal, da guys who did it are gonna come lookin' for me.  I know but I ain't gonna tell ya.  Now git  outta my face." You are surprised but used to it. You can go north to the outside,south to go back to the alley and west or east to talk to more guys.
+
+> n
+[ Outside                                              Score: 175  Moves: 35 ]
+You are outside.  it's bitter cold and you pull your jacket around yourself.  To the north is a nice, warm Holiday Inn hotel, where the killer is rumored to be staying.  Or you could go to his favorite hang out, the Wall, to the west, or to the east is the place where he is supposed to be working, the Doughnut King.
+
+> w
+[ The Wall                                             Score: 185  Moves: 36 ]
+You don't see him here.  You ought to go east.
+
+> e
+[ Outside                                              Score: 185  Moves: 37 ]
+You are outside.  it's bitter cold and you pull your jacket around yourself.  To the north is a nice, warm Holiday Inn hotel, where the killer is rumored to be staying.  Or you could go to his favorite hang out, the Wall, to the west, or to the east is the place where he is supposed to be working, the Doughnut King.
+
+> e
+[ Doughnut King                                        Score: 195  Moves: 38 ]
+You are in the Doughnut King, where the greasiest doughnuts on earth reside.  He isn't here, no one seems to be for that matter, so you should go west.
+
+> w
+[ Outside                                              Score: 195  Moves: 39 ]
+You are outside.  it's bitter cold and you pull your jacket around yourself.  To the north is a nice, warm Holiday Inn hotel, where the killer is rumored to be staying.  Or you could go to his favorite hang out, the Wall, to the west, or to the east is the place where he is supposed to be working, the Doughnut King.
+
+> n
+[ Holiday Inn                                          Score: 205  Moves: 40 ]
+You are in the Holiday Inn registration room.  You talk to some suspicious guys, but they don't talk until you hold your gun to there side "Allright! Allright!  I'll talk!  He's on the 15th floor! That's all I can tell ya!" You shove them away.  you walk up to the registration desk and show the woman there your badge.  She gives you the master ring.  You now have access to all of the facilitys on the 15th floor.  But the problem is that the 15th floor is the suite level, and there are 30 suites, and 5 pools, 2 saunas and 5 game rooms.  Big problem!  Well, you have all night.  You get a picture of all on the 15th floor, the people up there have to show there drivers license to be admitted, and the license is secretly xeroxed.  You look at them all.  Well, better get started.  You see one person who stands out.  You get his room number from the lady.  Room 30.  Now you have to find it.  To get started, go north.
+
+> n
+[ Holiday Inn 15th floor                               Score: 215  Moves: 41 ]
+You go up the elevator.  When you step out, you see the wallpaper is pink, with little flowers on it.  You can go east or west.
+
+> w
+[ Hallway                                              Score: 225  Moves: 42 ]
+You are in the hallway.  You see many doors...1...2...3...4...5...6....7 boy, you have a long way to go.  You can only go north.
+
+> n
+[ Hallway                                              Score: 235  Moves: 43 ]
+You are still in the maze of hallways.  You can go west or east.
+
+> w
+[ Hallway                                              Score: 245  Moves: 44 ]
+You are in the hallway.  You see numbers flash by as you run through the halls.  19..20..21..22.. you are getting close! You can only go north.
+
+> n
+[ Hallway                                              Score: 255  Moves: 45 ]
+You are in the hallway. You fell the heat from the sauna to the west, and to the east is a door marked "Pool A". To the north is more hall.
+
+> n
+[ Room # 30                                            Score: 355  Moves: 46 ]
+You enter room 30...after a harrowing gun battle you conk him on the head and take him in.  You get promoted and suddenly, with the  "Jurrasic Park" theme song playing in your head, you feel proud to be an American. For special info about Exile Games, and to leave this darned game, press up.
+
+> u
+[ Info                                                 Score: 355  Moves: 46 ]
+Exile Games is a group of people who like text games.  We plan to get into graphic games sometime in 1995.  We don't ask for money, we just want to know if you like it or not. Our support BBS is (510) 208-5657, the Ghostbuster Central BBS> We have accounts on CompuServe and Prodigy. Exile Games is currently made up of:
+
+Matt Barringer, president and head programmer Nathaniel Smith, advisor Kurt Somogue, assistent programmer.
+
+And all the users of the Ghostbuster Central BBS, who give me ideas!
+
+***** You have won! *****
+
+Your score is 355 (out of 355 possible). You have visited 35 locations (out of 56 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

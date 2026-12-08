@@ -902,13 +902,13 @@ static int disambig_phrase(parse_rec **ilist,parse_rec *truenoun,int tn_ofs,
     assert(list[ofs].info!=D_END && list[ofs].info!=D_AND);
     if (list[ofs+1].info!=D_END &&  list[ofs+1].info!=D_AND)
             /* Disambiguation failed */
-      {  writestr("Do you mean");
+      {  writestr(dutch_agt ? "Bedoel je" : "Do you mean");
 	 for(i=ofs;list[i].info!=D_END && list[i].info!=D_AND;i++) {
 	   if (list[i+1].info==D_END || list[i+1].info==D_AND) 
-	     if (i>ofs+1) writestr(", or");
-	     else writestr(" or");
+	     if (i>ofs+1) writestr(dutch_agt ? ", of" : ", or");
+	     else writestr(dutch_agt ? " of" : " or");
 	   else if (i>ofs) writestr(",");
-	   writestr(" the ");
+	   writestr(dutch_agt ? " de " : " the ");
 	   if (list[i].info!=D_NUM || list[i].obj!=0)
 	     s=objname(list[i].obj);
 	   else { s=rmalloc(30*sizeof(char));

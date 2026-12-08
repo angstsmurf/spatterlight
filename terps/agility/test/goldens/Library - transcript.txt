@@ -1,0 +1,1294 @@
+
+Loading game...
+
+                                  LIBRARY
+
+                      An Adventure Game Based on the
+                        Library of Guilford College
+                          (or Something Like It)
+                          but with Added Puzzles
+                                and Danger
+
+            Game and Text Copyright 1991 -- All Rights Reserved
+                        by Frederick D. King, MSLS
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You are a student at Guilford College, in Greensboro, North
+Carolina. The end of the semester is near, and you have a paper due
+at 8:00 in the morning. You have been working furiously on it for
+the past week, and you are almost finished.  Unfortunately, just as
+you are revising the last page, you realize that you need to check
+a quotation on erotic symbolism in early pulp science fiction. The
+quotation was written by the professor who assigned the paper, and
+it is essential that you get it right. If you don't, you will fail
+the class and be sent home in disgrace. Your dog will pretend not
+to know who you are. The only job you will be able to get is mining
+coal in Vermont. At night. Without tools. Therefore, you must
+obtain this reference tonight. You sneak over to the library. You
+know that it will be closed, since it is well past 2:00 A.M. and it
+won't open again until 7:00, but you hope that somehow you can get
+in. The quotation that you need is in a manuscript stored in the
+safe of the Friends' Historical Collection. You have no idea of how
+to open the safe, but desperate people can do strange things. If
+you can discover the combination and open the safe, your future
+will be assured. On the other hand, if you are discovered in the
+library, it's off to the coal fields.
+          --- HIT ANY KEY ---
+
+[ Outside Library                                         Score: 0  Moves: 0 ]
+You are outside a large and imposing brick building. To the south,
+you look out past magnificent white columns onto the college
+campus. To the north is a door leading into the building. A sign
+next to the door says "Library." The building would appear to be a
+library. Some careless person has left the front door unlocked.
+   There is a book drop here.
+
+> n
+[ Antechamber                                             Score: 0  Moves: 1 ]
+You are in the antechamber of the library. The walls are covered
+with posters and other less formal notices. There are doors to
+north and the south.
+   There is a green leaflet here.
+
+> n
+[ South Carnegie Room                                     Score: 0  Moves: 2 ]
+You are in the south end of the Carnegie Room, a magnificent
+monument that testifies to the opulence of days long past. The
+south, east and west walls have windows stretching from just above
+the floor to just below the ceiling. The ceiling, which is at least
+thirty feet above your head, is encircled with what appear to be
+gargoyles but are actually busts of wealthy graduates. (2) The
+room is filled with low bookcases holding reference works. To the
+north, the room narrows. To the east there is a desk for the
+reference librarian, and beyond that is the card catalog. To the
+southeast there is a row of file cabinets, and the front desk is
+to the west. The antechamber is to the south.
+(H)
+   There is a sign taped to the circulation desk.
+
+> w
+[ Circulation Desk                                        Score: 0  Moves: 3 ]
+You are in front of the Circulation Desk. This is where books are
+checked out and returned.  Fines are also calculated here. The air
+is heavy with fear and apprehension.
+(H)
+   There is a sign taped to the desk.
+
+> w
+[ West Carnegie Room                                      Score: 0  Moves: 4 ]
+You are in the west section of the Carnegie Room.
+(H)
+
+> s
+[ Southwest Carnegie Room                                 Score: 0  Moves: 5 ]
+You are in the southwest section of the Carnegie Room.
+
+> e
+[ Behind the Circulation Desk                             Score: 0  Moves: 6 ]
+You are standing behind the Circulation Desk.
+   There is a large flashlight here.
+   There are several coins here.
+   There is a padlock key here.
+   There is a sign taped to the circulation desk.
+
+> get padlock key
+[ Behind the Circulation Desk                             Score: 0  Moves: 7 ]
+You pick up the padlock key.
+
+> get flashlight
+[ Behind the Circulation Desk                             Score: 0  Moves: 8 ]
+You pick up the large flashlight.
+
+> w
+[ Southwest Carnegie Room                                 Score: 0  Moves: 9 ]
+You are in the southwest section of the Carnegie Room.
+
+> n
+[ West Carnegie Room                                     Score: 0  Moves: 10 ]
+You are in the west section of the Carnegie Room.
+(H)
+
+> e
+[ Circulation Desk                                       Score: 0  Moves: 11 ]
+Your footsteps have disturbed a mouse that scurries across the floor and disappears into the shadows.
+
+You are in front of the Circulation Desk. This is where books are
+checked out and returned.  Fines are also calculated here. The air
+is heavy with fear and apprehension.
+(H)
+   There is a sign taped to the desk.
+
+> e
+[ South Carnegie Room                                    Score: 0  Moves: 12 ]
+You are in the south end of the Carnegie Room, a magnificent
+monument that testifies to the opulence of days long past. The
+south, east and west walls have windows stretching from just above
+the floor to just below the ceiling. The ceiling, which is at least
+thirty feet above your head, is encircled with what appear to be
+gargoyles but are actually busts of wealthy graduates. (2) The
+room is filled with low bookcases holding reference works. To the
+north, the room narrows. To the east there is a desk for the
+reference librarian, and beyond that is the card catalog. To the
+southeast there is a row of file cabinets, and the front desk is
+to the west. The antechamber is to the south.
+(H)
+   There is a sign taped to the circulation desk.
+
+> s
+[ Antechamber                                            Score: 0  Moves: 13 ]
+You are in the antechamber of the library. The walls are covered
+with posters and other less formal notices. There are doors to
+north and the south.
+   There is a green leaflet here.
+
+> s
+[ Outside Library                                        Score: 0  Moves: 14 ]
+You are outside a large and imposing brick building. To the south,
+you look out past magnificent white columns onto the college
+campus. To the north is a door leading into the building. A sign
+next to the door says "Library." The building would appear to be a
+library. Some careless person has left the front door unlocked.
+   There is a book drop here.
+
+> unlock drop with padlock key
+[ Outside Library                                        Score: 0  Moves: 15 ]
+You unlock the drop with the key.
+
+> open drop
+[ Outside Library                                        Score: 0  Moves: 16 ]
+The DROP is now open.
+   There is a master key here.
+
+> get master key
+[ Outside Library                                        Score: 0  Moves: 17 ]
+You pick up the master key.
+
+> n
+[ Antechamber                                            Score: 0  Moves: 18 ]
+You are in the antechamber of the library. The walls are covered
+with posters and other less formal notices. There are doors to
+north and the south.
+   There is a green leaflet here.
+
+> n
+[ South Carnegie Room                                    Score: 0  Moves: 19 ]
+You are in the south end of the Carnegie Room, a magnificent
+monument that testifies to the opulence of days long past. The
+south, east and west walls have windows stretching from just above
+the floor to just below the ceiling. The ceiling, which is at least
+thirty feet above your head, is encircled with what appear to be
+gargoyles but are actually busts of wealthy graduates. (2) The
+room is filled with low bookcases holding reference works. To the
+north, the room narrows. To the east there is a desk for the
+reference librarian, and beyond that is the card catalog. To the
+southeast there is a row of file cabinets, and the front desk is
+to the west. The antechamber is to the south.
+(H)
+   There is a sign taped to the circulation desk.
+
+> n
+[ Globe Room                                             Score: 0  Moves: 20 ]
+You are in the Globe Room, a part of the Carnegie room that leads
+into the other parts of the library. The ceiling is not quite as
+high here. There are exits to the north, south, and southeast.
+   There is a huge globe here with a spotlight shining on it.
+
+> n
+[ Entrance to Stacks                                     Score: 0  Moves: 21 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> w
+[ East Hallway                                           Score: 0  Moves: 22 ]
+You are at the east end of a hallway running east and west. There are exits to the north, south, east and west.
+
+> s
+[ East Hallway                                           Score: 0  Moves: 23 ]
+Before you can do anything, you hear a rustling sound at your back. You turn around and see that a humongous giant security guard has snuck up behind you! (7)
+
+> hit guard with flashlight
+[ East Hallway                                           Score: 0  Moves: 24 ]
+You attempt to hit the humongous giant security guard with your flashlight, but he dodges out of the way.
+
+> hit guard with flashlight
+[ East Hallway                                           Score: 0  Moves: 25 ]
+You swing your flashlight at the guard and it hits him right on the nose. Muttering oaths, the humongous giant security guard disappears back into the shadows, ready to strike again when the opportunity is better. (7)
+
+> s
+[ Middle of West Stairwell                               Score: 0  Moves: 26 ]
+You are in the middle of the West Stairwell. The stairs go up and down, and there is an exit to the north.
+
+> u
+[ Top of West Stairwell                                  Score: 0  Moves: 27 ]
+You are at the top of the West Stairwell. Hallways lead north and east.
+
+> n
+[ South N/S Hallway                                      Score: 0  Moves: 28 ]
+You are at the south end of a hallway running north and south. There is a door to the west and another exit to the south.
+
+> n
+[ Center of N/S Hallway                                  Score: 0  Moves: 29 ]
+You are in the center of a hallway that runs north and south. There is a door to the west.
+
+> w
+[ Circulation Librarian's Office                         Score: 0  Moves: 30 ]
+You are in the office of the Circulation Librarian. The desk is
+littered with date-due slips, most of which have dates from the
+previous semester. The only exit is to the east.
+   There is an iron key here. (  on the desk )
+
+> drop master key
+[ Circulation Librarian's Office                         Score: 0  Moves: 31 ]
+You drop the key.
+
+> drop padlock key
+[ Circulation Librarian's Office                         Score: 0  Moves: 32 ]
+You drop the key.
+
+> drop flashlight
+[ Circulation Librarian's Office                         Score: 0  Moves: 33 ]
+You drop the flashlight.
+
+> get iron key
+[ Circulation Librarian's Office                         Score: 0  Moves: 34 ]
+You pick up the iron key.
+
+> e
+[ Center of N/S Hallway                                  Score: 0  Moves: 35 ]
+You are in the center of a hallway that runs north and south. There is a door to the west.
+
+> n
+[ North of N/S Hallway                                   Score: 0  Moves: 36 ]
+You are at the north end of a hallway that runs north and south.
+There are doors to the north and west.
+   There is an iron door here.
+
+> unlock door with iron key
+[ North of N/S Hallway                                   Score: 0  Moves: 37 ]
+You unlock the door with the key.
+
+> open door
+[ North of N/S Hallway                                   Score: 0  Moves: 38 ]
+You have opened the door.
+
+> n
+[ Dungeon                                                Score: 0  Moves: 39 ]
+You are in the library dungeon, the place where people are sent
+when they violate library regulations. The north wall is lined with
+chairs with restraining straps designed to hold people while their
+tongues are cut out with a dull knife. This is the punishment for
+talking too loudly. The east section of the room is for people who
+damage library property. They are placed on a rack and stretched
+taut, then honey is poured over their bodies. A large jar of ants
+is sitting on one of the racks. As you gaze to the west, a pitiful
+sight greets your eyes, for there are two skeletons chained to the
+west wall. There are a few cake crumbs on the floor, scattered
+among some burned-out candle ends. The skeletons' hands are
+intertwined, and above them on the wall is written in candle smoke
+"Tom and Becky." (6) This is the treatment reserved for people who
+do not return books.
+The only exit is to the south.
+   There is a small round button set into the wall.
+   There is a large steel cage next to the skeletons.
+
+> push button
+[ Dungeon                                                Score: 5  Moves: 40 ]
+You hear a muffled explosion in the distance.
+
+> drop iron key
+[ Dungeon                                                Score: 5  Moves: 41 ]
+You drop the key.
+
+> s
+[ North of N/S Hallway                                   Score: 5  Moves: 42 ]
+You are at the north end of a hallway that runs north and south.
+There are doors to the north and west.
+   There is an iron door here.
+
+> s
+[ Center of N/S Hallway                                  Score: 5  Moves: 43 ]
+You are in the center of a hallway that runs north and south. There is a door to the west.
+
+> w
+[ Circulation Librarian's Office                         Score: 5  Moves: 44 ]
+Your footsteps have disturbed a mouse that scurries across the floor and disappears into the shadows.
+
+You are in the office of the Circulation Librarian. The desk is
+littered with date-due slips, most of which have dates from the
+previous semester. The only exit is to the east.
+   There is a large flashlight here.
+   There is a master key here.
+   There is a padlock key here.
+   The room is coated with blood and bits of uniform.
+
+> get master key
+[ Circulation Librarian's Office                         Score: 5  Moves: 45 ]
+You pick up the master key.
+
+> get padlock key
+[ Circulation Librarian's Office                         Score: 5  Moves: 46 ]
+You pick up the padlock key.
+
+> e
+[ Center of N/S Hallway                                  Score: 5  Moves: 47 ]
+You are in the center of a hallway that runs north and south. There is a door to the west.
+
+> s
+[ South N/S Hallway                                      Score: 5  Moves: 48 ]
+You are at the south end of a hallway running north and south. There is a door to the west and another exit to the south.
+
+> s
+[ Top of West Stairwell                                  Score: 5  Moves: 49 ]
+You are at the top of the West Stairwell. Hallways lead north and east.
+
+> d
+[ Middle of West Stairwell                               Score: 5  Moves: 50 ]
+You are in the middle of the West Stairwell. The stairs go up and down, and there is an exit to the north.
+
+> n
+[ East Hallway                                           Score: 5  Moves: 51 ]
+You are at the east end of a hallway running east and west. There are exits to the north, south, east and west.
+
+> e
+[ Entrance to Stacks                                     Score: 5  Moves: 52 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> e
+[ Copier Room                                           Score: 15  Moves: 53 ]
+You are in the Copier Room.  There are three computer terminals and
+a computer printer along the south wall. To the east is a door
+locked by a fire alarm. There are exits to the north, south and
+west.
+   There is an enormous pentateuch here! (  on the copier )
+
+> n
+[ South Hallway                                          Score: 5  Moves: 54 ]
+You are at the south end of a long hallway running north and south. There are exits to the east and south.
+
+> n
+[ North Hallway                                          Score: 5  Moves: 55 ]
+You are at the north end of a hallway that runs north and south.
+There is an exit to the north.
+   There is a steel door here.
+
+> unlock door with master key
+[ North Hallway                                          Score: 5  Moves: 56 ]
+You unlock the door with the key.
+
+> open door
+[ North Hallway                                          Score: 5  Moves: 57 ]
+You have opened the door.
+
+> n
+[ NUC Room                                               Score: 5  Moves: 58 ]
+You are in a room containing the National Union Catalog (NUC) Pre-
+1956 imprints. This is an enormous bibliography showing the books
+printed before 1956 held by major libraries in the United States.
+Balanced one upon the other, the set of 754 13.6 inch volumes would
+be higher than the Pan American Building in New York, although less
+suitable as a helicopter pad. (4) There are other bibliographic
+materials here as well.
+There are exits to the north, south and west.
+   There is a steel door here.
+
+> unlock door with master key
+[ NUC Room                                               Score: 5  Moves: 59 ]
+You unlock the door with the key.
+
+> open door
+[ NUC Room                                               Score: 5  Moves: 60 ]
+You have opened the door.
+
+> n
+[ Technical Processing Room                             Score: 15  Moves: 61 ]
+You are in the technical processing room. This is the room in which
+books, magazines, audio-visual materials and other items are
+readied for circulation. Other library business is carried on in
+this room as well. The room is a mess. Books, catalog cards and
+unrecognizable bookish implements are strewn around the room. This
+room is also apparently used as a break room, as there is a ring
+of chairs here. Bits of cake are ground into the carpet around
+these chairs, and the chairs themselves are covered with coffee
+stains. The focus of the ring of chairs is a large coffee pot which
+is obviously an object of great veneration.
+   There is an empty coffee mug here.
+   There is a switch here. It is off.
+   There is a coffee pot here.
+   There is a white plate here.
+
+> push switch
+[ Technical Processing Room                             Score: 20  Moves: 62 ]
+With great effort, you manage to push the switch to the ON position. As you do so, you hear a heavy thud inside the circuit breaker box.
+
+> open pot
+[ Technical Processing Room                             Score: 20  Moves: 63 ]
+The POT is now open.
+   The coffee pot is filled with black coffee.
+
+> get mug
+[ Technical Processing Room                             Score: 20  Moves: 64 ]
+You pick up the coffee mug.
+
+> get coffee
+[ Technical Processing Room                             Score: 20  Moves: 65 ]
+The mug is now full of coffee.
+
+> get plate
+[ Technical Processing Room                             Score: 20  Moves: 66 ]
+You pick up the white plate.
+
+> s
+[ NUC Room                                              Score: 20  Moves: 67 ]
+As you leave the room, the lid of the coffee pot drops back into place.
+
+You are in a room containing the National Union Catalog (NUC) Pre-
+1956 imprints. This is an enormous bibliography showing the books
+printed before 1956 held by major libraries in the United States.
+Balanced one upon the other, the set of 754 13.6 inch volumes would
+be higher than the Pan American Building in New York, although less
+suitable as a helicopter pad. (4) There are other bibliographic
+materials here as well.
+There are exits to the north, south and west.
+   There is a steel door here.
+
+> s
+[ North Hallway                                         Score: 20  Moves: 68 ]
+You are at the north end of a hallway that runs north and south.
+There is an exit to the north.
+   There is a steel door here.
+
+> s
+[ South Hallway                                         Score: 20  Moves: 69 ]
+You are at the south end of a long hallway running north and south. There are exits to the east and south.
+
+> e
+[ Secretary's Office                                    Score: 20  Moves: 70 ]
+You are in the office of the Library Secretary. The walls are
+covered with pictures, and the desk is piled high with
+correspondence, coffee cups and other office detritus. There are
+exits to the north and west.
+   The passage to the north is blocked by a wooden door.
+
+> pour coffee
+[ Secretary's Office                                    Score: 30  Moves: 71 ]
+Slowly and carefully, you pour the coffee into the lock of the door. After a few seconds, some foul-smelling smoke emerges from the lock, and eventually the entire lock is eaten away.
+
+> drop mug
+[ Secretary's Office                                    Score: 30  Moves: 72 ]
+You drop the mug.
+
+> open door
+[ Secretary's Office                                    Score: 30  Moves: 73 ]
+You have opened the door.
+
+> n
+[ Library Director's Office                             Score: 30  Moves: 74 ]
+You are in the office of the Library Director. The only exit is to
+the south.
+   There is a silver key here.
+
+> get silver key
+[ Library Director's Office                             Score: 30  Moves: 75 ]
+You pick up the silver key.
+
+> s
+[ Secretary's Office                                    Score: 30  Moves: 76 ]
+You are in the office of the Library Secretary. The walls are
+covered with pictures, and the desk is piled high with
+correspondence, coffee cups and other office detritus. There are
+exits to the north and west.
+   There is an empty coffee mug here.
+   There is a wooden door to the north.
+
+> w
+[ South Hallway                                         Score: 30  Moves: 77 ]
+You are at the south end of a long hallway running north and south. There are exits to the east and south.
+
+> s
+[ Copier Room                                           Score: 40  Moves: 78 ]
+You are in the Copier Room.  There are three computer terminals and
+a computer printer along the south wall. To the east is a door
+locked by a fire alarm. There are exits to the north, south and
+west.
+   There is an enormous pentateuch here! (  on the copier )
+
+> w
+[ Entrance to Stacks                                    Score: 30  Moves: 79 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> w
+[ East Hallway                                          Score: 30  Moves: 80 ]
+You are at the east end of a hallway running east and west. There are exits to the north, south, east and west.
+
+> w
+[ West Hallway                                          Score: 30  Moves: 81 ]
+You are at the west end of a hallway running east and west. There are exits to the north, south and southwest.
+
+> n
+[ East of Reading Room                                  Score: 30  Moves: 82 ]
+You hear something meow.
+
+You are in the east end of the reading room. The room is filled with study carrels and tables, and there are shelves of magazines running along all the walls. The tables are packed tightly together, making this a room ill-suited to the task of studying.
+
+> w
+[ Center of Reading Room                                Score: 30  Moves: 83 ]
+You are in the center of the reading room. Paths between the tables run to the south and east.
+
+> s
+[ Microfilm Niche                                       Score: 30  Moves: 84 ]
+You are in the niche occupied by the microfilm readers. File
+cabinets containing rolls of microfilm line the walls.
+   There is a small grey kitten here.
+   The kitten has made a mess on the floor.
+   A large microfilm reader is sitting on the table.
+
+> get kitten
+[ Microfilm Niche                                       Score: 30  Moves: 85 ]
+You pick up the grey kitten.
+
+> n
+[ Center of Reading Room                                Score: 30  Moves: 86 ]
+You are in the center of the reading room. Paths between the tables run to the south and east.
+
+> e
+[ East of Reading Room                                  Score: 30  Moves: 87 ]
+You are in the east end of the reading room. The room is filled with study carrels and tables, and there are shelves of magazines running along all the walls. The tables are packed tightly together, making this a room ill-suited to the task of studying.
+
+> s
+[ West Hallway                                          Score: 30  Moves: 88 ]
+You are at the west end of a hallway running east and west. There are exits to the north, south and southwest.
+
+> s
+[ Stairwell                                             Score: 30  Moves: 89 ]
+You are at the top of a stairwell with narrow twisting steps going downstairs. There is an exit to the north.
+
+> d
+[ Outside Media Center                                  Score: 30  Moves: 90 ]
+You are outside the Media Center. There are small rooms to the
+northeast and the southeast, a stairway leads up and there is a
+door to the north. The media card catalog is to the west.
+   There is a wooden door here.
+
+> unlock door with silver key
+[ Outside Media Center                                  Score: 30  Moves: 91 ]
+You unlock the door with the key.
+
+> open door
+[ Outside Media Center                                  Score: 30  Moves: 92 ]
+You have opened the door.
+
+> n
+[ Media Center                                          Score: 30  Moves: 93 ]
+You are in the Media Center, the room housing 16mm film projectors,
+slide and overhead projectors, cassette players, video equipment
+and various other things. There are doors to the north and the
+south.
+   There is a steel door here.
+
+> unlock door with master key
+[ Media Center                                          Score: 30  Moves: 94 ]
+You unlock the door with the key.
+
+> open door
+[ Media Center                                          Score: 30  Moves: 95 ]
+You have opened the door.
+
+> n
+[ Microfilm Room                                        Score: 40  Moves: 96 ]
+This is the Microfilm Room. It is in this room that important and
+unimportant documents are preserved for eternity on microfilm.
+   There is an incunabulum here.
+
+> get incunabulum
+[ Microfilm Room                                        Score: 40  Moves: 97 ]
+You pick up the large incunabulum.
+
+> s
+[ Media Center                                          Score: 40  Moves: 98 ]
+You are in the Media Center, the room housing 16mm film projectors,
+slide and overhead projectors, cassette players, video equipment
+and various other things. There are doors to the north and the
+south.
+   There is a steel door here.
+
+> s
+[ Outside Media Center                                  Score: 40  Moves: 99 ]
+Your footsteps have disturbed a mouse that scurries across the floor and disappears into the shadows.
+
+You are outside the Media Center. There are small rooms to the
+northeast and the southeast, a stairway leads up and there is a
+door to the north. The media card catalog is to the west.
+   There is a wooden door here.
+
+> se
+[ Listening Room                                       Score: 40  Moves: 100 ]
+You are in a small cramped room designed to listen to records and
+tapes in, but often used for other purposes.
+   There is a white cassette here.
+
+> get white cassette
+[ Listening Room                                       Score: 40  Moves: 101 ]
+You pick up the white cassette.
+
+> w
+[ Outside Media Center                                 Score: 40  Moves: 102 ]
+You are outside the Media Center. There are small rooms to the
+northeast and the southeast, a stairway leads up and there is a
+door to the north. The media card catalog is to the west.
+   There is a wooden door here.
+
+> w
+[ Media Card Catalog                                   Score: 40  Moves: 103 ]
+You are standing next to the Media Card Catalog. This card catalog is smaller than the main card catalog, but, like the main card catalog, most of the drawers are out of order. A hallway leads north, and there are rooms to the east and west.
+
+> w
+[ Media Stacks                                         Score: 40  Moves: 104 ]
+This is the area containing maps, records, filmstrips, juvenile
+books and other miscellaneous items. The card catalog is to the
+east.
+   There is a black cassette here. (  beside the player )
+   There is a cassette player here.
+
+> put white cassette in player
+[ Media Stacks                                         Score: 40  Moves: 105 ]
+The white cassette is now in the player.
+
+> play white cassette
+[ Media Stacks                                         Score: 55  Moves: 106 ]
+After a few seconds, a man begins to speak. You can easily understand what is saying, but his voice is so hoarse that you want to clear your throat. He croaks: "The basic approach to learning Linear B was put forth by Michael Ventris in the year 1952. In order to understand the language, you must first understand the nature of the society that developed it. The society was active on the island of Crete around the year 1500 BCE. The society was based on the two occupations of fishing and the production of clay tablets. Of the two, the latter has had more of an effect on modern society, as the special techniques used in the former are now lost to history. However..." The voice drones on and on, and you find that you are beginning to doze. Just before the tape ends, you wake with a sudden jolt, your head buzzing with new information.
+
+> e
+[ Media Card Catalog                                   Score: 55  Moves: 107 ]
+You are standing next to the Media Card Catalog. This card catalog is smaller than the main card catalog, but, like the main card catalog, most of the drawers are out of order. A hallway leads north, and there are rooms to the east and west.
+
+> e
+[ Outside Media Center                                 Score: 55  Moves: 108 ]
+You are outside the Media Center. There are small rooms to the
+northeast and the southeast, a stairway leads up and there is a
+door to the north. The media card catalog is to the west.
+   There is a wooden door here.
+
+> u
+[ Stairwell                                            Score: 55  Moves: 109 ]
+You are at the top of a stairwell with narrow twisting steps going downstairs. There is an exit to the north.
+
+> n
+[ West Hallway                                         Score: 55  Moves: 110 ]
+You are at the west end of a hallway running east and west. There are exits to the north, south and southwest.
+
+> e
+[ East Hallway                                         Score: 55  Moves: 111 ]
+You are at the east end of a hallway running east and west. There are exits to the north, south, east and west.
+
+> n
+[ FHC Reading Room                                     Score: 55  Moves: 112 ]
+You are in the reading room of the Friends' Historical Collection. This room contains memorabilia from Quaker meetings and settlements throughout the southeastern United States and is a well-known scholarly attraction of the college. There are exits to the north and south.
+
+> n
+[ FHC Office                                           Score: 55  Moves: 113 ]
+This is the main office of the Friends' Historical Collection.
+There is a large desk here, covered with important Friends'
+Historical papers that are slowly turning into coal. There is an
+exit to the south and there is a large safe to the east. The stacks
+of the Friends' Historical Collection lie to the North.
+   There is a large aquarium in the corner of the room.
+   The aquarium is filled with hundreds of wiggling tadpoles.
+   There is a threatening librarian in the room with you!
+   There is an immense safe here. The safe is locked.
+
+> give incunabulum to librarian
+[ FHC Office                                           Score: 65  Moves: 114 ]
+Very gingerly, you hand the incunabulum to the librarian. She takes it from you with equal care and opens it. A delighted smile appears on her face and she slowly walks into the FHC reading room and sits down at one of the tables. She is so engrossed in the book that an explosion could not distract her now.
+
+> s
+[ FHC Reading Room                                     Score: 65  Moves: 115 ]
+You are in the reading room of the Friends' Historical Collection.
+This room contains memorabilia from Quaker meetings and settlements
+throughout the southeastern United States and is a well-known
+scholarly attraction of the college. There are exits to the north
+and south.
+   The librarian is seated at a table, reading a book.
+
+> s
+[ East Hallway                                         Score: 65  Moves: 116 ]
+You are at the east end of a hallway running east and west. There are exits to the north, south, east and west.
+
+> e
+[ Entrance to Stacks                                   Score: 65  Moves: 117 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> e
+[ Copier Room                                          Score: 75  Moves: 118 ]
+You are in the Copier Room.  There are three computer terminals and
+a computer printer along the south wall. To the east is a door
+locked by a fire alarm. There are exits to the north, south and
+west.
+   There is an enormous pentateuch here! (  on the copier )
+
+> i
+[i -> inventory]
+[ Copier Room                                          Score: 75  Moves: 119 ]
+You're carrying:
+   grey kitten
+   master key
+   padlock key
+   silver key
+   white plate
+
+> get pentateuch
+[ Copier Room                                          Score: 75  Moves: 120 ]
+You pick up the enormous pentateuch.
+
+> i
+[i -> inventory]
+[ Copier Room                                          Score: 75  Moves: 121 ]
+You're carrying:
+   grey kitten
+   master key
+   padlock key
+   silver key
+   white plate
+   enormous pentateuch
+
+> s
+[ Center of East Stairwell                             Score: 75  Moves: 122 ]
+You are at the center of the East Stairwell. The stairs go up and down, and there is an exit to the north.
+
+> u
+[ Top of East Stairwell                                Score: 75  Moves: 123 ]
+You are at the top of the East Stairwell. There are exits to the north and west.
+
+> w
+[ A-BR Room                                            Score: 75  Moves: 124 ]
+You are in a room with books with LC call numbers ranging from A to BR. There are exits to the north, east and west.
+
+> n
+[ BR-DT Room                                           Score: 75  Moves: 125 ]
+You are in a room holding books that have LC call numbers ranging
+from BR to DT. There are exits to the north and the south and a
+narrow flight of stairs leads down.
+   There is a Bible here.
+
+> n
+[ West Inactive Room                                   Score: 75  Moves: 126 ]
+This room holds the inactive collection. Books that have not been
+checked out for ten years or more are stored here. The room smells
+of dust. There is an exit to the south, and the room extends to the
+east.
+   There is a row of ancient desks on the far wall.
+   There is a ghost in the room with you!
+
+> give pentateuch to ghost
+[ West Inactive Room                                   Score: 85  Moves: 127 ]
+The ghost takes the Pentateuch from you and looks at it. As soon as he realizes what it is, a broad smile crosses his face. "At last!" he cries happily, "Now I can go to Heaven!" He rushes toward you and bestows an ethereal kiss upon your head, then he vanishes into the wall, carrying the Pentateuch with him.
+
+> e
+[ East Inactive Room                                   Score: 85  Moves: 128 ]
+You are in an alcove at the east end of the Inactive Room. A
+passage leads west. To the north is an iron door set about two feet
+off the floor. It is large enough for you to crawl through, if you
+are foolish enough to try to do so. There is a large sign above the
+door, bearing the legend "Abandon all hope ye who enter here." (5)
+   There is a small steel door here.
+
+> unlock door with padlock key
+[ East Inactive Room                                   Score: 85  Moves: 129 ]
+You unlock the door with the key.
+
+> open door
+[ East Inactive Room                                   Score: 85  Moves: 130 ]
+You have opened the door.
+
+> drop padlock key
+[ East Inactive Room                                   Score: 85  Moves: 131 ]
+You drop the key.
+
+> drop kitten
+[ East Inactive Room                                   Score: 85  Moves: 132 ]
+You drop the kitten.
+
+> drop master key
+[ East Inactive Room                                   Score: 85  Moves: 133 ]
+You drop the key.
+
+> drop silver key
+[ East Inactive Room                                   Score: 85  Moves: 134 ]
+You drop the key.
+
+> drop plate
+[ East Inactive Room                                   Score: 85  Moves: 135 ]
+You drop the plate.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 136 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 137 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 138 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 139 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 140 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 141 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 142 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 143 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 144 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                               Score: 75  Moves: 145 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Featureless Chamber                                  Score: 75  Moves: 146 ]
+You are in a small featureless chamber with no exits.
+(H)
+   There is a yellowed note attached to the chifforobe.
+   There is a walnut chifforobe here.
+
+> read note
+[ Featureless Chamber                                  Score: 75  Moves: 147 ]
+The note says "THIS SHIFFER-ROBE BELONGS TO HAZEL MOTES. DO NOT
+STEAL IT OR YOU WILL BE HUNTED DOWN AND KILLED." (21)
+
+> open chifforobe
+[ Featureless Chamber                                 Score: 100  Moves: 148 ]
+The CHIFFOROBE is now open.
+   There is a yellow piece of parchment here.
+
+> get parchment
+[ Featureless Chamber                                 Score: 100  Moves: 149 ]
+You pick up the yellow parchment.
+
+> get chifforobe
+
+You attempt to pick up the chifforobe, but before you can move it
+an inch off the floor, you hear the sound of a car approaching. It
+sounds as if its motor were dragging out the back. A doorway
+appears in one of the walls, and a high, rat-colored Essex pulls
+into the room. There is a man in the car. The door by the man is
+tied on with a rope. The man gets out the other door and stands in
+front of you. He is wearing a glare-blue suit and a stiff black
+hat. In the dim light, the suit looks almost purple. There is a
+price tag stapled to the sleeve of it; the suit cost $11.98. His
+eyes are the color of pecan shells and are set in deep sockets. The
+outline of a skull under his skin is plain and insistent. He grabs
+you by the throat. "I told you not to touch that," he says. You can
+smell the sin on his breath. He squeezes harder and you can no
+longer breathe. (11) The room suddenly goes black. When you regain
+consciousness, you see...
+          --- HIT ANY KEY ---
+
+[ Twisty little passages                              Score: 110  Moves: 150 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+
+You awake at daylight. You attempt to rise, but are not able to stir: For, as you happen to lie on your Back, you find your Arms and Legs are strongly fastened on each side to the ground; and your Hair, which is long and thick, tied down in the same manner. You likewise feel several slender Ligatures across your Body, from your Armpits to your Thighs. You can only look upwards, the Sun begins to grow hot, and the Light offends your Eyes. You hear a confused Noise about you, but, in the posture you lie, can see nothing except the Sky. In a little time you feel something alive moving on your left Leg, which, advancing gently forward over your Breast, comes almost up to your Chin; when, bending your Eyes downwards as much as you can, you perceive it to be a human Creature not six Inches high, with a Bow and Arrow in his Hands, and a Quiver at his Back. In the mean time, you feel at least forty more of the same kind (as you conjecture) following the first. You are in the utmost Astonishment, and roar so loud that they all run back in a fright; some of them are hurt with the Falls they get by leaping from your sides upon the Ground. However, they soon return, and one of them, who ventures so far as to get a full sight of your Face, lifting up his Hands and Eyes by way of Admiration, cries out in a shrill but distinct Voice, "Hekinah degul." (24)
+
+As soon as you hear these words, you blink; the fog clears and you
+discover...
+          --- HIT ANY KEY ---
+
+n
+
+[ Twisty little passages                              Score: 110  Moves: 151 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                              Score: 110  Moves: 152 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                              Score: 110  Moves: 153 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                              Score: 110  Moves: 154 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                              Score: 110  Moves: 155 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                              Score: 110  Moves: 156 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ Twisty little passages                              Score: 110  Moves: 157 ]
+You are in a maze of twisty little passages, all alike. There are exits in ALL directions.
+
+> n
+[ East Inactive Room                                  Score: 120  Moves: 158 ]
+You are in an alcove at the east end of the Inactive Room. A
+passage leads west. To the north is an iron door set about two feet
+off the floor. It is large enough for you to crawl through, if you
+are foolish enough to try to do so. There is a large sign above the
+door, bearing the legend "Abandon all hope ye who enter here." (5)
+   There is a small grey kitten here.
+   There is a master key here.
+   There is a padlock key here.
+   There is a silver key here.
+   There is a small steel door here.
+   There is a white plate here.
+
+> get plate
+[ East Inactive Room                                  Score: 120  Moves: 159 ]
+You pick up the white plate.
+
+> get master key
+[ East Inactive Room                                  Score: 120  Moves: 160 ]
+You pick up the master key.
+
+> i
+[i -> inventory]
+[ East Inactive Room                                  Score: 120  Moves: 161 ]
+You're carrying:
+   master key
+   yellow parchment
+   white plate
+
+> w
+[ West Inactive Room                                  Score: 120  Moves: 162 ]
+This room holds the inactive collection. Books that have not been
+checked out for ten years or more are stored here. The room smells
+of dust. There is an exit to the south, and the room extends to the
+east.
+   There is a row of ancient desks on the far wall.
+
+> s
+
+[ South Carnegie Room                                 Score: 120  Moves: 163 ]
+Before you can move, a librarian appears before you. She raises a hand to her hair bun and you are blinded by a flash of light and a cloud of smoke. When the smoke clears, you find...
+
+You are in the south end of the Carnegie Room, a magnificent
+monument that testifies to the opulence of days long past. The
+south, east and west walls have windows stretching from just above
+the floor to just below the ceiling. The ceiling, which is at least
+thirty feet above your head, is encircled with what appear to be
+gargoyles but are actually busts of wealthy graduates. (2) The
+room is filled with low bookcases holding reference works. To the
+north, the room narrows. To the east there is a desk for the
+reference librarian, and beyond that is the card catalog. To the
+southeast there is a row of file cabinets, and the front desk is
+to the west. The antechamber is to the south.
+(H)
+   There is a sign taped to the circulation desk.
+
+> n
+[ Globe Room                                          Score: 120  Moves: 164 ]
+It is beginning to get light outside.
+
+You are in the Globe Room, a part of the Carnegie room that leads
+into the other parts of the library. The ceiling is not quite as
+high here. There are exits to the north, south, and southeast.
+   There is a huge globe here with a spotlight shining on it.
+
+> turn globe
+It is beginning to get light outside.
+
+[ Globe Room                                          Score: 140  Moves: 165 ]
+You give the globe a spin. It turns easily on its axis, and as it turns you look outside. The sun, which had been slowly rising, seems to come to a stop. Then it slowly sinks below the horizon. The birds fly back to their nests and stop singing. The globe finally stops spinning when the spotlight illuminates a spot somewhere over Europe.
+
+> n
+[ Entrance to Stacks                                  Score: 140  Moves: 166 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> e
+[ Copier Room                                         Score: 140  Moves: 167 ]
+You are in the Copier Room.  There are three computer terminals and a computer printer along the south wall. To the east is a door locked by a fire alarm. There are exits to the north, south and west.
+
+> s
+[ Center of East Stairwell                            Score: 140  Moves: 168 ]
+You are at the center of the East Stairwell. The stairs go up and down, and there is an exit to the north.
+
+> u
+[ Top of East Stairwell                               Score: 140  Moves: 169 ]
+You are at the top of the East Stairwell. There are exits to the north and west.
+
+> n
+[ N/S Hallway                                         Score: 140  Moves: 170 ]
+You are in a hallway that runs north and south. There are exits to the north, east and south.
+
+> n
+[ Poetry Center Southeast                             Score: 140  Moves: 171 ]
+You are in the Poetry Center Southeast. This is a large room filled with old chairs and couches. Although it appears to be a fine room for poetry readings, it is unlikely that much serious studying could be accomplished here. The walls are lined with books of modern poetry, most of it produced in North Carolina and other southern states. The exit is to the south and there is a small office to the southeast.
+
+> se
+[ Dark Room                                           Score: 140  Moves: 172 ]
+You are in a room that is almost completely dark. In the far
+corner, a dim light shines in a display case.
+(H)
+   There is a display case in the far corner of the room.
+   There is a model car in the display case.
+
+> fiat lux
+[ Poet's Office                                       Score: 160  Moves: 173 ]
+The lights flicker momentarily.
+They flicker again, and suddenly they come on.
+
+This is a room used as an office by the college's resident poet
+when the college has a poet in residence. The desk, floor and walls
+are littered with scraps of unfinished poetry. Most of the poetry
+appears to be deservedly unfinished. The only exit from the room
+leads north.
+   There is an ancient papyrus here. (  on the floor )
+   There is a display case in the far corner of the room.
+   There is a model car in the display case.
+
+> n
+[ Poetry Center Southeast                             Score: 160  Moves: 174 ]
+You are in the Poetry Center Southeast. This is a large room filled with old chairs and couches. Although it appears to be a fine room for poetry readings, it is unlikely that much serious studying could be accomplished here. The walls are lined with books of modern poetry, most of it produced in North Carolina and other southern states. The exit is to the south and there is a small office to the southeast.
+
+> s
+[ N/S Hallway                                         Score: 160  Moves: 175 ]
+You are in a hallway that runs north and south. There are exits to the north, east and south.
+
+> s
+[ Top of East Stairwell                               Score: 160  Moves: 176 ]
+You are at the top of the East Stairwell. There are exits to the north and west.
+
+> d
+[ Center of East Stairwell                            Score: 160  Moves: 177 ]
+You are at the center of the East Stairwell. The stairs go up and down, and there is an exit to the north.
+
+> n
+[ Copier Room                                         Score: 160  Moves: 178 ]
+You are in the Copier Room.  There are three computer terminals and a computer printer along the south wall. To the east is a door locked by a fire alarm. There are exits to the north, south and west.
+
+> w
+[ Entrance to Stacks                                  Score: 160  Moves: 179 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> unlock door with master key
+[ Entrance to Stacks                                  Score: 160  Moves: 180 ]
+You unlock the door with the key.
+
+> open door
+[ Entrance to Stacks                                  Score: 160  Moves: 181 ]
+You have opened the door.
+
+> n
+[ PS-Q Room                                           Score: 160  Moves: 182 ]
+You are in a room containing books with LC numbers ranging from PS to Q. A narrow stairway leads up, and there are exits to the north and south.
+
+> n
+[ Q-QE Room                                           Score: 160  Moves: 183 ]
+You are in a room containing books with LC numbers ranging from Q to QE. There are exits to the north, south and east.
+
+> n
+[ QE-QK Room                                          Score: 160  Moves: 184 ]
+You are in a room containing books with LC numbers ranging from QE to QK. At the north end of the room a stairway twists up and down. There are also exits to the south and west.
+
+> d
+[ R-Z Room                                            Score: 160  Moves: 185 ]
+You are in a room containing books with LC call numbers ranging from R to Z and periodicals with titles ranging from A to N. There is a doorway leading south and a flight of stairs leads up.
+
+> s
+[ N-Z Periodicals Room                                Score: 185  Moves: 186 ]
+You are in a small, stuffy room that contains periodicals with
+titles ranging from N to Z. There is a locked door to the east; the
+only exit leads to the north.
+   There is a white piece of paper here.
+
+> get paper
+[ N-Z Periodicals Room                                Score: 185  Moves: 187 ]
+You pick up the white paper.
+
+> n
+[ R-Z Room                                            Score: 185  Moves: 188 ]
+You are in a room containing books with LC call numbers ranging from R to Z and periodicals with titles ranging from A to N. There is a doorway leading south and a flight of stairs leads up.
+
+> u
+[ QE-QK Room                                          Score: 185  Moves: 189 ]
+You are in a room containing books with LC numbers ranging from QE to QK. At the north end of the room a stairway twists up and down. There are also exits to the south and west.
+
+> s
+[ Q-QE Room                                           Score: 185  Moves: 190 ]
+You are in a room containing books with LC numbers ranging from Q to QE. There are exits to the north, south and east.
+
+> e
+[ NUC Room                                            Score: 185  Moves: 191 ]
+You are in a room containing the National Union Catalog (NUC) Pre-
+1956 imprints. This is an enormous bibliography showing the books
+printed before 1956 held by major libraries in the United States.
+Balanced one upon the other, the set of 754 13.6 inch volumes would
+be higher than the Pan American Building in New York, although less
+suitable as a helicopter pad. (4) There are other bibliographic
+materials here as well.
+There are exits to the north, south and west.
+   There is a steel door here.
+
+> s
+[ North Hallway                                       Score: 185  Moves: 192 ]
+You are at the north end of a hallway that runs north and south.
+There is an exit to the north.
+   There is a steel door here.
+
+> s
+[ South Hallway                                       Score: 185  Moves: 193 ]
+You are at the south end of a long hallway running north and south. There are exits to the east and south.
+
+> s
+[ Copier Room                                         Score: 185  Moves: 194 ]
+You are in the Copier Room.  There are three computer terminals and a computer printer along the south wall. To the east is a door locked by a fire alarm. There are exits to the north, south and west.
+
+> w
+[ Entrance to Stacks                                  Score: 185  Moves: 195 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> s
+[ Globe Room                                          Score: 185  Moves: 196 ]
+You are in the Globe Room, a part of the Carnegie room that leads
+into the other parts of the library. The ceiling is not quite as
+high here. There are exits to the north, south, and southeast.
+   There is a huge globe here with a spotlight shining on it.
+
+> se
+[ Reference Desk                                      Score: 200  Moves: 197 ]
+This is the Reference Desk. The desk itself is piled high with
+books, and there are shelves of ready-reference materials nearby.
+The chair is empty, but it is obvious that someone has been here
+recently. The card catalog is to the east and the vertical files
+are to the south.
+   There is a clay tablet here.
+
+> get tablet
+[ Reference Desk                                      Score: 200  Moves: 198 ]
+You pick up the clay tablet.
+
+> nw
+[ Globe Room                                          Score: 200  Moves: 199 ]
+You are in the Globe Room, a part of the Carnegie room that leads
+into the other parts of the library. The ceiling is not quite as
+high here. There are exits to the north, south, and southeast.
+   There is a huge globe here with a spotlight shining on it.
+
+> n
+[ Entrance to Stacks                                  Score: 200  Moves: 200 ]
+You are in front of an immense steel door leading north into the
+library stacks. There are also exits to the south, east and west.
+   There is a large steel door here.
+
+> w
+[ East Hallway                                        Score: 200  Moves: 201 ]
+You are at the east end of a hallway running east and west. There are exits to the north, south, east and west.
+
+> n
+[ FHC Reading Room                                    Score: 200  Moves: 202 ]
+You are in the reading room of the Friends' Historical Collection.
+This room contains memorabilia from Quaker meetings and settlements
+throughout the southeastern United States and is a well-known
+scholarly attraction of the college. There are exits to the north
+and south.
+   The librarian is seated at a table, reading a book.
+
+> n
+[ FHC Office                                          Score: 200  Moves: 203 ]
+This is the main office of the Friends' Historical Collection.
+There is a large desk here, covered with important Friends'
+Historical papers that are slowly turning into coal. There is an
+exit to the south and there is a large safe to the east. The stacks
+of the Friends' Historical Collection lie to the North.
+   There is a large aquarium in the corner of the room.
+   The aquarium is filled with hundreds of wiggling tadpoles.
+   There is an immense safe here. The safe is locked.
+
+> put plate in aquarium
+[ FHC Office                                          Score: 225  Moves: 204 ]
+You put the plate in the aquarium. The tadpoles cluster around it, and suddenly you see the plate begin to divide and redivide until it bursts from the aquarium and fills the room. You have created a genie!
+
+For a genie, he doesn't look very magical. He is wearing a dark grey three-piece suit and a yellow tie. His shoes are freshly polished and he has small gold-rimmed glasses. The only indications that you have that he is somehow magical are that he is eight feet tall and speaks in capital letters.
+
+The genie speaks: "WHAT DOES MY MASTER WISH"
+
+> i
+[i -> inventory]
+[ FHC Office                                          Score: 225  Moves: 205 ]
+You're carrying:
+   master key
+   white paper
+   yellow parchment
+   clay tablet
+
+> open safe
+
+"YES, MASTER. BUT YOU MUST PROVE TO ME THAT YOU ARE WORTHY. IF  YOU
+CAN TELL ME THE NUMBERS OF THE COMBINATION, I WILL OPEN IT.
+   WHAT IS THE FIRST NUMBER OF THE COMBINATION?"
+
+57
+
+"THAT IS INDEED THE CORRECT NUMBER.
+   WHAT IS THE SECOND NUMBER OF THE COMBINATION?"
+
+130
+
+"THAT IS INDEED THE CORRECT NUMBER.
+   WHAT IS THE THIRD NUMBER OF THE COMBINATION?"
+
+73
+[ FHC Office                                          Score: 250  Moves: 206 ]
+
+"THAT IS CORRECT, MASTER."
+The genie walks over to the door of the safe and begins to turn the lock. He twists the dial to 57, then to 130, then to 73. He seizes the handle of the door and turns it to the left. It moves easily and the door glides open. "YOU HAVE DONE WELL, MASTER. ENTER; THE TREASURE IS YOURS." With that, the genie disappears in a puff of purple smoke.
+
+The safe is eight feet high and at least ten feet wide. Although it was primarily designed to protect its contents from fire damage, it has a formidable combination lock on the door. The numbers on the lock's dial range from 1 to 154. The door is unlocked and open.
+
+> e
+[ Inside the Safe                                     Score: 275  Moves: 207 ]
+You are inside the safe, a place where few people dare to venture.
+   The manuscript you need is on a shelf in front of you.
+
+> get manuscript
+[ Inside the Safe                                     Score: 300  Moves: 207 ]
+Your courage and skill have brought you to your goal.
+
+***** You have won! *****
+
+Your score is 300 (out of 300 possible). You have visited 65 locations (out of 94 in the game)
+
+Would you like to restart, restore, undo, or quit? 
+<end of input>

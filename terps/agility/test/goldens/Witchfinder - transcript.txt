@@ -1,0 +1,108 @@
+
+Loading game...
+
+                            ╔─────────────────────╗
+                            │                     │
+                            │     WITCHFINDER     │
+                            │                     │
+                            │         by          │
+                            │                     │
+                            │     KANGA & YAK     │
+                            │       (c) 1998      │
+                            ╚─────────────────────╝
+COLORS LIGHTGRAY GREEN BLACK yellow brown          
+                               Registered Version  
+COLORS LIGHTGRAY YELLOW BLACK yellow brown         
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+Registered version
+
+                             The Story so far...
+
+  Your name is Bertrand, but most people call you Bertie. You were on your
+  way home to the small village beyond the mountains when it began to rain,
+  at first lightly, then more heavily. As lightning streaked the sky ahead
+  you heard the first ominous rumbling of thunder, and looking around for
+  shelter of some kind you noticed a mansion looming in the distance, at the
+  end of a rough track branching off from the road you were travelling.
+  You hurried along the track and passed through an imposing gateway. Now,
+  with the rain still pelting down, you run along the gravelled driveway
+  flanked with shrubs and bushes, towards the front porch of a surprisingly
+  imposing residence.
+          --- HIT ANY KEY ---
+
+x
+
+[ Front Porch                                             Score: 0  Moves: 0 ]
+You are standing on the front porch of a modestly-sized mansion. There is a brass plaque screwed to the wall with a small button beside it. The front door is firmly shut, and beyond the eaves of the porch you can see the rain teeming down. You glance back towards the entrance gates - how impressive the shrubs and other greenery look, especially the large bushes near the gates.
+
+> n
+[ On Gravelled Driveway                                   Score: 0  Moves: 1 ]
+You are walking quickly along the driveway in the pouring rain. In the distance you can see entrance gates to the north, and the front porch to the south. Looking down the driveway towards the gates you see many shrubs and bushes flanking the driveway on either side.
+
+> n
+[ On Driveway At Gates                                    Score: 0  Moves: 2 ]
+Luxuriant bushes and shrubs grow in profusion on either side of the gravelled driveway. Straight ahead are tall wrought-iron gates where you entered the grounds of the mansion. The rain is still pelting down, and you are thoroughly soaked.
+
+> look under bushes
+[ On Driveway At Gates                                    Score: 5  Moves: 3 ]
+  You look under the bushes and find something!!
+
+> get locket
+[ On Driveway At Gates                                    Score: 5  Moves: 4 ]
+You pick up the gold locket.
+
+> s
+[ On Gravelled Driveway                                   Score: 5  Moves: 5 ]
+You are walking quickly along the driveway in the pouring rain. In the distance you can see entrance gates to the north, and the front porch to the south. Looking down the driveway towards the gates you see many shrubs and bushes flanking the driveway on either side.
+
+> s
+[ Front Porch                                             Score: 5  Moves: 6 ]
+You are standing on the front porch of a modestly-sized mansion. There is a brass plaque screwed to the wall with a small button beside it. The front door is firmly shut, and beyond the eaves of the porch you can see the rain teeming down. You glance back towards the entrance gates - how impressive the shrubs and other greenery look, especially the large bushes near the gates.
+
+> push button
+
+[ Lounge Room                                             Score: 5  Moves: 7 ]
+  You reach out and push the button, intending to ask for shelter here
+  until the storm passes...............
+  A short while later you hear bolts sliding and the door being unlocked,
+  then a butler opens the door and welcomes you inside. Apparently
+  expecting someone, he shows you into a room just off the hallway.
+  "Welcome Sir, I am Charles the butler. We are all so relieved you have
+  arrived. King Claude has a task for you, and has been eagerly awaiting
+  your arrival. Remain here, and I will inform him of your whereabouts."
+  The butler has obviously mistaken your identity, but you have no chance
+  to explain anything as he quickly leaves the room.
+
+Comfortable leather chairs and sofas are scattered about the room and a large open fireplace dominates the west wall. A huge chandelier twinkles in the warm orange glow coming from a fire burning merrily in the hearth. Gazing through splendid bay windows set in the north wall you see the front garden sloping down towards wrought-iron entry gates set into a high stone wall.
+
+> e
+[ Lounge Room                                             Score: 5  Moves: 8 ]
+Just as you try to leave, the King and Queen enter. The King welcomes you to his home as he shakes your hand. "It is very good of you to come and help us in our time of need", he says gravely.
+
+Comfortable leather chairs and sofas are scattered about the room and a large open fireplace dominates the west wall. A huge chandelier twinkles in the warm orange glow coming from a fire burning merrily in the hearth. Gazing through splendid bay windows set in the north wall you see the front garden sloping down towards wrought-iron entry gates set into a high stone wall.
+
+You see King Claude.  He looks a very worried man. Queen Maude is here. She looks upset about something.
+
+> give locket to queen
+[ Lounge Room                                            Score: 10  Moves: 9 ]
+The Queen takes the locket, and begins to cry as she sees the miniature picture of the princess inside. She asks for your help in rescuing Gertie, then rushes out of the room clutching the locket, too distraught to remain with you any longer.
+
+> tell king
+[ Lounge Room                                           Score: 15  Moves: 10 ]
+You talk to the King and discover that his daughter was recently kidnapped by an evil Witch. He assumes you have arrived to rescue her from the Witch's clutches, obviously mistaking you for someone else. You try telling him your reasons for seeking shelter at his mansion, but when he mentions that whoever returns the Princess safely will be well rewarded, your protests grind to a sudden halt, and you decide to set out immediately on a rescue attempt. The King looks a bit more hopeful, and after wishing you good luck, he leaves the room.
+
+> score
+Your score is 15 (out of 310 possible).
+You have visited 4 locations (out of 117 in the game)
+
+> 
+<end of input>

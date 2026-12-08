@@ -1,0 +1,75 @@
+
+Loading game...
+
+                              WRAITH BLASTER
+                                Version 1.0
+                                written by
+                                Ken Dibble
+
+Created with Malmberg and Welch's Adventure Game Toolkit
+
+                         This game is being executed by
+         AGiliTy: The (Mostly) Universal AGT Interpreter  version 1.1.2
+                 Copyright (C) 1996-99,2001 by Robert Masenten
+                                  Glk version
+
+Choose <I>nstructions, <A>GiliTy Information, or <other> to start the game
+
+You are a young, naive, but adventurous person bent on making your living as a trader and adventurer in the great galaxy beyond your home world.  Hopefully, someday you will find yourself in mortal combat with the notorious Wraith, and emerge the victor.
+
+You have just purchased your first spaceship, a small, fast
+vessel equipped with a laser, missiles, and a Class 1 shield.
+You are eager to get on your way, and may be forgetting some
+important things.  There are certainly a lot of things you don't
+know, and what you don't know can hurt you.
+          --- HIT ANY KEY ---
+
+x
+
+[ G. Orwell Memorial Spaceport                            Score: 0  Moves: 0 ]
+This is Akron's spaceport.  It is decorated in Middle Colonial Administration style; a lot of burnished steel pillars are prominent.  Off the main concourse, to the west, is Chauncey's General Store.  The exit is to east.  You can also beam up from here to the space station.
+
+> up
+
+[ Akron Space Station Dock Bay                            Score: 0  Moves: 1 ]
+There are several ships lined up along the walls in this cavernous room.  You can beam down to the planet from here, or go west to enter your ship.  Upstairs is a ship improvement shop.
+
+> w
+
+[ Ship                                                    Score: 0  Moves: 2 ]
+This is your space ship.  The airlock is down the ladder.
+
+> orbit
+
+[ Ship                                                    Score: 0  Moves: 3 ]
+You leave the space dock and enter planetary orbit.
+
+This is your space ship. The airlock is down the ladder.
+
+> look
+
+[ Ship                                                    Score: 0  Moves: 4 ]
+Early Warning System reports there is a ship in the area.
+
+This is your space ship. The airlock is down the ladder.
+   A ship is present.
+
+> fire rapier with launcher
+
+[ Ship                                                    Score: 0  Moves: 5 ]
+Early Warning System reports there is a ship in the area. Early Warning System reports there is a ship in the area. You are under attack. You are hit. The RAPIER is damaged.
+
+> rank
+
+[ Ship                                                    Score: 0  Moves: 6 ]
+You are under attack.
+You are hit.
+Your Rank is:  Beginner.
+
+> credits
+
+[ Ship                                                    Score: 0  Moves: 7 ]
+Early Warning System reports there is a ship in the area. You are under attack. You have 200 credits.
+
+> 
+<end of input>
