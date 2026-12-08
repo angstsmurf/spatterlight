@@ -14,9 +14,10 @@ code written in this repository.
 
 Order of the sections is the suggested order of work.
 
-**Status (2026-12-08, uncommitted):** sections 1–3, 6 and most of 4 are
-done; 4.1 (splitting `os_glk.c`), the rest of 5 and section 7 are open.
-Line numbers below are from the audit and are now out of date.
+**Status (2026-12-09):** every item is done and committed. The one open
+problem found on the way is menu mode (4.4): it stays off because
+`menu_cmd()` builds noun records the parser would not. Line numbers below
+are from the audit and are now out of date.
 Fixes made along the way:
 - Querido (the Dutch AGT 1.2 runtime) has 170-byte room records with no noun
   count and no points; `light` follows `locked_door`. We read the English
@@ -422,7 +423,6 @@ will.
   | `PURE_PROPER` | 1 | `proper_creature` | no | object |
   | `PURE_INPUT` | 1 | `input_bold` | no | interface (display only) |
   | `PURE_TONE` | 0 | `tone` | no | token, os_glk (sound only) |
-  | `PURE_WEAR` | `#define 1` | none | no | token, runverb |
 
   Only the first four are really "as the original did" and set per version;
   each is still also a user option, and most of the defaults are
@@ -433,9 +433,11 @@ will.
   `PURE_DISAMBIG` for 1.5+ at the start of every last-pass read, even with
   no file, so the game's `.cfg` (`agil.c:934`) can keep 1.5+ disambiguation
   pure, but the global one read before it (`agil.c:912`) cannot. Leave them as flags: turning them
-  into section 2 predicates would take the user option away. `PURE_BOLD` is
-  commented out in `auxfile.c:44`; `PURE_WEAR` is a constant whose 0 branch
-  is unfinished (`interp.h:65`), so both could go.
+  into section 2 predicates would take the user option away. `PURE_BOLD` was
+  commented out in `auxfile.c` and `PURE_WEAR` was a constant 1 whose 0
+  branch was unfinished; both are gone, the 1 branches kept (so REMOVE
+  NOUN still puts the object in the inventory where the other removals
+  drop it).
 - [x] Stray declarations in `.c` files: `extern parse_rec *save_lnoun`
   (`agil.c:1030`), `extern integer dobj, iobj, actor` (`disassemble.c:54`),
   `extern const char *extname[]` (`interface.c:705`), `extern rbool

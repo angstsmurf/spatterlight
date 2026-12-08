@@ -384,10 +384,7 @@ static int v_remove(parse_rec *objrec)
     safecontloop(i,j,LOC_WORN)
       if (it_canmove(i)) {
 	parse_rec tmp;
-	if (PURE_WEAR) drop_obj(i);
-	else it_move(i,LOC_PLAYER);  /* Really need to check to make sure
-			       we haven't exceeded weight requirement 
-			     here */
+	drop_obj(i);
 	make_parserec(i,&tmp);
 	sysmsgd(9,"$You$ take off $the_n$$noun$.",&tmp);
       }
@@ -399,8 +396,7 @@ static int v_remove(parse_rec *objrec)
     sysmsgd(201,"$You're$ not able to remove $the_n$$noun$.",objrec);return 0;
    }
   sysmsgd(9,"$You$ take off $the_n$$noun$.",objrec);
-  if (PURE_WEAR) drop_obj(obj);  /* Required to be consistent w/ AGT */
-  else v_get(objrec);  /* (trap can_carry problems) */
+  drop_obj(obj);  /* Required to be consistent w/ AGT */
   return 1;
 }
 

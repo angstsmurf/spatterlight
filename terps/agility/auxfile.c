@@ -44,12 +44,6 @@ rbool PURE_TIME=1; /* Set to 0 causes time to always be increased
 			to a game author who wanted to write a game
 			explicitly for AGiliTy. */
 
-/* rbool PURE_BOLD=1; Set to 0 causes the backslash to toggle bold on and
-			off for all versions of AGT, not just 1.8x.
-			I can think of no reason to do this unless
-			you are an AGT author who wants to use the 1.8x 
-			bold feature with the Master's Edition compiler. */
-
 rbool PURE_AND=1; /* increment the turn counter for each noun in a
  	            chain of <noun> AND <noun> AND ... If 0, the turn
 		     counter will only be incremented by one in such a case. 

@@ -62,12 +62,6 @@ global FILE *debugfile; /* Where debugging output should be sent */
 /* The following are defined (and described) in agil.c */
 extern rbool PURE_INPUT, PURE_TONE;
 
-#define PURE_WEAR 1  /* If this is cleared, then things taken off
-			still stay in the player's inventory.
-			The support for this isn't quite complete yet
-			(there are one or two checks that need to be done
-			but aren't) and so right now this should be 1. */
-
 global rbool PURE_DOT; /* Treats period as a letter-character and not
 		      as punctuation. This should be set automatically
 		      during initialization based on whether any words

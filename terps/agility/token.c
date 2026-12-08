@@ -284,7 +284,6 @@ static int obj_cond(int op, int obj, int arg)
     case 0:cret(in_scope_noflag(obj));  /* Present */
     case 1:cret(is_within(obj,LOC_WORN,1));  /* IsWearing */
     case 2:cret(is_within(obj,LOC_PLAYER,1)); 
-        /* if (PURE_WEAR)  return (it_loc(obj)==LOC_PLAYER); else */
     case 3:cret(it_loc(obj)==0);  /* Nowhere */
     case 4:cret(it_loc(obj)!=0);
     case 5:cret(!player_has(obj) && in_scope(obj));
@@ -520,10 +519,7 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_WearIt:get_obj(arg1);it_move(arg1,LOC_WORN);break;
     case ACT_DropIt:drop_obj(arg1);break;
     case ACT_RemoveIt:
-      if (it_loc(arg1)==LOC_WORN) {
-	if (PURE_WEAR) drop_obj(arg1);
-	else it_move(arg1,LOC_PLAYER);
-      }
+      if (it_loc(arg1)==LOC_WORN) drop_obj(arg1);
       break;
     case ACT_LoadFont:fontcmd(0,arg1-1);break;  /* Load font */
     case ACT_ShowPicture:pictcmd(1,pictable[arg1-1]);break;  /* Show picture */
@@ -571,10 +567,7 @@ static void exec_action(int op,int arg1,int arg2)
     case ACT_WearNOUN:it_move(dobj,LOC_WORN);break;
     case ACT_DropNOUN:drop_obj(dobj);break;
     case ACT_RemoveNOUN:
-      if (it_loc(dobj)==LOC_WORN) {
-	if (PURE_WEAR) it_move(dobj,LOC_PLAYER);
-	else drop_obj(dobj);
-      }
+      if (it_loc(dobj)==LOC_WORN) it_move(dobj,LOC_PLAYER);
       break;
     case ACT_DropEverything: /* drop all */
       safecontloop(i,j,LOC_PLAYER) drop_obj(i);
