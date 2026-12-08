@@ -6293,8 +6293,8 @@
    header udg 6933 sys 69db vocab e287 dict 0000 loc a8a4 obj 9065 msg dfd5 conn e227 pos e5b1 map 0000 proc 879e resp 7816
    counts obj 75 loc 48 msg 198 sys 0 carry 15 early 0 0 0 colours 39
    runner pause 0 nouns 0 inkpen 0 inks 0 rampause 0 wraps 0 clock 0 0 0 0 koi7 0 lower 0 wedge 0
-   memory a763efd3 screen 00000000
-  dump 1 8e4e5f64db33d05640f412398c49c5680c964b4e6ab7c7b0fecb27b1b0a65b81
+   memory 2e8de958 screen 00000000
+  dump 1 e418165297e1de5b23afb9f941f0edfb980b143d497f4022023a3bf5c6c4d826
 707d1707ad741ae995b13f72edf7e66a7209c4e58a3cbc619be763c4a7ac7050 zxdb/0006036 Bored of the Rings/Bored Of The Rings - Release 1 - Tape 2 - Side 1.tzx
   Quill signature found.
   .tzx tape image loaded.

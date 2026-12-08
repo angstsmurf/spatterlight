@@ -544,6 +544,10 @@ static int basic_number(const uchar *prog, size_t *k, size_t end, long *v)
 	*v = *v * 10 + (prog[at++] - '0');
     if (at >= end || prog[at] != (val ? '"' : 0x0E) || at + (val ? 1 : 6) > end)
 	return 0;
+    /* BASIC goes by the hidden form, not the digits listed: Zut Alors!
+     * shows POKE 23607,232 and pokes 229. */
+    if (!val && prog[at + 1] == 0 && prog[at + 2] == 0 && prog[at + 5] == 0)
+	*v = le16(prog + at + 3);
     *k = at + (val ? 1 : 6);
     return 1;
 }
