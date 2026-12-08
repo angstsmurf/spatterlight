@@ -19,10 +19,10 @@ there; NOWIN games have no reachable win.
 | The Rift | NOWIN | 12/39 | Shareware trial: CMD 24 EndGame on entering room 21 (Hallway), which is the only way to the shuttle (WinGame CMD 49 unreachable) |
 | Dragons in Chocolate Land | PARTIAL | 275/319 | Every PlusScore event collected. No WinGame: the Council Room is unreachable and the only EndGame is refusing the Council; the other 50 are Eclipse presence points. |
 | Adventure in Humongous Cave | PARTIAL | 125/1000 | 7 of 37 treasures. The jewelry room is cut off by a two-way ChangePassageway (likely original behaviour). |
-| Sanity Clause | PARTIAL | 4 of 18 locations | Stops at St Paul Rock: Sugarloaf needs the old rope from Trader Joe's (off Russia), so trip 1 needs replanning. No solution available. |
+| Sanity Clause | PARTIAL | 12 of 18 locations | Three trips, ending at the Royal Observatory. Missing Tokyo, Western Australia, Christmas Island, New York, Canada, Haiti; trip 3 cannot get home from Danger Island ($10 con artist, no small key from Italy, no translator ring). No solution available. |
 | Witchfinder | PARTIAL | 34/310 | Stops at the Cosy Burrow: "exit" gets the generic refusal before the game's own exit command (suspected command-order issue, open). |
 | Tamoret | PARTIAL | 140/500 | Cross, dog grave, vault, werewolf, sheriff cell, pigeon/statue, coffin ring; forest, lab and boat dock not attempted. |
-| Adventures in Sherwood | PARTIAL | 45/300 | five kills incl. the Sheriff; win needs the long sword (iron key, cave room 208), but that detour reaches town after nightfall and the patrol in room 157 captures you |
+| Adventures in Sherwood | PARTIAL | 50/300 | Sheriff and jailer killed before day 2; the dungeon guards were unkillable until the IsLocated fix below; Marion and the win still to do |
 
 ## Suspected AGiliTy bugs found along the way
 
@@ -42,6 +42,8 @@ Notes written down while each route was derived. All were checked against the or
 - **Pastoral Pitfalls**: Win = QUIT in End of the Day after the 8 PM council. Score exceeds max because CMD 236 re-awards 10 for every second "tell kowalski" (game design). All other tasks done incl. Joe Patterson (needs >350 turns; idle in office) and homeless person (5%/turn on sidewalk). Driving needs "go to the X" (CMD headers carry X as both noun and object; bare "go X" gives sysmsg 185 - game data, not an interpreter bug).
 
 ## Open interpreter questions (2026-12-08)
+
+- Adventures in Sherwood: the dungeon-guard kill commands (CMD 278-280) test `IsLocated <room 285> 0`. AGiliTy rejected a room as the item (argvalid), so the guards never died. AGT 1.7 (command.pa4 ImmediateLocation) gives 0 for anything not a noun or creature, so the test holds. Fixed in gamedata.c: IsLocated accepts a room as its first argument. No other game changed.
 
 - Son of Stagefright: `propose girl` gets "you want to PROPOSE to WHOM?" though the game's commands are `propose girl -> girl`; `propose to girl` works. Probably the verb's own syntax (it wants an object after a preposition); not checked against the runtime.
 

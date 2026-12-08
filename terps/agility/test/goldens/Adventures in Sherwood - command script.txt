@@ -1,5 +1,11 @@
-# Partial (45/300): bridge, drawbridge and tax guards, tax collector, then the
-# Sheriff in his tower with crossbow, darts and quarrels; Tuck heals between fights.
+# Partial (50/300): bridge, drawbridge and tax guards, tax collector, the
+# Sheriff and the dungeon jailer, all with the long sword (iron key from the
+# cave -> shiny key -> merchant's back room). Town work is done in day 1/night 1;
+# the castle is entered through the guard's day room at turn 124 (day 2), after
+# the night patrol has left it. Alan A'Dale's healing staff heals between fights.
+# Stops here: the dungeon guards at 285 cannot die under AGiliTy (CMDs 278-280
+# test IsLocated <room 285> <0>, a room in an object slot, which AGiliTy's
+# argvalid rejects), so they block the way to Marion's cell.
 x
 
 w
@@ -11,97 +17,179 @@ n
 ne
 get green leathers
 wear leathers
-get scroll
-read scroll
 get healing staff
 s
 ne
 n
-nw
-attack guards with oak staff
-attack guards with oak staff
-attack guards with oak staff
-attack guards with oak staff
-e
-e
+ne
 get torch
+w
+w
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+w
+n
+nw
+nw
+n
+n
+n
+w
+w
+nw
+n
+get iron key
+s
+se
+e
+e
+s
+s
+s
+w
+sw
+s
+s
+se
+se
+s
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+s
+w
+w
+w
+unlock door with iron key
+light torch
+s
+s
+get clear flask
+break clear flask
+get shiny key
+n
+n
+extinguish torch
+e
+e
+e
+e
+e
+e
+e
+e
+unlock door with shiny key
+light torch
+e
+get long sword
+w
+extinguish torch
+w
+s
+heal healing staff with healing staff
+heal healing staff with healing staff
+s
+s
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+attack guards with long sword
+w
+attack collector with long sword
+attack collector with long sword
+attack collector with long sword
+heal healing staff with healing staff
+heal healing staff with healing staff
+heal healing staff with healing staff
+e
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+z
+sw
+s
+w
+u
+n
+n
+z
+z
+u
+u
+u
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+heal healing staff with healing staff
+heal healing staff with healing staff
+heal healing staff with healing staff
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+attack sheriff with long sword
+heal healing staff with healing staff
+heal healing staff with healing staff
+heal healing staff with healing staff
+attack sheriff with long sword
+get large keyring
+d
+d
+d
+s
+s
+d
+e
 se
 s
 w
 sw
-nw
-attack guards with oak staff
-attack guards with oak staff
-attack guards with oak staff
-attack guards with oak staff
-attack guards with oak staff
-attack guards with oak staff
-attack guards with oak staff
-s
-e
-get coin
-e
-e
-e
-e
-get darts
-heal healing staff with healing staff
-heal healing staff with healing staff
-get sabre
-w
-s
-s
-e
-get crossbow
-e
-get quarrels
-w
-w
-s
-attack guards with crossbow
-attack guards with crossbow
-attack guards with crossbow
-attack guards with crossbow
-attack guards with crossbow
-attack guards with crossbow
-attack guards with crossbow
-attack guards with crossbow
-attack guards with crossbow
-w
-attack collector with crossbow
-attack collector with crossbow
-attack collector with crossbow
-attack collector with crossbow
-e
-sw
-s
-w
-heal healing staff with healing staff
-heal healing staff with healing staff
-heal healing staff with healing staff
-heal healing staff with healing staff
-u
+d
+d
+d
+d
 n
 n
-u
-u
-u
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
+e
+e
 heal healing staff with healing staff
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-attack sheriff with crossbow
-look
+heal healing staff with healing staff
+light torch
+unlock door with silver key
+s
+attack jailer with long sword
+attack jailer with long sword
+attack jailer with long sword
+attack jailer with long sword
+attack jailer with long sword
+attack jailer with long sword
+get small keyring

@@ -136,7 +136,11 @@ const opdef cond_def[]=
   b(LoadWeightEquals,n),b(LoadWeightGT,n),b(LoadWeightLT,n),
   b(Present,o),b(IsWearing,o),b(IsCarrying,o),
   b(IsNowhere,o),b(IsSomewhere,o),
-  b(InRoom,o),c(IsLocated,o,l),c(Together,o,o), 
+  b(InRoom,o),c(IsLocated,o|r,l),c(Together,o,o), 
+  /* IsLocated takes a room as its item too: AGT 1.7's ImmediateLocation
+     gives 0 for anything not a noun or creature, so IsLocated <room> 0
+     holds (Adventures in Sherwood's dungeon guards, CMD 278-280). */
+
   b(IsON,o),b(IsOFF,o),
   b(IsGroupMember,AGT_CREAT),
   b(IsOpen,o),b(IsClosed,o),b(IsLocked,o),b(IsUnLocked,o),

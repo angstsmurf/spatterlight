@@ -1,3 +1,7 @@
+# Trip 2: Caroline-Siberia (horses)-Russia-China (shanghaied)-Cape Verde-Brazil (drawing)-Chile-Peru (rabbit, pizza)-
+# Galapagos (tortoises)-Mexico (parasail)-Hollywood-Alaska-Hawaii-Danger Island (badge)-Antarctica, home via the translator.
+# Trip 3: Fiji-New Hebrides-Tasmania (devil)-Russia-Mongolia-Tibet (snowman)-Norway-Denmark (cat)-Germany (cow milk)-
+# ferry-Netherlands-London: the singing cat distracts the bobby and you take his bicycle (12/18).
 # Sanity Clause: partial route (4/18 locations: Queensland, Philippines, Santa house, Singapore),
 # trip 1 through New Guinea, Nicobar, Syria/Greece/Italy/Alps/France/London side trips, Azores,
 # ending at St Paul Rock with the rock salt. Derived from the game data dump.
@@ -76,6 +80,9 @@ w
 look
 exit
 look
+s
+trade spade for rope
+exit
 climb
 look
 help
@@ -168,3 +175,387 @@ whistle
 sw
 out
 take salt
+enter sleigh
+whistle
+read map
+sw
+out
+in
+throw rope at cable
+take comic book
+enter sleigh
+whistle
+w
+out
+enter sleigh
+whistle
+w
+out
+open mail box
+put comic book in mail box
+fire gun at globos
+enter sleigh
+whistle
+nw
+out
+look
+99
+enter sleigh
+whistle
+w
+out
+look
+help
+enter sleigh
+whistle
+nw
+out
+tell director
+y
+look
+n
+look
+s
+take communicator
+open communicator
+push communicator
+look
+push panel
+n
+push
+look
+put tribbles on pipeline
+look
+enter sleigh
+whistle
+sw
+out
+w
+n
+take bag
+s
+open bag
+close bag
+e
+open bag
+enter sleigh
+whistle
+sw
+out
+w
+look
+erase game
+e
+enter sleigh
+whistle
+south
+out
+s
+in
+look
+unlock crate with key
+open crate
+take sunglasses
+out
+n
+put sunglasses on reindeer
+w
+w
+take all
+e
+e
+dig garden with spade
+take carrot
+e
+get stick
+bank fire
+e
+take calendar
+take clock
+e
+take skate
+w
+w
+u
+look under bed
+take ice skates
+d
+e
+e
+e
+wear ice skates
+e
+look
+show calendar to reindeer
+turn calendar
+w
+remove ice skates
+w
+w
+w
+look
+ask clause about clock
+drink milk
+eat cookies
+w
+look
+look under bench
+whistle
+look
+push sleigh
+tell stroller
+enter sleigh
+whistle
+nw
+out
+enter sleigh
+whistle
+nw
+out
+e
+get red horse
+w
+put red horse in right trace
+e
+get white horse
+w
+put white horse in center trace
+e
+get black horse
+w
+put black horse in left trace
+e
+e
+e
+take bucket
+w
+w
+put grain on floor
+w
+s
+trade spade for rope
+exit
+look
+enter sleigh
+whistle
+sw
+out
+e
+tell man
+drink tea
+give knife to mate
+d
+pull stopper
+take device
+enter sleigh
+whistle
+w
+out
+enter sleigh
+whistle
+sw
+out
+in
+throw rope at cable
+take comic book
+take drawing
+enter sleigh
+whistle
+sw
+out
+open window
+i
+enter sleigh
+whistle
+w
+out
+e
+turn drawing
+give carrot to rabbit
+enter sleigh
+whistle
+nw
+out
+enter sleigh
+whistle
+tell tortoises
+enter sleigh
+give pizza to tortoises
+open boat
+open gas can
+gas boat
+fasten tow rope to boat
+fasten tow rope to parachute
+wear parachute
+open parachute
+turn boat
+tell director
+y
+look
+n
+look
+s
+take communicator
+open communicator
+push communicator
+look
+push panel
+n
+push
+look
+put tribbles on pipeline
+look
+enter sleigh
+whistle
+sw
+out
+enter sleigh
+whistle
+sw
+out
+w
+n
+take bag
+s
+open bag
+close bag
+e
+open bag
+enter sleigh
+whistle
+sw
+out
+w
+show badge
+e
+enter sleigh
+whistle
+south
+out
+push translator
+w
+w
+take all
+e
+e
+dig garden with spade
+take carrot
+e
+get stick
+bank fire
+e
+take calendar
+take clock
+e
+take skate
+w
+w
+u
+look under bed
+take ice skates
+d
+e
+e
+e
+wear ice skates
+e
+look
+show calendar to reindeer
+turn calendar
+w
+remove ice skates
+take ice skates
+w
+w
+w
+look
+ask clause about clock
+drink milk
+eat cookies
+w
+look
+look under bench
+whistle
+look
+push sleigh
+tell stroller
+enter sleigh
+whistle
+w
+out
+enter sleigh
+whistle
+sw
+out
+take apple
+take bucket
+enter sleigh
+e
+e
+e
+take metal bucket
+w
+w
+put grain on floor
+w
+s
+trade spade for rope
+exit
+look
+i
+enter sleigh
+whistle
+w
+out
+enter sleigh
+whistle
+sw
+out
+s
+tell lama
+take tea
+n
+put tea on sleigh
+enter sleigh
+whistle
+out
+n
+get mitten
+s
+enter sleigh
+whistle
+w
+take porridge
+w
+drop porridge
+n
+ride goat
+look
+s
+e
+e
+e
+open bag
+take milk
+give milk to cat
+look
+e
+give apple to cow
+milk cow with bucket
+i
+w
+tell attendant
+look
+give coin to magistrate
+ride horse
+w
+turn stone
+take chunk
+e
+n
+wear ice skates
+e
+turn rug
+chisel board with chunk
+give milk to cat
+get bicycle
