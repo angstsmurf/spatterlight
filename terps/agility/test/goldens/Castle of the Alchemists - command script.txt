@@ -1,8 +1,13 @@
-# Partial route (not a win): arm with sword, rod, wand and pistol, kill the
-# dungeon and hall monsters (pick the weapon up again after each kill), then
-# ferry ruby, pouch, chest, coins and necklace to the Main Entrance (room 2).
-# The thief (Chance 2 while carrying a treasure in rooms >13) is dealt with
-# below, then the cups and ring come home: 125.
+# Winning route, 1000/1000: arm with sword, rod, wand and pistol, clear the
+# dungeon and halls, deal with the thief, then pray at the hydra altar three
+# times for the amulets, gather the eight crown jewels, kill the witch doctor
+# with Abaddon, drive off Azazel with the lance, summon Death via the red
+# amulet in the moat-filled grail, slay the Hydra. Kiss the nymph on the way.
+# After the Hydra: deposit the crown and treasures at the Main Entrance, then
+# tour for the rest (pot to the leprechauns, idol, coffer, mural, brick via the
+# scientist's medicine, vase, scarab and broom to the witch, diamonds, egg;
+# keep the blue amulet against the flying carpet), kiss the good witch, then
+# wear crown and royal robe with the scepter, go to the gazebo, say SALOHCIN.
 
 
 w
@@ -25,17 +30,17 @@ n
 w
 w
 s
-get sword
+get large sword
 e
 se
 s
 light lamp
 d
 attack bogeyman with sword
-get sword
+get large sword
 n
 attack troll with sword
-get sword
+get large sword
 n
 attack squid with rod
 get rod
@@ -47,7 +52,7 @@ attack skeleton with wand
 get wand
 w
 attack rat with sword
-get sword
+get large sword
 s
 attack werewolf with pistol
 get pistol
@@ -56,7 +61,7 @@ attack armor with wand
 get wand
 s
 attack ghoul with sword
-get sword
+get large sword
 s
 attack pumpkin with rod
 get rod
@@ -159,11 +164,19 @@ w
 n
 n
 get cups
+n
+get pendant
+n
+get statue
+s
+s
 s
 s
 e
 e
 drop cups
+drop pendant
+drop statue
 w
 w
 n
@@ -173,3 +186,468 @@ e
 e
 drop ring
 score
+# Hydra altar, amulets, crown jewels, Abaddon, Death, Hydra, gazebo.
+get rod
+get wand
+get large sword
+get chest
+get necklace
+inventory
+n
+n
+ne
+n
+get cone
+sw
+sw
+s
+pray to hydra
+n
+e
+s
+u
+s
+w
+get lance
+n
+dispel hecate
+look
+open forge
+get crossbow
+get matchbook
+s
+e
+s
+attack bird with wand
+get wand
+s
+attack hound with wand
+s
+attack death with pine cone
+get scepter
+se
+e
+wave scepter
+look
+get platter
+get pearl
+wave scepter
+w
+sw
+w
+attack kabandha with rod
+get rod
+n
+attack pazuzu with wand
+get wand
+put lance on table
+w
+attack kelpie with rod
+get rod
+put platter on table
+nw
+attack golem with wand
+get wand
+e
+dispel phantom
+look
+get candles
+get wine
+w
+get bowl
+sw
+put bowl on table
+look
+get grail
+get platter
+e
+get lance
+s
+e
+se
+n
+attack centaur with wand
+dispel poltergeist
+n
+drop scepter
+drop pearl
+drop platter
+drop grail
+drop lance
+pray to hydra
+inventory
+get scepter
+get pearl
+get platter
+get grail
+get lance
+n
+attack snowman with rod
+get rod
+n
+w
+look
+get magic sword
+w
+drop lance
+drop grail
+d
+s
+s
+s
+s
+se
+n
+attack centaur with wand
+get wand
+n
+dispel banshee
+n
+attack sphinx with large sword
+get large sword
+look
+get emerald
+get pillow
+e
+attack cetus with rod
+get rod
+look
+get royal robe
+w
+s
+s
+s
+chemos
+astoreth
+look
+get topaz
+se
+attack goblins with crossbow
+look
+s
+attack cerberus
+u
+get sapphire
+d
+n
+n
+n
+attack scylla with rod
+get rod
+w
+w
+s
+attack leviathan with magic sword
+get magic sword
+u
+dispel ghost
+u
+get diamond
+d
+d
+n
+w
+n
+w
+show platter to basilisk
+u
+get amethyst
+d
+e
+s
+e
+e
+drop sapphire
+drop topaz
+drop amethyst
+drop diamond
+drop emerald
+drop pearl
+drop scepter
+drop royal robe
+pray to hydra
+inventory
+get sapphire
+get topaz
+get amethyst
+get diamond
+get emerald
+get pearl
+get scepter
+get royal robe
+w
+d
+d
+s
+w
+turn wheel
+nw
+attack genie with crossbow
+get crossbow
+look
+put candles in pentagram
+open pillow
+light candles
+pray to satan
+se
+e
+n
+u
+sw
+look
+get turquoise necklace
+ne
+get lance
+get grail
+sw
+n
+w
+attack azazel with lance
+get lance
+nw
+look
+get opal
+tell nymph
+kiss nymph
+sw
+e
+s
+ne
+d
+d
+n
+n
+n
+look
+cross bridge
+fill grail
+cross bridge
+put red amulet in grail
+look
+s
+s
+s
+s
+get ruby
+drop turquoise necklace
+n
+u
+u
+u
+s
+se
+attack dragon with magic sword
+get magic sword
+w
+s
+rehsad
+recnad
+recnarp
+nexiv
+temoc
+dipuc
+rednod
+neztilb
+death, attack hydra
+drop rod
+drop wand
+drop large sword
+drop crossbow
+drop magic sword
+drop keys
+drop matchbook
+drop wine
+drop green amulet
+drop blue amulet
+u
+get crown
+get platter
+get necklace
+get chest
+ssssend
+n
+e
+s
+s
+drop crown
+drop platter
+drop pearl necklace
+drop chest
+drop scepter
+drop royal robe
+drop lance
+drop grail
+get pistol
+n
+u
+u
+u
+s
+se
+w
+s
+get rod
+get wand
+get large sword
+get crossbow
+get blue amulet
+get magic sword
+n
+e
+nw
+n
+w
+sw
+attack vampire with pistol
+get pistol
+e
+attack harpy with crossbow
+get crossbow
+get cuff links
+get broom
+w
+pull rope
+get pot
+n
+n
+give pot to leprechauns
+s
+sw
+se
+s
+attack python with magic sword
+get magic sword
+get idol
+e
+get coffer
+w
+n
+nw
+n
+d
+d
+e
+attack manticore with large sword
+get large sword
+look
+get mural
+w
+d
+s
+drop pot
+drop coffer
+drop idol
+drop mural
+drop cuff links
+score
+n
+u
+s
+s
+s
+s
+se
+n
+n
+n
+ne
+get medicine
+sw
+s
+s
+s
+chemos
+n
+give medicine to scientist
+n
+attack gnome with large sword
+get large sword
+look
+get brick
+s
+e
+e
+attack giant with crossbow
+get crossbow
+get vase
+e
+e
+n
+w
+give broom to witch
+get scarab
+s
+attack mummy with pistol
+get pistol
+s
+attack tarantula with wand
+get wand
+sw
+attack roc with crossbow
+get diamond collection
+s
+attack frankenstein with rod
+get rod
+se
+attack chimera with crossbow
+get crossbow
+w
+attack feathered snake with magic sword
+get magic sword
+sw
+attack beast with crossbow
+get crossbow
+look
+get egg
+ne
+e
+nw
+n
+ne
+d
+d
+s
+drop brick
+drop scarab
+drop diamond collection
+drop vase
+drop egg
+score
+n
+n
+n
+tell witch
+kiss witch
+s
+s
+s
+sw
+n
+n
+n
+n
+d
+s
+score
+drop rod
+drop wand
+drop large sword
+drop crossbow
+drop magic sword
+drop pistol
+get crown
+get scepter
+get royal robe
+remove hat
+get hat
+wear crown
+remove wizard's robe
+get wizard's robe
+wear royal robe
+look
+s
+remove crown
+get crown
+wear hat
+in
+salohcin

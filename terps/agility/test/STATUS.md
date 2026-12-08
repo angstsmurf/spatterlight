@@ -20,12 +20,9 @@ there; NOWIN games have no reachable win.
 | Dragons in Chocolate Land | PARTIAL | 275/319 | Every PlusScore event collected. No WinGame: the Council Room is unreachable and the only EndGame is refusing the Council; the other 50 are Eclipse presence points. |
 | Adventure in Humongous Cave | PARTIAL | 125/1000 | 7 of 37 treasures. The jewelry room is cut off by a two-way ChangePassageway (likely original behaviour). |
 | Sanity Clause | PARTIAL | 4 of 18 locations | Stops at St Paul Rock: Sugarloaf needs the old rope from Trader Joe's (off Russia), so trip 1 needs replanning. No solution available. |
-| Castle of the Alchemists | PARTIAL | 125/1000 | Weapons, 10 monsters, 8 treasures home, the Thief tamed (see below). The rest of a very large combat game not derived. |
 | Witchfinder | PARTIAL | 34/310 | Stops at the Cosy Burrow: "exit" gets the generic refusal before the game's own exit command (suspected command-order issue, open). |
 | Tamoret | PARTIAL | 140/500 | Cross, dog grave, vault, werewolf, sheriff cell, pigeon/statue, coffin ring; forest, lab and boat dock not attempted. |
-| Wraith Blaster | PARTIAL | - | opening only; win needs 30000 credits plus top rank (long random trading/combat grind), not attempted |
-| Adventures in Sherwood | PARTIAL | 0/300 | large RPG-style game; staff, waterfall hideout, leathers, scroll; random search parties kill |
-| Son of Stagefright | PARTIAL | 100/19900 | first scoring puzzle only; win needs nearly the whole game |
+| Adventures in Sherwood | PARTIAL | 45/300 | five kills incl. the Sheriff; win needs the long sword (iron key, cave room 208), but that detour reaches town after nightfall and the patrol in room 157 captures you |
 
 ## Suspected AGiliTy bugs found along the way
 
@@ -45,6 +42,8 @@ Notes written down while each route was derived. All were checked against the or
 - **Pastoral Pitfalls**: Win = QUIT in End of the Day after the 8 PM council. Score exceeds max because CMD 236 re-awards 10 for every second "tell kowalski" (game design). All other tasks done incl. Joe Patterson (needs >350 turns; idle in office) and homeless person (5%/turn on sidewalk). Driving needs "go to the X" (CMD headers carry X as both noun and object; bare "go X" gives sysmsg 185 - game data, not an interpreter bug).
 
 ## Open interpreter questions (2026-12-08)
+
+- Son of Stagefright: `propose girl` gets "you want to PROPOSE to WHOM?" though the game's commands are `propose girl -> girl`; `propose to girl` works. Probably the verb's own syntax (it wants an object after a preposition); not checked against the runtime.
 
 - The Pyramids of Mars: `pull lever` opened and closed the TARDIS doors in one turn. Fixed; see "Command order" below.
 - The Multi-Dimensional Thief: `order 2471` took the number, not the object with that synonym. Fixed; see "Numbers that name objects" below.

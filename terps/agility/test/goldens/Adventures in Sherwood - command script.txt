@@ -1,4 +1,5 @@
-# Partial: staff, waterfall hideout, leathers and healing scroll.
+# Partial (45/300): bridge, drawbridge and tax guards, tax collector, then the
+# Sheriff in his tower with crossbow, darts and quarrels; Tuck heals between fights.
 x
 
 w
@@ -12,4 +13,95 @@ get green leathers
 wear leathers
 get scroll
 read scroll
-score
+get healing staff
+s
+ne
+n
+nw
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+e
+e
+get torch
+se
+s
+w
+sw
+nw
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+attack guards with oak staff
+s
+e
+get coin
+e
+e
+e
+e
+get darts
+heal healing staff with healing staff
+heal healing staff with healing staff
+get sabre
+w
+s
+s
+e
+get crossbow
+e
+get quarrels
+w
+w
+s
+attack guards with crossbow
+attack guards with crossbow
+attack guards with crossbow
+attack guards with crossbow
+attack guards with crossbow
+attack guards with crossbow
+attack guards with crossbow
+attack guards with crossbow
+attack guards with crossbow
+w
+attack collector with crossbow
+attack collector with crossbow
+attack collector with crossbow
+attack collector with crossbow
+e
+sw
+s
+w
+heal healing staff with healing staff
+heal healing staff with healing staff
+heal healing staff with healing staff
+heal healing staff with healing staff
+u
+n
+n
+u
+u
+u
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+heal healing staff with healing staff
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+attack sheriff with crossbow
+look

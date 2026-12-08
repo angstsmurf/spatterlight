@@ -1,10 +1,13 @@
-# Partial: first scoring puzzle (Pun Closet).
+# Full win, 19850/19900: the frog's girl (via thirst, the bathroom tape, the wedding march, ring and
+# proposal) becomes the princess, and the reclaim from the courtesy desk goes to the genie.
+# The 50 points missing come from the deliberate fall north of the stage (curtain-down workaround).
 x
 
 no
 get all
 e
 get all
+turn on bulb
 w
 w
 d
@@ -15,7 +18,584 @@ n
 e
 u
 s
+give paper to packrat
+get skate
 e
-turn on switch
 shake spear
-score
+get bucket
+w
+w
+push button
+e
+n
+d
+w
+s
+s
+s
+w
+s
+get paperback
+n
+e
+e
+e
+n
+pull coat
+n
+give paperback to packrat
+get lamp
+push lamp
+light lamp
+s
+d
+w
+n
+n
+marry mary
+i
+s
+s
+e
+u
+s
+s
+w
+w
+n
+n
+n
+e
+n
+n
+w
+w
+u
+e
+n
+give skate to genie
+eat steak
+read fortune
+s
+w
+s
+open drawer
+get makeup
+n
+e
+s
+w
+get ring
+e
+s
+get suit
+n
+u
+e
+e
+u
+get page
+n
+n
+give suit to packrat
+get trumpet
+s
+get crate
+s
+d
+w
+drop crate
+w
+w
+d
+n
+w
+d
+e
+ne
+d
+e
+s
+open doors
+e
+give cookie to packrat
+get bugle
+open doors
+w
+n
+w
+u
+sw
+w
+u
+e
+s
+u
+e
+e
+give bugle to genie
+get crate
+w
+w
+d
+n
+w
+d
+e
+ne
+nw
+d
+w
+open crate with crowbar
+put pluto in crate
+get multiplication table
+s
+s
+turn table
+get plank
+n
+n
+e
+u
+se
+se
+d
+w
+4
+w
+remove pager
+give pager to packrat
+get hat
+wear hat
+e
+n
+e
+u
+s
+e
+w
+s
+get secret
+put secret on hat
+n
+e
+n
+n
+e
+d
+w
+4
+w
+read secret
+s
+s
+wear bucket
+w
+remove bucket
+get bucket
+s
+s
+give bucket to packrat
+get oilcan
+n
+e
+e
+grease door
+e
+e
+get book
+w
+give book to packrat
+get cutter
+w
+w
+w
+n
+pour oilcan
+e
+n
+n
+e
+e
+n
+e
+u
+s
+e
+w
+s
+s
+s
+e
+e
+n
+pull coat
+cut box with cutter
+get diamond
+s
+s
+w
+w
+n
+n
+n
+e
+n
+n
+e
+d
+w
+4
+w
+read secret
+s
+s
+w
+s
+e
+e
+e
+s
+cut mirror with diamond
+s
+play trumpet
+w
+e
+w
+e
+u
+e
+give cutter to packrat
+get bottle
+s
+help
+n
+e
+n
+w
+w
+w
+n
+e
+n
+n
+e
+e
+n
+e
+u
+s
+e
+w
+s
+s
+s
+w
+u
+e
+dissolve gum
+w
+d
+e
+e
+e
+n
+pull coat
+d
+w
+get hacksaw
+get hacksaw
+w
+give trumpet to packrat
+get quarter
+e
+e
+u
+s
+s
+w
+put quarter in vending machine
+get quarter
+get policy
+w
+n
+n
+n
+e
+n
+n
+ne
+put quarter in drink machine
+e
+pull chair
+s
+get snowshoes
+n
+w
+w
+get hotdog
+w
+get knife
+e
+e
+e
+n
+n
+n
+e
+n
+n
+nw
+n
+d
+w
+cut chain with hacksaw
+get crowbar
+e
+u
+se
+sw
+w
+u
+e
+s
+u
+e
+e
+u
+n
+n
+open window with crowbar
+wear snowshoes
+w
+s
+cut chest with knife
+n
+e
+remove snowshoes
+drop snowshoes
+s
+s
+d
+w
+w
+d
+n
+w
+d
+e
+e
+e
+drop hat
+drop secret
+drop lamp
+s
+e
+u
+s
+w
+push button
+w
+open spotlight
+put bulb in socket
+e
+e
+n
+n
+open doors
+w
+n
+w
+u
+sw
+w
+u
+e
+s
+u
+e
+e
+u
+n
+n
+wear snowshoes
+w
+s
+get chest
+w
+put chest in counterweight
+n
+e
+e
+remove snowshoes
+s
+s
+d
+w
+w
+d
+n
+w
+d
+e
+e
+e
+get lamp
+get hat
+wear hat
+get secret
+put secret on hat
+d
+w
+4
+w
+read secret
+s
+s
+w
+s
+e
+e
+e
+s
+w
+s
+w
+e
+w
+n
+east
+n
+e
+n
+get all
+i
+n
+n
+e
+u
+s
+w
+push button
+e
+n
+d
+n
+n
+w
+get chest
+n
+w
+drop chest
+se
+s
+e
+w
+s
+s
+s
+e
+e
+n
+pull coat
+d
+w
+w
+feed hotdog to cat
+e
+e
+u
+s
+s
+w
+w
+n
+n
+n
+e
+n
+n
+nw
+n
+d
+w
+s
+get knob
+n
+e
+u
+se
+sw
+w
+u
+put knob in door
+w
+feed hotdog to frog
+kiss frog
+e
+d
+e
+s
+w
+put bottle under door
+w
+w
+w
+w
+get sign
+e
+open hatch
+d
+give hacksaw to packrat
+get key
+sesame
+n
+e
+n
+n
+e
+e
+n
+e
+u
+n
+put sign in machine
+give drink to girl
+w
+s
+s
+e
+w
+s
+s
+s
+e
+s
+look
+n
+w
+n
+unlock desk with key
+open desk
+get reclaim
+n
+n
+e
+u
+s
+w
+w
+w
+put tape in recorder
+play tape
+give ring to girl
+propose to girl
+kiss girl
+e
+e
+e
+n
+d
+n
+n
+give reclaim to genie

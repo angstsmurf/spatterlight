@@ -1,10 +1,1370 @@
-# Partial: opening only (launch to orbit and hit the first pirate ship).
-
+# Full win. Route (derived from the game data, verified against our build):
+# 1. Fly from Akron to Pleasant Valley (orbit 22); one "fire laser" while
+#    docked shifts the RNG so the first leg is survivable on the Class 1 shield.
+# 2. Trade rarities: buy at the Pleasant Valley store (22 each), fly west to
+#    Roosbahl (orbit 50) and sell at its store (175 each). Repair at every
+#    dock, refuel at the Roosbahl ship shop, buy the extra cargo bay early.
+# 3. At about 14000 credits buy a disintegrator and a Class 4 shield at
+#    Roosbahl, then sit in Roosbahl orbit shooting the best ship present
+#    each turn; dock and repair when the shield drops below 160. Repeat until
+#    rank is above 750 (Master).
+# 4. Trade again up to just over 30000 credits (below the 32767 limit).
+# 5. Fly to Keenobate (orbit 54), go down to the spaceport and east to the
+#    Park; any command there wins.
 x
 up
 w
+fire laser
 orbit
-look
-fire rapier with launcher
-rank
+w
+s
+w
+s
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
 credits
+ne
+u
+w
+repair
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+u
+buy fuel
+d
+u
+buy bay
+d
+w
+repair
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+w
+repair
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+u
+buy disintegrator
+buy shield4
+buy fuel
+d
+w
+repair
+credits
+orbit
+wait
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+wait
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+d
+u
+buy fuel
+d
+w
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+dock
+repair
+credits
+orbit
+wait
+wait
+fire kaiser with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire kaiser with disintegrator
+wait
+fire kaiser with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+dock
+repair
+d
+u
+buy fuel
+d
+w
+credits
+orbit
+wait
+fire wraith with disintegrator
+wait
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire kaiser with disintegrator
+wait
+wait
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+d
+u
+buy fuel
+d
+w
+credits
+orbit
+wait
+fire heinlein with disintegrator
+fire rapier with disintegrator
+wait
+wait
+fire heinlein with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire kaiser with disintegrator
+wait
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+dock
+repair
+d
+u
+buy fuel
+d
+w
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+fire kaiser with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+wait
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire kaiser with disintegrator
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+fire asimov with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+dock
+repair
+d
+u
+buy fuel
+d
+w
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+wait
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+wait
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+d
+u
+buy fuel
+d
+w
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire asimov with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire heinlein with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+wait
+fire wraith with disintegrator
+fire heinlein with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire wraith with disintegrator
+wait
+fire heinlein with disintegrator
+fire wraith with disintegrator
+fire rapier with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+wait
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire kaiser with disintegrator
+fire wraith with disintegrator
+fire heinlein with disintegrator
+fire rapier with disintegrator
+dock
+repair
+d
+u
+buy fuel
+d
+w
+credits
+orbit
+wait
+fire wraith with disintegrator
+wait
+fire heinlein with disintegrator
+fire rapier with disintegrator
+fire asimov with disintegrator
+fire wraith with disintegrator
+dock
+repair
+credits
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+w
+repair
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+u
+buy fuel
+d
+w
+repair
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+w
+repair
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+u
+buy fuel
+d
+w
+repair
+orbit
+e
+dock
+d
+d
+ne
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+buy rarities
+sw
+u
+w
+repair
+orbit
+w
+dock
+d
+d
+sw
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+sell rarities
+credits
+ne
+u
+u
+buy fuel
+d
+w
+repair
+orbit
+n
+e
+e
+s
+e
+s
+nw
+sw
+se
+dock
+credits
+rank
+d
+d
+e
+look
+quit

@@ -149,8 +149,752 @@ The sun casts its brilliant morning light all around you as it begins its climb 
                ONE TURN AND WILL NOT COST EITHER TUCK OR ALAN ANY
                                 SPELL POINTS!!!
 
-> score
-The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. Your score is 0 (out of 300 possible). You have visited 7 locations (out of 298 in the game)
+> get healing staff
+[ WATERFALL                                              Score: 0  Moves: 12 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You pick up the healing staff.
+
+> s
+[ MOAT                                                   Score: 0  Moves: 13 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+
+You are standing chest-deep in the muddy water of  the moat where the  Locksley
+River  empties into  it between  Sherwood Forest  to the north  and the wall of
+Nottingham town to the south.   The moat continues to the east and to the west.
+The Nottingham side of the moat is  so thickly overgrown with tall  bushes that
+it is impossible to get out of the moat in that direction.
+   Little John is curious as to what you are going to do next.
+
+> ne
+[ EAST BANK OF RIVER/EDGE OF MOA                         Score: 0  Moves: 14 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+
+You are standing on the east bank of the  Locksley River where it empties  into
+the moat around  Nottingham town.   The river is moving too swiftly for you  to
+swim across and is too deep for you to wade  across.   To the south is the moat
+separating  Nottingham town and  Sherwood Forest, and the  moat appears to be a
+little  shallower  here.   To the north  and east  is more of  Sherwood Forest.
+There are tall  bushes lining the banks of the river that are so overgrown that
+they prevent you from being able to get to the water.
+   Little John is curious as to what you are going to do next.
+
+> n
+[ EAST BANK OF RIVER                                     Score: 0  Moves: 15 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+
+You are standing on the east bank of the  Locksley River.   The river is moving
+too swiftly for you to swim across and is too deep for you to wade across.   To
+the north is the only road leading to  Nottingham town and  Castle , and to the
+northwest is the bridge across the river, but it is well guarded.  To the south
+and east is more of  Sherwood Forest,  as well as more of the forest across the
+river.   There  are  tall bushes  lining the  banks of  the river  that  are so
+overgrown they prevent you from being able to get to the water.
+   Little John is curious as to what you are going to do next.
+
+> nw
+[ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 16 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith.
+
+You are standing in the middle of  the only road to Nottingham town and  Castle
+as it crosses the  Locksley River.  The bridge is well guarded by the Sheriff's
+men and they search every person and wagon that passes over the bridge.
+   There are some bridge guards present.
+   Little John is curious as to what you are going to do next.
+
+> attack guards with oak staff
+[ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 17 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You attack the bridge guards with the oak staff.  You strike a blow to the head of one guard, swing the staff around and hit a guard in the opposite  direction in the groin.  Both guards fall to the ground clutching their injured parts. The bridge guards attack you with their spears and lances. You currently have 49 Health Points. The bridge guards currently have 15 Health Points.
+
+> attack guards with oak staff
+[ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 18 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You attack the bridge guards with  the oak staff.   You first position yourself in the middle of the bridge so you will have a maximum of room to maneuver. You start swinging the staff in a circle at its full length to keep the guards away and then you select your targets and stab suddenly at their legs and divert the direction of your blow to strike them either in the head or in the stomach.  In either case the guards went to their knees and were not all  that interested in trying to apprehend you. The bridge guards attack you with their spears and lances. You currently have 48 Health Points. The bridge guards currently have 10 Health Points.
+
+> attack guards with oak staff
+[ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 19 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You attack the  bridge guards with the  oak staff.  You bounce the right end of the staff off the shoulder of one guard and smash another guard in the gut with the other end. The bridge guards attack you with their spears and lances. You currently have 47 Health Points. The bridge guards currently have 5 Health Points.
+
+> attack guards with oak staff
+[ BRIDGE ACROSS RIVER                                    Score: 0  Moves: 20 ]
+The sun casts its brilliant morning light all around you as it begins its climb towards its zenith. You attack the bridge guards with   the oak staff.  You feint to the right with it and then strike to the left,  catching those guards as they advanced towards you in anticipation of your feinted move.  The guards try to fall back when you change direction, but you are able to strike swiftly enough to knock one of the guards unconscious with a blow to the temple and were able to knock the weapons from the hands of two more of the guards. The bridge guards attack you with their spears and lances. You currently have 46 Health Points. The bridge guards currently have 0 Health Points.
+
+> e
+[ EAST END OF RIVER BRIDGE                               Score: 5  Moves: 21 ]
+The sun is glaring down from high overhead. You have finally  killed  the bridge  guards!!   They will  not be  stopping or questioning or harassing any more people in this life.
+
+You are standing in the middle of the only road leading to  Nottingham town and
+Castle.   The road goes to  the east and to the west there is a bridge over the
+river.   The bridge is guarded by the Sheriff's men, who are stopping everybody
+who uses  the bridge and questioning them.   To the north and  south is more of
+Sherwood Forest, as well as more of the forest across the river.
+   Little John is curious as to what you are going to do next.
+
+> e
+[ TURN IN ROAD                                           Score: 5  Moves: 22 ]
+The sun is glaring down from high overhead.
+
+You are standing in the middle of a turn in the only road leading to Nottingham
+town and Castle.  The road goes to the north and to the west.   To the east and
+to the south is more of  Sherwood Forest.   You can hear the sounds of  rushing
+water from the west,  as well as a large rock formation sticking out  above the
+tops of the trees to the northwest.
+   There is an unused torch.
+   Little John is curious as to what you are going to do next.
+
+> get torch
+[ TURN IN ROAD                                           Score: 5  Moves: 23 ]
+The sun is glaring down from high overhead. You pick up the unused torch.
+
+> se
+[ SHERWOOD FOREST                                        Score: 5  Moves: 24 ]
+The sun is glaring down from high overhead.
+
+To the north and west and south is more of  Sherwood Forest.   To the northwest
+is a turn in the only road leading to Nottingham town and Castle.   To the east
+is an old hut  that has smoke  coming out  of its chimney.   Beyond the hut the
+forest is too dense to allow you to pass.
+   Little John is curious as to what you are going to do next.
+
+> s
+[ EDGE OF MOAT                                           Score: 5  Moves: 25 ]
+The sun is glaring down from high overhead. You see a very large man walking around the forest and you recognize the priest as the Friar Tuck from your last visit home.   Friar Tuck says that he has been sent here to  wait for  you to  come along.   He states that your friend,  Will Scarlet, has sent him here to relay the message to you that the Friar knows the entrance to the location of the forest camp and if you  will follow the Friar's instructions you will be with your friends and fellows shortly.
+
+Friar Tucks says,  "Take me to the  east side of the  large rock across the river in Sherwood Forest, and I will then tell you how to enter the camp of your  followers.   But first  you must  find and enter  the hut nearby in the forest.   Inside the hut you will find a monk's  habit to cover your chainmail  and hide  your identity  from the  guards on  the bridge."
+
+To the south is the moat separating  Nottingham town and  Sherwood Forest.   To
+the north and west is more of  Sherwood Forest.   To the east the forest is too
+dense to allow you to pass.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> w
+[ EDGE OF MOAT                                           Score: 5  Moves: 26 ]
+The sun is glaring down from high overhead.
+
+To the south is  the moat separating Nottingham town and  Sherwood Forest.   To
+the north, east and west is more of Sherwood Forest.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> sw
+[ MOAT                                                   Score: 5  Moves: 27 ]
+The sun is glaring down from high overhead.
+
+You are standing  waist-deep in the  muddy water of the  moat between  Sherwood
+Forest to the  north and the  wall of Nottingham town to  the south.   The moat
+continues to the east and to the west.   The Nottingham  side of the moat is so
+thickly overgrown with tall bushes that it is impossible to get out of the moat
+in that direction.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> nw
+[ DRAWBRIDGE                                             Score: 5  Moves: 28 ]
+The sun is glaring down from high overhead.
+
+You are  walking over the drawbridge that spans the moat between Nottingham and
+end of the  road that goes thru Sherwood Forest.   The Sheriff's guards  are on
+duty  stopping  and  questioning  everyone that  enters  Nottingham  using  the
+drawbridge.
+   There are some drawbridge guards present.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> attack guards with oak staff
+[ DRAWBRIDGE                                             Score: 5  Moves: 29 ]
+The sun is glaring down from high overhead. You attack the  drawbridge guards with the oak staff.   You feint  to the right with it and  then strike to the left,   catching those guards  as they advanced towards you in anticipation of your feinted move.   The guards try to fall back when you change direction,  but you are able to strike swiftly  enough to knock one of the guards unconscious  with a blow to the temple and were able to knock the weapons from the hands of two more of the guards. The drawbridge guards attack you with their pikes and short swords. You currently have 45 Health Points. The drawbridge guards currently have 21 Health Points.
+
+> attack guards with oak staff
+[ DRAWBRIDGE                                             Score: 5  Moves: 30 ]
+The sun is glaring down from high overhead. You attack the  drawbridge guards with the oak staff.   You feint  to the right with it and  then strike to the left,   catching those guards  as they advanced towards you in anticipation of your feinted move.   The guards try to fall back when you change direction,  but you are able to strike swiftly  enough to knock one of the guards unconscious  with a blow to the temple and were able to knock the weapons from the hands of two more of the guards. The drawbridge guards attack you with their pikes and short swords. You currently have 44 Health Points. The drawbridge guards currently have 17 Health Points.
+
+> attack guards with oak staff
+[ DRAWBRIDGE                                             Score: 5  Moves: 31 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.  You strike a  blow to the head of  one guard, then swing the staff around and hit a guard in the opposite direction in the groin.  Both guards fall to the ground clutching their injured body parts. The drawbridge guards attack you with their pikes and short swords. You currently have 43 Health Points. The drawbridge guards currently have 13 Health Points.
+
+> attack guards with oak staff
+[ DRAWBRIDGE                                             Score: 5  Moves: 32 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end. The drawbridge guards attack you with their pikes and short swords. You currently have 42 Health Points. The drawbridge guards currently have 9 Health Points.
+
+> attack guards with oak staff
+[ DRAWBRIDGE                                             Score: 5  Moves: 33 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You first position yourself in the  middle of the  bridge so you will  have maximum room  to maneuver. You start swinging  the staff in a circle at its full length to keep the guards away,  then you select your targets and stab suddenly  at their legs and divert the direction of your blow to strike them either in the head or in the stomach. In either case the guards  go to their knees and are not all that interested in trying to apprehend you. The drawbridge guards attack you with their pikes and short swords. You currently have 41 Health Points. The drawbridge guards currently have 5 Health Points.
+
+> attack guards with oak staff
+[ DRAWBRIDGE                                             Score: 5  Moves: 34 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end. The drawbridge guards attack you with their pikes and short swords. You currently have 40 Health Points. The drawbridge guards currently have 1 Health Points.
+
+> attack guards with oak staff
+[ DRAWBRIDGE                                             Score: 5  Moves: 35 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You attack the drawbridge guards with the oak staff.   You bounce the right end of the staff  off the shoulder of one guard and smash another  guard in the gut with the other end. The drawbridge guards attack you with their pikes and short swords. You currently have 39 Health Points. The drawbridge guards currently have -3 Health Points.
+
+> s
+[ NORTH TOWN GATE                                       Score: 10  Moves: 36 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You have finally  killed the drawbridge guards!!   They will not be stopping or questioning or harassing any more people in this life.
+
+You are standing inside the north gate of Nottingham town,  at the intersection
+of North Street and the only road that leads to Nottingham town and Castle.  To
+the south is the town square,  while North Street  continues to the east and to
+the west.  Directly south of you is a back alley  between two rows of shops and
+stalls used  by the local merchants to sell their wares top the public.   Above
+you are the covered catwalks the guards use for sentry duty.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> e
+[ NORTH STREET                                          Score: 10  Moves: 37 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You are standing near the north wall of Nottingham town, on North Street, which
+continues to the east and west, while to the south is the town square. Directly
+to the south is one of the shops used by local merchants to sell their wares to
+the public.   The gate is to the northwest.   You see a ladder leading up above
+to the covered catwalks the guards use for sentry duty.
+   There is a shiny coin.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+   There is a blind man begging alms from all that pass him by.
+
+> get coin
+[ NORTH STREET                                          Score: 10  Moves: 38 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith. You pick up the shiny coin.
+
+> e
+[ NORTH STREET                                          Score: 10  Moves: 39 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You are standing near the north wall of Nottingham town,  on North Street.   To
+the south is the town square,  while North Street continues  to the east and to
+the  west.  Directly to the  south is an alley  between two rows of  stalls and
+shops used by local merchants to sell their wares to the public.  Above you are
+the covered catwalks the guards use for sentry duty.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> e
+[ NORTH STREET                                          Score: 10  Moves: 40 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You are standing near the north wall of Nottingham town,  on North Street.   To
+the south is the town square,  while North Street continues to the east and  to
+the west.   Directly to the south is the space used by the tinker when he is in
+town hawking  his wares to the public.   Above you are the covered catwalks the
+guards use for sentry duty.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> e
+[ INTERSECTION OF EAST/NORTH STR                        Score: 10  Moves: 41 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You are standing near the north wall of Nottingham town, at the intersection of
+North and East Streets.   North Street goes to the west and East Street goes to
+the south,  continuing to the gate into Nottingham Castle.   To the east is the
+door of a merchants shop.  The town square stretches out to the southwest.  You
+see a ladder leading up above to the covered catwalks the guards use for sentry
+duty.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> e
+[ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 42 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You are standing in the front of a merchants shop.   You see that the north and
+south walls  are hung with  provisions,  weapons and many other  items that are
+both necessary  and useful if you  are to release  the Lady Marion.   The north
+wall of the shop  is the north wall  of the town,  and you can see doors in the
+east and west walls of the shop. The owner of the shop is talking with a couple
+of customers.
+   There are some crossbow darts.
+   There is a spear.
+   There is a sabre.
+   There is a suit of leather armor.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> get darts
+[ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 43 ]
+You pick up the crossbow darts.
+
+> heal healing staff with healing staff
+[ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 44 ]
+Friar Tuck currently has 10 Spell Points. You currently have 47 Health Points. You currently have 19 Strength Points.
+
+> heal healing staff with healing staff
+[ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 45 ]
+Friar Tuck currently has 10 Spell Points. You currently have 55 Health Points. You currently have 21 Strength Points.
+
+> get sabre
+[ FRONT OF MERCHANTS SHOP                               Score: 10  Moves: 46 ]
+Your Health Points have exceeded the maximum and have been reset to 50 points. Your Strength Points have exceeded the maximum and have been reset to 20 points. You pick up the steel sabre.
+
+> w
+[ INTERSECTION OF EAST/NORTH STR                        Score: 10  Moves: 47 ]
+You are standing near the north wall of Nottingham town, at the intersection of
+North and East Streets.   North Street goes to the west and East Street goes to
+the south,  continuing to the gate into Nottingham Castle.   To the east is the
+door of a merchants shop.  The town square stretches out to the southwest.  You
+see a ladder leading up above to the covered catwalks the guards use for sentry
+duty.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> s
+[ EAST STREET                                           Score: 10  Moves: 48 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You are standing in the middle of East Street.   The intersection of  North and
+East Streets  is to the north, with a ladder to the catwalks above beyond that.
+There  is a  door to  a house  of  ill repute  to the east,  while East  Street
+continues south to the gate into Nottingham Castle.   The town Square is to the
+west.   Directly to the west is the space where the tinker parks his wagon when
+he is in town hawking his wares to the public.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> s
+[ EAST STREET                                           Score: 10  Moves: 49 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You are  standing in the  middle of East Street.  East Street  continues to the
+north  towards the town  wall and to  the south  thru the gate into  Nottingham
+Castle.   To the east is a  door leading into a  fletcher's shop , and the town
+square stretches  to the west and south.   Directly to  the west is  one of the
+stalls used by local merchants to sell their wares to the public.  To the south
+you can see Nottingham Castle rising on the hill.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> e
+[ FRONT OF FLETCHER'S SHOP                              Score: 10  Moves: 50 ]
+The sun  casts its  brilliant  afternoon light all  around you as it begins its descent from its zenith.
+
+You have entered the front room of the fletcher's shop.   There is one  doorway
+in the west wall  and one door  in the east wall.  The fletcher is  busy at his
+workbench.  There are several customers waiting for their promised goods.
+   There is a crossbow.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> get crossbow
+[ FRONT OF FLETCHER'S SHOP                              Score: 10  Moves: 51 ]
+You pick up the wooden crossbow.
+
+> e
+[ BACK ROOM OF FLETCHER'S SHOP                          Score: 10  Moves: 52 ]
+You have entered the back room of the fletcher's shop.   There is only one door
+in the west wall.
+   There are some long arrows.
+   There are some crossbow quarrels.
+   There are some short arrows.
+   There is an oak bow.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> get quarrels
+[ BACK ROOM OF FLETCHER'S SHOP                          Score: 10  Moves: 53 ]
+You pick up the crossbow quarrels.
+
+> w
+[ FRONT OF FLETCHER'S SHOP                              Score: 10  Moves: 54 ]
+You have entered the front room of the fletcher's shop.   There is one  doorway
+in the west wall  and one door  in the east wall.  The fletcher is  busy at his
+workbench.  There are several customers waiting for their promised goods.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> w
+[ EAST STREET                                           Score: 10  Moves: 55 ]
+You are  standing in the  middle of East Street.  East Street  continues to the
+north  towards the town  wall and to  the south  thru the gate into  Nottingham
+Castle.   To the east is a  door leading into a  fletcher's shop , and the town
+square stretches  to the west and south.   Directly to  the west is  one of the
+stalls used by local merchants to sell their wares to the public.  To the south
+you can see Nottingham Castle rising on the hill.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> s
+[ EAST STREET                                           Score: 10  Moves: 56 ]
+The sun is creating a vivid sunset as it sets in the west.
+
+You are standing in the middle of East Street outside the gate into  Nottingham
+Castle, which is to the south.  The castle gate is guarded by the Sheriff's men
+who are stopping and questioning everybody who tries to enter the Castle.  East
+Street continues to the north, and the town square is to the west.  Directly to
+the west is the stall where the tax collector collects the taxes imposed by the
+evil King John.  To the east is a doorway leading into a bakery.
+   There are tax guards present.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 57 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 49 Health Points. The tax guards currently have 31 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 58 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 48 Health Points. The tax guards currently have 27 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 59 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 47 Health Points. The tax guards currently have 23 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 60 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 46 Health Points. The tax guards currently have 19 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 61 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 45 Health Points. The tax guards currently have 15 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 62 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 44 Health Points. The tax guards currently have 11 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 63 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 43 Health Points. The tax guards currently have 7 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 64 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 42 Health Points. The tax guards currently have 3 Health Points.
+
+> attack guards with crossbow
+[ EAST STREET                                           Score: 10  Moves: 65 ]
+The sun is creating a vivid sunset as it sets in the west. You attack the tax guards with the crossbow. The tax guards attack you with their pikes and lances. You currently have 41 Health Points. The tax guards currently have -1 Health Points.
+
+> w
+[ STALL AREA                                            Score: 15  Moves: 66 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see. You have finally  killed the  tax guards!!   They will not be able to  warn the castle, or the Sheriff, of your presence in Nottingham.
+
+You are in the  town square and it  stretches around you to the north and west.
+East Street  is to the east,  and Nottingham Castle  rises directly in front of
+you on the hill to the south.   This part of the  town square has an open stall
+set up on it  that the tax collector  uses to  shelter himself  from the fierce
+sun while he robs the people of their hard earned goods and coin.
+   The tax collector is present.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> attack collector with crossbow
+[ STALL AREA                                            Score: 15  Moves: 67 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see. You attack the tax collector with the crossbow.   You nick him in his sword arm but he pulls it out with his other hand as if it had not hurt him at all. The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses. You currently have 37 Health Points. The tax collector currently has 22 Health Points.
+
+> attack collector with crossbow
+[ STALL AREA                                            Score: 15  Moves: 68 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see. You attack the tax collector with the crossbow.   You nick him in his sword arm but he pulls it out with his other hand as if it had not hurt him at all. The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses. You currently have 33 Health Points. The tax collector currently has 14 Health Points.
+
+> attack collector with crossbow
+[ STALL AREA                                            Score: 15  Moves: 69 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see. You attack the tax collector with the crossbow.   You nick him in his sword arm but he pulls it out with his other hand as if it had not hurt him at all. The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses. You currently have 29 Health Points. The tax collector currently has 6 Health Points.
+
+> attack collector with crossbow
+[ STALL AREA                                            Score: 15  Moves: 70 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see. You attack the tax collector with the crossbow.   You nick him in his sword arm but he pulls it out with his other hand as if it had not hurt him at all. The tax collector attacks you with his sabre.  He is quite adept at turning the point of your weapon to avoid being wounded, but you press the attack even more and manage to get through his defenses. You currently have 25 Health Points. The tax collector currently has -2 Health Points.
+
+> e
+[ EAST STREET                                           Score: 20  Moves: 71 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see. You have finally  killed the  tax collector!!   He will  not be taking any more goods or coin from the  poor people of Nottingham,  or any where  else for that matter, in the name of the evil King John!!
+
+You are standing in the middle of East Street outside the gate into  Nottingham
+Castle, which is to the south.  The castle gate is guarded by the Sheriff's men
+who are stopping and questioning everybody who tries to enter the Castle.  East
+Street continues to the north, and the town square is to the west.  Directly to
+the west is the stall where the tax collector collects the taxes imposed by the
+evil King John.  To the east is a doorway leading into a bakery.
+   The bodies of the dead tax guards are laying at your feet.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> sw
+[ GUARD'S DAY ROOM                                      Score: 20  Moves: 72 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see.
+
+You have entered one of the guard rooms of Nottingham Castle.  There are tables
+in the room and weapons and armor hanging on the walls.   There are doorways to
+the south, west and east.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> s
+[ CASTLE COURTYARD                                      Score: 20  Moves: 73 ]
+You are  standing in the  northwest corner of the inner courtyard of Nottingham
+Castle.  The courtyard stretches out to the south and east.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> w
+[ STOREROOM                                             Score: 20  Moves: 74 ]
+Even though  the sun has set,  and the moon has not yet risen,  there is enough light for you to see.
+
+You have  entered a storeroom for  vegetables,  fruits and other foodstuffs for
+the kitchen in the castle.  There is a ladder leading to the floor above in the
+corner of the room.  There is more of the storeroom to the south and an exit
+to the east.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> heal healing staff with healing staff
+[ STOREROOM                                             Score: 20  Moves: 75 ]
+Friar Tuck currently has 10 Spell Points. You currently have 33 Health Points. You currently have 22 Strength Points.
+
+> heal healing staff with healing staff
+[ STOREROOM                                             Score: 20  Moves: 76 ]
+Your Strength Points have exceeded the maximum and have been reset to 20 points. Friar Tuck currently has 10 Spell Points. You currently have 41 Health Points. You currently have 22 Strength Points.
+
+> heal healing staff with healing staff
+[ STOREROOM                                             Score: 20  Moves: 77 ]
+Your Strength Points have exceeded the maximum and have been reset to 20 points. Friar Tuck currently has 10 Spell Points. You currently have 49 Health Points. You currently have 22 Strength Points.
+
+> heal healing staff with healing staff
+[ STOREROOM                                             Score: 20  Moves: 78 ]
+Your Strength Points have exceeded the maximum and have been reset to 20 points. Friar Tuck currently has 10 Spell Points. You currently have 57 Health Points. You currently have 22 Strength Points.
+
+> u
+[ MIDDLE OF KITCHEN                                     Score: 20  Moves: 79 ]
+Your Health Points have exceeded the maximum and have been reset to 50 points. Your Strength Points have exceeded the maximum and have been reset to 20 points.
+
+It is dark. You can't see anything.
+
+> n
+[ NORTH END OF KITCHEN                                  Score: 20  Moves: 80 ]
+It is dark. You can't see anything.
+
+> n
+[ GUARD ROOM                                            Score: 20  Moves: 81 ]
+It is dark. You can't see anything.
+
+> u
+[ FIRST FLOOR NW TOWER                                  Score: 20  Moves: 82 ]
+You are standing in the  first floor room in the northwest  corner tower of the
+castle  battlements.    There is a  ladder leading  to the  floor below  in the
+corner  of the room.   There is also a stairway leading up to the next floor in
+the  northwest  castle tower.   There are windows  in the north and west walls.
+The windows  are too small to fit thru,  even if they  weren't  blocked with an
+intricate pattern of metal bars.   The outside wall drops to the  moat below to
+the north, and to a steep cliff  that drops several thousand feet to the ground
+below the west window.  There are doorways to the east and to the south.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> u
+[ NORTHWEST TOWER - 2nd FLOOR                           Score: 20  Moves: 83 ]
+You are standing in the second floor tower room in the northwest tower.   There
+are windows in the walls in all four directions.   The windows are too small to
+fit thru, even if they weren't blocked with an intricate pattern of metal bars.
+The tower drops to the castle battlements to the east and south, and from there
+to the moat  below to the north.   There is a steep  cliff  that drops  several
+thousand feet  to the ground below the west window.   There is a set  of stairs
+leading both to the floor below and to the floor above.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> u
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 84 ]
+You are standing  in the top floor  tower room  in the northwest tower.   There
+are windows, large enough to fit through, in the walls in all  four directions.
+The tower drops to the castle battlements to the east and south, and from there
+to the moat  below to the north.   There is a  steep cliff  that drops  several
+thousand feet to the ground below the west window.  There is a stairway leading
+to the floor below in the corner.
+   The evil Sheriff of Nottingham is present and waiting for you to make a move.
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 85 ]
+The Sheriff of Nottingham currently has 50 Health Points.
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the upper
+left thigh,  which starts  to bleed slightly from  the wound as  he raises  his
+blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 86 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the upper
+left thigh,  which starts  to bleed slightly from  the wound as  he raises  his
+blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 87 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him  in the left
+arm,  which starts to bleed slightly from the wound as he raises his  blade and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 88 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him  in the left
+arm,  which starts to bleed slightly from the wound as he raises his  blade and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 89 ]
+You fire the crossbow at the Sheriff and you manage to nick him in the stomach,
+which  starts  to bleed  slightly from  the wound as  he raises  his  blade and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 90 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the neck,
+which  starts  to bleed slightly  from the wound  as he  raises his  blade  and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 91 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the upper
+left thigh,  which starts  to bleed slightly from  the wound as  he raises  his
+blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 92 ]
+You fire the crossbow at the Sheriff and you manage to nick him in the stomach,
+which  starts  to bleed  slightly from  the wound as  he raises  his  blade and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> heal healing staff with healing staff
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 93 ]
+Friar Tuck currently has 10 Spell Points. You currently have 34 Health Points. You currently have 22 Strength Points.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 94 ]
+Your Strength Points have exceeded the maximum and have been reset to 20
+points.
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the upper
+left thigh,  which starts  to bleed slightly from  the wound as  he raises  his
+blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 95 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the neck,
+which  starts  to bleed slightly  from the wound  as he  raises his  blade  and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 96 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him  in the left
+arm,  which starts to bleed slightly from the wound as he raises his  blade and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 97 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the neck,
+which  starts  to bleed slightly  from the wound  as he  raises his  blade  and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 98 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the upper
+left thigh,  which starts  to bleed slightly from  the wound as  he raises  his
+blade and attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                           Score: 20  Moves: 99 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the right
+leg,  which starts to bleed slightly from the wound as he raises his blade  and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 100 ]
+The Lady Marion currently has 23 Health Points.
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the neck,
+which  starts  to bleed slightly  from the wound  as he  raises his  blade  and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 101 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the neck,
+which  starts  to bleed slightly  from the wound  as he  raises his  blade  and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+The sheriff seems to be getting angrier.
+
+> attack sheriff with crossbow
+[ NORTHWEST TOWER - TOP FLOOR                          Score: 20  Moves: 102 ]
+You fire the  crossbow at the  Sheriff and you  manage to nick him in the right
+leg,  which starts to bleed slightly from the wound as he raises his blade  and
+attacks you back.
+The Sheriff  attacks you with his long sword!   He is quite adept  at using the
+weapon to both  defend himself as well  as being quite able to press the attack
+back upon  you.    You are worried that  you do not have   the necessary skills
+to defeat a swordsman of equal or better ability, such as the Sheriff.
+The sheriff seems to be getting angrier.
+
+> look
+[ NORTHWEST TOWER - TOP FLOOR                          Score: 45  Moves: 103 ]
+You have finally  killed the  Sheriff of Nottingham!!   He will  not be  of any further use to the evil King John!
+
+You are standing  in the top floor  tower room  in the northwest tower.   There
+are windows, large enough to fit through, in the walls in all  four directions.
+The tower drops to the castle battlements to the east and south, and from there
+to the moat  below to the north.   There is a  steep cliff  that drops  several
+thousand feet to the ground below the west window.  There is a stairway leading
+to the floor below in the corner.
+   The Sheriff is laying dead on the floor.
+      There is a large ring of keys. ( in the sheriff's belt)
+   Little John is curious as to what you are going to do next.
+   Friar Tuck is struggling to keep up with you.
 
 > 
 <end of input>

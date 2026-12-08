@@ -1,4 +1,4 @@
-# Oceana: full route to the winning ending (295/300).
+# Oceana: full route to the winning ending (300/300).
 
 wear scuba gear
 open outer door
@@ -132,6 +132,9 @@ s
 s
 push two button
 n
+put yellow card in yellow slot
+nw
+se
 ne
 ne
 se
@@ -259,7 +262,6 @@ e
 n
 e
 s
-drop yellow card
 drop red card
 drop pink key
 drop sphere

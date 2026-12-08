@@ -72,8 +72,12 @@ It is dark. You can't see anything.
 [ Storage Closet                                          Score: 0  Moves: 4 ]
 You pick up the dim bulb.
 
+> turn on bulb
+[ Storage Closet                                          Score: 0  Moves: 5 ]
+The bulb is now on.
+
 > w
-[ In the Balcony                                          Score: 0  Moves: 5 ]
+[ In the Balcony                                          Score: 0  Moves: 6 ]
 You find yourself in the balcony.  You look down over the railing to the North,
 and see the entire audience and stage apron area.  There is no one in sight and
 no sign of any activity.  Looking around, you see a staircase to the West and a
@@ -82,70 +86,3128 @@ small storage closet to the East with a switch just inside the door.
    A wad of chewing gum is stuck to the bottom of the seat.
 
 > w
-[ Top of Grand Staircase                                  Score: 0  Moves: 6 ]
+[ Top of Grand Staircase                                  Score: 0  Moves: 7 ]
 You are standing at the top of a gently curving staircase leading down to the lobby.  You see a small balcony to the East.
 
 > d
-[ Lobby                                                   Score: 0  Moves: 7 ]
+[ Lobby                                                   Score: 0  Moves: 8 ]
 At the West end of the lobby, there is a grand stairway leading upward and a
 doorway to the South.  You also see the snackbar to the West.
    There is a restroom door to the South.
 
 > e
-[ In the Lobby                                            Score: 0  Moves: 8 ]
+[ In the Lobby                                            Score: 0  Moves: 9 ]
+Suddenly, a wispy figure materializes before you dressed entirely in tatters and rags. He whispers hoarsely, "Kind and just soul, I am the poor author of this game.  Did you know that $5.00 could feed me and my two starving children for a week?  And my dog could afford the operation?"  With that he limps away and dissipates before your generous eyes.  (Nudge, nudge.)
+
 The East end of the Lobby opens to the foyer.  You see the courtesy area to the
 North and a doorway to the South.
    The door to the South is locked
 
 > n
-[ Courtesy Area                                           Score: 0  Moves: 9 ]
-Suddenly, a wispy figure materializes before you dressed entirely in tatters and rags. He whispers hoarsely, "Kind and just soul, I am the poor author of this game.  Did you know that $5.00 could feed me and my two starving children for a week?  And my dog could afford the operation?"  With that he limps away and dissipates before your generous eyes.  (Nudge, nudge.)
-
+[ Courtesy Area                                          Score: 0  Moves: 10 ]
 You are at the lobby courtesy area.  The auditorium is to the North.
    The well-appointed courtesy desk stands by the wall.
 
 > n
-[ Center of Audience                                     Score: 0  Moves: 10 ]
+[ Center of Audience                                     Score: 0  Moves: 11 ]
 You are now in a middle-ish aisle in the audience area.
    You see a small scrap of parchment with a secret written on it. ( on seat 86
 )
 
 > n
-[ Front Row of Audience                                  Score: 0  Moves: 11 ]
+[ Front Row of Audience                                  Score: 0  Moves: 12 ]
 From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
 
 > e
-[ By Stairs                                              Score: 0  Moves: 12 ]
+[ By Stairs                                              Score: 0  Moves: 13 ]
 You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
 
 > u
-[ North End of Hall                                      Score: 0  Moves: 13 ]
+[ North End of Hall                                      Score: 0  Moves: 14 ]
 You stand next to the top of a stairway.  Looking North, you see a pair of completely unmarked sliding doors standing open.
 
 > s
-[ South end of Hall                                      Score: 0  Moves: 14 ]
+[ South end of Hall                                      Score: 0  Moves: 15 ]
 At the South end of the hall you find doorways to the East and West.  The one
 to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is
 labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
    A packrat has emerged from a crack in the wall
 
-> e
-[ Pun Closet                                             Score: 0  Moves: 15 ]
-It is dark. You can't see anything.
+> give paper to packrat
+[ South end of Hall                                    Score: 100  Moves: 16 ]
+The packrat carefully inspects the PAPER that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
 
-> turn on switch
-[ Pun Closet                                             Score: 0  Moves: 16 ]
-The switch is now on.
+At the South end of the hall you find doorways to the East and West.  The one
+to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is
+labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+   A single "one size fits all" roller skate is sitting there.
+
+> get skate
+[ South end of Hall                                    Score: 100  Moves: 17 ]
+You pick up the roller skate.
+
+> e
+[ Pun Closet                                           Score: 100  Moves: 18 ]
+You are in the closet.
+   A spear stands in a corner of the closet.
 
 > shake spear
-[ Pun Closet                                           Score: 100  Moves: 17 ]
+[ Pun Closet                                           Score: 200  Moves: 19 ]
 The PUN is the lowest form of humor (unless YOU think of it first).  In protest the packrat jumps out of a hole and replaces the spear with a bucket.
 
 You are in the closet.
    There is that famous old oaken bucket
 
-> score
-You have earned 0 BONUS POINTS out of a possible 22,000 Your score is 100 (out of 19900 possible). You have visited 13 locations (out of 117 in the game)
+> get bucket
+[ Pun Closet                                           Score: 200  Moves: 20 ]
+You pick up the oaken bucket.
 
-> 
+> w
+[ South end of Hall                                    Score: 200  Moves: 21 ]
+At the South end of the hall you find doorways to the East and West.  The one to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+
+> w
+[ Lighting Booth                                       Score: 200  Moves: 22 ]
+Here, the stage lighting and effects are controlled.  Doors lead East & West.
+   An ominous red button is at eye level on the wall
+
+> push button
+[ Lighting Booth                                       Score: 200  Moves: 23 ]
+A muffled noise catches your attention.  Peering through the double glass window past the audience, you see the stage curtain starting to move.  It rises, revealing the stage area.  You can see light filtering down from somewhere above, and can barely make out some sort of objects.
+
+> e
+[ South end of Hall                                    Score: 200  Moves: 24 ]
+At the South end of the hall you find doorways to the East and West.  The one to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+
+> n
+[ North End of Hall                                    Score: 200  Moves: 25 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of completely unmarked sliding doors standing open.
+
+> d
+[ By Stairs                                            Score: 200  Moves: 26 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> w
+[ Front Row of Audience                                Score: 200  Moves: 27 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> s
+[ Center of Audience                                   Score: 200  Moves: 28 ]
+You are now in a middle-ish aisle in the audience area.
+   You see a small scrap of parchment with a secret written on it. ( on seat 86
+)
+
+> s
+[ Courtesy Area                                        Score: 200  Moves: 29 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> s
+[ In the Lobby                                         Score: 200  Moves: 30 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> w
+[ Lobby                                                Score: 200  Moves: 31 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> s
+[ Rest Room                                            Score: 200  Moves: 32 ]
+This is another restroom like all the others you've seen.  I'll spare you the
+colorful description except to mention that someone has scratched, "KEEP
+SECRETS UNDER YOUR HAT" on the wall.
+   There is a paperback book with the cover torn off ( on the sink )
+
+> get paperback
+[ Rest Room                                            Score: 200  Moves: 33 ]
+You pick up the paperback book.
+
+> n
+[ Lobby                                                Score: 200  Moves: 34 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> e
+[ In the Lobby                                         Score: 200  Moves: 35 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> e
+[ Foyer                                                Score: 200  Moves: 36 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+> e
+[ East End of the Foyer                                Score: 200  Moves: 37 ]
+You see an open Dutch door to the North and other doors across the room to the South and Southwest.
+
+> n
+[ Coat Room                                            Score: 200  Moves: 38 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+
+> pull coat
+[ Store Room                                           Score: 200  Moves: 39 ]
+A gentle tug causes the coat to slip slightly to one side.  Through the eruption of moths you see that the coat is covering a doorway North.  Pushing the coat to the side like a drape, you go through.
+
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+
+> n
+[ Closet                                               Score: 200  Moves: 40 ]
+This looks about like your typical closet (minus the coat hangers).
+   A packrat has emerged from a crack in the wall
+
+> give paperback to packrat
+[ Closet                                               Score: 300  Moves: 41 ]
+The packrat carefully inspects the PAPERBACK that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+This looks about like your typical closet (minus the coat hangers).
+   There is a plain living room lamp.
+
+> get lamp
+
+[ Closet                                               Score: 300  Moves: 42 ]
+Sorry about that, I was just fiddling around with one of your RAM chips and I think I accidently threw a DIP switch.  I'll see if I can fix it... OK. Everythink is bAc╔k to nornal no w.  You can co&tinue wiΦth the Game.
+
+This looks about like your typical closet (minus the coat hangers).
+   There is a plain living room lamp.
+You pick up the old lamp.
+
+> push lamp
+[ Closet                                               Score: 400  Moves: 43 ]
+What a CORN BALL thing to do!  What a simple-minded, hair-brained...
+Wait a minute, a wisp of vapor is starting to come out of the lamp cord.
+Either there's going to be a fire or...  Suddenly, with three small puffs of
+smoke a genie appears before you, dressed in what would be the traditional
+costume if he weren't wearing it all - even the pointy little shoes -
+backwards.  Clearing his throat, he focuses his purple eyes on you and says,
+"I'm late for an appointment at the REGEN MOOR, but I'll be     \      /
+back later to GET my three wishes."  Try to stay alive till    -->POOF<--
+then.  With that, he vanishes in a cloud of very green smoke.   /      \
+
+> light lamp
+[ Closet                                               Score: 400  Moves: 44 ]
+Finding a convenient wall outlet, you plug the lamp in and switch it on.
+
+The lamp is now lit.
+
+> s
+[ Store Room                                           Score: 400  Moves: 45 ]
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+
+> d
+[ Boiler Room Entrance                                 Score: 400  Moves: 46 ]
+Reaching the bottom of the stairs, you can see something massive to the West.
+
+> w
+[ By the Boiler                                        Score: 400  Moves: 47 ]
+You squeeze past the gently hissing boiler.  There is a maintenance walkway
+that runs beside the boiler toward the North.  Stairs are to the East.
+   The boiler knocks and pounds - small jets of steam hiss from the seams.
+     The corroded safety valve spurts like a steam calliope. ( on top the boiler
+)
+
+> n
+[ North Side of the Boiler                             Score: 400  Moves: 48 ]
+Squeezing along between the boiler and the wall you come across a room to the North labelled "HOMONYM CLOSET"
+
+> n
+[ Homonym Closet                                       Score: 400  Moves: 49 ]
+You are in the homonym closet.
+   There is Merry Mary
+
+> marry mary
+[ Homonym Closet                                       Score: 500  Moves: 50 ]
+She barks out a laugh then hands you a small object saying, "It was a dumb joke, but take my Pluto, please."  With that she seems to melt away into the shadows, leaving you with a small statue and the funny feeling that your grammatical sensibilities have been offended.  (Mine certainly were.)
+
+> i
+[i -> inventory]
+[ Homonym Closet                                       Score: 500  Moves: 51 ]
+You're carrying:
+   dim bulb (Providing light)
+   roller skate
+   old lamp (Providing light)
+   oaken bucket
+   plaster pluto
+You're wearing:
+   pocket pager ( on your belt )
+
+> s
+[ North Side of the Boiler                             Score: 500  Moves: 52 ]
+Squeezing along between the boiler and the wall you come across a room to the North labelled "HOMONYM CLOSET"
+
+> s
+[ By the Boiler                                        Score: 500  Moves: 53 ]
+You squeeze past the gently hissing boiler.  There is a maintenance walkway
+that runs beside the boiler toward the North.  Stairs are to the East.
+   The boiler knocks and pounds - small jets of steam hiss from the seams.
+     The corroded safety valve spurts like a steam calliope. ( on top the boiler
+)
+
+> e
+[ Boiler Room Entrance                                 Score: 500  Moves: 54 ]
+Reaching the bottom of the stairs, you can see something massive to the West.
+
+> u
+[ Store Room                                           Score: 500  Moves: 55 ]
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+
+> s
+[ Coat Room                                            Score: 500  Moves: 56 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+
+> s
+[ East End of the Foyer                                Score: 500  Moves: 57 ]
+You see an open Dutch door to the North and other doors across the room to the South and Southwest.
+
+> w
+[ Foyer                                                Score: 500  Moves: 58 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+> w
+[ In the Lobby                                         Score: 500  Moves: 59 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> n
+[ Courtesy Area                                        Score: 500  Moves: 60 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> n
+[ Center of Audience                                   Score: 500  Moves: 61 ]
+You are now in a middle-ish aisle in the audience area.
+   You see a small scrap of parchment with a secret written on it. ( on seat 86
+)
+
+> n
+[ Front Row of Audience                                Score: 500  Moves: 62 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> e
+[ By Stairs                                            Score: 500  Moves: 63 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> n
+[ Stage Apron                                          Score: 500  Moves: 64 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> n
+[ Down-Center                                          Score: 500  Moves: 65 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> w
+[ Down-Right                                           Score: 500  Moves: 66 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+
+> w
+[ Bottom of Stairwell                                  Score: 500  Moves: 67 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> u
+[ Hall                                                 Score: 500  Moves: 68 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> e
+[ At a Turn in the Hall                                Score: 500  Moves: 69 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> n
+[ Green Room                                           Score: 500  Moves: 70 ]
+As you enter the room, you notice your old friend, the genie, snoozing in the corner.  At the sound of your footsteps, he stirs and groggily undergoes three quick transmutations.  Finally settling on a solid form, he rubs his eyes and says, "For my first wish, I want something to WEAR."
+
+You have found the "Green Room" - the lounge where actors wait between scenes.
+   The genie stands in a cloud of greasy smoke.
+
+> give skate to genie
+[ Green Room                                           Score: 600  Moves: 71 ]
+With a semi-logical motion, the genie turns the SKATE inside-out, handing you a medium rare STEAK, saying, "Eat up, then meet me at the CLAWKAT with a TRACE."
+
+You have found the "Green Room" - the lounge where actors wait between scenes.
+
+> eat steak
+[ Green Room                                           Score: 600  Moves: 72 ]
+Despite your best intentions, you wolf down the entire steak in only 4-1/3 bites.  Then you notice the fortune cookie that came with it.
+
+> read fortune
+[ Green Room                                           Score: 600  Moves: 73 ]
+You don't see any fortune here.
+
+> s
+[ At a Turn in the Hall                                Score: 600  Moves: 74 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> w
+[ Hall                                                 Score: 600  Moves: 75 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> s
+[ Men's Dressing Room                                  Score: 600  Moves: 76 ]
+You find yourself in the men's dressing room.
+   There is a dressing table against the wall
+     There is a small drawer ( in the dressing table)
+
+> open drawer
+[ Men's Dressing Room                                  Score: 600  Moves: 77 ]
+You have opened the drawer.
+Inside, you see the following:
+   There is a kit of heavy stage makeup
+
+> get makeup
+[ Men's Dressing Room                                  Score: 600  Moves: 78 ]
+You pick up the stage makeup.
+
+> n
+[ Hall                                                 Score: 600  Moves: 79 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> e
+[ At a Turn in the Hall                                Score: 600  Moves: 80 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> s
+[ In The Hall                                          Score: 600  Moves: 81 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> w
+[ Prop Loft                                            Score: 600  Moves: 82 ]
+Suddenly, a wispy figure materializes before you in opera cloak and top hat. Doffing the hat in a sweeping bow, he whispers hoarsely, "Good evening.  I am the ghost that haunts this theater.  I actually have no part in this game, but I felt you would be disappointed were I not to put in an appearance or two." With that he stands up and dissipates before your incredulous eyes.
+
+Looking around, you see that this is where props (items small enough to be
+carried around on stage - guns, books, pencils, etc.) are stored.
+   An oddly decorated magicians table sits in the corner
+   There is a very convincing 24 carat ring. ( hanging on a wall peg)
+
+> get ring
+[ Prop Loft                                            Score: 600  Moves: 83 ]
+You pick up the solitaire ring.
+
+> e
+[ In The Hall                                          Score: 600  Moves: 84 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> s
+[ Costume Loft                                         Score: 600  Moves: 85 ]
+Garment racks line the walls.  There is a definite smell of well worn clothing.
+   A name brand SCUBA suit lies dripping ( on the floor )
+
+> get suit
+[ Costume Loft                                         Score: 600  Moves: 86 ]
+You pick up the scuba suit.
+
+> n
+[ In The Hall                                          Score: 600  Moves: 87 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> u
+[ On a Catwalk                                         Score: 600  Moves: 88 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> e
+[ Middle of the Catwalk                                Score: 600  Moves: 89 ]
+The catwalk continues West and East. The boards creak under your feet.  Looking down, you see a dangerous SAG.
+
+> e
+[ East End of Catwalk                                  Score: 600  Moves: 90 ]
+At the East end of the catwalk you find a short ladder leading up to the roof.
+
+> u
+[ South Edge of Roof                                   Score: 600  Moves: 91 ]
+The afternoon sun bakes the theater roof.  Looking over the sides, you see
+nothing but deserted streets in all directions.  There is an open hatchway.
+   You see a rainsoaked page from some book lying on the roof.
+
+> get page
+[ South Edge of Roof                                   Score: 600  Moves: 92 ]
+You can't pick the page up.
+
+> n
+[ On the Roof                                          Score: 600  Moves: 93 ]
+You have come to the Northern edge of the roof.  Most of the way to the North
+is blocked by the wall that encloses the high flyloft over the main stage area.
+There is a short set of steps (also North) that lead to a narrow upper roof.
+   There is a heavy packing crate
+
+> n
+[ Upper Roof                                           Score: 600  Moves: 94 ]
+You've reached the roof over the wings.  The hot sun makes you neck prickly.
+You see the top of an air shaft with a ladder leading down.
+   There is a double-hung casement window in the wall to the West.
+   A packrat has emerged from a crack in the wall
+
+> give suit to packrat
+[ Upper Roof                                           Score: 700  Moves: 95 ]
+The packrat carefully inspects the SUIT that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+You've reached the roof over the wings.  The hot sun makes you neck prickly.
+You see the top of an air shaft with a ladder leading down.
+   There is a double-hung casement window in the wall to the West.
+   There is nice E flat valve trumpet
+
+> get trumpet
+[ Upper Roof                                           Score: 700  Moves: 96 ]
+You pick up the valve trumpet.
+
+> s
+[ On the Roof                                          Score: 700  Moves: 97 ]
+You have come to the Northern edge of the roof.  Most of the way to the North
+is blocked by the wall that encloses the high flyloft over the main stage area.
+There is a short set of steps (also North) that lead to a narrow upper roof.
+   There is a heavy packing crate
+
+> get crate
+[ On the Roof                                          Score: 700  Moves: 98 ]
+You pick up the packing crate.
+
+> s
+[ South Edge of Roof                                   Score: 700  Moves: 99 ]
+The afternoon sun bakes the theater roof.  Looking over the sides, you see
+nothing but deserted streets in all directions.  There is an open hatchway.
+   You see a rainsoaked page from some book lying on the roof.
+
+> d
+[ East End of Catwalk                                 Score: 700  Moves: 100 ]
+At the East end of the catwalk you find a short ladder leading up to the roof.
+
+> w
+[ East End of Catwalk                                 Score: 700  Moves: 101 ]
+Starting across the catwalk, you notice a familiar smell.  Whirling around, you see the genie splashing CAMEL #5 cologne under his red white and blue arms. Rebuttoning his shirt, he says, "I've taken a liking to you, so tell you what - drop what you're doing and bring me something to PLAY for my second wish and you may live long enough to have the honor of granting my third wish some day."
+
+> drop crate
+[ East End of Catwalk                                 Score: 700  Moves: 102 ]
+You drop the crate.
+
+> w
+[ Middle of the Catwalk                               Score: 700  Moves: 103 ]
+The catwalk continues West and East. The boards creak under your feet.  Looking down, you see a dangerous SAG.
+
+> w
+[ On a Catwalk                                        Score: 700  Moves: 104 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> d
+[ In The Hall                                         Score: 700  Moves: 105 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> n
+[ At a Turn in the Hall                               Score: 700  Moves: 106 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> w
+[ Hall                                                Score: 700  Moves: 107 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> d
+[ Bottom of Stairwell                                 Score: 700  Moves: 108 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> e
+[ Down-Right                                          Score: 700  Moves: 109 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+
+> ne
+[ Center-Stage                                        Score: 700  Moves: 110 ]
+The center of the vast open stage area is strangely silent.  It almost seems you can hear faint echoes of past performers.  There is an elevator built into the stage floor.  Luckily it is in the "UP" position now.
+
+> d
+[ Stage Elevator                                      Score: 700  Moves: 111 ]
+The stage elevator is now at the basement level and opens to the East.
+
+> e
+[ Library                                             Score: 700  Moves: 112 ]
+You find yourself in the library.  The shelves are mostly empty now.  The stage
+elevator is in a small alcove to the West and a short passage is to the South.
+   There is a very thin music book ( on the east shelf )
+
+> s
+[ Music Room                                          Score: 700  Moves: 113 ]
+Looking around, you see that the room is bare.  You see the Library North
+   There are sliding elevator doors on the East wall
+   There is a locked door on the West wall.
+
+> open doors
+[ Music Room                                          Score: 700  Moves: 114 ]
+You manage to pry the doors open, breaking only one fingernail in the process.
+
+> e
+[ Bottom of Elevator Shaft                            Score: 700  Moves: 115 ]
+As you walk through, the doors slide closed behind you.
+
+You find yourself at the bottom of an elevator shaft.  You can see light coming
+through the gap between the doors to the West.  Looking up you can barely see
+light filtering through another set of open doors two floors above.
+   The frayed elevator cable hangs just out of your reach.
+   A packrat has emerged from a crack in the wall
+
+> give cookie to packrat
+[ Bottom of Elevator Shaft                            Score: 800  Moves: 116 ]
+The packrat carefully inspects the COOKIE that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+You find yourself at the bottom of an elevator shaft.  You can see light coming
+through the gap between the doors to the West.  Looking up you can barely see
+light filtering through another set of open doors two floors above.
+   A battered bugle is lying there.
+   The frayed elevator cable hangs just out of your reach.
+
+> get bugle
+[ Bottom of Elevator Shaft                            Score: 800  Moves: 117 ]
+You pick up the battered bugle.
+
+> open doors
+[ Bottom of Elevator Shaft                            Score: 800  Moves: 118 ]
+You manage to pry the doors open, breaking only one fingernail in the process.
+
+> w
+[ Music Room                                          Score: 800  Moves: 119 ]
+As you walk through, the doors slide closed behind you.
+
+Looking around, you see that the room is bare.  You see the Library North
+   There are sliding elevator doors on the East wall
+   There is a locked door on the West wall.
+
+> n
+[ Library                                             Score: 800  Moves: 120 ]
+You find yourself in the library.  The shelves are mostly empty now.  The stage
+elevator is in a small alcove to the West and a short passage is to the South.
+   There is a very thin music book ( on the east shelf )
+
+> w
+[ Stage Elevator                                      Score: 800  Moves: 121 ]
+The stage elevator is now at the basement level and opens to the East.
+
+> u
+[ Center-Stage                                        Score: 800  Moves: 122 ]
+The center of the vast open stage area is strangely silent.  It almost seems you can hear faint echoes of past performers.  There is an elevator built into the stage floor.  Luckily it is in the "UP" position now.
+
+> sw
+[ Down-Right                                          Score: 800  Moves: 123 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+
+> w
+[ Bottom of Stairwell                                 Score: 800  Moves: 124 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> u
+[ Hall                                                Score: 800  Moves: 125 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> e
+[ At a Turn in the Hall                               Score: 800  Moves: 126 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> s
+[ In The Hall                                         Score: 800  Moves: 127 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> u
+[ On a Catwalk                                        Score: 800  Moves: 128 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> e
+[ Middle of the Catwalk                               Score: 800  Moves: 129 ]
+The catwalk continues West and East. The boards creak under your feet.  Looking down, you see a dangerous SAG.
+
+> e
+[ East End of Catwalk                                 Score: 800  Moves: 130 ]
+At the East end of the catwalk you find a short ladder leading up to the roof.
+   There is a heavy packing crate
+   The genie is hanging from the rafters ahead
+
+> give bugle to genie
+[ East End of Catwalk                                 Score: 900  Moves: 131 ]
+Nonchalantly taking the BUGLE, he reaches his arm into the bell and then yanks.  The instrument seems to twist back into itself and spiral into - nothing.  Winking his eye, he again vanishes.
+
+At the East end of the catwalk you find a short ladder leading up to the roof.
+   There is a heavy packing crate
+
+> get crate
+[ East End of Catwalk                                 Score: 900  Moves: 132 ]
+You pick up the packing crate.
+
+> w
+[ Middle of Catwalk                                   Score: 900  Moves: 133 ]
+The catwalk continues West and East.  There is a firm BULGE in the boards, and a mysterious wisp of GAS just dissipating above.
+
+> w
+[ On a Catwalk                                        Score: 900  Moves: 134 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> d
+[ In The Hall                                         Score: 900  Moves: 135 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> n
+[ At a Turn in the Hall                               Score: 900  Moves: 136 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> w
+[ Hall                                                Score: 900  Moves: 137 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> d
+[ Bottom of Stairwell                                 Score: 900  Moves: 138 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> e
+[ Down-Right                                          Score: 900  Moves: 139 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+
+> ne
+[ Center-Stage                                        Score: 900  Moves: 140 ]
+The center of the vast open stage area is strangely silent.  It almost seems you can hear faint echoes of past performers.  There is an elevator built into the stage floor.  Luckily it is in the "UP" position now.
+
+> nw
+[ Corner of Offstage Area                             Score: 900  Moves: 141 ]
+In the Corner of the offstage area, you see the top of an old wooden stairway.
+
+> d
+[ Little Room                                         Score: 900  Moves: 142 ]
+At the bottom of a stairway you see a doorway West and some smudged graffiti on the wall: "GLASS CUTS DIAMOND" and "DYSLEXICS OF THE WORLD, UNTIE!".
+
+> w
+[ Carpenter Shop                                      Score: 900  Moves: 143 ]
+There are small piles of sawdust in the corners.  You see a door to the East.
+   A hardened steel chain has one end built into the concrete wall.
+   There is an iron crowbar ( chained to the wall )
+   A gouged and battered woodworking table is against the Wall.
+
+> open crate with crowbar
+[ Carpenter Shop                                     Score: 1000  Moves: 144 ]
+You pound and jab at the lid until it finally loosens, then you push it aside.
+
+There are small piles of sawdust in the corners.  You see a door to the East.
+   A hardened steel chain has one end built into the concrete wall.
+   There is an iron crowbar ( chained to the wall )
+   A gouged and battered woodworking table is against the Wall.
+
+> put pluto in crate
+[ Carpenter Shop                                     Score: 1100  Moves: 145 ]
+Even with the lid open, dropping the statue causes it to shatter, but the impact dislodges a piece of paper that you overlooked before.  By the way, that statue was a Roman GOD, not Mickey Mouse's DOG.  (You dyslexic or anagramatic?)
+
+> get multiplication table
+[ Carpenter Shop                                     Score: 1100  Moves: 146 ]
+Try as you might, you cannot dislodge the piece of paper from deep within the crate.  Slowly and methodically, you start prying and pounding at the sides until you have finally reduced it to a pile of splintered lumber.  You throw the scrap wood into a corner and take the paper.
+
+> s
+[ South Side of Shop                                 Score: 1100  Moves: 147 ]
+You see high shelves with unfinished repair projects and a storage room South.
+   A violin sits on the shelf waiting for its broken bridge to be repaired.
+
+> s
+[ Storage Room                                       Score: 1100  Moves: 148 ]
+You step into a storage room.  Small, useless scraps of wood and old hardware
+are lying about.  A plank sits atop a particularly unstable pile of clutter.
+   It would turn the tables for you to get that plank down (and vice versa).
+
+> turn table
+[ Storage Room                                       Score: 1200  Moves: 149 ]
+Standing at a safe distance, you direct a gentle breeze from the twirling sheet of paper toward the stack of junk.  An ominous rumble builds until, in a spray of hardware and plumbing supplies, the plank comes thundering toward you.  You stumble back till your shoulders bang against the wall.  Just as the tidal wave reaches your feet, it plays out and the plank comes to rest against your shin.
+
+The storage room floor is a disaster.  Junk and clutter lie everywhere.
+   There is a 12 foot plank ( at your feet )
+
+> get plank
+[ Storage Room                                       Score: 1200  Moves: 150 ]
+You pick up the sturdy plank.
+
+> n
+[ South Side of Shop                                 Score: 1200  Moves: 151 ]
+You see high shelves with unfinished repair projects and a storage room South.
+   A violin sits on the shelf waiting for its broken bridge to be repaired.
+
+> n
+[ Carpenter Shop                                     Score: 1200  Moves: 152 ]
+There are small piles of sawdust in the corners.  You see a door to the East.
+   A hardened steel chain has one end built into the concrete wall.
+   There is an iron crowbar ( chained to the wall )
+   A gouged and battered woodworking table is against the Wall.
+
+> e
+[ Little Room                                        Score: 1200  Moves: 153 ]
+At the bottom of a stairway you see a doorway West and some smudged graffiti on the wall: "GLASS CUTS DIAMOND" and "DYSLEXICS OF THE WORLD, UNTIE!".
+
+> u
+[ Corner of Offstage Area                            Score: 1200  Moves: 154 ]
+In the Corner of the offstage area, you see the top of an old wooden stairway.
+
+> se
+[ Center-Stage                                       Score: 1200  Moves: 155 ]
+The center of the vast open stage area is strangely silent.  It almost seems you can hear faint echoes of past performers.  There is an elevator built into the stage floor.  Luckily it is in the "UP" position now.
+
+> se
+[ Down-Left                                          Score: 1200  Moves: 156 ]
+Near the stage-left proscenium arch you notice something dark about the floor. Looking down, you see that it is a trap door - an OPEN trap door.
+
+> d
+[ A Narrow Passage                                   Score: 1200  Moves: 157 ]
+Excuse me, but your pager is beeping.
+
+You have come to a narrow passageway with a ladder leading up to the stage and a crawl way through to a slightly less cramped area to the West.
+
+> w
+[ Organ Room                                         Score: 1200  Moves: 158 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+
+> 4
+[ Orchestra Pit                                      Score: 1300  Moves: 159 ]
+As your fingers touch the organ stop labelled "4", you hear a scraping sound behind you.  Twisting around on the organ bench you see that a small panel has opened in the wall behind you and is already starting to re-close.  Hastily you turn to vault over the bench but only succeed in falling in a heap, jamming your head between the wall and the almost-closed panel.  This, however, stops its forward motion allowing you to pry it back enough to free your bruised scalp and crawl unceremoniously through before it once more hisses shut.
+
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+
+> w
+[ Secret Place                                       Score: 1300  Moves: 160 ]
+You arrive at a small cranny (or is it a nook?  I never know) at the West side
+of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking
+into it, you see nothing and decide it must be some sort of electric eye.
+   A packrat has emerged from a crack in the wall
+
+> remove pager
+[ Secret Place                                       Score: 1300  Moves: 161 ]
+You take off the pager.
+
+> give pager to packrat
+[ Secret Place                                       Score: 1400  Moves: 162 ]
+The packrat carefully inspects the PAGER that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+You arrive at a small cranny (or is it a nook?  I never know) at the West side
+of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking
+into it, you see nothing and decide it must be some sort of electric eye.
+   A pointed blue hat sits there
+
+> get hat
+[ Secret Place                                       Score: 1400  Moves: 163 ]
+You pick up the pointed hat.
+
+> wear hat
+[ Secret Place                                       Score: 1400  Moves: 164 ]
+You put on the hat.
+
+> e
+[ Orchestra Pit                                      Score: 1400  Moves: 165 ]
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+
+> n
+[ Organ Room                                         Score: 1400  Moves: 166 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+
+> e
+[ A Narrow Passage                                   Score: 1400  Moves: 167 ]
+You have come to a narrow passageway with a ladder leading up to the stage and a crawl way through to a slightly less cramped area to the West.
+
+> u
+[ Down-Left                                          Score: 1400  Moves: 168 ]
+Near the stage-left proscenium arch you notice something dark about the floor. Looking down, you see that it is a trap door - an OPEN trap door.
+
+> s
+[ Stage Apron                                        Score: 1400  Moves: 169 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> e
+[ By Stairs                                          Score: 1400  Moves: 170 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> w
+[ Front Row of Audience                              Score: 1400  Moves: 171 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> s
+[ Center of Audience                                 Score: 1400  Moves: 172 ]
+You are now in a middle-ish aisle in the audience area.
+   You see a small scrap of parchment with a secret written on it. ( on seat 86
+)
+
+> get secret
+[ Center of Audience                                 Score: 1400  Moves: 173 ]
+You pick up the dark secret.
+
+> put secret on hat
+[ Center of Audience                                 Score: 1400  Moves: 174 ]
+You lay the secret on your cute little bald spot, then cover it with the hat.
+
+> n
+[ Front Row of Audience                              Score: 1400  Moves: 175 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> e
+[ By Stairs                                          Score: 1400  Moves: 176 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> n
+[ Stage Apron                                        Score: 1400  Moves: 177 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> n
+[ Down-Center                                        Score: 1400  Moves: 178 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> e
+[ Down-Left                                          Score: 1400  Moves: 179 ]
+Near the stage-left proscenium arch you notice something dark about the floor. Looking down, you see that it is a trap door - an OPEN trap door.
+
+> d
+[ A Narrow Passage                                   Score: 1400  Moves: 180 ]
+You have come to a narrow passageway with a ladder leading up to the stage and a crawl way through to a slightly less cramped area to the West.
+
+> w
+[ Organ Room                                         Score: 1400  Moves: 181 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+
+> 4
+[ Orchestra Pit                                      Score: 1400  Moves: 182 ]
+As your fingers touch the organ stop labelled "4", you hear a scraping sound behind you.  Twisting around on the organ bench you see that a small panel has opened in the wall behind you and is already starting to re-close.  Hastily you turn to vault over the bench but only succeed in falling in a heap, jamming your head between the wall and the almost-closed panel.  This, however, stops its forward motion allowing you to pry it back enough to free your bruised scalp and crawl unceremoniously through before it once more hisses shut.
+
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+
+> w
+[ Secret Place                                       Score: 1400  Moves: 183 ]
+Suddenly, a wispy figure materializes before you in opera cloak and top hat. Doffing the hat in a sweeping bow, he whispers hoarsely, "Good evening.  I am the ghost that haunts this theater.  I actually have no part in this game, but I felt you would be disappointed were I not to put in an appearance or two." With that he stands up and dissipates before your incredulous eyes.
+
+You arrive at a small cranny (or is it a nook?  I never know) at the West side of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking into it, you see nothing and decide it must be some sort of electric eye.
+
+> read secret
+[ Basement Hallway                                   Score: 1400  Moves: 184 ]
+You READ the secret that you've been so carefully keeping under your hat. There is an almost imperceptible darkening of the small lens in the center of the wall, and with a soft whoosh, a panel swings open allowing you to pass.
+
+The hall continues South.  To the East is the one-way passage back to the pit.
+   A deep gap looms ahead to the South.
+
+> s
+[ Over the Gap                                       Score: 1500  Moves: 185 ]
+You inch up to the edge of the gap.  A quick check shows that your pulse is holding steady at its usual 72 beats per minute, so you use this to time the echo from a fluttering yodel.  Multiplying by the speed of sound in basement hallways, you easily determine that the gap is only 11.432 feet across and can be spanned by using the 12 foot plank.  You confidently plant one end of the plank in the dirt near your feet and let it fall until the other end hits and wedges into the far side, then proceed South.  You're so clever!
+
+You are balancing precariously on the plank over the deep gap.  Under your weight, the ends slip and settle into the ground, wedging them tighter.
+
+> s
+[ Dead End                                           Score: 1500  Moves: 186 ]
+You have come to a dead end.  North is the plank over the gap, but there are
+only blank walls in the other directions.
+   A stream comes from a gouge in the floor then flows under the West wall.
+
+> wear bucket
+[ Dead End                                           Score: 1500  Moves: 187 ]
+You put on the bucket.
+
+> w
+[ In Hall by Stream                                  Score: 1500  Moves: 188 ]
+You hear the sound of your breathing echoing inside the bucket as you grope toward where you remember the stream edge to be.  You misjudge by only 8 inches, but it is enough to send you headlong into the icy water.  With quick reflexes, you keep the pail on your head until you can pull yourself back to dry ground.  You find that you did get through to the next section of the hall.
+
+The hall continues South, but the rest of the walls are blank.
+   A stream appears from under the East wall then drains down a grating.
+
+> remove bucket
+[ In Hall by Stream                                  Score: 1600  Moves: 189 ]
+You take off the bucket.
+
+> get bucket
+[ In Hall by Stream                                  Score: 1700  Moves: 190 ]
+You pick up the oaken bucket.
+
+> s
+[ Fork in Path                                       Score: 1800  Moves: 191 ]
+You have come to a fork in the hallway.  You can go North, East or South.
+
+> s
+[ In a Nook                                          Score: 1800  Moves: 192 ]
+You find yourself in a nook (or is it a cranny?  I could never tell).
+   A packrat has emerged from a crack in the wall
+
+> give bucket to packrat
+[ In a Nook                                          Score: 1900  Moves: 193 ]
+The packrat carefully inspects the BUCKET that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+You find yourself in a nook (or is it a cranny?  I could never tell).
+   You see a small oilcan with a long spout and pump handle
+
+> get oilcan
+[ In a Nook                                          Score: 1900  Moves: 194 ]
+You pick up the small oilcan.
+
+> n
+[ Fork in Path                                       Score: 1900  Moves: 195 ]
+You have come to a fork in the hallway.  You can go North, East or South.
+
+> e
+[ Narrow Hall                                        Score: 1900  Moves: 196 ]
+You have a small problem.  The hall narrows to the East and jammed into the tightest spot is a very genuine-looking guillotine.  Its heavy frame extends from wall to wall and from ceiling to floor.  The razor-sharp blade is poised high above an ominous wicker basket.  The only way East is through the frame.
+
+> e
+[ By Brown Door                                      Score: 1900  Moves: 197 ]
+To the West is the guillotine that gave you so much trouble.  Actually, there
+was nothing to worry about.  The blade was nailed up.  It couldn't fall.  (If
+you can't trust your programmer, who can you trust?)  East is a doorway.
+   There is a medium sized brown door at the East end of the Hall
+
+> grease door
+[ By Brown Door                                      Score: 2000  Moves: 198 ]
+You slather (love that word) the makeup on the hinges.  The door soon swings open, revealing the room beyond.  (Slather, slather, slather)
+
+> e
+[ In a Big Room                                      Score: 2000  Moves: 199 ]
+You are in the Northwest corner of a big room just East of the greasy door.
+   A packrat has emerged from a crack in the wall
+
+> e
+[ Big Room                                           Score: 2000  Moves: 200 ]
+You are now in the Northeast corner of the big room.
+   You see an unusually thick book ( on the floor )
+
+> get book
+[ Big Room                                           Score: 2000  Moves: 201 ]
+You pick up the thick book.
+
+> w
+[ In a Big Room                                      Score: 2000  Moves: 202 ]
+You are in the Northwest corner of a big room just East of the greasy door.
+   A packrat has emerged from a crack in the wall
+
+> give book to packrat
+[ In a Big Room                                      Score: 2100  Moves: 203 ]
+The packrat carefully inspects the BOOK that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+You are in the Northwest corner of a big room just East of the greasy door.
+   There is a double-fulcrum bolt cutter
+
+> get cutter
+[ In a Big Room                                      Score: 2100  Moves: 204 ]
+You pick up the bolt cutter.
+
+> w
+[ By Brown Door                                      Score: 2100  Moves: 205 ]
+To the West is the guillotine that gave you so much trouble.  Actually, there was nothing to worry about.  The blade was nailed up.  It couldn't fall.  (If you can't trust your programmer, who can you trust?)  East is a doorway.
+
+> w
+[ Narrow Hall                                        Score: 2100  Moves: 206 ]
+You have a small problem.  The hall narrows to the East and jammed into the tightest spot is a very genuine-looking guillotine.  Its heavy frame extends from wall to wall and from ceiling to floor.  The razor-sharp blade is poised high above an ominous wicker basket.  The only way East is through the frame.
+
+> w
+[ Fork in Path                                       Score: 2100  Moves: 207 ]
+You have come to a fork in the hallway.  You can go North, East or South.
+
+> n
+[ In Hall by Stream                                  Score: 2100  Moves: 208 ]
+The hall continues South, but the rest of the walls are blank.
+   A stream appears from under the East wall then drains down a grating.
+
+> pour oilcan
+[ In Hall by Stream                                  Score: 2200  Moves: 209 ]
+The oil flows out over the surface of the stream.  At first, you see no effect, then you hear a sound like rocks crumbling somewhere and the water slows and recedes, leaving only a calm, shallow sheet, inches deep.  You toss away the empty oilcan.  (So you're littering.  It keeps the inventory neater.)
+
+The hall continues South, but the rest of the walls are blank.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> e
+[ Dead End                                           Score: 2200  Moves: 210 ]
+You cross easily through the two-inch deep water.
+
+You have come to a dead end.  North is the plank over the gap, but there are
+only blank walls in the other directions.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> n
+[ Over the Gap                                       Score: 2200  Moves: 211 ]
+You are balancing precariously on the plank over the deep gap.  Under your weight, the ends slip and settle into the ground, wedging them tighter.
+
+> n
+[ Basement Hallway                                   Score: 2200  Moves: 212 ]
+The hall continues South.  To the East is the one-way passage back to the pit.
+   A deep gap looms ahead to the South.
+
+> e
+[ Secret Place                                       Score: 2200  Moves: 213 ]
+You arrive at a small cranny (or is it a nook?  I never know) at the West side of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking into it, you see nothing and decide it must be some sort of electric eye.
+
+> e
+[ Orchestra Pit                                      Score: 2200  Moves: 214 ]
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+
+> n
+[ Organ Room                                         Score: 2200  Moves: 215 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+
+> e
+[ A Narrow Passage                                   Score: 2200  Moves: 216 ]
+You have come to a narrow passageway with a ladder leading up to the stage and a crawl way through to a slightly less cramped area to the West.
+
+> u
+[ Down-Left                                          Score: 2200  Moves: 217 ]
+Near the stage-left proscenium arch you notice something dark about the floor. Looking down, you see that it is a trap door - an OPEN trap door.
+
+> s
+[ Stage Apron                                        Score: 2200  Moves: 218 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> e
+[ By Stairs                                          Score: 2200  Moves: 219 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> w
+[ Front Row of Audience                              Score: 2200  Moves: 220 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> s
+[ Center of Audience                                 Score: 2200  Moves: 221 ]
+You are now in a middle-ish aisle in the audience area.
+
+> s
+[ Courtesy Area                                      Score: 2200  Moves: 222 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> s
+[ In the Lobby                                       Score: 2200  Moves: 223 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> e
+[ Foyer                                              Score: 2200  Moves: 224 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+> e
+[ East End of the Foyer                              Score: 2200  Moves: 225 ]
+You see an open Dutch door to the North and other doors across the room to the South and Southwest.
+
+> n
+[ Coat Room                                          Score: 2200  Moves: 226 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+
+> pull coat
+[ Store Room                                         Score: 2200  Moves: 227 ]
+A gentle tug causes the coat to slip slightly to one side.  Through the eruption of moths you see that the coat is covering a doorway North.  Pushing the coat to the side like a drape, you go through.
+
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+
+> cut box with cutter
+[ Store Room                                         Score: 2300  Moves: 228 ]
+You try to get at the bolts, but you slip, shattering the box.
+
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+   A exquisite multi-faceted diamond catches your eye.
+
+> get diamond
+[ Store Room                                         Score: 2300  Moves: 229 ]
+You pick up the sparkling diamond.
+
+> s
+[ Coat Room                                          Score: 2300  Moves: 230 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+
+> s
+[ East End of the Foyer                              Score: 2300  Moves: 231 ]
+You see an open Dutch door to the North and other doors across the room to the South and Southwest.
+
+> w
+[ Foyer                                              Score: 2300  Moves: 232 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+> w
+[ In the Lobby                                       Score: 2300  Moves: 233 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> n
+[ Courtesy Area                                      Score: 2300  Moves: 234 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> n
+[ Center of Audience                                 Score: 2300  Moves: 235 ]
+You are now in a middle-ish aisle in the audience area.
+
+> n
+[ Front Row of Audience                              Score: 2300  Moves: 236 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> e
+[ By Stairs                                          Score: 2300  Moves: 237 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> n
+[ Stage Apron                                        Score: 2300  Moves: 238 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> n
+[ Down-Center                                        Score: 2300  Moves: 239 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> e
+[ Down-Left                                          Score: 2300  Moves: 240 ]
+Near the stage-left proscenium arch you notice something dark about the floor. Looking down, you see that it is a trap door - an OPEN trap door.
+
+> d
+[ A Narrow Passage                                   Score: 2300  Moves: 241 ]
+You have come to a narrow passageway with a ladder leading up to the stage and a crawl way through to a slightly less cramped area to the West.
+
+> w
+[ Organ Room                                         Score: 2300  Moves: 242 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+
+> 4
+[ Orchestra Pit                                      Score: 2300  Moves: 243 ]
+As your fingers touch the organ stop labelled "4", you hear a scraping sound behind you.  Twisting around on the organ bench you see that a small panel has opened in the wall behind you and is already starting to re-close.  Hastily you turn to vault over the bench but only succeed in falling in a heap, jamming your head between the wall and the almost-closed panel.  This, however, stops its forward motion allowing you to pry it back enough to free your bruised scalp and crawl unceremoniously through before it once more hisses shut.
+
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+
+> w
+[ Secret Place                                       Score: 2300  Moves: 244 ]
+You arrive at a small cranny (or is it a nook?  I never know) at the West side of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking into it, you see nothing and decide it must be some sort of electric eye.
+
+> read secret
+[ Basement Hallway                                   Score: 2300  Moves: 245 ]
+You READ the secret that you've been so carefully keeping under your hat. There is an almost imperceptible darkening of the small lens in the center of the wall, and with a soft whoosh, a panel swings open allowing you to pass.
+
+The hall continues South.  To the East is the one-way passage back to the pit.
+   A deep gap looms ahead to the South.
+
+> s
+[ Over the Gap                                       Score: 2300  Moves: 246 ]
+You are balancing precariously on the plank over the deep gap.  Under your weight, the ends slip and settle into the ground, wedging them tighter.
+
+> s
+[ Dead End                                           Score: 2300  Moves: 247 ]
+You have come to a dead end.  North is the plank over the gap, but there are
+only blank walls in the other directions.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> w
+[ In Hall by Stream                                  Score: 2300  Moves: 248 ]
+You cross easily through the two-inch deep water.
+
+The hall continues South, but the rest of the walls are blank.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> s
+[ Fork in Path                                       Score: 2300  Moves: 249 ]
+You have come to a fork in the hallway.  You can go North, East or South.
+
+> e
+[ Narrow Hall                                        Score: 2300  Moves: 250 ]
+You have a small problem.  The hall narrows to the East and jammed into the tightest spot is a very genuine-looking guillotine.  Its heavy frame extends from wall to wall and from ceiling to floor.  The razor-sharp blade is poised high above an ominous wicker basket.  The only way East is through the frame.
+
+> e
+[ By Brown Door                                      Score: 2300  Moves: 251 ]
+To the West is the guillotine that gave you so much trouble.  Actually, there was nothing to worry about.  The blade was nailed up.  It couldn't fall.  (If you can't trust your programmer, who can you trust?)  East is a doorway.
+
+> e
+[ In a Big Room                                      Score: 2300  Moves: 252 ]
+You are in the Northwest corner of a big room just East of the greasy door.
+
+> s
+[ In the Big Room                                    Score: 2300  Moves: 253 ]
+The wall to the West has a door frame.
+   A full length mirror is mounted in the door frame.
+
+> cut mirror with diamond
+[ In a Hallway                                       Score: 2400  Moves: 254 ]
+You make a series of scratches on the surface with the gem, then you hurl it at the mirror from the far side of the room, shattering it into more pieces than you care to count.  It is then that you realize how much diamond looks like broken glass.  By the time you relocate the gem, you HAVE counted the pieces.
+
+With the shattered mirror to the East, you turn South to see an odd room with even odder stains on the walls and floor.
+
+> s
+[ Collapsing Room                                    Score: 2400  Moves: 255 ]
+This is definitely going to be one of THOSE days!  The wall just slid shut behind you and the other walls are starting to move toward you.  I have a funny feeling about this.  (No, you do NOT have a com-link available.)
+
+The walls of the room are inching inward at an alarming rate.  A desperate search of the walls, ceiling and floor reveals no escape routes.
+
+> play trumpet
+[ Collapsed Room                                     Score: 2500  Moves: 256 ]
+Carefully checking the spit valve, you put lips to mouthpiece and blow.
+
+Oh, that's music to my ears.  No, not your playing - that was AWFUL.  I meant the sympathetic vibrations set up in the walls by your raucous blats.
+
+The walls have stopped in their tracks, so helplessly warped that they will never move again.  (You do believe me, don't you?)  A twisting hall goes West.
+
+> w
+[ In a Hallway                                       Score: 2500  Moves: 257 ]
+You are in a long twisting hall with side doorways to the West and South.
+
+> e
+[ In a Hallway                                       Score: 2500  Moves: 258 ]
+You are in a long twisting hall with side doorways to the North and South.
+
+> w
+[ In a Hallway                                       Score: 2500  Moves: 259 ]
+You are in a long twisting hall with side doorways to the West and South.
+
+> e
+[ THE R-E-A-L EXIT                                   Score: 2500  Moves: 260 ]
+You are at the end of a very, very, very, very long hallway.  (That certainly was a long hall, wasn't it?)  There is DAYLIGHT streaming down a coal chute!
+
+> u
+[ THE R-E-A-L EXIT                                   Score: 3500  Moves: 261 ]
+Congratulations!  You are now at a point that few have reached.  You have escaped.  HOWEVER, there is much more to this theater than meets the eye, such as rumors of a chest of jewels brought in years ago to be sewn into costumes for an extravaganza that never got off the ground.  The chest vanished and may still be hidden somewhere in the building.  It's yours for the taking.  Of course, since you've found the coal chute, I'll have to lock it up.  But just to be fair, I've opened up another exit - wide open.  The only catch is that you won't be able to leave without the treasure.  Simple, no?  I think the packrat has something you need.  BREAK A LEG!
+
+You are at the end of a very, very, very, very long hallway.  (That certainly was a long hall, wasn't it?)  There is DAYLIGHT streaming down a coal chute!
+
+> e
+[ In a Hallway                                       Score: 3500  Moves: 262 ]
+You are in a long twisting hall with side doorways to the West and South.
+   A packrat has emerged from a crack in the wall
+
+> give cutter to packrat
+[ In a Hallway                                       Score: 3600  Moves: 263 ]
+The packrat carefully inspects the CUTTER that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+You are in a long twisting hall with side doorways to the West and South.
+   You see a small, delicate bottle, like the one Major Anthony Nelson found.
+
+> get bottle
+[ In a Hallway                                       Score: 3600  Moves: 264 ]
+You pick up the delicate bottle.
+
+> s
+[ In a Hallway                                       Score: 3600  Moves: 265 ]
+You are in a long twisting hall with side doorways to the West and South.
+
+> help
+[ Collapsed Room                                     Score: 3600  Moves: 266 ]
+Since you asked so nicely, I'll let you go back to the collapsed room.
+
+The walls have stopped in their tracks, so helplessly warped that they will never move again.  (You do believe me, don't you?)  A twisting hall goes West.
+
+[Try 'glk help' for help on special interpreter commands]
+> n
+[ In a Hallway                                       Score: 3600  Moves: 267 ]
+With the shattered mirror to the East, you turn South to see an odd room with even odder stains on the walls and floor.
+
+> e
+[ In the Big Room                                    Score: 3600  Moves: 268 ]
+The wall to the West has a door frame.
+
+> n
+[ In a Big Room                                      Score: 3600  Moves: 269 ]
+You are in the Northwest corner of a big room just East of the greasy door.
+
+> w
+[ By Brown Door                                      Score: 3600  Moves: 270 ]
+To the West is the guillotine that gave you so much trouble.  Actually, there was nothing to worry about.  The blade was nailed up.  It couldn't fall.  (If you can't trust your programmer, who can you trust?)  East is a doorway.
+
+> w
+[ Narrow Hall                                        Score: 3600  Moves: 271 ]
+You have a small problem.  The hall narrows to the East and jammed into the tightest spot is a very genuine-looking guillotine.  Its heavy frame extends from wall to wall and from ceiling to floor.  The razor-sharp blade is poised high above an ominous wicker basket.  The only way East is through the frame.
+
+> w
+[ Fork in Path                                       Score: 3600  Moves: 272 ]
+You have come to a fork in the hallway.  You can go North, East or South.
+
+> n
+[ In Hall by Stream                                  Score: 3600  Moves: 273 ]
+The hall continues South, but the rest of the walls are blank.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> e
+[ Dead End                                           Score: 3600  Moves: 274 ]
+You cross easily through the two-inch deep water.
+
+You have come to a dead end.  North is the plank over the gap, but there are
+only blank walls in the other directions.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> n
+[ Over the Gap                                       Score: 3600  Moves: 275 ]
+You are balancing precariously on the plank over the deep gap.  Under your weight, the ends slip and settle into the ground, wedging them tighter.
+
+> n
+[ Basement Hallway                                   Score: 3600  Moves: 276 ]
+The hall continues South.  To the East is the one-way passage back to the pit.
+   A deep gap looms ahead to the South.
+
+> e
+[ Secret Place                                       Score: 3600  Moves: 277 ]
+You arrive at a small cranny (or is it a nook?  I never know) at the West side of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking into it, you see nothing and decide it must be some sort of electric eye.
+
+> e
+[ Orchestra Pit                                      Score: 3600  Moves: 278 ]
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+
+> n
+[ Organ Room                                         Score: 3600  Moves: 279 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+
+> e
+[ A Narrow Passage                                   Score: 3600  Moves: 280 ]
+You have come to a narrow passageway with a ladder leading up to the stage and a crawl way through to a slightly less cramped area to the West.
+
+> u
+[ Down-Left                                          Score: 3600  Moves: 281 ]
+Near the stage-left proscenium arch you notice something dark about the floor. Looking down, you see that it is a trap door - an OPEN trap door.
+
+> s
+[ Stage Apron                                        Score: 3600  Moves: 282 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> e
+[ By Stairs                                          Score: 3600  Moves: 283 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> w
+[ Front Row of Audience                              Score: 3600  Moves: 284 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> s
+[ Center of Audience                                 Score: 3600  Moves: 285 ]
+You are now in a middle-ish aisle in the audience area.
+
+> s
+[ Courtesy Area                                      Score: 3600  Moves: 286 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> s
+[ In the Lobby                                       Score: 3600  Moves: 287 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> w
+[ Lobby                                              Score: 3600  Moves: 288 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> u
+[ Top of Grand Staircase                             Score: 3600  Moves: 289 ]
+You are standing at the top of a gently curving staircase leading down to the lobby.  You see a small balcony to the East.
+
+> e
+[ In the Balcony                                     Score: 3600  Moves: 290 ]
+You find yourself in the balcony.  You look down over the railing to the North,
+and see the entire audience and stage apron area.  There is no one in sight and
+no sign of any activity.  Looking around, you see a staircase to the West and a
+small storage closet to the East with a switch just inside the door.
+   Your seat (THEATER seat, that is) has folded into the upright position
+   A wad of chewing gum is stuck to the bottom of the seat.
+
+> dissolve gum
+[ In the Balcony                                     Score: 3700  Moves: 291 ]
+Pouring some of the bottle's contents onto the gum, you are amazed to see it quickly sizzle and boil away, revealing a concealed note.
+
+You find yourself in the balcony.  You look down over the railing to the North,
+and see the entire audience and stage apron area.  There is no one in sight and
+no sign of any activity.  Looking around, you see a staircase to the West and a
+small storage closet to the East with a switch just inside the door.
+   Your seat (THEATER seat, that is) has folded into the upright position
+   There is a penciled note on the bottom of the seat
+
+> w
+[ Top of Grand Staircase                             Score: 3700  Moves: 292 ]
+You are standing at the top of a gently curving staircase leading down to the lobby.  You see a small balcony to the East.
+
+> d
+[ Lobby                                              Score: 3700  Moves: 293 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> e
+[ In the Lobby                                       Score: 3700  Moves: 294 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> e
+[ Foyer                                              Score: 3700  Moves: 295 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+> e
+
+[ East End of the Foyer                              Score: 3700  Moves: 296 ]
+Sorry about that, I was just fiddling around with one of your RAM chips and I think I accidently threw a DIP switch.  I'll see if I can fix it... OK. Everythink is bAc╔k to nornal no w.  You can co&tinue wiΦth the Game.
+
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+You see an open Dutch door to the North and other doors across the room to the South and Southwest.
+
+> n
+[ Coat Room                                          Score: 3700  Moves: 297 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+
+> pull coat
+[ Store Room                                         Score: 3700  Moves: 298 ]
+A gentle tug causes the coat to slip slightly to one side.  Through the eruption of moths you see that the coat is covering a doorway North.  Pushing the coat to the side like a drape, you go through.
+
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+
+> d
+[ Boiler Room Entrance                               Score: 3700  Moves: 299 ]
+Reaching the bottom of the stairs, you can see something massive to the West.
+
+> w
+[ By the Boiler                                      Score: 3700  Moves: 300 ]
+You squeeze past the gently hissing boiler.  There is a maintenance walkway
+that runs beside the boiler toward the North.  Stairs are to the East.
+   The boiler knocks and pounds - small jets of steam hiss from the seams.
+     The corroded safety valve spurts like a steam calliope. ( on top the boiler
+)
+
+> get hacksaw
+[ Ruined Boiler Room                                 Score: 3800  Moves: 301 ]
+You climb tentatively to the top of the boiler and reach down into the throat of the safety valve to tug at something stuck inside.  Suddenly there is a metallic click and steam no longer hisses out.  As the pounding starts to build, you jump for the floor just as the boiler thunderously explodes.
+
+The twisted wreckage of the boiler is everywhere.  There is barely enough room
+to make your way past it to the East or West.
+   The soggy hacksaw still drips water from the safety valve.
+
+> get hacksaw
+[ Ruined Boiler Room                                 Score: 3800  Moves: 302 ]
+You pick up the soggy hacksaw.
+
+> w
+[ Basement Store Room                                Score: 3800  Moves: 303 ]
+This WAS a sealed-off store room.  There is now a large hole in the East wall.
+(An awful lot of mouse holes here, but no mice.)
+   A packrat has emerged from a crack in the wall
+
+> give trumpet to packrat
+[ Basement Store Room                                Score: 3900  Moves: 304 ]
+The packrat carefully inspects the TRUMPET that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+This WAS a sealed-off store room.  There is now a large hole in the East wall.
+(An awful lot of mouse holes here, but no mice.)
+   There is a quarter.
+
+> get quarter
+[ Basement Store Room                                Score: 3900  Moves: 305 ]
+You pick up the 1946 quarter.
+
+> e
+[ Ruined Boiler Room                                 Score: 3900  Moves: 306 ]
+The twisted wreckage of the boiler is everywhere.  There is barely enough room to make your way past it to the East or West.
+
+> e
+[ Boiler Room Entrance                               Score: 3900  Moves: 307 ]
+Reaching the bottom of the stairs, you can see something massive to the West.
+
+> u
+[ Store Room                                         Score: 3900  Moves: 308 ]
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+
+> s
+[ Coat Room                                          Score: 3900  Moves: 309 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+
+> s
+[ East End of the Foyer                              Score: 3900  Moves: 310 ]
+You see an open Dutch door to the North and other doors across the room to the South and Southwest.
+
+> w
+[ Foyer                                              Score: 3900  Moves: 311 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+> put quarter in vending machine
+[ Foyer                                              Score: 4000  Moves: 312 ]
+There is a solid metallic thump and a policy falls into view at the bottom of the machine.  Then, amazingly, your coin falls from the broken coin return.
+
+The foyer widens out to the East and South.
+   There is a quarter.
+   An old vending machine stands against the wall
+   There is a neatly printed insurance policy.
+
+> get quarter
+[ Foyer                                              Score: 4000  Moves: 313 ]
+You pick up the 1946 quarter.
+
+> get policy
+[ Foyer                                              Score: 4000  Moves: 314 ]
+You pick up the insurance policy.
+
+> w
+[ In the Lobby                                       Score: 4000  Moves: 315 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The door to the South is locked
+
+> n
+[ Courtesy Area                                      Score: 4000  Moves: 316 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> n
+[ Center of Audience                                 Score: 4000  Moves: 317 ]
+You are now in a middle-ish aisle in the audience area.
+
+> n
+[ Front Row of Audience                              Score: 4000  Moves: 318 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> e
+[ By Stairs                                          Score: 4000  Moves: 319 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> n
+[ Stage Apron                                        Score: 4000  Moves: 320 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> n
+[ Down-Center                                        Score: 4000  Moves: 321 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> ne
+[ An Alcove off the Wings Area                       Score: 4000  Moves: 322 ]
+This seems to be a small rest area that continues to the East in the middle of
+the wings.  The main stage is to the West.  The wings extend North and South.
+   There is an old soft drink machine in the corner
+
+> put quarter in drink machine
+[ An Alcove off the Wings Area                       Score: 4100  Moves: 323 ]
+You slip the quarter into the slot.  There is a slight click, like some relay closing.  You look down to the dispensing shelf, but see nothing.  It is then that you notice that the second panel on the machine has started flashing.
+
+> e
+[ Off-Left                                           Score: 4100  Moves: 324 ]
+You squeeze between old flats (stage scenery) off-left (OFF the main stage
+playing area and to the actor's LEFT while facing the audience - a little
+theater terminology there).
+   At first you hardly notice a massive chair against the wall.
+
+> pull chair
+[ In the Lobby                                       Score: 4200  Moves: 325 ]
+There is a deafening roar and the area shakes as if hit by an earthquake.  You must have triggered an old special effects bomb under the chair.  The explosive charge has become so unstable with age that the effect blows everything in range to shreds.  (Don't tell me that was a "CHAIR-Y BOMB"! Har, har, har.) Your body is hurled into the air like a rag doll.  You sail off the stage, over the audience and out into the lobby where you slam into the janitor closet door knocking it completely off its hinges and shattering it.  Luckily, the Insurance Policy you were carrying provided just enough cushion for your landing that you stand up completely unscathed.  (Don't you just love fiction?)
+
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the North and a doorway to the South.
+
+> s
+[ In the Janitor Closet                              Score: 4200  Moves: 326 ]
+You are in a dusty work area.  It looks sloppier than your hall closet.
+   A pair of very odd snowshoes are lying there.
+   There is a peephole in the wall to the East.
+
+> get snowshoes
+[ In the Janitor Closet                              Score: 4200  Moves: 327 ]
+You pick up the highheeled snowshoes.
+
+> n
+[ In the Lobby                                       Score: 4200  Moves: 328 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the North and a doorway to the South.
+
+> w
+[ Lobby                                              Score: 4200  Moves: 329 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> w
+[ Snack Bar                                          Score: 4200  Moves: 330 ]
+In the snack bar you see doorways to the North and West.  All the equipment is
+polished and clean, but you find nothing of interest in the cabinets.
+   There is a foot long hotdog ( on the grill )
+
+> get hotdog
+[ Snack Bar                                          Score: 4200  Moves: 331 ]
+You pick up the long hotdog.
+
+> w
+[ Kitchen Closet                                     Score: 4200  Moves: 332 ]
+You find a shelf in the closet.
+   A very sharp knife is lying there, blade upwards. ( on the shelf )
+
+> get knife
+[ Kitchen Closet                                     Score: 4200  Moves: 333 ]
+You pick up the sharp knife.
+
+> e
+[ Snack Bar                                          Score: 4200  Moves: 334 ]
+In the snack bar you see doorways to the North and West.  All the equipment is polished and clean, but you find nothing of interest in the cabinets.
+
+> e
+[ Lobby                                              Score: 4200  Moves: 335 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> e
+[ In the Lobby                                       Score: 4200  Moves: 336 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the North and a doorway to the South.
+
+> n
+[ Courtesy Area                                      Score: 4200  Moves: 337 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> n
+[ Center of Audience                                 Score: 4200  Moves: 338 ]
+You are now in a middle-ish aisle in the audience area.
+
+> n
+[ Front Row of Audience                              Score: 4200  Moves: 339 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> e
+[ By Stairs                                          Score: 4200  Moves: 340 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> n
+[ Stage Apron                                        Score: 4200  Moves: 341 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> n
+[ Down-Center                                        Score: 4200  Moves: 342 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> nw
+[ By the Stage Door                                  Score: 4200  Moves: 343 ]
+There is an unpainted red brick wall to the West.
+   Daylight gushes in throught the wide-open stage door.
+
+> n
+[ Corner of Offstage Area                            Score: 4200  Moves: 344 ]
+In the Corner of the offstage area, you see the top of an old wooden stairway.
+
+> d
+[ Little Room                                        Score: 4200  Moves: 345 ]
+At the bottom of a stairway you see a doorway West and some smudged graffiti on the wall: "GLASS CUTS DIAMOND" and "DYSLEXICS OF THE WORLD, UNTIE!".
+
+> w
+[ Carpenter Shop                                     Score: 4200  Moves: 346 ]
+There are small piles of sawdust in the corners.  You see a door to the East.
+   A hardened steel chain has one end built into the concrete wall.
+   There is an iron crowbar ( chained to the wall )
+   A gouged and battered woodworking table is against the Wall.
+
+> cut chain with hacksaw
+[ Carpenter Shop                                     Score: 4300  Moves: 347 ]
+A few passes with the sharp hacksaw frees the crowbar from the chain.
+
+> get crowbar
+[ Carpenter Shop                                     Score: 4300  Moves: 348 ]
+You pick up the iron crowbar.
+
+> e
+[ Little Room                                        Score: 4300  Moves: 349 ]
+At the bottom of a stairway you see a doorway West and some smudged graffiti on the wall: "GLASS CUTS DIAMOND" and "DYSLEXICS OF THE WORLD, UNTIE!".
+
+> u
+[ Corner of Offstage Area                            Score: 4300  Moves: 350 ]
+In the Corner of the offstage area, you see the top of an old wooden stairway.
+
+> se
+[ Center-Stage                                       Score: 4300  Moves: 351 ]
+The center of the vast open stage area is strangely silent.  It almost seems you can hear faint echoes of past performers.  There is an elevator built into the stage floor.  Luckily it is in the "UP" position now.
+
+> sw
+[ Down-Right                                         Score: 4300  Moves: 352 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+
+> w
+[ Bottom of Stairwell                                Score: 4300  Moves: 353 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> u
+[ Hall                                               Score: 4300  Moves: 354 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> e
+[ At a Turn in the Hall                              Score: 4300  Moves: 355 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> s
+[ In The Hall                                        Score: 4300  Moves: 356 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> u
+[ On a Catwalk                                       Score: 4300  Moves: 357 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> e
+[ Middle of Catwalk                                  Score: 4300  Moves: 358 ]
+The catwalk continues West and East.  There is a firm BULGE in the boards, and a mysterious wisp of GAS just dissipating above.
+
+> e
+[ East End of Catwalk                                Score: 4300  Moves: 359 ]
+At the East end of the catwalk you find a short ladder leading up to the roof.
+
+> u
+[ South Edge of Roof                                 Score: 4300  Moves: 360 ]
+The afternoon sun bakes the theater roof.  Looking over the sides, you see
+nothing but deserted streets in all directions.  There is an open hatchway.
+   You see a rainsoaked page from some book lying on the roof.
+
+> n
+[ On the Roof                                        Score: 4300  Moves: 361 ]
+You have come to the Northern edge of the roof.  Most of the way to the North is blocked by the wall that encloses the high flyloft over the main stage area. There is a short set of steps (also North) that lead to a narrow upper roof.
+
+> n
+[ Upper Roof                                         Score: 4300  Moves: 362 ]
+You've reached the roof over the wings.  The hot sun makes you neck prickly.
+You see the top of an air shaft with a ladder leading down.
+   There is a double-hung casement window in the wall to the West.
+
+> open window with crowbar
+[ Upper Roof                                         Score: 4400  Moves: 363 ]
+You deftly pry the window open, then toss the crowbar over the edge of the roof to destroy the evidence.  (A throw-back to your cat burglar days?)
+
+> wear snowshoes
+[ Upper Roof                                         Score: 4400  Moves: 364 ]
+You put on the snowshoes.
+
+> w
+[ On Grid by Window                                  Score: 4400  Moves: 365 ]
+You carefully slip through the window and onto the grid.  It only takes you a few seconds to get used to moving around on the snowshoes.
+
+Once through the window, you take a quick glance down through the steel beams. There are wide spaces between them to allow the rigging to operate.  The view of the stage 80' below is enough to make you keep your eyes ahead.
+
+> s
+[ Corner of Grid                                     Score: 4400  Moves: 366 ]
+You see the window at some distance to the North and the opening for the
+curtain counterweight to the West.
+   There is a wooden chest tied to the grid by a snarl of rope.
+
+> cut chest with knife
+[ Corner of Grid                                     Score: 4500  Moves: 367 ]
+You slice away at the ropes until, one by one they snap and fall away.  Then, suddenly you drop the knife and have to chew through the last of the knots.
+
+> n
+[ On Grid by Window                                  Score: 4500  Moves: 368 ]
+Once through the window, you take a quick glance down through the steel beams. There are wide spaces between them to allow the rigging to operate.  The view of the stage 80' below is enough to make you keep your eyes ahead.
+
+> e
+[ Upper Roof                                         Score: 4500  Moves: 369 ]
+You've reached the roof over the wings.  The hot sun makes you neck prickly.
+You see the top of an air shaft with a ladder leading down.
+   There is a double-hung casement window in the wall to the West.
+
+> remove snowshoes
+[ Upper Roof                                         Score: 4500  Moves: 370 ]
+You take off the snowshoes.
+
+> drop snowshoes
+[ Upper Roof                                         Score: 4500  Moves: 371 ]
+You don't have that.
+
+> s
+[ On the Roof                                        Score: 4500  Moves: 372 ]
+You have come to the Northern edge of the roof.  Most of the way to the North is blocked by the wall that encloses the high flyloft over the main stage area. There is a short set of steps (also North) that lead to a narrow upper roof.
+
+> s
+[ South Edge of Roof                                 Score: 4500  Moves: 373 ]
+The afternoon sun bakes the theater roof.  Looking over the sides, you see
+nothing but deserted streets in all directions.  There is an open hatchway.
+   You see a rainsoaked page from some book lying on the roof.
+
+> d
+[ East End of Catwalk                                Score: 4500  Moves: 374 ]
+At the East end of the catwalk you find a short ladder leading up to the roof.
+
+> w
+[ Middle of Catwalk                                  Score: 4500  Moves: 375 ]
+The catwalk continues West and East.  There is a firm BULGE in the boards, and a mysterious wisp of GAS just dissipating above.
+
+> w
+[ On a Catwalk                                       Score: 4500  Moves: 376 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> d
+[ In The Hall                                        Score: 4500  Moves: 377 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> n
+[ At a Turn in the Hall                              Score: 4500  Moves: 378 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> w
+[ Hall                                               Score: 4500  Moves: 379 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> d
+[ Bottom of Stairwell                                Score: 4500  Moves: 380 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> e
+[ Down-Right                                         Score: 4500  Moves: 381 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+
+> e
+[ Down-Center                                        Score: 4500  Moves: 382 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> e
+[ Down-Left                                          Score: 4500  Moves: 383 ]
+Near the stage-left proscenium arch you notice something dark about the floor. Looking down, you see that it is a trap door - an OPEN trap door.
+
+> drop hat
+[ Down-Left                                          Score: 4500  Moves: 384 ]
+(Taking it off first)
+You drop the hat.
+
+> drop secret
+[ Down-Left                                          Score: 4500  Moves: 385 ]
+(Taking it off first)
+You drop the secret.
+
+> drop lamp
+[ Down-Left                                          Score: 4500  Moves: 386 ]
+You drop the lamp.
+
+> s
+[ Stage Apron                                        Score: 4500  Moves: 387 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> e
+[ By Stairs                                          Score: 4500  Moves: 388 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> u
+[ North End of Hall                                  Score: 4500  Moves: 389 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of completely unmarked sliding doors standing open.
+
+> s
+[ South end of Hall                                  Score: 4500  Moves: 390 ]
+At the South end of the hall you find doorways to the East and West.  The one to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+
+> w
+[ Lighting Booth                                     Score: 4500  Moves: 391 ]
+Here, the stage lighting and effects are controlled.  Doors lead East & West.
+   An ominous red button is at eye level on the wall
+
+> push button
+[ Lighting Booth                                     Score: 4500  Moves: 392 ]
+The stage curtain once again descends, hiding the stage from your view.
+
+> w
+[ Spotlight Booth                                    Score: 4500  Moves: 393 ]
+The spotlight booth has doors East and West.  There is no glass in the window
+to the North (to avoid blinding the spot operator.  By, the way, don't try
+going through the window.  It won't work.)
+   A large follow spot stands by the window
+
+> open spotlight
+[ Spotlight Booth                                    Score: 4500  Moves: 394 ]
+You have opened the spotlight.
+Inside, you see the following:
+   You can see the socket
+
+> put bulb in socket
+[ Spotlight Booth                                    Score: 4600  Moves: 395 ]
+You screw the bulb firmly into the socket, forgetting that you have not disconnected the electric power from the spotlight.  At the first sign of arcing, you avert your eyes, thus avoiding permanent blindness.  Looking out the booth window, you see "YOU'RE ALL WET, PAIL-FACE" projected briefly on the ceiling as the bulb flares into brilliance, then descends back to darkness.
+
+The spotlight booth has doors East and West.  There is no glass in the window
+to the North (to avoid blinding the spot operator.  By, the way, don't try
+going through the window.  It won't work.)
+   A large follow spot stands by the window
+      You can see the socket
+         There is a burned-out bulb.
+
+> e
+[ Lighting Booth                                     Score: 4600  Moves: 396 ]
+Here, the stage lighting and effects are controlled.  Doors lead East & West.
+   An ominous red button is at eye level on the wall
+
+> e
+[ South end of Hall                                  Score: 4600  Moves: 397 ]
+At the South end of the hall you find doorways to the East and West.  The one to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+
+> n
+[ North End of Hall                                  Score: 4600  Moves: 398 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of completely unmarked sliding doors standing open.
+
+> n
+[ Bottom of Elevator Shaft                           Score: 4550  Moves: 399 ]
+Pushing through the doors, you step tentatively into the dark room ahead. Without warning, the world spins and rushes past as you plummet downward. Clearing your head you look around in time to see a large packrat shuffling off mumbling something about people with nothing in their pockets to trade.
+
+You find yourself at the bottom of an elevator shaft.  You can see light coming
+through the gap between the doors to the West.  Looking up you can barely see
+light filtering through another set of open doors two floors above.
+   The frayed elevator cable hangs just out of your reach.
+
+> open doors
+[ Bottom of Elevator Shaft                           Score: 4550  Moves: 400 ]
+You manage to pry the doors open, breaking only one fingernail in the process.
+
+> w
+[ Music Room                                         Score: 4550  Moves: 401 ]
+As you walk through, the doors slide closed behind you.
+
+Looking around, you see that the room is bare.  You see the Library North
+   There are sliding elevator doors on the East wall
+   There is a locked door on the West wall.
+
+> n
+[ Library                                            Score: 4550  Moves: 402 ]
+You find yourself in the library.  The shelves are mostly empty now.  The stage
+elevator is in a small alcove to the West and a short passage is to the South.
+   There is a very thin music book ( on the east shelf )
+
+> w
+[ Stage Elevator                                     Score: 4550  Moves: 403 ]
+The stage elevator is now at the basement level and opens to the East.
+
+> u
+[ Center-Stage                                       Score: 4550  Moves: 404 ]
+The center of the vast open stage area is strangely silent.  It almost seems you can hear faint echoes of past performers.  There is an elevator built into the stage floor.  Luckily it is in the "UP" position now.
+
+> sw
+[ Down-Right                                         Score: 4550  Moves: 405 ]
+Near the right proscenium arch you see the tracks that guide the counterweight for the main stage curtain and a faint glimmer of light to the West.
+
+> w
+[ Bottom of Stairwell                                Score: 4550  Moves: 406 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> u
+[ Hall                                               Score: 4550  Moves: 407 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> e
+[ At a Turn in the Hall                              Score: 4550  Moves: 408 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> s
+[ In The Hall                                        Score: 4550  Moves: 409 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> u
+[ On a Catwalk                                       Score: 4550  Moves: 410 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> e
+[ Middle of Catwalk                                  Score: 4550  Moves: 411 ]
+The catwalk continues West and East.  There is a firm BULGE in the boards, and a mysterious wisp of GAS just dissipating above.
+
+> e
+[ East End of Catwalk                                Score: 4550  Moves: 412 ]
+At the East end of the catwalk you find a short ladder leading up to the roof.
+
+> u
+[ South Edge of Roof                                 Score: 4550  Moves: 413 ]
+The afternoon sun bakes the theater roof.  Looking over the sides, you see
+nothing but deserted streets in all directions.  There is an open hatchway.
+   You see a rainsoaked page from some book lying on the roof.
+
+> n
+[ On the Roof                                        Score: 4550  Moves: 414 ]
+You have come to the Northern edge of the roof.  Most of the way to the North is blocked by the wall that encloses the high flyloft over the main stage area. There is a short set of steps (also North) that lead to a narrow upper roof.
+
+> n
+[ Upper Roof                                         Score: 4550  Moves: 415 ]
+You've reached the roof over the wings.  The hot sun makes you neck prickly.
+You see the top of an air shaft with a ladder leading down.
+   A pair of very odd snowshoes are lying there.
+   There is a double-hung casement window in the wall to the West.
+
+> wear snowshoes
+[ Upper Roof                                         Score: 4550  Moves: 416 ]
+You put on the snowshoes.
+
+> w
+[ On Grid by Window                                  Score: 4550  Moves: 417 ]
+You carefully slip through the window and onto the grid.  It only takes you a few seconds to get used to moving around on the snowshoes.
+
+Once through the window, you take a quick glance down through the steel beams. There are wide spaces between them to allow the rigging to operate.  The view of the stage 80' below is enough to make you keep your eyes ahead.
+
+> s
+[ Corner of Grid                                     Score: 4550  Moves: 418 ]
+You see the window at some distance to the North and the opening for the
+curtain counterweight to the West.
+   There is a wooden chest
+
+> get chest
+[ Corner of Grid                                     Score: 4550  Moves: 419 ]
+You pick up the treasure chest.
+
+> w
+[ By Counterweight Track                             Score: 4550  Moves: 420 ]
+There is a hole in the grid large enough to clear the curtain counterweight (or
+you to fall through if the curtain is up and the counterweight is down).
+   There is the curtain counterweight
+
+> put chest in counterweight
+[ By Counterweight Track                             Score: 4550  Moves: 421 ]
+You carefully place the CHEST in the hollow on the top of the counterweight.
+
+> n
+[ Grid                                               Score: 4550  Moves: 422 ]
+Your have made it to the Northwest corner of the grid.  You see the window back to the East.  To the South you see the tracks and opening for the curtain counterweight.  Against the North wall you see the ladder that goes 80 feet straight down to the stage.  It makes you dizzy to look down.
+
+> e
+[ On Grid by Window                                  Score: 4550  Moves: 423 ]
+Once through the window, you take a quick glance down through the steel beams. There are wide spaces between them to allow the rigging to operate.  The view of the stage 80' below is enough to make you keep your eyes ahead.
+
+> e
+[ Upper Roof                                         Score: 4550  Moves: 424 ]
+You've reached the roof over the wings.  The hot sun makes you neck prickly.
+You see the top of an air shaft with a ladder leading down.
+   There is a double-hung casement window in the wall to the West.
+
+> remove snowshoes
+[ Upper Roof                                         Score: 4550  Moves: 425 ]
+You take off the snowshoes.
+
+> s
+[ On the Roof                                        Score: 4550  Moves: 426 ]
+You have come to the Northern edge of the roof.  Most of the way to the North is blocked by the wall that encloses the high flyloft over the main stage area. There is a short set of steps (also North) that lead to a narrow upper roof.
+
+> s
+[ South Edge of Roof                                 Score: 4550  Moves: 427 ]
+The afternoon sun bakes the theater roof.  Looking over the sides, you see
+nothing but deserted streets in all directions.  There is an open hatchway.
+   You see a rainsoaked page from some book lying on the roof.
+
+> d
+[ East End of Catwalk                                Score: 4550  Moves: 428 ]
+At the East end of the catwalk you find a short ladder leading up to the roof.
+
+> w
+[ Middle of Catwalk                                  Score: 4550  Moves: 429 ]
+The catwalk continues West and East.  There is a firm BULGE in the boards, and a mysterious wisp of GAS just dissipating above.
+
+> w
+[ On a Catwalk                                       Score: 4550  Moves: 430 ]
+The catwalk allows the techs access to the stage lighting hung above the audience ceiling.  You bend low to crawl along, trying not to think about the 30 foot drop through the flimsy structure if you should loose your footing.
+
+> d
+[ In The Hall                                        Score: 4550  Moves: 431 ]
+The hall ends with doorways to the South and the West and a ladder built into the East wall leads up through an access hatch into the ceiling.
+
+> n
+[ At a Turn in the Hall                              Score: 4550  Moves: 432 ]
+The hall continues to the West and South.  There's an open door to the North.
+
+> w
+[ Hall                                               Score: 4550  Moves: 433 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> d
+[ Bottom of Stairwell                                Score: 4550  Moves: 434 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> e
+[ Down-Right                                         Score: 4550  Moves: 435 ]
+Near the right proscenium arch you see the tracks that guide the counterweight for the main stage curtain and a faint glimmer of light to the West.
+
+> e
+[ Down-Center                                        Score: 4550  Moves: 436 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> e
+[ Down-Left                                          Score: 4550  Moves: 437 ]
+Near the stage-left proscenium arch you notice something dark about the floor.
+Looking down, you see that it is a trap door - an OPEN trap door.
+   There is a plain living room lamp. (Providing light)
+   A pointed blue hat sits there
+   You see a small scrap of parchment with a secret written on it.
+
+> get lamp
+[ Down-Left                                          Score: 4550  Moves: 438 ]
+You pick up the old lamp.
+
+> get hat
+[ Down-Left                                          Score: 4550  Moves: 439 ]
+You pick up the pointed hat.
+
+> wear hat
+[ Down-Left                                          Score: 4550  Moves: 440 ]
+You put on the hat.
+
+> get secret
+[ Down-Left                                          Score: 4550  Moves: 441 ]
+You pick up the dark secret.
+
+> put secret on hat
+[ Down-Left                                          Score: 4550  Moves: 442 ]
+You lay the secret on your cute little bald spot, then cover it with the hat.
+
+> d
+[ A Narrow Passage                                   Score: 4550  Moves: 443 ]
+You have come to a narrow passageway with a ladder leading up to the stage and a crawl way through to a slightly less cramped area to the West.
+
+> w
+[ Organ Room                                         Score: 4550  Moves: 444 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+
+> 4
+[ Orchestra Pit                                      Score: 4550  Moves: 445 ]
+As your fingers touch the organ stop labelled "4", you hear a scraping sound behind you.  Twisting around on the organ bench you see that a small panel has opened in the wall behind you and is already starting to re-close.  Hastily you turn to vault over the bench but only succeed in falling in a heap, jamming your head between the wall and the almost-closed panel.  This, however, stops its forward motion allowing you to pry it back enough to free your bruised scalp and crawl unceremoniously through before it once more hisses shut.
+
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+
+> w
+[ Secret Place                                       Score: 4550  Moves: 446 ]
+Suddenly, a wispy figure materializes before you dressed entirely in tatters and rags. He whispers hoarsely, "Kind and just soul, I am the poor author of this game.  Did you know that $5.00 could feed me and my two starving children for a week?  And my dog could afford the operation?"  With that he limps away and dissipates before your generous eyes.  (Nudge, nudge.)
+
+You arrive at a small cranny (or is it a nook?  I never know) at the West side of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking into it, you see nothing and decide it must be some sort of electric eye.
+
+> read secret
+[ Basement Hallway                                   Score: 4550  Moves: 447 ]
+You READ the secret that you've been so carefully keeping under your hat. There is an almost imperceptible darkening of the small lens in the center of the wall, and with a soft whoosh, a panel swings open allowing you to pass.
+
+The hall continues South.  To the East is the one-way passage back to the pit.
+   A deep gap looms ahead to the South.
+
+> s
+[ Over the Gap                                       Score: 4550  Moves: 448 ]
+You are balancing precariously on the plank over the deep gap.  Under your weight, the ends slip and settle into the ground, wedging them tighter.
+
+> s
+[ Dead End                                           Score: 4550  Moves: 449 ]
+You have come to a dead end.  North is the plank over the gap, but there are
+only blank walls in the other directions.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> w
+[ In Hall by Stream                                  Score: 4550  Moves: 450 ]
+You cross easily through the two-inch deep water.
+
+The hall continues South, but the rest of the walls are blank.
+   The water on the floor is as calm as glacial lake (but warmer).
+
+> s
+[ Fork in Path                                       Score: 4550  Moves: 451 ]
+You have come to a fork in the hallway.  You can go North, East or South.
+
+> e
+[ Narrow Hall                                        Score: 4550  Moves: 452 ]
+You have a small problem.  The hall narrows to the East and jammed into the tightest spot is a very genuine-looking guillotine.  Its heavy frame extends from wall to wall and from ceiling to floor.  The razor-sharp blade is poised high above an ominous wicker basket.  The only way East is through the frame.
+
+> e
+[ By Brown Door                                      Score: 4550  Moves: 453 ]
+To the West is the guillotine that gave you so much trouble.  Actually, there was nothing to worry about.  The blade was nailed up.  It couldn't fall.  (If you can't trust your programmer, who can you trust?)  East is a doorway.
+
+> e
+[ In a Big Room                                      Score: 4550  Moves: 454 ]
+You are in the Northwest corner of a big room just East of the greasy door.
+
+> s
+[ In the Big Room                                    Score: 4550  Moves: 455 ]
+The wall to the West has a door frame.
+
+> w
+[ In a Hallway                                       Score: 4550  Moves: 456 ]
+With the shattered mirror to the East, you turn South to see an odd room with even odder stains on the walls and floor.
+
+> s
+[ Collapsed Room                                     Score: 4550  Moves: 457 ]
+The walls have stopped in their tracks, so helplessly warped that they will never move again.  (You do believe me, don't you?)  A twisting hall goes West.
+
+> w
+[ In a Hallway                                       Score: 4550  Moves: 458 ]
+You are in a long twisting hall with side doorways to the West and South.
+
+> e
+[ In a Hallway                                       Score: 4550  Moves: 459 ]
+You are in a long twisting hall with side doorways to the North and South.
+
+> w
+[ In a Hallway                                       Score: 4550  Moves: 460 ]
+You are in a long twisting hall with side doorways to the West and South.
+
+> n
+[ Transporter Room                                   Score: 4550  Moves: 461 ]
+You see doorways to the West, North and East and...  WAIT A MINUTE! This CAN'T belong in this game!  This place looks exactly the transporter chamber from a Constitution Class Federation Starship.  (NCC 1700 series) From just out of sight, someone orders, "Energize, Scotty".
+
+> east
+[ Rest Room                                          Score: 4550  Moves: 462 ]
+As you bolt for the doorway, the world shimmers from view and you experience a sensation not unlike that which you felt when you rode a drunken bull elephant down Alameda Street in Beautiful Downtown Burbank last July wearing only the epaulets and scabbard from your Order of the Most Esteemed Aardvarks Lodge ceremonial uniform, playing your uncle's Ukranian raisin-bladder bagpipe and yodelling the dirty version of Supercalifragilisticexpialidosious in protest of Disney's not releasing FANTASIA on videotape.  Thought I didn't know about that, did you?  I have ways of finding these things out.  Anyway, when the world un-shimmers, you find yourself in a new location.  Whoopee, big surprise.
+
+This is another restroom like all the others you've seen.  I'll spare you the colorful description except to mention that someone has scratched, "KEEP SECRETS UNDER YOUR HAT" on the wall.
+
+> n
+[ Lobby                                              Score: 4550  Moves: 463 ]
+At the West end of the lobby, there is a grand stairway leading upward and a
+doorway to the South.  You also see the snackbar to the West.
+   There is a restroom door to the South.
+
+> e
+[ In the Lobby                                       Score: 4550  Moves: 464 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the North and a doorway to the South.
+
+> n
+[ Courtesy Area                                      Score: 4550  Moves: 465 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+   You see a small, delicate bottle, like the one Major Anthony Nelson found.
+   The soggy hacksaw still drips water from the safety valve.
+   There is a foot long hotdog
+   There is a neatly printed insurance policy.
+   A exquisite multi-faceted diamond catches your eye.
+   There is a very convincing 24 carat ring.
+
+> get all
+[ Courtesy Area                                      Score: 4550  Moves: 466 ]
+You pick up the delicate bottle.
+You pick up the soggy hacksaw.
+You pick up the long hotdog.
+You pick up the insurance policy.
+You pick up the sparkling diamond.
+You pick up the solitaire ring.
+
+> i
+[i -> inventory]
+[ Courtesy Area                                      Score: 4550  Moves: 467 ]
+You're carrying:
+   delicate bottle
+   soggy hacksaw
+   long hotdog
+   insurance policy
+   sparkling diamond
+   old lamp (Providing light)
+   solitaire ring
+You're wearing:
+   pointed hat
+   dark secret
+
+> n
+[ Center of Audience                                 Score: 4550  Moves: 468 ]
+You are now in a middle-ish aisle in the audience area.
+
+> n
+[ Front Row of Audience                              Score: 4550  Moves: 469 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> e
+[ By Stairs                                          Score: 4550  Moves: 470 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> u
+[ North End of Hall                                  Score: 4550  Moves: 471 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of completely unmarked sliding doors standing open.
+
+> s
+[ South end of Hall                                  Score: 4550  Moves: 472 ]
+At the South end of the hall you find doorways to the East and West.  The one to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+
+> w
+[ Lighting Booth                                     Score: 4550  Moves: 473 ]
+Here, the stage lighting and effects are controlled.  Doors lead East & West.
+   An ominous red button is at eye level on the wall
+
+> push button
+[ Lighting Booth                                     Score: 4550  Moves: 474 ]
+A muffled noise catches your attention.  Peering through the double glass window past the audience, you see the stage curtain starting to move.  It rises, revealing the stage area.  You can see light filtering down from somewhere above, and can barely make out some sort of objects.
+
+> e
+[ South end of Hall                                  Score: 4550  Moves: 475 ]
+At the South end of the hall you find doorways to the East and West.  The one to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+
+> n
+[ North End of Hall                                  Score: 4550  Moves: 476 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of completely unmarked sliding doors standing open.
+
+> d
+[ By Stairs                                          Score: 4550  Moves: 477 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> n
+[ Stage Apron                                        Score: 4550  Moves: 478 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> n
+[ Down-Center                                        Score: 4550  Moves: 479 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> w
+[ Down-Right                                         Score: 4550  Moves: 480 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+      There is a wooden chest
+
+> get chest
+[ Down-Right                                         Score: 4550  Moves: 481 ]
+You pick up the treasure chest.
+
+> n
+[ By the Stage Door                                  Score: 4550  Moves: 482 ]
+There is an unpainted red brick wall to the West.
+   Daylight gushes in throught the wide-open stage door.
+
+> w
+[ By the Stage Door                                  Score: 6550  Moves: 483 ]
+Well, we are the inventive one aren't we?  Since you've unraveled my little poser of counterweights and curtains, lets get even more devious.  Now ALL exits are sealed, and it will take a miracle to get out.  You must also perform a rescue, but I guarantee you that you are the only person in the place (rogues excluded, of course).  BREAK A LEG!   - PS  I hear the cat.
+
+There is an unpainted red brick wall to the West.
+   A thin ray of light creeps in under the stage door.
+
+> drop chest
+[ By the Stage Door                                  Score: 6550  Moves: 484 ]
+You drop the chest.
+
+> se
+[ Down-Center                                        Score: 6550  Moves: 485 ]
+This is the center of the stage, closest to the audience, where all actors hope to take their big bows some day.
+
+> s
+[ Stage Apron                                        Score: 6550  Moves: 486 ]
+This is the apron (the extension of the stage in front of the curtain line). The main stage is North. You see the audience to the South and curving steps at either end of the apron starting off East and West before turning Southward.
+
+> e
+[ By Stairs                                          Score: 6550  Moves: 487 ]
+You are at the base of a very plain spiral stairway.  The curving steps to the apron are to the North and the audience to the West.
+
+> w
+[ Front Row of Audience                              Score: 6550  Moves: 488 ]
+From the front row of the audience you can see the stage apron clearly to the North.  You can move along the aisles in other directions.
+
+> s
+[ Center of Audience                                 Score: 6550  Moves: 489 ]
+You are now in a middle-ish aisle in the audience area.
+
+> s
+[ Courtesy Area                                      Score: 6550  Moves: 490 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+
+> s
+[ In the Lobby                                       Score: 6550  Moves: 491 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the North and a doorway to the South.
+
+> e
+[ Foyer                                              Score: 6550  Moves: 492 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+
+> e
+[ East End of the Foyer                              Score: 6550  Moves: 493 ]
+You see an open Dutch door to the North and other doors across the room to the South and Southwest.
+
+> n
+[ Coat Room                                          Score: 6550  Moves: 494 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+
+> pull coat
+[ Store Room                                         Score: 6550  Moves: 495 ]
+A gentle tug causes the coat to slip slightly to one side.  Through the eruption of moths you see that the coat is covering a doorway North.  Pushing the coat to the side like a drape, you go through.
+
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+
+> d
+[ Boiler Room Entrance                               Score: 6550  Moves: 496 ]
+Reaching the bottom of the stairs, you can see something massive to the West.
+
+> w
+[ Ruined Boiler Room                                 Score: 6550  Moves: 497 ]
+The twisted wreckage of the boiler is everywhere.  There is barely enough room to make your way past it to the East or West.
+
+> w
+[ Basement Store Room                                Score: 6550  Moves: 498 ]
+This WAS a sealed-off store room.  There is now a large hole in the East wall.
+(An awful lot of mouse holes here, but no mice.)
+   There is Judy, the theater cat.
+
+> feed hotdog to cat
+[ Basement Store Room                                Score: 6650  Moves: 499 ]
+You never can tell what a cat will eat.  Always having been a light eater, Judy daintily nibbles about 1/2 of the hotdog.   She then jumps into your arms.
+
+This WAS a sealed-off store room.  There is now a large hole in the East wall.
+(An awful lot of mouse holes here, but no mice.)
+   Judy is purring softly in your arms
+
+> e
+[ Ruined Boiler Room                                 Score: 6650  Moves: 500 ]
+The twisted wreckage of the boiler is everywhere.  There is barely enough room
+to make your way past it to the East or West.
+   Judy is purring softly in your arms
+
+> e
+[ Boiler Room Entrance                               Score: 6650  Moves: 501 ]
+Reaching the bottom of the stairs, you can see something massive to the West.
+   Judy is purring softly in your arms
+
+> u
+[ Store Room                                         Score: 6650  Moves: 502 ]
+You have come across a store room. A stairway leads down.  A closet is North.
+   A small magnesium box sits on the floor
+   Judy is purring softly in your arms
+
+> s
+[ Coat Room                                          Score: 6650  Moves: 503 ]
+The coat room is almost empty.  The Dutch door to the South stands open.
+   On the wall behind the counter there is a ratty coat hanging on a nail.
+   Judy is purring softly in your arms
+
+> s
+[ East End of the Foyer                              Score: 6650  Moves: 504 ]
+You see an open Dutch door to the North and other doors across the room to the
+South and Southwest.
+   Judy is purring softly in your arms
+
+> w
+[ Foyer                                              Score: 6650  Moves: 505 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+   Judy is purring softly in your arms
+
+> w
+[ In the Lobby                                       Score: 6650  Moves: 506 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   Judy is purring softly in your arms
+
+> n
+[ Courtesy Area                                      Score: 6650  Moves: 507 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+   Judy is purring softly in your arms
+
+> n
+[ Center of Audience                                 Score: 6650  Moves: 508 ]
+You are now in a middle-ish aisle in the audience area.
+   Judy is purring softly in your arms
+
+> n
+[ Front Row of Audience                              Score: 6650  Moves: 509 ]
+From the front row of the audience you can see the stage apron clearly to the
+North.  You can move along the aisles in other directions.
+   Judy is purring softly in your arms
+
+> e
+[ By Stairs                                          Score: 6650  Moves: 510 ]
+You are at the base of a very plain spiral stairway.  The curving steps to
+the apron are to the North and the audience to the West.
+   Judy is purring softly in your arms
+
+> n
+[ Stage Apron                                        Score: 6650  Moves: 511 ]
+This is the apron (the extension of the stage in front of the curtain line).
+The main stage is North. You see the audience to the South and curving steps at
+either end of the apron starting off East and West before turning Southward.
+   Judy is purring softly in your arms
+
+> n
+[ Down-Center                                        Score: 6650  Moves: 512 ]
+This is the center of the stage, closest to the audience, where all actors hope
+to take their big bows some day.
+   Judy is purring softly in your arms
+
+> nw
+[ By the Stage Door                                  Score: 6650  Moves: 513 ]
+There is an unpainted red brick wall to the West.
+   A thin ray of light creeps in under the stage door.
+   There is a wooden chest
+   Judy is purring softly in your arms
+
+> n
+[ Corner of Offstage Area                            Score: 6650  Moves: 514 ]
+In the Corner of the offstage area, you see the top of an old wooden stairway.
+   Judy is purring softly in your arms
+
+> d
+[ Little Room                                        Score: 6650  Moves: 515 ]
+At the bottom of a stairway you see a doorway West and some smudged graffiti on
+the wall: "GLASS CUTS DIAMOND" and "DYSLEXICS OF THE WORLD, UNTIE!".
+   Judy is purring softly in your arms
+
+> w
+[ Carpenter Shop                                     Score: 6650  Moves: 516 ]
+There are small piles of sawdust in the corners.  You see a door to the East.
+   A hardened steel chain has one end built into the concrete wall.
+   A gouged and battered woodworking table is against the Wall.
+   Judy is purring softly in your arms
+
+> s
+[ South Side of Shop                                 Score: 6750  Moves: 517 ]
+At the sight of the cat-gut strings on the violin, the cat jumps out of your arms onto a lower shelf, then out the door, knocking a door knob into view.
+
+You see high shelves with unfinished repair projects and a storage room South.
+   A violin sits on the shelf waiting for its broken bridge to be repaired.
+   There is a battered brass door knob
+
+> get knob
+[ South Side of Shop                                 Score: 6750  Moves: 518 ]
+You pick up the door knob.
+
+> n
+[ Carpenter Shop                                     Score: 6750  Moves: 519 ]
+There are small piles of sawdust in the corners.  You see a door to the East.
+   A hardened steel chain has one end built into the concrete wall.
+   A gouged and battered woodworking table is against the Wall.
+
+> e
+[ Little Room                                        Score: 6750  Moves: 520 ]
+At the bottom of a stairway you see a doorway West and some smudged graffiti on the wall: "GLASS CUTS DIAMOND" and "DYSLEXICS OF THE WORLD, UNTIE!".
+
+> u
+[ Corner of Offstage Area                            Score: 6750  Moves: 521 ]
+In the Corner of the offstage area, you see the top of an old wooden stairway.
+
+> se
+[ Center-Stage                                       Score: 6750  Moves: 522 ]
+The center of the vast open stage area is strangely silent.  It almost seems you can hear faint echoes of past performers.  There is an elevator built into the stage floor.  Luckily it is in the "UP" position now.
+
+> sw
+[ Down-Right                                         Score: 6750  Moves: 523 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+
+> w
+[ Bottom of Stairwell                                Score: 6750  Moves: 524 ]
+Looking around, you see a spiral stairway leading up, a door around behind the stairs to the West, and the stage to the East
+
+> u
+[ Hall                                               Score: 6750  Moves: 525 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The door to the dressing room has no knob.
+
+> put knob in door
+[ Hall                                               Score: 6850  Moves: 526 ]
+Slipping the knob into the door latch, you give it a quick turn, and the door obligingly swings wide open, revealing the dressing room to the West.
+
+> w
+[ Women's Dressing Room                              Score: 6850  Moves: 527 ]
+In the Women's dressing room.  The hall door is to the East.
+   There is a medium-large frog sitting on the floor
+
+> feed hotdog to frog
+[ Women's Dressing Room                              Score: 7950  Moves: 528 ]
+With one swift flick of its tongue, the frog (or is it a toad?) grabs and gulps down the half hotdog.  Then, like a scene from a low budget horror film, the toad starts shifting shape.  Colors start changing, warts smooth out, hair starts to grow, then, with one final effort, nothing happens.  Of course!  That must have a magic hotdog (hey, I just describe 'em - I don't make these things up, you know), and you fed half of it to the cat.  There wasn't enough left to do the whole job (whatever it was).  Now you'll have to finish it up yourself.
+
+In the Women's dressing room.  The hall door is to the East.
+   The frog hops up to your side and stares intently into your eyes.
+
+> kiss frog
+[ Women's Dressing Room                              Score: 8950  Moves: 529 ]
+You give the quasi-frog a gentle kiss on what would be lips if it had lips. This re-starts the magic.  A cloud of lacey vapor and glitters surrounds the animal, then dissipates, revealing a slightly bewildered looking young lady.
+
+In the Women's dressing room.  The hall door is to the East.
+   The girl is standing by your side
+
+> e
+[ Hall                                               Score: 8950  Moves: 530 ]
+At the South end of a hall, there are doorways to the West and the South and
+the top of a narrow spiral stairway.
+   The girl is standing by your side
+
+> d
+[ Bottom of Stairwell                                Score: 8950  Moves: 531 ]
+Looking around, you see a spiral stairway leading up, a door around behind the
+stairs to the West, and the stage to the East
+   The girl is standing by your side
+
+> e
+[ Down-Right                                         Score: 8950  Moves: 532 ]
+Near the right proscenium arch you see the tracks that guide the counterweight
+for the main stage curtain and a faint glimmer of light to the West.
+   There is the curtain counterweight
+   The girl is standing by your side
+
+> s
+[ Stage Apron                                        Score: 8950  Moves: 533 ]
+Tapping lightly on your arm, your friend says, "I really hate to disturb your concentration, but I'd appreciate it if we could find something to drink.  I'm terribly thirsty, and my mouth tastes like I've been eating flies."
+
+This is the apron (the extension of the stage in front of the curtain line).
+The main stage is North. You see the audience to the South and curving steps at
+either end of the apron starting off East and West before turning Southward.
+   The girl is standing by your side
+
+> w
+[ By Fire Door                                       Score: 8950  Moves: 534 ]
+The curving steps to the apron are to the North, and the audience to the East.
+   There is a solid steel fire door built into the West wall.
+   The girl is standing by your side
+
+> put bottle under door
+[ By Fire Door                                       Score: 9050  Moves: 535 ]
+You open the fire door as far as it will go and firmly wedge the BOTTLE under it.  You viciously stomp and tramp on it until you are convinced that even you will never be able to get it back out again.
+
+The curving steps to the apron are to the North, and the audience to the East.
+   The fire door is propped open
+   The girl is standing by your side
+
+> w
+[ Hall                                               Score: 9050  Moves: 536 ]
+In an East-West hall.  The fire door is propped open to the East
+   The girl is standing by your side
+
+> w
+[ Entrance to Rehearsal Hall                         Score: 9050  Moves: 537 ]
+You are at beginning of the rehearsal hall.  There is a short hallway East.
+   You see a torn script ( on the floor )
+   The girl is standing by your side
+
+> w
+[ Rehearsal Hall                                     Score: 9050  Moves: 538 ]
+You are now in the center of the EAST-West running rehearsal hall.
+   There is a wooden hatch on the floor
+   The girl is standing by your side
+
+> w
+[ Rehearsal Hall                                     Score: 9050  Moves: 539 ]
+You are now at the West end of the rehearsal hall.
+   There is an extremely official looking sign ( on the west wall )
+   The girl is standing by your side
+
+> get sign
+[ Rehearsal Hall                                     Score: 9050  Moves: 540 ]
+You pick up the official sign.
+
+> e
+[ Rehearsal Hall                                     Score: 9150  Moves: 541 ]
+Hearing an odd noise as you walk away with the sign, you look back to see that it had been hung from an electric cord which has just snapped.  The cord flops around the room, sparking and setting fires everywhere it touches.  Almost instantly, the entire room is ablaze.
+
+You are now in the center of the EAST-West running rehearsal hall.
+   There is a wooden hatch on the floor
+   The girl is standing by your side
+
+> open hatch
+[ Rehearsal Hall                                     Score: 9150  Moves: 542 ]
+Working together, you are able to OPEN the HATCH.
+
+> d
+[ In a Cave                                          Score: 9250  Moves: 543 ]
+You dive for the hatch, slamming it behind you, finally safe from the fire.
+
+You are in a cave that is completely blocked by a large boulder to the West.
+The ground below has a fresh cavity where you fell from the hatch far above.
+   A packrat has emerged from a crack in the wall
+   The girl is standing by your side
+
+> give hacksaw to packrat
+[ In a Cave                                          Score: 9350  Moves: 544 ]
+The packrat carefully inspects the HACKSAW that you offer, then somehow stuffs it into a tiny crack in the wall.  He darts toward the wall himself, pausing only long enough to throw a small object back to you, then vanishes.
+
+You are in a cave that is completely blocked by a large boulder to the West.
+The ground below has a fresh cavity where you fell from the hatch far above.
+   You see a small key
+   The girl is standing by your side
+
+> get key
+[ In a Cave                                          Score: 9350  Moves: 545 ]
+You pick up the small key.
+
+> sesame
+[ Fork in Path                                       Score: 9350  Moves: 546 ]
+Nothing happens when you utter the word.  You are so embarrased you try to hide behind a small rock outcropping.  Suddenly, the sand underfoot starts to funnel away under your weight, and you find yourself sliding down through a narrow fissure into a familiar basement hallway.  Your companion follows.
+
+You have come to a fork in the hallway.  You can go North, East or South.
+   The girl is standing by your side
+
+> n
+[ In Hall by Stream                                  Score: 9350  Moves: 547 ]
+The hall continues South, but the rest of the walls are blank.
+   The water on the floor is as calm as glacial lake (but warmer).
+   The girl is standing by your side
+
+> e
+[ Dead End                                           Score: 9350  Moves: 548 ]
+You cross easily through the two-inch deep water.
+
+You have come to a dead end.  North is the plank over the gap, but there are
+only blank walls in the other directions.
+   The water on the floor is as calm as glacial lake (but warmer).
+   The girl is standing by your side
+
+> n
+[ Over the Gap                                       Score: 9350  Moves: 549 ]
+You are balancing precariously on the plank over the deep gap.  Under your
+weight, the ends slip and settle into the ground, wedging them tighter.
+   The girl is standing by your side
+
+> n
+[ Basement Hallway                                   Score: 9350  Moves: 550 ]
+The hall continues South.  To the East is the one-way passage back to the pit.
+   A deep gap looms ahead to the South.
+   The girl is standing by your side
+
+> e
+[ Secret Place                                       Score: 9350  Moves: 551 ]
+You arrive at a small cranny (or is it a nook?  I never know) at the West side
+of the pit.  You see, "Our Secret Place" inscribed above a small lens.  Looking
+into it, you see nothing and decide it must be some sort of electric eye.
+   The girl is standing by your side
+
+> e
+[ Orchestra Pit                                      Score: 9350  Moves: 552 ]
+You find yourself near the podium in the orchestra pit.  The pit extends to the
+West and there is a small, almost hidden crawl way to the North.
+   The door to the East is securely locked.
+   The girl is standing by your side
+
+> n
+[ Organ Room                                         Score: 9350  Moves: 553 ]
+You find yourself in a cramped little room with curved walls.  Something
+massive occupies almost the entire area.  As you make your way around to the
+far side, you see this is the theater organ.  The controls for raising the
+entire assembly up to stage level for performances have been gutted and are
+completely unusable.  You can still see the narrow passage to the East.
+   You are sitting at the keyboard of the massive theater organ.
+   The girl is standing by your side
+
+> e
+[ A Narrow Passage                                   Score: 9350  Moves: 554 ]
+You have come to a narrow passageway with a ladder leading up to the stage and
+a crawl way through to a slightly less cramped area to the West.
+   The girl is standing by your side
+
+> u
+[ Down-Left                                          Score: 9350  Moves: 555 ]
+Near the stage-left proscenium arch you notice something dark about the floor.
+Looking down, you see that it is a trap door - an OPEN trap door.
+   The girl is standing by your side
+
+> n
+[ An Alcove off the Wings Area                       Score: 9350  Moves: 556 ]
+This seems to be a small rest area that continues to the East in the middle of
+the wings.  The main stage is to the West.  The wings extend North and South.
+   There is an old soft drink machine in the corner
+   The girl is standing by your side
+
+> put sign in machine
+[ An Alcove off the Wings Area                       Score: 9450  Moves: 557 ]
+Swearing softly under your breath about stupid government regulations, you fold the sign up and cram it into the coin slot.  Somehow, this prompts the machine into action and a can of soda falls into view on the small ledge.
+
+This seems to be a small rest area that continues to the East in the middle of
+the wings.  The main stage is to the West.  The wings extend North and South.
+   There is an old soft drink machine in the corner
+   You see a can of soda
+   The girl is standing by your side
+
+> give drink to girl
+[ An Alcove off the Wings Area                       Score: 9450  Moves: 558 ]
+Obligingly, you hand the can to the girl.  She rears back her head and chug-alugs it in one gulp.  Emitting one frog-like belch, she tosses the empty can over her shoulder then thanks you sweetly.
+
+> w
+[ Center-Stage                                       Score: 9450  Moves: 559 ]
+The center of the vast open stage area is strangely silent.  It almost seems
+you can hear faint echoes of past performers.  There is an elevator built into
+the stage floor.  Luckily it is in the "UP" position now.
+   The girl is standing by your side
+
+> s
+[ Down-Center                                        Score: 9450  Moves: 560 ]
+This is the center of the stage, closest to the audience, where all actors hope
+to take their big bows some day.
+   The girl is standing by your side
+
+> s
+[ Stage Apron                                        Score: 9450  Moves: 561 ]
+Tugging gently on your arm, your friend says, " I don't think I should have had all that soda.  I have to go to the bathroom."
+
+This is the apron (the extension of the stage in front of the curtain line).
+The main stage is North. You see the audience to the South and curving steps at
+either end of the apron starting off East and West before turning Southward.
+   The girl is standing by your side
+
+> e
+[ By Stairs                                          Score: 9450  Moves: 562 ]
+You are at the base of a very plain spiral stairway.  The curving steps to
+the apron are to the North and the audience to the West.
+   The girl is standing by your side
+
+> w
+[ Front Row of Audience                              Score: 9450  Moves: 563 ]
+From the front row of the audience you can see the stage apron clearly to the
+North.  You can move along the aisles in other directions.
+   The girl is standing by your side
+
+> s
+[ Center of Audience                                 Score: 9450  Moves: 564 ]
+Yanking firmly on your sleeve, your friend stops you in your tracks and says, "I have to go to the bathroom.  NOW."
+
+You are now in a middle-ish aisle in the audience area.
+   The girl is standing by your side
+
+> s
+[ Courtesy Area                                      Score: 9450  Moves: 565 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+   The girl is standing by your side
+
+> s
+[ In the Lobby                                       Score: 9450  Moves: 566 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The girl is standing by your side
+
+> e
+[ Foyer                                              Score: 9450  Moves: 567 ]
+Ripping the sleeve right off your shirt, your friend yells, "If you make me wet my pants, I'll never speak to you again!  Ouch.  Oh, oh no!"
+
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+   The girl is standing by your side
+
+> s
+[ By A Restroom                                      Score: 9450  Moves: 568 ]
+Looking around, you can see doors across the room to the Northeast and East.
+   There is a restroom door to the West, but it is securely locked.
+   The girl is standing by your side
+
+> look
+[ By A Restroom                                      Score: 9550  Moves: 569 ]
+The girl dances and jogs while she searches in her purse for a key to the ladies room.  Finally finding it, she bolts into the room.  A few minutes later, she sedately re-emerges with her makeup and hair back as it should be. Handing you a reel of recording tape, she says, "I found this in there while I was looking for...well never mind."
+
+Looking around, you can see doors across the room to the Northeast and East.
+   There is a restroom door to the West, but it is securely locked.
+   The girl is standing by your side
+
+> n
+[ Foyer                                              Score: 9550  Moves: 570 ]
+The foyer widens out to the East and South.
+   An old vending machine stands against the wall
+   The girl is standing by your side
+
+> w
+[ In the Lobby                                       Score: 9550  Moves: 571 ]
+The East end of the Lobby opens to the foyer.  You see the courtesy area to the
+North and a doorway to the South.
+   The girl is standing by your side
+
+> n
+[ Courtesy Area                                      Score: 9550  Moves: 572 ]
+You are at the lobby courtesy area.  The auditorium is to the North.
+   The well-appointed courtesy desk stands by the wall.
+   The girl is standing by your side
+
+> unlock desk with key
+[ Courtesy Area                                      Score: 9550  Moves: 573 ]
+You unlock the desk with the key.
+
+> open desk
+[ Courtesy Area                                      Score: 9550  Moves: 574 ]
+You have opened the desk.
+Inside, you see the following:
+   There's a genuine left-handed fuzz-lined homogenized reclaim. ( inside the
+desk )
+
+> get reclaim
+[ Courtesy Area                                      Score: 9550  Moves: 575 ]
+You pick up the homogenized reclaim.
+
+> n
+[ Center of Audience                                 Score: 9550  Moves: 576 ]
+You are now in a middle-ish aisle in the audience area.
+   The girl is standing by your side
+
+> n
+[ Front Row of Audience                              Score: 9550  Moves: 577 ]
+From the front row of the audience you can see the stage apron clearly to the
+North.  You can move along the aisles in other directions.
+   The girl is standing by your side
+
+> e
+[ By Stairs                                          Score: 9550  Moves: 578 ]
+You are at the base of a very plain spiral stairway.  The curving steps to
+the apron are to the North and the audience to the West.
+   The girl is standing by your side
+
+> u
+[ North End of Hall                                  Score: 9550  Moves: 579 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of
+completely unmarked sliding doors standing open.
+   The girl is standing by your side
+
+> s
+[ South end of Hall                                  Score: 9550  Moves: 580 ]
+At the South end of the hall you find doorways to the East and West.  The one
+to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is
+labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+   The girl is standing by your side
+
+> w
+[ Lighting Booth                                     Score: 9550  Moves: 581 ]
+Here, the stage lighting and effects are controlled.  Doors lead East & West.
+   An ominous red button is at eye level on the wall
+   The girl is standing by your side
+
+> w
+[ Spotlight Booth                                    Score: 9550  Moves: 582 ]
+The spotlight booth has doors East and West.  There is no glass in the window
+to the North (to avoid blinding the spot operator.  By, the way, don't try
+going through the window.  It won't work.)
+   A large follow spot stands by the window
+      You can see the socket
+         There is a burned-out bulb.
+   The girl is standing by your side
+
+> w
+[ Sound Booth                                        Score: 9550  Moves: 583 ]
+Ripped wires and broken racks show where sound equipment used to be mounted.
+   One tape recorder is all that's left of the equipment.
+   The girl is standing by your side
+
+> put tape in recorder
+[ Sound Booth                                        Score: 9550  Moves: 584 ]
+The tape is in the machine for good, firmly snapped onto the spindles.
+
+> play tape
+[ Sound Booth                                        Score: 9650  Moves: 585 ]
+Hearing the wedding march, your friend seems to get a little misty eyed.
+
+> give ring to girl
+[ Sound Booth                                        Score: 9750  Moves: 586 ]
+"How sweet.  Yes, I'd be proud to accept your ring.  Does this MEAN something?"
+
+> propose to girl
+[ Sound Booth                                        Score: 9850  Moves: 587 ]
+"After you made such a sweet gesture with that toy ring, how could I refuse. Yes, I'll marry you - as soon as we get out of this place.  Besides, we're apparently the only two people kicking around in this game. If I pass you up, who knows what computer nerd will play next.  You may kiss the `bride'."
+
+> kiss girl
+[ Sound Booth                                       Score: 14850  Moves: 588 ]
+Just as you part your lips to go for it, she seems to explode before your eyes. In her place stands something out of a fairy tale.  You figure you either hit the jackpot, or this is one of those characters that walks around Disneyland.
+
+Ripped wires and broken racks show where sound equipment used to be mounted.
+   One tape recorder is all that's left of the equipment.
+      A 7 inch reel of good quality sound recording tape
+   The princess is walking arm-in-arm with you.
+
+> e
+[ Spotlight Booth                                   Score: 14850  Moves: 589 ]
+The spotlight booth has doors East and West.  There is no glass in the window
+to the North (to avoid blinding the spot operator.  By, the way, don't try
+going through the window.  It won't work.)
+   A large follow spot stands by the window
+      You can see the socket
+         There is a burned-out bulb.
+   The princess is walking arm-in-arm with you.
+
+> e
+[ Lighting Booth                                    Score: 14850  Moves: 590 ]
+Here, the stage lighting and effects are controlled.  Doors lead East & West.
+   An ominous red button is at eye level on the wall
+   The princess is walking arm-in-arm with you.
+
+> e
+[ South end of Hall                                 Score: 14850  Moves: 591 ]
+At the South end of the hall you find doorways to the East and West.  The one
+to the East is labelled, "MR. BARD AVON'S PUN CLOSET".  The West doorway is
+labelled. "TECHIES (pronounced TEYK-EEZ) ONLY!"
+   The princess is walking arm-in-arm with you.
+
+> n
+[ North End of Hall                                 Score: 14850  Moves: 592 ]
+You stand next to the top of a stairway.  Looking North, you see a pair of
+completely unmarked sliding doors standing open.
+   The princess is walking arm-in-arm with you.
+
+> d
+[ By Stairs                                         Score: 14850  Moves: 593 ]
+You are at the base of a very plain spiral stairway.  The curving steps to
+the apron are to the North and the audience to the West.
+   The princess is walking arm-in-arm with you.
+
+> n
+[ Stage Apron                                       Score: 14850  Moves: 594 ]
+This is the apron (the extension of the stage in front of the curtain line).
+The main stage is North. You see the audience to the South and curving steps at
+either end of the apron starting off East and West before turning Southward.
+   The princess is walking arm-in-arm with you.
+
+> n
+[ Down-Center                                       Score: 14850  Moves: 595 ]
+On a hunch, you return to the DOWN CENTER area of the stage.  As you approach, there erupt clouds of multi-colored smoke, surrounding, once again, the genie. This time she looks you straight in the eye and says, "Bring me what I want, and you'll be home free.  Of, course, it would be too easy if I were to tell you what I require.  You figure it out."
+
+This is the center of the stage, closest to the audience, where all actors hope
+to take their big bows some day.
+   The genie pirouettes on the stage in a cloud of recycled smoke.
+   The princess is walking arm-in-arm with you.
+
+> give reclaim to genie
+[ Down-Center                                       Score: 19850  Moves: 595 ]
+Taking the RECLAIM, the genie carefully unfolds it, extending all 7 legs.  She then starts to do some mystical something or other building slowly from mumbles and slow waving to violent spins and leaps while singing lengthy passages from the Form 1040 instructions.  Suddenly, there is complete silence.  You can almost feel it reverberate off the walls of the empty stage.  Then, the RECLAIM makes a slight move. Slowly, its skin starts to ripple in concentric circles building from the outside and moving inward where they gather and start rising. The pulsing mass starts to become indistinct and luminescent then congeals into - a MIRACLE!  With that, you hear every door in the building unlock and swing open and you smell the rush of fresh air.  You are free to go.  You have survived homonyms, puns, anagrams, non sequitures, misspellings, obscure references, trivia, useless hints and verbal abuse to overcome STAGEFRIGHT.
+
+You have earned 0 BONUS POINTS out of a possible 22,000
+
+***** You have won! *****
+
+Your score is 19850 (out of 19900 possible). You have visited 99 locations (out of 117 in the game)
+
+Would you like to restart, restore, undo, or quit? 
 <end of input>
